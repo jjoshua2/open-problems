@@ -1,4 +1,4 @@
-name: HEG2D official verifier smoke test
+name: HEG2D official verifier full-budget test
 on:
   push:
     branches: [heg2d-rs50-official-verifier]
@@ -7,8 +7,12 @@ permissions:
   contents: read
 jobs:
   verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [823821, 823822]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     env:
       JAX_PLATFORMS: cpu
       JAX_ENABLE_X64: "1"
@@ -24,16 +28,37 @@ jobs:
           git clone https://github.com/quantum-many-body-leaderboard/verifier.git /tmp/qmbl-verifier
           git -C /tmp/qmbl-verifier checkout 8462983568a1e942031f80d1514c51275f896991
           python -m pip install -r /tmp/qmbl-verifier/requirements.txt
-      - name: Run official verifier on CPU with two independent seeds
+      - name: Check frozen checkpoint and official logpsi-check
         run: |
           p=research/heg2d-rs50
           mkdir -p /tmp/qmbl-scores
-          for seed in 823819 823820; do
-            python /tmp/qmbl-verifier/op_verify.py score --instance-file "$p/instance.json" --state "jax:$p/state_extended.py:build" --params "$p/final_state.npz" --seed "$seed" --min-samples 8192 --max-hours 0.09 --out "/tmp/qmbl-scores/score-$seed.json"
-          done
-          cat /tmp/qmbl-scores/*.json
+          echo "e54c86b7f95df5b13ae3a25e98d52cc5d0ab1fdf6552fa5c346527640e19a390  $p/final_state.npz" | sha256sum -c
+          PYTHONPATH="$p" python - <<'PY'
+          import evaluate as e
+          import numpy as np
+          with np.load('research/heg2d-rs50/final_state.npz',allow_pickle=False) as z:
+              u,c,p=[z[k] for k in ('uc','ec','p')]
+          x=np.random.default_rng(662891).random((24,26,2))
+          ref=[]
+          for a in x:
+              s,l=e.logpsi(a,u,c,p)
+              ref.append(l+1j*np.pi*(s<0))
+          np.savez('/tmp/qmbl-scores/configs.npz',x=x.reshape(24,52)*e.L,logpsi=np.array(ref))
+          PY
+          python /tmp/qmbl-verifier/op_verify.py logpsi-check --instance-file "$p/instance.json" --state "jax:$p/state_extended.py:build" --params "$p/final_state.npz" --configs /tmp/qmbl-scores/configs.npz | tee /tmp/qmbl-scores/logpsi-check.json
+      - name: Run official verifier at full HEG sample budget
+        run: |
+          p=research/heg2d-rs50
+          python /tmp/qmbl-verifier/op_verify.py score --instance-file "$p/instance.json" --state "jax:$p/state_extended.py:build" --params "$p/final_state.npz" --seed ${{ matrix.seed }} --min-samples 65536 --max-hours 0.45 --out "/tmp/qmbl-scores/score-${{ matrix.seed }}.json"
+          cat /tmp/qmbl-scores/score-*.json
+          python - <<'PY'
+          import glob,json
+          d=json.load(open(glob.glob('/tmp/qmbl-scores/score-*.json')[0]))
+          if not d['qualified']:
+              raise SystemExit('Verifier did not qualify this score; see gates and diagnostics in the uploaded artifact.')
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: official-verifier-cpu-smoke-scores
+          name: official-verifier-full-score-${{ matrix.seed }}
           path: /tmp/qmbl-scores/
