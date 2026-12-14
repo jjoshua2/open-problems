@@ -9,7 +9,7 @@
     981266
   ],
   "both_qualified": true,
-  "combined_method": "inverse variance weighted mean, computed from scorecards; not op-verify combine",
+  "combined_method": "unmodified official op-verify combine at verifier commit8462983568a1e942031f80d1514c51275f896991",
   "energy_per_electron": -0.01980250686060024,
   "sem_per_electron": 4.88275182185293e-07,
   "seed_agreement_z": 1.2172707448505506,
@@ -37,5 +37,6 @@
   },
   "physics_all_pass": true,
   "combined_verifier_wall_seconds": 982.842296757,
-  "maintainer_accepted": false
+  "maintainer_accepted": false,
+  "official_combine_verified": true
 }
