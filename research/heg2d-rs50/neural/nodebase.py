@@ -99,7 +99,7 @@ def kinetic_with_grad(x,u,c,p,bc):
   for i in range(N):
    for a in range(2):
     sg=1. if i<M else -1.;gj[2*i+a]+=2*(w*(im*cs[i]-re*ss[i])+ws*sg*(is_*cs[i]-rs*ss[i]))*G[k,a]
- delta,dJ,dl,v,h=bf.derivatives(x,bc);y+=delta;J+=dJ;ly+=dl
+ delta,dJ,dl,bfv,bfh=bf.derivatives(x,bc);y+=delta;J+=dJ;ly+=dl
  gy=np.zeros(2*N);H=np.zeros((2*N,2*N))
  for s in range(2):
   mat=np.ones((M,M));dmat=np.zeros((2,M,M));ddmat=np.zeros((2,2,M,M))
@@ -122,4 +122,4 @@ def kinetic_with_grad(x,u,c,p,bc):
        for k in range(M):v+=ddmat[a,b,i,k]*inv[k,i]
       H[ii,jj]=v
  gx=J.T@gy+gj;lap=np.sum(H*(J@J.T))+np.dot(gy,ly)+lj
- return -0.5*(lap+np.dot(gx,gx))/(L*L*N),0.5*np.dot(gx,gx)/(L*L*N),gx,bf.parameter_obs(v,h,gy)
+ return -0.5*(lap+np.dot(gx,gx))/(L*L*N),0.5*np.dot(gx,gx)/(L*L*N),gx,bf.parameter_obs(bfv,bfh,gy)
