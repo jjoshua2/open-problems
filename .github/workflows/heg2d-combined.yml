@@ -1,0 +1,47 @@
+name: HEG2D combined angular and joint test
+on:
+  push:
+    branches: [heg2d-rs50-angular]
+    paths: ['.github/workflows/heg2d-combined.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [170812, 170813, 170814, 170815, 170816, 170817]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r ../requirements.txt
+      - run: |
+          seed=${{ matrix.seed }}
+          if [ "$seed" = 170812 ]; then
+            python check_angular.py --combined | tee combined-check.json
+          fi
+          python combined.py "$seed"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: combined-${{ matrix.seed }}
+          if-no-files-found: error
+          path: |
+            research/heg2d-rs50/neural/paired_*.json
+            research/heg2d-rs50/neural/paired_*.npz
+            research/heg2d-rs50/neural/absolute_*.json
+            research/heg2d-rs50/neural/absolute_*.npz
+            research/heg2d-rs50/neural/combined-check.json

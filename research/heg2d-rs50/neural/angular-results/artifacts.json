@@ -1,0 +1,23 @@
+{
+  "run_id": 49416888189,
+  "artifacts": [
+    {
+      "id": 16821706477,
+      "name": "angle-327048",
+      "digest": "sha256:23139c69877bb2116b16656bd0d759e3301b8aaf2ce9a26ffdf9d86a7a1d735b",
+      "commit": "aec922cbb08847a4bb52d38746e99fdb3c310505"
+    },
+    {
+      "id": 16820237507,
+      "name": "angle-609183",
+      "digest": "sha256:cbbd72299cdd0d5523263d205ffb9082469ee46d8b4dfc065cf409e88ee7783e",
+      "commit": "aec922cbb08847a4bb52d38746e99fdb3c310505"
+    },
+    {
+      "id": 16819848284,
+      "name": "angular-state",
+      "digest": "sha256:74d60b61833d9b2d4876d2f235137ef74b0798f81029fa6dbd7a74a92bf8326b",
+      "commit": "aec922cbb08847a4bb52d38746e99fdb3c310505"
+    }
+  ]
+}

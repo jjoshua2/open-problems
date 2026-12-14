@@ -11,8 +11,10 @@ from state_angular import build
 from pathlib import Path
 
 fn = build(json.loads(Path("../instance.json").read_text()))
-state = joint.reference()
-with np.load("angular.npz",allow_pickle=False) as z:
+import sys
+combined = "--combined" in sys.argv
+state = joint.load("joint-results/joint.npz") if combined else joint.reference()
+with np.load("combined-results/combined.npz" if combined else "angular.npz",allow_pickle=False) as z:
     theta = z["theta"]
     for k in state:
         np.testing.assert_array_equal(state[k],z[k])
