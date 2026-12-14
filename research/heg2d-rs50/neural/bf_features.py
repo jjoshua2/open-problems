@@ -9,8 +9,8 @@ BETA=np.array([.35,1.,2.8])
 rng=np.random.default_rng(637881)
 W=rng.normal(0,.7/np.sqrt(D),(D,H-1)); B=rng.normal(0,.5,H-1)
 @njit(cache=True)
-def features(x):
- q=n.descriptors(x);v=np.zeros((N,C,2))
+def features_from_q(x,q):
+ v=np.zeros((N,C,2))
  for k in range(n.NP):
   i=n.I[k];j=n.J[k];ch=n.CH[k]//2;dx=x[i,0]-x[j,0];dy=x[i,1]-x[j,1]
   s=N*(np.sin(np.pi*dx)**2+np.sin(np.pi*dy)**2)/np.pi**2;ux=np.sin(2*np.pi*dx)/(2*np.pi);uy=np.sin(2*np.pi*dy)/(2*np.pi)
@@ -19,11 +19,21 @@ def features(x):
  h=np.ones((N,H));h[:,1:]=np.tanh(q@W+B)
  return v,h
 @njit(cache=True)
-def shift(x,c):
- v,h=features(x);g=h@c.T;out=np.zeros((N,2))
+def features(x):
+ return features_from_q(x,n.descriptors(x))
+@njit(cache=True)
+def displacement(v,h,c):
+ g=h@c.T
+ out=np.zeros((N,2))
  for i in range(N):
-  for z in range(C):out[i]+=g[i,z]*v[i,z]
+  for z in range(C):
+   for axis in range(2):
+    out[i,axis]+=g[i,z]*v[i,z,axis]
  return out
+@njit(cache=True)
+def shift(x,c):
+ v,h=features(x)
+ return displacement(v,h,c)
 @njit(cache=True)
 def derivatives(x,c):
  q=np.zeros((N,D));qj=np.zeros((N,D,A));ql=np.zeros((N,D));v=np.zeros((N,C,2));vj=np.zeros((N,C,2,A));vl=np.zeros((N,C,2))

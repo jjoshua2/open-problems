@@ -1,0 +1,75 @@
+name: HEG2D joint Jastrow and backflow optimization
+on:
+  push:
+    branches: [heg2d-rs50-joint]
+    paths: ['.github/workflows/heg2d-joint.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r ../requirements.txt
+      - run: python joint.py --check bf2_frozen.npz | tee initial-check.json
+      - run: python joint.py
+      - run: |
+          python joint.py --check joint.npz | tee joint-gradient.json
+          python check_backflow.py --state joint.npz | tee joint-energy.json
+          sha256sum joint.npz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-state
+          if-no-files-found: error
+          path: |
+            research/heg2d-rs50/neural/joint.npz
+            research/heg2d-rs50/neural/joint*.json
+            research/heg2d-rs50/neural/initial-check.json
+  evaluate:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        measurement: [paired-371142, paired-486819, direct-626152]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          name: joint-state
+          path: research/heg2d-rs50/neural
+      - run: python -m pip install -r ../requirements.txt
+      - run: |
+          sha256sum joint.npz
+          case "${{ matrix.measurement }}" in
+            paired-371142) python joint_bridge.py --seed 371142 ;;
+            paired-486819) python joint_bridge.py --seed 486819 ;;
+            direct-626152) python train_backflow.py --eval --init joint.npz --seed 626152 --chains 40 --samples 768 --burn 16000 --thin 30 --out direct ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.measurement }}
+          if-no-files-found: error
+          path: |
+            research/heg2d-rs50/neural/paired_*.json
+            research/heg2d-rs50/neural/paired_*.npz
+            research/heg2d-rs50/neural/direct.json
+            research/heg2d-rs50/neural/direct_samples.npz

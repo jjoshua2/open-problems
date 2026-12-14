@@ -31,7 +31,7 @@ def poly(c,t):
  for i in range(len(c)-1,-1,-1):v=v*t+c[i]
  return (t-1.)**3*v
 @njit(cache=True)
-def logpsi(x,uc,ec,p,bc):
+def original_terms(x,uc,ec,p):
  y=x.copy();J=0.
  for i in range(N):
   for j in range(i):
@@ -39,12 +39,14 @@ def logpsi(x,uc,ec,p,bc):
    t=2*np.sqrt(dx*dx+dy*dy);s=int((i<M)!=(j<M));u=poly(uc[s],t);e=poly(ec[s],t);J+=u
    y[i,0]+=e*dx;y[j,0]-=e*dx;y[i,1]+=e*dy;y[j,1]-=e*dy
  J+=0.5*p[16]*np.sum((y-x)**2)
- y+=bf.shift(x,bc)
  for k in range(len(G)):
   re=0.;im=0.;rs=0.;is_=0.
   for i in range(N):
    ph=x[i,0]*G[k,0]+x[i,1]*G[k,1];co=np.cos(ph);si=np.sin(ph);re+=co;im+=si;sg=1. if i<M else -1.;rs+=sg*co;is_+=sg*si
   J+=p[SH[k]]*(re*re+im*im-N)+p[8+SH[k]]*(rs*rs+is_*is_-N)
+ return y,J
+@njit(cache=True)
+def slater(y,J):
  sign=1.
  for s in range(2):
   mat=np.ones((M,M))
@@ -53,6 +55,10 @@ def logpsi(x,uc,ec,p,bc):
     ph=y[s*M+i,0]*K[k,0]+y[s*M+i,1]*K[k,1];mat[i,k+1]=np.cos(ph);mat[i,k+7]=np.sin(ph)
   sg,l=np.linalg.slogdet(mat);sign*=sg;J+=l
  return sign,J
+@njit(cache=True)
+def logpsi(x,uc,ec,p,bc):
+ y,J=original_terms(x,uc,ec,p)
+ return slater(y+bf.shift(x,bc),J)
 @njit(cache=True)
 def potential(x):
  v=CONST

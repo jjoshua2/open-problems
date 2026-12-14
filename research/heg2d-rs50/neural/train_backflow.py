@@ -7,14 +7,19 @@ import numpy as np
 from numba import njit,prange
 import argparse,json,time
 @njit(cache=True)
-def logamp(x,u,c,p,w,bb,a,bc):return nb.logpsi(x,u,c,p,bc)[1]+nn.correction(x,w,bb,a)
+def logamp(x,u,c,p,w,bb,a,bc):
+ y,j=nb.original_terms(x,u,c,p)
+ q=nn.descriptors(x)
+ v,h=bf.features_from_q(x,q)
+ return nb.slater(y+bf.displacement(v,h,bc),j)[1]+np.sum(np.tanh(q@w+bb)@a)
 @njit(cache=True)
-def energy_obs(x,u,c,p,w,bb,a,bc):
- t,_,g,o=nb.kinetic_with_grad(x,u,c,p,bc);gg,ll,_=nn.corr_derivs(x,w,bb,a)
+def energy_obs(x,u,c,p,w,bb,a,bc,joint=False):
+ t,_,g,o=nb.kinetic_with_grad(x,u,c,p,bc);gg,ll,neural_obs=nn.corr_derivs(x,w,bb,a)
+ if joint:o=np.concatenate((o,neural_obs))
  return t+b.potential(x)/(b.L*b.N)-(ll+2*np.dot(g,gg)+np.dot(gg,gg))/(2*b.L*b.L*b.N),o
 @njit(cache=True,parallel=True)
-def sample(seeds,starts,u,c,p,w,bb,a,bc,burn,n,thin,step,adapt):
- E=np.empty((len(seeds),n));O=np.empty((len(seeds),n,bf.C*bf.H));acc=np.empty(len(seeds));ends=starts.copy();steps=np.empty(len(seeds))
+def sample(seeds,starts,u,c,p,w,bb,a,bc,burn,n,thin,step,adapt,joint=False):
+ E=np.empty((len(seeds),n));O=np.empty((len(seeds),n,bf.C*bf.H+((nn.D+2)*len(a) if joint else 0)));acc=np.empty(len(seeds));ends=starts.copy();steps=np.empty(len(seeds))
  for ch in prange(len(seeds)):
   np.random.seed(seeds[ch]);x=starts[ch].copy();l=logamp(x,u,c,p,w,bb,a,bc);ok=0;burnok=0;delta=step
   for k in range(burn+n*thin):
@@ -25,7 +30,7 @@ def sample(seeds,starts,u,c,p,w,bb,a,bc,burn,n,thin,step,adapt):
     else:ok+=1
    if adapt and k<burn and (k+1)%200==0:delta*=np.exp(.25*(burnok/200-.5));burnok=0
    if k>=burn and (k-burn)%thin==0:
-    j=(k-burn)//thin;E[ch,j],O[ch,j]=energy_obs(x,u,c,p,w,bb,a,bc)
+    j=(k-burn)//thin;E[ch,j],O[ch,j]=energy_obs(x,u,c,p,w,bb,a,bc,joint)
   ends[ch]=x;acc[ch]=ok/(n*thin);steps[ch]=delta
  return E,O,acc,ends,steps
 
