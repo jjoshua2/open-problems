@@ -28,9 +28,10 @@ def mix(x, old, new, offset):
 
 
 @njit(cache=True, parallel=True)
-def sample(seeds, starts, old, new, offset, burn, ns, thin):
+def sample(seeds, starts, old, new, offset, burn, ns, thin, swaps=False):
     values = np.empty((len(seeds), ns, 3))
     acc = np.zeros(len(seeds))
+    swapped = np.zeros(len(seeds))
     for ch in prange(len(seeds)):
         np.random.seed(seeds[ch])
         x = starts[ch].copy()
@@ -48,19 +49,32 @@ def sample(seeds, starts, old, new, offset, burn, ns, thin):
             if k < burn and (k+1)%200 == 0:
                 step *= np.exp(.25*(warm/200-.5))
                 warm = 0
+            if swaps and (k+1)%8 == 0:
+                # Extra symmetric proposal on the fixed 13+13 spin sector.
+                # Uniform opposite-spin pairs and an involution give q(x,y)=q(y,x).
+                i, j = np.random.randint(13), 13+np.random.randint(13)
+                z = x.copy()
+                z[i] = x[j]
+                z[j] = x[i]
+                trial, fraction = mix(z, old, new, offset)
+                if np.log(np.random.random()) < trial-logq:
+                    x, logq, frac = z, trial, fraction
+                    if k >= burn:
+                        swapped[ch] += 1
             if k >= burn and (k-burn+1)%thin == 0:
                 idx = (k-burn)//thin
                 values[ch,idx,0] = tr.energy_obs(x,*old)[0]
                 values[ch,idx,1] = tr.energy_obs(x,*new)[0]
                 values[ch,idx,2] = frac
         acc[ch] = accepted/(ns*thin)
-    return values, acc
+    return values, acc, swapped
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", type=int, required=True)
     parser.add_argument("--issue12", action="store_true")
+    parser.add_argument('--swaps', action='store_true')
     args = parser.parse_args()
     start = time.monotonic()
     old = tuple(joint.reference().values())
@@ -91,12 +105,15 @@ if __name__ == "__main__":
         np.testing.assert_allclose(mix(x,old,new,offset), [ref,np.exp(a-ref)], atol=1e-10,rtol=0)
     rng = np.random.default_rng(args.seed)
     chains, ns, burn, thin = 32, 512, 16000, 26
-    v, acc = sample(rng.integers(1,2**31-1,chains), rng.random((chains,26,2)),
-                    old, new, offset, burn, ns, thin)
+    v, acc, swapped = sample(rng.integers(1,2**31-1,chains), rng.random((chains,26,2)),
+                    old, new, offset, burn, ns, thin, args.swaps)
     r = bridge.report(v)
     r.update(seed=args.seed, chains=chains, samples=ns, burn=burn, thin=thin,
              reference_sha256=ref_hash, candidate_sha256=info["sha256"],
              offset=offset, acceptance=float(acc.mean()), wall_seconds=time.monotonic()-start)
+    if args.swaps:
+        count = (burn+ns*thin)//8-burn//8
+        r.update(swap_every=8, swap_acceptance=float(swapped.mean()/count))
     out = f"paired_{args.seed}"
     Path(out+".json").write_text(json.dumps(r,indent=2,allow_nan=False)+"\n")
     np.savez_compressed(out+".npz", values=v, acceptance=acc)
