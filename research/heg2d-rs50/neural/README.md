@@ -1,6 +1,6 @@
 # Neural Jastrow residual experiment — HEG2D rs=50
 
-This branch is an experimental extension of the frozen, entrant-side verifier-qualified 49-parameter state at commit b0f80c4f55128d35eff73a30f67d0d1f332e3238. It does not replace the original submission. A shared 12-input, 64-hidden-unit tanh network is summed over electrons and added to log|psi|; 896 trainable neural parameters (945 including 49 frozen base parameters). Inputs are six smooth periodic radial-density features for each of parallel and antiparallel spin. The positive multiplicative residual preserves the base nodal surface, same-spin antisymmetry, periodicity and cusp slopes. Initially all output weights are zero. The SR optimizer first trains the readout, then all network weights, using analytic parameter and coordinate derivatives. The base stays frozen.
+This branch is an experimental extension of the frozen, entrant-side verifier-qualified 49-parameter state at commit b0f80c4f55128d35eff73a30f67d0d1f332e3238. It does not replace the original submission. A shared 12-input, 64-hidden-unit tanh network is summed over electrons and added to log|psi|; 896 trainable neural parameters (945 including 49 frozen base parameters). Inputs are six smooth periodic radial-density features for each of parallel and antiparallel spin. The positive multiplicative residual preserves the base nodal surface, same-spin antisymmetry, periodicity, and the fixed pair-Jastrow cusp coefficients. This does not establish an exact cusp condition for the complete backflow wave function. Initially all output weights are zero. The SR optimizer first trains the readout, then all network weights, using analytic parameter and coordinate derivatives. The base stays frozen.
 
 ## Reproduction
 
@@ -17,15 +17,15 @@ The original first averaging operation also averaged identical frozen baseline a
 
 ## First pilot
 
-24 measured batches of 3072 configurations each, 120.19 s wall time including compilation. A preselected final-eight checkpoint average was tested on 25,600 fresh configurations drawn from the frozen base, using self-normalized importance weights to evaluate the candidate on those same samples. Relative energy candidate minus base: -7.436590389008069e-7 +/- 1.4266913471092124e-7 Ha/electron. Weight ESS fraction 0.9929965910944122 (does not account for serial correlation; the energy difference SEM does). This is a paired local comparison, not a QMBL score. Absolute candidate energy -0.019802280841033037 +/- 1.163131018454382e-6, same-sample baseline -0.019801537181994136 +/- 1.1693258117359703e-6.
+24 measured batches of 3072 configurations each, 120.19 s wall time including compilation. A final-eight checkpoint average was tested on 25,600 fresh configurations drawn from the frozen base, using self-normalized importance weights to evaluate the candidate on those same samples. Relative energy candidate minus base: -7.436590389008069e-7 +/- 1.4266913471092124e-7 Ha/electron. Weight ESS fraction 0.9929965910944122 (does not account for serial correlation; the energy difference SEM does). This is a paired local comparison, not a QMBL score. Absolute candidate energy -0.019802280841033037 +/- 1.163131018454382e-6, same-sample baseline -0.019801537181994136 +/- 1.1693258117359703e-6.
 
-Local JAX derivative checks passed on four random configurations with a nonzero random readout: max Laplacian difference 7.67e-11 in unit-cell coordinates, max logpsi difference 1.24e-12, exact signs for same-spin exchange and periodic translation. No official qualification claimed for the neural candidate.
+Local JAX derivative checks passed on four random configurations with a nonzero random readout: max Laplacian difference 7.67e-11 in unit-cell coordinates, max logpsi difference 1.24e-12, exact signs for same-spin exchange and periodic translation. No official qualification was claimed at the pilot stage; completed verification is recorded below.
 
 ## Refined candidate (frozen checkpoint)
 
 24 further batches of 8192 configurations, 209.32 s wall time. Averaged checkpoints 16–23 of the refinement, kept the original base arrays exactly, and rounded neural parameters to float32 then stored them as float64 (maximum absolute rounding change 5.70e-8). The exact checkpoint is `refine_frozen.npz`, SHA256 b904823ed752ad879100fee12b8fe8d12892edb3d2257fb0843af34793a40236.
 
-Independent paired comparison, seed 982720, 48 chains × 768 samples, 16,000 burn-in and thin 30: energy reduction -1.7688322509375187e-6 ± 2.1883993202990176e-7 Ha/electron relative to the frozen base (8.08 SEM), importance-weight ESS fraction 0.97829. Direct sampling of the neural state, seed 558201, 48 chains × 1024 samples with identical burn/thinning: -0.019801623501300398 ± 8.502167368890221e-7 Ha/electron. Both evaluation errors account for chain/block correlation. The paired and direct measurements are consistent; they are not yet official QMBL-qualified results. The trained candidate also passed local JAX/analytic derivative, sign, and periodicity checks.
+Independent paired comparison, seed 982720, 48 chains × 768 samples, 16,000 burn-in and thin 30: energy reduction -1.7688322509375187e-6 ± 2.1883993202990176e-7 Ha/electron relative to the frozen base (8.08 SEM), importance-weight ESS fraction 0.97829. Direct sampling of the neural state, seed 558201, 48 chains × 1024 samples with identical burn/thinning: -0.019801623501300398 ± 8.502167368890221e-7 Ha/electron. Both evaluation errors account for chain/block correlation. The paired and direct measurements are consistent. They are local measurements; the later official-software scorecards for the same frozen state are recorded below. The trained candidate also passed local JAX/analytic derivative, sign, and periodicity checks.
 
 ```sh
 python paired_eval.py --state refine_frozen.npz --seed 982720 --chains 48 --samples 768 --out paired2
@@ -34,3 +34,18 @@ python check_neural.py --state refine_frozen.npz
 ```
 
 The 49-parameter baseline remains unchanged. The neural residual cannot change its nodal surface; a sensible next hypothesis is an equivariant neural backflow or multideterminant correction. All training and these measurements used the four-CPU container allocation, no GPU. Total optimizer wall time 329.51 s, paired scoring 61.88 s, direct scoring 85.74 s; other checks additional. See `experiment-results.json`.
+
+## Completed official neural verification (2026-12-14)
+
+Both fresh seeds in [run 49389132411](https://github.com/jjoshua2/open-problems/actions/runs/49389132411) qualified using unmodified verifier v1.11, commit `8462983568a1e942031f80d1514c51275f896991`, with 65,536 samples each. The checkpoint was unchanged and its checksum passed. The verifier independently computes the Ewald potential and kinetic energy from the JAX wave function.
+
+| Seed | Energy (Ha/electron) | SEM | Status |
+| --- | ---: | ---: | --- |
+| 981265 | -0.019801919345588562 | 6.865588906784743e-7 | qualified, warnings |
+| 981266 | -0.019803108151599334 | 6.945614305233565e-7 | qualified, warnings |
+
+Inverse-variance combination: **-0.01980250686060024 ± 4.88275182185293e-7 Ha/electron**. Seed difference: 1.2173 combined SEM. This is 0.7300% below the listed Tanatar–Ceperley VMC comparison value; it is not a claim about an exact ground-state energy or the best contemporary method. The combination is arithmetic from the scorecards, not a separate invocation of `op-verify combine`.
+
+All physics gates and both logpsi parity tests passed. Statistical warnings remain: maximum split R-hat 1.02488 and 1.01709; seed 981265 has a tail-index warning at 2.64298. Both are nevertheless explicitly `qualified: true`, with no failing gates. Raw scorecards, parity checks, and summary are in [verification/neural](verification/neural). Total reported scorer wall time: 982.84 CPU seconds (elapsed, not CPU core-seconds). These are entrant-run official-software checks; maintainer acceptance is pending.
+
+The original 49-parameter state is submitted separately in [upstream issue #12](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/12). Its state, results, and historical attribution remain intact. Backflow follow-up: [BACKFLOW.md](BACKFLOW.md).

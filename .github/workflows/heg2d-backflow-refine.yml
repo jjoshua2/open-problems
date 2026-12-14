@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+defaults:
+  run:
+    shell: bash
 jobs:
   train:
     runs-on: ubuntu-latest
@@ -46,3 +49,4 @@ jobs:
             research/heg2d-rs50/neural/bf2_avg.npz
             research/heg2d-rs50/neural/bf2_bridge.npz
             research/heg2d-rs50/neural/backflow-check.log
+

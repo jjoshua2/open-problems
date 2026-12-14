@@ -23,3 +23,22 @@ Candidate minus neural Jastrow: -3.2001689107344355e-7 ± 6.602083617363033e-8 H
 Analytic energy and parameter derivatives checked on three configurations with a nonzero random readout: max energy difference 5.66e-16 Ha/electron, max parameter gradient difference 3.30e-12, and sign, exchange, periodicity, and zero-residual tests passed. The local paired comparison took 103.55 seconds. No GPU. Earlier neural candidate official verifier results tracked separately.
 
 Next: independent direct sampling and higher-statistics refinement, with a preselected average and fresh-seed comparison; retain original if the improvement does not replicate.
+
+## Higher-statistics refinement (2026-12-14)
+
+[Run 49391063228](https://github.com/jjoshua2/open-problems/actions/runs/49391063228) completed with training seed 558313, 24 batches of 32 chains × 256 configurations, for 196,608 sampled training configurations. The workflow specified averaging checkpoints 16–23 before evaluating a fresh seed. These checkpoints are saved before updates, so they represent 16–23 completed refinement updates; the final computed update 24 was discarded. Training wall time 336.81s.
+
+The resulting exact checkpoint is `bf2_frozen.npz` (SHA-256 `ce013157bf7b523e5354bb45b78eab25e1cb0f749b561ecf454428c4778caf30`), copied byte-for-byte from the workflow artifact. The six base arrays match `refine_frozen.npz` exactly. It has 999 fitted parameters in total: 49 original, 896 neural Jastrow, 54 new backflow coefficients. The 104 fixed random feature constants are not counted as fitted parameters. Exact coefficients and provenance are in [refinement/checkpoint.json](refinement/checkpoint.json).
+
+Fresh bridge-mixture evaluation, seed 778924, 48 × 768 configurations:
+
+- Candidate minus frozen neural Jastrow: **-1.0851653847662734e-6 ±1.8336760661007424e-7 Ha/electron** (5.92 estimated SEM).
+- Candidate absolute energy: -0.019802879570999084 ±9.453653208926626e-7 Ha/electron.
+- Reference absolute energy: -0.019801794405614317 ±9.783699977112696e-7 Ha/electron.
+- Weight overlap ESS fractions: 0.99736 and 0.99543. These describe importance-weight overlap only; they are not autocorrelation-adjusted sample counts. The reported SEM includes chain and time-block estimates.
+
+Independent direct candidate sampling, seed 662707, 48 × 1024 configurations: **-0.019803177829001664 ±7.816289873779722e-7 Ha/electron**. First- and second-half means are retained in the raw JSON. The bridge and direct estimates are consistent. No energy samples were clipped for either measurement.
+
+The final-state analytic/JAX derivative check passed all three configurations: maximum energy difference 5.62e-16 Ha/electron, parameter-gradient difference 6.99e-12, and sign/exchange/periodicity/zero-residual checks all passed. Training and both check logs are retained in [refinement](refinement). This validation compares implementations and symmetries; it is not an official score or proof of an exact cusp condition.
+
+The next frozen-state official verifier seeds are 821101 and 821102, with 65,536 samples each. The trained state will not be changed using their results. Until those independent official checks finish, this refined backflow state is an experimental improvement rather than an officially qualified score.

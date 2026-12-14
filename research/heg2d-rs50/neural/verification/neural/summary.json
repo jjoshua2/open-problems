@@ -1,0 +1,41 @@
+{
+  "instance_id": "HEG2D/square_26_P_13_13_50",
+  "checkpoint_sha256": "b904823ed752ad879100fee12b8fe8d12892edb3d2257fb0843af34793a40236",
+  "checkpoint_code_commit": "6692197e57a06bdf5a9e8d2d3338137eb6468130",
+  "verifier_commit": "8462983568a1e942031f80d1514c51275f896991",
+  "workflow_run": 49389132411,
+  "seeds": [
+    981265,
+    981266
+  ],
+  "both_qualified": true,
+  "combined_method": "inverse variance weighted mean, computed from scorecards; not op-verify combine",
+  "energy_per_electron": -0.01980250686060024,
+  "sem_per_electron": 4.88275182185293e-07,
+  "seed_agreement_z": 1.2172707448505506,
+  "percent_below_listed_vmc_baseline": 0.7299804700149649,
+  "statistical_warnings": {
+    "981265": [
+      {
+        "name": "rhat",
+        "status": "warn",
+        "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0249"
+      },
+      {
+        "name": "tails",
+        "status": "warn",
+        "detail": "Hill tail index 2.64 (sqrt-n 3.38, 0.1% 2.64)"
+      }
+    ],
+    "981266": [
+      {
+        "name": "rhat",
+        "status": "warn",
+        "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0171"
+      }
+    ]
+  },
+  "physics_all_pass": true,
+  "combined_verifier_wall_seconds": 982.842296757,
+  "maintainer_accepted": false
+}
