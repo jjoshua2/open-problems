@@ -6,9 +6,9 @@ from pathlib import Path
 import numpy as np
 
 
-def analyze(kind, seeds):
+def analyze(kind, seeds, checkpoint=None):
     is_joint = kind == "joint"
-    state = Path(kind + ".npz")
+    state = Path(checkpoint or (kind + ".npz"))
     digest = hashlib.sha256(state.read_bytes()).hexdigest()
     prefix = "paired_" if is_joint else "angle_"
     rng = np.random.default_rng(327921)

@@ -83,7 +83,7 @@ def sample(seeds, starts, old, new, offset, burn, ns, thin, theta, direct):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("seed",type=int,choices=(170812,170813,170814,170815,170816,170817))
+    parser.add_argument("seed",type=int,choices=(170812,170813,170814,170815,170816,170817,271201,271202,271203,271204))
     seed = parser.parse_args().seed
     start = time.monotonic()
     path = Path("combined-results/combined.npz")
@@ -96,6 +96,11 @@ if __name__ == "__main__":
         theta = z["theta"]
     with np.load("angular-results/angular.npz",allow_pickle=False) as z:
         np.testing.assert_array_equal(z["theta"],theta)
+    matched = seed >= 271201
+    if seed in (271201,271202):
+        # Control for matched absolute energy runs. Remove only the angular factor.
+        theta = np.zeros_like(theta)
+        sha = hashlib.sha256(Path("joint-results/joint.npz").read_bytes()).hexdigest()
     new = tuple(state.values())
     old = new
     direct = seed >= 170816
@@ -117,6 +122,8 @@ if __name__ == "__main__":
         np.testing.assert_allclose(mix(x,old,new,offset,theta,direct),expected,rtol=0,atol=1e-9)
     rng = np.random.default_rng(seed)
     chains, ns = (40,768) if direct else (32,512)
+    if matched:
+        chains, ns = 48, 1024
     burn, thin = 16000, 26
     v,acc,swapped = sample(rng.integers(1,2**31-1,chains),rng.random((chains,26,2)),
                            old,new,offset,burn,ns,thin,theta,direct)

@@ -1,0 +1,32 @@
+{
+  "baseline": -0.019802810009370633,
+  "candidate": -0.01980317785599357,
+  "delta": -3.6784662293606885e-07,
+  "delta_sem": 1.4522629451532443e-07,
+  "delta_blocks": {
+    "10": 1.1587212242463093e-07,
+    "20": 1.1891159987005521e-07,
+    "50": 1.2266432548200148e-07,
+    "100": 1.2479805870374756e-07,
+    "200": 1.4522629451532443e-07
+  },
+  "delta_chain_sem": 1.331765332120368e-07,
+  "baseline_sem": 1.1788924797040256e-06,
+  "candidate_sem": 1.1726643397750247e-06,
+  "weight_ess_base": 0.9959544003955515,
+  "weight_ess_candidate": 0.9972425490553457,
+  "mixture_fraction": 0.45207066590557554,
+  "finite": true,
+  "reference_sha256": "2d87c51bf610618c940ff748ccacc09cfc3ef683b0cf83087d2190f7f27adf19",
+  "offset": 0.0,
+  "seed": 170813,
+  "chains": 32,
+  "samples": 512,
+  "burn": 16000,
+  "thin": 26,
+  "swap_every": 8,
+  "candidate_sha256": "a0b1bf33f0b049824dd4ea8e73de718b4044a2156d598925d04bd7fc83a24ac1",
+  "acceptance": 0.4973426231971154,
+  "swap_acceptance": 0.2663386418269231,
+  "wall_seconds": 117.60361328299999
+}
