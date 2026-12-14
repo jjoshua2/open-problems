@@ -41,7 +41,7 @@ Independent direct candidate sampling, seed 662707, 48 × 1024 configurations: *
 
 The final-state analytic/JAX derivative check passed all three configurations: maximum energy difference 5.62e-16 Ha/electron, parameter-gradient difference 6.99e-12, and sign/exchange/periodicity/zero-residual checks all passed. Training and both check logs are retained in [refinement](refinement). This validation compares implementations and symmetries; it is not an official score or proof of an exact cusp condition.
 
-The next frozen-state official verifier seeds are 821101 and 821102, with 65,536 samples each. The trained state will not be changed using their results. Until those independent official checks finish, this refined backflow state is an experimental improvement rather than an officially qualified score.
+The next frozen-state official verifier seeds are 821101 and 821102, with 65,536 samples each. The trained state will not be changed using their results. Both measurements subsequently completed and qualified; their results are recorded below.
 
 ## Independent implementation and statistical review
 
@@ -54,3 +54,28 @@ The raw bridge arrays are preserved in [refinement/bf2_bridge.npz](refinement/bf
 ```sh
 python review/audit_statistics.py --bridge refinement/bf2_bridge.npz --bridge-report refinement/bf2_bridge.json --direct refinement/bf2_direct.json --neural-scores verification/neural/score-981265.json verification/neural/score-981266.json --out statistics-review.json
 ```
+
+## Completed frozen-state official verification
+
+Both fresh seeds in [run 49409445266](https://github.com/jjoshua2/open-problems/actions/runs/49409445266) qualified using unmodified verifier revision `8462983568a1e942031f80d1514c51275f896991`. Each used 65,536 samples. The frozen checkpoint checksum, analytic derivative checks, official logpsi parity, and all physics gates passed. The adapter supplies only the wave function; the verifier independently constructs the local energy and samples the state.
+
+| Seed | Energy (Ha/electron) | SEM | Status |
+| --- | ---: | ---: | --- |
+| 821101 | -0.019801925272232308 | 6.7417553876109863e-07 | warn; qualified |
+| 821102 | -0.019802718885233446 | 6.7187437227348118e-07 | warn; qualified |
+
+The unmodified official `op-verify combine` command returned **`verified: true`**, with no problems and cross-seed disagreement **0.83380 combined SEM**. Its combined energy is **-0.019802323435465858 ± 4.7589842363634892e-07 Ha/electron**, 0.72905% below the listed Tanatar–Ceperley VMC comparison value. The raw combiner reports `new_record: true` against that listed value. This is an entrant-side software result; maintainer review, independent measurement and leaderboard acceptance remain pending. It is not an exact-ground-state claim.
+
+Retained statistical warnings:
+
+- Seed 821101: rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0199; tails: Hill tail index 2.95 (sqrt-n 3.76, 0.1% 2.95).
+- Seed 821102: rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0197; modes: high-log|psi| chains 0.008 at +1.07, weight 0.066.
+
+Raw `score-*.json`, `logpsi-check-*.json`, `analytic-check-*.json`, `combined-official.json` and `summary.json` are in [verification/backflow](verification/backflow). The submitted own measurement remains the direct VMC value from 49,152 samples; verifier values are reported separately. `refinement/checkpoint.json` preserves the snapshot made before scoring, so its historical pending field does not describe the completed status recorded here.
+
+Aggregate scorer wall time was 1479.41 seconds across the two CPU jobs, additional to the other recorded costs. The jobs ran concurrently; this sum is neither elapsed end-to-end time nor CPU core-seconds.
+
+
+### What the comparison resolves
+
+The backflow and neural Jastrow official combined scores differ by 1.8342513438338037e-07 ± 6.8182986379128546e-07 Ha/electron (backflow minus neural), only 0.269 combined SEM. Their absolute measurements therefore do not resolve a backflow advantage. The separate paired bridge estimate supports a small improvement, with its auxiliary mixing caveat retained. The backflow checkpoint and submission choice were frozen before these official scores; no checkpoint was selected using the lower of the two noisy absolute estimates.

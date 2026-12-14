@@ -1,0 +1,18 @@
+{
+  "verifier_commit": "8462983568a1e942031f80d1514c51275f896991",
+  "source_blobs_verified_before_execution": {
+    "op_verify.py": "ebc60467e1351735c19055f8cda4c0328314b153",
+    "qrec_verify/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "qrec_verify/instance.py": "ff889a9c81239a716a782a79ce7d6b53fa37974c",
+    "qrec_verify/score.py": "7c0a467939e474f2b5f6fa5fbd5e3adc54557053",
+    "qrec_verify/external.py": "671c51d5905a8608fc43ce46195d2fec53f9e9ab",
+    "qrec_verify/continuum.py": "0c9e865bae9bb2e9936e19b358319c5ff0664eb8",
+    "qrec_verify/hamiltonians.py": "0966bfdfa8f6ec945618d6fc28017cb813680483",
+    "qrec_verify/measure.py": "f1a0b43b7aeedab24684787547ccba9573441731",
+    "qrec_verify/stats.py": "2892df64a028f06f58be44edfbe88f59b19587ac"
+  },
+  "command": "python op_verify.py combine --instance-file instance.json score-821101.json score-821102.json --out combined-official.json",
+  "exit_code": 0,
+  "sampling_performed": false,
+  "instance_git_blob": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+}
