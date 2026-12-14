@@ -1,4 +1,16 @@
-# Neural Jastrow residual experiment — HEG2D rs=50
+# Neural correlations and backflow for HEG2D at rs = 50
+
+## CPU follow-up experiments
+
+Two frozen candidates improved on the original issue 12 state in paired tests on the 26-electron square cell. The joint fit lowered energy by **2.93 ± 0.29** and the combined fit by **3.09 ± 0.36** microhartree per electron relative to that state. Neither number is a new leaderboard score. The smaller difference between candidates remains uncertain in independent absolute measurements.
+
+- [Joint optimization](joint-results) covers the 950-parameter update, comparison with the original checkpoint and spin-exchange sampler.
+- [Angular correction](angular-results) covers the 21-coefficient fit, its alternative energy estimator and slow mixing of the original weights.
+- [Combined model](combined-results) covers the paired evaluations, discrepant initial direct runs and the larger matched comparison.
+
+Run `python replay_followup.py` from this directory with NumPy and SciPy installed to check five checkpoint digests, verify which arrays were frozen and reproduce six statistical summaries from the saved observations. This offline check does not run training or the external verifier.
+
+## Earlier neural experiment
 
 This branch is an experimental extension of the frozen, entrant-side verifier-qualified 49-parameter state at commit b0f80c4f55128d35eff73a30f67d0d1f332e3238. It does not replace the original submission. A shared 12-input, 64-hidden-unit tanh network is summed over electrons and added to log|psi|; 896 trainable neural parameters (945 including 49 frozen base parameters). Inputs are six smooth periodic radial-density features for each of parallel and antiparallel spin. The positive multiplicative residual preserves the base nodal surface, same-spin antisymmetry, periodicity, and the fixed pair-Jastrow cusp coefficients. This does not establish an exact cusp condition for the complete backflow wave function. Initially all output weights are zero. The SR optimizer first trains the readout, then all network weights, using analytic parameter and coordinate derivatives. The base stays frozen.
 
