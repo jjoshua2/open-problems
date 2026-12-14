@@ -1,3 +1,4 @@
+Direct VMC measurement, seed 662707, 48 chains x 1024 samples, burn 16000, thin 30
 [
   {
     "mean": -0.019803177829001664,
@@ -71,3 +72,21 @@
     "elapsed": 135.83753986600004
   }
 ]
+
+op_verify.py logpsi-check from verification job 821101
+{
+ "n": 24,
+ "max_abs_dlog_abs": 9.237055564881302e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+op_verify.py logpsi-check from verification job 821102
+{
+ "n": 24,
+ "max_abs_dlog_abs": 9.237055564881302e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
