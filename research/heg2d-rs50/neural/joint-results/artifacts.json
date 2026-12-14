@@ -1,0 +1,29 @@
+{
+  "run_id": 49416034933,
+  "artifacts": [
+    {
+      "id": 16821425265,
+      "name": "joint-state",
+      "digest": "sha256:c53edfec693a1bb7709fc5189182f1b2df699528df7551daf78d22dcf1b96f20",
+      "commit": "c8749caeb679dd6945e60e1c894eb8b4780e4c03"
+    },
+    {
+      "id": 16821146643,
+      "name": "paired-486819",
+      "digest": "sha256:95ff8805735414f1fb6483a5b12b6808d394eeb17acb444d67dbe0a839c5d171",
+      "commit": "c8749caeb679dd6945e60e1c894eb8b4780e4c03"
+    },
+    {
+      "id": 16820971284,
+      "name": "direct-626152",
+      "digest": "sha256:0ffb5e1f5b2b6182698cb61e4b021422e253692308fd5673bbe89adec669c7d7",
+      "commit": "c8749caeb679dd6945e60e1c894eb8b4780e4c03"
+    },
+    {
+      "id": 16820891375,
+      "name": "paired-371142",
+      "digest": "sha256:f8e76e09030452700afa8fb70bedc5db9a62473235de9ddc19ae80b588ad035d",
+      "commit": "c8749caeb679dd6945e60e1c894eb8b4780e4c03"
+    }
+  ]
+}

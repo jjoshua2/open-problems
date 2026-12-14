@@ -60,6 +60,7 @@ def sample(seeds, starts, old, new, offset, burn, ns, thin):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", type=int, required=True)
+    parser.add_argument("--issue12", action="store_true")
     args = parser.parse_args()
     start = time.monotonic()
     old = tuple(joint.reference().values())
@@ -69,6 +70,21 @@ if __name__ == "__main__":
     for i in range(3):
         np.testing.assert_array_equal(old[i], new[i])
     offset = info["offset"]
+    ref_hash = joint.HASH
+    if args.issue12:
+        original = Path("../final_state.npz")
+        ref_hash = hashlib.sha256(original.read_bytes()).hexdigest()
+        assert ref_hash == "e54c86b7f95df5b13ae3a25e98d52cc5d0ab1fdf6552fa5c346527640e19a390"
+        with np.load(original, allow_pickle=False) as z:
+            for i, name in enumerate(joint.ORDER[:3]):
+                np.testing.assert_array_equal(old[i], z[name])
+        # The two additive neural corrections vanish exactly at zero readout.
+        old = (*old[:5], np.zeros_like(old[5]), np.zeros_like(old[6]))
+        # Obtain a fixed log normalization from separate pilot chains.
+        rng = np.random.default_rng(536023)
+        _, _, _, ends, _ = tr.sample(rng.integers(1,2**31-1,8), rng.random((8,26,2)),
+                                     *new, 6000, 1, 26, .0064, True)
+        offset = float(np.median([tr.logamp(y,*new)-tr.logamp(y,*old) for y in ends]))
     for x in np.random.default_rng(17118).random((3,26,2)):
         a, b = 2*tr.logamp(x,*old), 2*(tr.logamp(x,*new)-offset)
         ref = np.logaddexp(a,b)
@@ -79,7 +95,7 @@ if __name__ == "__main__":
                     old, new, offset, burn, ns, thin)
     r = bridge.report(v)
     r.update(seed=args.seed, chains=chains, samples=ns, burn=burn, thin=thin,
-             reference_sha256=joint.HASH, candidate_sha256=info["sha256"],
+             reference_sha256=ref_hash, candidate_sha256=info["sha256"],
              offset=offset, acceptance=float(acc.mean()), wall_seconds=time.monotonic()-start)
     out = f"paired_{args.seed}"
     Path(out+".json").write_text(json.dumps(r,indent=2,allow_nan=False)+"\n")

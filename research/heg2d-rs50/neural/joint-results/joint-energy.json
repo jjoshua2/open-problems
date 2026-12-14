@@ -1,0 +1,29 @@
+[
+  {
+    "energy_error": 6.591949208711867e-17,
+    "parameter_gradient_error": 5.613287612504791e-13,
+    "logpsi_error": 3.312905505481467e-13,
+    "sign_pass": true,
+    "zero_matches": true,
+    "exchange_pass": true,
+    "periodicity_pass": true
+  },
+  {
+    "energy_error": 6.938893903907228e-16,
+    "parameter_gradient_error": 2.078337502098293e-13,
+    "logpsi_error": 4.694022948115162e-13,
+    "sign_pass": true,
+    "zero_matches": true,
+    "exchange_pass": true,
+    "periodicity_pass": true
+  },
+  {
+    "energy_error": 6.904199434387692e-16,
+    "parameter_gradient_error": 1.681854655544157e-11,
+    "logpsi_error": 1.4299672557172016e-13,
+    "sign_pass": true,
+    "zero_matches": true,
+    "exchange_pass": true,
+    "periodicity_pass": true
+  }
+]

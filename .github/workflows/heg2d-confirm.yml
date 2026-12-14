@@ -1,0 +1,49 @@
+name: HEG2D joint confirmation and issue 12 comparison
+on:
+  push:
+    branches: [heg2d-rs50-joint]
+    paths: ['.github/workflows/heg2d-confirm.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [913372, 913373, 753122, 753123, 904722, 904723]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r ../requirements.txt
+      - run: |
+          cp joint-results/joint.npz joint-results/joint_train.json .
+          echo "2d87c51bf610618c940ff748ccacc09cfc3ef683b0cf83087d2190f7f27adf19  joint.npz" | sha256sum -c
+          seed=${{ matrix.seed }}
+          case "$seed" in
+            91337*) python joint_bridge.py --seed "$seed" --issue12 ;;
+            75312*) python joint_bridge.py --seed "$seed" ;;
+            90472*) python train_backflow.py --eval --init joint.npz --seed "$seed" --chains 40 --samples 768 --burn 16000 --thin 30 --out "replica_$seed" ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: confirmation-${{ matrix.seed }}
+          if-no-files-found: error
+          path: |
+            research/heg2d-rs50/neural/paired_*.json
+            research/heg2d-rs50/neural/paired_*.npz
+            research/heg2d-rs50/neural/replica_*.json
+            research/heg2d-rs50/neural/replica_*_samples.npz
