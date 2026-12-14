@@ -12,7 +12,7 @@ The final extension changes the coordinates supplied to the two Slater determina
 
 The complete state has **999 coefficients fitted across the successive stages**: 49 original, 896 neural Jastrow and 54 added backflow coefficients. Only the last 54 are optimized during backflow training. Another 104 fixed random projection weights and biases, generated with seed 637881, are not included in that fitted count. The two original constrained cusp coefficients are also excluded. The architecture respects same-spin permutation symmetry and periodic boundaries. Numerical exchange and periodicity checks are recorded below; those checks are not a proof of an exact coalescence cusp condition.
 
-Code and checkpoint are Apache-2.0. Their immutable versions are given in `metadata.yaml`. The checkpoint SHA-256 is:
+Code and checkpoint are Apache-2.0. Their immutable versions are given in `metadata.yaml`. The official parity input configurations and combination provenance are preserved in [the verification evidence](https://github.com/jjoshua2/open-problems/tree/7229d94e05c57447de12e408615d793b104a213a/research/heg2d-rs50/neural/verification/backflow). The checkpoint SHA-256 is:
 
 ```text
 ce013157bf7b523e5354bb45b78eab25e1cb0f749b561ecf454428c4778caf30
@@ -52,11 +52,25 @@ The pinned requirements are NumPy 2.3.5, SciPy 1.17.0, Numba 0.65.1 and JAX 0.9.
 
 The frozen state passed analytic-versus-JAX checks on three configurations, with maximum energy difference `5.62e-16` Ha/electron, parameter-gradient difference `6.99e-12`, and passing sign, same-spin exchange, periodicity and zero-residual comparisons. Exact output is in `analytic-check.log`. These are implementation checks, not an official score.
 
-### Official verifier measurements — pending
+### Completed official verifier measurements
 
-Two entrant-side measurements of this exact frozen state have been requested with unmodified QMBL verifier revision `8462983568a1e942031f80d1514c51275f896991`, seeds **821101 and 821102**, and at least **65,536 samples per seed**. The adapter supplies only the wave function; the verifier constructs its own local energy and performs its own sampling and statistical checks. The [pinned workflow](https://github.com/jjoshua2/open-problems/blob/ede42f77849cdda4363cbd40599c0d7cc2a4f8da/.github/workflows/heg2d-backflow-verifier.yml) records the environment and exact commands, including `logpsi-check`.
+Both fresh seeds in [run 49409445266](https://github.com/jjoshua2/open-problems/actions/runs/49409445266) qualified using unmodified verifier revision `8462983568a1e942031f80d1514c51275f896991`. Each used 65,536 samples. The frozen checkpoint checksum, analytic derivative checks, official logpsi parity, and all physics gates passed. The adapter supplies only the wave function; the verifier independently constructs the local energy and samples the state.
 
-**Those results and official logpsi parity output are not yet included in this draft. This draft claims neither official qualification for this backflow state nor maintainer acceptance.** The checkpoint is fixed before these measurements. The original baseline's qualification and the neural Jastrow state's qualification do not establish qualification for this distinct backflow state.
+| Seed | Energy (Ha/electron) | SEM | Status |
+| --- | ---: | ---: | --- |
+| 821101 | -0.019801925272232308 | 6.7417553876109863e-07 | warn; qualified |
+| 821102 | -0.019802718885233446 | 6.7187437227348118e-07 | warn; qualified |
+
+The unmodified official `op-verify combine` command returned **`verified: true`**, with no problems and cross-seed disagreement **0.83380 combined SEM**. Its combined energy is **-0.019802323435465858 ± 4.7589842363634892e-07 Ha/electron**, 0.72905% below the listed Tanatar–Ceperley VMC comparison value. The raw combiner reports `new_record: true` against that listed value. This is an entrant-side software result; maintainer review, independent measurement and leaderboard acceptance remain pending. It is not an exact-ground-state claim.
+
+Retained statistical warnings:
+
+- Seed 821101: rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0199; tails: Hill tail index 2.95 (sqrt-n 3.76, 0.1% 2.95).
+- Seed 821102: rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0197; modes: high-log|psi| chains 0.008 at +1.07, weight 0.066.
+
+Raw `score-*.json`, `logpsi-check-*.json`, `analytic-check-*.json`, `combined-official.json` and `official-summary.json` accompany this submission. `metadata.yaml` still contains the separately measured direct VMC value and its 49,152 samples; verifier values are reported separately. `checkpoint-provenance.json` preserves the snapshot made before scoring, so its historical pending field does not describe the completed status recorded here.
+
+Aggregate scorer wall time was 1479.41 seconds across the two CPU jobs, additional to the other recorded costs. The jobs ran concurrently; this sum is neither elapsed end-to-end time nor CPU core-seconds.
 
 ## Compute
 
@@ -79,3 +93,7 @@ Compilation is included in the recorded optimizer/evaluator wall times where it 
 ## AI involvement
 
 GPT-6.2 in ChatGPT performed the historical implementation, optimization and measurements, building on the separately credited `patunz`/Claude Code checkpoint. GPT-6 Astra Pro in ChatGPT continued verification, evidence preservation and submission preparation. The human selected the research goal and authorized the experiments and submission; no independent human scientific review is claimed. Historical work is not reattributed to the continuation model.
+
+### What the comparison resolves
+
+The backflow and neural Jastrow official combined scores differ by 1.8342513438338037e-07 ± 6.8182986379128546e-07 Ha/electron (backflow minus neural), only 0.269 combined SEM. Their absolute measurements therefore do not resolve a backflow advantage. The separate paired bridge estimate supports a small improvement, with its auxiliary mixing caveat retained. The backflow checkpoint and submission choice were frozen before these official scores; no checkpoint was selected using the lower of the two noisy absolute estimates.
