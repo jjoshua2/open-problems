@@ -42,3 +42,15 @@ Independent direct candidate sampling, seed 662707, 48 × 1024 configurations: *
 The final-state analytic/JAX derivative check passed all three configurations: maximum energy difference 5.62e-16 Ha/electron, parameter-gradient difference 6.99e-12, and sign/exchange/periodicity/zero-residual checks all passed. Training and both check logs are retained in [refinement](refinement). This validation compares implementations and symmetries; it is not an official score or proof of an exact cusp condition.
 
 The next frozen-state official verifier seeds are 821101 and 821102, with 65,536 samples each. The trained state will not be changed using their results. Until those independent official checks finish, this refined backflow state is an experimental improvement rather than an officially qualified score.
+
+## Independent implementation and statistical review
+
+[Implementation review](review/REVIEW.md) found no blocking chain-rule, symmetry, or bridge-estimator error. It identified the inherited limitation of claiming exact full-wave-function cusps from fixed scalar pair-Jastrow coefficients alone, and the `tee` pipeline failure-handling issue; the workflow now explicitly uses bash with pipefail. Frozen parameters and historical measurements are unchanged.
+
+[Statistical review](review/STATISTICS_REVIEW.md) reproduced the bridge ratios. Whole-chain jackknife SEM is 0.13782 microhartree/electron, estimated ratio bias 0.001195 microhartree/electron, and the 20,000-resample bootstrap interval is [-1.3640, -0.8303] microhartree/electron. The production reported SEM of 0.18337 is more conservative. The custom auxiliary mixture-fraction R-hat is 1.05966, while energy and difference R-hat are at most 1.005; retain this slower-mixing caveat. These auxiliary diagnostics are not official verifier gates, and no production samples were trimmed.
+
+The raw bridge arrays are preserved in [refinement/bf2_bridge.npz](refinement/bf2_bridge.npz), SHA-256 `bbf138c8e9ee9d3e16db17617c62a21cf2c2771bce7d57d4fc39ba3fad32d5c8`. Reproduce the statistical audit from this directory:
+
+```sh
+python review/audit_statistics.py --bridge refinement/bf2_bridge.npz --bridge-report refinement/bf2_bridge.json --direct refinement/bf2_direct.json --neural-scores verification/neural/score-981265.json verification/neural/score-981266.json --out statistics-review.json
+```
