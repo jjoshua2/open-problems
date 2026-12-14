@@ -1,0 +1,23 @@
+Additional local test, using the public verifier's 2D Ewald expressions, JAX Hessian kinetic energy cross-check method and Gaussian Metropolis sampling protocol with a direct JAX adapter (no full verifier CLI or scorecard; missing Flax/NetKet and no network access in CPU sandbox).
+Verifier source reviewed at https://github.com/quantum-many-body-leaderboard/verifier/tree/8462983568a1e942031f80d1514c51275f896991.
+Checkpoint same as submitted, SHA-256 e54c86b7f95df5b13ae3a25e98d52cc5d0ab1fdf6552fa5c346527640e19a390.
+
+First independent run:
+seed 292230; 16 chains; 256 samples; 4000 burn-in; thin 26
+energy -0.019814094631834263 +/- 8.49465011562194e-6 Ha/electron (SEM across independent chains)
+pointwise max absolute difference from prior analytic Numba evaluator 2.3245294578089215e-16 Ha/electron on 24 configs
+Madelung gate difference 3.469446951953614e-18 Ha
+mean acceptance 0.4986478388309479
+wall time 16.439764898999783 s
+
+Second independent run:
+seed 823819; 32 chains; 4096 samples; 8000 burn-in; thin 26
+energy -0.019797943114326214 +/- 2.2772123985162516e-6 Ha/electron (SEM across independent chains)
+pointwise max absolute difference from prior analytic Numba evaluator 1.9081958235744878e-16 Ha/electron on 24 configs
+Madelung gate difference 3.469446951953614e-18 Ha
+mean acceptance 0.49550217390060425
+mean kinetic Laplacian 0.0010867741816845788 Ha/electron
+mean kinetic gradient 0.0011007845450633174 Ha/electron
+wall time 67.61393451899994 s
+
+Both results are statistically compatible with the submitted longer estimate. These are independent local cross-checks, not official QMBL qualification. The second run is about 1.05 combined SEMs above the submission. The additional tests were performed after the submission measurements, and add approximately 0.1 CPU core-hours or less (four allocated cores times 84.1 s).
