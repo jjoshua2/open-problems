@@ -1,0 +1,17 @@
+{
+  "run_id": 49417412623,
+  "artifacts": [
+    {
+      "id": 16820267590,
+      "name": "swap-485377",
+      "digest": "sha256:82af1778c364557d22563f0d0daa7bf866628e7fe3738945033d84d89f6066e3",
+      "commit": "ff040e6c4c83ad04afc3f052f948975ee77976dd"
+    },
+    {
+      "id": 16820092725,
+      "name": "swap-485378",
+      "digest": "sha256:d69eee97570353eb61b54f3d55dc8fba4812b0ec6b4b0380a0d9c52d7db286fd",
+      "commit": "ff040e6c4c83ad04afc3f052f948975ee77976dd"
+    }
+  ]
+}
