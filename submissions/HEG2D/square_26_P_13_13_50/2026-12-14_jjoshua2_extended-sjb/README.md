@@ -11,3 +11,7 @@ See log.txt for the measurement summaries and local parity/physics checks. The e
 ## AI involvement
 
 GPT-6.2 in ChatGPT carried out the implementation, optimization, local measurements, checks and preparation of this entry. The human selected the general goal and authorized the experiment and submission. Initial state provenance is the separate Claude Code entry above. No GPU was used.
+
+## Official verifier smoke test (2026-12-14)
+
+The [unmodified QMBL verifier run](https://github.com/jjoshua2/open-problems/actions/runs/49380921669) measured the frozen state at -0.01980207597204598 +/- 1.6889362459791393e-6 and -0.019800479363900895 +/- 2.120018416662208e-6 Ha/electron. All physics gates passed, but both 8192-sample scores were unqualified because split R-hat was approximately 1.128 (see `official-smoke.log` for the full scorecards). This confirms the numerical energy independently but does not constitute official qualification. A separate 65536-sample run per seed is being attempted with the same checkpoint.
