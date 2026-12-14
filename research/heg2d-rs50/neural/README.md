@@ -20,3 +20,17 @@ The original first averaging operation also averaged identical frozen baseline a
 24 measured batches of 3072 configurations each, 120.19 s wall time including compilation. A preselected final-eight checkpoint average was tested on 25,600 fresh configurations drawn from the frozen base, using self-normalized importance weights to evaluate the candidate on those same samples. Relative energy candidate minus base: -7.436590389008069e-7 +/- 1.4266913471092124e-7 Ha/electron. Weight ESS fraction 0.9929965910944122 (does not account for serial correlation; the energy difference SEM does). This is a paired local comparison, not a QMBL score. Absolute candidate energy -0.019802280841033037 +/- 1.163131018454382e-6, same-sample baseline -0.019801537181994136 +/- 1.1693258117359703e-6.
 
 Local JAX derivative checks passed on four random configurations with a nonzero random readout: max Laplacian difference 7.67e-11 in unit-cell coordinates, max logpsi difference 1.24e-12, exact signs for same-spin exchange and periodic translation. No official qualification claimed for the neural candidate.
+
+## Refined candidate (frozen checkpoint)
+
+24 further batches of 8192 configurations, 209.32 s wall time. Averaged checkpoints 16–23 of the refinement, kept the original base arrays exactly, and rounded neural parameters to float32 then stored them as float64 (maximum absolute rounding change 5.70e-8). The exact checkpoint is `refine_frozen.npz`, SHA256 b904823ed752ad879100fee12b8fe8d12892edb3d2257fb0843af34793a40236.
+
+Independent paired comparison, seed 982720, 48 chains × 768 samples, 16,000 burn-in and thin 30: energy reduction -1.7688322509375187e-6 ± 2.1883993202990176e-7 Ha/electron relative to the frozen base (8.08 SEM), importance-weight ESS fraction 0.97829. Direct sampling of the neural state, seed 558201, 48 chains × 1024 samples with identical burn/thinning: -0.019801623501300398 ± 8.502167368890221e-7 Ha/electron. Both evaluation errors account for chain/block correlation. The paired and direct measurements are consistent; they are not yet official QMBL-qualified results. The trained candidate also passed local JAX/analytic derivative, sign, and periodicity checks.
+
+```sh
+python paired_eval.py --state refine_frozen.npz --seed 982720 --chains 48 --samples 768 --out paired2
+python neural_train.py --init refine_frozen.npz --seed 558201 --eval --chains 48 --samples 1024 --burn 16000 --thin 30 --out direct
+python check_neural.py --state refine_frozen.npz
+```
+
+The 49-parameter baseline remains unchanged. The neural residual cannot change its nodal surface; a sensible next hypothesis is an equivariant neural backflow or multideterminant correction. All training and these measurements used the four-CPU container allocation, no GPU. Total optimizer wall time 329.51 s, paired scoring 61.88 s, direct scoring 85.74 s; other checks additional. See `experiment-results.json`.
