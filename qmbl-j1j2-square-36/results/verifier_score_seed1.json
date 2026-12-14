@@ -1,0 +1,262 @@
+{
+ "instance_id": "J1J2/square_36_P_0.35",
+ "state": "checkpoints/square_36_P_0.35.msgpack",
+ "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+ "energy_total": -78.25610496386994,
+ "sigma_total": 0.008801947156970096,
+ "energy_per_site": -0.5434451733602079,
+ "sigma_per_site": 6.112463303451456e-05,
+ "variance_total": 4.706506622442778,
+ "v_score": 0.027667168744563184,
+ "einf": 0.0,
+ "dof": 36,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0139"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 65093, tail 64335, IAT 1.00"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.03, halves z -0.17, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 4.54 (sqrt-n 4.54, 0.1% 4.58)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9776, chain min 0.9258, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0024264841110353,
+  "e_rhat_bulk": 1.000276108528516,
+  "e_rhat_folded": 1.0024264841110353,
+  "logabs_rhat": 1.0138984801881552,
+  "logabs_rhat_bulk": 1.0138984801881552,
+  "logabs_rhat_folded": 1.0083395715196213,
+  "ess_bulk": 65092.81836939371,
+  "ess_tail": 64335.12008406982,
+  "ess_raw": 65695.49444681895,
+  "iat": 0.9975722163572716,
+  "tau_netket": -0.0012138918213642214,
+  "sigma": 0.008801947156970096,
+  "sigma_iat": 0.008464114782664166,
+  "sigma_blocking": 0.008801947156970096,
+  "sigma_chain_means": 0.008630073777142783,
+  "sigma_ratio_max_min": 1.039913491603146,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.02847272521590569,
+  "halves_z": -0.16922625176868714,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 4.543282241805914,
+  "alpha_sqrt_n": 4.543282241805914,
+  "alpha_0p1pct": 4.584563653448931,
+  "trim_1e-4_shift_iid_sigma": -0.21534774955353336,
+  "acceptance_mean": 0.9776153564453125,
+  "acceptance_chain_min": 0.92578125,
+  "acceptance_last_over_first": 1.0152261814505938,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.449088321647979
+ },
+ "n_chains": 256,
+ "n_steps": 256,
+ "n_samples": 65536,
+ "imag_max": 12.036885279384874,
+ "wall_s": 404.2391444340028,
+ "device": "TFRT_CPU_0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 1,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -77.95296,
+  "sigma_total": 0.00144,
+  "energy_per_site": -0.54134,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "arXiv:0905.4854"
+ },
+ "margin_per_site": 0.002105173360207916,
+ "z_vs_record": 33.98881863016287,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "1129bcc4087247bb",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 5.981992513111804e-13,
+   "max_rel": 7.575601685597221e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.689825042426683e-13,
+   "max_rel": 5.890455529315204e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.584245786664377e-13,
+   "max_rel": 6.785141004791709e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.7669854292423862e-13,
+   "max_rel": 2.248829255484408e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.5269966227170687e-13,
+   "max_rel": 3.1715093341191112e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.1923908981709816e-13,
+   "max_rel": 5.1195130772886895e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.558112636679882e-13,
+   "max_rel": 1.0581621309897458e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.305673484017089e-13,
+   "max_rel": 5.7706494762951085e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.649427395636371e-13,
+   "max_rel": 5.900363889045785e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.173002837038252e-13,
+   "max_rel": 4.023090070771392e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 9"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.550020814518206e-13,
+   "max_rel": 5.8760232235366376e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 10"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.2441957705711654e-13,
+   "max_rel": 2.8647923244921993e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 11"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.198357736876359e-13,
+   "max_rel": 5.312921840592337e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 12"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.165826678951078e-13,
+   "max_rel": 5.317583834810219e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 13"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.3641834725463185e-13,
+   "max_rel": 2.9616175351135347e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 14"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.814558794949823e-13,
+   "max_rel": 3.693598445992104e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 15"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "netket generic, cross-checked",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.5434451733602079,
+ "scorer": "qrec_verify.score v1.11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "state_spec": "../j1j2/model.py:build_model",
+ "state_framework": "flax"
+}

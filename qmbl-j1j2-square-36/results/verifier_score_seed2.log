@@ -1,0 +1,23 @@
+[score] J1J2/square_36_P_0.35: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 8.0 h; seed 2
+[score] burn-in 256/4096 sweeps per chain, 0.0 min
+[score] burn-in 512/4096 sweeps per chain, 0.0 min
+[score] burn-in 768/4096 sweeps per chain, 0.0 min
+[score] burn-in 1024/4096 sweeps per chain, 0.0 min
+[score] burn-in 1280/4096 sweeps per chain, 0.0 min
+[score] burn-in 1536/4096 sweeps per chain, 0.0 min
+[score] burn-in 1792/4096 sweeps per chain, 0.0 min
+[score] burn-in 2048/4096 sweeps per chain, 0.0 min
+[score] burn-in 2304/4096 sweeps per chain, 0.0 min
+[score] burn-in 2560/4096 sweeps per chain, 0.0 min
+[score] burn-in 2816/4096 sweeps per chain, 0.0 min
+[score] burn-in 3072/4096 sweeps per chain, 0.0 min
+[score] burn-in 3328/4096 sweeps per chain, 0.0 min
+[score] burn-in 3584/4096 sweeps per chain, 0.0 min
+[score] burn-in 3840/4096 sweeps per chain, 0.0 min
+[score] burn-in 4096/4096 sweeps per chain, 0.0 min
+[score] local-energy check (block 0): max |dE| 5.78e-13, pass True
+[score] 16384 samples, 2.0 min, E_total -78.239359, sigma_total 0.017
+[score] 32768 samples, 3.5 min, E_total -78.261027, sigma_total 0.0119
+[score] 49152 samples, 4.9 min, E_total -78.257639, sigma_total 0.0118
+[score] 65536 samples, 6.4 min, E_total -78.257985, sigma_total 0.00858
+[score] E/site -0.54345823 +- 6e-05, status warn, qualified True, 65536 samples, 0.11 h

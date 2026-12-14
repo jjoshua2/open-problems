@@ -1,0 +1,13 @@
+{
+ "J2": 0.35,
+ "checkpoint": "rbm8_step200.msgpack",
+ "n_samples": 65536,
+ "n_chains": 1024,
+ "n_discard_per_chain": 256,
+ "energy_total": -78.23925159254871,
+ "sigma_total": 0.0088335529705901,
+ "R_hat": 1.0075220772075473,
+ "energy_per_site": -0.543328136059366,
+ "sigma_per_site": 6.134411785132013e-05,
+ "variance_total": 5.26180158992843
+}
