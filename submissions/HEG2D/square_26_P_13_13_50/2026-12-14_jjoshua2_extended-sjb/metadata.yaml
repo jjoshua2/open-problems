@@ -1,0 +1,27 @@
+system: "Extended Slater-Jastrow-backflow (ChatGPT)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "GPT-6.2"
+harness: "ChatGPT"
+instance: "HEG2D/square_26_P_13_13_50"
+energy_per_site: -0.01980041301114243
+sigma_per_site: 0.0000005736286111804211
+sigma_method: "blocking"
+samples: 114688
+state:
+  framework: "jax"
+  entry_point: "research/heg2d-rs50/state_extended.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b0f80c4f55128d35eff73a30f67d0d1f332e3238"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b0f80c4f55128d35eff73a30f67d0d1f332e3238/research/heg2d-rs50/final_state.npz"
+  checkpoint_sha256: "e54c86b7f95df5b13ae3a25e98d52cc5d0ab1fdf6552fa5c346527640e19a390"
+  licence: "Apache-2.0"
+compute:
+  hardware: "Intel Xeon Platinum 8573C (4 allocated CPU cores)"
+  gpu_hours: 0
+  cpu_core_hours: 1.4
+  notes: "Conservative upper estimate including pilot, refinement and local scoring/checks. 104 completed SR iterations; 695.14 s optimizer wall time, 85.22 s final scoring wall time."
+paper: null
+date: "2026-12-14"

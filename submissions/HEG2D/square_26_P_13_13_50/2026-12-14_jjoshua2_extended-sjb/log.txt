@@ -1,0 +1,72 @@
+Frozen-state CPU VMC measurement summaries (selected fields transcribed from finalscore.json and finalscore2.json; all energies Ha/electron)
+Checkpoint SHA256 (compressed NPZ): e54c86b7f95df5b13ae3a25e98d52cc5d0ab1fdf6552fa5c346527640e19a390
+The first run used an uncompressed NPZ with the same parameter arrays; the second used the published compressed NPZ.
+
+python evaluate.py --state final_state.npz --seed 9137053 --chains 64 --samples 1024 --burn 16000 --thin 30 --out finalscore
+config: seed 9137053, chains 64, samples/chain 1024, burn 16000, thin 30, initial proposal step 0.008
+energy mean: -0.019799976413385025
+chain SEM: 7.062797201368025e-7
+block SEMs: 10 5.225925221947265e-7; 20 5.7504117046581e-7; 50 6.448676573070942e-7; 100 6.675594945764724e-7; 200 6.79022285232159e-7; 400 7.497254981574898e-7
+reported SEM: 7.497254981574898e-7
+sample SD: 8.520816933498945e-5
+first half: -0.01979952162935666
+second half: -0.019800431197413388
+variance_total_per_electron: 1.8877123515692614e-7
+acceptance_mean: 0.5003972371419271
+acceptance_min: 0.4845703125
+step_mean: 0.00634625561234228
+kinetic Laplacian mean: 0.0010968443719920273
+kinetic gradient mean: 0.0010959730546566352
+kinetic difference: 8.713173353918344e-7 +/- 7.499793783645258e-6
+wall_seconds: 49.223171942000135
+cpu_seconds: 166.236148272
+
+python evaluate.py --state final_state.npz --seed 27182819 --chains 48 --samples 1024 --burn 16000 --thin 30 --out finalscore2
+config: seed 27182819, chains 48, samples/chain 1024, burn 16000, thin 30, initial proposal step 0.008
+energy mean: -0.019800995141485634
+chain SEM: 8.090036915522249e-7
+block SEMs: 10 5.994148314059861e-7; 20 6.630575621128554e-7; 50 7.305208441932976e-7; 100 7.661669511024172e-7; 200 7.817654435898437e-7; 400 8.900702989261403e-7
+reported SEM: 8.900702989261403e-7
+sample SD: 8.447347581134128e-5
+first half: -0.01980103678798269
+second half: -0.019800953494988584
+variance_total_per_electron: 1.8552997100688076e-7
+acceptance_mean: 0.4990207248263889
+acceptance_min: 0.4802734375
+step_mean: 0.006363514377958687
+kinetic difference: -9.320014432748002e-6 +/- 5.71786558757705e-6
+wall_seconds: 35.999961633999874
+cpu_seconds: 117.203381649
+
+Pooled by sample count (65536 + 49152 = 114688):
+mean: -0.01980041301114243
+SEM (weighted independent conservative per-run SEMs in quadrature): 5.736286111804211e-7
+SEM across 112 chain means: 5.318276489684486e-7
+seed difference in combined SEMs: 0.8753841695866241
+
+Local numerical and state checks (final_checks.json):
+{
+  "fd_max_abs_difference": 3.9029848797333955e-10,
+  "ewald_alternate_max_abs_difference": 2.6020852139652106e-16,
+  "jax_analytic_kinetic_max_abs_difference": 6.765421556309548e-17,
+  "jax_logpsi_max_abs_difference": 3.126388037344441e-13,
+  "jax_signs_match": true,
+  "exchange_signs_match": true,
+  "exchange_max_log_difference": 2.842170943040401e-14,
+  "periodic_signs_match": true,
+  "periodic_max_log_difference": 8.526512829121202e-14,
+  "continuity_max_normalized_jump": 1.9817369967256582e-11,
+  "continuity_paths": 8,
+  "cusps": [0.33333333333333315, 0.9999999999999994],
+  "seconds": 8.146158412999966
+}
+
+Local logpsi comparison (same criterion as official op_verify.py logpsi-check; full official CLI NOT executed):
+{
+  "n": 24,
+  "max_abs_dlog_abs": 3.126388037344441e-13,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "jax",
+  "execution": "local equivalent of QMBL logpsi-check, not the official CLI"
+}
