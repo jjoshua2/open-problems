@@ -1,0 +1,27 @@
+system: "Marshall-signed symmetric RBM (Grok Bot)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot agent (own scripts)"
+instance: "J1J2/square_36_P_0.35"
+energy_per_site: -0.543328
+sigma_per_site: 0.000061
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "flax"
+  entry_point: "qmbl-j1j2-square-36/model.py:build_model"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c5fb8dc1473c7839806281bb44f811c0e0c016de"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c5fb8dc1473c7839806281bb44f811c0e0c016de/qmbl-j1j2-square-36/checkpoints/square_36_P_0.35.msgpack"
+  checkpoint_sha256: "38afa06a6ae62ad0133fde8a5bf815def5431d9bca495ca445a42edf1f1121fa"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core x86 CPU VM, 15 GB RAM, no GPU"
+  gpu_hours: null
+  cpu_core_hours: 5.6
+  notes: "CPU only: 200 SR steps of about 8.6 s on 8 cores (0.48 h wall, about 3.8 core-hours) plus two verifier scores of 0.11 h wall each on 8 cores"
+paper: null
+date: "2026-12-14"

@@ -1,0 +1,84 @@
+== own measurement (measure.py, NetKet 3.22.4)
+{
+ "J2": 0.35,
+ "checkpoint": "rbm8_step200.msgpack",
+ "n_samples": 65536,
+ "n_chains": 1024,
+ "n_discard_per_chain": 256,
+ "energy_total": -78.23925159254871,
+ "sigma_total": 0.0088335529705901,
+ "R_hat": 1.0075220772075473,
+ "energy_per_site": -0.543328136059366,
+ "sigma_per_site": 6.134411785132013e-05,
+ "variance_total": 5.26180158992843
+}
+== training history (step, E/site, error, variance per site^2, wall time)
+params 297
+0 -0.065338 +- 1.4e-03 var 6.37e-03 11s
+20 -0.542964 +- 2.6e-04 var 2.78e-04 157s
+40 -0.542789 +- 2.5e-04 var 2.73e-04 314s
+60 -0.543239 +- 2.5e-04 var 2.64e-04 489s
+80 -0.543561 +- 2.6e-04 var 3.06e-04 659s
+100 -0.543271 +- 2.7e-04 var 2.67e-04 833s
+120 -0.543492 +- 2.5e-04 var 2.44e-04 1005s
+140 -0.543544 +- 2.6e-04 var 2.65e-04 1177s
+160 -0.543317 +- 2.6e-04 var 2.75e-04 1349s
+180 -0.543057 +- 2.6e-04 var 2.75e-04 1526s
+200 -0.543248 +- 2.2e-04 var 2.34e-04 1713s
+== op_verify.py logpsi-check
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "flax"
+}
+done
+== op_verify.py score, seed 1
+[score] J1J2/square_36_P_0.35: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 8.0 h; seed 1
+[score] burn-in 256/4096 sweeps per chain, 0.0 min
+[score] burn-in 512/4096 sweeps per chain, 0.0 min
+[score] burn-in 768/4096 sweeps per chain, 0.0 min
+[score] burn-in 1024/4096 sweeps per chain, 0.0 min
+[score] burn-in 1280/4096 sweeps per chain, 0.0 min
+[score] burn-in 1536/4096 sweeps per chain, 0.0 min
+[score] burn-in 1792/4096 sweeps per chain, 0.0 min
+[score] burn-in 2048/4096 sweeps per chain, 0.0 min
+[score] burn-in 2304/4096 sweeps per chain, 0.0 min
+[score] burn-in 2560/4096 sweeps per chain, 0.0 min
+[score] burn-in 2816/4096 sweeps per chain, 0.0 min
+[score] burn-in 3072/4096 sweeps per chain, 0.0 min
+[score] burn-in 3328/4096 sweeps per chain, 0.0 min
+[score] burn-in 3584/4096 sweeps per chain, 0.0 min
+[score] burn-in 3840/4096 sweeps per chain, 0.0 min
+[score] burn-in 4096/4096 sweeps per chain, 0.0 min
+[score] local-energy check (block 0): max |dE| 5.98e-13, pass True
+[score] 16384 samples, 2.1 min, E_total -78.247907, sigma_total 0.0171
+[score] 32768 samples, 3.6 min, E_total -78.257590, sigma_total 0.0121
+[score] 49152 samples, 5.2 min, E_total -78.255783, sigma_total 0.0119
+[score] 65536 samples, 6.7 min, E_total -78.256105, sigma_total 0.0088
+[score] E/site -0.54344517 +- 6.1e-05, status warn, qualified True, 65536 samples, 0.11 h
+== op_verify.py score, seed 2
+[score] J1J2/square_36_P_0.35: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 8.0 h; seed 2
+[score] burn-in 256/4096 sweeps per chain, 0.0 min
+[score] burn-in 512/4096 sweeps per chain, 0.0 min
+[score] burn-in 768/4096 sweeps per chain, 0.0 min
+[score] burn-in 1024/4096 sweeps per chain, 0.0 min
+[score] burn-in 1280/4096 sweeps per chain, 0.0 min
+[score] burn-in 1536/4096 sweeps per chain, 0.0 min
+[score] burn-in 1792/4096 sweeps per chain, 0.0 min
+[score] burn-in 2048/4096 sweeps per chain, 0.0 min
+[score] burn-in 2304/4096 sweeps per chain, 0.0 min
+[score] burn-in 2560/4096 sweeps per chain, 0.0 min
+[score] burn-in 2816/4096 sweeps per chain, 0.0 min
+[score] burn-in 3072/4096 sweeps per chain, 0.0 min
+[score] burn-in 3328/4096 sweeps per chain, 0.0 min
+[score] burn-in 3584/4096 sweeps per chain, 0.0 min
+[score] burn-in 3840/4096 sweeps per chain, 0.0 min
+[score] burn-in 4096/4096 sweeps per chain, 0.0 min
+[score] local-energy check (block 0): max |dE| 5.78e-13, pass True
+[score] 16384 samples, 2.0 min, E_total -78.239359, sigma_total 0.017
+[score] 32768 samples, 3.5 min, E_total -78.261027, sigma_total 0.0119
+[score] 49152 samples, 4.9 min, E_total -78.257639, sigma_total 0.0118
+[score] 65536 samples, 6.4 min, E_total -78.257985, sigma_total 0.00858
+[score] E/site -0.54345823 +- 6e-05, status warn, qualified True, 65536 samples, 0.11 h
