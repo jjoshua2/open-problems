@@ -18,8 +18,11 @@ with np.load("angular.npz",allow_pickle=False) as z:
         np.testing.assert_array_equal(state[k],z[k])
 
 
+jax_state = jax.tree.map(j.asarray, state)
+
+
 def log(x,t):
-    params = dict(state,theta=t)
+    params = dict(jax_state,theta=t)
     return fn(params,x.reshape(1,52)*ang.b.L)[1][0]
 
 

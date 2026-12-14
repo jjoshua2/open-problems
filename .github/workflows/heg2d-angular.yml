@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.13"
       - run: python -m pip install -r ../requirements.txt
-      - run: python angular.py 102743
+      - run: python angular.py 102743  # deterministic fit before JAX checks
       - run: |
           python check_angular.py | tee angular-check.json
           sha256sum angular.npz
