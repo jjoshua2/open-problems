@@ -1,0 +1,65 @@
+name: HEG2D angular Jastrow correction
+on:
+  push:
+    branches: [heg2d-rs50-angular]
+    paths: ['.github/workflows/heg2d-angular.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r ../requirements.txt
+      - run: python angular.py 102743
+      - run: |
+          python check_angular.py | tee angular-check.json
+          sha256sum angular.npz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: angular-state
+          if-no-files-found: error
+          path: |
+            research/heg2d-rs50/neural/angular.npz
+            research/heg2d-rs50/neural/angle_102743.json
+            research/heg2d-rs50/neural/angular-check.json
+  evaluate:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [609183, 327048]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          name: angular-state
+          path: research/heg2d-rs50/neural
+      - run: python -m pip install -r ../requirements.txt
+      - run: python angular.py ${{ matrix.seed }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: angle-${{ matrix.seed }}
+          if-no-files-found: error
+          path: |
+            research/heg2d-rs50/neural/angle_${{ matrix.seed }}.json
+            research/heg2d-rs50/neural/angle_${{ matrix.seed }}.npz

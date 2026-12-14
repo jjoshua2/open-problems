@@ -35,7 +35,7 @@ def shift(x,c):
  v,h=features(x)
  return displacement(v,h,c)
 @njit(cache=True)
-def derivatives(x,c):
+def all_derivatives(x,c):
  q=np.zeros((N,D));qj=np.zeros((N,D,A));ql=np.zeros((N,D));v=np.zeros((N,C,2));vj=np.zeros((N,C,2,A));vl=np.zeros((N,C,2))
  for k in range(n.NP):
   i=n.I[k];j=n.J[k];ch=n.CH[k];dx=x[i,0]-x[j,0];dy=x[i,1]-x[j,1];s=N*(np.sin(np.pi*dx)**2+np.sin(np.pi*dy)**2)/np.pi**2
@@ -62,6 +62,10 @@ def derivatives(x,c):
   for z in range(C):
    for a in range(2):
     k=2*i+a;out[i,a]+=g[z]*v[i,z,a];J[k]+=g[z]*vj[i,z,a]+v[i,z,a]*gj[z];lap[k]+=g[z]*vl[i,z,a]+v[i,z,a]*gl[z]+2*np.dot(vj[i,z,a],gj[z])
+ return out,J,lap,v,h,vj,vl
+@njit(cache=True)
+def derivatives(x,c):
+ out,J,lap,v,h,vj,vl=all_derivatives(x,c)
  return out,J,lap,v,h
 @njit(cache=True)
 def parameter_obs(v,h,gy):
