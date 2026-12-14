@@ -14,4 +14,11 @@ GPT-6.2 in ChatGPT carried out the implementation, optimization, local measureme
 
 ## Official verifier smoke test (2026-12-14)
 
-The [unmodified QMBL verifier run](https://github.com/jjoshua2/open-problems/actions/runs/49380921669) measured the frozen state at -0.01980207597204598 +/- 1.6889362459791393e-6 and -0.019800479363900895 +/- 2.120018416662208e-6 Ha/electron. All physics gates passed, but both 8192-sample scores were unqualified because split R-hat was approximately 1.128 (see `official-smoke.log` for the full scorecards). This confirms the numerical energy independently but does not constitute official qualification. A separate 65536-sample run per seed is being attempted with the same checkpoint.
+The [unmodified QMBL verifier run](https://github.com/jjoshua2/open-problems/actions/runs/49380921669) measured the frozen state at -0.01980207597204598 +/- 1.6889362459791393e-6 and -0.019800479363900895 +/- 2.120018416662208e-6 Ha/electron. All physics gates passed, but both 8192-sample scores were unqualified because split R-hat was approximately 1.128 (see `official-smoke.log` for the full scorecards). This confirms the numerical energy independently but does not constitute official qualification. A separate 65536-sample run per seed with the same checkpoint qualified both measurements (see below).
+
+## Full-budget official verifier qualification (entrant-side)
+
+Both full-budget local runs of the unmodified official verifier v1.11 qualify (warnings allowed). Same frozen state hash d438d66d86983bfc, verifier commit 8462983568a1e942031f80d1514c51275f896991, CPU, 65536 samples/seed.
+Inverse-variance combination: -0.019800011850649828 +/- 4.7673225015715343e-7 Ha/electron; agreement 0.6134193046190913 combined SEM; relative gap -0.007172890312316408; margin 35.00522169774205 combined SEM below published baseline. This is entrant-side verification, not maintainer acceptance.
+
+R-hat 1.0168 and 1.0194 (warnings); seed 823822 also had a tail-index warning. All other statistical gates and all physics gates passed. The official logpsi-check and checkpoint SHA-256 check passed. Exact scorecards and parity output: `official-full.log`. [Workflow run](https://github.com/jjoshua2/open-problems/actions/runs/49382109402). The 114688-sample own-measurement metadata is unchanged; the official verifier independently confirms it. Total verifier score wall time for the two full-budget jobs: 630.04 s (two GitHub CPU runners; CPU core-hours not measured).
