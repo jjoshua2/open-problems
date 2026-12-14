@@ -1,0 +1,39 @@
+name: HEG2D official verifier smoke test
+on:
+  push:
+    branches: [heg2d-rs50-official-verifier]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      JAX_PLATFORMS: cpu
+      JAX_ENABLE_X64: "1"
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Fetch pinned official QMBL verifier
+        run: |
+          git clone https://github.com/quantum-many-body-leaderboard/verifier.git /tmp/qmbl-verifier
+          git -C /tmp/qmbl-verifier checkout 8462983568a1e942031f80d1514c51275f896991
+          python -m pip install -r /tmp/qmbl-verifier/requirements.txt
+      - name: Run official verifier on CPU with two independent seeds
+        run: |
+          p=research/heg2d-rs50
+          mkdir -p /tmp/qmbl-scores
+          for seed in 823819 823820; do
+            python /tmp/qmbl-verifier/op_verify.py score --instance-file "$p/instance.json" --state "jax:$p/state_extended.py:build" --params "$p/final_state.npz" --seed "$seed" --min-samples 8192 --max-hours 0.09 --out "/tmp/qmbl-scores/score-$seed.json"
+          done
+          cat /tmp/qmbl-scores/*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-verifier-cpu-smoke-scores
+          path: /tmp/qmbl-scores/
