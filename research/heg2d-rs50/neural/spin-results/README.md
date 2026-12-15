@@ -68,6 +68,8 @@ The pilot checks exact archive hashes. For a new run on another CPU, replace the
 
 ## Verification scope
 
+The [completed two-sampler result](verification) for checkpoint 685120 is −0.01980700616 ± 0.00000046353 Ha per electron. Both measurements qualified with statistical warnings. This is an entrant-side run of QMBL v1.12.
+
 [PR #15](https://github.com/quantum-many-body-leaderboard/open-problems/pull/15) uses the earlier neural-backflow model. Its branch is unchanged. For a separate [two-sampler run](https://github.com/jjoshua2/open-problems/actions/runs/49565121718), we chose the 685120 spin refit because its initial box checkpoint had the lower earlier standalone central estimate. The two starting energies overlap within uncertainty. The choice does not establish a ranking. Use [low_spin_685120.npz](../mode-results/low_spin_685120.npz) and [state.py](state.py) together. The checkpoint alone evaluates a different wave function with the old adapter.
 
 The entrant run pins the QMBL verifier to 922cbd9e751712b2247d7328967ea5c1f32ec582. The hosted runner denied nested user namespaces before either first attempt scored. The retry uses the verifier's documented trusted-code child process option for our checksum-pinned adapter. Maintainer scoring remains independent.
