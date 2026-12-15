@@ -11,9 +11,9 @@ BASES = {
     310052: "d725c188e651d8e9fa9e26b52ceb5fc0590d873f4d2d471e104f9011e49b6c6a",
     685120: "3ad6a6cd01850578923ddaedd6cfd7c9a8fc3b5796fa25d90ddd271566a149ba",
 }
-# First two seeds fit, final two measure. No validation-dependent tuning.
-SPLITS = {310052: (771201, 771202, 771203, 771204),
-          685120: (771205, 771206, 771207, 771208)}
+# First two fit density modes, next two measure, last two independently test low shells.
+SPLITS = {310052: (771201, 771202, 771203, 771204, 771211, 771212),
+          685120: (771205, 771206, 771207, 771208, 771215, 771216)}
 
 
 @njit(cache=True)

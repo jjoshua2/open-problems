@@ -1,0 +1,39 @@
+name: HEG2D independent long-wave evaluation
+on:
+  push:
+    branches: [heg2d-rs50-grouped]
+    paths: ['.github/workflows/heg2d-longitudinal.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  NUMBA_NUM_THREADS: "4"
+  OMP_NUM_THREADS: "1"
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [771211, 771212, 771215, 771216]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r ../requirements.txt
+      - run: python sample_modes.py ${{ matrix.seed }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: samples-${{ matrix.seed }}
+          if-no-files-found: error
+          retention-days: 7
+          path: research/heg2d-rs50/neural/samples_${{ matrix.seed }}.npz
