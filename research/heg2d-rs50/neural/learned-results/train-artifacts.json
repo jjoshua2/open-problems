@@ -1,0 +1,29 @@
+{
+  "run_id": 49441187021,
+  "artifacts": [
+    {
+      "name": "learned-685120",
+      "id": 16834790218,
+      "digest": "sha256:a7fa54c89ee72b06be78ec4e4bdb3c6ac29c16e8dfd5d18b7ddb5a8908c93fa5",
+      "commit": "6e45ce42cd6e1450f21311090d875987fb73683e"
+    },
+    {
+      "name": "learned-310052",
+      "id": 16833945958,
+      "digest": "sha256:868bee5739905d6c259eb5e93c007d25c2f11f10374da33c0c95696e8c3d5d10",
+      "commit": "6e45ce42cd6e1450f21311090d875987fb73683e"
+    },
+    {
+      "name": "fixed-310052",
+      "id": 16833273393,
+      "digest": "sha256:9a75296cb28e94f7d7b8f91370c976d7bae6747032f283bc6c7d60f13bccf1dc",
+      "commit": "6e45ce42cd6e1450f21311090d875987fb73683e"
+    },
+    {
+      "name": "fixed-685120",
+      "id": 16832798936,
+      "digest": "sha256:30e826cf0f2f827b3edf599382128d33355bdc27201201353710425d63cfc052",
+      "commit": "6e45ce42cd6e1450f21311090d875987fb73683e"
+    }
+  ]
+}
