@@ -139,7 +139,7 @@ def batch(seeds,starts,state,widths,burn,n,thin,adapt):
     return energy,obs,ends,steps,rates
 
 
-def update(state,E,O,learned,rate):
+def update(state,E,O,learned,rate,projection_floor=.012):
     keys = FIT if learned else FIT[:-2]
     size = sum(state[k].size for k in keys)
     x = O.reshape(E.size,-1)[:,:size].copy()
@@ -147,7 +147,7 @@ def update(state,E,O,learned,rate):
     floors = np.full(size,.015)
     floors[:54] = .06
     floors[950:971] = .04
-    floors[971:] = .012
+    floors[971:] = projection_floor
     scales = np.maximum(x.std(0),floors)
     x /= scales
     S = x.T@x/E.size
@@ -159,14 +159,20 @@ def update(state,E,O,learned,rate):
     caps[:54] = .035
     caps[950:971] = .03
     caps[971:] = .075
-    factor = 1/max(1.,length/.022,np.max(abs(d)/caps))
+    constraints = {"norm":length/.022, "readout":np.max(abs(d[:54])/caps[:54]),
+                   "neural":np.max(abs(d[54:950])/caps[54:950]),
+                   "angular":np.max(abs(d[950:971])/caps[950:971]),
+                   "projection":np.max(abs(d[971:])/caps[971:]) if learned else 0.,
+                   "rate":1.}
+    limiting = max(constraints,key=constraints.get)
+    factor = 1/constraints[limiting]
     assert np.isfinite(d).all()
     pos = 0
     for k in keys:
         arr = state[k]
         arr += factor*d[pos:pos+arr.size].reshape(arr.shape)
         pos += arr.size
-    return float(factor*length), float(factor)
+    return float(factor*length), float(factor), limiting
 
 
 def train(seed,arm):
@@ -177,23 +183,24 @@ def train(seed,arm):
     x = rng.random((chains,26,2))
     widths = np.full(chains,.0064)
     history,tail = [],[]
+    floor = .12 if arm=="damped" else .012
     for i in range(20):
         E,O,x,widths,rates = batch(rng.integers(1,2**31-1,chains),x,tuple(state.values()),
                                     widths,10000 if i==0 else 480,n,thin,i==0)
         assert np.isfinite(E).all() and np.isfinite(O).all()
-        length,frac = update(state,E,O,arm=="learned",85. if i<14 else 45.)
+        length,frac,limiting = update(state,E,O,arm!="fixed",85. if i<14 else 45.,floor)
         history.append(dict(update=i+1,pre_update_energy=float(E.mean()),length=length,
-                            fraction=frac,rates=rates.mean(0).tolist()))
+                            fraction=frac,limiting=limiting,rates=rates.mean(0).tolist()))
         print(json.dumps(history[-1]),flush=True)
         if i>=14:
             tail.append({k:state[k].copy() for k in FIT})
-    for k in (FIT if arm=="learned" else FIT[:-2]):
+    for k in (FIT if arm!="fixed" else FIT[:-2]):
         state[k] = np.mean([z[k] for z in tail],0)
     old = load()
     offset = float(np.median([wave(y,tuple(state.values()))[1]-wave(y,tuple(old.values()))[1] for y in x]))
     path = f"{arm}_{seed}"
     np.savez_compressed(path+".npz",**state)
-    info = dict(arm=arm,seed=seed,chains=chains,n=n,thin=thin,updates=20,
+    info = dict(arm=arm,projection_floor=floor,seed=seed,chains=chains,n=n,thin=thin,updates=20,
                 average=list(range(15,21)),offset=offset,history=history,
                 reference_sha256=SHA,sha256=digest(path+".npz"),wall_seconds=time.monotonic()-start,
                 changes={k:float(np.linalg.norm(state[k]-old[k])) for k in FIT})
@@ -203,6 +210,6 @@ def train(seed,arm):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("seed",type=int,choices=SEEDS)
-    parser.add_argument("arm",choices=("fixed","learned"))
+    parser.add_argument("arm",choices=("fixed","learned","damped"))
     args = parser.parse_args()
     train(args.seed,args.arm)
