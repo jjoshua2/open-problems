@@ -11,9 +11,9 @@ BASES = {
     310052: "d725c188e651d8e9fa9e26b52ceb5fc0590d873f4d2d471e104f9011e49b6c6a",
     685120: "3ad6a6cd01850578923ddaedd6cfd7c9a8fc3b5796fa25d90ddd271566a149ba",
 }
-# First two fit density modes, next two measure, last two independently test low shells.
-SPLITS = {310052: (771201, 771202, 771203, 771204, 771211, 771212),
-          685120: (771205, 771206, 771207, 771208, 771215, 771216)}
+# First two fit density modes, next two measure, then two for low shells and two for the spin follow-up.
+SPLITS = {310052: (771201, 771202, 771203, 771204, 771211, 771212, 975401, 975402),
+          685120: (771205, 771206, 771207, 771208, 771215, 771216, 975405, 975406)}
 
 
 @njit(cache=True)
