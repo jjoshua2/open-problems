@@ -55,6 +55,7 @@ jobs:
           cat "results/score-$seed.json"
       - name: Combine the original first measurement with the full second measurement
         run: |
+          echo "ccde41ae95e4eb0caed2204fc86712a37bfe66e4ec908107e17df5fce3396e0b  spin-results/verification/score-975421.json" | sha256sum -c
           cp spin-results/verification/score-975421.json results/
           python "$V/op_verify.py" combine --instance-file ../instance.json results/score-975421.json results/score-975422.json --out results/combined.json
           cat results/combined.json
