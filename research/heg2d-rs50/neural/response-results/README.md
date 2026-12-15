@@ -2,6 +2,8 @@
 
 **The eight-shell correction lowered the estimated energy by 0.734 ± 0.174 µHa per electron beyond the [two-shell state](../spin-results).** The two-shell state already included the earlier spin refit. In a retrospective paired comparison on the same samples the full difference from the [frozen bounded-SR models](../grouped-results) was −1.545 ± 0.272 µHa/e. These comparisons are specific to the 26-electron square cell at r_s = 50.
 
+[Published research update on QMBL issue #12](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/12#issuecomment-7740848246) · [Archived comment](issue-12-update.md)
+
 ## Independent measurements
 
 The sampling reference for this experiment is the [spin-refitted model](../mode-results) before any coordinate change. We froze three candidates at [231d29d](https://github.com/jjoshua2/open-problems/commit/231d29d032c733ae1fe71a9e76128534eacc76eb) and drew [four fresh seeds](https://github.com/jjoshua2/open-problems/actions/runs/49565651594). The scalar control keeps the previous map, changing only the longest-wavelength spin amplitude by the same amount as the joint model. The joint fit can adjust all eight amplitudes and all eight displacements. The eight amplitude changes use existing entries in the model. The eight coordinate coefficients are additional parameters.
