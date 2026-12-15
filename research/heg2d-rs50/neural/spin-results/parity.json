@@ -1,0 +1,38 @@
+[
+  {
+    "base": 310052,
+    "kinetic_error": 9.020562075079397e-17,
+    "correction_error": 2.6775050275887335e-15,
+    "log_error": 2.842170943040401e-14
+  },
+  {
+    "base": 310052,
+    "kinetic_error": 2.2551405187698492e-17,
+    "correction_error": 1.2166510203817649e-15,
+    "log_error": 3.5349501104064984e-13
+  },
+  {
+    "base": 310052,
+    "kinetic_error": 1.0304257447302234e-15,
+    "correction_error": 7.383525214843534e-15,
+    "log_error": 4.405364961712621e-13
+  },
+  {
+    "base": 685120,
+    "kinetic_error": 7.112366251504909e-17,
+    "correction_error": 6.459134442582393e-16,
+    "log_error": 2.1227464230832993e-13
+  },
+  {
+    "base": 685120,
+    "kinetic_error": 9.020562075079397e-17,
+    "correction_error": 1.5284756967048896e-14,
+    "log_error": 7.105427357601002e-15
+  },
+  {
+    "base": 685120,
+    "kinetic_error": 1.7486012637846216e-15,
+    "correction_error": 1.4726718108870607e-14,
+    "log_error": 1.9184653865522705e-13
+  }
+]
