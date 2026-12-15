@@ -2,6 +2,7 @@
 
 ## Three-wave correlations in the 26-electron cell
 
+- [Crystal controls and repeated backflow](HEG2D-order) tests classical relaxation, projected Gaussian crystals and six direct compact-state runs. A second radial layer gave −0.887 ± 0.435 µHa/electron. At identical nodes, linear scaling of the previous squared-field term beat quadratic scaling by 0.815 ± 0.135 in an exploratory comparison.
 - [Squared displacement and angular correlations](HEG2D-coupled) lowered the estimate by 4.79 ± 1.04 µHa/electron versus the two-scale path model on two new confirmation runs. The [compact adapter and checkpoints](HEG2D-coupled/coupled/motion) await independent scoring.
 - [Many-electron amplitudes along a Gaussian backflow path](HEG2D-path) lowered the energy estimate by 4.43 ± 1.83 µHa/electron against the tuned Gaussian on four fresh mixture runs. The [two-scale adapter and both checkpoints](HEG2D-path/evolve/split) await independent verification.
 - [Multiscale charge response and Gaussian backflow](HEG2D-multiscale) improved on the previous charge model by 1.907 ± 0.310 µHa/electron across six new runs. The [tuned adapter](HEG2D-multiscale/response2/tuned) uses the original 18-step checkpoint arrays. Independent verification is pending.
