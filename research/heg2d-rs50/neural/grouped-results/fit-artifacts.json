@@ -1,0 +1,31 @@
+{
+  "run_ids": [
+    49450066799
+  ],
+  "artifacts": [
+    {
+      "name": "fit-box-685120",
+      "id": 16838325542,
+      "digest": "sha256:d0ae0e6d163e5015fb9a1bdddca3c03f4dde3e98a1cabb5051812cbddfa79c14",
+      "commit": "b4daadee70caf9fbe434b41ef3b18ad81346c2a9"
+    },
+    {
+      "name": "fit-box-310052",
+      "id": 16838006805,
+      "digest": "sha256:2299cc955a08ae94b75b3d17ce9cd71b03c6de7319c87a36dacec2606e943975",
+      "commit": "b4daadee70caf9fbe434b41ef3b18ad81346c2a9"
+    },
+    {
+      "name": "fit-global-310052",
+      "id": 16837633862,
+      "digest": "sha256:625cb0961a8fbee79ee7857b1d04fe44e150cb9ca41ad5b66ea390468a887d53",
+      "commit": "b4daadee70caf9fbe434b41ef3b18ad81346c2a9"
+    },
+    {
+      "name": "fit-global-685120",
+      "id": 16836913778,
+      "digest": "sha256:fbd474db77e561d4121bd7ee570b36456ef1001418bc5a046d2261988edf8c73",
+      "commit": "b4daadee70caf9fbe434b41ef3b18ad81346c2a9"
+    }
+  ]
+}

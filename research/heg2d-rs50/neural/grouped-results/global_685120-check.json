@@ -1,0 +1,28 @@
+{
+  "path": "global_685120.npz",
+  "sha256": "c2d92ebf2b1ab876ed9eda537c7dc8a0f236ea2c30829511ad663809df2931aa",
+  "checks": [
+    {
+      "energy_error": 2.7755575615628914e-17,
+      "max_error": 3.7481129311345285e-13,
+      "projection_error": 9.192646643896296e-14,
+      "log_error": 3.055333763768431e-13
+    },
+    {
+      "energy_error": 1.249000902703301e-16,
+      "max_error": 3.801403636316536e-13,
+      "projection_error": 4.574118861455645e-14,
+      "log_error": 3.481659405224491e-13
+    },
+    {
+      "energy_error": 2.1718737919229625e-15,
+      "max_error": 2.3987922759260982e-11,
+      "projection_error": 5.080380560684716e-12,
+      "log_error": 4.2366110619695974e-13
+    }
+  ],
+  "columns": 1075,
+  "exchange": true,
+  "periodic": true,
+  "original_parity": true
+}

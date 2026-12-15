@@ -1,0 +1,697 @@
+{
+  "seed": 685120,
+  "arm": "global",
+  "training_seed": 518006,
+  "reference_sha256": "732bda276d505f1f9db4fdb9e29a1dc855b2498c52229feb89f6b22d924a121b",
+  "sha256": "c2d92ebf2b1ab876ed9eda537c7dc8a0f236ea2c30829511ad663809df2931aa",
+  "chains": 20,
+  "n": 144,
+  "thin": 20,
+  "updates": 32,
+  "average": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "history": [
+    {
+      "original_limit": "angular",
+      "common_length": 0.002890085247102484,
+      "length": 0.002890085247102484,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00015942213899922293,
+      "common_gain": 0.00015942213899922293,
+      "cap_fraction": {
+        "readout": 0.0751374742801121,
+        "neural": 0.6078048972649653,
+        "angular": 0.9999999999999999,
+        "projection": 0.13042239834010136
+      },
+      "update": 1,
+      "pre_update_energy": -0.0198040625136456,
+      "rates": [
+        0.49807291666666664,
+        0.26875000000000004
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.003568640828527087,
+      "length": 0.003568640828527087,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00020345516914232762,
+      "common_gain": 0.00020345516914232762,
+      "cap_fraction": {
+        "readout": 0.09145838012845607,
+        "neural": 0.6918892524358008,
+        "angular": 0.9999999999999999,
+        "projection": 0.210527907207651
+      },
+      "update": 2,
+      "pre_update_energy": -0.01980556072743777,
+      "rates": [
+        0.5006076388888888,
+        0.26972222222222225
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.0030263480546849843,
+      "length": 0.0030263480546849843,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0001829753468928798,
+      "common_gain": 0.0001829753468928798,
+      "cap_fraction": {
+        "readout": 0.18976667396561944,
+        "neural": 0.40461249724158443,
+        "angular": 0.9999999999999999,
+        "projection": 0.15367460493464044
+      },
+      "update": 3,
+      "pre_update_energy": -0.019807527624700005,
+      "rates": [
+        0.49949652777777775,
+        0.2704166666666667
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.006165834763074739,
+      "length": 0.006165834763074739,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0003142981490675667,
+      "common_gain": 0.0003142981490675667,
+      "cap_fraction": {
+        "readout": 0.2664210729606706,
+        "neural": 1.0,
+        "angular": 0.6879285538254523,
+        "projection": 0.20012144997904863
+      },
+      "update": 4,
+      "pre_update_energy": -0.019800684832208208,
+      "rates": [
+        0.5017013888888888,
+        0.2663888888888889
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.006762524286597551,
+      "length": 0.006762524286597551,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0003281338733445668,
+      "common_gain": 0.0003281338733445668,
+      "cap_fraction": {
+        "readout": 0.5025590411230826,
+        "neural": 0.9999999999999999,
+        "angular": 0.9411640793628939,
+        "projection": 0.23257313365010715
+      },
+      "update": 5,
+      "pre_update_energy": -0.01980399205994727,
+      "rates": [
+        0.49795138888888885,
+        0.2697222222222222
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.005325014154181702,
+      "length": 0.005325014154181702,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0003007016551412197,
+      "common_gain": 0.0003007016551412197,
+      "cap_fraction": {
+        "readout": 0.28914224973308944,
+        "neural": 0.8969418445618957,
+        "angular": 0.9999999999999999,
+        "projection": 0.38531314181345355
+      },
+      "update": 6,
+      "pre_update_energy": -0.019802349223388655,
+      "rates": [
+        0.4996354166666667,
+        0.2634722222222222
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.007021170540808987,
+      "length": 0.007021170540808987,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00034585018277768055,
+      "common_gain": 0.00034585018277768055,
+      "cap_fraction": {
+        "readout": 0.4708166537004484,
+        "neural": 1.0,
+        "angular": 0.38421632376538073,
+        "projection": 0.4414480819411159
+      },
+      "update": 7,
+      "pre_update_energy": -0.019807146823544876,
+      "rates": [
+        0.5004340277777777,
+        0.26069444444444445
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.013830811803954299,
+      "length": 0.013830811803954299,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0014902035986113663,
+      "common_gain": 0.0014902035986113663,
+      "cap_fraction": {
+        "readout": 0.13692330211009832,
+        "neural": 0.9224900030851686,
+        "angular": 0.9999999999999999,
+        "projection": 0.334461891317036
+      },
+      "update": 8,
+      "pre_update_energy": -0.019805936635017177,
+      "rates": [
+        0.4978124999999999,
+        0.27
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.0054599107592110474,
+      "length": 0.0054599107592110474,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00028048603418194345,
+      "common_gain": 0.00028048603418194345,
+      "cap_fraction": {
+        "readout": 0.12284719670391707,
+        "neural": 1.0,
+        "angular": 0.44312494846067174,
+        "projection": 0.24969602168983687
+      },
+      "update": 9,
+      "pre_update_energy": -0.019805771127183444,
+      "rates": [
+        0.501736111111111,
+        0.2651388888888889
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.005302391119118933,
+      "length": 0.005302391119118933,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00030362126056607275,
+      "common_gain": 0.00030362126056607275,
+      "cap_fraction": {
+        "readout": 0.2602398725596374,
+        "neural": 1.0,
+        "angular": 0.7306479924718354,
+        "projection": 0.23971472884720768
+      },
+      "update": 10,
+      "pre_update_energy": -0.019803920461658804,
+      "rates": [
+        0.4986979166666667,
+        0.2573611111111111
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.004645693703518596,
+      "length": 0.004645693703518596,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0002411457926687182,
+      "common_gain": 0.0002411457926687182,
+      "cap_fraction": {
+        "readout": 0.5379804191139671,
+        "neural": 0.8446487922552851,
+        "angular": 0.9999999999999999,
+        "projection": 0.2706270148822862
+      },
+      "update": 11,
+      "pre_update_energy": -0.019801752318792925,
+      "rates": [
+        0.49480902777777774,
+        0.25680555555555556
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.004680522463722468,
+      "length": 0.004680522463722468,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00026406156389412443,
+      "common_gain": 0.00026406156389412443,
+      "cap_fraction": {
+        "readout": 0.1865968152014107,
+        "neural": 1.0000000000000002,
+        "angular": 0.5031274093736109,
+        "projection": 0.20702833582782454
+      },
+      "update": 12,
+      "pre_update_energy": -0.019804446194552107,
+      "rates": [
+        0.5018923611111109,
+        0.26430555555555546
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.00498732918226362,
+      "length": 0.00498732918226362,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0002970383359374503,
+      "common_gain": 0.0002970383359374503,
+      "cap_fraction": {
+        "readout": 0.08660159726098027,
+        "neural": 1.0,
+        "angular": 0.6964881452448408,
+        "projection": 0.1186257162075496
+      },
+      "update": 13,
+      "pre_update_energy": -0.019808328723685247,
+      "rates": [
+        0.5024479166666668,
+        0.259861111111111
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.006958459366255696,
+      "length": 0.006958459366255696,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00034380920224575035,
+      "common_gain": 0.00034380920224575035,
+      "cap_fraction": {
+        "readout": 0.6411971082773298,
+        "neural": 1.0,
+        "angular": 0.7212269748371996,
+        "projection": 0.16967006253150319
+      },
+      "update": 14,
+      "pre_update_energy": -0.01980834319735153,
+      "rates": [
+        0.5001215277777779,
+        0.26944444444444443
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.0040492385842215385,
+      "length": 0.0040492385842215385,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00022948905261422682,
+      "common_gain": 0.00022948905261422682,
+      "cap_fraction": {
+        "readout": 0.4203699820980541,
+        "neural": 0.7333910957783846,
+        "angular": 0.9999999999999999,
+        "projection": 0.19741601277975765
+      },
+      "update": 15,
+      "pre_update_energy": -0.0198070650244935,
+      "rates": [
+        0.4985763888888889,
+        0.26611111111111113
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.005526049184929204,
+      "length": 0.005526049184929204,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00027937114206389027,
+      "common_gain": 0.00027937114206389027,
+      "cap_fraction": {
+        "readout": 0.17270322477513272,
+        "neural": 1.0,
+        "angular": 0.7240043506967481,
+        "projection": 0.19843441546425225
+      },
+      "update": 16,
+      "pre_update_energy": -0.01980713508174407,
+      "rates": [
+        0.5014409722222223,
+        0.2556944444444444
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.006384954379952592,
+      "length": 0.006384954379952592,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00040842554316994665,
+      "common_gain": 0.00040842554316994665,
+      "cap_fraction": {
+        "readout": 0.2161395911936207,
+        "neural": 1.0,
+        "angular": 0.766129172584503,
+        "projection": 0.19331868316481743
+      },
+      "update": 17,
+      "pre_update_energy": -0.019803904373936466,
+      "rates": [
+        0.5021180555555556,
+        0.26708333333333334
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.0020693834358942744,
+      "length": 0.0020693834358942744,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0001224836670054162,
+      "common_gain": 0.0001224836670054162,
+      "cap_fraction": {
+        "readout": 0.08246121838237545,
+        "neural": 0.27520452248027055,
+        "angular": 0.9999999999999999,
+        "projection": 0.09833688433268961
+      },
+      "update": 18,
+      "pre_update_energy": -0.0198089108423235,
+      "rates": [
+        0.5008854166666665,
+        0.26375000000000004
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.004964372464273588,
+      "length": 0.004964372464273588,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00022339702150979803,
+      "common_gain": 0.00022339702150979803,
+      "cap_fraction": {
+        "readout": 0.15149885235434762,
+        "neural": 0.8968845991956277,
+        "angular": 0.9999999999999999,
+        "projection": 0.23360905787723532
+      },
+      "update": 19,
+      "pre_update_energy": -0.019805504243849976,
+      "rates": [
+        0.5000694444444443,
+        0.27458333333333335
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.00385936625797712,
+      "length": 0.00385936625797712,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00021603125676827216,
+      "common_gain": 0.00021603125676827216,
+      "cap_fraction": {
+        "readout": 0.44255801512789644,
+        "neural": 1.0000000000000002,
+        "angular": 0.49893617961213155,
+        "projection": 0.08152095121188466
+      },
+      "update": 20,
+      "pre_update_energy": -0.019804437946191484,
+      "rates": [
+        0.4964236111111112,
+        0.26222222222222225
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.00696744529395238,
+      "length": 0.00696744529395238,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0004057453105445429,
+      "common_gain": 0.0004057453105445429,
+      "cap_fraction": {
+        "readout": 0.32580811283484035,
+        "neural": 1.0,
+        "angular": 0.8897819092880916,
+        "projection": 0.15503173228533518
+      },
+      "update": 21,
+      "pre_update_energy": -0.019807879310769074,
+      "rates": [
+        0.49826388888888884,
+        0.26041666666666663
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.005427200913372902,
+      "length": 0.005427200913372902,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00028789524523847203,
+      "common_gain": 0.00028789524523847203,
+      "cap_fraction": {
+        "readout": 0.32931045738464554,
+        "neural": 1.0,
+        "angular": 0.7433304016725891,
+        "projection": 0.19405736960971603
+      },
+      "update": 22,
+      "pre_update_energy": -0.019809678983418358,
+      "rates": [
+        0.5006597222222223,
+        0.24902777777777776
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.00461144805273981,
+      "length": 0.00461144805273981,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00011504237460597212,
+      "common_gain": 0.00011504237460597212,
+      "cap_fraction": {
+        "readout": 0.37711250482151004,
+        "neural": 1.0,
+        "angular": 0.3315984463410755,
+        "projection": 0.15564313502664992
+      },
+      "update": 23,
+      "pre_update_energy": -0.019805244759265185,
+      "rates": [
+        0.5013541666666668,
+        0.2725000000000001
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.00522664129660517,
+      "length": 0.00522664129660517,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00013098576267580128,
+      "common_gain": 0.00013098576267580128,
+      "cap_fraction": {
+        "readout": 0.17079103936086484,
+        "neural": 1.0,
+        "angular": 0.5218423492564406,
+        "projection": 0.11274082753562834
+      },
+      "update": 24,
+      "pre_update_energy": -0.019801996937701776,
+      "rates": [
+        0.5007118055555556,
+        0.2680555555555556
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.005846159739100845,
+      "length": 0.005846159739100845,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.000134365436979289,
+      "common_gain": 0.000134365436979289,
+      "cap_fraction": {
+        "readout": 0.1103577937023339,
+        "neural": 1.0,
+        "angular": 0.372051354201565,
+        "projection": 0.11899251359576875
+      },
+      "update": 25,
+      "pre_update_energy": -0.019806546102820226,
+      "rates": [
+        0.5030729166666668,
+        0.26736111111111105
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.005154882782932235,
+      "length": 0.005154882782932235,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.000132227796402161,
+      "common_gain": 0.000132227796402161,
+      "cap_fraction": {
+        "readout": 0.22454563516471887,
+        "neural": 1.0,
+        "angular": 0.7855923869279319,
+        "projection": 0.19973709651855656
+      },
+      "update": 26,
+      "pre_update_energy": -0.0198071221386867,
+      "rates": [
+        0.5014930555555556,
+        0.2770833333333333
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.004101731446753966,
+      "length": 0.004101731446753966,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00010741489585983952,
+      "common_gain": 0.00010741489585983952,
+      "cap_fraction": {
+        "readout": 0.33788511624239137,
+        "neural": 0.861172081153209,
+        "angular": 0.9999999999999999,
+        "projection": 0.21355621817734025
+      },
+      "update": 27,
+      "pre_update_energy": -0.019804884807454643,
+      "rates": [
+        0.49970486111111106,
+        0.2543055555555556
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.005855267797821533,
+      "length": 0.005855267797821533,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0001574352767398886,
+      "common_gain": 0.0001574352767398886,
+      "cap_fraction": {
+        "readout": 0.08310263226875743,
+        "neural": 1.0,
+        "angular": 0.23420597700705215,
+        "projection": 0.23536178553963066
+      },
+      "update": 28,
+      "pre_update_energy": -0.01980559375123605,
+      "rates": [
+        0.49671875,
+        0.25736111111111115
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.006358172487488328,
+      "length": 0.006358172487488328,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0001491756908603631,
+      "common_gain": 0.0001491756908603631,
+      "cap_fraction": {
+        "readout": 0.175018032220709,
+        "neural": 1.0,
+        "angular": 0.8061526134665624,
+        "projection": 0.20160527381013923
+      },
+      "update": 29,
+      "pre_update_energy": -0.019808109209018696,
+      "rates": [
+        0.4960590277777778,
+        0.28055555555555556
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.007001328166078707,
+      "length": 0.007001328166078707,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.00015269347612423135,
+      "common_gain": 0.00015269347612423135,
+      "cap_fraction": {
+        "readout": 0.3489636507956595,
+        "neural": 1.0,
+        "angular": 0.9765333226339629,
+        "projection": 0.20794835953765906
+      },
+      "update": 30,
+      "pre_update_energy": -0.01980487378426138,
+      "rates": [
+        0.5019097222222222,
+        0.25388888888888894
+      ]
+    },
+    {
+      "original_limit": "neural",
+      "common_length": 0.00546104444037153,
+      "length": 0.00546104444037153,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 0.0001408020575196161,
+      "common_gain": 0.0001408020575196161,
+      "cap_fraction": {
+        "readout": 0.3824077237561246,
+        "neural": 1.0,
+        "angular": 0.5094667779843438,
+        "projection": 0.09606572977240177
+      },
+      "update": 31,
+      "pre_update_energy": -0.019809828870559064,
+      "rates": [
+        0.4997222222222223,
+        0.26916666666666667
+      ]
+    },
+    {
+      "original_limit": "angular",
+      "common_length": 0.0032146884637670402,
+      "length": 0.0032146884637670402,
+      "iterations": 0,
+      "fallback": false,
+      "quadratic_gain": 9.203986392318617e-05,
+      "common_gain": 9.203986392318617e-05,
+      "cap_fraction": {
+        "readout": 0.39024906771918677,
+        "neural": 0.6039252589895053,
+        "angular": 0.9999999999999999,
+        "projection": 0.1127573181011801
+      },
+      "update": 32,
+      "pre_update_energy": -0.019810581669041625,
+      "rates": [
+        0.5021180555555556,
+        0.27041666666666664
+      ]
+    }
+  ],
+  "offset": -1.9763813458205632,
+  "wall_seconds": 121.727181535
+}

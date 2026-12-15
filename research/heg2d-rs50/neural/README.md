@@ -1,5 +1,9 @@
 # Neural correlations and backflow for HEG2D at rs = 50
 
+## Bounded optimizer and longer training
+
+The [matched CPU continuation study](grouped-results) adds 32 updates to each regularized checkpoint. In four fresh paired evaluations, bounded stochastic reconfiguration lowered energy by 0.782 ± 0.175 microhartree per electron relative to the same training schedule with global scaling. Independent direct measurements could not resolve the ranking. Both sets of checkpoints and the raw samples are archived. Run `python grouped-results/replay.py` to reconstruct the estimates from the archived data.
+
 ## Trainable projection experiment
 
 [Results, checkpoints, and reproduction instructions](learned-results) cover six fits and fourteen fresh evaluations. The regularized projection improved the previous combined state by 0.859 ± 0.061 microhartree per electron. Paired measurements against equally trained controls attribute 0.345 ± 0.046 to enabling the regularized projection. These are means across two training repeats. Independent absolute measurements alone do not resolve the incremental gain. No upstream submission was changed.
