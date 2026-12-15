@@ -1,0 +1,67 @@
+name: HEG2D spin map second sampler extended measurement
+on:
+  push:
+    branches: [heg2d-rs50-grouped]
+    paths: ['.github/workflows/heg2d-spin-second.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OMP_NUM_THREADS: "2"
+  OPENBLAS_NUM_THREADS: "1"
+  VREV: 922cbd9e751712b2247d7328967ea5c1f32ec582
+  V: /tmp/qmbl-verifier
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 138
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [975422]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install pinned QMBL verifier
+        run: |
+          git clone https://github.com/quantum-many-body-leaderboard/verifier.git "$V"
+          git -C "$V" checkout "$VREV"
+          python -m pip install -r "$V/requirements.txt"
+      - name: Check forward references and score the frozen joint state
+        run: |
+          seed=${{ matrix.seed }}
+          mkdir -p results
+          echo "4a978b4845fb1b5b9e72a81916a7bdc29f383d4e97ddab3cf650a9f08e0f615b  spin-results/state.py" | sha256sum -c
+          # This runner cannot create nested user namespaces. Only score our pinned local code.
+          export QMBL_CHILD_SANDBOX=0
+          python spin_configs.py
+          mv configs.npz "results/configs-$seed.npz"
+          args=(--instance-file ../instance.json --state "jax:$PWD/spin-results/state.py:build" --params "$PWD/mode-results/low_spin_685120.npz")
+          python "$V/op_verify.py" logpsi-check "${args[@]}" --configs "results/configs-$seed.npz" | tee "results/check-$seed.json"
+          python -c 'import json,sys; assert json.load(open(sys.argv[1]))["pass"]' "results/check-$seed.json"
+          variant=()
+          if [ "$seed" = 975422 ]; then variant=(--second); fi
+          python "$V/op_verify.py" score "${args[@]}" "${variant[@]}" --seed "$seed" --min-samples 65536 --max-hours 2.0 --out "results/score-$seed.json"
+          cat "results/score-$seed.json"
+      - name: Combine the original first measurement with the full second measurement
+        run: |
+          cp spin-results/verification/score-975421.json results/
+          python "$V/op_verify.py" combine --instance-file ../instance.json results/score-975421.json results/score-975422.json --out results/combined.json
+          cat results/combined.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spin-extended-measurement
+          path: research/heg2d-rs50/neural/results/
+          retention-days: 60
+          if-no-files-found: error
