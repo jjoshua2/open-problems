@@ -88,3 +88,8 @@ on the verified SJB state (nj_train.py, n1 24 + n2 24 iterations, average 16-23 
 s3_avg + the neural part (best.sh, nj_joint.py, 16 iterations, average 8-15 = best_state.npz = states/square_42_P_21_21_50/final_state.npz).
 Paired reweighted comparison against the 49-parameter verified state (pair_best_31..33.json): -1.21(27), -1.70(32), -2.24(32) uHa/e.
 Official verifier (state_ext_nj.py, 2 seeds x 65536, combine): -0.019786290 +- 3.86e-07, verified True, new_record True.
+
+
+## HEG2D/square_74_P_37_37_50
+
+Extended SJB state (49 parameters, state_ext_lean.py), trained from the square_42_P_21_21_50 stage-2 iteration-14 state rescaled with transfer.py, same two SR stages as above (training/square_74_P_37_37_50/, average of stage-2 checkpoints 12-24). Official verifier, 2 seeds x 65536, combine: -0.019740693 +- 4.02e-07, verified True, new_record True (states/square_74_P_37_37_50/).
