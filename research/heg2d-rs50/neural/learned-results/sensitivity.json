@@ -1,0 +1,20 @@
+{
+  "fixed_minus_base": {
+    "full": -4.097698082603657e-07,
+    "min_omitting_one": -4.193372836937964e-07,
+    "max_omitting_one": -3.83508033991245e-07,
+    "largest_shift": 2.6261774269120686e-08
+  },
+  "learned_minus_base": {
+    "full": -5.894551445848398e-07,
+    "min_omitting_one": -5.97998671468189e-07,
+    "max_omitting_one": -5.806132520854226e-07,
+    "largest_shift": 8.841892499417137e-09
+  },
+  "learned_minus_fixed": {
+    "full": -1.796853363244741e-07,
+    "min_omitting_one": -1.9834603983900911e-07,
+    "max_omitting_one": -1.6812535882319152e-07,
+    "largest_shift": 1.8660703514535026e-08
+  }
+}

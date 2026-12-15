@@ -1,5 +1,9 @@
 # Neural correlations and backflow for HEG2D at rs = 50
 
+## Trainable projection experiment
+
+[Results, checkpoints, and reproduction instructions](learned-results) cover six fits and fourteen fresh evaluations. The regularized projection improved the previous combined state by 0.859 ± 0.061 microhartree per electron. Paired measurements against equally trained controls attribute 0.345 ± 0.046 to enabling the regularized projection. These are means across two training repeats. Independent absolute measurements alone do not resolve the incremental gain. No upstream submission was changed.
+
 ## CPU follow-up experiments
 
 Two frozen candidates improved on the original issue 12 state in paired tests on the 26-electron square cell. The joint fit lowered energy by **2.93 ± 0.29** and the combined fit by **3.09 ± 0.36** microhartree per electron relative to that state. Neither number is a new leaderboard score. The smaller difference between candidates remains uncertain in independent absolute measurements.

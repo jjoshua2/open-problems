@@ -1,0 +1,43 @@
+{
+  "run_ids": [
+    49442407333
+  ],
+  "artifacts": [
+    {
+      "name": "measure-708102",
+      "id": 16834906289,
+      "digest": "sha256:594bf26d323b511a2a37cbfe7d4fac3d6596543637ffc330d08712ed32610da0",
+      "commit": "c7dc15469955bdd69be69cced7637ac6c995ff42"
+    },
+    {
+      "name": "measure-708101",
+      "id": 16834831920,
+      "digest": "sha256:c9d4d09243aa18be21185ed956615af47b257c5d57e7825ae8e7da13add65087",
+      "commit": "c7dc15469955bdd69be69cced7637ac6c995ff42"
+    },
+    {
+      "name": "measure-708204",
+      "id": 16834631444,
+      "digest": "sha256:264776460380a35a59c19e83d551d69f4457023946d6a30ba14e5d6e11dea1eb",
+      "commit": "c7dc15469955bdd69be69cced7637ac6c995ff42"
+    },
+    {
+      "name": "measure-708201",
+      "id": 16834571934,
+      "digest": "sha256:4b102b63fff32525c17bc0db8e5bf76dfae6fca176dc83502bc475d88e5b5cf3",
+      "commit": "c7dc15469955bdd69be69cced7637ac6c995ff42"
+    },
+    {
+      "name": "measure-708104",
+      "id": 16834562264,
+      "digest": "sha256:7611b7bfe375c4dbafa7b64af44fd62b82e40e5dfb2bfb220cdc77710508ca9b",
+      "commit": "c7dc15469955bdd69be69cced7637ac6c995ff42"
+    },
+    {
+      "name": "measure-708202",
+      "id": 16833054866,
+      "digest": "sha256:4b6ffd9a77313339c9e7ed3e3d6f4c1c2742dadddaebe0b9deaf0c29391812eb",
+      "commit": "c7dc15469955bdd69be69cced7637ac6c995ff42"
+    }
+  ]
+}

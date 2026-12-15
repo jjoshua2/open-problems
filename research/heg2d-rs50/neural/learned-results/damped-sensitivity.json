@@ -1,0 +1,20 @@
+{
+  "fixed_minus_base": {
+    "full": -5.139733342349878e-07,
+    "min_omitting_one": -5.27846363888862e-07,
+    "max_omitting_one": -4.984240632938466e-07,
+    "largest_shift": 1.554927094114117e-08
+  },
+  "damped_minus_base": {
+    "full": -8.594384215410145e-07,
+    "min_omitting_one": -8.737979325578946e-07,
+    "max_omitting_one": -8.452849591215894e-07,
+    "largest_shift": 1.43595110168801e-08
+  },
+  "damped_minus_fixed": {
+    "full": -3.4546508730602665e-07,
+    "min_omitting_one": -3.5633918539588333e-07,
+    "max_omitting_one": -3.345817386453745e-07,
+    "largest_shift": 1.0883348660652159e-08
+  }
+}
