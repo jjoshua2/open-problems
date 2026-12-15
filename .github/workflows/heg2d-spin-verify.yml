@@ -27,6 +27,8 @@ jobs:
         seed: [975421, 975422]
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -39,6 +41,9 @@ jobs:
         run: |
           seed=${{ matrix.seed }}
           mkdir -p results
+          echo "4a978b4845fb1b5b9e72a81916a7bdc29f383d4e97ddab3cf650a9f08e0f615b  spin-results/state.py" | sha256sum -c
+          # This runner cannot create nested user namespaces. Only score our pinned local code.
+          export QMBL_CHILD_SANDBOX=0
           python spin_configs.py
           mv configs.npz "results/configs-$seed.npz"
           args=(--instance-file ../instance.json --state "jax:$PWD/spin-results/state.py:build" --params "$PWD/mode-results/low_spin_685120.npz")
@@ -60,6 +65,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
