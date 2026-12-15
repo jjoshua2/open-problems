@@ -2,11 +2,11 @@
  "instance_id": "HEG2D/square_42_P_21_21_50",
  "state": "params.npz",
  "sampler": "all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in",
- "energy_total": -0.8309690546246471,
- "sigma_total": 2.4032440692170452e-05,
- "energy_per_site": -0.019784977491063026,
- "sigma_per_site": 5.722009688612013e-07,
- "variance_total": 9.520502246198724e-06,
+ "energy_total": -0.8310126937347296,
+ "sigma_total": 2.407781783390397e-05,
+ "energy_per_site": -0.019786016517493562,
+ "sigma_per_site": 5.732813769977135e-07,
+ "variance_total": 9.21308170125894e-06,
  "v_score": null,
  "einf": null,
  "dof": 42,
@@ -20,27 +20,27 @@
   {
    "name": "rhat",
    "status": "warn",
-   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0247"
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0324"
   },
   {
    "name": "ess",
    "status": "pass",
-   "detail": "ESS bulk 18282, tail 33789, IAT 3.53"
+   "detail": "ESS bulk 19049, tail 35356, IAT 3.38"
   },
   {
    "name": "sigma_agreement",
    "status": "pass",
-   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.10"
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.13"
   },
   {
    "name": "thermalisation",
    "status": "pass",
-   "detail": "Geweke z +1.73, halves z +0.34, MSER cut 0.0% (z +0.00)"
+   "detail": "Geweke z +0.46, halves z -0.15, MSER cut 0.0% (z +0.00)"
   },
   {
    "name": "tails",
    "status": "pass",
-   "detail": "Hill tail index 4.88 (sqrt-n 5.45, 0.1% 4.88)"
+   "detail": "Hill tail index 5.08 (sqrt-n 5.24, 0.1% 5.08)"
   },
   {
    "name": "acceptance",
@@ -49,51 +49,51 @@
   },
   {
    "name": "modes",
-   "status": "pass",
-   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.078 at +1.14, weight 0.759"
   }
  ],
  "values": {
-  "e_rhat": 1.0054572462768407,
-  "e_rhat_bulk": 1.0054572462768407,
-  "e_rhat_folded": 1.001365010301372,
-  "logabs_rhat": 1.024726063778625,
-  "logabs_rhat_bulk": 1.024726063778625,
-  "logabs_rhat_folded": 1.0050063772213806,
-  "ess_bulk": 18281.758539128412,
-  "ess_tail": 33788.567690560296,
-  "ess_raw": 18554.921048311047,
-  "iat": 3.5320010162999527,
-  "tau_netket": 1.2660005081499763,
-  "sigma": 2.4032440692170452e-05,
-  "sigma_iat": 2.26516777475746e-05,
-  "sigma_blocking": 2.180847742491004e-05,
-  "sigma_chain_means": 2.4032440692170452e-05,
-  "sigma_ratio_max_min": 1.1019770075612965,
+  "e_rhat": 1.0055147276925522,
+  "e_rhat_bulk": 1.0055147276925522,
+  "e_rhat_folded": 1.0013090334903365,
+  "logabs_rhat": 1.032404065132868,
+  "logabs_rhat_bulk": 1.032404065132868,
+  "logabs_rhat_folded": 1.0046706000204106,
+  "ess_bulk": 19048.59354999561,
+  "ess_tail": 35355.526894884235,
+  "ess_raw": 19383.05521498205,
+  "iat": 3.381097524261512,
+  "tau_netket": 1.190548762130756,
+  "sigma": 2.407781783390397e-05,
+  "sigma_iat": 2.180174947278873e-05,
+  "sigma_blocking": 2.139135925635965e-05,
+  "sigma_chain_means": 2.407781783390397e-05,
+  "sigma_ratio_max_min": 1.1255861558561613,
   "blocking_out_of_levels": false,
-  "geweke_z": 1.7349037591251792,
-  "halves_z": 0.3428040642918811,
+  "geweke_z": 0.46076554385916985,
+  "halves_z": -0.15229682817607018,
   "mser_cut_fraction": 0.0,
   "mser_cut_steps": 0,
   "mser_cut_z": 0.0,
-  "alpha": 4.877354236898246,
-  "alpha_sqrt_n": 5.4480681578602965,
-  "alpha_0p1pct": 4.877354236898246,
-  "trim_1e-4_shift_iid_sigma": -0.14981506683483495,
+  "alpha": 5.080223631090743,
+  "alpha_sqrt_n": 5.236112782305817,
+  "alpha_0p1pct": 5.080223631090743,
+  "trim_1e-4_shift_iid_sigma": -0.11518381268100403,
   "acceptance_mean": 1.0,
   "acceptance_chain_min": 1.0,
   "acceptance_last_over_first": 1.0,
   "chains_frozen_last_quarter": 0,
-  "high_chain_fraction": 0.0,
-  "high_chain_delta_logabs": 0.0,
-  "mode_weight": 0.0,
-  "logabs_chain_median_spread": 2.5876768443534033
+  "high_chain_fraction": 0.078125,
+  "high_chain_delta_logabs": 1.1370179181674587,
+  "mode_weight": 0.7592612677071344,
+  "logabs_chain_median_spread": 2.926537028327907
  },
  "n_chains": 128,
  "n_steps": 512,
  "n_samples": 65536,
  "imag_max": 0.0,
- "wall_s": 1384.1982812779897,
+ "wall_s": 5083.948386165008,
  "device": "TFRT_CPU_0",
  "netket": null,
  "jax": "0.8.3",
@@ -108,11 +108,11 @@
   "bound_type": "variational",
   "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
  },
- "margin_per_site": 0.0001309774910630266,
- "z_vs_record": 42.88604939953478,
+ "margin_per_site": 0.00013201651749356324,
+ "z_vs_record": 43.22339112608705,
  "beats_qmbl_bar": true,
  "beats_project_bar": true,
- "state_hash": "bff8a38759f35b88",
+ "state_hash": "466840214b09b70e",
  "physics_gates": [
   {
    "name": "madelung",
@@ -122,14 +122,14 @@
   },
   {
    "name": "kinetic_estimators",
-   "value": 0.6648081314384257,
+   "value": 0.218468662792565,
    "pass": true,
    "status": "pass",
-   "detail": "mean -1/2 (lap + grad^2) log psi 0.04579093 vs mean 1/2 |grad log psi|^2 0.04591736 (difference -1.26e-04 +- 1.90e-04)"
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.04682862 vs mean 1/2 |grad log psi|^2 0.04686491 (difference -3.63e-05 +- 1.66e-04)"
   },
   {
    "name": "continuity",
-   "value": 2.6610824654937915e-11,
+   "value": 2.4790502983762508e-11,
    "pass": true,
    "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
   },
@@ -141,24 +141,24 @@
   },
   {
    "name": "antisymmetry",
-   "value": 1.4210854715202004e-13,
+   "value": 1.1368683772161603e-13,
    "pass": true,
    "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (48 pairs)"
   },
   {
    "name": "twist",
-   "value": 2.984279490192421e-13,
+   "value": 2.4158453015843406e-13,
    "pass": true,
    "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
   }
  ],
  "stop": "budget",
- "step_bohr": 2.2282062517927854,
+ "step_bohr": 2.215359917300789,
  "local_energy": "verifier Ewald (kappa 0.00696451) + kinetic by fwdlap",
  "budget_samples": 65536,
  "qualified": true,
- "__METRIC__": -0.019784977491063026,
+ "__METRIC__": -0.019786016517493562,
  "scorer": "qrec_verify.continuum v1.11",
  "verifier": "op-verify 1 (qrec_verify v1.11)",
- "state_spec": "jax:state_ext_lean.py:build"
+ "state_spec": "jax:state_ext_nj.py:build"
 }

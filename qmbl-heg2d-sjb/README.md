@@ -76,3 +76,15 @@ With V = op_verify.py of github.com/quantum-many-body-leaderboard/verifier at 84
     python $V combine --instance-file instances/HEG2D_square_58_P_29_29_50.json s1.json s2.json
 
 Outputs are in states/<instance>/official_*.json and official_*.log. Licence: Apache-2.0 (code and states).
+
+
+## HEG2D/square_42_P_21_21_50: extended SJB + neural Jastrow (replaces the 49-parameter state, kept in states/square_42_P_21_21_50_sjb49)
+
+log psi = log psi_SJB (state_ext_lean.py) + sum_i a . tanh(W^T q_i + b), q_i = 12 smooth descriptors (6 Gaussian radial features of
+s_ij = N (sin^2 pi dx + sin^2 pi dy) / pi^2, separately for parallel and antiparallel j), hidden width 64 (nj.py; JAX form state_ext_nj.py,
+parameters nn_w, nn_b, nn_a in params.npz). The residual is positive, so the nodes are those of the SJB state. 49 + 896 parameters.
+Training (training/square_42_P_21_21_50_nj/): (1) 20 more SJB SR iterations from s2_024 (longer.sh; s3.log, average of 10-19 = s3_avg.npz); (2) neural Jastrow
+on the verified SJB state (nj_train.py, n1 24 + n2 24 iterations, average 16-23 = nj_nj_state.npz); (3) joint SR of all 945 parameters from
+s3_avg + the neural part (best.sh, nj_joint.py, 16 iterations, average 8-15 = best_state.npz = states/square_42_P_21_21_50/final_state.npz).
+Paired reweighted comparison against the 49-parameter verified state (pair_best_31..33.json): -1.21(27), -1.70(32), -2.24(32) uHa/e.
+Official verifier (state_ext_nj.py, 2 seeds x 65536, combine): -0.019786290 +- 3.86e-07, verified True, new_record True.

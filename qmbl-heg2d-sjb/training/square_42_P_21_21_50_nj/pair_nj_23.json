@@ -1,0 +1,11 @@
+{
+ "a": "A_sjb.npz",
+ "b": "/workspace/hubbard/heg/sjb/nj_runs/square_42_P_21_21_50/nj_state.npz",
+ "seed": 23,
+ "delta_uHa": -1.1540564392349684,
+ "sigma_uHa": 0.16517567262516097,
+ "EA": -0.019783230819330817,
+ "ess_fraction": 0.9790109701592923,
+ "n": 32768,
+ "seconds": 157.9253207169968
+}

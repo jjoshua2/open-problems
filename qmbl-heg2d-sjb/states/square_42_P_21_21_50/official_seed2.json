@@ -2,11 +2,11 @@
  "instance_id": "HEG2D/square_42_P_21_21_50",
  "state": "params.npz",
  "sampler": "all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in",
- "energy_total": -0.8309666708725678,
- "sigma_total": 2.2340677841741873e-05,
- "energy_per_site": -0.019784920735061138,
- "sigma_per_site": 5.319209009938541e-07,
- "variance_total": 9.608388390650313e-06,
+ "energy_total": -0.8310336997891579,
+ "sigma_total": 2.1949638683427715e-05,
+ "energy_per_site": -0.019786516661646616,
+ "sigma_per_site": 5.22610444843517e-07,
+ "variance_total": 9.258600912928903e-06,
  "v_score": null,
  "einf": null,
  "dof": 42,
@@ -20,27 +20,27 @@
   {
    "name": "rhat",
    "status": "warn",
-   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0275"
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0285"
   },
   {
    "name": "ess",
    "status": "pass",
-   "detail": "ESS bulk 18839, tail 32025, IAT 3.40"
+   "detail": "ESS bulk 19379, tail 31174, IAT 3.33"
   },
   {
    "name": "sigma_agreement",
    "status": "pass",
-   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
   },
   {
    "name": "thermalisation",
    "status": "pass",
-   "detail": "Geweke z -0.77, halves z -1.59, MSER cut 0.0% (z +0.00)"
+   "detail": "Geweke z +0.24, halves z -1.16, MSER cut 0.0% (z +0.00)"
   },
   {
    "name": "tails",
    "status": "pass",
-   "detail": "Hill tail index 4.35 (sqrt-n 5.15, 0.1% 4.35)"
+   "detail": "Hill tail index 4.58 (sqrt-n 5.45, 0.1% 4.58)"
   },
   {
    "name": "acceptance",
@@ -50,50 +50,50 @@
   {
    "name": "modes",
    "status": "warn",
-   "detail": "high-log|psi| chains 0.023 at +1.24, weight 0.28"
+   "detail": "high-log|psi| chains 0.047 at +1.30, weight 0.627"
   }
  ],
  "values": {
-  "e_rhat": 1.004977652385883,
-  "e_rhat_bulk": 1.004977652385883,
-  "e_rhat_folded": 1.0013515792910193,
-  "logabs_rhat": 1.0275216076454208,
-  "logabs_rhat_bulk": 1.0275216076454208,
-  "logabs_rhat_folded": 1.0050912299134314,
-  "ess_bulk": 18838.78169967618,
-  "ess_tail": 32024.877922077318,
-  "ess_raw": 19251.202303795802,
-  "iat": 3.40425491176092,
-  "tau_netket": 1.20212745588046,
-  "sigma": 2.2340677841741873e-05,
-  "sigma_iat": 2.2340677841741873e-05,
-  "sigma_blocking": 2.1354573436312895e-05,
-  "sigma_chain_means": 2.2266696412411333e-05,
-  "sigma_ratio_max_min": 1.0461776681407333,
+  "e_rhat": 1.0050076820162919,
+  "e_rhat_bulk": 1.0050076820162919,
+  "e_rhat_folded": 1.0011465268238355,
+  "logabs_rhat": 1.0284963055182543,
+  "logabs_rhat_bulk": 1.0284963055182543,
+  "logabs_rhat_folded": 1.0040594858365979,
+  "ess_bulk": 19379.02829328944,
+  "ess_tail": 31174.18103537992,
+  "ess_raw": 19704.867680631443,
+  "iat": 3.325878714954147,
+  "tau_netket": 1.1629393574770734,
+  "sigma": 2.1949638683427715e-05,
+  "sigma_iat": 2.1676338320470062e-05,
+  "sigma_blocking": 2.1118570130402697e-05,
+  "sigma_chain_means": 2.1949638683427715e-05,
+  "sigma_ratio_max_min": 1.0393525010402382,
   "blocking_out_of_levels": false,
-  "geweke_z": -0.7704852300658014,
-  "halves_z": -1.5873930640856164,
+  "geweke_z": 0.24377931650940343,
+  "halves_z": -1.1596385366062854,
   "mser_cut_fraction": 0.0,
   "mser_cut_steps": 0,
   "mser_cut_z": 0.0,
-  "alpha": 4.346357072459649,
-  "alpha_sqrt_n": 5.1467037007433385,
-  "alpha_0p1pct": 4.346357072459649,
-  "trim_1e-4_shift_iid_sigma": -0.20272171088772875,
+  "alpha": 4.57923935271027,
+  "alpha_sqrt_n": 5.446040077908826,
+  "alpha_0p1pct": 4.57923935271027,
+  "trim_1e-4_shift_iid_sigma": -0.16426807784585767,
   "acceptance_mean": 1.0,
   "acceptance_chain_min": 1.0,
   "acceptance_last_over_first": 1.0,
   "chains_frozen_last_quarter": 0,
-  "high_chain_fraction": 0.0234375,
-  "high_chain_delta_logabs": 1.239419694288756,
-  "mode_weight": 0.2795487489705598,
-  "logabs_chain_median_spread": 2.871773923221504
+  "high_chain_fraction": 0.046875,
+  "high_chain_delta_logabs": 1.2971286647005087,
+  "mode_weight": 0.6274988345363297,
+  "logabs_chain_median_spread": 2.643349069838507
  },
  "n_chains": 128,
  "n_steps": 512,
  "n_samples": 65536,
  "imag_max": 0.0,
- "wall_s": 1433.090616794012,
+ "wall_s": 2677.7394469159917,
  "device": "TFRT_CPU_0",
  "netket": null,
  "jax": "0.8.3",
@@ -108,11 +108,11 @@
   "bound_type": "variational",
   "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
  },
- "margin_per_site": 0.0001309207350611389,
- "z_vs_record": 42.97003099347746,
+ "margin_per_site": 0.00013251666164661632,
+ "z_vs_record": 43.51685564381544,
  "beats_qmbl_bar": true,
  "beats_project_bar": true,
- "state_hash": "bff8a38759f35b88",
+ "state_hash": "466840214b09b70e",
  "physics_gates": [
   {
    "name": "madelung",
@@ -122,14 +122,14 @@
   },
   {
    "name": "kinetic_estimators",
-   "value": 1.0583540635919773,
+   "value": 0.5537367796786142,
    "pass": true,
    "status": "pass",
-   "detail": "mean -1/2 (lap + grad^2) log psi 0.04580811 vs mean 1/2 |grad log psi|^2 0.04597415 (difference -1.66e-04 +- 1.57e-04)"
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.04681972 vs mean 1/2 |grad log psi|^2 0.04690641 (difference -8.67e-05 +- 1.57e-04)"
   },
   {
    "name": "continuity",
-   "value": 2.7571611660448525e-11,
+   "value": 2.4486856986527528e-11,
    "pass": true,
    "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
   },
@@ -141,24 +141,24 @@
   },
   {
    "name": "antisymmetry",
-   "value": 1.1368683772161603e-13,
+   "value": 9.947598300641403e-14,
    "pass": true,
    "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (48 pairs)"
   },
   {
    "name": "twist",
-   "value": 2.5579538487363607e-13,
+   "value": 2.1316282072803006e-13,
    "pass": true,
    "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
   }
  ],
  "stop": "budget",
- "step_bohr": 2.2446290689989996,
+ "step_bohr": 2.236925813100305,
  "local_energy": "verifier Ewald (kappa 0.00696451) + kinetic by fwdlap",
  "budget_samples": 65536,
  "qualified": true,
- "__METRIC__": -0.019784920735061138,
+ "__METRIC__": -0.019786516661646616,
  "scorer": "qrec_verify.continuum v1.11",
  "verifier": "op-verify 1 (qrec_verify v1.11)",
- "state_spec": "jax:state_ext_lean.py:build"
+ "state_spec": "jax:state_ext_nj.py:build"
 }
