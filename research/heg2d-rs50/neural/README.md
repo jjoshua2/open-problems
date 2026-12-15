@@ -2,6 +2,7 @@
 
 ## Three-wave correlations in the 26-electron cell
 
+- [Shared steps and the Jacobian test](HEG2D-geometry) found a paired change of −0.243 ± 0.085 µHa/electron over the 12-step joint model by scaling both corrections to 18 steps. [Candidate checkpoints](HEG2D-geometry/geometry/steps18) await independent verification.
 - [Joint amplitude and backflow](HEG2D-joint-wave) reduced the paired energy by an additional 0.375 ± 0.035 µHa/electron. Most of this gain remained with the previous nodes fixed.
 - [Wave backflow](HEG2D-wave-backflow) moves the nodes using twelve coefficients on a frozen amplitude model. The paired energy change was −0.656 ± 0.131 µHa/electron. [States](HEG2D-wave-backflow/flow/states) and [diagnostics](HEG2D-wave-backflow/flow/summary.json) include two starting checkpoints.
 - [Three-wave amplitudes](HEG2D-triads) compares charge and spin triples with a pair-only fit. The two folders contain the unpacked research packages. Run the replay commands from each package directory. For full regeneration, copy the contents of HEG2D-triads and then HEG2D-wave-backflow into a disposable copy of this neural directory.
