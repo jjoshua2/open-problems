@@ -1,5 +1,11 @@
 # Neural correlations and backflow for HEG2D at rs = 50
 
+## 26-electron spin experiments
+
+- [Two-shell coordinate map](spin-results) with independent amplitude and coordinate controls.
+- [Joint amplitude and coordinate fit](response-results) with frozen checkpoints, paired series and numerical checks.
+- [Queued QMBL submission](https://github.com/quantum-many-body-leaderboard/open-problems/pull/15) for the earlier neural-backflow checkpoint. The experiments above are on a separate branch.
+
 ## Physics follow-up for issue 12
 
 [Collective modes and spin correlations](mode-results) compares a classical square-cell instability with quantum trials on two frozen models. The most promising result comes from refitting eight existing spin coefficients. Four fresh paired evaluations give a mean energy change of −0.517 ± 0.285 microhartree per electron. The effect varies by starting checkpoint. The submitted state remains unchanged.

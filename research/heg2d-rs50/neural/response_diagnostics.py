@@ -57,6 +57,8 @@ def analyze(p):
                     trimmed = ratio(y.ravel()[keep],l.ravel()[keep])-ratio(e0.ravel()[keep],prev[:,:,0].ravel()[keep])
                     row["arms"][name] = dict(logw_rhat=rank_split(l),top10_fraction=frac,
                                             drop_top10_vs_previous=trimmed,halves_vs_previous=halves)
+            if (p/f"box_{s}.npz").is_file():
+                row["box_sha256"] = digest(p/f"box_{s}.npz")
             info["samples"][s] = row
     (p/"provenance.json").write_text(json.dumps(info,indent=2,allow_nan=False)+"\n")
 
