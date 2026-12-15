@@ -1,0 +1,15 @@
+L 4 N 16 spatial group 128 full group 256
+bonds J1 32 J2 32
+representatives 107 scan 0s
+fill 0s sum of orbit sizes 12870
+1 np.float64(-0.8050966922241128) E/site -0.050318543264 residual 3.60e+00 0s
+2 np.float64(-3.9974871287206253) E/site -0.249842945545 residual 2.96e+00 0s
+3 np.float64(-5.417124109199129) E/site -0.338570256825 residual 2.76e+00 0s
+5 np.float64(-6.995283769780279) E/site -0.437205235611 residual 1.52e+00 0s
+10 np.float64(-8.446057703459648) E/site -0.527878606466 residual 1.96e-01 0s
+15 np.float64(-8.457895573497124) E/site -0.528618473344 residual 1.12e-02 0s
+20 np.float64(-8.457923331087216) E/site -0.528620208193 residual 3.11e-04 0s
+25 np.float64(-8.457923351382501) E/site -0.528620209461 residual 7.12e-06 0s
+30 np.float64(-8.457923351394841) E/site -0.528620209462 residual 1.38e-07 0s
+35 np.float64(-8.457923351394847) E/site -0.528620209462 residual 1.58e-09 0s
+RESULT {"L": 4, "N": 16, "J2": 0.5, "sector": "S^z=0, k=(0,0), C4v A1, spin-inversion even", "dim": 107, "iterations": 35, "E_total_SS": -8.457923351394847, "E_per_site_SS": -0.5286202094621779, "E_total_pauli": -33.83169340557939, "residual_estimate": 1.584243122482722e-09, "second_ritz_per_site": -0.45771242824095887, "seconds": 0.41498899459838867}

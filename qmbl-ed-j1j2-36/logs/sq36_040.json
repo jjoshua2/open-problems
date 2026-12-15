@@ -1,0 +1,14 @@
+{
+ "L": 6,
+ "N": 36,
+ "J2": 0.4,
+ "sector": "S^z=0, k=(0,0), C4v A1, spin-inversion even",
+ "dim": 15804956,
+ "iterations": 60,
+ "E_total_SS": -19.070820206998913,
+ "E_per_site_SS": -0.5297450057499699,
+ "E_total_pauli": -76.28328082799565,
+ "residual_estimate": 5.400664033183852e-08,
+ "second_ritz_per_site": -0.5014639785343205,
+ "seconds": 2598.9425070285797
+}
