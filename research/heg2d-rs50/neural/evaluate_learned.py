@@ -14,12 +14,12 @@ LABELS = ("base", "fixed", "learned")
 RUNS = {310052:(426601,426602,426603,426604), 685120:(593701,593702,593703,593704)}
 
 
-def states(seed):
+def states(seed,arms=LABELS):
     base = m.load()
     offsets = [0.]
     params = [tuple(base.values())]
     hashes = [m.SHA]
-    for arm in LABELS[1:]:
+    for arm in arms[1:]:
         path = ROOT/f"{arm}_{seed}"
         info = json.loads(path.with_suffix(".json").read_text())
         check = json.loads(Path(str(path)+"-check.json").read_text())
@@ -89,7 +89,7 @@ def sample(seeds,starts,s0,s1,s2,offsets,burn,n,thin):
     return values,rates
 
 
-def report(v):
+def report(v,arms=LABELS):
     e,w = v[:,:,:3],v[:,:,3:]
     assert np.isfinite(v).all() and (w>=0).all()
     np.testing.assert_allclose(w.sum(2),1.,atol=1e-13,rtol=0)
@@ -100,16 +100,22 @@ def report(v):
                fractions=w.mean((0,1)).tolist())
     for a,b in [(1,0),(2,0),(2,1)]:
         s = m.ang.b.stats(influence[:,:,a]-influence[:,:,b])
-        out[LABELS[a]+"_minus_"+LABELS[b]] = dict(delta=float(means[a]-means[b]),
+        out[arms[a]+"_minus_"+arms[b]] = dict(delta=float(means[a]-means[b]),
             sem=s["sem"],chains=s["chain_sem"],blocks=s["block_sem"])
     return out
 
 
 def run(seed):
     start = time.monotonic()
-    train = next(k for k,v in RUNS.items() if seed in v)
-    mode = RUNS[train].index(seed)
-    states_,offsets,hashes = states(train)
+    damped = seed in (708101,708102,708201,708202,708104,708204)
+    arms = ("base","fixed","damped") if damped else LABELS
+    if damped:
+        train = 310052 if seed < 708200 else 685120
+        mode = seed%10-1
+    else:
+        train = next(k for k,v in RUNS.items() if seed in v)
+        mode = RUNS[train].index(seed)
+    states_,offsets,hashes = states(train,arms)
     rng = np.random.default_rng(seed)
     burn,thin = 16000,26
     chains,n = (32,512) if mode<2 else (40,768)
@@ -124,11 +130,11 @@ def run(seed):
             np.testing.assert_allclose(q,ref,atol=1e-10,rtol=0)
             np.testing.assert_allclose(w,np.exp(log-ref),atol=1e-10,rtol=0)
         v,rates = sample(seeds,starts,states_[0],states_[1],states_[2],offsets,burn,n,thin)
-        info = report(v)
+        info = report(v,arms)
         np.savez_compressed(out+".npz",values=v,rates=rates)
         arm = "mixture"
     else:
-        arm = LABELS[mode-1]
+        arm = arms[mode-1]
         e,_,_,_,rates = m.batch(seeds,starts,states_[mode-1],np.full(chains,.0064),burn,n,thin,True)
         assert np.isfinite(e).all()
         info = m.ang.b.stats(e)

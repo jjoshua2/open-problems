@@ -1,0 +1,19 @@
+{
+  "run_ids": [
+    49441850860
+  ],
+  "artifacts": [
+    {
+      "name": "damped-310052",
+      "id": 16834735956,
+      "digest": "sha256:cb5df8047b0bd13fd452f59b1d2b0450605dc67d6635c387a0075c0bbd6d8b92",
+      "commit": "7ce54f8ffeab654de74f0de32de5b352f2b3cc10"
+    },
+    {
+      "name": "damped-685120",
+      "id": 16834671371,
+      "digest": "sha256:ad8df5988a07e69277fc0064e1529893fb16aa0b5a3ebd8e68ab5c57c9bfd3b2",
+      "commit": "7ce54f8ffeab654de74f0de32de5b352f2b3cc10"
+    }
+  ]
+}

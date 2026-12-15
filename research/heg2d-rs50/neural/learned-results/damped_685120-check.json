@@ -1,0 +1,28 @@
+{
+  "path": "damped_685120.npz",
+  "sha256": "732bda276d505f1f9db4fdb9e29a1dc855b2498c52229feb89f6b22d924a121b",
+  "checks": [
+    {
+      "energy_error": 5.898059818321144e-17,
+      "max_error": 3.019806626980426e-13,
+      "projection_error": 1.0202949596305189e-13,
+      "log_error": 3.099742684753437e-13
+    },
+    {
+      "energy_error": 1.457167719820518e-16,
+      "max_error": 4.2099657093785936e-13,
+      "projection_error": 2.5757174171303632e-14,
+      "log_error": 3.446132268436486e-13
+    },
+    {
+      "energy_error": 1.1934897514720433e-15,
+      "max_error": 7.787548383930698e-12,
+      "projection_error": 1.4992451724538114e-12,
+      "log_error": 3.8813396940895473e-13
+    }
+  ],
+  "columns": 1075,
+  "exchange": true,
+  "periodic": true,
+  "original_parity": true
+}

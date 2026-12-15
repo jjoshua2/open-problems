@@ -12,7 +12,12 @@ from audit_statistics import custom_rank_split_rhat as rhat
 
 BASE = HERE.parent/"combined-results/combined.npz"
 RUNS = {310052:(426601,426602,426603,426604),685120:(593701,593702,593703,593704)}
-ARMS = ["base","fixed","learned"]
+DAMPED = "--damped" in sys.argv
+if DAMPED:
+    # The original independent fixed-control direct runs are shared across
+    # the two reports. Each paired measurement uses its own fresh seed.
+    RUNS = {310052:(708101,708102,426603,708104),685120:(708201,708202,593703,708204)}
+ARMS = ["base","fixed","damped" if DAMPED else "learned"]
 PAIRS = [(1,0),(2,0),(2,1)]
 
 
@@ -110,7 +115,9 @@ def main():
         for index,s in enumerate(runs):
             name = f"measure_{s}"
             info = read(name)
-            assert info["seed"]==s and info["training"]==seed and info["hashes"]==hashes
+            assert info["seed"]==s and info["training"]==seed and info["hashes"][:2]==hashes[:2]
+            if index!=2:
+                assert info["hashes"]==hashes
             with np.load(HERE/(name+".npz"),allow_pickle=False) as data:
                 np.testing.assert_allclose(data["rates"].mean(0),info["rates"])
                 if index<2:
@@ -133,10 +140,10 @@ def main():
     for label in ARMS[1:]:
         rows = [r for r in direct.values() if r["arm"]==label]
         direct_summary[label] = summarize([r["mean"] for r in rows],[r["sem"] for r in rows])
-    direct_summary["learned_minus_fixed"] = summarize(
+    direct_summary[ARMS[2]+"_minus_fixed"] = summarize(
         [direct[v[3]]["mean"]-direct[v[2]]["mean"] for v in RUNS.values()],
         [np.hypot(direct[v[3]]["sem"],direct[v[2]]["sem"]) for v in RUNS.values()])
-    return dict(units="Ha/electron",training_seeds=list(RUNS),paired=paired_summary,
+    return dict(arms=ARMS,units="Ha/electron",training_seeds=list(RUNS),paired=paired_summary,
                 direct=direct_summary,measurements=measurements,standalone=direct)
 
 

@@ -1,0 +1,38 @@
+name: HEG2D damped projection evaluation
+on:
+  push:
+    branches: [heg2d-rs50-learned]
+    paths: ['.github/workflows/heg2d-damped-eval.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  JAX_PLATFORMS: cpu
+  JAX_ENABLE_X64: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  NUMBA_NUM_THREADS: "4"
+  OMP_NUM_THREADS: "1"
+defaults:
+  run:
+    shell: bash
+    working-directory: research/heg2d-rs50/neural
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [708101, 708102, 708201, 708202, 708104, 708204]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r ../requirements.txt
+      - run: python evaluate_learned.py ${{ matrix.seed }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measure-${{ matrix.seed }}
+          if-no-files-found: error
+          path: research/heg2d-rs50/neural/measure_${{ matrix.seed }}.*
