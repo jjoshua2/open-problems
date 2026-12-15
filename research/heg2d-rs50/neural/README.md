@@ -1,5 +1,9 @@
 # Neural correlations and backflow for HEG2D at rs = 50
 
+## Physics follow-up for issue 12
+
+[Collective modes and spin correlations](mode-results) compares a classical square-cell instability with quantum trials on two frozen models. The most promising result comes from refitting eight existing spin coefficients. Four fresh paired evaluations give a mean energy change of −0.517 ± 0.285 microhartree per electron. The effect varies by starting checkpoint. The submitted state remains unchanged.
+
 ## Bounded optimizer and longer training
 
 The [matched CPU continuation study](grouped-results) adds 32 updates to each regularized checkpoint. In four fresh paired evaluations, bounded stochastic reconfiguration lowered energy by 0.782 ± 0.175 microhartree per electron relative to the same training schedule with global scaling. Independent direct measurements could not resolve the ranking. Both sets of checkpoints and the raw samples are archived. Run `python grouped-results/replay.py` to reconstruct the estimates from the archived data.
