@@ -2,6 +2,7 @@
 
 ## Three-wave correlations in the 26-electron cell
 
+- [Multiscale charge response and Gaussian backflow](HEG2D-multiscale) improved on the previous charge model by 1.907 ± 0.310 µHa/electron across six new runs. The [tuned adapter](HEG2D-multiscale/response2/tuned) uses the original 18-step checkpoint arrays. Independent verification is pending.
 - [Charge backflow from the spin–charge decomposition](HEG2D-spin-charge) lowered the estimated energy by 1.262 ± 0.111 µHa/electron relative to 18 steps. A structure-factor rule retained 94% of the gain with 17 fitted coefficients. [Candidate states](HEG2D-spin-charge/signed/states) await independent verification.
 - [Shared steps and the Jacobian test](HEG2D-geometry) found a paired change of −0.243 ± 0.085 µHa/electron over the 12-step joint model by scaling both corrections to 18 steps. [Candidate checkpoints](HEG2D-geometry/geometry/steps18) await independent verification.
 - [Joint amplitude and backflow](HEG2D-joint-wave) reduced the paired energy by an additional 0.375 ± 0.035 µHa/electron. Most of this gain remained with the previous nodes fixed.
