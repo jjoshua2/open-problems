@@ -10,6 +10,9 @@ rng=np.random.default_rng(637881)
 W=rng.normal(0,.7/np.sqrt(D),(D,H-1)); B=rng.normal(0,.5,H-1)
 @njit(cache=True)
 def features_from_q(x,q):
+ return projected_features(x,q,W,B)
+@njit(cache=True)
+def projected_features(x,q,W,B):
  v=np.zeros((N,C,2))
  for k in range(n.NP):
   i=n.I[k];j=n.J[k];ch=n.CH[k]//2;dx=x[i,0]-x[j,0];dy=x[i,1]-x[j,1]
@@ -36,6 +39,9 @@ def shift(x,c):
  return displacement(v,h,c)
 @njit(cache=True)
 def all_derivatives(x,c):
+ return projected_derivatives(x,c,W,B)
+@njit(cache=True)
+def projected_derivatives(x,c,W,B):
  q=np.zeros((N,D));qj=np.zeros((N,D,A));ql=np.zeros((N,D));v=np.zeros((N,C,2));vj=np.zeros((N,C,2,A));vl=np.zeros((N,C,2))
  for k in range(n.NP):
   i=n.I[k];j=n.J[k];ch=n.CH[k];dx=x[i,0]-x[j,0];dy=x[i,1]-x[j,1];s=N*(np.sin(np.pi*dx)**2+np.sin(np.pi*dy)**2)/np.pi**2
