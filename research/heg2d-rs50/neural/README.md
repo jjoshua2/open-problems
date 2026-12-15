@@ -2,6 +2,7 @@
 
 ## Three-wave correlations in the 26-electron cell
 
+- [Imaginary-time action and direct sampling](HEG2D-laws) replaces six extra pair coefficients with the Coulomb interaction. This helped at eight steps relative to the old eight-step formula. Four fresh runs left the advantage of full5 over compact unresolved at 0.609 ± 1.376 µHa/electron. [Coulomb 5](HEG2D-laws/laws/coulomb4_5) is the next evaluation candidate.
 - [Scaling and longer repeated backflow](HEG2D-trail) tested four fresh compact-state runs. Linear scaling beat quadratic by 1.033 ± 0.130 µHa/electron at identical nodes. The exploratory [five-step repeat](HEG2D-trail/path/full5) gave −2.767 ± 0.997 versus compact and awaits direct sampling.
 - [Crystal controls and repeated backflow](HEG2D-order) tests classical relaxation, projected Gaussian crystals and six direct compact-state runs. A second radial layer gave −0.887 ± 0.435 µHa/electron. At identical nodes, linear scaling of the previous squared-field term beat quadratic scaling by 0.815 ± 0.135 in an exploratory comparison.
 - [Squared displacement and angular correlations](HEG2D-coupled) lowered the estimate by 4.79 ± 1.04 µHa/electron versus the two-scale path model on two new confirmation runs. The [compact adapter and checkpoints](HEG2D-coupled/coupled/motion) await independent scoring.
