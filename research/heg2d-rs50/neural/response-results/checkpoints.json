@@ -1,0 +1,22 @@
+{
+  "simple_310052.npz": {
+    "sha256": "b803d881720e91657fb4d0870fbe926739fde28f1c8ceb8b81325d74f57392ba",
+    "source_sha256": "b0137202bfbb459e65ab5896bf7f776dc62fd62625aff002944c85c0a214ca02",
+    "bound": 0.08419150970934568
+  },
+  "joint_310052.npz": {
+    "sha256": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6",
+    "source_sha256": "b0137202bfbb459e65ab5896bf7f776dc62fd62625aff002944c85c0a214ca02",
+    "bound": 0.21659874021158237
+  },
+  "simple_685120.npz": {
+    "sha256": "291e160288aef17504e6a718ee8e22e231af7fb0d58750b87890119da8372ad1",
+    "source_sha256": "356daa70d7476ee0f19cc5d8c5fb0dffc59dd84f9a6e558dde393fa74fb32bc4",
+    "bound": 0.08419150970934568
+  },
+  "joint_685120.npz": {
+    "sha256": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50",
+    "source_sha256": "356daa70d7476ee0f19cc5d8c5fb0dffc59dd84f9a6e558dde393fa74fb32bc4",
+    "bound": 0.21659874021158237
+  }
+}
