@@ -1,5 +1,12 @@
 # Neural correlations and backflow for HEG2D at rs = 50
 
+## Three-wave correlations in the 26-electron cell
+
+- [Wave backflow](HEG2D-wave-backflow) moves the nodes using twelve coefficients on a frozen amplitude model. The paired energy change was −0.656 ± 0.131 µHa/electron. [States](HEG2D-wave-backflow/flow/states) and [diagnostics](HEG2D-wave-backflow/flow/summary.json) include two starting checkpoints.
+- [Three-wave amplitudes](HEG2D-triads) compares charge and spin triples with a pair-only fit. The two folders contain the unpacked research packages. Run the replay commands from each package directory. For full regeneration, copy the contents of HEG2D-triads and then HEG2D-wave-backflow into a disposable copy of this neural directory.
+
+Both experiments are separate from PR #15. These paired estimates are research results without independent leaderboard scores.
+
 ## 26-electron spin experiments
 
 - [Two-shell coordinate map](spin-results) with independent amplitude and coordinate controls.

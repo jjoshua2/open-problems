@@ -1,0 +1,62 @@
+{
+  "pair_310052.npz": {
+    "sha256": "b0b6df689a8949ba5a063e76281404510d3e3c125c5ac79c4522976e0538a4bb",
+    "coefficients": 34,
+    "source": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6"
+  },
+  "pair_685120.npz": {
+    "sha256": "5a68c90f52e5c8d7d026056fa118d802fa7b677a24759dbfe97bd61f329353f8",
+    "coefficients": 34,
+    "source": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50"
+  },
+  "charge_310052.npz": {
+    "sha256": "f484acbdcbd39b38cd9a259ab2be4b78f369fd4b2509b0bf46fca66a89e81bfd",
+    "coefficients": 171,
+    "source": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6"
+  },
+  "charge_685120.npz": {
+    "sha256": "f8e1b95eda19c9981f36445672ad490e210a20b8af772dd385e01e1cf2f7505e",
+    "coefficients": 171,
+    "source": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50"
+  },
+  "spin_310052.npz": {
+    "sha256": "35b77038891263e9802dd804e39d21bbd9b8d96fa434811270b7f0ee03cafe5a",
+    "coefficients": 416,
+    "source": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6"
+  },
+  "spin_685120.npz": {
+    "sha256": "eb5eeabbb858d9f86aa785e284936abe073ed83af0e0cfd09943ee60b5af1409",
+    "coefficients": 416,
+    "source": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50"
+  },
+  "all_310052.npz": {
+    "sha256": "ccb363d19514e35b339b96b85dc2a1e60a6b9de3422034f96f9eda9d0064947e",
+    "coefficients": 553,
+    "source": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6"
+  },
+  "all_685120.npz": {
+    "sha256": "5a5a99d4d229f6058516f3f511ca26a064588b7101b77959071dedfa106b72c8",
+    "coefficients": 553,
+    "source": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50"
+  },
+  "compact_310052.npz": {
+    "sha256": "3d8bf19f5e1880cb83b7fcded56ea340d0942c575ce9e39b789a5cd128a79a61",
+    "coefficients": 46,
+    "source": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6"
+  },
+  "compact_685120.npz": {
+    "sha256": "c2823caf3d4898203861b83ab53faa83a80ca35d032865fc8e5c2ae00964cdd9",
+    "coefficients": 46,
+    "source": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50"
+  },
+  "twelve_310052.npz": {
+    "sha256": "1ea253c1ee50a40df134934afa9a2bdb3610da59e8a076cdce1f5282ac1f2c74",
+    "coefficients": 12,
+    "source": "e28b4e4073480702ea5fbcafaad081f32153371043a7e459c2886b3d662d12d6"
+  },
+  "twelve_685120.npz": {
+    "sha256": "9acf74f1b326db85b8d74146cb40d6df98b18870df49d7225af6b82ce4d17975",
+    "coefficients": 12,
+    "source": "fc3cda2c0d36fb7da242b1a3ac9708fc972a9a2f194537398f5eb4842edf8f50"
+  }
+}
