@@ -51,10 +51,11 @@ def mixture(x,states,offsets):
 
 
 @njit(cache=True,parallel=True)
-def sample(seeds,starts,states,offsets,burn,n,thin):
+def sample(seeds,starts,s0,s1,s2,offsets,burn,n,thin):
     values = np.empty((len(seeds),n,6))
     rates = np.zeros((len(seeds),2))
     for i in prange(len(seeds)):
+        states = (s0,s1,s2)
         np.random.seed(seeds[i])
         x = starts[i].copy()
         log,w = mixture(x,states,offsets)
@@ -122,7 +123,7 @@ def run(seed):
             q,w = mixture(x,states_,offsets)
             np.testing.assert_allclose(q,ref,atol=1e-10,rtol=0)
             np.testing.assert_allclose(w,np.exp(log-ref),atol=1e-10,rtol=0)
-        v,rates = sample(seeds,starts,states_,offsets,burn,n,thin)
+        v,rates = sample(seeds,starts,states_[0],states_[1],states_[2],offsets,burn,n,thin)
         info = report(v)
         np.savez_compressed(out+".npz",values=v,rates=rates)
         arm = "mixture"

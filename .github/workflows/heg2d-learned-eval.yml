@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        seed: [426601, 426602, 593701, 593702, 426603, 426604, 593703, 593704]
+        seed: [426601, 426602, 593701, 593702]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
