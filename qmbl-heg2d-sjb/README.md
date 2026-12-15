@@ -1,0 +1,54 @@
+# Extended Slater-Jastrow-backflow states for QMBL HEG2D instances (CPU)
+
+Variational Monte Carlo with the extended Slater-Jastrow-backflow (SJB) state of
+[research/heg2d-rs50](https://github.com/jjoshua2/open-problems/tree/84cfff32b6acf5bae1c73eb64d03c1221a145f95/research/heg2d-rs50) (QMBL issue #12), generalised to any
+closed-shell N_up, N_dn (including fully polarised) and any rs, and trained with the same stochastic reconfiguration (SR) on CPU.
+
+## Results (energy per electron, Ha; official verifier v1.11, commit 8462983568a1e942031f80d1514c51275f896991)
+
+| Instance | N | E/electron (Ha), official verifier, 2 seeds x 65536 | Best variational value now | Margin (sigma) |
+|---|---|---|---|---|
+| HEG2D/square_21_P_21_0_75 | 21 | -0.01349674 ± 2.0e-07 | -0.013457 ± 1e-06 (Tanatar & Ceperley 1989, VMC SJ) | 39 |
+
+- square_21_P_21_0_75: seed 1 -0.01349696 ± 2.8e-07 (warn, qualified True, 21 min); seed 2 -0.01349653 ± 2.7e-07 (warn, qualified True, 21 min); seeds agree within 1.1 sigma. Own numba evaluator: -0.01349626 ± 2.7e-07 and -0.01349685 ± 2.8e-07.
+
+## State
+
+- Pair Jastrow u_s(t) = (t-1)^3 sum_l uc[s,l] t^l, t = 2r/L (minimum image), s = parallel/antiparallel, with the cusp (1/3 parallel, 1 antiparallel) exact.
+- Backflow y_i = x_i + sum_j eta_s(t_ij) d_ij with eta_s of the same polynomial form.
+- Plane-wave Jastrow on 8 G shells: charge and spin terms p (|rho_G|^2 - N), and the backflow-displacement term 0.5 p[16] sum_i |y_i - x_i|^2.
+- One plane-wave Slater determinant per spin at the backflow coordinates (Gamma twist, closed shells).
+
+heg2d_sjb.py is the numba evaluator (analytic kinetic energy, Ewald potential, finite-difference check). sjb_vmc.py trains (SR with
+analytic parameter derivatives and a trust radius), averages checkpoints and measures. state_ext.py is the same state in JAX, in the
+verifier's convention (bohr coordinates): patunz/qmbl-heg2d state.py (Apache-2.0) with the spin plane-wave and displacement terms added.
+to_ext.py converts a state and checks log psi parity between the two codes (max |d log psi| below 1e-10 on every instance); the official
+`logpsi-check` passes too (states/*/official_logpsi.log).
+
+## Training
+
+Each instance: init -> stage 1 (30 SR iterations, 24 chains x 192 samples, thin 16, reg 0.025, trust 0.10, rate 25)
+-> stage 2 (25 iterations, 40 chains x 640 samples, thin 16, reg 0.005, trust 0.045, rate 140) -> average of stage-2 checkpoints.
+Histories are in training/<instance>/, with the init, the last stage-1 checkpoint and the averaged checkpoints.
+
+- square_21_P_21_0_75: init from the patunz/qmbl-heg2d square_21_P_21_0_40 checkpoint, rescaled with transfer.py (L 324.896 -> 609.180); final state = mean of stage-2 checkpoints 8-24.
+
+Commands (set NUMBA_NUM_THREADS as available; I = instances/HEG2D_<instance>.json):
+
+    HEG_INSTANCE=$I python sjb_vmc.py train --init init.npz --out s1 --iters 30 --chains 24 --samples 192 --thin 16 --reg .025 --trust .10 --rate 25
+    HEG_INSTANCE=$I python sjb_vmc.py train --init s1_029.npz --out s2 --iters 25 --chains 40 --samples 640 --thin 16 --reg .005 --trust .045 --rate 140 --burn 1500 --burn0 1500 --seed 7
+    HEG_INSTANCE=$I python sjb_vmc.py average --out final_state.npz s2_012.npz ... s2_024.npz
+    HEG_INSTANCE=$I python sjb_vmc.py measure --state final_state.npz --seed 9137053 --chains 64 --samples 1024 --burn 16000 --thin 30 --out score1
+    HEG_INSTANCE=$I python sjb_vmc.py measure --state final_state.npz --seed 27182819 --chains 48 --samples 1024 --burn 16000 --thin 30 --out score2
+    HEG_INSTANCE=$I python to_ext.py final_state.npz params.npz configs.npz score1.npz
+
+## Official verification
+
+With V = op_verify.py of github.com/quantum-many-body-leaderboard/verifier at 8462983568a1e942031f80d1514c51275f896991, in this folder:
+
+    # HEG2D/square_21_P_21_0_75
+    python $V score --instance-file instances/HEG2D_square_21_P_21_0_75.json --state jax:state_ext.py:build --params states/square_21_P_21_0_75/params.npz --seed 1 --min-samples 65536 --out s1.json
+    python $V score --instance-file instances/HEG2D_square_21_P_21_0_75.json --state jax:state_ext.py:build --params states/square_21_P_21_0_75/params.npz --seed 2 --min-samples 65536 --out s2.json
+    python $V combine --instance-file instances/HEG2D_square_21_P_21_0_75.json s1.json s2.json
+
+Outputs are in states/<instance>/official_*.json and official_*.log. Licence: Apache-2.0 (code and states).
