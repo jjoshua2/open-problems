@@ -93,3 +93,11 @@ Official verifier (state_ext_nj.py, 2 seeds x 65536, combine): -0.019786290 +- 3
 ## HEG2D/square_74_P_37_37_50
 
 Extended SJB state (49 parameters, state_ext_lean.py), trained from the square_42_P_21_21_50 stage-2 iteration-14 state rescaled with transfer.py, same two SR stages as above (training/square_74_P_37_37_50/, average of stage-2 checkpoints 12-24). Official verifier, 2 seeds x 65536, combine: -0.019740693 +- 4.02e-07, verified True, new_record True (states/square_74_P_37_37_50/).
+
+
+## HEG2D/square_37_P_37_0_75: extended SJB + neural Jastrow
+
+Init: our verified square_37_P_37_0_40 state rescaled with transfer.py (L 431.257 -> 808.606 bohr; training/square_37_P_37_0_75/init.npz). pipeline.sh:
+SJB stage 1 (30 it) and stage 2 (25 it), average 12-24 = sjb_state.npz; neural Jastrow (nj.py) n1 24 it + n2 24 it on that base,
+average 16-23 = nj_state.npz = states/square_37_P_37_0_75/final_state.npz; 2 numba measurements; export (state_ext_nj.py, parity.log); official verifier.
+Official verifier (state_ext_nj.py, 2 seeds x 65536, combine): -0.0134803835 +- 1.54e-07, verified True, new_record True.

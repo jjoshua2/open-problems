@@ -1,0 +1,3 @@
+roundtrip 5.820766091346741e-11
+{"n": 24, "max_abs_dlog_abs": 9.43600753089413e-12, "max_abs_dphase": 0.0, "pass": true}
+{"n": 24, "max_abs_dlog_abs": 8.995471034722868e-12, "max_abs_dphase": 0.0, "pass": true}
