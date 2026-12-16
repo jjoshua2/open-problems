@@ -1,0 +1,5 @@
+# Fixed density size test before sampling
+
+At 30 use 18 and 58 balanced square Gamma electrons. Apply the corrected full-orbit charge normalization to the single 26/30_close source. Shrink support only when necessary, projecting the radial derivative and the backflow vector with area weights, exact cusp and C2 cutoff. No target pilot or target coefficients. Forecast M,A,I,G from the same 26/30_close ensemble as in the previous package (−7.87, −10.96, 33.63, 14.81). Separately expect I within 3 of 34.67 from 150 / 3^(4/3), and positive reciprocal plus quarter savings against base at both sizes. No absolute energy reference. Compare doubled compensation and continuing explicit modes alone retrospectively.
+
+Use seeds 1767100 and 1767200, 24 chains, half uniform and half .14 compressed, 4800 warmup, 80 rows at stride 64, exchange attempts each fourth step. Keep unchanged diagnostics in protocol.md and REPLAY.md, including finite contraction screens. No retries. The 18 extension uses the inherited field checked against a new step derivative bound. The old adapter is unchanged.
