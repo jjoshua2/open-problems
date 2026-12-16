@@ -1,0 +1,3 @@
+# Same-seed warmup control
+
+After seeing the original results and the native mixture test, compare the original seeds 1792500 and 1792600 at warmup 14400 with their published 4800 runs. Keep adaptation active throughout warmup as in newlong. Include both seeds regardless of signs. Test the compensated two-term increment over shape, the total, and the uniform versus compressed split. Require the original pressure and sampling gates. Quantify differences using paired chain indices. This tests the whole longer adaptive warmup procedure. It cannot separate adaptation from equilibration, and a changed seed by itself cannot measure either effect. Late mixture ESS failed for the old compensated contrast. Keep that rejection.
