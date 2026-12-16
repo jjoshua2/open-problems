@@ -114,7 +114,7 @@ def score(z,original):
         u=v/v.sum()
         return [1/(u.size*np.sum(u*u)),u.sum(1).max()]
     return dict(core_probability=[d[0],err[0]],norm_delta=[d[1],err[1]],saving=[d[2],err[2]],
-            loo=[jk[:,2].min(),jk[:,2].max()],splits=[est(z[i],w[i],e[i])[2] for i in splits],
+            loo=[jk[:,2].min(),jk[:,2].max()],splits=[est(z[i],w[i],e[i])[2] for i in splits if w[i].size],
             core_overlap=ess(q),global_overlap=ess(w+dm),peak_influence=abs(infl).sum(1).max()/abs(infl).sum())
 
 def run(k,folder,window=.8,count=6):
