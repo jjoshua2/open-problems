@@ -1,0 +1,484 @@
+{
+ "pooled": {
+  "shape": {
+   "value": [
+    1.399345354649995,
+    0.3572606488094349
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "raw": {
+   "value": [
+    -0.02999383937458333,
+    1.5107399645599895
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": false
+  },
+  "light": {
+   "value": [
+    1.1071223794751859,
+    1.1368341406570788
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": false
+  },
+  "eb": {
+   "value": [
+    1.738023500500276,
+    0.5692499622304166
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "strict": {
+   "value": [
+    1.3271297758528817,
+    0.3201207875507377
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "field": {
+   "value": [
+    1.6389386610007932,
+    0.4174037845815908
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "ridge": {
+   "value": [
+    -0.012577962363138795,
+    1.4199549655099093
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": false
+  },
+  "naked": {
+   "value": [
+    -4.956259542901535,
+    0.5849037004679831
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": true
+  },
+  "net": {
+   "value": [
+    1.9203275678100908,
+    0.5755831282899141
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "flow": {
+   "value": [
+    0.18382424086667015,
+    0.08283228092424019
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "dual": {
+   "value": [
+    0.2545120536342438,
+    0.09345774724394568
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "shape_dual": {
+   "value": [
+    1.6228535666559765,
+    0.3973037748822544
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "eb_dual": {
+   "value": [
+    1.996664017891817,
+    0.5672342899959003
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "field_dual": {
+   "value": [
+    1.8778377795206325,
+    0.43047521707330566
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "geo": {
+   "value": [
+    1.6302886523553752,
+    0.3970173875415591
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "center": {
+   "value": [
+    1.3993443378694792,
+    0.357261717601786
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "project": {
+   "value": [
+    0.25701127040701977,
+    0.09292668127543482
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "recenter": {
+   "value": [
+    1.6228545666854188,
+    0.39730691117637296
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_shape": {
+   "value": [
+    1.3995017935321812,
+    0.3573197657771059
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_raw": {
+   "value": [
+    -0.7312734182887652,
+    2.119857152894196
+   ],
+   "admit": false,
+   "positive": false,
+   "negative": false
+  },
+  "linear_light": {
+   "value": [
+    1.0706583548744675,
+    1.2340053826919655
+   ],
+   "admit": false,
+   "positive": false,
+   "negative": false
+  },
+  "linear_eb": {
+   "value": [
+    1.7399566827989474,
+    0.5707634554898954
+   ],
+   "admit": false,
+   "positive": false,
+   "negative": false
+  },
+  "linear_strict": {
+   "value": [
+    1.3272300340086076,
+    0.32015603764259404
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_field": {
+   "value": [
+    1.6388065896953776,
+    0.41758649728009617
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_ridge": {
+   "value": [
+    -0.2870483155184047,
+    1.7032606840013538
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": false
+  },
+  "linear_naked": {
+   "value": [
+    -5.014229028436603,
+    0.5856035876656291
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": true
+  },
+  "linear_net": {
+   "value": [
+    1.9227768792425195,
+    0.5772928369167437
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_flow": {
+   "value": [
+    0.18382439653214533,
+    0.0828323474625755
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_dual": {
+   "value": [
+    0.25451227204030147,
+    0.09345786148101297
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_shape_dual": {
+   "value": [
+    1.623062461731024,
+    0.39742868035653295
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_eb_dual": {
+   "value": [
+    1.9990832259700255,
+    0.5687716772155545
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_field_dual": {
+   "value": [
+    1.8778358536001178,
+    0.43065871404241757
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_geo": {
+   "value": [
+    1.630498168644408,
+    0.3971382621573937
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_center": {
+   "value": [
+    1.3995017935321812,
+    0.357319765777038
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_project": {
+   "value": [
+    0.257011475843683,
+    0.09292679121244839
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_recenter": {
+   "value": [
+    1.623062461731024,
+    0.39742868035653295
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "shape_dual_over_shape": {
+   "value": [
+    0.22350821200598148,
+    0.08660430511994047
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "eb_dual_over_eb": {
+   "value": [
+    0.2586405173915409,
+    0.08667633765683395
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "net_over_eb": {
+   "value": [
+    0.18230406730981485,
+    0.0766292940664493
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "field_dual_over_field": {
+   "value": [
+    0.23889911851983925,
+    0.08635107956544465
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "geo_over_center": {
+   "value": [
+    0.23094431448589603,
+    0.08617368552781209
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "recenter_over_center": {
+   "value": [
+    0.22351022881593963,
+    0.0866054240134104
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "eb_dual_over_shape_dual": {
+   "value": [
+    0.37381045123584045,
+    0.5310491829765838
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": false
+  },
+  "flow_over_naked": {
+   "value": [
+    5.140083783768205,
+    0.5851259177997182
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_shape_dual_over_shape": {
+   "value": [
+    0.2235606681988429,
+    0.08664098539316259
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_eb_dual_over_eb": {
+   "value": [
+    0.2591265431710781,
+    0.08682140505793692
+   ],
+   "admit": false,
+   "positive": false,
+   "negative": false
+  },
+  "linear_net_over_eb": {
+   "value": [
+    0.18282019644357206,
+    0.0767172312236254
+   ],
+   "admit": false,
+   "positive": false,
+   "negative": false
+  },
+  "linear_field_dual_over_field": {
+   "value": [
+    0.23902926390474022,
+    0.08640417603821803
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_geo_over_center": {
+   "value": [
+    0.23099637511222681,
+    0.08620688018155266
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_recenter_over_center": {
+   "value": [
+    0.2235606681988429,
+    0.08664098539316281
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  },
+  "linear_eb_dual_over_shape_dual": {
+   "value": [
+    0.37602076423900144,
+    0.5323784530349134
+   ],
+   "admit": true,
+   "positive": false,
+   "negative": false
+  },
+  "linear_flow_over_naked": {
+   "value": [
+    5.198053424968748,
+    0.58533231215794
+   ],
+   "admit": true,
+   "positive": true,
+   "negative": false
+  }
+ },
+ "primary": true,
+ "increment": true,
+ "transfer": {
+  "shape_dual": {
+   "admitted": true,
+   "strong": false
+  },
+  "shape_dual_over_shape": {
+   "admitted": true,
+   "strong": false
+  }
+ }
+}

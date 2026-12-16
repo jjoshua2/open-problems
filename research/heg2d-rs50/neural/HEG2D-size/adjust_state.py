@@ -3,6 +3,10 @@
 from adjust_plan import *
 import cell_state
 def config(tri,r,key):
+    if key in ('shape_solo','eb_solo','solo_flow','solo_both'):
+        from adjust_ablate import vectors
+        b,mu=vectors()
+        return adapt(b[key],tri,r),mu@b[key]*np.sqrt(r/50)
     a=read('plan')['arms'][key]
     return adapt(a['b'],tri,r),a['offset']*np.sqrt(r/50)
 def model(tri,r,key='shape_dual'):
