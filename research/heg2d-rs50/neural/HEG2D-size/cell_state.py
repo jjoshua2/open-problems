@@ -4,7 +4,7 @@ from cell_bank import *
 from scipy.special import erfc
 from jax.scipy.special import erf as jerf,erfc as jerfc
 
-def build(tri,r,m=16,key='fit',radial=None,correction=None):
+def build(tri,r,m=16,key='fit',radial=None,correction=None,native=None):
     """Return a callable on (batch,52) Cartesian positions in bohr, up spins first."""
     if key not in ('fit','old') or m not in range(16,33,2):raise ValueError('unsupported trial')
     L=np.sqrt(26*np.pi)*r
@@ -13,7 +13,7 @@ def build(tri,r,m=16,key='fit',radial=None,correction=None):
     if radial is not None:coeff[4:10]+=np.asarray(radial)
     p,a,b,c=coeff[:4]
     A,R,star,beta=geometry(tri)[:4]
-    base=state(tri,r,False)
+    base=state(tri,r,False) if native is None else native
     shifts=np.array([(a,b) for a in range(-2,3) for b in range(-2,3)])@A
     images=shifts[np.linalg.norm(shifts,axis=1)>0]
     G=np.array([(a,b) for a in range(10) for b in range(-9,10) if a or b>0])@R.T

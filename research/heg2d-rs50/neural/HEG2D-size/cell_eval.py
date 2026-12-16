@@ -43,8 +43,8 @@ def ewald(x,tri,alpha=3.5,soft=None):
     np.add.at(grad,(b,jj[k]),-h)
     return energy,grad.reshape(len(x),52)
 
-def state(tri,r,guide=False):
-    A,R,star,beta,K,G,cg,mg,u,c,w,bb,a,bc,coeff,mult=params(tri,r,guide)
+def state(tri,r,guide=False,parameters=None):
+    A,R,star,beta,K,G,cg,mg,u,c,w,bb,a,bc,coeff,mult=params(tri,r,guide) if parameters is None else parameters
     diff=np.array([(a,b) for a in [-1,0,1] for b in [-1,0,1]])@A
     h=((ii<13)!=(jj<13)).astype(int)
     sp=np.r_[np.ones(13),-np.ones(13)]

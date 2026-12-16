@@ -1,0 +1,75 @@
+{
+ "gaussian": {
+  "prior-add": {
+   "both": false,
+   "transfer": false
+  },
+  "plasma-plus": {
+   "both": true,
+   "transfer": true
+  }
+ },
+ "displacement": {
+  "repeat": {
+   "prior-shift": true,
+   "plasma-shift": true,
+   "pure-shift": true
+  },
+  "out": {
+   "prior-shift": true,
+   "plasma-shift": true,
+   "pure-shift": true
+  }
+ },
+ "combined": {
+  "ref-warm2_shape": false,
+  "warm2-warm2_shape": false,
+  "ref_shape-warm2_shape": false
+ },
+ "warmup": {
+  "ref-shape": {
+   "value": [
+    1.5121016121192952,
+    0.2854496332441662
+   ],
+   "admit": true
+  },
+  "ref-dual": {
+   "value": [
+    1.4984445801237598,
+    0.31886176591362675
+   ],
+   "admit": true
+  },
+  "shape-dual": {
+   "value": [
+    -0.013657031995535363,
+    0.07835015305454159
+   ],
+   "admit": true
+  },
+  "shape-scalar": {
+   "value": [
+    0.07224202528777823,
+    0.04551365497886713
+   ],
+   "admit": true
+  }
+ },
+ "change": {
+  "total": {
+   "value": [
+    -0.12440898653221666,
+    0.51467988915921
+   ],
+   "admit": true
+  },
+  "increment": {
+   "value": [
+    -0.23716524400151684,
+    0.11994732689392391
+   ],
+   "admit": true
+  }
+ }
+}
