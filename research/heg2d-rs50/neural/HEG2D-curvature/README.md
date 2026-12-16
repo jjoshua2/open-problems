@@ -1,5 +1,8 @@
 # Which correlations survive a refit?
 
+> [!WARNING]
+> I withdraw the recommendation to use 2P + 6C. The outer curvature term can strongly favor crowded configurations. Several starting checkpoints have a separate compression problem. Treat the comparisons below as conditional on the region sampled. [Evidence, equations and replay](../HEG2D-hierarchy).
+
 **The three-electron part of the squared displacement helped on all five test runs. A four-electron correction helped at 37 electrons at two densities.** At 26, the existing wavefunction already has a compact correction and the extra four-electron term had no clear benefit. At 42, a simple formula improved the energy but the test isolating its four-electron part was inconclusive.
 
 These are exploratory paired estimates using saved configurations, with no new sampling or leaderboard score. We count distinct particle labels in the **added log amplitude**. The Hamiltonian is unchanged, and the starting states and coordinate map are many-body throughout.

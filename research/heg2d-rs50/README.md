@@ -1,5 +1,8 @@
 # CPU-optimized extended Slater–Jastrow–backflow wave function
 
+> [!WARNING]
+> The original 26-electron extended SJB and neural-backflow checkpoints both have a severe sampling failure under compression. Suspend use of their energy estimates pending investigation. [Evidence, equations and replay](neural/HEG2D-hierarchy).
+
 Instance: HEG2D/square_26_P_13_13_50 (N_up=N_down=13, rs=50, square cell, Gamma). Code and checkpoint: Apache-2.0. Adapted from [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), specifically the rs=30 entry and its [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_26_P_13_13_30.npz). Credit to patunz and the Claude Code team for the original ansatz and checkpoint. We transfer to a different density, preserve the cusp, add spin- and charge-dependent reciprocal terms and a quadratic backflow-displacement Jastrow, and optimize using stochastic reconfiguration. The 51 stored numbers include two fixed cusp constraints, for 49 independent parameters.
 
 ## Reproduce the reported measurements

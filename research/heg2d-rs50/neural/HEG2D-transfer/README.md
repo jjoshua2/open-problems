@@ -1,5 +1,8 @@
 # A transferable correction for the square 2D electron gas
 
+> [!WARNING]
+> All six default checkpoints exhibited an extreme compression mode in a later test. The gains below describe the sampled region only. Suspend use of these energy estimates pending repair and fresh sampling. [Evidence, equations and replay](../HEG2D-hierarchy).
+
 The **same added layer**, using the [26-electron compact coefficients](../HEG2D-coupled), lowered the estimated energy in six square cells. It uses distances in units of the Wigner–Seitz radius and acts on the entire underlying wavefunction. Each system keeps its own previously trained baseline. The results test transfer of a correction. They do not establish a universal ground state, a phase assignment or an official score.
 
 ![Change in the estimated energy across six systems](transfer.png)

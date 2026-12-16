@@ -1,5 +1,8 @@
 # Testing the density dependence of the Coulomb correction
 
+> [!WARNING]
+> The 21- and 37-electron starting checkpoints exhibit extreme compression modes. Treat the estimates below as conditional on the sampled region. The density scaling remains a hypothesis. [Evidence, equations and replay](../HEG2D-hierarchy).
+
 **Keep the motion-squared term and scale its coefficient with density.** We can replace the six fitted pair coefficients of the outer layer by a softened Coulomb energy on these small, fully polarized examples. On the independent-start 37-electron runs this reduced the energy at rₛ = 40 by 0.46 ± 0.15 µHa per electron and gave an unresolved difference at 75. The underlying determinants, correlation functions, six displacement weights and one reference time remain. No base checkpoint was retrained.
 
 This is a test of two earlier modeling assumptions together. We used only saved configurations from [the 21- and 37-electron transfer runs](../HEG2D-transfer). The evidence concerns three size-density combinations, two densities and one spin sector. No new sampling or official scoring was performed.

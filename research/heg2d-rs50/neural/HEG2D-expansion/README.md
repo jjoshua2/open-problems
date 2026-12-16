@@ -1,5 +1,8 @@
 # Eight more square electron-gas cases
 
+> [!WARNING]
+> I withdraw the seven-candidate recommendation below. Six of seven apparent wins failed a compression check. Only 74 at rₛ = 30 passed that screen, and it still needs independent validation. Hold the drafts. [Evidence, equations and replay](../HEG2D-hierarchy).
+
 **Start with 58 and 74 electrons at rₛ = 30.** Seven of eight cases cleared the published variational energies in two separate sets of chains. The largest margins came from the first two, and the 90-electron state used no fitting at the target size. Split R̂ remained elevated for 113 and both 114 cases. These are research estimates. No case here has completed the two official scoring runs. The 74-electron case at rₛ = 50 in [the earlier study](../HEG2D-transfer) is a separate instance.
 
 ![Estimated difference from each variational target](margins.png)

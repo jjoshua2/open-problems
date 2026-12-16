@@ -1,5 +1,8 @@
 # Neural correlations and backflow for HEG2D at rs = 50
 
+> [!WARNING]
+> The earlier 26-electron extended SJB and neural-backflow checkpoints show a severe sampling failure under compression. This includes the weights associated with PR #15. Suspend use of the corresponding scores pending investigation. Later layered states require individual checks. [Evidence, equations and replay](HEG2D-hierarchy).
+
 ## Three-wave correlations in the 26-electron cell
 
 - [Imaginary-time action and direct sampling](HEG2D-laws) replaces six extra pair coefficients with the Coulomb interaction. This helped at eight steps relative to the old eight-step formula. Four fresh runs left the advantage of full5 over compact unresolved at 0.609 ± 1.376 µHa/electron. [Coulomb 5](HEG2D-laws/laws/coulomb4_5) is the next evaluation candidate.

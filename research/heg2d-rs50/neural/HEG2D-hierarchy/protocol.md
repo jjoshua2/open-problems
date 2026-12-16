@@ -1,0 +1,7 @@
+# First transfer test
+
+Before opening the new energy comparisons, fix the coefficient vectors in locked.json from the 21/75 and 37/40 polarized pilots. On the four square rₛ = 30 checkpoints, report the paired full-step differences from the untouched baseline and P + Q. The first new comparison is M2 against M1. M3, M4 and the softened inverse test whether further terms transfer. M1 is the previous fit. Call a state promising only if it also improves on the untouched baseline. Report the individual cases, including failures. All of these use the same D and one unit of motion. The coefficients are shared. Each underlying baseline is already fitted on its own cell.
+
+Separately use the first 16 chains of each new checkpoint for one kinetic-metric step on the local amplitude coefficients with ridge 0.01 and log-amplitude RMS cap 0.35. Use the better pilot change minus one estimated error among durations 0.5 and 1, declining both if neither clears zero. Exclude pilot relative weight ESS below 0.10. Evaluate the choice on chains 17–32. M3 uses P and moments through the cube. Compare the same procedure on the other nested bases. Conditional pilot errors exclude selection.
+
+The common-density data were generated before viewing the transfer comparisons. This is an internal model development split and has no external registration. Earlier baselines and external VMC references were known. Anything designed after looking at these comparisons is exploratory.

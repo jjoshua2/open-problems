@@ -1,0 +1,83 @@
+{
+  "21_P_21_0_75": {
+    "label": "21_P_21_0_75",
+    "model": "../HEG2D-transfer/states/square_21_P_21_0_75/params.npz",
+    "adapter": "state_ext.py",
+    "sha256": "07dee3a83fc1122abbfa8412a0ac1c5614829dba7ec493d8e2f2630be2678aff",
+    "adapter_sha256": "57ebb5a420f6aa8a483ac7d67c73ebbfca00d1deb871e628a5703640469c8a94",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/66a64bfe76abcc1c4c21a626edbaf8c7e3e9ae7d/submissions/HEG2D/square_21_P_21_0_75/2026-12-15_jjoshua2_extended-sjb/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/1d810b22e480b9a8439897133b33572df4f39a21/qmbl-heg2d-sjb/state_ext.py"
+  },
+  "37_P_37_0_40": {
+    "label": "37_P_37_0_40",
+    "model": "../HEG2D-transfer/states/square_37_P_37_0_40/params.npz",
+    "adapter": "state_ext.py",
+    "sha256": "d83b8aba605c02256a933127706643b36d2d2a8c1f51abd33718ee5c0d4ef721",
+    "adapter_sha256": "57ebb5a420f6aa8a483ac7d67c73ebbfca00d1deb871e628a5703640469c8a94",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/441c49255dfdb5bc90f58c6e14a3bc73de5b0b22/submissions/HEG2D/square_37_P_37_0_40/2026-12-15_jjoshua2_extended-sjb/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/1d810b22e480b9a8439897133b33572df4f39a21/qmbl-heg2d-sjb/state_ext.py"
+  },
+  "37_P_37_0_75_neural": {
+    "label": "37_P_37_0_75",
+    "model": "../HEG2D-transfer/states/square_37_P_37_0_75/params.npz",
+    "adapter": "../HEG2D-transfer/state_ext_nj.py",
+    "sha256": "0adeef0c104365f4d0c1b6d26cc165d4c2207074a9f95ca26e4f0364a412bb2f",
+    "adapter_sha256": "4b0ef621772c4499b53abe5a2968ab6c3efcfc60884bbe2030aed2485fe171bc",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/d6d8a69495bdb1e20175c8aca9023075b7455099/submissions/HEG2D/square_37_P_37_0_75/2026-12-15_jjoshua2_extended-sjb-nj/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/721d64cbb833317e24d11cc24c0058c878fa7cd6/qmbl-heg2d-sjb/state_ext_nj.py"
+  },
+  "42_P_21_21_50": {
+    "label": "42_P_21_21_50",
+    "model": "../HEG2D-transfer/states/square_42_P_21_21_50_sjb49/params.npz",
+    "adapter": "../HEG2D-transfer/state_ext_lean.py",
+    "sha256": "e7ee42a09ca0919af6565feb0cacce40a4fe8849f93d045fe9e8a8e88e599b44",
+    "adapter_sha256": "68b9708600579a3f5e1215020ac731cf63409a8cd3a5695b9e33269b9ec0e6ef",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/b35b134c5a70c9ad5b853ce284688214adafb699/submissions/HEG2D/square_42_P_21_21_50/2026-12-15_jjoshua2_extended-sjb/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/1d810b22e480b9a8439897133b33572df4f39a21/qmbl-heg2d-sjb/state_ext_lean.py"
+  },
+  "42_P_21_21_50_neural": {
+    "label": "42_P_21_21_50",
+    "model": "../HEG2D-transfer/states/square_42_P_21_21_50/params.npz",
+    "adapter": "../HEG2D-transfer/state_ext_nj.py",
+    "sha256": "4bfe16a569f3cd65fff132fb468128cd919ac0c7344314f03bd81eb318a8df9d",
+    "adapter_sha256": "4b0ef621772c4499b53abe5a2968ab6c3efcfc60884bbe2030aed2485fe171bc",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/a00166503eac03d6c798a7c5ca9029d040da8273/submissions/HEG2D/square_42_P_21_21_50/2026-12-15_jjoshua2_extended-sjb-nj/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/ace234f9f94b2009679a76735bb059cf5abe3ca5/qmbl-heg2d-sjb/state_ext_nj.py"
+  },
+  "58_P_29_29_50": {
+    "label": "58_P_29_29_50",
+    "model": "../HEG2D-transfer/states/square_58_P_29_29_50/params.npz",
+    "adapter": "../HEG2D-transfer/state_ext_lean.py",
+    "sha256": "6e6a0a89a6a95fc959aa7c5a13fac71849e604f181a76eb00bbda5152edbf216",
+    "adapter_sha256": "68b9708600579a3f5e1215020ac731cf63409a8cd3a5695b9e33269b9ec0e6ef",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/3d697b035f81412c400d8bfbc3e3e546d5f43f49/submissions/HEG2D/square_58_P_29_29_50/2026-12-15_jjoshua2_extended-sjb/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/cd9e90137f8e423d60a3611738a3a5679502faa0/qmbl-heg2d-sjb/state_ext_lean.py"
+  },
+  "74_P_37_37_50": {
+    "label": "74_P_37_37_50",
+    "model": "../HEG2D-transfer/states/square_74_P_37_37_50/params.npz",
+    "adapter": "../HEG2D-transfer/state_ext_lean.py",
+    "sha256": "6309ea4de29241d2cf78ec65112868df74b72e2f6d5c551774c9ac9d83a93aaf",
+    "adapter_sha256": "68b9708600579a3f5e1215020ac731cf63409a8cd3a5695b9e33269b9ec0e6ef",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/9fcc1bf67ee187efbf1736f61c94457739013d75/submissions/HEG2D/square_74_P_37_37_50/2026-12-15_jjoshua2_extended-sjb/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/9b7eb2beec2fdfed0ae62305cfb55a0b6b0f7c95/qmbl-heg2d-sjb/state_ext_lean.py"
+  },
+  "26_P_13_13_50": {
+    "label": "26_P_13_13_50",
+    "model": "../../final_state.npz",
+    "adapter": "../../state_extended.py",
+    "sha256": "e54c86b7f95df5b13ae3a25e98d52cc5d0ab1fdf6552fa5c346527640e19a390",
+    "adapter_sha256": "ca5ff2fcea7f76b98269d09049fdbdfb19f647906bc0ee2cbcc47e075a42aa6e",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/30d123746c4e4ed10af3cf1d0868f46bd8290fc7/submissions/HEG2D/square_26_P_13_13_50/2026-12-14_jjoshua2_extended-sjb/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/b0f80c4f55128d35eff73a30f67d0d1f332e3238/research/heg2d-rs50/state_extended.py"
+  },
+  "26_P_13_13_50_neural": {
+    "label": "26_P_13_13_50",
+    "model": "../bf2_frozen.npz",
+    "adapter": "../state_backflow.py",
+    "sha256": "ce013157bf7b523e5354bb45b78eab25e1cb0f749b561ecf454428c4778caf30",
+    "adapter_sha256": "89387c6a833453239fdbebbe24bbd96d747731d0c1e05a082d5730341c2b9928",
+    "metadata": "https://github.com/jjoshua2/open-problems/blob/da0c14ee1cb55946666937513e3d69732324c5b7/submissions/HEG2D/square_26_P_13_13_50/2026-12-14_jjoshua2_neural-backflow/metadata.yaml",
+    "source": "https://github.com/jjoshua2/open-problems/blob/ede42f77849cdda4363cbd40599c0d7cc2a4f8da/research/heg2d-rs50/neural/state_backflow.py"
+  }
+}
