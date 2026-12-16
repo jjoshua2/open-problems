@@ -3,7 +3,7 @@
 from star_score import *
 from star_law import plan
 eps=.0001
-def bridge(name,dest=14):
+def bridge(name,dest=14,suffix=''):
     n,tri,r,z=fetch(name)
     e=np.load(root/(name+'_energy.npz'))
     x=z['data'][:,:,:2*n].copy().reshape(-1,n,2)
@@ -36,10 +36,10 @@ def bridge(name,dest=14):
                 arrays[k,f's{m}_{i}']=cost(z.reshape(24,80,2),f,l/t**2,h/t**2,b)
     raw=np.stack([[arrays[k,key] for key in corners] for k in range(4)])
     np.testing.assert_allclose(raw[0],np.stack([np.load(root/(name+'_arms.npz'))[k] for k in corners]),atol=1e-8,rtol=1e-11)
-    np.savez_compressed(root/(name+'_bridge.npz'),z=raw)
-def forecasts(name,dest=14):
+    np.savez_compressed(root/(name+suffix+'_bridge.npz'),z=raw)
+def forecasts(name,dest=14,suffix=''):
     n,tri,r,z=fetch(name)
-    raw=np.load(root/(name+'_bridge.npz'))['z']
+    raw=np.load(root/(name+suffix+'_bridge.npz'))['z']
     def predict(a):
         def energy(x):
             v=x.reshape(-1,2)
