@@ -1,0 +1,5 @@
+# Prediction for a previously uncomputed quantity
+
+The plain 21, 26, 37 and 42 cases at 10, 20 and 30 suggested the mixed difference I between map durations 0.5 and 1 and amplitude multipliers 0.5 and 1. Use the same spectral shape throughout. The rounded empirical prediction in µHa/e is I = 150 (10 / rs)^(4/3), independent of electron count and spin. At rs = 5 this predicts 377.98 on both new plain cases. The unrounded alternative estimates a power and normalization only from the 21 and 26 means at 10 and 20. Also report fixed exponents 1 and 1.5 normalized at 10.
+
+The 5 trials have already been used in the unit-duration response study but the half-duration series required for I was discarded. Regenerate those same trajectories, verify the existing unit-duration series and measure I on the second half of each ensemble. Report both estimates and uncertainty even on failure. These are reused draws. All 10, 20 and 30 contrasts have already been inspected, as have neural cases at 30, 40, 50. This is an internal prediction check. No blind holdout by system is claimed.

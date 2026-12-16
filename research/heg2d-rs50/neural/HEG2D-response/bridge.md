@@ -1,0 +1,3 @@
+# Fresh comparison after the motion-length scan
+
+Use the 26/50 fully capped neural trial. The primary difference is energy saved by the 16-step rounded expression in candidate.py against the former 8-step spectral expression. Use 24 chains, 180 equilibration blocks, 240 measurement blocks, saving every other block. Sample the geometric mean of the two unnormalized densities in preimage coordinates. Also compare against simply doubling the spectral expression to separate coefficient effects. No further selection on these chains. Report relative ESS, drop-one-chain range, first and last halves, even and odd chains, acceptance and split diagnostics. This is a paired internal check, not a verifier run.
