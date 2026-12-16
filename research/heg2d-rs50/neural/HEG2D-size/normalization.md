@@ -1,0 +1,5 @@
+# Normalization intervention on the same saved positions
+
+The spin-only prediction failed. At the same spin and N, 29 and 37 match the other improved cases when transferred from 21. Inspection of the first four charge shells showed that the first normalized coefficient A/RPA is almost unchanged between sources but the second changes by about 0.1. The spin-converted states were built with doubled radial compensation. Prior convention.json has the energy response to correcting this on the original reciprocal plus quarter reference. No joint filter plus normalization contrast has been evaluated.
+
+Use the analytic full-orbit normalization in convention.py on the existing 29 and 37 polarized from 26 at 30. Predict that the combined filter will change from harmful to helpful on both once normalized. Check the other direction on the balanced 42 and spin-matched 37 as controls. Compare all against the unmodified reciprocal plus quarter state too. Same diagnostics, no new sampling. This isolates the effect of changing eight modes, not the second alone.
