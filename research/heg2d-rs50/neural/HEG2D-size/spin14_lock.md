@@ -1,0 +1,9 @@
+# Density test and eight-shell forecast
+
+At fixed 26 electrons and 25 up, 1 down, transport the 22 balanced input convention to 14 using the same 26/30 source. Seed 1780900. Same schedule, rejection, reporting and uncertainty rules as spin_protocol.md. No restarts. The radius-22 population experiment informed all choices. Test the following competing hypotheses on this one fresh ensemble.
+
+* Predict I by the equal-variance width, 97.28 within 3. Holding the simple spin fractions constant predicts M=−74.33, A=1.37. Instead the measured 22 derivative of the ratios M/I and A/I, linear in log radius, predicts −25.74 and −52.86. Primary test for the latter, within 15 on each, also report the constant-fraction test at the same tolerance. The derivative is a source measurement. Neither uses the target sample.
+* Price a change by minus the bare mismatch using the centered formula. Predict changes 110.07, −96.63, −3.02 within max(5,20% of forecast), max(5,20% of forecast), 3 respectively. Recheck the flat profile gain vs H/3, expect positive.
+* Predict the Jacobian of M,A,I with respect to the eight independent input log charge coefficients in the half-space convention. Use the analytic derivative of M only, negate for A and set the I row to zero. Require relative Frobenius error below .20 and the first singular value to account for over 98% of squared norm, per cell. Also report the full diagonal oscillator and measured row ratios. This is a test of weak sensitivity, not a claim that the I derivatives vanish exactly.
+
+The last hypothesis was chosen on the six 22 systems. Test on the fresh cell and also five archived ensembles at 8,10,12,25,25 whose individual shell derivatives have not been evaluated in this study. Those archived tests are retrospective since their total costs and certain directional changes were known.
