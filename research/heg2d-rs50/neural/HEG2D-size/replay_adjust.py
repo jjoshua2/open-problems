@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
 """Check the source fit, frozen amplitudes, all safety decisions and controls."""
 from adjust_score import *
-import adjust_force as af, adjust_ablate as aa
+import adjust_force as af, adjust_ablate as aa, adjust_stress as stress
+import adjust_audit
 from replay_residual import same
 def unit():
     # Duplicate, change-of-representation and exact block solve on a synthetic model.
@@ -34,19 +35,22 @@ def replay(names):
     same(t['djk'],np.vstack([t['d']+(a['djk']-a['d'])/2 for a in [x,y]]))
     reports={}
     for k in names:
-        if k in draws:
+        if k in draws or k==stress.name:
             a=np.load(root/(k+'.npz'))
             e=np.load(root/(k+'_eval.npz'))
-            assert (bool(a['tri']),int(a['r']),int(a['seed']))==draws[k]
+            assert (bool(a['tri']),int(a['r']),int(a['seed']))==draws.get(k,(False,50,stress.seed))
+            if k==stress.name:assert int(a['warmup'])==stress.warmup
             np.testing.assert_array_equal(e['rows'][:,:,2:54],a['data'][:,:,:52])
             np.testing.assert_allclose(e['log'].reshape(24,80)+e['shift'],a['data'][:,:,53],atol=1.e-7,rtol=0)
         assert max(read(k+'_check').values())<3.e-5
         reports[k]=report(k)
         same(reports[k],read(k+'_report'))
-        same(af.force(k),read(k+'_force'))
-        if k in draws:same(aa.result(k),read(k+'_ablate'))
+        if k==stress.name:same(stress.stress(),read('stress'))
+        else:same(af.force(k),read(k+'_force'))
+        if k in draws or k==stress.name:same(aa.result(k),read(k+'_ablate'))
         print(k,'verified',flush=True)
-    if set(names)==set(cases):
+    if set(names)>=set(cases):
         same(summary(reports),read('summary'))
+        same(adjust_audit.audit(),read("audit"))
         same(dict(groups=aa.study(),pooled=aa.pair(read('new50_ablate'),read('new50b_ablate'))),read('controls'))
-if __name__=='__main__':replay(sys.argv[1:] or cases)
+if __name__=='__main__':replay(sys.argv[1:] or cases+[stress.name])

@@ -31,4 +31,6 @@ python adjust_state.py
 python adjust_score.py "${old[@]}" "${testsets[@]}" summary
 python adjust_force.py "${old[@]}" "${testsets[@]}"
 python adjust_ablate.py "${testsets[@]}"
+python adjust_audit.py
+python adjust_stress.py "$@"
 python replay_adjust.py

@@ -9,7 +9,7 @@ def config(tri,r,key):
         return adapt(b[key],tri,r),mu@b[key]*np.sqrt(r/50)
     a=read('plan')['arms'][key]
     return adapt(a['b'],tri,r),a['offset']*np.sqrt(r/50)
-def model(tri,r,key='shape_dual'):
+def model(tri,r,key='shape'):
     """Return a JAX (batch,52) -> sign, logabs function. Input units are bohr."""
     b,mu=config(tri,r,key)
     pull,push=funcs(tri,r,True)
