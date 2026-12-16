@@ -1,0 +1,5 @@
+# Internal prediction check
+
+Select the two formulas in law.py from the eight HEG2D-hierarchy plain SJB runs. Keep the soft core fixed at its earlier width. Use one unit of the existing displacement and no changes to the starting wavefunctions. The primary contrast is the energy saved by reciprocal compared with P + Q at each of the four new size-density combinations, using paired samples. Compare to the previous spectral correction and to the untouched starting state too. As a secondary question compare spin versus reciprocal on the balanced cells. They coincide on polarized cells. Use 32 fresh chains with 80 draws each per case. Flag weight ESS below 10%, evidence of a compression failure or a dominant chain. Report all four results and avoid further selection on them. These are internal predictions using pre-existing optimized checkpoints.
+
+For the 26-electron neural-backflow repair compare independent capped and zero-term ensembles at 50, each split evenly between ordinary and compressed starts. Inspect energy, clustering, spin mixing, and the largest W. This part began sampling before recording the protocol.
