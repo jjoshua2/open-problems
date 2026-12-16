@@ -1,0 +1,9 @@
+# Balanced N=26 improvement test
+
+Two fresh 13+13 ensembles at 30 (seed 1781000) and 50 (1781100). Use the same normalized balanced 26/30 source as SPIN.md, with model cutoff set to half the box on both before sampling (50 would otherwise overshoot by one ULP). Use the same 24 alternating starts, schedule, gates, pressure checks, errors and no restarts as spin_protocol.md. All differences are paired on the base draws. Primary decisions require movement and a good lowest-mode split R-hat for the base, both arms and the contrast to pass, and negative compression tests. Keep failures. No determinant change.
+
+Relative to the widened, flat Gaussian, reciprocal plus radial quarter trial in WAVES.md, add to the input log amplitude a smooth angular correction. For fractional separation x use squared distance z from the periodic chord in spacing units, complex vector v with components L sin(2 pi x)/(2 pi rs a) and weight exp(-z/a²). For each center take the weighted sums of v and v² over all neighbors separately, transform each squared magnitude u to u/(1+u/4) and sum over centers. Call these V and H. At widths .8, 1.3 and 2 in order use
+
+    sqrt(rs/30) [V1 + V2 - H1 - H2 - H3/2]/4.
+
+Chosen by looking at the two old 26/30 ensembles and archived spin comparisons at 22. Empirical signs, widths, saturation and strengths. Expect the angular correction to lower energy by more than 10 microhartree/e at 30 and more than 5 at 50, using point estimates. Forecast 20 and 12 respectively from approximate inverse-radius scaling, test within 8 each. Expect the combination to beat each separate field at 30, and the shear contribution alone to help at both. Report the other ablations and the reversed shear failure control descriptively. Difference of the combined saving and the two separate savings measures interaction. No aim to extract a precise exponent from two radii. The independent draws, subspace search and attempts with bad overlap will be retained.
