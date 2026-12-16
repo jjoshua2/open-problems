@@ -1,0 +1,7 @@
+__pycache__/
+radial.so
+bridge_fixed.py
+draws/*_8.npz
+draws/*_16.npz
+repeat/*_8.npz
+archive/*_P_*.npz

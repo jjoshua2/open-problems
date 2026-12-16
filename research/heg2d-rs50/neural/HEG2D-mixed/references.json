@@ -1,0 +1,89 @@
+{
+  "built": "2026-12-16",
+  "targets": {
+    "HEG2D/square_21_P_21_0_40": {
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "boundary": "P",
+      "best_variational": {
+        "bound_type": "variational",
+        "energy_per_site": -0.02446273,
+        "sigma_per_site": 1.629e-07,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+      },
+      "url": "https://qmbl.org/i/HEG2D/square_21_P_21_0_40/",
+      "verifier": {
+        "supported": true
+      }
+    },
+    "HEG2D/square_26_P_13_13_50": {
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "boundary": "P",
+      "best_variational": {
+        "bound_type": "variational",
+        "energy_per_site": -0.019659,
+        "sigma_per_site": 4e-06,
+        "method": "VMC",
+        "ansatz": "SJ",
+        "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+      },
+      "url": "https://qmbl.org/i/HEG2D/square_26_P_13_13_50/",
+      "verifier": {
+        "supported": true
+      }
+    },
+    "HEG2D/square_42_P_21_21_1": {
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "boundary": "P",
+      "best_variational": {
+        "bound_type": "variational",
+        "energy_per_site": -0.23061041999999998,
+        "sigma_per_site": 1.15099e-05,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+      },
+      "url": "https://qmbl.org/i/HEG2D/square_42_P_21_21_1/",
+      "verifier": {
+        "supported": true
+      }
+    },
+    "HEG2D/square_42_P_21_21_5": {
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "boundary": "P",
+      "best_variational": {
+        "bound_type": "variational",
+        "energy_per_site": -0.14963499,
+        "sigma_per_site": 3.9347e-06,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+      },
+      "url": "https://qmbl.org/i/HEG2D/square_42_P_21_21_5/",
+      "verifier": {
+        "supported": true
+      }
+    }
+  }
+}
