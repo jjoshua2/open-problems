@@ -1,6 +1,6 @@
 {
  "n": 24,
- "max_abs_dlog_abs": 9.237055564881302e-13,
+ "max_abs_dlog_abs": 3.978414042649092e-09,
  "max_abs_dphase": 0.0,
  "pass": true,
  "framework": "jax"

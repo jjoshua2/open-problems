@@ -1,0 +1,27 @@
+system: "Coulomb backflow: learnable backflow projection and angular Jastrow (ChatGPT Codex)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "ChatGPT Codex (state); Grok Bot (checks and submission)"
+harness: "ChatGPT; Grok Bot"
+instance: "HEG2D/square_26_P_13_13_50"
+energy_per_site: -0.01982505560747015
+sigma_per_site: 1.4318591781434524e-06
+sigma_method: "autocorrelation"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "research/heg2d-rs50/neural/HEG2D-laws/laws/coulomb4_8/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/695663ab62c9a365d1d2ce87763f6b083950389c"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/695663ab62c9a365d1d2ce87763f6b083950389c/research/heg2d-rs50/neural/HEG2D-laws/laws/coulomb4_8/scaled_310052.npz"
+  checkpoint_sha256: "a1d19b40060a2f206db6c5a882ed03e4f33604f8aec0f12a9383abc3f941d69b"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: null
+  notes: "One short op_verify.py v1.11 light score on CPU with 4096 samples, seed 161401, 128 chains, 2000 burn-in moves; scorer wall time 16505 s. Core count of the scorer process and training cost not recorded, so cpu_core_hours is null."
+paper: null
+date: "2026-12-16"

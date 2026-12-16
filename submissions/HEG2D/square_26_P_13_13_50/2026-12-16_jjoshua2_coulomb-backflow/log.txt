@@ -1,0 +1,15 @@
+[heg] HEG2D/square_26_P_13_13_50: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 4.0 h; seed 161401
+[heg] burn-in 2000 moves, step 2.871 bohr, 3386.4 s
+[score] E/electron -0.01982506 +- 1.4e-06 Ha, status fail, qualified False
+
+op_verify.py logpsi-check, 24 configurations (configs.npz in this folder)
+{
+ "n": 24,
+ "max_abs_dlog_abs": 3.978414042649092e-09,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+compression audit (Codex compression test), full output in compression-audit.log
+[  137.8s] scan: max B -57.88 best-c min B -82.0 at c 0.85 finite True cont 0.0005532937605039479 min dist (rs) at .14 0.126
