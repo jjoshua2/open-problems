@@ -1,5 +1,7 @@
 # Can one small electron gas supply the next trial?
 
+**[Follow-up with six sizes, full-orbit normalization and a fresh density prediction](FILTER.md)**. Use [action_state.py](action_state.py) for the new trials. The earlier doubled convention is retained below for reproducibility.
+
 **A single 26-electron input now generates trial wavefunctions for balanced 42 and polarized 29 and 37 without fitting at those sizes.** At 37 and 42 the starting energies were within 23 µHa/e of separately fitted plain trials at both 20 and 30. At 37/40 the gap grew to 59 µHa/e against a stronger, capped extended reference. At 29 we tested density forecasts on two new ensembles. There is no optimized 29 reference here.
 
 [Equations and derivations](METHODS.md) · [Trial generator](portable.py) · [Replay and evidence](REPLAY.md) · [Previous density study](../HEG2D-tangent)

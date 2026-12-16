@@ -11,8 +11,12 @@ from size_checks import build_base
 from check_action import builder
 from verify_state import build as wrap_quarter
 from breadth import bound
-def generate(n,polarized=False):
+def generate(n,polarized=False,rs=30):
     """Single 26/30_close source, full-orbit compensation, no target sampler."""
+    if rs!=30:
+        if (n,polarized,rs)!=(29,True,35):raise ValueError('outside checked densities')
+        import blind35
+        return blind35.trial()[:2]
     import breadth,portable,size_rule as sr
     allowed=(29,37) if polarized else (18,26,42,58)
     if n not in allowed:raise ValueError('outside the checked family')
@@ -37,8 +41,8 @@ def build(instance):
     p=instance['params']
     n=p['N_up']+p['N_dn']
     r=int(p['rs'])
-    if p['rs']!=30 or not ((p['N_up']==p['N_dn'] and n in (18,26,42,58)) or (not p['N_dn'] and n in (29,37))):
-        raise ValueError('only tested 30 cells')
+    if (p['N_up'],p['N_dn'],p['rs'])!=(29,0,35) and (p['rs']!=30 or not ((p['N_up']==p['N_dn'] and n in (18,26,42,58)) or (not p['N_dn'] and n in (29,37)))):
+        raise ValueError('outside checked cells')
     assert bound(n)<1
     k=f"{n}_P_{p['N_up']}_{p['N_dn']}_{r}"
     L=r*np.sqrt(n*np.pi)
@@ -64,11 +68,12 @@ def build(instance):
 def check(name):
     import check_action,action
     from base import fields,positions,box,potential,tau50,mul,gauss,reciprocal
+    if name=='blind':import blind35
     inst,p,a=check_action.load(name)
     k=action.cases[name][1]
     n,r,up,L=box(k)
     x,u=positions(a[:2,0],n)
-    trial,pnew=generate(n,n==up)
+    trial,pnew=generate(n,n==up,r)
     assert inst==trial
     for key in p:
         if key!='p':np.testing.assert_allclose(p[key],pnew[key],rtol=1.e-8,atol=1.e-12)
@@ -110,4 +115,4 @@ def check(name):
     return dict(log_error=err,gradient_error=derr)
 if __name__=='__main__':
     from base import save
-    save('adapter_errors.json',{k:check(k) for k in ('18','26','29','37','42','58')})
+    save('adapter_errors.json',{k:check(k) for k in ('18','26','29','37','42','58','blind')})
