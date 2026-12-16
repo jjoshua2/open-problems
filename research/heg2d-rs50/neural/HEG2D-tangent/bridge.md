@@ -1,0 +1,1 @@
+The 23→35 forecasts use the now available draws at 23. In 26/35 reject both reciprocal forecasts (ESS 0.108). The four spectral corners retain at least 0.153. Keep the original threshold for each arm. In 21/35 all eight arms retain at least 0.229. Test on new samples with the seeds in sequel.md. No additional model selection. The old 15→35 attempts remain rejected.
