@@ -12,7 +12,7 @@ import time,sys
 ids=[0,1,6,7]
 
 
-def batch(k,raw,steps=8,check=False):
+def batch(k,raw,steps=8,check=False,early=False,derivatives=False):
     n,r,_=dims(k)
     L=r*np.sqrt(np.pi*n)
     s=1e6/(2*n*L**2)
@@ -25,6 +25,11 @@ def batch(k,raw,steps=8,check=False):
     V,B=potential(x,L,t*np.sqrt(r/10))
     f=np.column_stack([F,-t*V[:,2],F@spectral])
     g=np.concatenate([G,-t*B[:,:,2:3],(G@spectral)[:,:,None]],axis=2)
+    if derivatives:
+        for j,dt in enumerate([-.001,.001],4):
+            V,B=potential(x,L,t*np.exp(-dt/2))
+            f[:,j]=-t*V[:,2]
+            g[:,:,j]=-t*B[:,:,2]
     y=x.copy()
     R=np.concatenate([u[:,:,None],g],axis=2)
     v=u.copy()
@@ -32,7 +37,7 @@ def batch(k,raw,steps=8,check=False):
     div=np.zeros(len(x))
     ld=div.copy()
     out=[]
-    for j in range(1,steps+1):
+    for j in range(1,4 if early else steps+1):
         _,_,D,H,T=fields(y,v,n/26)
         J=np.eye(2*n)+H/steps
         sign,a=np.linalg.slogdet(J)
@@ -44,13 +49,13 @@ def batch(k,raw,steps=8,check=False):
         v=mul(J,v)
         Jtot=J@Jtot
         y+=D.reshape(y.shape)/steps
-        if j==steps//2:
+        if j==steps//2 and not derivatives:
             # Midpoint amplitude for the full map. Pull gradient back to the preimage.
             mid,mg=features(y,L,r)
             f[:,-1]=mid[:,ids]@spectral
             g[:,:,-1]=mul(Jtot.transpose(0,2,1),mg[:,:,ids]@spectral)
             R[:,:,-1]=mg[:,:,ids]@spectral
-        if j not in (steps//8,steps//4,steps//2,steps):
+        if j not in ((1,2,3) if early else (steps//8,steps//4,steps//2,steps)):
             continue
         a,U=R[:,:,0],R[:,:,1:]
         parts=np.column_stack([ld,raw[:,0],1e6*(energy(y,L)-energy(x,L)),
