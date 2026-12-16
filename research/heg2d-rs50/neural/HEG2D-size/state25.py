@@ -13,7 +13,8 @@ def generate(n):
     if n not in (29,37):raise ValueError('outside checked family')
     return ft.trial(ft.tests['test'+str(n)])[:2]
 
-def build(instance):
+def build(instance,repair=False):
+    """repair=True modifies the parallel determinant and its nodes, without an energy claim."""
     n=instance['params']['N_up']
     inst,_=generate(n)
     if inst!=instance:raise ValueError('outside checked family')
@@ -24,7 +25,11 @@ def build(instance):
     L=25*np.sqrt(n*np.pi)
     shift=jax.vmap(builder(k,boost=3*a))
     def augment(inst):
-        base=build_base(inst)
+        if repair:
+            from cache import _contact25
+            def base(q,x):
+                return _contact25.build(dict(inst,cutoff=q['cutoff']))(q,x)
+        else:base=build_base(inst)
         def apply(q,x):
             sign,v=base(q,x)
             return sign,v+shift(x/L)
