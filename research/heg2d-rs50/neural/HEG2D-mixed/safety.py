@@ -33,7 +33,7 @@ def screen(k,folder='draws'):
     return out
 
 
-def validate(k):
+def validate(k,coef=spectral,build_candidate=None):
     n,r,_=dims(k)
     L=r*np.sqrt(n*np.pi)
     raw=np.load('draws/'+k+'.npz')['rows'][:4,0]
@@ -43,11 +43,11 @@ def validate(k):
     inst=json.loads(Path('instances',k+'.json').read_text())
     p=dict(np.load(f'models/{k}/params.npz'))
     base=adapter(True).build(inst)
-    app=wrap(inst,base,spectral)
+    app=wrap(inst,base,coef) if build_candidate is None else build_candidate(inst)
     x=raw[:,2:2+2*n].copy().reshape(-1,n,2)
     u=raw[:,2+2*n:].copy()
     f,g=features(x,L,r)
-    grad=u+g[:,:,ids]@spectral
+    grad=u+g[:,:,ids]@coef
     sg,log=base(p,x.reshape(len(x),-1)*L)
     y=x.copy()
     for _ in range(8):
@@ -58,7 +58,7 @@ def validate(k):
     ex[:,[0,1]]=ex[:,[1,0]]
     signs,a=jax.jit(app)(p,np.vstack([y,ex,(y+.296)%1]).reshape(-1,n*2)*L)
     np.testing.assert_array_equal(signs,np.r_[sg,-sg,sg])
-    err=abs(a.reshape(3,-1)-log-f[:,ids]@spectral).max()
+    err=abs(a.reshape(3,-1)-log-f[:,ids]@coef).max()
     h=jax.jit(jax.grad(lambda z:app(p,z[None]*L)[1][0]))(y[0].ravel())
     delta=abs(h-grad[0]).max()
     print('log/grad',k,float(err),float(delta),flush=True)
