@@ -1,0 +1,13 @@
+roundtrip 7.275957614183426e-12
+{"n": 24, "max_abs_dlog_abs": 2.4016344468691386e-12, "max_abs_dphase": 0.0, "pass": true}
+Traceback (most recent call last):
+  File "/workspace/qmbl-steps18/run/cap3740_V9f/./nbf_export.py", line 38, in <module>
+    import v9 as v9m
+  File "/workspace/hubbard/heg/sjb/v9.py", line 21, in <module>
+    import wbf
+  File "/workspace/hubbard/heg/sjb/wbf.py", line 21, in <module>
+    _T = np.load(os.environ['WBF_TABLE'])
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/qmbl-steps18/run/cap3740_V9f/wbftables/square_37_P_37_0_40.npz'
