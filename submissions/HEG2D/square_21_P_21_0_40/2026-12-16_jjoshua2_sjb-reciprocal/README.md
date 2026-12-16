@@ -3,7 +3,9 @@
 The starting state is patunz's merged Slater-Jastrow-backflow entry on this instance
 (`2026-12-09_patunz_sjb`, checkpoint SHA-256
 `7691f40509fdb0cc97fc38f7ab3bba83d26fee7f942179ff95cecbb632f685bd`, Apache-2.0), used
-unchanged: same checkpoint file, no re-optimisation. On top of it sits one fixed
+unchanged: no re-optimisation. The submitted checkpoint file re-saves those parameters
+with the extended state's zero terms (`ps`, `w`) and the layer constant `layer_p = 3`
+included, so the composed state has its own checkpoint; log psi is identical. On top of it sits one fixed
 correction layer with no fitted parameters:
 
 - a displacement field `D` in fractional (spacing) units, eight Euler steps

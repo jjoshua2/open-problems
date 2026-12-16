@@ -14,9 +14,9 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/d2a3f23d7a51eba394319f5420cc6e5c5f163804/research/heg2d-rs50/neural/HEG2D-mixed/submission-2140"
-  checkpoint_url: "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_21_P_21_0_40.npz"
-  checkpoint_sha256: "7691f40509fdb0cc97fc38f7ab3bba83d26fee7f942179ff95cecbb632f685bd"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/edc3625aece6233328606414aa82c1ddba903e39/research/heg2d-rs50/neural/HEG2D-mixed/submission-2140"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/edc3625aece6233328606414aa82c1ddba903e39/research/heg2d-rs50/neural/HEG2D-mixed/submission-2140/params.npz"
+  checkpoint_sha256: "0826b28f99dafbb59d2a267eb3de38b7cf75b681eae105ee7b001563fd1ba84d"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU (verifier score); research measurements CPU"
