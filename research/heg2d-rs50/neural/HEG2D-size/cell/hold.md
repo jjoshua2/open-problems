@@ -1,0 +1,3 @@
+# Small follow-up on original square 26/50
+
+After viewing the balance cross test where the radial part was positive and high angular parts failed, freeze the 16-old updates. Use exactly one additional 24-chain run with the prior fresh guide, seed 1790400, same gates as arc/lock.md. Primary test is a positive saving from the joint radial change against unchanged, forecast +.4 within .4 microhartree/e and positive sign. Separately predict it beats square-only radial. Compare the restricted radial plus low moments and the full update, triangle-only fits, and a simplified addition of one unit Gaussian of width .45, descriptively. All coefficients in hold_lock.json. Do not pool. This study does not refit the square reference.
