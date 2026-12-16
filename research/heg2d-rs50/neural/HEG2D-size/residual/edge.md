@@ -1,0 +1,5 @@
+# Test the spectral cutoff on held-out small cells
+
+After inspecting six existing cells, including the new 31, keep the input and the entire trajectory unchanged. Alter just the Gaussian increment on the input by multiplying by 1 - max(0,2y - 1)^2 where y is q squared divided by 4π(14.5)/26. At triangular polarized 19/30 and square polarized 21/22 predict a positive additional saving over the old 8/8 Gaussian and a positive saving vs the original uncorrected 8/8. The 19 case tests a density change at fixed reciprocal mesh. The 21 case changes the mesh and geometry. Record the seven other profiles in residual_edge.py and report the results even if negative. Only raised versus raw and vs uncorrected are the new primary comparisons. Also record the original absolute 4/3 point criterion, and the unchanged Gaussian, constant profile, and rank diagnostics.
+
+Directions and point tests are frozen before both draws. The previous direct sampling protocol and all rejection rules in lock.md remain in force. Use the same alternating starts, 24 chains, 4800 warmup, 80 retained at stride 64, independent seeds, no adaptive production or refresh.
