@@ -1,0 +1,8 @@
+{
+ "n": 8,
+ "max_abs_dlog_abs": 4.75210981676355e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

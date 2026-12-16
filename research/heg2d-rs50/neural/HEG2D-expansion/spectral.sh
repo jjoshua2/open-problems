@@ -1,0 +1,7 @@
+set -eu
+export NUMBA_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+s=$1
+python spectral.py "$s"
+python sample.py "$s"
+python layers.py "$s"
+python check.py "$s"
