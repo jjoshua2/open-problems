@@ -30,7 +30,14 @@ def check(name):
             breadth.folder=folder
             return breadth.check(k)
         finally:breadth.folder=prev
-    return size_checks.checks(k,model(k),folder,dict(primary=np.load(model(k))['p']))
+    # The local 26 trial has four mode shells. Pad only for the eight-shell
+    # pressure helper. The checkpoint and measured wavefunction are unchanged.
+    old=size_checks.delta_fn
+    def pad(x):return np.pad(x,(0,8-len(x)))
+    try:
+        size_checks.delta_fn=lambda cand,ref:old({j:pad(v) for j,v in cand.items()},pad(ref))
+        return size_checks.checks(k,model(k),folder,dict(primary=np.load(model(k))['p']))
+    finally:size_checks.delta_fn=old
 def measure(name,generate=False):
     folder,k=cases[name]
     if generate:ev.run(k,folder,model(k))
