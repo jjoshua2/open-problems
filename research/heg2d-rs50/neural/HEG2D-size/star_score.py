@@ -2,8 +2,9 @@
 """The registration applies to each geometry separately. No pooling of rejected arms."""
 from star_bank import *
 corners=['s4_4','s8_4','s4_8','s8_8']
-def stress(name,coeff):
+def stress(name,coeff,radius=None):
     n,tri,r,z=fetch(name)
+    if radius is not None:r=radius
     par=config(n,tri,r)
     points=z['data'][:8,0,:2*n].copy().reshape(-1,n,2)
     scales=np.array([1.,.85,.7,.55,.4,.3,.25,.22,.19,.16,.14,.12,.10,.08,.06,.04])
