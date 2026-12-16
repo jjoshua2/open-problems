@@ -7,13 +7,13 @@ def setup():
     p=json.loads((root/'overlap.json').read_text())['28']['9']['b']
     d.update(proposal=p[:8],cap_shift=p[8])
     return d
-def sample():
-    plan=locked('bridge')
+def sample(name='bridge',seed=1781800):
+    plan=locked(name)
     par=rd.params()
     par[2][:8]+=np.array(plan['proposal'])
     g=1+plan['cap_shift']
     assert 0<=g<=1
-    a,rates=rd.draw(par,1781800,g,24,80,4800,64)
+    a,rates=rd.draw(par,seed,g,24,80,4800,64)
     assert np.isfinite(a).all()
     raw=a.reshape(-1,55)
     z=rd.evaluate(raw,rd.params()).reshape(24,80,106)
@@ -26,13 +26,13 @@ def sample():
         C.append(c)
         r[0]-=prev.s*((g-1)*(t+2*r[54:]@h)+(g-1)**2*(h@h))
     assert np.isfinite(z).all() and np.isfinite(e).all()
-    np.savez_compressed(root/'bridge.npz',rows=z,rates=rates,seed=1781800,cap=np.array(C),
+    np.savez_compressed(root/(name+'.npz'),rows=z,rates=rates,seed=seed,cap=np.array(C),
                         sha=rd.hashlib.sha256(rd.src.read_bytes()).hexdigest(),log=a[:,:,53],proposal=e[:,:,0])
-def bridge():
-    plan=locked('bridge')
-    raw_bank('bridge',list(map(int,plan['pred'])))
-    t,_=sources('bridge')
-    out=reduce('bridge')
+def bridge(name='bridge'):
+    plan=locked(name)
+    raw_bank(name,list(map(int,plan['pred'])))
+    t,_=sources(name)
+    out=reduce(name)
     for z in out.values():z[:,:,0]-=2*plan['cap_shift']*t['cap'].reshape(24,80)
     return out
 if __name__=='__main__':

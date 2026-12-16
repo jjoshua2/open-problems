@@ -1,0 +1,3 @@
+# Joint guide, one final 26/50 sample
+
+The bridge run missed overlap on old 16. Keep it rejected. Use only far for a new minimax fit of the two log second moments at old 16 and extrapolated 32. No change to any physical trial. Use the same 24-chain schedule, stress checks and rejection rules as lock.md, seed 1781900. No retries and no pooling. Sampling hypotheses are ESS fractions within .12 of .3905 for both endpoints and within .15 of .6501 for extrapolated 24. Primary physical questions are whether the savings of extrapolated 24 and 32 over old 16 are positive. Report uncertainties regardless. Predict positive matched gains at 24 and 32 vs old at those lengths. The difference between 32 and 24 has no sign forecast.

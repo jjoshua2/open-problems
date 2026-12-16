@@ -18,7 +18,13 @@ def verify(name):
     q={**co,'p':co['p'].copy()}
     q['p'][:8]+=p
     x,u=positions(t['rows'][:8,0],N)
-    log=lambda y:fn(q,y[None])[1][0]
+    c=locked(name).get("cap_shift",0.)
+    def proposal(q,y):
+        sig,full=fn(q,y)
+        if c==0:return sig,full
+        _,base=fn(dict(q,p=j.asarray(q["p"]).at[16].set(0.)),y)
+        return sig,full+c*(full-base)
+    log=lambda y:proposal(q,y[None])[1][0]
     def kinetic(y):
         g=jax.grad(log)(y)
         return -.5*(g@g+j.trace(jax.hessian(log)(y)))/N
@@ -28,16 +34,21 @@ def verify(name):
     z,press=probes(x)
     apply=jax.jit(fn)
     sig,a=apply(co,z.reshape(-1,52)*L)
-    sg,b=apply(q,z.reshape(-1,52)*L)
+    sg,b=jax.jit(proposal)(q,z.reshape(-1,52)*L)
+    extra=0
+    if c:
+        from arc_angular import corr
+        extra=c*corr(z)[0][:,0]
+        np.testing.assert_allclose(extra[:8],c*t['cap'].reshape(24,80)[:8,0],atol=1e-8)
     np.testing.assert_array_equal(sg,sig)
-    err.extend([float(abs(b-a-shift(z,p)).max()),float(abs(b[:8]-t['log'][:8,0]).max())])
+    err.extend([float(abs(b-a-shift(z,p)-extra).max()),float(abs(b[:8]-t['log'][:8,0]).max())])
     stress=dict(tilt=press(2*b),base=press(2*a))
     F,G=features(z,L,inst["params"]["rs"])
     A=np.column_stack([F[:,ids],np.asarray(jax.jit(jax.vmap(local(k)))(z))])
     B=np.concatenate([G[:8,:,ids],basis(x,k)[1][:,:,:24]],axis=2)
     ld=np.zeros(len(z))
     cases=locked(name)['pred']
-    length=32 if name=='far' else 24
+    length=32 if name in ('far','bridge','balance') else 24
     v=np.array(cases[str(length)]['fit']['b'])[:28]
     g=u+B@v
     for i in range(1,max(map(int,cases))+1):
