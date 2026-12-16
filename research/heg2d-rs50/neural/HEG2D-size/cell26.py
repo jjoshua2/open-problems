@@ -122,7 +122,7 @@ def wave(x,par):
     return sg,val
 
 @njit(cache=True,parallel=True)
-def draw(par,seed):
+def draw(par,seed,warmup=4800):
     A,R=par[0],par[1]
     data=np.empty((24,80,54))
     rates=np.zeros((24,3))
@@ -134,12 +134,12 @@ def draw(par,seed):
         sg,l=wave(x,par)
         h=.009
         accepted=0
-        for t in range(4800+80*64):
+        for t in range(warmup+80*64):
             y=(((x+np.random.normal(0.,h,(26,2)))@R)%1.)@A
             sn,a=wave(y,par)
             if np.log(np.random.random())<2*(a-l):
                 x,sg,l=y,sn,a
-                if t<4800:accepted+=1
+                if t<warmup:accepted+=1
                 else:rates[i,0]+=1
             if t%4==3:
                 j=np.random.randint(13)
@@ -150,12 +150,12 @@ def draw(par,seed):
                 sn,a=wave(y,par)
                 if np.log(np.random.random())<2*(a-l):
                     x,sg,l=y,sn,a
-                    if t>=4800:rates[i,1]+=1
-            if t<4800 and t%100==99:
+                    if t>=warmup:rates[i,1]+=1
+            if t<warmup and t%100==99:
                 h*=np.exp(.5*(accepted/100-.4))
                 accepted=0
-            if t>=4800 and (t+1-4800)%64==0:
-                j=(t+1-4800)//64-1
+            if t>=warmup and (t+1-warmup)%64==0:
+                j=(t+1-warmup)//64-1
                 data[i,j,:52]=x.ravel()
                 data[i,j,52]=sg
                 data[i,j,53]=l

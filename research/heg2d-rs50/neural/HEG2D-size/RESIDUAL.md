@@ -1,5 +1,7 @@
 # Does the model already contain the correction?
 
+[Next study — matched retraining and transfer at 26 electrons](ADJUST.md) · [Standard equation tests](EQUATION_TESTS.md)
+
 [Prior result](STAR.md) · [Endpoint and size registration](https://github.com/jjoshua2/open-problems/commit/cef57af6ef606c5eec43eba9e2325087a7f14422) · [Cutoff registration](https://github.com/jjoshua2/open-problems/commit/17acb0f564f5d719715a1ae7895b590fd4fcc9e8) · [Reproduce](replay_residual.sh)
 
 **Yes for the charge basis. Partly for the neural basis.** Removing the trained neural amplitude alone did not restore the Gaussian gain on any of seven balanced 26-electron tests. Refitting the neural output weights absorbed most of the imposed change in the kinetic metric. The remaining term generally cost energy. Keep the balanced model unchanged. For the smaller polarized family a tapered Gaussian gave a further gain on two fresh tests.

@@ -1,0 +1,3 @@
+# Separate follow-up after all four tests
+
+The registered two-run primary increment depends on start group by 2.37 SE, although the full gain does not. Do one further square 26 at 50 with seed 1792900, warmup 14400 instead of 4800, same proposal, adaptation schedule, swaps, count, stride and sampling gates. Keep the original decisions regardless of outcome. Forecast positive gains for shape_dual over base and over shape. Require both above two sampling SE for independent confirmation of both. Report uniform versus compressed subsamples and the simpler shape_solo control. Treat a gain of shape_dual over shape_solo as unresolved unless it clears two SE. No fitting, replacement, pooling with the registered endpoints or additional draws in this check.

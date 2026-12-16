@@ -7,7 +7,7 @@ def safety(name):
     star=cell26.geometry(tri)[2]
     mode=cs.rhat((abs(np.exp(2j*np.pi*x@star.T).mean(2))**2).mean(2))
     prop=cs.describe(np.stack([p*0,p],axis=-1))
-    if name in draws:
+    if name.startswith('new'):
         scales=np.array([1.,.85,.7,.55,.4,.3,.25,.22,.19,.16,.14,.12,.10,.08,.06,.04])
         center=cell26.geometry(tri)[0].sum(0)/2
         y=(center+scales[:,None,None,None]*(x[:8,0]-center)).reshape(-1,26,2)
