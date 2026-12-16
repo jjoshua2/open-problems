@@ -7,7 +7,7 @@ import jax
 jax.config.update('jax_enable_x64',True)
 from state_capped import build
 
-def test_pressure(k):
+def test_pressure(k,extra_shifts=None):
     n,r,up,L=box(k)
     root=old if k in development else Path('.')
     inst=json.loads((root/'instances'/(k+'.json')).read_text())
@@ -42,6 +42,11 @@ def test_pressure(k):
     for label,b in [('rec',rec),('spec',a)]:
         for name,z in zip(variants+['core','shell'],np.hstack([fixes,extra[:,2:]]).T):
             screen(label+'_'+name,ld+2*(b+z))
+    if extra_shifts is not None:
+        for j,b in enumerate(extra_shifts(x,k)[0].T):
+            screen("degree_base_"+str(j),2*b)
+            screen("degree_rec_"+str(j),ld+2*(b+rec))
+            screen("degree_fix_"+str(j),ld+2*(b+rec+fixes[:,1]))
     if k in new:
         delta0=deltas(x,k)[0]
         for name,b in zip(models,delta0.T):
