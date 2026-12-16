@@ -7,12 +7,12 @@ from state import wrap,adapter
 from kernel35 import *
 from check_units import check
 
-def build(instance):
+def build(instance,base_builder=None):
     p=instance['params']
     r,up=p['rs'],p['N_up']
     n=up+p['N_dn']
     L=r*np.sqrt(np.pi*n)
-    base=adapter(True).build(instance)
+    base=(base_builder or adapter(True).build)(instance)
     i,h=np.triu_indices(n,1)
     gamma=j.asarray(np.where((i<up)==(h<up),1/3,1.))
     def radial(x):
