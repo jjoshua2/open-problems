@@ -11,3 +11,14 @@ Use this checklist for changes to the log amplitude. Keep the [sampling rules](A
 7. **Ship a replay.** Keep the source statistics, seeds, weights, trial code, per-chain measurements, failure flags and a clean regeneration command. Test synthetic duplicates and verify the inverse-coordinate evaluator. Promote a result only to the scope supported by its frozen tests.
 
 [Worked 26-electron example](ADJUST.md) · [Frozen trial](adjust_state.py) · [One-step training](adjust_fit.py) · [Scalar controls](adjust_ablate.py) · [Reproducibility checks](replay_adjust.py)
+
+## Physics-first initialization track
+
+[Worked end-to-end experiment](FIRST.md) · [Trainer](first_train.py) · [Common bridge](first_bridge.py)
+
+A feature with no new representational capacity can still help learning. Run a separate initialization comparison when a candidate explains an existing channel.
+
+- Compute the *total* analytic contribution in a common convention. Include Fourier projections of the real-space pairs, any displacement amplitude and the uniform background of angular moments. Preserve known cusp slopes. Pressure-test starting states before spending training time.
+- Compare a common reset with fitted physical inputs, the new analytic start, an additive control, and continuation of the old network. Reset the same features and output layers in each cold arm. Match updates, observations, warmup, trust limits and checkpoint averaging. Vary training seed separately from evaluation seed. Keep native and outer-map objectives distinct.
+- Train all available neural weights including nodal readouts if supported. Use a common mixture over the moving determinants or direct sampling. Recheck coordinate and parameter derivatives after training. Compare initialization, early learning and final energy. Report which physics terms were held fixed.
+- Test the frozen states at an unseen radius and identify whether the source coefficients, a density formula or an empirical target calibration was used. For a warmup sensitivity claim, match the seeds and state which sampler settings also changed.

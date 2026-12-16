@@ -1,5 +1,7 @@
 # Can the balanced 26-electron state still learn from a new equation?
 
+[Follow-up — physics-first training of 958 parameters and same-seed warmup tests](FIRST.md)
+
 [Standard tests](EQUATION_TESTS.md) · [Source registration](https://github.com/jjoshua2/open-problems/commit/0c8f9f85fd140f0eb16a4725935ea46d0e022762) · [Protocol](adjust/lock.md) · [Full scores](adjust/summary.json) · [Direct trial](adjust_state.py)
 
 **The old coefficients improved reliably on the square. The two proposed correlations remain uncertain.** Two fresh runs give **1.623 ± .397** µHa per electron over the capped 16-step reference. The older spectral and radial coefficients account for 1.399 ± .357. The paired additional saving of **.224 ± .087** from the compensated extension cleared the predeclared two-SE requirement. Both tests used independent chains and frozen coefficients. A [separate longer-warmup test](#independent-longer-warmup-check) reproduced the overall gain, but the extra saving fell to −.028 ± .120. The added value of compensation over simply fitting two coefficients is unresolved.

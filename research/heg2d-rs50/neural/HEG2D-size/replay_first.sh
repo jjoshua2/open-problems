@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eo pipefail
+cd "$(dirname "$0")"
+source env.sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMBA_NUM_THREADS=3
+sha256sum -c --quiet *.sha256 SHA256SUMS FILTERSUMS MODESUMS WAVESUMS EIGHTSUMS SPINSUMS REFINESUMS ARCSUMS CELLSUMS STARSUMS RESIDUALSUMS ADJUSTSUMS FIRSTSUMS
+bash compile.sh
+python replay_first.py "$@"
