@@ -1,0 +1,5 @@
+# Invalid comparator and flagged shell test
+
+The old 37/40 baseline file matches the final-state hash of the uncapped extended SJB in HEG2D-transfer. The HEG2D-hierarchy audit invalidates this comparison. Withdraw ALL 37/40 minus_fitted values previously calculated, including ones saved in charge.json, half.json and held.json. Retain the arrays for transparency only. They cannot establish a miss or a success. Direct new energies and differences between new states are unaffected. Replace that comparator with an independent direct calculation from the same parameters with the per-electron cap at four from HEG2D-hierarchy. This replacement is a different state. Do not run the uncapped sampler.
+
+Also repeat 29 from 26 once, because its joint gain had a 3.18 SE start split. Seeds 1765100 for capped 37 and 1765200 for 29. Both use 4800 warmup, stride 64 and the prior 24 by 80 protocol. No pooling or outcome-based retries. Keep the original 50 tolerance as descriptive context. Compare against the longer 37/40 half run and the 29 from 21 run. The first comparator was chosen in error. This replacement comparison was decided after observing the transfers.
