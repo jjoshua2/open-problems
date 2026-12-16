@@ -157,7 +157,7 @@ def draw(par,seed):
         rates[i,2]=h
     return data,rates/np.array([5120.,1280.,1.])
 def sample(tri,r,seed,name):
-    par=params(tri,r)
+    par=params(tri,r,not name.startswith("trishort"))
     data,rates=draw(par,seed)
     assert np.isfinite(data).all() and rates[:,0].min()>0
     print(name,rates.mean(0),flush=True)
