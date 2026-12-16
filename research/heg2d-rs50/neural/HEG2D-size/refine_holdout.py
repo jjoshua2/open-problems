@@ -4,6 +4,10 @@ from refine_pair import *
 import refine_neural as rn
 import refine_search as rs
 
+def candidates():
+    # Keep the original target even if --sample changes the training trajectories.
+    return {key:np.array(value) for key,value in json.loads((root/"pairs.json").read_text()).items()}
+
 def second():
     t=np.load(root/'second.npz')
     assert str(t['sha'])==hashlib.sha256(params.read_bytes()).hexdigest()

@@ -14,6 +14,8 @@ def replay():
         d=rt.check(name,r0,unpack(name))
         same(d,ref('score'+name))
         assert d['gains']['angular']['ok_sampling']
+    import refine_pair
+    same(refine_pair.candidates(),ref("pairs"))
     same(candidates(),ref('pairs'))
     d=ref('neural_search')
     same(step(np.array(d['d']),np.array(d['h']),slice(6),.001),candidates()['pair'])
