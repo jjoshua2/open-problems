@@ -121,8 +121,13 @@ def check(name):
     a=read(name)
     path=Path('action',name+'.npz')
     if name.startswith('test'):
-        from predict25 import trial
-        return -trial(k)[2]
+        folder,k=cases[name]
+        raw=np.load(Path(folder,k+'.npz'))['rows'][:4,:4].reshape(16,-1)
+        ref=np.load(Path(folder,k+'_arms.npz'))['z'][7,:4,:4].reshape(16,2)
+        y=plasma.transform(k,raw,ref,action.shifts)
+        for i,b in enumerate([[0,0],[1,0],[0,1/3],[1,1/3]]):
+            np.testing.assert_allclose(evaluate(a,np.r_[b,0,0,0])[:4,:4].reshape(-1,2),
+                                       y[:,i],atol=1.e-7,rtol=0)
     if name=='blind':path=Path('blind','blind.npz')
     if path.exists():
         y=np.load(path)['z']
