@@ -61,15 +61,23 @@ def wrap(instance,base,coefficients,duration=1.):
         sign,l=base(params,x*L)
         return sign,l+jax.vmap(amplitude)(x)
     return apply
+def spec(name):
+    dense=name=='dense'
+    inst=dict(prev.inst,params=dict(prev.inst['params'],rs=36),instance_id='HEG2D/square_26_P_13_13_36') if dense else prev.inst
+    t=.72 if dense else 1.
+    orig=state26.build(prev.inst)
+    def fn(p,x):return orig(p,x/t)
+    return inst,prev.L*t,fn
+
 def build(instance,steps=20,tag='fit',name='fresh'):
-    if instance!=prev.inst:raise ValueError('26/50 only')
+    inst,L,base=spec(name)
+    if instance!=inst:raise ValueError('wrong instance')
     b=np.array(locked(name)['pred'][str(steps)][tag]['b'])
     assert not np.any(b[10:])
-    base=state26.build(instance)
     a=j.asarray(b[4:10])
     i,h=np.triu_indices(26,1)
     def add(q):
-        z=q.reshape(26,2)/prev.L
+        z=q.reshape(26,2)/L
         r2=(26/np.pi)*j.sum(j.sin(j.pi*(z[i]-z[h]))**2,axis=1)
         return j.exp(-r2[:,None]/j.asarray(widths)**2).sum(0)@a
     def inner(p,q):

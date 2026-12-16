@@ -13,10 +13,10 @@ def probes(x):
     return z,press
 def verify(name):
     t,p=sources(name)
-    co=dict(np.load(params))
+    inst,L,fn=spec(name)
+    co=dict(np.load(root/'dense_model.npz' if name=='dense' else params))
     q={**co,'p':co['p'].copy()}
     q['p'][:8]+=p
-    fn=state26.build(inst)
     x,u=positions(t['rows'][:8,0],N)
     log=lambda y:fn(q,y[None])[1][0]
     def kinetic(y):
@@ -32,7 +32,7 @@ def verify(name):
     np.testing.assert_array_equal(sg,sig)
     err.extend([float(abs(b-a-shift(z,p)).max()),float(abs(b[:8]-t['log'][:8,0]).max())])
     stress=dict(tilt=press(2*b),base=press(2*a))
-    F,G=features(z,L,50)
+    F,G=features(z,L,inst["params"]["rs"])
     A=np.column_stack([F[:,ids],np.asarray(jax.jit(jax.vmap(local(k)))(z))])
     B=np.concatenate([G[:8,:,ids],basis(x,k)[1][:,:,:24]],axis=2)
     ld=np.zeros(len(z))
