@@ -1,0 +1,5 @@
+# Is the filter responding to spin or transport history?
+
+At 30 the combined widened core and one-third long-wave term saved 5.38 and 4.97 at balanced 18 and 42, but lost 2.46 and 2.71 on polarized 29 and 37. The latter two trials were both converted from the balanced 26 source using an empirical spin rule. The 58 change is still pending and was already locked. Split these explanations using the existing 29 and 37 from 21 and the 42 made from its own fitted anchors. Measure the new contrast on the development 21 and 26 as descriptive context only. For the source change compare independent pairs without treating the selected original results as blind.
+
+Test the spin-only hypothesis by predicting a negative combined gain on both spin-matched 29 and 37 and a positive gain on locally anchored 42. Also predict positive gain on fresh 18 and 26 balanced independent repeats. The target is gain relative to the earlier reciprocal plus quarter action, using the same starting trials within a comparison. Seeds 1768100 and 1768200. All checks and 4800/64 schedule as breadth.md. No pooling failed ensembles, no retries. Report every result.
