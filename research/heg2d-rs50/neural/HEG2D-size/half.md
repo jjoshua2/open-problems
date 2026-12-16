@@ -1,0 +1,5 @@
+# Test the spin tail before any further optimization
+
+The spin-even backflow improved 37/30 by only 20 ± 16, short of 50. The 37/40 trial flagged on the reciprocal start or time split. The same-size charge projection ends abruptly after the eighth shell. A retrospective tail scan retained a fraction of the balanced spin contrast above these shells, restoring the parallel cusp analytically. A half change gave promising improvements with adequate overlap at both 30 and 40. The full change failed baseline overlap. Select half as an empirical global choice, not a derived number.
+
+Freeze the rule for new independent chains at 37/30, 37/40 and 37/20. Use seeds 1763100, 1763200 and 1763300. Expect baseline gains over charge-only of 84 and 49 at 30 and 40, so projected residuals against fitted are 0 and +54. At 20 there was no pilot for this family. Test whether the residual is within 50. The previously fitted 37/20 energy is known. Report residuals in every case and distinguish a failed tolerance from statistical uncertainty. Use the unchanged diagnostics in protocol.md. This is a new wavefunction at 40, not a repeat of the flagged state.
