@@ -17,7 +17,7 @@ def sources(name):
     return np.load(root/(name+'.npz')),np.array(json.loads((root/(name+'_lock.json')).read_text())['proposal'])
 def shift(x,proposal):
     return prev.charges(x)@proposal
-def group(raw,steps,proposal):
+def group(raw,steps,proposal,k=k):
     n,r,up,L=box(k)
     s=1e6/(2*n*L**2)
     x,u=positions(raw,n)
@@ -52,10 +52,10 @@ def group(raw,steps,proposal):
         v=mul(J,v)
         y+=d.reshape(y.shape)/8
     return f,out
-def raw_bank(name,steps):
+def raw_bank(name,steps,k=k):
     a,p=sources(name)
     raw=a['rows'].reshape(-1,106)
-    data=[group(raw[i:i+32],steps,p) for i in range(0,len(raw),32)]
+    data=[group(raw[i:i+32],steps,p,k) for i in range(0,len(raw),32)]
     f=np.vstack([t[0] for t in data])
     for i,j in enumerate(steps):
         z,l,h=[np.vstack(v) for v in zip(*[t[1][i] for t in data])]
