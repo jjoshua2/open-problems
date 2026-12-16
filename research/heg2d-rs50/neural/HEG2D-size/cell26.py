@@ -33,8 +33,13 @@ def params(tri,r,guide=True):
         grid=np.sqrt([1,2,4,5,8,9,10,13,16])
         return PchipInterpolator(grid,np.r_[a,0.])(np.sqrt(q))
     cg=lift(p['p'][:8])
-    if guide:cg+=lift(np.array(source['proposal'])*np.sqrt(r/50))
-    mult=1+source['cap_shift'] if guide else 1.
+    if isinstance(guide,str):
+        assert not tri
+        actual=locked('fresh' if guide=='hold' else guide)
+        cg+=lift(actual['proposal'])
+        mult=1+actual.get('cap_shift',0.)
+    elif guide:cg+=lift(np.array(source['proposal'])*np.sqrt(r/50))
+    if not isinstance(guide,str):mult=1+source['cap_shift'] if guide else 1.
     return (A,R,star,weight,K,G,cg,lift(p['p'][8:16]),p['uc'],p['ec'],p['w'],p['bb'],p['a'],p['bc'],p['p'][16],mult)
 @njit(cache=True)
 def wave(x,par):

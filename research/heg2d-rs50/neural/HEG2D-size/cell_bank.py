@@ -106,11 +106,11 @@ def source(name):
         raw=np.load(root/(name+'.npz'))
         a=np.load(root/(name+'_eval.npz'))
         return True,int(raw['r']),a['rows'],a['shift'],a['proposal'],raw['rates']
-    a=np.load('arc/'+name+'.npz')
+    a=np.load(root/'hold.npz' if name=='hold' else 'arc/'+name+'.npz')
     r={'metric':42,'dense':36}.get(name,50)
     from arc_path import shift
     x=positions(a['rows'].reshape(-1,106),26)[0]
-    plan=locked(name)
+    plan=locked('fresh' if name=='hold' else name)
     v=shift(x,plan['proposal'])
     if 'cap_shift' in plan:v+=a['cap']*plan['cap_shift']
     return False,r,a['rows'],v.reshape(24,80),a['proposal'],a['rates']

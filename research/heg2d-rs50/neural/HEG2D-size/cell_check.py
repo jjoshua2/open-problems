@@ -24,7 +24,7 @@ def probes(name):
     test=np.concatenate([x,x@rot,move,flip,x+.151])
     L=r*np.sqrt(np.pi*26)
     for guide in (False,True):
-        fn=state(tri,r,guide and not name.startswith("trishort"))
+        fn=state(tri,r,(name if not tri else not name.startswith("trishort")) if guide else False)
         f=jax.jit(jax.vmap(fn))
         sg,v=map(np.asarray,f(test))
         np.testing.assert_array_equal(sg,np.r_[sg[:8],sg[:8],sg[:8],-sg[:8],sg[:8]])
@@ -61,7 +61,9 @@ def probes(name):
             for i in [4,8]:P[f's{m}_{i}']=press(m,np.pad(spectral*i/8,(0,36)))
         if f'{m}_fit' in arms:
             for key in ('old','spectral','pair','fit'):P[f'{m}_{key}']=press(m,vector(r,m,key))
-    if not tri:
+    if name=='hold':
+        errors['sampler_log']=abs(np.load(root/'hold.npz')['log'][:8,0]-log[1][:8]).max()
+    if not tri and name!='hold':
         old=np.load('arc/'+name+'_arms.npz')
         errors['square_arms']=max(abs(old[k]-arms[k]).max() for k in arms if k in old and (name!='fresh' or k.endswith('_old')))
     print(name,errors,max(P.values()),flush=True)
