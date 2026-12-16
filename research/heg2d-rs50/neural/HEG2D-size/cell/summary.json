@@ -1,0 +1,22 @@
+{
+ "triangular_exponent": [
+  1.4174515580165161,
+  0.05220936308286541
+ ],
+ "vs_square16": {
+  "positive": 4,
+  "admitted": 4
+ },
+ "vs_square24": {
+  "positive": 1,
+  "admitted": 4
+ },
+ "vs_base16": {
+  "positive": 2,
+  "admitted": 4
+ },
+ "iso24": {
+  "positive": 3,
+  "admitted": 4
+ }
+}
