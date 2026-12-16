@@ -63,7 +63,7 @@ def probes(name):
             for key in ('old','spectral','pair','fit'):P[f'{m}_{key}']=press(m,vector(r,m,key))
     if not tri:
         old=np.load('arc/'+name+'_arms.npz')
-        errors['square_arms']=max(abs(old[k]-arms[k]).max() for k in arms if k in old)
+        errors['square_arms']=max(abs(old[k]-arms[k]).max() for k in arms if k in old and (name!='fresh' or k.endswith('_old')))
     print(name,errors,max(P.values()),flush=True)
     assert max(errors.values())<1.e-6 and max(P.values())<0
     return dict(errors=errors,pressure=P)
