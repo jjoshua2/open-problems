@@ -1,0 +1,3 @@
+# Numerical correction before the first radius 14 draw
+
+The inherited sampler stopped at its support assertion before any initialization or random draw. Multiplication by 14/30 put the source cutoff at 63.26443740896932 bohr. The cell half-side is 63.264437408969314, exactly one binary64 step smaller. Keep the assertion, cap only the cutoff at the half-side, leave the coefficients, seed, thresholds and all forecasts unchanged. Keep the original model under spin26 and the working model under radius14. Use spin14_input.py for this cell. The original spin_dense.py registers the archived derivative controls.
