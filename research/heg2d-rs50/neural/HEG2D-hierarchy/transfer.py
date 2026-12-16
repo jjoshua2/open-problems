@@ -35,6 +35,9 @@ def check(a,b):
     if isinstance(a,dict):
         assert a.keys()==b.keys()
         for k,v in a.items():check(v,b[k])
+    elif isinstance(a,list) and a and isinstance(a[0],dict):
+        assert len(a)==len(b)
+        for row,ref in zip(a,b):check(row,ref)
     elif isinstance(a,str):assert a==b
     else:np.testing.assert_allclose(a,b,rtol=1e-7,atol=1e-7)
 def save(name,d):

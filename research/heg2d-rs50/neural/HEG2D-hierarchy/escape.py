@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
 """Small two-start mixing diagnostic for the 26-electron neural-backflow checkpoint."""
 from witness import jax,j,np,save,Path,importlib,state_capped26
-from audit26 import L,instance
+instance=dict(model='HEG2D',lattice='square',params=dict(N_up=13,N_dn=13,rs=50))
+L=50*np.sqrt(26*np.pi)
 spec=importlib.util.spec_from_file_location("old26","../state_backflow.py")
 m=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
