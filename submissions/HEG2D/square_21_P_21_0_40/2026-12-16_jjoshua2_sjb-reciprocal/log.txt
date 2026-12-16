@@ -1,0 +1,29 @@
+Entrant measurement (research archive HEG2D-mixed, plain40.json, seed 923000):
+  saving vs unchanged checkpoint: 27.60 +/- 4.68 microHa/electron
+  energy: -24488.33 +/- 6.52 microHa/electron = -0.02448833 +/- 0.00000652 Ha/electron
+  weight ESS 0.519, peak weight 0.059, split R-hat 1.009, leave-one-chain-out saving range [25.65, 29.34]
+  initial sample (seed 923000 predecessor): saving 20.85 +/- 3.39, energy -24478.27 +/- 5.18 microHa/electron
+
+Packaged state check: self-contained state.py reproduces research adapter log psi,
+max |d log psi| = 1.4e-14 on 8 random configurations (erf/erfc via incomplete gamma).
+
+Verifier logpsi-check (op_verify.py, 16 configurations):
+  max_abs_dphase 0.0, pass true, framework jax
+
+Compression screen B_c on 256 archived configurations (worst = largest):
+  c=0.05: -2346.83   c=0.10: -1661.68   c=0.14: -1412.94   c=0.20: -1154.43
+  c=0.30:  -833.11   c=0.50:  -379.62   c=0.70:  -120.65   c=0.85:   -25.23
+  (medians lower; bound P(B_c >= b) <= exp(-b) for stationary draws)
+
+Independent local-energy check of the packaged state (verifier continuum
+local energy: forward-Laplacian kinetic + Ewald Coulomb), on a stratified
+480-configuration subsample (20 per chain) of the seed-923000 archive,
+reweighted from the starting state with log weight
+log|det DT| + 2(log|psi_sub(Tx)| - log|psi_base(x)|):
+  log weights reproduce the archive's to max |diff| 8.5e-14
+  energy: -24489.73 +/- 4.00 microHa/electron (leave-one-chain-out jackknife,
+  weight ESS fraction 0.489), vs archive estimator on the same subsample
+  -24491.90 +/- 7.48; paired difference +2.16 +/- 5.25 microHa/electron
+
+Local verifier score: not completed on CPU-only host (6 GiB memory limit, OOM at
+4096 samples); submitted for maintainer GPU re-measurement.
