@@ -86,6 +86,8 @@ def stress(name):
         z+=D.reshape(z.shape)/8
         if i in (4,8,16,20,24):
             for w in (0,1):out[str(i)+'a'+str(w)]=press(2*(val+w*ang+F@vec(i,i==8,False)[:4])+ld)
+            if i in (4,8):
+                for j in (4,8):out[f's{i}_{j}']=press(2*(val+F@spectral*(j/8))+ld)
             if name=='dense' and i in (4,8):
                 for j in (4,8):
                     for w in (0,1):out[f'c{i}_{j}_{w}']=press(2*(val+F@spectral*(j/8)+w*(ang-.2*C))+ld)
