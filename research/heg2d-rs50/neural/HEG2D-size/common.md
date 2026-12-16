@@ -1,0 +1,5 @@
+# Single balanced seed, independent draws
+
+The initial cross-size 42/30 trial flagged on baseline rank/folded split R-hat 1.0517, just beyond 1.05. Keep that batch. Repeat the identical state once on seed 1761200. Also try **the same 26/30_close source** for 37 polarized electrons using seed 1761100. Retain its parallel radial and displacement channels. Continue its original balanced charge response to the polarized ideal-gas structure factor, subtracting the actual polarized radial transform. The retained-spin alternative is exploratory. The 21 to 37 transfer above is already known. Its coefficients do not enter either new wavefunction.
+
+Same thresholds, counts, seeds policy and baseline 50 µHa/e tolerance as protocol.md. Primary test is the polarized result relative to fitted SJB. Secondary expectation is positive gain from the combined reciprocal and radial change. Report both 42 draws separately and flag any failures. These are new trials on sizes with historically known comparison energies.
