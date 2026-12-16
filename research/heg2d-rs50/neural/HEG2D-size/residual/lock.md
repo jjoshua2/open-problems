@@ -1,0 +1,9 @@
+# Follow-up on the triangular slope and the third polarized size
+
+Before sampling, freeze three predictions for the balanced 26-electron triangle at 16 and 50. Compare the original absolute 4/3 formula, a 4/3 slope through the old 42 point, and the power through both 30 and 42. Use the independent endpoint log slope with propagated chain errors as the primary exponent test. Report prediction residuals against destination SE and the two-point fit with propagated source uncertainty. The original ±3 tolerance remains a separate engineering test. No claim based on treating the two original residuals and their slope as independent.
+
+Also test polarized triangle 31 at 22. Reuse the original 13/30 Gaussian time rule unchanged at 8/8. Primary sign prediction is a positive saving. Compare to 13/22 and 19/22, and record 4/3, oscillator and charge response. Add a constant-in-q control with the same coefficient at zero. Score 4/8 corners only. No larger runs.
+
+Use the direct physical sampler for all, 24 chains, alternating uniform and .14 compressed, 4800 adaptive warmup, 80 saved draws at stride 64. Use swaps in the two-spin sector. Keep all previous pressure, movement, ESS, chain mass, start/time discrepancy, rank and folded R-hat gates, independent draws, paired max-block/jackknife errors, no refresh, retries or exclusions. Record rejected comparisons.
+
+The existing 26 neural trials and polarized archive have already been examined. Algebraic redundancy, ablations, response away from stationarity and all scalar refits on those are exploratory. On both new 26 samples test if the frozen Gaussian increases full-model energy. Measure the change in the preferred Gaussian increment upon removing the neural amplitude while holding determinant, spin and density fixed. Double counting by that layer predicts a more positive increment without the layer. Keep the separate charge and radial channels.
