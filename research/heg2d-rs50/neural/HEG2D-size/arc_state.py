@@ -4,7 +4,7 @@ from arc_score import *
 from state import matrix,adapter,erfc_np,erfc,erf
 import state26
 def wrap(instance,base,coefficients,duration=1.):
-    if duration not in (2.,2.5,3.,3.5,4.,4.5,5.):raise ValueError('unsupported duration')
+    if duration*8 not in range(16,41,2):raise ValueError('unsupported duration')
     p,q,r,s=coefficients
     eig=np.linalg.eigvalsh(matrix(coefficients))
     if eig.min() < -1.e-9 or eig.max()>5+1.e-9 or not 0<=p<=5:raise ValueError('outside spectral constraints')
@@ -62,9 +62,9 @@ def wrap(instance,base,coefficients,duration=1.):
         return sign,l+jax.vmap(amplitude)(x)
     return apply
 def spec(name):
-    dense=name=='dense'
-    inst=dict(prev.inst,params=dict(prev.inst['params'],rs=36),instance_id='HEG2D/square_26_P_13_13_36') if dense else prev.inst
-    t=.72 if dense else 1.
+    r={"dense":36,"metric":42}.get(name,50)
+    inst=dict(prev.inst,params=dict(prev.inst["params"],rs=r),instance_id=f"HEG2D/square_26_P_13_13_{r}") if r!=50 else prev.inst
+    t=r/50
     orig=state26.build(prev.inst)
     def fn(p,x):return orig(p,x/t)
     return inst,prev.L*t,fn

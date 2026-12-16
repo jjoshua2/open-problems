@@ -8,14 +8,15 @@ test='26_P_13_13_36'
 ratio=36/50
 scale=np.sqrt(ratio)
 length=prev.L*ratio
-def coefficients():
+def coefficients(ratio=ratio):
+    scale,length=np.sqrt(ratio),prev.L*ratio
     u,c,p,w,bb,a,bc,b=params()
     cusp=np.array([1/3,1.])[:,None]*prev.L/2
     u=u*scale+(ratio-scale)*cusp*poly.coef
     np.testing.assert_allclose((3*u[:,0]-u[:,1])*2/length,[1/3,1.],atol=1e-10)
     return u,c,p*scale,w,bb,a*scale,bc,b*scale
-def native():
-    u,c,p,w,bb,a,bc,b=coefficients()
+def native(ratio=ratio):
+    u,c,p,w,bb,a,bc,b=coefficients(ratio)
     p[16]=b
     return dict(uc=u,ec=c,p=p,w=w,bb=bb,a=a,bc=bc)
 def plan36():

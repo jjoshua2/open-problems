@@ -14,7 +14,7 @@ def probes(x):
 def verify(name):
     t,p=sources(name)
     inst,L,fn=spec(name)
-    co=dict(np.load(root/'dense_model.npz' if name=='dense' else params))
+    co=dict(np.load(root/(name+'_model.npz') if name in ('dense','metric') else params))
     q={**co,'p':co['p'].copy()}
     q['p'][:8]+=p
     x,u=positions(t['rows'][:8,0],N)
@@ -38,7 +38,10 @@ def verify(name):
     extra=0
     if c:
         from arc_angular import corr
-        extra=c*corr(z)[0][:,0]
+        if name=='metric':
+            from energy26 import capped,field
+            extra=c*np.array([capped(field(pt,co['ec'],co['p'][16]),4.)[0] for pt in z])
+        else:extra=c*corr(z)[0][:,0]
         np.testing.assert_allclose(extra[:8],c*t['cap'].reshape(24,80)[:8,0],atol=1e-8)
     np.testing.assert_array_equal(sg,sig)
     err.extend([float(abs(b-a-shift(z,p)-extra).max()),float(abs(b[:8]-t['log'][:8,0]).max())])
