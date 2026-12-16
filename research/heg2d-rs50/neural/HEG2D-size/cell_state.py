@@ -4,7 +4,7 @@ from cell_bank import *
 from scipy.special import erfc
 from jax.scipy.special import erf as jerf,erfc as jerfc
 
-def build(tri,r,m=16,key='fit',radial=None):
+def build(tri,r,m=16,key='fit',radial=None,correction=None):
     """Return a callable on (batch,52) Cartesian positions in bohr, up spins first."""
     if key not in ('fit','old') or m not in range(16,33,2):raise ValueError('unsupported trial')
     L=np.sqrt(26*np.pi)*r
@@ -30,7 +30,7 @@ def build(tri,r,m=16,key='fit',radial=None):
         w=-j.pi/156*(j.exp(-alpha*t[:,:,None])@par)
         u=j.sum(w[:,:,None]*v,axis=1)
         return j.zeros((26,2)).at[ii].add(u).at[jj].add(-u).ravel()
-    def amplitude(x):
+    def amplitude(x,y):
         z=x.reshape(26,2)
         d=diff(x)
         q=j.linalg.norm(d,axis=1)
@@ -43,7 +43,12 @@ def build(tri,r,m=16,key='fit',radial=None):
         u=j.linalg.solve(j.eye(52)+16*H.T@H,D)
         score=a*(D@D)+D@(b*u+c*H@u)
         chord=beta*26/j.pi*(j.sin(j.pi*d@star.T)**2).sum(1)
-        pair=j.exp(-chord[:,None]/j.array(widths)**2).sum(0)@coeff[4:10]
+        pairs=j.exp(-chord[:,None]/j.array(widths)**2).sum(0)
+        if correction is not None:
+            spec=-L**2/(2*tau)*j.array([D@D,D@u,D@(H@u)])
+            f=j.concatenate([j.array([-tau*V]),spec,pairs])
+            return f@coeff[:10]+correction(x,y,f)
+        pair=pairs@coeff[4:10]
         return -p*tau*V-L**2/(2*tau)*score+pair
     def forward(x):
         return jax.lax.fori_loop(0,m,lambda i,z:z+field(z)/8,x)
@@ -64,7 +69,7 @@ def build(tri,r,m=16,key='fit',radial=None):
     def one(y):
         x=inverse(y/L)
         sign,l=base(x)
-        return sign,l+amplitude(x)
+        return sign,l+amplitude(x,y/L)
     return jax.vmap(one)
 
 def verify(name,m):

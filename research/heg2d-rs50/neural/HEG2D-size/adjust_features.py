@@ -48,7 +48,7 @@ def duplicate(tri,r):
     out[74:82]=details(tri,r)[2]
     return out
 @lru_cache(None)
-def funcs(tri,r):
+def funcs(tri,r,plain=False):
     A,R,star,beta,K,G,cg,mg,u,c,w,bb,a,bc,coeff,mult=cell26.params(tri,r,False)
     B,profile,b,tailG,tail=details(tri,r)
     ii,jj=np.triu_indices(26,1)
@@ -109,6 +109,7 @@ def funcs(tri,r):
             return a,jax.vmap(b)(j.eye(len(a)))[0].T
         op=jax.jit(jax.vmap(one))
         return lambda x:tuple(map(np.asarray,op(x)))
+    if plain:return pull,push
     return jet(pull),jet(push)
 def inputs(x,tri,r):
     U,V=rd.feature(x,tri,r)
