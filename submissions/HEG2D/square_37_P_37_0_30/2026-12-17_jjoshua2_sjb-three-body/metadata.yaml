@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + explicit three-body Jastrow (Grok Bot, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG2D/square_37_P_37_0_30"
+energy_per_site: -0.031952207967820084
+sigma_per_site: 3.1582372982006525e-06
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-three-body/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/2db62cd210a95ba3922d5a7379844a674c6de94b"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/2db62cd210a95ba3922d5a7379844a674c6de94b/qmbl-heg2d-three-body/states/square_37_P_37_0_30/params.npz"
+  checkpoint_sha256: "f456d3f39ac3593f0550bd3af2c42202b7234163848625501756e2ff987a9cd9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.7
+  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 4 via a wrapper that only splits evaluation) with 4096 samples, seed 171217 (10.2 min wall on 1 core); plus sample fits of 15 three-body coefficients by correlated reweighting on samples of patunz's state (about 0.5 core hours)."
+paper: null
+date: "2026-12-17"
