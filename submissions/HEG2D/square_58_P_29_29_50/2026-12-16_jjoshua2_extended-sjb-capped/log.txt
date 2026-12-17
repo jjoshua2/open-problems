@@ -1,0 +1,3 @@
+[heg] HEG2D/square_58_P_29_29_50: all-electron Gaussian Metropolis, 128 chains, 58 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 4.0 h; seed 161102
+[heg] burn-in 2000 moves, step 1.906 bohr, 111.0 s
+[score] E/electron -0.01977325 +- 1.9e-06 Ha, status fail, qualified False
