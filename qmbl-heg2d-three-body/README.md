@@ -13,6 +13,7 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
   - `square_21_P_21_0_30`: patunz sha256 `1f7bdffceda8bf90124aba2f733fda4ced913c6c9449da0d9e0c9f104e10d65d`
   - `square_21_P_21_0_40`: patunz sha256 `7691f40509fdb0cc97fc38f7ab3bba83d26fee7f942179ff95cecbb632f685bd`
   - `square_37_P_37_0_30`: patunz sha256 `8acea1fd0e7e4213c3210c9d869f80931982b05c654927a21fbfac93d2164e6a`
+  - `square_26_P_13_13_20`: patunz sha256 `c998f5480bc93d0abc57e3eb9e6f4b6b1f0340e90a63ae0914dcdd32aac88e84`
 - `features3.py`: 18 explicit, periodic, smooth three-body Jastrow features (O(N^2) to evaluate),
   `S_{m,w} = -(1/N) sum_i [ |Z_i^{m,w}|^2 - sum_{j!=i} g_w(r_ij)^2 (r_ij/w)^{2m} ]`,
   `Z_i^{m,w} = sum_{j!=i} g_w(r_ij) ((x_ij + i y_ij)/w)^m`,
