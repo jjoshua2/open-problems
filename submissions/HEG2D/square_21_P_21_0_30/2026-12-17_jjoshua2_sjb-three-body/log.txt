@@ -1,0 +1,32 @@
+[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 2.2 bohr, 55.8 s
+[score] E/electron -0.03203303 +- 3.9e-06 Ha, status fail, qualified False
+
+== official logpsi-check (configs.npz stores this state's own log|psi| on patunz's 16 reference configurations)
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+== independent parity
+{
+ "n_configs": 64,
+ "n_reference": 16,
+ "c3_nonzero": 15,
+ "max_parity_err_vs_independent_numpy": 1.4516166046973922e-14,
+ "max_phase_diff_vs_base": 0.0,
+ "max_abs_change_vs_base": 2.4840346089313834,
+ "three_body_range": 3.5689560833025116
+}
+== compression audit
+[    9.1s] ordinary burn done; acc [0.33 0.27 0.23 0.26 0.4  0.36 0.23 0.34] m2 [0.0025 0.0003 0.0022 0.0018 0.0027 0.0042 0.0041 0.0005] logpsi [6.5  7.68 9.25 9.66 8.57 5.62 8.01 9.67]
+[   15.5s] scan: max B -22.64 best-c min B -44.5 at c 0.85 finite True cont 0.002422983323981498 min dist (rs) at .14 0.091
+[   15.5s] mean B per c [0.0, -37.3, -138.8, -319.8, -601.6, -803.1, -886.9, -1001.1, -1188.5, -1340.0, -1540.2, -1792.0, -2093.8]
+[   29.5s] trap: spread m2 0.0021 logpsi 7.97 | compressed m2 [0.0027, 0.0026, 0.0014, 0.0021, 0.0019, 0.0016, 0.0024, 0.0019] logpsi [7.1, 7.3, 5.9, 8.1, 6.1, 8.2, 6.9, 6.4]
+[   60.0s] E_loc/e spread [-0.03228, -0.03203, -0.03197, -0.03212, -0.0318, -0.03178, -0.03207, -0.03216] mean -0.032026
+[   60.0s] E_loc/e compressed-start [-0.032, -0.032, -0.0318, -0.0318, -0.0321, -0.0321, -0.0322, -0.0322] pot [-0.0351, -0.0345, -0.0343, -0.0348, -0.0355, -0.0352, -0.0347, -0.0335]
+[   60.0s] V/e spread mean -0.034284 | compressed: V/e mean -0.0347 T_grad/e mean 0.0019 E_L mean -0.032
+[   60.0s] done
