@@ -1,0 +1,30 @@
+[heg] HEG2D/square_26_P_13_13_20: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.486 bohr, 72.7 s
+[score] E/electron -0.04625822 +- 1.1e-05 Ha, status fail, qualified False
+[stats] wall_s=238.79 user_s=296.24 sys_s=42.81 max_rss_kb=1343984
+
+== official logpsi-check (configs.npz stores this state's own log|psi| on patunz's 16 reference configurations)
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+== independent parity
+{
+ "n_configs": 64,
+ "n_reference": 16,
+ "base_params_byte_exact": true,
+ "m0_all_zero": true,
+ "c3_nonzero": 15,
+ "max_parity_err_vs_independent_numpy": 5.4598686682894026e-14,
+ "max_phase_diff_vs_base": 0.0,
+ "max_abs_change_vs_base": 2.7302322061057156,
+ "three_body_range": 4.851522944658273
+}
+
+== compression audit (caudit_cell.py)
+max B (c in 0.08..0.85): -39.840
+trap: spread mean m2 0.00211, mean log|psi| 34.10 | compressed-start final mean m2 0.00190, mean log|psi| 34.80 (escaped cleanly from initial m2 ~ 0.11, log|psi| ~ -35.5)
