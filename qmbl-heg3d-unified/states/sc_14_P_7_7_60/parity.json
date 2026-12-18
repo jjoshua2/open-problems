@@ -1,0 +1,11 @@
+{
+  "rs": 60,
+  "n_configs": 64,
+  "max_amp_err_jax_vs_numpy": 3.907985046680551e-14,
+  "max_phase_err_jax_vs_numpy": 0.0,
+  "param_keys": [
+    "base",
+    "field"
+  ],
+  "n_params": 93
+}
