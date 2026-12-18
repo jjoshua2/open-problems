@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Follow-up with larger cells and both transfer directions](return/README.md)** · [Paired tests](return/TABLES.md) · [New weights](return/weights.json)
+
 [All results and diagnostics](RESULTS.md) · [First frozen experiment](https://github.com/jjoshua2/open-problems/commit/76a3f36bcf997a2f144c22c8ecf1e6ba9fe44bd3) · [Cross-dimensional prediction](https://github.com/jjoshua2/open-problems/commit/1a3de1320ed4bbb5afccc30aa8bb040dd6e09ed9) · [Model](state.py) · [Replay](replay.sh)
 
 **Research only.** The strongest candidates are the 14-electron 3D states. At radius 70 the estimated gain over the checkpoint from [PR 49](https://github.com/quantum-many-body-leaderboard/open-problems/pull/49) is 126.44 ± 0.74 µHa/e. At 80 it is 152.44 ± 0.95 over the [PR 44](https://github.com/quantum-many-body-leaderboard/open-problems/pull/44) family. At 90 it is 178.31 ± 1.00 over the archived **unsubmitted** Grok trial. The final spectral scale uses target energies. All failed the predeclared uniform compression screen. These are conditional CPU sampling errors. There is no verifier qualification, ground-state estimate or claim of an official record here.
