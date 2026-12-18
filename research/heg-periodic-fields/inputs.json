@@ -1,0 +1,130 @@
+{
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_30/params.npz": {
+  "sha256": "816be8fe5311958b98116c7c259212de4671a5f67d60238a008a2f05c395fb60",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_30/params.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_30/configs.npz": {
+  "sha256": "5ac44d7bf6ba1cff3b15b250f94cd672509cfb42818cc279d5ada9a39424b952",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_30/configs.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_60/params.npz": {
+  "sha256": "cde7bdf76c95c54ff22ce8832a3a1280b1c09becd4607b2426794a92dc87e6f8",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_60/params.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_60/configs.npz": {
+  "sha256": "0abdccb9d270b5e86f32eed970995876aea06bd22e201472eb277ae613dbf198",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_60/configs.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_80/params.npz": {
+  "sha256": "2958abc88dde613d4bbc27d7941180219974073ceb314ebb7465538e3de65b07",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_80/params.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_80/configs.npz": {
+  "sha256": "49d047de72dbdd105658f242d4b0a3d93298fbe0d6fb5847a266acbcb77c438e",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_80/configs.npz"
+ },
+ "../raw/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_20/params.npz": {
+  "sha256": "bac68714959bb6a34be0d945ef883b47902169a467643a380f5130965999fdea",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/07db5500b24c793f56a1e0683d34e5b9ab784742/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_20/params.npz"
+ },
+ "../raw/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_20/configs.npz": {
+  "sha256": "5c6a3356fee1e370697a2ade1df87b8e729f04c03fc1662c915e06ae91faeb93",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/07db5500b24c793f56a1e0683d34e5b9ab784742/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_20/configs.npz"
+ },
+ "../raw/qmbl-heg2d-rs20-three-body/states/square_42_P_21_21_20/params.npz": {
+  "sha256": "7e79a65ae78244707878388e98610e2f4d3ef57a8d4bef7b32795f7afd173d46",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_42_P_21_21_20/params.npz"
+ },
+ "../raw/qmbl-heg2d-rs20-three-body/states/square_42_P_21_21_20/configs.npz": {
+  "sha256": "2a077e1cfeec8e7191ea40e497b5223b7a3086eb471dbf9fc58123aa5a9deae0",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_42_P_21_21_20/configs.npz"
+ },
+ "../raw/qmbl-heg2d-three-body/states/square_21_P_21_0_30/params.npz": {
+  "sha256": "0bfb1f8585926c51f32657bbb2fa4f7a8121984a57a189a7ee5577c341d7c6ec",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_21_P_21_0_30/params.npz"
+ },
+ "../raw/qmbl-heg2d-three-body/states/square_21_P_21_0_30/configs.npz": {
+  "sha256": "c5beb8648a7454b3f6ff3a82e128e7e18cbb2c074fa94bf6fbe8e47de921ae9c",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_21_P_21_0_30/configs.npz"
+ },
+ "../raw/qmbl-heg2d-three-body/states/square_37_P_37_0_30/params.npz": {
+  "sha256": "f456d3f39ac3593f0550bd3af2c42202b7234163848625501756e2ff987a9cd9",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_37_P_37_0_30/params.npz"
+ },
+ "../raw/qmbl-heg2d-three-body/states/square_37_P_37_0_30/configs.npz": {
+  "sha256": "6393e487cceec34694327cda37110263485a17449d2adbada6fc242afabf6f6f",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_37_P_37_0_30/configs.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_40/params.npz": {
+  "sha256": "4353bea45b8fd03958b3792e71175e35f29274a4ca31703409900c3b3765cdb8",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_40/params.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_40/configs.npz": {
+  "sha256": "f4d896850d05730a006ec68dfdb6d89d01bc0bd50d33b3fc78c986b48ac0b371",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_40/configs.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_70/params.npz": {
+  "sha256": "87ea08896cce10068e4269460293869a63829c8b2f9fe014935941d8861e8d5c",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_70/params.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_70/configs.npz": {
+  "sha256": "322bcaa30ea370a1b99d8b97f26e2f4c145240b1f64259967b2bf78bd47aa0b1",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_70/configs.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_90/params.npz": {
+  "sha256": "498735b56a822c5416aa0c1c4aee8903e14dd6bdb650f3c3939f0a1196fe921a",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_90/params.npz"
+ },
+ "../raw/qmbl-heg3d-three-body/states/sc_14_P_7_7_90/configs.npz": {
+  "sha256": "9cd7a8d9aa769e574592f00752889af6956e49ec5152784f093b95cea09905ee",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2/qmbl-heg3d-three-body/states/sc_14_P_7_7_90/configs.npz"
+ },
+ "../raw/qmbl-heg2d-rs10-three-body/states/square_26_P_13_13_10/params.npz": {
+  "sha256": "8de8a27358202581aeac0efa9f4b53bc9238b5916416eea622f0d55357c76937",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ba57927598fb619acd7df81f89e99c29b5a4050c/qmbl-heg2d-three-body/states/square_26_P_13_13_10/params.npz"
+ },
+ "../raw/qmbl-heg2d-rs10-three-body/states/square_26_P_13_13_10/configs.npz": {
+  "sha256": "6b9ac4b5aa6812e06915bd2e7087bef411e8c31c66eac057060803623043fec2",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ba57927598fb619acd7df81f89e99c29b5a4050c/qmbl-heg2d-three-body/states/square_26_P_13_13_10/configs.npz"
+ },
+ "../raw/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_30/params.npz": {
+  "sha256": "5c43c28e2a4178e0c35836da0c8fa975bc5d3a7b30cbe9375ecc19df82e6b35b",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/07db5500b24c793f56a1e0683d34e5b9ab784742/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_30/params.npz"
+ },
+ "../raw/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_30/configs.npz": {
+  "sha256": "d2df92791d93b9f0a54b477f0e805b3f17640ea86a7082b7b39f360b79be59c9",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/07db5500b24c793f56a1e0683d34e5b9ab784742/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_30/configs.npz"
+ },
+ "../raw/qmbl-heg2d-spin-ext-three-body/states/square_42_P_21_21_30/params.npz": {
+  "sha256": "964f337dc4cdd5c894d1fb847425838f3143fbdf73aed11767d75378da9ac80d",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/07db5500b24c793f56a1e0683d34e5b9ab784742/qmbl-heg2d-spin-ext-three-body/states/square_42_P_21_21_30/params.npz"
+ },
+ "../raw/qmbl-heg2d-spin-ext-three-body/states/square_42_P_21_21_30/configs.npz": {
+  "sha256": "b9c40179920a77061205699fc5414b99b44720d36b73f6e203fa5164b50afef5",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/07db5500b24c793f56a1e0683d34e5b9ab784742/qmbl-heg2d-spin-ext-three-body/states/square_42_P_21_21_30/configs.npz"
+ },
+ "../raw/qmbl-heg2d-rs20-three-body/states/square_21_P_21_0_20/params.npz": {
+  "sha256": "9b2a7316c410a5747332a950d5bbb3e621cd932b47801b32f6cf69f742e4044f",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_21_P_21_0_20/params.npz"
+ },
+ "../raw/qmbl-heg2d-rs20-three-body/states/square_21_P_21_0_20/configs.npz": {
+  "sha256": "d6f54ea9f60255eee0c42f1230ad872718903991f2324f0a280934688b6cb697",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_21_P_21_0_20/configs.npz"
+ },
+ "../raw/qmbl-heg2d-three-body/states/square_21_P_21_0_40/params.npz": {
+  "sha256": "aa9b4ce3cb120e25cce27def3ab3f9fba452ba07077552e4d32d14be8c32bb9f",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_21_P_21_0_40/params.npz"
+ },
+ "../raw/qmbl-heg2d-three-body/states/square_21_P_21_0_40/configs.npz": {
+  "sha256": "7af3cefdc28ffd90686671d8cb7979d6b95921ad4a4e862aacbc5574aa25cc5d",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_21_P_21_0_40/configs.npz"
+ },
+ "../raw/qmbl-heg2d-rs20-three-body/states/square_37_P_37_0_20/params.npz": {
+  "sha256": "7ca20195950fc7f52c0c18be72eda31bdefeac6bdcf698c24dbc49105c6ac518",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_37_P_37_0_20/params.npz"
+ },
+ "../raw/qmbl-heg2d-rs20-three-body/states/square_37_P_37_0_20/configs.npz": {
+  "sha256": "f534f7bab979c6c5c48968c2894f503853b14466d043b44df5a46ee60bb58857",
+  "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_37_P_37_0_20/configs.npz"
+ }
+}

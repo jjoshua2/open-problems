@@ -10,8 +10,10 @@ using C=complex<double>;
 constexpr int M=48,H=2*M+4;
 constexpr double pi=M_PI;
 inline double sq(double x){return x*x;}
+#include "correction.h"
 struct Wave{int a[3]; int m; double k[3],v;};
 template<int D> struct Gas {
+ const double *trial=nullptr;
  int n,u,h; double L,r,k,alpha,bg; double p[4],f[2][2][9]={};
  vector<Wave> waves; int low;
  Gas(int N,int U,double R,const double* params):n(N),u(U),h(n*D),r(R){
@@ -110,6 +112,7 @@ template<int D> struct Gas {
  lap+=(i==j?1:2)*t*dot;
  }}
  }
+ if(trial)J+=correction<D>(n,u,k,x,trial,g,lap,out!=nullptr);
  if(out){
  double gg=0;for(int a=0;a<h;a++)gg+=sq(g[a]);
  out[0]=J;out[1]=sgn;out[2]=lap;out[3]=gg;out[4]=V+potential(x);
@@ -131,13 +134,13 @@ template<int D> struct Gas {
  if(it>=0&&it%thin==thin-1){eval(x,g,out);out[6]=double(acc)/(it+1);copy(x,x+h,out+7);out+=h+7;}
  }}
 };
-template<int D> void run(int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out){
- Gas<D> gas(n,u,r,p);
+template<int D> void run(int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out,double*trial){
+ Gas<D> gas(n,u,r,p);gas.trial=trial;
  #pragma omp parallel for schedule(dynamic)
  for(int i=0;i<chains;i++){
  if(x){double g[H];gas.eval(x+i*n*D,g,out+i*(6+n*D));copy(g,g+n*D,out+i*(6+n*D)+6);}
  else gas.chain(seed+i,burn,count,thin,step,i%2?.14:1.,out+i*count*(n*D+7));}
 }
-extern "C" void sample(int d,int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out){
- (d==3?run<3>:run<2>)(n,u,r,p,seed,chains,burn,count,thin,step,x,out);
+extern "C" void sample(int d,int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out,double*trial){
+ (d==3?run<3>:run<2>)(n,u,r,p,seed,chains,burn,count,thin,step,x,out,trial);
 }

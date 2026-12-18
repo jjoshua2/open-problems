@@ -25,6 +25,9 @@ template<int D> void fields(int n,int u,double L,const double*x,double *out){
  }}
  base+=2;
  for(int l=0;l<=2;l++){
+ #ifdef COMPACT
+ if(l!=1 || base>=44){base+=3;continue;}
+ #endif
  // Scalar, vector, traceless symmetric tensor. pp, aa, pa per rank.
  double val[M][D*D],sum[2][D*D]={};int m=l==2?D*D:l==1?D:1;
  for(int j=0;j<n;j++)if(j!=i){
@@ -140,5 +143,35 @@ extern "C" void extension(int n,double L,int count,double *X,double *Y,double *p
  o[1+2*j]+=real(grad)/n;o[2+2*j]+=imag(grad)/n;
  }
  *o-=val/n;
+ }
+ }}
+// Fast equivalent of ref<2>. The incoming coefficients already include width powers.
+extern "C" void fast2(int n,int u,double L,int count,double *X,double *Y,double *coef){
+ #pragma omp parallel for
+ for(int row=0;row<count;row++){
+ double*x=X+row*2*n,*o=Y+row*(1+2*n);
+ for(int i=0;i<n;i++){
+ int m=0,idx[M],ch[M];C r[M];double z[M],h[M];
+ for(int j=0;j<n;j++)if(i!=j){
+ r[j]={remainder(x[i*2]-x[j*2],L),remainder(x[i*2+1]-x[j*2+1],L)};
+ double b=1-4*norm(r[j])/sq(L);if(b<=0)continue;
+ idx[m++]=j;h[j]=-24/(sq(L)*b);z[j]=b*b*b;ch[j]=((i<u)!=(j<u));}
+ for(int e=0;e<3;e++){
+ C Z[2][7]={},T[M][7];double w=e==0?1.2:e==1?2.:3.;
+ for(int q=0;q<m;q++){
+ int j=idx[q];C v=z[j]*exp(-norm(r[j])/(2*sq(w)));T[j][0]=v;
+ for(int l=1;l<=6;l++){v*=r[j];T[j][l]=v;Z[ch[j]][l]+=v;}}
+ for(int q=0;q<m;q++){
+ int j=idx[q],s=ch[j];double a=0;C b=0;
+ for(int l:{1,2,3,4,6}){
+ double *p=coef+(e*7+l)*3;
+ C v=conj(p[2*s]*(Z[s][l]-T[j][l])+p[1]*Z[1-s][l]);
+ a+=real(v*T[j][l]);b+=double(l)*v*T[j][l-1];}
+ *o+=.5*a;
+ C grad=a*(h[j]-1/sq(w))*r[j]+conj(b);
+ o[1+2*i]+=real(grad);o[2+2*i]+=imag(grad);
+ o[1+2*j]-=real(grad);o[2+2*j]-=imag(grad);
+ }
+ }
  }
  }}

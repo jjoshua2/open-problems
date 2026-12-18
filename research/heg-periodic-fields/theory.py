@@ -1,5 +1,6 @@
 from sampler import *
-field=ct.CDLL('./field.so')
+import os
+field=ct.CDLL('./compact.so' if os.getenv('COMPACT') else './field.so')
 field.compute.restype=None
 field.compute.argtypes=[ct.c_int]*3+[ct.c_double,ct.c_int]+[ct.c_void_p]*3+[ct.c_double]
 def reference(g):
@@ -21,7 +22,10 @@ def features(g,x,ref=False):
  x=np.ascontiguousarray(x.reshape(-1,g.n*g.d),dtype=float)
  y=np.zeros((len(x),1 if ref else 55,1+g.n*g.d))
  p=reference(g) if ref else None
- field.compute(g.d,g.n,g.u,g.L,len(x),x.ctypes.data,y.ctypes.data,p.ctypes.data if ref else None,float(g.z.get('r0_frac',0))*g.L/2)
+ if ref and g.d==2:
+    field.fast2(ct.c_int(g.n),ct.c_int(g.u),ct.c_double(g.L),ct.c_int(len(x)),ct.c_void_p(x.ctypes.data),ct.c_void_p(y.ctypes.data),ct.c_void_p(p.ctypes.data))
+ else:
+    field.compute(g.d,g.n,g.u,g.L,len(x),x.ctypes.data,y.ctypes.data,p.ctypes.data if ref else None,float(g.z.get("r0_frac",0))*g.L/2)
  if ref and "cext" in g.z:
     ce=np.ascontiguousarray(g.z["cext"],dtype=float)
     field.extension(ct.c_int(g.n),ct.c_double(g.L),ct.c_int(len(x)),ct.c_void_p(x.ctypes.data),ct.c_void_p(y.ctypes.data),ct.c_void_p(ce.ctypes.data))
