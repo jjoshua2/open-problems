@@ -1,6 +1,6 @@
 # HEG3D state: patunz 3D Slater-Jastrow-backflow (github.com/patunz/qmbl-heg2d @ 7ea9812f993ef36a26f9329a588ad6525f91a86e,
-# Apache-2.0) times exp(tanh(periodic-field) + tanh(3D neutral-Gaussian spectrum)) from jjoshua2/open-problems
-# branch heg-periodic-fields (research/heg-periodic-fields/state.py, Apache-2.0).
+# Apache-2.0) times exp(limiter(sixth-order periodic-field) + tanh(3D neutral-Gaussian spectrum)) from jjoshua2/open-problems
+# branch heg-periodic-fields (research/heg-periodic-fields/return/evaluator3.py & state.py, Apache-2.0).
 # Prepared by an AI system (Grok Bot), not checked by a person.
 import itertools
 import numpy as np
@@ -11,14 +11,12 @@ def make(instance, xp):
     p = instance["params"]
     up, dn = int(p["N_up"]), int(p["N_dn"])
     n, r = up + dn, float(p["rs"])
-    d = {"HEG3D": 3, "HEG2D": 2}[instance["model"]]
-    if (d, instance["lattice"]) not in [(2, "square"), (3, "sc")]:
-        raise ValueError("Square or simple cubic only")
-    if p.get("twist", "Gamma") != "Gamma" or (n == 14) != (d == 3):
-        raise ValueError("Unsupported geometry")
-    if (up, dn) not in [(7, 7), (13, 13), (21, 21), (21, 0), (37, 0)] or int(r) != r:
-        raise ValueError("Unsupported population or radius")
-    L = (n * (np.pi if d == 2 else 4 * np.pi / 3)) ** (1 / d)
+    if instance["model"] != "HEG3D" or instance["lattice"] != "sc":
+        raise ValueError("HEG3D simple cubic only")
+    if p.get("twist", "Gamma") != "Gamma" or (up, dn) != (7, 7) or int(r) != r:
+        raise ValueError("Unsupported population, twist, or radius")
+    d = 3
+    L = (n * 4 * np.pi / 3) ** (1 / 3)
     k = 2 * np.pi / L
     half = sorted((v for v in itertools.product(range(-6, 7), repeat=d)
                    if v > (0,) * d), key=lambda v: sum(t * t for t in v))
@@ -29,16 +27,15 @@ def make(instance, xp):
     same = xp.asarray(spin[:, None] == spin[None, :])
     mask = xp.asarray(~np.eye(n, dtype=bool))
 
-    if d == 3:
-        t0 = np.pi * 26 * 50 ** 2 / (2 * 5382.305237705831) * (r / 50) ** 1.5
-        vectors = modes[norm * k * k <= 36] * k
-        q = np.linalg.norm(vectors, axis=1)
-        z = q ** 2 / 4
-        weight = -(1 + r / 20) * t0 / r * 3 / n / q ** 2 * erfc(2 * np.sqrt(t0) * q / r)
-        weight *= np.exp(-z) * z * (1 - 2 * z / 7)
+    t0 = np.pi * 26 * 50 ** 2 / (2 * 5382.305237705831) * (r / 50) ** 1.5
+    vectors = modes[norm * k * k <= 36] * k
+    qvec = np.linalg.norm(vectors, axis=1)
+    zvec = qvec ** 2 / 4
+    weight = -(1 + r / 20) * t0 / r * 3 / n / qvec ** 2 * erfc(2 * np.sqrt(t0) * qvec / r)
+    weight *= np.exp(-zvec) * zvec * (1 - 2 * zvec / 7)
 
     def single(params, x):
-        b, c = xp.asarray(params["base"]), xp.asarray(params["correction"])
+        b = xp.asarray(params["base"])
         pos = x.reshape(n, d) / r
         dx = pos[:, None, :] - pos[None, :, :]
         diff = dx - L * xp.round(dx / L)
@@ -69,32 +66,37 @@ def make(instance, xp):
                 continue
             phase = group @ xp.asarray(k * modes[:len(group) // 2].T)
             mat = xp.concatenate((xp.ones((len(group), 1)), xp.cos(phase), xp.sin(phase)), 1)
-            s, logdet = xp.linalg.slogdet(mat)
-            sign *= s
+            s_det, logdet = xp.linalg.slogdet(mat)
+            sign *= s_det
             logamp += logdet
 
-        # C^inf periodic trigonometric distance and vector (no minimum-image discontinuity).
-        t = (1 - xp.cos(k * dx)).sum(-1) / k ** 2
-        v = xp.sin(k * dx) / k
-        arg = c[55]
-        for j, width in enumerate((.48, .68, .95, 1.35)):
-            a = c[11 * j:11 * j + 8]
-            w = xp.exp(-t / width ** 2) * mask
-            fields = []
-            for channel, select in enumerate((same, ~same)):
-                g = w * select
-                zv = g[..., None] * v
-                net = zv.sum(1)
-                arg = arg + a[channel] * g.sum() / 2
-                arg = arg + a[5 + channel] * ((net ** 2).sum() - (zv ** 2).sum())
-                fields.append(net)
-            arg = arg + 2 * a[7] * (fields[0] * fields[1]).sum()
+        # 3D neutral-Gaussian reciprocal-space spectrum correction f_3(x) = x(1 - 2x/7), wrapped in tanh
         if "spectrum" in params:
             scale, center = params["spectrum"]
             ph = pos @ xp.asarray(vectors.T)
             power = xp.cos(ph).sum(0) ** 2 + xp.sin(ph).sum(0) ** 2
             logamp += xp.tanh(scale * (xp.asarray(weight) @ (power - n) - center))
-        return sign, logamp + xp.tanh(arg)
+
+        # Sixth-order C^inf torus-periodic distance & vector field + smooth sixth-order limiter
+        c = xp.asarray(params["sixth"])
+        q = pos * k
+        dq = q[:, None, :] - q[None, :, :]
+        v = 1.0 - xp.cos(dq)
+        t = (v + v ** 2 / 6.0 + 2.0 * v ** 3 / 45.0).sum(2) / (k ** 2)
+        s = xp.sin(dq) * (1.0 + v / 3.0 + 2.0 * v ** 2 / 15.0) / k
+        feats = []
+        for w in (0.48, 0.68, 0.95, 1.35):
+            g = xp.exp(-t / (w ** 2)) * mask
+            feats.extend([0.5 * (g * m).sum() for m in (same, ~same)])
+            a_ch, h_ch = [(g * m)[:, :, None] * s for m in (same, ~same)]
+            feats.extend([
+                (a_ch.sum(1) ** 2).sum() - (a_ch ** 2).sum(),
+                (h_ch.sum(1) ** 2).sum() - (h_ch ** 2).sum(),
+                2.0 * (a_ch.sum(1) * h_ch.sum(1)).sum(),
+            ])
+        z = xp.stack(feats) @ c[:-1] + c[-1]
+        logamp = logamp + z / (1.0 + (z / 1.5) ** 6) ** (1.0 / 6.0)
+        return sign, logamp
     return single
 
 

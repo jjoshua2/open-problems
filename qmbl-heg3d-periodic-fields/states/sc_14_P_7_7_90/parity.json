@@ -2,5 +2,6 @@
   "rs": 90,
   "n_configs": 64,
   "max_amp_err_jax_vs_numpy": 1.7763568394002505e-14,
-  "max_phase_err_jax_vs_numpy": 0.0
+  "max_phase_err_jax_vs_numpy": 0.0,
+  "max_amp_err_vs_evaluator3": 1.7763568394002505e-15
 }
