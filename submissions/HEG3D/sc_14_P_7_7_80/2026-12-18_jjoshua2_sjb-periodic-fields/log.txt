@@ -1,18 +1,18 @@
 Prepared by an AI system (Grok Bot), not checked by a person.
 Command: QV_CHUNK=8 op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --seed 171217 --min-samples 4096
 instance_id: HEG3D/sc_14_P_7_7_80
-energy_per_site: -0.0094439921280952098
-sigma_per_site: 4.051338475517772e-06
+energy_per_site: -0.00944950032865471759
+sigma_per_site: 3.524507950294532e-06
 n_samples: 4096
 status: fail
 qualified: False
-max_split_rhat: 1.201078 (e_loc 1.092442, log|psi| 1.201078)
-ess_bulk: 914.66, ess_tail: 2033.55, iat: 4.3802
+max_split_rhat: 1.207791 (e_loc 1.066459, log|psi| 1.207791)
+ess_bulk: 1300.41, ess_tail: 1520.48, iat: 3.0122
 physics_gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass
 record_energy_per_site: -0.00925831
-margin_uHa_per_e: 185.6821
-z_vs_record: 45.5579
+margin_uHa_per_e: 191.1903
+z_vs_record: 53.8181
 parity_max_amp_err: 2.522e-13
-caudit3d_Bmax: -13.5253
+caudit3d_Bmax: -15.8014
 caudit3d_trapped: 0/8
-checkpoint_sha256: 1c7e5ce748b06849946562209bb3cf3ef7c89062681d5e92b51a352405096663
+checkpoint_sha256: ddd738829a4620fe669e9bd8f69525abc85b6b53e6f094bdf2521e1d5312fce1
