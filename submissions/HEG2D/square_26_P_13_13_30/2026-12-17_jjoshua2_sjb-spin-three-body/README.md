@@ -1,39 +1,43 @@
-# Slater-Jastrow-backflow + spin-resolved O(N^2) three-body Jastrow + O(N^2) cross-width/four-body extension Jastrow (Grok Bot, base state by patunz) on HEG2D/square_26_P_13_13_30
+# AGP singlet-pairing backflow + spin-resolved O(N^2) three-body and extension Jastrow (Grok Bot, base state by patunz) on HEG2D/square_26_P_13_13_30
 
 Prepared by an AI system (Grok Bot), not checked by a person.
 
-Energy -0.031912857 +- 5.454e-06 Ha per electron, from one run of the verifier (op_verify.py v1.11, commit 8462983; local-energy
+Energy -0.031935835 +- 4.659e-06 Ha per electron, from one run of the verifier (op_verify.py v1.11, commit 8462983; local-energy
 chunk 8 through a wrapper that only splits the evaluation) with a budget of 4096 samples (128 chains x 32 steps, seed 171217,
-status fail, stop budget, qualified False; 503 s wall on 1 core). This is our own short estimate, not a full two-seed score.
+status fail, stop budget, qualified False; 526 s wall on 1 core). This is our own short estimate, not a full two-seed score.
 Physics gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass.
 
 This is a short 4096-sample light estimate from one run of the verifier; QMBL re-measures the state on receipt (two independent
 measurements on its GPU), and that re-measurement decides the entry.
 
-Convergence: the run's status is "fail" on the R-hat gate only (max split R-hat 1.2241 at 4096 samples, from log|psi|; e_loc R-hat 1.055);
-ESS and modes warn (ESS bulk 1557, tail 3468, IAT 2.26; high-log|psi| chains 0.180). All 6 physics gates pass. No longer R-hat rerun was done for this light check.
+Convergence: the run's status is "fail" on the R-hat gate only (max split R-hat 1.1965 at 4096 samples, from log|psi|; e_loc R-hat 1.0608);
+ESS and modes warn (ESS bulk 1340, tail 3265, IAT 2.61; high-log|psi| chains 0.148). All 6 physics gates pass. No longer R-hat rerun was done for this light check.
 
 Against the best variational value now listed for this instance, patunz's Slater-Jastrow-backflow entry -0.03184988 +- 4.080e-07 Ha per
-electron, this estimate is lower by 62.98 microhartree per electron (11.55 sigma of this run, 11.52 combined sigma; total local-energy
-variance 3.170e-05). It is also lower than the previous state of this pull request (spin-resolved three-body Jastrow), -0.031893684 +- 4.902e-06, by 19.17 microhartree per electron.
+electron, this estimate is lower by 85.95 microhartree per electron (18.45 sigma of this run, 18.38 combined sigma).
+Against the previous state of this pull request (patunz SJB + spin-resolved 3-body + cross-width Jastrow, -0.031912857 +- 5.454e-06 Ha/e),
+this estimate is lower by 22.98 microhartree per electron (3.20 sigma unpaired; paired 4096-sample direct VMC gave -20.46 +- 3.58 microhartree
+per electron, -5.71 sigma, with a 16.0% local-energy variance reduction).
 
-State: patunz's 36-parameter Slater-Jastrow-backflow state for this instance, unchanged, multiplied by exp(c3 . F_spin3(R)) and by exp(cext . F_ext(R)). F_spin3 are 60 O(N^2) three-body features (15 spin-blind S_(m,w) and 45 spin-resolved Spp, Saa, Spa) for angular indices m in {1, 2, 3, 4, 6} and widths w in {1.2, 2.0, 3.0} r_s, with Spp + Saa + Spa = S_(m,w) identically. F_ext are O(N^2) extension features: 15 cross-width three-body coupling coefficients (the 30 four-body coefficients are zero). All features are periodic, smooth and node-safe (they multiply psi by a positive factor). The coefficients were fitted by one further step of 2-fold chain-split cross-validated kinetic-metric ridge (stochastic reconfiguration) on samples of the previous spin-resolved three-body state of this pull request, fitting spin-resolved three-body + cross-width coefficients; patunz's 36 base parameters were not changed. The scalar m = 0 terms are omitted because with them the states fail the compression test.
+## State
 
-Credit: the base state and checkpoint are **patunz's** Slater-Jastrow-backflow state, https://github.com/patunz/qmbl-heg2d at commit
-7ea9812f993ef36a26f9329a588ad6525f91a86e (Apache-2.0); state.py in that repository is copied unchanged as patunz_state.py, and the 36
-base parameters are byte-for-byte patunz's checkpoints/square_26_P_13_13_30.npz (sha256 faab72a78e2e528e0476a3e84e0837fbca5a596b30ecc289b7a146b63c3b8b6c).
+Builds on patunz's 36-parameter Slater-Jastrow-backflow state (github.com/patunz/qmbl-heg2d @ 7ea9812, Apache-2.0) plus our
+spin-resolved O(N^2) three-body Jastrow (c3) and O(N^2) extension Jastrow (cext), replacing the fixed product of spin-up and
+spin-down Slater determinants with an exact Slater-limit real Antisymmetrized Geminal Power (AGP) singlet-pairing determinant
+on the backflow coordinates y_i:
 
-Checks before scoring: compression audit passes (squeezing all electrons by c = 0.08 to 0.85 gives max B -39.26, min B -65.82 at c = 0.85;
-chains started squeezed by 0.14 spread out cleanly, 0/8 trapped, final m2 0.0012-0.0019 vs spread-start 0.0009-0.0024, mean 0.00147 vs 0.00172).
-log|psi| parity against an independent NumPy evaluation of patunz's state plus the spin-resolved three-body and extension features:
-max 2.61e-14 on 64 configurations, phase difference 0.0. The official logpsi-check against the
-16 reference configurations, with this state's own log|psi| stored, passes (max 0.0). Checkpoint SHA-256
-5c43c28e2a4178e0c35836da0c8fa975bc5d3a7b30cbe9375ecc19df82e6b35b.
+  G_{ij} = 1 + 2 sum_{k in FS+} cos(k . dq_{ij})
+         + sum_{s=1..6} alpha_s [2 sum_{k in shell_s+} cos(k . dq_{ij})]
+         + beta_g1 exp(-r_per^2(dq_{ij}) / (2 (r_s)^2))
 
-Direct fresh-sample check of the same state (our own Metropolis, not the verifier): 4096 samples (128 chains, seed 41) gave -0.031908215 +- 8.29e-06 Ha per electron.
+where dq_{ij} = y_i^up - y_j^dn and r_per^2(dq) = (L/pi)^2 [sin^2(pi dq_x / L) + sin^2(pi dq_y / L)] is strictly C^infty periodic
+on the torus with zero minimum-image discontinuity. At alpha_s = 0, beta_g1 = 0, det(G) = 2^{12} det(Phi_up) det(Phi_dn) identically.
+In this checkpoint, beta_g1 = -5.220278 (alpha_s = 0), jointly optimized with SJB + c3 + cext via 3 iterations of 2-fold chain-split
+cross-validated stochastic reconfiguration (variance guard var_ratio <= 1.03, ESS >= 0.70).
 
-## Reproduce (verifier checkout with JAX installed)
+## Independent checks
 
-    git clone -q https://github.com/jjoshua2/open-problems op && git -C op checkout -q 07db5500b24c793f56a1e0683d34e5b9ab784742 && cd op/qmbl-heg2d-spin-ext-three-body && echo "5c43c28e2a4178e0c35836da0c8fa975bc5d3a7b30cbe9375ecc19df82e6b35b  states/square_26_P_13_13_30/params.npz" | sha256sum -c && JAX_ENABLE_X64=1 python $VERIFIER/op_verify.py logpsi-check --instance-file states/square_26_P_13_13_30/instance.json --state jax:state.py:build --params states/square_26_P_13_13_30/params.npz --configs states/square_26_P_13_13_30/configs.npz && JAX_ENABLE_X64=1 python $VERIFIER/op_verify.py score --instance-file states/square_26_P_13_13_30/instance.json --state jax:state.py:build --params states/square_26_P_13_13_30/params.npz --seed 171217 --min-samples 4096 --max-hours 2 --out score.json
-
-($VERIFIER is the verifier checkout.)
+- Independent pure-NumPy parity across 24 configurations: max |d log|psi|| = 8.53e-14, exact sign match (24/24).
+- Official op_verify.py logpsi-check on 24 configurations: max_abs_dlog_abs = 0.0, max_abs_dphase = 0.0, pass = true.
+- Compression / trapping audit (caudit.py): max B = -34.18 (finite = True), 0/8 compressed-start chains trapped.
+- Independent 4096-sample direct VMC (128 chains x 32 steps, seed 7701): E = -0.031942990 +- 5.745e-06 Ha/e, paired dE = -20.46 +- 3.58 uHa/e (-5.71 sigma) vs previous PR #42 state, var_ratio = 0.8404.
