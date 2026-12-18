@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + periodic-field & 3D neutral-Gaussian spectrum correction (Grok Bot, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG3D/sc_14_P_7_7_80"
+energy_per_site: -0.0094439921280952098
+sigma_per_site: 4.051338475517772e-06
+sigma_method: "autocorrelation"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-periodic-fields/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/7543e55860311e3ba832104848b0c0a08291129f"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/7543e55860311e3ba832104848b0c0a08291129f/qmbl-heg3d-periodic-fields/states/sc_14_P_7_7_80/params.npz"
+  checkpoint_sha256: "1c7e5ce748b06849946562209bb3cf3ef7c89062681d5e92b51a352405096663"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.1
+  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 8 via a resumable wrapper that only splits evaluation and checkpoints blocks) with 4096 samples, seed 171217; parameters from jjoshua2/open-problems branch heg-periodic-fields (research/heg-periodic-fields)."
+paper: null
+date: "2026-12-18"
