@@ -14,8 +14,8 @@ state:
   entry_point: "qmbl-hubbard-8x48/host_state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/CODE_COMMIT_PLACEHOLDER"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/CODE_COMMIT_PLACEHOLDER/qmbl-hubbard-8x48/state.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/fa9dbff7689ccfda76424b8de47d9a070147d299"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/fa9dbff7689ccfda76424b8de47d9a070147d299/qmbl-hubbard-8x48/state.npz"
   checkpoint_sha256: "3247960200937acc567b823ed152fff9a48d19396f6fd5d35210964e6ec75150"
   licence: "Apache-2.0"
 compute:
