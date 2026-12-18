@@ -7,7 +7,7 @@ template<int D> struct Value:Gas<D>{
   int n=this->n,u=this->u;
   double L=this->L,k=this->k,rc=this->rc;
   double J=0,y[H],z[D==3?14:M][4][2][D==3?12:5]={},a=c[40];
-  const double *extra=(D==3 && order==7)?c+41:nullptr;
+  const double *extra=(D==3 && (order==7||order==8))?c+41:nullptr;
   double res=extra?extra[46]:0.;
   constexpr int R=D==2?5:3;
   copy(x,x+n*D,y);
@@ -73,19 +73,21 @@ template<int D> struct Value:Gas<D>{
   for(auto &w:this->waves){
     if(w.m>(D==2?13:4)&&(!sp||w.m*k*k>36)) break;
     if(prev!=w.m){idx++;prev=w.m;}
-    C r=0;
+    C r=0,spin=0;
     for(int i=0;i<n;i++){
       C e=ph[i][0][4+w.a[0]]*ph[i][1][4+w.a[1]];
       if(D==3)e*=ph[i][2][4+w.a[2]];
       r+=e;
+      if(order==8)spin+=(i<u?e:-e);
     }
     double q=norm(r)-n;
     if(idx<(D==2?8:4)){J+=this->p[idx]*q;a+=c[32+idx]*q;}
     if(extra&&idx<12)res+=extra[32+idx]*q;
-    if(sp)spec+=sp[1+w.m]*q;
+    if(order==8){if(idx<12)res+=sp[idx]*(norm(spin)-n);}
+    else if(sp)spec+=sp[1+w.m]*q;
   }
-  if(sp)J+=tanh(sp[0]*(spec-sp[1]));
-  J+=order==0?tanh(a):a*pow(1+pow(a/1.5,6),-1./6);
+  if(order!=8&&sp)J+=tanh(sp[0]*(spec-sp[1]));
+  if(order!=8)J+=order==0?tanh(a):a*pow(1+pow(a/1.5,6),-1./6);
   for(int off:{0,u}){
     int m=off==0?u:n-u;if(!m)continue;
     double W[M][M];
@@ -103,7 +105,8 @@ template<int D> struct Value:Gas<D>{
       for(int j=i+1;j<m;j++){double f=W[j][i]/t;for(int h=i+1;h<m;h++)W[j][h]-=f*W[i][h];}
     }
   }
-  if(extra){
+  if(order==8)J+=res*pow(1+pow(res/6.,6),-1./6);
+  else if(extra){
     res+=extra[44]*a*pow(1+pow(a/1.5,6),-1./6)+extra[45]*tanh(sp[0]*(spec-sp[1]));
     J+=res*pow(1+pow(res/1.5,6),-1./6);
   }
