@@ -13,6 +13,8 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
   are byte-for-byte patunz's checkpoint `checkpoints/<instance>.npz`:
   - `sc_14_P_7_7_80`: patunz sha256 `e6b0ca50f16605d3940fdaf10b6e2f6266a0746ae054bb4a4aa8625985e2e65f`
   - `sc_14_P_7_7_90`: patunz sha256 `dc028b29390c781ce3ef06fbaa0e0709dc97154e1bb86c3ceb93884556875a84`
+  - `sc_14_P_7_7_70`: patunz sha256 `091467019cf8b9fe606a76a501228161eb376e9fcbcc280d9820ec8940e65699`
+  - `sc_14_P_7_7_60`: patunz sha256 `0bcd9b295fb925534bde108e179f1a62f49c6a3456cf23234506953e064f5f20`
 - `features3d.py`: 12 explicit, periodic, smooth, node-safe spherical-harmonic three-body Jastrow features
   (real solid harmonics, angular momenta l = 1, 2, 3, 4; widths w = 0.55, 0.75, 0.95 Lc with Lc = L/2), O(N^2) per configuration:
 
@@ -26,10 +28,19 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
   Optionally the envelope carries a short-range damping factor (1 - exp(-r^2/(2 r0^2)))^2 with r0 = r0_frac Lc.
   The l = 0 (purely radial compression) channel is left out. `state.py` reads `ls`, `w_frac` and `r0_frac` from
   `params.npz`, so each state carries its own feature description.
-- `state.py`: `build(instance)` returns the product state (contract `jax:state.py:build`).
+- `features3d_spin.py`: the same 12 features split by spin. For each (w, l) the neighbour sum is split into
+  same-spin neighbours Zp_i and opposite-spin neighbours Za_i, giving three triplet channels
+  S_pp (uuu, ddd), S_aa (udd, duu) and S_pa (uud, ddu), with S_pp + S_aa + S_pa equal to the spin-blind S_(l,w).
+  They are stored in the hierarchical basis of 36 features:
+  S_blind = S_pp + S_aa + S_pa, S_diff1 = S_pp - S_aa, S_diff2 = S_pp + S_aa - S_pa.
+- `state.py`: `build(instance)` returns the product state (contract `jax:state.py:build`). Spin-blind states
+  (no `spin_resolved` flag, or `spin_resolved = False`) use `features3d.py` exactly as before; a state whose
+  `params.npz` carries `spin_resolved = True` uses the 36 hierarchical features of `features3d_spin.py`.
 - `states/<instance>/params.npz`: patunz's base parameters plus `c3` (12 coefficients), and the feature
   description `ls`, `w_frac`, `r0_frac` (read by `state.py`: `sc_14_P_7_7_80` uses r0_frac = 0, undamped;
-  `sc_14_P_7_7_90` uses r0_frac = 0.30, short-range damped).
+  `sc_14_P_7_7_90` uses r0_frac = 0.30, short-range damped; `sc_14_P_7_7_60` is spin-blind (`c3` 12 coefficients,
+  r0_frac = 0); `sc_14_P_7_7_70` is hierarchical spin-resolved (`c3` 36 coefficients, `spin_resolved = True`,
+  r0_frac = 0)).
 - `states/<instance>/configs.npz`: 16 uniform reference configurations with this state's own log psi,
   for `op_verify.py logpsi-check`.
 
