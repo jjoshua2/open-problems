@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + explicit O(N^2) 3-body Jastrow, transferred & Joint-SR optimised (Grok Bot, base architecture by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG2D/square_58_P_29_29_10"
+energy_per_site: -0.08525378171539114
+sigma_per_site: 1.5368761922122168e-05
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-classic-transfer/square_58_P_29_29_10/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/6921a03785d8dbe2a121d3669faf3bb7134a53f6"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/6921a03785d8dbe2a121d3669faf3bb7134a53f6/qmbl-heg2d-classic-transfer/square_58_P_29_29_10/params.npz"
+  checkpoint_sha256: "348ceecedf4fa7dbd6fd318ab0bdac378fdf36cd1b515e6d94d1b7d017d241b5"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.2
+  notes: "Same-r_s physical-r transfer from patunz square_42_P_21_21_10.npz + 2 iterations of variance-guarded Fubini-Study Joint SR + one op_verify.py v1.11 4096-sample light score (seed 171217, local-energy chunked via wrapper)."
+paper: null
+date: "2026-12-18"
