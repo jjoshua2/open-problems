@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[New cubic candidate, four unseen square cells and kinetic checks](wave/README.md)** · [Standalone evaluator](wave/rs90/state.py) · [Checkpoint](wave/rs90/params.npz)
+
 **[Follow-up with larger cells and both transfer directions](return/README.md)** · [Paired tests](return/TABLES.md) · [New weights](return/weights.json)
 
 [All results and diagnostics](RESULTS.md) · [First frozen experiment](https://github.com/jjoshua2/open-problems/commit/76a3f36bcf997a2f144c22c8ecf1e6ba9fe44bd3) · [Cross-dimensional prediction](https://github.com/jjoshua2/open-problems/commit/1a3de1320ed4bbb5afccc30aa8bb040dd6e09ed9) · [Model](state.py) · [Replay](replay.sh)

@@ -7,7 +7,7 @@ template<int D> struct Value:Gas<D>{
   int n=this->n,u=this->u;
   double L=this->L,k=this->k,rc=this->rc;
   double J=0,y[H],z[D==3?14:M][4][2][D==3?12:5]={},a=c[40];
-  const double *extra=order==7?c+41:nullptr;
+  const double *extra=(D==3 && order==7)?c+41:nullptr;
   double res=extra?extra[46]:0.;
   constexpr int R=D==2?5:3;
   copy(x,x+n*D,y);
@@ -58,7 +58,7 @@ template<int D> struct Value:Gas<D>{
     }
   }
   for(int i=0;i<n;i++)for(int l=0;l<4;l++){
-    if(extra)for(int h=0;h<12;h++){
+    if constexpr(D==3)if(extra)for(int h=0;h<12;h++){
       double p=z[i][l][0][h],q=z[i][l][1][h];auto w=extra+8*l+(h>=3?5:2);
       res+=w[0]*p*p+w[1]*q*q+2*w[2]*p*q;
     }
