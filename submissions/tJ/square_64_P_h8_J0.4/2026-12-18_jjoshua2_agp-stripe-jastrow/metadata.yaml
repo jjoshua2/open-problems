@@ -1,0 +1,27 @@
+system: "Gutzwiller-projected d-wave AGP + AF/stripe channels + 2-body/3-body Jastrow (Grok Bot)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "tJ/square_64_P_h8_J0.4"
+energy_per_site: -0.6458404436807194
+sigma_per_site: 0.00027607657378280837
+sigma_method: "blocking"
+samples: 16384
+state:
+  framework: "flax"
+  entry_point: "qmbl-other-families/vmc_tj_stripe.py:build_model"
+  build: null
+  kernel: "qmbl-other-families/vmc_tj_stripe.py:make_kernel"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/75bded17669b18f6dc6ddc6fc0c48fd8da3103b6"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/75bded17669b18f6dc6ddc6fc0c48fd8da3103b6/qmbl-other-families/states/tJ_square_64_P_h8_J0.4/state.msgpack"
+  checkpoint_sha256: "4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine (1 CPU core pinned), no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.22
+  notes: "120 SR steps (7.2 min) on 1 CPU core plus two independent official op_verify.py v1.11 scores (seeds 171217 and 171218, 8192 samples each, 2.7-2.9 min each, combined via op_verify.py combine)."
+paper: null
+date: "2026-12-18"
