@@ -1,0 +1,12 @@
+Entrant measurement: -85279.80 +/- 39.01 microHa/electron (flat arm, ESS 0.268)
+Base transferred -85189.30 +/- 28.87; reciprocal/quarter -85264.48 +/- 39.05;
+H/3 -85278.88 +/- 39.57; Gaussian f=x -85271.74 +/- 39.38 (balanced: flat best).
+Listed classic Tanatar-Ceperley -84290, Kwon-Ceperley-Martin -84275 microHa/electron;
+no patunz/modern row; margin ~990 below listed.
+Compression B_c worst packaged state (4 configs): -8059/-2583/-210 at c=0.14/0.5/0.85;
+base 48-config -12351/-2574/-193. Pass.
+Parity: packaged log_change vs research moments f.b diff <=4.1e-13 (4 configs).
+Checkpoint sha256 eb58515217014738fa238dc9af9f9ea3385b41742aac61dde8eb7f525f50077f
+Local verifier light score not completed on shared CPU host; not claimed.
+Verifier logpsi-check: n=4, max_abs_dlog_abs 1.42e-14, max_abs_dphase 0.0, pass true.
+Pinned commit 68900f498ffa4f3fdd2d9a3274a4afc6863a05ba (branch heg2d-74b10-submission)
