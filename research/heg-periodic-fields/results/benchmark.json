@@ -1,0 +1,38 @@
+{
+ "14_70": {
+  "fused": 31.781,
+  "full_state_energy": 176.217,
+  "base_energy": 123.596,
+  "grok_gradient": null
+ },
+ "26_10": {
+  "fused": 70.108,
+  "full_state_energy": 221.499,
+  "base_energy": 164.425,
+  "grok_gradient": 90.832
+ },
+ "26_30": {
+  "fused": 69.189,
+  "full_state_energy": 246.85,
+  "base_energy": 159.025,
+  "grok_gradient": 253.911
+ },
+ "42_20": {
+  "fused": 187.61,
+  "full_state_energy": 635.492,
+  "base_energy": 427.876,
+  "grok_gradient": 208.054
+ },
+ "42_30": {
+  "fused": 176.732,
+  "full_state_energy": 597.853,
+  "base_energy": 413.55,
+  "grok_gradient": 597.764
+ },
+ "37_20": {
+  "fused": 138.578,
+  "full_state_energy": 569.713,
+  "base_energy": 405.635,
+  "grok_gradient": 485.473
+ }
+}

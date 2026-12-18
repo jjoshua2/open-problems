@@ -10,11 +10,26 @@ from pathlib import Path
 import numpy as np
 
 
-def params_for(instance):
+def params_for(instance, variant="primary"):
     p = instance["params"]
     n = int(p["N_up"]) + int(p["N_dn"])
     key = f"{n}_{int(p['rs'])}"
     trial = json.loads(Path(__file__).with_name("trials.json").read_text())[key]
+    directory = Path(__file__).parent
+    if variant == "combined":
+        if n != 14:
+            raise ValueError("The fitted spectrum is 3D only")
+        q = json.loads((directory/"spectrum.json").read_text())[str(int(p["rs"]))]
+        trial["spectrum"] = [q["scale"], q["center"]]
+    elif variant == "bridge":
+        if key not in ("14_40", "14_70", "14_90"):
+            raise ValueError("No frozen projection for this cell")
+        result = directory/"results"/f"bridge{int(p['rs'])}.json"
+        trial["correction"] = json.loads(result.read_text())["bridge"]
+    elif variant == "refit":
+        trial["correction"] = json.loads((directory/"refit.json").read_text())[key]
+    elif variant != "primary":
+        raise ValueError("Unknown trial")
     return {k: np.asarray(v, dtype=np.float64) for k, v in trial.items()}
 
 
@@ -39,6 +54,15 @@ def make(instance, xp):
     spin = np.arange(n) < up
     same = xp.asarray(spin[:, None] == spin[None, :])
     mask = xp.asarray(~np.eye(n, dtype=bool))
+
+    if d == 3:
+        from scipy.special import erfc
+        t0 = np.pi*26*50**2/(2*5382.305237705831)*(r/50)**1.5
+        vectors = modes[norm*k*k <= 36]*k
+        q = np.linalg.norm(vectors, axis=1)
+        z = q**2/4
+        weight = -(1+r/20)*t0/r*3/n/q**2*erfc(2*np.sqrt(t0)*q/r)
+        weight *= np.exp(-z)*z*(1-2*z/7)
 
     def single(params, x):
         b, c = xp.asarray(params["base"]), xp.asarray(params["correction"])
@@ -92,6 +116,11 @@ def make(instance, xp):
                 arg = arg + a[5+channel]*((net**2).sum()-(z**2).sum())
                 fields.append(net)
             arg = arg + 2*a[7]*(fields[0]*fields[1]).sum()
+        if "spectrum" in params:
+            scale, center = params["spectrum"]
+            ph = pos @ xp.asarray(vectors.T)
+            power = xp.cos(ph).sum(0)**2 + xp.sin(ph).sum(0)**2
+            logamp += xp.tanh(scale*(xp.asarray(weight) @ (power-n)-center))
         return sign, logamp+xp.tanh(arg)
     return single
 

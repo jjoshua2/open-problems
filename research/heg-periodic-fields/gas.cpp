@@ -13,7 +13,7 @@ inline double sq(double x){return x*x;}
 #include "correction.h"
 struct Wave{int a[3]; int m; double k[3],v;};
 template<int D> struct Gas {
- const double *trial=nullptr;
+ const double *trial=nullptr; const double *spec=nullptr;
  int n,u,h; double L,r,k,alpha,bg; double p[4],f[2][2][9]={};
  vector<Wave> waves; int low;
  Gas(int N,int U,double R,const double* params):n(N),u(U),h(n*D),r(R){
@@ -68,12 +68,20 @@ template<int D> struct Gas {
  C T[M][D][13];
  for(int i=0;i<n;i++)for(int a=0;a<D;a++){
  auto t=T[i][a]+6;t[0]=1;t[1]=polar(1.,k*x[i*D+a]);t[-1]=conj(t[1]);
- for(int j=2;j<=(out?6:2);j++){t[j]=t[j-1]*t[1];t[-j]=conj(t[j]);}}
+ for(int j=2;j<=((out||spec)?6:2);j++){t[j]=t[j-1]*t[1];t[-j]=conj(t[j]);}}
+ double R=0,dR[H]={},lapR=0;
  int shell=-1,last=0;
- for(int w=0;w<(out?(int)waves.size():low);w++){
+ for(int w=0;w<((out||spec)?(int)waves.size():low);w++){
  auto &v=waves[w];C rho=0,Z[M];
  for(int i=0;i<n;i++){C z=T[i][0][6+v.a[0]]*T[i][1][6+v.a[1]];if(D==3)z*=T[i][2][6+v.a[2]];rho+=z;Z[i]=z;}
  if(out)V+=v.v*norm(rho);
+ if(spec&&v.m*k*k<=36){
+ double a=spec[v.m+1],h=a*(norm(rho)-n);
+ R+=h; lapR-=2*h*v.m*k*k;
+ for(int i=0;i<n;i++){
+ double b=-2*a*imag(Z[i]*conj(rho));
+ for(int j=0;j<D;j++)dR[D*i+j]+=b*v.k[j];
+ }}
  if(w>=low)continue;
  if(last!=v.m){last=v.m;shell++;}
  double t=p[shell]*(norm(rho)-n);J+=t;lap-=2*t*v.m*k*k;
@@ -112,6 +120,11 @@ template<int D> struct Gas {
  lap+=(i==j?1:2)*t*dot;
  }}
  }
+ if(spec){
+ double a=spec[0],z=tanh(a*(R-spec[1])),f=a*(1-z*z);
+ J+=z;lap+=f*lapR;
+ for(int i=0;i<h;i++){g[i]+=f*dR[i];lap-=2*z*a*f*sq(dR[i]);}
+ }
  if(trial)J+=correction<D>(n,u,k,x,trial,g,lap,out!=nullptr);
  if(out){
  double gg=0;for(int a=0;a<h;a++)gg+=sq(g[a]);
@@ -134,13 +147,19 @@ template<int D> struct Gas {
  if(it>=0&&it%thin==thin-1){eval(x,g,out);out[6]=double(acc)/(it+1);copy(x,x+h,out+7);out+=h+7;}
  }}
 };
-template<int D> void run(int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out,double*trial){
- Gas<D> gas(n,u,r,p);gas.trial=trial;
+template<int D> void run(int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out,double*trial,double*spec){
+ Gas<D> gas(n,u,r,p);gas.trial=trial;gas.spec=spec;
  #pragma omp parallel for schedule(dynamic)
  for(int i=0;i<chains;i++){
  if(x){double g[H];gas.eval(x+i*n*D,g,out+i*(6+n*D));copy(g,g+n*D,out+i*(6+n*D)+6);}
  else gas.chain(seed+i,burn,count,thin,step,i%2?.14:1.,out+i*count*(n*D+7));}
 }
-extern "C" void sample(int d,int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out,double*trial){
- (d==3?run<3>:run<2>)(n,u,r,p,seed,chains,burn,count,thin,step,x,out,trial);
+extern "C" void sample(int d,int n,int u,double r,double*p,int seed,int chains,int burn,int count,int thin,double step,double *x,double*out,double*trial,double*spec){
+ (d==3?run<3>:run<2>)(n,u,r,p,seed,chains,burn,count,thin,step,x,out,trial,spec);
 }
+extern "C" void layer(int d,int n,int u,double L,int count,double*x,double*p,double*out){
+ for(int i=0;i<count;i++){
+ double *y=out+(2+n*d)*i;
+ fill(y,y+2+n*d,0.);
+ y[0]=(d==3?correction<3>:correction<2>)(n,u,2*M_PI/L,x+i*n*d,p,y+2,y[1],true);
+ }}
