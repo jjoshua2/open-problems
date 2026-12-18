@@ -1,0 +1,87 @@
+=== op_verify.py score (seed 171217) ===
+[score] TFIsing/chain_8_P_2: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 4096 samples; cap 8.0 h; seed 171217
+[score] burn-in 256/4096 sweeps per chain, 0.1 min
+[score] burn-in 512/4096 sweeps per chain, 0.1 min
+[score] burn-in 768/4096 sweeps per chain, 0.1 min
+[score] burn-in 1024/4096 sweeps per chain, 0.1 min
+[score] burn-in 1280/4096 sweeps per chain, 0.1 min
+[score] burn-in 1536/4096 sweeps per chain, 0.1 min
+[score] burn-in 1792/4096 sweeps per chain, 0.1 min
+[score] burn-in 2048/4096 sweeps per chain, 0.1 min
+[score] burn-in 2304/4096 sweeps per chain, 0.1 min
+[score] burn-in 2560/4096 sweeps per chain, 0.1 min
+[score] burn-in 2816/4096 sweeps per chain, 0.1 min
+[score] burn-in 3072/4096 sweeps per chain, 0.1 min
+[score] burn-in 3328/4096 sweeps per chain, 0.1 min
+[score] burn-in 3584/4096 sweeps per chain, 0.1 min
+[score] burn-in 3840/4096 sweeps per chain, 0.1 min
+[score] burn-in 4096/4096 sweeps per chain, 0.1 min
+[score] local-energy check (block 0): max |dE| 3.55e-15, pass True
+[score] 16384 samples, 0.4 min, E_total -17.018164, sigma_total 4.71e-16
+[score] E/site -2.12727056 +- 0, status pass, qualified True, 16384 samples, 0.01 h
+
+=== op_verify.py score (seed 171218) ===
+[score] TFIsing/chain_8_P_2: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 4096 samples; cap 8.0 h; seed 171218
+[score] burn-in 256/4096 sweeps per chain, 0.1 min
+[score] burn-in 512/4096 sweeps per chain, 0.1 min
+[score] burn-in 768/4096 sweeps per chain, 0.1 min
+[score] burn-in 1024/4096 sweeps per chain, 0.1 min
+[score] burn-in 1280/4096 sweeps per chain, 0.1 min
+[score] burn-in 1536/4096 sweeps per chain, 0.1 min
+[score] burn-in 1792/4096 sweeps per chain, 0.1 min
+[score] burn-in 2048/4096 sweeps per chain, 0.1 min
+[score] burn-in 2304/4096 sweeps per chain, 0.1 min
+[score] burn-in 2560/4096 sweeps per chain, 0.1 min
+[score] burn-in 2816/4096 sweeps per chain, 0.1 min
+[score] burn-in 3072/4096 sweeps per chain, 0.1 min
+[score] burn-in 3328/4096 sweeps per chain, 0.1 min
+[score] burn-in 3584/4096 sweeps per chain, 0.1 min
+[score] burn-in 3840/4096 sweeps per chain, 0.1 min
+[score] burn-in 4096/4096 sweeps per chain, 0.1 min
+[score] local-energy check (block 0): max |dE| 3.55e-15, pass True
+[score] 16384 samples, 0.4 min, E_total -17.018164, sigma_total 3.72e-16
+[score] E/site -2.12727056 +- 0, status pass, qualified True, 16384 samples, 0.01 h
+
+=== op_verify.py combine ===
+{
+ "instance_id": "TFIsing/chain_8_P_2",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "measurements": [
+  {
+   "seed": 171217,
+   "energy_per_site": -2.127270558785069,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 16384,
+   "wall_s": 21.470758284998738,
+   "state_hash": "8254c1766194d3a3"
+  },
+  {
+   "seed": 171218,
+   "energy_per_site": -2.127270558785069,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 16384,
+   "wall_s": 21.39094927900078,
+   "state_hash": "8254c1766194d3a3"
+  }
+ ],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -2.127270558785069,
+ "sigma_per_site": 0.0,
+ "energy_total": -17.018164470280553,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -2.12661225,
+  "sigma_per_site": null,
+  "method": "Sparse-QITE",
+  "reference": "G\u00f3mez-Lurbe, Ion, Acevedo & Angl\u00e9s-Castillo, Sparse-QITE: Discovering Compact Generators for Quantum Imaginary-Time Evolution via Regularization Methods, arXiv:2610.20791 (2026)"
+ },
+ "gap": -0.00030955750634330124,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true
+}
