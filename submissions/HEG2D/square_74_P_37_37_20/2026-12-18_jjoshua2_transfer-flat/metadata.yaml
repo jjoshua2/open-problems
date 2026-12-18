@@ -1,0 +1,27 @@
+system: "tangent density-scaled transferred SJB + reciprocal/quarter layer + flat-profile wavelength correction"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark (Muse), multiple AI systems under the account owner"
+harness: "agent CLIs"
+instance: "HEG2D/square_74_P_37_37_20"
+energy_per_site: -0.04623567
+sigma_per_site: 0.00002395
+sigma_method: "chains"
+samples: 1920
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/48124283334a00378aae9e085d4c500239625184/research/heg2d-rs50/neural/HEG2D-size/submission-74b20"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/48124283334a00378aae9e085d4c500239625184/research/heg2d-rs50/neural/HEG2D-size/submission-74b20/params.npz"
+  checkpoint_sha256: "f154f6c82f5182ea21c557ebababe9d1670a67d37aecf127117f5a7d4c986344"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.5
+  notes: "No target-system fitting: tangent density-scaling (t=2) of 74B rs=10 portable-transfer model; fixed reciprocal/quarter (p=2) and flat-profile corrections"
+paper: null
+date: "2026-12-18"
