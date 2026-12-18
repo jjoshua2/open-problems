@@ -1,0 +1,32 @@
+[heg] HEG2D/square_42_P_21_21_20: all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.154 bohr, 225.5 s
+[score] E/electron -0.04628745 +- 8.2e-06 Ha, status fail, qualified False
+[stats] wall_s=1135.71 user_s=1376.65 sys_s=370.76 max_rss_kb=7854740
+
+== official logpsi-check (configs.npz stores this state's own log|psi| on 16 reference configurations)
+{"n": 16, "max_abs_dlog_abs": 0.0, "max_abs_dphase": 0.0, "pass": true}
+
+== independent parity
+{
+ "n_configs": 64,
+ "n_reference": 16,
+ "params_sha256": "7e79a65ae78244707878388e98610e2f4d3ef57a8d4bef7b32795f7afd173d46",
+ "base_params_byte_exact": true,
+ "c3_len": 60,
+ "c3_nonzero": 45,
+ "sum_rule_max_err": 1.7763568394002505e-14,
+ "max_parity_err_vs_independent_numpy": 2.6423307986078726e-14,
+ "max_phase_diff_vs_base": 0.0,
+ "max_abs_change_vs_base": 4.729943384593638,
+ "jastrow_range": 7.719922891605963
+}
+
+== compression audit
+[   11.4s] ordinary burn done; acc [0.2  0.21 0.21 0.22 0.15 0.24 0.18 0.19] m2 [0.0006 0.0011 0.0008 0.0018 0.0004 0.0007 0.0005 0.0008] logpsi [-35.06 -34.55 -35.2  -31.44 -30.44 -31.95 -35.98 -33.71]
+[   20.4s] scan: max B -79.84 best-c min B -111.7 at c 0.85 finite True cont 0.00365688783404039 min dist (rs) at .14 0.088
+[   20.4s] mean B per c [0.0, -97.6, -381.7, -883.9, -1660.8, -2395.2, -2846.5, -3387.4, -4002.8, -4458.6, -5083.9, -5941.2, -7081.5]
+[   93.1s] trap: spread m2 0.00085 logpsi -31.07 | compressed m2 [0.001, 0.0006, 0.0009, 0.0009, 0.0005, 0.0011, 0.0007, 0.0008] logpsi [-31.2, -28.6, -34.2, -29.4, -33.1, -33.7, -31.5, -30.5]
+[  113.4s] E_loc/e spread [-0.04678, -0.04653, -0.04605, -0.04622, -0.04624, -0.04585, -0.04608, -0.04651] mean -0.046283
+[  113.5s] E_loc/e compressed-start [-0.0458, -0.0461, -0.0461, -0.0464, -0.0459, -0.0466, -0.0462, -0.0462] pot [-0.0508, -0.0508, -0.0509, -0.0512, -0.0506, -0.0507, -0.0504, -0.0513]
+[  113.5s] V/e spread mean -0.050178 | compressed: V/e mean -0.0508 T_grad/e mean 0.0037 E_L mean -0.0462
+[  113.5s] done
