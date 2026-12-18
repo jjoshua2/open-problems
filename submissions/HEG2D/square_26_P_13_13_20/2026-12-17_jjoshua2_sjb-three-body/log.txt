@@ -1,34 +1,40 @@
 [heg] HEG2D/square_26_P_13_13_20: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
-[heg] burn-in 2000 moves, step 1.48 bohr, 125.0 s
-[score] E/electron -0.04631390 +- 8.4e-06 Ha, status fail, qualified False
-[stats] wall_s=495.99 user_s=536.93 sys_s=72.74 max_rss_kb=1746216
+[score] E/electron -0.04633649 +- 8.0e-06 Ha, status fail, qualified False
+[stats] wall_s=1089.45 user_s=601.59 sys_s=77.40 max_rss_kb=1775076
 
-== official logpsi-check (configs.npz stores this state's own log|psi| on the 16 reference configurations)
+== physics gates
+madelung: pass
+kinetic_estimators: pass
+continuity: pass (1.90e-11, tol 1e-06)
+repeat: pass (0.0)
+antisymmetry: pass (1.42e-14)
+twist: pass (2.13e-14)
+
+== convergence
+rhat fail: max split R-hat = 1.1824 (log|psi|); e_loc R-hat 1.0454
+ESS bulk 2021, tail 3796, IAT 1.36
+
+== official logpsi-check
 {
- "n": 16,
+ "n": 24,
  "max_abs_dlog_abs": 0.0,
  "max_abs_dphase": 0.0,
  "pass": true,
  "framework": "jax"
 }
 
-== independent parity
+== independent pure-NumPy parity
 {
- "n_configs": 64,
- "n_reference": 16,
- "params_sha256": "bac68714959bb6a34be0d945ef883b47902169a467643a380f5130965999fdea",
- "base_params_byte_exact": true,
- "c3_len": 60,
- "c3_nonzero": 45,
- "cext_len": 45,
- "cext_nonzero": 45,
- "sum_rule_max_err": 5.329070518200751e-15,
- "max_parity_err_vs_independent_numpy": 1.9838297671270766e-14,
- "max_phase_diff_vs_base": 0.0,
- "max_abs_change_vs_base": 4.472050162463145,
- "jastrow_range": 7.79888299522462
+ "n_configs": 24,
+ "max_abs_diff": 4.263256414560601e-14,
+ "sign_exact": true,
+ "params_sha256": "d4fedf3e59264240a4b08fae619d0a4cf4e8b59f1bc0d2d3ae6c34655f0eb8cf"
 }
 
 == compression audit (caudit.py)
-max B (c in 0.08..0.85): -34.77; min B at best c 0.85: -58.28; finite True
-trap: spread m2 [0.0031, 0.0019, 0.0026, 0.0011, 0.0022, 0.0023, 0.0016, 0.0014] | compressed-start final m2 [0.0016, 0.0021, 0.0019, 0.001, 0.0013, 0.0013, 0.0016, 0.0023] (0/8 trapped)
+max B (c in 0.08..0.85): -33.24; min B at best c 0.85: -56.13; finite True
+trap: compressed-start final m2 [0.0013, 0.0018, 0.0014, 0.002, 0.0028, 0.0012, 0.0016, 0.0026] (0/8 trapped)
+
+== independent 4096-sample direct VMC (seed 7701, 8 blocks)
+E_new = -0.046341583 +- 1.045e-05 Ha/e (chains), block error 6.21e-06
+paired dE vs previous PR state = -18.13 +- 3.84 uHa/e (-4.72 sigma), ESS_pair = 0.953, var_ratio = 0.824
