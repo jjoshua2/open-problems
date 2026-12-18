@@ -1,5 +1,5 @@
 from projection import *
-band=ct.CDLL('./unified/bands.so').bands
+band=ct.CDLL('./unified/libbands.so').bands
 band.argtypes=[I,R,I,P,P];band.restype=None
 def fields2(g,x):
     assert g.n%2==0 and g.n<=116 and g.L*6/(2*np.pi)<20
