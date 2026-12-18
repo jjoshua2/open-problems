@@ -1,0 +1,48 @@
+{
+ "uniform": {
+  "base": {
+   "n": 2048,
+   "positive": 124,
+   "worst": 21.839924867242065,
+   "added": 0,
+   "removed": 0
+  },
+  "sixth": {
+   "n": 2048,
+   "positive": 125,
+   "worst": 21.896684254828905,
+   "added": 1,
+   "removed": 0
+  },
+  "new": {
+   "n": 2048,
+   "positive": 126,
+   "worst": 21.988189086469507,
+   "added": 2,
+   "removed": 0
+  }
+ },
+ "equilibrium": {
+  "base": {
+   "n": 4096,
+   "positive": 0,
+   "worst": -4.953203373401997,
+   "added": 0,
+   "removed": 0
+  },
+  "sixth": {
+   "n": 4096,
+   "positive": 0,
+   "worst": -3.225420332679575,
+   "added": 0,
+   "removed": 0
+  },
+  "new": {
+   "n": 4096,
+   "positive": 0,
+   "worst": -4.22509239415439,
+   "added": 0,
+   "removed": 0
+  }
+ }
+}
