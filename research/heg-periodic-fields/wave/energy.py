@@ -67,6 +67,7 @@ def walk_stats(seed):
     local=d-K*(z[:,:,1]+2*(G*z[:,:,2:]).sum(2))
     grad2=1e6/g.n/g.r*y[:,:,4]+K*(G*G).sum(2)
     logs=y[:,:,0]+z[:,:,0]
+    np.save(cache/f"local{seed}",local)
     if old:
         b=g.draw(x=x[:2],trial=forecast(14,g.r)['primary'],spec=s).reshape(2,x.shape[1],-1)
         err.append(abs(b[:,:,5]-local[:2]).max())
@@ -80,10 +81,10 @@ def walk_stats(seed):
     jk=gain(sums.sum(0)-sums)
     pair=[gain(sums.sum(0)),jk.std()*np.sqrt(len(jk)-1)]
     ans=dict(err=err,pair=pair,ess=w.mean()**2/(w*w).mean(),local=descr(local),dirichlet=descr(d),kinetic_gap=se(local-grad2),dirichlet_gap=se(local-d),prefix={})
-    for h in (32,64,128,256,512):
+    for h in sorted({32,64,128,256,512,x.shape[1]}):
         ans['prefix'][h]=[rh(local[:,:h]),rh(logs[:,:h])]
     print(seed,ans['prefix'],pair,ans['local']['energy'],ans['kinetic_gap'],flush=True)
-    ans['compression']=compression(Fast(g,c,o,s),x[:,np.linspace(0,511,32).astype(int)],seed)
+    ans['compression']=compression(Fast(g,c,o,s),x[:,np.linspace(0,x.shape[1]-1,32).astype(int)],seed)
     save(f'random{seed}',ans)
 if __name__=='__main__':
     for item in sys.argv[1:]:

@@ -1,0 +1,3 @@
+# Radius 90 residual
+
+The first 16 chains of 331000 fitted six corrections. The second 16 suggested a saving of 38.52 ± 1.46 for linearize, which includes both old bounded fields alongside the raw functions. Freeze these coefficients. Check all variants on the separate 441000 random walk for which no residual energies have been examined. Predict a saving above 25 µHa/e vs sixth plus spectrum for linearize and at least five over all. Also sample linearize directly at seed 461000, with 128 chains of 512 after 2000 warmup moves. The two fitted amplitudes near −1 motivate testing an exact −1 tie. It is a statement about the basis and the limiter, not proof of a microscopic mechanism.
