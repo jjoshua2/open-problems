@@ -1,0 +1,16 @@
+Entrant measurement (24 chains x 80 base draws, seed 1793200, exact reweighting):
+  base transferred -84446.79 +/- 22.37 microHa/electron
+  reciprocal/quarter -84440.73 +/- 55.70 (ESS 0.398)
+  Gaussian f=x -84462.28 +/- 60.20 microHa/electron = -0.08446228 +/- 0.00006020 Ha/electron (ESS 0.330, peak 0.0116)
+  Gaussian gain vs H/3: 23.58 +/- 7.29 microHa/electron paired
+Listed rows verified 2026-12-18 (upstream data/HEG2D/square_57_P_57_0_10.json, only 2 rows):
+  Tanatar-Ceperley VMC SJ variational -4.7823 +/- 0.00285 Ha total = -83900 +/- 50 microHa/electron
+  Tanatar-Ceperley FN-GFMC projected -4.803105 +/- 0.001425 Ha total = -84265 +/- 25 microHa/electron
+  No patunz SJB row. Margins: 562 microHa/electron vs variational (7.2 sigma combined), 197 vs projected (3.0 sigma combined).
+Packaged state parity: functionally identical to research state_general.py (diff: docstring/guard/pc literal); compression values reproduce exactly.
+Verifier logpsi-check: n=16, max_abs_dlog_abs 7.105e-14, max_abs_dphase 0.0, pass true (QMBL_CHILD_SANDBOX=0).
+Compression B_c worst (48 configs, centroid scaling): c=0.14 -4495.45, c=0.5 -1377.42, c=0.85 -108.18. Pass.
+Longer/direct sampling: attempted, infeasible in-session on shared CPU (logpsi 24-batch 13.3 s post-compile; 4-config local-energy batch unfinished within ~230 s). SE not reduced; disclosed.
+Local verifier light score: not completed; not claimed.
+Checkpoint sha256 13009aeb772832126d99126221f124d20568de4db20da924253c54932aff4e0e
+Code+checkpoint pinned at 582d12573e8a3eb2a9ac3a71c513aa8a15fe5d3d on branch heg2d-57p10-submission; checkpoint sha256 verified against pinned raw file. Draft only, not posted.
