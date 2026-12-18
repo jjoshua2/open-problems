@@ -1,0 +1,27 @@
+system: "transferred SJB + Gaussian wavelength correction + reciprocal/quarter layer"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_57_P_57_0_10"
+energy_per_site: -0.08446228
+sigma_per_site: 0.00006020
+sigma_method: "chains"
+samples: 1920
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/582d12573e8a3eb2a9ac3a71c513aa8a15fe5d3d/research/heg2d-rs50/neural/HEG2D-size/submission-57p10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/582d12573e8a3eb2a9ac3a71c513aa8a15fe5d3d/research/heg2d-rs50/neural/HEG2D-size/submission-57p10/params.npz"
+  checkpoint_sha256: "13009aeb772832126d99126221f124d20568de4db20da924253c54932aff4e0e"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.5
+  notes: "No target-system fitting: single 26-electron source transferred to 57 polarized at rs=10; fixed Gaussian and reciprocal/quarter corrections. Code/checkpoint pinned at 582d12573e8a3eb2a9ac3a71c513aa8a15fe5d3d on branch heg2d-57p10-submission."
+paper: null
+date: "2026-12-18"
