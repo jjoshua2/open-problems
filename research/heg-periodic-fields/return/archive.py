@@ -16,7 +16,7 @@ def write(key,d):
 for key in ('direct','direct3','ctrl','back','geometry','shells','joint','transfer','slope'):
     a={f.stem[len(key)+1:]:clean(f) for f in sorted((r/'checks').glob(key+'_*.json'))}
     if a:write(key,a)
-for name in ('contraction','parity'):
+for name in ('contraction','parity','audit','timing','probes'):
     write(name,clean(r/'checks'/(name+'.json')))
 write('confirmation',{k:clean(r/'checks'/(k+'.json')) for k in frozen})
 write('models',{p.stem:{order:q['models'] for order,q in clean(p).items()} for p in sorted((r/'screen').glob('*.json'))})
