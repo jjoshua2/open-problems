@@ -69,3 +69,23 @@ if (p/'dress.cpp').exists():
     f=f.replace('  if(c[17]||c[18])','  if constexpr(!trace)x=raw;\n  if constexpr(trace)if(c[17]||c[18])')
     f=f.replace('det<false>(pos,v,nullptr)','det<false>(pos,v,nullptr,x)')
     (p/'fastmode.cpp').write_text(f)
+# Score the spin-balanced square determinant separately from the smooth factor.
+for key,file in [('shift','mala.cpp'),('parent','../return/native.cpp')]:
+    s=(p/file).read_text()
+    s=s.replace(' for(int off:{0,u})',''' double amp=J,alap=lap,ag[H];copy(g,g+h,ag);
+ for(int off:{0,u})''')
+    i=s.index(' if(out){\n double gg')
+    j=s.index(' return J;',i)
+    s=s[:i]+''' if(out){
+   out[0]=amp;out[1]=J-amp;out[2]=alap;out[3]=lap-alap;
+   double q=0,z=0,w=0;
+   for(int a=0;a<h;a++){
+      q+=(g[a]-ag[a])*(g[a]-ag[a]);z+=ag[a]*(g[a]-ag[a]);w+=ag[a]*ag[a];
+   }
+   out[4]=q;out[5]=z;
+   for(int a=0;a<h;a++)out[6+a]=ag[a];
+   out[6+h]=w;
+ }
+ '''+s[j:]
+    s=s.replace('i*(6+n*D)','i*(7+2*n*D)').replace('+6);}', '+7+n*D);}')
+    (p/(key+'.cpp')).write_text(s)

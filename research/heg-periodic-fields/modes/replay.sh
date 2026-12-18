@@ -21,6 +21,8 @@ python modes/confirm.py all-14_90 all-14_30 all-14_60 law-26_10 all-26_30 all-26
 python modes/replicate.py 26_30 26_20
 python modes/large_test.py 74_10
 python modes/langevin.py 74_10 74_10+
+bash modes/build.sh shift parent
+python modes/gap.py
 python modes/curvature.py 14_90 14_30 14_60
 python modes/cycle.py 14_30
 python modes/against.py 14_90 14_60 14_30 26_10 26_20+ 26_20 26_30
