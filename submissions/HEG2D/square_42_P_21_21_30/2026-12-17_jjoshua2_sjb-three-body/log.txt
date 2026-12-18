@@ -1,34 +1,20 @@
-[heg] HEG2D/square_42_P_21_21_30: all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
-[heg] burn-in 2000 moves, step 1.549 bohr, 285.3 s
-[score] E/electron -0.03190076 +- 4.4e-06 Ha, status fail, qualified False
-[stats] wall_s=1185.32 user_s=1431.34 sys_s=357.15 max_rss_kb=7989568
-
-== official logpsi-check (configs.npz stores this state's own log|psi| on the 16 reference configurations)
-{
- "n": 16,
- "max_abs_dlog_abs": 0.0,
- "max_abs_dphase": 0.0,
- "pass": true,
- "framework": "jax"
-}
-
-== independent parity
-{
- "n_configs": 64,
- "n_reference": 16,
- "params_sha256": "964f337dc4cdd5c894d1fb847425838f3143fbdf73aed11767d75378da9ac80d",
- "base_params_byte_exact": true,
- "c3_len": 60,
- "c3_nonzero": 60,
- "cext_len": 45,
- "cext_nonzero": 45,
- "sum_rule_max_err": 3.552713678800501e-14,
- "max_parity_err_vs_independent_numpy": 3.450018049022674e-14,
- "max_phase_diff_vs_base": 0.0,
- "max_abs_change_vs_base": 7.468334587335046,
- "jastrow_range": 12.397988644542968
-}
-
-== compression audit (caudit.py)
-max B (c in 0.08..0.85): -110.17; min B at best c 0.85: -133.14; finite True
-trap: spread m2 [0.0009, 0.0009, 0.0006, 0.0007, 0.0008, 0.0014, 0.0007, 0.0008] | compressed-start final m2 [0.0008, 0.0004, 0.0008, 0.0006, 0.0005, 0.0008, 0.0014, 0.0009] (0/8 trapped)
+Prepared by an AI system (Grok Bot), not checked by a person.
+Command: QV_CHUNK=4 op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --seed 171217 --min-samples 4096
+instance_id: HEG2D/square_42_P_21_21_30
+energy_per_site: -0.0319132788356573799
+sigma_per_site: 3.868887501903765e-06
+n_samples: 4096
+status: fail
+qualified: False
+max_split_rhat: 1.243901 (e_loc 1.072164, log|psi| 1.243901)
+ess_bulk: 1186.95, ess_tail: 3354.57, iat: 3.2256
+physics_gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass
+record_energy_per_site: -0.03184094
+margin_uHa_per_e: 72.3388
+z_vs_record: 18.6130
+gain_vs_prev_pr_uHa_per_e: 12.5179
+z_vs_prev_pr: 2.1400
+parity_max_amp_err: 1.620e-12
+caudit_Bmax: -106.2055
+caudit_trapped: 0/8
+checkpoint_sha256: 1d4e2a18da260ef9faf0599fd5b7c45ce9996ce604e7cab72b1bd908e0918782
