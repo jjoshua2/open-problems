@@ -14,7 +14,10 @@ def spectrum(g,x):
     z[:,0]=v;z[:,1:]*=(1-v[:,None]**2)*a['scale']
     return z
 def donor3(r,order):
-    def get(i):return np.array(json.load(open(root/f'screen/14_{i}.json'))[str(order)]['models']['vec'])
+    def get(i):
+        f=root/f'screen/14_{i}.json'
+        if f.exists():return np.array(json.load(open(f))[str(order)]['models']['vec'])
+        return np.array(json.load(open(root/'data/models.json'))[f'14_{i}'][str(order)]['vec'])
     a,b=(30,60) if r<60 else (60,80)
     return get(a)+(get(b)-get(a))*((r-a)/(b-a))
 def run(r):
