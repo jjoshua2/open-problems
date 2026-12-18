@@ -1,0 +1,42 @@
+[heg] HEG3D/sc_14_P_7_7_30: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 2.466 bohr, 75.3 s
+[score] E/electron -0.02290695 +- 1e-05 Ha, status fail, qualified False
+
+== official logpsi-check (configs.npz stores this state's own log|psi| on 16 uniform reference configurations)
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+== independent parity
+{
+ "n_configs": 64,
+ "n_reference": 16,
+ "base_params_byte_exact": true,
+ "spin_resolved": false,
+ "c3_len": 12,
+ "c3_nonzero": 12,
+ "ls": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "w_frac": [
+  0.55,
+  0.75,
+  0.95
+ ],
+ "r0_frac": 0.0,
+ "max_parity_err_vs_independent_numpy": 1.8127860323957634e-15,
+ "max_phase_diff_vs_base": 0.0,
+ "max_abs_change_vs_base": 1.028460328628815,
+ "three_body_range": 1.5584703970256717
+}
+== 3D compression/trapping audit
+max B (c in 0.08..0.85): -12.041; strictly decreasing: True; finite: True
+mean B by c: {"1.0": 0.0, "0.85": -17.6, "0.7": -58.16, "0.55": -126.13, "0.4": -222.78, "0.3": -313.16, "0.25": -386.48, "0.2": -497.39, "0.16": -620.06, "0.14": -694.64, "0.12": -775.12, "0.1": -862.38, "0.08": -955.88}
+trap: spread mean m2 0.01071 | compressed-start final max m2 0.01903 | trapped: False
