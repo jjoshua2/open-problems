@@ -1,0 +1,7 @@
+# Forecast before scoring new fields on nine target cells
+
+Use the submitted base coefficients on each target. Transfer only the additive correction, including its centering constant, without fitting to target draws. No claim of blind prediction of the literature or submission scores. All earlier submissions are known.
+
+Use a linear secant of the full 3D correction between 30 and 60 for 40, and between 60 and 80 for 70 and 90. Expect positive savings against the Grok checkpoint in all three. In 2D use amplitude proportional to radius at fixed cell and spin, from 20 balanced or 30 polarized. Expect a positive gain against the unmodified base in at least four of six. Report every loss. Compare six scalar powers on the same draws as exploratory controls, using the nearer source (lower on ties). Do not promote a control to the primary after observing scores. The old 4/3 hypothesis concerned another quantity.
+
+The primary analysis pools two independent banks of 32 chains by 2048 retained draws per system, seeds starting 31000 and 41000. Use equal-length delete-chain jackknife on paired ratio estimates. Screen raw importance ESS fraction >= .15, largest normalized chain weight <= .1, ordinary split R-hat <=1.05 on base energy and log amplitude, absolute uniform/compressed and early/late paired contrast splits <= 3.5 estimated standard errors, and a negative compression scan. Flag failures. All these are research estimates.
