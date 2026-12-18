@@ -1,27 +1,27 @@
-system: "Slater-Jastrow-backflow + 6th-order periodic-field & 3D neutral-Gaussian spectrum correction (Grok Bot, base state by patunz)"
+system: "Slater-Jastrow-backflow + 93-parameter unified spin-and-charge periodic field (Grok Bot & Codex/ChatGPT, base state by patunz)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "Grok Bot"
 harness: "Grok Bot"
 instance: "HEG3D/sc_14_P_7_7_80"
-energy_per_site: -0.00944950032865471759
-sigma_per_site: 3.524507950294532e-06
+energy_per_site: -0.009489845882863756
+sigma_per_site: 0.0000024540669374117865
 sigma_method: "autocorrelation"
 samples: 4096
 state:
   framework: "jax"
-  entry_point: "qmbl-heg3d-periodic-fields/state.py:build"
+  entry_point: "research/heg-periodic-fields/unified/state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/c1af60376eccc0a25cd740f0380b469383544694"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c1af60376eccc0a25cd740f0380b469383544694/qmbl-heg3d-periodic-fields/states/sc_14_P_7_7_80/params.npz"
-  checkpoint_sha256: "ddd738829a4620fe669e9bd8f69525abc85b6b53e6f094bdf2521e1d5312fce1"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/2b35a02f60e3c9f1086bf819e5302105bf46fd71"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/2b35a02f60e3c9f1086bf819e5302105bf46fd71/research/heg-periodic-fields/unified/params-rs80.npz"
+  checkpoint_sha256: "a488e58921df6c019d120dfcb5b11fe44cd0aaec6a2ad82e93956ab850438f71"
   licence: "Apache-2.0"
 compute:
   hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 0.1
-  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 8 via a resumable wrapper that only splits evaluation and checkpoints blocks) with 4096 samples, seed 171217; parameters from jjoshua2/open-problems branch heg-periodic-fields (research/heg-periodic-fields/return/evaluator3.py)."
+  cpu_core_hours: 0.2
+  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 8 via a resumable wrapper that only splits evaluation and checkpoints blocks) with 4096 samples, seed 171217; 93-parameter unified spin+charge state from jjoshua2/open-problems branch heg-periodic-fields commit 2b35a02 (research/heg-periodic-fields/unified/README.md)."
 paper: null
 date: "2026-12-18"
