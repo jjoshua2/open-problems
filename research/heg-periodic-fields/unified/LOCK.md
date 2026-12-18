@@ -1,0 +1,5 @@
+# Cubic density panel
+
+These are test plans after the 32-chain development screen. Primary state at all six radii is free with ridge 0.001 and cap 1.5. We use new random-walk seeds 530000 + 100 r, 128 by 1536, burn 2000, thin 14. Estimate savings over B by reverse reweighting of the new local energy with the Dirichlet cost. Report rank and folded split R-hat of log amplitude and energy, kinetic checks and equilibrium compression, including all failures. B denotes SJB plus sixth order and neutral spectrum throughout. No pooling across densities.
+
+For a transfer test take raw 44 coefficients of tie (1.5) at 30,60,90. Keep both old field weights at -1. Predict 40,70,80 by bracketing interpolation in sqrt(r), r or r^(4/3), with linear in r primary. Compare scaling a single donor (60) by (r/60)^p, p in {0,0.5,1,4/3,2}, and target tie. Center on the mean of the target training features without energy labels. Evaluate on the new free walks. This is transfer of a correction conditional on a known target SJB and B. Further model selection on these samples is exploratory and should be checked again.
