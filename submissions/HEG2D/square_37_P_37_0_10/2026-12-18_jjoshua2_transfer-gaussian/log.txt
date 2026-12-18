@@ -1,0 +1,11 @@
+Entrant measurement (HEG2D-size WAVES test10p, prospective):
+  energy -84833.71 +/- 35.85 microHa/electron = -0.08483371 +/- 0.00003585 Ha/electron
+  listed patunz SJB -84641.21, classic Tanatar-Ceperley -84405 microHa/electron
+  Gaussian gain vs H/3: 14.98 +/- 2.77 microHa/electron
+Packaged state parity vs research wave_state: max |d log psi| 1.4e-14, signs equal (8 configs).
+Verifier logpsi-check: n=16, max_abs_dlog_abs 2.13e-14, max_abs_dphase 0.0, pass true.
+Compression B_c worst (16 configs, centroid scaling): c=0.14 -2065.29, c=0.5 -637.92, c=0.85 -57.49.
+  Earlier archive screen: -850.3 / -388.0 / -99.8. Pass.
+Local verifier light score: attempted 512 samples, did not complete within 115 s on shared CPU host; not claimed.
+Checkpoint sha256 8eb71207eca858e7117951cc45af0c009e766ac9eb0adf5c8d51da881bf0c28d
+Code+checkpoint pinned jjoshua2/open-problems branch heg2d-3710-submission commit 2a219a3529198a321fb6f8c30f25af5ebf4d320a
