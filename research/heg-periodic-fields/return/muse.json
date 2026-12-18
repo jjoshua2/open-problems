@@ -1,0 +1,26 @@
+{
+  "../muse/3710.npz": {
+    "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/2a219a3529198a321fb6f8c30f25af5ebf4d320a/research/heg2d-rs50/neural/HEG2D-size/submission-3710/params.npz",
+    "sha256": "8eb71207eca858e7117951cc45af0c009e766ac9eb0adf5c8d51da881bf0c28d"
+  },
+  "../muse/113p10.npz": {
+    "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/01f03887e161510e51dfa481e94fad2b9d2e2a48/research/heg2d-rs50/neural/HEG2D-size/submission-113p10/params.npz",
+    "sha256": "b0c5133a6e3cc9ea8350a89ad08abd5ef8c5c5a3b2945e7f55510601ff8285c2"
+  },
+  "../muse/74b20.npz": {
+    "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/48124283334a00378aae9e085d4c500239625184/research/heg2d-rs50/neural/HEG2D-size/submission-74b20/params.npz",
+    "sha256": "f154f6c82f5182ea21c557ebababe9d1670a67d37aecf127117f5a7d4c986344"
+  },
+  "../muse/114b10.npz": {
+    "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/3bedde16052bdd3060e26800295fe0c5d86a9c92/research/heg2d-rs50/neural/HEG2D-size/submission-114b10/params.npz",
+    "sha256": "209ec033fcb747b65b6fe102b4be097f01933e9efa5d97d1114480ee9654e836"
+  },
+  "../muse/74b10.npz": {
+    "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/68900f498ffa4f3fdd2d9a3274a4afc6863a05ba/research/heg2d-rs50/neural/HEG2D-size/submission-74b10/params.npz",
+    "sha256": "eb58515217014738fa238dc9af9f9ea3385b41742aac61dde8eb7f525f50077f"
+  },
+  "../muse/57p10.npz": {
+    "url": "https://raw.githubusercontent.com/jjoshua2/open-problems/582d12573e8a3eb2a9ac3a71c513aa8a15fe5d3d/research/heg2d-rs50/neural/HEG2D-size/submission-57p10/params.npz",
+    "sha256": "13009aeb772832126d99126221f124d20568de4db20da924253c54932aff4e0e"
+  }
+}
