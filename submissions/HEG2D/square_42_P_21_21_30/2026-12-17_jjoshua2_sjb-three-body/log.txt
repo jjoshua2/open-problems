@@ -1,9 +1,9 @@
-[heg] HEG2D/square_42_P_21_21_30: all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 1024 samples; cap 1.0 h; seed 171217
-[heg] burn-in 2000 moves, step 1.554 bohr, 146.1 s
-[score] E/electron -0.03186060 +- 5.7e-06 Ha, status fail, qualified False
-[stats] wall_s=617.95 user_s=914.45 sys_s=242.10 max_rss_kb=4519200
+[heg] HEG2D/square_42_P_21_21_30: all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.549 bohr, 285.3 s
+[score] E/electron -0.03190076 +- 4.4e-06 Ha, status fail, qualified False
+[stats] wall_s=1185.32 user_s=1431.34 sys_s=357.15 max_rss_kb=7989568
 
-== official logpsi-check (configs.npz stores this state's own log|psi| on 16 reference configurations)
+== official logpsi-check (configs.npz stores this state's own log|psi| on the 16 reference configurations)
 {
  "n": 16,
  "max_abs_dlog_abs": 0.0,
@@ -16,185 +16,19 @@
 {
  "n_configs": 64,
  "n_reference": 16,
+ "params_sha256": "964f337dc4cdd5c894d1fb847425838f3143fbdf73aed11767d75378da9ac80d",
  "base_params_byte_exact": true,
- "patunz_base_sha256": "a8dbe799bfe20b41acae02863e4281d2b7f46e8ac77c2f4a0a5b2e009c3cefc0",
- "cand_params_sha256": "ef32fec68aa487d6797b8bd24b10ef4f9d0f4612e1eb37866270b324b488b98b",
- "m0_all_zero": true,
- "c3_nonzero": 15,
- "c3_l2": 6.53346373568883,
- "max_parity_err_vs_independent_numpy": 1.4210854715202004e-14,
- "max_parity_err_vs_spin_blind_60slot": 7.105427357601002e-15,
+ "c3_len": 60,
+ "c3_nonzero": 60,
+ "cext_len": 45,
+ "cext_nonzero": 45,
+ "sum_rule_max_err": 3.552713678800501e-14,
+ "max_parity_err_vs_independent_numpy": 3.450018049022674e-14,
  "max_phase_diff_vs_base": 0.0,
- "max_abs_change_vs_base": 3.1011542647754595,
- "three_body_range": 4.808460954760633
+ "max_abs_change_vs_base": 7.468334587335046,
+ "jastrow_range": 12.397988644542968
 }
 
-== compression audit (cand42_spin_blind/audit.json)
-max B (c in 0.08..0.85): -113.825
-trap: spread mean m2 0.000947, mean log|psi| 39.17 | compressed-start final mean m2 0.000704, mean log|psi| 37.99 (escaped cleanly from initial mean m2 ~ 0.168, log|psi| ~ -260; 0/8 trapped)
-
-== full op_verify.py JSON output
-{
- "instance_id": "HEG2D/square_42_P_21_21_30",
- "state": "cand_42_30/params.npz",
- "sampler": "all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in",
- "energy_total": -1.3381451221319045,
- "sigma_total": 0.00023798815270262324,
- "energy_per_site": -0.031860598145997725,
- "sigma_per_site": 5.6663845881576964e-06,
- "variance_total": 5.612228071007224e-05,
- "v_score": null,
- "einf": null,
- "dof": 42,
- "status": "fail",
- "gates": [
-  {
-   "name": "chains",
-   "status": "pass",
-   "detail": "M = 128"
-  },
-  {
-   "name": "rhat",
-   "status": "fail",
-   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.2079"
-  },
-  {
-   "name": "ess",
-   "status": "warn",
-   "detail": "ESS bulk 891, tail 2927, IAT 4.13"
-  },
-  {
-   "name": "sigma_agreement",
-   "status": "pass",
-   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.15"
-  },
-  {
-   "name": "thermalisation",
-   "status": "pass",
-   "detail": "Geweke z -1.53, halves z -0.43, MSER cut 0.0% (z +0.00)"
-  },
-  {
-   "name": "tails",
-   "status": "pass",
-   "detail": "Hill tail index 4.28 (sqrt-n 4.28, 0.1% nan)"
-  },
-  {
-   "name": "acceptance",
-   "status": "pass",
-   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
-  },
-  {
-   "name": "modes",
-   "status": "warn",
-   "detail": "high-log|psi| chains 0.258 at +1.61, weight 6.5"
-  }
- ],
- "values": {
-  "e_rhat": 1.0929300356389382,
-  "e_rhat_bulk": 1.0929300356389382,
-  "e_rhat_folded": 1.026522825615657,
-  "logabs_rhat": 1.2079433374066613,
-  "logabs_rhat_bulk": 1.2079433374066613,
-  "logabs_rhat_folded": 1.0565144275823208,
-  "ess_bulk": 891.2664246819477,
-  "ess_tail": 2926.5309695496535,
-  "ess_raw": 990.888152319362,
-  "iat": 4.1336653288391165,
-  "tau_netket": 1.5668326644195583,
-  "sigma": 0.00023798815270262324,
-  "sigma_iat": 0.00023798815270262324,
-  "sigma_blocking": 0.0002108308195066826,
-  "sigma_chain_means": 0.00020750529533319258,
-  "sigma_ratio_max_min": 1.146901587838923,
-  "blocking_out_of_levels": false,
-  "geweke_z": -1.5340677399319838,
-  "halves_z": -0.4258868421092867,
-  "mser_cut_fraction": 0.0,
-  "mser_cut_steps": 0,
-  "mser_cut_z": 0.0,
-  "alpha": 4.277297682140599,
-  "alpha_sqrt_n": 4.277297682140599,
-  "alpha_0p1pct": NaN,
-  "trim_1e-4_shift_iid_sigma": 0.2428407425536716,
-  "acceptance_mean": 1.0,
-  "acceptance_chain_min": 1.0,
-  "acceptance_last_over_first": 1.0,
-  "chains_frozen_last_quarter": 0,
-  "high_chain_fraction": 0.2578125,
-  "high_chain_delta_logabs": 1.613598013546337,
-  "mode_weight": 6.499162514253772,
-  "logabs_chain_median_spread": 8.546242082197502
- },
- "n_chains": 128,
- "n_steps": 32,
- "n_samples": 4096,
- "imag_max": 0.0,
- "wall_s": 600.4923800210236,
- "device": "TFRT_CPU_0",
- "netket": null,
- "jax": "0.8.3",
- "host": "grok-bot-vm-421486664",
- "seed": 171217,
- "n_burn": 2000,
- "record": {
-  "energy_total": -1.33731948,
-  "sigma_total": 1.55106e-05,
-  "energy_per_site": -0.03184094,
-  "method": "VMC",
-  "bound_type": "variational",
-  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
- },
- "margin_per_site": 1.9658145997728898e-05,
- "z_vs_record": 3.4619126143161396,
- "beats_qmbl_bar": true,
- "beats_project_bar": true,
- "state_hash": "9be5bf4e7b258f65",
- "physics_gates": [
-  {
-   "name": "madelung",
-   "value": 0.0,
-   "pass": true,
-   "detail": "xi -0.0113180933237175 (kappa 0.0116075) vs hf.mjs formula -0.0113180933237175"
-  },
-  {
-   "name": "kinetic_estimators",
-   "value": 0.7443624831722583,
-   "pass": true,
-   "status": "pass",
-   "detail": "mean -1/2 (lap + grad^2) log psi 0.09645794 vs mean 1/2 |grad log psi|^2 0.09757944 (difference -1.12e-03 +- 1.51e-03)"
-  },
-  {
-   "name": "continuity",
-   "value": 2.15384377000305e-11,
-   "pass": true,
-   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
-  },
-  {
-   "name": "repeat",
-   "value": 0.0,
-   "pass": true,
-   "detail": "log|psi| of 8 samples asked again = the sampler's value (tol 1e-08)"
-  },
-  {
-   "name": "antisymmetry",
-   "value": 2.842170943040401e-14,
-   "pass": true,
-   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (48 pairs)"
-  },
-  {
-   "name": "twist",
-   "value": 1.3500311979441904e-13,
-   "pass": true,
-   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
-  }
- ],
- "stop": "budget",
- "step_bohr": 1.5542534433145412,
- "local_energy": "verifier Ewald (kappa 0.0116075) + kinetic by fwdlap",
- "budget_samples": 1024,
- "qualified": false,
- "__METRIC__": -0.031860598145997725,
- "scorer": "qrec_verify.continuum v1.11",
- "verifier": "op-verify 1 (qrec_verify v1.11)",
- "state_spec": "jax:./cand_42_30/state.py:build"
-}
+== compression audit (caudit.py)
+max B (c in 0.08..0.85): -110.17; min B at best c 0.85: -133.14; finite True
+trap: spread m2 [0.0009, 0.0009, 0.0006, 0.0007, 0.0008, 0.0014, 0.0007, 0.0008] | compressed-start final m2 [0.0008, 0.0004, 0.0008, 0.0006, 0.0005, 0.0008, 0.0014, 0.0009] (0/8 trapped)
