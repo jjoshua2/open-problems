@@ -1,0 +1,181 @@
+Prepared by an AI system (Grok Bot), not checked by a person.
+
+== op_verify.py logpsi-check ==
+{
+ "n": 24,
+ "max_abs_dlog_abs": 5.065373898105463e-08,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python"
+}
+
+== op_verify.py score (4096 budget, seed 171217) ==
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 4096 samples; cap 8.0 h; seed 171217
+[score] burn-in 256/256 sweeps per chain, 1.5 min
+[score] local-energy check (block 0): max |dE| 2.11e-11, pass True
+[score] 8192 samples, 262.5 min, E_total -248.723590, sigma_total 0.282
+[score] E/site -0.64771768 +- 0.00073, status fail, qualified False, 8192 samples, 4.38 h
+
+{
+ "instance_id": "Hubbard/rectangular-8x48_384_P_176_8",
+ "state": "state.npz",
+ "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
+ "energy_total": -248.72359032957104,
+ "sigma_total": 0.28210997029809065,
+ "energy_per_site": -0.6477176831499246,
+ "sigma_per_site": 0.0007346613809846111,
+ "variance_total": 186.6265567727626,
+ "v_score": 0.08218371432167515,
+ "einf": 645.3333333333334,
+ "dof": 352,
+ "status": "fail",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 64"
+  },
+  {
+   "name": "rhat",
+   "status": "fail",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1028"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 2311, tail 1991, IAT 3.49"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.44"
+  },
+  {
+   "name": "thermalisation",
+   "status": "fail",
+   "detail": "Geweke z -14.67, halves z -9.62, MSER cut 28.0% (z -13.10)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.54 (sqrt-n 2.54, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9922, chain min 0.9922, last/first 1.03, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.359 at +2.35, weight 39.6"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0159559469437487,
+  "e_rhat_bulk": 1.0159559469437487,
+  "e_rhat_folded": 1.0075776916031798,
+  "logabs_rhat": 1.1027996680050332,
+  "logabs_rhat_bulk": 1.1027996680050332,
+  "logabs_rhat_folded": 1.0250675383609014,
+  "ess_bulk": 2310.766338555944,
+  "ess_tail": 1990.9728408393557,
+  "ess_raw": 2344.9661234128153,
+  "iat": 3.4934406592098366,
+  "tau_netket": 1.2467203296049183,
+  "sigma": 0.28210997029809065,
+  "sigma_iat": 0.28210997029809065,
+  "sigma_blocking": 0.19650854181877686,
+  "sigma_chain_means": 0.19806199320092147,
+  "sigma_ratio_max_min": 1.435611743321859,
+  "blocking_out_of_levels": false,
+  "geweke_z": -14.66599663055309,
+  "halves_z": -9.624928183489514,
+  "mser_cut_fraction": 0.28,
+  "mser_cut_steps": 35,
+  "mser_cut_z": -13.102409630451683,
+  "alpha": 2.5399720230080503,
+  "alpha_sqrt_n": 2.5399720230080503,
+  "alpha_0p1pct": NaN,
+  "trim_1e-4_shift_iid_sigma": -0.4783964633760486,
+  "acceptance_mean": 0.9921875,
+  "acceptance_chain_min": 0.9921875,
+  "acceptance_last_over_first": 1.032258064516129,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.359375,
+  "high_chain_delta_logabs": 2.351154802355623,
+  "mode_weight": 39.60362827941061,
+  "logabs_chain_median_spread": 17.316092896859402
+ },
+ "n_chains": 64,
+ "n_steps": 128,
+ "n_samples": 8192,
+ "imag_max": 0.0,
+ "wall_s": 15753.744907308,
+ "device": "TFRT_CPU_0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 171217,
+ "n_burn": 256,
+ "qmbl_record": {
+  "energy_per_site": -0.6854,
+  "bound_type": "projected",
+  "method": "CP-AFQMC"
+ },
+ "state_hash": "9a0f9de785f0ae08",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 2.1145758710930268e-11,
+   "max_rel": 7.519619651794306e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.3841375833725478e-11,
+   "max_rel": 5.695048274908216e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.3699268316288565e-11,
+   "max_rel": 5.6622050856865764e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 9.15179632612761e-12,
+   "max_rel": 3.812246012718998e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "submitted kernel, cross-checked",
+ "budget_samples": 4096,
+ "sigma_target_per_site": null,
+ "qualified": false,
+ "__METRIC__": -0.6477176831499246,
+ "scorer": "qrec_verify.score v1.11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "state_spec": "python:host_state.py:build",
+ "state_framework": "python",
+ "host_calls": {
+  "calls": 50521,
+  "configurations": 3240904
+ }
+}

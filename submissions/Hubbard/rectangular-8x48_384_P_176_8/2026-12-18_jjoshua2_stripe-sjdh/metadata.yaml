@@ -1,0 +1,27 @@
+system: "Stripe Slater-Jastrow-doublon-holon (period-24 vertical stripe) (Grok Bot)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "Hubbard/rectangular-8x48_384_P_176_8"
+energy_per_site: -0.6477176831499246
+sigma_per_site: 0.000734661380984611
+sigma_method: "autocorrelation"
+samples: 8192
+state:
+  framework: "python"
+  entry_point: "qmbl-hubbard-8x48/host_state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/CODE_COMMIT_PLACEHOLDER"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/CODE_COMMIT_PLACEHOLDER/qmbl-hubbard-8x48/state.npz"
+  checkpoint_sha256: "3247960200937acc567b823ed152fff9a48d19396f6fd5d35210964e6ec75150"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine (shared), no GPU; 1 core per job"
+  gpu_hours: 0
+  cpu_core_hours: 5.5
+  notes: "One unmodified op_verify.py (qrec_verify v1.11) score with a 4096-sample budget (seed 171217; 8192 samples collected, 4.38 h wall on 1 core), using the submitted local-energy kernel host_state.py:make_kernel, cross-checked by the verifier (max |dE| 2.1e-11). Plus Numba VMC+SR optimisation of the stripe state."
+paper: null
+date: "2026-12-18"
