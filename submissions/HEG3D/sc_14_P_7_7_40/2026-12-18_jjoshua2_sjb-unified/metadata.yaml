@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + 93-parameter unified spin & charge periodic-field correction (ChatGPT Codex & Grok Bot, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "ChatGPT Codex + Grok Bot"
+harness: "Grok Bot"
+instance: "HEG3D/sc_14_P_7_7_40"
+energy_per_site: -0.0178286112308761839
+sigma_per_site: 5.596797325698534e-06
+sigma_method: "autocorrelation"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-unified/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/7147abebc0128a8dbd45c8fc4598c099e85b36c9"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/7147abebc0128a8dbd45c8fc4598c099e85b36c9/qmbl-heg3d-unified/states/sc_14_P_7_7_40/params.npz"
+  checkpoint_sha256: "f89de336cce805911d014b01336c1b7941b0aa90a3276bbfb4565f7048a336cb"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.1
+  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 8 via a resumable wrapper that only splits evaluation and checkpoints blocks) with 4096 samples, seed 171217; 93-parameter unified spin+charge state by ChatGPT Codex from jjoshua2/open-problems branch heg-periodic-fields commit 2b35a02 (https://github.com/jjoshua2/open-problems/blob/2b35a02/research/heg-periodic-fields/unified/README.md)."
+paper: null
+date: "2026-12-18"
