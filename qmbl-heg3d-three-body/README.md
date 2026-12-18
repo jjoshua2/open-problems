@@ -1,0 +1,38 @@
+# HEG3D: patunz Slater-Jastrow-backflow + explicit spherical-harmonic three-body Jastrow
+
+Prepared by an AI system (Grok Bot), not checked by a person.
+
+```
+psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
+```
+
+- `patunz_state3d.py`: patunz's 3D Slater-Jastrow-backflow state, copied unchanged from
+  https://github.com/patunz/qmbl-heg2d at commit 7ea9812f993ef36a26f9329a588ad6525f91a86e (Apache-2.0, file `state3d.py`,
+  sha256 `5bf55c8da6d113e05bb0b467839dd5b1bced32471a9df83b28b3c3c086b6c691`).
+  The 36 base parameters `u_par, u_anti, eta_par, eta_anti, p` in each `states/<instance>/params.npz`
+  are byte-for-byte patunz's checkpoint `checkpoints/<instance>.npz`:
+  - `sc_14_P_7_7_80`: patunz sha256 `e6b0ca50f16605d3940fdaf10b6e2f6266a0746ae054bb4a4aa8625985e2e65f`
+- `features3d.py`: 12 explicit, periodic, smooth, node-safe spherical-harmonic three-body Jastrow features
+  (real solid harmonics, angular momenta l = 1, 2, 3, 4; widths w = 0.55, 0.75, 0.95 Lc with Lc = L/2), O(N^2) per configuration:
+
+  ```
+  g_w(r) = exp(-r^2/(2 w^2)) (1 - r^2/Lc^2)^3                        for r < Lc = L/2, else 0
+  Z_i^(l,m,w) = sum_(j != i) g_w(r_ij) R_(l,m)(d_ij / w)             (R_(l,m): real solid harmonics)
+  S_(l,w) = -(1/N) sum_i [ sum_m (Z_i^(l,m,w))^2 - sum_(j != i) g_w(r_ij)^2 (r_ij/w)^(2l) ]
+          = -(1/N) sum_i sum_(j != k; j,k != i) g_w(r_ij) g_w(r_ik) (r_ij r_ik / w^2)^l P_l(cos angle_jik)
+  ```
+
+  Optionally the envelope carries a short-range damping factor (1 - exp(-r^2/(2 r0^2)))^2 with r0 = r0_frac Lc;
+  the states here use r0_frac = 0 (undamped). The l = 0 (purely radial compression) channel is left out.
+- `state.py`: `build(instance)` returns the product state (contract `jax:state.py:build`).
+- `states/<instance>/params.npz`: patunz's base parameters plus `c3` (12 coefficients), and the feature
+  description `ls`, `w_frac`, `r0_frac` (metadata; the code uses the constants in `features3d.py`).
+- `states/<instance>/configs.npz`: 16 uniform reference configurations with this state's own log psi,
+  for `op_verify.py logpsi-check`.
+
+The 12 coefficients were fitted by correlated reweighting (ridge) on samples of patunz's state; patunz's
+parameters were not changed. The ridge strength was chosen so that the compression scan
+B(c) = 2 (log|psi(c x)| - log|psi(x)|) + 3 N log c stays strictly decreasing and negative for every
+reference configuration, and compressed starts (c = 0.14) relax in the trapping test.
+
+Licence: Apache-2.0 (see LICENSE).
