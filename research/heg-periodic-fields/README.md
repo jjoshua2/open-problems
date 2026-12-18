@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Six projected cubic states and two square band corrections](unified/README.md)** · [93-parameter cubic evaluator](unified/state.py) · [74-electron square evaluator](unified/square_state.py) · [Reproduction](unified/replay.sh)
+
 **[New cubic candidate, four unseen square cells and kinetic checks](wave/README.md)** · [Standalone evaluator](wave/rs90/state.py) · [Checkpoint](wave/rs90/params.npz)
 
 **[Follow-up with larger cells and both transfer directions](return/README.md)** · [Paired tests](return/TABLES.md) · [New weights](return/weights.json)
