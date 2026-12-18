@@ -1,0 +1,22 @@
+{
+ "n_configs": 64,
+ "n_reference": 16,
+ "base_params_byte_exact": true,
+ "c3_nonzero": 12,
+ "ls": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "w_frac": [
+  0.55,
+  0.75,
+  0.95
+ ],
+ "r0_frac": 0.3,
+ "max_parity_err_vs_independent_numpy": 7.04124258898986e-15,
+ "max_phase_diff_vs_base": 0.0,
+ "max_abs_change_vs_base": 2.556482054329304,
+ "three_body_range": 3.6956507866508312
+}

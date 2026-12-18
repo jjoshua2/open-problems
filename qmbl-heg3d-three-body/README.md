@@ -12,6 +12,7 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
   The 36 base parameters `u_par, u_anti, eta_par, eta_anti, p` in each `states/<instance>/params.npz`
   are byte-for-byte patunz's checkpoint `checkpoints/<instance>.npz`:
   - `sc_14_P_7_7_80`: patunz sha256 `e6b0ca50f16605d3940fdaf10b6e2f6266a0746ae054bb4a4aa8625985e2e65f`
+  - `sc_14_P_7_7_90`: patunz sha256 `dc028b29390c781ce3ef06fbaa0e0709dc97154e1bb86c3ceb93884556875a84`
 - `features3d.py`: 12 explicit, periodic, smooth, node-safe spherical-harmonic three-body Jastrow features
   (real solid harmonics, angular momenta l = 1, 2, 3, 4; widths w = 0.55, 0.75, 0.95 Lc with Lc = L/2), O(N^2) per configuration:
 
@@ -22,11 +23,13 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
           = -(1/N) sum_i sum_(j != k; j,k != i) g_w(r_ij) g_w(r_ik) (r_ij r_ik / w^2)^l P_l(cos angle_jik)
   ```
 
-  Optionally the envelope carries a short-range damping factor (1 - exp(-r^2/(2 r0^2)))^2 with r0 = r0_frac Lc;
-  the states here use r0_frac = 0 (undamped). The l = 0 (purely radial compression) channel is left out.
+  Optionally the envelope carries a short-range damping factor (1 - exp(-r^2/(2 r0^2)))^2 with r0 = r0_frac Lc.
+  The l = 0 (purely radial compression) channel is left out. `state.py` reads `ls`, `w_frac` and `r0_frac` from
+  `params.npz`, so each state carries its own feature description.
 - `state.py`: `build(instance)` returns the product state (contract `jax:state.py:build`).
 - `states/<instance>/params.npz`: patunz's base parameters plus `c3` (12 coefficients), and the feature
-  description `ls`, `w_frac`, `r0_frac` (metadata; the code uses the constants in `features3d.py`).
+  description `ls`, `w_frac`, `r0_frac` (read by `state.py`: `sc_14_P_7_7_80` uses r0_frac = 0, undamped;
+  `sc_14_P_7_7_90` uses r0_frac = 0.30, short-range damped).
 - `states/<instance>/configs.npz`: 16 uniform reference configurations with this state's own log psi,
   for `op_verify.py logpsi-check`.
 

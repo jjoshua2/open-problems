@@ -16,7 +16,7 @@ jax.config.update("jax_enable_x64", True)
 
 LS = (1, 2, 3, 4)
 W_FRAC = (0.55, 0.75, 0.95)  # widths in units of Lc = L/2 (all strictly < Lc)
-R0_FRAC = 0.0                # short-range damping scale in units of Lc = L/2 (0 = undamped)
+R0_FRAC = 0.30               # short-range damping scale in units of Lc = L/2
 
 
 def names(ls=LS, w_frac=W_FRAC):
