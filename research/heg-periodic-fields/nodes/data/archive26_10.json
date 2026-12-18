@@ -1,0 +1,9 @@
+{
+ "gain": [
+  79.63277550802741,
+  6.357688193830148
+ ],
+ "ess": 0.56966830689041,
+ "share": 0.025570116750404246,
+ "checkpoint": "../raw/qmbl-heg2d-rs10-three-body/states/square_26_P_13_13_10/params.npz"
+}

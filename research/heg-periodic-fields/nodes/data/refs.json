@@ -1,0 +1,119 @@
+{
+ "41": {
+  "pr_number": 41,
+  "rev": "0ce5f52fcca82a9c461931190ff5bac0062291e8",
+  "path": "submissions/HEG2D/square_26_P_13_13_20/2026-12-17_jjoshua2_sjb-three-body/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.0463364851765542",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/6048ff710b3bb9a7c0d72a53b41c94de901d80c3/qmbl-heg2d-agp-singlet/states/square_26_P_13_13_20/params.npz\"",
+   "  checkpoint_sha256: \"d4fedf3e59264240a4b08fae619d0a4cf4e8b59f1bc0d2d3ae6c34655f0eb8cf\""
+  ],
+  "ref": "6048ff710b3bb9a7c0d72a53b41c94de901d80c3",
+  "checkpoint": "qmbl-heg2d-agp-singlet/states/square_26_P_13_13_20/params.npz",
+  "sha256": "d4fedf3e59264240a4b08fae619d0a4cf4e8b59f1bc0d2d3ae6c34655f0eb8cf"
+ },
+ "42": {
+  "pr_number": 42,
+  "rev": "0c289cc4fc6eef1f3d48ae6738098c21fa8cde67",
+  "path": "submissions/HEG2D/square_26_P_13_13_30/2026-12-17_jjoshua2_sjb-spin-three-body/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.03193583464282534",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/11931ab5b89d02a465a98a8143057f59f953c4f9/qmbl-heg2d-agp-singlet/states/square_26_P_13_13_30/params.npz\"",
+   "  checkpoint_sha256: \"1c79fede6ef1129db3c5197f26f1925ad772088725a4f5e251ae19c7485b38c2\""
+  ],
+  "ref": "11931ab5b89d02a465a98a8143057f59f953c4f9",
+  "checkpoint": "qmbl-heg2d-agp-singlet/states/square_26_P_13_13_30/params.npz",
+  "sha256": "1c79fede6ef1129db3c5197f26f1925ad772088725a4f5e251ae19c7485b38c2"
+ },
+ "44": {
+  "pr_number": 44,
+  "rev": "c331389813fd8f822f15c6d0c9da6589bea06872",
+  "path": "submissions/HEG3D/sc_14_P_7_7_80/2026-12-18_jjoshua2_sjb-periodic-fields/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.009489845882863756",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/2b35a02f60e3c9f1086bf819e5302105bf46fd71/research/heg-periodic-fields/unified/params-rs80.npz\"",
+   "  checkpoint_sha256: \"a488e58921df6c019d120dfcb5b11fe44cd0aaec6a2ad82e93956ab850438f71\""
+  ],
+  "ref": "2b35a02f60e3c9f1086bf819e5302105bf46fd71",
+  "checkpoint": "research/heg-periodic-fields/unified/params-rs80.npz",
+  "sha256": "a488e58921df6c019d120dfcb5b11fe44cd0aaec6a2ad82e93956ab850438f71"
+ },
+ "45": {
+  "pr_number": 45,
+  "rev": "d27243238812fd537012eb93a7049e3d811b8a7f",
+  "path": "submissions/HEG2D/square_26_P_13_13_10/2026-12-17_jjoshua2_sjb-three-body/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.0855106768082541796",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/0a59166256203d34ff0f0f73daa18f78e3cedfd4/qmbl-heg2d-periodic-fields/states/square_26_P_13_13_10/params.npz\"",
+   "  checkpoint_sha256: \"8a8b96ce3326c92992e9756f8724a9e7f60358cdfbcbd18d1642a2fc189d96ec\""
+  ],
+  "ref": "0a59166256203d34ff0f0f73daa18f78e3cedfd4",
+  "checkpoint": "qmbl-heg2d-periodic-fields/states/square_26_P_13_13_10/params.npz",
+  "sha256": "8a8b96ce3326c92992e9756f8724a9e7f60358cdfbcbd18d1642a2fc189d96ec"
+ },
+ "49": {
+  "pr_number": 49,
+  "rev": "7df37f02e59cf94eebe6d244d3421f7e45879470",
+  "path": "submissions/HEG3D/sc_14_P_7_7_70/2026-12-18_jjoshua2_sjb-periodic-fields/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.010731326276091139",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/2b35a02f60e3c9f1086bf819e5302105bf46fd71/research/heg-periodic-fields/unified/params-rs70.npz\"",
+   "  checkpoint_sha256: \"2ddd4c167379bf151a363944bb5b496f3235b4104bdbf9f1c941632ddd2f651c\""
+  ],
+  "ref": "2b35a02f60e3c9f1086bf819e5302105bf46fd71",
+  "checkpoint": "research/heg-periodic-fields/unified/params-rs70.npz",
+  "sha256": "2ddd4c167379bf151a363944bb5b496f3235b4104bdbf9f1c941632ddd2f651c"
+ },
+ "50": {
+  "pr_number": 50,
+  "rev": "11ae5d72f82a68624dab56530d521db1a7b1d7c0",
+  "path": "submissions/HEG3D/sc_14_P_7_7_60/2026-12-18_jjoshua2_sjb-unified/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.0123602878852723842",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/7147abebc0128a8dbd45c8fc4598c099e85b36c9/qmbl-heg3d-unified/states/sc_14_P_7_7_60/params.npz\"",
+   "  checkpoint_sha256: \"9afee8bc3fd76a20e214d820a496706fbe510e63723bbb31215a2a5190f19d48\""
+  ],
+  "ref": "7147abebc0128a8dbd45c8fc4598c099e85b36c9",
+  "checkpoint": "qmbl-heg3d-unified/states/sc_14_P_7_7_60/params.npz",
+  "sha256": "9afee8bc3fd76a20e214d820a496706fbe510e63723bbb31215a2a5190f19d48"
+ },
+ "51": {
+  "pr_number": 51,
+  "rev": "462e0895fa85c7b5cfe4e2a0e6bac4fe447d7fdc",
+  "path": "submissions/HEG3D/sc_14_P_7_7_40/2026-12-18_jjoshua2_sjb-unified/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.0178286112308761839",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/7147abebc0128a8dbd45c8fc4598c099e85b36c9/qmbl-heg3d-unified/states/sc_14_P_7_7_40/params.npz\"",
+   "  checkpoint_sha256: \"f89de336cce805911d014b01336c1b7941b0aa90a3276bbfb4565f7048a336cb\""
+  ],
+  "ref": "7147abebc0128a8dbd45c8fc4598c099e85b36c9",
+  "checkpoint": "qmbl-heg3d-unified/states/sc_14_P_7_7_40/params.npz",
+  "sha256": "f89de336cce805911d014b01336c1b7941b0aa90a3276bbfb4565f7048a336cb"
+ },
+ "52": {
+  "pr_number": 52,
+  "rev": "22d46b783b4db5950c740385bcbfd6fa55c285c3",
+  "path": "submissions/HEG3D/sc_14_P_7_7_30/2026-12-18_jjoshua2_sjb-unified/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.0229403944312849099",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/7147abebc0128a8dbd45c8fc4598c099e85b36c9/qmbl-heg3d-unified/states/sc_14_P_7_7_30/params.npz\"",
+   "  checkpoint_sha256: \"023a054a2488a34100150bfbfb7218ed3141ba1c8865e1c6f3aa686d3e970f1a\""
+  ],
+  "ref": "7147abebc0128a8dbd45c8fc4598c099e85b36c9",
+  "checkpoint": "qmbl-heg3d-unified/states/sc_14_P_7_7_30/params.npz",
+  "sha256": "023a054a2488a34100150bfbfb7218ed3141ba1c8865e1c6f3aa686d3e970f1a"
+ },
+ "65": {
+  "pr_number": 65,
+  "rev": "2912080152312569c7b78a3617ccd4cb9eb2cadd",
+  "path": "submissions/HEG3D/sc_14_P_7_7_90/2026-12-18_jjoshua2_sjb-periodic-fields/metadata.yaml",
+  "metadata": [
+   "energy_per_site: -0.008503965271103139",
+   "  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/2b35a02f60e3c9f1086bf819e5302105bf46fd71/research/heg-periodic-fields/unified/params-rs90.npz\"",
+   "  checkpoint_sha256: \"f3f6974775a54718175f01a23d37f2d0a6ff19cf84009383d3895b0bd1cfda8c\""
+  ],
+  "ref": "2b35a02f60e3c9f1086bf819e5302105bf46fd71",
+  "checkpoint": "research/heg-periodic-fields/unified/params-rs90.npz",
+  "sha256": "f3f6974775a54718175f01a23d37f2d0a6ff19cf84009383d3895b0bd1cfda8c"
+ }
+}

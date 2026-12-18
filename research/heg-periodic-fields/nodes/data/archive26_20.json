@@ -1,0 +1,9 @@
+{
+ "gain": [
+  28.548822096796357,
+  1.9619478560064953
+ ],
+ "ess": 0.7425905599225707,
+ "share": 0.018999667098600428,
+ "checkpoint": "../raw/qmbl-heg2d-spin-ext-three-body/states/square_26_P_13_13_20/params.npz"
+}
