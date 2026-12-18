@@ -60,6 +60,12 @@ def evaluate(g,x,e,models,name):
 def confirm():
     g,c,o,s=init('14_90')
     m={k:np.array(v) for k,v in json.load(open(out/'residual_14_90.json')).items()}
+    m['tie']=m['linearize'].copy()
+    old=np.load(cache/'wave14_90.npy')[:16,:,7:].reshape(-1,42)
+    avg=np.vstack([terms(g,a)[:,44:46,0] for a in chunks(old,1024)]).mean(0)
+    m['tie'][-1]+=(m['tie'][44:46]+1)@avg
+    m['tie'][44:46]=-1
+    save('tied',{k:v.tolist() for k,v in m.items() if k=='tie'})
     x=np.load(cache/'rw441000.npy');e=np.load(cache/'local441000.npy')
     evaluate(g,x,e,m,'confirm_14_90')
 if __name__=='__main__':

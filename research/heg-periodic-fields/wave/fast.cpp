@@ -6,7 +6,9 @@ template<int D> struct Value:Gas<D>{
  double val(const double*x,int order,const double*c,const double*sp) const {
   int n=this->n,u=this->u;
   double L=this->L,k=this->k,rc=this->rc;
-  double J=0,y[H],z[M][4][2][5]={},a=c[40];
+  double J=0,y[H],z[D==3?14:M][4][2][D==3?12:5]={},a=c[40];
+  const double *extra=order==7?c+41:nullptr;
+  double res=extra?extra[46]:0.;
   constexpr int R=D==2?5:3;
   copy(x,x+n*D,y);
   double widths[4]={.48,.68,.95,1.35};
@@ -22,7 +24,7 @@ template<int D> struct Value:Gas<D>{
     for(int h=0;h<D;h++){
       double dx=x[i*D+h]-x[j*D+h];d[h]=dx-L*nearbyint(dx/L);r2+=sq(d[h]);
       C w=ph[i][h][5]*ph[j][h][3];double v=1-w.real();
-      if(order==6){t+=v*(1+v*(1./6+v*(2./45)));s[h]=w.imag()*(1+v*(1./3+v*(2./15)))/k;}
+      if(order>=6){t+=v*(1+v*(1./6+v*(2./45)));s[h]=w.imag()*(1+v*(1./3+v*(2./15)))/k;}
       else {t+=v;s[h]=w.imag()/k;}
       ss+=sq(s[h]);
     }
@@ -39,6 +41,16 @@ template<int D> struct Value:Gas<D>{
       a+=w[b]*g-2*sq(g)*(w[2+b]*ss+(D==2?.5*w[5+b]*sq(ss):0.));
       auto p=z[i][l][b],q=z[j][l][b];
       for(int h=0;h<D;h++){double e=s[h]*g;p[h]+=e;q[h]-=e;}
+      if constexpr(D==3){
+        if(extra){
+          auto t=extra+8*l;
+          res+=t[b]*g-2*sq(g)*(t[2+b]*ss+2./3*t[5+b]*sq(ss));
+          for(int m=0;m<3;m++)for(int j2=0;j2<3;j2++){
+            double v=g*(s[m]*s[j2]-(m==j2?ss/3:0));
+            p[3+3*m+j2]+=v;q[3+3*m+j2]+=v;
+          }
+        }
+      }
       if constexpr(D==2){
         double v=g*.5*(sq(s[0])-sq(s[1])),e=g*s[0]*s[1];
         p[2]+=v;q[2]+=v;p[3]+=e;q[3]+=e;
@@ -46,6 +58,10 @@ template<int D> struct Value:Gas<D>{
     }
   }
   for(int i=0;i<n;i++)for(int l=0;l<4;l++){
+    if(extra)for(int h=0;h<12;h++){
+      double p=z[i][l][0][h],q=z[i][l][1][h];auto w=extra+8*l+(h>=3?5:2);
+      res+=w[0]*p*p+w[1]*q*q+2*w[2]*p*q;
+    }
     for(int h=0;h<(D==2?4:R);h++){
       double p=z[i][l][0][h],q=z[i][l][1][h];bool tensor=h>=D;
       auto w=c+8*l+(tensor?5:2);
@@ -65,6 +81,7 @@ template<int D> struct Value:Gas<D>{
     }
     double q=norm(r)-n;
     if(idx<(D==2?8:4)){J+=this->p[idx]*q;a+=c[32+idx]*q;}
+    if(extra&&idx<12)res+=extra[32+idx]*q;
     if(sp)spec+=sp[1+w.m]*q;
   }
   if(sp)J+=tanh(sp[0]*(spec-sp[1]));
@@ -85,6 +102,10 @@ template<int D> struct Value:Gas<D>{
       double t=W[i][i];if(!t)return -INFINITY;J+=log(abs(t));
       for(int j=i+1;j<m;j++){double f=W[j][i]/t;for(int h=i+1;h<m;h++)W[j][h]-=f*W[i][h];}
     }
+  }
+  if(extra){
+    res+=extra[44]*a*pow(1+pow(a/1.5,6),-1./6)+extra[45]*tanh(sp[0]*(spec-sp[1]));
+    J+=res*pow(1+pow(res/1.5,6),-1./6);
   }
   return J;
  }
@@ -131,5 +152,24 @@ extern "C" void walk(double r,double*p,int o,double*c,double*s,int seed,int chai
    if(offset<0)step*=exp(acc-.5);
    else{stats[0]=step;stats[1]=acc;}
    offset+=block;
+ }
+}
+// Fixed symmetric all-electron Metropolis kernel for a stationarity check.
+extern "C" void refresh(int n,int u,double r,double*p,int o,double*c,int seed,int rows,int steps,double size,double*x,double*rate){
+ Value<2>g(n,u,r,p);
+ #pragma omp parallel for
+ for(int i=0;i<rows;i++){
+   auto z=x+2*n*i;
+   double ell=g.val(z,o,c,nullptr),v[H];
+   normal_distribution<> noise;
+   mt19937_64 rng(seed+i);int count=0;
+   for(int t=0;t<steps;t++){
+     for(int j=0;j<2*n;j++)v[j]=remainder(z[j]+size*noise(rng),g.L);
+     double q=g.val(v,o,c,nullptr);
+     if(log(generate_canonical<double,53>(rng))<2*(q-ell)){
+       copy(v,v+2*n,z);ell=q;count++;
+     }
+   }
+   rate[i]=double(count)/steps;
  }
 }

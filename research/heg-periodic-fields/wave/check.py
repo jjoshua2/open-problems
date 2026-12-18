@@ -15,7 +15,8 @@ class Fast:
     self.g=g;self.p=g.p if len(g.p)==41 else np.r_[g.p,np.zeros(4),g.L*g.r/2]
     self.c=np.r_[c[:32],np.zeros(8),c[-1]] if len(c)==33 else c
     self.s=s
-    assert self.c.shape==(41,) and self.c.flags.c_contiguous and self.c.dtype==float
+    assert o!=7 or (g.d==3 and s is not None)
+    assert self.c.shape==((88,) if o==7 else (41,)) and self.c.flags.c_contiguous and self.c.dtype==float
     assert g.n<=116 and (g.d==2 or (g.d==3 and g.n==14))
     self.args=(float(g.r),self.p.ctypes.data,o,self.c.ctypes.data,None if s is None else s.ctypes.data)
  def __call__(self,x):

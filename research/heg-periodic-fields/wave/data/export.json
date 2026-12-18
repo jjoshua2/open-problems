@@ -1,0 +1,9 @@
+{
+ "sha256": "5167d751cb3efd34f44c28f41512731aee81765fcc965e539cbe765a4594cf00",
+ "uniform_n": 2048,
+ "uniform_positive": 126,
+ "maxB": 21.988189086469507,
+ "log_error": 7.283063041541027e-14,
+ "gradient_error": 9.284129021125409e-12,
+ "parameters": 106
+}
