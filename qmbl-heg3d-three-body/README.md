@@ -15,6 +15,8 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
   - `sc_14_P_7_7_90`: patunz sha256 `dc028b29390c781ce3ef06fbaa0e0709dc97154e1bb86c3ceb93884556875a84`
   - `sc_14_P_7_7_70`: patunz sha256 `091467019cf8b9fe606a76a501228161eb376e9fcbcc280d9820ec8940e65699`
   - `sc_14_P_7_7_60`: patunz sha256 `0bcd9b295fb925534bde108e179f1a62f49c6a3456cf23234506953e064f5f20`
+  - `sc_14_P_7_7_40`: patunz sha256 `cdb41dd1106049bdb781b7c611d0d1fe15a37bf5bb65b491d63848376cc9dae8`
+  - `sc_14_P_7_7_30`: patunz sha256 `cc042b8dd29816238e88ef26f755e751677769e0ee29c1dabbafcb3a1b89dd87`
 - `features3d.py`: 12 explicit, periodic, smooth, node-safe spherical-harmonic three-body Jastrow features
   (real solid harmonics, angular momenta l = 1, 2, 3, 4; widths w = 0.55, 0.75, 0.95 Lc with Lc = L/2), O(N^2) per configuration:
 
@@ -38,8 +40,8 @@ psi(R) = psi_patunz(R) * exp( sum_a c3[a] S_a(R) )
   `params.npz` carries `spin_resolved = True` uses the 36 hierarchical features of `features3d_spin.py`.
 - `states/<instance>/params.npz`: patunz's base parameters plus `c3` (12 coefficients), and the feature
   description `ls`, `w_frac`, `r0_frac` (read by `state.py`: `sc_14_P_7_7_80` uses r0_frac = 0, undamped;
-  `sc_14_P_7_7_90` uses r0_frac = 0.30, short-range damped; `sc_14_P_7_7_60` is spin-blind (`c3` 12 coefficients,
-  r0_frac = 0); `sc_14_P_7_7_70` is hierarchical spin-resolved (`c3` 36 coefficients, `spin_resolved = True`,
+  `sc_14_P_7_7_90` uses r0_frac = 0.30, short-range damped; `sc_14_P_7_7_60` and `sc_14_P_7_7_30` are spin-blind (`c3` 12 coefficients,
+  r0_frac = 0); `sc_14_P_7_7_70` and `sc_14_P_7_7_40` are hierarchical spin-resolved (`c3` 36 coefficients, `spin_resolved = True`,
   r0_frac = 0)).
 - `states/<instance>/configs.npz`: 16 uniform reference configurations with this state's own log psi,
   for `op_verify.py logpsi-check`.
