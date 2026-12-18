@@ -1,0 +1,16 @@
+Entrant measurement (24 chains x 80 base draws, exact reweighting):
+  base transferred -84106.22 +/- 49.24 microHa/electron (ESS 1.0)
+  reciprocal/quarter (rec_fix) -84225.94 +/- 103.39 (ESS 0.157)
+  H/3 arm (third) -84232.99 +/- 106.83 (ESS 0.149)
+  Gaussian f=x -84270.37 +/- 102.98 microHa/electron = -0.08427037 +/- 0.00010298 Ha/electron (ESS 0.123, peak 0.0243)
+  flat arm -84257.29 +/- 104.72 (ESS 0.136)
+Listed rows verified 2026-12-18 (upstream data/HEG2D/square_113_P_113_0_10.json, single row):
+  Tanatar-Ceperley 1989 VMC SJ variational -9.488045 +/- 0.00226 Ha total = -83965 +/- 20 microHa/electron
+  No patunz/modern row. Margin about 305 microHa/electron (about 2.9 sigma combined).
+Compression B_c worst (full state): c=0.14 -18371.63, c=0.5 -5791.33, c=0.85 -447.98. Pass.
+Local verifier light score: not completed on shared CPU host; not claimed. Direct arm sampling likewise not completed; arm energy exact-reweighted at ESS 0.123, disclosed.
+Checkpoint sha256 b0c5133a6e3cc9ea8350a89ad08abd5ef8c5c5a3b2945e7f55510601ff8285c2
+Code+checkpoint pinned at 01f03887e161510e51dfa481e94fad2b9d2e2a48 on branch heg2d-113p10-submission.
+Packaged-state parity vs research state_general.py: max |dlog psi| = 0.0, signs equal (16 configs).
+Packaged-state compression B_c worst (16 configs): c=0.14 -18251.77, c=0.5 -5660.64, c=0.85 -406.74. Pass.
+Verifier logpsi-check: n=16, max_abs_dlog_abs 4.55e-13, max_abs_dphase 0.0, pass true (QMBL_CHILD_SANDBOX=0, own code).
