@@ -25,3 +25,4 @@ samples of patunz's state (the three m = 0 coefficients are zero); patunz's own 
 The m = 0 terms are left out because with them the state failed the compression test.
 
 Licence: Apache-2.0 (see LICENSE), as for patunz's code and checkpoint.
+- `states/square_42_P_21_21_30/`: HEG2D/square_42_P_21_21_30 (15 m>=1 three-body coefficients, sha256 ef32fec68aa487d6797b8bd24b10ef4f9d0f4612e1eb37866270b324b488b98b)
