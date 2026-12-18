@@ -1,0 +1,27 @@
+system: "transferred SJB + reciprocal/quarter layer + flat-profile wavelength correction"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_114_P_57_57_10"
+energy_per_site: -0.08527577
+sigma_per_site: 0.00005838
+sigma_method: "chains"
+samples: 1920
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/3bedde16052bdd3060e26800295fe0c5d86a9c92/research/heg2d-rs50/neural/HEG2D-size/submission-114b10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/3bedde16052bdd3060e26800295fe0c5d86a9c92/research/heg2d-rs50/neural/HEG2D-size/submission-114b10/params.npz"
+  checkpoint_sha256: "209ec033fcb747b65b6fe102b4be097f01933e9efa5d97d1114480ee9654e836"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "No target-system fitting: single-source portable transfer to 114 balanced at rs=10; fixed reciprocal/quarter and flat-profile corrections"
+paper: null
+date: "2026-12-18"
