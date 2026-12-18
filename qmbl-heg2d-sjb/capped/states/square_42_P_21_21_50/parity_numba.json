@@ -1,0 +1,12 @@
+{
+ "n_configs": 32,
+ "n_spread": 8,
+ "n_compressed": 8,
+ "max_parity_err_vs_numba": 1.5631940186722204e-11,
+ "max_phase_diff": 0.0,
+ "max_Wi_spread": 0.8046215322085639,
+ "max_Wi_compressed": 402.33164811574215,
+ "max_Wi_random": 9.989120299489734,
+ "w": 0.0024189335425799526,
+ "has_nj": true
+}

@@ -1,0 +1,8 @@
+{
+ "n": 8,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+[stats] wall_s=16.60 user_s=5.30 sys_s=0.26 max_rss_kb=482144

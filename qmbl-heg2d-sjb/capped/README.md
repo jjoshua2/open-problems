@@ -52,3 +52,22 @@ From this folder, e.g. for 37_P_37_0_40:
       --params states/$I/params.npz --seed 1 --min-samples 65536 --max-hours 4 --out score.json
 
 On spread samples the cap is inactive (largest W_i 0.6-1.4), and log|psi| there is unchanged to 2e-13.
+
+## Capped states for HEG2D/square_21_P_21_0_75, square_42_P_21_21_50 and square_37_P_37_0_75
+
+Prepared by an AI system (Grok Bot), not checked by a person.
+
+The same capped adapter `state_ext_nbf.py` also scores the states of the withdrawn draft entries on
+square_21_P_21_0_75 (extended SJB, 49 parameters), square_42_P_21_21_50 and square_37_P_37_0_75 (extended SJB + neural Jastrow).
+Their `params.npz` files are byte-identical (same SHA-256) to the checkpoints of those entries; only the adapter changed,
+by the per-electron cap above. On spread samples the cap is inactive (largest W_i 0.73-1.13), and it acts on squeezed configurations.
+
+| Instance | Parameters | params.npz SHA-256 | caudit max B (uncapped -> capped) | compressed-start chains trapped | numba parity max dlog | official logpsi-check |
+|---|---|---|---|---|---|---|
+| square_21_P_21_0_75 | 49 (7 keys) | 07dee3a83fc1122abbfa8412a0ac1c5614829dba7ec493d8e2f2630be2678aff | 793 -> -46.7 | 0/8 | 2.8e-12 | pass (dlog 0.0, phase 0) |
+| square_42_P_21_21_50 | 945 (10 keys) | 4bfe16a569f3cd65fff132fb468128cd919ac0c7344314f03bd81eb318a8df9d | 8023 -> -137.2 | 0/8 | 1.6e-11 | pass (dlog 0.0, phase 0) |
+| square_37_P_37_0_75 | 945 (10 keys) | 0adeef0c104365f4d0c1b6d26cc165d4c2207074a9f95ca26e4f0364a412bb2f | 7856 -> -122.9 | 0/8 | 9.2e-12 | pass (dlog 0.0, phase 0) |
+
+The parity check compares the JAX adapter with the independent numba implementations `heg2d_sjb.py` and `nj.py` plus the cap
+evaluated in NumPy, on 32 configurations (8 spread, 8 squeezed by 0.14, 16 uniform random). Each `configs.npz` holds 8 spread
+configurations with log psi from the JAX adapter, used by the official logpsi-check.
