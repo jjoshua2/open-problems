@@ -1,9 +1,9 @@
 [heg] HEG2D/square_26_P_13_13_30: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
-[heg] burn-in 2000 moves, step 1.937 bohr, 93.7 s
-[score] E/electron -0.03189368 +- 4.9e-06 Ha, status fail, qualified False
-[stats] wall_s=334.80 user_s=503.43 sys_s=71.27 max_rss_kb=1650492
+[heg] burn-in 2000 moves, step 1.962 bohr, 124.9 s
+[score] E/electron -0.03191286 +- 5.5e-06 Ha, status fail, qualified False
+[stats] wall_s=502.61 user_s=537.06 sys_s=72.94 max_rss_kb=1786296
 
-== official logpsi-check (configs.npz stores this state's own log|psi| on patunz's 16 reference configurations)
+== official logpsi-check (configs.npz stores this state's own log|psi| on the 16 reference configurations)
 {
  "n": 16,
  "max_abs_dlog_abs": 0.0,
@@ -16,23 +16,19 @@
 {
  "n_configs": 64,
  "n_reference": 16,
- "params_sha256": "564287c6d5e09199debacb95c42ffcbc44769803dfd4a20fd6b347181ab9d88e",
+ "params_sha256": "5c43c28e2a4178e0c35836da0c8fa975bc5d3a7b30cbe9375ecc19df82e6b35b",
  "base_params_byte_exact": true,
  "c3_len": 60,
  "c3_nonzero": 45,
+ "cext_len": 45,
+ "cext_nonzero": 15,
  "sum_rule_max_err": 3.552713678800501e-15,
- "max_parity_err_vs_independent_numpy": 1.0672018824209317e-14,
+ "max_parity_err_vs_independent_numpy": 2.612146610125876e-14,
  "max_phase_diff_vs_base": 0.0,
- "max_abs_change_vs_base": 3.541005589485353,
- "jastrow_range": 6.28907781116572
+ "max_abs_change_vs_base": 2.7078383390573593,
+ "jastrow_range": 5.372123351282186
 }
 
-== compression audit
-[    5.9s] ordinary burn done; acc [0.27 0.22 0.18 0.26 0.31 0.32 0.31 0.24] m2 [0.0021 0.001  0.0014 0.002  0.0005 0.0011 0.0052 0.0003] logpsi [79.   78.76 74.64 72.62 78.68 77.79 74.42 78.43]
-[   10.8s] scan: max B -45.21 best-c min B -62.73 at c 0.85 finite True cont 0.0018725477717680405 min dist (rs) at .14 0.12
-[   10.8s] mean B per c [0.0, -53.8, -207.9, -485.3, -920.7, -1211.2, -1295.3, -1390.9, -1626.3, -1863.2, -2212.7, -2691.6, -3305.2]
-[   32.1s] trap: spread m2 0.00165 logpsi 76.74 | compressed m2 [0.0009, 0.0012, 0.0019, 0.0017, 0.0021, 0.0012, 0.0024, 0.0021] logpsi [79.3, 78.1, 78.4, 76.9, 77.3, 76.2, 74.5, 77.0]
-[   54.4s] E_loc/e spread [-0.03172, -0.03174, -0.03232, -0.03178, -0.03175, -0.03195, -0.032, -0.0316] mean -0.031857
-[   54.4s] E_loc/e compressed-start [-0.032, -0.0317, -0.0318, -0.0319, -0.0319, -0.032, -0.0316, -0.0316] pot [-0.0342, -0.0345, -0.0341, -0.035, -0.0333, -0.034, -0.0326, -0.034]
-[   54.4s] V/e spread mean -0.034627 | compressed: V/e mean -0.034 T_grad/e mean 0.0024 E_L mean -0.0318
-[   54.4s] done
+== compression audit (caudit.py)
+max B (c in 0.08..0.85): -39.26; min B at best c 0.85: -65.82; finite True
+trap: spread m2 [0.0017, 0.0016, 0.002, 0.0024, 0.0014, 0.0016, 0.0009, 0.0023] | compressed-start final m2 [0.0012, 0.0017, 0.0012, 0.0019, 0.0013, 0.0017, 0.0014, 0.0014] (0/8 trapped)
