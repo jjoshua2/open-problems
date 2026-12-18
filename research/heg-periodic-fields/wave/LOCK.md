@@ -1,0 +1,9 @@
+# Prediction for four new square cells
+
+At radius 10 use 49 and 81 polarized electrons and 98 balanced electrons. Also test 98 balanced at radius 20. Interpolate the underlying eight base Fourier coefficients in N between the bracketing Muse states of the same spin. At 20 use the 74/20 radial terms and scale the interpolated radius-10 Fourier coefficients by the square root of two. Use 57/10 as the local donor for 49 and 81, 114/10 for 98/10 and 74/20 for 98/20.
+
+From the six older slopes, try a new empirical rule with no target-fitted shell parameter. Predict delta p_m = -p_m sqrt(N rs m)/144 for m in 1,2,4,5,8,9,10,13. The denominator is a rounded empirical normalization. All four new cells are unmeasured at this freeze. The primary prediction is that this fixed rule with reoptimized local terms saves positive energy over reoptimized local alone on at least three cells, and recovers at least 75 percent of the gain of eight free shells on at least three cells by point estimate. Compare with the fitted slope and a constant 0.2 slope. Also try moving the donor shell terms onto the predicted line and compensating the local terms with a kinetic Gram projection, using configurations but no destination energies. This last comparison is exploratory.
+
+Fit with 16 base chains of 256 at 411000. Evaluate on 24 fresh base chains of 512 at 421000. Report paired delete-chain errors, weight concentration and split tests. A negative gain of the free model makes the ratio undefined. These research cells need not be listed instances.
+
+For the 14-electron cubic radius-90 convergence follow-up use a fresh seed 441000, 128 all-particle Gaussian chains, 2000 burn steps, 14 moves between saves and 1536 samples per chain on the sixth-order candidate. Inspect rank-normalized split R-hat for actual local energy and log magnitude against 1.01 and 1.05. No adaptive stopping.
