@@ -1,0 +1,42 @@
+{
+ "instance_id": "TFIsing/chain_8_P_2",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "measurements": [
+  {
+   "seed": 171217,
+   "energy_per_site": -2.127270558785069,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 16384,
+   "wall_s": 21.470758284998738,
+   "state_hash": "8254c1766194d3a3"
+  },
+  {
+   "seed": 171218,
+   "energy_per_site": -2.127270558785069,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 16384,
+   "wall_s": 21.39094927900078,
+   "state_hash": "8254c1766194d3a3"
+  }
+ ],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -2.127270558785069,
+ "sigma_per_site": 0.0,
+ "energy_total": -17.018164470280553,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -2.12661225,
+  "sigma_per_site": null,
+  "method": "Sparse-QITE",
+  "reference": "G\u00f3mez-Lurbe, Ion, Acevedo & Angl\u00e9s-Castillo, Sparse-QITE: Discovering Compact Generators for Quantum Imaginary-Time Evolution via Regularization Methods, arXiv:2610.20791 (2026)"
+ },
+ "gap": -0.00030955750634330124,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true
+}
