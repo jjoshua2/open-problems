@@ -1,30 +1,20 @@
-[heg] HEG2D/square_37_P_37_0_20: all-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
-[heg] burn-in 2000 moves, step 1.2 bohr, 180.5 s
-[score] E/electron -0.04631189 +- 3.9e-06 Ha, status fail, qualified False
-[stats] wall_s=969.60 user_s=709.31 sys_s=205.51 max_rss_kb=3705712
-
-== official logpsi-check (configs.npz stores this state's own log|psi| on 16 reference configurations)
-{"n": 16, "max_abs_dlog_abs": 0.0, "max_abs_dphase": 0.0, "pass": true}
-
-== independent parity
-{
- "n_configs": 64,
- "n_reference": 16,
- "params_sha256": "7ca20195950fc7f52c0c18be72eda31bdefeac6bdcf698c24dbc49105c6ac518",
- "base_params_byte_exact": true,
- "c3_nonzero": 15,
- "cext_nonzero": 45,
- "max_parity_err_vs_independent_numpy": 2.9976021664879227e-14,
- "max_phase_diff_vs_base": 0.0,
- "jastrow_range": 6.4681865193721615
-}
-
-== compression audit
-[    9.4s] ordinary burn done; acc [0.19 0.23 0.27 0.25 0.23 0.24 0.14 0.31] m2 [0.0017 0.0007 0.0008 0.0021 0.0005 0.0003 0.0004 0.0007] logpsi [-65.32 -62.43 -65.52 -68.94 -60.92 -64.31 -61.77 -62.65]
-[   16.9s] scan: max B -73.5 best-c min B -103.31 at c 0.85 finite True cont 0.0026872616513173853 min dist (rs) at .14 0.081
-[   16.9s] mean B per c [0.0, -86.5, -327.2, -777.9, -1557.0, -2345.1, -2839.0, -3398.7, -3954.7, -4300.5, -4725.1, -5247.6, -5875.0]
-[   48.3s] trap: spread m2 0.00116 logpsi -63.8 | compressed m2 [0.0009, 0.0007, 0.0011, 0.001, 0.0005, 0.0014, 0.0009, 0.0014] logpsi [-62.1, -63.6, -65.1, -64.7, -63.7, -65.7, -63.8, -63.1]
-[   71.2s] E_loc/e spread [-0.04649, -0.04629, -0.04639, -0.04631, -0.04654, -0.04624, -0.04626, -0.04656] mean -0.046385
-[   71.2s] E_loc/e compressed-start [-0.0462, -0.0465, -0.0464, -0.0464, -0.0463, -0.0465, -0.0465, -0.0462] pot [-0.0511, -0.0511, -0.0498, -0.0505, -0.0502, -0.0509, -0.0515, -0.0515]
-[   71.2s] V/e spread mean -0.05083 | compressed: V/e mean -0.0508 T_grad/e mean 0.0046 E_L mean -0.0464
-[   71.2s] done
+Prepared by an AI system (Grok Bot), not checked by a person.
+Command: QV_CHUNK=4 op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --seed 171217 --min-samples 4096
+instance_id: HEG2D/square_37_P_37_0_20
+energy_per_site: -0.0463239973916398026
+sigma_per_site: 3.743799827912143e-06
+n_samples: 4096
+status: fail
+qualified: False
+max_split_rhat: 1.124176 (e_loc 1.049736, log|psi| 1.124176)
+ess_bulk: 1744.77, ess_tail: 3521.34, iat: 2.3474
+physics_gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass
+record_energy_per_site: -0.04628265
+margin_uHa_per_e: 41.3474
+z_vs_record: 10.9710
+gain_vs_prev_pr_uHa_per_e: 12.1027
+z_vs_prev_pr: 2.2292
+parity_max_amp_err: 1.421e-13
+caudit_Bmax: -75.6203
+caudit_trapped: 0/8
+checkpoint_sha256: 187db5da8ac96ed9481a2c9abbd6b51a769c1715237fd31fdf319ca92ce439dc
