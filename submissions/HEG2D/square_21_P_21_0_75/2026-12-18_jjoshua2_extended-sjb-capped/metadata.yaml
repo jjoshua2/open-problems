@@ -1,0 +1,27 @@
+system: "Extended Slater-Jastrow-backflow, capped (Grok Bot, cap by ChatGPT Codex)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG2D/square_21_P_21_0_75"
+energy_per_site: -0.013496040740148834
+sigma_per_site: 1.1162621667665292e-06
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-sjb/capped/state_ext_nbf.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/ceb592c3e95a776b70c512b3f20e4aa0903efb81"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/ceb592c3e95a776b70c512b3f20e4aa0903efb81/qmbl-heg2d-sjb/capped/states/square_21_P_21_0_75/params.npz"
+  checkpoint_sha256: "07dee3a83fc1122abbfa8412a0ac1c5614829dba7ec493d8e2f2630be2678aff"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.02
+  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 8 via a wrapper that only splits the evaluation) with 4096 samples, seed 171217 (62 s wall); plus the compression audit and a separate 4096-sample direct VMC check. Original training not counted."
+paper: null
+date: "2026-12-18"

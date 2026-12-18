@@ -1,0 +1,13 @@
+[heg] HEG2D/square_21_P_21_0_75: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 4.35 bohr, 24.3 s
+[score] E/electron -0.01349604 +- 1.1e-06 Ha, status fail, qualified False
+
+# official logpsi-check
+{
+ "n": 8,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+[stats] wall_s=7.11 user_s=3.88 sys_s=0.23 max_rss_kb=432544
