@@ -1,10 +1,15 @@
+"""Original subtraction diagnostic only. Use stable.py for all direct energies."""
 from learn import *
 libn.simulate.argtypes=[I,R,P,P,P,P,I,I,I,I,I,P,P]
 libn.simulate.restype=None
 def weights(item,key='joint'):
     return np.array(json.load(open(dest/f'fit{item}.json'))['models'][key]['c'])
 class Model:
-    def __init__(self,g,v,field=None):
+    def __init__(self,g,v,field=None,fused=False):
+        self.sim=libn.simulate
+        if fused:
+            self.sim=ct.CDLL("./nodes/fused.so").simulate
+            self.sim.argtypes=libn.simulate.argtypes;self.sim.restype=None
         self.g=g;self.v=np.ascontiguousarray(v,dtype=float)
         assert g.n in [14,26] and self.v.shape==(17,)
         if field is None:field=getj(g)
@@ -15,12 +20,12 @@ class Model:
     def __call__(self,x):
         x=np.ascontiguousarray(x,dtype=float).reshape(-1,self.g.n*self.g.d)
         z=np.empty(len(x))
-        libn.simulate(*self.args,-1,0,0,0,len(x),x.ctypes.data,z.ctypes.data)
+        self.sim(*self.args,-1,0,0,0,len(x),x.ctypes.data,z.ctypes.data)
         return z
     def sample(self,seed,chains=64,count=1536):
         x=np.zeros((chains,count,self.g.n*self.g.d))
         t=np.zeros(2)
-        libn.simulate(*self.args,seed,chains,2000,14,count,x.ctypes.data,t.ctypes.data)
+        self.sim(*self.args,seed,chains,2000,14,count,x.ctypes.data,t.ctypes.data)
         return x,t
 def actual(g,x,v):
     t=ref(g,x)

@@ -1,6 +1,6 @@
 """Independent target walk after one amplitude response to moving the nodes."""
+from export import portable as moving
 from stable import *
-from export import portable
 from hashlib import sha256
 def test(item):
     g=Gas(*map(int,item.split('_')))
@@ -27,7 +27,7 @@ def test(item):
     file=dest.parent/f'response-{item}.npz'
     np.savez(file,base=g.p,field=c,node=v)
     p=dict(np.load(file))
-    f=portable.make(dict(model=f'HEG{g.d}D',lattice='sc' if g.d==3 else 'square',params=dict(rs=g.r,N_up=g.u,N_dn=g.u)))
+    f=moving.make(dict(model=f'HEG{g.d}D',lattice='sc' if g.d==3 else 'square',params=dict(rs=g.r,N_up=g.u,N_dn=g.u)))
     ans['sha256']=sha256(file.read_bytes()).hexdigest()
     ref=np.array([f(p,g.r*y)[1] for y in x[:,0]])
     ans['err']=max(abs(ref-l.reshape(h)[:,0]).max(),abs(ref-fn(x[:,0])).max())

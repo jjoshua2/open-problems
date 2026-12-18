@@ -29,8 +29,6 @@ def evaluate(g,x,t,c):
 def audit(g):
     x=samples(g)[:6,0].copy()
     b=g.draw(x=x);z=det(g,x,zero)[:,0]
-    # Switch off Jastrow except the fixed cusp, and instead use the ratio
-    # to the original determinant as the finite-difference observable.
     np.testing.assert_array_equal(z[:,1],b[:,1])
     v=np.random.default_rng(12).normal(size=17)*.003
     v[14:]*=.2
