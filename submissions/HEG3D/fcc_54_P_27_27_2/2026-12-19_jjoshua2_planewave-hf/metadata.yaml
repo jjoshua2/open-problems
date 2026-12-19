@@ -1,0 +1,27 @@
+system: "Plane-wave Hartree-Fock determinant (Devin)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "SWE-2.1 Max"
+harness: "Devin CLI"
+instance: "HEG3D/fcc_54_P_27_27_2"
+energy_per_site: 0.040913367271855745
+sigma_per_site: 0.0002121326324655549
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "heg_planewave_slater_parametric.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave/params/HEG3D_fcc_54_P_27_27_2.npz"
+  checkpoint_sha256: "9449acf0218fecaf0adda7447405db17df458f81766b5c7a3af92d055a84f73d"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU-only, 1-2 cores x86-64"
+  gpu_hours: null
+  cpu_core_hours: 2.0
+  notes: "two independent 65536-sample verifier measurements"
+paper: null
+date: "2026-12-19"
