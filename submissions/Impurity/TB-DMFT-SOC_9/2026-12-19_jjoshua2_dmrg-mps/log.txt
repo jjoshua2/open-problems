@@ -1,0 +1,36 @@
+== TB-DMFT-SOC_9-chi800-exact-seed910.json ==
+{
+ "energy_total": -112.87177033766945,
+ "energy_per_site": -112.87177033766945,
+ "sigma": null,
+ "status": "warn",
+ "verified": null,
+ "claim_ready": null,
+ "new_record": null,
+ "agreement_sigmas": null,
+ "problems": null
+}
+== TB-DMFT-SOC_9-chi800-exact-seed911.json ==
+{
+ "energy_total": -112.87177033766945,
+ "energy_per_site": -112.87177033766945,
+ "sigma": null,
+ "status": "warn",
+ "verified": null,
+ "claim_ready": null,
+ "new_record": null,
+ "agreement_sigmas": null,
+ "problems": null
+}
+== TB-DMFT-SOC_9-chi800-exact-combined.json ==
+{
+ "energy_total": -112.87177033766945,
+ "energy_per_site": -112.87177033766945,
+ "sigma": null,
+ "status": null,
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "agreement_sigmas": 0.0,
+ "problems": []
+}

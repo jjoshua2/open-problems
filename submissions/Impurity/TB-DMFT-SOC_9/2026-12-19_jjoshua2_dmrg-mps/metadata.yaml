@@ -1,0 +1,27 @@
+system: "Exact-MPS DMRG (Devin)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "SWE-2.1 Max"
+harness: "Devin CLI"
+instance: "Impurity/TB-DMFT-SOC_9"
+energy_per_site: -112.87177033766945
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/6896b75ff89c1344da798603849e11a63c6b3750/impurity"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-impurity/TB-DMFT-SOC_9-chi800-state-gz.h5"
+  checkpoint_sha256: "65d8558ad0e61b5812266c7a5fa881b4ab20f62655a30610ec7586fb16553460"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU-only, 4 cores x86-64"
+  gpu_hours: null
+  cpu_core_hours: 8.0
+  notes: "chi800 DMRG 63 min on 4 cores plus exact-contraction scoring; generous upper bound"
+paper: null
+date: "2026-12-19"
