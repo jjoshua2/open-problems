@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + periodic fields + 28-orbit charge & 46-orbit charge-spin-spin bispectrum (Grok Bot & ChatGPT Codex, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot + ChatGPT Codex"
+harness: "Grok Bot"
+instance: "HEG3D/sc_14_P_7_7_70"
+energy_per_site: -0.010736251015512972
+sigma_per_site: 2.8585233758151794e-06
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_70/params.npz"
+  checkpoint_sha256: "896917ecbc47305dbcddadda499636d09fd8dcf5e3c56ad88048f9d2bba8b932"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.32
+  notes: "One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 196-parameter beyond-modes state (base 36 + field 57 + bisp 28 + bisp_css 46; node/node_ext zero)."
+paper: null
+date: "2026-12-19"
