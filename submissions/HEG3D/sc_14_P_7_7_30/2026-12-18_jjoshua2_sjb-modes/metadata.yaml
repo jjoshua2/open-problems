@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + spin, charge and momentum-dependent backflow (modes) correction (ChatGPT Codex & Grok Bot, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "ChatGPT Codex + Grok Bot"
+harness: "Grok Bot"
+instance: "HEG3D/sc_14_P_7_7_30"
+energy_per_site: -0.02298650022910323
+sigma_per_site: 8.47179957536326e-06
+sigma_method: "autocorrelation"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-modes/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/d3c82a7e9926c31d32b1439338414a82b2a98a3f"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-modes/states/sc_14_P_7_7_30/params.npz"
+  checkpoint_sha256: "daa3b64b55fabe7b3d273a40d4a9e79713ee5de3986d060b5516889e69d88fb5"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.43
+  notes: "One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 116-parameter modes state (base 36 + node 23 + field 57). Modes state by ChatGPT Codex from jjoshua2/open-problems branch heg-periodic-fields commit 1ec3a082 (research/heg-periodic-fields/modes/README.md)."
+paper: null
+date: "2026-12-18"
