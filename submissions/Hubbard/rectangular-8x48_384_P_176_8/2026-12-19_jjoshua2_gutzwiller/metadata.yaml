@@ -1,0 +1,27 @@
+system: "Scalar Gutzwiller constant state (Devin)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "SWE-2.1 Max"
+harness: "Devin CLI"
+instance: "Hubbard/rectangular-8x48_384_P_176_8"
+energy_per_site: -0.1989187767444492
+sigma_per_site: 0.0001708197159406085
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "lattice_gutzwiller.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/68555adfa58204176e6b44fda5df8758708e7ae8/hubbard-rect384"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/hubbard-rect384/g2p0.npz"
+  checkpoint_sha256: "92a04de70a19304bc6e83d15ec1a302e742c2108370c57dce5ce614dca70f4bd"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU-only, 2 cores x86-64"
+  gpu_hours: null
+  cpu_core_hours: 2.0
+  notes: "two independent 131072-sample verifier measurements of about half an hour each on a loaded core"
+paper: null
+date: "2026-12-19"

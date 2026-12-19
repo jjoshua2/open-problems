@@ -1,0 +1,39 @@
+== rect384-g2p0-seed601.json ==
+{
+ "energy_per_site": -0.19889474420955774,
+ "sigma_per_site": 0.000252111921710842,
+ "sigma": null,
+ "status": "pass",
+ "verified": null,
+ "claim_ready": null,
+ "first_state_candidate": null,
+ "agreement_sigmas": null,
+ "problems": null,
+ "n_samples": 131072
+}
+== rect384-g2p0-seed602.json ==
+{
+ "energy_per_site": -0.19893917328392985,
+ "sigma_per_site": 0.00023225861783604898,
+ "sigma": null,
+ "status": "pass",
+ "verified": null,
+ "claim_ready": null,
+ "first_state_candidate": null,
+ "agreement_sigmas": null,
+ "problems": null,
+ "n_samples": 131072
+}
+== rect384-g2p0-combined.json ==
+{
+ "energy_per_site": -0.1989187767444492,
+ "sigma_per_site": 0.0001708197159406085,
+ "sigma": null,
+ "status": null,
+ "verified": true,
+ "claim_ready": true,
+ "first_state_candidate": true,
+ "agreement_sigmas": 0.12961045660738316,
+ "problems": [],
+ "n_samples": null
+}
