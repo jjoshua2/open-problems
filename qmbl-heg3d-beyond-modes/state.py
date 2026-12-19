@@ -34,6 +34,31 @@ def _bisp8_geometry(q13, m13):
     arr = np.asarray(all_tri, dtype=np.int32)
     return G8, keys, arr[:, 0], arr[:, 1], arr[:, 2], np.asarray(all_oid, dtype=np.int32), np.asarray(cnts, dtype=np.float64)
 
+def _css6_geometry(q13, m13):
+    """charge-spin-spin bispectrum Re[rho_c(G1) rho_s(G2) rho_s(G3)] over O_h orbits (m_c, min(m_s1,m_s2), max) with n^2 <= 6."""
+    q6 = q13[m13 <= 6]
+    G6 = np.vstack([q6, -q6])
+    g2 = (G6 * G6).sum(1)
+    idx = {tuple(int(t) for t in g): i for i, g in enumerate(G6)}
+    orbs = {}
+    Ng = len(G6)
+    for i in range(Ng):
+        for j in range(Ng):
+            gl = -(G6[i] + G6[j])
+            kl = (int(gl[0]), int(gl[1]), int(gl[2]))
+            if kl not in idx:
+                continue
+            l = idx[kl]
+            if j <= l:
+                orb = (int(g2[i]), min(int(g2[j]), int(g2[l])), max(int(g2[j]), int(g2[l])))
+                orbs.setdefault(orb, []).append((i, j, l))
+    keys = sorted(orbs.keys())
+    tri, oid, cnt = [], [], []
+    for o, kk in enumerate(keys):
+        tri.extend(orbs[kk]); oid.extend([o] * len(orbs[kk])); cnt.append(len(orbs[kk]))
+    arr = np.asarray(tri, dtype=np.int32)
+    return G6, keys, arr[:, 0], arr[:, 1], arr[:, 2], np.asarray(oid, dtype=np.int32), np.asarray(cnt, dtype=np.float64)
+
 def make(instance, xp=np):
     p = instance['params']
     u = int(p['N_up'])
@@ -93,6 +118,14 @@ def make(instance, xp=np):
     for t_idx, oid in enumerate(boid):
         M_orb_np[oid, t_idx] = 1.0 / bcnt[oid]
     M_orb = xp.asarray(M_orb_np)
+    G6c, css_keys, ci_, cj_, cl_, coid, ccnt = _css6_geometry(q, m)
+    freq6c = xp.asarray(k * G6c.T)
+    ci_x, cj_x, cl_x = xp.asarray(ci_), xp.asarray(cj_), xp.asarray(cl_)
+    Mc_np = np.zeros((len(css_keys), len(coid)), dtype=np.float64)
+    for t_idx, oid in enumerate(coid):
+        Mc_np[oid, t_idx] = 1.0 / ccnt[oid]
+    Mc_orb = xp.asarray(Mc_np)
+    n_css = len(css_keys)
 
     def local(delta, w):
         a = 1 - xp.cos(k * delta)
@@ -126,10 +159,21 @@ def make(instance, xp=np):
         vals = r12_re * re[bl_x] - r12_im * im[bl_x]
         return M_orb @ vals
 
+    def css6(pos):
+        ph = pos @ freq6c
+        c, sn_ = xp.cos(ph), xp.sin(ph)
+        rc_re, rc_im = c.sum(0), sn_.sum(0)
+        rs_re = c[:u].sum(0) - c[u:].sum(0)
+        rs_im = sn_[:u].sum(0) - sn_[u:].sum(0)
+        r23_re = rs_re[cj_x] * rs_re[cl_x] - rs_im[cj_x] * rs_im[cl_x]
+        r23_im = rs_re[cj_x] * rs_im[cl_x] + rs_im[cj_x] * rs_re[cl_x]
+        return Mc_orb @ (rc_re[ci_x] * r23_re - rc_im[ci_x] * r23_im)
+
     def single(params, x):
         b, v, c = params['base'], params['field'], params['node']
         c_ext = params['node_ext']
         b_w = params['bisp']
+        css_w = params['bisp_css'] if 'bisp_css' in params else xp.zeros(n_css)
         pos = x.reshape(n, d) / r
         delta = pos[:, None] - pos
         dx = delta - L * xp.round(delta / L)
@@ -193,7 +237,7 @@ def make(instance, xp=np):
         T = (s[:, :, :, None] * s[:, :, None, :] - xp.eye(d) * (s * s).sum(2)[:, :, None, None] / d).reshape(n, n, d * d)
         features = xp.concatenate([g.sum((2, 3)) / 2, contractions(g[:, :, :, :, None] * s),
                                    contractions(g[:, :, :, :, None] * T)], 1)
-        t = v[:32] @ features.reshape(-1) + v[32:32 + len(shells)] @ power + v[44:56] @ spin + b_w @ bisp8(pos) + v[-1]
+        t = v[:32] @ features.reshape(-1) + v[32:32 + len(shells)] @ power + v[44:56] @ spin + b_w @ bisp8(pos) + css_w @ css6(pos) + v[-1]
         cap = 6.0
         return sign, base + t / (1 + (t / cap) ** 6) ** (1 / 6)
     return single
