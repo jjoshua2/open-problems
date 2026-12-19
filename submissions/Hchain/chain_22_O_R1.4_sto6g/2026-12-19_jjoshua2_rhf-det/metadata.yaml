@@ -16,9 +16,12 @@ state:
   kernel: null
   code_url: "https://github.com/jjoshua2/qmbl-artifacts/blob/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/make_rhf_det.py"
   checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1.4_sto6g_rhf.npz"
+  licence: "Apache-2.0"
   checkpoint_sha256: "1d8f3a66f691c0ac141303aaddaaa39d72f5e67f7a5641bc475f66f7299e66d7"
 compute:
-  hours: 0.01
-  cores: 4
-  memory_gb: 1
+  hardware: "CPU-only x86 workstation (32c/98GB, no GPU)"
+  gpu_hours: null
+  cpu_core_hours: 0.05
+  notes: "pyscf RHF converges in seconds; cost figure is production. Verification sampling is verifier-side."
+paper: null
 date: "2026-12-19"
