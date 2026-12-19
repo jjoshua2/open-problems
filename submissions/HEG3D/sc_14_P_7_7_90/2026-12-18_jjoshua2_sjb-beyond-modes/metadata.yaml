@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + modes backflow + higher-shell collective backflow + 28-orbit charge bispectrum (Grok Bot & ChatGPT Codex, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot + ChatGPT Codex"
+harness: "Grok Bot"
+instance: "HEG3D/sc_14_P_7_7_90"
+energy_per_site: -0.008521373985945688
+sigma_per_site: 1.4773606784882888e-06
+sigma_method: "autocorrelation"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/d3c82a7e9926c31d32b1439338414a82b2a98a3f"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_90/params.npz"
+  checkpoint_sha256: "953e13ae8dea5555c91ca6eead9dd04704e5f0889189e273e9d1ace8cc20ba27"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.27
+  notes: "One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 150-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28). Modes state by ChatGPT Codex from jjoshua2/open-problems branch heg-periodic-fields commit 1ec3a082 (research/heg-periodic-fields/modes/README.md)."
+paper: null
+date: "2026-12-18"

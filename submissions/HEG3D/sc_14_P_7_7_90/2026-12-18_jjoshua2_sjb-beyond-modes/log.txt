@@ -1,0 +1,54 @@
+Prepared by an AI system (Grok Bot), not checked by a person.
+Upgrade of PR #65: 150-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28).
+Command: op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --seed 171217 --min-samples 4096 (local-energy evaluation chunked via resumable wrapper)
+instance_id: HEG3D/sc_14_P_7_7_90
+energy_per_site: -0.008521373985945688
+sigma_per_site: 1.4773606784882888e-06
+n_samples: 4096
+seed: 171217
+status: fail
+qualified: False
+max_split_rhat: 1.295432 (e_loc 1.033876, log|psi| 1.295432)
+ess_bulk: 2641.84, ess_tail: 3568.49, iat: 1.5594
+convergence_gates: M = 128; max split R-hat (bulk/folded, e_loc and log|psi|) = 1.2954; ESS bulk 2642, tail 3568, IAT 1.56; sigma max/min over (IAT, blocking, chain means) = 1.21; Geweke z -1.72, halves z -0.79, MSER cut 0.0% (z +0.00); Hill tail index 5.64 (sqrt-n 5.64, 0.1% nan); mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0; high-log|psi| chains 0.180 at +1.55, weight 3.96
+physics_gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass
+previous_pr_energy_per_site: -0.008503965271103139
+gain_vs_previous_pr_uHa_per_e: 17.4087
+z_vs_previous_pr: 6.3367
+record_energy_per_site: -0.00824671
+margin_uHa_per_e: 274.6640
+z_vs_record: 178.5240
+parity_max_amp_err: 1.776e-13
+logpsi_check_max_abs_dlog_abs: 0.0
+compression_audit: scan max B = -11.26 (strictly negative), 0/8 trapped chains, finite = True, continuity at 1e-4 bohr = 1.54e-03, spread E_loc/e = -0.008546 vs compressed-start E_loc/e = -0.008505.
+checkpoint_sha256: 953e13ae8dea5555c91ca6eead9dd04704e5f0889189e273e9d1ace8cc20ba27
+code_commit: d3c82a7e9926c31d32b1439338414a82b2a98a3f (branch qmbl-heg3d-modes-upgrades)
+
+== official score log (seed 171217, 4096 samples) ==
+Fri Dec 18 15:40:34 EST 2026 score start/resume
+[heg] HEG3D/sc_14_P_7_7_90: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 3.0 h; seed 171217
+Fri Dec 18 15:40:57 EST 2026 score start/resume
+[heg] HEG3D/sc_14_P_7_7_90: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 3.0 h; seed 171217
+[heg] burn-in 2000 moves, step 5.331 bohr, 481.2 s
+[heg-ckpt] saved sampled blk 0 (4096 configs, 591.7s)
+[heg-ckpt] eval_e blk 0: saved 256/4096 (638.2s)
+[heg-ckpt] eval_e blk 0: saved 512/4096 (662.1s)
+[heg-ckpt] eval_e blk 0: saved 768/4096 (687.6s)
+[heg-ckpt] eval_e blk 0: saved 1024/4096 (712.7s)
+[heg-ckpt] eval_e blk 0: saved 1280/4096 (738.3s)
+[heg-ckpt] eval_e blk 0: saved 1536/4096 (762.1s)
+[heg-ckpt] eval_e blk 0: saved 1792/4096 (782.4s)
+[heg-ckpt] eval_e blk 0: saved 2048/4096 (803.0s)
+[heg-ckpt] eval_e blk 0: saved 2304/4096 (824.4s)
+[heg-ckpt] eval_e blk 0: saved 2560/4096 (843.9s)
+[heg-ckpt] eval_e blk 0: saved 2816/4096 (865.1s)
+[heg-ckpt] eval_e blk 0: saved 3072/4096 (889.1s)
+[heg-ckpt] eval_e blk 0: saved 3328/4096 (910.4s)
+[heg-ckpt] eval_e blk 0: saved 3584/4096 (931.3s)
+[heg-ckpt] eval_e blk 0: saved 3840/4096 (953.2s)
+[heg-ckpt] eval_e blk 0: saved 4096/4096 (974.2s)
+[heg-ckpt] completed block 1 (4096/4096 samples, 977.4s)
+[score] E/electron -0.00852137 +- 1.5e-06 Ha, status fail, qualified False
+[stats] wall_s=1001.27 user_s=903.79 sys_s=30.31 max_rss_kb=1148284
+Fri Dec 18 15:57:16 EST 2026 exit 0
+Fri Dec 18 15:57:16 EST 2026 SCORE DONE
