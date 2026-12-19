@@ -1,0 +1,10 @@
+== square42-rs0p5-p-combined.json ==
+{
+ "energy_per_site": 0.7096457068208221,
+ "sigma_per_site": 0.001722638472479812,
+ "verified": true,
+ "claim_ready": true,
+ "first_state_candidate": true,
+ "agreement_sigmas": 0.10452745564178974,
+ "problems": []
+}
