@@ -1,0 +1,24 @@
+Prepared by an AI system (Grok Bot), not checked by a person.
+Upgrade of PR #51: 196-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28 + bisp_css 46 [12 low-shell nonzeros]).
+Command: op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --seed 171217 --min-samples 4096 (local-energy evaluation chunked via resumable wrapper)
+instance_id: HEG3D/sc_14_P_7_7_40
+energy_per_site: -0.017827225272245725
+sigma_per_site: 5.458364240889476e-06
+n_samples: 4096
+seed: 171217
+status: fail
+qualified: False
+max_split_rhat: 1.204348 (e_loc 1.029241, log|psi| 1.204348)
+ess_bulk: 3097.35, ess_tail: 3874.46, iat: 1.2650
+physics_gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass
+previous_pr_energy_per_site: -0.017828611230876184
+paired_gain_vs_pr51_unified_uHa_per_e: 8.6789 +- 1.0006 (8.67 sigma, ESS 0.991, 0 sign flips, 4096 samples)
+record_energy_per_site: -0.01774251
+margin_uHa_per_e: 84.7153
+z_vs_record: 15.4377
+parity_max_amp_err: 1.048e-13
+logpsi_check_max_abs_dlog_abs: 0.0
+compression_audit: scan max B = -10.15 (strictly negative), 0/8 trapped chains, finite = True, spread E_loc/e = -0.017801 vs compressed-start E_loc/e = -0.017788.
+uniform_stress_spacing: 0/2048 positive (max -19.19).
+checkpoint_sha256: b8724732e5c92b88d6f43679e9be127ac74e4df1d0433131996437cbe23f8978
+code_commit: bf9afddf8ae4546f84b9b05306a7fc789b2e86bd (branch qmbl-heg3d-beyond-modes-css)
