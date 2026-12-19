@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + explicit O(N^2) 3-body Jastrow, transferred & Joint-SR optimised (Grok Bot, base architecture by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG2D/square_57_P_57_0_5"
+energy_per_site: -0.14360271940366187
+sigma_per_site: 1.6410082136794816e-05
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-classic-transfer/square_57_P_57_0_5/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/qmbl-heg2d-classic-transfer"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_57_P_57_0_5/params.npz"
+  checkpoint_sha256: "262349b4b70de77d54d123561c0e3436a30060a7a958ce16fe40f22539b9ca59"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.01
+  notes: "Same-r_s physical-r transfer from patunz square_21_P_21_0_5.npz + 2 iterations of variance-guarded Fubini-Study Joint SR + one op_verify.py v1.11 4096-sample light score (seed 171217, local-energy chunked via wrapper)."
+paper: null
+date: "2026-12-19"
