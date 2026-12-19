@@ -1,0 +1,27 @@
+system: "transferred patunz Slater-Jastrow-backflow + spin-resolved O(N^2) three-body Jastrow (Grok Bot, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG2D/square_74_P_37_37_5"
+energy_per_site: -0.14886320507687165
+sigma_per_site: 5.2119557620447376e-05
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-74b-transfer-spin3/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/77dc3fa234270556a3f0dc7e85ad70d52961ec36"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/77dc3fa234270556a3f0dc7e85ad70d52961ec36/qmbl-heg2d-74b-transfer-spin3/states/square_74_P_37_37_5/params.npz"
+  checkpoint_sha256: "22003c1368f7964664a407e5b3fc9ca2b223471fb6fea41db57c45e25e4ebec8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2.0
+  notes: "Official light score: resumable chunked wrapper around unmodified op_verify.py v1.11, local-energy chunk 2, 4096 samples (128 chains x 32 steps), seed 171217, 1 core. One wall-guard resume from an atomic checkpoint at 3914/4096 local energies. Plus joint stochastic reconfiguration, an independent direct VMC estimate, compression audit, and independent NumPy parity."
+paper: null
+date: "2026-12-18"

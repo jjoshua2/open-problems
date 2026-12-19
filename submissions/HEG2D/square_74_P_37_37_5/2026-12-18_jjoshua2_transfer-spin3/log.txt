@@ -1,0 +1,84 @@
+== official score log (seed 171217, 4096 samples) ==
+[heg] HEG2D/square_74_P_37_37_5: all-electron Gaussian Metropolis, 128 chains, 74 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg] burn-in 2000 moves, step 0.3003 bohr, 428.0 s
+[heg-ckpt] saved sampled blk 0 (4096 configs, 835.3s)
+[heg-ckpt] eval_e blk 0: saved 256/4096 (924.4s)
+[heg-ckpt] eval_e blk 0: saved 512/4096 (1006.8s)
+[heg-ckpt] eval_e blk 0: saved 768/4096 (1090.8s)
+[heg-ckpt] eval_e blk 0: saved 1024/4096 (1181.4s)
+[heg-ckpt] eval_e blk 0: saved 1280/4096 (1263.4s)
+[heg-ckpt] eval_e blk 0: saved 1536/4096 (1346.1s)
+[heg-ckpt] eval_e blk 0: saved 1792/4096 (1469.5s)
+[heg-ckpt] eval_e blk 0: saved 2048/4096 (1600.1s)
+[heg-ckpt] eval_e blk 0: saved 2304/4096 (1730.1s)
+[heg-ckpt] eval_e blk 0: saved 2560/4096 (1860.9s)
+[heg-ckpt] eval_e blk 0: saved 2816/4096 (1987.3s)
+[heg-ckpt] eval_e blk 0: saved 3072/4096 (2113.5s)
+[heg-ckpt] eval_e blk 0: saved 3328/4096 (2243.1s)
+[heg-ckpt] eval_e blk 0: saved 3584/4096 (2375.6s)
+[heg-ckpt] eval_e blk 0: saved 3840/4096 (2495.0s)
+[heg-ckpt] wall guard 2520.0s in eval_e (3914/4096); exit 75
+[stats] wall_s=2522.52 user_s=6460.83 sys_s=1704.30 max_rss_kb=3040472
+[heg] HEG2D/square_74_P_37_37_5: all-electron Gaussian Metropolis, 128 chains, 74 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
+[heg-ckpt] resumed 0 blocks (0/4096 samples) from /workspace/hubbard/heg/physics5/heg2d_74b/cand_74_5/ckpt/ov
+[heg-ckpt] loaded sampled blk 0 (4096 configs)
+[heg-ckpt] eval_e blk 0: resumed 3914/4096
+[heg-ckpt] eval_e blk 0: saved 4096/4096 (81.5s)
+[heg-ckpt] completed block 1 (4096/4096 samples, 83.1s)
+[score] E/electron -0.14886321 +- 5.2e-05 Ha, status fail, qualified False
+[stats] wall_s=112.39 user_s=244.20 sys_s=81.72 max_rss_kb=2635892
+
+== official score json summary ==
+E/electron -0.14886320507687165 +- 5.2119557620447376e-05
+status fail qualified False stop budget samples 4096 seed 171217
+margin_per_site 0.0015132050768716422 z_vs_record 20.95126917333621 beats_qmbl_bar True
+convergence gates:
+  chains: pass (M = 128)
+  rhat: fail (max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1291)
+  ess: warn (ESS bulk 1750, tail 3214, IAT 2.28)
+  sigma_agreement: pass (sigma max/min over (IAT, blocking, chain means) = 1.11)
+  thermalisation: pass (Geweke z -2.12, halves z -1.51, MSER cut 0.0% (z +0.00))
+  tails: pass (Hill tail index 5.74 (sqrt-n 5.74, 0.1% nan))
+  acceptance: pass (mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0)
+  modes: warn (high-log|psi| chains 0.141 at +1.18, weight 1.5)
+physics gates:
+  madelung: pass (xi -0.0511603263683222 (kappa 0.0524686) vs hf.mjs formula -0.0511603263683222)
+  kinetic_estimators: pass (mean -1/2 (lap + grad^2) log psi 2.68561570 vs mean 1/2 |grad log psi|^2 2.63218586 (difference +5.34e-02 +- 3.17e-02))
+  continuity: pass (largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06))
+  repeat: pass (log|psi| of 8 samples asked again = the sampler's value (tol 1e-08))
+  antisymmetry: pass (log psi after swapping two electrons of the same spin = log psi + i pi (80 pairs))
+  twist: pass (log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k)
+e_rhat 1.054611134373882 logabs_rhat 1.129140495287759
+
+== official logpsi-check (rerun after score) ==
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+== independent pure-NumPy parity (rerun after score) ==
+{"n_configs": 32, "max_abs_logpsi_diff": 8.526512829121202e-14, "sign_match": true, "pass_1e11": true}
+
+== compression audit (caudit.py, earlier run) ==
+[   51.0s] ordinary burn done; acc [0.12 0.24 0.18 0.18 0.19 0.15 0.21 0.19] m2 [0.0006 0.0007 0.0004 0.0001 0.0007 0.0003 0.0008 0.0004] logpsi [187.74 180.03 182.81 189.16 181.52 187.6  176.66 185.62]
+[   73.2s] scan: max B -133.8 best-c min B -172.05 at c 0.85 finite True cont 0.010266121417316754 min dist (rs) at .14 0.031
+[   73.2s] mean B per c [0.0, -153.0, -571.8, -1323.1, -2526.8, -3686.2, -4410.8, -5266.6, -6111.9, -6636.9, -7282.8, -8112.9, -9208.7]
+[  250.4s] trap: spread m2 0.0006 logpsi 187.8 | compressed m2 [0.001, 0.0005, 0.0011, 0.0009, 0.0009, 0.0004, 0.0008, 0.0005] logpsi [182.2, 183.6, 180.2, 183.4, 177.6, 181.7, 181.7, 182.0]
+[  329.4s] E_loc/e spread [-0.1503, -0.1444, -0.15095, -0.14972, -0.14952, -0.14626, -0.1536, -0.14409] mean -0.148604
+[  329.4s] E_loc/e compressed-start [-0.1462, -0.148, -0.1493, -0.1549, -0.1467, -0.1461, -0.1498, -0.1488] pot [-0.1738, -0.1903, -0.1823, -0.1756, -0.179, -0.182, -0.1843, -0.1845]
+[  329.4s] V/e spread mean -0.186377 | compressed: V/e mean -0.1815 T_grad/e mean 0.0356 E_L mean -0.1487
+[  329.4s] done
+caudit exit 0
+
+== compression audit rerun after official score ==
+[   13.7s] ordinary burn done; acc [0.12 0.24 0.18 0.18 0.19 0.15 0.21 0.19] m2 [0.0006 0.0007 0.0004 0.0001 0.0007 0.0003 0.0008 0.0004] logpsi [187.74 180.03 182.81 189.16 181.52 187.6  176.66 185.62]
+[   19.5s] scan: max B -133.8 best-c min B -172.05 at c 0.85 finite True cont 0.010266121417316754 min dist (rs) at .14 0.031
+[   19.5s] mean B per c [0.0, -153.0, -571.8, -1323.1, -2526.8, -3686.2, -4410.8, -5266.6, -6111.9, -6636.9, -7282.8, -8112.9, -9208.7]
+[   60.2s] trap: spread m2 0.0006 logpsi 187.8 | compressed m2 [0.001, 0.0005, 0.0011, 0.0009, 0.0009, 0.0004, 0.0008, 0.0005] logpsi [182.2, 183.6, 180.2, 183.4, 177.6, 181.7, 181.7, 182.0]
+[   78.6s] E_loc/e spread [-0.1503, -0.1444, -0.15095, -0.14972, -0.14952, -0.14626, -0.1536, -0.14409] mean -0.148604
+[   78.6s] E_loc/e compressed-start [-0.1462, -0.148, -0.1493, -0.1549, -0.1467, -0.1461, -0.1498, -0.1488] pot [-0.1738, -0.1903, -0.1823, -0.1756, -0.179, -0.182, -0.1843, -0.1845]
+[   78.6s] V/e spread mean -0.186377 | compressed: V/e mean -0.1815 T_grad/e mean 0.0356 E_L mean -0.1487
+[   78.6s] done
