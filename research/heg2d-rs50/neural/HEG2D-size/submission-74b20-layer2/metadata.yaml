@@ -1,0 +1,27 @@
+system: "tangent density-scaled transferred SJB + reciprocal/quarter layer + flat-profile wavelength correction, identical shadow layer composed twice"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_74_P_37_37_20"
+energy_per_site: -0.04629463
+sigma_per_site: 1.669e-05
+sigma_method: "chains"
+samples: 384
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/048978cdddf2250dfac5bf211c35781b13f07e21/research/heg2d-rs50/neural/HEG2D-size/submission-74b20-layer2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/048978cdddf2250dfac5bf211c35781b13f07e21/research/heg2d-rs50/neural/HEG2D-size/submission-74b20-layer2/params.npz"
+  checkpoint_sha256: "f154f6c82f5182ea21c557ebababe9d1670a67d37aecf127117f5a7d4c986344"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "No target-system fitting: tangent density-scaling (t=2) of 74B rs=10 portable-transfer model; fixed reciprocal/quarter (p=2) and flat-profile corrections; the identical shadow layer is composed twice (nested recover), same checkpoint as PR #57 single-layer entry. Entrant energy from direct MCMC sampling of the composed state (24 chains x 2400 all-electron Metropolis steps, acceptance 0.393, 1440 retained; FD local energies on 384-config subset, chain-block SE). Reweighting cross-check from archived base draws (480 configs, ESS 0.416): -46299.6 +/- 30.1 microHa/e, consistent. Compression B_c packaged max -9863/-3631/-291 at c=0.14/0.5/0.85, pass. Local verifier light score not completed on shared CPU host; not claimed. Prepared as superseding-entry prep; posting held pending owner approval (queue position)."
+paper: null
+date: "2026-12-20"

@@ -1,0 +1,21 @@
+Entrant measurement: -46294.63 +/- 16.69 microHa/electron (direct MCMC, chain-block SE)
+24 chains x 2400 all-electron Metropolis steps on composed (layer2) state,
+sigma 0.0035 frac, acceptance 0.393, burn 600, thin 30, 1440 retained;
+FD local energies (h=1.25e-4 frac) + verifier Ewald on 384-config subset
+(16/chain, two interleaved 192 subsets: -46330.9 / -46258.3).
+Split R-hat 0.976; E_loc std 361.9, median -46296.1, trimmed means
+-46289.7/-46288.2/-46286.7 (1/2/5%); no FD sign flips.
+Single-layer PR #57 claim -46235.67 +/- 23.95; gain ~59 microHa/electron.
+Reweighting cross-check (480 archived base draws, ESS 0.416):
+arm2 -46299.63 +/- 30.05, layer2 gain 44.10 +/- 24.01, consistent.
+Listed classic Tanatar-Ceperley -45845, Kwon-Ceperley-Martin -45840
+microHa/electron; no patunz/modern row; margin ~450 below listed.
+Compression B_c worst packaged state (8 configs): -9863/-3631/-291 at
+c=0.14/0.5/0.85. Pass.
+Parity: packaged JAX vs independent C max |dlog| 6.5e-4 (n=8, sign match).
+Checkpoint sha256 f154f6c82f5182ea21c557ebababe9d1670a67d37aecf127117f5a7d4c986344
+(same checkpoint as PR #57; identical layer composed twice, nested recover).
+Local verifier light score not completed on shared CPU host; not claimed.
+Prepared by Muse at account owner direction as superseding-entry prep;
+posting held pending owner approval (queue position).
+Pinned branch heg2d-74b20-layer2-submission (see metadata URLs).
