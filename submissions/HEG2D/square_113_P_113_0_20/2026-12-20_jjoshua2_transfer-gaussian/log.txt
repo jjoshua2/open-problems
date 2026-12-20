@@ -1,0 +1,16 @@
+Entrant measurement (exact reweighting from base draws, two seeds):
+  seed 1794200, 24x80:  gaussian_fx -46080.87 +/- 49.37 microHa/electron (ESS 0.061, peak 0.039)
+                        base -45923.15 +/- 34.07; rec_fix -46056.15 +/- 43.68 (ESS 0.100)
+  seed 20261220, 24x320: gaussian_fx -46162.84 +/- 39.06 microHa/electron (ESS 0.016, peak 0.068)
+                        base -45986.95 +/- 11.48 (ESS 1.0); rec_fix -46116.38 +/- 33.62 (ESS 0.039);
+                        flat -46153.07 +/- 38.42 (ESS 0.021)
+  pooled gaussian_fx: -46131.28 +/- 30.63 microHa/electron = -0.04613128 +/- 0.00003063 Ha/electron
+Listed: Tanatar-Ceperley 1989 VMC SJ, single row, -5.20139 +/- 0.000565 Ha total
+  = -46030 +/- 5 microHa/electron. No patunz/modern row.
+Margin about 101 microHa/electron (about 3.3 sigma combined).
+Compression B_c worst (packaged state, 24 configs): c=0.14 -25640.33, c=0.5 -8109.94, c=0.85 -627.94. Pass.
+Parity vs research state_general.py: max |dlog psi| = 0.0, signs equal.
+Local verifier light score: not completed on shared CPU host; not claimed.
+Direct arm sampling likewise not completed; arm energy exact-reweighted at low ESS, disclosed.
+Checkpoint sha256 a01aa71d59834bd4d4a677f1db1df40b0369f6d458f98666c36985dfe25dd1cb
+Code+checkpoint pinned at 76ed867214b2f98e207a31353581424a54e87d01 on branch heg2d-113p20-submission.
