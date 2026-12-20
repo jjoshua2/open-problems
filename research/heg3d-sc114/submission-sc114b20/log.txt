@@ -1,7 +1,8 @@
-HEG3D/sc_114_P_57_57_20 entrant -0.03149397 +/- 0.00001955 Ha/e
-margin 104.0 uHa/e vs listed classic SJ -31390 uHa/e (no projected row)
-final sample 32 chains x 40 = 1280 configs, chain-block SE 19.5 uHa/e, naive SE 10.0, E_loc std 356.8 uHa/e, acc 0.232
-compression packaged: worst B 2.604 (pair 113->16 x0.5), cap 29.23, pass True
-parity max|dlog| 5.258e-13; antisymmetry {'0<->1': {'sign_flip': True, 'max_dlog': 2.842170943040401e-14}, '57<->58': {'sign_flip': True, 'max_dlog': 4.263256414560601e-14}}
-params sha256 7787164b27da0bb116c22c8fdeaa2abce666616de4c7954daa37349d50299010
-light score not completed (contended CPU host); disclosed.
+HEG3D/sc_114_P_57_57_20 entrant -0.03152582 +/- 0.00001411 Ha/e (SR+c3 candidate adopted)
+margin 135.8 uHa/e vs listed classic SJ -31390 uHa/e (no projected row)
+pooled base -31518.75 +/- 14.09 uHa/e (final -31493.97+/-19.55, confirm -31545.52+/-20.32; 2x1280 configs)
+paired candidate gain 7.069 +/- 0.852 uHa/e on confirm sample, ESS 0.9982
+compression packaged candidate: worst B 5.228 (pair 85->73 x0.5), cap 28.54, pass True
+parity max|dlog| 5.542e-13; antisymmetry {'0<->1': {'sign_flip': True, 'max_dlog': 2.842170943040401e-14}, '57<->58': {'sign_flip': True, 'max_dlog': 2.842170943040401e-14}}
+params sha256 23d0d846bc0b592c4e80beeda3b7c954fdab9225921865717fffabb2197d9bfc
+light score not completed (contended CPU host); disclosed. Not posted.

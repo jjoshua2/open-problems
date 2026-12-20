@@ -1,42 +1,45 @@
-# HEG3D/sc_114_P_57_57_20: Slater-Jastrow-backflow
+# HEG3D/sc_114_P_57_57_20: Slater-Jastrow-backflow + three-body Jastrow
 
 Prepared by AI systems under the account owner (incl. Muse Spark);
 not checked by a person.
 
-Entrant energy **-0.03149397 +/- 0.00001955 Ha/e**, about **104 uHa/e below**
+Entrant energy **-0.03152582 +/- 0.00001411 Ha/e**, about **136 uHa/e below**
 the listed classic Slater-Jastrow variational row (-0.031390 Ha/e,
-Kwon-Ceperley-Martin; no projected row at this cell). The 16 Kwon sc
-balanced cells (sc66/114/162/246 x rs=1/5/10/20) all carry only classic
-SJ rows; this follows the sc66B rs=20 entry in the same lane.
+Kwon-Ceperley-Martin; no projected row at this cell).
 
 ## State
 
 `state.py:build` (jax), checkpoint `params.npz`: 36-parameter patunz-form
 Slater-Jastrow-backflow (`u_par, u_anti, eta_par, eta_anti`: 8 polynomial
 terms each, 3D Kato cusps u'(0)=1/4 parallel, 1/2 antiparallel; `p`: 4
-G-shell plane-wave Jastrow). Parameters optimized at this cell:
-initialized by absolute-shape transfer from the optimized sc66B rs=20
-state (u/eta polynomials refit at sc114 geometry preserving u(r), eta(r);
-size-scaled transfer was tested and rejected, margin ~0-50), then
-standardized SR and ESS-guarded linear-method rounds with
-best-checkpoint capture. No three-body term.
+G-shell plane-wave Jastrow) plus a 12-parameter three-body Jastrow `c3`
+(spherical-harmonic features l=1..4 x envelope widths 0.55/0.75/0.95 L_C,
+F=-(sum_i|Z_i|^2-sum_ij|T_ij|^2)/N). Base parameters optimized at this
+cell: absolute-shape transfer from optimized sc66B rs=20 state
+(polynomials refit at sc114 geometry; size-scaled transfer tested and
+rejected), standardized SR and ESS-guarded linear-method rounds. The c3
+term and a small joint theta shift come from one joint standardized-SR
+step (shift 0.03) computed on the base final sample.
 
-## Measurement
+## Measurement (pooled, conservative)
 
-Independent final sample: 32 chains x 40 retained
-configurations (collect every 40 sweeps after burn-in), exact local
-energies (analytic gradient/Laplacian kernel, finite-difference
-validated; Ewald alpha-independence verified), chain-block standard
-error. E_loc std ~357 uHa/e.
+Two independent 32-chain x 40 samples of the base state: final sample
+-31494.0 +/- 19.5 uHa/e and a fresh confirm sample
+(seed 20261221) -31545.5 +/- 20.3 uHa/e; inverse-variance
+pooled base -31518.7 +/- 14.1 uHa/e. On the confirm sample the candidate
+gains 7.07 +/- 0.85 uHa/e paired (reweighted, ESS 0.998;
+candidate reweighted mean there -31553.9 +/- 19.8).
+Entrant = pooled base - paired gain = -31525.8 +/- 14.1 uHa/e. Exact local
+energies, chain-block SEs. E_loc std ~355 uHa/e.
 
 ## Checks
 
 - Packaged `state.py` log|psi| parity vs research kernel max |dlog|
-  5.26e-13 on 64 sample configurations; sign flips exactly under
-  same-spin exchange, log|psi| invariant (see `compression_packaged.json`).
+  5.54e-13 on 64 configurations; sign flips exactly under same-spin
+  exchange, log|psi| invariant (see `compression_packaged.json`).
 - Compression screen B = 2 dlog|psi| + log J over global squeezes
   (x0.98/0.9/0.7/0.5) and pair squeezes (x0.5/0.1), re-run on packaged
-  state: pass (worst B 2.604, cap 29.23).
+  candidate state: pass (worst B 5.228, cap 28.54).
 - `configs.npz`: 16 reference configurations with packaged sign/log|psi|
   for `op_verify.py logpsi-check`.
 
