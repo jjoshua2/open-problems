@@ -1,0 +1,27 @@
+system: "transferred SJB + Gaussian wavelength correction + reciprocal/quarter layer"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_57_P_57_0_40"
+energy_per_site: -0.02441726
+sigma_per_site: 0.00000903
+sigma_method: "chains"
+samples: 1920
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/a3862470d2ccbbba16b87a8dc7ee6d98b1d569a6/research/heg2d-rs50/neural/HEG2D-size/submission-57p40"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/a3862470d2ccbbba16b87a8dc7ee6d98b1d569a6/research/heg2d-rs50/neural/HEG2D-size/submission-57p40/params.npz"
+  checkpoint_sha256: "904729b285f204e8da6246b839f123ea3f61c28ba9c9c95cc38e415ffdd1fce9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "Portable size-transfer construction (single 26e rs=30 input, no target fitting) at N=57, rs=40. No target-system fitting. Direct SMC sampling (1920 particles, seed 20261220): -24417.26+/-9.03 uHa/e ancestor-chain block SE, margin ~57 vs listed -24360 (6.3 sigma); confirms exact-reweighted -24416.35+/-15.53 (ESS 0.059). Entrant ~3.2 above FN-GFMC projected row -24420.5 (not the bar). Arm energy also exact-reweighted from 24x80 base draws, ESS 0.059; base state -24354.19+/-6.69 uHa/e (ESS 1.0). Local verifier light score not completed (shared CPU host); disclosed."
+paper: null
+date: "2026-12-20"
