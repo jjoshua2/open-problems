@@ -1,0 +1,80 @@
+Entrant (direct SMC sampling, best honest estimate): -31903.64 +/- 14.13 uHa/e = -0.03190364 +/- 0.00001413 Ha/e, ~51 uHa/e below listed -31852.5 (3.6 sigma). Exact-reweighted estimate -31896.72 +/- 21.32 uHa/e (ESS 0.120) agrees within 6.9 uHa/e; details below.
+
+# HEG2D/square_69_P_69_0_30 — transferred SJB + Gaussian + reciprocal/quarter
+
+Entrant (gaussian_fx arm): -31896.72 +/- 21.32 uHa/e
+= -0.03189672 +/- 0.00002132 Ha/e, ~44 uHa/e below listed classic
+Tanatar-Ceperley VMC SJ variational bar -31852 uHa/e.
+Base state: -31853.70 +/- 9.03 uHa/e (direct, ESS 1.0),
+~1 below bar. Arm exact-reweighted from 24x80 base
+draws, ESS 0.120, peak 0.0295.
+Route: Portable size-transfer construction (single 26e rs=30 input, no target fitting) at N=69, rs=30. No fitting at target N/rs.
+Compression (packaged state, 12 configs; identical state screened on 48 configs in pipeline, parity exact): worst B_c
+-11853.9/-3859.6/-313.1
+at c=0.14/0.5/0.85 — pass. Parity vs state_general max|dlog| 0.00e+00.
+Local verifier light score not completed (shared CPU); disclosed.
+Checkpoint sha256 7aae1f7325c06f5be8409e3a585ba4ba8db59ed2409e17b69ef928f2a82fbf0f. Owner approval obtained before posting.
+
+Pipeline result:
+{
+ "base": {
+  "energy": -31853.701803725486,
+  "se": 9.029346268720351,
+  "ess": 1.0,
+  "peak": 0.0005208333333333333,
+  "mass": 0.041666666666666664
+ },
+ "rec_fix": {
+  "energy": -31889.043611964298,
+  "se": 17.899459679691066,
+  "ess": 0.19759108414354457,
+  "peak": 0.017160760076153504,
+  "mass": 0.0939803832794453
+ },
+ "third": {
+  "energy": -31888.54828608397,
+  "se": 19.96053999688812,
+  "ess": 0.1552911973475799,
+  "peak": 0.025043989958754818,
+  "mass": 0.10602477640979321
+ },
+ "gaussian_fx": {
+  "energy": -31896.723401401337,
+  "se": 21.315919244507082,
+  "ess": 0.12012944618579703,
+  "peak": 0.029547647782358404,
+  "mass": 0.12166809127204961
+ },
+ "flat": {
+  "energy": -31895.174318715253,
+  "se": 21.263002352127774,
+  "ess": 0.13151102684094274,
+  "peak": 0.029996698569174682,
+  "mass": 0.11858188016594404
+ },
+ "gain_gauss_vs_third": 8.175115317368181,
+ "gain_gauss_vs_recfix": 7.67978943703929,
+ "compression": {
+  "0.14": {
+   "max": -11853.90926318863,
+   "mean": -11884.614686580766
+  },
+  "0.5": {
+   "max": -3840.6070380898004,
+   "mean": -3926.4058931723594
+  },
+  "0.85": {
+   "max": -303.5833657124128,
+   "mean": -341.0388333070349
+  }
+ }
+}
+
+Direct-sampling confirmation (2026-12-20): SMC in pre-transport coordinates,
+1920 particles from 24x80 base draws, adaptive lambda bridge (ESS target
+0.75, stages lam 0.279/0.594/0.91/1.000), 3 Metropolis rejuvenation
+steps/stage. Entrant -31903.64 +/- 14.13 uHa/e (ancestor-chain block SE;
+naive particle SE 3.51), margin ~51 uHa/e vs listed -31852.5 (3.6 sigma).
+Agrees with exact-reweighted -31896.72 +/- 21.32 (ESS 0.120) within 6.9.
+E_loc std 153.6, median -31919.0, Hill tail alpha 2.9-5.6, R-hat approx
+1.10 (ancestor chains), unique configs 1916/1920.
