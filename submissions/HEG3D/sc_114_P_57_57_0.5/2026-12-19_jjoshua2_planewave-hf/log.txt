@@ -1,0 +1,13 @@
+analytic Hartree-Fock expectation (deterministic, no sampling):
+{
+ "instance": "HEG3D/sc_114_P_57_57_0.5",
+ "energy_per_site": 3.549203928723629,
+ "kinetic_per_electron": 4.489359936352043,
+ "exchange_per_electron": -0.577155650723438,
+ "xi": -0.7260007138099528,
+ "open_shell": false,
+ "kset_equals_verifier_fermi_sea": true,
+ "logpsi_parity_max_rel": 0.0,
+ "compression_B_max_uniform_configs": {"0.14": -2027.529154121024, "0.5": -538.5330412762388, "0.85": -71.64610958335419},
+ "expected_maintainer_sigma_per_site_estimate": 0.0005839987626597532
+}
