@@ -1,0 +1,40 @@
+tJ/square_64_P_h8_J0.4 T/J variational-basis state — measurement log
+Prepared by an AI system (Muse Spark) under the account owner's direction.
+
+State: psi = R psi_base, R = c0 + c1 t1 + c2 w1 + c3 t2 + c4 tw + c5 w2,
+H = T + W (T hopping, W exchange incl. diagonal), J = 0.4.
+c = [48.81119787701357, 2.305801518280293, 3.175569332860497,
+     0.02720595591988647, 0.03707951649727638, 0.051168599830552566]
+psi_base: Gutzwiller AGP (f_trans + f_af + f_stripe) x C4v hole/spin Jastrow
+x 4 3-body correlators, 226 params, own SR training (800 x 2048, fast
+cached-inverse sampler), base E/site = -0.646685.
+Coefficients fit by generalized eigenproblem on independent fit sample
+(1024 configs ingredients, ridge by chain-parity CV), held fixed after.
+
+Direct measurement (holdout): MCMC from |psi|^2, 256 chains, burn 400,
+80 rounds, thin 32 proposals, seed 20261220, acceptance ~0.50,
+20,480 configs, exact basis ingredients (MAXACT=128=NB, no truncation).
+E/site = -0.6655421561200039, chain-bootstrap SE 125.3 u/site
+(iid SE 108.3 u/site, eloc var 0.983, round-mean lag-1 autocorr 0.225).
+First/second half: -0.665278 / -0.665807.
+Active-bond slots: min 77, median 98, max 120; 56.7% of configs > 96.
+Margin vs PR #61 entrant -0.66336674: +2175.4 u/site, 17.4 sigma vs claim
+point value (PR #61 SE not included).
+Prior independent combined estimate: -0.665466 +- 331 u/site (diff -76).
+
+Bug fix: earlier internal eloc engine truncated active-bond list at
+MAXACT=96 (62% of configs >96 active bonds), biasing prior internal
+eloc-mode measurements high by ~11,000 u/site; MCMC acceptance was exact.
+Fixed engine MAXACT=128; base-eloc identity verified to 2e-14; phi ratios
+vs brute-force Python two-step enumeration max err 2.7e-11;
+t1+w1 and t2+tw+w2 identities vs H/H^2 ratios to 3e-14 / 6e-10;
+exact 4x4: ||T+W-H||=0, basis generalized-eigen min <= p2 min, >= E0.
+
+Packaged state.py parity vs C measurement engine (16 firm-sample configs):
+phi max abs diff 3.41e-10 (rel 2.19e-13), e_diag diff 2.31e-14,
+log|psi| max diff 2.06e-12, sign match exact, repeat diff 0.0,
+single-vs-batch diff 3.55e-15. R range on those configs [0.62, 12.15].
+
+Disclosures: local verifier light score not completed (CPU host);
+entrant energy from direct measurement above. Only PR #61's published
+recipe is cited; no PR #61 parameters or code used.
