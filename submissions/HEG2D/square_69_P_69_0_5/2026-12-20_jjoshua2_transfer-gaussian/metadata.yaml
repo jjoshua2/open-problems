@@ -1,0 +1,27 @@
+system: "transferred SJB + Gaussian wavelength correction + reciprocal/quarter layer"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_69_P_69_0_5"
+energy_per_site: -0.14423677
+sigma_per_site: 0.00019740
+sigma_method: "chains"
+samples: 1920
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f9eaf1c9b6dba37b0afe433fb04bcbfd00934779/research/heg2d-rs50/neural/HEG2D-size/submission-69p5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f9eaf1c9b6dba37b0afe433fb04bcbfd00934779/research/heg2d-rs50/neural/HEG2D-size/submission-69p5/params.npz"
+  checkpoint_sha256: "8403429ccff790677c93f2d8af0fa0ad56d8de1bb551f3333da4425a1b1a0fde"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "Single 26-electron source transferred to 69 polarized at rs=10, tangent density-scaled t=0.5 to rs=5. No target-system fitting. Arm energy exact-reweighted from 24x80 base draws, ESS 0.289; base state -144167.72+/-54.64 uHa/e (ESS 1.0). Local verifier light score not completed (shared CPU host); disclosed."
+paper: null
+date: "2026-12-20"
