@@ -1,0 +1,21 @@
+{
+ "params_sha256": "7787164b27da0bb116c22c8fdeaa2abce666616de4c7954daa37349d50299010",
+ "parity_max_dlog": 5.258016244624741e-13,
+ "antisymmetry": {
+  "0<->1": {
+   "sign_flip": true,
+   "max_dlog": 2.842170943040401e-14
+  },
+  "57<->58": {
+   "sign_flip": true,
+   "max_dlog": 4.263256414560601e-14
+  }
+ },
+ "compression": {
+  "worst_B": 2.603828832907999,
+  "worst_map": "pair 113->16 x0.5",
+  "pass_": true,
+  "fails": [],
+  "cap": 29.2340568985935
+ }
+}

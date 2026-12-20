@@ -1,0 +1,7 @@
+HEG3D/sc_114_P_57_57_20 entrant -0.03149397 +/- 0.00001955 Ha/e
+margin 104.0 uHa/e vs listed classic SJ -31390 uHa/e (no projected row)
+final sample 32 chains x 40 = 1280 configs, chain-block SE 19.5 uHa/e, naive SE 10.0, E_loc std 356.8 uHa/e, acc 0.232
+compression packaged: worst B 2.604 (pair 113->16 x0.5), cap 29.23, pass True
+parity max|dlog| 5.258e-13; antisymmetry {'0<->1': {'sign_flip': True, 'max_dlog': 2.842170943040401e-14}, '57<->58': {'sign_flip': True, 'max_dlog': 4.263256414560601e-14}}
+params sha256 7787164b27da0bb116c22c8fdeaa2abce666616de4c7954daa37349d50299010
+light score not completed (contended CPU host); disclosed.
