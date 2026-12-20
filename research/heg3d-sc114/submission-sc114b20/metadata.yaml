@@ -14,8 +14,8 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/PIN_SHA/research/heg3d-sc114/submission-sc114b20"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/PIN_SHA/research/heg3d-sc114/submission-sc114b20/params.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/d9f93cabb764d4b34b51da550dc1e1b763aba078/research/heg3d-sc114/submission-sc114b20"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/d9f93cabb764d4b34b51da550dc1e1b763aba078/research/heg3d-sc114/submission-sc114b20/params.npz"
   checkpoint_sha256: "7787164b27da0bb116c22c8fdeaa2abce666616de4c7954daa37349d50299010"
   licence: "Apache-2.0"
 compute:
