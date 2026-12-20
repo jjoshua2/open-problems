@@ -1,0 +1,70 @@
+# HEG2D/square_113_P_113_0_5 — transferred SJB + Gaussian + reciprocal/quarter (draft, not posted)
+
+Entrant (gaussian_fx arm): -142929.56 +/- 301.58 uHa/e
+= -0.14292956 +/- 0.00030158 Ha/e, ~780 uHa/e below listed classic
+Tanatar-Ceperley VMC SJ variational bar -142150 uHa/e.
+Base state: -142780.19 +/- 135.28 uHa/e (direct, ESS 1.0),
+~630 below bar. Arm exact-reweighted from 24x80 base
+draws, ESS 0.169, peak 0.0153.
+Route: Tangent density transfer t=0.5 from portable-generated 113P rs=10 model. No fitting at target N/rs.
+Compression (packaged state, 12 configs; pipeline 48-config screen on
+identical state in result.json): worst B_c
+-13310.5/-4313.0/-359.7
+at c=0.14/0.5/0.85 — pass. Parity vs reference build max|dlog| 0.00e+00.
+Local verifier light score not completed (shared CPU); disclosed.
+Checkpoint sha256 32125550bec3a8ebe2c2e1c02fbc863f1660a5e8552c75b98d544192f0d28896. Pin + owner approval required before posting.
+
+Pipeline result:
+{
+ "base": {
+  "energy": -142780.1884249684,
+  "se": 135.28234104500217,
+  "ess": 1.0,
+  "peak": 0.0005208333333333333,
+  "mass": 0.041666666666666664
+ },
+ "rec_fix": {
+  "energy": -142829.0934576553,
+  "se": 307.3461302888075,
+  "ess": 0.19508947862266454,
+  "peak": 0.013404522821649412,
+  "mass": 0.11365725044731098
+ },
+ "third": {
+  "energy": -142879.0131310834,
+  "se": 304.7470692713923,
+  "ess": 0.1789931617992855,
+  "peak": 0.015097735575291257,
+  "mass": 0.11950201933653487
+ },
+ "gaussian_fx": {
+  "energy": -142929.55588105693,
+  "se": 301.58051518979687,
+  "ess": 0.16897611400360996,
+  "peak": 0.015329689861653487,
+  "mass": 0.11831570852737296
+ },
+ "flat": {
+  "energy": -142901.77800999273,
+  "se": 303.7415960202733,
+  "ess": 0.1762717017710551,
+  "peak": 0.014765889596066922,
+  "mass": 0.11892163579973228
+ },
+ "gain_gauss_vs_third": 50.542749973537866,
+ "gain_gauss_vs_recfix": 100.4624234016228,
+ "compression": {
+  "0.14": {
+   "max": -13284.666791806885,
+   "mean": -13336.417691172328
+  },
+  "0.5": {
+   "max": -4256.555980956027,
+   "mean": -4368.804304891341
+  },
+  "0.85": {
+   "max": -334.2751560184006,
+   "mean": -388.20599494043637
+  }
+ }
+}
