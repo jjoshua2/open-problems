@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow (36-param patunz form)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG3D/sc_66_P_33_33_10"
+energy_per_site: -0.05323310
+sigma_per_site: 0.00005364
+sigma_method: "chains"
+samples: 3600
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "PIN_PENDING"
+  checkpoint_url: "PIN_PENDING"
+  checkpoint_sha256: "95a856e7b577b168933be7ddf3cf37c5af8870542d3d497d6e7259bafb1e3b81"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 4.0
+  notes: "Base 36-param patunz-form SJB optimized at this cell (density-rescaled sc66 rs=20 init, SR + ESS-guarded linear-method rounds). No three-body term (c3=0; c3 stage timed out). Entrant from independent final sample 24 chains x 150, exact local energies, chain-block SE. Margin is small vs chain SE; optimization not fully converged (fitting-sample rounds reached margin ~110-365 with large bounce). Compression screen pass (worst B 3.500). Local verifier light score not completed; disclosed. DRAFT - not post-ready without further optimization/sampling."
+paper: null
+date: "2026-12-20"

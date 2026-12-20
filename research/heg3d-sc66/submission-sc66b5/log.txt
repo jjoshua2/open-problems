@@ -1,0 +1,17 @@
+{
+ "arm": "rs5",
+ "c3": null,
+ "E_uHa": -76487.35162174822,
+ "se_chain_uHa": 98.35738835132557,
+ "se_naive_uHa": 53.957365868387654,
+ "margin_uHa": 657.3516217482247,
+ "eloc_std_uHa": 3237.441952103259,
+ "compression": {
+  "worst_B": 3.8941874122407314,
+  "worst_map": "pair 49->42 x0.5",
+  "pass_": true,
+  "fails": []
+ },
+ "acc": 0.5135333333333346,
+ "n_samples": 3600
+}
