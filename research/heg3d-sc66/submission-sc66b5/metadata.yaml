@@ -14,8 +14,8 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "PIN_PENDING"
-  checkpoint_url: "PIN_PENDING"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b0a32c047167fc325125ce7e9c1fb0ba4e54d977/research/heg3d-sc66/submission-sc66b5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b0a32c047167fc325125ce7e9c1fb0ba4e54d977/research/heg3d-sc66/submission-sc66b5/params.npz"
   checkpoint_sha256: "7f77725c93c16d39963fd6b360d78e36bad17284c3b959fbb88a78024905ad7d"
   licence: "Apache-2.0"
 compute:
