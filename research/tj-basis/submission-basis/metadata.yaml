@@ -1,0 +1,27 @@
+system: "Gutzwiller-projected AGP + AF/stripe + 2-body/3-body Jastrow base with T/J variational basis {psi, T psi, W psi, T^2 psi, (TW+WT) psi, W^2 psi}"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "tJ/square_64_P_h8_J0.4"
+energy_per_site: -0.6655421561200039
+sigma_per_site: 0.00012527713612728363
+sigma_method: "chains"
+samples: 20480
+state:
+  framework: "flax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/de8884941d076ee2cffee8778d68d5a9dae574af/research/tj-basis/submission-basis"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/de8884941d076ee2cffee8778d68d5a9dae574af/research/tj-basis/submission-basis/state.msgpack"
+  checkpoint_sha256: "cb77f9ca7112dffa4f4e1a0a0e4c2a5c4f20b75878794f35f17b44b15075bef2"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 2.0
+  notes: "Own 226-param AGP+Jastrow base SR-trained (800 steps x 2048 samples, fast cached-inverse sampler, base -0.646685/site); T/J basis coefficients fit by generalized eigenproblem on independent fit sample, held fixed. Entrant direct MCMC from |psi|^2: 256 chains, burn 400, 80 rounds thin 32, seed 20261220, 20480 configs, exact ingredients, chain-bootstrap SE. Margin +2175 u/site vs PR #61 entrant -0.66336674 (17.4 sigma vs claim point value). Only PR #61 published recipe cited; no PR #61 parameters/code used. Bug fix disclosed: earlier internal eloc engine truncated active-bond list at 96/128, biasing prior internal readouts high ~11000 u/site; fixed engine MAXACT=128 used for all reported numbers. Packaged phi parity rel 2.2e-13, log|psi| diff 2.1e-12 vs C engine. Local verifier light score not completed; disclosed. Pinned branch tj-basis-submission. ai_model/harness registration included in PR if not merged."
+paper: null
+date: "2026-12-20"
