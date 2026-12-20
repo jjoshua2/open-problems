@@ -1,0 +1,27 @@
+system: "transferred SJB + reciprocal/quarter layer + flat-profile wavelength correction"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_114_P_57_57_5"
+energy_per_site: -0.14846654
+sigma_per_site: 0.00029806
+sigma_method: "chains"
+samples: 1920
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/09758985f267f6a32ad7aebe502720c79f0abe02/research/heg2d-rs50/neural/HEG2D-size/submission-114b5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/09758985f267f6a32ad7aebe502720c79f0abe02/research/heg2d-rs50/neural/HEG2D-size/submission-114b5/params.npz"
+  checkpoint_sha256: "00ef7a40f6c5fa5db0054ea2639cc8de957deb5c2bd4eeca3915a92374c83299"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "Tangent density transfer t=0.5 from portable-generated 114B rs=10 model. No target-system fitting. Arm (flat) energy exact-reweighted from 24x80 base draws, ESS 0.117; base state -148402.60+/-112.85 uHa/e (ESS 1.0). Local verifier light score not completed (shared CPU host); disclosed."
+paper: null
+date: "2026-12-20"
