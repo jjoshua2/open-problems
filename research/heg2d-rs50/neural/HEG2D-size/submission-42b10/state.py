@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-"""42 balanced electrons, rs=10: transferred SJB + reciprocal/quarter layer (no Gaussian term; measured state)."""
+"""42 balanced electrons, rs=10: transferred SJB + reciprocal/quarter layer + Gaussian wavelength correction."""
 import numpy as np
 import jax
 import jax.numpy as jnp
@@ -194,6 +194,20 @@ def build(instance):
     modes = np.array([(a, b) for a in range(8) for b in range(-7, 8) if a or b > 0])
     hn = np.linalg.norm(modes, axis=1)
     weights = jnp.asarray(erfc_np(np.pi * hn / 3.5) / hn)
+    # Gaussian wavelength correction (f=x profile, -W sign; paired-scan selected), wave_state.py builder as in 37P/10
+    s_ = t * (1 + rs / 20)
+    v = np.array([(a, b) for a in range(33) for b in range(-32, 33) if a or b > 0], dtype=float)
+    gnorm = 2 * np.pi * np.linalg.norm(v, axis=1) / L
+    xx = (gnorm * rs) ** 2 / 4
+    wgt = -s_ * 2 * np.pi / (L * L * gnorm) * erfc_np(2 * np.sqrt(t) * gnorm) * np.exp(-xx) * xx
+    keep = np.abs(wgt) > 2.e-17
+    v, wgt = jnp.asarray(v[keep]), jnp.asarray(wgt[keep])
+    def log_change(q):  # q fractional (n,2)
+        z = q[i] - q[k]
+        d = L * jnp.linalg.norm(z - jnp.round(z), axis=1)
+        W = s_ * jnp.sum((erf(d / (4 * jnp.sqrt(s_))) - erf(d / (4 * jnp.sqrt(t)))) / d)  # -W: sign selected by paired covariance scan 2026-12-18 (W alone worsened both states)
+        phase = 2 * jnp.pi * q @ v.T
+        return 0.5 * (W + wgt @ (jnp.cos(phase).sum(0) ** 2 + jnp.sin(phase).sum(0) ** 2 - n))
     def radial(x):  # quarter radial, gamma=1/3 polarized; x bohr batch
         z = x.reshape(-1, n, 2)
         d = L / np.pi * jnp.linalg.norm(jnp.sin(np.pi * (z[:, i] - z[:, k]) / L), axis=-1)
@@ -232,6 +246,6 @@ def build(instance):
     def apply(params, y):
         x = jax.vmap(recover)(y / L)
         sign, l = base(params, x * L)
-        l = l - radial(x * L) + jax.vmap(amplitude)(x) + radial(y)
+        l = l + jax.vmap(lambda q: log_change(q.reshape(n, 2)))(x) - radial(x * L) + jax.vmap(amplitude)(x) + radial(y)
         return sign, l
     return apply
