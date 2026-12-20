@@ -1,0 +1,27 @@
+system: "transferred SJB + reciprocal/quarter layer + flat-profile wavelength correction, identical shadow layer composed twice"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_74_P_37_37_30"
+energy_per_site: -0.0318735
+sigma_per_site: 8.6e-06
+sigma_method: "chains"
+samples: 192
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/156a5c4fec25a8f761d494622b182515557af410/research/heg2d-rs50/neural/HEG2D-size/submission-74b30-layer2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/156a5c4fec25a8f761d494622b182515557af410/research/heg2d-rs50/neural/HEG2D-size/submission-74b30-layer2/params.npz"
+  checkpoint_sha256: "3870ba737365208a5a76f3734e15b4a98ee985a3bfbf96c2453375498efb7eee"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "No target-system fitting: portable single-source transfer generated at rs=30; fixed reciprocal/quarter and flat-profile corrections; the identical shadow layer is composed twice (nested recover). Entrant energy from direct MCMC sampling of the composed state (24 chains x 2400 all-electron steps, acceptance 0.380, 1440 retained; FD local energies on 192-config subset, chain-block SE). Reweighting cross-check from single-layer SMC samples (ESS 0.688): -31879.9 +/- 9.4 microHa/e, consistent. Compression B_c packaged max -12070/-4596/-383 at c=0.14/0.5/0.85, pass. Local verifier light score not completed on shared CPU host; not claimed. Posted with owner approval."
+paper: null
+date: "2026-12-20"
