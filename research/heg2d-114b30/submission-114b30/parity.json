@@ -1,0 +1,6 @@
+{
+ "parity_max_abs_dlog": 0.0,
+ "sign_match": true,
+ "n_configs": 4,
+ "reference": "state_balanced.py build (qmbl-ladder-next/114b30)"
+}
