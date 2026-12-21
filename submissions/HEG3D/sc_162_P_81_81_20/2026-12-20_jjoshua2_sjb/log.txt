@@ -1,0 +1,9 @@
+HEG3D/sc_162_P_81_81_20 entrant -0.03151414 +/- 0.00001775 Ha/e (SR+c3 candidate adopted)
+margin 164.1 uHa/e vs listed classic SJ -31350 uHa/e (no projected row)
+pooled base -31510.22 +/- 17.70 uHa/e (final -31514.97+/-31.71 32x20, firm -31508.08+/-21.33 48x30 seeds 20261223/24; 2080 configs)
+config-weighted base mean -31510.20 uHa/e (sanity)
+paired c3 gain 3.916 +/- 1.289 uHa/e on firm subset, ESS 0.9963, adopted
+compression packaged: worst B 2.834 (pair 161->23 x0.5), cap 28.54, pass True
+parity max|dlog| 1.222e-12; antisymmetry {'0<->1': {'sign_flip': True, 'max_dlog': 5.684341886080802e-14}, '81<->82': {'sign_flip': True, 'max_dlog': 2.842170943040401e-14}}
+params sha256 9b2372db4e0a882515c0628000938261d541991ad6ef65f5fed30470c003f652
+light score not completed (contended CPU host); disclosed. Owner approval obtained before posting.

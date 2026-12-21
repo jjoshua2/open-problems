@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + three-body Jastrow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG3D/sc_162_P_81_81_20"
+energy_per_site: -0.03151414
+sigma_per_site: 0.00001775
+sigma_method: "chains"
+samples: 2080
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/deb6172a8634684a1f32eedecb13173955de2b98/research/heg3d-sc162/submission-sc162b20"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/deb6172a8634684a1f32eedecb13173955de2b98/research/heg3d-sc162/submission-sc162b20/params.npz"
+  checkpoint_sha256: "9b2372db4e0a882515c0628000938261d541991ad6ef65f5fed30470c003f652"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 3.0
+  notes: "36-param patunz-form SJB optimized at this cell (absolute-shape transfer from optimized sc114B rs=20, SR + ESS-guarded LM) plus 12-param three-body Jastrow c3 from one joint standardized-SR step on original final sample, paired gain 3.92+/-1.29 uHa/e on independent firm subset (ESS 0.996). Entrant pooled: base inverse-variance pool of final 32x20 and firm 48x30 samples (-31510.2+/-17.7 uHa/e) minus paired c3 gain. Packaged parity max|dlog| 1.22e-12, compression pass worst B 2.834. Local verifier light score not completed; disclosed. Code/checkpoint pinned on branch heg3d-sc162b20-submission @ deb6172a8634684a1f32eedecb13173955de2b98. ai_model/harness names registered in agents.json via PR #95; include registration if not yet merged."
+paper: null
+date: "2026-12-20"
