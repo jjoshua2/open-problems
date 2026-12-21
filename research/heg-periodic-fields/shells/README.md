@@ -30,7 +30,7 @@ $$
 \frac{D_1}{D_0}=\frac{|\sum_j e_j|^2-z}{z(z-1)} .
 $$
 
-If the vector sum vanishes, $D_1+D_0/(z-1)=0$. Its first variation also vanishes. The variation of the squared vector sum is zero. The two radial variations are $-3(z-2)w^2\sum_j\delta w_j$ and $3(z-1)(z-2)w^2\sum_j\delta w_j$. For six neighbors this predicts 1/5. A nonzero angular imbalance with squared sum one would give a **value ratio** of 1/6 for six equal weights. There is no such constraint on the walks.
+If the vector sum vanishes, $D_1+D_0/(z-1)=0$. Its first variation also vanishes. The variation of the squared vector sum is zero. The two radial variations are $-3(z-2)w^2\sum_j\delta w_j$ and $3(z-1)(z-2)w^2\sum_j\delta w_j$. For six neighbors this predicts 1/5. A nonzero angular imbalance with squared sum one would give a **static cancellation coefficient** of 1/6 for six equal weights. There is no such constraint on the walks.
 
 ### 2. What survives when all first derivatives vanish?
 
@@ -81,7 +81,7 @@ $$
  \beta_E=\frac{t_0}{t_1}=-\frac{M_{01}}{M_{00}}-\frac{b_0}{M_{00}t_1}.
 $$
 
-The first term measures curvature coupling. The second measures the remaining radial energy gradient. At 74/30 on the local parent these are **.142796 + .021281 = .164077 ± .002441**. They are correlated. The ratio is 1.06 SE from 1/6. Fitting 1/6 instead of a free ratio changed the held-out gain by −.002 ± .028. Fixing 1/5 lost 1.50 ± .39. The multipliers used for final scoring are positive nonlinear continuations, so the stationary equation supplies a direction for them.
+The first term measures curvature coupling. The second measures the remaining radial energy gradient. At 74/30 on the local parent these are **.142796 + .021281 = .164077 ± .002441**. They are correlated. The ratio is 1.06 SE from 1/6. Fitting 1/6 instead of a free ratio changed the held-out gain by −.002 ± .028. Fixing 1/5 lost 1.50 ± .39. The multipliers used for final scoring are positive nonlinear continuations, so the stationary equation supplies a direction for them. For $v=t^TF$, the reweighting factor is $W=e^{2\ell(v)}$ and the quantity averaged with that weight is $E+2\ell'(v)c^Tt+\ell'(v)^2 K|\nabla v|^2$. On walks with a previous log multiplier, use the log difference and its full gradient in this expression. Omitting the cross term biases the comparison.
 
 [Leave-one-training-chain-out ratios](data/response.json) show the dependence on the parent. At 26, 42 and 74 electrons at $r_s=20$ they are .1713 ± .0124, .1688 ± .0073 and .1680 ± .0126. At 42/30 the ratio is .1422 ± .0041. At 74/30 before the local correction it is .1416 ± .0025. In 3D after fitting TCS the dipole coefficient is near zero and its ratio is ill-conditioned. Fit both coefficients directly. A cheap approximation $t=-G^{-1}b$ gives .16263 on 74/30. The full two-dimensional matrix solve needs only a few additional moments.
 

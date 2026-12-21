@@ -7,8 +7,6 @@ s=s.replace('sign=e.tag=(field%2&&','sign=((field%2||field>=4)&&').replace('?-1.
 assert 'e.tag=field' in s
 s=src('modes/dress.cpp').replace('NP=23','NP=29').replace('  c=trial;','  c=trial;\n'+s)
 (path/'tensor.cpp').write_text(s)
-s=src('order/flow.py').replace('range(2)','range(3)').replace('q*eta[:,:,None]','q if h==2 else q*eta[:,:,None]').replace('params[2*idx+h]','params[4+idx if h==2 else 2*idx+h]')
-(path/'fields.py').write_text(s)
 for name in ('tensor','moments'):
     if (path/(name+'.cpp')).exists():
         subprocess.run(['g++','-I.','-std=c++17','-march=native','-O3','-fopenmp','-fPIC','-shared','-fno-math-errno',str(path/(name+'.cpp')),'-o',str(path/(name+'.so'))],check=True)
