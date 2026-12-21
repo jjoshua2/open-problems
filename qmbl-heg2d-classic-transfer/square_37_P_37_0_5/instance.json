@@ -1,0 +1,167 @@
+{
+  "model": "HEG2D",
+  "lattice": "square",
+  "n_sites": 37,
+  "boundary": "P",
+  "params": {
+    "N_up": 37,
+    "N_dn": 0,
+    "rs": 5,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG2D/square_37_P_37_0_5",
+  "rows": [
+    {
+      "energy": -5.31801,
+      "sigma": 0.00148,
+      "energy_variance": null,
+      "dof": 37,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "NCT",
+      "method_detail": "normalizing-flow backflow on a plane-wave determinant",
+      "method_as_published": "Neural canonical transformation (ground state)",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "H. Xie, L. Zhang & L. Wang, m* of two-dimensional electron gas: a neural canonical transformation study, SciPost Phys. 14, 154 (2023), arXiv:2201.03156, doi:10.21468/SciPostPhys.14.6.154",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2201.03156 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.28746(8)",
+        "note": "Fig. 2(b) caption (value read from caption text; the figure curve is not a table); sources/2201.03156.txt line 266; printed in Ry per electron; version read: arXiv text; SciPost copy not read | Rydberg ('We set the energy unit to be Rydberg'), converted × 1/2; N electrons in a two-dimensional periodic box of length L (square cell), spin polarized; Printed in the source (arXiv:2201.03156, sources/2201.03156.txt): 'We set the energy unit to be Rydberg' (line 140); the Fig. 2(b) caption gives the converged result -0.28746(8) and the variational Monte Carlo result -0.2863(1) of Ref. [41] (lines 265-267), Tanatar & Ceperley, Phys. Rev. B 39, 5005, Table II, N = 37, rs = 5 (qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt line 216), who state that 'an electron must also interact with all of its own images' (lines 201-203). Difference of the two printed numbers: -0.28746 - (-0.2863) = -0.00116 Ry.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2201.03156v2 PDF, pypdf layout and plain modes; SciPost Phys. 14, 154 not read (scipost.org answers with an Anubis proof-of-work bot check, not bypassed); Tanatar & Ceperley, PRB 39, 5005 (1989) publisher PDF read for the convention; second independent reading",
+          "location": "Fig. 2(b) caption, p. 5, and Sec. 2 text p. 5 ('in the zero-temperature limit, p(K) is nonzero only for ... the closed-shell non-interacting ground state ... reduces to the usual ground-state variational Monte Carlo method')",
+          "reported_as": "−0.28746(8) (Ry per particle; 'We set the energy unit to be Rydberg')",
+          "conversion": "−0.28746 / 2 × 37 = −5.31801 Ha; sigma 0.00008 / 2 × 37 = 0.00148",
+          "note": "Record row. Eq. (2) in Ry with Ewald sum and 'const.' = neutralizing-background energy; spin polarized ('Unless otherwise specified, we will focus on the spin-polarized case'); square periodic box, k = 2πn/L, closed-shell K0 at N = 37 -> Gamma (inferred: twist averaging, 2x2 Monkhorst-Pack, is introduced only for the finite-T effective-mass runs, Appendix C). Madelung convention settled indirectly: the caption compares with Tanatar & Ceperley's N = 37 polarized rs = 5 VMC −0.2863(1) Ry (PRB 39, 5005, Table II, read here; that paper includes each electron's interaction with its own images), 1.2 mRy above. The Madelung term is printed: Eq. (2) 'const.' 'refers to the energy due to the neutralizing background' (lines 145-149) and 'We use Ewald summation' (line 216). T = 0 VMC of the NCT state -> variational. What the (8) is (final-state evaluation vs average over late training iterations, Fig. 2(b) is a training curve) is not stated (C7). Own computation. Only row on the instance; Tanatar-Ceperley's N = 37 number is not stored (listed in the report).",
+          "source_entry": "SP6-heg3d-heg2d-hubbard#147"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check: -0.14373 Ha per electron is 0.0118 Ha below QMBL's HF energy -0.1319137.",
+            "Printed in the source (arXiv:2201.03156, sources/2201.03156.txt): 'We set the energy unit to be Rydberg' (line 140); the Fig. 2(b) caption gives the converged result -0.28746(8) and the variational Monte Carlo result -0.2863(1) of Ref. [41] (lines 265-267), Tanatar & Ceperley, Phys. Rev. B 39, 5005, Table II, N = 37, rs = 5 (qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt line 216), who state that 'an electron must also interact with all of its own images' (lines 201-203). Difference of the two printed numbers: -0.28746 - (-0.2863) = -0.00116 Ry."
+          ],
+          "reported_as": "−0.28746(8)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 223",
+          "from": "Fig. 2(b) caption (value read from caption text; the figure curve is not a table); sources/2201.03156.txt line 266; printed in Ry per electron; version read: arXiv text; SciPost copy not read | Rydberg ('We set the energy unit to be Rydberg'), converted × 1/2; N electrons in a two-dimensional periodic box of length L (square cell), spin polarized; QMBL's HF check: -0.14373 Ha per electron is 0.0118 Ha below QMBL's HF energy -0.1319137.",
+          "to": "Fig. 2(b) caption (value read from caption text; the figure curve is not a table); sources/2201.03156.txt line 266; printed in Ry per electron; version read: arXiv text; SciPost copy not read | Rydberg ('We set the energy unit to be Rydberg'), converted × 1/2; N electrons in a two-dimensional periodic box of length L (square cell), spin polarized; Printed in the source (arXiv:2201.03156, sources/2201.03156.txt): 'We set the energy unit to be Rydberg' (line 140); the Fig. 2(b) caption gives the converged result -0.28746(8) and the variational Monte Carlo result -0.2863(1) of Ref. [41] (lines 265-267), Tanatar & Ceperley, Phys. Rev. B 39, 5005, Table II, N = 37, rs = 5 (qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt line 216), who state that 'an electron must also interact with all of its own images' (lines 201-203). Difference of the two printed numbers: -0.28746 - (-0.2863) = -0.00116 Ry."
+        },
+        {
+          "field": "verified.second_read.note",
+          "edit": [
+            " −0.14373 Ha/e is 0.0118 Ha/e below QMBL's HF −0.1319137.",
+            " The Madelung term is printed: Eq. (2) 'const.' 'refers to the energy due to the neutralizing background' (lines 145-149) and 'We use Ewald summation' (line 216)."
+          ],
+          "location": "sources/2201.03156.txt lines 145-149, 216",
+          "version_read": "sources/2201.03156.txt",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2201.03156 1",
+          "from": "Record row. Eq. (2) in Ry with Ewald sum and 'const.' = neutralizing-background energy; spin polarized ('Unless otherwise specified, we will focus on the spin-polarized case'); square periodic box, k = 2πn/L, closed-shell K0 at N = 37 -> Gamma (inferred: twist averaging, 2x2 Monkhorst-Pack, is introduced only for the finite-T effective-mass runs, Appendix C). Madelung convention settled indirectly: the caption compares with Tanatar & Ceperley's N = 37 polarized rs = 5 VMC −0.2863(1) Ry (PRB 39, 5005, Table II, read here; that paper includes each electron's interaction with its own images), 1.2 mRy above; a convention without the Madelung term would differ by xi/2 = 0.072 Ry. −0.14373 Ha/e is 0.0118 Ha/e below QMBL's HF −0.1319137. T = 0 VMC of the NCT state -> variational. What the (8) is (final-state evaluation vs average over late training iterations, Fig. 2(b) is a training curve) is not stated (C7). Own computation. Only row on the instance; Tanatar-Ceperley's N = 37 number is not stored (listed in the report).",
+          "to": "Record row. Eq. (2) in Ry with Ewald sum and 'const.' = neutralizing-background energy; spin polarized ('Unless otherwise specified, we will focus on the spin-polarized case'); square periodic box, k = 2πn/L, closed-shell K0 at N = 37 -> Gamma (inferred: twist averaging, 2x2 Monkhorst-Pack, is introduced only for the finite-T effective-mass runs, Appendix C). Madelung convention settled indirectly: the caption compares with Tanatar & Ceperley's N = 37 polarized rs = 5 VMC −0.2863(1) Ry (PRB 39, 5005, Table II, read here; that paper includes each electron's interaction with its own images), 1.2 mRy above; a convention without the Madelung term would differ by xi/2 = 0.072 Ry. The Madelung term is printed: Eq. (2) 'const.' 'refers to the energy due to the neutralizing background' (lines 145-149) and 'We use Ewald summation' (line 216). T = 0 VMC of the NCT state -> variational. What the (8) is (final-state evaluation vs average over late training iterations, Fig. 2(b) is a training curve) is not stated (C7). Own computation. Only row on the instance; Tanatar-Ceperley's N = 37 number is not stored (listed in the report)."
+        },
+        {
+          "field": "verified.second_read.note",
+          "edit": [
+            "1.2 mRy above; a convention without the Madelung term would differ by xi/2 = 0.072 Ry.",
+            "1.2 mRy above."
+          ],
+          "location": "none (a clause removed)",
+          "version_read": "sources/2201.03156.txt",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The clause reported a difference QMBL computed (xi/2), not a printed number; by the rulings of 2026-11-24/26 no convention rests on a computation of QMBL's own (RULES.md 5). Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 arXiv:2201.03156 xi",
+          "from": "Record row. Eq. (2) in Ry with Ewald sum and 'const.' = neutralizing-background energy; spin polarized ('Unless otherwise specified, we will focus on the spin-polarized case'); square periodic box, k = 2πn/L, closed-shell K0 at N = 37 -> Gamma (inferred: twist averaging, 2x2 Monkhorst-Pack, is introduced only for the finite-T effective-mass runs, Appendix C). Madelung convention settled indirectly: the caption compares with Tanatar & Ceperley's N = 37 polarized rs = 5 VMC −0.2863(1) Ry (PRB 39, 5005, Table II, read here; that paper includes each electron's interaction with its own images), 1.2 mRy above; a convention without the Madelung term would differ by xi/2 = 0.072 Ry. The Madelung term is printed: Eq. (2) 'const.' 'refers to the energy due to the neutralizing background' (lines 145-149) and 'We use Ewald summation' (line 216). T = 0 VMC of the NCT state -> variational. What the (8) is (final-state evaluation vs average over late training iterations, Fig. 2(b) is a training curve) is not stated (C7). Own computation. Only row on the instance; Tanatar-Ceperley's N = 37 number is not stored (listed in the report).",
+          "to": "Record row. Eq. (2) in Ry with Ewald sum and 'const.' = neutralizing-background energy; spin polarized ('Unless otherwise specified, we will focus on the spin-polarized case'); square periodic box, k = 2πn/L, closed-shell K0 at N = 37 -> Gamma (inferred: twist averaging, 2x2 Monkhorst-Pack, is introduced only for the finite-T effective-mass runs, Appendix C). Madelung convention settled indirectly: the caption compares with Tanatar & Ceperley's N = 37 polarized rs = 5 VMC −0.2863(1) Ry (PRB 39, 5005, Table II, read here; that paper includes each electron's interaction with its own images), 1.2 mRy above. The Madelung term is printed: Eq. (2) 'const.' 'refers to the energy due to the neutralizing background' (lines 145-149) and 'We use Ewald summation' (line 216). T = 0 VMC of the NCT state -> variational. What the (8) is (final-state evaluation vs average over late training iterations, Fig. 2(b) is a training curve) is not stated (C7). Own computation. Only row on the instance; Tanatar-Ceperley's N = 37 number is not stored (listed in the report)."
+        }
+      ],
+      "artifacts": {
+        "code": "https://github.com/fermiflow/CoulombGas",
+        "read_from": {
+          "quote": "See https://github.com/fermiflow/CoulombGas for code written in Jax [84]. The repository also contains the original data, trained models and data processing scripts that can be used to reproduce the main results in Fig.4.",
+          "location": "arXiv:2201.03156 (sources/2201.03156.txt), reference [51]",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -5.29655,
+      "sigma": 0.00185,
+      "energy_variance": null,
+      "dof": 37,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "RPA (Gaskell) pseudopotential",
+      "method_as_published": "VMC (Slater-Jastrow, RPA pseudopotential)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "doi:10.1103/PhysRevB.39.5005: text layer of the publisher PDF (1989 scan), every number checked against the page image at 300 dpi; no LLM transcription of numbers; single reading + page-image check",
+        "reported_as": "−0.2863(1)",
+        "note": "Table II (fully polarized fluid), row N = 37, column rs = 5; dl/tanatar-ceperley-1989.txt line 216; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. ",
+            "Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). "
+          ],
+          "location": "dl/tanatar-ceperley-1989.txt lines 43, 136-139, 154, 180-181, 199-203",
+          "version_read": "qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt (PRB 39, 5005; not in sources/)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 B. Tanatar & D. M. Ceper 29",
+          "from": "Table II (fully polarized fluid), row N = 37, column rs = 5; dl/tanatar-ceperley-1989.txt line 216; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. Every number checked against the page image (300 dpi).",
+          "to": "Table II (fully polarized fluid), row N = 37, column rs = 5; dl/tanatar-ceperley-1989.txt line 216; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi)."
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 32,
+      "found": 0,
+      "note": "88 citing works, 88 on arXiv, 88 fetched; 32 read in full, 56 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 59,
+      "found": 1,
+      "note": "152 citing works, 152 on arXiv, 148 fetched; 59 read in full, 89 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2201.03156."
+    }
+  ]
+}
