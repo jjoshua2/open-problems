@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Four-electron shell equation, exchange controls and tensor backflow](order/README.md)** · [3D 14/30](order/tcs14_30.npz) · [2D 74/30](order/compact74_30.npz)
+
 **[Bond order, local angular energy and analytic transfer](melt/README.md)** · [Correction](melt/correction.py) · [Direct 74/30 test](melt/data/direct74.json)
 
 **[Alternating nodal and amplitude optimization](cycles/README.md)** · [14/30 candidate](cycles/tri-14_30-2.npz) · [Evaluator](cycles/grok.py)
