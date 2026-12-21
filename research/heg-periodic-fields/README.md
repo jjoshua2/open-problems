@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Periodic fermionic crystals, momentum projection and spin ordering](lattice/README.md)** · [Crystal evaluator](lattice/state.py) · [Matched energies](lattice/data/summary.json)
+
 **[Spin sign, density forecasts and 54-electron backflow](origins/README.md)** · [74/30 patch](origins/star_patch.py) · [2D transfer](origins/transfer.py) · [3D evaluator](origins/state54.py)
 
 **[Cusp-preserving spin transfer, phase diagnostics and 54-electron BCC](stiffness/README.md)** · [Portable correction](stiffness/spin_patch.py) · [114/40 validation](stiffness/data/validate114_40.json)
