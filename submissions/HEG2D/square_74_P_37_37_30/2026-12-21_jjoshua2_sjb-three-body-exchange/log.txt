@@ -1,0 +1,324 @@
+=== op_verify.py logpsi-check ===
+{
+ "n": 4,
+ "max_abs_dlog_abs": 1.1368683772161603e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+=== Parity vs Codex NumPy make_square('softbare74_30') (configs_74.npz, 4 configs) ===
+jax out (2, 4) float64
+0 1.0 -138.62055017360453 1.0 -138.62055017360458
+1 1.0 -116.06579102146524 1.0 -116.06579102146519
+2 1.0 -106.450601314233 1.0 -106.45060131423288
+3 -1.0 -32.317812988450804 -1.0 -32.31781298845076
+PARITY_74 max_dlog=1.137e-13 sign_mismatch=0
+
+=== Pre-scoring checks reported before this run ===
+NumPy parity max |d log|psi|| 2.56e-13; op_verify.py logpsi-check 1.14e-13; compression audit and 8-chain trap audit passed (as reported by the verification run preceding official scoring).
+
+=== op_verify.py score (4096-sample light run, seed 171217) ===
+[heg] HEG2D/square_74_P_37_37_30: all-electron Gaussian Metropolis, 128 chains, 74 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 8.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.159 bohr, 38.4 s
+[heg-ckpt] saved sampled blk 0 (4096 configs, 81.8s)
+[heg-ckpt] eval_e blk 0: saved 32/4096 (87.8s)
+[heg-ckpt] eval_e blk 0: saved 64/4096 (90.5s)
+[heg-ckpt] eval_e blk 0: saved 96/4096 (93.2s)
+[heg-ckpt] eval_e blk 0: saved 128/4096 (96.1s)
+[heg-ckpt] eval_e blk 0: saved 160/4096 (99.2s)
+[heg-ckpt] eval_e blk 0: saved 192/4096 (102.3s)
+[heg-ckpt] eval_e blk 0: saved 224/4096 (105.3s)
+[heg-ckpt] eval_e blk 0: saved 256/4096 (108.2s)
+[heg-ckpt] eval_e blk 0: saved 288/4096 (111.4s)
+[heg-ckpt] eval_e blk 0: saved 320/4096 (114.3s)
+[heg-ckpt] eval_e blk 0: saved 352/4096 (117.0s)
+[heg-ckpt] eval_e blk 0: saved 384/4096 (119.8s)
+[heg-ckpt] eval_e blk 0: saved 416/4096 (122.7s)
+[heg-ckpt] eval_e blk 0: saved 448/4096 (125.4s)
+[heg-ckpt] eval_e blk 0: saved 480/4096 (128.2s)
+[heg-ckpt] eval_e blk 0: saved 512/4096 (130.9s)
+[heg-ckpt] eval_e blk 0: saved 544/4096 (133.7s)
+[heg-ckpt] eval_e blk 0: saved 576/4096 (136.4s)
+[heg-ckpt] eval_e blk 0: saved 608/4096 (139.3s)
+[heg-ckpt] eval_e blk 0: saved 640/4096 (142.0s)
+[heg-ckpt] eval_e blk 0: saved 672/4096 (144.7s)
+[heg-ckpt] eval_e blk 0: saved 704/4096 (147.5s)
+[heg-ckpt] eval_e blk 0: saved 736/4096 (150.6s)
+[heg-ckpt] eval_e blk 0: saved 768/4096 (153.5s)
+[heg-ckpt] eval_e blk 0: saved 800/4096 (156.5s)
+[heg-ckpt] eval_e blk 0: saved 832/4096 (159.3s)
+[heg-ckpt] eval_e blk 0: saved 864/4096 (162.2s)
+[heg-ckpt] eval_e blk 0: saved 896/4096 (165.2s)
+[heg-ckpt] eval_e blk 0: saved 928/4096 (168.1s)
+[heg-ckpt] eval_e blk 0: saved 960/4096 (171.0s)
+[heg-ckpt] eval_e blk 0: saved 992/4096 (173.7s)
+[heg-ckpt] eval_e blk 0: saved 1024/4096 (176.5s)
+[heg-ckpt] eval_e blk 0: saved 1056/4096 (179.3s)
+[heg-ckpt] eval_e blk 0: saved 1088/4096 (182.0s)
+[heg-ckpt] eval_e blk 0: saved 1120/4096 (184.7s)
+[heg-ckpt] eval_e blk 0: saved 1152/4096 (187.4s)
+[heg-ckpt] eval_e blk 0: saved 1184/4096 (190.0s)
+[heg-ckpt] eval_e blk 0: saved 1216/4096 (192.8s)
+[heg-ckpt] eval_e blk 0: saved 1248/4096 (195.6s)
+[heg-ckpt] eval_e blk 0: saved 1280/4096 (198.3s)
+[heg-ckpt] eval_e blk 0: saved 1312/4096 (201.1s)
+[heg-ckpt] eval_e blk 0: saved 1344/4096 (203.8s)
+[heg-ckpt] eval_e blk 0: saved 1376/4096 (206.5s)
+[heg-ckpt] eval_e blk 0: saved 1408/4096 (209.3s)
+[heg-ckpt] eval_e blk 0: saved 1440/4096 (212.0s)
+[heg-ckpt] eval_e blk 0: saved 1472/4096 (214.9s)
+[heg-ckpt] eval_e blk 0: saved 1504/4096 (217.9s)
+[heg-ckpt] eval_e blk 0: saved 1536/4096 (220.7s)
+[heg-ckpt] eval_e blk 0: saved 1568/4096 (223.7s)
+[heg-ckpt] eval_e blk 0: saved 1600/4096 (226.6s)
+[heg-ckpt] eval_e blk 0: saved 1632/4096 (229.3s)
+[heg-ckpt] eval_e blk 0: saved 1664/4096 (232.1s)
+[heg-ckpt] eval_e blk 0: saved 1696/4096 (234.9s)
+[heg-ckpt] eval_e blk 0: saved 1728/4096 (237.6s)
+[heg-ckpt] eval_e blk 0: saved 1760/4096 (240.4s)
+[heg-ckpt] eval_e blk 0: saved 1792/4096 (243.1s)
+[heg-ckpt] eval_e blk 0: saved 1824/4096 (245.9s)
+[heg-ckpt] eval_e blk 0: saved 1856/4096 (248.6s)
+[heg-ckpt] eval_e blk 0: saved 1888/4096 (251.4s)
+[heg-ckpt] eval_e blk 0: saved 1920/4096 (254.1s)
+[heg-ckpt] eval_e blk 0: saved 1952/4096 (256.9s)
+[heg-ckpt] eval_e blk 0: saved 1984/4096 (259.8s)
+[heg-ckpt] eval_e blk 0: saved 2016/4096 (262.6s)
+[heg-ckpt] eval_e blk 0: saved 2048/4096 (265.5s)
+[heg-ckpt] eval_e blk 0: saved 2080/4096 (268.3s)
+[heg-ckpt] eval_e blk 0: saved 2112/4096 (271.3s)
+[heg-ckpt] eval_e blk 0: saved 2144/4096 (274.0s)
+[heg-ckpt] eval_e blk 0: saved 2176/4096 (276.8s)
+[heg-ckpt] eval_e blk 0: saved 2208/4096 (279.6s)
+[heg-ckpt] eval_e blk 0: saved 2240/4096 (282.3s)
+[heg-ckpt] eval_e blk 0: saved 2272/4096 (285.0s)
+[heg-ckpt] eval_e blk 0: saved 2304/4096 (287.7s)
+[heg-ckpt] eval_e blk 0: saved 2336/4096 (290.5s)
+[heg-ckpt] eval_e blk 0: saved 2368/4096 (293.5s)
+[heg-ckpt] eval_e blk 0: saved 2400/4096 (296.3s)
+[heg-ckpt] eval_e blk 0: saved 2432/4096 (299.1s)
+[heg-ckpt] eval_e blk 0: saved 2464/4096 (301.9s)
+[heg-ckpt] eval_e blk 0: saved 2496/4096 (304.7s)
+[heg-ckpt] eval_e blk 0: saved 2528/4096 (307.6s)
+[heg-ckpt] eval_e blk 0: saved 2560/4096 (310.3s)
+[heg-ckpt] eval_e blk 0: saved 2592/4096 (313.1s)
+[heg-ckpt] eval_e blk 0: saved 2624/4096 (315.9s)
+[heg-ckpt] eval_e blk 0: saved 2656/4096 (318.6s)
+[heg-ckpt] eval_e blk 0: saved 2688/4096 (321.3s)
+[heg-ckpt] eval_e blk 0: saved 2720/4096 (323.9s)
+[heg-ckpt] eval_e blk 0: saved 2752/4096 (326.6s)
+[heg-ckpt] eval_e blk 0: saved 2784/4096 (329.4s)
+[heg-ckpt] eval_e blk 0: saved 2816/4096 (332.1s)
+[heg-ckpt] eval_e blk 0: saved 2848/4096 (334.8s)
+[heg-ckpt] eval_e blk 0: saved 2880/4096 (337.6s)
+[heg-ckpt] eval_e blk 0: saved 2912/4096 (340.6s)
+[heg-ckpt] eval_e blk 0: saved 2944/4096 (343.2s)
+[heg-ckpt] eval_e blk 0: saved 2976/4096 (346.0s)
+[heg-ckpt] eval_e blk 0: saved 3008/4096 (348.6s)
+[heg-ckpt] eval_e blk 0: saved 3040/4096 (351.3s)
+[heg-ckpt] eval_e blk 0: saved 3072/4096 (354.0s)
+[heg-ckpt] eval_e blk 0: saved 3104/4096 (356.7s)
+[heg-ckpt] eval_e blk 0: saved 3136/4096 (359.3s)
+[heg-ckpt] eval_e blk 0: saved 3168/4096 (362.0s)
+[heg-ckpt] eval_e blk 0: saved 3200/4096 (364.6s)
+[heg-ckpt] eval_e blk 0: saved 3232/4096 (367.4s)
+[heg-ckpt] eval_e blk 0: saved 3264/4096 (370.1s)
+[heg-ckpt] eval_e blk 0: saved 3296/4096 (372.8s)
+[heg-ckpt] eval_e blk 0: saved 3328/4096 (375.4s)
+[heg-ckpt] eval_e blk 0: saved 3360/4096 (378.1s)
+[heg-ckpt] eval_e blk 0: saved 3392/4096 (380.8s)
+[heg-ckpt] eval_e blk 0: saved 3424/4096 (383.4s)
+[heg-ckpt] eval_e blk 0: saved 3456/4096 (386.0s)
+[heg-ckpt] eval_e blk 0: saved 3488/4096 (388.6s)
+[heg-ckpt] eval_e blk 0: saved 3520/4096 (391.4s)
+[heg-ckpt] eval_e blk 0: saved 3552/4096 (394.1s)
+[heg-ckpt] eval_e blk 0: saved 3584/4096 (396.9s)
+[heg-ckpt] eval_e blk 0: saved 3616/4096 (399.6s)
+[heg-ckpt] eval_e blk 0: saved 3648/4096 (402.3s)
+[heg-ckpt] eval_e blk 0: saved 3680/4096 (404.9s)
+[heg-ckpt] eval_e blk 0: saved 3712/4096 (407.6s)
+[heg-ckpt] eval_e blk 0: saved 3744/4096 (410.2s)
+[heg-ckpt] eval_e blk 0: saved 3776/4096 (412.9s)
+[heg-ckpt] eval_e blk 0: saved 3808/4096 (415.6s)
+[heg-ckpt] eval_e blk 0: saved 3840/4096 (418.3s)
+[heg-ckpt] eval_e blk 0: saved 3872/4096 (421.1s)
+[heg-ckpt] eval_e blk 0: saved 3904/4096 (424.0s)
+[heg-ckpt] eval_e blk 0: saved 3936/4096 (426.7s)
+[heg-ckpt] eval_e blk 0: saved 3968/4096 (429.5s)
+[heg-ckpt] eval_e blk 0: saved 4000/4096 (432.2s)
+[heg-ckpt] eval_e blk 0: saved 4032/4096 (434.8s)
+[heg-ckpt] eval_e blk 0: saved 4064/4096 (437.6s)
+[heg-ckpt] eval_e blk 0: saved 4096/4096 (440.3s)
+[heg-ckpt] completed block 1 (4096/4096 samples, 440.9s)
+[score] E/electron -0.03188767 +- 3.4e-06 Ha, status fail, qualified False
+[stats] wall_s=445.03 user_s=948.77 sys_s=720.18 max_rss_kb=1446168
+
+=== Stats ===
+wall_s=445.03 user_s=948.77 sys_s=720.18 max_rss_kb=1446168
+
+=== Scorecard JSON ===
+{
+ "instance_id": "HEG2D/square_74_P_37_37_30",
+ "state": "/workspace/hubbard/heg/physics5/codex_exchange_114_30/params_74_30.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 74 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -2.35968728724251,
+ "sigma_total": 0.000252526425126029,
+ "energy_per_site": -0.0318876660438177,
+ "sigma_per_site": 3.4125192584598514e-06,
+ "variance_total": 7.496572024530698e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 74,
+ "status": "fail",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "fail",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.3037"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 1111, tail 3262, IAT 3.48"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.24, halves z +0.42, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 4.19 (sqrt-n 4.19, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.367 at +1.84, weight 14.6"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0788983424393401,
+  "e_rhat_bulk": 1.0788983424393401,
+  "e_rhat_folded": 1.0169470044053541,
+  "logabs_rhat": 1.3037425316889288,
+  "logabs_rhat_bulk": 1.3037425316889288,
+  "logabs_rhat_folded": 1.0836880298281484,
+  "ess_bulk": 1111.0297559579246,
+  "ess_tail": 3261.687104443904,
+  "ess_raw": 1175.571521042918,
+  "iat": 3.4842626983394425,
+  "tau_netket": 1.2421313491697212,
+  "sigma": 0.000252526425126029,
+  "sigma_iat": 0.000252526425126029,
+  "sigma_blocking": 0.00023426502957175267,
+  "sigma_chain_means": 0.00024413710940637262,
+  "sigma_ratio_max_min": 1.0779518632706682,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.2385061068845225,
+  "halves_z": 0.4180500977551184,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 4.194460705837136,
+  "alpha_sqrt_n": 4.194460705837136,
+  "alpha_0p1pct": NaN,
+  "trim_1e-4_shift_iid_sigma": -0.1314422531925872,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.3671875,
+  "high_chain_delta_logabs": 1.841412198304198,
+  "mode_weight": 14.598835049473214,
+  "logabs_chain_median_spread": 14.234839187493492
+ },
+ "n_chains": 128,
+ "n_steps": 32,
+ "n_samples": 4096,
+ "imag_max": 0.0,
+ "wall_s": 440.88223851899966,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 171217,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -2.342988,
+  "sigma_total": 0.000296,
+  "energy_per_site": -0.031662,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "margin_per_site": 0.00022566604381769997,
+ "z_vs_record": 42.91959927028195,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "c3ac837d5996f885",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.00852672106138703 (kappa 0.00874476) vs hf.mjs formula -0.00852672106138704"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.0309981244406554,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.17354627 vs mean 1/2 |grad log psi|^2 0.17535631 (difference -1.81e-03 +- 1.76e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.8823055053806e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "repeat",
+   "value": 0.0,
+   "pass": true,
+   "detail": "log|psi| of 8 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 2.842170943040401e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (80 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 2.842170943040401e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 1.159000558584956,
+ "local_energy": "verifier Ewald (kappa 0.00874476) + kinetic by fwdlap",
+ "budget_samples": 4096,
+ "qualified": false,
+ "__METRIC__": -0.0318876660438177,
+ "scorer": "qrec_verify.continuum v1.11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "state_spec": "jax:/workspace/hubbard/heg/physics5/codex_exchange_114_30/state.py:build"
+}

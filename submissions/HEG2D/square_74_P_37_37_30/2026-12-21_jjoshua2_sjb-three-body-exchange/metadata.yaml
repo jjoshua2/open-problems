@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + transferable 3-body correlation field (softbare74_30, Grok Bot JAX verification)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG2D/square_74_P_37_37_30"
+energy_per_site: -0.0318876660438177
+sigma_per_site: 3.4125192584598514e-06
+sigma_method: "blocking"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-74-30-exchange/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/qmbl-heg2d-74-30-exchange-code"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-74-30-exchange-code/qmbl-heg2d-74-30-exchange/params.npz"
+  checkpoint_sha256: "77f21e310393900b0f647017c51b72d6e8634d9b2cea99af1860384301b25086"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.46
+  notes: "Independent pure-JAX float64 port and op_verify.py v1.11 4096-sample light score (seed 171217, local-energy chunked via wrapper) of softbare74_30 from jjoshua2/open-problems@50b0027434b62b6121b6b26500dbc0188b5ead48 (research/heg-periodic-fields/exchange)."
+paper: null
+date: "2026-12-21"
