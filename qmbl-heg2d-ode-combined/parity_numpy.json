@@ -1,0 +1,8 @@
+{
+ "n": 16,
+ "max_abs_dlog_abs": 1.4210854715202004e-13,
+ "sign_match": 16,
+ "ode_s_par_norm": 3.214058222066925,
+ "ode_s_anti_norm": 1.8439548911493255,
+ "pass": true
+}
