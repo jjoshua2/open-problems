@@ -2,8 +2,9 @@
 //
 //   node scripts/validate.mjs            (the whole repository; CI runs this on every pull request)
 //
-// An entry must be on an open instance: one in QMBL's current data with no exact energy
-// (scripts/targets.mjs). QMBL's data comes from a checkout of its repository at QMBL_DIR,
+// An entry may be on any instance in QMBL's current data (2026-12-16); one on a solved instance,
+// with an exact energy, is listed but not scored (QMBL's scripts/open_problems.mjs).
+// QMBL's data comes from a checkout of its repository at QMBL_DIR,
 // by default ../qmbl beside this one; CI checks it out into qmbl/.
 //
 // No dependencies. metadata.yaml is read by a small parser for the plain YAML the template uses
@@ -13,11 +14,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { loadQmbl, isSolved } from "./targets.mjs";
+import { loadAgents, KINDS } from "./agents.mjs";
 
 const ENTRY_DIR = /^(\d{4}-\d{2}-\d{2})_[a-z0-9]+(?:-[a-z0-9]+)*_[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_FILE_BYTES = 5 * 1024 * 1024; // checkpoints and samples live elsewhere, linked from metadata
 const LOG = name => name === "log.txt" || name.endsWith(".log");
 const LICENCE_FROM = "2026-12-11"; // state.licence is required from this entry date on
+const AGENT_NAMES_FROM = "2026-12-20"; // ai_model and harness as agents.json names them, from this entry date on
 
 // ---------------------------------------------------------------- plain YAML
 function scalar(raw, where) {
@@ -120,6 +123,7 @@ export function validate(root, qmbl) {
   const at = p => path.join(root, p);
   const schema = JSON.parse(fs.readFileSync(at("schema/metadata.schema.json"), "utf8"));
   const template = fs.readFileSync(at("template/README.md"), "utf8");
+  const agents = loadAgents(root);
 
   // submissions/<model>/<instance>/<entry>/<file>
   const entries = new Map();
@@ -141,7 +145,6 @@ export function validate(root, qmbl) {
     const m = entry.match(ENTRY_DIR);
     if (!m) errors.push(`${where}: the folder name must be <YYYY-MM-DD>_<team>_<method>, lower case, words joined by hyphens`);
     if (!qmbl.known.has(`${model}/${name}`)) errors.push(`${where}: ${model}/${name} is not an instance of QMBL`);
-    else if (!qmbl.open.has(`${model}/${name}`)) errors.push(`${where}: ${model}/${name} is solved: QMBL has an exact energy for it, so it takes no new entries`);
     if (!files.includes("README.md")) errors.push(`${where}: README.md is missing`);
     else {
       const readme = fs.readFileSync(at(`${where}/README.md`), "utf8").trim();
@@ -165,8 +168,14 @@ export function validate(root, qmbl) {
       errors.push(`${where}/metadata.yaml: sigma_per_site is given, so sigma_method must say how it was estimated`);
     // Which AI model and which harness did the work, where an AI system did (2026-11-26): the arena
     // on qmbl.org filters by them.
+    // From 2026-12-20 each name exactly as agents.json names it (scripts/agents.mjs: the Arena ranks
+    // AI agents by them, so free text would split one agent into several rows); ai_model may list
+    // several, by commas. The other spellings in agents.json are for older entries only.
     if (meta.ai_involvement !== "human") for (const k of ["ai_model", "harness"])
       if (meta[k] == null) errors.push(`${where}/metadata.yaml: ai_involvement is ${meta.ai_involvement}, so ${k} must say which`);
+      else if (meta.date >= AGENT_NAMES_FROM)
+        for (const n of (k === "ai_model" ? String(meta[k]).split(",") : [String(meta[k])]).map(x => x.trim()))
+          if (!Object.hasOwn(agents?.[KINDS[k]] ?? {}, n)) errors.push(`${where}/metadata.yaml: ${k} "${n}" is not a name in agents.json; write it as named there, or add it to agents.json in this pull request`);
     // The state formats of the verifier (its README, "The state you submit"; 2026-10-15).
     const s = meta.state, fw = s.framework;
     const form = { flax: /\.py:/, torch: /\.py:/, jax: /\.py:/, python: /\.py:/, julia: /\.jl$/, c: /\.so$/ }[fw];
@@ -183,6 +192,14 @@ export function validate(root, qmbl) {
     if (s.licence == null && meta.date >= LICENCE_FROM)
       errors.push(`${where}/metadata.yaml: state.licence is missing: the SPDX id of the licence of the code and the checkpoint, e.g. Apache-2.0`);
     if (s.kernel != null && fw !== "flax") errors.push(`${where}/metadata.yaml: a local-energy kernel goes with a flax state only`);
+    // An adapter (2026-12-16): a Python file in the entry folder that maintainer/remeasure.sh copies
+    // into the code checkout, for code with no entry point the verifier can call. QMBL writes one
+    // where it chooses to; the entry point is in it.
+    if (s.adapter != null) {
+      if (!files.includes(s.adapter)) errors.push(`${where}: state.adapter ${s.adapter} is not in the entry folder`);
+      if (!["flax", "torch", "jax", "python"].includes(fw) || !String(s.entry_point).startsWith(`${s.adapter}:`))
+        errors.push(`${where}/metadata.yaml: with state.adapter, state.entry_point is ${s.adapter}:NAME and the framework one of flax, torch, jax, python`);
+    }
     if (meta.compute && meta.compute.gpu_hours == null && meta.compute.cpu_core_hours == null)
       errors.push(`${where}/metadata.yaml: give compute.gpu_hours or compute.cpu_core_hours`);
     const key = `${meta.system.trim().toLowerCase()}\u0000${meta.instance}`;
