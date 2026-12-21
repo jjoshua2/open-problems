@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + three-body Jastrow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG3D/sc_162_P_81_81_10"
+energy_per_site: -0.05350570
+sigma_per_site: 0.00002100
+sigma_method: "chains"
+samples: 4640
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/169c6ab1bfe14839e0e71b04e17654a381dd6f62/research/heg3d-sc162-rs10/submission-sc162b10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/169c6ab1bfe14839e0e71b04e17654a381dd6f62/research/heg3d-sc162-rs10/submission-sc162b10/params.npz"
+  checkpoint_sha256: "6cf7127cea1f4d841e7ad6668a7e0e919bdfa688f36f5ab4060480d14a0fb23e"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 3.0
+  notes: "36-param patunz-form SJB optimized at this cell (density-rescaled transfer from sc162B/20 with u/eta amplitudes x0.75, then pooled-sample weighted SR with fresh-sample refresh) plus 12-param c3, paired gain 16.17+/-4.04 uHa/e. Pooled margin 295.7+/-21.0 uHa/e combining original 283.1+/-30.0 (2080 configs) with independent fresh-ancestor verification 307.9+/-29.4 (2560 configs, ESS 0.993/0.992 reweight to packaged state); entrant -53505.7+/-21.0 uHa/e. Parity 1.31e-12, compression pass worst B 2.772. Light score not completed; disclosed. Code/checkpoint pinned on branch heg3d-sc162b10-submission (SHA in URLs). ai_model/harness registered in agents.json via PR #95; include registration if not merged."
+paper: null
+date: "2026-12-21"
