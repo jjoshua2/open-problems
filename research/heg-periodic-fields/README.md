@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Alternating nodal and amplitude optimization](cycles/README.md)** · [14/30 candidate](cycles/tri-14_30-2.npz) · [Evaluator](cycles/grok.py)
+
 **[Charge transfer, orbital dressing and diffusion estimates](modes/README.md)** · [Evaluator](modes/state.py) · [14/30](modes/cycle-14_30.npz) · [14/90](modes/all-14_90.npz) · [26/30](modes/all-26_30.npz)
 
 **[Moving nodes, paired orbitals and amplitude response](nodes/README.md)** · [2D and 3D evaluator](nodes/state.py) · [14/90](nodes/response-14_90.npz) · [26/30](nodes/response-26_30.npz)
