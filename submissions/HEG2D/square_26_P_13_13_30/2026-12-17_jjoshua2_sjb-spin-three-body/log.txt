@@ -1,20 +1,23 @@
-[heg] HEG2D/square_26_P_13_13_30: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 2.0 h; seed 171217
-[heg] burn-in 2000 moves, step 1.999 bohr, 153.3 s
-[score] E/electron -0.03193583 +- 4.7e-06 Ha, status fail, qualified False
-[stats] wall_s=525.93 user_s=585.70 sys_s=75.88 max_rss_kb=1740968
+[heg] HEG2D/square_26_P_13_13_30: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 32768 samples; cap 3.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.984 bohr, 532.4 s
+[score] E/electron -0.03195191 +- 1.6e-06 Ha, status warn, qualified True
+[stats] wall_s=1487.08 user_s=1810.62 sys_s=265.39 max_rss_kb=1720172
 
 == physics gates
 madelung: pass (1.73e-18)
-kinetic_estimators: pass (1.95 sigma)
-continuity: pass (1.65e-11, tol 1e-06)
-repeat: pass (0.0)
-antisymmetry: pass (2.84e-14)
-twist: pass (4.26e-14)
+kinetic_estimators: pass (0.32 sigma)
+continuity: pass (1.67e-11, tol 1e-06)
+repeat: pass (1.7e-16)
+antisymmetry: pass (4.26e-14)
+twist: pass (2.84e-14)
+
+== convergence
+max split R-hat 1.0382 (log|psi|; e_loc 1.0098); ESS bulk 10388, tail 18646, IAT 2.71; 32768 samples
 
 == official logpsi-check
 {
- "n": 24,
- "max_abs_dlog_abs": 0.0,
+ "n": 16,
+ "max_abs_dlog_abs": 9.947598300641403e-14,
  "max_abs_dphase": 0.0,
  "pass": true,
  "framework": "jax"
@@ -22,16 +25,11 @@ twist: pass (4.26e-14)
 
 == independent pure-NumPy parity
 {
- "n_configs": 24,
- "max_abs_diff": 8.526512829121202e-14,
- "sign_exact": true,
- "params_sha256": "1c79fede6ef1129db3c5197f26f1925ad772088725a4f5e251ae19c7485b38c2"
+ "n": 24,
+ "max_abs_dlog_abs": 1.9895196601282805e-13,
+ "sign_match": 24,
+ "pass": true
 }
-
 == compression audit (caudit.py)
-max B (c in 0.08..0.85): -34.18; min B at best c 0.85: -63.77; finite True
-trap: spread m2 0.00162 logpsi 78.31 | compressed-start final m2 [0.0017, 0.0009, 0.003, 0.002, 0.0027, 0.0015, 0.0013, 0.002] (0/8 trapped)
-
-== independent 4096-sample direct VMC (seed 7701)
-E_new = -0.031942990 +- 5.745e-06 Ha/e, var = 2.271e-05 (var_ratio = 0.8404 vs previous PR #42)
-paired dE vs previous PR #42 = -20.46 +- 3.58 uHa/e (-5.71 sigma), ESS_pair = 0.839
+[  103.1s] scan: max B -46.61 best-c min B -66.5 at c 0.85 finite True cont 0.0014902743704396926 min dist (rs) at .14 0.083
+[  268.7s] trap: spread m2 0.00163 logpsi 79.4 | compressed m2 [0.0014, 0.0012, 0.002, 0.0022, 0.0017, 0.0018, 0.002, 0.0019] logpsi [82.0, 81.0, 80.9, 80.3, 78.4, 79.4, 80.2, 80.3]
