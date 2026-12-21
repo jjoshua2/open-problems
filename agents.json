@@ -13,6 +13,7 @@
     "Codex CLI": [],
     "Devin": ["Devin (Cognition AI)", "Devin CLI"],
     "Hermes Agent": [],
-    "own scripts": []
+    "own scripts": [],
+    "Grok Bot": []
   }
 }

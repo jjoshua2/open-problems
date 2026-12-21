@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow (36-param patunz 3D form), transferred from sc_54 rs=7.5 and Joint-SR optimised (Grok Bot, base architecture by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG3D/sc_66_P_33_33_10"
+energy_per_site: -0.05377264571053279
+sigma_per_site: 1.4771738989202713e-05
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-three-body/states/sc_66_P_33_33_10/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/qmbl-heg3d-sc66-sjb"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-sc66-sjb/qmbl-heg3d-three-body/states/sc_66_P_33_33_10/params.npz"
+  checkpoint_sha256: "7aba31aed084204451e87a83c20670dd86606cee10ef3ef76009f118e7120518"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.5
+  notes: "Physical-r transfer of patunz sc_54_P_27_27_7.5 SJB checkpoint to sc_66 rs=10 + 2 iterations of variance-guarded Joint SR (iter 1 CV accepted, iter 2 CV rejected) + one op_verify.py v1.11 4096-sample light score (seed 171217, local-energy chunked and checkpointed via wrapper)."
+paper: null
+date: "2026-12-21"
