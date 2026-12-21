@@ -1,0 +1,182 @@
+{
+ "instance_id": "HEG3D/sc_66_P_33_33_10",
+ "state": "/workspace/hub75_sweep/sc66_10/run1/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 66 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -3.5489946168951643,
+ "sigma_total": 0.000974934773287379,
+ "energy_per_site": -0.05377264571053279,
+ "sigma_per_site": 1.4771738989202713e-05,
+ "variance_total": 0.0022552223143658743,
+ "v_score": null,
+ "einf": null,
+ "dof": 66,
+ "status": "fail",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "fail",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1329"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 3037, tail 3786, IAT 1.35"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.13"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.46, halves z -1.94, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 5.65 (sqrt-n 5.65, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.219 at +1.56, weight 5"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0302328304737267,
+  "e_rhat_bulk": 1.0302328304737267,
+  "e_rhat_folded": 1.0028985242133786,
+  "logabs_rhat": 1.1329246800667032,
+  "logabs_rhat_bulk": 1.1329246800667032,
+  "logabs_rhat_folded": 1.0375649030443503,
+  "ess_bulk": 3036.612214975918,
+  "ess_tail": 3785.828894165151,
+  "ess_raw": 3042.9704630222377,
+  "iat": 1.3460531575228987,
+  "tau_netket": 0.17302657876144933,
+  "sigma": 0.000974934773287379,
+  "sigma_iat": 0.0008608863297475243,
+  "sigma_blocking": 0.000954241080917584,
+  "sigma_chain_means": 0.000974934773287379,
+  "sigma_ratio_max_min": 1.1324779353544878,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.459639054254116,
+  "halves_z": -1.9406956934720678,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 5.651800183457539,
+  "alpha_sqrt_n": 5.651800183457539,
+  "alpha_0p1pct": NaN,
+  "trim_1e-4_shift_iid_sigma": -0.07544978772311163,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.21875,
+  "high_chain_delta_logabs": 1.5641835706294405,
+  "mode_weight": 4.99551938419381,
+  "logabs_chain_median_spread": 5.449580921679868
+ },
+ "n_chains": 128,
+ "n_steps": 32,
+ "n_samples": 4096,
+ "imag_max": 0.0,
+ "wall_s": 1153.3036275119957,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 171217,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -3.51021,
+  "sigma_total": 0.00066,
+  "energy_per_site": -0.053184999999999996,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800"
+ },
+ "margin_per_site": 0.0005876457105327945,
+ "z_vs_record": 32.94295605548745,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.053728,
+  "bound_type": "projected",
+  "method": "FN-DMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.053728,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  },
+  {
+   "energy_per_site": -0.0537215,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "e336ecd80a4ac169",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-17,
+   "pass": true,
+   "detail": "xi -0.0435539308539373 (kappa 0.061402) vs hf.mjs formula -0.0435539308539374"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.3293043085210083,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 1.17652907 vs mean 1/2 |grad log psi|^2 1.14994698 (difference +2.66e-02 +- 2.00e-02)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.5105236506052222e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "repeat",
+   "value": 0.0,
+   "pass": true,
+   "detail": "log|psi| of 8 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 4.263256414560601e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (72 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 2.1316282072803006e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.4562575928523433,
+ "local_energy": "verifier Ewald (kappa 0.061402) + kinetic by fwdlap",
+ "budget_samples": 4096,
+ "qualified": false,
+ "__METRIC__": -0.05377264571053279,
+ "scorer": "qrec_verify.continuum v1.11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "state_spec": "jax:/workspace/hubbard/heg/qmbl-heg2d/state3d.py:build"
+}
