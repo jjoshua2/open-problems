@@ -21,3 +21,4 @@ python melt/hold.py
 python melt/correction.py
 python melt/tied.py $items
 python melt/direct74.py
+python melt/order.py
