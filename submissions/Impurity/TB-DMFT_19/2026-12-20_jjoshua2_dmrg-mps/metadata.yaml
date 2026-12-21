@@ -3,7 +3,7 @@ team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "SWE-2.1 Max"
-harness: "Devin CLI"
+harness: "Devin"
 instance: "Impurity/TB-DMFT_19"
 energy_per_site: -224.33607130630054
 sigma_per_site: null
