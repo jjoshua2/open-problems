@@ -1,0 +1,27 @@
+system: "Exact-MPS DMRG (Devin)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "SWE-2.1 Max"
+harness: "Devin CLI"
+instance: "Impurity/TB-DMFT_19"
+energy_per_site: -224.33607130630054
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/6896b75ff89c1344da798603849e11a63c6b3750/impurity"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-impurity/TB-DMFT_19-chi1600-state-gz.h5"
+  checkpoint_sha256: "42f02bfe8ec6189320531b2ff906db520effd1c35f2198a4ec39b1f0c1bd280a"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU-only, 5 cores x86-64"
+  gpu_hours: null
+  cpu_core_hours: 20.0
+  notes: "chi1600 spin-sector DMRG 2.6 h on 5 cores (~13 core-hours), two exact-contraction scorings ~21 min each under load; generous upper bound"
+paper: null
+date: "2026-12-20"
