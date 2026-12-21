@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[What fixes the shell ratio and how easily the spin signal moves](shells/README.md)** · [74/30 weights](shells/star74_30.npz) · [14/30 weights](shells/star14_30.npz)
+
 **[Four-electron shell equation, exchange controls and tensor backflow](order/README.md)** · [3D 14/30](order/tcs14_30.npz) · [2D 74/30](order/compact74_30.npz)
 
 **[Bond order, local angular energy and analytic transfer](melt/README.md)** · [Correction](melt/correction.py) · [Direct 74/30 test](melt/data/direct74.json)
