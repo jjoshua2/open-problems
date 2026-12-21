@@ -27,5 +27,9 @@ python origins/restart.py
 python origins/peaks.py
 python origins/verify54.py
 python origins/midpoint.py
+python origins/spectator.py
+python origins/residual.py
+python origins/repeatstar.py
+python origins/checkstar.py
 python origins/summary.py
 python origins/check.py

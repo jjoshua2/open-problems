@@ -40,5 +40,14 @@ def check():
     assert len(read('restart'))==2 and read('summary')['restartDirect'][0]>0
     assert read('peaks')['18']['neel'][0]>read('peaks')['18']['second']['all'][0][0]
     assert read('midpoint')['transferred']['test']['score']['ess']>.9
+    c=read('color')['tight']['phonon']
+    assert np.isclose(c['random'][1],3*c['charge2']/(53*51))
+    assert c['pair2']<0 and c['pair2Null']>0
+    assert read('spectator')['mixAAA']['wide']['pair']['ess']>.9
+    z=read('repeatstar')
+    assert z['ess']>.95 and abs(z['total'][0]-z['radial'][0]-z['extra'][0])<1e-9
+    assert abs(z['step']-read('residual')['star74']['orthogonal']['step'])<1e-12
+    v=read('checkstar')
+    assert max(v['log'],v['grad'])<1e-7 and not any(t['added'] for t in v['compression'].values())
     print('Passed',len(list(root.glob('*.json'))),'archive files and portable function checks.')
 if __name__=='__main__':check()

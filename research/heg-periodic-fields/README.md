@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Spin sign, density forecasts and 54-electron backflow](origins/README.md)** · [74/30 patch](origins/star_patch.py) · [2D transfer](origins/transfer.py) · [3D evaluator](origins/state54.py)
+
 **[Cusp-preserving spin transfer, phase diagnostics and 54-electron BCC](stiffness/README.md)** · [Portable correction](stiffness/spin_patch.py) · [114/40 validation](stiffness/data/validate114_40.json)
 
 **[What fixes the shell ratio and how easily the spin signal moves](shells/README.md)** · [74/30 weights](shells/star74_30.npz) · [14/30 weights](shells/star14_30.npz)

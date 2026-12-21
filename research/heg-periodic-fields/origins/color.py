@@ -34,13 +34,16 @@ def configurations(count,r):
     u=np.random.default_rng(72411).normal(size=(count,len(eig)-3))@(B/np.sqrt(2*np.sqrt(eig[3:]*r))).T
     return x,L,u.reshape(-1,n,3),T[index.T],B,np.sqrt(eig[3:])
 def analyze(x,win,energy=None):
-    F=[];Q=[];n=54
+    F=[];Q=[];D=[];n=54
     for pos in range(0,len(x),96):
-        a=feat(x[pos:pos+96].reshape(-1,n*3),3,win)[:,[0,1,4,5,6,10]]
+        a=feat(x[pos:pos+96].reshape(-1,n*3),3,win)
+        D.append(a[:,[2,11],0].copy())
+        a=a[:,[0,1,4,5,6,10]]
         F.append(a[:,:,0].copy());g=a[:,:,1:];Q.append(g@g.transpose(0,2,1))
     F=np.vstack(F);Q=np.vstack(Q);G=Q.mean(0)
     E=F.mean(0);g=G[0,1]
-    ans=dict(mean=E.tolist(),random=(E[[1,1,1,1]]*np.array([3/((n-1)*(n-3))]*2+[-1/(n-1)]*2)).tolist(),
+    d2,pair2=np.vstack(D).mean(0)
+    ans=dict(mean=E.tolist(),charge2=d2,pair2=pair2,pair2Null=-d2/(n-1),random=(np.array([E[1],d2,E[1],E[1]])*np.array([3/((n-1)*(n-3))]*2+[-1/(n-1)]*2)).tolist(),
         beta=-g/G[0,0],R2=g*g/G[0,0]/G[1,1],V=E[2:]@[-1,.5,1/3,-.25])
     if energy is None:return ans
     e,r=energy;m=e.shape[0]//2;K=5e5/n/r**2
