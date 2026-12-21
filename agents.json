@@ -6,12 +6,20 @@
     "Gemini 4 Neon": [],
     "Grok Bot": [],
     "gpt-oss-120b": [],
-    "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"]
+    "Mistral Small 3.1": [
+      "Mistral Small 3.1 (mistral-small-2503)"
+    ],
+    "SWE-2.1 Max": [
+      "SWE-2.1 Max (Cognition AI)"
+    ]
   },
   "harnesses": {
     "Claude Code": [],
     "Codex CLI": [],
-    "Devin": ["Devin (Cognition AI)", "Devin CLI"],
+    "Devin": [
+      "Devin (Cognition AI)",
+      "Devin CLI"
+    ],
     "Hermes Agent": [],
     "own scripts": []
   }
