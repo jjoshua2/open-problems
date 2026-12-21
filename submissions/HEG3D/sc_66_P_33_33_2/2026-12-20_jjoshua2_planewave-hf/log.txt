@@ -1,0 +1,8 @@
+combined verifier output:
+{
+ "energy_per_site": 0.03422231670986909,
+ "sigma_per_site": 0.00019818454605465414,
+ "verified": true,
+ "claim_ready": true,
+ "first_state_candidate": true
+}
