@@ -1,0 +1,49 @@
+{
+ "params_sha256": "6cf7127cea1f4d841e7ad6668a7e0e919bdfa688f36f5ab4060480d14a0fb23e",
+ "parity_max_dlog": 1.3073986337985843e-12,
+ "antisymmetry": {
+  "0<->1": {
+   "sign_flip": true,
+   "max_dlog": 2.842170943040401e-14
+  },
+  "81<->82": {
+   "sign_flip": true,
+   "max_dlog": 5.684341886080802e-14
+  }
+ },
+ "compression": {
+  "worst_B": 2.7721706345996666,
+  "worst_map": "pair 0->7 x0.5",
+  "pass_": true,
+  "fails": [],
+  "cap": 28.540909718033554
+ },
+ "measurement": {
+  "samples": [
+   {
+    "tag": "final",
+    "E_uHa": -53482.01028340388,
+    "se_chain_uHa": 41.45665256396284,
+    "n": 640,
+    "n_chains": 32
+   },
+   {
+    "tag": "firm",
+    "E_uHa": -53471.505606448125,
+    "se_chain_uHa": 42.601045004036294,
+    "n": 1440,
+    "n_chains": 48
+   }
+  ],
+  "E_base_pooled_uHa": -53476.90093296234,
+  "se_base_pooled": 29.710622235680738,
+  "c3_adopted": true,
+  "paired_gain_uHa": 16.172649877442154,
+  "paired_se": 4.042597390080565,
+  "E_entrant_uHa": -53493.07358283978,
+  "se_entrant_uHa": 29.984390393830136,
+  "margin_uHa": 283.073582839781,
+  "n_configs_pooled": 2080,
+  "locked_prediction": "345 [240,460]"
+ }
+}

@@ -1,0 +1,10 @@
+HEG3D/sc_162_P_81_81_10 entrant -0.05350570 +/- 0.00002100 Ha/e (SR+c3 adopted)
+margin 295.7 uHa/e vs listed classic SJ -53210 uHa/e (no projected row); locked 345 [240,460]
+pooled base -53476.90 +/- 29.71 uHa/e (final 32 chains x 20, -53482.0 +/- 41.5 uHa/e; firm 48 chains x 30, -53471.5 +/- 42.6 uHa/e; 2080 configs)
+c3 paired gain 16.173 +/- 4.043 adopted
+compression packaged: worst B 2.772 (pair 0->7 x0.5), cap 28.54, pass True
+parity max|dlog| 1.307e-12; antisymmetry {'0<->1': {'sign_flip': True, 'max_dlog': 2.842170943040401e-14}, '81<->82': {'sign_flip': True, 'max_dlog': 5.684341886080802e-14}}
+params sha256 6cf7127cea1f4d841e7ad6668a7e0e919bdfa688f36f5ab4060480d14a0fb23e
+light score not completed (contended CPU); disclosed. Posted with owner approval 2026-12-21.
+fresh-ancestor verification 2026-12-21: pooled fresh margin 307.9 +/- 29.4 uHa/e (2560 configs, ESS 0.993/0.992); combined pooled margin 295.7 +/- 21.0, entrant -53505.7 +/- 21.0 uHa/e, 4640 configs total
+AI involvement disclosed; light score not completed.
