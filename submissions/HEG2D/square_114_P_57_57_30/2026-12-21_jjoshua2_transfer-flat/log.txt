@@ -1,0 +1,56 @@
+# HEG2D/square_114_P_57_57_30 — transferred SJB + flat-profile correction + reciprocal/quarter
+
+Entrant (flat arm, protocol-v2 fresh-ancestor stratified SMC, two fresh batches pooled equal-batch 384 strata x 5 = 1920 particles): -31826.58 +/- 9.48 uHa/e (headline max-SE = max(block 5.18, cluster-sandwich 9.30, delete-ancestor jackknife 9.48)) = -0.03182658 +/- 0.00000948 Ha/e, margin 180.1 +/- 9.5 uHa/e (19.0 sigma max-SE) below the sole listed variational row, Tanatar-Ceperley 1989 VMC SJ (RPA/Gaskell pseudopotential) -31646.5 +/- 4 uHa/e. No listed projected row exists. Locked predictions: original 150 [75,300] and protocol-v2 200 [140,260] uHa/e; measured margin inside both bands. Protocol-v2 gates ALL PASS: effective ancestors 85.8 (gate >=40), max ancestor weight 0.0386 (gate <=0.05), delete-one-ancestor LOO margin range 174.3 to 181.0 (does not cross bar); split halves 179.3 vs 180.8 (diff 1.5 +/- 19.0); batch1 182.3 +/- 15.4, batch2 177.9 +/- 11.8. Equilibration gates passed both batches. Equal-ancestor diagnostic margin 101.4 uHa/e disclosed as ancestor-sensitivity note (not headline estimator). Superseded provisional estimate on 12 shared ancestors: -31861.63 +/- 45.85, margin 215.1 +/- 45.9, ancestor gates failed (eff-anc 5.02, maxW 0.366); retained only as consistency check, not pooled into headline. Route: portable size-transfer construction (portable.generate(114, 30, False), single 26e rs=30 input, cutoff 135.567, model sha256 8233e524b3c7049e03e2917f31dc9ed3ce985c679e3cb08ed5685b10a3295e25) at 57+57, rs=30; predeclared flat arm bvec [1,0,0,1/4,-1/48], p=1+rs/20=2.5; reciprocal/quarter layer + flat-profile wavelength correction. No target-system fitting. Exact-reweighted flat arm -31866.21 uHa/e (ESS 0.020, screening only). Compression B_c screen packaged state 12 configs: worst -31812.6/-10171.0/-791.4 at c=0.14/0.5/0.85 - pass, strongly negative. Parity packaged state.py vs research: max|dlog| 0.0, sign match. AI involvement: ai (multiple AI systems under the account owner, incl. Muse Spark); harness: agent CLIs; prepared by AI, not checked by a person. Local verifier light score not completed (shared CPU host); disclosed - entrant is our own measurement, QMBL re-measurement decides.
+
+Pooled protocol-v2 result: {
+ "K": 384,
+ "m": 5,
+ "n": 1920,
+ "mu": -31826.583366402974,
+ "margin": 180.0833664029742,
+ "block_se": 5.182866324425564,
+ "cluster_se": 9.299179164656946,
+ "jackknife_se": 9.475786724711185,
+ "max_se": 9.475786724711185,
+ "sigma_maxse": 19.004582061070295,
+ "eff_anc": 85.7568885314999,
+ "max_w": 0.038632985742185995,
+ "loo_margin_range": [
+  174.3365604738101,
+  180.9815486435873
+ ],
+ "equal_anc_margin": 101.3596864079991,
+ "rhat_diag": 1.223309419568582,
+ "gates": {
+  "eff_ge40": true,
+  "maxw_le05": true,
+  "loo_no_cross": true
+ },
+ "gates_all_operative": true,
+ "split_half": [
+  {
+   "mu": -31825.762151281095,
+   "margin": 179.2621512810947,
+   "cluster_se": 14.902887389034811,
+   "eff_anc": 40.833725646925025,
+   "max_w": 0.07916491090500562
+  },
+  {
+   "mu": -31827.276613209993,
+   "margin": 180.77661320999323,
+   "cluster_se": 11.709243288984954,
+   "eff_anc": 45.03212460823532,
+   "max_w": 0.07124587035371285
+  }
+ ],
+ "split_half_diff": 1.5144619288985268,
+ "split_half_diff_se": 18.952636516614042,
+ "ebar_sd": 101.56302319917417,
+ "within_sd": 121.69688004039301,
+ "bar": -31646.5,
+ "batches": [
+  "v2 seed20261223",
+  "batch2 seed20261225"
+ ],
+ "pooling": "equal-batch 384 strata"
+}
