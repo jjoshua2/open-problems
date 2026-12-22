@@ -1,27 +1,27 @@
-system: "Plane-wave Hartree-Fock determinant (Muse)"
+system: "Slater-Jastrow-backflow (36-param patunz form)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "Muse Spark"
 harness: "Muse"
 instance: "HEG3D/sc_114_P_57_57_2"
-energy_per_site: 0.04554599411489918
-sigma_per_site: null
-sigma_method: "deterministic"
-samples: null
+energy_per_site: 0.00497690
+sigma_per_site: 0.00022787
+sigma_method: "chains"
+samples: 7680
 state:
   framework: "jax"
-  entry_point: "heg_planewave_slater_parametric.py:build"
+  entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave"
-  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave/params/HEG3D_sc_114_P_57_57_2.npz"
-  checkpoint_sha256: "a01cdbdc32771bba4adca93ebb8507a9076161a4e82c753f0495625e08aa4671"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/80a2119d014dec623a398eb5acbc8df744a004f4/research/heg3d-sc114b2/submission-sc114b2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/80a2119d014dec623a398eb5acbc8df744a004f4/research/heg3d-sc114b2/submission-sc114b2/params.npz"
+  checkpoint_sha256: "35a4d95a0c92aeba7c08d8403392297337886ee3b3deb3ca5b8423b23c8d7419"
   licence: "Apache-2.0"
 compute:
-  hardware: "CPU-only, 1 core x86-64"
-  gpu_hours: null
-  cpu_core_hours: 0.5
-  notes: "analytic Hartree-Fock expectation (deterministic); direct MCMC cross-check in log.txt; local verifier light score not completed (disclosed)"
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 4.0
+  notes: "In-place upgrade of PR #124 HF first state 0.045545994115 Ha/e; improvement 40569.1 uHa/e. Pooled two fresh uniform-start direct MCMC evals of same theta (seeds 20261231+20270101, 48 chains x 160). Headline sigma includes sampler-spread allowance 200 uHa/e in quadrature with chain/ancestor SE (disclosed). c3 screened cross-fitted paired, gains negative, c3=0. Compression pass both evals, parity 1.99e-13. Local verifier light score not completed (disclosed). Locked band falsified high side, disclosed."
 paper: null
-date: "2026-12-20"
+date: "2026-12-20"  # folder date; SJB in-place upgrade 2026-12-21
