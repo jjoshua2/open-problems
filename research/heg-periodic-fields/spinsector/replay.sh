@@ -33,4 +33,5 @@ python spinsector/singlet.py FM32 LFM0 LFM1
 python spinsector/train.py
 python spinsector/deep.py FM32 LFM0 LFM1
 python spinsector/window.py LFM0 LFM1
-python spinsector/compare.py
+python spinsector/sector_summary.py
+python spinsector/peaks.py
