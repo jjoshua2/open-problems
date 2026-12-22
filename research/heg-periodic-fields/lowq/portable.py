@@ -22,10 +22,10 @@ def factor(rec,xp=np):
         f=(xp.cos(q).sum(0)**2+xp.sin(q).sum(0)**2)/n-1.
         return xp.arcsinh(evaluator.log_patch(xp,x,p,raw_output=True)+(W*Z).sum()+w[0]@f)
     return raw
-def make_square(n=74,xp=np):
+def make_square(n=74,xp=np,stepped=False):
     """Coordinates in bohr, rs=30. The outer factor replaces the prior P30 layer."""
     if n not in (74,114):raise ValueError('Only 74 and 114')
-    base=evaluator.make_square('g'+str(n)+'_30',xp);f=factor(weights('mixS'+str(n)),xp)
+    base=evaluator.make_square('g'+str(n)+'_30',xp);f=factor(weights(('slopeS' if stepped else 'mixS')+str(n)),xp)
     def logpsi(X):
         sign,logabs=base(X)
         return sign,logabs+f(X.reshape(n,2)/30.)

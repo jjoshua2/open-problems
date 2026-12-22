@@ -1,17 +1,17 @@
 from kernels import *
 import portable
-def record(a):
-    t=read('fit'+a.id)['coupled' if a.n==54 else 'big']
+def record(a,tag):
+    t=read('step'+a.id) if tag.startswith('slope') else read('fit'+a.id)['coupled' if a.n==54 else 'big']
     p=t['t'];g,r,b,x,y,z=[p[a.idx[k]] for k in ['G','R','P30','GR','GP','RP']]
     w=[[g,x/2,y/2],[x/2,r,z/2],[y/2,z/2,b]]
     l=a.l if a.n==54 else a.nb
     return dict(dimension=a.d,n=a.n,coeff=p[:30],offset=t['offset'],W=w,bands=a.bands[:l],charge=p[a.col:a.col+l],spin=[0.]*l)
 def verify(a,tag):
     rec=portable.weights(tag);f=portable.factor(rec);y=bank(tag)[0,:5]
-    x=y[:,7:].reshape(-1,a.n,a.d);t=read('fit'+a.id)[read(tag)['key']]
+    x=y[:,7:].reshape(-1,a.n,a.d);t=read('step'+a.id) if tag.startswith('slope') else read('fit'+a.id)[read(tag)['key']]
     out=dict(outer=max(abs(np.arcsinh(a.source(x)[:,:,0]@t['t']+t['offset'])-[f(u) for u in x])))
     if a.d==2:
-        sl=portable.make_square(a.n)
+        sl=portable.make_square(a.n,stepped=tag.startswith('slope'))
         b,c=np.array([sl(t*a.r) for t in x]).T
         assert np.all(b==y[:,1])
         out['full']=max(abs(c-y[:,0]))
@@ -29,5 +29,6 @@ def verify(a,tag):
     print(tag,out,flush=True);return out
 if __name__=='__main__':
     cases={'mix'+id:setup_case(id) for id in ['S74','S114','B90']}
-    Path('lowq/weights.json').write_text(json.dumps({tag:record(a) for tag,a in cases.items()},indent=1)+'\n')
+    cases.update({'slope'+id:cases['mix'+id] for id in ['S114','B90']})
+    Path('lowq/weights.json').write_text(json.dumps({tag:record(a,tag) for tag,a in cases.items()},indent=1)+'\n')
     write('portable',{k:verify(a,k) for k,a in cases.items()})

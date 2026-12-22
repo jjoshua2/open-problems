@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Variational coefficients and mixed radial fields](lowq/README.md)** · [Low-wavevector tests in 64 and 128 electrons](lowq/phase.md) · [Portable trial functions](lowq/portable.py)
+
 **[Smoothed Padé, 3D profiles and sampling at nodes](spinfit/README.md)** · [Spin response through melting](spinfit/response.md) · [Trial functions](spinfit/trial.py)
 
 **[Padé and Fourier gains, cubic spin response and optimizer checks](spectra/README.md)** · [Square evaluators](spectra/pade.py) · [Direct runs](spectra/results.md)

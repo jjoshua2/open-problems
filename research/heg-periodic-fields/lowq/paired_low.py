@@ -9,6 +9,7 @@ def check(tag,id,stride=1):
     pool['previous']=earlier(end);pool['parent']=dict(t=a.t,offset=a.offset)
     if id=='B90':pool['fixed']=earlier('U58B90')
     target='previous';mu=0.
+    if id in ('B90','S114') and (dst/('step'+id+'.json')).exists():pool['stepped']=read('step'+id)
     if tag.startswith('slope'):
         target='stepped';pool[target]=read('step'+id);mu=read(tag)['c']
     elif tag.startswith('mix'):
@@ -28,6 +29,7 @@ def check(tag,id,stride=1):
     ref=E['P30']
     ans={k:dict(vsEndpoint=err(E[target]-E[k]),vsP30=err(ref-E[k]),vsPrevious=err(E['previous']-E[k]),vsParent=err(E['parent']-E[k]),
              ess=w.mean()**2/(w*w).mean(),peak=w.max()/w.mean()) for k,w in zip(keys,W)}
+    if 'stepped' in E:ans['stepped']['vsMixed']=err(E['coupled' if id=='B90' else 'big']-E['stepped'])
     write('pair'+tag,dict(rows=ans,stride=stride,target=target,guide=mu))
     print(tag,[(k,np.round(ans[k]['vsP30'],4).tolist()) for k in ('P05','P15','P50','swapR','addR','addG13','coupled','wide','big')],flush=True)
 if __name__=='__main__':
