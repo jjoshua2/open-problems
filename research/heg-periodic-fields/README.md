@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Spin singlets on projected crystals in 2D and 3D](winding/README.md)** · [Pairing derivation](winding/pairing.md) · [Backflow tests and 114-electron trial](winding/backflow.md)
+
 **[Spin-adapted singlets and projected crystals](spinsector/README.md)** · [Spin-sum derivations](spinsector/projection.md) · [Crowding coefficient](spinsector/crowding.md) · [Portable corrections](spinsector/trials.py)
 
 **[Crowding, mixed backflow and JAX checks](competition/README.md)** · [Spin sectors, crystal projection and low modes](competition/phase.md) · [New square evaluators](competition/candidate.py)

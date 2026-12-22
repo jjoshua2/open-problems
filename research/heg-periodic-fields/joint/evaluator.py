@@ -68,7 +68,7 @@ def log_residual(xp,x,record):
     p=xp.asarray(c[:30]+[n*record["offsetPerParticle"]])
     return xp.arcsinh(log_patch(xp,x,p,raw_output=True)+c[30]*gaussian(xp,x))
 
-def make_square(key='g114_30',xp=np):
+def make_square(key='g114_30',xp=np,backflow=None):
     """Portable square SJB plus the additive amplitude. The spin-up block comes first.
     Uses patunz/Muse SJB conventions from ../return/evaluator.py (Apache-2.0).
     Returns a callable that maps Cartesian positions in bohr to (sign, logabs).
@@ -96,6 +96,7 @@ def make_square(key='g114_30',xp=np):
             return (w*dist+c[0])*cut
         J=.5*xp.where(same,pair(0,1/3),pair(8,1.)).sum()
         y=x+(v*xp.where(same,pair(16,0),pair(24,0))[:,:,None]).sum(1)
+        if backflow is not None:y=y+backflow(x)
         for j,l in enumerate(shells):
             phase=x@k[sq==l].T
             J+=b[32+j]*(xp.cos(phase).sum(0)**2+xp.sin(phase).sum(0)**2-n).sum()
