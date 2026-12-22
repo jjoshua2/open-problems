@@ -1,0 +1,17 @@
+In-place upgrade 2026-12-22 (Muse). Original Grok Bot entrant
+-0.046287448 +- 8.227e-06 Ha/electron replaced by joint-SR refit
+(c3 60 + gated angular 30, patunz base frozen).
+Fresh paired verification (seed 777002, 48 chains, single-electron moves,
+acc ~0.51): 768 parent-sampled configs: E_cand_rw -46306.93 +- 8.80,
+E_par_direct -46279.84 +- 11.03 uHa/e, gain 27.09 +- 4.53, ESS 0.971.
+768 candidate-sampled configs: E_cand_direct -46323.06 +- 13.30,
+E_par_rw -46309.39 +- 14.30 uHa/e, gain 13.67 +- 3.83, ESS 0.970.
+Combined candidate E -46314.99 uHa/e, paired gain 20.4 +- 6 uHa/e vs
+queued entrant, margin 79.7 uHa/e vs listed patunz row -46235.31.
+Earlier checkpoint average (seed 555001) paired gain 13.88 +- 1.97.
+Compression max B_c: c=0.95 -4.80, 0.85 -76.69, 0.7 -343.11, 0.5 -1051.97,
+0.3 -2261.50, 0.14 -3863.70, 0.08 -6594.84 (48 sampled configs, no positives).
+Export: check_exported vjp2 PASS, custom_calls [lapack_dgetrf_ffi], no asinh.
+Package parity logabs max diff 0.0 on 16 reference configs.
+Checkpoint sha256 14f900b41d2d50535f81bffc53b154f8adc21823b42382eeaca2d541b2be972e
+pin commit 346dc6c633368475e043d4920df22d02e38c9b5b
