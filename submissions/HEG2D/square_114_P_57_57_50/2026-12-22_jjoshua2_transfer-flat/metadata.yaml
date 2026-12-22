@@ -1,0 +1,27 @@
+system: "transferred SJB + flat-profile wavelength correction + reciprocal/quarter layer"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_114_P_57_57_50"
+energy_per_site: -0.01973631
+sigma_per_site: 0.00001097
+sigma_method: "chains"
+samples: 3840
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/502db22963ef81f17d0823bab322c5acc7238af8/research/heg2d-ladder/submission-114b50"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/502db22963ef81f17d0823bab322c5acc7238af8/research/heg2d-ladder/submission-114b50/params.npz"
+  checkpoint_sha256: "eca22fc84b719a2b4f90847b690cc92c7408fc5c3c2dab2a625b2230e26e78b9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 3.0
+  notes: "Equilibration disclosure (3 fresh batches pooled equal-batch K=768 per locked amendment after batch1 gate failure): uniform-init estimator chains slope/half-diff batch1 -0.122/-3.89, batch2 -0.074/-2.24, batch3 -0.040/-1.33 uHa/e (all pass operative criteria); compressed-init diagnostic chains at rs=50 are known unequilibrated (diag gaps +177.8/+91.6/+127.1, diag chain_se 55/44/52; archived compressed chains were excluded for this) and were not used as estimator or gate. Per-batch margins/eff/maxW/equal-ancestor diagnostics are in the PR body. Batch2/3 SMC was resumed from stage-3 checkpoints after a host restart (RNG stream restarted at resume; valid SMC continuation). Per-batch: batch1 margin 80.3 +/- 10.9 eff 10.0 maxW 0.281 equal-anc -2.3; batch2 margin 77.4 +/- 23.0 eff 8.6 maxW 0.234 equal-anc -16.0; batch3 margin 107.2 +/- 25.7 eff 6.6 maxW 0.301 equal-anc -1.7. Entrant (protocol-v2 fresh-ancestor stratified SMC, K=768 fresh uniform-init ancestors x m=5 = 3840 particles, equilibration criteria passed (see disclosure), R=10 rejuvenation/stage): -19736.31 +/- 10.97 uHa/e (headline max-SE = max(block 2.17, cluster-sandwich 10.02, delete-ancestor jackknife 10.97)) = -0.01973631 +/- 0.00001097 Ha/e, margin 88.3 +/- 11.0 uHa/e (8.0 sigma max-SE) below sole listed variational row, Tanatar-Ceperley 1989 VMC SJ -19648 +/- 2 uHa/e; no listed projected row. Protocol-v2 gates PROVISIONAL GRADE - operative gates FAIL (eff/maxW), margin quoted with max-SE and gate failure disclosed; not headline grade: effective ancestors 24.5 (gate >=40), max ancestor weight 0.1004 (gate <=0.05), delete-one-ancestor LOO margin 79.7 to 89.7 (does not cross bar); split halves 87.7 vs 89.1. Equal-ancestor diagnostic margin -6.7 uHa/e disclosed (not headline estimator). Superseded provisional pooled estimate (12 shared ancestors): -19717.39 +/- 13.35, margin 69.4 +/- 13.4, gates failed (eff 3.56/12, maxW 0.481); consistency check only, not pooled into headline. Route: Portable size-transfer construction (portable.generate(114, 50, balanced), single-input size transfer, cutoff 225.944) at 57+57, rs=50. Predeclared flat arm bvec [1,0,0,1/4,-1/48]. No target-system fitting. Compression B_c screen (full flat-arm state, 48 configs, centered squeeze): worst -39788.8/-12657.0/-989.1 at c=0.14/0.5/0.85 - pass. Parity packaged state.py vs research: max|dlog| 0.0, sign match. AI involvement: ai (multiple AI systems under the account owner, incl. Muse Spark); harness: agent CLIs; prepared by AI, not checked by a person. Local verifier light score not completed (shared CPU host); disclosed - entrant is our own measurement, QMBL re-measurement decides. Forecast locked before fresh sampling in research notes; claim-check: no other open PR on this exact instance at posting."
+paper: null
+date: "2026-12-22"
