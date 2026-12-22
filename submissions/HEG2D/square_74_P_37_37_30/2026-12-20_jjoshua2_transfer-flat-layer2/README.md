@@ -1,35 +1,5 @@
-# HEG2D/square_74_P_37_37_30
+# HEG2D/square_74_P_37_37_30 alt rs30 in-place upgrade
 
-Entrant -0.0318735 ± 0.0000086 Ha/e, ~211.5 µHa/e below listed classic
-Tanatar-Ceperley -31662 µHa/e (all rows classic-only; no patunz/modern row).
+In-place upgrade (owner approved queue reset; best version wins) replacing queued entrant -31873.5+/-8.6 uHa/e, improvement 18.61+/-8.63 uHa/e, margin ~230.1 uHa/e below listed Tanatar-Ceperley classic -31662. Origin: Codex quadrupole/alternating orbital-amplitude candidate commit 9c27f19 (heg-periodic-fields). Muse independent verification: -31893.1+/-5.1 (768 configs, 32 chains, fdpsi), diff -1.0 z=0.20; kinetic warning is JF estimator variance; compression sampled PASS B_c max -316 at c=0.85, -22 at c=0.95. Export fix: arcsinh rewritten log(z+sqrt(z^2+1)), parity <=1.2e-13, verifier export check PASS (as-is mhlo.asinh fails allowlist). AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; entrant is constructing lane measurement with Muse independent check, QMBL re-measurement decides.
 
-Method: portable single-source transfer SJB generated at rs=30 (no target
-fitting) + reciprocal/quarter shadow layer (p = 1 + rs/20 = 2.5) +
-flat-profile wavelength correction, with the identical shadow layer composed
-twice (nested recover; ~2x eval cost vs single layer). Single-layer state
-direct-sampled at -31850.3 ± 14.2 µHa/e; paired layer2 gain by reweighting
-(ESS 0.688) +18.3 ± 10.4 (GREG) / +24.4 ± 12.8 (HT) µHa/e.
-
-Entrant energy: direct MCMC sampling of the composed state — 24 chains x
-2400 all-electron Metropolis steps (acceptance 0.380, burn-in 600, thin 30,
-1440 retained), finite-difference local energies on a 192-config subset
-(8/chain), chain-block SE 8.6 µHa/e, E_loc std 109.6 µHa/e, split R-hat
-1.047, no sign flips, max E_loc 2.7 sigma above mean. Reweighting cross-check
-from single-layer SMC samples: -31879.9 ± 9.4 µHa/e, consistent.
-
-Competing entry: PR #78 (Grok Bot, same account) covers this instance;
-incremental margin vs its light estimate (-31799.82 ± 5.00) is
-73.6 ± 10.0 µHa/e, vs its direct VMC (-31733.02 ± 10.2) 140.4 ± 13.3 µHa/e.
-
-Compression: packaged-state B_c max -12070/-4596/-383 at c=0.14/0.5/0.85 —
-pass (72-config C screen: -12043/-4510/-345). Logpsi parity packaged JAX vs
-independent C implementation max |dlog| 2.1e-5 (n=8, sign match; C recover is
-a 3-iteration fixed-point approximation).
-
-Code/checkpoint pinned at jjoshua2/open-problems@156a5c4
-research/heg2d-rs50/neural/HEG2D-size/submission-74b30-layer2,
-checkpoint sha256 3870ba73...
-
-Caveats: local verifier light score not completed on shared CPU host; not
-claimed. Prepared by Muse at account owner direction; posted with owner
-approval.
+Entrant -0.03189211 +/- 7.3e-07 Ha/e.
