@@ -2,7 +2,7 @@ system: "SJB + quadrupole/alternating orbital-amplitude (Codex alt rs30)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "multiple AI systems under the account owner (incl. Codex, Muse Spark)"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_74_P_37_37_30"
 energy_per_site: -0.03189211
@@ -24,4 +24,4 @@ compute:
   cpu_core_hours: 6.0
   notes: "In-place upgrade (owner approved queue reset; best version wins) replacing queued entrant -31873.5+/-8.6 uHa/e, improvement 18.61+/-8.63 uHa/e, margin ~230.1 uHa/e below listed Tanatar-Ceperley classic -31662. Origin: Codex quadrupole/alternating orbital-amplitude candidate commit 9c27f19 (heg-periodic-fields). Muse independent verification: -31893.1+/-5.1 (768 configs, 32 chains, fdpsi), diff -1.0 z=0.20; kinetic warning is JF estimator variance; compression sampled PASS B_c max -316 at c=0.85, -22 at c=0.95. Export fix: arcsinh rewritten log(z+sqrt(z^2+1)), parity <=1.2e-13, verifier export check PASS (as-is mhlo.asinh fails allowlist). AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; entrant is constructing lane measurement with Muse independent check, QMBL re-measurement decides."
 paper: null
-date: "2026-12-21"
+date: "2026-12-20"
