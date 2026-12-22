@@ -1,27 +1,27 @@
-system: "SJB + quadrupole/alternating orbital-amplitude (Codex alt rs30)"
+system: "SJB + Gaussian residual + Padé triple field + Fourier charge shells (Codex/Gemini extended rs30)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_74_P_37_37_30"
-energy_per_site: -0.03189211
-sigma_per_site: 7.3e-07
+energy_per_site: -0.03190419
+sigma_per_site: 1.64e-06
 sigma_method: "chains"
-samples: 768
+samples: 10240
 state:
   framework: "jax"
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/992818b5ee87249619a350a96e293a2b112404bb/research/heg2d-alt30/submission-alt30"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/992818b5ee87249619a350a96e293a2b112404bb/research/heg2d-alt30/submission-alt30/square.json"
-  checkpoint_sha256: "45e8bef5d8001f29d93b116ec8398ddd08db956712f2c123ff1fd8d341f0c9cc"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b32df4cfd4311add9abeb2335fe654ba7eb54eb9/research/heg2d-ext30/submission-ext30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b32df4cfd4311add9abeb2335fe654ba7eb54eb9/research/heg2d-ext30/submission-ext30/checkpoint.json"
+  checkpoint_sha256: "ba2953e99250fcd1499ef5df3ed2bd2c09e0d80a3b0c8f8e2fd7cc5ad5882755"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU"
   gpu_hours: 0
-  cpu_core_hours: 6.0
-  notes: "In-place upgrade (owner approved queue reset; best version wins) replacing queued entrant -31873.5+/-8.6 uHa/e, improvement 18.61+/-8.63 uHa/e, margin ~230.1 uHa/e below listed Tanatar-Ceperley classic -31662. Origin: Codex quadrupole/alternating orbital-amplitude candidate commit 9c27f19 (heg-periodic-fields). Muse independent verification: -31893.1+/-5.1 (768 configs, 32 chains, fdpsi), diff -1.0 z=0.20; kinetic warning is JF estimator variance; compression sampled PASS B_c max -316 at c=0.85, -22 at c=0.95. Export fix: arcsinh rewritten log(z+sqrt(z^2+1)), parity <=1.2e-13, verifier export check PASS (as-is mhlo.asinh fails allowlist). AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; entrant is constructing lane measurement with Muse independent check, QMBL re-measurement decides."
+  cpu_core_hours: 8.0
+  notes: "In-place upgrade (owner approved queue reset; best version wins, standing permission to improve) replacing queued entrant -31892.11 uHa/e, improvement 12.08 uHa/e, margin ~242.2 uHa/e below listed Tanatar-Ceperley classic -31662.0. Origin: Codex/Gemini extended Padé + Fourier charge-shell model on g parent, commit ff4485b (heg-periodic-fields spectra, make_extended all variant), direct sample 16x640. Muse independent verification: paired IBP bridge on saved alt configs (768, 32 chains, ESS 0.85) -31902.8+/-5.7 uHa/e, diff vs claim +1.3 z=0.23; direct MCMC analytic-Laplacian subset (64 configs) -31901.9+/-10.5; compression sampled PASS B_c max -315 at c=0.85, -24 at c=0.95; verifier export check PASS (inverse hyperbolic sine rewritten log(z+sqrt(z^2+1)), custom calls lapack_dgetrf_ffi only). AI involvement ai, multiple AI systems incl Codex/Gemini and Muse Spark, not checked by a person. Local verifier light score not completed; entrant is constructing lane measurement with Muse independent checks, QMBL re-measurement decides."
 paper: null
 date: "2026-12-20"
