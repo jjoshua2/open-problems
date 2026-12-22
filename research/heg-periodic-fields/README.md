@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Padé and Fourier gains, cubic spin response and optimizer checks](spectra/README.md)** · [Square evaluators](spectra/pade.py) · [Direct runs](spectra/results.md)
+
 **[Coupled updates, transferable Gaussians and 120-electron twist tests](joint/README.md)** · [Square evaluator](joint/evaluator.py) · [Weights](joint/weights.json) · [Results](joint/data/summary.json)
 
 **[Three-body source, alternating orbitals and the melting window](response/README.md)** · [Evaluator](response/evaluator.py) · [Weights](response/square.json) · [Results](response/data/summary.json)
