@@ -1,0 +1,47 @@
+# sc114/2 free-first upgrade — construction + packaging log (2026-12-21)
+In-place upgrade of PR #124 pushed under owner standing permission
+(queue reset accepted, best version wins).
+Locked (PLAN_LOCK): improvement 38,900 [36,500, 40,000] uHa/e vs HF
+45,545.994 (PR #124); projected FN-DMC 4,869.994; locked residual ~+1,770.
+Band exit = falsification, no re-banding.
+
+## Construction
+Kernel: fcc102/2 numpy kernel generalized to cubic sc N=114, A=L*I,
+L=15.632478, Lc=6.514446 absolute (sc66 rs2), occupied 57/spin closed
+shell, p shells first 4 cubic G shells. Arms (24 chains, warmup 5x500,
+collect 1500/25): verbatim sc66/2 u/eta p=0 E=11328.3+-1229.2 R-hat
+1.257; x0.75 amplitude refit E=13128.1+-1236.1 R-hat 1.292. Pick verbatim.
+SR 14 iters column-standardized ESS-guarded (ESS 0.71..0.93), fitting E
+13159 -> 4217..5709 oscillation (fitting values not entrant estimates;
+fresh-chain safeguard per fcc102 mirage lesson). Theta predeclared =
+SR average it>=7 (sr_avg.npz).
+
+## Entrant (pooled same-theta fresh direct MCMC)
+Two fresh uniform-start all-electron evals (tune, warmup 6x500, collect
+4000 sweeps every 25, 24x160):
+- seed 20261231: E=4811.9+-127.3 chain SE, R-hat 1.002, lag1 0.21,
+  compression pass (Bc max -4.10 at c=0.98, pair worst 2.77).
+- seed 20270101: E=5141.9+-173.6, R-hat 1.007, compression pass
+  (Bc max -4.59, pair worst 5.07).
+  (First attempt at this seed was killed by a runtime restart before
+  writing output; rerun with same seed/protocol.)
+Pooled 48x160=7680: E=4976.9 uHa/e, chain/ancestor SE 109.2, R-hat
+pooled 1.005, eloc std 7576. Headline SE = sqrt(109.2^2+200^2)=227.9
+(spread allowance max(200,|E1-E2|/2)=200, disclosed).
+Entrant 0.00497690+-0.00022787 Ha/e. Improvement vs HF 40,569.1;
+residual vs projected +106.9. **Locked band falsified high side:
+improvement exceeds band top 40,000 by 569.1 (2.5 headline SE);
+residual ~+107 not ~+1,770. No re-banding.**
+
+## c3 decision: REJECTED, c3=0 shipped
+Cross-fitted paired screening (960 configs, exact quadratic eloc(c),
+ridge 3e-4..1e-1, adoption gain>max(2SE,150), ESS>0.3, eff-anc>=12):
+gains negative every ridge, best -42.2+-146.9 at ridge 0.1 (ESS 0.943,
+eff-anc 23.4); in-sample also ~0/negative. Mirrors sc66/2 c3 rejection.
+Files c3_screen.py/.log/.json, c3_verdict.json, c3_quad.npz.
+
+## Package
+state.py JAX build(instance), 57+57 rs2, Lc absolute; params.npz
+theta36 + c3=0, sha256 in metadata. Parity max|dlogabs| 1.99e-13
+(incl random c3), swap flip exact. Local verifier light score not
+completed (disclosed). Cap 2 threads, nice 10.

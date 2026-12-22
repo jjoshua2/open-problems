@@ -1,0 +1,7 @@
+{
+ "max_dlogabs": 1.9895196601282805e-13,
+ "max_dlogabs_random_c3": 1.9895196601282805e-13,
+ "swap_sign_flip_exact": true,
+ "swap_max_dlogabs": 6.394884621840902e-14,
+ "n_configs": 64
+}
