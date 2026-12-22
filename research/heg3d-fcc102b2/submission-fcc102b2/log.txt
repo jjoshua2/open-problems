@@ -1,0 +1,79 @@
+# fcc102/2 free-first upgrade — verdict (2026-12-21/22, lane B)
+Construction only. No posting, no GitHub writes, no commits to queued PR branches.
+Locked (PLAN_LOCK): improvement 36,300, band [34,000, 37,300] uHa/e vs HF
+38,707.823; projected FN-DMC +810; locked residual ~+1,600.
+
+## Headline (final independent direct MCMC, seed 999, fresh uniform start,
+## 8x500 warmup, 24 chains x 150 collected every 25 sweeps)
+- E = 567.1 +- 255.9 uHa/e (headline SE = max(chain-block, ancestor jackknife);
+  both 255.9), R-hat 1.009, lag1(eloc) 0.30, eloc std ~9.2k uHa/e
+- Improvement vs HF = 38,140.7 +- 255.9 uHa/e
+- Residual vs projected = -242.9 uHa/e
+- **Band exit above: improvement exceeds band top 37,300 by 840.7 (3.3 SE).
+  Locked prediction FALSIFIED on the high side (residual ~0, not ~+1,600).
+  No re-banding.**
+- Compression: B_c max -4.3 (c=0.98) to -5,568 (c=0.14), all frac(B>=2)=0;
+  pair/all screen worst B=2.80, pass.
+- State: final_state.npz (theta = sr_last after SR it5 update; p-shells
+  [-0.0140,-0.00697,-0.000974,-0.000197]).
+
+## Mirage adjudication (mean below projected = flag; independent checks)
+Final E 567 < projected 810, so the mirage gate fired. Checks:
+1. Three fresh-start all-electron evals agree: sr_best (it2 theta)
+   736.3+-484.9 (R-hat 1.039), sr_last 1,039.8+-374.6 (seed 888, R-hat 1.013),
+   sr_last 567.1+-255.9 (seed 999). Pooled sr_last ~717+-212.
+2. Independent single-electron Metropolis (step 0.35, acc 0.83) from eval
+   configs, 60 sweeps in 6 blocks: block E 763,425,-887,2613,999,1258,
+   mean 862 uHa/e — consistent, no drift toward locked-residual E~2,408.
+   (Audit stopped at sweep 60 by a service restart; 80 planned.)
+3. FD-laplacian eloc vs kernel eloc on 6 eval configs: mean diff -4.6 uHa/e
+   (individual within FD truncation). No JAX in env (audit_jax.py preserved,
+   ModuleNotFoundError logged).
+4. No clustering: S(Gmin)=0.187 (uniform ~1.02), pair fractions below uniform
+   at all r<2 (correlation hole), u/eta profiles sane.
+Conclusion: sub-projected mean is not a clustered-chain mirage within these
+checks; SJB variational E at fcc102/2 sits at/below the FN-DMC projected row.
+Same pattern as sc66/2 SR fresh eval (residual -1,037, unverified there).
+
+## Construction
+- fcc primitive cell A=0.5a[[0,1,1],[1,0,1],[1,1,0]], Om=3418.05, Gamma twist.
+  Occupied 51/spin closed shell, shells 1,8,6,12,24, inversion-symmetric
+  => real [1,cos,sin] determinant (25 half-shell), |det_real| prop |det_cplx|
+  (offset std 4.4e-14). No complex-phase handling needed.
+- Fractional-coordinate MIC; LC=6.514446 (sc66/2 absolute radial transfer,
+  same rs). Frac-boundary plane distance 6.903>LC => u/eta smooth periodic;
+  frac-MIC == true MIC for all sampled r<LC pairs.
+- p-shells: first 4 reciprocal (bcc) G shells, counts 8,6,12,24, reset to 0
+  at transfer, fitted by SR.
+- Ewald kappa=0.4: vs measure.py pair_energy+N*xi max diff 0.059 uHa/e;
+  xi_setup = 2*xi_measure. HF analytic reproduced exactly: 38,707.823
+  (T 276,181.058, Ex -141,603.095, xi -95,870.140). HF local kinetic constant
+  exact. Grad FD max diff <=1.2e-5; lap FD within truncation; Ok FD converges
+  to analytic as ht->0 (Ok scale to 6e8 from r^7 basis).
+- HF all-electron MCMC (theta=0,gamma=0): 34,430+-2,423, pull -1.77 vs
+  analytic, eloc std 31,671 — poor mixing without Jastrow, chain means
+  10.7k-54.4k. Sampler autocorrelation, not an energy bug (components exact).
+
+## Arms / SR (negatives preserved)
+- x05p0 (sc66 x05 radial verbatim, p=0): E=5,880.6+-785.3, improvement
+  32,827.2, R-hat 1.077, compression pass. Proceed gate (>20,000, not mirage)
+  PASS.
+- x025p0 (half amplitude again, cusp retained): E=13,147.8+-1,526.0,
+  improvement 25,560.1, R-hat 1.294 — worse and less equilibrated. Rejected.
+- SR (column-standardized, ESS>=0.5 guard, cap 1.2) from x05p0, fitting E:
+  it0 9,206 -> it1 2,224 -> it2 2,008 -> it3 634 -> it4 467 -> it5 -716.
+  Stopped at it5: fitting E below projected and falling = inherited-chain
+  mirage feedback (fresh eval of same theta: 567-1,040, i.e. fitting biased
+  low by ~1.3-1.8k). sr_best excludes sub-projected thetas (it2 theta).
+  Theta nevertheless genuinely strong; do not run SR longer without
+  fresh-chain / longer-discard safeguards.
+- c3: NOT attempted. Base already above band top; c3 (~hundreds) would only
+  deepen band exit, and time/contamination budget was spent on adjudication.
+  Revisit only if packaging decision wants max margin.
+
+## Files
+fcc102.py (kernel/Ewald/samplers), driver.py (arms/SR/eval/compression/audit),
+validation.json, arms.json, sr_hist_it5.json, eval_sr_best_777.json,
+eval_sr_last_it5_888.json, eval_sr_last_it5_999.json (final), audit_single.log,
+audit_fd_eloc.json, diagnostics_sr_best.json, final_state.npz, summary.json.
+Cap: 2 threads, nice 10 throughout.
