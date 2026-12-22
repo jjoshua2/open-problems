@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Smoothed Padé, 3D profiles and sampling at nodes](spinfit/README.md)** · [Spin response through melting](spinfit/response.md) · [Trial functions](spinfit/trial.py)
+
 **[Padé and Fourier gains, cubic spin response and optimizer checks](spectra/README.md)** · [Square evaluators](spectra/pade.py) · [Direct runs](spectra/results.md)
 
 **[Coupled updates, transferable Gaussians and 120-electron twist tests](joint/README.md)** · [Square evaluator](joint/evaluator.py) · [Weights](joint/weights.json) · [Results](joint/data/summary.json)
