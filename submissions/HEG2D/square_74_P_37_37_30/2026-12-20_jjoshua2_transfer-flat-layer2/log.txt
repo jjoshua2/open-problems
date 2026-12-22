@@ -1,22 +1,5 @@
-HEG2D/square_74_P_37_37_30 — transferred SJB + reciprocal/quarter + flat-profile, identical layer composed twice
-Date: 2026-12-20. Team jjoshua2. AI involvement: ai (multiple AI systems under account owner, incl. Muse Spark); posted with owner approval.
+# HEG2D/square_74_P_37_37_30 alt rs30 in-place upgrade
 
-Entrant: -31873.5 +/- 8.6 microHa/e (direct MCMC, chain-block SE), margin 211.5 vs listed classic -31662.
-Single-layer state: -31850.3 +/- 14.2 (direct SMC). Paired layer2 gain (reweighting, ESS 0.688): +18.3 +/- 10.4 GREG, +24.4 +/- 12.8 HT microHa/e.
-Reweighted layer2 cross-check: -31879.9 +/- 9.4 microHa/e (GREG), -31877.1 +/- 10.1 (HT). Consistent with direct.
-Competing PR #78 (Grok Bot, same account): light -31799.82 +/- 5.00, direct VMC -31733.02 +/- 10.2 microHa/e.
-Incremental: 73.6 +/- 10.0 vs light, 140.4 +/- 13.3 vs direct VMC.
+In-place upgrade (owner approved queue reset; best version wins) replacing queued entrant -31873.5+/-8.6 uHa/e, improvement 18.61+/-8.63 uHa/e, margin ~230.1 uHa/e below listed Tanatar-Ceperley classic -31662. Origin: Codex quadrupole/alternating orbital-amplitude candidate commit 9c27f19 (heg-periodic-fields). Muse independent verification: -31893.1+/-5.1 (768 configs, 32 chains, fdpsi), diff -1.0 z=0.20; kinetic warning is JF estimator variance; compression sampled PASS B_c max -316 at c=0.85, -22 at c=0.95. Export fix: arcsinh rewritten log(z+sqrt(z^2+1)), parity <=1.2e-13, verifier export check PASS (as-is mhlo.asinh fails allowlist). AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; entrant is constructing lane measurement with Muse independent check, QMBL re-measurement decides.
 
-Direct sampling: 24 chains x 2400 all-electron Metropolis steps, sigma 0.0032 frac, acceptance 0.380,
-burn-in 600, thin 30, 1440 retained. FD local energies (h=2.5e-4 frac) + verifier Ewald on 192 configs (8/chain):
-mean -31873.5, block SE 8.6, naive SE 7.9, std 109.6, median -31868.9, min -32239.6, max -31575.3 microHa/e,
-split R-hat 1.047, no FD sign flips.
-Sampling/eval via independent C transcription of the state (mode truncation |w|>1e-7 in log_change;
-fast vs exact logpsi diff <=1e-4 on 8 configs).
-Parity: packaged JAX state vs C exact max |dlog| 2.1e-5, n=8, sign match.
-Compression B_c: packaged JAX (n=8) max -12069.8/-4596.3/-383.0 at c=0.14/0.5/0.85, pass;
-C screen (72 configs) arm2 max -12043/-4510/-345, pass.
-Pin: jjoshua2/open-problems branch heg2d-74b30-layer2-submission @ 156a5c4fec25a8f761d494622b182515557af410,
-research/heg2d-rs50/neural/HEG2D-size/submission-74b30-layer2 (state.py blob 2658a681, params.npz blob c4b0956a,
-blob-verified byte-identical; params sha256 3870ba737365208a5a76f3734e15b4a98ee985a3bfbf96c2453375498efb7eee).
-Local verifier light score not completed on shared CPU host; not claimed.
+Entrant -0.03189211 +/- 7.3e-07 Ha/e.
