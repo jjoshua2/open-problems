@@ -1,0 +1,10 @@
+Muse 42B/30 in-place upgrade run, 2026-12-22 (CPU, single-electron MCMC)
+parent pooled (32ch x 64, seeds 43031/43032): -31912.86 +- 3.89 uHa/e
+cross-sample combined ridge0.3 gains: 5.71+-2.93 / 10.32+-3.05 uHa/e; quadonly ~0
+candidate direct (16ch x 64, seed 43033): -31928.58 +- 6.14 uHa/e
+parent fresh direct (seed 43034): -31913.36 +- 5.69 uHa/e
+bidirectional reweight gains: 7.96+-2.40 (ESS 0.833), 6.65+-4.56 (ESS 0.839)
+compression B_c max: c=0.08 -4407, 0.3 -1277, 0.5 -441, 0.7 -110, 0.85 -31.8, 0.95 -1.71; 0/16 trapped
+export parity JAX x64 vs NumPy: 6.4e-13
+entrant pooled estimate: -31923.5 +- 5.0 uHa/e
+validator fix: agents.json names + folder date (2026-12-17)
