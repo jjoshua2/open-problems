@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Crowding, mixed backflow and JAX checks](competition/README.md)** · [Spin sectors, crystal projection and low modes](competition/phase.md) · [New square evaluators](competition/candidate.py)
+
 **[Variational coefficients and mixed radial fields](lowq/README.md)** · [Low-wavevector tests in 64 and 128 electrons](lowq/phase.md) · [Portable trial functions](lowq/portable.py)
 
 **[Smoothed Padé, 3D profiles and sampling at nodes](spinfit/README.md)** · [Spin response through melting](spinfit/response.md) · [Trial functions](spinfit/trial.py)
