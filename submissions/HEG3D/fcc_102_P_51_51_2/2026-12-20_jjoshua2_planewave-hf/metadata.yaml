@@ -24,4 +24,4 @@ compute:
   cpu_core_hours: 3.0
   notes: "In-place upgrade target PR #126 HF first state 0.03870782 Ha/e; improvement 37951.7 uHa/e. Pooled fresh direct MCMC seeds 888+999, 48 chains. Compression pass, parity 1.3e-13. Local verifier light score not completed (disclosed). Locked band falsified high side, disclosed."
 paper: null
-date: "2026-12-21"
+date: "2026-12-20"  # folder date; SJB in-place upgrade 2026-12-21
