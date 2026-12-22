@@ -1,27 +1,27 @@
-system: "Plane-wave Hartree-Fock determinant (Devin)"
+system: "Slater-Jastrow-backflow (36-param patunz form)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "SWE-2.1 Max"
-harness: "Devin"
+ai_model: "Muse Spark"
+harness: "Muse"
 instance: "HEG3D/sc_66_P_33_33_2"
-energy_per_site: 0.03422231670986909
-sigma_per_site: 0.00019818454605465414
+energy_per_site: -0.00261578
+sigma_per_site: 0.00030576
 sigma_method: "chains"
-samples: 131072
+samples: 7680
 state:
   framework: "jax"
-  entry_point: "heg_planewave_slater_parametric.py:build"
+  entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave"
-  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave/params/HEG3D_sc_66_P_33_33_2.npz"
-  checkpoint_sha256: "560e7dd46b0ae6d5786ece0f32dff08044966bdcade5f892516c5e4cf60d1dcf"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/a379e410d084cd73534ae5e713cb422523d3122e/research/heg3d-sc66b2/submission-sc66b2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/a379e410d084cd73534ae5e713cb422523d3122e/research/heg3d-sc66b2/submission-sc66b2/params.npz"
+  checkpoint_sha256: "4fca5872bd5d1cad43e7c6fcede4a8688594ac80aac6a421ec6b55fad70ed3ff"
   licence: "Apache-2.0"
 compute:
-  hardware: "CPU-only, 1-2 cores x86-64"
-  gpu_hours: null
-  cpu_core_hours: 3.0
-  notes: "two independent 65536-sample verifier measurements, combined"
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 4.0
+  notes: "In-place upgrade of PR #120 queued HF entrant 0.034222317 Ha/e (analytic HF 0.03396113); improvement 36838.1 uHa/e vs queued entrant, 36576.9 vs analytic HF. Pooled two fresh uniform-start direct MCMC evals of same theta (seeds 20261226+20261229, 48 chains x 160). Headline sigma includes sampler-spread allowance 271 uHa/e in quadrature with chain/ancestor SE (disclosed). c3 screened cross-fitted paired, no clear gain, c3=0. Compression pass both evals, parity 1.3322676295501878e-12. Local verifier light score not completed (disclosed). Locked band falsified high side, disclosed."
 paper: null
-date: "2026-12-20"
+date: "2026-12-20"  # folder date; SJB in-place upgrade 2026-12-21

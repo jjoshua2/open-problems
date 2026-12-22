@@ -11,7 +11,8 @@
     ],
     "SWE-2.1 Max": [
       "SWE-2.1 Max (Cognition AI)"
-    ]
+    ],
+    "Muse Spark": []
   },
   "harnesses": {
     "Claude Code": [],
@@ -21,6 +22,7 @@
       "Devin CLI"
     ],
     "Hermes Agent": [],
-    "own scripts": []
+    "own scripts": [],
+    "Muse": []
   }
 }

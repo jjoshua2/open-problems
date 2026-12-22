@@ -1,8 +1,58 @@
-combined verifier output:
-{
- "energy_per_site": 0.03422231670986909,
- "sigma_per_site": 0.00019818454605465414,
- "verified": true,
- "claim_ready": true,
- "first_state_candidate": true
-}
+# sc66/2 free-first upgrade — packaging log (2026-12-21/22)
+In-place upgrade of PR #120 pushed 2026-12-21 (owner-approved queue
+reset). Pin a379e410d084cd73534ae5e713cb422523d3122e research/heg3d-sc66b2/submission-sc66b2.
+Locked (PLAN_LOCK): improvement 34,300 [32,000, 35,500] uHa/e vs HF
+33,961.132 (PR #120); projected FN-DMC -2,080; locked residual ~+1,700.
+Band exit = falsification, no re-banding.
+
+## Entrant (pooled same-theta fresh direct MCMC)
+Theta = sr_avg_rerun (SR average from it>=8, rerun lane; init x0.5
+density-rescaled sc66 rs=5). Two fresh uniform-start all-electron
+evals, identical protocol (tune, warmup 6x500 sweeps, collect 4000
+sweeps every 25, 24 chains x 160):
+- seed 20261226 (final_rerun): E=-2,344.5+-180.1 chain SE, R-hat 1.003,
+  lag1 0.111, halves -2,133.9/-2,555.2, acc 0.559, compression pass
+  (Bc max -1.00 at c=0.98 to -2,622 at c=0.14; pair worst B 2.44).
+- seed 20261229 (final_base_pkg): E=-2,887.0+-206.2 chain SE,
+  R-hat 1.001, lag1 0.088, halves -3,056.3/-2,717.8, acc 0.559,
+  warmup block E no drift trend, compression pass (Bc max -0.88 at
+  c=0.98 to -2,610 at c=0.14; pair worst B 2.28).
+Eval means differ by 542.5 uHa/e (~2.0 combined chain SE): sampler
+spread is real at this cell (cf. prior-theta adjudication).
+Pooled 48x160=7,680 configs: E=-2,615.8 uHa/e, chain/ancestor-JK
+SE 141.1, R-hat pooled 1.003, eloc std 10,172.
+Headline SE = sqrt(141.1^2 + spread^2), spread=max(200,|E1-E2|/2)
+=271.3 => 305.8 uHa/e. Entrant -0.00261578+-0.00030576 Ha/e.
+Improvement vs HF 36,576.9 uHa/e; residual vs projected -535.8.
+**Locked band falsified on high side: improvement exceeds band top
+35,500 by 1,076.9 (3.5 headline SE); residual ~-536 not ~+1,700.
+No re-banding.** Sub-projected mean adjudicated not a mirage:
+cross-started AE/single-electron samplers agree on prior theta
+(best -2.4 to -2.6k, do not claim -3,152), compression pass,
+R-hat~1.00, no warmup drift; same pattern fcc102/2.
+
+## c3 decision: REJECTED/deferred, c3=0 shipped
+Cross-fitted paired screening on final_rerun configs (every 4th,
+24x40=960; exact quadratic eloc(c) from feature derivatives, FD-
+verified; 2-fold by chain; ridge 3e-4..1e-1; predeclared adoption:
+gain>max(2 JK-SE,150), ESS>0.3, eff-anc>=12, compression pass).
+Gains negative at every ridge, in-sample too: ridge 0.1 best
+-204.5+-85.5 cross-fitted (ESS 0.941, eff-anc 22.8), 0.03:
+-242.9+-103.3, 0.01: -328.2+-140.1, 3e-3: -508.6+-188.8,
+1e-3: -665.1+-218.8, 3e-4: -753.7+-233.6. No churn: base-only,
+mirroring fcc102/2 (c3 not attempted there). Files c3_screen_pkg.py/
+.log/.json, c3_verdict_pkg.json, c3_quad.npz.
+Negatives preserved: prior theta AE -3,152 vs single -1,749 short-run
+fluctuation (adjudicated); sr_last rerun -2,035.2+-486.0 (not chosen,
+sr_avg preferred); x05 arm 404.8+-599.5.
+
+## Package
+state.py: JAX build(instance) contract, geometry adapted from packaged
+sc66 rs=5 state (rs check 2.0, Lc=L/2=6.514446), c3 term present with
+c3=0 params. params.npz: u_par/u_anti/eta_par/eta_anti (8 each), p(4),
+c3(12)=0, ls/w_frac/r0_frac, theta36; sha256 in metadata.yaml.
+Parity JAX vs numpy kernel (64 configs incl. uniform): max|dlogabs|
+1.33e-12, same with random c3 (feature geometry check), same-spin
+swap sign flip exact, swap |dlogabs| 2.8e-14. metadata PIN_PENDING.
+Local verifier light score not completed (disclosed in metadata/README).
+Cap ~2 threads, nice 10 throughout.
