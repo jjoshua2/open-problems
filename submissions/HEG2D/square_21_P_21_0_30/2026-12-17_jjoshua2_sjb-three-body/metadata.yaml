@@ -1,0 +1,27 @@
+system: "patunz Slater-Jastrow-backflow + refit blind 18 three-body + 45 extension + gated angular30 (Muse upgrade of Grok Bot entrant; angular recipe Codex)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_21_P_21_0_30"
+energy_per_site: -0.032049734199
+sigma_per_site: 3.34401e-06
+sigma_method: "chains"
+samples: 1152
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-21p30-upgrade/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/8bf350343b417d6038f1da7d830580800996e9c5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8bf350343b417d6038f1da7d830580800996e9c5/qmbl-heg2d-21p30-upgrade/states/square_21_P_21_0_30/params.npz"
+  checkpoint_sha256: "197f11496c7b29db6b1ce499db988120b8cc73a3ad6916aca1d8c516d0380d9c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "In-place upgrade (2026-12-22, Muse) of the queued Grok Bot entrant (-0.032047720 +- 3.23e-06 Ha/electron). Joint stochastic-reconfiguration refit of blind 18 three-body + 45 extension + gated angular30 coefficients (patunz 36 base parameters frozen; angular block = pair/dipole/quadrupole, gated s=2, recipe from Codex heg-periodic-fields 9c27f19), exact analytic local energies, Polyak-averaged checkpoints. Fresh paired verification: 576 parent-sampled + 576 candidate-sampled configs, exact local energies, reweighting both directions (ESS 0.999/0.999), paired gain 2.01 +- 0.88 microhartree/electron vs the queued entrant (directions 2.08 +- 1.21 and 1.95 +- 1.29). Claimed energy anchors to the queued claim minus the paired gain: -0.032049734 +- 3.34e-06 Ha/electron, 32.6 microhartree/electron below the listed patunz row (-0.03201713). Local estimate only, not a full verifier two-seed score; QMBL re-measurement decides. Compression audit on sampled configs: max B_c 1.72 at c=0.95, -18.0 at c=0.85, -1967 at c=0.08 (no worse than parent). StableHLO export check (vjp order 2) PASS, arcsinh in log form, custom calls ['lapack_dgetrf_ffi']. AI-prepared, not checked by a person."
+paper: null
+date: "2026-12-17"
