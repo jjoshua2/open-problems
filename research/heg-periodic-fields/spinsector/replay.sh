@@ -35,3 +35,4 @@ python spinsector/deep.py FM32 LFM0 LFM1
 python spinsector/window.py LFM0 LFM1
 python spinsector/sector_summary.py
 python spinsector/peaks.py
+python spinsector/brute.py
