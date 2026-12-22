@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow antiferromagnetic bcc Wigner crystal (periodic Gaussian orbitals, backflow, crystal-field and pair plane-wave Jastrow; Grok Bot)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG3D/bcc_64_P_32_32_90"
+energy_per_site: -0.00845580493299822
+sigma_per_site: 5.419772446804798e-07
+sigma_method: "chains"
+samples: 16384
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-bcc64-32-32-90/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/qmbl-heg3d-bcc64-32-32-90-code"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-bcc64-32-32-90-code/qmbl-heg3d-bcc64-32-32-90/params.npz"
+  checkpoint_sha256: "f4225d73a641baae581ebb6e59c94209f1ba6370013e335b9e692dbc01b8def6"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4.7
+  notes: "op_verify.py v1.11 score, seed 171217, longer sample budget --min-samples 16384 (4 blocks of 4,096; fixed 2,000-move burn-in), local-energy chunked at QV_CHUNK=2 via a checkpointing wrapper, resumed across wall-guard exits. Parameters from stochastic-reconfiguration optimization of the 49-parameter SJB bcc crystal state, initialized from the r_s = 80 state."
+paper: null
+date: "2026-12-21"

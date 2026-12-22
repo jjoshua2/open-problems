@@ -1,0 +1,604 @@
+=== op_verify.py logpsi-check (16 configs) ===
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax"
+}
+
+=== op_verify.py score, seed 171217, --min-samples 16384 (checkpointed, resumed across wall-guard exits; full logs) ===
+[heg] HEG3D/bcc_64_P_32_32_90: all-electron Gaussian Metropolis, 128 chains, 64 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 8.0 h; seed 171217
+[heg-ckpt] resumed 1 blocks (4096/16384 samples) from /workspace/hub75_sweep/bcc64/bcc64_32_32_90/official/ov_ckpt_16384
+[heg-ckpt] saved sampled blk 1 (4096 configs, 333.9s)
+[heg-ckpt] eval_e blk 1: saved 32/4096 (350.2s)
+[heg-ckpt] eval_e blk 1: saved 64/4096 (364.5s)
+[heg-ckpt] eval_e blk 1: saved 96/4096 (378.4s)
+[heg-ckpt] eval_e blk 1: saved 128/4096 (392.6s)
+[heg-ckpt] eval_e blk 1: saved 160/4096 (406.8s)
+[heg-ckpt] eval_e blk 1: saved 192/4096 (420.4s)
+[heg-ckpt] eval_e blk 1: saved 224/4096 (433.4s)
+[heg-ckpt] eval_e blk 1: saved 256/4096 (447.2s)
+[heg-ckpt] eval_e blk 1: saved 288/4096 (460.5s)
+[heg-ckpt] eval_e blk 1: saved 320/4096 (474.5s)
+[heg-ckpt] eval_e blk 1: saved 352/4096 (487.9s)
+[heg-ckpt] eval_e blk 1: saved 384/4096 (501.1s)
+[heg-ckpt] eval_e blk 1: saved 416/4096 (514.0s)
+[heg-ckpt] eval_e blk 1: saved 448/4096 (527.1s)
+[heg-ckpt] eval_e blk 1: saved 480/4096 (540.7s)
+[heg-ckpt] eval_e blk 1: saved 512/4096 (554.3s)
+[heg-ckpt] eval_e blk 1: saved 544/4096 (568.4s)
+[heg-ckpt] eval_e blk 1: saved 576/4096 (582.4s)
+[heg-ckpt] eval_e blk 1: saved 608/4096 (597.0s)
+[heg-ckpt] eval_e blk 1: saved 640/4096 (610.8s)
+[heg-ckpt] eval_e blk 1: saved 672/4096 (625.1s)
+[heg-ckpt] eval_e blk 1: saved 704/4096 (639.2s)
+[heg-ckpt] eval_e blk 1: saved 736/4096 (652.8s)
+[heg-ckpt] eval_e blk 1: saved 768/4096 (665.7s)
+[heg-ckpt] eval_e blk 1: saved 800/4096 (678.6s)
+[heg-ckpt] eval_e blk 1: saved 832/4096 (691.9s)
+[heg-ckpt] eval_e blk 1: saved 864/4096 (705.3s)
+[heg-ckpt] eval_e blk 1: saved 896/4096 (719.8s)
+[heg-ckpt] eval_e blk 1: saved 928/4096 (733.3s)
+[heg-ckpt] eval_e blk 1: saved 960/4096 (746.7s)
+[heg-ckpt] eval_e blk 1: saved 992/4096 (759.4s)
+[heg-ckpt] eval_e blk 1: saved 1024/4096 (773.1s)
+[heg-ckpt] eval_e blk 1: saved 1056/4096 (787.1s)
+[heg-ckpt] eval_e blk 1: saved 1088/4096 (801.5s)
+[heg-ckpt] eval_e blk 1: saved 1120/4096 (815.8s)
+[heg-ckpt] eval_e blk 1: saved 1152/4096 (830.3s)
+[heg-ckpt] eval_e blk 1: saved 1184/4096 (844.1s)
+[heg-ckpt] eval_e blk 1: saved 1216/4096 (857.8s)
+[heg-ckpt] eval_e blk 1: saved 1248/4096 (871.9s)
+[heg-ckpt] eval_e blk 1: saved 1280/4096 (885.1s)
+[heg-ckpt] eval_e blk 1: saved 1312/4096 (898.3s)
+[heg-ckpt] eval_e blk 1: saved 1344/4096 (912.6s)
+[heg-ckpt] eval_e blk 1: saved 1376/4096 (926.1s)
+[heg-ckpt] eval_e blk 1: saved 1408/4096 (939.5s)
+[heg-ckpt] eval_e blk 1: saved 1440/4096 (952.9s)
+[heg-ckpt] eval_e blk 1: saved 1472/4096 (966.4s)
+[heg-ckpt] eval_e blk 1: saved 1504/4096 (980.4s)
+[heg-ckpt] eval_e blk 1: saved 1536/4096 (994.4s)
+[heg-ckpt] eval_e blk 1: saved 1568/4096 (1008.3s)
+[heg-ckpt] eval_e blk 1: saved 1600/4096 (1021.9s)
+[heg-ckpt] eval_e blk 1: saved 1632/4096 (1035.6s)
+[heg-ckpt] eval_e blk 1: saved 1664/4096 (1048.6s)
+[heg-ckpt] eval_e blk 1: saved 1696/4096 (1062.6s)
+[heg-ckpt] eval_e blk 1: saved 1728/4096 (1075.9s)
+[heg-ckpt] eval_e blk 1: saved 1760/4096 (1089.6s)
+[heg-ckpt] eval_e blk 1: saved 1792/4096 (1103.0s)
+[heg-ckpt] eval_e blk 1: saved 1824/4096 (1116.0s)
+[heg-ckpt] eval_e blk 1: saved 1856/4096 (1129.4s)
+[heg-ckpt] eval_e blk 1: saved 1888/4096 (1143.1s)
+[heg-ckpt] eval_e blk 1: saved 1920/4096 (1156.7s)
+[heg-ckpt] eval_e blk 1: saved 1952/4096 (1169.7s)
+[heg-ckpt] eval_e blk 1: saved 1984/4096 (1183.8s)
+[heg-ckpt] eval_e blk 1: saved 2016/4096 (1196.8s)
+[heg-ckpt] eval_e blk 1: saved 2048/4096 (1209.8s)
+[heg-ckpt] eval_e blk 1: saved 2080/4096 (1223.1s)
+[heg-ckpt] eval_e blk 1: saved 2112/4096 (1236.9s)
+[heg-ckpt] eval_e blk 1: saved 2144/4096 (1250.0s)
+[heg-ckpt] eval_e blk 1: saved 2176/4096 (1263.1s)
+[heg-ckpt] eval_e blk 1: saved 2208/4096 (1276.5s)
+[heg-ckpt] eval_e blk 1: saved 2240/4096 (1289.7s)
+[heg-ckpt] eval_e blk 1: saved 2272/4096 (1303.2s)
+[heg-ckpt] eval_e blk 1: saved 2304/4096 (1315.7s)
+[heg-ckpt] eval_e blk 1: saved 2336/4096 (1329.0s)
+[heg-ckpt] eval_e blk 1: saved 2368/4096 (1342.2s)
+[heg-ckpt] eval_e blk 1: saved 2400/4096 (1355.0s)
+[heg-ckpt] eval_e blk 1: saved 2432/4096 (1368.3s)
+[heg-ckpt] eval_e blk 1: saved 2464/4096 (1381.5s)
+[heg-ckpt] eval_e blk 1: saved 2496/4096 (1394.3s)
+[heg-ckpt] eval_e blk 1: saved 2528/4096 (1407.4s)
+[heg-ckpt] eval_e blk 1: saved 2560/4096 (1421.2s)
+[heg-ckpt] eval_e blk 1: saved 2592/4096 (1435.5s)
+[heg-ckpt] eval_e blk 1: saved 2624/4096 (1448.8s)
+[heg-ckpt] eval_e blk 1: saved 2656/4096 (1463.0s)
+[heg-ckpt] eval_e blk 1: saved 2688/4096 (1476.3s)
+[heg-ckpt] eval_e blk 1: saved 2720/4096 (1489.6s)
+[heg-ckpt] eval_e blk 1: saved 2752/4096 (1503.0s)
+[heg-ckpt] eval_e blk 1: saved 2784/4096 (1515.9s)
+[heg-ckpt] eval_e blk 1: saved 2816/4096 (1528.6s)
+[heg-ckpt] eval_e blk 1: saved 2848/4096 (1542.2s)
+[heg-ckpt] eval_e blk 1: saved 2880/4096 (1558.0s)
+[heg-ckpt] eval_e blk 1: saved 2912/4096 (1572.0s)
+[heg-ckpt] eval_e blk 1: saved 2944/4096 (1587.3s)
+[heg-ckpt] eval_e blk 1: saved 2976/4096 (1601.6s)
+[heg-ckpt] eval_e blk 1: saved 3008/4096 (1614.6s)
+[heg-ckpt] eval_e blk 1: saved 3040/4096 (1628.1s)
+[heg-ckpt] eval_e blk 1: saved 3072/4096 (1640.5s)
+[heg-ckpt] eval_e blk 1: saved 3104/4096 (1653.3s)
+[heg-ckpt] eval_e blk 1: saved 3136/4096 (1666.4s)
+[heg-ckpt] eval_e blk 1: saved 3168/4096 (1680.2s)
+[heg-ckpt] eval_e blk 1: saved 3200/4096 (1694.0s)
+[heg-ckpt] eval_e blk 1: saved 3232/4096 (1706.3s)
+[heg-ckpt] eval_e blk 1: saved 3264/4096 (1719.3s)
+[heg-ckpt] eval_e blk 1: saved 3296/4096 (1732.2s)
+[heg-ckpt] eval_e blk 1: saved 3328/4096 (1745.4s)
+[heg-ckpt] eval_e blk 1: saved 3360/4096 (1758.8s)
+[heg-ckpt] eval_e blk 1: saved 3392/4096 (1772.0s)
+[heg-ckpt] eval_e blk 1: saved 3424/4096 (1785.8s)
+[heg-ckpt] eval_e blk 1: saved 3456/4096 (1799.6s)
+[heg-ckpt] eval_e blk 1: saved 3488/4096 (1813.6s)
+[heg-ckpt] eval_e blk 1: saved 3520/4096 (1827.9s)
+[heg-ckpt] eval_e blk 1: saved 3552/4096 (1842.4s)
+[heg-ckpt] eval_e blk 1: saved 3584/4096 (1856.6s)
+[heg-ckpt] eval_e blk 1: saved 3616/4096 (1870.0s)
+[heg-ckpt] eval_e blk 1: saved 3648/4096 (1883.2s)
+[heg-ckpt] eval_e blk 1: saved 3680/4096 (1896.0s)
+[heg-ckpt] eval_e blk 1: saved 3712/4096 (1909.1s)
+[heg-ckpt] eval_e blk 1: saved 3744/4096 (1922.3s)
+[heg-ckpt] eval_e blk 1: saved 3776/4096 (1936.5s)
+[heg-ckpt] eval_e blk 1: saved 3808/4096 (1951.7s)
+[heg-ckpt] eval_e blk 1: saved 3840/4096 (1965.2s)
+[heg-ckpt] eval_e blk 1: saved 3872/4096 (1978.7s)
+[heg-ckpt] eval_e blk 1: saved 3904/4096 (1991.3s)
+[heg-ckpt] eval_e blk 1: saved 3936/4096 (2004.1s)
+[heg-ckpt] eval_e blk 1: saved 3968/4096 (2016.9s)
+[heg-ckpt] eval_e blk 1: saved 4000/4096 (2030.4s)
+[heg-ckpt] eval_e blk 1: saved 4032/4096 (2043.7s)
+[heg-ckpt] eval_e blk 1: saved 4064/4096 (2056.6s)
+[heg-ckpt] eval_e blk 1: saved 4096/4096 (2069.4s)
+[heg-ckpt] completed block 2 (8192/16384 samples, 2070.0s)
+[heg-ckpt] saved sampled blk 2 (4096 configs, 2420.5s)
+[heg-ckpt] wall guard 2100.0s in eval_e (0/4096); exit 75
+[stats] wall_s=2421.98 user_s=5612.32 sys_s=491.94 max_rss_kb=932172
+[heg] HEG3D/bcc_64_P_32_32_90: all-electron Gaussian Metropolis, 128 chains, 64 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 8.0 h; seed 171217
+[heg-ckpt] resumed 2 blocks (8192/16384 samples) from /workspace/hub75_sweep/bcc64/bcc64_32_32_90/official/ov_ckpt_16384
+[heg-ckpt] loaded sampled blk 2 (4096 configs)
+[heg-ckpt] eval_e blk 2: resumed 0/4096
+[heg-ckpt] eval_e blk 2: saved 32/4096 (14.2s)
+[heg-ckpt] eval_e blk 2: saved 64/4096 (27.8s)
+[heg-ckpt] eval_e blk 2: saved 96/4096 (40.4s)
+[heg-ckpt] eval_e blk 2: saved 128/4096 (52.9s)
+[heg-ckpt] eval_e blk 2: saved 160/4096 (65.2s)
+[heg-ckpt] eval_e blk 2: saved 192/4096 (77.8s)
+[heg-ckpt] eval_e blk 2: saved 224/4096 (90.4s)
+[heg-ckpt] eval_e blk 2: saved 256/4096 (103.0s)
+[heg-ckpt] eval_e blk 2: saved 288/4096 (115.8s)
+[heg-ckpt] eval_e blk 2: saved 320/4096 (128.5s)
+[heg-ckpt] eval_e blk 2: saved 352/4096 (141.2s)
+[heg-ckpt] eval_e blk 2: saved 384/4096 (154.7s)
+[heg-ckpt] eval_e blk 2: saved 416/4096 (168.9s)
+[heg-ckpt] eval_e blk 2: saved 448/4096 (182.0s)
+[heg-ckpt] eval_e blk 2: saved 480/4096 (194.7s)
+[heg-ckpt] eval_e blk 2: saved 512/4096 (208.7s)
+[heg-ckpt] eval_e blk 2: saved 544/4096 (222.0s)
+[heg-ckpt] eval_e blk 2: saved 576/4096 (234.8s)
+[heg-ckpt] eval_e blk 2: saved 608/4096 (247.3s)
+[heg-ckpt] eval_e blk 2: saved 640/4096 (259.8s)
+[heg-ckpt] eval_e blk 2: saved 672/4096 (272.5s)
+[heg-ckpt] eval_e blk 2: saved 704/4096 (285.1s)
+[heg-ckpt] eval_e blk 2: saved 736/4096 (297.3s)
+[heg-ckpt] eval_e blk 2: saved 768/4096 (310.3s)
+[heg-ckpt] eval_e blk 2: saved 800/4096 (323.1s)
+[heg-ckpt] eval_e blk 2: saved 832/4096 (335.2s)
+[heg-ckpt] eval_e blk 2: saved 864/4096 (347.7s)
+[heg-ckpt] eval_e blk 2: saved 896/4096 (360.8s)
+[heg-ckpt] eval_e blk 2: saved 928/4096 (373.7s)
+[heg-ckpt] eval_e blk 2: saved 960/4096 (386.2s)
+[heg-ckpt] eval_e blk 2: saved 992/4096 (398.8s)
+[heg-ckpt] eval_e blk 2: saved 1024/4096 (411.5s)
+[heg-ckpt] eval_e blk 2: saved 1056/4096 (424.5s)
+[heg-ckpt] eval_e blk 2: saved 1088/4096 (437.9s)
+[heg-ckpt] eval_e blk 2: saved 1120/4096 (450.7s)
+[heg-ckpt] eval_e blk 2: saved 1152/4096 (463.4s)
+[heg-ckpt] eval_e blk 2: saved 1184/4096 (476.9s)
+[heg-ckpt] eval_e blk 2: saved 1216/4096 (490.4s)
+[heg-ckpt] eval_e blk 2: saved 1248/4096 (503.2s)
+[heg-ckpt] eval_e blk 2: saved 1280/4096 (516.0s)
+[heg-ckpt] eval_e blk 2: saved 1312/4096 (528.3s)
+[heg-ckpt] eval_e blk 2: saved 1344/4096 (541.0s)
+[heg-ckpt] eval_e blk 2: saved 1376/4096 (554.9s)
+[heg-ckpt] eval_e blk 2: saved 1408/4096 (567.6s)
+[heg-ckpt] eval_e blk 2: saved 1440/4096 (580.3s)
+[heg-ckpt] eval_e blk 2: saved 1472/4096 (592.6s)
+[heg-ckpt] eval_e blk 2: saved 1504/4096 (606.0s)
+[heg-ckpt] eval_e blk 2: saved 1536/4096 (618.5s)
+[heg-ckpt] eval_e blk 2: saved 1568/4096 (631.5s)
+[heg-ckpt] eval_e blk 2: saved 1600/4096 (644.2s)
+[heg-ckpt] eval_e blk 2: saved 1632/4096 (656.6s)
+[heg-ckpt] eval_e blk 2: saved 1664/4096 (669.1s)
+[heg-ckpt] eval_e blk 2: saved 1696/4096 (682.4s)
+[heg-ckpt] eval_e blk 2: saved 1728/4096 (694.8s)
+[heg-ckpt] eval_e blk 2: saved 1760/4096 (707.6s)
+[heg-ckpt] eval_e blk 2: saved 1792/4096 (720.6s)
+[heg-ckpt] eval_e blk 2: saved 1824/4096 (733.5s)
+[heg-ckpt] eval_e blk 2: saved 1856/4096 (746.5s)
+[heg-ckpt] eval_e blk 2: saved 1888/4096 (759.5s)
+[heg-ckpt] eval_e blk 2: saved 1920/4096 (773.4s)
+[heg-ckpt] eval_e blk 2: saved 1952/4096 (787.0s)
+[heg-ckpt] eval_e blk 2: saved 1984/4096 (799.8s)
+[heg-ckpt] eval_e blk 2: saved 2016/4096 (813.2s)
+[heg-ckpt] eval_e blk 2: saved 2048/4096 (826.7s)
+[heg-ckpt] eval_e blk 2: saved 2080/4096 (839.2s)
+[heg-ckpt] eval_e blk 2: saved 2112/4096 (852.1s)
+[heg-ckpt] eval_e blk 2: saved 2144/4096 (865.9s)
+[heg-ckpt] eval_e blk 2: saved 2176/4096 (879.0s)
+[heg-ckpt] eval_e blk 2: saved 2208/4096 (891.5s)
+[heg-ckpt] eval_e blk 2: saved 2240/4096 (905.1s)
+[heg-ckpt] eval_e blk 2: saved 2272/4096 (918.1s)
+[heg-ckpt] eval_e blk 2: saved 2304/4096 (931.4s)
+[heg-ckpt] eval_e blk 2: saved 2336/4096 (944.3s)
+[heg-ckpt] eval_e blk 2: saved 2368/4096 (957.2s)
+[heg-ckpt] eval_e blk 2: saved 2400/4096 (969.9s)
+[heg-ckpt] eval_e blk 2: saved 2432/4096 (983.1s)
+[heg-ckpt] eval_e blk 2: saved 2464/4096 (996.5s)
+[heg-ckpt] eval_e blk 2: saved 2496/4096 (1009.8s)
+[heg-ckpt] eval_e blk 2: saved 2528/4096 (1022.9s)
+[heg-ckpt] eval_e blk 2: saved 2560/4096 (1035.3s)
+[heg-ckpt] eval_e blk 2: saved 2592/4096 (1048.6s)
+[heg-ckpt] eval_e blk 2: saved 2624/4096 (1061.4s)
+[heg-ckpt] eval_e blk 2: saved 2656/4096 (1074.2s)
+[heg-ckpt] eval_e blk 2: saved 2688/4096 (1087.0s)
+[heg-ckpt] eval_e blk 2: saved 2720/4096 (1099.1s)
+[heg-ckpt] eval_e blk 2: saved 2752/4096 (1111.7s)
+[heg-ckpt] eval_e blk 2: saved 2784/4096 (1124.5s)
+[heg-ckpt] eval_e blk 2: saved 2816/4096 (1136.4s)
+[heg-ckpt] eval_e blk 2: saved 2848/4096 (1149.4s)
+[heg-ckpt] eval_e blk 2: saved 2880/4096 (1161.9s)
+[heg-ckpt] eval_e blk 2: saved 2912/4096 (1174.4s)
+[heg-ckpt] eval_e blk 2: saved 2944/4096 (1187.0s)
+[heg-ckpt] eval_e blk 2: saved 2976/4096 (1199.7s)
+[heg-ckpt] eval_e blk 2: saved 3008/4096 (1212.4s)
+[heg-ckpt] eval_e blk 2: saved 3040/4096 (1225.2s)
+[heg-ckpt] eval_e blk 2: saved 3072/4096 (1238.4s)
+[heg-ckpt] eval_e blk 2: saved 3104/4096 (1251.3s)
+[heg-ckpt] eval_e blk 2: saved 3136/4096 (1264.3s)
+[heg-ckpt] eval_e blk 2: saved 3168/4096 (1276.9s)
+[heg-ckpt] eval_e blk 2: saved 3200/4096 (1289.6s)
+[heg-ckpt] eval_e blk 2: saved 3232/4096 (1302.2s)
+[heg-ckpt] eval_e blk 2: saved 3264/4096 (1314.7s)
+[heg-ckpt] eval_e blk 2: saved 3296/4096 (1327.5s)
+[heg-ckpt] eval_e blk 2: saved 3328/4096 (1340.6s)
+[heg-ckpt] eval_e blk 2: saved 3360/4096 (1353.9s)
+[heg-ckpt] eval_e blk 2: saved 3392/4096 (1367.4s)
+[heg-ckpt] eval_e blk 2: saved 3424/4096 (1380.9s)
+[heg-ckpt] eval_e blk 2: saved 3456/4096 (1394.7s)
+[heg-ckpt] eval_e blk 2: saved 3488/4096 (1412.0s)
+[heg-ckpt] eval_e blk 2: saved 3520/4096 (1425.3s)
+[heg-ckpt] eval_e blk 2: saved 3552/4096 (1438.5s)
+[heg-ckpt] eval_e blk 2: saved 3584/4096 (1451.8s)
+[heg-ckpt] eval_e blk 2: saved 3616/4096 (1465.3s)
+[heg-ckpt] eval_e blk 2: saved 3648/4096 (1479.8s)
+[heg-ckpt] eval_e blk 2: saved 3680/4096 (1494.4s)
+[heg-ckpt] eval_e blk 2: saved 3712/4096 (1508.1s)
+[heg-ckpt] eval_e blk 2: saved 3744/4096 (1521.9s)
+[heg-ckpt] eval_e blk 2: saved 3776/4096 (1534.7s)
+[heg-ckpt] eval_e blk 2: saved 3808/4096 (1548.1s)
+[heg-ckpt] eval_e blk 2: saved 3840/4096 (1561.2s)
+[heg-ckpt] eval_e blk 2: saved 3872/4096 (1574.7s)
+[heg-ckpt] eval_e blk 2: saved 3904/4096 (1588.5s)
+[heg-ckpt] eval_e blk 2: saved 3936/4096 (1601.7s)
+[heg-ckpt] eval_e blk 2: saved 3968/4096 (1615.7s)
+[heg-ckpt] eval_e blk 2: saved 4000/4096 (1629.3s)
+[heg-ckpt] eval_e blk 2: saved 4032/4096 (1642.2s)
+[heg-ckpt] eval_e blk 2: saved 4064/4096 (1655.9s)
+[heg-ckpt] eval_e blk 2: saved 4096/4096 (1669.0s)
+[heg-ckpt] completed block 3 (12288/16384 samples, 1669.5s)
+[heg-ckpt] saved sampled blk 3 (4096 configs, 2004.4s)
+[heg-ckpt] eval_e blk 3: saved 32/4096 (2019.0s)
+[heg-ckpt] eval_e blk 3: saved 64/4096 (2033.5s)
+[heg-ckpt] eval_e blk 3: saved 96/4096 (2047.4s)
+[heg-ckpt] eval_e blk 3: saved 128/4096 (2061.5s)
+[heg-ckpt] eval_e blk 3: saved 160/4096 (2074.7s)
+[heg-ckpt] eval_e blk 3: saved 192/4096 (2088.0s)
+[heg-ckpt] eval_e blk 3: saved 224/4096 (2101.4s)
+[heg-ckpt] eval_e blk 3: saved 256/4096 (2114.0s)
+[heg-ckpt] eval_e blk 3: saved 288/4096 (2126.7s)
+[heg-ckpt] eval_e blk 3: saved 320/4096 (2139.9s)
+[heg-ckpt] eval_e blk 3: saved 352/4096 (2152.8s)
+[heg-ckpt] eval_e blk 3: saved 384/4096 (2165.6s)
+[heg-ckpt] eval_e blk 3: saved 416/4096 (2178.2s)
+[heg-ckpt] eval_e blk 3: saved 448/4096 (2191.6s)
+[heg-ckpt] eval_e blk 3: saved 480/4096 (2204.8s)
+[heg-ckpt] eval_e blk 3: saved 512/4096 (2217.7s)
+[heg-ckpt] eval_e blk 3: saved 544/4096 (2231.0s)
+[heg-ckpt] eval_e blk 3: saved 576/4096 (2244.0s)
+[heg-ckpt] eval_e blk 3: saved 608/4096 (2258.1s)
+[heg-ckpt] eval_e blk 3: saved 640/4096 (2272.6s)
+[heg-ckpt] eval_e blk 3: saved 672/4096 (2287.5s)
+[heg-ckpt] wall guard 2300.0s in eval_e (702/4096); exit 75
+[stats] wall_s=2301.94 user_s=4992.89 sys_s=558.80 max_rss_kb=930096
+[heg] HEG3D/bcc_64_P_32_32_90: all-electron Gaussian Metropolis, 128 chains, 64 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 8.0 h; seed 171217
+[heg-ckpt] resumed 3 blocks (12288/16384 samples) from /workspace/hub75_sweep/bcc64/bcc64_32_32_90/official/ov_ckpt_16384
+[heg-ckpt] loaded sampled blk 3 (4096 configs)
+[heg-ckpt] eval_e blk 3: resumed 702/4096
+[heg-ckpt] eval_e blk 3: saved 704/4096 (2.9s)
+[heg-ckpt] eval_e blk 3: saved 736/4096 (16.2s)
+[heg-ckpt] eval_e blk 3: saved 768/4096 (28.8s)
+[heg-ckpt] eval_e blk 3: saved 800/4096 (41.3s)
+[heg-ckpt] eval_e blk 3: saved 832/4096 (54.1s)
+[heg-ckpt] eval_e blk 3: saved 864/4096 (67.3s)
+[heg-ckpt] eval_e blk 3: saved 896/4096 (80.4s)
+[heg-ckpt] eval_e blk 3: saved 928/4096 (92.9s)
+[heg-ckpt] eval_e blk 3: saved 960/4096 (105.9s)
+[heg-ckpt] eval_e blk 3: saved 992/4096 (119.1s)
+[heg-ckpt] eval_e blk 3: saved 1024/4096 (132.3s)
+[heg-ckpt] eval_e blk 3: saved 1056/4096 (145.4s)
+[heg-ckpt] eval_e blk 3: saved 1088/4096 (159.3s)
+[heg-ckpt] eval_e blk 3: saved 1120/4096 (172.8s)
+[heg-ckpt] eval_e blk 3: saved 1152/4096 (185.6s)
+[heg-ckpt] eval_e blk 3: saved 1184/4096 (198.5s)
+[heg-ckpt] eval_e blk 3: saved 1216/4096 (211.2s)
+[heg-ckpt] eval_e blk 3: saved 1248/4096 (224.4s)
+[heg-ckpt] eval_e blk 3: saved 1280/4096 (237.1s)
+[heg-ckpt] eval_e blk 3: saved 1312/4096 (250.0s)
+[heg-ckpt] eval_e blk 3: saved 1344/4096 (263.4s)
+[heg-ckpt] eval_e blk 3: saved 1376/4096 (276.9s)
+[heg-ckpt] eval_e blk 3: saved 1408/4096 (289.5s)
+[heg-ckpt] eval_e blk 3: saved 1440/4096 (302.9s)
+[heg-ckpt] eval_e blk 3: saved 1472/4096 (316.2s)
+[heg-ckpt] eval_e blk 3: saved 1504/4096 (329.4s)
+[heg-ckpt] eval_e blk 3: saved 1536/4096 (342.6s)
+[heg-ckpt] eval_e blk 3: saved 1568/4096 (356.1s)
+[heg-ckpt] eval_e blk 3: saved 1600/4096 (368.6s)
+[heg-ckpt] eval_e blk 3: saved 1632/4096 (381.9s)
+[heg-ckpt] eval_e blk 3: saved 1664/4096 (394.8s)
+[heg-ckpt] eval_e blk 3: saved 1696/4096 (407.4s)
+[heg-ckpt] eval_e blk 3: saved 1728/4096 (420.1s)
+[heg-ckpt] eval_e blk 3: saved 1760/4096 (433.2s)
+[heg-ckpt] eval_e blk 3: saved 1792/4096 (445.9s)
+[heg-ckpt] eval_e blk 3: saved 1824/4096 (458.6s)
+[heg-ckpt] eval_e blk 3: saved 1856/4096 (471.5s)
+[heg-ckpt] eval_e blk 3: saved 1888/4096 (485.2s)
+[heg-ckpt] eval_e blk 3: saved 1920/4096 (498.4s)
+[heg-ckpt] eval_e blk 3: saved 1952/4096 (511.1s)
+[heg-ckpt] eval_e blk 3: saved 1984/4096 (524.2s)
+[heg-ckpt] eval_e blk 3: saved 2016/4096 (536.9s)
+[heg-ckpt] eval_e blk 3: saved 2048/4096 (549.8s)
+[heg-ckpt] eval_e blk 3: saved 2080/4096 (563.2s)
+[heg-ckpt] eval_e blk 3: saved 2112/4096 (575.7s)
+[heg-ckpt] eval_e blk 3: saved 2144/4096 (589.4s)
+[heg-ckpt] eval_e blk 3: saved 2176/4096 (603.1s)
+[heg-ckpt] eval_e blk 3: saved 2208/4096 (616.2s)
+[heg-ckpt] eval_e blk 3: saved 2240/4096 (629.4s)
+[heg-ckpt] eval_e blk 3: saved 2272/4096 (642.3s)
+[heg-ckpt] eval_e blk 3: saved 2304/4096 (654.8s)
+[heg-ckpt] eval_e blk 3: saved 2336/4096 (668.0s)
+[heg-ckpt] eval_e blk 3: saved 2368/4096 (681.4s)
+[heg-ckpt] eval_e blk 3: saved 2400/4096 (695.1s)
+[heg-ckpt] eval_e blk 3: saved 2432/4096 (709.3s)
+[heg-ckpt] eval_e blk 3: saved 2464/4096 (723.6s)
+[heg-ckpt] eval_e blk 3: saved 2496/4096 (737.9s)
+[heg-ckpt] eval_e blk 3: saved 2528/4096 (751.8s)
+[heg-ckpt] eval_e blk 3: saved 2560/4096 (764.2s)
+[heg-ckpt] eval_e blk 3: saved 2592/4096 (777.7s)
+[heg-ckpt] eval_e blk 3: saved 2624/4096 (790.5s)
+[heg-ckpt] eval_e blk 3: saved 2656/4096 (803.8s)
+[heg-ckpt] eval_e blk 3: saved 2688/4096 (817.0s)
+[heg-ckpt] eval_e blk 3: saved 2720/4096 (829.4s)
+[heg-ckpt] eval_e blk 3: saved 2752/4096 (842.1s)
+[heg-ckpt] eval_e blk 3: saved 2784/4096 (854.9s)
+[heg-ckpt] eval_e blk 3: saved 2816/4096 (867.0s)
+[heg-ckpt] eval_e blk 3: saved 2848/4096 (879.9s)
+[heg-ckpt] eval_e blk 3: saved 2880/4096 (892.4s)
+[heg-ckpt] eval_e blk 3: saved 2912/4096 (904.6s)
+[heg-ckpt] eval_e blk 3: saved 2944/4096 (916.5s)
+[heg-ckpt] eval_e blk 3: saved 2976/4096 (929.3s)
+[heg-ckpt] eval_e blk 3: saved 3008/4096 (941.6s)
+[heg-ckpt] eval_e blk 3: saved 3040/4096 (953.5s)
+[heg-ckpt] eval_e blk 3: saved 3072/4096 (966.1s)
+[heg-ckpt] eval_e blk 3: saved 3104/4096 (978.4s)
+[heg-ckpt] eval_e blk 3: saved 3136/4096 (991.0s)
+[heg-ckpt] eval_e blk 3: saved 3168/4096 (1004.3s)
+[heg-ckpt] eval_e blk 3: saved 3200/4096 (1016.8s)
+[heg-ckpt] eval_e blk 3: saved 3232/4096 (1029.3s)
+[heg-ckpt] eval_e blk 3: saved 3264/4096 (1041.7s)
+[heg-ckpt] eval_e blk 3: saved 3296/4096 (1054.7s)
+[heg-ckpt] eval_e blk 3: saved 3328/4096 (1067.7s)
+[heg-ckpt] eval_e blk 3: saved 3360/4096 (1080.5s)
+[heg-ckpt] eval_e blk 3: saved 3392/4096 (1093.9s)
+[heg-ckpt] eval_e blk 3: saved 3424/4096 (1107.4s)
+[heg-ckpt] eval_e blk 3: saved 3456/4096 (1120.2s)
+[heg-ckpt] eval_e blk 3: saved 3488/4096 (1132.8s)
+[heg-ckpt] eval_e blk 3: saved 3520/4096 (1145.2s)
+[heg-ckpt] eval_e blk 3: saved 3552/4096 (1157.5s)
+[heg-ckpt] eval_e blk 3: saved 3584/4096 (1170.1s)
+[heg-ckpt] eval_e blk 3: saved 3616/4096 (1182.7s)
+[heg-ckpt] eval_e blk 3: saved 3648/4096 (1195.7s)
+[heg-ckpt] eval_e blk 3: saved 3680/4096 (1209.0s)
+[heg-ckpt] eval_e blk 3: saved 3712/4096 (1221.8s)
+[heg-ckpt] eval_e blk 3: saved 3744/4096 (1234.5s)
+[heg-ckpt] eval_e blk 3: saved 3776/4096 (1247.0s)
+[heg-ckpt] eval_e blk 3: saved 3808/4096 (1259.3s)
+[heg-ckpt] eval_e blk 3: saved 3840/4096 (1271.7s)
+[heg-ckpt] eval_e blk 3: saved 3872/4096 (1284.7s)
+[heg-ckpt] eval_e blk 3: saved 3904/4096 (1297.3s)
+[heg-ckpt] eval_e blk 3: saved 3936/4096 (1309.9s)
+[heg-ckpt] eval_e blk 3: saved 3968/4096 (1322.7s)
+[heg-ckpt] eval_e blk 3: saved 4000/4096 (1335.0s)
+[heg-ckpt] eval_e blk 3: saved 4032/4096 (1347.1s)
+[heg-ckpt] eval_e blk 3: saved 4064/4096 (1359.4s)
+[heg-ckpt] eval_e blk 3: saved 4096/4096 (1372.3s)
+[heg-ckpt] completed block 4 (16384/16384 samples, 1372.9s)
+[score] E/electron -0.00845580 +- 5.4e-07 Ha, status fail, qualified False
+[stats] wall_s=1399.21 user_s=2810.01 sys_s=400.21 max_rss_kb=904024
+
+=== score_171217_16384.json ===
+{
+ "instance_id": "HEG3D/bcc_64_P_32_32_90",
+ "state": "/workspace/hub75_sweep/bcc64/bcc64_32_32_90/official/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 64 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.541171515711886,
+ "sigma_total": 3.468654365955071e-05,
+ "energy_per_site": -0.00845580493299822,
+ "sigma_per_site": 5.419772446804798e-07,
+ "variance_total": 4.279116479148368e-06,
+ "v_score": null,
+ "einf": null,
+ "dof": 64,
+ "status": "fail",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "fail",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1526"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 3640, tail 8111, IAT 4.54"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+  },
+  {
+   "name": "thermalisation",
+   "status": "fail",
+   "detail": "Geweke z -2.90, halves z -1.25, MSER cut 24.0% (z -3.64)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 8.00 (sqrt-n 8.00, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.352 at +2.16, weight 26.2"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0276040721659676,
+  "e_rhat_bulk": 1.0276040721659676,
+  "e_rhat_folded": 1.0048574456319144,
+  "logabs_rhat": 1.1525652251006702,
+  "logabs_rhat_bulk": 1.1525652251006702,
+  "logabs_rhat_folded": 1.0457416733558904,
+  "ess_bulk": 3640.4739057884494,
+  "ess_tail": 8110.867553186366,
+  "ess_raw": 3606.3573447396184,
+  "iat": 4.543088339234707,
+  "tau_netket": 1.7715441696173535,
+  "sigma": 3.468654365955071e-05,
+  "sigma_iat": 3.44463075903182e-05,
+  "sigma_blocking": 3.264738661801533e-05,
+  "sigma_chain_means": 3.468654365955071e-05,
+  "sigma_ratio_max_min": 1.0624600390038614,
+  "blocking_out_of_levels": false,
+  "geweke_z": -2.9047770997139777,
+  "halves_z": -1.2467146957732058,
+  "mser_cut_fraction": 0.24,
+  "mser_cut_steps": 30,
+  "mser_cut_z": -3.639515962203183,
+  "alpha": 8.000251048744145,
+  "alpha_sqrt_n": 8.000251048744145,
+  "alpha_0p1pct": NaN,
+  "trim_1e-4_shift_iid_sigma": -0.013280805384168492,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.3515625,
+  "high_chain_delta_logabs": 2.1563996867363358,
+  "mode_weight": 26.24384799101269,
+  "logabs_chain_median_spread": 9.373351076828044
+ },
+ "n_chains": 128,
+ "n_steps": 128,
+ "n_samples": 16384,
+ "imag_max": 0.0,
+ "wall_s": 1372.8610363909993,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 171217,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -0.54071872,
+  "sigma_total": 3.84e-06,
+  "energy_per_site": -0.00844873,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)"
+ },
+ "margin_per_site": 7.074932998219624e-06,
+ "z_vs_record": 12.974664879072368,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.0084813,
+  "bound_type": "projected",
+  "method": "FN-DMC"
+ },
+ "state_hash": "255a8d7682f01ac6",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 6.071532165918825e-18,
+   "pass": true,
+   "detail": "xi -0.00497738475378759 (kappa 0.00773689) vs hf.mjs formula -0.00497738475378759"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 3.605042965903326,
+   "pass": true,
+   "status": "warn",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.04734964 vs mean 1/2 |grad log psi|^2 0.04872468 (difference -1.38e-03 +- 3.81e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.4517721186612107e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "repeat",
+   "value": 3.034036397066467e-16,
+   "pass": true,
+   "detail": "log|psi| of 80 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.7053025658242404e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (70 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 5.684341886080802e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 2.1976543000813478,
+ "local_energy": "verifier Ewald (kappa 0.00773689) + kinetic by fwdlap",
+ "budget_samples": 16384,
+ "qualified": false,
+ "__METRIC__": -0.00845580493299822,
+ "scorer": "qrec_verify.continuum v1.11",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "state_spec": "jax:/workspace/hub75_sweep/bcc64/bcc64_32_32_90/official/state.py:build"
+}
+=== kinetic_estimators by block, layout (128 chains, 32 steps) per block, blocks concatenated along steps ===
+block 0 alone: z=9.113 difference -5.68e-03 +- 6.24e-04)
+block 1 alone: z=1.333 difference -7.56e-04 +- 5.67e-04)
+block 2 alone: z=0.047 difference +2.44e-05 +- 5.22e-04)
+block 3 alone: z=1.741 difference +9.15e-04 +- 5.25e-04)
+combined (128, 128) {'name': 'kinetic_estimators', 'value': 3.605042965903326, 'pass': True, 'status': 'warn', 'detail': 'mean -1/2 (lap + grad^2) log psi 0.04734964 vs mean 1/2 |grad log psi|^2 0.04872468 (difference -1.38e-03 +- 3.81e-04)'}
+cumulative 1 blocks (4096): z=9.113 difference -5.68e-03 +- 6.24e-04)
+cumulative 2 blocks (8192): z=6.190 difference -3.22e-03 +- 5.20e-04)
+cumulative 3 blocks (12288): z=5.180 difference -2.14e-03 +- 4.13e-04)
+cumulative 4 blocks (16384): z=3.605 difference -1.38e-03 +- 3.81e-04)
+energy per e (-0.008455804932998221+0j)
+
+=== block mean energies (Ha/e) ===
+block 0 -0.008459260402992476
+block 1 -0.008453660678275902
+block 2 -0.008454919960474941
+block 3 -0.008455378690249558
