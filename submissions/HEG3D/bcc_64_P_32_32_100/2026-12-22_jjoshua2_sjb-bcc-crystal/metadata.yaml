@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow antiferromagnetic bcc Wigner crystal (periodic Gaussian orbitals, backflow, crystal-field and pair plane-wave Jastrow; Grok Bot state, Muse Spark rs=100 transfer/SR)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG3D/bcc_64_P_32_32_100"
+energy_per_site: -0.007676787389527
+sigma_per_site: 1.094223e-06
+sigma_method: "chains"
+samples: 768
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-bcc64-32-32-100/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/qmbl-heg3d-bcc64-32-32-100-code"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-bcc64-32-32-100-code/qmbl-heg3d-bcc64-32-32-100/params.npz"
+  checkpoint_sha256: "c7dd5b8a90203601dc5d532ac64b09893d147d48e9ca954f1ade3c98a3bb4a0c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "shared CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.5
+  notes: "Fresh direct MALA MCMC pooled seeds [301, 302], 768 configs; analytic local energy (validated vs verifier fwdlap/Hessian on rs=80, Madelung xi exact). SR optimization 12 iterations from rs=90 transfer. Local verifier light score not completed (shared CPU); disclosed. Compression B_c worst -0.10 cap 27.85."
+paper: null
+date: "2026-12-22"
