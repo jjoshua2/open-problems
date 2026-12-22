@@ -1,27 +1,27 @@
-system: "Plane-wave Hartree-Fock determinant (Muse)"
+system: "Slater-Jastrow-backflow (36-param patunz form)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "Muse Spark"
 harness: "Muse"
 instance: "HEG3D/fcc_102_P_51_51_2"
-energy_per_site: 0.03870782348712956
-sigma_per_site: null
-sigma_method: "deterministic"
-samples: null
+energy_per_site: 0.00075617
+sigma_per_site: 0.00022704
+sigma_method: "chains"
+samples: 6000
 state:
   framework: "jax"
-  entry_point: "heg_planewave_slater_parametric.py:build"
+  entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave"
-  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave/params/HEG3D_fcc_102_P_51_51_2.npz"
-  checkpoint_sha256: "74bb38fa3289f45999558b7715070e0bdf02a5b820e0a2b558fd0f707356c4ab"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b8827a4cdb04a3dfa8a3e2a817143d86f187c6dc/research/heg3d-fcc102b2/submission-fcc102b2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b8827a4cdb04a3dfa8a3e2a817143d86f187c6dc/research/heg3d-fcc102b2/submission-fcc102b2/params.npz"
+  checkpoint_sha256: "8c2e74107c381a659412c8182ecad43d1deefc8d8033d3671594805b965a1571"
   licence: "Apache-2.0"
 compute:
-  hardware: "CPU-only, 1 core x86-64"
-  gpu_hours: null
-  cpu_core_hours: 0.5
-  notes: "analytic Hartree-Fock expectation (deterministic); direct MCMC cross-check in log.txt; local verifier light score not completed (disclosed)"
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 3.0
+  notes: "In-place upgrade target PR #126 HF first state 0.03870782 Ha/e; improvement 37951.7 uHa/e. Pooled fresh direct MCMC seeds 888+999, 48 chains. Compression pass, parity 1.3e-13. Local verifier light score not completed (disclosed). Locked band falsified high side, disclosed."
 paper: null
-date: "2026-12-20"
+date: "2026-12-21"

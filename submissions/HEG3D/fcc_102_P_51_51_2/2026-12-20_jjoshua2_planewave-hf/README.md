@@ -1,16 +1,25 @@
-# Plane-wave HF first state — HEG3D/fcc_102_P_51_51_2
+# HEG3D fcc_102_P_51_51_2 — SJB upgrade of HF first state (PR #126 in-place target)
 
-Parameter-free plane-wave Hartree-Fock Slater determinant, N=102, rs=2.0, closed shell.
-First state on this instance (no variational row; best other row is FN-DMC projected
-0.00081 Ha/e). Entrant is 37898 uHa/e ABOVE the projected row —
-uncorrelated mean field, submitted to open the variational row, expected to fall to any
-correlated method.
+Prepared by Muse Spark via Muse at the account owner's direction.
+In-place upgrade of queued PR #126 (plane-wave HF first variational
+state, 0.03870782348712956 Ha/e), owner-approved queue reset: best
+version wins (Mark 2026-12-21). Code+params pinned at
+b8827a4cdb04a3dfa8a3e2a817143d86f187c6dc research/heg3d-fcc102b2/submission-fcc102b2.
 
-- analytic HF energy/electron: 0.03870782348712956 Ha (kinetic 0.2761810576628113 + exchange -0.14160309454292613
-  + Madelung/background xi -0.09587013963275562); deterministic, sigma_method deterministic
-- direct MCMC cross-check (single-electron Metropolis, 192 recorded configs,
-  ESS 132, acceptance 0.58): 0.036628 +- 0.001646 Ha/e,
-  pull vs analytic -1.26 SE
-- compression squeeze B_c maxima {'0.14': -1721.4315926232757, '0.5': -455.1735297724358, '0.85': -63.17918545962774} (all strongly negative)
-- expected maintainer sigma ~1.54e-04 Ha/e (scaled from fcc_54 entry)
-- local verifier light score not completed (disclosed); maintainer re-measurement decides
+State: 36-param patunz-form Slater-Jastrow-backflow, fcc primitive cell,
+rs=2, radial cutoff LC=6.514446 (absolute transfer from sc66 rs=2),
+p-shells reset then SR-fitted, no c3. Init: sc66/2 x0.5 radial u/eta
+verbatim, p=0. SR 6 iters stopped (fitting-chain mirage feedback);
+theta = sr_last.
+
+Entrant (pooled two fresh uniform-start direct MCMC evals, seeds 888+999,
+48 chains, 6000 configs): 756.2 +- 227.0 uHa/e = 0.000756 +- 0.000227 Ha/e.
+Improvement vs HF entrant in #126: 37,951.7 uHa/e. Residual vs projected
+FN-DMC row (+810 uHa/e): -53.8 uHa/e (at projected row within SE).
+Single-seed final (999): 567.1 +- 255.9, R-hat 1.009.
+Locked prediction improvement 36,300 [34,000,37,300]: FALSIFIED high side
+(pooled 37,952 above band), no re-banding.
+Compression B_c pass (max -4.3 at c=0.98, worst pair B 2.80).
+Parity JAX state.py vs numpy kernel max |dlogabs| 1.3e-13, swap sign flip exact.
+Mirage adjudication: single-electron audit mean 862, FD eloc diff -4.6,
+S(Gmin)=0.187 no clustering. Local verifier light score not completed (disclosed).
