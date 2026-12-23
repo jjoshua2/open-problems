@@ -1,0 +1,7 @@
+data/
+__pycache__/
+sse/sse
+sse/out_*.txt
+sse/err_*.txt
+sse/done.txt
+fcc/heg3d
