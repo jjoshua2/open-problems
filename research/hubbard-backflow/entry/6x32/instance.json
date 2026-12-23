@@ -1,0 +1,22 @@
+{
+ "model": "Hubbard",
+ "lattice": "rectangular-6x32",
+ "n_sites": 192,
+ "boundary": "P",
+ "params": {
+  "Nf": 84,
+  "U": 8
+ },
+ "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+ "rows": [
+  {
+   "energy": -143.6736,
+   "sigma": null,
+   "energy_per_site": -0.7483,
+   "sigma_per_site": null,
+   "bound_type": "variational",
+   "method": "VMC",
+   "reference": "Marino, Becca & Tocchio, Stripes in the extended t-t' Hubbard model: A Variational Monte Carlo analysis, SciPost Phys. 12, 180 (2022), arXiv:2111.04623"
+  }
+ ]
+}
