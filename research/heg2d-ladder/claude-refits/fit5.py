@@ -53,5 +53,5 @@ def main(cell,out,cf,em,dirs):
         for q in (0.,):   # the displacement cost stays at zero: left free it turns negative, which is unsafe under compression
             r=run(f,ue,q,lab)
             if r and (best is None or r[0]<best[0]): best=r
-    np.savez(out,c=best[1],eta=best[2],bf=best[3]); print('saved',out,np.round(best[1][33:eg.NL],2).tolist(),'tri',np.abs(best[1][eg.NL:]).max().round(3),'eta0',(best[2]/eg.etascale(g))[:,0].round(4))
+    np.savez(out,ct=g.ct,c=best[1],eta=best[2],bf=best[3]); print('saved',out,np.round(best[1][33:eg.NL],2).tolist(),'tri',np.abs(best[1][eg.NL:]).max().round(3),'eta0',(best[2]/eg.etascale(g))[:,0].round(4))
 main(sys.argv[1],sys.argv[2],sys.argv[3],float(sys.argv[4]),sys.argv[5:])

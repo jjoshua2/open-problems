@@ -19,7 +19,7 @@ class Gas:
         s.base=np.zeros(NF); s.base[0]=1; s.base[1:9]=q['u_par']*sc; s.base[9:17]=q['u_anti']*sc; s.base[17:25]=q['p']; s.base[25:33]=ps
     def layer(s,pP,pQ=None,sW=None,pF=None,cU=1.):
         pQ=pP if pQ is None else pQ; sW=pP if sW is None else sW; pF=pP if pF is None else pF
-        s.lay=(pP,pQ,sW,pF,cU); lib.settri(P(np.zeros(78)),d(CAP)); lib.layer(*[d(v) for v in s.lay])
+        s.lay=(pP,pQ,sW,pF,cU); lib.settri(P(np.zeros(78)),d(CAP),d(0.)); lib.layer(*[d(v) for v in s.lay])
     def coef(s,p=None):
         pP,pQ,sW,pF,cU=s.lay if p is None else ((p,)*4+(1.,) if np.isscalar(p) else p); c=s.base.copy(); c[33]=pP; c[34]=1/pQ; c[35]=pF; c[36]=cU; c[37+int(np.argmin(abs(PW-sW)))]=1; assert np.min(abs(PW-sW))<1e-12; return c
     def logpsi(s,x):
@@ -51,9 +51,10 @@ def pack(g,name):
 def coefs(g,name,path=None):
     """(c, eta) from a coefficient file, or the packaged ones; also points the sampler at them."""
     c=pack(g,name); eta=np.array([g.q['eta_par'],g.q['eta_anti']])
-    sp=bf=None
+    sp=bf=z=None
     if path and path!='pack': z=np.load(path); c=z['c'].copy(); eta=z['eta'].copy(); sp=z['sp'] if 'sp' in z else None; bf=z['bf'] if 'bf' in z else None
-    setcoef(g,c,eta,sp,bf); return c,eta
+    ct=float(z['ct']) if z is not None and 'ct' in z else float(os.environ.get('CTANH','0'))
+    setcoef(g,c,eta,sp,bf,ct); return c,eta
 def start(g,W,seed):
     r=np.random.default_rng(seed); n=g.n; X=[]; m=int(np.ceil(np.sqrt(n)))
     for _ in range(W): # random sites of a jittered m x m grid
@@ -61,18 +62,18 @@ def start(g,W,seed):
         X.append(((c+r.uniform(-.35,.35,c.shape))/m*g.L).ravel())
     return np.array(X)
 SPEED=np.tile([0.5575843751195566,1.1811846438141482,1.6684659968201365,1.5747183074902131,0.15245053304233658,-2.512054280256325],(2,1))
-def setcoef(g,c,eta=None,sp=None,bf=None):
+def setcoef(g,c,eta=None,sp=None,bf=None,ct=0.):
     """Make the sampler use an arbitrary coefficient vector of the linear features (all W(p) terms allowed)."""
     Lc=g.Lc; sc=Lc**3*Lc**np.r_[0,np.arange(2,9)]; q=dict(g.q); q['u_par']=c[1:9]/sc; q['u_anti']=c[9:17]/sc; q['p']=c[17:25].copy(); ps=c[25:33].copy()
     if eta is not None: q['eta_par'],q['eta_anti']=eta[0],eta[1]
     def full(f,gm): return np.r_[f[0],(3*Lc**2*f[0]-gm)/Lc**3,f[1:]]
     cu=np.array([full(q['u_par'],1/3),full(q['u_anti'],1.)]); ce=np.array([q['eta_par'],q['eta_anti']]); pc=q['p']
     g.sp=SPEED.copy() if sp is None else np.array(sp,float)
-    lib.setup(g.n,g.ns,g.prof,d(g.rs),P(cu),P(ce),P(pc),P(ps),d(Lc)); cw=np.ascontiguousarray(c[37:NL]); lib.layerw(d(c[33]),d(1/c[34] if c[34] else 1e30),len(PW),P(PW),P(cw),d(c[35]),d(c[36])); lib.settri(P(np.ascontiguousarray(c[NL:])),d(CAP)); lib.setspeed(P(g.sp)); g.bf=np.zeros(28) if bf is None else np.array(bf,float); lib.setback(P(g.bf))
+    lib.setup(g.n,g.ns,g.prof,d(g.rs),P(cu),P(ce),P(pc),P(ps),d(Lc)); cw=np.ascontiguousarray(c[37:NL]); lib.layerw(d(c[33]),d(1/c[34] if c[34] else 1e30),len(PW),P(PW),P(cw),d(c[35]),d(c[36])); g.ct=float(ct); lib.settri(P(np.ascontiguousarray(c[NL:])),d(CAP),d(g.ct)); lib.setspeed(P(g.sp)); g.bf=np.zeros(28) if bf is None else np.array(bf,float); lib.setback(P(g.bf))
 
 def etascale(g): return g.Lc**-3*g.Lc**-np.arange(8.)   # eta coefficient of ((x-1)^3 x^l), x=r/Lc, times this = stored coefficient
 def export(g,c,eta,path):
     """Write the coefficients as the parameter file of state_refit.py, which has neither the extra backflow nor changed map speeds."""
     assert not g.bf.any() and np.array_equal(g.sp,SPEED)
-    Lc=g.Lc; sc=Lc**3*Lc**np.r_[0,np.arange(2,9)]; np.savez(path,u_par=c[1:9]/sc,u_anti=c[9:17]/sc,eta_par=eta[0],eta_anti=eta[1],p=c[17:25],ps=c[25:33],cutoff=Lc,layer=np.array([c[33],c[34],c[35]]),wmix=c[37:NL],tri=c[NL:],prof=float(g.prof),cell=np.array([g.n//g.ns,g.n-g.n//g.ns,g.rs])); assert c[0]==1 and c[36]==1
+    Lc=g.Lc; sc=Lc**3*Lc**np.r_[0,np.arange(2,9)]; np.savez(path,u_par=c[1:9]/sc,u_anti=c[9:17]/sc,eta_par=eta[0],eta_anti=eta[1],p=c[17:25],ps=c[25:33],cutoff=Lc,layer=np.array([c[33],c[34],c[35]]),wmix=c[37:NL],tri=c[NL:],tcap=g.ct if g.ct>0 else 1e9,prof=float(g.prof),cell=np.array([g.n//g.ns,g.n-g.n//g.ns,g.rs])); assert c[0]==1 and c[36]==1
 

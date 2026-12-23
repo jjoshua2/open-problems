@@ -30,7 +30,7 @@ static void mm(char ta,char tb,I m,I n,I k,const double*a,I lda,const double*b,I
 static const double PI=M_PI;
 
 static const int NC=12, NT=NC*(NC+1)/2; // three-electron block: 6 widths x (same, opposite) spin neighbours
-struct Sys { bool tri=false; double T3[NC][NC]; double cap=4;  bool fast=false;
+struct Sys { bool tri=false; double T3[NC][NC]; double cap=4; double ct=0; /* per-electron limit c of the three-electron exponent, c tanh(w/c); 0 is no limit */  bool fast=false;
   int n,nu,np,d2,ns,prof; double rs,L,t,Lc;
   std::vector<int> pi,pk; std::vector<char> same;
   double cu[2][9], ce[2][8], csh[8], css[8];           // base: u, eta (0 same, 1 opposite), charge and spin shells
@@ -122,6 +122,7 @@ static void capU(const V&Vc,V&U){U.resize(Vc.size());for(size_t i=0;i<Vc.size();
 // value sum_{c<=d} T3 U^c.U^d and gradient added to grad
 static double three(Raw&R,V&Vc,V&U,V&F){const int N=S.d2;chanV(R,Vc);capU(Vc,U);double val=0;F.assign(NC*N,0.);
   for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){double t=S.T3[c][d];if(t==0)continue;double q=0;const double*a=&U[c*N],*b=&U[d*N];double*fa=&F[c*N],*fb=&F[d*N];for(int i=0;i<N;i++){q+=a[i]*b[i];fa[i]+=t*b[i];fb[i]+=t*a[i];}val+=t*q;}
+  if(S.ct>0){val=0;for(int i=0;i<S.n;i++){double w=0;for(int c=0;c<NC;c++)w+=.5*(U[c*N+2*i]*F[c*N+2*i]+U[c*N+2*i+1]*F[c*N+2*i+1]);double z=std::tanh(w/S.ct),p=1-z*z;val+=S.ct*z;for(int c=0;c<NC;c++){F[c*N+2*i]*=p;F[c*N+2*i+1]*=p;}}}
   return val;}
 // gradient by the positions from the forces F on the bounded vectors
 static void threeback(Raw&R,const V&Vc,V&F,double*grad){const int N=S.d2;
@@ -223,7 +224,7 @@ void setup(int n,int ns,int prof,double rs,const double*cu,const double*ce,const
   S.vconst=self+bg+rec+im;}
 void layer(double pP,double pQ,double sW,double pF,double cU){S.pP=pP;S.pQ=pQ;S.sW=sW;S.pF=pF;S.cU=cU;S.nW=1;S.pw[0]=sW;S.cw[0]=1;buildtab();S.ctot.resize(S.nm);for(int k=0;k<S.nm;k++)S.ctot[k]=pP*S.cP[k]+pF*S.cF1[k]+(S.shell[k]>=0?S.csh[S.shell[k]]:0);}
 void layerw(double pP,double pQ,int nW,const double*pw,const double*cw,double pF,double cU){layer(pP,pQ,1.,pF,cU);S.nW=nW;for(int i=0;i<nW;i++){S.pw[i]=pw[i];S.cw[i]=cw[i];}buildtab();}
-void settri(const double*t,double cap){S.tri=false;S.cap=cap;int k=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){S.T3[c][d]=t[k++];if(S.T3[c][d]!=0)S.tri=true;}}
+void settri(const double*t,double cap,double ct){S.tri=false;S.cap=cap;S.ct=ct;int k=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){S.T3[c][d]=t[k++];if(S.T3[c][d]!=0)S.tri=true;}}
 int nmodes(){return S.nm;}
 void setback(const double*b){S.hasb=false;for(int k=0;k<16;k++){S.bpw[k/8][k%8]=b[k];if(b[k]!=0)S.hasb=true;}for(int c=0;c<NC;c++){S.bu[c]=b[16+c];if(b[16+c]!=0)S.hasb=true;}}
 void setspeed(const double*s){memcpy(S.sb,s,12*8);}

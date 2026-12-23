@@ -1,0 +1,9 @@
+114b50: ordinary log weight 132.9 +- 9.1, highest 158.2; 108 droplets
+  round 1: outside 58, above 8, droplets of 4 or more left 92, log weight -2870 to 234.3  38s
+  round 2: outside 56, above 12, droplets of 4 or more left 91, log weight -2727 to 249.8  76s
+  round 3: outside 60, above 16, droplets of 4 or more left 86, log weight -2671 to 255.8  143s
+  round 4: outside 59, above 17, droplets of 4 or more left 85, log weight -2629 to 259.7  212s
+  round 5: outside 58, above 19, droplets of 4 or more left 85, log weight -2555 to 267.2  281s
+  round 6: outside 59, above 20, droplets of 4 or more left 85, log weight -2552 to 268.0  352s
+  left: [(11, np.float64(268.0), [17.0, 0.05]), (9, np.float64(261.0), [17.0, 0.12]), (13, np.float64(235.3), [22.0, 0.12]), (10, np.float64(233.8), [17.0, 0.25]), (9, np.float64(232.8), [17.0, 0.05]), (10, np.float64(231.4), [17.0, 0.25])]
+RESULT 114b50 FAIL droplets left 85 above ordinary 20 highest 270.1

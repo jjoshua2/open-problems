@@ -57,7 +57,7 @@ extern "C" void measure(int W,const double*X,int nw,const double*pw,double*Vo,do
       for(int b=0;b<6;b++){const double*A[9];for(int k=0;k<9;k++)A[k]=R.at(b,k);for(int p=0;p<np;p++){int c=2*b+(S.same[p]?0:1),i=2*S.pi[p],k=2*S.pk[p];double*t=&TT[c*N];double a=A[5][p]*g[0][p]+2*A[6][p]*g[1][p]+A[7][p]*g[2][p],d=A[6][p]*g[0][p]+2*A[7][p]*g[1][p]+A[8][p]*g[2][p];t[i]+=a;t[i+1]+=d;t[k]-=a;t[k+1]-=d;
           double*M=E[c].data(),x_=A[2][p],m_=A[3][p],y_=A[4][p];M[i+N*i]+=x_;M[i+1+N*i]+=m_;M[i+N*(i+1)]+=m_;M[i+1+N*(i+1)]+=y_;M[k+N*k]+=x_;M[k+1+N*k]+=m_;M[k+N*(k+1)]+=m_;M[k+1+N*(k+1)]+=y_;M[i+N*k]=M[k+N*i]=-x_;M[i+1+N*k]=M[k+N*(i+1)]=-m_;M[i+N*(k+1)]=M[k+1+N*i]=-m_;M[i+1+N*(k+1)]=M[k+1+N*(i+1)]=-y_;}}
       for(int c=0;c<NC;c++)mm('T','N',N,N,N,Z.data(),N,E[c].data(),N,EZ[c].data(),N); // column a = grad_y of V^c_a
-      V gc((size_t)NT*NC*N,0.); // d f_t / d V^c_a
+      V gall((size_t)(NT+1)*NC*N,0.);double*gcor=&gall[(size_t)NT*NC*N]; // d feature_t / d V^c_a, and of the correction in feature 0
       for(int i=0;i<n;i++){double Gm[2*NC][2*NC];for(int a=0;a<2*NC;a++)for(int b=a;b<2*NC;b++){const double*u=&EZ[a/2][(size_t)N*(2*i+a%2)],*v=&EZ[b/2][(size_t)N*(2*i+b%2)];double q=0;
             #pragma omp simd reduction(+:q)
             for(int k=0;k<N;k++)q+=u[k]*v[k];
@@ -66,9 +66,19 @@ extern "C" void measure(int W,const double*X,int nw,const double*pw,double*Vo,do
         for(int c=0;c<NC;c++){double x_=Vc[c*N+2*i],y_=Vc[c*N+2*i+1],v[2]={x_,y_},ia=1/S.cap,s=1/std::sqrt(1+(x_*x_+y_*y_)*ia),s3=s*s*s*ia,s5=3*s*s*s*s*s*ia*ia;Uu[c][0]=s*x_;Uu[c][1]=s*y_;
           for(int a=0;a<2;a++)for(int b=0;b<2;b++)J[c][a][b]=(a==b?s:0)-s3*v[a]*v[b];
           for(int a=0;a<2;a++){double q=0;for(int b=0;b<2;b++){q+=J[c][a][b]*TT[c*N+2*i+b];for(int d=0;d<2;d++){double h2=-s3*((a==b?v[d]:0)+(a==d?v[b]:0)+(b==d?v[a]:0))+s5*v[a]*v[b]*v[d];q+=h2*Gm[2*c+b][2*c+d];}}Lu[c][a]=q;}for(int a=0;a<2;a++){Uk[c*N+2*i+a]=Uu[c][a];Lk[c*N+2*i+a]=Lu[c][a];for(int b=0;b<2;b++)Jk[4*(c*n+i)+2*a+b]=J[c][a][b];}}
-        int t=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++,t++){double h=0,q=0;for(int a=0;a<2;a++){h+=Uu[c][a]*Uu[d][a];q+=Uu[c][a]*Lu[d][a]+Uu[d][a]*Lu[c][a];for(int b=0;b<2;b++)for(int e=0;e<2;e++)q+=2*J[c][a][b]*J[d][a][e]*Gm[2*c+b][2*d+e];}H[f0+t]+=h;la[f0+t]+=q;
-          double*gg=&gc[(size_t)t*NC*N];for(int b=0;b<2;b++)for(int a=0;a<2;a++){gg[c*N+2*i+b]+=J[c][a][b]*Uu[d][a];gg[d*N+2*i+b]+=J[d][a][b]*Uu[c][a];}}}
-      int t=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++,t++){double*o=col(f0+t);for(int e:{c,d}){if(e==d&&c==d&&e!=c)continue;const double*q=&gc[(size_t)t*NC*N+e*N];for(int j=0;j<N;j++){double z=q[j];const double*M=&E[e][(size_t)N*j];for(int i=0;i<N;i++)o[i]+=z*M[i];}if(c==d)break;}}Ek=std::move(E);}
+        double hh[NT],qq[NT],gv[NT][2*NC];memset(gv,0,sizeof gv);double w=0,lw=0,gw[2*NC]={0},Gw[2*NC];
+        {int t=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++,t++){double h=0,q=0;for(int a=0;a<2;a++){h+=Uu[c][a]*Uu[d][a];q+=Uu[c][a]*Lu[d][a]+Uu[d][a]*Lu[c][a];for(int b=0;b<2;b++)for(int e=0;e<2;e++)q+=2*J[c][a][b]*J[d][a][e]*Gm[2*c+b][2*d+e];}hh[t]=h;qq[t]=q;
+          for(int b=0;b<2;b++)for(int a=0;a<2;a++){gv[t][2*c+b]+=J[c][a][b]*Uu[d][a];gv[t][2*d+b]+=J[d][a][b]*Uu[c][a];}
+          double T=S.T3[c][d];if(T!=0){w+=T*h;lw+=T*q;for(int b=0;b<2*NC;b++)gw[b]+=T*gv[t][b];}}}
+        double s0=1,s1=0,s2=0,ph=w;if(S.ct>0){double z=std::tanh(w/S.ct);ph=S.ct*z;s0=1-z*z;s1=-2*z*s0/S.ct;s2=(-2*s0*s0+4*z*z*s0)/(S.ct*S.ct);} // slope of the limited exponent and its derivatives
+        double ww=0;for(int a=0;a<2*NC;a++){double q=0;for(int b=0;b<2*NC;b++)q+=Gm[a][b]*gw[b];Gw[a]=q;ww+=q*gw[a];}
+        double ch=ph,cl=s0*lw+s1*ww;double cg[2*NC];for(int b=0;b<2*NC;b++)cg[b]=s0*gw[b]; // the limited exponent minus its linearisation in the strengths goes into feature 0
+        {int t=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++,t++){double wh=0;for(int b=0;b<2*NC;b++)wh+=Gw[b]*gv[t][b];double h=s0*hh[t],q=s0*qq[t]+hh[t]*(s1*lw+s2*ww)+2*s1*wh;H[f0+t]+=h;la[f0+t]+=q;double T=S.T3[c][d];ch-=T*h;cl-=T*q;
+          for(int b=0;b<2*NC;b++){double z=s0*gv[t][b]+hh[t]*s1*gw[b];if(z==0)continue;cg[b]-=T*z;gall[(size_t)t*NC*N+(b/2)*N+2*i+b%2]+=z;}}}
+        H[0]+=ch;la[0]+=cl;for(int b=0;b<2*NC;b++)gcor[(b/2)*N+2*i+b%2]+=cg[b];}
+      V Ea((size_t)N*N*NC),oo((size_t)N*(NT+1));for(int c=0;c<NC;c++)memcpy(&Ea[(size_t)c*N*N],E[c].data(),8*(size_t)N*N);mm('N','N',N,NT+1,NC*N,Ea.data(),N,gall.data(),NC*N,oo.data(),N);
+      for(int t=0;t<=NT;t++){double*o=t<NT?col(f0+t):col(0);for(int i=0;i<N;i++)o[i]+=oo[(size_t)t*N+i];}
+      Ek=std::move(E);}
     // U(x) with metric G
     double u1,lu;V gu(N);Usin(x,g,u1,lu,gu.data());H[36]=-u1;la[36]=-lu;for(int i=0;i<N;i++)col(36)[i]=-gu[i];
     // determinant with backflow: q = x + sum over parameters of coefficient times displacement; M = dq/dx (row q, column x), T = second derivatives of q contracted with the metric

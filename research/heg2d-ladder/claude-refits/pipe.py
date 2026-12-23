@@ -18,7 +18,7 @@ while r<=R:
         for f in glob.glob(W+'/b*.npz')[:-1]: os.remove(f)
     o=open(fl).read(); g=[(float(a),float(b)) for a,b in re.findall(r'held-out gain ([-+.\d]+) \+- ([.\d]+)',o)]; best=min(g)
     es=float(re.search(r'sampled state \S+ \+- ([.\d]+)',o)[1])   # stop when the gain is unclear, or small against the error of a whole round
-    if r>=3 and (best[0]>-1.5*best[1] or -best[0]<.5*es): say('round',r,'adds nothing clear, final is',cf); break
+    if r>=(int(sys.argv[7]) if len(sys.argv)>7 else 3) and (best[0]>-1.5*best[1] or -best[0]<.5*es): say('round',r,'adds nothing clear, final is',cf); break
     cf=new; r+=1
 if not os.path.exists(KE+'/final.npz'):
     if cf=='pack': say('no gain'); sys.exit()

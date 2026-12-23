@@ -7,6 +7,7 @@ radial contact term. The numbers of the layer are parameters:
   wmix  = strengths of the core terms W(s) with s = WP[j] * tau
   tri   = 78 strengths of a bounded three-electron term, sum_i U_i^c . U_i^d, from Gaussian neighbour vectors of six widths
           for same and opposite spin, each U = V / sqrt(1 + |V|^2 / 4)
+  tcap  = limit c of the three-electron exponent w_i of each electron, which enters as c tanh(w_i / c)
   prof  = wavelength profile: 1 is x, 0 is x - x^2/3, with x = (q rs)^2 / 4
   cell  = (N_up, N_dn, rs) this parameter file was fitted for
 build(instance) -> apply_fn(params, x), x float64 (batch, 2N) bohr, returns (sign, log|psi|). Requires JAX x64.
@@ -229,7 +230,7 @@ def build(instance):
     beta = np.array([.65, 1., 1.6, 2.5, 4., 6.5])
     same = jnp.asarray((np.arange(n)[i] < nu) == (np.arange(n)[k] < nu), dtype=float)
     tc, td = np.triu_indices(12)
-    def three(q, tri):
+    def three(q, tri, tcap):
         d = q[i] - q[k]
         d = d - jnp.round(d)
         r = jnp.stack([d, d - jnp.where(d > 0, 1., -1.)], -1)
@@ -238,8 +239,9 @@ def build(instance):
         ch = jnp.stack([e * same[None, :, None], e * (1 - same)[None, :, None]], 1).reshape(12, -1, 2)
         V = jnp.zeros((n, 12, 2)).at[i].add(ch.swapaxes(0, 1)).at[k].add(-ch.swapaxes(0, 1))
         U = V / jnp.sqrt(1 + jnp.sum(V * V, -1, keepdims=True) / 4)
-        G = jnp.einsum('nca,nda->cd', U, U)
-        return tri @ G[tc, td]
+        G = jnp.sum(U[:, tc] * U[:, td], -1)
+        w = G @ tri                                                                      # one exponent per electron
+        return jnp.sum(tcap * jnp.tanh(w / tcap))
     def log_change(q, params):  # q fractional (n,2), pre-transport
         z = q[i] - q[k]
         d = L * jnp.linalg.norm(z - jnp.round(z), axis=1)
@@ -248,7 +250,7 @@ def build(instance):
         for j, wp in enumerate(WP):
             W = W - params['wmix'][j] * wp * t * jnp.sum((erf(d / (4 * jnp.sqrt(wp * t))) - ref) / d)
         phase = 2 * jnp.pi * q @ v.T
-        return W + params['layer'][2] * ((wgt - (1 - params['prof']) * cut) @ (jnp.cos(phase).sum(0) ** 2 + jnp.sin(phase).sum(0) ** 2 - n)) + three(q, params['tri'])
+        return W + params['layer'][2] * ((wgt - (1 - params['prof']) * cut) @ (jnp.cos(phase).sum(0) ** 2 + jnp.sin(phase).sum(0) ** 2 - n)) + three(q, params['tri'], params['tcap'])
     def radial(x):  # quarter radial, gamma=1/3 polarized; x bohr batch
         z = x.reshape(-1, n, 2)
         d = L / np.pi * jnp.linalg.norm(jnp.sin(np.pi * (z[:, i] - z[:, k]) / L), axis=-1)

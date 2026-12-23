@@ -24,9 +24,9 @@ def main(cell,out,cf,dirs):
     def new(dc):
         c1=c.copy(); c1[free]+=dc[:nf]; ex=np.zeros(eg.NB); ex[xe]=dc[nf:]; return c1,(np.r_[eta0[0],eta0[1]]+ex[:16]*np.tile(eg.etascale(g),2)).reshape(2,8),None,bf0+ex[16:]
     te=half[1]; te=te[np.linspace(0,len(te)-1,min(NT,len(te))).astype(int)]; X=np.ascontiguousarray(A['X'][te].astype(float)); gt=np.unique(gi[te],return_inverse=True)[1]
-    eg.setcoef(g,c0,eta0,None,bf0); m0=g.measure(X); e0,k0=g.energy(m0,c0); r0=rew(A,e0,0*k0,gt)
+    CT=g.ct; eg.setcoef(g,c0,eta0,None,bf0,CT); m0=g.measure(X); e0,k0=g.energy(m0,c0); r0=rew(A,e0,0*k0,gt)
     def exact(p):
-        eg.setcoef(g,*p); m=g.measure(X); e,k=g.energy(m,p[0]); q=rew(A,e,k-k0,gt); dj=q[3]-r0[3]; K=len(dj); return q[0]-r0[0],((K-1)/K*((dj-dj.mean())**2).sum())**.5,q[2]
+        eg.setcoef(g,*p,ct=CT); m=g.measure(X); e,k=g.energy(m,p[0]); q=rew(A,e,k-k0,gt); dj=q[3]-r0[3]; K=len(dj); return q[0]-r0[0],((K-1)/K*((dj-dj.mean())**2).sum())**.5,q[2]
     SH=[float(x) for x in os.environ.get('SH','1e-1,1e-2,3e-3,1e-3,3e-4,1e-4,1e-5').split(',')]; D=solve(half[0],SH); best=None
     for sh,d in zip(SH,D):
         if d is None: continue
@@ -36,5 +36,5 @@ def main(cell,out,cf,dirs):
     d=solve(half[0],[best[3]])[0]; r=exact(new(.5*d)); print(f'shift {best[3]:.0e} step 0.5 held-out gain {r[0]:+.2f} +- {r[1]:.2f}')
     if r[0]<best[0]: best=(r[0],r[1],r[2],best[3],.5)
     p=new(best[4]*solve(np.arange(N),[best[3]])[0]); print(f'chosen shift {best[3]:.0e} step {best[4]} held-out gain {best[0]:+.2f} +- {best[1]:.2f} ESS {best[2]:.2f}')
-    np.savez(out,c=p[0],eta=p[1],bf=p[3]); print('saved',out,np.round(p[0][33:eg.NL],2).tolist(),'tri',np.abs(p[0][eg.NL:]).max().round(3),'eta0',(p[1]/eg.etascale(g))[:,0].round(4),'plane waves',p[3][:16].round(4).tolist(),'bounded',p[3][16:].round(3).tolist())
+    np.savez(out,ct=g.ct,c=p[0],eta=p[1],bf=p[3]); print('saved',out,np.round(p[0][33:eg.NL],2).tolist(),'tri',np.abs(p[0][eg.NL:]).max().round(3),'eta0',(p[1]/eg.etascale(g))[:,0].round(4),'plane waves',p[3][:16].round(4).tolist(),'bounded',p[3][16:].round(3).tolist())
 main(sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4:])

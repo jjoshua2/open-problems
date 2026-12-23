@@ -18,14 +18,14 @@ commit: {H}
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/{r['pr']} (update drafted, waiting for M)
 ---
 
-**What I tried:** The N-07 refit, with its kernels extended to any closed-shell square cell, polarized or not: pair, shell, layer and backflow coefficients at this size and density, plus the bounded three-electron term, by the linear method on direct samples.
+**What I tried:** The N-07 refit, with its kernels extended to any closed-shell square cell, polarized or not: pair, shell, layer and backflow coefficients at this size and density, plus the bounded three-electron term with a limit per electron (c tanh(w/c), c = 0.5), by the linear method on direct samples.
 
 **Result, µHa per electron:** **{f(r['new'])}** from two fresh runs. That is {f(r['gain'])} below the packaged state ({f(r['packaged'])}, our direct samples; the entry prints {f(r['old'])}) and {r['target'][0]-r['new'][0]:.0f} below the listed {f(r['target'])}.
 
 | state | energy | spread of the local energy |
 |---|---|---|
 {rounds}
-**Checks that passed:** kernels against the packaged JAX state and the new entry form; the verifier's antisymmetry and twist gates; its Ewald and kinetic energies on three samples; its 20 compression maps ({r['maps_failing']} failing); split R-hat {r['rhat']:.4f}; no stuck chains ({', '.join(r['stuck'])}).
+**Checks that passed:** kernels against the packaged JAX state and the new entry form; the verifier's antisymmetry and twist gates; its Ewald and kinetic energies on three samples; its 20 compression maps ({r['maps_failing']} failing); the crowded-start test (tight clusters of 3 to 45 electrons: {r['crowd'][1]} left, {r['crowd'][2]} above ordinary weight); split R-hat {r['rhat']:.4f}; no stuck chains ({', '.join(r['stuck'])}).
 
 **Checks that failed or were skipped:** No full verifier run. The two kinetic energy forms differ by {r['kin']} in the two runs; with the long tail of the gradient form near the nodes summed from its power law, the difference is {r['kin_tail'][0]:.0f} ± {r['kin_tail'][1]:.0f}.
 {extra}

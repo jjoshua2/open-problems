@@ -1,0 +1,9 @@
+114b50 three-electron term: largest eigenvalue 6.88, limit 178.7 per electron
+ordinary chains: log weight 132.8 +- 9.2, highest 158.2
+climbed from crowded starts: highest 253.8 (squeeze 0.85), then [253.7, 252.9, 252.3, 252.2, 251.8]; from ordinary starts: 248.6 to 254.5  26s
+  crowding of the highest one (0 even, 1 a single point): 0.00
+  after 55 trajectories: 61 of 176 outside the ordinary range, highest 152.4, lowest -2.01e+04  43s
+  after 70 trajectories: 53 of 176 outside the ordinary range, highest 202.0, lowest -1.85e+04  77s
+  after 85 trajectories: 41 of 176 outside the ordinary range, highest 202.0, lowest -1.09e+04  109s
+  after 100 trajectories: 39 of 176 outside the ordinary range, highest 202.0, lowest -9.43e+03  136s
+  after 115 trajectories: 37 of 176 outside the ordinary range, highest 202.0, lowest -9.43e+03  163s
