@@ -63,27 +63,13 @@ The estimates scale the number of amplitude evaluations and the cost of each wit
 
 ## Key formulas
 
-- **Nearest-neighbour backflow** ([VarBench form, as coded in #30](https://github.com/alkaplan/qmbl-hubbard-6x48/blob/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/stripes/sjb.py)): orbital k at site i becomes `e_i phi_k(i) + sum over neighbours j of c_ij(x) phi_k(j)`. `c_ij` is nonzero only for doublon-holon and related pairs in configuration x. Spin down is written in holes.
-- **Propagator backflow** ([Liu and Zhang, Eq. 6](https://arxiv.org/abs/2612.11302)): `psi(x) = J(x) <x| exp(-tau K/2) exp(-V[x]) exp(-tau K/2) |Phi0>`. K is the hopping, Phi0 a stripe mean-field state, J a charge and spin Jastrow, and V[x] a field on each site set by the occupations around it.
-- **One Lanczos step**: `psi_1(x) = psi(x) (1 + alpha E_loc(x))`, with alpha fitted.
+- [Nearest-neighbour backflow](library/formulas/nearest-neighbour-backflow-hubbard.md), for rank 1
+- [Propagator backflow](library/formulas/propagator-backflow.md), for rank 2
+- One Lanczos step: `psi_1(x) = psi(x) (1 + alpha E_loc(x))`, with alpha fitted
 
 ## Papers behind this page
 
-| Paper | Cells used here | Energies are |
-|---|---|---|
-| [Xu et al. 2022](https://arxiv.org/abs/2112.02187) | 6x48 and 8x48, 1/12 holes | projected, not bounds |
-| [Wu et al. 2024 (VarBench)](https://arxiv.org/abs/2302.04919) | 6x48, 16x16 | mixed, labelled per row |
-| [Marino, Becca, Tocchio 2022](https://arxiv.org/abs/2111.04623) | 6x16 to 6x64, 1/8 holes | variational |
-| [Lechiara, Marino, Tocchio 2024](https://arxiv.org/abs/2403.02073) | 6x48, 1/12 holes, but t' = -0.25: stripe beats uniform by 0.0074 | variational |
-| [Liu and Zhang 2026](https://arxiv.org/abs/2612.11302) | 4x16, 6x16, 16x16, 1/8 holes | variational |
-| [Liang 2025](https://arxiv.org/abs/2507.01856) | 8x16 to 8x32, 16x16, 1/8 holes | variational, with and without a Lanczos step |
-| [Gu et al. 2026 (ACE, SCALE)](https://arxiv.org/abs/2604.25775) | 4x16, 16x16, 16x32, 1/8 holes | variational, and projected where marked GFMC |
-| [Chen et al. 2026](https://arxiv.org/abs/2610.30321) | 4x16, 16x16, 32x32, 1/8 holes | variational |
-| [Chi et al. 2026](https://arxiv.org/abs/2611.26604) | 4x16, 16x16, 32x32, 1/8 holes | variational, and one extrapolation |
-| [Roth et al. 2025](https://arxiv.org/abs/2511.07566) | 16x16, 1/8 holes: filled stripe best at t' = 0 | variational |
-| [Zhou, Zhou, Liu 2026](https://arxiv.org/abs/2606.00924) | 4x16, 16x16, 1/8 holes | variational |
-| [Huang et al. 2026](https://arxiv.org/abs/2609.26544) | 4x8 to 4x16, 1/8 holes, with a Lanczos step | variational |
-| [Luo and Clark 2019](https://arxiv.org/abs/1807.10770) | 4x4 to 4x16, 1/8 holes | variational, and extrapolated where marked |
+Each paper has a file in [library/papers/](library/papers/), with the cells it covers, its main result and what to watch out for. [library/INDEX.md](library/INDEX.md) lists them all.
 
 ## Public code
 
