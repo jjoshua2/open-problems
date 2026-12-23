@@ -42,16 +42,18 @@ struct Pars {                      // plain pointers from Python
 struct Model : Pars {
   std::vector<std::vector<int>> rnb;                          // sites whose field looks at a site
   std::vector<std::vector<std::pair<int, int>>> rB;           // rB[a]: (i, slot) with nbB[i][slot] = a
+  std::vector<double> Bd;                                     // dense copy of B: Bd[spin][i][a]
   void prep() {
     rnb.resize(L); rB.resize(L);
     for (int j = 0; j < L; j++) { for (int d = 0; d < K; d++) rnb[nb[j * K + d]].push_back(j); for (int d = 0; d < KB; d++) rB[nbB[j * KB + d]].push_back({j, d}); }
+    Bd.assign((size_t)2 * L * L, 0); for (int c = 0; c < 2 * L; c++) for (int d = 0; d < KB; d++) Bd[(size_t)c * L + nbB[(c % L) * KB + d]] += b(c, d);
   }
   double b(int c, int d) const { return B[(size_t)c * KB + d]; }
 };
 
 template <class R> struct Chain {
   const Model* m; int L, N, C;                                // C = 2L
-  std::vector<int8_t> s; std::vector<R> T, U_, V_, X_; std::vector<int> at, idx; std::vector<double> D, ld, fq, fs, fp, M, W, work; std::vector<I> piv;
+  std::vector<int8_t> s; std::vector<R> T, U_, V_, X_, G; bool cached = false; std::vector<int> at, idx; std::vector<double> D, ld, fq, fs, fp, M, W, work; std::vector<I> piv;
   double lj, logdet; int sg; Rng r; long acc = 0, prop = 0;
   int a, b, na, nb_; double dj;                               // the move being looked at
   int nA, A[RM], nm, mk[2], mi[2], mj[2]; double dD[RM], nl[RM], S[RM * RM], det;
@@ -66,7 +68,7 @@ template <class R> struct Chain {
     return x;
   }
   bool refresh() {
-    int k = 0; std::fill(idx.begin(), idx.end(), -1); const int KB = m->KB;
+    cached = false; int k = 0; std::fill(idx.begin(), idx.end(), -1); const int KB = m->KB;
     for (int c = 0; c < C; c++) if (s[c % L] >> (c / L) & 1) { if (k >= N) return false; at[k] = c; idx[c] = k++; }
     if (k != N) return false;
     for (int c = 0; c < C; c++) { ld[c] = field(c); D[c] = exp(ld[c]); }
@@ -90,6 +92,13 @@ template <class R> struct Chain {
     return true;
   }
   int newrow(int i, int& c) const { for (int q = 0; q < nm; q++) { if (c == mi[q]) return -1; if (c == mj[q]) return mk[q]; } (void)i; return idx[c]; }  // row that spin orbital c has after the move
+  void cache() {                                              // G[y][c] = sum_k B[r_k, y] T[k][c]; makes prepare cheap until the next accept
+    G.assign((size_t)C * C, 0);
+    for (int k = 0; k < N; k++) { int r = at[k], c0 = r / L * L; const R* Tk = &T[(size_t)k * C]; for (int d = 0; d < m->KB; d++) { R x = (R)m->b(r, d); if (x == 0) continue; R* y = &G[(size_t)(c0 + m->nbB[(r - c0) * m->KB + d]) * C];
+      #pragma omp simd
+      for (int q = 0; q < C; q++) y[q] += x * Tk[q]; } }
+    cached = true;
+  }
   double prepare(int a_, int b_, int na_, int nb2) {          // sites a, b take the states na, nb; returns psi'/psi
     a = a_; b = b_; na = na_; nb_ = nb2; const int oa = s[a], ob = s[b], KB = m->KB;
     auto quad = [&](const double* w, const double* f, int xa, int xb) { return xa * f[a] + xb * f[b] + 0.5 * (xa * xa * w[(size_t)a * L + a] + xb * xb * w[(size_t)b * L + b]) + xa * xb * w[(size_t)a * L + b]; };
@@ -101,7 +110,13 @@ template <class R> struct Chain {
     look(a); look(b); for (int i : m->rnb[a]) look(i); for (int i : m->rnb[b]) look(i);
     s[a] = oa; s[b] = ob;
     const int n = nA + nm;
-    for (int y = 0; y < nA; y++) {                            // S = 1 + V M^-1 U, columns of the changed fields
+    if (cached) for (int y = 0; y < nA; y++) {                // same as below, from G and the rows that move
+      const int c0 = A[y] / L * L, i = A[y] - c0; const R* g = &G[(size_t)A[y] * C]; double bn[2] = {0}, bd[2] = {0};
+      for (int e = 0; e < nm; e++) { if (mj[e] / L * L == c0) bn[e] = m->Bd[(size_t)mj[e] * L + i]; bd[e] = bn[e]; if (mi[e] / L * L == c0) bd[e] -= m->Bd[(size_t)mi[e] * L + i]; }
+      for (int q = 0; q < nA; q++) { double v = g[A[q]]; for (int e = 0; e < nm; e++) if (bd[e] != 0) v += bd[e] * T[(size_t)mk[e] * C + A[q]]; S[q * n + y] = dD[q] * v + (q == y); }
+      for (int q = 0; q < nm; q++) { double v = rowval(mj[q], g) - bn[q]; for (int e = 0; e < nm; e++) if (bd[e] != 0) v += bd[e] * rowval(mj[q], &T[(size_t)mk[e] * C]); S[(nA + q) * n + y] = v; }
+    }
+    else for (int y = 0; y < nA; y++) {                       // S = 1 + V M^-1 U, columns of the changed fields
       double col[RM] = {0}; int c0 = A[y] / L * L;
       for (auto& e : m->rB[A[y] - c0]) {
         int c = c0 + e.first, k = newrow(0, c); if (k < 0) continue; double x = m->b(c, e.second); if (x == 0) continue;
@@ -124,6 +139,7 @@ template <class R> struct Chain {
   }
   double rowval(int c, const R* Tk) const { int o = c / L * L; double v = 0; const int* e = m->nbB + (size_t)(c - o) * m->KB; for (int d = 0; d < m->KB; d++) v += m->b(c, d) * D[o + e[d]] * Tk[o + e[d]]; return v; }   // (B D Phi M^-1)[c][k]
   void accept() {
+    cached = false;
     const int n = nA + nm; double Z[RM * RM], Si[RM * RM] = {0}; memcpy(Z, S, sizeof(double) * n * n); for (int x = 0; x < n; x++) Si[x * n + x] = 1;
     for (int q = 0; q < n; q++) {
       int p = q; for (int x = q + 1; x < n; x++) if (fabs(Z[x * n + q]) > fabs(Z[p * n + q])) p = x;
@@ -157,9 +173,10 @@ template <class R> struct Chain {
     }
   }
   double eloc() {
+    cache();
     double e = 0; for (int i = 0; i < L; i++) if (s[i] == 3) e += m->U;
     for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->nn[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) e -= prepare(i, j, s[i] ^ bit, s[j] ^ bit); }
-    return e;
+    cached = false; return e;
   }
   double logpsi() const { return logdet + lj; }
 };
@@ -205,6 +222,19 @@ int teval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int*
       }
       for (int a = 0; a < L; a++) { double x[3] = {(double)Q(s[a]), (double)Sz(s[a]), (double)Pd(s[a])}; for (int f = 0; f < 3; f++) if (x[f] != 0) { const int* cj = cJ + ((size_t)f * L + a) * L; for (int b = 0; b < L; b++) o[cj[b]] += 0.5 * x[f] * (f == 0 ? Q(s[b]) : f == 1 ? Sz(s[b]) : Pd(s[b])); } }
       for (int k = 0; k < nP; k++) O[(size_t)z * nP + k] = (float)o[k];
+    } }
+  return bad; }
+// local one-body elements for screening new conditioned terms: g[n][2L][KS][2] = D_a sum_k B[r_k, a] T[k][b], b = nbB slot of a with the same / the other spin
+//   (derivative for a gate element (a, b) next to Phi), and k_[n][2L][KS] = D_a T[k][a] for r_k = row spin orbital, a = its slot (0 if the row is empty): derivative for B[r, slot]
+int tlocal(const Pars* p, int n, const int8_t* conf, double* oe, int KS, float* g, float* k_) {
+  Model m; *(Pars*)&m = *p; m.prep(); scipy_openblas_set_num_threads64_(1); int L = m.L, C = 2 * L, bad = 0;
+  #pragma omp parallel reduction(+ : bad)
+  { Chain<double> c; c.init(&m);
+    #pragma omp for schedule(dynamic, 1)
+    for (int z = 0; z < n; z++) {
+      memcpy(c.s.data(), conf + (size_t)z * L, L); if (!c.refresh()) { bad++; continue; } oe[z] = c.eloc(); c.cache();
+      for (int a = 0; a < C; a++) { int i = a % L, o = a - i, k = c.idx[a]; for (int d = 0; d < KS; d++) { int j = m.nbB[i * m.KB + d]; size_t q = ((size_t)z * C + a) * KS + d;
+        g[2 * q] = (float)(c.D[a] * c.G[(size_t)a * C + o + j]); g[2 * q + 1] = (float)(c.D[a] * c.G[(size_t)a * C + (L - o) + j]); k_[q] = k < 0 ? 0.f : (float)(c.D[o + j] * c.T[(size_t)k * C + o + j]); } }
     } }
   return bad; }
 void tthreads(int n) { scipy_openblas_set_num_threads64_(n); }
