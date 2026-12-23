@@ -26,3 +26,7 @@ All five later files can be read as one state with some arrays set to zero.
 **How to use it:** `build(instance)`, positions in bohr. The arrays are `base` (36), `node` (23), `field` (57), `node_ext` (6), `bisp` (28), `bisp_css` (46).
 
 **Limits:** check the arrays before you describe an entry. `node_ext` is all zero in #50, `node` and `node_ext` are all zero in #49. The research versions with fitting code are in [moved-node-evaluators](moved-node-evaluators.md).
+
+**Changes**
+
+- 2026-12-23, Hubbard: Q-01 packaged the moved-node rs 80 and rs 70 weights in this same beyond-modes layout (17-element `node` padded to 23) on branch `hubbard-q01-heg3d-14-moved-nodes-20261223`, commit 4a7a5b30a4657984b1bdd8bc71f8cfcbc3a58ed2, folder `qmbl-heg3d-q01-moved-nodes/`. Direct two-seed sampling: 13.16 ± 1.34 µHa/e below PR #44 at rs 80, 14.73 ± 1.59 (moved only) and 15.70 ± 1.59 (moved + PR #49 bispectrum) below PR #49 at rs 70. See log/2026-12-23-Q-01-Hubbard.md.

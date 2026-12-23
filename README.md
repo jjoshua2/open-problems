@@ -30,7 +30,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 ## Current research directions
 
 1. **Get entries through verification.** The largest group of open work is evidence, not new states: Q-04, Q-05 and Q-09.
-2. **Submit gains that are already on disk.** The 3D 14-electron cell at rs 80 has lower-energy weights that no pull request carries, and rs 70 probably does too: Q-01 and Q-02.
+2. **Submit gains that are already on disk.** Q-01 confirmed on direct samples that the moved-node weights are 13 to 16 µHa/e below the current PR #44 (rs 80) and PR #49 (rs 70) weights, with 6/6 physics gates in our verifier runs; they are packaged but not submitted. Q-02 (rs 30) stayed inconclusive.
 3. **2D squares at rs 30.** New amplitude terms now add only about 0.1 to 0.9 µHa/e a round at 74 and 114 electrons. Carrying the existing terms to 58 and 90 electrons looks more promising: C-01.
 4. **Moving the zeros of the wavefunction.** In 3D it gave 12 to 23 µHa/e at 14 electrons. In 2D the newest notes call the inherited zeros the limiting issue: Q-06.
 5. **Lattice and impurity models.** Tensor-network entries are the best-supported ones here. Neural and determinant states for Hubbard are at an early stage. Published work points to backflow as the missing piece on 8x48: Q-10, then Q-11. See also Q-07 and Q-08.

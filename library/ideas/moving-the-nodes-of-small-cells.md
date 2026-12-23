@@ -17,3 +17,7 @@ added: 2026-12-23, Claude
 **Other problems** (our inference, not tested): Small cells are where the sign structure limits the energy. The recipe is several backflow channels plus a few pairing terms, always refitted jointly. On Hubbard try a stripe determinant with a small pairing part added.
 
 **Not tried yet:** the pairing and dressing terms at 54 electrons. The diffusion pilot with more walkers and longer projection (O-33).
+
+**Changes**
+
+- 2026-12-23, Hubbard: Q-01 confirmed the moved-node states against the current PR weights on fresh direct samples (log/2026-12-23-Q-01-Hubbard.md). Adding the PR #49 bispectrum on top of the moved-node rs 70 state gave only 0.98 ± 1.33 µHa/e more, so the two gains mostly overlap.
