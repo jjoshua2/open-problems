@@ -35,8 +35,9 @@ def free(n, tw, B, g):
     return C, S, env["validate"]()["error"]
 
 
-def report(key):
-    spec = read("release/data/" + key)["spec"]
+def report(key, spec=None, omit_stripe=False, slope=None):
+    if spec is None:
+        spec = read("release/data/" + key)["spec"]
     n = spec["n"]
     m = n // 2
     tw = spec["tw"]
@@ -58,6 +59,14 @@ def report(key):
         / (q**4 * 1.8**2 * 0.75**3)
         * np.exp(2j * (np.angle(k[:, 0] + 1j * k[:, 1]) + np.pi / 6))
     )
+    if omit_stripe:
+        # Suppress all three symmetry-related stripe wavevectors in the bond
+        # kernel only. Retain the independent measurement at the chosen axis.
+        star = np.vstack([b, b.sum(0)]) / 2
+        dist = np.linalg.norm(k[:, None] - np.vstack([star, -star]), axis=2)
+        mask = dist.min(axis=1) < 1e-8
+        assert mask.sum() == 3
+        v[mask] = 0
     ks = np.vstack([k[q < q.min() + 1e-8], b[0] / 2, b[0], b[1], b.sum(0)])
     assert abs(ks @ np.linalg.inv(B) - np.rint(ks @ np.linalg.inv(B))).max() < 1e-9
     bank = np.load("work/" + key + ".npz")
@@ -103,6 +112,8 @@ def report(key):
         results.append(vals)
     z = np.array(results).reshape(*weights.shape, -1)
 
+    extra = []
+
     def jk(w, z):
         a = (w[:, :, None] * z).sum(1)
         u = w.sum(1)
@@ -127,15 +138,28 @@ def report(key):
             n * (var - explained),
             axisVar / b[:, 4] ** 2,
         ]
+        if omit_stripe:
+            cov = b[:, 19] + 1j * b[:, 20] - Q * b[:, 4]
+            beta = cov / axisVar
+            y = np.c_[y, beta.real, beta.imag]
+            extra.extend(["betaReal", "betaImag"])
+            if slope is not None:
+                residual = (
+                    var - 2 * (np.conj(slope) * cov).real + abs(slope) ** 2 * axisVar
+                )
+                y = np.c_[y, n * residual, 1 - residual / var]
+                extra.extend(["NfixedResidual", "fixedExplained"])
         return np.c_[y[0], y[1:].std(0) * np.sqrt(len(w) - 1)]
 
+    estimate = jk(weights, z)
     return dict(
         qmin=q.min(),
         qStripe=np.linalg.norm(b[0]) / 2,
         skip=skip,
         measurements=weights.size,
-        names="chargeMin chargeStripe chargeBragg spinMin spinStripe spinBragg Nvar NdisjointConnected D0_2.5 D2.5_4.5 D4.5_6.5 explained Nresidual stripeCV2".split(),
-        estimate=jk(weights, z),
+        names="chargeMin chargeStripe chargeBragg spinMin spinStripe spinBragg Nvar NdisjointConnected D0_2.5 D2.5_4.5 D4.5_6.5 explained Nresidual stripeCV2".split()
+        + extra,
+        estimate=estimate,
         freeNvar=n * (v.conj() @ C @ v).real,
         freeSmin=S[q < q.min() + 1e-8].mean(),
         fockError=err,

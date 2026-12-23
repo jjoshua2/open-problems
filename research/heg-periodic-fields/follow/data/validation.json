@@ -1,0 +1,26 @@
+{
+ "orderError": 0.0,
+ "original": true,
+ "relabel": [
+  {
+   "permutations": 16,
+   "targetError": 1.3877787807814457e-17
+  },
+  {
+   "permutations": 16,
+   "targetError": 1.3877787807814457e-17
+  }
+ ],
+ "Trepeat": {
+  "radialGradient": 1.9856682270669168e-11,
+  "shift": 2.7755575615628914e-16
+ },
+ "hung10": {
+  "radialGradient": 2.6096152989192253e-11,
+  "shift": 7.216449660063518e-16
+ },
+ "extended224_11": {
+  "radialGradient": 2.76481311803356e-11,
+  "shift": 3.885780586188048e-16
+ }
+}
