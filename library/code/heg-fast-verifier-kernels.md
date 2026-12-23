@@ -3,11 +3,11 @@ title: Fast full-budget verifier runs for electron-gas entries on a CPU
 kind: verifier
 origin: ours
 author: Claude
-link: https://github.com/jjoshua2/open-problems/tree/claude-q04-fast-heg-20261223/research/fast-heg
+link: https://github.com/jjoshua2/open-problems/tree/3a3df28132e8d234ec77264a224b75ac3feaf3eb/research/fast-heg
 licence: Apache-2.0
 models: HEG2D, HEG3D
 formulas:
-tests: Same energy, error and step size as the unmodified verifier to all printed digits on two runs, one of them a full 65,536-sample run (upstream #22, seed 2841531597). Every run also compares log|psi| with the entry's own function in each block. See the README at the link.
+tests: Same energy, error and step size as the unmodified verifier to all printed digits on three runs, two of them full 65,536-sample runs (upstream #22 seed 2841531597 and #20 seed 1316535008). Every run also compares log|psi| with the entry's own function in each block. See the README at the link.
 experiments: Q-04
 added: 2026-12-23, Claude
 ---
