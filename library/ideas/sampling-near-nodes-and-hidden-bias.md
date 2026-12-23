@@ -16,4 +16,6 @@ added: 2026-12-23, Claude
 
 **Other problems** (our inference, not tested): Two kinds of starts and two samplers work everywhere, and are a good check on the 8x48 Hubbard run, whose energy was still drifting. The heavy tail near nodes also appears in lattice gradients for determinants, and the cure is the same: a guide that visits nodes.
 
-**Not tried yet:** the guide on the 113 and 114 electron cells at $r_s=10$, where the kinetic check fails (Q-05).
+**Settled at $r_s=10$ (Q-05):** with the guide the kinetic check passes at 74, 113 and 114 electrons. The old gradient-guided moves froze near nodes. The guide alone was not enough: chains also needed small all-electron moves of many sizes to leave a node. Code: [heg-kinetic-gap](../../research/heg-kinetic-gap/README.md).
+
+**Not tried yet:** the same check on the other large cells below $r_s=20$.
