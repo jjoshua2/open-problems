@@ -96,4 +96,16 @@ void derivs(int N, const double *f, int K, const int *cls, const double *sgn, in
 #pragma omp parallel for
   for (int s = 0; s < ns; s++) { State S(L); S.set(x + size_t(s) * N); double *o = O + size_t(s) * K; std::fill(o, o + K, 0.); for (int b = 0; b < L.n; b++) for (int a = 0; a < L.n; a++) { size_t k = size_t(S.up[a]) * N + S.dn[b]; if (cls[k] >= 0) o[cls[k]] -= sgn[k] * S.M[size_t(2 * b + 1) * N + 2 * a]; } }
 }
+// d log Psi / d (f classes, t, log q, m) of the full state Psi = psi F, through F as well:  dE_L = sum_b h_b (O(x_b) - O(x)),  dR = 2 sum_b h_b^2 (O(x_b) - O(x)),  h_b = J_b r_b / 2.  O[s*(K+3) + k]
+void derivs_full(int N, int nb, const int *bi, const int *bj, const double *J, const double *f, const double *tw, int K, const int *cls, const double *sgn, int ns, const int *x, double *O) {
+  Lat L{N, N / 2, nb, bi, bj, J, f}; Par P{tw[0], tw[1], tw[2], tw[3]}; const int n = L.n;
+#pragma omp parallel for schedule(dynamic, 8)
+  for (int s = 0; s < ns; s++) { State S(L); S.set(x + size_t(s) * N); double *o = O + size_t(s) * (K + 3); std::fill(o, o + K + 3, 0.); Obs e = S.el(); double u = e.E - P.m, a = P.weight(e), g = 1 - P.t * (1 - a) * u, lu = -P.t * a - P.t * (1 - a) / g, la = -P.t * u + P.t * u / g, dq = 2 * std::pow(e.R / P.q, P.p) * (P.p / 2) * a * a, lR = -la * dq / e.R, sum = 0;
+    o[K] = -a * u - (1 - a) * u / g; o[K + 1] = la * dq; o[K + 2] = -lu;
+    auto add = [&](int up, int dn, double v) { size_t k = size_t(up) * N + dn; if (cls[k] >= 0) o[cls[k]] += sgn[k] * v; }; vector<double> U(n), V(n);
+    for (int b = 0; b < nb; b++) { int i = bi[b], j = bj[b]; if (S.spin[i] == S.spin[j]) continue; if (S.spin[i] < 0) std::swap(i, j); double h = .5 * J[b] * S.ratio(i, j), w = lu * h + 2 * lR * h * h; sum += w; int si = S.slot[i], sj = S.slot[j], ci = 2 * si; const double *mj = S.blk(j);
+      double q0 = mj[ci], q1 = mj[ci + 1], q2 = mj[N + ci], q3 = mj[N + ci + 1], d = 1 / (q0 * q3 - q1 * q2), i0 = q3 * d, i1 = -q1 * d, i2 = -q2 * d, i3 = q0 * d; for (int c = 0; c < n; c++) { U[c] = i0 * mj[2 * c] + i1 * mj[N + 2 * c]; V[c] = i2 * mj[2 * c] + i3 * mj[N + 2 * c]; }
+      for (int r = 0; r < n; r++) { int dr = r == sj ? i : S.dn[r]; const double *m = &S.M[size_t(2 * r + 1) * N]; double A = m[ci], C = m[ci + 1]; for (int c = 0; c < n; c++) { double v = r == sj ? (c == si ? -i2 : V[c]) : c == si ? A * i0 + C * i2 : m[2 * c] - A * U[c] - C * V[c]; add(c == si ? j : S.up[c], dr, -w * v); } } }
+    for (int r = 0; r < n; r++) for (int c = 0; c < n; c++) add(S.up[c], S.dn[r], -(1 - sum) * S.M[size_t(2 * r + 1) * N + 2 * c]); }
+}
 }

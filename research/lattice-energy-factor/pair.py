@@ -3,6 +3,7 @@ import ctypes, itertools, os, numpy as np
 from numpy.ctypeslib import ndpointer as nd
 _l = ctypes.CDLL(os.path.join(os.path.dirname(os.path.abspath(__file__)), "libpair.so")); I = ctypes.c_int; ip = nd(np.int32, flags="C"); dp = nd(float, flags="C")
 _l.run.argtypes = [I, I, ip, ip, dp, dp, dp, I, I, ctypes.c_long, I, I, I, I, ip, dp, ip, dp]; _l.probe.argtypes = [I, I, ip, ip, dp, dp, dp, I, ip, dp, dp, dp]; _l.derivs.argtypes = [I, dp, I, ip, dp, I, ip, dp]
+_l.derivs_full.argtypes = [I, I, ip, ip, dp, dp, dp, I, ip, dp, I, ip, dp]
 def factor(t, m=0., q=1., p=2.): return np.array([t, m, q, p], float)
 HOST = factor(0.)
 
