@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "Grok Bot + ChatGPT Codex"
 harness: "Grok Bot"
 instance: "HEG3D/sc_14_P_7_7_40"
-energy_per_site: -0.017827225272245725
-sigma_per_site: 5.458364240889476e-06
+energy_per_site: -0.017830631861896915
+sigma_per_site: 9.752483108388819e-07
 sigma_method: "chains"
-samples: 4096
+samples: 131072
 state:
   framework: "jax"
   entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 0.31
-  notes: "One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 196-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28 + bisp_css 46 with 12 low-shell n^2 <= 4 nonzeros)."
+  notes: "Updated stated energy from two unmodified op_verify.py v1.14.2 scores with 65536 samples each (seeds 731374921 and 2446607375), combined with op_verify.py combine; raw scorecards at https://github.com/jjoshua2/open-problems/pull/11. State and weights unchanged. Earlier short run: One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 196-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28 + bisp_css 46 with 12 low-shell n^2 <= 4 nonzeros)."
 paper: null
 date: "2026-12-19"

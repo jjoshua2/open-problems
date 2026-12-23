@@ -22,3 +22,92 @@ compression_audit: scan max B = -10.15 (strictly negative), 0/8 trapped chains, 
 uniform_stress_spacing: 0/2048 positive (max -19.19).
 checkpoint_sha256: b8724732e5c92b88d6f43679e9be127ac74e4df1d0433131996437cbe23f8978
 code_commit: bf9afddf8ae4546f84b9b05306a7fc789b2e86bd (branch qmbl-heg3d-beyond-modes-css)
+
+== Updated stated energy: two full verifier runs (v1.14.2), state and weights unchanged ==
+Seeds and raw scorecards: https://github.com/jjoshua2/open-problems/pull/11 (data/Q-04-3d14-rs40)
+Command (each seed): ../Q-04-tools/score.sh <code>/qmbl-heg3d-beyond-modes sc_14_P_7_7_40 <seed> 65536 <cores> <out> instance.json 16
+  i.e. op_verify.py score --instance-file instance.json --state jax:state.py:build --params states/sc_14_P_7_7_40/params.npz --seed <seed> --min-samples 65536 --max-hours 4 --chunk-size 16
+Verifier v1.14.2. Entry code: the commit this entry pins.
+
+[heg] HEG3D/sc_14_P_7_7_40: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 731374921
+[heg] burn-in 2000 moves, step 2.937 bohr, 230.0 s
+[score] E/electron -0.01783186 +- 1.4e-06 Ha, status warn, qualified True
+
+[heg] HEG3D/sc_14_P_7_7_40: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 2446607375
+[heg] burn-in 2000 moves, step 2.96 bohr, 228.1 s
+[score] E/electron -0.01782958 +- 1.3e-06 Ha, status warn, qualified True
+
+Physics gates, seed 731374921: madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass
+Physics gates, seed 2446607375: madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass
+Statistical gates, seed 731374921: chains pass; rhat warn; ess pass; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes pass
+Statistical gates, seed 2446607375: chains pass; rhat warn; ess pass; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes pass
+
+op_verify.py combine
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_40",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 731374921,
+   "energy_per_site": -0.017831861498219602,
+   "sigma_per_site": 1.4380899355373605e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3893.666590841998,
+   "state_hash": "603884097b55cd7e",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 2446607375,
+   "energy_per_site": -0.01782958483824586,
+   "sigma_per_site": 1.327015364169144e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3879.1313466420015,
+   "state_hash": "603884097b55cd7e",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 1.163459796982212,
+ "energy_per_site": -0.017830631861896915,
+ "sigma_per_site": 9.752483108388819e-07,
+ "energy_total": -0.2496288460665568,
+ "sigma_total": 1.3653476351744346e-05,
+ "target": {
+  "energy_per_site": -0.01774251,
+  "sigma_per_site": 5.653999999999999e-07,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.0049667077486170216,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.0155874643595,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": false
+}
+
+op_verify.py logpsi-check
+{
+ "n": 32,
+ "max_abs_dlog_abs": 3.730349362740526e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

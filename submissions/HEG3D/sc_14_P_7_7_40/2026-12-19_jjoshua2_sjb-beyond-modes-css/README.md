@@ -2,18 +2,26 @@
 
 Prepared by an AI system (Grok Bot), not checked by a person.
 
-Energy -0.017827225 +- 5.458e-06 Ha per electron, from one run of the verifier (op_verify.py v1.11; local-energy evaluation split and checkpointed through a resumable wrapper that only splits evaluation) with a budget of 4096 samples (seed 171217, status fail, qualified False).
-This is our own short estimate, not a full two-seed score.
-Physics gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass.
+Energy **-0.017830632 +- 9.75e-07 Ha per electron** (-17830.63 +- 0.98 µHa per electron), from two full runs of the verifier `op_verify.py score` (v1.14.2, 65,536 samples each) with seeds drawn at random before the runs. The two agree to 1.16 sigma, and `combine` returns `verified: true` with no problems. This is our own run of the verifier, not the official measurement. The state and weights are unchanged.
 
-This is a short 4096-sample light estimate from one run of the verifier; QMBL re-measures the state on receipt (two independent measurements on its GPU), and that re-measurement decides the entry.
+| Seed | Energy (µHa per electron) | Largest R-hat | Status |
+|---|---|---|---|
+| 731374921 | -17831.86 +- 1.44 | 1.0131 | warn, qualified |
+| 2446607375 | -17829.58 +- 1.33 | 1.0119 | warn, qualified |
+
+- **Gates:** no gate failed in either run. The only warning is `rhat` (above 1.01, below the 1.05 limit).
+- **Physics gates (both runs):** madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass.
+- **Against the best variational value now listed**, patunz's Slater-Jastrow-backflow entry -0.01774251 +- 5.654e-07 Ha per electron, this is lower by 88.1 +- 1.1 µHa per electron.
+- **Against the previous stated energy of this entry:** the short 4096-sample run quoted before (-0.017827225 +- 5.458e-06 Ha per electron, status fail on R-hat) agrees with the full runs within 1 sigma.
+- **Not done:** the verifier's second sampler (`score --second`). The energy is below a listed extrapolated value (CCD), so `claim_ready` is false. This does not affect `verified`.
+- Seeds and raw scorecards: https://github.com/jjoshua2/open-problems/pull/11
 
 This submission upgrades PR #51. Compared with the previous 93-parameter unified periodic-field entry in PR #51 (short 4096-sample unpaired estimate -0.017828611 +- 5.597e-06 Ha/e), an independent fresh paired direct evaluation on 8 blocks (4096 samples) gives a paired saving of 8.679 +- 1.001 microhartree per electron (8.67 sigma, ESS 0.991, 0 sign flips).
 
-Convergence: the run's status is "fail" on the R-hat gate only (max split R-hat 1.2043 at 4096 samples; e_loc R-hat 1.0292, log|psi| R-hat 1.2043); ESS bulk 3097, tail 3874, IAT 1.27; high-log|psi| chains 0.109.
-Convergence gates: chains pass; rhat fail; ess warn; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes warn. All 6 physics gates pass. The error bar may be underestimated because of the failed R-hat gate. No longer R-hat rerun was done.
+Earlier short run (4096 samples, seed 171217): its status was "fail" on the R-hat gate only (max split R-hat 1.2043 at 4096 samples; e_loc R-hat 1.0292, log|psi| R-hat 1.2043); ESS bulk 3097, tail 3874, IAT 1.27; high-log|psi| chains 0.109.
+Convergence gates: chains pass; rhat fail; ess warn; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes warn. All 6 physics gates pass. The error bar may be underestimated because of the failed R-hat gate. The two full runs above replace this short run.
 
-Against the best variational value now listed for this instance, patunz's Slater-Jastrow-backflow entry -0.01774251 +- 5.654e-07 Ha per electron, this official estimate is lower by about 84.72 microhartree per electron (15.44 combined sigma).
+Against the best variational value now listed for this instance, patunz's Slater-Jastrow-backflow entry -0.01774251 +- 5.654e-07 Ha per electron, that earlier short estimate was lower by about 84.72 microhartree per electron (15.44 combined sigma).
 
 ## State and credits
 
