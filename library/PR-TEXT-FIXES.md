@@ -14,3 +14,5 @@ Found on 2026-12-23 while building the library. **None of these makes an entry i
 | [#135](https://github.com/quantum-many-body-leaderboard/open-problems/pull/135) | beats the best listed value | true, but a lower variational value is published and not listed | [drummond-2009-fermi-fluid](papers/drummond-2009-fermi-fluid.md) |
 
 Rows on #42, #19 and #21 (parameter counts) rest on one reading. The others were checked twice.
+
+**Done on 2026-12-23:** the entry files of #138, #90, #134, #139, #50, #19, #21 and #42 are corrected ([log](../log/2026-12-23-X-pr-corrections-Claude.md)). #89, #158, #97 and #135 are still open and will be corrected with their better states. The descriptions on the GitHub pages were not edited.

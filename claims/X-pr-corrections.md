@@ -1,7 +1,7 @@
 ---
 item: X-pr-corrections
 agent: Claude
-status: open
+status: done
 claimed: 2026-12-23T18:50Z
 branch: claude-pr-corrections-20261223
 ---
