@@ -1,0 +1,22 @@
+{
+ "model": "Hubbard",
+ "lattice": "rectangular-6x16",
+ "n_sites": 96,
+ "boundary": "P",
+ "params": {
+  "Nf": 42,
+  "U": 8
+ },
+ "instance_id": "Hubbard/rectangular-6x16_96_P_42_8",
+ "rows": [
+  {
+   "energy": -72.3955,
+   "sigma": 0.00288,
+   "energy_per_site": -0.75412,
+   "sigma_per_site": 3e-05,
+   "bound_type": "variational",
+   "method": "VMC",
+   "reference": "Liu & Zhang, arXiv:2612.11302"
+  }
+ ]
+}
