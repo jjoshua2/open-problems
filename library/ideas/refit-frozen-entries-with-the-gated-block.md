@@ -16,7 +16,7 @@ added: 2026-12-23, Claude
 
 **Not tried yet**
 - Recentering [#43](https://github.com/quantum-many-body-leaderboard/open-problems/pull/43): its cap sits on ordinary configurations, so a new constant and one refit should recover something for free.
-- Other entries with frozen old coefficients: 21 electrons at $r_s=20$ and 40, 26 at $r_s=10$, 37 at $r_s=20$.
+- Other entries with frozen old coefficients: 26 at $r_s=10$, 37 at $r_s=20$. (21 at $r_s=20$ done 2026-12-23, C-02: paired gain 5.37+-1.48 uHa/e, absolute unresolved; 21 at $r_s=40$ gain 0.52+-0.68.)
 - A true cap in place of the logarithmic gate.
 
 **Other problems** (our inference, not tested): Any state with linear amplitude terms can be refitted from one sample at almost no cost, including the old Jastrow of the t-J and Hubbard entries.
