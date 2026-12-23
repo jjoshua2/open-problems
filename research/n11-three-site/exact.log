@@ -1,0 +1,8 @@
+6x32 1088 hostE -0.754599 chainSE 10.4 e-5 Fstd 0.0200 grad -3.85 e-5
+6x32 alpha 1 dE -4.35 +- 2.88 e-5 ESS 0.998 99
+6x32 alpha 2 dE -5.83 +- 5.76 e-5 ESS 0.994 90
+6x48 1024 hostE -0.754197 chainSE 11.5 e-5 Fstd 0.0248 grad -1.11 e-5
+6x48 alpha 1 dE 1.54 +- 3.28 e-5 ESS 0.998 169
+6x48 alpha 2 dE 6.11 +- 6.57 e-5 ESS 0.990 137
+6x64 1088 hostE -0.753946 chainSE 19.0 e-5 Fstd 0.0284 grad 0.67 e-5
+6x64 alpha 1 dE 3.89 +- 2.76 e-5 ESS 0.997 294
