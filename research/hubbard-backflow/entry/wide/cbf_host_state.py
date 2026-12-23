@@ -10,7 +10,7 @@ C, D, VP = ctypes.c_int, ctypes.c_double, ctypes.c_void_p
 KEYS = ("Phi", "b", "f0", "fm", "hop", "kap", "ja", "prof", "w", "u", "v")
 
 class Pars(ctypes.Structure):
-    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS]
+    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS] + [("t2", D), ("nd", VP)]      # t2, nd: only for local energies, unused here
 
 def library():
     files = [os.path.join(HERE, f) for f in ("cbf_host.cpp", "cbf.cpp")]
