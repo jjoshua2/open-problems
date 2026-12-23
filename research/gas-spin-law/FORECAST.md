@@ -50,3 +50,16 @@ not the positive factor, and projection does not move it. It drops as the zeros 
 alpha measures how far the zeros have moved from those of plane waves, so in one cell the state with the better zeros has the lower alpha.
 74/30: transfer-spin3 (-31800) must have a higher alpha than the exchange state (-31887, .649 +- .013).
 Wed Dec 23 21:06:35 UTC 2026
+
+# Fourth forecast: liquid against crystal from one density
+
+If the gap is a/rs^1.5 - b/rs for optimized states, the virial theorem gives a = 2 dT rs^1.5 (dT = kinetic energy of crystal minus liquid), so
+rs* = rs [2 dT / (2 dT - gap)]^2. Seen before writing: the seven 2D cells give 24.6 to 28.5 against 27.2 +- .1 from the direct crossing.
+Forecast for the 3D cells (54 electrons, direct crossing 81.5 +- .2): rs* within 10 percent (73 to 90) at each of rs 60, 90 and 120.
+The liquid's kinetic energy at these densities has not been looked at. It is not stored in the files.
+Wed Dec 23 21:07:18 UTC 2026
+
+# Outcome of the third and fourth forecasts
+
+Third, right: transfer-spin3 (-31800) .720 +- .017, exchange state (-31887) .649 +- .013.
+Fourth, right: 82.9 +- 1.3 from rs 60, 81.2 +- .5 from rs 90, 77.0 +- 1.2 from rs 120, against 81.5 +- .2 from the direct crossing.

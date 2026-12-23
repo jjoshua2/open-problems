@@ -1,0 +1,13 @@
+2D rs  20  crystal T  4662.4 liquid T  4276.7  dT  385.7+-9.3  gap  125.2+-4.7  rs* 28.5+-0.5   2dT rs^1.5 = 69001
+2D rs  25  crystal T  3347.3 liquid T  3066.8  dT  280.5+-9.2  gap   18.6+-3.6  rs* 26.7+-0.4   2dT rs^1.5 = 70135
+2D rs  27  crystal T  2975.8 liquid T  2727.6  dT  248.2+-7.3  gap    3.0+-2.0  rs* 27.3+-0.2   2dT rs^1.5 = 69648
+2D rs  30  crystal T  2547.1 liquid T  2317.3  dT  229.9+-4.2  gap  -23.1+-2.7  rs* 27.2+-0.3   2dT rs^1.5 = 75537
+2D rs  34  crystal T  2103.3 liquid T  1909.7  dT  193.7+-3.5  gap  -46.8+-2.0  rs* 27.1+-0.3   2dT rs^1.5 = 76785
+2D rs  37  crystal T  1835.1 liquid T  1693.2  dT  142.0+-3.3  gap  -55.7+-1.9  rs* 25.9+-0.3   2dT rs^1.5 = 63903
+2D rs  40  crystal T  1626.9 liquid T  1519.0  dT  107.9+-3.2  gap  -66.7+-1.8  rs* 23.4+-0.4   2dT rs^1.5 = 54616
+3D rs  60  crystal T  1290.1 liquid T  1116.3  dT  173.8+-6.0  gap   51.8+-1.3  rs* 82.9+-1.3   2dT rs^1.5 = 161538
+3D rs  75  crystal T   939.6 liquid T   794.6  dT  145.0+-2.4  gap    9.0+-1.0  rs* 79.9+-0.6   2dT rs^1.5 = 188413
+3D rs  90  crystal T   724.0 liquid T   621.2  dT  102.8+-1.4  gap  -10.8+-0.6  rs* 81.2+-0.5   2dT rs^1.5 = 175558
+3D rs 100  crystal T   623.4 liquid T   546.6  dT   76.8+-2.1  gap  -19.3+-0.7  rs* 79.0+-0.8   2dT rs^1.5 = 153650
+3D rs 120  crystal T   476.2 liquid T   421.5  dT   54.7+-1.5  gap  -27.2+-0.7  rs* 77.0+-1.2   2dT rs^1.5 = 143788
+3D rs 140  crystal T   379.4 liquid T   339.7  dT   39.7+-1.3  gap  -30.4+-0.4  rs* 73.2+-1.5   2dT rs^1.5 = 131618

@@ -1,0 +1,56 @@
+
+tri (our matched cells)
+  a/rs^1.5 - b/rs    chi2     5.7/5  rs*   27.1±0.1  a=77455 b=14859 | fit first 4, z of rest: -0.2 +0.4 -0.5
+  a/rs^2 - b/rs      chi2    14.5/5  rs*   26.9±0.1  a=205752 b=7649 | fit first 4, z of rest: -1.8 -1.8 -3.3
+  a/rs^2 - b/rs^1.5  chi2    44.0/5  rs*   26.6±0.1  a=421332 b=81660 | fit first 4, z of rest: -3.3 -4.1 -6.4
+  line in rs         chi2   307.7/5  rs*   28.5±0.2  a=192 b=7 | fit first 4, z of rest: +9.5 +13.0 +14.6
+  line in 1/rs       chi2    77.7/5  rs*   27.9±0.1  a=6640 b=238 | fit first 4, z of rest: +4.3 +6.7 +7.4
+  line in ln rs      chi2   182.1/5  rs*   28.2±0.1  a=721 b=216 | fit first 4, z of rest: +7.1 +10.2 +11.5
+
+bcc (our matched cells)
+  a/rs^1.5 - b/rs    chi2    16.1/7  rs*   81.5±0.2  a=165289 b=18304 | fit first 5, z of rest: -1.7 -1.8 -0.4 +0.5
+  a/rs^2 - b/rs      chi2    42.1/7  rs*   80.9±0.2  a=797262 b=9843 | fit first 5, z of rest: -2.8 -4.1 -4.5 -6.1
+  a/rs^2 - b/rs^1.5  chi2   201.2/7  rs*   80.4±0.2  a=1702715 b=189886 | fit first 5, z of rest: -3.9 -6.3 -8.5 -13.8
+  line in rs         chi2  1309.5/7  rs*   82.3±0.5  a=48 b=1 | fit first 5, z of rest: +7.6 +14.9 +23.5 +28.4
+  line in 1/rs       chi2   440.1/7  rs*   82.7±0.3  a=6724 b=81 | fit first 5, z of rest: +2.0 +5.4 +11.5 +16.6
+  line in ln rs      chi2   871.0/7  rs*   82.8±0.3  a=283 b=64 | fit first 5, z of rest: +4.8 +10.4 +18.2 +23.5
+
+2D DMC infinite, AF crystal - para fluid (Drummond Needs 2009)
+  a/rs^1.5 - b/rs    chi2     3.3/3  rs*   31.6±0.4  a=31217 b=5547 | fit first 3, z of rest: +1.2 +1.0
+  a/rs^2 - b/rs      chi2     1.6/3  rs*   31.3±0.4  a=81688 b=2604 | fit first 3, z of rest: +0.6 +0.0
+  a/rs^2 - b/rs^1.5  chi2     1.8/3  rs*   31.0±0.4  a=153321 b=27506 | fit first 3, z of rest: +0.1 -0.8
+  line in rs         chi2    72.4/3  rs*   33.4±0.3  a=117 b=3 | fit first 3, z of rest: +5.6 +7.4
+  line in 1/rs       chi2    19.5/3  rs*   32.5±0.3  a=3276 b=101 | fit first 3, z of rest: +3.1 +3.8
+  line in ln rs      chi2    42.6/3  rs*   33.0±0.3  a=385 b=110 | fit first 3, z of rest: +4.4 +5.7
+
+2D DMC infinite, F crystal - para fluid
+  a/rs^1.5 - b/rs    chi2     5.2/3  rs*   33.2±0.3  a=42063 b=7298 | fit first 3, z of rest: +2.3 +1.9
+  a/rs^2 - b/rs      chi2     2.9/3  rs*   32.9±0.3  a=111693 b=3393 | fit first 3, z of rest: +1.3 +0.4
+  a/rs^2 - b/rs^1.5  chi2     5.1/3  rs*   32.6±0.3  a=207708 b=36354 | fit first 3, z of rest: +0.6 -1.0
+  line in rs         chi2   156.9/3  rs*   35.0±0.2  a=156 b=4 | fit first 3, z of rest: +8.5 +11.1
+  line in 1/rs       chi2    40.2/3  rs*   34.0±0.2  a=4411 b=129 | fit first 3, z of rest: +4.9 +6.1
+  line in ln rs      chi2    92.0/3  rs*   34.6±0.2  a=510 b=144 | fit first 3, z of rest: +6.8 +8.8
+
+2D DMC infinite, F fluid - para fluid
+  a/rs^1.5 - b/rs    chi2    26.8/3  rs*   38.6±0.8  a=24114 b=3883 | fit first 3, z of rest: +4.5 +4.3
+  a/rs^2 - b/rs      chi2    18.7/3  rs*   39.0±0.9  a=65344 b=1680 | fit first 3, z of rest: +3.9 +3.4
+  a/rs^2 - b/rs^1.5  chi2    14.0/3  rs*   39.4±1.0  a=114786 b=18321 | fit first 3, z of rest: +3.5 +2.6
+  line in rs         chi2   125.4/3  rs*   38.4±0.4  a=94 b=2 | fit first 3, z of rest: +8.6 +10.1
+  line in 1/rs       chi2    58.7/3  rs*   38.3±0.6  a=2658 b=69 | fit first 3, z of rest: +6.2 +6.9
+  line in ln rs      chi2    91.9/3  rs*   38.3±0.5  a=301 b=83 | fit first 3, z of rest: +7.5 +8.7
+
+2D DMC infinite, F crystal - AF crystal
+  a/rs^1.5 - b/rs    chi2     3.8/5  rs*   38.0±1.5  a=11341 b=1842 | fit first 4, z of rest: -0.1 -1.2 +0.4
+  a/rs^2 - b/rs      chi2     4.7/5  rs*   38.0±1.8  a=29870 b=789 | fit first 4, z of rest: -0.4 -1.6 -0.1
+  a/rs^2 - b/rs^1.5  chi2     5.8/5  rs*   38.2±2.1  a=51859 b=8417 | fit first 4, z of rest: -0.5 -2.0 -0.4
+  line in rs         chi2    34.4/5  rs*   40.0±0.8  a=48 b=1 | fit first 4, z of rest: +2.3 +3.2 +5.2
+  line in 1/rs       chi2     7.0/5  rs*   38.6±1.1  a=1325 b=34 | fit first 4, z of rest: +0.7 +0.3 +2.0
+  line in ln rs      chi2    17.5/5  rs*   39.2±0.9  a=154 b=42 | fit first 4, z of rest: +1.5 +1.8 +3.6
+
+3D DMC infinite, F fluid - para fluid (Azadi Drummond 2022)
+  a/rs^1.5 - b/rs    chi2    15.2/3  rs*   85.4±1.9  a=48356 b=5231 | fit first 3, z of rest: +1.7 +2.9
+  a/rs^2 - b/rs      chi2     5.3/3  rs*   85.2±2.4  a=178425 b=2094 | fit first 3, z of rest: +0.7 +1.6
+  a/rs^2 - b/rs^1.5  chi2     1.7/3  rs*   85.1±2.9  a=295368 b=32030 | fit first 3, z of rest: +0.1 +0.7
+  line in rs         chi2   248.5/3  rs*   89.8±1.1  a=60 b=1 | fit first 3, z of rest: +8.0 +10.6
+  line in 1/rs       chi2    77.7/3  rs*   87.2±1.3  a=4145 b=48 | fit first 3, z of rest: +4.2 +6.1
+  line in ln rs      chi2   164.6/3  rs*   88.5±1.1  a=257 b=57 | fit first 3, z of rest: +6.3 +8.7
