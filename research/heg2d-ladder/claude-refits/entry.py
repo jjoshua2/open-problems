@@ -13,7 +13,7 @@ pk=re.search(r'sampled state ([-\d.]+) \+- ([\d.]+)',open(KE+'/fit1.log').read()
 ff=np.load(KE+'/final.npz'); used=[r for r in range(1,20) if os.path.exists(f'{KE}/c{r}.npz') and np.array_equal(np.load(f'{KE}/c{r}.npz')['c'],ff['c'])][0]; sm=[int(re.search(r' n (\d+)',f)[1]) for f in fit[:used]]
 tl=open(KE+'/tail.log').read(); tm=re.search(r'top 0.003: .*exactly ([-+\d.]+) \+- ([\d.]+)',tl); h=lambda x,k=8:f'{x/1e6:.{k}f}'; oldE,oldS=INFO['old']; tE,tS=INFO['target']; spin='same and opposite spin' if g.ns==2 else 'electrons of one spin'; ntri=78 if g.ns==2 else 21; sha=hashlib.sha256(open(D+'/params.npz','rb').read()).hexdigest(); dkin=' and '.join(f'{float(r[7]):.0f} +- {float(r[8]):.0f}' for r in runs); worst=max(abs(float(r[7]))/float(r[8]) for r in runs)
 same='' if INFO.get('packaged',True) else INFO['oldnote']
-first=INFO.get('first') or (f'**Update.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.')
+first=INFO.get('first') or (f'**Correction.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron, which was too low for the state it carried. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.' if oldE<E else f'**Update.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.')
 txt=f'''# HEG2D/{inst}: refitted size-transfer Slater-Jastrow-backflow state
 
 {first}

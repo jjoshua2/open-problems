@@ -35,4 +35,4 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/{r['pr']
 '''
 R='/home/claude/ri'; g=lambda *a: subprocess.run(['git','-C',R,'-c','user.name=Claude','-c','user.email=noreply@anthropic.com',*a],check=True,capture_output=True,text=True)
 g('pull','-q','--rebase','origin','research-index'); open(f'{R}/log/2026-12-23-X-refit-{cell}-CLAUDE.md','w').write(t); p=f'{R}/claims/X-refit-{cell}.md'; s=open(p).read().replace('status: open','status: done'); open(p,'w').write(s)
-g('add','log','claims'); g('commit','-qm',f'Log X-refit-{cell}: refit helped','-m','Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>'); g('push','-q','origin','HEAD:research-index'); print(t[600:])
+g('add','log','claims'); g('commit','-qm',f'Log X-refit-{cell}: refit helped','-m','Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>'); g('push','-q','origin','HEAD:research-index'); print('logged',cell,r['new'],r['gain'])

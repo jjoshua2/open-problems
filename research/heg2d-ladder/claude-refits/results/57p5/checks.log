@@ -1,0 +1,29 @@
+57p5 /mnt/project-files/heg2d-refits/57p5/final.npz log psi, entry form against the kernels: spread 1.034584897752211e-07 of 5.849248185970328
+57p5 gate antisymmetry 4.440892098500626e-14 True
+57p5 gate twist 2.842170943040401e-14 True
+57p5 local energy, verifier -144581.7026304606 ours -144581.80950143028
+57p5 local energy, verifier -143723.93676203335 ours -143723.92674891063
+57p5 local energy, verifier -143702.06677407556 ours -143701.98354581223
+RESULT gates True maxdiff 0.107
+inverse check 3.317879304631788e-11 samples 512
+('all', 0.98) mean B -3.8 max 1.6 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.9) mean B -49.6 max -27.0 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.7) mean B -377.0 max -327.2 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.5) mean B -1035.9 max -975.4 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -6.6 max 4.0 fractions [0.004 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -6.8 max 2.1 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -7.0 max 3.0 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -6.9 max 2.4 fractions [0.006 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -6.6 max 3.6 fractions [0.006 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -6.8 max 2.5 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -6.5 max 2.9 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -6.8 max 1.1 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.8 max -2.6 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.8 max -3.0 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.7 max -3.3 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.5 max -2.5 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.6 max -1.3 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.7 max -3.2 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.7 max -5.1 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -12.6 max -2.9 fractions [0. 0. 0.] not invertible 0 ok
+maps failing 0

@@ -9,7 +9,7 @@ def run(cmd,log,env={}):
     o=open(log).read()[n:]
     if p.returncode: say('FAILED',cmd,o[-800:]); sys.exit(1)
     return o
-cf='pack'; r=1; done=None
+cf=KE+'/start.npz' if os.path.exists(KE+'/start.npz') else 'pack'; r=1; done=None   # start.npz: coefficients borrowed from another cell
 while r<=R:
     new=f'{KE}/c{r}.npz'; fl=f'{KE}/fit{r}.log'
     if not os.path.exists(new):
@@ -17,7 +17,8 @@ while r<=R:
         o=run(['python3','fit5.py',cell,f'{WK}/n{r}.npz',cf,'0.3',W],fl); shutil.copy(f'{WK}/n{r}.npz',new); say(cell,'round',r); say(o.strip())
         for f in glob.glob(W+'/b*.npz')[:-1]: os.remove(f)
     o=open(fl).read(); g=[(float(a),float(b)) for a,b in re.findall(r'held-out gain ([-+.\d]+) \+- ([.\d]+)',o)]; best=min(g)
-    if r>=3 and best[0]>-1.5*best[1]: say('round',r,'adds nothing clear, final is',cf); break
+    es=float(re.search(r'sampled state \S+ \+- ([.\d]+)',o)[1])   # stop when the gain is unclear, or small against the error of a whole round
+    if r>=3 and (best[0]>-1.5*best[1] or -best[0]<.5*es): say('round',r,'adds nothing clear, final is',cf); break
     cf=new; r+=1
 if not os.path.exists(KE+'/final.npz'):
     if cf=='pack': say('no gain'); sys.exit()
