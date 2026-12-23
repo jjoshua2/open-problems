@@ -9,7 +9,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 - **428 experiments are recorded:** 145 failed, 107 helped but have been overtaken, and 176 others.
 - **102 pull requests went upstream:** 94 are open and 8 were closed for our own better entries. None has been officially measured yet.
 - **78 of the 93 open entries lack a passing verifier run.** One short run failed its convergence check, or there was no run at all.
-- **198 branches:** 142 active, 13 completed, 41 superseded, 2 unclear.
+- **162 branches:** 130 active, 2 unclear, 5 completed, 25 superseded. Another 36 were deleted on 2026-12-23, and [CLEANUP.md](CLEANUP.md) says where their commits are.
 
 ## Which page to read
 
@@ -22,7 +22,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 | [EXPERIMENTS.md](EXPERIMENTS.md) | see gains that still stand, and mixed results |
 | [RESULTS.md](RESULTS.md) | find the best entry and its evidence for every system |
 | [BRANCHES.md](BRANCHES.md) | find what a branch is for and where it stands |
-| [CLEANUP.md](CLEANUP.md) | see which branches could be deleted (M decides) |
+| [CLEANUP.md](CLEANUP.md) | see what was deleted, and what still could be (M decides) |
 | [data/](data/) | search all of it from a script |
 
 ## Current research directions
@@ -91,7 +91,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 
 - Three open pull requests have a better sibling of ours on the same cell: [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57) (by #98), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) (by #141) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) (by #95). [#79](https://github.com/quantum-many-body-leaderboard/open-problems/pull/79) and [#92](https://github.com/quantum-many-body-leaderboard/open-problems/pull/92) also overlap, but the evidence is mixed.
 - [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) can't become records: both cells now have exact rows in the official data, submitted from this account.
-- Run the one command in [CLEANUP.md](CLEANUP.md) that deletes the 36 branches M approved on 2026-12-23. The other 18 on that page still need M's decision.
+- What to do with the 18 superseded or finished branches that hold commits found nowhere else: [CLEANUP.md](CLEANUP.md).
 
 ## How this was made, and its limits
 

@@ -1,26 +1,20 @@
-# Which branches could be deleted
+# Branch cleanup
 
-**Nothing has been deleted yet, and no agent should delete a branch from this list unless M asks it to.**
+**36 branches were deleted on 2026-12-23, on M's word. No agent should delete any other branch unless M asks it to.**
 
-M approved deleting the 36 "Safe now" branches on 2026-12-23. All 36 passed a recheck that day, but the session that did it isn't allowed to delete branches on GitHub. To finish the job, run this in a clone of the fork that can push to it:
-
-```bash
-git fetch origin research-index && git show FETCH_HEAD:delete-36.sh | bash
-```
-
-[delete-36.sh](delete-36.sh) skips any branch that has moved or whose commits are no longer on the branch that keeps them. M has not approved the "Archive first" list.
-
-- **36 are safe now.** Every commit on them is also on a branch that stays, so nothing is lost.
+- **36 are deleted.** Every commit on them is also on a branch that stays, so nothing was lost.
 - **18 need archiving first.** They are superseded, finished or stalled, but hold commits found nowhere else.
 - **144 should stay.** Open pull requests or the official data depend on them.
 
 Why so many stay: upstream re-measures an entry by downloading its code and weights from the branch or commit named in the entry. Deleting a code branch before its pull request is settled can make the entry impossible to verify. 17 open entries name a branch rather than a commit (9 of them name `qmbl-heg2d-classic-transfer`), so those branches can't be renamed either.
 
-A tag keeps a commit alive after its branch is gone. Tagging each branch in the second list as `archive/<branch>` would make all of them safe, and the commit links in this index would keep working.
+A tag keeps a commit alive after its branch is gone. Tagging each branch in the "Archive first" list as `archive/<branch>` would make all of them safe, and the commit links in this index would keep working.
 
-## Safe now
+## Deleted
 
-| Branch | Last commit | Everything is also on | Open PR text that links the name |
+To bring one back, push its last commit under the old name: `git push origin <full commit>:refs/heads/<branch>`. The commit links below hold the full commit.
+
+| Branch | Last commit | Everything is also on | Open PR text whose link to it is now broken |
 |---|---|---|---|
 | `heg2d-113p10-submission` | [`01f0388`](https://github.com/jjoshua2/open-problems/commit/01f03887e161510e51dfa481e94fad2b9d2e2a48) | [`heg2d-113p20-submission`](https://github.com/jjoshua2/open-problems/tree/heg2d-113p20-submission) | [#63](https://github.com/quantum-many-body-leaderboard/open-problems/pull/63) |
 | `heg2d-113p5-submission` | [`e2a2cda`](https://github.com/jjoshua2/open-problems/commit/e2a2cda48ec922a706210c9eaffa2f7854fb7259) | [`heg2d-114b5-submission`](https://github.com/jjoshua2/open-problems/tree/heg2d-114b5-submission) | none |
@@ -59,7 +53,7 @@ A tag keeps a commit alive after its branch is gone. Tagging each branch in the 
 | `qmbl-heg3d-three-body` | [`c5395cb`](https://github.com/jjoshua2/open-problems/commit/c5395cba6d3c74b7f5e3351cebef5911f6d1c2f2) | [`qmbl-heg3d-sc66-sjb`](https://github.com/jjoshua2/open-problems/tree/qmbl-heg3d-sc66-sjb) | none |
 | `submit-heg2d-42-P-21-21-50-extended-sjb-20261215` | [`b35b134`](https://github.com/jjoshua2/open-problems/commit/b35b134c5a70c9ad5b853ce284688214adafb699) | [`submit-heg2d-42-P-21-21-50-extended-sjb-nj-20261215`](https://github.com/jjoshua2/open-problems/tree/submit-heg2d-42-P-21-21-50-extended-sjb-nj-20261215) | none |
 
-The links in the last column would stop working. The entries themselves would not be affected, because their code is pinned to a commit that stays.
+The entries themselves are not affected, because their code is pinned to a commit that stays.
 
 ## Archive first
 
