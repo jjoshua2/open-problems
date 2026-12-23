@@ -6,7 +6,7 @@ def load(dirs,params=None):
         L=np.concatenate([np.load(f)['lp'] for f in sorted(glob.glob(D+'/b*.npz'))]); keep=~((L[4:]==L[:-4]).any(0)); print(D,'walkers dropped as stuck at the start:',int((~keep).sum())) if not keep.all() else None
         for f in sorted(glob.glob(D+'/b*.npz')):
             z=np.load(f); T,W=z['V'].shape
-            for q in [q for q in ('V','h','l','oe','dEe','G','lp') if q in z]: A.setdefault(q,[]).append(z[q][:,keep].reshape((-1,)+z[q].shape[2:]))
+            for q in [q for q in ('V','h','l','oe','dEe','G','lp','X') if q in z]: A.setdefault(q,[]).append(z[q][:,keep].reshape((-1,)+z[q].shape[2:]))
             A.setdefault('w',[]).append(np.tile(np.arange(W)[keep]+1000*w0,T))
     A={q:np.concatenate(v) for q,v in A.items()}; n=len(A['V']); G=np.zeros((n,eg.NF,eg.NF)); G[:,iu[0],iu[1]]=A['G']; G[:,iu[1],iu[0]]=A['G']; A['G']=G; return A
 def groups(w): return np.unique(w,return_inverse=True)[1]

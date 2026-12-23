@@ -13,11 +13,11 @@ cf='pack'; r=1; done=None
 while r<=R:
     new=f'{KE}/c{r}.npz'; fl=f'{KE}/fit{r}.log'
     if not os.path.exists(new):
-        W=f'{WK}/s{r}'; o=run(['python3','sample.py',W,cell,cf,str(seedbase+r),'64',str(20*bl[min(r,len(bl))-1]),eps,nl],f'{KE}/s{r}.log')
+        W=f'{WK}/s{r}'; o=run(['python3','sample.py',W,cell,cf,str(seedbase+r),'64',str(20*bl[min(r,len(bl))-1]),eps,nl],f'{KE}/s{r}.log',{'BF':'0'})
         o=run(['python3','fit5.py',cell,f'{WK}/n{r}.npz',cf,'0.3',W],fl); shutil.copy(f'{WK}/n{r}.npz',new); say(cell,'round',r); say(o.strip())
         for f in glob.glob(W+'/b*.npz')[:-1]: os.remove(f)
     o=open(fl).read(); g=[(float(a),float(b)) for a,b in re.findall(r'held-out gain ([-+.\d]+) \+- ([.\d]+)',o)]; best=min(g)
-    if r>=3 and best[0]>-2*best[1]: say('round',r,'adds nothing clear, final is',cf); break
+    if r>=3 and best[0]>-1.5*best[1]: say('round',r,'adds nothing clear, final is',cf); break
     cf=new; r+=1
 if not os.path.exists(KE+'/final.npz'):
     if cf=='pack': say('no gain'); sys.exit()

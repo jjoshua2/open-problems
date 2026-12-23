@@ -38,7 +38,8 @@ struct Sys { bool tri=false; double T3[NC][NC]; double cap=4;  bool fast=false;
   std::vector<std::array<double,2>> korb; bool has0;   // orbitals (same for both spins)
   int nW; double pw[32],cw[32]; V tab; double hT; int nT;                 // any mix of W(p) terms; radial table
   int nm; std::vector<int> ma,mb; V cV,cP,cF1; std::vector<int> shell; int mmax; int nlow; V ctot; // half modes
-  double kap, vconst; double ab[6], sb[6];
+  double bpw[2][8]={}, bu[NC]={}; bool hasb=false;       // extra backflow: plane-wave shells (same, opposite spin) and bounded neighbour vectors, in units of rs
+  double kap, vconst; double ab[6], sb[2][6]; // speeds: 0 same spin, 1 opposite
 };
 static Sys S;
 
@@ -56,12 +57,12 @@ static void geom(const double*x,Work&w){
 template<int ord> static void field(Work&w){
   const int np=S.np; const double L=S.L,iL=1/L,c=-PI/156;
   double*e0=w.e0.data(),*e1=w.e1.data(),*hx=w.h[0].data(),*hm=w.h[1].data(),*hy=w.h[2].data(),*a3=w.g3[0].data(),*b3=w.g3[1].data(),*c3=w.g3[2].data(),*d3=w.g3[3].data();
-  const double*dx=w.dx.data(),*dy=w.dy.data();
+  const double*dx=w.dx.data(),*dy=w.dy.data();const char*sm=S.same.data();
   memset(e0,0,8*np);memset(e1,0,8*np);if(ord>0){memset(hx,0,8*np);memset(hm,0,8*np);memset(hy,0,8*np);}if(ord>1)for(auto&v:w.g3)memset(v.data(),0,8*np);
-  for(int b=0;b<6;b++){ const double a=S.ab[b],cs=c*S.sb[b];
+  for(int b=0;b<6;b++){ const double a=S.ab[b],cs0=c*S.sb[0][b],cs1=c*S.sb[1][b];
     #pragma omp simd
     for(int p=0;p<np;p++){
-      double u=dx[p]*iL,v=dy[p]*iL,u2=u-std::copysign(1.,u),v2=v-std::copysign(1.,v);
+      double cs=sm[p]?cs0:cs1,u=dx[p]*iL,v=dy[p]*iL,u2=u-std::copysign(1.,u),v2=v-std::copysign(1.,v);
       double q0=std::exp(-a*u*u),q1=std::exp(-a*u2*u2),r0=std::exp(-a*v*v),r1=std::exp(-a*v2*v2);
       double Bx=q0+q1,By=r0+r1,Ax=u*q0+u2*q1,Ay=v*r0+v2*r1;
       e0[p]+=cs*Ax*By;e1[p]+=cs*Ay*Bx;
@@ -76,7 +77,7 @@ template<int ord> static void field(Work&w){
 }
 static void fieldf(Work&w){ // e, h, g3 in single precision
   const int np=S.np;const float iL=1/S.L,c=-PI/156,L=S.L;static thread_local std::vector<float> o;o.assign(9*np,0.f);float*O=o.data();const double*dx=w.dx.data(),*dy=w.dy.data();
-  for(int b=0;b<6;b++){const float a=S.ab[b],cs=c*S.sb[b];
+  for(int b=0;b<6;b++){const float a=S.ab[b],cs=c*S.sb[0][b]; /* fast mode is unused */
     #pragma omp simd
     for(int p=0;p<np;p++){float u=(float)dx[p]*iL,v=(float)dy[p]*iL,u2=u-std::copysign(1.f,u),v2=v-std::copysign(1.f,v),q0=std::exp(-a*u*u),q1=std::exp(-a*u2*u2),r0=std::exp(-a*v*v),r1=std::exp(-a*v2*v2),Bx=q0+q1,By=r0+r1,Ax=u*q0+u2*q1,Ay=v*r0+v2*r1,
       Px=(1-2*a*u*u)*q0+(1-2*a*u2*u2)*q1,Py=(1-2*a*v*v)*r0+(1-2*a*v2*v2)*r1,Qx=(-6*a*u+4*a*a*u*u*u)*q0+(-6*a*u2+4*a*a*u2*u2*u2)*q1,Qy=(-6*a*v+4*a*a*v*v*v)*r0+(-6*a*v2+4*a*a*v2*v2*v2)*r1;
@@ -119,11 +120,20 @@ static void chanV(Raw&R,V&Vc){const int N=S.d2;Vc.assign(NC*N,0.);for(int b=0;b<
 // bounded vectors U = V/sqrt(1+|V|^2/cap)
 static void capU(const V&Vc,V&U){U.resize(Vc.size());for(size_t i=0;i<Vc.size();i+=2){double s=1/std::sqrt(1+(Vc[i]*Vc[i]+Vc[i+1]*Vc[i+1])/S.cap);U[i]=s*Vc[i];U[i+1]=s*Vc[i+1];}}
 // value sum_{c<=d} T3 U^c.U^d and gradient added to grad
-static double three(Raw&R,double*grad){const int N=S.d2;static thread_local V Vc,U,F;chanV(R,Vc);capU(Vc,U);double val=0;F.assign(NC*N,0.);
+static double three(Raw&R,V&Vc,V&U,V&F){const int N=S.d2;chanV(R,Vc);capU(Vc,U);double val=0;F.assign(NC*N,0.);
   for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){double t=S.T3[c][d];if(t==0)continue;double q=0;const double*a=&U[c*N],*b=&U[d*N];double*fa=&F[c*N],*fb=&F[d*N];for(int i=0;i<N;i++){q+=a[i]*b[i];fa[i]+=t*b[i];fb[i]+=t*a[i];}val+=t*q;}
-  if(grad){for(int c=0;c<NC;c++)for(int i=0;i<N;i+=2){double x=Vc[c*N+i],y=Vc[c*N+i+1],s=1/std::sqrt(1+(x*x+y*y)/S.cap),k=s*s*s/S.cap,a=F[c*N+i],b=F[c*N+i+1],z=k*(x*a+y*b);F[c*N+i]=s*a-z*x;F[c*N+i+1]=s*b-z*y;}
-    for(int b=0;b<6;b++){const double*hx=R.at(b,2),*hm=R.at(b,3),*hy=R.at(b,4);for(int p=0;p<S.np;p++){const double*f=&F[(2*b+(S.same[p]?0:1))*N];int i=2*S.pi[p],k=2*S.pk[p];double a=f[i]-f[k],c=f[i+1]-f[k+1],u=hx[p]*a+hm[p]*c,v=hm[p]*a+hy[p]*c;grad[i]+=u;grad[i+1]+=v;grad[k]-=u;grad[k+1]-=v;}}}
   return val;}
+// gradient by the positions from the forces F on the bounded vectors
+static void threeback(Raw&R,const V&Vc,V&F,double*grad){const int N=S.d2;
+  for(int c=0;c<NC;c++)for(int i=0;i<N;i+=2){double x=Vc[c*N+i],y=Vc[c*N+i+1],s=1/std::sqrt(1+(x*x+y*y)/S.cap),k=s*s*s/S.cap,a=F[c*N+i],b=F[c*N+i+1],z=k*(x*a+y*b);F[c*N+i]=s*a-z*x;F[c*N+i+1]=s*b-z*y;}
+  for(int b=0;b<6;b++){const double*hx=R.at(b,2),*hm=R.at(b,3),*hy=R.at(b,4);for(int p=0;p<S.np;p++){const double*f=&F[(2*b+(S.same[p]?0:1))*N];int i=2*S.pi[p],k=2*S.pk[p];double a=f[i]-f[k],c=f[i+1]-f[k+1],u=hx[p]*a+hm[p]*c,v=hm[p]*a+hy[p]*c;grad[i]+=u;grad[i+1]+=v;grad[k]-=u;grad[k+1]-=v;}}}
+// plane-wave backflow: q_i += rs sum_G b_G Ghat sum_j sin(G.(x_i-x_j)), separately for partners of the same and of the opposite spin
+struct PW{double C[2],Q[2];};
+static void pwadd(const V&co,const V&si,double*q){const int n=S.n,nu=S.nu;const double kk=2*PI/S.L;for(int k=0;k<S.nlow;k++){int sh=S.shell[k];if(sh<0)continue;double b0=S.bpw[0][sh],b1=S.bpw[1][sh];if(b0==0&&b1==0)continue;const double*c=&co[(size_t)k*n],*s=&si[(size_t)k*n];double C[2]={0,0},Q[2]={0,0};for(int i=0;i<n;i++){C[i>=nu]+=c[i];Q[i>=nu]+=s[i];}
+    double mx=S.ma[k],my=S.mb[k],f=2*S.rs/std::sqrt(mx*mx+my*my);(void)kk;for(int i=0;i<n;i++){int z=i>=nu;double cc=b0*C[z]+(S.ns==2?b1*C[1-z]:0),qq=b0*Q[z]+(S.ns==2?b1*Q[1-z]:0),v=f*(s[i]*cc-c[i]*qq);q[2*i]+=mx*v;q[2*i+1]+=my*v;}}}
+static void pwback(const V&co,const V&si,const double*gq,double*grad){const int n=S.n,nu=S.nu;const double kk=2*PI/S.L;for(int k=0;k<S.nlow;k++){int sh=S.shell[k];if(sh<0)continue;double b0=S.bpw[0][sh],b1=S.bpw[1][sh];if(b0==0&&b1==0)continue;const double*c=&co[(size_t)k*n],*s=&si[(size_t)k*n];double C[2]={0,0},Q[2]={0,0},Fc[2]={0,0},Fs[2]={0,0};double mx=S.ma[k],my=S.mb[k],f=2*S.rs/std::sqrt(mx*mx+my*my);
+    for(int i=0;i<n;i++){int z=i>=nu;C[z]+=c[i];Q[z]+=s[i];double F=mx*gq[2*i]+my*gq[2*i+1];Fc[z]+=F*c[i];Fs[z]+=F*s[i];}
+    for(int i=0;i<n;i++){int z=i>=nu;double F=mx*gq[2*i]+my*gq[2*i+1],b=S.ns==2?b1:0,cc=b0*C[z]+b*C[1-z],qq=b0*Q[z]+b*Q[1-z],fc=b0*Fc[z]+b*Fc[1-z],fs=b0*Fs[z]+b*Fs[1-z];double v=f*kk*(F*(c[i]*cc+s[i]*qq)-(s[i]*fs+c[i]*fc));grad[2*i]+=mx*v;grad[2*i+1]+=my*v;}}}
 struct Modes{V cx,sx,cy,sy,c,s;};
 static void phases(const double*x,V&co,V&si,int nm){int n=S.n,M=S.mmax+1;double kk=2*PI/S.L;static thread_local V cx,sx,cy,sy;cx.resize(M*n);sx.resize(M*n);cy.resize(M*n);sy.resize(M*n);
   for(int i=0;i<n;i++){cx[i]=cy[i]=1;sx[i]=sy[i]=0;cx[n+i]=std::cos(kk*x[2*i]);sx[n+i]=std::sin(kk*x[2*i]);cy[n+i]=std::cos(kk*x[2*i+1]);sy[n+i]=std::sin(kk*x[2*i+1]);}
@@ -163,7 +173,7 @@ static double core(const double*x,double*grad,Work&w,Det&D,double jac,double*Dou
       #pragma omp simd
       for(int i=0;i<n;i++){double g=2*a*(-s[i]*C+c[i]*Q);grad[2*i]+=kx*g;grad[2*i+1]+=ky*g;}
       if(b!=0)for(int i=0;i<n;i++){double z=i<nu?1:-1,g=2*b*z*(-s[i]*Cz+c[i]*Qz);grad[2*i]+=kx*g;grad[2*i+1]+=ky*g;}}}
-  if(S.tri){static thread_local Raw*R=nullptr;if(!R)R=new Raw(S.np,5);rawfield(w,*R);val+=three(*R,grad);}
+  static thread_local Raw*R=nullptr;static thread_local int Rn=0;static thread_local V Vc,U3,F3;const bool tri=S.tri||S.hasb;if(tri){if(!R||Rn!=S.np){delete R;R=new Raw(S.np,5);Rn=S.np;}rawfield(w,*R);val+=three(*R,Vc,U3,F3);}
   // displacement cost and Jacobian surrogate
   if(grad){if(S.fast)fieldf(w);else field<2>(w);}else field<1>(w);
   static thread_local V Dv;Dv.assign(N,0.);scat(w.e0.data(),w.e1.data(),Dv.data());double qq=0;for(double v:Dv)qq+=v*v;double cq=-1/(2*S.t*S.pQ);val+=cq*qq;
@@ -172,7 +182,9 @@ static double core(const double*x,double*grad,Work&w,Det&D,double jac,double*Dou
   if(grad){for(int p=0;p<np;p++){int i=S.pi[p],k=S.pk[p];double a=2*cq*(Dv[2*i]-Dv[2*k]),b=2*cq*(Dv[2*i+1]-Dv[2*k+1]);w.e0[p]=w.h[0][p]*a+w.h[1][p]*b+jac*(w.g3[0][p]+w.g3[2][p]);w.e1[p]=w.h[1][p]*a+w.h[2][p]*b+jac*(w.g3[1][p]+w.g3[3][p]);}scat(w.e0.data(),w.e1.data(),grad);}
   // backflow + determinants
   D.q.assign(x,x+N);for(int p=0;p<np;p++){double e,e1,e2;etapair(w,p,e,e1,e2);w.f1[p]=e;w.f2[p]=e1;w.e0[p]=e*w.dx[p];w.e1[p]=e*w.dy[p];}
-  scat(w.e0.data(),w.e1.data(),D.q.data());ok=dets(D.q.data(),D,grad!=nullptr);val+=D.lg;
+  scat(w.e0.data(),w.e1.data(),D.q.data());if(S.hasb){pwadd(co,si,D.q.data());for(int c=0;c<NC;c++)if(S.bu[c]!=0)for(int i=0;i<N;i++)D.q[i]+=S.rs*S.bu[c]*U3[c*N+i];}ok=dets(D.q.data(),D,grad!=nullptr);val+=D.lg;
+  if(grad&&S.hasb){pwback(co,si,D.gq.data(),grad);for(int c=0;c<NC;c++)if(S.bu[c]!=0)for(int i=0;i<N;i++)F3[c*N+i]+=S.rs*S.bu[c]*D.gq[i];}
+  if(grad&&tri)threeback(*R,Vc,F3,grad);
   if(grad){for(int i=0;i<N;i++)grad[i]+=D.gq[i];for(int p=0;p<np;p++){int i=S.pi[p],k=S.pk[p];double a=D.gq[2*i]-D.gq[2*k],b=D.gq[2*i+1]-D.gq[2*k+1],c=(a*w.dx[p]+b*w.dy[p])*w.f2[p]/w.r[p];w.e0[p]=w.f1[p]*a+c*w.dx[p];w.e1[p]=w.f1[p]*b+c*w.dy[p];}scat(w.e0.data(),w.e1.data(),grad);}
   return val;}
 static double Usum(const double*x){double L=S.L,c=0,rs2=S.rs*S.rs;const int*pi=S.pi.data(),*pk=S.pk.data();const char*sm=S.same.data();
@@ -193,7 +205,7 @@ void setup(int n,int ns,int prof,double rs,const double*cu,const double*ce,const
   S.pi.clear();S.pk.clear();S.same.clear();for(int i=0;i<n;i++)for(int k=i+1;k<n;k++){S.pi.push_back(i);S.pk.push_back(k);S.same.push_back((i<S.nu)==(k<S.nu));}S.np=S.pi.size();
   memcpy(S.cu,cu,18*8);memcpy(S.ce,ce,16*8);memcpy(S.csh,csh,64);memcpy(S.css,css,64);
   double be[6]={.65,1,1.6,2.5,4,6.5},sp[6]={0.5575843751195566,1.1811846438141482,1.6684659968201365,1.5747183074902131,0.15245053304233658,-2.512054280256325};
-  for(int b=0;b<6;b++){S.ab[b]=4*PI*PI*(n/26.)*be[b];S.sb[b]=sp[b];}
+  for(int b=0;b<6;b++){S.ab[b]=4*PI*PI*(n/26.)*be[b];S.sb[0][b]=S.sb[1][b]=sp[b];}
   // closed shell orbitals
   std::vector<std::array<int,3>> v;for(int a=-9;a<=9;a++)for(int b=-9;b<=9;b++)v.push_back({a*a+b*b,a,b});std::sort(v.begin(),v.end());S.korb.clear();for(int i=0;i<S.nu;i++){int a=v[i][1],b=v[i][2];if(a>0||(a==0&&b>0))S.korb.push_back({2*PI/S.L*a,2*PI/S.L*b});}
   if((int)S.korb.size()*2+1!=S.nu)fprintf(stderr,"open shell\n");
@@ -213,6 +225,8 @@ void layer(double pP,double pQ,double sW,double pF,double cU){S.pP=pP;S.pQ=pQ;S.
 void layerw(double pP,double pQ,int nW,const double*pw,const double*cw,double pF,double cU){layer(pP,pQ,1.,pF,cU);S.nW=nW;for(int i=0;i<nW;i++){S.pw[i]=pw[i];S.cw[i]=cw[i];}buildtab();}
 void settri(const double*t,double cap){S.tri=false;S.cap=cap;int k=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){S.T3[c][d]=t[k++];if(S.T3[c][d]!=0)S.tri=true;}}
 int nmodes(){return S.nm;}
+void setback(const double*b){S.hasb=false;for(int k=0;k<16;k++){S.bpw[k/8][k%8]=b[k];if(b[k]!=0)S.hasb=true;}for(int c=0;c<NC;c++){S.bu[c]=b[16+c];if(b[16+c]!=0)S.hasb=true;}}
+void setspeed(const double*s){memcpy(S.sb,s,12*8);}
 double cell(){return S.L;}
 // exact log psi'(T(x)), log|J|, y
 double logpsi(const double*x,double*y,double*lj){Work w(S.np);Det D;bool ok;double c=core(x,nullptr,w,D,0,nullptr,ok);if(!forward(x,y,*lj,w,true)){*lj=BAD;}return c-Usum(x)+Usum(y);}

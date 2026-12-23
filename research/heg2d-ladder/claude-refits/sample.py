@@ -1,7 +1,7 @@
 # python3 sample.py OUT CELL COEF|pack SEED WALKERS BLOCKS EPS NLEAP ; ETA=0 skips the backflow derivatives; resumable, saves every block
 import numpy as np, eg, sys, os, time, shutil
 out,cell,cf,seed,W,nb,eps,nl=sys.argv[1],sys.argv[2],sys.argv[3],int(sys.argv[4]),int(sys.argv[5]),int(sys.argv[6]),float(sys.argv[7]),int(sys.argv[8])
-g=eg.load(cell); c,eta=eg.coefs(g,cell,cf); ETA=int(os.environ.get('ETA','1'))
+g=eg.load(cell); c,eta=eg.coefs(g,cell,cf); ETA=int(os.environ.get('ETA','1')); MASK=None if int(os.environ.get('BF','1')) else g.mask()*(np.arange(eg.NB)<16)   # BF=0: polynomial backflow only
 os.makedirs(out,exist_ok=True)
 iu=np.triu_indices(eg.NF); KEEP=os.environ.get('KEEP'); KEEP and os.makedirs(KEEP,exist_ok=True); cq=np.outer(c,c)[iu]*np.where(iu[0]==iu[1],1,2)
 def red(a):   # local energy, and the Laplacian and gradient forms of the kinetic energy, uHa per electron
@@ -24,8 +24,7 @@ for k in range(b0//CH,nb//CH):
     t=time.time(); acc={q:[] for q in ('V','h','l','oe','dEe','G','lp','X')}; st=0
     for j in range(CH):
         lp,s=g.hmc(X,NT,nl,eps,seed*100000+k*CH+j); st=st+s/CH; 
-        if ETA: dE,_,m=eg.eta_derivs(g,X,c,eta); m['dEe']=dE
-        else: m=g.measure(X); m['dEe']=np.zeros((W,16))
+        m=g.measure(X,c if ETA else None,MASK)
         for q in ('V','h','l','oe','dEe'): acc[q].append(m[q])
         acc['G'].append(m['G'][:,iu[0],iu[1]].astype(np.float32)); acc['lp'].append(lp); acc['X'].append(X.astype(np.float32))
     acc={q:np.array(v) for q,v in acc.items()}; acc['E'],acc['K']=red(acc); np.savez(out+'/tmpr.npz',E=acc['E'],K=acc['K'],lp=acc['lp'],last=X); shutil.move(out+'/tmpr.npz',f'{KEEP}/r{k:04d}.npz') if KEEP else None; tmp=out+'/tmp.npz'; np.savez(tmp,last=X,**({q:acc[q] for q in ('lp','X','E')} if KEEP else acc)); os.replace(tmp,f'{out}/b{k:04d}.npz')
