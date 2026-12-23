@@ -1,0 +1,28 @@
+---
+title: Packaged 14-electron cubic states at rs 30 to 90, one file per version
+kind: wavefunction
+origin: ours
+author: ChatGPT Codex terms, packaged by Grok Bot
+link: https://github.com/jjoshua2/open-problems/tree/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes
+licence: Apache-2.0
+models: HEG3D
+formulas: dressed-orbitals-and-shell-flow-3d, unified-spin-charge-field-3d, moved-node-backflow-and-pairing, density-triangles, sjb-base-state
+tests: independent NumPy evaluation equal to JAX to 1.8e-13 or better, official logpsi-check passes (PRs 44, 49, 50, 51, 52, 65); 57-number field equal to explicit sums to 6e-15, wrap, exchange, translation and contact slopes (Claude 2026-12-23)
+experiments: V-098, V-097, V-084, V-096, E-113
+added: 2026-12-23, Claude
+---
+
+**What it does:**
+
+| Version | Entries | Numbers |
+|---|---|---|
+| [unified](https://github.com/jjoshua2/open-problems/blob/2b35a02f60e3c9f1086bf819e5302105bf46fd71/research/heg-periodic-fields/unified/state.py) | [#44](https://github.com/quantum-many-body-leaderboard/open-problems/pull/44), $r_s=80$ | 93 |
+| [modes](https://github.com/jjoshua2/open-problems/blob/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-modes/state.py) | [#52](https://github.com/quantum-many-body-leaderboard/open-problems/pull/52), $r_s=30$ | 116 |
+| [beyond-modes](https://github.com/jjoshua2/open-problems/blob/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes/state.py) | [#51](https://github.com/quantum-many-body-leaderboard/open-problems/pull/51), [#50](https://github.com/quantum-many-body-leaderboard/open-problems/pull/50), [#49](https://github.com/quantum-many-body-leaderboard/open-problems/pull/49), $r_s=40,60,70$ | up to 196 |
+| [beyond-modes, no spin triangles](https://github.com/jjoshua2/open-problems/blob/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-beyond-modes/state.py) | [#65](https://github.com/quantum-many-body-leaderboard/open-problems/pull/65), $r_s=90$ | 150 |
+
+All five later files can be read as one state with some arrays set to zero.
+
+**How to use it:** `build(instance)`, positions in bohr. The arrays are `base` (36), `node` (23), `field` (57), `node_ext` (6), `bisp` (28), `bisp_css` (46).
+
+**Limits:** check the arrays before you describe an entry. `node_ext` is all zero in #50, `node` and `node_ext` are all zero in #49. The research versions with fitting code are in [moved-node-evaluators](moved-node-evaluators.md).

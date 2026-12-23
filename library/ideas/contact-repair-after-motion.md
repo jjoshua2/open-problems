@@ -1,0 +1,15 @@
+---
+title: Put the short-range Jastrow back at the output positions
+state: mixed
+models: HEG2D
+formulas: pair-cusp-with-backflow
+code: contact-cusp-probe
+experiments: E-054, E-057, E-066, F-034, F-068, F-097
+added: 2026-12-23, Claude
+---
+
+**The idea:** a map stretches short distances, so the cusp ends up wrong. Subtract the short-range pair term at the input and add it at the output, and remove the like-spin backflow slope at contact.
+
+**Where it stands:** with a width of a quarter of $r_s$ the radial part gives a small, repeated gain at low and intermediate density. It lost at $r_s=1$, and wider choices lost badly at 15. The gain comes mostly from ordinary distances. The exact contact fix works as intended and is worth almost nothing in energy.
+
+**Not tried yet:** an energy for the patched backflow on fresh draws, and its effect on the largest local-energy values.
