@@ -65,3 +65,11 @@ Refitting k gives 2.58 and 2.70: k itself moves by 4% or less, but near the thre
 ## F5. The same rule read locally
 
 Given the measured neighbours as well, M_i = (s_i / 2) tanh(2.61 n_i <M>_nn / s_mean). This doesn't amplify errors in k. Written before the 1/12-hole, half-filled, no-stripe and U = 16 states were measured: within 10% rms on each.
+
+**Outcome of F4b (1/12 holes, 6x24, period 12): failed.** 27.4% rms (F3: 36.4%), past the 25% failure mark, and the null model does better (12.5%). Best k there is 2.37.
+
+**Outcome of F5 at 1/12 holes: 7.8%, inside the limit, but it proves little.** M_i = 1.04 <M>_nn, which only says that the profile is smooth, does about as well over all states (`localnull.py`: 4.0% against 3.7% on unseen states). **The moment rule is not a law.** It describes the shape for well-developed stripes at 1/8 holes.
+
+## F6. Charge follows the square of the spin order
+
+First harmonics at 1/8 holes, period 8, U = 8: charge = 0.80 spin^2, within about 10%, for four published methods whose charge waves differ by a factor 4.6, and for our states. Seen after the fact. **Forecast** for the state started from a middle-sized stripe field (`runs/s_mid.npz`, not trained yet), at whatever order it has reached: charge / spin^2 between 0.64 and 0.96.
