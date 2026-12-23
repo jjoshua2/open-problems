@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-84 papers and other teams' entries, 109 formulas, 87 pieces of code, 58 ideas.
+84 papers and other teams' entries, 111 formulas, 87 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -29,6 +29,7 @@ How to add an entry: [README.md](README.md).
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
+| [Translation-averaged spatial-block asinh gate](formulas/block-averaged-asinh-gate.md) | ours | derived | HEG2D, HEG3D | O-36, F-117, V-002, V-091 |
 | [Bond-orientational order with shared electrons removed](formulas/bond-order-without-shared-electrons.md) | ours | derived | HEG2D | F-028, F-026, F-018, E-013, E-014, E-020 … |
 | [Bounded and slowly growing gates for log amplitude corrections](formulas/bounded-log-gates.md) | ours | derived | HEG2D, HEG3D | E-121, V-101, V-084, F-117, V-016, F-141 |
 | [The 20-term periodic field with cap 1.5, as packaged in three 2D entries](formulas/bounded-periodic-field-2d.md) | ours | checked | HEG2D | E-094, E-093, V-101, V-019 |
@@ -39,6 +40,7 @@ How to add an entry: [README.md](README.md).
 | [How two verifier runs become one entry](formulas/combining-two-measurements.md) | standard | checked | all | E-137, E-138 |
 | [Compression gate: do the samples carry the weight of the wavefunction?](formulas/compression-gate.md) | standard | checked | HEG2D, HEG3D, Hchain | F-141, F-095, F-097, V-107 |
 | [Bound on how often a compressible configuration can occur](formulas/compression-probability-bound.md) | ours | derived | HEG2D, HEG3D | F-141, F-095, E-049, E-098, V-107 |
+| [Constraining backflow coefficients for zero like-spin contact slope](formulas/constrained-backflow-contact-slope.md) | ours | derived | HEG3D, HEG2D | N-08, F-068, F-097 |
 | [Error of the electron contact slope caused by backflow and a coordinate map](formulas/contact-slope-after-flow.md) | ours | derived | HEG2D | E-065, E-066, F-068 |
 | [Carry the motion and amplitude costs to a new density from one sample](formulas/cost-ratio-density-transport.md) | ours | derived | HEG2D | E-060, V-061, E-087, E-169, F-077, F-079 |
 | [Cross-width three-electron and bounded four-electron Jastrow features in 2D](formulas/cross-width-and-four-electron-features-2d.md) | ours | checked | HEG2D | V-068, E-092, E-093, E-094 |
