@@ -1,3 +1,191 @@
+Two full-budget runs of op_verify.py (qrec_verify v1.14.2) with the NetKet 3.23.0 burn-in fix, 2026-12-23.
+
+== score, seed 830911 ==
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 830911
+[score] burn-in 256/256 sweeps per chain, 4.7 min
+[score] local-energy check (block 0): max |dE| 5.00e-11, pass True
+[score] 8192 samples, 10.8 min, E_total -247.119950, sigma_total 0.14
+[score] 16384 samples, 17.2 min, E_total -246.953164, sigma_total 0.0987
+[score] 24576 samples, 25.1 min, E_total -246.945042, sigma_total 0.0962
+[score] 32768 samples, 33.3 min, E_total -246.977501, sigma_total 0.0766
+[score] 40960 samples, 40.9 min, E_total -246.956089, sigma_total 0.0682
+[score] 49152 samples, 49.6 min, E_total -246.918669, sigma_total 0.068
+[score] 57344 samples, 59.5 min, E_total -246.885367, sigma_total 0.0682
+[score] 65536 samples, 69.7 min, E_total -246.923616, sigma_total 0.0505
+[score] 73728 samples, 79.9 min, E_total -246.934839, sigma_total 0.0485
+[score] 81920 samples, 89.2 min, E_total -246.927768, sigma_total 0.0498
+[score] 90112 samples, 98.6 min, E_total -246.935837, sigma_total 0.0487
+[score] 98304 samples, 108.2 min, E_total -246.922296, sigma_total 0.0506
+[score] 106496 samples, 117.3 min, E_total -246.926439, sigma_total 0.0505
+[score] 114688 samples, 127.9 min, E_total -246.929505, sigma_total 0.0504
+[score] 122880 samples, 138.5 min, E_total -246.927729, sigma_total 0.0508
+[score] 131072 samples, 146.8 min, E_total -246.935611, sigma_total 0.0359
+[score] E/site -0.64306149 +- 9.3e-05, status warn, qualified True, 131072 samples, 2.45 h
+
+Gates:
+[
+ {
+  "name": "chains",
+  "status": "pass",
+  "detail": "M = 64"
+ },
+ {
+  "name": "rhat",
+  "status": "pass",
+  "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0048"
+ },
+ {
+  "name": "ess",
+  "status": "pass",
+  "detail": "ESS bulk 43937, tail 77529, IAT 2.93"
+ },
+ {
+  "name": "sigma_agreement",
+  "status": "pass",
+  "detail": "sigma max/min over (IAT, blocking, chain means) = 1.17"
+ },
+ {
+  "name": "thermalisation",
+  "status": "pass",
+  "detail": "Geweke z -0.20, halves z +0.37, MSER cut 0.2% (z -1.65)"
+ },
+ {
+  "name": "tails",
+  "status": "pass",
+  "detail": "Hill tail index 3.23 (sqrt-n 4.15, 0.1% 3.23)"
+ },
+ {
+  "name": "acceptance",
+  "status": "pass",
+  "detail": "mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0"
+ },
+ {
+  "name": "modes",
+  "status": "warn",
+  "detail": "high-log|psi| chains 0.078 at +1.28, weight 1"
+ }
+]
+
+== score, seed 264403 ==
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 264403
+[score] burn-in 256/256 sweeps per chain, 4.7 min
+[score] local-energy check (block 0): max |dE| 8.09e-11, pass True
+[score] 8192 samples, 10.7 min, E_total -246.864865, sigma_total 0.156
+[score] 16384 samples, 16.9 min, E_total -246.944449, sigma_total 0.102
+[score] 24576 samples, 25.0 min, E_total -246.973312, sigma_total 0.0984
+[score] 32768 samples, 33.1 min, E_total -246.934235, sigma_total 0.0699
+[score] 40960 samples, 40.7 min, E_total -246.995857, sigma_total 0.0674
+[score] 49152 samples, 49.3 min, E_total -246.990916, sigma_total 0.0677
+[score] 57344 samples, 59.3 min, E_total -247.006097, sigma_total 0.0674
+[score] 65536 samples, 69.4 min, E_total -247.012815, sigma_total 0.0505
+[score] 73728 samples, 79.1 min, E_total -247.004423, sigma_total 0.0493
+[score] 81920 samples, 88.4 min, E_total -246.997454, sigma_total 0.0505
+[score] 90112 samples, 97.5 min, E_total -246.986721, sigma_total 0.0508
+[score] 98304 samples, 107.1 min, E_total -246.962716, sigma_total 0.0517
+[score] 106496 samples, 116.4 min, E_total -246.972548, sigma_total 0.0521
+[score] 114688 samples, 126.6 min, E_total -246.971422, sigma_total 0.0524
+[score] 122880 samples, 137.2 min, E_total -247.000432, sigma_total 0.0518
+[score] 131072 samples, 146.1 min, E_total -247.000957, sigma_total 0.0361
+[score] E/site -0.64323166 +- 9.4e-05, status warn, qualified True, 131072 samples, 2.43 h
+
+Gates:
+[
+ {
+  "name": "chains",
+  "status": "pass",
+  "detail": "M = 64"
+ },
+ {
+  "name": "rhat",
+  "status": "pass",
+  "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0043"
+ },
+ {
+  "name": "ess",
+  "status": "pass",
+  "detail": "ESS bulk 44389, tail 76592, IAT 2.73"
+ },
+ {
+  "name": "sigma_agreement",
+  "status": "pass",
+  "detail": "sigma max/min over (IAT, blocking, chain means) = 1.27"
+ },
+ {
+  "name": "thermalisation",
+  "status": "pass",
+  "detail": "Geweke z +0.86, halves z -0.33, MSER cut 0.0% (z +0.00)"
+ },
+ {
+  "name": "tails",
+  "status": "warn",
+  "detail": "Hill tail index 2.76 (sqrt-n 4.00, 0.1% 2.76)"
+ },
+ {
+  "name": "acceptance",
+  "status": "pass",
+  "detail": "mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0"
+ },
+ {
+  "name": "modes",
+  "status": "warn",
+  "detail": "high-log|psi| chains 0.031 at +1.48, weight 0.609"
+ }
+]
+
+== combine ==
+{
+ "instance_id": "Hubbard/rectangular-8x48_384_P_176_8",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 830911,
+   "energy_per_site": -0.6430614873287003,
+   "sigma_per_site": 9.341967967765961e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8810.366671405,
+   "state_hash": "4418f2a082ec323d",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 264403,
+   "energy_per_site": -0.6432316580833017,
+   "sigma_per_site": 9.413636647257654e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8764.420772532,
+   "state_hash": "4418f2a082ec323d",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 1.2831152983680723,
+ "energy_per_site": -0.6431459224611572,
+ "sigma_per_site": 6.630962369598271e-05,
+ "energy_total": -246.96803422508435,
+ "sigma_total": 0.02546289549925736,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+
+==== Earlier log of this entry. Its score run is superseded: its burn-in was skipped. ====
+
 Prepared by an AI system (Grok Bot), not checked by a person.
 
 == op_verify.py logpsi-check ==
