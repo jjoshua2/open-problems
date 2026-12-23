@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 123 formulas, 88 pieces of code, 58 ideas.
+87 papers and other teams' entries, 124 formulas, 88 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -42,6 +42,7 @@ How to add an entry: [README.md](README.md).
 | [Bound on how often a compressible configuration can occur](formulas/compression-probability-bound.md) | ours | derived | HEG2D, HEG3D | F-141, F-095, E-049, E-098, V-107 |
 | [Constraining backflow coefficients for zero like-spin contact slope](formulas/constrained-backflow-contact-slope.md) | ours | derived | HEG3D, HEG2D | N-08, F-068, F-097 |
 | [Error of the electron contact slope caused by backflow and a coordinate map](formulas/contact-slope-after-flow.md) | ours | derived | HEG2D | E-065, E-066, F-068 |
+| [Curvature of the motion/amplitude cost ratios in density](formulas/cost-ratio-curvature.md) | ours | derived | HEG2D | O-24, E-060, E-087, E-169, F-077 |
 | [Carry the motion and amplitude costs to a new density from one sample](formulas/cost-ratio-density-transport.md) | ours | derived | HEG2D | E-060, V-061, E-087, E-169, F-077, F-079 |
 | [Cross-width three-electron and bounded four-electron Jastrow features in 2D](formulas/cross-width-and-four-electron-features-2d.md) | ours | checked | HEG2D | V-068, E-092, E-093, E-094 |
 | [Crossover form for the motion-amplitude interaction at high density](formulas/crossover-interaction-law.md) | ours | derived | HEG2D | O-13, F-100 |
