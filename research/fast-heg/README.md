@@ -10,8 +10,9 @@ The verifier's sampler, random numbers, Coulomb energy, statistics and gates are
 |---|---|---|
 | #39, seed 901, 4,096 samples | -0.0244971774717613 ± 2.3834168478688e-06 | -0.0244971774717613 ± 2.3834168478688e-06 |
 | #22, seed 2841531597, 65,536 samples | -0.013480138668366504 ± 2.39872516576896e-07 | -0.013480138668366504 ± 2.39872516576896e-07 |
+| #20, seed 1316535008, 65,536 samples | -0.019786832934606195 ± 5.224081702533175e-07 | -0.019786832934606195 ± 5.224081702533175e-07 |
 
-The second official run is the one logged under Q-04 for 37 electrons at rs 75. It took 35 minutes on 2 cores; the kernel took 11 minutes on one shared core. A random walk of 128 chains only stays identical over 65,536 samples if log|psi| agrees to rounding everywhere.
+The second and third official runs are the ones logged under Q-04 for 37 electrons at rs 75 and 42 at rs 50. The first of them took 35 minutes on 2 cores; the kernel took 11 minutes on one shared core. A random walk of 128 chains only stays identical over 65,536 samples if log|psi| agrees to rounding everywhere.
 
 Every run also checks itself: the verifier's repeat gate compares the kernel's log|psi| with the entry's own JAX function in every block, and `kernel_check` in the scorecard compares kinetic energies.
 
@@ -21,6 +22,7 @@ Every run also checks itself: the verifier's repeat gate compares the kernel's l
 |---|---|
 | `kernels/sjb2d.cpp` | 2D square cell, patunz-type states: three-body, bispectrum, angular and periodic-field layers, capped displacement, neural Jastrow and backflow, three-wave Jastrow, path layer, singlet pairing |
 | `kernels/flow2d.cpp` | 2D square cell with the outer Gaussian flow (inverse of 8 Euler steps, one or two layers) |
+| `kernels/crowd2d.cpp` | 2D square cell with four gated short-range blocks, vector fields, charge structure factor and crowding (#95, #141) |
 | `kernels/sjb3d.cpp` | 3D sc, fcc and bcc cells: plane-wave or Gaussian-site determinants, solid-harmonic three-body terms |
 
 `kernels/hv.hpp` holds the forward-Laplacian building blocks. `par*.py` fill a kernel's parameters from the entry's own weights.
@@ -40,6 +42,6 @@ The paths at the top of the scripts are those of the machine they were written o
 
 - It is our own run, not the official measurement.
 - For the outer-flow states the entry's JAX function is too slow for the gates, so those gates ask the kernel. The repeat gate still compares it with the entry in every block, and one sample's kinetic energy is checked against finite differences of the entry's own log psi.
-- Not covered: #15, #42, #52, #95 and #141, and the 3D 14-electron states.
+- Not covered: #15, #42 and #52, and the 3D 14-electron states.
 
 Prepared by an AI system (Claude), not checked by a person.

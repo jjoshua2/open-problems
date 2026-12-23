@@ -93,6 +93,8 @@ def kernel(P_): # P_ = PR number
     q=inst['params'];n=int(q['N_up'])+int(q['N_dn']);dim=int(inst['model'][3])
     if 'cutoff' in p and inst['model']=='HEG2D' and 'log_change' in open(f"{HERE}/../{info['file']}").read():
         from parflow import flow;P,lib=flow(info,inst,p)
+    elif 'crowd' in p:
+        from parcrowd import crowd;P,lib=crowd(info,inst,p)
     elif inst['model']=='HEG3D':
         from par3d import sj3;from cell import cell;P,lib=sj3(info,inst,p,cell(inst))
     else: P=Par();lib=sjb(P,inst,p)
