@@ -8,13 +8,13 @@ def run(free,ue,q,label):
     c=c0.copy(); c[34]=q; E0,l0=g.energy(A,c0); E,l=g.energy(A,c); w=np.exp(2*(l-l0)-np.max(2*(l-l0))); nf=len(free); n=nf+(16 if ue else 0)
     O=A['h'][:,free]; dE=-.5e6/g.n*(A['l'][:,free]+2*np.einsum('wij,j->wi',A['G'][:,free],c))
     if ue: O=np.c_[O,A['oe']]; dE=np.c_[dE,A['dEe']]
-    res=None; tot=[]
+    res=None; RID=np.zeros(nf+16); RID[:nf][np.asarray(free)>=eg.NL]=2e-2*(50/rs)   # keeps weakly determined three-electron strengths small
     K=gi.max()+1
     def solve(s,shifts):
         W=w[s]/w[s].sum(); o=O[s]-W@O[s]; sc=np.sqrt(W@o**2)+1e-300; o=o/sc; d=dE[s]/sc; e=E[s]; e0=W@e; S=np.eye(n+1); S[1:,1:]=(o*W[:,None]).T@o; H=np.zeros((n+1,n+1)); H[0,0]=0; f=(o*W[:,None]).T@(e-e0); H[1:,0]=f; H[0,1:]=f+W@d; H[1:,1:]=(o*(W*(e-e0))[:,None]).T@o+(o*W[:,None]).T@d
         r=[]
         for sh in shifts:
-            Hs=H.copy(); Hs[1:,1:]+=sh*1e6/g.n*np.eye(n); ev,vec=eig(Hs,S+np.diag(np.r_[0,1e-8*np.ones(n)])); ok=(np.abs(ev.imag)<1e-6*np.abs(ev.real)+1e-9)&(np.abs(vec[0])>.05*np.linalg.norm(vec,axis=0))
+            Hs=H.copy(); Hs[1:,1:]+=sh*1e6/g.n*np.eye(n)+np.diag(RID[:n]/(sc**2+1e-20)); ev,vec=eig(Hs,S+np.diag(np.r_[0,1e-8*np.ones(n)])); ok=(np.abs(ev.imag)<1e-6*np.abs(ev.real)+1e-9)&(np.abs(vec[0])>.05*np.linalg.norm(vec,axis=0))
             if not ok.any(): r.append(None); continue
             k=np.argmin(np.where(ok,ev.real,1e99)); v=vec[:,k].real; r.append(v[1:]/v[0]/sc)
         return r
