@@ -20,7 +20,7 @@ from qrec_verify import continuum, external, score
 inst = json.load(open(instance))
 st = external.load_state(f"jax:{package}/state.py:build", f"{package}/checkpoint.npz", inst)
 card = continuum.evaluate(inst, st.model, st.variables, seed=int(seed), min_samples=64, method="fdpsi",
-                          n_chains=16, block=4, chunk=8, log=lambda s: print(s, flush=True))
+                          n_chains=16, block=4, chunk=2, log=lambda s: print(s, flush=True))
 card["isolation"] = st.info
 st.close()
 open(out, "w").write(score.to_json(card))

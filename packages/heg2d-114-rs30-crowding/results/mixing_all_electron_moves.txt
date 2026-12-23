@@ -1,0 +1,32 @@
+64 samples per chain -31893.82 
+   chains: pass, M = 32 
+   rhat: fail, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.2210 
+   ess: warn, ESS bulk 979, tail 1748, IAT 2.03 
+   sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.16 
+   thermalisation: warn, Geweke z +2.04, halves z +0.83, MSER cut 16.7% (z +2.43) 
+   tails: pass, Hill tail index 5.50 (sqrt-n 5.50, 0.1% nan) 
+   modes: warn, high-log|psi| chains 0.250 at +1.87, weight 10.4
+128 samples per chain -31892.33 
+   chains: pass, M = 32 
+   rhat: fail, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1145 
+   ess: warn, ESS bulk 1806, tail 3349, IAT 2.19 
+   sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.14 
+   thermalisation: warn, Geweke z +1.14, halves z -0.77, MSER cut 44.0% (z -0.84) 
+   tails: pass, Hill tail index 5.36 (sqrt-n 5.36, 0.1% nan) 
+   modes: warn, high-log|psi| chains 0.281 at +1.20, weight 3.13
+256 samples per chain -31893.23 
+   chains: pass, M = 32 
+   rhat: fail, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0737 
+   ess: warn, ESS bulk 3033, tail 6128, IAT 2.66 
+   sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.09 
+   thermalisation: pass, Geweke z +1.07, halves z +0.61, MSER cut 3.9% (z +2.27) 
+   tails: pass, Hill tail index 5.08 (sqrt-n 5.08, 0.1% nan) 
+   modes: warn, high-log|psi| chains 0.188 at +1.25, weight 2.27
+512 samples per chain -31894.47 
+   chains: pass, M = 32 
+   rhat: warn, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0341 
+   ess: warn, ESS bulk 6057, tail 10966, IAT 2.67 
+   sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.15 
+   thermalisation: pass, Geweke z +0.80, halves z +1.09, MSER cut 2.0% (z +2.50) 
+   tails: pass, Hill tail index 5.15 (sqrt-n 5.15, 0.1% nan) 
+   modes: warn, high-log|psi| chains 0.094 at +1.07, weight 0.801
