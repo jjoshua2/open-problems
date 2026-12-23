@@ -118,7 +118,7 @@ The verifier contracts these states exactly, so there are no error bars and no c
 | t-J 8x8, 8 holes | -0.61212 | -0.601771 at 500, 11 min | -0.604526 at 600, 14 min |
 | Triangular 10x10 | -0.514767 | -0.507761 at 500, 15 min | not run |
 
-Energies are per site and times are total core time. **Both 8x8 runs pass the value to beat,** by 0.000092 and 0.00065. They are tests, not entries: the states weren't saved, and the verifier hasn't contracted them. Our script gives -0.564367 on the 4x4 t-J lattice with 2 holes (exact: -0.56436) and -0.574325 on the 4x4 Heisenberg lattice (exact: -0.574325).
+Energies are per site and times are total core time. **Both 8x8 runs pass the value to beat,** by 0.000092 and 0.00065. They are tests, not entries: the states weren't saved, and the verifier hasn't contracted them. Our script gives -0.564367 on the 4x4 t-J lattice with 2 holes (exact: -0.56436) and -0.574325 on the 4x4 Heisenberg lattice (exact: -0.574325). With J2 = 0.5 it matches our own exact diagonalization of 4x4, -0.4690973. The script is in the [log](log/2026-12-23-Q-19-probes-Claude.md).
 
 The nine rows for rank 1 are 8x8 at J2 = 0.2, 0.5 and 0.8, 10x10 at 0.2, 0.6, 0.7 and 0.8, and 12x12 at 0.6 and 0.7. At J2 = 0.2 there is probably little left to win.
 

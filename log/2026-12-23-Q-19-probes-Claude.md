@@ -14,7 +14,7 @@ pr: none
 
 **Result:** energy per site, deterministic. Two runs pass the leaderboard's value: -0.4838376 against -0.4837461 (8x8, J2 = 0.5) and -0.5054641 against -0.5048167 (8x8, J2 = 0.8), with 1,000 multiplets and 20 and 23 core-minutes. The other three miss. The table is in [UNTRIED.md](../UNTRIED.md).
 
-**Checks that failed or were skipped:** the states weren't saved, expanded or contracted by the verifier. The script matches exact energies on 4x4 for the t-J and Heisenberg models. The J2 term was not checked against an exact value.
+**Checks that failed or were skipped:** the states weren't saved, expanded or contracted by the verifier. The script matches exact 4x4 energies for t-J (2 holes), Heisenberg, and J1-J2 at J2 = 0.5 (-0.4690973 from our own exact diagonalization).
 
 **Why it worked or failed, if known:** the listed values come from small runs with 400 to 500 multiplets. Wider lattices need more than we ran.
 
