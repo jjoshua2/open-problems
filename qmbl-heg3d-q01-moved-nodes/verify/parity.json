@@ -1,0 +1,22 @@
+{
+ "70": {
+  "nodes_vs_modes_maxdiff": 1.0658141036401503e-13,
+  "nodes_vs_beyond_padded_maxdiff": 1.0658141036401503e-13,
+  "sign_mismatch": 0,
+  "pr49_base_equals_moved_base": true,
+  "pr49_field_minus_moved_field_maxabs": 0.021725393089401024,
+  "pr49_field_diff_nonzero_idx": [
+   56
+  ],
+  "unified70_base_field_equals_moved": true,
+  "jax_vs_numpy_beyond_comb_maxdiff": 4.810374321095878e-12,
+  "jax_vs_numpy_nodes_maxdiff": 3.801403636316536e-12
+ },
+ "80": {
+  "nodes_vs_modes_maxdiff": 1.1759482276829658e-12,
+  "nodes_vs_beyond_padded_maxdiff": 1.1759482276829658e-12,
+  "sign_mismatch": 0,
+  "pr44_unified_vs_nodes_with_zero_node_maxdiff": 8.881784197001252e-14,
+  "base_field_identical": true
+ }
+}
