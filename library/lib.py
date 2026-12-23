@@ -3,6 +3,7 @@
 
   python3 library/lib.py find WORD...            entries that contain every word
   python3 library/lib.py find --kind formula W   only papers, formulas, code or ideas
+  python3 library/lib.py find --to Hubbard W     ideas and formulas that could carry over to a model
   python3 library/lib.py check                   missing fields, dead links between entries, unknown IDs
   python3 library/lib.py index                   rewrite INDEX.md
 """
@@ -23,6 +24,8 @@ ALLOWED = {
     ("formulas", "origin"): {"paper", "ours", "standard"},
     ("formulas", "status"): {"checked", "derived", "mismatch", "unchecked"},
     ("code", "origin"): {"ours", "other"},
+    ("ideas", "carry_tried"): {"yes", "partly", "no"},
+    ("formulas", "carry_tried"): {"yes", "partly", "no"},
     ("ideas", "state"): {"works", "mixed", "failed", "overtaken", "open"},
 }
 PAGES = {"E": "EXPERIMENTS.md", "F": "FAILED.md", "V": "OVERTAKEN.md",
@@ -62,6 +65,7 @@ def known_ids():
 
 
 def check(entries):
+    seen = {}
     names = {k: {e["id"] for e in entries if e["kind"] == k} for k in NEED}
     ids, bad = known_ids(), []
     for e in entries:
@@ -89,6 +93,10 @@ def check(entries):
         for target in re.findall(r"\]\(([^)#\s]+)", e["body"]):
             if "://" not in target and not (e["path"].parent / target).exists():
                 bad.append(f"{where}: dead link {target}")
+        if e["kind"] == "papers":
+            for ref in re.findall(r"(?:10\.\d{4,}/[^\s),]+|\d{4}\.\d{4,5})", m.get("link", "").lower()):
+                if seen.setdefault(ref, where) != where:
+                    bad.append(f"{where}: same paper as {seen[ref]}")
         for link in re.findall(r"https://github\.com/jjoshua2/[^\s)]+/(?:blob|tree)/([^/\s)]+)", e["text"]):
             if not re.fullmatch(r"[0-9a-f]{7,40}", link):
                 bad.append(f"{where}: code link uses '{link}', pin it to a commit")
@@ -123,6 +131,18 @@ def index(entries):
     o += [f'| {link(e)} | {g(e, "origin")} | {g(e, "status")} | {g(e, "models")} | {exp(e)} |' for e in n["formulas"]]
     o += ["", "## Our ideas", "", "| Idea | State | Models | Experiments |", "|---|---|---|---|"]
     o += [f'| {link(e)} | {g(e, "state")} | {g(e, "models")} | {exp(e)} |' for e in n["ideas"]]
+    targets = {}
+    for e in n["ideas"]:
+        for v in split(e["meta"].get("carries_to", "")):
+            targets.setdefault(v, []).append(e)
+    o += ["", "## Ideas that could carry over to another problem", "",
+          "Our inference unless marked. Each idea page says what would have to change.", ""]
+    for v, es in sorted(targets.items(), key=lambda t: (-len(t[1]), t[0])):
+        order = {"works": 0, "mixed": 1, "open": 2, "overtaken": 3, "failed": 4}
+        es = sorted(es, key=lambda e: order.get(e["meta"].get("state"), 5))
+        o += [f"**To {v}:**", ""]
+        o += [f'- {link(e)} ({g(e, "state")} on {g(e, "models")}'
+              + ("" if e["meta"].get("carry_tried") == "no" else f'; carried over: {g(e, "carry_tried")}') + ")" for e in es] + [""]
     o += ["", "## Code", "", "| Code | Kind | From | Licence | Models |", "|---|---|---|---|---|"]
     o += [f'| {link(e)} | {g(e, "kind")} | {g(e, "author") or g(e, "origin")} | {g(e, "licence")} | {g(e, "models")} |' for e in n["code"]]
     o += ["", "## Papers and other teams' entries", "",
@@ -143,19 +163,31 @@ def main(a):
     if a[0] == "index":
         index(entries)
         return print(f"INDEX.md lists {len(entries)} entries")
-    words, kind = a[1:], None
+    words, kind, to = a[1:], None, None
     if "--kind" in words:
         i = words.index("--kind")
         kind = words[i + 1].rstrip("s")
         del words[i:i + 2]
+    if "--to" in words:
+        i = words.index("--to")
+        to = words[i + 1].lower()
+        del words[i:i + 2]
     for e in entries:
+        if to and to not in [v.lower() for v in split(e["meta"].get("carries_to", ""))]:
+            continue
         if kind and e["kind"].rstrip("s") != kind:
             continue
         if all(w.lower() in (e["id"] + e["text"]).lower() for w in words):
             m = e["meta"]
             tag = m.get("status") or m.get("state") or m.get("kind") or m.get("energy_kind", "")
-            print(f'{e["path"].relative_to(ROOT)}  [{tag}]  {m.get("title", "")}')
+            carry = f'  (tried there: {m.get("carry_tried")})' if to else ""
+            print(f'{e["path"].relative_to(ROOT)}  [{tag}]  {m.get("title", "")}{carry}')
 
 
 if __name__ == "__main__":
+    try:
+        import signal
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
+    except (ImportError, AttributeError):
+        pass
     sys.exit(main(sys.argv[1:]))

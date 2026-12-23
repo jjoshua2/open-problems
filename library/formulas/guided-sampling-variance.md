@@ -7,6 +7,8 @@ status: checked
 checked_how: 2026-12-23 Claude. Eq. 13 of Trail and Maezono tested by Monte Carlo in 1D (0.00451 measured, 0.00444 predicted, times sample count). ESS forecast compared with arc_guide.py and exact on a grid. Tail exponents fitted on 4 million draws.
 code: overlap-guide
 experiments: E-167, E-168, E-161
+carries_to: Hubbard, tJ
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -45,3 +47,5 @@ With the last kind, a chain-scatter error bar can look settled and still be wron
 **Holds when:** samples are independent. For chains multiply by the correlation time of $w(E_L-E)$.
 
 **In the code:** forecast in [arc_guide.py lines 22 to 26](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/arc_guide.py#L22-L26), where samples may themselves come from a guide x. The physical weight removes the guide in [arc_path.py line 33](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/arc_path.py#L33). Our guides are positive factors on the same determinant, so they **keep** the zero at the nodes. They raise the ESS but do not cure the infinite variance of backflow or orbital gradients.
+
+**Other problems** (our inference, not tested): the heavy tail at nodes also appears for lattice determinants, where configurations sit close to a zero.

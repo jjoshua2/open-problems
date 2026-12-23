@@ -7,6 +7,8 @@ status: checked
 checked_how: same as Holzmann 2003 Eq. 59 with S0 = 1 and the 2D potential, same small-q limit as Gori-Giorgi 2004 Eq. 8, and equal to the stored code values, by Claude, 2026-12-23; Kwon 1993 Eq. 5 could not be opened
 code: collective-oscillator, finite-shell-start
 experiments: F-066, F-076, F-085, V-057
+carries_to: HEG3D, Hubbard
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -34,3 +36,5 @@ $$
 - As a full Jastrow without a fitted short range it failed the overlap gate (F-066).
 
 **In the code:** [size_rule.py rpa_charge](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/size_rule.py#L41-L44) returns $NT_k$; [first_edge.py raw](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/first_edge.py#L6-L25) returns $T_k$; the two-spin form is in [spin_matrix.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/spin_matrix.py).
+
+**Other problems** (our inference, not tested): in 3D use the 3D Coulomb transform. On Hubbard use U and the lattice bubble, valid at weak coupling only.

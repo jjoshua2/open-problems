@@ -7,6 +7,8 @@ status: checked
 checked_how: 2026-12-23 Claude. Energy identity tested on a 1D state with a node (agrees to 1e-9, grid error). The bound was derived here and held in 20000 random cases. ESS line compared with the code.
 code:
 experiments: E-167, E-168, E-169, E-061
+carries_to: Hubbard, tJ, J1J2, HEG3D
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -38,3 +40,5 @@ Proof: Hölder with powers 3/2 and 3 gives $\langle r^2\rangle\le\langle|r|\rang
 **Reading our gate:** we reject a comparison when ESS is below .15. A true ESS of .15 means a squared overlap of the moduli of at least .15, and about .62 if the log ratio is Gaussian. So a failed gate means the *estimate* is poor. It does not mean the two states are very different.
 
 **In the code:** [equations.py lines 16 to 25](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-hierarchy/equations.py#L16-L25) holds energy, ESS and leave-one-chain-out values. [validate.py lines 30 to 45](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/validate.py#L30-L45) is the same for the 2D and 3D fields. To get the overlap with signs and moving nodes, use [two-trial-bridge](two-trial-bridge.md).
+
+**Other problems** (our inference, not tested): model-independent.

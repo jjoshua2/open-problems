@@ -4,6 +4,8 @@ state: failed
 models: HEG2D
 formulas: smooth-response-null-models, structure-factors-and-size-scaling, bond-order-without-shared-electrons
 code: spin-response-tools
+carries_to: Hubbard, J1J2
+carry_tried: no
 experiments: V-003, V-005, V-006, V-008, V-009, V-010, V-011, E-004, E-011, E-013, E-014, E-020, E-023, F-009, F-010, F-011, F-012, F-015, F-017, F-018, F-022, F-023, F-024, F-026, F-028
 added: 2026-12-23, Claude
 ---
@@ -21,5 +23,7 @@ added: 2026-12-23, Claude
 | local excess of straight spin pairs | survives the spin correction, but in the 74-electron cell can be erased for about half a microhartree per electron |
 
 All of these are statements about our trial states, which have simple nodes. They do not test a state with its own freedom to order.
+
+**Other problems** (our inference, not tested): Carry over the controls, not the result: every signal of order was compared with what the trial state had built in. Stripe against superconductor and the J1-J2 spin-liquid window raise the same doubt.
 
 **Not tried yet:** separately optimized symmetric and broken-symmetry states in several cells and twists (O-04, O-06, O-07), with these controls fixed in advance (O-05).

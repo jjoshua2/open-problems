@@ -4,6 +4,8 @@ state: works
 models: HEG2D, HEG3D
 formulas: sjb-base-state, solid-harmonic-three-body-3d, angular-neighbor-features-2d
 code: extended-sjb-numba-trainer, solid-harmonic-three-body-states-3d, angular-jastrow-features-2d
+carries_to: Hubbard, tJ, Impurity, Hchain
+carry_tried: no
 experiments: V-071, F-056, V-051
 added: 2026-12-23, Claude
 ---
@@ -19,3 +21,5 @@ added: 2026-12-23, Claude
 - The base state on the large fcc cells at other densities than $r_s=2$.
 - Fixing the like-spin contact slope during this step, with one constraint on the first two backflow numbers, see [pair-cusp-with-backflow](../formulas/pair-cusp-with-backflow.md). It matters most at small $r_s$, where these cells are.
 - One published trainer for the 3D cells. Each group used its own unpublished script.
+
+**Other problems** (our inference, not tested): Take the nearest optimized state, rebuild the determinant for the new cell and keep the correlation factors. The lattice test is 6x48 to 8x48 to 6x64 stripes: Jastrow numbers can be copied as functions of distance, the stripe orbitals must be rebuilt.

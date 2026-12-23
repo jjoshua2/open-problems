@@ -7,6 +7,8 @@ status: derived
 checked_how: Claude, 2026-12-23: matched the free-particle exponent by hand and recomputed tau = 18.96989 from the stored coefficient. Compared with laws.py, export_laws.py and state_response.py. Checked the periodic Coulomb sum with three Ewald splittings. Reran replay_laws.py and replay_balance.py, both pass.
 code: mapped-state-adapter, spectral-capped-adapter, response-polynomials
 experiments: E-044, E-045, F-048, F-049, F-050, F-053, V-046, V-050
+carries_to: HEG3D, Hubbard
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -33,3 +35,5 @@ $$
 **A force-squared correction** $-t\tau^3|\nabla V_\ell|^2/24$ was tried. At $t=1$ its size equals the total double-commutator term of the Takahashi-Imada split, Chin Eq. 5.6 (two factors of $1/48$). It did nothing measurable (F-049).
 
 **In the code:** [the time and the potential](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-laws/laws.py#L15-L30), [the exported state](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-laws/export_laws.py#L19-L45), [the force term](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-laws/core_laws.py#L13-L22).
+
+**Other problems** (our inference, not tested): on Hubbard the same principle is published as [propagator backflow](propagator-backflow.md).

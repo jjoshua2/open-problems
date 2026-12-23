@@ -7,6 +7,8 @@ status: unchecked
 checked_how: transcribed from Eqs. 6 and 7 of the paper by Claude, 2026-12-23; not derived or run
 code: 
 experiments: Q-11
+carries_to: HEG2D, HEG3D
+carry_tried: partly
 added: 2026-12-23, Claude
 ---
 
@@ -25,3 +27,5 @@ $$
 **Holds when:** it is an ansatz, so any parameters give an upper bound. The "onsite" level keeps only the u term, "quadratic" adds v, and the network levels add g.
 
 **In the code:** none yet. Each amplitude is one determinant, and one hop changes a number of rows and fields that depends on the range, not on the lattice size.
+
+**Other problems** (partly tested): the electron-gas relative is [our imaginary-time displacement](imaginary-time-displacement-amplitude.md): both take the move and its price from one short imaginary-time step.

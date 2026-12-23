@@ -7,6 +7,8 @@ status: checked
 checked_how: compared with Kwon 1998 Eqs. 5 to 8 (cond-mat/9803092) and Holzmann 2003 Eq. 19; identity, explicit triple sum and one-electron update tested numerically by Claude, 2026-12-23; the 1993 paper itself was not opened
 code: three-body-patch, mixed-outer-layer, heg-cpu-sampler
 experiments: V-089, V-091, V-093, V-012, V-007, V-004, V-074, V-076, V-090, F-101, F-112, F-013, F-115, F-116
+carries_to: Hubbard, tJ, J1J2
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -39,3 +41,5 @@ $$
 **Holds when:** $h$ is odd in the pair vector. Rescaling $h\to ch$ rescales $\lambda\to\lambda/c^2$, so a coefficient means nothing without its field. Removing the diagonal does not remove all pair content: for a uniform center the pair part is $(N-2)\Omega^{-2}\sum_{G\ne0}|h_G|^2(|\rho_G|^2-N)$ with $h_G=\int h\,e^{-iGx}dx$ (checked numerically). That is why the field has to be [projected](projected-three-body-start.md) before use.
 
 **In the code:** [lowq/portable.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/lowq/portable.py#L8-L31) for $G,R,P$ and $W$, update in [lowq/portable.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/lowq/portable.py#L50-L58) and [exchange/increment.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/exchange/increment.py#L43-L55), C++ with Laplacian [lowq/polar.h](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/lowq/polar.h).
+
+**Other problems** (our inference, not tested): replace the vector to each neighbour by a signed direction weight times the hole, doublon or spin number on that site.

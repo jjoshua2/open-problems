@@ -4,6 +4,8 @@ state: works
 models: HEG2D
 formulas: gated-pair-dipole-quadrupole-block, angular-neighbor-features-2d, bounded-periodic-field-2d
 code: gated-angular-upgrade-states, bounded-field-states-2d
+carries_to: Hubbard, tJ, HEG3D
+carry_tried: no
 experiments: E-092, E-093, F-096
 added: 2026-12-23, Claude
 ---
@@ -16,3 +18,5 @@ added: 2026-12-23, Claude
 - Recentering [#43](https://github.com/quantum-many-body-leaderboard/open-problems/pull/43): its cap sits on ordinary configurations, so a new constant and one refit should recover something for free.
 - Other entries with frozen old coefficients: 21 electrons at $r_s=20$ and 40, 26 at $r_s=10$, 37 at $r_s=20$.
 - A true cap in place of the logarithmic gate.
+
+**Other problems** (our inference, not tested): Any state with linear amplitude terms can be refitted from one sample at almost no cost, including the old Jastrow of the t-J and Hubbard entries.

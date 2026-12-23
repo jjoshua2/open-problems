@@ -7,6 +7,8 @@ status: checked
 checked_how: Claude, 2026-12-23: PR 42 text compared with state_s_magp_pf.py line by line, channel sum agrees. Pfaffian sign factor tested on a random block matrix; exchange sign and unlike-spin slope of the packaged state tested
 code: pairing-and-flow-state-2d
 experiments: V-070, E-096
+carries_to: Hubbard, tJ, HEG3D
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -30,3 +32,5 @@ $$
 **Also in the packaged state but not in the PR title:** a small message-passing network in the Jastrow, the backflow and the pairing function, eight charge and eight spin wave displacements, spin structure factor and ten density triangles. All have non-zero coefficients (447 numbers stored, 2 unused).
 
 **In the code:** [state_s_magp_pf.py](https://github.com/jjoshua2/open-problems/blob/851419b14217eaee5c73ff9491fcd2403f9fc664/qmbl-heg2d-ode-combined/state_s_magp_pf.py#L143-L221), base [base_agp.py](https://github.com/jjoshua2/open-problems/blob/851419b14217eaee5c73ff9491fcd2403f9fc664/qmbl-heg2d-ode-combined/base_agp.py#L180-L320).
+
+**Other problems** (our inference, not tested): use a stripe determinant as the main channel and d-wave pairs as the small one.

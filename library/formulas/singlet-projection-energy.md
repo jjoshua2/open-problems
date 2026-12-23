@@ -7,6 +7,8 @@ status: derived
 checked_how: norm and squared gradient against the exact singlet projector for 4, 6 and 8 spins, by an independent program: differences below 3e-10; matching sum to the same accuracy; collinear limit 1/(m+1) and zero derivative; tested numerically by Claude, 2026-12-23
 code: singlet-projection
 experiments: V-001, E-148, E-147, E-146, E-006, V-072, F-137
+carries_to: Hubbard, J1J2, tJ
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -34,3 +36,5 @@ $$
 **Exact quadrature:** $N/4+1$ Gauss-Jacobi nodes in $a^2$ and $N/2+1$ azimuths integrate the polynomial exactly. The faster 16 by 12 rule is only good for long-wave angles.
 
 **In the code:** [spinsector/deep.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/spinsector/deep.py#L4-L22), with the norm gradient [winding/double.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/winding/double.py#L11-L33), matchings [winding/matching.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/winding/matching.py#L4-L25).
+
+**Other problems** (our inference, not tested): the rotation acts on spin labels only, so the formula stays. The spatial part becomes the lattice determinant.

@@ -7,6 +7,8 @@ status: derived
 checked_how: projection re-derived; own code gives the four locked forecasts .613, .410, .551, .532 and savings; the closed form of J_m agrees with direct quadrature to 1e-10, by Claude, 2026-12-23
 code: collective-oscillator
 experiments: V-060, F-073, E-067
+carries_to: Hubbard, tJ, J1J2, HEG3D
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -32,3 +34,5 @@ $$
 **Fails for:** the core-widening part. The same diagonal recipe gives the wrong sign there because high $q$ feels the pair hole. Use [pair-hole-interaction-estimate](pair-hole-interaction-estimate.md).
 
 **In the code:** [gradient_rule.py project](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/gradient_rule.py#L23-L34), [shell_law.py shell](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/shell_law.py#L7-L27), [gaussian_moments.py terms](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-size/gaussian_moments.py#L11-L34).
+
+**Other problems** (our inference, not tested): any linear term in the log amplitude can be projected against the existing Jastrow this way.

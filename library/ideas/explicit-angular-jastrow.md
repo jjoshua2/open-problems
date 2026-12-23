@@ -4,6 +4,8 @@ state: works
 models: HEG2D, HEG3D
 formulas: angular-neighbor-features-2d, cross-width-and-four-electron-features-2d, solid-harmonic-three-body-3d
 code: angular-jastrow-features-2d, solid-harmonic-three-body-states-3d
+carries_to: Hubbard, tJ, J1J2
+carry_tried: no
 experiments: V-067, V-068, V-069, E-112, F-130, E-094
 added: 2026-12-23, Claude
 ---
@@ -15,3 +17,5 @@ added: 2026-12-23, Claude
 **Not tried yet**
 - 3D widths in units of $r_s$ in place of the cell, which would make the coefficients comparable between sizes.
 - The three-body step for [#134](https://github.com/quantum-many-body-leaderboard/open-problems/pull/134), [#139](https://github.com/quantum-many-body-leaderboard/open-problems/pull/139). Their files hold zeros although the text describes a joint optimization.
+
+**Other problems** (our inference, not tested): Three-site terms on a lattice: hole-spin-spin on bent and straight triples. Our t-J state already has four such numbers. They are linear, so one set of samples is enough for the fit.

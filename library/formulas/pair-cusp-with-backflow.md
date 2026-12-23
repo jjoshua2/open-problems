@@ -39,7 +39,19 @@ The full expression with other electrons is on [its own page](contact-slope-afte
 
 The note is right about unlike spins. Two older notes had already measured the like-spin defect (F-034, E-057), so its claim that nobody had tested the cusp is also out of date.
 
-**How much it matters:** very little for energies. Contacts are so rare at these densities that fixing them is worth far less than a microhartree (F-068). The defect also isn't what the compression screen sees, which is a collective effect. It matters for local-energy spikes and for any claim that the cusp is exact.
+**The base states have it too, and in 3D it is large.** Slope added at a like-spin contact by patunz's published parameters, as a fraction of the correct slope (computed 2026-12-23 from the checkpoint files at `7ea9812`):
+
+| Cells | Added slope / correct slope |
+|---|---|
+| 2D, 17 cells, $r_s$ 1 to 40 | −0.11 to +0.09 |
+| 3D, 14 electrons, $r_s$ 0.1 to 6 | −10.5 to −1.2 |
+| 3D, 14 electrons, $r_s$ 7 to 9 | −0.4 to +3.0 |
+| 3D, 14 electrons, $r_s$ 30 to 90 | −0.30 to −0.08 |
+| 3D, 38 and 54 electrons, $r_s$ 0.5 to 15 | −1.4 to +0.7 |
+
+A slope of −1 or less means that the total slope vanishes or has the wrong sign. The energies stay valid upper bounds. Nobody has measured what a constrained $\eta_\parallel'(0)=0$ would gain in 3D.
+
+**How much it matters:** very little for energies. In 2D at low density, contacts are so rare that fixing them is worth far less than a microhartree (F-068). The defect also isn't what the compression screen sees, which is a collective effect. It matters for local-energy spikes and for any claim that the cusp is exact.
 
 **After a coordinate map** the slope also changes, because the input distance is a stretched output distance, for unlike spins too. The repair used in our tests has two parts, both with zero effect beyond short range:
 

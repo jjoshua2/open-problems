@@ -7,6 +7,8 @@ status: derived
 checked_how: Claude 2026-12-23: the six basis functions of the submitted code equal a brute-force two-step enumeration (6513 and 6050 paths) on two random 8x8 configurations to all printed digits. The fitted weights were not refitted
 code: tj-krylov-basis-state
 experiments: E-134, F-134
+carries_to: Hubbard, J1J2
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -29,3 +31,5 @@ $$
 **Watch out for:** a list of active bonds must hold all 128. A limit of 96 once biased the readout by 0.011 per site (F-134).
 
 **In the code:** [basis functions](https://github.com/jjoshua2/open-problems/blob/09732d60792116713ba4cded99a28e094fc68d07/research/tj-basis/submission-basis/state.py#L356-L371).
+
+**Other problems** (our inference, not tested): split the Hamiltonian into its natural parts: hopping and double occupancy, or J1 and J2 bonds.

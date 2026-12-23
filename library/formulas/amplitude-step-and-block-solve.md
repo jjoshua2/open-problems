@@ -7,6 +7,8 @@ status: derived
 checked_how: Ritz step, slope and curvature along a gated path, mixed node and amplitude block and block elimination on 1D and random-matrix toys tested numerically by Claude, 2026-12-23
 code: amplitude-and-node-optimizers
 experiments: E-149, E-116, E-152, E-157, V-083, E-150, E-151, F-138, F-139, F-140, F-111, V-105
+carries_to: Hubbard, tJ, J1J2
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -36,3 +38,5 @@ The full linear method, and where our joint step departs from it, is in [linear-
 **Alternating or joint?** Alternating sweeps converge to the joint answer at the rate of the largest eigenvalue $\rho$ of $G^{-1}C^TM^{-1}C$. The joint solve multiplies the noise in that direction by $1/(1-\rho)$, and $\rho$ was 0.82 to 0.98 on our fluids. In direct tests joint was not better on fluids and slightly better on one crystal (E-152). Default: alternate, or cap $\rho$ at 0.85 and solve directly (E-157). Adding energy-weighted curvature or a full generalized eigenproblem gave nothing measurable (F-138, F-139).
 
 **In the code:** scalar path [lowq/coeff.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/lowq/coeff.py#L24-L50), joint step [joint/coupled.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/joint/coupled.py#L12-L56), capped sweeps [cycles/iterate.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/cycles/iterate.py), shrinkage [spectra/canonical.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/spectra/canonical.py).
+
+**Other problems** (our inference, not tested): replace the kinetic matrix by the covariance matrix of the log derivatives.

@@ -7,6 +7,8 @@ status: checked
 checked_how: 2026-12-23 Claude. Rederived, then compared line by line with joint/bridge2.py. Overlap, off-diagonal energy, second energy and norm ratio agree with exact sums in a 40-state toy problem with sign changes, to 1e-15.
 code:
 experiments: E-153, E-152
+carries_to: Hubbard, tJ, J1J2, HEG3D
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -40,3 +42,5 @@ $$
 **Why use it:** it gives a fair comparison of two trial states without trusting either sample set alone, and shows whether mixing them is worth a second evaluation. In E-153 an equal mix helped in some cases and lost in others, so t should be checked.
 
 **In the code:** [bridge2.py lines 3 to 24](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/joint/bridge2.py#L3-L24). It solves for c again in every leave-one-chain-out replicate, which matters for the error bar. It subtracts a constant from the energies first to avoid rounding loss.
+
+**Other problems** (our inference, not tested): model-independent, and useful for stripe states of different period whose samples hardly overlap.

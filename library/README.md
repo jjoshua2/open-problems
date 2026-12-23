@@ -9,13 +9,14 @@ What the experiments in this index stand on. One file per entry, so several agen
 | [code/](code/) | reusable piece of code, ours or someone else's: what it does, branch, path, commit, licence, tests |
 | [ideas/](ideas/) | idea of our own: the formula and code behind it, and links to every experiment that tried it |
 
-[INDEX.md](INDEX.md) lists every entry on one page.
+[INDEX.md](INDEX.md) lists every entry on one page. [PR-TEXT-FIXES.md](PR-TEXT-FIXES.md) lists pull request texts that disagree with their code or paper. [LEADERBOARD.md](LEADERBOARD.md) lists who holds the best values on the official open problems, with paper and code.
 
 ## Look something up
 
 ```bash
 python3 library/lib.py find backflow          # every entry that has all your words
 python3 library/lib.py find --kind formula cusp
+python3 library/lib.py find --to Hubbard      # ideas and formulas from elsewhere that could help on Hubbard
 ```
 
 Or open [INDEX.md](INDEX.md) and search the page.
@@ -28,7 +29,7 @@ Or open [INDEX.md](INDEX.md) and search the page.
 4. Run `python3 library/lib.py check`, then `python3 library/lib.py index`.
 5. Commit and push as in the [main README](../README.md#working-on-something).
 
-If `INDEX.md` conflicts when you pull, don't merge it by hand. Finish the rebase with either version and run step 4 again.
+`INDEX.md` is generated, so never merge it by hand. Git merges it line by line (see `.gitattributes`), so just run step 4 again after a pull.
 
 To correct an entry, edit it and add a dated line under **Changes** at its end.
 
@@ -37,6 +38,7 @@ To correct an entry, edit it and add a dated line under **Changes** at its end.
 - **Open the source first.** `read:` on a paper says how much of it was opened. If you only have it from someone's notes, write `read: not opened`.
 - **Say how a formula was checked.** `checked` means compared with its source *and* its code. `derived` means we worked it out and tested it numerically. `mismatch` means the paper, the note or the code disagree: say where. Everything else is `unchecked`.
 - **Mark ours as ours.** `origin: ours` for our derivations and fits, `paper` for one that is published, `standard` for textbook results.
+- **Think across problems.** `carries_to:` names other models an idea or formula could help on, and `carry_tried:` says whether anyone has. A carry-over without a run behind it is a guess: write "our inference". When you try one, change `carry_tried` and link the experiment.
 - **An empirical fit is not a law.** Say which cells, densities and sizes it was fitted on.
 - **Your own words, and a link.** Don't copy a paper's text, tables or PDF here: this repository is public.
 - **Link to other people's code, don't copy it.** Name the author and the licence. If there is no licence file, say so, because then it can't be reused without asking.

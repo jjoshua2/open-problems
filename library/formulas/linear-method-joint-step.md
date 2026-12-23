@@ -7,6 +7,8 @@ status: checked
 checked_how: 2026-12-23 Claude. Compared Toulouse-Umrigar Eqs. 28, 53, 54 with joint/coupled.py; matrix elements, eigenvalue form and block elimination agree with exact sums in a 40-state toy problem to 1e-14. Two deliberate differences are listed below.
 code:
 experiments: E-152, E-153, E-150, E-151, F-139
+carries_to: Hubbard, tJ, J1J2
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -51,3 +53,5 @@ $\xi=1$ leaves the step alone, $\xi=0$ is the most cautious and $\xi=1/2$ is the
 These cost precision, not correctness. They are worth trying before more damping, because E-152 lost energy on fresh chains where the forecast was a clear gain.
 
 **Watch out for:** for parameters that move the nodes, $\delta O$ and $E_L$ both grow like one over the distance to the node. Their product under $\psi^2$ sampling has tails like $x^{-5/2}$ and **no finite variance**. See [guided-sampling-variance](guided-sampling-variance.md).
+
+**Other problems** (our inference, not tested): the same matrices exist for any trial state with cheap log derivatives.

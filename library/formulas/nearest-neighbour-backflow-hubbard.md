@@ -1,12 +1,14 @@
 ---
 title: Nearest-neighbour backflow for a Hubbard determinant
 origin: paper
-source: wu-varbench-2024, marino-becca-tocchio-2022
+source: wu-2024, marino-becca-tocchio-2022
 models: Hubbard
 status: unchecked
 checked_how: read from the JAX code of PR #30 by Claude, 2026-12-23; not compared with the papers' equations
 code: alkaplan-hubbard-6x48
 experiments: Q-10
+carries_to: tJ
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -19,3 +21,5 @@ $$
 **Holds when:** it is an ansatz, so any parameters give an upper bound. In the published 6x48 state b1, b2 and b3 differ between the long and the short direction. PR #30 frees them per site and neighbour.
 
 **In the code:** [`make_logpsi` in sjb.py](https://github.com/alkaplan/qmbl-hubbard-6x48/blob/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/stripes/sjb.py).
+
+**Other problems** (our inference, not tested): with double occupancy removed only the hole-spin channels remain.

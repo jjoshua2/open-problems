@@ -7,6 +7,8 @@ status: checked
 checked_how: bridge gain and its zero-mean control exact on a 1D toy with nodes in different places; jackknife error within 3 percent of the true spread over 3000 synthetic sets of 20 chains; tested numerically by Claude, 2026-12-23; code factor sqrt(B-1) times the population spread confirmed
 code: paired-bridge-estimators, heg-cpu-sampler
 experiments: E-005, V-089, V-002, E-153, V-105, E-116
+carries_to: Hubbard, tJ, J1J2, HEG3D
+carry_tried: no
 added: 2026-12-23, Claude
 ---
 
@@ -35,3 +37,5 @@ Overlaps, off-diagonal energies and mixtures from the same bridge are in [two-tr
 **Forward and reverse.** Forward reweights samples of the old state, reverse samples the new state and reweights back. They use different banks, so their mean has SE $\tfrac12\sqrt{s_1^2+s_2^2}$. Forward, reverse and direct from the same two banks are not three measurements. The last line above has mean zero by Hermiticity, so it can be added as a control.
 
 **In the code:** single bank [theory.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/theory.py#L81-L90), bridge [joint/bridge2.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/joint/bridge2.py#L3-L24) and [winding/bridge_r.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/winding/bridge_r.py#L4-L28), which also handles guide weights.
+
+**Other problems** (our inference, not tested): model-independent: it only needs saved configurations and both log amplitudes.

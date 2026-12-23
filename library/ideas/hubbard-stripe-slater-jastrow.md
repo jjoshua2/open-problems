@@ -4,6 +4,8 @@ state: open
 models: Hubbard
 formulas: stripe-period-and-filling, gutzwiller-doublon-holon-jastrow, determinant-hop-ratio-and-rank-one-update, hubbard-hamiltonian-convention
 code: hubbard-stripe-host-state
+carries_to: tJ, HEG2D
+carry_tried: partly
 experiments: E-130, V-102, E-132
 added: 2026-12-23, Claude
 ---
@@ -11,6 +13,8 @@ added: 2026-12-23, Claude
 **The idea:** give the state the charge and spin pattern that every good method finds, from mean-field stripe orbitals, and let Gutzwiller, long-range Jastrow and doublon-holon factors do the rest.
 
 **Where it stands:** far below the sign-free foothold and above the projected AFQMC values. The only verifier run failed: its energy was still rising when it ended, so the quoted number is probably too low. The stripe is filled, charge period 12. Q-08 is rewriting the sampler on branch `claude-q08-hubbard-8x48-20261223`: check that claim first.
+
+**Other problems** (partly tested, the rest is our inference): T-J already has stripe pairing channels in our state. For the electron gas the matching trial is a determinant with a built-in spin wave. Our states near melting have one, so a spin peak there is no evidence of order (O-03).
 
 **Not tried yet:**
 
