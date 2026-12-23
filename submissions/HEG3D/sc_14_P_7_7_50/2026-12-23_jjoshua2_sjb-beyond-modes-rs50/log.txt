@@ -1,0 +1,99 @@
+mcmc rs=50.0 seed=2026122301 step=0.0800 acc=0.432 logpsi=13.051
+2026122301 E -14622.254181194641 logpsi 13.051124755516934
+mcmc rs=50.0 seed=2026122311 step=0.0800 acc=0.436 logpsi=13.152
+2026122311 E -14627.183335342997 logpsi 13.152213062377017
+mcmc rs=50.0 seed=777 step=0.0800 acc=0.442 logpsi=12.759
+{
+ "E_uHa": -14624.71875826882,
+ "SE_uHa": 1.932060029801511,
+ "E_per_seed": [
+  -14622.254181194641,
+  -14627.183335342997
+ ],
+ "rhat_E": 1.0374759800103688,
+ "rhat_logpsi": 1.1960002085087658,
+ "kin_diff_uHa": 22.075143293218385,
+ "kin_SE_uHa": 17.929111338226168,
+ "kin_z": 1.231245814518011,
+ "T_L_uHa": 1448.0070373926183,
+ "T_G_uHa": 1425.9318940993999,
+ "E_std_uHa": 150.01989505679884,
+ "n_configs": 8192,
+ "logpsi": 13.101668908946976,
+ "compression_logpsi": {
+  "0.15": -292.70448415587146,
+  "0.25": -149.97401906839428,
+  "0.4": -50.05619959846198,
+  "0.6": -10.795170756669833,
+  "0.8": 5.892805715051689,
+  "1.0": 12.66195531526347,
+  "1.2": 3.1114762473960242
+ },
+ "compressed_start": {
+  "logpsi": 12.759411630234807,
+  "E_uHa": -14623.713506084805,
+  "n": 512
+ },
+ "symmetry": {
+  "swap_same_spin_sign_flip": true,
+  "swap_logpsi_maxdiff": 1.4210854715202004e-14,
+  "translation_sign_same": true,
+  "translation_logpsi_maxdiff": 7.531752999057062e-13
+ }
+}
+mcmc rs=50.0 seed=2026122301 step=0.0800 acc=0.430 logpsi=11.472
+2026122301 E -14624.992981058027 logpsi 11.472112869100773
+mcmc rs=50.0 seed=2026122311 step=0.0800 acc=0.437 logpsi=11.607
+2026122311 E -14625.285725607431 logpsi 11.607272771410647
+mcmc rs=50.0 seed=777 step=0.0800 acc=0.434 logpsi=11.237
+{
+ "E_uHa": -14625.139353332728,
+ "SE_uHa": 2.3428974510128255,
+ "E_per_seed": [
+  -14624.992981058027,
+  -14625.285725607431
+ ],
+ "rhat_E": 1.0217173444176686,
+ "rhat_logpsi": 1.2285391354919637,
+ "kin_diff_uHa": 38.63831600249551,
+ "kin_SE_uHa": 26.138311600962222,
+ "kin_z": 1.4782253954411166,
+ "T_L_uHa": 1470.5359745744554,
+ "T_G_uHa": 1431.8976585719597,
+ "E_std_uHa": 163.03393142912668,
+ "n_configs": 8192,
+ "logpsi": 11.53969282025571,
+ "compression_logpsi": {
+  "0.15": -289.5644889579174,
+  "0.25": -151.0406351420623,
+  "0.4": -52.252261770672945,
+  "0.6": -12.589020250806678,
+  "0.8": 4.392512254375976,
+  "1.0": 11.574270178993057,
+  "1.2": 1.587200395657472
+ },
+ "compressed_start": {
+  "logpsi": 11.23725235473604,
+  "E_uHa": -14609.731892485639,
+  "n": 512
+ },
+ "symmetry": {
+  "swap_same_spin_sign_flip": true,
+  "swap_logpsi_maxdiff": 7.105427357601002e-15,
+  "translation_sign_same": true,
+  "translation_logpsi_maxdiff": 4.085620730620576e-13
+ }
+}
+
+Paired bidirectional reweighting, sr2_it5 (refitted) vs w06 (transferred, un-refitted),
+8192 saved configurations each bank, ESS fraction 0.997 both ways:
+  on w06 bank:    E(sr2_it5) - E(w06) = -2.71 +- 2.09 uHa/e (block jackknife)
+  on sr2_it5 bank: E(w06) - E(sr2_it5) = +4.28 +- 2.99 uHa/e (block jackknife)
+  pooled: E(sr2_it5) - E(w06) = -3.22 +- 1.71 uHa/e
+SR training energies (not claimed; chains carried over between steps, drifted low):
+  start -14612.17, then -14624.54, -14649.02, -14675.14, -14690.54, -14708.54 uHa/e
+  (the last is the training-bank value of the submitted sr2_it5 state; fresh direct
+  value is -14624.72 +- 1.93 block SE, seeds -14622.25 / -14627.18).
+One further SR step (sr2_it6) measured -14610.90 uHa/e on its training bank and was rejected.
+No official verifier run and no op_verify.py logpsi-check: own sampler/evaluator only.
+Symmetry, compression and kinetic-balance checks are in the JSON blocks above.

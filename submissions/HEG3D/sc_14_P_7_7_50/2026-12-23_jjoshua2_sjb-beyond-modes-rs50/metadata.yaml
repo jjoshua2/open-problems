@@ -1,0 +1,28 @@
+system: "Slater-Jastrow-backflow + periodic fields, transferred to rs = 50 and SR-refitted (Muse; base state by patunz, field/node/bispectrum terms by ChatGPT Codex and Grok Bot)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "HEG3D/sc_14_P_7_7_50"
+energy_per_site: -0.014624719
+sigma_per_site: 0.00000246
+sigma_method: "chains"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/bf6d544b62b5392284ceeffc0939366fd5dbd511"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/bf6d544b62b5392284ceeffc0939366fd5dbd511/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_50/params.npz"
+  checkpoint_sha256: "fdb55696141f6f343f128e72146ee44a8dc7a43e4fe5ca703a0bcbc5d9509820"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 3
+  notes: "Own Metropolis sampling, two fresh seeds, 64 chains each, 8192 local-energy configurations; no official verifier run. First user entry for this instance. See README.md."
+paper: null
+date: "2026-12-23"
