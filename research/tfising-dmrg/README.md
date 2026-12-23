@@ -10,3 +10,5 @@ Check: 4x4 at h = 3 gives -50.1866238827 in double precision (exact: -50.1866238
 
     python z2ising.py 11 2.9 64:1e-3,128:1e-4,256:1e-5,256:0,512:1e-6,512:0,512:0,768:0,768:0 runs/11_2.9
     QMBL_VERIFIER=/path/to/verifier python export_z2.py runs/11_2.9 square_121_O_2.9.json state.h5
+
+`export_z2.py --loss 1e-10` rounds every row of a tensor according to its weight in the state (allowed infidelity per site), which brings a bond-768 file for 11x11 from 261 MB to under 100 MB and moves the energy by less than 1e-6 in the total. `entries11.py` writes the entry folders from the verifier's output, `extrap.py` estimates the 21x21 energies from 7x7 to 12x12, and `vmc.py` is an untested sampled state.
