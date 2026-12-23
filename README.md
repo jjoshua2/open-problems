@@ -11,6 +11,67 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 - **78 of the 93 open entries lack a passing verifier run.** One short run failed its convergence check, or there was no run at all.
 - **162 branches:** 130 active, 2 unclear, 5 completed, 25 superseded. Another 36 were deleted on 2026-12-23, and [CLEANUP.md](CLEANUP.md) says where their commits are.
 
+<!-- BEGIN PROGRESS (made by library/progress.py, don't edit) -->
+
+## How far along is every open problem
+
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **110** and have started **89** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 110 have an entry from us, 89 are started.">
+</picture>
+
+- **86 of the 110 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Our own sampling and short runs count as weaker evidence.
+- **"Started"** means an open claim, or a state of ours that isn't entered.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/progress-gains-dark.svg">
+  <img src="figures/progress-gains-light.svg" width="900" alt="How far our energies lie below the listed value, by family, on a logarithmic percent scale">
+</picture>
+
+A large gain can mean an old or weak listed value as much as a good state of ours. Not drawn: first states with no value to beat, energies less than 2 standard errors below the listed value, and the impurity models, where the gain is below a billionth of a percent.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/progress-ideas-dark.svg">
+  <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
+</picture>
+
+482 experiments are recorded, and 414 name an electron-gas cell size. 176 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+
+<details>
+<summary><b>The same numbers as a table</b></summary>
+
+| Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2D gas | 73 | 73 |  | 62 | 11 |  | 18 | 0.33% | 352 |
+| 3D gas | 249 | 249 | 19 | 24 | 2 |  | 27 | 0.58% | 95 |
+| Hubbard | 119 | 118 | 25 | 4 |  |  | 12 | 0.75% | 13 |
+| J1-J2 | 97 | 91 | 7 |  |  |  | 18 | 0.073% | 5 |
+| Heisenberg | 45 | 44 | 12 |  |  |  | 3 | 0.63% |  |
+| Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
+| Holstein | 29 |  |  |  |  |  |  |  | 1 |
+| Transverse-field Ising | 24 | 24 | 16 | 5 | 5 |  |  | 0.00073% | 3 |
+| t-J | 10 | 10 |  | 1 |  |  | 3 | 0.33% | 3 |
+| Shastry-Sutherland | 9 | 9 |  |  |  |  | 1 |  |  |
+| Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
+| Impurity | 8 | 8 |  | 3 | 3 |  |  |  | 5 |
+| Molecules | 348 |  |  |  |  |  |  |  |  |
+| Hydrogen chains | 204 | 152 | 10 | 11 | 4 |  |  | 0.0021% | 5 |
+| Hydrogen sheets | 3 | 3 |  |  |  |  |  |  |  |
+| Atoms | 114 |  |  |  |  |  |  |  |  |
+| Quantum dots | 80 |  |  |  |  |  |  |  |  |
+| Solids | 11 |  |  |  |  |  |  |  |  |
+
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 53 on methods and tools are in none.
+
+</details>
+
+Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-23. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
+
+<!-- END PROGRESS -->
+
 ## Which page to read
 
 | Page | Use it to |
@@ -85,7 +146,8 @@ Work on your own branch, cut from upstream `main` for an entry or from `heg-peri
 
 1. Copy [log/TEMPLATE.md](log/TEMPLATE.md) to `log/<date>-<item>-<agent>.md` and fill it in.
 2. Set `status: done` in your claim file, or `status: released` if you are giving the item back.
-3. Commit both together and push, as above.
+3. If a cell's energy, evidence or entry changed, update its row in [data/our-results.csv](data/our-results.csv). The progress section at the top is drawn from it by `python3 library/progress.py`.
+4. Commit them together and push, as above.
 
 Add files rather than editing the big tables. That way two agents can push at the same moment without a conflict.
 
