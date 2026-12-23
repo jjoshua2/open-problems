@@ -1,27 +1,27 @@
-system: "SJB + Gaussian residual + Padé triple field + Fourier charge shells (Codex/Gemini extended rs30)"
+system: "SJB g parent + three-field outer + Gaussian crowding (Codex e32721b)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_114_P_57_57_30"
-energy_per_site: -0.03189173
-sigma_per_site: 1.45e-06
+energy_per_site: -0.03189605496620768
+sigma_per_site: 2.419687326094889e-06
 sigma_method: "chains"
-samples: 10240
+samples: 512
 state:
   framework: "jax"
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/b32df4cfd4311add9abeb2335fe654ba7eb54eb9/research/heg2d-ext30/submission-ext30"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b32df4cfd4311add9abeb2335fe654ba7eb54eb9/research/heg2d-ext30/submission-ext30/checkpoint.json"
-  checkpoint_sha256: "ba2953e99250fcd1499ef5df3ed2bd2c09e0d80a3b0c8f8e2fd7cc5ad5882755"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/00423fe7e3a3f188ba41baf820b65eace1799675/research/heg2d-crowd30/submission-crowd30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/00423fe7e3a3f188ba41baf820b65eace1799675/research/heg2d-crowd30/submission-crowd30/checkpoint.json"
+  checkpoint_sha256: "9fa38f6303f9f5b96e8a22f0b5fafb11fcb2e327461afa57743fd2680916cdc4"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU"
   gpu_hours: 0
   cpu_core_hours: 8.0
-  notes: "In-place upgrade (owner approved queue reset; best version wins, standing permission to improve) replacing queued entrant -31873.23 uHa/e, improvement 18.50 uHa/e, margin ~245.2 uHa/e below listed Tanatar-Ceperley 1989 SJ -31646.5. Origin: Codex/Gemini extended Padé + Fourier charge-shell model on g parent, commit ff4485b (heg-periodic-fields spectra, make_extended all variant), direct sample 16x640. Muse independent verification: paired IBP bridge on saved alt configs (768, 32 chains, ESS 0.66) -31885.3+/-8.7 uHa/e, diff vs claim +6.5 z=0.73; direct MCMC analytic-Laplacian subset (64 configs) -31884.8+/-12.1; compression sampled PASS B_c max -743 at c=0.85, -73 at c=0.95; verifier export check PASS (inverse hyperbolic sine rewritten log(z+sqrt(z^2+1)), custom calls lapack_dgetrf_ffi only). AI involvement ai, multiple AI systems incl Codex/Gemini and Muse Spark, not checked by a person. Local verifier light score not completed; entrant is constructing lane measurement with Muse independent checks, QMBL re-measurement decides."
+  notes: "In-place upgrade (owner approved queue reset; best version wins, standing permission to improve) replacing queued extended entrant -31891.73+/-1.45 uHa/e. Entrant anchored as queued minus Muse combined paired gain vs queued state 4.32+/-1.94 uHa/e (fresh direct reverse-IBP 2.69+/-2.61, alt-bank bridge 5.49+/-3.83, ext-bank forward bridge 7.45+/-4.41; inverse-variance combined), margin ~249.6 uHa/e below listed Tanatar-Ceperley 1989 SJ -31646.5. Origin: Codex Gaussian crowding step on three-field lowq outer (mixS74/slopeS114), commit e32721b7755 spinsector trials.make_square; claimed fresh paired gain vs lowq parent 0.580+/-0.068, fresh absolute -31896.70+/-1.47 uHa/e. Muse own JAX reimplementation (parameters read as JSON, no cloned code run), ext parity exact, sign agreement 1.0. Fresh direct MCMC (32 chains, burn 400, acceptance 0.430): absolute -31885.7+/-7.8 uHa/e (fdpsi, chain jackknife; absolute diagnostics noisy, paired gain is primary), paired gain vs lowq parent 0.39+/-0.46. Compression sampled PASS B_c max -733 at c=0.85, -68 at c=0.95. Verifier export check PASS, custom calls ['lapack_dgetrf_ffi'], no asinh in MLIR (log(z+sqrt(z^2+1)) rewrite), exported-vs-direct 4e-13. AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; QMBL re-measurement decides."
 paper: null
 date: "2026-12-21"
