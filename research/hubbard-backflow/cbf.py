@@ -10,14 +10,15 @@ class Pars(ctypes.Structure):
 
 def lab(n, maps): return tbf.signed(n, [(m, np.ones(n)) for m in maps])[::2]
 def classes(g, freeze=()):
-    """class maps with running offsets. Every table is shared by all sites and both spins; reflections tie its entries."""
+    """class maps with running offsets. Every table is shared by all sites and both spins; reflections tie its entries.
+    freeze: names of tables held fixed; "fm1" lets the spin mixing depend on the state of its own site only, "star" does the same for the field and holds ja"""
     old = tbf.classes(g, freeze=("B", "h0")); L = g.L; r = np.ravel_multi_index; out = {}; n = 0; sizes = []
     def add(name, l, m, sg=None):
         nonlocal n
         if name in freeze: out[name] = np.full(l.shape, -1, np.int32); return
         out[name] = np.where(l >= 0, l + n, -1).astype(np.int32).copy(); sizes.append(np.bincount(l[l >= 0], minlength=m)); out["r" + name] = (n, n + m); n += m
     d = pbf.disp(g.lx, g.ly, g.rb); ix = {k: i for i, k in enumerate(d)}; add("b", *lab(g.KB, [np.array([ix[(-a % g.lx, b)] for a, b in d]), np.array([ix[(a, -b % g.ly)] for a, b in d])]))
-    add("f0", *((np.arange(1024) & 3, 4) if "star" in freeze else lab(1024, REF))); add("fm", *lab(1024, REF)); a = np.indices((4, 4, 4)); pd = np.array([[1, 0, 2, 3], [0, 1, 3, 2]]); add("hop", *lab(64, [r((q[a[0]], a[1], a[2]), (4, 4, 4)).ravel() for q in pd])); out["hop"] = out["hop"].reshape(4, 4, 4)
+    add("f0", *((np.arange(1024) & 3, 4) if "star" in freeze else lab(1024, REF))); add("fm", *((np.arange(1024) & 3, 4) if "fm1" in freeze else lab(1024, REF))); a = np.indices((4, 4, 4)); pd = np.array([[1, 0, 2, 3], [0, 1, 3, 2]]); add("hop", *lab(64, [r((q[a[0]], a[1], a[2]), (4, 4, 4)).ravel() for q in pd])); out["hop"] = out["hop"].reshape(4, 4, 4)
     a = np.indices((5, 2, 4)); ps = np.array([[0, 2, 1, 3, 4], [0, 1, 2, 4, 3]]); l, m = lab(40, [r((q[a[0]], a[1], a[2]), (5, 2, 4)).ravel() for q in ps]); l = l.reshape(5, 2, 4).copy(); l[:, 0, 0] = -1; l[0][:, [0, 2]] = -1; u, i = np.unique(l, return_inverse=True); add("kap", i.reshape(5, 2, 4) - 1, len(u) - 1)   # reference: single electron onto an empty site
     if "star" in freeze: freeze = tuple(freeze) + ("ja",)       # "star": field read off the site alone, no table factor in the amplitude
     add("ja", *lab(1024, REF + [SWP]))

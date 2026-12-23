@@ -33,3 +33,9 @@ States in `states/` (energies per site at U = 8, 1/8 holes, our own sampling, ra
 | `w16x32.npz` | 16x32, orbitals fitted roughly, untrained | -0.749601 ± 0.000475 (320 samples; listed -0.7507) |
 
 `h_par.pkl` holds the fitted one-body parameters behind `w16x32.npz`.
+
+## Other couplings (X-hubbard-terms-and-coupling)
+
+`cbf.State` takes a diagonal hop `t2` that enters H as `-t2`, like the verifier's. `job.sh` trains and measures one state, `ablate.sh` and `drop.py` switch terms off, `rule.py` compares or interpolates two states,
+`stripes.py` changes the stripe period, `tcells.sh` makes the 6x48 cells at U = 12 with a diagonal hop from the 6x16 states `U12`, `T+25` and `T-25` in `states/coupling/`.
+All raw lines are in `states/coupling/measurements.txt`; the packages for the verifier are in `entry/u12/`.
