@@ -15,7 +15,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **110** and have started **89** more. **0 of our entries have been officially measured**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **110** and have started **89** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
