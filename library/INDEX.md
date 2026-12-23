@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-84 papers and other teams' entries, 112 formulas, 87 pieces of code, 58 ideas.
+84 papers and other teams' entries, 113 formulas, 87 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -43,6 +43,7 @@ How to add an entry: [README.md](README.md).
 | [Constraining backflow coefficients for zero like-spin contact slope](formulas/constrained-backflow-contact-slope.md) | ours | derived | HEG3D, HEG2D | N-08, F-068, F-097 |
 | [Error of the electron contact slope caused by backflow and a coordinate map](formulas/contact-slope-after-flow.md) | ours | derived | HEG2D | E-065, E-066, F-068 |
 | [Carry the motion and amplitude costs to a new density from one sample](formulas/cost-ratio-density-transport.md) | ours | derived | HEG2D | E-060, V-061, E-087, E-169, F-077, F-079 |
+| [Crossover form for the motion-amplitude interaction at high density](formulas/crossover-interaction-law.md) | ours | derived | HEG2D | O-13, F-100 |
 | [Cross-width three-electron and bounded four-electron Jastrow features in 2D](formulas/cross-width-and-four-electron-features-2d.md) | ours | checked | HEG2D | V-068, E-092, E-093, E-094 |
 | [Crowding term: several strong neighbors at once](formulas/crowding-term.md) | ours | derived | HEG2D, HEG3D | V-002, E-009, E-105, V-088, F-005, F-006 … |
 | [Low density energy of the electron crystal on finite cells: Madelung, zero point, first anharmonic term](formulas/crystal-energy-expansion.md) | ours | derived | HEG2D, HEG3D | E-120, V-081, F-122 |
