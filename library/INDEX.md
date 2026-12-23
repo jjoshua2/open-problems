@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-84 papers and other teams' entries, 111 formulas, 87 pieces of code, 58 ideas.
+84 papers and other teams' entries, 112 formulas, 87 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -73,6 +73,7 @@ How to add an entry: [README.md](README.md).
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
+| [Why the motion-amplitude interaction barely moves with polarization](formulas/interaction-spin-independence.md) | ours | derived | HEG2D | O-31, F-076, F-077 |
 | [Pair amplitude and displacement cost from one imaginary time](formulas/imaginary-time-displacement-amplitude.md) | ours | derived | HEG2D | E-044, E-045, F-048, F-049, F-050, F-053 … |
 | [Exact first-order flow of a trial state, and the displacement it asks for](formulas/imaginary-time-local-flow.md) | ours | derived | HEG2D | V-047, F-050 |
 | [Carrying a fitted Jastrow to another density with the cusp kept](formulas/jastrow-density-transfer.md) | ours | derived | HEG2D | E-055, E-056, F-064, E-165, E-017 |
