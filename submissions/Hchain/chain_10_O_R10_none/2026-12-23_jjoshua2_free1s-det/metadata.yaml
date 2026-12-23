@@ -1,0 +1,28 @@
+system: "free-atom 1s determinants"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "Hchain/chain_10_O_R10_none"
+energy_per_site: -0.4999977937
+sigma_per_site: 2.137230e-06
+sigma_method: "chains"
+samples: 2179072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain/params/params_chain_10_O_R10_none.npz"
+  checkpoint_sha256: "0af556076556b6885e6f0b66b54d72db98447d6056018823225a783f6504338c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.5
+  notes: "Entrant -0.49999779 +/- 2.14e-06 Ha/atom, margin 17.79 uHa/atom (8.3 sigma entrant SE) below listed variational FermiNet -0.49998(2) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row. Simple free-atom limit state, stated plainly: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). Entrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.50000023 +/- 2.77e-06; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.49999421 +/- 3.36e-06. Pooled sigma 2.14e-06 Ha/atom. Compression: verifier compression gate in log.txt (HEG-style squeeze screen N/A: continuum hydrogen, no periodic cell). AI involvement: ai (Muse Spark, harness Muse), prepared by AI at the account owner's direction, not checked by a person."
+paper: null
+date: "2026-12-23"
