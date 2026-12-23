@@ -115,6 +115,32 @@ The chains are lower by 0.0008(3) per site, so on this cell the doubled pattern 
 
 For bond order the test has no strong success to point to: at honeycomb J2 = 0.3 it picks the published pattern, but the gain is only 0.00020(7). "Quiet" means no small change helps. It can't see a different phase that needs a large rearrangement.
 
+## Result 6: a doubled bond pattern gives lower pyrochlore energies at 192 and 256 sites
+
+The hexagon pattern repeats after 32 sites instead of 4 and lets a quarter of all hexagons carry three strong bonds (published: arXiv 2509.13746). As a starting point for a pair state it beats the crossing chains at 128 sites by 0.0045(5) per site.
+
+**What made the large cells affordable:** fit at 128 sites with only the pairs closer than 0.95 cubic cells, copy those numbers to the larger cell, and continue there. At 256 sites the copied state gives -0.48057(37) with no fitting at all, and a few minutes of fitting bring it to -0.4825(3).
+
+Energies per site, S.S with J = 1, our own sampling (not the leaderboard's verifier). Factor = the local-energy factor of `research/lattice-energy-factor`, t = 0.2.
+
+| Sites | Pair state | With factor | Listed | Difference |
+|---|---|---|---|---|
+| 128 (cubic 2x2x2) | -0.48391(15) | -0.48965(11) | -0.49229 | 0.0026 **higher** |
+| 192 (2x4x6) | -0.49104(24) | -0.49549(7) | -0.4915(2) | 0.0040 lower |
+| 256 (4x4x4) | -0.48258(19) | -0.48782(6) | -0.48558 | 0.0022 lower |
+
+The 192 and 256 rows start from random spin arrangements. Runs from the saved walkers agree: -0.48770(9) and -0.48777(7) at 256.
+
+`wide_order.py` reads the bonds back: strong bonds average -0.58 to -0.60 on one kind of tetrahedron, and 32 of 128, 72 of 288 and 64 of 256 six-site loops carry three of them. The chain state has none.
+
+Cautions:
+
+- The 192-site box is only two cells wide in one direction, so 96 of its 288 loops close around the box. Its lower energy is partly a box effect, not evidence about the infinite lattice.
+- The chain pattern was compared at 128 sites only.
+- With t = 0.25 at 192 sites the running energy drifts upward (-0.4955 to -0.4948 over the run), so walkers may be sticking. Use t = 0.2 or check the drift.
+- The 192-site fit was still falling by about 0.0005 per round when it stopped. The 256-site fit was nearly flat.
+- 432 sites cannot hold the doubled pattern (odd number of cubic cells across). 1024 can, but was not tried.
+
 ## What failed
 
 - **Triangular J1-J2 with pair states (36 sites):** the fitted state is about 9% too high in energy and gives the wrong phase at J2 = 0. The method can't rescue a poor state.
@@ -127,6 +153,6 @@ Known: the bound `w` (Feynman's single-mode approximation), using bound crossing
 
 ## Files
 
-`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
+`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
 
 Build: `g++ -O3 -march=native -fopenmp -shared -fPIC -o libed.so ed.cpp`, and `g++ -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o libsoft.so soft.cpp`.

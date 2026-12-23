@@ -40,15 +40,23 @@ class Box:
         u=[tuple(s.n[t[0]]%2) for t in s.tet]; U=sorted(set(u)); H=[[(U.index(u[s.of[min(d)]]),[k for k,p in enumerate(PAIRS) if tuple(sorted(i%4 for i in d)) in p][0]) for d in h] for h in s.hexagons()]
         T=np.array([[a for a,_ in h] for h in H]); C=np.array([[c for _,c in h] for h in H]); P=np.array(list(itertools.product(range(3),repeat=8))); n=(P[:,T]==C[None]).all(2).sum(1); b=int(n.argmax())
         print(f'{s.N} sites, {len(H)} hexagons, doubled pattern carries {n[b]} with three dimers, one-cell pattern {n[0]}',flush=True); return [int(P[b][U.index(q)]) for q in u]
+def cut(B,cls,R):
+    """drop pairs further apart than R: class -1, which reads the last parameter, a zero that is never updated"""
+    if R>9: return cls,cls.max()+1
+    sh=np.array(list(itertools.product((-1,0,1),repeat=3)))@B.L; r=np.min([np.linalg.norm(B.pos[None]-B.pos[:,None]+v,axis=2) for v in sh],0); far=(r>R)|(r<1e-9); u,c=np.unique(cls[~far],return_inverse=True); out=np.full(cls.shape,-1,np.int32); out[~far]=c; return out,len(u)+1
+def bin_(cls,f,K):
+    k=cls>=0; v=np.bincount(cls[k],f[k],K)/np.maximum(np.bincount(cls[k],minlength=K),1); return v
 def start(B,cls,ch,r):
-    N=B.N; K=cls.max()+1; f=np.zeros((N,N))
+    N=B.N; K=cls.max()+1+(cls.min()<0); f=np.zeros((N,N))
     for i,j in B.b: f[i,j]=f[j,i]=.15
     for t,q in enumerate(B.tet):
         for a,d in PAIRS[ch[t]]: f[q[a],q[d]]=f[q[d],q[a]]=1.
-    return np.bincount(cls.ravel(),f.ravel(),K)/np.bincount(cls.ravel(),minlength=K)+.02*r.standard_normal(K)
+    v=bin_(cls,f,K)+.02*r.standard_normal(K)
+    if cls.min()<0: v[-1]=0
+    return v
 if __name__=='__main__':
-    box,kind,steps,S,maxt=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]),float(sys.argv[5]); B=Box(box); m=1 if kind=='one' else 2; cls,ng=B.classes(m); K=cls.max()+1; r=np.random.default_rng(4); x=None; c=pair.Cell(B.N,B.b,1.,np.zeros((B.N,B.N)))
-    if kind.endswith('.npz'): z=np.load(kind); v=np.bincount(cls.ravel(),z['f'].ravel(),K)/np.bincount(cls.ravel(),minlength=K); x=z['x']; out=kind
+    box,kind,steps,S,maxt=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]),float(sys.argv[5]); B=Box(box); m=1 if kind=='one' else 2; cls,ng=B.classes(m); cls,K=cut(B,cls,float(os.environ.get('RMAX',99))); r=np.random.default_rng(4); x=None; c=pair.Cell(B.N,B.b,1.,np.zeros((B.N,B.N)))
+    if kind.endswith('.npz'): z=np.load(kind); v=bin_(cls,z['f'].astype(float),K); x=z['x']; out=kind
     else: v=start(B,cls,B.pattern() if kind=='hex' else [0]*len(B.tet),r); out=f'pairs/wide_{box}_{kind}.npz'
     if len(sys.argv)>6: out=sys.argv[6]
-    print(box,kind,K,'parameters',ng,'translations',flush=True); v,x,h=opt.optimise(c,cls,v,steps,S,seed=int(time.time())%9973,x=x,log=max(1,steps//4),maxt=maxt); c.f=np.ascontiguousarray(v[cls]); y,o,a,_=c.run(np.concatenate([x]*2),pair.HOST,99,40,60,2,0,mode=0); e=pair.mean_se(o[...,0]); print(out,'host %.5f(%.5f)'%(e[0]/B.N,e[1]/B.N),flush=True); np.savez(out,f=c.f.astype(np.float32),x=x,hist=h,box=box)
+    print(box,kind,K,'parameters',ng,'translations',flush=True); v,x,h=opt.optimise(c,cls,v,steps,S,seed=int(time.time())%9973,x=x,log=15,maxt=maxt,rate=float(os.environ.get('RATE',.05))); c.f=np.ascontiguousarray(v[cls]); y,o,a,_=c.run(np.concatenate([x]*2),pair.HOST,99,40,60,2,0,mode=0); e=pair.mean_se(o[...,0]); print(out,'host %.5f(%.5f)'%(e[0]/B.N,e[1]/B.N),flush=True); np.savez(out,f=c.f.astype(np.float32),x=x,hist=h,box=box)

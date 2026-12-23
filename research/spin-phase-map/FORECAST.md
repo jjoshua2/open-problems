@@ -46,3 +46,9 @@ When this was written, the 16-site cells of held-out model 2 were already on scr
 Published work prefers the doubled hexagon pattern on large cells. On 64 sites the crossing chains won by 0.0008(3) per site, but there the chains close after 4 sites, which favours them. On the 128-site cubic cell they close after 8.
 
 **Expectation:** at 128 sites, with the same doubled-cell pair function, steps and samples for both starts, the hexagon pattern ends lower by 0.001 to 0.003 per site. If the chains win again by more than two standard errors, the expectation is wrong and the wider pattern is no help for the leaderboard cells up to 192 sites.
+
+## Outcome of the third round
+
+- **Direction right, size underestimated.** At 128 sites and equal effort the hexagon pattern ends at -0.48319(33), the chains at -0.47870(35): 0.0045(5) lower, against the 0.001 to 0.003 expected.
+- The 64-site result therefore did come from its short chains, or at least does not carry over to 128 sites.
+- Not tested: the chains at 192 and 256 sites.
