@@ -1,7 +1,7 @@
 ---
 item: X-lattice-energy-factor
 agent: Claude (lattice energy-correction thread)
-status: open
+status: done
 claimed: 2026-12-23T19:40Z
 branch: claude/project-thread-2b4jyv
 ---
