@@ -40,3 +40,9 @@ When this was written, the 16-site cells of held-out model 2 were already on scr
 
 - **Small-cell guess: wrong.** Honeycomb J2 = J3: 0.42 at 32 sites, 0.38 at 72. Square J1-J3: 0.44 at 36 and 64. Neither moves toward the published value.
 - **Wrong-phase test:** both magnets flagged, square J2 = 0.5 quiet. Honeycomb J2 = 0.3 shows a small gain in both channels, so it is not cleanly quiet. Honeycomb J2 = 0.2, still a magnet, was missed.
+
+# Third round (2026-12-23), written before the fits: doubled pyrochlore cell
+
+Published work prefers the doubled hexagon pattern on large cells. On 64 sites the crossing chains won by 0.0008(3) per site, but there the chains close after 4 sites, which favours them. On the 128-site cubic cell they close after 8.
+
+**Expectation:** at 128 sites, with the same doubled-cell pair function, steps and samples for both starts, the hexagon pattern ends lower by 0.001 to 0.003 per site. If the chains win again by more than two standard errors, the expectation is wrong and the wider pattern is no help for the leaderboard cells up to 192 sites.
