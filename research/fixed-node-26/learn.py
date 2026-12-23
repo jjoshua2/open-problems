@@ -1,63 +1,59 @@
-"""Learn log(better factor / present factor) = chi by minimising the exact energy of psi e^chi on fixed samples:
+"""Learn chi = log(better smooth factor / present one) at fixed zeros by minimising the exact energy of psi e^chi on stored samples:
 E = <w (E_L + K |grad chi|^2)> / <w>,  w = e^{2 chi}.  Only first derivatives of chi are needed.
-usage: learn.py class seconds [seed]; classes: pair, charge, three, net1, net2, net3, node"""
-import os, sys, time, numpy as np, jax, jax.numpy as jnp
-B = os.environ.get("BANKS", "/home/user/banks"); kind, secs = sys.argv[1], float(sys.argv[2]); seed = int(sys.argv[3]) if len(sys.argv) > 3 else 0
-z = np.load(B + "/bankA.npz"); x, e, g = z["x"], z["e"], z["g"]; C = len(x); tr = np.arange(C) % 4 != 0
-N = 26; L = np.sqrt(N * np.pi); k = 2 * np.pi / L; K = 5e5 / N / 900
-xt, et, gt = (jnp.asarray(a[tr].reshape(-1, *a.shape[2:])) for a in (x, e, g)); xv, ev, gv = (jnp.asarray(a[~tr]) for a in (x, e, g)); e0 = float(et.mean())
-sp = np.arange(N) < 13; same = jnp.asarray((sp[:, None] == sp), jnp.float32); off = jnp.asarray(1 - np.eye(N), jnp.float32)
-cen = jnp.asarray(np.linspace(.6, 3.6, 11), jnp.float32); wid = .42
-nh = dict(net1=24, net2=24, net3=24, node=24).get(kind, 24); spin = kind != "charge"
+A quarter of the chains is never trained on and gives the reported gain (jackknife over those chains).
+usage: learn.py class seconds [seed] [bank]
+classes: charge (pairs), pair (pairs by spin), three (adds squared one-electron sums), threecharge (same, spin blind), net1..net3 (message passing)"""
+import os, pickle, sys, time
+import jax, jax.numpy as jnp, numpy as np
+B = os.environ.get("BANKS", "/home/user/banks"); kind, secs = sys.argv[1], float(sys.argv[2])
+seed = int(sys.argv[3]) if len(sys.argv) > 3 else 0; bank = sys.argv[4] if len(sys.argv) > 4 else "bankA"
+N = 26; L = np.sqrt(N * np.pi); k = 2 * np.pi / L; K = 5e5 / N / 900; nh = 24; spin = "charge" not in kind
+sp = np.arange(N) < 13; same = (sp[:, None] == sp).astype(np.float32); off = jnp.asarray(1 - np.eye(N), jnp.float32); eye = jnp.eye(N)
+split = jnp.asarray(np.stack([same, 1 - same] if spin else [np.ones_like(same)], -1), jnp.float32); ns = split.shape[-1]
+cen = jnp.asarray(np.linspace(.6, 3.6, 11), jnp.float32); wid = .42; nb = len(cen); layers = dict(charge=0, pair=0).get(kind, int(kind[-1]) if kind.startswith("net") else 1)
 def feats(X):
-    d = X[:, None] - X[None]; v = 1 - jnp.cos(k * d); t = (v * (1 + v / 6 + 2 * v * v / 45)).sum(-1) / k**2; s = jnp.sin(k * d) * (1 + v / 3 + 2 * v * v / 15) / k
-    r = jnp.sqrt(t * 2 + 1e-2 + jnp.eye(N)); rb = jnp.exp(-((r[..., None] - cen) / wid)**2) * off[..., None]
-    return r, s / r[..., None], rb
+    d = X[:, None] - X[None]; v = 1 - jnp.cos(k * d); t = 2 * (v * (1 + v / 6 + 2 * v * v / 45)).sum(-1) / k**2; s = jnp.sin(k * d) * (1 + v / 3 + 2 * v * v / 15) / k
+    r = jnp.sqrt(t + eye); u = s / jnp.sqrt(t + .05 + eye)[..., None]
+    rb = (jnp.exp(-((r[..., None] - cen) / wid)**2)[..., None] * split[:, :, None]).reshape(N, N, -1) * off[..., None]
+    a, b = u[..., 0], u[..., 1]; return rb, jnp.stack([jnp.ones_like(a), a, b, a * a - b * b, 2 * a * b], -1)
 def init(key):
-    ks = jax.random.split(key, 40); i = iter(ks); W = lambda a, b, s=1.: jax.random.normal(next(i), (a, b)) * s / np.sqrt(a)
-    nb = len(cen); p = dict(pair=jnp.zeros((nb, 2)))
-    lay = dict(pair=0, charge=0, three=1, net1=1, net2=2, net3=3, node=2)[kind]
-    for l in range(lay):
-        p[f"r{l}"] = W(2 * nb, nh); p[f"rv{l}"] = W(2 * nb, nh); p[f"rt{l}"] = W(2 * nb, nh)
-        if l: p[f"h{l}"] = W(nh, nh); p[f"hv{l}"] = W(nh, nh)
-        p[f"a{l}"] = W(3 * nh + (nh if l else 0) + (1 if kind == "node" else 0), nh); p[f"b{l}"] = jnp.zeros(nh); p[f"o{l}"] = jnp.zeros((nh, 1)); p[f"q{l}"] = jnp.zeros((3 * nh, 1))
+    it = iter(jax.random.split(key, 40)); W = lambda a, b: jax.random.normal(next(it), (a, b)) / np.sqrt(a); nf = nb * ns; p = dict(pair=jnp.zeros(nf))
+    for l in range(layers):
+        p[f"q{l}"] = jnp.zeros(3 * nh)
+        for m in range(3): p[f"r{l}{m}"] = W(nf, nh)
+        if kind.startswith("net"):
+            if l: p[f"h{l}"] = W(nh, nh)
+            p[f"a{l}"] = W(4 * nh if l else 3 * nh, nh); p[f"b{l}"] = .3 * jax.random.normal(next(it), (nh,)); p[f"o{l}"] = jnp.zeros(nh)
     return p
-def chi(p, X, gs):
-    r, u, rb = feats(X); f2 = jnp.stack([same, 1 - same], -1) if spin else jnp.stack([jnp.ones_like(same), 0 * same], -1)
-    ed = (rb[..., None] * f2[:, :, None]).reshape(N, N, -1)
-    out = .5 * (rb.sum(1)[..., None] * 0).sum() + .5 * ((rb @ p["pair"]) * f2).sum()
-    h = None; l = 0
-    while f"r{l}" in p:
-        m = ed @ p[f"r{l}"]; mv = ed @ p[f"rv{l}"]; mt = ed @ p[f"rt{l}"]
-        if l: m = m * (h @ p[f"h{l}"])[None]; mv = mv * (h @ p[f"hv{l}"])[None]
-        s0 = m.sum(1); v1 = (mv[..., None] * u[:, :, None]).sum(1); T = u[:, :, :, None] * u[:, :, None] - .5 * jnp.eye(2); t2 = (mt[..., None, None] * T[:, :, None]).sum(1)
-        q = jnp.concatenate([s0, (v1**2).sum(-1), (t2**2).sum((-1, -2))], -1)
-        out += (jnp.concatenate([s0**2, q[:, nh:]], -1) @ p[f"q{l}"]).sum()
-        if kind == "three": break
-        inp = [q] + ([h] if l else [])
-        if kind == "node": inp.append(jnp.log1p((gs.reshape(N, 2)**2).sum(-1, keepdims=True)))
-        h = jnp.tanh(jnp.concatenate(inp, -1) @ p[f"a{l}"] + p[f"b{l}"]); out += (h @ p[f"o{l}"]).sum(); l += 1
+def chi(p, X):
+    rb, ang = feats(X); out = .5 * (rb.sum((0, 1)) @ p["pair"]); h = None
+    for l in range(layers):
+        if l == 0: M = jnp.einsum("ijf,ijc->icf", rb, ang); s0, v1, t2 = M[:, 0] @ p["r00"], M[:, 1:3] @ p["r01"], M[:, 3:] @ p["r02"]
+        else:
+            g = h @ p[f"h{l}"]; s0 = jnp.einsum("ijc,jc->ic", rb @ p[f"r{l}0"], g); v1 = jnp.einsum("ijc,ija,jc->iac", rb @ p[f"r{l}1"], ang[..., 1:3], g); t2 = jnp.einsum("ijc,ija,jc->iac", rb @ p[f"r{l}2"], ang[..., 3:], g)
+        q = jnp.concatenate([s0, (v1**2).sum(1), (t2**2).sum(1)], -1); out += (jnp.concatenate([s0**2, q[:, nh:]], -1) @ p[f"q{l}"]).sum()
+        if not kind.startswith("net"): break
+        h = jnp.tanh((q if l == 0 else jnp.concatenate([q, h], -1)) @ p[f"a{l}"] + p[f"b{l}"]); out += (h @ p[f"o{l}"]).sum()
     return out
-def vg(p, X, gs):
-    f = lambda y: chi(p, y.reshape(N, 2), gs); c, d = jax.value_and_grad(f)(X); return c, (d * d).sum()
-bvg = jax.vmap(vg, (None, 0, 0))
-def loss(p, X, E, G):
-    c, q = bvg(p, X, G); w = jax.nn.softmax(2 * c); return (w * (E - e0 + K * q)).sum() + 200 * jnp.maximum(c.std() - .6, 0)**2
-@jax.jit
-def step(p, m, v, i, X, E, G, lr):
-    l, g = jax.value_and_grad(loss)(p, X, E, G); m = jax.tree.map(lambda a, b: .9 * a + .1 * b, m, g); v = jax.tree.map(lambda a, b: .999 * a + .001 * b * b, v, g)
-    p = jax.tree.map(lambda q, a, b: q - lr * (a / (1 - .9**i)) / (jnp.sqrt(b / (1 - .999**i)) + 1e-6), p, m, v); return p, m, v, l
-ej = jax.jit(bvg)
-def test(p):
-    c, q = [], []
-    for a in range(len(xv)): u, t = ej(p, xv[a], gv[a]); c.append(np.asarray(u, float)); q.append(np.asarray(t, float))
-    c, q, E = np.array(c), np.array(q), np.asarray(ev, float); w = np.exp(2 * (c - c.mean())); f = lambda i: (w[i] * (E[i] + K * q[i])).sum() / w[i].sum() - E[i].mean()
-    al = np.arange(len(c)); j = np.array([f(np.delete(al, i)) for i in al]); n = len(al); return f(al), np.sqrt((n - 1) / n * ((j - j.mean())**2).sum()), w.sum()**2 / (w * w).sum() / w.size, c.std()
-p = init(jax.random.PRNGKey(seed)); m = jax.tree.map(jnp.zeros_like, p); v = m; rng = np.random.default_rng(seed); bs = 512; i = 0; t0 = time.time(); mark = secs / 4; lr0 = 3e-3
-P0 = sum(a.size for a in jax.tree.leaves(p)); avg = p
-while time.time() - t0 < secs:
-    j = jnp.asarray(rng.integers(0, len(xt), bs)); i += 1; f = (time.time() - t0) / secs; lr = lr0 * min(1, i / 100) * (1 - f)**1.5
-    p, m, v, l = step(p, m, v, i, xt[j], et[j], gt[j], lr)
-    if time.time() - t0 > mark: print(kind, "params", P0, "step", i, "held-out dE %.2f +- %.2f ESS %.2f sd %.2f" % test(p), flush=True); mark += secs / 4
-print(kind, "FINAL step", i, "held-out dE %.2f +- %.2f ESS %.2f sd %.2f" % test(p), flush=True)
-import pickle; pickle.dump(jax.tree.map(np.asarray, p), open(f"{B}/chi_{kind}_{seed}.pkl", "wb"))
+def vg(p, X): c, d = jax.value_and_grad(chi, 1)(p, X); return c, (d * d).sum()
+bvg = jax.vmap(vg, (None, 0))
+if __name__ == "__main__":
+    z = np.load(f"{B}/{bank}.npz"); x, e = z["x"], z["e"]; tr = np.arange(len(x)) % 4 != 0
+    xt, et = jnp.asarray(x[tr].reshape(-1, N, 2)), jnp.asarray(e[tr].ravel()); xv, ev = x[~tr].reshape(-1, x.shape[1], N, 2), e[~tr].astype(float); e0 = float(et.mean())
+    def loss(p, X, E):
+        c, q = bvg(p, X); w = jax.nn.softmax(2 * c); return (w * (E - e0 + K * q)).sum() + 200 * jnp.maximum(jnp.var(c) - .4, 0)**2
+    @jax.jit
+    def step(p, m, v, i, X, E, lr):
+        l, g = jax.value_and_grad(loss)(p, X, E); m = jax.tree.map(lambda a, b: .9 * a + .1 * b, m, g); v = jax.tree.map(lambda a, b: .999 * a + .001 * b * b, v, g)
+        return jax.tree.map(lambda q, a, b: q - lr * (a / (1 - .9**i)) / (jnp.sqrt(b / (1 - .999**i)) + 1e-6), p, m, v), m, v, l
+    ej = jax.jit(bvg)
+    def test(p, sub=1):
+        o = [ej(p, jnp.asarray(a[::sub])) for a in xv]; c, q = (np.array([np.asarray(a[i], float) for a in o]) for i in (0, 1)); E = ev[:, ::sub]; w = np.exp(2 * (c - c.mean()))
+        f = lambda i: (w[i] * (E[i] + K * q[i])).sum() / w[i].sum() - E[i].mean(); al = np.arange(len(c)); n = len(al); j = np.array([f(np.delete(al, i)) for i in al])
+        return f(al), np.sqrt((n - 1) / n * ((j - j.mean())**2).sum()), w.sum()**2 / (w * w).sum() / w.size, c.std()
+    p = init(jax.random.PRNGKey(seed)); m = v = jax.tree.map(jnp.zeros_like, p); rng = np.random.default_rng(seed); i = 0; lr0 = 1e-2 if layers == 0 else 4e-3
+    j = jnp.zeros(512, int); step(p, m, v, 1, xt[j], et[j], 0.); n = sum(a.size for a in jax.tree.leaves(p)); t0 = time.time(); mark = secs / 2
+    while (f := (time.time() - t0) / secs) < 1:
+        j = jnp.asarray(rng.integers(0, len(xt), 512)); i += 1; p, m, v, l = step(p, m, v, i, xt[j], et[j], lr0 * min(1, i / 50) * (1 - f)); l.block_until_ready()
+        if time.time() - t0 > mark: print(kind, seed, "half way, step", i, "held-out %.2f +- %.2f ESS %.2f sd %.2f" % test(p, 4), flush=True); mark = 1e9
+    print(kind, seed, "params", n, "steps", i, "held-out dE %.2f +- %.2f ESS %.2f sd %.2f" % test(p), flush=True); pickle.dump(jax.tree.map(np.asarray, p), open(f"{B}/chi_{kind}_{seed}.pkl", "wb"))

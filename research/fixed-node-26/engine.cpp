@@ -17,28 +17,31 @@
 #include <random>
 #include <vector>
 using std::vector;
-constexpr int N = 26, U = 13, H = 52;
+#ifndef NE
+#define NE 26
+#endif
+constexpr int N = NE, U = N / 2, H = 2 * N, PAD = (H + 7) / 8 * 8;   // balanced cells with closed shells; -DNE=42 for 42 electrons
 constexpr double pi = M_PI;
 static inline double sq(double x) { return x * x; }
 
-// ---- forward-Laplacian number over all 52 coordinates -------------------------------------------------------
+// ---- forward-Laplacian number over all coordinates -------------------------------------------------------
 struct alignas(64) F {
-  double g[56]; double v, l;
+  double g[PAD]; double v, l;
   F() {}
   F(double a) : v(a), l(0) { std::memset(g, 0, sizeof g); }
 };
 static inline double dot(const double *a, const double *b) {
   double s = 0;
 #pragma omp simd reduction(+ : s)
-  for (int i = 0; i < 56; i++) s += a[i] * b[i];
+  for (int i = 0; i < PAD; i++) s += a[i] * b[i];
   return s;
 }
-static inline F operator+(const F &a, const F &b) { F c; for (int i = 0; i < 56; i++) c.g[i] = a.g[i] + b.g[i]; c.v = a.v + b.v; c.l = a.l + b.l; return c; }
-static inline F operator-(const F &a, const F &b) { F c; for (int i = 0; i < 56; i++) c.g[i] = a.g[i] - b.g[i]; c.v = a.v - b.v; c.l = a.l - b.l; return c; }
-static inline F operator*(const F &a, const F &b) { F c; for (int i = 0; i < 56; i++) c.g[i] = a.g[i] * b.v + a.v * b.g[i]; c.v = a.v * b.v; c.l = a.l * b.v + a.v * b.l + 2 * dot(a.g, b.g); return c; }
-static inline F operator*(double s, const F &a) { F c; for (int i = 0; i < 56; i++) c.g[i] = s * a.g[i]; c.v = s * a.v; c.l = s * a.l; return c; }
-static inline F &operator+=(F &a, const F &b) { for (int i = 0; i < 56; i++) a.g[i] += b.g[i]; a.v += b.v; a.l += b.l; return a; }
-static inline F chain(const F &a, double f, double f1, double f2) { F c; for (int i = 0; i < 56; i++) c.g[i] = f1 * a.g[i]; c.v = f; c.l = f1 * a.l + f2 * dot(a.g, a.g); return c; }
+static inline F operator+(const F &a, const F &b) { F c; for (int i = 0; i < PAD; i++) c.g[i] = a.g[i] + b.g[i]; c.v = a.v + b.v; c.l = a.l + b.l; return c; }
+static inline F operator-(const F &a, const F &b) { F c; for (int i = 0; i < PAD; i++) c.g[i] = a.g[i] - b.g[i]; c.v = a.v - b.v; c.l = a.l - b.l; return c; }
+static inline F operator*(const F &a, const F &b) { F c; for (int i = 0; i < PAD; i++) c.g[i] = a.g[i] * b.v + a.v * b.g[i]; c.v = a.v * b.v; c.l = a.l * b.v + a.v * b.l + 2 * dot(a.g, b.g); return c; }
+static inline F operator*(double s, const F &a) { F c; for (int i = 0; i < PAD; i++) c.g[i] = s * a.g[i]; c.v = s * a.v; c.l = s * a.l; return c; }
+static inline F &operator+=(F &a, const F &b) { for (int i = 0; i < PAD; i++) a.g[i] += b.g[i]; a.v += b.v; a.l += b.l; return a; }
+static inline F chain(const F &a, double f, double f1, double f2) { F c; for (int i = 0; i < PAD; i++) c.g[i] = f1 * a.g[i]; c.v = f; c.l = f1 * a.l + f2 * dot(a.g, a.g); return c; }
 static inline F inv(const F &a) { double r = 1 / a.v; return chain(a, r, -r * r, 2 * r * r * r); }
 static inline F logabs(const F &a) { double r = 1 / a.v; return chain(a, std::log(std::fabs(a.v)), r, -r * r); }
 static inline F Cos(const F &a) { double c = std::cos(a.v), s = std::sin(a.v); return chain(a, c, -s, -c); }
@@ -51,9 +54,9 @@ static inline double Sin(double a) { return std::sin(a); }
 static inline double val(double a) { return a; }
 static inline double val(const F &a) { return a.v; }
 // a += w * b * c without a temporary
-static inline void fma_(F &a, const F &b, const F &c) { for (int i = 0; i < 56; i++) a.g[i] += b.g[i] * c.v + b.v * c.g[i]; a.v += b.v * c.v; a.l += b.l * c.v + b.v * c.l + 2 * dot(b.g, c.g); }
+static inline void fma_(F &a, const F &b, const F &c) { for (int i = 0; i < PAD; i++) a.g[i] += b.g[i] * c.v + b.v * c.g[i]; a.v += b.v * c.v; a.l += b.l * c.v + b.v * c.l + 2 * dot(b.g, c.g); }
 static inline void fma_(double &a, double b, double c) { a += b * c; }
-static inline void fms_(F &a, const F &b, const F &c) { for (int i = 0; i < 56; i++) a.g[i] -= b.g[i] * c.v + b.v * c.g[i]; a.v -= b.v * c.v; a.l -= b.l * c.v + b.v * c.l + 2 * dot(b.g, c.g); }
+static inline void fms_(F &a, const F &b, const F &c) { for (int i = 0; i < PAD; i++) a.g[i] -= b.g[i] * c.v + b.v * c.g[i]; a.v -= b.v * c.v; a.l -= b.l * c.v + b.v * c.l + 2 * dot(b.g, c.g); }
 static inline void fms_(double &a, double b, double c) { a -= b * c; }
 
 // ---- function of one pair vector: value, two slopes, 2D Laplacian -------------------------------------------
@@ -275,7 +278,7 @@ struct Gas {
     if (kind == 2) { T e = exchange(x, y.data(), co, si, wt, M, sg); return J + e; }
     logdet(M, ld, sg); J += ld; J = J + T(-(U - 1) * std::log(2.)); return J;
   }
-  // out: log|psi|, sign, Laplacian of log, |grad|^2, local energy (uHa per electron), potential part; grad[52]
+  // out: log|psi|, sign, Laplacian of log, |grad|^2, local energy (uHa per electron), potential part; grad[H]
   void full(const double *x, double *o, double *g) const {
     F f = eval<F>(x, o[1]); o[0] = f.v; o[2] = f.l; o[3] = dot(f.g, f.g); std::copy(f.g, f.g + H, g);
     o[5] = 1e6 / N * coulomb(x) / rs; o[4] = o[5] - 5e5 / N / (rs * rs) * (o[2] + o[3]);
@@ -367,3 +370,5 @@ void dmc(double rs, const double *b, const double *f, const double *c, int nc, i
   }
 }
 }
+#include "clock.h"
+#include "fields.h"

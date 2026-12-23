@@ -1,0 +1,71 @@
+// The state dressed with its own local energy, read along the path the electrons drift:
+//   log psi' = log psi - sum_k t_k A(x_k),   x_0 = x,  x_{k+1} = x_k + limited 2 K dt grad log psi(x_k),
+//   A = w tanh(q / w),  q = (E_L - m) / (1 + |grad log psi|^2 / c)        (bounded, and fades to zero at the zeros of psi).
+// E_L in uHa per electron, K = 5e5 / (N rs^2) in the same units for positions in rs.  tw = [n, dt, w, m, c, t_0 .. t_{n-1}].
+struct Clock {
+  int n; double dt, w, m, c, t[16], K;
+  Clock(const double *a, double rs) : n(int(a[0])), dt(a[1]), w(a[2]), m(a[3]), c(a[4]), K(5e5 / N / (rs * rs)) { std::copy(a + 5, a + 5 + n, t); }
+  // A(x_k) for all k; o, g are those of the starting point
+  void path(const Gas &G, const double *x, double *A, double *o, double *g) const {
+    double y[H], p[6], d[H]; std::copy(x, x + H, y); G.full(y, o, g); std::copy(o, o + 6, p); std::copy(g, g + H, d);
+    for (int k = 0;; k++) {
+      A[k] = w * std::tanh((p[4] - m) / (1 + p[3] / c) / w); if (k == n - 1) return;
+      for (int i = 0; i < N; i++) { double v = sq(d[2 * i]) + sq(d[2 * i + 1]), f = 4 * K * dt / (1 + std::sqrt(1 + 4 * K * dt * v)); y[2 * i] += f * d[2 * i]; y[2 * i + 1] += f * d[2 * i + 1]; }
+      G.full(y, p, d);
+    }
+  }
+  double chi(const Gas &G, const double *x, double *o, double *g) const { double A[16], s = 0; path(G, x, A, o, g); for (int k = 0; k < n; k++) s -= t[k] * A[k]; return s; }
+};
+// nd random orthonormal directions (all coordinates if nd >= H), scaled so that sums over them are unbiased for sums over all coordinates
+static int frame(int nd, long seed, vector<double> &Z, double &scale) {
+  if (nd <= 0 || nd >= H) { Z.assign(H * H, 0.); for (int i = 0; i < H; i++) Z[i * H + i] = 1; scale = 1; return H; }
+  Z.resize(nd * H); std::mt19937_64 r(seed * 1000003L + 17); std::normal_distribution<> nn;
+  for (int a = 0; a < nd; a++) { double *z = &Z[a * H]; for (int i = 0; i < H; i++) z[i] = nn(r);
+    for (int rep = 0; rep < 2; rep++) for (int b = 0; b < a; b++) { double p = 0; for (int i = 0; i < H; i++) p += z[i] * Z[b * H + i]; for (int i = 0; i < H; i++) z[i] -= p * Z[b * H + i]; }
+    double p = 0; for (int i = 0; i < H; i++) p += z[i] * z[i]; p = 1 / std::sqrt(p); for (int i = 0; i < H; i++) z[i] *= p; }
+  scale = double(H) / nd; return nd;
+}
+extern "C" {
+// A_k and their slopes along nd random directions (central differences, step h; slopes scaled so that their squares add up to |grad A|^2 on average)
+void clocks(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *tw, int m, const double *x, int nd, double h, double *e, double *a, double *da) {
+  Clock C(tw, rs);
+#pragma omp parallel
+  { Gas G(rs, b, f, c, nc, kind);
+#pragma omp for schedule(dynamic, 1)
+    for (int s = 0; s < m; s++) { double y[H], o[6], g[H], u[16], v[16], sc; const double *X = x + (long)s * H; vector<double> Z; int D = frame(nd, s, Z, sc); C.path(G, X, a + s * C.n, o, g); e[s] = o[4];
+      for (int i = 0; i < D; i++) { const double *z = &Z[i * H]; for (int j = 0; j < H; j++) y[j] = X[j] + h * z[j]; C.path(G, y, u, o, g); for (int j = 0; j < H; j++) y[j] = X[j] - h * z[j]; C.path(G, y, v, o, g);
+        for (int k = 0; k < C.n; k++) da[((long)s * C.n + k) * D + i] = std::sqrt(sc) * (u[k] - v[k]) / (2 * h); } }
+  }
+}
+// direct sampling of psi'^2
+void dvmc(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *tw, int chains, long seed, int burn, int count, int thin, double step, double *x, double *xs, double *acc) {
+  Clock C(tw, rs);
+#pragma omp parallel for schedule(dynamic, 1)
+  for (int ch = 0; ch < chains; ch++) {
+    Gas G(rs, b, f, c, nc, kind); std::mt19937_64 r(seed + 7919L * ch); std::normal_distribution<> nn; std::uniform_real_distribution<> un;
+    double *X = x + ch * H, y[H], o[6], g[H]; auto lp = [&](const double *q) { double s = C.chi(G, q, o, g); return o[0] + s; }; double l = lp(X); long a = 0;
+    for (long it = -burn; it < (long)count * thin; it++) {
+      double h = step * (it % 5 == 0 ? .35 : it % 5 == 1 ? 1.8 : 1.); int one = it % 5 == 1 || it % 5 == 2 ? int(un(r) * N) : -1;
+      for (int i = 0; i < H; i++) y[i] = X[i];
+      if (one < 0) for (int i = 0; i < H; i++) y[i] += h * nn(r); else for (int d = 0; d < 2; d++) y[2 * one + d] += 4 * h * nn(r);
+      double v = lp(y);
+      if (std::log(un(r)) < 2 * (v - l)) { for (int i = 0; i < H; i++) X[i] = y[i] - G.L * std::nearbyint(y[i] / G.L); l = v; a += it >= 0; }
+      if (it >= 0 && it % thin == thin - 1) std::copy(X, X + H, xs + ((long)ch * count + it / thin) * H);
+    }
+    acc[ch] = double(a) / (count * thin);
+  }
+}
+// per configuration: E_L of psi, local energy of psi' (second differences of the dressing), E_L + K |grad chi|^2 (same mean over psi'^2), log psi', chi
+void denergy(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *tw, int m, const double *x, int nd, double h, double *out) {
+  Clock C(tw, rs); const double K = C.K;
+#pragma omp parallel
+  { Gas G(rs, b, f, c, nc, kind);
+#pragma omp for schedule(dynamic, 1)
+    for (int s = 0; s < m; s++) {
+      const double *X = x + (long)s * H; double y[H], o[6], g[H], q[6], g2[H], sc; vector<double> Z; int nn = frame(nd, s, Z, sc); double c0 = C.chi(G, X, o, g), lap = 0, s2 = 0, cr = 0;
+      for (int i = 0; i < nn; i++) { const double *z = &Z[i * H]; double gz = 0; for (int j = 0; j < H; j++) { y[j] = X[j] + h * z[j]; gz += g[j] * z[j]; } double p = C.chi(G, y, q, g2); for (int j = 0; j < H; j++) y[j] = X[j] - h * z[j]; double n = C.chi(G, y, q, g2);
+        double d = (p - n) / (2 * h); lap += sc * (p + n - 2 * c0) / (h * h); s2 += sc * d * d; cr += sc * d * gz; }
+      double *u = out + 5 * (long)s; u[0] = o[4]; u[1] = o[4] - K * (lap + s2 + 2 * cr); u[2] = o[4] + K * s2; u[3] = o[0] + c0; u[4] = c0;
+    } }
+}
+}

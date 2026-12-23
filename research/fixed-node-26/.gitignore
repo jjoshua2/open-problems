@@ -1,2 +1,2 @@
-engine.so
+*.so
 __pycache__/
