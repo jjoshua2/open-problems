@@ -1,0 +1,58 @@
+"""Python side of engine.cpp. Positions in units of rs, energies in microhartree per electron."""
+import ctypes as ct, os, numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__))
+lib = ct.CDLL(HERE + "/engine.so")
+P = ct.c_void_p; D = ct.c_double; I = ct.c_int
+lib.evaluate.argtypes = [D, P, P, P, I, I, I, P, P, P]; lib.evaluate.restype = None
+lib.values.argtypes = [D, P, P, P, I, I, I, P, P]; lib.values.restype = None
+lib.vmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, I, I, I, D, P, P, P, P]; lib.vmc.restype = None
+lib.dmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, D, D, I, I, P, P]; lib.dmc.restype = None
+N, H = 26, 52
+L = np.sqrt(N * np.pi)
+PARENT = os.environ.get("PARENT26", "/home/user/hpf/research/heg-periodic-fields")
+
+def f8(a): return np.ascontiguousarray(a, dtype=np.float64)
+
+class State:
+    def __init__(self, rs, base, field, node=(), kind=1):
+        self.rs = float(rs); self.b = f8(base); self.f = f8(field)
+        c = np.zeros(64); c[:len(node)] = node; self.c = c; self.kind = kind
+    def copy(self, **kw):
+        s = State(self.rs, self.b, self.f, self.c, self.kind)
+        for k, v in kw.items(): setattr(s, k, v)
+        return s
+    def with_c(self, d, kind=None):
+        s = self.copy(c=self.c.copy());
+        for k, v in d.items(): s.c[k] = v
+        if kind is not None: s.kind = kind
+        return s
+    def ev(self, x):
+        x = f8(x).reshape(-1, H); o = np.empty((len(x), 6)); g = np.empty((len(x), H))
+        lib.evaluate(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, len(x), x.ctypes.data, o.ctypes.data, g.ctypes.data)
+        return o, g
+    def val(self, x):
+        x = f8(x).reshape(-1, H); o = np.empty((len(x), 2))
+        lib.values(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, len(x), x.ctypes.data, o.ctypes.data)
+        return o
+    def vmc(self, x, seed, burn, count, thin, step=.15):
+        x = f8(x).reshape(-1, H).copy(); m = len(x); xs = np.empty((m, count, H)); os_ = np.empty((m, count, 6)); a = np.empty(m)
+        lib.vmc(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, m, seed, burn, count, thin, step, x.ctypes.data, xs.ctypes.data, os_.ctypes.data, a.ctypes.data)
+        return xs, os_, a
+
+def dmc(s, x, seed, tau, eb, burn, count):
+    x = f8(x).reshape(-1, H).copy(); st = np.empty((count, 5))
+    lib.dmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, len(x), seed, tau, eb, burn, count, x.ctypes.data, st.ctypes.data)
+    return x, st
+def block(e, nb=20):
+    m = len(e) // nb * nb; b = e[len(e) - m:].reshape(nb, -1).mean(1); return b.mean(), b.std(ddof=1) / np.sqrt(nb)
+
+def load(name="modes/all-26_30.npz", rs=30, kind=1):
+    z = np.load(f"{PARENT}/{name}")
+    return State(rs, z["base"], z["field"], z["node"], kind)
+def start(m, seed): return (np.random.default_rng(seed).random((m, H)) - .5) * L
+def mean_se(e):
+    """mean and standard error over chains (axis 0)"""
+    c = e.mean(1); return c.mean(), c.std(ddof=1) / np.sqrt(len(c))
+def rhat(a):
+    h = a.shape[1] // 2; b = np.concatenate([a[:, :h], a[:, h:2 * h]]); W = b.var(1, ddof=1).mean(); B = b.mean(1).var(ddof=1)
+    return np.sqrt((h - 1) / h + B / W)
