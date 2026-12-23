@@ -235,3 +235,4 @@ void hmc(int W,double*X,double*lp,int ntraj,int nleap,double eps,uint64_t seed,d
   S.fast=false;stat[0]=acc/cnt;stat[1]=prob/cnt;stat[2]=surr/cnt;}
 }
 #include "measure.inc"
+#include "screen.inc"

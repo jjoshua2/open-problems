@@ -11,9 +11,9 @@ else:
     if seed%2: X=np.random.default_rng(seed).uniform(0,g.L,X.shape)   # odd seeds start from uniform random positions
     tr=[]
     for k in range(WARM//10):
-        lp,st=g.hmc(X,10,nl,eps*(.3 if k<2 else .7 if k<3 else 1),seed*100000+90000+k); tr.append([lp.mean(),lp.min(),st[0]])
-        if 3<=k<=4:   # a start next to a node can sit there for long: replace it by a copy of another walker, during warm-up only
-            bad=lp<np.median(lp)-60; ok=np.flatnonzero(~bad); X[bad]=X[np.random.default_rng(seed+k).choice(ok,bad.sum())]
+        old=lp.copy() if k else np.full(W,np.nan); lp,st=g.hmc(X,10,nl,eps*(.3 if k<2 else .7 if k<3 else 1),seed*100000+90000+k); tr.append([lp.mean(),lp.min(),st[0]])
+        if 3<=k<=5:   # a start next to a node can sit there for long: replace it by a copy of another walker, during warm-up only
+            bad=(lp<np.median(lp)-60)|(lp==old); ok=np.flatnonzero(~bad); X[bad]=X[np.random.default_rng(seed+k).choice(ok,bad.sum())]
     np.save(out+'/warm.npy',tr); print('warm',np.round(tr,2).tolist(),flush=True)
 for k in range(b0//CH,nb//CH):
     t=time.time(); acc={q:[] for q in ('V','h','l','oe','dEe','G','lp','X')}; st=0
