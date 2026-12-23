@@ -54,7 +54,7 @@ PR | Electrons | Mismatch | Near the zeros | Direct energy | Submitted energy
 
 **We see no mismatch in any of the three.** The runs exclude one as large as the notes' at 113 electrons (by 4.4 standard errors) and at 114 (by 2.8). At 74 the error is too large to exclude 156.
 
-**The submitted energy of #56 looks about 167 µHa/e too low.** The direct value is higher by 2.6 combined standard errors. The submitted one was reweighted with only 8.7% of the weights effective. The state still lies about 880 below the listed −84,230. Its log-amplitude R-hat was 1.038, so the chains had not fully settled, and a longer run should confirm this before anyone edits the entry. An [earlier, shorter run](data/pr114_7000.json) gave −85,137 ± 38 with an R-hat of 1.14.
+**The submitted energy of #56 is probably about 143 µHa/e too low.** A [longer run](data/prlong114_9000.json) from fresh starts gives **−85,133 ± 15**, higher than the submitted value by 2.4 combined standard errors. Its chains settled: log-amplitude R-hat 1.005, 32 chains of 1,500 positions. It agrees with the shorter run in the table. The state still lies 903 ± 21 below the listed −84,230 ± 15. The submitted value was reweighted with only 8.7% of the weights effective. The entry text it should carry is in [PR56.md](PR56.md).
 
 **#63 looks safer than its entry says.** It carries a margin of only 2.9 standard errors over the listed −83,965 ± 20 (N-02). Directly sampled, the margin is 388 ± 40. Its R-hat was 1.022.
 
@@ -77,6 +77,7 @@ python run.py old 113 331000 24 1000 512 && python stats.py old113_331000
 python run.py mixed 113 6000 32 150 1200 && python stats.py mixed113_6000
 python stick.py 113 guide113_5000 old113_331000   # needs: run.py guide 113 5000 32 150 400
 python check.py mixed113_6000
+python pr_long.py 114 9000 32 600 6 250 4         # 72 minutes
 python pr.py check 113 && python pr.py run 113 8000 32 300 400 2 1
 ~~~
 
