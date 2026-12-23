@@ -1,3 +1,4 @@
+2026-12-23 direct sampling: -85133.25 +/- 15.20 microHa/electron (32 chains x 1500, R-hat 1.005 log amplitude, 1.0001 local energy). Supersedes the reweighted -85275.77 +/- 58.38 below.
 Entrant measurement: -85275.77 +/- 58.38 microHa/electron (flat arm, ESS 0.087, 24 chains x 80, exact reweighting)
 Base transferred -85088.94 +/- 31.99; reciprocal/quarter -85243.80 +/- 56.80;
 H/3 (third) -85271.23 +/- 57.25; Gaussian f=x -85272.16 +/- 58.91 (balanced: flat best).
