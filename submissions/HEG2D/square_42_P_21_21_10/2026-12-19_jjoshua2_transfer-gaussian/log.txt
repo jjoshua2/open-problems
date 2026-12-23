@@ -1,9 +1,0 @@
-Entrant estimate (strengthened): -85525 +/- 31 microHa/electron (model estimate; see disclosure)
-Measured pre-strengthening: -85515.04 +/- 31.22 microHa/electron (24x80, ESS 0.50)
-Listed patunz SJB -85442.55, classic Tanatar-Ceperley -84495 microHa/electron; margin ~82 below listed (~72.5 measured).
-Strengthening: lambda=0.5*(F_x-W) Gaussian term; sign/profile/lambda selected retrospectively on archived draws (standard W+F worsened state); gain is curvature-scaled model estimate, not direct measurement. Disclosed.
-Compression B_c worst strengthened packaged state: -2703/-844/-67 at c=0.14/0.5/0.85 (12 configs); independent 4-config rerun 2026-12-19: -2679/-767/-28. Pass.
-Logpsi parity: pre-strengthening state reproduces stored reference exactly (n=4, max |dlog| 0.0); strengthened delta is exactly the added term; finite, sign +/-1, deterministic.
-Checkpoint sha256 57f37ead0a0f9e51a3532af5139d391a713fba47ac4528e6c5e104e75f9e5613
-Local verifier light score not completed on shared CPU host; not claimed. QMBL re-measurement decides.
-Pinned commit 8cdfcefeabf37d58b25ab55138049ae392e3a4e7 (branch heg2d-42b10-submission, re-pinned to strengthened state.py 2026-12-19)
