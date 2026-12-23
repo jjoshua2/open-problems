@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 127 formulas, 88 pieces of code, 58 ideas.
+87 papers and other teams' entries, 131 formulas, 88 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -69,14 +69,13 @@ How to add an entry: [README.md](README.md).
 | [Four-step pair flow in front of the pairing state (PR 42)](formulas/four-step-gaussian-flow-backflow.md) | ours | mismatch | HEG2D | E-096, F-061, F-062 |
 | [The 30-term pair, dipole and quadrupole block behind a logarithmic gate](formulas/gated-pair-dipole-quadrupole-block.md) | ours | checked | HEG2D, HEG3D | E-092, E-093, F-096, V-012, E-118, V-093 … |
 | [Periodic Gaussian density field and the displacement made from it](formulas/gaussian-density-field.md) | ours | derived | HEG2D | V-039, V-042, E-039, E-040, V-043 |
-| [Gaussian width and amplitude scaling with N and rs](formulas/gaussian-width-amplitude-scaling.md) | ours | derived | HEG2D | O-14, V-038, V-039, F-051 |
 | [Sum over reciprocal vectors on a grid with a Gaussian window](formulas/gaussian-mesh-fourier-sum.md) | paper | checked | HEG2D | E-166 |
 | [Neutral Gaussian long-wave correction with a wavelength profile](formulas/gaussian-wavelength-profile.md) | ours | derived | HEG2D | V-059, E-067, E-071, E-086, F-069, F-071 … |
+| [Gaussian width and amplitude scaling with N and rs](formulas/gaussian-width-amplitude-scaling.md) | ours | derived | HEG2D | O-14, V-038, V-039, F-051 |
 | [Error of the energy when sampling something other than the trial, and heavy tails at the nodes](formulas/guided-sampling-variance.md) | paper | checked | all | E-167, E-168, E-161 |
 | [Gutzwiller, charge and spin Jastrow, and doublon-holon factors for Hubbard](formulas/gutzwiller-doublon-holon-jastrow.md) | standard | checked | Hubbard | E-130, V-102, E-132 |
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
-| [Lanczos step amplitude is the host amplitude times one plus alpha times the local energy, and its cost](formulas/lanczos-step-amplitude-and-cost.md) | standard | derived | Hubbard | O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
@@ -86,6 +85,7 @@ How to add an entry: [README.md](README.md).
 | [Why the motion-amplitude interaction barely moves with polarization](formulas/interaction-spin-independence.md) | ours | derived | HEG2D | O-31, F-076, F-077 |
 | [Carrying a fitted Jastrow to another density with the cusp kept](formulas/jastrow-density-transfer.md) | ours | derived | HEG2D | E-055, E-056, F-064, E-165, E-017 |
 | [Sampling more near the nodes: the kinetic guide](formulas/kinetic-guide-distribution.md) | ours | derived | HEG2D, HEG3D | E-173, E-171, F-031, V-002 |
+| [Lanczos step amplitude is the host amplitude times one plus alpha times the local energy, and its cost](formulas/lanczos-step-amplitude-and-cost.md) | standard | derived | Hubbard | O-39 |
 | [Three-site amplitude factors on a lattice: direction, count and axis difference](formulas/lattice-three-site-factors.md) | ours | derived | Hubbard | N-10 |
 | [Linear method, and our joint step for orbitals and amplitude](formulas/linear-method-joint-step.md) | paper | checked | HEG2D, HEG3D | E-152, E-153, E-150, E-151, F-139 |
 | [Local energy and the two kinetic estimators (Laplacian and gradient)](formulas/local-energy-kinetic-estimators.md) | standard | checked | HEG2D, HEG3D, Hchain |  |
@@ -133,6 +133,7 @@ How to add an entry: [README.md](README.md).
 | [Bounded function of the displacement strain in the outer amplitude](formulas/spectral-motion-amplitude.md) | ours | derived | HEG2D | V-052, E-052, E-053, E-164, F-054, F-059 … |
 | [Spin angles that follow the electrons, their cost, and a one-axis estimate](formulas/spin-angle-and-stiffness.md) | ours | derived | HEG2D, HEG3D | O-44, E-001, F-001, F-002, F-109, E-146 … |
 | [Turn a balanced trial into a polarized one (half contrast rule)](formulas/spin-conversion-half-contrast.md) | ours | checked | HEG2D | E-058, F-065, V-057, E-059, E-055 |
+| [Spin Fourier operator \|S(q)\|^2 on an exact singlet: linear response by spin-flip ratios](formulas/spin-fourier-operator-singlet.md) | ours | derived | HEG3D | O-32, F-113 |
 | [J1-J2 and Heisenberg models in Pauli units, and the factor 4N](formulas/spin-models-pauli-units.md) | standard | checked | J1J2, Heisenberg | E-135, E-139, V-104 |
 | [Spin-scalar pair operator: singlet/triplet channel Jastrow at exact total spin](formulas/spin-scalar-pair-operator.md) | ours | derived | HEG2D, HEG3D | O-02, F-068, F-034 |
 | [Spin-odd density-wave map, and why it moves the electron contact point](formulas/spin-wave-map-and-displaced-contact.md) | ours | mismatch | HEG2D | V-023, V-024, F-034 |
