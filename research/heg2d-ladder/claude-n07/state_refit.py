@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-"""114 balanced electrons (57+57), 2D square cell, rs = 50 or 5: refit of the transferred layer state of PRs 158 and 97.
+"""Balanced electrons, 2D square cell, closed shells: refit of the transferred layer state (PRs 158, 97 and others like them).
 
 Same construction as before: transferred Slater-Jastrow-backflow base, eight Euler steps of the displacement field D,
 an amplitude layer and the radial contact term. The layer numbers are now parameters instead of constants typed into the code:
@@ -8,7 +8,7 @@ an amplitude layer and the radial contact term. The layer numbers are now parame
   tri   = 78 strengths of a bounded three-electron term, sum_i U_i^c . U_i^d, from Gaussian neighbour vectors of six widths
           for same and opposite spin, each U = V / sqrt(1 + |V|^2 / 4)
 The packaged states are layer = (1.5, 1/1.5, 1.5), wmix = 1 at 1.5, tri = 0.
-build(instance) -> apply_fn(params, x), x float64 (batch, 228) bohr, returns (sign, log|psi|). Requires JAX x64.
+build(instance) -> apply_fn(params, x), x float64 (batch, 2N) bohr, returns (sign, log|psi|). Requires JAX x64.
 """
 import numpy as np
 import jax
@@ -191,10 +191,11 @@ def _field_fn(n, rs):
 
 def build(instance):
     p = instance['params']
-    if (int(p['N_up']), int(p['N_dn']), float(p['rs'])) != (57, 57) + ((50.0,) if float(p['rs']) == 50.0 else (5.0,)):
-        raise ValueError('requires 114 balanced electrons at rs=50 or rs=5')
+    nu = int(p['N_up'])
+    if int(p['N_dn']) != nu:
+        raise ValueError('requires as many electrons down as up')
     base = base_build(instance)
-    n, rs = 114, float(p['rs'])
+    n, rs = 2 * nu, float(p['rs'])
     L = rs * np.sqrt(np.pi * n)
     tau50 = np.pi * 26 * 50**2 / (2 * 5382.305237705831)
     t = tau50 * (rs / 50) ** 1.5
@@ -215,7 +216,7 @@ def build(instance):
     keep = np.abs(wgt) > 1.e-11
     v, wgt = jnp.asarray(v[keep]), jnp.asarray(wgt[keep])
     beta = np.array([.65, 1., 1.6, 2.5, 4., 6.5])
-    same = jnp.asarray((np.arange(n)[i] < 57) == (np.arange(n)[k] < 57), dtype=float)
+    same = jnp.asarray((np.arange(n)[i] < nu) == (np.arange(n)[k] < nu), dtype=float)
     tc, td = np.triu_indices(12)
     def three(q, tri):
         d = q[i] - q[k]
@@ -240,7 +241,7 @@ def build(instance):
     def radial(x):  # quarter radial, gamma=1/3 polarized; x bohr batch
         z = x.reshape(-1, n, 2)
         d = L / np.pi * jnp.linalg.norm(jnp.sin(np.pi * (z[:, i] - z[:, k]) / L), axis=-1)
-        gamma = jnp.asarray(np.where((i < 57) == (k < 57), 1/3, 1.))
+        gamma = jnp.asarray(np.where((i < nu) == (k < nu), 1/3, 1.))
         return jnp.sum(gamma * d * jnp.exp(-(4 * d / rs) ** 2), axis=1)
     def amplitude(x, layer):
         y = x.reshape(n, 2)

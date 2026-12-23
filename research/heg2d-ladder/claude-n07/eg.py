@@ -12,10 +12,10 @@ class Gas:
         cu=np.array([full(q['u_par'],1/3),full(q['u_anti'],1.)]); ce=np.array([q['eta_par'],q['eta_anti']])
         ps=np.zeros(8); ps[:len(q.get('ps',[]))]=q.get('ps',[])
         assert np.all(np.asarray(q.get('w',0.))==0)
-        lib.setup(n,d(rs),P(cu),P(ce),P(q['p'].copy()),P(ps),d(Lc)); s.L=lib.cell(); s.ps=ps
+        lib.setup(n,d(rs),P(cu),P(ce),P(np.pad(q['p'],(0,8-len(q['p'])))),P(ps),d(Lc)); s.L=lib.cell(); s.ps=ps
         # linear coefficients of the features
         sc=Lc**3*Lc**np.r_[0,np.arange(2,9)]
-        s.base=np.zeros(NF); s.base[0]=1; s.base[1:9]=q['u_par']*sc; s.base[9:17]=q['u_anti']*sc; s.base[17:25]=q['p']; s.base[25:33]=ps
+        s.base=np.zeros(NF); s.base[0]=1; s.base[1:9]=q['u_par']*sc; s.base[9:17]=q['u_anti']*sc; s.base[17:17+len(q['p'])]=q['p']; s.base[25:33]=ps
     def layer(s,pP,pQ=None,sW=None,pF=None,cU=1.):
         pQ=pP if pQ is None else pQ; sW=pP if sW is None else sW; pF=pP if pF is None else pF
         s.lay=(pP,pQ,sW,pF,cU); lib.settri(P(np.zeros(78)),d(CAP)); lib.layer(*[d(v) for v in s.lay])
@@ -32,13 +32,15 @@ class Gas:
         nv=0 if var is None else len(var); Va=np.zeros((W,max(nv,1),4)); cv=np.ascontiguousarray(var) if nv else np.zeros(16); cf=np.ascontiguousarray(c) if nv else np.zeros(NF); lib.measure(W,P(X),len(PW),P(PW),P(V),P(h),P(l),P(G),P(oe),P(Y),nv,P(cv),P(cf),P(Va)); return dict(V=V,h=h,l=l,G=G,oe=oe,Y=Y,var=Va)
     def energy(s,m,c):   # local energy in uHa per electron and log psi
         return 1e6/s.n*(m['V']-.5*(m['l']@c+np.einsum('wij,i,j->w',m['G'],c,c))), m['h']@c
-def load(rs,w='/home/claude/w/'):
-    return Gas(rs,dict(np.load(w+('params50.npz' if rs==50 else 'params5.npz'))))
+def load(rs):
+    """Another cell: set N07_N (electrons, half up and half down, closed shells) and N07_PARAMS (the entry's params.npz)."""
+    return Gas(rs,dict(np.load(os.environ.get('N07_PARAMS') or f'{H}/entry-params/params{rs:g}.npz')),int(os.environ.get('N07_N','114')))
 def start(g,W,seed):
     r=np.random.default_rng(seed); n=g.n; X=[]
-    for _ in range(W): # random sites of a jittered 11x11 grid
-        c=np.array([(a,b) for a in range(11) for b in range(11)],float); c=c[r.permutation(121)[:n]]
-        X.append(((c+r.uniform(-.35,.35,c.shape))/11*g.L).ravel())
+    m=int(np.ceil(np.sqrt(n)))
+    for _ in range(W): # random sites of a jittered m x m grid
+        c=np.array([(a,b) for a in range(m) for b in range(m)],float); c=c[r.permutation(m*m)[:n]]
+        X.append(((c+r.uniform(-.35,.35,c.shape))/m*g.L).ravel())
     return np.array(X)
 def setcoef(g,c,eta=None):
     """Make the sampler use an arbitrary coefficient vector of the linear features (all W(p) terms allowed)."""

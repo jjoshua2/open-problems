@@ -163,7 +163,7 @@ static double core(const double*x,double*grad,Work&w,Det&D,double jac,double*Dou
       #pragma omp simd
       for(int i=0;i<n;i++){double g=2*a*(-s[i]*C+c[i]*Q);grad[2*i]+=kx*g;grad[2*i+1]+=ky*g;}
       if(b!=0)for(int i=0;i<n;i++){double z=i<nu?1:-1,g=2*b*z*(-s[i]*Cz+c[i]*Qz);grad[2*i]+=kx*g;grad[2*i+1]+=ky*g;}}}
-  if(S.tri){static thread_local Raw*R=nullptr;if(!R)R=new Raw(S.np,5);rawfield(w,*R);val+=three(*R,grad);}
+  if(S.tri){static thread_local Raw*R=nullptr;if(!R||(int)R->a[0].size()!=S.np){delete R;R=new Raw(S.np,5);}rawfield(w,*R);val+=three(*R,grad);}
   // displacement cost and Jacobian surrogate
   if(grad){if(S.fast)fieldf(w);else field<2>(w);}else field<1>(w);
   static thread_local V Dv;Dv.assign(N,0.);scat(w.e0.data(),w.e1.data(),Dv.data());double qq=0;for(double v:Dv)qq+=v*v;double cq=-1/(2*S.t*S.pQ);val+=cq*qq;
