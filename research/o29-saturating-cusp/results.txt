@@ -1,0 +1,80 @@
+
+poly Lc=7.6  Uinf=2.533
+ r= 0.1 u=0.099 u'/a=0.9739 u''=-0.2597 eloc_pair=-0.4273 tailU=2.435
+ r= 0.5 u=0.468 u'/a=0.8727 u''=-0.2458 eloc_pair=-0.2613 tailU=2.066
+ r= 1.0 u=0.874 u'/a=0.7542 u''=-0.2285 eloc_pair=-0.0944 tailU=1.659
+ r= 2.0 u=1.520 u'/a=0.5429 u''=-0.1939 eloc_pair=+0.1277 tailU=1.013
+ r= 4.0 u=2.264 u'/a=0.2244 u''=-0.1247 eloc_pair=+0.2682 tailU=0.269
+ r= 7.6 u=2.533 u'/a=0.0000 u''=-0.0000 eloc_pair=+0.1316 tailU=0.000
+  tail moment d=2: 7.316
+  tail moment d=3: 18.535
+  int_2^inf u'dr = 1.013   u'(2)/a=0.5429
+
+exp ell=Lc/3 (matched Uinf)  Uinf=2.533
+ r= 0.1 u=0.098 u'/a=0.9613 u''=-0.3795 eloc_pair=-0.1576 tailU=2.435
+ r= 0.5 u=0.454 u'/a=0.8209 u''=-0.3240 eloc_pair=+0.0084 tailU=2.080
+ r= 1.0 u=0.826 u'/a=0.6739 u''=-0.2660 eloc_pair=+0.1381 tailU=1.707
+ r= 2.0 u=1.383 u'/a=0.4541 u''=-0.1792 eloc_pair=+0.2460 tailU=1.150
+ r= 4.0 u=2.011 u'/a=0.2062 u''=-0.0814 eloc_pair=+0.2373 tailU=0.522
+ r= 7.6 u=2.407 u'/a=0.0498 u''=-0.0197 eloc_pair=+0.1422 tailU=0.126
+  tail moment d=2: 16.258
+  tail moment d=3: 82.376
+  int_2^inf u'dr = 1.150   u'(2)/a=0.4541
+
+erf ell=Lc/(3 sqrtpi/2) (matched Uinf)  Uinf=2.533
+ r= 0.1 u=0.100 u'/a=0.9988 u''=-0.0244 eloc_pair=-0.9609 tailU=2.433
+ r= 0.5 u=0.495 u'/a=0.9699 u''=-0.1187 eloc_pair=-0.7617 tailU=2.038
+ r= 1.0 u=0.961 u'/a=0.8848 u''=-0.2166 eloc_pair=-0.4511 tailU=1.573
+ r= 2.0 u=1.716 u'/a=0.6129 u''=-0.3000 eloc_pair=+0.1179 tailU=0.817
+ r= 4.0 u=2.412 u'/a=0.1411 u''=-0.1382 eloc_pair=+0.3330 tailU=0.121
+ r= 7.6 u=2.533 u'/a=0.0009 u''=-0.0016 eloc_pair=+0.1330 tailU=0.000
+  tail moment d=2: 5.175
+  tail moment d=3: 11.129
+  int_2^inf u'dr = 0.817   u'(2)/a=0.6129
+
+exp ell=1  Uinf=1.000
+ r= 0.1 u=0.095 u'/a=0.9048 u''=-0.9048 eloc_pair=+1.0377 tailU=0.905
+ r= 0.5 u=0.393 u'/a=0.6065 u''=-0.6065 eloc_pair=+1.0256 tailU=0.607
+ r= 1.0 u=0.632 u'/a=0.3679 u''=-0.3679 eloc_pair=+0.8647 tailU=0.368
+ r= 2.0 u=0.865 u'/a=0.1353 u''=-0.1353 eloc_pair=+0.5494 tailU=0.135
+ r= 4.0 u=0.982 u'/a=0.0183 u''=-0.0183 eloc_pair=+0.2634 tailU=0.018
+ r= 7.6 u=0.999 u'/a=0.0005 u''=-0.0005 eloc_pair=+0.1320 tailU=0.001
+  tail moment d=2: 1.000
+  tail moment d=3: 2.000
+  int_2^inf u'dr = 0.135   u'(2)/a=0.1353
+
+erf ell=1  Uinf=0.886
+ r= 0.1 u=0.100 u'/a=0.9900 u''=-0.1980 eloc_pair=-0.6827 tailU=0.787
+ r= 0.5 u=0.461 u'/a=0.7788 u''=-0.7788 eloc_pair=+0.6147 tailU=0.425
+ r= 1.0 u=0.747 u'/a=0.3679 u''=-0.7358 eloc_pair=+1.2325 tailU=0.139
+ r= 2.0 u=0.882 u'/a=0.0183 u''=-0.0733 eloc_pair=+0.5638 tailU=0.004
+ r= 4.0 u=0.886 u'/a=0.0000 u''=-0.0000 eloc_pair=+0.2500 tailU=0.000
+ r= 7.6 u=0.886 u'/a=0.0000 u''=-0.0000 eloc_pair=+0.1316 tailU=0.000
+  tail moment d=2: 0.222
+  tail moment d=3: 0.167
+  int_2^inf u'dr = 0.004   u'(2)/a=0.0183
+
+erf ell=0.5  Uinf=0.443
+ r= 0.1 u=0.099 u'/a=0.9608 u''=-0.7686 eloc_pair=+0.2376 tailU=0.344
+ r= 0.5 u=0.373 u'/a=0.3679 u''=-1.4715 eloc_pair=+2.6004 tailU=0.070
+ r= 1.0 u=0.441 u'/a=0.0183 u''=-0.1465 eloc_pair=+1.1279 tailU=0.002
+ r= 2.0 u=0.443 u'/a=0.0000 u''=-0.0000 eloc_pair=+0.5000 tailU=0.000
+ r= 4.0 u=0.443 u'/a=0.0000 u''=-0.0000 eloc_pair=+0.2500 tailU=0.000
+ r= 7.6 u=0.443 u'/a=0.0000 u''=-0.0000 eloc_pair=+0.1316 tailU=0.000
+  tail moment d=2: 0.028
+  tail moment d=3: 0.010
+  int_2^inf u'dr = 0.000   u'(2)/a=0.0000
+scan ell: weighted RMS pair-eloc deviation, w=r*g(r), g=1-exp(-r^2), r<8
+poly None mean=+0.195 rms_dev=0.064 Uinf=2.533
+exp 0.5 mean=+0.230 rms_dev=0.163 Uinf=0.500
+exp 0.75 mean=+0.232 rms_dev=0.154 Uinf=0.750
+exp 1 mean=+0.232 rms_dev=0.140 Uinf=1.000
+exp 1.5 mean=+0.226 rms_dev=0.105 Uinf=1.493
+exp 2 mean=+0.213 rms_dev=0.070 Uinf=1.963
+exp 3 mean=+0.168 rms_dev=0.032 Uinf=2.792
+erf 0.5 mean=+0.228 rms_dev=0.171 Uinf=0.443
+erf 0.75 mean=+0.231 rms_dev=0.175 Uinf=0.665
+erf 1 mean=+0.233 rms_dev=0.171 Uinf=0.886
+erf 1.5 mean=+0.233 rms_dev=0.149 Uinf=1.329
+erf 2 mean=+0.225 rms_dev=0.126 Uinf=1.772
+erf 3 mean=+0.191 rms_dev=0.125 Uinf=2.658
