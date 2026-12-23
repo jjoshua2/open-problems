@@ -16,7 +16,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/18 (draft, in the fork)
 
 - Gap formula `gap = w - s^2 / (3.1 |e|)`, e the energy per site, one constant for spin and bond patterns. On 34 held-out cells per channel the rms error is 0.064 (spins) and 0.115 (bonds), against 0.200 and 0.326 for the textbook bound w.
 - Phase rule: magnetic order is lost where the cheapest bond pattern costs less than the cheapest spin pattern. Square J1-J2 gives 0.47 and 0.48 at 36 and 64 sites, honeycomb J1-J2 0.24 and 0.23 at 32 and 72 sites, near the published 0.46 to 0.48 and 0.21 to 0.23.
-- Kagome, pyrochlore and shuriken pair states: bonds cheaper than spins, almost equally at every momentum. On square and honeycomb one momentum clearly wins.
+- Kagome, pyrochlore and shuriken pair states: bonds cheaper than spins, almost equally at every momentum. On square and honeycomb one momentum clearly wins. **Correction:** this doesn't mean the pyrochlore states lack bond order. They have a lot of it: see the [second log](2026-12-23-X-spin-phase-map-2-Claude.md).
 
 **Checks that failed or were skipped:** the phase rule missed the published boundary on two held-out models (honeycomb J2 = J3: 0.38 against 0.47; square J1-J3: 0.46 against 0.3) and drifts with size on the chain. A linear fit, w minus a third of s, does about as well as the gap formula on held-out cells. The kagome 48-site spin gap comes out at 0.31 against an exact 0.18. Gap forecasts for pyrochlore and shuriken have errors as large as the gap.
 
