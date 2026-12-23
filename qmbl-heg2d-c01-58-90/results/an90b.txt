@@ -1,0 +1,55 @@
+== set all n 80 blocks 27 chains 3 base -32069.84 +- 27.43 (block SE)
+  frozen        reweighted -32264.86 gain  -195.03 +-  29.72 ess 0.18
+  frozen_half   reweighted -32145.18 gain   -75.34 +-  16.45 ess 0.54
+  stack         reweighted -32362.19 gain  -292.35 +-  38.49 ess 0.17
+  stack_half    reweighted -32224.78 gain  -154.94 +-  32.51 ess 0.37
+  stack_nocrowd reweighted -32368.34 gain  -298.51 +-  37.59 ess 0.17
+     stack - frozen_half:  -217.01 +-  35.46
+     stack_half - frozen_half:   -79.60 +-  27.38
+     stack_nocrowd - stack:    -6.15 +-   1.51
+     frozen - frozen_half:  -119.68 +-  17.98
+     stack - stack_half:  -137.41 +-  21.28
+== set b9 n 53 blocks 18 chains 3 base -32010.64 +- 25.33 (block SE)
+  frozen        reweighted -32261.85 gain  -251.21 +-  24.55 ess 0.25
+  frozen_half   reweighted -32125.10 gain  -114.46 +-  10.01 ess 0.60
+  stack         reweighted -32360.74 gain  -350.10 +-  33.12 ess 0.26
+  stack_half    reweighted -32209.76 gain  -199.12 +-  21.99 ess 0.52
+  stack_nocrowd reweighted -32367.07 gain  -356.43 +-  32.09 ess 0.26
+     stack - frozen_half:  -235.65 +-  35.98
+     stack_half - frozen_half:   -84.66 +-  25.86
+     stack_nocrowd - stack:    -6.33 +-   1.44
+     frozen - frozen_half:  -136.76 +-  17.58
+     stack - stack_half:  -150.99 +-  20.53
+== set b18 n 26 blocks 9 chains 3 base -31953.50 +- 23.56 (block SE)
+  frozen        reweighted -32246.19 gain  -292.69 +-  28.12 ess 0.38
+  frozen_half   reweighted -32087.17 gain  -133.67 +-  17.32 ess 0.70
+  stack         reweighted -32330.44 gain  -376.94 +-  27.63 ess 0.47
+  stack_half    reweighted -32148.32 gain  -194.82 +-  14.30 ess 0.76
+  stack_nocrowd reweighted -32336.88 gain  -383.38 +-  26.87 ess 0.48
+     stack - frozen_half:  -243.27 +-  28.82
+     stack_half - frozen_half:   -61.15 +-  20.00
+     stack_nocrowd - stack:    -6.44 +-   1.24
+     frozen - frozen_half:  -159.02 +-  14.19
+     stack - stack_half:  -182.12 +-  15.71
+== set lp-20 n 36 blocks 15 chains 3 base -31929.46 +- 16.46 (block SE)
+  frozen        reweighted -32246.81 gain  -317.35 +-  24.00 ess 0.29
+  frozen_half   reweighted -32079.41 gain  -149.95 +-  12.21 ess 0.62
+  stack         reweighted -32333.28 gain  -403.82 +-  27.30 ess 0.34
+  stack_half    reweighted -32153.60 gain  -224.15 +-  17.52 ess 0.62
+  stack_nocrowd reweighted -32339.42 gain  -409.96 +-  26.37 ess 0.35
+     stack - frozen_half:  -253.87 +-  29.49
+     stack_half - frozen_half:   -74.20 +-  20.72
+     stack_nocrowd - stack:    -6.15 +-   1.37
+     frozen - frozen_half:  -167.40 +-  14.55
+     stack - stack_half:  -179.67 +-  15.63
+== set lp-10 n 29 blocks 13 chains 3 base -31940.17 +- 18.09 (block SE)
+  frozen        reweighted -32252.92 gain  -312.75 +-  22.97 ess 0.34
+  frozen_half   reweighted -32090.19 gain  -150.02 +-  11.58 ess 0.65
+  stack         reweighted -32329.13 gain  -388.96 +-  26.72 ess 0.42
+  stack_half    reweighted -32147.06 gain  -206.89 +-  15.58 ess 0.70
+  stack_nocrowd reweighted -32335.24 gain  -395.07 +-  25.82 ess 0.42
+     stack - frozen_half:  -238.94 +-  26.67
+     stack_half - frozen_half:   -56.87 +-  17.80
+     stack_nocrowd - stack:    -6.11 +-   1.40
+     frozen - frozen_half:  -162.73 +-  14.51
+     stack - stack_half:  -182.07 +-  15.58

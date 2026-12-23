@@ -1,0 +1,11 @@
+BASE walk bmin 1 n 736 blocks 23 E0 -31832.34 +- 5.95
+   kin Tlap-Tgrad 13.6 +- 44.4
+  frozen        E -31875.17 gain  -42.83 +- 13.08 ess 0.42  kin -190.5+-44.7
+  frozen_half   E -31868.07 gain  -35.73 +-  5.20 ess 0.78  kin -58.6+-44.1
+  stack         E -31876.67 gain  -44.33 +- 10.20 ess 0.34  kin -373.0+-48.4
+  stack_half    E -31865.15 gain  -32.81 +-  4.10 ess 0.73  kin -152.8+-46.1
+  stack_nocrowd E -31875.79 gain  -43.45 +- 10.05 ess 0.35  kin -349.8+-47.9
+stack_half DIRECT walk n=768 blocks=24 fullblocks=24 E -31878.17 +- 5.55  kin 23.4 +- 42.6 Rhat 1.0175
+   reverse-reweighted base -31842.78 ess 0.69
+frozen_half DIRECT walk n=1120 blocks=35 fullblocks=35 E -31876.27 +- 3.80  kin 11.8 +- 22.8 Rhat 1.0065
+   reverse-reweighted base -31841.56 ess 0.75

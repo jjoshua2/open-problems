@@ -1,0 +1,1 @@
+[heg] HEG2D/square_90_P_45_45_30: all-electron Gaussian Metropolis, 128 chains, 90 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 3.0 h; seed 171217

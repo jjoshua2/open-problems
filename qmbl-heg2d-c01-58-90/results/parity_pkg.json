@@ -1,0 +1,12 @@
+{
+ "58": {
+  "max_abs_dlog_vs_research": 0.0,
+  "max_abs_dlog_scale0_vs_baseline": 0.0,
+  "signs_match": true
+ },
+ "90": {
+  "max_abs_dlog_vs_research": 0.0,
+  "max_abs_dlog_scale0_vs_baseline": 0.0,
+  "signs_match": true
+ }
+}

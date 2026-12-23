@@ -1,0 +1,362 @@
+{
+  "model": "HEG2D",
+  "lattice": "square",
+  "n_sites": 90,
+  "boundary": "P",
+  "params": {
+    "N_up": 45,
+    "N_dn": 45,
+    "rs": 30,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG2D/square_90_P_45_45_30",
+  "rows": [
+    {
+      "energy": -2.856357,
+      "sigma": 0.000018,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "Jastrow optimised at Gamma from random starting point 1",
+      "method_as_published": "SJ-VMC [Jastrow optimised at Gamma from random starting point 1] (arXiv:2405.00425)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0317373(2)",
+        "note": "Table III, Γ start 1, column SJ-VMC; sources/2405.00425.txt line 371; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2405.00425 text (sources/2405.00425.txt); Phys. Rev. B 110, 245145 not read, arXiv only",
+          "location": "Table III (txt lines 364-376), ks = Γ, start 1, column SJ-VMC",
+          "reported_as": "−0.0317373(2)",
+          "conversion": "-0.0317373 x 90 = -2.856357 (stored -2.856357); sigma 2e-7 x 90 = 0.000018 (stored 0.000018)",
+          "note": "90-electron paramagnetic fluid, square cell, rs = 30, Γ point, Ha per electron. Convention fixed by Table III's printed HF energy at Γ, -0.0196518, which QMBL's hf.mjs (2 square 45 45 30) reproduces as -0.0196517776. DMC 'extrapolated linearly to zero time step and infinite population' (txt line 303-306): projected.",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#98"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -2.262582,
+      "sigma": 0.000072,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "Jastrow optimised at Gamma from random starting point 2",
+      "method_as_published": "SJ-VMC [Jastrow optimised at Gamma from random starting point 2] (arXiv:2405.00425)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0251398(8)",
+        "note": "Table III, Γ start 2, column SJ-VMC; sources/2405.00425.txt line 372; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2405.00425 text (sources/2405.00425.txt); Phys. Rev. B 110, 245145 not read, arXiv only",
+          "location": "Table III (txt lines 364-376), ks = Γ, start 2, column SJ-VMC",
+          "reported_as": "−0.0251398(8)",
+          "conversion": "-0.0251398 x 90 = -2.262582 (stored -2.262582); sigma 8e-7 x 90 = 0.000072 (stored 0.000072)",
+          "note": "90-electron paramagnetic fluid, square cell, rs = 30, Γ point, Ha per electron. Convention fixed by Table III's printed HF energy at Γ, -0.0196518, which QMBL's hf.mjs (2 square 45 45 30) reproduces as -0.0196517776. DMC 'extrapolated linearly to zero time step and infinite population' (txt line 303-306): projected. The paper says starts 2 and 3 are trapped in non-fluid local minima; as VMC energies they remain valid upper bounds.",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#99"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -2.443554,
+      "sigma": 0.000063,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "Jastrow optimised at Gamma from random starting point 3",
+      "method_as_published": "SJ-VMC [Jastrow optimised at Gamma from random starting point 3] (arXiv:2405.00425)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0271506(7)",
+        "note": "Table III, Γ start 3, column SJ-VMC; sources/2405.00425.txt line 373; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2405.00425 text (sources/2405.00425.txt); Phys. Rev. B 110, 245145 not read, arXiv only",
+          "location": "Table III (txt lines 364-376), ks = Γ, start 3, column SJ-VMC",
+          "reported_as": "−0.0271506(7)",
+          "conversion": "-0.0271506 x 90 = -2.443554 (stored -2.443554); sigma 7e-7 x 90 = 0.000063 (stored 0.000063)",
+          "note": "90-electron paramagnetic fluid, square cell, rs = 30, Γ point, Ha per electron. Convention fixed by Table III's printed HF energy at Γ, -0.0196518, which QMBL's hf.mjs (2 square 45 45 30) reproduces as -0.0196517776. DMC 'extrapolated linearly to zero time step and infinite population' (txt line 303-306): projected. The paper says starts 2 and 3 are trapped in non-fluid local minima; as VMC energies they remain valid upper bounds.",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#100"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -2.8359,
+      "sigma": 0.0018,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "HF nodes; twist Gamma",
+      "method_as_published": "S-DMC (Slater-only fixed-node DMC) [HF nodes; twist Gamma] (arXiv:2405.00425)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.03151(2)",
+        "note": "Table IV, Γ start 1, column S-DMC; sources/2405.00425.txt line 387; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2405.00425 text (sources/2405.00425.txt); Phys. Rev. B 110, 245145 not read, arXiv only",
+          "location": "Table IV (txt lines 383-390), ks = Γ, start 1 (the S-DMC column repeats -0.03151(2) for starts 1-3), column S-DMC",
+          "reported_as": "−0.03151(2)",
+          "conversion": "-0.03151 x 90 = -2.8359 (stored -2.8359); sigma 0.00002 x 90 = 0.0018 (stored 0.0018)",
+          "note": "90-electron paramagnetic fluid, square cell, rs = 30, Γ point, Ha per electron. Convention fixed by Table III's printed HF energy at Γ, -0.0196518, which QMBL's hf.mjs (2 square 45 45 30) reproduces as -0.0196517776. DMC 'extrapolated linearly to zero time step and infinite population' (txt line 303-306): projected. The loader kept one of three identical S-DMC entries (starts 1-3), correctly.",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#101"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -2.87271,
+      "sigma": 0.00009,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "Jastrow optimised at Gamma, start 1",
+      "method_as_published": "SJ-DMC [Jastrow optimised at Gamma, start 1] (arXiv:2405.00425)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.031919(1)",
+        "note": "Table IV, Γ start 1, column SJ-DMC; sources/2405.00425.txt line 387; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2405.00425 text (sources/2405.00425.txt); Phys. Rev. B 110, 245145 not read, arXiv only",
+          "location": "Table IV (txt lines 383-390), ks = Γ, start 1, column SJ-DMC",
+          "reported_as": "−0.031919(1)",
+          "conversion": "-0.031919 x 90 = -2.87271 (stored -2.87271); sigma 0.000001 x 90 = 0.00009 (stored 0.00009)",
+          "note": "90-electron paramagnetic fluid, square cell, rs = 30, Γ point, Ha per electron. Convention fixed by Table III's printed HF energy at Γ, -0.0196518, which QMBL's hf.mjs (2 square 45 45 30) reproduces as -0.0196517776. DMC 'extrapolated linearly to zero time step and infinite population' (txt line 303-306): projected.",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#102"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -2.4084,
+      "sigma": 0.0063,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "Jastrow optimised at Gamma, start 2",
+      "method_as_published": "SJ-DMC [Jastrow optimised at Gamma, start 2] (arXiv:2405.00425)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.02676(7)",
+        "note": "Table IV, Γ start 2, column SJ-DMC; sources/2405.00425.txt line 388; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null
+      },
+      "defect": {
+        "flag": "source-says-biased",
+        "finding": "Table IV (txt lines 383-390), ks = Γ, start 2, column SJ-DMC: −0.02676(7) transcribed correctly (-0.02676 x 90 = -2.4084 (stored -2.4084); sigma 0.00007 x 90 = 0.0063 (stored 0.0063)), but the source says this SJ-DMC energy is biased: 'The S-DMC energy obtained with the HF wave function is lower than the SJ-DMC energy obtained using the wave functions from starting points 2 and 3 ... these Jastrow factor introduce features (\"quasinodes\") that are difficult for DMC to remove (i.e., would require much smaller time steps)' and 'the SJ wave functions from starting points 2 and 3 do not correspond to a fluid phase' (txt line 318-336). Fixed-node DMC with HF nodes cannot depend on the Jastrow factor once converged, so the 4.75e-3 Ha/e gap above S-DMC is time-step error, not a fixed-node energy. Flag the row (no record impact: it sits far above the record).",
+        "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#103 (qmbl-verify 2026-10-19)"
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -2.5632,
+      "sigma": 0.0018,
+      "energy_variance": null,
+      "dof": 90,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "Jastrow optimised at Gamma, start 3",
+      "method_as_published": "SJ-DMC [Jastrow optimised at Gamma, start 3] (arXiv:2405.00425)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:2405.00425 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.02848(2)",
+        "note": "Table IV, Γ start 3, column SJ-DMC; sources/2405.00425.txt line 389; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Table III (txt lines 371-376): the HF energy for the 90-electron square cell at rs=30 and Gamma is printed as -0.0196518 Ha/el. QMBL's own checks/heg-hf/hf.mjs (2 square 45 45 30, Gamma) gives -0.0196517776 (Ewald sum, uniform background, Madelung term included), so Hartree units, per electron and Ewald with Madelung included are fixed by that number. No sentence in the text names the Ewald sum or the Madelung term. Fig. 4 caption (txt line 505) subtracts 'the Madelung energy of a hexagonal lattice, -vM0/rs' from DMC energies, consistent with energies that contain the Madelung term. The Balder",
+        "secondary_of": null
+      },
+      "defect": {
+        "flag": "source-says-biased",
+        "finding": "Table IV (txt lines 383-390), ks = Γ, start 3, column SJ-DMC: −0.02848(2) transcribed correctly (-0.02848 x 90 = -2.5632 (stored -2.5632); sigma 0.00002 x 90 = 0.0018 (stored 0.0018)), but the source says this SJ-DMC energy is biased: 'The S-DMC energy obtained with the HF wave function is lower than the SJ-DMC energy obtained using the wave functions from starting points 2 and 3 ... these Jastrow factor introduce features (\"quasinodes\") that are difficult for DMC to remove (i.e., would require much smaller time steps)' and 'the SJ wave functions from starting points 2 and 3 do not correspond to a fluid phase' (txt line 318-336). Fixed-node DMC with HF nodes cannot depend on the Jastrow factor once converged, so the 3.03e-3 Ha/e gap above S-DMC is time-step error, not a fixed-node energy. Flag the row (no record impact: it sits far above the record).",
+        "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#104 (qmbl-verify 2026-10-19)"
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We used the variational and diffusion quantum Monte Carlo (VMC and DMC) methods [28] as implemented in the casino package [29].",
+          "location": "arXiv:2405.00425 (sources/2405.00425.txt), Sec. II (methods)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    }
+  ]
+}

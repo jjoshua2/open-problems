@@ -1,0 +1,22 @@
+[heg] HEG2D/square_58_P_29_29_30: all-electron Gaussian Metropolis, 128 chains, 58 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 3.0 h; seed 171217
+[heg] burn-in 2000 moves, step 1.324 bohr, 196.8 s
+[heg-ckpt] saved sampled blk 0 (4096 configs, 362.7s)
+[heg-ckpt] eval_e blk 0: saved 256/4096 (422.5s)
+[heg-ckpt] eval_e blk 0: saved 512/4096 (477.5s)
+[heg-ckpt] eval_e blk 0: saved 768/4096 (532.7s)
+[heg-ckpt] eval_e blk 0: saved 1024/4096 (585.1s)
+[heg-ckpt] eval_e blk 0: saved 1280/4096 (638.9s)
+[heg-ckpt] eval_e blk 0: saved 1536/4096 (693.9s)
+[heg-ckpt] eval_e blk 0: saved 1792/4096 (749.7s)
+[heg-ckpt] eval_e blk 0: saved 2048/4096 (805.8s)
+[heg-ckpt] eval_e blk 0: saved 2304/4096 (860.2s)
+[heg-ckpt] eval_e blk 0: saved 2560/4096 (917.2s)
+[heg-ckpt] eval_e blk 0: saved 2816/4096 (971.2s)
+[heg-ckpt] eval_e blk 0: saved 3072/4096 (1028.6s)
+[heg-ckpt] eval_e blk 0: saved 3328/4096 (1082.3s)
+[heg-ckpt] eval_e blk 0: saved 3584/4096 (1138.2s)
+[heg-ckpt] eval_e blk 0: saved 3840/4096 (1195.8s)
+[heg-ckpt] eval_e blk 0: saved 4096/4096 (1249.7s)
+[heg-ckpt] completed block 1 (4096/4096 samples, 1251.0s)
+[score] E/electron -0.03187759 +- 4.1e-06 Ha, status fail, qualified False
+[stats] wall_s=1270.47 user_s=4139.61 sys_s=1398.37 max_rss_kb=2272044

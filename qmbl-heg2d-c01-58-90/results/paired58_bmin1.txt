@@ -1,0 +1,5 @@
+base n 736 -31832.34 +- 5.95
+stack_half direct n 768 -31878.17 +- 5.55  diff vs base -45.83 +- 8.13  (-5.64 sigma)
+   reweighted -31865.15  gain -32.81
+frozen_half direct n 1120 -31876.27 +- 3.80  diff vs base -43.93 +- 7.06  (-6.22 sigma)
+   reweighted -31868.07  gain -35.73
