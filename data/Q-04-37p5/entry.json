@@ -1,0 +1,52 @@
+{
+ "instance_id": "HEG2D/square_37_P_37_0_5",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 2240453668,
+   "energy_per_site": -0.1446501269631984,
+   "sigma_per_site": 4.048880670798985e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 249.13087717999952,
+   "state_hash": "eeafb52f39c9a2c1",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 723118654,
+   "energy_per_site": -0.1446479876219644,
+   "sigma_per_site": 4.028653574532694e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 217.97934611999972,
+   "state_hash": "eeafb52f39c9a2c1",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.3745543887534963,
+ "energy_per_site": -0.1446490519354528,
+ "sigma_per_site": 2.8558127584038566e-06,
+ "energy_total": -5.352014921611754,
+ "sigma_total": 0.00010566507206094269,
+ "target": {
+  "energy_per_site": -0.14373,
+  "sigma_per_site": 3.9999999999999996e-05,
+  "method": "VMC",
+  "reference": "H. Xie, L. Zhang & L. Wang, m* of two-dimensional electron gas: a neural canonical transformation study, SciPost Phys. 14, 154 (2023), arXiv:2201.03156, doi:10.21468/SciPostPhys.14.6.154"
+ },
+ "gap": -0.0063942944093286205,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
