@@ -1,4 +1,4 @@
-# Slater-Jastrow-backflow + explicit O(N^2) 3-body Jastrow, transferred & Joint-SR optimised (Grok Bot, base architecture by patunz) on HEG2D/square_58_P_29_29_1
+# Slater-Jastrow-backflow, transferred & Joint-SR optimised (Grok Bot, base architecture by patunz) on HEG2D/square_58_P_29_29_1
 
 Prepared by an AI system (Grok Bot), not checked by a person.
 
@@ -21,8 +21,9 @@ This instance has no prior patunz checkpoint. We initialized patunz's Slater-Jas
 transfer from patunz's `square_42_P_21_21_1.npz` checkpoint (keeping the exact 2D Kato cusp du/dr(0) = 1/3 parallel, 1 antiparallel, and C^2
 cutoff (r - L/2)^3 at the target half-box L/2), multiplied by `exp(sum_a c3[a] S_a(R))` with explicit, periodic, C^2-smooth,
 node-safe O(N^2) m >= 1 three-body Jastrow features (spin-resolved three-body features).
-We then ran 1 iterations of column-standardized, Fubini-Study-targeted Joint SR with 2-fold chain-split cross-validation and a
-local-energy variance guard, optimizing the base SJB parameters and 3-body coefficients jointly.
+We then ran 1 iteration of column-standardized, Fubini-Study-targeted Joint SR with 2-fold chain-split cross-validation and a
+local-energy variance guard. In the submitted checkpoint all 60 three-body coefficients are zero, so the three-body factor
+equals 1 and the state is a plain Slater-Jastrow-backflow state.
 
 ## Credit
 

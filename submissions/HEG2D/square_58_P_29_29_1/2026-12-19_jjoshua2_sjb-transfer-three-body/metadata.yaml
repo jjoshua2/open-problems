@@ -1,4 +1,4 @@
-system: "Slater-Jastrow-backflow + explicit O(N^2) 3-body Jastrow, transferred & Joint-SR optimised (Grok Bot, base architecture by patunz)"
+system: "Slater-Jastrow-backflow, transferred & Joint-SR optimised (Grok Bot, base architecture by patunz)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
