@@ -13,11 +13,27 @@ Forecasts were committed before the dressed state was sampled.
 | 14 electrons, rs 9 | pairs and backflow | -59076 ± 10 | -66.2 ± 2.8 | -67.2 ± 2.2 | dcb0a81 |
 | 14 electrons, rs 4 | pairs and backflow | -82428 ± 24 | -66.0 ± 2.6 | -63.0 ± 1.9 | 5d24f41 |
 | 14 electrons, rs 9 | plus three-electron terms and pairing | -59177 ± 6 | -17.3 ± 0.7 | -16.7 ± 0.5 | 5ead489 |
+| 14 electrons, rs 8 | same | -63756 ± 11 | -17.5 ± 0.7 | -19.2 ± 0.6 | faefe2e |
+| 14 electrons, rs 7 | same | -68881 ± 9 | -19.2 ± 0.8 | -20.5 ± 0.7 | faefe2e |
+| 14 electrons, rs 6 | same | -74403 ± 10 | -21.0 ± 0.8 | -21.2 ± 0.7 | faefe2e |
+| 14 electrons, rs 4 | same | -82559 ± 16 | -25.6 ± 0.9 | -25.9 ± 0.9 | faefe2e |
+| 14 electrons, rs 3 | same | -73950 ± 24 | -30.8 ± 1.1 | -30.7 ± 0.9 | 4cd0f36 |
 
-- **It transfers.** All three forecasts agree with the direct samples within one combined error. The effective sample of the forecast is 97 to 100 percent.
+- **It transfers.** All eight forecasts agree with the direct samples within two combined errors, six of them within one. The effective sample of the forecast is 97 to 100 percent.
 - **It overlaps with other terms.** The three-electron terms take most of what the factor finds on a plain parent.
 - **The path matters less for a good parent.** The plain states prefer A read a little way along the drift path, the full state prefers A at the point itself.
 - **The inner state should be the full one.** With an inner state of pair terms only, the gain on the full rs 9 state is -8 to -9 instead of -17 (`inner.py`).
+
+## The strength of the factor hardly depends on density
+
+T is chosen cell by cell, by the energy it predicts. With K = 5e5 / (N rs^2), the kinetic energy scale in these units, the product T K is nearly the same everywhere:
+
+| rs | 3 | 4 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|
+| T K, full parent | .0156 | .0145 | .0137 | .0133 | .0129 | .0131 |
+| gain | -30.8 | -25.6 | -21.0 | -19.2 | -17.5 | -17.3 |
+
+On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. It has only been tested at 14 electrons.
 
 ## What changed from 2D
 
@@ -37,4 +53,4 @@ Larger cells, other shapes, twists, polarized gases. The estimate that about 50 
 
 ## Files
 
-`jstate3.py` (the state in JAX, readable reference), `engine3.cpp` with `fn3.py` (the same in C++, 100 microseconds per evaluation at 14 electrons), `opt3.py`, `parent.py`, `full.py`, `under.py` (refits), `dress3.py` (forecast and direct run), `inner.py`, `compare.py`, `balance.py`, `test3.py`, `test_engine3.py`. Weights and results in `data/`. The leaderboard version is `../../qmbl-heg3d-energy-factor/state.py`. Licence Apache-2.0. Starting weights: patunz (Apache-2.0).
+`jstate3.py` (the state in JAX, readable reference), `engine3.cpp` with `fn3.py` (the same in C++, 100 microseconds per evaluation at 14 electrons), `opt3.py`, `parent.py`, `full.py`, `under.py` (refits), `dress3.py` (forecast and direct run), `inner.py`, `compare.py`, `entry.py` (writes the leaderboard entry folder), `balance.py`, `test3.py`, `test_engine3.py`. Weights and results in `data/`. The leaderboard version is `../../qmbl-heg3d-energy-factor/state.py`. Licence Apache-2.0. Starting weights: patunz (Apache-2.0).
