@@ -26,13 +26,14 @@ def orbitals(par, G, N, even=False):
     h = np.where(lab >= 0, x[lab] * sg, 0.0); h = (h + h.T) / 2
     if even: return by_momentum(h, G, N)
     e, v = np.linalg.eigh(h); print("gap", round(e[N] - e[N - 1], 4), "band width", round(e[-1] - e[0], 2)); return v[:, :N]
-def by_momentum(h, G, N):
+def by_momentum(h, G, N, full=False):
     """occupied states of h with N / lx electrons at each momentum along x; the translation also flips the in-plane moment, so spin down carries (-1)^x"""
-    lx = G.lx; n = N // lx; assert n * lx == N; x = np.tile(G.lat.x, 2); sg = np.where(np.arange(2 * G.L) < G.L, 1.0, (-1.0) ** x); y = np.tile(G.lat.y, 2) + G.ly * (np.arange(2 * G.L) // G.L); out = []; gaps = []
+    lx = G.lx; n = N // lx; assert n * lx == N; x = np.tile(G.lat.x, 2); sg = np.where(np.arange(2 * G.L) < G.L, 1.0, (-1.0) ** x); y = np.tile(G.lat.y, 2) + G.ly * (np.arange(2 * G.L) // G.L); out = []; gaps = []; emp = []; eo = []; eu = []
     for q in range(lx // 2 + 1):                                  # momenta q and -q together, so the orbitals stay real
         k = 2 * np.pi * q / lx; f = [np.cos(k * np.arange(lx))] + ([np.sin(k * np.arange(lx))] if q % (lx // 2) else []); B = np.zeros((2 * G.L, 2 * G.ly * len(f)))
         for i, g in enumerate(f): B[np.arange(2 * G.L), y + 2 * G.ly * i] = sg * g[x] / np.linalg.norm(g)
-        e, v = np.linalg.eigh(B.T @ h @ B); m = n * len(f); out.append(B @ v[:, :m]); gaps.append((e[m - 1], e[m]))
+        e, v = np.linalg.eigh(B.T @ h @ B); m = n * len(f); out.append(B @ v[:, :m]); emp.append(B @ v[:, m:]); eo.append(e[:m]); eu.append(e[m:]); gaps.append((e[m - 1], e[m]))
+    if full: return np.concatenate(out, 1), np.concatenate(emp, 1), np.concatenate(eo), np.concatenate(eu)
     print("smallest direct gap", round(min(b - a for a, b in gaps), 4), "indirect", round(min(b for _, b in gaps) - max(a for a, _ in gaps), 4)); return np.concatenate(out, 1)
 def tables(st, G):
     """hopping and pair factors by displacement; the largest old distances are reused beyond the old size"""
