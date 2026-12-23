@@ -17,7 +17,7 @@ Tables are shared by all sites, so they carry over to other cells.
 
 - Build with `./build.sh`, then `python3 test_cbf.py full`.
 - `ttrain.py --kind cbf --init X.npz --out runs/Y --nel N`: resumable training. `tmeasure.py X.npz chains samples thin burn seed`: energy from random starts.
-- `transfer.py in out ly`: longer cell at the same width, any multiple of the spin period 16. **Changing the width fails** (the `b` table has a different slot count on wider cells); use `meanfield.py in out lx ly [nel]`, which refits the one-body Hamiltonian.
+- `cbf_transfer.py in out ly`: longer cell at the same width, any multiple of the spin period 16. **Changing the width fails** (the `b` table has a different slot count on wider cells); use `meanfield.py in out lx ly [nel]`, which refits the one-body Hamiltonian.
 - `cscreen.py`: share of the local-energy variance that new terms explain. `ablate.sh steps`: trains 6x16 with one block frozen at a time (written, never run).
 - `entry/`: log psi for the official verifier, and the three submitted checkpoints.
 - The engine has no diagonal hop t' yet.
