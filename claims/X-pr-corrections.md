@@ -11,3 +11,5 @@ branch: claude-pr-corrections-20261223
 **What would count as success, and as failure:** Success: the official verifier loads each state and each text matches its code. Failure: any state that doesn't load is reported and left alone.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**2026-12-23, 18:50Z:** #95 needs nothing more: Muse updated it with the same state and weights as fork PR 4 (hashes checked). Changes for #138, #141, #134, #139, #50, #19, #21, #42 and #90 are prepared and wait for M's yes. #89, #135, #158 and #97 will be corrected together with their better states.
