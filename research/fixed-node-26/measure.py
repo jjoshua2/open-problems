@@ -1,35 +1,89 @@
-"""Energy of a state from my own sampling: python measure.py weights.npz seed chains draws [random]      env NE, RS, STEP
-E_L of the front + K |grad chi|^2 over psi'^2 (same mean as the true local energy; gradient of the factor from 13 random directions).  Chains start from stored positions, or from uniform random ones.
+"""Energy of a state from my own sampling.
+
+    python measure.py weights.npz seed chains draws [--random] [--gradient] [--out result.json]        env NE, NU, RS, STEP
+
+The energy is the exact local energy of psi' averaged over psi'^2, with second derivatives by central differences along all coordinates.
+--gradient uses E_L of the front + K |grad chi|^2 instead (same mean for a smooth state, twice the spread, much cheaper in large cells).
+Chains start from stored positions, or from uniform random ones with --random.  The two forms are compared on part of the samples: a
+difference would mean a jump or a kink that the samples miss.
 """
 
-import sys, time, json
-import newton as nw, numpy as np, fn, cheap, smooth
+import argparse
+import json
+import time
+
+import numpy as np
+
+import cheap
+import fn
+import newton as nw
+import smooth
+
+
+def gradient_form(state, xs):
+    Pt, Pr, D, T0 = state
+    q = fn.mover_action(smooth.engine(Pt, nw.RS), cheap.pack(nw.C, Pt, Pr), D[2], [nw.form(D, T0)], xs)
+    return q[..., 3], q[..., 5]
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("weights")
+    p.add_argument("seed", type=int)
+    p.add_argument("chains", type=int)
+    p.add_argument("draws", type=int)
+    p.add_argument("--random", action="store_true")
+    p.add_argument("--gradient", action="store_true")
+    p.add_argument("--out")
+    a = p.parse_args()
+
+    *state, x = nw.load(a.weights)
+    plain = state[2] is None
+    clock = time.time()
+    if a.random:
+        x = fn.start(a.chains, a.seed)
+    else:
+        x = x[np.random.default_rng(a.seed).choice(len(x), a.chains, replace=a.chains > len(x))]
+    burn, block = 150 if a.random else 30, 32
+    logs, energies, difference = [], [], []
+    for k in range(0, a.draws, block):
+        n = min(block, a.draws - k)
+        xs, _, acc = nw.sample(*state, x, a.seed + k, burn if k == 0 else 0, n)
+        x = xs[:, -1]
+        log, e = gradient_form(state, xs) if a.gradient and not plain else nw.energy(*state, xs)
+        if not plain:
+            part = xs[:, :: max(1, n // 4)]
+            other = nw.energy(*state, part)[1] if a.gradient else gradient_form(state, part)[1]
+            difference.append((e[:, :: max(1, n // 4)] - other) * (-1 if a.gradient else 1))
+        logs.append(log)
+        energies.append(e)
+        done = np.concatenate(energies, 1)
+        print("%6d samples: %.2f +- %.2f  [%.0f s]" % (done.size, *fn.mean_se(done), time.time() - clock), flush=True)
+
+    e, log = np.concatenate(energies, 1), np.concatenate(logs, 1)
+    mean, se = fn.mean_se(e)
+    half = a.draws // 2
+    r = dict(
+        E=round(mean, 2),
+        se=round(se, 2),
+        sd=round(float(e.std()), 1),
+        samples=int(e.size),
+        chains=a.chains,
+        seed=a.seed,
+    )
+    r |= dict(start="random" if a.random else "stored", form="gradient" if a.gradient else "exact")
+    r |= dict(rhat_energy=round(float(fn.rhat(e)), 4), rhat_log=round(float(fn.rhat(log)), 4))
+    r |= dict(
+        halves=[round(float(e[:, :half].mean()), 1), round(float(e[:, half:].mean()), 1)], largest=round(float(e.max()))
+    )
+    r |= dict(acceptance=[round(float(v), 2) for v in acc], seconds=round(time.time() - clock))
+    if difference:
+        d = np.concatenate(difference, 1)
+        r["exact_minus_gradient_form"] = [round(float(v), 1) for v in fn.mean_se(d)]
+    print(json.dumps(r), flush=True)
+    if a.out:
+        json.dump(r, open(a.out, "w"), indent=1)
+
 
 if __name__ == "__main__":
-    seed, ch, dr = map(int, sys.argv[2:5])
-    Pt, Pr, D, T0, x = nw.load(sys.argv[1])
-    t = time.time()
-    rand = len(sys.argv) > 5
-    x = fn.start(ch, seed) if rand else x[np.random.default_rng(seed).choice(len(x), ch, replace=ch > len(x))]
-    xs, o, acc = nw.sample(Pt, Pr, D, T0, x, seed, 150 if rand else 30, dr)
-    ts = time.time() - t
-    l, e = o[..., 0], o[..., 4]
-    if D is not None:
-        q = fn.mover_action(smooth.engine(Pt, nw.RS), cheap.pack(nw.C, Pt, Pr), D[2], [nw.form(D, T0)], xs)
-        l, e = q[..., 3], q[..., 5]
-    m, se = fn.mean_se(e)
-    b = e.reshape(ch, -1)
-    r = dict(
-        E=round(m, 2),
-        se=round(se, 2),
-        sd=round(float(b.std()), 1),
-        rhat=[round(float(fn.rhat(b)), 4), round(float(fn.rhat(l)), 4)],
-        samples=b.size,
-        acceptance=[round(float(a), 2) for a in acc],
-        start="random" if rand else "stored",
-        halves=[round(float(b[:, : dr // 2].mean()), 1), round(float(b[:, dr // 2 :].mean()), 1)],
-        largest=round(float(b.max()), 0),
-        seconds=[round(ts), round(time.time() - t)],
-    )
-    print(json.dumps(r), flush=True)
-    np.savez(sys.argv[1].replace(".npz", f"_e{seed}.npz"), e=e, x=xs[:, -1], l=l)
+    main()

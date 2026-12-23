@@ -14,7 +14,7 @@ The plane-wave row is at time step 10, the others at 5. All three share one posi
 
 The entry in [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) claims -31962.1 ± 1.4 with other zeros. The projection above is not an entry (it is not an explicit state), but fixed-node energies are upper bounds. So a state of about -31996 exists on zeros we already have.
 
-**What came of it:** [METHOD.md](METHOD.md) describes a correction that recovers about 40 percent of that missing energy with one number, and its test at 42 electrons.
+**What came of it:** [METHOD.md](METHOD.md) describes a correction built from the state's own local energy, with forecasts that held at 26 and 42 electrons. After a refit the explicit state at 26 electrons is at -31975.8 ± 2.3.
 
 ## Checks
 

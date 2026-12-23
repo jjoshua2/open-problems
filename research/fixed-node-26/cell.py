@@ -1,7 +1,7 @@
 """Take one cell through all steps: start from another cell's plain state, refit, forecast (committed and pushed before the test), test, joint
 refit, energy from stored and from random starts.  Finished steps are skipped, so an interrupted run can be repeated.
 
-    python cell.py N rs source_plain.npz N_source rs_source folder [first_step]
+    python cell.py CELL rs source_plain.npz N_source rs_source folder        CELL: 42 for 21 + 21 electrons, 21p for 21 with one spin
 """
 
 import os
@@ -9,21 +9,22 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PYTHON = sys.executable
 
 
-def run(name, out, env, *command):
-    """one step; its output goes to <folder>/<name>.log, `out` is the file that shows that it is finished"""
-    if out and os.path.exists(out):
+def run(name, out, env, *command, partial=None):
+    """one step; its output goes to <folder>/<name>.log, `out` is the file that shows that it is finished.  A step that writes its
+    file again and again writes to `partial`, which gets its final name at the end."""
+    if os.path.exists(out):
         return
     log = f"{FOLDER}/{name}.log"
     with open(log, "w") as f:
-        code = subprocess.run(
-            [PYTHON, "-u", *map(str, command)], cwd=HERE, env=env, stdout=f, stderr=subprocess.STDOUT
-        ).returncode
+        command = [sys.executable, "-u", *map(str, command)]
+        code = subprocess.run(command, cwd=HERE, env=env, stdout=f, stderr=subprocess.STDOUT).returncode
     print(f"[{name}] " + open(log).read().strip().split("\n")[-1][:300], flush=True)
     if code:
         sys.exit(f"{name} failed, see {log}")
+    if partial:
+        os.rename(partial, out)
 
 
 def publish(message, *files):
@@ -34,21 +35,26 @@ def publish(message, *files):
 
 
 if __name__ == "__main__":
-    N, RS, SOURCE, N1, RS1, FOLDER = sys.argv[1:7]
+    CELL, RS, SOURCE, N1, RS1, FOLDER = sys.argv[1:7]
+    N = int(CELL.rstrip("p"))
+    env = {**os.environ, "NE": str(N), "NU": str(N if CELL.endswith("p") else N // 2), "RS": RS}
     os.makedirs(FOLDER, exist_ok=True)
-    env = {**os.environ, "NE": N, "RS": RS}
     start, plain, dressed, joint = (f"{FOLDER}/{k}.npz" for k in ("start", "plain", "dressed", "joint"))
-    report, final = f"data/forecast_{N}_{RS}.json", f"data/own_energy{N}_{RS}.npz"
+    report, final = f"data/forecast_{CELL}_{RS}.json", f"data/own_energy{CELL}_{RS}.npz"
+    energy = [f"data/energy_{CELL}_{RS}_{k}.json" for k in ("stored", "random")]
+    title = f"{N} {'polarized ' if CELL.endswith('p') else ''}electrons at rs {RS}"
+
     run("start", start, env, "transfer.py", SOURCE, N1, RS1, start)
-    run("plain", plain, env, "newton.py", start, plain, 12, 16, "alone")
+    partial = f"{FOLDER}/running.npz"
+    run("plain", plain, env, "newton.py", start, partial, 12, 16, "alone", partial=partial)
     if not os.path.exists(dressed):
         run("forecast", dressed, env, "forecast.py", "forecast", plain, dressed, 901, 48, report)
-        publish(f"Forecast for {N} electrons at rs {RS}, before sampling", report)
-        run("test", None, env, "forecast.py", "test", dressed, 902, 48, report)
-        publish(f"Test of the forecast for {N} electrons at rs {RS}", report)
-    run("joint", joint, env, "newton.py", dressed, joint, 10, 12, "joint")
-    run("stored", f"{FOLDER}/joint_e903.npz", env, "measure.py", joint, 903, 256, 64)
-    run("random", f"{FOLDER}/joint_e904.npz", env, "measure.py", joint, 904, 256, 48, "random")
-    if not os.path.exists(f"{HERE}/{final}"):
-        subprocess.run(["cp", joint, f"{HERE}/{final}"], check=True)
-        publish(f"Refitted state for {N} electrons at rs {RS}", final)
+        publish(f"Forecast for {title}, before sampling", report)
+    if not os.path.exists(f"{FOLDER}/test.log"):
+        run("test", f"{FOLDER}/test.done", env, "forecast.py", "test", dressed, 902, 48, report)
+        publish(f"Test of the forecast for {title}", report)
+    run("joint", joint, env, "newton.py", dressed, partial, 10, 12, "joint", partial=partial)
+    run("stored", f"{HERE}/{energy[0]}", env, "measure.py", joint, 903, 256, 64, "--out", energy[0])
+    run("random", f"{HERE}/{energy[1]}", env, "measure.py", joint, 904, 256, 64, "--random", "--out", energy[1])
+    subprocess.run(["cp", joint, f"{HERE}/{final}"], check=True)
+    publish(f"Refitted state and energy for {title}", final, *energy)
