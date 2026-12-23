@@ -91,7 +91,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 
 - Three open pull requests have a better sibling of ours on the same cell: [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57) (by #98), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) (by #141) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) (by #95). [#79](https://github.com/quantum-many-body-leaderboard/open-problems/pull/79) and [#92](https://github.com/quantum-many-body-leaderboard/open-problems/pull/92) also overlap, but the evidence is mixed.
 - [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) can't become records: both cells now have exact rows in the official data, submitted from this account.
-- Which branches to delete, and whether to tag the ones with unique commits first: [CLEANUP.md](CLEANUP.md).
+- Run the one command in [CLEANUP.md](CLEANUP.md) that deletes the 36 branches M approved on 2026-12-23. The other 18 on that page still need M's decision.
 
 ## How this was made, and its limits
 
