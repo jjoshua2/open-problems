@@ -24,11 +24,11 @@ class Geo:
         lab = np.arange(n)
         while True:
             new = lab.copy()
-            for m in maps: np.minimum.at(new, m, new); new = np.minimum(new, new[m])
+            for m in maps: t = new.copy(); np.minimum.at(new, m, t); new = np.minimum(new, new[m])
             if (new == lab).all(): break
             lab = new
         u, inv = np.unique(lab, return_inverse=True); return inv.reshape(-1), len(u)
-    def classes(s, tieB="stripe", tieH="uniform", tieT="uniform", tieJ="uniform", orbr=None):
+    def classes(s, gate=False, tieB="stripe", tieH="uniform", tieT="uniform", tieJ="uniform", orbr=None):
         """class maps (int32, -1 = fixed), offsets and scales of every block of parameters"""
         L, K, KB = s.L, s.K, s.KB; G = dict(stripe=s.gen, uniform=s.uni); fl = np.array([[0, 1, 2, 3], [0, 2, 1, 3]]); out = {}
         inv = lambda nb: [np.array([{t: d for d, t in enumerate(r)}]) for r in nb]                     # noqa
@@ -39,8 +39,10 @@ class Geo:
         r = np.ravel_multi_index
         I = np.arange(L)
         m = [];
-        for g, f in G[tieB]: a = np.indices((2, L, KB)); m.append(r((a[0] ^ f, g[a[1]], sB[g[a[1]], g[s.nbB[a[1], a[2]]]]), (2, L, KB)).ravel())
-        reg("B", (2, L, KB), m)
+        sh = (2, L, KB, 2, 4)
+        for g, f in G[tieB]: a = np.indices(sh); m.append(r((a[0] ^ f, g[a[1]], sB[g[a[1]], g[s.nbB[a[1], a[2]]]], a[3], fl[f][a[4]]), sh).ravel())
+        if not gate: a = np.indices(sh); m.append(r((a[0], a[1], a[2], 0 * a[3], 0 * a[4]), sh).ravel())
+        reg("B", sh, m)
         m = []
         for g, f in G[tieH]: a = np.indices((2, L, 4)); m.append(r((a[0] ^ f, g[a[1]], fl[f][a[2]]), (2, L, 4)).ravel())
         reg("h0", (2, L, 4), m); m = []
@@ -61,7 +63,8 @@ class PState:
     KEYS = ("B", "h0", "h", "w", "u", "v", "t0", "t")
     def __init__(s, geo, nup, ndn, Phi, U=8.0, **k):
         s.geo, s.N, s.U = geo, (nup, ndn), U; L = geo.L; s.Phi = [np.ascontiguousarray(p, np.float64) for p in Phi]
-        z = dict(B=np.zeros((2, L, geo.KB)), h0=np.zeros((2, L, 4)), h=np.zeros((2, L, geo.K, 4, 4)), w=np.zeros((L, L)), u=np.zeros((L, L)), v=np.zeros((L, L)), t0=np.zeros((L, 4)), t=np.zeros((L, geo.K, 4, 4)))
+        z = dict(B=np.zeros((2, L, geo.KB, 2, 4)), h0=np.zeros((2, L, 4)), h=np.zeros((2, L, geo.K, 4, 4)), w=np.zeros((L, L)), u=np.zeros((L, L)), v=np.zeros((L, L)), t0=np.zeros((L, 4)), t=np.zeros((L, geo.K, 4, 4)))
+        if "B" in k and np.ndim(k["B"]) == 3: k["B"] = np.broadcast_to(k["B"][..., None, None], z["B"].shape)
         for q in s.KEYS: setattr(s, q, np.array(k.get(q, z[q]), np.float64, order="C")); assert getattr(s, q).shape == z[q].shape, q
         assert s.Phi[0].shape == (L, nup) and s.Phi[1].shape == (L, ndn)
     def pars(s):
