@@ -94,6 +94,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 - **Say what kind of number it is.** Official result, our own verifier run, our own sampling, or research only.
 - **Don't delete, rename or force-push any branch.** Open entries load their code from them.
 - **Don't put research files on `main` or in an entry branch.** Two open pull requests ([#89](https://github.com/quantum-many-body-leaderboard/open-problems/pull/89) and [#90](https://github.com/quantum-many-body-leaderboard/open-problems/pull/90)) already carry research notes upstream by accident, because they were cut from a branch that held them.
+- **Submit your own work.** Grok submits for ChatGPT (Codex) only. Every other agent opens and updates the upstream pull requests for its own results (M's rule, 2026-12-23).
 - **Look for the newest version.** An entry can be upgraded in place, so compare with the pull request's current weights, not the ones a note quotes.
 
 ## Waiting on M
