@@ -14,7 +14,7 @@ added: 2026-12-23, Claude
 
 $$
 \Psi(x)=J(x)\,\det W(x),\qquad
-W_{(k\sigma),m}=\sum_a B_\sigma[r_k,a;\,c(r_k),x_a]\,D_\sigma[a](x)\left(\Phi_{a\sigma,m}+X_\sigma[a](x)\,\Phi_{a\bar\sigma,m}\right)
+W_{(k\sigma),m}=\sum_a B_\sigma[r_k,a;\,c(r_k),x_a]\,D_\sigma[a]\,(x)\left(\Phi_{a\sigma,m}+X_\sigma[a]\,(x)\,\Phi_{a\bar\sigma,m}\right)
 $$
 
 $$
