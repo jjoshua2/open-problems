@@ -14,6 +14,23 @@ jax.config.update('jax_compilation_cache_dir', '/home/claude/q04/jaxcache'); jax
 from par import kernel
 info, _, _, K = kernel(PR)
 KEPT = []
+# Saving inside a block (a block of the largest cells takes a quarter of an hour): the results of the kernel calls since the last
+# full save are kept by their input, so that a resumed run repeats the block from memory.
+import time as _t, pickle as _p, hashlib as _h
+from resume import CK
+class Mid:
+    f = CK + '.mid'
+    def __init__(s): s.d = {}; s.new = {}; s.t = _t.time(); s.old = _p.load(open(s.f, 'rb')) if os.path.exists(s.f) else {}
+    def key(s, *a): return _h.blake2b(b''.join(np.asarray(z).tobytes() for z in a), digest_size=16).digest()
+    def get(s, k): return s.old.get(k)
+    def put(s, k, v):
+        s.new[k] = v
+        if _t.time() - s.t > float(os.environ.get('CK_EVERY', '240')):
+            with open(s.f + '.tmp', 'wb') as f: _p.dump(s.new, f)
+            os.replace(s.f + '.tmp', s.f); s.t = _t.time()
+    def block(s): s.new = {}
+MID = Mid()
+def _save_block(*a): _save(*a); MID.block()
 def _runner(cell, n_chains, moves):
     """The same moves as collect()'s run(): the verifier's own random numbers, the kernel's log|psi|."""
     from functools import partial
@@ -24,20 +41,24 @@ def _runner(cell, n_chains, moves):
     rnd = jax.jit(lambda key, k: jax.vmap(one)(jax.random.split(key, k)), static_argnums=1)
     def run(key, x, la, step, k):
         d, u = rnd(key, k)
-        x, la, a = K.run(np.asarray(x), np.asarray(la), float(step), np.asarray(d), np.asarray(u), cell.A)
+        h = MID.key(x, la, step, jax.random.key_data(key) if jnp.issubdtype(key.dtype, jax.dtypes.prng_key) else key); r = MID.get(h)
+        if r is None: r = K.run(np.asarray(x), np.asarray(la), float(step), np.asarray(d), np.asarray(u), cell.A)
+        MID.put(h, tuple(np.asarray(z) for z in r)); x, la, a = r
         return x, la, jnp.asarray(a).mean(0)
     return run
 def _host(cell, ewald):
     pe = jax.jit(jax.vmap(ewald.energy_fn(cell.n)))
     def f(x):
-        x = np.asarray(x); la, lap, g2 = K.lap(x); t = -.5 * (lap + g2)
+        x = np.asarray(x); h = MID.key(x); r = MID.get(h)
+        if r is None: r = K.lap(x)
+        MID.put(h, r); la, lap, g2 = r; t = -.5 * (lap + g2)
         if len(KEPT) < 4000: KEPT.append((x[0], t[0]))
         return (t + np.asarray(pe(x))).astype(complex), t.astype(complex), .5 * g2
     return f
 src = ins(src, "    eloc = jax.jit(local_energy_parts_fn(model, variables, cell, ewald, method))\n",
           "    eloc = _host(cell, ewald)\n")
 src = ins(src, "    run = jax.jit(run, static_argnums=4)\n", "    run = _runner(cell, n_chains, moves)\n")
-CT.__dict__.update(_save=_save, _load=_load, EVERY=EVERY, _runner=_runner, _host=_host)
+CT.__dict__.update(_save=_save_block, _load=_load, EVERY=EVERY, _runner=_runner, _host=_host)
 exec(compile(src, 'collect+resume+kernel', 'exec'), CT.__dict__)
 _col = CT.collect
 def collect(model, variables, *a, **k):
@@ -51,7 +72,7 @@ if KM != 'fwdlap': MO.kinetic_methods = lambda model, second=False: ('fdpsi', KM
 # Entries whose JAX function is too slow for the gates (the flow states solve 64 fixed points per call): the gates then ask the
 # kernel, which the repeat check ties to the entry's own function in every block, and FD_CHECK compares the kernel's kinetic
 # energy with finite differences of the entry's own log psi.
-KG = 'flow2d' in K.l._name or os.environ.get('KG') == '1'
+KG = 'flow2d' in K.l._name or 'flow26' in K.l._name or os.environ.get('KG') == '1'
 if KG:
     lpe0 = CT.local_energy_parts_fn
     from qrec_verify import molecule as MO2

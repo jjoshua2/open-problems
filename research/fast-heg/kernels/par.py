@@ -95,6 +95,8 @@ def kernel(P_): # P_ = PR number
         from parflow import flow;P,lib=flow(info,inst,p)
     elif 'node' in p and 'node_ext' not in p:
         from parmodes import modes3;P,lib=modes3(info,inst,p)
+    elif 'pf_w' in p:
+        from parpair import pair26;P,lib=pair26(info,inst,p)
     elif 'triad_flow' in p:
         from par26 import flow26;P,lib=flow26(info,inst,p)
     elif 'crowd' in p:
