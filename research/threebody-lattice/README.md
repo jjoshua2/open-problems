@@ -20,4 +20,4 @@ Build with `../hubbard-backflow/build.sh`, then `build.sh` here (`PY=` picks the
 
 `load()` in `big.py` reads the 6x48 states from [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) (Apache-2.0; two of the three are VarBench's), cloned to `/home/claude/ext`.
 
-`results/`: all small-cell runs, the fit tables, and `lam1_n132.npy`, the 215 stored coefficients of the best version (195 independent), in the order of `geom()["names"] + spec()["names"]`.
+`results/`: all small-cell runs, the fit tables, and `lam1_n132.npy`, the 205 stored coefficients of the best version (195 independent), in the order of `geom()["names"] + spec()["names"]`.
