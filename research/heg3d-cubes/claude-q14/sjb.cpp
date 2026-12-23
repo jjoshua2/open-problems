@@ -164,15 +164,7 @@ extern "C" void hmc(int nw,double*R,double*lp,int nt,int nl,double eps,uint64_t 
     lp[k]=l;}}
   st[0]=acc/(nw*(double)nt);}
 
-// The verifier's sampler: Gaussian Metropolis with all-electron (mode 0) or one-electron (mode 1) moves, positions wrapped into the cell
-extern "C" void metro(int nw,double*R,double*lp,int nmv,double step,int mode,uint64_t seed,double*acc){const int N=3*S.n;
-  #pragma omp parallel
-  {ftz();W w;V x(N),g(N);
-  #pragma omp for schedule(dynamic,1)
-  for(int k=0;k<nw;k++){std::mt19937_64 rng(seed*1000003+k);std::normal_distribution<double> nd;std::uniform_real_distribution<double> ud;double*r=R+(size_t)k*N,l=core(r,g.data(),w,false);int a=0;
-    for(int t=0;t<nmv;t++){memcpy(x.data(),r,8*N);if(mode==0)for(int i=0;i<N;i++)x[i]+=step*nd(rng);else{int e=3*(int)(ud(rng)*S.n);for(int i=e;i<e+3;i++)x[i]+=step*nd(rng);}
-      for(int i=0;i<N;i++)x[i]-=S.L*std::floor(x[i]/S.L);double m=core(x.data(),g.data(),w,false);if(std::log(ud(rng))<2*(m-l)){memcpy(r,x.data(),8*N);l=m;a++;}}
-    lp[k]=l;acc[k]=a/(double)nmv;}}}
+#include "fast.inc"
 extern "C" void logs(int nw,const double*R,double*lp){
   #pragma omp parallel
   {ftz();W w;V g(3*S.n);

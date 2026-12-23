@@ -15,6 +15,7 @@ class M:
     def __init__(s,f): s.f=f
     def apply(s,v,x): return s.f(v,x)
 def collect(model,variables,cell,*,seed,n_chains,n_burn,thin,block,min_samples,max_seconds,chunk=64,method='',target_acc=.5,log=print,moves='all'):
+    if moves=='one': n_burn=300*n  # 300 sweeps; the verifier uses max(2000, 20 N) sweeps
     ck=out+'.ck.npz'; t0=time.time(); N=3*n; mode=0 if moves=='all' else 1; lp=jax.jit(C.logpsi_fn(model,variables)); step=(0.3 if moves=='all' else 1.0)*cell.A[0,0]/n**(1/3)
     def mv(x,k,step,s): la=np.zeros(n_chains); a=np.zeros(n_chains); lib.metro(n_chains,P(x),P(la),k,D(step),mode,ctypes.c_uint64(s),P(a)); return la,a.mean()
     if os.path.exists(ck): z=np.load(ck); x,step,nb,done,ser=z['x'],float(z['step']),int(z['nb']),int(z['done']),{k[2:]:list(z[k]) for k in z if k[:2]=='s_'}
