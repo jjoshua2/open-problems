@@ -75,8 +75,9 @@ def build(instance):
             cut = jnp.maximum(1 - r2 / Lc ** 2, 0.) ** 3
             c = jnp.arange(K) * H_KNOT
             # exp(-(r-c)^2/2w^2) + exp(-(r+c)^2/2w^2), written as one product
-            env = 2 * cut * offd * jnp.exp(-r2 / (2 * W_KNOT ** 2))
-            B = env[..., None] * jnp.cosh(r[..., None] * (c / W_KNOT ** 2)) * jnp.exp(-c ** 2 / (2 * W_KNOT ** 2))
+            env = cut * offd * jnp.exp(-r2 / (2 * W_KNOT ** 2))
+            t = jnp.exp(r[..., None] * (c / W_KNOT ** 2))
+            B = env[..., None] * (t + 1 / t) * jnp.exp(-c ** 2 / (2 * W_KNOT ** 2))
             xi = 0.
             if l == 0:
                 U = U - 0.5 * jnp.sum(cut * (ms * rs / 3 * CUSP_F[0] * jnp.exp(-r / CUSP_F[0]) + mo * rs * CUSP_F[1] * jnp.exp(-r / CUSP_F[1])))
