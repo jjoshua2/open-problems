@@ -26,6 +26,9 @@ def symmetrise(H, G):
     return H
 def carry(st, lx, ly, lam, nel=None, cache=None):
     N = nel or st.N * lx * ly // st.geo.L; G = cbf.Geo(lx, ly, lam, 0, st.geo.rb); H = hamiltonian(*bonds(st, cache), G); e, v = np.linalg.eigh(H); r = np.linalg.eigvalsh(symmetrise(H, G))
+    if e[N] - e[N - 1] < 1e-3:                               # open shell: a weak standing wave picks real, reflection-even combinations of the degenerate +-k orbitals; it breaks the stripe translation
+        x, y = np.tile(G.lat.x, 2), np.tile(G.lat.y + .5, 2); wave = lambda p, m: H + np.diag(.02 * np.cos(2 * np.pi * p * x / lx) * np.cos(2 * np.pi * m * y / ly)); T = [(np.diff(np.linalg.eigvalsh(wave(p, m))[N - 1:N + 1])[0], p, m) for p in range(lx // 2 + 1) for m in range(ly // 2 + 1)]
+        gap, p, m = max(T); print("open shell, split by the wave", (p, m), "gap", round(gap, 4)); e, v = np.linalg.eigh(wave(p, m))
     print(f"{lx}x{ly} lam {lam} N {N} gap {e[N] - e[N - 1]:.4f} symmetry defect {abs(e - r).max():.1e}"); b, k = mf.tables(st, G)
     return cbf.State(G, N, v[:, :N], b, U=st.U, t2=st.t2, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")})
 if __name__ == "__main__": st, _ = cbf.load(sys.argv[1]); carry(st, *map(int, sys.argv[3:]), cache=sys.argv[1] + ".bonds.pkl").save(sys.argv[2], it=0)
