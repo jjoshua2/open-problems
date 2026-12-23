@@ -39,21 +39,28 @@ struct Pars {                            // plain pointers from Python
   int L, N[2], K, KB, mix; double U; const int *nn, *nb, *nbB;      // hop neighbours (L,4), field neighbours (L,K), B slots (L,KB)
   const double *Phi[2], *B, *h0, *h, *w, *u, *v, *t0, *t, *e0, *e;      // Phi (L,N), B (2,L,KB,2,4), h0 (2,L,4), h (2,L,K,4,4), t0 (L,4), t (L,K,4,4), e0 (2,L,4), e (2,L,K,4,4)
 };
-struct Model : Pars { std::vector<std::vector<std::pair<int, int>>> rnb, rB;   // rB[a]: (i, slot) with nbB[i][slot] = a
-  bool gated;
-  double bv(int t, int i, int d, int c, int xa) const { return B[(((size_t)t * L + i) * KB + d) * 8 + 4 * c + xa]; }
-  void prep() { rnb.resize(L); rB.resize(L); for (int j = 0; j < L; j++) { for (int d = 0; d < K; d++) rnb[nb[j * K + d]].push_back({j, d}); for (int d = 0; d < KB; d++) rB[nbB[j * KB + d]].push_back({j, d}); }
-    gated = false; for (size_t q = 0; q < (size_t)2 * L * KB && !gated; q++) for (int e = 1; e < 8; e++) if (B[8 * q + e] != B[8 * q]) { gated = true; break; } } };
+struct Model : Pars { std::vector<int> rBi, rBo; std::vector<std::vector<std::pair<int, int>>> rnb, rB;   // rB[a]: (i, slot) with nbB[i][slot] = a
+  bool gated; std::vector<double> cB, cht;      // tables with equal sites merged: cB[repB[t][i]][slot][8]; cht[rep][K][16] for h, e (per spin) and t
+  std::vector<int> repB, repH, repE, repT; std::vector<double> tB, tH, tE, tT;
+  static void merge(const double* a, int n, size_t w, std::vector<int>& rep, std::vector<double>& tab) { rep.resize(n); tab.clear(); int m = 0; for (int i = 0; i < n; i++) { int f = -1; for (int j = 0; j < m; j++) if (!memcmp(&tab[(size_t)j * w], a + (size_t)i * w, w * 8)) { f = j; break; } if (f < 0) { tab.insert(tab.end(), a + (size_t)i * w, a + (size_t)(i + 1) * w); f = m++; } rep[i] = f; } }
+  const double* rowB(int t, int i) const { return &tB[(size_t)repB[t * L + i] * KB * 8]; }
+  const double* rowH(int t, int i) const { return &tH[(size_t)repH[t * L + i] * K * 16]; }
+  const double* rowE(int t, int i) const { return &tE[(size_t)repE[t * L + i] * K * 16]; }
+  const double* rowT(int i) const { return &tT[(size_t)repT[i] * K * 16]; }
+  double bv(int t, int i, int d, int c, int xa) const { return rowB(t, i)[d * 8 + 4 * c + xa]; }
+  void flat() { rBi.assign((size_t)L * KB, 0); rBo = rBi; for (int j = 0; j < L; j++) { if ((int)rB[j].size() != KB) abort(); for (int d = 0; d < KB; d++) { rBi[j * KB + d] = rB[j][d].first; rBo[j * KB + d] = rB[j][d].second * 8; } } }
+  void prep() { merge(B, 2 * L, (size_t)KB * 8, repB, tB); merge(h, 2 * L, (size_t)K * 16, repH, tH); merge(t, L, (size_t)K * 16, repT, tT); if (mix) merge(e, 2 * L, (size_t)K * 16, repE, tE); rnb.resize(L); rB.resize(L); for (int j = 0; j < L; j++) { for (int d = 0; d < K; d++) rnb[nb[j * K + d]].push_back({j, d}); for (int d = 0; d < KB; d++) rB[nbB[j * KB + d]].push_back({j, d}); }
+    flat(); gated = false; for (size_t q = 0; q < (size_t)2 * L * KB && !gated; q++) for (int e = 1; e < 8; e++) if (B[8 * q + e] != B[8 * q]) { gated = true; break; } } };
 template <class R> struct Side { int L, N, t0, t1, off[2]; std::vector<R> T; std::vector<int> at; double logdet; int sg;      // L: columns of T; at[k] = site + spin * L0
-  int nA, A[RM], As[RM], At[RM]; int Aq[RM]; int nr, rt[4], rk[4], ro[4], rn[4], rc[4]; int r; double S[RM * RM], det; std::vector<R> U, V, X; bool touched;   // changed columns A (site As, spin At); changed rows
-  int nk; int kn[RM * 8]; int cp[RM + 1]; int ci[RM * 30]; double cv[RM * 30]; double nrow[4][64]; int nsite[4][64]; int nrw; };
+  int nA, A[RM], As[RM], At[RM]; int Aq[RM]; int nr, rt[4], rk[4], ro[4], rn[4], rc[4]; int r; double det; std::vector<R> U, V, X; bool touched;   // changed columns A (site As, spin At); changed rows
+  int nk; int kn[RM * 8]; int cs[RM], ce[RM], cw[RM]; int ci[RM * 30]; R cv[2][RM * 30]; int sw; alignas(64) R St[(RM + 16) * (RM + 16)]; double nrow[4][64]; int nsite[4][64]; int nrw; };
 template <class R> struct Chain {
   const Model* m; int L, ns; std::vector<int8_t> s; Side<R> z[2]; std::vector<int> idx; std::vector<double> D, ld0; std::vector<double> fq, fs, fp, M, Mi, W; std::vector<I> piv; std::vector<double> work; double lj; Rng r; long acc = 0, prop = 0; int a, b, na, nb_; double dj; std::vector<int> mark; std::vector<double> XX; int nc, cand[2 * RM]; double nl[2][2 * RM], nD[2][2 * RM], nX[2][2 * RM]; bool chg[2 * RM];
   void init(const Model* m_) { m = m_; L = m->L; s.assign(L, 0); fq.assign(L, 0); fs = fq; fp = fq; mark.assign(L, 0); idx.assign(2 * L, -1); D.assign(2 * L, 0); ld0 = D; XX = D; ns = m->mix ? 1 : 2;
     for (int q = 0; q < ns; q++) { auto& c = z[q]; c.t0 = q; c.t1 = m->mix ? 1 : q; c.L = m->mix ? 2 * L : L; c.N = m->mix ? m->N[0] + m->N[1] : m->N[q]; c.off[0] = 0; c.off[1] = m->mix ? L : 0; c.T.assign((size_t)c.N * c.L, 0); c.at.assign(c.N, 0); c.U.assign((size_t)RM * c.L, 0); c.V.assign((size_t)RM * c.N, 0); c.X = c.V; } }
-  double field(int t, int i, const int8_t* st) const { double x = m->h0[(t * L + i) * 4 + st[i]]; const double* h = m->h + (size_t)(t * L + i) * m->K * 16 + 4 * st[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + st[m->nb[i * m->K + d]]]; return x; }
-  double xfield(int t, int i, const int8_t* st) const { double x = m->e0[(t * L + i) * 4 + st[i]]; const double* h = m->e + (size_t)(t * L + i) * m->K * 16 + 4 * st[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + st[m->nb[i * m->K + d]]]; return x; }
-  double jlocal() const { double x = 0; for (int i = 0; i < L; i++) { x += m->t0[4 * i + s[i]]; const double* h = m->t + (size_t)i * m->K * 16 + 4 * s[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + s[m->nb[i * m->K + d]]]; } return x; }
+  double field(int t, int i, const int8_t* st) const { double x = m->h0[(t * L + i) * 4 + st[i]]; const double* h = m->rowH(t, i) + 4 * st[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + st[m->nb[i * m->K + d]]]; return x; }
+  double xfield(int t, int i, const int8_t* st) const { double x = m->e0[(t * L + i) * 4 + st[i]]; const double* h = m->rowE(t, i) + 4 * st[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + st[m->nb[i * m->K + d]]]; return x; }
+  double jlocal() const { double x = 0; for (int i = 0; i < L; i++) { x += m->t0[4 * i + s[i]]; const double* h = m->rowT(i) + 4 * s[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + s[m->nb[i * m->K + d]]]; } return x; }
   bool refresh() {
     std::fill(idx.begin(), idx.end(), -1); for (int t = 0; t < 2; t++) for (int i = 0; i < L; i++) { ld0[t * L + i] = field(t, i, s.data()); D[t * L + i] = exp(ld0[t * L + i]); if (m->mix) XX[t * L + i] = xfield(t, i, s.data()); }
     for (int h = 0; h < ns; h++) { auto& c = z[h]; int N = c.N, k = 0; for (int t = c.t0; t <= c.t1; t++) for (int i = 0; i < L; i++) if (s[i] >> t & 1) { if (k >= N) return false; c.at[k] = t * L + i; idx[t * L + i] = k++; } if (k != N) return false;
@@ -71,10 +78,10 @@ template <class R> struct Chain {
     double dl = m->t0[4 * a + na] - m->t0[4 * a + oa] + m->t0[4 * b + nb2] - m->t0[4 * b + ob];
     double dh[2][2 * RM], dx[2][2 * RM]; const bool mix = m->mix; bool eq = oa == na && ob == nb2; (void)eq;
     for (int c = 0; c < nc; c++) { int j = cand[c]; const int* bn = &m->nb[j * K];
-      if (c < 2) { double o = 0; const double* h = m->t + (size_t)j * K * 16 + 4 * st[j]; for (int d = 0; d < K; d++) o += h[16 * d + st[bn[d]]]; dl -= o; dh[0][c] = -ld0[j]; dh[1][c] = -ld0[L + j]; dx[0][c] = dx[1][c] = 0; }
-      else { dh[0][c] = dh[1][c] = dx[0][c] = dx[1][c] = 0; int o = st[j]; for (int d = 0; d < K; d++) { int e0, e1; if (bn[d] == a) { e0 = oa; e1 = na; } else if (bn[d] == b) { e0 = ob; e1 = nb2; } else continue; for (int t = 0; t < 2; t++) { const double* h = m->h + ((size_t)(t * L + j) * K + d) * 16 + 4 * o; dh[t][c] += h[e1] - h[e0]; if (mix) { const double* g = m->e + ((size_t)(t * L + j) * K + d) * 16 + 4 * o; dx[t][c] += g[e1] - g[e0]; } } const double* h = m->t + ((size_t)j * K + d) * 16 + 4 * o; dl += h[e1] - h[e0]; } } }
+      if (c < 2) { double o = 0; const double* h = m->rowT(j) + 4 * st[j]; for (int d = 0; d < K; d++) o += h[16 * d + st[bn[d]]]; dl -= o; dh[0][c] = -ld0[j]; dh[1][c] = -ld0[L + j]; dx[0][c] = dx[1][c] = 0; }
+      else { dh[0][c] = dh[1][c] = dx[0][c] = dx[1][c] = 0; int o = st[j]; for (int d = 0; d < K; d++) { int e0, e1; if (bn[d] == a) { e0 = oa; e1 = na; } else if (bn[d] == b) { e0 = ob; e1 = nb2; } else continue; for (int t = 0; t < 2; t++) { const double* h = m->rowH(t, j) + d * 16 + 4 * o; dh[t][c] += h[e1] - h[e0]; if (mix) { const double* g = m->rowE(t, j) + d * 16 + 4 * o; dx[t][c] += g[e1] - g[e0]; } } const double* h = m->rowT(j) + d * 16 + 4 * o; dl += h[e1] - h[e0]; } } }
     st[a] = na; st[b] = nb2;
-    for (int c = 0; c < 2; c++) { int j = cand[c]; const int* bn = &m->nb[j * K]; const double* h = m->t + (size_t)j * K * 16 + 4 * st[j]; for (int d = 0; d < K; d++) dl += h[16 * d + st[bn[d]]]; dh[0][c] += field(0, j, st); dh[1][c] += field(1, j, st); if (mix) for (int t = 0; t < 2; t++) dx[t][c] = xfield(t, j, st) - XX[t * L + j]; }
+    for (int c = 0; c < 2; c++) { int j = cand[c]; const int* bn = &m->nb[j * K]; const double* h = m->rowT(j) + 4 * st[j]; for (int d = 0; d < K; d++) dl += h[16 * d + st[bn[d]]]; dh[0][c] += field(0, j, st); dh[1][c] += field(1, j, st); if (mix) for (int t = 0; t < 2; t++) dx[t][c] = xfield(t, j, st) - XX[t * L + j]; }
     st[a] = oa; st[b] = ob;
     auto quad = [&](const double* w, const double* f, int xa, int xb) { return xa * f[a] + xb * f[b] + 0.5 * (xa * xa * w[(size_t)a * L + a] + xb * xb * w[(size_t)b * L + b]) + xa * xb * w[(size_t)a * L + b]; };
     dj = dl + quad(m->w, fq.data(), Q(na) - Q(oa), Q(nb2) - Q(ob)) + quad(m->u, fs.data(), Sz(na) - Sz(oa), Sz(nb2) - Sz(ob)) + quad(m->v, fp.data(), Pd(na) - Pd(oa), Pd(nb2) - Pd(ob));
@@ -90,31 +97,44 @@ template <class R> struct Chain {
   int newstate(int j) const { return j == a ? na : j == b ? nb_ : s[j]; }
   // S = 1 + V Minv U with U = [changed columns outside the changed rows, unit vectors of the changed rows], V = [Phi_A ; (new row - old row) Phi]
   double small(int h) { auto& c = z[h]; int n = c.r, A = c.nA; const int KB = m->KB; static thread_local std::vector<int> pos; if ((int)pos.size() < c.N) pos.assign(c.N, -1); c.nk = 0; int nz = 0;
-    const bool mix = m->mix;
-    for (int y = 0; y < A; y++) { c.cp[y] = nz; int j = c.As[y], tc = c.At[y], w = c.Aq[y]; int x0 = s[j], x1 = newstate(j);
-      for (int t = mix ? 0 : tc; t <= (mix ? 1 : tc); t++) { double D0 = D[t * L + j], D1 = nD[t][w]; if (t != tc) { D0 *= XX[t * L + j]; D1 *= nX[t][w]; } const int* ix = &idx[t * L]; for (auto& e : m->rB[j]) { int i = e.first, k = ix[i]; if (k < 0) continue; bool skip = false; for (int q = 0; q < c.nr; q++) skip |= k == c.rk[q]; if (skip) continue; int cl = s[i] == 3; const double* bb = m->B + (((size_t)t * L + i) * KB + e.second) * 8 + 4 * cl;
-        double v = bb[x1] * D1 - bb[x0] * D0; if (v == 0) continue; if (pos[k] < 0) { pos[k] = c.nk; c.kn[c.nk++] = k; } c.ci[nz] = pos[k]; c.cv[nz++] = v; } } } c.cp[A] = nz;
+    const bool mix = m->mix; const int k0 = c.nr > 0 ? c.rk[0] : -2, k1 = c.nr > 1 ? c.rk[1] : -2, k2 = c.nr > 2 ? c.rk[2] : -2, k3 = c.nr > 3 ? c.rk[3] : -2; int* ps = pos.data(); const int half = mix ? A / 2 : A;
+    // columns of one site share their rows: with mix, column y is (site, up) and y + A / 2 is (site, down)
+    for (int y = 0; y < half; y++) { int j = c.As[y], w = c.Aq[y]; const int x0 = s[j], x1 = newstate(j); const int *ri = &m->rBi[j * KB], *ro = &m->rBo[j * KB]; c.cs[y] = nz; c.cw[y] = 0; if (mix) { c.cs[y + half] = nz; c.cw[y + half] = 1; }
+      for (int t = mix ? 0 : c.At[y]; t <= (mix ? 1 : c.At[y]); t++) { const double D0 = D[t * L + j], D1 = nD[t][w], E0 = mix ? D0 * XX[t * L + j] : 0, E1 = mix ? D1 * nX[t][w] : 0; const int* ix = &idx[t * L]; const int vd = mix ? t : 0;
+        for (int d = 0; d < KB; d++) { const int i = ri[d], k = ix[i]; if (k < 0 || k == k0 || k == k1 || k == k2 || k == k3) continue; const double* bb = m->rowB(t, i) + ro[d] + 4 * (s[i] == 3); const double b1 = bb[x1], b0 = bb[x0]; int q = ps[k]; if (q < 0) { q = ps[k] = c.nk; c.kn[c.nk++] = k; }
+          c.ci[nz] = q; c.cv[vd][nz] = (R)(b1 * D1 - b0 * D0); c.cv[1 - vd][nz] = (R)(b1 * E1 - b0 * E0); nz++; } }
+      c.ce[y] = nz; if (mix) c.ce[y + half] = nz; }
     for (int q = 0; q < c.nk; q++) pos[c.kn[q]] = -1;
     c.nrw = mix ? 2 * KB : KB; for (int q = 0; q < c.nr; q++) { int j = c.rn[q], t = c.rt[q]; for (int d = 0; d < KB; d++) { int e = m->nbB[j * KB + d], w = -1; for (int u = 0; u < nc; u++) if (cand[u] == e) { w = u; break; } double Dn = w < 0 ? D[t * L + e] : nD[t][w]; double v = m->bv(t, j, d, c.rc[q], newstate(e)) * Dn; c.nsite[q][d] = e + c.off[t]; c.nrow[q][d] = v; if (mix) { c.nsite[q][KB + d] = e + c.off[1 - t]; c.nrow[q][KB + d] = v * (w < 0 ? XX[t * L + e] : nX[t][w]); } } }
-    static thread_local std::vector<double> TT; if (TT.size() < (size_t)(RM * 8 + 2) * RM) TT.resize((size_t)(RM * 8 + 2) * RM); const int w = (n + 7) & ~7; double* tt = TT.data();
-    auto fill = [&](int k, double* o) { const R* Tk = &c.T[(size_t)k * c.L]; for (int x = 0; x < A; x++) o[x] = Tk[c.A[x]]; for (int q = 0; q < c.nr; q++) { double v = 0; for (int d = 0; d < c.nrw; d++) v += c.nrow[q][d] * Tk[c.nsite[q][d]]; o[A + q] = v; } };
+    alignas(64) static thread_local R TT[(RM * 4 + 2) * RM]; const int w = (n + 15) & ~15; R* tt = TT; if (c.nk > RM * 4) abort();
+    alignas(64) R nr_[4][64]; for (int q = 0; q < c.nr; q++) for (int d = 0; d < c.nrw; d++) nr_[q][d] = (R)c.nrow[q][d];
+    const int* cA = c.A; const int nrw = c.nrw, nrr = c.nr;
+    auto fill = [&](int k, R* o) { const R* Tk = &c.T[(size_t)k * c.L];
+      #pragma omp simd
+      for (int x = 0; x < A; x++) o[x] = Tk[cA[x]];
+      for (int q = 0; q < nrr; q++) { R v = 0; const int* nsq = c.nsite[q]; const R* nq = nr_[q];
+        #pragma omp simd reduction(+ : v)
+        for (int d = 0; d < nrw; d++) v += nq[d] * Tk[nsq[d]];
+        o[A + q] = v; } };
     for (int q = 0; q < c.nk; q++) fill(c.kn[q], tt + (size_t)q * w);
-    alignas(64) double S[RM * RM];                                    // S transposed: S[y][x], columns contiguous
-    for (int y = 0; y < A; y++) { double* o = S + (size_t)y * w; for (int x = 0; x < w; x++) o[x] = 0; for (int l = c.cp[y]; l < c.cp[y + 1]; l++) { const double* p = tt + (size_t)c.ci[l] * w; double v = c.cv[l];
-          #pragma omp simd
-          for (int x = 0; x < w; x++) o[x] += v * p[x]; } o[y] += 1; }
+    R* S = c.St; c.sw = w; alignas(64) R SS[(RM + 16) * (RM + 16)];                                    // S transposed: S[y][x], columns contiguous
+    typedef R V __attribute__((vector_size(64))); const int nv = 64 / sizeof(R), nb = w / nv;
+    for (int y = 0; y < A; y++) { V* o = (V*)(S + (size_t)y * w); const int l0 = c.cs[y], l1 = c.ce[y]; const R* cv = c.cv[c.cw[y]]; const int* ci = c.ci; int b = 0;
+      for (; b + 3 <= nb; b += 3) { V v0 = {}, v1 = {}, v2 = {}; for (int l = l0; l < l1; l++) { const V* p = (const V*)(tt + (size_t)ci[l] * w) + b; const R f = cv[l]; v0 += f * p[0]; v1 += f * p[1]; v2 += f * p[2]; } o[b] = v0; o[b + 1] = v1; o[b + 2] = v2; }
+      for (; b < nb; b++) { V v0 = {}; for (int l = l0; l < l1; l++) v0 += cv[l] * ((const V*)(tt + (size_t)ci[l] * w))[b]; o[b] = v0; }
+      S[(size_t)y * w + y] += 1; }
     for (int q = 0; q < c.nr; q++) fill(c.rk[q], S + (size_t)(A + q) * w);
-    for (int y = 0; y < n; y++) for (int x = 0; x < n; x++) c.S[x * n + y] = S[(size_t)y * w + x];
-    double det = 1; for (int q = 0; q < n; q++) { int p = q; for (int x = q + 1; x < n; x++) if (fabs(S[x * w + q]) > fabs(S[p * w + q])) p = x; if (S[p * w + q] == 0) { det = 0; break; } if (p != q) { det = -det; for (int y = q; y < n; y++) std::swap(S[q * w + y], S[p * w + y]); } det *= S[q * w + q]; double id = 1 / S[q * w + q]; const double* sq = S + q * w;
-        for (int x = q + 1; x < n; x++) { double* sx = S + x * w; double f = sx[q] * id; if (f != 0) {
-            #pragma omp simd
-            for (int y = q + 1; y < n; y++) sx[y] -= f * sq[y]; } } }
+    memcpy(SS, S, sizeof(R) * (size_t)n * w); S = SS;
+    double det = 1; for (int q = 0; q < n; q++) { int p = q; for (int x = q + 1; x < n; x++) if (std::fabs(S[x * w + q]) > fabs(S[p * w + q])) p = x; if (S[p * w + q] == 0) { det = 0; break; } if (p != q) { det = -det; for (int y = q; y < n; y++) std::swap(S[q * w + y], S[p * w + y]); } det *= S[q * w + q]; const R id = 1 / S[q * w + q]; const R* sq = S + q * w; const int y0 = (q + 1) & ~15;
+        for (int x = q + 1; x < n; x++) { R* sx = S + x * w; const R f = sx[q] * id;
+            #pragma omp simd aligned(sx, sq : 64)
+            for (int y = y0; y < w; y++) sx[y] -= f * sq[y]; } }
     c.det = det; return det; }
   void accept() {
-    for (int h = 0; h < ns; h++) { auto& c = z[h]; if (!c.touched) continue; int n = c.r, A = c.nA, N = c.N, Lc = c.L; double S[RM * RM], Si[RM * RM]; memcpy(S, c.S, sizeof(double) * n * n); for (int x = 0; x < n * n; x++) Si[x] = 0; for (int x = 0; x < n; x++) Si[x * n + x] = 1;
+    for (int h = 0; h < ns; h++) { auto& c = z[h]; if (!c.touched) continue; int n = c.r, A = c.nA, N = c.N, Lc = c.L; double S[RM * RM], Si[RM * RM]; for (int y = 0; y < n; y++) for (int x = 0; x < n; x++) S[x * n + y] = c.St[(size_t)y * c.sw + x]; for (int x = 0; x < n * n; x++) Si[x] = 0; for (int x = 0; x < n; x++) Si[x * n + x] = 1;
       for (int q = 0; q < n; q++) { int p = q; for (int x = q + 1; x < n; x++) if (fabs(S[x * n + q]) > fabs(S[p * n + q])) p = x; if (p != q) for (int y = 0; y < n; y++) { std::swap(S[q * n + y], S[p * n + y]); std::swap(Si[q * n + y], Si[p * n + y]); } double id = 1 / S[q * n + q]; for (int y = 0; y < n; y++) { S[q * n + y] *= id; Si[q * n + y] *= id; } for (int x = 0; x < n; x++) if (x != q) { double f = S[x * n + q]; if (f != 0) for (int y = 0; y < n; y++) { S[x * n + y] -= f * S[q * n + y]; Si[x * n + y] -= f * Si[q * n + y]; } } }
       // U[y][a] = sum_k T[k][a] (changed column y)[k] ; V[x][k] = (V Minv)[x][k]
-      for (int y = 0; y < A; y++) { R* o = &c.U[(size_t)y * Lc]; memset(o, 0, sizeof(R) * Lc); for (int l = c.cp[y]; l < c.cp[y + 1]; l++) { R x = (R)c.cv[l]; const R* Tk = &c.T[(size_t)c.kn[c.ci[l]] * Lc];
+      for (int y = 0; y < A; y++) { R* o = &c.U[(size_t)y * Lc]; memset(o, 0, sizeof(R) * Lc); const R* cv = c.cv[c.cw[y]]; for (int l = c.cs[y]; l < c.ce[y]; l++) { R x = cv[l]; const R* Tk = &c.T[(size_t)c.kn[c.ci[l]] * Lc];
           #pragma omp simd
           for (int q = 0; q < Lc; q++) o[q] += x * Tk[q]; } }
       for (int q = 0; q < c.nr; q++) memcpy(&c.U[(size_t)(A + q) * Lc], &c.T[(size_t)c.rk[q] * Lc], sizeof(R) * Lc);
