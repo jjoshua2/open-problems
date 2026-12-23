@@ -1,0 +1,17 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== own measurement (tmeasure.py): energy per site, error bar, variance per site, R-hat, quarters of the run, samples ==
+runs/e64.npz it 0 E/site -0.754192 +- 0.000073 var/L 0.0295 Rhat 0.9999 tau 0.9 quarters -0.75406(16) -0.75417(14) -0.75421(16) -0.75434(14) n 12800 burn 650s total 1105s [0.29649961 0.00377439 0.        ]
+
+== op_verify.py logpsi-check (verifier v1.14.3) ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 3.126388037344441e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== entry/check_energy.py: total local energies, engine against the verifier ==
+entry64 verifier [-286.87442781 -291.49106981 -287.24401937] engine [-286.87442781 -291.49106981 -287.24401937] largest difference 1.9042553189640946e-11
