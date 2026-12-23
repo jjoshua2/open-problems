@@ -1,2 +1,2 @@
-"""The same state for another t': sett2.py in.npz out.npz t2 (only the Hamiltonian changes)"""
-import sys, numpy as np; d = dict(np.load(sys.argv[1])); keep = {k: d[k] for k in d if k not in ("rng", "it", "v2", "prev")}; keep["t2"] = float(sys.argv[3]); np.savez(sys.argv[2], it=0, **{k: v for k, v in keep.items() if k != "it"})
+"""The same state for another t': sett2.py in.npz out.npz t2 [U] (only the Hamiltonian changes)"""
+import sys, numpy as np; d = dict(np.load(sys.argv[1])); keep = {k: d[k] for k in d if k not in ("rng", "it", "v2", "prev")}; keep["t2"] = float(sys.argv[3]); keep["U"] = float(sys.argv[4]) if len(sys.argv) > 4 else keep["U"]; np.savez(sys.argv[2], it=0, **{k: v for k, v in keep.items() if k != "it"})

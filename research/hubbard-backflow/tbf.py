@@ -10,9 +10,9 @@ class Pars(ctypes.Structure):
 class Geo(pbf.Geo):
     """rh: range of the field (0 = onsite only), rb: range of the hopping gate"""
     def __init__(s, lx, ly, lam, rh=0, rb=4):
-        super().__init__(lx, ly, lam, max(rh, 1), rb); s.rh = rh; l, S = s.lat, s.S; I = np.arange(s.L)
+        super().__init__(lx, ly, min(lam, ly), max(rh, 1), rb); s.rh, s.lam = rh, lam; l, S = s.lat, s.S; I = np.arange(s.L); un = lam >= ly       # lam >= ly: uniform order, no domain walls
         if rh == 0: s.nb, s.K = np.zeros((s.L, 1), np.int32), 0
-        s.sym = [(S(l.x + 1, l.y), 0, 1), (S(l.x, l.y + lam), 0, 1), (S(-l.x, l.y), 0, 0), (S(l.x, -1 - l.y), 0, 0), (I, 1, 0)]      # site map, swap spins, sign on down
+        s.sym = [(S(l.x + 1, l.y), 0, 1), (S(l.x, l.y + (1 if un else lam)), 0, int(un or lam % 2 == 0)), (S(-l.x, l.y), 0, 0), (S(l.x, -1 - l.y), 0, int(un)), (I, 1, 0)]      # site map, swap spins, sign on down
 
 def signed(n, maps):
     """classes of n elements under maps (target, sign): label (-1 where symmetry forces zero), sign, number"""

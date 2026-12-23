@@ -27,7 +27,7 @@ def classes(g, freeze=()):
 class State:
     def __init__(s, geo, N, Phi, b, U=8.0, t2=0.0, **k):
         s.geo, s.N, s.U, s.t2 = geo, N, U, t2; s.nd = diag(geo.lat); L = geo.L; l = geo.lat; z = dict(TAB, b=(geo.KB,), Phi=(2 * L, N), prof=(L,), w=(L, L), u=(L, L), v=(L, L)); k.update(Phi=Phi, b=b)
-        k.setdefault("prof", (-1.0) ** (l.x + l.y) * np.sign(np.sin(np.pi * (l.y + .5) / geo.lam)))
+        k.setdefault("prof", (-1.0) ** (l.x + l.y) * (1.0 if geo.lam >= l.ly else np.sign(np.sin(np.pi * (l.y + .5) / geo.lam))))
         for q in KEYS: setattr(s, q, np.array(k[q] if q in k else np.zeros(z[q]), np.float64, order="C")); assert getattr(s, q).shape == z[q], q
     def pars(s):
         g = s.geo; p = Pars(); p.L, p.N, p.KB, p.U = g.L, s.N, g.KB, s.U; p.nn, p.nbB = g.nn.ctypes.data, g.nbB.ctypes.data; p.t2, p.nd = s.t2, s.nd.ctypes.data
