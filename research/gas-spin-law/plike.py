@@ -3,8 +3,9 @@ Swap pseudo-likelihood: each up-down swap is a two-way choice, prob of the seen 
 F: free-electron log ratio. Errors from independent chains (jackknife over 16 groups)."""
 import sys,glob,os,numpy as np,core,spins as S
 from scipy.optimize import minimize
-def data(name,K=0,maxc=2560,centers=(1.2,1.9,2.7,3.6),tag=''):
-    f=[g for g in glob.glob(f'banks/{name}*{tag}.npz')][0];X=np.load(f)['x'].astype(float);inst=core.instance(name);B,T,n,d=X.shape;m=n//2;C=core.cell(inst);k=S.kset(C,m);Ci=np.linalg.inv(C)
+def data(name,K=0,maxc=2560,centers=(1.2,1.9,2.7,3.6),tag='',X=None):
+    if X is None: X=np.load(glob.glob(f'banks/{name}*{tag}.npz')[0])['x'].astype(float)
+    inst=core.instance(name);B,T,n,d=X.shape;m=n//2;C=core.cell(inst);k=S.kset(C,m);Ci=np.linalg.inv(C)
     st=max(1,int(np.ceil(B*T/maxc)));X=X[:,::st];T=X.shape[1];rng=np.random.default_rng(0);out=[]
     for b in range(B):
         P=S.orb(X[b],k);rows=[]

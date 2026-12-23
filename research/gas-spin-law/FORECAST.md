@@ -28,3 +28,25 @@ Forecast of alpha, allowed miss .04 (twice the scatter in the fit):
 42/5 0.760, 26/10 0.703, 58/10 0.703, 26/30 0.613, 42/30 0.613.
 Control: the constant 0.669 (best single value of the fitted cells) must do worse in total.
 Wed Dec 23 20:36:23 UTC 2026
+
+# Outcome of the second forecast
+
+| Cell | Forecast | Measured | |
+|---|---:|---:|---|
+| 42/5 | .760 | .760 +- .015 | right |
+| 26/30 | .613 | .590 +- .019 | right |
+| 42/30 | .613 | .652 +- .014 | right, just |
+| 26/10 | .703 | .645 +- .019 | wrong |
+| 58/10 | .703 | .614 +- .023 | wrong |
+
+Sum of squared misses .0133, control (constant .669) .0184. The trend holds, the formula does not: 2 of 5 are outside the allowed miss.
+
+Controlled test at 26/30, same positive factor, three sets of zeros (vmc / fixed-node projection):
+plane waves .816 +- .023 / .831 +- .023, first backflow .717 / .729, refitted zeros .618 / .586. So alpha follows the zeros,
+not the positive factor, and projection does not move it. It drops as the zeros improve.
+
+# Third forecast, before sampling
+
+alpha measures how far the zeros have moved from those of plane waves, so in one cell the state with the better zeros has the lower alpha.
+74/30: transfer-spin3 (-31800) must have a higher alpha than the exchange state (-31887, .649 +- .013).
+Wed Dec 23 21:06:35 UTC 2026
