@@ -122,6 +122,7 @@ How to add an entry: [README.md](README.md).
 | [The stack of outer layers in the square entries at rs = 30](formulas/rs30-square-outer-stack.md) | ours | checked | HEG2D | V-012, V-093, V-089, E-097, E-118 |
 | [Saturating pair-Jastrow cusp forms (erf vs exponential vs polynomial cutoff)](formulas/saturating-cusp-jastrow-forms.md) | ours | derived | HEG2D, HEG3D | O-29, F-064, F-068 |
 | [Fitted spin dependence of the amplitude cost at 50 electrons](formulas/saturating-spin-response.md) | ours | checked | HEG2D | E-088, F-094, F-077, F-076, F-093 |
+| [Shell count to hold a fixed physical wavenumber band as N grows (2D)](formulas/shell-count-scaling.md) | ours | derived | HEG2D | O-25, F-030, F-075, V-020, E-027 |
 | [One pairing determinant instead of two Slater determinants](formulas/singlet-pairing-determinant-2d.md) | standard | checked | HEG2D | E-095, V-070, E-092, V-098, E-125 |
 | [Energy of a total-spin singlet built on a polarized state](formulas/singlet-projection-energy.md) | ours | derived | HEG2D, HEG3D | V-001, E-148, E-147, E-146, E-006, V-072 … |
 | [The 36-parameter Slater-Jastrow-backflow base state, term by term](formulas/sjb-base-state.md) | standard | checked | HEG2D, HEG3D | V-023, V-067, V-071, E-114, F-034, F-095 |
