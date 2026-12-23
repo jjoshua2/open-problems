@@ -48,6 +48,7 @@ How to add an entry: [README.md](README.md).
 | [Crossover form for the motion-amplitude interaction at high density](formulas/crossover-interaction-law.md) | ours | derived | HEG2D | O-13, F-100 |
 | [Crowding term: several strong neighbors at once](formulas/crowding-term.md) | ours | derived | HEG2D, HEG3D | V-002, E-009, E-105, V-088, F-005, F-006 … |
 | [Low density energy of the electron crystal on finite cells: Madelung, zero point, first anharmonic term](formulas/crystal-energy-expansion.md) | ours | derived | HEG2D, HEG3D | E-120, V-081, F-122 |
+| [Per-mode SNR constraint for a noisy quadratic step, with adaptive global blend](formulas/per-mode-snr-step-constraint.md) | ours | derived | HEG2D, HEG3D | O-45, E-150, E-151, E-152 |
 | [Periodic localized orbitals and the crystal pair factor](formulas/crystal-orbitals-and-pair-factor.md) | ours | derived | HEG2D, HEG3D | V-013, V-077, E-016, F-121, E-012, F-004 … |
 | [One-parameter change of the spin Jastrow that keeps the cusp](formulas/cusp-free-spin-direction.md) | ours | derived | HEG2D, HEG3D | V-015, F-021, F-019, E-018, E-019, F-102 … |
 | [Charge and spin bispectrum: three density waves that close a triangle](formulas/density-triangles.md) | ours | mismatch | HEG3D, HEG2D | V-096, E-113, E-122, E-108 |
