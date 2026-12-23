@@ -6,8 +6,9 @@ TAB = dict(b=None, f0=(1024,), fm=(1024,), hop=(4, 4, 4), kap=(5, 2, 4), ja=(102
 S5 = np.array(np.unravel_index(np.arange(1024), (4,) * 5))[::-1]; enc = lambda a: sum(4 ** i * a[i] for i in range(5)); REF = [enc(S5[[0, 2, 1, 3, 4]]), enc(S5[[0, 1, 2, 4, 3]])]; SWP = enc(FL[S5])
 
 class Pars(ctypes.Structure):
-    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS]
+    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS] + [("t2", D), ("nd", VP)]
 
+def diag(l): return np.ascontiguousarray(np.stack([(l.x + a) % l.lx * l.ly + (l.y + c) % l.ly for a in (1, -1) for c in (1, -1)], 1), np.int32)
 def lab(n, maps): return tbf.signed(n, [(m, np.ones(n)) for m in maps])[::2]
 def classes(g, freeze=()):
     """class maps with running offsets. Every table is shared by all sites and both spins; reflections tie its entries."""
@@ -24,12 +25,12 @@ def classes(g, freeze=()):
     out["gO"] = old["gO"]; out["n"] = n; out["size"] = np.concatenate(sizes); return out
 
 class State:
-    def __init__(s, geo, N, Phi, b, U=8.0, **k):
-        s.geo, s.N, s.U = geo, N, U; L = geo.L; l = geo.lat; z = dict(TAB, b=(geo.KB,), Phi=(2 * L, N), prof=(L,), w=(L, L), u=(L, L), v=(L, L)); k.update(Phi=Phi, b=b)
+    def __init__(s, geo, N, Phi, b, U=8.0, t2=0.0, **k):
+        s.geo, s.N, s.U, s.t2 = geo, N, U, t2; s.nd = diag(geo.lat); L = geo.L; l = geo.lat; z = dict(TAB, b=(geo.KB,), Phi=(2 * L, N), prof=(L,), w=(L, L), u=(L, L), v=(L, L)); k.update(Phi=Phi, b=b)
         k.setdefault("prof", (-1.0) ** (l.x + l.y) * np.sign(np.sin(np.pi * (l.y + .5) / geo.lam)))
         for q in KEYS: setattr(s, q, np.array(k[q] if q in k else np.zeros(z[q]), np.float64, order="C")); assert getattr(s, q).shape == z[q], q
     def pars(s):
-        g = s.geo; p = Pars(); p.L, p.N, p.KB, p.U = g.L, s.N, g.KB, s.U; p.nn, p.nbB = g.nn.ctypes.data, g.nbB.ctypes.data
+        g = s.geo; p = Pars(); p.L, p.N, p.KB, p.U = g.L, s.N, g.KB, s.U; p.nn, p.nbB = g.nn.ctypes.data, g.nbB.ctypes.data; p.t2, p.nd = s.t2, s.nd.ctypes.data
         for q in KEYS: setattr(p, q, getattr(s, q).ctypes.data)
         return p
     def run(s, conf, rng, burn=0, ns=1, thin=1, pswap=0.35, pany=0.05, every=4, single=True, eloc=True):
@@ -42,8 +43,8 @@ class State:
     def updated(s, cls, d, ortho=True):
         x = np.append(d, 0.0); k = {q: getattr(s, q) + x[cls[q]] for q in TAB}; J = x[cls["J"]]
         for i, q in enumerate("wuv"): k[q] = getattr(s, q) + J[i]
-        F = s.Phi + (x[cls["O"]] * cls["gO"]) @ s.Phi; return State(s.geo, s.N, np.linalg.qr(F)[0] if ortho else F, U=s.U, prof=s.prof, **k)
-    def save(s, path, **extra): g = s.geo; np.savez(path + ".tmp.npz", kind="cbf", geo=[g.lx, g.ly, g.lam, 0, g.rb], U=s.U, **{q: getattr(s, q) for q in KEYS}, **extra); os.replace(path + ".tmp.npz", path)
+        F = s.Phi + (x[cls["O"]] * cls["gO"]) @ s.Phi; return State(s.geo, s.N, np.linalg.qr(F)[0] if ortho else F, U=s.U, t2=s.t2, prof=s.prof, **k)
+    def save(s, path, **extra): g = s.geo; np.savez(path + ".tmp.npz", kind="cbf", geo=[g.lx, g.ly, g.lam, 0, g.rb], U=s.U, t2=s.t2, **{q: getattr(s, q) for q in KEYS}, **extra); os.replace(path + ".tmp.npz", path)
 
 def lift(st):
     """the same state as a tbf onsite-field state"""
@@ -51,4 +52,4 @@ def lift(st):
 def load(path):
     d = dict(np.load(path))
     if "kind" not in d: st, d = tbf.load(path); return lift(st), {k: d[k] for k in ("x", "rng", "it") if k in d}
-    return State(Geo(*map(int, d["geo"])), d["Phi"].shape[1], d["Phi"], d["b"], U=float(d["U"]), **{q: d[q] for q in KEYS[2:]}), d
+    return State(Geo(*map(int, d["geo"])), d["Phi"].shape[1], d["Phi"], d["b"], U=float(d["U"]), t2=float(d.get("t2", 0.0)), **{q: d[q] for q in KEYS[2:]}), d

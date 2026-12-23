@@ -5,7 +5,7 @@ mode = sys.argv[1]; rng = np.random.default_rng(3); nrm = rng.normal; L = 16; ok
 def check(name, x, lim): global ok; ok &= bool(x < lim); print(f"{name}: {x:.2e} (limit {lim:g}) {'ok' if x < lim else 'FAIL'}", flush=True)
 occ = [sum(1 << i for i in c) for c in itertools.combinations(range(L), 2)]; bits = np.array([[u | d << L] for u in occ for d in occ]).ravel(); index = {int(b): k for k, b in enumerate(bits)}
 conf = np.array([[(b >> i & 1) + 2 * (b >> (L + i) & 1) for i in range(L)] for b in bits], np.int8); g = cbf.Geo(4, 4, 4, 0, 2); sy = lambda: (lambda a: .1 * (a + a.T))(nrm(size=(L, L)))
-st = cbf.State(g, 4, nrm(size=(2 * L, 4)), nrm(size=g.KB), f0=.4 * nrm(size=1024), fm=.4 * nrm(size=1024), hop=.3 * nrm(size=(4, 4, 4)), kap=(mode == "full") * .4 * nrm(size=(5, 2, 4)), ja=.2 * nrm(size=1024), prof=nrm(size=L), w=sy(), u=sy(), v=sy())
+st = cbf.State(g, 4, nrm(size=(2 * L, 4)), nrm(size=g.KB), f0=.4 * nrm(size=1024), fm=.4 * nrm(size=1024), hop=.3 * nrm(size=(4, 4, 4)), kap=(mode == "full") * .4 * nrm(size=(5, 2, 4)), ja=.2 * nrm(size=1024), prof=nrm(size=L), w=sy(), u=sy(), v=sy(), t2=-0.35)
 SW = np.array([0, 2, 1, 3])
 def amp(c):
     c = c.astype(int)
@@ -23,10 +23,10 @@ for z, b in enumerate(map(int, bits)):
     for t in (0, 1):
         for i in range(L):
             if not b >> (t * L + i) & 1: continue
-            for j in g.nn[i]:
+            for j, tt in [(j, 1.0) for j in g.nn[i]] + [(j, st.t2) for j in st.nd[i]]:
                 a_, b_ = t * L + i, t * L + int(j)
                 if b >> b_ & 1: continue
-                lo, hi = min(a_, b_), max(a_, b_); par = bin(b >> (lo + 1) & ((1 << (hi - lo - 1)) - 1)).count("1"); Hp[z] -= (-1) ** par * psi[index[b ^ (1 << a_) ^ (1 << b_)]]
+                lo, hi = min(a_, b_), max(a_, b_); par = bin(b >> (lo + 1) & ((1 << (hi - lo - 1)) - 1)).count("1"); Hp[z] -= tt * (-1) ** par * psi[index[b ^ (1 << a_) ^ (1 << b_)]]
 er = Hp / psi; check("local energy", (np.abs(e - er) / np.maximum(1, abs(er))).max(), 1e-5); E = psi @ Hp / (psi @ psi)
 _, _, ol, info = st.run(H.random_conf(g.lat, 64, 2, 2, 9), H.seeds(64, 9), ns=20, every=20, single=False); check("drift of fast updates, 20 sweeps", info[1], 1e-6)
 w = psi ** 2 / (psi @ psi); n = 30000; at = {c.tobytes(): i for i, c in enumerate(conf)}     # chains started from the exact distribution must stay on it (single states can hold a third of the weight here, so chains from random starts mix slowly)

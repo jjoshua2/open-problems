@@ -14,7 +14,7 @@ def filling(st):
 def widen(st, lx, ly, par=None):
     G = cbf.Geo(lx, ly, st.geo.lam, 0, st.geo.rb); b, k = meanfield.tables(st, G)
     if par is None: return cbf_transfer.extend(st, ly, lx, b=b, pair=k)
-    N = st.N * G.L // st.geo.L; return cbf.State(G, N, meanfield.orbitals(par, G, N, even=True), b, U=st.U, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")})
+    N = st.N * G.L // st.geo.L; return cbf.State(G, N, meanfield.orbitals(par, G, N, even=True), b, U=st.U, t2=st.t2, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")})
 
 if __name__ == "__main__":
     st, _ = cbf.load(sys.argv[1]); par = pickle.load(open(sys.argv[5], "rb")) if len(sys.argv) > 5 else None; new = widen(st, *map(int, sys.argv[3:5]), par); print("filling", filling(new).round(3)); new.save(sys.argv[2], it=0)

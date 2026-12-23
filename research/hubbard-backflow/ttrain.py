@@ -14,7 +14,7 @@ elif a.init != "start":
 else: st, gap = tbf.start(a.lx, a.ly, a.nel, a.lam, a.tau, a.u, rh=a.rh, rb=a.rb); d = {}; say("gap", gap)
 L = st.geo.L; cls = mod.classes(st.geo, freeze=tuple(filter(None, a.freeze.split(",")))); nP = cls["n"]; sc = (1 / np.sqrt(cls["size"])).astype(np.float32); nc = a.chains; it = int(d.get("it", 0))
 say(json.dumps(vars(a)), "parameters", {k[1:]: v[1] - v[0] for k, v in cls.items() if k[0] == "r"})
-x = d["x"][np.arange(nc) % len(d["x"])].copy() if "x" in d else H.random_conf(st.geo.lat, nc, a.nel // 2, a.nel // 2, a.seed)
+x = d["x"][np.arange(nc) % len(d["x"])].copy() if "x" in d else H.random_conf(st.geo.lat, nc, (st.N + 1) // 2, st.N // 2, a.seed)
 if "rng" in d and len(d["rng"]) == nc: rng = d["rng"].copy()
 else: rng = H.seeds(nc, a.seed + 1000 * it); _, _, _, info = st.run(x, rng, burn=a.burn, ns=1, eloc=False); say("warm-up", a.burn, "sweeps", info)
 same = "v2" in d and len(d["v2"]) == nP; v2 = d["v2"].copy() if same else np.ones(nP); prev = d["prev"].copy() if same else np.zeros(nP)
@@ -29,6 +29,6 @@ while it < end and time.time() - T00 < 60 * a.minutes:
     v2 = a.b2 * v2 + (step - prev) ** 2; prev = step; err = oe.mean(0).std(ddof=1) / L / np.sqrt(nc)
     if not np.isfinite(step).all() or info[2] or bad: say("stopped: not finite or singular", info, bad); break
     st = st.updated(cls, step * sc); it += 1; hist.append(raw.mean())
-    if it % 10 == 0 or it == end: say(f"{it} E {raw.mean():.5f} +- {err:.5f} last10 {np.mean(hist[-10:]):.5f} var/L {raw.var() * L:.4f} |d| {nrm:.3g} acc {info[0]:.3f} drift {info[1]:.0e} t {t1 - t0:.2f}+{t2 - t1:.2f}+{time.time() - t2:.2f}")
+    if it % 4 == 0 or it == end: say(f"{it} E {raw.mean():.5f} +- {err:.5f} last10 {np.mean(hist[-10:]):.5f} var/L {raw.var() * L:.4f} |d| {nrm:.3g} acc {info[0]:.3f} drift {info[1]:.0e} t {t1 - t0:.2f}+{t2 - t1:.2f}+{time.time() - t2:.2f}")
     if time.time() - last > 60 * a.save_min: save(); last = time.time()
 save()
