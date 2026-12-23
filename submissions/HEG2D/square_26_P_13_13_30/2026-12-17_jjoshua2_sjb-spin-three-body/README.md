@@ -26,9 +26,11 @@ spin-resolved O(N^2) three-body and extension Jastrow):
         + w_p[0] (pf_sgn P_short - d0) + w_p[1] (pf_sgn P_mid - d0)
 
 It adds a learnable 4-step Euler ODE-flow backflow that moves the electron coordinates before the state above is evaluated.
-The flow velocity is a Fourier expansion with separate spin-parallel (ode_s_par) and spin-antiparallel (ode_s_anti) coefficients.
-The amplitude parameters ode_w_amp are stored in the checkpoint but not used by this state. All terms are strictly C^infty
-periodic. The weights were optimized by chain-split cross-validated joint stochastic reconfiguration.
+The flow velocity is a sum over electron pairs of six periodic Gaussians in real space, with separate spin-parallel (ode_s_par)
+and spin-antiparallel (ode_s_anti) coefficients.
+The amplitude parameters ode_w_amp are stored in the checkpoint but not used by this state. All terms are periodic. The flow is
+smooth; the base pair, backflow and three-body terms have two continuous derivatives at their cutoff.
+The weights were optimized by chain-split cross-validated joint stochastic reconfiguration.
 
 ## Independent checks
 
