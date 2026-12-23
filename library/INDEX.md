@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 134 formulas, 90 pieces of code, 58 ideas.
+87 papers and other teams' entries, 135 formulas, 90 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -63,6 +63,7 @@ How to add an entry: [README.md](README.md).
 | [Sum of pairing determinants and like-spin Pfaffians with residual weights](formulas/extra-pairing-channels-and-triplet-pfaffian.md) | ours | checked | HEG2D | V-070, E-096 |
 | [Starting charge shells: RPA minus what the state already has](formulas/finite-shell-jastrow-start.md) | ours | derived | HEG2D | V-065, V-066, E-082, F-090 |
 | [Leading finite-size corrections for the 2D electron gas](formulas/finite-size-2d-long-wave.md) | paper | mismatch | HEG2D |  |
+| [Spin peak and cost of a winding singlet at fixed wavevector](formulas/fixed-q-spin-winding.md) | ours | derived | HEG2D | O-03, V-001, F-109 |
 | [Extend amplitude and kinetic prices to longer flows from two fitted lengths](formulas/flow-length-continuation.md) | ours | derived | HEG2D | E-074, E-075, E-076, E-077 |
 | [Probe noise of the flow determinant grows linearly in N at fixed step strength](formulas/flow-probe-noise-scaling.md) | ours | derived | HEG2D | E-166, O-46 |
 | [Determinant of one flow step from local blocks and one positive random probe](formulas/flow-volume-local-blocks.md) | ours | derived | HEG2D | E-166 |
