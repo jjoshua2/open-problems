@@ -1,0 +1,326 @@
+{
+ "128 chains, 64 samples per chain": {
+  "n_chains": 128,
+  "n_steps": 64,
+  "n_samples": 8192,
+  "mean": -2.361142600028572,
+  "sigma": 0.00014060716580891098,
+  "variance": 5.344744258657918e-05,
+  "per_site_divisor": 74.0,
+  "values": {
+   "e_rhat": 1.0258718044314847,
+   "e_rhat_bulk": 1.0258718044314847,
+   "e_rhat_folded": 1.0080482847854881,
+   "logabs_rhat": 1.1498315131839507,
+   "logabs_rhat_bulk": 1.1498315131839507,
+   "logabs_rhat_folded": 1.0303316841647643,
+   "ess_bulk": 3528.770376482941,
+   "ess_tail": 6096.616629899346,
+   "ess_raw": 3801.3663033245984,
+   "iat": 2.155014630617271,
+   "tau_netket": 0.5775073153086354,
+   "sigma": 0.00014060716580891098,
+   "sigma_iat": 0.00011857512861419707,
+   "sigma_blocking": 0.00012567388837216804,
+   "sigma_chain_means": 0.00014060716580891098,
+   "sigma_ratio_max_min": 1.1858065637558668,
+   "blocking_out_of_levels": false,
+   "geweke_z": -1.5693482511415915,
+   "halves_z": -0.5080649817962865,
+   "mser_cut_fraction": 0.3333333333333333,
+   "mser_cut_steps": 20,
+   "mser_cut_z": -0.23579126998827377,
+   "alpha": 4.6742135109118434,
+   "alpha_sqrt_n": 4.6742135109118434,
+   "alpha_0p1pct": NaN,
+   "trim_1e-4_shift_iid_sigma": 0.1364477386666198,
+   "high_chain_fraction": 0.3046875,
+   "high_chain_delta_logabs": 1.821972874443432,
+   "mode_weight": 11.651991750383484,
+   "logabs_chain_median_spread": 7.853126698495714
+  },
+  "gates": [
+   {
+    "name": "chains",
+    "status": "pass",
+    "detail": "M = 128"
+   },
+   {
+    "name": "rhat",
+    "status": "fail",
+    "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1498"
+   },
+   {
+    "name": "ess",
+    "status": "warn",
+    "detail": "ESS bulk 3529, tail 6097, IAT 2.16"
+   },
+   {
+    "name": "sigma_agreement",
+    "status": "pass",
+    "detail": "sigma max/min over (IAT, blocking, chain means) = 1.19"
+   },
+   {
+    "name": "thermalisation",
+    "status": "warn",
+    "detail": "Geweke z -1.57, halves z -0.51, MSER cut 33.3% (z -0.24)"
+   },
+   {
+    "name": "tails",
+    "status": "pass",
+    "detail": "Hill tail index 4.67 (sqrt-n 4.67, 0.1% nan)"
+   },
+   {
+    "name": "modes",
+    "status": "warn",
+    "detail": "high-log|psi| chains 0.305 at +1.82, weight 11.7"
+   }
+  ],
+  "status": "fail",
+  "mean_per_site": -0.031907332432818535,
+  "sigma_per_site": 1.900096835255554e-06
+ },
+ "128 chains, 128 samples per chain": {
+  "n_chains": 128,
+  "n_steps": 128,
+  "n_samples": 16384,
+  "mean": -2.361079755285708,
+  "sigma": 0.00010154151058002487,
+  "variance": 5.234844270921145e-05,
+  "per_site_divisor": 74.0,
+  "values": {
+   "e_rhat": 1.0163504852632648,
+   "e_rhat_bulk": 1.0163504852632648,
+   "e_rhat_folded": 1.0040938618569184,
+   "logabs_rhat": 1.1019958120836761,
+   "logabs_rhat_bulk": 1.1019958120836761,
+   "logabs_rhat_folded": 1.0156541951424791,
+   "ess_bulk": 6579.951331342317,
+   "ess_tail": 11288.650356535134,
+   "ess_raw": 6863.418681537733,
+   "iat": 2.387148556749448,
+   "tau_netket": 0.6935742783747241,
+   "sigma": 0.00010154151058002487,
+   "sigma_iat": 8.733365517097858e-05,
+   "sigma_blocking": 9.021647377395661e-05,
+   "sigma_chain_means": 0.00010154151058002487,
+   "sigma_ratio_max_min": 1.1626847677591265,
+   "blocking_out_of_levels": false,
+   "geweke_z": -1.209326886306152,
+   "halves_z": -0.649760991963025,
+   "mser_cut_fraction": 0.04,
+   "mser_cut_steps": 5,
+   "mser_cut_z": -1.5937102957231166,
+   "alpha": 4.604622966288564,
+   "alpha_sqrt_n": 4.604622966288564,
+   "alpha_0p1pct": NaN,
+   "trim_1e-4_shift_iid_sigma": 0.15865534116065408,
+   "high_chain_fraction": 0.21875,
+   "high_chain_delta_logabs": 1.6879073167226295,
+   "mode_weight": 6.398021997471993,
+   "logabs_chain_median_spread": 6.387042645786522
+  },
+  "gates": [
+   {
+    "name": "chains",
+    "status": "pass",
+    "detail": "M = 128"
+   },
+   {
+    "name": "rhat",
+    "status": "fail",
+    "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.1020"
+   },
+   {
+    "name": "ess",
+    "status": "warn",
+    "detail": "ESS bulk 6580, tail 11289, IAT 2.39"
+   },
+   {
+    "name": "sigma_agreement",
+    "status": "pass",
+    "detail": "sigma max/min over (IAT, blocking, chain means) = 1.16"
+   },
+   {
+    "name": "thermalisation",
+    "status": "pass",
+    "detail": "Geweke z -1.21, halves z -0.65, MSER cut 4.0% (z -1.59)"
+   },
+   {
+    "name": "tails",
+    "status": "pass",
+    "detail": "Hill tail index 4.60 (sqrt-n 4.60, 0.1% nan)"
+   },
+   {
+    "name": "modes",
+    "status": "warn",
+    "detail": "high-log|psi| chains 0.219 at +1.69, weight 6.4"
+   }
+  ],
+  "status": "fail",
+  "mean_per_site": -0.03190648317953659,
+  "sigma_per_site": 1.3721825754057415e-06
+ },
+ "128 chains, 256 samples per chain": {
+  "n_chains": 128,
+  "n_steps": 256,
+  "n_samples": 32768,
+  "mean": -2.3610801544433695,
+  "sigma": 6.943581696070032e-05,
+  "variance": 5.198837164548792e-05,
+  "per_site_divisor": 74.0,
+  "values": {
+   "e_rhat": 1.0095528338895081,
+   "e_rhat_bulk": 1.0095528338895081,
+   "e_rhat_folded": 1.0026539691352867,
+   "logabs_rhat": 1.057909761158532,
+   "logabs_rhat_bulk": 1.057909761158532,
+   "logabs_rhat_folded": 1.0093950060508698,
+   "ess_bulk": 11537.372280764,
+   "ess_tail": 19399.525542772128,
+   "ess_raw": 11854.822707164001,
+   "iat": 2.764107132551036,
+   "tau_netket": 0.882053566275518,
+   "sigma": 6.943581696070032e-05,
+   "sigma_iat": 6.622250057470772e-05,
+   "sigma_blocking": 6.709050316639455e-05,
+   "sigma_chain_means": 6.943581696070032e-05,
+   "sigma_ratio_max_min": 1.048523030059361,
+   "blocking_out_of_levels": false,
+   "geweke_z": -0.38064305008922605,
+   "halves_z": 0.005469904430518022,
+   "mser_cut_fraction": 0.0196078431372549,
+   "mser_cut_steps": 5,
+   "mser_cut_z": -1.5892563998945581,
+   "alpha": 4.831414269898432,
+   "alpha_sqrt_n": 4.831414269898432,
+   "alpha_0p1pct": NaN,
+   "trim_1e-4_shift_iid_sigma": 0.1263909172743661,
+   "high_chain_fraction": 0.1328125,
+   "high_chain_delta_logabs": 1.3065545825201639,
+   "mode_weight": 1.8117482175462818,
+   "logabs_chain_median_spread": 4.936673994028212
+  },
+  "gates": [
+   {
+    "name": "chains",
+    "status": "pass",
+    "detail": "M = 128"
+   },
+   {
+    "name": "rhat",
+    "status": "fail",
+    "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0579"
+   },
+   {
+    "name": "ess",
+    "status": "pass",
+    "detail": "ESS bulk 11537, tail 19400, IAT 2.76"
+   },
+   {
+    "name": "sigma_agreement",
+    "status": "pass",
+    "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+   },
+   {
+    "name": "thermalisation",
+    "status": "pass",
+    "detail": "Geweke z -0.38, halves z +0.01, MSER cut 2.0% (z -1.59)"
+   },
+   {
+    "name": "tails",
+    "status": "pass",
+    "detail": "Hill tail index 4.83 (sqrt-n 4.83, 0.1% nan)"
+   },
+   {
+    "name": "modes",
+    "status": "warn",
+    "detail": "high-log|psi| chains 0.133 at +1.31, weight 1.81"
+   }
+  ],
+  "status": "fail",
+  "mean_per_site": -0.031906488573559044,
+  "sigma_per_site": 9.383218508202746e-07
+ },
+ "128 chains, 512 samples per chain": {
+  "n_chains": 128,
+  "n_steps": 512,
+  "n_samples": 65536,
+  "mean": -2.3611603948567317,
+  "sigma": 5.130318566072221e-05,
+  "variance": 5.223394111222013e-05,
+  "per_site_divisor": 74.0,
+  "values": {
+   "e_rhat": 1.004056883730928,
+   "e_rhat_bulk": 1.004056883730928,
+   "e_rhat_folded": 1.0007128099848752,
+   "logabs_rhat": 1.0229087943397244,
+   "logabs_rhat_bulk": 1.0229087943397244,
+   "logabs_rhat_folded": 1.004644773270605,
+   "ess_bulk": 22448.27763717612,
+   "ess_tail": 38566.32364622838,
+   "ess_raw": 23097.011431128874,
+   "iat": 2.8374233694872837,
+   "tau_netket": 0.9187116847436418,
+   "sigma": 5.130318566072221e-05,
+   "sigma_iat": 4.755525369948673e-05,
+   "sigma_blocking": 4.863919915943234e-05,
+   "sigma_chain_means": 5.130318566072221e-05,
+   "sigma_ratio_max_min": 1.0788121536459372,
+   "blocking_out_of_levels": false,
+   "geweke_z": 0.3368133104268609,
+   "halves_z": 1.649030374016121,
+   "mser_cut_fraction": 0.0,
+   "mser_cut_steps": 0,
+   "mser_cut_z": 0.0,
+   "alpha": 3.481320719713519,
+   "alpha_sqrt_n": 4.131872087643143,
+   "alpha_0p1pct": 3.481320719713519,
+   "trim_1e-4_shift_iid_sigma": 0.03144310425583576,
+   "high_chain_fraction": 0.046875,
+   "high_chain_delta_logabs": 1.1701399852545649,
+   "mode_weight": 0.4867567223303642,
+   "logabs_chain_median_spread": 2.9654290682506286
+  },
+  "gates": [
+   {
+    "name": "chains",
+    "status": "pass",
+    "detail": "M = 128"
+   },
+   {
+    "name": "rhat",
+    "status": "warn",
+    "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0229"
+   },
+   {
+    "name": "ess",
+    "status": "pass",
+    "detail": "ESS bulk 22448, tail 38566, IAT 2.84"
+   },
+   {
+    "name": "sigma_agreement",
+    "status": "pass",
+    "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+   },
+   {
+    "name": "thermalisation",
+    "status": "pass",
+    "detail": "Geweke z +0.34, halves z +1.65, MSER cut 0.0% (z +0.00)"
+   },
+   {
+    "name": "tails",
+    "status": "pass",
+    "detail": "Hill tail index 3.48 (sqrt-n 4.13, 0.1% 3.48)"
+   },
+   {
+    "name": "modes",
+    "status": "warn",
+    "detail": "high-log|psi| chains 0.047 at +1.17, weight 0.487"
+   }
+  ],
+  "status": "warn",
+  "mean_per_site": -0.03190757290346935,
+  "sigma_per_site": 6.932862927124623e-07
+ }
+}

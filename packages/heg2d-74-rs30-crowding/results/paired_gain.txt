@@ -1,0 +1,5 @@
+p1.npz gain 3.105 +- 0.506, effective fraction 0.863, all signs equal True, 6400 configurations
+p2.npz gain 2.625 +- 0.306, effective fraction 0.868, all signs equal True, 6400 configurations
+p3.npz gain 2.988 +- 0.510, effective fraction 0.864, all signs equal True, 6400 configurations
+p4.npz gain 2.711 +- 0.334, effective fraction 0.869, all signs equal True, 6400 configurations
+all runs gain 2.857 +- 0.210, effective fraction 0.866, all signs equal True, 25600 configurations
