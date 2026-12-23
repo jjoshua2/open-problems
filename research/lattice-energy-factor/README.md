@@ -44,14 +44,43 @@ For any state psi with local energy E_L(x) = (H psi)(x) / psi(x):
 | seed 0 | -0.49144(11) | 0.0043(3) | 0.0049(1) | -0.49630(6) |
 | seed 1 | -0.49159(9) | 0.0046(3) | 0.0043(1) | -0.49591(7) |
 
+**Forecast first, then sampled: three more cells.** One or two hosts each, forecasts committed before the direct runs.
+
+| Cell, host | Host energy | Forecast gain | Sampled gain | Result |
+|---|---:|---:|---:|---:|
+| pyrochlore 96, seed 0 | -0.49145 | 0.0055(14) | 0.0041 | -0.49553(11) |
+| pyrochlore 96, seed 1 | -0.49160 | 0.0042(4) | 0.0040 | -0.49557(8) |
+| pyrochlore 108, seed 0 | -0.48276 | 0.0055(13) | 0.0058 | -0.48860(11) |
+| pyrochlore 108, seed 1 | -0.48354 | 0.0051(5) | 0.0057 | -0.48921(7) |
+| shuriken 96 | -0.43665 | 0.0019(3) | 0.0024 | -0.43902(4) |
+
+Six of the seven forecasts are within two standard errors. On shuriken the gain is larger than forecast.
+
+**After refitting f with the factor in place** (`refit.py`), against the listed variational values:
+
+| Cell | Before | After | Listed |
+|---|---:|---:|---:|
+| pyrochlore 64 | -0.49630(6) | -0.49651(3) | -0.4924(2) |
+| pyrochlore 96 | -0.49557(8) | -0.49572(6) | -0.4917(4) |
+| pyrochlore 108 | -0.48921(7) | -0.48923(8) | -0.4871(1) |
+| shuriken 96 | -0.43902(4) | -0.43924(4) | -0.43826(1) |
+
+The refit adds little: nearly all of the improvement comes from the factor, which has three numbers.
+
+## The verifier's burn-in
+
+The verifier (v1.14.3) skips most of its burn-in on lattices: 16 sweeps run instead of 4,096 ([its issue 2](https://github.com/quantum-many-body-leaderboard/verifier/issues/2)). From random starts these states relax from above: at 64 sites the energy is -0.4914(21) in sweeps 16 to 32, and -0.49653(12) in sweeps 80 to 144. So the missing burn-in can only make the result look worse here. Our own runs burn in for 400 sweeps, and stored and random starts agree.
+
 ## What didn't work
 
 - **The plain exponential**, `exp(-t E_L)`: near zeros it blows up, and on larger cells the chain runs away to configurations with very low E_L and small psi. At 192 sites it loses energy for every t of 0.3 or more.
+- **Trimming outlying energies while refitting**: the training average fell, the sampled energy did not. Keep nearly all samples.
 - **Saturating bond by bond** instead of through R: worse than a Lanczos step. E_L varies little only because its bond terms cancel, and a nonlinear function of each bond breaks that.
 
 ## Files
 
 - `pair.cpp`, `pair.py`: projected pair states with O(1) ratios from one N x N matrix, their local energy, and sampling with the factor. `build.sh` builds the library.
+- `refit.py`: fits f with the factor in place. `measure.py`: samples the result from stored and from random starts.
 - `opt.py`: fits the pair function by stochastic reconfiguration. `dress.py`: writes the forecast, then samples.
 - `entry/state.py`: the state in JAX for the verifier. `entry/state.cpp`: the same function for CPUs. They agree to 2e-13.
 - `test_pair.py`: every ratio, local energy and factor against all configurations of a 16-site cell.
