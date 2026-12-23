@@ -38,6 +38,9 @@ def move(P, N1, rs1, N2, rs2):
     if N1 != N2:
         P["orb"] = 0 * P["orb"]
         P["flow"] = P["flow"] * N1 / N2
+    if fn.U == fn.N:  # one spin: the spin density is the charge density
+        for k, q in (("p", P["p"] + P["ps"]), ("ps", 0 * P["ps"]), ("flow", np.array([0, P["flow"].sum()]))):
+            P[k] = q
     return P
 
 
