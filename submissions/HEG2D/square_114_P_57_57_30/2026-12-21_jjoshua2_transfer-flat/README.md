@@ -1,5 +1,13 @@
-# HEG2D/square_114_P_57_57_30 crowding rs30 in-place upgrade
+# HEG2D/square_114_P_57_57_30: Slater-Jastrow-backflow state with Gaussian crowding
 
-In-place upgrade (owner approved queue reset; best version wins, standing permission to improve) replacing queued extended entrant -31891.73+/-1.45 uHa/e. Entrant anchored as queued minus Muse combined paired gain vs queued state 4.32+/-1.94 uHa/e (fresh direct reverse-IBP 2.69+/-2.61, alt-bank bridge 5.49+/-3.83, ext-bank forward bridge 7.45+/-4.41; inverse-variance combined), margin ~249.6 uHa/e below listed Tanatar-Ceperley 1989 SJ -31646.5. Origin: Codex Gaussian crowding step on three-field lowq outer (mixS74/slopeS114), commit e32721b7755 spinsector trials.make_square; claimed fresh paired gain vs lowq parent 0.580+/-0.068, fresh absolute -31896.70+/-1.47 uHa/e. Muse own JAX reimplementation (parameters read as JSON, no cloned code run), ext parity exact, sign agreement 1.0. Fresh direct MCMC (32 chains, burn 400, acceptance 0.430): absolute -31885.7+/-7.8 uHa/e (fdpsi, chain jackknife; absolute diagnostics noisy, paired gain is primary), paired gain vs lowq parent 0.39+/-0.46. Compression sampled PASS B_c max -733 at c=0.85, -68 at c=0.95. Verifier export check PASS, custom calls ['lapack_dgetrf_ffi'], no asinh in MLIR (log(z+sqrt(z^2+1)) rewrite), exported-vs-direct 4e-13. AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; QMBL re-measurement decides.
+A Slater-Jastrow-backflow state with pair, short-range many-body, charge-shell and radial-field corrections, and a correction built from Gaussian coordination numbers, which responds to local crowding of the electrons.
 
-Entrant -0.03189605 +/- 2.4e-06 Ha/e.
+**This version changes only the file format.** The weights are now in an `.npz` file, because the verifier can't read the earlier `.json`. On 24 test configurations the old and new files give the same sign, and log|psi| agrees within 2e-14.
+
+- **Energy:** -0.03189605 +- 0.00000242 Ha per electron, as before. It is not one direct run: it is the previous state's -31891.73 +- 1.45 uHa per electron, minus a gain of 4.32 +- 1.94 measured on shared samples.
+- **Direct runs of this state:** -31896.70 +- 1.47 uHa per electron from the original code, and -31885.7 +- 7.8 from an independent reimplementation.
+- **Against the listed value** (Tanatar and Ceperley 1989, -31646.5 uHa per electron): about 250 uHa per electron lower.
+- **Compression test:** passed (largest volume-adjusted log ratio -733 at c = 0.85 and -68 at c = 0.95).
+- **Verifier:** no measurement was made.
+
+The weights and code were produced by AI systems under the account owner and not checked by a person.
