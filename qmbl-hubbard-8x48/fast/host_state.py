@@ -19,7 +19,6 @@ import numpy as np
 
 SLOTS = 256          # calls with at most this many rows are treated as one row per chain
 REFRESH = 400        # rank-1 updates between full recomputations of a slot
-RMIN = 1e-7          # smaller determinant ratios are recomputed in full
 RBIG = 100.0         # an accepted move that changes a determinant by more is recomputed in full (near-singular matrix)
 _PARAMS = None
 
@@ -43,6 +42,13 @@ def _dot(a, b):
     for i in range(a.shape[0]):
         s += a[i] * b[i]
     return s
+
+
+@nb.njit
+def _lg(r):
+    """log of a determinant ratio. The orbitals make some hops exact zeros of the wave function: the ratio is then
+    rounding noise (1e-15), as it is in a full evaluation, and is returned as it comes"""
+    return math.log(max(abs(r), 1e-300))
 
 
 @nb.njit
@@ -255,14 +261,12 @@ def _chain_batch(x, out, M, g, Vc, Vs, n1, n2, state, base, last, occ, Ainv, ld,
             if not ok:
                 continue
             dj = _near(xb, base[q], M, g, Vc, Vs, n1, n2, occ[q], Ainv[q], Wc[q], Ws[q], rem, add, cnt, rat)
-            if abs(rat[0]) > RMIN and abs(rat[1]) > RMIN:
-                sgn = sg[q, 0] * sg[q, 1] * rat[0] * rat[1]
-                out[b] = complex(ld[q, 0] + ld[q, 1] + J[q] + dj + math.log(abs(rat[0])) + math.log(abs(rat[1])),
-                                 math.pi if sgn < 0 else 0.0)
-                if q == b:
-                    last[b, :] = xb
-                done = True
-                break
+            sgn = sg[q, 0] * sg[q, 1] * rat[0] * rat[1]
+            out[b] = complex(ld[q, 0] + ld[q, 1] + J[q] + dj + _lg(rat[0]) + _lg(rat[1]), math.pi if sgn < 0 else 0.0)
+            if q == b:
+                last[b, :] = xb
+            done = True
+            break
         if not done:
             q = SLOTS
             base[q, :] = xb
@@ -270,10 +274,7 @@ def _chain_batch(x, out, M, g, Vc, Vs, n1, n2, state, base, last, occ, Ainv, ld,
             good = ld[q, 0] > -1e100 and ld[q, 1] > -1e100
             state[q] = 0 if good else -1
             out[b] = complex(ld[q, 0] + ld[q, 1] + J[q], math.pi if sg[q, 0] * sg[q, 1] < 0 else 0.0)
-            near_last = state[b] >= 0 and _diff(xb, base[b], n, rem, add, cnt)
-            if near_last:                       # only the ratio was tiny: keep the slot
-                last[b, :] = xb
-            elif good:
+            if good:
                 state[b] = 0
                 base[b, :] = xb
                 last[b, :] = xb
@@ -362,18 +363,8 @@ def _runs(x, M, g, Vc, Vs, n1, n2, seg):
         for b in range(q * seg, min(B, (q + 1) * seg)):
             if r >= 0 and _diff(x[b], x[r], n, rem, add, cnt):
                 dj = _near(x[b], x[r], M, g, Vc, Vs, n1, n2, occ, Ainv, Wc, Ws, rem, add, cnt, rat)
-                if abs(rat[0]) > RMIN and abs(rat[1]) > RMIN:
-                    lp[b] = complex(ld[0] + ld[1] + J + dj + math.log(abs(rat[0])) + math.log(abs(rat[1])),
-                                    math.pi if sg[0] * sg[1] * rat[0] * rat[1] < 0 else 0.0)
-                    continue
-                near_zero = True
-            else:
-                near_zero = False
-            if near_zero:                      # keep the reference: this row is close to a node
-                o2, A2 = np.empty((2, nf), np.int64), np.empty((2, nf, nf))
-                l2, s2, w2, v2 = np.empty(2), np.empty(2), np.empty(n), np.empty(n)
-                j2 = _full(x[b], M, g, Vc, Vs, n1, n2, o2, A2, l2, s2, w2, v2)
-                lp[b] = complex(l2[0] + l2[1] + j2, math.pi if s2[0] * s2[1] < 0 else 0.0)
+                lp[b] = complex(ld[0] + ld[1] + J + dj + _lg(rat[0]) + _lg(rat[1]),
+                                math.pi if sg[0] * sg[1] * rat[0] * rat[1] < 0 else 0.0)
                 continue
             J = _full(x[b], M, g, Vc, Vs, n1, n2, occ, Ainv, ld, sg, Wc, Ws)
             lp[b] = complex(ld[0] + ld[1] + J, math.pi if sg[0] * sg[1] < 0 else 0.0)
