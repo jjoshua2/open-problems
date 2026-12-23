@@ -1,0 +1,7 @@
+Q-16 capped 113e rs75 run 2026-12-23 (Muse)
+pin 1a499823f174c8a8df695e0bdb1e97cb7c8fee4c params sha256 b7efa3e87110bde5473b54cee9bacbbb62eb69d02c672e8fb6eb0155533f4102
+16 chains x (300 burn + 500 prod) sweeps, single-electron Metropolis, analytic eloc
+E = -13444.004 +- 0.722 uHa/e (max chain/block SEM; chain 0.676), sd 30.49, halves -13442.95/-13445.06
+uniform starts -13443.88, grid starts -13444.12; listed -13424.5, margin 19.50
+compression final configs mean B_c by c: 0.95:-127.1, 0.9:-486.5, 0.8:-1837.6, 0.7:-4178.9, 0.6:-7843.0, 0.5:-13601.8
+JAX parity 4.7e-10, HLO no asinh/erf
