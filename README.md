@@ -23,6 +23,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 | [RESULTS.md](RESULTS.md) | find the best entry and its evidence for every system |
 | [BRANCHES.md](BRANCHES.md) | find what a branch is for and where it stands |
 | [CLEANUP.md](CLEANUP.md) | see what was deleted, and what still could be (M decides) |
+| [library/](library/) | look up papers, formulas, code and our own ideas |
 | [data/](data/) | search all of it from a script |
 
 ## Current research directions
@@ -35,6 +36,12 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 6. **Two- and three-dimensional phases.** No note finds an intermediate phase between fluid and crystal near rs 30 to 33. Several apparent signals were traced to the trial states. This line is research only.
 
 **Keeping this section current:** when you finish an item that changes one of these lines, edit that line in the same commit as your log entry. Keep the list to six or fewer. If an item only adds a number, leave this section alone.
+
+## Looking something up, and adding to the library
+
+`python3 library/lib.py find backflow cusp` lists every paper, formula, piece of code and idea with those words, or open [library/INDEX.md](library/INDEX.md). To add one, copy the `_TEMPLATE.md` in its folder to a new file. The steps are in [library/README.md](library/README.md).
+
+**When a formula, paper or piece of code goes into an entry or a log, give it a library page** and link it, so nobody has to find it twice.
 
 ## Working on something
 

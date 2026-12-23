@@ -1,0 +1,21 @@
+---
+title: 
+origin: paper               # paper, ours, standard
+source:                     # file names in papers/, without .md
+models: HEG2D
+status: unchecked           # checked, derived, mismatch, unchecked
+checked_how:                # what was compared or computed, by whom, when
+code:                       # file names in code/, without .md
+experiments: 
+added: YYYY-MM-DD, your name
+---
+
+$$
+E = \dots
+$$
+
+**Symbols:** every symbol, its units and its sign convention.
+
+**Holds when:** 
+
+**In the code:** link to the exact lines at a commit.
