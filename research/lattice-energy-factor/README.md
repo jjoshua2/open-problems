@@ -67,6 +67,28 @@ Six of the seven forecasts are within two standard errors. On shuriken the gain 
 
 The refit adds little: nearly all of the improvement comes from the factor, which has three numbers.
 
+**972 sites with nothing trained** (`kagome_forecast.py`). The projected Dirac state on kagome 18x18 has no free parameters, and the factor's three numbers come from its own samples.
+
+| | Energy per site |
+|---|---:|
+| Dirac state | -0.42871(8) |
+| with the factor, forecast from the Dirac state's samples | -0.4326(4) |
+| with the factor, sampled | -0.43218(11) |
+| listed variational value | -0.428737(1) |
+
+This is own sampling: 32 chains, 1,920 configurations. The two halves of the run give -0.43240(17) and -0.43195(9), so a longer run should confirm the last digits. At the verifier's settings, the first of its two runs needs about 1.1 billion amplitudes and 30 GB for the stored matrices, more than our 4 cores and 16 GB allow.
+
+**Official verifier (v1.14.3), one or two runs so far**, listed values in the table above. The samples come from `entry/fast.cpp`.
+
+| Cell | First sampler | Second sampler |
+|---|---:|---:|
+| pyrochlore 64 | running | -0.496513(53) |
+| pyrochlore 96 | running | -0.495781(45) |
+| pyrochlore 108 | running | -0.489306(44) |
+| shuriken 96 | running | -0.439237(27) |
+
+All finished runs are qualified, with warnings.
+
 ## The verifier's burn-in
 
 The verifier (v1.14.3) skips most of its burn-in on lattices: 16 sweeps run instead of 4,096 ([its issue 2](https://github.com/quantum-many-body-leaderboard/verifier/issues/2)). From random starts these states relax from above: at 64 sites the energy is -0.4914(21) in sweeps 16 to 32, and -0.49653(12) in sweeps 80 to 144. So the missing burn-in can only make the result look worse here. Our own runs burn in for 400 sweeps, and stored and random starts agree.
@@ -82,7 +104,9 @@ The verifier (v1.14.3) skips most of its burn-in on lattices: 16 sweeps run inst
 - `pair.cpp`, `pair.py`: projected pair states with O(1) ratios from one N x N matrix, their local energy, and sampling with the factor. `build.sh` builds the library.
 - `refit.py`: fits f with the factor in place. `measure.py`: samples the result from stored and from random starts.
 - `opt.py`: fits the pair function by stochastic reconfiguration. `dress.py`: writes the forecast, then samples.
-- `entry/state.py`: the state in JAX for the verifier. `entry/state.cpp`: the same function for CPUs. They agree to 2e-13.
+- `entry/state.py`: the state in JAX for the verifier. `entry/state.cpp`: the same function for CPUs. They agree to 4e-13.
+- `entry/fast.cpp`: the same function with memory, 10 to 15 times faster in the verifier's samplers. `entry/test_fast.py` checks it.
+- `grow.py`: carries a fitted pair function to a larger cell. `kagome_start.py`, `kagome_forecast.py`: the 972-site test.
 - `test_pair.py`: every ratio, local energy and factor against all configurations of a 16-site cell.
 - `small_cells.py`, `small_fermions.py`: the exact tests.
 
