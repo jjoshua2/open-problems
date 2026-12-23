@@ -3,7 +3,7 @@ import ctypes, os, numpy as np, hubbf as H, mf
 _h = os.path.dirname(os.path.abspath(__file__)); lib = ctypes.CDLL(os.path.join(_h, "libpbf.so")); P = H.P; C = ctypes.c_int; D = ctypes.c_double; VP = ctypes.c_void_p
 
 class Pars(ctypes.Structure):
-    _fields_ = [("L", C), ("N", C * 2), ("K", C), ("KB", C), ("mix", C), ("U", D), ("nn", VP), ("nb", VP), ("nbB", VP), ("Phi", VP * 2)] + [(k, VP) for k in ("B", "h0", "h", "w", "u", "v", "t0", "t")]
+    _fields_ = [("L", C), ("N", C * 2), ("K", C), ("KB", C), ("mix", C), ("U", D), ("nn", VP), ("nb", VP), ("nbB", VP), ("Phi", VP * 2)] + [(k, VP) for k in ("B", "h0", "h", "w", "u", "v", "t0", "t", "e0", "e")]
 
 def disp(lx, ly, rmax):                # distinct displacements with |dx| + |dy| <= rmax, nearest first
     o = {}
@@ -49,7 +49,9 @@ class Geo:
         for g, f in G[tieH]: a = np.indices((2, L, 4)); m.append(r((a[0] ^ f, g[a[1]], fl[f][a[2]]), (2, L, 4)).ravel())
         reg("h0", (2, L, 4), m); m = []
         for g, f in G[tieH]: a = np.indices((2, L, K, 4, 4)); m.append(r((a[0] ^ f, g[a[1]], sH[g[a[1]], g[s.nb[a[1], a[2]]]], fl[f][a[3]], fl[f][a[4]]), (2, L, K, 4, 4)).ravel())
-        reg("h", (2, L, K, 4, 4), m); m = []
+        reg("h", (2, L, K, 4, 4), m)
+        for q in ("h0", "h"): out[q.replace("h", "e")] = (out[q][0].copy(), out[q][1]) if s.mix else (np.full(out[q][0].shape, -1, np.int32), 0)
+        out["sE"] = np.stack([s.stag, s.stag]).astype(np.float32); m = []
         for g, f in s.gen: a = np.indices((2, L, L)); m.append(r((a[0] ^ f, g[a[1]], g[a[2]]), (2, L, L)).ravel())
         so = np.ones((2, L, L), np.float32)
         if not s.mix: reg("O", (2, L, L), m)
@@ -69,10 +71,10 @@ class Geo:
         reg("J", (3, L, L), m); return out
 
 class PState:
-    KEYS = ("B", "h0", "h", "w", "u", "v", "t0", "t")
+    KEYS = ("B", "h0", "h", "w", "u", "v", "t0", "t", "e0", "e")
     def __init__(s, geo, nup, ndn, Phi, U=8.0, **k):
         s.geo, s.N, s.U = geo, (nup, ndn), U; L = geo.L; s.Phi = [np.ascontiguousarray(p, np.float64) for p in Phi]
-        z = dict(B=np.zeros((2, L, geo.KB, 2, 4)), h0=np.zeros((2, L, 4)), h=np.zeros((2, L, geo.K, 4, 4)), w=np.zeros((L, L)), u=np.zeros((L, L)), v=np.zeros((L, L)), t0=np.zeros((L, 4)), t=np.zeros((L, geo.K, 4, 4)))
+        z = dict(B=np.zeros((2, L, geo.KB, 2, 4)), h0=np.zeros((2, L, 4)), h=np.zeros((2, L, geo.K, 4, 4)), w=np.zeros((L, L)), u=np.zeros((L, L)), v=np.zeros((L, L)), t0=np.zeros((L, 4)), t=np.zeros((L, geo.K, 4, 4)), e0=np.zeros((2, L, 4)), e=np.zeros((2, L, geo.K, 4, 4)))
         if "B" in k and np.ndim(k["B"]) == 3: k["B"] = np.broadcast_to(k["B"][..., None, None], z["B"].shape)
         for q in s.KEYS: setattr(s, q, np.array(k.get(q, z[q]), np.float64, order="C")); assert getattr(s, q).shape == z[q].shape, q
         assert (s.Phi[0].shape == (2 * L, nup + ndn)) if geo.mix else (s.Phi[0].shape == (L, nup) and s.Phi[1].shape == (L, ndn))
@@ -84,28 +86,28 @@ class PState:
         nc, L = conf.shape; oc = np.empty((ns, nc, L), np.int8); oe = np.full((ns, nc), np.nan) if eloc else None; ol = np.full((ns, nc), np.nan); info = np.zeros(3); p = s.pars()
         lib.prun(C(int(single)), ctypes.byref(p), C(nc), P(conf), P(rng), C(int(seeded)), C(burn), C(ns), C(thin), D(pnn), D(pany), C(every), P(oc), P(oe), P(ol), P(info)); return oc, oe, ol, info
     def evaluate(s, conf, cls=None, scale=None, eloc=True):
-        conf = np.ascontiguousarray(conf, np.int8); n = len(conf); e = np.zeros(n) if eloc else None; l = np.zeros(n); sg = np.zeros(n, np.int32); O = None; p = s.pars(); nP = 0; a = [None] * 8
-        if cls is not None: nP = cls["n"]; O = np.empty((n, nP), np.float32); a = [cls[k] for k in ("B", "h0", "h", "O", "sO", "t0", "t", "J")]
+        conf = np.ascontiguousarray(conf, np.int8); n = len(conf); e = np.zeros(n) if eloc else None; l = np.zeros(n); sg = np.zeros(n, np.int32); O = None; p = s.pars(); nP = 0; a = [None] * 11
+        if cls is not None: nP = cls["n"]; O = np.empty((n, nP), np.float32); a = [cls[k] for k in ("B", "h0", "h", "O", "sO", "t0", "t", "e0", "e", "sE", "J")]
         bad = lib.peval(ctypes.byref(p), C(n), P(conf), P(e), P(l), P(sg), C(nP), *[P(q) for q in a], P(scale), P(O)); return e, l, sg, O, bad
     def updated(s, cls, d):
         """new state after the step d (one number per class, already multiplied by the scale)"""
-        x = np.append(d, 0.0); k = {q: getattr(s, q) + x[cls[q]] for q in ("B", "h0", "h", "t0", "t")}; J = x[cls["J"]]
+        x = np.append(d, 0.0); k = {q: getattr(s, q) + x[cls[q]] for q in ("B", "h0", "h", "t0", "t")}; J = x[cls["J"]]; k["e0"] = s.e0 + x[cls["e0"]] * cls["sE"][:, :, None]; k["e"] = s.e + x[cls["e"]] * cls["sE"][:, :, None, None, None]
         for i, q in enumerate("wuv"): k[q] = getattr(s, q) + 0.5 * (J[i] + J[i].T)
         O = x[cls["O"]] * cls["sO"]; O = [O.reshape(2 * s.geo.L, -1)] if s.geo.mix else O; Phi = [np.linalg.qr(p + o @ p)[0] for p, o in zip(s.Phi, O)]; return PState(s.geo, *s.N, Phi, s.U, **k)
     def save(s, path, **extra): g = s.geo; np.savez(path + ".tmp.npz", geo=[g.lx, g.ly, g.lam, g.rh, g.rb, g.mix], nel=s.N, Phi0=s.Phi[0], Phi1=s.Phi[-1], U=s.U, **{q: getattr(s, q) for q in s.KEYS}, **extra); os.replace(path + ".tmp.npz", path)
 
 def load(path):
     d = dict(np.load(path)); g = Geo(*map(int, d["geo"])); n = tuple(map(int, d["nel"])) if "nel" in d else (d["Phi0"].shape[1], d["Phi1"].shape[1])
-    return PState(g, *n, [d["Phi0"]] if g.mix else [d["Phi0"], d["Phi1"]], float(d["U"]), **{q: d[q] for q in PState.KEYS}), d
+    return PState(g, *n, [d["Phi0"]] if g.mix else [d["Phi0"], d["Phi1"]], float(d["U"]), **{q: d[q] for q in PState.KEYS if q in d}), d
 
 def tie(geo, freeze=(), **k):
     """class maps with running offsets, scales 1/sqrt(size of the class)"""
     c = geo.classes(**k); out = {}; n = 0; sc = []; rng = {}
-    for q in ("B", "h0", "h", "O", "t0", "t", "J"):
+    for q in ("B", "h0", "h", "O", "t0", "t", "e0", "e", "J"):
         lab, m = c[q]
-        if q in freeze: out[q] = np.full(lab.shape, -1, np.int32).copy(); continue
+        if q in freeze or m == 0: out[q] = np.full(lab.shape, -1, np.int32).copy(); continue
         out[q] = np.where(lab >= 0, lab + n, -1).astype(np.int32).copy(); cnt = np.bincount(lab[lab >= 0], minlength=m); sc.append(1 / np.sqrt(cnt)); rng[q] = (n, n + m); n += m
-    out["sO"] = c["sO"].copy(); out["n"] = n; out["ranges"] = rng; return out, np.concatenate(sc)
+    out["sO"] = c["sO"].copy(); out["sE"] = c["sE"].copy(); out["n"] = n; out["ranges"] = rng; return out, np.concatenate(sc)
 
 def hop(lat): A = np.zeros((lat.L, lat.L)); [np.add.at(A, (np.arange(lat.L), lat.nn[:, d]), 1.0) for d in range(4)]; return A
 def expA(A, t): e, v = np.linalg.eigh(A); return (v * np.exp(t * e)) @ v.T
