@@ -16,7 +16,7 @@ state:
   kernel: null
   adapter: null
   code_url: "https://github.com/jjoshua2/open-problems/tree/9e2ba94f9ac077df25a6d3d7206f5a57c2cb9bc4/research/j1j2-su2-dmrg"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/releases/download/j1j2-su2-dmrg/J1J2-square_64_O_0.8-D1000.h5"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-j1j2-su2-dmrg/J1J2-square_64_O_0.8-D1000.h5"
   checkpoint_sha256: "bdf292c1ecd2eff61722c4473ec4f06c8924ac8ce3aa6db6bcd5099ed83f5c41"
   licence: "Apache-2.0"
 compute:
