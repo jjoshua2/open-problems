@@ -64,7 +64,14 @@ class Plane(Stripe):
             assert f["names"] == self.basis.names
             self.w = np.array(f["w"]) * np.sqrt(rs / 32)
             if "params" in f:
+                assert f["rs"] == rs
                 self.p[:] = f["params"]
+                self.p[101] = tw
+                if f["n"] != n:
+                    assert f["n"] == 64 and n == 128
+                    self.p[[39, 72, 98, 99]] *= 2
+                assert self.p[99] == (n if spin == "polar" else n // 2)
+                assert self.p[104] == int(spin == "polar")
 
     def ev(self, x, mode=0):
         z = State.ev(self, x, mode)

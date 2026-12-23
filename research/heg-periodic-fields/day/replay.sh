@@ -38,9 +38,10 @@ case "${1:-help}" in
     research_cpu day/fit2.py train T32 pilot
     research_cpu day/fit2.py score pilot Trepeat hung10 hung11 extended224_11
     research_cpu day/audit2.py
-    measure tiny64 720100 64 --fit pilot --chains 4 --burn 12 --count 16
-    measure tiny128 720200 128 --tw 1 --fit pilot --chains 4 --burn 12 --count 16
+    measure tiny64 720100 64 --fit pilot --chains 4 --burn 12 --count 16 --original
+    measure tiny128 720200 128 --tw 1 --fit pilot --chains 4 --burn 12 --count 16 --original
     ;;
-  balance|direct|fresh|recheck) bash "day/$1.sh" ;;
-  *) echo 'Use build, banks, audits, oracle, balance or direct.'; exit 2 ;;
+  results) research_cpu day/results.py ;;
+  balance|direct|fresh|recheck|replacement|joint|secondfit|bridges|check2|metric|twins|long2) bash "day/$1.sh" ;;
+  *) echo 'See day/README.md for the order of replay stages.'; exit 2 ;;
 esac

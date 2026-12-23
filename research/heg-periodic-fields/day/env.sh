@@ -7,6 +7,7 @@ mkdir -p work/day day/data
 research_cpu() { nice -n 12 python3 "$@"; }
 measure() {
   if [[ -s work/day/$1.npz && -s day/data/$1.json ]]; then
+    research_cpu -c 'import sys,json;assert json.load(open("day/data/"+sys.argv[1]+".json")).get("valid",True)' "$1"
     echo "Already present $1"
     return 0
   fi

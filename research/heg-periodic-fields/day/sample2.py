@@ -11,11 +11,15 @@ from run import meanerr, stats
 
 
 def leap(s, x, v, z, step, leaps):
-    v = v + step * z[:, 5:]
+    def kick(z):
+        v = step * z[:, 5:]
+        return v if s.original else np.clip(v, -1.5, 1.5)
+
+    v = v + kick(z)
     for i in range(leaps):
         x = x + step * v.reshape(x.shape)
         z = s.ev(x)
-        v = v + ((1 if i == leaps - 1 else 2) * step) * z[:, 5:]
+        v = v + (1 if i == leaps - 1 else 2) * kick(z)
     return x, -v, z
 
 
@@ -154,6 +158,7 @@ def project(s, bank, seed):
 def run(a):
     name = a.name
     s = Plane(a.n, a.tw, a.spin, a.fit, not a.slow, a.rs)
+    s.original = a.original
     start = time.monotonic()
     if a.mala:
         x, acc = s.draw(a.seed, a.chains, a.burn, a.count, a.leaps, a.step)
@@ -166,7 +171,10 @@ def run(a):
     elapsed = time.monotonic() - start
     d = stats(rows, elapsed, s.m)
     q = b.mean(1)
-    d.update(vars(a))
+    d.update({k: v for k, v in vars(a).items() if k != "chains"})
+    d["chainCount"] = a.chains
+    d["changes"] = (np.diff(rows[:, :, 4], axis=1) != 0).sum(1)
+    d["valid"] = bool(d["changes"].min() > 0)
     d.update(
         accept=acc,
         rev=rev,
@@ -185,6 +193,8 @@ def run(a):
         np.savez(f, x=x, rows=rows, bound=b)
     path.with_suffix(".tmp").replace(path)
     out(name, d)
+    if not d["valid"]:
+        raise RuntimeError("Immobile chain in " + name)
     print(
         name,
         d["E"],
@@ -206,6 +216,7 @@ if __name__ == "__main__":
     p.add_argument("--step", type=float, default=0.124)
     p.add_argument("--spin", default="pure")
     p.add_argument("--fit")
+    p.add_argument("--original", action="store_true")
     p.add_argument("--slow", action="store_true")
     p.add_argument("--mala", action="store_true")
     run(p.parse_args())

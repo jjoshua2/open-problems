@@ -44,3 +44,37 @@ $$
 $$
 
 The first sum uses a half-plane. The second uses unordered pairs of nonzero legs with a designated G and weight 1/2 for coincident legs. Pair coefficients live on the triangular symmetry wedge, with radial and angular dependence. For the cubic sums fold $(k+G/2)/|G|$ into absolute parallel and transverse coordinates by reflection and interchange. Use the exact grid knots at 64, interpolate coefficients linearly on their Delaunay triangulation, and extend by nearest value beyond the hull. The same rule applies at both final twists. The 128-specific fit labels a different experiment. The [C++ product rule](fourier.cpp) and [derivative checks](data/densityChecks.json) cover both cells. Ridge fits and the scalar signed reweighting identity follow the [previous derivation](../follow/method.md). Finite-step estimates are conditional on the fitted parameters.
+
+### Failure of a large initial force
+
+The polarized control at 128 and twist 11 had [an immobile chain](data/ferro11.json) despite 72.6% overall acceptance. Chain 12 never left its exact start. [Replaying 128 fresh proposals](data/stuck.json) from that point gave a maximum absolute log gradient of 79.1. The mean acceptance probability was $2.67\times10^{-24}$. The entire bank and the early score on it are invalid and retained only for diagnosis. The check on per-chain motion rejected the bank before fitting any polarized 11 parameters.
+
+For subsequent HMC runs each half kick uses $\operatorname{clip}(\epsilon g,-1.5,1.5)$ componentwise. At the interior steps the same two half kicks combine. Each update is a volume-preserving shear, and the symmetric composition with a momentum flip remains an involution. The Metropolis test still uses the original target and exact momentum energy. The same proposal draws at the frozen point gave .921 mean acceptance with reversal error $1.91\times10^{-13}$. All recorded positions must be inspected for motion. A passed motion test is a necessary diagnostic, insufficient by itself to certify equilibration.
+
+The first run writer reused the key chains for both the array and the chain count. [Recovery](recover.py) reconstructed individual ratios from the raw arrays for those jobs. Subsequent output distinguishes chains and chainCount. The original overall estimates and jackknife uncertainties were calculated before that output collision.
+
+## Finite steps and movement of nodes
+
+Let $\psi$ denote a real pinned spin component and $\psi_\pm$ its translates. Write $D=\psi_-\psi_+$ and $e=V-K[(\Delta\psi_-/\psi_-)+(\Delta\psi_+/\psi_+)]/2$. For a common translationally invariant scalar increment $u$, integration by parts gives the exact ratio
+
+$$
+ E[u]=\frac{\int D e^{2u}(e+K|\nabla u|^2)}{\int D e^{2u}}.
+$$
+
+The terms $-K\Delta u-K\nabla u\cdot\nabla\log|D|$ combine to give $2K|\nabla u|^2$ after integration by parts, canceling one negative square. This identity assumes the same amplitude change at the two endpoints. The [implementation](fit2.py) uses the signed translation weights for both ratios and a joint chain jackknife for the difference. Nodal differences invalidate this scalar estimator. Tail size, scalar ESS and signed ESS diagnose overlap, conditional on visited configurations.
+
+For training on the pinned distribution, put $O_i=\partial_i\log|\psi|$, $b_i=\operatorname{Cov}(O_i,E_L)$ and $G_{ij}=K\langle\nabla O_i\cdot\nabla O_j\rangle$. The objective $2b^T v+v^T Gv$ is a surrogate. It omits the curvature of the reweighted energy and the momentum projection. In particular, a node-moving tangent can have divergent Dirichlet norm at a simple zero. Neither the in-sample decrease nor the alternative tapered metric gives a variational bound. The [joint solve](joint2.py) uses the unmodified sample matrix with diagonal damping and a limit on the standard deviation of the log step. [OpenMP reduction](gram.cpp) computes the Gram matrix in batches, one independent symmetric rank update per sample using single-thread BLAS.
+
+Let A and D be the damped diagonal blocks for amplitude and node parameters, B the off-diagonal block. First solve $z=-A^{-1}b_a$ and $Y=A^{-1}B$. Then $(D-B^TY)v_n=-b_n-B^Tz$ and $v_a=z-Yv_n$. The amplitude-only control uses z and the same damping and step limits. Common spin-independent backflow includes the original three radial fields and four even powers multiplied by the existing cubic cutoff. Both spin blocks take identical values. Finite differences of the entire score enter the solve. No spin-only energy identity is applied to these states.
+
+For the [two-sided comparison](compare2.py) retain the two pinned samples as separate strata. Each generates the same law of shift and anchor. For state j write $d_j=.92\psi_{j,0}^2+.04(\psi_{j,-}^2+\psi_{j,+}^2)$ and $w_j=\psi_{j,-}\psi_{j,+}/(d_j\rho)$ for shift density $\rho$. In the equal-mass mixture solve $\langle b\rangle=1/2$ with $b=\operatorname{logistic}(\log d_B-\log d_A-c)$ for the log normalizer ratio c. Then use weights $(1-b) w_A$ and $b w_B$ on the union of the two supports. Evaluate both local energies directly, refit c on every chain deletion and preserve the two stratum masses. Overlap is $4\langle b(1-b)\rangle$. The [two-cell checks](validation.py) independently build the backflow and Euler-rotated determinants from orbital positions, sum Ewald at another splitting, test the native scalar-inclusive score by finite differences, permute rows in the full raising sum and search a same-spin exchange path for a noncoincident nodal crossing.
+
+## Normalized winding on an improved spatial parent
+
+Let $B=P_0\prod_i\chi(\theta_i)$ and $W=B^TB$. At every configuration with $W>0$, use $F B/\sqrt W$ for fully antisymmetric polarized spatial parent F. For a real spinor the cross term vanishes since $B/\sqrt W$ has unit norm. The extra kinetic density is
+
+$$
+K\left[\frac{\|\nabla B\|^2}{W}-\frac{1}{4}\|\nabla\log W\|^2\right]\ge0.
+$$
+
+Here translations add one common spin rotation, removed by projection. A second-cell-vector wrap rotates one real spinor by $2\pi$, reversing its sign. The [measurement](locked.py) evaluates this cost on a systematic subset of the signed spatial samples, retaining covariance with the full parent ratio by deleting the same chain from both. At 128 the equal-final-twist gap to the same two polarized estimates is exactly the mean of the two paired costs. At each individual final twist the matching polarized estimate comes from the opposite bank to the winding source. At 64 a separate polarized 11 source is required to reach final 10. This construction can improve over a weaker historical polarized benchmark even though its mean cost against its own pair of spatial parents is nonnegative. A projected two-block state has no such bound.

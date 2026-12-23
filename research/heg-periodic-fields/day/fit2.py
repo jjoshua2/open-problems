@@ -47,6 +47,7 @@ def estimate(y, f, K):
 
 def score(k, fit):
     x, y = load(k)
+    assert np.all(np.ptp(y[:, :, 4], axis=1) > 0), f"Immobile chain in {k}"
     n = x.shape[2]
     d = data(fit)
     b = Basis(n, **d["basis"])
@@ -69,6 +70,7 @@ def score(k, fit):
 def train(k, tag, ridge=0.07, limit=0.34, rate=0.82, cut=1.3, mesh=64):
     start = time.monotonic()
     x, y = load(k)
+    assert np.all(np.ptp(y[:, :, 4], axis=1) > 0), f"Immobile chain in {k}"
     n = x.shape[2]
     spec = dict(cut=float(cut), mesh=int(mesh))
     b = Basis(n, **spec)

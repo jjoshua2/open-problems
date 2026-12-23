@@ -34,3 +34,28 @@ bash day/replay.sh recheck
 ```
 
 The independent oracle needs only the two frozen input parameter files and its own Python modules. To repeat the separate native check run `bash follow/replay.sh verify`. The banks stage regenerates the older configurations used only by diagnostic and training scripts. Use a clean scratch directory or the original bank set because existing names are reused. No submission tooling is involved.
+
+## Kinetic audit on the original triangular singlet
+
+[Fresh equilibrium tests](data/equilibrium.json) combined two HMC step sizes and one long MALA run, each with 16 chains. All have the same parameters. The errors use a separate delete-chain jackknife within each run. For both final twists this gives 44,032 measurements after warmup.
+
+| 128/32 | Energy | HMC minus MALA | Signed kinetic balance | Regularized pinned balance |
+|---|---:|---:|---:|---:|
+| 10 | −30035.957 ± .444 | −.189 ± .971 | 1.23 ± 3.61 | .05 ± 1.83 |
+| 11 | −30036.133 ± .370 | −.187 ± .752 | −1.63 ± 3.73 | −1.52 ± 1.97 |
+
+The original [short 10](data/audithung10.json), [short 11](data/audithung11.json) and [extended 11](data/auditextended224_11.json) samples were kept separate. The extended 11 discrepancy survived regularization at 2.96 SE. Coordinate finite differences at both ordinary points and the largest absolute pinned residual in each bank agree within .000001 µHa/e. The discrepancy did not recur on larger new samples with either sampler. The data support using the new estimates. They cannot identify the cause of a single older fluctuation. One new HMC run at 11 still has a 2.33 SE time split. See [methods](method.md) for the separate frozen-start failure on the polarized control.
+
+## Triangular density fits at 32
+
+The [pilot](data/pilot.json) fits 95 coefficients at N = 64 from 16 × 192 older snapshots. Its interpolation law is fixed in [densities.py](densities.py). Both final 128 twists use that same law. Larger fits use separate training chains for each cell. They include every quadratic wave in the selected disk and all cubic couplings to the first Bragg star with both other waves in that disk. This is a finite basis. The per-cell mesh has 95 parameters at 64 and 883 at 128. The [scalar energy identity and node tests](method.md) distinguish paired gains, surrogate predictions and new direct energies.
+
+Continue from recheck with the following commands. The original failed polarized bank is deliberately regenerated for diagnosis in direct and excluded. Only replacement produces the valid 11 training bank. The archived invalid preliminary score is retained for provenance and excluded from replay and conclusions.
+
+```bash
+for stage in direct replacement fresh joint secondfit check2 bridges results; do
+  bash day/replay.sh "$stage" || break
+done
+```
+
+Run the stages sequentially under the 16-thread cap. Per-run JSON records contain seeds, fit identifiers, weights, kinetic diagnostics, per-chain estimates, lag and split checks, seconds and peak KiB. Parameter files contain the exact basis names and weights. The raw NPZ files are regenerated under work/day. Reuse files only if their names and parameters match a clean replay. The direct tests condition on previously fitted coefficients.

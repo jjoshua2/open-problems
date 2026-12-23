@@ -4,11 +4,12 @@ import ast
 import ctypes as ct
 import json
 import sys
+import time
 from pathlib import Path
 from types import SimpleNamespace
-import time
-from scipy.special import roots_jacobi, gammaln
-from plane import Plane, np, out, data, bank
+
+from plane import Plane, bank, data, np, out
+from scipy.special import gammaln, roots_jacobi
 
 
 def load_functions(unit):
@@ -105,7 +106,7 @@ def trial(key, count=64):
         energy=est(E + cost),
         angularCheck=diff,
         measurements=values.size,
-        minNorm=np.min(norm),
+        minNorm=np.min(np.concatenate(norm)),
         seconds=time.monotonic() - start,
     )
     out("locked_" + key, item)

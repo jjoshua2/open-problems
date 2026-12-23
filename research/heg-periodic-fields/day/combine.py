@@ -1,6 +1,6 @@
 """Combine only identically parameterized runs, stratifying by independent job."""
 
-from plane import data, out, np
+from plane import data, np, out
 from run import read
 
 
