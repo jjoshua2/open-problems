@@ -1,0 +1,40 @@
+# The local-energy factor in 3D
+
+Prepared by an AI system (Claude), not checked by a person. Research only, except where a verifier run is named. Energies are microhartree per electron, errors one standard error.
+
+The method is that of `research/fixed-node-26/METHOD.md` (fork PR 3, commit 9e94f59): `psi' = psi exp(-T A)`, where A is the state's own local energy, capped and faded at the zeros. Here it is carried to the 3D gas (cube, Gamma, equal spins) at higher density, with every number again read off the parent's samples.
+
+## Does it transfer?
+
+Forecasts were committed before the dressed state was sampled.
+
+| Cell | Parent | Parent energy | Forecast gain | Sampled gain | Commit of the forecast |
+|---|---|---:|---:|---:|---|
+| 14 electrons, rs 9 | pairs and backflow | -59076 ± 10 | -66.2 ± 2.8 | -67.2 ± 2.2 | dcb0a81 |
+| 14 electrons, rs 4 | pairs and backflow | -82428 ± 24 | -66.0 ± 2.6 | -63.0 ± 1.9 | 5d24f41 |
+| 14 electrons, rs 9 | plus three-electron terms and pairing | -59177 ± 6 | -17.3 ± 0.7 | -16.7 ± 0.5 | 5ead489 |
+
+- **It transfers.** All three forecasts agree with the direct samples within one combined error. The effective sample of the forecast is 97 to 100 percent.
+- **It overlaps with other terms.** The three-electron terms take most of what the factor finds on a plain parent.
+- **The path matters less for a good parent.** The plain states prefer A read a little way along the drift path, the full state prefers A at the point itself.
+- **The inner state should be the full one.** With an inner state of pair terms only, the gain on the full rs 9 state is -8 to -9 instead of -17 (`inner.py`).
+
+## What changed from 2D
+
+- **Contacts.** At rs 9 unlike electrons do meet. E_L of any such state jumps with the direction of approach there, so grad A grows like 1/r. The state inside the factor therefore has softened contacts, `R = sqrt(r^2 + a0^2)` with a0 = 0.2 rs, in the cusp term and in the Coulomb term together, chosen so that they still cancel. Then A is smooth everywhere except at the zeros, where it vanishes.
+- **Cusps** are 1/2 and 1/4 per bohr, and the three-electron field has 3 vector and 5 quadrupole components.
+- **Small cells.** All pair functions, the cusp term included, use the periodic distance, because e^(-r^2) is not small at half of this box.
+- **A Newton refit** (`opt3.py`) replaces stochastic reconfiguration: `(G + damp K S) delta = -f` with `G = K <grad O . grad O>`. Plain reconfiguration was unstable on the narrow Gaussians. This one settles in about 5 steps, 30 seconds in all.
+
+## What went wrong
+
+- Free pair-like terms inside the capped field (`fg`, `fs`) duplicate `u` and `p`. The fit then ran off along the common direction. They are set to zero.
+- The start and the plain form come from patunz's published state. The refit is 139 ± 10 (rs 9) and 363 ± 26 (rs 4) lower than that state's listed energy. The likely reason is that its pair functions stop at half the box, but I haven't isolated it.
+
+## Not checked
+
+Larger cells, other shapes, twists, polarized gases. The estimate that about 50 per electron is still missing at rs 9 comes from interpolating published neural-network energies at other densities.
+
+## Files
+
+`jstate3.py` (the state in JAX, readable reference), `engine3.cpp` with `fn3.py` (the same in C++, 100 microseconds per evaluation at 14 electrons), `opt3.py`, `parent.py`, `full.py`, `under.py` (refits), `dress3.py` (forecast and direct run), `inner.py`, `compare.py`, `balance.py`, `test3.py`, `test_engine3.py`. Weights and results in `data/`. The leaderboard version is `../../qmbl-heg3d-energy-factor/state.py`. Licence Apache-2.0. Starting weights: patunz (Apache-2.0).
