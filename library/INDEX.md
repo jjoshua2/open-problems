@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 131 formulas, 88 pieces of code, 58 ideas.
+87 papers and other teams' entries, 133 formulas, 88 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -123,6 +123,7 @@ How to add an entry: [README.md](README.md).
 | [The stack of outer layers in the square entries at rs = 30](formulas/rs30-square-outer-stack.md) | ours | checked | HEG2D | V-012, V-093, V-089, E-097, E-118 |
 | [Saturating pair-Jastrow cusp forms (erf vs exponential vs polynomial cutoff)](formulas/saturating-cusp-jastrow-forms.md) | ours | derived | HEG2D, HEG3D | O-29, F-064, F-068 |
 | [Fitted spin dependence of the amplitude cost at 50 electrons](formulas/saturating-spin-response.md) | ours | checked | HEG2D | E-088, F-094, F-077, F-076, F-093 |
+| [Frozen scaled-coordinate transfer across rs, and translation-gain scaling](formulas/scaled-coordinate-rs-transfer.md) | ours | derived | HEG3D, HEG2D | N-01 |
 | [Shell count to hold a fixed physical wavenumber band as N grows (2D)](formulas/shell-count-scaling.md) | ours | derived | HEG2D | O-25, F-030, F-075, V-020, E-027 |
 | [One pairing determinant instead of two Slater determinants](formulas/singlet-pairing-determinant-2d.md) | standard | checked | HEG2D | E-095, V-070, E-092, V-098, E-125 |
 | [Energy of a total-spin singlet built on a polarized state](formulas/singlet-projection-energy.md) | ours | derived | HEG2D, HEG3D | V-001, E-148, E-147, E-146, E-006, V-072 … |
@@ -135,6 +136,7 @@ How to add an entry: [README.md](README.md).
 | [Turn a balanced trial into a polarized one (half contrast rule)](formulas/spin-conversion-half-contrast.md) | ours | checked | HEG2D | E-058, F-065, V-057, E-059, E-055 |
 | [Spin Fourier operator \|S(q)\|^2 on an exact singlet: linear response by spin-flip ratios](formulas/spin-fourier-operator-singlet.md) | ours | derived | HEG3D | O-32, F-113 |
 | [J1-J2 and Heisenberg models in Pauli units, and the factor 4N](formulas/spin-models-pauli-units.md) | standard | checked | J1J2, Heisenberg | E-135, E-139, V-104 |
+| [Spin-resolved conditional pair response for motion/amplitude costs](formulas/spin-resolved-pair-response.md) | ours | derived | HEG2D | O-22, F-075, F-074 |
 | [Spin-scalar pair operator: singlet/triplet channel Jastrow at exact total spin](formulas/spin-scalar-pair-operator.md) | ours | derived | HEG2D, HEG3D | O-02, F-068, F-034 |
 | [Spin-odd density-wave map, and why it moves the electron contact point](formulas/spin-wave-map-and-displaced-contact.md) | ours | mismatch | HEG2D | V-023, V-024, F-034 |
 | [Rank-normalised split R-hat](formulas/split-rhat-rank-normalised.md) | paper | checked | all | E-174, F-144, E-130 |
