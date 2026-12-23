@@ -12,7 +12,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 **What I tried:** Two runs of the official verifier (v1.14.3) at the full 65,536-sample budget on each entry's own unchanged code and weights, with two random seeds drawn before the runs, then `combine`. CPU only. A C++ kernel replaces the two slow inner loops, log|psi| in the moves and the kinetic energy ([library page](../library/code/heg-fast-verifier-kernels.md)). It gives the unmodified verifier's result to every printed digit on the three runs where both exist. Random numbers, Coulomb energy, statistics and gates are the verifier's.
 
-**Result:** 9 entries have both runs, and 8 of them pass. Energies in µHa per electron.
+**Result:** 10 entries have both runs, and 8 of them pass. Energies in µHa per electron.
 
 | Entry | System | Stated in the entry | Evidence before | Two full runs, combined | Shift (sigma) | Seeds differ by (sigma) | Largest R-hat | Below the listed value by | Passes |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,14 +25,16 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 | [#131](https://github.com/quantum-many-body-leaderboard/open-problems/pull/131) | 2D 37 polarized, rs 5 | -144666.07 ± 15.79 | one short verifier run by us, convergence check failed | **-144649.05 ± 2.86** | +1.1 | 0.4 | 1.0065 | 919.1 ± 40.1 | yes |
 | [#47](https://github.com/quantum-many-body-leaderboard/open-problems/pull/47) | 2D 37 polarized, rs 20 | -46324.00 ± 3.74 | one short verifier run by us, convergence check failed | **-46322.90 ± 0.63** | +0.3 | 3.7 | 1.0093 | 40.3 ± 0.8 | NO |
 | [#40](https://github.com/quantum-many-body-leaderboard/open-problems/pull/40) | 2D 37 polarized, rs 30 | -31957.43 ± 3.34 | our own sampling, no verifier run | **-31955.48 ± 0.52** | +0.6 | 0.6 | 1.0112 | 46.0 ± 0.6 | yes |
+| [#52](https://github.com/quantum-many-body-leaderboard/open-problems/pull/52) | 3D sc 14, rs 30 | -22986.50 ± 8.47 | one short verifier run by us, convergence check failed | **-22976.27 ± 1.28** | +1.2 | 0.8 | 1.0110 | 92.8 ± 1.5 | NO |
 
 - **Shift** is the full-budget energy minus the stated one, over their combined error. Positive means the entry states an energy lower than what the state gives.
 - **Entries that don't hold up:** 
   - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59, -46323.22, -46321.82, -46321.94 (each ± 0.89); all 5 together -46322.60 ± 0.41, chi squared 15.4 for 4 degrees of freedom. 1 more fresh seeds are running.
-- **Short runs that failed only because they were short:** #46, #39, #130, #45, #131. The same state and weights pass at the full budget.
+  - #52: shift +1.2 sigma, failed gates [], .
+- **Short runs that failed only because they were short:** #46, #39, #130, #45, #131, #52. The same state and weights pass at the full budget.
 - Scorecards are in `data/Q-04-<cell>/`.
 
-**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #16 (rhat); #130 (tails); #45 (rhat, tails); #40 (modes, rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
+**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #16 (rhat); #130 (tails); #45 (rhat, tails); #40 (modes, rhat); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
 
 **Why it worked or failed, if known:** With 4,096 samples each of the 128 chains holds 32 samples, too few for the convergence check at these densities.
 
