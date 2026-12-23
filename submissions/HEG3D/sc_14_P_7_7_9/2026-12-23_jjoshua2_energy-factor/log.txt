@@ -1,0 +1,28 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== own measurement (compare.py): microhartree per electron; energy is [mean, standard error] ==
+{"seed": 51, "samples": 51200, "energy": [-59198.12679888107, 6.530847849136255], "sd": 1293.6791820017766, "rhat": [1.001289813096716, 1.0006437147158098], "acceptance": [0.5729064941406254, 0.9717610677083334], "minus_parent": [-23.54404520893877, 2.2082912154681518], "minus_parent_dressed": [-5.808195359095407, 2.1477246007969795]}
+{"seed": 52, "samples": 76800, "energy": [-59207.70329061546, 4.912292165852425], "sd": 1225.8224722658001, "rhat": [1.000475314279917, 1.0005233643940072], "acceptance": [0.5725183823529408, 0.9711626838235289], "minus_parent": [-25.857568328807247, 1.7697696379251953], "minus_parent_dressed": [-8.352778883629071, 1.695624668190974]}
+
+== gain of the factor (dress3.py): forecast from the inner state, then the direct run ==
+{"electrons": 14, "rs": 9.0, "D": [0.0, 5019.264680099747, -44636.1476373922, 71.96419545030307, 0.2], "T": 2.9794600549936416e-05, "forecast": [-17.345176439208444, 0.6752612014924628, 0.9973314459797122], "parent": [-59164.70439963285, 8.748034660352078], "samples": 15360}
+{"seed": 31, "gain": [-16.69877692850423, 0.5269695501595766], "energy": [-59187.96347602515, 6.813537083406568], "energy_local": [-59176.94455178706, 16.51605747197252], "local_minus_gradient_form": [0.4342744120191089, 13.528487791648649], "sd_local": 1057.0276782062413, "sd_local_parent": 1089.4700614593528, "rhat": [1.0000493939650412, 1.000717123666574], "acceptance": [0.5706389508928574, 0.971679687499999], "ess_back": 0.9972612105124593, "samples": 25600, "forecast": [-17.345176439208444, 0.6752612014924628, 0.9973314459797122]}
+
+== op_verify.py logpsi-check (verifier v1.14.3) ==
+{
+ "n": 64,
+ "max_abs_dlog_abs": 1.3642420526593924e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== op_verify.py score: sc_14_P_7_7_9_90001.json ==
+op_verify.py score --instance-file sc_14_P_7_7_9.json --state jax:state.py:build --params weights/sc_14_P_7_7_9/params.npz --seed 90001 --min-samples 16384  (QMBL_ISOLATE=0, CPU)
+[heg] HEG3D/sc_14_P_7_7_9: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 8.0 h; seed 90001
+[heg] burn-in 2000 moves, step 0.9625 bohr, 111.0 s
+[score] E/electron -0.05921984 +- 1.4e-05 Ha, status warn, qualified True
+{"energy_per_site": -0.05921983930951601, "sigma_per_site": 1.4226190227256147e-05, "variance_total": 0.0005635577304612992, "n_samples": 16384, "n_chains": 128, "seed": 90001, "status": "warn", "qualified": true, "state_hash": "662e2041f5513cb4", "verifier": "op-verify 1 (qrec_verify v1.14.3)"}
+[["chains", "pass", "M = 128"], ["rhat", "warn", "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0253"], ["ess", "warn", "ESS bulk 9095, tail 11622, IAT 1.08"], ["sigma_agreement", "pass", "sigma max/min over (IAT, blocking, chain means) = 1.10"], ["thermalisation", "warn", "Geweke z +1.68, halves z -0.95, MSER cut 36.0% (z -0.67)"], ["tails", "warn", "Hill tail index 1.49 (sqrt-n 1.49, 0.1% nan); below 2: variance infinite, sigma unreliable"], ["acceptance", "pass", "mean 0.9998, chain min 0.9922, last/first 1.00, frozen chains 0"], ["modes", "pass", "high-log|psi| chains 0.000 at +0.00, weight 0"]]
+[{"name": "madelung", "value": 2.7755575615628914e-17, "pass": true, "detail": "xi -0.0811440751115329 (kappa 0.114396) vs hf.mjs formula -0.0811440751115329"}, {"name": "kinetic_paths", "value": 8.493621513561145e-06, "pass": true, "mean_gap": 2.3196812437564773e-07, "mean_limit": 2.091666631815861e-05, "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 8.49e-06); mean 0.27763907 vs 0.27763930, gap 2.32e-07 (limit 2.09e-05: 0.1 of the error bar 1.99e-04)"}, {"name": "kinetic_estimators", "value": 1.9411031909055474, "pass": true, "status": "pass", "detail": "mean -1/2 (lap + grad^2) log psi 0.28413023 vs mean 1/2 |grad log psi|^2 0.29983978 (difference -1.57e-02 +- 8.09e-03)"}, {"name": "continuity", "value": 7.755240893914106e-12, "pass": true, "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"}, {"name": "gradient", "value": 1.972085646562334, "pass": true, "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 14.51 bohr, times 14.51 bohr (max 1000)"}, {"name": "compression", "value": 5.25630836000011, "pass": true, "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 16 samples of each of 128 chains; largest B 5.26 (electron 2 to 6 x 0.5)"}, {"name": "repeat", "value": 1.1349390718328954e-16, "pass": true, "detail": "log|psi| of 80 samples asked again = the sampler's value (tol 1e-08)"}, {"name": "antisymmetry", "value": 3.410605131648481e-13, "pass": true, "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"}, {"name": "twist", "value": 2.2737367544323206e-13, "pass": true, "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"}]
