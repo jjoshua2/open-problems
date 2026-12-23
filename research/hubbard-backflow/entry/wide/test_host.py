@@ -4,7 +4,7 @@ H0 = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(H0
 f = sys.argv[1]; st, _ = cbf.load(f); g = st.geo; L = g.L; psi = cbf_host_state.build(f); bits = lambda x: np.concatenate([x >> 1, x & 1], 1).astype(np.int8); rng = np.random.default_rng(1)
 def ref(x): _, l, s, _, _ = st.evaluate(x, eloc=False); return l + 1j * np.pi * (s < 0)
 def check(name, a, b): d = np.abs(np.exp(1j * (a.imag - b.imag)) * np.exp(np.minimum(a.real - b.real, 50)) - 1).max(); print(f"{name}: largest relative difference of psi {d:.1e}", "ok" if d < 1e-6 else "FAILED"); return d < 1e-6
-nc = 8; x = H.random_conf(g.lat, nc, st.N // 2, st.N // 2, 5); st.run(x, H.seeds(nc, 5), burn=10, eloc=False); ok = check("from scratch", psi(bits(x)), ref(x))
+nc = int(os.environ.get("NC", 8)); x = H.random_conf(g.lat, nc, st.N // 2, st.N // 2, 5); st.run(x, H.seeds(nc, 5), burn=10, eloc=False); ok = check("from scratch", psi(bits(x)), ref(x))
 def move(s, any_two=False):                                 # one electron hops, or two sites exchange their states
     s = s.copy()
     while True:
@@ -13,7 +13,7 @@ def move(s, any_two=False):                                 # one electron hops,
         b = 1 + rng.integers(2)
         if not any_two and (s[i] ^ s[j]) & b: s[i] ^= b; s[j] ^= b; return s
 cur, lc, asked, got = x.copy(), psi(bits(x)), [], []
-for t in range(240):                                        # Metropolis chains that see only the host's answers
+for t in range(int(os.environ.get("STEPS", 240))):                                        # Metropolis chains that see only the host's answers
     y = np.stack([move(s, t % 4 == 0) for s in cur]); l = psi(bits(y)); asked.append(y); got.append(l); a = rng.random(nc) < np.exp(np.minimum(2 * (l - lc).real, 0)); cur[a] = y[a]; lc[a] = l[a]
 ok &= check("chains", np.concatenate(got), ref(np.concatenate(asked))); print("full, steps, near", psi.stats())
-con = np.concatenate([np.stack([cur[k]] + [move(cur[k]) for _ in range(150)]) for k in range(4)]); ok &= check("connected", psi(bits(con)), ref(con)); print("full, steps, near", psi.stats()); sys.exit(not ok)
+con = np.concatenate([np.stack([cur[k]] + [move(cur[k]) for _ in range(150)]) for k in range(min(4, nc))]); ok &= check("connected", psi(bits(con)), ref(con)); print("full, steps, near", psi.stats()); sys.exit(not ok)

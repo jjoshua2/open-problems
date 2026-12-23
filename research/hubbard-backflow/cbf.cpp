@@ -89,7 +89,7 @@ template <class R> struct Chain {
     }
     return true;
   }
-  std::vector<double> W2;
+  std::vector<double> W2; std::vector<R> Tk;
   void addrow(R* g, R* ge, double x, int k) const { const R *t = &Tr[(size_t)k * C], *e = &TEr[(size_t)k * C]; const R f = (R)x;
     #pragma omp simd
     for (int q = 0; q < C; q++) g[q] += f * t[q];
@@ -189,9 +189,10 @@ template <class R> struct Chain {
       for (int x = 0; x < n; x++) if (x != q) { double f = Z[x * n + q]; if (f != 0) for (int y = 0; y < n; y++) { Z[x * n + y] -= f * Z[q * n + y]; Si[x * n + y] -= f * Si[q * n + y]; } }
     }
     for (int q = 0; q < nR; q++) if (mv[q]) VM[(size_t)(nA + nC + q) * N + Rk[q]] -= 1;
-    std::fill(Ud.begin(), Ud.begin() + (size_t)n * N, (R)0); for (int z = 0; z < n; z++) for (int l = 0; l < un[z]; l++) Ud[(size_t)z * N + kl[ul[z][l].first]] += (R)ul[z][l].second;
+    std::fill(Ud.begin(), Ud.begin() + (size_t)n * nk, (R)0); for (int z = 0; z < n; z++) for (int l = 0; l < un[z]; l++) Ud[(size_t)z * nk + ul[z][l].first] += (R)ul[z][l].second;     // U lives on the nk rows in kl
     R Sr[RM * RM]; for (int x = 0; x < n * n; x++) Sr[x] = (R)Si[x];
-    gemm(0, 1, C, n, N, (R)1, T.data(), N, Ud.data(), N, (R)0, gu.data(), n);                                       // T U
+    if (Tk.size() < (size_t)C * nk) Tk.resize((size_t)C * nk); for (int c = 0; c < C; c++) { const R* t = &T[(size_t)c * N]; R* o = &Tk[(size_t)c * nk]; for (int q = 0; q < nk; q++) o[q] = t[kl[q]]; }
+    gemm(0, 1, C, n, nk, (R)1, Tk.data(), nk, Ud.data(), nk, (R)0, gu.data(), n);                                   // T U
     gemm(0, 0, n, N, n, (R)1, Sr, n, VM.data(), N, (R)0, X_.data(), N); gemm(0, 0, C, N, n, (R)-1, gu.data(), n, X_.data(), N, (R)1, T.data(), N);
     for (int q = 0; q < nA; q++) { memcpy(&E[(size_t)A[q] * ES], nE[q], sizeof(nE[q])); }
     for (int c = 0; c < C; c++) { R* o = &TE[(size_t)c * N]; memset(o, 0, sizeof(R) * N); for (int e = 0; e < ES; e++) { const R f = (R)E[(size_t)c * ES + e]; if (f == 0) continue; const R* t = &T[(size_t)m->tg[c * ES + e] * N];

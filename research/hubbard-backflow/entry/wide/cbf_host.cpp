@@ -5,8 +5,10 @@
 #include "cbf.cpp"
 #include <memory>
 typedef Chain<double> Ch;
-static const int SLOTS = 512, REFRESH = 200;                  // chains kept; accepted moves between recomputations
-struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last; int age = 0, order = 1; };      // order: sign of the electrons' order in c against the order by site
+static const int SLOTS = 512, REFRESH = 1000, WIN = 63;                  // chains kept; accepted moves between recomputations
+struct Value { double l; int sg; };
+struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last, last2; int age = 0, order = 1; bool ready = false; Value now{0, 1}; };    // last, last2: the two configurations asked most recently; ready: c is prepared for the move to last
+                                                                                             // order: sign of the electrons' order in c against the order by site
 struct Host { Model m; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<Kept> slot, local; long full = 0, step = 0, near = 0; };
 
 // sites where a and b differ, at most `most` of them; returns most + 1 when there are more
@@ -20,7 +22,6 @@ static int order_sign(const Ch& c) {                          // parity of the p
   for (int i = 0; i < c.N; i++) if (!seen[i]) { int l = 0; for (int j = i; !seen[j]; j = v[j].second) { seen[j] = 1; l++; } if (!(l & 1)) s = -s; }
   return s;
 }
-struct Value { double l; int sg; };
 // psi(y) from the matrices of c, if y is c's configuration or one move away from it; otherwise false. order: order_sign of c
 static bool near_value(Ch& c, const int8_t* y, int order, Value& o) {
   int at[2], n = differ(c.L, c.s.data(), y, at, 2);
@@ -55,27 +56,33 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
     #pragma omp parallel for schedule(dynamic, 1) reduction(+ : full, step, near)
     for (int64_t r = 0; r < n; r++) {
       Kept& k = h->slot[r]; const int8_t* y = &S[r * L]; Value v;
-      if (k.c && near_value(*k.c, y, k.order, v)) { near++; k.last.assign(y, y + L); put(r, v); continue; }
-      if (k.c && memcmp(k.c->s.data(), k.last.data(), L) && near_value(*k.c, k.last.data(), k.order, v) && std::isfinite(v.l)) {      // the chain moved to the configuration asked last
-        k.c->accept(); step++;
-        if (++k.age >= REFRESH) { if (!fresh(k, k.last.data())) k.age = 0; } else k.order = order_sign(*k.c);
-        if (k.c && near_value(*k.c, y, k.order, v)) { near++; k.last.assign(y, y + L); put(r, v); continue; }
+      auto asked = [&](bool ready) { std::swap(k.last, k.last2); k.last.assign(y, y + L); k.ready = ready; };
+      if (k.c && near_value(*k.c, y, k.order, v)) { near++; asked(memcmp(y, k.c->s.data(), L)); k.now = v; put(r, v); continue; }
+      bool done = false; for (int w = 0; w < 2 && k.c && !done; w++) {       // the chain moved to one of the configurations asked before
+        const std::vector<int8_t>& to = w ? k.last2 : k.last; int d[2]; Value u; if ((int)to.size() != L || !memcmp(k.c->s.data(), to.data(), L)) continue;
+        if (differ(L, to.data(), y, d, 2) > 2) continue;
+        if (!w && k.ready) u = k.now; else if (k.ready = false, !near_value(*k.c, to.data(), k.order, u)) continue;
+        if (!std::isfinite(u.l)) continue;
+        k.c->accept(); step++; k.order = u.sg * k.c->sg; k.ready = false;
+        if (++k.age >= REFRESH) { std::vector<int8_t> t(to); if (!fresh(k, t.data())) break; }
+        if (near_value(*k.c, y, k.order, v)) { near++; asked(memcmp(y, k.c->s.data(), L)); put(r, v); done = true; }
       }
-      full++; k.last.assign(y, y + L); if (fresh(k, y)) put(r, {k.c->logpsi(), k.c->sg}); else put(r, {-INFINITY, 1});
+      if (done) { k.now = v; continue; }
+      full++; asked(false); if (fresh(k, y)) put(r, {k.c->logpsi(), k.c->sg}); else put(r, {-INFINITY, 1});
     }
   } else {
     if ((int)h->local.size() < omp_get_max_threads()) h->local.resize(omp_get_max_threads());
     #pragma omp parallel reduction(+ : full, near)
     { Kept& k = h->local[omp_get_thread_num()]; bool have = false; std::vector<int8_t> par(L);
-      #pragma omp for schedule(dynamic, 512)
+      #pragma omp for schedule(dynamic, 2048)
       for (int64_t r = 0; r < n; r++) {
         const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
-        const int8_t* from = y;                               // majority of three neighbouring rows: their parent, if it has the right electron numbers
-        if (r + 2 < n) {
-          const int8_t *a = y, *b = y + L, *d = y + 2 * L; int nu = 0, nd = 0, e[2];
-          for (int i = 0; i < L; i++) { par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; nu += par[i] & 1; nd += par[i] >> 1; }
-          int mu = 0, md = 0; for (int i = 0; i < L; i++) { mu += y[i] & 1; md += y[i] >> 1; }
-          if (nu == mu && nd == md && differ(L, par.data(), a, e, 2) <= 2 && differ(L, par.data(), b, e, 2) <= 2 && differ(L, par.data(), d, e, 2) <= 2) from = par.data();
+        const int8_t* from = y;                               // majority of 63 neighbouring rows: their parent, if it has the right electron numbers
+        int mu = 0, md = 0; for (int i = 0; i < L; i++) { mu += y[i] & 1; md += y[i] >> 1; }
+        for (int back = 0; back < 2 && from == y && n >= 3; back++) {      // site by site the commonest state among the next (or previous) rows: the parent, unless the window runs into another parent's rows
+          int64_t lo = back ? std::max<int64_t>(0, r - WIN + 1) : r, hi = back ? r + 1 : std::min<int64_t>(n, r + WIN); if (hi - lo < 3) continue;
+          int nu = 0, nd = 0, e[2]; for (int i = 0; i < L; i++) { int c[4] = {0, 0, 0, 0}; for (int64_t q = lo; q < hi; q++) c[S[q * L + i] & 3]++; int m = 0; for (int q = 1; q < 4; q++) if (c[q] > c[m]) m = q; par[i] = m; nu += m & 1; nd += m >> 1; }
+          if (nu == mu && nd == md && differ(L, par.data(), y, e, 2) <= 2) from = par.data();
         }
         full++; have = fresh(k, from); if (have) k.c->cache();
         if (have && near_value(*k.c, y, 1, v)) { put(r, v); continue; }
