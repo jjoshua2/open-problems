@@ -15,7 +15,7 @@ Convergence: the run's status is "fail" on the R-hat gate only (max split R-hat 
 Against the best variational value now listed, -0.0196505 +- 2.5e-06 Ha per electron (VMC, Tanatar & Ceperley 1989), this estimate is lower by
 about 101 microhartree per electron (58 sigma of this run, 33.2 combined sigma).
 
-State: V5s_V1: Slater-Jastrow with neural two-body Jastrow and three-body density Jastrow, no backflow (166144 parameters). Checkpoint SHA-256 a58628ad67b63cd4d16956abea8bd5de46c38f497fb7b7324e8bb1d594c32345, byte-identical to the file that passed the compression audit.
+State: V5s_V1: Slater-Jastrow-backflow (16 polynomial backflow coefficients) with a neural Jastrow on each electron's neighbour counts and a three-wave density Jastrow; no neural backflow. It has 5080 trainable parameters. The checkpoint holds 166144 numbers, because it also stores index tables and lattice vectors. Checkpoint SHA-256 a58628ad67b63cd4d16956abea8bd5de46c38f497fb7b7324e8bb1d594c32345, byte-identical to the file that passed the compression audit.
 
 Credit: the per-electron cap that makes this state a valid upper bound is **ChatGPT Codex's**, from jjoshua2/open-problems branch
 heg2d-rs50-grouped (commit af21281, research/heg2d-rs50/neural/HEG2D-hierarchy/state_capped.py, Apache-2.0), as is the compression test
