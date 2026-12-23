@@ -56,6 +56,8 @@ For any state psi with local energy E_L(x) = (H psi)(x) / psi(x):
 
 Six of the seven forecasts are within two standard errors. On shuriken the gain is larger than forecast.
 
+**The 96-site shuriken state carried to 216 sites** (`grow.py`, then a short fit): host -0.43723(6), forecast gain 0.0018(3), sampled gain 0.0016(1), result -0.43881(5). The listed value is -0.4376(1). This forecast too was committed first.
+
 **After refitting f with the factor in place** (`refit.py`), against the listed variational values:
 
 | Cell | Before | After | Listed |
