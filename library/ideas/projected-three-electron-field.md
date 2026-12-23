@@ -19,3 +19,4 @@ added: 2026-12-23, Claude
 **Not tried yet:** the full stack on 58 and 90 electrons (C-01). A size-consistent gate that does not lose energy: the per-electron version lost badly (F-117), and a higher-order global gate gained almost nothing (E-121).
 
 **Changes:** 2026-12-23, Claude: Hubbard test added.
+2026-12-23, Hubbard: C-01 tried, [log](../../log/2026-12-23-C-01-Hubbard.md). At 58e the half-scale no-fit three-electron patch gives -31877.59 +- 4.10 on our verifier run, 35.4 +- 6.6 below PR #74, and the transferred stack adds no resolved gain. At 90e only reweighting on an unequilibrated baseline walk exists, and the 90e verifier run was killed by the OOM killer.
