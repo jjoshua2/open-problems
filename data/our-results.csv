@@ -23,7 +23,7 @@ HEG2D/square_26_P_13_13_20,entered,-0.04634602043,9.02377e-06,sampling,41,RESULT
 HEG2D/square_26_P_13_13_30,entered,-0.0319620674877,1.38961678253e-06,short run,42,RESULTS.md
 HEG2D/square_26_P_13_13_5,entered,-0.14960183,9.16e-06,passed,130,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_26_P_13_13_50,entered,-0.0198250556075,1.43185917814e-06,short run,15,RESULTS.md
-HEG2D/square_37_P_37_0_10,entered,-0.08483371,3.585e-05,sampling,53,RESULTS.md
+HEG2D/square_37_P_37_0_10,entered,-0.08485797,3.76e-06,sampling,53,log/2026-12-23-X-refit-37p10-CLAUDE.md
 HEG2D/square_37_P_37_0_20,entered,-0.0463239973916,3.74379982791e-06,short run,47,RESULTS.md
 HEG2D/square_37_P_37_0_30,entered,-0.031957427305,3.3351e-06,sampling,40,RESULTS.md
 HEG2D/square_37_P_37_0_40,entered,-0.0244527547728,1.79862782705e-06,short run,17,RESULTS.md
@@ -31,7 +31,7 @@ HEG2D/square_37_P_37_0_5,entered,-0.144666072147,1.57918174583e-05,short run,131
 HEG2D/square_37_P_37_0_75,entered,-0.01348023,1.7e-07,passed,22,log/2026-12-23-Q-04-37p75-Claude.md
 HEG2D/square_42_P_21_21_0.1,entered,42.3016617,0.0086132,passed,86,RESULTS.md
 HEG2D/square_42_P_21_21_0.5,entered,0.7096457,0.0017226,passed,86,RESULTS.md
-HEG2D/square_42_P_21_21_10,entered,-0.085525,3.122e-05,sampling,93,RESULTS.md
+HEG2D/square_42_P_21_21_10,entered,-0.08546103,8.46e-06,sampling,93,log/2026-12-23-X-refit-42b10-CLAUDE.md
 HEG2D/square_42_P_21_21_20,entered,-0.0463149933324,8.5e-06,sampling,48,RESULTS.md
 HEG2D/square_42_P_21_21_30,entered,-0.0319235,5e-06,sampling,43,RESULTS.md
 HEG2D/square_42_P_21_21_5,entered,-0.150164363295,4.54095500172e-05,short run,142,RESULTS.md

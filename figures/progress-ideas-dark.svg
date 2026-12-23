@@ -48,16 +48,16 @@
 <rect x="249.4" y="221" width="50.8" height="16" rx="0" fill="#5c5c5c"/>
 <path d="M302.2 221h45.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-45.5z" fill="#e76624"/>
 <text x="358.7" y="233" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">49</text>
-<text x="16" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">21 electrons, 2D</text>
-<rect x="190" y="245" width="44.2" height="16" rx="0" fill="#338ced"/>
-<rect x="236.2" y="245" width="54.1" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M292.3 245h42.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-42.2z" fill="#e76624"/>
+<text x="16" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">42 electrons, 2D</text>
+<rect x="190" y="245" width="40.9" height="16" rx="0" fill="#338ced"/>
+<rect x="232.9" y="245" width="54.1" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M289 245h45.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-45.5z" fill="#e76624"/>
 <text x="345.5" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">45</text>
-<text x="16" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">42 electrons, 2D</text>
-<rect x="190" y="269" width="37.6" height="16" rx="0" fill="#338ced"/>
-<rect x="229.6" y="269" width="54.1" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M285.7 269h45.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-45.5z" fill="#e76624"/>
-<text x="342.2" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">44</text>
+<text x="16" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">21 electrons, 2D</text>
+<rect x="190" y="269" width="44.2" height="16" rx="0" fill="#338ced"/>
+<rect x="236.2" y="269" width="54.1" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M292.3 269h42.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-42.2z" fill="#e76624"/>
+<text x="345.5" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">45</text>
 <text x="16" y="305" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">64 electrons, 2D</text>
 <rect x="190" y="293" width="31" height="16" rx="0" fill="#338ced"/>
 <rect x="223" y="293" width="57.4" height="16" rx="0" fill="#5c5c5c"/>
