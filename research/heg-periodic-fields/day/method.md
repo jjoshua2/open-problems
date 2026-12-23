@@ -118,3 +118,19 @@ To avoid wrongly folding a large spin cell onto the charge unit cell, [sample](s
 ## Homogeneous fluids
 
 [Plane-wave kernels](gasbuild.py) use real sine and cosine pairs with opposite momenta. At each twist, occupy the minority subset of the majority modes, then apply common backflow and common scalar correlations. Raising a minority spin duplicates an occupied spin-orbital, hence this is the highest-weight state with $S=S_z=(N_\uparrow-N_\downarrow)/2$. The three cases use $N_\uparrow/N=1,3/4,1/2$. The [checks](gascheck.py) include free kinetic energy and independent determinant signs, full raising sums, kinetic finite differences, alternative Ewald, permutation, wrap and common translations. These orbitals have zero total momentum already. Sampling uses unit translation weights. Open shells use explicit inversion pairs and a fixed tie order. There is no averaging over degenerate open-shell occupations. These spin-pure controls use the singlet cusp unless fully polarized.
+
+## A translation estimator for the larger domain cells
+
+The first sampler used a displacement extending over the entire spin primitive. The [paired estimator](cosets.py) separates the within-cell displacement u from an offset g among the m = P/2 spin cosets. Draw a nonzero g uniformly. For each of 0 and g evaluate the left, center and right amplitudes at $X+a+i u/2$, $i=-1,0,1$. Let $D_a$ be the sum of squares weighted by .11, .78 and .11, and write $B_{ab}=\psi_{a,-}\psi_{b,+}$. With anchor density $D_0$ and shift proposal $\rho$, use
+
+$$
+ w=\frac{B_{00}+B_{gg}+(m-1)(B_{0g}+B_{g0})}{\rho(u)(D_0+D_g)}.
+$$
+
+For the Hamiltonian numerator multiply each B by the potential plus the mean local kinetic energy **at its own two endpoints**. In the expectation, the substitution $X\mapsto X+g,\ g\mapsto-g$ exchanges the two cosets leaving the ratio invariant. Hence the effective anchor density is $(D_0+D_g)/2$. Translation invariance of the measure and averaging over g now produce exactly the sum over all relative offsets. This avoids anchoring midway between displaced spin patterns. It works for signed amplitudes. The raw arrays contain weights and weighted numerators so a small diagonal plus off-diagonal sum is never used as a pointwise divisor. The [phase analysis](orders.py) uses the paired weights. The same spatial samples underlie both estimates.
+
+## Checking the kinetic residual
+
+For pinned score g each partial log amplitude $f_j$ supplies a separate expectation-zero identity $-K(\Delta f_j+2g\cdot\nabla f_j)$. For the determinant contribution use the remainder after all smooth or cusp-bearing scalar terms. Their sum equals the raw pinned balance sample by sample. [Diagnostics](diagnose.py) omit successive blocks in the scalar evaluator and reconstruct these terms, including the entire nonlinear dependence within each gate. The code also estimates autocorrelation and batch errors and checks every coordinate of the log gradient plus the full gradient trace at the first point and the extrema of both balances. These identities probe sampling and derivative consistency. They do not authorize a posteriori shifts of the energy.
+
+The [broader shift test](wide.py) uses an independent displacement mixture with widths 1.18 and 2.36 times the original width and probabilities .84, .13 and .03 for the two wrapped Gaussians and uniform component. Its left, center, right anchor masses are .15, .70, .15. The new estimates on each job share all physical coordinates with the old estimates. Quote the paired change separately and count the job only once in absolute energies.

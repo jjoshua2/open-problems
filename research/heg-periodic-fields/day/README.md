@@ -91,3 +91,17 @@ done
 ```
 
 The two-twist steps train separate updates then average the resulting parameters. Both scalar coefficients and backflow change. The [initial 128 fit](twins.sh) uses every other configuration of the density refit runs, 12,288 per spin and twist. The [next step](nextfit.sh) uses 11,264 per spin and twist. Each test has distinct chains and seeds. The paired loss from removing a block is estimated by the [reverse scalar identity](remove.py) on separate samples. The configuration-wise kinetic metric and the alternative suppressed-pole diagnostic are saved separately. The former alone determines the trial steps. Selection and fit uncertainty are outside these Monte Carlo errors.
+
+## Interim kinetic warning and confirmation protocol
+
+[The second fit](data/twinSummary.json) had a significant discrepancy on the **polarized** 128/11 trial. On the **original projected stripe** the two-sampler audit above had already removed the earlier apparent imbalance. Do not conflate these tests. Combining the later polarized HMC, smaller-step HMC, MALA and longer-trajectory HMC gave a signed residual +6.32 ± 2.84 and a regularized pinned residual +3.76 ± .99. Across 221,184 draws the latter is a 3.78 SE discrepancy. [Partial balances](data/flux11.json) point to the short-range scalar pair field at +7.03 ± 1.57. [Twist 10](data/flux10.json) gave −.21 ± 3.55 for that field. This is a diagnostic on a selected problem case. There is no established cause and no post hoc correction to the estimates.
+
+[Third step](third.sh) fitted new parameters using the original first runs of the second step. The [separate repeat](confirm.sh) kept those parameters fixed. It also regenerated the old polarized crystal at both twists with independent chains. The [paired comparison](contest.py) propagates the covariance of the signed energy difference and normalized spin cost on the shared second stratum, retaining equal twist weights. The normalized spin cost can be subtracted from a same-parent-twist energy saving only in the equal-twist average. At an individual twist the spin source changes.
+
+```bash
+for stage in confirm flux wide reproject crossing; do
+  bash day/replay.sh "$stage" || break
+done
+```
+
+Run the phase stage only after reproject and the density sweep. The kinetic report includes additional diagnostics on the second fit. Wider auxiliary proposals reuse the same configurations. No failed sampler is used to train a model. In the first polarized 64 fluid [pilot](data/gasP64.json) chain 2 did not move, despite 81% aggregate acceptance. The entire pilot is invalid. The replacement uses new seeds and accepts initial coordinates only with maximum absolute score below 13, then starts the full warmup. It screens no energies.

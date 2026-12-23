@@ -18,6 +18,7 @@ class Gas(State):
         self.up = {"gasP": n, "gasH": 3 * n // 4, "gasS": n // 2}[spin]
         self.domain = self.elastic = None
         self.spin = spin
+        self.tw = tw
         self.fit = fit
         self.original = False
         self.grid = self.site.copy()
@@ -93,10 +94,33 @@ class Gas(State):
             ]
         )
 
+    def guarded(self, rng, chains):
+        # Dispersed starts away from tiny determinants. No draws are retained
+        # before the subsequent fixed burn. Never screen on energy.
+        count = np.zeros(chains, dtype=int)
+        x = np.empty((chains, self.n, 2))
+        left = np.arange(chains)
+        for _ in range(256):
+            scale = np.where(left % 2, 0.235, 0.44)
+            z = np.stack([rng.permutation(self.grid) for _ in left])
+            z += rng.normal(size=z.shape) * scale[:, None, None]
+            count[left] += 1
+            u = self.ev(z)
+            ok = (abs(u[:, 5:]).max(1) < 13.0) & (u[:, 1] != 0)
+            x[left[ok]] = z[ok]
+            left = left[~ok]
+            if not len(left):
+                self.attempts = count
+                return x
+        raise RuntimeError("No regular start", left)
+
 
 def measure(a):
     start = time.monotonic()
     s = Gas(a.n, a.tw, a.spin, a.fit, a.rs)
+    s.attempts = None
+    if not a.legacy:
+        s.start = s.guarded
     X, accept, rev = sample(s, a.seed, a.chains, a.burn, a.count, a.step, a.leaps)
     elapsed = time.monotonic() - start
     print(a.name, "draw", accept, elapsed, flush=True)
@@ -118,6 +142,7 @@ def measure(a):
     result.update({k: t for k, t in vars(a).items() if k != "chains"})
     moves = (np.diff(y[:, :, 4], axis=1) != 0).sum(1)
     result.update(
+        attempts=s.attempts,
         chainCount=a.chains,
         changes=moves,
         valid=bool(moves.min() > 0),
@@ -152,5 +177,6 @@ if __name__ == "__main__":
     for k, d in dict(tw=0, count=1248, burn=950, chains=16, leaps=6, rs=32).items():
         p.add_argument("--" + k, type=int, default=d)
     p.add_argument("--fit")
+    p.add_argument("--legacy", action="store_true")
     p.add_argument("--step", type=float, default=0.096)
     measure(p.parse_args())
