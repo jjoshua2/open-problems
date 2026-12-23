@@ -17,7 +17,7 @@ yiannosste's entry uses the same method with 500 multiplets. The gain here comes
 
 `energy_per_site` is the energy of the stored tensors. `op_verify.py mps-score --seed 1 --variance no` (qrec_verify
 v1.14.3, unmodified) contracted the file exactly and gave -0.4838372814149181, equal to block2's own value for the same
-tensors to 1e-15. The state has total S^z = 0 to rounding.
+tensors to about 1e-15. The state has total S^z = 0 to rounding.
 
 The verifier qualifies the state with status `warn`: at this size (23 GB needed against a limit of 8 GB) it skips its
 sampling cross-check. We also left out the variance, which would need 247 GB. As a separate check of the conversion, a 4x4
