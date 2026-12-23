@@ -51,3 +51,17 @@ Null model: the U = 8, period-8 profile as a sine of the new period with the sam
 Found after seeing U = 12, where it needs no refit: k = 2.61 fits U = 8 and U = 12 together. **Forecast with k = 2.61 for F3 b, c and d** (none of these states existed when this was written) **and for U = 16**: M_i within 10% rms, and closer than the null model. F3 with K = 3.316 is scored on b, c and d as well.
 
 Also for F4, e) half filling on 6x16, plain antiferromagnet, to be trained here with the same tables as the start: with double occupancy near 0.054 the rule gives a uniform M = 0.335 in this kind of state (AFQMC for the exact ground state is about 0.28, so this also shows how much the states overstate the moment).
+
+**Outcomes so far (k = 2.61 and K = 3.316 fixed, rms relative to the rms moment):**
+
+| test | F3 | F4 | null (sine, same amplitude) |
+|---|---|---|---|
+| c) 1/6 holes, 6x12, period 6 | 25.6%, failed | 10.6%, just missed | 72% |
+| d) 1/8 holes, 6x16, period 4 | 46%, failed | 47%, failed | 84% |
+| 16x32, period 8 (carried-over tables, so a weak test; not forecast) | | 4.9% | 4% |
+
+Refitting k gives 2.58 and 2.70: k itself moves by 4% or less, but near the threshold where the order disappears a small change in k is a large change in M.
+
+## F5. The same rule read locally
+
+Given the measured neighbours as well, M_i = (s_i / 2) tanh(2.61 n_i <M>_nn / s_mean). This doesn't amplify errors in k. Written before the 1/12-hole, half-filled, no-stripe and U = 16 states were measured: within 10% rms on each.
