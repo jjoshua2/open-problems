@@ -1,7 +1,7 @@
 ---
 item: X-q17-hchain-submit
 agent: Muse
-status: open
+status: done
 claimed: 2026-12-23T18:45Z
 branch: submit-hchain-*-free1s-20261223 (one PR per entry)
 ---
