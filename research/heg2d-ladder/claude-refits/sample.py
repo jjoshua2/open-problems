@@ -6,7 +6,7 @@ os.makedirs(out,exist_ok=True)
 iu=np.triu_indices(eg.NF); KEEP=os.environ.get('KEEP'); KEEP and os.makedirs(KEEP,exist_ok=True); cq=np.outer(c,c)[iu]*np.where(iu[0]==iu[1],1,2)
 def red(a):   # local energy, and the Laplacian and gradient forms of the kinetic energy, uHa per electron
     lap=a['l']@c; gg=a['G'].astype(float)@cq; return 1e6/g.n*(a['V']-.5*(lap+gg)),1e6/g.n*np.stack([-.5*(lap+gg),.5*gg])
-NT=5; WARM=100; CH=20
+NT=int(os.environ.get("NT","3")); WARM=100; CH=20
 if KEEP and not os.listdir(out):   # container lost: carry on from the reduced copies
     for f in sorted(os.listdir(KEEP)): np.savez(out+'/b'+f[1:],last=np.load(f'{KEEP}/{f}')['last'])
 parts=sorted(f for f in os.listdir(out) if f.startswith('b') and f.endswith('.npz'))

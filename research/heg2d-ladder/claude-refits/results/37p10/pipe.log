@@ -1,0 +1,22 @@
+37p10 round 1
+sampled state -84857.97 +- 3.76 sd 487.6 n 15360
+linear+eta         Q 0.00 held-out gain -33.99 +- 3.23 ESS 0.96 shift 3e-04 step 1.0
+linear+tri         Q 0.00 held-out gain -27.63 +- 3.35 ESS 0.96 shift 3e-03 step 1.0
+all                Q 0.00 held-out gain -33.24 +- 3.03 ESS 0.96 shift 1e-03 step 1.0
+saved /home/claude/runs/37p10/n1.npz [1.77, 0.0, 2.6, 1.0, 0.0, 1.95, 1.64, 0.1, -0.02, -0.05, -0.06, -0.06, -0.06, -0.04] tri 0.0 eta0 [-0.66   -1.2487]
+37p10 round 2
+sampled state -84881.57 +- 4.01 sd 455.5 n 15360
+linear+eta         Q 0.00 held-out gain -7.33 +- 0.81 ESS 1.00 shift 1e-03 step 1.0
+linear+tri         Q 0.00 held-out gain -9.13 +- 1.66 ESS 1.00 shift 1e-02 step 1.0
+all                Q 0.00 held-out gain -9.74 +- 1.76 ESS 1.00 shift 1e-02 step 1.0
+saved /home/claude/runs/37p10/n2.npz [1.82, 0.0, 2.81, 1.0, 0.0, 3.03, 2.0, 0.19, 0.01, -0.05, -0.06, -0.07, -0.06, -0.05] tri 0.227 eta0 [-0.665  -1.2487]
+37p10 round 3
+sampled state -84897.57 +- 2.53 sd 377.2 n 23040
+linear+eta         Q 0.00 held-out gain -0.22 +- 0.29 ESS 1.00 shift 1e-01 step 1.0
+linear+tri         Q 0.00 held-out gain -0.27 +- 0.37 ESS 1.00 shift 1e-01 step 1.0
+all                Q 0.00 held-out gain -0.31 +- 0.37 ESS 1.00 shift 3e-02 step 1.0
+saved /home/claude/runs/37p10/n3.npz [1.82, 0.0, 2.86, 1.0, 0.0, 3.25, 2.08, 0.21, 0.02, -0.04, -0.06, -0.07, -0.06, -0.05] tri 0.256 eta0 [-0.6672 -1.2487]
+round 3 adds nothing clear, final is /mnt/project-files/heg2d-refits/37p10/c2.npz
+/mnt/project-files/heg2d-refits/37p10/f1: 61440 samples, E -84893.79 +- 1.70 (chains), 1.51 (independent); sd 373.8; split R-hat 1.0001; autocorrelation [-0.002  0.001 -0.002  0.002  0.   ]; halves -84894.79 -84892.79; kinetic forms differ 163.98 +- 41.05; stuck 0
+/mnt/project-files/heg2d-refits/37p10/f2: 61440 samples, E -84897.92 +- 1.35 (chains), 1.59 (independent); sd 393.2; split R-hat 0.9998; autocorrelation [ 0.003 -0.002 -0.008 -0.    -0.003]; halves -84895.67 -84900.16; kinetic forms differ 6.88 +- 48.47; stuck 0
+combined -84896.31 +- 1.06
