@@ -263,6 +263,12 @@ struct Gas {
     }
   }
 #include "exchange.h"
+  template <class T> void split(const double *x, T &J, T &ld, double &sg) const {
+    static thread_local vector<T> y, co, si, M; static thread_local vector<double> wt; y.resize(H);
+    smooth(x, J, y.data()); phases(y.data(), co, si, wt); pairs(co, si, wt, M);
+    if (kind == 2) { ld = exchange(x, y.data(), co, si, wt, M, sg); return; }
+    logdet(M, ld, sg); ld = ld + T(-(U - 1) * std::log(2.));
+  }
   template <class T> T eval(const double *x, double &sg) const {
     static thread_local vector<T> y, co, si, M; static thread_local vector<double> wt; y.resize(H);
     T J, ld; smooth(x, J, y.data()); phases(y.data(), co, si, wt); pairs(co, si, wt, M);
@@ -282,6 +288,14 @@ void evaluate(double rs, const double *b, const double *f, const double *c, int 
   { Gas G(rs, b, f, c, nc, kind);
 #pragma omp for schedule(dynamic, 8)
     for (int i = 0; i < m; i++) G.full(x + i * H, o + 6 * i, g + H * i); }
+}
+// out per configuration: U, lap U, log|S|, lap log|S|, sign, potential (uHa/e); gradients of U and of log|S|
+void parts(double rs, const double *b, const double *f, const double *c, int nc, int kind, int m, const double *x, double *o, double *gu, double *gs) {
+#pragma omp parallel
+  { Gas G(rs, b, f, c, nc, kind);
+#pragma omp for schedule(dynamic, 8)
+    for (int i = 0; i < m; i++) { F J, S; double sg; G.split(x + i * H, J, S, sg); double *q = o + 6 * i; q[0] = J.v; q[1] = J.l; q[2] = S.v; q[3] = S.l; q[4] = sg; q[5] = 1e6 / N * G.coulomb(x + i * H) / rs;
+      std::copy(J.g, J.g + H, gu + i * H); std::copy(S.g, S.g + H, gs + i * H); } }
 }
 void values(double rs, const double *b, const double *f, const double *c, int nc, int kind, int m, const double *x, double *o) {
 #pragma omp parallel
@@ -342,7 +356,7 @@ void dmc(double rs, const double *b, const double *f, const double *c, int nc, i
         double W = 0, W2 = 0, E = 0, V = 0; for (int i = 0; i < nw; i++) { double w = std::exp(lw[i] - m); W += w; W2 += w * w; E += w * e[i]; V += w * v[i]; }
         double lm = m + std::log(W / nw); for (int i = 0; i < nw; i++) lw[i] -= lm;
         if (it >= 0) { double *o = stat + 5 * it; o[0] = E / W; o[1] = lm; o[2] = pa; o[3] = W * W / W2 / nw; o[4] = V / W; }
-        if (W * W / W2 < .7 * nw) {                                                        // systematic resampling
+        if (W * W / W2 < .7 * nw || it == count - 1) {                                                        // systematic resampling
           vector<int> id(nw); double u = std::uniform_real_distribution<>()(rr), cu = 0; int j = 0;
           for (int i = 0; i < nw; i++) { cu += std::exp(lw[i]); while (j < nw && j + u < cu) id[j++] = i; } while (j < nw) id[j++] = nw - 1;
           vector<double> X(x, x + nw * H), g0 = g, e0 = e, l0 = l, s0 = s, v0 = v;

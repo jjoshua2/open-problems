@@ -4,6 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 lib = ct.CDLL(HERE + "/engine.so")
 P = ct.c_void_p; D = ct.c_double; I = ct.c_int
 lib.evaluate.argtypes = [D, P, P, P, I, I, I, P, P, P]; lib.evaluate.restype = None
+lib.parts.argtypes = [D, P, P, P, I, I, I, P, P, P, P]; lib.parts.restype = None
 lib.values.argtypes = [D, P, P, P, I, I, I, P, P]; lib.values.restype = None
 lib.vmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, I, I, I, D, P, P, P, P]; lib.vmc.restype = None
 lib.dmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, D, D, I, I, P, P]; lib.dmc.restype = None
@@ -30,6 +31,10 @@ class State:
         x = f8(x).reshape(-1, H); o = np.empty((len(x), 6)); g = np.empty((len(x), H))
         lib.evaluate(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, len(x), x.ctypes.data, o.ctypes.data, g.ctypes.data)
         return o, g
+    def parts(self, x):
+        x = f8(x).reshape(-1, H); m = len(x); o = np.empty((m, 6)); a = np.empty((m, H)); b = np.empty((m, H))
+        lib.parts(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, m, x.ctypes.data, o.ctypes.data, a.ctypes.data, b.ctypes.data)
+        return o, a, b
     def val(self, x):
         x = f8(x).reshape(-1, H); o = np.empty((len(x), 2))
         lib.values(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, len(x), x.ctypes.data, o.ctypes.data)
