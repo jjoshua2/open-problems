@@ -1,0 +1,27 @@
+system: "Parity-conserving DMRG (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "TFIsing/square_121_O_4"
+energy_per_site: -4.1207113631624335
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/fd149bf86c64d229608a154f8cd0aba21a2244f8/research/tfising-dmrg"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/f3455e198383993400a19abd47b9e1c1245912b3/lattice-dmrg/tfising-121-z2/square_121_O_4.h5"
+  checkpoint_sha256: "75002d4cdb1297588ae62c1cca9e4d99734dba81fe33ae5b7a38d06819b06044"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, 16 GB memory, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.13
+  notes: "DMRG only, one core. Scoring not included."
+paper: null
+date: "2026-12-23"
