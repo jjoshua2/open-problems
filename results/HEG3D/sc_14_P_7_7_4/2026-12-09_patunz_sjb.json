@@ -55,5 +55,22 @@
   "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_14_P_7_7_4_2026-12-09_patunz_sjb.npz",
   "paper": null,
   "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7"
+ },
+ "second_measurement": {
+  "seed": 2563350896,
+  "energy_per_site": -0.08205979789790059,
+  "sigma_per_site": 0.00004960110270513953,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 43.577897762006614,
+  "state_hash": "cfbae85047181910",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.12)",
+  "measured": "2026-12-15",
+  "paired_with_seed": 1249663615,
+  "agreement_sigmas": 0.07,
+  "claim_ready": true,
+  "problems": []
  }
 }

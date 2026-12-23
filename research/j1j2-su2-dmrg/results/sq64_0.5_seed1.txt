@@ -1,0 +1,10 @@
+[mps] J1J2/square_64_O_0.5: J1J2/square_64_O_0.5: 210 pair terms, 0 on-site terms, max D 29; chi_max 4252; <H> needs 1.2e+03 Tflop, 12.6 GB; file 10.6 GB
+[mps] contraction layers=1: site 8/64, 0.1 s
+[mps] contraction layers=1: site 16/64, 557.0 s
+[mps] contraction layers=1: site 24/64, 1602.3 s
+[mps] contraction layers=1: site 32/64, 2600.8 s
+[mps] contraction layers=1: site 40/64, 3539.0 s
+[mps] contraction layers=1: site 48/64, 4440.3 s
+[mps] contraction layers=1: site 56/64, 5016.2 s
+[mps] contraction layers=1: site 64/64, 5016.5 s
+[mps-score] E/site -0.483837281415 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
