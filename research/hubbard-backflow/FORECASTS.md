@@ -41,3 +41,11 @@ n_i is the density, D_i the double occupancy, <M>_nn the mean staggered moment o
 - d) 1/8 holes, 6x16, charge period 4 (in training).
 
 Null model: the U = 8, period-8 profile as a sine of the new period with the same amplitude. The rule has to beat it.
+
+**Outcome of F3a (U = 12): failed.** The rule misses by 14.9% rms, above the 10% limit, and the U = 8 profile left unchanged does better (about 3%). The shape is right (refitting gives K = 3.131 and 2.4% rms), but K depends on U.
+
+## F4. The same rule with the field in units of the mean local moment
+
+    2 M_i / s_i = tanh( k n_i <M>_nn / s_mean ),      s_i = n_i - 2 D_i,  s_mean = its average over the cell
+
+Found after seeing U = 12, where it needs no refit: k = 2.61 fits U = 8 and U = 12 together. **Forecast with k = 2.61 for F3 b, c and d** (none of these states existed when this was written) **and for U = 16**: M_i within 10% rms, and closer than the null model. F3 with K = 3.316 is scored on b, c and d as well.

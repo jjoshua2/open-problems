@@ -4,9 +4,13 @@ from scipy.optimize import minimize_scalar
 def rows(d):
     lam, lx, ly = d["lam"], d["lx"], d["ly"]; f = lambda k: d[k].reshape(len(d[k]), lx, ly).mean(1); return lam, f("n"), f("D")
 def solve(n, D, K, w, it=4000):
+    if w in ("p", "ps"):                                       # p_i = 2 M_i / (n_i - 2 D_i) is the polarisation of the singly occupied part: p = tanh(K n <p>_nn)
+        s = n - 2 * D; q = .7 * np.ones(len(n))
+        for _ in range(it): b = np.concatenate([[-q[0]], q, [q[-1]]]); q = .5 * q + .5 * np.tanh(K * (n if w == "p" else s) * (2 * q + b[:-2] + b[2:]) / 4)
+        return s * q / 2
     """n, D over one half period of the spin (first half of the charge period, 0 = next to the wall); returns M > 0"""
-    s = n - 2 * D; m = .3 * np.ones(len(n))
-    for _ in range(it): b = np.concatenate([[-m[0]], m, [m[-1]]]); h = (2 * m + b[:-2] + b[2:]) / 4; m = .5 * m + .25 * s * np.tanh(K * (n if w == "n" else 1) * h)
+    s = n - 2 * D; K = K / s.mean() if w == "ns" else K; m = .3 * np.ones(len(n))
+    for _ in range(it): b = np.concatenate([[-m[0]], m, [m[-1]]]); h = (2 * m + b[:-2] + b[2:]) / 4; m = .5 * m + .25 * s * np.tanh(K * (n if w[0] == "n" else 1) * h)
     return m
 def data(f):
     d = oana.load(f); lam = d["lam"]; c, ce = oana.cprof(d); D, _ = oana.jack(lambda q: oana.fold(q.reshape(d["lx"], d["ly"]).mean(0), lam), d["D"]); m, me = oana.mprof(d); return 1 - c[: lam // 2], D[: lam // 2], m, me
@@ -14,7 +18,7 @@ if __name__ == "__main__":
     np.set_printoptions(precision=4, suppress=True)
     if sys.argv[1] == "fit":
         X = [data(f) for f in sys.argv[2:]]
-        for w in ("n", "1"): g = lambda K: sum((((solve(n, D, K, w) - m) / m.mean()) ** 2).mean() for n, D, m, _ in X); r = minimize_scalar(g, bounds=(1.5, 6), method="bounded"); print("weight", w, "K", round(r.x, 4), "rms", np.sqrt(r.fun / len(X)).round(4)); [print("  ", f, "M", m, "+-", e, "rule", solve(n, D, r.x, w)) for f, (n, D, m, e) in zip(sys.argv[2:], X)]
+        for w in ("n", "1", "ns", "p"): g = lambda K: sum((((solve(n, D, K, w) - m) / m.mean()) ** 2).mean() for n, D, m, _ in X); r = minimize_scalar(g, bounds=(1.02, 6), method="bounded"); print("weight", w, "K", round(r.x, 4), "rms", np.sqrt(r.fun / len(X)).round(4)); [print("  ", f, "M", m, "+-", e, "rule", solve(n, D, r.x, w)) for f, (n, D, m, e) in zip(sys.argv[2:], X)]
     else:
         K = float(sys.argv[1])
         for f in sys.argv[3:]: n, D, m, e = data(f); q = solve(n, D, K, sys.argv[2]); print(f, "holes", 1 - n, "D", D, "\n   M", m, "+-", e, "\n   rule", q, "rms/mean", np.sqrt(((q - m) ** 2).mean()).round(4), (np.sqrt(((q - m) ** 2).mean()) / np.sqrt((m ** 2).mean())).round(3))
