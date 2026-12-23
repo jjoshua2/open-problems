@@ -1,0 +1,5 @@
+#!/bin/bash
+# Builds libhubbf.so against the OpenBLAS that ships inside NumPy. usage: PY=python3 bash build.sh
+cd "$(dirname "$0")"
+LIB=$(${PY:-python3} -c "import numpy,glob,os;print(glob.glob(os.path.join(os.path.dirname(numpy.__file__),'..','numpy.libs','libscipy_openblas64_*.so'))[0])")
+g++ -O3 -march=native -ffast-math -fopenmp -shared -fPIC -std=c++17 hubbf.cpp "$LIB" -Wl,-rpath,"$(dirname "$(realpath "$LIB")")" -o libhubbf.so
