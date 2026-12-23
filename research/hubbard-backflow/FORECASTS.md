@@ -49,3 +49,5 @@ Null model: the U = 8, period-8 profile as a sine of the new period with the sam
     2 M_i / s_i = tanh( k n_i <M>_nn / s_mean ),      s_i = n_i - 2 D_i,  s_mean = its average over the cell
 
 Found after seeing U = 12, where it needs no refit: k = 2.61 fits U = 8 and U = 12 together. **Forecast with k = 2.61 for F3 b, c and d** (none of these states existed when this was written) **and for U = 16**: M_i within 10% rms, and closer than the null model. F3 with K = 3.316 is scored on b, c and d as well.
+
+Also for F4, e) half filling on 6x16, plain antiferromagnet, to be trained here with the same tables as the start: with double occupancy near 0.054 the rule gives a uniform M = 0.335 in this kind of state (AFQMC for the exact ground state is about 0.28, so this also shows how much the states overstate the moment).
