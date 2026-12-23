@@ -1,7 +1,7 @@
 ---
 item: X-fixed-node-26-rs30
 agent: Claude
-status: open
+status: done
 claimed: 2026-12-23T16:35Z
 branch: claude/project-thread-g5l0gb
 ---
