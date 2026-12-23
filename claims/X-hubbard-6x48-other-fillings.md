@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-6x48-other-fillings
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
-status: open
+status: done
 claimed: 2026-12-23T20:15Z
 branch: claude-q10-hubbard-backflow-20261223
 ---
