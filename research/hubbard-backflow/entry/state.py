@@ -21,7 +21,7 @@ def slots(lx, ly, r):
 def build(instance):
     lx, ly = map(int, instance["lattice"].split("-")[1].split("x")); L = lx * ly; N = 2 * int(instance["params"]["Nf"]); x, y = np.divmod(np.arange(L), ly)
     site = lambda a, c: (a % lx) * ly + c % ly; nn = np.stack([site(x, y + 1), site(x, y - 1), site(x + 1, y), site(x - 1, y)], 1); disp = slots(lx, ly, RANGE)
-    near = np.stack([site(x + a, y + c) for a, c in disp[:5]], 1); slot = np.full((L, L), len(disp))
+    near = jnp.asarray(np.stack([site(x + a, y + c) for a, c in disp[:5]], 1)); slot = np.full((L, L), len(disp))
     for k, (a, c) in enumerate(disp): slot[np.arange(L), site(x + a, y + c)] = k
     def one(p, n):
         dn, up = n[:L].astype(jnp.int32), n[L:].astype(jnp.int32); q, s = up + dn - 1.0, (up - dn) * 1.0; d = q * q; paired = up * dn
@@ -31,7 +31,8 @@ def build(instance):
             if t == 0: J = p["ja"][star].sum()
             W = own + (p["prof"] * p["fm"][star])[:, None] * other + sum(p["hop"][k, z, zn[:, k]][:, None] * own[nn[:, k]] for k in range(4))
             W = jnp.exp(p["f0"][star])[:, None] * W
-            rows.append(hop0 @ W + sum(p["kap"][k, paired, z[near[:, k]]][:, None] * W[near[:, k]] for k in range(5)))
-        occ = jnp.nonzero(jnp.concatenate([up, dn]), size=N)[0]; sign, logabs = jnp.linalg.slogdet(jnp.concatenate(rows)[occ])
+            r = jnp.nonzero(z % 2, size=N // 2)[0]                  # sites holding an electron of this spin
+            rows.append(hop0[r] @ W + sum(p["kap"][k, paired[r], z[near[r, k]]][:, None] * W[near[r, k]] for k in range(5)))
+        sign, logabs = jnp.linalg.slogdet(jnp.concatenate(rows))
         return logabs + J + 0.5 * (q @ p["w"] @ q + s @ p["u"] @ s + d @ p["v"] @ d) + jnp.where(sign < 0, 1j * jnp.pi, 0.0)
     return lambda params, xs: jax.vmap(lambda n: one(params, n))(xs)
