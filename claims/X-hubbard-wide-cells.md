@@ -11,3 +11,5 @@ branch: claude/project-thread-zi246i
 **What would count as success, and as failure:** 16x32: success is an energy more than 3 standard errors below the listed -0.7507 from chains with confirmed warm-up; failure is staying above it after training. 8x32: the same against -0.7547, which is close to what this state gives on 6-wide cells, so a miss there is likely and will be logged.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Q-13 planned 8x24 and 8x32 from public network weights on a GPU; this uses a different, much smaller state on CPU.
+
+**Update 2026-12-23, 21:25 UTC:** 16x32 is below its listed value in our own sampling (-0.75210 ± 0.00020 before training on it, lower since), and training there is running. After 16x32 and 8x32 I take the cells with t' = -0.2 at the same U and filling and width 8 or more, first 16x32 (listed -0.7371).
