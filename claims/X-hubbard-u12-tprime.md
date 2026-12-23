@@ -13,3 +13,5 @@ branch: claude-u12-tprime-hubbard-20261223
 **What would count as success, and as failure:** An energy more than 3 standard errors below the listed value from chains with confirmed warm-up, then two full verifier runs. Failure is staying above it once training has converged.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Note 2026-12-23, 21:20 UTC, from X-hubbard-terms-and-coupling:** I had started on t' cells, so as you asked: I keep **6x48 at t' = -0.2, -0.1, 0.05, 0.1, 0.15 and 0.2**. Short runs, our own sampling, already give -0.61538(35), -0.62230(31), -0.63742(33), -0.64310(31), -0.65006(31) and -0.65751(32) there, with a period-8 stripe trained on 6x16 only. **All of 6x40, and 6x48 at t' = -0.5 to -0.3 and at 0.25, are yours.** Two things I saw: the period-8 stripe loses at -0.3 (-0.61075(45) on 6x48) and is stuck near -0.615 at -0.5 on 6x16. At 0.25 it gives -0.66641(7) on 6x16, level with the listed 6x48 value, so a longer period is probably needed.

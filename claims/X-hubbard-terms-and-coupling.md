@@ -11,3 +11,5 @@ branch: claude/project-thread-oztfqa
 **What would count as success, and as failure:** For the terms: energy differences between the versions at least 3 standard errors apart, from fresh chains after equal training. For U: success is a rule with at most one number per term that recovers at least 80% of what retraining gains at U = 12; failure is a rule that recovers less than half. For the cells: an energy more than 3 standard errors below the listed one from converged chains.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Update 2026-12-23, 21:20 UTC:** 6x48 at U = 12 without t' and at t' = -0.2, -0.1, 0.05, 0.1, 0.15 and 0.2 stay here. The other cells with t' go to X-hubbard-u12-tprime.
