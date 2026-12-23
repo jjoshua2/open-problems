@@ -2,6 +2,7 @@
 // Gaussian pair flow (one or two layers). Works in box units. The Laplacian carries the dense Jacobian dx/dy.
 #define DIM 2
 #include <type_traits>
+#include <cstdio>
 #include "hv.hpp"
 #define NDN (N-NUP)
 constexpr int MM=(NUP+7)/8*8,N2=2*N;
@@ -20,7 +21,10 @@ struct AL Pos{double v[2][NP],l[2][NP];double g[2][NP][D];double W[2][2][NP][NP]
 // all widths are multiples of .05: 13,20,32,50,80,130 (powers of one exponential)
 IN void gau(vd r2,double c,vd*e){vd a=vexp(r2*(-.05*c)),a2=a*a,a4=a2*a2,a8=a4*a4,a16=a8*a8,a32=a16*a16;e[0]=a8*a4*a;e[1]=a16*a4;e[2]=a32;e[3]=a32*a16*a2;e[4]=e[1]*e[1];e[4]=e[4]*e[4];e[5]=e[4]*e[3];}
 // moments sum_m (d+m)^p exp(-c b (d+m)^2) over the two nearest images (|d|<=1/2; the next one is below exp(-4 pi^2 .65 rate)<2e-16 for N>=37, third image kept below that)
-template<int np> IN void moms(vd d,double c,vd M[np][6]){__mmask8 pos=lt(V(0),d);constexpr int NI=N>=37?2:3;for(int m=0;m<NI;m++){vd r=m==0?d:m==1?d-sel(pos,V(1),V(-1)):d+sel(pos,V(1),V(-1)),e[6];gau(r*r,c,e);for(int b=0;b<6;b++){vd t=e[b];for(int p=0;p<np;p++){M[p][b]=m==0?t:M[p][b]+t;t*=r;}}}}
+// the second image matters only for the widest factors: exp(-c b/4) is below 1e-14 from the third one on for N>=57, and below 1e-12 for all at N>=110
+template<int np> IN void moms(vd d,double c,vd M[np][6]){__mmask8 pos=lt(V(0),d);constexpr int NI=N>=110?1:N>=37?2:3;for(int m=0;m<NI;m++){vd r=m==0?d:m==1?d-sel(pos,V(1),V(-1)):d+sel(pos,V(1),V(-1));
+  if(m&&N>=57){vd a=vexp(r*r*(-.05*c)),a2=a*a,a4=a2*a2,a8=a4*a4,e[2]={a8*a4*a,a8*a8*a4};for(int b=0;b<2;b++){vd t=e[b];for(int p=0;p<np;p++){M[p][b]+=t;t*=r;}}continue;}
+  vd e[6];gau(r*r,c,e);for(int b=0;b<6;b++){vd t=e[b];for(int p=0;p<np;p++){M[p][b]=m==0?t:M[p][b]+t;t*=r;}}}}
 static void field(const double v[2][NP],double o[2][NP]){const double c=4*M_PI*M_PI*par.rate;memset(o,0,sizeof(double)*2*NP);
   for(int i=0;i<N-1;i++){vd sx=V(0),sy=V(0);for(int j0=(i+1)/8*8;j0<N;j0+=8){__mmask8 mk=0xff;if(j0<=i)mk&=0xff<<(i+1-j0);if(j0+8>N)mk&=0xff>>(j0+8-N);
       vd dx=v[0][i]-vload(v[0]+j0),dy=v[1][i]-vload(v[1]+j0);dx-=vround(dx);dy-=vround(dy);vd X[2][6],Y[2][6];moms<2>(dx,c,X);moms<2>(dy,c,Y);
@@ -28,13 +32,37 @@ static void field(const double v[2][NP],double o[2][NP]){const double c=4*M_PI*M
       gx=sel(mk,gx*(-M_PI/156),V(0));gy=sel(mk,gy*(-M_PI/156),V(0));sx+=gx;sy+=gy;vstore(o[0]+j0,vload(o[0]+j0)-gx);vstore(o[1]+j0,vload(o[1]+j0)-gy);}
     o[0][i]+=hsum(sx);o[1][i]+=hsum(sy);}}
 static long NIT=0,NST=0;
+#ifndef DBG
+#define DBG 0
+#endif
+#ifndef NSEC
+#define NSEC 8
+#endif
+#ifndef GO
+#define GO 6
+#endif
+#ifndef TOL
+#define TOL 1e-12
+#endif
 // one inverse Euler step: x with x + h D(x) = t; o = D(x), its input is the starting guess
-static void inv1(const double t[2][NP],double x[2][NP],double o[2][NP],double h){
+// Anderson steps whose secant pairs (dx, dr) carry over from one Euler step to the next (the residual map changes only by a shift)
+struct Sec{static constexpr int MX=NSEC;AL double dx[MX][2][NP],dr[MX][2][NP],G[MX][MX];int n=0,at=0;
+  void add(const double x[2][NP],const double r[2][NP],const double px[2][NP],const double pr[2][NP]){double*a=dx[at][0],*b=dr[at][0];const double*x0=x[0],*r0=r[0],*p0=px[0],*q0=pr[0];_Pragma("omp simd") for(int j=0;j<2*NP;j++){a[j]=x0[j]-p0[j];b[j]=r0[j]-q0[j];}
+    n=std::min(n+1,MX);for(int i=0;i<n;i++){double t=0;const double*c=dr[i][0];_Pragma("omp simd reduction(+:t)") for(int j=0;j<2*NP;j++)t+=b[j]*c[j];G[at][i]=G[i][at]=t;}at=(at+1)%MX;}
+  // x += r - sum c (dx+dr), c = argmin |r - sum c dr|
+  void step(double x[2][NP],const double r[2][NP]){double A[MX][MX],c[MX];for(int i=0;i<n;i++){double t=0;const double*b=dr[i][0],*r0=r[0];_Pragma("omp simd reduction(+:t)") for(int j=0;j<2*NP;j++)t+=b[j]*r0[j];c[i]=t/sqrt(G[i][i]);for(int j=0;j<n;j++)A[i][j]=G[i][j]/sqrt(G[i][i]*G[j][j]);A[i][i]+=1e-10;}
+    for(int k=0;k<n;k++)for(int i=k+1;i<n;i++){double f=A[i][k]/A[k][k];for(int j=k;j<n;j++)A[i][j]-=f*A[k][j];c[i]-=f*c[k];}for(int k=n-1;k>=0;k--){for(int j=k+1;j<n;j++)c[k]-=A[k][j]*c[j];c[k]/=A[k][k];}
+    double*x0=x[0];const double*r0=r[0];_Pragma("omp simd") for(int j=0;j<2*NP;j++)x0[j]+=r0[j];for(int i=0;i<n;i++){double f=c[i]/sqrt(G[i][i]);const double*a=dx[i][0],*b=dr[i][0];_Pragma("omp simd") for(int j=0;j<2*NP;j++)x0[j]-=f*(a[j]+b[j]);}}};
+static void inv1(const double t[2][NP],double x[2][NP],double o[2][NP],double h,Sec&S){AL double r[2][NP],pr[2][NP],px[2][NP];
   for(int a=0;a<2;a++)for(int j=0;j<NP;j++)x[a][j]=t[a][j]-h*o[a][j];
-  double ep=0;for(int it=0;it<160;it++){field(x,o);double e=0;for(int a=0;a<2;a++)for(int j=0;j<N;j++){double z=t[a][j]-h*o[a][j];e=std::max(e,fabs(z-x[a][j]));x[a][j]=z;}NIT++;if(e<6e-15)break;if(it>0){double r=e/ep;if(r<.1&&e*r<1e-15)break;}ep=e;}NST++;}   // the error after this update is e times the contraction ratio
+  double ep=0;for(int it=0;it<160;it++){field(x,o);double e=0;for(int a=0;a<2;a++)for(int j=0;j<NP;j++){r[a][j]=j<N?t[a][j]-h*o[a][j]-x[a][j]:0;e=std::max(e,fabs(r[a][j]));}NIT++;
+    if(it&&e>1e-13)S.add(x,r,px,pr);memcpy(px,x,sizeof px);memcpy(pr,r,sizeof pr);if(DBG)printf("%d:%.1e ",it,e);
+    if(S.n)S.step(x,r);else for(int a=0;a<2;a++)for(int j=0;j<N;j++)x[a][j]+=r[a][j];
+    if(e<TOL)break;if(it>0){double q=e/ep;if(q<.1&&e*q<1e-14)break;}ep=e;}
+  if(DBG){printf("\n");fflush(stdout);}for(int a=0;a<2;a++)for(int j=0;j<N;j++)o[a][j]=(t[a][j]-x[a][j])/h;NST++;}
 // starting guess for D at the next step from the last ones
-struct Guess{AL double h[3][2][NP];int n=0;void push(const double o[2][NP]){memcpy(h[2],h[1],sizeof h[0]);memcpy(h[1],h[0],sizeof h[0]);memcpy(h[0],o,sizeof h[0]);n++;}
-  void get(double o[2][NP]){for(int a=0;a<2;a++)for(int j=0;j<NP;j++)o[a][j]=n==0?0:n==1?h[0][a][j]:n==2?2*h[0][a][j]-h[1][a][j]:3*h[0][a][j]-3*h[1][a][j]+h[2][a][j];}};
+struct Guess{static constexpr int MX=6;AL double h[MX][2][NP];int n=0,at=0;void push(const double o[2][NP]){memcpy(h[at],o,sizeof h[0]);at=(at+1)%MX;n++;}
+  void get(double o[2][NP]){int m=std::min(n,GO);memset(o,0,sizeof(double)*2*NP);double c=1;for(int k=0;k<m;k++){c*=double(m-k)/(k+1);const double*u=h[(at-1-k+2*MX)%MX][0];double f=k&1?-c:c,*o0=o[0];_Pragma("omp simd") for(int j=0;j<2*NP;j++)o0[j]+=f*u[j];}}};
 static void setW(Pos&z){for(int i=0;i<N;i++)for(int a=0;a<2;a++)for(int j=0;j<=i;j++)for(int b=0;b<2;b++){double t=dot(z.g[a][i],z.g[b][j]);z.W[a][b][i][j]=t;z.W[b][a][j][i]=t;}}
 // second-order pair functions of the displacement
 struct H{vd v,x,y,xx,xy,yy;};
@@ -53,7 +81,7 @@ template<class Q> IN Q polyc(const Q&r,const Q&cut3,const double*c,int n){Q v;cs
 struct Out{double v,tr;AL double gq[2][NP];}; // value, half-contracted Hessian trace, gradient in the current positions
 IN void put(Out&o,int i,int j0,const H&f,vd Kxx,vd Kxy,vd Kyy){ // half of an ordered pair sum
   o.v+=.5*hsum(f.v);o.gq[0][i]+=hsum(f.x);o.gq[1][i]+=hsum(f.y);o.tr+=.5*hsum(f.xx*Kxx+2*f.xy*Kxy+f.yy*Kyy);}
-IN void put(Out&o,int,int,vd f,vd,vd,vd){o.v+=.5*hsum(f);}
+IN void put(Out&o,int,int,vd f,vd,vd,vd){o.v+=hsum(f);} // value only: pairs i<j
 template<bool jet> static void modes(const double q[2][NP],const Pos*z,int nm,const double(*m)[2],const double*c,bool spin,Out&o){
   static thread_local AL double pc[2][40][NP],ps[2][40][NP],HH[2][2][NP][NP];int mx=0;for(int k=0;k<nm;k++)mx=std::max(mx,(int)std::max(fabs(m[k][0]),fabs(m[k][1])));
   for(int a=0;a<2;a++){for(int j=0;j<NP;j++){pc[a][0][j]=1;ps[a][0][j]=0;}for(int j=0;j<NP;j+=8){vd p=vload(q[a]+j)*(2*M_PI);vstore(pc[a][1]+j,vcos(p));vstore(ps[a][1]+j,vsin(p));}
@@ -72,7 +100,7 @@ template<class Q> IN Q radial(const Q&dx,const Q&dy,double g){Q sx=Sin(dx*M_PI),
 // all scalar factors that live at positions q; base says whether the Slater-Jastrow part is included (deepest layer)
 template<class Q> static void scalars(const double q[2][NP],const Pos*z,bool level0,bool base,Out&o,double sr){
   constexpr bool jet=std::is_same_v<Q,H>;const Par&p=par;const double L=p.L;
-  for(int i=0;i<N;i++)for(int j0=0;j0<N;j0+=8){__mmask8 off=0,same=0;for(int k=0;k<8;k++){int j=j0+k;if(j<N&&j!=i){off|=1<<k;if((j<NUP)==(i<NUP))same|=1<<k;}}if(!off)continue;__mmask8 anti=off&~same;
+  for(int i=0;i<N;i++)for(int j0=jet?0:i/8*8;j0<N;j0+=8){__mmask8 off=0,same=0;for(int k=0;k<8;k++){int j=j0+k;if(j<N&&(jet?j!=i:j>i)){off|=1<<k;if((j<NUP)==(i<NUP))same|=1<<k;}}if(!off)continue;__mmask8 anti=off&~same;
     vd dx=q[0][i]-vload(q[0]+j0),dy=q[1][i]-vload(q[1]+j0);dx-=vround(dx);dy-=vround(dy);dx=sel(off,dx,V(.01));dy=sel(off,dy,V(.01));Q X,Y,zz;var(X,dx,0);var(Y,dy,1);cst(zz,0);
     vd Kxx=V(0),Kxy=V(0),Kyy=V(0);if(jet){
       for(int k=0;k<8;k++){int j=j0+k;if(j>=N)continue;Kxx[k]=z->W[0][0][i][i]-2*z->W[0][0][i][j]+z->W[0][0][j][j];Kyy[k]=z->W[1][1][i][i]-2*z->W[1][1][i][j]+z->W[1][1][j][j];Kxy[k]=z->W[0][1][i][i]-z->W[0][1][i][j]-z->W[1][0][i][j]+z->W[0][1][j][j];}}
@@ -103,7 +131,7 @@ template<class S> static void slater(const double q[2][NP],const Pos*z,S&out,dou
 static void logval(const double*x,double&out,double&sign){const Par&p=par;AL double q[2][NP]={},o[2][NP]={},t[2][NP];sign=1;Out S;S.v=0;
   for(int i=0;i<N;i++)for(int a=0;a<2;a++)q[a][i]=x[2*i+a]/p.L;
   scalars<vd>(q,nullptr,true,false,S,1.);
-  for(int l=0;l<p.layers;l++){bool last=l==p.layers-1;Guess G;for(int s=0;s<8;s++){memcpy(t,q,sizeof q);G.get(o);inv1(t,q,o,p.h);G.push(o);}
+  for(int l=0;l<p.layers;l++){bool last=l==p.layers-1;Guess G;Sec K;for(int s=0;s<8;s++){memcpy(t,q,sizeof q);G.get(o);inv1(t,q,o,p.h,K);G.push(o);}
     scalars<vd>(q,nullptr,false,last,S,last?-1.:0.);
     double g=0;field(q,o);for(int i=0;i<N;i++)g+=o[0][i]*o[0][i]+o[1][i]*o[1][i];S.v-=p.kD*g;
     modes<false>(q,nullptr,p.nm-(last?0:0),p.m,p.cm,false,S);}
@@ -135,7 +163,7 @@ static void flush(Out&S,const Pos&z,J&out){out.v+=S.v;out.l+=S.tr;for(int a=0;a<
 static void logjet(const double*x,J&out,double&sign){const Par&p=par;static thread_local Pos z,zt;static thread_local Out S;memset(&z,0,sizeof z);memset(&S,0,sizeof S);memset(&out,0,sizeof out);sign=1;AL double q[2][NP],o[2][NP];
   for(int i=0;i<N;i++)for(int a=0;a<2;a++){z.v[a][i]=x[2*i+a]/p.L;z.g[a][i][a*NP+i]=1;z.W[a][a][i][i]=1;}
   scalars<H>(z.v,&z,true,false,S,1.);flush(S,z,out);
-  for(int l=0;l<p.layers;l++){bool last=l==p.layers-1;Guess G;for(int s=0;s<8;s++){G.get(o);inv1(z.v,q,o,p.h);G.push(o);if(s==7)memcpy(&zt,&z,offsetof(Pos,W));invjet(z,q,p.h);}
+  for(int l=0;l<p.layers;l++){bool last=l==p.layers-1;Guess G;Sec K;for(int s=0;s<8;s++){G.get(o);inv1(z.v,q,o,p.h,K);G.push(o);if(s==7)memcpy(&zt,&z,offsetof(Pos,W));invjet(z,q,p.h);}
     // D(x) = (target - x)/h, jets included
     {double c=-p.kD/(p.h*p.h);for(int a=0;a<2;a++)for(int i=0;i<N;i++){double v=zt.v[a][i]-z.v[a][i],l=zt.l[a][i]-z.l[a][i];AL double g[D];const double*u=zt.g[a][i],*w=z.g[a][i];LP g[q]=u[q]-w[q];out.v+=c*v*v;out.l+=c*(2*v*l+2*dot(g,g));LP out.g[q]+=2*c*v*g[q];}}
     scalars<H>(z.v,&z,false,last,S,last?-1.:0.);modes<true>(z.v,&z,p.nm,p.m,p.cm,false,S);

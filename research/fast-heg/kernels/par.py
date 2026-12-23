@@ -33,9 +33,9 @@ def ext(P,n,e,scale=1.):
     cx=np.array([[-e[5*c+m]/n/(S[a,MS[m]]*S[b,MS[m]]) for m in range(5)] for c,(a,b) in enumerate(((0,1),(0,2),(1,2)))])
     fill(P.cx,cx);fill(P.cb,-e[15:30].reshape(3,5)/n);fill(P.c4,-e[30:45].reshape(3,5)/n)
 def build(N,NUP,src='sjb2d.cpp',tag=''):
-    so=f'{HERE}/so/{src[:-4]}_{N}_{NUP}{tag}.so';s=[f'{HERE}/{x}' for x in (src,'hv.hpp','drive.hpp')];os.makedirs(HERE+'/so',exist_ok=True)
+    so=f'{HERE}/so/{src[:-4]}_{N}_{NUP}{tag}{os.environ.get("KTAG","")}.so';s=[f'{HERE}/{x}' for x in (src,'hv.hpp','drive.hpp')];os.makedirs(HERE+'/so',exist_ok=True)
     if not os.path.exists(so) or os.path.getmtime(so)<max(map(os.path.getmtime,s)):
-        r=subprocess.run(['g++','-O3','-march=native','-fopenmp-simd','-fno-math-errno','-fno-trapping-math','-std=c++20','-shared','-fno-gnu-unique','-fPIC',f'-DN={N}',f'-DNUP={NUP}',s[0],'-o',so+'.tmp','-lmvec','-lm'],capture_output=True,text=True)
+        r=subprocess.run(['g++','-O3','-march=native','-fopenmp-simd','-fno-math-errno','-fno-trapping-math','-std=c++20','-shared','-fno-gnu-unique','-fPIC',*os.environ.get('KDEF','').split(),f'-DN={N}',f'-DNUP={NUP}',s[0],'-o',so+'.tmp','-lmvec','-lm'],capture_output=True,text=True)
         assert r.returncode==0,r.stderr[:3000];os.replace(so+'.tmp',so)
     l=C.CDLL(so);return l
 D=np.ctypeslib.ndpointer(np.float64,flags='C')

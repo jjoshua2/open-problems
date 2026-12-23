@@ -21,7 +21,7 @@ Every run also checks itself: the verifier's repeat gate compares the kernel's l
 | Kernel | States |
 |---|---|
 | `kernels/sjb2d.cpp` | 2D square cell, patunz-type states: three-body, bispectrum, angular and periodic-field layers, capped displacement, neural Jastrow and backflow, three-wave Jastrow, path layer, singlet pairing |
-| `kernels/flow2d.cpp` | 2D square cell with the outer Gaussian flow (inverse of 8 Euler steps, one or two layers) |
+| `kernels/flow2d.cpp` | 2D square cell with the outer Gaussian flow (inverse of 8 Euler steps, one or two layers); the inverse steps are solved to 1e-14 with secant information carried from step to step |
 | `kernels/crowd2d.cpp` | 2D square cell with four gated short-range blocks, vector fields, charge structure factor and crowding (#95, #141) |
 | `kernels/sjb3d.cpp` | 3D sc, fcc and bcc cells: plane-wave or Gaussian-site determinants, solid-harmonic three-body terms |
 
