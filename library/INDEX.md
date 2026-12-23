@@ -69,6 +69,7 @@ How to add an entry: [README.md](README.md).
 | [Four-step pair flow in front of the pairing state (PR 42)](formulas/four-step-gaussian-flow-backflow.md) | ours | mismatch | HEG2D | E-096, F-061, F-062 |
 | [The 30-term pair, dipole and quadrupole block behind a logarithmic gate](formulas/gated-pair-dipole-quadrupole-block.md) | ours | checked | HEG2D, HEG3D | E-092, E-093, F-096, V-012, E-118, V-093 … |
 | [Periodic Gaussian density field and the displacement made from it](formulas/gaussian-density-field.md) | ours | derived | HEG2D | V-039, V-042, E-039, E-040, V-043 |
+| [Gaussian width and amplitude scaling with N and rs](formulas/gaussian-width-amplitude-scaling.md) | ours | derived | HEG2D | O-14, V-038, V-039, F-051 |
 | [Sum over reciprocal vectors on a grid with a Gaussian window](formulas/gaussian-mesh-fourier-sum.md) | paper | checked | HEG2D | E-166 |
 | [Neutral Gaussian long-wave correction with a wavelength profile](formulas/gaussian-wavelength-profile.md) | ours | derived | HEG2D | V-059, E-067, E-071, E-086, F-069, F-071 … |
 | [Error of the energy when sampling something other than the trial, and heavy tails at the nodes](formulas/guided-sampling-variance.md) | paper | checked | all | E-167, E-168, E-161 |
