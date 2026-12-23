@@ -13,7 +13,7 @@ pr: draft PR 20 in the fork, research only
 **What I tried:** Measured charge order, spin order, hole-hole and hole-spin correlations and d-wave pairing in the conditioned-backflow stripe states, retrained from other starts, shortened the learned tables, and tested three compact rules with forecasts written first.
 
 **Result:**
-- Peak moment 0.305(2) and hole density 0.061 to 0.187 on 6x16; the same on 6x32. Published peak moments run from 0.23 (AFQMC) to 0.36 (DMET). Holes repel at every distance measured.
+- Peak moment 0.305(2) and hole density 0.061 to 0.187 on 6x16; the same on 6x32. Published peak moments run from 0.23 (AFQMC) to 0.36 (DMET). Neighbouring holes repel (0.60 to 0.68 of independent holes); no attraction at any distance.
 - Long-distance d-wave correlation -0.0001(2). The state has no pairing term, so this says little about the model.
 - The stripe's size is set by the energy; its period and direction were put in through the symmetry of the orbitals.
 - The tables f0, fm and ja (1,016 numbers) reduce to 14 at a cost of about 0.001 per site. The main term counts how many neighbours an electron can leave to from a site that already holds the opposite spin.
