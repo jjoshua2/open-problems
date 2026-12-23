@@ -97,7 +97,7 @@ These pair functions repeat every cell, so they could not have found the doubled
 | crossing chains | -0.49182(26), -0.49243(26) | crossing chains |
 | random | -0.49015(18), -0.49036(33) | mixed |
 
-The chains are lower by 0.0008(3) per site, so on this cell the doubled pattern gives no better energy. The cell is only two unit cells wide, which closes the chains into short loops and may favour them. Larger cells are open.
+The chains are lower by 0.0008(3) per site, so on this cell the doubled pattern gives no better energy. The cell is only two unit cells wide, which closes the chains into short loops and may favour them. On larger cells the doubled pattern wins: see result 6.
 
 ## Result 5: a test for missing order
 
