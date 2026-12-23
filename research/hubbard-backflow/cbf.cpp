@@ -6,7 +6,7 @@
 //   E(j, j + d)      = D_j hop[d][x_j][x_{j+d}]                   conditioned inner hopping
 //   B(r, j)          = b[slot] + kap[slot][paired(r)][x_j]        outer hopping, resolved by the interaction energy at both ends (slots 0..4: r and its neighbours)
 //   log J = 1/2 (q w q + s u s + p v p) + sum_i ja[star(i)]
-// Kept: T[c][k] = (Phi M^-1)[c][k] and TE = E T. One move is a determinant of size (changed rows of E) + (changed columns of B) + (changed rows).
+// Kept: T[c][k] = (Phi M^-1)[c][k]. One move is a determinant of size (changed rows of E) + (changed columns of B) + (changed rows).
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
@@ -52,12 +52,12 @@ struct Model : Pars {
   }
 };
 template <class R> struct Chain {
-  const Model* m; int L, N, C, KB; std::vector<int8_t> s; std::vector<R> T, TE, Tr, TEr, gu, VM, X_, Ud, G, GE; std::vector<int> at, idx, code[2]; std::vector<double> E, fq, fs, fp, M, W, work; std::vector<I> piv;
+  const Model* m; int L, N, C, KB; std::vector<int8_t> s; std::vector<R> T, Tr, TEr, gu, VM, X_, Ud, G, GE; std::vector<int> at, idx, code[2]; std::vector<double> E, fq, fs, fp, M, W, work; std::vector<I> piv;
   double lj, logdet; int sg; bool cached = false; Rng r; long acc = 0, prop = 0;
   std::vector<int> slot, pos; std::vector<double> Zk; int nk, kl[512], un[RM]; std::pair<int, double> ul[RM][130];
   int a, b, na, nb_; double dj; int nA, A[24], ncode[24]; double nE[24][ES], dE[24][ES]; int nC, Cc[4]; int nR, Rk[4], Rn[4]; bool mv[4]; double rowB[4][128], S[RM * RM], det;
   void init(const Model* m_) {
-    m = m_; L = m->L; N = m->N; C = 2 * L; KB = m->KB; s.assign(L, 0); T.assign((size_t)N * C, 0); TE = T; gu.assign((size_t)RM * C, 0); VM.assign((size_t)RM * N, 0); X_ = VM; Ud = VM; at.assign(N, 0); idx.assign(C, -1);
+    m = m_; L = m->L; N = m->N; C = 2 * L; KB = m->KB; s.assign(L, 0); T.assign((size_t)N * C, 0); cf.assign(C, 0); on.assign(C, 0); gu.assign((size_t)RM * C, 0); VM.assign((size_t)RM * N, 0); X_ = VM; Ud = VM; at.assign(N, 0); idx.assign(C, -1);
     slot.assign((size_t)L * L, -1); for (int i = 0; i < L; i++) for (int d = 0; d < KB; d++) slot[(size_t)i * L + m->nbB[i * KB + d]] = d; pos.assign(N, -1); Zk.assign((size_t)std::max(N, 1) * RM, 0); if (KB > 128 || N > 512) abort();
     code[0].assign(L, 0); code[1] = code[0]; E.assign((size_t)C * ES, 0); fq.assign(L, 0); fs = fq; fp = fq;
   }
@@ -81,7 +81,6 @@ template <class R> struct Chain {
     if (work.size() < 64 * (size_t)N) work.resize(64 * (size_t)N);
     I lw = work.size(); scipy_dgetri_64_(&n, M.data(), &n, piv.data(), work.data(), &lw, &info); if (info) return false;
     std::vector<double>& Z = W2; Z.resize((size_t)N * C); gemm(0, 0, C, N, N, 1.0, m->Phi, N, M.data(), N, 0.0, Z.data(), N); for (size_t q = 0; q < Z.size(); q++) T[q] = (R)Z[q];
-    gemm(0, 0, C, N, N, 1.0, W.data(), N, M.data(), N, 0.0, Z.data(), N); for (size_t q = 0; q < Z.size(); q++) TE[q] = (R)Z[q];
     for (int i = 0; i < L; i++) {
       double x = 0, y = 0, p = 0; const double *w = m->w + (size_t)i * L, *u = m->u + (size_t)i * L, *v = m->v + (size_t)i * L;
       for (int j = 0; j < L; j++) { x += w[j] * Q(s[j]); y += u[j] * Sz(s[j]); p += v[j] * Pd(s[j]); }
@@ -89,14 +88,15 @@ template <class R> struct Chain {
     }
     return true;
   }
-  std::vector<double> W2; std::vector<R> Tk;
+  std::vector<double> W2, cf; std::vector<R> Tk; std::vector<int> on; int tl[512];
   void addrow(R* g, R* ge, double x, int k) const { const R *t = &Tr[(size_t)k * C], *e = &TEr[(size_t)k * C]; const R f = (R)x;
     #pragma omp simd
     for (int q = 0; q < C; q++) g[q] += f * t[q];
     #pragma omp simd
     for (int q = 0; q < C; q++) ge[q] += f * e[q]; }
   void cache() {                                              // G[y] = sum_k B(r_k, y) T[k], GE likewise with TE; valid until the next accept
-    G.assign((size_t)C * C, 0); GE = G; Tr.resize(T.size()); TEr.resize(T.size()); for (int c = 0; c < C; c++) for (int k = 0; k < N; k++) { Tr[(size_t)k * C + c] = T[(size_t)c * N + k]; TEr[(size_t)k * C + c] = TE[(size_t)c * N + k]; }
+    G.assign((size_t)C * C, 0); GE = G; Tr.resize(T.size()); TEr.resize(T.size()); for (int c = 0; c < C; c++) for (int k = 0; k < N; k++) { Tr[(size_t)k * C + c] = T[(size_t)c * N + k]; }
+    std::fill(TEr.begin(), TEr.end(), (R)0); for (int k = 0; k < N; k++) { const R* t = &Tr[(size_t)k * C]; R* o = &TEr[(size_t)k * C]; for (int c = 0; c < C; c++) { const double* e = &E[(size_t)c * ES]; const int* g = &m->tg[c * ES]; double v = 0; for (int z = 0; z < ES; z++) v += e[z] * t[g[z]]; o[c] = (R)v; } }
     for (int k = 0; k < N; k++) { int c = at[k], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = bel(d, pr, st(s[j], t)); if (x != 0) addrow(&G[(size_t)(t * L + j) * C], &GE[(size_t)(t * L + j) * C], x, k); } }
     cached = true;
   }
@@ -148,8 +148,12 @@ template <class R> struct Chain {
         for (int k = 0; k < N; k++) o[k] += f * t[k]; };
       memset(VM.data(), 0, sizeof(R) * n * N);
       for (int q = 0; q < nA; q++) for (int e = 0; e < ES; e++) if (dE[q][e] != 0) lin(&VM[(size_t)q * N], dE[q][e], &T[(size_t)m->tg[A[q] * ES + e] * N]);
-      for (int q = 0; q < nC; q++) lin(&VM[(size_t)(nA + q) * N], 1.0, &TE[(size_t)Cc[q] * N]);
-      for (int q = 0; q < nR; q++) { int o = Rn[q] / L * L, nd = mv[q] ? KB : 5; const int* t = m->nbB + (size_t)(Rn[q] - o) * KB; for (int d = 0; d < nd; d++) if (rowB[q][d] != 0) lin(&VM[(size_t)(nA + nC + q) * N], rowB[q][d], &TE[(size_t)(o + t[d]) * N]); }
+      for (int q = 0; q < nC; q++) for (int e = 0; e < ES; e++) lin(&VM[(size_t)(nA + q) * N], E[(size_t)Cc[q] * ES + e], &T[(size_t)m->tg[Cc[q] * ES + e] * N]);
+      for (int q = 0; q < nR; q++) {                          // a row of B' E T: first gather what multiplies each row of T
+        int o = Rn[q] / L * L, nd = mv[q] ? KB : 5, nt = 0; const int* t = m->nbB + (size_t)(Rn[q] - o) * KB;
+        for (int d = 0; d < nd; d++) { double x = rowB[q][d]; if (x == 0) continue; int c = o + t[d]; const double* e = &E[(size_t)c * ES]; const int* g = &m->tg[c * ES]; for (int z = 0; z < ES; z++) { double v = x * e[z]; if (v == 0) continue; if (!on[g[z]]) { on[g[z]] = 1; tl[nt++] = g[z]; } cf[g[z]] += v; } }
+        for (int z = 0; z < nt; z++) { lin(&VM[(size_t)(nA + nC + q) * N], cf[tl[z]], &T[(size_t)tl[z] * N]); cf[tl[z]] = 0; on[tl[z]] = 0; }
+      }
       for (int v = 0; v < n; v++) { const R* o = &VM[(size_t)v * N]; for (int q = 0; q < nk; q++) Zk[(size_t)q * RM + v] = o[kl[q]]; }
     }
     for (int q = 0; q < nk; q++) pos[kl[q]] = -1;
@@ -195,9 +199,6 @@ template <class R> struct Chain {
     gemm(0, 1, C, n, nk, (R)1, Tk.data(), nk, Ud.data(), nk, (R)0, gu.data(), n);                                   // T U
     gemm(0, 0, n, N, n, (R)1, Sr, n, VM.data(), N, (R)0, X_.data(), N); gemm(0, 0, C, N, n, (R)-1, gu.data(), n, X_.data(), N, (R)1, T.data(), N);
     for (int q = 0; q < nA; q++) { memcpy(&E[(size_t)A[q] * ES], nE[q], sizeof(nE[q])); }
-    for (int c = 0; c < C; c++) { R* o = &TE[(size_t)c * N]; memset(o, 0, sizeof(R) * N); for (int e = 0; e < ES; e++) { const R f = (R)E[(size_t)c * ES + e]; if (f == 0) continue; const R* t = &T[(size_t)m->tg[c * ES + e] * N];
-      #pragma omp simd
-      for (int k = 0; k < N; k++) o[k] += f * t[k]; } }
     logdet += log(fabs(det)); if (det < 0) sg = -sg;
     for (int q = 0; q < nR; q++) if (mv[q]) idx[at[Rk[q]]] = -1;
     for (int q = 0; q < nR; q++) if (mv[q]) { idx[Rn[q]] = Rk[q]; at[Rk[q]] = Rn[q]; }

@@ -73,11 +73,11 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
   } else {
     if ((int)h->local.size() < omp_get_max_threads()) h->local.resize(omp_get_max_threads());
     #pragma omp parallel reduction(+ : full, near)
-    { Kept& k = h->local[omp_get_thread_num()]; bool have = false; std::vector<int8_t> par(L);
+    { Kept& k = h->local[omp_get_thread_num()]; bool have = (bool)k.c; std::vector<int8_t> par(L);      // a parent from the call before still serves
       #pragma omp for schedule(dynamic, 2048)
       for (int64_t r = 0; r < n; r++) {
         const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
-        const int8_t* from = y;                               // majority of 63 neighbouring rows: their parent, if it has the right electron numbers
+        const int8_t* from = y;                               // majority of three neighbouring rows: their parent, if it has the right electron numbers
         int mu = 0, md = 0; for (int i = 0; i < L; i++) { mu += y[i] & 1; md += y[i] >> 1; }
         for (int back = 0; back < 2 && from == y && n >= 3; back++) {      // site by site the commonest state among the next (or previous) rows: the parent, unless the window runs into another parent's rows
           int64_t lo = back ? std::max<int64_t>(0, r - WIN + 1) : r, hi = back ? r + 1 : std::min<int64_t>(n, r + WIN); if (hi - lo < 3) continue;
