@@ -1,0 +1,23 @@
+op_verify.py logpsi-check (verifier v1.14.2), 64 configurations, reference values from the independent C++ code:
+{
+ "n": 64,
+ "max_abs_dlog_abs": 3.154809746774845e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+Energy (uHa per electron) and kinetic difference, four independent runs:
+y1.npy: energy -31907.58 +- 0.52, kinetic difference -4.95 +- 3.83
+y2.npy: energy -31907.36 +- 0.44, kinetic difference +0.10 +- 4.55
+y3.npy: energy -31907.41 +- 0.48, kinetic difference -3.24 +- 3.51
+y4.npy: energy -31907.47 +- 0.45, kinetic difference +0.79 +- 4.63
+all runs: energy -31907.45 +- 0.23, kinetic difference -1.82 +- 2.06
+
+Gain over the previous version on the same samples (uHa per electron):
+p1.npz gain 3.105 +- 0.506, effective fraction 0.863, all signs equal True, 6400 configurations
+p2.npz gain 2.625 +- 0.306, effective fraction 0.868, all signs equal True, 6400 configurations
+p3.npz gain 2.988 +- 0.510, effective fraction 0.864, all signs equal True, 6400 configurations
+p4.npz gain 2.711 +- 0.334, effective fraction 0.869, all signs equal True, 6400 configurations
+all runs gain 2.857 +- 0.210, effective fraction 0.866, all signs equal True, 25600 configurations
