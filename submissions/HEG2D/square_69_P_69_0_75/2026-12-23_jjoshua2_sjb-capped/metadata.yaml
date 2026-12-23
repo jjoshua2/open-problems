@@ -1,0 +1,27 @@
+system: "extended Slater-Jastrow-backflow, capped quadratic displacement term (Muse Q-16 capped re-measurement)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_69_P_69_0_75"
+energy_per_site: -0.013459095
+sigma_per_site: 7.98e-07
+sigma_method: "chains"
+samples: 16000
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-69p75-capped/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/7106b0584e3cdbdf778363ba183209a47ffbee49"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/7106b0584e3cdbdf778363ba183209a47ffbee49/qmbl-heg2d-69p75-capped/states/square_69_P_69_0_75/params.npz"
+  checkpoint_sha256: "f753930047627df4e49b301e439d498bf5681477d3e678c9e7eef573232e1ef0"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "Q-16 capped re-measurement (2026-12-23, Muse, at account owner direction; owner approved running the cloned heg-periodic-fields@98e6197 capped adapter + rs75 params, same approval/recipe as capped 57/75 PR #177). Checkpoint is the HEG2D-expansion 69_P_69_0_75 extended SJB params whose uncapped form (-13459.25 uHa/e apparent) was withdrawn for compression collapse (F-056): the 0.5 w sum_i |F_i|^2 term is unbounded on clustered configs. Submitted state caps that term per electron: f(w_i)=w_i for w_i<=4, f=4+(w_i-4)/sqrt(1+((w_i-4)/4)^2) above, bounded by 8 (E-089 form). Fresh direct MCMC, 32 chains (half uniform + half jittered-grid starts) x 300 burn + 500 production sweeps, single-electron Metropolis, exact analytic local energies (FD-checked on spread configs): E=-13459.09 +- 0.80 uHa/e (max of chain/block SEM; chain 0.75, blocks 10:0.45, 20:0.52, 50:0.77, 100:0.80, 200:0.25), sd 31.5, halves -13459.01/-13459.18, uniform/grid starts -13459.01/-13459.18, 28.59 uHa/e below listed Tanatar-Ceperley VMC row -13430.5 (sole variational row for this instance). Compression screen B_c=2[log|psi(T_c x)|-log|psi(x)|]+2N log c on final sampled configs, mean by c: 0.95:-56.6, 0.9:-212.2, 0.8:-803.3, 0.7:-1802.1, 0.6:-3266.1, 0.5:-5436.8; uniform-reference means also negative. JAX state.py log|psi| parity vs numba evaluator 4.5e-11; StableHLO lowering has no asinh/erf custom calls. Local estimate only, incomplete light score; QMBL re-measurement decides. AI-prepared, not checked by a person."
+paper: null
+date: "2026-12-23"
