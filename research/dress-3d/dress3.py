@@ -16,7 +16,7 @@ def scan(g, P, xs, times, nd=6, a0=fn3.js.A0, D=None):
 if __name__ == "__main__":
     mode, path, N, rs, tau = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), float(sys.argv[5]); g = fn3.Gas(N, rs); z = np.load(path); P = {k: z[k] for k in fn3.KEYS}; name = path[:-4]; t0 = time.time()
     if mode == "predict":
-        draws, unit = int(sys.argv[6]) if len(sys.argv) > 6 else 60, 1 / (4 * g.K); xs, a = g.sample(P, z["x"], 11, 20, draws, 20, tau); D, r, e = scan(g, P, xs, unit * np.array([0, .1, .2, .3, .45, .6, .8, 1.]))
+        draws, unit = int(sys.argv[6]) if len(sys.argv) > 6 else 60, 1 / (4 * g.K); xs, a = g.sample(P, z["x"], 11, 20, draws, 20, tau); D, r, e = scan(g, P, xs, unit * np.array(json.loads(sys.argv[7]) if len(sys.argv) > 7 else [0, .1, .2, .3, .45, .6, .8, 1.]))
         for q in r: print("S %.2e t %.2e  gain at t %.1f +- %.1f (ESS %.2f)" % (q["S"], q["t"], *q["at_t"]), " at t = S" if q["at_S"] else "", *np.round(q["at_S"] or [], 2), " first order %.1f" % q["first_order"])
         b = min(r, key=lambda q: q["at_t"][0]); out = dict(electrons=N, rs=rs, D=[b["S"], *map(float, D)], T=b["t"], forecast=b["at_t"], local_at_zero_path=r[0]["at_t"], parent=mean_se(e), parent_sd=float(e.std()), samples=int(e.size), scan=r); json.dump(out, open(name + "_forecast.json", "w"), indent=1); print("chosen S %.2e T %.2e, parent E %.1f +- %.1f sd %.0f rhat %.4f" % (b["S"], b["t"], *mean_se(e), e.std(), rhat(e)), "[%.0fs]" % (time.time() - t0))
     else:
