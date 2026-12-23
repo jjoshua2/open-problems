@@ -1,0 +1,63 @@
+# 74 electrons, 2D square cell, rs 30: Gaussian-crowding state
+
+**Recommendation: update the entry in [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) to this state.** It is lower in energy by 2.86 ± 0.21 µHa per electron, and the flagged kinetic check is resolved. The checkpoint file that #95 points to now also can't be read by the official verifier, so #95 needs a change in any case.
+
+Evidence kind: our own sampling, plus a reduced run of the official verifier's code. Nothing here is an official result.
+
+## Results
+
+| Check | Result |
+|---|---|
+| Energy, four new independent runs | **−31907.45 ± 0.23 µHa/e** (listed value to beat: −31662 ± 4) |
+| Energy below the #95 state, same samples | **2.857 ± 0.210 µHa/e**; the four runs give 3.11, 2.63, 2.99 and 2.71 |
+| Kinetic check, earlier flagged at +34.03 ± 13.90 | **−1.82 ± 2.06 µHa/e** |
+| Weights against the reference C++ code | log\|psi\| within 3.2e-12, gradients within 6.1e-11, all signs equal |
+| `op_verify.py logpsi-check` | pass, on 64 configurations with reference values from the C++ code |
+| Reduced run of the verifier's gates | running; this row will be filled in |
+| Full verifier measurement | **not done**: see below |
+
+### The paired gain
+
+The Q-03 log combined four estimates to 3.793 ± 1.351 µHa/e. The new value agrees with that and has an error bar six times smaller. The Q-03 estimates scattered more than their error bars suggest (chi-squared 6.0 for 3 degrees of freedom), because the finite-difference local energies were noisy. The runs here use the analytic local energy.
+
+### The kinetic check
+
+The kinetic energy can be computed from the Laplacian or from the squared gradient, and the two averages must agree. They differed by 2.4 standard errors in the published run of 12 chains with 464 samples each.
+
+- Four new runs of 32 chains with 2,400 samples each differ by −4.95 ± 3.83, +0.10 ± 4.55, −3.24 ± 3.51 and +0.79 ± 4.63.
+- Repeating the published run with its own seed and settings on this machine gives +8.62 ± 17.50. The random walk is different here, because rounding differs between processors.
+- Chains started spread out and chains started compact agree.
+
+So the flag was a statistical fluctuation, not a defect of the state.
+
+### The checkpoint format
+
+The verifier reads the parameters of a JAX state from `.npz` or `.msgpack` files. The checkpoints pinned by [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) and [#141](https://github.com/quantum-many-body-leaderboard/open-problems/pull/141) are `.json` files. With verifier v1.14.2, both stop with `msgpack.exceptions.ExtraData` before any sampling. Of the entries on our `submit-*` branches, these are the only two with a `.json` checkpoint.
+
+Here the weights are in `checkpoint.npz`, and `state.py` reads them from there. #141 needs the same change.
+
+## What was not done
+
+The reduced verifier run is still going. A full measurement is out of reach on this CPU: one local energy takes the verifier about 5 seconds here, and it needs 65,536.
+
+## Files
+
+- `state.py`, `checkpoint.npz`: the state. SHA-256 of the checkpoint: `924f3deff26e8f298eea040608684855c88545a0faaae87aca1fc0572caee6b2`.
+- `entry/metadata.yaml`: ready for the entry folder. It passes the leaderboard's metadata schema. It pins the commit that holds the code, so keep this branch.
+- `results/`: output of every check.
+- `checks/`: the scripts.
+
+## Reproducing
+
+```bash
+cd checks
+bash prepare.sh /tmp/work                # fetches the pinned states, builds the C++ sampler (about 2 minutes)
+export WORK=/tmp/work
+python compare_states.py configs.npz     # weights, and the input for logpsi-check
+for i in 1 2 3 4; do python long_run.py 74302600$i y$i.npy; python paired.py y$i.npy 12 p$i.npz; done
+python kinetic.py long_runs.json y?.npy
+python combine_paired.py p?.npz
+python reduced_score.py VERIFIER .. INSTANCE.json 7430 card.json
+```
+
+`VERIFIER` is a checkout of the [verifier](https://github.com/quantum-many-body-leaderboard/verifier) with its `requirements.txt` installed. The instance file is `research/heg2d-rs50/neural/HEG2D-expansion/instances/74_P_37_37_30.json` in the folder that `prepare.sh` checks out.
