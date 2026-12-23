@@ -1,0 +1,19 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== own measurement (tmeasure.py): energy per site, error bar, variance per site, R-hat, quarters of the run, samples ==
+runs/b32_all.npz it 111 E/site -0.754371 +- 0.000080 var/L 0.0293 Rhat 0.9998 tau 1.1 quarters -0.75442(15) -0.75428(16) -0.75432(15) -0.75446(17) n 25600 burn 147s total 389s [0.29947299 0.00730506 0.        ]
+runs/b32_all.npz it 111 E/site -0.754742 +- 0.000114 var/L 0.0284 Rhat 0.9998 tau 1.1 quarters -0.75488(20) -0.75452(24) -0.75479(20) -0.75477(19) n 12800 burn 114s total 241s [2.99108633e-01 1.42676981e-11 0.00000000e+00]
+runs/b32_all.npz it 111 E/site -0.754408 +- 0.000078 var/L 0.0289 Rhat 1.0003 tau 1.3 quarters -0.75434(13) -0.75455(15) -0.75447(13) -0.75426(12) n 33280 burn 112s total 432s [2.99170866e-01 2.58637556e-12 0.00000000e+00]
+
+== op_verify.py logpsi-check (verifier v1.14.3) ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.5631940186722204e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== entry/check_energy.py: total local energies, engine against the verifier ==
+entry32 verifier [-142.30409915 -146.00333039 -143.82452055] engine [-142.30409915 -146.00333039 -143.82452055] largest difference 5.201174996923828e-12
