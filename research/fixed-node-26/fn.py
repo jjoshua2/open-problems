@@ -2,7 +2,7 @@
 import ctypes as ct, os, subprocess, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 N = int(os.environ.get("NE", 26)); H = 2 * N; SO = f"{HERE}/engine{N}.so"
-if not os.path.exists(SO) or os.path.getmtime(SO) < max(os.path.getmtime(f"{HERE}/{a}") for a in ("engine.cpp", "exchange.h", "clock.h", "fields.h")): subprocess.run(["bash", HERE + "/build.sh", str(N)], check=True)
+if not os.path.exists(SO) or os.path.getmtime(SO) < max(os.path.getmtime(f"{HERE}/{a}") for a in ("engine.cpp", "exchange.h", "clock.h", "cheap.h", "fields.h")): subprocess.run(["bash", HERE + "/build.sh", str(N)], check=True)
 lib = ct.CDLL(SO)
 P = ct.c_void_p; D = ct.c_double; I = ct.c_int
 lib.evaluate.argtypes = [D, P, P, P, I, I, I, P, P, P]; lib.evaluate.restype = None
@@ -12,6 +12,8 @@ lib.vmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, I, I, I, D, P, P, P, P]; lib
 lib.dmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, D, D, I, I, P, P]; lib.dmc.restype = None
 lib.dvmc.argtypes = [D, P, P, P, P, P, P, I, I, P, I, ct.c_long, I, I, I, D, P, P, P]; lib.dvmc.restype = None
 lib.svmc.argtypes = [D, P, P, P, P, P, P, I, I, P, I, ct.c_long, I, I, I, I, D, P, P, P]; lib.svmc.restype = None
+lib.cheap_eval.argtypes = [D, P, P, P, I, I, P, P, I, P, P, P]; lib.cheap_eval.restype = None
+lib.cheap_svmc.argtypes = [D, P, P, P, I, I, P, P, I, ct.c_long, I, I, I, I, D, P, P, P]; lib.cheap_svmc.restype = None
 lib.denergy.argtypes = [D, P, P, P, P, P, P, I, I, P, I, P, I, D, P]; lib.denergy.restype = None
 lib.clocks.argtypes = [D, P, P, P, I, I, P, I, P, I, D, P, P, P]; lib.clocks.restype = None
 L = np.sqrt(N * np.pi)
@@ -57,6 +59,13 @@ def svmc(s, tw, x, seed, burn, count, thin, step=.13, ref=None, sub=8):
     """like dvmc, but the factor is tested once per `sub` moves of the state in front; acceptance columns: cheap moves, factor tests"""
     x = f8(x).reshape(-1, H).copy(); m = len(x); xs = np.empty((m, count, H)); a = np.empty((m, 2)); tw = f8(tw)
     lib.svmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, m, seed, burn, count, thin, sub, step, x.ctypes.data, xs.ctypes.data, a.ctypes.data); return xs, a
+def cheap_eval(s, par, tw, x):
+    """B, |grad log phi|^2, chi and grad log phi of the cheap factor (par from cheap.pack)"""
+    x = f8(x).reshape(-1, H); o = np.empty((len(x), 3)); g = np.empty((len(x), H)); par, tw = f8(par), f8(tw)
+    lib.cheap_eval(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, par.ctypes.data, tw.ctypes.data, len(x), x.ctypes.data, o.ctypes.data, g.ctypes.data); return o, g
+def cheap_svmc(s, par, tw, x, seed, burn, count, thin, step=.13, sub=8):
+    x = f8(x).reshape(-1, H).copy(); m = len(x); xs = np.empty((m, count, H)); a = np.empty((m, 2)); par, tw = f8(par), f8(tw)
+    lib.cheap_svmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, par.ctypes.data, tw.ctypes.data, m, seed, burn, count, thin, sub, step, x.ctypes.data, xs.ctypes.data, a.ctypes.data); return xs, a
 def denergy(s, tw, x, h=1e-3, nd=0, ref=None):
     x = f8(x); sh = x.shape[:-1]; x = x.reshape(-1, H); o = np.empty((len(x), 5)); tw = f8(tw)
     lib.denergy(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, len(x), x.ctypes.data, nd, h, o.ctypes.data); return o.reshape(*sh, 5)

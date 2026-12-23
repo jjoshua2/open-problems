@@ -83,10 +83,10 @@ def local(C, P, x):
     Gu = jnp.einsum("ji,aij->ia", B, Mg); Gd = -jnp.einsum("ji,aij->ja", B, Mg); Gy = jnp.concatenate([Gu, Gd]); MB = Mg @ B; BM = B @ Mg; MBM = jnp.einsum("aik,bkj->abij", MB, Mg); BT = B.T; I = jnp.eye(U)
     uu = jnp.einsum("ij,abij->iab", BT, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("aik,bki->iakb", MB, MB); dd = jnp.einsum("ij,abij->jab", BT, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("bjl,alj->jalb", BM, BM)
     ud = jnp.einsum("ij,abij->iajb", BT, MBM - Mh); Hy = jnp.concatenate([jnp.concatenate([uu, ud], 2), jnp.concatenate([ud.transpose(2, 3, 0, 1), dd], 2)], 0).reshape(2 * N, 2 * N); Jm = Jm.reshape(2 * N, 2 * N)
-    gs = (Gy.ravel() @ Jm).reshape(N, 2); ls = (Gy * ly).sum() + ((Hy @ Jm) * Jm).sum(); val += ld; gr += gs; lap += ls
+    lu = lap; gs = (Gy.ravel() @ Jm).reshape(N, 2); ls = (Gy * ly).sum() + ((Hy @ Jm) * Jm).sum(); val += ld; gr += gs; lap += ls
     # --- energy
     ph = k * x @ C.vw.T; V = .5 * (off / jnp.sqrt(2 * tau + C.eye)).sum() + .5 * ((jnp.cos(ph).sum(0)**2 + jnp.sin(ph).sum(0)**2) @ C.vc) + C.v0; V = 1e6 / N * V / C.rs; g2 = (gr * gr).sum()
-    return dict(val=val, sign=sgn, grad=gr, lap=lap, V=V, g2=g2, E=V - C.K * (lap + g2))
+    return dict(val=val, sign=sgn, grad=gr, lap=lap, V=V, g2=g2, E=V - C.K * (lap + g2), B=V - C.K * (lu + g2 - (gs * gs).sum()))  # B: E without lap D / D, no N^3 contraction
 def value(C, P, x): return local(C, P, x)["val"]  # XLA drops what the value doesn't need
 def drift(C, g, t): v = (g * g).sum(-1, keepdims=True); return 4 * C.K * t * g / (1 + jnp.sqrt(1 + 4 * C.K * t * v))
 def action(C, P, D, x, o=None):

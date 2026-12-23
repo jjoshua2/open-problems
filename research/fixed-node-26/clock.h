@@ -25,6 +25,22 @@ static int frame(int nd, long seed, vector<double> &Z, double &scale) {
     double p = 0; for (int i = 0; i < H; i++) p += z[i] * z[i]; p = 1 / std::sqrt(p); for (int i = 0; i < H; i++) z[i] *= p; }
   scale = double(H) / nd; return nd;
 }
+// The same target with the factor tested only once per `sub` cheap moves (surrogate transitions): `sub` Metropolis moves for psi_theta^2 (move type drawn at random,
+// so the whole chain of moves is reversible for psi_theta^2), then the end point is accepted with exp(2 chi_new - 2 chi_old).  thin counts such rounds.
+template <class Chi> static void surrogate(const Gas &G, Chi chi, long seed, int burn, int count, int thin, int sub, double step, double *X, double *xs, double *acc) {
+  std::mt19937_64 r(seed); std::normal_distribution<> nn; std::uniform_real_distribution<> un; double y[H], z[H], sg, l = G.eval<double>(X, sg), s = chi(X); long a = 0, a1 = 0;
+  for (long it = -burn; it < (long)count * thin; it++) {
+    std::copy(X, X + H, y); double ly = l;
+    for (int q = 0; q < sub; q++) {
+      double u = un(r), h = step * (u < .2 ? .35 : u < .4 ? 1.8 : 1.); int w = u >= .2 && u < .6 ? int(un(r) * N) : -1; std::copy(y, y + H, z);
+      if (w < 0) for (int i = 0; i < H; i++) z[i] += h * nn(r); else for (int d = 0; d < 2; d++) z[2 * w + d] += 4 * h * nn(r);
+      double lz = G.eval<double>(z, sg); if (std::log(un(r)) < 2 * (lz - ly)) { for (int i = 0; i < H; i++) y[i] = z[i] - G.L * std::nearbyint(z[i] / G.L); ly = lz; a1 += it >= 0; }
+    }
+    double sy = chi(y); if (std::log(un(r)) < 2 * (sy - s)) { std::copy(y, y + H, X); l = ly; s = sy; a += it >= 0; }
+    if (it >= 0 && it % thin == thin - 1) std::copy(X, X + H, xs + (it / thin) * H);
+  }
+  acc[0] = double(a1) / (double(count) * thin * sub); acc[1] = double(a) / (double(count) * thin);
+}
 extern "C" {
 // A_k and their slopes along nd random directions (central differences, step h; slopes scaled so that their squares add up to |grad A|^2 on average)
 void clocks(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *tw, int m, const double *x, int nd, double h, double *e, double *a, double *da) {
@@ -56,26 +72,10 @@ void dvmc(double rs, const double *b, const double *f, const double *c, const do
     acc[ch] = double(a) / (count * thin);
   }
 }
-// The same target with the factor tested only once per `sub` cheap moves (surrogate transitions): `sub` Metropolis moves for psi_theta^2 (move type drawn at random,
-// so the whole chain of moves is reversible for psi_theta^2), then the end point is accepted with exp(2 chi_new - 2 chi_old).  thin counts such rounds.
 void svmc(double rs, const double *b, const double *f, const double *c, const double *br, const double *fr, const double *cr, int nc, int kind, const double *tw, int chains, long seed, int burn, int count, int thin, int sub, double step, double *x, double *xs, double *acc) {
   Clock C(tw, rs);
 #pragma omp parallel for schedule(dynamic, 1)
-  for (int ch = 0; ch < chains; ch++) {
-    Gas G(rs, b, f, c, nc, kind), R(rs, br, fr, cr, nc, kind); std::mt19937_64 r(seed + 7919L * ch); std::normal_distribution<> nn; std::uniform_real_distribution<> un;
-    double *X = x + ch * H, y[H], z[H], o[6], g[H], sg; double l = G.eval<double>(X, sg), s = C.chi(R, X, o, g); long a = 0, a1 = 0;
-    for (long it = -burn; it < (long)count * thin; it++) {
-      std::copy(X, X + H, y); double ly = l;
-      for (int q = 0; q < sub; q++) {
-        double u = un(r), h = step * (u < .2 ? .35 : u < .4 ? 1.8 : 1.); int w = u >= .2 && u < .6 ? int(un(r) * N) : -1; std::copy(y, y + H, z);
-        if (w < 0) for (int i = 0; i < H; i++) z[i] += h * nn(r); else for (int d = 0; d < 2; d++) z[2 * w + d] += 4 * h * nn(r);
-        double lz = G.eval<double>(z, sg); if (std::log(un(r)) < 2 * (lz - ly)) { for (int i = 0; i < H; i++) y[i] = z[i] - G.L * std::nearbyint(z[i] / G.L); ly = lz; a1 += it >= 0; }
-      }
-      double sy = C.chi(R, y, o, g); if (std::log(un(r)) < 2 * (sy - s)) { std::copy(y, y + H, X); l = ly; s = sy; a += it >= 0; }
-      if (it >= 0 && it % thin == thin - 1) std::copy(X, X + H, xs + ((long)ch * count + it / thin) * H);
-    }
-    acc[2 * ch] = double(a1) / (double(count) * thin * sub); acc[2 * ch + 1] = double(a) / (double(count) * thin);
-  }
+  for (int ch = 0; ch < chains; ch++) { Gas G(rs, b, f, c, nc, kind), R(rs, br, fr, cr, nc, kind); double o[6], g[H]; surrogate(G, [&](const double *q) { return C.chi(R, q, o, g); }, seed + 7919L * ch, burn, count, thin, sub, step, x + ch * H, xs + (long)ch * count * H, acc + 2 * ch); }
 }
 // per configuration: E_L of psi_theta, local energy of psi' (second differences of the factor), E_L + K |grad chi|^2 (same mean over psi'^2), log psi', chi
 void denergy(double rs, const double *b, const double *f, const double *c, const double *br, const double *fr, const double *cr, int nc, int kind, const double *tw, int m, const double *x, int nd, double h, double *out) {
