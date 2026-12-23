@@ -1,0 +1,24 @@
+57p10 round 1
+sampled state -84546.66 +- 4.83 sd 425.1 n 10240
+linear+eta         Q 0.00 held-out gain -54.95 +- 4.21 ESS 0.92 shift 1e-04 step 1.0
+all                Q 0.00 held-out gain -58.98 +- 5.39 ESS 0.91 shift 3e-05 step 1.0
+saved /home/claude/runs/57p10/n1.npz [1.96, 0.0, 2.45, 1.0, 0.0, 5.89, 2.49, -0.02, -0.21, -0.22, -0.19, -0.16, -0.13, -0.1] tri 1.674 eta0 [-0.6505 -1.2487]
+57p10 round 2
+sampled state -84590.69 +- 5.96 sd 569.9 n 10240
+linear+eta         Q 0.00 held-out gain -11.49 +- 2.06 ESS 0.98 shift 1e-05 step 1.0
+all                Q 0.00 held-out gain -9.66 +- 1.90 ESS 0.99 shift 1e-04 step 1.0
+saved /home/claude/runs/57p10/n2.npz [2.06, 0.0, 2.2, 1.0, 0.0, 4.01, 1.84, -0.15, -0.24, -0.21, -0.18, -0.15, -0.13, -0.11] tri 1.674 eta0 [-0.7405 -1.2487]
+57p10 round 3
+sampled state -84596.64 +- 4.18 sd 553.0 n 20480
+linear+eta         Q 0.00 held-out gain -2.23 +- 0.72 ESS 1.00 shift 3e-04 step 1.0
+all                Q 0.00 held-out gain -2.04 +- 0.67 ESS 1.00 shift 3e-04 step 1.0
+saved /home/claude/runs/57p10/n3.npz [2.05, 0.0, 2.17, 1.0, 0.0, 4.24, 1.95, -0.1, -0.21, -0.19, -0.17, -0.14, -0.12, -0.11] tri 1.674 eta0 [-0.706  -1.2487]
+57p10 round 4
+sampled state -84600.26 +- 3.65 sd 547.8 n 20480
+linear+eta         Q 0.00 held-out gain +0.02 +- 0.05 ESS 1.00 shift 1e-01 step 0.3
+all                Q 0.00 held-out gain +0.09 +- 0.08 ESS 1.00 shift 1e-01 step 0.3
+saved /home/claude/runs/57p10/n4.npz [2.05, 0.0, 2.17, 1.0, 0.0, 4.26, 1.96, -0.1, -0.21, -0.19, -0.17, -0.14, -0.12, -0.11] tri 1.674 eta0 [-0.7062 -1.2487]
+round 4 adds nothing clear, final is /mnt/project-files/heg2d-refits/57p10/c3.npz
+/mnt/project-files/heg2d-refits/57p10/f1: 40960 samples, E -84594.36 +- 2.97 (chains), 2.76 (independent); sd 557.6; split R-hat 1.0003; autocorrelation [ 0.033  0.004 -0.002  0.001  0.003]; halves -84593.15 -84595.57; kinetic forms differ 59.42 +- 58.67; stuck 0
+/mnt/project-files/heg2d-refits/57p10/f2: 40960 samples, E -84602.43 +- 2.86 (chains), 2.75 (independent); sd 557.5; split R-hat 1.0000; autocorrelation [ 0.034  0.002 -0.005 -0.005 -0.003]; halves -84601.12 -84603.74; kinetic forms differ 0.49 +- 107.55; stuck 0
+combined -84598.54 +- 2.06
