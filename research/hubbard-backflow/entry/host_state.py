@@ -3,7 +3,7 @@
 Needs numpy (its wheel brings the OpenBLAS that is linked) and g++. pbf_host.cpp is compiled on first use into
 $QMBL_BUILD_DIR, else next to this file, else a temporary folder. The wave function is described in pbf_host.cpp."""
 import ctypes, glob, hashlib, os, subprocess, tempfile, numpy as np
-_h = os.path.dirname(os.path.abspath(__file__)); C, D, VP = ctypes.c_int, ctypes.c_double, ctypes.c_void_p; KEYS = ("B", "h0", "h", "w", "u", "v", "t0", "t", "e0", "e")
+_h = os.path.dirname(os.path.abspath(__file__)); C, D, VP = ctypes.c_int, ctypes.c_double, ctypes.c_void_p; KEYS = ("B", "h0", "h", "w", "u", "v", "t0", "t", "e0", "e", "cn")
 class Pars(ctypes.Structure): _fields_ = [("L", C), ("N", C * 2), ("K", C), ("KB", C), ("mix", C), ("U", D), ("nn", VP), ("nb", VP), ("nbB", VP), ("Phi", VP * 2)] + [(k, VP) for k in KEYS]
 
 def library():
