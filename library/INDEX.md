@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 121 formulas, 87 pieces of code, 58 ideas.
+87 papers and other teams' entries, 122 formulas, 87 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -126,6 +126,7 @@ How to add an entry: [README.md](README.md).
 | [Spin angles that follow the electrons, their cost, and a one-axis estimate](formulas/spin-angle-and-stiffness.md) | ours | derived | HEG2D, HEG3D | E-001, F-001, F-002, F-109, E-146, E-002 … |
 | [Turn a balanced trial into a polarized one (half contrast rule)](formulas/spin-conversion-half-contrast.md) | ours | checked | HEG2D | E-058, F-065, V-057, E-059, E-055 |
 | [J1-J2 and Heisenberg models in Pauli units, and the factor 4N](formulas/spin-models-pauli-units.md) | standard | checked | J1J2, Heisenberg | E-135, E-139, V-104 |
+| [Spin-scalar pair operator: singlet/triplet channel Jastrow at exact total spin](formulas/spin-scalar-pair-operator.md) | ours | derived | HEG2D, HEG3D | O-02, F-068, F-034 |
 | [Spin-odd density-wave map, and why it moves the electron contact point](formulas/spin-wave-map-and-displaced-contact.md) | ours | mismatch | HEG2D | V-023, V-024, F-034 |
 | [Rank-normalised split R-hat](formulas/split-rhat-rank-normalised.md) | paper | checked | all | E-174, F-144, E-130 |
 | [Stochastic reconfiguration step](formulas/stochastic-reconfiguration-step.md) | standard | checked | tJ, Hubbard, J1J2, HEG2D, HEG3D | V-103, V-104 |
