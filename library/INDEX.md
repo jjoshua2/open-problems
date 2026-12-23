@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-84 papers and other teams' entries, 117 formulas, 87 pieces of code, 58 ideas.
+87 papers and other teams' entries, 117 formulas, 87 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -521,6 +521,8 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Backflow correlations for the electron gas and metallic hydrogen](papers/holzmann-2003.md) | 2003 | HEG3D, metallic hydrogen | variational, projected | partly: rydberg per electron, a cell we have not entered | part |
 | [Finite-size error in many-body simulations with long-range interactions](papers/chiesa-2006.md) | 2006 | HEG3D, silicon | extrapolated | no: size corrections toward infinity | part |
 | [Towards the solution of the many-electron problem in real materials: equation of state of the hydrogen chain with state-of-the-art many-body methods](papers/motta-2017.md) | 2017 | Hchain | variational, projected, extrapolated, exact | yes: total energies in hartree with nuclear repulsion, same bond lengths and basis | part |
+| [Ab initio solution of the many-electron Schrödinger equation with deep neural networks](papers/pfau-2020.md) | 2020 | Hchain | variational | yes, hartree per atom with nuclear repulsion, as the leaderboard lists it | not opened |
+| [Vanishing spin gap in a competing spin-liquid phase in the kagome Heisenberg antiferromagnet](papers/iqbal-2014.md) | 2014 | Heisenberg | variational, extrapolated | yes for the S = 0 rows, per site with S.S operators | part |
 | [Holstein polaron](papers/bonca-1999.md) | 1999 | Holstein | variational, exact | yes: total energy with t=1 and no zero-point term; the infinite-chain value equals the 32-site one to 11 digits at w=1, g=1 | part |
 | [Structure and dynamics of electron-phonon coupled systems using neural quantum states](papers/mahajan-2025.md) | 2025 | Holstein | variational | yes: same Hamiltonian without zero-point energy, total energies, t=1 | part |
 | [Extreme competition between stripes and superconductivity in the hole-doped Hubbard model](papers/chen-stripes-superconductivity-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
@@ -550,6 +552,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Many-body wavefunctions for normal liquid 3He](papers/holzmann-2006.md) | 2006 | helium-3 | variational, projected | no: helium, not electrons | part |
 | [Iterative backflow renormalization procedure for many-body ground-state wave functions of strongly interacting normal Fermi liquids](papers/taddei-2015.md) | 2015 | helium-3 | variational, projected, exact | no: helium | part |
 | [Nonlinear network description for many-body quantum systems in continuous space](papers/ruggeri-2018.md) | 2018 | helium-4, helium-3 | variational, projected | no: helium | part |
+| [Stable diagonal stripes in the t-J model at 1/8 doping from fPEPS calculations](papers/dong-2020.md) | 2020 | tJ | variational | yes, per site in units of t | part |
 | [Finite compressibility in the low-doping region of the two-dimensional t-J model](papers/lugas-2006.md) | 2006 | tJ | variational, projected, exact | partly: same Hamiltonian, none of its clusters is one of our cells | part |
 | [Generalized Lanczos algorithm for variational quantum Monte Carlo](papers/sorella-2001.md) | 2001 | tJ | variational, projected, extrapolated, exact | partly: same Hamiltonian, but none of its clusters is one of our cells | part |
 | [Superconductivity in the two-dimensional t-J model](papers/sorella-2002.md) | 2002 | tJ | variational, projected, extrapolated | yes, same Hamiltonian, cluster and units (per site, t=1) | part |

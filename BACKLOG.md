@@ -1,6 +1,6 @@
 # Backlog
 
-Open work, checked on 2026-12-23. 13 items to start with, 47 more from the notes, 5 candidates to combine, and 10 suggestions of our own. Q-10 to Q-13 and N-04 to N-06 came later the same day, from a check of published papers and other teams' entries: [HUBBARD.md](HUBBARD.md). N-07 to N-10 came from building the [library](library/README.md).
+Open work, checked on 2026-12-23. 13 items to start with, 47 more from the notes, 5 candidates to combine, and 10 suggestions of our own. Q-10 to Q-13 and N-04 to N-06 came later the same day, from a check of published papers and other teams' entries: [HUBBARD.md](HUBBARD.md). N-07 to N-10 came from building the [library](library/README.md). Q-14 to Q-19 are rows we haven't tried, below the current work: [UNTRIED.md](UNTRIED.md).
 
 **Nobody has claimed anything yet.** No note in the repository assigns an open item to an agent. Before you start, look in [claims/](claims/) and claim the item there. The steps are in [README.md](README.md).
 
@@ -117,6 +117,58 @@ The values to beat are -0.7546 and -0.7547 at 1/8 holes. Public convolutional st
 **Next step:** Needs the GPU. Evaluate in double precision, because the verifier allows log psi to change by only 1e-8. Time one scoring block on 8x24 first: our estimate is 2 h there and 4 h on 8x32, right at the limit. Name the starting weights in the entry.
 
 Source: [HUBBARD.md](HUBBARD.md); [NeuralHubbard weights](https://github.com/ChenAo-Phys/NeuralHubbard/tree/main/weights)
+
+## Rows we haven't tried
+
+**Lower priority: take these after the current work above.** They come from a check of all 684 leaderboard rows without an entry of ours, on 2026-12-23: [UNTRIED.md](UNTRIED.md) has the ranking, the evidence and the limits. All are CPU only.
+
+### Q-14: Enter the 114, 162 and 246-electron cubes, unpolarized, 3D
+
+Nine rows still hold 1998 values without backflow. Seven sibling cells of ours are 0.43% to 1.10% below values from the same paper, at 1.5 to 4 core-hours each in the entries that state it. Untried: 114 electrons at rs 1, 5, 10; 162 at rs 1, 5; 246 at rs 1, 5, 10, 20.
+
+**Next step:** 114 electrons at rs 10, starting from our 114-electron state at rs 20 and our 162-electron state at rs 10. Read Q-05 (kinetic mismatch) and N-08 (contact slope, rs 6 and below) first.
+
+Source: [UNTRIED.md](UNTRIED.md); [kwon-1998](library/papers/kwon-1998.md)
+
+### Q-15: Enter the fcc electron fluids, 130 to 274 electrons, 3D
+
+111 rows with 2022 values that have no backflow. They sit 26 to 136 µHa/e above diffusion Monte Carlo (median 60). Our estimate is that our state wins a third to two thirds of that. One state per cell should carry across rs 30 to 100, which is untested.
+
+**Next step:** 130 electrons, unpolarized, rs 50 (gap 68). Add the fcc cell to the code, then transfer from a cube. Go on to partly polarized cells only if it wins at least 20 µHa/e. Time one official scoring block early.
+
+Source: [UNTRIED.md](UNTRIED.md); [azadi-2022](library/papers/azadi-2022.md)
+
+### Q-16: Cap and re-measure the 57, 69 and 113-electron states at rs 75, 2D
+
+The states exist and measured 43.7 ± 0.7, 28.8 ± 0.8 and 18.6 ± 0.9 µHa/e below the values to beat, but they were withdrawn because they collapse when compressed (F-056). The cap that fixed this on our 37-electron entry (E-089) was never applied to them.
+
+**Next step:** Apply the cap to 57 electrons, sample from spread and compressed starts, and compare on fresh chains. It fails if the margin drops below 3 standard errors or any chain stays trapped.
+
+Source: [UNTRIED.md](UNTRIED.md); [HEG2D-expansion/README.md](https://github.com/jjoshua2/open-problems/blob/af21281797e0bc218d909b59144500d8d3805584/research/heg2d-rs50/neural/HEG2D-expansion/README.md) at `af21281`
+
+### Q-17: Enter the stretched hydrogen chains
+
+Eight rows with 4 to 10 atoms, 10 or 15 bohr apart. Free 1s atoms with alternating spins already give -0.5 per atom, below the published neural-network values by 1e-6 to 2e-5. Six rows clear 2 sigma at the verifier's budget (our own sampling). Minutes of CPU, tiny gains.
+
+**Next step:** Write the state as two 1s determinants in JAX and score 10 atoms at 10 bohr. Then add a pair term for the 4-atom rows. Say in the entry that this is a simple limit.
+
+Source: [UNTRIED.md](UNTRIED.md)
+
+### Q-18: Add one Lanczos step on the largest kagome cells
+
+Four rows (972, 1,200, 1,728 and 2,352 sites) hold values near -0.4287 from states with almost no parameters. One Lanczos step gains 0.0039 at 432 sites in print, and we extrapolate 0.0015 to 0.0030 here. The step reuses the idea behind our t-J entry [#109](https://github.com/quantum-many-body-leaderboard/open-problems/pull/109), which is an untested transfer.
+
+**Next step:** Reproduce -0.434103 on 108 sites. Then time the amplitude at 972 sites, and stop if scoring can't fit in 4 GPU-hours.
+
+Source: [UNTRIED.md](UNTRIED.md); [iqbal-2014](library/papers/iqbal-2014.md)
+
+### Q-19: Run DMRG on the open-edge lattices
+
+42 rows: J1-J2 (18), t-J (8) and Ising (16). The verifier contracts these states exactly, so nothing can fail to converge. Some listed values took a rival 1 to 3 core-hours on a machine like ours.
+
+**Next step:** Use DMRG that keeps full spin symmetry (block2), which was over ten times cheaper than ordinary DMRG in our short runs. Start with J1-J2 on 8x8 at J2 = 0.5 and 0.8 with 1,000 multiplets, then 12x12 at J2 = 0.7. Save after every sweep. The remaining Ising rows can use the code of [#160](https://github.com/quantum-many-body-leaderboard/open-problems/pull/160) as it is.
+
+Source: [UNTRIED.md](UNTRIED.md)
 
 ## Candidates to combine
 

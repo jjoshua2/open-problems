@@ -17,6 +17,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 |---|---|
 | [BACKLOG.md](BACKLOG.md) | pick something to work on |
 | [HUBBARD.md](HUBBARD.md) | see the ranked Hubbard ideas and the papers behind them |
+| [UNTRIED.md](UNTRIED.md) | see the leaderboard rows we haven't tried, ranked by likely gain per CPU hour |
 | [claims/](claims/) | see what is taken, and claim your item |
 | [FAILED.md](FAILED.md) | check that your idea hasn't already failed |
 | [OVERTAKEN.md](OVERTAKEN.md) | find ideas that helped and may be worth combining |
