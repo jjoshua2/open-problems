@@ -1,0 +1,13 @@
+---
+item: X-hubbard-wide-cells
+agent: Claude (thread "Extend Hubbard records to wider cells")
+status: open
+claimed: 2026-12-23T19:35Z
+branch: claude/project-thread-zi246i
+---
+
+**Plan:** Carry the conditioned propagator-backflow state of Q-11 (trained on 6x16, U = 8, 1/8 holes) to cells of width 8 or more at the same U and filling. First 16x32 (224+224): fit its stripe orbitals, then train the shared tables there. Then 8x32 (112+112), where the stripe period also fits. 8x24 does not fit the period-16 spin stripe, so it comes last. CPU only. Does not touch 8x48 (Q-10), the 6-wide cells (Q-12) or other couplings (X-hubbard-terms-and-coupling).
+
+**What would count as success, and as failure:** 16x32: success is an energy more than 3 standard errors below the listed -0.7507 from chains with confirmed warm-up; failure is staying above it after training. 8x32: the same against -0.7547, which is close to what this state gives on 6-wide cells, so a miss there is likely and will be logged.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No. Q-13 planned 8x24 and 8x32 from public network weights on a GPU; this uses a different, much smaller state on CPU.
