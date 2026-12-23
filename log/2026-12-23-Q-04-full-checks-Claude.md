@@ -30,7 +30,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 - **Shift** is the full-budget energy minus the stated one, over their combined error. Positive means the entry states an energy lower than what the state gives.
 - **Entries that don't hold up:** 
-  - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59, -46323.22, -46321.82, -46321.94, -46322.31 (each ± 0.89); all 6 together -46322.55 ± 0.37, chi squared 15.5 for 5 degrees of freedom.
+  - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59, -46323.22, -46321.82, -46321.94, -46322.31 (each ± 0.89); all 6 together -46322.55 ± 0.37, chi squared 15.5 for 5 degrees of freedom. The first pair fails the agreement rule. The four later seeds, drawn before they ran, agree with each other and either pair of them passes, so a re-measurement will most likely pass: about 1 pair in 4,000 should differ this much, and we have not found a slow mode (R-hat 1.009, the chain means spread as expected).
 - **Short runs that failed only because they were short:** #46, #39, #130, #45, #131, #52. The same state and weights pass at the full budget.
 - **Below a published estimate:** #52. The verifier flags these because the energy is also below an extrapolated or otherwise non-variational value in the table, and it asks for a run with its second sampler before a claim.
 - Scorecards are in `data/Q-04-<cell>/`.
