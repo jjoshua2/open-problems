@@ -1,9 +1,16 @@
-# HEG2D/square_114_P_57_57_30 crowding rs30 in-place upgrade
+Corrected stated energy: -31893.57 +- 0.42 uHa/e (two independent direct runs, 102400 samples), replacing anchored -31896.05 +- 2.42. Same state/checkpoint (npz, sha256 8ae54c82...).
 
-In-place upgrade (owner approved queue reset; best version wins, standing permission to improve) replacing queued extended entrant -31891.73+/-1.45 uHa/e. Entrant anchored as queued minus Muse combined paired gain vs queued state 4.32+/-1.94 uHa/e (fresh direct reverse-IBP 2.69+/-2.61, alt-bank bridge 5.49+/-3.83, ext-bank forward bridge 7.45+/-4.41; inverse-variance combined), margin ~249.6 uHa/e below listed Tanatar-Ceperley 1989 SJ -31646.5. Origin: Codex Gaussian crowding step on three-field lowq outer (mixS74/slopeS114), commit e32721b7755 spinsector trials.make_square; claimed fresh paired gain vs lowq parent 0.580+/-0.068, fresh absolute -31896.70+/-1.47 uHa/e. Muse own JAX reimplementation (parameters read as JSON, no cloned code run), ext parity exact, sign agreement 1.0. Fresh direct MCMC (32 chains, burn 400, acceptance 0.430): absolute -31885.7+/-7.8 uHa/e (fdpsi, chain jackknife; absolute diagnostics noisy, paired gain is primary), paired gain vs lowq parent 0.39+/-0.46. Compression sampled PASS B_c max -733 at c=0.85, -68 at c=0.95. Verifier export check PASS, custom calls ['lapack_dgetrf_ffi'], no asinh in MLIR (log(z+sqrt(z^2+1)) rewrite), exported-vs-direct 4e-13. AI involvement ai, multiple AI systems incl Codex and Muse Spark, not checked by a person. Local verifier light score not completed; QMBL re-measurement decides.
+op_verify.py logpsi-check (verifier v1.14.2), 64 configurations, reference values from the independent C++ code:
+{
+ "n": 64,
+ "max_abs_dlog_abs": 5.0590642786119133e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
 
-Entrant -0.03189605 +/- 2.4e-06 Ha/e.
-
-Format change, 2026-12-23: checkpoint.json replaced by checkpoint.npz.
-Old state.py against new state.py + checkpoint.npz, both evaluated in NumPy, 24 configurations
-(6 uniform random, 18 spread around a grid): all signs equal, max |d log|psi|| = 1.4e-14
+Energy (uHa per electron) and kinetic difference, two independent runs:
+z1.npy: energy -31892.88 +- 0.54, kinetic difference -4.26 +- 4.52
+z2.npy: energy -31894.26 +- 0.63, kinetic difference -3.48 +- 4.90
+all runs: energy -31893.57 +- 0.42, kinetic difference -3.87 +- 3.31
