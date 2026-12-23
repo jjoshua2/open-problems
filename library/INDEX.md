@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 124 formulas, 88 pieces of code, 58 ideas.
+87 papers and other teams' entries, 127 formulas, 88 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -48,15 +48,16 @@ How to add an entry: [README.md](README.md).
 | [Crossover form for the motion-amplitude interaction at high density](formulas/crossover-interaction-law.md) | ours | derived | HEG2D | O-13, F-100 |
 | [Crowding term: several strong neighbors at once](formulas/crowding-term.md) | ours | derived | HEG2D, HEG3D | V-002, E-009, E-105, V-088, F-005, F-006 … |
 | [Low density energy of the electron crystal on finite cells: Madelung, zero point, first anharmonic term](formulas/crystal-energy-expansion.md) | ours | derived | HEG2D, HEG3D | E-120, V-081, F-122 |
-| [Per-mode SNR constraint for a noisy quadratic step, with adaptive global blend](formulas/per-mode-snr-step-constraint.md) | ours | derived | HEG2D, HEG3D | O-45, E-150, E-151, E-152 |
 | [Periodic localized orbitals and the crystal pair factor](formulas/crystal-orbitals-and-pair-factor.md) | ours | derived | HEG2D, HEG3D | V-013, V-077, E-016, F-121, E-012, F-004 … |
 | [One-parameter change of the spin Jastrow that keeps the cusp](formulas/cusp-free-spin-direction.md) | ours | derived | HEG2D, HEG3D | V-015, F-021, F-019, E-018, E-019, F-102 … |
 | [Charge and spin bispectrum: three density waves that close a triangle](formulas/density-triangles.md) | ours | mismatch | HEG3D, HEG2D | V-096, E-113, E-122, E-108 |
 | [Determinant ratio for one hop, and the rank-one updates](formulas/determinant-hop-ratio-and-rank-one-update.md) | standard | checked | Hubbard, tJ | E-130, E-132 |
+| [Difference of gains cannot beat marginal error bars; direct paired difference sizing](formulas/difference-of-gains-resolution.md) | ours | derived | HEG2D, all VMC | O-18, E-079, E-080 |
 | [Three-electron field with repeated neighbors removed](formulas/distinct-neighbor-field.md) | standard | checked | HEG2D, HEG3D | V-089, V-091, V-093, V-012, V-007, V-004 … |
 | [Occupied plane waves dressed by density waves, and collective backflow on higher shells](formulas/dressed-orbitals-and-shell-flow-3d.md) | ours | mismatch | HEG3D | V-098, V-097, V-099, V-096, E-113, F-106 … |
 | [Autocorrelation time, effective sample size and the reported error bar](formulas/effective-sample-size-and-error-bar.md) | paper | checked | all | E-130 |
 | [Scaling the added backflow layer with density and size](formulas/effective-time-density-scaling.md) | ours | derived | HEG2D | V-048, V-049, V-050, F-051, F-052, F-053 … |
+| [Endpoint response of a Gaussian pair-sum displacement field](formulas/endpoint-response-pair-field.md) | ours | derived | HEG2D | O-30 |
 | [Equal-variance smoothing width for the oscillator price](formulas/equal-variance-smoothing-width.md) | ours | derived | HEG2D | E-068, E-061 |
 | [Ewald energy of the electron gas with background and Madelung term, 2D and 3D](formulas/ewald-energy-madelung-2d-3d.md) | standard | checked | HEG2D, HEG3D |  |
 | [Sum of pairing determinants and like-spin Pfaffians with residual weights](formulas/extra-pairing-channels-and-triplet-pfaffian.md) | ours | checked | HEG2D | V-070, E-096 |
@@ -101,6 +102,7 @@ How to add an entry: [README.md](README.md).
 | [Interaction of a short-range change with a charge change through the pair hole](formulas/pair-hole-interaction-estimate.md) | ours | mismatch | HEG2D | E-064, F-076 |
 | [Paired energy differences and their error bars: jackknife over chains, forward and reverse, two-bank bridge](formulas/paired-energy-differences.md) | standard | checked | HEG2D, HEG3D, all VMC | E-005, V-089, V-002, E-153, V-105, E-116 |
 | [Splitting squares and triple products by the number of distinct electrons](formulas/particle-label-splits.md) | ours | derived | HEG2D | E-046, E-047, F-039, F-054 |
+| [Per-mode SNR constraint for a noisy quadratic step, with adaptive global blend](formulas/per-mode-snr-step-constraint.md) | ours | derived | HEG2D, HEG3D | O-45, E-150, E-151, E-152 |
 | [Smooth periodic pair vector, and the angular background of a uniform gas](formulas/periodic-angular-moments.md) | ours | derived | HEG2D | F-080, F-081, F-092, V-062, F-078 |
 | [Smooth periodic distance, its gradient, and the Gaussian field built on them](formulas/periodic-distance-and-gaussian-field.md) | ours | derived | HEG2D, HEG3D | V-101, V-100, V-019, V-084, V-085, E-029 … |
 | [Closed-form energy of the plane-wave determinant](formulas/plane-wave-hartree-fock-energy.md) | standard | checked | HEG2D, HEG3D | E-128 |
@@ -225,7 +227,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
 - [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
-- [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D)
+- [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
@@ -269,7 +271,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
 - [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
-- [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D)
+- [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
@@ -297,7 +299,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) (works on HEG2D, HEG3D; carried over: partly)
 - [Reuse a fitted Jastrow at another density without refitting](ideas/density-transfer-of-fitted-states.md) (works on HEG2D; carried over: partly)
 - [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
-- [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D)
+- [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Add a Gaussian-hole term to the long waves of the outer amplitude](ideas/gaussian-long-wave-correction.md) (works on HEG2D)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
