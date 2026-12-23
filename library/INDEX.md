@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 117 formulas, 87 pieces of code, 58 ideas.
+87 papers and other teams' entries, 121 formulas, 87 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -61,8 +61,8 @@ How to add an entry: [README.md](README.md).
 | [Starting charge shells: RPA minus what the state already has](formulas/finite-shell-jastrow-start.md) | ours | derived | HEG2D | V-065, V-066, E-082, F-090 |
 | [Leading finite-size corrections for the 2D electron gas](formulas/finite-size-2d-long-wave.md) | paper | mismatch | HEG2D |  |
 | [Extend amplitude and kinetic prices to longer flows from two fitted lengths](formulas/flow-length-continuation.md) | ours | derived | HEG2D | E-074, E-075, E-076, E-077 |
-| [Determinant of one flow step from local blocks and one positive random probe](formulas/flow-volume-local-blocks.md) | ours | derived | HEG2D | E-166 |
 | [Probe noise of the flow determinant grows linearly in N at fixed step strength](formulas/flow-probe-noise-scaling.md) | ours | derived | HEG2D | E-166, O-46 |
+| [Determinant of one flow step from local blocks and one positive random probe](formulas/flow-volume-local-blocks.md) | ours | derived | HEG2D | E-166 |
 | [Four-step pair flow in front of the pairing state (PR 42)](formulas/four-step-gaussian-flow-backflow.md) | ours | mismatch | HEG2D | E-096, F-061, F-062 |
 | [The 30-term pair, dipole and quadrupole block behind a logarithmic gate](formulas/gated-pair-dipole-quadrupole-block.md) | ours | checked | HEG2D, HEG3D | E-092, E-093, F-096, V-012, E-118, V-093 … |
 | [Periodic Gaussian density field and the displacement made from it](formulas/gaussian-density-field.md) | ours | derived | HEG2D | V-039, V-042, E-039, E-040, V-043 |
@@ -74,7 +74,6 @@ How to add an entry: [README.md](README.md).
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
-| [Stretched hydrogen chain as free-atom 1s determinants](formulas/stretched-hydrogen-free-atom-determinant.md) | ours | derived | Hchain | Q-17 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
 | [Ideal-gas spin response shape: g(zeta) grows, beta <= 0](formulas/ideal-spin-response-shape.md) | ours | derived | HEG2D | E-088, F-094, F-076, F-077, O-28 |
 | [Pair amplitude and displacement cost from one imaginary time](formulas/imaginary-time-displacement-amplitude.md) | ours | derived | HEG2D | E-044, E-045, F-048, F-049, F-050, F-053 … |
@@ -91,6 +90,7 @@ How to add an entry: [README.md](README.md).
 | [Nearest-neighbour backflow for a Hubbard determinant](formulas/nearest-neighbour-backflow-hubbard.md) | paper | unchecked | Hubbard | Q-10 |
 | [Four- and five-electron terms at pair cost](formulas/neighbor-star-contractions.md) | ours | derived | HEG2D, HEG3D | V-017, V-016, V-095, V-082, E-107, E-106 … |
 | [Jastrow from a one-layer network on neighbor sums, with density triangles](formulas/neural-density-jastrow.md) | ours | mismatch | HEG2D | E-091, V-024, F-095 |
+| [Neutral Gaussian spectral kernel curvature a=2/(d+4) and its identifiability](formulas/neutral-gaussian-spectral-curvature.md) | ours | derived | HEG3D, HEG2D | O-34, V-087 |
 | [Why a backflow gain cannot be split into frozen nodal and amplitude corners, and the path-derivative replacement](formulas/node-amplitude-separation.md) | ours | derived | HEG2D, HEG3D | O-15 |
 | [One-number Gaussian charge correction fitted on 13 electrons](formulas/one-coefficient-gaussian-charge.md) | ours | derived | HEG2D | V-064, E-078, F-082, F-083, F-084, V-066 |
 | [The fixed motion and amplitude layer in our size-transfer entries, with its number p](formulas/packaged-motion-amplitude-layers.md) | ours | mismatch | HEG2D | V-046, V-050, V-059, E-044, E-045, E-067 … |
@@ -121,6 +121,7 @@ How to add an entry: [README.md](README.md).
 | [The 36-parameter Slater-Jastrow-backflow base state, term by term](formulas/sjb-base-state.md) | standard | checked | HEG2D, HEG3D | V-023, V-067, V-071, E-114, F-034, F-095 |
 | [Null models for a suspected transition: cube rule, covariance transfer and cumulants](formulas/smooth-response-null-models.md) | ours | derived | HEG2D | V-008, V-005, V-006, E-011, V-003, E-004 … |
 | [Three-electron angular features in 3D from solid harmonics](formulas/solid-harmonic-three-body-3d.md) | ours | checked | HEG3D | E-112, F-130 |
+| [Interpolation weight between P+Q and spectral outer amplitudes](formulas/spectral-interpolation-weight.md) | ours | derived | HEG2D | O-16, V-052, F-060, E-051 |
 | [Bounded function of the displacement strain in the outer amplitude](formulas/spectral-motion-amplitude.md) | ours | derived | HEG2D | V-052, E-052, E-053, E-164, F-054, F-059 … |
 | [Spin angles that follow the electrons, their cost, and a one-axis estimate](formulas/spin-angle-and-stiffness.md) | ours | derived | HEG2D, HEG3D | E-001, F-001, F-002, F-109, E-146, E-002 … |
 | [Turn a balanced trial into a polarized one (half contrast rule)](formulas/spin-conversion-half-contrast.md) | ours | checked | HEG2D | E-058, F-065, V-057, E-059, E-055 |
@@ -128,6 +129,7 @@ How to add an entry: [README.md](README.md).
 | [Spin-odd density-wave map, and why it moves the electron contact point](formulas/spin-wave-map-and-displaced-contact.md) | ours | mismatch | HEG2D | V-023, V-024, F-034 |
 | [Rank-normalised split R-hat](formulas/split-rhat-rank-normalised.md) | paper | checked | all | E-174, F-144, E-130 |
 | [Stochastic reconfiguration step](formulas/stochastic-reconfiguration-step.md) | standard | checked | tJ, Hubbard, J1J2, HEG2D, HEG3D | V-103, V-104 |
+| [Stretched hydrogen chain as free-atom 1s determinants](formulas/stretched-hydrogen-free-atom-determinant.md) | ours | derived | Hchain | Q-17 |
 | [Stripe period, filling and spin period, with the profile of our 8x48 state](formulas/stripe-period-and-filling.md) | standard | checked | Hubbard, tJ | E-130 |
 | [Amplitude that keeps the density fluctuations when a mode is moved](formulas/structure-factor-amplitude-rule.md) | ours | derived | HEG2D | V-037, V-038, V-040, V-041 |
 | [Charge and spin structure factors: normalization, free values, gradients and what grows with N](formulas/structure-factors-and-size-scaling.md) | standard | checked | HEG2D, HEG3D | F-011, F-012, F-022, F-024, E-013, F-018 … |
