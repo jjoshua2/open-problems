@@ -32,8 +32,13 @@ def collect(model,variables,cell,*,seed,n_chains,n_burn,thin,block,min_samples,m
         for k,v in (('e',m['E']*u),('tl',m['Kl']*u),('tg',m['Kg']*u),('l',ls)): ser[k].append(v.reshape(n_chains,block))
         ser['c'].append(xs[:,::max(1,block//4)]); r=np.random.default_rng([seed,nb]).choice(n_chains*block,64,replace=False); ser['q'].append(xs.reshape(-1,N)[r]); ser['ql'].append(ls.reshape(-1)[r]); nb+=1; save(); e=np.concatenate(ser['e'],1); log(f"{e.size} E {e.mean()/u:.1f} +- {e.mean(1).std()/n_chains**.5/u:.1f} {time.time()-t0:.0f}s")
     X=np.concatenate(ser['q']); L=np.concatenate(ser['ql']); d=np.abs(np.real(np.asarray(lp(jnp.asarray(X))))-L)/np.maximum(1,np.abs(L)); comp=[np.asarray(v) for v in ser['c']]
-    return dict(e_loc=np.concatenate(ser['e'],1),t_lap=np.concatenate(ser['tl'],1),t_grad=np.concatenate(ser['tg'],1),logabs=np.concatenate(ser['l'],1),acc=np.concatenate(ser['m']),repeat_check=dict(n=len(d),max_diff=float(d.max()),tol=1e-8,**{'pass':bool(d.max()<=1e-8)}),imag_max=0.,wall_s=time.time()-t0,step=step,stop='budget',seed=seed,n_burn=n_burn,thin=thin,block=block,gate_samples=x[:16],compression_samples=C._spread(comp),ewald=C.Ewald.build(cell.A),logpsi=lp,device='cpu, own C++ kernels',jax=jax.__version__)
+    return dict(e_loc=np.concatenate(ser['e'],1),t_lap=np.concatenate(ser['tl'],1),t_grad=np.concatenate(ser['tg'],1),logabs=np.concatenate(ser['l'],1),acc=np.concatenate(ser['m']),repeat_check=dict(n=len(d),max_diff=float(d.max()),tol=1e-8,**{'pass':bool(d.max()<=1e-8)}),imag_max=0.,wall_s=time.time()-t0,step=step,stop='budget',seed=seed,n_burn=n_burn,thin=thin,block=block,gate_samples=x[:16],compression_samples=C._spread(comp),ewald=C.Ewald.build(cell.A),logpsi=lambda z:np.concatenate([np.asarray(lp(jnp.asarray(z[i:i+32]))) for i in range(0,len(z),32)]),device='cpu, own C++ kernels',jax=jax.__version__)
 if __name__=='__main__':
+    t00=time.time()
+    def timed(o,k):
+        f=getattr(o,k); setattr(o,k,lambda *a,**q:(lambda t,r:(print('gate',k,f'{time.time()-t:.0f}s',flush=True),r)[1])(time.time(),f(*a,**q)))
+    for k in ('kinetic_paths','kinetic_estimators_gate'): timed(Mo,k)
+    for k in ('continuity_gates','compression_gate','state_gates'): timed(C,k)
     C.collect=collect; card=C.evaluate(I,M(state.build(I)),{k:jnp.asarray(v) for k,v in par.items()},seed=seed,second=second,min_samples=budget,chunk=4 if n>200 else 8,log=lambda *a:print(*a,flush=True)); card['note']="verifier's evaluate() with sampler and local energy in our C++ kernels"
     json.dump(card,open(out,'w'),indent=1,default=lambda o:o.item() if hasattr(o,'item') else str(o)); print({k:card.get(k) for k in ('energy_per_site','sigma_per_site','status','qualified','margin_per_site','z_vs_record')})
     for q in card['gates']+card['physics_gates']: print(q.get('name'),q.get('status',q.get('pass')),q.get('value'),str(q.get('detail'))[:170])

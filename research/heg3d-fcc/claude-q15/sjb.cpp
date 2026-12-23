@@ -1,5 +1,5 @@
 // Fast CPU kernels: 3D electron gas, any spin polarization, simple cubic or fcc cell, Gamma point.
-// log|psi| = sum_{i<j} u_s(r) + sum_shell (pc |rho_G|^2 + ps |sigma_G|^2) + sum_i sum_cd T_cd V_ic.V_id + log|det_up(y)| + log|det_dn(y)|
+// log|psi| = sum_{i<j} u_s(r) + sum_shell (pc |rho_G|^2 + ps |sigma_G|^2) + sum_i cap tanh(sum_cd T_cd V_ic.V_id / cap) + log|det_up(y)| + log|det_dn(y)|
 // y_i = r_i + sum_j eta_s(r_ij) d_ij,  V_ic = sum_j g_c(r_ij) d_ij, s = same/opposite spin. Radial functions are (x-1)^3 x^k, x = r/Lc < 1.
 #include <cmath>
 #include <cstring>
@@ -18,7 +18,7 @@ void BL(dgetri)(const I*,double*,const I*,const I*,double*,const I*,I*);
 void scipy_openblas_set_num_threads64_(int);
 }
 static const int KU=9,KE=8,NB=4,NC=8,NT=36;
-struct Sys{int n,m,ms[2],off[2],S,nG,nks[2],type; double A[9],Ai[9],ac,Lc,cu[2][KU],ce[2][KE],pc[32],ps[32],T[NC][NC]; bool tri; std::vector<double> G,k[2]; std::vector<int> sh; double kap,vc; int mm; std::vector<int> ex,ey,ez0,ez1; V ew; };
+struct Sys{int n,m,ms[2],off[2],S,nG,nks[2],type; double A[9],Ai[9],ac,Lc,cu[2][KU],ce[2][KE],pc[32],ps[32],T[NC][NC]; double cap=2; bool tri; std::vector<double> G,k[2]; std::vector<int> sh; double kap,vc; int mm; std::vector<int> ex,ey,ez0,ez1; V ew; };
 static Sys S;
 extern "C" int nfeat(){return 2*KU+2*S.S+NT+2*KE;}
 
@@ -35,10 +35,11 @@ extern "C" void setup(int nu,int nd,const double*A,const double*Ai,int type,doub
   S.mm=used;double bg=M_PI/(kap*kap*om);
   double xi=tot-2*kap/std::sqrt(M_PI)-bg;for(int a=-3;a<=3;a++)for(int b=-3;b<=3;b++)for(int z=-3;z<=3;z++){double r=0;for(int c=0;c<3;c++){double v=a*A[c]+b*A[3+c]+z*A[6+c];r+=v*v;}r=std::sqrt(r);if(r>0)xi+=std::erfc(kap*r)/r;}
   S.vc=-.5*n*(n-1)*bg+.5*n*xi-.5*n*tot;}
+extern "C" void setcap(double c){S.cap=c;}
 extern "C" void setpar(const double*cu,const double*ce,const double*pc,const double*ps,const double*T){memcpy(S.cu,cu,sizeof S.cu);memcpy(S.ce,ce,sizeof S.ce);memcpy(S.pc,pc,8*S.S);memcpy(S.ps,ps,8*S.S);memcpy(S.T,T,sizeof S.T);S.tri=false;for(int i=0;i<64;i++)if(T[i]!=0)S.tri=true;}
 
-struct W{ int n; V dx,dy,dz,x, X[3],Y[3],Gd[3],Vc,Wc, ph[2],D[2][3],inv[2],J,K,B[3],work,co,si; std::vector<I> pv;
-  W(){n=S.n;int m=std::max(S.ms[0],S.ms[1]);for(V*p:{&dx,&dy,&dz,&x})p->resize(n*n);for(auto&v:X)v.resize(n);for(auto&v:Y)v.resize(n);for(auto&v:Gd)v.resize(n);Vc.resize(NC*3*n);Wc.resize(NC*3*n);for(int s=0;s<2;s++){ph[s].resize(m*m);inv[s].resize(m*m);for(auto&v:D[s])v.resize(m*m);}for(auto&v:B)v.resize(m*m);work.resize(64*m);pv.resize(m);co.resize(n);si.resize(n);}};
+struct W{ int n; V w3,f1,f2,U,dx,dy,dz,x, X[3],Y[3],Gd[3],Vc,Wc, ph[2],D[2][3],inv[2],J,K,B[3],work,co,si; std::vector<I> pv;
+  W(){n=S.n;int m=std::max(S.ms[0],S.ms[1]);for(V*p:{&dx,&dy,&dz,&x})p->resize(n*n);for(auto&v:X)v.resize(n);for(auto&v:Y)v.resize(n);for(auto&v:Gd)v.resize(n);Vc.resize(NC*3*n);Wc.resize(NC*3*n);U.resize(NC*3*n);w3.resize(n);f1.resize(n);f2.resize(n);for(int s=0;s<2;s++){ph[s].resize(m*m);inv[s].resize(m*m);for(auto&v:D[s])v.resize(m*m);}for(auto&v:B)v.resize(m*m);work.resize(64*m);pv.resize(m);co.resize(n);si.resize(n);}};
 static inline void hor(const double*c,int K,double x,double&f,double&f1){double v=0,d=0;for(int k=K-1;k>=0;k--){d=d*x+v;v=v*x+c[k];}double q=x-1,q2=q*q;f=q2*q*v;f1=q2*(3*v+q*d);}
 static inline void hor2(const double*c,int K,double x,double&f,double&f1,double&f2){double v=0,d=0,s=0;for(int k=K-1;k>=0;k--){s=s*x+2*d;d=d*x+v;v=v*x+c[k];}double q=x-1,q2=q*q;f=q2*q*v;f1=q2*(3*v+q*d);f2=q*(6*v+6*q*d+q2*s);}
 
@@ -80,7 +81,9 @@ static double core(const double*R,double*g,W&w,bool gr=true){
       for(int a=0;a<m;a++)q+=d[a]*A[i+(size_t)m*a];
       w.Gd[c][of+i]=q;}}
   // three-body value and adjoint
-  if(tri){double f=0;for(int c=0;c<NC;c++){double*o=&w.Wc[c*3*n];memset(o,0,24*n);for(int d=0;d<NC;d++){double t=S.T[c][d];if(t==0)continue;const double*v=&w.Vc[d*3*n];for(int i=0;i<3*n;i++)o[i]+=2*t*v[i];}const double*v=&w.Vc[c*3*n];for(int i=0;i<3*n;i++)f+=.5*o[i]*v[i];}lg+=f;}
+  if(tri){double f=0;std::fill(w.w3.begin(),w.w3.end(),0.);for(int c=0;c<NC;c++){double*o=&w.U[c*3*n];memset(o,0,24*n);for(int d=0;d<NC;d++){double t=S.T[c][d];if(t==0)continue;const double*v=&w.Vc[d*3*n];for(int i=0;i<3*n;i++)o[i]+=2*t*v[i];}const double*v=&w.Vc[c*3*n];for(int a=0;a<3;a++)for(int i=0;i<n;i++)w.w3[i]+=.5*o[a*n+i]*v[a*n+i];}
+    for(int i=0;i<n;i++){double t=std::tanh(w.w3[i]/S.cap);f+=S.cap*t;w.f1[i]=1-t*t;w.f2[i]=-2*t*(1-t*t)/S.cap;}
+    for(int c=0;c<3*NC;c++){const double*u=&w.U[c*n];double*o=&w.Wc[c*n];for(int i=0;i<n;i++)o[i]=u[i]*w.f1[i];}lg+=f;}
   if(!gr)return lg;
   // back-propagation through pairs
   const double*Gx=w.Gd[0].data(),*Gy=w.Gd[1].data(),*Gz=w.Gd[2].data();
@@ -116,7 +119,7 @@ static void full(const double*R,double*out,double*F,W&w,double*g){
   w.J.resize((size_t)N3*N3);double*J=w.J.data(); // J[k-coord + N3*(i-coord)] = d y_i / d r_k
   const bool tri=S.tri;
   for(int i=0;i<n;i++){const double*dx=&w.dx[(size_t)i*n],*dy=&w.dy[(size_t)i*n],*dz=&w.dz[(size_t)i*n],*xx=&w.x[(size_t)i*n];double sm[6]={1,0,0,1,0,1},ly[3]={0,0,0};double*j0p=J+(size_t)N3*3*i,*j1p=j0p+N3,*j2p=j1p+N3;
-    double SM[NC][6],LV[NC][3];memset(SM,0,sizeof SM);memset(LV,0,sizeof LV);double MM[2][NB][NB];memset(MM,0,sizeof MM);
+    double SM[NC][6],LV[NC][3];memset(SM,0,sizeof SM);memset(LV,0,sizeof LV);double MM[2][NB][NB];memset(MM,0,sizeof MM);double gs[3]={0,0,0},g2s=0;
     for(int s=0;s<2;s++){int t_=(i<m)==(s==0)?0:1,j0=t_?m:0,mc=S.ms[t_];
       for(int j=j0;j<j0+mc;j++){double x=xx[j];if(x>=1){for(int a=0;a<3;a++)j0p[3*j+a]=j1p[3*j+a]=j2p[3*j+a]=0;continue;}
         double u,u1,u2,e,e1,e2,ix=1/x;hor2(S.cu[s],KU,x,u,u1,u2);hor2(S.ce[s],KE,x,e,e1,e2);lap+=(u2+2*u1*ix)*iL2;
@@ -127,18 +130,20 @@ static void full(const double*R,double*out,double*F,W&w,double*g){
         double z=2*(e2+4*e1*ix)*iL2;ly[0]+=z*a;ly[1]+=z*b;ly[2]+=z*c;
         if(tri){double gv[NB],g1[NB],g2;xp=1;double q0=x-1;for(int k=0;k<NB;k++){gv[k]=q0*q0*q0*xp;double xk1=k?xp*ix:0,xk2=k>1?xk1*ix:0;g1[k]=3*q0*q0*xp+k*q0*q0*q0*xk1;g2=6*q0*xp+6*k*q0*q0*xk1+k*(k-1)*q0*q0*q0*xk2;xp*=x;
             double t=g1[k]*ix*iL2,*sk=SM[k+NB*s];sk[0]+=gv[k]+t*a*a;sk[1]+=t*a*b;sk[2]+=t*a*c;sk[3]+=gv[k]+t*b*b;sk[4]+=t*b*c;sk[5]+=gv[k]+t*c*c;double y=2*(g2+4*g1[k]*ix)*iL2;double*lv=LV[k+NB*s];lv[0]+=y*a;lv[1]+=y*b;lv[2]+=y*c;}
+          {double h[3]={0,0,0},z_=0;for(int k=0;k<NB;k++){const double*u_=&w.U[(k+NB*s)*3*n];double ux=u_[i],uy=u_[n+i],uz=u_[2*n+i];h[0]+=gv[k]*ux;h[1]+=gv[k]*uy;h[2]+=gv[k]*uz;z_+=g1[k]*ix*iL2*(ux*a+uy*b+uz*c);}h[0]+=z_*a;h[1]+=z_*b;h[2]+=z_*c;for(int l=0;l<3;l++){gs[l]+=h[l];g2s+=h[l]*h[l];}}
           for(int k=0;k<NB;k++)for(int l=k;l<NB;l++)MM[s][k][l]+=3*gv[k]*gv[l]+x*(gv[k]*g1[l]+gv[l]*g1[k])+x*x*g1[k]*g1[l];}
       }}
     j0p[3*i]=sm[0];j0p[3*i+1]=j1p[3*i]=sm[1];j0p[3*i+2]=j2p[3*i]=sm[2];j1p[3*i+1]=sm[3];j1p[3*i+2]=j2p[3*i+1]=sm[4];j2p[3*i+2]=sm[5];
     lap+=Gx[i]*ly[0]+Gy[i]*ly[1]+Gz[i]*ly[2];
-    if(tri)for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){double t=S.T[c][d]*(c==d?1:2);if(t==0)continue;double q=0;for(int a=0;a<3;a++)q+=w.Vc[(c*3+a)*n+i]*LV[d][a]+w.Vc[(d*3+a)*n+i]*LV[c][a];const double*A=SM[c],*B=SM[d];q+=2*(A[0]*B[0]+A[3]*B[3]+A[5]*B[5]+2*(A[1]*B[1]+A[2]*B[2]+A[4]*B[4]));if(c/NB==d/NB)q+=2*MM[c/NB][c%NB][d%NB];lap+=t*q;}
+    if(tri)for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){double t=S.T[c][d]*(c==d?1:2);if(t==0)continue;double q=0;for(int a=0;a<3;a++)q+=w.Vc[(c*3+a)*n+i]*LV[d][a]+w.Vc[(d*3+a)*n+i]*LV[c][a];const double*A=SM[c],*B=SM[d];q+=2*(A[0]*B[0]+A[3]*B[3]+A[5]*B[5]+2*(A[1]*B[1]+A[2]*B[2]+A[4]*B[4]));if(c/NB==d/NB)q+=2*MM[c/NB][c%NB][d%NB];lap+=t*q*w.f1[i];}
+    if(tri)lap+=w.f2[i]*(g2s+gs[0]*gs[0]+gs[1]*gs[1]+gs[2]*gs[2]);
   }
   {if(!tri){ // V needed for the features even when T = 0
       for(int i=0;i<n;i++)for(int s=0;s<2;s++){int t_=(i<m)==(s==0)?0:1,j0=t_?m:0,mc=S.ms[t_];for(int k=0;k<NB;k++){double a=0,b=0,c=0;const double*xx=&w.x[(size_t)i*n],*dx=&w.dx[(size_t)i*n],*dy=&w.dy[(size_t)i*n],*dz=&w.dz[(size_t)i*n];
         #pragma omp simd reduction(+:a,b,c)
         for(int j=j0;j<j0+mc;j++){double x=xx[j],q=x<1?x-1:0.,f=q*q*q;for(int l=0;l<k;l++)f*=x;a+=f*dx[j];b+=f*dy[j];c+=f*dz[j];}
         double*v=&w.Vc[(k+NB*s)*3*n];v[i]=a;v[i+n]=b;v[i+2*n]=c;}}}
-    int t=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++,t++){double q=0;const double*a=&w.Vc[c*3*n],*b=&w.Vc[d*3*n];for(int i=0;i<3*n;i++)q+=a[i]*b[i];Ft[t]=q*(c==d?1:2);}}
+    int t=0;for(int c=0;c<NC;c++)for(int d=c;d<NC;d++,t++){double q=0;const double*a=&w.Vc[c*3*n],*b=&w.Vc[d*3*n];for(int l=0;l<3;l++)for(int i=0;i<n;i++)q+=a[l*n+i]*b[l*n+i]*(tri?w.f1[i]:1.);Ft[t]=q*(c==d?1:2);}}
   for(int k=0;k<S.nG;k++){double kx=S.G[3*k],ky=S.G[3*k+1],kz=S.G[3*k+2],k2=kx*kx+ky*ky+kz*kz,C[2]={0,0},Q[2]={0,0};for(int i=0;i<n;i++){double p=kx*w.X[0][i]+ky*w.X[1][i]+kz*w.X[2][i];C[i>=m]+=std::cos(p);Q[i>=m]+=std::sin(p);}
     double a=(C[0]+C[1])*(C[0]+C[1])+(Q[0]+Q[1])*(Q[0]+Q[1])-n,b=(C[0]-C[1])*(C[0]-C[1])+(Q[0]-Q[1])*(Q[0]-Q[1])-n;int s=S.sh[k];Fp[s]+=a;Fp[S.S+s]+=b;lap-=2*k2*(S.pc[s]*a+S.ps[s]*b);}
   // determinant curvature
@@ -181,10 +186,13 @@ static inline void orb(double*p,double yx,double yy,double yz,const double*k,int
   #pragma omp simd
   for(int a=0;a<nk;a++){double f=k[3*a]*yx+k[3*a+1]*yy+k[3*a+2]*yz;p[1+a]=std::cos(f);p[1+nk+a]=std::sin(f);}}
 static double ldet(F&f){double lg=0;for(int s=0;s<2;s++){I M=S.ms[s],info;if(!M)continue;memcpy(f.A.data(),f.P[s].data(),8*M*M);BL(dgetrf)(&M,&M,f.A.data(),&M,f.pv.data(),&info);double pr=1;for(int i=0;i<M;i++){pr*=std::fabs(f.A[i+M*i]);if((i&7)==7){lg+=std::log(pr);pr=1;}}lg+=std::log(pr);}return lg;}
-static double tri3(const V&Vc,int n){double f=0;const double*v=Vc.data();for(int a=0;a<3;a++)for(int c=0;c<NC;c++){const double*vc=v+(c*3+a)*n;for(int d=0;d<=c;d++){double t=S.T[c][d]*(c==d?1:2);if(t==0)continue;const double*vd=v+(d*3+a)*n;double q=0;
-  #pragma omp simd reduction(+:q)
-  for(int i=0;i<n;i++)q+=vc[i]*vd[i];
-  f+=t*q;}}return f;}
+static double tri3(const V&Vc,int n){static thread_local V w3;w3.assign(n,0.);double*w=w3.data();const double*v=Vc.data();for(int c=0;c<NC;c++)for(int d=0;d<=c;d++){double t=S.T[c][d]*(c==d?1:2);if(t==0)continue;const double*a=v+c*3*n,*b=v+d*3*n;
+  #pragma omp simd
+  for(int i=0;i<n;i++)w[i]+=t*(a[i]*b[i]+a[n+i]*b[n+i]+a[2*n+i]*b[2*n+i]);}
+  double f=0;const double q=S.cap,iq=1/q;
+  #pragma omp simd reduction(+:f)
+  for(int i=0;i<n;i++)f+=std::tanh(w[i]*iq);
+  return q*f;}
 static double shells(const double C[2][256],const double Q[2][256]){double lg=0;for(int k=0;k<S.nG;k++){double Ct=C[0][k]+C[1][k],Qt=Q[0][k]+Q[1][k],Cs=C[0][k]-C[1][k],Qs=Q[0][k]-Q[1][k];lg+=S.pc[S.sh[k]]*(Ct*Ct+Qt*Qt-S.n)+S.ps[S.sh[k]]*(Cs*Cs+Qs*Qs-S.n);}return lg;}
 static double value(const double*R,F&f){
   const int n=S.n,m=S.m;const double L=S.ac,iL=1/L,Lc=S.Lc,iLc=1/Lc,hf=.5*L;const bool fcc=S.type==1,tri=S.tri;double*X=f.X[0].data(),*Y=f.X[1].data(),*Z=f.X[2].data(),*yx=f.Y.data(),*yy=yx+n,*yz=yy+n;
