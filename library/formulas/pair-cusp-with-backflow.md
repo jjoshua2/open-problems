@@ -63,3 +63,5 @@ $$
 With both, stored slope errors at $r_s=1$ and 15 fall below $2\times10^{-5}$. The second part alone makes like spins worse at 15. Most of the energy that $U_w$ saves at low density comes from ordinary distances, not from the contact.
 
 **In the code:** [the patch](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-tangent/smooth_eta.py#L78-L85), [the probe](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg2d-rs50/neural/HEG2D-tangent/true_cusp.py#L9-L51).
+
+**Changes:** 2026-12-23, O-11 Muse: own N=10 rs=10 test, patch restored contact slope 0.27638->0.27070 (target 0.2708); paired energy diff exactly 0 (no pair in patch range, 1600 configs). See log/2026-12-23-O-11-MUSE.md.
