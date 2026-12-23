@@ -338,6 +338,49 @@ def _big_batch(x, M, g, Vc, Vs, n1, n2, want_e, U):
     return lp, en
 
 
+@nb.njit(parallel=True)
+def _runs(x, M, g, Vc, Vs, n1, n2, seg):
+    """log psi of many rows in which neighbours of one configuration follow each other (a generic local-energy
+    estimator's batches): each segment keeps the last fully evaluated row and takes ratios to it"""
+    B = x.shape[0]
+    n = Vc.shape[0]
+    nf = M.shape[2]
+    lp = np.empty(B, np.complex128)
+    for q in nb.prange((B + seg - 1) // seg):
+        occ = np.empty((2, nf), np.int64)
+        Ainv = np.empty((2, nf, nf))
+        ld = np.empty(2)
+        sg = np.empty(2)
+        Wc = np.empty(n)
+        Ws = np.empty(n)
+        rem = np.empty((2, 2), np.int64)
+        add = np.empty((2, 2), np.int64)
+        cnt = np.empty(2, np.int64)
+        rat = np.empty(2)
+        J = 0.0
+        r = -1
+        for b in range(q * seg, min(B, (q + 1) * seg)):
+            if r >= 0 and _diff(x[b], x[r], n, rem, add, cnt):
+                dj = _near(x[b], x[r], M, g, Vc, Vs, n1, n2, occ, Ainv, Wc, Ws, rem, add, cnt, rat)
+                if abs(rat[0]) > RMIN and abs(rat[1]) > RMIN:
+                    lp[b] = complex(ld[0] + ld[1] + J + dj + math.log(abs(rat[0])) + math.log(abs(rat[1])),
+                                    math.pi if sg[0] * sg[1] * rat[0] * rat[1] < 0 else 0.0)
+                    continue
+                near_zero = True
+            else:
+                near_zero = False
+            if near_zero:                      # keep the reference: this row is close to a node
+                o2, A2 = np.empty((2, nf), np.int64), np.empty((2, nf, nf))
+                l2, s2, w2, v2 = np.empty(2), np.empty(2), np.empty(n), np.empty(n)
+                j2 = _full(x[b], M, g, Vc, Vs, n1, n2, o2, A2, l2, s2, w2, v2)
+                lp[b] = complex(l2[0] + l2[1] + j2, math.pi if s2[0] * s2[1] < 0 else 0.0)
+                continue
+            J = _full(x[b], M, g, Vc, Vs, n1, n2, occ, Ainv, ld, sg, Wc, Ws)
+            lp[b] = complex(ld[0] + ld[1] + J, math.pi if sg[0] * sg[1] < 0 else 0.0)
+            r = b if ld[0] > -1e100 and ld[1] > -1e100 else -1
+    return lp
+
+
 def _load(path, instance):
     lx, ly = (int(v) for v in instance["lattice"].split("-", 1)[1].split("x"))
     b = instance.get("boundary", "P")
@@ -364,7 +407,7 @@ def build(params_path, instance):
     def logpsi(x):
         x = np.ascontiguousarray(np.asarray(x, dtype=np.int8))
         if len(x) > SLOTS:
-            return _big_batch(x, *a, False, 0.0)[0]
+            return _runs(x, *a, max(256, -(-len(x) // nb.get_num_threads())))
         out = np.empty(len(x), np.complex128)
         _chain_batch(x, out, *a, *st)
         return out

@@ -45,3 +45,11 @@ k = min(nc, 8); print(f"local energy, {k} rows: worst |difference| {np.abs(ke(No
 i = np.flatnonzero(x[0, nn[:, 0]] != x[0, nn[:, 1]])[:64]; z = np.repeat(x[:1], len(i), 0)
 for r, q in enumerate(i): z[r, nn[q, 0]], z[r, nn[q, 1]] = x[0, nn[q, 1]], x[0, nn[q, 0]]
 print(f"neighbour batch: worst |difference| {dist(f(z), ref(z)):.2e}; after it, chains again {dist(f(x), ref(x)):.2e}")
+z = []                                    # a generic estimator's batch: every hop of several configurations, one after another
+for c in range(min(nc, 3)):
+    z.append(x[c])
+    for o in (0, 384):
+        for a, b in nn:
+            if x[c, o + a] != x[c, o + b]: y = x[c].copy(); y[o + a], y[o + b] = x[c, o + b], x[c, o + a]; z.append(y)
+z = np.array(z); t0 = time.time(); l = f(z); t1 = time.time(); r = ref(z); s = max(r.real.max(), l.real.max())
+print(f"generic batch, {len(z)} rows in {t1 - t0:.2f} s: worst amplitude difference {np.abs(np.exp(l.real - s) * np.cos(l.imag) - np.exp(r.real - s) * np.cos(r.imag)).max():.2e} of the largest")
