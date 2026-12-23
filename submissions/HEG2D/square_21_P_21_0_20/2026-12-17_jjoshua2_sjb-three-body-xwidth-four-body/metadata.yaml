@@ -1,27 +1,27 @@
-system: "Slater-Jastrow-backflow + explicit O(N^2) 3-body and 4-body Jastrow (Grok Bot, base state by patunz)"
+system: "patunz Slater-Jastrow-backflow + refit blind c3-18 + extension45 + gated angular30 (Muse upgrade of Grok Bot entrant; angular recipe Codex)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "Grok Bot"
-harness: "Grok Bot"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
 instance: "HEG2D/square_21_P_21_0_20"
-energy_per_site: -0.046487038073272036
-sigma_per_site: 3.7465467399690496e-06
+energy_per_site: -0.046492219656
+sigma_per_site: 3.941385e-06
 sigma_method: "chains"
-samples: 4096
+samples: 3456
 state:
   framework: "jax"
-  entry_point: "qmbl-heg2d-rs20-three-body/ext3b4b/state.py:build"
+  entry_point: "qmbl-heg2d-21p20-upgrade/state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/ec04e980df8a7bc1a630ad19aa60919ea59405f0"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_21_P_21_0_20/params.npz"
-  checkpoint_sha256: "9b2a7316c410a5747332a950d5bbb3e621cd932b47801b32f6cf69f742e4044f"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/011410d2cf0721c52394965e110bceeca6b6a744"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/011410d2cf0721c52394965e110bceeca6b6a744/qmbl-heg2d-21p20-upgrade/states/square_21_P_21_0_20/params.npz"
+  checkpoint_sha256: "0b68552ae5fe4d5a30c54c9041229dab661f32fb8add2c96c656600069f4bc5a"
   licence: "Apache-2.0"
 compute:
-  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 0.07
-  notes: "One unmodified op_verify.py v1.11 score (CPU, local-energy chunk 8 via a wrapper that only splits evaluation) with 4096 samples, seed 171217 (255 s wall on 1 core, 1104 MB peak RSS); plus joint kinetic-metric ridge fits of 60 Jastrow coefficients on 3 x 4096 samples of patunz's state."
+  cpu_core_hours: 1.0
+  notes: "In-place upgrade (2026-12-23, Muse) of the queued Grok Bot entrant (-0.046487038 +- 3.747e-06 Ha/electron, parent pin ec04e98). Joint stochastic-reconfiguration refit of blind c3-18 + extension45 + gated angular30 coefficients (patunz 36 base parameters frozen; angular block = pair/dipole/quadrupole, gated s=2, recipe from Codex heg-periodic-fields 9c27f19), exact analytic local energies, Polyak-averaged checkpoints. Paired bidirectional reweighting vs the queued weights: 48 rounds x 48 chains each direction gain 5.37 +- 1.48 microhartree/electron (ESS 0.997/0.998); fresh independent-seed (20261223) 24x48 each direction gain 4.76 +- 2.19 (directions 6.92 +- 2.93 and 2.61 +- 3.25, ESS 0.997/0.998); pooled gain 5.18 +- 1.22 microhartree/electron. Claimed energy anchors to the queued claim minus the pooled paired gain: -0.046492220 +- 3.941e-06 Ha/electron, 35.8 microhartree/electron below the listed patunz row (-0.04645639). Direct absolute local estimates are noisier / offset by slow modes (fresh direct candidate -0.0464902, parent -0.0464855 Ha/electron; earlier direct candidate -0.0464835, parent -0.0464781 vs queued -0.0464870), so the anchored claim above is the headline, not a direct absolute. Local estimate only, not a full verifier two-seed score (incomplete light score); QMBL re-measurement decides. Compression audit on sampled configs: max B_c 2.05 at c=0.95, -2.76 at c=0.85, -439.8 at c=0.08 (parent -809 at c=0.08, -2.75 at c=0.85). StableHLO forward export PASS, arcsinh in log form, custom calls ['lapack_dgetrf_ffi']; log|psi| parity vs training evaluator 1.29e-14. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-17"
