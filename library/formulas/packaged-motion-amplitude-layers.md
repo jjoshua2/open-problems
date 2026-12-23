@@ -41,3 +41,8 @@ $$
 **Holds when:** the map can be inverted (each step must be a contraction). `recover` returns NaN if it is not. The Jacobian of the map is not part of $\Psi'$, which is allowed.
 
 **In the code:** [#53](https://github.com/jjoshua2/open-problems/blob/2a219a3529198a321fb6f8c30f25af5ebf4d320a/research/heg2d-rs50/neural/HEG2D-size/submission-3710/state.py#L200-L275), wrong $p$ in [#97](https://github.com/jjoshua2/open-problems/blob/09758985f267f6a32ad7aebe502720c79f0abe02/research/heg2d-rs50/neural/HEG2D-size/submission-114b5/state.py#L212-L216) and [#158](https://github.com/jjoshua2/open-problems/blob/502db22963ef81f17d0823bab322c5acc7238af8/research/heg2d-ladder/submission-114b50/state.py#L220-L224), layer applied twice in [#98](https://github.com/jjoshua2/open-problems/blob/048978cdddf2250dfac5bf211c35781b13f07e21/research/heg2d-rs50/neural/HEG2D-size/submission-74b20-layer2/state.py#L273-L281).
+
+**Measured on 2026-12-23 ([N-07](../../log/2026-12-23-N-07-CLAUDE.md)):** at rs 50, 114 electrons, p = 3.5 is 21.0 ± 0.7 µHa per electron below 1.5, and 4 is 1.0 ± 0.2 below 3.5. At rs 5 the rule's 1.25 is 3.5 ± 1.7 above 1.5, and p hardly matters. Refitting the strengths together with the pair, shell and backflow numbers gains far more than any single p.
+
+**Changes**
+- 2026-12-23, Claude: added the measurement above.
