@@ -80,6 +80,15 @@ The refit adds little: nearly all of the improvement comes from the factor, whic
 
 This is own sampling: 32 chains, 1,920 configurations. The two halves of the run give -0.43240(17) and -0.43195(9), so a longer run should confirm the last digits. At the verifier's settings, the first of its two runs needs about 1.1 billion amplitudes and 30 GB for the stored matrices, more than our 4 cores and 16 GB allow.
 
+**Triangular magnet with J2 = 0.125, nothing trained** (`tri_forecast.py`). The host is the projected Dirac state with fluxes pi and 0. The forecasts were written to disk before sampling, but not committed first.
+
+| Cell | Host | Forecast | Sampled at the same t | Listed |
+|---|---:|---:|---:|---:|
+| 10x10, t = 0.25 | -0.50142(19) | -0.5077(9) | -0.50865(17) | -0.510721(5) |
+| 20x20, t = 0.15 | -0.50198(12) | -0.5066(6) | -0.50722(11) | -0.507056(3) |
+
+At 400 sites the result is level with the listed value, 1.5 standard errors below it. At 100 sites it is above.
+
 **Official verifier (v1.14.3), one or two runs so far**, listed values in the table above. The samples come from `entry/fast.cpp`.
 
 | Cell | First sampler | Second sampler |
