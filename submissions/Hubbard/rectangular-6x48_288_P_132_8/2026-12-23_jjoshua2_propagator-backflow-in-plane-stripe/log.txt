@@ -1,0 +1,30 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement (own C++ sampler): energy per site, as reported in README.md ==
+E/site -0.680006 +- 0.000055   128 chains from random configurations, burn-in 220 sweeps, 256 samples per chain two sweeps apart, double precision, n 32768, seed 12
+Split R-hat 1.0009 for the energy and 1.0098 for log psi. The error bar comes from the spread of the chain means.
+
+== op_verify.py logpsi-check (verifier v1.14.3, commit 83528b6) ==
+Command: op_verify.py logpsi-check --instance-file rectangular-6x48_288_P_132_8.json --state python:research/hubbard-backflow/entry/6x48_132/host_state.py:build --params state.npz --configs configs.npz
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.842170943040401e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== op_verify.py logpsi-check (verifier v1.11) ==
+Command: op_verify.py logpsi-check --instance-file rectangular-6x48_288_P_132_8.json --state python:research/hubbard-backflow/entry/6x48_132/host_state.py:build --params state.npz --configs configs.npz
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.842170943040401e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python"
+}
+
+The configurations and their log psi in configs.npz come from the training engine (research/hubbard-backflow/entry/configs.py).
+State and checkpoint: research/hubbard-backflow/entry/6x48_132/ at commit 4338921c537db4a3e4ce54310dcebb80a80e1e99; sha256 of state.npz 6bc10ae335d8bc20457fca92b734e73cd03f94610ef70974e73cc7e40dfc822d.
+The verifier's score has not been run on this state for this entry.
