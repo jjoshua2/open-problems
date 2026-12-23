@@ -27,3 +27,5 @@ $$
 **Reading a failure:** a large negative Geweke $z$ means the energy was still **rising** after the burn-in: the reported mean is too low. Our 8x48 Hubbard run has $z=-14.7$ (E-130), so its -0.6477 should be expected to move **up** in a longer run. From the size of the halves $z$ (-9.6), a rough estimate is that the second half lies about 0.005 per site above the reported mean.
 
 **In the code:** [stats.py](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/qrec_verify/stats.py#L199-L247), [limits](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/qrec_verify/stats.py#L420-L437).
+
+**Open question (2026-12-23):** the Q-08 task reports that the verifier's warm-up is skipped with the NetKet version it uses, so early samples count toward the energy. If that holds, a failed gate can come from the sampler and not from the state. Not rechecked here.
