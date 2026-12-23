@@ -1,0 +1,18 @@
+{
+ "8x8-0.5": {
+  "packed": "8x8_0.5",
+  "asset": "J1J2-square_64_O_0.5-D1000.h5",
+  "sha256": "3f0178a247f2144ab75b7b70b492a3852ca4aec335e968d871a3ee2c1dd4fb0a",
+  "url": "https://github.com/jjoshua2/open-problems/releases/download/j1j2-su2-dmrg/J1J2-square_64_O_0.5-D1000.h5",
+  "branch": "submit-j1j2-64-O-0.5-su2-dmrg",
+  "metadata": "submissions/J1J2/square_64_O_0.5/2026-12-23_jjoshua2_su2-dmrg/metadata.yaml"
+ },
+ "8x8-0.8": {
+  "packed": "8x8_0.8",
+  "asset": "J1J2-square_64_O_0.8-D1000.h5",
+  "sha256": "bdf292c1ecd2eff61722c4473ec4f06c8924ac8ce3aa6db6bcd5099ed83f5c41",
+  "url": "https://github.com/jjoshua2/open-problems/releases/download/j1j2-su2-dmrg/J1J2-square_64_O_0.8-D1000.h5",
+  "branch": "submit-j1j2-64-O-0.8-su2-dmrg",
+  "metadata": "submissions/J1J2/square_64_O_0.8/2026-12-23_jjoshua2_su2-dmrg/metadata.yaml"
+ }
+}
