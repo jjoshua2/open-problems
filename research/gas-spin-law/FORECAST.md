@@ -12,3 +12,19 @@ Forecast for 74 electrons, rs 30:
 2. The worse state in the same cell (transfer-spin3, -31800) misses by more than the better one, over all shells.
 If 2 fails, the misses at rs 5 and 50 are not simply poor states and the rule is not a target for them.
 Wed Dec 23 20:27:00 UTC 2026
+
+# Outcome of the first forecast
+
+Part 1 failed. Peak 1.262 +- .026 against 1.432 +- .015 from the rule (12 percent, limit was 5), rms miss .080 (limit .06).
+The miss grows smoothly with rs in all cells, so free exchange is too strong at low density. Part 2 is still to be measured.
+
+# Second forecast, written before looking at the spins of these cells
+
+New rule: spins at fixed positions follow |D_up D_down|^(2 alpha), alpha = 0.892 - 0.082 ln(rs).
+Fitted by swap likelihood on eight cells (58/1, 26/5, 26,42,58/20, 74/30, 26,42/50). 58/5 and 58/50 were left out of the fit after
+seeing that they are not pure singlets (<S^2> = 3.6 +- .7 and 4.7 +- .8); with them the fit is 0.885 - 0.087 ln(rs) and chi2 rises from 7.3/6 to 30.6/8.
+
+Forecast of alpha, allowed miss .04 (twice the scatter in the fit):
+42/5 0.760, 26/10 0.703, 58/10 0.703, 26/30 0.613, 42/30 0.613.
+Control: the constant 0.669 (best single value of the fitted cells) must do worse in total.
+Wed Dec 23 20:36:23 UTC 2026
