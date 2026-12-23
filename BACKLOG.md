@@ -96,7 +96,7 @@ Source: [HUBBARD.md](HUBBARD.md); [#30's code and checkpoint](https://github.com
 
 [Liu and Zhang (2026)](https://arxiv.org/abs/2612.11302) replace the interaction with a local field read off the configuration. At 1/8 holes this beats Jastrow-backflow by 0.0026 (6x16) and 0.0021 (16x16) with the onsite field alone, and by 0.0055 and 0.0049 with a small network, using under 1,800 parameters. No entry uses it, and the paper names no public code. One group, one preprint, nothing at 1/12 holes.
 
-**Next step:** Reproduce -0.7512 on 6x16 with the onsite field before touching 8x48. Start from an unpaired stripe, which was lowest in the paper. Claim it after Q-10, whose sampler it can share.
+**Next step:** Reproduce -0.7512 on 6x16 with the onsite field before touching 8x48. Start from an unpaired stripe, which was lowest in the paper. Claim it after Q-10 and Q-12, whose sampler it can share. On CPU, use the onsite field only.
 
 Source: [HUBBARD.md](HUBBARD.md); paper Tables SIII and SIV
 
@@ -109,6 +109,8 @@ The values to beat are -0.7483 and -0.7482, from 2022 Jastrow-backflow states. T
 Source: [HUBBARD.md](HUBBARD.md); [Marino, Becca and Tocchio, Table 1](https://arxiv.org/abs/2111.04623)
 
 ### Q-13: Start 8x24 and 8x32 Hubbard from public weights
+
+**Parked on 2026-12-23: it needs a GPU, and M keeps the GPU for other work.**
 
 The values to beat are -0.7546 and -0.7547 at 1/8 holes. Public convolutional states reach -0.7569 to -0.7577 on 16x16 without symmetry sums, and the network part doesn't depend on lattice size. [#36](https://github.com/quantum-many-body-leaderboard/open-problems/pull/36) used this route on 8x8.
 

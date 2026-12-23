@@ -37,21 +37,23 @@ The leaderboard scores an entry twice, with at most [4 GPU-hours per measurement
 
 The estimates scale the number of amplitude evaluations and the cost of each with cell size. A better kernel would lower them.
 
+**All of this work runs on CPU.** M keeps the GPU for other work (2026-12-23). The leaderboard's 4-hour limit per measurement still applies to anything we enter.
+
 ## Ranked for 8x48
 
 | Rank | Idea | Published gain, and where | Tried here? | Expected on 8x48 (our estimate) | Compute | Fits |
 |---:|---|---|---|---|---|---|
-| 1 | **Backflow and freed orbitals on the stripe state** (Q-10). Each orbital mixes in its neighbours' orbitals when doublons and holons sit next to each other. | Same filling, 6x48: -0.6727 to -0.6730, against our -0.6477 without backflow on 8x48 | No | -0.672 to -0.674, a gain of about 0.025 | #30 used 0.8 h on a small T4 to train | Training on either machine, scoring on the 5090 |
-| 2 | **Propagator backflow** (Q-11). The interaction is replaced by a local field read off the configuration, so the orbitals are propagated through that field. One determinant, under 1,800 parameters. | 1/8 holes, below Jastrow-backflow by 0.0026 (6x16) and 0.0021 (16x16) with only the onsite field, and by 0.0055 and 0.0049 with a small shared network | No, and no entry uses it | A further 0.002 to 0.005 | Similar to rank 1 with the onsite field, several times more with the network | 5090 |
-| 3 | **Sum over spin orders and stripe positions, then a linear refit** (N-04). | 6x16, 1/8 holes: -0.75781 ([#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118)), 0.0037 below the best propagator state. The parts aren't separated. On 16x16 an 8-fold symmetry sum gained 0.0011 to 0.0029 | No | 0.001 to 0.003 | Each extra copy multiplies scoring time, so two copies at most | 5090 |
-| 4 | **One Lanczos step** (O-39, N-05). | 0.0008 on 6x48 at 1/6 holes on a state like rank 1; 0.0024 on 4x16; 0.0039 to 0.0046 on 8-wide cells, from a weaker start | On t-J and tiny Hubbard clusters | 0.001 to 0.003 | Over the scoring limit unless the kernel is about 1.5 times faster | 5090 |
+| 1 | **Backflow and freed orbitals on the stripe state** (Q-10). Each orbital mixes in its neighbours' orbitals when doublons and holons sit next to each other. | Same filling, 6x48: -0.6727 to -0.6730, against our -0.6477 without backflow on 8x48 | No | -0.672 to -0.674, a gain of about 0.025 | Measured on 4 CPU cores: about 180 samples a second for 8x48, own sampler | CPU |
+| 2 | **Propagator backflow** (Q-11). The interaction is replaced by a local field read off the configuration, so the orbitals are propagated through that field. One determinant, under 1,800 parameters. | 1/8 holes, below Jastrow-backflow by 0.0026 (6x16) and 0.0021 (16x16) with only the onsite field, and by 0.0055 and 0.0049 with a small shared network | No, and no entry uses it | A further 0.002 to 0.005 | Similar to rank 1 with the onsite field, several times more with the network | CPU with the onsite field only |
+| 3 | **Sum over spin orders and stripe positions, then a linear refit** (N-04). | 6x16, 1/8 holes: -0.75781 ([#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118)), 0.0037 below the best propagator state. The parts aren't separated. On 16x16 an 8-fold symmetry sum gained 0.0011 to 0.0029 | No | 0.001 to 0.003 | Each extra copy multiplies scoring time, so two copies at most | CPU, after rank 1 |
+| 4 | **One Lanczos step** (O-39, N-05). | 0.0008 on 6x48 at 1/6 holes on a state like rank 1; 0.0024 on 4x16; 0.0039 to 0.0046 on 8-wide cells, from a weaker start | On t-J and tiny Hubbard clusters | 0.001 to 0.003 | Over the scoring limit unless the kernel is about 1.5 times faster | CPU, after rank 1 |
 | 5 | **Single-layer convolutional backflow (SCALE)** | 16x16: -0.7529, no better than propagator backflow's -0.7537 | No | Same as rank 2 at best | 20,000 to 50,000 steps | Poor value |
-| 6 | **Large networks started from public weights** | 16x16: -0.7569 to -0.7589 without symmetry sums, up to 0.010 below Jastrow-backflow | No | Largest gain on paper | Scoring about twice over the limit; training probably days to weeks on one 5090 | Not yet |
+| 6 | **Large networks started from public weights** | 16x16: -0.7569 to -0.7589 without symmetry sums, up to 0.010 below Jastrow-backflow | No | Largest gain on paper | Scoring about twice over the limit; training needs a GPU for days to weeks | Parked |
 
 ## Other Hubbard cells worth more per hour
 
 - **6x32 and 6x64 at 1/8 holes (Q-12).** The values to beat, -0.7483 and -0.7482, are 2022 Jastrow-backflow states. On 6x16 the same family gave -0.7486 and has since been beaten by 0.0055 and 0.0092. We found no open entry on either cell. The code from ranks 1 and 2 covers both.
-- **8x24 and 8x32 at 1/8 holes (Q-13).** The values to beat are -0.7546 and -0.7547. Public states of the same kind reach -0.7569 to -0.7577 on 16x16 without symmetry sums. #36 shows the route: it started from public 16x16 weights and beat the 8x8 value after 588 steps. Our scoring estimate is about 2 h for 8x24 and 4 h for 8x32.
+- **8x24 and 8x32 at 1/8 holes (Q-13). Parked: needs a GPU.** The values to beat are -0.7546 and -0.7547. Public states of the same kind reach -0.7569 to -0.7577 on 16x16 without symmetry sums. #36 shows the route: it started from public 16x16 weights and beat the 8x8 value after 588 steps. Our scoring estimate is about 2 h for 8x24 and 4 h for 8x32.
 - **19 more 6-wide cells at U = 12 with t'** also hold 2022 Jastrow-backflow values, with no open entry. They come after Q-12.
 - **4x16 cylinders at U = 2 (N-06)** are the one small-CPU idea, and a long shot. The DMRG values there have large leftover variance (0.12 to 0.31).
 
