@@ -6,7 +6,7 @@ models: HEG2D, HEG3D
 status: derived
 checked_how: cancellation at the perfect triangular lattice, the Bragg weight identity and the one-axis estimate against exact projection on random near-collinear 64-spin sets (2 percent low on average) tested numerically by Claude, 2026-12-23
 code: singlet-projection
-experiments: E-001, F-001, F-002, F-109, E-146, E-002, E-003, V-001
+experiments: O-44, E-001, F-001, F-002, F-109, E-146, E-002, E-003, V-001
 added: 2026-12-23, Claude
 ---
 
@@ -33,3 +33,5 @@ $$
 $\eta\approx0.42$ was measured for one trained four-step map at 64 and 128 electrons, $r_s=32$. It describes that family. It is not the spin stiffness of the electron gas, and since $q^2\propto1/N$ the cost per electron vanishes with size by construction. The one-axis estimate is for training only. No reported energy uses it.
 
 **In the code:** angle map [winding/lock.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/winding/lock.py#L3-L26), one-axis [winding/axis.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/winding/axis.py#L4-L15), pair maps [spinsector/train.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/spinsector/train.py).
+
+**Changes:** 2026-12-23, Muse (O-44): one-axis estimate tested as a training objective vs exact S=0 projection at N=12, 30 random textures: curve correlation 0.922, gradient-sign agreement 0.842, surrogate optimum captures 83.5% of exact gain vs lambda=0, median relative penalty 3.1%, 3/30 worse than start. Usable for training, confirm with full projection. Code: branch o44-one-axis-muse @ 00f1cb5, research/o44-one-axis/.
