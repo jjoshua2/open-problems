@@ -2,7 +2,7 @@
 import argparse, os, time, json, numpy as np, scipy.linalg as sl, hubbf as H, pbf, start
 ap = argparse.ArgumentParser(); A = ap.add_argument
 A("--out", required=True); A("--init", default="start"); A("--lx", type=int, default=6); A("--ly", type=int, default=16); A("--nup", type=int, default=42); A("--lam", type=int, default=8); A("--ref", type=int, default=126); A("--mf")
-A("--tau", type=float, default=0.4); A("--u", type=float, default=1.3); A("--g", type=float, default=0.3); A("--rh", type=int, default=2); A("--rb", type=int, default=3); A("--freeze", default=""); A("--tieB", default="uniform"); A("--gate", type=int, default=0); A("--tieH", default="uniform"); A("--tieT", default="uniform"); A("--tieJ", default="uniform"); A("--orbr", type=int, default=6)
+A("--tau", type=float, default=0.4); A("--u", type=float, default=1.3); A("--g", type=float, default=0.3); A("--rh", type=int, default=2); A("--rb", type=int, default=3); A("--freeze", default=""); A("--tieB", default="uniform"); A("--gate", type=int, default=0); A("--mix", type=int, default=0); A("--tieH", default="uniform"); A("--tieT", default="uniform"); A("--tieJ", default="uniform"); A("--orbr", type=int, default=6)
 A("--chains", type=int, default=128); A("--per", type=int, default=8); A("--thin", type=int, default=2); A("--burn", type=int, default=100); A("--steps", type=int, default=50); A("--lr", type=float, default=0.05); A("--shift", type=float, default=1e-2); A("--eps", type=float, default=1e-3); A("--mu", type=float, default=0.0); A("--maxd", type=float, default=0.3)
 A("--seed", type=int, default=1); A("--save_min", type=float, default=5); A("--ema", type=float, default=0.9); A("--eval", type=int, default=0); a = ap.parse_args()
 ck = a.out + ".npz"; log = open(a.out + ".log", "a")
@@ -11,7 +11,7 @@ d = {}; fresh = not os.path.exists(ck)
 if not fresh: st, d = pbf.load(ck)
 elif a.init != "start": st, d = pbf.load(a.init)
 else:
-    lat = H.Lattice(a.lx, a.ly); old, Z0, c0, w0, u0 = start.published(a.ref); ww = start.pair_by_distance(lat, w0, old); np.fill_diagonal(ww, -a.g); st, gap = pbf.start(a.lx, a.ly, a.nup, a.lam, eval(a.mf) if a.mf else start.FIT[a.ref], a.tau, a.u, ww, start.pair_by_distance(lat, u0, old), a.rh, a.rb); say("gaps", gap)
+    lat = H.Lattice(a.lx, a.ly); old, Z0, c0, w0, u0 = start.published(a.ref); ww = start.pair_by_distance(lat, w0, old); np.fill_diagonal(ww, -a.g); st, gap = pbf.start(a.lx, a.ly, a.nup, a.lam, eval(a.mf) if a.mf else start.FIT[a.ref], a.tau, a.u, ww, start.pair_by_distance(lat, u0, old), a.rh, a.rb, mix=a.mix); say("gaps", gap)
 geo = st.geo; L = geo.L; nc = a.chains; cls, sc = pbf.tie(geo, freeze=tuple(filter(None, a.freeze.split(","))), gate=bool(a.gate), tieB=a.tieB, tieH=a.tieH, tieT=a.tieT, tieJ=a.tieJ, orbr=a.orbr); P = cls["n"]
 if not fresh and "x" in d and len(d["x"]) == nc: x, rng, it = d["x"], d["rng"], int(d["it"])
 else:
