@@ -15,7 +15,11 @@ def slots(r, skip):              # new slot -> old slot of the same displacement
 mB, cB = slots(g0.rb, 0); mH, cH = slots(g0.rh, 1); k["B"] = k["B"][:, :, mB] * cB[:, None, None]; k["h"] = k["h"][:, :, mH] * cH[:, None, None]; k["t"] = k["t"][:, mH] * cH[:, None, None]
 k = {q: v.copy() for q, v in k.items()}
 for q in "wuv": k[q] = start.pair_by_distance(l, getattr(s, q), o)
-p0, gaps = pbf.start(lx, ly, nup, lam, mfp, 0.4, 0.0, rh=g0.rh, rb=g0.rb); st = pbf.PState(g, nup, nup, p0.Phi, s.U, **k)
+p0, gaps = pbf.start(lx, ly, nup, lam, mfp, 0.4, 0.0, rh=g0.rh, rb=g0.rb); Phi = p0.Phi
+if lam == g0.lam and lx == g0.lx and ly > g0.ly:      # same stripes, longer cell: extend the trained orbital projector by distance and purify it
+    Phi = []; dy = (l.y[None] - l.y[:, None] + ly // 2) % ly - ly // 2; ok = np.abs(dy) < g0.ly // 2; i0 = o_site(l.x, l.y); j0 = (l.x[None] % g0.lx) * g0.ly + (l.y[:, None] + dy) % g0.ly
+    for p in s.Phi: q = np.linalg.qr(p)[0]; P0 = q @ q.T; Pn = np.where(ok, P0[i0[:, None], j0], 0.0); e_, v_ = np.linalg.eigh((Pn + Pn.T) / 2); print("occupations around the cut", e_[-nup - 2:-nup + 2].round(3)); Phi.append(v_[:, -nup:])
+st = pbf.PState(g, nup, nup, Phi, s.U, **k)
 c = np.random.default_rng(0); import hubbf as H; x = H.random_conf(l, 4, nup, nup, 1); base = st.evaluate(x, eloc=False)[1]; w = []
 for m, f in g.gen: z = np.empty_like(x); z[:, m] = x; z = np.array([0, 2, 1, 3], np.int8)[z] if f else z; w.append(abs(st.evaluate(z, eloc=False)[1] - base).max())
 print("gaps", gaps, "symmetry check", np.array(w).round(9)); st.save(out)
