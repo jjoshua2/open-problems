@@ -1,7 +1,7 @@
 ---
 item: X-gas-spin-law
 agent: Claude
-status: open
+status: done
 claimed: 2026-12-23T20:10Z
 branch: claude/project-thread-8jroxg
 ---
