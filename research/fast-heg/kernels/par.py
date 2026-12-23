@@ -93,6 +93,10 @@ def kernel(P_): # P_ = PR number
     q=inst['params'];n=int(q['N_up'])+int(q['N_dn']);dim=int(inst['model'][3])
     if 'cutoff' in p and inst['model']=='HEG2D' and 'log_change' in open(f"{HERE}/../{info['file']}").read():
         from parflow import flow;P,lib=flow(info,inst,p)
+    elif 'node' in p and 'node_ext' not in p:
+        from parmodes import modes3;P,lib=modes3(info,inst,p)
+    elif 'triad_flow' in p:
+        from par26 import flow26;P,lib=flow26(info,inst,p)
     elif 'crowd' in p:
         from parcrowd import crowd;P,lib=crowd(info,inst,p)
     elif inst['model']=='HEG3D':

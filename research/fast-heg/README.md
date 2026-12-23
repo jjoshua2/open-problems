@@ -23,6 +23,8 @@ Every run also checks itself: the verifier's repeat gate compares the kernel's l
 | `kernels/sjb2d.cpp` | 2D square cell, patunz-type states: three-body, bispectrum, angular and periodic-field layers, capped displacement, neural Jastrow and backflow, three-wave Jastrow, path layer, singlet pairing |
 | `kernels/flow2d.cpp` | 2D square cell with the outer Gaussian flow (inverse of 8 Euler steps, one or two layers); the inverse steps are solved to 1e-14 with secant information carried from step to step |
 | `kernels/crowd2d.cpp` | 2D square cell with four gated short-range blocks, vector fields, charge structure factor and crowding (#95, #141) |
+| `kernels/flow26.cpp` | #15: 26 electrons at rs 50 with five nested inverse flows, triads and small networks |
+| `kernels/modes3d.cpp` | #52: 3D cube with 14 electrons, one pairing determinant with orbital modes |
 | `kernels/sjb3d.cpp` | 3D sc, fcc and bcc cells: plane-wave or Gaussian-site determinants, solid-harmonic three-body terms |
 
 `kernels/hv.hpp` holds the forward-Laplacian building blocks. `par*.py` fill a kernel's parameters from the entry's own weights.
@@ -42,6 +44,7 @@ The paths at the top of the scripts are those of the machine they were written o
 
 - It is our own run, not the official measurement.
 - For the outer-flow states the entry's JAX function is too slow for the gates, so those gates ask the kernel. The repeat gate still compares it with the entry in every block, and one sample's kinetic energy is checked against finite differences of the entry's own log psi.
-- Not covered: #15, #42 and #52, and the 3D 14-electron states.
+- The compression gate asks for log|psi| of thousands of squeezed configurations. The kernel answers, and the entry's own function is asked for every 16th; any difference above 1e-7 sends the whole call to the entry. `compression_kernel` in the scorecard holds the counts.
+- Not covered: #42 and the 3D 14-electron states at rs 40 to 90.
 
 Prepared by an AI system (Claude), not checked by a person.

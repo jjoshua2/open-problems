@@ -1,8 +1,8 @@
 """The official verifier's `score` with the C++ kernel in the two inner loops, everything else unmodified.
 vfast.py PR score ... = op_verify.py score ... for the entry of pull request PR. Same random numbers, so the same chain as the
 official run of that seed. What the kernel replaces: log|psi| in the Metropolis moves and the kinetic energy of the recorded
-samples. What stays the entry's own JAX function: the repeat check of every block (so it compares kernel and entry), all
-physics gates, and a check of the kernel's kinetic energy against the verifier's on recorded samples, stored in the card."""
+samples. What stays the entry's own JAX function: the repeat check of every block (so it compares kernel and entry), the
+physics gates (one sixteenth of the compression gate, the kernel for the rest), and a check of the kernel's kinetic energy against the verifier's on recorded samples, stored in the card."""
 import os, sys, json
 PR = sys.argv.pop(1)
 os.environ['QMBL_ISOLATE'] = '0'
@@ -76,10 +76,36 @@ def _fast(model):
         @staticmethod
         def apply(v, x): return jax.pure_callback(lambda y: K.logpsi(np.asarray(y)), (jax.ShapeDtypeStruct((x.shape[0],), jnp.float64),) * 2, x)
     return M
+def _timed(mod, name):
+    f = getattr(mod, name)
+    def g(*a, **k):
+        t = time.time(); r = f(*a, **k); print(f'[time] {name} {time.time() - t:.0f} s', flush=True); return r
+    setattr(mod, name, g)
+import time
+# The compression gate asks for log|psi| of about 10^5 squeezed configurations. The kernel answers, and the entry's own function is
+# asked for every 16th of them; any difference above 1e-7 sends the whole call to the entry.
+_cg, CG = CT.compression_gate, dict(n=0, checked=0, max_diff=0., sent_back=0)
+def compression_gate(lp, x, n, dim, **kw):
+    def h(z):
+        z = np.asarray(z); a = K.logpsi(z)[1]; i = np.arange(0, len(z), 16); b = np.real(np.asarray(lp(z[i])))
+        with np.errstate(invalid='ignore'): d = np.where(a[i] == b, 0., np.abs(a[i] - b))
+        CG['n'] += len(z); CG['checked'] += len(i)
+        if not np.all(d < 1e-7): CG['sent_back'] += len(z); return lp(z)
+        CG['max_diff'] = max(CG['max_diff'], float(d.max())); return a
+    return _cg(lp if KG else h, x, n, dim, **kw)
+CT.compression_gate = compression_gate
+for _n in ('hamiltonian_gate', 'continuity_gates', 'compression_gate', 'state_gates', 'collect'): _timed(CT, _n)
+_timed(MO, 'kinetic_paths')
+_lpe, _memo = CT.local_energy_parts_fn, {}
+def local_energy_parts_fn(model, variables, cell, ewald, method='fwdlap'):   # one function object per method, so that it is compiled once
+    if method not in _memo: _memo[method] = _lpe(model, variables, cell, ewald, method)
+    return _memo[method]
+CT.local_energy_parts_fn = local_energy_parts_fn
 ev = CT.evaluate
 def evaluate(inst, model, variables, **k):
     c = k.get('chunk', 64)
     card = ev(inst, model, variables, **k)
+    if not KG: card['compression_kernel'] = CG
     if KEPT and KG:
         x, t = KEPT[-1]; nc = len(x); h = 1.5e-3 * inst['params']['rs']; f = jax.jit(CT.logpsi_fn(model, variables)); B = 8
         X = np.concatenate([x[None]] + [x[None] + s * h * np.eye(nc) for s in (-2, -1, 1, 2)]); X = np.concatenate([X, np.repeat(X[:1], -len(X) % B, 0)])
@@ -87,10 +113,10 @@ def evaluate(inst, model, variables, **k):
         tv = -.5 * np.sum((-a + 16 * b - 30 * l[0] + 16 * c2 - d) / 12 / h ** 2 + ((a - 8 * b + 8 * c2 - d) / 12 / h) ** 2)
         card['kernel_check'] = {'samples': 1, 'finite_difference_of_entry': float(tv), 'kernel': float(t), 'rel_diff_kinetic': float(abs(tv / t - 1))}
     elif KEPT:
-        cell = CT.cell_from_instance(inst); from qrec_verify.molecule import kinetic_parts_batched
+        cell = CT.cell_from_instance(inst)
         pick = KEPT[::max(1, len(KEPT) // 32)][:32]; x = np.stack([a for a, _ in pick]); t = np.array([b for _, b in pick])
-        g = min(c, 4); f = jax.jit(kinetic_parts_batched(CT.logpsi_fn(model, variables), cell.n * cell.dim, KM)); m = len(x) // g * g
-        tv = np.concatenate([np.asarray(f(x[i:i + g])[0]).real for i in range(0, m, g)])
+        g = min(c, 64, len(x)); f = jax.jit(CT.local_energy_parts_fn(model, variables, cell, CT.Ewald.build(cell.A), KM)); m = len(x) // g * g   # the function kinetic_paths compiled
+        tv = np.concatenate([np.asarray(f(jnp.asarray(x[i:i + g]))[1]).real for i in range(0, m, g)])
         r = float(np.max(np.abs(tv - t[:m]) / np.maximum(1, np.abs(tv)))) if m else None
         card['kernel_check'] = {'samples': m, 'max_rel_diff_kinetic': r}
         assert r is None or r < 1e-6, r
