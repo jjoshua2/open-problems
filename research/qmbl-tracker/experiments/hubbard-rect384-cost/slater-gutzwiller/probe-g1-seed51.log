@@ -1,3 +1,0 @@
-WARNING:2026-12-19 16:16:52,185:jax._src.xla_bridge:852: An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
-[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 8192 samples; cap 1.0 h; seed 51
-[score] burn-in 256/256 sweeps per chain, 0.1 min
