@@ -35,7 +35,7 @@ So a short verifier run will fail this gate even though the full one should not.
 ## What was not done
 
 - **A full verifier measurement.** It needs a GPU.
-- **Memory needs care.** The verifier's default batch of 64 is likely too large for one card. A batch of 8 already asked for one 23 GB block on the CPU here and ran out of memory. Use the verifier's `--chunk-size` option.
+- **GPU memory was not tested.** The verifier's continuity gate evaluates 4,096 configurations at once, which needs a 23 GB block for this state. That ran out of memory on the 15 GB machine used here, so the reduced run splits it into batches. `--chunk-size` limits only the local-energy batches.
 - **The gain over other 114-electron states was not re-measured.**
 
 ## Files
