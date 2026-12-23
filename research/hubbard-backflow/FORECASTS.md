@@ -19,3 +19,25 @@
 | 16 | -2.746 | -2.267 | 0.0703 |
 
 Success: every entry within 15%, and closer than leaving the U = 8 value unchanged. Test data: `a16_U12_trained.npz` and `a16_U16_trained.npz` of the thread "Test Hubbard state at other couplings". The U = 12 file appeared in the shared folder while this was being written; it was not opened, and nothing about its tables was known, before this file was committed.
+
+**Outcome of F1 at U = 12 (opened after commit d61fe5e): failed.** g went up, not down: 0.2170 against a forecast of 0.0937. Opposite - empty stayed at -2.047 (forecast -2.458). Double - same went to -1.911 (forecast -1.979, within 4%). The kappa / U reasoning is wrong for the learned gate.
+
+## F2. Relief per open neighbour at U = 16
+
+After the fact, the two values of g fit a line through zero: 0.1406 / 8 = 0.0176 and 0.2170 / 12 = 0.0181. Forecast for `a16_U16_trained.npz` (not in the shared folder when this was written): g = 0.285, success within 15%. Unchanged from U = 12 would be 0.217.
+
+## F3. The spin profile from the charge profile, one number
+
+A site's moment follows the average moment of its four neighbours, as in a classical magnet diluted by the holes (`molecular.py`):
+
+    2 M_i / (n_i - 2 D_i) = tanh( K n_i <M>_nn ),      M = 0 at the wall by symmetry
+
+n_i is the density, D_i the double occupancy, <M>_nn the mean staggered moment of the four neighbours. **K = 3.316 fitted on 6x16 and 6x32, U = 8, 1/8 holes**, rms 1.7% of the mean moment. Without the factor n_i the best fit is 9.4%.
+
+**Forecast:** with the same K and the measured n_i and D_i, the rule gives M_i within 10% rms on states not used in the fit, with no refit:
+- a) U = 12, 6x16, 1/8 holes (`a16_U12_trained.npz`; its tables were opened for F1, its order was not measured),
+- b) 1/12 holes, 6x24, charge period 12 (to be trained here),
+- c) 1/6 holes, 6x12, charge period 6 (to be trained here),
+- d) 1/8 holes, 6x16, charge period 4 (in training).
+
+Null model: the U = 8, period-8 profile as a sine of the new period with the same amplitude. The rule has to beat it.
