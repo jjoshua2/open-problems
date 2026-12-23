@@ -10,8 +10,8 @@ lib.parts.argtypes = [D, P, P, P, I, I, I, P, P, P, P]; lib.parts.restype = None
 lib.values.argtypes = [D, P, P, P, I, I, I, P, P]; lib.values.restype = None
 lib.vmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, I, I, I, D, P, P, P, P]; lib.vmc.restype = None
 lib.dmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, D, D, I, I, P, P]; lib.dmc.restype = None
-lib.dvmc.argtypes = [D, P, P, P, I, I, P, I, ct.c_long, I, I, I, D, P, P, P]; lib.dvmc.restype = None
-lib.denergy.argtypes = [D, P, P, P, I, I, P, I, P, I, D, P]; lib.denergy.restype = None
+lib.dvmc.argtypes = [D, P, P, P, P, P, P, I, I, P, I, ct.c_long, I, I, I, D, P, P, P]; lib.dvmc.restype = None
+lib.denergy.argtypes = [D, P, P, P, P, P, P, I, I, P, I, P, I, D, P]; lib.denergy.restype = None
 lib.clocks.argtypes = [D, P, P, P, I, I, P, I, P, I, D, P, P, P]; lib.clocks.restype = None
 L = np.sqrt(N * np.pi)
 PARENT = os.environ.get("PARENT26", "/home/user/hpf/research/heg-periodic-fields")
@@ -48,12 +48,13 @@ class State:
         lib.vmc(self.rs, self.b.ctypes.data, self.f.ctypes.data, self.c.ctypes.data, 64, self.kind, m, seed, burn, count, thin, step, x.ctypes.data, xs.ctypes.data, os_.ctypes.data, a.ctypes.data)
         return xs, os_, a
 
-def dvmc(s, tw, x, seed, burn, count, thin, step=.13):
+def _ref(r): return r.b.ctypes.data, r.f.ctypes.data, r.c.ctypes.data
+def dvmc(s, tw, x, seed, burn, count, thin, step=.13, ref=None):
     x = f8(x).reshape(-1, H).copy(); m = len(x); xs = np.empty((m, count, H)); a = np.empty(m); tw = f8(tw)
-    lib.dvmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, tw.ctypes.data, m, seed, burn, count, thin, step, x.ctypes.data, xs.ctypes.data, a.ctypes.data); return xs, a
-def denergy(s, tw, x, h=1e-3, nd=0):
+    lib.dvmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, m, seed, burn, count, thin, step, x.ctypes.data, xs.ctypes.data, a.ctypes.data); return xs, a
+def denergy(s, tw, x, h=1e-3, nd=0, ref=None):
     x = f8(x); sh = x.shape[:-1]; x = x.reshape(-1, H); o = np.empty((len(x), 5)); tw = f8(tw)
-    lib.denergy(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, tw.ctypes.data, len(x), x.ctypes.data, nd, h, o.ctypes.data); return o.reshape(*sh, 5)
+    lib.denergy(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, len(x), x.ctypes.data, nd, h, o.ctypes.data); return o.reshape(*sh, 5)
 def clocks(s, tw, x, h=1e-4, nd=0):
     x = f8(x).reshape(-1, H); tw = f8(tw); n = int(tw[0]); e = np.empty(len(x)); a = np.empty((len(x), n)); da = np.empty((len(x), n, nd if 0 < nd < H else H))
     lib.clocks(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, tw.ctypes.data, len(x), x.ctypes.data, nd, h, e.ctypes.data, a.ctypes.data, da.ctypes.data); return e, a, da

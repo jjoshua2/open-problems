@@ -77,7 +77,7 @@ struct Gas {
   double rs, L, k, rc, alpha, bg;
   double f[2][2][9] = {}, p[4];     // [same/anti][u / eta][power]
   double field[41], c[64];
-  int kind, nw13;
+  int kind, nw13; bool soft; double pu[2][7], ph_[2][7], ps[4];   // smooth pair functions (c[40] = 1), see jstate.py
   vector<Wave> w;
   Gas(double r, const double *base, const double *fld, const double *node, int nc, int kd) : rs(r), kind(kd) {
     L = std::sqrt(N * pi); k = 2 * pi / L; rc = L / 2; alpha = 3.2 / L;
@@ -85,6 +85,7 @@ struct Gas {
       int l = j + (!e && j > 0); f[s][e][l] = base[(e * 2 + s) * 8 + j] * std::pow(r, l + 3);
     }
     for (int s = 0; s < 2; s++) f[s][0][1] = (3 * sq(rc) * f[s][0][0] - r / (s == 0 ? 3. : 1.)) / (rc * rc * rc);
+    soft = nc > 40 && node[40]; if (soft) { for (int q = 0; q < 7; q++) for (int s = 0; s < 2; s++) { pu[s][q] = base[36 + 2 * q + s]; ph_[s][q] = base[50 + 2 * q + s]; } std::copy(base + 64, base + 68, ps); }
     std::copy(base + 32, base + 36, p); std::copy(fld, fld + 41, field);
     std::fill(c, c + 64, 0.); std::copy(node, node + nc, c);
     bg = -N * alpha / std::sqrt(pi) - double(N) * N * std::sqrt(pi) / alpha / (L * L);
@@ -162,7 +163,12 @@ struct Gas {
       int b = (i < U) != (j < U);
       double dx = x[2 * i] - x[2 * j], dy = x[2 * i + 1] - x[2 * j + 1];
       double ex = dx - L * std::nearbyint(dx / L), ey = dy - L * std::nearbyint(dy / L), r2 = ex * ex + ey * ey;
-      if (r2 < rc * rc) {
+      if (soft) {
+        double r = std::sqrt(r2), e = std::exp(-r2), g = b ? rs : rs / 3; P2 R{r, ex / r, ey / r, 1 / r}; put(J, i, j, g, fn(R, r * e, e * (1 - 2 * r2), e * r * (4 * r2 - 6)));
+        static const double pw[7] = {.34, .48, .68, .95, 1.35, 1.9, 2.7}; P2 s[2], t = periodic_t(k, dx, dy, s); P2 A{0, 0, 0, 0}, B{0, 0, 0, 0};
+        for (int q = 0; q < 7; q++) { double be = -1 / sq(pw[q]), e0 = std::exp(be * t.v); P2 g = fn(t, e0, be * e0, be * be * e0); A = A + pu[b][q] * g; B = B + ph_[b][q] * g; }
+        put(J, i, j, 1, A); if (kind) for (int d = 0; d < 2; d++) { P2 h = B * s[d]; put(y[2 * i + d], i, j, 1, h); put(y[2 * j + d], i, j, -1, h); }
+      } else if (r2 < rc * rc) {
         double r = std::sqrt(r2), q = r - rc;
         P2 X{ex, 1, 0, 0}, Y{ey, 0, 1, 0}, R{r, ex / r, ey / r, 1 / r};
         for (int e = 0; e < (kind ? 2 : 1); e++) {
@@ -209,6 +215,7 @@ struct Gas {
       if (idx < 4) J += p[idx] * h;
       a += field[32 + idx] * h;
     }
+    if (soft) { int id = -1, pr = 0; for (auto &q : w) { if (q.m != pr) { pr = q.m; id++; } if (id > 3) break; T C(0.), S(0.); swave(C, S, x, q); T h = C * C; fma_(h, S, S); J += ps[id] * (h + T(-double(N))); } }
     J += cap(a);
     if (kind && nested) for (int i = 0; i < N; i++) for (int j = 0; j < i; j++) {
       int b = (i < U) != (j < U); double u1 = c[10 + b], u2 = c[12 + b]; if (!u1 && !u2) continue;
@@ -223,6 +230,12 @@ struct Gas {
   static void wave(F &C, F &S, const double *x, const Wave &q) {
     double kk = q.kx * q.kx + q.ky * q.ky;
     for (int i = 0; i < N; i++) { double t = q.kx * x[2 * i] + q.ky * x[2 * i + 1], c = std::cos(t), s = std::sin(t);
+      C.v += c; S.v += s; C.l -= kk * c; S.l -= kk * s; C.g[2 * i] -= s * q.kx; C.g[2 * i + 1] -= s * q.ky; S.g[2 * i] += c * q.kx; S.g[2 * i + 1] += c * q.ky; }
+  }
+  static void swave(double &C, double &S, const double *x, const Wave &q) { for (int i = 0; i < N; i++) { double t = q.kx * x[2 * i] + q.ky * x[2 * i + 1], g = i < U ? 1 : -1; C += g * std::cos(t); S += g * std::sin(t); } }
+  static void swave(F &C, F &S, const double *x, const Wave &q) {
+    double kk = q.kx * q.kx + q.ky * q.ky;
+    for (int i = 0; i < N; i++) { double t = q.kx * x[2 * i] + q.ky * x[2 * i + 1], g = i < U ? 1 : -1, c = g * std::cos(t), s = g * std::sin(t);
       C.v += c; S.v += s; C.l -= kk * c; S.l -= kk * s; C.g[2 * i] -= s * q.kx; C.g[2 * i + 1] -= s * q.ky; S.g[2 * i] += c * q.kx; S.g[2 * i + 1] += c * q.ky; }
   }
   static void capd(double t, double &f, double &f1, double &f2) { double q = std::pow(t / 1.5, 6), z = 1 + q; f = t * std::pow(z, -1. / 6); f1 = std::pow(z, -7. / 6); f2 = t == 0 ? 0 : -7 * q / t * std::pow(z, -13. / 6); }

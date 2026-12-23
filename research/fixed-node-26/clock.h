@@ -37,17 +37,18 @@ void clocks(double rs, const double *b, const double *f, const double *c, int nc
         for (int k = 0; k < C.n; k++) da[((long)s * C.n + k) * D + i] = std::sqrt(sc) * (u[k] - v[k]) / (2 * h); } }
   }
 }
-// direct sampling of psi'^2
-void dvmc(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *tw, int chains, long seed, int burn, int count, int thin, double step, double *x, double *xs, double *acc) {
-  Clock C(tw, rs);
+// The dressed state may keep a frozen reference phi inside the factor while the state in front is refitted: psi' = psi_theta exp(-sum t_k A[phi](x_k)).
+// b, f, c describe psi_theta; br, fr, cr the reference (the same pointers give the plain one-state form).
+void dvmc(double rs, const double *b, const double *f, const double *c, const double *br, const double *fr, const double *cr, int nc, int kind, const double *tw, int chains, long seed, int burn, int count, int thin, double step, double *x, double *xs, double *acc) {
+  Clock C(tw, rs); bool one = b == br;
 #pragma omp parallel for schedule(dynamic, 1)
   for (int ch = 0; ch < chains; ch++) {
-    Gas G(rs, b, f, c, nc, kind); std::mt19937_64 r(seed + 7919L * ch); std::normal_distribution<> nn; std::uniform_real_distribution<> un;
-    double *X = x + ch * H, y[H], o[6], g[H]; auto lp = [&](const double *q) { double s = C.chi(G, q, o, g); return o[0] + s; }; double l = lp(X); long a = 0;
+    Gas G(rs, b, f, c, nc, kind), R(rs, br, fr, cr, nc, kind); std::mt19937_64 r(seed + 7919L * ch); std::normal_distribution<> nn; std::uniform_real_distribution<> un;
+    double *X = x + ch * H, y[H], o[6], g[H], sg; auto lp = [&](const double *q) { double s = C.chi(R, q, o, g); return (one ? o[0] : G.eval<double>(q, sg)) + s; }; double l = lp(X); long a = 0;
     for (long it = -burn; it < (long)count * thin; it++) {
-      double h = step * (it % 5 == 0 ? .35 : it % 5 == 1 ? 1.8 : 1.); int one = it % 5 == 1 || it % 5 == 2 ? int(un(r) * N) : -1;
+      double h = step * (it % 5 == 0 ? .35 : it % 5 == 1 ? 1.8 : 1.); int w = it % 5 == 1 || it % 5 == 2 ? int(un(r) * N) : -1;
       for (int i = 0; i < H; i++) y[i] = X[i];
-      if (one < 0) for (int i = 0; i < H; i++) y[i] += h * nn(r); else for (int d = 0; d < 2; d++) y[2 * one + d] += 4 * h * nn(r);
+      if (w < 0) for (int i = 0; i < H; i++) y[i] += h * nn(r); else for (int d = 0; d < 2; d++) y[2 * w + d] += 4 * h * nn(r);
       double v = lp(y);
       if (std::log(un(r)) < 2 * (v - l)) { for (int i = 0; i < H; i++) X[i] = y[i] - G.L * std::nearbyint(y[i] / G.L); l = v; a += it >= 0; }
       if (it >= 0 && it % thin == thin - 1) std::copy(X, X + H, xs + ((long)ch * count + it / thin) * H);
@@ -55,15 +56,15 @@ void dvmc(double rs, const double *b, const double *f, const double *c, int nc, 
     acc[ch] = double(a) / (count * thin);
   }
 }
-// per configuration: E_L of psi, local energy of psi' (second differences of the dressing), E_L + K |grad chi|^2 (same mean over psi'^2), log psi', chi
-void denergy(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *tw, int m, const double *x, int nd, double h, double *out) {
+// per configuration: E_L of psi_theta, local energy of psi' (second differences of the factor), E_L + K |grad chi|^2 (same mean over psi'^2), log psi', chi
+void denergy(double rs, const double *b, const double *f, const double *c, const double *br, const double *fr, const double *cr, int nc, int kind, const double *tw, int m, const double *x, int nd, double h, double *out) {
   Clock C(tw, rs); const double K = C.K;
 #pragma omp parallel
-  { Gas G(rs, b, f, c, nc, kind);
+  { Gas G(rs, b, f, c, nc, kind), R(rs, br, fr, cr, nc, kind);
 #pragma omp for schedule(dynamic, 1)
     for (int s = 0; s < m; s++) {
-      const double *X = x + (long)s * H; double y[H], o[6], g[H], q[6], g2[H], sc; vector<double> Z; int nn = frame(nd, s, Z, sc); double c0 = C.chi(G, X, o, g), lap = 0, s2 = 0, cr = 0;
-      for (int i = 0; i < nn; i++) { const double *z = &Z[i * H]; double gz = 0; for (int j = 0; j < H; j++) { y[j] = X[j] + h * z[j]; gz += g[j] * z[j]; } double p = C.chi(G, y, q, g2); for (int j = 0; j < H; j++) y[j] = X[j] - h * z[j]; double n = C.chi(G, y, q, g2);
+      const double *X = x + (long)s * H; double y[H], o[6], g[H], q[6], g2[H], sc; vector<double> Z; int nn = frame(nd, s, Z, sc); double c0 = C.chi(R, X, q, g2), lap = 0, s2 = 0, cr = 0; G.full(X, o, g);
+      for (int i = 0; i < nn; i++) { const double *z = &Z[i * H]; double gz = 0; for (int j = 0; j < H; j++) { y[j] = X[j] + h * z[j]; gz += g[j] * z[j]; } double p = C.chi(R, y, q, g2); for (int j = 0; j < H; j++) y[j] = X[j] - h * z[j]; double n = C.chi(R, y, q, g2);
         double d = (p - n) / (2 * h); lap += sc * (p + n - 2 * c0) / (h * h); s2 += sc * d * d; cr += sc * d * gz; }
       double *u = out + 5 * (long)s; u[0] = o[4]; u[1] = o[4] - K * (lap + s2 + 2 * cr); u[2] = o[4] + K * s2; u[3] = o[0] + c0; u[4] = c0;
     } }
