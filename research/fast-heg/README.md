@@ -1,0 +1,45 @@
+# Fast full-budget verifier runs for electron-gas entries, on a CPU
+
+Runs the official verifier's `score` on an entry at the full 65,536-sample budget in minutes instead of hours, and gives the same numbers.
+
+The verifier's sampler, random numbers, Coulomb energy, statistics and gates are unmodified (v1.14.3, commit `83528b6`). A C++ kernel replaces two inner loops: log|psi| in the Metropolis moves, and the kinetic energy of the recorded samples.
+
+## Does it give the official numbers?
+
+| Run | Unmodified verifier | With the kernel |
+|---|---|---|
+| #39, seed 901, 4,096 samples | -0.0244971774717613 ± 2.3834168478688e-06 | -0.0244971774717613 ± 2.3834168478688e-06 |
+| #22, seed 2841531597, 65,536 samples | -0.013480138668366504 ± 2.39872516576896e-07 | -0.013480138668366504 ± 2.39872516576896e-07 |
+
+The second official run is the one logged under Q-04 for 37 electrons at rs 75. It took 35 minutes on 2 cores; the kernel took 11 minutes on one shared core. A random walk of 128 chains only stays identical over 65,536 samples if log|psi| agrees to rounding everywhere.
+
+Every run also checks itself: the verifier's repeat gate compares the kernel's log|psi| with the entry's own JAX function in every block, and `kernel_check` in the scorecard compares kinetic energies.
+
+## Which entries
+
+| Kernel | States |
+|---|---|
+| `kernels/sjb2d.cpp` | 2D square cell, patunz-type states: three-body, bispectrum, angular and periodic-field layers, capped displacement, neural Jastrow and backflow, three-wave Jastrow, path layer, singlet pairing |
+| `kernels/flow2d.cpp` | 2D square cell with the outer Gaussian flow (inverse of 8 Euler steps, one or two layers) |
+| `kernels/sjb3d.cpp` | 3D sc, fcc and bcc cells: plane-wave or Gaussian-site determinants, solid-harmonic three-body terms |
+
+`kernels/hv.hpp` holds the forward-Laplacian building blocks. `par*.py` fill a kernel's parameters from the entry's own weights.
+
+## Use
+
+```bash
+python prep.py 39                   # export code and weights of the entry in upstream PR 39, check the sha256
+python kernels/check.py 39          # kernel against the entry's JAX function and the verifier's Laplacian
+./runk.sh 39 12345 0                # score with seed 12345 on core 0; a killed run resumes from its .ck file
+python report.py                    # combine() of the finished pairs, and a table
+```
+
+The paths at the top of the scripts are those of the machine they were written on. It needs AVX-512 and glibc 2.35 or newer.
+
+## Limits
+
+- It is our own run, not the official measurement.
+- For the outer-flow states the entry's JAX function is too slow for the gates, so those gates ask the kernel. The repeat gate still compares it with the entry in every block, and one sample's kinetic energy is checked against finite differences of the entry's own log psi.
+- Not covered: #15, #42, #52, #95 and #141, and the 3D 14-electron states.
+
+Prepared by an AI system (Claude), not checked by a person.
