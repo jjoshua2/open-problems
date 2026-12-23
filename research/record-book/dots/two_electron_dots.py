@@ -1,43 +1,76 @@
-"""Two electrons in a 2D harmonic dot: exact ground-state energy, two independent ways.
-H = sum(-1/2 lap + 1/2 w^2 r^2) + 1/r12.  E = w + eps, with [-lap_r + w^2 r^2/4 + 1/r] phi = eps phi (relative motion, m=0)."""
-import mpmath as mp, numpy as np, sys
-def series_root(w,eps0,dps=50,R=None):
-    mp.mp.dps=dps; w=mp.mpf(w)
-    R=R or mp.sqrt(4*mp.mpf(dps)*mp.log(10)/w/1.3)     # e^{-w r^2/4} tiny
+"""Exact ground-state energy of two electrons in a two-dimensional harmonic dot, by two independent methods.
+
+H = sum_i (-1/2 lap_i + 1/2 w^2 r_i^2) + 1/|r_1 - r_2|, effective atomic units.
+
+The centre of mass separates and contributes w. The relative motion in the singlet ground state (angular momentum 0) obeys
+    -phi'' - phi'/r + (w^2 r^2 / 4 + 1/r) phi = eps phi,        E = w + eps.
+Method 1: power series for phi in 60-digit arithmetic. eps is the value for which phi vanishes at a radius where exp(-w r^2/4) is
+negligible. Method 2: spectral elements in double precision, a generalized eigenvalue problem with no input from method 1 or from
+the literature.
+
+Checks: w = 1 and w = 1/6 have the closed forms E = 3 and E = 2/3.
+Usage: python3 two_electron_dots.py        (needs numpy, scipy and mpmath; runs in under a minute)
+"""
+import mpmath as mp
+import numpy as np
+from numpy.polynomial.legendre import Legendre, leggauss
+from scipy.linalg import eigh
+
+DIGITS = 60
+FREQUENCIES = ['1', '0.5', '0.28', '0.25', '1/6', '0.1', '1/36', '1/64', '0.01']
+
+
+def series_energy(w, start):
+    """eps from the power series, starting from a double-precision estimate."""
+    radius = mp.sqrt(4 * mp.mpf(DIGITS) * mp.log(10) / w / mp.mpf('1.3'))
+
     def phi(eps):
-        a=[mp.mpf(1),mp.mpf(1)]; s=a[0]+a[1]*R; p=R; k=0
+        a = [mp.mpf(1), mp.mpf(1)]
+        total, power, k = a[0] + a[1] * radius, radius, 0
+        tiny = mp.mpf(10)**(-DIGITS)
         while True:
-            t=(a[k+1]-eps*a[k]+(w*w/4*a[k-2] if k>=2 else 0))/mp.mpf((k+2)**2)
-            a.append(t); p*=R; term=t*p; s+=term; k+=1
-            if k>50 and abs(term)<mp.mpf(10)**(-dps)*max(1,abs(s)) and abs(a[k]*p/R)<mp.mpf(10)**(-dps)*max(1,abs(s)): break
-            if k>20000: raise RuntimeError
-        return s
-    return mp.findroot(phi,(eps0*(1-1e-9),eps0*(1+1e-9)),solver='secant',tol=mp.mpf(10)**(-dps//2),verify=False)
-def dvr(w,n=400,scale=None):
-    """Independent check: finite-difference-free solution in a Laguerre basis (r^k e^{-a r}) by Gauss quadrature, double precision."""
-    from numpy.polynomial.legendre import leggauss
-    # B-spline-free: use Legendre spectral elements on [0,Rmax]
-    Rm=np.sqrt(4*40/w); ne=40; p=12
-    x,wt=leggauss(p+4)
-    from numpy.polynomial import legendre as L
-    # nodal basis at GLL points
-    from numpy.polynomial.legendre import Legendre
-    dP=Legendre.basis(p).deriv(); gll=np.concatenate([[-1],np.sort(dP.roots().real),[1]])
-    V=np.vander(gll,p+1,increasing=True); C=np.linalg.inv(V)
-    B=np.vander(x,p+1,increasing=True)@C
-    dV=np.zeros((len(x),p+1)); 
-    for k in range(1,p+1): dV[:,k]=k*x**(k-1)
-    D=dV@C
-    ed=np.linspace(0,1,ne+1)**1.5*Rm; n=ne*p+1; H=np.zeros((n,n)); S=np.zeros((n,n))
-    for e in range(ne):
-        h=(ed[e+1]-ed[e])/2; r=ed[e]+h*(x+1); W=wt*h; idx=slice(e*p,e*p+p+1)
-        H[idx,idx]+=(D.T*(W*r/h/h))@D+(B.T*(W*(w*w*r**3/4+1)))@B
-        S[idx,idx]+=(B.T*(W*r))@B
-    H=H[:-1,:-1]; S=S[:-1,:-1]
-    import scipy.linalg as sl
-    return sl.eigh(H,S,eigvals_only=True,subset_by_index=[0,0])[0]
-if __name__=='__main__':
-    for name,w in [('1',mp.mpf(1)),('1/6',mp.mpf(1)/6),('0.5',mp.mpf('0.5')),('0.28',mp.mpf('0.28')),('0.25',mp.mpf('0.25')),('0.1',mp.mpf('0.1')),('1/36',mp.mpf(1)/36),('1/64',mp.mpf(1)/64),('0.01',mp.mpf('0.01'))]:
-        e0=dvr(float(w)); 
-        e=series_root(w,mp.mpf(e0),dps=60)
-        print(name,'  series',mp.nstr(e+w,18),'  elements %.12f'%(e0+float(w)), flush=True)
+            a.append((a[k + 1] - eps * a[k] + (w * w / 4 * a[k - 2] if k >= 2 else 0)) / mp.mpf((k + 2)**2))
+            last = abs(a[k + 1] * power)
+            power *= radius
+            total += a[k + 2] * power
+            k += 1
+            if k > 50 and max(abs(a[k + 1] * power), last) < tiny * max(1, abs(total)):
+                return total
+            if k > 20000:
+                raise RuntimeError('the series did not converge')
+
+    return mp.findroot(phi, (start * (1 - 1e-9), start * (1 + 1e-9)), solver='secant', tol=mp.mpf(10)**(-DIGITS // 2), verify=False)
+
+
+def element_energy(w, elements=40, order=12):
+    """eps from continuous piecewise polynomials on [0, R] with Gauss quadrature."""
+    end = np.sqrt(160 / w)
+    x, weight = leggauss(order + 4)
+    nodes = np.concatenate([[-1], np.sort(Legendre.basis(order).deriv().roots().real), [1]])
+    coefficients = np.linalg.inv(np.vander(nodes, order + 1, increasing=True))
+    value = np.vander(x, order + 1, increasing=True) @ coefficients
+    powers = np.zeros((len(x), order + 1))
+    for k in range(1, order + 1):
+        powers[:, k] = k * x**(k - 1)
+    slope = powers @ coefficients
+    edges = np.linspace(0, 1, elements + 1)**1.5 * end
+    size = elements * order + 1
+    h, s = np.zeros((size, size)), np.zeros((size, size))
+    for e in range(elements):
+        half = (edges[e + 1] - edges[e]) / 2
+        r = edges[e] + half * (x + 1)
+        dr = weight * half
+        block = slice(e * order, (e + 1) * order + 1)
+        h[block, block] += (slope.T * (dr * r / half**2)) @ slope + (value.T * (dr * (w * w * r**3 / 4 + 1))) @ value
+        s[block, block] += (value.T * (dr * r)) @ value
+    return eigh(h[:-1, :-1], s[:-1, :-1], eigvals_only=True, subset_by_index=[0, 0])[0]  # phi(R) = 0
+
+
+if __name__ == '__main__':
+    mp.mp.dps = DIGITS
+    print('%-6s %-22s %-16s' % ('w', 'E, power series', 'E, elements'))
+    for name in FREQUENCIES:
+        top, _, bottom = name.partition('/')
+        w = mp.mpf(top) / mp.mpf(bottom or 1)
+        rough = element_energy(float(w))
+        print('%-6s %-22s %.12f' % (name, mp.nstr(w + series_energy(w, mp.mpf(rough)), 18), float(w) + rough))
