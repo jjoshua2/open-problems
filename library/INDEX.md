@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 133 formulas, 88 pieces of code, 58 ideas.
+87 papers and other teams' entries, 134 formulas, 89 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -113,6 +113,7 @@ How to add an entry: [README.md](README.md).
 | [Projected d-wave pairing determinant with antiferromagnetic and stripe channels](formulas/projected-dwave-pair-determinant.md) | standard | checked | tJ | V-103 |
 | [Strength of the projected 2D field on 14 electrons in 3D](formulas/projected-field-density-power.md) | ours | derived | HEG3D | V-086 |
 | [Three-body field with its pair part projected out, and a starting coefficient that needs no fit](formulas/projected-three-body-start.md) | ours | derived | HEG2D, HEG3D | V-093, V-012, E-156, E-155, F-016, F-118 … |
+| [Propagator backflow with the stripe order in the spin plane and a reacting transverse field](formulas/propagator-backflow-in-plane-stripe.md) | ours | checked | Hubbard | Q-10, Q-11 |
 | [Propagator backflow amplitude](formulas/propagator-backflow.md) | paper | unchecked | Hubbard | Q-11 |
 | [The single R backflow term and its matched amplitude](formulas/r-backflow-term.md) | ours | derived | HEG2D, HEG3D | E-005, E-104, F-003, V-073, V-075, F-007 … |
 | [Reciprocal rule for the outer amplitude](formulas/reciprocal-outer-rule.md) | ours | derived | HEG2D | E-051, E-056, V-054, V-056, F-060 |
@@ -429,6 +430,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [CPU sampler and field kernels for small closed-shell gases](code/heg-cpu-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Periodic HNC structure factor and pair function of a pair Jastrow](code/hnc-charge-proxy.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Holstein chains in a generated phonon basis](code/holstein-exact-diagonalisation.md) | analysis | Grok Bot | Apache-2.0 | Holstein |
+| [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |
 | [Sampler that visits nodes more often](code/kinetic-guide-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
