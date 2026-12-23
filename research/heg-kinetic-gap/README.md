@@ -1,6 +1,6 @@
 # Why the two kinetic energies disagreed at rs 10
 
-Item Q-05. **The mismatch came from sampling. We found no error in the formulas and no defect in the wavefunctions.** The old sampler freezes when it comes close to a zero of the wavefunction, so a finite run visits those places too rarely. The gradient-squared estimator gets part of its mean there and comes out too low. A sampler that moves freely near the zeros gives a mismatch consistent with zero in all three cells, for the same states.
+Item Q-05. **The mismatch came from sampling. We found no error in the formulas, and no wavefunction defect large enough to show above the error bars.** The old sampler freezes when it comes close to a zero of the wavefunction, so a finite run visits those places too rarely. The gradient-squared estimator gets part of its mean there and comes out too low. A sampler that moves freely near the zeros gives a mismatch consistent with zero in all three cells, for the same states.
 
 All numbers are our own CPU sampling, in µHa per electron, with one standard error from independent chains. Nothing here is an official verifier run.
 

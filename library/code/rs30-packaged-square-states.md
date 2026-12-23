@@ -22,6 +22,15 @@ added: 2026-12-23, Claude
 
 They write $\mathrm{asinh}$ as $\log(z+\sqrt{z^2+1})$, because the export check of the verifier needs it (PR 95 text). Copy that trick.
 
+**Packages folder (added 2026-12-23):**
+
+| Folder | Cell | Content |
+|---|---|---|
+| [`packages/heg2d-74-rs30-crowding`](../../packages/heg2d-74-rs30-crowding/README.md) (this branch, from fork PR 4) | 74 | Gaussian-crowding state, `state.py` + `checkpoint.npz` (SHA-256 `924f3def…ee6b2`), checks and results |
+| `packages/heg2d-114-rs30-crowding` at [`5bd055ea`](https://github.com/jjoshua2/open-problems/tree/5bd055ea3248b9979baeb5a33026d91796f53be4/packages/heg2d-114-rs30-crowding) (branch `claude/project-thread-lwwcl2-114`, fork PR 7, not yet on `research-index`) | 114 | crowding state, `checkpoint.npz` (SHA-256 `8ae54c82…5847`) |
+
+**Current entries (2026-12-23):** Muse updated [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) at 1:42 PM ET on Dec 23, 2026 to the 74-electron crowding package; it now pins [`5807f04a`](https://github.com/jjoshua2/open-problems/tree/5807f04a560073aa17aff4590237a2e3e2ac4e59/research/heg2d-crowd30/submission-crowd74) `checkpoint.npz`. [#141](https://github.com/quantum-many-body-leaderboard/open-problems/pull/141) now pins the 114-electron package's `.npz` at `5bd055ea` with the same state. The #95 row above is the older extended state (`b32df4c`).
+
 **How to use it:** `build(instance)`, positions in bohr. Outer factors depend on coordinates in units of $r_s$.
 
 **Limits:** weights for these cells only. For new work use the research versions, [mixed-outer-layer](mixed-outer-layer.md) and [three-body-patch](three-body-patch.md), which also have fast one-electron updates.

@@ -1,6 +1,8 @@
 # 74 electrons, 2D square cell, rs 30: Gaussian-crowding state
 
-**Recommendation: update the entry in [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) to this state.** It is lower in energy by 2.86 ± 0.21 µHa per electron, and the flagged kinetic check is resolved. The checkpoint file that #95 points to now also can't be read by the official verifier, so #95 needs a change in any case.
+**Update, 2026-12-23:** the recommendation below has been carried out. At 1:42 PM ET on Dec 23, 2026, Muse updated upstream [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) to this exact state, with the same `checkpoint.npz` (SHA-256 `924f3def…ee6b2`). [#141](https://github.com/quantum-many-body-leaderboard/open-problems/pull/141) also now pins a `.npz` checkpoint, the one in `packages/heg2d-114-rs30-crowding` on branch `claude/project-thread-lwwcl2-114` (fork PR 7).
+
+**Original recommendation: update the entry in [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) to this state.** It is lower in energy by 2.86 ± 0.21 µHa per electron, and the flagged kinetic check is resolved. The checkpoint file that #95 points to now also can't be read by the official verifier, so #95 needs a change in any case.
 
 Evidence kind: our own sampling, plus one reduced run of the official verifier's code. Nothing here is an official result.
 
@@ -36,6 +38,8 @@ So the flag was a statistical fluctuation, not a defect of the state.
 The verifier reads the parameters of a JAX state from `.npz` or `.msgpack` files. The checkpoints pinned by [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) and [#141](https://github.com/quantum-many-body-leaderboard/open-problems/pull/141) are `.json` files. With verifier v1.14.2, both stop with `msgpack.exceptions.ExtraData` before any sampling. Of the entries on our `submit-*` branches, these are the only two with a `.json` checkpoint.
 
 Here the weights are in `checkpoint.npz`, and `state.py` reads them from there. #141 needs the same change.
+
+**Update, 2026-12-23:** both entries have since been changed. #95 now pins the `.npz` checkpoint of this package, and #141 pins an `.npz` checkpoint of the same 114-electron state.
 
 ### The verifier run and the gate that failed
 
