@@ -6,9 +6,9 @@ here = os.path.dirname(os.path.abspath(__file__)); name = f"sc_14_P_7_7_{rs}"; r
 listed = {"3": (-73388.96, 13.9), "4": (-82065.12, 10.2), "6": (-74066.86, 7.1), "7": (-68578.33, 5.8), "8": (-63483.05, 4.6), "9": (-58937.01, 3.5)}[rs]
 runs = [json.load(open(f)) for f in own]; w = np.array([r["samples"] for r in runs], float); e = np.array([r["energy"] for r in runs]); E = (w * e[:, 0]).sum() / w.sum(); S = np.sqrt(((w * e[:, 1])**2).sum()) / w.sum(); n = int(w.sum())
 fc = json.load(open(f"{here}/data/pair14_{rs}_forecast.json")); dr = json.load(open(f"{here}/data/pair14_{rs}_direct31.json")); W = np.load(f"{here}/../../{rel}"); numbers = sum(np.size(W[k]) for k in W.files if k not in ("vc", "v0"))
-score = [json.load(open(f)) for f in scores]; row = lambda s: f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']}{'' if s['qualified'] else ', not qualified'} | {', '.join(k + ' ' + v['status'] for k, v in s['gates'].items() if v['status'] != 'pass') or 'none'} |"
+score = [json.load(open(f)) for f in scores]; row = lambda s: f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {'; '.join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s['gates'] if g['status'] != 'pass') or 'none'} |"
 out = f"{root}/submissions/HEG3D/{name}/{date}_jjoshua2_energy-factor"; os.makedirs(out, exist_ok=True)
-verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's own process with `QMBL_ISOLATE=0`, because the default isolated mode takes the derivatives another way and did not finish 4,096 samples in 8 minutes on our CPU):\n\n| seed | samples | energy | status | gates that did not pass |\n|---|---|---|---|---|\n" + "\n".join(map(row, score))
+verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's own process with `QMBL_ISOLATE=0`, because the default isolated mode takes the derivatives another way and did not finish 4,096 samples in 8 minutes on our CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
 open(out + "/README.md", "w").write(f"""# Local-energy factor on HEG3D/{name}
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies on this page are microhartree per electron, errors one standard error.
@@ -42,13 +42,14 @@ On the state before its last refit, the two estimators differ by {dr['local_minu
 
 - `op_verify.py logpsi-check` passes on 64 configurations, against the C++ engine.
 - The engine's gradients and Laplacian match finite differences of the JAX reference state.
+- The largest local energies come from configurations close to a zero of the state, where the slope of the factor is multiplied by 1/distance (`tails.py`, checked at rs 9). In theory the tail index is 3 there, as for any state with zeros, so the variance is finite. A short run can still see an index near 2 or below. The estimator behind `energy_per_site` has lighter tails (3.4 to 4.0 in 15,360 samples, against 1.8 to 2.6).
 
 ## AI involvement
 
 Claude Opus 5.6 in Claude Code chose the terms, wrote the code, trained the state and measured it. The account owner set the goal and the general direction.
 """)
 lines = ["Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.", "", "== own measurement (compare.py): microhartree per electron; energy is [mean, standard error] =="] + [json.dumps(r) for r in runs] + ["", "== gain of the factor (dress3.py): forecast from the inner state, then the direct run ==", json.dumps({k: fc[k] for k in ("electrons", "rs", "D", "T", "forecast", "parent", "samples")}), json.dumps(dr), "", "== op_verify.py logpsi-check (verifier v1.14.3) ==", open(check).read().strip()]
-for f in scores: lines += ["", f"== op_verify.py score: {os.path.basename(f)} ==", open(f[:-5] + ".log").read().strip()]
+for f, s in zip(scores, score): lines += ["", f"== op_verify.py score: {os.path.basename(f)} ==", open(f[:-5] + ".log").read().strip(), json.dumps({k: s[k] for k in ("energy_per_site", "sigma_per_site", "variance_total", "n_samples", "n_chains", "seed", "status", "qualified", "state_hash", "verifier")}), json.dumps([[g["name"], g["status"], g["detail"]] for g in s["gates"]]), json.dumps(s["physics_gates"])]
 open(out + "/log.txt", "w").write("\n".join(lines) + "\n")
 open(out + "/metadata.yaml", "w").write(f"""system: "Local-energy factor on Slater-Jastrow-backflow (Claude Code)"
 team: "jjoshua2"
