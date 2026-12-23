@@ -4,13 +4,14 @@
 psi = exp(U) det_up[phi_k(X)] det_dn[phi_k(X)],  X = x + xi^0(x) + xi^1(x + xi^0) + ...
 Each stage builds, from the current coordinates, scalar, vector and quadrupole sums over the other electrons with
 learned radial weights (even in r, zero beyond half the cell). A small tanh layer of their rotation invariants gives a
-bounded amplitude per electron and scales the vector sums into the displacement. Pair Jastrow, plane-wave Jastrow and
+bounded amplitude per electron and scales the vector sums into the displacement, whose length is capped smoothly. Pair Jastrow, plane-wave Jastrow and
 plane-wave backflow are added at the first stage. The contact slopes (1 for unlike, 1/3 for like spins, per bohr) sit in
 one fixed pair term on the bare coordinates; every other function is even in r, so they are exact.
 Lengths are in units of rs. build(instance) -> f(params, x) -> (sign, log|psi|)."""
 import numpy as np, jax, jax.numpy as jnp
 jax.config.update('jax_enable_x64', True)
 H_KNOT, W_KNOT = 0.7, 0.6
+X_CAP = 0.9      # rs: one stage moves no electron further than this; ordinary moves are 0.1 to 0.6
 CUSP_F = (float(2.4 / np.sqrt(5.)), float(1.5 / np.sqrt(5.)))
 
 
@@ -108,7 +109,8 @@ def build(instance):
             tt = jnp.einsum('vt,ntb->nvb', p[f'ct{l}'], T)
             xi = xi + jnp.stack([jnp.sum(tt[..., 0] * V[..., 0] + tt[..., 1] * V[..., 1], 1),
                                  jnp.sum(tt[..., 1] * V[..., 0] - tt[..., 0] * V[..., 1], 1)], -1)
-            X, hprev = X + xi, h
+            s2 = jnp.sum(xi * xi, -1, keepdims=True) / X_CAP ** 2
+            X, hprev = X + xi * (1 + s2 * s2) ** -0.25, h
         sign, logabs = 1., U
         for Y, k in ((X[:nup], ks[0]), (X[nup:], ks[1])):
             ph = Y @ k.T

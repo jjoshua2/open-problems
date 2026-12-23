@@ -46,6 +46,26 @@ def start_walkers(c,nw,seed):
     for _ in range(nw):
         q=g[r.permutation(len(g))[:c.n]];out.append(((q+.5+.15*r.normal(size=(c.n,2)))*c.L/k%c.L*c.rs).ravel())
     return np.array(out)
+BAD=.87      # Ha, total: a walker this far from the median local energy sits in a spurious pocket (normal spread .05)
+def crowded_starts(c,nw,rng):
+    """uniform random starts (what the verifier uses); in half of them 2 to 5 electrons are moved next to a random point"""
+    L=c.L*c.rs;x=rng.uniform(size=(nw,c.n,2))*L
+    for i in range(0,nw,2):
+        m=rng.integers(2,6);j=rng.permutation(c.n)[:m];x[i,j]=rng.uniform(size=2)*L+rng.normal(size=(m,2))*c.rs*.6
+    return x.reshape(nw,-1)%L
+class Pool:
+    """walkers restarted from crowded positions; only the ones that stay trapped enter the update, pushed down"""
+    def __init__(s,R,n,seed): s.R=R;s.n=n;s.r=np.random.default_rng(seed);s.x=crowded_starts(R.c,n,s.r);s.age=np.zeros(n,int);s.k=jax.random.PRNGKey(seed);s.bad=np.zeros(n,bool)
+    def step(s,p,mc,med):
+        new=s.age==0
+        def mv(x,t,n): s.k,k=jax.random.split(s.k);return s.R.sample(p,x,k,t,n)[0]
+        if new.any():
+            y=s.x.copy()
+            for t in (.02,.1,.4): y=mv(y,t,12)
+            s.x=np.where(new[:,None],y,s.x)
+        s.x=mv(s.x,mc,12);s.age+=1;e=s.R.energy(p,s.x);s.bad=(abs(e-med)>BAD)&(s.age>4);out=s.x[s.bad].copy()
+        re=(~s.bad)&(s.age>=8);fr=crowded_starts(s.R.c,s.n,s.r);s.x[re]=fr[re];s.age[re]=0
+        return out
 def save(f,**k):
     np.savez(f+'.tmp.npz',**k);os.replace(f+'.tmp.npz',f)
 def classic_keys(c): return ['u','pw','pwb','eta0']
@@ -53,8 +73,8 @@ if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('out');ap.add_argument('--cfg',default='{}');ap.add_argument('--keys',default='all')
     ap.add_argument('--init');ap.add_argument('--iters',type=int,default=100);ap.add_argument('--nw',type=int,default=2048);ap.add_argument('--nst',type=int,default=12)
     ap.add_argument('--dtau',type=float,default=1.);ap.add_argument('--lam',type=float,default=1e-3);ap.add_argument('--mu',type=float,default=.9);ap.add_argument('--clip',type=float,default=.3)
-    ap.add_argument('--floor',type=float,default=.05);ap.add_argument('--useavg',type=int,default=1);ap.add_argument('--ema',type=float,default=.95);ap.add_argument('--lam0',type=float,default=.1);ap.add_argument('--newscale',type=float,default=.05);ap.add_argument('--mc',type=float,default=.6);ap.add_argument('--seed',type=int,default=0);ap.add_argument('--burn',type=int,default=200);ap.add_argument('--tmax',type=float,default=540);ap.add_argument('--decay',type=float,default=1e9)
-    a=ap.parse_args();T0=time.time();f=a.out+'.npz';kw=json.loads(a.cfg)
+    ap.add_argument('--floor',type=float,default=.05);ap.add_argument('--useavg',type=int,default=1);ap.add_argument('--ema',type=float,default=.95);ap.add_argument('--lam0',type=float,default=.1);ap.add_argument('--newscale',type=float,default=.05);ap.add_argument('--pool',type=int,default=0);ap.add_argument('--push',type=float,default=2.);ap.add_argument('--mc',type=float,default=.6);ap.add_argument('--seed',type=int,default=0);ap.add_argument('--burn',type=int,default=200);ap.add_argument('--tmax',type=float,default=540);ap.add_argument('--decay',type=float,default=1e9)
+    a=ap.parse_args();a.shrink=1.;T0=time.time();f=a.out+'.npz';kw=json.loads(a.cfg)
     st=dict(np.load(f,allow_pickle=True)) if os.path.exists(f) else None
     if st is not None: kw=json.loads(str(st['cfg']))
     c=make_cfg(**kw);p=init_params(c,a.seed)
@@ -78,26 +98,33 @@ if __name__=='__main__':
             key,k=jax.random.split(key);x,ac=R.sample(p,x,k,mc,20);mc*=np.exp(ac-.65)
         print('burn acc',ac,'tau',mc,'t',time.time()-T0,flush=True)
     def ck(it): save(f,cfg=json.dumps(kw),x=x,it=it,key=np.asarray(key),prev=prev,mc=mc,avg=avg,keys=np.array(keys),**{'p_'+k:np.asarray(v) for k,v in p.items()})
-    tck=time.time();good=None;nrev=0;lam=a.lam0
+    tck=time.time();good=None;nrev=0;lam=a.lam0;pool=Pool(R,a.pool,a.seed+99) if a.pool else None;xb=x[:0]
     for it in range(it0,a.iters):
         key,k=jax.random.split(key);x,ac=R.sample(p,x,k,mc,a.nst);mc*=np.exp(.3*(ac-.65));t1=time.time()
         e=R.energy(p,x);t2=time.time();O=np.asarray(R.og(R.f32(p),R.sh(jnp.asarray(x,jnp.float32))),dtype=np.float64).reshape(len(x),-1);t3=time.time()
-        med=np.median(e);w=5*np.mean(abs(e-med));ec=np.clip(e,med-w,med+w);N=len(e)
-        if good is not None and ec.std()>1.6*good[3]:
+        med=np.median(e);w=5*np.mean(np.clip(abs(e-med),0,.3));ok=abs(e-med)<BAD;eok=e[ok];ec=np.clip(e,med-w,med+w);ec=np.where(ok,ec,med+a.push if pool is not None else med+w);N=len(e)
+        if pool is not None: xb=pool.step(p,mc,med)
+        if good is not None and eok.std()>1.6*good[3]:
             p,x,prev,_=good;prev=0*prev;a.dtau*=.7;print('revert, dtau',a.dtau,'sd',ec.std(),flush=True);good=(p,x,prev,ec.std() if nrev>3 else good[3]);nrev+=1;continue
-        good=(p,x,prev,ec.std());nrev=0
-        O=O-O.mean(0);sd=np.sqrt((O**2).mean(0)+a.floor**2);sc=sd if sc is None else np.maximum(.9*sc+.1*sd,sd);O=O/sc/np.sqrt(N)
-        ep=-(ec-ec.mean())/np.sqrt(N);y=a.mu*prev*sc;Tm=O@O.T;v=flat(p,keys);l0=np.asarray(R.lp(p,R.sh(x))).ravel()
+        good=(p,x,prev,eok.std());nrev=0
+        Om=O.mean(0);O=O-Om
+        if len(xb):
+            nb=int(np.ceil(len(xb)/ND)*ND);xp=np.concatenate([xb]*ND)[:nb];Ob=np.asarray(R.og(R.f32(p),R.sh(jnp.asarray(xp,jnp.float32))),dtype=np.float64).reshape(nb,-1)[:len(xb)]
+            O=np.concatenate([O,Ob-Om]);ec=np.concatenate([ec,np.full(len(xb),med+a.push)])
+        sd=np.sqrt((O**2).mean(0)+a.floor**2);sc=sd if sc is None else np.maximum(.9*sc+.1*sd,sd);O=O/sc/np.sqrt(N)
+        ep=-(ec-ec[:N][ok].mean())/np.sqrt(N);y=a.mu*prev*sc;Tm=O@O.T;v=flat(p,keys);l0=np.asarray(R.lp(p,R.sh(x))).ravel()
         for tr in range(8):           # accept a step only if log psi really moves as the linear model says
-            M=Tm.copy();M[np.diag_indices(N)]+=lam;d=O.T@sl.solve(M,ep-O@y,assume_a='pos')+y
-            lr=a.dtau/(1+it/a.decay);nm=lr*np.linalg.norm(O@d);lr*=min(1,a.clip/nm);q=unflat(v+lr*d/sc,p,keys)
-            l=np.asarray(R.lp(q,R.sh(x))).ravel()-l0;l=l-np.median(l);act=float(np.sqrt(np.mean(np.clip(l,-8*np.median(abs(l)),8*np.median(abs(l)))**2)));pr=lr*np.linalg.norm(O@d)
+            M=Tm.copy();M[np.diag_indices(len(M))]+=lam;d=O.T@sl.solve(M,ep-O@y,assume_a='pos')+y
+            lr=a.shrink*a.dtau/(1+it/a.decay);nm=lr*np.linalg.norm((O@d)[:N]);lr*=min(1,a.clip/nm);q=unflat(v+lr*d/sc,p,keys)
+            l=(np.asarray(R.lp(q,R.sh(x))).ravel()-l0)[ok];l=l-np.median(l);act=float(np.sqrt(np.mean(np.clip(l,-8*np.median(abs(l)),8*np.median(abs(l)))**2)));u_=(O@d)[:N][ok]*np.sqrt(N);pr=lr*float(u_.std())
             if act<1.4*pr and np.percentile(abs(l),99)<5*pr: break
-            lam*=3;y=y*.5
-        else: q=p;act=0.
-        if tr==0: lam=max(a.lam,lam*.8)
+            if tr==7: q=p;act=0.;break
+            if lam<.5: lam*=3
+            else: a.shrink*=.5
+            y=y*.5
+        if tr==0: a.shrink=min(1,a.shrink*1.3);lam=max(a.lam,lam*.8)
         prev=d/sc;p=q;v=flat(p,keys);avg=a.ema*avg+(1-a.ema)*v
-        print(f'{it} E {e.mean()/c.n*1e6:.1f} +- {e.std()/np.sqrt(N)/c.n*1e6:.1f} sd {ec.std():.4f} acc {ac:.2f} mc {mc:.3f} nm {pr:.3f}/{act:.3f} lam {lam:.1e} t {time.time()-T0:.0f} ({t2-t1:.1f},{t3-t2:.1f},{time.time()-t3:.1f})',flush=True)
+        print(f'{it} E {eok.mean()/c.n*1e6:.1f} +- {eok.std()/np.sqrt(N)/c.n*1e6:.1f} bad {(~ok).sum()} pool {len(xb)}/{0 if pool is None else (pool.age>4).sum()+len(xb)*0} sd {eok.std():.4f} acc {ac:.2f} mc {mc:.3f} nm {pr:.3f}/{act:.3f} mx {max(abs(p[k]).max() for k in keys if k[0] in 'Wcu' and k!='u'):.2f} lam {lam:.1e} s {a.shrink:.2f} t {time.time()-T0:.0f} ({t2-t1:.1f},{t3-t2:.1f},{time.time()-t3:.1f})',flush=True)
         if time.time()-tck>120: ck(it+1);tck=time.time()
         if time.time()-T0>a.tmax: it+=1;break
     else: it=a.iters

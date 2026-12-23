@@ -68,6 +68,20 @@ def cuspf(r, F, gam, Lc):
     c2 = -6 / Lc ** 2 * s ** 2 + 24 * r * r / Lc ** 4 * s
     return e * c0, (e1 * c0 + e * c1) / r, e2 * c0 + 2 * e1 * c1 + e * c2
 
+XCAP = 0.9            # no electron is moved further than this (in rs) by one stage; ordinary moves are 0.1 to 0.6
+
+def cap(xi):
+    s_ = jnp.sum(xi * xi, -1, keepdims=True) / XCAP ** 2
+    return xi * (1 + s_ * s_) ** -0.25
+
+def cap3(xi):
+    """cap() on a (value, jacobian, laplacian) triple of shapes (n,2) (n,2,D) (n,2)"""
+    v, J, L_ = xi; c2 = XCAP ** 2; t = jnp.sum(v * v, 1) / c2; dt = 2 * jnp.einsum('na,nak->nk', v, J) / c2
+    lt = 2 * (jnp.sum(v * L_, 1) + jnp.sum(J * J, (1, 2))) / c2; q = 1 + t * t
+    f = q ** -0.25; f1 = -0.5 * t * q ** -1.25; f2 = -0.5 * q ** -1.25 + 1.25 * t * t * q ** -2.25
+    df = f1[:, None] * dt; lf = f1 * lt + f2 * jnp.sum(dt * dt, 1)
+    return v * f[:, None], J * f[:, None, None] + v[..., None] * df[:, None], L_ * f[:, None] + v * lf[:, None] + 2 * jnp.einsum('nak,nk->na', J, df)
+
 class Model:
     def __init__(s, c, dt=jnp.float64):
         s.c = c; s.dt = dt; n = c.n; s.Lc = c.L / 2
@@ -112,7 +126,7 @@ class Model:
             tt = jnp.einsum('at,nta->nat' if False else 'vt,ntb->nvb', p[f'ct{l}'], T)      # n,Av,2 : tensor per vector channel
             xi = xi + jnp.einsum('nv,nvb->nb', g, V)
             xi = xi + jnp.stack([jnp.sum(tt[..., 0] * V[..., 0] + tt[..., 1] * V[..., 1], 1), jnp.sum(tt[..., 1] * V[..., 0] - tt[..., 0] * V[..., 1], 1)], -1)
-            X = X + xi; hprev = h
+            X = X + cap(xi); hprev = h
         sg, la = 1., U
         for Y, k in ((X[:c.nup], s.k[0]), (X[c.nup:], s.k[1])):
             ph = Y @ k.T
@@ -207,8 +221,8 @@ class Model:
                 M = jnp.einsum('ijg,ga,gb->iajb', -cc, Gb, G)
                 M = M.at[ii, :, ii, :].add(jnp.einsum('ig,ga,gb->iab', Co * rc + Si * rs_, Gb, G))
                 xi = (xi[0] + v, xi[1] + M.reshape(n, 2, D), xi[2] - 2 * (Si * rc - Co * rs_) @ (Gb * g2[:, None]))
-                X = X + xi[0]; J = jnp.eye(D).reshape(n, 2, D) + xi[1]; LX = xi[2]
-            else: X = X + xi[0]; J = J + xi[1]; LX = LX + xi[2]
+                xi = cap3(xi); X = X + xi[0]; J = jnp.eye(D).reshape(n, 2, D) + xi[1]; LX = xi[2]
+            else: xi = cap3(xi); X = X + xi[0]; J = J + xi[1]; LX = LX + xi[2]
             hprev = h
         Jm = J.reshape(D, D); Gm = (Jm @ Jm.T).reshape(n, 2, n, 2); la, sg = U, 1.; dy = jnp.zeros((n, 2)); lp = lU
         for lo, hi, k in ((0, c.nup, s.k[0]), (c.nup, n, s.k[1])):
