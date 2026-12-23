@@ -48,8 +48,9 @@ def load_functions(unit):
 def trial(key, count=64):
     info = data(key)
     n = info["n"]
-    assert info["spin"] == "polar" and info["rs"] == 32
-    s = Plane(n, info["tw"], "polar", info["fit"])
+    assert info["spin"] == "polar" and info["valid"]
+    s = Plane(n, info["tw"], "polar", info["fit"], rs=info["rs"])
+    np.testing.assert_array_equal(s.p, info["p"])
     model, spin = load_functions(s.unit)
     x, y = bank("day/" + key)
     p = np.array(json.loads(Path("winding/data/train1.json").read_text())["p"])
@@ -103,6 +104,8 @@ def trial(key, count=64):
         final=[1, 1 - info["tw"]],
         parent=est(E),
         cost=est(cost),
+        costDeleted=cost[1:],
+        rs=s.rs,
         energy=est(E + cost),
         angularCheck=diff,
         measurements=values.size,

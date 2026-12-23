@@ -17,6 +17,7 @@ def run(a, b, seed, per=384):
         assert meta[0][key] == meta[1][key], key
     A, B = [trial(d, d["fit"]) for d in meta]
     np.testing.assert_array_equal(A.cell, B.cell)
+    assert not A.domain and not B.domain, "Bridge assumes a common primitive cell"
     start = time.monotonic()
     rows = []
     for i, (name, s) in enumerate([(a, A), (b, B)]):
@@ -34,6 +35,7 @@ def run(a, b, seed, per=384):
     f = solve(rows)
     cov = 0
     partial = []
+    deleted = []
     for i, r in enumerate(rows):
         loo = np.array(
             [
@@ -47,6 +49,7 @@ def run(a, b, seed, per=384):
             ]
         )
         cov += (len(r) - 1) * np.cov(loo.T, ddof=0)
+        deleted.append(loo[:, 2])
         partial.append((loo[:, 2].max() - loo[:, 2].min()))
     tab = np.c_[f, np.sqrt(cov.diagonal())]
     d = dict(
@@ -59,6 +62,7 @@ def run(a, b, seed, per=384):
         result=tab,
         fields="energyA energyB AminusB overlap weightESS_A weightESS_B",
         cov=cov[:3, :3],
+        gainDeleted=deleted,
         looGainRange=partial,
         changedEndpointSigns=[(r[:, :, 3:5] != r[:, :, 8:10]).sum() for r in rows],
         minmaxLogDensityRatio=[

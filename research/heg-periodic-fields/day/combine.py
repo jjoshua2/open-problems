@@ -20,6 +20,7 @@ def ref(d):
 
 def pool(keys):
     d = [data(k) for k in keys]
+    assert all(a["valid"] for a in d) and len(set(a["seed"] for a in d)) == len(keys)
     for field in ["n", "rs", "tw", "p", "spin", "fit"]:
         assert all(a[field] == d[0][field] for a in d)
     values = []

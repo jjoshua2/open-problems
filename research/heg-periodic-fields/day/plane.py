@@ -55,6 +55,8 @@ class Plane(Stripe):
             lib(self, f"./work/day/polar{n}.so")
         self.p[1:19] *= np.sqrt(rs / 32)
         assert self.p[101] == tw
+        self.domain = None
+        self.elastic = None
         if fit:
             from densities import Basis
 
@@ -62,7 +64,18 @@ class Plane(Stripe):
             assert f["spin"] == spin
             self.basis = Basis(n, **f["basis"])
             assert f["names"] == self.basis.names
-            self.w = np.array(f["w"]) * np.sqrt(rs / 32)
+            self.w = np.array(f["w"]) * np.sqrt(rs / f.get("rs", 32))
+            if "pattern" in f:
+                from domains import pattern
+
+                pattern(self, f["pattern"])
+            if "elastic" in f:
+                from elastic import Elastic
+
+                e = f["elastic"]
+                self.elastic = Elastic(n, e["anis"])
+                assert self.elastic.names == e["names"]
+                self.ew = np.array(e["w"]) * np.sqrt(rs / 32)
             if "params" in f:
                 assert f["rs"] == rs
                 self.p[:] = f["params"]
@@ -73,10 +86,17 @@ class Plane(Stripe):
                 assert self.p[99] == (n if spin == "polar" else n // 2)
                 assert self.p[104] == int(spin == "polar")
 
+        if self.pure:
+            for i, j in [(10, 19), (24, 29), (32, 39), (47, 52), (55, 62), (65, 72)]:
+                assert not self.p[i:j].any()
+            np.testing.assert_array_equal(self.p[73:81], self.p[81:89])
+
     def ev(self, x, mode=0):
         z = State.ev(self, x, mode)
         if self.fit:
             f = self.basis.ev(x, self.w)
+            if self.elastic is not None:
+                f += self.elastic.ev(x, self.ew)
             z[:, 0] += f[:, 0]
             z[:, 2] += f[:, 1]
             z[:, 5:] += f[:, 2:]

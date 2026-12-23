@@ -78,3 +78,43 @@ K\left[\frac{\|\nabla B\|^2}{W}-\frac{1}{4}\|\nabla\log W\|^2\right]\ge0.
 $$
 
 Here translations add one common spin rotation, removed by projection. A second-cell-vector wrap rotates one real spinor by $2\pi$, reversing its sign. The [measurement](locked.py) evaluates this cost on a systematic subset of the signed spatial samples, retaining covariance with the full parent ratio by deleting the same chain from both. At 128 the equal-final-twist gap to the same two polarized estimates is exactly the mean of the two paired costs. At each individual final twist the matching polarized estimate comes from the opposite bank to the winding source. At 64 a separate polarized 11 source is required to reach final 10. This construction can improve over a weaker historical polarized benchmark even though its mean cost against its own pair of spatial parents is nonnegative. A projected two-block state has no such bound.
+
+## An elastic correction without assigning particles to sites
+
+Write $\rho_k=\sum_i e^{ikx_i}$. With G running over the six signed first-star vectors of length g define
+
+$$
+C_k=\frac1{6N}\sum_G \rho_{G+k}\rho_{-G},\qquad
+D_k=\frac1{3Ng^2}\sum_G G\rho_{G+k}\rho_{-G}.
+$$
+
+These transform with the phase of $\rho_k$. For a perfect crystal displaced by $u_i$, away from reciprocal lattice vectors, write $u_k=\sum_j e^{ikR_j}u_j$. Linearization gives $C_k=i k\cdot u_k$ and $D_k=i u_k$, using $\sum G=0$ and $\sum GG^T=3g^2 I$. Thus the perpendicular component measures a shear invisible at first order in the ordinary charge. The [analytic test](data/elasticChecks.json) imposes a transverse cosine wave and checks all four fields at both sizes.
+
+Use the four fields $\rho,C,D_L,D_T$ with longitudinal and transverse components along and normal to k. Form real quadratic products divided by N. Include all even products and fit radial weights at $|k|/g=1/8,2/8,3/8,4/8$, linearly interpolating within and holding the first value below. Use one of each inversion pair up to the inscribed Brillouin disk. For a stripe allow extra $\cos 2\theta$ coefficients on even products and $\sin 2\theta$ on products odd under transverse reflection, relative to the stripe axis. The [native code](elastic.cpp) uses the product rule, in particular
+$\Delta(\rho_a\rho_b)=-(a^2+b^2)\rho_a\rho_b-2a\cdot b\,\rho_{a+b}$.
+This ansatz contains quadratic, cubic and quartic density correlations with no dependence on a measured spin. The harmonic limit is an identity. Energetic usefulness requires a finite-step test.
+
+The [64 fits](acoustic.py) are residual corrections on the density-only parents. The [same frozen incremental weights](sound.sh) are tested on 128-specific density parents. Gains for the full fields at 64, 128/10, 128/11 were .235 ± .025, .232 ± .036, .157 ± .027 for the projected stripe and .218 ± .023, .122 ± .034, .182 ± .019 for the polarized crystal. The transverse subset alone saved .106 ± .016, .099 ± .026, .031 ± .019 and .074 ± .015, .072 ± .024, .127 ± .012 in the same order. Each subset was separately fitted. Gains need not add. These are paired scalar estimates on independent samples. They do not measure the marginal benefit on a later optimized parent.
+
+## Reoptimizing the density dependence
+
+At a new density r leave the scaled spatial nodes fixed. Use the physical cusp, multiply the first 18 smooth pair coefficients and the density coefficients by $\sqrt{r/32}$, and leave the gated correlations fixed. Call this log increment u. The [residual fit](rsfit.py) optimizes nine additive pair changes and two strengths on the original quadratic and cubic density fields. This is a smaller subspace than the 32 optimization.
+
+Write $a=32/r$, $K_r=5\times10^5/(Nr^2)$ and let angular brackets include the signed translation weights and $\exp(2u)$. At this reference state use
+
+$$
+ b_r=\operatorname{Cov}_r(F,a^2 T_{32}+a V_{32}+K_r|\nabla u|^2)
+ + K_r\langle \nabla F\cdot\nabla u\rangle_r .
+$$
+
+This is half the exact scalar variational gradient in the fixed basis F, obtained by differentiating the common-amplitude ratio. To isolate the density response use $b_r-a^2 b_{32}$ on **the same samples**. At $u=0$ this difference becomes $a(1-a)\operatorname{Cov}(F,V_{32})$. Assuming the parent stationary in this subspace suppresses fitting noise but introduces a bias if it is still improving. The step is −.85 times the inverse of the target kinetic metric with .08 relative diagonal damping applied to this difference. The 128 metric and gradient average independent twists equally. Use 512 systematic draws per chain at 32 for each training run, including both twists at 128. The three residual solves at 30, 31 and 33 share their 32 data. The [sweep](sweep.sh) measures energies directly on new chains at each target. The reverse scalar ratio estimates the cost of going back to the original square-root rule, conditional on training. Density-specific optimization here does not refit nodes.
+
+## Magnetic domains
+
+The [alternative collinear patterns](domains.py) sort sites by phase on the lattice. The first half of a commensurate period P has one spin orientation and the second half the opposite. A common translation advancing by P/2 maps the two groups into one another. After singlet projection both this operation and a full period preserve the sign for the chosen cells. Check that statement with the actual signed state, two primitive generators and a group exchange for each twist. Test the raising sum after the complete backflow and amplitude.
+
+To avoid wrongly folding a large spin cell onto the charge unit cell, [sample](sample2.py) one of P/2 cosets with known probability. Each coset uses the same wrapped translation law in the original charge primitive, shifted by its lattice representative. The central coset has .70 mass. Off-center cosets split the rest between a uniform law and a wrapped inverse quadratic in phase distance. Divide by the coset selection probability and the shift density. Conditional anchor probabilities are .04/.92/.04 at the origin and .47/.06/.47 away from it. Record signed norm and centered energy by coset. A small estimate from a rare event is not evidence of zero overlap.
+
+## Homogeneous fluids
+
+[Plane-wave kernels](gasbuild.py) use real sine and cosine pairs with opposite momenta. At each twist, occupy the minority subset of the majority modes, then apply common backflow and common scalar correlations. Raising a minority spin duplicates an occupied spin-orbital, hence this is the highest-weight state with $S=S_z=(N_\uparrow-N_\downarrow)/2$. The three cases use $N_\uparrow/N=1,3/4,1/2$. The [checks](gascheck.py) include free kinetic energy and independent determinant signs, full raising sums, kinetic finite differences, alternative Ewald, permutation, wrap and common translations. These orbitals have zero total momentum already. Sampling uses unit translation weights. Open shells use explicit inversion pairs and a fixed tie order. There is no averaging over degenerate open-shell occupations. These spin-pure controls use the singlet cusp unless fully polarized.

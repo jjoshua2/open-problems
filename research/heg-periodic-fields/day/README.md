@@ -59,3 +59,35 @@ done
 ```
 
 Run the stages sequentially under the 16-thread cap. Per-run JSON records contain seeds, fit identifiers, weights, kinetic diagnostics, per-chain estimates, lag and split checks, seconds and peak KiB. Parameter files contain the exact basis names and weights. The raw NPZ files are regenerated under work/day. Reuse files only if their names and parameters match a clean replay. The direct tests condition on previously fitted coefficients.
+
+## What transferred
+
+The [independent BCC estimate versus the original pair of references](data/comparison.json) gives gain 15.925 ± .619, remaining −3.925 ± .408 µHa/e and closure 132.71 ± 4.20%. The joint covariance retains both occurrences of each reference in the ratio. The references predate the density refit.
+
+**Direct energies**, µHa/e. The 64 pilots, both 128 twists and both sectors have separate [diagnostics and contrasts](data/comparison.json). The two training paths on the last two rows are alternatives starting from the original parent.
+
+| N / final twist | Projected stripe | Polarized crystal | Normalized winding |
+|---|---:|---:|---:|
+| 64 / 10, density refit | −30061.91 ± .32 | −30070.90 ± .38 | −30063.51 ± .51 |
+| 128 / 10, density refit | −30040.62 ± .42 | −30055.63 ± .46 | −30051.97 ± .38 |
+| 128 / 11, density refit | −30041.04 ± .61 | −30055.15 ± .38 | −30052.48 ± .48 |
+| 128 / equal, density refit | −30040.83 ± .37 | −30055.39 ± .30 | −30052.22 ± .31 |
+| 64 / 10, joint fit | −30061.56 ± .65 | −30072.01 ± .59 | — |
+| 128 / equal, transfer of the 64 joint fit | −30041.71 ± .44 | −30053.19 ± .36 | −30049.71 ± .36 |
+
+* [Frozen pilot](data/pilot.json) gave an independent signed scalar gain of [2.045 ± .107](data/score_base64_pilot.json) at 64. Its fresh direct energies were [−30060.62 ± .58](data/transfer64.json), [−30039.16 ± .48](data/transfer10.json) and [−30038.90 ± .40](data/transfer11.json) in cell order 64/10, 128/10, 128/11. The last job has 2.36 SE kinetic and 2.34 SE time differences. The larger refits used new training data. The first [64 density refit](data/refit64.json) had kinetic residual −19.32 ± 7.21. The [repeat](data/confirm64.json) gave +5.75 ± 7.64. The table pools both jobs, giving −6.79 ± 5.26 for this residual.
+* Against the jointly optimized amplitude-only step at 64, the [joint singlet step](data/bridge_stackSamp_stackS.json) saved 1.008 ± .096 and [joint polarized step](data/bridge_stackPamp_stackP.json) .997 ± .138. Against the separate density fits those gains were [.171 ± .207](data/bridge_confirm64_stackS.json) and [.878 ± .249](data/bridge_refitP64_stackP.json). Step sizes differ between these fits. The contrast includes amplitude readjustment. The [joint singlet direct run](data/stackS.json) had a 2.07 SE time split.
+* At 128 the joint step transferred from 64 beat the per-twist density refits for the stripe by [1.440 ± .369](data/bridge_refit10_stackS10.json) and [1.059 ± .328](data/bridge_refit11_stackS11.json). For the polarized state the transfer **cost** [2.275 ± .250](data/bridge_refitP10_stackP10.json) and [1.672 ± .300](data/bridge_refitP11_stackP11.json). On the 128/10 [same-spin exchange path](data/test_stackS10.json), minimum pair distance .4985, the old amplitude was bounded by 1.1e−8 times its local flank maximum. The new amplitude was .412 times its corresponding flank maximum. The complete spin-raising residual was 8.3e−14 or smaller.
+* Simply averaging the two per-twist density solutions saved [1.036 ± .090](data/score_refit10_meanS.json) and [.854 ± .089](data/score_refit11_meanS.json) for the stripe, [.388 ± .038](data/score_refitP10_meanP.json) and [.383 ± .038](data/score_refitP11_meanP.json) for the polarized state. These paired estimates used test samples independent of the coefficient fits. The halves of the original 128 fits have substantially lower metric agreement than those at 64. Sharing information across twists addresses a measurable part of that noise.
+
+## Further CPU stages
+
+After the early fits, run the following from the research root. The stages depend on the preceding parameters or banks. `third` includes the extended kinetic check. Inputs and raw outputs are scoped to the research tree.
+
+```bash
+for stage in twins long2 sound replicate nextfit third walls liquids solids fluids; do
+  bash day/replay.sh "$stage" || break
+done
+```
+
+The two-twist steps train separate updates then average the resulting parameters. Both scalar coefficients and backflow change. The [initial 128 fit](twins.sh) uses every other configuration of the density refit runs, 12,288 per spin and twist. The [next step](nextfit.sh) uses 11,264 per spin and twist. Each test has distinct chains and seeds. The paired loss from removing a block is estimated by the [reverse scalar identity](remove.py) on separate samples. The configuration-wise kinetic metric and the alternative suppressed-pole diagnostic are saved separately. The former alone determines the trial steps. Selection and fit uncertainty are outside these Monte Carlo errors.

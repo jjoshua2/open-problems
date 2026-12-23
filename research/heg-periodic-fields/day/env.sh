@@ -14,3 +14,12 @@ measure() {
   date -u
   research_cpu day/sample2.py "$@"
 }
+gas_measure() {
+  if [[ -s work/day/$1.npz && -s day/data/$1.json ]]; then
+    research_cpu -c 'import sys,json; assert json.load(open("day/data/"+sys.argv[1]+".json"))["valid"]' "$1"
+    echo "Already present $1"
+    return 0
+  fi
+  date -u
+  research_cpu day/gas.py "$@"
+}

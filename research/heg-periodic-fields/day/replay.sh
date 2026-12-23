@@ -41,7 +41,8 @@ case "${1:-help}" in
     measure tiny64 720100 64 --fit pilot --chains 4 --burn 12 --count 16 --original
     measure tiny128 720200 128 --tw 1 --fit pilot --chains 4 --burn 12 --count 16 --original
     ;;
+  solids|fluids) bash day/sweep.sh "$1" ;;
   results) research_cpu day/results.py ;;
-  balance|direct|fresh|recheck|replacement|joint|secondfit|bridges|check2|metric|twins|long2) bash "day/$1.sh" ;;
+  balance|direct|fresh|recheck|replacement|joint|secondfit|bridges|check2|metric|kinetic|liquids|replicate|nextfit|third|walls|sound|twins|long2) bash "day/$1.sh" ;;
   *) echo 'See day/README.md for the order of replay stages.'; exit 2 ;;
 esac

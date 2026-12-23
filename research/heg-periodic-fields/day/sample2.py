@@ -25,11 +25,14 @@ def leap(s, x, v, z, step, leaps):
 
 def sample(s, seed, chains, burn, count, step, leaps):
     rng = np.random.Generator(np.random.Philox(seed))
-    x = (
-        s.site
-        + rng.normal(size=(chains, s.n, 2))
-        * np.where(np.arange(chains) % 2, 0.115, 0.34)[:, None, None]
-    )
+    if hasattr(s, "start"):
+        x = s.start(rng, chains)
+    else:
+        x = (
+            s.site
+            + rng.normal(size=(chains, s.n, 2))
+            * np.where(np.arange(chains) % 2, 0.115, 0.34)[:, None, None]
+        )
     if s.pure:
         x[::2] = s.redraw(x[::2], rng)[0]
     z = s.ev(x)
@@ -53,6 +56,15 @@ def sample(s, seed, chains, burn, count, step, leaps):
                 rates[mode] += [hit.sum(), chains]
 
         accept(0)
+        if getattr(s, "up", s.n) < s.n:
+            y = x.copy()
+            j = np.arange(len(x))
+            a = rng.integers(s.up, size=chains)
+            b = rng.integers(s.up, s.n, size=chains)
+            y[j, a], y[j, b] = x[j, b], x[j, a]
+            u = s.ev(y)
+            lr = 0.0
+            accept(2)
         if s.pure:
             if i % 7 == 1:
                 y = x.copy()
@@ -105,6 +117,20 @@ def project(s, bank, seed):
     )
     prob = 0.97 * prob + 0.03 * (2 * np.pi * sigma**2) / np.linalg.det(cell)
     anchor = rng.choice([-1, 0, 1], len(X), p=[0.04, 0.92, 0.04])
+    if s.domain:
+        # Tile the larger spin cell by charge primitives. Endpoint proposals
+        # dominate off-center shifts where a midpoint can miss both lobes.
+        m = len(s.reps)
+        r = np.minimum(np.arange(m), m - np.arange(m))
+        mass = 1 / (1.0 + r[1:] ** 2)
+        mass = np.r_[0.70, 0.30 * (0.4 / (m - 1) + 0.6 * mass / mass.sum())]
+        code = rng.choice(m, len(X), p=mass)
+        shifts += s.reps[code]
+        prob *= mass[code]
+        center = np.where(code, 0.06, 0.92)
+        anchor[code != 0] = rng.choice(
+            [-1, 0, 1], np.count_nonzero(code), p=[0.47, 0.06, 0.47]
+        )
     batches = []
     error = 0.0
     hits = 0
@@ -134,8 +160,10 @@ def project(s, bank, seed):
                 (abs(f[:, 5:] - z[:, 5:]) / (1 + abs(z[:, 5:]))).max(),
             )
             assert error < 1e-6, error
+        cm = center[sl] if s.domain else 0.92
+        side = (1 - cm) / 2 if s.domain else 0.04
         den = np.logaddexp(
-            np.log(0.92) + 2 * c, np.log(0.04) + np.logaddexp(2 * l[:, 0], 2 * r[:, 0])
+            np.log(cm) + 2 * c, np.log(side) + np.logaddexp(2 * l[:, 0], 2 * r[:, 0])
         )
         w = l[:, 1] * r[:, 1] * np.exp(l[:, 0] + r[:, 0] - den) / prob[sl]
         T = 0.5 * (s.kinetic(l) + s.kinetic(r))
@@ -152,7 +180,30 @@ def project(s, bank, seed):
         )
     y = np.vstack(batches).reshape(*bank.shape[:2], -1)
     assert np.isfinite(y).all()
-    return y[:, :, :8], y[:, :, 8], dict(fast=error, fd=fd, signFlips=hits)
+    checks = dict(fast=error, fd=fd, signFlips=hits)
+    if s.domain:
+        c = code.reshape(y.shape[:2])
+        w = y[:, :, 0]
+        e = y[:, :, 1]
+
+        def ratio(z):
+            a = z.sum(1)
+            b = w.sum(1)
+            v = (a.sum() - a) / (b.sum() - b)
+            return [a.sum() / b.sum(), v.std() * np.sqrt(len(a) - 1)]
+
+        ee = (e * w).sum() / w.sum()
+        checks["cosets"] = dict(
+            pattern=s.domain,
+            q=s.domainQ,
+            mass=mass,
+            count=np.bincount(code, minlength=m),
+            norm=[ratio(w * (c == i)) for i in range(m)],
+            centeredEnergy=[ratio(w * (c == i) * (e - ee)) for i in range(m)],
+            offcenter=ratio(w * (c != 0)),
+            energyOffcenter=ratio(w * (c != 0) * (e - ee)),
+        )
+    return y[:, :, :8], y[:, :, 8], checks
 
 
 def run(a):

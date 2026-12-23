@@ -27,6 +27,10 @@ NODE = [0, 95, 96, 97]
 
 
 def trial(d, fit):
+    if d["spin"].startswith("gas"):
+        from gas import Gas
+
+        return Gas(d["n"], d["tw"], d["spin"], fit, d["rs"])
     return Plane(d["n"], d["tw"], d["spin"], fit, rs=d["rs"])
 
 
@@ -62,6 +66,7 @@ def train(key, tag, stride=4, ridge=0.05, rate=0.85, limit=0.3, poly=0):
     a = envelope(d, d["fit"])
     assert list(s.p) == d["p"]
     assert d["rs"] == 32 and d["valid"]
+    assert not s.domain and s.elastic is None
     start = time.monotonic()
     X, y = bank("day/" + key)
     X = X[:, ::stride]
@@ -70,7 +75,7 @@ def train(key, tag, stride=4, ridge=0.05, rate=0.85, limit=0.3, poly=0):
     b = Basis(s.n, **spec)
     x = X.reshape(-1, s.n, 2)
     e = E.ravel()
-    idx = NODE.copy()
+    idx = NODE[1:] if s.spin.startswith("gas") else NODE.copy()
     if int(poly):
         idx.extend([73, 75, 77, 79])
     nf = len(b.names)
@@ -159,7 +164,7 @@ def train(key, tag, stride=4, ridge=0.05, rate=0.85, limit=0.3, poly=0):
         p[idx] += w[ns:]
         if int(poly):
             p[81:89] = p[73:81]
-        assert p[0] > 0
+        assert p[0] > 0 or s.spin.startswith("gas")
         return dict(
             params=p,
             w=w[:nf] + (s.w if s.fit else 0.0),
@@ -209,9 +214,12 @@ def score(key, tag):
     d = data(key)
     t = data(tag)
     assert t["train"] != key and d["spin"] == t["spin"] and d["valid"]
+    if isinstance(t["train"], list):
+        assert key not in t["train"]
     x, y = bank("day/" + key)
     a = trial(d, d["fit"])
     b = trial(d, tag)
+    assert not a.domain and not b.domain
     # Scalar estimators require *all* node parameters to agree exactly.
     if np.array_equal(a.p[NODE + list(range(73, 89))], b.p[NODE + list(range(73, 89))]):
         a = envelope(d, d["fit"])
