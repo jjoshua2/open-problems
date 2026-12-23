@@ -4,6 +4,7 @@ import itertools, sys, time, numpy as np, pair
 GEOM = {  # Bravais vectors, basis, nearest-neighbour distance: the verifier's conventions (qrec_verify/hamiltonians.py, FRUSTRATED)
     "kagome": (((1., 0.), (.5, 3**.5 / 2)), ((.5, 0.), (.25, 3**.5 / 4), (.75, 3**.5 / 4)), .5),
     "pyrochlore": (((0., .5, .5), (.5, 0., .5), (.5, .5, 0.)), ((0., 0., 0.), (0., .25, .25), (.25, 0., .25), (.25, .25, 0.)), 2**.5 / 4),
+    "pyrochlore-cubic": (((1., 0., 0.), (0., 1., 0.), (0., 0., 1.)), tuple(tuple(a + b for a, b in zip(f, t)) for f in ((0., 0., 0.), (0., .5, .5), (.5, 0., .5), (.5, .5, 0.)) for t in ((0., 0., 0.), (0., .25, .25), (.25, 0., .25), (.25, .25, 0.))), 2**.5 / 4),
     "shuriken": (((1., 0.), (0., 1.)), ((-.25, -.25), (-.25, .25), (.25, .25), (.25, -.25), (0., -.5), (.5, 0.)), 2**.5 / 4)}
 def cluster(kind, ext):
     """Site order: cells lexicographic, basis inner.  Returns N, bonds, cells, sites per cell"""
