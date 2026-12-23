@@ -12,7 +12,7 @@ class Geo(pbf.Geo):
     def __init__(s, lx, ly, lam, rh=0, rb=4):
         super().__init__(lx, ly, lam, max(rh, 1), rb); s.rh = rh; l, S = s.lat, s.S; I = np.arange(s.L)
         if rh == 0: s.nb, s.K = np.zeros((s.L, 1), np.int32), 0
-        s.sym = [(S(l.x + 1, l.y), 0, 1), (S(l.x, l.y + lam), 0, 1), (S(-l.x, l.y), 0, 0), (S(l.x, -1 - l.y), 0, 0), (I, 1, 0)]      # site map, swap spins, sign on down
+        s.sym = [(S(l.x + 1, l.y), 0, 1), (S(l.x, l.y + lam), 0, (lam + 1) % 2), (S(-l.x, l.y), 0, 0), (S(l.x, -1 - l.y), 0, 0), (I, 1, 0)]      # site map, swap spins, sign on down
 
 def signed(n, maps):
     """classes of n elements under maps (target, sign): label (-1 where symmetry forces zero), sign, number"""

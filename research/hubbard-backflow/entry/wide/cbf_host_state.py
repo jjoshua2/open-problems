@@ -10,7 +10,7 @@ C, D, VP = ctypes.c_int, ctypes.c_double, ctypes.c_void_p
 KEYS = ("Phi", "b", "f0", "fm", "hop", "kap", "ja", "prof", "w", "u", "v")
 
 class Pars(ctypes.Structure):
-    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS]
+    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS] + [("t2", D), ("dg", VP)]      # t2, dg: diagonal hopping, only used for energies
 
 def library():
     files = [os.path.join(HERE, f) for f in ("cbf_host.cpp", "cbf.cpp")]
@@ -45,7 +45,8 @@ def build(params_path):
     a = {k: np.ascontiguousarray(d[k], np.float64) for k in KEYS}
     a["nn"] = np.ascontiguousarray(np.stack([site(0, 1), site(0, -1), site(1, 0), site(-1, 0)], 1), np.int32)
     a["nbB"] = np.ascontiguousarray(np.stack([site(*s) for s in slots(lx, ly)], 1), np.int32)
-    p = Pars(); p.L, p.N, p.KB, p.U = L, d["Phi"].shape[1], a["nbB"].shape[1], float(d["U"]); assert p.KB == len(d["b"])
+    a["dg"] = np.ascontiguousarray(np.stack([site(s, t) for s in (1, -1) for t in (1, -1)], 1), np.int32)
+    p = Pars(); p.L, p.N, p.KB, p.U = L, d["Phi"].shape[1], a["nbB"].shape[1], float(d["U"]); p.t2 = float(d["t2"]) if "t2" in d else 0.0; assert p.KB == len(d["b"])
     for k, v in a.items(): setattr(p, k, v.ctypes.data)
     h = VP(lib.host_new(ctypes.byref(p)))                     # copies the arrays
     def logpsi(x):
