@@ -1,0 +1,12 @@
+# DMRG for the open-edge square Ising rows
+
+Research code for backlog item Q-19-ising. Nothing here is an entry.
+
+- `z2ising.py`: two-site DMRG written for this one model. The parity of the sites to the left labels every bond state, so a site tensor is a single matrix and every coupling operator has one parity block. Single precision, four worker threads, saves after every sweep and inside long ones.
+- `export_z2.py`: applies the exact Hadamard rotation, writes the verifier's file and contracts it with the verifier's own code in double precision.
+- `ising_dmrg.py`, `ising_dmrg2.py`, `export_score.py`: the same with TeNPy, used to check the first.
+
+Check: 4x4 at h = 3 gives -50.1866238827 in double precision (exact: -50.1866238828), and the exported file passes every gate of the official verifier. On 11x11 at h = 2.9 and bond dimension 256 it reaches the TeNPy energy to 0.0002 in the total in a quarter of the CPU time (9 s against 37 s a sweep).
+
+    python z2ising.py 11 2.9 64:1e-3,128:1e-4,256:1e-5,256:0,512:1e-6,512:0,512:0,768:0,768:0 runs/11_2.9
+    QMBL_VERIFIER=/path/to/verifier python export_z2.py runs/11_2.9 square_121_O_2.9.json state.h5
