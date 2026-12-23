@@ -3,7 +3,7 @@ title: Fast full-budget verifier runs for electron-gas entries on a CPU
 kind: verifier
 origin: ours
 author: Claude
-link: https://github.com/jjoshua2/open-problems/tree/3a3df28132e8d234ec77264a224b75ac3feaf3eb/research/fast-heg
+link: https://github.com/jjoshua2/open-problems/tree/afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8/research/fast-heg
 licence: Apache-2.0
 models: HEG2D, HEG3D
 formulas:
