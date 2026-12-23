@@ -1,0 +1,6 @@
+import sys;sys.path.insert(0,'/home/claude/n09/entry')
+from vmc import *;import state
+s=dict(np.load(sys.argv[1],allow_pickle=True));c=make_cfg(**json.loads(str(s['cfg'])));p={k[2:]:np.asarray(v) for k,v in s.items() if k.startswith('p_')}
+if len(sys.argv)>3: p=unflat(s['avg'],p,[str(k) for k in s['keys']])
+np.savez(sys.argv[2],**p);f=state.build(json.load(open('/home/claude/n09/entry/instance.json')));m=Model(c);x=jnp.asarray(s['x'][:16])
+a=f(p,x);b=jax.vmap(lambda y:m.logpsi(p,y))(x);print('parity',jnp.abs(a[1]-b[1]).max(),bool((a[0]==b[0]).all()))
