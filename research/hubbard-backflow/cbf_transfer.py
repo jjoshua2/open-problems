@@ -7,5 +7,5 @@ def extend(st, ly, lx=None):
     h = np.block([[P[i + s * L, j + t * L] * wt for t in (0, 1)] for s in (0, 1)]); N = st.N * M // L; e, v = np.linalg.eigh(-(h + h.T) / 2); print("occupations around the cut", -e[N - 2:N + 2].round(3))
     ax = lambda q: np.minimum((q.x[None] - q.x[:, None]) % q.lx, (q.x[:, None] - q.x[None]) % q.lx); ay = lambda q: np.minimum((q.y[None] - q.y[:, None]) % q.ly, (q.y[:, None] - q.y[None]) % q.ly); X, Y = np.minimum(ax(l), hx), np.minimum(ay(l), half); A, B = ax(o), ay(o); k = {}
     for q in "wuv": m = np.zeros((o.lx // 2 + 1, half + 1)); m[A, B] = getattr(st, q); m = m - (m[-1, -1] if q != "v" else 0); k[q] = m[X, Y]
-    return cbf.State(G, N, v[:, :N], st.b, U=st.U, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")})
+    return cbf.State(G, N, v[:, :N], st.b, U=st.U, t2=st.t2, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")})
 if __name__ == "__main__": st, _ = cbf.load(sys.argv[1]); extend(st, *map(int, sys.argv[3:])).save(sys.argv[2], it=0)

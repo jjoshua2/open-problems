@@ -6,5 +6,5 @@ def drop(st, names):
     for n in names:
         if n == "star": k["f0"] = k["f0"].reshape(256, 4).mean(0)[np.arange(1024) & 3]; k["ja"][:] = 0
         else: k[n][:] = 0
-    return cbf.State(st.geo, st.N, st.Phi, U=st.U, **k)
+    return cbf.State(st.geo, st.N, st.Phi, U=st.U, t2=st.t2, **k)
 if __name__ == "__main__": st, d = cbf.load(sys.argv[1]); drop(st, sys.argv[3].split(",") if sys.argv[3] != "none" else []).save(sys.argv[2], x=d["x"])
