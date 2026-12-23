@@ -25,7 +25,8 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 | [#47](https://github.com/quantum-many-body-leaderboard/open-problems/pull/47) | 2D 37 polarized, rs 20 | -46324.00 ± 3.74 | one short verifier run by us, convergence check failed | **-46322.90 ± 0.63** | +0.3 | 3.7 | 1.0093 | 40.3 ± 0.8 | NO |
 
 - **Shift** is the full-budget energy minus the stated one, over their combined error. Positive means the entry states an energy lower than what the state gives.
-- **Entries that don't hold up:** #47: shift +0.3 sigma, failed gates [], ['the two measurements differ by 3.7 sigma (limit 2.5)'].
+- **Entries that don't hold up:** 
+  - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59 (each ± 0.89); all 2 together -46322.91 ± 0.63, chi squared 13.5 for 1 degrees of freedom. 4 more fresh seeds are running.
 - **Short runs that failed only because they were short:** #46, #39, #130, #45. The same state and weights pass at the full budget.
 - Scorecards are in `data/Q-04-<cell>/`.
 
