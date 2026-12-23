@@ -75,6 +75,7 @@ How to add an entry: [README.md](README.md).
 | [Gutzwiller, charge and spin Jastrow, and doublon-holon factors for Hubbard](formulas/gutzwiller-doublon-holon-jastrow.md) | standard | checked | Hubbard | E-130, V-102, E-132 |
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
+| [Lanczos step amplitude is the host amplitude times one plus alpha times the local energy, and its cost](formulas/lanczos-step-amplitude-and-cost.md) | standard | derived | Hubbard | O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
