@@ -13,7 +13,7 @@
 
 The same shows on a real entry. open-problems#138 (Hubbard 8x48, U = 8) gives -0.64336(10) and fails thermalisation (Geweke z -7.5) at full budget on main. With the burn-in run, two seeds give -0.64306(9) and -0.64323(9), the second sampler gives -0.64320(9), and all three qualify. A separate sampler gives -0.64309(4).
 
-**Test:** `test_burn_in_runs` counts the sampler's calls of log psi in `score.collect_adaptive` and `measure.collect`. It fails on main (158 calls for 576 proposals) and passes here. All 11 tests of `tests/test_score.py` pass with NetKet 3.22.4.
+**Test:** `test_burn_in_runs` counts the sampler's calls of log psi in `score.collect_adaptive` and `measure.collect`. It fails on main (158 calls for 576 proposals) and passes here. All 12 tests of `tests/test_score.py` pass with NetKet 3.22.4.
 
 **Not affected:** the electron gas and hydrogen in continuous space, which have their own burn-in loop, and MPS files.
 
