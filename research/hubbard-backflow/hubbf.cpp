@@ -248,5 +248,12 @@ void coefgrad(int L, int N, int K, const int* nn, const int* nb, int n, const in
       for (int d = 0; d <= K; d++) { int j = d ? nb[i * K + d - 1] : i; const double* o = Z + ((size_t)t * L + j) * N; double a = 0;
         #pragma omp simd reduction(+ : a)
         for (int q = 0; q < N; q++) a += o[q] * g[q]; out[((size_t)z * 2 * L + ti) * E + e[d]] = (float)a; } } } }
+// out[n][nf][per][L]: sum over sites i of a cell of q_i q_{i + r}; sh[i][r] = i + r
+void paircorr(int L, int per, const int* cell, const int* sh, int n, int nf, const float* q, float scale, float* out) {
+  #pragma omp parallel for schedule(dynamic, 4)
+  for (int z = 0; z < n; z++) for (int f = 0; f < nf; f++) { const float* a = q + ((size_t)z * nf + f) * L; float* o = out + ((size_t)z * nf + f) * per * L; memset(o, 0, sizeof(float) * per * L);
+      for (int i = 0; i < L; i++) { float b = a[i] * scale; if (b == 0) continue; float* p = o + (size_t)cell[i] * L; const int* t = sh + (size_t)i * L;
+        #pragma omp simd
+        for (int r = 0; r < L; r++) p[r] += b * a[t[r]]; } } }
 void set_threads(int n) { scipy_openblas_set_num_threads64_(n); }
 }

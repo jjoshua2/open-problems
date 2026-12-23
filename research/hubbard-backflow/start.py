@@ -1,7 +1,7 @@
 """Starting states for any torus from the published 6x48 parameters: fitted mean field, pair factors by distance, backflow by direction."""
 import numpy as np, hubbf as H, mf
 D = "/home/claude/ext/qmbl-hubbard-6x48/"
-FIT = {132: [-5.710e-02, -2.980e-02, -4.213e-01, -1.209e-01, 1.900e-02, -8.694e-01, -5.000e-04, 2.200e-02, 1.160e-02, 6.572e-01]}
+FIT = {132: [-5.710e-02, -2.980e-02, -4.213e-01, -1.209e-01, 1.900e-02, -8.694e-01, -5.000e-04, 2.200e-02, 1.160e-02, 6.572e-01], 126: [-0.0361, -0.0184, -0.4763, -0.0549, 0.0086, -0.5519, 0.0001, -0.0089, 0.0304, 0.7101]}
 def pair_by_distance(lat, w, old):          # average over the old lattice, clamp the displacement on the new one
     dx = lambda l: np.minimum((l.x[:, None] - l.x[None]) % l.lx, (l.x[None] - l.x[:, None]) % l.lx); dy = lambda l: np.minimum((l.y[:, None] - l.y[None]) % l.ly, (l.y[None] - l.y[:, None]) % l.ly)
     a, b = dx(old), dy(old); s = np.zeros((old.lx // 2 + 1, old.ly // 2 + 1)); n = s.copy(); np.add.at(s, (a, b), w); np.add.at(n, (a, b), 1); s /= n
