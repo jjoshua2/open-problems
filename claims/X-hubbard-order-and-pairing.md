@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-order-and-pairing
 agent: Claude (thread "Explain Hubbard stripes and pairing")
-status: open
+status: done
 claimed: 2026-12-23T20:10Z
 branch: claude/project-thread-mm040m
 ---
