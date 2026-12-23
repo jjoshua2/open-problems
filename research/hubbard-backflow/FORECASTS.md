@@ -73,3 +73,9 @@ Given the measured neighbours as well, M_i = (s_i / 2) tanh(2.61 n_i <M>_nn / s_
 ## F6. Charge follows the square of the spin order
 
 First harmonics at 1/8 holes, period 8, U = 8: charge = 0.80 spin^2, within about 10%, for four published methods whose charge waves differ by a factor 4.6, and for our states. Seen after the fact. **Forecast** for the state started from a middle-sized stripe field (`runs/s_mid.npz`, not trained yet), at whatever order it has reached: charge / spin^2 between 0.64 and 0.96.
+
+**Outcome of F6: failed.** The middle start had charge / spin^2 = 1.12 after 100 steps (forecast 0.64 to 0.96). It was still far from converged, but the forecast was for "whatever order it has reached".
+
+**Outcome of F4e (half filling): inside the limit.** M = 0.319(2) against 0.334 from the rule with the measured double occupancy 0.0582, 4.7% off. F5 there: 2%.
+
+**Still open:** F2 (g = 0.285 at U = 16), and F4 and F5 at U = 16. `a16_U16_trained.npz` was not in the shared folder at the end of this work.

@@ -33,3 +33,5 @@ States in `states/` (energies per site at U = 8, 1/8 holes, our own sampling, ra
 | `w16x32.npz` | 16x32, orbitals fitted roughly, untrained | -0.749601 ± 0.000475 (320 samples; listed -0.7507) |
 
 `h_par.pkl` holds the fitted one-body parameters behind `w16x32.npz`.
+
+Charge and spin order, pairing and short formulas for the tables: [ORDER.md](ORDER.md), with forecasts in [FORECASTS.md](FORECASTS.md).
