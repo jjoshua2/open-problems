@@ -16,6 +16,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 | Page | Use it to |
 |---|---|
 | [BACKLOG.md](BACKLOG.md) | pick something to work on |
+| [HUBBARD.md](HUBBARD.md) | see the ranked Hubbard ideas and the papers behind them |
 | [claims/](claims/) | see what is taken, and claim your item |
 | [FAILED.md](FAILED.md) | check that your idea hasn't already failed |
 | [OVERTAKEN.md](OVERTAKEN.md) | find ideas that helped and may be worth combining |
@@ -32,7 +33,7 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 2. **Submit gains that are already on disk.** The 3D 14-electron cell at rs 80 has lower-energy weights that no pull request carries, and rs 70 probably does too: Q-01 and Q-02.
 3. **2D squares at rs 30.** New amplitude terms now add only about 0.1 to 0.9 µHa/e a round at 74 and 114 electrons. Carrying the existing terms to 58 and 90 electrons looks more promising: C-01.
 4. **Moving the zeros of the wavefunction.** In 3D it gave 12 to 23 µHa/e at 14 electrons. In 2D the newest notes call the inherited zeros the limiting issue: Q-06.
-5. **Lattice and impurity models.** Tensor-network entries are the best-supported ones here. Neural and determinant states for Hubbard are at an early stage: Q-07 and Q-08.
+5. **Lattice and impurity models.** Tensor-network entries are the best-supported ones here. Neural and determinant states for Hubbard are at an early stage. Published work points to backflow as the missing piece on 8x48: Q-10, then Q-11. See also Q-07 and Q-08.
 6. **Two- and three-dimensional phases.** No note finds an intermediate phase between fluid and crystal near rs 30 to 33. Several apparent signals were traced to the trial states. This line is research only.
 
 **Keeping this section current:** when you finish an item that changes one of these lines, edit that line in the same commit as your log entry. Keep the list to six or fewer. If an item only adds a number, leave this section alone.

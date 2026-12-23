@@ -1,6 +1,6 @@
 # Backlog
 
-Open work, checked on 2026-12-23. 9 items to start with, 47 more from the notes, 5 candidates to combine, and 3 suggestions of our own.
+Open work, checked on 2026-12-23. 13 items to start with, 47 more from the notes, 5 candidates to combine, and 6 suggestions of our own. Q-10 to Q-13 and N-04 to N-06 came later the same day, from a check of published papers and other teams' entries: [HUBBARD.md](HUBBARD.md).
 
 **Nobody has claimed anything yet.** No note in the repository assigns an open item to an agent. Before you start, look in [claims/](claims/) and claim the item there. The steps are in [README.md](README.md).
 
@@ -8,7 +8,7 @@ This page doesn't show who holds what, so that it can't go out of date. The `cla
 
 ## Start here
 
-Taken from the repository's own notes and chosen for value against effort. The choice and order are ours.
+Q-01 to Q-09 are taken from the repository's own notes, and Q-10 to Q-13 from published papers and other teams' entries. All were chosen for value against effort. The choice and order are ours.
 
 ### Q-01: Put the moved-node states into the 3D 14-electron entries
 
@@ -72,6 +72,8 @@ Source: [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a
 
 **Next step:** Write the rank-1 update kernel, then re-measure at full budget.
 
+**Added 2026-12-23:** The 10 seconds belongs to a different state, the free determinant times Gutzwiller (E-132). The state in #138 already ships rank-1 updates, and its run took about 1.9 seconds a sample on one core. The same kind of state with backflow is about 0.025 per site lower on 6x48 at the same filling, so Q-10 matters more than a full-budget number for this one. A kernel written here should allow several rows to change per hop, because backflow needs that.
+
 Source: [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/physics.md) at `5b2a354`
 
 ### Q-09: Replace the compression screen with one that means something
@@ -81,6 +83,38 @@ Many states fail the "uniform compression" test, and so do the unmodified bases,
 **Next step:** Compare with the free gas instead of zero, and add a separate short-range cusp check.
 
 Source: [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/physics.md) at `5b2a354`
+
+### Q-10: Add backflow to the 8x48 Hubbard stripe state
+
+Our state in [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138) has no backflow and sits at -0.6477 per site. On the 6x48 cell at the same filling, stripe states with nearest-neighbour backflow reach -0.67269 (published) and -0.67303 ([#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30), the entrant's own verifier run). Our estimate for 8x48 is -0.672 to -0.674.
+
+**Next step:** First reproduce -0.6727 on 6x48 with our own code, using the published parameters. Then build the state on 8x48 with charge periods 8 and 12, free all the orbitals, and keep the lower one. It fails if it stays above -0.665 once converged. Scoring should take about 3 of the 4 GPU-hours allowed (our estimate).
+
+Source: [HUBBARD.md](HUBBARD.md); [#30's code and checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132) at `1b9736a`
+
+### Q-11: Try propagator backflow on the stripe state
+
+[Liu and Zhang (2026)](https://arxiv.org/abs/2612.11302) replace the interaction with a local field read off the configuration. At 1/8 holes this beats Jastrow-backflow by 0.0026 (6x16) and 0.0021 (16x16) with the onsite field alone, and by 0.0055 and 0.0049 with a small network, using under 1,800 parameters. No entry uses it, and the paper names no public code. One group, one preprint, nothing at 1/12 holes.
+
+**Next step:** Reproduce -0.7512 on 6x16 with the onsite field before touching 8x48. Start from an unpaired stripe, which was lowest in the paper. Claim it after Q-10, whose sampler it can share.
+
+Source: [HUBBARD.md](HUBBARD.md); paper Tables SIII and SIV
+
+### Q-12: Enter 6x32 and 6x64 Hubbard at 1/8 holes
+
+The values to beat are -0.7483 and -0.7482, from 2022 Jastrow-backflow states. The same family's -0.7486 on 6x16 has since been beaten by 0.0055 and 0.0092. We found no open entry on either cell.
+
+**Next step:** Run the Q-10 or Q-11 code on 6x32 first. Check for new entries before you start.
+
+Source: [HUBBARD.md](HUBBARD.md); [Marino, Becca and Tocchio, Table 1](https://arxiv.org/abs/2111.04623)
+
+### Q-13: Start 8x24 and 8x32 Hubbard from public weights
+
+The values to beat are -0.7546 and -0.7547 at 1/8 holes. Public convolutional states reach -0.7569 to -0.7577 on 16x16 without symmetry sums, and the network part doesn't depend on lattice size. [#36](https://github.com/quantum-many-body-leaderboard/open-problems/pull/36) used this route on 8x8.
+
+**Next step:** Needs the GPU. Evaluate in double precision, because the verifier allows log psi to change by only 1e-8. Time one scoring block on 8x24 first: our estimate is 2 h there and 4 h on 8x32, right at the limit. Name the starting weights in the entry.
+
+Source: [HUBBARD.md](HUBBARD.md); [NeuralHubbard weights](https://github.com/ChenAo-Phys/NeuralHubbard/tree/main/weights)
 
 ## Candidates to combine
 
@@ -199,6 +233,9 @@ Not from the repository's notes.
 | N-01 | Use the published 54-electron cells as a yardstick | The research states for 54 electrons live in the same cubic cell as the leaderboard's `sc_54`, which lists published neural-network values at rs 50 (-14501.5 ± 0.1 µHa/e) and rs 100 (-7692.03 ± 0.05). The last research value at rs 100 is -7669.39 ± 0.53, before later steps that lowered rs 90 by about 10 µHa/e. Running the latest state at rs 50 and 100 would show how far these states are from the best published ones. Check that the twist and cell match first. |
 | N-02 | Check the entries whose margin is thin | Of the 69 entries with a listed value to beat and an error bar, only three have a margin under 3 standard errors: 113 electrons at rs 5 and 10 ([#96](https://github.com/quantum-many-body-leaderboard/open-problems/pull/96), [#63](https://github.com/quantum-many-body-leaderboard/open-problems/pull/63)) and 42 electrons at rs 10 ([#93](https://github.com/quantum-many-body-leaderboard/open-problems/pull/93)). All three rest on our own sampling, with no verifier run, so they look the likeliest to miss when upstream measures them. |
 | N-03 | Pin every entry to a commit | 17 open entries name a branch, not a commit, as the place to fetch their code. One accidental push to such a branch changes the entry. Naming the commit fixes that, but it means editing open pull requests, so it is M's call. |
+| N-04 | Sum the Hubbard stripe over its two spin orders, then refit linearly | On 6x16 a state with this sum and a linear response refit reached -0.75781 ([#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118)), 0.0037 below the best propagator-backflow state. Which part gave the gain isn't known. Each copy multiplies scoring time. Do it after Q-10 or Q-11. |
+| N-05 | Leave the Lanczos step on 8x48 until the kernel is faster | It gained 0.0008 on 6x48 in [#28](https://github.com/quantum-many-body-leaderboard/open-problems/pull/28). On 8x48 we estimate about 5.5 hours of scoring, and the limit is 4. It fits smaller cells such as 6x32. This is the 8x48 answer to O-39. |
+| N-06 | Try a determinant state with Lanczos steps on the 4x16 Hubbard cylinders at U = 2 | Small enough for a CPU. The listed DMRG values have variances of 0.12 to 0.31, so there may be a little room. A long shot: we have no published comparison there. |
 
 ## Items from the notes left out, and why
 
