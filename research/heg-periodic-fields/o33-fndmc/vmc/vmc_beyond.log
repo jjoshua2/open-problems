@@ -1,0 +1,2 @@
+energy check all23 jax vs native 4.001776687800884e-10
+{'name': 'beyond', 'seed': 3300201, 'chains': 32, 'count': 500, 'mean': -8522.116235368527, 'se': 1.5410484163484863, 'acc': np.float64(0.25779166666666664), 'secs': 1719.1313228607178}

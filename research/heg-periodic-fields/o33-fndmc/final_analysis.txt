@@ -1,0 +1,18 @@
+tau=30 measurement window (pilot burn 5200 a.u., 38400 a.u. measured)
+  Nw=   64 reps=32  E=-8531.19 +- 0.16   half2-half1=+0.24+-0.24   cumulative from T0: 5200:-8531.19+-0.16  9000:-8531.23+-0.15  15000:-8531.35+-0.17  24000:-8531.07+-0.22  33000:-8531.30+-0.30
+  Nw=  128 reps=16  E=-8531.33 +- 0.12   half2-half1=+0.70+-0.33   cumulative from T0: 5200:-8531.33+-0.12  9000:-8531.28+-0.14  15000:-8531.23+-0.15  24000:-8530.98+-0.23  33000:-8530.97+-0.26
+  Nw=  256 reps= 8  E=-8531.77 +- 0.18   half2-half1=+0.19+-0.29   cumulative from T0: 5200:-8531.77+-0.18  9000:-8531.76+-0.20  15000:-8531.69+-0.24  24000:-8531.69+-0.29  33000:-8531.57+-0.23
+  Nw=  512 reps= 6  E=-8531.72 +- 0.08   half2-half1=-0.23+-0.22   cumulative from T0: 5200:-8531.72+-0.08  9000:-8531.76+-0.06  15000:-8531.81+-0.05  24000:-8531.79+-0.08  33000:-8531.86+-0.18
+  Nw= 1024 reps= 4  E=-8531.54 +- 0.21   half2-half1=+0.09+-0.11   cumulative from T0: 5200:-8531.54+-0.21  9000:-8531.57+-0.24  15000:-8531.62+-0.21  24000:-8531.52+-0.24  33000:-8531.74+-0.29
+  1/Nw fit: Einf = -8531.77 +- 0.08, slope = 40.8 +- 12.0 uHa/e per (1/walker), chi2/dof = 2.72/3
+  constant fit: -8531.57 +- 0.05, chi2/dof = 14.36/4
+  1/Nw fit excluding Nw=64: Einf = -8531.82 +- 0.10, slope = 57.1 +- 23.5
+  inverse-variance mean of Nw=256,512,1024: -8531.71 +- 0.07
+tau=60 checks
+  repro_paired60_128.series.npz: tau=60 E=-8531.33 +- 0.59 reps=8 steps_total=247
+  t60_w256_r8.series.npz: tau=60 E=-8531.34 +- 0.12 reps=8 steps_total=727
+  t60_w512_r6.series.npz: tau=60 E=-8531.42 +- 0.12 reps=6 steps_total=727
+VMC baselines (own JAX Metropolis, 32 chains x 500 snapshots, seed 3300201)
+  paired17: -8518.83 +- 1.42
+  all23: -8521.19 +- 1.31
+  beyond: -8522.12 +- 1.54

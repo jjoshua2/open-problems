@@ -1,0 +1,13 @@
+step -67 / 160  elapsed 6s  297.1 ms/step
+step -47 / 160  elapsed 12s  296.6 ms/step
+step -27 / 160  elapsed 18s  299.4 ms/step
+step -7 / 160  elapsed 24s  300.3 ms/step
+step 13 / 160  elapsed 30s  300.1 ms/step
+step 33 / 160  elapsed 36s  301.2 ms/step
+step 53 / 160  elapsed 42s  302.3 ms/step
+step 73 / 160  elapsed 48s  301.7 ms/step
+step 93 / 160  elapsed 54s  302.3 ms/step
+step 113 / 160  elapsed 60s  302.4 ms/step
+step 133 / 160  elapsed 66s  301.8 ms/step
+step 153 / 160  elapsed 73s  302.6 ms/step
+DONE /workspace/o33_14_rs90/runs/repro_paired60_128 [-8.531335e+03  5.900000e-01] [9.1296e-01 9.0635e-01 8.5165e-01 4.0000e-05 8.2000e-04]
