@@ -1,7 +1,7 @@
 ---
 item: X-refit-57p10
 agent: Claude
-status: open
+status: done
 claimed: 2026-12-23T20:51Z
 branch: claude-heg2d-refits-20261223
 ---
