@@ -13,7 +13,7 @@ pk=re.search(r'sampled state ([-\d.]+) \+- ([\d.]+)',open(KE+'/fit1.log').read()
 ff=np.load(KE+'/final.npz'); ct=float(ff['ct']) if 'ct' in ff else 0.; used=[r for r in range(1,20) if os.path.exists(f'{KE}/c{r}.npz') and np.array_equal(np.load(f'{KE}/c{r}.npz')['c'],ff['c'])][0]; sm=[int(re.search(r' n (\d+)',f)[1]) for f in fit[:used]]
 tl=open(KE+'/tail.log').read(); tm=re.search(r'top 0.003: .*exactly ([-+\d.]+) \+- ([\d.]+)',tl); h=lambda x,k=8:f'{x/1e6:.{k}f}'; oldE,oldS=INFO['old']; tE,tS=INFO['target']; spin='same and opposite spin' if g.ns==2 else 'electrons of one spin'; ntri=78 if g.ns==2 else 21; sha=hashlib.sha256(open(D+'/params.npz','rb').read()).hexdigest(); dkin=' and '.join(f'{float(r[7]):.0f} +- {float(r[8]):.0f}' for r in runs); worst=max(abs(float(r[7]))/float(r[8]) for r in runs)
 same='' if INFO.get('packaged',True) else INFO['oldnote']
-first=INFO.get('first') or (f'**Correction.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron, which was too low for the state it carried. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.' if oldE<E else f'**Update.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.')
+ag=INFO.get('again'); first=(INFO['first'].format(E=h(E),S=h(S),oE=h(oldE),oS=h(oldS)) if INFO.get('first') else '') or (f'**Correction.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron, which was too low for the state it carried. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.' if oldE<E else f'**Update.** This entry first gave {h(oldE)} +- {h(oldS)} Ha per electron. Direct sampling puts that state at {h(pE)} +- {h(pS)}. The entry now carries a refitted, lower state.')
 txt=f'''# HEG2D/{inst}: refitted size-transfer Slater-Jastrow-backflow state
 
 {first}
@@ -23,7 +23,7 @@ txt=f'''# HEG2D/{inst}: refitted size-transfer Slater-Jastrow-backflow state
 - the pair{', charge-shell and spin-shell' if g.ns==2 else ' and charge-shell'} coefficients, the backflow coefficients, and the strengths of the amplitude terms, which were fixed numbers before;
 - a three-electron term with {ntri} coefficients: products of bounded neighbor vectors, from Gaussians of six widths, for {spin}.{f' The exponent of each electron, w, enters as c tanh(w / c) with c = {ct:g}, so a crowd of electrons cannot collect weight.' if ct else ''}
 
-The displacement cost of the old layer is now zero. The fit used the linear method over {used} round{'s' if used>1 else ''} of {min(sm):,}{f' to {max(sm):,}' if max(sm)>min(sm) else ''} samples each, chosen on held-out chains.
+The displacement cost of the old layer is now zero. The fit used the linear method{ag if ag else ''} over {used} {'more ' if ag else ''}round{'s' if used>1 else ''} of {min(sm):,}{f' to {max(sm):,}' if max(sm)>min(sm) else ''} samples each, chosen on held-out chains.
 
 ## Measurement
 
@@ -72,4 +72,4 @@ date: "2026-12-23"
 name=INFO['folder'].split('_',1)[1]; O=f'{KE}/entry/submissions/HEG2D/{inst}/2026-12-23_{name}'; os.makedirs(O,exist_ok=True)
 log=txt+'\n# Sampler output\n\nEach line: block of 1,280 samples, acceptance (exact weight, mean, surrogate), energy and error in microhartree per electron, spread, time.\n'+''.join(f'\n## Run {k}\n'+open(f'{KE}/f{k}.log').read() for k in (1,2))
 for f,t in (('README.md',txt),('metadata.yaml',meta),('log.txt',log)): open(f'{O}/{f}','w').write(t)
-print(json.dumps(dict(cell=cell,pr=INFO['pr'],new=[E,S],packaged=[pE,pS],old=INFO['old'],target=INFO['target'],gain=[pE-E,(pS**2+S**2)**.5],crowd=[dr[1],int(dr[2]),int(dr[3])],gates=gates,maps_failing=bad,kin=dkin,kin_tail=[float(tm[1]),float(tm[2])],rhat=max(float(r[4]) for r in runs),stuck=[r[9] for r in runs],halves=[(float(r[5])-float(r[6])) for r in runs])))
+print(json.dumps(dict(cell=cell,pr=INFO['pr'],new=[E,S],packaged=INFO.get('oldstate',[pE,pS]),old=INFO['old'],target=INFO['target'],gain=[oldE-E,(oldS**2+S**2)**.5] if ag else [pE-E,(pS**2+S**2)**.5],crowd=[dr[1],int(dr[2]),int(dr[3])],gates=gates,maps_failing=bad,kin=dkin,kin_tail=[float(tm[1]),float(tm[2])],rhat=max(float(r[4]) for r in runs),stuck=[r[9] for r in runs],halves=[(float(r[5])-float(r[6])) for r in runs])))

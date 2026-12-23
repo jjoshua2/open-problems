@@ -1,9 +1,9 @@
-57p10 /mnt/project-files/heg2d-refits/57p10/final.npz log psi, entry form against the kernels: spread 4.563968403203944e-08 of 5.06933071678657
+57p10 /mnt/project-files/heg2d-refits/57p10/final.npz log psi, entry form against the kernels: spread 4.563968758475312e-08 of 5.069330716786574
 57p10 gate antisymmetry 3.197442310920451e-14 True
-57p10 gate twist 5.684341886080802e-14 True
-57p10 local energy, verifier -84753.52277347003 ours -84753.4971590502
-57p10 local energy, verifier -84759.93597502058 ours -84759.9205735813
-57p10 local energy, verifier -84785.1179670536 ours -84785.13562316392
+57p10 gate twist 5.3290705182007514e-14 True
+57p10 local energy, verifier -84753.52281314947 ours -84753.49715905018
+57p10 local energy, verifier -84759.93596510071 ours -84759.9205735813
+57p10 local energy, verifier -84785.11794721389 ours -84785.1356231639
 RESULT gates True maxdiff 0.026
 inverse check 4.3869352595038436e-11 samples 512
 ('all', 0.98) mean B -4.4 max 0.8 fractions [0. 0. 0.] not invertible 0 ok
@@ -27,3 +27,6 @@ inverse check 4.3869352595038436e-11 samples 512
 ('pair', 0.1) mean B -15.1 max -2.6 fractions [0. 0. 0.] not invertible 0 ok
 ('pair', 0.1) mean B -15.0 max -4.4 fractions [0. 0. 0.] not invertible 0 ok
 maps failing 0
+57p10: ordinary log weight 1.3 +- 5.9, highest 15.5; 96 droplets
+  round 1: outside 0, above 0, droplets of 4 or more left 0, log weight -14 to 16.0  25s
+RESULT 57p10 PASS droplets left 0 above ordinary 0 highest 16.0

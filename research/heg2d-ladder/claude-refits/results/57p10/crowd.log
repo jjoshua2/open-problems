@@ -1,0 +1,10 @@
+57p10 three-electron term: largest eigenvalue 1.73, limit 10.4 per electron
+ordinary chains: log weight 1.5 +- 5.9, highest 16.4
+climbed from crowded starts: highest 48.9 (stripe 0.6), then [48.9, 48.9, 48.9, 48.9, 48.9]; from ordinary starts: 48.0 to 48.9  7s
+  crowding of the highest one (0 even, 1 a single point): 0.00
+  after 55 trajectories: 0 of 176 outside the ordinary range, highest 15.4, lowest -16.3  9s
+  after 70 trajectories: 0 of 176 outside the ordinary range, highest 15.1, lowest -13.9  12s
+  after 85 trajectories: 0 of 176 outside the ordinary range, highest 14.4, lowest -23.8  15s
+  after 100 trajectories: 0 of 176 outside the ordinary range, highest 15.0, lowest -22.3  18s
+energy of the relaxed crowded starts -84567.8 +- 13.9   25s
+RESULT 57p10 PASS trapped 0 of 176 highest climbed 48.9 ordinary 48.9
