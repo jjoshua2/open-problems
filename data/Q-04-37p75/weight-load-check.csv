@@ -1,0 +1,108 @@
+upstream_pr,instance,framework,sha256_matches,opens,note,checkpoint_url
+15,HEG2D/square_26_P_13_13_50,jax,yes,yes,ok 14 arrays,https://github.com/jjoshua2/open-problems/raw/695663ab62c9a365d1d2ce87763f6b083950389c/research/heg2d-rs50/neural/HEG2D-laws/laws/coulomb4_8/scaled_310052.npz
+16,HEG2D/square_21_P_21_0_75,jax,yes,yes,ok 7 arrays,https://github.com/jjoshua2/open-problems/raw/ceb592c3e95a776b70c512b3f20e4aa0903efb81/qmbl-heg2d-sjb/capped/states/square_21_P_21_0_75/params.npz
+17,HEG2D/square_37_P_37_0_40,jax,yes,yes,ok 17 arrays,https://github.com/jjoshua2/open-problems/raw/8d95d6e462a765877c80f000c2c5803e3f466b07/qmbl-heg2d-sjb/capped/states/square_37_P_37_0_40/params.npz
+19,HEG2D/square_58_P_29_29_50,jax,yes,yes,ok 13 arrays,https://github.com/jjoshua2/open-problems/raw/8d95d6e462a765877c80f000c2c5803e3f466b07/qmbl-heg2d-sjb/capped/states/square_58_P_29_29_50/params.npz
+20,HEG2D/square_42_P_21_21_50,jax,yes,yes,ok 10 arrays,https://github.com/jjoshua2/open-problems/raw/ceb592c3e95a776b70c512b3f20e4aa0903efb81/qmbl-heg2d-sjb/capped/states/square_42_P_21_21_50/params.npz
+21,HEG2D/square_74_P_37_37_50,jax,yes,yes,ok 13 arrays,https://github.com/jjoshua2/open-problems/raw/8d95d6e462a765877c80f000c2c5803e3f466b07/qmbl-heg2d-sjb/capped/states/square_74_P_37_37_50/params.npz
+22,HEG2D/square_37_P_37_0_75,jax,yes,yes,ok 10 arrays,https://github.com/jjoshua2/open-problems/raw/ceb592c3e95a776b70c512b3f20e4aa0903efb81/qmbl-heg2d-sjb/capped/states/square_37_P_37_0_75/params.npz
+38,HEG2D/square_21_P_21_0_30,jax,yes,yes,ok 9 arrays,https://github.com/jjoshua2/open-problems/raw/8bf350343b417d6038f1da7d830580800996e9c5/qmbl-heg2d-21p30-upgrade/states/square_21_P_21_0_30/params.npz
+39,HEG2D/square_21_P_21_0_40,jax,yes,yes,ok 7 arrays,https://github.com/jjoshua2/open-problems/raw/02b5cea53e2e459f139136103f1ed5338f3d6322/qmbl-heg2d-three-body/states/square_21_P_21_0_40/params.npz
+40,HEG2D/square_37_P_37_0_30,jax,yes,yes,ok 9 arrays,https://github.com/jjoshua2/open-problems/raw/8b86c4ee36395220f4c52c29db08b415cf62f981/qmbl-heg2d-37p30-upgrade/states/square_37_P_37_0_30/params.npz
+41,HEG2D/square_26_P_13_13_20,jax,yes,yes,ok 11 arrays,https://github.com/jjoshua2/open-problems/raw/4095a4d9d329d48fa43d557d7b7df9395f39caae/qmbl-heg2d-26b20-upgrade/states/square_26_P_13_13_20/params.npz
+42,HEG2D/square_26_P_13_13_30,jax,yes,yes,ok 37 arrays,https://github.com/jjoshua2/open-problems/raw/851419b14217eaee5c73ff9491fcd2403f9fc664/qmbl-heg2d-ode-combined/states/square_26_P_13_13_30/params.npz
+43,HEG2D/square_42_P_21_21_30,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/6b5e5ce13673d3b9ff8eaa7475fbf159d2411c4b/qmbl-heg2d-42b30-refit/states/square_42_P_21_21_30/params.npz
+44,HEG3D/sc_14_P_7_7_80,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/open-problems/raw/2b35a02f60e3c9f1086bf819e5302105bf46fd71/research/heg-periodic-fields/unified/params-rs80.npz
+45,HEG2D/square_26_P_13_13_10,jax,yes,yes,ok 3 arrays,https://github.com/jjoshua2/open-problems/raw/0a59166256203d34ff0f0f73daa18f78e3cedfd4/qmbl-heg2d-periodic-fields/states/square_26_P_13_13_10/params.npz
+46,HEG2D/square_21_P_21_0_20,jax,yes,yes,ok 7 arrays,https://github.com/jjoshua2/open-problems/raw/ec04e980df8a7bc1a630ad19aa60919ea59405f0/qmbl-heg2d-rs20-three-body/states/square_21_P_21_0_20/params.npz
+47,HEG2D/square_37_P_37_0_20,jax,yes,yes,ok 4 arrays,https://github.com/jjoshua2/open-problems/raw/0a59166256203d34ff0f0f73daa18f78e3cedfd4/qmbl-heg2d-periodic-fields/states/square_37_P_37_0_20/params.npz
+48,HEG2D/square_42_P_21_21_20,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/346dc6c633368475e043d4920df22d02e38c9b5b/qmbl-heg2d-42b20-upgrade/states/square_42_P_21_21_20/params.npz
+49,HEG3D/sc_14_P_7_7_70,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_70/params.npz
+50,HEG3D/sc_14_P_7_7_60,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_60/params.npz
+51,HEG3D/sc_14_P_7_7_40,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_40/params.npz
+52,HEG3D/sc_14_P_7_7_30,jax,yes,yes,ok 3 arrays,https://github.com/jjoshua2/open-problems/raw/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-modes/states/sc_14_P_7_7_30/params.npz
+53,HEG2D/square_37_P_37_0_10,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/2a219a3529198a321fb6f8c30f25af5ebf4d320a/research/heg2d-rs50/neural/HEG2D-size/submission-3710/params.npz
+54,HEG2D/square_57_P_57_0_10,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/582d12573e8a3eb2a9ac3a71c513aa8a15fe5d3d/research/heg2d-rs50/neural/HEG2D-size/submission-57p10/params.npz
+55,HEG2D/square_74_P_37_37_10,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/68900f498ffa4f3fdd2d9a3274a4afc6863a05ba/research/heg2d-rs50/neural/HEG2D-size/submission-74b10/params.npz
+56,HEG2D/square_114_P_57_57_10,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/3bedde16052bdd3060e26800295fe0c5d86a9c92/research/heg2d-rs50/neural/HEG2D-size/submission-114b10/params.npz
+57,HEG2D/square_74_P_37_37_20,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/48124283334a00378aae9e085d4c500239625184/research/heg2d-rs50/neural/HEG2D-size/submission-74b20/params.npz
+63,HEG2D/square_113_P_113_0_10,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/01f03887e161510e51dfa481e94fad2b9d2e2a48/research/heg2d-rs50/neural/HEG2D-size/submission-113p10/params.npz
+65,HEG3D/sc_14_P_7_7_90,jax,yes,yes,ok 5 arrays,https://github.com/jjoshua2/open-problems/raw/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_90/params.npz
+66,HEG2D/square_57_P_57_0_20,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/f2bbaaf5248476719cad783351c9a88056937397/qmbl-heg2d-classic-transfer/square_57_P_57_0_20/params.npz
+67,TFIsing/chain_8_P_2,flax,yes,yes,ok 1 arrays,https://github.com/jjoshua2/open-problems/raw/509e2ba6f8de729100dad58f12b4cf7055c1ef42/qmbl-other-families/states/TFIsing_chain_8_P_2/state.msgpack
+68,TFIsing/chain_8_P_0.5,flax,yes,yes,ok 1 arrays,https://github.com/jjoshua2/open-problems/raw/509e2ba6f8de729100dad58f12b4cf7055c1ef42/qmbl-other-families/states/TFIsing_chain_8_P_0.5/state.msgpack
+74,HEG2D/square_58_P_29_29_30,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/4d07187a9bdeb4ecf85aa9718d94c11825676082/qmbl-heg2d-classic-transfer/square_58_P_29_29_30/params.npz
+75,HEG2D/square_58_P_29_29_20,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/1e0246c39c7aeb87c2102571618e78119870caf4/qmbl-heg2d-classic-transfer/square_58_P_29_29_20/params.npz
+76,HEG2D/square_58_P_29_29_10,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/6921a03785d8dbe2a121d3669faf3bb7134a53f6/qmbl-heg2d-classic-transfer/square_58_P_29_29_10/params.npz
+77,HEG2D/square_69_P_69_0_10,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/182250cd7939b0490c90e962b5953a00031356ae/qmbl-heg2d-classic-transfer/square_69_P_69_0_10/params.npz
+79,HEG2D/square_74_P_37_37_5,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/77dc3fa234270556a3f0dc7e85ad70d52961ec36/qmbl-heg2d-74b-transfer-spin3/states/square_74_P_37_37_5/params.npz
+82,Impurity/TB-DMFT_9,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-impurity/TB-DMFT_9-chi1200sz-state-real-gz.h5
+84,Impurity/TB-DMFT-SOC_9,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-impurity/TB-DMFT-SOC_9-chi800-state-gz.h5
+86,HEG2D/square_18_P_9_9_0.1,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_18_P_9_9_0.1.npz
+86,HEG2D/square_18_P_9_9_0.5,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_18_P_9_9_0.5.npz
+86,HEG2D/square_18_P_9_9_1,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_18_P_9_9_1.npz
+86,HEG2D/square_18_P_9_9_2,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_18_P_9_9_2.npz
+86,HEG2D/square_26_P_13_13_0.1,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_26_P_13_13_0.1.npz
+86,HEG2D/square_26_P_13_13_0.5,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_26_P_13_13_0.5.npz
+86,HEG2D/square_42_P_21_21_0.1,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_42_P_21_21_0.1.npz
+86,HEG2D/square_42_P_21_21_0.5,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_42_P_21_21_0.5.npz
+89,Hchain/chain_22_O_R1.4_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1.4_sto6g_rhf.npz
+89,Hchain/chain_22_O_R1.8_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1.8_sto6g_rhf.npz
+89,Hchain/chain_22_O_R1_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1_sto6g_rhf.npz
+89,Hchain/chain_22_O_R2.8_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R2.8_sto6g_rhf.npz
+90,HEG3D/fcc_54_P_27_27_2,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/heg-planewave/params/HEG3D_fcc_54_P_27_27_2.npz
+90,Hchain/chain_22_O_R1.4_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1.4_sto6g_rhf.npz
+90,Hchain/chain_22_O_R1.8_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1.8_sto6g_rhf.npz
+90,Hchain/chain_22_O_R1_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R1_sto6g_rhf.npz
+90,Hchain/chain_22_O_R2.8_sto6g,det,yes,yes,"ok phi_dn(22, 11),phi_up(22, 11)",https://github.com/jjoshua2/qmbl-artifacts/raw/4c055aafde8cd8e00d4fea09525c51cc24ce20cf/checkpoints/hchain/chain_22_O_R2.8_sto6g_rhf.npz
+92,HEG2D/square_74_P_37_37_5,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/deaba4a031ef05914140cd3c748193c1539646de/research/heg2d-rs50/neural/HEG2D-size/submission-74b5/params.npz
+93,HEG2D/square_42_P_21_21_10,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/8cdfcefeabf37d58b25ab55138049ae392e3a4e7/research/heg2d-rs50/neural/HEG2D-size/submission-42b10/params.npz
+94,HEG2D/square_114_P_57_57_20,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/d958492a1bca37a0bdc274005ba2c32f3bc39e78/research/heg2d-rs50/neural/HEG2D-size/submission-114b20/params.npz
+95,HEG2D/square_74_P_37_37_30,jax,yes,no,FAIL ExtraData: unpack(b) received extra data.,https://github.com/jjoshua2/open-problems/raw/b32df4cfd4311add9abeb2335fe654ba7eb54eb9/research/heg2d-ext30/submission-ext30/checkpoint.json
+96,HEG2D/square_113_P_113_0_5,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/e2a2cda48ec922a706210c9eaffa2f7854fb7259/research/heg2d-rs50/neural/HEG2D-size/submission-113p5/params.npz
+97,HEG2D/square_114_P_57_57_5,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/09758985f267f6a32ad7aebe502720c79f0abe02/research/heg2d-rs50/neural/HEG2D-size/submission-114b5/params.npz
+98,HEG2D/square_74_P_37_37_20,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/048978cdddf2250dfac5bf211c35781b13f07e21/research/heg2d-rs50/neural/HEG2D-size/submission-74b20-layer2/params.npz
+99,HEG3D/sc_66_P_33_33_5,jax,yes,yes,ok 9 arrays,https://github.com/jjoshua2/open-problems/raw/b0a32c047167fc325125ce7e9c1fb0ba4e54d977/research/heg3d-sc66/submission-sc66b5/params.npz
+100,HEG3D/sc_114_P_57_57_20,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/234947d64eae383eb354cc161e16d3248446fd2f/research/heg3d-sc114/submission-sc114b20/params.npz
+109,tJ/square_64_P_h8_J0.4,flax,yes,yes,ok 7 arrays,https://github.com/jjoshua2/open-problems/raw/de8884941d076ee2cffee8778d68d5a9dae574af/research/tj-basis/submission-basis/state.msgpack
+110,HEG2D/square_57_P_57_0_5,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/aaa03d396a7f79f0f2e2642d28a369ae1abbe7db/research/heg2d-rs50/neural/HEG2D-size/submission-57p5/params.npz
+112,HEG3D/sc_66_P_33_33_20,jax,yes,yes,ok 9 arrays,https://github.com/jjoshua2/open-problems/raw/455f15764fe8195c9060c03ee3fd2bf79cd2f9da/research/heg3d-sc66/submission-sc66b20/params.npz
+114,HEG2D/square_113_P_113_0_20,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/76ed867214b2f98e207a31353581424a54e87d01/research/heg2d-rs50/neural/HEG2D-size/submission-113p20/params.npz
+115,HEG2D/square_57_P_57_0_40,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/a3862470d2ccbbba16b87a8dc7ee6d98b1d569a6/research/heg2d-rs50/neural/HEG2D-size/submission-57p40/params.npz
+116,HEG2D/square_69_P_69_0_30,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/d79a3d2cd6e80c7918b598213dcf76dc2ae5846f/research/heg2d-rs50/neural/HEG2D-size/submission-69p30/params.npz
+119,Impurity/TB-DMFT_19,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-impurity/TB-DMFT_19-chi1600-state-gz.h5
+120,HEG3D/sc_66_P_33_33_2,jax,yes,yes,ok 10 arrays,https://github.com/jjoshua2/open-problems/raw/a379e410d084cd73534ae5e713cb422523d3122e/research/heg3d-sc66b2/submission-sc66b2/params.npz
+121,HEG3D/sc_162_P_81_81_20,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/deb6172a8634684a1f32eedecb13173955de2b98/research/heg3d-sc162/submission-sc162b20/params.npz
+124,HEG3D/sc_114_P_57_57_2,jax,yes,yes,ok 10 arrays,https://github.com/jjoshua2/open-problems/raw/80a2119d014dec623a398eb5acbc8df744a004f4/research/heg3d-sc114b2/submission-sc114b2/params.npz
+125,HEG3D/sc_114_P_57_57_0.5,jax,yes,yes,ok 10 arrays,https://github.com/jjoshua2/open-problems/raw/427b0fca56241a91311938a87880c26129a55aed/research/heg3d-sc114b05/submission-sc114b05/params.npz
+126,HEG3D/fcc_102_P_51_51_2,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/b8827a4cdb04a3dfa8a3e2a817143d86f187c6dc/research/heg3d-fcc102b2/submission-fcc102b2/params.npz
+127,HEG3D/fcc_178_P_89_89_2,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/941876ffcc433bceba1e9dcbdbe2be9f9b98fe52/research/heg3d-fcc178b2/submission-fcc178b2/params.npz
+128,HEG3D/fcc_226_P_113_113_2,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/c5a1d4481b05419de2a95306ce403e391d2c59b9/research/heg3d-fcc226b2/submission-fcc226b2/params.npz
+129,HEG3D/sc_162_P_81_81_10,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/169c6ab1bfe14839e0e71b04e17654a381dd6f62/research/heg3d-sc162-rs10/submission-sc162b10/params.npz
+130,HEG2D/square_26_P_13_13_5,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_26_P_13_13_5/params.npz
+131,HEG2D/square_37_P_37_0_5,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_37_P_37_0_5/params.npz
+133,HEG2D/square_57_P_57_0_30,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_57_P_57_0_30/params.npz
+134,HEG2D/square_58_P_29_29_1,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_58_P_29_29_1/params.npz
+135,HEG2D/square_58_P_29_29_5,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_58_P_29_29_5/params.npz
+136,HEG2D/square_69_P_69_0_5,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_69_P_69_0_5/params.npz
+137,HEG2D/square_69_P_69_0_20,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_69_P_69_0_20/params.npz
+138,Hubbard/rectangular-8x48_384_P_176_8,python,yes,yes,"ok M_dn(384, 176),M_up(384, 176),g_gutz(),g_dh1(),g_dh2(),Vc(384, 384),Vs(384, 384)",https://github.com/jjoshua2/open-problems/raw/fa9dbff7689ccfda76424b8de47d9a070147d299/qmbl-hubbard-8x48/state.npz
+139,HEG2D/square_74_P_37_37_1,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_74_P_37_37_1/params.npz
+140,HEG3D/sc_66_P_33_33_10,jax,yes,yes,ok 5 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-sc66-sjb/qmbl-heg3d-three-body/states/sc_66_P_33_33_10/params.npz
+141,HEG2D/square_114_P_57_57_30,jax,yes,no,FAIL ExtraData: unpack(b) received extra data.,https://github.com/jjoshua2/open-problems/raw/00423fe7e3a3f188ba41baf820b65eace1799675/research/heg2d-crowd30/submission-crowd30/checkpoint.json
+142,HEG2D/square_42_P_21_21_5,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-classic-transfer/qmbl-heg2d-classic-transfer/square_42_P_21_21_5/params.npz
+145,HEG3D/sc_66_P_33_33_1,jax,yes,yes,ok 5 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-sc66-sjb/qmbl-heg3d-three-body/states/sc_66_P_33_33_1/params.npz
+146,HEG2D/square_114_P_57_57_30,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-114-30-exchange-code/qmbl-heg2d-114-30-exchange/params.npz
+147,HEG2D/square_74_P_37_37_30,jax,yes,yes,ok 2 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg2d-74-30-exchange-code/qmbl-heg2d-74-30-exchange/params.npz
+148,HEG3D/bcc_64_P_32_32_80,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-bcc64-32-32-80-code/qmbl-heg3d-bcc64-32-32-80/params.npz
+149,HEG3D/bcc_64_P_32_32_90,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-bcc64-32-32-90-code/qmbl-heg3d-bcc64-32-32-90/params.npz
+151,HEG2D/square_69_P_69_0_40,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/c15fd31fc2493699b13b9f5184cc3ea04afecd78/research/heg2d-ladder/submission-69p40/params.npz
+152,HEG2D/square_90_P_45_45_30,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/5dcdf1025d1793d83b7babead5a02bd1fdd6d520/research/heg2d-ladder/submission-90b30/params.npz
+156,HEG3D/bcc_64_P_32_32_100,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-bcc64-32-32-100-code/qmbl-heg3d-bcc64-32-32-100/params.npz
+158,HEG2D/square_114_P_57_57_50,jax,yes,yes,ok 6 arrays,https://github.com/jjoshua2/open-problems/raw/502db22963ef81f17d0823bab322c5acc7238af8/research/heg2d-ladder/submission-114b50/params.npz
+159,HEG3D/bcc_64_P_64_0_80,jax,yes,yes,ok 8 arrays,https://github.com/jjoshua2/open-problems/raw/qmbl-heg3d-bcc64-64-0-80-code/qmbl-heg3d-bcc64-64-0-80/params.npz
+160,TFIsing/square_64_O_3,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/TFIsing-square_64_O_3-chi384.h5
+161,TFIsing/square_100_O_3,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/TFIsing-square_100_O_3-chi384.h5
+162,TFIsing/square_121_O_3,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/TFIsing-square_121_O_3-chi512.h5
+163,TFIsing/square_121_O_2.9,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/TFIsing-square_121_O_2.9-chi512.h5
+164,TFIsing/square_121_O_2.8,mps,yes,yes,every array read with h5py; mps-score not run,https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/TFIsing-square_121_O_2.8-chi512.h5
