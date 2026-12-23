@@ -7,10 +7,7 @@ plus flat-profile wavelength correction W+(q2/4-q4/48)H(q)
 (erf/erfc via incomplete gamma for verifier export allowlist).
 Packaged log-amplitude change matches research moments f.b to ~5e-13.
 
-Entrant energy -0.08527577 +/- 0.00005838 Ha/electron (24 chains x 80,
-exact reweighting, ESS 0.087), vs listed classic Tanatar-Ceperley
--0.084230 and Kwon-Ceperley-Martin -0.084165 (no patunz/modern row):
-about 1046 microHa/electron below listed.
+Entrant energy -0.08513325 +/- 0.00001520 Ha/electron, sampled directly from this state: 32 independent chains x 1500 positions, log-amplitude R-hat 1.005. This replaces the first value, -0.08527577 +/- 0.00005838, which was reweighted from the base state with an ESS of 0.087. It is about 903 microHa/electron below the listed Tanatar-Ceperley -0.084230. This is our own CPU sampling with separate code that matches this state's log amplitude to 4e-12. It is not a verifier run.
 
 Compression safeguard: B_c worst packaged state (4 configs)
 -18707/-5923/-483 at c=0.14/0.5/0.85; base-state screen
