@@ -4,13 +4,14 @@ import ctypes as ct, os, subprocess, numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 N = int(os.environ.get("NE", 26))
+U = int(os.environ.get("NU", N // 2))  # electrons with spin up
 H = 2 * N
-SO = f"{HERE}/engine{N}.so"
+SO = f"{HERE}/engine{N}.so" if U == N // 2 else f"{HERE}/engine{N}_{U}.so"
 if not os.path.exists(SO) or os.path.getmtime(SO) < max(
     os.path.getmtime(f"{HERE}/{a}")
     for a in ("engine.cpp", "exchange.h", "clock.h", "cheap.h", "fast.h", "fields.h", "mover.h")
 ):
-    subprocess.run(["bash", HERE + "/build.sh", str(N)], check=True)
+    subprocess.run(["bash", HERE + "/build.sh", str(N), str(U)], check=True)
 lib = ct.CDLL(SO)
 P = ct.c_void_p
 D = ct.c_double

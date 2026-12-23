@@ -21,7 +21,7 @@ from jax.sharding import NamedSharding, Mesh, PartitionSpec
 
 env = lambda name, default: float(os.environ.get(name, default))
 N, H, RS = fn.N, fn.H, env("RS", 30)
-C = js.Cell(N, RS)
+C = js.Cell(N, RS, fn.U)
 K = C.K
 STEP = env("STEP", 0.13 * (26 / N) ** 0.55 * (30 / RS) ** 0.25)
 MU, SUB, EFF = (
@@ -88,8 +88,11 @@ def form(D, T0, T=None):
 
 
 def dressing(E, g2):
-    """a factor for a state from its own samples of the local energy and |grad log psi|^2, nothing fitted: T = d N / (8 t) with t the kinetic energy per electron"""
-    T = 2 * N / (8 * K * g2.mean())
+    """a factor for a plain state from its own samples of the local energy and |grad log psi|^2, nothing fitted.
+
+    T = d N / (16 t), t = kinetic energy per electron: the inverse energy of four quanta of the mean zero-point motion (4 t / d each).
+    After a joint refit T comes out near twice that, d N / (8 t)."""
+    T = 2 * N / (16 * K * g2.mean())
     md = np.median(E)
     g = np.median(g2)
     return np.array([T, -(3**0.5) * 4 * 1.4826 * np.median(np.abs(E - md)), md, 2 * g, 2.8 * g]), 0.8 * T

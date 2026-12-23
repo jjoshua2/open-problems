@@ -1,4 +1,4 @@
-// Balanced closed-shell 2D electron gas (square cell, Gamma) with interchangeable nodes.
+// Closed-shell 2D electron gas (square cell, Gamma) with interchangeable nodes.
 // SPDX-License-Identifier: Apache-2.0
 //
 // Coordinates are in units of rs. Every quantity that enters log|psi| carries its value, its full gradient and
@@ -21,8 +21,13 @@ using std::vector;
 #ifndef NE
 #define NE 26
 #endif
-constexpr int N = NE, U = N / 2, H = 2 * N,
-              PAD = (H + 7) / 8 * 8;  // balanced cells with closed shells; -DNE=42 for 42 electrons
+#ifndef NU
+#define NU (NE / 2)
+#endif
+// -DNE=42 for 42 electrons, -DNU=21 for 21 of them with spin up; both spins have closed shells
+constexpr int N = NE, U = NU, H = 2 * N, PAD = (H + 7) / 8 * 8;
+// equal numbers: one pairing matrix between the spins.  Otherwise: one matrix of plane waves for each spin
+constexpr bool PAIR = 2 * U == N;
 constexpr double pi = M_PI;
 static inline double sq(double x) { return x * x; }
 
@@ -223,8 +228,7 @@ struct Gas {
 
   // Gauss-Jordan inverse with row pivoting, log|det| and sign.
   template <class T>
-  void inverse(vector<T> &A, vector<T> &B, T &ld, double &sg) const {
-    const int m = U;
+  void inverse(vector<T> &A, vector<T> &B, T &ld, double &sg, const int m = U) const {
     B.assign(m * m, T(0.));
     for (int i = 0; i < m; i++) B[i * m + i] = T(1.);
     ld = T(0.);
@@ -254,8 +258,7 @@ struct Gas {
     }
   }
   template <class T>
-  void logdet(vector<T> &A, T &ld, double &sg) const {
-    const int m = U;
+  void logdet(vector<T> &A, T &ld, double &sg, const int m = U) const {
     ld = T(0.);
     sg = 1;
     for (int i = 0; i < m; i++) {
@@ -539,6 +542,34 @@ struct Gas {
   static double lift(double, double f, double, double) { return f; }
   static F lift(const F &a, double f, double g, double h) { return chain(a, f, g, h); }
 
+  // rows: the electrons first .. first + m - 1 of one spin; columns: 1, cos and sin of the (m - 1) / 2 shortest waves
+  template <class T>
+  void orbitals(const T *y, int first, int m, vector<T> &A) const {
+    A.assign(m * m, T(1.));
+    for (int i = 0; i < m; i++)
+      for (int q = 0; q < (m - 1) / 2; q++) {
+        const T *r = y + 2 * (first + i);
+        T t = w[q].kx * r[0] + w[q].ky * r[1];
+        A[i * m + 2 * q + 1] = Cos(t);
+        A[i * m + 2 * q + 2] = Sin(t);
+      }
+  }
+  template <class T>
+  void blocks(const T *y, T &ld, double &sg) const {
+    static thread_local vector<T> A;
+    ld = T(0.);
+    sg = 1;
+    for (int s = 0; s < 2; s++) {
+      const int m = s ? N - U : U;
+      if (!m) continue;
+      T l;
+      double t;
+      orbitals(y, s * U, m, A);
+      logdet(A, l, t, m);
+      ld = ld + l;
+      sg *= t;
+    }
+  }
   // Pair matrix M_ij = 1 + 2 sum_occ cos q.(y_i - y_j) + 2 sum_s c[14+s] sum_shell cos q.(y_i - y_j)
   template <class T>
   void phases(const T *y, vector<T> &co, vector<T> &si, vector<double> &wt) const {
@@ -608,6 +639,7 @@ struct Gas {
     static thread_local vector<double> wt;
     y.resize(H);
     smooth(x, J, y.data());
+    if (!PAIR) return blocks(y.data(), ld, sg);
     phases(y.data(), co, si, wt);
     pairs(co, si, wt, M);
     if (kind == 2) {
@@ -624,6 +656,10 @@ struct Gas {
     y.resize(H);
     T J, ld;
     smooth(x, J, y.data());
+    if (!PAIR) {
+      blocks(y.data(), ld, sg);
+      return J + ld;
+    }
     phases(y.data(), co, si, wt);
     pairs(co, si, wt, M);
     if (kind == 2) {

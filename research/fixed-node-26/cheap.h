@@ -207,6 +207,45 @@ struct Cheap {
     lap += d1 * la - 7 * r2 * r2 * r / 1.5 * std::pow(z, -13. / 6) * g2;
   }
   // returns B; g = grad log phi, g2 = |g|^2
+  // one spin with its own matrix of plane waves: electrons first .. first + m - 1, c and s = cos and sin of the waves
+  // at the moved positions.  Gradient of log|det| into Gy and, if Hy is given, its second derivatives into Hy
+  void block(const Gas &G, const double *c, const double *s, int first, int m, double *Gy, double *Hy) const {
+    if (!m) return;
+    static thread_local vector<double> A, I, D;
+    A.assign(m * m, 1.);
+    for (int i = 0; i < m; i++)
+      for (int q = 1; q <= (m - 1) / 2; q++) {
+        A[i * m + 2 * q - 1] = c[(first + i) * norb + q];
+        A[i * m + 2 * q] = s[(first + i) * norb + q];
+      }
+    double ld, sg;
+    G.inverse(A, I, ld, sg, m);  // I A = 1
+    D.assign(2 * m * m, 0.);     // D[a][i][j] = sum_q (d_a A_iq) I_qj
+    for (int i = 0; i < m; i++)
+      for (int q = 1; q <= (m - 1) / 2; q++) {
+        const double ci = c[(first + i) * norb + q], si = s[(first + i) * norb + q], *z = &I[(2 * q - 1) * m];
+        for (int a = 0; a < 2; a++) {
+          double *d = &D[(a * m + i) * m];
+          const double w = orb[3 * q + a];
+#pragma omp simd
+          for (int j = 0; j < m; j++) d[j] += w * (ci * z[m + j] - si * z[j]);
+        }
+      }
+    for (int i = 0; i < m; i++)
+      for (int a = 0; a < 2; a++) Gy[2 * (first + i) + a] = D[(a * m + i) * m + i];
+    if (!Hy) return;
+    for (int i = 0; i < m; i++)
+      for (int a = 0; a < 2; a++) {
+        double *h = Hy + (2 * (first + i) + a) * H + 2 * first;
+        for (int j = 0; j < m; j++)
+          for (int b_ = 0; b_ < 2; b_++) h[2 * j + b_] = -D[(a * m + i) * m + j] * D[(b_ * m + j) * m + i];
+        for (int q = 1; q <= (m - 1) / 2; q++) {
+          const double t =
+              c[(first + i) * norb + q] * I[(2 * q - 1) * m + i] + s[(first + i) * norb + q] * I[2 * q * m + i];
+          for (int b_ = 0; b_ < 2; b_++) h[2 * i + b_] -= orb[3 * q + a] * orb[3 * q + b_] * t;
+        }
+      }
+  }
   double operator()(const Gas &G, const double *x, double *g, double &g2, bool complete) const {
     alignas(64) double sx[N], sy[N], cx[N], cy[N], h1[N][N], SX[N][N], SY[N][N], ZX[N][N], ZY[N][N], y[H], F[H], Gy[H],
         LY[H];
@@ -359,48 +398,54 @@ struct Cheap {
         s[i * norb + q] = v[i];
       }
     }
-    for (int i = 0; i < U; i++)
-      for (int j = 0; j < U; j++) {
-        double t = 0;
-        const double *a = &c[i * norb], *d = &s[i * norb], *e = &c[(U + j) * norb], *f = &s[(U + j) * norb];
-        for (int q = 0; q < norb; q++) t += orb[3 * q + 2] * (a[q] * e[q] + d[q] * f[q]);
-        M[i * U + j] = t;
-      }
-    double ld, sg;
-    G.inverse(M, Bi, ld, sg);  // Bi M = 1
     std::fill(Gy, Gy + H, 0.);
-    vector<double> C1(norb), S1(norb);
-    for (int i = 0; i < U; i++) {
-      std::fill(C1.begin(), C1.end(), 0.);
-      std::fill(S1.begin(), S1.end(), 0.);
-      for (int j = 0; j < U; j++) {
-        const double z = Bi[j * U + i];
-        for (int q = 0; q < norb; q++) {
-          C1[q] += z * c[(U + j) * norb + q];
-          S1[q] += z * s[(U + j) * norb + q];
+    static thread_local vector<double> Hy;
+    if (!PAIR) {
+      if (complete) Hy.assign(H * H, 0.);
+      for (int t = 0; t < 2; t++) block(G, c.data(), s.data(), t * U, t ? N - U : U, Gy, complete ? Hy.data() : 0);
+    } else {
+      for (int i = 0; i < U; i++)
+        for (int j = 0; j < U; j++) {
+          double t = 0;
+          const double *a = &c[i * norb], *d = &s[i * norb], *e = &c[(U + j) * norb], *f = &s[(U + j) * norb];
+          for (int q = 0; q < norb; q++) t += orb[3 * q + 2] * (a[q] * e[q] + d[q] * f[q]);
+          M[i * U + j] = t;
         }
-      }
-      for (int q = 0; q < norb; q++) {
-        const double t = -(s[i * norb + q] * C1[q] - c[i * norb + q] * S1[q]) * orb[3 * q + 2];
-        Gy[2 * i] += t * orb[3 * q];
-        Gy[2 * i + 1] += t * orb[3 * q + 1];
-      }
-    }
-    for (int j = 0; j < U; j++) {
-      std::fill(C1.begin(), C1.end(), 0.);
-      std::fill(S1.begin(), S1.end(), 0.);
+      double ld, sg;
+      G.inverse(M, Bi, ld, sg);  // Bi M = 1
+      vector<double> C1(norb), S1(norb);
       for (int i = 0; i < U; i++) {
-        const double z = Bi[j * U + i];
+        std::fill(C1.begin(), C1.end(), 0.);
+        std::fill(S1.begin(), S1.end(), 0.);
+        for (int j = 0; j < U; j++) {
+          const double z = Bi[j * U + i];
+          for (int q = 0; q < norb; q++) {
+            C1[q] += z * c[(U + j) * norb + q];
+            S1[q] += z * s[(U + j) * norb + q];
+          }
+        }
         for (int q = 0; q < norb; q++) {
-          C1[q] += z * c[i * norb + q];
-          S1[q] += z * s[i * norb + q];
+          const double t = -(s[i * norb + q] * C1[q] - c[i * norb + q] * S1[q]) * orb[3 * q + 2];
+          Gy[2 * i] += t * orb[3 * q];
+          Gy[2 * i + 1] += t * orb[3 * q + 1];
         }
       }
-      const int m = U + j;
-      for (int q = 0; q < norb; q++) {
-        const double t = -(s[m * norb + q] * C1[q] - c[m * norb + q] * S1[q]) * orb[3 * q + 2];
-        Gy[2 * m] += t * orb[3 * q];
-        Gy[2 * m + 1] += t * orb[3 * q + 1];
+      for (int j = 0; j < U; j++) {
+        std::fill(C1.begin(), C1.end(), 0.);
+        std::fill(S1.begin(), S1.end(), 0.);
+        for (int i = 0; i < U; i++) {
+          const double z = Bi[j * U + i];
+          for (int q = 0; q < norb; q++) {
+            C1[q] += z * c[i * norb + q];
+            S1[q] += z * s[i * norb + q];
+          }
+        }
+        const int m = U + j;
+        for (int q = 0; q < norb; q++) {
+          const double t = -(s[m * norb + q] * C1[q] - c[m * norb + q] * S1[q]) * orb[3 * q + 2];
+          Gy[2 * m] += t * orb[3 * q];
+          Gy[2 * m + 1] += t * orb[3 * q + 1];
+        }
       }
     }
     double f2 = 0, fg = 0, gg = 0;
@@ -428,9 +473,9 @@ struct Cheap {
     double ld2 = gg;
     for (int i = 0; i < H; i++) ld2 += Gy[i] * LY[i];
     // J = dy/dx, stored by columns of x: Jt[c][r] = dy_r / dx_c;  Hy = second derivatives of log|D| with respect to y
-    static thread_local vector<double> Jt, Hy, P, Mg, Mh, MB, BM, MBM;
+    static thread_local vector<double> Jt, P, Mg, Mh, MB, BM, MBM;
     Jt.assign(H * H, 0.);
-    Hy.assign(H * H, 0.);
+    if (PAIR) Hy.assign(H * H, 0.);
     P.assign(H, 0.);
     const int u2 = U * U;
     Mg.assign(2 * u2, 0.);
@@ -458,64 +503,66 @@ struct Cheap {
       Jt[(2 * i + 1) * H + 2 * i] = d[2];
       Jt[(2 * i + 1) * H + 2 * i + 1] = d[3];
     }
-    for (int i = 0; i < U; i++)
-      for (int j = 0; j < U; j++) {
-        double a = 0, b_ = 0, h0 = 0, h1_ = 0, h2_ = 0;
-        const double *ci = &c[i * norb], *si = &s[i * norb], *cj = &c[(U + j) * norb], *sj = &s[(U + j) * norb];
-        for (int q = 0; q < norb; q++) {
-          const double w = orb[3 * q + 2], ox = orb[3 * q], oy = orb[3 * q + 1],
-                       sn = w * (si[q] * cj[q] - ci[q] * sj[q]), cs = w * (ci[q] * cj[q] + si[q] * sj[q]);
-          a -= ox * sn;
-          b_ -= oy * sn;
-          h0 -= ox * ox * cs;
-          h1_ -= ox * oy * cs;
-          h2_ -= oy * oy * cs;
-        }
-        Mg[i * U + j] = a;
-        Mg[u2 + i * U + j] = b_;
-        Mh[i * U + j] = h0;
-        Mh[u2 + i * U + j] = h1_;
-        Mh[2 * u2 + i * U + j] = h2_;
-      }
-    auto mul = [&](const double *A, const double *C_, double *R) {
+    if (PAIR) {
       for (int i = 0; i < U; i++)
-        for (int q = 0; q < U; q++) {
-          const double z = A[i * U + q];
-#pragma omp simd
-          for (int j = 0; j < U; j++) R[i * U + j] += z * C_[q * U + j];
-        }
-    };
-    for (int a = 0; a < 2; a++) {
-      mul(&Mg[a * u2], &Bi[0], &MB[a * u2]);
-      mul(&Bi[0], &Mg[a * u2], &BM[a * u2]);
-    }
-    for (int a = 0; a < 2; a++)
-      for (int b_ = 0; b_ < 2; b_++) mul(&MB[a * u2], &Mg[b_ * u2], &MBM[(2 * a + b_) * u2]);
-    for (int a = 0; a < 2; a++)
-      for (int b_ = 0; b_ < 2; b_++) {
-        const double *h = &Mh[(a + b_) * u2];
-        for (int i = 0; i < U; i++) {
-          double t = 0;
-          for (int j = 0; j < U; j++) t += Bi[j * U + i] * h[i * U + j];
-          Hy[(2 * i + a) * H + 2 * i + b_] += t;
-          for (int q = 0; q < U; q++)
-            Hy[(2 * i + a) * H + 2 * q + b_] -= MB[a * u2 + i * U + q] * MB[b_ * u2 + q * U + i];
-        }
         for (int j = 0; j < U; j++) {
-          const int m = U + j;
-          double t = 0;
-          for (int i = 0; i < U; i++) t += Bi[j * U + i] * h[i * U + j];
-          Hy[(2 * m + a) * H + 2 * m + b_] += t;
-          for (int l = 0; l < U; l++)
-            Hy[(2 * m + a) * H + 2 * (U + l) + b_] -= BM[b_ * u2 + j * U + l] * BM[a * u2 + l * U + j];
-        }
-        for (int i = 0; i < U; i++)
-          for (int j = 0; j < U; j++) {
-            const double z = Bi[j * U + i] * (MBM[(2 * a + b_) * u2 + i * U + j] - h[i * U + j]);
-            Hy[(2 * i + a) * H + 2 * (U + j) + b_] = z;
-            Hy[(2 * (U + j) + b_) * H + 2 * i + a] = z;
+          double a = 0, b_ = 0, h0 = 0, h1_ = 0, h2_ = 0;
+          const double *ci = &c[i * norb], *si = &s[i * norb], *cj = &c[(U + j) * norb], *sj = &s[(U + j) * norb];
+          for (int q = 0; q < norb; q++) {
+            const double w = orb[3 * q + 2], ox = orb[3 * q], oy = orb[3 * q + 1],
+                         sn = w * (si[q] * cj[q] - ci[q] * sj[q]), cs = w * (ci[q] * cj[q] + si[q] * sj[q]);
+            a -= ox * sn;
+            b_ -= oy * sn;
+            h0 -= ox * ox * cs;
+            h1_ -= ox * oy * cs;
+            h2_ -= oy * oy * cs;
           }
+          Mg[i * U + j] = a;
+          Mg[u2 + i * U + j] = b_;
+          Mh[i * U + j] = h0;
+          Mh[u2 + i * U + j] = h1_;
+          Mh[2 * u2 + i * U + j] = h2_;
+        }
+      auto mul = [&](const double *A, const double *C_, double *R) {
+        for (int i = 0; i < U; i++)
+          for (int q = 0; q < U; q++) {
+            const double z = A[i * U + q];
+#pragma omp simd
+            for (int j = 0; j < U; j++) R[i * U + j] += z * C_[q * U + j];
+          }
+      };
+      for (int a = 0; a < 2; a++) {
+        mul(&Mg[a * u2], &Bi[0], &MB[a * u2]);
+        mul(&Bi[0], &Mg[a * u2], &BM[a * u2]);
       }
+      for (int a = 0; a < 2; a++)
+        for (int b_ = 0; b_ < 2; b_++) mul(&MB[a * u2], &Mg[b_ * u2], &MBM[(2 * a + b_) * u2]);
+      for (int a = 0; a < 2; a++)
+        for (int b_ = 0; b_ < 2; b_++) {
+          const double *h = &Mh[(a + b_) * u2];
+          for (int i = 0; i < U; i++) {
+            double t = 0;
+            for (int j = 0; j < U; j++) t += Bi[j * U + i] * h[i * U + j];
+            Hy[(2 * i + a) * H + 2 * i + b_] += t;
+            for (int q = 0; q < U; q++)
+              Hy[(2 * i + a) * H + 2 * q + b_] -= MB[a * u2 + i * U + q] * MB[b_ * u2 + q * U + i];
+          }
+          for (int j = 0; j < U; j++) {
+            const int m = U + j;
+            double t = 0;
+            for (int i = 0; i < U; i++) t += Bi[j * U + i] * h[i * U + j];
+            Hy[(2 * m + a) * H + 2 * m + b_] += t;
+            for (int l = 0; l < U; l++)
+              Hy[(2 * m + a) * H + 2 * (U + l) + b_] -= BM[b_ * u2 + j * U + l] * BM[a * u2 + l * U + j];
+          }
+          for (int i = 0; i < U; i++)
+            for (int j = 0; j < U; j++) {
+              const double z = Bi[j * U + i] * (MBM[(2 * a + b_) * u2 + i * U + j] - h[i * U + j]);
+              Hy[(2 * i + a) * H + 2 * (U + j) + b_] = z;
+              Hy[(2 * (U + j) + b_) * H + 2 * i + a] = z;
+            }
+        }
+    }
     for (int r = 0; r < H; r++) {
       double *p = &P[0];
       const double *j = &Jt[r * H];

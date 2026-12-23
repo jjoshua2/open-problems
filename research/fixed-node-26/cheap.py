@@ -56,15 +56,7 @@ def forces(C, P, F, x, value=True, complete=False):
     h0, h1 = mix(P["h"], 0), mix(P["h"], 1)
     fl = P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off
     y = x + (h0[..., None] * s + (k * sn) * fl[..., None]).sum(1)
-    wt = jnp.concatenate([jnp.ones(1), 2 * jnp.ones(len(C.occ)), 2 * P["orb"][C.pi]])
-    th = y @ C.orb.T
-    co, si = jnp.cos(th), jnp.sin(th)
-    cu, su, cd, sd = co[:U], si[:U], co[U:], si[U:]
-    M = (cu * wt) @ cd.T + (su * wt) @ sd.T
-    Bi = jnp.linalg.inv(M)
-    Gu = -((su * (Bi.T @ cd) - cu * (Bi.T @ sd)) * wt) @ C.orb
-    Gd = -((sd * (Bi @ cu) - cd * (Bi @ su)) * wt) @ C.orb
-    Gy = jnp.concatenate([Gu, Gd])
+    sg, ld, Gy, Hy = js.determinant(C, P, y, complete)
     dg = Gy[:, None] - Gy[None]
     g = (
         Gy
@@ -103,27 +95,8 @@ def forces(C, P, F, x, value=True, complete=False):
         J = (-Q.transpose(0, 2, 1, 3) + (Q.sum(1) + jnp.eye(2))[:, :, None] * C.eye[:, None, :, None]).reshape(
             2 * N, 2 * N
         )
-        o = C.orb
-        Mg = jnp.stack([-((su * wt * o[:, a]) @ cd.T - (cu * wt * o[:, a]) @ sd.T) for a in (0, 1)])
-        Mh = jnp.stack(
-            [
-                jnp.stack(
-                    [-((cu * wt * o[:, a] * o[:, b_]) @ cd.T + (su * wt * o[:, a] * o[:, b_]) @ sd.T) for b_ in (0, 1)]
-                )
-                for a in (0, 1)
-            ]
-        )
-        MB, BM, BT, I = Mg @ Bi, Bi @ Mg, Bi.T, jnp.eye(U)
-        dia = jnp.einsum("ij,abij->iab", BT, Mh), jnp.einsum("ij,abij->jab", BT, Mh)
-        uu = dia[0][:, :, None] * I[:, None, :, None] - jnp.einsum("aik,bki->iakb", MB, MB)
-        dd = dia[1][:, :, None] * I[:, None, :, None] - jnp.einsum("bjl,alj->jalb", BM, BM)
-        ud = jnp.einsum("ij,abij->iajb", BT, jnp.einsum("aik,bkj->abij", MB, Mg) - Mh)
-        Hy = jnp.concatenate(
-            [jnp.concatenate([uu, ud], 2), jnp.concatenate([ud.transpose(2, 3, 0, 1), dd], 2)], 0
-        ).reshape(2 * N, 2 * N)
         out["E"] = out["B"] - C.K * ((Gy * ly).sum() + ((Hy @ J) * J).sum() + (g * g).sum())
     if value:
-        sg, ld = jnp.linalg.slogdet(M)
         u = mix(P["u"], 0) + C.cusp * ex * r
         out.update(
             sign=sg,
@@ -214,7 +187,7 @@ def field_all(C, P, E, s, s1, s2, lt, ss, rho):
 def pack(C, P, F):
     """constants and parameters for cheap.h"""
     P, F = ({k: np.asarray(v, float) for k, v in q.items()} for q in (P, F))
-    wt = np.concatenate([np.ones(1), 2 * np.ones(len(C.occ)), 2 * P["orb"][C.pi]])
+    wt = np.concatenate([np.ones(1), 2 * np.ones(len(C.occ)), 2 * P["orb"][C.pi] if C.pairing else []])
     return np.concatenate(
         [
             [C.L, C.k, C.rs, len(C.sh), len(C.orb), len(C.vw), C.v0],

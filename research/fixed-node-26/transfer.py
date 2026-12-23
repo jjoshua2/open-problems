@@ -67,7 +67,7 @@ def equilibrate(P, x=None, seed=1, chains=256, burn=6000):
         % (nw.N, nw.RS, *fn.mean_se(e), spread, fn.rhat(e), acc.mean())
     )
     print(
-        "  kinetic %.0f, T formula %.2fe-3, flux %.0f +- %.0f, field argument %.2f +- %.2f"
+        "  kinetic %.0f, T after refit %.2fe-3, flux %.0f +- %.0f, field argument %.2f +- %.2f"
         % (kinetic, 250 * nw.N / kinetic, *flux(o), a.mean(), a.std()),
         flush=True,
     )

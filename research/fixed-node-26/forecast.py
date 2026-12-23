@@ -3,7 +3,7 @@
     python forecast.py forecast plain.npz dressed.npz seed draws report.json        env NE, RS, CHAINS
     python forecast.py test dressed.npz seed draws report.json
 
-Every setting comes from the samples by formula (newton.dressing): T = d N / (8 t), t = kinetic energy per electron.  The forecast is a reweighted
+Every setting comes from the samples by formula (newton.dressing): T = d N / (16 t), t = kinetic energy per electron.  The forecast is a reweighted
 average over the plain state's samples.  T is also scanned, only to see how close the formula is to the best.  The test samples the dressed state
 itself; its gain is paired, the plain state's energy being reweighted back from the same samples.
 """
@@ -18,7 +18,7 @@ import fn
 import newton as nw
 import smooth
 
-FACTORS = (0.5, 0.75, 1.0, 1.25, 1.5)
+FACTORS = (0.5, 0.75, 1.0, 1.5, 2.0)
 
 
 def jackknife(f, chains):

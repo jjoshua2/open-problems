@@ -68,8 +68,11 @@ def ewald(L, D, al=None):
 
 
 class Cell:
-    def __init__(s, N, rs, vm=50):
-        s.N, s.U, s.rs = N, N // 2, rs
+    def __init__(s, N, rs, up=None, vm=50):
+        s.N, s.U, s.rs = N, N // 2 if up is None else up, rs
+        s.pairing = (
+            2 * s.U == N
+        )  # one pairing matrix between the spins, otherwise one matrix of plane waves for each spin
         s.L = np.sqrt(N * np.pi)
         s.k = 2 * np.pi / s.L
         s.K = 5e5 / N / rs**2
@@ -88,7 +91,7 @@ class Cell:
         left = [q for q in u if q > (s.occ**2).sum(1).max()][:3]
         s.pair = w[np.isin(m, left)]
         s.pi = np.searchsorted(left, (s.pair**2).sum(1))
-        s.orb = np.concatenate([[[0, 0]], s.occ, s.pair]) * s.k
+        s.orb = np.concatenate([[[0, 0]], s.occ, *([s.pair] if s.pairing else [])]) * s.k
         # potential = 1/sqrt(2 tau) + smooth remainder in cosines, fitted once to the exact sum
         s.vw = np.array(waves(vm))
         g = (np.arange(48) + 0.5) / 48 * s.L
@@ -118,6 +121,53 @@ def cls_madelung(L):
         q = k * np.hypot(a, b)
         v += 2 * np.pi * erfc(q / (2 * al)) / q / L**2
     return v
+
+
+def determinant(C, P, y, second=False):
+    """plane waves at the moved positions y: sign, log|D|, its gradient (N, 2) and, if asked for, its second derivatives (2N, 2N)"""
+    N, U, o = C.N, C.U, C.orb
+    th = y @ o.T
+    co, si = jnp.cos(th), jnp.sin(th)
+    if not C.pairing:
+        sign, log, grads, hess = 1.0, 0.0, [], jnp.zeros((2 * N, 2 * N))
+        for a, b in ((0, U), (U, N)):
+            if a == b:
+                continue
+            n = (b - a - 1) // 2
+            c, s, q = co[a:b, 1 : n + 1], si[a:b, 1 : n + 1], o[1 : n + 1]
+            M = jnp.concatenate([jnp.ones((b - a, 1)), c, s], 1)
+            B = jnp.linalg.inv(M)
+            sg, ld = jnp.linalg.slogdet(M)
+            sign, log = sign * sg, log + ld
+            Bc, Bs = B[1 : n + 1], B[n + 1 :]
+            D = jnp.stack(
+                [(c * q[:, i]) @ Bs - (s * q[:, i]) @ Bc for i in (0, 1)]
+            )  # derivative of the rows times the inverse
+            grads.append(jnp.einsum("aii->ia", D))
+            if second:
+                h = -jnp.einsum("aij,bji->iajb", D, D)
+                t = c * Bc.T + s * Bs.T
+                h -= jnp.einsum("iq,qa,qb->iab", t, q, q)[:, :, None] * jnp.eye(b - a)[:, None, :, None]
+                hess = hess.at[2 * a : 2 * b, 2 * a : 2 * b].set(h.reshape(2 * (b - a), 2 * (b - a)))
+        return sign, log, jnp.concatenate(grads), hess
+    wt = jnp.concatenate([jnp.ones(1), 2 * jnp.ones(len(C.occ)), 2 * P["orb"][C.pi]])
+    cu, su, cd, sd = co[:U], si[:U], co[U:], si[U:]
+    M = (cu * wt) @ cd.T + (su * wt) @ sd.T
+    B = jnp.linalg.inv(M)
+    sign, log = jnp.linalg.slogdet(M)
+    Gu = -((su * (B.T @ cd) - cu * (B.T @ sd)) * wt) @ o
+    Gd = -((sd * (B @ cu) - cd * (B @ su)) * wt) @ o
+    if not second:
+        return sign, log, jnp.concatenate([Gu, Gd]), None
+    Mg = jnp.stack([-((su * wt * o[:, a]) @ cd.T - (cu * wt * o[:, a]) @ sd.T) for a in (0, 1)])
+    curve = lambda a, b: -((cu * wt * o[:, a] * o[:, b]) @ cd.T + (su * wt * o[:, a] * o[:, b]) @ sd.T)
+    Mh = jnp.stack([jnp.stack([curve(a, b) for b in (0, 1)]) for a in (0, 1)])
+    MB, BM, BT, I = Mg @ B, B @ Mg, B.T, jnp.eye(U)
+    uu = jnp.einsum("ij,abij->iab", BT, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("aik,bki->iakb", MB, MB)
+    dd = jnp.einsum("ij,abij->jab", BT, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("bjl,alj->jalb", BM, BM)
+    ud = jnp.einsum("ij,abij->iajb", BT, jnp.einsum("aik,bkj->abij", MB, Mg) - Mh)
+    hess = jnp.concatenate([jnp.concatenate([uu, ud], 2), jnp.concatenate([ud.transpose(2, 3, 0, 1), dd], 2)], 0)
+    return sign, log, jnp.concatenate([Gu, Gd]), hess.reshape(2 * N, 2 * N)
 
 
 def init():
@@ -247,39 +297,7 @@ def local(C, P, x):
     D = D.reshape(N, 2, N, 2)
     Jm = -D + (D.sum(2) + jnp.eye(2))[:, :, None] * C.eye[:, None, :, None]
     y = x + xi
-    wt = jnp.concatenate([jnp.ones(1), 2 * jnp.ones(len(C.occ)), 2 * P["orb"][C.pi]])
-    th = y @ C.orb.T
-    co, si = jnp.cos(th), jnp.sin(th)
-    cu_, su, cd, sd = co[:U], si[:U], co[U:], si[U:]
-    M = (cu_ * wt) @ cd.T + (su * wt) @ sd.T
-    B = jnp.linalg.inv(M)
-    sgn, ld = jnp.linalg.slogdet(M)
-    Mg = jnp.stack([-((su * wt * C.orb[:, a]) @ cd.T - (cu_ * wt * C.orb[:, a]) @ sd.T) for a in (0, 1)])
-    Mh = jnp.stack(
-        [
-            jnp.stack(
-                [
-                    -((cu_ * wt * C.orb[:, a] * C.orb[:, b]) @ cd.T + (su * wt * C.orb[:, a] * C.orb[:, b]) @ sd.T)
-                    for b in (0, 1)
-                ]
-            )
-            for a in (0, 1)
-        ]
-    )
-    Gu = jnp.einsum("ji,aij->ia", B, Mg)
-    Gd = -jnp.einsum("ji,aij->ja", B, Mg)
-    Gy = jnp.concatenate([Gu, Gd])
-    MB = Mg @ B
-    BM = B @ Mg
-    MBM = jnp.einsum("aik,bkj->abij", MB, Mg)
-    BT = B.T
-    I = jnp.eye(U)
-    uu = jnp.einsum("ij,abij->iab", BT, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("aik,bki->iakb", MB, MB)
-    dd = jnp.einsum("ij,abij->jab", BT, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("bjl,alj->jalb", BM, BM)
-    ud = jnp.einsum("ij,abij->iajb", BT, MBM - Mh)
-    Hy = jnp.concatenate([jnp.concatenate([uu, ud], 2), jnp.concatenate([ud.transpose(2, 3, 0, 1), dd], 2)], 0).reshape(
-        2 * N, 2 * N
-    )
+    sgn, ld, Gy, Hy = determinant(C, P, y, True)
     Jm = Jm.reshape(2 * N, 2 * N)
     lu = lap
     gs = (Gy.ravel() @ Jm).reshape(N, 2)

@@ -182,6 +182,28 @@ struct Fast {
     powers(cx, sx, m, C, S);
     powers(cy, sy, m, D, F_);
     static thread_local vector<double> M;
+    if (!PAIR) {
+      double all = J;
+      sg = 1;
+      for (int s = 0; s < 2; s++) {
+        const int n = s ? N - U : U;
+        if (!n) continue;
+        M.assign(n * n, 1.);
+        for (int q = 1; q <= (n - 1) / 2; q++) {
+          const double *c1 = C[oa[q]] + s * U, *s1 = S[oa[q]] + s * U, *c2 = D[std::abs(ob[q])] + s * U,
+                       *s2 = F_[std::abs(ob[q])] + s * U, g = ob[q] < 0 ? -1 : 1;
+          for (int i = 0; i < n; i++) {
+            M[i * n + 2 * q - 1] = c1[i] * c2[i] - g * s1[i] * s2[i];
+            M[i * n + 2 * q] = s1[i] * c2[i] + g * c1[i] * s2[i];
+          }
+        }
+        double l, t;
+        G.logdet(M, l, t, n);
+        all += l;
+        sg *= t;
+      }
+      return all;
+    }
     M.assign(U * U, 0.);
     for (size_t q = 0; q < oa.size(); q++) {
       alignas(64) double u[N], v[N];
