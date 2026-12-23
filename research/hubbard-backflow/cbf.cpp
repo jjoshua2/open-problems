@@ -6,7 +6,7 @@
 //   E(j, j + d)      = D_j hop[d][x_j][x_{j+d}]                   conditioned inner hopping
 //   B(r, j)          = b[slot] + kap[slot][paired(r)][x_j]        outer hopping, resolved by the interaction energy at both ends (slots 0..4: r and its neighbours)
 //   log J = 1/2 (q w q + s u s + p v p) + sum_i ja[star(i)]
-// Kept: T[k][c] = (Phi M^-1)[c][k] and TE = T E^T. One move is a determinant of size (changed rows of E) + (changed columns of B) + (changed rows).
+// Kept: T[c][k] = (Phi M^-1)[c][k] and TE = E T. One move is a determinant of size (changed rows of E) + (changed columns of B) + (changed rows).
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
@@ -43,25 +43,28 @@ struct Pars {
 };
 static const int SW[4] = {0, 2, 1, 3}, ES = 6, PW[5] = {1, 4, 16, 64, 256};
 struct Model : Pars {
-  std::vector<std::vector<std::pair<int, int>>> rB; std::vector<int> tg; bool hask;   // rB[j]: (r, slot) with nbB[r][slot] = j; tg[c][6]: targets of a row of E
+  std::vector<std::vector<std::pair<int, int>>> rB; std::vector<int> tg; std::vector<double> ef; bool hask;   // rB[j]: (r, slot) with nbB[r][slot] = j; tg[c][6]: targets of a row of E
   void prep() {
+    ef.resize(1024); for (int q = 0; q < 1024; q++) ef[q] = exp(f0[q]);
     rB.resize(L); for (int j = 0; j < L; j++) for (int d = 0; d < KB; d++) rB[nbB[j * KB + d]].push_back({j, d});
     tg.resize((size_t)2 * L * ES); for (int c = 0; c < 2 * L; c++) { int i = c % L, o = c - i; tg[c * ES] = c; tg[c * ES + 1] = L - o + i; for (int d = 0; d < 4; d++) tg[c * ES + 2 + d] = o + nn[4 * i + d]; }
     hask = false; for (int q = 0; q < 40; q++) if (kap[q] != 0) hask = true;
   }
 };
 template <class R> struct Chain {
-  const Model* m; int L, N, C, KB; std::vector<int8_t> s; std::vector<R> T, TE, gu, geu, VM, X_, G, GE; std::vector<int> at, idx, code[2]; std::vector<double> E, fq, fs, fp, M, W, work; std::vector<I> piv;
+  const Model* m; int L, N, C, KB; std::vector<int8_t> s; std::vector<R> T, TE, Tr, TEr, gu, VM, X_, Ud, G, GE; std::vector<int> at, idx, code[2]; std::vector<double> E, fq, fs, fp, M, W, work; std::vector<I> piv;
   double lj, logdet; int sg; bool cached = false; Rng r; long acc = 0, prop = 0;
+  std::vector<int> slot, pos; std::vector<double> Zk; int nk, kl[512], un[RM]; std::pair<int, double> ul[RM][130];
   int a, b, na, nb_; double dj; int nA, A[24], ncode[24]; double nE[24][ES], dE[24][ES]; int nC, Cc[4]; int nR, Rk[4], Rn[4]; bool mv[4]; double rowB[4][128], S[RM * RM], det;
   void init(const Model* m_) {
-    m = m_; L = m->L; N = m->N; C = 2 * L; KB = m->KB; s.assign(L, 0); T.assign((size_t)N * C, 0); TE = T; gu.assign((size_t)RM * C, 0); geu = gu; VM.assign((size_t)RM * N, 0); X_ = VM; at.assign(N, 0); idx.assign(C, -1);
+    m = m_; L = m->L; N = m->N; C = 2 * L; KB = m->KB; s.assign(L, 0); T.assign((size_t)N * C, 0); TE = T; gu.assign((size_t)RM * C, 0); VM.assign((size_t)RM * N, 0); X_ = VM; Ud = VM; at.assign(N, 0); idx.assign(C, -1);
+    slot.assign((size_t)L * L, -1); for (int i = 0; i < L; i++) for (int d = 0; d < KB; d++) slot[(size_t)i * L + m->nbB[i * KB + d]] = d; pos.assign(N, -1); Zk.assign((size_t)std::max(N, 1) * RM, 0); if (KB > 128 || N > 512) abort();
     code[0].assign(L, 0); code[1] = code[0]; E.assign((size_t)C * ES, 0); fq.assign(L, 0); fs = fq; fp = fq;
   }
   static int st(int x, int t) { return t ? SW[x] : x; }       // state of a site as seen by spin t
   int star(int i, int t) const { int v = st(s[i], t); for (int d = 0; d < 4; d++) v += PW[d + 1] * st(s[m->nn[4 * i + d]], t); return v; }
   void erow(int c, int cd, double* e) const {                 // row c of E for the environment cd
-    double D = exp(m->f0[cd]); e[0] = D; e[1] = D * m->prof[c % L] * m->fm[cd]; int x = cd & 3; for (int d = 0; d < 4; d++) e[2 + d] = D * m->hop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)];
+    double D = m->ef[cd]; e[0] = D; e[1] = D * m->prof[c % L] * m->fm[cd]; int x = cd & 3; for (int d = 0; d < 4; d++) e[2 + d] = D * m->hop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)];
   }
   double bel(int slot, int paired, int xj) const { return m->b[slot] + (slot < 5 ? m->kap[(slot * 2 + paired) * 4 + xj] : 0.0); }
   bool refresh() {
@@ -77,8 +80,8 @@ template <class R> struct Chain {
     logdet = 0; sg = 1; for (int i = 0; i < N; i++) { double d = M[(size_t)i * N + i]; logdet += log(fabs(d)); if (d < 0) sg = -sg; if (piv[i] != i + 1) sg = -sg; }
     if (work.size() < 64 * (size_t)N) work.resize(64 * (size_t)N);
     I lw = work.size(); scipy_dgetri_64_(&n, M.data(), &n, piv.data(), work.data(), &lw, &info); if (info) return false;
-    std::vector<double>& Z = W2; Z.resize((size_t)N * C); gemm(1, 1, N, C, N, 1.0, M.data(), N, m->Phi, N, 0.0, Z.data(), C); for (size_t q = 0; q < Z.size(); q++) T[q] = (R)Z[q];
-    gemm(1, 1, N, C, N, 1.0, M.data(), N, W.data(), N, 0.0, Z.data(), C); for (size_t q = 0; q < Z.size(); q++) TE[q] = (R)Z[q];
+    std::vector<double>& Z = W2; Z.resize((size_t)N * C); gemm(0, 0, C, N, N, 1.0, m->Phi, N, M.data(), N, 0.0, Z.data(), N); for (size_t q = 0; q < Z.size(); q++) T[q] = (R)Z[q];
+    gemm(0, 0, C, N, N, 1.0, W.data(), N, M.data(), N, 0.0, Z.data(), N); for (size_t q = 0; q < Z.size(); q++) TE[q] = (R)Z[q];
     for (int i = 0; i < L; i++) {
       double x = 0, y = 0, p = 0; const double *w = m->w + (size_t)i * L, *u = m->u + (size_t)i * L, *v = m->v + (size_t)i * L;
       for (int j = 0; j < L; j++) { x += w[j] * Q(s[j]); y += u[j] * Sz(s[j]); p += v[j] * Pd(s[j]); }
@@ -87,13 +90,13 @@ template <class R> struct Chain {
     return true;
   }
   std::vector<double> W2;
-  void addrow(R* g, R* ge, double x, int k) const { const R *t = &T[(size_t)k * C], *e = &TE[(size_t)k * C]; const R f = (R)x;
+  void addrow(R* g, R* ge, double x, int k) const { const R *t = &Tr[(size_t)k * C], *e = &TEr[(size_t)k * C]; const R f = (R)x;
     #pragma omp simd
     for (int q = 0; q < C; q++) g[q] += f * t[q];
     #pragma omp simd
     for (int q = 0; q < C; q++) ge[q] += f * e[q]; }
   void cache() {                                              // G[y] = sum_k B(r_k, y) T[k], GE likewise with TE; valid until the next accept
-    G.assign((size_t)C * C, 0); GE = G;
+    G.assign((size_t)C * C, 0); GE = G; Tr.resize(T.size()); TEr.resize(T.size()); for (int c = 0; c < C; c++) for (int k = 0; k < N; k++) { Tr[(size_t)k * C + c] = T[(size_t)c * N + k]; TEr[(size_t)k * C + c] = TE[(size_t)c * N + k]; }
     for (int k = 0; k < N; k++) { int c = at[k], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = bel(d, pr, st(s[j], t)); if (x != 0) addrow(&G[(size_t)(t * L + j) * C], &GE[(size_t)(t * L + j) * C], x, k); } }
     cached = true;
   }
@@ -118,36 +121,48 @@ template <class R> struct Chain {
     }
     for (int q = 0; q < nR; q++) { int t = Rn[q] / L, i = Rn[q] - t * L, pr = s[i] == 3, pold = (i == a ? oa : ob) == 3; int nd = mv[q] ? KB : 5; for (int d = 0; d < nd; d++) { int j = m->nbB[i * KB + d]; rowB[q][d] = bel(d, pr, st(s[j], t)); if (!mv[q]) rowB[q][d] -= bel(d, pold, st(j == a ? oa : j == b ? ob : s[j], t)); } }
     nC = 0; if (m->hask) for (int t = 0; t < 2; t++) { Cc[nC++] = t * L + a; Cc[nC++] = t * L + b; }
-    const int n = nA + nC + nR; double Ur[4][RM];             // Ur[q][u]: entry of column u in the changed row q
-    auto isR = [&](int k) { for (int q = 0; q < nR; q++) if (Rk[q] == k) return q; return -1; };
-    auto colB = [&](int c, R* g, R* ge) {                     // change of the columns c (site a or b) of B on the rows that stay as they are
+    // S = 1 + (V M^-1) U. U is sparse in the rows: column z is the list ul[z] of (row, value); with G cached only the difference to the present B is listed.
+    const int n = nA + nC + nR; double Ur[4][RM]; nk = 0;     // Ur[q][z]: entry of column z in the changed row q
+    auto isR = [&](int k) { for (int q = 0; q < nR; q++) if (Rk[q] == k) return true; return false; };
+    auto put = [&](int z, int k, double x) { if (pos[k] < 0) { pos[k] = nk; kl[nk++] = k; } ul[z][un[z]].first = pos[k]; ul[z][un[z]++].second = x; };
+    auto colB = [&](int c, int z) {                           // change of the columns c (site a or b) of B on the rows that stay as they are
       int t = c / L, j = c - t * L, o = st(j == a ? oa : ob, t), w = st(s[j], t); for (int d = 0; d < 4; d++) { int i = m->nn[4 * j + d], k = idx[t * L + i]; if (i == a || i == b || k < 0) continue;
-        int sl = 1; while (m->nbB[i * KB + sl] != j) sl++; int pr = s[i] == 3; double x = m->kap[(sl * 2 + pr) * 4 + w] - m->kap[(sl * 2 + pr) * 4 + o]; if (x != 0) addrow(g, ge, x, k); } };
+        int sl = 1; while (m->nbB[i * KB + sl] != j) sl++; int pr = s[i] == 3; double x = m->kap[(sl * 2 + pr) * 4 + w] - m->kap[(sl * 2 + pr) * 4 + o]; if (x != 0) put(z, k, x); } };
     for (int y = 0; y < nA; y++) {                            // columns B'(r', A_y)
-      R *g = &gu[(size_t)y * C], *ge = &geu[(size_t)y * C]; int c = A[y], t = c / L, j = c - t * L, xj = st(s[j], t); bool own = j == a || j == b;
-      for (int q = 0; q < nR; q++) Ur[q][y] = 0;
-      if (cached) { memcpy(g, &G[(size_t)c * C], sizeof(R) * C); memcpy(ge, &GE[(size_t)c * C], sizeof(R) * C); if (own && m->hask) colB(c, g, ge); }
-      else { memset(g, 0, sizeof(R) * C); memset(ge, 0, sizeof(R) * C); }
-      for (auto& e : m->rB[j]) {
-        int i = e.first, d = e.second, cr = t * L + i;
-        if (i == a || i == b || !cached) { int k = -1, q = -1; for (int z = 0; z < nR; z++) if (Rn[z] == cr) { q = z; k = Rk[z]; }
-          if (q < 0) { k = idx[cr]; if (k >= 0 && isR(k) >= 0) k = -1; }
-          if (k >= 0) { double x = bel(d, s[i] == 3, xj); if (q >= 0) Ur[q][y] += x; if (cached && q < 0) x = 0; if (x != 0) addrow(g, ge, x, k); } }
-      }
-      if (cached) for (int q = 0; q < nR; q++) {              // take out what the changed rows had in G
-        int cr = at[Rk[q]], i = cr % L; if (cr / L != t) continue;
-        int xo = st(j == a ? oa : j == b ? ob : s[j], t), po = (i == a ? oa : ob) == 3; for (auto& e : m->rB[j]) if (e.first == i) { double x = bel(e.second, po, xo); if (x != 0) addrow(g, ge, -x, Rk[q]); }
+      int c = A[y], t = c / L, j = c - t * L, xj = st(s[j], t); un[y] = 0; for (int q = 0; q < nR; q++) Ur[q][y] = 0;
+      for (int q = 0; q < nR; q++) if (Rn[q] / L == t) { int i = Rn[q] % L, d = slot[(size_t)i * L + j]; if (d >= 0) Ur[q][y] = bel(d, s[i] == 3, xj); }
+      if (cached) {
+        if (m->hask && (j == a || j == b)) colB(c, y);
+        for (int q = 0; q < nR; q++) { double x = Ur[q][y]; int cr = at[Rk[q]], i = cr % L, d = cr / L == t ? slot[(size_t)i * L + j] : -1; if (d >= 0) x -= bel(d, (i == a ? oa : ob) == 3, st(j == a ? oa : j == b ? ob : s[j], t)); if (x != 0) put(y, Rk[q], x); }
+      } else {
+        for (int q = 0; q < nR; q++) if (Ur[q][y] != 0) put(y, Rk[q], Ur[q][y]);
+        for (auto& e : m->rB[j]) { int i = e.first, k = idx[t * L + i]; if (k < 0 || isR(k)) continue; double x = bel(e.second, s[i] == 3, xj); if (x != 0) put(y, k, x); }
       }
     }
-    for (int y = 0; y < nC; y++) { int z = nA + y; R *g = &gu[(size_t)z * C], *ge = &geu[(size_t)z * C]; memset(g, 0, sizeof(R) * C); memset(ge, 0, sizeof(R) * C); colB(Cc[y], g, ge); for (int q = 0; q < nR; q++) Ur[q][z] = 0; }
-    for (int y = 0; y < nR; y++) { int z = nA + nC + y; memcpy(&gu[(size_t)z * C], &T[(size_t)Rk[y] * C], sizeof(R) * C); memcpy(&geu[(size_t)z * C], &TE[(size_t)Rk[y] * C], sizeof(R) * C); for (int q = 0; q < nR; q++) Ur[q][z] = q == y; }
-    for (int z = 0; z < n; z++) {                             // S = 1 + V M^-1 U
-      const R *g = &gu[(size_t)z * C], *ge = &geu[(size_t)z * C];
-      for (int q = 0; q < nA; q++) { const int* t = &m->tg[A[q] * ES]; double v = 0; for (int e = 0; e < ES; e++) v += dE[q][e] * g[t[e]]; S[q * n + z] = v; }
-      for (int q = 0; q < nC; q++) S[(nA + q) * n + z] = ge[Cc[q]];
-      for (int q = 0; q < nR; q++) S[(nA + nC + q) * n + z] = rowof(q, ge) - (mv[q] ? Ur[q][z] : 0.0);
-      S[z * n + z] += 1;
+    for (int y = 0; y < nC; y++) { int z = nA + y; un[z] = 0; colB(Cc[y], z); for (int q = 0; q < nR; q++) Ur[q][z] = 0; }
+    for (int y = 0; y < nR; y++) { int z = nA + nC + y; un[z] = 0; put(z, Rk[y], 1.0); for (int q = 0; q < nR; q++) Ur[q][z] = q == y; }
+    if (cached) for (int q = 0; q < nk; q++) functional(&Tr[(size_t)kl[q] * C], &TEr[(size_t)kl[q] * C], &Zk[(size_t)q * RM]);
+    else {                                                    // V M^-1 on all rows at once
+      auto lin = [&](R* o, double x, const R* t) { const R f = (R)x;
+        #pragma omp simd
+        for (int k = 0; k < N; k++) o[k] += f * t[k]; };
+      memset(VM.data(), 0, sizeof(R) * n * N);
+      for (int q = 0; q < nA; q++) for (int e = 0; e < ES; e++) if (dE[q][e] != 0) lin(&VM[(size_t)q * N], dE[q][e], &T[(size_t)m->tg[A[q] * ES + e] * N]);
+      for (int q = 0; q < nC; q++) lin(&VM[(size_t)(nA + q) * N], 1.0, &TE[(size_t)Cc[q] * N]);
+      for (int q = 0; q < nR; q++) { int o = Rn[q] / L * L, nd = mv[q] ? KB : 5; const int* t = m->nbB + (size_t)(Rn[q] - o) * KB; for (int d = 0; d < nd; d++) if (rowB[q][d] != 0) lin(&VM[(size_t)(nA + nC + q) * N], rowB[q][d], &TE[(size_t)(o + t[d]) * N]); }
+      for (int v = 0; v < n; v++) { const R* o = &VM[(size_t)v * N]; for (int q = 0; q < nk; q++) Zk[(size_t)q * RM + v] = o[kl[q]]; }
     }
+    for (int q = 0; q < nk; q++) pos[kl[q]] = -1;
+    double St[RM * RM];                                       // transposed: St[z][v]
+    for (int z = 0; z < n; z++) {
+      double* o = St + z * n; if (cached && z < nA) functional(&G[(size_t)A[z] * C], &GE[(size_t)A[z] * C], o); else for (int v = 0; v < n; v++) o[v] = 0;
+      for (int l = 0; l < un[z]; l++) { const double *zk = &Zk[(size_t)ul[z][l].first * RM], x = ul[z][l].second;
+        #pragma omp simd
+        for (int v = 0; v < n; v++) o[v] += x * zk[v]; }
+      for (int q = 0; q < nR; q++) if (mv[q]) o[nA + nC + q] -= Ur[q][z];
+      o[z] += 1;
+    }
+    for (int x = 0; x < n; x++) for (int y = 0; y < n; y++) S[x * n + y] = St[y * n + x];
     s[a] = oa; s[b] = ob;
     double Z[RM * RM]; memcpy(Z, S, sizeof(double) * n * n); det = 1;
     for (int q = 0; q < n; q++) {
@@ -159,6 +174,11 @@ template <class R> struct Chain {
     }
     return det * exp(dj);
   }
+  void functional(const R* t, const R* e, double* o) const {  // V applied to one row of T and TE (without the -1 of a moved row)
+    for (int q = 0; q < nA; q++) { const int* g = &m->tg[A[q] * ES]; double v = 0; for (int z = 0; z < ES; z++) v += dE[q][z] * t[g[z]]; o[q] = v; }
+    for (int q = 0; q < nC; q++) o[nA + q] = e[Cc[q]];
+    for (int q = 0; q < nR; q++) o[nA + nC + q] = rowof(q, e);
+  }
   double rowof(int q, const R* e) const { int o = Rn[q] / L * L; const int* t = m->nbB + (size_t)(Rn[q] - o) * KB; double v = 0; int nd = mv[q] ? KB : 5; for (int d = 0; d < nd; d++) v += rowB[q][d] * e[o + t[d]]; return v; }
   void accept() {
     cached = false; const int n = nA + nC + nR; double Z[RM * RM], Si[RM * RM] = {0}; memcpy(Z, S, sizeof(double) * n * n); for (int x = 0; x < n; x++) Si[x * n + x] = 1;
@@ -168,14 +188,15 @@ template <class R> struct Chain {
       double id = 1 / Z[q * n + q]; for (int y = 0; y < n; y++) { Z[q * n + y] *= id; Si[q * n + y] *= id; }
       for (int x = 0; x < n; x++) if (x != q) { double f = Z[x * n + q]; if (f != 0) for (int y = 0; y < n; y++) { Z[x * n + y] -= f * Z[q * n + y]; Si[x * n + y] -= f * Si[q * n + y]; } }
     }
-    for (int k = 0; k < N; k++) { const R *t = &T[(size_t)k * C], *e = &TE[(size_t)k * C];
-      for (int q = 0; q < nA; q++) { const int* g = &m->tg[A[q] * ES]; double v = 0; for (int z = 0; z < ES; z++) v += dE[q][z] * t[g[z]]; VM[(size_t)q * N + k] = (R)v; }
-      for (int q = 0; q < nC; q++) VM[(size_t)(nA + q) * N + k] = e[Cc[q]];
-      for (int q = 0; q < nR; q++) VM[(size_t)(nA + nC + q) * N + k] = (R)(rowof(q, e) - (mv[q] && Rk[q] == k)); }
+    for (int q = 0; q < nR; q++) if (mv[q]) VM[(size_t)(nA + nC + q) * N + Rk[q]] -= 1;
+    std::fill(Ud.begin(), Ud.begin() + (size_t)n * N, (R)0); for (int z = 0; z < n; z++) for (int l = 0; l < un[z]; l++) Ud[(size_t)z * N + kl[ul[z][l].first]] += (R)ul[z][l].second;
     R Sr[RM * RM]; for (int x = 0; x < n * n; x++) Sr[x] = (R)Si[x];
-    gemm(0, 0, n, N, n, (R)1, Sr, n, VM.data(), N, (R)0, X_.data(), N); gemm(1, 0, N, C, n, (R)-1, X_.data(), N, gu.data(), C, (R)1, T.data(), C); gemm(1, 0, N, C, n, (R)-1, X_.data(), N, geu.data(), C, (R)1, TE.data(), C);
+    gemm(0, 1, C, n, N, (R)1, T.data(), N, Ud.data(), N, (R)0, gu.data(), n);                                       // T U
+    gemm(0, 0, n, N, n, (R)1, Sr, n, VM.data(), N, (R)0, X_.data(), N); gemm(0, 0, C, N, n, (R)-1, gu.data(), n, X_.data(), N, (R)1, T.data(), N);
     for (int q = 0; q < nA; q++) { memcpy(&E[(size_t)A[q] * ES], nE[q], sizeof(nE[q])); }
-    for (int k = 0; k < N; k++) { const R* t = &T[(size_t)k * C]; R* e = &TE[(size_t)k * C]; for (int q = 0; q < nA; q++) { const int* g = &m->tg[A[q] * ES]; double v = 0; for (int z = 0; z < ES; z++) v += nE[q][z] * t[g[z]]; e[A[q]] = (R)v; } }
+    for (int c = 0; c < C; c++) { R* o = &TE[(size_t)c * N]; memset(o, 0, sizeof(R) * N); for (int e = 0; e < ES; e++) { const R f = (R)E[(size_t)c * ES + e]; if (f == 0) continue; const R* t = &T[(size_t)m->tg[c * ES + e] * N];
+      #pragma omp simd
+      for (int k = 0; k < N; k++) o[k] += f * t[k]; } }
     logdet += log(fabs(det)); if (det < 0) sg = -sg;
     for (int q = 0; q < nR; q++) if (mv[q]) idx[at[Rk[q]]] = -1;
     for (int q = 0; q < nR; q++) if (mv[q]) { idx[Rn[q]] = Rk[q]; at[Rk[q]] = Rn[q]; }
@@ -229,7 +250,7 @@ int ceval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int*
       if (!c.refresh()) { bad++; ol[z] = -INFINITY; osg[z] = 0; if (oe) oe[z] = NAN; if (O) memset(O + (size_t)z * nP, 0, sizeof(float) * nP); continue; }
       if (oe) oe[z] = c.eloc(); ol[z] = c.logpsi(); osg[z] = c.sg; if (!O) continue;
       std::fill(g.begin(), g.end(), 0.0); std::fill(H.begin(), H.end(), 0.0); double* o = g.data() + 1; const int8_t* s = c.s.data(); c.cache();
-      for (int k = 0; k < m.N; k++) { int r = c.at[k], t = r / L, i = r - t * L, pr = s[i] == 3; const double* e = &c.TE[(size_t)k * C]; for (int d = 0; d < KB; d++) { int j = m.nbB[i * KB + d]; double x = e[t * L + j]; o[cb[d]] += x; if (d < 5) o[ckap[(d * 2 + pr) * 4 + c.st(s[j], t)]] += x; } }
+      for (int k = 0; k < m.N; k++) { int r = c.at[k], t = r / L, i = r - t * L, pr = s[i] == 3; const double* e = &c.TEr[(size_t)k * C]; for (int d = 0; d < KB; d++) { int j = m.nbB[i * KB + d]; double x = e[t * L + j]; o[cb[d]] += x; if (d < 5) o[ckap[(d * 2 + pr) * 4 + c.st(s[j], t)]] += x; } }
       for (int a = 0; a < C; a++) {
         const double *y = &c.G[(size_t)a * C], *E = &c.E[(size_t)a * ES]; const int* t = &m.tg[a * ES]; int cd = c.code[a / L][a % L], x = cd & 3; double D = E[0], v = 0; for (int e = 0; e < ES; e++) v += E[e] * y[t[e]];
         o[cf0[cd]] += v; o[cfm[cd]] += D * m.prof[a % L] * y[t[1]]; for (int d = 0; d < 4; d++) o[chop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)]] += D * y[t[2 + d]];
@@ -240,6 +261,19 @@ int ceval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int*
       for (size_t q = 0; q < H.size(); q++) o[cO[q]] += gO[q] * H[q];
       for (int a = 0; a < L; a++) { o[cja[c.code[0][a]]] += 1; double x[3] = {(double)Q(s[a]), (double)Sz(s[a]), (double)Pd(s[a])}; for (int f = 0; f < 3; f++) if (x[f] != 0) { const int* cj = cJ + ((size_t)f * L + a) * L; for (int b = 0; b < L; b++) o[cj[b]] += 0.5 * x[f] * (f == 0 ? Q(s[b]) : f == 1 ? Sz(s[b]) : Pd(s[b])); } }
       for (int k = 0; k < nP; k++) O[(size_t)z * nP + k] = (float)o[k];
+    } }
+  return bad; }
+// local one-body elements for screening new terms: nu[n][2L] = sum_b E(a,b) G[a][b] (a field on a), mu[n][2L] = D_a G[a][other spin of a], g[n][2L][KS] = G[a][a + d] D_a,
+//   k_[n][2L][KS][2] = TE[row of r][j + spin] for the j in slot d of r, same / other spin (0 if r is empty)
+int clocal(const Pars* p, int n, const int8_t* conf, double* oe, int KS, float* nu, float* mu, float* g, float* k_) {
+  Model m; *(Pars*)&m = *p; m.prep(); scipy_openblas_set_num_threads64_(1); int L = m.L, C = 2 * L, bad = 0;
+  #pragma omp parallel reduction(+ : bad)
+  { Chain<double> c; c.init(&m);
+    #pragma omp for schedule(dynamic, 1)
+    for (int z = 0; z < n; z++) {
+      memcpy(c.s.data(), conf + (size_t)z * L, L); if (!c.refresh()) { bad++; continue; } oe[z] = c.eloc(); c.cache();
+      for (int a = 0; a < C; a++) { int i = a % L, o = a - i, k = c.idx[a]; const double *y = &c.G[(size_t)a * C], *E = &c.E[(size_t)a * ES]; double v = 0; for (int e = 0; e < ES; e++) v += E[e] * y[m.tg[a * ES + e]]; nu[(size_t)z * C + a] = (float)v; mu[(size_t)z * C + a] = (float)(E[0] * y[L - o + i]);
+        for (int d = 0; d < KS; d++) { int j = m.nbB[i * m.KB + d]; size_t q = ((size_t)z * C + a) * KS + d; g[q] = (float)(E[0] * y[o + j]); k_[2 * q] = k < 0 ? 0.f : (float)c.TEr[(size_t)k * C + o + j]; k_[2 * q + 1] = k < 0 ? 0.f : (float)c.TEr[(size_t)k * C + L - o + j]; } }
     } }
   return bad; }
 void cthreads(int n) { scipy_openblas_set_num_threads64_(n); }
