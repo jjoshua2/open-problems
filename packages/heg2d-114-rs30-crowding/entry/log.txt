@@ -1,0 +1,14 @@
+op_verify.py logpsi-check (verifier v1.14.2), 64 configurations, reference values from the independent C++ code:
+{
+ "n": 64,
+ "max_abs_dlog_abs": 5.0590642786119133e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+Energy (uHa per electron) and kinetic difference, two independent runs:
+z1.npy: energy -31892.88 +- 0.54, kinetic difference -4.26 +- 4.52
+z2.npy: energy -31894.26 +- 0.63, kinetic difference -3.48 +- 4.90
+all runs: energy -31893.57 +- 0.42, kinetic difference -3.87 +- 3.31

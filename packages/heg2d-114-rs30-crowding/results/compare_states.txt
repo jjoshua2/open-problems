@@ -1,0 +1,4 @@
+configurations 64 (32 sampled, 32 uniform random)
+log|psi| against pinned state 2.5579538487363607e-13 signs equal True
+log|psi| against C++ 5.0590642786119133e-11 signs equal True
+gradient against C++ 8.662618711241521e-08 largest gradient 1586.1921592023834

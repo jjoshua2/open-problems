@@ -1,0 +1,27 @@
+system: "SJB + three radial fields + Gaussian crowding (rs30)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark and Claude)"
+harness: "agent CLIs"
+instance: "HEG2D/square_114_P_57_57_30"
+energy_per_site: -0.03189357
+sigma_per_site: 4.2e-07
+sigma_method: "chains"
+samples: 102400
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/5bd055ea3248b9979baeb5a33026d91796f53be4/packages/heg2d-114-rs30-crowding"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/5bd055ea3248b9979baeb5a33026d91796f53be4/packages/heg2d-114-rs30-crowding/checkpoint.npz"
+  checkpoint_sha256: "8ae54c8200cdacbd718f6b55dddb7a7a0cdf430e6a494fd6372c48570a295847"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.0
+  notes: "Core hours cover the energy measurement only, not the optimisation. Two independent direct runs of 32 chains x 1600 samples, error by leaving out one chain at a time. No complete verifier measurement: see README.md."
+paper: null
+date: "2026-12-23"
