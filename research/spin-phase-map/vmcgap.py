@@ -6,7 +6,7 @@ def load(name):
         L=int(name[5:]); c=pair.dirac(L,L); return c,(L,L),3
     if name.startswith('pairs/'):
         a=name[6:-4].split('_'); ext=tuple(map(int,a[1].split('x'))); N,b,J,_,nb=fam.cell(a[0],ext,float(a[2])); c=pair.Cell(N,b,1.,np.load(name)['f']); c.J=J; return c,ext,nb
-    z=np.load('/home/user/pair/research/lattice-energy-factor/data/'+name+'.npz'); ext=tuple(int(v) for v in z['ext']); N,b,cells,nb=opt.cluster(str(z['kind']),ext); return pair.Cell(N,b,1.,z['f']),ext,nb
+    z=np.load('/home/user/pair2/research/lattice-energy-factor/data/'+name+'.npz'); ext=tuple(int(v) for v in z['ext']); N,b,cells,nb=opt.cluster(str(z['kind']),ext); return pair.Cell(N,b,1.,z['f']),ext,nb
 def gaps(name,count=1500,chains=32,seed=9):
     c,ext,nbas=load(name); N,nb=c.N,len(c.bi); f=c.f+1e-7*np.random.default_rng(0).standard_normal(c.f.shape)*np.abs(c.f).max()
     x,G0,G1,G2=V.sample(N,c.bi,c.bj,c.J,f,chains=chains,count=count,thin=2,burn=300,seed=seed,second=True)

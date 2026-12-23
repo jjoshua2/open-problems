@@ -42,3 +42,9 @@ void soft_local(int N, int nb, const int *bi, const int *bj, const double *J, co
   for (int s = 0; s < ns; s++) { State S(L); S.set(x + size_t(s) * N); vector<double> t(nb); lg[s] = S.lg; local(S, nb, bi, bj, J, U + size_t(s) * K, H + size_t(s) * K, t.data()); }
 }
 }
+extern "C" void dressed(int N, int nb, const int *bi, const int *bj, const double *J, const double *f, const double *tw, int ns, const int *x, double *R) {
+  // full ratios of psi F for every bond exchange: R[s*nb + b] = psi(x_b) F(x_b) / (psi(x) F(x)), 0 for parallel spins
+  Lat L{N, N / 2, nb, bi, bj, J, f}; Par P{tw[0], tw[1], tw[2], tw[3]};
+#pragma omp parallel for schedule(dynamic, 8)
+  for (int s = 0; s < ns; s++) { State S(L); S.set(x + size_t(s) * N); double F = P.F(S.el()); for (int b = 0; b < nb; b++) { int i = bi[b], j = bj[b]; double &o = R[size_t(s) * nb + b]; o = 0; if (S.spin[i] == S.spin[j]) continue; if (S.spin[i] < 0) std::swap(i, j); o = S.ratio(i, j) * P.F(S.elx(i, j)) / F; } }
+}

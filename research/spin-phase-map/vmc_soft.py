@@ -26,3 +26,7 @@ def spread(G0,G1,G2,nb,ch,v):
     if ch=='S': c=np.zeros(K,complex); c[1:1+nb]=v; c[0]=-(G0[0,1:1+nb]@v)
     else: c=np.zeros(K,complex); c[1+nb:]=v
     q=lambda M:(c.conj()@M@c).real; n=q(G0); e=q(G1)/n; return e-E, np.sqrt(max(q(G2)/n-e*e,0)), V0
+
+_l.dressed.argtypes=[I,I,ip,ip,dp,dp,dp,I,ip,dp]
+def dressed(N,bi,bj,J,f,tw,x):
+    R=np.empty((len(x),len(bi))); _l.dressed(N,len(bi),np.ascontiguousarray(bi,np.int32),np.ascontiguousarray(bj,np.int32),np.ascontiguousarray(J,float),np.ascontiguousarray(f,float),tw,len(x),np.ascontiguousarray(x,np.int32),R); return R

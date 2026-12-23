@@ -4,10 +4,11 @@ python fam.py family LxM param steps samples nstart  -> pairs/<name>.npz and a l
 import sys, os, json, time, itertools, numpy as np; sys.path.insert(0,'/home/user/pair/research/lattice-energy-factor')
 import pair, opt, big, vmc_soft as V
 s3=3**.5; tri=[(1,0),(.5,s3/2)]
-FAM={'square':(np.eye(2),[(0,0)],[1,2**.5]),'triangular':(tri,[(0,0)],[1,s3]),'honeycomb':(np.array(tri)*s3,[(0,0),(0,1.)],[1,s3]),'kagome':(np.array(tri)*2,[(0,0),(1,0),(.5,s3/2)],[1,s3])}
+FAM={'square':(np.eye(2),[(0,0)],[1,2**.5]),'triangular':(tri,[(0,0)],[1,s3]),'honeycomb':(np.array(tri)*s3,[(0,0),(0,1.)],[1,s3]),'kagome':(np.array(tri)*2,[(0,0),(1,0),(.5,s3/2)],[1,s3]),
+     'hcj23':(np.array(tri)*s3,[(0,0),(0,1.)],[1,s3,2]),'sqj3':(np.eye(2),[(0,0)],[1,2])}   # every shell after the first has the coupling param
 def cell(fam,ext,par):
-    A,B,(d1,d2)=FAM[fam]; A=np.array(A,float); B=np.array(B,float); cells=list(itertools.product(*map(range,ext))); pos=np.array([np.array(c)@A+t for c in cells for t in B]); N=len(pos); b=[];J=[]
-    for d,j in ((d1,1.),(d2,par)):
+    A,B,D=FAM[fam]; A=np.array(A,float); B=np.array(B,float); cells=list(itertools.product(*map(range,ext))); pos=np.array([np.array(c)@A+t for c in cells for t in B]); N=len(pos); b=[];J=[]
+    for d,j in [(D[0],1.)]+[(d,par) for d in D[1:]]:
         for k in itertools.product((-1,0,1),repeat=2):
             r=np.linalg.norm(pos[None]-pos[:,None]+np.array(k)*np.array(ext)@A,axis=-1); I,Q=np.nonzero(np.abs(r-d)<1e-6)
             for i,q in zip(I,Q):

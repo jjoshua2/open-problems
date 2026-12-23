@@ -49,15 +49,17 @@ If the cheapest bond pattern costs less than the cheapest spin pattern, magnetic
 | Square J1-J2, 16, 20 (exact), 36, 64 sites (pair states) | 0.43, 0.53, 0.47, 0.48 | 0.46 to 0.48 |
 | Honeycomb J1-J2, 16 to 20 (exact), 32, 72 sites (pair states) | 0.22 to 0.24, 0.24, 0.23 | 0.21 to 0.23 |
 | Honeycomb J2 = J3, 18, 24 sites (held out) | 0.37, 0.38 | 0.47 |
-| Square J1-J3, 18, 20 sites (held out) | 0.48, 0.45 | 0.3 |
+| Square J1-J3, 18, 20 sites (held out) | 0.48, 0.45 | 0.28 to 0.3 |
 | Square to triangular, 16, 20 sites (held out) | 0.86, 0.85 | contested: order lost from about 0.85, or magnet to magnet at 0.6 to 0.7 |
 | Chain J1-J2, 12, 16, 20, 24 sites | 0.17, 0.22, 0.26, 0.28 | 0.241 |
 
 **By the uncertainty written down in advance (0.03), the rule failed on both held-out models with a clear published boundary.** What it does reproduce is the singlet-triplet level crossing of the same held-out cell, within 0.01 to 0.1, without computing an excited state. In one dimension it fails: long-wavelength spin waves are always cheap there, and the estimate drifts past the right value.
 
+**Why it failed.** The guess written down first was small cells. Larger cells rule that out: honeycomb J2 = J3 gives 0.42 at 32 sites and 0.38 at 72, not moving to 0.47, and square J1-J3 gives 0.44 at both 36 and 64 sites, not moving to 0.28. So the rule is at fault. The costs of a spin pattern and a bond pattern have no reason to be equal where magnetic order ends, because each carries its own prefactor set by the couplings. Agreement on the two J1-J2 models should be read as luck, not as support.
+
 The larger honeycomb cell is the one held-out success: mean 0.23, inside the published range.
 
-Published sources: square [Wang and Sandvik](https://open.bu.edu/items/0e338cd4-c512-438d-99dd-9bea6eea98c9) and [Ferrari and Becca](https://arxiv.org/abs/2005.12941); honeycomb [Gong and others](https://arxiv.org/abs/1306.6067) and [Bishop and others](https://arxiv.org/abs/1303.5249); J2 = J3 [Farnell and others](https://arxiv.org/abs/1103.3856); J1-J3 [Wu and others](https://arxiv.org/abs/2205.07910); square to triangular [review](https://arxiv.org/abs/1412.8482). Read through search summaries, not in full.
+Published sources: square [Wang and Sandvik](https://open.bu.edu/items/0e338cd4-c512-438d-99dd-9bea6eea98c9) and [Ferrari and Becca](https://arxiv.org/abs/2005.12941); honeycomb [Gong and others](https://arxiv.org/abs/1306.6067) and [Bishop and others](https://arxiv.org/abs/1303.5249); J2 = J3 [Farnell and others](https://arxiv.org/abs/1103.3856); J1-J3 [Wu and others](https://arxiv.org/abs/2205.07910) and [Liu and others](https://arxiv.org/abs/2309.13301); square to triangular [review](https://arxiv.org/abs/1412.8482). Read through search summaries, not in full.
 
 ## Result 3: one bond pattern, or none
 
@@ -71,9 +73,47 @@ Cost of the cheapest bond pattern divided by the median over all momenta:
 | Pyrochlore 64, 108 | 0.89, 0.89 | none within error |
 | Shuriken 96 | 0.96 | none within error |
 
-On kagome, pyrochlore and shuriken, bonds are cheaper than spins at every size, yet almost equally cheap at every momentum. These states are close to no particular valence-bond crystal and to no magnetic order.
+On kagome, pyrochlore and shuriken, bonds are cheaper than spins at every size, yet almost equally cheap at every momentum: no *further* bond pattern is close.
 
-**This describes the trial states.** The pyrochlore and shuriken states are 0.3 to 1% above the best energies we know, their pair function repeats with a small period, and published work reports broken symmetry on pyrochlore. It isn't evidence against that.
+**Correction, 2026-12-23.** An earlier version read the pyrochlore row as "close to no particular valence-bond crystal". That was wrong. The search looks at fluctuations around the state, so it can't see a pattern the state already has. The next section measures it.
+
+## Result 4: the pyrochlore states are strong valence-bond crystals
+
+Mean of `S.S` on the 12 bonds of a unit cell (a perfect singlet is -0.75), own sampling, entry states with their factor:
+
+| Cell | Two strong bonds | Same two directions, other tetrahedra | Other eight bonds |
+|---|---|---|---|
+| 64 sites | -0.54, -0.54 | -0.36, -0.29 | -0.06 to 0.00 |
+| 96 sites | -0.56, -0.54 | -0.29, -0.19 | -0.10 to 0.00 |
+| 108 sites | -0.56, -0.56 | -0.23, -0.23 | -0.09 to 0.00 |
+
+The three fits from other random starts, one per cell, end in the same pattern. Singlets sit on two opposite bonds of one kind of tetrahedron: alternating strong and weak chains in two crossing directions, which breaks inversion and rotation. Published work finds the same first step, strong pairs on one kind of tetrahedron, but with a doubled cell in which three pairs at a time resonate around hexagons ([Cheng and Li](https://arxiv.org/abs/2509.13746)).
+
+These pair functions repeat every cell, so they could not have found the doubled pattern. `hexagon_start.py` allows it on 64 sites, same fit for each start, no factor:
+
+| Start | After the fit (two runs each) | Ends as |
+|---|---:|---|
+| doubled hexagon pattern | -0.49157(28), -0.49113(24) | doubled pattern, kept |
+| crossing chains | -0.49182(26), -0.49243(26) | crossing chains |
+| random | -0.49015(18), -0.49036(33) | mixed |
+
+The chains are lower by 0.0008(3) per site, so on this cell the doubled pattern gives no better energy. The cell is only two unit cells wide, which closes the chains into short loops and may favour them. Larger cells are open.
+
+## Result 5: a test for missing order
+
+`wrongphase.py` multiplies a state by `exp(a |A|^2)`, A the strongest spin or bond pattern at each momentum, and reads the energy gain from the same samples. A gain with a growing pattern means the state lacks that order.
+
+| State | True phase | Largest spin gain per site | Verdict |
+|---|---|---|---|
+| Square 6x6, J2 = 0 | magnet | 0.0159(5) at (pi, pi), pattern x2.4 | flagged |
+| Triangular 6x6, J2 = 0 | magnet | 0.0006(1) at K, pattern x1.15 | flagged, weakly |
+| Honeycomb 72, J2 = 0.2 | magnet, near its end | 0.00003(2) | **missed** |
+| Square 6x6, J2 = 0.5 | no magnetic order | none | quiet |
+| Pyrochlore 64, 96, 108 entries | | 0.00002(2) or less | quiet |
+| Shuriken 96 entry | | 0.00001(1) | quiet |
+| Kagome 48, 108, Dirac state with factor | | 0.00002(3) or less | quiet |
+
+For bond order the test has no strong success to point to: at honeycomb J2 = 0.3 it picks the published pattern, but the gain is only 0.00020(7). "Quiet" means no small change helps. It can't see a different phase that needs a large rearrangement.
 
 ## What failed
 
@@ -87,6 +127,6 @@ Known: the bound `w` (Feynman's single-mode approximation), using bound crossing
 
 ## Files
 
-`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
+`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
 
 Build: `g++ -O3 -march=native -fopenmp -shared -fPIC -o libed.so ed.cpp`, and `g++ -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o libsoft.so soft.cpp`.

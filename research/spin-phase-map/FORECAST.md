@@ -29,3 +29,14 @@ When this was written, the 16-site cells of held-out model 2 were already on scr
 
 - Gap formula: held up on 34 held-out cells per channel, but a simple linear fit does about as well. See [README.md](README.md).
 - Phase boundary: missed the published value on honeycomb J2 = J3 (0.38 against 0.47) and on square J1-J3 (0.46 against 0.3). The square-to-triangular case has no settled answer. Honeycomb J1-J2 at 32 and 72 sites agreed (0.23). Triangular at 36 sites failed because the fitted state was poor.
+
+# Second round (2026-12-23), written before the runs
+
+**Why did the phase rule miss honeycomb J2 = J3 and square J1-J3?** Guess: small cells. If so, the boundary from fitted pair states moves toward the published one: up from 0.38 toward 0.47 at 32 and 72 sites of the first, down from 0.46 toward 0.3 at 36 and 64 sites of the second. If the boundary stays where it was, the rule itself is at fault.
+
+**Wrong-phase test.** Multiply a state by exp(a O), O the square of one spin pattern or one bond pattern, and read the energy gain from the same samples. A large gain together with a growing pattern means missing order. States with a known answer come first: square J2 = 0 and triangular J2 = 0 should flag magnetic order, square J2 = 0.5 and honeycomb J2 = 0.3 should not.
+
+## Outcome of the second round
+
+- **Small-cell guess: wrong.** Honeycomb J2 = J3: 0.42 at 32 sites, 0.38 at 72. Square J1-J3: 0.44 at 36 and 64. Neither moves toward the published value.
+- **Wrong-phase test:** both magnets flagged, square J2 = 0.5 quiet. Honeycomb J2 = 0.3 shows a small gain in both channels, so it is not cleanly quiet. Honeycomb J2 = 0.2, still a magnet, was missed.
