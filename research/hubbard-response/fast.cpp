@@ -2,6 +2,8 @@
 // A move changes R by U K-like terms of rank r (changed columns A: the sites whose field, gate or state changes, both spins; changed rows: moved electrons and
 // electrons whose own site changes class):  R' = R + U P,  S = 1 + P Phi W^-1 U,  det W' = det W det S,
 //      G' = G + (b Phi W^-1 U) S^-1 P (g - Phi W^-1 R g).           So no step grows with the number of electrons except the update after an accepted move.
+#include <cstdio>
+#include <cstdlib>
 #include "loc.cpp"
 typedef double V8 __attribute__((vector_size(64)));
 static const int RX=32;                 // most changed columns + rows
@@ -34,7 +36,7 @@ struct Fast { const Par*m; int L,N,M,KB,K,ns; std::vector<double> Tt,Bt,Q,Gl,D0,
     st[a]=xa;st[b]=xb; for(int e=0;e<2;e++){ int i=site[e]; dj+=m->t0[4*i+st[i]]; } dj+=tl(); for(int c=0;c<ncs;c++) for(int t=0;t<2;t++){ nD[t][c]=exp(fld(m->h0,m->h,t,csite[c],st)); nX[t][c]=fld(m->e0,m->e,t,csite[c],st); } st[a]=os[0];st[b]=os[1];
     auto quad=[&](const double*W,const std::vector<double>&f,double da,double db){ return da*f[a]+db*f[b]+.5*(da*da*W[(size_t)a*L+a]+db*db*W[(size_t)b*L+b])+da*db*W[(size_t)a*L+b]; }; dj+=quad(m->w,fq,q_(xa)-q_(os[0]),q_(xb)-q_(os[1]))+quad(m->u,fs,z_(xa)-z_(os[0]),z_(xb)-z_(os[1]))+quad(m->v,fp,p_(xa)-p_(os[0]),p_(xb)-p_(os[1]));
     nr=0; for(int t=0;t<2;t++){ int oa=os[0]>>t&1,ob=os[1]>>t&1,za=xa>>t&1,zb=xb>>t&1; if(oa!=za){ int fr=oa?a:b,to=oa?b:a; rk_[nr]=idx[t*L+fr]; rnew[nr++]=t*L+to; } else { if(oa&&(os[0]==3)!=(xa==3)){ rk_[nr]=idx[t*L+a]; rnew[nr++]=t*L+a; } if(ob&&(os[1]==3)!=(xb==3)){ rk_[nr]=idx[t*L+b]; rnew[nr++]=t*L+b; } } }
-    na=2*ncs; r=na+nr; memset(E0.data(),0,sizeof(double)*r*M); auto ns1=[&](int j){return j==a?xa:j==b?xb:(int)st[j];};
+    na=2*ncs; r=na+nr; if(r>RX||ncs>RX/2){ fprintf(stderr,"fast.cpp: field range too long\n"); abort(); } memset(E0.data(),0,sizeof(double)*r*M); auto ns1=[&](int j){return j==a?xa:j==b?xb:(int)st[j];};
     for(int c=0;c<ncs;c++){ ck[c].clear();cu[c].clear();cv[c].clear(); int j=csite[c]; Ac[c]=j; Ac[c+ncs]=L+j; int x0=st[j],x1=ns1(j); double*eu=&E0[(size_t)c*M],*ed=&E0[(size_t)(c+ncs)*M]; for(int t=0;t<2;t++){ double d0=D0[t*L+j],d1=nD[t][c],y0=d0*X[t*L+j],y1=d1*nX[t][c]; for(auto&x:rB[j]){ int i=x.first,k=idx[t*L+i]; if(k<0) continue; bool ch=false; for(int q=0;q<nr;q++) ch|=rk_[q]==k; if(ch) continue; const double*bb=m->B+((size_t)(t*L+i)*KB+x.second)*8+4*(st[i]==3); double b0=bb[x0],b1=bb[x1],same=b1*d1-b0*d0,mix=b1*y1-b0*y0; double u=t?mix:same,v=t?same:mix; pushc(c,k,u,v); const double*T=&Tt[(size_t)k*M];
 #pragma omp simd
           for(int z=0;z<M;z++){ eu[z]+=u*T[z]; ed[z]+=v*T[z]; } } } }
@@ -78,4 +80,13 @@ void frun(const Par*mp,const double*coef,double c0,int nc,int8_t*conf,uint64_t*r
         if(!(r.u()<x*x)) continue; double f=c.factor()/(c.c0+c.cs); if(!(r.u()<f*f)) continue; acc++; c.accept(); if(c.since>=every){ double l=c.lpsi0,z=c.cs; c.rebuild(); drift=std::max(drift,std::max(fabs(l-c.lpsi0),fabs(z-c.cs)/fabs(c.c0+c.cs))); } } };
     for(int i=0;i<burn;i++) sweep(); for(int t=0;t<ns;t++){ for(int i=0;i<thin;i++) sweep(); if(oc) memcpy(oc+((size_t)t*nc+q)*L,c.s.data(),L); if(ol) ol[(size_t)t*nc+q]=c.lpsi0+log(fabs(c.c0+c.cs)); if(oe) oe[(size_t)t*nc+q]=c.eloc(); } memcpy(conf+(size_t)q*L,c.s.data(),L); memcpy(rng+4*q,r.s,32); }
   info[0]=acc/prop; info[1]=drift; }
+// raw features at x (f0) and the sum over x' of H_xx' psi0(x')/psi0(x) f(x') (fh, diagonal included), e0: local energy of psi0 alone. Same layout as loc.cpp
+static void scatter(const Par&m,const double*G,const int8_t*st,double*f){ const int L=m.L,ns=m.ns; const double*E=m.eta; static const int O[9]={0,7,14,21,28,38,44,54,64}; memset(f,0,sizeof(double)*rk(&m)); for(int i=0;i<L;i++){ const double*g0=G+4*i*ns; const double ni=g0[0]+g0[3],zi=g0[0]-g0[3],xi=E[i]*(g0[2]+g0[1]),yi=E[i]*(g0[2]-g0[1]); for(int d=0;d<ns;d++){ const int j=m.nbS[i*ns+d],si=st[i],sj=st[j]; const double*B=G+4*(i*ns+d),*h=G+4*j*ns,*A=G+4*(j*ns+m.shS[ns+d]); double*o=f+(size_t)(m.ycl[i]*m.nsh+m.shS[d])*NTOT;
+      const double nj=h[0]+h[3],zj=h[0]-h[3],xj=E[j]*(h[2]+h[1]),yj=E[j]*(h[2]-h[1]),ej=E[j],ee=E[i]*ej,p0=A[0]*B[0],p1=A[1]*B[2],p2=A[2]*B[1],p3=A[3]*B[3],q0=A[3]*B[0],q1=A[2]*B[2],q2=A[1]*B[1],q3=A[0]*B[3],os=OS[si][sj]; const int ev=EV[si][sj],as=AS[si][sj],od=OD[si][sj];
+      o[ev]+=ni*nj-(p0+p1+p2+p3); o[7+ev]+=zi*zj-(p0-p1-p2+p3); o[14+ev]+=xi*xj-ee*(q0+q1+q2+q3); o[21+ev]+=-yi*yj-ee*(q0-q1-q2+q3); o[28+as]+=ni*xj-ej*(A[1]*B[0]+A[0]*B[2]+A[3]*B[1]+A[2]*B[3]); o[38+od]+=os*(ni*zj-(p0-p1+p2-p3)); o[44+as]+=ni; o[54+as]+=xi; o[64+od]+=os*zi;
+      if(d){ int a=si*4+sj,b=FL[si]*4+FL[sj]; o[70+a]+=B[0]; o[86+a]+=B[0]*g0[3]-g0[2]*B[1]; o[102+a]+=B[0]*h[3]-B[2]*h[1]; o[70+b]+=B[3]; o[86+b]+=B[3]*g0[0]-g0[1]*B[2]; o[102+b]+=B[3]*h[0]-B[1]*h[2]; o[118+as]+=B[0]*B[3]-B[2]*B[1]; } } } (void)O; }
+void ffeat(const Par*mp,const double*coef,int n,const int8_t*conf,float*f0,float*fh,double*e0){ const int L=mp->L,P=rk(mp); scipy_openblas_set_num_threads64_(1); tables();
+#pragma omp parallel for schedule(dynamic,1)
+  for(int q=0;q<n;q++){ static thread_local Fast c; c.cc=coef; c.init(mp,coef,1.0); std::copy(conf+(size_t)q*L,conf+(size_t)(q+1)*L,c.s.begin()); c.refresh(); std::vector<double> f(P),h(P); scatter(*mp,c.Gl.data(),c.s.data(),f.data()); double U=0; for(int i=0;i<L;i++) U+=mp->U*(c.s[i]==3); double E=U; for(int k=0;k<P;k++){ f0[(size_t)q*P+k]=(float)f[k]; h[k]=U*f[k]; } std::vector<int8_t> y(c.s);
+    for(int t=0;t<2;t++) for(int i=0;i<L;i++) if(c.s[i]>>t&1) for(int d=0;d<4;d++){ int j=mp->nn[4*i+d]; if(c.s[j]>>t&1) continue; double x=c.propose(i,j,c.s[i]^(1<<t),c.s[j]^(1<<t),false); if(x==0) continue; c.factor(); y[i]^=1<<t; y[j]^=1<<t; scatter(*mp,c.Gn.data(),y.data(),f.data()); y[i]^=1<<t; y[j]^=1<<t; E-=x; for(int k=0;k<P;k++) h[k]-=x*f[k]; } e0[q]=E; for(int k=0;k<P;k++) fh[(size_t)q*P+k]=(float)h[k]; } }
 }
