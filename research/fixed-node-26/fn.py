@@ -11,6 +11,7 @@ lib.values.argtypes = [D, P, P, P, I, I, I, P, P]; lib.values.restype = None
 lib.vmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, I, I, I, D, P, P, P, P]; lib.vmc.restype = None
 lib.dmc.argtypes = [D, P, P, P, I, I, I, ct.c_long, D, D, I, I, P, P]; lib.dmc.restype = None
 lib.dvmc.argtypes = [D, P, P, P, P, P, P, I, I, P, I, ct.c_long, I, I, I, D, P, P, P]; lib.dvmc.restype = None
+lib.svmc.argtypes = [D, P, P, P, P, P, P, I, I, P, I, ct.c_long, I, I, I, I, D, P, P, P]; lib.svmc.restype = None
 lib.denergy.argtypes = [D, P, P, P, P, P, P, I, I, P, I, P, I, D, P]; lib.denergy.restype = None
 lib.clocks.argtypes = [D, P, P, P, I, I, P, I, P, I, D, P, P, P]; lib.clocks.restype = None
 L = np.sqrt(N * np.pi)
@@ -52,6 +53,10 @@ def _ref(r): return r.b.ctypes.data, r.f.ctypes.data, r.c.ctypes.data
 def dvmc(s, tw, x, seed, burn, count, thin, step=.13, ref=None):
     x = f8(x).reshape(-1, H).copy(); m = len(x); xs = np.empty((m, count, H)); a = np.empty(m); tw = f8(tw)
     lib.dvmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, m, seed, burn, count, thin, step, x.ctypes.data, xs.ctypes.data, a.ctypes.data); return xs, a
+def svmc(s, tw, x, seed, burn, count, thin, step=.13, ref=None, sub=8):
+    """like dvmc, but the factor is tested once per `sub` moves of the state in front; acceptance columns: cheap moves, factor tests"""
+    x = f8(x).reshape(-1, H).copy(); m = len(x); xs = np.empty((m, count, H)); a = np.empty((m, 2)); tw = f8(tw)
+    lib.svmc(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, m, seed, burn, count, thin, sub, step, x.ctypes.data, xs.ctypes.data, a.ctypes.data); return xs, a
 def denergy(s, tw, x, h=1e-3, nd=0, ref=None):
     x = f8(x); sh = x.shape[:-1]; x = x.reshape(-1, H); o = np.empty((len(x), 5)); tw = f8(tw)
     lib.denergy(s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, *_ref(ref or s), 64, s.kind, tw.ctypes.data, len(x), x.ctypes.data, nd, h, o.ctypes.data); return o.reshape(*sh, 5)
