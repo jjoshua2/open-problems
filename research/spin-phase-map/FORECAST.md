@@ -24,3 +24,8 @@ Published boundaries will be looked up only after the numbers are in. I know rou
 `w` and `s` are the mean cost and the spread of the softest pattern, `e` the ground-state energy per site. The gap is the lowest level that the pattern reaches, in its own channel. The one constant, 3.1, was fitted on chains, ladders, dimerised chains and square cells (3.14 for spin patterns and 3.10 for bond patterns, fitted separately) and checked on the other seen lattices.
 
 When this was written, the 16-site cells of held-out model 2 were already on screen up to J' = 0.8, so those five are not a test. Everything else in the held-out list is.
+
+## Outcome (added after the runs)
+
+- Gap formula: held up on 34 held-out cells per channel, but a simple linear fit does about as well. See [README.md](README.md).
+- Phase boundary: missed the published value on honeycomb J2 = J3 (0.38 against 0.47) and on square J1-J3 (0.46 against 0.3). The square-to-triangular case has no settled answer. Honeycomb J1-J2 at 32 and 72 sites agreed (0.23). Triangular at 36 sites failed because the fitted state was poor.

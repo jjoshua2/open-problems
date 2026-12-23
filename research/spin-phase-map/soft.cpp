@@ -1,5 +1,5 @@
 // Soft-mode matrices of a projected pair state by sampling |psi|^2.
-// u(x) = (1, q_1..q_nb [local bond operators], s_1..s_N [Sz]);  accumulates G0 = <u u^T>, G1 = <u (Hu)^T> per block,
+// u(x) = (1, q_1..q_nb [local bond operators], s_1..s_N [Sz]);  accumulates G0 = <u u^T>, G1 = <u (Hu)^T>, G2 = <Hu (Hu)^T> per block,
 // where (Hu)(x) = sum_x' H(x,x') u(x') psi(x')/psi(x).  Bond ops connect only to {1,q}; Sz only to Sz.
 #include "pair_state.hpp"
 // all bond ratios psi(x_b' after x -> x_ij) / psi(x_ij), same algebra as State::elx
@@ -26,14 +26,14 @@ static void local(const State &S, int nb, const int *bi, const int *bj, const do
 }
 extern "C" {
 // G0, G1: chains x K x K sums over count samples; x: starting configurations.  exact = 1: x lists configurations with weights wt instead of sampling.
-void soft(int N, int nb, const int *bi, const int *bj, const double *J, const double *f, int chains, long seed, int burn, int count, int thin, int *x, double *G0, double *G1) {
+void soft(int N, int nb, const int *bi, const int *bj, const double *J, const double *f, int chains, long seed, int burn, int count, int thin, int *x, double *G0, double *G1, double *G2) {
   Lat L{N, N / 2, nb, bi, bj, J, f}; Par P{0, 0, 1, 2}; int K = 1 + nb + N;
 #pragma omp parallel for schedule(dynamic, 1)
-  for (int c = 0; c < chains; c++) { Rng r(seed * 1000003L + c); State S(L); S.set(x + size_t(c) * N); double F = 1; vector<double> u(K), h(K), t(nb); double *g0 = G0 + size_t(c) * K * K, *g1 = G1 + size_t(c) * K * K; std::fill(g0, g0 + size_t(K) * K, 0.); std::fill(g1, g1 + size_t(K) * K, 0.);
+  for (int c = 0; c < chains; c++) { Rng r(seed * 1000003L + c); State S(L); S.set(x + size_t(c) * N); double F = 1; vector<double> u(K), h(K), t(nb); double *g0 = G0 + size_t(c) * K * K, *g1 = G1 + size_t(c) * K * K, *g2 = G2 + size_t(c) * K * K; std::fill(g2, g2 + size_t(K) * K, 0.); std::fill(g0, g0 + size_t(K) * K, 0.); std::fill(g1, g1 + size_t(K) * K, 0.);
     for (int sw = -burn; sw < count * thin; sw++) { if ((sw & 7) == 0) { vector<int> y(S.spin); S.set(y.data()); } sweep(S, P, false, F, r);
       if (sw >= 0 && sw % thin == thin - 1) { local(S, nb, bi, bj, J, u.data(), h.data(), t.data()); int A = 1 + nb;
-        for (int a = 0; a < A; a++) for (int b = 0; b < A; b++) { g0[size_t(a) * K + b] += u[a] * u[b]; g1[size_t(a) * K + b] += u[a] * h[b]; }
-        for (int a = A; a < K; a++) for (int b = A; b < K; b++) { g0[size_t(a) * K + b] += u[a] * u[b]; g1[size_t(a) * K + b] += u[a] * h[b]; } } }
+        for (int a = 0; a < A; a++) for (int b = 0; b < A; b++) { g0[size_t(a) * K + b] += u[a] * u[b]; g1[size_t(a) * K + b] += u[a] * h[b]; g2[size_t(a) * K + b] += h[a] * h[b]; }
+        for (int a = A; a < K; a++) for (int b = A; b < K; b++) { g0[size_t(a) * K + b] += u[a] * u[b]; g1[size_t(a) * K + b] += u[a] * h[b]; g2[size_t(a) * K + b] += h[a] * h[b]; } } }
     std::copy(S.spin.begin(), S.spin.end(), x + size_t(c) * N); }
 }
 void soft_local(int N, int nb, const int *bi, const int *bj, const double *J, const double *f, int ns, const int *x, double *lg, double *U, double *H) {

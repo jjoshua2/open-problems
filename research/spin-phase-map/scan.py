@@ -39,8 +39,9 @@ for N in (16,20):
 for N in (18,20):
     for j in (.1,.2,.3,.4,.5,.6,.8): addh('sq-j3',N,j,lambda N=N,j=j:L.square_j3(sq[N],j))
 big24=[q for q in jobs if q[2]==24 and (q[1],q[3]) in [('chain',.2411),('chain',.35),('chain',0),('square',.4),('square',.5),('square',.6),('square',0),('honeycomb',.1),('honeycomb',.2),('honeycomb',.3),('kagome',-.1),('kagome',0),('kagome',.1),('kagome',.3),('triangular',0),('triangular',.08),('triangular',.125),('checker',.5),('checker',.8),('checker',1.),('shastry',.6),('shastry',.7),('shastry',.8),('shuriken',1.),('shuriken',1.5),('star',1.),('mapleleaf',1.),('pyrochlore',1.)]]
+key24=[q for q in held if q[0] in ('hc-j2j3_24_0.3','hc-j2j3_24_0.4')]+[q for q in big24 if q[0] in ('honeycomb_24_0.2','honeycomb_24_0.3','kagome_24_0','pyrochlore_24_1.0','shuriken_24_1.0','chain_24_0.2411','chain_24_0.35')]
 if __name__=='__main__':
-    if len(sys.argv)>3: jobs={'held':held,'big24':big24}[sys.argv[3]]
+    if len(sys.argv)>3: jobs={'held':held,'big24':big24,'key24':key24}[sys.argv[3]]
     lo,hi=int(sys.argv[1]),int(sys.argv[2]); os.makedirs('out',exist_ok=True)
     for name,fam,N,par,f in sorted(jobs,key=lambda q:q[2]):
         if not lo<=N<=hi or os.path.exists(f'out/{name}.json'): continue

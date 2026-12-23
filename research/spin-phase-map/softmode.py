@@ -76,7 +76,7 @@ def triplet(h,E,x):
         levels=w[:6].tolist(),v=(v/np.abs(v).max()).round(5).tolist(),alpha=(al[:40]-E).tolist(),beta=be[:40].tolist(),
         S2max=float(np.linalg.eigvalsh(C)[-1]*3/N),vol=float((C**2).sum()*16/N)),C
 
-def singlet(h,E,x,maxgb=5):
+def singlet(h,E,x,maxgb=7):
     nb=len(h.J)
     if 2*nb*h.dim*8/1e9>maxgb: return None
     B=np.empty((nb,h.dim)); W=np.empty((nb,h.dim)); e=np.empty(nb)
