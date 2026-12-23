@@ -58,6 +58,8 @@ Six of the seven forecasts are within two standard errors. On shuriken the gain 
 
 **The 96-site shuriken state carried to 216 sites** (`grow.py`, then a short fit): host -0.43723(6), forecast gain 0.0018(3), sampled gain 0.0016(1), result -0.43881(5). The listed value is -0.4376(1). This forecast too was committed first.
 
+**Carried on to 384 sites with no training at all:** host -0.43659(7), forecast gain 0.0015(3), sampled gain 0.0020(1), result -0.43858(6). The listed value is -0.4371(1).
+
 **After refitting f with the factor in place** (`refit.py`), against the listed variational values:
 
 | Cell | Before | After | Listed |
