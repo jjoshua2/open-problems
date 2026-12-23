@@ -12,16 +12,16 @@ HEG2D/square_18_P_9_9_0.1,entered,40.2691103,0.0124331,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_0.5,entered,0.6070839,0.0024866,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_1,entered,-0.1618792,0.0012433,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_2,entered,-0.1972949,0.0006217,passed,86,RESULTS.md
-HEG2D/square_21_P_21_0_20,entered,-0.046492219656,3.941385e-06,short run,46,log/2026-12-23-X-c02-submit-21-20-MUSE.md
-HEG2D/square_21_P_21_0_30,entered,-0.032049734199,3.34401e-06,sampling,38,RESULTS.md
-HEG2D/square_21_P_21_0_40,entered,-0.0244971596016,2.29979669281e-06,short run,39,RESULTS.md
-HEG2D/square_21_P_21_0_75,entered,-0.0134960407401,1.11626216677e-06,passed,16,RESULTS.md
+HEG2D/square_21_P_21_0_20,entered,-0.04649114,7.2e-07,passed,46,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_21_P_21_0_30,entered,-0.03204741,5.1e-07,passed,38,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_21_P_21_0_40,entered,-0.024497,4.1e-07,passed,39,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_21_P_21_0_75,entered,-0.01349676,1.9e-07,passed,16,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_26_P_13_13_0.1,entered,45.9837693,0.0118517,passed,86,RESULTS.md
 HEG2D/square_26_P_13_13_0.5,entered,0.8687449,0.0023703,passed,86,RESULTS.md
-HEG2D/square_26_P_13_13_10,entered,-0.0855106768083,1.84369683862e-05,short run,45,RESULTS.md
+HEG2D/square_26_P_13_13_10,entered,-0.0854816,3.55e-06,passed,45,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_26_P_13_13_20,entered,-0.04634602043,9.02377e-06,sampling,41,RESULTS.md
 HEG2D/square_26_P_13_13_30,entered,-0.0319620674877,1.38961678253e-06,short run,42,RESULTS.md
-HEG2D/square_26_P_13_13_5,entered,-0.149662404493,5.01837376679e-05,short run,130,RESULTS.md
+HEG2D/square_26_P_13_13_5,entered,-0.14960183,9.16e-06,passed,130,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_26_P_13_13_50,entered,-0.0198250556075,1.43185917814e-06,short run,15,RESULTS.md
 HEG2D/square_37_P_37_0_10,entered,-0.08483371,3.585e-05,sampling,53,RESULTS.md
 HEG2D/square_37_P_37_0_20,entered,-0.0463239973916,3.74379982791e-06,short run,47,RESULTS.md
@@ -76,19 +76,19 @@ HEG3D/sc_114_P_57_57_10,not submitted,-0.0535713,2.6e-06,sampling,,log/2026-12-2
 HEG3D/sc_114_P_57_57_2,entered,0.0049769,0.00022787,sampling,124,RESULTS.md
 HEG3D/sc_114_P_57_57_20,entered,-0.03152582,1.411e-05,sampling,100,RESULTS.md
 HEG3D/sc_114_P_57_57_5,not submitted,-0.0758003,6.2e-06,sampling,,log/2026-12-23-Q-14-CLAUDE.md
-HEG3D/sc_14_P_7_7_3,started,,,,,claims/X-dress-3d-14-dense.md
+HEG3D/sc_14_P_7_7_3,not submitted,-0.07403449,2.927e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/pair14_3_direct31.json
 HEG3D/sc_14_P_7_7_30,entered,-0.0229865002291,8.47179957536e-06,short run,52,RESULTS.md
-HEG3D/sc_14_P_7_7_4,not submitted,-0.082428,2.4e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d
+HEG3D/sc_14_P_7_7_4,not submitted,-0.08261686,1.677e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_4_energy51.json
 HEG3D/sc_14_P_7_7_40,entered,-0.0178272252722,5.45836424089e-06,short run,51,RESULTS.md
 HEG3D/sc_14_P_7_7_50,started,,,,,claims/O-35.md
-HEG3D/sc_14_P_7_7_6,started,,,,,claims/X-dress-3d-14-dense.md
+HEG3D/sc_14_P_7_7_6,not submitted,-0.07444495,1.056e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_6_energy51.json
 HEG3D/sc_14_P_7_7_60,entered,-0.01238213,4.7e-07,passed,50,log/2026-12-23-Q-04-3d14-rs60-Claude.md
-HEG3D/sc_14_P_7_7_7,started,,,,,claims/X-dress-3d-14-dense.md
+HEG3D/sc_14_P_7_7_7,not submitted,-0.0689055,9.82e-06,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_7_energy51.json
 HEG3D/sc_14_P_7_7_70,entered,-0.0107362510155,2.85852337582e-06,short run,49,RESULTS.md
-HEG3D/sc_14_P_7_7_8,started,,,,,claims/X-dress-3d-14-dense.md
+HEG3D/sc_14_P_7_7_8,not submitted,-0.06377516,7.79e-06,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_8_energy51.json
 HEG3D/sc_14_P_7_7_80,entered,-0.00948984588286,2.45406693741e-06,short run,44,RESULTS.md
-HEG3D/sc_14_P_7_7_9,not submitted,-0.059076,1e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d
-HEG3D/sc_14_P_7_7_90,entered,-0.00852137398595,1.47736067849e-06,short run,65,RESULTS.md
+HEG3D/sc_14_P_7_7_9,not submitted,-0.05919813,6.53e-06,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_9_energy51.json
+HEG3D/sc_14_P_7_7_90,entered,-0.00852192,2.7e-07,passed,65,log/2026-12-23-Q-04-3d14-rs90-Claude.md
 HEG3D/sc_162_P_81_81_1,not submitted,0.555054,3.5e-05,sampling,,log/2026-12-23-Q-14-CLAUDE.md
 HEG3D/sc_162_P_81_81_10,entered,-0.0535057,2.1e-05,sampling,129,RESULTS.md
 HEG3D/sc_162_P_81_81_20,entered,-0.03151414,1.775e-05,sampling,121,RESULTS.md
@@ -108,14 +108,34 @@ Hchain/chain_102_O_R1.4_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_102_O_R1.8_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_102_O_R1_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_102_O_R2.8_sto6g,started,,,,,claims/X-hchain-mps-long.md
+Hchain/chain_10_O_R1.2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R1.4_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R1.6_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R1.8_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_10_O_R10_none,entered,-0.4999977937,2.13723e-06,short run,170,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_10_O_R15_none,entered,-0.5000000111,5.38251e-07,short run,171,log/2026-12-23-X-q17-hchain-submit-MUSE.md
+Hchain/chain_10_O_R1_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R2.8_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R3.2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_10_O_R3.6_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_16_O_R1.51178_sto3g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_20_O_R3.6_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_22_O_R1.4_sto6g,entered,-0.50363478,0.00012,passed,89,RESULTS.md
 Hchain/chain_22_O_R1.8_sto6g,entered,-0.52557643,0.00012,passed,89,RESULTS.md
 Hchain/chain_22_O_R1_sto6g,entered,-0.3498063,0.00011,passed,89,RESULTS.md
 Hchain/chain_22_O_R2.8_sto6g,entered,-0.46664713,0.00014,passed,89,RESULTS.md
+Hchain/chain_30_O_R1.2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R1.4_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R1.6_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R1.8_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R1_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R2.8_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R3.2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R3.6_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_4_O_R15_none,entered,-0.5000005468,4.662192e-07,short run,176,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_6_O_R10_none,entered,-0.4999985941,2.03586e-06,short run,174,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_6_O_R15_none,entered,-0.5000004787,6.139823e-07,short run,175,log/2026-12-23-X-q17-hchain-submit-MUSE.md
@@ -125,7 +145,7 @@ Hchain/chain_70_O_R1_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_70_O_R2.8_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_8_O_R10_none,entered,-0.5000001322,1.849391e-06,short run,172,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_8_O_R15_none,entered,-0.5000000689,5.073031e-07,short run,173,log/2026-12-23-X-q17-hchain-submit-MUSE.md
-Heisenberg/kagome-18x18_972_P,started,,,,,claims/Q-18.md
+Heisenberg/kagome-18x18_972_P,not submitted,-0.43218,0.00011,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
 Heisenberg/kagome-20x20_1200_P,started,,,,,claims/Q-18.md
 Heisenberg/kagome-24x24_1728_P,started,,,,,claims/Q-18.md
 Heisenberg/kagome-28x28_2352_P,started,,,,,claims/Q-18.md
@@ -135,8 +155,11 @@ Heisenberg/pyrochlore-2x2x4_64_P,not submitted,-0.49651,3e-05,sampling,,branch c
 Heisenberg/pyrochlore-2x2x6_96_P,not submitted,-0.49572,6e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
 Heisenberg/pyrochlore-2x4x6_192_P,started,,,,,claims/X-pyrochlore-shuriken.md
 Heisenberg/pyrochlore-3x3x3_108_P,not submitted,-0.48923,8e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
-Heisenberg/shuriken_216_P,started,,,,,claims/X-pyrochlore-shuriken.md
+Heisenberg/shuriken_216_P,not submitted,-0.43881,5e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
 Heisenberg/shuriken_96_P,not submitted,-0.43924,4e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
+Hsheet/square_4_O_R1_none,started,,,,,claims/X-hchain-free-space.md
+Hsheet/square_4_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
+Hsheet/square_4_O_R4_none,started,,,,,claims/X-hchain-free-space.md
 Hubbard/rectangular-16x32_512_P_224_8,not submitted,-0.752095,0.000202,sampling,,claims/X-hubbard-wide-cells.md
 Hubbard/rectangular-6x16_96_P_42_8,not submitted,-0.75168,5e-05,sampling,,log/2026-12-23-Q-11-CLAUDE.md
 Hubbard/rectangular-6x32_192_P_84_8,entered,-0.754454,5e-05,sampling,178,log/2026-12-23-Q-12-CLAUDE.md

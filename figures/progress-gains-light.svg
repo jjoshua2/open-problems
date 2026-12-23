@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 582" width="900" height="582" role="img" aria-label="How far each of our energies lies below the listed value, in percent, by family" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 614" width="900" height="614" role="img" aria-label="How far each of our energies lies below the listed value, in percent, by family" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="16" y="28" font-size="17" fill="#191919" text-anchor="start" font-weight="600">How far our energies lie below the listed value</text>
 <text x="16" y="48" font-size="13" fill="#666666" text-anchor="start" font-weight="400">One dot is one problem. Percent of the listed energy, each step on the axis is 10 times more</text>
@@ -8,42 +8,42 @@
 <text x="309.6" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Entered, weaker evidence</text>
 <circle cx="511.4" cy="72" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <text x="522.4" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Started, not entered</text>
-<path d="M190 96L190 548" stroke="#e7e7e7" stroke-width="1"/>
-<text x="190" y="566" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.0001%</text>
-<path d="M326 96L326 548" stroke="#e7e7e7" stroke-width="1"/>
-<text x="326" y="566" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.001%</text>
-<path d="M462 96L462 548" stroke="#e7e7e7" stroke-width="1"/>
-<text x="462" y="566" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.01%</text>
-<path d="M598 96L598 548" stroke="#e7e7e7" stroke-width="1"/>
-<text x="598" y="566" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.1%</text>
-<path d="M734 96L734 548" stroke="#e7e7e7" stroke-width="1"/>
-<text x="734" y="566" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1%</text>
-<path d="M870 96L870 548" stroke="#e7e7e7" stroke-width="1"/>
-<text x="870" y="566" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
+<path d="M190 96L190 580" stroke="#e7e7e7" stroke-width="1"/>
+<text x="190" y="598" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.0001%</text>
+<path d="M326 96L326 580" stroke="#e7e7e7" stroke-width="1"/>
+<text x="326" y="598" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.001%</text>
+<path d="M462 96L462 580" stroke="#e7e7e7" stroke-width="1"/>
+<text x="462" y="598" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.01%</text>
+<path d="M598 96L598 580" stroke="#e7e7e7" stroke-width="1"/>
+<text x="598" y="598" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0.1%</text>
+<path d="M734 96L734 580" stroke="#e7e7e7" stroke-width="1"/>
+<text x="734" y="598" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1%</text>
+<path d="M870 96L870 580" stroke="#e7e7e7" stroke-width="1"/>
+<text x="870" y="598" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
 <text x="16" y="156" font-size="13" fill="#191919" text-anchor="start" font-weight="400">2D gas</text>
 <text x="176" y="156" font-size="13" fill="#666666" text-anchor="end" font-weight="400">54</text>
-<circle cx="582.659" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="591.34" cy="160" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="595.894" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="599.073" cy="168" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="607.672" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="580.852" cy="152" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="582.77" cy="168" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="591.34" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="594.705" cy="168" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="595.894" cy="144" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="617.167" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="618.186" cy="168" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="617.912" cy="168" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="620.051" cy="136" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="622.088" cy="184" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="625.964" cy="160" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="622.088" cy="160" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="625.964" cy="144" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="629.454" cy="168" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="630.15" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="630.824" cy="168" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="630.824" cy="136" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="636.22" cy="160" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="640.225" cy="144" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="642.625" cy="168" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="644.578" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="642.625" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="644.578" cy="168" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="644.821" cy="136" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="646.531" cy="184" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="648.48" cy="120" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="650.1" cy="160" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="654.275" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="660.909" cy="160" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="661.988" cy="160" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="662.606" cy="144" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="663.786" cy="176" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="665.213" cy="128" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
@@ -76,69 +76,75 @@
 <circle cx="755.817" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="767.822" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="817.913" cy="152" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="256" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3D gas</text>
-<text x="176" y="256" font-size="13" fill="#666666" text-anchor="end" font-weight="400">28</text>
-<circle cx="578.319" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="585.698" cy="260" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="587.519" cy="244" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="633.907" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="648.673" cy="252" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="684.519" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="685.802" cy="268" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="686.684" cy="236" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="686.885" cy="284" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="690.337" cy="260" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="272" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3D gas</text>
+<text x="176" y="272" font-size="13" fill="#666666" text-anchor="end" font-weight="400">32</text>
+<circle cx="578.319" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="585.698" cy="276" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="587.519" cy="260" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="633.907" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="684.519" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="685.917" cy="284" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="686.684" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="686.885" cy="300" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="688.153" cy="236" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="690.288" cy="276" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="690.337" cy="316" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="690.749" cy="220" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="695.781" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="698.234" cy="268" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="699.301" cy="236" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="704.755" cy="260" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="709.679" cy="252" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="725.562" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="739.892" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="744.517" cy="260" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="755.02" cy="252" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="756.863" cy="268" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="759.415" cy="244" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="763.581" cy="260" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="771.378" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="772.124" cy="268" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="774.084" cy="236" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="788.14" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="805.063" cy="252" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="332" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Hydrogen chains</text>
-<text x="176" y="332" font-size="13" fill="#666666" text-anchor="end" font-weight="400">7</text>
-<circle cx="252.756" cy="328" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="346.453" cy="328" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="350.686" cy="336" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="369.703" cy="328" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="372.63" cy="344" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="391.409" cy="328" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="400.979" cy="328" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="376" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Transverse-field Ising</text>
-<text x="176" y="376" font-size="13" fill="#666666" text-anchor="end" font-weight="400">5</text>
-<circle cx="261.813" cy="372" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="286.413" cy="372" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="307.44" cy="372" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="379.505" cy="372" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="438.019" cy="372" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="420" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Heisenberg</text>
-<text x="176" y="420" font-size="13" fill="#666666" text-anchor="end" font-weight="400">4</text>
-<circle cx="645.538" cy="416" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="685.144" cy="416" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="722.104" cy="416" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="723.327" cy="432" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="472" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Hubbard</text>
-<text x="176" y="472" font-size="13" fill="#666666" text-anchor="end" font-weight="400">4</text>
-<circle cx="634.599" cy="468" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="712.965" cy="468" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="720.883" cy="476" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="722.451" cy="460" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="508" font-size="13" fill="#191919" text-anchor="start" font-weight="400">J1-J2</text>
-<text x="176" y="508" font-size="13" fill="#666666" text-anchor="end" font-weight="400">2</text>
-<circle cx="499.467" cy="504" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="612.449" cy="504" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16" y="536" font-size="13" fill="#191919" text-anchor="start" font-weight="400">t-J</text>
-<text x="176" y="536" font-size="13" fill="#666666" text-anchor="end" font-weight="400">1</text>
-<circle cx="668.147" cy="532" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="694.284" cy="260" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="695.781" cy="284" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="698.234" cy="244" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="699.301" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="704.755" cy="276" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="709.679" cy="268" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="710.55" cy="284" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="725.562" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="726.423" cy="284" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="739.892" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="744.517" cy="276" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="755.02" cy="268" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="756.863" cy="284" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="759.415" cy="260" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="763.581" cy="276" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="771.378" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="772.124" cy="284" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="774.084" cy="252" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="788.14" cy="268" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="805.18" cy="268" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="364" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Hydrogen chains</text>
+<text x="176" y="364" font-size="13" fill="#666666" text-anchor="end" font-weight="400">7</text>
+<circle cx="252.756" cy="360" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="346.453" cy="360" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="350.686" cy="368" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="369.703" cy="360" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="372.63" cy="376" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="391.409" cy="360" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="400.979" cy="360" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="424" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Heisenberg</text>
+<text x="176" y="424" font-size="13" fill="#666666" text-anchor="end" font-weight="400">6</text>
+<circle cx="645.538" cy="420" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="658.095" cy="420" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="685.144" cy="420" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="721.045" cy="420" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="722.104" cy="436" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="723.327" cy="404" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="468" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Transverse-field Ising</text>
+<text x="176" y="468" font-size="13" fill="#666666" text-anchor="end" font-weight="400">5</text>
+<circle cx="261.813" cy="464" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="286.413" cy="464" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="307.44" cy="464" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="379.505" cy="464" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="438.019" cy="464" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="504" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Hubbard</text>
+<text x="176" y="504" font-size="13" fill="#666666" text-anchor="end" font-weight="400">4</text>
+<circle cx="634.599" cy="500" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="712.965" cy="500" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="720.883" cy="508" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="722.451" cy="492" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="540" font-size="13" fill="#191919" text-anchor="start" font-weight="400">J1-J2</text>
+<text x="176" y="540" font-size="13" fill="#666666" text-anchor="end" font-weight="400">2</text>
+<circle cx="499.467" cy="536" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="612.449" cy="536" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16" y="568" font-size="13" fill="#191919" text-anchor="start" font-weight="400">t-J</text>
+<text x="176" y="568" font-size="13" fill="#666666" text-anchor="end" font-weight="400">1</text>
+<circle cx="668.147" cy="564" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 </svg>
