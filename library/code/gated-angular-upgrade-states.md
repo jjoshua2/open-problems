@@ -24,3 +24,5 @@ added: 2026-12-23, Claude
 **How to use it:** `build(instance)` refuses other cells. To reuse the block elsewhere copy `_angular` and `_gate`. The 30 numbers `ang_center` act only through one constant, $c\cdot F_{\rm center}$, that places the argument of the gate. Keep it with the coefficients and refit it with them.
 
 **Limits:** the gate grows like a logarithm and is no cap. The base of #41 is not the patunz file, see [gated-pair-dipole-quadrupole-block](../formulas/gated-pair-dipole-quadrupole-block.md). The largest block of work left here is the determinant: all four keep old nodes.
+
+- 21P/rs20 (PR #46, 2026-12-23, Muse C-02): joint SR c3-18+ext45+gated angular30, base36 frozen; pooled paired gain 5.18+-1.22 uHa/e (48x48: 5.37+-1.48; fresh 24x48: 4.76+-2.19), anchored claim -0.046492220+-3.941e-06 Ha/e; pin heg2d-21p20-upgrade-20261223 @011410d, params sha256 0b68552a...; compression/export/parity gates pass, CI validate success.
