@@ -16,3 +16,11 @@ Prepared by an AI system (Claude), not checked by a person.
 4. Larger cells of seen models: honeycomb J1-J2 and triangular J1-J2 at 32 to 72 sites with fitted pair states.
 
 Published boundaries will be looked up only after the numbers are in. I know rough values for some of these from general reading, so this is a locked rule, not a blind test.
+
+## Second rule, fixed before the held-out runs of 18 to 24 sites
+
+    gap = w - s^2 / (3.1 |e|)
+
+`w` and `s` are the mean cost and the spread of the softest pattern, `e` the ground-state energy per site. The gap is the lowest level that the pattern reaches, in its own channel. The one constant, 3.1, was fitted on chains, ladders, dimerised chains and square cells (3.14 for spin patterns and 3.10 for bond patterns, fitted separately) and checked on the other seen lattices.
+
+When this was written, the 16-site cells of held-out model 2 were already on screen up to J' = 0.8, so those five are not a test. Everything else in the held-out list is.
