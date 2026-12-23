@@ -162,11 +162,11 @@ Four rows (972, 1,200, 1,728 and 2,352 sites) hold values near -0.4287 from stat
 
 Source: [UNTRIED.md](UNTRIED.md); [iqbal-2014](library/papers/iqbal-2014.md)
 
-### Q-19: Run DMRG on the open-edge lattices
+### Q-19: Run spin-symmetric DMRG on the open-edge lattices
 
-42 rows: J1-J2 (18), t-J (8) and Ising (16). The verifier contracts these states exactly, so nothing can fail to converge. Some listed values took a rival 1 to 3 core-hours on a machine like ours.
+**Take this one first.** 42 rows: J1-J2 (18), t-J (8) and Ising (16). The verifier contracts these states exactly, so there is no sampling error. Our test runs passed two J1-J2 values in about 20 core-minutes each: -0.4838376 against -0.4837461 on 8x8 at J2 = 0.5, and -0.5054641 against -0.5048167 at J2 = 0.8. The states weren't saved.
 
-**Next step:** Use DMRG that keeps full spin symmetry (block2), which was over ten times cheaper than ordinary DMRG in our short runs. Start with J1-J2 on 8x8 at J2 = 0.5 and 0.8 with 1,000 multiplets, then 12x12 at J2 = 0.7. Save after every sweep. The remaining Ising rows can use the code of [#160](https://github.com/quantum-many-body-leaderboard/open-problems/pull/160) as it is.
+**Next step:** Repeat both with about 1,000 multiplets, which is close to the most the verifier will contract by default (UNTRIED.md has the estimate). Save the states, expand them to the verifier's format and contract them with it. Then 10x10 at J2 = 0.6 to 0.8 and 12x12 at 0.7. Use DMRG that keeps whole spin multiplets (block2). Ordinary DMRG missed the 8x8 value in our test. Save after every sweep. The remaining Ising rows can use the code of [#160](https://github.com/quantum-many-body-leaderboard/open-problems/pull/160) as it is.
 
 Source: [UNTRIED.md](UNTRIED.md)
 

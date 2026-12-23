@@ -29,14 +29,15 @@ Gain is relative to the value to beat. Hours are core-hours for one row, **witho
 
 | Rank | Rows | Likely gain | CPU per row | How sure | What carries over |
 |---:|---|---|---|---|---|
-| 1 | **3D electron gas, unpolarized cubes** (Q-14): 114, 162 and 246 electrons, 9 rows | 0.4% to 1.1% | 1.5 to 4 h, from the notes of our sibling entries | Good. Seven sibling cells beat values from the same 1998 paper by that much. They rest on our own or short runs | Same code and starting states |
-| 2 | **2D electron gas, polarized, rs 75** (Q-16): 57, 69 and 113 electrons | 0.33%, 0.21%, 0.14% | About 1 to 5 h (our estimate) | Medium. The states are trained and measured, but were withdrawn because they collapse when compressed. The cap that fixes this worked on the 37-electron cell | States, code and the cap |
-| 3 | **3D electron gas, fcc fluids** (Q-15): 130 to 274 electrons, 111 rows | 0.15% to 0.3% (our estimate) | 3 to 10 h (our estimate) | Medium. The bars have no backflow and sit 0.12% to 0.73% above diffusion Monte Carlo | Same state. Needs the fcc cell and unequal spins |
-| 4 | **Stretched hydrogen chains** (Q-17): 4 to 10 atoms, 10 or 15 bohr apart, 8 rows | 0.0002% to 0.004% | Minutes | Very good: we computed it. Tiny gains, little physics | Nothing needed |
-| 5 | **Large kagome cells** (Q-18): 972 to 2,352 sites, 4 rows | 0.35% to 0.7% (our estimate) | 10 to 80 h (our estimate), plus new code | Good on the energy, open on scoring time | The Lanczos-type step from our t-J entry |
-| 6 | **Open-edge lattices with tensor networks** (Q-19): J1-J2, t-J and Ising, 42 rows | 0.001% to 0.4% | Minutes to several days | Good on 8x8, where a 5-minute run already passes the value to beat. Mixed on wider ones | Our Ising DMRG code as it is. J1-J2 and t-J need a spin-symmetric version |
+| 1 | **J1-J2 on open squares, where the value to beat is a small DMRG run** (Q-19): 8x8, 10x10 and 12x12, 9 rows | 0.02% and 0.13% measured on 8x8 | 20 minutes on 8x8, hours on 12x12 | Very good. Two of our short test runs already pass. No sampling error | Our matrix-product-state know-how. Needs a spin-symmetric code |
+| 2 | **3D electron gas, unpolarized cubes** (Q-14): 114, 162 and 246 electrons, 9 rows | 0.4% to 1.1% | 1.5 to 4 h, from the notes of our sibling entries | Good. Seven sibling cells beat values from the same 1998 paper by that much. They rest on our own or short runs | Same code and starting states |
+| 3 | **2D electron gas, polarized, rs 75** (Q-16): 57, 69 and 113 electrons | 0.33%, 0.21%, 0.14% | About 1 to 5 h (our estimate) | Medium. The states are trained and measured, but were withdrawn because they collapse when compressed. The cap that fixes this worked on the 37-electron cell | States, code and the cap |
+| 4 | **3D electron gas, fcc fluids** (Q-15): 130 to 274 electrons, 111 rows | 0.15% to 0.3% (our estimate) | 3 to 10 h (our estimate) | Medium. The bars have no backflow and sit 0.12% to 0.73% above diffusion Monte Carlo | Same state. Needs the fcc cell and unequal spins |
+| 5 | **Stretched hydrogen chains** (Q-17): 4 to 10 atoms, 10 or 15 bohr apart, 8 rows | 0.0002% to 0.004% | Minutes | Very good: we computed it. Tiny gains, little physics | Nothing needed |
+| 6 | **Large kagome cells** (Q-18): 972 to 2,352 sites, 4 rows | 0.35% to 0.7% (our estimate) | 10 to 80 h (our estimate), plus new code | Good on the energy, open on scoring time | The Lanczos-type step from our t-J entry |
+| 7 | **Other open-edge lattices with tensor networks** (Q-19): J1-J2, t-J and Ising, 33 rows | 0.0003% to 0.4% | 7 h to several days | Mixed, see below | Our Ising DMRG code as it is. J1-J2 and t-J need the spin-symmetric one |
 
-Kagome is the best target **outside** the families we already work on.
+Rank 1 opens a family we have never entered. The gains per hour of ranks 1 to 3 are close, and rank 1 comes first because it is the surest and the easiest to score.
 
 ## Why these look beatable
 
@@ -107,23 +108,27 @@ There is almost nothing to train: the state has no parameters, and the step has 
 
 The verifier contracts these states exactly, so there are no error bars and no convergence checks to fail. Several listed values were made in about 1 to 3 core-hours on a 4-core cloud machine like ours, at bond dimension 400 to 600.
 
-**Keep full spin symmetry.** The rival's records use DMRG that keeps whole spin multiplets, with the public block2 library. Its bond dimension of 450 to 600 equals about 2,000 in the ordinary count. Our short runs show the difference:
+**Keep full spin symmetry.** The rival's records use DMRG that keeps whole spin multiplets, with the public block2 library. Its bond dimension of 450 to 600 equals about 2,000 in the ordinary count. Our short runs on this 4-core machine:
 
 | Lattice | To beat | Ordinary DMRG (TeNPy) | Spin-symmetric DMRG (block2) |
 |---|---:|---|---|
-| J1-J2 8x8, J2 = 0.5 | -0.4837461 | -0.482907 at 500, 8 min | **-0.4837496** at 500, 5 min |
-| J1-J2 8x8, J2 = 0.8 | -0.5048167 | not run | -0.5047749 at 400, 5 min |
-| J1-J2 12x12, J2 = 0.3 | -0.538843 | -0.531998 at 500, 26 min | -0.534698 at 300, 5 min |
+| J1-J2 8x8, J2 = 0.5 | -0.4837461 | -0.482907 at 500, 8 min | **-0.4838376** at 1,000, 20 min |
+| J1-J2 8x8, J2 = 0.8 | -0.5048167 | not run | **-0.5054641** at 1,000, 23 min |
+| J1-J2 12x12, J2 = 0.3 | -0.538843 | -0.531998 at 500, 26 min | -0.537340 at 600, 30 min |
 | t-J 8x8, 8 holes | -0.61212 | -0.601771 at 500, 11 min | -0.604526 at 600, 14 min |
 | Triangular 10x10 | -0.514767 | -0.507761 at 500, 15 min | not run |
 
-Energies are per site and times are total core time. These are cost probes, not entries: nothing was saved or scored. **The 8x8 run at J2 = 0.5 already passes its value to beat,** by 0.0000035. Our block2 script gives -0.564367 on the 4x4 t-J lattice with 2 holes (exact: -0.56436) and -0.574325 on the 4x4 Heisenberg lattice (exact: -0.574325).
+Energies are per site and times are total core time. **Both 8x8 runs pass the value to beat,** by 0.000092 and 0.00065. They are tests, not entries: the states weren't saved, and the verifier hasn't contracted them. Our script gives -0.564367 on the 4x4 t-J lattice with 2 holes (exact: -0.56436) and -0.574325 on the 4x4 Heisenberg lattice (exact: -0.574325).
+
+The nine rows for rank 1 are 8x8 at J2 = 0.2, 0.5 and 0.8, 10x10 at 0.2, 0.6, 0.7 and 0.8, and 12x12 at 0.6 and 0.7. At J2 = 0.2 there is probably little left to win.
+
+**The verifier sets a ceiling.** By default it refuses a contraction above 2,000 Tflop. A state with M multiplets becomes 3.3 to 4.4 times wider when expanded, so by the formula in the verifier's README the ceiling is about 1,200 multiplets on 8x8, 1,000 on 10x10 and 800 on 12x12 (our estimate). Go wider only if the maintainers raise it.
 
 What to expect:
 
 - **Ising, 16 rows.** The code exists (#160 to #164) and won 0.0003% to 0.007% at about 7 to 9 core-hours on 11x11. The 21x21 rows should cost several times more (our estimate). Check first whether that agent is still working down this list.
-- **J1-J2, 8x8 and 12x12 at J2 = 0.7.** The values to beat are themselves small DMRG runs, at 400 to 500 multiplets. More multiplets should win 0.001% to 0.05% in a few core-hours (our estimate).
-- **t-J, 8x8, 8x10 and 8x12.** The same rival method beat the same paper by 0.28% on 4x8 and 0.38% on 6x8. The advantage shrinks as the lattice gets wider.
+- **J1-J2, 12x12 at J2 = 0.2, 0.3 and 0.4.** At J2 = 0.3 the test was 0.28% short with 600 multiplets and still dropping fast. We expect it to pass only at 1,500 to 2,000 (our estimate), which is above the verifier's default ceiling.
+- **t-J, 8x8, 8x10 and 8x12.** The same rival method beat the same paper by 0.28% on 4x8 and 0.38% on 6x8. The advantage shrinks as the lattice gets wider: on 8x8 our test was still 1.2% short with 600 multiplets.
 - **12x12 t-J and 12x12 J1-J2 near J2 = 0.5.** Too wide for this method on a CPU, in our judgement.
 
 ## Later, or not at all
