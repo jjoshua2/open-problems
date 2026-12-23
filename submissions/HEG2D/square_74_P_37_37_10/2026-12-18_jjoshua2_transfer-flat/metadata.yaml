@@ -1,27 +1,27 @@
-system: "transferred SJB + reciprocal/quarter layer + flat-profile wavelength correction"
+system: "transferred SJB layer state refitted at target (pair/shell/layer/backflow + bounded three-electron term)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_74_P_37_37_10"
-energy_per_site: -0.08527980
-sigma_per_site: 0.00003901
+energy_per_site: -0.08543414
+sigma_per_site: 0.00000745
 sigma_method: "chains"
-samples: 1920
+samples: 7680
 state:
   framework: "jax"
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/68900f498ffa4f3fdd2d9a3274a4afc6863a05ba/research/heg2d-rs50/neural/HEG2D-size/submission-74b10"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/68900f498ffa4f3fdd2d9a3274a4afc6863a05ba/research/heg2d-rs50/neural/HEG2D-size/submission-74b10/params.npz"
-  checkpoint_sha256: "eb58515217014738fa238dc9af9f9ea3385b41742aac61dde8eb7f525f50077f"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/3953dd76a70bab5b5aa969ed86ee02bda16ac675/research/heg2d-ladder/claude-n07/refit-74b10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/3953dd76a70bab5b5aa969ed86ee02bda16ac675/research/heg2d-ladder/claude-n07/refit-74b10/params.npz"
+  checkpoint_sha256: "9ed2d88a3aa0bc27a168999318f60a079a6eb674f493faa0f55075ed4ae69c41"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU"
   gpu_hours: 0
-  cpu_core_hours: 0.5
-  notes: "No target-system fitting: single-source portable transfer to 74 balanced at rs=10; fixed reciprocal/quarter and flat-profile corrections"
+  cpu_core_hours: 2.0
+  notes: "Refit rounds on direct samples (linear method), two fresh final runs; no full verifier score"
 paper: null
 date: "2026-12-18"
