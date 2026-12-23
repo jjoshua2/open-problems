@@ -13,7 +13,7 @@ Evidence kind: our own sampling, plus a very short run of the official verifier'
 | Kinetic check | −3.87 ± 3.31 µHa/e |
 | Weights against the reference C++ code | log\|psi\| within 5.1e-11, gradients within 8.7e-8 of values up to 1,586, all signs equal |
 | `op_verify.py logpsi-check` | pass, on 64 configurations with reference values from the C++ code |
-| Verifier's physics gates | still running; this row will be filled in |
+| Verifier's physics gates | all 9 pass, on 64 samples. That is too few for the statistical gates, so the card's status is fail (R-hat) |
 | Mixing at the full official length | R-hat 1.034 and 1.023 for the two samplers: a warning, which still qualifies |
 | Full verifier measurement | **not done** |
 
