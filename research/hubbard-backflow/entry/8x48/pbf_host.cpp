@@ -10,7 +10,7 @@
 //   (stripe order in the x-y plane); rows of spin s only reach the spin-s half of Phi through B_s D_s.
 //   With mix = 1 the site factor D_s[a] also has a spin-mixing part: a row of spin s reaches the other half of Phi through
 //   B_s D_s[a] X_s[a],  X_s[a] = e0_s[a][x_a] + sum_d e_s[a][d][x_a][x_nb(a,d)]   (a transverse field that reacts to the electrons).
-//   log J = 1/2 (q w q + s u s + p v p) + sum_a t0[a][x_a] + sum_{a,d} t[a][d][x_a][x_nb(a,d)]
+//   log J = 1/2 (q w q + s u s + p v p) + sum_a t0[a][x_a] + sum_{a,d} t[a][d][x_a][x_nb(a,d)] + sum_a cn[x_a; doublons, holes, parallel spins on its four neighbours]
 // B is short ranged (KB slots per site). States: 0 empty, 1 up, 2 down, 3 both. q = n - 1, s = n_up - n_dn, p = q^2.
 // Kept per spin: T[k][a] = sum_m Phi[a][m] Minv[m][k]. A change of the field on sites A and of one row is a
 // determinant of size |A| + 1 and a rank |A| + 1 update of T. A row whose own class changes counts as a changed row.
@@ -41,10 +41,10 @@ static inline int Q(int s) { return up(s) + dn(s) - 1; } static inline int Sz(in
 static const int RM = 80;
 struct Pars {                            // plain pointers from Python
   int L, N[2], K, KB, mix; double U; const int *nn, *nb, *nbB;      // hop neighbours (L,4), field neighbours (L,K), B slots (L,KB)
-  const double *Phi[2], *B, *h0, *h, *w, *u, *v, *t0, *t, *e0, *e;      // Phi (L,N), B (2,L,KB,2,4), h0 (2,L,4), h (2,L,K,4,4), t0 (L,4), t (L,K,4,4), e0 (2,L,4), e (2,L,K,4,4)
+  const double *Phi[2], *B, *h0, *h, *w, *u, *v, *t0, *t, *e0, *e, *cn;      // Phi (L,N), B (2,L,KB,2,4), h0 (2,L,4), h (2,L,K,4,4), t0 (L,4), t (L,K,4,4), e0 (2,L,4), e (2,L,K,4,4), cn (375)
 };
 struct Model : Pars { std::vector<int> rBi, rBo; std::vector<std::vector<std::pair<int, int>>> rnb, rB;   // rB[a]: (i, slot) with nbB[i][slot] = a
-  bool gated; std::vector<double> cB, cht;      // tables with equal sites merged: cB[repB[t][i]][slot][8]; cht[rep][K][16] for h, e (per spin) and t
+  bool gated, counted; std::vector<double> cB, cht;      // tables with equal sites merged: cB[repB[t][i]][slot][8]; cht[rep][K][16] for h, e (per spin) and t
   std::vector<int> repB, repH, repE, repT; std::vector<double> tB, tH, tE, tT;
   static void merge(const double* a, int n, size_t w, std::vector<int>& rep, std::vector<double>& tab) { rep.resize(n); tab.clear(); int m = 0; for (int i = 0; i < n; i++) { int f = -1; for (int j = 0; j < m; j++) if (!memcmp(&tab[(size_t)j * w], a + (size_t)i * w, w * 8)) { f = j; break; } if (f < 0) { tab.insert(tab.end(), a + (size_t)i * w, a + (size_t)(i + 1) * w); f = m++; } rep[i] = f; } }
   const double* rowB(int t, int i) const { return &tB[(size_t)repB[t * L + i] * KB * 8]; }
@@ -54,6 +54,7 @@ struct Model : Pars { std::vector<int> rBi, rBo; std::vector<std::vector<std::pa
   double bv(int t, int i, int d, int c, int xa) const { return rowB(t, i)[d * 8 + 4 * c + xa]; }
   void flat() { rBi.assign((size_t)L * KB, 0); rBo = rBi; for (int j = 0; j < L; j++) { if ((int)rB[j].size() != KB) abort(); for (int d = 0; d < KB; d++) { rBi[j * KB + d] = rB[j][d].first; rBo[j * KB + d] = rB[j][d].second * 8; } } }
   void prep() { merge(B, 2 * L, (size_t)KB * 8, repB, tB); merge(h, 2 * L, (size_t)K * 16, repH, tH); merge(t, L, (size_t)K * 16, repT, tT); if (mix) merge(e, 2 * L, (size_t)K * 16, repE, tE); rnb.resize(L); rB.resize(L); for (int j = 0; j < L; j++) { for (int d = 0; d < K; d++) rnb[nb[j * K + d]].push_back({j, d}); for (int d = 0; d < KB; d++) rB[nbB[j * KB + d]].push_back({j, d}); }
+    counted = false; for (int q = 0; q < 375; q++) counted |= cn[q] != 0; if (counted && !K) abort();
     flat(); gated = false; for (size_t q = 0; q < (size_t)2 * L * KB && !gated; q++) for (int e = 1; e < 8; e++) if (B[8 * q + e] != B[8 * q]) { gated = true; break; } } };
 template <class R> struct Side { int L, N, t0, t1, off[2]; std::vector<R> T; std::vector<int> at; double logdet; int sg;      // L: columns of T; at[k] = site + spin * L0
   int nA, A[RM], As[RM], At[RM]; int Aq[RM]; int nr, rt[4], rk[4], ro[4], rn[4], rc[4]; int r; double det; std::vector<R> U, V, X; bool touched;   // changed columns A (site As, spin At); changed rows
@@ -64,7 +65,8 @@ template <class R> struct Chain {
     for (int q = 0; q < ns; q++) { auto& c = z[q]; c.t0 = q; c.t1 = m->mix ? 1 : q; c.L = m->mix ? 2 * L : L; c.N = m->mix ? m->N[0] + m->N[1] : m->N[q]; c.off[0] = 0; c.off[1] = m->mix ? L : 0; c.T.assign((size_t)c.N * c.L, 0); c.at.assign(c.N, 0); c.U.assign((size_t)RM * c.L, 0); c.V.assign((size_t)RM * c.N, 0); c.X = c.V; } }
   double field(int t, int i, const int8_t* st) const { double x = m->h0[(t * L + i) * 4 + st[i]]; const double* h = m->rowH(t, i) + 4 * st[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + st[m->nb[i * m->K + d]]]; return x; }
   double xfield(int t, int i, const int8_t* st) const { double x = m->e0[(t * L + i) * 4 + st[i]]; const double* h = m->rowE(t, i) + 4 * st[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + st[m->nb[i * m->K + d]]]; return x; }
-  double jlocal() const { double x = 0; for (int i = 0; i < L; i++) { x += m->t0[4 * i + s[i]]; const double* h = m->rowT(i) + 4 * s[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + s[m->nb[i * m->K + d]]]; } return x; }
+  int ccode(int i, const int8_t* st) const { int x = st[i], d = 0, h = 0, p = 0; const int* n = m->nn + 4 * i; for (int q = 0; q < 4; q++) { int y = st[n[q]]; d += y == 3; h += y == 0; p += y == x; } bool one = x == 1 || x == 2; return (((one ? 2 : x == 3) * 5 + d) * 5 + h) * 5 + (one ? p : 0); }
+  double jlocal() const { double x = 0; for (int i = 0; i < L; i++) { x += m->cn[ccode(i, s.data())]; x += m->t0[4 * i + s[i]]; const double* h = m->rowT(i) + 4 * s[i]; for (int d = 0; d < m->K; d++) x += h[16 * d + s[m->nb[i * m->K + d]]]; } return x; }
   bool refresh() {
     std::fill(idx.begin(), idx.end(), -1); for (int t = 0; t < 2; t++) for (int i = 0; i < L; i++) { ld0[t * L + i] = field(t, i, s.data()); D[t * L + i] = exp(ld0[t * L + i]); if (m->mix) XX[t * L + i] = xfield(t, i, s.data()); }
     for (int h = 0; h < ns; h++) { auto& c = z[h]; int N = c.N, k = 0; for (int t = c.t0; t <= c.t1; t++) for (int i = 0; i < L; i++) if (s[i] >> t & 1) { if (k >= N) return false; c.at[k] = t * L + i; idx[t * L + i] = k++; } if (k != N) return false;
@@ -84,7 +86,9 @@ template <class R> struct Chain {
     for (int c = 0; c < nc; c++) { int j = cand[c]; const int* bn = &m->nb[j * K];
       if (c < 2) { double o = 0; const double* h = m->rowT(j) + 4 * st[j]; for (int d = 0; d < K; d++) o += h[16 * d + st[bn[d]]]; dl -= o; dh[0][c] = -ld0[j]; dh[1][c] = -ld0[L + j]; dx[0][c] = dx[1][c] = 0; }
       else { dh[0][c] = dh[1][c] = dx[0][c] = dx[1][c] = 0; int o = st[j]; for (int d = 0; d < K; d++) { int e0, e1; if (bn[d] == a) { e0 = oa; e1 = na; } else if (bn[d] == b) { e0 = ob; e1 = nb2; } else continue; for (int t = 0; t < 2; t++) { const double* h = m->rowH(t, j) + d * 16 + 4 * o; dh[t][c] += h[e1] - h[e0]; if (mix) { const double* g = m->rowE(t, j) + d * 16 + 4 * o; dx[t][c] += g[e1] - g[e0]; } } const double* h = m->rowT(j) + d * 16 + 4 * o; dl += h[e1] - h[e0]; } } }
+    if (m->counted) for (int q = 0; q < nc; q++) dl -= m->cn[ccode(cand[q], st)];
     st[a] = na; st[b] = nb2;
+    if (m->counted) for (int q = 0; q < nc; q++) dl += m->cn[ccode(cand[q], st)];
     for (int c = 0; c < 2; c++) { int j = cand[c]; const int* bn = &m->nb[j * K]; const double* h = m->rowT(j) + 4 * st[j]; for (int d = 0; d < K; d++) dl += h[16 * d + st[bn[d]]]; dh[0][c] += field(0, j, st); dh[1][c] += field(1, j, st); if (mix) for (int t = 0; t < 2; t++) dx[t][c] = xfield(t, j, st) - XX[t * L + j]; }
     st[a] = oa; st[b] = ob;
     auto quad = [&](const double* w, const double* f, int xa, int xb) { return xa * f[a] + xb * f[b] + 0.5 * (xa * xa * w[(size_t)a * L + a] + xb * xb * w[(size_t)b * L + b]) + xa * xb * w[(size_t)a * L + b]; };
@@ -170,7 +174,7 @@ int prun(int single, const Pars* p, int nc, int8_t* conf, uint64_t* rng, int see
   return single ? run_<float>(p, nc, conf, rng, seeded, burn, ns, thin, pnn, pany, every, oc, oe, ol, info) : run_<double>(p, nc, conf, rng, seeded, burn, ns, thin, pnn, pany, every, oc, oe, ol, info); }
 // energies, log|psi|, sign and the parameter derivatives tied by class maps (class < 0: not a parameter):
 //   cB (2,L,KB,2,4), cH0 (2,L,4), cH (2,L,K,4,4), cO (2,L,L) or with mix (2L,2L): Phi <- (1 + O) Phi, sO its signs, cT0 (L,4), cT (L,K,4,4), cE0, cE like cH0, cH with site signs sE (2,L), cJ (3,L,L): pair factors. O[n][nP].
-int peval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int* osg, int nP, const int* cB, const int* cH0, const int* cH, const int* cO, const float* sO, const int* cT0, const int* cT, const int* cE0, const int* cE, const float* sE, const int* cJ, const double* scale, float* O) {
+int peval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int* osg, int nP, const int* cB, const int* cH0, const int* cH, const int* cO, const float* sO, const int* cT0, const int* cT, const int* cE0, const int* cE, const float* sE, const int* cJ, const int* cC, const double* scale, float* O) {
   Model m; *(Pars*)&m = *p; m.prep(); scipy_openblas_set_num_threads64_(1); int L = m.L, bad = 0, K = m.K, KB = m.KB;
   #pragma omp parallel reduction(+ : bad)
   { Chain<double> c; c.init(&m); std::vector<double> G((size_t)L * L), g(nP + 1);
@@ -184,14 +188,14 @@ int peval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int*
               for (int b = 0; b < Lc; b++) y[b] += x * Tk[b]; } }
           for (int t = q.t0; t <= q.t1; t++) for (int a = 0; a < L; a++) { int g = a + q.off[t]; double Da = c.D[t * L + a]; double x = Da * G[(size_t)g * Lc + g]; if (m.mix) { double z2 = Da * G[(size_t)g * Lc + a + q.off[1 - t]]; x += c.XX[t * L + a] * z2; z2 *= sE[t * L + a]; o[cE0[(t * L + a) * 4 + s[a]]] += z2; const int* he = cE + (size_t)(t * L + a) * K * 16 + 4 * s[a]; for (int d = 0; d < K; d++) o[he[16 * d + s[m.nb[a * K + d]]]] += z2; } int si = s[a]; o[cH0[(t * L + a) * 4 + si]] += x; const int* hh = cH + (size_t)(t * L + a) * K * 16 + 4 * si; for (int d = 0; d < K; d++) o[hh[16 * d + s[m.nb[a * K + d]]]] += x;
             const int* co = cO + ((size_t)t * L + a) * Lc; const float* so = sO + ((size_t)t * L + a) * Lc; const double* y = &G[(size_t)g * Lc]; if (m.mix) { double E2 = c.D[(1 - t) * L + a] * c.XX[(1 - t) * L + a]; const double* y2 = &G[(size_t)(a + q.off[1 - t]) * Lc]; for (int b = 0; b < Lc; b++) o[co[b]] += so[b] * (Da * y[b] + E2 * y2[b]); } else for (int b = 0; b < Lc; b++) o[co[b]] += so[b] * Da * y[b]; } }
-        for (int a = 0; a < L; a++) { o[cT0[4 * a + s[a]]] += 1; const int* h = cT + (size_t)a * K * 16 + 4 * s[a]; for (int d = 0; d < K; d++) o[h[16 * d + s[m.nb[a * K + d]]]] += 1;
+        for (int a = 0; a < L; a++) { o[cT0[4 * a + s[a]]] += 1; o[cC[c.ccode(a, s)]] += 1; const int* h = cT + (size_t)a * K * 16 + 4 * s[a]; for (int d = 0; d < K; d++) o[h[16 * d + s[m.nb[a * K + d]]]] += 1;
           double x[3] = {(double)Q(s[a]), (double)Sz(s[a]), (double)Pd(s[a])}; for (int f = 0; f < 3; f++) if (x[f] != 0) { const int* cj = cJ + ((size_t)f * L + a) * L; for (int b = 0; b < L; b++) { double y = f == 0 ? Q(s[b]) : f == 1 ? Sz(s[b]) : Pd(s[b]); o[cj[b]] += 0.5 * x[f] * y; } } }
         for (int k = 0; k < nP; k++) O[(size_t)z * nP + k] = (float)(o[k] * scale[k]); } } }
   return bad; }
 void pthreads(int n) { scipy_openblas_set_num_threads64_(n); }
 }
 #include <memory>
-struct Host { Pars p; Model m; std::vector<std::vector<double>> store; std::vector<std::unique_ptr<Chain<double>>> slot; std::vector<std::vector<int8_t>> last; std::vector<int> age, osg; std::vector<std::unique_ptr<Chain<double>>> loc; long full = 0, step = 0, near_ = 0; int refresh_every = 200; };
+struct Host { Pars p; Model m; std::vector<std::vector<double>> store; std::vector<std::unique_ptr<Chain<double>>> slot; std::vector<std::vector<int8_t>> last, older; std::vector<int> age, osg; std::vector<std::unique_ptr<Chain<double>>> loc; long full = 0, step = 0, near_ = 0; int refresh_every = 1000; };
 static inline int differ(int L, const int8_t* a, const int8_t* b, int* at, int most) { int n = 0; int i = 0; for (; i + 8 <= L; i += 8) { uint64_t u, v; memcpy(&u, a + i, 8); memcpy(&v, b + i, 8); if (u != v) for (int j = i; j < i + 8; j++) if (a[j] != b[j]) { if (n < most) at[n] = j; if (++n > most) return n; } } for (; i < L; i++) if (a[i] != b[i]) { if (n < most) at[n] = i; if (++n > most) return n; } return n; }
 static bool movable(int oa, int ob, int na, int nb) { return up(oa) + up(ob) == up(na) + up(nb) && dn(oa) + dn(ob) == dn(na) + dn(nb); }
 struct Val { double l; int sg; };
@@ -204,12 +208,12 @@ static int ordersign(const Chain<double>& c) { int s = 1; for (int t = 0; t < c.
 static int hopsign(const Chain<double>& c, const int8_t* y) { int at[2]; if (differ(c.L, c.s.data(), y, at, 2) != 2) return 1; int k = 0; for (int t = 0; t < 2; t++) if (((c.s[at[0]] ^ y[at[0]]) >> t) & 1) for (int i = at[0] + 1; i < at[1]; i++) k += (y[i] >> t) & 1; return k & 1 ? -1 : 1; }
 extern "C" {
 Host* host_new(const Pars* p) { Host* h = new Host; h->p = *p; int L = p->L; auto keep = [&](const double*& q, size_t n) { h->store.emplace_back(q, q + n); q = h->store.back().data(); }; h->store.reserve(20);
-  if (p->mix) keep(h->p.Phi[0], (size_t)2 * L * (p->N[0] + p->N[1])); else { keep(h->p.Phi[0], (size_t)L * p->N[0]); keep(h->p.Phi[1], (size_t)L * p->N[1]); } keep(h->p.B, (size_t)2 * L * p->KB * 8); keep(h->p.h0, 8 * L); keep(h->p.h, (size_t)2 * L * p->K * 16); keep(h->p.w, (size_t)L * L); keep(h->p.u, (size_t)L * L); keep(h->p.v, (size_t)L * L); keep(h->p.t0, 4 * L); keep(h->p.t, (size_t)L * p->K * 16); keep(h->p.e0, 8 * L); keep(h->p.e, (size_t)2 * L * p->K * 16);
+  if (p->mix) keep(h->p.Phi[0], (size_t)2 * L * (p->N[0] + p->N[1])); else { keep(h->p.Phi[0], (size_t)L * p->N[0]); keep(h->p.Phi[1], (size_t)L * p->N[1]); } keep(h->p.B, (size_t)2 * L * p->KB * 8); keep(h->p.h0, 8 * L); keep(h->p.h, (size_t)2 * L * p->K * 16); keep(h->p.w, (size_t)L * L); keep(h->p.u, (size_t)L * L); keep(h->p.v, (size_t)L * L); keep(h->p.t0, 4 * L); keep(h->p.t, (size_t)L * p->K * 16); keep(h->p.e0, 8 * L); keep(h->p.e, (size_t)2 * L * p->K * 16); keep(h->p.cn, 375);
   auto ki = [&](const int*& q, size_t n) { int* c = new int[n]; memcpy(c, q, 4 * n); q = c; }; ki(h->p.nn, 4 * L); ki(h->p.nb, (size_t)L * p->K); ki(h->p.nbB, (size_t)L * p->KB); *(Pars*)&h->m = h->p; h->m.prep(); return h; }
 void host_stats(Host* h, long* o) { o[0] = h->full; o[1] = h->step; o[2] = h->near_; }
 void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out (n, 2): log|psi|, phase
   scipy_openblas_set_num_threads64_(1); int L = h->m.L; std::vector<int8_t> S((size_t)n * L); int nt = omp_get_max_threads(); if ((int)h->loc.size() < nt) h->loc.resize(nt);
-  const int NS = 512; if (h->slot.empty()) { h->slot.resize(NS); h->last.resize(NS); h->age.assign(NS, 0); h->osg.assign(NS, 1); }
+  const int NS = 512; if (h->slot.empty()) { h->slot.resize(NS); h->last.resize(NS); h->older.resize(NS); h->age.assign(NS, 0); h->osg.assign(NS, 1); }
   // rows that look like one Markov chain each: small batches; anything else goes by common parents
   bool chains = n <= NS; long full = 0, step = 0, nr = 0;
   #pragma omp parallel for schedule(static)
@@ -220,10 +224,13 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
     int at[4]; if (n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4) chains = false; }
   if (chains) {
     #pragma omp parallel for schedule(dynamic, 1) reduction(+ : full, step, nr)
-    for (int64_t r = 0; r < n; r++) { auto& c = h->slot[r]; auto& la = h->last[r]; const int8_t* y = &S[r * L]; Val v; bool ok = false;
-      if (c) { ok = near_value(*c, y, v); if (ok) { nr++; if (memcmp(c->s.data(), y, L)) la.assign(y, y + L); }
-        else if (!la.empty() && near_value(*c, la.data(), v) && memcmp(c->s.data(), la.data(), L)) { h->osg[r] *= hopsign(*c, la.data()); c->accept(); step++; if (++h->age[r] >= h->refresh_every) { c->refresh(); h->age[r] = 0; h->osg[r] = ordersign(*c); } ok = near_value(*c, y, v); if (ok) la.assign(y, y + L); } }
-      if (!ok) { full++; bool good = fresh(c, y); h->age[r] = 0; la.assign(y, y + L); v = {good ? c->logpsi() : -INFINITY, good ? c->sign() : 1}; if (!good) { put(r, v, 1); c.reset(); la.clear(); continue; } h->osg[r] = ordersign(*c); }
+    for (int64_t r = 0; r < n; r++) { auto& c = h->slot[r]; auto &la = h->last[r], &lb = h->older[r]; int w2[3]; auto keep = [&](const int8_t* q) { lb.swap(la); la.assign(q, q + L); }; const int8_t* y = &S[r * L]; Val v; bool ok = false;
+      if (c) { ok = near_value(*c, y, v); if (ok) { nr++; if (memcmp(c->s.data(), y, L)) keep(y); }
+        else for (int w = 0; w < 2 && !ok; w++) { auto& q = w ? lb : la;                       // the chain has moved to one of the last two configurations asked for
+          if (q.empty() || differ(L, q.data(), y, w2, 2) > 2 || !memcmp(c->s.data(), q.data(), L) || !near_value(*c, q.data(), v)) continue;
+          h->osg[r] *= hopsign(*c, q.data()); c->accept(); step++; if (++h->age[r] >= h->refresh_every) { c->refresh(); h->age[r] = 0; h->osg[r] = ordersign(*c); }
+          la.clear(); lb.clear(); ok = near_value(*c, y, v); if (ok && memcmp(c->s.data(), y, L)) keep(y); } }
+      if (!ok) { full++; bool good = fresh(c, y); h->age[r] = 0; la.clear(); lb.clear(); v = {good ? c->logpsi() : -INFINITY, good ? c->sign() : 1}; if (!good) { put(r, v, 1); c.reset(); la.clear(); continue; } h->osg[r] = ordersign(*c); }
       put(r, v, h->osg[r] * hopsign(*c, y)); } }
   else {
     #pragma omp parallel reduction(+ : full, nr)

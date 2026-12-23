@@ -4,7 +4,7 @@
 // A row that is far from both is computed from scratch. All in double precision.
 #include "pbf.cpp"
 #include <memory>
-struct Host { Pars p; Model m; std::vector<std::vector<double>> store; std::vector<std::unique_ptr<Chain<double>>> slot; std::vector<std::vector<int8_t>> last; std::vector<int> age, osg; std::vector<std::unique_ptr<Chain<double>>> loc; long full = 0, step = 0, near_ = 0; int refresh_every = 200; };
+struct Host { Pars p; Model m; std::vector<std::vector<double>> store; std::vector<std::unique_ptr<Chain<double>>> slot; std::vector<std::vector<int8_t>> last, older; std::vector<int> age, osg; std::vector<std::unique_ptr<Chain<double>>> loc; long full = 0, step = 0, near_ = 0; int refresh_every = 1000; };
 static inline int differ(int L, const int8_t* a, const int8_t* b, int* at, int most) { int n = 0; int i = 0; for (; i + 8 <= L; i += 8) { uint64_t u, v; memcpy(&u, a + i, 8); memcpy(&v, b + i, 8); if (u != v) for (int j = i; j < i + 8; j++) if (a[j] != b[j]) { if (n < most) at[n] = j; if (++n > most) return n; } } for (; i < L; i++) if (a[i] != b[i]) { if (n < most) at[n] = i; if (++n > most) return n; } return n; }
 static bool movable(int oa, int ob, int na, int nb) { return up(oa) + up(ob) == up(na) + up(nb) && dn(oa) + dn(ob) == dn(na) + dn(nb); }
 struct Val { double l; int sg; };
@@ -22,7 +22,7 @@ Host* host_new(const Pars* p) { Host* h = new Host; h->p = *p; int L = p->L; aut
 void host_stats(Host* h, long* o) { o[0] = h->full; o[1] = h->step; o[2] = h->near_; }
 void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out (n, 2): log|psi|, phase
   scipy_openblas_set_num_threads64_(1); int L = h->m.L; std::vector<int8_t> S((size_t)n * L); int nt = omp_get_max_threads(); if ((int)h->loc.size() < nt) h->loc.resize(nt);
-  const int NS = 512; if (h->slot.empty()) { h->slot.resize(NS); h->last.resize(NS); h->age.assign(NS, 0); h->osg.assign(NS, 1); }
+  const int NS = 512; if (h->slot.empty()) { h->slot.resize(NS); h->last.resize(NS); h->older.resize(NS); h->age.assign(NS, 0); h->osg.assign(NS, 1); }
   // rows that look like one Markov chain each: small batches; anything else goes by common parents
   bool chains = n <= NS; long full = 0, step = 0, nr = 0;
   #pragma omp parallel for schedule(static)
@@ -33,10 +33,13 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
     int at[4]; if (n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4) chains = false; }
   if (chains) {
     #pragma omp parallel for schedule(dynamic, 1) reduction(+ : full, step, nr)
-    for (int64_t r = 0; r < n; r++) { auto& c = h->slot[r]; auto& la = h->last[r]; const int8_t* y = &S[r * L]; Val v; bool ok = false;
-      if (c) { ok = near_value(*c, y, v); if (ok) { nr++; if (memcmp(c->s.data(), y, L)) la.assign(y, y + L); }
-        else if (!la.empty() && near_value(*c, la.data(), v) && memcmp(c->s.data(), la.data(), L)) { h->osg[r] *= hopsign(*c, la.data()); c->accept(); step++; if (++h->age[r] >= h->refresh_every) { c->refresh(); h->age[r] = 0; h->osg[r] = ordersign(*c); } ok = near_value(*c, y, v); if (ok) la.assign(y, y + L); } }
-      if (!ok) { full++; bool good = fresh(c, y); h->age[r] = 0; la.assign(y, y + L); v = {good ? c->logpsi() : -INFINITY, good ? c->sign() : 1}; if (!good) { put(r, v, 1); c.reset(); la.clear(); continue; } h->osg[r] = ordersign(*c); }
+    for (int64_t r = 0; r < n; r++) { auto& c = h->slot[r]; auto &la = h->last[r], &lb = h->older[r]; int w2[3]; auto keep = [&](const int8_t* q) { lb.swap(la); la.assign(q, q + L); }; const int8_t* y = &S[r * L]; Val v; bool ok = false;
+      if (c) { ok = near_value(*c, y, v); if (ok) { nr++; if (memcmp(c->s.data(), y, L)) keep(y); }
+        else for (int w = 0; w < 2 && !ok; w++) { auto& q = w ? lb : la;                       // the chain has moved to one of the last two configurations asked for
+          if (q.empty() || differ(L, q.data(), y, w2, 2) > 2 || !memcmp(c->s.data(), q.data(), L) || !near_value(*c, q.data(), v)) continue;
+          h->osg[r] *= hopsign(*c, q.data()); c->accept(); step++; if (++h->age[r] >= h->refresh_every) { c->refresh(); h->age[r] = 0; h->osg[r] = ordersign(*c); }
+          la.clear(); lb.clear(); ok = near_value(*c, y, v); if (ok && memcmp(c->s.data(), y, L)) keep(y); } }
+      if (!ok) { full++; bool good = fresh(c, y); h->age[r] = 0; la.clear(); lb.clear(); v = {good ? c->logpsi() : -INFINITY, good ? c->sign() : 1}; if (!good) { put(r, v, 1); c.reset(); la.clear(); continue; } h->osg[r] = ordersign(*c); }
       put(r, v, h->osg[r] * hopsign(*c, y)); } }
   else {
     #pragma omp parallel reduction(+ : full, nr)
