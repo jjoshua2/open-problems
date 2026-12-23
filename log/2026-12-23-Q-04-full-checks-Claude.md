@@ -27,7 +27,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 - **Shift** is the full-budget energy minus the stated one, over their combined error. Positive means the entry states an energy lower than what the state gives.
 - **Entries that don't hold up:** 
-  - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59 (each ± 0.89); all 2 together -46322.91 ± 0.63, chi squared 13.5 for 1 degrees of freedom. 4 more fresh seeds are running.
+  - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59, -46323.22, -46321.82 (each ± 0.89); all 4 together -46322.73 ± 0.45, chi squared 14.9 for 3 degrees of freedom. 2 more fresh seeds are running.
 - **Short runs that failed only because they were short:** #46, #39, #130, #45. The same state and weights pass at the full budget.
 - Scorecards are in `data/Q-04-<cell>/`.
 
