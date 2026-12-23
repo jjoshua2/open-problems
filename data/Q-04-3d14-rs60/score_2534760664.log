@@ -1,0 +1,3 @@
+[heg] HEG3D/sc_14_P_7_7_60: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 2534760664
+[heg] burn-in 2000 moves, step 4.014 bohr, 199.3 s
+[score] E/electron -0.01238246 +- 6.5e-07 Ha, status warn, qualified True
