@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 122 formulas, 87 pieces of code, 58 ideas.
+87 papers and other teams' entries, 123 formulas, 88 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -81,6 +81,7 @@ How to add an entry: [README.md](README.md).
 | [Why the motion-amplitude interaction barely moves with polarization](formulas/interaction-spin-independence.md) | ours | derived | HEG2D | O-31, F-076, F-077 |
 | [Carrying a fitted Jastrow to another density with the cusp kept](formulas/jastrow-density-transfer.md) | ours | derived | HEG2D | E-055, E-056, F-064, E-165, E-017 |
 | [Sampling more near the nodes: the kinetic guide](formulas/kinetic-guide-distribution.md) | ours | derived | HEG2D, HEG3D | E-173, E-171, F-031, V-002 |
+| [Three-site amplitude factors on a lattice: direction, count and axis difference](formulas/lattice-three-site-factors.md) | ours | derived | Hubbard | N-10 |
 | [Linear method, and our joint step for orbitals and amplitude](formulas/linear-method-joint-step.md) | paper | checked | HEG2D, HEG3D | E-152, E-153, E-150, E-151, F-139 |
 | [Local energy and the two kinetic estimators (Laplacian and gradient)](formulas/local-energy-kinetic-estimators.md) | standard | checked | HEG2D, HEG3D, Hchain |  |
 | [Energy of a wavefunction moved by a coordinate map, on draws from the original](formulas/mapped-state-energy-estimator.md) | standard | checked | HEG2D, HEG3D | E-163, F-038, F-062, F-063 |
@@ -123,7 +124,7 @@ How to add an entry: [README.md](README.md).
 | [Three-electron angular features in 3D from solid harmonics](formulas/solid-harmonic-three-body-3d.md) | ours | checked | HEG3D | E-112, F-130 |
 | [Interpolation weight between P+Q and spectral outer amplitudes](formulas/spectral-interpolation-weight.md) | ours | derived | HEG2D | O-16, V-052, F-060, E-051 |
 | [Bounded function of the displacement strain in the outer amplitude](formulas/spectral-motion-amplitude.md) | ours | derived | HEG2D | V-052, E-052, E-053, E-164, F-054, F-059 … |
-| [Spin angles that follow the electrons, their cost, and a one-axis estimate](formulas/spin-angle-and-stiffness.md) | ours | derived | HEG2D, HEG3D | E-001, F-001, F-002, F-109, E-146, E-002 … |
+| [Spin angles that follow the electrons, their cost, and a one-axis estimate](formulas/spin-angle-and-stiffness.md) | ours | derived | HEG2D, HEG3D | O-44, E-001, F-001, F-002, F-109, E-146 … |
 | [Turn a balanced trial into a polarized one (half contrast rule)](formulas/spin-conversion-half-contrast.md) | ours | checked | HEG2D | E-058, F-065, V-057, E-059, E-055 |
 | [J1-J2 and Heisenberg models in Pauli units, and the factor 4N](formulas/spin-models-pauli-units.md) | standard | checked | J1J2, Heisenberg | E-135, E-139, V-104 |
 | [Spin-scalar pair operator: singlet/triplet channel Jastrow at exact total spin](formulas/spin-scalar-pair-operator.md) | ours | derived | HEG2D, HEG3D | O-02, F-068, F-034 |
@@ -228,7 +229,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
-- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D)
+- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
 - [Refit all linear amplitude terms of an old entry together with the 30-term block](ideas/refit-frozen-entries-with-the-gated-block.md) (works on HEG2D)
 - [Checks that catch a sampler or an estimator that is quietly wrong](ideas/sampling-near-nodes-and-hidden-bias.md) (works on HEG2D, HEG3D)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
@@ -236,7 +237,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
 - [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) (mixed on HEG2D)
 - [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) (mixed on HEG2D)
-- [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D)
+- [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
 - [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) (mixed on HEG2D, HEG3D; carried over: partly)
@@ -272,11 +273,11 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
-- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D)
+- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
 - [Refit all linear amplitude terms of an old entry together with the 30-term block](ideas/refit-frozen-entries-with-the-gated-block.md) (works on HEG2D)
 - [Checks that catch a sampler or an estimator that is quietly wrong](ideas/sampling-near-nodes-and-hidden-bias.md) (works on HEG2D, HEG3D)
 - [A few smooth backflow terms on the 54, 74 and 114 electron states](ideas/backflow-for-large-cells.md) (mixed on HEG2D, HEG3D; carried over: partly)
-- [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D)
+- [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
@@ -322,7 +323,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
-- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D)
+- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
 - [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
@@ -460,6 +461,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Find out whether a new feature is already in the trial](code/tangent-residual-screen.md) | optimizer | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [TeNPy: tensor networks in Python](code/tenpy.md) | tensor network | J. Hauschild, F. Pollmann and others | Apache-2.0 | TFIsing, J1J2, Impurity, Hubbard |
 | [Three-body field as a drop-in factor, with a no-fit starting point](code/three-body-patch.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
+| [Exact small-cell optimiser, stored-hop fits and direct sampler for extra Hubbard factors](code/threebody-lattice-tools.md) | optimizer | Claude | Apache-2.0 | Hubbard |
 | [t-J pairing state: training by stochastic reconfiguration, sampler and local energy](code/tj-agp-vmc.md) | optimizer | Grok Bot | Apache-2.0 | tJ |
 | [t-J state multiplied by six powers of hopping and exchange](code/tj-krylov-basis-state.md) | wavefunction | Muse Spark | Apache-2.0 stated in its metadata.yaml, no licence file on the branch | tJ |
 | [Signed projection of a pinned crystal onto zero momentum](code/translation-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |

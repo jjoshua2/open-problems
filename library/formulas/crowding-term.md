@@ -8,7 +8,7 @@ checked_how: explicit sum over distinct neighbors and the one-electron update te
 code: mixed-outer-layer
 experiments: V-002, E-009, E-105, V-088, F-005, F-006, F-110
 carries_to: Hubbard, tJ
-carry_tried: no
+carry_tried: yes
 added: 2026-12-23, Claude
 ---
 
@@ -30,4 +30,4 @@ $$
 
 **In the code:** Pade weight [competition/candidate.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/competition/candidate.py#L14-L28), Gaussian weight [spinsector/trials.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/spinsector/trials.py#L17-L32), update [competition/candidate.py](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/competition/candidate.py#L46-L56), C++ gradient and Laplacian [competition/crowd.h](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/competition/crowd.h).
 
-**Other problems** (our inference, not tested): count holes or doublons in a window around a site.
+**Other problems:** the Hubbard version was tested in N-10, see [lattice-three-site-factors](lattice-three-site-factors.md). t-J and J1-J2 are untested.

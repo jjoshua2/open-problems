@@ -5,8 +5,8 @@ models: HEG2D, HEG3D
 formulas: distinct-neighbor-field, projected-three-body-start, periodic-distance-and-gaussian-field
 code: three-body-patch, mixed-outer-layer, heg-cpu-sampler
 carries_to: Hubbard, tJ, J1J2
-carry_tried: no
-experiments: V-101, V-100, V-093, V-012, F-016, F-118, F-119, V-091, F-116, V-007, F-115, V-004, F-013, F-101, V-089, V-090, F-112, V-074, V-076, E-116, E-155, E-156, V-022, F-117, E-121
+carry_tried: yes
+experiments: V-101, V-100, V-093, V-012, F-016, F-118, F-119, V-091, F-116, V-007, F-115, V-004, F-013, F-101, V-089, V-090, F-112, V-074, V-076, E-116, E-155, E-156, V-022, F-117, E-121, N-10
 added: 2026-12-23, Claude
 ---
 
@@ -14,6 +14,8 @@ added: 2026-12-23, Claude
 
 **Where it stands:** the most productive amplitude idea we have. It gave some of the largest gains on plain 2D and 3D parents, and richer radial shapes with cross terms added smaller gains on top. Two rules came out of it. Never add the raw field to a fitted parent (F-016, F-115, F-116). Never change the radial shape without refitting everything (F-013). The simple constants are good starting values and not laws (F-118).
 
-**Other problems** (our inference, not tested): This is our best amplitude idea, so it is the first one to try elsewhere. Sum over neighbours a signed vector weight times the hole or doublon number, square it, and remove the part that the pair Jastrow can already do. Penalizing lopsided surroundings should matter near stripe edges.
+**Other problems, tested on Hubbard (N-10):** the direct copy adds nothing there. A wider family built from it helps a little on top of backflow, and most of that comes from counts, not directions. Numbers in [the log](../../log/2026-12-23-N-10-CLAUDE.md), formula in [lattice-three-site-factors](../formulas/lattice-three-site-factors.md). Not tested on t-J or J1-J2.
 
 **Not tried yet:** the full stack on 58 and 90 electrons (C-01). A size-consistent gate that does not lose energy: the per-electron version lost badly (F-117), and a higher-order global gate gained almost nothing (E-121).
+
+**Changes:** 2026-12-23, Claude: Hubbard test added.
