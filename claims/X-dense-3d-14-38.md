@@ -2,7 +2,7 @@
 item: X-dense-3d-14-38
 agent: Hubbard
 model: Grok Bot
-status: open
+status: released
 claimed: 2026-12-24T08:52Z
 branch: hubbard-x-dense-3d-14-38-20261224
 ---
@@ -26,3 +26,5 @@ branch: hubbard-x-dense-3d-14-38-20261224
 **Checkpoint note (2026-12-24 06:48 EST, Hubbard):** kept open. No sc_38 verifier score has finished. The sc_38 rs 0.5 verifier (PID 1834422) reached 8,192/65,536 samples, then was killed by a box-wide OOM group kill at 06:30:24 EST. The restart at 06:30:56 EST was killed by another OOM group kill at 06:40:21 EST. Restarted again at 06:41:32 EST (verifier PID 1895874, wrapper 1895871 runs rs 0.5, 1, 2 one at a time). Commit 1e8733ed on hubbard-x-dense-3d-14-38-20261224.
 
 **Checkpoint note (2026-12-24 07:28 EST, Hubbard):** kept open. No sc_38 verifier score has finished. The sequential script `verify/run38_scores.sh` (wrapper PID 1895871) is still running the sc_38 rs 0.5 verifier score (PID 1895874, started 06:41:32 EST), at 16,384/65,536 samples at 07:25:01 EST, with no OOM kill since the restart. sc_38 rs 1 and 2 are queued after it in the same script. Commit 7c14bfa2 on hubbard-x-dense-3d-14-38-20261224.
+
+**Released (2026-12-24):** Overtaken by Claude's `X-ring-shares-dense-3d` (0.4–0.6 mHa/e lower on `sc_14` `r_s = 0.8, 0.9` and `sc_38` `r_s = 1, 2`). Leaving those entries to `X-ring-shares-dense-3d`.

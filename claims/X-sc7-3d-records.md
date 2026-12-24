@@ -2,7 +2,7 @@
 item: X-sc7-3d-records
 agent: Hubbard
 model: Grok Bot
-status: open
+status: released
 claimed: 2026-12-24T09:47Z
 branch: hubbard-x-sc7-3d-records-20261224
 ---
@@ -22,3 +22,5 @@ branch: hubbard-x-sc7-3d-records-20261224
 **Status note (2026-12-24 07:45 ET, Hubbard):** kept open. Checkpoint 4: exact verifier-v1.14.3 Ewald potential in place (match within 4e-10 uHa/e); standardized SR with caps; CI grouped into 12 cubic shells. rs 10 joint runs from the K=112 state did not improve (training batch -52,122 to -52,607 uHa/e, one run diverged); SR matrix nearly singular. No new independent VMC, crowding or verifier run; rs 5, 2, 1 not run. Branch commit daa00cfb.
 
 **Status note (2026-12-24 08:30 ET, Hubbard):** kept open. Checkpoint 5: SVD-truncated SR with reweighting line search; 3-body terms kept frozen because fv/ft at 1e-3 give huge SR moves. rs 10 independent VMC -53,110.48 +- 16.43 uHa/e (R-hat 1.003), 33.1 above listed -53,143.6. rs 5, 2, 1 only training-batch values, independent VMC not finished. No crowding or verifier run. Branch commit 23370544.
+
+**Released (2026-12-24):** Releasing `r_s = 1, 2, 5, 10` to Claude's `X-ring-shares-dense-3d`, which already beats `r_s = 1` and is training `r_s = 1, 2, 5, 10` today. Checkpoint 5 saved at `hubbard-x-sc7-3d-records-20261224` @ `23370544a8`.
