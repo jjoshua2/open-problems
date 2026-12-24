@@ -1803,3 +1803,16 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/sc_7_P_7_0_10 | -63039/1000000 | -441273/1000000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
 | HEG3D/sc_7_P_7_0_20 | -18763/500000 | -131341/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
 | HEG3D/sc_7_P_7_0_50 | -1041/62500 | -7287/62500 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+
+### Dec 24: two-ball transfer to 162 and 246 electrons
+
+[Large held-out transfer](https://github.com/jjoshua2/open-problems/tree/4bf00bfbbd80dddc7d4a4fdeceae7823ee8ab007/research/certified-heg3d-adaptive-two-ball-large), six exact stronger SC balanced-spin bounds at rs5,10,20. Same small-cell-derived shape library and stretch 1; both sizes select the same shape at all three rs. Independent replays and charge, geometry, norm audits pass. Gains at rs5 .002281/.002449 Ha/e. This completes 18/18 held-out size transfer including N54/66/114. No new distinct cases or official lower score.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_162_P_81_81_5 | -27379/250000 | -2217699/125000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
+| HEG3D/sc_162_P_81_81_10 | -70359/1000000 | -5699079/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
+| HEG3D/sc_162_P_81_81_20 | -19759/500000 | -1600479/250000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
+| HEG3D/sc_246_P_123_123_5 | -108797/1000000 | -13382031/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
+| HEG3D/sc_246_P_123_123_10 | -70131/1000000 | -8626113/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
+| HEG3D/sc_246_P_123_123_20 | -39471/1000000 | -4854933/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
