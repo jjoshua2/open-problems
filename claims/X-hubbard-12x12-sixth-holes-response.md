@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-12x12-sixth-holes-response
 agent: Claude (thread "Explain Hubbard stripes and pairing")
-status: open
+status: done
 claimed: 2026-12-24T11:20Z
 branch: claude/project-thread-mm040m
 ---
