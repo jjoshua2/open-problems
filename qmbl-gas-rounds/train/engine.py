@@ -2,6 +2,7 @@
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 
 import ctypes as C
+import itertools
 import os
 import subprocess
 import sys
@@ -66,13 +67,30 @@ def waves_of(p):
     return np.concatenate(out), np.array(star)
 
 
+def filled(c, count):
+    """plane waves of lowest energy for `count` electrons: k = 0 and one of each pair k, -k. In an open shell the pairs with the lowest screened exchange energy"""
+    assert count % 2, 'an even number of plane waves has a momentum'
+    m = (count - 1) // 2
+    top = c.k2[m - 1] if m else 0.0
+    full, some = c.k[: m][c.k2[: m] < top - 1e-6], c.k[abs(c.k2 - top) < 1e-6]
+    more = m - len(full)
+    if 0 < more < len(some):
+        inner = np.concatenate([np.zeros((1, c.dim)), full, -full])
+        V = lambda a, b: 1 / (((a[:, None] - b[None]) ** 2).sum(-1) + 0.5) ** ((c.dim - 1) / 2)
+        one = V(some, inner).sum(1)
+        two = V(some, some) + V(some, -some)
+        best = max(itertools.combinations(range(len(some)), more), key=lambda i: round(one[list(i)].sum() + two[np.ix_(i, i)].sum() / 2, 9))
+        some = some[list(best)]
+    return np.concatenate([full, some])
+
+
 def orbitals(c, count, lattice=None, sites=None, extra=None, above=15.0):
     """The orbitals of one spin as sums of waves: array (orbital, wave, [q, phase, weight, energy above the lowest wave of this orbital]).
     Crystal: one for each class of waves that differ by reciprocal vectors of the lattice (vectors in rows, `sites` a point of it), so the lowest ones fill its first
-    Brillouin zone; its waves up to the energy `above`. extra: [k, phase] of further plane waves. Without a lattice: `count` plane waves of lowest energy, closed shells"""
+    Brillouin zone; its waves up to the energy `above`. extra: [k, phase] of further plane waves. Without a lattice: `count` plane waves of lowest energy (`filled`)"""
     out = []
     if lattice is None:
-        for q in c.k[: (count + 1) // 2] if count % 2 == 0 else np.concatenate([np.zeros((1, c.dim)), c.k[: (count - 1) // 2]]):
+        for q in np.concatenate([np.zeros((1, c.dim)), filled(c, count)]):
             out += [[[*q, 0.0, 1.0, 0.0]]] + ([[[*q, -np.pi / 2, 1.0, 0.0]]] if q.any() else [])
     else:
         q = np.concatenate([np.zeros((1, c.dim)), np.stack([c.k, -c.k], 1).reshape(-1, c.dim)])

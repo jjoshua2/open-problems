@@ -10,8 +10,12 @@ adds to U a pair function of the present distances and w_i = h.H.h + v.V.v + Q.W
 the last sum with what the partner j sees of its own neighbours.
 w_i and xi_i are kept finite, so no arrangement of the electrons can run away. Round 0 also has the contact term and the longest density waves.
 
-Crystal: phi_j is a periodic Gaussian around lattice site j, and the lattice moves with the electrons: its place is read off the phases of its own density waves.
-So the total momentum is zero. Where the electrons are far from ordered, U also has a pull towards the waves of the lattice (`order`, `pull`); crystals don't feel it. Liquid: phi_j are plane waves, cos(k y + phase), which also take electrons that are more than sites.
+Orbitals phi_j are sums of waves cos(q y + phase). Crystal: one orbital for each class of waves that differ by reciprocal vectors of the lattice, so the lowest ones fill its first
+Brillouin zone; the higher waves of a class have a share that depends on their energy alone (`t`). The lattice moves with the electrons, its place is read off the phases of its own density
+waves, so the total momentum is zero. Liquid: single waves, which also take the electrons of a crystal that are more than its sites.
+Order: Q, the strength of the density waves of the lattice (`order`: their wave vectors and signs for down spins) over the whole cell, is known to the state. A polynomial of Q is part of U at
+the coordinates of every round (`f`), and every round moves the electrons along these waves by a polynomial of Q (`m`). Where the electrons are far from ordered U can also have a pull (`pull`)
+that crystals don't feel; with it random starts freeze soon.
 
 build(instance) -> f(params, x) -> (sign, log|psi|), x: (batch, n * dim) in bohr. Lengths below in units of rs. `reach`: where the functions of the sums end
 (by default half the shortest period, like the pair function), the same in cells of different size so that the numbers carry over."""
@@ -162,7 +166,7 @@ def build(instance):
             U = U - p['pull'][0] * n * jnp.clip(1 - Q / p['pull'][1], 0, None) ** 3
         sign, val = 1.0, U
         for i, (lo, hi) in enumerate([(0, nup), (nup, n)][: 1 + (nup < n)]):
-            w = p['wave'][i]  # (orbital, wave, [q, phase, weight, energy above the orbital's lowest wave])
+            w = p['wave'][i][: hi - lo]  # (orbital, wave, [q, phase, weight, energy above the orbital's lowest wave])
             mix = jnp.exp(-w[..., -1:] / jnp.array([6.0, 3.0, 1.5, 0.75])) @ jnp.append(p['t'], 1 - p['t'].sum())  # shares of the waves, 1 for the lowest
             sg, la = jnp.linalg.slogdet((jnp.cos(z[lo:hi] @ jnp.moveaxis(w[..., : c.dim], -1, -2) + w[..., c.dim][:, None]) * (w[..., c.dim + 1] * mix)[:, None]).sum(-1))
             sign, val = sign * sg, val + la

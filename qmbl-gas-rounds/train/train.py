@@ -27,6 +27,7 @@ if __name__ == '__main__':
     ap.add_argument('--clip', type=float, default=0.3, help='largest rms change of log|psi| per step')
     ap.add_argument('--memory', type=float, default=0.8)
     ap.add_argument('--ridge', type=float, default=1e-3)
+    ap.add_argument('--settle', type=float, default=0.5, help='share of the steps before the mean of the numbers begins')
     ap.add_argument('--fix', default='', help='numbers that stay as they are, for example H0,V0')
     ap.add_argument('--seed', type=int, default=0)
     a = ap.parse_args()
@@ -48,7 +49,12 @@ if __name__ == '__main__':
         move(10)
     print('%d numbers, %d free; burnt in, t %.0f' % (E.size, P, time.time() - T0), flush=True)
     S, D, F, W = np.zeros((P, P)), np.zeros((P, P)), np.zeros(P), 0.0
-    avg, navg, log = 0.0, 0, []
+    avg, navg, log, sizes = 0.0, 0, [], []
+
+    def tame(a):  # rows far larger than the others belong to walkers next to a zero of psi; as they are, a single one can turn the whole step
+        r = np.sqrt((a**2 / ((a**2).mean(0) + 1e-300)).mean(1))
+        return a * np.minimum(1, 4 * np.median(r[r > 0]) / np.maximum(r, 1e-300))[:, None]
+
     for it in range(a.iters):
         t1 = time.time()
         ac = move(a.moves)
@@ -60,10 +66,11 @@ if __name__ == '__main__':
         w = 10 * np.median(abs(e - med))
         ok = abs(e - med) < w
         ec = np.clip(e, med - w, med + w)
-        O0 = O - O.mean(0)
+        O0 = tame(O - O.mean(0))
         g = -(ec - ec.mean()) @ O0 / N
         y, _, _ = E.sample(p, x, tau, 1, rng.integers(2**62))
-        dO = E.run(p, y, 2)[3][:, free] - O
+        dO = tame(E.run(p, y, 2)[3][:, free] - O)
+        before = S, D, F, W
         dd = (y - x) ** 2
         W = a.memory * W + 1
         S, D, F = a.memory * S + O0.T @ O0 / N, a.memory * D + dO.T @ dO / N / (2 * dd.mean()), a.memory * F + g
@@ -73,12 +80,16 @@ if __name__ == '__main__':
         M[np.diag_indices(P)] += a.ridge * np.median(np.diag(M))
         q = np.linalg.solve(M, F / W / sc) / sc
         gain, size = F @ q / W, np.sqrt(q @ S @ q / W)
+        if len(sizes) > 4 and size > 0.3 + 4 * np.median(sizes[-9:]):  # an accident: leave these samples out
+            (S, D, F, W), q, gain = before, 0 * q, 0.0
+        else:
+            sizes.append(size)
         lr = min(a.share * W * (1 - a.memory), a.clip / size)  # the first steps rest on few samples
         F = F - lr * D @ q
         v = E.flat(p)
         v[free] += lr * q
         p = E.unflat(v, p)
-        if it >= a.iters // 2:
+        if it >= a.iters * a.settle:
             navg += 1
             avg = avg + (v - avg) / navg
         log.append((e[ok].mean() / n * 1e6, e[ok].std() / np.sqrt(ok.sum()) / n * 1e6))

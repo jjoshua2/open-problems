@@ -1,8 +1,12 @@
-"""python carry.py SOURCE.npz INSTANCE.json OUT.npz [--walkers 1024]: a trained crystal as the start for another size, density or spin.
-The numbers of the sums stay (those in U grow like sqrt(rs)); pair function and density waves are the harmonic theory of the new cell plus what training added to the theory in the old one.
+"""python carry.py SOURCE.npz INSTANCE.json OUT.npz [--walkers 1024] [--liquid]: a trained state as the start for another size, density or spin, a liquid from a crystal too.
+The numbers of the sums stay (those in U grow like sqrt(rs)). The pair function is one function of the wave number, T(k) in U = sum_k T(k) |rho_k|^2 / n, the same in every cell and going
+to the zero-point motion of the plasma at small k; the radial functions and the density waves of the new cell are fitted to it.
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 
 import argparse
+
+from scipy.interpolate import PchipInterpolator
+from scipy.special import j0
 
 from train import *
 from start import *
@@ -15,57 +19,126 @@ def refit(f, r, w, rc, K):
     return np.linalg.solve(B.T @ B + 1e-6 * np.trace(B.T @ B) / K * (d.T @ d + 1e-3 * np.eye(K)), B.T @ (f * np.sqrt(w)))
 
 
+def transform(c, K, k):
+    """T(k) of each of the K radial functions of a cell"""
+    r = (np.arange(6000) + 0.5) * c.rc / 6000
+    f = np.asarray(radial(jnp.asarray(r), c.rc, K))
+    x = r[:, None] * k
+    w = 4 * np.pi * r[:, None] ** 2 * np.sinc(x / np.pi) if c.dim == 3 else 2 * np.pi * r[:, None] * j0(x)
+    return (w.T @ f) * c.rc / 6000 / (4 * np.pi / 3 if c.dim == 3 else np.pi)
+
+
+def plasma(c, k):
+    """T(k) / sqrt(rs) of long waves: log psi = -|rho_k|^2 / (2 n S), S = k^2 / (2 w rs^2) with w^2 = 3 / rs^3, or 2 k / rs^3 in two dimensions"""
+    return -(3**0.5) / k**2 if c.dim == 3 else -(2**0.5) * k**-1.5
+
+
+def pairs(c0, u0, w0, c1, K1, shells, most=10.0):
+    """radial functions u and density waves c of the cell c1 from those of c0, all over sqrt(rs)"""
+    k0, k1 = (np.sqrt(c.shells[c.shells < most**2]) for c in (c0, c1))
+    T0 = transform(c0, len(u0), k0) @ u0
+    T0[: len(w0)] += w0
+    law = PchipInterpolator(np.concatenate([[0.0], k0]), np.concatenate([[1.0], T0 / plasma(c0, k0)]), extrapolate=True)
+    T1 = law(np.minimum(k1, k0[-1])) * plasma(c1, k1)
+    A = np.concatenate([transform(c1, K1, k1), np.eye(len(k1), shells)], 1)
+    many = np.array([(abs(c1.k2 - v * v) < 1e-6).sum() for v in k1])
+    S = np.minimum(1, k1**2 / 8 if c1.dim == 3 else k1**1.5 / 6)  # about the structure factor: long waves have small amplitudes
+    W = np.sqrt(many) * S
+    d = np.concatenate([np.diff(np.eye(K1), 3, axis=0), np.zeros((K1 - 3, shells))], 1)
+    o = np.linalg.solve(A.T @ (A * W[:, None] ** 2) + 1e-4 * d.T @ d + 1e-9 * np.eye(K1 + shells), A.T @ (T1 * W**2))
+    return o[:K1], o[K1:], np.abs((A @ o - T1) * W).max()
+
+
+def two_kinds(p, like=0.5):
+    """the same state with numbers of their own for partners of equal and of opposite spin; `like`: share of the partners with equal spin"""
+    p, out = complete(p), {}
+    assert len(p['u0']) == 1
+    for k, v in p.items():
+        a = k.rstrip('0123456789')
+        if a == 'u' and k != a:
+            v = np.tile(v, (2, 1))
+        elif a in ('H', 'V', 'W') and k != a:  # sum_{l <= m} v_lm s_l s_m with s = s1 + s2
+            G = p['B' + k[1:]].shape[0 if a == 'W' else 1]
+            i, j = np.triu_indices(G)
+            M = np.zeros((2 * G, 2 * G))
+            for x, y in ((0, 0), (0, G), (G, 0), (G, G)):
+                np.add.at(M, (np.minimum(i + x, j + y), np.maximum(i + x, j + y)), v)
+            v = M[np.triu_indices(2 * G)]
+        elif a == 'e' and k != a:
+            v = np.tile(v, 2)
+        elif a in ('E', 'B', 'C', 'A', 'L') and k != a:
+            v = np.tile(v, (2, 2))
+        elif a == 'h' and k != a:
+            v = np.concatenate([like * v, (1 - like) * v])
+        out[k] = v
+    return out
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('source')
     ap.add_argument('instance')
     ap.add_argument('out')
     ap.add_argument('--walkers', type=int, default=1024)
+    ap.add_argument('--moves', type=int, default=120)
+    ap.add_argument('--kinds', type=int, default=0, help='2: numbers of their own for partners of opposite spin')
+    ap.add_argument('--liquid', action='store_true', help='plane waves also where a crystal is known')
     ap.add_argument('--shells', type=int, default=0, help='of density waves; as many as the source has when 0')
     a = ap.parse_args()
     s, i0, p0 = load(a.source)
     p0 = complete(p0)
+    if a.kinds == 2 and len(p0['u0']) == 1:
+        q = json.load(open(a.instance))['params']
+        p0 = two_kinds(p0, (int(q['N_up']) ** 2 + int(q['N_dn']) ** 2) / (int(q['N_up']) + int(q['N_dn'])) ** 2)
     i1 = json.load(open(a.instance))
     (n0, rs0), (n1, rs1) = ((int(i['params']['N_up']) + int(i['params']['N_dn']), float(i['params']['rs'])) for i in (i0, i1))
     c0, c1 = Cell(i0['lattice'], n0), Cell(i1['lattice'], n1)
     K0, K1 = p0['u0'].shape[1], int(np.ceil(c1.rc / STEP)) + 1
     sh0, sh1 = len(p0['c']), a.shells or len(p0['c'])
-    P0 = lattice_of(i0)[4]
-    lattice, site, down, extra, P1 = lattice_of(i1)
-    t0, t1 = start(c0, P0, K0, sh0)[0], start(c1, P1, K1, sh1)
-    exact, t1 = t1[2], t1[0]
+    liquid = a.liquid or i1['lattice'] not in ('bcc', 'triangular', 'square')
+    lattice, site, down, extra, P1 = (None,) * 5 if liquid else lattice_of(i1)
+    ups, downs = int(i1['params']['N_up']), int(i1['params']['N_dn'])
     g0, g1 = np.sqrt(rs0), np.sqrt(rs1)
     r = np.linspace(0.02, c1.rc, 400)
     w = np.where(r < 0.5, 1e-4, np.where(r < 1.2, 0.3, 1.0))
     rounds, kinds = len(p0['top']), len(p0['u0'])
     value = lambda u: np.asarray(radial(jnp.asarray(r), c0.rc, K0)) @ u
-    p = {k: v for k, v in p0.items() if k not in ('order', 'star', 'f', 'm')}
+    p = {k: v for k, v in p0.items() if k not in ('order', 'star', 'f', 'm', 'lattice', 'down', 'pull')}
+    u0 = [pairs(c0, u / g0, p0['c'] / g0, c1, K1, sh1) for u in p0['u0']]
+    p['u0'], p['c'] = g1 * np.array([u for u, _, _ in u0]), g1 * np.mean([c for _, c, _ in u0], 0)
+    for q in range(1, rounds):
+        p[f'u{q}'] = g1 / g0 * np.array([refit(value(u), r, w, c1.rc, K1) for u in p0[f'u{q}']])
     for q in range(rounds):
-        u = [refit(value(p0[f'u{q}'][k] / g0 - (t0['u'] if q == 0 else 0)), r, w, c1.rc, K1) + (t1['u'] if q == 0 else 0) for k in range(kinds)]
-        p[f'u{q}'] = np.array(u) * g1
         for k in 'HVW':
             p[f'{k}{q}'] = p0[f'{k}{q}'] * g1 / g0
-    k0, k1 = np.sqrt(c0.shells[:sh0]), np.sqrt(c1.shells[:sh1])
-    p['c'] = (t1['c'] + np.interp(k1, k0, p0['c'] / g0 - t0['c'])) * g1
-    p['b'] = np.interp(k1, k0, p0['b'])
-    p['wave'] = np.stack([orbitals(c1, len(X) + (0 if extra is None else len(extra[i])), lattice, X[0], None if extra is None else extra[i]) for i, X in enumerate(site)])
-    p |= dict(lattice=lattice, down=down, reach=np.minimum(p0.get('reach', c0.rc), c1.rc))
-    p['f'], p['m'] = p0['f'] * g1 / g0, p0['m']  # functions of the order of the charge, and of the spins if there are both
-    p['order'], p['star'] = waves_of(p)
-    more = int(p['star'].max()) + 1 - p['f'].shape[1]
-    if more > 0:
-        p['f'], p['m'] = (np.concatenate([np.zeros((len(v), more, 3)), v], 1) for v in (p['f'], p['m']))
-    elif more < 0:
-        p['f'], p['m'] = p['f'][:, -more:], p['m'][:, -more:]
+    p['b'] = np.interp(np.sqrt(c1.shells[:sh1]), np.sqrt(c0.shells[:sh0]), p0['b'])
+    p['reach'] = np.minimum(p0.get('reach', c0.rc), c1.rc)
     rng = np.random.default_rng(0)
-    X = site.reshape(-1, c1.dim)
-    X = np.concatenate([X, rng.random((n1 - len(X), c1.dim)) * c1.box]) if len(X) < n1 else X
-    x = (X[None] + rng.normal(size=(a.walkers, n1, c1.dim)) * 0.8 / rs1**0.25).reshape(a.walkers, -1) * rs1
+    if liquid:
+        waves = [orbitals(c1, m) for m in (ups, downs) if m]
+        most = max(map(len, waves))  # both spins in one array
+        p['wave'] = np.stack([np.concatenate([v, np.zeros((most - len(v), *v.shape[1:]))]) for v in waves])
+        x = rng.random((a.walkers, n1, c1.dim)).reshape(a.walkers, -1) * np.tile(c1.box, n1) * rs1
+    else:
+        p['wave'] = np.stack([orbitals(c1, len(X) + (0 if extra is None else len(extra[i])), lattice, X[0], None if extra is None else extra[i]) for i, X in enumerate(site)])
+        p |= dict(lattice=lattice, down=down)
+        p['f'], p['m'] = p0['f'] * g1 / g0, p0['m']  # functions of the order of the charge, and of the spins if there are both
+        p['order'], p['star'] = waves_of(p)
+        more = int(p['star'].max()) + 1 - p['f'].shape[1]
+        if more > 0:
+            p['f'], p['m'] = (np.concatenate([np.zeros((len(v), more, 3)), v], 1) for v in (p['f'], p['m']))
+        elif more < 0:
+            p['f'], p['m'] = p['f'][:, -more:], p['m'][:, -more:]
+        X = site.reshape(-1, c1.dim)
+        X = np.concatenate([X, rng.random((n1 - len(X), c1.dim)) * c1.box]) if len(X) < n1 else X
+        x = (X[None] + rng.normal(size=(a.walkers, n1, c1.dim)) * 0.8 / rs1**0.25).reshape(a.walkers, -1) * rs1
     eng, tau = Engine(i1, p), 0.05 * rs1**1.5 / n1 ** (1 / 3)
-    for i in range(12):
+    for i in range(a.moves // 10):
         x, _, ac = eng.sample(p, x, tau, 10, i)
         tau *= np.exp(1.5 * (ac - 0.6))
     e = eng.energy(p, x)[0] / n1 * 1e6
-    lat = madelung(P1) / rs1 + exact / rs1**1.5
-    np.savez(a.out, instance=json.dumps(i1), site=site, x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
-    print('%d numbers; harmonic crystal %.1f uHa per electron; sampled %.1f +- %.1f, spread %.1f, acceptance %.2f' % (eng.size, lat * 1e6, e.mean(), e.std() / len(e) ** 0.5, e.std(), ac))
+    np.savez(a.out, instance=json.dumps(i1), **({} if liquid else {'site': site}), x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
+    if not liquid:
+        D = np.linalg.eigvalsh(dynamical(P1, lattice_waves(c1, P1)))
+        print('harmonic crystal %.1f uHa per electron' % (1e6 * (madelung(P1) / rs1 + np.sqrt(np.clip(D, 0, None)).sum() / 2 / len(D) / rs1**1.5)))
+    print('%d numbers; sampled %.1f +- %.1f, median %.1f, spread %.1f, acceptance %.2f; misfit of the pair function %.4f' % (eng.size, e.mean(), e.std() / len(e) ** 0.5, np.median(e), e.std(), ac, max(v[2] for v in u0)))
