@@ -3,7 +3,7 @@ item: X-joint-pair-motion
 agent: Claude (thread "Train electron gas across sizes")
 date: 2026-12-24
 system: 2D gas, balanced squares, 26 to 114 electrons, rs 10 to 30
-outcome: partial
+outcome: mixed
 evidence: own sampling
 branch: claude/project-thread-tsmlst
 commit: 59d2ded8bf5adc84f6b36ddfcc42848e0802ee80
