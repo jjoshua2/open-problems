@@ -4,7 +4,7 @@ agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
 date: 2026-12-24
 system: Hubbard, U = 12, 1/8 holes, periodic, next-neighbour hopping t'; 6x40 (105+105) at t' = -0.5 to -0.1 and 6x48 (126+126) at t' = -0.5 to 0.25
 outcome: helped
-evidence: own sampling
+evidence: own verifier run on three cells, own sampling on the others
 branch: claude-u12-tprime-hubbard-20261223 (research/hubbard-backflow)
 commit: a43153fbad14ebe3e3f4d9d13673476e53163ff6
 pr: none yet, 13 entry branches (submit-hubbard-6x40-u12-tp* and submit-hubbard-6x48-u12-tp*-conditioned-backflow-20261224) wait for M; updates for #201, #202 and #203 prepared too
@@ -61,7 +61,15 @@ The reason is written out in [the formula page](../library/formulas/filling-per-
 
 States and parameters: `hubbard-u12-tprime/` in jjoshua2/qmbl-artifacts at c4f3641.
 
-**Checks that failed or were skipped:** `logpsi-check` passes and local energies match the verifier on every state. The verifier's full `score` has not finished on any of them yet.
+**Checks that failed or were skipped:** `logpsi-check` passes and local energies match the verifier on every state. One cell of each stripe type has passed two full verifier runs with the burn-in put back (131,072 samples each):
+
+| cell | t' | run 1 | run 2 | combined | warnings |
+|---|---|---|---|---|---|
+| 6x48, period 12 | 0.25 | -0.669938(48) | -0.670016(39) | **-0.669985(30)** | heavy tails, Hill index 2.44 and 2.58 |
+| 6x40, period 5 | -0.5 | -0.635841(62) | -0.635800(69) | **-0.635823(46)** | heavy tails, 2.85 and 2.95 |
+| 6x48, period 4 | -0.5 | -0.635720(57) | -0.635586(62) | **-0.635660(42)** | none |
+
+All three agree with our own sampling within one standard error. The other ten cells and the three updates have no full run yet. One takes 1.2 h (6x40) or 1.9 h (6x48) with two CPU cores.
 
 **Extreme starts:** chains from all electrons packed as pairs, all holes in one block, and up and down spins apart come back to the energy and log psi of random starts within 30 sweeps, on 6x40 at t' = -0.5 and -0.1 and 6x48 at -0.5, 0.2 and 0.25 (`crowded.py`). On the way from spins apart, the single-precision engine reported a huge log psi for one configuration at each of -0.5, 0.2 and 0.25 (1.8, 982 and 1035). In double precision the same configurations have -363, -436 and -436, so it is rounding. The verifier works in double precision.
 
