@@ -1,0 +1,4 @@
+sampled state -24402.31 +- 0.72 sd 63.5 n 10240
+linear+eta         Q 0.00 held-out gain -9.73 +- 0.37 ESS 0.90 shift 1e-05 step 0.3
+all                Q 0.00 held-out gain -17.51 +- 1.19 ESS 0.66 shift 3e-04 step 0.6
+saved /home/claude/runs/57p40/n1.npz [3.59, 0.0, 4.6, 1.0, 0.0, 4.37, 1.72, 0.47, 0.11, 0.97, -0.09, -0.12, -0.13, -0.11] tri 0.914 eta0 [-0.9431 -1.2487]

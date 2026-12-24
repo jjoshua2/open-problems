@@ -1,0 +1,30 @@
+57p40 round 1
+sampled state -24402.31 +- 0.72 sd 63.5 n 10240
+linear+eta         Q 0.00 held-out gain -9.73 +- 0.37 ESS 0.90 shift 1e-05 step 0.3
+all                Q 0.00 held-out gain -17.51 +- 1.19 ESS 0.66 shift 3e-04 step 0.6
+saved /home/claude/runs/57p40/n1.npz [3.59, 0.0, 4.6, 1.0, 0.0, 4.37, 1.72, 0.47, 0.11, 0.97, -0.09, -0.12, -0.13, -0.11] tri 0.914 eta0 [-0.9431 -1.2487]
+57p40 round 2
+/home/claude/runs/57p40/s2 walkers dropped as stuck at the start: 1
+sampled state -24421.43 +- 0.54 sd 47.9 n 10080
+linear+eta         Q 0.00 held-out gain -2.42 +- 0.30 ESS 0.91 shift 3e-05 step 1.0
+all                Q 0.00 held-out gain -8.23 +- 0.45 ESS 0.83 shift 1e-04 step 1.0
+saved /home/claude/runs/57p40/n2.npz [4.25, 0.0, 6.47, 1.0, 0.0, 10.46, 3.89, 0.95, 0.17, 0.88, -0.25, -0.29, -0.3, -0.25] tri 1.955 eta0 [-1.4116 -1.2487]
+57p40 round 3
+sampled state -24423.11 +- 0.45 sd 65.9 n 20480
+linear+eta         Q 0.00 held-out gain -7.77 +- 0.77 ESS 0.70 shift 1e-06 step 0.6
+all                Q 0.00 held-out gain -8.64 +- 1.67 ESS 0.39 shift 1e-04 step 1.0
+saved /home/claude/runs/57p40/n3.npz [4.44, 0.0, 6.01, 1.0, 0.0, 37.84, 12.49, 2.56, 0.42, 0.78, -0.42, -0.46, -0.42, -0.3] tri 1.955 eta0 [-1.1982 -1.2487]
+57p40 round 4
+sampled state -24390.87 +- 2.34 sd 285.3 n 20480
+linear+eta         Q 0.00 held-out gain -34.99 +- 2.20 ESS 0.96 shift 1e-04 step 1.0
+all                Q 0.00 held-out gain -35.96 +- 2.24 ESS 0.96 shift 3e-05 step 1.0
+saved /home/claude/runs/57p40/n4.npz [4.34, 0.0, 5.38, 1.0, 0.0, 29.73, 9.12, 1.38, -0.12, 0.51, -0.55, -0.53, -0.42, -0.28] tri 4.681 eta0 [-1.1972 -1.2487]
+57p40 round 5
+sampled state -24426.35 +- 0.40 sd 66.2 n 20480
+linear+eta         Q 0.00 held-out gain -0.01 +- 0.03 ESS 1.00 shift 1e-01 step 0.3
+all                Q 0.00 held-out gain -0.10 +- 0.08 ESS 1.00 shift 1e-02 step 0.3
+saved /home/claude/runs/57p40/n5.npz [4.34, 0.0, 5.37, 1.0, 0.0, 29.96, 9.24, 1.43, -0.1, 0.52, -0.54, -0.52, -0.42, -0.28] tri 4.81 eta0 [-1.1979 -1.2487]
+round 5 adds nothing clear, final is /mnt/project-files/heg2d-refits/57p40/c4.npz
+/mnt/project-files/heg2d-refits/57p40/f1: 40960 samples, E -24426.35 +- 0.33 (chains), 0.32 (independent); sd 65.0; split R-hat 1.0000; autocorrelation [ 0.031  0.004  0.003 -0.002  0.002]; halves -24426.33 -24426.38; kinetic forms differ -3.27 +- 3.80; stuck 0
+/mnt/project-files/heg2d-refits/57p40/f2: 40960 samples, E -24426.10 +- 0.36 (chains), 0.32 (independent); sd 65.2; split R-hat 1.0004; autocorrelation [ 0.038 -0.007  0.005  0.007  0.001]; halves -24426.16 -24426.04; kinetic forms differ 2.21 +- 3.24; stuck 0
+combined -24426.24 +- 0.24
