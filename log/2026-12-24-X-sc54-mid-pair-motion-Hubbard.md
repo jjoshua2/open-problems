@@ -60,3 +60,16 @@ Independent engine evaluations of the saved trained states, uHa/e:
 
 The earlier 2 x 2,000 estimate for rs 5 step 0 (-79043(22), 47 above) was low by chance. No state beats listed, so nothing new was packaged and no verifier run was made (PID 2125710, another agent's op_verify score, was still running).
 Continued training from step 2 started at 13:48: rs 10 and rs 20 with damp 0.5 and 3,000 samples, rs 5 with damp 1.0 and 6,000 samples. Trainer samples so far: rs 10 -54384(15) then -54387(20) (no gain); rs 20 -31914.5(10.6) then -31928(11.5); rs 5 step 2 state -79032(25). Still running. Claim stays open.
+
+## Checkpoint 2026-12-24 15:01 EST (commit 0125f445)
+Continuation training from step 2, trainer samples, uHa/e:
+
+| state evaluated | rs 5 (damp 1.0, 6,000 samples) | rs 10 | rs 20 |
+|---|---:|---:|---:|
+| previous step 2 | -79032(25) | -54384(15) | -31914.5(10.6) |
+| continuation step 0 | -79087.5(22.6) | -54387(20) | -31928(11.5) |
+| continuation step 1 | final pending | -54378(11) | -31945(9) |
+| continuation step 2 | - | -54389(10) | -31944.0(4.7) |
+| listed | -79090 | -54448 | -32052.4 |
+
+rs 10 is flat about 60 above listed. rs 20 flattened near -31944, about 108 above listed. rs 5 improved with the less-damped, larger-sample step to -79087.5(22.6) on trainer samples, within error of listed; not yet confirmed independently. Crowded starts of rs 5 continuation step 0 are clean. Independent 20,000-sample evaluation of that state is running, and further checks are queued at most 2 engine processes at a time. Claim stays open until rs 5 is settled independently.
