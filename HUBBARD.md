@@ -22,9 +22,9 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 | 6x48 | 126+126 (1/8) | -0.74910 | **-0.758245(18)**, with the two-body response | not entered yet | two verifier runs ([log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md)) |
 | 6x64 | 168+168 (1/8) | -0.7482 | **-0.754192(73)** | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | own sampling, tables not trained there |
 | 6x48 | 132+132 (1/12) | -0.673028(37), [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) | **-0.680006(55)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | own sampling, crowded starts pass |
-| 6x48 | 132+132 (1/12) | the same | **-0.682908(24)**, with the two-body response | not entered yet | one verifier run, second under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
+| 6x48 | 132+132 (1/12) | the same | **-0.682908(24)**, with the two-body response | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221), since Dec 24 | one verifier run, second under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
 | 6x48 | 120+120 (1/6) | -0.821889(33), [#28](https://github.com/quantum-many-body-leaderboard/open-problems/pull/28) | **-0.826060(65)** | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | own sampling, crowded starts pass |
-| 6x48 | 120+120 (1/6) | the same | **-0.829884(25)**, with the two-body response | not entered yet | one verifier run, second under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
+| 6x48 | 120+120 (1/6) | the same | **-0.829884(25)**, with the two-body response | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222), since Dec 24 | one verifier run, second under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
 | 8x48 | 176+176 (1/12) | none listed | **-0.678749(45)** | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | own sampling, crowded starts pass; full runs under way |
 | 16x32 | 224+224 (1/8) | -0.7507 | -0.75209(20) | not entered | own sampling, still training ([claim](claims/X-hubbard-wide-cells.md)) |
 

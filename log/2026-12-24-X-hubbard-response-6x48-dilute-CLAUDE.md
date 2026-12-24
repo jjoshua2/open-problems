@@ -8,7 +8,7 @@ outcome: helped
 evidence: one official verifier run per cell, plus own sampling; second official runs in progress
 branch: claude-joint-size-fit-20261224 (research/hubbard-response-carried)
 commit: 3428c72750ba467f1083733ebd6efa3f1892e736
-pr: none yet, will update our open #221 and #222
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/221, https://github.com/quantum-many-body-leaderboard/open-problems/pull/222
 ---
 
 **What I tried:** The propagator determinant and the two-body response of N-04 trained together on a small cell at the target's own share of holes, then carried to 6x48. All local numbers go over as they are, the orbitals are rebuilt on the 6x48 mean-field stripe, and one common factor on the response is refitted. Then 20 steps of training on 6x48 itself.
@@ -30,6 +30,8 @@ pr: none yet, will update our open #221 and #222
 - 8x48 reported the opposite (carried numbers were worse than its own training). There the changes were moved onto a state trained elsewhere; here the whole state is carried.
 
 **Against outside values:** At 1/12 holes the constrained-path value is -0.6862(2), not an upper bound. At 1/6 holes the listed fixed-node value is -0.82575(2), so this state is 0.0041 below it.
+
+**On a GPU:** the packages now carry the JAX version written for 8x48 (X-hubbard-response-8x48-6x48). It needed no change for 6x48 and gives the C++ values to 2e-11, tested on a CPU only. Estimated 1.5 to 2.5 hours per measurement on an A100.
 
 **A trap:** `fast2.cpp` kept sums for local energies that left out spin exchanges. Exchange moves after an energy then used wrong ratios and one run went to nonsense. Fixed in this folder, noted in the 8x48 claim.
 
