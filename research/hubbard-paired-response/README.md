@@ -22,3 +22,18 @@ Why: at t' = -0.2 the best published states ([Chen et al.](https://arxiv.org/abs
 | the same with the response, 3,584 samples in the fit | -0.7426(8) direct, -0.7421(4) held out |
 
 The 6x16 coefficients times one number gain only 0.0007(3) here, unlike in the unpaired states; the free fit gains 0.0029(4).
+
+## 16x16 with t' = -0.3
+
+1/8 holes, U = 8, listed -0.73752. Stripes 4 apart with a d-wave field, state `16x16_t12_-0.3` (package for the official verifier). Energies per site, own sampling, gains on held-out chains:
+
+| cell | paired state | gain of the free fit | gain of the 16x8 coefficients times one number |
+|---|---|---|---|
+| 16x8 | -0.74195 | 0.0033(4) | |
+| 16x16 | -0.74005 | 0.0027(2) | 0.0025(4) |
+
+The coefficients carry over between cells of the same order, unlike those of the unpaired 6x16 state. `pfitsave2.py` fits both together: 0.0028(2), and -0.7441(10) when sampled directly (512 samples).
+
+    python3 pfitsave2.py state.npz out.npz 1 small_cell.npz features.npz
+
+`refresh()` in `prf.cpp` recomputes in the basis of the pairs, because a 16x16 cell has occupied levels on the nodes of the d-wave field, where the pair amplitude is large.
