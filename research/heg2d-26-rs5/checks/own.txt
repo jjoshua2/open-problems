@@ -1,0 +1,1 @@
+/home/claude/pm/c26b5/train.npz@avg                E -150184.62 +- 3.46   spread 898.7, outside 275 of 65536 (without cutting them -150186.08 +- 4.28), acceptance 0.63, random starts

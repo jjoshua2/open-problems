@@ -1,0 +1,13 @@
+ordinary log psi 4.3 +- 1.8, max 8.6
+squeeze 0.6 [(4, 5), (6, 3), (9, 2), (13, -9), (17, -22), (23, -45), (26, -58), (4, 5), (6, 3)]
+squeeze 0.4 [(4, 4), (6, -3), (9, -13), (13, -37), (17, -69), (23, -130), (26, -172), (4, 4), (6, -3)]
+squeeze 0.25 [(4, 0), (6, -8), (9, -31), (13, -76), (17, -138), (23, -256), (26, -325), (4, 0), (6, -8)]
+squeeze 0.12 [(4, -4), (6, -21), (9, -58), (13, -135), (17, -245), (23, -488), (26, -608), (4, -4), (6, -21)]
+720 moves: log psi min -574 med 3 max 9 most neighbors within 1.5 rs: max 25 chains above 8: 23 steps [0.0173 0.35  ] t 3
+1440 moves: log psi min -518 med 4 max 9 most neighbors within 1.5 rs: max 25 chains above 8: 14 steps [0.0246 0.35  ] t 5
+2880 moves: log psi min -56 med 4 max 8 most neighbors within 1.5 rs: max 7 chains above 8: 0 steps [0.35 0.35] t 11
+5760 moves: log psi min -2 med 4 max 8 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.35 0.35] t 21
+11520 moves: log psi min -1 med 4 max 9 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.35 0.35] t 42
+16440 moves in all
+highest log psi seen in any chain 11.5
+final energies: median -150200, further than .87 Ha: 0
