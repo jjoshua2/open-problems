@@ -53,8 +53,13 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`).
 |---|---:|---:|---:|---:|
 | 14 electrons, rs 0.8 | 1.068887(12) | 1.068858(24) | 0.07(7) | 5.2 |
 | 14 electrons, rs 0.9 | 0.773619(11) | 0.773570(28) | 0.13(8) | 4.8 |
-| 14 electrons, rs 1 | 0.568629(14) | 0.568600(15) | 0.08(5) | 0.66 |
+| 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
+| 14 electrons, rs 2 | -0.008543(5) | -0.00868(3), doubtful | | |
+| 38 electrons, rs 1 | 0.524673(22) | 0.52448(21) | 0.5(5) | 3.4 |
+| 38 electrons, rs 2 | -0.016148(15) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
+
+At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, so the coupled-cluster value looks too low there.
 
 What each ingredient takes away, 14 electrons at rs 1:
 
@@ -64,18 +69,48 @@ What each ingredient takes away, 14 electrons at rs 1:
 | J+B | 0.569146(65) | 1.44(17) | 1.28 |
 | J+B+T | 0.568762(46) | 0.43(12) | 0.35 |
 | J+B+T+S and three-electron terms | 0.568734(11) | 0.35(5) | 0.18 |
-| the same and lifts | **0.568629(14)** | **0.08(5)** | not covered |
+| the same and lifts | **0.568644(11)** | **0.12(5)** | not covered |
 
 7 electrons, all spins alike, rs 1: J+B leaves 1.4(5)% (ring theory 1.42%), all pair terms 0.05(4)% (0.18%).
 
-**Without any fit.** The numbers of the state can be read off a theory: `theory/nofit.py` takes them from ring theory, `theory/fromcc.py` from the
-amplitudes of coupled cluster (`theory/ccd_amp.cpp`). At 14 electrons and rs 1 these states miss 3.0(3)% and 1.4(4)% with nothing trained.
-`theory/coef.py` compares trained numbers with ring theory star by star: u for unlike spins agrees within 5% from the second star on, for like spins it
-falls to half at large q, as their contact condition says; y, s and t agree within 20%. `theory/start.py` uses this to start larger cells: for 38
-electrons at rs 1 the untrained state gives 0.52556(8), already below the best listed 0.52593.
+## The state from theory alone
 
-**The lifts.** The total amplitude of a lift (smooth part and own number) in the trained state is 0.83 to 0.97 of its first-order value
-- 3 rs / (q² ΔE), and coupled cluster explains the difference (`theory/total.py`). So lifts of larger cells need no new numbers in principle.
+`theory/derive.py` writes every number of the state from theory: nothing is trained and no number is fitted to an energy. It takes 4 seconds for 14
+electrons and 25 for 54.
+
+    python3 theory/derive.py sc 7 7 1 state.txt 24 6 4 3
+
+1. **Ring sum with exchange** (`solve`): the amplitude T(q; k, l) for every pair of excitations of the cell. The Coulomb force is unscreened in the direct
+   terms and statically screened in the exchange terms and in the self-energy.
+2. **Short distances** (`repel`): two electrons repel each other, so u(q) q² = -(V - W) with W = |grad u|², each u times the structure factor. T shrinks by 1 - W/V.
+3. **The way back** (`exponent`): pair terms in an exponent also take excitations back. An electron that got -q from one partner can take +q from the next
+   one, and it still moves with the k of its orbital. So the state needs a larger amplitude A. For a pair function alone this is the known relation
+   1/S = 1/S0 - 2u.
+4. **Unlike spins:** the polynomial u + y(x+x') - s(x²+x'²) + t x x' is fitted to A(q; k, l) over the pairs that no lift covers, with the energy as weight. The lifts
+   carry the rest.
+5. **Like spins:** only the antisymmetric part A(q) - A(q'), q' = L - k, exists, so every function that is the same for q and q' can be added. The energy as weight picks
+   the smooth solution: hardly any backflow and half of the pair function. That is why trained states show so little backflow between like spins.
+6. **Three-electron terms** (`three.py`): an electron gets G and G' from two others. Perturbation theory gives this triple excitation the product of two pair amplitudes times
+   1 - G.G'/E3, with E3 the energy of the three excited electrons, and the exponent gives the product alone. `Triples` fits the term -v cos(G,G') + a of the
+   state to the missing part over random triples of the cell, with exchange and occupied orbitals; the uniform-limit formula carries the numbers from small
+   rs to the rs of the state. The pair terms make room for what the new terms do to two electrons (`room`).
+
+| cell | from theory, nothing trained | trained | best listed | exact |
+|---|---:|---:|---:|---:|
+| 14 electrons, rs 1 | 0.568683(13) | 0.568644(11) | 0.568851(1) | 0.568600(15) |
+| 38 electrons, rs 1 | 0.524694(24) | 0.524673(22) | 0.525931(40) | 0.52448(21) |
+| 7 electrons, all spins alike, rs 1 | 1.1203616(19) | 1.1203491(19) | 1.1203575(35) | 1.1203461(5) |
+
+The first column is the trained energy plus the difference of the two states on the same samples: 39(7), 20(10) and 12.5(3) µHa per electron (`line`). Without the
+room that the pair terms make for the three-electron terms it is 67(11) instead of 39(7) at 14 electrons.
+
+`theory/check_trained.py` compares it with trained states, pair by pair. At rs 1 the trained amplitudes are 0.98 to 1.00 times the theoretical ones at 14 electrons and 0.96 to 1.00 times at
+38. The three-electron terms from theory give 17.6(1.1) of the 18.5(1.3) µHa per electron that the trained ones give at 14 electrons when the pair functions can adjust
+(`engine/matrices`, `theory/three_gain.py`).
+
+**Known before:** the pair function from ring theory (Gaskell; Ceperley) and backflow and three-electron functions without training in the infinite gas
+([Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165)). We found no source for the second-order terms and the lifts from theory, for step 3
+beyond the pair function, for step 5 or for the exact triples of a cell in step 6.
 
 ## Training
 
@@ -102,8 +137,8 @@ the linear factor (1 + P) carries: 0.2% at 14 electrons and rs 1, so its lack of
 electrons in a small box and checks that no weight hides there.
 
     cd engine && make
-    python3 scale.py ../states/sc14_rs1.txt 1 0.9 start.txt                                          # carry a state to another density
-    ./train_cell.sh "sc 7 7 0.9" "24 24 6 6 3 4" start.txt rs0.9 16000 400000                       # about 7 minutes on 4 cores
+    python3 ../theory/derive.py sc 7 7 0.9 start.txt 24 6 4 3                                        # state from theory; or carry a trained one: scale.py ../states/sc14_rs1.txt 1 0.9 start.txt
+    ./train_cell.sh "sc 7 7 0.9" "24 24 6 6 3 4" start.txt rs0.9 36000 400000                       # about 10 minutes on 4 cores
     ./energy sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt 400000 21
     ./crowd sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt
 
