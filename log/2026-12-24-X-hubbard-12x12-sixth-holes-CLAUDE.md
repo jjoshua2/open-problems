@@ -26,3 +26,5 @@ pr: none
 **Worth retrying under other conditions?** With a paired reference in the same circuit. More steps with this form alone are unlikely to be enough.
 
 **Does it replace anything?** No.
+
+**Correction, 2026-12-24:** the advice against more steps was wrong. Thread "Explain Hubbard stripes and pairing" trained the same U = 10 state for 150 more steps at a larger step size (`--lr 4`) and reports a training average of -0.76197, just below the listed value, with the local-energy factor on top of it going lower still (claim X-hubbard-pairing-tprime-12x12).
