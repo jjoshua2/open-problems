@@ -1,2 +1,4 @@
 rs5_base_compressed blocks 15 n 256 Ebase/e -0.07624306274202758 proj-base -767.5+-199.3 secs 283
 rs5_base_uniform blocks 15 n 256 Ebase/e -0.07630486604827315 proj-base -709.0+-155.6 secs 278
+rs5_proj_compressed blocks 22 n 256 Ebase/e -0.07637102732075704 proj-base +791.6+-125.3 secs 261
+rs5_proj_uniform blocks 15 n 256 Ebase/e -0.07627077335370974 proj-base +827.0+-118.5 secs 328

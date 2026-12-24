@@ -1,0 +1,15 @@
+samples 128 from 17 blocks
+proj a1 - 6a0/L = 5.293955920339377e-23
+{"step": 0, "constraint_err": 5.293955920339377e-23, "E_reweighted_per_e": -0.0755973690182152, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 746.5992575884213, "ess": 68.04345027456141, "ess_frac": 0.531589455270011, "E_direct_mean_on_base_samples": -0.07710393602013899}
+  step size 0.00031039669547119566 max dtheta 0.006443367565379242
+{"step": 1, "constraint_err": 1.0587911840678754e-22, "E_reweighted_per_e": -0.07559763848282793, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 746.329792975697, "ess": 68.05225511804123, "ess_frac": 0.5316582431096971, "E_direct_mean_on_base_samples": -0.0771035932006305}
+  step size 0.00031047154908140517 max dtheta 0.006441814091878682
+{"step": 2, "constraint_err": 0.0, "E_reweighted_per_e": -0.07559790795409496, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 746.0603217086593, "ess": 68.06106072799604, "ess_frac": 0.531727036937469, "E_direct_mean_on_base_samples": -0.07710325052593164}
+  step size 0.00031054644071796904 max dtheta 0.006440260578662863
+{"step": 3, "constraint_err": 1.0587911840678754e-22, "E_reweighted_per_e": -0.07559817743203252, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 745.7908437711055, "ess": 68.06986710409923, "ess_frac": 0.5317958367507752, "E_direct_mean_on_base_samples": -0.07710290799599771}
+  step size 0.0003106213704093505 max dtheta 0.006438707025741055
+{"step": 4, "constraint_err": 1.0587911840678754e-22, "E_reweighted_per_e": -0.07559844691665668, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 745.521359146941, "ess": 68.07867424600926, "ess_frac": 0.5318646425469473, "E_direct_mean_on_base_samples": -0.07710256561078434}
+  step size 0.00031069633818397497 max dtheta 0.006437153433123904
+{"step": 5, "constraint_err": 1.0587911840678754e-22, "E_reweighted_per_e": -0.07559871640798374, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 745.2518678198822, "ess": 68.08748215339004, "ess_frac": 0.5319334543233597, "E_direct_mean_on_base_samples": -0.07710222337024689}
+  step size 0.0003107713440703505 max dtheta 0.006435599800820929
+{"step": 6, "constraint_err": 0.0, "E_reweighted_per_e": -0.07559898590602993, "E_base_per_e": -0.07634396827580363, "diff_uHa_per_e": 744.9823697736999, "ess": 68.096290825914, "ess_frac": 0.5320022720774531, "E_direct_mean_on_base_samples": -0.07710188127434091}

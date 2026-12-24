@@ -9,7 +9,7 @@ rs = int(sys.argv[1]); nsamp = int(sys.argv[2]); nsteps = int(sys.argv[3]); step
 apply, p, L = load_state(rs)
 base = {k: np.asarray(v) for k, v in np.load(f"params/rs{rs}_base.npz").items()}
 proj = {k: np.asarray(v) for k, v in np.load(f"params/rs{rs}_proj.npz").items()}
-ev = make_eval(apply, rs, L)
+ev = make_eval(apply, rs, L, chunk=int(os.environ.get("CHUNK", 2)))
 gd = make_derivs(apply, p)
 files = sorted(glob.glob(f"runs/rs{rs}_base_uniform/block*.npz"))
 Xs = np.concatenate([np.load(f)["X"].reshape(-1, 198) for f in files])
