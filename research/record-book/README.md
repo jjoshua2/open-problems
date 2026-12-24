@@ -37,6 +37,7 @@ Shared helpers: `load.py`, `groups.py`, `ours.py`, `partial.py`, `hub_shell.py`,
 - "Size law" targets assume that the best state of a family is exact, so they understate the room. After the table was made, other work improved 12 of its cells: 7 passed their target, 5 closed 44% to 92% of the gap.
 - The curvature rule proves weighted sums over neighbouring cells. The split between cells is the smallest set of corrections, not a proof.
 - The gas size formula is not used below 54 electrons in 3D at rs 5 and denser, or in 2D below rs 1.
+- Check of the simulation on a cell with a known answer: 11x11 Ising, open edges, h = 3 gives -3.172137(22) against -3.172111 (`sse/sse ising 11 11 O 3 30 2000 120000 100 <seed>`, seeds 35 to 38, read with `sse/fitse.py`). At 20x20 the same code gives -3.181896(16). The listed DMRG value there, -3.18197(2), lies 2.8 combined standard errors lower, and that is unsettled.
 - Energies from our own stochastic simulations are answers to compare with, not entries: QMBL's rules accept unpublished exact values only from deterministic methods.
 
 ## Run it
