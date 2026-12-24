@@ -71,7 +71,9 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 
 **Checks:** energies, operators and gradients agree with a full enumeration of 4x4. All 20 packages pass the verifier's `logpsi-check`, and their local energies match its Hamiltonian to 1e-12. On 6x48 at -0.5, chains from three extreme starts reach the same energy: -0.6469(11), -0.6480(10), -0.6483(9).
 
-**Checks that failed or were skipped:** no official run yet, about 3 hours a run here. They start with t' = 0.
+**Speed in the verifier:** a full run takes about 3.1 hours at 6x48, t' = 0, and 3.6 hours at t' = -0.5 on 4 cores (from the first blocks). What helped (about 15%): work space that belongs to a thread and not to a chain, adding matrix rows eight at a time, one parent matrix per run of connected configurations, and only the value for unrelated configurations. Huge pages and hand-written rank updates in place of the library's did not help. What is left is arithmetic: updating three matrices after an accepted move is about 40% of the sampling, and the verifier's own overhead another 25 to 30%.
+
+**Checks that failed or were skipped:** no official run has finished yet. The first ones, 6x48 at t' = -0.5 and 0, are running.
 
 **Worth retrying under other conditions?** Yes: the same training on the 12x12 and 16x16 cells with t', and fixed-node runs on top.
 
