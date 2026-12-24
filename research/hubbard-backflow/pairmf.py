@@ -1,6 +1,6 @@
 """A short-ranged one-body Hamiltonian with a short-ranged singlet pairing field whose ground state is the pair function of a trained paired state, so that the state can be put on a longer cell.
 pairmf.py in.npz out.npz lx ly nel"""
-import sys, numpy as np, cbf, ppf, pairfit, meanfield as mf
+import sys, numpy as np, cbf, ppf, pairfit, meanfield as mf, hubbf as H
 from scipy.optimize import minimize
 def number(F, f): e = f * np.linalg.eigvalsh(1j * F); return (e * e / (1 + e * e)).sum()
 def scaled(F, N):
@@ -30,5 +30,6 @@ if __name__ == "__main__":
     st, d = ppf.load(sys.argv[1]); lx, ly, N = map(int, sys.argv[3:6]); par, field, f, x0 = fit(st)
     big = sorted(field.items(), key=lambda q: -abs(q[1]))[:12]; print("largest pair fields (|dx|, ((row, dy), (row, dy))):", [(k, round(v, 4)) for k, v in big])
     G = cbf.Geo(lx, ly, st.geo.lam, 0, st.geo.rb); F, inf, S = pairs(par, field, G, N); print({k: round(float(v), 4) for k, v in inf.items()}); y = G.lat.y; np.savez(sys.argv[2][:-4] + "_field.npz", keys=np.array([str(k) for k in field]), field=np.array(list(field.values())), hkeys=np.array([str(k) for k in par]), h=np.array(list(par.values()))); b, k = mf.tables(st.b, G); q = np.linalg.eigh(F @ F.T)[1][:, -N:]
-    x = np.tile(d["x"].reshape(len(d["x"]), st.geo.lx, st.geo.ly), (1, lx // st.geo.lx, ly // st.geo.ly)).reshape(-1, G.L).astype(np.int8)
+    if lx % st.geo.lx == 0 and ly % st.geo.ly == 0 and N * st.geo.L == st.N * G.L: x = np.tile(d["x"].reshape(len(d["x"]), st.geo.lx, st.geo.ly), (1, lx // st.geo.lx, ly // st.geo.ly)).reshape(-1, G.L).astype(np.int8)
+    else: x = H.random_conf(G.lat, 256, N // 2, N // 2, 11); print("random walkers: warm up for longer")
     ppf.State(cbf.State(G, N, q, b, U=st.U, t2=st.b.t2, **k, **{z: getattr(st.b, z) for z in ("f0", "fm", "hop", "kap", "ja")}), F).save(sys.argv[2], x=x, it=0)
