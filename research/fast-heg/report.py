@@ -9,6 +9,7 @@ out=[]
 for p,ss in S.items():
     f=[f'out/{p}/k_{s}.json' for s in ss]
     if not all(map(os.path.exists,f)): continue
+    if json.load(open(f'code/{p}/info.json'))['sha']!=R[p]['checkpoint_sha256']: continue      # the entry has a newer version
     c=[json.load(open(x)) for x in f];inst=json.load(open(f"/home/claude/qmbl/data/{c[0]['instance_id']}.json"));e=op_verify.combine(inst,*c);json.dump(e,open(f'out/{p}/entry.json','w'),indent=1,default=float)
     r=R[p];E0,s0=float(r['energy_per_site']),float(r['sigma_per_site']);t=e['target'];E,s=e['energy_per_site'],e['sigma_per_site']
     rh=[float(g['detail'].split('=')[-1]) for q in c for g in q['gates'] if g['name']=='rhat'];w=sorted({g['name'] for q in c for g in q['gates'] if g['status']=='warn'});bad=[g['name'] for q in c for g in q['gates'] if g['status']=='fail']+[g['name'] for q in c for g in q['physics_gates'] if not g['pass']]

@@ -80,7 +80,14 @@ def sjb(P,inst,p):
     else:
         base(P,nu,nd,rs,p['u_par'],p['u_anti'],p['eta_par'],p['eta_anti'],p['p'],pspin=p.get('ps'))
         assert set(p)<={'u_par','u_anti','eta_par','eta_anti','p','ps','c3','c3ext','tcap','cext','agp_bcs','agp_g1','ang','ang_center'}|KNOWN,set(p)
-        three(P,n,rs,p['c3'],'spin' if len(p['c3'])==60 else 'blind')
+        wide=len(p['c3'])==25                                    # five widths, one coefficient each (#40)
+        three(P,n,rs,p['c3'][:15] if wide else p['c3'],'spin' if len(p['c3'])==60 else 'blind')
+        if wide:
+            import re;ws=eval(re.search(r'WS = (\([\d., ]+\))',open(f"{HERE}/../{SRC[0]}").read()).group(1));assert len(ws)==5
+            P.nw3=5;W=np.array(ws)*rs
+            for j in range(5): P.w[j]=W[j]
+            for a,(w,m) in enumerate(product((3,4),MS)):
+                for z,f in enumerate((1,2,1)): P.cq[w][m][z]=-f*p['c3'][15+a]/n
         if 'c3ext' in p:      # two more widths, coefficients of all, same-spin and opposite-spin sums
             import re;ws=eval(re.search(r'WS=(\([\d.,]+\))',open(f"{HERE}/../{SRC[0]}").read()).group(1));assert ws[:3]==WS and len(ws)==5
             P.nw3=5;W=np.array(ws)*rs

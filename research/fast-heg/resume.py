@@ -6,12 +6,13 @@ VF = os.environ.get('VERIFIER', '/home/claude/vf'); sys.path.insert(0, VF)
 import op_verify
 from qrec_verify import continuum as CT
 src = inspect.getsource(CT.collect)
+src = src.replace('    done = refresh_attempted = refresh_accepted = 0\n', '    refresh_attempted = refresh_accepted = 0\n    done = 0\n')   # branch heg-burnin-refresh-issue5, same meaning
 def ins(src, anchor, new, before=False):
     assert src.count(anchor) == 1, anchor
     return src.replace(anchor, new + anchor if before else anchor + new)
 CK = sys.argv[sys.argv.index('--out') + 1] + '.ck'
 EVERY = float(os.environ.get('CK_EVERY', '240'))
-src = ins(src, '    done = 0\n', "    _s = _load((seed, n_chains, n_burn, thin, block, moves))\n    if _s: done = n_burn\n")
+src = ins(src, '    done = 0\n', "    _s = _load((seed, n_chains, n_burn, thin, block, moves))\n    if _s: done = n_burn; burn_paths = 0.\n")
 src = ins(src, '    stop = "budget"\n', """    if _s:
         key, x, la, step, _el = jnp.asarray(_s['key']), jnp.asarray(_s['x']), jnp.asarray(_s['la']), _s['step'], _s['el']
         e_blocks, tl_blocks, tg_blocks, l_blocks, m_blocks, comp, prev = _s['b']
