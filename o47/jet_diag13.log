@@ -1,0 +1,21 @@
+n = 24
+base        direct -21590.527  jet(preimage) -17959.999  jet(p)=stored -16066.126 | direct-jet_x: mean -3630.528 sd 8075.041 | direct-stored: mean -5524.401 sd 9588.236
+            lw_x - 2 logmodel: sd 8.41e+01 ; lw_stored - 2 logmodel: sd 9.03e+01
+shape       direct -21024.143  jet(preimage) -18110.535  jet(p)=stored -16191.535 | direct-jet_x: mean -2913.607 sd 7957.093 | direct-stored: mean -4832.608 sd 9422.455
+            lw_x - 2 logmodel: sd 8.41e+01 ; lw_stored - 2 logmodel: sd 9.05e+01
+shape_dual  direct -21038.923  jet(preimage) -18108.377  jet(p)=stored -16170.338 | direct-jet_x: mean -2930.545 sd 7979.546 | direct-stored: mean -4868.585 sd 9450.019
+            lw_x - 2 logmodel: sd 8.41e+01 ; lw_stored - 2 logmodel: sd 9.06e+01
+eb          direct -21095.484  jet(preimage) -18066.139  jet(p)=stored -16105.665 | direct-jet_x: mean -3029.345 sd 7994.802 | direct-stored: mean -4989.819 sd 9411.403
+            lw_x - 2 logmodel: sd 8.41e+01 ; lw_stored - 2 logmodel: sd 9.04e+01
+eb_dual     direct -21017.756  jet(preimage) -18079.800  jet(p)=stored -16097.818 | direct-jet_x: mean -2937.956 sd 7992.479 | direct-stored: mean -4919.938 sd 9423.783
+            lw_x - 2 logmodel: sd 8.41e+01 ; lw_stored - 2 logmodel: sd 9.05e+01
+shape_solo  direct -21042.786  jet(preimage) -18119.775  jet(p)=stored -16214.497 | direct-jet_x: mean -2923.011 sd 7926.157 | direct-stored: mean -4828.289 sd 9405.417
+            lw_x - 2 logmodel: sd 8.41e+01 ; lw_stored - 2 logmodel: sd 9.06e+01
+reweighted arm energies (uHa/e), weights relative to shape:
+  base        direct-lap -20093.828  direct-grad -9797.048  jet_x -18703.430  stored -17985.194   max|lw model - lw jet_x| 1.28e-13  max|lw model - lw stored| 1.674
+  shape       direct-lap -21024.143  direct-grad -3728.776  jet_x -18110.535  stored -16191.535   max|lw model - lw jet_x| 0.00e+00  max|lw model - lw stored| 0.000
+  shape_dual  direct-lap -21244.554  direct-grad -3332.525  jet_x -18073.865  stored -15794.923   max|lw model - lw jet_x| 2.56e-13  max|lw model - lw stored| 0.850
+  eb          direct-lap -20761.681  direct-grad -3099.100  jet_x -17917.735  stored -16215.744   max|lw model - lw jet_x| 9.95e-13  max|lw model - lw stored| 1.047
+  eb_dual     direct-lap -20714.962  direct-grad -2815.487  jet_x -17887.854  stored -15877.717   max|lw model - lw jet_x| 2.15e-12  max|lw model - lw stored| 1.076
+  shape_solo  direct-lap -21335.440  direct-grad -3657.566  jet_x -18134.004  stored -15863.743   max|lw model - lw jet_x| 5.68e-14  max|lw model - lw stored| 0.594
+rss 0.752512

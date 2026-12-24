@@ -1,0 +1,22 @@
+cfg 0 0: V(p) -247.306796
+  base        direct(p) -19839.6806  jet(input preimage) -19866.2088  gap +26.5283 | jet(input p)=stored -19854.6464 | lap_direct(unit) -23388.072196 lap_implied_if_lapform -23106.379650 diff -281.692546 | g2 10547.008501 | gradform(p) -20055.7221
+  shape       direct(p) -19846.9610  jet(input preimage) -19865.5103  gap +18.5493 | jet(input p)=stored -19854.6743 | lap_direct(unit) -23294.072554 lap_implied_if_lapform -23097.105111 diff -196.967443 | g2 10530.317059 | gradform(p) -20057.2940
+  shape_dual  direct(p) -19848.2183  jet(input preimage) -19865.4099  gap +17.1915 | jet(input p)=stored -19854.5417 | lap_direct(unit) -23332.540136 lap_implied_if_lapform -23149.990441 diff -182.549695 | g2 10582.135486 | gradform(p) -20052.4141
+  eb          direct(p) -19854.5935  jet(input preimage) -19864.8173  gap +10.2238 | jet(input p)=stored -19853.4427 | lap_direct(unit) -23304.190527 lap_implied_if_lapform -23195.628015 diff -108.562512 | g2 10621.481242 | gradform(p) -20048.7087
+  eb_dual     direct(p) -19855.9083  jet(input preimage) -19864.6428  gap +8.7345 | jet(input p)=stored -19853.1881 | lap_direct(unit) -23342.714927 lap_implied_if_lapform -23249.966622 diff -92.748305 | g2 10673.966349 | gradform(p) -20043.7659
+  shape_solo  direct(p) -19849.8081  jet(input preimage) -19865.3382  gap +15.5300 | jet(input p)=stored -19853.9337 | lap_direct(unit) -23329.679987 lap_implied_if_lapform -23164.772967 diff -164.907020 | g2 10596.156510 | gradform(p) -20051.0936
+cfg 2 3: V(p) -250.045077
+  base        direct(p) -19836.1928  jet(input preimage) -19845.0609  gap +8.8681 | jet(input p)=stored -19846.6286 | lap_direct(unit) -23235.172459 lap_implied_if_lapform -23141.005988 diff -94.166471 | g2 7882.277213 | gradform(p) -20539.7347
+  shape       direct(p) -19844.9985  jet(input preimage) -19844.5816  gap -0.4169 | jet(input p)=stored -19846.7360 | lap_direct(unit) -23110.542282 lap_implied_if_lapform -23114.968876 diff +4.426594 | g2 7851.150531 | gradform(p) -20542.6661
+  shape_dual  direct(p) -19848.0863  jet(input preimage) -19844.3553  gap -3.7310 | jet(input p)=stored -19846.1777 | lap_direct(unit) -23056.264515 lap_implied_if_lapform -23095.881951 diff +39.617436 | g2 7829.660684 | gradform(p) -20544.6899
+  eb          direct(p) -19838.1238  jet(input preimage) -19844.6133  gap +6.4895 | jet(input p)=stored -19847.0276 | lap_direct(unit) -23144.460746 lap_implied_if_lapform -23075.551927 diff -68.908818 | g2 7812.069963 | gradform(p) -20546.3464
+  eb_dual     direct(p) -19841.1765  jet(input preimage) -19844.4222  gap +3.2457 | jet(input p)=stored -19846.4572 | lap_direct(unit) -23090.182233 lap_implied_if_lapform -23055.717452 diff -34.464782 | g2 7790.206290 | gradform(p) -20548.4055
+  shape_solo  direct(p) -19845.8426  jet(input preimage) -19844.3217  gap -1.5209 | jet(input p)=stored -19845.9469 | lap_direct(unit) -23107.444428 lap_implied_if_lapform -23123.593821 diff +16.149394 | g2 7857.015586 | gradform(p) -20542.1137
+cfg 4 5: V(p) -243.224128
+  base        direct(p) -19775.5984  jet(input preimage) -19837.0578  gap +61.4594 | jet(input p)=stored -19816.0455 | lap_direct(unit) -23309.322790 lap_implied_if_lapform -22656.711093 diff -652.611697 | g2 13477.621541 | gradform(p) -19432.2456
+  shape       direct(p) -19758.0138  jet(input preimage) -19835.8061  gap +77.7923 | jet(input p)=stored -19814.8389 | lap_direct(unit) -23384.322729 lap_implied_if_lapform -22558.278625 diff -826.044105 | g2 13365.897740 | gradform(p) -19442.7671
+  shape_dual  direct(p) -19764.2275  jet(input preimage) -19836.1787  gap +71.9512 | jet(input p)=stored -19815.4179 | lap_direct(unit) -23317.232591 lap_implied_if_lapform -22553.212693 diff -764.019899 | g2 13364.788418 | gradform(p) -19442.8716
+  eb          direct(p) -19743.8752  jet(input preimage) -19835.2405  gap +91.3654 | jet(input p)=stored -19814.0130 | lap_direct(unit) -23521.814256 lap_implied_if_lapform -22551.643624 diff -970.170632 | g2 13353.257345 | gradform(p) -19443.9575
+  eb_dual     direct(p) -19750.1910  jet(input preimage) -19835.5226  gap +85.3316 | jet(input p)=stored -19814.4359 | lap_direct(unit) -23454.628527 lap_implied_if_lapform -22548.528166 diff -906.100361 | g2 13353.136813 | gradform(p) -19443.9689
+  shape_solo  direct(p) -19758.9724  jet(input preimage) -19835.9945  gap +77.0222 | jet(input p)=stored -19814.6897 | lap_direct(unit) -23420.245710 lap_implied_if_lapform -22602.379443 diff -817.866268 | g2 13411.999476 | gradform(p) -19438.4255
+rss 1.143176

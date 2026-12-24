@@ -1,0 +1,37 @@
+cfg 0 0: n=0 native E -19822.3467
+  n= 1 jet pure-transport E -19825.9486  ld 0.35441 div -81.05076  |R0|^2 10757.4065 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 2 jet pure-transport E -19828.3193  ld 0.70747 div -164.32137  |R0|^2 10546.7947 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 3 jet pure-transport E -19829.4549  ld 1.05916 div -249.86194  |R0|^2 10343.3338 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 4 jet pure-transport E -19829.3498  ld 1.40941 div -337.72257  |R0|^2 10146.8576 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 5 jet pure-transport E -19827.9969  ld 1.75820 div -427.95327  |R0|^2 9957.2071 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 6 jet pure-transport E -19825.3875  ld 2.10547 div -520.60383  |R0|^2 9774.2299 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 7 jet pure-transport E -19821.5114  ld 2.45118 div -615.72381  |R0|^2 9597.7806 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 8 jet pure-transport E -19816.3566  ld 2.79529 div -713.36236  |R0|^2 9427.7201 |u|^2 10975.3422  inverse residual 0.0e+00
+  n= 9 jet pure-transport E -19809.9096  ld 3.13775 div -813.56820  |R0|^2 9263.9162 |u|^2 10975.3422  inverse residual 0.0e+00
+  n=10 jet pure-transport E -19802.1550  ld 3.47851 div -916.38946  |R0|^2 9106.2428 |u|^2 10975.3422  inverse residual 0.0e+00
+  n=11 jet pure-transport E -19793.0760  ld 3.81751 div -1021.87363  |R0|^2 8954.5804 |u|^2 10975.3422  inverse residual 0.0e+00
+  n=12 jet pure-transport E -19782.6537  ld 4.15472 div -1130.06750  |R0|^2 8808.8157 |u|^2 10975.3422  inverse residual 0.0e+00
+  n=13 jet pure-transport E -19770.8674  ld 4.49007 div -1241.01702  |R0|^2 8668.8418 |u|^2 10975.3422  inverse residual 0.0e+00
+  n=14 jet pure-transport E -19757.6949  ld 4.82351 div -1354.76724  |R0|^2 8534.5578 |u|^2 10975.3422  inverse residual 0.0e+00
+  n=15 jet pure-transport E -19743.1117  ld 5.15499 div -1471.36231  |R0|^2 8405.8691 |u|^2 10975.3422  inverse residual 1.7e-16
+  n=16 jet pure-transport E -19727.0916  ld 5.48445 div -1590.84535  |R0|^2 8282.6873 |u|^2 10975.3422  inverse residual 3.3e-16
+  base model direct at flow(p) -19844.9165; stored base -19854.6464
+cfg 4 5: n=0 native E -19797.5572
+  n= 1 jet pure-transport E -19800.7942  ld 0.34085 div -90.56461  |R0|^2 13950.7626 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 2 jet pure-transport E -19802.5709  ld 0.68015 div -183.67627  |R0|^2 13697.0731 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 3 jet pure-transport E -19802.8854  ld 1.01784 div -279.39457  |R0|^2 13452.0339 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 4 jet pure-transport E -19801.7339  ld 1.35389 div -377.77869  |R0|^2 13215.4407 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 5 jet pure-transport E -19799.1111  ld 1.68825 div -478.88728  |R0|^2 12987.0981 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 6 jet pure-transport E -19795.0096  ld 2.02085 div -582.77824  |R0|^2 12766.8190 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 7 jet pure-transport E -19789.4201  ld 2.35166 div -689.50856  |R0|^2 12554.4252 |u|^2 14213.3159  inverse residual 1.1e-16
+  n= 8 jet pure-transport E -19782.3315  ld 2.68062 div -799.13410  |R0|^2 12349.7465 |u|^2 14213.3159  inverse residual 0.0e+00
+  n= 9 jet pure-transport E -19773.7309  ld 3.00767 div -911.70943  |R0|^2 12152.6210 |u|^2 14213.3159  inverse residual 1.1e-16
+  n=10 jet pure-transport E -19763.6031  ld 3.33276 div -1027.28759  |R0|^2 11962.8950 |u|^2 14213.3159  inverse residual 0.0e+00
+  n=11 jet pure-transport E -19751.9312  ld 3.65583 div -1145.91990  |R0|^2 11780.4224 |u|^2 14213.3159  inverse residual 5.6e-17
+  n=12 jet pure-transport E -19738.6961  ld 3.97683 div -1267.65577  |R0|^2 11605.0652 |u|^2 14213.3159  inverse residual 5.6e-17
+  n=13 jet pure-transport E -19723.8766  ld 4.29570 div -1392.54249  |R0|^2 11436.6929 |u|^2 14213.3159  inverse residual 5.6e-17
+  n=14 jet pure-transport E -19707.4494  ld 4.61237 div -1520.62503  |R0|^2 11275.1828 |u|^2 14213.3159  inverse residual 1.1e-16
+  n=15 jet pure-transport E -19689.3890  ld 4.92679 div -1651.94587  |R0|^2 11120.4197 |u|^2 14213.3159  inverse residual 1.1e-16
+  n=16 jet pure-transport E -19669.6678  ld 5.23890 div -1786.54480  |R0|^2 10972.2957 |u|^2 14213.3159  inverse residual 5.6e-17
+  base model direct at flow(p) -19760.0988; stored base -19816.0455
+rss 0.781992

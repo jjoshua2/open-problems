@@ -1,0 +1,17 @@
+n= 1 div_acc -81.05076  -u.grad_x logdet_n(x) -81.05076   step term -81.05076
+n= 2 div_acc -164.32137  -u.grad_x logdet_n(x) -164.32137   step term -83.27061
+n= 3 div_acc -249.86194  -u.grad_x logdet_n(x) -249.86194   step term -85.54057
+n= 4 div_acc -337.72257  -u.grad_x logdet_n(x) -337.72257   step term -87.86063
+n= 5 div_acc -427.95327  -u.grad_x logdet_n(x) -427.95327   step term -90.23069
+n= 6 div_acc -520.60383  -u.grad_x logdet_n(x) -520.60383   step term -92.65057
+n= 7 div_acc -615.72381  -u.grad_x logdet_n(x) -615.72381   step term -95.11998
+n= 8 div_acc -713.36236  -u.grad_x logdet_n(x) -713.36236   step term -97.63855
+n= 9 div_acc -813.56820  -u.grad_x logdet_n(x) -813.56820   step term -100.20583
+n=10 div_acc -916.38946  -u.grad_x logdet_n(x) -916.38946   step term -102.82126
+n=11 div_acc -1021.87363  -u.grad_x logdet_n(x) -1021.87363   step term -105.48418
+n=12 div_acc -1130.06750  -u.grad_x logdet_n(x) -1130.06750   step term -108.19387
+n=13 div_acc -1241.01702  -u.grad_x logdet_n(x) -1241.01702   step term -110.94951
+n=14 div_acc -1354.76724  -u.grad_x logdet_n(x) -1354.76724   step term -113.75023
+n=15 div_acc -1471.36231  -u.grad_x logdet_n(x) -1471.36231   step term -116.59507
+n=16 div_acc -1590.84535  -u.grad_x logdet_n(x) -1590.84535   step term -119.48304
+rss 1.0642

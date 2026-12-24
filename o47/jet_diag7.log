@@ -1,0 +1,70 @@
+cfg 0 0: logshape stored 68.688269218  model shape(p) 68.688269218  log_native stored 81.928526825  native(p) 81.928526825
+   ld(p) 5.484447e+00  |flow(p)-p| 1.152e-02  |preimage-p| 9.663e-03
+   arms at p        : native E -19822.3467  Z(ld+2f_old, E_base) -27.931825 -19854.6464  base:-27.931825/-19854.646  shape:-27.749473/-19854.674  shape_dual:-27.753327/-19854.542  eb:-27.544546/-19853.443  eb_dual:-27.548394/-19853.188  shape_solo:-27.797986/-19853.934
+   arms at flow(p)  : native E -19844.6715  Z(ld+2f_old, E_base) -31.946454 -19771.5612  base:-31.946454/-19771.561  shape:-31.670540/-19777.995  shape_dual:-31.713156/-19778.272  eb:-31.493844/-19775.662  eb_dual:-31.536359/-19775.880  shape_solo:-31.755841/-19775.749
+   arms at preimage : native E -19816.7516  Z(ld+2f_old, E_base) -25.330589 -19866.2088  base:-25.330589/-19866.209  shape:-25.171958/-19865.510  shape_dual:-25.158062/-19865.410  eb:-24.939503/-19864.817  eb_dual:-24.925633/-19864.643  shape_solo:-25.202127/-19865.338
+   stored base        lw -27.931825 E -19854.6464   log model(flow(p)) 65.220390  log model(p) 68.608954
+   stored shape       lw -27.749473 E -19854.6743   log model(flow(p)) 65.311567  log model(p) 68.688269
+   stored shape_dual  lw -27.753327 E -19854.5417   log model(flow(p)) 65.309640  log model(p) 68.695217
+   stored eb          lw -27.544546 E -19853.4427   log model(flow(p)) 65.414030  log model(p) 68.804497
+   stored eb_dual     lw -27.548394 E -19853.1881   log model(flow(p)) 65.412106  log model(p) 68.811431
+   stored shape_solo  lw -27.797986 E -19853.9337   log model(flow(p)) 65.287310  log model(p) 68.673185
+   direct at flow(p)   base        E_lap -19844.9165  arms E -19771.5612  diff -73.3554
+   direct at flow(p)   shape       E_lap -19850.6016  arms E -19777.9949  diff -72.6067
+   direct at flow(p)   shape_dual  E_lap -19856.2548  arms E -19778.2716  diff -77.9831
+   direct at flow(p)   eb          E_lap -19866.7235  arms E -19775.6620  diff -91.0615
+   direct at flow(p)   eb_dual     E_lap -19872.4846  arms E -19775.8802  diff -96.6044
+   direct at flow(p)   shape_solo  E_lap -19857.9059  arms E -19775.7492  diff -82.1567
+   direct at preimage  base        E_lap -19832.2170  arms E -19866.2088  diff +33.9918
+   direct at preimage  shape       E_lap -19836.9744  arms E -19865.5103  diff +28.5360
+   direct at preimage  shape_dual  E_lap -19838.0121  arms E -19865.4099  diff +27.3977
+   direct at preimage  eb          E_lap -19839.6562  arms E -19864.8173  diff +25.1611
+   direct at preimage  eb_dual     E_lap -19840.6866  arms E -19864.6428  diff +23.9562
+   direct at preimage  shape_solo  E_lap -19839.5520  arms E -19865.3382  diff +25.7862
+cfg 2 3: logshape stored 69.842709469  model shape(p) 69.842709469  log_native stored 83.204813984  native(p) 83.204813984
+   ld(p) 5.663310e+00  |flow(p)-p| 8.840e-03  |preimage-p| 7.419e-03
+   arms at p        : native E -19814.4018  Z(ld+2f_old, E_base) -26.151391 -19846.6286  base:-26.151391/-19846.629  shape:-26.025514/-19846.736  shape_dual:-26.034429/-19846.178  eb:-26.064303/-19847.028  eb_dual:-26.073219/-19846.457  shape_solo:-26.041610/-19845.947
+   arms at flow(p)  : native E -19857.2167  Z(ld+2f_old, E_base) -29.219961 -19790.1313  base:-29.219961/-19790.131  shape:-28.952320/-19795.907  shape_dual:-29.003417/-19795.919  eb:-28.974369/-19797.054  eb_dual:-29.025471/-19796.959  shape_solo:-29.001099/-19794.143
+   arms at preimage : native E -19804.7069  Z(ld+2f_old, E_base) -24.123291 -19845.0609  base:-24.123291/-19845.061  shape:-24.034692/-19844.582  shape_dual:-24.035393/-19844.355  eb:-24.085392/-19844.613  eb_dual:-24.086093/-19844.422  shape_solo:-24.044072/-19844.322
+   stored base        lw -26.151391 E -19846.6286   log model(flow(p)) 67.297463  log model(p) 69.798410
+   stored shape       lw -26.025514 E -19846.7360   log model(flow(p)) 67.360402  log model(p) 69.842709
+   stored shape_dual  lw -26.034429 E -19846.1777   log model(flow(p)) 67.355944  log model(p) 69.842359
+   stored eb          lw -26.064303 E -19847.0276   log model(flow(p)) 67.341007  log model(p) 69.817359
+   stored eb_dual     lw -26.073219 E -19846.4572   log model(flow(p)) 67.336550  log model(p) 69.817009
+   stored shape_solo  lw -26.041610 E -19845.9469   log model(flow(p)) 67.352354  log model(p) 69.838020
+   direct at flow(p)   base        E_lap -19852.4110  arms E -19790.1313  diff -62.2797
+   direct at flow(p)   shape       E_lap -19859.6357  arms E -19795.9066  diff -63.7291
+   direct at flow(p)   shape_dual  E_lap -19870.8045  arms E -19795.9190  diff -74.8855
+   direct at flow(p)   eb          E_lap -19853.0309  arms E -19797.0541  diff -55.9768
+   direct at flow(p)   eb_dual     E_lap -19864.2119  arms E -19796.9589  diff -67.2530
+   direct at flow(p)   shape_solo  E_lap -19863.6684  arms E -19794.1435  diff -69.5250
+   direct at preimage  base        E_lap -19828.7693  arms E -19845.0609  diff +16.2916
+   direct at preimage  shape       E_lap -19837.4536  arms E -19844.5816  diff +7.1280
+   direct at preimage  shape_dual  E_lap -19842.7706  arms E -19844.3553  diff +1.5847
+   direct at preimage  eb          E_lap -19830.8305  arms E -19844.6133  diff +13.7827
+   direct at preimage  eb_dual     E_lap -19836.1098  arms E -19844.4222  diff +8.3124
+   direct at preimage  shape_solo  E_lap -19840.0376  arms E -19844.3217  diff +4.2841
+cfg 4 5: logshape stored 62.929159029  model shape(p) 62.929159029  log_native stored 76.270956858  native(p) 76.270956858
+   ld(p) 5.238902e+00  |flow(p)-p| 1.100e-02  |preimage-p| 9.420e-03
+   arms at p        : native E -19797.5572  Z(ld+2f_old, E_base) -29.824975 -19816.0455  base:-29.824975/-19816.046  shape:-29.722152/-19814.839  shape_dual:-29.757938/-19815.418  eb:-30.001616/-19814.013  eb_dual:-30.037398/-19814.436  shape_solo:-29.754248/-19814.690
+   arms at flow(p)  : native E -19854.7768  Z(ld+2f_old, E_base) -34.204616 -19729.4512  base:-34.204616/-19729.451  shape:-34.007255/-19732.479  shape_dual:-34.037777/-19733.904  eb:-34.242219/-19731.582  eb_dual:-34.272743/-19732.697  shape_solo:-34.081419/-19731.015
+   arms at preimage : native E -19790.6881  Z(ld+2f_old, E_base) -26.855338 -19837.0578  base:-26.855338/-19837.058  shape:-26.793336/-19835.806  shape_dual:-26.833834/-19836.179  eb:-27.083726/-19835.241  eb_dual:-27.124212/-19835.523  shape_solo:-26.808323/-19835.995
+   stored base        lw -29.824975 E -19816.0455   log model(flow(p)) 58.739018  log model(p) 62.898158
+   stored shape       lw -29.722152 E -19814.8389   log model(flow(p)) 58.790430  log model(p) 62.929159
+   stored shape_dual  lw -29.757938 E -19815.4179   log model(flow(p)) 58.772537  log model(p) 62.908910
+   stored eb          lw -30.001616 E -19814.0130   log model(flow(p)) 58.650698  log model(p) 62.783964
+   stored eb_dual     lw -30.037398 E -19814.4359   log model(flow(p)) 58.632807  log model(p) 62.763721
+   stored shape_solo  lw -29.754248 E -19814.6897   log model(flow(p)) 58.774382  log model(p) 62.921665
+   direct at flow(p)   base        E_lap -19760.0988  arms E -19729.4512  diff -30.6476
+   direct at flow(p)   shape       E_lap -19733.4563  arms E -19732.4790  diff -0.9773
+   direct at flow(p)   shape_dual  E_lap -19733.7588  arms E -19733.9040  diff +0.1452
+   direct at flow(p)   eb          E_lap -19718.1117  arms E -19731.5821  diff +13.4705
+   direct at flow(p)   eb_dual     E_lap -19718.5815  arms E -19732.6972  diff +14.1157
+   direct at flow(p)   shape_solo  E_lap -19738.0902  arms E -19731.0147  diff -7.0755
+   direct at preimage  base        E_lap -19785.6338  arms E -19837.0578  diff +51.4240
+   direct at preimage  shape       E_lap -19774.4649  arms E -19835.8061  diff +61.3412
+   direct at preimage  shape_dual  E_lap -19784.6042  arms E -19836.1787  diff +51.5745
+   direct at preimage  eb          E_lap -19759.6734  arms E -19835.2405  diff +75.5671
+   direct at preimage  eb_dual     E_lap -19769.8931  arms E -19835.5226  diff +65.6295
+   direct at preimage  shape_solo  E_lap -19775.7874  arms E -19835.9945  diff +60.2071
+rss 1.858544

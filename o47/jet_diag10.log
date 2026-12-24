@@ -1,0 +1,7 @@
+cfg 0 0: native E -19822.3467
+  n= 0 direct lap-form -19822.3467
+  n=16 old-16 jet E -19854.6464 | direct lap-form of n-step transported native -19844.9165 (gap +9.7298) | grad-form -19034.0251 | lap_unit -23591.500 g2 16101.009
+cfg 4 5: native E -19797.5572
+  n= 0 direct lap-form -19797.5572
+  n=16 old-16 jet E -19816.0455 | direct lap-form of n-step transported native -19760.0988 (gap +55.9467) | grad-form -18221.6886 | lap_unit -23557.168 g2 19946.452
+rss 0.647724

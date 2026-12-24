@@ -1,0 +1,15 @@
+cfg 0 0
+  base        |jetgrad(input p) - autodiff(flow(p))| 6.857e-13 | |jetgrad(input preimage) - autodiff(p)| 4.547e-13 | |jetgrad(input p) - autodiff(p)| 1.002e+01 | |g| 40.704
+  shape       |jetgrad(input p) - autodiff(flow(p))| 6.892e-13 | |jetgrad(input preimage) - autodiff(p)| 4.619e-13 | |jetgrad(input p) - autodiff(p)| 9.731e+00 | |g| 40.831
+  shape_dual  |jetgrad(input p) - autodiff(flow(p))| 7.567e-13 | |jetgrad(input preimage) - autodiff(p)| 4.796e-13 | |jetgrad(input p) - autodiff(p)| 9.679e+00 | |g| 41.205
+  eb          |jetgrad(input p) - autodiff(flow(p))| 6.288e-13 | |jetgrad(input preimage) - autodiff(p)| 3.588e-13 | |jetgrad(input p) - autodiff(p)| 9.701e+00 | |g| 40.913
+  eb_dual     |jetgrad(input p) - autodiff(flow(p))| 6.857e-13 | |jetgrad(input preimage) - autodiff(p)| 3.872e-13 | |jetgrad(input p) - autodiff(p)| 9.650e+00 | |g| 41.286
+  shape_solo  |jetgrad(input p) - autodiff(flow(p))| 6.999e-13 | |jetgrad(input preimage) - autodiff(p)| 4.619e-13 | |jetgrad(input p) - autodiff(p)| 9.837e+00 | |g| 41.110
+cfg 4 5
+  base        |jetgrad(input p) - autodiff(flow(p))| 6.608e-13 | |jetgrad(input preimage) - autodiff(p)| 6.537e-13 | |jetgrad(input p) - autodiff(p)| 7.777e+00 | |g| 37.224
+  shape       |jetgrad(input p) - autodiff(flow(p))| 6.573e-13 | |jetgrad(input preimage) - autodiff(p)| 6.430e-13 | |jetgrad(input p) - autodiff(p)| 7.803e+00 | |g| 36.584
+  shape_dual  |jetgrad(input p) - autodiff(flow(p))| 6.644e-13 | |jetgrad(input preimage) - autodiff(p)| 6.857e-13 | |jetgrad(input p) - autodiff(p)| 7.517e+00 | |g| 36.702
+  eb          |jetgrad(input p) - autodiff(flow(p))| 5.791e-13 | |jetgrad(input preimage) - autodiff(p)| 5.862e-13 | |jetgrad(input p) - autodiff(p)| 7.690e+00 | |g| 36.799
+  eb_dual     |jetgrad(input p) - autodiff(flow(p))| 6.288e-13 | |jetgrad(input preimage) - autodiff(p)| 6.288e-13 | |jetgrad(input p) - autodiff(p)| 7.405e+00 | |g| 36.918
+  shape_solo  |jetgrad(input p) - autodiff(flow(p))| 6.608e-13 | |jetgrad(input preimage) - autodiff(p)| 6.466e-13 | |jetgrad(input p) - autodiff(p)| 7.793e+00 | |g| 36.707
+rss 0.748344
