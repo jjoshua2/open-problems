@@ -18,10 +18,10 @@ Interim log. Energies in uHa per electron.
 
 | Cell | Best open entry | First full run | Both runs |
 |---|---:|---:|---:|
-| 57, rs 5 | -143668.5 ± 4.5 (#110) | -143723.2 ± 2.1 | |
-| 57, rs 10 | -84598.5 ± 2.1 (#54) | -84636.0 ± 0.9 | |
+| 57, rs 5 | -143668.5 ± 4.5 (#110) | -143723.2 ± 2.1 | -143721.6 ± 1.5 |
+| 57, rs 10 | -84598.5 ± 2.1 (#54) | -84636.0 ± 0.9 | -84636.1 ± 0.6 |
 | 57, rs 20 | -46225.5 ± 3.0 (#66) | -46268.1 ± 0.4 | -46268.3 ± 0.4 |
-| 57, rs 30 | -31908.4 ± 2.3 (#133) | -31946.6 ± 0.2 | |
+| 57, rs 30 | -31908.4 ± 2.3 (#133) | -31946.6 ± 0.2 | -31946.9 ± 0.1 |
 | 69, rs 5 | -144298.2 ± 16.4 (#136) | -144391.3 ± 1.4 | |
 | 69, rs 10 | -84759.3 ± 5.8 (#77) | -84802.7 ± 0.6 | |
 | 69, rs 20 | -46266.5 ± 3.3 (#137) | -46301.1 ± 0.2 | |
@@ -35,6 +35,6 @@ Interim log. Energies in uHa per electron.
 - At rs 10 and 5 the curvature matrix is singular in single precision. It now gets a damping relative to its diagonal.
 - Moves along a drift leave 61 of 2,048 random starts stuck (57 electrons, rs 20). Plain moves, like the official sampler's, leave none of 1,024 in any of the eight cells.
 
-**Caution:** at 57 electrons, rs 20 the tail index of the energy is below 2 in both runs, so the verifier calls the error bar unreliable. 8 and 10 positions of 65,536 with one very close pair lower the energy by about 1. This state was trained before the first fix.
+**Caution:** at 57 electrons, rs 20 the tail index of the energy is below 2 in both runs, so the verifier calls the error bar unreliable. 8 and 10 positions of 65,536 with very low energy, most of them with one close pair, lower the energy by about 1. This state was trained before the first fix.
 
-**Next:** second runs at 57 electrons, then 113 electrons at rs 10, 5 and 20. rs 40 and 75 are with the crystal thread, 113 electrons at rs 30 with Muse.
+**Next:** entries for 69 electrons, then 113 electrons at rs 10, 5 and 20. rs 40 and 75 are with the crystal thread, 113 electrons at rs 30 with Muse.
