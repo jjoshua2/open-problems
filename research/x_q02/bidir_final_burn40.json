@@ -1,0 +1,56 @@
+{
+ "star": {
+  "blocks_used": 210,
+  "samples": 13440,
+  "gain_star_over_pr52": 4.922527259532217,
+  "jack_se": 2.523594601223468,
+  "ess_fraction": 0.9801525201395764,
+  "max_weight_over_mean": 4.639943419815181,
+  "kinetic_gap_sampled_state": -181.3316033604452,
+  "kinetic_gap_other_state_reweighted": -183.4181193783817,
+  "E_sampled_state": -22981.088135142385,
+  "gain_uniform": [
+   3.7107585320009093,
+   3.7404793509982155
+  ],
+  "gain_compressed": [
+   6.1594925648932985,
+   3.619191742935069
+  ],
+  "paired_local_diff_same_distribution": [
+   -6.312452139448917,
+   3.5496252119765317
+  ]
+ },
+ "pr52": {
+  "blocks_used": 274,
+  "samples": 17536,
+  "gain_star_over_pr52": 2.2388454360261676,
+  "jack_se": 1.4624910859268923,
+  "ess_fraction": 0.9832956873065899,
+  "max_weight_over_mean": 2.1507244550892723,
+  "kinetic_gap_sampled_state": 9.948432752017034,
+  "kinetic_gap_other_state_reweighted": 8.561756735455063,
+  "E_sampled_state": -22978.25360799665,
+  "gain_uniform": [
+   1.5877620356732223,
+   1.5758526468998573
+  ],
+  "gain_compressed": [
+   2.875077069249528,
+   2.5776126011370883
+  ],
+  "paired_local_diff_same_distribution": [
+   5.565944420757101,
+   2.4530036137643343
+  ]
+ },
+ "combined": {
+  "gain": 2.9135600586724935,
+  "se": 1.2653601074493421,
+  "direction_difference": [
+   2.683681823506049,
+   2.9167464558545118
+  ]
+ }
+}
