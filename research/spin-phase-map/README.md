@@ -195,10 +195,30 @@ Direct sampling, factor at t = 0.2, listed values as in result 7:
 Without the factor the gain at 128 sites is larger, 0.0022(1), so half of it overlaps with what the factor does. The cost per sample is about eight times higher.
 
 - **Different bond orders don't add up.** Copies of the state under other lattice symmetries, which move or turn the pattern, overlap by 0.02 or less at 128 sites (380 random operations out of 1536). A first check of this used the determinant without the sign of the spin amplitude, which is right for the eight operations but not for all others. The number here has the sign.
-- **Fitting the state for the sum** (`mixfit.py`) lowers the sum to about -0.488, but with the factor it gives -0.49119(22), no better than the sum of the old state.
+- **Fitting the state for the sum** (`mixfit.py`): ten steps, sampled from one version, brought the sum to about -0.488, but with the first-order factor -0.49119(22), no better than before. We first took that to mean the refit brings nothing. That was wrong: see result 9.
 - **432 sites:** 1,024 samples only, so 0.00026 below the listed value is 1.5 standard errors. The energy was still falling over the four quarters of the run.
 - **Drift:** the 256-site run moves from -0.4903 to -0.4899 over its four quarters, about two standard errors. Repeat it with a longer warm-up before relying on the last digit.
 - **Check:** `runmix.py test` compares amplitudes, local energies and sampled energies with plain sums over all 252 configurations of a 10-site ring, with and without the factor.
+
+## Result 9: fitting the state for the sum, and the second-order factor on the sum
+
+Two changes to result 8, both at 128 sites (`sum2/`):
+
+1. **Fit the pair amplitudes for the energy of the sum**, sampling the sum itself (`sumfit.py`). Projecting before the energy is minimised is an old idea (variation after projection). It lowers the plain sum by 0.0014 per site. A second, longer round changed nothing, so this is the floor for this kind of state.
+2. **The second-order factor of `research/weak-magnets`, built from the sum's own local values.** With p_g the share of version g in the sum, E = sum p_g E_g and W + E^2 = sum p_g (W_g + E_g^2), so the sum needs nothing beyond the numbers of each version.
+
+Energy per site at 128 sites, own sampling. The listed variational value is -0.49229(7), and the published DMRG extrapolation -0.4928(10).
+
+| State | Plain sum | First order | Second order |
+|---|---:|---:|---:|
+| `e128_1`, fitted as one version | -0.4872(2) | -0.49118(4) direct | -0.4925(1) reweighted |
+| `m128_2`, fitted for the sum, 30 steps | -0.48863(10) | -0.4920(2) reweighted | -0.4930(2) reweighted |
+| `m128_3`, 90 more steps | -0.48866(11) | -0.4918(1) reweighted | -0.49280(11) direct, 5,120 samples; forecast -0.4929(1) |
+
+- **Refitting with the factor in place went wrong** (`refit.py`). The direction was real: a slope found on one half of the samples held on the other half at 4 standard errors. But one step that changed the full state by 0.009 in overlap raised the plain sum from -0.4867 to -0.470, and the next samples sat near -0.42. The factor hides damage to the state under it, and the linear estimate of the step's size misses it. Fit the plain sum first, then tune the factor.
+- **Too few samples per step make the state worse:** 1,600 per step did, 6,400 did not.
+- **The large switch numbers q from free fits** (up to 466) are noise. Between q = 25 and 85 the energy is flat within 0.00002(3), so q stays at 1.5 times the median R.
+- **Check:** `sum2.py test` compares E, W, R, the state and the sampled energies with exact sums on a 10-site ring. `make_entry.py` compares the C++ code with the JAX version of the state at 128 sites.
 
 ## What failed
 
@@ -212,6 +232,6 @@ Known: the bound `w` (Feynman's single-mode approximation), using bound crossing
 
 ## Files
 
-`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `symfit.py`, `signsearch.py`, `signs_all.py`, `pattern_symmetry.py` (fits at 128 sites), `carry.py`, `bandcarry.py`, `nearfit.py` (copy and refine), `compact.py`, `bandfit.py`: result 7, with states `c128_12`, `f256_12` and `n432_12`. `mixed.cpp`, `runmix.py`, `mixfit.py`, `mix.py`: result 8, with state `e128_1`; the eight operations are stored as `versions` in `e128_1`, `f256_12` and `n432_12`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
+`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `symfit.py`, `signsearch.py`, `signs_all.py`, `pattern_symmetry.py` (fits at 128 sites), `carry.py`, `bandcarry.py`, `nearfit.py` (copy and refine), `compact.py`, `bandfit.py`: result 7, with states `c128_12`, `f256_12` and `n432_12`. `mixed.cpp`, `runmix.py`, `mixfit.py`, `mix.py`: result 8, with state `e128_1`; the eight operations are stored as `versions` in `e128_1`, `f256_12` and `n432_12`. `sum2/`: result 9, with states `m128_2` and `m128_3`; `fast.cpp`, `pair.cpp` and `second.py` there are copied from `research/lattice-energy-factor/second`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
 
 Build: `g++ -O3 -march=native -fopenmp -shared -fPIC -o libed.so ed.cpp`, and `g++ -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o libsoft.so soft.cpp`. Result 8 needs `pair.cpp` of `research/lattice-energy-factor`; the build line is at the top of `mixfit.py`.
