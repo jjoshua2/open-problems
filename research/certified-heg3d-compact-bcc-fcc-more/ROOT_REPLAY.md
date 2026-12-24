@@ -1,0 +1,1 @@
+Independent root fixed-witness replay all 11 actual rows exited 0. Every exact floor, scale, norm and total matched; each strict above independent elementary baseline upper diagnostic. Source manifest passed. Reconstruct split metadata.json with `cat split/metadata.json.part* > metadata.json`, then verify SHA256SUMS.

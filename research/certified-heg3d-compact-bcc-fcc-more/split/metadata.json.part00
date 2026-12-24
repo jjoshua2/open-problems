@@ -1,0 +1,1476 @@
+{
+  "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "verifier_basis_source": "quantum-many-body-leaderboard/verifier@83528b6fd8fe40032b6ff8f5d33c30b8a3db42be/qrec_verify/continuum.py",
+  "registry_checked_blob": "cb3ce3000751da00fcec361d2a451e96e25e98f8",
+  "instances": [
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 102,
+      "boundary": "P",
+      "params": {
+        "N_up": 51,
+        "N_dn": 51,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_102_P_51_51_2",
+      "rows": [
+        {
+          "energy": 0.08262,
+          "sigma": 0.00204,
+          "energy_variance": null,
+          "dof": 102,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8",
+          "method_as_published": "SJ-DMC [Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8] (arXiv:1001.5002)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:1001.5002 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "0.00081(2)",
+            "note": "Table 1, N=102, column 'SJ DMC Ewald'; sources/1001.5002.txt line 274; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#195: reference \"I G Gurtubay, R Gaudoin and J M Pitarke, Benchmark Quantum Monte Carlo calculations of the ground-state kinetic, interaction, and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" -> \"I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" (Value, sigma, cell and bound type verified; the citation lacks the article number and year (J. Phys.: Condens. Matter 22, 065501 (2010), from the DOI 10.1088/0953-8984/22/6/065501 and the arXiv journa) | No Hartree-Fock energy is printed. The text states the interaction used: 'Coulomb finite-size effects were reduced by using the MPC scheme, where the Hartree energy is calculated with the Ewald interaction while the xc energy is calculated using 1/r within the minimum image convention' (txt lines 234-238). The MPC columns are therefore NOT the Ewald Hamiltonian of RULES 12.2. The 'Ewald' column of Table 1 (SJ-DMC) is the usual Ewald interaction (txt line 264 and text lines 'using the usual 1/r Ewald interaction'). The Madelung term is not mentioned. Indirect check with QMBL hf.mjs (3 fcc N/2 N",
+            "secondary_of": null
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": "2.1.400",
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "All the calculations presented in this work have been performed by using the casino code [21]. ... [21] R. J. Needs, M. D. Towler, N .D Drummond, and P. L\u00f3pez R\u00edos. casino version 2.1.400 User Manual. University of Cambridge, Cambridge, 2007.",
+              "location": "arXiv:1001.5002 (sources/1001.5002.txt), Sec. 1 and reference [21]",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "3ff59883a3605c5457b64f0cd23d54e7002f4bed",
+      "official_path": "data/HEG3D/fcc_102_P_51_51_2.json",
+      "listed": [
+        {
+          "energy": 0.08262,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00204
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 178,
+      "boundary": "P",
+      "params": {
+        "N_up": 89,
+        "N_dn": 89,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_178_P_89_89_2",
+      "rows": [
+        {
+          "energy": 1.58776,
+          "sigma": 0.00356,
+          "energy_variance": null,
+          "dof": 178,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8",
+          "method_as_published": "SJ-DMC [Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8] (arXiv:1001.5002)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:1001.5002 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "0.00892(2)",
+            "note": "Table 1, N=178, column 'SJ DMC Ewald'; sources/1001.5002.txt line 275; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#196: reference \"I G Gurtubay, R Gaudoin and J M Pitarke, Benchmark Quantum Monte Carlo calculations of the ground-state kinetic, interaction, and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" -> \"I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" (Value, sigma, cell and bound type verified; the citation lacks the article number and year (J. Phys.: Condens. Matter 22, 065501 (2010), from the DOI 10.1088/0953-8984/22/6/065501 and the arXiv journa) | No Hartree-Fock energy is printed. The text states the interaction used: 'Coulomb finite-size effects were reduced by using the MPC scheme, where the Hartree energy is calculated with the Ewald interaction while the xc energy is calculated using 1/r within the minimum image convention' (txt lines 234-238). The MPC columns are therefore NOT the Ewald Hamiltonian of RULES 12.2. The 'Ewald' column of Table 1 (SJ-DMC) is the usual Ewald interaction (txt line 264 and text lines 'using the usual 1/r Ewald interaction'). The Madelung term is not mentioned. Indirect check with QMBL hf.mjs (3 fcc N/2 N",
+            "secondary_of": null
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": "2.1.400",
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "All the calculations presented in this work have been performed by using the casino code [21]. ... [21] R. J. Needs, M. D. Towler, N .D Drummond, and P. L\u00f3pez R\u00edos. casino version 2.1.400 User Manual. University of Cambridge, Cambridge, 2007.",
+              "location": "arXiv:1001.5002 (sources/1001.5002.txt), Sec. 1 and reference [21]",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "34cb8b358b1dd8b063de6ca83c1f430046cd250e",
+      "official_path": "data/HEG3D/fcc_178_P_89_89_2.json",
+      "listed": [
+        {
+          "energy": 1.58776,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00356
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 226,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 113,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_226_P_113_113_2",
+      "rows": [
+        {
+          "energy": 0.45652,
+          "sigma": 0.00452,
+          "energy_variance": null,
+          "dof": 226,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8",
+          "method_as_published": "SJ-DMC [Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8] (arXiv:1001.5002)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:1001.5002 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "0.00202(2)",
+            "note": "Table 1, N=226, column 'SJ DMC Ewald'; sources/1001.5002.txt line 276; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#197: reference \"I G Gurtubay, R Gaudoin and J M Pitarke, Benchmark Quantum Monte Carlo calculations of the ground-state kinetic, interaction, and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" -> \"I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" (Value, sigma, cell and bound type verified; the citation lacks the article number and year (J. Phys.: Condens. Matter 22, 065501 (2010), from the DOI 10.1088/0953-8984/22/6/065501 and the arXiv journa) | No Hartree-Fock energy is printed. The text states the interaction used: 'Coulomb finite-size effects were reduced by using the MPC scheme, where the Hartree energy is calculated with the Ewald interaction while the xc energy is calculated using 1/r within the minimum image convention' (txt lines 234-238). The MPC columns are therefore NOT the Ewald Hamiltonian of RULES 12.2. The 'Ewald' column of Table 1 (SJ-DMC) is the usual Ewald interaction (txt line 264 and text lines 'using the usual 1/r Ewald interaction'). The Madelung term is not mentioned. Indirect check with QMBL hf.mjs (3 fcc N/2 N",
+            "secondary_of": null
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": "2.1.400",
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "All the calculations presented in this work have been performed by using the casino code [21]. ... [21] R. J. Needs, M. D. Towler, N .D Drummond, and P. L\u00f3pez R\u00edos. casino version 2.1.400 User Manual. University of Cambridge, Cambridge, 2007.",
+              "location": "arXiv:1001.5002 (sources/1001.5002.txt), Sec. 1 and reference [21]",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "a6aa74717c765c4e95be447b3303d0f04fd50457",
+      "official_path": "data/HEG3D/fcc_226_P_113_113_2.json",
+      "listed": [
+        {
+          "energy": 0.45652,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00452
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_64_0_80",
+      "rows": [
+        {
+          "energy": -0.6021504,
+          "sigma": 6.4e-06,
+          "energy_variance": 6.98e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0094086(1)",
+            "note": "SM Table IX, N = 64, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_VMC, column rs = 80 (layout text line 291)",
+              "reported_as": "\u22120.0094086(1) Ha/el.",
+              "conversion": "-0.0094086 x 64 = -0.6021504; sigma 1E-7 x 64 = 0.0000064",
+              "note": "ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00000698(3) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#43 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.6043776,
+          "sigma": 3.84e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_published": "DMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00944340(6)",
+            "note": "SM Table IX, N = 64, row E_DMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 293; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_DMC, column rs = 80 (layout text line 293)",
+              "reported_as": "\u22120.00944340(6) Ha/el.",
+              "conversion": "-0.00944340 x 64 = -0.60437760; sigma 6E-8 x 64 = 0.00000384",
+              "note": "record row; ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#44 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "7d17c7697575c590a1d972cfc8aa33e4e46ea913",
+      "official_path": "data/HEG3D/bcc_64_P_64_0_80.json",
+      "listed": [
+        {
+          "energy": -0.6021504,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 6.4e-06
+        },
+        {
+          "energy": -0.6043776,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 3.84e-06
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_32_32_80",
+      "rows": [
+        {
+          "energy": -0.6015552,
+          "sigma": 1.92e-05,
+          "energy_variance": 1.08e-05,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0093993(3)",
+            "note": "SM Table X, N = 64, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_VMC, column rs = 80 (layout text line 314)",
+              "reported_as": "\u22120.0093993(3) Ha/el.",
+              "conversion": "-0.0093993 x 64 = -0.6015552; sigma 3E-7 x 64 = 0.0000192",
+              "note": "antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00001080(9) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#36 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.6046976,
+          "sigma": 1.28e-05,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_published": "DMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0094484(2)",
+            "note": "SM Table X, N = 64, row E_DMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 316; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_DMC, column rs = 80 (layout text line 316)",
+              "reported_as": "\u22120.0094484(2) Ha/el.",
+              "conversion": "-0.0094484 x 64 = -0.6046976; sigma 2E-7 x 64 = 0.0000128",
+              "note": "record row; antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#37 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "5dc4906c02764106229853d5be1b2ea89fd1597c",
+      "official_path": "data/HEG3D/bcc_64_P_32_32_80.json",
+      "listed": [
+        {
+          "energy": -0.6015552,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.92e-05
+        },
+        {
+          "energy": -0.6046976,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 1.28e-05
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_64_0_90",
+      "rows": [
+        {
+          "energy": -0.54081664,
+          "sigma": 3.2e-06,
+          "energy_variance": 4.72e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00845026(5)",
+            "note": "SM Table IX, N = 64, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_VMC, column rs = 90 (layout text line 291)",
+              "reported_as": "\u22120.00845026(5) Ha/el.",
+              "conversion": "-0.00845026 x 64 = -0.54081664; sigma 5E-8 x 64 = 0.00000320",
+              "note": "ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00000472(1) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#45 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.54265536,
+          "sigma": 5.76e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_published": "DMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00847899(9)",
+            "note": "SM Table IX, N = 64, row E_DMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 293; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_DMC, column rs = 90 (layout text line 293)",
+              "reported_as": "\u22120.00847899(9) Ha/el.",
+              "conversion": "-0.00847899 x 64 = -0.54265536; sigma 9E-8 x 64 = 0.00000576",
+              "note": "record row; ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#46 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "3edec346ad85fdb437c9fe272f518644da3331b5",
+      "official_path": "data/HEG3D/bcc_64_P_64_0_90.json",
+      "listed": [
+        {
+          "energy": -0.54081664,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 3.2e-06
+        },
+        {
+          "energy": -0.54265536,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 5.76e-06
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_32_32_90",
+      "rows": [
+        {
+          "energy": -0.54071872,
+          "sigma": 3.84e-06,
+          "energy_variance": 5.65e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00844873(6)",
+            "note": "SM Table X, N = 64, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_VMC, column rs = 90 (layout text line 314)",
+              "reported_as": "\u22120.00844873(6) Ha/el.",
+              "conversion": "-0.00844873 x 64 = -0.54071872; sigma 6E-8 x 64 = 0.00000384",
+              "note": "antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00000565(1) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#38 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.5428032,
+          "sigma": 6.4e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_published": "DMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0084813(1)",
+            "note": "SM Table X, N = 64, row E_DMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 316; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_DMC, column rs = 90 (layout text line 316)",
+              "reported_as": "\u22120.0084813(1) Ha/el.",
+              "conversion": "-0.0084813 x 64 = -0.5428032; sigma 1E-7 x 64 = 0.0000064",
+              "note": "record row; antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#39 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "556712105e98eca9e5608a281f1103c2f00922a1",
+      "official_path": "data/HEG3D/bcc_64_P_32_32_90.json",
+      "listed": [
+        {
+          "energy": -0.54071872,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 3.84e-06
+        },
+        {
+          "energy": -0.5428032,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 6.4e-06
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_64_0_100",
+      "rows": [
+        {
+          "energy": -0.4910016,
+          "sigma": 1.92e-05,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000329",
+          "method_as_published": "SJ-VMC [Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000329] (arXiv:2201.08743)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076719(3)",
+            "note": "Table II, SJ, C=0.00011 [Eq. (7)], column VMC energy; sources/2201.08743.txt line 307; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJ, C = 0.00011, column VMC energy",
+              "reported_as": "\u22120.0076719(3)",
+              "conversion": "-0.0076719 x 64 = -0.4910016 (stored -0.4910016); sigma 3e-7 x 64 = 0.0000192 (stored 0.0000192)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000329 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#46"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.49255424,
+          "sigma": 5.12e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000329",
+          "method_as_published": "SJ-DMC [Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000329] (arXiv:2201.08743)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00769616(8)",
+            "note": "Table II, SJ, C=0.00011 [Eq. (7)], column DMC energy; sources/2201.08743.txt line 307; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJ, C = 0.00011, column DMC energy",
+              "reported_as": "\u22120.00769616(8)",
+              "conversion": "-0.00769616 x 64 = -0.49255424 (stored -0.49255424); sigma 8e-8 x 64 = 0.00000512 (stored 0.00000512)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000329 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#47"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4911168,
+          "sigma": 1.28e-05,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "Gaussian exponent C = 0.0001553 (opt.); VMC variance (Ha^2) in the same row: 0.00000274",
+          "method_as_published": "SJ-VMC [Gaussian exponent C = 0.0001553 (opt.); VMC variance (Ha^2) in the same row: 0.00000274] (arXiv:2201.08743)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076737(2)",
+            "note": "Table II, SJ, C=0.0001553 (opt.), column VMC energy; sources/2201.08743.txt line 308; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJ, C = 0.0001553, column VMC energy",
+              "reported_as": "\u22120.0076737(2)",
+              "conversion": "-0.0076737 x 64 = -0.4911168 (stored -0.4911168); sigma 2e-7 x 64 = 0.0000128 (stored 0.0000128)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000274 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#48"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4925248,
+          "sigma": 1.28e-05,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Gaussian exponent C = 0.0001553 (opt.); VMC variance (Ha^2) in the same row: 0.00000274",
+          "method_as_published": "SJ-DMC [Gaussian exponent C = 0.0001553 (opt.); VMC variance (Ha^2) in the same row: 0.00000274] (arXiv:2201.08743)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076957(2)",
+            "note": "Table II, SJ, C=0.0001553 (opt.), column DMC energy; sources/2201.08743.txt line 308; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJ, C = 0.0001553, column DMC energy",
+              "reported_as": "\u22120.0076957(2)",
+              "conversion": "-0.0076957 x 64 = -0.4925248 (stored -0.4925248); sigma 2e-7 x 64 = 0.0000128 (stored 0.0000128)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000274 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#49"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4914304,
+          "sigma": 1.28e-05,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "method_detail": "Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000252",
+          "method_as_published": "SJB-VMC [Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000252] (arXiv:2201.08743)",
+          "family": "backflow / Pfaffian",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076786(2)",
+            "note": "Table II, SJB, C=0.00011 [Eq. (7)], column VMC energy; sources/2201.08743.txt line 309; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJB, C = 0.00011, column VMC energy",
+              "reported_as": "\u22120.0076786(2)",
+              "conversion": "-0.0076786 x 64 = -0.4914304 (stored -0.4914304); sigma 2e-7 x 64 = 0.0000128 (stored 0.0000128)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000252 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#50"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.49255616,
+          "sigma": 5.76e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000252",
+          "method_as_published": "SJB-DMC [Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000252] (arXiv:2201.08743)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00769619(9)",
+            "note": "Table II, SJB, C=0.00011 [Eq. (7)], column DMC energy; sources/2201.08743.txt line 309; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJB, C = 0.00011, column DMC energy",
+              "reported_as": "\u22120.00769619(9)",
+              "conversion": "-0.00769619 x 64 = -0.49255616 (stored -0.49255616); sigma 9e-8 x 64 = 0.00000576 (stored 0.00000576)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000252 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#51"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4915392,
+          "sigma": 1.28e-05,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "method_detail": "Gaussian exponent C = 0.0001503 (opt.); VMC variance (Ha^2) in the same row: 0.00000201",
+          "method_as_published": "SJB-VMC [Gaussian exponent C = 0.0001503 (opt.); VMC variance (Ha^2) in the same row: 0.00000201] (arXiv:2201.08743)",
+          "family": "backflow / Pfaffian",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076803(2)",
+            "note": "Table II, SJB, C=0.0001503 (opt.), column VMC energy; sources/2201.08743.txt line 310; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJB, C = 0.0001503, column VMC energy",
+              "reported_as": "\u22120.0076803(2)",
+              "conversion": "-0.0076803 x 64 = -0.4915392 (stored -0.4915392); sigma 2e-7 x 64 = 0.0000128 (stored 0.0000128)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000201 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#52"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.492544,
+          "sigma": 6.4e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": null,
+          "method_detail": "Gaussian exponent C = 0.0001503 (opt.); VMC variance (Ha^2) in the same row: 0.00000201",
+          "method_as_published": "SJB-DMC [Gaussian exponent C = 0.0001503 (opt.); VMC variance (Ha^2) in the same row: 0.00000201] (arXiv:2201.08743)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 105, 245135, arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-19",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-19",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076960(1)",
+            "note": "Table II, SJB, C=0.0001503 (opt.), column DMC energy; sources/2201.08743.txt line 310; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-10-19",
+              "scope": "value",
+              "method": "arXiv:2201.08743 text (sources/2201.08743.txt); Phys. Rev. B 105, 245135 not read, arXiv only",
+              "location": "Table II (txt lines 303-310; ferromagnetic Wigner crystal, rs = 100, N = 64), row SJB, C = 0.0001503, column DMC energy",
+              "reported_as": "\u22120.0076960(1)",
+              "conversion": "-0.007696 x 64 = -0.492544 (stored -0.492544); sigma 1e-7 x 64 = 0.0000064 (stored 0.0000064)",
+              "note": "Ha per electron; Ewald interaction stated, Madelung term inside the printed energies (Fig. 15 caption subtracts it); no HF energy printed, so the convention rests on that statement. Gaussian-orbital bcc crystal in a bcc-shaped cell (27 = 3^3, 64 = 4^3 primitive cells); twist not stated for Tables I-II (\u0393 inferred). Table II also prints the VMC variance 0.00000201 Ha^2 for this wave function; not stored, and the paper does not say whether it is Var(E_L) of the total or per electron.",
+              "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#53"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.490976,
+          "sigma": 1.28e-05,
+          "energy_variance": 3.32e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076715(2)",
+            "note": "SM Table IX, N = 64, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_VMC, column rs = 100 (layout text line 291)",
+              "reported_as": "\u22120.0076715(2) Ha/el.",
+              "conversion": "-0.0076715 x 64 = -0.4909760; sigma 2E-7 x 64 = 0.0000128",
+              "note": "ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00000332(4) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); same instance carries main-text Table II SJ [Eq. (7)] VMC -0.0076719(3), a different printed number for what is likely the same trial state (DMC -0.00769616(8) is identical in both tables, so the SM DMC cell was rightly not loaded twice); not a duplicate row; own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#40 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+      "official_path": "data/HEG3D/bcc_64_P_64_0_100.json",
+      "listed": [
+        {
+          "energy": -0.4910016,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.92e-05
+        },
+        {
+          "energy": -0.49255424,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 5.12e-06
+        },
+        {
+          "energy": -0.4911168,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.28e-05
+        },
+        {
+          "energy": -0.4925248,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 1.28e-05
+        },
+        {
+          "energy": -0.4914304,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.28e-05
+        },
+        {
+          "energy": -0.49255616,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 5.76e-06
+        },
+        {
+          "energy": -0.4915392,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.28e-05
+        },
+        {
+          "energy": -0.492544,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 6.4e-06
+        },
+        {
+          "energy": -0.490976,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.28e-05
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_32_32_100",
+      "rows": [
+        {
+          "energy": -0.49096256,
+          "sigma": 5.12e-06,
+          "energy_variance": 3.84e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00767129(8)",
+            "note": "SM Table X, N = 64, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_VMC, column rs = 100 (layout text line 314)",
+              "reported_as": "\u22120.00767129(8) Ha/el.",
+              "conversion": "-0.00767129 x 64 = -0.49096256; sigma 8E-8 x 64 = 0.00000512",
+              "note": "antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00000384(1) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#32 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4926336,
+          "sigma": 6.4e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_published": "DMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0076974(1)",
+            "note": "SM Table X, N = 64, row E_DMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 316; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_DMC, column rs = 100 (layout text line 316)",
+              "reported_as": "\u22120.0076974(1) Ha/el.",
+              "conversion": "-0.0076974 x 64 = -0.4926336; sigma 1E-7 x 64 = 0.0000064",
+              "note": "record row; antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#33 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+      "official_path": "data/HEG3D/bcc_64_P_32_32_100.json",
+      "listed": [
+        {
+          "energy": -0.49096256,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 5.12e-06
+        },
+        {
+          "energy": -0.4926336,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 6.4e-06
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_64_0_125",
+      "rows": [
+        {
+          "energy": -0.39955776,
+          "sigma": 1.92e-06,
+          "energy_variance": 1.575e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.00624309(3)",
+            "note": "SM Table IX, N = 64, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_VMC, column rs = 125 (layout text line 291)",
+              "reported_as": "\u22120.00624309(3) Ha/el.",
+              "conversion": "-0.00624309 x 64 = -0.39955776; sigma 3E-8 x 64 = 0.00000192",
+              "note": "ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.000001575(4) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#41 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4005888,
+          "sigma": 6.4e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "ferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_p
