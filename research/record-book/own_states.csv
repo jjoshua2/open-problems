@@ -4,3 +4,6 @@ Hubbard/rectangular-6x32_192_P_84_8,conditioned backflow,-0.754454,"entry #178"
 Hubbard/square_256_P_112_8,conditioned backflow,-0.7545,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, training average"
 Hubbard/rectangular-6x16_96_P_42_8,"conditioned backflow, response",-0.759349,log/2026-12-23-N-04-CLAUDE.md
 Hubbard/rectangular-6x32_192_P_84_8,"conditioned backflow, response",-0.75868,"claims/X-hubbard-response-6x32.md, own sampling"
+Hubbard/square_144_P_60_10,conditioned backflow,-0.75983,log/2026-12-24-X-hubbard-12x12-sixth-holes-CLAUDE.md
+Hubbard/square_144_P_60_15,conditioned backflow,-0.66382,log/2026-12-24-X-hubbard-12x12-sixth-holes-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,conditioned backflow,-0.7395,"claims/X-hubbard-wide-cells.md, about"
