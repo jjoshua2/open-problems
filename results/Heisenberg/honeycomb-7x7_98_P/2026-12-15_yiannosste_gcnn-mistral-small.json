@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/Heisenberg/honeycomb-7x7_98_P/2026-12-15_yiannosste_gcnn-mistral-small",
+ "instance_id": "Heisenberg/honeycomb-7x7_98_P",
+ "system": "GCNN with sign-rule prefactor (QMBL agent driven by Mistral Small 3.1)",
+ "team": "yiannosste",
+ "ai_involvement": "ai",
+ "ai_model": "Mistral Small 3.1 (mistral-small-2503)",
+ "harness": "own loop (agent/slm/loop.py in the code repository), built with Claude Code",
+ "energy_per_site": -0.54578966,
+ "sigma_per_site": 0.0000077,
+ "remeasured": {
+  "energy_per_site": -0.5458008025440233,
+  "sigma_per_site": 0.000007459850097987395,
+  "agreement_sigmas": 1.039
+ },
+ "measured": "2026-12-21",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "target_at_measurement": {
+  "energy_per_site": -0.5421,
+  "sigma_per_site": 0.00039999999999999996,
+  "method": "VMC",
+  "reference": "Fu, Zhang, Zhang, Ling, Xu & Ji, Lattice Convolutional Networks for Learning Ground States of Quantum Many-Body Systems, Proc. 2024 SIAM Int. Conf. on Data Mining (SDM), pp. 490-498 (2024), arXiv:2206.07370"
+ },
+ "gap_at_measurement": -0.006806235011990274,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 189405633,
+   "energy_per_site": -0.5458137925496542,
+   "sigma_per_site": 0.000011415313523728274,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2343.5806994560407,
+   "state_hash": "96b7b7dbfc60637a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 431290235,
+   "energy_per_site": -0.545791120179202,
+   "sigma_per_site": 0.000009855391827320596,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2331.100815198035,
+   "state_hash": "96b7b7dbfc60637a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared with other runs",
+  "gpu_hours": 2.1,
+  "cpu_core_hours": null,
+  "notes": "300 SR steps in 0.8 h and 3 verifier measurements in 1.4 h on a shared GPU. The model ran on Azure AI Foundry (pay per token): 1,541,486 input and 22,759 output tokens in 130 agent steps."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/Yiannosste/qmbl-agent/tree/944cd87c6af899f4941252df7a5d299613e4b821",
+  "checkpoint": "https://github.com/Yiannosste/qmbl-agent/raw/944cd87c6af899f4941252df7a5d299613e4b821/checkpoints/Heisenberg__honeycomb-7x7_98_P__mistral-hc7.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Heisenberg_honeycomb-7x7_98_P_2026-12-15_yiannosste_gcnn-mistral-small.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/23"
+ }
+}
