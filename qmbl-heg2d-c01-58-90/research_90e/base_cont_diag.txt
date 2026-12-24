@@ -286,3 +286,141 @@ slope blocks 55-65 max 0.503 +- 0.072
 slope blocks 60-65 mean 0.157 +- 0.034
 slope blocks 60-65 median 0.158 +- 0.044
 slope blocks 60-65 max 0.333 +- 0.192
+Thu Dec 24 00:05:36 EST 2026
+w90_base_cont blocks 75
+block  60 mean   37.835 median   37.923 min    18.95 max   52.88
+block  61 mean   38.046 median   38.403 min    19.44 max   53.82
+block  62 mean   38.079 median   38.619 min    19.86 max   53.47
+block  63 mean   38.583 median   38.734 min    21.48 max   55.07
+block  64 mean   38.503 median   38.578 min    22.75 max   55.37
+block  65 mean   38.558 median   38.901 min    24.08 max   53.97
+block  66 mean   38.791 median   39.333 min    25.19 max   54.26
+block  67 mean   39.098 median   40.148 min    25.87 max   53.13
+block  68 mean   39.306 median   39.349 min    27.11 max   53.69
+block  69 mean   40.043 median   39.164 min    25.16 max   54.06
+block  70 mean   40.133 median   39.560 min    27.10 max   53.54
+block  71 mean   40.379 median   39.944 min    29.38 max   53.58
+block  72 mean   40.564 median   40.953 min    30.41 max   52.05
+block  73 mean   40.646 median   40.660 min    31.60 max   51.14
+block  74 mean   40.727 median   41.271 min    30.85 max   52.32
+block  75 mean   40.846 median   41.186 min    29.39 max   51.16
+fit blocks 56-75 mean slope 0.2208 +- 0.0072
+fit blocks 56-75 median slope 0.2080 +- 0.0151
+fit blocks 56-75 min slope 0.8339 +- 0.0427
+fit blocks 66-75 mean slope 0.2328 +- 0.0247
+fit blocks 66-75 median slope 0.2233 +- 0.0521
+fit blocks 66-75 min slope 0.6856 +- 0.1437
+fit blocks 71-75 mean slope 0.1096 +- 0.0105
+fit blocks 71-75 median slope 0.2801 +- 0.1097
+fit blocks 71-75 min slope 0.0467 +- 0.3496
+Spearman chain order blocks 70 vs 75: 0.882
+Spearman chain order blocks 65 vs 75: 0.812
+== w90_base_cont blocks 75 chains 32
+block  1 mean    -3.95 median   -0.74 min   -130.2 n<-10  9 n<-50  2 lag_idx [3, 5, 10, 13, 19, 20, 23, 27, 31]
+block  2 mean    -2.62 median    0.18 min   -127.3 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  3 mean    -0.93 median    2.07 min   -124.9 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  4 mean     0.46 median    3.71 min   -115.1 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  5 mean     2.44 median    5.60 min   -109.6 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  6 mean     3.75 median    8.87 min   -107.7 n<-10  5 n<-50  1 lag_idx [3, 13, 20, 23, 27]
+block  7 mean     5.01 median    9.84 min    -99.3 n<-10  5 n<-50  1 lag_idx [3, 13, 20, 23, 27]
+block  8 mean     5.94 median    8.86 min    -89.0 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block  9 mean     7.46 median   10.23 min    -86.5 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block 10 mean     8.52 median   12.58 min    -85.4 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block 11 mean     9.43 median   13.91 min    -81.8 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block 12 mean    10.58 median   14.22 min    -83.3 n<-10  3 n<-50  1 lag_idx [3, 20, 27]
+block 13 mean    11.85 median   14.74 min    -77.9 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 14 mean    13.27 median   17.32 min    -73.9 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 15 mean    14.85 median   19.69 min    -71.0 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 16 mean    15.74 median   20.01 min    -67.9 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 17 mean    16.43 median   20.25 min    -66.2 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 18 mean    17.25 median   20.56 min    -62.8 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 19 mean    18.33 median   21.09 min    -56.5 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 20 mean    19.25 median   22.94 min    -54.4 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 21 mean    20.08 median   24.21 min    -53.2 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 22 mean    20.66 median   24.22 min    -47.9 n<-10  2 n<-50  0 lag_idx [20, 27]
+block 23 mean    21.68 median   26.12 min    -43.4 n<-10  1 n<-50  0 lag_idx [27]
+block 24 mean    22.57 median   27.64 min    -42.0 n<-10  1 n<-50  0 lag_idx [27]
+block 25 mean    23.06 median   27.24 min    -42.9 n<-10  1 n<-50  0 lag_idx [27]
+block 26 mean    23.75 median   28.21 min    -39.2 n<-10  1 n<-50  0 lag_idx [27]
+block 27 mean    24.59 median   28.03 min    -33.3 n<-10  1 n<-50  0 lag_idx [27]
+block 28 mean    25.65 median   28.45 min    -29.9 n<-10  1 n<-50  0 lag_idx [27]
+block 29 mean    26.49 median   28.16 min    -25.0 n<-10  1 n<-50  0 lag_idx [27]
+block 30 mean    27.24 median   29.43 min    -26.0 n<-10  1 n<-50  0 lag_idx [27]
+block 31 mean    28.24 median   29.91 min    -21.7 n<-10  1 n<-50  0 lag_idx [27]
+block 32 mean    28.62 median   31.18 min    -20.1 n<-10  1 n<-50  0 lag_idx [27]
+block 33 mean    29.47 median   31.83 min    -19.5 n<-10  1 n<-50  0 lag_idx [27]
+block 34 mean    29.85 median   31.89 min    -18.9 n<-10  1 n<-50  0 lag_idx [27]
+block 35 mean    30.08 median   32.09 min    -15.2 n<-10  1 n<-50  0 lag_idx [27]
+block 36 mean    30.36 median   31.83 min    -14.1 n<-10  1 n<-50  0 lag_idx [27]
+block 37 mean    30.76 median   32.41 min    -14.1 n<-10  1 n<-50  0 lag_idx [27]
+block 38 mean    31.35 median   32.37 min     -9.8 n<-10  0 n<-50  0 lag_idx []
+block 39 mean    31.66 median   32.43 min     -7.9 n<-10  0 n<-50  0 lag_idx []
+block 40 mean    32.31 median   33.36 min     -5.4 n<-10  0 n<-50  0 lag_idx []
+block 41 mean    32.69 median   33.39 min     -5.3 n<-10  0 n<-50  0 lag_idx []
+block 42 mean    32.90 median   32.93 min     -1.3 n<-10  0 n<-50  0 lag_idx []
+block 43 mean    33.54 median   33.19 min      0.2 n<-10  0 n<-50  0 lag_idx []
+block 44 mean    33.81 median   33.45 min      2.7 n<-10  0 n<-50  0 lag_idx []
+block 45 mean    33.96 median   33.41 min      3.5 n<-10  0 n<-50  0 lag_idx []
+block 46 mean    34.47 median   33.95 min      3.7 n<-10  0 n<-50  0 lag_idx []
+block 47 mean    34.82 median   35.22 min      7.6 n<-10  0 n<-50  0 lag_idx []
+block 48 mean    34.91 median   34.95 min     10.3 n<-10  0 n<-50  0 lag_idx []
+block 49 mean    34.88 median   35.12 min      8.9 n<-10  0 n<-50  0 lag_idx []
+block 50 mean    35.37 median   34.95 min      7.5 n<-10  0 n<-50  0 lag_idx []
+block 51 mean    35.61 median   35.30 min      7.9 n<-10  0 n<-50  0 lag_idx []
+block 52 mean    35.99 median   35.95 min      9.3 n<-10  0 n<-50  0 lag_idx []
+block 53 mean    36.08 median   36.08 min     11.9 n<-10  0 n<-50  0 lag_idx []
+block 54 mean    36.45 median   35.84 min     12.5 n<-10  0 n<-50  0 lag_idx []
+block 55 mean    36.83 median   36.90 min     13.5 n<-10  0 n<-50  0 lag_idx []
+block 56 mean    36.75 median   37.05 min     14.7 n<-10  0 n<-50  0 lag_idx []
+block 57 mean    37.14 median   37.96 min     17.1 n<-10  0 n<-50  0 lag_idx []
+block 58 mean    37.23 median   36.96 min     18.5 n<-10  0 n<-50  0 lag_idx []
+block 59 mean    37.68 median   37.75 min     19.7 n<-10  0 n<-50  0 lag_idx []
+block 60 mean    37.84 median   37.92 min     19.0 n<-10  0 n<-50  0 lag_idx []
+block 61 mean    38.05 median   38.40 min     19.4 n<-10  0 n<-50  0 lag_idx []
+block 62 mean    38.08 median   38.62 min     19.9 n<-10  0 n<-50  0 lag_idx []
+block 63 mean    38.58 median   38.73 min     21.5 n<-10  0 n<-50  0 lag_idx []
+block 64 mean    38.50 median   38.58 min     22.8 n<-10  0 n<-50  0 lag_idx []
+block 65 mean    38.56 median   38.90 min     24.1 n<-10  0 n<-50  0 lag_idx []
+block 66 mean    38.79 median   39.33 min     25.2 n<-10  0 n<-50  0 lag_idx []
+block 67 mean    39.10 median   40.15 min     25.9 n<-10  0 n<-50  0 lag_idx []
+block 68 mean    39.31 median   39.35 min     27.1 n<-10  0 n<-50  0 lag_idx []
+block 69 mean    40.04 median   39.16 min     25.2 n<-10  0 n<-50  0 lag_idx []
+block 70 mean    40.13 median   39.56 min     27.1 n<-10  0 n<-50  0 lag_idx []
+block 71 mean    40.38 median   39.94 min     29.4 n<-10  0 n<-50  0 lag_idx []
+block 72 mean    40.56 median   40.95 min     30.4 n<-10  0 n<-50  0 lag_idx []
+block 73 mean    40.65 median   40.66 min     31.6 n<-10  0 n<-50  0 lag_idx []
+block 74 mean    40.73 median   41.27 min     30.9 n<-10  0 n<-50  0 lag_idx []
+block 75 mean    40.85 median   41.19 min     29.4 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 40.85
+w90_base_cont blocks 55 - 75 split R-hat log|psi| all chains: 3.8448
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.8448 excluded []
+w90_base_cont blocks 60 - 75 split R-hat log|psi| all chains: 4.2506
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 4.2506 excluded []
+w90_base_cont blocks 65 - 75 split R-hat log|psi| all chains: 4.5629
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 4.5629 excluded []
+== w90_base_cont blocks 75
+3 [20.074, 37.916, 0.0, 0.0, 2.688, 0.037] mean log|psi| -0.93
+6 [19.19, 38.226, 0.0, 0.0, 2.438, 0.035] mean log|psi| 3.75
+9 [18.433, 38.512, 0.0, 0.0, 2.938, 0.032] mean log|psi| 7.46
+12 [18.94, 38.68, 0.0, 0.0, 2.969, 0.03] mean log|psi| 10.58
+15 [19.628, 38.633, 0.0, 0.0, 2.562, 0.029] mean log|psi| 14.85
+18 [20.246, 38.845, 0.0, 0.0, 2.188, 0.028] mean log|psi| 17.25
+21 [20.192, 38.954, 0.0, 0.062, 1.688, 0.026] mean log|psi| 20.08
+24 [21.518, 39.293, 0.0, 0.0, 1.906, 0.024] mean log|psi| 22.57
+27 [20.227, 39.615, 0.0, 0.0, 2.125, 0.023] mean log|psi| 24.59
+30 [20.774, 39.638, 0.0, 0.062, 1.844, 0.021] mean log|psi| 27.24
+33 [20.42, 39.83, 0.0, 0.0, 1.594, 0.02] mean log|psi| 29.47
+36 [20.374, 39.736, 0.0, 0.062, 1.562, 0.017] mean log|psi| 30.36
+39 [20.861, 39.888, 0.0, 0.0, 1.875, 0.017] mean log|psi| 31.66
+42 [21.433, 39.996, 0.0, 0.0, 1.781, 0.016] mean log|psi| 32.90
+45 [20.739, 39.925, 0.0, 0.0, 1.562, 0.015] mean log|psi| 33.96
+48 [21.149, 39.876, 0.0, 0.0, 1.312, 0.015] mean log|psi| 34.91
+51 [21.565, 40.454, 0.0, 0.0, 1.438, 0.015] mean log|psi| 35.61
+54 [21.088, 40.27, 0.0, 0.0, 1.688, 0.015] mean log|psi| 36.45
+57 [21.73, 39.973, 0.0, 0.0, 1.406, 0.014] mean log|psi| 37.14
+60 [22.555, 40.449, 0.0, 0.0, 1.469, 0.013] mean log|psi| 37.84
+63 [22.379, 40.429, 0.0, 0.0, 1.312, 0.013] mean log|psi| 38.58
+66 [22.326, 40.325, 0.0, 0.0, 1.312, 0.013] mean log|psi| 38.79
+69 [24.93, 40.414, 0.0, 0.0, 0.75, 0.013] mean log|psi| 40.04
+72 [23.199, 40.754, 0.0, 0.0, 1.062, 0.013] mean log|psi| 40.56
+75 [22.792, 40.488, 0.0, 0.0, 1.344, 0.012] mean log|psi| 40.85
