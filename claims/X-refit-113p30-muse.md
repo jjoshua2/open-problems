@@ -2,7 +2,7 @@
 item: X-refit-113p30-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: released
 claimed: 2026-12-24T11:50Z
 branch: muse-refit-113p30-20261224
 ---
