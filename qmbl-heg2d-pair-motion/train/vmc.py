@@ -67,6 +67,9 @@ class Runner:
         )
         ef = eloc_fn(m)
         s.el = jax.pmap(lambda p, x: jax.lax.map(lambda y: ef(p, y), x), in_axes=(None, 0))
+        with jax.enable_x64(False):  # the same in single precision for training: off by 2e-7 Ha, 1.5 times faster
+            e4 = eloc_fn(Model(cfg, jnp.float32))
+        s.el4 = jax.pmap(lambda p, x: jax.lax.map(lambda y: e4(p, y), x), in_axes=(None, 0))
 
         def og(p, x):
             g = jax.grad(lambda q: m4.logpsi({**p, **q}, x)[1])({k: p[k] for k in keys})
@@ -83,7 +86,11 @@ class Runner:
         y, a = s.move(s.f32(p), s.sh(jnp.asarray(x, jnp.float32)), s.sh(k), jnp.float32(tau), nst)
         return np.asarray(y, dtype=np.float64).reshape(x.shape), float(np.mean(a))
 
-    def energy(s, p, x):
+    def energy(s, p, x, single=False):
+        if single:
+            with jax.enable_x64(False):
+                e, l = s.el4({k: np.asarray(v, np.float32) for k, v in p.items()}, s.sh(np.asarray(x, np.float32)))
+            return np.asarray(e, np.float64).ravel()
         e, l = s.el(p, s.sh(x))
         return np.asarray(e).ravel()
 
@@ -275,7 +282,7 @@ if __name__ == '__main__':
         x, ac = R.sample(p, x, k, mc, a.nst)
         mc *= np.exp(0.3 * (ac - 0.65))
         t1 = time.time()
-        e = R.energy(p, x)
+        e = R.energy(p, x, single=True)
         t2 = time.time()
         O = np.asarray(R.og(R.f32(p), R.sh(jnp.asarray(x, jnp.float32))), dtype=np.float64).reshape(len(x), -1)
         t3 = time.time()

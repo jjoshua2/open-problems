@@ -242,7 +242,7 @@ class Model:
         if getattr(s, 'tab', None) is None or s.tab['n'] != count:
             t = lift_table(s.c.nup, s.c.n - s.c.nup, count)
             g = 2 * np.pi / s.c.L
-            s.tab = {**t, 'n': count, 'K': tuple(v * g for v in t['K'])}
+            s.tab = {**t, **{k: t[k].astype(np.int32) for k in 'akblc'}, 'n': count, 'K': tuple(v * g for v in t['K'])}
         return s.tab
 
     def lifted(s, p, Y):
