@@ -30,11 +30,11 @@ Claude (AI), 2026-12-24. Branch `claude/project-thread-36o0v6`. Energies in uHa 
 The pair-amplitude state is the one of `research/gas-pair-amplitude` (branch claude/project-thread-lvyxf2). It goes into the entries, on new branches `submit-heg3d-sc14-<rs>-pair-amplitude-20261224`.
 Full verifier runs in default mode qualify for all six: rs 3 -74300.4 ± 10.3, rs 4 -82836.0 ± 7.6, rs 6 -74597.8 ± 6.0, rs 7 -69045.9 ± 5.2, rs 8 -63902.7 ± 4.2, rs 9 -59307.1 ± 3.7. Rs 3, 4, 6 and 8 carry a warning on the energy tails. The branches are pushed and wait for upstream PRs that replace 237 to 242.
 
-54 electrons at rs 4 with lifts: -82369.6 ± 4.9 (listed -82132.8), two seeds.
+54 electrons with lifts, two runs each: rs 3 -75096 ± 7 (listed -74800.4), rs 4 -82369.7 ± 4.9 (listed -82132.8). Total spin at rs 15: <S^2> = 0.20 ± 0.14.
 
 **What did not work.** Lifts into higher waves (66 classes instead of 39) gained only about 5 at rs 4. The pair-amplitude training as given ran off at rs 4; half steps and a ridge of .1 cured it.
 The one-step forecast for further terms (at most 15 at rs 4) was too low: the other state found 33.
 
 At 54 electrons the pair-amplitude state ran off with 16,000 samples per step; the lifts state trains steadily there.
 
-**Next.** Lifts at 54 electrons, rs 3 and 7.5, then verifier runs and entries for the four 54-electron cells.
+**Next.** The measurement at 54 electrons, rs 7.5, then verifier runs and entries for the four 54-electron cells.
