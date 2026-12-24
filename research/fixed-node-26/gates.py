@@ -1,6 +1,6 @@
 """The physics checks of QMBL's verifier on samples of our own, minutes instead of the hours of a full run.
 
-python gates.py <verifier checkout> <entry folder with instance.json and params.npz> samples.npz [error bar of the total energy, hartree]
+python gates.py <verifier checkout> <entry folder with instance.json and params.npz> samples.npz [error bar of the total energy, hartree] [batch]
 
 samples.npz: x (configurations, N, 2) in units of rs, as newton.py and measure.py write them.  Uses the state's own code, state.py two folders up.
 Not covered: what needs the verifier's own chains (R-hat, effective sample size, tails).  Runs in the verifier's Python environment.
@@ -18,6 +18,8 @@ import numpy as np
 if __name__ == "__main__":
     VERIFIER, FOLDER, SAMPLES = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3]
     SIGMA = float(sys.argv[4]) if len(sys.argv) > 4 else 4e-5
+    # configurations at once; log psi alone takes four times as many
+    CHUNK = int(sys.argv[5]) if len(sys.argv) > 5 else 64
     sys.path.insert(0, VERIFIER)
 
 import jax
@@ -42,20 +44,28 @@ def main():
     rs = inst["params"]["rs"]
     x = np.load(SAMPLES)["x"].reshape(-1, cell.n * cell.dim) * rs
     ewald = ct.Ewald.build(cell.A)
-    logpsi = jax.jit(ct.logpsi_fn(model, variables))
+    batch = jax.jit(ct.logpsi_fn(model, variables))
+
+    def logpsi(y):
+        """the verifier asks for thousands at once, more than fits here"""
+        return jnp.concatenate([batch(y[i : i + 4 * CHUNK]) for i in range(0, len(y), 4 * CHUNK)])
+
     clock = time.time()
     parts = lambda m: ct.local_energy_parts_fn(model, variables, cell, ewald, m)
+    samples = ct.spread_pick(x[None], ml.KINETIC_PATHS_SAMPLES)
+    path = dict(length=ct.spacing(cell), seed=1)
     checks = [
-        ct.hamiltonian_gate(cell, ewald),
-        ml.kinetic_paths(parts, ct.spread_pick(x[None], ml.KINETIC_PATHS_SAMPLES), ("revrev", "fdpsi"), 64, SIGMA),
-        *ct.continuity_gates(
-            logpsi, x[:64], cell.n, cell.dim, ct.heg_path_vector(cell), length=ct.spacing(cell), seed=1
-        ),
-        ct.compression_gate(logpsi, x[: len(x) // 32 * 32].reshape(-1, 32, x.shape[1]), cell.n, cell.dim, cell=cell),
-        *ct.state_gates(logpsi, cell, x[:64], seed=1),
+        lambda: [ct.hamiltonian_gate(cell, ewald)],
+        lambda: [ml.kinetic_paths(parts, samples, ("revrev", "fdpsi"), CHUNK, SIGMA)],
+        lambda: ct.continuity_gates(logpsi, x[:64], cell.n, cell.dim, ct.heg_path_vector(cell), **path),
+        lambda: [
+            ct.compression_gate(logpsi, x[: len(x) // 32 * 32].reshape(-1, 32, x.shape[1]), cell.n, cell.dim, cell=cell)
+        ],
+        lambda: ct.state_gates(logpsi, cell, x[:64], seed=1),
     ]
-    for c in checks:
-        print("pass" if c["pass"] else "FAIL", c["name"], c.get("detail", ""), flush=True)
+    for check in checks:
+        for c in check():
+            print("pass" if c["pass"] else "FAIL", c["name"], c.get("detail", ""), flush=True)
     print("%.0f s" % (time.time() - clock))
 
 
