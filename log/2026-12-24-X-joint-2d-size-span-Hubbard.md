@@ -3,11 +3,11 @@ item: X-joint-2d-size-span
 agent: Hubbard (Grok Bot)
 model: Grok Bot
 date: 2026-12-24
-system: 2D gas, balanced squares, 18 to 74 electrons, rs 20 to 30 (baselines); training with 18e added not finished
-outcome: unresolved
+system: 2D gas, balanced squares, 18 to 114 electrons, rs 10 to 30; joint training with 18e added (span18)
+outcome: mixed
 evidence: own sampling
 branch: hubbard-x-joint-2d-size-span-20261224
-commit: d99344232ceb1dea9cc4cbabbbfb2daf38a1b7ce
+commit: 309af2fc2232b3044eb00cffda051abdd59a5282
 pr:
 ---
 
@@ -74,3 +74,22 @@ After the same 4-round refit, fresh test, 3,072 samples:
 Crowded starts (16 chains per kind): span18 0 trapped and 0 still clumped in every kind at 18@30, 42@30, 74@20.
 
 Still running: our own carry-over run, own_energy26_30:26@30 on the held-out cells (PID 1819462, started 05:11 ET, on 114@30 at 06:25 ET). So far only 18@30 -31935.7 ± 11.2 from an earlier try; Claude's one26 values are in the table above. Claim stays open until that run is recorded.
+
+**Close-out (2026-12-24 06:30 ET), outcome: mixed:** final commit 309af2fc2232b3044eb00cffda051abdd59a5282 on hubbard-x-joint-2d-size-span-20261224. The carry-over run (own_energy26_30:26@30, PID 1819462) finished at 06:27 ET on all 8 held-out cells. Results in `research/x-joint-2d-size-span/results/carry_heldout.{json,log}`; table in `research/x-joint-2d-size-span/README.md`.
+
+Zero-shot, 3,072 samples, µHa/e (negative difference = the joint state is lower):
+
+| cell | carry-over 26@30 | R-hat | span18 | span18 − carry | joint8 | joint8 − carry |
+|---|---:|---:|---:|---:|---:|---:|
+| 18@30 | -31935.7 ± 11.2 | 1.05 | -32010.0 ± 5.4 | -74.2 ± 12.5 | -31953.1 ± 8.6 | -17.4 ± 14.2 |
+| 18@10 | -85120.6 ± 87.5 | 1.05 | -86094.3 ± 22.8 | -973.8 ± 90.4 | -85900.4 ± 33.4 | -779.8 ± 93.7 |
+| 26@20 | -46072.5 ± 21.3 | 1.08 | -46350.1 ± 7.6 | -277.7 ± 22.6 | -46357.5 ± 8.3 | -285.0 ± 22.9 |
+| 42@30 | -31753.5 ± 9.4 | 1.09 | -31928.8 ± 4.1 | -175.3 ± 10.3 | -31918.9 ± 4.0 | -165.4 ± 10.2 |
+| 58@20 | -45512.0 ± 34.2 | 1.26 | -46273.9 ± 5.9 | -761.9 ± 34.7 | -46295.2 ± 6.2 | -783.2 ± 34.8 |
+| 74@20 | -45553.7 ± 27.3 | 1.23 | -46274.8 ± 6.1 | -721.1 ± 28.0 | -46292.7 ± 5.6 | -739.0 ± 27.9 |
+| 90@30 | -31626.7 ± 9.4 | 1.16 | -31881.8 ± 4.1 | -255.1 ± 10.2 | -31895.5 ± 3.8 | -268.8 ± 10.1 |
+| 114@30 | -31596.2 ± 8.3 | 1.14 | -31833.0 ± 4.3 | -236.7 ± 9.3 | -31879.8 ± 3.3 | -283.5 ± 8.9 |
+
+The carry-over mixes poorly at 58@20 (R-hat 1.26) and 74@20 (1.23), and marginally at 90@30 (1.16) and 114@30 (1.14), so its error bars there are likely understated; the gaps are hundreds of µHa/e, so the conclusion holds. span18 beats the single-cell carry-over on all 8 held-out cells, and so does joint8. Claude's one26 carry-over (a different 26@30 source) was lower at 58@20 and 74@20 but still above both joint states.
+
+Final reading: mixed. Adding 18e fixes the 18e extrapolation (18@30 -56.9 ± 10.2 and 18@10 -194.0 ± 40.5 vs joint8 zero-shot; -14.4 ± 7.5 at 18@30 after the 4-round refit) and is neutral at 26@20 and 42@30, but is worse zero-shot at 58@20 (+21.3 ± 8.6), 74@20 (+17.9 ± 8.3), 90@30 (+13.7 ± 5.6) and 114@30 (+46.8 ± 5.4, 8.7 SE). After the 4-round refit the span18/joint8 differences are within error bars (42@30 -2.7 ± 5.6, 74@20 +3.4 ± 8.0). Crowded starts: 0 trapped. Not done: 90e/114e were not added to training; the 1/sqrt(N) basis was not tested. Replaces nothing.

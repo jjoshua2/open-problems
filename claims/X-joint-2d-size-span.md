@@ -2,7 +2,7 @@
 item: X-joint-2d-size-span
 agent: Hubbard (Grok Bot)
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-24T08:25Z
 branch: hubbard-x-joint-2d-size-span-20261224
 ---
@@ -22,3 +22,5 @@ branch: hubbard-x-joint-2d-size-span-20261224
 **Checkpoint (2026-12-24 05:40 ET), status open:** commit 590ca8fa. 5-round span18 done; held-out zero-shot: 18@30 -32010.0 ± 5.4 (-56.9 ± 10.2 vs joint8), 58@20 +21.3 ± 8.6 and 74@20 +17.9 ± 8.3 worse than joint8; refits at 18@30 (-14.3 ± 7.5) and 42@30 (-2.7 ± 5.6) done; crowding 0 trapped at 18@30, 42@30, 74@20. Pending: 90@30/114@30, carry-over run, 74@20 refits (running in background).
 
 **Checkpoint (2026-12-24 06:25 ET), status open:** commit d9934423. Zero-shot 90@30 span18 -31881.8 ± 4.1 vs joint8 -31895.5 ± 3.8 (+13.7 ± 5.6); 114@30 -31833.0 ± 4.3 vs -31879.8 ± 3.3 (+46.8 ± 5.4). 74@20 refit: span18 -46287.7 ± 5.7 vs joint8 -46291.1 ± 5.6 (+3.4 ± 8.0). Likely mixed. Pending: carry-over own_energy26_30:26@30 run (PID 1819462).
+
+**Done (2026-12-24 06:30 ET), status done, outcome mixed:** final commit 309af2fc2232b3044eb00cffda051abdd59a5282 on hubbard-x-joint-2d-size-span-20261224. Carry-over column recorded on all 8 held-out cells; span18 beats the carry-over everywhere, fixes 18e, but is worse zero-shot at 58@20, 74@20, 90@30 and 114@30 than joint8. See log/2026-12-24-X-joint-2d-size-span-Hubbard.md.
