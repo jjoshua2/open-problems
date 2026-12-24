@@ -20,7 +20,23 @@ pr: https://github.com/jjoshua2/open-problems/pull/3 (fork, draft)
 | rs 20 | | -46423 ± 1 | **-46445.4 ± 0.6** (full runs) | -46428.2 ± 1.6 | -46346.0 ± 9.0 |
 | rs 30 | | | **-32006.4 ± 0.3** (full runs, with waves of the spin density) | -31997.3 ± 0.4 | -31982.3 ± 0.7 |
 
-**Overtaken the same day by better training of the same form** (X-soft-spin-waves): 26 electrons rs 10 -85735.7 ± 0.8, rs 20 -46455.2 ± 0.3, rs 30 -32015.1 ± 0.2 (own sampling, full runs under way) and 42 electrons rs 30 **-31993.7 ± 0.2** (two full runs; best open entry -31923.5 ± 5.0). Entry branches on the fork: `submit-heg2d-42-P-21-21-30-pair-motion-20261224`; the three 26-electron branches get the new states.
+**Overtaken the same day by better training of the same form** (X-soft-spin-waves). Two full runs each with the official sampler:
+
+| cell | energy | best open entry of another form |
+| --- | --- | --- |
+| 26 electrons, rs 10 | **-85737.8 ± 1.2** | -85510.7 ± 18.4 (#45) |
+| 26 electrons, rs 20 | **-46454.9 ± 0.5** | -46346.0 ± 9.0 (#41) |
+| 26 electrons, rs 30 | **-32015.0 ± 0.3** | -31982.3 ± 0.7 (#236) |
+| 42 electrons, rs 30 | **-31993.7 ± 0.2** | -31923.5 ± 5.0 (#43) |
+
+Entry branches on the fork: `submit-heg2d-26-P-13-13-{10,20,30}-pair-motion-20261224` and `submit-heg2d-42-P-21-21-30-pair-motion-20261224`.
+
+**All lifts as one rule (commit 434cf4f7, option `--law 1`).** A list of 200 classes holds 97% of the lifts' weight at 26 electrons, 94% at 42, 70% at 58 and 17% at 114. The rule c = sum g_mj exp(-b_m D - s_j q^2) / (pi N) with 12 numbers holds all of them at any size, and costs 4 to 9% of an evaluation: for each b_m the sum splits into products of the two spins' density waves as they were a time b_m ago. The 42-electron state at rs 30 carried to larger cells, no training:
+
+| cell, rs 30 | list alone | with the rule | best open entry |
+| --- | --- | --- | --- |
+| 58 electrons | -31964.9 ± 0.8 | -31966.6 ± 0.7 | -31846.4 |
+| 114 electrons | -31945.6 ± 0.7 | -31953.3 ± 0.7 | -31893.8 ± 0.4 |
 
 - **First sum: two neighbours of opposite spin move together along the line between them.** T_ab(r) d_a D_up(i) d_b D_down(j), plus the same with both derivatives on one electron (S). It is the second order in a pair's relative motion; backflow is the first. On shared samples it lowers the energy at rs 10 by 33.6 ± 5.0. The first-order estimate with everything else held was only 9 ± 1.5: the other numbers rearrange around the new term.
 - **Second sum: pairs lifted from just below to just above the Fermi surface,** k, l -> K, L with K + L = k + l, one number for each class. A search over all 1,472 such lifts at rs 10 showed one class at 18 standard errors, k^2 = 2, l^2 = 4 -> K^2 = L^2 = 5. The expansion behind the first sum fails there, because the energy of the lift is small.
@@ -33,7 +49,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/3 (fork, draft)
 **Tried on top, little or nothing gained:**
 - first sum for equal spins, its third order, pairs in one determinant, exchange of places (0 to 2 each at first order);
 - lifts of equal spins (trained to 0.000 ± 0.003);
-- half of the squared lifts with all exchanges, two collisions at once: 2 ± 1.4 at first order. Should matter more in larger cells, because the sum over pairs loses about spread^2 / (1 + spread^2) of its gain, and the spread (0.42 here) grows with size;
+- half of the squared lifts with all exchanges, two collisions at once: 2 ± 1.4 at 26 electrons, rs 10, before the better training. After it 0.1 ± 0.1 at 26 electrons and 0.2 ± 0.1 at 42 electrons, rs 30, counting that the other numbers take their share. For independent pairs the plain sum would lose spread^2 / (1 + spread^2) of its gain, 17% at 42 electrons (spread 0.45), or several uHa. The trained state does not lose that: its other numbers hold most of it already;
 - an exponential-like function of the bracket: 17 to 24 higher. It counts the same lift twice, which exchange forbids;
 - orbitals that respond to the density of the other spin: 96 higher.
 
@@ -46,6 +62,6 @@ pr: https://github.com/jjoshua2/open-problems/pull/3 (fork, draft)
 - Ordinary stochastic reconfiguration moves the lifts by 2% of the way per step. Give them a damped Newton step with the lift energy as curvature (`--newton 0.3`), and no momentum.
 - The sizes of T and S quoted in the first version of this log were not divided by the mean of the bracket (about 0.5 at rs 10). So the agreement with simulated later positions holds for the shape, not for the size.
 
-**For others:** the terms cost little in the Laplacian and nothing much in the official sampler. `train/cell.py` takes a trained state of any cell through carry, training, checks and both full runs. States: `/mnt/project-files/heg2d-pair-motion/`. Cells: 26 and 42 electrons here; 58, 74 and 90 with thread "Map electron gas phases and spins"; 26 electrons at rs 1 with thread "Improve dense 2D electron gas records"; 114 free.
+**For others:** the terms cost little in the Laplacian and nothing much in the official sampler. `train/cell.py` takes a trained state of any cell through carry, training, checks and both full runs. States: `/mnt/project-files/heg2d-pair-motion/`. Cells: 26 and 42 electrons here; 58, 74 and 90 with thread "Map electron gas phases and spins"; 26 electrons at rs 1 with thread "Improve dense 2D electron gas records"; 114 electrons with X-pair-motion-114.
 
-**Next:** 42 electrons at rs 5 to 50, 26 electrons at rs 50 and 5, and cells with all spins alike (X-iterated-backflow-polarized), where 21 electrons at rs 20 stand at -46507 ± 1 in training against our open -46491.1 ± 0.7.
+**Next:** 42 electrons at rs 20, 10, 50 and 5 (training), 114 electrons (X-pair-motion-114), and cells with all spins alike (X-iterated-backflow-polarized), where 21 electrons at rs 20 stand at -46507.7 ± 0.3 from two full runs against our open -46492.2 ± 3.9.
