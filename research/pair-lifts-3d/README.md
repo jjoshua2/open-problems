@@ -30,7 +30,7 @@ moving together and lifts. At rs 9 both states give the same energy, at rs 4 the
 At 54 electrons our targets for the exact energy (thread "Discover formulas across all records", a fit, not a bound) are -75156, -82451, -65561 and -40422 at rs 3, 4, 7.5 and 15. The lifts
 state is still 69, 85, 72 and 58 above them.
 
-Full runs of the official verifier (65,536 samples, default settings) at 54 electrons: rs 3 -75088.2 ± 8.2 (pass, qualified), rs 4 -82367.3 ± 5.7 (pass, qualified), rs 15 -40360.7 ± 1.5 (qualified, warning on thermalisation).
+Full runs of the official verifier (65,536 samples, default settings) at 54 electrons: rs 3 -75088.2 ± 8.2 (pass, qualified), rs 4 -82367.3 ± 5.7 (pass, qualified), rs 7.5 -65490.0 ± 2.8 (pass, qualified), rs 15 -40360.7 ± 1.5 (qualified, warning on thermalisation).
 
 ## What we learned
 
