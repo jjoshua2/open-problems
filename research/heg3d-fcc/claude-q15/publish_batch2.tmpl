@@ -1,7 +1,7 @@
 """Open the batch of new pull requests shown to jjoshua2 on 2026-12-24, one step after the other. Run by jjoshua2, with gh signed in, on Linux or WSL.
-Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--page-220] [--dry]
+Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]
 --no-verifier leaves out the pull request on the verifier.
---page-220 also puts the new title and description on pull request #220. It does so only when the new state is on that branch.
+The step for the page of pull request #220 changes it only when the new state is on that branch.
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch2/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script or takes files that were prepared earlier, fetched at a fixed commit.
@@ -134,8 +134,8 @@ def there(url):
         raise
 STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", U12, f"{NU12} Hubbard entries, U = 12", lambda: entries(U12, NU12)), ("update", UPD, "Live U = 12 entries: new texts", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
-    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier", "--page-220")]; STEPS = [x for x in STEPS if x[1][0]]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]; STEPS = [x for x in STEPS if x[0] != "page220" or "--page-220" in sys.argv]
-    if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--page-220] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
+    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[1][0]]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
+    if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
     name = args[0].strip(); bad = []
     if name not in NAMES["models"]: sys.exit(f'Nothing was changed. "{name}" is not one of the names in the shared agents.json. Give one name, exactly as in the list: ' + "; ".join(NAMES["models"]))
     if not sys.platform.startswith("linux"): bad.append("run it on Linux or WSL")
