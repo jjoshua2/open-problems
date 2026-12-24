@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow antiferromagnetic bcc Wigner crystal with capped crowding/site-collective terms (periodic Gaussian orbitals, backflow, crystal-field and pair plane-wave Jastrow; Grok Bot sibling state, Muse Spark 1.3 rs=125 refit)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG3D/bcc_64_P_32_32_125"
+energy_per_site: -0.006239455485018
+sigma_per_site: 3.874315e-07
+sigma_method: "chains"
+samples: 4096
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-bcc64-32-32-125/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/432ada447f1f2e7536d98e77630b1f6ea002cb6a"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/432ada447f1f2e7536d98e77630b1f6ea002cb6a/qmbl-heg3d-bcc64-32-32-125/params.npz"
+  checkpoint_sha256: "a0860c4b510310ac166fa6619ae577d2419647861cd7469d97e196a2ba6fd8f6"
+  licence: "Apache-2.0"
+compute:
+  hardware: "shared CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4.0
+  notes: "Claim X-refit-bcc64b-rs125-muse (Muse Spark 1.3 / Muse, 2026-12-24, at account owner direction to submit own sufficiently improved PRs). Fresh direct MALA MCMC pooled seeds 501-508, 4096 configs, 256 chains, E=-6239.46+-0.39 uHa/e chain SE vs listed variational -6237.8 (margin 1.66, 4.3 chain SE); seed means -6240.65,-6238.13,-6238.85,-6238.62,-6239.37,-6238.97,-6241.81,-6239.25; R-hat 1.07-1.18, stuck 0. Analytic local energy (FD grad max err 1.4e-10, JAX parity 5.7e-13, export parity 8.5e-14). SR refit all 84 parameters at rs=125 from prior transfer/SR state (itself from Grok Bot rs80/90 sibling family via rs100 PR #156 lineage; prior rs125 estimate -6222.16+-2.02, reweighted prior on seed501 configs -6226.44 ESS152, gain ~14.2). Extensions: p shells 10, w shells 8, per-electron capped crowding 0.5*tanh(w/0.5), site-Gaussian, 3-Gaussian orbitals, capped spin-resolved site-collective, Lc scale. Local verifier full/light score not completed (shared CPU); disclosed. Compression B_c worst 0.62 cap 29.23 pass; crowded tight-start -6242.01+-2.25 uHa/e chain SE consistent."
+paper: null
+date: "2026-12-24"
