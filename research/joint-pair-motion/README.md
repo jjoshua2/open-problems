@@ -2,9 +2,9 @@
 
 Prepared by an AI system (Claude), not checked by a person. Research only: own sampling, no official verifier run, no leaderboard entry. Energies are microhartree per electron, errors one standard error.
 
-The form is that of `../../qmbl-heg2d-pair-motion`: three stages of backflow with small networks, times correlated motion of opposite-spin pairs, about 3,300 numbers per cell. Here one shared set of 7,020 numbers gives the state of any balanced closed-shell square between rs 9 and 34 (`data/joint.npz`).
+The form is that of `../../qmbl-heg2d-pair-motion`: three stages of backflow with small networks, times correlated motion of opposite-spin pairs, about 3,300 numbers per cell. Here one shared set of 7,020 numbers gives the state of any balanced closed-shell square between rs 9 and 34. Use `data/joint90.npz`, trained with a 90-electron cell too; `data/joint.npz` is the one before.
 
-**Answer.** Joint training teaches the dependence on density, and one state replaces many: with no training on a cell it matches the states trained for that cell alone in five of six cells with 26 and 42 electrons at rs 10, 20 and 30, and misses 8 ± 4 in the sixth (26 electrons, rs 10). It teaches little about size. Beyond the trained sizes the gain over a state carried from one 42-electron cell is 7 ± 2 (74 electrons, rs 20), 4 ± 2 (114, rs 20) and 0 ± 1 (74, rs 30), and the joint state still misses 9 (rs 30) and about 18 (rs 20) at 74 electrons. After seven minutes of training on the cell itself (74 electrons, rs 20) both starts end level.
+**Answer.** Joint training works, for density and for size. It needs a large cell in the training. With 26, 42, 58 and 90 electrons, 74 electrons, which it never saw, come out within 3.2 ± 1.1 (rs 20) and 1.8 ± 0.5 (rs 30) of states trained on those cells, and 114 electrons, larger than every trained size, 18 ± 2 below the state carried from one 42-electron cell. The first training, on 26 to 58 electrons, learned the density but gained only 0 to 7 at 74 and 114 electrons.
 
 ## How
 
@@ -12,9 +12,25 @@ A cell's numbers are linear in the shared ones, `theta(N, rs) = B sum_b phi_b Q_
 
 `joint.py` takes Newton steps with the measured curvature of the energy (`../../qmbl-heg2d-pair-motion/train/newton.py`), force and curvature averaged over the cells in the shared numbers, weights (rs/30)^1.5 / N. Training: 26 electrons twice, 42 twice and 58 once per step, each moving through its density range. 110 steps with size terms, then 60 without, about 1.3 hours on 4 cores.
 
-## Results, no training on the cell itself
+## With 90 electrons in the training
 
-"Carried" is the trained state of 42 electrons at rs 30, moved by the same rules. "Alone" is the state trained for that cell by other threads, mostly from official runs; 74 electrons at rs 30 is from the last training steps and 74 at rs 20 from the short training below.
+60 more steps from `data/joint.npz` with 26, 42, 58 and 90 electrons once per step, density sweeping from rs 9 to 34 (42 minutes on 4 cores). No training on the cell itself. The tests and what counts as success were pushed before the run (claim X-joint-pair-motion-sizes): met.
+
+| Electrons, rs | Before (26 to 58) | With 90 | Change | Alone |
+|---|---:|---:|---:|---:|
+| 74, 20 (size not trained) | -46366.2 ± 1.0 | -46381.4 ± 0.8 | -15.2 ± 1.3 | -46384.6 ± 0.7 (24 steps only) |
+| 74, 30 (size not trained) | -31962.6 ± 0.5 | -31969.4 ± 0.4 | -6.8 ± 0.6 | -31971.2 ± 0.2 |
+| 114, 20 (size not trained) | -46343.0 ± 1.1 | -46357.4 ± 0.9 | -14.4 ± 1.4 | none yet |
+| 26, 20 | -46454.6 ± 1.1 | -46452.6 ± 1.2 | 2.0 ± 1.6 | -46454.9 ± 0.5 |
+| 42, 20 | -46432.0 ± 0.8 | -46432.3 ± 0.8 | -0.3 ± 1.1 | -46432.6 ± 0.3 |
+| 58, 10 | -85579.3 ± 2.2 | -85573.7 ± 2.6 | 5.6 ± 3.4 | none yet |
+| 58, 30 | -31971.9 ± 0.4 | -31972.1 ± 0.4 | -0.2 ± 0.6 | -31973.7 ± 0.2 |
+
+It is the large cell, not the extra steps: the 60 steps before, without it, did not lower 74 electrons at rs 20. What was missing is spread over the whole state. Moving any one group of numbers of the old state to its trained value at 74 electrons, rs 20 recovers only part of the 17: pair functions 10, backflow with its networks 14, waves 5.
+
+## Results of the first training (26 to 58 electrons), no training on the cell itself
+
+"Carried" is the trained state of 42 electrons at rs 30, moved by the same rules. "Alone" is the state trained for that cell by other threads, mostly from official runs; 74 electrons at rs 20 is from the short training below.
 
 | Electrons, rs | Joint | Carried | Joint minus carried | Alone | Open entry |
 |---|---:|---:|---:|---:|---:|
@@ -27,7 +43,7 @@ A cell's numbers are linear in the shared ones, `theta(N, rs) = B sum_b phi_b Q_
 | 58, 10 | -85579.3 ± 2.2 | -85351.0 ± 8.8 | -228.3 ± 9.1 | none yet | -85253.8 |
 | 58, 30 | -31971.9 ± 0.4 | -31965.1 ± 0.6 | -6.8 ± 0.7 | -31973.7 ± 0.2 | -31842.2 |
 | 74, 20 | -46366.2 ± 1.0 | -46358.9 ± 1.4 | -7.2 ± 1.7 | -46384.6 ± 0.7 (24 steps only) | -46294.6 |
-| 74, 30 | -31962.6 ± 0.5 | -31962.9 ± 0.6 | 0.4 ± 0.8 | -31971.6 ± 0.1 | -31907.4 |
+| 74, 30 | -31962.6 ± 0.5 | -31962.9 ± 0.6 | 0.4 ± 0.8 | -31971.2 ± 0.2 | -31907.4 |
 | 114, 20 | -46343.0 ± 1.1 | -46339.1 ± 1.5 | -3.9 ± 1.9 | none yet |  |
 
 Sizes 74 and 114 were never trained on. 26, 42 and 58 were, at densities that move through the whole range, so those rows test the density dependence only.
@@ -50,6 +66,6 @@ Sizes 74 and 114 were never trained on. 26, 42 and 58 were, at densities that mo
 
 ## Use
 
-    FROM=out python energy.py data/joint.npz energies.json 8192 58@15
+    FROM=out python energy.py data/joint90.npz energies.json 8192 58@15
 
 prints the energy and writes `out/58@15.npz`, which `train/newton.py` starts from. `data/carried.npz` is the start without joint training.
