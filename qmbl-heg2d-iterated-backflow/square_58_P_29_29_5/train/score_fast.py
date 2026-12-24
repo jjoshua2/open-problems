@@ -40,10 +40,28 @@ def patched(model,variables,cell,ew,method='fwdlap'):
     g.host=True;return g
 CT.local_energy_parts_fn=patched
 jit0=jax.jit
-def jit(f,*a,**k): return f if getattr(f,'host',False) else jit0(f,*a,**k)
+NB=[None]
+def jit(f,*a,**k):
+    if getattr(f,'host',False): return f
+    g=jit0(f,*a,**k)
+    if getattr(f,'__name__','')!='run': return g
+    n=[0];ck=cache+'/burn_ck.npz';st=[dict(np.load(ck)) if os.path.exists(ck) else None];accs=list(st[0]['accs']) if st[0] else []
+    def run(key,x,la,step,m):            # same moves; results saved so that a killed run resumes
+        i=n[0];n[0]+=1
+        if i<NB[0]:
+            if st[0] is not None and i<int(st[0]['i']):
+                return (jnp.asarray(st[0]['x']),jnp.asarray(st[0]['la']),jnp.asarray(accs[i])) 
+            x,la,a=g(key,x,la,step,m);accs.append(np.asarray(a))
+            if i%60==59 or i==NB[0]-1:
+                np.savez(ck+'.tmp.npz',i=i+1,x=np.asarray(x),la=np.asarray(la),accs=np.array(accs));os.replace(ck+'.tmp.npz',ck);print(f'burn {i+1}/{NB[0]} t {time.time()-T0:.0f}',flush=True)
+            return x,la,a
+        fn=f'{cache}/smp_{i:05d}.npz'
+        if os.path.exists(fn): d=np.load(fn);return jnp.asarray(d['x']),jnp.asarray(d['la']),None
+        x,la,a=g(key,x,la,step,m);np.savez(fn+'.tmp.npz',x=np.asarray(x),la=np.asarray(la));os.replace(fn+'.tmp.npz',fn);return x,la,a
+    return run
 col=CT.collect
 def collect(*a,**k):
-    inside[0]=True;jax.jit=jit;k['chunk']=512
+    inside[0]=True;jax.jit=jit;k['chunk']=512;NB[0]=int(np.ceil(k['n_burn']/50))
     try: return col(*a,**k)
     finally: inside[0]=False;jax.jit=jit0
 CT.collect=collect
