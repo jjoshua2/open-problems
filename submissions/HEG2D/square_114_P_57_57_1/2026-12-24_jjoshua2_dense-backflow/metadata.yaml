@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow for the dense gas (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG2D/square_114_P_57_57_1"
+energy_per_site: -0.20861027
+sigma_per_site: 0.00002218
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/955b1d7fbe04c30795128dcf6477fb9db6b83420/research/dense-2d-gas"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/955b1d7fbe04c30795128dcf6477fb9db6b83420/research/dense-2d-gas/params/final-114b1.npz"
+  checkpoint_sha256: "9c9611615fdf5c78034280c96f1b11863e7dcd7e830e08437081a4fa211c54b8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: null
+  notes: "Core-hours of the fits were not logged."
+paper: null
+date: "2026-12-24"
