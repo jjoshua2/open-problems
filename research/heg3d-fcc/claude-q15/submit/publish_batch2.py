@@ -12,7 +12,7 @@ HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
 J1 = "3bea13e0b69dd07a8aa55798503695fed2b2f588"; JE = ["8x8-0.2", "10x10-0.2", "10x10-0.3", "10x10-0.4", "10x10-0.5"]
 P220 = ("submit-hubbard-8x48-176-propagator-backflow-20261223", "submissions/Hubbard/rectangular-8x48_384_P_176_8/2026-12-23_jjoshua2_propagator-backflow-in-plane-stripe/metadata.yaml")
 H48 = ("submit-hubbard-6x48-two-body-response-20261224", "submissions/Hubbard/rectangular-6x48_288_P_126_8/2026-12-24_jjoshua2_propagator-two-body-response/metadata.yaml")
-MINE = "7097df91734700f89caf71f2887df30e622de1e3"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
+MINE = "0b61d651490392c0b4ced9bd6266e0304f2e4931"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
 NU12 = 13; NUPD = 7
 V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
 VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
