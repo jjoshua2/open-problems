@@ -1,3 +1,4 @@
+Refit update (Muse): fresh direct -46247.34+-4.67 uHa/e, 1280 samples, R-hat 1.0049; compression 20 maps pass; no full verifier score.
 Entrant measurement: -46093.45 +/- 16.17 microHa/electron (base state, direct sampling, ESS 1.0, 24 chains x 80)
 Arm reweighting (not claimed): flat -46162.76 +/- 42.07 ESS 0.016 peak 0.159; gaussian_fx -46162.99 +/- 48.77 ESS 0.012; rec_fix -46138.12 +/- 33.39 ESS 0.036.
 Listed classic Tanatar-Ceperley -45825, Kwon-Ceperley-Martin -45805 microHa/electron; no patunz/modern row; base margin ~268 below listed.
