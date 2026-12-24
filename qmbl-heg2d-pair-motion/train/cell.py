@@ -1,5 +1,5 @@
 """One cell from a trained state of another cell, all steps in order; a step that is done is skipped, so a stopped run resumes.
-python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 60] [--until train|starts|score]
+python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 60] [--until train|starts|score] [--pair none]
 
 carry   SOURCE (a training file or params.npz of any size and density) becomes a start for this cell
 train   stochastic reconfiguration (vmc.py), 2,048 walkers
@@ -14,6 +14,7 @@ for a, t in (('n', int), ('nup', int), ('rs', float), ('source', str), ('folder'
     ap.add_argument(a, type=t)
 ap.add_argument('--iters', type=int, default=60)
 ap.add_argument('--until', default='score')
+ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
 ap.add_argument('--seeds', default='101,202')
 a = ap.parse_args()
 os.makedirs(a.folder, exist_ok=True)
@@ -40,6 +41,9 @@ rs = f'{a.rs:g}'
 cfg = '{"layers":3,"K":10,"npw":6,"rs":%s,"nup":%d,"ndn":%d}' % (rs, a.nup, a.n - a.nup)
 step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1')
 walk = 2.2 * (26 / a.n) ** 0.89
+burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
+sr = '--useavg 0 --nw 2048 --floor .2 --tmax 1e9 --dtau .7 --decay 30 --mu 0 --lam 2e-2 --lam0 .1 --clip .2'.split()
+pair = [] if a.pair == 'none' else ['--pair', a.pair]
 step(
     'train',
     'train.done',
@@ -49,34 +53,14 @@ step(
     cfg,
     '--init',
     F('start.npz'),
-    '--useavg',
-    '0',
-    '--pair',
-    'f0,f2,e0,e2',
-    '--nw',
-    '2048',
+    *pair,
+    *sr,
     '--iters',
     str(a.iters),
     '--burn',
-    '400',
-    '--floor',
-    '.2',
-    '--tmax',
-    '1e9',
-    '--dtau',
-    '.7',
-    '--decay',
-    '30',
+    burn,
     '--mc',
     '%.3f' % walk,
-    '--mu',
-    '0',
-    '--lam',
-    '2e-2',
-    '--lam0',
-    '.1',
-    '--clip',
-    '.2',
 )
 step('export', 'export.done', 'export.py', F('train.npz'), F('params.npz'), 'average', NDEV='1')
 if a.until == 'train':

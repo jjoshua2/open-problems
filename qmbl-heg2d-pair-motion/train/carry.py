@@ -90,9 +90,24 @@ for l in range(c1.layers):
     if l == 0:  # Y' = eta r, Y(k) = radial - (pi/2) pwb
         Y = lambda f: -np.cumsum((f * r)[::-1])[::-1] * dr
         q['pwb'] = between(p['pwb'], 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
-for k in ('f0', 'f2', 'e0', 'e2', 'ex'):
-    if k in p:
-        q[k] = fit(B1 @ p[k], inside, p[k])  # the pair terms next to the determinants keep their size
+own_pair = [k for k in ('f0', 'f2', 'e0', 'e2') if k in p]
+for k in own_pair:
+    q[k] = fit(B1 @ p[k], inside, p[k])  # the pair terms next to the determinants keep their size
+if own_pair:
+    # The state is 1 + sum over pairs. Only the sum's changes relative to 1 + its mean matter, and the mean grows with the number of pairs,
+    # so the weights are scaled to keep these relative changes per pair as they were.
+    m1 = Model(c1)
+    pj = {k: jnp.asarray(v) for k, v in p.items()}
+    off = {**pj, **{k: 0 * pj[k] for k in own_pair}}
+    both = jax.jit(jax.vmap(lambda x: (m1.logpsi(pj, x), m1.logpsi(off, x))))
+    (s1, a1), (s2, a2) = both(jnp.asarray(s['x'][:512]))
+    m = float(np.median(np.asarray(s1 * s2 * jnp.exp(a1 - a2)))) - 1
+    per = lambda c: c.nup * (c.n - c.nup) / c.n  # up-down pairs within a given distance
+    m2 = m * per(c2) / per(c1)
+    scale = 1 / (1 + m) / (1 - m2 / (1 + m))
+    for k in own_pair:
+        q[k] = q[k] * scale
+    print('sum over pairs: mean %.3f in the source, %.3f expected here before scaling; weights scaled by %.3f' % (m, m2, scale))
 print('pw', p['pw'].round(2), '->', q['pw'].round(2))
 print('pwb', p['pwb'].round(3), '->', q['pwb'].round(3))
 print(
@@ -101,5 +116,7 @@ print(
     'before',
     {k: float(abs(p[k]).max().round(1)) for k in q if abs(p[k]).max() > 4},
 )
-x = start_walkers(c2, 4096, 1)
+same = 'x' in s and (c1.n, c1.nup) == (c2.n, c2.nup)
+x = np.asarray(s['x']) * (c2.L * c2.rs / (c1.L * c1.rs)) if same else start_walkers(c2, 4096, 1)  # the same cell at another density: its walkers, stretched
 np.savez(out, cfg=json.dumps(kw2), x=x, **{'p_' + k: v for k, v in q.items()})
+print('walkers', 'stretched from the source' if same else 'on a jittered grid')
