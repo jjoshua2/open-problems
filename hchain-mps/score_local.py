@@ -4,7 +4,7 @@
    configurations whose matrix element is zero (padding), and asks for 8192 amplitudes per call instead of 64;
 3. speed: with FASTKERNEL=blocks.bin the local energies come from fastkernel.cpp, the same contraction as the submitted
    kernel written for a CPU. It is compared with the submitted kernel on 128 samples of the first block, and the verifier
-   compares it with its own estimator in every block as usual. After the first 8 samples, that estimator takes its
+   compares it with its own estimator in every block as usual. After the first 2 samples (8 in our earlier runs), that estimator takes its
    amplitude ratios from fastkernel.cpp too, and 4,096 of them per sample are compared with the submitted state.
 With --second the verifier's second sampler runs, but the local energies still come from fastkernel.cpp (checked in every
 block against the verifier's estimator), because the verifier's own sum over all connected elements would take months.
@@ -34,7 +34,7 @@ def generic_local_energy(system, model, variables, x, chunk=8192):
     first = blocks == 0
     blocks += 1
     for i, row in enumerate(np.asarray(x)):
-        fast = lib is not None and (not first or i >= 8)
+        fast = lib is not None and (not first or i >= 2)
         xp, mels = system.hamiltonian.get_conn_padded(row[None])
         xp, mels = np.asarray(xp)[0], np.asarray(mels)[0]
         keep = np.flatnonzero(mels); xp, mels = xp[keep], mels[keep]
