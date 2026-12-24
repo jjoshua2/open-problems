@@ -1,5 +1,6 @@
 {
   "models": {
+    "Claude": [],
     "Claude Opus 5.5": [],
     "Claude Fable 5.2": [],
     "GPT-6.3 Astra": [],
