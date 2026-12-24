@@ -37,8 +37,15 @@ def training_file(f, cell, v, x, mc):
 
 
 def shared_file(f):
+    """the law and its numbers; NU=0 drops the size dependence of a file that has it"""
     z = np.load(f)
-    return Law(z["bracket"]), z["Q"]
+    law, Q = Law(z["bracket"]), z["Q"]
+    if len(Q) > law.size:
+        wide = Law(z["bracket"], sizes=True)
+        if os.environ.get("NU") != "0":
+            return wide, Q
+        Q = Q[wide.phi < 3]
+    return law, Q
 
 
 if __name__ == "__main__":

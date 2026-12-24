@@ -108,19 +108,21 @@ class Model_:
 
     def __init__(s, law):
         n = law.size
-        s.law, s.F, s.W, s.S, s.D = law, np.zeros(n), 0.0, np.zeros((n, n), np.float32), np.zeros((n, n), np.float32)
+        s.law, s.F, s.W, s.var, s.S, s.D = law, np.zeros(n), 0.0, np.zeros(n), np.zeros((n, n), np.float32), np.zeros((n, n), np.float32)
 
     def add(s, cells, mu):
-        """one batch of every cell; returns nothing, the cells keep their energies"""
+        """one batch of every cell"""
         own = s.law.own
         F = 0
         for A in (s.S, s.D):
             A *= np.float32(MEMORY)
+        s.var *= MEMORY
         scale = (1 - MEMORY) / sum(c.weight for c in cells)
         for c in cells:
             f, S, D = c.batch()
             a, w = c.cell.phi.astype(np.float32), np.float32(scale * c.weight)
             F = F + c.weight * a * f[own]
+            s.var += w * a * a * S.diagonal()[own]
             for A, G in ((s.S, S * np.float32(esc(c.c))), (s.D, D + np.float32(SOFT * c.unit) * S)):
                 G = G[own][:, own]
                 G *= w * a
@@ -132,18 +134,18 @@ class Model_:
 
     def solve(s, shift):
         n = len(s.F)
-        d = np.sqrt(np.diag(s.D).astype(float) / s.W)
-        d = np.sqrt(d**2 + (0.02 * np.median(d[d > 0])) ** 2) + 1e-30
+        d = np.sqrt(s.var / s.W + FLOOR**2)  # numbers whose derivative varies little move less
         M = (s.D + np.float32(shift) * s.S) / np.float32(s.W)
         M /= d.astype(np.float32)[:, None]
         M /= d.astype(np.float32)
-        M[np.diag_indices(n)] += np.float32(DAMP)
+        damp = np.float32(DAMP * np.median(np.diag(M)))
+        M[np.diag_indices(n)] += damp
         while True:
             try:
                 L = sl.cho_factor(M, lower=True, check_finite=False)
                 break
             except sl.LinAlgError:  # directions no sample has seen, lost in single precision
-                M[np.diag_indices(n)] += np.float32(DAMP)
+                M[np.diag_indices(n)] += damp
                 print("   curvature lifted", flush=True)
         q = sl.cho_solve(L, (s.F / d).astype(np.float32)) / d
         return q, float(s.F @ q)
@@ -152,10 +154,11 @@ class Model_:
 if __name__ == "__main__":
     f0, out, steps = sys.argv[1], sys.argv[2], int(sys.argv[3])
     T0 = time.time()
-    z = np.load(out if os.path.exists(out) else f0)
-    law, Q = Law(z["bracket"]), z["Q"]
-    it0, avg, navg = (int(z["it"]), z["avg"], int(z["navg"])) if "it" in z.files else (0, Q, 0)
-    if "last" in z.files and it0:
+    more = os.path.exists(out)
+    z = np.load(out if more else f0)
+    law, Q = shared_file(out if more else f0)
+    it0, avg, navg = (int(z["it"]), z["avg"], int(z["navg"])) if more else (0, Q, 0)
+    if more:
         Q = z["last"]
     cells = []
     for i, a in enumerate(sys.argv[4:]):
@@ -170,7 +173,7 @@ if __name__ == "__main__":
         for s in cells:
             s.set(s.density(it0 - 7 + i), Q)
     print("first force and curvature [%.0f s]" % (time.time() - T0), flush=True)
-    hist = z["hist"].tolist() if "hist" in z.files else []
+    hist = z["hist"].tolist() if more else []
     past, clip, share = [], CLIP, SHARE
     calm = lambda s: s.sd / s.N * (s.rs / 30) ** 1.6  # noqa: E731  spread of the energy, about the same at every density
 

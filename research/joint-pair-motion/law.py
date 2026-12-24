@@ -4,10 +4,10 @@ A cell's numbers are linear in the shared ones: theta(N, rs) = B_c (sum_b phi_b(
 - the shared numbers are those of one large cell (REF).  Radial functions keep their shape in units of rs, and their weights are fitted to the cut of the cell at hand;
 - what enters the exponent goes like sqrt(rs), the contact term is exact;
 - waves are functions of |k| rs, given at knots.  Waves carry what the shorter cut takes from the radial functions, in the pair function and in the backflow;
-- lifts are a smooth function of lift energy and transfer, over the area;
+- lifts are the 12 numbers of state.law, the same at every size;
 - the sum over pairs is counted from its mean, so that its weights mean the same at every size (`Law.bracket`).
-What is not known is phi: 1, s, s^2, v with s = log(rs / 30), v = 42 / N - 1 for the pair functions, waves and all outputs of the networks, and 1, s for the inner
-weights of the networks, which see only the neighbours of an electron."""
+What is not known is phi: 1, s, s^2 with s = log(rs / 30) for the pair functions, waves and all outputs of the networks, and 1, s for the inner weights of the networks.
+Law(bracket, sizes=True) adds v = 42 / N - 1 to the first group.  It fits the trained sizes and spoils larger ones, so it is off."""
 
 import os
 import sys
@@ -15,14 +15,14 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.environ.get("PAIR_MOTION", os.path.join(HERE, "../../qmbl-heg2d-pair-motion/train")))
 from vmc import *  # noqa: E402  (numpy, jax, model, engine)
+from state import LAW_B, LAW_S  # noqa: E402
 import scipy.sparse as sp  # noqa: E402
 from scipy.special import j0  # noqa: E402
 
 REF, RS0, N0, LAYERS, K, NPW = 58, 30.0, 42, 3, 10, 6
 KNOTS = np.array([0.46, 0.55, 0.7, 0.9, 1.15, 1.5, 2.1])  # |k| rs; the longest trained wave (58 electrons) sets the value for all longer ones
-LIFT = [(a, b) for a in (0.2, 0.4, 0.8, 1.6) for b in (0.0, 0.5, 2.0)]  # exp(-a D - b q^2)
 WAVES = ("pw", "pwb", "sw", "swb")
-PAIRS = ("f0", "f2", "e0", "e2", "cl")
+PAIRS = ("f0", "f2", "e0", "e2", "cl", "cq")
 INNER = tuple("ws wv wt P Q Pt Qt X1 X2 X3 W b".split())
 R = np.linspace(0.01, 9.6, 1500)
 DR = R[1] - R[0]
@@ -62,20 +62,6 @@ def hats(k, power):
     return np.stack([np.interp(k, KNOTS, e, right=0.0) for e in np.eye(len(KNOTS))], 1) / k[:, None] ** power
 
 
-def lift_basis(c):
-    count = 200
-    while True:
-        try:
-            t = lift_table(c.nup, c.n - c.nup, count)
-            break
-        except AssertionError:
-            count -= 10
-    u = (2 * np.pi / c.L) ** 2
-    count = int((t["lab"][:, 0] * u <= 7.8).sum())
-    D, q2 = (lift_table(c.nup, c.n - c.nup, count)["lab"][:, i] * u for i in (0, 1))
-    return np.stack([np.exp(-a * D - b * q2) for a, b in LIFT], 1)
-
-
 class Fit:
     """weights of cell c that give the radial function of cell c1 (train/carry.py: fit)"""
 
@@ -87,11 +73,11 @@ class Fit:
 
 
 class Law:
-    def __init__(s, bracket):
-        """bracket: mean of the sum over pairs per electron in physical weights (the sum over 1 + its mean)"""
+    def __init__(s, bracket, sizes=False):
+        """bracket: mean of the sum over pairs per electron in physical weights (the sum over 1 + its mean).  sizes: with v"""
         s.bracket = float(bracket)
         s.ref = make_cfg(**config(REF, RS0))
-        p = init_params(s.ref, pair="f0,f2,e0,e2", lifts=len(LIFT), spinwaves=True)
+        p = init_params(s.ref, pair="f0,f2,e0,e2", law_=True, spinwaves=True)
         s.shape = {k: np.shape(v) for k, v in p.items()}
         for k in WAVES:
             s.shape[k] = (len(KNOTS),)
@@ -106,6 +92,8 @@ class Law:
         for k in s.keys:
             inner[s.where[k]] = k.rstrip("012") in INNER and k not in ("u1", "u2", "f0", "e0", "f2", "e2")
         s.own, s.phi = np.concatenate([np.arange(o), np.arange(o), np.where(~inner)[0], np.where(~inner)[0]]), np.repeat([0, 1, 2, 3], [o, o, (~inner).sum(), (~inner).sum()])
+        if not sizes:
+            s.own, s.phi = s.own[s.phi < 3], s.phi[s.phi < 3]
         s.size = len(s.own)
 
     def functions(s, N, rs):
@@ -122,7 +110,6 @@ class Law:
         kap = 1 / (1 - s.bracket * N)
         k2 = shell(c)
         FT = transform(k2)
-        lift = lift_basis(c)
         rows, const = {}, {}  # cell parameter -> list of (shared parameter, matrix)
         for k in s.keys:
             z = k.rstrip("012") if k not in ("u1", "u2", "f0", "f2", "e0", "e2", "X10", "X11", "X12", "X20", "X21", "X22", "X30", "X31", "X32") else k
@@ -140,8 +127,8 @@ class Law:
                 rows[k] = [(k, g * np.eye(s.shape[k][0]))]
             elif k in ("f0", "f2", "e0", "e2"):
                 rows[k] = [(k, kap * fit[0].R)]
-            elif k == "cl":
-                rows[k] = [(k, kap * lift / (np.pi * N))]
+            elif k == "cq":
+                rows[k] = [(k, kap * np.eye(int(np.prod(s.shape[k]))))]
             elif k not in WAVES:
                 rows[k] = [(k, sp.identity(int(np.prod(s.shape[k])), format="csr"))]
         # waves: the knots, and what the shorter cut takes from the radial functions
@@ -160,7 +147,7 @@ class Law:
 class Cell:
     def __init__(s, law, c, rows, const):
         s.law, s.c, s.keys = law, c, sorted(rows)
-        s.shape = {k: (rows[k][0][1].shape[0],) if k in WAVES + ("cl",) else law.shape[k] for k in s.keys}
+        s.shape = {k: (rows[k][0][1].shape[0],) if k in WAVES else law.shape[k] for k in s.keys}
         B, b = [], []
         for k in s.keys:
             line = [None] * len(law.keys)
@@ -196,30 +183,34 @@ def bracket_mean(c, p, x):
     """median of 1 + the sum over pairs"""
     m = Model(c)
     p = {k: jnp.asarray(v) for k, v in p.items()}
-    off = {**p, **{k: 0 * p[k] for k in PAIRS}}
+    off = {**p, **{k: 0 * p[k] for k in PAIRS if k in p}}
     (s1, a1), (s2, a2) = jax.jit(jax.vmap(lambda x: (m.logpsi(p, x), m.logpsi(off, x))))(jnp.asarray(x))
     return float(np.median(np.asarray(s1 * s2 * jnp.exp(a1 - a2))))
 
 
 def lift(f):
-    """shared numbers from a trained state of one cell: those that give this cell back, smallest where it says nothing"""
+    """shared numbers from a trained state of one cell: train/carry.py brings it to the large cell, and the waves are read at the knots"""
+    import subprocess
+    import tempfile
+
+    out = os.path.join(tempfile.mkdtemp(), "ref.npz")
+    train = os.path.dirname(sys.modules["vmc"].__file__)
+    subprocess.run([sys.executable, "carry.py", os.path.abspath(f), out, str(REF), str(REF // 2), str(RS0)], cwd=train, env={**os.environ, "LAW": "1", "NDEV": "1"}, check=True, stdout=subprocess.DEVNULL)
     from shared import load
 
     z, p = load(f + "@avg")
     c = make_cfg(**json.loads(str(z["cfg"])))
     m = bracket_mean(c, p, z["x"][:512])
     law = Law((m - 1) / m / c.n)
-    cell = law.cell(c.n, c.rs)
-    t = np.concatenate([np.ravel(p[k][: cell.shape[k][0]] if k == "cl" else p[k]) for k in cell.keys]) - cell.b
-    # sparse, block by block, with a little ridge
-    A = cell.B
-    M = (A.T @ A).toarray()
-    for k in WAVES:  # knots between the waves of this cell: smooth
-        d = np.diff(np.eye(len(KNOTS)), axis=0)
-        M[law.where[k], law.where[k]] += 1e-3 * d.T @ d
-    q = np.linalg.solve(M + 1e-6 * np.eye(len(M)), A.T @ t)
-    print("mean of the bracket %.3f; largest misfit of the numbers" % m, {k: round(float(abs(v).max()), 3) for k, v in cell.params(A @ q - t).items() if abs(v).max() > 0.02})
+    z = np.load(out)
+    k2, q, kap = shell(law.ref), {}, 1 / (1 - law.bracket * REF)
+    for k in law.keys:
+        v = z["p_" + k]
+        if k in WAVES:
+            A, d = hats(k2, 1.0 if k.endswith("b") else 1.5), np.diff(np.eye(len(KNOTS)), axis=0)
+            v = np.linalg.solve(A.T @ A + 1e-4 * d.T @ d, A.T @ v)
+        q[k] = v / kap if k in PAIRS else v
+    print("mean of the bracket %.3f, per electron %.4f" % (m, law.bracket))
     Q = np.zeros(law.size)
-    Q[: law.n] = q  # as if at rs 30 and 42 electrons
-    assert abs(c.rs - RS0) < 1e-9 and c.n == N0
+    Q[: law.n] = np.concatenate([np.ravel(q[k]) for k in law.keys])  # the same at every size and density to begin with
     return law, Q
