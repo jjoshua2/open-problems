@@ -1,0 +1,25 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== op_verify.py score --seed 1 --min-samples 16384 --chunk-size 32768 --host-chunk 65536 (verifier v1.14.3 with the burn-in fix) ==
+[score] Hubbard/square_256_P_112_8_t12_-0.1: hop 0.75 + site exchange 0.25, 64 chains; budget 16384 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 9.5 min
+[score] local-energy check (block 0): max |dE| 9.46e-12, pass True
+[score] 8192 samples, 24.4 min, E_total -190.452965, sigma_total 0.0332
+[score] 16384 samples, 37.8 min, E_total -190.465438, sigma_total 0.023
+[score] E/site -0.74400562 +- 9e-05, status warn, qualified True, 16384 samples, 0.63 h
+
+== op_verify.py logpsi-check ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 5.826450433232822e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== own C++ sampler on this cell, from random starts (measure.py) ==
+r1616.npz -0.744223 +- 0.000353 var/L 0.0297 Rhat 1.0192 n 1024 109s
+
+== fit (ginit2.py) ==
+n 2560 anchor -0.7406436790636828 gain [-0.00333224] [0.00036565] ess [0.21760646]
