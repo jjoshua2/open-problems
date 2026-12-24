@@ -9,9 +9,6 @@
 //            [ -B(b,a)                     Y(b,p) = B(b,.) f(.,p)            ]       psi(p and q exchanged) / psi = -det M[q,p]
 // A second exchange uses the Schur complement of the first block, and accepting one is a block pivot.  Both cost O(1) per entry.
 #include <algorithm>
-#ifdef __AVX512F__
-#include <immintrin.h>
-#endif
 #include <cmath>
 #include <cstring>
 #include <random>
@@ -72,31 +69,20 @@ struct Obs2 { double E, R, W; };
 struct Par2 { double t, m, q, s, w, c, k; double G(const Obs2 &o) const { double f = F(o); return c == 0 ? f : std::sqrt(f * f + c * c); } double F(const Obs2 &o) const { double z = o.R / q, y = s / (1 + 1e-10 * z * z), u = o.E - m, v = o.W - w, a = 1 / (1 + z * z + v * v / (k * k)); return std::exp(std::min(300., a * (-t * u + y * v))) * (1 + (1 - a) * (-t * u + y * (v + u * u))); } };
 // All pairs of bonds at once.  For bonds b (up i, down j) and l (up p, down q) that share no site, psi(both exchanged) / psi(b exchanged) = -det(B - A Q^-1 G) with the 2 x 2 blocks B = M[q,p], A = M[q,i], G = M[j,p], Q = M[j,i], and
 //   det(B - A Q^-1 G) = det B - sum cof(B) . (A Q^-1 G) + det A det G / det Q.
-// The sum over l of the second term is Q^-1 . Z[j,i] with Z = M C M, C sparse (the cofactors of the bonds' blocks), and of the third (P S P)[j,i] / det Q with P the minors.  Only the entries on bonds are needed: O(nb N) instead of O(nb^2).
+// The sum over l of the second term is Q^-1 . Z[j,i] with Z = M C M, C sparse (the cofactors of the bonds' blocks), and of the third (P S P)[j,i] / det Q with P the minors.  Summed over b as well, both become traces, so all pairs cost O(nb N + N^2) instead of O(nb^2).
 // Bonds that share a site with b give 0 in these sums and are added one by one (nr must hold exactly those).
-struct Work { vector<double> Y, Yt, P, Y2, Y2t, g; vector<int> id; };
-static void transpose(const double *a, double *b, int n) {
-  int m = n & ~7;
-#ifdef __AVX512F__
-  for (int r = 0; r < m; r += 8) for (int c = 0; c < m; c += 8) {
-    __m512d x[8], y[8]; for (int k = 0; k < 8; k++) x[k] = _mm512_loadu_pd(a + size_t(r + k) * n + c);
-    for (int k = 0; k < 8; k += 2) { y[k] = _mm512_unpacklo_pd(x[k], x[k + 1]); y[k + 1] = _mm512_unpackhi_pd(x[k], x[k + 1]); }
-    for (int k = 0; k < 2; k++) { __m512d p = _mm512_shuffle_f64x2(y[k], y[k + 2], 0x88), q = _mm512_shuffle_f64x2(y[k], y[k + 2], 0xdd), u = _mm512_shuffle_f64x2(y[k + 4], y[k + 6], 0x88), v = _mm512_shuffle_f64x2(y[k + 4], y[k + 6], 0xdd);
-      __m512d z[4] = {_mm512_shuffle_f64x2(p, u, 0x88), _mm512_shuffle_f64x2(q, v, 0x88), _mm512_shuffle_f64x2(p, u, 0xdd), _mm512_shuffle_f64x2(q, v, 0xdd)}; for (int l = 0; l < 4; l++) _mm512_storeu_pd(b + size_t(c + 2 * l + k) * n + r, z[l]); } }
-#else
-  m = 0;
-#endif
-  for (int r = 0; r < n; r++) for (int c = r < m ? m : 0; c < n; c++) b[size_t(c) * n + r] = a[size_t(r) * n + c];
-}
+struct Work { vector<double> Y, P, Y2; };
 static Obs2 obs2_all(const State &S, const Near &nr, vector<double> &h, Work &w) {
-  const Lat &L = S.L; const int N = L.N, n = L.n, nb = L.nb; const double *M = S.M.data(); Obs2 o{0, 0, 0}; size_t NN = size_t(N) * N, nn = size_t(n) * n; w.Y.assign(NN, 0.); w.Yt.resize(NN); w.P.resize(nn); w.Y2.assign(nn, 0.); w.Y2t.resize(nn);
+  const Lat &L = S.L; const int N = L.N, n = L.n, nb = L.nb; const double *M = S.M.data(); Obs2 o{0, 0, 0}; size_t NN = size_t(N) * N, nn = size_t(n) * n; w.Y.assign(NN, 0.); w.P.resize(nn); w.Y2.assign(nn, 0.);
   for (int r = 0; r < n; r++) { const double *a = M + size_t(2 * r) * N, *b = a + N; double *p = &w.P[size_t(r) * n]; for (int c = 0; c < n; c++) p[c] = a[2 * c] * b[2 * c + 1] - a[2 * c + 1] * b[2 * c]; }
   for (int b = 0; b < nb; b++) { int i = L.bi[b], j = L.bj[b]; double J = L.J[b]; if (S.spin[i] == S.spin[j]) { h[b] = 0; o.E += J / 4; continue; } if (S.spin[i] < 0) std::swap(i, j); int p = S.slot[i], q = S.slot[j]; double g = -.5 * J, r = g * w.P[size_t(q) * n + p]; h[b] = r; o.E += r - J / 4; o.R += r * r;
     const double *a0 = M + size_t(2 * q) * N, *a1 = a0 + N; double c00 = g * a1[2 * p + 1], c11 = g * a0[2 * p], c01 = -g * a1[2 * p], c10 = -g * a0[2 * p + 1], *y0 = &w.Y[size_t(2 * p) * N], *y1 = y0 + N;
     for (int c = 0; c < N; c++) { y0[c] += c00 * a0[c] + c10 * a1[c]; y1[c] += c01 * a0[c] + c11 * a1[c]; } const double *P = &w.P[size_t(q) * n]; double *y = &w.Y2[size_t(p) * n]; for (int c = 0; c < n; c++) y[c] += g * P[c]; }
-  transpose(w.Y.data(), w.Yt.data(), N); transpose(w.Y2.data(), w.Y2t.data(), n);
-  for (int b = 0; b < nb; b++) { int i = L.bi[b], j = L.bj[b]; if (S.spin[i] == S.spin[j]) continue; if (S.spin[i] < 0) std::swap(i, j); int si = S.slot[i], sj = S.slot[j], ci = 2 * si; const double *m0 = M + size_t(2 * sj) * N, *m1 = m0 + N, *t0 = &w.Yt[size_t(ci) * N], *t1 = t0 + N, *P = &w.P[size_t(sj) * n], *t2 = &w.Y2t[size_t(si) * n];
-    double i0 = m1[ci + 1], i1 = -m0[ci + 1], i2 = -m1[ci], i3 = m0[ci], D = 0, z = 0, diag = 0; for (int c = 0; c < N; c++) D -= (i0 * m0[c] + i1 * m1[c]) * t0[c] + (i2 * m0[c] + i3 * m1[c]) * t1[c]; for (int c = 0; c < n; c++) z += P[c] * t2[c]; D += z;                       // everything here is multiplied by det Q, so nothing is divided by it
+  // both long sums over pairs of bonds are traces:  - tr(Y Y) + tr(Y2 Y2),  Y = C M,  Y2 = g P
+  auto trace = [](const double *a, int m) { double z = 0; for (int r0 = 0; r0 < m; r0 += 32) for (int c0 = r0; c0 < m; c0 += 32) { double y = 0; for (int r = r0; r < std::min(m, r0 + 32); r++) { const double *x = a + size_t(r) * m, *v = a + r; for (int c = c0; c < std::min(m, c0 + 32); c++) y += x[c] * v[size_t(c) * m]; } z += c0 == r0 ? y : 2 * y; } return z; };
+  o.W = trace(w.Y2.data(), n) - trace(w.Y.data(), N);
+  // the bonds that share a site with b (their terms in the traces vanish), and the diagonal
+  for (int b = 0; b < nb; b++) { int i = L.bi[b], j = L.bj[b]; if (S.spin[i] == S.spin[j]) continue; if (S.spin[i] < 0) std::swap(i, j); int si = S.slot[i]; const double *P = &w.P[size_t(S.slot[j]) * n]; double D = 0, diag = 0;
     for (int k = nr.ptr[b]; k < nr.ptr[b + 1]; k++) { int c = nr.idx[k], p = L.bi[c], q = L.bj[c]; double J = L.J[c]; int sp = p == i ? -1 : p == j ? 1 : S.spin[p], sq = q == i ? -1 : q == j ? 1 : S.spin[q]; diag += (sp == sq ? J / 4 : -J / 4) - (S.spin[p] == S.spin[q] ? J / 4 : -J / 4);
       if (sp == sq) continue; if (sp < 0) std::swap(p, q); double e; if (p == j && q == i) e = 1; else if (q == i) e = -P[S.slot[p]]; else if (p == j) e = -w.P[size_t(S.slot[q]) * n + si]; else continue; D -= .5 * J * e; }
     o.W += -.5 * L.J[b] * (D + P[si] * diag); }

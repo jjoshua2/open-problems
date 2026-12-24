@@ -35,10 +35,11 @@ def build(instance):
         R = jnp.sum(h * h)
         # W = sum_b h_b [E_L(x_b) - E_L(x)], written without dividing by P
         C = g * jnp.stack([jnp.stack([M[1, 1], -M[1, 0]]), jnp.stack([-M[0, 1], M[0, 0]])])
-        Y = jnp.einsum("abqp,acqi->bcpi", C, M)
-        W = -jnp.sum(C * jnp.einsum("cbjp,bdpi->cdji", M, Y))
+        Y = jnp.einsum("abqp,acqi->bcpi", C, M)                                     # the sums over pairs of bonds are traces
+        Z = g.T @ P
+        W = jnp.sum(Z * Z.T) - jnp.sum(Y * jnp.transpose(Y, (1, 0, 3, 2)))
         diag = -0.5 * (field[up][None, :] - field[dn][:, None] + 2 * kk)
-        W = W + jnp.sum(g * (P @ g.T @ P + P * diag + 0.5 * (kd @ P + P @ ku) - 0.5 * kk))
+        W = W + jnp.sum(g * (P * diag + 0.5 * (kd @ P + P @ ku) - 0.5 * kk))
         u = E - p["m"]
         v = W - p["w"]
         a = 1.0 / (1.0 + (R / p["q"]) ** 2 + (v / p["k"]) ** 2)
