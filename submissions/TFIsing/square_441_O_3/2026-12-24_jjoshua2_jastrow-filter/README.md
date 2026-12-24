@@ -1,0 +1,33 @@
+# Jastrow state with learned filters on TFIsing/square_441_O_3
+
+A positive state in the basis of the coupling, with s = +1 or -1 on the 441 sites:
+
+    log psi(s) = 1/2 s.J.s + sum_R [ a.u_R + c.tanh(B u_R + b_R) ] + log 2cosh( m.s + sum_R d.tanh(t_R) )
+
+t_R are 16 linear filters of the 7x7 spins around site R (cut off at the edges) and u_R = log cosh(t_R). J, b and m share the symmetry of the
+square, and couplings beyond a distance of 2.9 depend on the displacement only. The file holds 14641 numbers, of which 3121 are independent.
+The first part is even under a global flip and the last one lets the state describe both magnetised sectors at once.
+
+It was optimised by stochastic reconfiguration with 4096 samples a step, starting from a smaller lattice and then from neighbouring fields. The last
+stage took 300 steps with a damping of 1e-6 of the mean diagonal, solved in double precision. That small damping is what mattered most: on 11x11 it
+lowered the variance about twentyfold against 1e-3, at the same number of parameters.
+
+| | per site |
+|---|---|
+| this state | -3.1824942 +- 4.3e-07 |
+| listed (full update: Lubasch, Cirac and Banuls) | -3.18243 |
+| difference | -6.4e-05 |
+
+The listed value is printed to five decimals per site. The difference is larger than that rounding.
+
+## Measurement
+
+Our own sampling, not the official verifier: two runs with different seeds, each with 1024 chains from random spins, 512 sweeps of single flips to forget the start,
+then 131072 samples two sweeps apart. The runs give -1403.47958 +- 0.00026 and -1403.48027 +- 0.00027 in the total, with split R-hat
+1.0006 and 1.0005. The error bar comes from the spread of the chain means. The energy variance is 0.0087 in the total. On 48 samples our local energies agree with those
+from the verifier's operator and code to 9e-05 in the total. We did not run `op_verify.py score` at this size, because its sampler needs about 8e9 evaluations of
+log psi and we only had four CPU cores. The same code on the open 4x4 lattice passes every gate of it. `log.txt` has the training log, both measurements and `logpsi-check`.
+
+## AI involvement
+
+Claude Code chose the instance, wrote the programs, ran them on a CPU and measured the state. jjoshua2 set the goal and approved the submission.

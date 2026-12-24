@@ -1,0 +1,27 @@
+system: "Jastrow with learned filters (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "TFIsing/square_441_O_3"
+energy_per_site: -3.182494151
+sigma_per_site: 4.27e-07
+sigma_method: "chains"
+samples: 262144
+state:
+  framework: "jax"
+  entry_point: "research/tfising-dmrg/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/ce61e28ca56bc49c76b4a67761176a1dba44ff46"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/ce61e28ca56bc49c76b4a67761176a1dba44ff46/research/tfising-dmrg/states21/square_441_O_3.npz"
+  checkpoint_sha256: "7639728a0c7616ecf1b23b5e92660b3ec8b27fd142b7c114adca3ec02c2205b9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, 16 GB memory, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1.5
+  notes: "Last training stage only. Earlier stages at neighbouring fields took a similar time."
+paper: null
+date: "2026-12-24"
