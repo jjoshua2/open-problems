@@ -551,31 +551,31 @@ Complete [fixed and joint weighted 3×3 gauge proofs, combined standalone v4, ex
 
 | QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
 |---|---:|---:|---|---|
-| HEG3D/sc_14_P_7_7_0.1 | 10567231/100000 = 105.67231 Ha | 73970617/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.2 | 2481333/100000 = 24.81333 Ha | 17369331/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.3 | 1031493/100000 = 10.31493 Ha | 7220451/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.4 | 16878/3125 = 5.40096 Ha | 236292/3125 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.5 | 63997/20000 = 3.19985 Ha | 447979/10000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.6 | 204381/100000 = 2.04381 Ha | 1430667/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.7 | 68529/50000 = 1.37058 Ha | 479703/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.8 | 18981/20000 = 0.94905 Ha | 132867/10000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.9 | 33531/50000 = 0.67062 Ha | 234717/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_1 | 23889/50000 = 0.47778 Ha | 167223/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_2 | -9809/100000 = -0.09809 Ha | -68663/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_3 | -8177/50000 = -0.16354 Ha | -57239/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_38_P_19_19_0.5 | 37097/12500 = 2.96776 Ha | 704843/6250 | HEG3D-CAR | ready |
-| HEG3D/sc_38_P_19_19_1 | 10521/25000 = 0.42084 Ha | 199899/12500 | HEG3D-CAR | ready |
-| HEG3D/sc_38_P_19_19_2 | -11973/100000 = -0.11973 Ha | -227487/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_0.5 | 3721/1250 = 2.97680 Ha | 100467/625 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_1 | 21249/50000 = 0.42498 Ha | 573723/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_2 | -577/5000 = -0.11540 Ha | -15579/2500 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_3 | -16781/100000 = -0.16781 Ha | -453087/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_66_P_33_33_1 | 5617/12500 = 0.44936 Ha | 185361/6250 | HEG3D-CAR | ready |
-| HEG3D/sc_66_P_33_33_2 | -5727/50000 = -0.11454 Ha | -188991/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_114_P_57_57_0.5 | 32127/10000 = 3.21270 Ha | 1831239/5000 | HEG3D-CAR | ready |
-| HEG3D/sc_114_P_57_57_1 | 11991/25000 = 0.47964 Ha | 683487/12500 | HEG3D-CAR | ready |
-| HEG3D/sc_114_P_57_57_2 | -11369/100000 = -0.11369 Ha | -648033/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_162_P_81_81_1 | 44357/100000 = 0.44357 Ha | 3592917/50000 | HEG3D-CAR | ready |
+| HEG3D/sc_14_P_7_7_0.1 | 10567231/100000 = 105.67231 Ha | 73970617/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.2 | 2481333/100000 = 24.81333 Ha | 17369331/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.3 | 1031493/100000 = 10.31493 Ha | 7220451/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.4 | 16878/3125 = 5.40096 Ha | 236292/3125 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.5 | 63997/20000 = 3.19985 Ha | 447979/10000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.6 | 204381/100000 = 2.04381 Ha | 1430667/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.7 | 68529/50000 = 1.37058 Ha | 479703/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.8 | 18981/20000 = 0.94905 Ha | 132867/10000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.9 | 33531/50000 = 0.67062 Ha | 234717/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_1 | 23889/50000 = 0.47778 Ha | 167223/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_2 | -9809/100000 = -0.09809 Ha | -68663/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_3 | -8177/50000 = -0.16354 Ha | -57239/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_38_P_19_19_0.5 | 37097/12500 = 2.96776 Ha | 704843/6250 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_38_P_19_19_1 | 10521/25000 = 0.42084 Ha | 199899/12500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_38_P_19_19_2 | -11973/100000 = -0.11973 Ha | -227487/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_0.5 | 3721/1250 = 2.97680 Ha | 100467/625 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_1 | 21249/50000 = 0.42498 Ha | 573723/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_2 | -577/5000 = -0.11540 Ha | -15579/2500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_3 | -16781/100000 = -0.16781 Ha | -453087/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_1 | 5617/12500 = 0.44936 Ha | 185361/6250 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_2 | -5727/50000 = -0.11454 Ha | -188991/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_0.5 | 32127/10000 = 3.21270 Ha | 1831239/5000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_1 | 11991/25000 = 0.47964 Ha | 683487/12500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_2 | -11369/100000 = -0.11369 Ha | -648033/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_1 | 44357/100000 = 0.44357 Ha | 3592917/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_246_P_123_123_1 | 5901/12500 = 0.47208 Ha | 725823/6250 | HEG3D-CAR | ready |
 
 ## Attributed finite frontier improvements: Hubbard PQG and folded square SOS
@@ -597,22 +597,22 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_7_P_7_0_1 | 103707/100000 = 1.03707 Ha | 725949/100000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_7_P_7_0_2 | 1767/25000 = 0.07068 Ha | 12369/25000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_2 | 1767/25000 = 0.07068 Ha | 12369/25000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_7_P_7_0_5 | -4467/50000 = -0.08934 Ha | -31269/50000 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_7_P_7_0_10 | -1643/25000 = -0.06572 Ha | -11501/25000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_7_P_7_0_20 | -3881/100000 = -0.03881 Ha | -27167/100000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_7_P_7_0_50 | -43/2500 = -0.01720 Ha | -301/2500 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_20 | -3881/100000 = -0.03881 Ha | -27167/100000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_7_P_7_0_50 | -43/2500 = -0.01720 Ha | -301/2500 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_19_P_19_0_1 | 47387/50000 = 0.94774 Ha | 900353/50000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_19_P_19_0_2 | 123/3125 = 0.03936 Ha | 2337/3125 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_2 | 123/3125 = 0.03936 Ha | 2337/3125 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_19_P_19_0_5 | -1203/12500 = -0.09624 Ha | -22857/12500 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_19_P_19_0_10 | -1361/20000 = -0.06805 Ha | -25859/20000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_19_P_19_0_20 | -1983/50000 = -0.03966 Ha | -37677/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_20 | -1983/50000 = -0.03966 Ha | -37677/50000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_27_P_27_0_1 | 3801/4000 = 0.95025 Ha | 102627/4000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_27_P_27_0_2 | 159/4000 = 0.03975 Ha | 4293/4000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_2 | 159/4000 = 0.03975 Ha | 4293/4000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_27_P_27_0_5 | -953/10000 = -0.09530 Ha | -25731/10000 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_27_P_27_0_10 | -6751/100000 = -0.06751 Ha | -182277/100000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_27_P_27_0_30 | -1377/50000 = -0.02754 Ha | -37179/50000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_27_P_27_0_50 | -863/50000 = -0.01726 Ha | -23301/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_30 | -1377/50000 = -0.02754 Ha | -37179/50000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_27_P_27_0_50 | -863/50000 = -0.01726 Ha | -23301/50000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 
 ## Attributed broad finite square and Shastry–Sutherland transfer
 
@@ -675,32 +675,32 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 
 | QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
 |---|---:|---:|---|---|
-| HEG3D/sc_14_P_7_7_4 | -2477/20000 = -0.12385 Ha | -17339/10000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_4 | -2477/20000 = -0.12385 Ha | -17339/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_14_P_7_7_5 | -563/5000 = -0.11260 Ha | -3941/2500 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_6 | -10211/100000 = -0.10211 Ha | -71477/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_7 | -9289/100000 = -0.09289 Ha | -65023/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_8 | -8501/100000 = -0.08501 Ha | -59507/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_9 | -7829/100000 = -0.07829 Ha | -54803/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_10 | -7247/100000 = -0.07247 Ha | -50729/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_15 | -1047/20000 = -0.05235 Ha | -7329/10000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_20 | -2043/50000 = -0.04086 Ha | -14301/25000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_30 | -1419/50000 = -0.02838 Ha | -9933/25000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_14_P_7_7_40 | -87/4000 = -0.02175 Ha | -609/2000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_54_P_27_27_4 | -1293/10000 = -0.12930 Ha | -34911/5000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_54_P_27_27_5 | -291/2500 = -0.11640 Ha | -7857/1250 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_54_P_27_27_7.5 | -4523/50000 = -0.09046 Ha | -122121/25000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_54_P_27_27_10 | -3663/50000 = -0.07326 Ha | -98901/25000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_54_P_27_27_15 | -1319/25000 = -0.05276 Ha | -35613/12500 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_54_P_27_27_20 | -513/12500 = -0.04104 Ha | -13851/6250 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_66_P_33_33_5 | -11633/100000 = -0.11633 Ha | -383889/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_66_P_33_33_10 | -1471/20000 = -0.07355 Ha | -48543/10000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_66_P_33_33_20 | -823/20000 = -0.04115 Ha | -27159/10000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_114_P_57_57_5 | -11591/100000 = -0.11591 Ha | -660687/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_114_P_57_57_10 | -3667/50000 = -0.07334 Ha | -209019/25000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_114_P_57_57_20 | -513/12500 = -0.04104 Ha | -29241/6250 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_162_P_81_81_5 | -1459/12500 = -0.11672 Ha | -118179/6250 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_162_P_81_81_10 | -7387/100000 = -0.07387 Ha | -598347/50000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_162_P_81_81_20 | -4123/100000 = -0.04123 Ha | -333963/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_6 | -10211/100000 = -0.10211 Ha | -71477/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_7 | -9289/100000 = -0.09289 Ha | -65023/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_8 | -8501/100000 = -0.08501 Ha | -59507/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_9 | -7829/100000 = -0.07829 Ha | -54803/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_10 | -7247/100000 = -0.07247 Ha | -50729/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_15 | -1047/20000 = -0.05235 Ha | -7329/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_20 | -2043/50000 = -0.04086 Ha | -14301/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_30 | -1419/50000 = -0.02838 Ha | -9933/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_40 | -87/4000 = -0.02175 Ha | -609/2000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_4 | -1293/10000 = -0.12930 Ha | -34911/5000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_5 | -291/2500 = -0.11640 Ha | -7857/1250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_7.5 | -4523/50000 = -0.09046 Ha | -122121/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_10 | -3663/50000 = -0.07326 Ha | -98901/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_15 | -1319/25000 = -0.05276 Ha | -35613/12500 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_20 | -513/12500 = -0.04104 Ha | -13851/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_5 | -11633/100000 = -0.11633 Ha | -383889/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_10 | -1471/20000 = -0.07355 Ha | -48543/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_20 | -823/20000 = -0.04115 Ha | -27159/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_5 | -11591/100000 = -0.11591 Ha | -660687/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_10 | -3667/50000 = -0.07334 Ha | -209019/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_20 | -513/12500 = -0.04104 Ha | -29241/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_5 | -1459/12500 = -0.11672 Ha | -118179/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_10 | -7387/100000 = -0.07387 Ha | -598347/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_20 | -4123/100000 = -0.04123 Ha | -333963/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_246_P_123_123_5 | -2323/20000 = -0.11615 Ha | -285729/10000 | HEG3D-CAR-WIDE | ready |
 | HEG3D/sc_246_P_123_123_10 | -3677/50000 = -0.07354 Ha | -452271/25000 | HEG3D-CAR-WIDE | ready |
 | HEG3D/sc_246_P_123_123_20 | -4113/100000 = -0.04113 Ha | -505899/50000 | HEG3D-CAR-WIDE | ready |
@@ -1120,3 +1120,68 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | BoseHubbard/square_400_P_b400_U16.8 | -89111/100000 | -35644400/100000 | BOSE-23R | ready; improves BOSE-23 |
 | BoseHubbard/square_64_P_b64_U17 | -87926/100000 | -5627264/100000 | BOSE-23R | ready; improves BOSE-23 |
 | BoseHubbard/square_100_P_b100_U20 | -73182/100000 | -7318200/100000 | BOSE-23R | ready; improves BOSE-23 |
+
+## HEG3D-CAR-MULTI — 58 tighter attributed finite 3D electron-gas floors
+
+[Full proof, exact selected witnesses, finite metadata, replay code and negative controls](https://github.com/jjoshua2/open-problems/tree/354616b1f518b75fcb74be91ced251b8e055f3c4/research/certified-heg3d-revised-multimode), archive `354616b1f518b75fcb74be91ced251b8e055f3c4`. The revised multimode CAR theorem/witness is credited explicitly to detochenko [LeftToSolve #350635](https://github.com/lefttosolve2/open-math-agents/pull/350635), pinned source head `25323ffd66b9aefa717bfda79d675f2e8bcf51a5` (which credits our overlapping-function insight #352629). Independent outward continuum replay certifies 0.50094 Ha/e at rs=1, close to the source's claimed 0.50095; its upper claim is not independently audited. Finite adaptation independently checks actual cubic periodic Gamma cells, spin counts, mode norms, Ewald constants and omitted Gaussian tails. 58 strict better floors among 68 tested existing instances; ten failed to improve and four N246 rows were not tested at bounded compute cap. A valid weighted mode-price extension had zero added gains across 11 matched controls. Root independently checked source records, all 58 rational improvements and exact stored totals against the previous strongest registry, 120 exact Fock controls and three selected finite witness replays. Older witnesses preserved; distinct count unchanged. Neither the continuum nor finite floors are variational upper energies or official accepted QMBL records.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_2 | 72771/1000000 | 509397/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_7_P_7_0_20 | -38529/1000000 | -269703/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_7_P_7_0_50 | -683/40000 | -4781/40000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.1 | 105981053/1000000 | 741867371/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.2 | 4993493/200000 | 34954451/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.3 | 10417683/1000000 | 72923781/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.4 | 5478027/1000000 | 38346189/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.5 | 3261509/1000000 | 22830563/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.6 | 1047597/500000 | 7333179/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.7 | 707309/500000 | 4951163/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.8 | 987587/1000000 | 6913109/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.9 | 5639/8000 | 39473/4000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_1 | 253507/500000 | 1774549/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_2 | -7841/100000 | -54887/50000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_3 | -119343/1000000 | -835401/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_4 | -7537/62500 | -52759/31250 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_6 | -101523/1000000 | -710661/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_7 | -45837/500000 | -320859/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_8 | -41773/500000 | -292411/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_9 | -38369/500000 | -268583/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_10 | -2837/40000 | -19859/20000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_15 | -12859/250000 | -90013/125000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_20 | -40311/1000000 | -282177/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_30 | -3503/125000 | -24521/62500 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_40 | -4297/200000 | -30079/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_19_P_19_0_2 | 52069/1000000 | 989311/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_19_P_19_0_20 | -7799/200000 | -148181/200000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_27_P_27_0_2 | 13163/250000 | 355401/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_27_P_27_0_30 | -109/4000 | -2943/4000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_27_P_27_0_50 | -17093/1000000 | -461511/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_38_P_19_19_0.5 | 3033521/1000000 | 57636899/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_38_P_19_19_1 | 453939/1000000 | 8624841/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_38_P_19_19_2 | -23133/250000 | -439527/125000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_0.5 | 609521/200000 | 16457067/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_1 | 458749/1000000 | 12386223/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_2 | -89813/1000000 | -2424951/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_3 | -125301/1000000 | -3383127/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_4 | -24707/200000 | -667089/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_5 | -23031/200000 | -621837/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_7.5 | -44231/500000 | -1194237/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_10 | -35679/500000 | -963333/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_15 | -51527/1000000 | -1391229/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_20 | -20173/500000 | -544671/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_1 | 483389/1000000 | 15951837/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_2 | -82517/1000000 | -2723061/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_5 | -114213/1000000 | -3769029/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_10 | -35609/500000 | -1175097/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_20 | -20139/500000 | -664587/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_0.5 | 656399/200000 | 37414743/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_1 | 515327/1000000 | 29373639/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_2 | -77823/1000000 | -4435911/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_5 | -114603/1000000 | -6532371/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_10 | -35659/500000 | -2032563/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_20 | -5041/125000 | -287337/62500 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_1 | 95587/200000 | 7742547/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_5 | -114907/1000000 | -9307467/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_10 | -71559/1000000 | -5796279/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_20 | -40353/1000000 | -3268593/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
