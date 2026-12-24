@@ -8,7 +8,8 @@
 #   maintainer/jail.sh <rw dir> [--ro <path>]... -- <command> [args]
 #
 # The command starts in <rw dir> with an empty environment except PATH, HOME=<rw dir>/.home,
-# TMPDIR=<rw dir>/.tmp and CUDA_VISIBLE_DEVICES (passed through when set).
+# TMPDIR=<rw dir>/.tmp, and CUDA_VISIBLE_DEVICES, XLA_PYTHON_CLIENT_PREALLOCATE and
+# XLA_PYTHON_CLIENT_MEM_FRACTION (each passed through when set).
 set -euo pipefail
 rw=$(realpath "$1"); shift
 ro=()
@@ -16,6 +17,8 @@ while [[ ${1-} == --ro ]]; do ro+=("$(realpath "$2")"); shift 2; done
 [[ ${1-} == -- ]] && shift
 (( $# )) || { echo "usage: jail.sh <rw dir> [--ro <path>]... -- <command> [args]" >&2; exit 2; }
 exec env HIDE_HOME="$HOME" HIDE_USER="$(id -un)" HIDE_UID="$(id -u)" ${CUDA_VISIBLE_DEVICES+JAIL_CVD="$CUDA_VISIBLE_DEVICES"} \
+  ${XLA_PYTHON_CLIENT_PREALLOCATE+JAIL_XPA="$XLA_PYTHON_CLIENT_PREALLOCATE"} \
+  ${XLA_PYTHON_CLIENT_MEM_FRACTION+JAIL_XMF="$XLA_PYTHON_CLIENT_MEM_FRACTION"} \
   unshare -rmnpf --mount-proc bash -c '
 set -euo pipefail
 rw=$1; n=$2; shift 2; ro=("${@:1:$n}"); shift "$n"
@@ -33,5 +36,6 @@ umount -l /mnt
 mkdir -p "$rw/.home" "$rw/.tmp"
 cd "$rw"
 exec env -i PATH=/usr/local/bin:/usr/bin:/bin HOME="$rw/.home" TMPDIR="$rw/.tmp" \
-  ${JAIL_CVD+CUDA_VISIBLE_DEVICES="$JAIL_CVD"} "$@"
+  ${JAIL_CVD+CUDA_VISIBLE_DEVICES="$JAIL_CVD"} ${JAIL_XPA+XLA_PYTHON_CLIENT_PREALLOCATE="$JAIL_XPA"} \
+  ${JAIL_XMF+XLA_PYTHON_CLIENT_MEM_FRACTION="$JAIL_XMF"} "$@"
 ' jail "$rw" "${#ro[@]}" "${ro[@]}" "$@"

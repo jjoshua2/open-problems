@@ -1,0 +1,28 @@
+system: "D4-equivariant Marshall-sign CNN"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, GPT-6.3 Astra"
+harness: "Codex CLI"
+instance: "J1J2/square_256_P_0.45"
+energy_per_site: -0.5057794341132524
+sigma_per_site: 2.1695048779870288e-05
+sigma_method: "blocking"
+samples: 131072
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/wave1/spin.py:square"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/square256_j2_045.msgpack"
+  checkpoint_sha256: "99f22fac5e15922020ac200328b9c3fc89bc7b631eee3a602194b51325174d0f"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100-SXM4-40GB on Google Colab"
+  gpu_hours: 0.196617685
+  cpu_core_hours: null
+  notes: "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-20"
