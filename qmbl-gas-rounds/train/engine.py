@@ -142,7 +142,15 @@ def complete(p):
         p = {**p, **seen(p, 0)}
     if 'cq' not in p:
         p = {**p, 'cq': np.zeros((0, len(LIFT_S)))}
+    if 'D0' not in p:
+        p = {**p, **switched(p, 0)}
     return p
+
+
+def switched(p, powers=2, span=0.0, first=0):
+    """zeros for what the numbers of the moves gain with the order around each electron (within `span`; 0: of the whole cell) and with its square, from round `first` on"""
+    size = sum(p[f'{k}0'].size for k in 'eEBCAL')
+    return {'span': np.array(float(span)), 'mid': np.tile([0.5, 0.1], (len(p['top']), 1)), **{f'D{r}': np.zeros((powers * (r >= first), size)) for r in range(len(p['top']))}}
 
 
 def seen(p, stars, wide=1.0):
@@ -154,22 +162,26 @@ def seen(p, stars, wide=1.0):
 
 class Engine:
     def __init__(s, instance, p, real='float'):
-        q = instance['params']
+        q, s.instance = instance['params'], instance
         s.nup, s.n, s.rs = int(q['N_up']), int(q['N_up']) + int(q['N_dn']), float(q['rs'])
         c = s.cell = Cell(instance['lattice'], s.n)
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
-        s.names = ['t', 'c', 'b', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]  # the trained numbers, in this order
+        s.names = ['t', 'c', 'b', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]
+        s.names += [f'D{r}' for r in range(s.rounds)]  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
         kw, ks = f8(c.k[use]), i4(np.searchsorted(c.shells, c.k2[use]))
-        orb = [entries(w) for w in p['wave'][: 1 + (s.nup < s.n)]]
+        orb = [entries(w[:k]) for w, k in zip(p['wave'], (s.nup, s.n - s.nup)) if k]
         orb.append((np.zeros((0, c.dim)), np.zeros((0, 5))))
         moves = 'lattice' in p
         lat = np.asarray(p['lattice'], float) if moves else np.eye(c.dim)
         kap, own, gw, gi, gmax, h, tab = ewald(c)
-        order, pull = f8(p['order']) if 'order' in p else np.zeros((0, c.dim + 1)), f8(p['pull']) if 'pull' in p else [0.0, 1.0]
+        order = f8(p['order']) if 'order' in p else np.zeros((0, c.dim + 1))
+        ramp = np.zeros((4, 2))  # MS stars of engine.cpp
+        if 'ramp' in p:
+            ramp[: len(p['ramp'])] = p['ramp']
         ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), moves, len(gw), len(tab), len(order), len(orb[0][0]), len(orb[0][1]), len(orb[1][0]), len(orb[1][1]), p['q0'].size // WINDOWS]
         lifts = []
         if p['cq'].size:
@@ -181,9 +193,10 @@ class Engine:
             lifts.append(f8(np.exp(-np.outer(LIFT_S, (Q**2).sum(1))) * 2 * len(c.points) / c.box.prod()))
         else:
             ints, lifts = ints + [0] * 5, [np.zeros(0)] * 7
+        ints += [len(p[f'D{r}']) for r in range(s.rounds)]
         h0 = np.concatenate([np.ravel(p[f'h{r}']) for r in range(s.rounds)])
-        s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, *pull, float(p.get('reach', c.rc)), float(p['wide'])]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
-        s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts]
+        s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, float(p.get('reach', c.rc)), float(p['wide']), float(p['span']), *ramp.ravel()]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
+        s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts, f8(p['mid'])]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
         s.size = s.lib.net_size(s.net)
         n = np.cumsum([0] + [np.size(p[k]) for k in s.names])
@@ -224,6 +237,12 @@ class Engine:
         x, v, o = f8(x), s.flat(p), np.empty((2, s.rounds, p['e0'].size + p['q0'].size))
         s.lib.net_means(s.net, ptr(v), C.c_long(len(x)), ptr(x), ptr(o))
         return o[0], np.sqrt(np.maximum(o[1] - o[0] ** 2, 0))
+
+    def order(s, p, x):
+        """mean and spread of the order around each electron in every round (for `mid`)"""
+        x, v, o = f8(x), s.flat(p), np.empty((s.rounds, 2))
+        s.lib.net_order(s.net, ptr(v), C.c_long(len(x)), ptr(x), ptr(o))
+        return o[:, 0], np.sqrt(np.maximum(o[:, 1] - o[:, 0] ** 2, 0))
 
     def sample(s, p, x, tau, moves, seed, drift=1, cap=None):
         """moves of all electrons with spread sqrt(tau) bohr; new positions, log|psi|, acceptance"""

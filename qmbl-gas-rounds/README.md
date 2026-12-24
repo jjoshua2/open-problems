@@ -12,11 +12,12 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 - **Why rounds.** Log psi of a crystal is, to leading order in 1/sqrt(rs), the action of the path on which the electrons fall back to their lattice sites in imaginary time. A round is a step of this path. The forces on it change with the places of the partners, hence the last kind of term.
 - **Order of the crystal.** Close to melting the strength Q of the lattice's density waves, taken over the whole cell, goes up and down as one slow coordinate. The state knows it: a polynomial of Q is part of U at the coordinates of every round, and every round moves the electrons along these waves by a polynomial of Q. These 21 numbers lower 64 electrons in 3D at rs 80 by about 5. A pull of constant strength brings 0.1.
 - **Order around each electron.** In a larger crystal the order of the whole cell says little about a single place. The state can also sum over the neighbours of each electron with the lattice's waves as weights, in three windows of the distance: scalars that say how much of the lattice this electron sees, and vectors that point to its planes. They enter like the other sums (`J`, `N`, `O` in U, `x`, `X`, `Y` in the moves; `train/local.py` adds them to a state). What they are worth is not measured yet.
+- **Moves that depend on the order.** `D`: the numbers of the moves of a round (120 with one spin, 470 with both) can change with the order around each electron and with its square. The order s_i is the mean, over the electrons within `span` of electron i, of how well each fits the lattice that all form together; with `span` 0 it is Q for all. The powers count from `mid`, so the numbers keep their meaning in other cells. A crystal near melting is at times almost a liquid, and the two need different zeros. `train/grow.py` puts them into a state, and one more round too.
 - **Orbitals.** Sums of plane waves. In a crystal one for each class of waves that differ by reciprocal vectors of the lattice; the lowest wave of each class lies in the first Brillouin zone, the higher ones have a share that depends on their energy (three numbers). We began with Gaussians at the sites. Training drove their width through zero: the best determinant is nearly that of free electrons that fill the first Brillouin zone, with a share of about -0.1 for the next waves, and the order of the crystal comes from U and the moves.
 - **The lattice moves with the electrons.** Its place is read off the phases of its own density waves, so the total momentum is zero and nothing is lost by pinning it.
 - **Lifts.** Liquids with both spins: pairs of electrons of opposite spin are lifted from occupied to empty waves, with an amplitude that is one law of the lift energy and of the momentum they exchange (12 numbers, `cq`). The law holds in every cell shape. It is the 3D form of the term in `qmbl-heg2d-pair-motion`.
 - **Liquid.** Single plane waves. A crystal can also have waves for electrons beyond the number of its sites (57 electrons in the square cell: 56 sites and one wave).
-- **Pull.** `pull`: waves of the lattice that are far weaker than in a crystal can pull the electrons, so that random starts freeze sooner. Trained states don't use it: at 64 electrons 93% of the chains are crystals after the 2,000 moves of the official burn-in and the soft shear waves die out within about 1,200 moves, and any pull that acts often enough to help costs energy (1 to 5 at strength 1.5).
+- **Ramp.** `ramp`: random starts have to become crystals within the 2,000 moves of the official burn-in. The exact state has a flat local energy also on the way from disorder to order, and there its logarithm climbs steeply with the order; a state trained at rest knows nothing about it, its local energy is 50 to 100 uHa per electron too high there and the drive towards order too weak. U gets -A n (1 - Q/b)^3 for Q < b, with Q the strength of the lattice's waves at the last coordinates and b near the 4% point of Q at rest. At 64 electrons, rs 80, A 0.31, b 0.55 the chains are about 700 moves ahead and the energy at rest changes by less than 0.03 uHa per electron.
 
 ## A start without sampling
 
@@ -38,14 +39,15 @@ Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --
 | `state.py` | the state for the verifier (JAX) |
 | `states/` | trained weights, one folder for each instance |
 | `train/engine.cpp`, `engine.py` | the same function compiled: many walkers at once, derivatives, moves, local energies |
-| `train/test_engine.py` | engine against automatic differentiation in five cases |
+| `train/test_engine.py` | engine against automatic differentiation in nine cases |
 | `train/start.py`, `theory.py`, `crystal.py` | start from the vibrations of the lattice |
 | `train/parquet.py` | the best pair function of a liquid from theory alone |
 | `train/train.py` | training: steps scaled by the measured curvature of the energy |
 | `train/carry.py` | a trained state as the start for another size, density or spin, a liquid from a crystal too |
 | `train/cell.py` | one cell from start to end: carry, train, checks, our own sampling, the verifier's run |
 | `train/local.py` | adds the order around each electron to a state |
-| `train/pull.py`, `cost.py`, `freeze.py` | the pull: put it in, what it costs; when random starts are crystals |
+| `train/grow.py` | adds moves that depend on the order, or one more round, to a state without changing it |
+| `train/ramp.py`, `freeze.py` | the ramp: put it in and see what it costs at rest; when random starts are crystals |
 | `train/starts.py` | do tight clusters of electrons come apart |
 | `train/own.py`, `final.py` | our own sampling run; the numbers of a state alone, for the verifier |
 | `train/worth.py`, `gain.py` | what each group of numbers of a trained state is worth; what the order around each electron would gain |

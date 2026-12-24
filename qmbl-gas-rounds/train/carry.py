@@ -142,8 +142,24 @@ def two_kinds(p, like=0.5):
             v = np.concatenate([v[:, :G], v], 1)
         elif a == 'h' and k != a:
             v = np.concatenate([like * v, (1 - like) * v])
+        elif a == 'D' and k != a:  # every row holds e, E, B, C, A, L
+            shapes = [p[b + k[1:]].shape for b in 'eEBCAL']
+            parts = np.split(v, np.cumsum([np.prod(b, dtype=int) for b in shapes])[:-1], 1)
+            v = np.concatenate([np.tile(b.reshape(len(v), *c), (1, *(2,) * len(c))).reshape(len(v), -1) for b, c in zip(parts, shapes)], 1)
         out[k] = v
     return out
+
+
+def without_order(p):
+    """a liquid from a crystal whose moves depend on the order: they take the numbers that belong to no order at all"""
+    p = dict(complete(p))
+    for r in range(len(p['top'])):
+        rows, y = p[f'D{r}'], -p['mid'][r, 0] / p['mid'][r, 1]
+        add = sum((y ** (j + 1) * v for j, v in enumerate(rows)), np.zeros(rows.shape[1]))
+        for k in 'eEBCAL':
+            m = p[f'{k}{r}'].size
+            p[f'{k}{r}'], add = p[f'{k}{r}'] + add[:m].reshape(p[f'{k}{r}'].shape), add[m:]
+    return {**p, **switched(p, 0)}
 
 
 if __name__ == '__main__':
@@ -180,7 +196,9 @@ if __name__ == '__main__':
     w = np.where(r < 0.5, 1e-4, np.where(r < 1.2, 0.3, 1.0))
     rounds, kinds = len(p0['top']), len(p0['u0'])
     value = lambda u: np.asarray(radial(jnp.asarray(r), c0.rc, K0)) @ u
-    p = {k: v for k, v in p0.items() if k not in ('order', 'star', 'f', 'm', 'lattice', 'down', 'pull')}
+    if liquid and crystal:
+        p0 = without_order(p0)
+    p = {k: v for k, v in p0.items() if k not in ('order', 'star', 'f', 'm', 'lattice', 'down', 'ramp')}
     u0 = [pairs(c0, u / g0, p0['c'] / g0, c1, K1, sh1) for u in p0['u0']]
     p['u0'], p['c'] = g1 * np.array([u for u, _, _ in u0]), g1 * np.mean([c for _, c, _ in u0], 0)
     if liquid and crystal:
@@ -191,7 +209,7 @@ if __name__ == '__main__':
         for k in 'HVWJNO':
             p[f'{k}{q}'] = p0[f'{k}{q}'] * g1 / g0
     p['b'] = np.interp(np.sqrt(c1.shells[:sh1]), np.sqrt(c0.shells[:sh0]), p0['b'])
-    p['reach'] = np.minimum(p0.get('reach', c0.rc), c1.rc)
+    p['reach'], p['span'] = np.minimum(p0.get('reach', c0.rc), c1.rc), np.minimum(p0['span'], c1.rc)
     if a.fresh:
         assert liquid
         p['u0'], p['c'], off = theory(c1, rs1, ups, downs, K1, sh1)

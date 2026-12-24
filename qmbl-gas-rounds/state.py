@@ -14,8 +14,10 @@ Orbitals phi_j are sums of waves cos(q y + phase). Crystal: one orbital for each
 Brillouin zone; the higher waves of a class have a share that depends on their energy alone (`t`). The lattice moves with the electrons, its place is read off the phases of its own density
 waves, so the total momentum is zero. Liquid: single waves, which also take the electrons of a crystal that are more than its sites.
 Order: Q, the strength of the density waves of the lattice (`order`: their wave vectors and signs for down spins) over the whole cell, is known to the state. A polynomial of Q is part of U at
-the coordinates of every round (`f`), and every round moves the electrons along these waves by a polynomial of Q (`m`). U can also have a pull (`pull`) for
-waves that are far weaker than in a crystal, which crystals hardly feel; with it random starts freeze soon.
+the coordinates of every round (`f`), and every round moves the electrons along these waves by a polynomial of Q (`m`). A ramp (`ramp`: strength and limit for
+every star) lets log psi climb with Q at the last coordinates as long as Q is below what the crystal has at rest: with it random starts freeze soon.
+The numbers e, E, B, C, A, L of a round can depend on the order too (`D`: what they gain with y and y^2): y_i is the mean over the electrons around i of how well each fits the lattice that all
+form together (`span`: how far around, 0: the whole cell, where y is Q), less its mean value and in units of `mid`.
 
 Lifts (`cq`, liquids with both spins): psi is multiplied by 1 + sum over pairs of electrons of opposite spin that are lifted from occupied waves k, l to empty waves K, L = k + l - K,
 the amplitude a law of the lift energy D = K^2 + L^2 - k^2 - l^2 and the transfer q = K - k: sum_bs cq_bs exp(-LIFT_B[b] D - LIFT_S[s] q^2) over the volume.
@@ -159,7 +161,9 @@ def build(instance):
         A, B, count = C.mean(0), S.mean(0), star.sum(0)
         Q = ((A**2 + B**2) @ star / count)[:, None] ** jnp.arange(4)
         U = n * (p['f'][s] * Q[:, 1:]).sum()
-        if s == len(p['m']):
+        if s == len(p['m']):  # the last coordinates; the ramp: on the way from disorder to order log psi climbs steeply with the order, in the crystal at rest nothing changes
+            if 'ramp' in p:
+                U = U - n * (p['ramp'][:, 0] * jnp.clip(1 - Q[:, 1] / p['ramp'][:, 1], 0, None) ** 3).sum()
             return U, 0.0
         w = star @ ((p['m'][s] * Q[:, :3]).sum(1) / count) * D / (G**2).sum(1)
         return U, -(S * A - C * B) @ (G * w[:, None])
@@ -173,6 +177,13 @@ def build(instance):
         co, si = C[:, None] * C + S[:, None] * S, S[:, None] * C - C[:, None] * S
         q = jnp.einsum('ijm,ijk,kt->itm', win, co, star / count).reshape(n, -1)
         return q, -jnp.einsum('ijm,ijk,kt,ka->itma', win, si, star * c.dim / (count * (G**2).sum(1)[:, None]), G).reshape(n, -1, c.dim)
+
+    def fits(p, z, r2):  # how well the electrons around each electron fit the lattice that all form together, weights (1 - (r / span)^2)^3; without a span the mean over the cell, Q
+        G, last = p['order'], jax.nn.one_hot(p['star'].astype(int), p['f'].shape[1])[:, -1]  # the last star: waves of the charge
+        up, a = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, G[:, -1]), z @ G[:, :-1].T
+        C, S = up * jnp.cos(a), up * jnp.sin(a)
+        W = jnp.where(off & (p['span'] > 0), jnp.clip(1 - r2 / jnp.maximum(p['span'], 1e-9) ** 2, 0, None) ** 3, 1.0)
+        return W @ ((C * C.mean(0) + S * S.mean(0)) @ last) / last.sum() / W.sum(1)
 
     def lifted(y, h, K):  # the determinant with the occupied wave k (columns: 0, +h, -h) replaced by the empty wave K (rows), over the determinant
         ph = y @ h.T
@@ -221,9 +232,18 @@ def build(instance):
                 w = (h[:, i] * h[:, j]) @ p[f'H{s}'] + (v[:, i] * v[:, j]).sum(-1) @ p[f'V{s}']
                 i, j = np.triu_indices(L)
                 w = w + (Q[:, i] * Q[:, j]).sum((-1, -2)) @ p[f'W{s}']
-                xi = jnp.einsum('il,ila->ia', p[f'e{s}'] + h @ p[f'E{s}'].T, v) + jnp.einsum('lm,ilab,imb->ia', p[f'B{s}'], Q, v)
-                far = jnp.einsum('ijl,jl->ij', g, h @ p[f'C{s}'].T) + jnp.einsum('ijl,jla,ija->ij', g, jnp.einsum('lm,jma->jla', p[f'L{s}'], v), d)
-                xi = xi + jnp.einsum('ij,ija->ia', far, d) + jnp.einsum('ijl,jla->ia', g, jnp.einsum('lm,jma->jla', p[f'A{s}'], v))
+                sizes = [p[f'{k}{s}'].shape for k in 'eEBCAL']
+                numbers = jnp.concatenate([p[f'{k}{s}'].ravel() for k in 'eEBCAL'])[None]  # of the moves
+                if f'D{s}' in p and p[f'D{s}'].size:  # they depend on the order around each electron
+                    y = [(fits(p, z, r2) - p['mid'][s, 0]) / p['mid'][s, 1]]
+                    for _ in p[f'D{s}'][1:]:  # its powers
+                        y.append(y[-1] * y[0])
+                    numbers = numbers + jnp.stack(y, 1) @ p[f'D{s}']
+                numbers = jnp.split(jnp.broadcast_to(numbers, (n, numbers.shape[1])), np.cumsum([np.prod(k) for k in sizes])[:-1], 1)
+                e1, E1, B1, C1, A1, L1 = (a.reshape(n, *k) for a, k in zip(numbers, sizes))
+                xi = jnp.einsum('il,ila->ia', e1 + jnp.einsum('ilm,im->il', E1, h), v) + jnp.einsum('ilm,ilab,imb->ia', B1, Q, v)
+                far = jnp.einsum('ijl,jl->ij', g, jnp.einsum('jlm,jm->jl', C1, h)) + jnp.einsum('ijl,jla,ija->ij', g, jnp.einsum('jlm,jma->jla', L1, v), d)
+                xi = xi + jnp.einsum('ij,ija->ia', far, d) + jnp.einsum('ijl,jla->ia', g, jnp.einsum('jlm,jma->jla', A1, v))
                 if f'J{s}' in p and p[f'J{s}'].size:
                     q, way = seen(p, p[f'q{s}'].size // WINDOWS, z, d, r2)
                     q = q - p[f'q{s}']
@@ -239,11 +259,6 @@ def build(instance):
             a = x @ (2 * np.pi * jnp.linalg.inv(p['lattice']))
             m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['down'])
             z = z - jnp.arctan2((m * jnp.sin(a)).sum(0), (m * jnp.cos(a)).sum(0)) / (2 * np.pi) @ p['lattice']
-        if 'pull' in p:  # waves of the lattice (its first star) far weaker than in a crystal pull the electrons, so that random starts freeze soon
-            a = x @ p['order'][:, :-1].T
-            m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['order'][:, -1])
-            q = ((m * jnp.cos(a)).sum(0) ** 2 + (m * jnp.sin(a)).sum(0) ** 2) / n**2
-            U = U - p['pull'][0] * n * (jnp.clip(1 - q / p['pull'][1], 0, None) ** 3 * (p['star'] == 0)).sum() / (p['star'] == 0).sum()
         sign, val = 1.0, U
         for i, (lo, hi) in enumerate([(0, nup), (nup, n)][: 1 + (nup < n)]):
             w = p['wave'][i][: hi - lo]  # (orbital, wave, [q, phase, weight, energy above the orbital's lowest wave])

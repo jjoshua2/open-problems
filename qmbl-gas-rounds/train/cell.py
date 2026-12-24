@@ -2,6 +2,7 @@
 python cell.py SOURCE.npz INSTANCE.json FOLDER [--iters 25] [--nw 2048] [--until train|check|score] ...
 
 carry   SOURCE becomes a start for this cell (carry.py)
+grow    with --grow: new numbers for the state (grow.py)
 train   Newton steps with the measured curvature of the energy (train.py)
 freeze  crystals: do random starts become crystals within the burn-in of the verifier (freeze.py)?
 starts  do tight clusters of electrons come apart (starts.py)?
@@ -28,6 +29,7 @@ if __name__ == '__main__':
     ap.add_argument('--kinds', type=int, default=0)
     ap.add_argument('--liquid', action='store_true')
     ap.add_argument('--walkers', type=int, default=512, help='of the start')
+    ap.add_argument('--grow', default='', help="options of grow.py, for example '--order 2 --round'")
     ap.add_argument('--burn', type=int, default=100)
     ap.add_argument('--settle', type=float, default=0.4)
     ap.add_argument('--own', type=int, default=32768, help='samples of our own sampler')
@@ -58,7 +60,9 @@ if __name__ == '__main__':
             sys.exit()
 
     step('carry', 'carry.py', a.source, a.instance, F('start.npz'), '--walkers', a.walkers, *(['--kinds', a.kinds] if a.kinds else []), *(['--liquid'] if a.liquid else []))
-    step('train', 'train.py', F('start.npz'), F('train.npz'), '--iters', a.iters, '--nw', a.nw, '--clip', 0.2, '--burn', a.burn, '--settle', a.settle)
+    if a.grow:
+        step('grow', 'grow.py', F('start.npz'), F('grown.npz'), *a.grow.split())
+    step('train', 'train.py', F('grown.npz' if a.grow else 'start.npz'), F('train.npz'), '--iters', a.iters, '--nw', a.nw, '--clip', 0.2, '--burn', a.burn, '--settle', a.settle)
     if crystal:
         step('freeze', 'freeze.py', F('train.npz'), 256, max(2000, 20 * n))
     step('starts', 'starts.py', F('train.npz'), 252, 5120)
