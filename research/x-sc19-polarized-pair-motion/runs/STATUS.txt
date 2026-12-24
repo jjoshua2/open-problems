@@ -1,3 +1,4 @@
-Checkpoint 2026-12-24 09:13 EST. Still running in background (leave them):
-- energy theory rs1 seed77, rs2 seed77, rs5 seed21, rs10 seed21 (200k samples each), started 08:58
-- train rs1 and rs2 (3 steps, 36000 samples), started 09:01; step 1 saved as states/trained/rs{1,2}_r_step1.txt
+Checkpoint 2026-12-24 10:02 EST. Still running in background (leave them):
+- verifier v1.14.3 score of theory rs 1 (states/packaged/theory_rs1), seed 1, started 09:28; progress in verify/score_theory_rs1_seed1.progress (8192/65536 at 10:01, ~4 min per 4096 samples, so roughly 50-60 more minutes)
+- independent energy of trained rs 5 and rs 10 (states/trained/rs{5,10}_trained_final.txt, 200k, seed 21), started 09:58
+Next: when the rs 1 score ends (verify/scores.out), run logpsi-check and score for the chosen rs 2 state with verify/score_one.sh 2 <packaged_dir> <tag> 1, strictly alone.
