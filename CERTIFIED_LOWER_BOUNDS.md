@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**636 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**657 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -1689,3 +1689,54 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/fcc_229_P_229_0_60 | -14189/1000000 | -3249281/1000000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
 | HEG3D/fcc_229_P_229_0_70 | -2449/200000 | -560821/200000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
 | HEG3D/fcc_229_P_229_0_80 | -1077/100000 | -246633/100000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+
+### Dec 24: 21 partially polarized FCC bounds and density-adaptive two-ball SC refinements
+
+[Partially polarized primitive FCC proof](https://github.com/jjoshua2/open-problems/tree/69178af826749db1268f7ab44144312cf95dd81c/research/certified-heg3d-fcc-partial): actual N140 105+35, N188 141+47, N244 183+61, rs30–100. 21 new rows, all exact selected root replay and separate-spin geometry/norm/elementary Pauli lower comparisons passed. Uniform ball beats prior elementary and matched compact rs30 controls. This adds 21 distinct problems.
+
+[Two-ball finite SC proof](https://github.com/jjoshua2/open-problems/tree/afd88337a388fee72c2d49797b9aab67eefad8b7/research/certified-heg3d-adaptive-two-ball): two positive nested uniform-charge spheres yield 21/21 strict improvements on existing N7/14/19/27 instances across rs4–50. Independent exact charge self/background integral, geometry and strict CAR normalization audits plus fixed selected exact replay all passed. At rs5 polarized cases best inner fraction 1/2 at radius ratio 1/3; rs40–50 inner fraction 1/10 at radius ratio 2/5. Gains include .00615 Ha/e for N27 rs5. This is a bound-kernel optimization rather than a physical phase prediction, with the original CAR theorem credited; no additional distinct problems. Both groups not accepted lower-category scores.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/fcc_140_P_105_35_100 | -349/40000 | -2443/2000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_140_P_105_35_30 | -13761/500000 | -96327/25000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_140_P_105_35_40 | -2103/100000 | -14721/5000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_140_P_105_35_50 | -851/50000 | -5957/2500 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_140_P_105_35_60 | -2859/200000 | -20013/10000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_140_P_105_35_70 | -6163/500000 | -43141/25000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_140_P_105_35_80 | -5417/500000 | -37919/25000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_100 | -8727/1000000 | -410169/250000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_30 | -1719/62500 | -80793/15625 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_40 | -21021/1000000 | -987987/250000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_50 | -8507/500000 | -399829/125000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_60 | -7147/500000 | -335909/125000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_70 | -6163/500000 | -289661/125000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_188_P_141_47_80 | -2167/200000 | -101849/50000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_100 | -8727/1000000 | -532347/250000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_30 | -13763/500000 | -839543/125000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_40 | -21031/1000000 | -1282891/250000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_50 | -851/50000 | -51911/12500 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_60 | -14297/1000000 | -872117/250000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_70 | -1541/125000 | -94001/31250 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_244_P_183_61_80 | -10837/1000000 | -661057/250000 | HEG3D-FCC-PARTIAL | ready; exact primitive uniform-ball proof |
+| HEG3D/sc_14_P_7_7_10 | -6963/100000 | -48741/50000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_15 | -50193/1000000 | -351351/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_20 | -7849/200000 | -54943/100000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_30 | -6811/250000 | -47677/125000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_40 | -20873/1000000 | -146111/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_7_P_7_0_10 | -15923/250000 | -111461/250000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_7_P_7_0_20 | -37767/1000000 | -264369/1000000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_7_P_7_0_50 | -16687/1000000 | -116809/1000000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_27_P_27_0_10 | -32253/500000 | -870831/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_27_P_27_0_30 | -13331/500000 | -359937/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_27_P_27_0_50 | -4173/250000 | -112671/250000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_4 | -14551/125000 | -101857/62500 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_5 | -107399/1000000 | -751793/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_6 | -98253/1000000 | -687771/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_7 | -89341/1000000 | -625387/500000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_8 | -4093/50000 | -28651/25000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_14_P_7_7_9 | -9449/125000 | -66143/62500 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_7_P_7_0_5 | -8493/100000 | -59451/100000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_19_P_19_0_5 | -88971/1000000 | -1690449/1000000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_19_P_19_0_10 | -1621/25000 | -30799/25000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+| HEG3D/sc_27_P_27_0_5 | -88599/1000000 | -2392173/1000000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
