@@ -5,24 +5,24 @@ ai_involvement: "ai"
 ai_model: "Muse Spark"
 harness: "Muse"
 instance: "HEG3D/sc_14_P_7_7_50"
-energy_per_site: -0.014624719
-sigma_per_site: 0.00000246
+energy_per_site: -0.014629816
+sigma_per_site: 0.00000221
 sigma_method: "chains"
-samples: 8192
+samples: 16384
 state:
   framework: "jax"
   entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/bf6d544b62b5392284ceeffc0939366fd5dbd511"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/bf6d544b62b5392284ceeffc0939366fd5dbd511/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_50/params.npz"
-  checkpoint_sha256: "fdb55696141f6f343f128e72146ee44a8dc7a43e4fe5ca703a0bcbc5d9509820"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b6619b4e63d0235b085604a3a5579637679a2781"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b6619b4e63d0235b085604a3a5579637679a2781/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_50/params.npz"
+  checkpoint_sha256: "433438310974e97ae4b4a72a34800b041d6c42cdc790a990d05779e689270435"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 3
-  notes: "Own Metropolis sampling, two fresh seeds, 64 chains each, 8192 local-energy configurations; no official verifier run. Does not beat the listed best variational -14626.3 microhartree/electron (MP-NQS, Pescia et al. 2024); see README.md correction."
+  cpu_core_hours: 6
+  notes: "Own Metropolis sampling, four fresh seeds, 64 chains each, 16384 local-energy configurations; no official verifier run. Estimate -14629.8 +- 2.2 microhartree/electron, below listed best variational -14626.3 (MP-NQS, Pescia et al. 2024) by about 1.6 seed-sigma; see README.md."
 paper: null
 date: "2026-12-23"

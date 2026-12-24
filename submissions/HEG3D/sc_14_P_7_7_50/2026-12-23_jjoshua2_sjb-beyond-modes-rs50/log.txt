@@ -97,3 +97,26 @@ SR training energies (not claimed; chains carried over between steps, drifted lo
 One further SR step (sr2_it6) measured -14610.90 uHa/e on its training bank and was rejected.
 No official verifier run and no op_verify.py logpsi-check: own sampler/evaluator only.
 Symmetry, compression and kinetic-balance checks are in the JSON blocks above.
+
+Improvement round (2026-12-23, Muse): two further SR steps from the
+five-step state (eta=3, shift 0.003, 48 chains, 1536 configs/step,
+500-sweep burn-in; predicted gains 0.56, 0.81 uHa/e; training-bank
+energies -14618.07, -14640.46 uHa/e, not claimed - slow mode drift).
+Fresh direct validation of the seven-step state, same protocol as
+above, four seeds x 64 chains, 16384 local-energy configurations:
+  seed 2026122301 E -14624.485759207211 logpsi 13.127701421701861
+  seed 2026122311 E -14634.737784670306 logpsi 13.14382501563276
+  seed 2026122321 E -14628.297337999677 logpsi 13.029961539316758
+  seed 2026122331 E -14631.744183664734 logpsi 13.019632033383477
+  pooled E -14629.816266385482 uHa/e, block SE 1.7615066283191168,
+  seed SEM 2.2109511053370654 (quoted sigma 2.21e-6 Ha/e)
+  R-hat E 1.037/1.041, logpsi 1.164/1.174 (seed pairs)
+  kinetic diff pooled -5.277554148008706 +- 11.500704646404033 uHa/e
+  compression logpsi monotonic: c=1.0: 12.66/13.26, 0.8: 6.10/6.88,
+  0.6: -10.79/-11.62, 0.15: -294.10/-300.47 (seed pairs)
+  compressed-start (0.3): logpsi 13.101806520095014, E -14604.00776334406, n=512
+  symmetry: swap sign flip, logpsi diff 1.4210854715202004e-14;
+  translation diff 1.3145040611561853e-13
+Listed best variational -14626.3 uHa/e (MP-NQS, Pescia et al. 2024);
+projected FN-DMC -14628.7. Margin over listed variational 3.5 uHa/e,
+about 1.6 seed-sigma. No official verifier run.
