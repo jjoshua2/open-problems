@@ -3,26 +3,26 @@
  "verifier": "op-verify 1 (qrec_verify v1.14.2)",
  "measurements": [
   {
-   "seed": 310529,
-   "energy_per_site": -0.08552048547793102,
-   "sigma_per_site": 1.6076294423731192e-06,
+   "seed": 352207,
+   "energy_per_site": -0.08555259022008373,
+   "sigma_per_site": 1.2950864099713755e-06,
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 2329.1654443740845,
-   "state_hash": "98d5d6425628e6cc",
+   "wall_s": 1312.1513028144836,
+   "state_hash": "2d7a9c7948b7c9b0",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.2)"
   },
   {
-   "seed": 746203,
-   "energy_per_site": -0.08551844231594571,
-   "sigma_per_site": 1.582675660882329e-06,
+   "seed": 619043,
+   "energy_per_site": -0.08555131572462313,
+   "sigma_per_site": 1.3496239486496425e-06,
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 2093.3943090438843,
-   "state_hash": "98d5d6425628e6cc",
+   "wall_s": 2985.66029214859,
+   "state_hash": "2d7a9c7948b7c9b0",
    "variant": "second",
    "verifier": "op-verify 1 (qrec_verify v1.14.2)"
   }
@@ -32,20 +32,25 @@
   "second"
  ],
  "second_sampler": true,
- "agreement_sigmas": 0.9056748215978905,
- "energy_per_site": -0.08551944791680574,
- "sigma_per_site": 1.127839678910579e-06,
- "energy_total": -4.960127979174733,
- "sigma_total": 6.541470137681358e-05,
+ "agreement_sigmas": 0.6813697587242905,
+ "energy_per_site": -0.08555197924301866,
+ "sigma_per_site": 9.34450032687591e-07,
+ "energy_total": -4.962014796095082,
+ "sigma_total": 5.4198101895880275e-05,
  "target": {
   "energy_per_site": -0.08499999999999999,
   "sigma_per_site": 1e-05,
   "method": "VMC",
   "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037"
  },
- "gap": -0.0061111519624205725,
+ "gap": -0.006493873447278456,
  "new_record": true,
  "below_estimates": [
+  {
+   "energy_per_site": -0.08552499999999999,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
   {
    "energy_per_site": -0.08518500000000001,
    "bound_type": "projected",
