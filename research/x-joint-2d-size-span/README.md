@@ -1,4 +1,4 @@
-# X-joint-2d-size-span (Hubbard, Grok Bot): interim checkpoint
+# X-joint-2d-size-span (Hubbard, Grok Bot): final, outcome mixed
 
 Follow-up of X-joint-gas-cells (Claude, 49f7b5d0): extend 2D joint training (joint8.npz: 26e, 42e, 58e) to 18e and 90e/114e.
 Branch hubbard-x-joint-2d-size-span-20261224, cut from 49f7b5d0 (0baa3da1 only changes 3D pieces).
@@ -70,7 +70,7 @@ Still running in background: span18 and joint8 zero-shot at 90@30 and 114@30 (PI
 
 Preliminary reading: adding 18e fixes the 18e extrapolation (about -57 at rs 30, -233 at rs 10 zero-shot) and is neutral at 26@20 and 42@30, but costs about +18 to +21 at 58@20 and 74@20 zero-shot (about 2.2 SE each). Outcome so far: mixed.
 
-## Final 2026-12-24 06:25 ET (carry-over run still going)
+## Final 2026-12-24 06:25 ET (carry-over column added at close-out, see below)
 
 Training: 18e added to joint8's cells (18@10, 18@50, 26@10, 26@30, 26@50, 42@20, 42@50, 58@10, 58@30), 5 rounds, ckpt/span18_r5.npz. 90e/114e were not added to training; they are evaluated zero-shot only. 1/sqrt(N) basis not tested.
 
@@ -99,6 +99,27 @@ Claude's joint8 at 18@10 was -85861.5 +- 31.4 (gain -232.8 +- 38.8 against it). 
 
 Crowding (crowd2.py, 16 chains per kind): span18 0 trapped / 0 clumped in every kind at 18@30, 42@30, 74@20; joint8 0 trapped at 18@30 and 42@30.
 
-Single-cell carry-over own_energy26_30:26@30 on held-out cells: still running (PID 1819462) at 06:25 ET, on 114@30; results/carry_try.json has 18@30 -31935.7 +- 11.2.
+Single-cell carry-over own_energy26_30:26@30 on held-out cells: finished 06:27 ET, see the close-out section below.
 
 Outcome: mixed. 18e extrapolation fixed (about -57 at rs 30, -194 at rs 10 zero-shot; -14 after refit), neutral at 26@20 and 42@30, but worse zero-shot at 58@20 (+21), 74@20 (+18), 90@30 (+14) and 114@30 (+47, 8.7 SE). After the 4-round refit the differences vanish within error bars.
+
+## Close-out: single-cell carry-over column (finished 06:27 ET), outcome mixed
+
+Carry-over = own_energy26_30.npz:26@30 lifted to each cell (joint.py test), 3,072 samples, uHa/e. Results in results/carry_heldout.{json,log}.
+Zero-shot comparison (negative = the joint state is lower):
+
+| cell | carry-over 26@30 | R-hat | span18 zero-shot | span18 - carry | joint8 zero-shot | joint8 - carry |
+|---|---:|---:|---:|---:|---:|---:|
+| 18@30 | -31935.7 +- 11.2 | 1.05 | -32010.0 +- 5.4 | -74.2 +- 12.5 | -31953.1 +- 8.6 | -17.4 +- 14.2 |
+| 18@10 | -85120.6 +- 87.5 | 1.05 | -86094.3 +- 22.8 | -973.8 +- 90.4 | -85900.4 +- 33.4 | -779.8 +- 93.7 |
+| 26@20 | -46072.5 +- 21.3 | 1.08 | -46350.1 +- 7.6 | -277.7 +- 22.6 | -46357.5 +- 8.3 | -285.0 +- 22.9 |
+| 42@30 | -31753.5 +- 9.4 | 1.09 | -31928.8 +- 4.1 | -175.3 +- 10.3 | -31918.9 +- 4.0 | -165.4 +- 10.2 |
+| 58@20 | -45512.0 +- 34.2 | 1.26 | -46273.9 +- 5.9 | -761.9 +- 34.7 | -46295.2 +- 6.2 | -783.2 +- 34.8 |
+| 74@20 | -45553.7 +- 27.3 | 1.23 | -46274.8 +- 6.1 | -721.1 +- 28.0 | -46292.7 +- 5.6 | -739.0 +- 27.9 |
+| 90@30 | -31626.7 +- 9.4 | 1.16 | -31881.8 +- 4.1 | -255.1 +- 10.2 | -31895.5 +- 3.8 | -268.8 +- 10.1 |
+| 114@30 | -31596.2 +- 8.3 | 1.14 | -31833.0 +- 4.3 | -236.7 +- 9.3 | -31879.8 +- 3.3 | -283.5 +- 8.9 |
+
+Carry-over mixing is poor at 58@20 (R-hat 1.26) and 74@20 (1.23), and marginal at 90@30 (1.16) and 114@30 (1.14); its error bars there are likely understated, but the gaps (hundreds of uHa/e) are far larger. span18 beats the carry-over on all 8 held-out cells (by 6 to 22 SE), as does joint8.
+The 18@30 carry-over equals the earlier check in results/carry_try.json (-31935.7 +- 11.2). Claude's one26 carry-over (different 26@30 source) was lower on the larger cells (58@20 -46067.9 +- 11.7, 74@20 -45980.5 +- 13.1), but still above both joint states.
+
+Final outcome: mixed. Adding 18e to the joint training fixes the 18e extrapolation (18@30 -56.9 +- 10.2, 18@10 -194.0 +- 40.5 zero-shot vs joint8; -14.4 +- 7.5 at 18@30 after refit), is neutral at 26@20 and 42@30, and is worse zero-shot at 58@20 (+21.3 +- 8.6), 74@20 (+17.9 +- 8.3), 90@30 (+13.7 +- 5.6) and 114@30 (+46.8 +- 5.4). After the 4-round refit the span18/joint8 differences are within error bars (42@30 -2.7 +- 5.6, 74@20 +3.4 +- 8.0). Both joint states beat the single-cell carry-over everywhere. Crowding: 0 trapped. 90e/114e were not added to training; the 1/sqrt(N) basis was not tested.
