@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 140 formulas, 93 pieces of code, 61 ideas.
+87 papers and other teams' entries, 158 formulas, 105 pieces of code, 63 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -26,6 +26,8 @@ How to add an entry: [README.md](README.md).
 |---|---|---|---|---|
 | [Energy, gradient and exact curvature for linear amplitude coefficients](formulas/amplitude-response-derivatives.md) | standard | checked | HEG2D, HEG3D | E-053, E-165, V-030, V-035 |
 | [Best step along one amplitude direction, and joint node and amplitude solve](formulas/amplitude-step-and-block-solve.md) | ours | derived | HEG2D, HEG3D | E-149, E-116, E-152, E-157, V-083, E-150 … |
+| [anchor-state-scalable](formulas/anchor-state-scalable.md) |  |  |  |  |
+| [Subtract the reference gradient when transporting a scalar amplitude in density](formulas/anchored-density-response.md) | ours | derived | HEG2D | Q-06 |
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
@@ -33,14 +35,17 @@ How to add an entry: [README.md](README.md).
 | [Bond-orientational order with shared electrons removed](formulas/bond-order-without-shared-electrons.md) | ours | derived | HEG2D | F-028, F-026, F-018, E-013, E-014, E-020 … |
 | [Bounded and slowly growing gates for log amplitude corrections](formulas/bounded-log-gates.md) | ours | derived | HEG2D, HEG3D | E-121, V-101, V-084, F-117, V-016, F-141 |
 | [The 20-term periodic field with cap 1.5, as packaged in three 2D entries](formulas/bounded-periodic-field-2d.md) | ours | checked | HEG2D | E-094, E-093, V-101, V-019 |
+| [Transverse displacement from charge sidebands without assigning particles to lattice sites](formulas/bragg-displacement-fields.md) | ours | derived | HEG2D | Q-06 |
 | [Bridging intermediate distributions for overlap and exchange coupling of pinned crystals](formulas/bridging-intermediate-overlap.md) | ours | derived | HEG2D, HEG3D | O-37, F-120 |
 | [Smooth cap for the positive squared-displacement Jastrow term](formulas/capped-displacement-square.md) | ours | derived | HEG2D | E-049, E-050, E-089, E-090, V-053, F-095 |
 | [One response direction for all charge-shell changes](formulas/charge-shell-response-row.md) | ours | derived | HEG2D | E-069, E-070, E-085, F-076 |
 | [Carry a fitted charge Jastrow to another particle number](formulas/charge-transfer-across-size.md) | ours | mismatch | HEG2D | V-057, V-058, F-066, F-069, F-070, E-059 … |
 | [Oscillator price of the motion, amplitude and their interaction](formulas/collective-oscillator-costs.md) | ours | derived | HEG2D | E-063, E-070, E-085, F-072, F-074, F-079 |
+| [Exact singlet projection of a collinear Slater determinant](formulas/collinear-singlet-pencil.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [How two verifier runs become one entry](formulas/combining-two-measurements.md) | standard | checked | all | E-137, E-138 |
 | [Compression gate: do the samples carry the weight of the wavefunction?](formulas/compression-gate.md) | standard | checked | HEG2D, HEG3D, Hchain | F-141, F-095, F-097, V-107 |
 | [Bound on how often a compressible configuration can occur](formulas/compression-probability-bound.md) | ours | derived | HEG2D, HEG3D | F-141, F-095, E-049, E-098, V-107 |
+| [Connected orientational correlation with split-sample covariance control](formulas/connected-orientational-covariance-control.md) |  |  |  |  |
 | [Constraining backflow coefficients for zero like-spin contact slope](formulas/constrained-backflow-contact-slope.md) | ours | derived | HEG3D, HEG2D | N-08, F-068, F-097 |
 | [Error of the electron contact slope caused by backflow and a coordinate map](formulas/contact-slope-after-flow.md) | ours | derived | HEG2D | E-065, E-066, F-068 |
 | [Curvature of the motion/amplitude cost ratios in density](formulas/cost-ratio-curvature.md) | ours | derived | HEG2D | O-24, E-060, E-087, E-169, F-077 |
@@ -48,9 +53,11 @@ How to add an entry: [README.md](README.md).
 | [Cross-width three-electron and bounded four-electron Jastrow features in 2D](formulas/cross-width-and-four-electron-features-2d.md) | ours | checked | HEG2D | V-068, E-092, E-093, E-094 |
 | [Crossover form for the motion-amplitude interaction at high density](formulas/crossover-interaction-law.md) | ours | derived | HEG2D | O-13, F-100 |
 | [Crowding term: several strong neighbors at once](formulas/crowding-term.md) | ours | derived | HEG2D, HEG3D | V-002, E-009, E-105, V-088, F-005, F-006 … |
+| [Quadratic charge and Bragg-triangle coefficients on a transferable triangular mesh](formulas/crystal-density-mesh.md) | ours | derived | HEG2D | Q-06 |
 | [Low density energy of the electron crystal on finite cells: Madelung, zero point, first anharmonic term](formulas/crystal-energy-expansion.md) | ours | derived | HEG2D, HEG3D | E-120, V-081, F-122 |
 | [Periodic localized orbitals and the crystal pair factor](formulas/crystal-orbitals-and-pair-factor.md) | ours | derived | HEG2D, HEG3D | V-013, V-077, E-016, F-121, E-012, F-004 … |
 | [One-parameter change of the spin Jastrow that keeps the cusp](formulas/cusp-free-spin-direction.md) | ours | derived | HEG2D, HEG3D | V-015, F-021, F-019, E-018, E-019, F-102 … |
+| [Gradient projection from the full density mesh to an interpolated subspace](formulas/density-mesh-compression.md) | ours | derived | HEG2D | Q-06 |
 | [Charge and spin bispectrum: three density waves that close a triangle](formulas/density-triangles.md) | ours | mismatch | HEG3D, HEG2D | V-096, E-113, E-122, E-108 |
 | [Determinant ratio for one hop, and the rank-one updates](formulas/determinant-hop-ratio-and-rank-one-update.md) | standard | checked | Hubbard, tJ | E-130, E-132 |
 | [Difference of gains cannot beat marginal error bars; direct paired difference sizing](formulas/difference-of-gains-resolution.md) | ours | derived | HEG2D, all VMC | O-18, E-079, E-080 |
@@ -70,6 +77,7 @@ How to add an entry: [README.md](README.md).
 | [Probe noise of the flow determinant grows linearly in N at fixed step strength](formulas/flow-probe-noise-scaling.md) | ours | derived | HEG2D | E-166, O-46 |
 | [Determinant of one flow step from local blocks and one positive random probe](formulas/flow-volume-local-blocks.md) | ours | derived | HEG2D | E-166 |
 | [Four-step pair flow in front of the pairing state (PR 42)](formulas/four-step-gaussian-flow-backflow.md) | ours | mismatch | HEG2D | E-096, F-061, F-062 |
+| [frozen-j2-transfer-penalty](formulas/frozen-j2-transfer-penalty.md) |  |  |  |  |
 | [The 30-term pair, dipole and quadrupole block behind a logarithmic gate](formulas/gated-pair-dipole-quadrupole-block.md) | ours | checked | HEG2D, HEG3D | E-092, E-093, F-096, V-012, E-118, V-093 … |
 | [Periodic Gaussian density field and the displacement made from it](formulas/gaussian-density-field.md) | ours | derived | HEG2D | V-039, V-042, E-039, E-040, V-043 |
 | [Sum over reciprocal vectors on a grid with a Gaussian window](formulas/gaussian-mesh-fourier-sum.md) | paper | checked | HEG2D | E-166 |
@@ -93,20 +101,24 @@ How to add an entry: [README.md](README.md).
 | [Three-site amplitude factors on a lattice: direction, count and axis difference](formulas/lattice-three-site-factors.md) | ours | derived | Hubbard | N-10 |
 | [Linear method, and our joint step for orbitals and amplitude](formulas/linear-method-joint-step.md) | paper | checked | HEG2D, HEG3D | E-152, E-153, E-150, E-151, F-139 |
 | [Local energy and the two kinetic estimators (Laplacian and gradient)](formulas/local-energy-kinetic-estimators.md) | standard | checked | HEG2D, HEG3D, Hchain |  |
+| [Uniform exchange count and global spin recoloring for a localized singlet](formulas/localized-spin-recoloring.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [Energy of a wavefunction moved by a coordinate map, on draws from the original](formulas/mapped-state-energy-estimator.md) | standard | checked | HEG2D, HEG3D | E-163, F-038, F-062, F-063 |
 | [Empirical law for the motion-amplitude interaction energy](formulas/motion-amplitude-interaction-law.md) | ours | checked | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Backflow and pairing terms that move the nodes of the 14- and 26-electron states](formulas/moved-node-backflow-and-pairing.md) | ours | derived | HEG3D, HEG2D | V-098, V-097, V-099, V-080, V-105, F-106 … |
 | [Energy of a matrix product state, and how it follows the discarded weight](formulas/mps-energy-and-truncation-error.md) | standard | checked | TFIsing, Impurity, Hubbard, tJ, J1J2 | E-137, E-141, E-143, E-144 |
 | [Nearest-neighbour backflow for a Hubbard determinant](formulas/nearest-neighbour-backflow-hubbard.md) | paper | unchecked | Hubbard | Q-10 |
 | [Four- and five-electron terms at pair cost](formulas/neighbor-star-contractions.md) | ours | derived | HEG2D, HEG3D | V-017, V-016, V-095, V-082, E-107, E-106 … |
+| [Nested inversion pairs give a highest-weight electron fluid at zero total momentum](formulas/nested-inversion-pairs.md) | standard | derived | HEG2D | Q-06 |
 | [Jastrow from a one-layer network on neighbor sums, with density triangles](formulas/neural-density-jastrow.md) | ours | mismatch | HEG2D | E-091, V-024, F-095 |
 | [Neutral Gaussian spectral kernel curvature a=2/(d+4) and its identifiability](formulas/neutral-gaussian-spectral-curvature.md) | ours | derived | HEG3D, HEG2D | O-34, V-087 |
 | [Why a backflow gain cannot be split into frozen nodal and amplitude corners, and the path-derivative replacement](formulas/node-amplitude-separation.md) | ours | derived | HEG2D, HEG3D | O-15 |
+| [Pointwise normalization of a projected singlet winding and its boundary twist](formulas/normalized-spin-winding.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [One-number Gaussian charge correction fitted on 13 electrons](formulas/one-coefficient-gaussian-charge.md) | ours | derived | HEG2D | V-064, E-078, F-082, F-083, F-084, V-066 |
 | [Open-shell triangular 16 Gamma nodal prescription](formulas/open-shell-triangular16-nodal.md) | ours | derived | HEG2D | O-26 |
 | [The fixed motion and amplitude layer in our size-transfer entries, with its number p](formulas/packaged-motion-amplitude-layers.md) | ours | mismatch | HEG2D | V-046, V-050, V-059, E-044, E-045, E-067 … |
 | [Electron-electron cusp in 2D and 3D, and how backflow breaks it](formulas/pair-cusp-with-backflow.md) | standard | mismatch | HEG2D, HEG3D | F-034, F-068, F-097, E-054, E-057, E-066 |
 | [Interaction of a short-range change with a charge change through the pair hole](formulas/pair-hole-interaction-estimate.md) | ours | mismatch | HEG2D | E-064, F-076 |
+| [Pairing discrete spin domains for zero-momentum projection](formulas/paired-domain-translations.md) | ours | derived | HEG2D | Q-06 |
 | [Paired energy differences and their error bars: jackknife over chains, forward and reverse, two-bank bridge](formulas/paired-energy-differences.md) | standard | checked | HEG2D, HEG3D, all VMC | E-005, V-089, V-002, E-153, V-105, E-116 |
 | [Splitting squares and triple products by the number of distinct electrons](formulas/particle-label-splits.md) | ours | derived | HEG2D | E-046, E-047, F-039, F-054 |
 | [Per-mode SNR constraint for a noisy quadratic step, with adaptive global blend](formulas/per-mode-snr-step-constraint.md) | ours | derived | HEG2D, HEG3D | O-45, E-150, E-151, E-152 |
@@ -131,9 +143,13 @@ How to add an entry: [README.md](README.md).
 | [Fitted spin dependence of the amplitude cost at 50 electrons](formulas/saturating-spin-response.md) | ours | checked | HEG2D | E-088, F-094, F-077, F-076, F-093 |
 | [Frozen scaled-coordinate transfer across rs, and translation-gain scaling](formulas/scaled-coordinate-rs-transfer.md) | ours | derived | HEG3D, HEG2D | N-01 |
 | [Shell count to hold a fixed physical wavenumber band as N grows (2D)](formulas/shell-count-scaling.md) | ours | derived | HEG2D | O-25, F-030, F-075, V-020, E-027 |
+| [Signed endpoint kinetic energy, Stein controls and pinned kinetic diagnostics](formulas/signed-kinetic-controls.md) | ours | derived | HEG2D, HEG3D | Q-06 |
+| [Two-sided energy comparison with signed momentum projection](formulas/signed-projection-bridge.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [One pairing determinant instead of two Slater determinants](formulas/singlet-pairing-determinant-2d.md) | standard | checked | HEG2D | E-095, V-070, E-092, V-098, E-125 |
+| [Woodbury reduction of the projected determinant drift](formulas/singlet-pencil-woodbury.md) | ours | derived | HEG2D | Q-06 |
 | [Energy of a total-spin singlet built on a polarized state](formulas/singlet-projection-energy.md) | ours | derived | HEG2D, HEG3D | V-001, E-148, E-147, E-146, E-006, V-072 … |
 | [The 36-parameter Slater-Jastrow-backflow base state, term by term](formulas/sjb-base-state.md) | standard | checked | HEG2D, HEG3D | V-023, V-067, V-071, E-114, F-034, F-095 |
+| [Soft upper limit on a logarithmic amplitude gate](formulas/smooth-ceiling-on-scalar-gate.md) | ours | derived | HEG2D | Q-06 |
 | [Null models for a suspected transition: cube rule, covariance transfer and cumulants](formulas/smooth-response-null-models.md) | ours | derived | HEG2D | V-008, V-005, V-006, E-011, V-003, E-004 … |
 | [Three-electron angular features in 3D from solid harmonics](formulas/solid-harmonic-three-body-3d.md) | ours | checked | HEG3D | E-112, F-130 |
 | [Interpolation weight between P+Q and spectral outer amplitudes](formulas/spectral-interpolation-weight.md) | ours | derived | HEG2D | O-16, V-052, F-060, E-051 |
@@ -142,6 +158,7 @@ How to add an entry: [README.md](README.md).
 | [Turn a balanced trial into a polarized one (half contrast rule)](formulas/spin-conversion-half-contrast.md) | ours | checked | HEG2D | E-058, F-065, V-057, E-059, E-055 |
 | [Spin Fourier operator \|S(q)\|^2 on an exact singlet: linear response by spin-flip ratios](formulas/spin-fourier-operator-singlet.md) | ours | derived | HEG3D | O-32, F-113 |
 | [J1-J2 and Heisenberg models in Pauli units, and the factor 4N](formulas/spin-models-pauli-units.md) | standard | checked | J1J2, Heisenberg | E-135, E-139, V-104 |
+| [spin-nematic-connected-estimator](formulas/spin-nematic-connected-estimator.md) |  |  |  |  |
 | [Spin-resolved conditional pair response for motion/amplitude costs](formulas/spin-resolved-pair-response.md) | ours | derived | HEG2D | O-22, F-075, F-074 |
 | [Spin-scalar pair operator: singlet/triplet channel Jastrow at exact total spin](formulas/spin-scalar-pair-operator.md) | ours | derived | HEG2D, HEG3D | O-02, F-068, F-034 |
 | [Spin-odd density-wave map, and why it moves the electron contact point](formulas/spin-wave-map-and-displaced-contact.md) | ours | mismatch | HEG2D | V-023, V-024, F-034 |
@@ -158,6 +175,7 @@ How to add an entry: [README.md](README.md).
 | [t-J Hamiltonian with the density term, and what a mismatch would cost](formulas/tj-hamiltonian-convention.md) | standard | checked | tJ | V-103, E-134 |
 | [Zero total momentum: projected crystal energy and the size of the gain](formulas/translation-projected-energy.md) | ours | derived | HEG2D, HEG3D | E-119, E-010, E-008, E-170, V-013, V-077 … |
 | [Transverse-field Ising convention, and the exact energy of the periodic chain](formulas/transverse-field-ising-convention.md) | standard | checked | TFIsing | E-137, E-138, E-139 |
+| [twist-offset-bragg-factor](formulas/twist-offset-bragg-factor.md) |  |  |  |  |
 | [Two-body response inside a determinant, with smoothed operators](formulas/two-body-response-on-determinant.md) | ours | checked | Hubbard | N-04 |
 | [Move with a cheap density, correct with the exact one](formulas/two-stage-block-acceptance.md) | paper | checked | all | E-161 |
 | [Overlap, off-diagonal energy and best mix of two states from samples of both](formulas/two-trial-bridge.md) | standard | checked | HEG2D, HEG3D | E-153, E-152 |
@@ -171,6 +189,7 @@ How to add an entry: [README.md](README.md).
 |---|---|---|---|
 | [A few smooth backflow terms on the 54, 74 and 114 electron states](ideas/backflow-for-large-cells.md) | mixed | HEG2D, HEG3D | V-075, V-073, E-104, E-005, F-003, F-007 … |
 | [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) | works | HEG2D, HEG3D | V-071, F-056, V-051 |
+| [Bath ordering entropy vs Schmidt tail (impurity)](ideas/bath-ordering-entropy-tail.md) | mixed | Impurity | O-42, F-135 |
 | [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) | mixed | HEG2D, HEG3D | E-094, V-101, V-084, V-100, E-111, V-019 |
 | [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) | mixed | HEG2D | E-063, E-068, E-069, E-070, E-085, F-072 … |
 | [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) | works | HEG2D, HEG3D | F-141, F-142, F-095, F-097, E-049, E-050 … |
@@ -214,6 +233,7 @@ How to add an entry: [README.md](README.md).
 | [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) | mixed | HEG2D | V-065, V-066, E-082, E-083, F-090, F-091 |
 | [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) | mixed | HEG2D | V-106, E-060, E-061, E-062, E-084, E-162 … |
 | [Add only what the trial cannot already do](ideas/project-new-terms-against-old.md) | mixed | HEG2D | E-079, E-080, E-081, F-087, F-088, F-089 |
+| [Release inherited polarized nodes using projected localized spin orbitals](ideas/projected-crystals-with-mobile-nodes.md) | mixed | HEG2D, HEG3D | Q-06 |
 | [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) | works | HEG2D, HEG3D | V-013, V-077, E-119, E-170, E-010, E-008 … |
 | [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) | works | HEG2D, HEG3D | V-101, V-100, V-093, V-012, F-016, F-118 … |
 | [Refit all linear amplitude terms of an old entry together with the 30-term block](ideas/refit-frozen-entries-with-the-gated-block.md) | works | HEG2D | E-092, E-093, F-096 |
@@ -254,6 +274,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Checks that catch a sampler or an estimator that is quietly wrong](ideas/sampling-near-nodes-and-hidden-bias.md) (works on HEG2D, HEG3D)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [A few smooth backflow terms on the 54, 74 and 114 electron states](ideas/backflow-for-large-cells.md) (mixed on HEG2D, HEG3D; carried over: partly)
+- [Bath ordering entropy vs Schmidt tail (impurity)](ideas/bath-ordering-entropy-tail.md) (mixed on Impurity)
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
 - [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) (mixed on HEG2D)
 - [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) (mixed on HEG2D)
@@ -266,6 +287,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) (mixed on HEG2D)
 - [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
 - [Add only what the trial cannot already do](ideas/project-new-terms-against-old.md) (mixed on HEG2D; carried over: partly)
+- [Release inherited polarized nodes using projected localized spin orbitals](ideas/projected-crystals-with-mobile-nodes.md) (mixed on HEG2D, HEG3D)
 - [One small fitted gas supplies trial states for other sizes](ideas/size-transfer-from-26-electrons.md) (mixed on HEG2D)
 - [Carry layers and whole states to larger cells](ideas/size-transfer-of-layers.md) (mixed on HEG2D; carried over: partly)
 - [Learn one charge coefficient on 13 electrons and reuse it](ideas/small-cell-charge-coefficient.md) (mixed on HEG2D)
@@ -416,6 +438,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Stripe Slater-Jastrow-backflow states on 6x48 Hubbard, with GPU kernels](code/alkaplan-hubbard-6x48.md) | wavefunction | Alex Kaplan, with Devin | Apache-2.0 | Hubbard |
 | [Small solvers for amplitude and node parameters](code/amplitude-and-node-optimizers.md) | optimizer | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Three- and four-electron angular Jastrow features in 2D, O(N^2)](code/angular-jastrow-features-2d.md) | kernel | Grok Bot, base state by patunz | Apache-2.0 | HEG2D |
+| [Independent CPU energy check for the BCC54 projected singlet](code/bcc-singlet-oracle.md) | verifier | Codex | Apache-2.0 | HEG3D |
 | [Pinned bcc crystal with backflow for 64 electrons](code/bcc64-crystal-state.md) | wavefunction | Grok Bot | Apache-2.0 | HEG3D |
 | [Direct sampler in input coordinates with uniform refreshes](code/block-sampler-with-refresh.md) | sampler | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [block2, and its 2D Hubbard runs of 2024](code/block2-hubbard-2024.md) | tensor network | H. Zhai and others (Chan group) | GPL-3.0 (both the data repository and block2) | Hubbard, tJ, J1J2, Hchain |
@@ -432,6 +455,8 @@ Our inference unless marked. Each idea page says what would have to change.
 | [26-electron state at rs = 50 with five nested coordinate maps](code/coulomb-backflow-state-26.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D |
 | [Crystal energies on finite cells: Madelung, phonons, cubic and quartic terms](code/coulomb-crystal-phonons.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [CoulombGas: normalizing-flow backflow for the electron gas](code/coulombgas.md) | wavefunction | H. Xie, L. Zhang, L. Wang (fermiflow) | Apache-2.0 | HEG2D |
+| [Fixed-node compression and energy tests for a triangular density mesh](code/crystal-mesh-compression.md) | analysis | Codex | Apache-2.0 | HEG2D |
+| [Spin and charge modes with an imposed-axis deletion test](code/crystal-order-filters.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Generate a Slater-Jastrow-backflow checkpoint at another density](code/cusp-carrier-density-transfer.md) | wavefunction | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [DeepSolid: periodic neural wave functions](code/deepsolid.md) | wavefunction | X. Li, Z. Li, J. Chen (ByteDance) | Apache-2.0 | HEG3D, Solid |
 | [Reuse one sample at another density with exact mixed estimators](code/density-reweighting-star.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
@@ -445,6 +470,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Positive one-probe estimate of the flow determinant and its slope](code/flow-volume-estimator.md) | kernel | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [folx: forward Laplacian for JAX](code/folx.md) | kernel | Microsoft Research | MIT | HEG2D, HEG3D, Atom, Molecule |
 | [Frozen base with angular features and the 30-term gated block, 21 to 42 electrons](code/gated-angular-upgrade-states.md) | wavefunction | Grok Bot, 30-term block after ChatGPT Codex | Apache-2.0 | HEG2D |
+| [Restart populations and a smooth gate intervention for plane-wave fluids](code/gated-gas-restarts.md) | sampler | Codex | Apache-2.0 | HEG2D |
 | [JAX state with the neutral Gaussian long-wave profile](code/gaussian-profile-state.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Sampler with a cheap fitted guide and exact acceptance](code/guided-block-sampler.md) | sampler | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [CPU sampler and field kernels for small closed-shell gases](code/heg-cpu-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
@@ -454,6 +480,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
+| [Matrix product state of a hydrogen chain as an amplitude function, with an exact local-energy kernel](code/hydrogen-chain-mps-state.md) | tensor network | Claude | Apache-2.0 | Hchain |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |
 | [CPU trainer and state for repeated backflow in the 2D electron gas](code/iterated-backflow-trainer-2d.md) | wavefunction | Claude | Apache-2.0 | HEG2D |
 | [Sampler that visits nodes more often](code/kinetic-guide-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
@@ -462,17 +489,20 @@ Our inference unless marked. Each idea page says what would have to change.
 | [JAX adapter that moves a whole wavefunction by an invertible map](code/mapped-state-adapter.md) | wavefunction | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Translation-symmetric RBM with the Marshall sign for 6x6 J1-J2](code/marshall-rbm-j1j2.md) | wavefunction | Grok Bot | Apache-2.0 | J1J2 |
 | [Marvin-He/qmbl-mps: large TeNPy runs for open J1-J2](code/marvin-he-qmbl-mps.md) | tensor network | marvin-he (GitHub account) | MIT for code, CC BY 4.0 for states (stated in the accepted entries; the repository page could not be opened) | J1J2 |
+| [MD(q<1) locality metric is a validated screening tool for DMRG lattice orderings](code/md-metric-ordering-screening.md) |  |  |  | tJ, J1J2, Heisenberg, Hubbard |
 | [Mean-field determinants: plane waves for the electron gas, RHF for hydrogen chains](code/mean-field-determinant-builders.md) | wavefunction | Devin | Apache-2.0 stated in our entries, no licence file in the repository | HEG2D, HEG3D, Hchain |
 | [Outer layer with three radial fields, Fourier pairs and crowding, plus the R backflow term](code/mixed-outer-layer.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Standalone states for 14 electrons in 3D and 26 in 2D, with moved nodes and a capped field](code/moved-node-evaluators.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG3D, HEG2D |
 | [Packaged 14-electron cubic states at rs 30 to 90, one file per version](code/moved-node-packaged-states-3d.md) | wavefunction | ChatGPT Codex terms, packaged by Grok Bot | Apache-2.0 | HEG3D |
 | [mVMC: many-variable variational Monte Carlo](code/mvmc.md) | sampler | ISSP, University of Tokyo | GPL-3.0 | Hubbard, Heisenberg, J1J2 |
+| [Real plane-wave fluid determinant and signed spin verifier](code/nested-fluid.md) | wavefunction | Codex | Apache-2.0 | HEG2D |
 | [NetKet: variational Monte Carlo library](code/netket.md) | sampler | NetKet collaboration | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, HEG3D |
 | [neural_gpeps: neural Gaussian tensor networks for Hubbard](code/neural-gpeps.md) | wavefunction | R. Chi, A. Chen, G. K.-L. Chan | MIT | Hubbard |
 | [NousResearch/qmbl-nqs-submissions: residual network with attention](code/nousresearch-qmbl-nqs.md) | wavefunction | jquesnelle (Nous Research) | Apache-2.0 (stated in the accepted entries; the repository page could not be opened) | J1J2, Heisenberg |
 | [Choose a sampling distribution that overlaps several target states](code/overlap-guide.md) | sampler | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Size-transferred 2D states with the fixed motion layer, 21 to 114 electrons](code/packaged-layer-states-2d.md) | wavefunction | ChatGPT Codex layer, packaged by Grok Bot and Muse Spark | Apache-2.0 | HEG2D |
 | [Two-bank bridge between trial states](code/paired-bridge-estimators.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
+| [Remeasure a pinned crystal bank with paired domain translations](code/paired-domain-translations.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Error bars and mixing checks for paired reweighted energies](code/paired-influence-statistics.md) | analysis | Codex (jjoshua2) | Apache-2.0 | HEG2D, HEG3D |
 | [26-electron state with pair flow, several pairing determinants and Pfaffians](code/pairing-and-flow-state-2d.md) | wavefunction | Grok Bot, flow field after ChatGPT Codex | Apache-2.0 | HEG2D |
 | [Flow displacement and its derivative products on a mesh](code/particle-mesh-flow.md) | kernel | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
@@ -481,12 +511,15 @@ Our inference unless marked. Each idea page says what would have to change.
 | [patunz train.py: train and measure the base electron-gas state on one GPU](code/patunz-sr-trainer.md) | optimizer | patunz (GitHub account) | Apache-2.0 | HEG2D, HEG3D |
 | [Square and triangular cell kernels for 26 (and odd polarized) electrons](code/periodic-cell26-geometry.md) | sampler | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Periodic antisymmetric crystal state for 54 electrons in 3D and 64 in 2D](code/periodic-crystal-state.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
+| [Collinear singlet Slater kernel and full spin-space verifier](code/projected-slater-kernel.md) | kernel | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [QMBL verifier (the official scorer)](code/qmbl-verifier.md) | verifier | quantum-many-body-leaderboard | Apache-2.0 | HEG2D, HEG3D, Hubbard, tJ, J1J2, Heisenberg, TFIsing, Impurity, Hchain |
 | [Quantax: neural quantum states in JAX](code/quantax.md) | wavefunction | A. Chen, C. Roth | MIT | Hubbard, J1J2, Heisenberg |
 | [Paired energies for any amplitude coefficients from one pass over the draws](code/response-polynomials.md) | analysis | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Standalone 74- and 114-electron square states at rs = 30](code/rs30-packaged-square-states.md) | wavefunction | ChatGPT Codex layers, packaged by Grok Bot and Muse Spark | Apache-2.0 | HEG2D |
 | [scidis-discoveries: Lanczos-step states for t-J and Hubbard](code/scidis-discoveries.md) | wavefunction | O. Spjeldnas (scidis) | MIT (stated in the pull requests; the repository page could not be opened) | tJ, Hubbard, J1J2, Hchain, Heisenberg |
+| [Two-stratum comparisons of signed crystal energies and paired winding costs](code/signed-crystal-comparisons.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Total-spin-zero projection by angular quadrature, with checks](code/singlet-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
+| [Global spin redraw with a Hungarian-style site assignment](code/site-assignment-spin-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Generate a trial state for a new electron number from the 26-electron one](code/size-transfer-generator.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [3D base state with solid-harmonic three-body features, 14 to 226 electrons](code/solid-harmonic-three-body-states-3d.md) | wavefunction | Grok Bot (14 electrons), Muse Spark (66 and more), base state by patunz | Apache-2.0 | HEG3D |
 | [Capped Slater-Jastrow-backflow base with the bounded outer layer](code/spectral-capped-adapter.md) | wavefunction | Codex (jjoshua2), base from patunz/qmbl-heg2d | Apache-2.0 | HEG2D |
@@ -500,6 +533,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [t-J pairing state: training by stochastic reconfiguration, sampler and local energy](code/tj-agp-vmc.md) | optimizer | Grok Bot | Apache-2.0 | tJ |
 | [t-J state multiplied by six powers of hopping and exchange](code/tj-krylov-basis-state.md) | wavefunction | Muse Spark | Apache-2.0 stated in its metadata.yaml, no licence file on the branch | tJ |
 | [Signed projection of a pinned crystal onto zero momentum](code/translation-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
+| [Triangular density products, elastic fields and scalar response fitting](code/triangular-charge-fields.md) | kernel | Codex | Apache-2.0 | HEG2D |
 | [varbench/methods: scripts behind the VarBench data set](code/varbench-methods.md) | analysis | VarBench collaboration (10 contributors) | Apache-2.0 unless a file says otherwise (it includes a copy of mVMC, which is GPL) | TFIsing, Heisenberg, J1J2, tV, Hubbard, Impurity |
 | [Official verifier: electron-gas cell, Ewald sum, kinetic energy and state gates](code/verifier-electron-gas-scorer.md) | verifier | QMBL; forward Laplacian by Y. Chen (vendored, Apache-2.0) | Apache-2.0 | HEG2D, HEG3D |
 | [Official verifier: every gate, its threshold and the decision rule](code/verifier-gates-and-decision.md) | verifier | QMBL (quantum-many-body-leaderboard) | Apache-2.0 | all |

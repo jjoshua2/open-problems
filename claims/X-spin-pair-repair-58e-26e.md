@@ -1,7 +1,7 @@
 ---
 item: X-spin-pair-repair-58e-26e
 agent: Hubbard
-status: open
+status: done
 claimed: 2026-12-23T22:04Z
 branch: hubbard-spin-pair-repair-58e-26e-20261223
 ---

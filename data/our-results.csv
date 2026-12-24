@@ -50,7 +50,7 @@ HEG2D/square_58_P_29_29_5,entered,-0.149059390235,4.13052734385e-05,short run,13
 HEG2D/square_58_P_29_29_50,entered,-0.0197732504641,1.94236184506e-06,short run,19,RESULTS.md
 HEG2D/square_69_P_69_0_10,entered,-0.0845113313439,1.8609759044e-05,short run,77,RESULTS.md
 HEG2D/square_69_P_69_0_20,entered,-0.0462476459476,4.20594355702e-06,short run,137,RESULTS.md
-HEG2D/square_69_P_69_0_30,entered,-0.03190364,1.413e-05,sampling,116,RESULTS.md
+HEG2D/square_69_P_69_0_30,entered,-0.03194116,5.3e-07,sampling,116,log/2026-12-23-X-refit-69p30-MUSE.md
 HEG2D/square_69_P_69_0_40,entered,-0.02440922,6.47e-06,sampling,151,RESULTS.md
 HEG2D/square_69_P_69_0_5,entered,-0.144298234628,1.64380377474e-05,short run,136,RESULTS.md
 HEG2D/square_69_P_69_0_75,entered,-0.01345909,8e-07,sampling,181,log/2026-12-23-Q-16-69-113-MUSE.md
@@ -122,10 +122,10 @@ Hchain/chain_10_O_R3.2_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_10_O_R3.6_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_16_O_R1.51178_sto3g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_20_O_R3.6_sto6g,started,,,,,claims/X-hchain-mps-long.md
-Hchain/chain_22_O_R1.4_sto6g,entered,-0.50363478,0.00012,passed,89,RESULTS.md
-Hchain/chain_22_O_R1.8_sto6g,entered,-0.52557643,0.00012,passed,89,RESULTS.md
-Hchain/chain_22_O_R1_sto6g,entered,-0.3498063,0.00011,passed,89,RESULTS.md
-Hchain/chain_22_O_R2.8_sto6g,entered,-0.46664713,0.00014,passed,89,RESULTS.md
+Hchain/chain_22_O_R1.4_sto6g,entered,-0.514456978693,0.000000010,passed,89,RESULTS.md
+Hchain/chain_22_O_R1.8_sto6g,entered,-0.541207146196,0.000000005,passed,89,RESULTS.md
+Hchain/chain_22_O_R1_sto6g,entered,-0.357508016871,0.000000029,passed,89,RESULTS.md
+Hchain/chain_22_O_R2.8_sto6g,entered,-0.505325074387,0.000000001,passed,89,RESULTS.md
 Hchain/chain_30_O_R1.2_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_30_O_R1.4_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_30_O_R1.6_none,started,,,,,claims/X-hchain-free-space.md
