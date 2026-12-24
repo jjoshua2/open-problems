@@ -70,7 +70,9 @@ mean = lambda f: f[0] if one else (f[0] + f[1]) / 2
 new = [cusp(c2, sp, ga) + B2 @ q['u'][sp] for sp, ga in ((0, 1 / 3), (1, 1.0))]
 between = lambda f, power: np.interp(k2, k1, f * k1**power) / k2**power * np.where(k2 > k1[-1] * 1.05, 0, 1)
 if len(p['pw']):
-    q['pw'] = g * between(p['pw'], 1.5) + (FT(mean(old), k2) - FT(mean(new), k2)) / np.pi
+    # waves of the density; with all spins alike those of the spin density are the same thing
+    waves = lambda a, b: p[a] + p[b] if one and b in p else p[a]
+    q['pw'] = g * between(waves('pw', 'sw'), 1.5) + (FT(mean(old), k2) - FT(mean(new), k2)) / np.pi
 if 0 < U2 < N2:  # the same for the spin density: half the difference between like and unlike spins
     odd = lambda f: (f[0] - f[1]) / 2
     q['sw'] = g * between(p.get('sw', np.zeros(c1.npw)), 1.5) + (FT(odd(old), k2) - FT(odd(new), k2)) / np.pi
@@ -92,10 +94,12 @@ for l in range(c1.layers):
     q[f'eta{l}'] = np.stack([fit(v, inside * r, p[f'eta{l}'][sp]) for sp, v in enumerate(e)])
     if l == 0:  # Y' = eta r, Y(k) = radial - (pi/2) pwb
         Y = lambda f: -np.cumsum((f * r)[::-1])[::-1] * dr
-        q['pwb'] = between(p['pwb'], 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
+        q['pwb'] = between(waves('pwb', 'swb'), 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
         if 'sw' in q:
             q['swb'] = between(p.get('swb', np.zeros(c1.npw)), 1.0) - (FT(Y(odd(e)), k2) - FT(Y(odd([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
-own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl') if k in p]
+own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl') if k in p and not one]  # terms of opposite spins
+if one:
+    q = {k: v for k, v in q.items() if k not in ('f0', 'f2', 'e0', 'e2', 'cl', 'sw', 'swb')}
 
 for k in own_pair:
     if k != 'cl':
@@ -116,7 +120,7 @@ def lift_law(lab, cl, c):
 
 
 COUNT = int(os.environ.get('LIFTS', 0))  # classes of lifts here; 0: up to lift energy 7.8 (hbar^2/2m)/rs^2, at most 200
-if 'cl' in p:
+if 'cl' in own_pair:
     lab1 = lift_table(c1.nup, c1.n - c1.nup, len(p['cl']))['lab']
     if (c1.n, c1.nup) == (c2.n, c2.nup) and COUNT in (0, len(p['cl'])):
         q['cl'] = p['cl'].copy()

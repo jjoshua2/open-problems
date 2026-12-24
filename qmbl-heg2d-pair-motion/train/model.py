@@ -158,7 +158,7 @@ class Model:
         s.same = jnp.asarray(sp[:, None] == sp[None])
         s.off = jnp.asarray(~np.eye(n, dtype=bool))
         s.sz = jnp.asarray(1 - 2 * sp[:, None], dt)
-        s.k = [jnp.asarray(closed_shell(c.nup, c.L), dt), jnp.asarray(closed_shell(n - c.nup, c.L), dt)]
+        s.k = [jnp.asarray(closed_shell(m, c.L), dt) for m in (c.nup, n - c.nup) if m]  # one determinant if all spins are alike
         G, gi = shells(c.L, c.npw)
         s.G = jnp.asarray(G, dt)
         s.gi = jnp.asarray(gi)
@@ -232,7 +232,7 @@ class Model:
             X = X + cap(xi)
             hprev = h
         sg, la = 1.0, U
-        for Y, k in ((X[: c.nup], s.k[0]), (X[c.nup :], s.k[1])):
+        for Y, k in zip((X[: c.nup], X[c.nup :]), s.k):
             ph = Y @ k.T
             a, b = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1), s.dt), jnp.cos(ph), jnp.sin(ph)], 1))
             sg = sg * a
@@ -661,7 +661,7 @@ class Model:
         la, sg = U, 1.0
         dy = jnp.zeros((n, 2))
         lp = lU
-        for lo, hi, k in ((0, c.nup, s.k[0]), (c.nup, n, s.k[1])):
+        for (lo, hi), k in zip(((0, c.nup), (c.nup, n)), s.k):
             Y = X[lo:hi]
             ph = Y @ k.T
             C, S = jnp.cos(ph), jnp.sin(ph)

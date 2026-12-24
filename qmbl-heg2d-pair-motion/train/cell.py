@@ -50,7 +50,7 @@ step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'
 walk = 2.2 * (26 / a.n) ** 0.89
 burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
 sr = '--useavg 0 --ema .9 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()
-pair = [] if a.pair == 'none' else ['--pair', a.pair]
+pair = [] if a.pair == 'none' or a.nup == a.n else ['--pair', a.pair]  # the term belongs to opposite spins
 s = np.load(F('start.npz'))
 if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
     pair += ['--lifts', str(s['p_cl'].size if 'p_cl' in s else a.lifts)]

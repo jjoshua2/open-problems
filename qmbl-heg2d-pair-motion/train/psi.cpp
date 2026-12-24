@@ -52,8 +52,8 @@ static void one(const Par&q,const double*x,double&la,double&sg){
    if(l==0){ex+=pwx[2*i];ey+=pwx[2*i+1];}
    double s=(ex*ex+ey*ey)/.81,f=1/std::sqrt(std::sqrt(1+s*s));Y[2*i]=X[2*i]+ex*f;Y[2*i+1]=X[2*i+1]+ey*f;}
   std::memcpy(X,Y,sizeof(double)*2*n);std::memcpy(hp,h,sizeof(double)*n*q.H);}
- sg=1;la=U;double A[64*64];alignas(64) double F[M][5];static thread_local std::vector<double> PP;if(q.nm)PP.assign(2*q.nK*64*2,0.);
- for(int sp=0;sp<2;sp++){int lo=sp?nup:0,m=sp?n-nup:nup,nk=q.nk;double cs[64][32],sn[64][32];for(int i=0;i<m;i++){double*a=A+i*m;a[0]=1;for(int k=0;k<nk;k++){double t=X[2*(lo+i)]*q.k[2*k]+X[2*(lo+i)+1]*q.k[2*k+1];cs[i][k]=a[1+k]=std::cos(t);sn[i][k]=a[1+nk+k]=std::sin(t);}}
+ sg=1;la=U;static thread_local double A[M*M];alignas(64) double F[M][5];static thread_local std::vector<double> PP;if(q.nm)PP.assign(2*q.nK*64*2,0.);
+ for(int sp=0;sp<2;sp++){int lo=sp?nup:0,m=sp?n-nup:nup,nk=q.nk;static thread_local double cs[M][M/2],sn[M][M/2];for(int i=0;i<m;i++){double*a=A+i*m;a[0]=1;for(int k=0;k<nk;k++){double t=X[2*(lo+i)]*q.k[2*k]+X[2*(lo+i)+1]*q.k[2*k+1];cs[i][k]=a[1+k]=std::cos(t);sn[i][k]=a[1+nk+k]=std::sin(t);}}
   if(!q.pair){la+=logdet(A,m,sg);continue;}
   la+=inverse(A,m,sg);
   for(int i=0;i<m;i++){double f[5]={};for(int k=0;k<nk;k++){double x_=q.k[2*k],y_=q.k[2*k+1],c1=A[(1+k)*m+i],s1=A[(1+nk+k)*m+i],g=cs[i][k]*s1-sn[i][k]*c1,h_=-(cs[i][k]*c1+sn[i][k]*s1);f[0]+=x_*g;f[1]+=y_*g;f[2]+=x_*x_*h_;f[3]+=x_*y_*h_;f[4]+=y_*y_*h_;}for(int t=0;t<5;t++)F[lo+i][t]=f[t];}

@@ -87,7 +87,7 @@ def build(instance):
     same = sp[:, None] == sp[None]
     off = jnp.asarray(~np.eye(n, dtype=bool))
     ms, mo = jnp.asarray((same & ~np.eye(n, dtype=bool)).astype(float)), jnp.asarray((~same).astype(float))
-    ks = [jnp.asarray(_occupied(nup, L)), jnp.asarray(_occupied(n - nup, L))]
+    ks = [jnp.asarray(_occupied(m, L)) for m in (nup, n - nup) if m]  # one determinant if all spins are alike
 
     offd = off.astype(float)
     up = jnp.asarray(sp == 0)[:, None]
@@ -157,7 +157,7 @@ def build(instance):
             s2 = jnp.sum(xi * xi, -1, keepdims=True) / X_CAP**2
             X, hprev = X + xi * (1 + s2 * s2) ** -0.25, h
         sign, logabs = 1.0, U
-        for Y, k in ((X[:nup], ks[0]), (X[nup:], ks[1])):
+        for Y, k in zip((X[:nup], X[nup:]), ks):
             ph = Y @ k.T
             s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
             sign, logabs = sign * s, logabs + la
