@@ -1,7 +1,7 @@
 """Entries of the U = 12 states with a two-body response: folders, pull request texts and the scripts for the account owner. Same layout as collect.py, submit_tp.py, page_tp.py and update_tp.py together.
 response_entries.py collect out.json tag ...            package folders $F/F_tag, own measurement $F/U_tag.final, verifier check $F/U_tag.check, official runs $F/O_tag_1.json, _2, _combined
 response_entries.py write out.json dir code_commit artifact_commit
-response_entries.py commits out.json dir worktree text.md            env AGENTS: the shared agents.json (research-index, agents/agents_json.py make)
+response_entries.py commits out.json dir worktree out_folder            env AGENTS: the shared agents.json (research-index, agents/agents_json.py make)
 F: folder of the runs (default runs-response)"""
 import glob, hashlib, json, os, re, subprocess, sys, numpy as np
 here = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [here, os.path.dirname(here)]; F = os.environ.get("F", os.path.join(os.path.dirname(here), "runs-response")); DATE = "2026-12-24"
@@ -26,7 +26,7 @@ Where the determinant vanishes to rounding (an entry of G above 1e7), psi is def
 
 The determinant part starts from the propagator backflow of Liu and Zhang ([arXiv:2612.11302](https://arxiv.org/abs/2612.11302)) and is the ansatz of our entries at U = 8 (pull requests 178 to 180), with t' added. A linear response of this kind was first used here in pull request 118 (scidis); the smoothed local operators are those of our 6x16 entry (pull request 225).
 
-**Training.** First the determinant alone, then all numbers together by stochastic reconfiguration on a CPU, about 2,000 samples per step. For t' = -0.5 the response was found on 6x16, where the same stripe fits, and then trained on 6x48. The other cells started from that state's changes and were trained on their own lattice.
+**Training.** First the determinant alone, then all numbers together by stochastic reconfiguration on a CPU, about 2,000 samples per step. For t' = -0.5 the response was found on 6x16, where the same stripe fits, and then trained on 6x48. The other cells were trained one after another on their own lattice, each starting from what the training had changed at a neighbouring t'. The first cells with charge periods 8 and 12 started from a response trained at t' = -0.1, times one number.
 
 **Code.** `research/hubbard-backflow/` at the commit in `metadata.yaml`: `entry/wide/rbf_host_state.py` is the log psi for the verifier (double precision, compiled with g++ on first use; needs only numpy). `cbf.cpp` and `rbf.cpp` are the engine, `rtrain.py` the trainer, `rmeas.py` the measurement, `test_rbf.py` and `test_rgrad.py` the tests.
 Code and checkpoint are Apache-2.0.
@@ -75,7 +75,9 @@ def collect(out, tags):
         method = f"Our own C++ sampler, chains in double precision, from the saved state: {nc} chains from random configurations, 24 sweeps of the determinant alone and 24 of the full state as burn-in, {n // nc} samples per chain two sweeps apart, a seed not used in training. R-hat {m[4]}. The error bar comes from the spread of the chain means."
         checks = [f"- `op_verify.py logpsi-check` passes on 48 configurations ({'no difference' if lp == 0 else f'largest difference {lp:.0e}'}).", f"- The engine's local energies agree with the verifier's Hamiltonian, t' included, to {max(d):.0e} on 3 configurations with every connected configuration.", "- On 4x4 with 2+2 electrons and t' = -0.35, over all 14,400 configurations, the two-electron operators match operators inserted into a separately written determinant, the local energies match a separately built Hamiltonian, and the samples follow the exact distribution of the state."]
         if os.path.exists(f"{F}/U_{tag}.crowd"): checks.append("- Chains started from extreme arrangements (all electrons packed as pairs, all holes in one block, up and down spins apart) reach the energy of chains from random starts.")
-        r = dict(tag=tag, folder=f"hubbard-u12-tprime-response/6x{g.ly}_t{st.t2:g}", period=g.lam, spin=2 * g.lam if g.lam % 2 == 0 else f"{2 * g.lam} ({g.lam} together with a spin flip)", filling=", ".join(map(str, fill[:4])), nel=st.N, ncoef=int((np.unique(c) != 0).sum()), conn=re.search(r"connected (\d+)", chk)[1], listed=f"{best['energy'] / L:.4f}", listed_state=best["method_detail"].split(" +")[0], sha256=hashlib.sha256(open(f"{f}/state.npz", "rb").read()).hexdigest(), timing=os.environ.get("TIMING", ""), pr=LIVE.get((str(g.ly), st.t2)))
+        m1 = re.search(r"E/site (\S+) \+- (\S+) .*? n (\d+)", open(f"{F}/U_{tag}.meas").read()); one = (float(m1[1]), float(m1[2])); zz = abs(own[0] - one[0]) / np.hypot(own[1], one[1]); assert own != one or os.environ.get("DRAFT"), tag
+        method += f" An earlier run with another seed gives {one[0]:.6f} ± {one[1]:.6f} from {int(m1[3]):,} samples, {zz:.1f} combined error bars away."
+        r = dict(z=zz, first=one, tag=tag, folder=f"hubbard-u12-tprime-response/6x{g.ly}_t{st.t2:g}", period=g.lam, spin=2 * g.lam if g.lam % 2 == 0 else f"{2 * g.lam} ({g.lam} together with a spin flip)", filling=", ".join(map(str, fill[:4])), nel=st.N, ncoef=int((np.unique(c) != 0).sum()), conn=re.search(r"connected (\d+)", chk)[1], listed=f"{best['energy'] / L:.4f}", listed_state=best["method_detail"].split(" +")[0], sha256=hashlib.sha256(open(f"{f}/state.npz", "rb").read()).hexdigest(), timing=os.environ.get("TIMING", ""), pr=LIVE.get((str(g.ly), st.t2)))
         if len(off) == 2:
             assert json.load(open(f"{F}/O_{tag}_combined.json"))["verified"], tag; e = [o["energy_per_site"] for o in off]; s = [o["sigma_per_site"] for o in off]; w = 1 / np.square(s); r.update(energy=float(np.dot(w, e) / w.sum()), sigma=float(w.sum() ** -.5), samples=sum(o["n_samples"] for o in off), sigma_method="blocking", measured="from two full runs of the verifier with different seeds", meas="It is the combination of two full runs of the verifier with different seeds.", checks="\n".join(checks + ["- Not run: `ed-gate`."]),
                 method="The verifier's `score` with its default sampler and budget, twice, with seeds " + " and ".join(str(o["seed"]) for o in off) + ": " + " and ".join(f"{o['energy_per_site']:.6f} ± {o['sigma_per_site']:.6f}" for o in off) + ", combined with inverse-variance weights. Both runs qualify, and the verifier's `combine` calls them verified. " + warned(off) + " We ran it through `entry/score_ck.py`, which puts back the burn-in that NetKet 3.22.4 skips, writes a restart file, and doesn't round configurations that are integers already. The sampler, the checks and the statistics are the verifier's.\n\n" + method + f" It gives {own[0]:.6f} ± {own[1]:.6f}."); log += "\n\n== verifier score cards ==\n" + "\n".join(json.dumps(o, indent=1).replace("/home/claude/", "") for o in off)
@@ -84,7 +86,7 @@ def collect(out, tags):
         if st.t2: r["compare"] = f"The listed value is {r['listed']} (Marino, Becca and Tocchio 2022, {r['listed_state']} state with Jastrow and backflow), so this is {r['gain']:.4f} per site lower."; r["compare_short"] = f"The listed value is {r['listed']} (Marino, Becca and Tocchio 2022), so this is {r['gain']:.4f} lower."
         else:
             gf = -182.065 / 288; w = (gf - r["energy"]) / r["sigma"]; assert g.ly == 48 and abs(w) > 3; r["compare"] = r["compare_short"] = f"The best verified entry is {best['energy'] / L:.5f} (pull request 31), so this is {r['gain']:.4f} per site lower. The listed fixed-node GFMC energy is {gf:.5f}; " + (f"this is {gf - r['energy']:.4f} below it, with a variational state." if w > 0 else f"this is {r['energy'] - gf:.4f} above it.")
-        r["log"] = log; R[inst["instance_id"]] = r; print(inst["instance_id"], f"{r['energy']:.6f} {r['sigma']:.6f} listed {r['listed']} gain {r['gain']:.4f} ({r['gain'] / r['sigma']:.0f} sigma) lam {g.lam} fill {r['filling']} coefficients {r['ncoef']} official {len(off)}")
+        r["log"] = log; R[inst["instance_id"]] = r; print(inst["instance_id"], f"{r['energy']:.6f} {r['sigma']:.6f} listed {r['listed']} gain {r['gain']:.4f} ({r['gain'] / r['sigma']:.0f} sigma) lam {g.lam} fill {r['filling']} coefficients {r['ncoef']} official {len(off)} first {one[0]:.6f} {one[1]:.6f} z {zz:.2f}" + (" DISAGREE" if zz > 2.5 else ""))
     json.dump(R, open(out, "w"), indent=1)
 META = '''system: "Conditioned propagator backflow with a two-body response (Claude Code)"
 team: "jjoshua2"
@@ -136,7 +138,7 @@ def commits(src, out, wt):
         os.makedirs(f"{wt}/{rel}", exist_ok=True)
         for k, v in new.items(): open(f"{wt}/{rel}/{k}", "w").write(v)
         open(f"{wt}/agents.json", "w").write(open(os.environ["AGENTS"]).read()); git("add", "-A", "submissions", "agents.json"); git("commit", "-qm", f"Hubbard {s}, U = 12, t' = {t}: propagator backflow with a two-body response\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"); git("branch", "-f", br + "-response" if r["pr"] else br)
-        E.append(dict(pr=r["pr"], branch=br, sha=git("rev-parse", "HEAD"), meta=rel + "/metadata.yaml", title=f"Hubbard {s}, U = 12, t' = {t}, 1/8 holes: propagator backflow with a two-body response", body=BODY.format(**dict(r, iid=i, was=was, last=last)), readme=new["README.md"], metadata=new["metadata.yaml"], iid=i))
+        E.append(dict(pr=r["pr"], branch=br, sha=git("rev-parse", "HEAD"), meta=rel + "/metadata.yaml", title=f"Hubbard {s}, U = 12, t' = {t}, 1/8 holes: propagator backflow with a two-body response", body=BODY.format(**dict(r, iid=i, was=was, last=last)), readme=new["README.md"], metadata=new["metadata.yaml"], files=dict(new), live=e0 if r["pr"] else None, iid=i))
     keep = [{k: e[k] for k in ("pr", "branch", "sha", "meta", "title", "body")} for e in E]; open(f"{here}/publish_u12.py", "w").write(SCRIPT.replace("@@", json.dumps(keep, indent=1, ensure_ascii=False))); return R, E
 SCRIPT = '''"""Publish the U = 12 states with a two-body response. Run by jjoshua2, with gh signed in: python3 publish_u12.py [--dry]
 New cells: opens the pull request from the prepared branch. Live entries (197 to 203): moves the entry branch forward to the prepared commit, never forced, and replaces the pull request's title and text. It can be run again. --dry changes nothing."""
@@ -153,15 +155,20 @@ for e in E:
     have = gh(f"repos/{UP}/pulls?state=open&head=jjoshua2:{br}")
     print("  ", have[0]["html_url"] + " (already open)" if have else "would open the pull request" if dry else gh(f"repos/{UP}/pulls", body=dict(title=e["title"], body=e["body"], head=f"jjoshua2:{br}", base="main"))["html_url"], flush=True)
 '''
-def texts(R, E, path):
-    """the full public text in one file"""
-    o = [f"# U = 12 Hubbard rows with a two-body response: {sum(not e['pr'] for e in E)} new entries and {sum(bool(e['pr']) for e in E)} updates\n\nEverything below becomes public under jjoshua2 when the command runs. The states are already in jjoshua2/qmbl-artifacts.\n", "| Cell | t' | Ours, per site | Listed | Lower by | Evidence | Pull request |\n|---|---|---|---|---|---|---|"]
-    for e in E: r = R[e["iid"]]; s, t = cell(e["iid"]); o.append(f"| {s} | {t} | {r['energy']:.5f} ± {r['sigma']:.5f} | {r['listed']} | {r['gain']:.4f} | {'two full verifier runs, verified' if r['sigma_method'] == 'blocking' else 'own sampling'} | {'updates #%d' % r['pr'] if r['pr'] else 'new'} |")
-    o.append("\nOwn sampling means fresh chains of our own sampler. The verifier's full run has not been done on those states, and their entries say so.\n\n## One command (signed in to gh)\n\nWith `--dry` at the end it only shows what it would do.\n\n```\ngh api \"repos/jjoshua2/open-problems/contents/research/hubbard-backflow/entry/publish_u12.py?ref=claude-u12-response-20261224\" -H \"Accept: application/vnd.github.raw\" > publish_u12.py && python3 publish_u12.py\n```\n")
-    for e in E: o.append(f"\n---\n\n## {e['iid']}" + (f" (#{e['pr']})" if e["pr"] else "") + f"\n\n**Title:** {e['title']}\n\n{e['body']}\n\n**README.md**\n\n" + e["readme"].replace("\n# ", "\n### ").replace("\n## ", "\n### ") + "\n**metadata.yaml**\n\n```\n" + e["metadata"] + "```\n")
-    open(path, "w").write("\n".join(o)); print(len(E), "texts", path)
+def texts(R, E, out):
+    """folder for the batch: list, texts, entry folders, and the titles and texts of the pull requests as json"""
+    os.makedirs(out, exist_ok=True); new = [e for e in E if not e["pr"]]; upd = [e for e in E if e["pr"]]
+    def table(es, live): return "| Cell | t' | Ours, per site | First run | Apart | Listed | Lower by |" + (" Live now |" if live else "") + "\n|---|---|---|---|---|---|---|" + ("---|" if live else "") + "\n" + "\n".join("| {} | {} | {:.5f} ± {:.5f} | {:.5f} ± {:.5f} | {:.1f} | {} | {:.4f} |".format(*cell(e["iid"]), r["energy"], r["sigma"], *r["first"], r["z"], r["listed"], r["gain"]) + (f" {e['live']:.5f} (#{e['pr']}) |" if live else "") for e in es for r in [R[e["iid"]]])
+    def full(es): return "".join(f"\n---\n\n## {e['iid']}" + (f" (#{e['pr']})" if e["pr"] else "") + f"\n\n**Title:** {e['title']}\n\n{e['body']}\n\n**README.md**\n\n" + e["readme"].replace("\n# ", "\n### ").replace("\n## ", "\n### ") + "\n**metadata.yaml**\n\n```\n" + e["metadata"] + "```\n" for e in es)
+    note = "\nAll numbers come from our own sampling, on fresh chains. **The verifier's full `score` has not been run on any of these states, and every text says so.** Its `logpsi-check` passes on all of them and our local energies agree with its Hamiltonian. \"First run\" is a separate measurement with another seed, and \"Apart\" is the difference in combined error bars.\n"
+    open(f"{out}/New-entries.md", "w").write(f"# {len(new)} new Hubbard entries at U = 12\n{note}\n" + table(new, False) + "\n" + full(new)); open(f"{out}/Updates.md", "w").write(f"# Updates of {len(upd)} open Hubbard entries at U = 12\n{note}\n" + table(upd, True) + "\n" + full(upd))
+    J = lambda es: [{k: e[k] for k in ("pr", "iid", "branch", "sha", "meta", "title", "body")} for e in es]; json.dump(dict(new=J(new), updates=J(upd)), open(f"{out}/pull-requests.json", "w"), indent=1, ensure_ascii=False)
+    for e in E:
+        d = os.path.join(out, "updates" if e["pr"] else "", os.path.dirname(e["meta"])); os.makedirs(d, exist_ok=True)
+        for k, v in e["files"].items(): open(f"{d}/{k}", "w").write(v)
+    print(len(new), "new", len(upd), "updates", out)
 if __name__ == "__main__":
     a = sys.argv
     if a[1] == "collect": collect(a[2], a[3:])
     elif a[1] == "write": write(*a[2:6])
-    else: texts(*commits(a[2], a[3], a[4]), a[5])          # commits out.json dir worktree text.md
+    else: texts(*commits(a[2], a[3], a[4]), a[5])          # commits out.json dir worktree out_folder
