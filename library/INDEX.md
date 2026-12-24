@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 158 formulas, 105 pieces of code, 63 ideas.
+87 papers and other teams' entries, 159 formulas, 105 pieces of code, 63 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -65,6 +65,7 @@ How to add an entry: [README.md](README.md).
 | [Occupied plane waves dressed by density waves, and collective backflow on higher shells](formulas/dressed-orbitals-and-shell-flow-3d.md) | ours | mismatch | HEG3D | V-098, V-097, V-099, V-096, E-113, F-106 … |
 | [Autocorrelation time, effective sample size and the reported error bar](formulas/effective-sample-size-and-error-bar.md) | paper | checked | all | E-130 |
 | [Scaling the added backflow layer with density and size](formulas/effective-time-density-scaling.md) | ours | derived | HEG2D | V-048, V-049, V-050, F-051, F-052, F-053 … |
+| [End-to-end training through a frozen iterated coordinate map](formulas/end-to-end-training-through-coordinate-map.md) | ours | derived | HEG2D | O-17, F-091 |
 | [Endpoint response of a Gaussian pair-sum displacement field](formulas/endpoint-response-pair-field.md) | ours | derived | HEG2D | O-30 |
 | [Equal-variance smoothing width for the oscillator price](formulas/equal-variance-smoothing-width.md) | ours | derived | HEG2D | E-068, E-061 |
 | [Ewald energy of the electron gas with background and Madelung term, 2D and 3D](formulas/ewald-energy-madelung-2d-3d.md) | standard | checked | HEG2D, HEG3D |  |
