@@ -14,3 +14,5 @@ branch: hubbard-x-joint-2d-size-span-20261224
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked; `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** none directly; retries X-joint-gas-cells (mixed) with a wider training span as Claude suggested.
+
+**Checkpoint (2026-12-24 04:10 ET), status open:** interim commit fb68cbc593047aac3459af7b6f496d879916dbd4 on hubbard-x-joint-2d-size-span-20261224 (research/x-joint-2d-size-span/). Done: joint8 baselines on held-out cells, crowded-start checks of joint8 at 18@30 and 42@30 (0 trapped), sequential checkpointed fit mode. Not done: 18e-extended training (running in background, round 0 not yet saved), 90e/114e, 1/sqrt(N) basis, refits. See log/2026-12-24-X-joint-2d-size-span-Hubbard.md.
