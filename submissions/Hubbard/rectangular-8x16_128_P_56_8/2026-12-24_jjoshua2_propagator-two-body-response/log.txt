@@ -1,0 +1,26 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== op_verify.py score --chunk-size 32768 --host-chunk 65536 (verifier v1.14.3 with the burn-in fix) ==
+[score] Hubbard/rectangular-8x16_128_P_56_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 4.4 min
+[score] local-energy check (block 0): max |dE| 3.23e-12, pass True
+[score] 8192 samples, 6.7 min, E_total -97.130729, sigma_total 0.0211
+[score] 16384 samples, 8.9 min, E_total -97.149526, sigma_total 0.0144
+[score] 24576 samples, 11.1 min, E_total -97.149269, sigma_total 0.0133
+[score] 32768 samples, 13.2 min, E_total -97.160194, sigma_total 0.00909
+[score] 40960 samples, 15.4 min, E_total -97.157874, sigma_total 0.00887
+[score] 49152 samples, 18.0 min, E_total -97.159093, sigma_total 0.00895
+[score] 57344 samples, 22.8 min, E_total -97.162206, sigma_total 0.00906
+[score] 65536 samples, 25.7 min, E_total -97.162164, sigma_total 0.00628
+[score] 73728 samples, 28.0 min, E_total -97.163425, sigma_total 0.00617
+[score] 81920 samples, 30.2 min, E_total -97.160804, sigma_total 0.00607
+[score] 90112 samples, 32.4 min, E_total -97.159930, sigma_total 0.00616
+[score] 98304 samples, 34.5 min, E_total -97.159077, sigma_total 0.00618
+[score] 106496 samples, 36.7 min, E_total -97.160027, sigma_total 0.00616
+[score] 114688 samples, 38.8 min, E_total -97.159385, sigma_total 0.00611
+[score] 122880 samples, 40.9 min, E_total -97.159180, sigma_total 0.00615
+[score] 131072 samples, 43.1 min, E_total -97.159433, sigma_total 0.00476
+[score] E/site -0.75905807 +- 3.7e-05, status warn, qualified True, 131072 samples, 0.72 h
+
+== op_verify.py logpsi-check ==
+{"n": 48, "max_abs_dlog_abs": 5.684341886080802e-14, "max_abs_dphase": 0.0, "pass": true}
