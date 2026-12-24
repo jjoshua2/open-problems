@@ -5,7 +5,7 @@ Upper end: a product of identical infinite strips, each a matrix-product state; 
 optimiser, and its energy is then bounded with every rounding error accounted for. See README.md."""
 import os
 for v in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'): os.environ[v]='1'
-import numpy as np, math, time, sys, json, itertools
+import numpy as np, gc, math, time, sys, json, itertools
 from fractions import Fraction
 START=time.time()
 def say(*a,**k): print(f'[{time.time()-START:6.1f} s]',*a,file=sys.stderr,flush=True)
@@ -750,7 +750,7 @@ class Channel:
             else: X,err=S.half(right,items[:-1],last)
             steps=(steps if first else [])+[(last,op is None,op)]
         def times(X,B,nX,nB):
-            if len(X)>4: return X@B,gam(m+3)*nX*nB
+            if len(swap)>4: return X@B,gam(m+3)*nX*nB
             r=[product(x,B) for x in X]; return np.stack([q[0] for q in r]),max(q[1] for q in r)
         big=lambda X: max(nf(x) for x in X)
         sg=1.     # an inserted i*Sy is antisymmetric: the transposed partner then carries a minus sign
@@ -759,27 +759,37 @@ class Channel:
         n=round(math.log(len(X),4)); swap=np.zeros(1,int)
         for _ in range(n): swap=(4*swap[:,None]+np.array([0,2,1,3])).ravel()
         keep=np.nonzero(swap>=np.arange(len(swap)))[0]; where=np.empty(len(swap),int); where[keep]=np.arange(len(keep)); lo=np.minimum(np.arange(len(swap)),swap)
-        X=X[keep]; nX=big(X)
+        X=X[keep].copy(); nX=big(X); cnt=len(swap)
+        def expand(get,out):     # fill in the matrices that are transposes of the ones kept
+            for i in range(cnt): out[i]=get(where[i],False) if swap[i]>=i else sg*get(where[swap[i]],True).T
         for p,opened,o in steps:
             a=S.A[p%W]; b=on(o,a) if o is not None else a
-            if right: a,b=b.transpose(0,2,1),a.transpose(0,2,1)      # sum_s b_s X a_s^T; kept as a_s^T X b_s with roles exchanged
-            f=max(nf(a[0]),nf(a[1]),nf(b[0]),nf(b[1])); out={}; e=0.
-            # left:  Z[s,t] = a_s^T X b_t (s bra, t ket).  right: Z[s,t] = ket_t X bra_s^T
-            for t in (0,1):
-                Y,e1=times(X,b[t],nX,f); nY=big(Y); Y=Y.transpose(0,2,1)
-                for s in ((0,1) if opened else (t,)):
-                    Z,e2=times(Y,a[s],nY,f); out[s,t]=Z.transpose(0,2,1); e=max(e,e1+e2)
+            if right: a,b=b.transpose(0,2,1),a.transpose(0,2,1)      # the same formula, with the roles of bra and ket exchanged
+            f=max(nf(a[0]),nf(a[1]),nf(b[0]),nf(b[1])); e=0.
+            pairs=[(s,t) for s in (0,1) for t in (0,1) if opened or s==t]; out={q:np.empty((len(X),m,m)) for q in pairs} if opened else None
+            for i in range(0,len(X),16):       # small portions, to save memory
+                Z={}; Xi=X[i:i+16]
+                for t in (0,1):
+                    Y,e1=times(Xi,b[t],nX,f); nY=big(Y); Y=Y.transpose(0,2,1)
+                    for s in ((0,1) if opened else (t,)):
+                        V,e2=times(Y,a[s],nY,f); V=V.transpose(0,2,1); e=max(e,e1+e2)
+                        if opened: out[s,t][i:i+16]=V
+                        else: Z[t]=V
+                if not opened: X[i:i+16]=Z[0]+Z[1]
             if opened:
-                full=lambda Z,T: np.stack([Z[where[i]] if swap[i]>=i else sg*T[where[swap[i]]].T for i in range(len(swap))])
-                # the transposed partner of (i; s,t) is (swap i; t,s)
-                blocks=[full(out[(s,t) if not right else (t,s)],out[(t,s) if not right else (s,t)]) for s in (0,1) for t in (0,1)]
-                X=np.stack(blocks,1).reshape(-1,m,m)
-            else: X=out[0,0]+out[1,1]; e=2*e
+                X=np.empty((cnt,4,m,m))
+                for s,t in pairs:      # the transposed partner of (i; s,t) is (swap i; t,s)
+                    u,v=(s,t) if not right else (t,s)
+                    expand(lambda j,flip: out[v,u][j] if flip else out[u,v][j],X[:,2*s+t])
+                del out; X=X.reshape(-1,m,m)
+            else: e=2*e
             nX=big(X); err=err*(1+1e-6)+3*S.eps[p%W]+(sm if right else 1.)*(e*(1+1e-6)+4*U*nX)
         if not opened:
-            X=np.stack([X[where[i]] if swap[i]>=i else sg*X[where[swap[i]]].T for i in range(len(swap))])
-        if len(S.cache)>=12: S.cache.pop(next(iter(S.cache)))
-        S.cache[key]=(X,err); return X,err
+            full=np.empty((cnt,m,m)); expand(lambda j,flip: X[j],full); X=full
+        if len(X)<=16:
+            if len(S.cache)>=16: S.cache.pop(next(iter(S.cache)))
+            S.cache[key]=(X,err)
+        return X,err
     def rdm(S,open_,ins=()):
         """Reduced density of the open sites (x,y), with single-site operators inserted at the sites of ins: a tensor with
         one leg 2*bra+ket per open site, and a bound on the error of every entry, for bond density rho_0 at the right end
@@ -788,8 +798,9 @@ class Channel:
         so=sorted(pos); n=len(so); m=S.m; j=[p for p,_ in items].index(so[n//2])
         shift=(items[0][0]//W)*W; it=[(p-shift,o) for p,o in items]    # columns are equivalent
         L,eL=S.half(False,it[:j],it[j][0]); R,eR=S.half(True,it[j:][::-1],it[j][0]-1)
-        k=n-n//2; R=R.reshape([4]*k+[m,m]).transpose(list(range(k))[::-1]+[k+1,k]).reshape(4**k,m*m)
-        M=(L.reshape(len(L),-1)@R.T).reshape([4]*n); e=(eL+eR+eL*eR+gam(m*m+3)*max(map(nf,L))*max(map(nf,R)))*1.01
+        k=n-n//2; e=(eL+eR+eL*eR+gam(m*m+3)*max(map(nf,L))*max(map(nf,R)))*1.01; Lf=L.reshape(len(L),-1)
+        M=np.concatenate([Lf@R[i:i+16].transpose(0,2,1).reshape(-1,m*m).T for i in range(0,len(R),16)],1).reshape([4]*n)
+        M=M.transpose(list(range(n-k))+list(range(n-k,n))[::-1])       # the legs of R were added right to left
         return M.transpose([so.index(p) for p in pos]),e
 def polar(G):
     """nearest orthogonal matrix of a 16x16 gate, to rounding"""
@@ -844,9 +855,12 @@ def seam_energy(ch,gates,bonds,log=print):
                 charge(5,e1+e2,0.,.5); charge(6,0.,eT if side=='B' else eB,1.)
     # columns 2, 3: bonds from column 2 to 3
     pB,eB=ch.rdm([(i,B) for i in range(6)]+[(2,b),(3,b)]); pT,eT=ch.rdm([(i,0) for i in range(6)]+[(2,1),(3,1)])
-    X=con('uvabcd,acmnefkl->uvbdmnefkl',gl,pB); X=con('uvbdmnefkl,bdpqghrs->uvmnefklpqghrs',X,pT); X=con('uvmnefklpqghrs,xyegfh->uvmnpqxyklrs',X,gr)
-    X=con('ABCDmpnq,uvmnpqxyklrs->ABCDuvxyklrs',Sg,X); X=con('EFuvAB,ABCDuvxyklrs->EFCDxyklrs',fl,X); X=con('GHCDxy,EFCDxyklrs->EFGHklrs',fr,X)
-    X=con('abcdkEFr,EFGHklrs->abcdGHls',S2,X); X=con('efghlGHs,abcdGHls->abcdefgh',S1,X); E+=across(X); charge(8,eB,eT,7*.75)
+    full=np.empty([4]*8)
+    for k in range(4):
+        for l in range(4):       # one slice of the legs k, l at a time, to save memory
+            X=con('uvabcd,acmnef->uvbdmnef',gl,pB[...,k,l]); X=con('uvbdmnef,bdpqghrs->uvmnefpqghrs',X,pT); X=con('uvmnefpqghrs,xyegfh->uvmnpqxyrs',X,gr)
+            X=con('ABCDmpnq,uvmnpqxyrs->ABCDuvxyrs',Sg,X); X=con('EFuvAB,ABCDuvxyrs->EFCDxyrs',fl,X); full[:,:,:,:,k,l]=con('GHCDxy,EFCDxyrs->EFGHrs',fr,X)
+    X=con('abcdkEFr,EFGHklrs->abcdGHls',S2,full); X=con('efghlGHs,abcdGHls->abcdefgh',S1,X); E+=across(X); charge(8,eB,eT,7*.75)
     return E,err+1e-8       # 1e-8: rounding inside the gate contractions, see README
 def certified_upper(AL,C,gates,bonds,log=print):
     ch=Channel(AL,C,log=log); W=ch.W; h,v,d=bonds; E,err=seam_energy(ch,gates,bonds,log); log(f'  seam: {E:.9f} for two columns, error {err:.1e}')
@@ -866,7 +880,8 @@ def main():
     say('lower end proved:',LOWER)
     S=optimise(edge_model(8),[(32,8),(64,8),(128,5),(256,4),(400,4)],say,limit=280)
     # the float32 numbers in S only define the state from here on
-    e=certified_upper(S.AL,S.C[-1],GATES,[rot(1),rot(-1),rot(-1)],say)
+    A,C=S.AL,S.C[-1]; del S; gc.collect()      # free the search's working memory
+    e=certified_upper(A,C,GATES,[rot(1),rot(-1),rot(-1)],say)
     hi=Fraction(math.ceil(Fraction(e)*10**7),10**7); say('upper end proved:',float(hi))
     print(json.dumps({"interval":[str(LOWER),str(hi)]}))
 main()

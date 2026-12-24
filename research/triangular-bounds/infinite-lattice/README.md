@@ -4,7 +4,7 @@
 submissions we could read on 24 December 2026 (-0.5448948, #334943). The lower end is our own but weaker than the best one
 waiting (-0.5713995, same pull request).
 
-NumPy only. It took 5.4 minutes on one core of a 2.1 GHz Xeon.
+NumPy only. With Python 3.12 and numpy 2.2.6 it took 4.2 minutes on one core of a 2.1 GHz Xeon, with a peak of 1.32 GB of memory.
 
 ## Upper end
 

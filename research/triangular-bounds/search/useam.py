@@ -52,9 +52,12 @@ def seam_energy(ch,gates,bonds,log=print):
                 charge(5,e1+e2,0.,.5); charge(6,0.,eT if side=='B' else eB,1.)
     # columns 2, 3: bonds from column 2 to 3
     pB,eB=ch.rdm([(i,B) for i in range(6)]+[(2,b),(3,b)]); pT,eT=ch.rdm([(i,0) for i in range(6)]+[(2,1),(3,1)])
-    X=con('uvabcd,acmnefkl->uvbdmnefkl',gl,pB); X=con('uvbdmnefkl,bdpqghrs->uvmnefklpqghrs',X,pT); X=con('uvmnefklpqghrs,xyegfh->uvmnpqxyklrs',X,gr)
-    X=con('ABCDmpnq,uvmnpqxyklrs->ABCDuvxyklrs',Sg,X); X=con('EFuvAB,ABCDuvxyklrs->EFCDxyklrs',fl,X); X=con('GHCDxy,EFCDxyklrs->EFGHklrs',fr,X)
-    X=con('abcdkEFr,EFGHklrs->abcdGHls',S2,X); X=con('efghlGHs,abcdGHls->abcdefgh',S1,X); E+=across(X); charge(8,eB,eT,7*.75)
+    full=np.empty([4]*8)
+    for k in range(4):
+        for l in range(4):       # one slice of the legs k, l at a time, to save memory
+            X=con('uvabcd,acmnef->uvbdmnef',gl,pB[...,k,l]); X=con('uvbdmnef,bdpqghrs->uvmnefpqghrs',X,pT); X=con('uvmnefpqghrs,xyegfh->uvmnpqxyrs',X,gr)
+            X=con('ABCDmpnq,uvmnpqxyrs->ABCDuvxyrs',Sg,X); X=con('EFuvAB,ABCDuvxyrs->EFCDxyrs',fl,X); full[:,:,:,:,k,l]=con('GHCDxy,EFCDxyrs->EFGHrs',fr,X)
+    X=con('abcdkEFr,EFGHklrs->abcdGHls',S2,full); X=con('efghlGHs,abcdGHls->abcdefgh',S1,X); E+=across(X); charge(8,eB,eT,7*.75)
     return E,err+1e-8       # 1e-8: rounding inside the gate contractions, see README
 def certified_upper(AL,C,gates,bonds,log=print):
     ch=Channel(AL,C,log=log); W=ch.W; h,v,d=bonds; E,err=seam_energy(ch,gates,bonds,log); log(f'  seam: {E:.9f} for two columns, error {err:.1e}')

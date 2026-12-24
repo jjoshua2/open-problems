@@ -13,12 +13,12 @@ Submissions waiting there claim a lower limit of -0.5713995 (their pull request 
 
 ## What is here
 
-- `infinite-lattice/`: the program that proves both limits for the infinite lattice in one run (5.4 minutes, one core), with its argument. Its
+- `infinite-lattice/`: the program that proves both limits for the infinite lattice in one run (4.2 minutes, one core, 1.3 GB), with its argument. Its
   lower limit is -0.5788, from a cluster small enough for that site's memory limit.
 - `lower/`: the stronger 19-site lower limits. `python prove.py hexagon19_J2_0.json` proves one from scratch in about 6 minutes with
   5 GB. `--cells-only` just checks which periodic cells it covers.
 - `checks/`: second programs. They rebuild the cluster operator, the plain strip energy and the gate circuit (on a 24-spin state vector)
-  with separate code.
+  with separate code. `eigenvalue19.py` rebuilds both 19-site operators and finds their lowest eigenvalues by Lanczos: -0.576627 and -0.534969.
 - `search/`: how the weights, couplings and gates were found. Nothing here is needed for a proof. The scripts expect to be run from one folder.
 
 ## The lower limit in short

@@ -21,7 +21,8 @@ def main():
     say('lower end proved:',LOWER)
     S=optimise(edge_model({W}),[{PLAN}],say,limit=280)
     # the float32 numbers in S only define the state from here on
-    e=certified_upper(S.AL,S.C[-1],GATES,[rot(1),rot(-1),rot(-1)],say)
+    A,C=S.AL,S.C[-1]; del S; gc.collect()      # free the search's working memory
+    e=certified_upper(A,C,GATES,[rot(1),rot(-1),rot(-1)],say)
     hi=Fraction(math.ceil(Fraction(e)*10**7),10**7); say('upper end proved:',float(hi))
     print(json.dumps({{"interval":[str(LOWER),str(hi)]}}))
 main()
