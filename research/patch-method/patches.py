@@ -82,12 +82,11 @@ def dmrg(terms, n, top, threads=1):
 
 
 def limit(ws, es):
-    """energy at zero discarded weight, and an error: a third of the step from the best energy"""
-    if ws[0] < 1e-11 or max(ws) - min(ws) < 1e-12:
-        return es[0], 1e-7
-    slope, e0 = np.polyfit(ws, es, 1)
-    e0 = min(e0, es[0])
-    return float(e0), float((es[0] - e0) / 3 + 1e-7)
+    """energy at zero discarded weight, and an error: a third of the step beyond the best energy, or of the last step in bond dimension"""
+    e0 = es[0]
+    if max(ws) - min(ws) > 1e-12:
+        e0 = min(e0, float(np.polyfit(ws, es, 1)[1]))
+    return e0, (max(es[0] - e0, es[1] - es[0], 0) + 1e-7) / 3
 
 
 if __name__ == '__main__':
