@@ -64,8 +64,17 @@ Independent baseline <S^2> (2,048 samples): rs 10 0.250 +- 0.026, rs 20 0.167 +-
 Two bugs were fixed before the runs used here: the burn-in step update turned the scalar step into a per-chain array, and the <S^2> swaps indexed the flat coordinate array by particle number (same class of bug as above). The fixed <S^2> matches `s2eval.py` exactly on bank configurations.
 The runs killed at 20:30-20:32 ET used the buggy <S^2> and are discarded (`out/vmc_s2bug`, not committed).
 
-INTERIM_VMC_PLACEHOLDER
+Checkpoint 21:06 ET, 58e rs = 5, 16 chains, 10 sweeps between records, started from base-state bank configurations after 200 burn-in sweeps (`code/vmcanal.py`):
+
+| run | records | E (uHa/e) | <S^2> | <S^2> median | K/e | V/e | -V/K | min-nn/rs | P(count>=5) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| base | 12/24 | -149171.3 +- 276.3 | 0.435 +- 0.523 | 1.114 | 37727 +- 1495 | -186899 +- 1531 | 4.954 | 0.562 | 0.177 |
+| Emin | 11/24 | -149239.9 +- 199.0 | 0.250 +- 0.502 | 0.758 | 38749 +- 1486 | -187989 +- 1434 | 4.851 | 0.552 | 0.199 |
+
+Emin minus base: dE = -68.5 +- 340.5 uHa/e, d<S^2> = -0.184 +- 0.725, dK = +1022 +- 2108, dV = -1091 +- 2098 uHa/e.
+This is far too early to confirm or reject the reweighted held-out gain of -137 +- 66 uHa/e. Crowding is unchanged between the two runs.
+The 58e rs = 50 direct runs (base and S2min) are queued behind these two (at most two VMC jobs at once, to stay clear of the box memory limit).
 
 ## 26 electrons, rs = 50
 
-INTERIM_26_PLACEHOLDER
+At 21:06 ET rw.py is at 288/512 configurations and the independent s2.py baseline (512 samples) is still running. Both were restarted from checkpoints after two box-wide OOM group kills (about 20:32 and 20:36 ET). con.py has not been run yet.
