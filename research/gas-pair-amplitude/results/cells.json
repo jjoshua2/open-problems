@@ -1,0 +1,93 @@
+{
+ "sc_14_P_7_7_1": {
+  "listed": [
+   0.568850714,
+   1.429e-06
+  ],
+  "exact": [
+   0.5686,
+   1.5e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.606534,
+  "training": "Started from the numbers of random-phase theory and trained at this cell in stages: pair functions and backflow, then the second-order terms, the lifts and the three-electron terms."
+ },
+ "sc_14_P_7_7_0.9": {
+  "listed": [
+   0.77542578,
+   5.653e-05
+  ],
+  "exact": [
+   0.77357,
+   2.8e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.812311,
+  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell."
+ },
+ "sc_14_P_7_7_0.8": {
+  "listed": [
+   1.07090813,
+   7.526e-05
+  ],
+  "exact": [
+   1.068858,
+   2.4e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 1.108453,
+  "training": "Started from our trained state of the same 14 electrons at rs 0.9, scaled to this density, then trained at this cell."
+ },
+ "sc_14_P_7_7_2": {
+  "listed": [
+   -0.0084275,
+   7e-07
+  ],
+  "exact": [
+   -0.008677,
+   3e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.023039,
+  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell."
+ },
+ "sc_38_P_19_19_1": {
+  "listed": [
+   0.52593058,
+   3.98e-05
+  ],
+  "exact": [
+   0.52448,
+   0.00021,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.566622,
+  "training": "Started from random-phase theory times ratios that our trained 14-electron state gave, then trained at this cell."
+ },
+ "sc_38_P_19_19_2": {
+  "listed": [
+   -0.01537508,
+   1.94e-05
+  ],
+  "exact": [
+   -0.01632,
+   0.00038,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.01802,
+  "training": "Started from our trained state of the same 38 electrons at rs 1, scaled to this density, then trained at this cell."
+ },
+ "sc_7_P_7_0_1": {
+  "listed": [
+   1.1203575,
+   3.5e-06
+  ],
+  "exact": [
+   1.1203461,
+   5e-07,
+   "Full diagonalization with a coupled-cluster basis correction gives"
+  ],
+  "hf": 1.1312619,
+  "training": "Started from the numbers of random-phase theory for like spins, then trained at this cell."
+ }
+}

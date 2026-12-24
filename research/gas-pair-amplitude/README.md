@@ -97,12 +97,20 @@ electrons and 25 for 54.
 
 | cell | from theory, nothing trained | trained | best listed | exact |
 |---|---:|---:|---:|---:|
-| 14 electrons, rs 1 | 0.568683(13) | 0.568644(11) | 0.568851(1) | 0.568600(15) |
+| 14 electrons, rs 1 | 0.568681(16) | 0.568644(11) | 0.568851(1) | 0.568600(15) |
 | 38 electrons, rs 1 | 0.524694(24) | 0.524673(22) | 0.525931(40) | 0.52448(21) |
 | 7 electrons, all spins alike, rs 1 | 1.1203616(19) | 1.1203491(19) | 1.1203575(35) | 1.1203461(5) |
 
-The first column is the trained energy plus the difference of the two states on the same samples: 39(7), 20(10) and 12.5(3) µHa per electron (`line`). Without the
-room that the pair terms make for the three-electron terms it is 67(11) instead of 39(7) at 14 electrons.
+The first energy is measured directly. The other two are the trained energy plus the difference of the two states on the same samples (`line`), 20(10) and 12.5(3) µHa per electron. The same
+difference shows what each step is worth at 14 electrons and rs 1:
+
+| state from theory | above the trained state, µHa per electron |
+|---|---:|
+| all steps | 39(7) |
+| no room made for the three-electron terms | 67(11) |
+| without step 2, short distances | 147(18) |
+| without exchange in step 1 | 333(17) |
+| without step 3, the way back | 596(25) |
 
 `theory/check_trained.py` compares it with trained states, pair by pair. At rs 1 the trained amplitudes are 0.98 to 1.00 times the theoretical ones at 14 electrons and 0.96 to 1.00 times at
 38. The three-electron terms from theory give 17.6(1.1) of the 18.5(1.3) µHa per electron that the trained ones give at 14 electrons when the pair functions can adjust

@@ -20,6 +20,7 @@ import jax
 import jax.numpy as jnp
 
 CONTACT = 0.4                                            # range of the contact terms, in rs
+TOP = 160                                                # largest |G|^2 of the wave sums, in units of (2 pi)^2 / volume^(2/3); the parameters say how many stars are used
 
 
 def waves(lattice, qmax):
@@ -124,7 +125,7 @@ def build(instance, rule=True):                                                 
                                                                 tuple(jnp.einsum("pcb,pb->pc", D, dr[i] - dr[j]) + second * l for (D, l), (i, j) in zip(dT, pairs)))
 
     def grid(m):                                                                                                          # the first m waves and their stars
-        G, st = half(lat, 40); return b * G[:m], st[:m]
+        G, st = half(lat, TOP); return b * G[:m], st[:m]
 
     def single(q, w, x):
         r = x.reshape(N, 3) / rs; w, v, a = jax.tree.map(lambda f: f + 0 * r[0, 0], (w, q["v"], q["a"]))                    # the verifier's forward Laplacian wants every argument to depend on x
@@ -157,7 +158,7 @@ def build(instance, rule=True):                                                 
         return sign * jnp.sign(P), ln + jnp.log(jnp.abs(P))
 
     def apply_fn(params, x):
-        q = {k: jnp.asarray(v) for k, v in params.items()}; _, st = half(lat, 40); m = int((st < max(q["u"].shape[1], q["y"].shape[1])).sum()); st = st[:m]                    # numbers of every wave from those of the stars
+        q = {k: jnp.asarray(v) for k, v in params.items()}; _, st = half(lat, TOP); m = int((st < max(q["u"].shape[1], q["y"].shape[1])).sum()); st = st[:m]                    # numbers of every wave from those of the stars
         w = {k: jnp.concatenate([q[k], jnp.zeros((2, max(0, st[-1] + 1 - q[k].shape[1])))], 1)[:, st if k in "uy" else st[st < q[k].shape[1]]] for k in "uyst"}
         return jax.vmap(lambda y: single(q, w, y))(x)
 
