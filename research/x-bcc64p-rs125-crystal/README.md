@@ -80,3 +80,12 @@ Steps are healthy: each round moves some 3-body parameter by the PCAP limit 0.05
 Independent VMC of the best state: the round-5 energy is measured on the parameters entering round 5, i.e. ckpt/sr3b_r004.npz (copied to ckpt/best3b_r004.npz). vmc3.py (vmc.py with THREE=1 support) launched: 64 chains, 16 draws, sites start, seed 501, log vmc_ind3b_r004_sites.txt. Not finished at wrap-up.
 
 PID 2091063 still running. No packaging or verifier.
+
+## Checkpoint 7 (2026-12-24 12:55 ET, Hubbard): 3-body SR rounds 8-9; independent VMC still running
+
+Post-fix capped 3-body SR, in-sample chain SE: r3 -6235.59 +- 2.53, r4 -6239.12 +- 2.21, r5 -6240.20 +- 2.48, r6 -6235.74 +- 1.65, r7 -6237.57 +- 1.96, r8 -6234.77 +- 2.07, r9 -6234.88 +- 2.26 uHa/e. Rounds 6-9 average about -6235.7, i.e. no downward trend; all above listed -6243.09(3).
+
+Independent 64-chain VMC (PID 2142507, vmc3.py, ckpt/best3b_r004.npz, seed 501) had not produced output after ~58 min; still running.
+Snapshot check on the 32 saved training walkers (eval_ckpt.py, not independent): best3b_r004 -6241.12 +- 4.11; sr3b_r008 -6230.19 +- 4.35 uHa/e.
+
+Decision deferred: the plateau is not confirmed by independent VMC yet, so the claim stays open and PID 2091063 keeps running.

@@ -1,0 +1,2 @@
+ckpt/best3b_r004.npz rounds 4 walkers 32 E -6241.12 +- 4.11 (walker SE) sd 22.9
+ckpt/sr3b_r008.npz rounds 8 walkers 32 E -6230.19 +- 4.35 (walker SE) sd 24.2
