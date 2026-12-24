@@ -1,0 +1,13 @@
+finite geometry 6 group 72 dimers 18 triangles 36 patch dimer coverage 36 triangle coverage 24
+finite geometry 8 group 128 dimers 32 triangles 64 patch dimer coverage 36 triangle coverage 24
+finite geometry 10 group 200 dimers 50 triangles 100 patch dimer coverage 36 triangle coverage 24
+finite geometry 12 group 288 dimers 72 triangles 144 patch dimer coverage 36 triangle coverage 24
+finite geometry 14 group 392 dimers 98 triangles 196 patch dimer coverage 36 triangle coverage 24
+finite geometry 16 group 512 dimers 128 triangles 256 patch dimer coverage 36 triangle coverage 24
+finite geometry 18 group 648 dimers 162 triangles 324 patch dimer coverage 36 triangle coverage 24
+large-torus-only residual trivial bound -30761395383341006079706461590301602501421748683/45666178258233878548574441631807433231369552688 -0.6736144025320215
+square needed at .7 -662700/954413 -0.6943534926703638
+own rigorous finite -0.40850726317534375 -0.00037226317534375
+Wang 12 numerical -0.40717326223 0.00096173777
+Wang 16 numerical -0.407191396077 0.000943603923
+FMP large-only conditional -0.4071453171381897 0.0009896828618102863
