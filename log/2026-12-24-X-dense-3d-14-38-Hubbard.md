@@ -64,3 +64,9 @@ Not done: verifier v1.14.3 scores of sc_38 rs 0.5 (started 05:30 EST, still runn
 - Verifier v1.14.3 score of sc_38 rs 0.5 (seed 1, 65,536 samples) still running, PID 1834422, RSS about 1.05 GB. Progress at 06:02:58 EST: 4,096 of 65,536 samples after 1,921 s of sampling (about 32 min went to burn-in and compilation). No score yet. The box load average is about 37 on 8 cores.
 - Not run: verifier scores of sc_38 rs 1 and 2; second verifier seed on sc_14 rs 0.8 and 0.9.
 - Done as in the 06:03 checkpoint: sc_38 crowding checks (agree within 1.7 SE) and logpsi-check (passes for all three sc_38 states). sc_14 rs 0.8 and 0.9 are verified by seed 1.
+
+**Checkpoint (2026-12-24 06:48 EST, Hubbard):** branch hubbard-x-dense-3d-14-38-20261224, commit 1e8733ed69cdf6f8731058a495d0d326de4ea6fd (pushed to fork). Claim stays open. No sc_38 verifier score has finished.
+- The verifier v1.14.3 score of sc_38 rs 0.5 (PID 1834422, seed 1, 65,536 samples) reached 8,192 of 65,536 samples at 06:27:17 EST (3,380 s of sampling). It was killed with no score JSON by a box-wide OOM group kill at 06:30:24 EST, set off by another process of about 12.5 GB.
+- Restarted at 06:30:56 EST through `verify/run38_scores.sh`, which runs sc_38 rs 0.5, 1 and 2 one at a time. Killed again by a box-wide OOM group kill at 06:40:21 EST, before its first progress line.
+- Restarted again at 06:41:32 EST: wrapper PID 1895871, verifier PID 1895874 (nice 19, RSS about 1.1 GB), still in burn-in at 06:48 EST.
+- Not run: verifier scores of sc_38 rs 1 and 2 (queued after rs 0.5 in the same script); second verifier seed on sc_14 rs 0.8 and 0.9.
