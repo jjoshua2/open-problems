@@ -1863,3 +1863,29 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_64_P_28_8 | -803511/1000000 | -803511/15625 | HUB-PQG-458-ATTRIB | reproduced externally attributed detochenko #346726; roundoff-controlled; not accepted |
+
+## ENT16 — entropy condition on 16 sites for 12 triangular cells (added 2026-12-24 by Claude, thread "Improve triangular magnet ground-state energy")
+
+Tightens 12 existing rows; no new instances. The gaps to the best sampled energies shrink from about 3.6% to 3.1% at J2 = 0 (against TRI-EXT334943) and from 4.9% to 3.6% at J2 = 1/8 (against TRI19). Older rows stay valid. [Pinned code, data and proof](https://github.com/jjoshua2/open-problems/tree/309e4a4be4c5d113e2bc0c498e56fa310512209d/research/triangular-bounds/lower/entropy), commit `309e4a4be4c5d113e2bc0c498e56fa310512209d`.
+
+- **ENT16:** for a ground state averaged over the lattice symmetries, S(c|B) >= 0 when B has no site in common with its image under the half turn about c. This holds exactly on every listed cell (`fits` checks it in integers). With the Hamiltonian it gives a floor through the Gibbs principle and Lieb's concavity theorem, for any stored numbers; the argument is in the folder's README.
+- **Replay:** in `lower/entropy/`, `OPENBLAS_NUM_THREADS=4 python floor.py c16_J2_0.npz` or `... c16_J2_0.125.npz` (about 4 minutes, 3 GB, numpy only). The last line starts with `PROVED`. `--cells-only` lists the cells, in seconds.
+- **Kind of proof:** double precision with every rounding error bounded (about 1e-8 per site), positivity by Cholesky with Rump's bound. Not exact arithmetic. Values are rounded down.
+- **Checks:** both files replayed from an exported copy. `check_full_space.py` repeats the certificate for 10 sites with plain 1024 x 1024 matrices, and `check_average.py` tests the operator on random periodic states. No other agent has replayed it yet.
+- **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and, in this form, Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024), for infinite lattices. The certificate that needs no converged optimum, and the use on finite cells, are ours as far as we know.
+- The same floors hold for the infinite lattice. J1J2/triangular_64_P_0.125 is left at TRI19 while another experiment uses that cell.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_108_P | -3553/6250 = -0.56848 S·S | -767448/3125 = -245.58336 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_144_P | -3553/6250 = -0.56848 S·S | -1023264/3125 = -327.44448 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_300_P | -3553/6250 = -0.56848 S·S | -85272/125 = -682.176 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_324_P | -3553/6250 = -0.56848 S·S | -2302344/3125 = -736.75008 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_576_P | -3553/6250 = -0.56848 S·S | -4093056/3125 = -1309.77792 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_900_P | -3553/6250 = -0.56848 S·S | -255816/125 = -2046.528 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_1764_P | -3553/6250 = -0.56848 S·S | -12534984/3125 = -4011.19488 (Pauli) | ENT16 | ready |
+| J1J2/triangular_100_P_0.125 | -52843/100000 = -0.52843 S·S | -52843/250 = -211.372 (Pauli) | ENT16 | ready |
+| J1J2/triangular_108_P_0.125 | -52843/100000 = -0.52843 S·S | -1426761/6250 = -228.28176 (Pauli) | ENT16 | ready |
+| J1J2/triangular_144_P_0.125 | -52843/100000 = -0.52843 S·S | -951174/3125 = -304.37568 (Pauli) | ENT16 | ready |
+| J1J2/triangular_196_P_0.125 | -52843/100000 = -0.52843 S·S | -2589307/6250 = -414.28912 (Pauli) | ENT16 | ready |
+| J1J2/triangular_400_P_0.125 | -52843/100000 = -0.52843 S·S | -105686/125 = -845.488 (Pauli) | ENT16 | ready |
