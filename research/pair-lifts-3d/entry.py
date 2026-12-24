@@ -10,6 +10,7 @@ W = np.load(f"{here}/../../{rel}"); numbers = sum(np.size(W[k]) for k in W.files
 score = [json.load(open(f)) for f in scores]; row = lambda s: f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {'; '.join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s['gates'] if g['status'] != 'pass') or 'none'} |"
 out = f"{root}/submissions/HEG3D/{name}/{date}_jjoshua2_pair-lifts"; os.makedirs(out, exist_ok=True)
 verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else f"Our runs of the verifier's `score` (v1.14.3, default settings{'' if all(s['n_samples'] >= 65536 for s in score) else ' except the number of samples'}, CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
+carried = {"54_4": " The coefficients of the lifts started from our state at rs 15.", "54_3": " The coefficients of the lifts started from our state at rs 4.", "54_7.5": " The coefficients of the lifts started from our state at rs 4."}.get(cell, "")
 replaces = "" if older is None else f"\nThis state is meant to replace our earlier one for the same instance, PR {older[0]} ({older[1]:.1f}), which has no lifts.\n"
 open(out + "/README.md", "w").write(f"""# Pair lifts on HEG3D/{name}
 
@@ -26,7 +27,7 @@ Energy {E:.1f} ± {S:.1f}, from our own sampling. The listed variational value i
 - The sum changes where the state is zero, which pair functions cannot do.
 - U holds pair functions (periodic, with the cusps 1/2 and 1/4 per bohr), charge and spin density shells, and capped three-electron terms (vector and quadrupole sums over neighbours).
 
-**Training.** Newton steps on the energy (`newton.py`) on a CPU, all parameters together. The curvature is taken from gradients of the parameter derivatives, which stays accurate for parameters that move the zeros. The step length is checked by reweighting. The start was our earlier state without lifts, which itself started from the Slater-Jastrow-backflow state of [patunz's entry](https://github.com/quantum-many-body-leaderboard/open-problems/tree/main/submissions/HEG3D/{name}/2026-12-09_patunz_sjb) (Apache-2.0).
+**Training.** Newton steps on the energy (`newton.py`) on a CPU, all parameters together. The curvature is taken from gradients of the parameter derivatives, which stays accurate for parameters that move the zeros. The step length is checked by reweighting. The start was our earlier state without lifts, which itself started from the Slater-Jastrow-backflow state of [patunz's entry](https://github.com/quantum-many-body-leaderboard/open-problems/tree/main/submissions/HEG3D/{name}/2026-12-09_patunz_sjb) (Apache-2.0).{carried}
 
 **Code.** At the commit in `metadata.yaml`: `qmbl-heg3d-pair-lifts/state.py` is the log psi for the verifier (JAX, double precision), `research/pair-lifts-3d/` holds the C++ engine used for training and sampling, the refit and the raw results. Code and checkpoint are Apache-2.0.
 
