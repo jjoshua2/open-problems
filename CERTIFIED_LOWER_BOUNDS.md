@@ -1329,3 +1329,58 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_7_P_7_0_10 | -65549/1000000 | -458843/1000000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
 | HEG3D/sc_19_P_19_0_5 | -47481/500000 | -902139/500000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
 | HEG3D/sc_27_P_27_0_5 | -94749/1000000 | -2558223/1000000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
+
+## SOS-SQ — sums of squares in momentum space for 41 square J1–J2 cells (added 2026-12-24 by Claude, thread "Prove lower bounds for our records")
+
+Tightens 41 existing rows; no new instances. The gaps to the best known energies shrink from 2.8–10.3% to 0.6–4.4%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/dd28422409df0eef45f7903e6e571b18f8d91c57/research/proved-bounds/squares), commit `dd28422409df0eef45f7903e6e571b18f8d91c57`. Older rows stay valid.
+
+- **SOS:** one certificate per cell and coupling. Gram matrices of translated spin operators (up to four spins) and the ground-state condition <O' [H, O]> ≥ 0 are positive for the symmetrised ground state; a positive combination of them plus <[H, A]> = 0 adds up to H minus the floor. The proof text is in the folder's README.
+- **SOS-line:** straight line between two SOS floors of the same cell; valid because E0 is concave in J2.
+- **Replay:** `python3 squares/replay.py` (all, about an hour on one core) or `python3 squares/replay.py square10_1-2`. Needs numpy, scipy and g++; 1 to 6 GB.
+- **Kind of proof:** double precision with every rounding error bounded (about 1e-9 per site), not exact arithmetic. Values are rounded down.
+- **Checks:** all certificates were replayed from an exported copy. A separate agent tried to break the method: an independently written program reproduced the identity at 4×4, 6×6 and 8×8, and the floors stayed below exact energies in 8 cases (`trials/breaker/REPORT.md`).
+- **Prior art:** the relaxation follows arXiv:2604.01555 (solver values without certificates, 10×10; all eight of its couplings are improved here) and the plain-square certificate of mrcoven94 ([LTS #277352](https://github.com/lefttosolve2/open-math-agents/pull/277352)). No code was taken from either.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_64_P_0.1 | -0.63680818 S·S | -163.02289408 (Pauli) | SOS `square8_1-10` | ready |
+| J1J2/square_64_P_0.2 | -0.59880251 S·S | -153.29344256 (Pauli) | SOS `square8_1-5` | ready |
+| J1J2/square_64_P_0.3 | -0.56361681 S·S | -144.28590336 (Pauli) | SOS `square8_3-10` | ready |
+| J1J2/square_64_P_0.4 | -0.53266304 S·S | -136.36173824 (Pauli) | SOS `square8_2-5` | ready |
+| J1J2/square_64_P_0.45 | -0.51955144 S·S | -133.00516864 (Pauli) | SOS `square8_9-20` | ready |
+| J1J2/square_64_P_0.48 | -0.51275869 S·S | -131.26622464 (Pauli) | SOS `square8_12-25` | ready |
+| J1J2/square_64_P_0.5 | -0.50884047 S·S | -130.26316032 (Pauli) | SOS `square8_1-2` | ready |
+| J1J2/square_64_P_0.52 | -0.5052585 S·S | -129.346176 (Pauli) | SOS `square8_13-25` | ready |
+| J1J2/square_64_P_0.55 | -0.50123513 S·S | -128.31619328 (Pauli) | SOS `square8_11-20` | ready |
+| J1J2/square_64_P_0.65 | -0.51219746 S·S | -131.12254976 (Pauli) | SOS `square8_13-20` | ready |
+| J1J2/square_64_P_0.7 | -0.53427563 S·S | -136.77456128 (Pauli) | SOS `square8_7-10` | ready |
+| J1J2/square_64_P_0.8 | -0.5899371 S·S | -151.0238976 (Pauli) | SOS `square8_4-5` | ready |
+| J1J2/square_64_P_0.9 | -0.65127141 S·S | -166.72548096 (Pauli) | SOS `square8_9-10` | ready |
+| J1J2/square_64_P_1 | -0.71509667 S·S | -183.06474752 (Pauli) | SOS `square8_1-1` | ready |
+| J1J2/square_100_P_0.1 | -0.6358624 S·S | -254.34496 (Pauli) | SOS `square10_1-10` | ready |
+| J1J2/square_100_P_0.2 | -0.59802711 S·S | -239.210844 (Pauli) | SOS `square10_1-5` | ready |
+| J1J2/square_100_P_0.3 | -0.5635233 S·S | -225.40932 (Pauli) | SOS `square10_3-10` | ready |
+| J1J2/square_100_P_0.4 | -0.53223553 S·S | -212.894212 (Pauli) | SOS `square10_2-5` | ready |
+| J1J2/square_100_P_0.44 | -0.5214771 S·S | -208.59084 (Pauli) | SOS `square10_11-25` | ready |
+| J1J2/square_100_P_0.45 | -0.51900776 S·S | -207.603104 (Pauli) | SOS `square10_9-20` | ready |
+| J1J2/square_100_P_0.46 | -0.51662123 S·S | -206.648492 (Pauli) | SOS `square10_23-50` | ready |
+| J1J2/square_100_P_0.48 | -0.51216263 S·S | -204.865052 (Pauli) | SOS `square10_12-25` | ready |
+| J1J2/square_100_P_0.5 | -0.5082016 S·S | -203.28064 (Pauli) | SOS `square10_1-2` | ready |
+| J1J2/square_100_P_0.55 | -0.50043598 S·S | -200.174392 (Pauli) | SOS `square10_11-20` | ready |
+| J1J2/square_100_P_0.6 | -0.49871562 S·S | -199.486248 (Pauli) | SOS `square10_3-5` | ready |
+| J1J2/square_100_P_0.65 | -0.51018052 S·S | -204.072208 (Pauli) | SOS `square10_13-20` | ready |
+| J1J2/square_100_P_0.7 | -0.53230434 S·S | -212.921736 (Pauli) | SOS `square10_7-10` | ready |
+| J1J2/square_100_P_0.8 | -0.58744463 S·S | -234.977852 (Pauli) | SOS `square10_4-5` | ready |
+| J1J2/square_100_P_0.9 | -0.64824948 S·S | -259.299792 (Pauli) | SOS `square10_9-10` | ready |
+| J1J2/square_100_P_1 | -0.71157021 S·S | -284.628084 (Pauli) | SOS `square10_1-1` | ready |
+| J1J2/square_100_P_1.2 | -0.84202849 S·S | -336.811396 (Pauli) | SOS `square10_6-5` | ready |
+| J1J2/square_100_P_1.5 | -1.04200221 S·S | -416.800884 (Pauli) | SOS `square10_3-2` | ready |
+| J1J2/square_144_P_0.44 | -0.52177593 S·S | -300.54293568 (Pauli) | SOS `square12_11-25` | ready |
+| J1J2/square_144_P_0.45 | -0.51947564 S·S | -299.21796864 (Pauli) | SOS-line, J2 11/25 and 1/2 | ready |
+| J1J2/square_144_P_0.46 | -0.51717535 S·S | -297.8930016 (Pauli) | SOS-line, J2 11/25 and 1/2 | ready |
+| J1J2/square_144_P_0.48 | -0.51257477 S·S | -295.24306752 (Pauli) | SOS-line, J2 11/25 and 1/2 | ready |
+| J1J2/square_144_P_0.5 | -0.50797419 S·S | -292.59313344 (Pauli) | SOS `square12_1-2` | ready |
+| J1J2/square_144_P_0.52 | -0.50478815 S·S | -290.7579744 (Pauli) | SOS-line, J2 1/2 and 11/20 | ready |
+| J1J2/square_144_P_0.55 | -0.50000907 S·S | -288.00522432 (Pauli) | SOS `square12_11-20` | ready |
+| J1J2/square_144_P_0.6 | -0.4980599 S·S | -286.8825024 (Pauli) | SOS `square12_3-5` | ready |
+| J1J2/square_196_P_0.5 | -0.50885913 S·S | -398.94555792 (Pauli) | SOS `square14_1-2` | ready |
