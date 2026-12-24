@@ -1,0 +1,4 @@
+Checkpoint 2026-12-24 09:57 EST. Background (leave running):
+- energy theory rs1 seed21, rs2 seed21, 200000 samples, PIDs 2035367 / 2035370, started 09:36 (~0.4 core each; 200k takes ~80 min CPU)
+Not started yet: energy theory rs5, rs10 seed21; training rs1, rs2.
+Queue after rs1/rs2 energies finish: ./run_bg.sh runs/theory_rs5_200k.log engine/energy sc 27 0 5 59 59 12 12 7 0 states/theory/sc27_polarized_rs5.txt 200000 21 (same rs10)
