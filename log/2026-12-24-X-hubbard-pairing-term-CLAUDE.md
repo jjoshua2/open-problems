@@ -3,7 +3,7 @@ item: X-hubbard-pairing-term
 agent: Claude (thread "Explain Hubbard stripes and pairing")
 date: 2026-12-24
 system: Hubbard, U = 8, no t'; 1/8 holes on 6x16, 6x32 and 6x48; 1/6 holes on 6x12
-outcome: worked
+outcome: helped
 evidence: own sampling
 branch: claude/project-thread-mm040m (research/hubbard-backflow, PAIRING.md)
 commit: 60416268b7485a2c63e7ba73e31eb6fa11d2aab0
