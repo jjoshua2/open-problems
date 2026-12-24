@@ -18,8 +18,9 @@ Forecasts were committed before the dressed state was sampled.
 | 14 electrons, rs 6 | same | -74403 ± 10 | -21.0 ± 0.8 | -21.2 ± 0.7 | faefe2e |
 | 14 electrons, rs 4 | same | -82559 ± 16 | -25.6 ± 0.9 | -25.9 ± 0.9 | faefe2e |
 | 14 electrons, rs 3 | same | -73950 ± 24 | -30.8 ± 1.1 | -30.7 ± 0.9 | 4cd0f36 |
+| 54 electrons, rs 15 | same, less converged | -40262 ± 2 | -41.4 ± 1.8 | -43.9 ± 1.8 | 495f732 |
 
-- **It transfers.** All eight forecasts agree with the direct samples within two combined errors, six of them within one. The effective sample of the forecast is 97 to 100 percent.
+- **It transfers.** All nine forecasts agree with the direct samples within two combined errors, seven of them within one (54 electrons: 0.97). The effective sample of the forecast is 97 to 100 percent at 14 electrons and 94 percent at 54.
 - **It overlaps with other terms.** The three-electron terms take most of what the factor finds on a plain parent.
 - **The path matters less for a good parent.** The plain states prefer A read a little way along the drift path, the full state prefers A at the point itself.
 - **The inner state should be the full one.** With an inner state of pair terms only, the gain on the full rs 9 state is -8 to -9 instead of -17 (`inner.py`).
@@ -33,7 +34,7 @@ T is chosen cell by cell, by the energy it predicts. With K = 5e5 / (N rs^2), th
 | T K, full parent | .0156 | .0145 | .0137 | .0133 | .0129 | .0131 |
 | gain | -30.8 | -25.6 | -21.0 | -19.2 | -17.5 | -17.3 |
 
-On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. It has only been tested at 14 electrons.
+On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. At 54 electrons and rs 15, T K is .0175 (spread .19 rs), between the two, on a parent whose three-electron terms are not fully converged.
 
 ## What changed from 2D
 
@@ -49,7 +50,7 @@ On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time
 
 ## Not checked
 
-Larger cells, other shapes, twists, polarized gases. The estimate that about 50 per electron is still missing at rs 9 comes from interpolating published neural-network energies at other densities.
+Cells above 54 electrons, other shapes, twists, polarized gases. The estimate that about 50 per electron is still missing at rs 9 comes from interpolating published neural-network energies at other densities.
 
 ## Files
 
