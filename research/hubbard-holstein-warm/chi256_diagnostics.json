@@ -1,0 +1,16 @@
+{
+  "L": 32,
+  "nmax": 2,
+  "alpha": 0.22360679774999997,
+  "P_top_displaced": 0.00040041782282286044,
+  "mean_displaced_phonon": 0.0078008098208645965,
+  "double_occupancy": 0.28434318102191214,
+  "density_phonon_mix": -0.11967204372217302,
+  "kinetic_per_site": -1.144805935863963,
+  "interaction_per_site": -0.1421715905110362,
+  "phonon_per_site": 0.03900404910432298,
+  "residual_coupling_per_site": -0.1337974123845655,
+  "offset_per_site": -1.0000000000001878,
+  "E_site": -2.3817708896554297,
+  "MPO_site": -2.3817708896554293
+}

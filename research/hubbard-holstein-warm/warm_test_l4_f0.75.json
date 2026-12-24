@@ -1,0 +1,51 @@
+[
+  {
+    "label": "effective_electronic",
+    "chi": 32,
+    "actual_chi": 16,
+    "effective_E": -5.986846522541421,
+    "physical_vacuum_E": -9.986846522542173,
+    "physical_vacuum_site": -2.4967116306355432,
+    "Ueff": -0.8750000000003524,
+    "teff": 0.8935973471084968,
+    "max_trunc_err": 0.0,
+    "seconds": 0.5211975574493408
+  },
+  {
+    "label": "embedded_vacuum",
+    "actual_chi": 16,
+    "E_total": -9.98684652254217,
+    "E_site": -2.4967116306355424,
+    "MPO": -5.986846522541418,
+    "term_sum": -5.986846522541417,
+    "ungrouped_MPO": -5.986846522541419,
+    "Nup": 2.0,
+    "Ndn": 2.0,
+    "split_truncerr": 9.236740501674447e-35,
+    "offset": -4.000000000000751,
+    "seconds": 0.0,
+    "stated_DMRG_E": null,
+    "max_trunc_err": null
+  },
+  {
+    "label": "warm_grouped_full",
+    "actual_chi": 64,
+    "E_total": -10.005962499857908,
+    "E_site": -2.501490624964477,
+    "MPO": -6.005962499857158,
+    "term_sum": -6.005962499857158,
+    "ungrouped_MPO": -6.005962499857157,
+    "Nup": 2.0,
+    "Ndn": 2.000000000000001,
+    "split_truncerr": 0.0,
+    "offset": -4.000000000000751,
+    "seconds": 0.651472806930542,
+    "stated_DMRG_E": -6.00596249985716,
+    "max_trunc_err": 0.0,
+    "chi": 64,
+    "nmax": 1,
+    "fraction": 0.75,
+    "alpha": 0.335410196625,
+    "L": 4
+  }
+]

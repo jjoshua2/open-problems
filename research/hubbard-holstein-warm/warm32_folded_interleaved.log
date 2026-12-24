@@ -1,0 +1,230 @@
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'L'=32
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'nmax'=2
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'alpha'=0.22360679774999997
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'U'=1.0
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'w'=5.0
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'g'=2.2360679775
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'L'=32
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'nmax'=2
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'alpha'=0.22360679774999997
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'U'=1.0
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'w'=5.0
+INFO:tenpy.tools.params:HubbardHolsteinAP: reading 'g'=2.2360679775
+INFO:tenpy.tools.params:ElectronicAP: reading 'L'=32
+INFO:tenpy.tools.params:ElectronicAP: reading 'Ueff'=-0.5000000000002818
+INFO:tenpy.tools.params:ElectronicAP: reading 'teff'=0.951229424500705
+/workspace/scratch/11ceae138d77/qmbl_hubbard_cert/deps/tenpy/networks/mps.py:1629: UserWarning: unit_cell_width is a new argument for MPS and similar classes. It is optional for now, but will become mandatory in a future release. The default value (unit_cell_width=len(sites)) is correct, iff the lattice is a Chain. For other lattices, it is incorrect. It is used for dipolar charges and correlation_function2.
+  super().__init__(sites, bc, unit_cell_width)
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: subconfig 'trunc_params'=Config(<2 options>, 'trunc_params')
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_N_sites_per_ring'=64
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'mixer'=True
+INFO:tenpy.algorithms.mps_common:activate DensityMatrixMixer with initial amplitude 1e-05
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_sweeps'=4
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.tools.params:trunc_params: reading 'chi_max'=64
+INFO:tenpy.tools.params:trunc_params: reading 'svd_min'=1e-11
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 1
+energy=-42.4416641517883022, max S=2.2222142751652072, age=32, norm_err=3.2e-01
+Current memory usage 112.8MB, wall time: 6.6s
+Delta E = nan, Delta S = 2.0900e+00 (per sweep)
+max trunc_err = 8.3523e-04, max E_trunc = 2.6426e-03
+chi: [4, 16, 60, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 2
+energy=-42.5833143605989690, max S=2.4097883805938149, age=32, norm_err=2.6e-02
+Current memory usage 112.8MB, wall time: 3.9s
+Delta E = -1.4165e-01, Delta S = 1.6135e-01 (per sweep)
+max trunc_err = 4.0986e-03, max E_trunc = 1.0276e-02
+chi: [4, 16, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 3
+energy=-42.5889312393037116, max S=2.3954934099061553, age=32, norm_err=6.9e-03
+Current memory usage 112.8MB, wall time: 2.9s
+Delta E = -5.6169e-03, Delta S = -7.4196e-03 (per sweep)
+max trunc_err = 4.0879e-03, max E_trunc = 1.0439e-02
+chi: [4, 16, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 4
+energy=-42.5895493984441202, max S=2.3953263912581804, age=32, norm_err=3.4e-03
+Current memory usage 112.8MB, wall time: 2.8s
+Delta E = -6.1816e-04, Delta S = -1.9861e-04 (per sweep)
+max trunc_err = 4.0481e-03, max E_trunc = 1.0552e-02
+chi: [4, 16, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 16, 4]
+================================================================================
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_E_err'=1e-09
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 5
+energy=-42.5890013665072757, max S=2.3951787105093891, age=32, norm_err=3.1e-03
+Current memory usage 112.8MB, wall time: 2.8s
+Delta E = 5.4803e-04, Delta S = -2.3307e-04 (per sweep)
+max trunc_err = 4.0377e-03, max E_trunc = 1.0498e-02
+chi: [4, 16, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.mps_common:TwoSiteDMRGEngine: Maximum number of sweeps reached
+INFO:tenpy.algorithms.dmrg:TwoSiteDMRGEngine finished after 5 sweeps, max chi=64
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_trunc_err'=0.01
+{"label": "effective_electronic", "chi": 64, "actual_chi": 64, "effective_E": -42.589001366508164, "physical_vacuum_E": -74.58900136651417, "physical_vacuum_site": -2.3309062927035678, "Ueff": -0.5000000000002818, "teff": 0.951229424500705, "max_trunc_err": 0.004037723579008301, "seconds": 19.261866092681885}
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: subconfig 'trunc_params'=Config(<2 options>, 'trunc_params')
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_N_sites_per_ring'=64
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'mixer'=True
+INFO:tenpy.algorithms.mps_common:activate DensityMatrixMixer with initial amplitude 1e-05
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_sweeps'=4
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.tools.params:trunc_params: reading 'chi_max'=128
+INFO:tenpy.tools.params:trunc_params: reading 'svd_min'=1e-11
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 1
+energy=-42.8363852593862759, max S=2.6338810237215173, age=32, norm_err=4.9e-03
+Current memory usage 122.3MB, wall time: 15.4s
+Delta E = nan, Delta S = 1.6153e-01 (per sweep)
+max trunc_err = 1.4735e-03, max E_trunc = 3.9736e-03
+chi: [4, 16, 64, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 2
+energy=-42.8372154731250205, max S=2.6246262516746142, age=32, norm_err=7.3e-04
+Current memory usage 122.3MB, wall time: 3.4s
+Delta E = -8.3021e-04, Delta S = -5.3795e-03 (per sweep)
+max trunc_err = 1.1226e-03, max E_trunc = 3.2253e-03
+chi: [4, 16, 64, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 3
+energy=-42.8371956425460994, max S=2.6308277494581951, age=32, norm_err=8.2e-04
+Current memory usage 122.3MB, wall time: 3.5s
+Delta E = 1.9831e-05, Delta S = 1.8691e-03 (per sweep)
+max trunc_err = 1.4077e-03, max E_trunc = 3.7693e-03
+chi: [4, 16, 64, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 4
+energy=-42.8372151774125030, max S=2.6306784730286674, age=32, norm_err=6.4e-04
+Current memory usage 122.3MB, wall time: 3.6s
+Delta E = -1.9535e-05, Delta S = -1.1154e-03 (per sweep)
+max trunc_err = 1.4050e-03, max E_trunc = 3.7254e-03
+chi: [4, 16, 64, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 64, 16, 4]
+================================================================================
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_E_err'=1e-09
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 5
+energy=-42.8372062588118183, max S=2.6307354518242350, age=32, norm_err=6.3e-04
+Current memory usage 122.3MB, wall time: 3.3s
+Delta E = 8.9186e-06, Delta S = -6.4106e-05 (per sweep)
+max trunc_err = 1.4038e-03, max E_trunc = 3.7214e-03
+chi: [4, 16, 64, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 64, 16, 4]
+================================================================================
+INFO:tenpy.algorithms.mps_common:TwoSiteDMRGEngine: Maximum number of sweeps reached
+INFO:tenpy.algorithms.dmrg:TwoSiteDMRGEngine finished after 5 sweeps, max chi=128
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_trunc_err'=0.01
+{"label": "effective_electronic", "chi": 128, "actual_chi": 128, "effective_E": -42.83720625668029, "physical_vacuum_E": -74.8372062566863, "physical_vacuum_site": -2.338662695521447, "Ueff": -0.5000000000002818, "teff": 0.951229424500705, "max_trunc_err": 0.0014037616388501528, "seconds": 29.64369010925293}
+/workspace/scratch/11ceae138d77/qmbl_hubbard_cert/deps/tenpy/networks/mps.py:1629: UserWarning: unit_cell_width is a new argument for MPS and similar classes. It is optional for now, but will become mandatory in a future release. The default value (unit_cell_width=len(sites)) is correct, iff the lattice is a Chain. For other lattices, it is incorrect. It is used for dipolar charges and correlation_function2.
+  super().__init__(sites, bc, unit_cell_width)
+INFO:tenpy.tools.params:trunc_params: reading 'svd_min'=1e-14
+{"label": "embedded_vacuum", "actual_chi": 128, "E_total": -74.83720625668627, "E_site": -2.338662695521446, "MPO": -42.83720625668027, "term_sum": -42.837206256680275, "ungrouped_MPO": -42.83720625668023, "Nup": 15.999999999999996, "Ndn": 16.0, "split_truncerr": 5.094428733781747e-30, "offset": -32.00000000000601, "seconds": 0.0, "stated_DMRG_E": null, "max_trunc_err": null}
+INFO:tenpy.tools.params:trunc_params: reading 'svd_min'=1e-14
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: subconfig 'trunc_params'=Config(<2 options>, 'trunc_params')
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_N_sites_per_ring'=64
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'mixer'=True
+INFO:tenpy.algorithms.mps_common:activate DensityMatrixMixer with initial amplitude 1e-05
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_sweeps'=4
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.tools.params:trunc_params: reading 'chi_max'=128
+INFO:tenpy.tools.params:trunc_params: reading 'svd_min'=1e-11
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 1
+energy=-44.0803599603947731, max S=2.5807624442562309, age=64, norm_err=1.4e-02
+Current memory usage 168.1MB, wall time: 23.3s
+Delta E = nan, Delta S = -3.0510e-02 (per sweep)
+max trunc_err = 2.8263e-04, max E_trunc = 1.1926e-03
+chi: 128
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 2
+energy=-44.0837949719378059, max S=2.5761612367903259, age=64, norm_err=3.0e-04
+Current memory usage 168.5MB, wall time: 5.5s
+Delta E = -3.4350e-03, Delta S = -1.9858e-03 (per sweep)
+max trunc_err = 1.9611e-04, max E_trunc = 8.8298e-04
+chi: 128
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 3
+energy=-44.0841521855025746, max S=2.5757722331054493, age=64, norm_err=1.5e-04
+Current memory usage 168.5MB, wall time: 5.9s
+Delta E = -3.5721e-04, Delta S = -5.8117e-04 (per sweep)
+max trunc_err = 1.9223e-04, max E_trunc = 8.7775e-04
+chi: 128
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 4
+energy=-44.0843605141171579, max S=2.5756914938646216, age=64, norm_err=1.0e-04
+Current memory usage 168.5MB, wall time: 5.6s
+Delta E = -2.0833e-04, Delta S = -3.3085e-04 (per sweep)
+max trunc_err = 1.9069e-04, max E_trunc = 8.7857e-04
+chi: 128
+================================================================================
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_E_err'=1e-09
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 5
+energy=-44.0844675960620620, max S=2.5756604674518218, age=64, norm_err=8.4e-05
+Current memory usage 168.5MB, wall time: 5.6s
+Delta E = -1.0708e-04, Delta S = -1.6449e-04 (per sweep)
+max trunc_err = 1.8980e-04, max E_trunc = 8.7840e-04
+chi: 128
+================================================================================
+INFO:tenpy.algorithms.mps_common:TwoSiteDMRGEngine: Maximum number of sweeps reached
+INFO:tenpy.algorithms.dmrg:TwoSiteDMRGEngine finished after 5 sweeps, max chi=128
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_trunc_err'=0.01
+{"label": "warm_interleaved_full", "actual_chi": 128, "E_total": -76.08446759593329, "E_site": -2.3776396123729153, "MPO": -44.084467595927286, "term_sum": -44.08446759592715, "Nup": 16.000000000000004, "Ndn": 16.0, "offset": -32.00000000000601, "seconds": 47.42063021659851, "stated_DMRG_E": -44.08446759606206, "max_trunc_err": 0.00018979545669015442, "chi": 128, "nmax": 2, "fraction": 0.5, "alpha": 0.22360679774999997, "L": 32}
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: subconfig 'trunc_params'=Config(<2 options>, 'trunc_params')
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_N_sites_per_ring'=64
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'mixer'=True
+INFO:tenpy.algorithms.mps_common:activate DensityMatrixMixer with initial amplitude 1e-05
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_sweeps'=4
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.tools.params:trunc_params: reading 'chi_max'=256
+INFO:tenpy.tools.params:trunc_params: reading 'svd_min'=1e-11
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 1
+energy=-44.1957860514648146, max S=2.7109702361656351, age=64, norm_err=5.1e-03
+Current memory usage 219.4MB, wall time: 40.7s
+Delta E = nan, Delta S = 8.0988e-02 (per sweep)
+max trunc_err = 5.5304e-05, max E_trunc = 2.8188e-04
+chi: 256
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 2
+energy=-44.2021444518362472, max S=2.7532304916853736, age=64, norm_err=4.1e-04
+Current memory usage 219.4MB, wall time: 12.3s
+Delta E = -6.3584e-03, Delta S = 2.6612e-02 (per sweep)
+max trunc_err = 7.3133e-05, max E_trunc = 3.3949e-04
+chi: 256
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 3
+energy=-44.2035959766687370, max S=2.7587003706019071, age=64, norm_err=1.7e-04
+Current memory usage 219.4MB, wall time: 9.2s
+Delta E = -1.4515e-03, Delta S = 3.3772e-03 (per sweep)
+max trunc_err = 5.9452e-05, max E_trunc = 3.0722e-04
+chi: 256
+================================================================================
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 4
+energy=-44.2045120491178452, max S=2.7628060790929050, age=64, norm_err=1.4e-04
+Current memory usage 219.4MB, wall time: 9.4s
+Delta E = -9.1607e-04, Delta S = 2.1795e-03 (per sweep)
+max trunc_err = 6.9350e-05, max E_trunc = 3.2948e-04
+chi: 256
+================================================================================
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_E_err'=1e-09
+INFO:tenpy.algorithms.dmrg:Running sweep with optimization
+INFO:tenpy.algorithms.dmrg:checkpoint after sweep 5
+energy=-44.2048366795334360, max S=2.7643682395672435, age=64, norm_err=7.0e-05
+Current memory usage 219.4MB, wall time: 10.0s
+Delta E = -3.2463e-04, Delta S = 1.0372e-03 (per sweep)
+max trunc_err = 5.4696e-05, max E_trunc = 2.9856e-04
+chi: 256
+================================================================================
+INFO:tenpy.algorithms.mps_common:TwoSiteDMRGEngine: Maximum number of sweeps reached
+INFO:tenpy.algorithms.dmrg:TwoSiteDMRGEngine finished after 5 sweeps, max chi=256
+INFO:tenpy.tools.params:TwoSiteDMRGEngine: reading 'max_trunc_err'=0.01
+{"label": "warm_interleaved_full", "actual_chi": 256, "E_total": -76.2048363426855, "E_site": -2.3814011357089218, "MPO": -44.204836342679485, "term_sum": -44.204836342679194, "Nup": 15.999999999999991, "Ndn": 16.0, "offset": -32.00000000000601, "seconds": 84.48452997207642, "stated_DMRG_E": -44.204836679533436, "max_trunc_err": 5.469593427321661e-05, "chi": 256, "nmax": 2, "fraction": 0.5, "alpha": 0.22360679774999997, "L": 32}

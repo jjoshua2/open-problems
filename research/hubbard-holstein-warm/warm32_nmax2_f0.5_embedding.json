@@ -1,0 +1,54 @@
+[
+  {
+    "label": "effective_electronic",
+    "chi": 64,
+    "actual_chi": 64,
+    "effective_E": -42.67867357525417,
+    "physical_vacuum_E": -74.67867357526018,
+    "physical_vacuum_site": -2.3337085492268805,
+    "Ueff": -0.5000000000002818,
+    "teff": 0.951229424500705,
+    "max_trunc_err": 0.002930099438633909,
+    "seconds": 24.25880479812622
+  },
+  {
+    "label": "effective_electronic",
+    "chi": 128,
+    "actual_chi": 128,
+    "effective_E": -42.865607576349944,
+    "physical_vacuum_E": -74.86560757635596,
+    "physical_vacuum_site": -2.3395502367611236,
+    "Ueff": -0.5000000000002818,
+    "teff": 0.951229424500705,
+    "max_trunc_err": 0.0011448142396014032,
+    "seconds": 33.81186127662659
+  },
+  {
+    "label": "effective_electronic",
+    "chi": 256,
+    "actual_chi": 256,
+    "effective_E": -42.93710834506352,
+    "physical_vacuum_E": -74.93710834506953,
+    "physical_vacuum_site": -2.341784635783423,
+    "Ueff": -0.5000000000002818,
+    "teff": 0.951229424500705,
+    "max_trunc_err": 0.0003220785918030234,
+    "seconds": 70.24091458320618
+  },
+  {
+    "label": "embedded_vacuum",
+    "actual_chi": 256,
+    "E_total": -74.93710834506938,
+    "E_site": -2.341784635783418,
+    "MPO": -42.937108345063365,
+    "term_sum": -42.937108345063336,
+    "ungrouped_MPO": -42.93710834506333,
+    "Nup": 16.0,
+    "Ndn": 16.000000000000004,
+    "split_truncerr": 9.667252810833245e-30,
+    "offset": -32.00000000000601,
+    "seconds": 0.0,
+    "stated_DMRG_E": null,
+    "max_trunc_err": null
+  }
+]
