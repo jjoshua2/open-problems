@@ -1,6 +1,7 @@
 // Two-body response on the conditioned propagator state of cbf.cpp:  psi(x) = J(x) det[R(x) Phi] a(x),  R = P_x B(x) E(x).
 //   a = c0 + c . f(x) (soft = 0). The sum c0 - 1 + c . f = sum_i t_i runs over the sites; on a long cell many small t_i add up and 1 + sum t is a poor stand-in for a product. With soft = w > 0:
 //   a = exp(sum_i s_i) (1 + sum_i (t_i - s_i)),  s = t / (1 + (t / w)^2):  small terms multiply, large ones, which grow like 1 / psi0 next to a zero of psi0, stay linear, so psi stays finite.
+//   soft = -(n + w / 10): blocks of rows along y with T_b = sum_{i in b} t_i, a = prod_b (1 + u_b) (1 + sum_b (T_b - u_b)), u = T / (1 + (T / w)^2). (Without the cut w the product grows like 1 / psi0^2 and fails.)
 //   G = (b Phi) (R Phi)^-1 (R g) = <c~+_a c~_b>, smoothed by g on the annihilation side and b on the creation side;  f = Wick products of G on a site or a bond, sorted by the
 //   states of the two sites in x and the place in the stripe. Channels and tables are those of loc.cpp (N-04, two-body response), partner sites and hoppings are general here.
 // A move is R' = R + U V with rank n (see cbf.cpp). With T = Phi M^-1, bT = b Phi M^-1, Q = g - T R g, S = 1 + V T U:   G' = G + (bT U) S^-1 (V Q),  Q' = Q - (T U) S^-1 (V Q).
@@ -37,7 +38,13 @@ template <class R> struct RChain : Chain<R> {
   void patch() { for (int e = 0; e < 2; e++) { int i = e ? b : a; for (int d = 0; d < q->ns; d++) { setc(i, d); setc(q->nbS[i * q->ns + d], q->bk[d]); } } }
   // values of the 16 operators of bond (i, j) from the site blocks g, h, and A = G[(i,.),(j,.)], B = G[(j,.),(i,.)]
   double bracket(double* w = nullptr) const {                  // a from the site sums ts; w: d log a / d t_i
-    const double m0 = (c0 - 1) / L, f = q->soft > 0 ? 1 / (q->soft * q->soft) : 0; double S1 = 0, D = 0; if (f == 0) { for (int i = 0; i < L; i++) D += ts[i]; if (w) for (int i = 0; i < L; i++) w[i] = 1 / (c0 + D); return c0 + D; }
+    const double m0 = (c0 - 1) / L, f = q->soft != 0 ? 1 / (q->soft * q->soft) : 0; double S1 = 0, D = 0; if (f == 0) { for (int i = 0; i < L; i++) D += ts[i]; if (w) for (int i = 0; i < L; i++) w[i] = 1 / (c0 + D); return c0 + D; }
+    if (q->soft < 0) {
+      const int nb = (int)floor(-q->soft + 1e-9), H = q->ly / nb; const double c2 = 10 * (-q->soft - nb), g = 1 / (c2 * c2); double T[64], p = 1; for (int k = 0; k < nb; k++) T[k] = 0; for (int i = 0; i < L; i++) T[i % q->ly / H] += ts[i] + m0;
+      for (int k = 0; k < nb; k++) { const double u = T[k] / (1 + g * T[k] * T[k]); p *= 1 + u; D += T[k] - u; }
+      if (w) { for (int k = 0; k < nb; k++) { const double v = g * T[k] * T[k], u = T[k] / (1 + v), d = (1 - v) / ((1 + v) * (1 + v)); T[k] = d / (1 + u) + (1 - d) / (1 + D); } for (int i = 0; i < L; i++) w[i] = T[i % q->ly / H]; }
+      return p * (1 + D);
+    }
     for (int i = 0; i < L; i++) { const double t = ts[i] + m0, u = t / (1 + f * t * t); S1 += u; D += t - u; }
     if (w) for (int i = 0; i < L; i++) { const double t = ts[i] + m0, u = f * t * t, d = (1 - u) / ((1 + u) * (1 + u)); w[i] = d + (1 - d) / (1 + D); }
     return exp(S1) * (1 + D); }

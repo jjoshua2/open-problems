@@ -6,7 +6,7 @@ A("--maxd", type=float, default=.3); A("--seed", type=int, default=1); A("--soft
 def say(*s): t = " ".join(map(str, s)); print(t, flush=True); log.write(t + "\n"); log.flush()
 fresh = not os.path.exists(ck); st, R, c, c0, d = rbf.load(a.init if fresh else ck); tau, diag, soft = R.tau, bool(d["diag"]), R.q.soft
 if fresh and a.soft >= 0: soft = a.soft; R = rbf.Resp(st, tau, diag, soft)
- L = st.geo.L; nc = a.chains; cls = cbf.classes(st.geo, freeze=tuple(filter(None, a.freeze.split(",")))); PA = cls["n"]; sc = 1 / np.sqrt(cls["size"]); lab, K = R.labels(**eval(a.spec, vars(rbf)))
+L = st.geo.L; nc = a.chains; cls = cbf.classes(st.geo, freeze=tuple(filter(None, a.freeze.split(",")))); PA = cls["n"]; sc = 1 / np.sqrt(cls["size"]); lab, K = R.labels(**eval(a.spec, vars(rbf)))
 def store(path, st, c, c0, **k): st.save(path, coef=c, c0=c0, tau=tau, diag=diag, soft=soft, **k)
 if fresh: it = 0; r = H.seeds(nc, a.seed); x = d["x"][np.arange(nc) % len(d["x"])].copy(); R.run(c, c0, x, r, burn=a.burn, ns=0, eloc=False); say(vars(a), "parameters", PA, K); avg = None
 else:

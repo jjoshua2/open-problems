@@ -16,7 +16,7 @@ def Rmat(c):
             for d in range(4): j = g.nn[i, d]; E[a, t * L + j] += D * st.hop[d, z[i], z[j]]
             for d in range(g.KB): j = g.nbB[i, d]; B[a, t * L + j] += st.b[d] + (st.kap[d, int(c[i] == 3), z[j]] if d < 5 else 0)
     return (B @ E)[np.r_[c & 1, c >> 1] > 0]
-for diag, soft in ((False, 0.0), (True, 0.0), (False, 0.3)):
+for diag, soft in ((False, 0.0), (True, 0.0), (False, 0.3), (False, -2.0)):
     R = rbf.Resp(st, .4, diag, soft); print('soft', soft); lab, K = R.labels(pos=True, iso=False); print("raw", R.P, "classes", K); c = nrm(size=K) * .05; coef = rbf.expand(c, lab); c0 = 1.0; cc = conf[rng.choice(len(conf), 8)]; F, _, _, _, _ = R.feat(cc, lab, K)
     # operators inserted into the determinant: det[R (1 + e1 K1 + e2 K2) Phi], the e1 e2 term is the ordered product, with K = g |i s><j s'| b
     s1 = {'oo': np.eye(2), 'zz': np.diag([1., -1]), 'xx': np.array([[0, 1.], [1, 0]]), 'yy': np.array([[0, -1.], [1, 0]])}; err = []; n_ = 0
