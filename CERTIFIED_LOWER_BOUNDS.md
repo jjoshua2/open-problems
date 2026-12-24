@@ -1855,3 +1855,11 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/sc_66_P_33_33_5 | -108373/1000000 | -3576309/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
 | HEG3D/sc_66_P_33_33_10 | -69827/1000000 | -2304291/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
 | HEG3D/sc_66_P_33_33_20 | -39349/1000000 | -1298517/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+
+### Dec 24: independently reproduced stronger attributed 8×8 Hubbard frontier
+
+[External proof and root replay](https://github.com/jjoshua2/open-problems/tree/1b11264f600a968b492cabcf9f72cb4452a4897c/research/attributed-hubbard-frontier-346726), detochenko [LeftToSolve #346726](https://github.com/lefttosolve2/open-math-agents/pull/346726), pinned 5d36163b442efaf5cfba1325dac492c232d4a7c1. Actual QMBL matching 8×8 periodic U=8 and 28+28 particle sector. 458 local operators, 724441 functions E_n, 1042 linear equalities; full local 1 CPU 2GiB replay exit0 550s gave outward interval [-0.803511,-0.680608], versus published claim [-0.8036,-0.6806]. This is credited reproduction of original author's roundoff-controlled dual bound, not own discovery, integer-only or Lean proof. Current upstream checker is held on 200KB size (487,699 bytes), not an accepted score. Local reproduction retains the tighter outward printed lower, while older original QMBL proofs remain archived. No new distinct instance.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_28_8 | -803511/1000000 | -803511/15625 | HUB-PQG-458-ATTRIB | reproduced externally attributed detochenko #346726; roundoff-controlled; not accepted |
