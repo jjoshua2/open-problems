@@ -1,6 +1,5 @@
 """Lower the bond dimension of a finished state, with sweeps at the new one. usage: cut.py INSTANCE OUTDIR TAG D
-(from dmrg.py: SU(2) DMRG for an open hydrogen chain in the verifier's Loewdin orbitals, then the same MPS in SZ form.
-usage: dmrg.py INSTANCE.json OUTDIR D1,D2,...   (saves after every bond dimension, resumes; the last one uses the accurate operator)"""
+(the setup is dmrg.py's)"""
 import sys, json, os, time, numpy as np
 sys.path.insert(0, os.environ['QMBL_VERIFIER'])
 from qrec_verify import chem
