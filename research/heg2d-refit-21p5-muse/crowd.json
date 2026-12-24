@@ -1,0 +1,27 @@
+{
+ "crowd_init_logabs_mean": -347.35787413153014,
+ "crowd_init_logabs_max": -305.70063918761247,
+ "crowd_init_eloc_finite": true,
+ "crowd_dissolved": {
+  "n": 2048,
+  "E": -146390.3063227021,
+  "sd": 861.2942036899118,
+  "chainSE": 45.884924947193426,
+  "logabs": 9.327824514286869
+ },
+ "squeeze_0.5": {
+  "logabs_mean": -65.3367392234502,
+  "eloc_finite": true,
+  "E": -183668.33259505391
+ },
+ "squeeze_0.7": {
+  "logabs_mean": -15.755725823521324,
+  "eloc_finite": true,
+  "E": -157106.1584489473
+ },
+ "squeeze_0.85": {
+  "logabs_mean": 3.4914604542429215,
+  "eloc_finite": true,
+  "E": -147829.34529184265
+ }
+}
