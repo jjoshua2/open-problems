@@ -1,0 +1,1 @@
+Live registry blob 77ee1d061dc182908efc7cc71da63b8e718c3a96 prior strongest U6 -723677/1000000. Official live source blob d9e5ce23b1d0379acae49acfad4c93f20772f2d6, Nf=50 U6 P 100 sites, AFQMC -0.658±0.0002/site, VMC -0.655/site.
