@@ -4,24 +4,42 @@ Spin 1/2, S_i.S_j on neighbouring sites (J = 1), plus J2 on second neighbours wh
 
 | System | Proved lower limit | Proved upper limit | Best sampled or extrapolated energy |
 |---|---:|---:|---:|
-| Infinite lattice, J2 = 0 | -0.57664 | -0.5455 | about -0.5515 |
-| QMBL periodic cells, J2 = 0: 108, 144, 300, 324, 576, 900, 1764 sites | -0.57664 | | -0.5514 to -0.5532 |
-| QMBL periodic cells, J2 = 1/8: 64, 100, 108, 144, 196, 400 sites | -0.53498 | | -0.507 to -0.513 |
+| Infinite lattice, J2 = 0 | -0.56848 | -0.5455 | about -0.5515 |
+| QMBL periodic cells, J2 = 0: 108, 144, 300, 324, 576, 900, 1764 sites | -0.56848 | | -0.5514 to -0.5532 |
+| QMBL periodic cells, J2 = 1/8: 64, 100, 108, 144, 196, 400 sites | -0.52843 | | -0.507 to -0.513 |
 
 Started from [this Left to Solve problem](https://lefttosolve.com/physics/p/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet).
-Submissions waiting there claim a lower limit of -0.5713995 (their pull request 334943), stronger than ours. We have not checked it.
+The best lower limit among the submissions waiting there on 24 December 2026 was -0.5713995 (their pull request 334943). It was replayed independently in
+`research/certified-external-frontier-audit`.
 
 ## What is here
 
-- `infinite-lattice/`: the program that proves both limits for the infinite lattice in one run (4.2 minutes, one core, 1.3 GB), with its argument. Its
-  lower limit is -0.5788, from a cluster small enough for that site's memory limit.
-- `lower/`: the stronger 19-site lower limits. `python prove.py hexagon19_J2_0.json` proves one from scratch in about 6 minutes with
+- `lower/entropy/`: the best lower limits, from a condition on the entropy. Start here.
+- `infinite-lattice/`: the program that proves both limits for the infinite lattice in one run (6 to 8 minutes, one core, 1.4 GB), as entered on Left to Solve.
+- `lower/`: the earlier 19-site limits, -0.57664 and -0.53498. `python prove.py hexagon19_J2_0.json` proves one from scratch in about 6 minutes with
   5 GB. `--cells-only` just checks which periodic cells it covers.
-- `checks/`: second programs. They rebuild the cluster operator, the plain strip energy and the gate circuit (on a 24-spin state vector)
-  with separate code. `eigenvalue19.py` rebuilds both 19-site operators and finds their lowest eigenvalues by Lanczos: -0.576627 and -0.534969.
-- `search/`: how the weights, couplings and gates were found. Nothing here is needed for a proof. The scripts expect to be run from one folder.
+- `checks/`: second programs for the earlier limits. They rebuild the cluster operator, the plain strip energy and the gate circuit (on a 24-spin state vector)
+  with separate code. `eigenvalue19.py` rebuilds both 19-site operators and finds their lowest eigenvalues by Lanczos: -0.576627 and -0.534969. The checks of the entropy method are in
+  `lower/entropy/`.
+- `search/`: how the weights, couplings, gates and operators were found. Nothing here is needed for a proof. The scripts expect to be run from one folder.
 
-## The lower limit in short
+## The entropy condition in short
+
+A ground state averaged over the symmetries of the lattice satisfies S(c|B) >= 0: the entropy of the sites B plus one more site c is at least that of B alone,
+if c is at the rim of the cluster, so that the half turn about c moves B off itself. Density matrices of 16 sites that are consistent with each other can violate this by a lot. With it, 16 sites give a better floor
+than 19 sites without it:
+
+| Cluster | Best consistent marginals | With the entropy condition |
+|---|---:|---:|
+| 7 sites | -0.63197 | -0.60964 |
+| 12 sites | | -0.58082 |
+| 16 sites | | -0.56841 |
+| 19 sites | -0.5714 (Left to Solve 334943) | |
+
+The condition is in the literature for infinite lattices (Poulin and Hastings 2011; Fawzi, Fawzi and Scalet 2024). New here, as far as we know: a floor that is rigorous for any numbers in the certificate, the
+use on finite periodic cells, where it holds exactly, and clusters of this size in two dimensions.
+
+## The earlier lower limit in short
 
 Write the Hamiltonian as an average of one cluster operator over all its translated, rotated and reflected copies. The energy
 per site can't be below the smallest eigenvalue of that operator. The operator is not unique. Weight can move between equivalent
