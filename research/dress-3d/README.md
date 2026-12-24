@@ -54,6 +54,31 @@ On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time
 
 - The refits here use `K <grad O . grad O>` as the curvature for all parameters. For those that move the zeros (backflow, shell weights) that is too large, because the integration by parts behind it drops a surface term at the zeros. The thread on the 2D gas found this. `nodal.py` uses the right form, with samples that visit the zeros more often. At 14 electrons and rs 4 the old curvature was 1.5 to 200 times too large, median about 40. Correcting it hardly matters for the energy: eight steps of 57,344 samples forecast 7 per electron in total, and the fresh energy did not change (-82564 ± 16 against -82568 ± 5 averaged over the eight steps). So these zeros are at the best this form of backflow can do. Going lower needs new terms in the zeros or in the positive factor.
 
+## Which new terms would help
+
+`screen.py` takes samples of a finished state and forecasts what a new term would gain, without training it. It fits the step on seven eighths of the chains and evaluates it on the rest, so noise can't pass for a gain. For the full 14-electron state at rs 4, before the factor (51,200 samples, microhartree per electron, the 65 stored parameters free as well, ridge 0.1):
+
+| Added terms | Functions | Forecast |
+|---|---|---|
+| none (stored parameters only) | 0 | -3.9 ± 0.5 |
+| neighbours' backflow, along the line between two electrons | 16 | -17.8 ± 0.5 |
+| own backflow, along that line | 16 | -13.3 ± 0.6 |
+| neighbours' backflow, as a vector | 16 | -13.1 ± 0.7 |
+| orbital amplitudes that depend on local density, by shell | 20 | -12.3 ± 1.4 |
+| backflow that depends on the shell of the orbital | 20 | -11.8 ± 0.9 |
+| own backflow times local density | 16 | -9.8 ± 0.4 |
+| a separate pair function in the matrix | 7 | -6.8 ± 0.3 |
+| more empty shells | 7 | -5.5 ± 0.4 |
+| ripples in the pair function or the backflow function | 12 each | -3.9 ± 0.5, -4.0 ± 0.5 |
+| all new terms of the positive factor | 86 | -7.2 ± 0.4 |
+| all new terms of the backflow | 92 | -39.3 ± 1.1 |
+| everything | 232 | -48.8 ± 2.1 |
+
+- Ripples, which helped the 2D gas, forecast nothing here.
+- The largest single gain is a second round of backflow along the line between two electrons.
+- These are second-order forecasts for small coefficients. A trained state could gain more or less. They also overlap with what the local-energy factor finds (-26), by an amount I haven't measured.
+- From the variance, about 150 to 220 is still missing at rs 4. No single term of this kind closes that.
+
 ## Not checked
 
 Cells above 54 electrons, other shapes, twists, polarized gases. The estimate that about 50 per electron is still missing at rs 9 comes from interpolating published neural-network energies at other densities.
