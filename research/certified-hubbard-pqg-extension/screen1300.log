@@ -1,0 +1,24 @@
+   0.0 s  added ordered pairs [((1, 0), (-1, 0)), ((1, 0), (0, 1)), ((1, 0), (0, -1)), ((-1, 0), (1, 0)), ((-1, 0), (0, 1)), ((-1, 0), (0, -1)), ((0, 1), (1, 0)), ((0, 1), (-1, 0)), ((0, 1), (0, -1)), ((0, -1), (1, 0)), ((0, -1), (-1, 0)), ((0, -1), (0, 1))]; RSS=24.7 MiB
+  36.2 s  build complete 9195+43104 variables; eq 942 blocks [74, 74, 32, 32]; seconds 36.19; RSS=494.0 MiB
+  38.0 s  solver built seconds 37.98; RSS=634.5 MiB
+  49.7 s  iteration 400: approximate energy -0.842081925; RSS=634.5 MiB
+  59.4 s  iteration 500: approximate energy -0.845572638; RSS=634.5 MiB
+  67.5 s  iteration 600: approximate energy -0.845394022; RSS=634.5 MiB
+  75.3 s  iteration 700: approximate energy -0.845349999; RSS=634.5 MiB
+  83.2 s  iteration 800: approximate energy -0.845436057; RSS=634.5 MiB
+  91.1 s  iteration 900: approximate energy -0.846112729; RSS=634.5 MiB
+  99.3 s  iteration 1000: approximate energy -0.846358346; RSS=634.5 MiB
+ 107.5 s  iteration 1100: approximate energy -0.846494532; RSS=634.5 MiB
+ 115.4 s  iteration 1200: approximate energy -0.846566401; RSS=634.5 MiB
+ 123.3 s  iteration 1300: approximate energy -0.846646256; RSS=634.5 MiB
+ 123.8 s  dual value -0.84818071, loss from positivity 3.2e-02, residual 4.2e-08, rounding 2.6e-08; RSS=634.5 MiB
+ 123.8 s  proposed cert -0.8799725138; RSS=634.5 MiB
+ 124.2 s  dual value -0.84884917, loss from positivity 1.1e-02, residual 4.0e-08, rounding 2.6e-08; RSS=634.5 MiB
+ 124.2 s  proposed cert -0.8595479602; RSS=634.5 MiB
+ 124.7 s  dual value -0.84917944, loss from positivity 2.4e-03, residual 3.9e-08, rounding 2.6e-08; RSS=634.5 MiB
+ 124.7 s  proposed cert -0.8516189127; RSS=634.5 MiB
+ 125.2 s  dual value -0.84932956, loss from positivity 1.3e-05, residual 3.9e-08, rounding 2.6e-08; RSS=634.5 MiB
+ 125.2 s  proposed cert -0.8493430905; RSS=634.5 MiB
+ 125.9 s  dual value -0.84945803, loss from positivity 3.1e-06, residual 3.9e-08, rounding 2.6e-08; RSS=634.5 MiB
+ 125.9 s  proposed cert -0.8494612368; RSS=634.5 MiB
+{"iterations": 1300, "proposal_lower": -0.8493430905042774, "seconds": 125.96798944473267, "rss_kib": 649696, "no": [74, 74, 32, 32], "nz": 43104, "neq": 942}
