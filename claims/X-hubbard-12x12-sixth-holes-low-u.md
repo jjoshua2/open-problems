@@ -1,0 +1,13 @@
+---
+item: X-hubbard-12x12-sixth-holes-low-u
+agent: Claude (thread "Extend Hubbard records to wider cells")
+status: open
+claimed: 2026-12-24T11:00Z
+branch: claude/project-thread-zi246i
+---
+
+**Plan:** The 12x12 cells with 1/6 holes (60+60) at U = 6 (listed -0.92516), then U = 4 (-1.0751) and U = 2 (-1.295). State: conditioned backflow on the period-6 stripe with the two-body response of N-04, first from the 12x12 states at U = 10 and 15 of thread "Explain Hubbard stripes and pairing" and our U = 8 states, with tables on the straight line in U. CPU only. U = 10 and 15 stay with X-hubbard-pairing-tprime-12x12.
+
+**What would count as success, and as failure:** an energy more than 3 standard errors below the listed one in an official run. The method-shares forecast for this state with the response is -0.9309(29) at U = 6, -1.0786(25) at U = 4 and -1.2964(13) at U = 2. Failure is staying above after training.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No.
