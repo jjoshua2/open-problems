@@ -704,3 +704,11 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_246_P_123_123_5 | -2323/20000 = -0.11615 Ha | -285729/10000 | HEG3D-CAR-WIDE | ready |
 | HEG3D/sc_246_P_123_123_10 | -3677/50000 = -0.07354 Ha | -452271/25000 | HEG3D-CAR-WIDE | ready |
 | HEG3D/sc_246_P_123_123_20 | -4113/100000 = -0.04113 Ha | -505899/50000 | HEG3D-CAR-WIDE | ready |
+
+## Original extended Hubbard PQG dual (HUB-PQG-EXT12)
+
+[Original constraint extension, exact independent checker, dual witness, full attribution and reproducible code](https://github.com/jjoshua2/open-problems/tree/41e62e7489b1cd65b8c092f6e837fc9681e08742/research/certified-hubbard-pqg-extension). Builds on the attributed exact audit of detochenko #346726, adding 12 ordered distinct nearest-neighbor three-operator combinations to the local positivity basis. Momentum matrix and fixed 8×8 finite sector unchanged. Local variables 23,021→43,104, equality rows 702→942; 300/1300-step screens underconverged, matched 2500-step solve yields stronger dual. Root independent exact re-evaluation reproduced the full raw fraction −25777146343673791206287054338285/30423614405477505635920876929024 and conservative −33891/40000 per site. Dyadic PSD residual and exact Fourier-radical interval proof. This improves the independently reproduced provisional competitor lower −0.848365 by 0.001090 t/site. Attribution of underlying method retained; only added constraints and reoptimized witness are original. No automatic transfer to distinct sizes/fillings; no official QMBL lower acceptance. LTS standalone package under independent replay at time of registration. Distinct count unchanged at 321.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_28_8 | -33891/40000 = -0.847275 t | -33891/625 | HUB-PQG-EXT12 | ready |

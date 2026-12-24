@@ -62,3 +62,6 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 
 
 [Original equal-spin wider Gaussian split](https://github.com/jjoshua2/open-problems/tree/0a18e77ba48757757eec53f3114a3c002075901f/research/certified-heg3d-equal-broad): 29 of 39 additional official low-density targets have stronger certified elementary-baseline lower bounds; 26+17+29=72 original finite HEG certificates, spanning high density to r_s=50 in the separate polarized cases. [Optimized matching negative](https://github.com/jjoshua2/open-problems/tree/ca125a6aa712b4672ba722a700f785a0877fbfb0/research/certified-heg3d-optpair-negative): 0/9 improvements over strongest prior floors; no extra rows. No claim that these are the globally strongest available lower bounds.
+
+
+[Original 12-operator Hubbard PQG extension](https://github.com/jjoshua2/open-problems/tree/41e62e7489b1cd65b8c092f6e837fc9681e08742/research/certified-hubbard-pqg-extension): exact −0.847275/site on the same 8×8 fixed sector, improving the independently reproduced external #346726 −0.848365 lower by .00109/site. Stronger than known provisional competitor lower, not a global optimum or official result; our rigorous upper remains weaker than the separate provisional competing upper. Both original saved witness and independently recomputed exact fraction agree. Attribution to detochenko retained.
