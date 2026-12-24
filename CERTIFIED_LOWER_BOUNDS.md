@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**453 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**563 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -939,3 +939,121 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | J1J2/square_64_O_0.5 | -528931/1000000 S·S | -2115724/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
 | J1J2/square_64_O_0.8 | -313827/500000 S·S | -2510616/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
 | J1J2/square_64_P_0.1 | -273841887816382403/420482652012400000 S·S | -547683775632764806/3285020718846875 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+
+
+## HUB-COUPLING-TRANSFER — 110 newly covered Hubbard cases from existing U=8 local certificates
+
+[Pinned proof, exact table, checker, and independently replayed bundle](https://github.com/jjoshua2/open-problems/tree/fa7e83aec7b0e6b30234df0182ff02b07a418963/research/certified-hubbard-coupling-transfer). A rigorous finite Hamiltonian decomposition combines previously certified U=8 local cluster inequalities with exact spin-resolved residual hopping minima and nonnegative remaining repulsion. Attractive nearest-neighbor even bipartite P/PA cases use a particle-hole map for down spins, explicitly preserving seam signs and adding the fixed-number energy shift. Independently tested 6,272 integer Fock columns for the mapping, 160 exact geometry checks, 110 strict gains over elementary and previous registry floor (108 new ordinary and two exact-reference calibration IDs). Six actual geometries were conservatively excluded; no claims for unknown tilted periods, AP diagonal seam conventions, or extra interactions. Source data and original local witness history retained. Direct finite-PQG improvements may supersede these lower floors for the same ID; not variational states or official records. Distinct count 563.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -57717/50000 | -115434/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -57497/50000 | -689964/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -143723/125000 | -9198272/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-4x24_96_P_40_4 | -52819/40000 | -158457/1250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -523383/500000 | -1570149/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -1133571/1000000 | -3400713/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -1210319/1000000 | -3630957/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -78377/62500 | -940524/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -16223/12500 | -194676/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -1341493/1000000 | -4024479/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -687309/500000 | -2061927/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12 | -958593/1000000 | -8627337/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -1046963/1000000 | -9422667/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -28339/25000 | -1020204/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -604849/500000 | -5443641/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -1253563/1000000 | -11282067/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -324357/250000 | -5838426/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -838/625 | -241344/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -686537/500000 | -6178833/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -254207/250000 | -4575726/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -1075063/1000000 | -9675567/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -140923/125000 | -5073228/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -1177831/1000000 | -10600479/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -1228333/1000000 | -11054997/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -574797/500000 | -574797/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -1146609/1000000 | -3439827/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -572837/500000 | -2291348/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -286639/250000 | -2579751/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -1144587/1000000 | -1144587/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -572941/500000 | -3437646/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -1145627/1000000 | -4582508/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_PA_50_2 | -176241/125000 | -176241/1250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_PA_50_4 | -296329/250000 | -296329/2500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_PA_50_6 | -192141/200000 | -192141/2000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_P_40_4 | -1338263/1000000 | -1338263/10000 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_100_P_50_2 | -34517/25000 | -34517/250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_P_50_4 | -582909/500000 | -582909/5000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_P_50_6 | -237739/250000 | -237739/2500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -574407/500000 | -18381024/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_PA_72_2 | -703423/500000 | -6330807/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_PA_72_4 | -591631/500000 | -5324679/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_PA_72_6 | -479839/500000 | -4318551/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_58_4 | -667837/500000 | -6010533/31250 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_144_P_60_10 | -1032759/1000000 | -9294831/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_15 | -1032759/1000000 | -9294831/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_2 | -1457749/1000000 | -13119741/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_4 | -658043/500000 | -5922387/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_6 | -587211/500000 | -5284899/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_63_-2 | -1130687/500000 | -10176183/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_63_-8 | -2118047/500000 | -19062423/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -573701/500000 | -5163309/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_72_2 | -693187/500000 | -6238683/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_72_4 | -584807/500000 | -5263263/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_72_6 | -476427/500000 | -4287843/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_PA_8_2 | -732177/500000 | -732177/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_PA_8_4 | -1221601/1000000 | -1221601/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_PA_8_6 | -978847/1000000 | -978847/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_P_8_2 | -40907/31250 | -327256/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_P_8_4 | -1118047/1000000 | -1118047/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | exact-reference calibration |
+| Hubbard/square_16_P_8_6 | -927071/1000000 | -927071/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | exact-reference calibration |
+| Hubbard/square_196_PA_98_2 | -1404993/1000000 | -68844657/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_PA_98_4 | -1182027/1000000 | -57919323/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_PA_98_6 | -47953/50000 | -2349697/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_P_98_2 | -1389881/1000000 | -68104169/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_P_98_4 | -73247/62500 | -3589103/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_P_98_6 | -954023/1000000 | -46747127/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_PA_128_2 | -87737/62500 | -5615168/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_PA_128_4 | -590613/500000 | -4724904/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_PA_128_6 | -47933/50000 | -766928/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_-4 | -1461447/500000 | -11691576/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_-8 | -2118047/500000 | -16944376/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_4 | -80259/62500 | -5136576/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_6 | -140171/125000 | -4485472/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -210917/200000 | -843668/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -575289/500000 | -4602312/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -1244663/1000000 | -4978652/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_114_4 | -79427/62500 | -5083328/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_114_6 | -550403/500000 | -4403224/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_-4 | -3173489/1000000 | -12693956/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_-8 | -2368047/500000 | -18944376/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_2 | -1392187/1000000 | -5568748/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_4 | -1173489/1000000 | -4693956/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_6 | -954791/1000000 | -3819164/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_PA_18_2 | -1428041/1000000 | -12852369/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_PA_18_4 | -74837/62500 | -673533/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_PA_18_6 | -966743/1000000 | -8700687/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_12_4 | -5621/4000 | -50589/1000 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_36_P_18_2 | -1350691/1000000 | -12156219/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_18_4 | -45833/40000 | -412497/10000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_18_6 | -940959/1000000 | -8468631/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_24_4 | -232067/500000 | -2088603/125000 | HUB-COUPLING-TRANSFER (weighted_2x4_half) | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -229129/200000 | -229129/500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -229969/200000 | -2069721/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_PA_32_2 | -176953/125000 | -1415624/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_PA_32_4 | -594557/500000 | -1189114/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_PA_32_6 | -240651/250000 | -962604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_22_4 | -140151/100000 | -280302/3125 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_64_P_25_-4 | -2721601/1000000 | -2721601/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_25_-8 | -1930547/500000 | -3861094/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_25_4 | -675483/500000 | -1350966/15625 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_64_P_28_-2 | -561401/250000 | -2245604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_-4 | -2909101/1000000 | -2909101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_-8 | -2118047/500000 | -4236094/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_4 | -25407/20000 | -50814/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -1139157/1000000 | -1139157/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_-4 | -3159101/1000000 | -3159101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_-8 | -2368047/500000 | -4736094/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_2 | -342651/250000 | -1370604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_4 | -1159101/1000000 | -1159101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_6 | -947597/1000000 | -947597/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
