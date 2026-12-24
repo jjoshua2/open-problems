@@ -95,3 +95,7 @@ So at 1/8 holes with period 8 one number describes the moments from U = 6 to U =
 Written on 2026-12-24 after the coupling thread announced trained states for U = 6, 16 and 20 and before any of them was opened here; it also said that its U = 12 state was "halfway between the U = 8 and U = 16 states" in some setting, which was read but not used. The line through zero of F2, g = 0.0178 U, gives **g = 0.107 at U = 6 and 0.357 at U = 20**, within 15% each. If g instead levels off with U, U = 20 comes out low and U = 6 high. F4 and F5 are scored on U = 6 and 20 with the same limits as on U = 16.
 
 **Outcome of F7.** U = 6: g = 0.104 against 0.107, **passed**. U = 20: g = 0.222 against 0.357, **failed**. The strength grows in proportion to U up to about U = 12 (0.104, 0.141 to 0.161, 0.217 at U = 6, 8, 12) and then stays at 0.22 to 0.23. At U = 8 the two trainings we have give 0.141 and 0.161, so single values are uncertain by about 15%.
+
+## F8. The local-energy factor on a doped Hubbard state (12x12, 1/6 holes, U = 10)
+
+Written on 2026-12-24 before any direct sampling of the multiplied state. Host: the unpaired stripe state trained for 150 more steps (`s12b_U10`), training average -0.76197. Reweighting 512 of its samples at t = 0.06 (q = 469, m = -0.7620 per site) forecasts a gain of 0.0034(7) on those samples. **Forecast for direct sampling: -0.7646(6) per site**, failure outside two standard errors. Listed value: -0.76179.
