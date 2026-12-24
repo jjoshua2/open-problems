@@ -2,64 +2,64 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**60 distinct finite QMBL instances now have useful independently checked rigorous lower bounds:** 54 potential lower-bound submissions (48 Hubbard/t-J plus six pyrochlore), and six calibration cases with deterministic exact references. These are not 60 new records. All proofs are computational exact-arithmetic certificates with derivations, not Lean formalizations; proof checkers ran independently of candidate optimization. For each instance, the largest valid lower bound is the preferred submission. The commits below are deliberately pinned rather than linking mutable branch heads.
+**60 distinct finite QMBL instances now have useful independently checked rigorous lower bounds:** 54 potential lower-bound submissions (48 Hubbard/t-J plus six pyrochlore), and six calibration cases with deterministic exact references. These are not 60 new records. Dec 24 second round: every one of the 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); individual proof histories preserved. All proofs are computational exact-arithmetic certificates with derivations, not Lean formalizations; proof checkers ran independently of candidate optimization. For each instance, the largest valid lower bound is the preferred submission. The commits below are deliberately pinned rather than linking mutable branch heads.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
-| Hubbard/square_16_P_5_8 | -36327/25000 = -1.45308 t | -72654/3125 | HUB24W | ED calibration |
-| Hubbard/square_16_P_7_8 | -32267/31250 = -1.032544 t | -258136/15625 | HUB24W | ED calibration |
-| Hubbard/square_16_P_8_8 | -476/625 = -0.7616 t | -7616/625 | HUB24H | ED calibration |
-| Hubbard/square_36_P_18_8 | -476/625 = -0.7616 t | -17136/625 | HUB24H | ready |
-| Hubbard/square_64_P_25_8 | -238049/200000 = -1.190245 t | -238049/3125 | HUB24W | ready |
-| Hubbard/square_64_P_28_8 | -32267/31250 = -1.032544 t | -1032544/15625 | HUB24W | ready |
-| Hubbard/square_64_P_32_8 | -476/625 = -0.7616 t | -30464/625 | HUB24H | ready |
-| Hubbard/square_100_P_50_8 | -476/625 = -0.7616 t | -1904/25 | HUB24H | ready |
-| Hubbard/square_144_P_63_8 | -32267/31250 = -1.032544 t | -2323224/15625 | HUB24W | ready |
-| Hubbard/square_144_P_72_8 | -476/625 = -0.7616 t | -68544/625 | HUB24H | ready |
-| Hubbard/square_196_P_98_8 | -476/625 = -0.7616 t | -93296/625 | HUB24H | ready |
-| Hubbard/square_256_P_106_8 | -2222789/2000000 = -1.1113945 t | -4445578/15625 | HUB24W | ready |
-| Hubbard/square_256_P_108_8 | -1085111/1000000 = -1.085111 t | -4340444/15625 | HUB24W | ready |
-| Hubbard/square_256_P_109_8 | -4287877/4000000 = -1.07196925 t | -4287877/15625 | HUB24W | ready |
-| Hubbard/square_256_P_110_8 | -423531/400000 = -1.0588275 t | -847062/3125 | HUB24W | ready |
-| Hubbard/square_256_P_111_8 | -4182743/4000000 = -1.04568575 t | -4182743/15625 | HUB24W | ready |
-| Hubbard/square_256_P_112_8 | -32267/31250 = -1.032544 t | -4130176/15625 | HUB24W | ready |
-| Hubbard/square_256_P_113_8 | -4077609/4000000 = -1.01940225 t | -4077609/15625 | HUB24W | ready |
-| Hubbard/square_256_P_114_8 | -2012521/2000000 = -1.0062605 t | -4025042/15625 | HUB24W | ready |
-| Hubbard/square_256_P_115_8 | -158899/160000 = -0.99311875 t | -158899/625 | HUB24W | ready |
-| Hubbard/square_256_P_116_8 | -979977/1000000 = -0.979977 t | -3919908/15625 | HUB24W | ready |
-| Hubbard/square_256_P_117_8 | -3867341/4000000 = -0.96683525 t | -3867341/15625 | HUB24W | ready |
-| Hubbard/square_256_P_118_8 | -1907387/2000000 = -0.9536935 t | -3814774/15625 | HUB24W | ready |
-| Hubbard/square_256_P_120_8 | -92741/100000 = -0.92741 t | -741928/3125 | HUB24W | ready |
-| Hubbard/square_256_P_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
-| Hubbard/square_1024_P_448_8 | -32267/31250 = -1.032544 t | -16520704/15625 | HUB24W | ready |
+| Hubbard/square_16_P_5_8 | -663817/480000 = -1.3829520833333333 t | -663817/30000 | HUB33 | ED calibration |
+| Hubbard/square_16_P_7_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/150000 | HUB33 | ED calibration |
+| Hubbard/square_16_P_8_8 | -227677/300000 = -0.7589233333333333 t | -227677/18750 | HUB33 | ED calibration |
+| Hubbard/square_36_P_18_8 | -227677/300000 = -0.7589233333333333 t | -683031/25000 | HUB33 | ready |
+| Hubbard/square_64_P_25_8 | -431209/384000 = -1.1229401041666667 t | -431209/6000 | HUB33 | ready |
+| Hubbard/square_64_P_28_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/37500 | HUB33 | ready |
+| Hubbard/square_64_P_32_8 | -227677/300000 = -0.7589233333333333 t | -455354/9375 | HUB33 | ready |
+| Hubbard/square_100_P_50_8 | -227677/300000 = -0.7589233333333333 t | -227677/3000 | HUB33 | ready |
+| Hubbard/square_144_P_63_8 | -2320639/2400000 = -0.9669329166666667 t | -6961917/50000 | HUB33 | ready |
+| Hubbard/square_144_P_72_8 | -227677/300000 = -0.7589233333333333 t | -683031/6250 | HUB33 | ready |
+| Hubbard/square_196_P_98_8 | -227677/300000 = -0.7589233333333333 t | -11156173/75000 | HUB33 | ready |
+| Hubbard/square_256_P_106_8 | -20062781/19200000 = -1.0449365104166666 t | -20062781/75000 | HUB33 | ready |
+| Hubbard/square_256_P_108_8 | -3260593/3200000 = -1.0189353125 t | -3260593/12500 | HUB33 | ready |
+| Hubbard/square_256_P_109_8 | -38627893/38400000 = -1.0059347135416667 t | -38627893/150000 | HUB33 | ready |
+| Hubbard/square_256_P_110_8 | -3812867/3840000 = -0.9929341145833334 t | -3812867/15000 | HUB33 | ready |
+| Hubbard/square_256_P_111_8 | -12543149/12800000 = -0.979933515625 t | -12543149/50000 | HUB33 | ready |
+| Hubbard/square_256_P_112_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/9375 | HUB33 | ready |
+| Hubbard/square_256_P_113_8 | -36631001/38400000 = -0.9539323177083333 t | -36631001/150000 | HUB33 | ready |
+| Hubbard/square_256_P_114_8 | -6021963/6400000 = -0.94093171875 t | -6021963/25000 | HUB33 | ready |
+| Hubbard/square_256_P_115_8 | -7126511/7680000 = -0.9279311197916666 t | -7126511/30000 | HUB33 | ready |
+| Hubbard/square_256_P_116_8 | -8783333/9600000 = -0.9149305208333334 t | -8783333/37500 | HUB33 | ready |
+| Hubbard/square_256_P_117_8 | -11544703/12800000 = -0.901929921875 t | -11544703/50000 | HUB33 | ready |
+| Hubbard/square_256_P_118_8 | -17067443/19200000 = -0.8889293229166667 t | -17067443/75000 | HUB33 | ready |
+| Hubbard/square_256_P_120_8 | -276137/320000 = -0.862928125 t | -276137/1250 | HUB33 | ready |
+| Hubbard/square_256_P_128_8 | -227677/300000 = -0.7589233333333333 t | -1821416/9375 | HUB33 | ready |
+| Hubbard/square_1024_P_448_8 | -2320639/2400000 = -0.9669329166666667 t | -9282556/9375 | HUB33 | ready |
 | tJ/square_18_P_h2_J0.4 | -117031/162500 = -0.7201907692307692 t | -1053279/81250 | TJ10 | ED calibration |
 | tJ/square_26_P_h2_J0.4 | -1388229/2112500 = -0.6571498224852071 t | -1388229/81250 | TJ10 | ED calibration |
 | tJ/square_26_P_h4_J0.4 | -3375741/4225000 = -0.7989919526627219 t | -3375741/162500 | TJ10 | ED calibration |
 | tJ/square_64_P_h8_J0.4 | -1939083/2600000 = -0.7458011538461539 t | -1939083/40625 | TJ10 | ready |
-| Hubbard/rectangular-12x16_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
-| Hubbard/rectangular-14x16_224_P_98_8 | -32267/31250 = -1.032544 t | -3613904/15625 | HUB24W | ready |
-| Hubbard/rectangular-16x32_512_P_224_8 | -32267/31250 = -1.032544 t | -8260352/15625 | HUB24W | ready |
-| Hubbard/rectangular-4x12_48_P_21_8 | -32267/31250 = -1.032544 t | -774408/15625 | HUB24W | ready |
-| Hubbard/rectangular-4x16_64_P_28_8 | -32267/31250 = -1.032544 t | -1032544/15625 | HUB24W | ready |
-| Hubbard/rectangular-4x8_32_P_14_8 | -32267/31250 = -1.032544 t | -516272/15625 | HUB24W | ready |
-| Hubbard/rectangular-6x16_96_P_42_8 | -32267/31250 = -1.032544 t | -1548816/15625 | HUB24W | ready |
-| Hubbard/rectangular-6x32_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
-| Hubbard/rectangular-6x48_288_P_120_8 | -33079/30000 = -1.1026333333333334 t | -198474/625 | HUB24W | ready |
-| Hubbard/rectangular-6x48_288_P_126_8 | -32267/31250 = -1.032544 t | -4646448/15625 | HUB24W | ready |
-| Hubbard/rectangular-6x48_288_P_132_8 | -721841/750000 = -0.9624546666666667 t | -4331046/15625 | HUB24W | ready |
-| Hubbard/rectangular-6x64_384_P_168_8 | -32267/31250 = -1.032544 t | -6195264/15625 | HUB24W | ready |
-| Hubbard/rectangular-8x16_128_P_56_8 | -32267/31250 = -1.032544 t | -2065088/15625 | HUB24W | ready |
-| Hubbard/rectangular-8x24_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
-| Hubbard/rectangular-8x32_256_P_112_8 | -32267/31250 = -1.032544 t | -4130176/15625 | HUB24W | ready |
-| Hubbard/rectangular-8x48_384_P_176_8 | -721841/750000 = -0.9624546666666667 t | -5774728/15625 | HUB24W | ready |
-| Hubbard/square_16_PA_8_8 | -476/625 = -0.7616 t | -7616/625 | HUB24H | ready |
-| Hubbard/square_36_PA_18_8 | -476/625 = -0.7616 t | -17136/625 | HUB24H | ready |
-| Hubbard/square_64_PA_32_8 | -476/625 = -0.7616 t | -30464/625 | HUB24H | ready |
-| Hubbard/square_100_PA_50_8 | -476/625 = -0.7616 t | -1904/25 | HUB24H | ready |
-| Hubbard/square_144_PA_72_8 | -476/625 = -0.7616 t | -68544/625 | HUB24H | ready |
-| Hubbard/square_196_PA_98_8 | -476/625 = -0.7616 t | -93296/625 | HUB24H | ready |
-| Hubbard/square_256_PA_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
-| Hubbard/square_256_PA_107_8 | -4393011/4000000 = -1.09825275 t | -4393011/15625 | HUB24W | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/12500 | HUB33 | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -2320639/2400000 = -0.9669329166666667 t | -16244473/75000 | HUB33 | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -2320639/2400000 = -0.9669329166666667 t | -4641278/9375 | HUB33 | ready |
+| Hubbard/rectangular-4x12_48_P_21_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/50000 | HUB33 | ready |
+| Hubbard/rectangular-4x16_64_P_28_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/37500 | HUB33 | ready |
+| Hubbard/rectangular-4x8_32_P_14_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/75000 | HUB33 | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/25000 | HUB33 | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/12500 | HUB33 | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -373057/360000 = -1.0362694444444445 t | -373057/1250 | HUB33 | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -2320639/2400000 = -0.9669329166666667 t | -6961917/25000 | HUB33 | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -3231347/3600000 = -0.8975963888888889 t | -3231347/12500 | HUB33 | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/6250 | HUB33 | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/18750 | HUB33 | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/12500 | HUB33 | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/9375 | HUB33 | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -3231347/3600000 = -0.8975963888888889 t | -3231347/9375 | HUB33 | ready |
+| Hubbard/square_16_PA_8_8 | -227677/300000 = -0.7589233333333333 t | -227677/18750 | HUB33 | ready |
+| Hubbard/square_36_PA_18_8 | -227677/300000 = -0.7589233333333333 t | -683031/25000 | HUB33 | ready |
+| Hubbard/square_64_PA_32_8 | -227677/300000 = -0.7589233333333333 t | -455354/9375 | HUB33 | ready |
+| Hubbard/square_100_PA_50_8 | -227677/300000 = -0.7589233333333333 t | -227677/3000 | HUB33 | ready |
+| Hubbard/square_144_PA_72_8 | -227677/300000 = -0.7589233333333333 t | -683031/6250 | HUB33 | ready |
+| Hubbard/square_196_PA_98_8 | -227677/300000 = -0.7589233333333333 t | -11156173/75000 | HUB33 | ready |
+| Hubbard/square_256_PA_128_8 | -227677/300000 = -0.7589233333333333 t | -1821416/9375 | HUB33 | ready |
+| Hubbard/square_256_PA_107_8 | -39626339/38400000 = -1.0319359114583333 t | -39626339/150000 | HUB33 | ready |
 | Heisenberg/pyrochlore-2x2x3_48_P | −4283/7488 = −0.571981837607 S·S | −4283/39 = −109.820512821 (Pauli) | PY25A | ready |
 | Heisenberg/pyrochlore-2x2x4_64_P | −4283/7488 = −0.571981837607 S·S | −17132/117 = −146.427350427 (Pauli) | PY25A | ready |
 | Heisenberg/pyrochlore-2x2x6_96_P | −4283/7488 = −0.571981837607 S·S | −8566/39 = −219.641025641 (Pauli) | PY25A | ready |
@@ -112,6 +112,9 @@ Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the ear
 - Six exact QMBL primitive cells listed above. S=1/2, nearest-neighbor S·S, J=1 antiferromagnet, periodic; no claim for untested geometries. Exact lower −29971/50000 S·S/site = −0.59942. Raw Pauli E/site lower = −29971/12500 = −2.39768.
 - [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/37b5729c128f3d7b56ddce2715a85dd9fdd7a004/research/certified-lattice-bounds), commit `37b5729c128f3d7b56ddce2715a85dd9fdd7a004`. Run `OPENBLAS_NUM_THREADS=1 python pyrochlore_lower.py` (six geometry and local PSD checks), expected `certified lower bound -0.59942/site`. Each cluster contains 16 spins, five tetrahedra weights 3,1,1,1,1; bond coverage seven. Blocks by irreducible outer triplet spin, remaining high-spin sectors covered analytically. Exact integer Gram residual, independently rerun.
 - `geometry_transfer.py` additionally tests geometry for stronger externally proposed certificates, but does **not** certify the external coefficients. Do not record their numerical claims as proved by our collaboration.
+
+### HUB33 — weighted 3×3 Hubbard cluster (current strongest of our tested affine lines)
+- [Pinned proof package](https://github.com/jjoshua2/open-problems/tree/68bcf1b7f9a4903cf9441bd89d7bcec5b29dd33a/research/certified-hubbard-3x3), exact PSD checker `weighted_3x3.py`, source-checked transfer `transfer_3x3.py`, and [50-row improvement table](https://github.com/jjoshua2/open-problems/blob/68bcf1b7f9a4903cf9441bd89d7bcec5b29dd33a/research/certified-hubbard-3x3/improvements.csv). All 19 electron sectors certified by exact integer Gram factorization with signed spatial and spin symmetry reduction, 125 nonempty blocks (max 3960). Independent replay verified −2320639/2400000/site at filling 7/8 and reproduced CSV byte-for-byte. Antiperiodic seam gauges and finite cover checks retained. All 50 existing Hubbard rows tightened; no new instance count. For offline transfer, place the pinned prior `certified-density-transfer` package in sibling folder `qmbl_density_transfer`. Prior HUB24W and HUB24H retained below.
 
 ### HUB24W — weighted 2×4 and rotated 4×2 Hubbard cluster (best)
 
