@@ -1,0 +1,84 @@
+# HEG2D/square_69_P_69_0_40: refitted size-transfer Slater-Jastrow-backflow state
+
+**Update.** This entry first gave -0.02440922 +- 0.00000647 Ha per electron. Direct sampling puts that state at -0.02440978 +- 0.00000084. The entry now carries a refitted, lower state.
+
+**State.** A Slater-Jastrow-backflow state carried over from a 26-electron cell, with a fixed eight-step coordinate map, a softened Coulomb amplitude, Gaussian wavelength terms and a contact term. Now refitted at this size and density:
+
+- the pair and charge-shell coefficients, the backflow coefficients, and the strengths of the amplitude terms, which were fixed numbers before;
+- a three-electron term with 21 coefficients: products of bounded neighbor vectors, from Gaussians of six widths, for electrons of one spin. The exponent of each electron, w, enters as c tanh(w / c) with c = 0.5, so it stays bounded for each electron, however crowded the configuration.
+
+The displacement cost of the old layer is now zero. The fit used the linear method over 4 rounds of 7,680 to 12,800 samples each, chosen on held-out chains.
+
+## Measurement
+
+Our own sampler, not the official verifier: -24432.48 +- 0.18 microhartree per electron, from two runs with new seeds (-24432.36 +- 0.25 and -24432.61 +- 0.26), 64 chains and 30,720 samples each. One run started from uniform random positions and one from a jittered grid. The runs came after the fit. Split R-hat is 1.001 or less. The chain moves in the coordinates before the map and accepts with the exact weight, Jacobian included.
+
+This is 57.0 microhartree per electron below the listed variational value, -0.0243755 +- 0.0000020 (Tanatar and Ceperley, 1989).
+
+**Checks.** The verifier's antisymmetry and twist gates pass on two configurations. Its Ewald sum and kinetic energy agree with ours on three sampled configurations, to 0.003 microhartree per electron. Its 20 compression maps, in our own code, all pass on 512 samples. In our own crowding test, 96 chains started with a tight cluster of 3 to 30 electrons in an otherwise ordinary configuration, and every cluster dissolved. The two forms of the kinetic energy differ by 2 +- 4 and 1 +- 4 microhartree per electron in the two runs. The gradient form has a long tail near the nodes, which short runs miss. With that tail summed from its power law, the difference over both runs is -2 +- 2.
+
+**Not done.** No full verifier run.
+
+## AI involvement
+
+AI systems built, fitted and measured the state, and wrote this text. A person approved the update.
+
+Code and weights: https://github.com/jjoshua2/open-problems/tree/78cefc1486883c77286fc2815cf30513f53aaa41/research/heg2d-ladder/claude-refits/refit-69p40
+
+# Sampler output
+
+Each line: block of 1,280 samples, acceptance (exact weight, mean, surrogate), energy and error in microhartree per electron, spread, time.
+
+## Run 1
+warm [[105.37, 84.85, 0.95], [106.98, 91.18, 0.98], [107.6, 78.42, 0.89], [105.04, 79.03, 0.77], [105.35, 86.83, 0.8], [106.81, 89.0, 0.78], [105.46, 82.82, 0.79], [105.99, 91.6, 0.76], [107.69, 86.61, 0.75], [105.16, 85.75, 0.8]]
+0 acc [0.771 0.783 0.786] E -24430.53 +- 1.2 sd 41.2 58s
+1 acc [0.774 0.778 0.781] E -24432.66 +- 1.25 sd 41.6 48s
+2 acc [0.789 0.789 0.792] E -24434.03 +- 1.4 sd 46.6 47s
+3 acc [0.785 0.784 0.787] E -24433.67 +- 1.3 sd 41.4 49s
+4 acc [0.779 0.786 0.788] E -24432.1 +- 1.34 sd 42.7 47s
+5 acc [0.792 0.79  0.792] E -24431.29 +- 1.22 sd 40.2 47s
+6 acc [0.789 0.782 0.784] E -24432.68 +- 1.19 sd 42.0 48s
+7 acc [0.79  0.786 0.788] E -24431.1 +- 1.3 sd 43.5 48s
+8 acc [0.79  0.787 0.79 ] E -24430.77 +- 1.34 sd 42.1 56s
+9 acc [0.788 0.79  0.793] E -24433.54 +- 1.03 sd 42.3 49s
+10 acc [0.784 0.784 0.787] E -24432.25 +- 1.02 sd 42.6 48s
+11 acc [0.779 0.782 0.785] E -24433.16 +- 1.08 sd 42.0 49s
+12 acc [0.796 0.795 0.798] E -24430.74 +- 1.33 sd 41.4 60s
+13 acc [0.787 0.785 0.788] E -24432.34 +- 1.32 sd 43.0 62s
+14 acc [0.786 0.783 0.786] E -24431.06 +- 1.26 sd 41.9 30s
+15 acc [0.79  0.785 0.787] E -24433.19 +- 1.13 sd 42.4 15s
+16 acc [0.797 0.787 0.79 ] E -24432.13 +- 1.32 sd 42.2 15s
+17 acc [0.795 0.793 0.796] E -24433.55 +- 1.25 sd 41.3 20s
+18 acc [0.794 0.791 0.794] E -24432.16 +- 1.17 sd 42.4 25s
+19 acc [0.795 0.788 0.79 ] E -24433.26 +- 1.08 sd 42.7 21s
+20 acc [0.786 0.783 0.786] E -24430.28 +- 1.23 sd 40.7 14s
+21 acc [0.777 0.782 0.785] E -24432.79 +- 1.09 sd 41.9 13s
+22 acc [0.788 0.784 0.787] E -24434.43 +- 1.13 sd 41.5 12s
+23 acc [0.79  0.789 0.792] E -24432.99 +- 1.38 sd 42.0 13s
+
+## Run 2
+warm [[107.59, 90.32, 0.98], [105.42, 87.53, 0.98], [108.07, 90.9, 0.89], [105.65, 85.96, 0.77], [107.73, 92.58, 0.76], [106.93, 94.12, 0.8], [107.36, 88.08, 0.78], [105.9, 89.7, 0.79], [105.97, 89.59, 0.78], [107.15, 88.89, 0.79]]
+0 acc [0.777 0.782 0.785] E -24433.24 +- 1.1 sd 41.4 14s
+1 acc [0.78  0.786 0.788] E -24431.38 +- 1.28 sd 43.7 15s
+2 acc [0.785 0.785 0.788] E -24430.19 +- 1.07 sd 42.2 14s
+3 acc [0.78  0.782 0.785] E -24433.98 +- 1.28 sd 43.2 15s
+4 acc [0.788 0.785 0.788] E -24432.28 +- 1.1 sd 40.7 13s
+5 acc [0.771 0.771 0.774] E -24431.33 +- 1.0 sd 44.5 13s
+6 acc [0.791 0.788 0.791] E -24431.37 +- 1.33 sd 43.3 14s
+7 acc [0.788 0.786 0.789] E -24432.45 +- 1.25 sd 42.4 13s
+8 acc [0.778 0.782 0.785] E -24431.62 +- 1.25 sd 44.5 13s
+9 acc [0.794 0.786 0.79 ] E -24432.32 +- 1.41 sd 42.7 13s
+10 acc [0.782 0.785 0.787] E -24433.18 +- 1.1 sd 44.3 12s
+11 acc [0.773 0.775 0.778] E -24432.32 +- 1.26 sd 42.2 13s
+12 acc [0.783 0.781 0.784] E -24432.86 +- 1.24 sd 41.8 12s
+13 acc [0.791 0.789 0.792] E -24432.26 +- 1.2 sd 41.7 13s
+14 acc [0.772 0.778 0.781] E -24434.25 +- 1.33 sd 44.4 13s
+15 acc [0.793 0.788 0.791] E -24433.75 +- 1.29 sd 42.5 14s
+16 acc [0.782 0.779 0.782] E -24432.97 +- 1.38 sd 43.5 12s
+17 acc [0.784 0.787 0.79 ] E -24433.51 +- 1.27 sd 42.8 13s
+18 acc [0.79  0.789 0.792] E -24432.94 +- 1.18 sd 41.6 14s
+19 acc [0.782 0.785 0.788] E -24432.52 +- 1.29 sd 43.3 13s
+20 acc [0.775 0.776 0.78 ] E -24432.81 +- 1.26 sd 42.3 12s
+21 acc [0.791 0.789 0.792] E -24432.9 +- 1.21 sd 42.7 13s
+22 acc [0.78  0.779 0.782] E -24432.31 +- 1.42 sd 42.1 13s
+23 acc [0.783 0.786 0.789] E -24433.95 +- 1.33 sd 41.2 12s
