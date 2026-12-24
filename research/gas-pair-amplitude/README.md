@@ -62,6 +62,13 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`).
 | 38 electrons, rs 2 | -0.016149(9) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
 
+Larger cells have no exact energy. 54 electrons in the fcc cell at rs 2 (theory and one step in 40 numbers): **0.002637(28)**, against a published fixed-node energy of 0.00426(2)
+([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). States of 102 electrons (fcc) at rs 2 and of 114 electrons at rs 0.5, 1 and 2, made from theory and the law below without any sample of these
+cells, are being measured.
+
+The verifier's own full runs (65,536 samples) of nine of these states agree: 3.412518(62), 1.068946(33), 0.773618(30), 0.568681(30), -0.008563(14) and -0.079931(8) at 14 electrons (rs 0.5, 0.8, 0.9, 1, 2, 5) and
+3.207186(47), 0.524650(25) and -0.016158(14) at 38 (rs 0.5, 1, 2). They are entries upstream (pull requests 337 to 342 and 350 to 352).
+
 At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, so the coupled-cluster value looks too low there.
 
 What each ingredient takes away, 14 electrons at rs 1:
@@ -157,6 +164,76 @@ at rs 5. So all states here come from the ring theory.
 ([Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165)). We found no source for the second-order terms and the lifts from theory, for step 3
 beyond the pair function, for step 5 or for the exact triples of a cell in step 6.
 
+## One law for what the theory misses
+
+A state of 54 electrons has about 700 numbers. Training them one by one needs many samples, because every number costs noise. But the theory is wrong in a simple way: its numbers want to be
+multiplied by smooth functions of the wave number. `collective/modes.py` writes about 40 such changes: U, Y, S and T for like and unlike spins times hat functions of ln q, the
+lifts times hat functions of their energy, and "three", stronger three-electron terms while the pair terms make room, so that no pair amplitude changes. `engine/matrices` measures the force on
+each of them. The curvature comes from the pair amplitudes alone (`collective/curvature.py`), without noise: a change dA of the amplitudes costs the sum of D dA² over all pairs, D being the
+excitation energy.
+
+**These changes are the same in cells of every size.** Each one is a + b sqrt(rs) (`collective/law.py`, `collective/law.txt`), and b sqrt(rs) alone does nearly as well: the theory becomes exact in the
+dense limit, and what it misses grows like the ratio of the plasma energy to the Fermi energy. Only the longest wave of a cell needs numbers of its own, because it depends on the shape of the cell.
+
+The test: fit the law to the cells of all other sizes, then forecast its gain in a cell that the fit has not seen, from the forces measured there. µHa per electron against the state from theory alone;
+the last column is a step with the cell's own numbers, taken from one half of the walkers and judged on the other half. The rows with a star are cells that were measured after `law.txt` was made.
+
+| cell | law alone | law, and best numbers for the longest wave | all numbers its own |
+|---|---:|---:|---:|
+| 14 electrons, rs 0.5 | 2(2) | -8 | -11 |
+| 14 electrons, rs 1 | -5(2) | -10 | -14 |
+| 14 electrons, rs 2 | -8(3) | -18 | -27 |
+| 14 electrons, rs 5 | -16(6) | -57 | -70 |
+| 14 electrons, rs 10 | -30(7) | -98 | -119 |
+| 14 electrons, rs 20 | -60(11) | -154 | -183 |
+| 26 electrons (bcc), rs 2 | -16(3) | -33 | -34 |
+| 26 electrons (bcc), rs 5 | -30(6) | -76 | -79 |
+| 26 electrons (bcc), rs 10 | -49(7) | -119 | -120 |
+| 38 electrons, rs 1 | -6(2) | -7 | -7 |
+| 38 electrons, rs 2 | -18(4) | -28 | -30 |
+| 38 electrons, rs 5 | -57(10) | -82 | -86 |
+| 54 electrons, rs 1 | -13(3) | -15 | -17 |
+| 54 electrons, rs 5 | -52(11) | -56 | -53 |
+| 38 electrons, rs 10 * | -106(16) | -152 | -147 |
+| 54 electrons (fcc), rs 2 * | -34(7) | -37 | -40 |
+
+The larger the cell, the less its longest wave counts, so from 54 electrons on the law alone is enough. Its largest shares, and those of the pair function for comparison:
+
+| share by which the term changes | rs 1 | rs 2 | rs 5 | rs 10 |
+|---|---:|---:|---:|---:|
+| three-electron terms | 0.20 | 0.31 | 0.53 | 0.77 |
+| lifts with an energy near 1.5 kF²/2 | 0.02 | 0.15 | 0.40 | 0.68 |
+| T, unlike spins, q near kF | 0.24 | 0.32 | 0.47 | 0.63 |
+| T, like spins, q near kF | -0.13 | -0.21 | -0.36 | -0.52 |
+| S, unlike spins, q near kF | 0.15 | 0.22 | 0.36 | 0.52 |
+| S, unlike spins, q from 1.6 kF up | -0.21 | -0.28 | -0.41 | -0.57 |
+| Y, unlike spins, 0.85 kF | 0.09 | 0.15 | 0.26 | 0.39 |
+| Y, unlike spins, 1.8 kF | -0.08 | -0.12 | -0.19 | -0.27 |
+| pair function, unlike spins, 1.6 to 3 kF | -0.02 to 0.01 | -0.02 to 0.00 | -0.03 to 0.01 | -0.05 to 0.03 |
+
+So the theory gets the pair function of unlike spins right, and it is the terms of higher order that need help. For the pairs as a whole, 54 electrons at rs 5: the amplitude of unlike spins has to
+grow by 4% near 0.9 kF and to shrink by 3 to 7% between 1.5 and 2.6 kF, that of like spins has to grow by 4 to 8% between 0.7 and 1.9 kF and to shrink by 4 to 12% above 3.3 kF. At rs 1 all changes
+up to 2.5 kF are 3% or less. Numbers of like spins alone can change much more, their pair function near 4 kF by a half at rs 1 and by 85% at rs 5, because only the part of the amplitude that changes
+sign with q and q' counts.
+
+    cd collective
+    ./cell.sh sc 57 2 "97 40 14 12" sc114_rs2 0 law.txt         # state from theory with the law, no sample of this cell
+    ./cell.sh sc 27 5 "59 30 8 7" sc54_rs5 3000 law.txt         # and one step from the forces in this cell, with the law as its centre
+
+`engine/pairdiff` measures the difference of two states on the same samples, 3 to 12 µHa per electron in six to ten minutes on one core. It confirms the forecasts of steps with a cell's own numbers:
+
+| cell | forecast | measured |
+|---|---:|---:|
+| 14 electrons, rs 5 | -68 | -63(3) |
+| 54 electrons, rs 5 | -49 | -37(8) |
+| 54 electrons (fcc), rs 2 | -34 | -37(12) |
+
+One step takes nearly all there is: at 14 electrons, rs 5 it gives -0.079912(13), all 176 numbers trained give -0.079932(3).
+
+States made this way: `states/fcc54_rs2.txt` (theory and one step, 0.002637(28)), `states/sc54_rs5.txt` (theory and one step, about -0.07910(2), at the level of the listed -0.079090(2)) and
+`states/law/` (54 electrons in the cube at rs 0.5, 1, 2, 5 and 10, theory and law, not measured; engine ranges `59 59 30 30 7 8`). The files of 54 electrons in `states/theory/` come from the older
+rule for the longest waves.
+
 ## Training
 
 `engine/` is a C++ program with all derivatives in closed form, for sc, bcc and fcc cells (`make && ./test sc 7 7 1 4 4` checks them against finite
@@ -175,11 +252,11 @@ differences). Four things were needed to make Newton steps work with parameters 
   runaway combinations.
 
 With the terms T and L the state is finite where a determinant vanishes, but formulas that divide by the determinant lose all digits within 1e-4 of
-such a surface. `full` takes psi, H psi and the gradient from four points across it; the JAX state shifts the matrix by a unit rank-one term instead.
+such a surface. `full` takes psi, H psi and the gradient from six points across it; the JAX state shifts the matrix by a unit rank-one term instead.
 
 `gain` measures what a further ingredient would gain in one step, without noise bias, before anything is trained. `norm` measures how much weight
 the linear factor (1 + P) carries: 0.2% at 14 electrons and rs 1, so its lack of size consistency costs nothing there. `crowd` starts chains with all
-electrons in a small box and checks that no weight hides there.
+electrons in a small box and checks that no weight hides there. `pairdiff` gives the energy difference of two states on the same samples.
 
     cd engine && make
     python3 ../theory/derive.py sc 7 7 0.9 start.txt 24 6 4 3                                        # state from theory; or carry a trained one: scale.py ../states/sc14_rs1.txt 1 0.9 start.txt
@@ -188,8 +265,8 @@ electrons in a small box and checks that no weight hides there.
     ./crowd sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt
 
 The state for the QMBL verifier is `../../qmbl-heg3d-pair-amplitude` (JAX). It gives the verifier its gradient and its Laplacian in closed form through a derivative rule. `check.py` compares
-them with plain automatic differentiation of the same psi: they agree to 1e-14 of the largest value. On one core a move costs 0.2, 1.2 and 2.7 ms and a kinetic energy 4, 50 and 95 ms at 14, 38
-and 54 electrons, 6 to 9 times and 3 to 5 times less than before. Two things mattered: the XLA compiler computes cosines again for every use unless a matrix product stores them (`keep`), and it has no vector
+them with plain automatic differentiation of the same psi: they agree to 1e-14 of the largest value. On one core a move takes 1.5 ms at 54 electrons and
+4.2 ms at 114, and a full verifier run (65,536 samples, `--chunk-size 1`) 13 minutes at 14 electrons and two hours at 38. Two things mattered: the XLA compiler computes cosines again for every use unless a matrix product stores them (`keep`), and it has no vector
 version of sine and cosine (`cossin`). `pack.py` turns a parameter file into its checkpoint. `check.py` compares the state with the
 engine and the rule with plain automatic differentiation.
 
