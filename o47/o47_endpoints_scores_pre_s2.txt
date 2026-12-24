@@ -1,0 +1,120 @@
+=== all_uniform: blocks 167 burn 20 kept 735 acc 0.296
+   abs E: base -19811.36+-3.59  shape -19812.69+-3.38  shape_dual -19812.83+-3.38  eb -19812.85+-3.75  eb_dual -19812.94+-3.77  shape_solo -19812.84+-3.37
+   shape-base             +1.335 +- 0.364  (chain 0.364, block 0.256)
+   shape_dual-base        +1.474 +- 0.405  (chain 0.405, block 0.267)
+   shape_dual-shape       +0.139 +- 0.067  (chain 0.067, block 0.065)
+   eb-base                +1.492 +- 0.565  (chain 0.323, block 0.565)
+   eb_dual-base           +1.587 +- 0.579  (chain 0.354, block 0.579)
+   eb_dual-eb             +0.095 +- 0.086  (chain 0.086, block 0.071)
+   eb-shape               +0.157 +- 0.481  (chain 0.458, block 0.481)
+   shape_solo-shape       +0.145 +- 0.045  (chain 0.045, block 0.044)
+   rhat logabs 1.024 rg 1.005 mind 1.007 nb015 1.007 cluster 1.003 E_shape 1.007  tau(E) 5.05 ESS(E) 1272 tau(logabs) 41.62
+   struct logabs 65.6026+-0.1610  rg 0.4003+-0.0001  mind 0.1130+-0.0006  nb015 0.4136+-0.0050  nb025 4.4669+-0.0111  cluster 21.5859+-0.1034
+=== all_compressed: blocks 166 burn 20 kept 730 acc 0.293
+   abs E: base -19817.04+-3.42  shape -19818.21+-3.29  shape_dual -19818.33+-3.30  eb -19819.36+-3.31  eb_dual -19819.52+-3.32  shape_solo -19818.37+-3.25
+   shape-base             +1.171 +- 0.258  (chain 0.257, block 0.258)
+   shape_dual-base        +1.289 +- 0.276  (chain 0.265, block 0.276)
+   shape_dual-shape       +0.118 +- 0.060  (chain 0.039, block 0.060)
+   eb-base                +2.318 +- 0.654  (chain 0.654, block 0.468)
+   eb_dual-base           +2.474 +- 0.628  (chain 0.628, block 0.463)
+   eb_dual-eb             +0.156 +- 0.060  (chain 0.047, block 0.060)
+   eb-shape               +1.147 +- 0.567  (chain 0.567, block 0.419)
+   shape_solo-shape       +0.154 +- 0.078  (chain 0.078, block 0.043)
+   rhat logabs 1.030 rg 1.005 mind 1.011 nb015 1.012 cluster 1.002 E_shape 1.014  tau(E) 5.07 ESS(E) 1302 tau(logabs) 31.72
+   struct logabs 65.8486+-0.1357  rg 0.4004+-0.0002  mind 0.1139+-0.0007  nb015 0.4061+-0.0063  nb025 4.4755+-0.0090  cluster 21.5592+-0.0817
+=== single_uniform: blocks 29 burn 3 kept 130 acc 0.527
+   abs E: base -19814.14+-3.33  shape -19815.54+-3.19  shape_dual -19815.59+-3.19  eb -19814.62+-3.18  eb_dual -19814.67+-3.16  shape_solo -19815.81+-3.11
+   shape-base             +1.403 +- 0.744  (chain 0.744, block 0.399)
+   shape_dual-base        +1.456 +- 0.689  (chain 0.689, block 0.395)
+   shape_dual-shape       +0.053 +- 0.111  (chain 0.111, block 0.095)
+   eb-base                +0.479 +- 0.871  (chain 0.871, block 0.825)
+   eb_dual-base           +0.534 +- 0.851  (chain 0.851, block 0.810)
+   eb_dual-eb             +0.055 +- 0.116  (chain 0.116, block 0.103)
+   eb-shape               -0.925 +- 0.743  (chain 0.743, block 0.710)
+   shape_solo-shape       +0.269 +- 0.113  (chain 0.086, block 0.113)
+   rhat logabs 1.012 rg 1.001 mind 1.001 nb015 1.002 cluster 1.003 E_shape 1.000  tau(E) 1.24 ESS(E) 884 tau(logabs) 4.34
+   struct logabs 65.5999+-0.0987  rg 0.4002+-0.0001  mind 0.1134+-0.0005  nb015 0.4161+-0.0039  nb025 4.4707+-0.0053  cluster 21.5433+-0.1178
+=== single_compressed: blocks 29 burn 3 kept 130 acc 0.528
+   abs E: base -19815.20+-2.64  shape -19816.39+-2.63  shape_dual -19816.55+-2.64  eb -19817.20+-2.88  eb_dual -19817.31+-2.92  shape_solo -19816.64+-2.61
+   shape-base             +1.189 +- 0.444  (chain 0.444, block 0.413)
+   shape_dual-base        +1.342 +- 0.514  (chain 0.514, block 0.427)
+   shape_dual-shape       +0.154 +- 0.170  (chain 0.170, block 0.127)
+   eb-base                +2.000 +- 1.284  (chain 1.284, block 1.197)
+   eb_dual-base           +2.109 +- 1.222  (chain 1.221, block 1.222)
+   eb_dual-eb             +0.109 +- 0.192  (chain 0.192, block 0.148)
+   eb-shape               +0.812 +- 1.295  (chain 1.295, block 1.130)
+   shape_solo-shape       +0.247 +- 0.086  (chain 0.083, block 0.086)
+   rhat logabs 1.005 rg 1.000 mind 1.001 nb015 1.003 cluster 1.001 E_shape 1.001  tau(E) 1.20 ESS(E) 955 tau(logabs) 2.76
+   struct logabs 65.8259+-0.0888  rg 0.4002+-0.0001  mind 0.1134+-0.0004  nb015 0.4030+-0.0032  nb025 4.4884+-0.0061  cluster 21.4630+-0.0755
+=== mala18_uniform: blocks 57 burn 11 kept 230 acc 0.998
+   abs E: base -19804.36+-6.93  shape -19806.24+-6.29  shape_dual -19806.47+-6.14  eb -19806.26+-6.60  eb_dual -19806.49+-6.42  shape_solo -19806.36+-6.32
+   shape-base             +1.874 +- 0.715  (chain 0.715, block 0.503)
+   shape_dual-base        +2.103 +- 0.893  (chain 0.893, block 0.484)
+   shape_dual-shape       +0.228 +- 0.229  (chain 0.229, block 0.152)
+   eb-base                +1.899 +- 1.364  (chain 0.951, block 1.364)
+   eb_dual-base           +2.123 +- 1.389  (chain 0.978, block 1.389)
+   eb_dual-eb             +0.224 +- 0.243  (chain 0.243, block 0.150)
+   eb-shape               +0.025 +- 1.213  (chain 1.074, block 1.213)
+   shape_solo-shape       +0.124 +- 0.096  (chain 0.096, block 0.078)
+   rhat logabs 1.074 rg 1.048 mind 1.031 nb015 1.033 cluster 1.009 E_shape 1.046  tau(E) 6.50 ESS(E) 329 tau(logabs) 29.78
+   struct logabs 65.5557+-0.2037  rg 0.4003+-0.0003  mind 0.1127+-0.0011  nb015 0.4141+-0.0076  nb025 4.4806+-0.0183  cluster 21.3696+-0.1881
+=== mala18_compressed: blocks 57 burn 11 kept 230 acc 0.997
+   abs E: base -19806.35+-5.59  shape -19808.64+-5.06  shape_dual -19808.56+-5.01  eb -19810.33+-5.81  eb_dual -19810.28+-5.77  shape_solo -19808.80+-5.11
+   shape-base             +2.294 +- 0.855  (chain 0.855, block 0.581)
+   shape_dual-base        +2.214 +- 0.943  (chain 0.943, block 0.595)
+   shape_dual-shape       -0.080 +- 0.139  (chain 0.139, block 0.133)
+   eb-base                +3.978 +- 1.354  (chain 1.354, block 1.160)
+   eb_dual-base           +3.932 +- 1.378  (chain 1.378, block 1.153)
+   eb_dual-eb             -0.046 +- 0.136  (chain 0.136, block 0.124)
+   eb-shape               +1.684 +- 1.225  (chain 1.225, block 0.945)
+   shape_solo-shape       +0.153 +- 0.100  (chain 0.100, block 0.075)
+   rhat logabs 1.110 rg 1.036 mind 1.024 nb015 1.034 cluster 1.015 E_shape 1.060  tau(E) 8.61 ESS(E) 266 tau(logabs) 37.04
+   struct logabs 65.6110+-0.2045  rg 0.4005+-0.0002  mind 0.1122+-0.0009  nb015 0.4083+-0.0088  nb025 4.4616+-0.0173  cluster 21.7277+-0.2001
+=== all_pooled: kept 730; cross-start split R-hat logabs 1.028 rg 1.005 mind 1.009 E_shape 1.011
+   pooled abs E: base -19814.22+-2.46  shape -19815.48+-2.36  shape_dual -19815.60+-2.36  eb -19816.20+-2.53  eb_dual -19816.32+-2.54  shape_solo -19815.63+-2.34
+   base                 pooled -19814.222 +- 2.461 | u -19811.357 c -19817.042 gap(c-u)   -5.685 +- 4.956 z -1.15
+   shape                pooled -19815.481 +- 2.355 | u -19812.692 c -19818.213 gap(c-u)   -5.521 +- 4.715 z -1.17
+   shape_dual           pooled -19815.604 +- 2.360 | u -19812.830 c -19818.331 gap(c-u)   -5.501 +- 4.719 z -1.17
+   eb                   pooled -19816.199 +- 2.527 | u -19812.849 c -19819.360 gap(c-u)   -6.511 +- 5.001 z -1.30
+   eb_dual              pooled -19816.320 +- 2.541 | u -19812.944 c -19819.516 gap(c-u)   -6.572 +- 5.021 z -1.31
+   shape_solo           pooled -19815.632 +- 2.339 | u -19812.837 c -19818.367 gap(c-u)   -5.530 +- 4.679 z -1.18
+   shape-base           pooled   +1.259 +- 0.213 | u    +1.335 c    +1.171 gap(c-u)   -0.164 +- 0.446 z -0.37
+   shape_dual-base      pooled   +1.382 +- 0.233 | u    +1.474 c    +1.289 gap(c-u)   -0.184 +- 0.490 z -0.38
+   shape_dual-shape     pooled   +0.123 +- 0.044 | u    +0.139 c    +0.118 gap(c-u)   -0.020 +- 0.089 z -0.23
+   eb-base              pooled   +1.977 +- 0.361 | u    +1.492 c    +2.318 gap(c-u)   +0.826 +- 0.865 z +0.96
+   eb_dual-base         pooled   +2.098 +- 0.362 | u    +1.587 c    +2.474 gap(c-u)   +0.887 +- 0.854 z +1.04
+   eb_dual-eb           pooled   +0.121 +- 0.050 | u    +0.095 c    +0.156 gap(c-u)   +0.061 +- 0.105 z +0.58
+   eb-shape             pooled   +0.718 +- 0.362 | u    +0.157 c    +1.147 gap(c-u)   +0.990 +- 0.744 z +1.33
+   shape_solo-shape     pooled   +0.151 +- 0.043 | u    +0.145 c    +0.154 gap(c-u)   +0.009 +- 0.090 z +0.10
+=== single_pooled: kept 130; cross-start split R-hat logabs 1.010 rg 1.000 mind 1.001 E_shape 1.000
+   pooled abs E: base -19814.67+-2.15  shape -19815.97+-2.14  shape_dual -19816.07+-2.15  eb -19815.98+-2.06  eb_dual -19816.06+-2.09  shape_solo -19816.22+-2.10
+   base                 pooled -19814.667 +- 2.154 | u -19814.139 c -19815.203 gap(c-u)   -1.065 +- 4.253 z -0.25
+   shape                pooled -19815.967 +- 2.137 | u -19815.542 c -19816.392 gap(c-u)   -0.850 +- 4.136 z -0.21
+   shape_dual           pooled -19816.070 +- 2.149 | u -19815.595 c -19816.546 gap(c-u)   -0.951 +- 4.147 z -0.23
+   eb                   pooled -19815.979 +- 2.060 | u -19814.617 c -19817.204 gap(c-u)   -2.586 +- 4.287 z -0.60
+   eb_dual              pooled -19816.063 +- 2.085 | u -19814.672 c -19817.312 gap(c-u)   -2.640 +- 4.307 z -0.61
+   shape_solo           pooled -19816.225 +- 2.102 | u -19815.811 c -19816.639 gap(c-u)   -0.828 +- 4.060 z -0.20
+   shape-base           pooled   +1.300 +- 0.422 | u    +1.403 c    +1.189 gap(c-u)   -0.215 +- 0.867 z -0.25
+   shape_dual-base      pooled   +1.404 +- 0.419 | u    +1.456 c    +1.342 gap(c-u)   -0.114 +- 0.859 z -0.13
+   shape_dual-shape     pooled   +0.103 +- 0.099 | u    +0.053 c    +0.154 gap(c-u)   +0.101 +- 0.203 z +0.50
+   eb-base              pooled   +1.312 +- 0.895 | u    +0.479 c    +2.000 gap(c-u)   +1.522 +- 1.551 z +0.98
+   eb_dual-base         pooled   +1.396 +- 0.906 | u    +0.534 c    +2.109 gap(c-u)   +1.575 +- 1.489 z +1.06
+   eb_dual-eb           pooled   +0.084 +- 0.111 | u    +0.055 c    +0.109 gap(c-u)   +0.054 +- 0.224 z +0.24
+   eb-shape             pooled   +0.012 +- 0.835 | u    -0.925 c    +0.812 gap(c-u)   +1.736 +- 1.493 z +1.16
+   shape_solo-shape     pooled   +0.258 +- 0.081 | u    +0.269 c    +0.247 gap(c-u)   -0.022 +- 0.142 z -0.15
+=== mala18_pooled: kept 230; cross-start split R-hat logabs 1.090 rg 1.041 mind 1.027 E_shape 1.052
+   pooled abs E: base -19805.35+-4.30  shape -19807.44+-3.91  shape_dual -19807.51+-3.84  eb -19808.28+-4.27  eb_dual -19808.36+-4.19  shape_solo -19807.58+-3.94
+   base                 pooled -19805.349 +- 4.300 | u -19804.364 c -19806.350 gap(c-u)   -1.986 +- 8.900 z -0.22
+   shape                pooled -19807.442 +- 3.909 | u -19806.238 c -19808.645 gap(c-u)   -2.407 +- 8.067 z -0.30
+   shape_dual           pooled -19807.509 +- 3.842 | u -19806.467 c -19808.565 gap(c-u)   -2.098 +- 7.925 z -0.26
+   eb                   pooled -19808.280 +- 4.266 | u -19806.263 c -19810.329 gap(c-u)   -4.066 +- 8.792 z -0.46
+   eb_dual              pooled -19808.359 +- 4.188 | u -19806.487 c -19810.283 gap(c-u)   -3.796 +- 8.634 z -0.44
+   shape_solo           pooled -19807.579 +- 3.937 | u -19806.362 c -19808.798 gap(c-u)   -2.435 +- 8.127 z -0.30
+   shape-base           pooled   +2.092 +- 0.531 | u    +1.874 c    +2.294 gap(c-u)   +0.420 +- 1.114 z +0.38
+   shape_dual-base      pooled   +2.160 +- 0.613 | u    +2.103 c    +2.214 gap(c-u)   +0.112 +- 1.299 z +0.09
+   shape_dual-shape     pooled   +0.068 +- 0.130 | u    +0.228 c    -0.080 gap(c-u)   -0.308 +- 0.268 z -1.15
+   eb-base              pooled   +2.931 +- 0.823 | u    +1.899 c    +3.978 gap(c-u)   +2.079 +- 1.922 z +1.08
+   eb_dual-base         pooled   +3.010 +- 0.823 | u    +2.123 c    +3.932 gap(c-u)   +1.810 +- 1.956 z +0.93
+   eb_dual-eb           pooled   +0.079 +- 0.130 | u    +0.224 c    -0.046 gap(c-u)   -0.270 +- 0.278 z -0.97
+   eb-shape             pooled   +0.838 +- 0.789 | u    +0.025 c    +1.684 gap(c-u)   +1.659 +- 1.724 z +0.96
+   shape_solo-shape     pooled   +0.138 +- 0.066 | u    +0.124 c    +0.153 gap(c-u)   +0.029 +- 0.139 z +0.21

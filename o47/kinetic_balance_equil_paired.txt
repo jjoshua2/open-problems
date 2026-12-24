@@ -1,0 +1,12 @@
+files ['runs/all_uniform/kinetic_equil_b4r5.npz', 'runs/all_compressed/kinetic_equil_fd_grid.npz']  configs 48
+  base               <T_lap - T_grad>_arm  -104.387 +-  90.737 uHa/e
+  shape              <T_lap - T_grad>_arm  -118.968 +-  95.569 uHa/e
+  shape_dual         <T_lap - T_grad>_arm  -111.248 +-  94.380 uHa/e
+  eb                 <T_lap - T_grad>_arm  -115.494 +- 123.992 uHa/e
+  eb_dual            <T_lap - T_grad>_arm  -106.226 +- 121.186 uHa/e
+  shape_solo         <T_lap - T_grad>_arm  -114.946 +-  95.481 uHa/e
+  shape_dual-shape   <T_lap - T_grad>_arm    +7.720 +-   4.818 uHa/e
+  eb_dual-eb         <T_lap - T_grad>_arm    +9.268 +-   6.756 uHa/e
+  shape_solo-shape   <T_lap - T_grad>_arm    +4.022 +-   3.169 uHa/e
+  shape-base         <T_lap - T_grad>_arm   -14.580 +-   8.539 uHa/e
+  eb-base            <T_lap - T_grad>_arm   -11.106 +-  39.985 uHa/e
