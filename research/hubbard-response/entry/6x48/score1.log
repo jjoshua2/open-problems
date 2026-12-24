@@ -1,0 +1,20 @@
+[score] Hubbard/rectangular-6x48_288_P_126_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 9070177
+[score] burn-in 256/256 sweeps per chain, 15.0 min
+[score] local-energy check (block 0): max |dE| 8.64e-12, pass True
+[score] 8192 samples, 29.3 min, E_total -218.366597, sigma_total 0.0277
+[score] 16384 samples, 42.4 min, E_total -218.348717, sigma_total 0.0242
+[score] 24576 samples, 55.1 min, E_total -218.344198, sigma_total 0.0194
+[score] 32768 samples, 67.7 min, E_total -218.352233, sigma_total 0.0143
+[score] 40960 samples, 80.5 min, E_total -218.348917, sigma_total 0.0135
+[score] 49152 samples, 93.6 min, E_total -218.359220, sigma_total 0.0135
+[score] 57344 samples, 106.1 min, E_total -218.363399, sigma_total 0.0134
+[score] 65536 samples, 118.2 min, E_total -218.362743, sigma_total 0.00987
+[score] 73728 samples, 129.8 min, E_total -218.367474, sigma_total 0.0104
+[score] 81920 samples, 142.2 min, E_total -218.369067, sigma_total 0.00958
+[score] 90112 samples, 154.4 min, E_total -218.371595, sigma_total 0.0096
+[score] 98304 samples, 167.3 min, E_total -218.369663, sigma_total 0.0106
+[score] 106496 samples, 179.7 min, E_total -218.373770, sigma_total 0.0106
+[score] 114688 samples, 191.8 min, E_total -218.370367, sigma_total 0.0107
+[score] 122880 samples, 204.7 min, E_total -218.364749, sigma_total 0.0107
+[score] 131072 samples, 216.8 min, E_total -218.367217, sigma_total 0.00731
+[score] E/site -0.75821950 +- 2.5e-05, status warn, qualified True, 131072 samples, 3.61 h
