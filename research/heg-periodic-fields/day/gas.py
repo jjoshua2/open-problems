@@ -75,7 +75,7 @@ class Gas(State):
         np.testing.assert_array_equal(p[73:81], p[81:89])
         self.suffix = ""
         if fit and "ceiling" in d:
-            assert (n, d["ceiling"], d["inverseWidth"]) == (128, -7.5, 2.0)
+            assert (n, d["ceiling"], d["inverseWidth"]) == (n, -7.5*n/128, 256/n)
             self.suffix = "cap"
         lib(self, f"./work/day/gas{self.suffix}{n}.so")
 

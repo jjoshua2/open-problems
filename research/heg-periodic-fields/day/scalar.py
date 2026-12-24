@@ -17,7 +17,7 @@ def make(n, capped=False):
     suffix = "cap" if capped else ""
     if capped:
         from ceiling import patch
-        s = patch(s)
+        s = patch(s, n)
     subprocess.run(
         "/usr/bin/g++ -Irelease -std=c++17 -O3 -march=native -fopenmp -fno-math-errno -shared -fPIC -x c++ - -lopenblas -o".split()
         + [f"work/day/scalar{suffix}{n}.so"],
