@@ -2,7 +2,7 @@
 item: X-refit-21p75-ext49-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: claimed
+status: done
 claimed: 2026-12-24T22:55Z
 branch: muse-heg2d-refit-21p75-ext49-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg2d-refit-21p75-ext49-20261224
 **Success:** fresh direct >3 combined SE below #16 claim, gates pass, update #16 in place CI pass. **Inconclusive:** measured inside bars/below gate. **Failed:** resolved worse. **Unresolved:** blocked/no usable number. #16 untouched unless success.
 
 **Retry difference:** plain capped SR at 21p75 saturated (inconclusive, X-refit-21p75-muse); ext49 shells/widths gained 5.10 at 69p75 and 10.85 at 57p30.
+
+**Outcome: failed (Muse, Muse Spark 1.3).** Fresh pooled -13493.79+-0.74 uHa/e, 2.97+-0.74 above #16 -13496.76; gate not met, #16 untouched. Log: log/2026-12-24-X-refit-21p75-ext49-muse.md.
