@@ -10,7 +10,7 @@ import argparse, json, pickle, time
 import jax, jax.numpy as jnp, numpy as np
 import swap, wf, lap
 ap = argparse.ArgumentParser(); A = ap.add_argument
-A("ckpt"); A("--n", type=int, default=10); A("--R", required=True); A("--sheet", action="store_true")
+A("--outer", action="store_true"); A("ckpt"); A("--n", type=int, default=10); A("--R", required=True); A("--sheet", action="store_true")
 A("--chains", type=int, default=512); A("--blocks", type=int, default=64); A("--thin", type=int, default=30)
 A("--burn", type=int, default=3000); A("--seed", type=int, default=11); A("--out"); A("--eb", type=int, default=128)
 a = ap.parse_args(); n = a.n; ft = jnp.float32; res = {}
@@ -25,6 +25,7 @@ def run(p, R, x, key, size, nm):
     def body(i, s):
         x, lp, key, a1, a2 = s; key, k1, k2 = jax.random.split(key, 3)
         x, lp, u = swap.step(f, n, r0, x, lp, k1, size, False); x, lp, v = swap.step(f, n, r0, x, lp, k2, size, True)
+        if a.outer: x, lp, _ = swap.outer(f, n, x, lp, jax.random.fold_in(k2, 1))
         return x, lp, key, a1+u, a2+v
     x, _, key, a1, a2 = jax.lax.fori_loop(0, nm, body, (x, f(x), key, 0., 0.)); return x, key, a1/nm, a2/nm
 

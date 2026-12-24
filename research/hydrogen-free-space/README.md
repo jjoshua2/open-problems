@@ -43,6 +43,37 @@ Fresh chains, 10,240 samples each, error from 256 independent chains, with up-do
 
 `verify.py` runs the official verifier's own sampler, local energy and gates with a chain count that fits a small CPU.
 
+## 50 atoms, with no training at that length
+
+`h30A_v1` run unchanged on 50-atom chains (`measure.py --n 50`, 4,096 samples each, 128 independent chains, burn-in 4,000 moves with exchanges, `results/n50_transfer.json`):
+
+| R (bohr) | Ours | Listed | Lower by | LR-DMC |
+|---|---|---|---|---|
+| 2.4 | -0.552478(104) | -0.550492 | 1.99 mHa | -0.552615 |
+| 2.8 | -0.538133(96) | -0.535627 | 2.51 mHa | -0.538339 |
+| 3.2 | -0.525560(93) | -0.522209 | 3.35 mHa | |
+| 3.6 | -0.515830(104) | -0.511923 | 3.91 mHa | -0.516164 |
+
+These can't be entered yet. The verifier's README says correct states from 50 atoms up fail its R-hat gate. With 64 chains at 2.8 bohr we get 1.07 and 1.11 at its 50 moves per sample, and 1.020 with 200 moves per sample at the same 256 samples (`mix.py CKPT 50 2.8 64 1024`).
+
+## 1.0 bohr: a second band
+
+Electrons farther than 4 bohr from the axis, per chain (`outer_count.py`, 256 chains):
+
+| R (bohr) | 1.0 | 1.2 | 1.4 | 1.6 | 2.0 | 2.8 |
+|---|---|---|---|---|---|---|
+| 10 atoms | 0.135(10) | 0.031(4) | 0.018(3) | 0.020(4) | 0.033(5) | 0.062(6) |
+| 30 atoms | 1.72(5) | 0.121(13) | 0.036(5) | | | |
+
+At 1.0 bohr about two electrons of the 30-atom chain have left the inner band; the 10-atom chain has too few levels for that. Hartree-Fock agrees (`bands.py`): 14 pairs in the inner band and the 15th in an orbital 5.4 bohr wide. Electrons moving to an outer band at short bonds is known physics (Motta et al. 2020), not a finding of ours. The 30-atom state at 1.0 bohr behind this count is not a good one: about -0.418 per atom, against -0.421573 listed.
+
+It is also why training fails there. What we tried, all from the 400-step state: a start with 14 + 1 pairs per spin in two bands, long single-electron moves (`swap.outer`, exact averages in `test_outer.py`), 640 samples per step, 100 times the damping, steps scaled per array (`train.py --leaf`), 200 moves between steps. In every run the scatter of the local energy grew from 0.6 to above 1 hartree and the energy stopped near -0.419. An apparent -0.426 in the first two-band run came from samples that lagged behind the changing state; do not quote it. `step_check.py` compares one step with its prediction on unseen samples: per-array scaling with damping 1e-2 was the only setting that gained there (0.5 to 0.8 mHa per atom in one step), but it did not hold up over many steps.
+
+## Two checks that found nothing
+
+- Total spin (`spin.py`): <S^2> = 0.019(15), 0.023(14), -0.013(18), 0.024(28) at 1.2, 2.0, 2.8, 3.6 bohr for 30 atoms.
+- Long spin or charge waves (`waves.py`): a factor in |S_q|^2 or |N_q|^2 for the four longest waves would gain at most 0.02 mHa per atom at 2.8 and 3.6 bohr, to second order.
+
 ## Will the official sampler converge?
 
 The verifier moves all electrons at once with Gaussian steps, 50 moves between records, 256 records per chain. `mix.py` repeats that schedule. Largest R-hat, 64 chains, one seed (above 1.05 the entry fails, between 1.01 and 1.05 it warns):
