@@ -1,0 +1,27 @@
+system: "refitted transferred SJB + Gaussian wavelength correction + reciprocal/quarter layer + bounded three-electron term (crowding cap c=0.5)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_113_P_113_0_20"
+energy_per_site: -0.04622536
+sigma_per_site: 0.00000084
+sigma_method: "chains"
+samples: 15360
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/ffe3b3b8c6162da606608d3947faa01f864df243/research/heg2d-ladder/claude-refits/refit-113p20"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/ffe3b3b8c6162da606608d3947faa01f864df243/research/heg2d-ladder/claude-refits/refit-113p20/params.npz"
+  checkpoint_sha256: "e55b13f6175125043b7c8ce7a579da2d50107693c3f87bb7d50142dbe5e1044c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "2 CPU cores"
+  gpu_hours: 0
+  cpu_core_hours: 6
+  notes: "Own sampling of the refitted state, two runs of 7,680 samples. No full verifier run. See README.md."
+paper: null
+date: "2026-12-24"
