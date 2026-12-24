@@ -1,8 +1,35 @@
 # Dense 2D electron gas, rs 0.1 to 2 (index item X-dense-2d-gas)
 
-Correlated states for the dense square cells: a pair term, charge and spin shells, a bounded three-electron term and backflow. CPU only. Made by an AI system (Claude), not checked by a person.
+Correlated states for the dense square cells. CPU only. Made by an AI system (Claude), not checked by a person.
 
-## Energies (hartree per electron)
+There are two generations. The first (this folder) has a pair term, charge and spin shells, a bounded three-electron term and one round of backflow. The second (`pair-motion/`) is lower in every cell where we trained it.
+
+## Energies of the second generation (hartree per electron)
+
+Three rounds of backflow with two sums over opposite-spin pairs: their correlated motion, and lifts from just below to just above the Fermi surface. Another thread of this project worked out the form and wrote the trainer (`qmbl-heg2d-pair-motion` on branch `claude/project-thread-g5l0gb`, trained here at commits b20c82e1 and a1d23f18). Each number is two full runs with the verifier's protocol, one moving all electrons at once and one moving them singly.
+
+| Cell | Second generation | First generation | Best other entry known to us |
+|---|---|---|---|
+| 18, rs 0.1 | 40.13027 ± 0.00035 | 40.1330 ± 0.0006 | 40.1311 ± 0.0007 |
+| 18, rs 0.5 | 0.492644 ± 0.000054 | 0.49374 ± 0.00011 | 0.49326 ± 0.00012 |
+| 18, rs 1 | -0.258678 ± 0.000023 | -0.25801 ± 0.00006 | -0.25838 ± 0.00005 |
+| 18, rs 2 | -0.272168 ± 0.000010 | -0.27160 ± 0.00005 | -0.27193 ± 0.00002 |
+| 26, rs 0.1 | 45.81021 ± 0.00037 | 45.8145 ± 0.0011 | 45.8121 ± 0.0008 |
+| 26, rs 0.5 | 0.731586 ± 0.000056 | 0.7342 ± 0.0002 | 0.7329 ± 0.0002 |
+| 26, rs 1 | -0.198484 ± 0.000030 | -0.19667 ± 0.00005 | none |
+| 42, rs 0.1 | 42.16390 ± 0.00023 | 42.16607 ± 0.00046 | 42.1944 ± 0.0022 |
+| 42, rs 0.5 | 0.588859 ± 0.000034 | 0.59012 ± 0.00006 | 0.5997 ± 0.0003 |
+| 42, rs 1 | -0.231650 ± 0.000016 | -0.23075 ± 0.00003 | none |
+
+All runs qualify; about half carry a warning on their tails. The last column holds the energies stated in upstream PRs 211 to 218, not checked by us. At 18 electrons and rs 0.1 the two are level within the error bars.
+
+- The gain over the first generation is largest at 26 electrons, where the next empty waves lie close above the filled ones: 0.0018 at rs 1, against 0.0009 at 42 electrons and 0.0007 at 18.
+- **We have not separated the parts.** The gain holds three rounds of backflow as well as the two pair sums. Only at rs 10 and 20 did the other thread measure the pair sums alone.
+- **Carrying works over a factor of 20 in density.** The 26-electron state at rs 1 started from one trained at rs 20. It began 0.1 Ha too high and passed the first generation after about 40 steps.
+- **Step size.** At rs 1 a step of `dtau` 2 about doubled the energy spread, so stay below 1. At 42 electrons 60 steps were enough.
+- `pair-motion/state.py` is a copy of the other thread's file at commit a1d23f18. `pair-motion/params/` and `pair-motion/verifier/` hold our checkpoints and scorecards.
+
+## Energies of the first generation (hartree per electron)
 
 | Cell | Bare determinant or listed variational value | Ours | Evidence | Best other entry known to us |
 |---|---|---|---|---|
@@ -18,7 +45,7 @@ Correlated states for the dense square cells: a pair term, charge and spin shell
 | 26, rs 0.1 | 45.9838 (PR 86) | 45.8145 ± 0.0011 | own sampling | 45.8121 ± 0.0008 |
 | 26, rs 0.5 | 0.8687 (PR 86) | 0.7342 ± 0.0002 | own sampling | 0.7329 ± 0.0002 |
 
-The last column holds the energies stated in upstream PRs 211 to 218, which appeared while this work ran. We have not checked them. They add explicit pair excitations and are lower at 18 and 26 electrons. That is where our form is weakest: at 26 electrons and rs 0.1 the next shell lies just above the filled ones, and refits, more samples and a fit for the smoothest local energy all left the energy where it was.
+The last column holds the energies stated in upstream PRs 211 to 218, which appeared while this work ran. We have not checked them. They add explicit pair excitations and are lower at 18 and 26 electrons. That is where the first generation is weakest: at 26 electrons and rs 0.1 the next shell lies just above the filled ones, and refits, more samples and a fit for the smoothest local energy all left the energy where it was.
 
 The verifier runs use our C++ kernels for log|psi| in the moves and for the kinetic energy (`fastverify.py`). The 18-electron ones used the unmodified verifier. On one repeated seed (18 electrons, rs 0.1) the two gave 40.13249 and 40.13255, both ± 0.0009. They are not identical to the last digit, so the chains split at some point through rounding.
 
@@ -75,6 +102,7 @@ S0 is the exact structure factor of the free electrons in that cell, so shell ef
 
 | File | What it does |
 |---|---|
+| `pair-motion/` | state, checkpoints and scorecards of the second generation |
 | `state.py`, `params/` | the entry form in JAX, `build(instance) -> f(params, x)`, and one checkpoint per cell |
 | `layer.cpp`, `measure.inc`, `screen.inc`, `eg.py`, `build.sh` | the N-07 kernels with the coordinate map switched off. `bash build.sh` needs `pip install scipy-openblas64` |
 | `dense.py` | direct sampling and linear-method refit. `PLAIN=1` keeps pairs, shells and short backflow |
