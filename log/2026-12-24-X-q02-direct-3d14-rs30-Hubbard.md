@@ -7,7 +7,7 @@ system: 3D simple cubic, 14 electrons, rs 30
 outcome: inconclusive
 evidence: own sampling
 branch: hubbard-x-q02-direct-3d14-rs30-20261224
-commit: 8ad0e4a0203c020daad9270850f9e214edd70bba
+commit: ccf6a09acaa95227030f2df6daa50985519bd8f3
 pr: none
 ---
 
@@ -28,3 +28,29 @@ pr: none
 **Not done:** paired reweighting cross-check, longer chains to bring log|psi| R-hat below 1.05, verifier run. The star run was still going when this checkpoint was committed; its later blocks are not in commit 8ad0e4a0.
 
 **Retry:** yes. Resume from the checkpoints, extend both states, and add the reweighted comparison.
+
+## Checkpoint 2 (2026-12-24, commit ccf6a09a)
+
+**What I tried:** Continued both direct chains from their checkpoints (star14_30 to 165 blocks, PR 52 to 400 blocks) and added bidirectional paired reweighting. cross_local.py evaluates the other state's local energy (finite-difference Laplacian, no compiled Hessians) on spread-out subsets of blocks: 62 of 165 star blocks (3968 samples) and 74 of 400 PR 52 blocks (4736 samples). Both samplers were stopped cleanly at checkpoints; a box-wide out-of-memory kill earlier in the session stopped them once, and they resumed from checkpoints without losing blocks.
+
+**Direct energies (uHa/e):**
+- star14_30: -22984.53 ± 7.93 (165 blocks, 10560 samples). Energy split R-hat 1.008, rank log|psi| R-hat 1.015.
+- PR 52: -22978.73 ± 4.71 (400 blocks, 25600 samples). Energy split R-hat 1.003, rank log|psi| R-hat 1.022.
+- Direct gain of star14_30 over PR 52: +5.80 ± 9.22 (all blocks), +8.26 ± 8.62 after dropping 20 blocks, +8.80 ± 8.87 after dropping 40. By start: uniform +2.49 ± 13.69, compressed +9.10 ± 13.02.
+
+**Bidirectional reweighting, gain of star14_30 over PR 52 (uHa/e, chain jackknife):**
+- All covered blocks: star bank (reweighted to PR 52) +3.25 ± 4.06; PR 52 bank (reweighted to star) +3.99 ± 2.71; inverse-variance combination **+3.76 ± 2.25**. ESS fractions 0.980 and 0.983; max weight / mean 2.33 and 2.26; direction difference -0.74 ± 4.88.
+- Blocks >= 20: +2.81 ± 3.56 and +1.86 ± 2.34; combined +2.15 ± 1.95.
+- Blocks >= 40: +5.34 ± 4.58 and +2.26 ± 2.43; combined +2.94 ± 2.15.
+- Blocks >= 60: +4.73 ± 5.32 and +0.94 ± 2.63; combined +1.68 ± 2.36.
+- By start (all blocks): star bank uniform +8.18 ± 6.42, compressed -2.14 ± 4.50; PR 52 bank uniform +8.17 ± 3.31, compressed -0.23 ± 3.95.
+- The paired SE is 2-4 rather than 0.5-1.5 because the local-energy difference between the states is heavy-tailed (occasional differences of order 10^3 uHa/e; the largest, 6400, is stable for FD steps 3e-4 to 3e-5).
+
+**Checks:**
+- Start dependence, uniform minus compressed: star +9.8 ± 16.2 over all blocks (was +82.6 ± 31.2), PR 52 +3.2 ± 9.7 (was +45.7 ± 23.9). But the star gap changes sign along the run (20-block windows +100, +61, +75, +21, -64, -60, -20, -33), and after dropping the first 80 star blocks it is -41.4 ± 11.9 while the log|psi| R-hat of that tail is 1.055. So this is a slow wandering difference between chain groups, not a settled zero.
+- Kinetic balance (eloc minus gradient estimator): full banks star -127 ± 61 (about 2 SE below zero), PR 52 +13 ± 60. On the reweighted subsets: star bank -34 (sampled state) and -20 (other state, reweighted); PR 52 bank -22 and -22.
+- No crowding: minimum nearest-neighbour distance 6.1 bohr (star), 8.4 bohr (PR 52).
+
+**Outcome:** inconclusive, status stays open. The reweighted gain is positive and consistent with the earlier +2.83 to +4.10, and the direct difference agrees within its large error, but it is below 2 SE, the start halves of the reweighted gain differ by about 1.5 SE, and the star kinetic gap is about 2 SE from zero.
+
+**Retry:** yes. Finish cross_local.py on all blocks (about 16 s per block), and extend star14_30 further to see whether the late start-gap reversal persists.
