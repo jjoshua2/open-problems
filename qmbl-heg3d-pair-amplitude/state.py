@@ -7,6 +7,7 @@
 #   psi = exp(U) (1 + P) det_up det_dn          lengths in rs, G: reciprocal vectors of the cell, g = G / |G|, r_ij = r_i - r_j
 #   U     = contact terms (slopes 1/2 and 1/4 per bohr) + sum_pairs sum_G u(|G|) cos G.r_ij / N
 #           + sum_i sum_{f <= f'} [v_ff' V_i^f . V_i^f' + a_ff' A_i^f A_i^f'],  V_i^f = sum_j sum_G g sin G.r_ij / N,  A_i^f the same with cos
+#             With a cap c this three-electron sum W enters as c N tanh(W / (c N)): in a crowd it would grow faster than the repulsion of the pairs.
 #   orbital k of electron i:  exp(i alpha - beta) (cos and sin parts),
 #     alpha = k.r_i + sum_j sum_G y (k.g) sin G.r_ij / N,   beta = sum_j sum_G s (k.g)^2 cos G.r_ij / N
 #   P     = sum_pairs sum_G t cos G.r_ij (g.d_i)(g.d_j) / N acting on the determinants (derivative with respect to alpha's position)
@@ -40,7 +41,7 @@ def half(lattice, qmax):
     return np.array(w, float), np.array([u.index((key(a)[0], tuple(key(a)[1]))) for a in w])
 
 
-def lifts(lattice, n, dmax=8):
+def lifts(lattice, n, dmax=20):
     """two unlike electrons lifted from k, l to K, L (K in the positive half, the other half gives the complex conjugate) by D = K^2 + L^2 - k^2 - l^2 <= dmax,
     in units of (2 pi)^2 / volume^(2/3); returns occupied and empty vectors, the lifts (k, l, K, L, class) and the classes, sorted by D"""
     sq = lambda a: (a * a).sum(-1); w, cn = waves(lattice, 60); w = np.array(sorted(w, key=lambda a: (sum(b * b for b in a), a))); dmax = dmax * cn**(2 / 3) * (1 + 1e-9)
@@ -146,7 +147,7 @@ def build(instance, rule=True):                                                 
         if low:                                                                                                           # three-electron terms
             cl, sl, tc, ts = c[:, :low], s[:, :low], rho.real[:, :low], rho.imag[:, :low]; C, S = (tc[spin] - cl, tc[1 - spin]), (ts[spin] - sl, ts[1 - spin])                       # sums over the like and the unlike others
             A = jnp.concatenate([2 / N * (cl * f + sl * o) @ one.T for f, o in zip(C, S)], 1); V = jnp.concatenate([ein("ig,fga->ifa", 2 / N * (sl * f - cl * o), one[:, :, None] * g[:low]) for f, o in zip(C, S)], 1)
-            U = U + ein("ifa,fh,iha->", V, v, V) + ein("if,fh,ih->", A, a, A)
+            three = ein("ifa,fh,iha->", V, v, V) + ein("if,fh,ih->", A, a, A); U = U + (three if w["cap"] is None else w["cap"] * jnp.tanh(three / w["cap"]))        # in a crowd it grows with the cube of the number of electrons: capped
         U = U + sum(contact(jnp.sqrt((nearest(r[i] - r[j], L, cn)**2).sum(1)), ty).sum() for ty, (i, j) in enumerate(pairs)); T = [table(2 / N * w["like"][:, None] * gg[:m5], c, s, I, I)[:, :, at6] for I in mine]
 
         def unlike(e0, e1):                                                                                               # sum_ij e0_i tau e1_j over unlike pairs
@@ -180,6 +181,7 @@ def build(instance, rule=True):                                                 
             gather = lambda F, sg: jnp.zeros((N,) + F.shape[1:]).at[i].add(F).at[j].add(sg * F); A.append(gather(cp @ one.T, 1)); V.append(gather((sp @ star(g)).reshape(-1, m3, 3), -1))
             F2.append((cp @ star(g2 * size)).reshape(-1, m3, 6)); F1.append(-(sp @ star(G)).reshape(-1, m3, 3))              # slopes of V_i^f and A_i^f along r_i that come from the partner j; those along r_j are opposite
         if m3:                                                                                                            # three-electron terms
+            d0, l0, dU, lU = dU, lU, jnp.zeros((N, 3)), 0.
             if len(A) == 1: v, a = v[:m3, :m3], a[:m3, :m3]
             k2 = np.array([q2[:low][st[:low] == f][0] for f in range(m3)] * len(A)); A, V = jnp.concatenate(A, 1), jnp.concatenate(V, 1); v, a = v + v.T, a + a.T; vV, aA = ein("fh,iha->ifa", v, V), A @ a
             lU = lU - 2 * ((vV * V).sum(2) @ k2).sum() - 2 * ((aA * A) @ k2).sum(); D2, D1 = [], []
@@ -188,6 +190,8 @@ def build(instance, rule=True):                                                 
                 quad = lambda f, z, k: ((f.transpose(0, 2, 1).reshape(-1, len(z)) @ z).reshape(-1, k, len(z)) * f.transpose(0, 2, 1)); lU = lU + 2 * (quad(f2, v[f, f], 6).sum((0, 2)) @ twice + quad(f1, a[f, f], 3).sum())
                 D2.append(jnp.zeros((N, m3, 6)).at[i].add(f2).at[j].add(f2)); D1.append(jnp.zeros((N, m3, 3)).at[i].add(f1).at[j].add(-f1))
             D2, D1 = jnp.concatenate(D2, 1), jnp.concatenate(D1, 1); lU = lU + quad(D2, v, 6).sum((0, 2)) @ twice + quad(D1, a, 3).sum()
+            if w["cap"] is not None: h = jnp.tanh(((vV * V).sum() + (aA * A).sum()) / 2 / w["cap"]); dU, lU = (1 - h**2) * dU, (1 - h**2) * (lU - 2 * h / w["cap"] * (dU**2).sum())
+            dU, lU = d0 + dU, l0 + lU
         return dU.reshape(-1), lU, JX, JZ, LX, LZ, T
 
     def orbitals(t, X, Z, empty):
@@ -306,7 +310,7 @@ def build(instance, rule=True):                                                 
     def apply_fn(params, x):
         q = {k: jnp.asarray(v) for k, v in params.items()}; st = stars[stars < max(q["u"].shape[1], q["y"].shape[1])]                    # numbers of every wave from those of the stars
         w = {k: jnp.concatenate([q[k], jnp.zeros((2, max(0, st[-1] + 1 - q[k].shape[1])))], 1)[:, st if k in "uy" else st[st < q[k].shape[1]]] for k in "uyst"}
-        like = q.get("like", q["t"][0]); w["like"] = like[st[st < len(like)]]; q = {k: q[k] for k in q if k in "val"}                       # like: t of like spins, when it ends earlier than that of unlike spins
+        like = q.get("like", q["t"][0]); w["like"] = like[st[st < len(like)]]; w["cap"] = N * q["cap"] if "cap" in q else None; q = {k: q[k] for k in q if k in "val"}                       # like: t of like spins, when it ends earlier than that of unlike spins
 
         def single(y): r = y.reshape(N, 3) / rs; return (psi if rule else value)(*jax.tree.map(lambda f: f + 0 * r[0, 0], (q, w)), r)          # the verifier's forward Laplacian wants every argument to depend on x
         one_by_one = isinstance(x.shape[0], int) and x.shape[0] > 1 and jax.default_backend() == "cpu"                                  # keeps a configuration in the processor cache, up to twice as fast
