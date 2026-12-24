@@ -4,6 +4,9 @@ The shared starting point for everyone working on `jjoshua2/open-problems`, peop
 
 Brought up to date on 2026-12-24 with every log written by then. Newer results are in [log/](log/), and live claims are in [claims/](claims/).
 
+
+**Certified lower bounds:** [submission-ready exact lower-bound registry](CERTIFIED_LOWER_BOUNDS.md) contains every verified certificate, including superseded versions and links to immutable proof code. Update it whenever a new lower bound passes independent checks.
+
 ## Where things stand
 
 - **508 experiments are recorded:** 159 failed, 110 helped but have been overtaken, and 239 others.
