@@ -21,7 +21,7 @@ added: 2026-12-23, Claude
 
 **Watch out for:**
 
-- **These energies are lower than our entry, and the leaderboard does not list them.** PR 135 claims -149059.4 ± 41.3 µHa per electron against a listed bar of -148800 ± 50. The backflow value here is 326 µHa lower than our entry and the three-body value 452 lower. The official data (version of 2026-12-22) has no row from this paper. So PR 135 beats the listed value but not the literature.
+- **These energies are lower than our entry, and the leaderboard does not list them.** PR 135 claims -149059.4 ± 41.3 µHa per electron against a listed bar of -148800 ± 50. The backflow value here is 326 µHa lower than our entry and the three-body value 452 lower. The official data (version of 2026-12-22) has no row from this paper. So PR 135 as first submitted beats the listed value but not the literature. A new state of ours reaches -149783.6 ± 3.2, below the three-body value and the fixed-node value (log of N-09, 2026-12-24).
 - **Convention checked by us.** Hartree-Fock for 29+29 plane waves in the square Gamma cell with the Madelung constant is -0.1002220063, and the paper prints -0.100222006. So cell, twist, units (hartree) and constant all agree.
 - Table II is twist averaged. Do not compare those numbers with Gamma entries.
 - It covers 58 electrons at Gamma only at rs 5. At rs 1, 10 and 20 we found no better published variational value than [kwon-1993](kwon-1993.md), but the gap at rs 5 suggests the bars there are weak too.

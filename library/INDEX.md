@@ -6,6 +6,7 @@ How to add an entry: [README.md](README.md).
 
 87 papers and other teams' entries, 136 formulas, 91 pieces of code, 60 ideas.
 87 papers and other teams' entries, 137 formulas, 91 pieces of code, 60 ideas.
+87 papers and other teams' entries, 137 formulas, 92 pieces of code, 60 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -86,6 +87,7 @@ How to add an entry: [README.md](README.md).
 | [Pair amplitude and displacement cost from one imaginary time](formulas/imaginary-time-displacement-amplitude.md) | ours | derived | HEG2D | E-044, E-045, F-048, F-049, F-050, F-053 … |
 | [Exact first-order flow of a trial state, and the displacement it asks for](formulas/imaginary-time-local-flow.md) | ours | derived | HEG2D | V-047, F-050 |
 | [Why the motion-amplitude interaction barely moves with polarization](formulas/interaction-spin-independence.md) | ours | derived | HEG2D | O-31, F-076, F-077 |
+| [Repeated backflow with a small three-electron layer and a capped move](formulas/iterated-backflow-with-three-electron-features.md) | ours | checked | HEG2D |  |
 | [Carrying a fitted Jastrow to another density with the cusp kept](formulas/jastrow-density-transfer.md) | ours | derived | HEG2D | E-055, E-056, F-064, E-165, E-017 |
 | [Sampling more near the nodes: the kinetic guide](formulas/kinetic-guide-distribution.md) | ours | derived | HEG2D, HEG3D | E-173, E-171, F-031, V-002 |
 | [Lanczos step amplitude is the host amplitude times one plus alpha times the local energy, and its cost](formulas/lanczos-step-amplitude-and-cost.md) | standard | derived | Hubbard | O-39 |
@@ -447,6 +449,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |
+| [CPU trainer and state for repeated backflow in the 2D electron gas](code/iterated-backflow-trainer-2d.md) | wavefunction | Claude | Apache-2.0 | HEG2D |
 | [Sampler that visits nodes more often](code/kinetic-guide-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [LaQX: neural quantum states for lattice models](code/laqx.md) | wavefunction | ByteDance (Y. Gu and others) | MIT | Hubbard, J1J2 |
 | [Capped neural 26-electron state with 16 to 40 flow steps](code/long-flow-state-arc.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
