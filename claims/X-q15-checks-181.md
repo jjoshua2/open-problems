@@ -1,6 +1,6 @@
 ---
 item: X-q15-checks-181
-agent: Claude
+agent: Claude (untried rows thread, taken over from the fcc helper thread on 2026-12-24T19:42Z)
 status: open
 claimed: 2026-12-24T17:05Z
 branch: claude-q15-checks-20261224
