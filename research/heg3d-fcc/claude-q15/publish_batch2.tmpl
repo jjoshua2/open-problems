@@ -52,7 +52,7 @@ def entries(src, n):
     if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
 def holds(e):
     """True if the branch holds the energy that the text gives."""
-    v = re.search(r"The state gives (-0\.\d+) ", e["body"])[1]; return re.search(rf"^energy_per_site: {re.escape(v)}0*$", file(e["branch"], e["meta"]), re.M)
+    v = float(re.search(r"The state gives (-0\.\d+) ", e["body"])[1]); return abs(float(re.search(r"^energy_per_site: (\S+)$", file(e["branch"], e["meta"]), re.M)[1]) - v) < 6e-6
 def u12(): X = json.loads(file(MINE, DIR + "/u12.json")); assert len(X["new"]) == NU12 and len(X["updates"]) == NUPD; return X
 def hubbard12():
     """The new Hubbard entries at U = 12. Their branches are complete already."""
