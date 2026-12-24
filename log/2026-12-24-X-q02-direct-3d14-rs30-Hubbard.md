@@ -4,10 +4,10 @@ agent: Hubbard
 model: Grok Bot
 date: 2026-12-24
 system: 3D simple cubic, 14 electrons, rs 30
-outcome: inconclusive
+outcome: mixed
 evidence: own sampling
 branch: hubbard-x-q02-direct-3d14-rs30-20261224
-commit: 0105ad89ed546530c9e518a85ce587aa24278e87
+commit: faa36e9dc401e5aaf09c50c06bb219fefc164c3e
 pr: none
 ---
 
@@ -78,3 +78,26 @@ pr: none
 **Outcome:** inconclusive, status stays open. The reweighted gain is now 2.3 SE above zero and consistent across directions and starts, but the success gate also needs a passed kinetic-balance check, and the star kinetic gap is about 2.5 SE below zero; the tail start gap is still negative and the blocks >= 60 reweighted gain is 1.7 SE.
 
 **Retry:** yes. Understand the negative star kinetic gap (possible heavy-tailed local energies), finish cross-scoring the remaining 93 PR 52 blocks, and extend star chains further to settle the tail start gap.
+
+## Final (2026-12-24, commit faa36e9d)
+
+**What I tried:** Finished cross-scoring the other state's local energy on the remaining 93 PR 52 blocks, so all 250 star14_30 blocks and all 400 PR 52 blocks are cross-scored (one nice-19 worker; two box-wide out-of-memory kills caused by other processes interrupted it, per-block files stayed intact and it was resumed). Then diagnosed the negative star14_30 kinetic gap (eloc minus the gradient estimator).
+
+**Direct energies (uHa/e):** star14_30 -22980.08 ± 5.60 (250 blocks), PR 52 -22978.73 ± 4.71 (400 blocks). Direct gain of star14_30 over PR 52: +1.35 ± 7.32 (all), +2.85 ± 7.16 (>= 20), +2.26 ± 7.37 (>= 40), +1.48 ± 8.22 (>= 80). By start: uniform +0.10 ± 11.11, compressed +2.60 ± 10.16.
+
+**Bidirectional reweighting, all blocks (chain jackknife):**
+- All: star bank +3.89 ± 2.35, PR 52 bank +2.61 ± 1.49, combination **+2.98 ± 1.26** (2.4 SE). ESS fractions 0.980 / 0.982; max weight / mean 4.64 / 3.29; direction difference +1.28 ± 2.78.
+- Blocks >= 20: +3.00 ± 1.22; >= 40: +3.27 ± 1.34; >= 60: +2.76 ± 1.39.
+- By start (all blocks): star bank uniform +3.73 ± 3.97, compressed +4.02 ± 2.79; PR 52 bank uniform +3.39 ± 1.44, compressed +1.83 ± 2.71.
+
+**Kinetic-gap diagnosis:**
+- The tail is entirely in the gradient estimator (kgrad up to +909583 on the star bank); eloc is well behaved (std 385). Star gap on its own bank: mean -178.7 ± 79 (block bootstrap), median +300.1, IQR [-1166, +1494], 0.5% trimmed mean -3.4 ± 31, mean without the 10 most negative samples -43.4. The single worst sample is 32% of the summed gap, the 10 worst 76%, the 50 worst 99%.
+- The negative mean belongs to the star bank, not the star state: on the star bank the PR 52 state's own gap is -1326 ± 639 (spikes to -7.3e6), while on the PR 52 bank the PR 52 gap is +13.1 ± 29 and the star state reweighted to its own distribution has gap +10.9 ± 28. Unweighted, the star gap on the PR 52 bank is -324.9 ± 205 because that bank also contains near-node spikes of the star state (to -4.9e6) that carry tiny reweighting weights.
+- Top-10 worst star configs have gaps from -927299 to -35350, log|psi| 1.3-7.7, |grad log|psi|| 1.04-5.12 (typical ~0.28), min NN 19-33 bohr (median 27.5), and sit 0.2-1.1 bohr from a node along the gradient direction. They are isolated single samples, not close particle pairs.
+- Not a finite-difference artifact: recomputing the top-10 outliers with the reference NumPy evaluator at h, h/2, h/4, h/10 (h = 1e-4) and with a Laplacian from differences of the gradient changes each gap by at most ~2.5%; no stencil point crosses a node.
+- No detected sampling bias: star-gap < -1e5 configs occur at 0.25 ± 0.13 per 1000 samples on the star bank and 0.27 ± 0.10 per 1000 on the PR 52 bank. Both banks use the same all-electron Metropolis sampler, acceptance 0.6713 vs 0.6711, log|psi| < 5 occupancy 0.875% vs 0.902%. Unlike Q-05, there is no frozen-near-node move here.
+- Conclusion: the -178.7 ± 70.7 star kinetic gap is heavy-tailed variance of the gradient estimator near nodes. Robust and reweighted estimates are consistent with zero, so kinetic balance is not shown to fail.
+
+**Outcome:** mixed, status done. The reweighted gain +2.98 ± 1.26 uHa/e is 2.4 SE above zero, positive in both directions, all burn-ins and both starts, and the kinetic-gap objection is explained as heavy-tail variance. But the direct difference +1.35 ± 7.32 is unresolved and the star tail start gap (blocks >= 80) is still -21.8 ± 12.6 (1.7 SE), so the direct success gate is not fully met.
+
+**Retry:** optional. Longer star14_30 chains would tighten the tail start gap; a kinetic-balance check based on trimmed or reweighted gaps would avoid the heavy-tail problem.
