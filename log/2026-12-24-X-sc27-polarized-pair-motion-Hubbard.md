@@ -7,7 +7,7 @@ system: HEG3D/sc_27_P_27_0 (27 electrons, all spins alike) at rs 1, 2, 5, 10
 outcome: unresolved
 evidence: own sampling
 branch: hubbard-x-sc27-polarized-pair-motion-20261224
-commit: 547fdcf67b0997fd801b3e904f69d4dc3370ef44
+commit: 255ab79b8a4e18209fe22bb24d95108645110b0a
 pr: none (research only)
 ---
 
@@ -24,3 +24,14 @@ pr: none (research only)
 **Worth retrying under other conditions?** Continue: collect the running energies, run rs 5 and rs 10, train rs 1 and rs 2, evaluate trained states with crowded starts, then logpsi-check and sequential v1.14.3 scores for states below listed by > 3 SE.
 
 **Does it replace anything?** No entry of ours exists on these cells.
+
+**Checkpoint 2 (2026-12-24 10:32 EST, commit 255ab79b):** 20,000-sample screens of the theory states, seed 21, own engine VMC, Ha/e:
+
+| rs | theory, 20k | listed | difference, uHa/e |
+|---|---|---|---|
+| 1 | 1.0517974(304) | 1.051771(4) | +26.4 above (0.9 SE) |
+| 2 | 0.0984949(264) | 0.09846(2) | +34.9 above (1.3 SE) |
+| 5 | -0.0664430(151) | -0.0665523(6) | +109.3 above (7.2 SE) |
+| 10 | -0.0524364(111) | -0.0526015(2) | +165.1 above (14.9 SE) |
+
+No theory state is below its listed value. rs 1 and rs 2 are within about 1 SE, so training from theory started there (3 steps, 36,000 samples); rs 5 and rs 10 are clearly above. The 200,000-sample rs 1 and rs 2 runs are still going (about 25 of ~80 CPU-min). logpsi-check of the four packaged theory states was not run: another op_verify run (sc19 theory rs 1 score) held the verifier from 09:28 on, and verifier runs go one at a time.

@@ -13,3 +13,5 @@ branch: hubbard-x-sc27-polarized-pair-motion-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry there for `sc_27_P_27_0` with second-order pair motion.
 
 **Checkpoint 2026-12-24 09:57 EST (commit 547fdcf6, claim stays open):** theory states from `derive.py sc 27 0 <rs>` with engine ranges `59 59 12 12 7 0` (nothing truncated); JAX-engine ln psi median deviation 3e-14 to 5e-14. Crowded starts at 0.3 and 0.15 L dissolve at all four rs. Theory 200k energies (seed 21) at rs 1 and rs 2 running in background; rs 5, rs 10 and training not started. No logpsi-check or verifier run yet. Log: log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md.
+
+**Checkpoint 2026-12-24 10:32 EST (commit 255ab79b, claim stays open):** theory 20k screens, Ha/e: rs 1 1.0517974(304) [listed 1.051771(4), +26 uHa/e], rs 2 0.0984949(264) [0.09846(2), +35], rs 5 -0.0664430(151) [-0.0665523(6), +109], rs 10 -0.0524364(111) [-0.0526015(2), +165]. Training from theory at rs 1 and rs 2 running; 200k rs 1 and rs 2 theory runs running. logpsi-check pending (verifier busy with another run).
