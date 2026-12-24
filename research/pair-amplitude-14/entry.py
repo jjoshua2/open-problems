@@ -10,7 +10,7 @@ E = (w * e).sum() / w.sum(); S = np.sqrt(((w * s)**2).sum()) / w.sum(); n = int(
 score = [json.load(open(f)) for f in scores]; row = lambda s: f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {'; '.join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s['gates'] if g['status'] != 'pass') or 'none'} |"
 left = "" if tested == 64 else f" We left out {64 - tested} of 64 positions, where the two differ by more than 1e-9 (at most 3e-6), because the engine interpolates psi next to a zero of a determinant."
 out = f"{root}/submissions/HEG3D/{name}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
-verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's own process with `QMBL_ISOLATE=0`, because the default isolated mode takes the derivatives another way and is much slower on our CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
+verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, default settings, CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
 open(out + "/README.md", "w").write(f"""# Pair-amplitude state on HEG3D/{name}
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies on this page are microhartree per electron, errors one standard error.
@@ -41,6 +41,7 @@ This state is meant to replace our earlier one for the same instance, PR {older[
 
 ## Checks
 
+- `state.py` has its own rule for its derivatives, which makes the kinetic energy much cheaper. `check.py` next to it compares the rule with plain automatic differentiation.
 - `op_verify.py logpsi-check` passes on {tested} configurations, against the C++ engine.{left}
 
 ## AI involvement
