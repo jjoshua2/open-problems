@@ -1,0 +1,27 @@
+system: "Iterated backflow with three-electron terms"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_58_P_29_29_5"
+energy_per_site: -0.14978358
+sigma_per_site: 0.00000323
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/ae8247b5f002d4ed8dc7e015114fd2044fb9cc85/qmbl-heg2d-iterated-backflow/square_58_P_29_29_5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/ae8247b5f002d4ed8dc7e015114fd2044fb9cc85/qmbl-heg2d-iterated-backflow/square_58_P_29_29_5/params.npz"
+  checkpoint_sha256: "1d88d57a19a4579920e40a266c99ffc62372a16517362af18fc9f234aaa8fea8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 15
+  notes: "About 6 core-hours of training and 9 for the two full measurements. Earlier attempts are not counted."
+paper: null
+date: "2026-12-23"
