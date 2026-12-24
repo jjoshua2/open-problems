@@ -27,8 +27,9 @@ Start from any state psi and its local energy E_L = (H psi)/psi. Imaginary time 
 |---|---:|---:|---:|
 | Shastry-Sutherland 16x16, J = 0.7 | -0.38177(11) | -0.38623(13) | -0.37642 |
 | Triangular 14x14, J2 = 0.125 | -0.50256(16) | -0.5110(3) | -0.510245 |
+| Triangular 20x20, J2 = 0.125 | -0.50254(8) | -0.50999(16) | -0.507056 |
 
-**Official verifier (v1.14.3), second sampler, full budget:** Shastry-Sutherland 16x16 gives **-0.386080(36)**, qualified with warnings (`runs/ss16_second.*`). The first sampler needs about 10 hours per cell on our 4 cores, half of it outside the state, so it has not been run in full.
+**Official verifier (v1.14.3), second sampler, full budget:** Shastry-Sutherland 16x16 gives **-0.386080(36)**, qualified with warnings (`runs/ss16_second.*`). Triangular 14x14 gives **-0.510427(37)**, qualified with warnings (`runs/tri14_second.*`); its tail index is 1.74, below 2, so the error bar there is not reliable. The first sampler needs about 10 hours per cell on our 4 cores, half of it outside the state, so it has not been run in full.
 
 First order against second order, on the same samples, reweighted:
 
@@ -36,6 +37,8 @@ First order against second order, on the same samples, reweighted:
 |---|---:|---:|
 | Triangular 10x10, nothing trained | -0.5093(5) | -0.5106(2) |
 | Triangular 14x14, trained host | -0.5100(2) | -0.5107(2) |
+| Triangular 20x20, nothing trained | -0.5081(2) | -0.5098(2) |
+| Triangular 20x20, trained host | -0.5084(2) | -0.5099(2) |
 | Shastry-Sutherland 16x16, trained host | -0.3856(2) | -0.3869(6) |
 
 **A check against an exact answer.** On the 6x6 Shastry-Sutherland cell the same steps give -0.3876(3), reweighted. The exact energy is -0.388578, so the state is just above it, as it must be.
