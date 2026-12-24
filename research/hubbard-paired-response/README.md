@@ -21,7 +21,7 @@ Why: at t' = -0.2 the best published states ([Chen et al.](https://arxiv.org/abs
 | pairs, tables from t' = -0.3 (thread "Test Hubbard state at other couplings"), not trained here | -0.7392(3) |
 | the same after 30 training steps (`pairtrain.py --lr 3`) | -0.7406(1) |
 | with the response, 198 coefficients, 5,120 samples in the fit | -0.7432(2) direct |
-| second fit on samples of that state (`pfeat2.py`, `prefit.py`), 326 coefficients | package `8x16_t12_-0.2`, official run in progress, -0.7436(2) after 8,192 samples |
+| second fit on samples of that state (`pfeat2.py`, `prefit.py`), 326 coefficients | package `8x16_t12_-0.2`, official verifier -0.743581(87), 32,768 samples |
 
 The 6x16 coefficients times one number gain only 0.0007(3) here, unlike in the unpaired states; a free fit gains 0.0029(4) before training and 0.0026(2) after.
 
@@ -46,3 +46,19 @@ Nine starts were compared; stripes 8 or 16 apart, stronger pairs, uniform moment
 ## Determinant states
 
 `c2p.py state.npz out.npz` turns a cbf determinant state into the paired form without pairs, with the same energies and log psi, so that `pfeat.py`, `pfitsave.py`, `pmeas.py` and `make.py` work on it for any stripe period.
+
+## Square cells, t' = 0
+
+Energies per site in own sampling; "value to beat" counts open upstream entries. First fit on samples of psi0 (`pfit3.py`, `pfitsave.py`), the next ones on samples of the full state (`pfeat2.py`, `prefit.py` with `iso=False`).
+
+| cell | value to beat | psi0 trained | first fit | later fits, sampled or expected |
+|---|---|---|---|---|
+| 12x12, 60+60, U = 6 | -0.92516 | -0.9260(2) | -0.9286(2) | -0.9291 expected |
+| 12x12, 60+60, U = 4 | -1.0751 | -1.0741(1) | -1.0763(1) | -1.0765 expected |
+| 12x12, 60+60, U = 2 | -1.2950 | -1.2937(1) | -1.2948(1) | -1.2951 expected |
+| 8x8, 28+28, U = 8 | -0.7532 | -0.7511(1) | -0.7556(2) | -0.7561 expected |
+| 8x8, 28+28, U = 4 | -1.0143 | -1.0126(1) | -1.0152(1) | -1.0156 expected |
+| 8x8, 25+25, U = 8 | -0.9159 | -0.9115(1) | -0.9150(2) | -0.9164(2) sampled, -0.9167 expected after a third fit |
+
+12x12: stripes 6 apart without pairs, tables on a straight line in U through trained states. 8x8 with 28+28: checkerboard moments with a weak d-wave field, `mkap.py ... d:0.05:0.1` (the last number is an on-site part; without it the pair amplitude of some levels is infinite).
+8x8 with 25+25: closed momentum shell, no moments.
