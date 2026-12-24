@@ -1,0 +1,52 @@
+# Code: https://github.com/jjoshua2/open-problems/tree/56e2e70f1099579bf248102158cd9c5b63e03af3  (research/fixed-node-26, qmbl-heg2d-own-energy).  NE=42 RS=30, energies in microhartree per electron.
+
+$ python measure.py data/own_energy42_30.npz 903 256 64
+8192 samples: -31966.20 +- 1.15  [478 s]
+ 16384 samples: -31967.04 +- 0.88  [1037 s]
+{"E": -31967.04, "se": 0.88, "sd": 539.5, "robust_sd": 51.1, "samples": 16384, "chains": 256, "seed": 903, "start": "stored", "form": "exact", "rhat_energy": 1.0105, "rhat_log": 1.1068, "halves": [-31966.2, -31967.9], "largest": 22217197, "acceptance": [0.36, 0.74, 0.36], "seconds": 1037, "exact_minus_gradient_form": [-3.4, 4.7], "gate": {"largest": 3.3e-05, "mean": -1.7e-05, "samples": 1024}}
+
+$ python measure.py data/own_energy42_30.npz 904 256 64 --random
+8192 samples: -31965.42 +- 1.26  [576 s]
+ 16384 samples: -31966.21 +- 0.83  [1183 s]
+{"E": -31966.21, "se": 0.83, "sd": 335.0, "robust_sd": 52.3, "samples": 16384, "chains": 256, "seed": 904, "start": "random", "form": "exact", "rhat_energy": 1.0048, "rhat_log": 1.123, "halves": [-31965.4, -31967.0], "largest": 2065424, "acceptance": [0.36, 0.74, 0.36], "seconds": 1183, "exact_minus_gradient_form": [-1.3, 5.0], "gate": {"largest": 3.3e-05, "mean": 2.7e-07, "samples": 1024}}
+
+$ op_verify.py logpsi-check --instance-file states/square_42_P_21_21_30/instance.json --state jax:state.py:build --params states/square_42_P_21_21_30/params.npz --configs cfg42_30.npz
+{
+ "n": 32,
+ "max_abs_dlog_abs": 9.094947017729282e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+$ python gates.py <verifier v1.14.3> states/square_42_P_21_21_30 data/own_energy42_30.npz 6e-5 32   (the verifier's functions on our samples)
+pass madelung xi -0.0113180933237175 (kappa 0.0116075) vs hf.mjs formula -0.0113180933237175
+pass kinetic_paths reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.45e-05); mean 0.09022546 vs 0.09022564, gap 1.78e-07 (limit 7.00e-06: 0.1 of the error bar 6.00e-05)
+pass continuity largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron (tol 1e-06)
+pass gradient largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 53.17 bohr, times 53.17 bohr (max 1000)
+pass compression B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 8 chains; largest B 5.15 (electron 26 to 14 x 0.5)
+pass antisymmetry log psi after swapping two electrons of the same spin = log psi + i pi (48 pairs)
+pass twist log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+1206 s
+
+$ python rehearse.py <verifier v1.14.3> states/square_42_P_21_21_30/instance.json data/own_energy42_30.npz 261224 16384   (the verifier's protocol and statistics, our engine)
+burn-in 2000 moves, step 1.537 bohr, 127 s
+  8192 samples: -31976.03 +- 12.00  [1406 s]
+ 16384 samples: -31971.46 +- 6.12  [2577 s]
+16384 samples: -31971.46 +- 6.12, fail
+  pass chains M = 128
+  fail rhat max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0680
+  warn ess ESS bulk 4061, tail 10537, IAT 0.97
+  pass sigma_agreement sigma max/min over (IAT, blocking, chain means) = 1.04
+  pass thermalisation Geweke z -0.97, halves z -0.75, MSER cut 4.0% (z -0.99)
+  warn tails Hill tail index 1.63 (sqrt-n 1.63, 0.1% nan); below 2: variance infinite, sigma unreliable
+  pass acceptance mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  warn modes high-log|psi| chains 0.078 at +1.28, weight 1
+
+$ python compressed.py data/own_energy42_30.npz
+log|psi| of usual positions 3107.0 +- 3.3, energy -31972
+squeezed to 0.20: log|psi| 91 (highest 149) at the start, 3106.9 +- 2.8 at the end, energy -31948, chains left behind 0 of 16
+squeezed to 0.40: log|psi| 1856 (highest 1886) at the start, 3108.0 +- 2.6 at the end, energy -31978, chains left behind 0 of 16
+squeezed to 0.60: log|psi| 2637 (highest 2658) at the start, 3107.1 +- 2.4 at the end, energy -31980, chains left behind 0 of 16
+squeezed to 0.85: log|psi| 3045 (highest 3064) at the start, 3106.8 +- 3.4 at the end, energy -31958, chains left behind 0 of 16
