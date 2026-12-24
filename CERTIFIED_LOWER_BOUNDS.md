@@ -1091,17 +1091,32 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | Hubbard/square_64_P_32_8 | -141023/250000 | -564092/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
 
 
-## BOSE-23 — eight exact finite Bose-Hubbard lower bounds (all official finite cells in this family)
+## BOSE-23 — eight exact finite Bose-Hubbard lower bounds (all official finite cells in this family) — superseded by BOSE-23R
 
 [Original weighted 2×3 local proof, positive integer witnesses, source metadata and verifier](https://github.com/jjoshua2/open-problems/tree/b7c0199f75c6076c71e00b6b3e1fa87cb0f351db/research/certified-bose-hubbard-finite), archive `b7c0199f75c6076c71e00b6b3e1fa87cb0f351db`. Unit-filled repulsive square periodic Bose–Hubbard, t=1, U n(n−1)/2, actual finite geometry. Weighted overlapping rectangle gives exactly the full physical hopping and onsite terms; a local chemical shift cancels in the fixed-total-boson sector. Positive occupation-basis test vectors give an integer row-sum PSD certificate on every checked local particle sector. An exact increasing quadratic lower bounds all higher occupations, so there is no local occupancy cutoff. Root independently replayed all 26,026 expanded integer inequalities and five tail checks using BigInt, then downloaded and replayed the pinned standalone Python checker with all eight finite geometry and metadata checks passing. Floor storage total N times per-site (not Pauli convention). All eight newly covered; no official QMBL acceptance and no claim of a globally strongest proof. Distinct total 571.
 
 | QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
 |---|---:|---:|---|---|
-| BoseHubbard/square_64_P_b64_U8.5 | -180996/100000 | -11583744/100000 | BOSE-23 | ready |
-| BoseHubbard/square_100_P_b100_U16 | -96893/100000 | -9689300/100000 | BOSE-23 | ready |
-| BoseHubbard/square_64_P_b64_U16.8 | -91759/100000 | -5872576/100000 | BOSE-23 | ready |
-| BoseHubbard/square_144_P_b144_U16.8 | -91759/100000 | -13213296/100000 | BOSE-23 | ready |
-| BoseHubbard/square_256_P_b256_U16.8 | -91759/100000 | -23490304/100000 | BOSE-23 | ready |
-| BoseHubbard/square_400_P_b400_U16.8 | -91759/100000 | -36703600/100000 | BOSE-23 | ready |
-| BoseHubbard/square_64_P_b64_U17 | -90552/100000 | -5795328/100000 | BOSE-23 | ready |
-| BoseHubbard/square_100_P_b100_U20 | -75503/100000 | -7550300/100000 | BOSE-23 | ready |
+| BoseHubbard/square_64_P_b64_U8.5 | -180996/100000 | -11583744/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_100_P_b100_U16 | -96893/100000 | -9689300/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_64_P_b64_U16.8 | -91759/100000 | -5872576/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_144_P_b144_U16.8 | -91759/100000 | -13213296/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_256_P_b256_U16.8 | -91759/100000 | -23490304/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_400_P_b400_U16.8 | -91759/100000 | -36703600/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_64_P_b64_U17 | -90552/100000 | -5795328/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_100_P_b100_U20 | -75503/100000 | -7550300/100000 | BOSE-23 | superseded; retained |
+
+## BOSE-23R — reweighted six-site Bose–Hubbard certificate (eight tighter existing bounds)
+
+[Versioned proof, integer witnesses, verifier and metadata](https://github.com/jjoshua2/open-problems/tree/25cecd0d44b939eddbc7104476d3f23fe9d7af4f/research/certified-bose-hubbard-reweighted), archive `25cecd0d44b939eddbc7104476d3f23fe9d7af4f`. The two orientations of a 2×3 patch now average rebalanced hoppings and a larger onsite weight at the two middle sites. Exact coverage of each finite torus, 30,394 positive-vector integer inequalities and five monotonic analytic tails independently replayed; no occupation cutoff. All eight existing floors improve by 0.02321–0.03332 physical t/site, same cluster size and same Hamiltonian. Older witnesses above remain available. No official acceptance, phase claim or globally-best claim. Distinct count unchanged by this batch.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -177664/100000 | -11370496/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_100_P_b100_U16 | -94163/100000 | -9416300/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_64_P_b64_U16.8 | -89111/100000 | -5703104/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_144_P_b144_U16.8 | -89111/100000 | -12831984/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_256_P_b256_U16.8 | -89111/100000 | -22812416/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_400_P_b400_U16.8 | -89111/100000 | -35644400/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_64_P_b64_U17 | -87926/100000 | -5627264/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_100_P_b100_U20 | -73182/100000 | -7318200/100000 | BOSE-23R | ready; improves BOSE-23 |
