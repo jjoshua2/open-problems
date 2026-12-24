@@ -23,3 +23,14 @@ Every multiplet has a member with S^z = 0 (or 1/2), so only that sector is check
     python3 proof.py certificates/k12_r7.json   # check
 
 Needs numpy, scipy and g++.
+
+`cells.py` lists the periodic cells of every certificate. `check_average.py` tests the averaging step in a second way: on a
+20-site ring, exact diagonalisation gives <h> = E0 / N to 13 digits.
+
+E0 is a concave function of a coupling, because H is linear in it. So between two couplings with proved floors, the straight line
+between the floors is a floor too. This covers the square J1-J2 couplings that have no certificate of their own.
+
+Earlier work to compare with: kagome -0.47519361 from a 29-site Anderson bound (arXiv:2602.12998, appendix D); square J1-J2 on
+10x10 from semidefinite programs, solver values rather than exact certificates, for example -0.510813 at J2 = 0.5
+(arXiv:2604.01555, table 12), which is higher than the 4x4 patch gives here. We found no published floor for shuriken, and
+only Anderson bounds (Sindermann, thesis, 2004) for Shastry-Sutherland.
