@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 164 formulas, 115 pieces of code, 67 ideas.
+163 papers and other teams' entries, 164 formulas, 116 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -535,6 +535,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [CPU sampler and trainer for a filter-Jastrow state of the 2D Ising model, with a compiled state for the verifier](code/ising-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | TFIsing |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |
 | [CPU trainer and state for repeated backflow in the 2D electron gas](code/iterated-backflow-trainer-2d.md) | wavefunction | Claude | Apache-2.0 | HEG2D |
+| [CPU trainer for a filter-Jastrow state with a learned phase on the open J1-J2 square lattice](code/j1j2-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | J1J2 |
 | [Sampler that visits nodes more often](code/kinetic-guide-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [LaQX: neural quantum states for lattice models](code/laqx.md) | wavefunction | ByteDance (Y. Gu and others) | MIT | Hubbard, J1J2 |
 | [Capped neural 26-electron state with 16 to 40 flow steps](code/long-flow-state-arc.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
