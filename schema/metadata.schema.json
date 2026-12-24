@@ -27,6 +27,7 @@
         "entry_point": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_./-]+(\\.py:[A-Za-z_][A-Za-z0-9_]*|\\.jl|\\.so)$", "description": "Inside the code: file.py:NAME for flax, torch, jax and python; file.jl for julia; the built lib.so for c. Null or left out for mps."},
         "build": {"type": ["string", "null"], "description": "Optional shell command run in the code checkout before measuring, e.g. the compile step of a c state."},
         "kernel": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_./-]+\\.py:[A-Za-z_][A-Za-z0-9_]*$", "description": "Optional file.py:factory for a bounded local-energy kernel (large fermion systems, flax only)."},
+        "adapter": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_-]+\\.py$", "description": "Optional: a Python file in the entry folder that QMBL copies next to the code before measuring, for code with no entry point the verifier can call; state.entry_point then names a function in it (adapter.py:build)."},
         "code_url": {"type": "string", "pattern": "^https://", "description": "Public code at a fixed commit."},
         "checkpoint_url": {"type": ["string", "null"], "pattern": "^https://", "description": "Public download of the parameter file (flax msgpack, torch state_dict, npz or msgpack pytree, or a file the julia, c or python state reads itself) or, for mps, the HDF5 file. Required for flax, torch, jax and mps."},
         "checkpoint_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of that file; required with checkpoint_url."},
