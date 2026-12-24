@@ -1,0 +1,7 @@
+108 ((6, 6), (-6, 12)) exact base translation identities, injective clusters, odd overlap cancellation PASS
+144 ((12, 0), (0, 12)) exact base translation identities, injective clusters, odd overlap cancellation PASS
+300 ((10, 10), (-10, 20)) exact base translation identities, injective clusters, odd overlap cancellation PASS
+324 ((18, 0), (0, 18)) exact base translation identities, injective clusters, odd overlap cancellation PASS
+576 ((24, 0), (0, 24)) exact base translation identities, injective clusters, odd overlap cancellation PASS
+900 ((30, 0), (0, 30)) exact base translation identities, injective clusters, odd overlap cancellation PASS
+1764 ((42, 0), (0, 42)) exact base translation identities, injective clusters, odd overlap cancellation PASS
