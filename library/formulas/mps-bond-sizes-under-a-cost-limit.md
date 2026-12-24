@@ -1,6 +1,6 @@
 ---
 title: Choosing the bond sizes of a matrix product state under a cost limit
-origin: own
+origin: ours
 source: 
 models: J1J2, tJ, Hubbard, Heisenberg, TFIsing
 status: checked
