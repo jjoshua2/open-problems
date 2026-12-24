@@ -1,16 +1,17 @@
-"""Wigner crystals in finite periodic cells: E/N = -0.895929 / rs + z / rs^1.5 + c / rs^2 Ha. Writes crystals.csv.
+"""Wigner crystals in finite periodic cells: E/N = -0.895929 / rs + z / rs^1.5 + (-0.365 + b / rs + a / N) / rs^2 Ha. Writes crystals.csv.
 
 The first two terms are exact for each cell: the static energy of the lattice and the zero-point energy of the phonons that fit into the cell. (The three modes without a
-wave vector move the whole crystal and cost nothing.) c holds the anharmonic part. Published fixed-node energies of 27 to 512 electrons give the same smooth c for both
-spin orders within about .01, or 1 uHa at rs 100. So they are near exact, and an energy far from the curve is wrong.
+wave vector move the whole crystal and cost nothing.) -0.365 is the anharmonic term of the infinite crystal (W. J. Carr et al., Phys. Rev. 124, 747 (1961)). b and a are
+fitted to the ten neural-network crystals of 54 and 128 electrons in neural_2026.csv, rs 85 to 150. With -0.365 left free the fit returns -0.362. a is another number for
+cells of the primitive shape and for the flat cell of 36 electrons, each from one crystal of the same paper. The energy hardly depends on the order of the spins: exchange is 1e-8 Ha at rs 100 (S9 there).
 
-    python3 gas3d/crystal.py      from the folder above: check of the sums, c for every published energy, and the targets
+    python3 gas3d/crystal.py      from the folder above: check of the sums, the fit, every published energy against the formula, and the targets
 """
 import csv, math, os, sys
 import numpy as np
 from scipy.special import erfc
 
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(HERE))
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.dirname(HERE), HERE]
 from groups import byid
 from heg import madelung
 
@@ -53,28 +54,30 @@ def crystal(kind, N):
     return static, np.sqrt(w2.clip(0)).sum() / 2 / N, abs(w2.sum() / N - 3 * (1 - 1 / N))
 
 
-CELLS = ('bcc', 27), ('bcc', 64), ('bcc', 216), ('bcc', 512), ('sc', 54), ('sc', 128), ('rect-3x3x2', 36)
+SIZE, B, C0, Z_INF = {'sc': 2.06, 'bcc': 5.5, 'rect-3x3x2': 1.85}, -14.5, -.365, 1.328620       # SIZE: a; Z_INF: zero-point energy of the infinite bcc crystal
+bulk_energy = lambda rs: -.895929 / rs + Z_INF / rs ** 1.5 + (C0 + B / rs) / rs ** 2
+CELLS = ('bcc', 27), ('bcc', 64), ('bcc', 216), ('bcc', 512), ('sc', 16), ('sc', 54), ('sc', 128), ('rect-3x3x2', 36)
 if __name__ == '__main__':
+    from neural import states
     Z = {}
     for cell in CELLS:
         Z[cell] = crystal(*cell); print('%-10s %3d  static %.7f  zero point %.6f  sum rule off by %.0e' % (*cell, *Z[cell]))
-    out, curve = [], {}
+    rest = lambda cell, rs, e: (e - Z[cell][0] / rs - Z[cell][1] / rs ** 1.5) * rs ** 2                                # what is left of an energy in units of 1/rs^2
+    new = [((c.split('_')[0], int(c.split('_')[1])), rs, v) for (c, rs, phase), v in states().items() if phase == 'crystal']; big = [q for q in new if q[0] in (('sc', 54), ('sc', 128))]
+    rs = np.array([q[1] for q in big]); n = np.array([q[0][1] for q in big]); y = np.array([rest(*q[:2], q[2][1]) for q in big]); one = np.ones(len(y))
+    for name, A, t in (('free constant', np.c_[one, 1 / rs, 1 / n], y), ('constant %.3f' % C0, np.c_[1 / rs, 1 / n], y - C0)):
+        p = np.linalg.lstsq(A, t, rcond=None)[0]; print('%-16s %s   typical miss %.4f' % (name, ' '.join('%.3f' % v for v in p), ((t - A @ p) ** 2).sum() ** .5 / (len(y) - len(p)) ** .5))
+    formula = lambda cell, r: Z[cell][0] / r + Z[cell][1] / r ** 1.5 + (C0 + B / r + SIZE[cell[0]] / cell[1]) / r ** 2
+    for cell, r, v in new: print('%-10s %3d  rs %-3g  neural state %.2f, exact about %.2f, formula %.2f uHa' % (*cell, r, 1e6 * v[0], 1e6 * v[1], 1e6 * formula(cell, r)))
+    out = []
     for i in sorted(byid):
         if not i.startswith('HEG3D'): continue
-        a = i.split('/')[1].split('_'); cell, rs, alike = (a[0], int(a[1])), float(a[-1]), int(a[-2]) == 0
-        if cell not in Z or rs < 80: continue
-        harmonic = Z[cell][0] / rs + Z[cell][1] / rs ** 1.5; c = lambda r: (r['E'] / cell[1] - harmonic) * rs ** 2
-        for r in sorted(byid[i], key=c):
-            if r['method'] in ('VMC', 'FN-DMC'): print('%-32s %-6s %-8s %.7f  c %.3f  %s' % (i[6:], r['method'], r['ansatz'], r['E'] / cell[1], c(r), str(r['detail'])[:44]))
-        if cell in (('bcc', 64), ('bcc', 216), ('bcc', 512)):
-            e = min(r['E'] for r in byid[i] if r['method'] == 'FN-DMC') / cell[1]; curve[cell[1], alike, rs] = (e - harmonic) * rs ** 2
-            # fixed nodes cost about 1 to 2 uHa with all spins alike. Neural states of 36 and 54 electrons with two spins lie about 3 lower than fixed nodes would
-            out.append((i, e - (1.5e-6 if alike else 3e-6), 1.5e-6 if alike else 3e-6, 'published fixed-node energy less the usual error of its nodes'))
-    # 128 electrons: c between those of 64 and 216, both with two spins
-    for rs, c0, s in ((110, np.interp(110, (100, 125), [np.interp(1 / 128, (1 / 216, 1 / 64), (curve[216, False, r], curve[64, False, r])) for r in (100, 125)]), .03), (200, -.40, .06)):
-        e = Z['sc', 128][0] / rs + Z['sc', 128][1] / rs ** 1.5 + c0 / rs ** 2
-        out.append(('HEG3D/sc_128_P_64_64_%g' % rs, e - 1e-6, s / rs ** 2, 'phonon formula; the listed energy is lower than any state can reach'))
+        a = i.split('/')[1].split('_'); cell, r = (a[0], int(a[1])), float(a[-1])
+        if cell not in Z or cell[1] < 30 or r < 80: continue
+        for q in sorted(byid[i], key=lambda q: q['E'])[:3]: print('%-28s %-6s %-8s %10.2f   above the formula by %6.2f uHa' % (i[6:], q['method'], q['ansatz'], 1e6 * q['E'] / cell[1], 1e6 * (q['E'] / cell[1] - formula(cell, r))))
+        if cell[0] == 'bcc' or cell == ('sc', 128): out.append((i, formula(cell, r), .008 / r ** 2, 'phonons and anharmonic term' + ('; the listed energy is lower than any state can reach' if cell[0] == 'sc' else '')))
+    # at rs 100, 54 electrons are still liquid and 36 are not
+    out.append(('HEG3D/rect-3x3x2_36_P_18_18_100', formula(('rect-3x3x2', 36), 100.), 1e-6, 'phonons and anharmonic term; the listed states are liquids'))
     with open(HERE + '/crystals.csv', 'w', newline='') as f:
         w = csv.writer(f, lineterminator='\n'); w.writerow(('instance_id', 'energy', 'sigma', 'note'))
-        for i, e, s, note in out: w.writerow((i, '%.7f' % e, '%.1e' % s, note))
-    print(*open(HERE + '/crystals.csv').read().split('\n')[-6:], sep='\n')
+        for i, e, s, note in out: w.writerow((i, '%.8f' % e, '%.1e' % s, note))

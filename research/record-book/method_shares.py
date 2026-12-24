@@ -24,6 +24,8 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')
 import numpy as np
 from scipy.optimize import minimize
 
+from gas3d.cell_rpa import split
+from gas3d.neural import states
 from groups import INF, byid
 from heg import lowest
 from heg_table import bulk
@@ -34,12 +36,20 @@ LARGE = {'Hubbard': 100, 'J1J2': 100, 'HEG3D': 14}            # size from which 
 DIGITS = {'Hubbard': 6, 'J1J2': 6, 'HEG3D': 8}
 FIXED_NODE = {'FN-GFMC', 'LR-DMC', 'FN-DMC', 'GFMC'}          # upper bounds too
 SKIP = {'ED', 'VQE', 'HF', 'UHF', 'GHF'}
-ROUGH = 'constrained path', 'two guide states'                 # known energies on which the fit can improve
+ROUGH = 'constrained path', 'rough'                            # known energies on which the fit can improve
 read = lambda name: list(csv.DictReader(open(name)))
 MEANFIELD = {r['instance_id']: float(r['mean_field']) for r in read('uhf.csv')}
 TARGET = {r['instance_id']: r for r in read('data/targets.csv') if r['rule'] != 'method shares'}
-GAS = {r['instance_id']: (float(r['energy']), float(r['sigma']), 'near-exact' if not r['source'].startswith('two guide') else 'two guide states') for r in read('gas3d/exact.csv')}
-CRYSTALS = {r['instance_id'] for r in read('gas3d/crystals.csv')}     # these have targets of their own
+GAS = {r['instance_id']: (float(r['energy']), float(r['sigma']), 'rough' if r['source'].startswith('rough') else 'near-exact') for r in read('gas3d/exact.csv')}
+CRYSTALS = {r['instance_id'] for r in read('gas3d/crystals.csv') if '/rect' not in r['instance_id']}     # these have targets of their own
+# neural-network liquids of a paper that QMBL doesn't list yet (gas3d/neural.py). Cells that QMBL doesn't have either (EXTRA) steady the curves but stay out of the tables
+byid, EXTRA = dict(byid), set()
+for (cell, rs, phase), (e, x, s) in states().items():
+    (kind, n, _, up, down), i = cell.split('_'), 'HEG3D/%s_%g' % (cell, rs)
+    if phase != 'fluid' or kind == 'fcc': continue
+    if i not in byid: EXTRA.add(i)
+    byid[i] = byid.get(i, []) + [dict(flag='', method='VMC', bt='variational', ansatz='neural pfaffian', ref='arXiv:2612.26837', var=None, E=e * int(n), params=dict(rs=rs, N_up=int(up), N_dn=int(down)))]
+    GAS.setdefault(i, (x, s, 'near-exact'))
 OWN = [(r['instance_id'], r['recipe'], float(r['energy'])) for r in read('own_states.csv')]
 OWN += [(r['instance_id'], 'conditioned backflow', float(r['our_energy'])) for r in read('data/progress.csv')
         if r['our_energy'] and r['family'] == 'Hubbard' and r['instance_id'] not in {o[0] for o in OWN}]
@@ -148,20 +158,31 @@ def parts(m, c, m2, c2):
 
 
 def tied(cells):
-    """precision matrix and shift that hold exact energies together.
+    """precision matrices and shifts that hold exact energies together.
     Periodic lattice cells with the same couplings and holes: X - s C = e - a / w^3 + rest. e is free, w is the width of the cell, a is normal, and s takes out the
     shell effects at weak coupling. The numbers are the most likely ones for all energies.
     Gas cells with the same electrons: (C - X) / (correlation energy of the infinite gas) = a straight line in ln rs + a smooth curve of size .1 that bends over 2.7 in ln rs.
-    These two numbers are the most likely ones for the exact energies of 7 and 14 electrons from rs .1 to 100"""
+    These two numbers are the most likely ones for the exact energies of 7 and 14 electrons from rs .1 to 100.
+    Balanced gas cubes of 38 electrons and more at the same density: X = Hartree-Fock + random-phase energy, both worked out in the cell, + b x shell term + c / N + e, e free
+    (gas3d/cell_rpa.py). b comes from the effective masses of README.md, c from the exact energies of 14, 38 and 54 electrons"""
     P, shift, group, gas = np.zeros((len(cells),) * 2), np.zeros(len(cells)), {}, {}
+    Q, move, cubes = np.zeros_like(P), np.zeros_like(shift), {}
     for k, i in enumerate(cells):
-        if family(i) == 'HEG3D': gas.setdefault(i.rsplit('_', 1)[0], []).append(k)
+        if family(i) == 'HEG3D':
+            gas.setdefault(i.rsplit('_', 1)[0], []).append(k)
+            if '/sc' in i and sites(i) >= 38 and not place(i)[1][1]: cubes.setdefault(par(i)['rs'], []).append(k)
         elif i.split('/')[1].split('_')[2] in ('P', 'PA'): group.setdefault(couplings(i), []).append(k)
     for g in gas.values():
         if len(g) < 3: continue
         rs = np.array([par(cells[k])['rs'] for k in g]); x = np.log(rs); H = np.vander(x, 2); a = -np.array([bulk(3, r, .5 * place(cells[g[0]])[1][1])[2] for r in rs])
         Vi = np.linalg.inv(.1 ** 2 * np.exp(-.5 * (np.subtract.outer(x, x) / 2.7) ** 2) + 1e-8 * np.eye(len(g)))
         P[np.ix_(g, g)] = (Vi - Vi @ H @ np.linalg.inv(H.T @ Vi @ H) @ H.T @ Vi) / np.outer(a, a); shift[g] = [-uncorrelated(cells[k]) for k in g]
+    for rs, g in cubes.items():
+        if len(g) < 2: continue
+        n = np.array([sites(cells[k]) for k in g]); f, shell = np.array([[v[0] for v in split(m // 2, m // 2, (rs,))] for m in n]).T; ec = -bulk(3, rs, 0)[2]
+        b, c = np.interp(math.log(rs), np.log((1, 5, 10, 30, 100)), (.03, .11, .2, .5, 1.)), -.16 * ec * max(0, 1 - math.log10(rs) / 2)
+        V = np.outer(shell, shell) * (.05 + .1 * b) ** 2 + (.05 * ec) ** 2 * np.outer(1 / n, 1 / n) + (.0015 * ec) ** 2 * np.eye(len(g))
+        Vi = np.linalg.inv(V); one = Vi.sum(0); Q[np.ix_(g, g)] = Vi - np.outer(one, one) / one.sum(); move[g] = -f - b * shell - c / n
     for g in group.values():
         if len(g) < 2: continue
         n = np.array([sites(cells[k]) for k in g]); v = np.array([min(width(cells[k]), m ** .5) for k, m in zip(g, n)]) ** -3.; u = par(cells[g[0]]).get('U')
@@ -173,7 +194,7 @@ def tied(cells):
         V = spread ** 2 * (same(bc, bc) + .25 * np.eye(len(g))) * np.outer(v, v) + np.diag((.15 / n) ** 2 * bool(doped) + 1e-10)
         Vi = np.linalg.inv(V); one = Vi.sum(0)
         P[np.ix_(g, g)] = Vi - np.outer(one, one) / one.sum(); shift[g] = mean * v - s * np.array([uncorrelated(cells[k]) for k in g])
-    return P, shift
+    return [(P, shift), (Q, move)] if cubes else [(P, shift)]
 
 
 class Shares:
@@ -194,7 +215,7 @@ class Shares:
         self.known = np.array([r is not None for r in ref])
         self.x0 = np.array([r[0] if r else 0. for r in ref]); self.sx = np.array([max(r[1], 2e-5 * abs(r[0]) if family(i) != 'HEG3D' else 1e-4 * (c - r[0])) if r else 1. for r, i, c in zip(ref, self.cells, self.C)])
         self.K = parts(self.m, self.c, self.m, self.c); s = np.ix_(self.q, self.q); self.Kv = [self.K[0][s], self.K[3][s]]
-        self.P, self.shift = tied(self.cells)
+        self.ties = tied(self.cells); self.P = sum(P for P, _ in self.ties)
         self.n = len(rows); self.trust = np.ones(self.n + len(self.q)); self.spread = np.array(self.START if spread is None else spread, float)
         # ln of the distance of X below the best state
         self.u = np.log(np.where(self.known, np.maximum(self.best - self.x0, .5 * self.sx), .01 * (self.C - self.best))) if start is None else start.copy()
@@ -221,9 +242,9 @@ class Shares:
 
         def f(u):
             d, X, up, full, y = self.data(u); Ay = A @ y; e = d[self.k]
-            slope = np.concatenate([e / up - e / full, (e / up)[self.q]]); z = np.where(self.known, (X - self.x0) / self.sx, 0); t = X + self.shift; Pt = self.P @ t
-            return (.5 * y @ Ay + np.log(up).sum() - u.sum() + .5 * (z * z).sum() + .5 * t @ Pt,
-                    np.bincount(kk, slope * Ay, n) + np.bincount(self.k, e / up, n) - 1 - z * d / self.sx - Pt * d)
+            slope = np.concatenate([e / up - e / full, (e / up)[self.q]]); z = np.where(self.known, (X - self.x0) / self.sx, 0); T = [(X + shift, P @ (X + shift)) for P, shift in self.ties]
+            return (.5 * y @ Ay + np.log(up).sum() - u.sum() + .5 * (z * z).sum() + .5 * sum(t @ Pt for t, Pt in T),
+                    np.bincount(kk, slope * Ay, n) + np.bincount(self.k, e / up, n) - 1 - z * d / self.sx - sum(Pt for _, Pt in T) * d)
         r = minimize(f, self.u, jac=True, method='L-BFGS-B', bounds=[(-16, 0)] * n, options=dict(maxiter=400, maxcor=30, ftol=1e-11, gtol=1e-5))
         return r.x, r.fun
 
@@ -343,6 +364,7 @@ def main():
             name, len(fit.cells), fit.known.sum(), fit.n, len(fit.q), 100 * math.exp(fit.mu[0]), math.exp(fit.mu[1])) + ', '.join('%s %.2f' % v for v in zip(fit.NAMES, fit.spread)))
         for i, d, s in zip(fit.cells, *fit.difficulty(fit.cells)):
             k = fit.at[i]
+            if i in EXTRA: continue
             hard.append([i, '%.2f' % math.exp(d), '%.2f' % math.exp(s), len(energies(i)), 'yes' if fit.known[k] else 'no'])
             if not fit.known[k] or reference(i)[2] in ROUGH:
                 out.append([i, *('%.*f' % (DIGITS[name], v / u) for v in (fit.best[k], fit.X[k], fit.error(k))),

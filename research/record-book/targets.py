@@ -1,6 +1,6 @@
 """One target table for every open problem we can say something about.
 target = energy per particle (same units as progress.csv: S.S per site for spin models) that the exact ground state should reach or pass, and the rule behind it.
-Rules, most trusted first: exact (solved by us) and converged tensor network; near-exact reference (record book, or coupled cluster in gas3d); lattice vibrations
+Rules, most trusted first: exact (solved by us) and converged tensor network; near-exact reference (record book, coupled cluster or neural states in gas3d); lattice vibrations
 (3D crystals); exact dense limit; fixed-node value moved to Gamma, or 2D fixed-node energies and the size formula through them; curvature in a coupling (rigorous);
 shares of the correlation energy that each method misses (Hubbard, J1-J2, 3D gas); size law."""
 import sys,csv,pickle,re,collections
@@ -9,8 +9,8 @@ P={r['instance_id']:r for r in csv.DictReader(open('data/progress.csv'))}
 f=lambda x: float(x) if x not in('',None) else None
 SPIN=('J1J2','Heisenberg','ShastrySutherland')
 fam=lambda i:i.split('/')[0]
-OTHERS={}                           # energies that other groups state in their entries, not measured by QMBL yet
-for r in csv.DictReader(open('others.csv')): OTHERS.setdefault(r['instance_id'],[]).append((float(r['energy']),'entry %s by %s'%(r['entry'],r['by'])))
+OTHERS={}                           # energies of entries by other groups that QMBL has not measured yet, and of papers that it doesn't list yet
+for r in csv.DictReader(open('others.csv')): OTHERS.setdefault(r['instance_id'],[]).append((float(r['energy']),'entry %s by %s'%(r['entry'],r['by']) if r['entry'] else r['by']))
 best={}; k4={}
 for i,r in P.items():
     l,o=f(r['listed_energy']),f(r['our_energy']); c=[(e,s) for e,s in((l,'listed'),(o,'ours'),*OTHERS.get(i,())) if e is not None]
@@ -47,7 +47,7 @@ import dense_2d,gas2d
 for i,e,s,note in dense_2d.rows(): add(i,'dense limit',e,s,note)
 for i,(e,s,note) in gas2d.targets().items(): add(i,'fixed-node level',e,s,note)
 for r in csv.DictReader(open('data/fcc_gamma_targets.csv')):
-    add(r['instance_id'],'moved to Gamma',float(r['gamma_target_uHa_per_e'])*1e-6,float(r['target_sigma'])*1e-6,'listed fixed-node value with the shell shift put back')
+    add(r['instance_id'],'moved to Gamma',float(r['exact_uHa_per_e'])*1e-6,float(r['exact_sigma'])*1e-6,'listed fixed-node value with the shell shift put back, less what its zeros cost')
 import open_square as Q
 m=Q.L>=10; cc,CC,_=Q.fit(Q.L[m],Q.e[m],Q.s[m],4)
 for i in P:
@@ -93,14 +93,14 @@ for l in open('data/audit2.txt'):
 for name,rule in (('exact',None),('crystals','lattice vibrations')):
     for r in csv.DictReader(open('gas3d/%s.csv'%name)):
         i,e,s=r['instance_id'],float(r['energy']),float(r.get('sigma') or 0); note=r.get('source') or r['note']
-        if i not in best or note.startswith('two guide'): T.pop(i,None); continue        # the joint fit takes those in and does better
+        if i not in best or note.startswith('rough'): T.pop(i,None); continue        # the joint fit takes those in and does better
         T.pop(i,None); add(i,rule or ('exact' if note.startswith(('full','simulation')) else 'near-exact reference'),min(e,best[i][0]) if e-best[i][0]<2*s else e,s,note)
 for i in ('Heisenberg/pyrochlore-3x3x3_108_P','Heisenberg/pyrochlore-4x4x4_256_P'): add(i,'size law',-.4925,5e-4,'published extrapolated values at 128, 432 and 1024 sites, -0.4928 to -0.4921')
 add('ShastrySutherland/square_256_P_J0.7_Jd1','size law',-0.383182,0,'6x6 exact and 12x12')
 SHARE={r['instance_id']:r for r in csv.DictReader(open('method_shares.csv'))}
 for i,r in SHARE.items():
     one=r['kinds_of_state']=='1'
-    if i in P and not any(t[1] in ('exact','lattice vibrations') or t[0]==5 and fam(i)=='HEG3D' for t in T[i]): add(i,'method shares',float(r['target']),float(r['sigma']),'joint fit of what %s published states miss%s'%(r['methods'],', only one kind of state tried, so the room may be larger' if one else ''))
+    if i in P and not any(t[1] in ('exact','lattice vibrations') for t in T[i]): add(i,'method shares',float(r['target']),float(r['sigma']),'joint fit of what %s published states miss%s'%(r['methods'],', only one kind of state tried, so the room may be larger' if one else ''))
 from heg_table import bulk
 import method_shares
 def ecorr(i):
@@ -112,7 +112,7 @@ def ecorr(i):
 out=[]
 for i in T:
     b,src=best[i]; t=min(T[i]); 
-    r=sorted((x for x in T[i] if (x[1]=='curvature' or (x[1],t[1])==('size law','method shares')) and x[2]<t[2]),key=lambda x:x[2])
+    r=sorted((x for x in T[i] if (x[1]=='curvature' or (x[1],t[1])==('size law','method shares') and fam(i)!='HEG3D') and x[2]<t[2]),key=lambda x:x[2])
     if r: t=r[0]
     room=b-t[2]; out.append((i,P[i]['stage'],b,src,t[2],t[3],room,100*room/abs(b),t[1],t[4],'; '.join('%s %.6g'%(x[1],x[2]) for x in sorted(T[i]) if x is not t)))
 out.sort(key=lambda r:-r[7])

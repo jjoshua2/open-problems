@@ -4,12 +4,16 @@
 in up to 2301 plane waves; the small rest, exact minus CCD, follows the perturbative triples (T).
 Dense gas, 14 to 54 electrons: exact = CCD + beta (T) in the full basis (ccdt.cpp). beta tends to 1 at high density. 1/beta - 1 = c rs^p with c = .080, p = .84 for 7
 electrons and c = .195, p = .87 for 14 (fitted to published transcorrelated FCIQMC energies at rs .5, 1, 2 and 5). Other sizes take the value of the same polarization
-with a wide error. Dilute gas: walk.cpp, a simulation without fixed nodes; its results are in runs/walk.csv.
+with a wide error. Dilute gas: walk.cpp, a simulation without fixed nodes. runs/walk.csv holds its runs, each with the error of its time step. That error goes as the step
+squared and is the same per electron in every cell of one density, so all runs at a density are extrapolated together. Large dilute cells: neural.py, published neural-network
+states and their variance. Energies marked "rough" only steady the joint fit of method_shares.py, which does better there.
 
     python3 gas3d/limits.py
 """
 import collections, csv, os, re
 import numpy as np
+
+from neural import states
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 C = collections.defaultdict(dict)                             # (N_up, N_dn, rs) -> plane waves -> HF, CCD, (T)
@@ -66,6 +70,17 @@ def dense(cell):
     return hf(cell) + ccd + b * t, .08 * abs(t) + (3e-5 if dn else 1e-5)
 
 
+def walked():
+    """energies of the simulation at zero time step: E(cell, step) = E(cell) + c(rs) step^2"""
+    runs = [(r['instance_id'], float(r['step']), float(r['energy']), float(r['sigma'])) for r in csv.DictReader(open(HERE + '/runs/walk.csv'))]; out = {}
+    for rs in sorted({r[0].split('_')[-1] for r in runs}, key=float):
+        here = [r for r in runs if r[0].split('_')[-1] == rs]; cells = sorted({r[0] for r in here}); s = np.array([r[3] for r in here]); top = max(r[1] for r in here)
+        X = np.array([[r[0] == c for c in cells] + [(r[1] / top) ** 2] for r in here], float) / s[:, None]; V = np.linalg.inv(X.T @ X); x = V @ X.T @ (np.array([r[2] for r in here]) / s)
+        out |= {c: (x[k], V[k, k] ** .5) for k, c in enumerate(cells)}
+        print('rs %s: a step of %.4f lowers the energy by %.1f(%.1f) uHa' % (rs, top, -1e6 * x[-1], 1e6 * V[-1, -1] ** .5))
+    return out
+
+
 if __name__ == '__main__':
     out = []
     name = lambda up, dn, rs: 'HEG3D/sc_%d_P_%d_%d_%g' % (up + dn, up, dn, rs)
@@ -75,13 +90,10 @@ if __name__ == '__main__':
         if cell[0] == 7 and not cell[1] or not cell[1] and cell[2] > 2 or cell[0] == 19 and cell[1] and cell[2] > 2: continue
         out.append((name(*cell), *dense(cell), 'coupled cluster, triples scaled'))
     # 54 electrons: two guide states, variational and fixed-node energies (cross.py), with three times the statistical error
-    out += [(name(27, 27, rs), e, s, 'two guide states') for rs, e, s in ((5., -.079136, 5e-5), (10., -.054507, 2.5e-5), (20., -.032101, 1.5e-5))]
-    if os.path.exists(HERE + '/runs/walk.csv'):               # inverse-variance mean where two methods meet
-        for r in csv.DictReader(open(HERE + '/runs/walk.csv')):
-            e, s = float(r['energy']), float(r['sigma']); old = [o for o in out if o[0] == r['instance_id']]; note = 'simulation without fixed nodes'
-            if old:
-                out.remove(old[0]); a, b = old[0][2] ** -2, s ** -2; note = old[0][3] + '; ' + note; e, s = (a * old[0][1] + b * e) / (a + b), (a + b) ** -.5
-            out.append((r['instance_id'], e, s, note))
+    out += [(name(27, 27, rs), e, s, 'rough: two guide states') for rs, e, s in ((5., -.079136, 5e-5), (10., -.054507, 2.5e-5), (20., -.032101, 1.5e-5))]
+    for cell, rs in ('sc_54_P_27_27', 100), ('fcc_130_P_65_65', 30), ('fcc_130_P_65_65', 100), ('fcc_226_P_113_113', 100), ('rect-3x3x2_36_P_18_18', 87):
+        out.append(('HEG3D/%s_%d' % (cell, rs), *states()[cell, rs, 'fluid'][1:], 'neural states and their variance (arXiv:2612.26837)'))
+    out += [(i, e, s, ('rough: ' if s > 5e-6 else '') + 'simulation without fixed nodes') for i, (e, s) in walked().items()]
     key = lambda o: (int(o[0].split('_')[1]), float(o[0].split('_')[-1]))
     with open(HERE + '/exact.csv', 'w', newline='') as f:
         w = csv.writer(f, lineterminator='\n'); w.writerow(('instance_id', 'energy', 'sigma', 'source'))
