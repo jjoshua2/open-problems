@@ -342,7 +342,7 @@ if __name__ == '__main__':
         if tr == 0:
             a.shrink = min(1, a.shrink * 1.3)
             lam = max(a.lam, lam * 0.8)
-        prev = d / sc
+        prev = np.where(curv > 0, 0, d / sc)  # no momentum for the lifts, whose steps are full size already
         p = q
         v = flat(p, keys)
         avg = a.ema * avg + (1 - a.ema) * v

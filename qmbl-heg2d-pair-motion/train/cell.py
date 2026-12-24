@@ -44,7 +44,7 @@ cfg = '{"layers":3,"K":10,"npw":6,"rs":%s,"nup":%d,"ndn":%d}' % (rs, a.nup, a.n 
 step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1')
 walk = 2.2 * (26 / a.n) ** 0.89
 burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
-sr = '--useavg 0 --nw 2048 --floor .2 --tmax 1e9 --dtau .7 --decay 30 --mu 0 --lam 2e-2 --lam0 .1 --clip .2'.split()
+sr = '--useavg 0 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()
 pair = [] if a.pair == 'none' else ['--pair', a.pair]
 s = np.load(F('start.npz'))
 if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
