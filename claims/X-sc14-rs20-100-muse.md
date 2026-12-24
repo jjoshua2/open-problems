@@ -2,7 +2,7 @@
 item: X-sc14-rs20-100-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T07:44Z
 branch: submit-heg3d-sc14-rs{15,20,100}-muse-20261224 (one upstream PR per cell)
 ---
@@ -35,3 +35,12 @@ usable number); `failed` = resolved negative.
 **If this retries something in FAILED.md or OVERTAKEN.md:** No direct
 retry; F-107 says interpolate coefficients linearly in radius rather
 than power-scale, which this follows, plus SR refit at target.
+
+
+**Outcome (2026-12-24):** rs20 helped — PR #251, -32490.7 +- 11.4
+microhartree/electron (four fresh seeds), 35.4 below listed (~3.1
+seed-sigma), CI validate/comment/dispatch success. rs100 inconclusive —
+best state -7728.6 +- 1.6 (two seeds), 1.7 above listed, inside error
+bars, no PR. rs15 failed — best state -40588.0 +- 68.4 (two seeds),
+274 above listed, no PR. Detail:
+log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md.

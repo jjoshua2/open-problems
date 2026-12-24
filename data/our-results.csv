@@ -198,10 +198,10 @@ HEG3D/sc_14_P_7_7_0.5,started,,,,,claims/X-ring-shares-dense-3d.md
 HEG3D/sc_14_P_7_7_0.8,not submitted,1.069364,8.7e-05,short run,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
 HEG3D/sc_14_P_7_7_0.9,not submitted,0.773656,1.4e-05,sampling,,claims/X-ring-shares-dense-3d.md
 HEG3D/sc_14_P_7_7_1,not submitted,0.568629,1.4e-05,sampling,,claims/X-ring-shares-dense-3d.md
-HEG3D/sc_14_P_7_7_100,started,,,,,claims/X-sc14-rs20-100-muse.md
-HEG3D/sc_14_P_7_7_15,started,,,,,claims/X-sc14-rs20-100-muse.md
+HEG3D/sc_14_P_7_7_100,not submitted,-0.007728553,1.591e-06,sampling,,log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md
+HEG3D/sc_14_P_7_7_15,not submitted,-0.040587992,6.842e-05,sampling,,log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md
 HEG3D/sc_14_P_7_7_2,started,,,,,claims/X-ring-shares-dense-3d.md
-HEG3D/sc_14_P_7_7_20,started,,,,,claims/X-sc14-rs20-100-muse.md
+HEG3D/sc_14_P_7_7_20,entered,-0.032490732,1.144e-05,sampling,251,log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md
 HEG3D/sc_14_P_7_7_3,entered,-0.07404055,1.456e-05,sampling,237,entry text of #237
 HEG3D/sc_14_P_7_7_30,entered,-0.02297627,1.28e-06,passed,52,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG3D/sc_14_P_7_7_4,entered,-0.08260266,1.034e-05,sampling,238,entry text of #238
