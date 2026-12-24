@@ -13,3 +13,5 @@ branch: claude/project-thread-mm040m
 **What would count as success, and as failure:** (1) the paired state lower by more than 3 standard errors after equal training, and d-wave correlation at 5 or more rows above 3 standard errors. (2) An energy more than 3 standard errors below -0.76179 (U = 10) or -0.66690 (U = 15) from fresh chains; failure is staying above after training.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. It follows the suggestion in log/2026-12-24-X-hubbard-12x12-sixth-holes-CLAUDE.md.
+
+**Update 2026-12-24, 05:20 UTC:** added a third test on the 12x12 cells: the local-energy factor of X-lattice-energy-factor on the Hubbard state (`factor.py` on the branch). Reweighted from 512 samples of the unpaired U = 10 stripe state it gains 0.0022(5) per site and gives -0.7628(3), below the listed -0.76179. Direct sampling is next. The unpaired state itself was far from converged (now about -0.761 with `--lr 4`), so both 12x12 cells are being trained further here.
