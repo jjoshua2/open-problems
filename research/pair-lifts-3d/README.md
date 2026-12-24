@@ -19,8 +19,8 @@ An up electron goes from an occupied wave a to an empty wave A, a down electron 
 | rs 7 | -68903.2 ± 5 (240) | -69037.7 ± 4.1 | -69041.6 ± 1.6 |
 | rs 8 | -63783.0 ± 5 (241) | -63895.3 ± 4.5 | -63901.7 ± 1.3 |
 | rs 9 | -59203.9 ± 3.9 (242) | -59309.7 ± 3.0 | -59310.8 ± 1.2 |
-| 54 electrons, rs 3 | -74961 (no PR) | -75098.0 ± 9.7 | |
-| rs 4 | -82278 (no PR) | -82369.7 ± 4.9 | |
+| 54 electrons, rs 3 | -74961 (no PR) | -75087.2 ± 5.8 | |
+| rs 4 | -82278 (no PR) | -82366.0 ± 3.9 | |
 | rs 7.5 | -65445.7 ± 4.6 (no PR) | -65490.8 ± 2.5 | |
 | rs 15 | -40351.1 ± 2.1 (no PR) | -40364.5 ± 1.1 | |
 
@@ -28,7 +28,7 @@ The fuller state comes from `../gas-pair-amplitude` (branch claude/project-threa
 moving together and lifts. At rs 9 both states give the same energy, at rs 4 the fuller one is 33 lower.
 
 At 54 electrons our targets for the exact energy (thread "Discover formulas across all records", a fit, not a bound) are -75156, -82451, -65561 and -40422 at rs 3, 4, 7.5 and 15. The lifts
-state is still 60, 81, 70 and 58 above them.
+state is still 69, 85, 70 and 58 above them.
 
 ## What we learned
 
