@@ -15,6 +15,7 @@
 # Like and unlike spins have their own numbers everywhere.  In the random-phase theory of the gas, u, y, s and t are the first terms of the
 # exact pair amplitude in powers of the two particle-hole energies: constant, d + d', d^2 + d'^2 and d d'.
 import itertools
+import math
 import numpy as np
 import jax
 import jax.numpy as jnp
@@ -49,6 +50,18 @@ def lifts(lattice, n, dmax=6):
     cls = sorted({c for *_, c in out}, key=lambda c: (c[2] + c[3] - c[0] - c[1], c)); return np.array(occ, float), np.array(list(emp), float), np.array([(*o, cls.index(c)) for *o, c in out]), cls
 
 
+def keep(*f):
+    """the arrays f, unchanged.  The product with the unit matrix makes the XLA compiler store them; without it, it computes them again for every use (14 times the cosines below)"""
+    return tuple(jnp.tensordot(np.eye(len(f)), jnp.stack(f), 1))
+
+
+def cossin(x):
+    """cos and sin by their power series at half the angle; the XLA compiler has no vector version of its own, this is about 10 times faster"""
+    h = np.pi * (x / (2 * np.pi) - jnp.round(x / (2 * np.pi))); y = h * h; c, s = 0., 0.
+    for k in range(11, -1, -1): c = c * y + (-1)**k / math.factorial(2 * k); s = s * y + (-1)**k / math.factorial(2 * k + 1)
+    s = s * h; return 1 - 2 * s * s, 2 * s * c
+
+
 def nearest(d, a, cn):
     """nearest image of the separations d in the sc, bcc or fcc lattice with cube edge a"""
     d = d - a * jnp.round(d / a)
@@ -79,17 +92,24 @@ def build(instance, rule=True):                                                 
 
     # The sums over other electrons: U, X (backflow), Z (second order) and the pair tensors of the correlated motion, tau_ab(r_ij) = 2 / N sum_G t g_a g_b cos G.r_ij.
     # w: numbers u, y, s, t of every G for like and unlike spins; v, a: three-electron terms; r: positions in rs.
+    turn = cossin if rule else lambda f: (jnp.cos(f), jnp.sin(f))
+
     @jax.custom_jvp
     def field(w, v, a, r):
         G, st = grid(w["u"].shape[1]); g = G / np.sqrt((G**2).sum(1))[:, None]; m2, m4, m3 = w["s"].shape[1], w["t"].shape[1], v.shape[0] // 2; low = int((st < m3).sum()); one = (np.arange(m3)[:, None] == st[:low]) * 1.
-        ph = r @ G.T; c, s = jnp.cos(ph), jnp.sin(ph); tot = lambda f: jnp.stack([f[:n[0]].sum(0), f[n[0]:].sum(0)]); tc, ts = tot(c), tot(s)
-        C, S = (tc[spin] - c, tc[1 - spin]), (ts[spin] - s, ts[1 - spin])                                            # sums of cos, sin G.r_j over the like and the unlike others
-        co = [2 / N * (c * f + s * o) for f, o in zip(C, S)]; si = [2 / N * (s * f - c * o) for f, o in zip(C, S)]      # sum over like / unlike others of cos, sin G.r_ij
-        A = jnp.concatenate([f[:, :low] @ one.T for f in co], 1); V = jnp.concatenate([jnp.einsum("ig,fga->ifa", f[:, :low], one[:, :, None] * g[:low]) for f in si], 1)
-        U = .5 * sum((f @ u).sum() for f, u in zip(co, w["u"])) + jnp.einsum("ifa,fh,iha->", V, v, V) + jnp.einsum("if,fh,ih->", A, a, A)
+        c, s = keep(*turn(r @ G.T)); tot = lambda f: jnp.stack([f[:n[0]].sum(0), f[n[0]:].sum(0)]); tc, ts = tot(c), tot(s); gg = g[:, sym[0]] * g[:, sym[1]]
+        size = np.array(n)[:, None]; mine = [slice(0, n[0]), slice(n[0], N)]
+        U = (w["u"][0] @ (tc**2 + ts**2 - size).sum(0)) / N + 2 / N * w["u"][1] @ (tc[0] * tc[1] + ts[0] * ts[1])
+        # an electron meets the sums over its own spin (0) and the other one (1); its own share is 1 in a sum of cosines and 0 in one of sines
+        own = lambda f, z, m: [2 / N * (z[0] * f[t, :m] + z[1] * f[1 - t, :m])[:, None] for t in (0, 1)]
+        X = r + jnp.concatenate([s[I] @ (p * g) - c[I] @ (q * g) for I, p, q in zip(mine, own(tc, w["y"], None), own(ts, w["y"], None))])
+        Z = jnp.concatenate([c[I, :m2] @ (p * gg[:m2]) + s[I, :m2] @ (q * gg[:m2]) for I, p, q in zip(mine, own(tc, w["s"], m2), own(ts, w["s"], m2))]) - 2 / N * w["s"][0] @ gg[:m2]
+        if m3:                                                                                                            # three-electron terms
+            cl, sl = c[:, :low], s[:, :low]; C, S = (tc[spin, :low] - cl, tc[1 - spin, :low]), (ts[spin, :low] - sl, ts[1 - spin, :low])     # sums over the like and the unlike others
+            A = jnp.concatenate([2 / N * (cl * f + sl * o) @ one.T for f, o in zip(C, S)], 1); V = jnp.concatenate([jnp.einsum("ig,fga->ifa", 2 / N * (sl * f - cl * o), one[:, :, None] * g[:low]) for f, o in zip(C, S)], 1)
+            U = U + jnp.einsum("ifa,fh,iha->", V, v, V) + jnp.einsum("if,fh,ih->", A, a, A)
         U = U + sum(contact(jnp.sqrt((nearest(r[i] - r[j], L, cn)**2).sum(1)), ty).sum() for ty, (i, j) in enumerate(pairs))
-        X = r + sum((f * y) @ g for f, y in zip(si, w["y"])); Z = sum((f[:, :m2] * y) @ (g[:m2, sym[0]] * g[:m2, sym[1]]) for f, y in zip(co, w["s"]))
-        tau = tuple(((c[i, :m4] * c[j, :m4] + s[i, :m4] * s[j, :m4]) * (2 / N * t)) @ (g[:m4, sym[0]] * g[:m4, sym[1]]) for (i, j), t in zip(pairs, w["t"]))
+        tau = tuple(((c[i, :m4] * c[j, :m4] + s[i, :m4] * s[j, :m4]) * (2 / N * t)) @ gg[:m4] for (i, j), t in zip(pairs, w["t"]))
         return U, X, Z, tau
 
     # Its derivatives.  Every sum depends on r only through the separations r_ij, so three derivatives per pair replace the 3 N of automatic differentiation.
@@ -99,7 +119,7 @@ def build(instance, rule=True):                                                 
     def slopes(primals, tangents):
         r, dr = primals[3], tangents[3]; w, v, a, r0 = jax.lax.stop_gradient(primals); second = ((r - r0) * dr).sum() / (3 * N)
         G, st = grid(w["u"].shape[1]); q2 = (G**2).sum(1); g = G / np.sqrt(q2)[:, None]; m2, m4, m3 = w["s"].shape[1], w["t"].shape[1], v.shape[0] // 2; low = int((st < m3).sum()); one = (np.arange(m3)[:, None] == st[:low]) * 1.
-        ph = r0 @ G.T; c, s = jnp.cos(ph), jnp.sin(ph); g2 = g[:, sym[0]] * g[:, sym[1]]; gG = (g[:, :, None] * G[:, None]).reshape(-1, 9); g2G = (g2[:, :, None] * G[:, None]).reshape(-1, 18)
+        c, s = keep(*cossin(r0 @ G.T)); g2 = g[:, sym[0]] * g[:, sym[1]]; gG = (g[:, :, None] * G[:, None]).reshape(-1, 9); g2G = (g2[:, :, None] * G[:, None]).reshape(-1, 18)
         dU, lU, DX, DZ, DA, DV, lX, lZ, lA, lV, dT = jnp.zeros((N, 3)), 0., [], [], [], [], 0., 0., [], [], []
 
         def add(f, F, odd):                                                                                               # dense derivative of sum_j f(r_ij) from the slopes F of the pairs
@@ -107,7 +127,7 @@ def build(instance, rule=True):                                                 
 
         def gather(f, F, odd): i, j = pairs[f]; return jnp.zeros((N,) + F.shape[1:]).at[i].add(F).at[j].add(-F if odd else F)
         for ty, (i, j) in enumerate(pairs):
-            cp, sp = 2 / N * (c[i] * c[j] + s[i] * s[j]), 2 / N * (s[i] * c[j] - c[i] * s[j]); u, y, z, t = (w[k][ty] for k in "uyst")
+            cp, sp = keep(2 / N * (c[i] * c[j] + s[i] * s[j]), 2 / N * (s[i] * c[j] - c[i] * s[j])); u, y, z, t = (w[k][ty] for k in "uyst")
             d = nearest(r0[i] - r0[j], L, cn); R = jnp.sqrt((d**2).sum(1)); h1 = jax.vmap(jax.grad(lambda R: contact(R, ty))); h2 = jax.vmap(jax.grad(jax.grad(lambda R: contact(R, ty))))
             dU = dU + gather(ty, (h1(R) / R)[:, None] * d - (sp * u) @ G, True); lU = lU + 2 * (h2(R) + 2 * h1(R) / R).sum() - 2 * (cp @ (u * q2)).sum()
             DX.append(add(ty, ((cp * y) @ gG).reshape(-1, 3, 3), True)); lX = lX - 2 * gather(ty, (sp * (y * q2)) @ g, True)
@@ -135,7 +155,7 @@ def build(instance, rule=True):                                                 
             if n[t] == 0: continue
             I = slice(0, n[0]) if t == 0 else slice(n[0], N); k = occ[t]; h = len(k); kk = np.concatenate([k, b * emp[used]]) if "l" in q else k
             al = X[I] @ kk.T; be = Z[I] @ (kk[:, sym[0]] * kk[:, sym[1]] * np.where(sym[0] == sym[1], 1., 2.)).T
-            e = jnp.exp(-be); a, o = e * jnp.cos(al), e * jnp.sin(al); a, ae, o, oe = a[:, :h], a[:, h:], o[:, :h], o[:, h:]; M = jnp.concatenate([jnp.ones((n[t], 1)), a, o], 1)
+            e = jnp.exp(-be); a, o = keep(e * jnp.cos(al), e * jnp.sin(al)); a, ae, o, oe = a[:, :h], a[:, h:], o[:, :h], o[:, h:]; M = jnp.concatenate([jnp.ones((n[t], 1)), a, o], 1)
             # det M may vanish while psi does not.  Everything is written with M' = M + z e_i e_k^T, z = +-1, at the largest element of the inverse:
             # M' is well conditioned, det M = v det M', and inverse(M) = B + (column a)(row o) / v.  No formula below divides by v.
             B = jnp.linalg.inv(jax.lax.stop_gradient(M)); at = jnp.argmax(jnp.abs(B)); hit = (jnp.arange(B.size) == at).reshape(B.shape) * 1.; z = jnp.where((B * hit).sum() < 0, -1., 1.)
