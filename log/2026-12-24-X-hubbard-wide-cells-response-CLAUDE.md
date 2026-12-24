@@ -29,7 +29,7 @@ Without the response, 16x32 with t' = -0.2 has -0.739288(75) (own verifier run, 
 
 - **One number carries the correction.** Held-out gain of the one-number fit: 0.0042(2) on 128 sites, 0.0031(5) on 256, 0.0028(3) on 512. Free fits with hundreds of coefficients did no better on these sample sizes.
 - **It also survives a change of stripe spacing and of t'.** On 8x24 the stripes are 6 apart instead of 8 and three quarters filled; the coefficients, interpolated in the distance from the stripe, still gain 0.0041(3). With t' = -0.2 the same coefficients gain 0.0028(4), and a free fit 0.0029(2).
-- **At t' = -0.2 the filled stripes 8 apart lose.** Partly filled stripes, 6 or 16/3 apart, are lower by about 0.006 on 8x24 and by about 0.01 on 16x32.
+- **At t' = -0.2 the filled stripes 8 apart lose.** Partly filled stripes 16/3 apart give about -0.739 on 16x32; filled stripes 8 apart stalled near -0.728 on 16x16. Untrained starts: -0.7348 with stripes 6 apart on 8x24, -0.7290 with stripes 8 apart on 8x16. These compare different cells, so the size of the gap is rough.
 
 **What didn't help:** joint training of all numbers on 8x16 with 8,192 samples per step gained about 0.0002 and then got noisy.
 
