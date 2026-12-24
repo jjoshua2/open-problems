@@ -46,12 +46,19 @@ def _runner(cell, n_chains, moves):
         MID.put(h, tuple(np.asarray(z) for z in r)); x, la, a = r
         return x, la, jnp.asarray(a).mean(0)
     return run
+SECOND = '--second' in sys.argv     # the verifier's second measurement: one-electron moves, kinetic energy from finite differences of psi
+def _fd(x, h):
+    s0, l0 = K.logpsi(x); s = np.zeros(len(x))
+    for j in range(x.shape[1]):
+        for sg in (1, -1):
+            z = x.copy(); z[:, j] += sg * h; s1, l1 = K.logpsi(z); s += s0 * s1 * np.exp(l1 - l0) - 1
+    return -.5 * s / h ** 2
 def _host(cell, ewald):
     pe = jax.jit(jax.vmap(ewald.energy_fn(cell.n)))
     def f(x):
         x = np.asarray(x); h = MID.key(x); r = MID.get(h)
         if r is None: r = K.lap(x)
-        MID.put(h, r); la, lap, g2 = r; t = -.5 * (lap + g2)
+        MID.put(h, r); la, lap, g2 = r; t = _fd(x, CT.fd_step(cell)) if SECOND else -.5 * (lap + g2)
         if len(KEPT) < 4000: KEPT.append((x[0], t[0]))
         return (t + np.asarray(pe(x))).astype(complex), t.astype(complex), .5 * g2
     return f
@@ -68,7 +75,7 @@ def collect(model, variables, *a, **k):
 CT.collect = collect
 from qrec_verify import molecule as MO
 KM = os.environ.get('KM', 'fwdlap')       # the verifier's forward Laplacian; 'revrev', the one of an exported state, where that gives nan (19, 21)
-if KM != 'fwdlap': MO.kinetic_methods = lambda model, second=False: ('fdpsi', KM) if second else (KM, 'fdpsi')
+if KM != 'fwdlap' or SECOND: MO.kinetic_methods = lambda model, second=False: ('fdpsi', KM) if second else (KM, 'fdpsi'); CT.__dict__.update(kinetic_methods=MO.kinetic_methods) if hasattr(CT, 'kinetic_methods') else None
 # Entries whose JAX function is too slow for the gates (the flow states solve 64 fixed points per call): the gates then ask the
 # kernel, which the repeat check ties to the entry's own function in every block, and FD_CHECK compares the kernel's kinetic
 # energy with finite differences of the entry's own log psi.

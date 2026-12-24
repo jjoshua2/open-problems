@@ -41,6 +41,10 @@ python report.py                    # combine() of the finished pairs, and a tab
 
 The paths at the top of the scripts are those of the machine they were written on. It needs AVX-512 and glibc 2.35 or newer.
 
+## Crowded starts
+
+`kernels/clump.py PR` puts one tight cluster of 3 to 60 electrons into an ordinary configuration, runs with small steps, and weighs a cluster that stays against the ordinary chains. The verifier's compression gate can miss such hidden weight. The test finds it in #158 (17 electrons within 0.33 rs), as the refit log of 2026-12-23 did with other code.
+
 ## Limits
 
 - It is our own run, not the official measurement.

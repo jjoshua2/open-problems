@@ -3,5 +3,6 @@
 cd /home/claude/q04; P=$1 SEED=$2 C=$3; shift 3
 eval $(python3 -c "import json;d=json.load(open('code/$P/info.json'));print('F=%s FN=%s PA=%s I=%s'%(d['file'],d['fn'],d['params'],d['instance']))")
 mkdir -p out/$P; T=${TAG:-k_$SEED}; case $P in 19|21) export KM=revrev;; esac; export JAX_ENABLE_X64=1 PYTHONUNBUFFERED=1; s=$(date +%s)
+N=$(python3 -c "import re;a=re.findall(r'_[PO]_(\d+)_(\d+)','$I')[0];print(int(a[0])+int(a[1]))"); [ -z "$CH" ] && { CH=16; [ $N -ge 40 ] && CH=8; [ $N -ge 60 ] && CH=4; [ $N -ge 100 ] && CH=2; }
 taskset -c $C /home/claude/vver/bin/python vfast.py $P score --instance-file /home/claude/qmbl/data/$I.json --state jax:$F:$FN --params $PA --seed $SEED --max-hours 24 --chunk-size ${CH:-16} --progress out/$P/$T.prog --out out/$P/$T.json "$@" >> out/$P/$T.log 2>&1
 echo "$P $T rc=$? wall=$(( $(date +%s)-s ))" >> out/done.txt
