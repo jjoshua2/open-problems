@@ -62,3 +62,9 @@ Verifier v1.14.3 score of sc_38 rs 0.5 (seed 1, 65,536 samples, PID 1834422, sti
 - Restarted again at 06:41:32 EST: wrapper PID 1895871, verifier PID 1895874 (nice 19, oom_score_adj 1000, RSS about 1.1 GB). It is still in burn-in; the progress file still holds the old run's `8192 65536 3379.6`. The old progress is kept in `verify/score_38_0.5_seed1.progress.killed_0630`.
 - The six sc_14 verifier runs of X-sc14-very-dense finished normally between 06:25 and 06:28 EST and were not touched.
 - No sc_38 verifier score has finished. Still to run: sc_38 rs 0.5 (running), rs 1 and rs 2; second verifier seed on sc_14 rs 0.8 and 0.9.
+
+## Checkpoint 2026-12-24 07:28 EST (Hubbard)
+
+- The sequential script `verify/run38_scores.sh` (wrapper PID 1895871) and its verifier v1.14.3 score of sc_38 rs 0.5 (PID 1895874, seed 1, 65,536 samples, started 06:41:32 EST) ran without interruption since the restart: no further OOM kill. RSS about 0.9-1.1 GB.
+- Progress of sc_38 rs 0.5: 4,096/65,536 at 06:54:25 EST (762 s of sampling), 8,192 at 07:02:53 (1,270 s), 12,288 at 07:12:17 (1,834 s), 16,384 at 07:25:01 (2,598 s). Blocks of 4,096 take about 8.5-12.7 min, so the rs 0.5 score is expected around 09:30 EST, with rs 1 and rs 2 after it.
+- No sc_38 verifier score has finished; no score JSON for sc_38 exists yet. Still to run: sc_38 rs 0.5 (running), rs 1 and rs 2 (queued in the same script); second verifier seed on sc_14 rs 0.8 and 0.9.
