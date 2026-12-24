@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + capped three-body Jastrow (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "HEG3D/sc_246_P_123_123_5"
+energy_per_site: -0.07583990
+sigma_per_site: 0.00000169
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/55e1dfdccf409000d013976222a5f372ea485c4d/research/heg3d-cubes/claude-q14/entries/sc_246_P_123_123_5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/55e1dfdccf409000d013976222a5f372ea485c4d/research/heg3d-cubes/claude-q14/entries/sc_246_P_123_123_5/params.npz"
+  checkpoint_sha256: "877d61047b095786062e1614f1be0ca0daa8a156abf0da2f57b623b3cd387ea1"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores"
+  gpu_hours: 0
+  cpu_core_hours: 10
+  notes: "Two runs of 65,536 samples each through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+paper: null
+date: "2026-12-24"
