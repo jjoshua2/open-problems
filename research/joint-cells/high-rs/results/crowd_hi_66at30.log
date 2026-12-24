@@ -1,0 +1,23 @@
+05:11:27 start: high-rs/crowd3.py high-rs/joint3v_hi_eval.npz /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/results/crowd_hi_66at30.json 66@30 CHAINS=6 DRAWS=12 BURN=300
+Traceback (most recent call last):
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/crowd3.py", line 18, in <module>
+    import fn3, law3 as law
+ModuleNotFoundError: No module named 'law3'
+
+real	0m0.470s
+user	0m0.376s
+sys	0m0.064s
+05:11:27 end rc=0
+05:11:55 start: high-rs/crowd3.py high-rs/joint3v_hi_eval.npz /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/results/crowd_hi_66at30.json 66@30 CHAINS=6 DRAWS=12 BURN=300
+66@30 uniform lp median 807.4 [826 s]
+   uniform     trapped 0/6  E -22634.0 +- 27.9  lp 807.5 (max 809.4)  start lp median 685.0 max 710.5  flux 73  acc 0.85 0.77 0.71 0.65 0.61
+   squeeze0.3  trapped 0/6  E -22672.4 +- 26.3  lp 807.9 (max 809.6)  start lp median -2869.7 max -2469.5  flux -66  acc 0.63 0.59 0.59 0.60 0.59
+   squeeze0.5  trapped 0/6  E -22659.4 +- 11.9  lp 807.2 (max 808.3)  start lp median -621.4 max -438.1  flux -54  acc 0.61 0.60 0.60 0.59 0.61
+   squeeze0.7  trapped 0/6  E -22646.8 +- 32.2  lp 807.3 (max 809.5)  start lp median 327.8 max 420.1  flux -172  acc 0.59 0.61 0.60 0.58 0.60
+   clump       trapped 0/6  E -22642.5 +- 21.2  lp 807.2 (max 808.3)  start lp median -31.5 max 377.6  flux 35  acc 0.62 0.59 0.60 0.60 0.60
+   droplet     trapped 0/6  E -22618.3 +- 11.4  lp 807.0 (max 808.2)  start lp median -4307.2 max -4024.5  flux -106  acc 0.61 0.59 0.59 0.61 0.60
+
+real	13m46.093s
+user	8m9.680s
+sys	0m1.066s
+05:25:41 end rc=0

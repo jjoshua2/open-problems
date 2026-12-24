@@ -1,0 +1,7 @@
+05:18:34 start: joint.py test high-rs/refit4_hi_38at50.npz /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/results/rf_hi_38at50.json 0 38@50 CHAINS=32 DRAWS=12 BURN=1000
+38@50 E -14499.5 +- 5.4 sd 88 flux -7 +- 34 arg -0.52/0.97 rhat 1.05  [45 s]
+
+real	0m46.640s
+user	0m22.491s
+sys	0m0.272s
+05:19:21 end rc=0

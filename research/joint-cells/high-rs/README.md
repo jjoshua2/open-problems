@@ -81,3 +81,34 @@ Round 0 done at 04:54 ET (888 s): weighted E -30891.4, move 0.25; 14@30 -22884.2
 Note: `joint3v_hi.npz` is rewritten after every round, so the committed copy is the round-0 state.
 
 Not done: rounds 1-5, held-out zero-shot and 4-round refit tests of the extended vector, crowding of the extended vector.
+
+
+## Final (2026-12-24 ~05:30 ET)
+
+Extended fit finished all 6 rounds (0-5) at 05:05 ET. `rounds/round_0k.npz` is the state after round k-1; `round_06.npz` = final `joint3v_hi.npz` = `joint3v_hi_eval.npz`.
+Weighted E by round: -30891.4, -30885.9, -30894.7, -30906.3, -30914.8, -30915.4. Round 1 step was shortened (no damping satisfied the trust region).
+Training-cell energies, round 0 -> round 5: 14@30 -22884.2 -> -23003.9, 38@30 -22756.9 -> -22767.7, 54@30 -22705.6 -> -22747.3.
+
+Held-out zero-shot, CHAINS=32 DRAWS=12 BURN=1000 (384 samples), microhartree per electron:
+
+| Cell | joint3v_hi (final) | joint3v | carried 54@7.5 | hi - joint3v | hi - carried |
+|---|---:|---:|---:|---:|---:|
+| 14@40 | -17774.6 +- 12.2 (1.02) | -17598.3 +- 19.9 (1.08) | -17314.5 +- 30.3 (1.04) | -176.3 +- 23.3 | -460.1 +- 32.7 |
+| 38@50 | -14474.0 +- 8.6 (1.04) | -14361.6 +- 79.9 (1.80, BURN 3000) | -14303.4 +- 9.1 (1.06) | -112.4 +- 80.4 | -170.6 +- 12.5 |
+| 54@50 | -14444.3 +- 7.0 (1.06) | -12618.4 +- 414.6 (2.51, BURN 3000) | -14330.6 +- 10.0 (1.06) | -1825.8 +- 414.7 | -113.7 +- 12.2 |
+| 66@20 | -31842.2 +- 10.6 (1.00) | -31876.7 +- 14.2 (1.04) | -31640.1 +- 20.6 (1.04) | +34.6 +- 17.7 | -202.1 +- 23.2 |
+| 66@30 | -22655.2 +- 9.5 (1.07) | -22603.0 +- 11.8 (1.03) | -22470.2 +- 13.1 (1.05) | -52.2 +- 15.1 | -185.0 +- 16.2 |
+
+R-hat in parentheses. joint3v does not mix at rs 50 (BURN 1000: 38@50 -14345.6 +- 107.2, R-hat 3.13; 54@50 -12939.0 +- 410.2, R-hat 2.67), so its rs 50 values are unreliable; the carried state is the clean baseline there.
+
+4-round refit (CHAINS=32 DRAWS=8 BURN=600), then independent test of the refitted state (32 x 12, BURN 1000):
+
+| Cell | hi refitted | joint3v refitted | difference |
+|---|---:|---:|---:|
+| 38@50 | -14499.5 +- 5.4 (1.05) | -14475.2 +- 7.3 (1.05) | -24.3 +- 9.1 |
+| 66@30 | -22649.8 +- 7.7 (1.04) | -22643.0 +- 10.3 (1.03) | -6.8 +- 12.8 |
+
+Crowding of joint3v_hi, lean crowd3.py (6 chains per start, BURN 300, DRAWS 12): 14@40 and 66@30, 0/6 trapped for uniform, squeeze 0.3/0.5/0.7, clump and droplet.
+
+Outcome: mixed. The extended vector is lower on 4 of 5 held-out cells zero-shot (14@40, 38@50, 54@50, 66@30) and higher at 66@20 by 34.6 +- 17.7 (1.9 SE);
+it beats the carried state on all five by 9 to 14 SE; after the same 4-round refit it stays 24.3 +- 9.1 lower at 38@50 and ties at 66@30 (-6.8 +- 12.8); crowding clean.

@@ -1,0 +1,30 @@
+05:10:59 start: high-rs/joint_seq.py refit high-rs/joint3v_hi_eval.npz /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/refit4_hi_38at50.npz 4 38@50 CHAINS=32 DRAWS=8 BURN=600
+Traceback (most recent call last):
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/joint_seq.py", line 188, in <module>
+    main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), *sys.argv[5:])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/joint_seq.py", line 127, in main
+    subprocess_build(cells)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/joint_seq.py", line 175, in subprocess_build
+    import fn3
+ModuleNotFoundError: No module named 'fn3'
+
+real	0m0.092s
+user	0m0.080s
+sys	0m0.012s
+05:11:00 end rc=0
+05:11:27 start: high-rs/joint_seq.py refit high-rs/joint3v_hi_eval.npz /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/refit4_hi_38at50.npz 4 38@50 CHAINS=32 DRAWS=8 BURN=600
+round 0  weighted E -14498.1  modes 19/82  model gain -4.9  damp 0.0  move 0.08  [45 s]
+   38@50 E -14498.1 +- 6.7 sd 96 flux 12 +- 30 arg 0.16/1.04 rhat 1.02  [44 + 1 s]
+round 1  weighted E -14474.2  modes 31/82  model gain -6.2  damp 0.0  move 0.18  [54 s]
+   38@50 E -14474.2 +- 8.7 sd 99 flux -46 +- 46 arg 0.20/1.11 rhat 1.06  [7 + 1 s]
+round 2  weighted E -14491.8  modes 31/82  model gain -5.9  damp 0.0  move 0.13  [65 s]
+   38@50 E -14491.8 +- 6.7 sd 98 flux -17 +- 48 arg 1.03/0.86 rhat 1.04  [10 + 1 s]
+round 3  weighted E -14490.3  modes 26/82  model gain -2.2  damp 0.0  move 0.08  [73 s]
+   38@50 E -14490.3 +- 7.2 sd 109 flux -75 +- 48 arg -0.56/0.99 rhat 1.01  [7 + 0 s]
+
+real	1m13.844s
+user	0m51.381s
+sys	0m0.307s
+05:12:40 end rc=0

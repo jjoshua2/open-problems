@@ -1,0 +1,7 @@
+05:06:22 start: joint.py test data/joint3v.npz /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/results/zs_joint3v_38at50_b3000.json 0 38@50 CHAINS=32 DRAWS=12 BURN=3000
+38@50 E -14361.6 +- 79.9 sd 522 flux 92 +- 44 arg -0.38/1.04 rhat 1.80  [186 s]
+
+real	3m9.330s
+user	1m54.787s
+sys	0m0.524s
+05:09:31 end rc=0

@@ -1,0 +1,7 @@
+04:56:58 start: joint.py test ../dress-3d/data/dressed54_7.5.npz:54@7.5 /workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/results/zs_carry_38at50.json 0 38@50 CHAINS=32 DRAWS=12 BURN=1000
+38@50 E -14303.4 +- 9.1 sd 175 flux 14 +- 25 arg -0.05/0.26 rhat 1.06  [129 s]
+
+real	2m16.047s
+user	0m41.314s
+sys	0m0.295s
+04:59:14 end rc=0
