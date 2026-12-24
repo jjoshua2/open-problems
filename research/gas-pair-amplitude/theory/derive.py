@@ -139,7 +139,7 @@ class Cell:
         for a in range(s.up):
             for c in range(a):
                 k, l = s.sea[a], s.sea[c]; m = max(max((tuple(k[list(p)] * e), tuple(l[list(p)] * e)), (tuple(l[list(p)] * e), tuple(k[list(p)] * e))) for p, e in turns); pairs[m] = pairs.get(m, 0) + 1
-        ct = .25 * contact(s.q, s.radius) * 3 / 4 / np.pi * s.rs; nu = len(s.stars); m = nu + s.nJ + 2 * s.nS; H = np.zeros((m, m)); B = np.zeros(m); first = (0, nu, nu + s.nJ, nu + s.nJ + s.nS); E = s.waves[s.up:]
+        ct = .25 * contact(s.q, s.radius) * 3 / 4 / np.pi * s.rs; nu = len(s.stars); m = nu + s.nJ + 2 * s.nS; H = np.zeros((m, m)); B = np.zeros(m); first = (0, nu, nu + s.nJ, nu + s.nJ + s.nS); E = s.waves[s.up:]; total = 0.
         for (k, l), many in pairs.items():
             a, c = place[k], place[l]; k, l = np.array(k), np.array(l); L = k + l - E; q, p = E - k, L - k; ok = ((L ** 2).sum(1) > s.fermi) & ((q * q).sum(1) <= s.far) & ((p * p).sum(1) <= s.far); q, p = q[ok], p[ok]; n = len(q)
             if not n: continue
@@ -150,8 +150,8 @@ class Cell:
                     z = rows[star == i]; target[z] += sign * s.amp_like[i][i1[z], i2[z]]
                     if i >= s.nJ and not only_u: target[z] -= sign * ct[i]; continue
                     for f, b in enumerate(s.basis(i, d1[z], d2[z])[:4 if i < s.nJ else 1]): I.append(z); J.append(np.full(len(z), first[f] + i)); X.append(sign * b)
-            M = sp.csr_matrix((np.concatenate(X), (np.concatenate(I), np.concatenate(J))), shape=(n, m)); W = 1. * many * D; H += (M.T @ sp.diags(W) @ M).toarray(); B += M.T @ (W * target)
-        size = np.sqrt(np.diag(H)); size[size == 0] = 1.; f = np.linalg.solve(H / size / size[:, None] + 1e-8 * np.eye(m), B / size) / size
+            M = sp.csr_matrix((np.concatenate(X), (np.concatenate(I), np.concatenate(J))), shape=(n, m)); W = 1. * many * D; H += (M.T @ sp.diags(W) @ M).toarray(); B += M.T @ (W * target); total += (W * target ** 2).sum()
+        size = np.sqrt(np.diag(H)); size[size == 0] = 1.; f = np.linalg.solve(H / size / size[:, None] + 1e-8 * np.eye(m), B / size) / size; s.like_left = total - f @ B
         if only_u: return f[:nu]
         out = np.zeros((s.nJ, 4)); out[:, 0] = f[:s.nJ]; out[:, 1] = f[nu:nu + s.nJ]; out[:s.nS, 2] = f[first[2]:first[3]]; out[:s.nS, 3] = f[first[3]:]; return out
 

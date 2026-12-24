@@ -14,12 +14,12 @@ score = [json.load(open(f)) for f in scores]; ec = info["exact"][0] - info["hf"]
 gates = lambda s: "; ".join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s["gates"] if g["status"] != "pass") or "none"
 table = "\n".join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site']:.6f} ± {s['sigma_per_site']:.6f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {gates(s)} |" for s in score)
 out = f"{root}/submissions/HEG3D/{cell}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
-polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
+short = "" if min(s["n_samples"] for s in score) >= 65536 else "Runs with fewer than 65,536 samples are shorter than the official ones.\n"; polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
 open(out + "/README.md", "w").write(f"""# Pair amplitude to second order on HEG3D/{cell}
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies are hartree per electron, errors one standard error.
 
-Energy {E:.6f} ± {S:.6f}, from our own sampling. The best listed value is {info['listed'][0]:.6f} ± {info['listed'][1]:.6f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.
+Energy {E:.6f} ± {S:.6f}, from our own sampling. The best listed value is {info['listed'][0]:.6f} ± {info['listed'][1]:.6f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.{info.get('note', '')}
 
 **Idea.** In ring (random-phase) theory the ground state is a sum over two particle-hole pairs with energies d and d'. A trial state keeps a polynomial in d and d'. Order 0 is the pair function, order 1 (d + d') is backflow, order 2 has two terms: d d' is the correlated motion of two electrons, d² + d'² is a second-order backflow. Ring theory also gives the share of the correlation energy that each term takes, with no fitted number, and says that the two second-order terms are what the usual states lack most in the dense gas.
 
@@ -35,7 +35,7 @@ Like and unlike spins have their own numbers. The state stays finite where a det
 
 **Training.** {info['training']} Newton steps on the energy, with a curvature that stays finite at the zeros of the state, on 4 CPU cores. The share of a model curvature and the length of each step are chosen on independent walkers.
 
-**Code.** At the commit in `metadata.yaml`: `qmbl-heg3d-pair-amplitude/state.py` is the log psi for the verifier (JAX, double precision), `research/gas-pair-amplitude/` holds the theory, the C++ engine used for training and sampling and a README with all results. The JAX state has its own derivative rule for the sums over other electrons, because these depend on separations only; it is several times faster than plain automatic differentiation and gives the same gradient and Laplacian to rounding (`check.py`). Code and checkpoint are Apache-2.0.
+**Code.** At the commit in `metadata.yaml`: `qmbl-heg3d-pair-amplitude/state.py` is the log psi for the verifier (JAX, double precision), `research/gas-pair-amplitude/` holds the theory, the C++ engine used for training and sampling and a README with all results. The JAX state hands the verifier its gradient and Laplacian in closed form through a derivative rule. That is several times faster than plain automatic differentiation and agrees with it to rounding (`check.py`). Code and checkpoint are Apache-2.0.
 
 ## Measurement
 
@@ -47,13 +47,13 @@ Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's o
 |---|---|---|---|---|
 {table}
 
-These runs are shorter than the official 65,536 samples.
+{short}
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 64 configurations, against the C++ engine.
 - The derivatives of the engine agree with finite differences (`engine/test.cpp`).
-- The local energies of the engine and of the verifier's own Hamiltonian agree on the engine's samples{info.get('paired', '')}.
+- The local energies of the engine and of the verifier's own Hamiltonian agree on the 64 configurations: the largest difference is {info['paired']} per electron.
 - Chains that start with all electrons in a box of a tenth to a half of the cell edge leave it at once and do not come back (`engine/crowd.cpp`), so no weight hides in crowded positions.
 
 ## AI involvement

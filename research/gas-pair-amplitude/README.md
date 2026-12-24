@@ -51,10 +51,12 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`).
 
 | cell | state with all terms | exact | missing, % | best listed state, missing, % |
 |---|---:|---:|---:|---:|
+| 14 electrons, rs 0.5 | 3.412439(19) | 3.412404(13) | 0.08(5) | 0.66 |
 | 14 electrons, rs 0.8 | 1.068887(12) | 1.068858(24) | 0.07(7) | 5.2 |
 | 14 electrons, rs 0.9 | 0.773619(11) | 0.773570(28) | 0.13(8) | 4.8 |
 | 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
 | 14 electrons, rs 2 | -0.008543(5) | -0.00868(3), doubtful | | |
+| 14 electrons, rs 5 | -0.079932(3) | -0.080030(59) | 0.45(27) | 0.76 |
 | 38 electrons, rs 1 | 0.524673(22) | 0.52448(21) | 0.5(5) | 3.4 |
 | 38 electrons, rs 2 | -0.016148(15) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
@@ -100,9 +102,18 @@ electrons and 25 for 54.
 | 14 electrons, rs 1 | 0.568681(16) | 0.568644(11) | 0.568851(1) | 0.568600(15) |
 | 38 electrons, rs 1 | 0.524694(24) | 0.524673(22) | 0.525931(40) | 0.52448(21) |
 | 7 electrons, all spins alike, rs 1 | 1.1203616(19) | 1.1203491(19) | 1.1203575(35) | 1.1203461(5) |
+| 14 electrons, rs 0.5 | 3.41248(8) | 3.412439(19) | 3.412684(4) | 3.412404(13) |
+| 14 electrons, rs 5 | -0.079849(14) | -0.079932(3) | -0.079863 | -0.080030(59) |
+| 54 electrons, rs 1 | **0.529511(41)** | | 0.52973(10) | about 0.52934(17) |
+| 54 electrons, rs 5 | -0.079013(15) | | -0.079090(2) | about -0.07919(2) |
+| 114 electrons, rs 1, without lifts and three-electron terms | **0.599091(84)** | | 0.60395(25) | about 0.59877(6) |
 
-The first energy is measured directly. The other two are the trained energy plus the difference of the two states on the same samples (`line`), 20(10) and 12.5(3) µHa per electron. The same
-difference shows what each step is worth at 14 electrons and rs 1:
+"About" marks our estimates (`../record-book/targets.csv`). At 54 electrons and rs 1 the auxiliary-field energy, which is not an upper bound, is 0.529670(20). The best earlier states
+without training at 54 electrons gave 0.53015(10) at rs 1 and -0.078865(5) at rs 5 (Holzmann, Ceperley, Pierleoni and Esler 2003, Table II). At rs 5 training is worth 84(14) µHa per electron
+for 14 electrons and the listed neural network at 54 lies 78(15) below the state from theory: the ring sum is a theory of the dense gas.
+
+At 38 and 7 electrons the energies in the first column are the trained energy plus the difference of the two states on the same samples (`line`), 20(10) and 12.5(3) µHa per electron. All others are measured
+directly. The same difference shows what each step is worth at 14 electrons and rs 1:
 
 | state from theory | above the trained state, µHa per electron |
 |---|---:|
@@ -112,7 +123,22 @@ difference shows what each step is worth at 14 electrons and rs 1:
 | without exchange in step 1 | 333(17) |
 | without step 3, the way back | 596(25) |
 
-`theory/check_trained.py` compares it with trained states, pair by pair. At rs 1 the trained amplitudes are 0.98 to 1.00 times the theoretical ones at 14 electrons and 0.96 to 1.00 times at
+The second-order terms between like spins, T and S, are worth 47(2) µHa per electron there (42(2) for T alone), although like spins show hardly any backflow: only the part of the
+amplitude that changes sign with q and q' counts, and its first term is of second order.
+
+**What the pair terms still lack** (`theory/left.py`): the energy of the part of the amplitude that they cannot hold, rs 1, µHa per electron.
+
+| electrons | waves with T and S, energy of the lifts | unlike spins | like spins | wider ranges | unlike spins | like spins |
+|---:|---|---:|---:|---|---:|---:|
+| 14 | q² up to 6, D up to 4 | 13 | 1 | 24 and 8 | 1 | 1 |
+| 38 | 9 and 4 | 64 | 4 | 36 and 8 | 5 | 4 |
+| 54 | 12 and 4 | 81 | 9 | 30 and 8 | 12 | 9 |
+| 114 | 20 and 4 | 140 | 36 | 40 and 8 | 45 | 36 |
+
+q² is in units of (2 pi / L)², D in half of that. With wider ranges the state holds nearly the whole pair amplitude of the theory. At 38 electrons the wider state is 36(11) µHa per electron lower than the
+narrow one (`line`), which puts it at the level of the trained narrow state.
+
+`theory/check_trained.py` compares the state with trained ones, pair by pair. At rs 1 the trained amplitudes are 0.98 to 1.00 times the theoretical ones at 14 electrons and 0.96 to 1.00 times at
 38. The three-electron terms from theory give 17.6(1.1) of the 18.5(1.3) µHa per electron that the trained ones give at 14 electrons when the pair functions can adjust
 (`engine/matrices`, `theory/three_gain.py`).
 

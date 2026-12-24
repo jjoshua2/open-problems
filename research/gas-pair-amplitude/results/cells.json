@@ -10,7 +10,8 @@
    "Coupled cluster with triple excitations gives"
   ],
   "hf": 0.606534,
-  "training": "Started from the numbers of random-phase theory and trained at this cell in stages: pair functions and backflow, then the second-order terms, the lifts and the three-electron terms."
+  "training": "Started from the numbers of random-phase theory and trained at this cell in stages: pair functions and backflow, then the second-order terms, the lifts and the three-electron terms.",
+  "paired": "4.1e-09"
  },
  "sc_14_P_7_7_0.9": {
   "listed": [
@@ -23,7 +24,8 @@
    "Coupled cluster with triple excitations gives"
   ],
   "hf": 0.812311,
-  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell."
+  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell.",
+  "paired": "8.2e-09"
  },
  "sc_14_P_7_7_0.8": {
   "listed": [
@@ -36,7 +38,8 @@
    "Coupled cluster with triple excitations gives"
   ],
   "hf": 1.108453,
-  "training": "Started from our trained state of the same 14 electrons at rs 0.9, scaled to this density, then trained at this cell."
+  "training": "Started from our trained state of the same 14 electrons at rs 0.9, scaled to this density, then trained at this cell.",
+  "paired": "5.1e-09"
  },
  "sc_14_P_7_7_2": {
   "listed": [
@@ -49,7 +52,9 @@
    "Coupled cluster with triple excitations gives"
   ],
   "hf": 0.023039,
-  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell."
+  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell.",
+  "paired": "6.6e-08",
+  "note": " Our energies against their variances point to about -0.00860, so the coupled-cluster value may be too low here."
  },
  "sc_38_P_19_19_1": {
   "listed": [
@@ -62,7 +67,8 @@
    "Coupled cluster with triple excitations gives"
   ],
   "hf": 0.566622,
-  "training": "Started from random-phase theory times ratios that our trained 14-electron state gave, then trained at this cell."
+  "training": "Started from random-phase theory times ratios that our trained 14-electron state gave, then trained at this cell.",
+  "paired": "3.8e-09"
  },
  "sc_38_P_19_19_2": {
   "listed": [
@@ -75,7 +81,8 @@
    "Coupled cluster with triple excitations gives"
   ],
   "hf": 0.01802,
-  "training": "Started from our trained state of the same 38 electrons at rs 1, scaled to this density, then trained at this cell."
+  "training": "Started from our trained state of the same 38 electrons at rs 1, scaled to this density, then trained at this cell.",
+  "paired": "1.5e-09"
  },
  "sc_7_P_7_0_1": {
   "listed": [
@@ -88,6 +95,35 @@
    "Full diagonalization with a coupled-cluster basis correction gives"
   ],
   "hf": 1.1312619,
-  "training": "Started from the numbers of random-phase theory for like spins, then trained at this cell."
+  "training": "Started from the numbers of random-phase theory for like spins, then trained at this cell.",
+  "paired": "5.1e-09"
+ },
+ "sc_14_P_7_7_0.5": {
+  "listed": [
+   3.412684,
+   4e-06
+  ],
+  "exact": [
+   3.412404,
+   1.3e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 3.454894,
+  "training": "Started from the state that theory alone gives for this cell (`theory/derive.py`), then trained at this cell with three steps.",
+  "paired": "8.1e-09"
+ },
+ "sc_14_P_7_7_5": {
+  "listed": [
+   -0.079863,
+   2e-07
+  ],
+  "exact": [
+   -0.08003,
+   5.9e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": -0.058039,
+  "training": "Started from the state that theory alone gives for this cell (`theory/derive.py`), then trained at this cell with three steps.",
+  "paired": "8.3e-10"
  }
 }
