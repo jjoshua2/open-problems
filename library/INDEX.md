@@ -173,7 +173,7 @@ How to add an entry: [README.md](README.md).
 | [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) | open | HEG2D, HEG3D | V-107, F-095, F-097, F-141 |
 | [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) | mixed | HEG2D | E-065, E-066, F-068 |
 | [Put the short-range Jastrow back at the output positions](ideas/contact-repair-after-motion.md) | mixed | HEG2D | E-054, E-057, E-066, F-034, F-068, F-097 |
-| [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) | mixed | Hubbard, tJ, HEG2D, HEG3D | X-exp-fermion-scaling, Q-11, E-134, N-04 |
+| [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) | works | Hubbard, tJ, HEG2D, HEG3D | X-exp-fermion-scaling, X-spin-factor-ed, Q-11, E-134, N-04 |
 | [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) | mixed | HEG2D | E-044, E-045, E-043, V-044, V-045, V-046 … |
 | [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) | mixed | HEG2D, HEG3D | V-002, E-009, E-105, V-088, F-005, F-006 … |
 | [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) | mixed | HEG2D, HEG3D | E-120, V-081, F-122 |
@@ -332,6 +332,7 @@ Our inference unless marked. Each idea page says what would have to change.
 
 **To J1J2:**
 
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
 - [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
 - [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
@@ -342,7 +343,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (mixed on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
@@ -392,7 +392,7 @@ Our inference unless marked. Each idea page says what would have to change.
 
 **To Heisenberg:**
 
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (mixed on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 
