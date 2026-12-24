@@ -1,0 +1,17 @@
+PH equalities 572
+built 9195 43104 1514 [74, 74, 32, 32] seconds 38.450559854507446 RSS 496180
+solver built 43.10315227508545 RSS 770196
+  92.7 s  iteration 500: energy per site -0.527645 (approximate)
+ 142.3 s  iteration 1000: energy per site -0.553185 (approximate)
+ 193.0 s  iteration 1500: energy per site -0.562120 (approximate)
+ 221.6 s  dual value -0.56367657, loss from positivity 9.8e-03, residual 2.4e-08, rounding 3.2e-08
+proposal 0 -0.5734772305074854
+ 222.1 s  dual value -0.56385358, loss from positivity 3.0e-03, residual 2.2e-08, rounding 3.2e-08
+proposal 1 -0.5668100388888836
+ 222.7 s  dual value -0.56397809, loss from positivity 3.3e-04, residual 2.2e-08, rounding 3.2e-08
+proposal 2 -0.5643121634924927
+ 223.4 s  dual value -0.56408990, loss from positivity 1.0e-06, residual 2.3e-08, rounding 3.2e-08
+proposal 3 -0.5640909558257777
+ 224.3 s  dual value -0.56423419, loss from positivity 1.1e-06, residual 2.3e-08, rounding 3.2e-08
+proposal 4 -0.5642353110930721
+{"L": 8, "U": 8, "nf": 32, "variant": "ext12_ph", "it": 1800, "proposal": -0.5640909558257777, "no": [74, 74, 32, 32], "nz": 43104, "neq": 1514, "seconds": 224.29598569869995, "rss_kib": 770196}
