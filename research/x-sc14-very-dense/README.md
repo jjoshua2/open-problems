@@ -13,3 +13,23 @@ Phase b (three-electron terms switched on from zero) blew up at rs 0.7 (fg, ft u
 Chosen states: rs 0.7 `r14_0.7_w`, rs 0.6 `r14_0.6_pa`, rs 0.4 `r14_0.4_pa`, rs 0.3 `r14_0.3_pb`, rs 0.2 `r14_0.2_pb`, rs 0.1 `r14_0.1_pa`, packaged in `states/sc_14_P_7_7_<rs>/`.
 
 Scripts: `start.py`, `train.sh`, `ladder.sh`, `refit.py`, `evaluate.py`, `package.py`, `state.py` + `jstate3.py` (verifier state), `checks/crowd.sh`, `verify/run.sh` (logpsi-check, then verifier v1.14.3 score, seed 1).
+
+## Checkpoint 2026-12-24 06:09 EST (Hubbard)
+
+Own C++ VMC (`evaluate.py`, tau 0.05, 256 chains x 60 draws = 15,360 samples). Energies Ha/e, SE in parentheses in the last digits.
+
+| Cell | State | Uniform start | Crowded 0.3 | Crowded 0.15 | Listed (Ha/e) | Below listed (uHa/e) | Exact (Ha/e) | Above exact (uHa/e) |
+|---|---|---|---|---|---|---:|---|---:|
+| rs 0.7 | r14_0.7_w | 1.5128073(185) | 1.5127123(181) | 1.5131773(204) | 1.51500656(12723) | 2199 +- 224 | 1.51225026 | 557 |
+| rs 0.6 | r14_0.6_pa | 2.2153719(262) | 2.2154789(246) | 2.2154181(267) | 2.21813027(16157) | 2758 +- 307 | 2.21488509 | 487 |
+| rs 0.4 | r14_0.4_pa | 5.6767934(387) | 5.6770681(390) | 5.6770617(395) | 5.68202367(130359) | 5230 +- 1360 | 5.67616479 | 629 |
+| rs 0.3 | r14_0.3_pb | 10.6952829(510) | 10.6958957(480) | 10.6958875(484) | 10.69814504(33944) | 2862 +- 612 | 10.69521435 | 69 |
+| rs 0.2 | r14_0.2_pb | 25.4040078(787) | 25.4049512(781) | 25.4056929(709) | 25.41102697(69153) | 7019 +- 1048 | 25.40487424 | -866 |
+| rs 0.1 | r14_0.1_pa | 106.9024181(1915) | 106.9032838(1778) | 106.8987645(1899) | 106.92948866(260957) | 27071 +- 3237 | 106.90006366 | 2354 |
+
+Split R-hat 0.9985-1.0052 on all uniform and crowded runs; acceptance 0.73. Crowded starts agree with uniform starts within about 2 SE (largest gap: rs 0.2 crowd 0.15, +1685 +- 1060; rs 0.1 crowd 0.15, -3654 +- 2700).
+The rs 0.2 uniform value lies 866 +- 787 uHa/e below the coupled-cluster exact estimate 25.40487424(5); the crowded starts lie at or above it, so this is sampling noise, not a state below the exact energy.
+Exact energies: research/record-book/gas3d/exact.csv (commit 9bbef903).
+
+logpsi-check (verifier v1.14.3) passes on all six packaged states (`verify/logpsi_<rs>.log`).
+Verifier v1.14.3 score, seed 1, 65,536 samples: started on all six at 05:45-05:48 EST, still running at 06:08 EST (rs 0.7 at 32,768/65,536; others 24,576-28,672/65,536), about 25 samples/s under the shared load. PIDs 1846849 (0.7), 1849602 (0.6), 1849772 (0.4), 1849709 (0.3), 1849784 (0.2), 1849835 (0.1). Outputs will be `verify/score_<rs>_seed1.json`.
