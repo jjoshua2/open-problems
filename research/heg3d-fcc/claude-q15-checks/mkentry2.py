@@ -55,7 +55,7 @@ Combined by inverse variance. The runs differ by {z:.1f} combined standard error
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 16 configurations (largest difference {dl:.0e}).
-- On two random and two equilibrated configurations of this state, our log|psi| agrees with the verifier's to a relative {KC[0]}, and our local energy agrees with its forward Laplacian to {KC[1]} microhartree per electron.
+- On two random and two equilibrated configurations of this state, our log|psi| agrees with the verifier's to a relative {KC[0]}, and our local energy agrees with its {'reverse-mode Hessian trace' if c in ('181p','226') else 'forward Laplacian'} to {KC[1]} microhartree per electron.
 - Crowded starts: 128 chains begun with all electrons squeezed to 35%, 55% or 75% of the cell, or half of them in a clump, all relax to {float(k[1])/1e6:.8f} ± {float(k[2])/1e6:.8f}.
 - Separate fresh samples with gradient-guided moves: {float(m[2])/1e6:.8f} ± {float(m[3])/1e6:.8f} ({int(m[1]):,} samples).
 - The two kinetic energies differ by {KT[0][2]:.1f} ± {KT[0][3]:.1f} and {KT[1][2]:.1f} ± {KT[1][3]:.1f} microhartree per electron. The gradient form has a long tail next to the nodes, which finite runs undercount. With that tail summed from its power law the differences are {KT[0][0]:.1f} ± {KT[0][1]:.1f} and {KT[1][0]:.1f} ± {KT[1][1]:.1f}. The energy uses the other form.

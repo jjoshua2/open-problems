@@ -1,0 +1,2 @@
+181p 80 HEG3D/fcc_181_P_181_0_80 logpsi rel diff 9.9e-16 sampler value 8.3e-16 drift after 300 one-electron moves 2.3e-12
+  revrev 207s E [-13991.6 -14179.2  -9446.4  -9389.5] max diff uHa/e: E 2.5e-05 lap 4.2e-11 grad 1.8e-09

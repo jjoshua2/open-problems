@@ -1,1 +1,22 @@
 [heg] HEG3D/fcc_178_P_89_89_50: one-electron Gaussian Metropolis, 128 chains, 178 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 1167665847
+burn-in 633680 moves, step 14.43, 4695s
+4096 E -14434.5 +- 0.9 4728s
+8192 E -14433.7 +- 0.6 4761s
+12288 E -14433.7 +- 0.5 4792s
+16384 E -14434.1 +- 0.5 4822s
+20480 E -14434.0 +- 0.4 4852s
+24576 E -14434.2 +- 0.4 4893s
+28672 E -14434.1 +- 0.3 4937s
+32768 E -14434.1 +- 0.3 4983s
+36864 E -14434.0 +- 0.3 5027s
+40960 E -14434.1 +- 0.3 5071s
+45056 E -14434.2 +- 0.3 5116s
+49152 E -14434.0 +- 0.3 5161s
+53248 E -14433.8 +- 0.2 5204s
+57344 E -14433.9 +- 0.2 5245s
+61440 E -14433.9 +- 0.2 5292s
+65536 E -14433.9 +- 0.2 5342s
+sampling done 5342s
+gate kinetic_paths 501s
+gate kinetic_estimators_gate 0s
+gate continuity_gates 56s
