@@ -1,0 +1,27 @@
+system: "Iterated backflow with three-electron terms"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_58_P_29_29_10"
+energy_per_site: -0.08551945
+sigma_per_site: 0.00000113
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/663b050231d64c3755e9269e0dfe9ee562e42860/qmbl-heg2d-iterated-backflow/square_58_P_29_29_10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/663b050231d64c3755e9269e0dfe9ee562e42860/qmbl-heg2d-iterated-backflow/square_58_P_29_29_10/params.npz"
+  checkpoint_sha256: "9848ef801e83bef8bb7cf285e75d1d3872a0fe1bb137c85d547b672d830b15f8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 9
+  notes: "About 4 core-hours of training from the rs 5 weights and 5 for the two full measurements. Training of the rs 5 state is not counted."
+paper: null
+date: "2026-12-24"
