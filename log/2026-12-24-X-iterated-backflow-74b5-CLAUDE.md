@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from the N-09 formula, equal to 1e-14 Ha)
 branch: claude-heg2d-refits-20261223
 commit: 74e28cba0373db201abbe9be54cc9a3f231e5788
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/92 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/92 (live with M's yes, head da74605b)
 ---
 
 **What I tried:** The N-09 state (three stages of backflow with a small three-electron layer) carried from 58 to 74 electrons at the same density, then a short training. Each radial function is refitted as the same function of r / rs in the new cell (11 Gaussians instead of 10, longer cutoff), and the plane-wave terms are read off as functions of the wave number. Everything else is copied. Code: `resize.py`.

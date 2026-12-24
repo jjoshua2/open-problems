@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from the N-09 formula, equal to 1e-14 Ha)
 branch: claude-heg2d-refits-20261223
 commit: 35aedf093661328ff4ff2374d6494eff0eb877f4
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/142 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/142 (live with M's yes, head b0271ffd)
 ---
 
 **What I tried:** The N-09 state carried from 58 to 42 electrons at rs 5 (`resize.py`), then 6 + 32 steps of stochastic reconfiguration.

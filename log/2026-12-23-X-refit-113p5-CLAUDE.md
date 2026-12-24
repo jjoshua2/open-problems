@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude-heg2d-refits-20261223
 commit: 4f86fa6bac99084d1cc0b606719be4543673cb2c
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/96 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/96 (live with M's yes, head 35ae5a3b)
 ---
 
 **What I tried:** The N-07 refit, with its kernels extended to any closed-shell square cell, polarized or not: pair, shell, layer and backflow coefficients at this size and density, plus the bounded three-electron term with a limit per electron (c tanh(w/c), c = 0.5), by the linear method on direct samples.
