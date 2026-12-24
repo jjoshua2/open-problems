@@ -1,0 +1,45 @@
+{
+ "instance": "HEG3D/sc_54_P_27_27_0.5",
+ "engine_box_L_bohr": 3.0464738926897774,
+ "verifier_box_L_bohr": 3.0464738926897774,
+ "E_engine_minus_verifier_total_Ha": 8.61668203242516e-05,
+ "E_jax_minus_verifier_total_Ha": 0.016629869547955423,
+ "kinetic_engine_minus_verifier_total_Ha": 1.559783413540572e-10,
+ "T_lap_engine_minus_verifier_total_Ha": 1.559783413540572e-10,
+ "T_grad_engine_minus_verifier_total_Ha": 5.047695594839752e-10,
+ "kinetic_jax_minus_verifier_total_Ha": 0.016716036340199025,
+ "max_imag": 0.0,
+ "E_mean_per_e_Ha": -9.467201716715639,
+ "engine_v0": -585.8083869043899,
+ "verifier_madelung_xi": -0.9313381894684569
+}
+Ee [-358.38831963 -696.59707874 -478.7014532 ] 
+Ev [-358.3882913  -696.59699258 -478.70139423] 
+Ej [-358.38574008 -696.58036271 -478.68632065] 
+Te [-347.25501275 -693.1656007  -465.35267655] 
+Tv [-347.25501275 -693.1656007  -465.35267655] 
+{
+ "instance": "HEG3D/sc_54_P_27_27_0.5",
+ "engine_box_L_bohr": 3.0464738926897774,
+ "verifier_box_L_bohr": 3.0464738926897774,
+ "E_engine_minus_verifier_total_Ha": 8.61668022480444e-05,
+ "E_jax_minus_verifier_total_Ha": 0.01662986956603163,
+ "kinetic_engine_minus_verifier_total_Ha": 3.6834535421803594e-11,
+ "T_lap_engine_minus_verifier_total_Ha": 3.6834535421803594e-11,
+ "T_grad_engine_minus_verifier_total_Ha": 1.5338628145400435e-09,
+ "kinetic_jax_minus_verifier_total_Ha": 0.016716036358275232,
+ "max_imag": 0.0,
+ "E_mean_per_e_Ha": -8.716966327663084,
+ "engine_v0": -585.8083869043899,
+ "verifier_madelung_xi": -0.9313381894684569
+}
+Ee [-376.96781556 -614.60794502 -420.57295797] 
+Ev [-376.96778723 -614.60785885 -420.572899  ] 
+Ej [-376.96523601 -614.59122898 -420.55782541] 
+Te [-365.83450868 -611.17646697 -407.22418132] 
+Tv [-365.83450868 -611.17646697 -407.22418132] 
+ "E_jax_minus_verifier_total_Ha": 0.016629869547955423,
+ "kinetic_jax_minus_verifier_total_Ha": 0.016716036340199025,
+ "V_engine_minus_jax_total_Ha": 0.016716036368787712,
+ "V_jax_per_e_uHa": [
+ "V_engine_per_e_uHa": [

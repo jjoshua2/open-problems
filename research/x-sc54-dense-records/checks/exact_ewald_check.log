@@ -1,0 +1,12 @@
+0.5 max |exact Ewald - verifier| total Ha 6.945308825834218e-07  per electron Ha 1.2861683010804107e-08
+1.0 max |exact Ewald - verifier| total Ha 3.4726543418628353e-07  per electron Ha 6.430841373820065e-09
+2.0 max |exact Ewald - verifier| total Ha 1.7363273130399648e-07  per electron Ha 3.215420950074009e-09
+mmax=60 0.5 max |exact Ewald - verifier| total Ha 6.945308825834218e-07  per electron Ha 1.2861683010804107e-08
+mmax=60 1.0 max |exact Ewald - verifier| total Ha 3.4726543418628353e-07  per electron Ha 6.430841373820065e-09
+mmax=60 2.0 max |exact Ewald - verifier| total Ha 1.7363273130399648e-07  per electron Ha 3.215420950074009e-09
+mmax=120 0.5 max |exact Ewald - verifier| total Ha 4.973799150320701e-14  per electron Ha 9.210739167260557e-16
+mmax=120 1.0 max |exact Ewald - verifier| total Ha 2.1316282072803006e-14  per electron Ha 3.9474596431116675e-16
+mmax=120 2.0 max |exact Ewald - verifier| total Ha 2.4868995751603507e-14  per electron Ha 4.605369583630279e-16
+mmax=200 0.5 max |exact Ewald - verifier| total Ha 4.263256414560601e-14  per electron Ha 7.894919286223335e-16
+mmax=200 1.0 max |exact Ewald - verifier| total Ha 2.4868995751603507e-14  per electron Ha 4.605369583630279e-16
+mmax=200 2.0 max |exact Ewald - verifier| total Ha 1.7763568394002505e-14  per electron Ha 3.289549702593056e-16
