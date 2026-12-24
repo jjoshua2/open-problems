@@ -139,3 +139,7 @@ The 492KB head 09566e2 was rejected by the actual 200,000-byte upstream limit (n
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_100_P_50_2 | -1216231/1000000 | -1216231/10000 | HUB-PQG-L10 | ready; exact radical certificate |
+
+### Dec 24: remaining equal-spin and first polarized square HEG2D certificates
+
+[Proof, code, independent exact replay and matched controls](https://github.com/jjoshua2/open-problems/tree/d60c058eb00cd5206f0fb32f0938577f8d3635a5/research/certified-heg2d-compact-square-more). All 19 actual finite rows strictly improve historical and matched Gaussian bounds (minimum matched Gaussian gain 43 µHa/e); 13 remaining equal-spin N74/90/114 and six fully polarized N21. Seven spin/size/stretch geometry and strict CAR norm audits, all 19 root exact scalar endpoints and totals reproduced. Correct one-spin normalization, projected compact planar kernel, credited CAR theorem. This completes 39/39 equal-spin square and 6/30 polarized square, 45/69 total. No new distinct instances or accepted lower-bound category.
