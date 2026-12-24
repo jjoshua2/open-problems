@@ -10,19 +10,30 @@ lattice, N, _, up, down, rs = cell.split("_"); rel = f"qmbl-heg3d-pair-amplitude
 info = json.load(open(here / "results/cells.json"))[cell]                       # listed: best listed value and its error, exact: value, error and source, hf: energy of the plane-wave determinant
 rows = [l.split() for l in open(own)]; e = np.array([float(r[2]) for r in rows]); s = np.array([float(r[4]) for r in rows]); n = np.array([int(r[r.index("samples") + 1]) for r in rows])
 w = 1 / s**2; E = (w * e).sum() / w.sum(); S = w.sum()**-.5; W = np.load(top / rel); numbers = sum(np.count_nonzero(np.triu(W[k])) if k in "va" else np.count_nonzero(W[k]) for k in W.files)
-score = [json.load(open(f)) for f in scores]; ec = info["exact"][0] - info["hf"]; miss = lambda x: 100 * (x - info["exact"][0]) / -ec; blur = 100 * (S**2 + info["exact"][1]**2)**.5 / -ec
+score = [json.load(open(f)) for f in scores]; known = ""                          # what is known about the exact energy, if anything
+if info.get("exact"):
+    exact, blur, source = info["exact"]; ec = info["hf"] - exact; miss = lambda x: 100 * (x - exact) / ec
+    known = f" {source} {exact:.6f} ± {blur:.6f}, so this state misses {miss(E):.2f} ± {100 * (S**2 + blur**2)**.5 / ec:.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%."
 gates = lambda s: "; ".join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s["gates"] if g["status"] != "pass") or "none"
 table = "\n".join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site']:.6f} ± {s['sigma_per_site']:.6f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {gates(s)} |" for s in score)
 theory = info["training"] == "none"                                             # a state written from theory alone
-made = (f"**Nothing was trained.** Every number comes from random-phase theory for this cell and density: `python3 theory/derive.py {info.get('command')}` writes the state in seconds to minutes on one CPU core. No number was fitted, to this cell or to any other." if theory else
-        f"**Training.** {info['training']} Newton steps on the energy, with a curvature that stays finite at the zeros of the state, on 4 CPU cores. The share of a model curvature and the length of each step are chosen on independent walkers.")
+few, law = info.get("collective"), info.get("law")                              # samples, if one step in the collective numbers was all the training; cells of a law that made the state without samples of this cell
+random_phase = f"Random-phase theory for this cell and density gives every number of the state, with nothing fitted: `python3 theory/derive.py {info.get('command')}`, a few minutes on one CPU core."
+if theory:
+    made = f"**Nothing was trained.** Every number comes from random-phase theory for this cell and density: `python3 theory/derive.py {info['command']}` writes the state in seconds to minutes on one CPU core. No number was fitted, to this cell or to any other."
+elif law:
+    made = f"**Theory and a law from smaller cells, nothing trained here.** {random_phase} What this theory misses is the same in cells of every size: all terms of one kind are multiplied by a smooth function of the wave number that is close to 1 and moves away from it like the square root of rs. These functions have about 80 numbers in all, learned from {law} (`research/gas-pair-amplitude/collective`, `law.txt`). No sample of this cell was used to make the state."
+elif few:
+    made = f"**Theory, then one step in 40 numbers.** {random_phase} Then all terms of one kind are multiplied by a common smooth function of the wave number close to 1. These functions have 40 numbers in all, and one Newton step on the energy from {few:,} samples sets them (`research/gas-pair-amplitude/collective`{info.get('step', '')})."
+else:
+    made = f"**Training.** {info['training']} Newton steps on the energy, with a curvature that stays finite at the zeros of the state, on 4 CPU cores. The share of a model curvature and the length of each step are chosen on independent walkers."
 out = f"{root}/submissions/HEG3D/{cell}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
 short = "" if min(s["n_samples"] for s in score) >= 65536 else "\nRuns with fewer than 65,536 samples are shorter than the official ones.\n"; polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
 open(out + "/README.md", "w").write(f"""# Pair amplitude to second order on HEG3D/{cell}
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies are hartree per electron, errors one standard error.
 
-Energy {E:.7f} ± {S:.7f}, from our own sampling. The best listed value is {info['listed'][0]:.7f} ± {info['listed'][1]:.7f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f} ± {blur:.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.{info.get('note', '')}
+Energy {E:.7f} ± {S:.7f}, from our own sampling. The best listed value is {info['listed'][0]:.7f} ± {info['listed'][1]:.7f}.{known}{info.get('note', '')}
 
 **Idea.** In ring (random-phase) theory the ground state is a sum over two particle-hole pairs with energies d and d'. A trial state keeps a polynomial in d and d'. Order 0 is the pair function, order 1 (d + d') is backflow, order 2 has two terms: d d' is the correlated motion of two electrons, d² + d'² is a second-order backflow. Ring theory also gives the share of the correlation energy that each term takes, with no fitted number, and says that the two second-order terms are what the usual states lack most in the dense gas.
 
@@ -59,7 +70,7 @@ Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's o
 
 ## AI involvement
 
-Claude Opus 5.6 in Claude Code found the terms, wrote the code, {'derived' if theory else 'trained'} the state and measured it. The account owner set the goal and the general direction.
+Claude Opus 5.6 in Claude Code found the terms, wrote the code, {'derived' if theory or law else 'trained'} the state and measured it. The account owner set the goal and the general direction.
 """)
 lines = ["Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.", "", "== own measurement (engine/energy): hartree per electron, variance per electron =="] + [l.rstrip() for l in open(own)] + ["", "== op_verify.py logpsi-check (verifier v1.14.3) ==", open(check).read().strip()]
 for f, s in zip(scores, score):
@@ -91,8 +102,8 @@ compute:
   hardware: "4-core Intel Xeon virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: {hours}
-  notes: "Rough estimate of {'deriving the state' if theory else 'training'} and our own measurement. Verifier runs, tests and discarded runs are not counted."
+  notes: "Rough estimate of {'deriving the state' if theory or law else 'training'} and our own measurement. Verifier runs, tests and discarded runs are not counted."
 paper: null
 date: "{date}"
 """)
-print(out, f"{E:.7f} +- {S:.7f}", f"below listed by {(info['listed'][0] - E) * 1e6:.0f} uHa, missing {miss(E):.2f}({100 * blur:.0f})%")
+print(out, f"{E:.7f} +- {S:.7f}", f"below listed by {(info['listed'][0] - E) * 1e6:.0f} uHa", known)

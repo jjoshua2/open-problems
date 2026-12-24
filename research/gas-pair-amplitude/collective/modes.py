@@ -1,9 +1,12 @@
 """Collective changes of a state, for training with about 40 numbers instead of hundreds.
 
-Every kind of term (U, Y, S, T, for unlike and like spins) times smooth functions of the wave number, the lifts times functions of their energy, the three-electron terms as a whole.
+Every kind of term (U, Y, S, T, for unlike and like spins) times smooth functions of the wave number, the lifts times functions of their energy, and "three": stronger three-electron terms
+while the pair terms make room, so that no pair amplitude changes. The longest wave of the cell has numbers of its own, "U1_first" and so on, because it alone depends on the shape of the cell.
 Each change is written like a state file after a line "mode name"; engine/matrices and engine/train read such a file as groups "@file".
 
-usage: modes.py lattice N rs state.txt changes.txt"""
+usage: modes.py lattice N rs state.txt strong.txt changes.txt parts.txt
+  state.txt, strong.txt: theory/derive.py without and with three=1.5
+  changes.txt: the collective changes; parts.txt: single numbers and groups of which they are sums, for engine/matrices, so that one run serves any choice of changes"""
 import os
 import sys
 
@@ -32,38 +35,91 @@ def wave_numbers(lattice, N, count):
         top *= 1.5
 
 
-def modes(lattice, N, rs, state, nodes=NODES):
+def numbers(state):
+    """numbers of a state file by name, ('U', '1', '0') and so on"""
+    return {tuple(w[:-1]): float(w[-1]) for w in map(str.split, open(state)) if w and w[0][0] in 'UYSTL3'}
+
+
+def line(name, x): return ' '.join(name) + ' %.10g' % x
+
+
+def strong_three(state, strong):
+    """100% stronger three-electron terms with the pair terms that go with them"""
+    p, q = numbers(state), numbers(strong)
+    return {k: 2 * (q[k] - p[k]) for k in p}
+
+
+def modes(lattice, N, rs, state, strong, nodes=NODES):
     """list of (name, lines of a state file)"""
-    lines = [l.split() for l in open(state) if l[0] in 'UYSTL3']
-    q, edge = wave_numbers(lattice, N, 1 + max(int(l[2]) for l in lines if l[0] == 'U'))
+    p = numbers(state)
+    q, edge = wave_numbers(lattice, N, 1 + max(int(k[2]) for k in p if k[0] == 'U'))
     radius = edge * {1: .5, 2: 3 ** .5 / 4, 4: 2 ** .5 / 4}[CELLS[lattice]]
     ct = contact(q, radius) * 3 / 4 / np.pi * rs                                # the pair function is U plus the contact term: the whole of it is changed
-    out = []
+    first, out = [], []
     for name in 'UYST':
-        for t in (1, 0):
-            mine = [(int(l[2]), float(l[3])) for l in lines if l[0] == name and int(l[1]) == t]
+        for t in '10':
+            mine = [k for k in p if k[:2] == (name, t)]
             if not mine:
                 continue
-            at = np.array([i for i, _ in mine])
-            f = np.array([x + ((.25 + .25 * t) * ct[i] if name == 'U' else 0) for i, x in mine])
+            at = np.array([int(k[2]) for k in mine])
+            f = np.array([p[k] for k in mine]) + ((.25 + .25 * int(t)) * ct[at] if name == 'U' else 0)
             use = nodes[name][:max(1, np.searchsorted(nodes[name], q[at].max() / KF) + 1)]
             shapes = hats(q[at] / KF, use) if len(use) > 1 else np.ones((1, len(at)))
+            for i, k in enumerate(mine):
+                if at[i] == 0 and f[i]:
+                    first.append((name + t + '_first', [line(k, f[i])]))
             for node, h in zip(use, shapes):
-                if (h * abs(f)).max() > 0:
-                    out.append(('%s%d_%g' % (name, t, node), ['%s %d %d %.10g' % (name, t, i, x) for i, x in zip(at, h * f) if x]))
-    lifts = [l for l in lines if l[0] == 'L']
-    if lifts:
-        energy = np.array([int(l[3]) + int(l[4]) - int(l[1]) - int(l[2]) for l in lifts]) * (2 * np.pi / edge / KF) ** 2
-        f = np.array([float(l[7]) for l in lifts])
-        for node, h in zip(nodes['L'], hats(energy, nodes['L'])):
-            if h.any():
-                out.append(('L_%g' % node, [' '.join(l[:7]) + ' %.10g' % x for l, x in zip(lifts, h * f) if x]))
-    three = [' '.join(l) for l in lines if l[0][0] == '3']
-    return out + ([('three', three)] if three else [])
+                lines = [line(k, x) for k, i, x in zip(mine, at, h * f) if i and x]
+                if lines:
+                    out.append(('%s%s_%g' % (name, t, node), lines))
+    return first + out + lift_groups(p, edge, nodes) + ([('three', [line(k, x) for k, x in strong_three(state, strong).items()])] if any(k[0][0] == '3' for k in p) else [])
+
+
+def lift_groups(p, edge, nodes=NODES):
+    lifts = [k for k in p if k[0] == 'L']
+    if not lifts:
+        return []
+    energy = np.array([int(k[3]) + int(k[4]) - int(k[1]) - int(k[2]) for k in lifts]) * (2 * np.pi / edge / KF) ** 2
+    return [('L_%g' % node, [line(k, x * p[k]) for k, x in zip(lifts, h) if x * p[k]]) for node, h in zip(nodes['L'], hats(energy, nodes['L'])) if h.any()]
+
+
+def parts(lattice, N, state, strong):
+    """every number of U, Y, S, T by itself, the lifts in groups by energy, what "three" does to the lifts, and the three-electron terms by themselves"""
+    p, more = numbers(state), strong_three(state, strong)
+    out = [('_'.join(k), [line(k, 1)]) for k in p if k[0] in 'UYST'] + lift_groups(p, wave_numbers(lattice, N, 1)[1])
+    for name, kind in (('three_lifts', 'L'), ('three_alone', '3')):
+        lines = [line(k, x) for k, x in more.items() if k[0][0] == kind]
+        if lines:
+            out.append((name, lines))
+    return out
+
+
+def write(changes, out): open(out, 'w').write(''.join('mode %s\n%s\n' % (n, '\n'.join(l)) for n, l in changes))
+
+
+def read(f): return [(b.split('\n')[0], b.strip().split('\n')[1:]) for b in open(f).read().split('mode ')[1:]]
+
+
+def combine(changes, names):
+    """matrix that adds up the collective changes from the parts called names"""
+    C = np.zeros((len(changes), len(names)))
+    at = {n: i for i, n in enumerate(names)}
+    for row, (n, lines) in zip(C, changes):
+        if n[:2] == 'L_':
+            row[at[n]] = 1
+            continue
+        for k in ('three_lifts', 'three_alone') if n == 'three' else ():
+            if k in at:
+                row[at[k]] = 1
+        for w in map(str.split, lines):
+            if w[0] in 'UYST':
+                row[at['_'.join(w[:-1])]] += float(w[-1])
+    return C
 
 
 if __name__ == '__main__':
-    lattice, N, rs, state, out = sys.argv[1], int(sys.argv[2]), float(sys.argv[3]), sys.argv[4], sys.argv[5]
-    m = modes(lattice, N, rs, state)
-    open(out, 'w').write(''.join('mode %s\n%s\n' % (a, '\n'.join(b)) for a, b in m))
+    lattice, N, rs, state, strong, changes, single = sys.argv[1], int(sys.argv[2]), float(sys.argv[3]), *sys.argv[4:8]
+    m = modes(lattice, N, rs, state, strong)
+    write(m, changes)
+    write(parts(lattice, N, state, strong), single)
     print(len(m), 'changes:', ' '.join(a for a, _ in m))

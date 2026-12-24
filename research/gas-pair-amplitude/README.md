@@ -57,8 +57,9 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`).
 | 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
 | 14 electrons, rs 2 | -0.008543(5) | -0.00868(3), doubtful | | |
 | 14 electrons, rs 5 | -0.079932(3) | -0.080030(59) | 0.45(27) | 0.76 |
-| 38 electrons, rs 1 | 0.524673(22) | 0.52448(21) | 0.5(5) | 3.4 |
-| 38 electrons, rs 2 | -0.016148(15) | -0.01632(38) | 0.5(1.1) | 2.8 |
+| 38 electrons, rs 0.5 (from theory, nothing trained) | 3.207209(45) | 3.20713(10) | 0.2(2) | 4.7 |
+| 38 electrons, rs 1 | 0.524653(28) | 0.52448(21) | 0.4(5) | 3.4 |
+| 38 electrons, rs 2 | -0.016149(9) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
 
 At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, so the coupled-cluster value looks too low there.
@@ -89,7 +90,9 @@ electrons and 25 for 54.
    one, and it still moves with the k of its orbital. So the state needs a larger amplitude A. For a pair function alone this is the known relation
    1/S = 1/S0 - 2u.
 4. **Unlike spins:** the polynomial u + y(x+x') - s(x²+x'²) + t x x' is fitted to A(q; k, l) over the pairs that no lift covers, with the energy as weight. The lifts
-   carry the rest.
+   carry the rest. In small cells the longest waves have too few different pairs to fix the four numbers one by one (54 electrons: all pairs of the longest wave have the same energy).
+   Then the smallest y, s and t are taken, so that the pair function holds what it can. The pairs do not notice, but three electrons do: with the smallest u, y, s and t instead, one three-electron
+   number came out as 1.33 instead of 0.23, and the energy of 54 electrons at rs 5 was 34(5) µHa per electron higher.
 5. **Like spins:** only the antisymmetric part A(q) - A(q'), q' = L - k, exists, so every function that is the same for q and q' can be added. The energy as weight picks
    the smooth solution: hardly any backflow and half of the pair function. That is why trained states show so little backflow between like spins.
 6. **Three-electron terms** (`three.py`): an electron gets G and G' from two others. Perturbation theory gives this triple excitation the product of two pair amplitudes times
@@ -100,6 +103,7 @@ electrons and 25 for 54.
 | cell | from theory, nothing trained | trained | best listed | exact |
 |---|---:|---:|---:|---:|
 | 14 electrons, rs 1 | 0.568681(16) | 0.568644(11) | 0.568851(1) | 0.568600(15) |
+| 38 electrons, rs 0.5 | **3.207209(45)** | | 3.209426(140) | 3.20713(10) |
 | 38 electrons, rs 1 | 0.524694(24) | 0.524673(22) | 0.525931(40) | 0.52448(21) |
 | 7 electrons, all spins alike, rs 1 | 1.1203616(19) | 1.1203491(19) | 1.1203575(35) | 1.1203461(5) |
 | 14 electrons, rs 0.5 | 3.41248(8) | 3.412439(19) | 3.412684(4) | 3.412404(13) |
@@ -136,11 +140,18 @@ amplitude that changes sign with q and q' counts, and its first term is of secon
 | 114 | 20 and 4 | 140 | 36 | 40 and 8 | 45 | 36 |
 
 q² is in units of (2 pi / L)², D in half of that. With wider ranges the state holds nearly the whole pair amplitude of the theory. At 38 electrons the wider state is 36(11) µHa per electron lower than the
-narrow one (`line`), which puts it at the level of the trained narrow state.
+narrow one (`line`), which puts it at the level of the trained narrow state. From 114 electrons on lifts up to D = 14 pay again: 45 becomes 16 there, and 5 with D = 20. What stays is the
+low-energy part of like spins, for which the state has no lifts. The second-order terms of like spins need only waves with q² up to 3.5 kF² (`like=`), beyond that they change nothing.
 
 `theory/check_trained.py` compares the state with trained ones, pair by pair. At rs 1 the trained amplitudes are 0.98 to 1.00 times the theoretical ones at 14 electrons and 0.96 to 1.00 times at
 38. The three-electron terms from theory give 17.6(1.1) of the 18.5(1.3) µHa per electron that the trained ones give at 14 electrons when the pair functions can adjust
 (`engine/matrices`, `theory/three_gain.py`).
+
+**The same from coupled-cluster equations** (`theory/cluster/`): the pair function goes into the exponent, exp(-U) H exp(U), and the distinguishable-cluster equations
+([Kats and Manby 2013](https://arxiv.org/abs/1305.7451)) for the transformed Hamiltonian, as in [Liao and others 2021](https://arxiv.org/abs/2103.03176), give the pair amplitudes. This needs no sampling
+and gives good energies: 0.56866 at 14 electrons, rs 1 (exact 0.568600(15)), -0.08002 at rs 5 (exact -0.080030(59)), 0.52478 at 38 electrons, rs 1. States made from its amplitudes
+are no better than those of the ring theory: with the forces measured below their energies at 14 electrons come out 4(5) µHa per electron lower at rs 1, 27(9) higher at rs 2 and 126(14) higher
+at rs 5. So all states here come from the ring theory.
 
 **Known before:** the pair function from ring theory (Gaskell; Ceperley) and backflow and three-electron functions without training in the infinite gas
 ([Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165)). We found no source for the second-order terms and the lifts from theory, for step 3

@@ -1,70 +1,93 @@
-"""One law for the collective changes at many densities and sizes: x_m = a_m + b_m sqrt(rs), fitted to forces and curvatures of many cells at once.
+"""One law for the collective changes at all densities and sizes: x_m = a_m + b_m sqrt(rs), fitted to forces and curvatures of many cells at once.
 
-usage: law.py fit "force files" law.txt [ridge]            fits the law, prints the gain in every cell with that cell's size left out of the fit (with one size only: half of the walkers left out)
-       law.py test "force files" "test files" [ridge]      gain of a law from the first files in the cells of the second
-       law.py apply lattice N rs state.txt law.txt out.txt   theory state corrected by the law
-Files: patterns without ending, as in step.py. Gains in uHa per electron, negative = lower energy."""
-import glob
+The numbers of the longest wave of each cell are not part of the law: they are free in the fit and stay 0 when the law is applied.
+
+usage: law.py fit folder "cells" law.txt [ridge]                       fits the law and prints for every cell the gain of a law from the cells of other sizes
+       law.py test folder "cells" folder2 "cells2" [ridge]              gain of a law from the first cells in the second
+       law.py apply lattice N rs theory.txt strong.txt law.txt out.txt  theory state corrected by the law (files of theory/derive.py, see modes.py)
+Gains in uHa per electron, negative = lower energy: of the law alone, of the law with the best numbers for the longest wave, of a step with the cell's own numbers (by halves, see step.py)."""
 import sys
 
 import numpy as np
 
 from modes import modes
-from step import add_curvature, load, move
-
-FORM = lambda rs: np.array([1., rs ** .5])
+from step import add_curvature, load, move, solve
 
 
-def fit(cells, names, ridge, half=None):
+def form(rs): return np.array([1., rs ** .5])
+
+
+def read(f): return {w[0]: np.array(w[1:], float) for w in map(str.split, open(f)) if w[0] != '#'}
+
+
+def at(law, rs): return {n: float(v @ form(rs)) for n, v in law.items()}
+
+
+def split(d, own=3.):
+    """force and curvature on the law's numbers when the numbers of the longest wave follow at their best (own: their ridge, uHa per electron), and what these gain by themselves"""
+    f = np.array([n.endswith('first') for n in d['names']])
+    K, b = d['K'], d['b']
+    names = [n for n, z in zip(d['names'], f) if not z]
+    if not f.any():
+        return names, b, K, 0.
+    Kf = K[np.ix_(f, f)] + np.eye(f.sum()) * own * d['N'] / 1e6
+    Z = np.linalg.solve(Kf, K[np.ix_(f, ~f)])
+    g = b.mean(0)[f]
+    return names, b[:, ~f] - b[:, f] @ Z, K[np.ix_(~f, ~f)] - K[np.ix_(~f, f)] @ Z, -g @ np.linalg.solve(Kf, g)
+
+
+def fit(cells, names, ridge):
     """rows (a_m, b_m). Every cell counts with uHa per electron divided by (1 + rs) / 2, which follows the size of the correlation energy"""
     m, k = len(names), 2
     H, B = np.eye(m * k) * ridge, np.zeros(m * k)
     for d in cells:
         w = 2e6 / d['N'] / (1 + d['rs'])
-        I = np.array([names.index(n) for n in d['names']])
-        b = (d['b'] if half is None else d['b'][8 * half:8 * half + 8]).mean(0) * w
-        v = FORM(d['rs'])
+        mine, b, K, _ = split(d)
+        I = np.array([names.index(n) for n in mine])
+        v = form(d['rs'])
         for p in range(k):
-            B[I * k + p] += v[p] * b
+            B[I * k + p] += v[p] * b.mean(0) * w
             for q in range(k):
-                H[np.ix_(I * k + p, I * k + q)] += v[p] * v[q] * d['K'] * w
+                H[np.ix_(I * k + p, I * k + q)] += v[p] * v[q] * K * w
     return np.linalg.solve(H, B).reshape(m, k)
 
 
-def gain(d, law, names, half=None):
-    x = law[[names.index(n) for n in d['names']]] @ FORM(d['rs'])
-    b = d['b'] if half is None else d['b'][8 * half:8 * half + 8]
-    y = b @ x
-    return (-2 * y.mean() + x @ d['K'] @ x) * 1e6 / d['N'], 2 * y.std(ddof=1) / len(y) ** .5 * 1e6 / d['N']
+def gain(d, law):
+    """energy change with the law alone, its error, and with the best numbers for the longest wave"""
+    x = at(law, d['rs'])
+    unit = 1e6 / d['N']
+    v = np.array([x.get(n, 0.) for n in d['names']])
+    y = d['b'] @ v
+    names, b, K, extra = split(d)
+    w = np.array([x.get(n, 0.) for n in names])
+    return (-2 * y.mean() + v @ d['K'] @ v) * unit, 2 * y.std(ddof=1) / len(y) ** .5 * unit, (-2 * b.mean(0) @ w + w @ K @ w + extra) * unit
 
 
-def read(patterns): return [load(f[:-4]) for p in patterns.split() for f in sorted(glob.glob(p + '.txt'))]
+def make(cells, ridge):
+    names = list(dict.fromkeys(n for d in cells for n in d['names'] if not n.endswith('first')))
+    return dict(zip(names, fit(cells, names, ridge)))
+
+
+def report(cells, laws):
+    for d, law in zip(cells, laws):
+        print('%-10s law %4.0f(%.0f)  and longest wave %4.0f  own numbers %4.0f' % (d['name'], *gain(d, law), solve(d, 10.)[3]))
 
 
 if __name__ == '__main__':
     job, *a = sys.argv[1:]
     if job == 'apply':
-        lattice, N, rs, state, law, out = a
-        x = {w[0]: float(w[1]) + float(w[2]) * float(rs) ** .5 for w in map(str.split, open(law)) if w[0] != '#'}
-        changes = out + '.changes'
-        open(changes, 'w').write(''.join('mode %s\n%s\n' % (n, '\n'.join(l)) for n, l in modes(lattice, int(N), float(rs), state)))
-        move(state, changes, x, out, ', corrected by the law ' + law)
-        sys.exit()
-    ridge = float(a[2]) if len(a) > 2 else 30.
-    cells = read(a[0])
-    tests = read(a[1]) if job == 'test' else []
-    add_curvature(cells + tests)
-    names = list(dict.fromkeys(n for d in cells + tests for n in d['names']))
-    if job == 'test':
-        law = fit(cells, names, ridge)
-        print('  '.join('%s %.1f(%.1f)' % (d['name'], *gain(d, law, names)) for d in tests))
-        sys.exit()
-    for d in cells:
-        rest = [e for e in cells if (e['lattice'], e['N']) != (d['lattice'], d['N'])]
-        if rest:
-            g = [gain(d, fit(rest, names, ridge), names)]
-        else:
-            g = [gain(d, fit(cells, names, ridge, h), names, 1 - h) for h in (0, 1)]
-        print('%s %.1f(%.1f)' % (d['name'], np.mean([z[0] for z in g]), g[0][1] / len(g) ** .5), end='  ')
-    open(a[1], 'w').write('# x = a + b sqrt(rs): share by which each collective change enters. From ' + ' '.join(d['name'] for d in cells) + '\n' + ''.join('%s %.4f %.4f\n' % (n, *v) for n, v in zip(names, fit(cells, names, ridge))))
-    print()
+        lattice, N, rs, theory, strong, law, out = a
+        move(theory, modes(lattice, int(N), float(rs), theory, strong), at(read(law), float(rs)), out, ', corrected by a law from other cells')
+    elif job == 'test':
+        ridge = float(a[4]) if len(a) > 4 else 10.
+        cells, tests = [load(a[0], c) for c in a[1].split()], [load(a[2], c) for c in a[3].split()]
+        add_curvature(cells + tests)
+        law = make(cells, ridge)
+        report(tests, [law] * len(tests))
+    else:
+        folder, cells, out = a[:3]
+        ridge = float(a[3]) if len(a) > 3 else 10.
+        cells = add_curvature([load(folder, c) for c in cells.split()])
+        report(cells, [make([e for e in cells if (e['lattice'], e['N']) != (d['lattice'], d['N'])], ridge) for d in cells])
+        law = make(cells, ridge)
+        open(out, 'w').write('# x = a + b sqrt(rs): share by which each collective change enters. From ' + ' '.join(d['name'] for d in cells) + '\n' + ''.join('%s %.4f %.4f\n' % (n, *v) for n, v in law.items()))

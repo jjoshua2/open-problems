@@ -140,5 +140,19 @@
   "training": "none",
   "paired": "3.6e-08",
   "command": "sc 19 19 0.5 state.txt 36 18 8 4 like=18"
+ },
+ "fcc_54_P_27_27_2": {
+  "listed": [
+   0.00426,
+   2e-05
+  ],
+  "exact": null,
+  "hf": 0.0406196,
+  "training": "theory, then one step in 40 collective numbers",
+  "collective": 2000,
+  "command": "fcc 27 27 2 state.txt 59 30 8 7 like=30",
+  "paired": "9.6e-10",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). No exact energy is known for this cell. A size formula fitted to other cells had put it at about 0.00254 before this run.",
+  "step": " at commit 5e4478cc"
  }
 }

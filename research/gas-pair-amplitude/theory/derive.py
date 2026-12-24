@@ -9,7 +9,7 @@ The state has s(q) = u + y (x+x') - s (x^2+x'^2) + t x x' for every star of q, x
 covers, the lifts carry the rest. Like spins: s(q) - s(q') is fitted to A(q) - A(q'); their s and t end at q^2 = 3.5 kF^2, more changes nothing (left.py). Weight: energy of the excitation.
 Three-electron terms (three.py): what second-order triples need beyond products of pair amplitudes; the pair terms make room for their action on two electrons.
 
-usage: derive.py lattice N_up N_dn rs out.txt [q2max] [q2max of S and T] [Dmax of the lifts] [q2max of the three-electron terms] [like=q2max of S and T between like spins]   ranges in units of (2 pi)^2 / volume^(2/3), N_dn = N_up or 0"""
+usage: derive.py lattice N_up N_dn rs out.txt [q2max] [q2max of S and T] [Dmax of the lifts] [q2max of the three-electron terms] [like=q2max of S and T between like spins] [three=strength of the three-electron terms, 1: theory]   ranges in units of (2 pi)^2 / volume^(2/3), N_dn = N_up or 0"""
 import functools
 import itertools
 import sys
@@ -99,11 +99,13 @@ class Cell:
         jump = lambda F, b: (F(-sea, b) - blocked[:, None] * F(-sea - q, b)) / s.N; left = E(x, sea) @ np.linalg.inv(np.eye(s.up) - jump(E, sea)); one = left @ jump(P, x)
         return left @ jump(E, x) + one + one.T + left @ jump(lambda a, b: jump(P, a).T, sea) @ left.T
 
+    def pair(s, i): return s.T[i] * s.scale[0, i], s.T[i] * s.scale[1, i]
+
     def exponent(s, rounds=30):
         """amplitudes that the state needs for its pair terms, so that with their higher orders they give T; like and unlike spins form the sums and differences of the two kinds"""
         s.amp = []; s.amp_like = []
         for i, T in enumerate(s.T):
-            f = np.zeros(4) if i >= s.nJ else s.now[0][i]; two = T * s.scale[0, i]; one = T * s.scale[1, i]
+            f = np.zeros(4) if i >= s.nJ else s.now[0][i]; two, one = s.pair(i)
             if i >= s.nJ: s.amp.append(one); s.amp_like.append(two); continue
             if not s.down: s.amp.append(one); s.amp_like.append(two - s.excess(i, f)); continue
             X, Y = np.meshgrid(s.d[i], s.d[i], indexing='ij'); w = np.sqrt(X + Y).ravel(); B = s.basis(i, X, Y); A = s.amp_old[i]
@@ -164,9 +166,9 @@ class Cell:
         if only_u: return f[:nu]
         out = np.zeros((s.nJ, 4)); out[:, 0] = f[:s.nJ]; out[:, 1] = f[nu:nu + s.nJ]; out[:s.nL, 2] = f[first[2]:first[3]]; out[:s.nL, 3] = f[first[3]:]; return out
 
-    def three(s, top, count=100000):
+    def three(s, top, count=100000, strength=1.):
         """three-electron terms (three.py) for waves up to top, whose share is taken out of the pair amplitudes"""
-        small = Cell(s.lattice, s.up, s.down, .01, *s.ranges, rounds=1); small.contact_far = np.outer([.25, .5], contact(small.q, small.radius) * 3 / 4 / np.pi * small.rs); return three.terms(s, top, small, count)
+        small = Cell(s.lattice, s.up, s.down, .01, *s.ranges, rounds=1); small.contact_far = np.outer([.25, .5], contact(small.q, small.radius) * 3 / 4 / np.pi * small.rs); return three.terms(s, top, small, count, strength)
 
     def write(s, file, extra=None):
         two = [s.like()] + ([s.unlike()] if s.down else []); lifts = s.lifts(two[1]) if s.down and s.top_lift else {}; ct = contact(s.q[:s.nJ], s.radius) * 3 / 4 / np.pi * s.rs
@@ -186,5 +188,5 @@ if __name__ == '__main__':
     lattice, up, down, rs, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5]; word = dict(a.split('=') for a in sys.argv[6:] if '=' in a); o = [float(a) for a in sys.argv[6:] if '=' not in a]; f = (up / 7) ** (2 / 3)
     c = Cell(lattice, up, down, rs, o[0] if o else round(24 * f), o[1] if len(o) > 1 else round(5 * f), (o[2] if len(o) > 2 else 4) if down else 0, float(word.get('like', 0)))
     if 'ratio' in word: import carry; carry.apply(c, np.loadtxt(word['ratio']))                                                             # trained / theory of a small cell, see carry.py
-    top = o[3] if len(o) > 3 else round(3 * f); extra = c.three(top) if top else None; _, lifts = c.write(out, extra)
+    top = o[3] if len(o) > 3 else round(3 * f); extra = c.three(top, strength=float(word.get('three', 1))) if top else None; _, lifts = c.write(out, extra)
     print('stars', c.nJ, c.nS, '| W/T', np.round([a.mean() / b.mean() for a, b in zip(c.amp[:4], c.T)], 3), '| repulsion', np.round(c.scale[:, :6], 3).tolist(), '| lift classes', len(lifts), 'spread %.1e' % max([np.std(v) for v in lifts.values()] or [0]), '| three-electron terms hold %.2f of what is missing' % extra[2] if extra else '')

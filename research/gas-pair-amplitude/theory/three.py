@@ -122,9 +122,9 @@ def room(c, legs, x):
     return unlike, like
 
 
-def terms(c, top, small, count=100000):
-    """three-electron numbers of the cell c for waves up to top; small: the same cell at small rs. Takes their share out of the pair amplitudes of c"""
+def terms(c, top, small, count=100000, strength=1.):
+    """three-electron numbers of the cell c for waves up to top, times strength; small: the same cell at small rs. Takes their share out of the pair amplitudes of c"""
     n = sum(q2 <= top * c.scale_q * (1 + 1e-9) for q2, _ in c.stars); legs = Legs(c, n); t = Triples(small, n, [small.like()] + ([small.unlike()] if c.down else []), small.contact_far); x = t.fit(count); a, b = simple(c, legs), simple(small, legs); m = legs.m
-    x = x * np.tile((a[:m] * b[:m] + a[m:] * b[m:]) / (b[:m] ** 2 + b[m:] ** 2), 2) * small.rs ** 2; unlike, like = room(c, legs, x)
+    x = x * np.tile((a[:m] * b[:m] + a[m:] * b[m:]) / (b[:m] ** 2 + b[m:] ** 2), 2) * small.rs ** 2 * strength; unlike, like = room(c, legs, x)
     if c.down: c.amp = [A - B for A, B in zip(c.amp, unlike)]
     c.amp_like = [A - B for A, B in zip(c.amp_like, like)]; return legs, x, t.held
