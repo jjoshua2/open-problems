@@ -1,0 +1,18 @@
+# Finite Hubbard coupling-only lower certificates
+
+160 checked QMBL geometries of 166 official metadata IDs; 110 strict improvements over the elementary bound and prior registry, including 108 newly covered research IDs and 2 deterministic exact-reference calibrations. Local-only table uses proved U=8 local cluster witnesses, not newly optimized finite-PQG results. All rigorous LOWER bounds, not variational energies or official record claims. Separate combined finite-PQG table is not counted here. Files local_transfer_all.csv and local_transfer_improved.csv provide exact fractions/site and total, populations, shifts, geometry, comparator, source path/blob, winning witness, coupling λ. Each row has raw rational evaluation and six-decimal outward floor. Exact references are calibration only.
+
+## Proof
+Let T1 be nearest hopping with t1=1, T2 diagonal hopping with t2, D=Σn_up n_down. For target U≥0 and rational λ≥0 with λu≤U:
+H(U,t2) = λ H(u,0) + (1−λ)T1 + T2(t2) + (U−λu)D.
+D is PSD; use exact local H(u=8,0) floor in target density sector and add free-fermion bottom for residual hopping, at same two spin populations. Holds also for λ>1 (negative residual hopping is diagonalized independently); rational λ scanned, not optimized floating point. Valid cluster floors selected after exact translation/gauge cancellation and bond/site coverage tests, including boundary antiperiodicity.
+
+Attractive U<0, even bipartite nearest-neighbor P/PA only: particle-hole down species c_(r↓)→(-1)^(x+y)c†_(r↓). Every nearest bond connects opposite sublattices; CAR antisymmetry preserves signed real hopping even across AP seam. Repulsive Hamiltonian maps to attractive plus |U|N_up. Original N_up=N_down=Nf maps to (Nf,V−Nf) at repulsive half filling with lower constant −|U|Nf/V per site. Local witnesses constrain total particle number independent of spin. validate_mapping.py independently compares exact Fock columns for P and PA 4×4 and 4×6, 6272 columns, confirms constant and sign. No mapping with diagonal hopping, odd periods, or unknown seams.
+
+Free residual: occupied lowest one-particle levels per spin for dispersion −2(1−λ)(cos kx+cos ky)−4t2 cos kx cos ky. kx=2πi/L, ky=2π(j+1/2)/M for PA and 2πj/M for P. Machin rational alternating arctan gives π bracket. Reduce fractional angle r to [0,1/2], use x=r(π_lo+π_hi). 20-term cos Taylor error ≤x^40/40!, plus Lipschitz angle error r(π_hi−π_lo). Clamp [−1,1], outward integer 10^12 bounds; product endpoints and signed integer hopping coefficients lower every orbital. Sorting lower levels and summing lowest exactly at each spin number gives safe lower. Baseline free plus U*min(N_up,N_down)/V for attractive. Exact fractions, no sampling.
+
+## Replay
+inputs.json contains 166 official metadata snapshot rows with source blob SHA, raw conventions, Nf PER SPIN, not total. prior_registry.json is prior registry comparison snapshot. Dependencies older ../qmbl_density_transfer/transfer.py and ../lts_hubbard_gauge/{transfer_joint.py,cert_gauge.py,cert_gauge_joint.py,base.py}, their existing local proof imports; previously archived exact witnesses. Prior density-transfer archive commit 52c28820daf1a7c1f53013afe9032b7f837339e2. See registry HUB33-GF/GJ and weighted cluster witnesses. Run from here:
+    python validate_mapping.py
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python coupling_transfer.py --local-only
+The pure local path reads no fresh finite-PQG results. Excluded four unconfirmed tilted/non-square periods, one PA diagonal seam convention, one additional interaction. All 160 tested floors ≤ listed comparator central values, but no reported energy relied on to prove lower bound.

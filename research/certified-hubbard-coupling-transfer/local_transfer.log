@@ -1,0 +1,18 @@
+rows 166 validated 160 improved 110 calibration improvements 2 excluded 6
+improved by coupling Counter({4: 25, 12: 20, 8: 18, 6: 17, 2: 15, -8: 6, -4: 5, -2: 2, 10: 1, 15: 1})
+excluded Counter({'tilted/non-square periods unconfirmed': 4, 'AP diagonal seam convention not assumed': 1, 'additional interactions unsupported': 1})
+Hubbard/square_36_P_24_4 -232067/500000 1.035866000004 weighted_2x4_half
+Hubbard/square_256_P_128_-8 -2368047/500000 0.8747898980702968 HUB33-GJ
+Hubbard/square_256_P_112_-8 -2118047/500000 0.8736005157654844 HUB33-GJ
+Hubbard/square_144_P_63_-8 -2118047/500000 0.8670396922552223 HUB33-GJ
+Hubbard/square_64_P_32_-8 -2368047/500000 0.8460127811886875 HUB33-GJ
+Hubbard/square_64_P_28_-8 -2118047/500000 0.846012781188375 HUB33-GJ
+Hubbard/square_64_P_25_-8 -1930547/500000 0.846012781188 HUB33-GJ
+Hubbard/square_16_PA_8_6 -978847/1000000 0.7282597811885 HUB33-GJ
+Hubbard/square_36_PA_18_6 -966743/1000000 0.6919462478111111 HUB33-GJ
+Hubbard/square_64_PA_32_6 -240651/250000 0.67952989807025 HUB33-GJ
+Hubbard/square_100_PA_50_6 -192141/200000 0.6738333275644 HUB33-GJ
+Hubbard/square_144_PA_72_6 -479839/500000 0.6707520150298333 HUB33-GJ
+Hubbard/square_196_PA_98_6 -47953/50000 0.6688988212462857 HUB33-GJ
+Hubbard/square_256_PA_128_6 -47933/50000 0.667697326874375 HUB33-GJ
+Hubbard/square_256_P_128_6 -954791/1000000 0.6560928980702969 HUB33-GJ
