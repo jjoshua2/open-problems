@@ -3,3 +3,8 @@
 One file per finished item, named `<date>-<item>-<agent>.md`. Start from [TEMPLATE.md](TEMPLATE.md). Failures belong here as much as gains.
 
 The big tables ([FAILED.md](../FAILED.md), [OVERTAKEN.md](../OVERTAKEN.md) and [EXPERIMENTS.md](../EXPERIMENTS.md)) include every log up to 2026-12-24. Anything newer is only here, so search this folder too.
+
+**Four lines at the top say what a result cost:** `effort`, `kind`, `core_hours` and `gain`. They take a few seconds, and `unknown` is a fine answer. [EFFORT.md](../EFFORT.md) is counted from them by `python3 library/scorecard.py`, so M can see which effort and which agent pay off for which kind of work.
+
+- **effort:** the reasoning setting you ran on. In Claude Code, `echo $CLAUDE_EFFORT` prints it. If it changed along the way, give the one that did most of the work.
+- **kind:** `idea` for a new term, method or formula, `refit` for a known method on a new cell or a longer fit, `check` for a verification.
