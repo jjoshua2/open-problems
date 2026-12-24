@@ -19,7 +19,10 @@ An up electron goes from an occupied wave a to an empty wave A, a down electron 
 | rs 7 | -68903.2 ± 5 (240) | -69037.7 ± 4.1 | -69041.6 ± 1.6 |
 | rs 8 | -63783.0 ± 5 (241) | -63895.3 ± 4.5 | -63901.7 ± 1.3 |
 | rs 9 | -59203.9 ± 3.9 (242) | -59309.7 ± 3.0 | -59310.8 ± 1.2 |
-| 54 electrons, rs 15 | -40351.1 ± 2.1 (no PR) | -40364.9 ± 1.4 | |
+| 54 electrons, rs 3 | -74961 (no PR) | -75098.0 ± 9.7 | |
+| rs 4 | -82278 (no PR) | -82369.7 ± 4.9 | |
+| rs 7.5 | -65445.7 ± 4.6 (no PR) | RS75 | |
+| rs 15 | -40351.1 ± 2.1 (no PR) | -40364.5 ± 1.1 | |
 
 The fuller state comes from `../gas-pair-amplitude` (branch claude/project-thread-lvyxf2). It has pair functions and backflow by reciprocal vector, second-order backflow, pairs
 moving together and lifts. At rs 9 both states give the same energy, at rs 4 the fuller one is 33 lower.
@@ -30,11 +33,14 @@ moving together and lifts. At rs 9 both states give the same energy, at rs 4 the
 - Lifts to higher waves add little: 66 classes instead of 39 gave -82811.9 ± 9.5 at rs 4, a gain of about 5 by reweighting.
 - Newton steps for parameters that move the zeros need the energy itself in the curvature, a ridge (.3 in scaled units) and a step length checked by reweighting. Without the last two the
   energy went up at the fourth step.
+- Lifts carry between densities at 54 electrons: the numbers of rs 15 times (rs/15)^0.7 lowered the energy by about 100 at rs 4 before any training, and those of rs 4 started rs 3 and 7.5.
+- 8,192 samples a step are enough to train this state steadily at 54 electrons. The fuller state ran off there with 12,000 to 16,000.
+- Total spin, measured by swapping opposite spins (`spin.py`): 0.004 ± 0.002 (14 electrons, rs 3), 0.008 ± 0.004 (rs 9), 0.20 ± 0.14 (54 electrons, rs 15). The ground state has 0.
 - The forecast of `screen.py` for further terms at rs 4 was at most 15. The fuller state found 33, so this forecast is too low when many terms are missing at once.
 
 ## Files
 
-`engine3.cpp`, `fn3.py`: sampler and derivatives in closed form. `newton.py`: refit. `energy.py`: fresh samples of a stored state. `screen.py`: forecast for further terms.
+`engine3.cpp`, `fn3.py`: sampler and derivatives in closed form. `newton.py`: refit. `energy.py`: fresh samples of a stored state. `screen.py`: forecast for further terms. `spin.py`: total spin. `carry.py`: lifts for another density.
 `test_lifts.py`: derivatives against automatic differentiation. `entry.py`: leaderboard entry. `data/`: states and energies. Set `REACH=12` to lift into higher waves.
 
     python newton.py start.npz out.npz 14 4 8 .05 "u h p ps fv ft flow lift" 64
