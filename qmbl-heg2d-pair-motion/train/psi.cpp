@@ -6,7 +6,7 @@
 #include <cstring>
 #include <algorithm>
 extern "C" {
-struct Par{int n,nup,K,As,Av,At,Mv,Mt,Mx,H,nl,nG,nk,pair;double rs,L;const double*u,*ws,*wv,*wt,*P,*Q,*Pt,*Qt,*X1,*X2,*X3,*W,*b,*uh,*eta,*cv,*ct,*G,*pw,*pwb,*k,*f0,*f2,*e0,*e2;int nK,nm;const double*Ks,*T;const int*mem;};
+struct Par{int n,nup,K,As,Av,At,Mv,Mt,Mx,H,nl,nG,nk,pair;double rs,L;const double*u,*ws,*wv,*wt,*P,*Q,*Pt,*Qt,*X1,*X2,*X3,*W,*b,*uh,*eta,*cv,*ct,*G,*pw,*pwb,*sw,*swb,*k,*f0,*f2,*e0,*e2;int nK,nm;const double*Ks,*T;const int*mem;};
 }
 static const int M=128;
 static double logdet(double*A,int n,double&sg){double l=0;for(int c=0;c<n;c++){int p=c;double m=std::fabs(A[c*n+c]);for(int r=c+1;r<n;r++){double v=std::fabs(A[r*n+c]);if(v>m){m=v;p=r;}}
@@ -21,7 +21,9 @@ static void one(const Par&q,const double*x,double&la,double&sg){
  double Fp=2.4/std::sqrt(q.rs),Fo=1.5/std::sqrt(q.rs);
  static thread_local double pwx[M*2];
  {std::memset(pwx,0,sizeof(pwx));double C[M],S[M];for(int g=0;g<q.nG;g++){double gx=q.G[2*g],gy=q.G[2*g+1],rc=0,rs_=0;for(int i=0;i<n;i++){double a=gx*X[2*i]+gy*X[2*i+1];C[i]=std::cos(a);S[i]=std::sin(a);}for(int i=0;i<n;i++){rc+=C[i];rs_+=S[i];}
-  U+=q.pw[g]*(rc*rc+rs_*rs_)/n;for(int i=0;i<n;i++){double v=(S[i]*rc-C[i]*rs_)*q.pwb[g]/n;pwx[2*i]+=v*gx;pwx[2*i+1]+=v*gy;}}}
+  U+=q.pw[g]*(rc*rc+rs_*rs_)/n;for(int i=0;i<n;i++){double v=(S[i]*rc-C[i]*rs_)*q.pwb[g]/n;pwx[2*i]+=v*gx;pwx[2*i+1]+=v*gy;}
+  rc=rs_=0;for(int i=0;i<n;i++){double z=i<nup?1:-1;rc+=z*C[i];rs_+=z*S[i];}  // the same for the spin density
+  U+=q.sw[g]*(rc*rc+rs_*rs_)/n;for(int i=0;i<n;i++){double v=(i<nup?1:-1)*(S[i]*rc-C[i]*rs_)*q.swb[g]/n;pwx[2*i]+=v*gx;pwx[2*i+1]+=v*gy;}}}
  for(int l=0;l<q.nl;l++){
   const double*u=q.u+l*2*K,*ws=q.ws+l*2*K*q.As,*wv=q.wv+l*2*K*q.Av,*wt=q.wt+l*2*K*q.At,*eta=q.eta+l*2*K;int As=q.As,Av=q.Av,At=q.At;
   const double*P=q.P+l*q.Mv*Av,*Q=q.Q+l*q.Mv*Av,*Pt=q.Pt+l*q.Mt*At,*Qt=q.Qt+l*q.Mt*At,*X1=q.X1+l*q.Mx*Av,*X2=q.X2+l*q.Mx*Av,*X3=q.X3+l*q.Mx*At,*b=q.b+l*q.H,*uh=q.uh+l*q.H,*cv=q.cv+l*Av*q.H,*ct=q.ct+l*Av*At;

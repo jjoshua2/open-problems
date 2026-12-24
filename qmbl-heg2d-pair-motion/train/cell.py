@@ -18,7 +18,11 @@ ap.add_argument('--until', default='score')
 ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
 ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to add if the source has none')
 ap.add_argument('--seeds', default='101,202')
-ap.add_argument('--python', default=os.environ.get('VERIFIER_PYTHON', sys.executable), help='interpreter of the full runs: one with the versions of jax and numpy the verifier asks for')
+ap.add_argument(
+    '--python',
+    default=os.environ.get('VERIFIER_PYTHON', sys.executable),
+    help='interpreter of the full runs: one with the versions of jax and numpy the verifier asks for',
+)
 a = ap.parse_args()
 os.makedirs(a.folder, exist_ok=True)
 F = lambda name: os.path.join(os.path.abspath(a.folder), name)

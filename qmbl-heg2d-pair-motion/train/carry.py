@@ -71,6 +71,9 @@ new = [cusp(c2, sp, ga) + B2 @ q['u'][sp] for sp, ga in ((0, 1 / 3), (1, 1.0))]
 between = lambda f, power: np.interp(k2, k1, f * k1**power) / k2**power * np.where(k2 > k1[-1] * 1.05, 0, 1)
 if len(p['pw']):
     q['pw'] = g * between(p['pw'], 1.5) + (FT(mean(old), k2) - FT(mean(new), k2)) / np.pi
+if 0 < U2 < N2:  # the same for the spin density: half the difference between like and unlike spins
+    odd = lambda f: (f[0] - f[1]) / 2
+    q['sw'] = g * between(p.get('sw', np.zeros(c1.npw)), 1.5) + (FT(odd(old), k2) - FT(odd(new), k2)) / np.pi
 for l in range(c1.layers):
     if l:
         q[f'u{l}'] = np.stack([fit(g * (B1 @ p[f'u{l}'][sp]), inside, g * p[f'u{l}'][sp]) for sp in (0, 1)])
@@ -90,6 +93,8 @@ for l in range(c1.layers):
     if l == 0:  # Y' = eta r, Y(k) = radial - (pi/2) pwb
         Y = lambda f: -np.cumsum((f * r)[::-1])[::-1] * dr
         q['pwb'] = between(p['pwb'], 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
+        if 'sw' in q:
+            q['swb'] = between(p.get('swb', np.zeros(c1.npw)), 1.0) - (FT(Y(odd(e)), k2) - FT(Y(odd([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
 own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl') if k in p]
 
 for k in own_pair:
@@ -146,11 +151,13 @@ if own_pair:
     print('sum over pairs: mean %.3f in the source, %.3f expected here before scaling; weights scaled by %.3f' % (m, m2, scale))
 print('pw', p['pw'].round(2), '->', q['pw'].round(2))
 print('pwb', p['pwb'].round(3), '->', q['pwb'].round(3))
+if 'sw' in q:
+    print('waves of the spin density', q['sw'].round(2), 'and in the backflow', q['swb'].round(3))
 print(
     'largest weights',
     {k: float(abs(q[k]).max().round(1)) for k in q if abs(q[k]).max() > 4},
     'before',
-    {k: float(abs(p[k]).max().round(1)) for k in q if abs(p[k]).max() > 4},
+    {k: float(abs(p[k]).max().round(1)) for k in p if abs(p[k]).max() > 4},
 )
 same = 'x' in s and (c1.n, c1.nup) == (c2.n, c2.nup)
 x = np.asarray(s['x']) * (c2.L * c2.rs / (c1.L * c1.rs)) if same else start_walkers(c2, 4096, 1)  # the same cell at another density: its walkers, stretched

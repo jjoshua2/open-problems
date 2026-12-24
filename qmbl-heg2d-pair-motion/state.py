@@ -125,6 +125,11 @@ def build(instance):
                 rc, rd = C.sum(0), S.sum(0)
                 U = U + jnp.sum(p['pw'][gi] * (rc**2 + rd**2)) / n
                 xi = (S * rc - C * rd) @ (G * (p['pwb'][gi] / n)[:, None])
+                if 'sw' in p:  # the same for the spin density
+                    z = jnp.where(up, 1.0, -1.0)
+                    rc, rd = (C * z).sum(0), (S * z).sum(0)
+                    U = U + jnp.sum(p['sw'][gi] * (rc**2 + rd**2)) / n
+                    xi = xi + z * ((S * rc - C * rd) @ (G * (p['swb'][gi] / n)[:, None]))
             u = p['u' if l == 0 else f'u{l}']
             s0 = by_spin(B)
             U = U + 0.5 * (jnp.sum(s0[0] @ u[0]) + jnp.sum(s0[1] @ u[1]))

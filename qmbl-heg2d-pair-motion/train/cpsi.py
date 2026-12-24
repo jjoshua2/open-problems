@@ -8,7 +8,7 @@ class Par(C.Structure):
     _fields_ = (
         [(k, C.c_int) for k in 'n nup K As Av At Mv Mt Mx H nl nG nk pair'.split()]
         + [('rs', C.c_double), ('L', C.c_double)]
-        + [(k, D) for k in 'u ws wv wt P Q Pt Qt X1 X2 X3 W b uh eta cv ct G pw pwb k f0 f2 e0 e2'.split()]
+        + [(k, D) for k in 'u ws wv wt P Q Pt Qt X1 X2 X3 W b uh eta cv ct G pw pwb sw swb k f0 f2 e0 e2'.split()]
         + [('nK', C.c_int), ('nm', C.c_int), ('Ks', D), ('T', D), ('mem', C.POINTER(C.c_int))]
     )
 
@@ -36,7 +36,13 @@ class Psi:
 
         A = {key: st(key) for key in 'u ws wv wt P Q Pt Qt X1 X2 X3 W b uh eta cv ct'.split()}
         A.update(
-            G=G, pw=np.asarray(p['pw'])[gi], pwb=np.asarray(p['pwb'])[gi], k=k, **{t: np.asarray(p.get(t, np.zeros(c.K))) for t in ('f0', 'f2', 'e0', 'e2')}
+            G=G,
+            pw=np.asarray(p['pw'])[gi],
+            pwb=np.asarray(p['pwb'])[gi],
+            sw=np.asarray(p.get('sw', np.zeros(c.npw)))[gi],
+            swb=np.asarray(p.get('swb', np.zeros(c.npw)))[gi],
+            k=k,
+            **{t: np.asarray(p.get(t, np.zeros(c.K))) for t in ('f0', 'f2', 'e0', 'e2')},
         )
         for key, a in A.items():
             a = np.ascontiguousarray(a, dtype=float)

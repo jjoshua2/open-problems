@@ -43,7 +43,7 @@ def closed_shell(ns, L):
     return 2 * np.pi / L * k
 
 
-def init_params(c, seed=0, scale=0.02, pair='', lifts=0):
+def init_params(c, seed=0, scale=0.02, pair='', lifts=0, spinwaves=False):
     r = np.random.default_rng(seed)
     p = {}
     p['u'] = np.zeros((2, c.K))
@@ -77,6 +77,8 @@ def init_params(c, seed=0, scale=0.02, pair='', lifts=0):
         p[k] = np.zeros(c.K)
     if lifts:
         p['cl'] = np.zeros(lifts)
+    if spinwaves and 0 < c.nup < c.n:
+        p['sw'], p['swb'] = np.zeros(c.npw), np.zeros(c.npw)
     return p
 
 
@@ -155,6 +157,7 @@ class Model:
         sp = np.array([0] * c.nup + [1] * (n - c.nup))
         s.same = jnp.asarray(sp[:, None] == sp[None])
         s.off = jnp.asarray(~np.eye(n, dtype=bool))
+        s.sz = jnp.asarray(1 - 2 * sp[:, None], dt)
         s.k = [jnp.asarray(closed_shell(c.nup, c.L), dt), jnp.asarray(closed_shell(n - c.nup, c.L), dt)]
         G, gi = shells(c.L, c.npw)
         s.G = jnp.asarray(G, dt)
@@ -190,6 +193,10 @@ class Model:
                 rs_ = S.sum(0)
                 U = U + jnp.sum(p['pw'][s.gi] * (rc**2 + rs_**2)) / n
                 xi = (S * rc - C * rs_) @ (s.G * (p['pwb'][s.gi] / n)[:, None])
+                if 'sw' in p:  # the same for the spin density
+                    rc, rs_ = (C * s.sz).sum(0), (S * s.sz).sum(0)
+                    U = U + jnp.sum(p['sw'][s.gi] * (rc**2 + rs_**2)) / n
+                    xi = xi + s.sz * ((S * rc - C * rs_) @ (s.G * (p['swb'][s.gi] / n)[:, None]))
             else:
                 xi = 0.0
             U = U + 0.5 * jnp.sum(Bs.sum((0, 1)) * p['u' if l == 0 else f'u{l}'][0] + Bo.sum((0, 1)) * p['u' if l == 0 else f'u{l}'][1])
@@ -625,16 +632,20 @@ class Model:
                 rc = Co.sum(0)
                 rs_ = Si.sum(0)
                 g2 = jnp.sum(G * G, 1)
-                pw = p['pw'][s.gi] / n
-                U = U + jnp.sum(pw * (rc**2 + rs_**2))
-                gU = gU + (2 * (Co * rs_ - Si * rc) * pw @ G).reshape(-1)
-                lU = lU + jnp.sum(pw * g2 * (2 * n - 2 * (rc**2 + rs_**2)))
-                Gb = G * (p['pwb'][s.gi] / n)[:, None]
-                v = (Si * rc - Co * rs_) @ Gb  # xi_i = sum_G Gb sin(G(x_i - x_j)) over j
                 cc = Co[:, None] * Co[None] + Si[:, None] * Si[None]  # cos G(x_i-x_j) i,j,G
-                M = jnp.einsum('ijg,ga,gb->iajb', -cc, Gb, G)
-                M = M.at[ii, :, ii, :].add(jnp.einsum('ig,ga,gb->iab', Co * rc + Si * rs_, Gb, G))
-                xi = (xi[0] + v, xi[1] + M.reshape(n, 2, D), xi[2] - 2 * (Si * rc - Co * rs_) @ (Gb * g2[:, None]))
+                for w, wb, z in (('pw', 'pwb', jnp.ones((n, 1))), ('sw', 'swb', s.sz)):  # waves of the density and of the spin density
+                    if w not in p:
+                        continue
+                    rc, rs_ = (Co * z).sum(0), (Si * z).sum(0)
+                    pw = p[w][s.gi] / n
+                    U = U + jnp.sum(pw * (rc**2 + rs_**2))
+                    gU = gU + (2 * z * (Co * rs_ - Si * rc) * pw @ G).reshape(-1)
+                    lU = lU + jnp.sum(pw * g2 * (2 * n - 2 * (rc**2 + rs_**2)))
+                    Gb = G * (p[wb][s.gi] / n)[:, None]
+                    v = z * ((Si * rc - Co * rs_) @ Gb)  # xi_i = sum_G Gb sin(G(x_i - x_j)) over j
+                    M = jnp.einsum('ijg,ga,gb->iajb', -cc * (z * z.T)[..., None], Gb, G)
+                    M = M.at[ii, :, ii, :].add(jnp.einsum('ig,ga,gb->iab', z * (Co * rc + Si * rs_), Gb, G))
+                    xi = (xi[0] + v, xi[1] + M.reshape(n, 2, D), xi[2] - 2 * z * ((Si * rc - Co * rs_) @ (Gb * g2[:, None])))
                 xi = cap3(xi)
                 X = X + xi[0]
                 J = jnp.eye(D).reshape(n, 2, D) + xi[1]
