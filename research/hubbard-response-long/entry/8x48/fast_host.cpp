@@ -273,9 +273,12 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
       put(r, v, h->osg[r] * hopsign(*c, y)); } }
   else {
     #pragma omp parallel reduction(+ : full, nr)
-    { auto& c = h->loc[omp_get_thread_num()]; bool have = false; int osg = 1; std::vector<int8_t> par(L);
+    { auto& c = h->loc[omp_get_thread_num()]; bool have = false; int osg = 1; struct Lone { W1 w; std::vector<int> at; }; static thread_local Lone w1; std::vector<int8_t> par(L);
       #pragma omp for schedule(static)
       for (int64_t r = 0; r < n; r++) { const int8_t* y = &S[r * L]; Val v; if (have && near_value(*c, y, v)) { nr++; put(r, v, osg * hopsign(*c, y)); continue; }
+        { int at[4]; if (r + 1 >= n || differ(L, y, y + L, at, 4) > 4) {      // a row on its own: no need for the matrices that serve its neighbours
+            if ((int)w1.at.size() != h->p.N) { w1.at.resize(h->p.N); w1.w.init(L, h->p.N, h->p.KB); } place(y, L, w1.at.data()); int sg = 1; double cs = 0; double l = eval(h->p, y, w1.at.data(), w1.w, sg, nullptr, h->coef.data(), &cs); full++; if (!(l > -1e299)) { put(r, {-INFINITY, 1}, 1); continue; }
+            const double a = h->c0 + cs; put(r, {l + log(fabs(a)), a < 0 ? -sg : sg}, 1); continue; } }
         const int8_t* p = y; // rows of one parent: take the majority of three; rows further apart move different electrons, so they give the parent itself
           static const int far[4][2] = {{7, 17}, {5, 11}, {3, 7}, {1, 2}}; for (int q = 0; q < 4 && p == y; q++) if (r + far[q][1] < n) { const int8_t *a = y, *b = y + (int64_t)far[q][0] * L, *d = y + (int64_t)far[q][1] * L; for (int i = 0; i < L; i++) par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; int at[2];
             if (differ(L, par.data(), a, at, 2) > 2 || differ(L, par.data(), b, at, 2) > 2 || differ(L, par.data(), d, at, 2) > 2) continue; int nu = 0, nd = 0; for (int i = 0; i < L; i++) { nu += up(par[i]); nd += dn(par[i]); } if (nu + nd == h->p.N && nu * 2 == h->p.N) p = par.data(); }
