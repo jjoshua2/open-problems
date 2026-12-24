@@ -46,7 +46,7 @@ for i in P:
         q,sq=Q.pred(cc,CC,byid[i][0]['N']**.5); add(i,'exact',q,sq,'size law through 14 exact simulation energies, open edges')
 for w,E in {'0.01':0.0738350407763682,'0.015625':0.1034066993198593,'0.0277778':0.1606730834928845,'0.1':0.4407918880140720,'0.166667':2/3,'0.25':0.9301405798288994,'0.28':1.0216440136005173}.items():
     for i in P:
-        if i.startswith('QDot2D/harmonic_2_O_1_1_w') and abs(float(i.split('_w')[1])-float(w))<1e-4: best[i]=(INF[i]['ub']['E']/2,'listed') if INF[i]['ub'] else (9.,'none'); add(i,'exact',E/2,0,'two electrons, solved exactly by two methods')
+        if i.startswith('QDot2D/harmonic_2_O_1_1_w') and abs(float(i.split('_w')[1])-float(w))<1e-4: best[i]=(f(P[i]['listed_energy'])/2,'listed'); add(i,'exact',E/2,0,'two electrons, solved exactly by two methods')
 for r in csv.DictReader(open('sse/results.csv')):
     i,E,sE=r['instance_id'],float(r['energy_per_site']),float(r['sigma'])
     if i.startswith('Heisenberg/square_'): continue          # the size law is sharper there; that run was its blind test

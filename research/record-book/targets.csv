@@ -94,7 +94,6 @@ Hchain/chain_30_O_R3.6_ccpvqz,unscorable,-0.505328733,listed,-0.515438129,2.5e-0
 Hchain/chain_50_O_R3.6_ccpvtz,untouched,-0.50525712,listed,-0.515026,2.0e-04,0.0098,1.933,,size law,basis gain carried over from 10 atoms,
 Hchain/chain_30_O_R3.6_ccpvtz,untouched,-0.5051879,listed,-0.514750967,2.0e-04,0.0096,1.893,,size law,basis gain carried over from 10 atoms,
 HEG3D/sc_162_P_81_81_5,progress,-0.07619,listed,-0.0775664934,,0.0014,1.807,4.88,size law,"electron-gas size formula, best sibling cell",
-ShastrySutherland/square_256_P_J0.7_Jd1,untouched,-0.37642,listed,-0.383182,,0.0068,1.796,,size law,6x6 exact and 12x12,
 HEG3D/sc_54_P_27_27_2,untouched,-0.014046,listed,-0.01429,3.0e-05,0.00024,1.737,0.55,near-exact reference,ph-AFQMC ,
 Heisenberg/kagome-2r3x2r3-4x4_576_P,unscorable,-0.42872,listed,-0.43575,,0.007,1.640,,size law,neighbouring lattice sizes,
 Hchain/chain_50_O_R3.6_ccpvdz,untouched,-0.50467942,listed,-0.512926,1.5e-04,0.0082,1.634,,near-exact reference,published AFQMC,
@@ -288,6 +287,7 @@ HEG3D/sc_66_P_33_33_1,entered,0.572036263,ours,0.570242545,,0.0018,0.314,3.00,si
 HEG2D/square_74_P_37_37_50,entered,-0.019751441,ours,-0.0198121814,,6.1e-05,0.308,0.76,size law,"electron-gas size formula, best sibling cell",
 HEG3D/fcc_178_P_89_89_30,untouched,-0.0225404,listed,-0.0226094,8.6e-06,6.9e-05,0.306,0.81,moved to Gamma,listed fixed-node value with the shell shift put back,
 Hchain/chain_30_O_R1.4_none,progress,-0.541424971,listed,-0.543079553,2.0e-04,0.0017,0.306,,size law,fixed-node value minus its error per atom at 10 atoms,
+QDot2D/harmonic_2_O_1_1_w0.01,unscorable,0.03703,listed,0.0369175204,,0.00011,0.304,,exact,"two electrons, solved exactly by two methods",
 HEG2D/square_69_P_69_0_10,entered,-0.0845113313,ours,-0.0847674977,,0.00026,0.303,2.65,size law,"electron-gas size formula, best sibling cell",
 Hubbard/square_576_P_252_8_t12_-0.2,untouched,-0.74585,listed,-0.74811,,0.0023,0.303,,size law,neighbouring lattice sizes,
 HEG2D/square_90_P_45_45_30,entered,-0.0318413,ours,-0.0319369506,,9.6e-05,0.300,0.77,size law,"electron-gas size formula, best sibling cell",
@@ -427,6 +427,7 @@ J1J2/square_64_P_0.5,untouched,-0.498963477,listed,-0.4992,5.1e-04,0.00024,0.047
 Heisenberg/square_1936_O,untouched,-0.659565,listed,-0.659877544,2.0e-07,0.00031,0.047,,exact,"size law through 14 exact simulation energies, open edges",size law -0.659875
 Hchain/chain_10_O_R3.2_ccpvqz,untouched,-0.52434126,listed,-0.524588515,1.5e-04,0.00025,0.047,,near-exact reference,published MRCI and AFQMC,
 HEG3D/sc_14_P_7_7_1,untouched,0.568850714,listed,0.568598286,1.4e-05,0.00025,0.044,0.42,near-exact reference,CCSDTQ ,
+QDot2D/harmonic_2_O_1_1_w0.1,unscorable,0.2204875,listed,0.220395944,,9.2e-05,0.042,,exact,"two electrons, solved exactly by two methods",
 Heisenberg/square_1600_O,untouched,-0.658657,listed,-0.658929141,1.9e-07,0.00027,0.041,,exact,"size law through 14 exact simulation energies, open edges",size law -0.658927
 Hubbard/rectangular-4x16_64_PO_28_8,untouched,-0.750832813,listed,-0.751140625,1.5e-04,0.00031,0.041,,near-exact reference,DMRG ,
 Heisenberg/square_1296_O,untouched,-0.657523,listed,-0.65777217,1.9e-07,0.00025,0.038,,exact,"size law through 14 exact simulation energies, open edges",size law -0.657773
@@ -462,7 +463,6 @@ QDot2D/harmonic_2_O_1_1_w0.0277778,unscorable,0.080342375,listed,0.0803365417,,5
 HEG2D/square_37_P_37_0_75,passed,-0.01348023,ours,-0.0134811874,,9.6e-07,0.007,0.04,size law,"electron-gas size formula, best sibling cell",
 Hubbard/rectangular-4x8_32_PO_14_8,untouched,-0.736390625,listed,-0.73643125,2.0e-05,4.1e-05,0.006,,near-exact reference,DMRG ,
 HEG3D/rect-3x3x2_36_P_18_18_86.8,untouched,-0.00877159167,listed,-0.0087720743,,4.8e-07,0.006,0.01,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",
-QDot2D/harmonic_2_O_1_1_w0.01,unscorable,0.0369195,listed,0.0369175204,,2e-06,0.005,,exact,"two electrons, solved exactly by two methods",
 J1J2/triangular-XC6x24_144_PO_0.12,unscorable,-0.508191986,listed,-0.508208333,8.2e-06,1.6e-05,0.003,,near-exact reference,DMRG ,
 TFIsing/square_256_P_3.05,untouched,-3.239568,listed,-3.2396502,3.5e-05,8.2e-05,0.003,,exact,our own simulation without a sign problem,
 Hchain/chain_10_O_R10_none,entered,-0.499997794,ours,-0.500007921,1.0e-07,1e-05,0.002,,size law,van der Waals pull and spin exchange between free atoms,
@@ -478,6 +478,7 @@ TFIsing/square_64_P_3.05,untouched,-3.241642,listed,-3.241667,3.8e-05,2.5e-05,0.
 TFIsing/square_441_O_3.2,progress,-3.36672,listed,-3.366745,3.0e-05,2.5e-05,0.001,,exact,our own simulation without a sign problem,
 HEG3D/sc_54_P_27_27_1,untouched,0.52973,listed,0.529726211,3.7e-05,3.8e-06,0.001,0.01,near-exact reference,Transcorrelated FCIQMC ,size law 0.529191
 TFIsing/square_441_O_2.9,progress,-3.09287,listed,-3.0928884,3.4e-05,1.8e-05,0.001,,exact,our own simulation without a sign problem,
+QDot2D/harmonic_2_O_1_1_w0.28,unscorable,0.510825,listed,0.510822007,,3e-06,0.001,,exact,"two electrons, solved exactly by two methods",
 HEG3D/rect-3x3x2_36_P_18_18_87,untouched,-0.00875301667,listed,-0.0087530673,,5.1e-08,0.001,0.00,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",
 TFIsing/square_441_O_4,progress,-4.12694,listed,-4.1269589,2.4e-05,1.9e-05,0.000,,exact,our own simulation without a sign problem,
 Hchain/chain_2_O_R10_none,untouched,-0.5000023,listed,-0.500004496,1.0e-07,2.2e-06,0.000,,size law,van der Waals pull and spin exchange between free atoms,
