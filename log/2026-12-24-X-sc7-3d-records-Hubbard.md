@@ -61,3 +61,18 @@ Plain CI up to 123 plane waves stays above the listed WAP-net values at every rs
 **Next:** Fix the potential fit to 1e-10, stabilize the optimizer (smaller rate, more samples, re-equilibrate after each step), optimize CI coefficients together with the Jastrow by linear method on symmetry-tied coefficients, and add three-electron terms with scaled parameters.
 
 Commit 3ce7da58 on hubbard-x-sc7-3d-records-20261224.
+
+## Checkpoint 4 (2026-12-24 07:45 ET, Hubbard)
+
+**What I tried:** Replaced the fitted Ewald potential of `w3/pol7b.py` by the exact periodic Ewald sum of verifier v1.14.3 (`research/x-sc7-3d-records/w4/pol7c.py`), capped the three-electron field per electron by 2 tanh(w_i/2), grouped the CI determinants into exact cubic-symmetry shells (`w4/shells.py`), and wrote a standardized SR optimizer (`w4/train3.py`: O_k divided by std(O_k), CAP 0.01, damp 0.05, per-parameter move limit 0.05, re-equilibration of 20 sweeps with adaptive step after each update, chunked evaluation). Ran joint optimization of 7 symmetry-tied CI shell weights + Jastrow + backflow (+ 3-body) at rs 10 from the checkpoint-3 K=112 state.
+
+**Result:**
+- Exact Ewald: max pointwise difference to the verifier potential 2.5e-10 (rs 1), 6.3e-11 (rs 2), 3.8e-10 (rs 5), 2.3e-10 (rs 10) uHa/e.
+- Shells: rs 10 202 determinants in 12 shells (first 112 in 7), rs 5 208 in 12, rs 2 and rs 1 244 in 12.
+- rs 10 training-batch energies (listed -53,143.6): with 3-body free and no per-parameter cap: -52,607 +- 124, -52,532 +- 113, then -16,113 +- 2,062 (diverged, f0 drifted to -11). With the per-parameter cap, 3-body frozen: -52,607, -52,264, -52,122, -52,392, -52,559, -52,414 (se about 115-216). No improvement; CI shell weights stayed within 0.2% of the CI values.
+- Cause found: the standardized correlation matrix is nearly singular (eigenvalues 1e-11 to 12), so raw SR steps are huge (q about 4). fv and ft have zero derivative at zero and stay 0; fs duplicates the shell parameters p.
+- No fresh independent VMC, crowding check, packaged state, logpsi-check or verifier score. rs 5, 2, 1 not run; their CI shell files are prepared. Listed values (Ha/e): rs 1 1.1203575(3.5), rs 2 0.110850(1), rs 5 -0.0664225(0.5).
+
+**Next:** truncate small eigenvalues of the SR matrix (below about 1e-3 of the largest) with a line search, start fv/ft nonzero, then independent VMC at rs 10 and rs 5, 2, 1.
+
+Commit daa00cfb0e0f2e122e61ce0a84f5b3db5721b85a on hubbard-x-sc7-3d-records-20261224.
