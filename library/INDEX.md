@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 159 formulas, 107 pieces of code, 63 ideas.
+87 papers and other teams' entries, 159 formulas, 108 pieces of code, 63 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -449,6 +449,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Capped extended state in JAX, with optional neural Jastrow, density triangles and path layers](code/capped-sjb-adapter-with-layers.md) | wavefunction | Grok Bot; cap and path layer by ChatGPT Codex | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 57P/20](code/capped-three-body-sjb-kernel-57p20.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 57P/30](code/capped-three-body-sjb-kernel-57p30.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
+| [C sampler/evaluator for the capped three-body SJB state at 69P/20](code/capped-three-body-sjb-kernel-69p20.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [CASINO: continuum quantum Monte Carlo](code/casino.md) | sampler | R. J. Needs, M. D. Towler, N. D. Drummond, P. Lopez Rios and others | own terms, free for academic and non-profit research, on request; not an open licence | HEG2D, HEG3D |
 | [Oscillator price of density-wave changes, no sampling](code/collective-oscillator.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Standalone compression screen by mean B, with synthetic controls](code/compression-screen-standalone.md) | analysis | Muse | Apache-2.0 | HEG2D |
