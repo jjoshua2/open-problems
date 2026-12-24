@@ -58,9 +58,13 @@ if __name__ == '__main__':
     order = np.concatenate([np.arange(*E.where[k]) for k in keys])
 
     def numbers(x):
-        """derivatives of log|psi| over the numbers, and the weight that undoes the guide"""
+        """derivatives of log|psi| over the numbers, and the weight that undoes the guide. A walker where they overflow (a tight cluster, or right on a zero) counts nothing"""
         o = E.run(p, x, 2)
-        return o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
+        O, w = o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
+        off = ~(np.isfinite(O).all(1) & np.isfinite(w))
+        if off.any():
+            O[off], w[off] = 0, 0
+        return O, w
 
     def move(n, guide):
         global x
@@ -82,7 +86,7 @@ if __name__ == '__main__':
         """force, overlaps and curvatures from fresh samples; the walkers end one move further"""
         global x
         ac = move(a.nst, guide)
-        e = E.energy(p, x)[0]
+        e = np.nan_to_num(E.energy(p, x)[0], nan=1e9, posinf=1e9, neginf=1e9)
         O, w = numbers(x)
         med = np.median(e)
         ok, top = abs(e - med) < bad_(c), 5 * np.mean(np.clip(abs(e - med), 0, 0.3 * esc(c)))
@@ -163,7 +167,7 @@ if __name__ == '__main__':
         for tr in range(8):  # a step must change log|psi| as the linear model says
             pn = unflat(v + lr * q, p, keys)
             l = E.value(pn, x0) - l0
-            l -= np.median(l)
+            l = np.where(np.isfinite(l), l - np.median(l[np.isfinite(l)]), 0)
             pr, top = lr * np.sqrt(w @ u**2 / w.sum()), 8 * np.median(abs(l))
             act = np.sqrt(w @ np.clip(l, -top, top) ** 2 / w.sum())
             if act < 1.5 * pr and np.percentile(abs(l), 98) < 6 * pr:

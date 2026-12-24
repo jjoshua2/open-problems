@@ -129,6 +129,37 @@ def law(cq, Y, nup, ks):
     return sum(jnp.sum(f * jnp.real(a * jnp.conj(b))) for f, a, b in zip(F, *past))
 
 
+def moving(lattice):
+    """two reciprocal vectors of a crystal with lattice vectors p1, p2 (rows, units of rs), and p1, p2 over 2 pi"""
+    (a, b), (c, d) = lattice
+    u = 2 * np.pi / (a * d - b * c)
+    return ((u * d, -u * c), (-u * b, u * a)), lattice / (2 * np.pi)
+
+
+def crystal(p, x, Y, nup, L):
+    """The matrices of a crystal, one for each spin: orbitals around lattice sites, periodic Gaussians of three numbers gk, at the coordinates Y. p['mix']:
+    orbitals made from them, p['extra']: waves for electrons more than sites. With p['lattice'] the crystal as a whole moves with the electrons x:
+    the phases of two of its density waves say where it is, up to a lattice vector, so the total momentum of the state is zero."""
+    n = len(x)
+    if 'lattice' in p:
+        G, P = moving(p['lattice'])
+        a = x @ jnp.array(G).T
+        z = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p.get('wave_down', jnp.ones(2)))
+        Y = Y - jnp.arctan2((z * jnp.sin(a)).sum(0), (z * jnp.cos(a)).sum(0)) @ P
+    out = []
+    for i, y in enumerate((Y[:nup], Y[nup:])[: 1 + (nup < n)]):
+        a = 2 * jnp.pi / L * (y[:, None] - p['site'].reshape(-1, *p['site'].shape[-2:])[i])
+        c, t = jnp.cos(a), jnp.sin(a)
+        m = jnp.exp(p['gk'][0] * (c[..., 0] - 1) + p['gk'][1] * (c[..., 1] - 1) + p['gk'][2] * t[..., 0] * t[..., 1])
+        if 'mix' in p:
+            m = m @ p['mix'].reshape(-1, *p['mix'].shape[-2:])[i]
+        if 'extra' in p:  # cos(k y + phase), k in units of 2 pi / L
+            k = p['extra'].reshape(-1, *p['extra'].shape[-2:])[i]
+            m = jnp.concatenate([m, jnp.cos(2 * jnp.pi / L * y @ k[:, :2].T + k[:, 2])], 1)
+        out.append(m)
+    return out
+
+
 def build(instance):
     q = instance['params']
     nup, n, rs = int(q['N_up']), int(q['N_up']) + int(q['N_dn']), float(q['rs'])
@@ -209,6 +240,11 @@ def build(instance):
             s2 = jnp.sum(xi * xi, -1, keepdims=True) / X_CAP**2
             X, hprev = X + xi * (1 + s2 * s2) ** -0.25, h
         sign, logabs = 1.0, U
+        if 'gk' in p:  # a crystal
+            for m in crystal(p, x.reshape(n, 2) / rs, X, nup, L):
+                s, la = jnp.linalg.slogdet(m)
+                sign, logabs = sign * s, logabs + la
+            return sign, logabs
         for Y, k in zip((X[:nup], X[nup:]), ks):
             ph = Y @ k.T
             s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))

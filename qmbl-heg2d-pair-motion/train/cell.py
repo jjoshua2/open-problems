@@ -1,7 +1,8 @@
 """One cell from a trained state of another cell, all steps in order; a step that is done is skipped, so a stopped run resumes.
-python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 80] [--until train|starts|score] [--pair none]
+python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 80] [--until train|starts|score] [--pair none] [--crystal SITES]
 
 carry   SOURCE (a training file or params.npz of any size and density) becomes a start for this cell
+crystal with --crystal: plane waves are replaced by orbitals around the sites of a crystal (crystal.py)
 sr      a few steps of stochastic reconfiguration (vmc.py), 2,048 walkers
 train   Newton steps with the measured curvature of the energy (newton.py), 4,096 walkers; only these remove wrong total spins at low density
 starts  uniform random starts and tight clusters: does any electron stay trapped?
@@ -22,6 +23,7 @@ ap.add_argument('--until', default='score')
 ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
 ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to add if the source has none')
 ap.add_argument('--law', type=int, default=0, help='1: all lifts by a law of 12 numbers, next to the list; for 58 electrons and more')
+ap.add_argument('--crystal', type=int, default=0, help='sites of a crystal: electrons near the sites of the lowest crystal of the cell instead of a liquid')
 ap.add_argument('--seeds', default='101,202')
 ap.add_argument(
     '--python',
@@ -52,6 +54,8 @@ if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):  # 
 rs = f'{a.rs:g}'
 cfg = '{"layers":3,"K":10,"npw":6,"rs":%s,"nup":%d,"ndn":%d}' % (rs, a.nup, a.n - a.nup)
 step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1', LAW=str(a.law))
+if a.crystal:
+    step('crystal', 'crystal.done', 'crystal.py', F('start.npz'), F('start.npz'), '--sites', str(a.crystal))
 walk = 2.2 * (26 / a.n) ** 0.89
 burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
 sr = '--useavg 0 --ema .9 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()

@@ -121,6 +121,9 @@ class Runner:
         return np.asarray(e).ravel()
 
 
+FIXED = 'site', 'lattice', 'mix', 'extra', 'wave_down'  # of a crystal (crystal.py): not trained
+
+
 def start_walkers(c, nw, seed):
     r = np.random.default_rng(seed)
     k = int(np.ceil(np.sqrt(c.n)))
@@ -241,6 +244,7 @@ if __name__ == '__main__':
         p = {k[2:]: v for k, v in st.items() if k.startswith('p_')}
     elif a.init:
         q = np.load(a.init, allow_pickle=True)
+        p.update({k: q['p_' + k] for k in ('gk', *FIXED) if 'p_' + k in q})  # a crystal
         for k in p:
             if 'p_' + k in q and q['p_' + k].shape == p[k].shape:
                 p[k] = q['p_' + k]
@@ -248,7 +252,7 @@ if __name__ == '__main__':
                 print('new', k, end=' ')
                 if k[:2] in ('uh', 'cv'):
                     p[k] = p[k] * a.newscale
-    keys = classic_keys(c) if a.keys == 'classic' else sorted(p)
+    keys = classic_keys(c) if a.keys == 'classic' else sorted(set(p) - set(FIXED))
     R = Runner(c, keys, Engine(c, p) if a.engine and Engine else None)
     # A lift of low energy relaxes over 1 / (time step x energy) steps of stochastic reconfiguration, far too slowly. It takes a damped Newton step instead,
     # with the free electrons' lift energy as the curvature
