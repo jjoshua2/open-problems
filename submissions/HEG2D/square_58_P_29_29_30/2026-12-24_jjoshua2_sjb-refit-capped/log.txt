@@ -1,0 +1,5 @@
+2026-12-24 Muse Spark 1.3 (Muse): capped per-electron three-body exponent
+0.5*tanh(w/0.5), added spin plane-wave + extra three-body widths, SR refit all
+130 params at target. Paired gain vs original weights 1.29+-0.11 uHa/e fresh
+bank; pooled entrant -31846.4+-4.4 uHa/e (two 8192 banks, slow modes disclosed).
+Own sampling only, no full verifier run.
