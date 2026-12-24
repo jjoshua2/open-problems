@@ -16,6 +16,7 @@ static double pfaff(double* a, int n, double* lg, int* sg) {      // destroys a;
       for (int j = k + 2; j < n; j++) o[j] += f * x[j] - g * y[j]; }
   } return p; }
 template <class R> struct PChain {
+  double rr = 0;
   const Model* m; const double* F; int L, N, C, KB, D; std::vector<int8_t> s; std::vector<int> at, idx, slot, code[2]; std::vector<double> E, fq, fs, fp, Rm, A2, work; std::vector<R> Om, ob, ot, EY, BU; bool ca = false; std::vector<std::vector<std::pair<int, int>>> r5; std::vector<I> piv; double lj, lpf; int sg; Rng r; long acc = 0, prop = 0;
   int a, b, na, nb_, n; double dj, ratio; int nA, A[24], ncode[24]; double nE[24][ES], dE[24][ES]; std::vector<std::vector<std::pair<int, double>>> bl; double K[4 * RM * RM]; int nR, Rk[4], Rn[4]; bool mv[4];
   std::vector<double> Fd;
@@ -105,8 +106,8 @@ template <class R> struct PChain {
       for (int q = 0; q < D; q++) o[q] += f * w[q]; };
     for (int c = 0; c < C; c++) { for (int e = 0; e < ES; e++) { double x = E[(size_t)c * ES + e]; if (x != 0) axpy(&EY[(size_t)c * D], -x, &Om[(size_t)(N + m->tg[c * ES + e]) * D]); }
       int t = c / L; for (auto& e : m->rB[c - t * L]) { int k = idx[t * L + e.first]; if (k >= 0) axpy(&BU[(size_t)c * D], -m->b[e.second], &Om[(size_t)k * D]); } } }
-  double eloc() { cache(); ca = true; double e = 0; for (int i = 0; i < L; i++) if (s[i] == 3) e += m->U; for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->nn[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) e -= prepare(i, j, s[i] ^ bit, s[j] ^ bit); }
-    if (m->t2 != 0) for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->dg[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) e -= m->t2 * prepare(i, j, s[i] ^ bit, s[j] ^ bit); }
+  double eloc() { cache(); ca = true; rr = 0; double e = 0; for (int i = 0; i < L; i++) if (s[i] == 3) e += m->U; for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->nn[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) { double v = prepare(i, j, s[i] ^ bit, s[j] ^ bit); e -= v; rr += v * v; } }
+    if (m->t2 != 0) for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->dg[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) { double v = m->t2 * prepare(i, j, s[i] ^ bit, s[j] ^ bit); e -= v; rr += v * v; } }
     ca = false; return e; }
   double logpsi() const { return lpf + lj; }
 };
@@ -132,7 +133,7 @@ int peval2(const Pars* p, const double* F, int n, const int8_t* conf, double* oe
     for (int z = 0; z < n; z++) { memcpy(c.s.data(), conf + (size_t)z * L, L); if (!c.refresh()) { bad++; ol[z] = -INFINITY; osg[z] = 0; if (oe) oe[z] = NAN; continue; } ol[z] = c.logpsi(); osg[z] = c.sg;
       if (nF) { int N = m.N; for (int i = 0; i < N; i++) memcpy(&Q[(size_t)i * N], &c.Om[(size_t)i * c.D], sizeof(double) * N); gemm(0, 0, N, C, N, 1.0, Q.data(), N, c.Rm.data(), C, 0.0, X.data(), C); gemm(1, 0, C, C, N, 1.0, c.Rm.data(), C, X.data(), C, 0.0, H.data(), C);      // H = R^T Q R; d log Pf = 1/2 tr(Q R dF R^T)
         for (int f = 0; f < nF; f++) { const double* d = dF + (size_t)f * C * C; double v = 0; for (size_t q = 0; q < H.size(); q++) v -= H[q] * d[q]; O[(size_t)z * nF + f] = .5 * v; } }
-      if (oe) oe[z] = c.eloc(); } }
+      if (oe) { oe[z] = c.eloc(); if (RR) RR[z] = c.rr; } } }
   return bad; }
 // peval2 with the derivatives of all tables as well: classes as in ceval, where cO now stands for F <- (1 + X) F (1 + X)^T; the nF pair directions follow at O[n][nP ...]
 int peval3(const Pars* p, const double* F, int n, const int8_t* conf, double* ol, int* osg, int nP, const int* cb, const int* cf0, const int* cfm, const int* chop, const int* ckap, const int* cja, const int* cO, const float* gO, const int* cJ, int nF, const double* dF, float* O) {
