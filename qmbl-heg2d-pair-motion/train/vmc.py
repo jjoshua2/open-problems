@@ -8,6 +8,12 @@ os.environ.setdefault(
 import sys, time, json, argparse, numpy as np, jax, jax.numpy as jnp, scipy.linalg as sl
 from model import *
 
+try:
+    from engine import Engine
+except Exception as e:  # no compiler, or a processor without AVX-512
+    print('no compiled engine:', e)
+    Engine = None
+
 ND = jax.local_device_count()
 
 
@@ -27,9 +33,13 @@ def unflat(v, p, keys):
 
 
 class Runner:
-    def __init__(s, cfg, keys):
+    """Moves, energies and derivatives of the walkers. With an engine (engine.py, compiled, about 7 times faster) the JAX functions stay unused"""
+
+    def __init__(s, cfg, keys, engine=None):
         cap2 = 25 * (5 / cfg.rs) ** 1.55
         s.c = cfg
+        s.eng = engine
+        s.cap2 = cap2
         s.m = Model(cfg)
         s.keys = keys
         L = cfg.L * cfg.rs
@@ -75,18 +85,33 @@ class Runner:
             g = jax.grad(lambda q: m4.logpsi({**p, **q}, x)[1])({k: p[k] for k in keys})
             return jnp.concatenate([g[k].ravel() for k in keys])
 
-        s.og = jax.pmap(lambda p, x: jax.lax.map(lambda y: og(p, y), x), in_axes=(None, 0))
-        s.lp = jax.pmap(lambda p, x: jax.lax.map(lambda y: m.logpsi(p, y)[1], x), in_axes=(None, 0))
+        s.og_ = jax.pmap(lambda p, x: jax.lax.map(lambda y: og(p, y), x), in_axes=(None, 0))
+        s.lp_ = jax.pmap(lambda p, x: jax.lax.map(lambda y: m.logpsi(p, y)[1], x), in_axes=(None, 0))
 
     def sh(s, x):
         return x.reshape(ND, -1, *x.shape[1:])
 
     def sample(s, p, x, key, tau, nst):
+        if s.eng:
+            return s.eng.sample(p, x, tau, nst, s.cap2, int(jax.random.bits(key, dtype=jnp.uint32)))
         k = jax.random.split(key, len(x))
         y, a = s.move(s.f32(p), s.sh(jnp.asarray(x, jnp.float32)), s.sh(k), jnp.float32(tau), nst)
         return np.asarray(y, dtype=np.float64).reshape(x.shape), float(np.mean(a))
 
+    def og(s, p, x):
+        """derivatives of log|psi| over the numbers in s.keys, per walker"""
+        if s.eng:
+            return s.eng.numbers(p, x, s.keys).astype(float)
+        n = int(np.ceil(len(x) / ND) * ND)
+        y = np.concatenate([x] * ND)[:n]
+        return np.asarray(s.og_(s.f32(p), s.sh(jnp.asarray(y, jnp.float32))), dtype=np.float64).reshape(n, -1)[: len(x)]
+
+    def lp(s, p, x):
+        return s.eng.value(p, x) if s.eng else np.asarray(s.lp_(p, s.sh(x))).ravel()
+
     def energy(s, p, x, single=False):
+        if s.eng:
+            return s.eng.energy(p, x)[0]
         if single:
             with jax.enable_x64(False):
                 e, l = s.el4({k: np.asarray(v, np.float32) for k, v in p.items()}, s.sh(np.asarray(x, np.float32)))
@@ -198,6 +223,7 @@ if __name__ == '__main__':
     ap.add_argument('--pair', default='')
     ap.add_argument('--lifts', type=int, default=0, help='classes of opposite-spin pair lifts (state.lift_table)')
     ap.add_argument('--spinwaves', type=int, default=1, help='waves of the spin density, next to those of the density')
+    ap.add_argument('--engine', type=int, default=1, help='the compiled engine; 0: JAX')
     ap.add_argument('--newton', type=float, default=0.3, help='damping of the Newton step of the lifts')
     a = ap.parse_args()
     a.shrink = 1.0
@@ -221,7 +247,7 @@ if __name__ == '__main__':
                 if k[:2] in ('uh', 'cv'):
                     p[k] = p[k] * a.newscale
     keys = classic_keys(c) if a.keys == 'classic' else sorted(p)
-    R = Runner(c, keys)
+    R = Runner(c, keys, Engine(c, p) if a.engine and Engine else None)
     # A lift of low energy relaxes over 1 / (time step x energy) steps of stochastic reconfiguration, far too slowly. It takes a damped Newton step instead,
     # with the free electrons' lift energy as the curvature
     curv = np.zeros(flat(p, keys).size)
@@ -285,7 +311,7 @@ if __name__ == '__main__':
         t1 = time.time()
         e = R.energy(p, x, single=True)
         t2 = time.time()
-        O = np.asarray(R.og(R.f32(p), R.sh(jnp.asarray(x, jnp.float32))), dtype=np.float64).reshape(len(x), -1)
+        O = R.og(p, x)
         t3 = time.time()
         med = np.median(e)
         w = 5 * np.mean(np.clip(abs(e - med), 0, 0.3 * esc(c)))
@@ -309,10 +335,7 @@ if __name__ == '__main__':
         Om = O.mean(0)
         O = O - Om
         if len(xb):
-            nb = int(np.ceil(len(xb) / ND) * ND)
-            xp = np.concatenate([xb] * ND)[:nb]
-            Ob = np.asarray(R.og(R.f32(p), R.sh(jnp.asarray(xp, jnp.float32))), dtype=np.float64).reshape(nb, -1)[: len(xb)]
-            O = np.concatenate([O, Ob - Om])
+            O = np.concatenate([O, R.og(p, xb) - Om])
             ec = np.concatenate([ec, np.full(len(xb), med + (a.push * esc(c)))])
         sd = np.sqrt((O**2).mean(0) + a.floor**2)
         sc = sd if sc is None else np.maximum(0.9 * sc + 0.1 * sd, sd)
@@ -321,7 +344,7 @@ if __name__ == '__main__':
         y = a.mu * prev * sc
         Tm = O @ O.T
         v = flat(p, keys)
-        l0 = np.asarray(R.lp(p, R.sh(x))).ravel()
+        l0 = R.lp(p, x)
         for tr in range(8):  # accept a step only if log psi really moves as the linear model says
             M = Tm.copy()
             M[np.diag_indices(len(M))] += lam
@@ -331,7 +354,7 @@ if __name__ == '__main__':
             nm = lr * np.linalg.norm((O @ d)[:N])
             lr *= min(1, a.clip / nm)
             q = unflat(v + lr * d / sc, p, keys)
-            l = (np.asarray(R.lp(q, R.sh(x))).ravel() - l0)[ok]
+            l = (R.lp(q, x) - l0)[ok]
             l = l - np.median(l)
             act = float(np.sqrt(np.mean(np.clip(l, -8 * np.median(abs(l)), 8 * np.median(abs(l))) ** 2)))
             u_ = (O @ d)[:N][ok] * np.sqrt(N)

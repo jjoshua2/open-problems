@@ -3,7 +3,7 @@ from vmc import *
 s = dict(np.load(sys.argv[1], allow_pickle=True))
 c = make_cfg(**json.loads(str(s['cfg'])))
 p = {k[2:]: np.asarray(v) for k, v in s.items() if k.startswith('p_')}
-R = Runner(c, sorted(p))
+R = Runner(c, sorted(p), Engine(c, p) if Engine else None)
 L = c.L * c.rs
 r = np.random.default_rng(31)
 x = r.uniform(size=(2048, 2 * c.n)) * L
@@ -13,7 +13,7 @@ for i, (mc, n) in enumerate([(f_ * float(s['mc']), n_) for f_, n_ in [(0.02, 40)
     key, k = jax.random.split(key)
     x, a = R.sample(p, x, k, mc, n)
     e = R.energy(p, x) / c.n * 1e6
-    l = np.asarray(R.lp(p, R.sh(x))).ravel()
+    l = R.lp(p, x)
     b = abs(e - np.median(e)) > bad_(c) / c.n * 1e6
     print(
         i,

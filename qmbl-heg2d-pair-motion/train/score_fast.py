@@ -1,7 +1,8 @@
 """The verifier's own evaluate() for the electron gas (its sampler, gates and statistics, unmodified files), with two
-changes: (1) inside collect() the local energy comes from our hand-written forward Laplacian instead of the generic one
-(checked against the verifier's own on NCHECK of the recorded samples), (2) finished energy blocks and sampler states are
-saved so a killed run resumes. score_fast.py STATE_PARAMS.npz SEED OUT.json [second] [min_samples]"""
+changes: (1) inside collect() the local energy comes from our hand-written forward Laplacian instead of the generic one, in
+double precision and compiled (energy.hpp; without a compiler model.py's), checked against the verifier's own on 64 of the
+recorded samples, (2) finished energy blocks and sampler states are saved so a killed run resumes. score_fast.py STATE_PARAMS.npz SEED OUT.json [second] [min_samples]
+"""
 
 import os, sys
 
@@ -84,6 +85,18 @@ def parts(x):
 
 
 fast = pm(parts)
+if not os.environ.get('SLOW'):
+    try:
+        from engine import Engine
+
+        E = Engine(c, p, 'double')
+
+        def fast(x):
+            e, _, _, l, g = E.energy(p, x.reshape(-1, x.shape[-1]))
+            return e, l + g, -g
+
+    except Exception as e:
+        print('no compiled energy:', e)
 cache = out + '.blocks'
 os.makedirs(cache, exist_ok=True)
 orig = CT.local_energy_parts_fn

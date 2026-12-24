@@ -1,2 +1,3 @@
 libpsi.so
-__pycache__/
+libengine*
+__pycache__

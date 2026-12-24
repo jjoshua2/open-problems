@@ -21,7 +21,7 @@ for i in range(N):
     j = np.argsort((d**2).sum(1))[: m[i]]
     X[i, j] = o + d[j] * f[i] + r.normal(size=(m[i], 2)) * 0.02 * c.rs
 x = (X % L).reshape(N, -1)
-lp = lambda x: np.asarray(R.lp(p, R.sh(x))).ravel()
+lp = lambda x: R.lp(p, x)
 l = lp(x)
 lp0 = l.copy()
 ref = lp(s['x'][:1024])

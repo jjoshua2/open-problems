@@ -7,7 +7,7 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Lengths
     psi(x) = exp(U) [ 1 + sum_{i up, j down} ( T_ab(r_ij) d_ia d_jb + S_ab(r_ij) (d_ia d_ib + d_ja d_jb) )
                         + sum_{k,l -> K,L} c(k,l,K,L) (wave k of D_up replaced by K, wave l of D_down replaced by L) ] D_up(X) D_down(X)
 
-- `U`, `X(x)`: positive factor and moved coordinates of N-09's form (three rounds of backflow with three-electron features, `qmbl-heg2d-iterated-backflow` on branch `claude-n09-heg2d-58-rs5-20261223`).
+- `U`, `X(x)`: positive factor and moved coordinates of N-09's form (three rounds of backflow with three-electron features, `qmbl-heg2d-iterated-backflow` on branch `claude-n09-heg2d-58-rs5-20261223`). Since 2026-12-24 both also hold the six longest waves of the spin density, next to those of the density.
 - `d_ia`: derivative of the two determinants with respect to component a of the moved coordinate of electron i.
 - `T_ab(r) = f0(r) delta_ab + f2(r) (n_a n_b - delta_ab / 2)`, `n` the direction from i to j on the bare coordinates; `S_ab` the same with `e0`, `e2`. Ten numbers for each of the four radial functions.
 - `k, l`: occupied waves; `K, L`: empty waves with the same total momentum. One number `c` for each class of such lifts: lift energy `D = K^2 + L^2 - k^2 - l^2`, transfer `(K - k)^2` and the four shells.
@@ -30,9 +30,15 @@ The first sum holds what happens over a short time. The expansion in `q.(k - k')
 
 We looked for them by linear response: all 1,472 opposite-spin and 348 like-spin lifts with waves up to `K^2 = 10 (2 pi / L)^2`, in 161 classes, on samples of the state that had the first sum trained in (26 electrons, rs 10). One class stood out by 18 standard errors: `k^2 = 2, l^2 = 4 -> K^2 = L^2 = 5`.
 
-Trained, their amplitudes follow a simple rule. In units of rs, times the area of the cell and divided by the usual value of the bracket, `-c` is about `6 exp(-0.6 D) (1 - 1.1 exp(-q^2))`. It hardly depends on the momentum transfer except at the smallest ones, as for a contact repulsion. It is the same at rs 10 and rs 20, as for hard disks. For equal spins it is zero, which is what a contact interaction gives. `train/carry.py` uses this rule to start other sizes.
+Trained, their amplitudes follow a simple rule. In units of rs, times the area of the cell and divided by the usual value of the bracket, `-c` is about `6 exp(-0.6 D) (1 - 1.1 exp(-q^2))`. It hardly depends on the momentum transfer except at the smallest ones, as for a contact repulsion. It is the same at rs 10, 20 and 30 within the errors (`train/rule.py`), as for hard disks. For equal spins it is zero, which is what a contact interaction gives. `train/carry.py` uses this rule to start other sizes.
 
 Ordinary training misses these lifts. A mode of energy `D` relaxes over `1 / (time step x D)` steps of stochastic reconfiguration, here hundreds. `train/vmc.py` gives them a damped Newton step with the lift energy as the curvature.
+
+What screening theory says about both sums is worked out in `research/gas-pair-amplitude` (branch `claude/project-thread-lvyxf2`, commit 3da4a4ef, another thread of this project). Its ring amplitude `-V(q) / (d + d')`, with `d` and `d'` the energies of the two electrons' lifts, gives the pair factor, backflow and the first sum as its orders 0, 1 and 2, and the strongest class of lifts above as what these orders leave out: -2.66 with no fitted number, against about -3 here.
+
+## Cells with all spins alike
+
+Both sums belong to opposite spins and are left out. What remains is N-09's form with one determinant.
 
 ## Results so far
 
@@ -45,19 +51,50 @@ Averages over the last steps of training unless stated.
 
 On 10,240 shared samples (`train/compare.py`) the first sum lowered the energy at rs 10 by 33.6 ± 5.0.
 
+Full runs with the official sampler, gates and statistics, two per cell (128 chains, 65,536 samples each):
+
+| cell | energy | listed | best open entry before |
+| --- | --- | --- | --- |
+| 26 electrons, rs 20 | -46445.4 ± 0.6 | -46234.3 | -46346.0 ± 9.0 |
+| 26 electrons, rs 30, with spin waves | -32006.4 ± 0.3 | -31849.9 | -31982.3 ± 0.7 |
+
+At rs 30 the first run took 131,072 samples: at 65,536 it gave -32007.5 ± 0.5, but log|psi| of its chains had not mixed well enough for the verifier's gate (R-hat 1.057, limit 1.05).
+
+## How far from the exact energy
+
+26 electrons, rs 10, own projection runs from the trained state:
+
+- With its zeros held fixed the energy falls by 18 ± 3, to -85743 ± 2. That part sits in the positive factor.
+- With the zeros released it falls by another 3 ± 6 within the time the signal lasts.
+
+So the state is about 20 ± 10 above the exact energy, 0.07% of the correlation energy. What a further term of the positive factor would gain, by linear response on the state's own samples:
+
+| term | gain |
+| --- | --- |
+| waves of the spin density, 5 numbers (now in the state) | 2.1 ± 0.4 |
+| 891 three-electron terms | 2.4 ± 0.5 |
+| functions of the electrons' velocities | 1.1 ± 0.4 |
+| bend of the state across its own zeros | 2.3 ± 0.4 |
+| the state's own local energy, one number | 8.1 ± 0.6 |
+
+The last one costs a second evaluation of the local energy for every value of the state. It is what is left when the energies of the determinants and of the positive factor cancel, so it depends on all electrons at once.
+
 What gained little or nothing on top: the first sum for equal spins, its third order, lifts of equal spins, and the sum over pairs replaced by an exponential-like function of itself.
 
 ## Running it
 
 CPU only. `train/cell.py` takes a trained state of any cell and does the rest: carry, train, look for trapped electrons, two full runs with the official verifier's sampler, gates and statistics.
 
-    VERIFIER=<folder with op_verify.py> python train/cell.py 42 21 10 <26-electron training file> <work folder> <instance.json> --iters 40
+    VERIFIER=<folder with op_verify.py> python train/cell.py 42 21 10 <26-electron training file> <work folder> <instance.json> --iters 40 --python <interpreter>
 
-A step takes about 15 s at 26 electrons on 4 cores and grows like the third power of the electron number. Needs jax, numpy, scipy and g++. `train/test_model.py` checks the hand-written Laplacian and the three versions of the state against each other.
+`--python` names the interpreter of the full runs. It needs the package versions the verifier asks for (jax 0.8.3 for v1.14.3); training also runs on newer ones.
+
+A step takes about 3 s at 26 electrons on 4 cores with the compiled engine, 15 s without. Needs jax, numpy, scipy and g++, and AVX-512 for the engine (without it the JAX functions take over). `train/test_model.py` checks the hand-written Laplacian and the three versions of the state against each other, `train/test_engine.py` the engine against them.
 
 - `train/model.py`: the state and its Laplacian. `train/vmc.py`: stochastic reconfiguration, resumes from its output file.
+- `train/engine.py`, `train/engine.cpp`: the state compiled for training. `wave.hpp` moves 16 walkers at a time in single precision and gives log|psi|, its gradient and its derivatives over all numbers. `energy.hpp` and `bracket.hpp` give the local energy; in double precision it is within 1e-14 Ha of the verifier's and serves the full runs too. The loops up to the determinants in `energy.hpp` follow `ibf.cpp` of the thread that wrote `research/record-book` (branch `claude/project-thread-lvyxf2`).
 - `train/carry.py`: from one size and density to another. `train/compare.py`: several states on shared samples.
 - `train/pocket.py`, `train/crowd.py`: random starts and tight clusters. `train/score_fast.py`, `train/comb.py`: the full runs and their combination. `train/psi.cpp`, `train/cpsi.py`: compiled log|psi| for the sampler.
 - `state.py`: what the verifier loads.
 
-All of it except the two new sums, `carry.py`, `compare.py`, `cell.py` and `test_model.py` is N-09's code, made independent of the cell size.
+The rest, apart from the two new sums, `compare.py`, `cell.py`, `rule.py` and the tests, is N-09's code, made independent of the cell size.
