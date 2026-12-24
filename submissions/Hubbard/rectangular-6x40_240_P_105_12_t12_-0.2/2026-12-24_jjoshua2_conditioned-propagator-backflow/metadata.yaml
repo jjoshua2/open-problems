@@ -14,7 +14,7 @@ state:
   entry_point: "research/hubbard-backflow/entry/wide/cbf_host_state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/1a3deb44ea58a8011fe15688c24feb85e5ed27ef"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f5153a6f91796d8e6a21fc7054e19af91e1f4c8d"
   checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/62ca18ea41c8413ed4344d108729ef077ecd0846/hubbard-u12-tprime/6x40_t-0.2/state.npz"
   checkpoint_sha256: "66492f7aac2560b640ce8a675baeba09daf097f9f96a5ca8bc46e54f5d61fa89"
   licence: "Apache-2.0"
