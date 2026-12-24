@@ -1,5 +1,4 @@
-Checkpoint 2026-12-24 10:40 EST. Still running in background (leave them):
-- verifier v1.14.3 score of theory rs 1 (states/packaged/theory_rs1), seed 1, started 09:28; verify/score_theory_rs1_seed1.progress 28672/65536 at 10:36, ~6-7 min per 4096 samples, so roughly 55-65 more minutes
-- independent energy of rs10_trained_more.txt (after 2 more damped steps, damp 0.5) and trained rs 5 seed 77, started 10:37
-Packaged with JAX references: states/packaged/{theory_rs1,theory_rs2,trained_rs2,trained_rs5,trained_rs10}. logpsi-check still owed for rs 2, 5, 10 (op_verify must run alone).
-Next: when the rs 1 score ends, read it; logpsi-check trained_rs2 and trained_rs5; then verify/score_one.sh 2 states/packaged/trained_rs2 trained_rs2 1, then rs 5.
+Checkpoint 2026-12-24 11:30 EST.
+- verifier v1.14.3 score of theory rs 1, seed 1: finished 11:28, 1.04614336(188) Ha/e, status pass, qualified, all gates pass (verify/score_theory_rs1_seed1.json).
+- The verifier slot was taken right after by the sc_54 queue (x_sc54_dense theory/verify/queue.sh, scores rs 0.5, 1, 2 in turn).
+- Owed: logpsi-check of states/packaged/trained_rs2 and trained_rs5, then verify/score_one.sh 2 states/packaged/trained_rs2 trained_rs2 1, then rs 5. Run only when pgrep -af op_verify is empty and the sc_54 queue is not about to start.
