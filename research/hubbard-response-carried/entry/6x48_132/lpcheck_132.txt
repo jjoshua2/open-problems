@@ -1,6 +1,6 @@
 {
  "n": 48,
- "max_abs_dlog_abs": 1.9895196601282805e-13,
+ "max_abs_dlog_abs": 1.4210854715202004e-13,
  "max_abs_dphase": 0.0,
  "pass": true,
  "framework": "python",

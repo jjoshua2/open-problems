@@ -1,3 +1,3 @@
 # pack.sh <132|120> <state.npz>: package, configurations, checks
-cd /home/claude/rs; P=/home/claude/rs/pkg/$1; mkdir -p $P; python3 entry/make.py $2 $P && python3 entry/test_entry.py $2 $P && python3 entry/configs.py $2 $P; cp entry/instance_$1.json $P/instance.json; cp $2 $P/../state_$1_training.npz
+cd /home/claude/rs/ent2; P=/home/claude/rs/pkg/$1; mkdir -p $P; python3 entry/make.py ../$2 $P && python3 entry/test_entry.py ../$2 $P && python3 entry/configs.py ../$2 $P; cp entry/instance_$1.json $P/instance.json; cp ../$2 $P/../state_$1_training.npz
 cd /home/claude/ext/verifier; XLA_PYTHON_CLIENT_PREALLOCATE=false ../../vver/bin/python op_verify.py logpsi-check --instance-file $P/instance.json --state python:$P/host_state.py:build --params $P/state.npz --configs $P/configs.npz > /home/claude/rs/r/lpcheck_$1.txt 2>&1; grep -E "pass|max_abs" /home/claude/rs/r/lpcheck_$1.txt; sha256sum $P/state.npz

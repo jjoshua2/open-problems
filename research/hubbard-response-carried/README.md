@@ -12,6 +12,8 @@ Work for X-hubbard-response-6x48-dilute on the `research-index` branch. U = 8, p
 | `starts3.py`, `hidden.py` | crowded starts; checks whether large log psi is real or rounding |
 | `pack.sh`, `off.sh` | package for the official verifier, resumable official run |
 | `entry/6x48_132`, `entry/6x48_120` | the two packages |
-| `runs/` | states and logs; `q1.sh` to `q4.sh` are the exact commands |
+| `runs/` | states and logs; `q1.sh` to `q5.sh` are the exact commands |
 
 Copy `pbf.*`, `hubbf.*`, `mf.py` and `start.py` from `../hubbard-backflow` next to these files, then `bash build.sh`.
+
+The `fast_host.cpp` inside the two packages is put together from the engine files at commit e2b049a of N-04's branch, a faster version with the same amplitudes.
