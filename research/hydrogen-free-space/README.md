@@ -58,7 +58,9 @@ Fresh chains, 10,240 samples each, error from 256 independent chains, with up-do
 | 3.2 | -0.525560(93) | -0.522209 | 3.35 mHa | |
 | 3.6 | -0.515830(104) | -0.511923 | 3.91 mHa | -0.516164 |
 
-These can't be entered yet. The verifier's README says correct states from 50 atoms up fail its R-hat gate. With 64 chains at 2.8 bohr we get 1.07 and 1.11 at its 50 moves per sample, and 1.020 with 200 moves per sample at the same 256 samples (`mix.py CKPT 50 2.8 64 1024`).
+Entry files for all eight are in `states/cells/chain_50_R*.npz` (`samp50.py`, `pack_cell.py`). They agree with the separate code in `lap.py` to 3e-13 and pass the verifier's kinetic_paths check with the full-budget error bar (`gate.py`, `results/n50_kinetic_gate.txt`: gaps 2e-6 to 1.4e-5 hartree, limits 4e-5 to 9e-5). The other gates have not been run at 50 atoms.
+
+These can't be entered yet. The sampler report is [verifier issue 7](https://github.com/quantum-many-body-leaderboard/verifier/issues/7). The verifier's README says correct states from 50 atoms up fail its R-hat gate. With 64 chains at 2.8 bohr we get 1.07 and 1.11 at its 50 moves per sample, and 1.020 with 200 moves per sample at the same 256 samples (`mix.py CKPT 50 2.8 64 1024`).
 
 ## 1.0 bohr: a second band
 
