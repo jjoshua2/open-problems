@@ -40,6 +40,7 @@ static const int RM = 64;
 struct Pars {
   int L, N, KB; double U; const int *nn, *nbB;               // (L,4) order +y -y +x -x; (L,KB), slot 0 = the site, 1..4 = its neighbours
   const double *Phi, *b, *f0, *fm, *hop, *kap, *ja, *prof, *w, *u, *v;   // (2L,N) (KB) (1024) (1024) (4,4,4) (5,2,4) (1024) (L) (L,L) x 3
+  double t2; const int* dg;                                  // diagonal hopping (enters H as -t2, like the 1 of the neighbours) and the four diagonal sites (L,4)
 };
 static const int SW[4] = {0, 2, 1, 3}, ES = 6, PW[5] = {1, 4, 16, 64, 256};
 struct Model : Pars {
@@ -217,6 +218,7 @@ template <class R> struct Chain {
     cache();
     double e = 0; for (int i = 0; i < L; i++) if (s[i] == 3) e += m->U;
     for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->nn[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) e -= prepare(i, j, s[i] ^ bit, s[j] ^ bit); }
+    if (m->t2 != 0) for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->dg[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) e -= m->t2 * prepare(i, j, s[i] ^ bit, s[j] ^ bit); }
     cached = false; return e;
   }
   double logpsi() const { return logdet + lj; }

@@ -31,4 +31,4 @@ if __name__ == "__main__":
     big = sorted(field.items(), key=lambda q: -abs(q[1]))[:12]; print("largest pair fields (|dx|, ((row, dy), (row, dy))):", [(k, round(v, 4)) for k, v in big])
     G = cbf.Geo(lx, ly, st.geo.lam, 0, st.geo.rb); F, inf, S = pairs(par, field, G, N); print({k: round(float(v), 4) for k, v in inf.items()}); y = G.lat.y; np.savez(sys.argv[2][:-4] + "_field.npz", keys=np.array([str(k) for k in field]), field=np.array(list(field.values())), hkeys=np.array([str(k) for k in par]), h=np.array(list(par.values()))); b, k = mf.tables(st.b, G); q = np.linalg.eigh(F @ F.T)[1][:, -N:]
     x = np.tile(d["x"].reshape(len(d["x"]), st.geo.lx, st.geo.ly), (1, lx // st.geo.lx, ly // st.geo.ly)).reshape(-1, G.L).astype(np.int8)
-    ppf.State(cbf.State(G, N, q, b, U=st.U, **k, **{z: getattr(st.b, z) for z in ("f0", "fm", "hop", "kap", "ja")}), F).save(sys.argv[2], x=x, it=0)
+    ppf.State(cbf.State(G, N, q, b, U=st.U, t2=st.b.t2, **k, **{z: getattr(st.b, z) for z in ("f0", "fm", "hop", "kap", "ja")}), F).save(sys.argv[2], x=x, it=0)
