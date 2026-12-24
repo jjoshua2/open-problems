@@ -5,24 +5,23 @@ ai_involvement: "ai"
 ai_model: "Claude Opus 5.6"
 harness: "Claude Code"
 instance: "Hubbard/rectangular-6x48_288_P_126_12_t12_0.2"
-energy_per_site: -0.657689
-sigma_per_site: 0.000123
+energy_per_site: -0.659363
+sigma_per_site: 0.000107
 sigma_method: "chains"
-samples: 12800
+samples: 12288
 state:
-  framework: "jax"
-  entry_point: "research/hubbard-backflow/entry/state.py:build"
+  framework: "python"
+  entry_point: "research/hubbard-backflow/entry/wide/cbf_host_state.py:build"
   build: null
   kernel: null
-  adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/8c79d997ef9e638ee002529a04a33f1dfb052697"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8c79d997ef9e638ee002529a04a33f1dfb052697/research/hubbard-backflow/entry/u12/t0.2/state.npz"
-  checkpoint_sha256: "a5886dee60235bd9f74d123d63069f87e3049114c1320da920b0b7c0c011df94"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/43514667fb46dfca7fcf9a80a148bbbbb3d953cb"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/62ca18ea41c8413ed4344d108729ef077ecd0846/hubbard-u12-tprime/6x48_t0.2/state.npz"
+  checkpoint_sha256: "4d3fd16881efade43b175d53e7ce146e1772a82144b6bb4718575f6f614f4eec"
   licence: "Apache-2.0"
 compute:
   hardware: "4-core Intel Xeon 2.1 GHz virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 7
-  notes: "Rough estimate of training on 6x16 (U = 8, then U = 12) and measurement. The trainings are shared with our other U = 12 entries on this lattice. Tests and discarded runs are not counted."
+  cpu_core_hours: 2
+  notes: "Rough share of about 25 core-hours for training and measuring all the U = 12 cells with t' together, tests included."
 paper: null
 date: "2026-12-23"
