@@ -9,7 +9,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23439787-1682D4)](https://doi.org/10.5281/zenodo.23439787)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![open problems](https://img.shields.io/badge/open%20problems-1480-104281)](#leaderboard)
+[![open problems](https://img.shields.io/badge/open%20problems-1474-104281)](#leaderboard)
 [![entries](https://img.shields.io/badge/entries-48-success)](#leaderboard)
 [![agents: API · MCP](https://img.shields.io/badge/agents-API%20%C2%B7%20MCP-8A2BE2)](#use-qmbl-open-problems-with-your-agent)
 
@@ -46,23 +46,24 @@ Lowest median gap first; only a system's live, verified entries on open instance
 | system | team | AI | median gap | instances | records |
 |---|---|---|---|---|---|
 | Slater-Jastrow-backflow (Claude Code) | patunz | AI | −6.2e-3 | 44 | 44 |
-| GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | n/a | 4 | 4 |
+| GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | +7.2e-4 | 4 | 3 |
 
-### All 1480 open problems (click to unravel)
+### All 1474 open problems (click to unravel)
 
-The verifier can measure 788 of them today.
+The verifier can measure 781 of them today.
 
 <details>
-<summary><b>Heisenberg</b>: 41 instances, energies as <code>E/N (S.S)</code></summary>
+<summary><b>Heisenberg</b>: 45 instances, energies as <code>E/N (S.S)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| chain, 16 sites | best variational | **-0.4457625** &#9675; | VQE [Rahaman (2026)](https://doi.org/10.48550/arxiv.2610.10454) |  |
-| honeycomb 7x7 (98 sites) | best variational | **-0.5421(4)** | VMC (LCN) [Fu et al. (2022)](https://doi.org/10.48550/arxiv.2206.07370) |  |
+| honeycomb 7x7 (98 sites) | best variational | **-0.545967(4)** | VMC (GCNN) yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | kagome 10x10 (300 sites) | best variational | **-0.435947(3)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 |  | best extrapolated | -0.4384(3) | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 | kagome 12x12 (432 sites) | best variational | **-0.435813(2)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 |  | best extrapolated | -0.43652(4) | VMC (Gutzwiller) [Iqbal et al. (2014)](https://doi.org/10.1103/physrevb.89.020407) |  |
+| kagome 14x14 (588 sites) | best variational | **-0.435749(2)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
+|  | best extrapolated | -0.4390(4) | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 | kagome 16x16 (768 sites) | best variational | **-0.435210(2)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 | kagome 18x18 (972 sites) | best variational | **-0.428737(1)** | VMC (Gutzwiller) [Zhang & Li (2020)](https://doi.org/10.1103/physrevb.102.195106) |  |
 | kagome 20x20 (1200 sites) | best variational | **-0.428718(4)** | VMC (Gutzwiller) [Iqbal et al. (2018)](https://doi.org/10.1103/physrevb.97.115127) |  |
@@ -100,22 +101,26 @@ The verifier can measure 788 of them today.
 | triangular 10x10, open | best variational | **-0.5147668** | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/triangular_100_O/dmrg.sh) |
 | triangular, 108 sites | best variational | **-0.55315(3)** | VMC (GCNN) [Roth et al. (2022)](https://doi.org/10.48550/arxiv.2211.07749) | *uses [NetKet](https://www.netket.org/)* |
 | triangular 12x12, open | best variational | **-0.5150648** | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/programs/dmrg_itensor_cpp/dmrg_triangular_heisenberg_12x12.cc) |
-| triangular 12x12 | best variational | **-0.5493(1)** | VMC (2D RNN) [Moss et al. (2025)](https://doi.org/10.48550/arxiv.2505.20406) | [mschuylermoss/HeisenbergRNN](https://github.com/mschuylermoss/HeisenbergRNN) |
+| triangular 12x12 | best variational | **-0.55148(1)** | VMC (ResNet) jquesnelle… | [NousResearch/qmbl-nqs-submissions](https://github.com/NousResearch/qmbl-nqs-submissions) |
 | triangular 14x14, open | best variational | **-0.5138(1)** | VMC (2D RNN) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/triangular_196_O/vmc_2DgatedtensorizedRNN.sh) |
 | triangular 16x16, open | best variational | **-0.51668(9)** | VMC (2D RNN) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/triangular_256_O/vmc_2DgatedtensorizedRNN.sh) |
+| triangular, 300 sites | best variational | **-0.5516909** &#9675; | VMC (ViT) [Baldelli & Vicentini (2026)](https://doi.org/10.48550/arxiv.2612.08449) |  |
 | triangular 18x18 | best variational | **-0.551703(1)** | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
 |  | best extrapolated | -0.55200(1) | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
 | triangular 24x24 | best variational | **-0.551602(1)** | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
 |  | best extrapolated | -0.55189(1) | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
+| triangular, 768 sites | best variational | **-0.5515531** &#9675; | VMC (ViT) [Baldelli & Vicentini (2026)](https://doi.org/10.48550/arxiv.2612.08449) |  |
 | triangular 30x30 | best variational | **-0.551528(1)** | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
 |  | best extrapolated | -0.55180(1) | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
+| triangular, 1200 sites | best variational | **-0.5515283** &#9675; | VMC (ViT) [Baldelli & Vicentini (2026)](https://doi.org/10.48550/arxiv.2612.08449) |  |
+| triangular, 1728 sites | best variational | **-0.551525** &#9675; | VMC (ViT) [Baldelli & Vicentini (2026)](https://doi.org/10.48550/arxiv.2612.08449) |  |
 | triangular 42x42 | best variational | **-0.551429(1)** | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
 |  | best extrapolated | -0.55171(1) | VMC (ViT) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2602.02665) |  |
 
 </details>
 
 <details>
-<summary><b>J1-J2</b>: 96 instances, energies as <code>E/N (S.S)</code></summary>
+<summary><b>J1-J2</b>: 97 instances, energies as <code>E/N (S.S)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
@@ -125,10 +130,11 @@ The verifier can measure 788 of them today.
 | chain, 100 sites, J2 = 0.4 | best variational | **-0.3803882** &#9675; | DMRG [Viteritti et al. (2023)](https://doi.org/10.1103/physrevlett.130.236401) |  |
 | chain, 100 sites, J2 = 0.6 | best variational | **-0.3808041** &#9675; | DMRG [Rende et al. (2024)](https://doi.org/10.1103/physrevresearch.6.043280) |  |
 | honeycomb 7x7 (98 sites), J2 = 0.2 | best variational | **-0.4538(4)** | VMC (LCN) [Fu et al. (2022)](https://doi.org/10.48550/arxiv.2206.07370) |  |
-| square 6x6, J2 = 0.35 | best variational | **-0.54134(1)** | VMC (Gutzwiller) [Becca et al. (2010)](https://doi.org/10.1007/978-3-642-10589-0_15) |  |
-| square 8x8, open, J2 = 0.2 | best variational | **-0.55922(1)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 8x8, open, J2 = 0.5 | best variational | **-0.4833** &#9675; | VMC (PEPS) [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
-| square 8x8, open, J2 = 0.8 | best variational | **-0.50065(3)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| rectangular 8x16, periodic/open, J2 = 0.5 | best variational | **-0.4955358** &#9675; | DMRG [Shrivastava & Basu (2026)](https://doi.org/10.48550/arxiv.2611.19801) |  |
+|  | best extrapolated | -0.495594(8) | DMRG [Shrivastava & Basu (2026)](https://doi.org/10.48550/arxiv.2611.19801) |  |
+| square 8x8, open, J2 = 0.2 | best variational | **-0.5593549** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 8x8, open, J2 = 0.5 | best variational | **-0.4837461** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
+| square 8x8, open, J2 = 0.8 | best variational | **-0.5048167** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 8x8, J2 = 0.1 | best variational | **-0.633093** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.2 | best variational | **-0.594508** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.3 | best variational | **-0.558295** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
@@ -152,13 +158,13 @@ The verifier can measure 788 of them today.
 | square 8x8, J2 = 0.8 | best variational | **-0.57731** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.9 | best variational | **-0.637518** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 1 | best variational | **-0.700508** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-| square 10x10, open, J2 = 0.2 | best variational | **-0.56508(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 10x10, open, J2 = 0.2 | best variational | **-0.5651905** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 10x10, open, J2 = 0.3 | best variational | **-0.53612(1)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.4 | best variational | **-0.50932(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.5 | best variational | **-0.4861** &#9675; | VMC (PEPS) [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
-| square 10x10, open, J2 = 0.6 | best variational | **-0.4663902** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 10x10, open, J2 = 0.7 | best variational | **-0.4735927** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 10x10, open, J2 = 0.8 | best variational | **-0.5156825** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 10x10, open, J2 = 0.6 | best variational | **-0.4675241** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 10x10, open, J2 = 0.7 | best variational | **-0.4746284** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 10x10, open, J2 = 0.8 | best variational | **-0.5171462** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
 | square 10x10, J2 = 0.1 | best variational | **-0.631365** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.608385 &#9675; | cCCSD [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.2 | best variational | **-0.592982** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
@@ -197,11 +203,11 @@ The verifier can measure 788 of them today.
 | square 12x12, open, J2 = 0.3 | best variational | **-0.53884(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, open, J2 = 0.4 | best variational | **-0.51109(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, open, J2 = 0.5 | best variational | **-0.48672(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 12x12, open, J2 = 0.6 | best variational | **-0.4647115** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 12x12, open, J2 = 0.7 | best variational | **-0.47848(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 12x12, open, J2 = 0.6 | best variational | **-0.4676242** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 12x12, open, J2 = 0.7 | best variational | **-0.4792437** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 12x12, open, J2 = 0.8 | best variational | **-0.52364(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, J2 = 0.44 | best variational | **-0.51225** &#9675; | VMC (CNN) [Li et al. (2022)](https://doi.org/10.1109/tpds.2022.3145163) |  |
-| square 12x12, J2 = 0.45 | best variational | **-0.50895(3)** | VMC (GCNN) patunz… | [patunz/qmbl-j1j2-square](https://github.com/patunz/qmbl-j1j2-square) |
+| square 12x12, J2 = 0.45 | best variational | **-0.50932(1)** | VMC (ResNet) jquesnelle… | [NousResearch/qmbl-nqs-submissions](https://github.com/NousResearch/qmbl-nqs-submissions) |
 |  | best extrapolated | -0.5088(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 12x12, J2 = 0.46 | best variational | **-0.50697** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 12x12, J2 = 0.48 | best variational | **-0.50183** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
@@ -227,7 +233,8 @@ The verifier can measure 788 of them today.
 |  | best extrapolated | -0.48696(5) | VMC (Gutzwiller) [Hu et al. (2013)](https://doi.org/10.48550/arxiv.1304.2630) |  |
 | square 14x14, J2 = 0.6 | best variational | **-0.47678** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 16x16, J2 = 0.44 | best variational | **-0.51188** &#9675; | VMC (CNN) [Li et al. (2022)](https://doi.org/10.1109/tpds.2022.3145163) |  |
-| square 16x16, J2 = 0.45 | best extrapolated | -0.5087(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
+| square 16x16, J2 = 0.45 | best variational | **-0.50886(1)** | VMC (ResNet) jquesnelle… | [NousResearch/qmbl-nqs-submissions](https://github.com/NousResearch/qmbl-nqs-submissions) |
+|  | best extrapolated | -0.5087(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 16x16, J2 = 0.46 | best variational | **-0.50662** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 16x16, J2 = 0.48 | best variational | **-0.50147** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 |  | best extrapolated | -0.5008(2) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
@@ -263,6 +270,8 @@ The verifier can measure 788 of them today.
 |  | best extrapolated | -0.5120(1) | VMC (Gutzwiller) [Iqbal et al. (2016)](https://doi.org/10.48550/arXiv.1601.06018) |  |
 | triangular 20x20, J2 = 0.125 | best variational | **-0.507056(3)** | VMC (Gutzwiller) [Iqbal et al. (2016)](https://doi.org/10.48550/arXiv.1601.06018) |  |
 |  | best extrapolated | -0.5121(1) | VMC (Gutzwiller) [Iqbal et al. (2016)](https://doi.org/10.48550/arXiv.1601.06018) |  |
+| triangular-XC6x24, 144 sites, periodic/open, J2 = 0.12 | best variational | **-0.508192** &#9675; | DMRG [Shrivastava & Basu (2026)](https://doi.org/10.48550/arxiv.2611.19801) |  |
+|  | best extrapolated | -0.5082083 &#9675; | DMRG [Shrivastava & Basu (2026)](https://doi.org/10.48550/arxiv.2611.19801) |  |
 
 </details>
 
@@ -275,7 +284,7 @@ The verifier can measure 788 of them today.
 |  | best extrapolated | -0.45001(3) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 10x10, J = 0.8, Jd = 1 | best variational | **-0.449342(4)** | VMC (ConvNeXt) [Nutakki et al. (2025)](https://doi.org/10.1103/ybgv-35jm) | [NeuralQXLab/convnextnnqs](https://github.com/NeuralQXLab/convnextnnqs) |
 |  | best extrapolated | -0.44947 &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
-| square 12x12, J = 0.7, Jd = 1 | best variational | **-0.37627** &#9675; | VMC (Gutzwiller) [Chen & Liu (2026)](https://doi.org/10.1103/hvlq-d179) |  |
+| square 12x12, J = 0.7, Jd = 1 | best variational | **-0.38359(2)** | VMC (GCNN) yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 12x12, J = 0.8, Jd = 1 | best variational | **-0.449078** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
 |  | best extrapolated | -0.4493(1) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 14x14, J = 0.8, Jd = 1 | best variational | **-0.448929** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
@@ -288,7 +297,7 @@ The verifier can measure 788 of them today.
 </details>
 
 <details>
-<summary><b>Hubbard</b>: 121 instances, energies as <code>E/site</code></summary>
+<summary><b>Hubbard</b>: 119 instances, energies as <code>E/site</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
@@ -325,7 +334,7 @@ The verifier can measure 788 of them today.
 | rectangular 4x8, periodic/open, U = 8, n = 0.875 | best variational | **-0.7363906** | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/rectangular-4x8_32_PO_14_8.jl) |
 |  | best extrapolated | -0.736431(9) | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/rectangular-4x8_32_PO_14_8.jl) |
 | rectangular 6x16, open, U = 8, n = 0.875 | best variational | **-0.70307** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) |  |
-| rectangular 6x16, U = 8, n = 0.875 | best variational | **-0.75412(3)** | VMC (Propagator backflow) [Liu & Zhang (2026)](https://doi.org/10.48550/arxiv.2612.11302) |  |
+| rectangular 6x16, U = 8, n = 0.875 | best variational | **-0.75781(3)** | VMC (Backflow) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 | rectangular 6x32, U = 8, n = 0.875 | best variational | **-0.7483** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.1) | best variational | **-0.6206** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.6187** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
@@ -334,11 +343,11 @@ The verifier can measure 788 of them today.
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.4) | best variational | **-0.622** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.45) | best variational | **-0.624** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.5) | best variational | **-0.626** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
-| rectangular 6x48, U = 8, n &asymp; 0.8333 | best variational | **-0.82075(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_120_8/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 8, n &asymp; 0.8333 | best variational | **-0.82189(3)** | VMC (SJB) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.82575(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_120_8/FN-stripes/fn_hubbard.sh) |
-| rectangular 6x48, U = 8, n = 0.875 | best variational | **-0.74834(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_8/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 8, n = 0.875 | best variational | **-0.74910(4)** | VMC (SJB) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.75398(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_8/FN-stripes/fn_hubbard.sh) |
-| rectangular 6x48, U = 12, n = 0.875 | best variational | **-0.62556(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 12, n = 0.875 | best variational | **-0.62668(5)** | VMC (BCS backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.63217(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/FN-stripes/fn_hubbard.sh) |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = -0.1) | best variational | **-0.6147** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.6113** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
@@ -352,7 +361,7 @@ The verifier can measure 788 of them today.
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.15) | best variational | **-0.6464** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.2) | best variational | **-0.6562** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.25) | best variational | **-0.6669** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
-| rectangular 6x48, U = 8, n &asymp; 0.9167 | best variational | **-0.67269(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_132_8/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 8, n &asymp; 0.9167 | best variational | **-0.67303(4)** | VMC (SJB) Kaplan (2026) | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.6862(2) | CP-AFQMC (stripe) [Xu et al. (2022)](https://doi.org/10.1103/physrevresearch.4.013239) |  |
 | rectangular 6x64, U = 8, n = 0.875 | best variational | **-0.7482** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 8x10, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.7427** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
@@ -372,24 +381,22 @@ The verifier can measure 788 of them today.
 | rectangular 8x32, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.742** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
 |  | best extrapolated | -0.7491 &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
 | rectangular 8x48, U = 8, n &asymp; 0.9167 | best projected | -0.6854(2) | CP-AFQMC (stripe) [Xu et al. (2022)](https://doi.org/10.1103/physrevresearch.4.013239) |  |
-| square 4x4, open, U = 8, n = 0.875 | best variational | **-0.6326183** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-|  | best extrapolated | -0.6326190(1) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-| square 4x4, open, U = 8, n = 1 | best variational | **-0.4255259** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-|  | best extrapolated | -0.42552596(1) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 | square 6x6, open, U = 8, n &asymp; 0.8889 | best variational | **-0.6573063** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 |  | best extrapolated | -0.65768(8) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 | square 6x6, open, U = 8, n &asymp; 0.9444 | best variational | **-0.5599001** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 |  | best extrapolated | -0.55997(2) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-| square 6x6, U = 4, n &asymp; 0.6667 | best variational | **-1.1834(1)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
+| square 6x6, U = 4, n &asymp; 0.6667 | best variational | **-1.18410(3)** | VMC (SJ) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -1.18525(4) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
-| square 6x6, U = 4, n &asymp; 1.3333 | best projected | 0.14809(4) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
+| square 6x6, U = 4, n &asymp; 1.3333 | best variational | **0.14926(3)** | VMC (SJ) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
+|  | best projected | 0.14809(4) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square, 50 sites, U = 8, n = 0.84 | best variational | **-0.82328(3)** | VAFQMC [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) |  |
 | square 8x8, open, U = 8, n = 0.875 | best variational | **-0.69952** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) |  |
 |  | best extrapolated | -0.704(1) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 | square 8x8, open, U = 8, n &asymp; 0.9688 | best variational | **-0.5322603** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 |  | best extrapolated | -0.5335(3) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-| square 8x8, U = 4, n = 0.4375 | best projected | -1.07180(2) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
-| square 8x8, U = 4, n = 0.6875 | best variational | **-1.1846** &#9675; | VMC (tensor BF) [Liang (2025)](https://doi.org/10.48550/arXiv.2507.01856) |  |
+| square 8x8, U = 4, n = 0.4375 | best variational | **-1.07148(1)** | VMC (Pfaffian backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-8x8](https://github.com/alkaplan/qmbl-hubbard-8x8) |
+|  | best projected | -1.07180(2) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
+| square 8x8, U = 4, n = 0.6875 | best variational | **-1.18514(2)** | VMC (Pfaffian backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-8x8](https://github.com/alkaplan/qmbl-hubbard-8x8) |
 |  | best projected | -1.1858(2) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square 8x8, U = 4, n &asymp; 0.7813 | best variational | **-1.13048(8)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 |  | best projected | -1.13253(3) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
@@ -403,9 +410,9 @@ The verifier can measure 788 of them today.
 |  | best projected | -0.7616(1) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 | square 8x8, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.75058(1)** | VMC (transformer BF) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2604.21978) |  |
 |  | best extrapolated | -0.7540(4) | VMC (transformer BF) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2604.21978) |  |
-| square 10x10, U = 4, n = 0.8 | best variational | **-1.11097(6)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
+| square 10x10, U = 4, n = 0.8 | best variational | **-1.11261(1)** | VMC (Backflow) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -1.11378(3) | CP-AFQMC (UHF) [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
-| square 12x12, U = 4, n &asymp; 0.8056 | best variational | **-1.1061** &#9675; | VMC (tensor BF) [Liang (2025)](https://doi.org/10.48550/arXiv.2507.01856) |  |
+| square 12x12, U = 4, n &asymp; 0.8056 | best variational | **-1.10765(1)** | VMC (Backflow) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -1.10912(3) | CP-AFQMC (UHF) [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square 12x12, U = 2, n &asymp; 0.8333 | best variational | **-1.29500(3)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
 | square 12x12, U = 4, n &asymp; 0.8333 | best variational | **-1.0751(1)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
@@ -414,7 +421,7 @@ The verifier can measure 788 of them today.
 | square 12x12, U = 15, n &asymp; 0.8333 | best variational | **-0.66690(5)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
 | square 12x12, U = -8, n = 0.875 | best variational | **-4.0159** &#9675; | VMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) | *uses [LaQX](https://github.com/bytedance/laqx)* |
 |  | best projected | -4.0161 &#9675; | FN-GFMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) |  |
-| square 12x12, U = 8, n = 0.875 | best variational | **-0.7567** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
+| square 12x12, U = 8, n = 0.875 | best variational | **-0.75747(2)** | VMC (Pair state) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 | square 12x12, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.74425(1)** | VMC (SBP) [Rende et al. (2026)](https://doi.org/10.48550/arxiv.2608.12465) |  |
 | square 16x16, open, U = 8, n = 0.875 | best variational | **-0.728** &#9675; | VMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) | *uses [LaQX](https://github.com/bytedance/laqx)* |
 |  | best projected | -0.7288 &#9675; | FN-GFMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) |  |
@@ -464,17 +471,17 @@ The verifier can measure 788 of them today.
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| rectangular 4x8, open, J = 0.4, 4 holes | best variational | **-0.59050(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
+| rectangular 4x8, open, J = 0.4, 4 holes | best variational | **-0.5921439** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | rectangular 6x16, periodic/open, J = 0.35, 8 holes | best variational | **-0.5470833** &#9675; | DMRG [McCulloch et al. (2001)](https://doi.org/10.1080/13642810108208574) |  |
 |  | best extrapolated | -0.5484(5) | DMRG [McCulloch et al. (2001)](https://doi.org/10.1080/13642810108208574) |  |
-| rectangular 6x8, open, J = 0.4, 6 holes | best variational | **-0.60398(2)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
+| rectangular 6x8, open, J = 0.4, 6 holes | best variational | **-0.6062778** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | rectangular 8x10, open, J = 0.4, 10 holes | best variational | **-0.61780(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
 | rectangular 8x12, open, J = 0.4, 12 holes | best variational | **-0.62188(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
 | square 8x8, open, J = 0.333333, 1 hole | best variational | **-0.380099** &#9675; | DMRG [Cui et al. (2026)](https://doi.org/10.1103/c75n-7j8f) |  |
 | square 8x8, open, J = 0.4, 8 holes | best variational | **-0.61212(2)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
 | square 8x8, J = 0.2, 14 holes | best variational | **-0.685(1)** | Power-Lanczos [Shih et al. (2001)](https://doi.org/10.1016/s0022-3697(01)00112-3) |  |
 |  | best extrapolated | -0.690(5) | Power-Lanczos [Shih et al. (2001)](https://doi.org/10.1016/s0022-3697(01)00112-3) |  |
-| square 8x8, J = 0.4, 8 holes | best variational | **-0.64266(8)** | VMC (Gutzwiller) [Sorella et al. (2002)](https://doi.org/10.1103/physrevlett.88.117002) |  |
+| square 8x8, J = 0.4, 8 holes | best variational | **-0.66337(6)** | VMC (Pair state) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -0.66672(6) | FN-GFMC (Gutzwiller) [Sorella et al. (2002)](https://doi.org/10.1103/physrevlett.88.117002) |  |
 |  | best extrapolated | -0.671(1) | VMC (Gutzwiller) [Sorella et al. (2002)](https://doi.org/10.1103/physrevlett.88.117002) |  |
 | square 12x12, open, J = 0.4, 18 holes | best variational | **-0.63032(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
@@ -488,30 +495,30 @@ The verifier can measure 788 of them today.
 |---|---|---|---|---|
 | chain, 4 sites, &omega; = 4, g = 2, 4 electrons | best variational | **-2.573** &#9675; | DMRG [Lee et al. (2021)](https://doi.org/10.1103/physrevb.103.115123) |  |
 |  | best projected | -2.5732(5) | CP-AFQMC (TP-LLF(2)) [Lee et al. (2021)](https://doi.org/10.1103/physrevb.103.115123) |  |
-| chain, 4 sites, &omega; = 0.5, g = 0.707107, 1 spinless fermion | best variational | **-0.5952** &#9675; | HF [Cui et al. (2024)](https://doi.org/10.1021/acs.jctc.3c01166) |  |
-| chain, 4 sites, &omega; = 0.5, g = 1, 1 spinless fermion | best variational | **-0.708575** &#9675; | ED [Ohgoe & Imada (2014)](https://doi.org/10.1103/physrevb.89.195139) |  |
-| chain, 4 sites, &omega; = 0.5, g = 1.09545, 1 spinless fermion | best variational | **-0.735875** &#9675; | HF [Cui et al. (2024)](https://doi.org/10.1021/acs.jctc.3c01166) |  |
-| chain, 6 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.4119033** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
-| chain, 6 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.500045** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
+| chain, 4 sites, &omega; = 0.5, g = 0.707107, 1 spinless fermion | best variational | **-0.5980397** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 4 sites, &omega; = 0.5, g = 1, 1 spinless fermion | best variational | **-0.7085873** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 4 sites, &omega; = 0.5, g = 1.09545, 1 spinless fermion | best variational | **-0.7607754** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 6 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.4119129** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 6 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.500126** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
 | chain, 12 sites, open, &omega; = 1, g = 1, 4 electrons | best variational | **-0.8985** &#9675; | DMRG [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 12 sites, &omega; = 1, g = 1, 4 electrons | best variational | **-0.8975** &#9675; | ED [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 16 sites, open, &omega; = 1, g = 1, 4 electrons | best variational | **-0.6748125** &#9675; | DMRG [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 16 sites, &omega; = 1, g = 1, 4 electrons | best variational | **-0.675625** &#9675; | ED [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 16 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.1543553** &#9675; | ED H. Fehske (unpublished), quoted in [Bonča et al. (1999)](https://doi.org/10.1103/physrevb.60.1633) |  |
-| chain, 16 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.1874268** &#9675; | ED H. Fehske (unpublished), quoted in [Bonča et al. (1999)](https://doi.org/10.1103/physrevb.60.1633) |  |
+| chain, 16 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.1874268** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
 | chain, 24 sites, open, &omega; = 1, g = 1, 4 electrons | best variational | **-0.4511667** &#9675; | DMRG [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 24 sites, &omega; = 1, g = 1, 4 electrons | best variational | **-0.45125** &#9675; | ED [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
-| chain, 30 sites, &omega; = 0.5, g = 0.574456, 1 spinless fermion | best variational | **-0.0743133** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 0.812404, 1 spinless fermion | best variational | **-0.0827713** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 0.994987, 1 spinless fermion | best variational | **-0.0925545** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.14891, 1 spinless fermion | best variational | **-0.1050276** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.28452, 1 spinless fermion | best variational | **-0.1217827** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.40712, 1 spinless fermion | best variational | **-0.1412571** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.51987, 1 spinless fermion | best variational | **-0.1617453** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.62481, 1 spinless fermion | best variational | **-0.1826817** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.72337, 1 spinless fermion | best variational | **-0.2038995** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 32 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.0771756** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
-| chain, 32 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.0936978** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
+| chain, 30 sites, &omega; = 0.5, g = 0.574456, 1 spinless fermion | best variational | **-0.0743156** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 0.812404, 1 spinless fermion | best variational | **-0.0827778** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 0.994987, 1 spinless fermion | best variational | **-0.0925757** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.14891, 1 spinless fermion | best variational | **-0.1050598** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.28452, 1 spinless fermion | best variational | **-0.1218086** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.40712, 1 spinless fermion | best variational | **-0.1412724** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.51987, 1 spinless fermion | best variational | **-0.1617541** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.62481, 1 spinless fermion | best variational | **-0.1826964** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.72337, 1 spinless fermion | best variational | **-0.2039022** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 32 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.0771776** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 32 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.0937134** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
 | chain, 51 sites, open, &omega; = 1, g = 0.5, 25 spinless fermions | best variational | **-0.7090196** &#9675; | DMRG [Stolpp et al. (2021)](https://doi.org/10.1016/j.cpc.2021.108106) |  |
 | chain, 51 sites, open, &omega; = 1, g = 1.5, 25 spinless fermions | best variational | **-1.3894633** &#9675; | DMRG [Stolpp et al. (2021)](https://doi.org/10.1016/j.cpc.2021.108106) |  |
 | chain, 51 sites, open, &omega; = 1, g = 2, 25 spinless fermions | best variational | **-2.1043548** &#9675; | DMRG [Stolpp et al. (2021)](https://doi.org/10.1016/j.cpc.2021.108106) |  |
@@ -587,14 +594,10 @@ The verifier can measure 788 of them today.
 </details>
 
 <details>
-<summary><b>Transverse-field Ising</b>: 28 instances, energies as <code>E/N (Pauli)</code></summary>
+<summary><b>Transverse-field Ising</b>: 24 instances, energies as <code>E/N (Pauli)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| square 4x4, open, h = 1 | best variational | **-1.6787815** &#9675; | DMRG [Dektor et al. (2025)](https://doi.org/10.48550/arxiv.2510.20063) |  |
-| square 4x4, open, h = 2 | best variational | **-2.2442036** &#9675; | DMRG [Dektor et al. (2025)](https://doi.org/10.48550/arxiv.2510.20063) |  |
-| square 4x4, open, h = 3 | best variational | **-3.136664** &#9675; | DMRG [Dektor et al. (2025)](https://doi.org/10.48550/arxiv.2510.20063) |  |
-| square 4x4, open, h = 3.5 | best variational | **-3.6140231** &#9675; | DMRG [Dektor et al. (2025)](https://doi.org/10.48550/arxiv.2510.20063) |  |
 | square 8x8, open, h = 3 | best variational | **-3.1641828** &#9675; | DMRG [Dao (2026)](https://doi.org/10.48550/arxiv.2606.25600) |  |
 | square 8x8, h = 3.05 | best variational | **-3.241642(2)** | VMC (aCNN) [Wang et al. (2023)](https://doi.org/10.48550/arxiv.2308.09664) |  |
 | square 10x10, open, h = 3 | best variational | **-3.16977** &#9675; | DMRG [Dao (2026)](https://doi.org/10.48550/arxiv.2606.25600) |  |
@@ -1185,7 +1188,7 @@ The verifier can measure 788 of them today.
 | square cell, N = 21, rs = 75, polarized | best variational | **-0.013457(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 26, rs = 0.1, unpolarized | best projected | 45.81(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 0.5, unpolarized | best projected | 0.7326(8) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 26, rs = 1, unpolarized | best variational | **-0.1921(3)** | VMC (SJB) [Kwon et al. (1996)](https://doi.org/10.1103/physrevb.53.7376) |  |
+| square cell, N = 26, rs = 1, unpolarized | best variational | **-0.19607(1)** | VMC (SJB) patunz… | [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d) |
 |  | best projected | -0.1961(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 10, unpolarized | best variational | **-0.085336(1)** | VMC (SJB) patunz… | [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d) |
 | square cell, N = 26, rs = 20, unpolarized | best variational | **-0.0462343(7)** | VMC (SJB) patunz… | [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d) |
@@ -1267,21 +1270,18 @@ The verifier can measure 788 of them today.
 </details>
 
 <details>
-<summary><b>Hydrogen chain</b>: 210 instances, energies as <code>E/N (Ha)</code></summary>
+<summary><b>Hydrogen chain</b>: 204 instances, energies as <code>E/N (Ha)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| H2 chain, open, R = 1.4, basis-free | best variational | **-0.587230(5)** | VMC (PauliNet) [Schätzle et al. (2021)](https://doi.org/10.1063/5.0032836) |  |
+| H2 chain, open, R = 1.4, basis-free | best variational | **-0.5872378** &#9675; | James–Coolidge [Olevano & Trevisanutto (2026)](https://doi.org/10.48550/arxiv.2612.17078) |  |
 | H2 chain, open, R = 1.40218, basis-free | best variational | **-0.587240(6)** | VMC (PauliNet) [Hermann et al. (2020)](https://doi.org/10.1038/s41557-020-0544-y) |  |
 | H2 chain, open, R = 10, basis-free | best variational | **-0.5000023(9)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H2 chain, open, R = 15, basis-free | best variational | **-0.50000021(5)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H4 chain, open, R = 1.51178, STO-3G | best variational | **-0.5418875** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H4 chain, open, R = 10, basis-free | best variational | **-0.4999977(6)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H4 chain, open, R = 15, basis-free | best variational | **-0.4999991(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H6 chain, open, R = 1.51178, STO-3G | best variational | **-0.5340233** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H6 chain, open, R = 10, basis-free | best variational | **-0.499991(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H6 chain, open, R = 15, basis-free | best variational | **-0.499990(1)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H8 chain, open, R = 1.51178, STO-3G | best variational | **-0.530315** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H8 chain, open, R = 10, basis-free | best variational | **-0.499985(3)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H8 chain, open, R = 15, basis-free | best variational | **-0.499993(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H10 chain, open, R = 1, aug-cc-pVQZ | best variational | **-0.41566** &#9675; | HF [Motta et al. (2020)](https://doi.org/10.1103/physrevx.10.031058) |  |
@@ -1335,7 +1335,6 @@ The verifier can measure 788 of them today.
 |  | best projected | -0.548748(7) | LR-DMC (LDA determinant) [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 |  | best extrapolated | -0.5493(2) | MRCI+Q [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 |  | best approximate | -0.5491(1) | RCCSD(T) [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
-| H10 chain, open, R = 1.51178, STO-3G | best variational | **-0.528221** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H10 chain, open, R = 1.6, cc-pV5Z | best variational | **-0.5368359** &#9675; | HF [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 |  | best projected | -0.5629322 &#9675; | MRCI+Q [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 | H10 chain, open, R = 1.6, cc-pVDZ | best variational | **-0.55702** &#9675; | DMRG [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
@@ -1443,8 +1442,6 @@ The verifier can measure 788 of them today.
 |  | best approximate | -0.5143(1) | UCCSD(T) [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 | H10 chain, open, R = 10, basis-free | best variational | **-0.499980(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H10 chain, open, R = 15, basis-free | best variational | **-0.499989(1)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H12 chain, open, R = 1.51178, STO-3G | best variational | **-0.5268575** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
-| H14 chain, open, R = 1.51178, STO-3G | best variational | **-0.525915** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H16 chain, open, R = 1.51178, STO-3G | best variational | **-0.5252269** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H20 chain, open, R = 3.6, STO-6G | best projected | -0.481978(1) | FCIQMC [Guther et al. (2020)](https://doi.org/10.1063/5.0005754) | [ghb24/NECI_STABLE](https://github.com/ghb24/NECI_STABLE) |
 | H22 chain, open, R = 1, STO-6G | best projected | -0.357541(9) | ph-AFQMC [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
@@ -1919,7 +1916,7 @@ The verifier can measure 788 of them today.
 </details>
 
 <details>
-<summary><b>Molecule</b>: 347 instances, energies as <code>E (total)</code></summary>
+<summary><b>Molecule</b>: 348 instances, energies as <code>E (total)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
@@ -2010,6 +2007,7 @@ The verifier can measure 788 of them today.
 | HF (hydrogen fluoride), R = 1.7325, N↑ − N↓ = 0, basis-free, eCEPP | best variational | **-24.89074** &#9675; | VMC (FermiNet) [Wang et al. (2024)](https://doi.org/10.1063/5.0207853) |  |
 | HF (hydrogen fluoride), R = 1.7325, N↑ − N↓ = 0, basis-free, eCEPP without core polarization | best variational | **-24.87425** &#9675; | VMC (FermiNet) [Wang et al. (2024)](https://doi.org/10.1063/5.0207853) |  |
 | HF (hydrogen fluoride), R = 1.7325, N↑ − N↓ = 0, basis-free, Stuttgart (STU) | best variational | **-24.9235** &#9675; | VMC (FermiNet) [Wang et al. (2024)](https://doi.org/10.1063/5.0207853) |  |
+| HHe, R = 1.4632, charge +1, N↑ − N↓ = 0, basis-free | best variational | **-2.9787081** &#9675; | James–Coolidge [Olevano & Trevisanutto (2026)](https://doi.org/10.48550/arxiv.2612.17078) |  |
 | LiH (lithium hydride), R = 2.815, N↑ − N↓ = 0, basis-free | best variational | **-8.069021(4)** | VMC (FermiNet) [Cassella et al. (2024)](https://doi.org/10.1038/s41467-024-49290-1) |  |
 | LiH (lithium hydride), R = 2.882, N↑ − N↓ = 0, basis-free | best variational | **-8.069882(5)** | VMC (FermiNet) [Cassella et al. (2024)](https://doi.org/10.1038/s41467-024-49290-1) |  |
 | LiH (lithium hydride), R = 2.948, N↑ − N↓ = 0, basis-free | best variational | **-8.070345(3)** | VMC (FermiNet) [Cassella et al. (2024)](https://doi.org/10.1038/s41467-024-49290-1) |  |
@@ -2506,7 +2504,7 @@ The verifier can measure 788 of them today.
 |---|---|---|---|---|---|---|---|
 | J1-J2 square 8x8, J2 = 0.48 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.50348(1) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 3 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/2015a7bc9f4214355b83716733445a2ae38bc80d), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/2015a7bc9f4214355b83716733445a2ae38bc80d/checkpoints/square_64_P_0.48.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/3) |
 | J1-J2 square 8x8, J2 = 0.52 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.49437(2) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 1.6 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/2015a7bc9f4214355b83716733445a2ae38bc80d), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/2015a7bc9f4214355b83716733445a2ae38bc80d/checkpoints/square_64_P_0.52.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/4) |
-| J1-J2 square 12x12, J2 = 0.45 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.50895(3) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 2.6 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.45.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/5) |
+| J1-J2 square 12x12, J2 = 0.45 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.50895(3) E/N (S.S) | +7.2e-4 | 1x NVIDIA A100-SXM4-80GB, 2.6 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.45.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/5) |
 | J1-J2 square 12x12, J2 = 0.52 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.49120(3) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 1.8 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.52.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/6) |
 | Electron gas, 3D sc cell, N = 14, rs = 0.1, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | 106.929(3) E/N (Ha) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 0.1 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_14_P_7_7_0.1.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 3D sc cell, N = 14, rs = 0.2, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | 25.4110(7) E/N (Ha) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 0.1 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_14_P_7_7_0.2.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
