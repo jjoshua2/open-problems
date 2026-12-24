@@ -66,7 +66,7 @@ def fill(th, ref, cells):          # pair distances no training cell has take th
 
 def tail(ref, ck, avg=0.25):
     """averaged numbers of a run and the list of shared orbital steps that leads to them (the last share `avg` of the steps enters with falling weight)"""
-    d = np.load(ck); hist, ths = d["hist"], d["ths"]; n = len(hist); m = max(1, int(round(avg * n))); src = [Cell(ref, *map(int, z.split(",")[:3])) for z in str(d["cells"]).split(";")]; h = list(hist[:n - m + 1])
+    d = np.load(ck); hist, ths = d["hist"], d["ths"]; n = len(hist); m = max(1, int(round(avg * len(ths)))); src = [Cell(ref, *map(int, z.split(",")[:3])) for z in str(d["cells"]).split(";")]; h = list(hist[:n - m + 1])
     if m > 1: h.append(((1 - np.arange(1, m) / m)[:, None] * hist[n - m + 1:]).sum(0))
     return fill(ths[-m:].mean(0), ref, src), h
 

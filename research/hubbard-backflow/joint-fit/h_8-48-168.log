@@ -1,0 +1,16 @@
+h_8-48-168.npz samples 512 E_ref -0.754464+-0.000417 R-hat 1.0364 t 24
+h_8-48-168.npz samples 1024 E_ref -0.754560+-0.000269 R-hat 1.0415 t 23
+h_8-48-168.npz samples 1536 E_ref -0.754758+-0.000233 R-hat 1.0258 t 23
+h_8-48-168.npz samples 2048 E_ref -0.754741+-0.000187 R-hat 1.0056 t 23
+h_8-48-168.npz samples 2560 E_ref -0.754718+-0.000167 R-hat 1.0017 t 23
+h_8-48-168.npz samples 3072 E_ref -0.754631+-0.000161 R-hat 1.0045 t 23
+h_8-48-168.npz samples 3584 E_ref -0.754543+-0.000150 R-hat 1.0013 t 25
+h_8-48-168.npz samples 4096 E_ref -0.754587+-0.000141 R-hat 1.0017 t 24
+h_8-48-168.npz samples 4608 E_ref -0.754594+-0.000129 R-hat 1.0005 t 25
+h_8-48-168.npz samples 5120 E_ref -0.754669+-0.000123 R-hat 1.0004 t 25
+h_8-48-168.npz samples 5632 E_ref -0.754599+-0.000130 R-hat 1.0014 t 24
+h_8-48-168.npz samples 6144 E_ref -0.754613+-0.000124 R-hat 1.0004 t 24
+h_8-48-168.npz samples 6656 E_ref -0.754624+-0.000118 R-hat 1.0010 t 24
+h_8-48-168.npz samples 7168 E_ref -0.754581+-0.000115 R-hat 1.0014 t 24
+h_8-48-168.npz samples 7680 E_ref -0.754588+-0.000108 R-hat 1.0004 t 25
+h_8-48-168.npz samples 8192 E_ref -0.754593+-0.000101 R-hat 0.9998 t 24
