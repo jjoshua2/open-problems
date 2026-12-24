@@ -66,3 +66,13 @@ So an electron's spin is turned mostly where it meets a single electron of the o
 | 20 (outside) | -0.5150(15), from 16 | -0.52302(41) | -0.524781(79) | 82% |
 
 The same line drawn in 1/U is worse at all three. The terms must move together: scaling one term, or taking a few of them from the state at the other U, recovers less or makes things worse (`states/coupling/swap.txt`, `swap.py`). The orbitals need not change.
+
+**12x12 with 1/6 holes (60+60 electrons): no record.** Start from the 6x12 state with stripe period 6, widened, tables set by the rule, then trained on the cell (80 and 70 steps, `--lr 3 --lr_end 1 --shift 0.01 --nel 120`).
+
+| U | widened, by the rule | trained | listed |
+|---:|---:|---:|---:|
+| 6 | -0.91208(43) | not trained | -0.92516 |
+| 10 | -0.75271(54) | -0.75983(15) | -0.76179 |
+| 15 | -0.6352(15) | -0.66382(17) | -0.66690 |
+
+The listed values are from a paired neural state (HFPS). Ours has no pairing term. The start is much worse than on 6x16, so the change of width and the tables at 1/6 holes need training even where the rule in U holds.
