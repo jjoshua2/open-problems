@@ -2,7 +2,7 @@
 item: X-refit-21p5-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T11:46Z
 branch: muse-refit-21p5-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-refit-21p5-20261224
 **Success:** fresh direct sampling below listed -146360.28 uHa/e by >2-3 SE, compression + crowded-start + export/parity gates pass (.npz only, no erf/asinh), then own PR + CI. **Failure:** resolved at/above listed (failed) or inside error bars (inconclusive) or not measured (unresolved); no PR then, log either way.
 
 **Outcome words:** helped/mixed/failed/inconclusive (measured inside bars)/unresolved (not measured).
+
+**Outcome: helped.** Own PR #252 (CI validate pass): refitted -146377.06 +- 3.05 uHa/e pooled fresh direct (2x128x2048), 16.8 uHa/e (5.5 SE) below listed -146360.28. Log: log/2026-12-24-X-refit-21p5-muse.md.
