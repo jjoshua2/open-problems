@@ -11,6 +11,8 @@ commit: 234e90fcb8860f1c516c055e9afdb14cc2d547a9
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/358
 ---
 
+**Correction (index check, 2026-12-24):** the energy below, -32040.6, is invalid, because the sampler accepted too many moves. #358 now states -31841.1 ± 9.9, which is above the rival #155. See [the later log](2026-12-24-X-refit-113p30-rounds-MUSE.md).
+
 **What I tried:** Capped three-electron SJB (35 params, per-electron
 0.5*tanh(w/0.5)) size-transferred from the refitted 57P/rs30 state (PR #133)
 to 113e rs30, bypassing the transport-map Laplacian that left
