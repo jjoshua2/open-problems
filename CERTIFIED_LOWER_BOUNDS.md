@@ -32,10 +32,10 @@ Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the
 | Hubbard/square_256_P_120_8 | -92741/100000 = -0.92741 t | -741928/3125 | HUB24W | ready |
 | Hubbard/square_256_P_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
 | Hubbard/square_1024_P_448_8 | -32267/31250 = -1.032544 t | -16520704/15625 | HUB24W | ready |
-| tJ/square_18_P_h2_J0.4 | -198851/270000 = -0.7364851851851851 t | -198851/15000 | TJ3 | ED calibration |
-| tJ/square_26_P_h2_J0.4 | -264673/390000 = -0.678648717948718 t | -264673/15000 | TJ3 | ED calibration |
-| tJ/square_26_P_h4_J0.4 | -210283/260000 = -0.8087807692307692 t | -210283/10000 | TJ3 | ED calibration |
-| tJ/square_64_P_h8_J0.4 | -121597/160000 = -0.75998125 t | -121597/2500 | TJ3 | ready |
+| tJ/square_18_P_h2_J0.4 | -117031/162500 = -0.7201907692307692 t | -1053279/81250 | TJ10 | ED calibration |
+| tJ/square_26_P_h2_J0.4 | -1388229/2112500 = -0.6571498224852071 t | -1388229/81250 | TJ10 | ED calibration |
+| tJ/square_26_P_h4_J0.4 | -3375741/4225000 = -0.7989919526627219 t | -3375741/162500 | TJ10 | ED calibration |
+| tJ/square_64_P_h8_J0.4 | -1939083/2600000 = -0.7458011538461539 t | -1939083/40625 | TJ10 | ready |
 | Hubbard/rectangular-12x16_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
 | Hubbard/rectangular-14x16_224_P_98_8 | -32267/31250 = -1.032544 t | -3613904/15625 | HUB24W | ready |
 | Hubbard/rectangular-16x32_512_P_224_8 | -32267/31250 = -1.032544 t | -8260352/15625 | HUB24W | ready |
@@ -80,6 +80,9 @@ The table excludes one weak low-density case (cluster line inferior to the rigor
 Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the earlier weighted line −0.822276 at half filling. Signed reflection block PSD checks and exact orientation covering independently passed. See `weighted_2x4_half.py` and its output in the linked package. Because chemical potentials equal half the local U, the proof is particle-hole symmetric; the exact density transfer file evaluates the appropriate affine inequality. No new variational result.
 
 ## Proof and code registry
+
+### TJ10 — cut-corner ten-site weighted operator dual
+- [Pinned proof package and transfer table](https://github.com/jjoshua2/open-problems/tree/0bf3c6a2135945d23f99b4fb410f36cb3a7b306d/research/certified-tj-operator-duals), includes pair/triple gauges and ten-site optimum. `OPENBLAS_NUM_THREADS=1 python cut10_dual.py` certifies all spin/hole sectors by signed inversion and spin-flip reductions and exact PSD Gram residual. Independently rerun with all margins positive. Best 64-site −1939083/2600000/site; all four t-J instances tightened by exact affine transfer. Prior TJ3 and pair/triple refinements retained in the pinned package.
 
 ### TJ3 — weighted 3×3 t-J cluster (best)
 
