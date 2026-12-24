@@ -2,7 +2,7 @@
 item: X-refit-69p30-ext49-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T22:05Z
 branch: muse-heg2d-refit-69p30-ext49-20261224
 ---
