@@ -60,12 +60,12 @@ Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the
 | Hubbard/square_196_PA_98_8 | -476/625 = -0.7616 t | -93296/625 | HUB24H | ready |
 | Hubbard/square_256_PA_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
 | Hubbard/square_256_PA_107_8 | -4393011/4000000 = -1.09825275 t | -4393011/15625 | HUB24W | ready |
-| Heisenberg/pyrochlore-2x2x3_48_P | −29971/50000 = −0.59942 S·S | −115.08864 (Pauli) | PY16 | ready |
-| Heisenberg/pyrochlore-2x2x4_64_P | −29971/50000 = −0.59942 S·S | −153.45152 (Pauli) | PY16 | ready |
-| Heisenberg/pyrochlore-2x2x6_96_P | −29971/50000 = −0.59942 S·S | −230.17728 (Pauli) | PY16 | ready |
-| Heisenberg/pyrochlore-3x3x3_108_P | −29971/50000 = −0.59942 S·S | −258.94944 (Pauli) | PY16 | ready |
-| Heisenberg/pyrochlore-2x4x6_192_P | −29971/50000 = −0.59942 S·S | −460.35456 (Pauli) | PY16 | ready |
-| Heisenberg/pyrochlore-4x4x4_256_P | −29971/50000 = −0.59942 S·S | −613.80608 (Pauli) | PY16 | ready |
+| Heisenberg/pyrochlore-2x2x3_48_P | −6213/10720 = −0.579570895522 S·S | −37278/335 = −111.277611940 (Pauli) | PY25 | ready |
+| Heisenberg/pyrochlore-2x2x4_64_P | −6213/10720 = −0.579570895522 S·S | −49704/335 = −148.370149254 (Pauli) | PY25 | ready |
+| Heisenberg/pyrochlore-2x2x6_96_P | −6213/10720 = −0.579570895522 S·S | −74556/335 = −222.555223881 (Pauli) | PY25 | ready |
+| Heisenberg/pyrochlore-3x3x3_108_P | −6213/10720 = −0.579570895522 S·S | −167751/670 = −250.374626866 (Pauli) | PY25 | ready |
+| Heisenberg/pyrochlore-2x4x6_192_P | −6213/10720 = −0.579570895522 S·S | −149112/335 = −445.110447761 (Pauli) | PY25 | ready |
+| Heisenberg/pyrochlore-4x4x4_256_P | −6213/10720 = −0.579570895522 S·S | −198816/335 = −593.480597015 (Pauli) | PY25 | ready |
 
 For the Hubbard/t-J table, t-J chemical-density means holes and Hubbard means total electron density. The Heisenberg certificate uses physical spin operators S=σ/2 with J=1. For the QMBL Pauli convention multiply by four, then by site count for the stored total. Only the six verified primitive FCC-cell identifiers above are covered; the larger conventional cells with similar-looking identifiers are not assumed equivalent.
 
@@ -98,7 +98,10 @@ Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the ear
 - Same benchmark. Exact lower −199011/250000 = −0.796044 t/site, total −50.946816.
 - [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/37b5729c128f3d7b56ddce2715a85dd9fdd7a004/research/certified-lattice-bounds), commit `37b5729c128f3d7b56ddce2715a85dd9fdd7a004`. Run `OPENBLAS_NUM_THREADS=1 python tj_lower.py`, expected `-199011/250000`. Integer Gram residual verifies every local hole sector; full lattice count each bond ten times, each site sixteen times. Independent replay passed. Superseded; keep history.
 
-### PY16 — pyrochlore weighted five-tetrahedron star
+### PY25 — weighted two-core pyrochlore (25 physical spins, 13 effective)
+- [Pinned code and exact proof](https://github.com/jjoshua2/open-problems/tree/9b62352f1bb181ab0ae5ca918ff099513bbd7c89/research/certified-pyrochlore-double-star). Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python double_star_certificate.py` to regenerate the integer Gram witness, followed by `python verify_double_star.py` for independent integer-only PSD and exact finite cover verification. Bound −6213/10720 S·S/site, valid on all six cells after excluding self-overlapping orientations. Old bound −0.59942/site superseded. No Lean formalization.
+
+### PY16 — pyrochlore weighted five-tetrahedron star (historical)
 
 - Six exact QMBL primitive cells listed above. S=1/2, nearest-neighbor S·S, J=1 antiferromagnet, periodic; no claim for untested geometries. Exact lower −29971/50000 S·S/site = −0.59942. Raw Pauli E/site lower = −29971/12500 = −2.39768.
 - [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/37b5729c128f3d7b56ddce2715a85dd9fdd7a004/research/certified-lattice-bounds), commit `37b5729c128f3d7b56ddce2715a85dd9fdd7a004`. Run `OPENBLAS_NUM_THREADS=1 python pyrochlore_lower.py` (six geometry and local PSD checks), expected `certified lower bound -0.59942/site`. Each cluster contains 16 spins, five tetrahedra weights 3,1,1,1,1; bond coverage seven. Blocks by irreducible outer triplet spin, remaining high-spin sectors covered analytically. Exact integer Gram residual, independently rerun.
