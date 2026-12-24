@@ -10,7 +10,7 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | `holstein/` | one electron on Holstein rings | both sides, gap from 2e-10 to about 1e-2 of the hopping |
 | `magnets/` | kagome, shuriken, Shastry-Sutherland, square J1-J2 | lower side for every periodic cell that holds the cluster |
 
-`RESULTS.md` lists every number with its command. Each folder's README gives the proof.
+`RESULTS.md` lists every number, `bounds.csv` the lower bounds alone, `holstein/runs.txt` the Holstein commands. Each folder's README gives the proof. `replay.sh` checks everything again.
 
 ## Rounding
 

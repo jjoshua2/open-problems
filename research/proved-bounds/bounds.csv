@@ -1,0 +1,126 @@
+instance_id,lower_bound,unit,proof
+QDot2D/harmonic_2_O_1_1_w0.01,0.07383504077636,Ha total,quantum-dot
+QDot2D/harmonic_2_O_1_1_w0.015625,0.10340669931985,Ha total,quantum-dot
+QDot2D/harmonic_2_O_1_1_w0.0277778,0.16067308349288,Ha total,quantum-dot
+QDot2D/harmonic_2_O_1_1_w0.1,0.44079188801407,Ha total,quantum-dot
+QDot2D/harmonic_2_O_1_1_w0.166667,0.66666666666666,Ha total,quantum-dot
+QDot2D/harmonic_2_O_1_1_w0.25,0.93014057982889,Ha total,quantum-dot
+QDot2D/harmonic_2_O_1_1_w0.28,1.02164401360051,Ha total,quantum-dot
+Atom/Be_q0_s0_sto3g,-14.40365510806967,Ha total,atoms-sto3g
+Atom/B_q0_s1_sto3g,-24.18926491710237,Ha total,atoms-sto3g
+Atom/C_q0_s2_sto3g,-37.21873355063845,Ha total,atoms-sto3g
+Atom/C_q1_s1_sto3g,-36.91165385874331,Ha total,atoms-sto3g
+Atom/N_q0_s3_sto3g,-53.71901016259595,Ha total,atoms-sto3g
+Atom/O_q0_s2_sto3g,-73.80415023325788,Ha total,atoms-sto3g
+Atom/F_q0_s1_sto3g,-97.98650495873794,Ha total,atoms-sto3g
+Atom/Ne_q0_s0_sto3g,-126.6045249968068,Ha total,atoms-sto3g
+Holstein/chain_4_P_f1_w0.5_g0.707107,-2.3921588152,t total,holstein
+Holstein/chain_4_P_f1_w0.5_g1,-2.8343490236,t total,holstein
+Holstein/chain_4_P_f1_w0.5_g1.09545,-3.0431017534,t total,holstein
+Holstein/chain_6_P_f1_w1_g1,-2.4714776643,t total,holstein
+Holstein/chain_6_P_f1_w1_g1.41421,-3.0007562311,t total,holstein
+Holstein/chain_16_P_f1_w1_g1,-2.4696847781,t total,holstein
+Holstein/chain_32_P_f1_w1_g1,-2.4696847745,t total,holstein
+Holstein/chain_16_P_f1_w1_g1.41421,-2.9988287616,t total,holstein
+Holstein/chain_32_P_f1_w1_g1.41421,-2.9988321803,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g0.574456,-2.2294695215,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g0.812404,-2.4833509555,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g0.994987,-2.7794494132,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.14891,-3.1528838226,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.28452,-3.6551631506,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.40712,-4.2391075076,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.51987,-4.8530086619,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.62481,-5.4810376898,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.72337,-6.1172396650,t total,holstein
+Heisenberg/kagome-10x10_300_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-12x12_432_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-14x14_588_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-16x16_768_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-18x18_972_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-20x20_1200_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-24x24_1728_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-28x28_2352_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-6x6_108_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/kagome-8x8_192_P,-113229/250000,S.S per site,magnets/k18_r7.json
+Heisenberg/shuriken_216_P,-57313/125000,S.S per site,magnets/s16_r18.json
+Heisenberg/shuriken_384_P,-57313/125000,S.S per site,magnets/s16_r18.json
+Heisenberg/shuriken_96_P,-57313/125000,S.S per site,magnets/s16_r18.json
+J1J2/chain_100_P_0.1,-428273/1000000,S.S per site,magnets/c1-10_16_r9.json
+J1J2/chain_100_P_0.2,-10277/25000,S.S per site,magnets/c1-5_16_r9.json
+J1J2/chain_100_P_0.3,-395251/1000000,S.S per site,magnets/c3-10_16_r9.json
+J1J2/chain_100_P_0.4,-95463/250000,S.S per site,magnets/c2-5_16_r9.json
+J1J2/chain_100_P_0.6,-381173/1000000,S.S per site,magnets/c3-5_16_r9.json
+J1J2/square_100_P_0.1,-659987/1000000,S.S per site,magnets/j1-10_4x4_r5.json
+J1J2/square_100_P_0.2,-124013/200000,S.S per site,magnets/j1-5_4x4_r5.json
+J1J2/square_100_P_0.3,-585683/1000000,S.S per site,magnets/line between J2 = 1/5 and 2/5
+J1J2/square_100_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
+J1J2/square_100_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_100_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_100_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_100_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_100_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_100_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_100_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_100_P_0.65,-1090489/2000000,S.S per site,magnets/line between J2 = 3/5 and 7/10
+J1J2/square_100_P_0.7,-282089/500000,S.S per site,magnets/j7-10_4x4_r5.json
+J1J2/square_100_P_0.8,-313827/500000,S.S per site,magnets/j4-5_4x4_r5.json
+J1J2/square_100_P_0.9,-279271/400000,S.S per site,magnets/line between J2 = 4/5 and 1
+J1J2/square_100_P_1,-768701/1000000,S.S per site,magnets/j1_4x4_r5.json
+J1J2/square_100_P_1.2,-457241/500000,S.S per site,magnets/j6-5_4x4_r5.json
+J1J2/square_100_P_1.5,-568093/500000,S.S per site,magnets/j3-2_4x4_r5.json
+J1J2/square_144_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_144_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_144_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_144_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_144_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_144_P_0.52,-2634749/5000000,S.S per site,magnets/line between J2 = 1/2 and 11/20
+J1J2/square_144_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_144_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_196_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
+J1J2/square_196_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_196_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_196_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_196_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_196_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_196_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_196_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_256_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_256_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_256_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_256_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_256_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_256_P_0.52,-2634749/5000000,S.S per site,magnets/line between J2 = 1/2 and 11/20
+J1J2/square_256_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_256_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_324_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
+J1J2/square_324_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_324_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_324_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_324_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_324_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_324_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_324_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_400_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_64_P_0.1,-659987/1000000,S.S per site,magnets/j1-10_4x4_r5.json
+J1J2/square_64_P_0.2,-124013/200000,S.S per site,magnets/j1-5_4x4_r5.json
+J1J2/square_64_P_0.3,-585683/1000000,S.S per site,magnets/line between J2 = 1/5 and 2/5
+J1J2/square_64_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
+J1J2/square_64_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_64_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
+J1J2/square_64_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_64_P_0.52,-2634749/5000000,S.S per site,magnets/line between J2 = 1/2 and 11/20
+J1J2/square_64_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_64_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_64_P_0.65,-1090489/2000000,S.S per site,magnets/line between J2 = 3/5 and 7/10
+J1J2/square_64_P_0.7,-282089/500000,S.S per site,magnets/j7-10_4x4_r5.json
+J1J2/square_64_P_0.8,-313827/500000,S.S per site,magnets/j4-5_4x4_r5.json
+J1J2/square_64_P_0.9,-279271/400000,S.S per site,magnets/line between J2 = 4/5 and 1
+J1J2/square_64_P_1,-768701/1000000,S.S per site,magnets/j1_4x4_r5.json
+ShastrySutherland/square_100_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
+ShastrySutherland/square_144_P_J0.7_Jd1,-81627/200000,S.S per site,magnets/ss7_4x4_00_r5.json
+ShastrySutherland/square_144_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
+ShastrySutherland/square_196_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
+ShastrySutherland/square_256_P_J0.7_Jd1,-81627/200000,S.S per site,magnets/ss7_4x4_00_r5.json
+ShastrySutherland/square_256_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
+ShastrySutherland/square_324_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
+ShastrySutherland/square_64_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
