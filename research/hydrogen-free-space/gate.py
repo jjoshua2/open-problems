@@ -12,6 +12,7 @@ if __name__ == "__main__":
     def body(k, c): x, lp = c; q = jax.random.fold_in(jax.random.PRNGKey(3), k); x, lp, _ = swap.step(f, 30, float(R), x, lp, q, .13, k % 2 == 1); return x, lp
     x, _ = jax.jit(lambda x: jax.lax.fori_loop(0, 600, body, (x, f(x))))(x)
     m = {k: v for F in ("sA.json", "sB.json") for k, v in json.load(open(F)).items()}[str(float(R))]; sig = (m["var"]*30*1.8/2**20)**.5
+    x = np.asarray(x, float)+1e-7*np.random.default_rng(1).normal(size=x.shape)   # full-precision positions, like the official sampler's
     st = EX.load_state("jax:/home/user/hc/state.py:build", f"cells/chain_30_R{R}.npz", inst)
-    r = MOL.kinetic_paths_gate(st.model, st.variables, mol, np.asarray(x, float), ("revrev", "fdpsi"), sigma=sig, chunk=16); st.close()
+    r = MOL.kinetic_paths_gate(st.model, st.variables, mol, x, ("revrev", "fdpsi"), sigma=sig, chunk=16); st.close()
     print("R", R, "pass", r["pass"], r["detail"], flush=True); json.dump(r, open(f"W/gate{R}.json", "w"), default=float)

@@ -18,7 +18,10 @@ Research code and states for the basis-free (`basis: none`) hydrogen instances. 
 
 `states/h30A_v2.npz` and `h30B_v2.npz` are the same two states with three constants subtracted inside log|psi| (psi times a constant), which lowers floating-point noise.
 
-`states/cells/` holds one file per instance (`pack_cell.py`): the shared parameters plus every number that depends on the parameters and atoms alone. Entries use these. If those numbers are recomputed inside each compiled function, their last digits differ between two compilations, log|psi| shifts by about 2e-14 for all samples alike, and the verifier's finite-difference check of the kinetic energy (step 1e-4) sees a steady 2.5e-4 hartree. With the stored numbers it is -1.1e-5 +/- 2.0e-5.
+`states/cells/` holds one file per instance (`pack_cell.py`); entries use these. The verifier checks the kinetic energy by finite differences with step 1e-4, which multiply a rounding error of 2e-14 in log|psi| by 1e10. Two changes keep that error well inside the gate, with the same function up to a constant and rounding (`logpsi_dev` in `state.py`):
+
+1. Every number that depends on the parameters and atoms alone is stored. Recomputed inside each compiled function, its last digits differ between two compilations, which shifted all samples alike by up to 2.5e-4 hartree.
+2. Hidden units are carried as deviations from stored references. Per-sample noise at 2.8 bohr fell from 2.4e-4 to 3.4e-5 hartree, and the mean gap is 1e-7 +/- 2e-6 against a full-budget limit of 2.7e-5 (`gap3.py`).
 
 A jump from 10 to 30 atoms without retraining works at 2.8 bohr (-0.53834(29) per atom, 768 samples) and fails at 1.8 and 1.4. Growing the chain in steps fixes the short spacings.
 

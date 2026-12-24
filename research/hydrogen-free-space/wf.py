@@ -43,14 +43,19 @@ def init(key, cfg=DEF):
         mix=jnp.zeros(K))
 
 
+# state.py replaces these two by versions that add in pairs (smaller rounding error, slower on a CPU)
+def _mm(a, b): return a@b
+def _sum(v, axis=None): return jnp.sum(v, axis)
+
+
 def _msg(f, A, h):
     """sum_{j,k} f_ijk A_kd h_jd, summed over j first (one matrix product)."""
     ni, nj, nk = f.shape
-    t = jnp.swapaxes(f, 1, 2).reshape(ni*nk, nj)@h
-    return jnp.sum(t.reshape(ni, nk, -1)*A, 1)
+    t = _mm(jnp.swapaxes(f, 1, 2).reshape(ni*nk, nj), h)
+    return _sum(t.reshape(ni, nk, -1)*A, 1)
 
 
-def _lin(p, x): return x@p["w"] + p["b"]
+def _lin(p, x): return _mm(x, p["w"]) + p["b"]
 def _rbf(ib2, r2): return jnp.exp(1. - jnp.sqrt(r2[..., None]*ib2 + 1.))
 
 
@@ -115,24 +120,24 @@ def logpsi(p, g, x):
     # adding hundreds of them up would cost two digits of the finite differences the verifier takes
     ref = p.get("ref")
     t = jnp.tanh(_lin(j["l1"], h))
-    J = jnp.sum((t if ref is None else t-ref["l"])@j["l2"])
-    n1 = jnp.sum(fen[:nu], 0)@j["an"]; n2 = jnp.sum(fen[nu:], 0)@j["an"]
+    J = _sum((t if ref is None else t-ref["l"])*j["l2"])
+    n1 = _mm(_sum(fen[:nu], 0), j["an"]); n2 = _mm(_sum(fen[nu:], 0), j["an"])
     t = jnp.tanh(_lin(j["a1"], jnp.concatenate([n1+n2, (n1-n2)**2, c], -1)))
     if ref is not None: t = t-g["ta"]
-    J = J + jnp.sum(t@j["a2"])
-    J = J + .5*jnp.sum(fs@j["ee_s"]) + .5*jnp.sum(fo@j["ee_o"])
+    J = J + _sum(t*j["a2"])
+    J = J + .5*_sum(fs*j["ee_s"] + fo*j["ee_o"])
     ren = jnp.sqrt(ren2)
     iu = np.triu_indices(ne, 1)
     ree = jnp.sqrt(ree2[iu]); s = same[iu]
-    J = J + jnp.sum(jnp.exp(g["en"]*ren))*g["ien1"] - jnp.sum(s*jnp.exp(g["s"]*ree)*g["is1"] + (1-s)*jnp.exp(g["o"]*ree)*g["io1"])
+    J = J + _sum(jnp.exp(g["en"]*ren))*g["ien1"] - _sum(s*jnp.exp(g["s"]*ree)*g["is1"] + (1-s)*jnp.exp(g["o"]*ree)*g["io1"])
     # pairing determinants
     o = p["orb"]
     d = jnp.sqrt(ren2 + .25)
     e = jnp.exp(g["z"][..., None, None]*d)                      # K M S i a
-    amp = o["a"][..., None] + jnp.einsum("kmsd,id->kmsi", o["w"], h)      # K M S i
+    amp = o["a"][..., None] + jnp.moveaxis(_mm(h, o["w"].reshape(-1, h.shape[1]).T).reshape(ne, *o["a"].shape), 0, -1)  # K M S i
     chi = jnp.sum(e*(amp[..., None]+g["amc"][..., None, :]), 2)                # K M i a
-    G = jnp.sum((chi[:, :, :nu]@L)@jnp.swapaxes(chi[:, :, nu:], -1, -2), 1)
-    G = G*(1.+jnp.moveaxis(fee[:nu, nu:]@p["lam"]["p"].T, -1, 0))
+    G = jnp.sum(_mm(_mm(chi[:, :, :nu], L), jnp.swapaxes(chi[:, :, nu:], -1, -2)), 1)
+    G = G*(1.+jnp.moveaxis(_mm(fee[:nu, nu:], p["lam"]["p"].T), -1, 0))
     sg, ld = jnp.linalg.slogdet(G)
     ld = ld+p["mix"]
     m = jax.lax.stop_gradient(jnp.max(ld))
