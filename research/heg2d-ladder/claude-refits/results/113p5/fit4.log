@@ -1,0 +1,5 @@
+/home/claude/runs/113p5/s4 walkers dropped as stuck at the start: 1
+sampled state -143706.22 +- 11.63 sd 965.6 n 10080
+linear+eta         Q 0.00 held-out gain -4.67 +- 1.93 ESS 0.99 shift 1e-05 step 1.0
+all                Q 0.00 held-out gain -2.52 +- 1.81 ESS 1.00 shift 3e-03 step 1.0
+saved /home/claude/runs/113p5/n4.npz [1.29, 0.0, 1.61, 1.0, 0.0, 1.52, 0.03, -0.06, -0.06, -0.06, -0.06, -0.07, -0.08, -0.09] tri 0.488 eta0 [-0.4789 -1.2487]

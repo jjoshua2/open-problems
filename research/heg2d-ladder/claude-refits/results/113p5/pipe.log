@@ -1,0 +1,26 @@
+113p5 round 1
+sampled state -143114.19 +- 25.92 sd 1591.6 n 6400
+linear+eta         Q 0.00 held-out gain -335.62 +- 22.19 ESS 0.71 shift 1e-03 step 1.0
+all                Q 0.00 held-out gain -368.45 +- 22.84 ESS 0.72 shift 3e-03 step 1.0
+saved /home/claude/runs/113p5/n1.npz [1.36, 0.0, 1.62, 1.0, 0.0, 2.5, 0.66, 0.26, 0.13, 0.06, 0.03, 0.01, -0.02, -0.03] tri 0.193 eta0 [-0.4932 -1.2487]
+113p5 round 2
+/home/claude/runs/113p5/s2 walkers dropped as stuck at the start: 1
+sampled state -143577.99 +- 13.46 sd 954.5 n 6300
+linear+eta         Q 0.00 held-out gain -98.83 +- 9.37 ESS 0.83 shift 3e-04 step 1.0
+all                Q 0.00 held-out gain -119.16 +- 15.25 ESS 0.84 shift 1e-06 step 1.0
+saved /home/claude/runs/113p5/n2.npz [1.28, 0.0, 1.66, 1.0, 0.0, 1.47, 0.02, -0.06, -0.06, -0.06, -0.06, -0.07, -0.08, -0.09] tri 0.357 eta0 [-0.4895 -1.2487]
+113p5 round 3
+sampled state -143698.46 +- 11.89 sd 1009.3 n 10240
+linear+eta         Q 0.00 held-out gain -4.37 +- 1.66 ESS 0.99 shift 1e-05 step 1.0
+all                Q 0.00 held-out gain -13.26 +- 3.39 ESS 0.99 shift 3e-03 step 1.0
+saved /home/claude/runs/113p5/n3.npz [1.32, 0.0, 1.72, 1.0, 0.0, 2.0, 0.24, 0.01, -0.02, -0.04, -0.05, -0.06, -0.08, -0.09] tri 0.488 eta0 [-0.4721 -1.2487]
+113p5 round 4
+/home/claude/runs/113p5/s4 walkers dropped as stuck at the start: 1
+sampled state -143706.22 +- 11.63 sd 965.6 n 10080
+linear+eta         Q 0.00 held-out gain -4.67 +- 1.93 ESS 0.99 shift 1e-05 step 1.0
+all                Q 0.00 held-out gain -2.52 +- 1.81 ESS 1.00 shift 3e-03 step 1.0
+saved /home/claude/runs/113p5/n4.npz [1.29, 0.0, 1.61, 1.0, 0.0, 1.52, 0.03, -0.06, -0.06, -0.06, -0.06, -0.07, -0.08, -0.09] tri 0.488 eta0 [-0.4789 -1.2487]
+round 4 adds nothing clear, final is /mnt/project-files/heg2d-refits/113p5/c3.npz
+/mnt/project-files/heg2d-refits/113p5/f1: 20480 samples, E -143700.41 +- 8.30 (chains), 6.67 (independent); sd 953.9; split R-hat 1.0020; autocorrelation [0.148 0.042 0.008 0.009 0.005]; halves -143699.67 -143701.15; kinetic forms differ 561.91 +- 611.47; stuck 0
+/mnt/project-files/heg2d-refits/113p5/f2: 20480 samples, E -143687.74 +- 8.05 (chains), 6.66 (independent); sd 952.8; split R-hat 1.0012; autocorrelation [ 0.13   0.019  0.005 -0.014 -0.001]; halves -143682.16 -143693.31; kinetic forms differ -7.34 +- 367.06; stuck 0
+combined -143693.88 +- 5.78
