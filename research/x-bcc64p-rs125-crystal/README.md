@@ -89,3 +89,12 @@ Independent 64-chain VMC (PID 2142507, vmc3.py, ckpt/best3b_r004.npz, seed 501) 
 Snapshot check on the 32 saved training walkers (eval_ckpt.py, not independent): best3b_r004 -6241.12 +- 4.11; sr3b_r008 -6230.19 +- 4.35 uHa/e.
 
 Decision deferred: the plateau is not confirmed by independent VMC yet, so the claim stays open and PID 2091063 keeps running.
+
+## Final (2026-12-24 13:48 ET, Hubbard): plateau above listed; closed
+
+Independent VMC of the best capped 3-body state (ckpt/best3b_r004.npz = parameters entering round 5), 64 chains x 16 draws, sites start, seed 501:
+**E = -6235.70 +- 1.00 uHa/e (chain SE)**, sd 23.1, split R-hat(E) 1.06, halves -6235.73 / -6235.67. This is **7.39 uHa/e above listed -6243.09(3)**, about 7.4 chain SE. Split R-hat of log|psi| is 1.32.
+
+Later post-fix 3-body SR rounds, in-sample chain SE: r8 -6234.77 +- 2.07, r9 -6234.88 +- 2.26, r10 -6238.89 +- 1.99, r11 -6235.12 +- 2.59. No downward trend toward -6243.09. 2-body SR plateaued near -6236 (rounds 3-6: -6237.66, -6238.25, -6236.66, -6234.88).
+
+Outcome: inconclusive/plateau above listed for this ansatz family (SJB crystal + capped 3-body) within the SR budget used; no record, no packaging, no verifier run, no PR. SR PID 2091063 stopped. Data: ckpt/, vmc/ind3b_r004_sites.npz, diag/.

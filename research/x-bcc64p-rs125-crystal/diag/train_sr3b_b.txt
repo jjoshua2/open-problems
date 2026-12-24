@@ -14,3 +14,6 @@ round   8 E   -6234.77 +-   2.07 sd   22.8 modes 43 q 0.0346 r 8.99e-04 rewE -62
 frozen inert params: [59]
 round   9 E   -6234.88 +-   2.26 sd   22.9 modes 42 q 0.0350 r 1.36e-03 rewE -6234.89 ess 1.00 trials [(np.float64(0.00136), -6234.89, np.float64(1.0)), (np.float64(0.00068), -6234.88, np.float64(1.0)), (np.float64(0.00034), -6234.88, np.float64(1.0))] acc 0.51 [6568s]
 frozen inert params: [59]
+round  10 E   -6238.89 +-   1.99 sd   23.0 modes 42 q 0.0349 r 9.22e-04 rewE -6238.89 ess 1.00 trials [(np.float64(0.00092), -6238.89, np.float64(1.0)), (np.float64(0.00046), -6238.89, np.float64(1.0)), (np.float64(0.00023), -6238.89, np.float64(1.0))] acc 0.51 [7655s]
+frozen inert params: [59]
+round  11 E   -6235.12 +-   2.59 sd   25.0 modes 42 q 0.0383 r 9.22e-04 rewE -6235.12 ess 1.00 trials [(np.float64(0.00092), -6235.12, np.float64(1.0)), (np.float64(0.00046), -6235.12, np.float64(1.0)), (np.float64(0.00023), -6235.12, np.float64(1.0))] acc 0.54 [10167s]
