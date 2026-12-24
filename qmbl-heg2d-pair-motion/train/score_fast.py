@@ -53,6 +53,8 @@ class M:
             return jax.pure_callback(FAST, (jax.ShapeDtypeStruct((128,), jnp.float64),) * 2, x)
         if x.shape[0] == 128:
             return shmap(lambda z: jax.lax.map(one, z), mesh=mesh, in_specs=PS('i'), out_specs=PS('i'))(x)
+        if x.shape[0] >= 16 and x.shape[0] % 4 == 0:  # the gates ask for many values at once: the same map, a quarter of it on each core
+            return shmap(lambda z: jax.lax.map(one, z), mesh=mesh, in_specs=PS('i'), out_specs=PS('i'))(x)
         if x.shape[0] >= 16:
             return jax.lax.map(one, x)
         return f0(v, x)
