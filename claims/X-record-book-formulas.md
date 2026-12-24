@@ -26,3 +26,5 @@ No sampling of other threads' states. Anything another thread can test goes to t
 **Third log, 2026-12-24:** [3D fluids](../log/2026-12-24-X-record-book-formulas-3d-fluids-CLAUDE.md): the new Q-15 states against the targets, and forecasts for the next ones.
 
 **Fourth log, 2026-12-24:** [Better zeros](../log/2026-12-24-X-record-book-formulas-better-zeros-CLAUDE.md): what the N-09 state gained and still misses, a rule for what zeros are worth, and forecasts for X-iterated-backflow-58-rs1-10.
+
+**Fifth log, 2026-12-24:** [Method shares](../log/2026-12-24-X-record-book-formulas-method-shares-CLAUDE.md): targets for 133 Hubbard and J1-J2 problems that had none, how hard each cell is, and forecasts for the conditioned-backflow state on wider cells.
