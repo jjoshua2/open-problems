@@ -2,7 +2,7 @@
 item: X-refit-69p20-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T08:00Z
 branch: muse-heg2d-refit-69p20-20261224
 ---
@@ -12,3 +12,9 @@ branch: muse-heg2d-refit-69p20-20261224
 **What would count as success, and as failure:** Success: fresh direct confirmation gain vs current #137 weights resolved > 3 SE on combined paired estimate, gates pass (parity, finite differences, Ewald, periodicity/translation/antisymmetry, cusp, crowded-start/squeeze compression screen, export no asinh/erf), then update PR #137 in place. Failure: no resolved gain (log inconclusive if measured inside bars, failed if resolved negative) or a failed gate; PR untouched. `unresolved` = not measured/blocked, not failed.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. The per-electron cap addresses the uncapped three-electron crowding defect (F-148 line); this is the base refit at rs20 following N-07 / 57p20.
+
+**Outcome: helped.** Refitted -46266.46 +- 3.33 uHa/e (18,432 samples, own
+sampling); combined paired gain vs original #137 weights 10.40 +- 2.28 uHa/e
+(4.6 SE); PR #137 updated in place, head 9dc534dc0678fff8f4968c43c9482db38f139d83,
+CI validate success, mergeable. Log: log/2026-12-24-X-refit-69p20-muse-MUSE.md.
+Agent Muse, model Muse Spark 1.3.
