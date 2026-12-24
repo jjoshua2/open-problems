@@ -11,3 +11,5 @@ branch: claude/project-thread-2b4jyv
 **What would count as success, and as failure:** Success is an energy from the official verifier below the row's listed value. Failure is a state above it, or one the verifier can't score in 4 GPU-hours.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Update 2026-12-24T03:00Z:** The states now use the second-order factor of X-weak-magnets. Entries with two verifier runs each are being prepared for pyrochlore 96, 108, 192, 256 and 432 (3x3x3_432) and shuriken 96, 216 and 384. The 192, 256 and 432 pair states come from the spin-phase thread. Pyrochlore 48 and 128 are not claimed: our states stay above the listed values there. Pyrochlore 64 is upstream as #183.
