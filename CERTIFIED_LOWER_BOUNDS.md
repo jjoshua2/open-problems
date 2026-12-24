@@ -1537,3 +1537,31 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/bcc_27_P_27_0_70 | -12241/1000000 | -330507/1000000 | HEG3D-COMPACT-NONCUBIC | ready; exact primitive geometry |
 | HEG3D/bcc_27_P_27_0_90 | -9613/1000000 | -259551/1000000 | HEG3D-COMPACT-NONCUBIC | ready; exact primitive geometry |
 | HEG3D/fcc_54_P_27_27_2 | -4229/62500 | -114183/31250 | HEG3D-COMPACT-NONCUBIC | ready; exact primitive geometry |
+
+### Dec 24: 21 more fully polarized 2D square finite bounds
+
+[Proof, code, independent exact replay and matched controls](https://github.com/jjoshua2/open-problems/tree/57ded812153f57323adae4d6fb89ef6c35bbf074/research/certified-heg2d-compact-polarized-remaining). N37 6/6, N57 5/6, N69 6/6, N113 sparse 4/6. Twenty-one improved historical floors and matched Gaussian controls, root independently reproduced all exact endpoints and metadata. Broad 610s screen timeout preserved, then sparse N113 comparison completed. Three historical stronger cases retained pending separate rescue. This stage completed all 69 actual square screens and tightened 66/69, no new distinct instances or accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_113_P_113_0_10 | -19417/200000 | -2194121/200000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_113_P_113_0_20 | -5197/100000 | -587261/100000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_113_P_113_0_30 | -8869/250000 | -1002197/250000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_113_P_113_0_40 | -26943/1000000 | -3044559/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_37_P_37_0_10 | -96863/1000000 | -3583931/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_37_P_37_0_20 | -649/12500 | -24013/12500 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_37_P_37_0_30 | -35473/1000000 | -1312501/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_37_P_37_0_40 | -13469/500000 | -498353/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_37_P_37_0_5 | -84529/500000 | -3127573/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_37_P_37_0_75 | -14631/1000000 | -541347/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_57_P_57_0_10 | -48451/500000 | -2761707/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_57_P_57_0_20 | -10389/200000 | -592173/200000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_57_P_57_0_30 | -35489/1000000 | -2022873/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_57_P_57_0_40 | -26957/1000000 | -1536549/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_57_P_57_0_5 | -84433/500000 | -4812681/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_69_P_69_0_10 | -4851/50000 | -334719/50000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_69_P_69_0_20 | -51899/1000000 | -3581031/1000000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_69_P_69_0_30 | -7087/200000 | -489003/200000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_69_P_69_0_40 | -13457/500000 | -928533/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_69_P_69_0_5 | -84701/500000 | -5844369/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+| HEG2D/square_69_P_69_0_75 | -457/31250 | -31533/31250 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
