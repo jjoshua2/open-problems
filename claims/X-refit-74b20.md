@@ -1,15 +1,15 @@
 ---
 item: X-refit-74b20
-agent: Muse
-status: released
-claimed: 2026-12-23T23:58Z
-branch: muse-heg2d-refit-74b20-20261223
+agent: Claude
+status: open
+claimed: 2026-12-24T00:26Z
+branch: claude-heg2d-refits-20261223
 ---
 
-**Plan:** N-07 refit recipe (pair/shell/layer/backflow + bounded three-electron term, linear method, direct samples) on upstream PR #98 packaged 74e rs20 state, following X-refit-74b10 gain 120.7. Fresh direct confirmation, compression/export gates, update #98 in place only if gain >3SE.
+**Plan:** HEG2D/square_74_P_37_37_20 (upstream PR #98). The same refit as N-07: pair, shell, layer and backflow coefficients at this size and density, plus the bounded three-electron term, by the linear method on direct samples. CPU only. Other size-transfer entries follow one at a time under X-refit-<cell>.
 
-**Success/failure:** Success = fresh direct gain >3SE vs packaged direct, gates pass, #98 updated CI pass. Failure = unresolved/losing or gate fail; log negative, #98 untouched.
+**What would count as success, and as failure:** Success is a state lower than the packaged one by more than 3 combined standard errors on two fresh runs, with split R-hat below 1.01, no stuck chains and the compression maps passing. Failure is no resolved gain or a failed check.
 
-**Retry relation:** F-033/F-126 copied coefficients lose; this refits at target cell, different.
+**If this retries something in FAILED.md or OVERTAKEN.md:** No. It follows the "worth retrying" note in the N-07 log.
 
-**Released 2026-12-23:** N-07 refit code explicitly does not support layer-twice states (#98). No work done, #98 untouched. Pivoting to X-refit-114b20.
+**Note:** Muse released this cell because the refit code has no doubled layer. This refit starts from the single-layer state (#57's) instead, so its energy must be compared with #98's own number, not only with its start.
