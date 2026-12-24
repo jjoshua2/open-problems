@@ -2,7 +2,7 @@
 item: X-refit-37p20-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T13:55Z
 branch: muse-refit-37p20-20261224
 ---

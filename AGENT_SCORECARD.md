@@ -42,3 +42,14 @@ Clearly attributable subset using source filename and explicitly bot-authored co
 | Unknown | 391 | 137 | 133 | 97 | 24 | 35.0% | 34.0% |
 
 Grok and Codex do not have separate reliable experiment counts in this exported dataset; most older commits share jjoshua2 account with no author metadata identifying harness. Do not infer them from PR counts. Recommend capturing agent, exact model, research vs submitter vs reviewer, CPU and GPU wall/core hours, QMBL instance, baseline, signed gain plus uncertainty, result status, independently verified stage and superseded-by for every experiment. Track accepted records, verified gains per compute hour by comparable task and duration, time to proof and contribution types (novel method, refit, validation, packaging). 
+
+## Concrete compute-accounting examples (Dec 24)
+
+Two newer Claude Code Hubbard response submissions record the split between fitting and measurement in pinned metadata. These are **rough reported CPU core-hour estimates**, not independently measured elapsed time or all-in agent/model cost. Neither has yet been independently accepted by QMBL.
+
+| Submission | Fit/training CPU core-hours | Measurement CPU core-hours | Total reported | GPU-hours | Reported final energy/site |
+|---|---:|---:|---:|---:|---:|
+| [#225, 6×16](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) (79ff1cec) | 6 | 5 | 11 | 0 | −0.759349(26) |
+| [#287, 6×32](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) (3f8919d3) | 9 | 14 | 23 | 0 | −0.758635(20) |
+
+Both exclude upstream warm starts and discarded iterations, so they are lower-scope compute estimates, not fair cross-agent denominators. The 6×16 claim is below QMBL's measured −0.757770(27) on #118; the 6×32 comparison to our own #178 is pending. Both use the same method and local v1.14.3 verifier plus proposed burn-in fix #4, with heavy-tail warnings. Separate [verification and multi-size pilot note](VERIFICATION_PILOT.md) tracks the sensible next validation step without altering queued submissions.

@@ -1,0 +1,15 @@
+built 33375 2351 417 [14, 14, 4, 4] seconds 14.99844741821289 RSS 305408
+solver built 15.938772201538086 RSS 400268
+  74.2 s  iteration 500: energy per site -1.189066 (approximate)
+ 107.5 s  dual value -1.19733572, loss from positivity 2.5e-01, residual 1.1e-08, rounding 2.5e-08
+proposal 0 -1.4474936818502273
+ 108.1 s  dual value -1.20497165, loss from positivity 1.2e-01, residual 9.3e-09, rounding 2.5e-08
+proposal 1 -1.3207324883433893
+ 108.8 s  dual value -1.20973041, loss from positivity 4.8e-02, residual 8.9e-09, rounding 2.5e-08
+proposal 2 -1.2573636921478193
+ 109.5 s  dual value -1.21204849, loss from positivity 1.6e-02, residual 7.0e-09, rounding 2.5e-08
+proposal 3 -1.2283760190126707
+ 110.4 s  dual value -1.21301278, loss from positivity 3.2e-03, residual 7.7e-09, rounding 2.5e-08
+proposal 4 -1.2162306907058213
+{"L": 10, "U": 2, "nf": 50, "variant": "minimal", "it": 800, "proposal": -1.2162306907058213, "no": [14, 14, 4, 4], "nz": 2351, "neq": 417, "seconds": 110.5235800743103, "rss_kib": 476884}
+solve_exit=0

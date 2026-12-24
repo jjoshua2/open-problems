@@ -81,6 +81,8 @@ Source: [winding/README.md](https://github.com/jjoshua2/open-problems/blob/98e61
 
 ### Q-07: Run DMRG on the next Impurity cells
 
+**Verification-first option (2026-12-24):** [Impurity verifier validation pilot](IMPURITY_VERIFICATION.md) documents existing Devin PR #3 and a precise complex-state sampling-gate counterexample. Prefer independently checking this route on existing SOC/non-SOC checkpoints before larger DMRG; respect live claims and the upstream queue.
+
 TB-DMFT 9 and 19 and the spin-orbit 9-site cell have entries. The spin-orbit 19-site cell and the 119 and 309-site cells have none from this account. The margins so far are tiny (4.3e-10 and 1.5e-9), because the listed values are nearly exact.
 
 **Next step:** Size 19 needed bond dimension 1600, not the 600 to 800 first forecast. Entries also wait on an upstream verifier change (verifier PR #3).

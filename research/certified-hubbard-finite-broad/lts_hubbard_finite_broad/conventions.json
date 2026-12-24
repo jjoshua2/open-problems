@@ -1,0 +1,358 @@
+[
+  {
+    "id": "Hubbard/square_36_P_18_6",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 6
+    },
+    "listed_variational": null,
+    "listed_exact": {
+      "e": -23.74,
+      "b": "exact",
+      "s": 0.01,
+      "method": "AFQMC"
+    },
+    "sha": "6dd60d29a0ac350aea9768b8158616b486b34b63",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_6.json",
+    "exact_source_notes": [
+      {
+        "e": -23.74,
+        "sigma": 0.01,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-23.74(1)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 6 x 6 square, N = 36, PBC, half filling N_up = N_dn = 18 (spin-balanced, n = 1), U = 6. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 36, einf 54 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_36_P_18_8",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -18.9648,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -19,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC"
+    },
+    "sha": "e09e2941e9a5ec0998563abe9e0fce2ea918ce3e",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_8.json",
+    "exact_source_notes": [
+      {
+        "e": -19,
+        "sigma": 0.02,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-19.00(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 6 x 6 square, N = 36, PBC, half filling N_up = N_dn = 18 (spin-balanced, n = 1), U = 8. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 36, einf 72 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_16_P_7_8",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 7,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -11.86832,
+      "b": "variational",
+      "s": 0.0008,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -11.86884,
+      "b": "exact",
+      "s": null,
+      "method": "ED"
+    },
+    "sha": "7f2bf0ed6ed1c0da5ec0df3ae61103d1259f79c2",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_7_8.json",
+    "exact_source_notes": [
+      {
+        "e": -11.86884,
+        "sigma": null,
+        "method": "ED",
+        "reference": "Liao, Wang, He & Lu, Optimization dynamics of Transformer backflow neural quantum states for the two-dimensional Hubbard model, arXiv:2607.14875 (no journal reference on the arXiv abs page)",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/2607.14875.txt line 305 (Table I caption area, two-column text): 'For the main 4x4 doped PBC benchmark at U = 8 and Ne = 14, we use E_ref = -11.86884, which is from exact diagonalization.' Lines 65-71 (4x4 cluster, PBC, doped regime Ne = 14, 1/8 hole doping); Hamiltonian Eq. (1) lines 102-111 with t, t', U. | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). 4x4 PBC, Ne = 14 printed, U = 8; t' = 0 printed ('system at t' = 0', line ~66-68), t = 1 implied by U = 8 as a bare number (same convention as the other rows of the instance). Spin split not printed. Only one reading: the ground state of 14 electrons (an even number, integer total spin) always has an S_z = 0 component, so the lowest 14-electron energy equals the minimum of the (N_up, N_dn) = (7,7) sector. Total energy; eps = -11.86884 / 16 = -0.7418025 (exact decimal division by 16)."
+      },
+      {
+        "e": -11.8688,
+        "sigma": null,
+        "method": "ED",
+        "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/1307.2147.txt line 740, Table I, row '4 x 4 (7,7,8)', column ED = -0.7418 (same cell in sources/1307.2147-layout.txt line 752). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). (N_up, N_dn, U) = (7,7,8) printed; per site; boundary implied periodic: -0.7418 x 16 = -11.8688 agrees with the periodic -11.86884 of arXiv:2607.14875 and -0.7418 of arXiv:2606.00924 (PBC printed there). Loader multiplies by 16."
+      },
+      {
+        "e": -11.8688,
+        "sigma": null,
+        "method": "ED",
+        "reference": "Zhou, Zhou & Liu, Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924 (no journal reference on the arXiv abs page)",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/2606.00924.txt line 717 ('relative error of 2e-3 compared to the exact diagonalization (ED) result -0.7418') and Table III row E, column ED, line 726; caption lines 721-722: 'Energy per site for the 4x4 Hubbard model at filling nh = 0.125 and U = 8 under periodic boundary conditions ... ED is the exact diagonalization result.' | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). 4x4, periodic boundary conditions, nh = 0.125 (= 2 holes, 14 electrons, arithmetic on a printed number), U = 8 printed; per site. Spin split not printed; same S_z = 0 argument as the arXiv:2607.14875 row. The 7_8 rows of this paper already in data/ (VMC) use the same reading."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_36_P_18_2",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 2
+    },
+    "listed_variational": {
+      "e": -41.4216,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -41.457,
+      "b": "exact",
+      "s": 0.005,
+      "method": "AFQMC"
+    },
+    "sha": "1c47fa790fd124792a7ecf2c6bc18647e31ad052",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_2.json",
+    "exact_source_notes": [
+      {
+        "e": -41.457,
+        "sigma": 0.005,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-41.457(5)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 6 x 6 square, N = 36, PBC, half filling N_up = N_dn = 18 (spin-balanced, n = 1), U = 2. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 36, einf 18 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_36_P_18_4",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -30.7944,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -30.865,
+      "b": "exact",
+      "s": 0.009,
+      "method": "AFQMC"
+    },
+    "sha": "302888552fcf444889479aa0fd84575a694c00e4",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_4.json",
+    "exact_source_notes": [
+      {
+        "e": -30.865,
+        "sigma": 0.009,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-30.865(9)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 6 x 6 square, N = 36, PBC, half filling N_up = N_dn = 18 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 36, einf 36 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_16_P_8_6",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 6
+    },
+    "listed_variational": {
+      "e": -10.536,
+      "b": "variational",
+      "s": 0.00048,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -10.552208,
+      "b": "exact",
+      "s": null,
+      "method": "ED"
+    },
+    "sha": "372f1cb3c524e037476a6f87e48d8a1226704381",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_6.json",
+    "exact_source_notes": [
+      {
+        "e": -10.541,
+        "sigma": 0.004,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-10.541(4)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 4 x 4 square, N = 16, PBC, half filling N_up = N_dn = 8 (spin-balanced, n = 1), U = 6. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 16, einf 24 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      },
+      {
+        "e": -10.552208,
+        "sigma": null,
+        "method": "ED",
+        "reference": "J. S. M. Anderson, M. Nakata, R. Igarashi, K. Fujisawa, and M. Yamashita, The second-order reduced density matrix method and the two-dimensional Hubbard model, Computational and Theoretical Chemistry 1003, 22 (2013). (quoted in arXiv:2612.11302)",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "pdf.txt, p. 15, SII: \"6 −0.659513 −0.65353(5) −0.65836(3) −0.65851(4) −0.65850(3)\"; second reading: pdf.txt, p. 15, SII: \"6          −0.659513             −0.65353(5)            −0.65836(3)          −0.65851(4)          −0.65850(3)\" | 4x4 U/t=6 row of Table SII; catalogue exact -0.6588125 (differs in 3rd digit, paper's value from ref [8]; flag for human). | second reading: Per site in units of t, same as instance. Note: −0.659513 lies below the catalogue exact_per_site −0.6588125 (which is AFQMC −10.541(4)/16 from Qin et al.) by ~0.0007, about 2.8 AFQMC sigma; at U=4 the same column (−0.851369) agrees with the catalogue. Flag for human: the stored exact may be the less precise one."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_16_P_8_2",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 2
+    },
+    "listed_variational": {
+      "e": -17.9968,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -18.024,
+      "b": "exact",
+      "s": 0.006,
+      "method": "AFQMC"
+    },
+    "sha": "ec2a26f5ccf41df4d363f149e26c3c6eb4691301",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_2.json",
+    "exact_source_notes": [
+      {
+        "e": -18.024,
+        "sigma": 0.006,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-18.024(6)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 4 x 4 square, N = 16, PBC, half filling N_up = N_dn = 8 (spin-balanced, n = 1), U = 2. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 16, einf 8 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_16_P_8_4",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -13.61824,
+      "b": "variational",
+      "s": 0.00208,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -13.62192,
+      "b": "exact",
+      "s": null,
+      "method": "Exact solution"
+    },
+    "sha": "9d1e729b10ddaed35994cdcea60a6a521f531e04",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_4.json",
+    "exact_source_notes": [
+      {
+        "e": -13.616,
+        "sigma": 0.006,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-13.616(6)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 4 x 4 square, N = 16, PBC, half filling N_up = N_dn = 8 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 16, einf 16 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      },
+      {
+        "e": -13.6219,
+        "sigma": null,
+        "method": "ED",
+        "reference": "J. S. M. Anderson, M. Nakata, R. Igarashi, K. Fujisawa & M. Yamashita, The second-order reduced density matrix method and the two-dimensional Hubbard model, Comput. Theor. Chem. 1003, 22-27 (2013) (Crossref, doi:10.1016/j.comptc.2012.08.018), arXiv:1207.4847",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/1207.4847.txt (pypdf layout of arxiv.org/pdf/1207.4847) line 600, Table IV, row U/t = 4, column E_ED = -13.6219; caption line 577 'The total energy of the ground state of the 2-dimensional Hubbard model'; lines 453-454 'we also performed the Exact Diagonalization method using ALPS'. arXiv version only; the journal version (Comput. Theor. Chem. 1003, 22) was not read, so admissible but not fully verified (RULES.md 8). Journal version (Comput. Theor. Chem. 1003, 22 (2013), Table 4, column E_ED) prints the same -13.6219 (U/t = 4); Sec. 3: 'the repulsive two-dimensional 4 x 4 Hubbard model with periodic boundary condition', 16 electrons, S^2 = 0 (read 2026-12-03). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). Lines 436-438: 'the repulsive 2-dimensional 4 x 4 Hubbard model with periodic boundary condition, and using hopping term that is non-zero for nearest neighbors ... The number of electrons in the system is 16 (half-filled) and the total spin of the system being S2 = 0' (so N_up = N_dn = 8); 'we fixed to t = 1'. Source prints the TOTAL energy. eps here = printed total / 16 (exact decimal division by N = 16, per-site eps field of the pass format; precedent: the Robledo Moreno row Hubbard/square_16_P_4_3.6 in sweep-rows-2026-10-16-nqspapers.json); the printed string is in reported_as."
+      },
+      {
+        "e": -13.62192,
+        "sigma": null,
+        "method": "Exact solution",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/1605.09421.txt lines 257-262, TABLE I caption: 'Ground state energies are shown for 4x4 with PBC (U = 4) at half-filling. The exact ground state energy is -13.62192.' The caption names no producer. Table IV (line 783, row 4 x 4 E, U = 4 PBC) prints -13.616(6), the AFQMC row already in data/ as TOTAL, not per site x 16. | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). '4x4 with PBC (U = 4) at half-filling' printed; N_up = N_dn = 8 at half filling (n = 1, implied; the paper's AFQMC rows on this instance use the same reading). Total energy: the Table IV caption says 'Total ground state energy (E)' and Table I's -13.62192 sits 5.9e-3 from Table IV's total -13.616(6), so it is a total. eps = -13.62192 / 16 = -0.85137 (decimal division by N = 16, loader multiplies back)."
+      },
+      {
+        "e": -13.62192,
+        "sigma": null,
+        "method": "ED",
+        "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/1307.2147.txt line 743, Table I, row '4 x 4 (8,8,4)', column ED = -0.85137 (caption lines 709-712: 'ground-state energy per site (E/L) ... compared with ... exact diagonalization results'). Re-read in sources/1307.2147-layout.txt (arXiv v3 PDF) line 755: same cell. v1, v2, v3 PDFs print the same. Journal version (Phys. Rev. B 88, 125132 (2013), Table I, p. 9) prints the same cell, -0.85137 (read 2026-12-02). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). Source Eq. (1) and lines 73-75 'we will use t as units of energy and set t = 1'. Table lists (N_up, N_dn, U) = (8,8,4) on '4 x 4'. Boundary is not stated for this table (periodic is stated only for the 8 x 8 supercell, line 446); implied by the printed numbers: -0.85137 x 16 = -13.62192 is the PBC exact value printed in arXiv:1605.09421 (Table I caption) and -13.6219 is the PBC value of arXiv:1207.4847 (Table IV), so only the periodic reading fits. Energy printed per site; loader multiplies by 16, not applied here."
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_16_P_8_8",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -8.46704,
+      "b": "variational",
+      "s": 0.0056,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -8.476,
+      "b": "exact",
+      "s": 0.009,
+      "method": "AFQMC"
+    },
+    "sha": "db8265adf6783d9e5674b2994b85371ee9f422a2",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_8.json",
+    "exact_source_notes": [
+      {
+        "e": -8.476,
+        "sigma": 0.009,
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+        "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+        "note": "Journal and arXiv v2 print the same cell (-8.476(9)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 4 x 4 square, N = 16, PBC, half filling N_up = N_dn = 8 (spin-balanced, n = 1), U = 8. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 16, einf 32 = U N/4 consistent. No duplicate: no other row on the instance carries this number."
+      },
+      {
+        "e": -8.46888,
+        "sigma": null,
+        "method": "ED",
+        "reference": "J. S. M. Anderson, M. Nakata, R. Igarashi, K. Fujisawa & M. Yamashita, The second-order reduced density matrix method and the two-dimensional Hubbard model, Comput. Theor. Chem. 1003, 22-27 (2013) (Crossref, doi:10.1016/j.comptc.2012.08.018), arXiv:1207.4847",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/1207.4847.txt line 606, Table IV, row U/t = 8, column E_ED = -8.46888; caption line 577; lines 436-438 (4x4, periodic, 16 electrons, S2 = 0), lines 453-454 (ED with ALPS). arXiv version only; journal version not read. Journal version (Comput. Theor. Chem. 1003, 22 (2013), Table 4, column E_ED) prints the same -8.46888 (U/t = 8); Sec. 3: 'the repulsive two-dimensional 4 x 4 Hubbard model with periodic boundary condition', 16 electrons, S^2 = 0 (read 2026-12-03). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). As row Hubbard/square_16_P_8_4 from the same table: 4x4 periodic, half filling, total spin S2 = 0 -> N_up = N_dn = 8, t = 1. Total printed; eps = -8.46888 / 16 = -0.529305 (exact decimal division by 16; printed string in reported_as)."
+      },
+      {
+        "e": -8.4688,
+        "sigma": null,
+        "method": "ED",
+        "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+        "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+        "note": "sources/1307.2147.txt line 744 and sources/1307.2147-layout.txt (arXiv v3 PDF), Table I, row '4 x 4 (8,8,8)': '-0.5164(2)  -0.5293(2)  -0.5291(2)  0.5293'. The ED cell prints 0.5293 with no minus sign in the arXiv v1, v2 and v3 PDFs, in the extracted text and in the rendered page image (v3 p. 11, read 2026-12-02). The journal version (Phys. Rev. B 88, 125132 (2013), Table I, p. 9) prints the same cell, also without a minus sign (text layer and page image, read 2026-12-02). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). (N_up, N_dn, U) = (8,8,8) printed on '4 x 4'. The ED cell is printed without a minus sign; only the negative reading fits, since the three other cells of the same row print -0.5164(2), -0.5293(2), -0.5291(2) and every other ED cell of the table is negative (RULES.md 8, one reading). Boundary implied periodic as for the (8,8,4) row of the same table: -0.5293 x 16 = -8.4688 against the periodic -8.46888 of arXiv:1207.4847 Table IV. Per site, 4 decimals."
+      }
+    ]
+  }
+]

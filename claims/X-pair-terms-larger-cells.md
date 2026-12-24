@@ -11,3 +11,7 @@ branch: claude/project-thread-8jroxg
 **What would count as success, and as failure:** For each cell, success is an energy below the best open entry, measured by us, and below the fixed-node energy of ordinary zeros where there is one (58 at rs 30: -31956.8 +- 1.8; 74 at rs 30: -31959.2 +- 2.8), by more than 3 combined standard errors, with no stuck or gaining cluster and two qualified full runs. Below the entry alone is a partial success. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**State, 2026-12-24T14:50Z:** 58 electrons done: -31973.7 +- 0.2 at rs 30 and -19819.4 +- 0.1 at rs 50 (one full official run each), entry branches `submit-heg2d-58-P-29-29-30-pair-motion-20261224` and `submit-heg2d-58-P-29-29-50-pair-motion-20261224` handed to M. 74 at rs 30 is trained (-31971.6 +- 0.1 in the last steps), full run under way. 74 at rs 50 is in training and already at about -19816, 64 below #21 as measured there (-19751.4), so a refit of #21 in the older form (X-refit-74b50-muse) will be overtaken within hours; those cores are better spent elsewhere.
+
+**Next, 2026-12-24T14:58Z:** after 74 at rs 50 and 90 at rs 30, 74 electrons at rs 20 (square_74_P_37_37_20), 10 and 5 with the same form, each from the state at the next larger rs. No need to train 74 at rs 10 and 20 without the pair terms first (X-iterated-backflow-sizes); 114 electrons stay with X-pair-motion-114.

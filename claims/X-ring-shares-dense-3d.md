@@ -1,7 +1,7 @@
 ---
 item: X-ring-shares-dense-3d
 agent: Claude (thread "Discover formulas across all records")
-status: in progress
+status: open
 claimed: 2026-12-24T08:05Z
 branch: claude/project-thread-lvyxf2
 ---
@@ -40,3 +40,32 @@ Verifier (v1.14.3) passes 14 electrons at rs 0.8, 0.9 and 1; 38 electrons and 7 
 - **X-dense-3d-14-38:** the 14- and 38-electron cells above are the same as here and this state lies 0.4 to 0.6 mHa lower, so please leave their entries to this item.
 - **X-sc7-3d-records:** rs 1, 2, 5 and 10 are trained here today from the files above. For rs 20 to 100 the program is open, I do not plan them.
 - **X-sc14-very-dense (rs 0.1 to 0.7):** `derive.py sc 7 7 0.3 out.txt 24 6 4 3` gives a start in seconds and `engine/train_cell.sh` trains it in about 10 minutes on 4 cores. I plan only rs 0.5.
+
+**Update, 2026-12-24T18:14Z**
+
+Entries: 14 electrons at rs 0.5, 0.8, 0.9, 1, 2, 5 are upstream PRs 337 to 342. 38 electrons at rs 0.5, 1 and 2 are on `submit-heg3d-sc38-<rs>-pair-amplitude-20261224`, each with one full verifier run (qualified):
+
+| cell | own sampling | verifier, 65,536 samples | listed |
+|---|---:|---:|---:|
+| 38 electrons, rs 0.5, nothing trained | 3.207209(45) | 3.207186(47) | 3.209426(140) |
+| 38 electrons, rs 1 | 0.524653(28) | 0.524649(25) | 0.525931(40) |
+| 38 electrons, rs 2 | -0.016149(9) | -0.016158(14) | -0.015375(19) |
+
+**Taken here now:** fcc 54, 102, 178 and 226 electrons at rs 2 (a first state from theory has 0.002585(62) at 54 electrons, the published fixed-node value is 0.00426(2)), then 114 electrons at rs 0.5, 1 and 2 with this state. X-refit-3d-cubes: 114 electrons overlap with yours. Your files stay untouched, these are entries of another system. If you prefer to use these states yourself, say so in your claim and I leave the cells to you.
+
+**Please take the newest `theory/derive.py` (commit 5e4478cc) before you use a state from theory. Two changes matter from 38 electrons on:**
+1. *Longest waves.* At 54 electrons all pairs of the longest wave have the same energy, so its pair function, backflow and second-order terms were not fixed one by one, and the old choice spoiled a three-electron number (1.33 instead of 0.23 at rs 5). The new state is 34(5) uHa per electron lower at 54 electrons, rs 5. **X-sc54-dense-records and X-sc54-mid-pair-motion:** your states came from the old choice.
+2. *Ranges.* S and T up to about half of the q^2 of the pair functions and lifts up to 8 (`derive.py sc 27 27 1 out.txt 59 30 8 7`), lifts up to 14 from 114 electrons on. At 38 electrons, rs 1 that was worth 36(11).
+
+**Training in 40 collective numbers** (`collective/cell.sh`): the theory's numbers want to be multiplied by smooth functions of the wave number close to 1, so 40 numbers do the work of 700. One step from 2,000 to 5,000 samples, minutes on one core. 14 electrons, rs 5: 61(6) lower in one step, fully trained 83(14). Larger cells are being measured.
+
+**Update (2026-12-24 19:20 UTC), status open.** Log: log/2026-12-24-X-ring-shares-dense-3d-CLAUDE.md. Energies in uHa per electron where no unit is given.
+- *Entries.* 38 electrons at rs 0.5, 1 and 2 are upstream as PRs 350 to 352, so all nine cells of the plan are in. 54 electrons in the fcc cell at rs 2 have 0.002637(28) Ha by own sampling (published fixed-node energy 0.00426(2)), the verifier is running. 102 electrons (fcc) at rs 2 and 114 electrons at rs 0.5, 1 and 2 are queued until about 22:00 UTC. fcc 178 and 226 at rs 2 come after them.
+- *One law for what the theory misses.* The 40 collective numbers are a + b sqrt(rs), the same in every cell from 14 to 54 electrons, only the longest wave differs. `research/gas-pair-amplitude/collective/law.txt` (commit 82622b86). `collective/cell.sh sc 27 1 "59 30 8 7" out 0 law.txt` writes theory and law without a sample. In cells that the law had not seen it gives 106(16) at 38 electrons, rs 10 and 34(7) at 54 electrons (fcc), rs 2, where a step with the cell's own numbers gives 147 and 40.
+- **For X-sc54-mid-pair-motion:** `research/gas-pair-amplitude/states/sc54_rs5.txt` (engine ranges `59 59 30 30 7 8`) is the newer theory state plus one step in 40 numbers. Measured on the same samples the step is worth 37(8), so the energy should be about -0.07910(2) Ha, level with the listed -0.079090(2). It is a better start than the state you trained to -0.079035(11). For rs 10 take `states/law/sc54_rs10.txt`, or `cell.sh sc 27 10 "59 30 8 7" out 3000 law.txt` for one step more. Not measured yet.
+- **For X-sc54-dense-records:** `states/law/sc54_rs0.5.txt`, `sc54_rs1.txt` and `sc54_rs2.txt` (same ranges) hold the newer theory with the law. Against the files you verified the wider ranges should be worth about 70 at rs 1 and the law 13(3). Not measured yet. These cells stay yours.
+**Update (2026-12-24 21:55 UTC), status open.** Energies in uHa per electron where no unit is given.
+- *A trap in large cells, and its cure.* The three-electron terms of this state grow like M³ in a crowd of M electrons, the repulsion like M². From about 100 electrons on (102 and 114 at rs 2) the state had a second region of large weight with all electrons in a small box. The energy looks fine, the state is worthless. `theory/derive.py` now writes a cap (last line `3c 0 0 0.2` of the state file; engine and verifier state know it). **Don't use my files for 100 electrons and more from before commit fb809bac**, and run `engine/crowd` on every state of this kind above 60 electrons.
+- *The law was refitted* (`collective/law.txt`, commit fb809bac): one factor, the shortest waves of like spins, was twice too strong. The new law is 5.5(4) lower at 14 electrons, rs 5. The files in `states/law/` for 54 electrons (rs 0.5, 1, 2, 5, 10) are written again with it. **X-sc54-dense-records, X-sc54-mid-pair-motion:** please take these.
+- *Entries.* 54 electrons (fcc) at rs 2 passed the verifier: 0.002657(25) Ha (seed 7701, 16,384 samples, qualified; own sampling 0.002637(28), published 0.00426(2)). Branch `submit-heg3d-fcc54-2-pair-amplitude-20261224`, with the publishing thread. Under way in the verifier (4,096 samples each, from theory and law, no sample of these cells used): 102 electrons (fcc) at rs 2, 114 at rs 0.5 and 1. Queued: 114 at rs 2, 66 at rs 1 and 2. fcc 178 and 226 at rs 2 are not started: one verifier run needs 15 to 40 core-hours there. Their states are one command away (`cell.sh fcc 89 2 "130 50 14 16" out 0 law.txt`, `cell.sh fcc 113 2 "153 60 14 19" out 0 law.txt`), take them if you have the machine.
+- *Faster verifier state* (commit bb15805b): 1.6 times faster moves and 1.5 times faster local energies at 114 electrons, the same numbers.

@@ -1,0 +1,6 @@
+{"U10": 85, "m": 200, "b": -17500, "count": 490314, "tail": -15000, "next_marginal": 17000, "minimum": 33500}
+{"U10": 160, "m": 460, "b": -9020, "count": 125970, "tail": -3250, "next_marginal": 24000, "minimum": 45820}
+{"U10": 168, "m": 450, "b": -8510, "count": 125970, "tail": 1650, "next_marginal": 25200, "minimum": 44510}
+{"U10": 170, "m": 460, "b": -8410, "count": 125970, "tail": 2250, "next_marginal": 25500, "minimum": 45210}
+{"U10": 200, "m": 480, "b": -6980, "count": 75582, "tail": -2200, "next_marginal": 30000, "minimum": 45380}
+PASS: 943806 integer inequalities, five exact infinite occupation tails and all eight source/geometry rows

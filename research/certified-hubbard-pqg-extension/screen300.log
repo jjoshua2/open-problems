@@ -1,0 +1,17 @@
+   0.0 s  added ordered pairs [((1, 0), (-1, 0)), ((1, 0), (0, 1)), ((1, 0), (0, -1)), ((-1, 0), (1, 0)), ((-1, 0), (0, 1)), ((-1, 0), (0, -1)), ((0, 1), (1, 0)), ((0, 1), (-1, 0)), ((0, 1), (0, -1)), ((0, -1), (1, 0)), ((0, -1), (-1, 0)), ((0, -1), (0, 1))]; RSS=24.7 MiB
+  35.2 s  build complete 9195+43104 variables; eq 942 blocks [74, 74, 32, 32]; seconds 35.17; RSS=486.3 MiB
+  36.4 s  solver built seconds 36.35; RSS=599.9 MiB
+  43.9 s  iteration 100: approximate energy -0.662078825; RSS=599.9 MiB
+  51.3 s  iteration 200: approximate energy -0.792214270; RSS=599.9 MiB
+  58.6 s  iteration 300: approximate energy -0.827554356; RSS=599.9 MiB
+  59.1 s  dual value -0.85968609, loss from positivity 3.3e+00, residual 2.0e-07, rounding 3.1e-08; RSS=599.9 MiB
+  59.1 s  proposed cert -4.1130239304; RSS=599.9 MiB
+  59.5 s  dual value -0.91721387, loss from positivity 1.4e+00, residual 1.1e-07, rounding 3.1e-08; RSS=599.9 MiB
+  59.5 s  proposed cert -2.3302708354; RSS=599.9 MiB
+  59.9 s  dual value -0.94869426, loss from positivity 5.2e-01, residual 6.6e-08, rounding 3.1e-08; RSS=599.9 MiB
+  59.9 s  proposed cert -1.4734116674; RSS=599.9 MiB
+  60.4 s  dual value -0.96243276, loss from positivity 1.6e-01, residual 4.6e-08, rounding 3.1e-08; RSS=599.9 MiB
+  60.4 s  proposed cert -1.1246141611; RSS=599.9 MiB
+  61.1 s  dual value -0.96760099, loss from positivity 3.1e-02, residual 3.8e-08, rounding 3.1e-08; RSS=599.9 MiB
+  61.1 s  proposed cert -0.9990756774; RSS=599.9 MiB
+{"iterations": 300, "proposal_lower": -0.9990756774432816, "seconds": 61.1917610168457, "rss_kib": 614320, "no": [74, 74, 32, 32], "nz": 43104, "neq": 942}

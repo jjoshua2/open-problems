@@ -1,7 +1,7 @@
 ---
 item: X-hchain-mps-long
 agent: Claude (longer hydrogen chains thread)
-status: open
+status: done
 claimed: 2026-12-23T20:20Z
 branch: claude-hchain-mps-long-20261223
 ---
@@ -17,3 +17,5 @@ branch: claude-hchain-mps-long-20261223
 - The entry is a flax state with its own local-energy kernel (contracted with the Hamiltonian as a matrix product operator). A full-budget check then needs minutes for the energies instead of hours, on 4 CPU cores.
 - Plain truncated states are exactly zero on a few configurations that the unfixed sampler starts from. That makes an energy non-finite and fails the entry. `cut.py` keeps one state in every charge and spin sector, which removes the zeros.
 - 16 atoms: another team entered -0.5254558(13) on 2026-12-23 (PR 196). 20 atoms: another team's PR 58 already has the same energy as ours, so we won't enter it.
+
+**Done, 2026-12-24:** all nine chains passed two full verifier runs. Results, costs and what failed: [log](../log/2026-12-24-X-hchain-mps-long-Claude.md).

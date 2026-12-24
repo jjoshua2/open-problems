@@ -1,0 +1,207 @@
+[
+  {
+    "id": "Hubbard/square_64_P_32_6",
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    },
+    "rows": [
+      {
+        "energy": -42.16,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+      },
+      {
+        "energy": -41.9456,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+      },
+      {
+        "energy": -42.056448,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "Liu & Zhang, Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution, arXiv:2612.11302"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_32_4",
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    },
+    "rows": [
+      {
+        "energy": -54.986,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_4/mVMC/mVMC.sh)"
+      },
+      {
+        "energy": -54.81638,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Luca F. Tocchio on 2021-10-08, commit 47042df) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_4/VMC-uniform/vmc_hubbard.sh)"
+      },
+      {
+        "energy": -54.8898,
+        "bound_type": "projected",
+        "method": "FN-GFMC",
+        "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Luca F. Tocchio on 2021-10-13, commit 93617ed) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_4/FN-uniform/fn_hubbard.sh)"
+      },
+      {
+        "energy": -55.063,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench, uploaded 2022-03-16)"
+      },
+      {
+        "energy": -55.05,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_32_2",
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    },
+    "rows": [
+      {
+        "energy": -74.47,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+      },
+      {
+        "energy": -74.4064,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_32_-4",
+    "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": -4
+    },
+    "rows": [
+      {
+        "energy": -183.064,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench by Yiqi Yang, uploaded 2022-04-21; method: Shi, Chiesa & Zhang, Phys. Rev. A 92, 033603 (2015)) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_-4/AFQMC/)"
+      },
+      {
+        "energy": -183.012992,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "Chen, Wan, Sengupta, Georges & Roth, Neural network-augmented Pfaffian wave-functions for scalable simulations of interacting fermions, Proc. Natl. Acad. Sci. U.S.A. 123, e2535288123 (2026), arXiv:2507.10705, doi:10.1073/pnas.2535288123"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_28_-4",
+    "sha": "55324539303fad6558a3a29b5b66f5a07d8ea423",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": -4
+    },
+    "rows": [
+      {
+        "energy": -166.479,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench by Yiqi Yang, uploaded 2022-03-17; method: Shi, Chiesa & Zhang, Phys. Rev. A 92, 033603 (2015)) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_28_-4/AFQMC/)"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_25_-4",
+    "sha": "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": -4
+    },
+    "rows": [
+      {
+        "energy": -153.363,
+        "bound_type": "exact",
+        "method": "AFQMC",
+        "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench by Yiqi Yang, uploaded 2022-03-17; method: Shi, Chiesa & Zhang, Phys. Rev. A 92, 033603 (2015)) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_25_-4/AFQMC/)"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_28_-2",
+    "sha": "9a65c082bae301980ddea3d82f3dd2dd13145433",
+    "n_sites": 64,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": -2
+    },
+    "rows": [
+      {
+        "energy": -130.1568,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q"
+      },
+      {
+        "energy": -130.1632,
+        "bound_type": "projected",
+        "method": "FN-GFMC",
+        "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q"
+      },
+      {
+        "energy": -130.1632,
+        "bound_type": "variational",
+        "method": "VMC",
+        "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q"
+      },
+      {
+        "energy": -130.1696,
+        "bound_type": "projected",
+        "method": "FN-GFMC",
+        "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q"
+      },
+      {
+        "energy": -130.1952,
+        "bound_type": "exact",
+        "method": "DQMC",
+        "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q; error bar: H. Du, Q. Sun, Z. Xie & Y.-Y. He, Pairing order and condensate fraction across the BCS-BEC crossover in the two-dimensional attractive Hubbard model, arXiv:2610.06319, data https://github.com/Ying-Ning/2D-attractive-Hubbard-data (Standard-Hubbard-Model/U2n0.875/Total-Energy-Density.txt)"
+      }
+    ]
+  }
+]

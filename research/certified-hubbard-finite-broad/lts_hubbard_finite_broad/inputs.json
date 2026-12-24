@@ -1,0 +1,373 @@
+[
+  {
+    "id": "Hubbard/square_36_P_18_6",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 6
+    },
+    "listed_variational": null,
+    "listed_exact": {
+      "e": -23.74,
+      "b": "exact",
+      "s": 0.01,
+      "method": "AFQMC"
+    },
+    "sha": "6dd60d29a0ac350aea9768b8158616b486b34b63",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_6.json"
+  },
+  {
+    "id": "Hubbard/square_36_P_18_8",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -18.9648,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -19,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC"
+    },
+    "sha": "e09e2941e9a5ec0998563abe9e0fce2ea918ce3e",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_8.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_6",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    },
+    "listed_variational": {
+      "e": -42.056448,
+      "b": "variational",
+      "s": 0.000896,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -42.16,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC"
+    },
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_32_6.json"
+  },
+  {
+    "id": "Hubbard/square_16_P_7_8",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 7,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -11.86832,
+      "b": "variational",
+      "s": 0.0008,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -11.86884,
+      "b": "exact",
+      "s": null,
+      "method": "ED"
+    },
+    "sha": "7f2bf0ed6ed1c0da5ec0df3ae61103d1259f79c2",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_7_8.json"
+  },
+  {
+    "id": "Hubbard/square_36_P_18_2",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 2
+    },
+    "listed_variational": {
+      "e": -41.4216,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -41.457,
+      "b": "exact",
+      "s": 0.005,
+      "method": "AFQMC"
+    },
+    "sha": "1c47fa790fd124792a7ecf2c6bc18647e31ad052",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_2.json"
+  },
+  {
+    "id": "Hubbard/square_36_P_18_4",
+    "n": 36,
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -30.7944,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -30.865,
+      "b": "exact",
+      "s": 0.009,
+      "method": "AFQMC"
+    },
+    "sha": "302888552fcf444889479aa0fd84575a694c00e4",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_36_P_18_4.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_2",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    },
+    "listed_variational": {
+      "e": -74.4064,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -74.47,
+      "b": "exact",
+      "s": 0.005,
+      "method": "AFQMC"
+    },
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_32_2.json"
+  },
+  {
+    "id": "Hubbard/square_16_P_8_6",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 6
+    },
+    "listed_variational": {
+      "e": -10.536,
+      "b": "variational",
+      "s": 0.00048,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -10.552208,
+      "b": "exact",
+      "s": null,
+      "method": "ED"
+    },
+    "sha": "372f1cb3c524e037476a6f87e48d8a1226704381",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_6.json"
+  },
+  {
+    "id": "Hubbard/square_16_P_8_2",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 2
+    },
+    "listed_variational": {
+      "e": -17.9968,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -18.024,
+      "b": "exact",
+      "s": 0.006,
+      "method": "AFQMC"
+    },
+    "sha": "ec2a26f5ccf41df4d363f149e26c3c6eb4691301",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_2.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_4",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -54.986,
+      "b": "variational",
+      "s": 0.00049,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -55.063,
+      "b": "exact",
+      "s": 0.004,
+      "method": "AFQMC"
+    },
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_32_4.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_25_4",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -72.35072,
+      "b": "variational",
+      "s": 0.00512,
+      "method": "VAFQMC"
+    },
+    "listed_exact": null,
+    "sha": "cf90b81b8b723d9339592424d06d1fe2b934b3b1",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_25_4.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_28_4",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -64.89024,
+      "b": "variational",
+      "s": 0.00512,
+      "method": "VAFQMC"
+    },
+    "listed_exact": null,
+    "sha": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_28_4.json"
+  },
+  {
+    "id": "Hubbard/square_16_P_8_4",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -13.61824,
+      "b": "variational",
+      "s": 0.00208,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -13.62192,
+      "b": "exact",
+      "s": null,
+      "method": "Exact solution"
+    },
+    "sha": "9d1e729b10ddaed35994cdcea60a6a521f531e04",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_4.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_25_8",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -58.549,
+      "b": "variational",
+      "s": 0.001031,
+      "method": "VMC"
+    },
+    "listed_exact": null,
+    "sha": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_25_8.json"
+  },
+  {
+    "id": "Hubbard/square_16_P_8_8",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -8.46704,
+      "b": "variational",
+      "s": 0.0056,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -8.476,
+      "b": "exact",
+      "s": 0.009,
+      "method": "AFQMC"
+    },
+    "sha": "db8265adf6783d9e5674b2994b85371ee9f422a2",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_8_8.json"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_8",
+    "n": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -33.65248,
+      "b": "variational",
+      "s": null,
+      "method": "VMC"
+    },
+    "listed_exact": {
+      "e": -33.68,
+      "b": "exact",
+      "s": 0.03,
+      "method": "AFQMC"
+    },
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_64_P_32_8.json"
+  },
+  {
+    "id": "Hubbard/square_16_P_5_8",
+    "n": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -17.510366568,
+      "b": "variational",
+      "s": null,
+      "method": "DMRG"
+    },
+    "listed_exact": {
+      "e": -17.51036669487866,
+      "b": "exact",
+      "s": null,
+      "method": "ED"
+    },
+    "sha": "904e535a3016c8c3f646d3f090acbe68c38fef0a",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_16_P_5_8.json"
+  }
+]

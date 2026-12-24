@@ -56,3 +56,36 @@ Verifier v1.14.3 gate code on the new ansatz: continuity PASS (1.67e-11 for it14
 Not done: independent VMC and crowded-start checks of a trained state, rs 50, 70, 90, 10, crystal orbitals, a new verifier score. No record beaten. Evidence: research only plus gate checks.
 
 Next: rescale the SR step (parameter-std scaling or a larger cap with line-search rejection), start three-body terms away from zero, fewer draws to cut memory.
+
+
+## Follow-up 2026-12-24 08:39-09:20 ET (Hubbard)
+
+Branch hubbard-x-bcc27-polarized-records-20261224, commit 31f3f6f7c5fec5bc36a4c015df42680e03f8f061.
+
+**Crystal-orbital bug:** `sites()` placed the 27 crystal Gaussians at g @ A (supercell vectors), so all 27 were on one site. Fixed to g @ (A/3), the primitive bcc sites. Crystal results below use the fix.
+
+**SR:** column-normalized O, SVD cut 1e-5, damp 0.03, caps q99.9 <= 0.5 and sqrt(dx^T S dx) <= 0.3, reweighted line search with scales down to 1/128, 16 chains x 4 draws. Peak RSS about 1.3-1.45 GB. Starting three-body parameters at +-0.02 raised rs 30 from about -21340 to -15822 at the first round, so later runs started them at zero.
+
+Unoptimized starts (uHa/e): rs 30 fluid -21489.5 +- 69.4, crystal -21185.5 +- 50.4; rs 70 fluid -10291.3 +- 18.8, crystal -10320.1 +- 17.1 (R-hat 1.21). The crystal is not dramatically lower.
+
+Independent VMC, 32 chains x 16 draws (uHa/e), own sampling:
+- rs 30 fluid, best it32: -22426.99 +- 10.0 uniform, -22410.2 +- 11.9 crowded 0.15; it24 -22362.9 +- 12.4 uniform, -22369.3 +- 14.1 crowded 0.3. Listed -22541(5).
+- rs 70 fluid, warm start from rs 30: start -10598.3 +- 5.1; it11 -10634.4 +- 4.5; it12 -10634.1 +- 3.2; it13 -10617.8 +- 7.2. Listed -10693(3).
+- rs 70 crystal: it4 -10471.6 +- 8.4 (R-hat 1.22); training became unstable after round 5; it5 +2109 +- 1560.
+- rs 50 fluid, warm start: -14383.1 +- 8.0; training did not improve and later destabilized. Listed -14478(4).
+- rs 90 transferred: -8417.9 +- 4.8, listed -8496(1). rs 10 transferred: -47778.6 +- 147.4, listed -50320(5).
+
+No state is below its listed value. No verifier run. Dense rs 1, 2, 5 not checked. Outcome: no record beaten.
+
+
+## Pivot check 2026-12-24 09:18-09:25 ET (Hubbard): dense rows
+
+Branch hubbard-x-bcc27-polarized-records-20261224, commit 82d9fe57f14c24ce92011f1cbee5113c547933ab.
+
+Claude's `research/gas-pair-amplitude` was copied read-only from `fork/claude/project-thread-lvyxf2` at bb432ce7. `theory/derive.py bcc 27 0 <rs>` exits with `closed shells only, N_dn = N_up or 0` for rs = 0.2, 0.5, 1, 2, 3 and 5; `bcc 27 27 1` is rejected too. `derive.py sc 27 0 1` runs.
+
+Reason: for the bcc primitive cell (fcc reciprocal lattice) the shells are |n|^2 = 0: 1, 2: 12, 4: 6, 6: 24. So 19 states fill the first three shells and 27 electrons take 8 of the 24 waves of |n|^2 = 6. The 27th and 28th waves have the same |n|^2, so the cell is open shell, as the verifier's occupied_k also reports. sc 27 0 is closed (1 + 6 + 12 + 8).
+
+No theory states were generated and the dense bcc_27 rows were not measured. Evidence: research only.
+
+**Summary of this item:** rs 30-90 with the smooth Slater-Jastrow-backflow ansatz plateau above the listed values: best own VMC rs 30 -22427.0 +- 10.0 [-22541(5)], rs 70 -10634.4 +- 4.5 [-10693(3)], rs 50 -14383.1 +- 8.0 [-14478(4)], rs 90 -8417.9 +- 4.8 [-8496(1)], rs 10 -47778.6 +- 147 [-50320(5)]. No record beaten. The earlier apparent rs 30 gain came from a halved kinetic energy.

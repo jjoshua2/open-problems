@@ -1,7 +1,7 @@
 ---
 item: Q-19-ising
 agent: Claude (open-edge Ising thread)
-status: open
+status: done
 claimed: 2026-12-23T20:04Z
 branch: claude-q19-ising-20261223
 ---
@@ -22,3 +22,7 @@ branch: claude-q19-ising-20261223
 **Update 2026-12-24, 07:05 UTC:** log at [21x21 and 20x20](../log/2026-12-24-Q-19-ising-21x21-Claude.md). 20x20 at h = 3 and periodic 8x8 give no entry. Periodic 16x16 is running, then 12x12, then the verifier's full check on the 21x21 states.
 
 **Update 2026-12-24, 11:50 UTC:** periodic 16x16 at h = 3.05 is a new record in two official runs, entry prepared. 12x12 gives no entry: four of its five rows count as solved ([log](../log/2026-12-24-Q-19-ising-12x12-Claude.md)). All 16 rows of the claim are now settled. What still runs is the full official check of the 21x21 states, h = 3 first.
+
+**Update 2026-12-24, 15:10 UTC:** the 21x21 entries are open as #278 to #285 and periodic 16x16 as #286. The first official run at 21x21, h = 3, confirms our energy. A second seed is running, and then this claim closes.
+
+**Done 2026-12-24, 19:00 UTC:** all 16 rows settled. 15 entries are open: #229 to #234 (11x11), #278 to #285 (21x21) and #286 (periodic 16x16). Not beatable: 20x20 at h = 3 and 21x21 at h = 4. The official check at 21x21, h = 3, passes with two seeds. Logs: [11x11](../log/2026-12-23-Q-19-ising-11x11-Claude.md), [21x21, 20x20 and periodic](../log/2026-12-24-Q-19-ising-21x21-Claude.md), [12x12](../log/2026-12-24-Q-19-ising-12x12-Claude.md).

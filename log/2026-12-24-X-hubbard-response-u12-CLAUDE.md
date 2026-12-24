@@ -2,29 +2,43 @@
 item: X-hubbard-response-u12
 agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
 date: 2026-12-24
-system: Hubbard, U = 12, 1/8 holes, periodic, next-neighbour hopping t'; 6x48 (126+126) at t' = -0.5 to -0.1 so far, 6x40 (105+105) running
+system: Hubbard, U = 12, 1/8 holes, periodic, next-neighbour hopping t'; 6x40 (105+105) at t' = -0.5 to -0.1, 6x48 (126+126) at t' = -0.5 to 0.25
 outcome: helped
-evidence: own sampling, fresh chains; official runs still to come
+evidence: own sampling, two separate runs per row; official runs still to come
 branch: claude-u12-response-20261224 (research/hubbard-backflow, files rbf.cpp, rbf.py, rtrain.py)
-commit: 77ddd39c7e4d69aff1623d50ede04a3a61367de5
-pr: none yet, the entries will replace the texts prepared under X-hubbard-u12-tprime
+commit: 228e0101085d77d736ef2cc07b07930a4081166c
+pr: 13 new entries and updates of #197 to #203 wait for M's yes (batch of 2026-12-24)
 ---
 
-**What I tried:** The two-body response of N-04 on the conditioned propagator-backflow states of X-hubbard-u12-tprime, trained together with the determinant under it. New code, because the N-04 code has neither t' nor the conditioning on the other spin.
+**What I tried:** The two-body response of N-04 on the conditioned propagator-backflow states of X-hubbard-u12-tprime and X-hubbard-terms-and-coupling, trained together with the determinant under it. New code, because the N-04 code has neither t' nor the conditioning on the other spin.
 
-**Result, energies per site** (256 chains from random starts, 2,048 samples, a seed not used in training):
+**Result, energies per site** (256 chains from random starts, a seed not used in training; a first run with another seed agrees):
 
-| cell | t' | determinant alone | with the response | listed |
-|---|---|---|---|---|
-| 6x48 | -0.5 | -0.63566 | **-0.64691(35)** | -0.6261 |
-| 6x48 | -0.45 | -0.63345 | **-0.64156(43)** | -0.6202 |
-| 6x48 | -0.4 | -0.63029 | **-0.63767(36)** | -0.6162 |
-| 6x48 | -0.35 | -0.62865 | **-0.63410(30)** | -0.6135 |
-| 6x48 | -0.3 | -0.62704 | **-0.63085(33)** | -0.6118 |
-| 6x48 | -0.2 | -0.62463 | **-0.62764(27)** | -0.61578 (our earlier entry) |
-| 6x48 | -0.1 | -0.62332 | **-0.62647(28)** | see #202 |
+| cell | t' | determinant alone | with the response | lower by | to beat |
+|---|---|---|---|---|---|
+| 6x40 | -0.5 | -0.63574 | **-0.64573 ± 0.00031** | 0.0100 | -0.6260 |
+| 6x40 | -0.45 | -0.63429 | **-0.64191 ± 0.00022** | 0.0076 | -0.6240 |
+| 6x40 | -0.4 | -0.63166 | **-0.63887 ± 0.00026** | 0.0072 | -0.6220 |
+| 6x40 | -0.35 | -0.62980 | **-0.63572 ± 0.00025** | 0.0059 | -0.6202 |
+| 6x40 | -0.3 | -0.62865 | **-0.63355 ± 0.00021** | 0.0049 | -0.6190 |
+| 6x40 | -0.2 | -0.62680 | **-0.63056 ± 0.00019** | 0.0038 | -0.6187 |
+| 6x40 | -0.1 | -0.62623 | **-0.63017 ± 0.00016** | 0.0039 | -0.6206 |
+| 6x48 | -0.5 | -0.63566 | **-0.64666 ± 0.00024** | 0.0110 | -0.6261 |
+| 6x48 | -0.45 | -0.63345 | **-0.64260 ± 0.00025** | 0.0092 | -0.6202 |
+| 6x48 | -0.4 | -0.63029 | **-0.63810 ± 0.00023** | 0.0078 | -0.6162 |
+| 6x48 | -0.35 | -0.62865 | **-0.63458 ± 0.00020** | 0.0059 | -0.6135 |
+| 6x48 | -0.3 | -0.62704 | **-0.63088 ± 0.00020** | 0.0038 | -0.6118 |
+| 6x48 | -0.2 | -0.62463 | **-0.62743 ± 0.00017** | 0.0028 | -0.6113 |
+| 6x48 | -0.1 | -0.62332 | **-0.62655 ± 0.00016** | 0.0032 | -0.6147 |
+| 6x48 | 0 | -0.63156 | **-0.63446 ± 0.00013** | 0.0029 | -0.62668 (PR #31); fixed-node GFMC -0.63217 |
+| 6x48 | 0.05 | -0.63695 | **-0.63997 ± 0.00013** | 0.0030 | -0.6309 |
+| 6x48 | 0.1 | -0.64321 | **-0.64622 ± 0.00012** | 0.0030 | -0.6375 |
+| 6x48 | 0.15 | -0.65000 | **-0.65299 ± 0.00012** | 0.0030 | -0.6464 |
+| 6x48 | 0.2 | -0.65936 | **-0.66262 ± 0.00014** | 0.0033 | -0.6562 |
+| 6x48 | 0.25 | -0.67000 | **-0.67340 ± 0.00011** | 0.0034 | -0.6669 |
 
-**The gain grows with -t':** 0.003 at -0.1 to -0.2, 0.011 at -0.5.
+- **The gain grows with -t' below -0.2:** about 0.003 from t' = -0.2 up to 0.25, up to 0.011 at -0.5. On 6x40 it is 0.004 at -0.1 and 0.010 at -0.5.
+- **At t' = 0 the state is below the listed fixed-node GFMC energy.** A fixed-node run on this state would be the next step there.
 
 **How the first row went (6x48, t' = -0.5):**
 
@@ -39,10 +53,12 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 
 **What mattered:**
 
-- **Train both parts together.** That gives more than twice the gain of a fit on the finished determinant.
+- **Train both parts together.** At t' = -0.5 that gives more than twice the gain of a fit on the finished determinant.
 - **The carried gain fades with length, and training at full size brings it back.** Unlike U = 8, where the carried state needed almost no training.
 - **Start each t' from its neighbour.** The changes that training made at one t', orbitals included, added to the untouched determinant state of the next, are most of the gain. 6 to 10 steps finish it.
-- **Small steps.** With about 2,000 samples a step and more parameters than samples, a rate of 0.04 to 0.05 with a running average of the state is best. Large steps mostly add noise.
+- **Between stripe periods, carry the response and nothing else.** From period 4 (t' = -0.1) to period 12 (t' = 0.2) the changes of the determinant's tables raise the energy. The response alone, times one number (0.75), gains 0.0020(2) there on common samples, and 0.0016(1) for period 8 at t' = 0 (times 0.7). A free fit on 4,096 samples does no better.
+- **Reset the constant of the bracket from samples.** The rule that keeps its mean at one from cell to cell is far off when the stripe changes (4.8 instead of 0.94).
+- **Small steps.** With about 2,000 samples a step and more parameters than samples, a rate of 0.04 to 0.05 with a running average of the state is best. Large steps mostly add noise. For periods 8 and 12 the training steps of the response don't depend on the place in the stripe, which cuts its free numbers from 1,188 to 198.
 
 **What didn't help:**
 
@@ -53,10 +69,12 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 - Chains that accept on the determinant first and on the full state second get stuck next to zeros of the determinant. Cutting the ratio of the first stage to 1/4 to 4 cures it.
 - Inverses updated in single precision drift by up to 6 in log psi. Chains run in double precision, energies in single with a recheck in double.
 
-**Checks:** energies, operators and gradients agree with a full enumeration of 4x4. The packages give the engine's log psi and local energies. On 6x48 at -0.5, chains from three extreme starts reach the same energy: -0.6469(11), -0.6480(10), -0.6483(9).
+**Checks:** energies, operators and gradients agree with a full enumeration of 4x4. All 20 packages pass the verifier's `logpsi-check`, and their local energies match its Hamiltonian to 1e-12. On 6x48 at -0.5, chains from three extreme starts reach the same energy: -0.6469(11), -0.6480(10), -0.6483(9).
 
-**Checks that failed or were skipped:** no official run yet, about 3 hours a run here.
+**Speed in the verifier:** a full run takes about 3.1 hours at 6x48, t' = 0, and 3.6 hours at t' = -0.5 on 4 cores (from the first blocks). What helped (about 15%): work space that belongs to a thread and not to a chain, adding matrix rows eight at a time, one parent matrix per run of connected configurations, and only the value for unrelated configurations. Huge pages and hand-written rank updates in place of the library's did not help. What is left is arithmetic: updating three matrices after an accepted move is about 40% of the sampling, and the verifier's own overhead another 25 to 30%.
 
-**Worth retrying under other conditions?** Yes: the period 12 rows (t' of 0.2 and above) come next.
+**Checks that failed or were skipped:** no official run has finished yet. The first ones, 6x48 at t' = -0.5 and 0, are running.
 
-**Does it replace anything?** It will replace the states of X-hubbard-u12-tprime and our open #202 and #203.
+**Worth retrying under other conditions?** Yes: the same training on the 12x12 and 16x16 cells with t', and fixed-node runs on top.
+
+**Does it replace anything?** The states prepared under X-hubbard-u12-tprime and our open #197 to #203.

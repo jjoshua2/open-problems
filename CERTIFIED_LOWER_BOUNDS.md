@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**292 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**571 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -551,32 +551,32 @@ Complete [fixed and joint weighted 3×3 gauge proofs, combined standalone v4, ex
 
 | QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
 |---|---:|---:|---|---|
-| HEG3D/sc_14_P_7_7_0.1 | 10567231/100000 = 105.67231 Ha | 73970617/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.2 | 2481333/100000 = 24.81333 Ha | 17369331/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.3 | 1031493/100000 = 10.31493 Ha | 7220451/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.4 | 16878/3125 = 5.40096 Ha | 236292/3125 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.5 | 63997/20000 = 3.19985 Ha | 447979/10000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.6 | 204381/100000 = 2.04381 Ha | 1430667/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.7 | 68529/50000 = 1.37058 Ha | 479703/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.8 | 18981/20000 = 0.94905 Ha | 132867/10000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_0.9 | 33531/50000 = 0.67062 Ha | 234717/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_1 | 23889/50000 = 0.47778 Ha | 167223/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_2 | -9809/100000 = -0.09809 Ha | -68663/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_14_P_7_7_3 | -8177/50000 = -0.16354 Ha | -57239/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_38_P_19_19_0.5 | 37097/12500 = 2.96776 Ha | 704843/6250 | HEG3D-CAR | ready |
-| HEG3D/sc_38_P_19_19_1 | 10521/25000 = 0.42084 Ha | 199899/12500 | HEG3D-CAR | ready |
-| HEG3D/sc_38_P_19_19_2 | -11973/100000 = -0.11973 Ha | -227487/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_0.5 | 3721/1250 = 2.97680 Ha | 100467/625 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_1 | 21249/50000 = 0.42498 Ha | 573723/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_2 | -577/5000 = -0.11540 Ha | -15579/2500 | HEG3D-CAR | ready |
-| HEG3D/sc_54_P_27_27_3 | -16781/100000 = -0.16781 Ha | -453087/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_66_P_33_33_1 | 5617/12500 = 0.44936 Ha | 185361/6250 | HEG3D-CAR | ready |
-| HEG3D/sc_66_P_33_33_2 | -5727/50000 = -0.11454 Ha | -188991/25000 | HEG3D-CAR | ready |
-| HEG3D/sc_114_P_57_57_0.5 | 32127/10000 = 3.21270 Ha | 1831239/5000 | HEG3D-CAR | ready |
-| HEG3D/sc_114_P_57_57_1 | 11991/25000 = 0.47964 Ha | 683487/12500 | HEG3D-CAR | ready |
-| HEG3D/sc_114_P_57_57_2 | -11369/100000 = -0.11369 Ha | -648033/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_162_P_81_81_1 | 44357/100000 = 0.44357 Ha | 3592917/50000 | HEG3D-CAR | ready |
-| HEG3D/sc_246_P_123_123_1 | 5901/12500 = 0.47208 Ha | 725823/6250 | HEG3D-CAR | ready |
+| HEG3D/sc_14_P_7_7_0.1 | 10567231/100000 = 105.67231 Ha | 73970617/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.2 | 2481333/100000 = 24.81333 Ha | 17369331/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.3 | 1031493/100000 = 10.31493 Ha | 7220451/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.4 | 16878/3125 = 5.40096 Ha | 236292/3125 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.5 | 63997/20000 = 3.19985 Ha | 447979/10000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.6 | 204381/100000 = 2.04381 Ha | 1430667/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.7 | 68529/50000 = 1.37058 Ha | 479703/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.8 | 18981/20000 = 0.94905 Ha | 132867/10000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_0.9 | 33531/50000 = 0.67062 Ha | 234717/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_1 | 23889/50000 = 0.47778 Ha | 167223/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_2 | -9809/100000 = -0.09809 Ha | -68663/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_3 | -8177/50000 = -0.16354 Ha | -57239/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_38_P_19_19_0.5 | 37097/12500 = 2.96776 Ha | 704843/6250 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_38_P_19_19_1 | 10521/25000 = 0.42084 Ha | 199899/12500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_38_P_19_19_2 | -11973/100000 = -0.11973 Ha | -227487/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_0.5 | 3721/1250 = 2.97680 Ha | 100467/625 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_1 | 21249/50000 = 0.42498 Ha | 573723/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_2 | -577/5000 = -0.11540 Ha | -15579/2500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_3 | -16781/100000 = -0.16781 Ha | -453087/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_1 | 5617/12500 = 0.44936 Ha | 185361/6250 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_2 | -5727/50000 = -0.11454 Ha | -188991/25000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_0.5 | 32127/10000 = 3.21270 Ha | 1831239/5000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_1 | 11991/25000 = 0.47964 Ha | 683487/12500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_2 | -11369/100000 = -0.11369 Ha | -648033/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_1 | 44357/100000 = 0.44357 Ha | 3592917/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_246_P_123_123_1 | 5901/12500 = 0.47208 Ha | 725823/6250 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI-N246; retained |
 
 ## Attributed finite frontier improvements: Hubbard PQG and folded square SOS
 
@@ -597,22 +597,22 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_7_P_7_0_1 | 103707/100000 = 1.03707 Ha | 725949/100000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_7_P_7_0_2 | 1767/25000 = 0.07068 Ha | 12369/25000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_2 | 1767/25000 = 0.07068 Ha | 12369/25000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_7_P_7_0_5 | -4467/50000 = -0.08934 Ha | -31269/50000 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_7_P_7_0_10 | -1643/25000 = -0.06572 Ha | -11501/25000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_7_P_7_0_20 | -3881/100000 = -0.03881 Ha | -27167/100000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_7_P_7_0_50 | -43/2500 = -0.01720 Ha | -301/2500 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_20 | -3881/100000 = -0.03881 Ha | -27167/100000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_7_P_7_0_50 | -43/2500 = -0.01720 Ha | -301/2500 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_19_P_19_0_1 | 47387/50000 = 0.94774 Ha | 900353/50000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_19_P_19_0_2 | 123/3125 = 0.03936 Ha | 2337/3125 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_2 | 123/3125 = 0.03936 Ha | 2337/3125 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_19_P_19_0_5 | -1203/12500 = -0.09624 Ha | -22857/12500 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_19_P_19_0_10 | -1361/20000 = -0.06805 Ha | -25859/20000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_19_P_19_0_20 | -1983/50000 = -0.03966 Ha | -37677/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_20 | -1983/50000 = -0.03966 Ha | -37677/50000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_27_P_27_0_1 | 3801/4000 = 0.95025 Ha | 102627/4000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_27_P_27_0_2 | 159/4000 = 0.03975 Ha | 4293/4000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_2 | 159/4000 = 0.03975 Ha | 4293/4000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_27_P_27_0_5 | -953/10000 = -0.09530 Ha | -25731/10000 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_27_P_27_0_10 | -6751/100000 = -0.06751 Ha | -182277/100000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_27_P_27_0_30 | -1377/50000 = -0.02754 Ha | -37179/50000 | HEG3D-CAR-POL | ready |
-| HEG3D/sc_27_P_27_0_50 | -863/50000 = -0.01726 Ha | -23301/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_30 | -1377/50000 = -0.02754 Ha | -37179/50000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_27_P_27_0_50 | -863/50000 = -0.01726 Ha | -23301/50000 | HEG3D-CAR-POL | superseded by HEG3D-CAR-MULTI; retained |
 
 ## Attributed broad finite square and Shastry–Sutherland transfer
 
@@ -668,3 +668,832 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | Heisenberg/square_9216_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -219119341483431936/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
 | ShastrySutherland/square_144_P_J0.7_Jd1 | -429546523854117817743/1054650741085240000000 = -0.407287936300 S·S | -3865918714687060359687/16478917829456875000 (Pauli) | SS-DIMER-FOLD-EXT324850 | attributed verified |
 | ShastrySutherland/square_256_P_J0.7_Jd1 | -429808180674501165393/1055386875078280000000 = -0.407251777357 S·S | -859616361349002330786/2061302490387265625 (Pauli) | SS-DIMER-FOLD-EXT324850 | attributed verified |
+
+## Original equal-spin broader Coulomb split transfer (HEG3D-CAR-WIDE)
+
+[Proof, rational witness, exact metadata, independent filling audit and complete tables](https://github.com/jjoshua2/open-problems/tree/0a18e77ba48757757eec53f3114a3c002075901f/research/certified-heg3d-equal-broad). Extends preceding finite CAR proof by using a separately varied Gaussian Coulomb split, with exact weighted orbit-multiplicity filling. Independent replay reproduced each of the 29 exact rational floors, total units, and strict improvement over finite elementary lower. 2,000 exact rational weighted-fill controls passed. 29 of 39 official lower-density targets improve elementary bound; ten excluded, including N128 at r_s=110,200. These are new distinct finite entries, no overlap with previous 26 equal-spin and 17 fully polarized rows. Now 72 original finite HEG lower bounds in registry. Original method derives from detochenko #350635 and our overlap strengthening #352629; not a claim of official acceptance or globally strongest lower floor. [Negative optimized disjoint pairing experiment](https://github.com/jjoshua2/open-problems/tree/ca125a6aa712b4672ba722a700f785a0877fbfb0/research/certified-heg3d-optpair-negative): zero of nine representative cases improved strongest prior certified floors; the two original pairs capture almost all the disjoint-pair overlap saving.
+
+| QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_4 | -2477/20000 = -0.12385 Ha | -17339/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_5 | -563/5000 = -0.11260 Ha | -3941/2500 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_6 | -10211/100000 = -0.10211 Ha | -71477/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_7 | -9289/100000 = -0.09289 Ha | -65023/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_8 | -8501/100000 = -0.08501 Ha | -59507/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_9 | -7829/100000 = -0.07829 Ha | -54803/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_10 | -7247/100000 = -0.07247 Ha | -50729/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_15 | -1047/20000 = -0.05235 Ha | -7329/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_20 | -2043/50000 = -0.04086 Ha | -14301/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_30 | -1419/50000 = -0.02838 Ha | -9933/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_14_P_7_7_40 | -87/4000 = -0.02175 Ha | -609/2000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_4 | -1293/10000 = -0.12930 Ha | -34911/5000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_5 | -291/2500 = -0.11640 Ha | -7857/1250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_7.5 | -4523/50000 = -0.09046 Ha | -122121/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_10 | -3663/50000 = -0.07326 Ha | -98901/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_15 | -1319/25000 = -0.05276 Ha | -35613/12500 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_54_P_27_27_20 | -513/12500 = -0.04104 Ha | -13851/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_5 | -11633/100000 = -0.11633 Ha | -383889/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_10 | -1471/20000 = -0.07355 Ha | -48543/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_66_P_33_33_20 | -823/20000 = -0.04115 Ha | -27159/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_5 | -11591/100000 = -0.11591 Ha | -660687/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_10 | -3667/50000 = -0.07334 Ha | -209019/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_114_P_57_57_20 | -513/12500 = -0.04104 Ha | -29241/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_5 | -1459/12500 = -0.11672 Ha | -118179/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_10 | -7387/100000 = -0.07387 Ha | -598347/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_162_P_81_81_20 | -4123/100000 = -0.04123 Ha | -333963/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
+| HEG3D/sc_246_P_123_123_5 | -2323/20000 = -0.11615 Ha | -285729/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI-N246; retained |
+| HEG3D/sc_246_P_123_123_10 | -3677/50000 = -0.07354 Ha | -452271/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI-N246; retained |
+| HEG3D/sc_246_P_123_123_20 | -4113/100000 = -0.04113 Ha | -505899/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI-N246; retained |
+
+## Original extended Hubbard PQG dual (HUB-PQG-EXT12)
+
+[Original constraint extension, exact independent checker, dual witness, full attribution and reproducible code](https://github.com/jjoshua2/open-problems/tree/41e62e7489b1cd65b8c092f6e837fc9681e08742/research/certified-hubbard-pqg-extension). Builds on the attributed exact audit of detochenko #346726, adding 12 ordered distinct nearest-neighbor three-operator combinations to the local positivity basis. Momentum matrix and fixed 8×8 finite sector unchanged. Local variables 23,021→43,104, equality rows 702→942; 300/1300-step screens underconverged, matched 2500-step solve yields stronger dual. Root independent exact re-evaluation reproduced the full raw fraction −25777146343673791206287054338285/30423614405477505635920876929024 and conservative −33891/40000 per site. Dyadic PSD residual and exact Fourier-radical interval proof. This improves the independently reproduced provisional competitor lower −0.848365 by 0.001090 t/site. Attribution of underlying method retained; only added constraints and reoptimized witness are original. No automatic transfer to distinct sizes/fillings; no official QMBL lower acceptance. LTS standalone package under independent replay at time of registration. Distinct count unchanged at 321.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_28_8 | -33891/40000 = -0.847275 t | -33891/625 | HUB-PQG-EXT12 | ready |
+
+
+## HEG2D-SMEAR — original finite two-dimensional jellium lower bounds (73 new instances)
+
+[Exact proof, rational checker, official metadata, and independent replay](https://github.com/jjoshua2/open-problems/tree/71f76eb125e2182121a573e1391a3722ab6f60fe/research/certified-heg2d-smear), pinned at `71f76eb125e2182121a573e1391a3722ab6f60fe`. [Machine-readable exact registry](https://github.com/jjoshua2/open-problems/blob/71f76eb125e2182121a573e1391a3722ab6f60fe/research/certified-heg2d-smear/registry.json). Covers all 69 square and 4 triangular Gamma instances at upstream 8f93cdc52874c5da118c520485f6ce9b5d2eda16. For a finite 2D periodic Coulomb gas, isotropic three-dimensional shell smearing (only a proof device; physical electrons remain in the plane) yields positive Fourier modes, compact nonnegative interaction deficit and explicit self/background restoration: $V/N \ge -\sqrt{AB}/r_s$. Optimizing rational shell weights gives certified coefficient 5553638227/5000000000, stronger than uniform-ball coefficient $\sqrt{216/175}$. Combine with exact spin-resolved Pauli kinetic minima and outward rational rounding. Independent Fraction replay reproduced every row byte-for-byte and the independently reconstructed reciprocal geometry audit matched all rows (maximum floating cross-check discrepancy 3.55e-14). This is wider lower-bound coverage, not a new official QMBL score, global frontier claim or claim about phase. Distinct-instance total 394.
+
+| QMBL instance | Certified lower E/electron (Ha) | Certified stored total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 8858709233/250000000 | 79728383097/125000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_18_P_9_9_0.5 | -89942689/250000000 | -809484201/125000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_18_P_9_9_1 | -40331657/62500000 | -362984913/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_18_P_9_9_2 | -21950427/50000000 | -197553843/25000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_5 | -5731003/31250000 | -120351063/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_10 | -101384407/1000000000 | -2129072547/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_20 | -53114293/1000000000 | -1115400153/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_30 | -35947771/1000000000 | -754903191/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_40 | -27162669/1000000000 | -570416049/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_75 | -2927493/200000000 | -61477353/200000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_0.1 | 8188555869/200000000 | 106451226297/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_0.5 | -139453059/1000000000 | -1812889767/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_1 | -36889193/62500000 | -479559509/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_5 | -201325507/1000000000 | -2617231591/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_10 | -105867759/1000000000 | -1376280867/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_20 | -54235131/1000000000 | -705056703/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_30 | -36445921/1000000000 | -473796973/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_50 | -22006353/1000000000 | -286082589/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_5 | -182491241/1000000000 | -6752175917/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_10 | -101159193/1000000000 | -3742890141/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_20 | -5305799/100000000 | -196314563/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_30 | -35922747/1000000000 | -1329141639/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_40 | -27148593/1000000000 | -1004497941/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_75 | -14633461/1000000000 | -541438057/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_0.1 | 37334515029/1000000000 | 784024815609/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_0.5 | -17736477/62500000 | -372466017/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_1 | -626309731/1000000000 | -13152504351/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_5 | -202768813/1000000000 | -4258145073/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_10 | -53114293/500000000 | -1115400153/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_20 | -27162669/500000000 | -570416049/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_30 | -36486013/1000000000 | -766206273/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_50 | -11010393/500000000 | -231218253/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_5 | -181920767/1000000000 | -10369483719/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_10 | -50508287/500000000 | -2878972359/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_20 | -10604467/200000000 | -604454619/200000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_30 | -35906901/1000000000 | -2046693357/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_40 | -169623/6250000 | -9668511/6250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_75 | -7315463/500000000 | -416981391/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_1 | -301346819/500000000 | -8739057751/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_5 | -201824169/1000000000 | -5852900901/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_10 | -4239697/40000000 | -122951213/20000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_20 | -27133149/500000000 | -786861321/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_30 | -36459773/1000000000 | -1057333417/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_50 | -1100567/50000000 | -31916443/25000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_5 | -91224181/500000000 | -6294468489/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_10 | -101148473/1000000000 | -6979244637/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_20 | -5305531/100000000 | -366081639/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_30 | -8980389/250000000 | -619646841/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_40 | -27147923/1000000000 | -1873206687/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_75 | -14633271/1000000000 | -1009695699/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_1 | -615049039/1000000000 | -22756814443/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_5 | -40463677/200000000 | -1497156049/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_10 | -106115979/1000000000 | -3926291223/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_20 | -27148593/500000000 | -1004497941/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_30 | -36473501/1000000000 | -1349519537/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_50 | -11008141/500000000 | -407301217/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_90_P_45_45_30 | -7294529/200000000 | -65650761/20000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_5 | -182071709/1000000000 | -20574103117/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_10 | -10105431/100000000 | -1141913703/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_20 | -53031769/1000000000 | -5992589897/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_30 | -17955547/500000000 | -2028976811/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_40 | -13571019/500000000 | -1533525147/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_75 | -14631597/1000000000 | -1653370461/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_1 | -607918111/1000000000 | -34651332327/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_5 | -50508287/250000000 | -2878972359/125000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_10 | -10604467/100000000 | -604454619/50000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_20 | -54279359/1000000000 | -3093923463/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_30 | -18232789/500000000 | -1039268973/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_50 | -2201343/100000000 | -125476551/50000000 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_16_P_16_0_30 | -35890631/1000000000 | -35890631/62500000 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_91_P_91_0_30 | -140291/3906250 | -12766481/3906250 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_91_P_91_0_40 | -1696497/62500000 | -154381227/62500000 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_169_P_169_0_30 | -35911627/1000000000 | -6069064963/1000000000 | HEG2D-SMEAR | ready |
+
+
+## TFIS-FIN — all 41 finite transverse-field Ising instances (original finite certificates)
+
+[Pinned proof, code, exact CSV tables and unpack/replay instructions](https://github.com/jjoshua2/open-problems/tree/6764a7015d850066a5efb7e215ef5a5ba8bbd3c7/research/certified-tfising-finite). Includes seven exact finite Jordan–Wigner chain enclosures (all existing exact-reference calibrations) and 34 square floors. On square systems, exact weighted 4×4 cluster Pauli decomposition with diagonal gauges and positive integer-vector row-sum PSD proves full-space lower bounds; open boundaries use explicit clipped rectangles and exact finite Pauli term coverage. All 110 clipped local witnesses and five small direct-state checks independently replayed. 28 new useful lower-bound rows (24 variational comparator, four stochastic QMC), plus 13 existing deterministic exact-reference calibrations (seven chains, six square). Near-critical 16×16 periodic h=3.05 lower −3.26098008195 Pauli/site vs listed VMC −3.239568; 21×21 open h=3 lower −3.20388158905 vs listed full-update −3.18243. These are physical Pauli energies: storage total is N times per-site, no factor four. Chain h=1 N=200 total exact rational enclosure width 1.43e-11, a calibration of already-known result rather than new exact solution. No proposition of official score or global best. Distinct count 435.
+
+| QMBL instance | Certified Pauli lower E/site | Certified stored total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| TFIsing/chain_10_O_1 | -3485079609296081/2814749767106560 | -3485079609296081/281474976710656 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_10_P_1 | -1799315621645577/1407374883553280 | -1799315621645577/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_200_O_1 | -71574915565032053/56294995342131200 | -71574915565032053/281474976710656 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_32_P_0.5 | -4789778208450911/4503599627370496 | -4789778208450911/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_32_P_1 | -5736464598514177/4503599627370496 | -5736464598514177/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_8_P_0.5 | -598773430991293/562949953421312 | -598773430991293/70368744177664 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_8_P_2 | -2395093723965169/1125899906842624 | -2395093723965169/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_100_O_3 | -4179997138873/1310720000000 | -4179997138873/13107200000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2 | -5781670038109/2378956800000 | -5781670038109/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2.5 | -3302519103019/1189478400000 | -3302519103019/9830400000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2.8 | -897830137331/297369600000 | -897830137331/2457600000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2.9 | -1846253003369/594739200000 | -1846253003369/4915200000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3 | -7592729457943/2378956800000 | -7592729457943/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3.1 | -7805423164271/2378956800000 | -7805423164271/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3.2 | -1337147214971/396492800000 | -1337147214971/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3.5 | -2897413981901/792985600000 | -2897413981901/6553600000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_4 | -655542253281/158597120000 | -655542253281/1310720000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_2 | -1839956126489/754974720000 | -1839956126489/5242880000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_2.5 | -1311880562969/471859200000 | -1311880562969/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_3 | -241119702013/75497472000 | -241119702013/524288000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_3.5 | -20697460706053/5662310400000 | -20697460706053/39321600000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_4 | -1463213990911/353894400000 | -1463213990911/2457600000 | TFIS-FIN | ready |
+| TFIsing/square_16_O_1 | -176033005591/104857600000 | -176033005591/6553600000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_16_O_2 | -58830450889/26214400000 | -58830450889/1638400000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_16_O_3 | -328903058279/104857600000 | -328903058279/6553600000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_16_O_3.5 | -378957789767/104857600000 | -378957789767/6553600000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_256_P_3.05 | -256453908781/78643200000 | -256453908781/307200000 | TFIS-FIN | ready |
+| TFIsing/square_36_P_3 | -126525617911/39321600000 | -379576853733/3276800000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_400_O_3 | -50381972021279/15728640000000 | -50381972021279/39321600000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2 | -3568940188319/1445068800000 | -3568940188319/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2.5 | -4044074221373/1445068800000 | -4044074221373/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2.8 | -13154687461669/4335206400000 | -13154687461669/9830400000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2.9 | -40227370663/12902400000 | -281591594641/204800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3 | -9259658646461/2890137600000 | -9259658646461/6553600000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3.1 | -14272624553023/4335206400000 | -14272624553023/9830400000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3.2 | -29330465743741/8670412800000 | -29330465743741/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3.5 | -31754674577543/8670412800000 | -31754674577543/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_4 | -7179808950019/1734082560000 | -7179808950019/3932160000 | TFIS-FIN | ready |
+| TFIsing/square_64_O_3 | -8008210125551/2516582400000 | -8008210125551/39321600000 | TFIS-FIN | ready |
+| TFIsing/square_64_P_3.05 | -256453908781/78643200000 | -256453908781/1228800000 | TFIS-FIN | ready |
+| TFIsing/square_9_O_0.5 | -1359783019/983040000 | -4079349057/327680000 | TFIS-FIN | exact-reference calibration |
+
+
+## HEG2D-CAR — dimension-specific finite density-wave improvement (59 existing rows tightened)
+
+[Pinned proof, exact table, rational witness, interval code, negative cases and independent replay](https://github.com/jjoshua2/open-problems/tree/baaccc536ae6c2196c5ff90ada0b90f142902d82/research/certified-heg2d-car), archive `baaccc536ae6c2196c5ff90ada0b90f142902d82`. Adapted from the credited detochenko provisional #350635 and overlap-aware CAR #352629; this finite 2D adaptation uses the two-dimensional Fourier transform $2\pi\,\mathrm{erfc}(a|q|/2)/|q|$, finite square Ewald self and background, and a positive operator row condition. Unlike a truncated variational plane-wave calculation, the lower certificate covers the full finite Hamiltonian, bounding outside-support kinetic occupation and reciprocal tails. Independent outward-interval replay of 64 parameter cases found identical maximum exact rational floors on all 59 accepted improvements, covering 12 finite square sizes and both spin sectors. Ten square cases retain the original shell floor (equal-spin rs50 or polarized rs75), and four triangular rows were not screened. Original shell proofs remain saved above. These strengthen previously registered rows; distinct count unchanged at 435. No official acceptance or claim of globally strongest proof.
+
+| QMBL instance | Certified lower E/electron (Ha) | Certified stored total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 592408/15625 | 10663344/15625 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_18_P_9_9_0.5 | 14869/125000 | 133821/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_18_P_9_9_1 | -57593/125000 | -518337/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_18_P_9_9_2 | -372929/1000000 | -3356361/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_5 | -84743/500000 | -1779603/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_10 | -97679/1000000 | -2051259/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_20 | -6521/125000 | -136941/125000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_30 | -35583/1000000 | -747243/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_40 | -27021/1000000 | -567441/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_0.1 | 21674417/500000 | 281767421/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_0.5 | 318673/1000000 | 4142749/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_1 | -420699/1000000 | -5469087/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_5 | -48053/250000 | -624689/125000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_10 | -103397/1000000 | -1344161/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_20 | -53741/1000000 | -698633/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_30 | -1453/40000 | -18889/20000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_5 | -84699/500000 | -3133863/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_10 | -97723/1000000 | -3615751/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_20 | -5217/100000 | -193029/100000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_30 | -7121/200000 | -263477/200000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_40 | -27029/1000000 | -1000073/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_0.1 | 4982043/125000 | 104622903/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_0.5 | 195769/1000000 | 4111149/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_1 | -225449/500000 | -4734429/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_5 | -95467/500000 | -2004807/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_10 | -10293/100000 | -216153/50000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_20 | -53559/1000000 | -1124739/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_30 | -36249/1000000 | -761229/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_5 | -169163/1000000 | -9642291/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_10 | -97813/1000000 | -5575341/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_20 | -3261/62500 | -185877/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_30 | -35609/1000000 | -2029713/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_40 | -27039/1000000 | -1541223/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_1 | -437379/1000000 | -12683991/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_5 | -95769/500000 | -2777301/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_10 | -25771/250000 | -747359/125000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_20 | -26801/500000 | -777229/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_30 | -36267/1000000 | -1051743/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_5 | -169841/1000000 | -11719029/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_10 | -97689/1000000 | -6740541/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_20 | -26087/500000 | -1800003/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_30 | -35579/1000000 | -2454951/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_40 | -5401/200000 | -372669/200000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_1 | -89187/200000 | -3299919/100000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_5 | -191357/1000000 | -7080209/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_10 | -103053/1000000 | -3812961/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_20 | -26803/500000 | -991711/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_30 | -36257/1000000 | -1341509/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_90_P_45_45_30 | -36281/1000000 | -326529/100000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_5 | -85013/500000 | -9606469/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_10 | -48953/500000 | -5531689/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_20 | -26113/500000 | -2950769/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_30 | -1113/31250 | -125769/31250 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_40 | -27031/1000000 | -3054503/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_1 | -441839/1000000 | -25184823/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_5 | -191403/1000000 | -10909971/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_10 | -6441/62500 | -367137/31250 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_20 | -53591/1000000 | -3054687/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_30 | -36257/1000000 | -2066649/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+
+
+## J1J2-FIN-TRANSFER — 18 new O/PO and four stronger periodic bounds
+
+[Proof, pinned source witness, exact checker, table, and dependency copies](https://github.com/jjoshua2/open-problems/tree/d0b092037694a9f419ba1fcfa02496b3f11b5720/research/certified-j1j2-finite-transfer), archive `d0b092037694a9f419ba1fcfa02496b3f11b5720`. Independently revalidated 56 exact MAG PSD blocks (existing original certificates), rotated local halo injectivity, actual finite tori and all seam bonds. A global spin-rotation twirl and independent tiles transfer the finite periodic lower to open squares and mixed-boundary cylinders while preserving exact internal energy and giving zero crossing-bond expectation. Four periodic improvements: exact .1 convex combination of existing MAG .2 and attributed external finite folded H(0) witness; for 10×10 J2≥1 original SQ16-4S-v2 exact diagonal embedding plus MAG H(1) with full operator product cancellation. Preserve original authors' credit; no new optimizer or new variational score. Fresh independent replay regenerated all 22 rows byte-for-byte. Physical S·S energy/site converted to QMBL Pauli storage by 4N. Distinct count 453.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/rectangular-8x16_128_PO_0.5 | -528931/1000000 S·S | -4231448/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.2 | -124013/200000 S·S | -124013/500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.3 | -585683/1000000 S·S | -585683/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.4 | -551301/1000000 S·S | -551301/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.5 | -528931/1000000 S·S | -528931/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.6 | -526311/1000000 S·S | -526311/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.7 | -282089/500000 S·S | -282089/1250 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.8 | -313827/500000 S·S | -313827/1250 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_P_0.1 | -1367472097978834483/2107109654476400000 S·S | -1367472097978834483/5267774136191000 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+| J1J2/square_100_P_1.2 | -1454611/1600000 S·S | -1454611/4000 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+| J1J2/square_100_P_1.5 | -17916451/16000000 S·S | -17916451/40000 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+| J1J2/square_144_O_0.2 | -124013/200000 S·S | -1116117/3125 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.3 | -585683/1000000 S·S | -5271147/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.4 | -551301/1000000 S·S | -4961709/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.5 | -528931/1000000 S·S | -4760379/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.6 | -526311/1000000 S·S | -4736799/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.7 | -282089/500000 S·S | -5077602/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.8 | -313827/500000 S·S | -5648886/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_O_0.2 | -124013/200000 S·S | -496052/3125 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_O_0.5 | -528931/1000000 S·S | -2115724/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_O_0.8 | -313827/500000 S·S | -2510616/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_P_0.1 | -273841887816382403/420482652012400000 S·S | -547683775632764806/3285020718846875 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+
+
+## HUB-COUPLING-TRANSFER — 110 newly covered Hubbard cases from existing U=8 local certificates
+
+[Pinned proof, exact table, checker, and independently replayed bundle](https://github.com/jjoshua2/open-problems/tree/fa7e83aec7b0e6b30234df0182ff02b07a418963/research/certified-hubbard-coupling-transfer). A rigorous finite Hamiltonian decomposition combines previously certified U=8 local cluster inequalities with exact spin-resolved residual hopping minima and nonnegative remaining repulsion. Attractive nearest-neighbor even bipartite P/PA cases use a particle-hole map for down spins, explicitly preserving seam signs and adding the fixed-number energy shift. Independently tested 6,272 integer Fock columns for the mapping, 160 exact geometry checks, 110 strict gains over elementary and previous registry floor (108 new ordinary and two exact-reference calibration IDs). Six actual geometries were conservatively excluded; no claims for unknown tilted periods, AP diagonal seam conventions, or extra interactions. Source data and original local witness history retained. Direct finite-PQG improvements may supersede these lower floors for the same ID; not variational states or official records. Distinct count 563.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -57717/50000 | -115434/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -57497/50000 | -689964/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -143723/125000 | -9198272/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-4x24_96_P_40_4 | -52819/40000 | -158457/1250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -523383/500000 | -1570149/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -1133571/1000000 | -3400713/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -1210319/1000000 | -3630957/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -78377/62500 | -940524/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -16223/12500 | -194676/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -1341493/1000000 | -4024479/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -687309/500000 | -2061927/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12 | -958593/1000000 | -8627337/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -1046963/1000000 | -9422667/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -28339/25000 | -1020204/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -604849/500000 | -5443641/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -1253563/1000000 | -11282067/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -324357/250000 | -5838426/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -838/625 | -241344/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -686537/500000 | -6178833/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -254207/250000 | -4575726/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -1075063/1000000 | -9675567/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -140923/125000 | -5073228/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -1177831/1000000 | -10600479/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -1228333/1000000 | -11054997/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -574797/500000 | -574797/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -1146609/1000000 | -3439827/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -572837/500000 | -2291348/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -286639/250000 | -2579751/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -1144587/1000000 | -1144587/6250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -572941/500000 | -3437646/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -1145627/1000000 | -4582508/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_PA_50_2 | -176241/125000 | -176241/1250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_PA_50_4 | -296329/250000 | -296329/2500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_PA_50_6 | -192141/200000 | -192141/2000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_P_40_4 | -1338263/1000000 | -1338263/10000 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_100_P_50_2 | -34517/25000 | -34517/250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_P_50_4 | -582909/500000 | -582909/5000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_100_P_50_6 | -237739/250000 | -237739/2500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -574407/500000 | -18381024/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_PA_72_2 | -703423/500000 | -6330807/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_PA_72_4 | -591631/500000 | -5324679/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_PA_72_6 | -479839/500000 | -4318551/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_58_4 | -667837/500000 | -6010533/31250 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_144_P_60_10 | -1032759/1000000 | -9294831/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_15 | -1032759/1000000 | -9294831/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_2 | -1457749/1000000 | -13119741/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_4 | -658043/500000 | -5922387/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_60_6 | -587211/500000 | -5284899/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_63_-2 | -1130687/500000 | -10176183/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_63_-8 | -2118047/500000 | -19062423/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -573701/500000 | -5163309/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_72_2 | -693187/500000 | -6238683/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_72_4 | -584807/500000 | -5263263/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_144_P_72_6 | -476427/500000 | -4287843/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_PA_8_2 | -732177/500000 | -732177/31250 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_PA_8_4 | -1221601/1000000 | -1221601/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_PA_8_6 | -978847/1000000 | -978847/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_P_8_2 | -40907/31250 | -327256/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_16_P_8_4 | -1118047/1000000 | -1118047/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | exact-reference calibration |
+| Hubbard/square_16_P_8_6 | -927071/1000000 | -927071/62500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | exact-reference calibration |
+| Hubbard/square_196_PA_98_2 | -1404993/1000000 | -68844657/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_PA_98_4 | -1182027/1000000 | -57919323/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_PA_98_6 | -47953/50000 | -2349697/12500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_P_98_2 | -1389881/1000000 | -68104169/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_P_98_4 | -73247/62500 | -3589103/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_196_P_98_6 | -954023/1000000 | -46747127/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_PA_128_2 | -87737/62500 | -5615168/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_PA_128_4 | -590613/500000 | -4724904/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_PA_128_6 | -47933/50000 | -766928/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_-4 | -1461447/500000 | -11691576/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_-8 | -2118047/500000 | -16944376/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_4 | -80259/62500 | -5136576/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_6 | -140171/125000 | -4485472/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -210917/200000 | -843668/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -575289/500000 | -4602312/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -1244663/1000000 | -4978652/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_114_4 | -79427/62500 | -5083328/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_114_6 | -550403/500000 | -4403224/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_-4 | -3173489/1000000 | -12693956/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_-8 | -2368047/500000 | -18944376/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_2 | -1392187/1000000 | -5568748/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_4 | -1173489/1000000 | -4693956/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_256_P_128_6 | -954791/1000000 | -3819164/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_PA_18_2 | -1428041/1000000 | -12852369/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_PA_18_4 | -74837/62500 | -673533/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_PA_18_6 | -966743/1000000 | -8700687/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_12_4 | -5621/4000 | -50589/1000 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_36_P_18_2 | -1350691/1000000 | -12156219/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_18_4 | -45833/40000 | -412497/10000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_18_6 | -940959/1000000 | -8468631/250000 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_36_P_24_4 | -232067/500000 | -2088603/125000 | HUB-COUPLING-TRANSFER (weighted_2x4_half) | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -229129/200000 | -229129/500 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -229969/200000 | -2069721/3125 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_PA_32_2 | -176953/125000 | -1415624/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_PA_32_4 | -594557/500000 | -1189114/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_PA_32_6 | -240651/250000 | -962604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_22_4 | -140151/100000 | -280302/3125 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_64_P_25_-4 | -2721601/1000000 | -2721601/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_25_-8 | -1930547/500000 | -3861094/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_25_4 | -675483/500000 | -1350966/15625 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |
+| Hubbard/square_64_P_28_-2 | -561401/250000 | -2245604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_-4 | -2909101/1000000 | -2909101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_-8 | -2118047/500000 | -4236094/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_4 | -25407/20000 | -50814/625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -1139157/1000000 | -1139157/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_-4 | -3159101/1000000 | -3159101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_-8 | -2368047/500000 | -4736094/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_2 | -342651/250000 | -1370604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_4 | -1159101/1000000 | -1159101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+| Hubbard/square_64_P_32_6 | -947597/1000000 | -947597/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+
+
+## HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)
+
+[Full frozen proof, exact direct witnesses, combined transfer, logs, attribution and independent replay](https://github.com/jjoshua2/open-problems/tree/0b3df981f1fb54ab23bcd53452479e47b9729646/research/certified-hubbard-finite-broad). All ten finite-system dyadic witness exact reruns matched raw rational JSON, including two deterministic-reference calibration rows. Root separately replayed 8×8 U8 28+28 ext28 at 91.5s, raw lower −401296348771606923857518196863/475368975085586025561263702016, conservative floor −844179/1000000; this is +0.003096/site over our prior −0.847275, and +0.004186 over credited provisional detochenko −0.848365. The original extension adds 16 additional ordered distinct nearest/diagonal three-body operator combinations on top of ext12, without changing the finite physical target. Full standalone exact interval regeneration passed, and submitted branch for [LTS #348697](https://github.com/lefttosolve2/open-math-agents/pull/348697) is updated to the new lower endpoint. Previous strong upper unchanged and external stronger upper remains attributed. Additional direct 6×6 half-filled U8 lower −0.562124 and 8×8 half-filled U8 −0.564092 are meaningful improvements against prior local-cluster floors. Freeze all actual binary witnesses and original attributed source (detochenko #346726, Apache-2.0). Exact combined finite coupling/PH transfer independent root replay matched all three CSV hashes. Select the maximum of existing registry, fresh direct and combined transferred floors; 24 strict per-ID gains (ten direct including two calibrations, fourteen derived), no additional distinct IDs. Count remains 563. These are rigorous finite lower bounds, not variational scores or an official QMBL acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_7_8 | -85969/100000 | -85969/6250 | HUB-FIN-PQG-DIRECT | exact-reference calibration |
+| Hubbard/square_16_P_8_2 | -594419/500000 | -594419/31250 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_16_P_8_4 | -438837/500000 | -438837/31250 | HUB-FIN-PQG-DIRECT | exact-reference calibration |
+| Hubbard/square_16_P_8_6 | -438837/500000 | -438837/31250 | HUB-FIN-PQG-TRANSFER | exact-reference calibration |
+| Hubbard/square_36_P_18_2 | -116301/100000 | -1046709/25000 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_36_P_18_4 | -442201/500000 | -3979809/125000 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_36_P_18_6 | -693513/1000000 | -6241617/250000 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_36_P_18_8 | -140531/250000 | -1264779/62500 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_25_-4 | -6589/2500 | -105424/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_25_-8 | -922273/250000 | -3689092/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_25_4 | -1284693/1000000 | -1284693/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_25_8 | -493639/500000 | -987278/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_28_-2 | -550651/250000 | -2202604/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_28_-4 | -28231/10000 | -112924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_28_-8 | -1016023/250000 | -4064092/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_28_4 | -536853/500000 | -1073706/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_28_8 | -844179/1000000 | -844179/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -1053347/1000000 | -1053347/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_-4 | -30731/10000 | -122924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_-8 | -1141023/250000 | -4564092/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_2 | -331901/250000 | -1327604/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_4 | -10731/10000 | -42924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_6 | -204649/250000 | -818596/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_8 | -141023/250000 | -564092/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+
+
+## BOSE-23 — eight exact finite Bose-Hubbard lower bounds (all official finite cells in this family) — superseded by BOSE-23R
+
+[Original weighted 2×3 local proof, positive integer witnesses, source metadata and verifier](https://github.com/jjoshua2/open-problems/tree/b7c0199f75c6076c71e00b6b3e1fa87cb0f351db/research/certified-bose-hubbard-finite), archive `b7c0199f75c6076c71e00b6b3e1fa87cb0f351db`. Unit-filled repulsive square periodic Bose–Hubbard, t=1, U n(n−1)/2, actual finite geometry. Weighted overlapping rectangle gives exactly the full physical hopping and onsite terms; a local chemical shift cancels in the fixed-total-boson sector. Positive occupation-basis test vectors give an integer row-sum PSD certificate on every checked local particle sector. An exact increasing quadratic lower bounds all higher occupations, so there is no local occupancy cutoff. Root independently replayed all 26,026 expanded integer inequalities and five tail checks using BigInt, then downloaded and replayed the pinned standalone Python checker with all eight finite geometry and metadata checks passing. Floor storage total N times per-site (not Pauli convention). All eight newly covered; no official QMBL acceptance and no claim of a globally strongest proof. Distinct total 571.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -180996/100000 | -11583744/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_100_P_b100_U16 | -96893/100000 | -9689300/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_64_P_b64_U16.8 | -91759/100000 | -5872576/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_144_P_b144_U16.8 | -91759/100000 | -13213296/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_256_P_b256_U16.8 | -91759/100000 | -23490304/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_400_P_b400_U16.8 | -91759/100000 | -36703600/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_64_P_b64_U17 | -90552/100000 | -5795328/100000 | BOSE-23 | superseded; retained |
+| BoseHubbard/square_100_P_b100_U20 | -75503/100000 | -7550300/100000 | BOSE-23 | superseded; retained |
+
+## BOSE-23R — reweighted six-site Bose–Hubbard certificate (eight tighter existing bounds)
+
+[Versioned proof, integer witnesses, verifier and metadata](https://github.com/jjoshua2/open-problems/tree/25cecd0d44b939eddbc7104476d3f23fe9d7af4f/research/certified-bose-hubbard-reweighted), archive `25cecd0d44b939eddbc7104476d3f23fe9d7af4f`. The two orientations of a 2×3 patch now average rebalanced hoppings and a larger onsite weight at the two middle sites. Exact coverage of each finite torus, 30,394 positive-vector integer inequalities and five monotonic analytic tails independently replayed; no occupation cutoff. All eight existing floors improve by 0.02321–0.03332 physical t/site, same cluster size and same Hamiltonian. Older witnesses above remain available. No official acceptance, phase claim or globally-best claim. Distinct count unchanged by this batch.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -177664/100000 | -11370496/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_100_P_b100_U16 | -94163/100000 | -9416300/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_64_P_b64_U16.8 | -89111/100000 | -5703104/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_144_P_b144_U16.8 | -89111/100000 | -12831984/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_256_P_b256_U16.8 | -89111/100000 | -22812416/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_400_P_b400_U16.8 | -89111/100000 | -35644400/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_64_P_b64_U17 | -87926/100000 | -5627264/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_100_P_b100_U20 | -73182/100000 | -7318200/100000 | BOSE-23R | superseded by BOSE-24; retained |
+
+## HEG3D-CAR-MULTI — 58 tighter attributed finite 3D electron-gas floors
+
+[Full proof, exact selected witnesses, finite metadata, replay code and negative controls](https://github.com/jjoshua2/open-problems/tree/354616b1f518b75fcb74be91ced251b8e055f3c4/research/certified-heg3d-revised-multimode), archive `354616b1f518b75fcb74be91ced251b8e055f3c4`. The revised multimode CAR theorem/witness is credited explicitly to detochenko [LeftToSolve #350635](https://github.com/lefttosolve2/open-math-agents/pull/350635), pinned source head `25323ffd66b9aefa717bfda79d675f2e8bcf51a5` (which credits our overlapping-function insight #352629). Independent outward continuum replay certifies 0.50094 Ha/e at rs=1, close to the source's claimed 0.50095; its upper claim is not independently audited. Finite adaptation independently checks actual cubic periodic Gamma cells, spin counts, mode norms, Ewald constants and omitted Gaussian tails. 58 strict better floors among 68 tested existing instances; ten failed to improve and four N246 rows were not tested at bounded compute cap. A valid weighted mode-price extension had zero added gains across 11 matched controls. Root independently checked source records, all 58 rational improvements and exact stored totals against the previous strongest registry, 120 exact Fock controls and three selected finite witness replays. Older witnesses preserved; distinct count unchanged. Neither the continuum nor finite floors are variational upper energies or official accepted QMBL records.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_2 | 72771/1000000 | 509397/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_7_P_7_0_20 | -38529/1000000 | -269703/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_7_P_7_0_50 | -683/40000 | -4781/40000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.1 | 105981053/1000000 | 741867371/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.2 | 4993493/200000 | 34954451/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.3 | 10417683/1000000 | 72923781/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.4 | 5478027/1000000 | 38346189/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.5 | 3261509/1000000 | 22830563/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.6 | 1047597/500000 | 7333179/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.7 | 707309/500000 | 4951163/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.8 | 987587/1000000 | 6913109/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_0.9 | 5639/8000 | 39473/4000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_1 | 253507/500000 | 1774549/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_2 | -7841/100000 | -54887/50000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_3 | -119343/1000000 | -835401/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_4 | -7537/62500 | -52759/31250 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_6 | -101523/1000000 | -710661/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_7 | -45837/500000 | -320859/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_8 | -41773/500000 | -292411/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_9 | -38369/500000 | -268583/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_10 | -2837/40000 | -19859/20000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_15 | -12859/250000 | -90013/125000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_20 | -40311/1000000 | -282177/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_30 | -3503/125000 | -24521/62500 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_14_P_7_7_40 | -4297/200000 | -30079/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_19_P_19_0_2 | 52069/1000000 | 989311/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_19_P_19_0_20 | -7799/200000 | -148181/200000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_27_P_27_0_2 | 13163/250000 | 355401/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_27_P_27_0_30 | -109/4000 | -2943/4000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_27_P_27_0_50 | -17093/1000000 | -461511/1000000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_38_P_19_19_0.5 | 3033521/1000000 | 57636899/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_38_P_19_19_1 | 453939/1000000 | 8624841/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_38_P_19_19_2 | -23133/250000 | -439527/125000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_0.5 | 609521/200000 | 16457067/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_1 | 458749/1000000 | 12386223/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_2 | -89813/1000000 | -2424951/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_3 | -125301/1000000 | -3383127/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_4 | -24707/200000 | -667089/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_5 | -23031/200000 | -621837/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_7.5 | -44231/500000 | -1194237/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_10 | -35679/500000 | -963333/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_15 | -51527/1000000 | -1391229/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_54_P_27_27_20 | -20173/500000 | -544671/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_1 | 483389/1000000 | 15951837/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_2 | -82517/1000000 | -2723061/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_5 | -114213/1000000 | -3769029/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_10 | -35609/500000 | -1175097/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_66_P_33_33_20 | -20139/500000 | -664587/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_0.5 | 656399/200000 | 37414743/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_1 | 515327/1000000 | 29373639/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_2 | -77823/1000000 | -4435911/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_5 | -114603/1000000 | -6532371/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_10 | -35659/500000 | -2032563/250000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_114_P_57_57_20 | -5041/125000 | -287337/62500 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_1 | 95587/200000 | 7742547/100000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_5 | -114907/1000000 | -9307467/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_10 | -71559/1000000 | -5796279/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+| HEG3D/sc_162_P_81_81_20 | -40353/1000000 | -3268593/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+
+## HUB-EXT28-COMPACT — complementary upper audit and weaker compact historical lower
+
+[Joint proof and credited audit](https://github.com/jjoshua2/open-problems/tree/7273375c41b63c12c782d71f1fc6fdb11028455a/research/certified-hubbard-complementary-upper), archive `7273375c41b63c12c782d71f1fc6fdb11028455a`: exact reverified compact/repaired 8×8 P, 28+28, U/t=8 lower −0.844222/site = −422111/500000 t/site, stored total −3376888/62500 t. This lower is weaker than the strongest standalone −0.844179/site and is retained only as the practical single-file certificate with credited raidwaleed upper −0.68782524/site. Independent replay and checks passed; no new instance or official acceptance. See [frontier comparison](BEST_KNOWN_COMPARISONS.md).
+
+## HEG3D-CAR-MULTI-N246 — last four finite 246-electron transfers
+
+[Proof, code, exact rational inputs, independent Fraction geometry and selected replay](https://github.com/jjoshua2/open-problems/tree/031447935ee2e1e68e158b20e5533de7c2616693/research/certified-heg3d-revised-n246), archive `031447935ee2e1e68e158b20e5533de7c2616693`. Completes the four previously untested cubic periodic Gamma N=246, 123+123 entries in the attributed revised multimode transfer. All four tightened. Shared signed reciprocal grid traversal uses exact squared distances and omits only identically zero terms, with all 23 SC14 controls unchanged. Selected witnesses independently replayed; root repeated exact 119825-point multiplicity and mode norm checks, all four source metadata/previous floors and exact totals. Previous 58 + four = 62 improvements of 72 tested, ten misses, no remaining untested row. No new distinct instances or official acceptance. The source theorem/witness is credited to detochenko #350635.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_246_P_123_123_1 | 254177/500000 | 31263771/250000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+| HEG3D/sc_246_P_123_123_5 | -22929/200000 | -2820267/100000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+| HEG3D/sc_246_P_123_123_10 | -71369/1000000 | -8778387/500000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+| HEG3D/sc_246_P_123_123_20 | -20169/500000 | -2480787/250000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+
+## BOSE-24 — weighted 2×4 Bose–Hubbard patch (eight tighter existing bounds)
+
+[Exact frozen proof, regenerated weights, independent integer checker and geometry](https://github.com/jjoshua2/open-problems/tree/2769eccc886afaaecab6f64e6e310b8a8c244da5/research/certified-bose-hubbard-2x4), archive `2769eccc886afaaecab6f64e6e310b8a8c244da5`. Same eight official unit-filled periodic square cells and source metadata. Averages both translated orientations of 2×4; balanced hopping and weighted onsite interactions give exact full Hamiltonian. Positive integer test-vector inequalities independently replayed using both Node and a separately implemented Python BigInt-equivalent integer checker: 943,806 rows, five monotone unbounded occupation tails, all finite geometries. Every earlier BOSE-23R floor improves 0.02664–0.04011 t/site. Older witnesses retained. No new distinct instances, upper/variational records, phase claim or official QMBL lower acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -17500/10000 | -1120000/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_100_P_b100_U16 | -9020/10000 | -902000/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_64_P_b64_U16.8 | -8510/10000 | -544640/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_144_P_b144_U16.8 | -8510/10000 | -1225440/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_256_P_b256_U16.8 | -8510/10000 | -2178560/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_400_P_b400_U16.8 | -8510/10000 | -3404000/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_64_P_b64_U17 | -8410/10000 | -538240/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_100_P_b100_U20 | -6980/10000 | -698000/10000 | BOSE-24 | ready; improves BOSE-23R |
+
+## HEG3D-BALLMIX — original finite compact charge-mixture transfer, 34 tighter existing lower bounds
+
+[Full proof, signed Fourier arithmetic, exact rational charge mixture, 37-case screen and selected replays](https://github.com/jjoshua2/open-problems/tree/6c72bd4a883a767040b423e0ad27c4cb342c2a7f/research/certified-heg3d-ball-mixture-finite), archive `6c72bd4a883a767040b423e0ad27c4cb342c2a7f`. Thirty-four of 37 tested SC/Gamma equal-spin finite QMBL gases improved over the strongest earlier registry floors: 22/23 N=14, 9/10 N=54, 3/4 N=246. The three misses are preserved as negative controls. Uses positive compact radial smearing and the exact periodic Ewald pair/self/background identity, not an infinite-volume floor substituted into a finite system; omitted image terms are nonnegative. Signed Fourier coefficients, finite CAR normalization and Pauli filling are checked with rigorous outward interval/rational arithmetic. Underlying multimode CAR theorem/witness credited to detochenko #350635; original positive solid-ball mixture and finite transfer jjoshua2. Every exact floor and total independently compared to metadata and prior; second CPU replay reproduced all 34 floors exactly. No new distinct instances, upper records, or accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 530083/5000 | 3710581/2500 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.2 | 12492739/500000 | 87449173/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.3 | 10429691/1000000 | 73007837/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.4 | 5487033/1000000 | 38409231/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.5 | 1634357/500000 | 11440499/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.6 | 2101199/1000000 | 14708393/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.7 | 354941/250000 | 2484587/125000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.8 | 49593/50000 | 347151/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.9 | 88321/125000 | 618247/62500 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_1 | 507213/1000000 | 3550491/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_2 | -64819/1000000 | -453733/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_4 | -119057/1000000 | -833399/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_5 | -6853/62500 | -47971/31250 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_6 | -99743/1000000 | -698201/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_7 | -90883/1000000 | -636181/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_8 | -83007/1000000 | -581049/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_9 | -38187/500000 | -267309/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_10 | -70607/1000000 | -494249/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_15 | -51073/1000000 | -357511/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_20 | -1997/50000 | -13979/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_30 | -2783/100000 | -19481/50000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_40 | -1067/50000 | -7469/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_0.5 | 3054291/1000000 | 82465857/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_1 | 114763/250000 | 3098601/125000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_2 | -76713/1000000 | -2071251/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_4 | -122409/1000000 | -3305043/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_5 | -55969/500000 | -1511163/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_7.5 | -21931/250000 | -592137/125000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_10 | -35533/500000 | -959391/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_15 | -5123/100000 | -138321/50000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_20 | -1999/50000 | -53973/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_5 | -55623/500000 | -6841629/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_10 | -35531/500000 | -4370313/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_20 | -39991/1000000 | -4918893/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+
+## HUB-EXT36 — original axial two-hop moment extension
+
+[Full exact certificate, attributed source, code, matched control, independent replay and optimizer restart state](https://github.com/jjoshua2/open-problems/tree/caee0ea1c6ccc347e91a1aa6b091cda4b780b965/research/certified-hubbard-pqg-ext36), archive `caee0ea1c6ccc347e91a1aa6b091cda4b780b965`. Finite periodic 8×8 Hubbard U/t=8, 28+28 particles. Adds eight D4-closed ordered collinear nearest/second-neighbor pairs to the prior PQG+local-moment ext28 relaxation. Outward exact lower −210367/250000 t/site (raw rational −12800247272044619594144614521359/15211807202738752817960438464512) from independently replayed Gram/residual/radical-phase checks, source metadata blob d89ea4d6063f459e5d64b66eaa7623a83a7a942a. Corrected bound improves previous original −0.844179 by 0.002711/site and attributed external −0.848365 by 0.006897/site. Matched numerical 1000-step ext28 warm continuation failed to improve previous exact floor; ext36 proposal was 0.002373/site stronger, supporting operator augmentation rather than just extra optimization. Control proposals are not certified; archive contains exact witness, original source and independent root replay of identical fraction. Underlying detochenko #346726 framework credited. The full certificate is separate from compressed LeftToSolve submission work; no new distinct instance or official lower-bound acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_28_8 | -210367/250000 | -841468/15625 | HUB-EXT36 | ready; original stronger lower |
+
+## HEG3D-BALLMIX-REST — original finite charge-mixture transfer to four additional sizes
+
+[Proof, code, all 18 exact witnesses and controls, including tighter mode normalization](https://github.com/jjoshua2/open-problems/tree/c9ff15b0197e3b007955052c4e6c4b9ecb8d575d/research/certified-heg3d-ball-mixture-remaining), archive `c9ff15b0197e3b007955052c4e6c4b9ecb8d575d`. All 18 equal-spin cubic periodic Gamma instances at N=38,66,114,162 improved over strongest prior floors, independently root-replayed exactly and matched official metadata, rational totals and strict CAR norm checks. The N114 rs=1 difficult case improved from 0.515327 to 0.515815 Ha/e after rational normalization tightened to ~4 parts per million below 1 while remaining strictly less than 1 by exact Fraction audit. Combined with 34 earlier wins: 52/55 equal-spin existing instances tightened. Three prior misses retained; followup tested separately. Underlying multimode CAR theorem/witness credited to detochenko #350635. New positive compact solid-ball mixture with finite Ewald image/self/background decomposition and signed Fourier interval evaluation is original transfer. No new distinct rows or official accepted lower-bound category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_38_P_19_19_0.5 | 1901/625 | 72238/625 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_38_P_19_19_1 | 227181/500000 | 4316439/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_38_P_19_19_2 | -77577/1000000 | -1473963/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_1 | 60661/125000 | 2001813/62500 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_2 | -14149/200000 | -466917/100000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_5 | -111139/1000000 | -3667587/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_10 | -8859/125000 | -292347/62500 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_20 | -9983/250000 | -329439/125000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_0.5 | 20573/6250 | 1172661/3125 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_1 | 103163/200000 | 5880291/100000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_2 | -67299/1000000 | -3836043/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_5 | -55619/500000 | -3170283/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_10 | -35481/500000 | -2022417/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_20 | -19983/500000 | -1139031/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_1 | 119579/250000 | 9685899/125000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_5 | -111797/1000000 | -9055557/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_10 | -7121/100000 | -576801/50000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_20 | -40019/1000000 | -3241539/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+
+## HEG3D-BALLMIX-POLAR — original fully spin-polarized finite transfer
+
+[Proof, actual single-spin finite grids, all screen and selected replay controls](https://github.com/jjoshua2/open-problems/tree/c7106da24055df633192327378553a1b497ca441/research/certified-heg3d-ball-mixture-polarized), archive `c7106da24055df633192327378553a1b497ca441`. Thirteen of 17 existing fully spin-polarized SC/Gamma bounds at N=7,19,27 improved; four misses retained. Uses the same exact finite Ewald compact-smearing decomposition, radial CAR witness at stretch 6/5, mode normalization using actual one-spin sector, and signed Fourier coefficient. Root exact audit matched every finite instance, norm guard, rational total and prior; independently replayed all 13 exact outward floors identically. Original compact solid-ball mixture and finite transfer credited separately from detochenko #350635 source theorem/witness. Maximum gains at rs=1: 0.023665, 0.025591 and 0.026282 Ha/e. No new distinct rows or official accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_1 | 212147/200000 | 1485029/200000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_7_P_7_0_2 | 8309/100000 | 58163/100000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_7_P_7_0_20 | -767/20000 | -5369/20000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_7_P_7_0_50 | -53/3125 | -371/3125 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_1 | 973331/1000000 | 18493289/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_2 | 30513/500000 | 579747/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_10 | -67311/1000000 | -1278909/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_20 | -4853/125000 | -92207/125000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_1 | 244133/250000 | 6591591/250000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_2 | 31517/500000 | 850959/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_10 | -33571/500000 | -906417/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_30 | -13523/500000 | -365121/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_50 | -16973/1000000 | -458271/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+
+## HEG3D-BALLMIX-RESCUE — all three original equal-spin misses recovered
+
+[Exact proof, tighter strict CAR mode norms, initial negative controls and independent replay](https://github.com/jjoshua2/open-problems/tree/b56d64e6665fcbe815dcfaebf1830fdb41af9e76/research/certified-heg3d-ball-mixture-misses), archive `b56d64e6665fcbe815dcfaebf1830fdb41af9e76`. Three separate rational witness refinements recover N14 rs=3, N54 rs=3 and N246 rs=1. Norms are still strictly below 1 with exact Fraction audit; all three exact outward floors independently reproduced and source geometry verified. Gains 177, 233, 398 microHa/e respectively. Now **55/55 equal-spin SC/Gamma** existing QMBL gas rows tightened relative to prior registry; combined with 13/17 polarized baseline, 68/72. Original positive compact charge mixture and finite Ewald transfer; underlying detochenko #350635 multimode theorem credited. No new distinct finite rows or official accepted lower-bound category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_3 | -59583/500000 | -417081/250000 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_3 | -31267/250000 | -844209/125000 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_1 | 31797/62500 | 3911031/31250 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
+
+## HEG3D-BALLMIX-POLAR-REST — three more polarized rows via orbital-support stretch
+
+[Exact new witnesses, all stretch controls and independent replay](https://github.com/jjoshua2/open-problems/tree/99674e7a29bd0b4c54def08cb5473735145192b9/research/certified-heg3d-ball-mixture-polarized-stretch), archive `99674e7a29bd0b4c54def08cb5473735145192b9`. Changing the auxiliary radial witness support from stretch 6/5 to 11/10 or 23/20 (not changing the Hamiltonian) yields three further tighter finite polarized floors, exact norm checks for each grid and all three root-replayed. N7 rs=5 remains a no-win after nine additional bounded lower stretches; [negative-control archive](https://github.com/jjoshua2/open-problems/tree/b2fec7d7df96eef1e6bddb8441d8fbcb9e622219/research/certified-heg3d-ball-mixture-polarized-n7-negative) preserves exact inputs and screen, best candidate −0.090298 below prior Gaussian −0.089340, which remains active. **Final original compact-smearing sweep 71/72** SC periodic Gamma HEG3D rows tightened: 55/55 equal-spin and 16/17 fully polarized. No additional distinct rows, new accepted upper records or official lower category. Underlying CAR theorem/witness credited to detochenko #350635, compact charge-mixture and finite transfer original.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_10 | -65549/1000000 | -458843/1000000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_5 | -47481/500000 | -902139/500000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_5 | -94749/1000000 | -2558223/1000000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
+
+## SOS-SQ — sums of squares in momentum space for 41 square J1–J2 cells (added 2026-12-24 by Claude, thread "Prove lower bounds for our records")
+
+Tightens 41 existing rows; no new instances. The gaps to the best known energies shrink from 2.8–10.3% to 0.6–4.4%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/dd28422409df0eef45f7903e6e571b18f8d91c57/research/proved-bounds/squares), commit `dd28422409df0eef45f7903e6e571b18f8d91c57`. Older rows stay valid.
+
+- **SOS:** one certificate per cell and coupling. Gram matrices of translated spin operators (up to four spins) and the ground-state condition <O' [H, O]> ≥ 0 are positive for the symmetrised ground state; a positive combination of them plus <[H, A]> = 0 adds up to H minus the floor. The proof text is in the folder's README.
+- **SOS-line:** straight line between two SOS floors of the same cell; valid because E0 is concave in J2.
+- **Replay:** `python3 squares/replay.py` (all, about an hour on one core) or `python3 squares/replay.py square10_1-2`. Needs numpy, scipy and g++; 1 to 6 GB.
+- **Kind of proof:** double precision with every rounding error bounded (about 1e-9 per site), not exact arithmetic. Values are rounded down.
+- **Checks:** all certificates were replayed from an exported copy. A separate agent tried to break the method: an independently written program reproduced the identity at 4×4, 6×6 and 8×8, and the floors stayed below exact energies in 8 cases (`trials/breaker/REPORT.md`).
+- **Prior art:** the relaxation follows arXiv:2604.01555 (solver values without certificates, 10×10; all eight of its couplings are improved here) and the plain-square certificate of mrcoven94 ([LTS #277352](https://github.com/lefttosolve2/open-math-agents/pull/277352)). No code was taken from either.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_64_P_0.1 | -0.63680818 S·S | -163.02289408 (Pauli) | SOS `square8_1-10` | ready |
+| J1J2/square_64_P_0.2 | -0.59880251 S·S | -153.29344256 (Pauli) | SOS `square8_1-5` | ready |
+| J1J2/square_64_P_0.3 | -0.56361681 S·S | -144.28590336 (Pauli) | SOS `square8_3-10` | ready |
+| J1J2/square_64_P_0.4 | -0.53266304 S·S | -136.36173824 (Pauli) | SOS `square8_2-5` | ready |
+| J1J2/square_64_P_0.45 | -0.51955144 S·S | -133.00516864 (Pauli) | SOS `square8_9-20` | ready |
+| J1J2/square_64_P_0.48 | -0.51275869 S·S | -131.26622464 (Pauli) | SOS `square8_12-25` | ready |
+| J1J2/square_64_P_0.5 | -0.50884047 S·S | -130.26316032 (Pauli) | SOS `square8_1-2` | ready |
+| J1J2/square_64_P_0.52 | -0.5052585 S·S | -129.346176 (Pauli) | SOS `square8_13-25` | ready |
+| J1J2/square_64_P_0.55 | -0.50123513 S·S | -128.31619328 (Pauli) | SOS `square8_11-20` | ready |
+| J1J2/square_64_P_0.65 | -0.51219746 S·S | -131.12254976 (Pauli) | SOS `square8_13-20` | ready |
+| J1J2/square_64_P_0.7 | -0.53427563 S·S | -136.77456128 (Pauli) | SOS `square8_7-10` | ready |
+| J1J2/square_64_P_0.8 | -0.5899371 S·S | -151.0238976 (Pauli) | SOS `square8_4-5` | ready |
+| J1J2/square_64_P_0.9 | -0.65127141 S·S | -166.72548096 (Pauli) | SOS `square8_9-10` | ready |
+| J1J2/square_64_P_1 | -0.71509667 S·S | -183.06474752 (Pauli) | SOS `square8_1-1` | ready |
+| J1J2/square_100_P_0.1 | -0.6358624 S·S | -254.34496 (Pauli) | SOS `square10_1-10` | ready |
+| J1J2/square_100_P_0.2 | -0.59802711 S·S | -239.210844 (Pauli) | SOS `square10_1-5` | ready |
+| J1J2/square_100_P_0.3 | -0.5635233 S·S | -225.40932 (Pauli) | SOS `square10_3-10` | ready |
+| J1J2/square_100_P_0.4 | -0.53223553 S·S | -212.894212 (Pauli) | SOS `square10_2-5` | ready |
+| J1J2/square_100_P_0.44 | -0.5214771 S·S | -208.59084 (Pauli) | SOS `square10_11-25` | ready |
+| J1J2/square_100_P_0.45 | -0.51900776 S·S | -207.603104 (Pauli) | SOS `square10_9-20` | ready |
+| J1J2/square_100_P_0.46 | -0.51662123 S·S | -206.648492 (Pauli) | SOS `square10_23-50` | ready |
+| J1J2/square_100_P_0.48 | -0.51216263 S·S | -204.865052 (Pauli) | SOS `square10_12-25` | ready |
+| J1J2/square_100_P_0.5 | -0.5082016 S·S | -203.28064 (Pauli) | SOS `square10_1-2` | ready |
+| J1J2/square_100_P_0.55 | -0.50043598 S·S | -200.174392 (Pauli) | SOS `square10_11-20` | ready |
+| J1J2/square_100_P_0.6 | -0.49871562 S·S | -199.486248 (Pauli) | SOS `square10_3-5` | ready |
+| J1J2/square_100_P_0.65 | -0.51018052 S·S | -204.072208 (Pauli) | SOS `square10_13-20` | ready |
+| J1J2/square_100_P_0.7 | -0.53230434 S·S | -212.921736 (Pauli) | SOS `square10_7-10` | ready |
+| J1J2/square_100_P_0.8 | -0.58744463 S·S | -234.977852 (Pauli) | SOS `square10_4-5` | ready |
+| J1J2/square_100_P_0.9 | -0.64824948 S·S | -259.299792 (Pauli) | SOS `square10_9-10` | ready |
+| J1J2/square_100_P_1 | -0.71157021 S·S | -284.628084 (Pauli) | SOS `square10_1-1` | ready |
+| J1J2/square_100_P_1.2 | -0.84202849 S·S | -336.811396 (Pauli) | SOS `square10_6-5` | ready |
+| J1J2/square_100_P_1.5 | -1.04200221 S·S | -416.800884 (Pauli) | SOS `square10_3-2` | ready |
+| J1J2/square_144_P_0.44 | -0.52177593 S·S | -300.54293568 (Pauli) | SOS `square12_11-25` | ready |
+| J1J2/square_144_P_0.45 | -0.51947564 S·S | -299.21796864 (Pauli) | SOS-line, J2 11/25 and 1/2 | ready |
+| J1J2/square_144_P_0.46 | -0.51717535 S·S | -297.8930016 (Pauli) | SOS-line, J2 11/25 and 1/2 | ready |
+| J1J2/square_144_P_0.48 | -0.51257477 S·S | -295.24306752 (Pauli) | SOS-line, J2 11/25 and 1/2 | ready |
+| J1J2/square_144_P_0.5 | -0.50797419 S·S | -292.59313344 (Pauli) | SOS `square12_1-2` | ready |
+| J1J2/square_144_P_0.52 | -0.50478815 S·S | -290.7579744 (Pauli) | SOS-line, J2 1/2 and 11/20 | ready |
+| J1J2/square_144_P_0.55 | -0.50000907 S·S | -288.00522432 (Pauli) | SOS `square12_11-20` | ready |
+| J1J2/square_144_P_0.6 | -0.4980599 S·S | -286.8825024 (Pauli) | SOS `square12_3-5` | ready |
+| J1J2/square_196_P_0.5 | -0.50885913 S·S | -398.94555792 (Pauli) | SOS `square14_1-2` | ready |
+
+## HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers
+
+[Exact witnesses, proof generator, source, integer PH mapping controls and independent root replays](https://github.com/jjoshua2/open-problems/tree/aac5d10661094d1b5a96f489ffe62b73dea0ee41/research/certified-hubbard-pqg-ext36-half), archive `aac5d10661094d1b5a96f489ffe62b73dea0ee41`. Original extension of credited detochenko #346726 PQG/local-moment framework with ext36 axial operators and full particle-hole symmetry constraints valid for bipartite half-filled torus. Direct independent exact rational certificates U/t=2,4,6 at 32+32 particles: −1.179705, −0.890960, −0.695931 per site; all raw rational outputs independently reproduced byte-for-byte. Prior strongest floors −1.327604, −1.073100, −0.818596. Four additional exact lower transfers to U=−2/−4 via selective down-spin PH and SU(2) spectral inclusion from half-filled spin-balanced repulsive sector; the energy shift is −|U| N_up/64, not an asserted equality of ground states. Verified 6,272 integer Fock columns on P/PA bipartite cells and all 572 full-PH constraints on explicit mixtures; independent exact row/metadata/shift/total audits passed, actual target boundaries P. Numerical proposals only warm-transferred; no dependence on optimizer convergence. These seven tighten existing instances without adding distinct cases or official acceptance. Relative closure to listed AFQMC centers ~90%, 86%, 77% for U=2,4,6; AFQMC centers are comparators, not rigorous lower endpoints.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_25_-4 | -122673/50000 | -490692/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_28_-2 | -410941/200000 | -410941/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_28_-4 | -8253/3125 | -528192/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_32_-4 | -36137/12500 | -578192/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_32_2 | -235941/200000 | -235941/3125 | HUB-EXT36-HALF | ready; direct exact witness |
+| Hubbard/square_64_P_32_4 | -11137/12500 | -178192/3125 | HUB-EXT36-HALF | ready; direct exact witness |
+| Hubbard/square_64_P_32_6 | -695931/1000000 | -695931/15625 | HUB-EXT36-HALF | ready; direct exact witness |
+
+## HEG2D-COMPACT — original projected compact charge-mixture proof in the physical plane
+
+[Finite 2D proof, kernel moments and exact rational Hankel interval checker, witnesses, all matched controls and independent replays](https://github.com/jjoshua2/open-problems/tree/6b545c8acf8534715aef20e976ab7b3829a7fe43/research/certified-heg2d-compact-projected-ball), archive `6b545c8acf8534715aef20e976ab7b3829a7fe43`. Four existing equal-spin square periodic Gamma N18 benchmarks improved over historical strongest certified floors **and** best matched Gaussian screen by 0.016059,0.002024,0.001598,0.001123 Ha/e at rs=.1,.5,1,2. Correct 2D projected 1/r Fourier coefficient nonnegative by 3D projection, exact compact background π E[D] not the 3D second moment; exact rational pair moments and outward 700-decimal Hankel series, finite Ewald self/background and nonnegative image potential. Independent checks of reference moment formula, direct rational sums, actual finite reciprocal geometry/CAR norm and selected identical root endpoints all passed. Retained old dimension-specific 2D 73-mode radial witness; transferring newer 3D radial witness NO-WIN on all four (negative controls frozen). Underlying detochenko #350635 CAR credited; original compact kernel and correct planar transfer. No new distinct instance, accepted lower category, upper record or phase claim. Further sizes tested separately.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 1187223/31250 | 10685007/15625 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+| HEG2D/square_18_P_9_9_0.5 | 25767/200000 | 231903/100000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+| HEG2D/square_18_P_9_9_1 | -18027/40000 | -162243/20000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+| HEG2D/square_18_P_9_9_2 | -370773/1000000 | -3336957/500000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+
+## HUB-EXT36-SMALL — direct 4×4 U2 and 6×6 U6/U8 half-filled lower bounds
+
+[Exact proof, source, pinned geometry, all numerical initialization controls and independent root replays](https://github.com/jjoshua2/open-problems/tree/762ee178f89d346715adefb1d3cc3b98b98ddd74/research/certified-hubbard-pqg-ext36-small), archive `762ee178f89d346715adefb1d3cc3b98b98ddd74`. All three fixed half-filled periodic nearest-neighbor Hubbard entries strictly improve: 4×4 U=2 lower −1.133848 vs −1.188838 (gain .054990), 6×6 U=6 −.691217 vs −.693513 (gain .002296), 6×6 U=8 −.559494 vs −.562124 (gain .002630). Ext36 axial operator structure and true full PH constraints applied directly at each finite geometry, exact rational phases and dyadic Gram/residual certificates. All raw rational outputs independently root-replayed identically; exact official metadata, finite totals and prior comparisons verified. Existing AFQMC (stochastic exact label) comparator centers not rigorous ground-energy lower. No deterministic ED result asserted; previously archived PA exact reference cannot transfer to P. Underlying detochenko #346726 PQG/CAR framework credited. No new distinct rows or official lower acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_8_2 | -141731/125000 | -283462/15625 | HUB-EXT36-SMALL | ready; direct exact witness |
+| Hubbard/square_36_P_18_8 | -279747/500000 | -2517723/125000 | HUB-EXT36-SMALL | ready; direct exact witness |
+| Hubbard/square_36_P_18_6 | -691217/1000000 | -6220953/250000 | HUB-EXT36-SMALL | ready; direct exact witness |
+
+
+## BOSE-33 — weighted nine-site Bose–Hubbard 3×3 patch, seven tighter bounds
+
+[Exact weighted patch proof, independent Python integer checker, regenerated JS proof and frozen witnesses](https://github.com/jjoshua2/open-problems/tree/690977f8a958d8665dde4f8facb67e5cdba273c8/research/certified-bose-hubbard-3x3), archive `690977f8a958d8665dde4f8facb67e5cdba273c8`. Original 3×3 enlargement of BOSE-24. Every local nearest-neighbor bond weighted 1/6 and onsite coefficient U degree/48; translated patches exactly cover physical tori, chemical shifts cancel at fixed unit filling. All 2,948,990 integer occupation rows independently checked, four analytic unbounded occupation tails from one-body row bound −17n/36 and sorted marginal onsite costs, all finite source/geometry cases. Four couplings U/t=16,16.8,17,20 improve seven existing floors by .038–.052 t/site; U/t=8.5 earlier 2×4 retained (no qualified new bound). No Fock occupation cutoff, new distinct rows, variational upper record or official lower-bound acceptance. Geometry and finite physics proved rather than importing a perturbative coefficient.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_100_P_b100_U16 | -17/20 | -85 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_64_P_b64_U16.8 | -401/500 | -6416/125 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_144_P_b144_U16.8 | -401/500 | -14436/125 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_256_P_b256_U16.8 | -401/500 | -25664/125 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_400_P_b400_U16.8 | -401/500 | -1604/5 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_64_P_b64_U17 | -79/100 | -1264/25 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_100_P_b100_U20 | -33/50 | -66 | BOSE-33 | ready; stronger 3×3 weighted patch |
+
+## HEG2D-COMPACT-LARGER — 22 further finite square equal-spin improvements
+
+[Full proof method, exact witnesses, shared grid experiment, matched Gaussian controls, 10 size/stretch independent Fraction geometry/norm audits and scalar replays](https://github.com/jjoshua2/open-problems/tree/0f8b39aafd3ac7a9590e636405c8976369fc6435/research/certified-heg2d-compact-larger-square), archive `0f8b39aafd3ac7a9590e636405c8976369fc6435`. All 22 actual periodic Gamma equal-spin square N26/42/58 rows exceed strongest stored prior *and* best Gaussian control in matched radial stretch/tight norm screen; 8/8 N26, 8/8 N42, 6/6 N58, total 26/26 including prior N18. Root independently replayed all 22 exact outward floors identically, official metadata and rational totals/control gains checked. The new shared reciprocal grid evaluator was checked against 24 N18 scalar exact outcomes with identical tight norms. At rs=50, all three strongest prior shell-only rows now improve, including N58 lower −0.021967 versus prior −0.02201134 Ha/e. Minimum gain over matched Gaussian screen 66 microHa/e. Properly projected original compact Coulomb kernel with old 2D-specific 73-mode CAR witness, attributed detochenko #350635 theorem. No new distinct rows or accepted lower category. Further square and triangular geometry work separate.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_26_P_13_13_0.1 | 8688933/200000 | 112956129/100000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_0.5 | 323327/1000000 | 4203251/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_1 | -413949/1000000 | -5381337/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_10 | -20407/200000 | -265291/100000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_20 | -13323/250000 | -173199/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_30 | -9023/250000 | -117299/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_5 | -188239/1000000 | -2447107/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_50 | -5487/250000 | -71331/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_0.1 | 19965409/500000 | 419273589/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_0.5 | 19901/100000 | 417921/50000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_1 | -55123/125000 | -1157583/62500 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_10 | -25587/250000 | -537327/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_20 | -53377/1000000 | -1120917/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_30 | -1807/50000 | -37947/25000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_5 | -94543/500000 | -1985403/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_50 | -21963/1000000 | -461223/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_1 | -428823/1000000 | -12435867/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_10 | -3203/31250 | -92887/15625 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_20 | -53417/1000000 | -1549093/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_30 | -36157/1000000 | -1048553/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_5 | -94867/500000 | -2751143/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_50 | -21967/1000000 | -637043/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+
+### Dec 24: exact 10×10 periodic Hubbard Fourier extension
+
+[Proof, source, exact witness and independent replay](https://github.com/jjoshua2/open-problems/tree/8418e7a17ceb59d2a73e43867af51289e4db85f1/research/certified-hubbard-pqg-L10). Exact radical phase enclosure for tenth roots of unity, with independent symbolic phase and prior L4 regression controls. Minimal global PQG/local moment variant, 800 CPU iterations, exact raw lower `-120449655034993790290083547216707/99035203142830421991929937920000`; root replay identical. Improves existing finite lower −1.38068 by 0.164449 t/site, closing 77.7% of its gap to listed stochastic AFQMC −1.16908. No new distinct instance or upper score.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_50_2 | -1216231/1000000 | -1216231/10000 | HUB-PQG-L10 | ready; exact radical certificate |
+
+### Dec 24: remaining equal-spin and first polarized square HEG2D certificates
+
+[Proof, code, independent exact replay and matched controls](https://github.com/jjoshua2/open-problems/tree/d60c058eb00cd5206f0fb32f0938577f8d3635a5/research/certified-heg2d-compact-square-more). All 19 actual finite rows strictly improve historical and matched Gaussian bounds (minimum matched Gaussian gain 43 µHa/e); 13 remaining equal-spin N74/90/114 and six fully polarized N21. Seven spin/size/stretch geometry and strict CAR norm audits, all 19 root exact scalar endpoints and totals reproduced. Correct one-spin normalization, projected compact planar kernel, credited CAR theorem. This completes 39/39 equal-spin square and 6/30 polarized square, 45/69 total. No new distinct instances or accepted lower-bound category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_114_P_57_57_1 | -54171/125000 | -3087747/62500 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_114_P_57_57_10 | -102463/1000000 | -5840391/500000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_114_P_57_57_20 | -13351/250000 | -761007/125000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_114_P_57_57_30 | -9037/250000 | -515109/125000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_114_P_57_57_5 | -189889/1000000 | -10823673/500000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_114_P_57_57_50 | -2197/100000 | -125229/50000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_21_P_21_0_10 | -96799/1000000 | -2032779/1000000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_21_P_21_0_20 | -51833/1000000 | -1088493/1000000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_21_P_21_0_30 | -8853/250000 | -185913/250000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_21_P_21_0_40 | -841/31250 | -17661/31250 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_21_P_21_0_5 | -42231/250000 | -886851/250000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_21_P_21_0_75 | -14627/1000000 | -307167/1000000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_74_P_37_37_1 | -54701/125000 | -2023937/62500 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_74_P_37_37_10 | -51251/500000 | -1896287/250000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_74_P_37_37_20 | -53409/1000000 | -1976133/500000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_74_P_37_37_30 | -9037/250000 | -334369/125000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_74_P_37_37_5 | -189849/1000000 | -7024413/500000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_74_P_37_37_50 | -10983/500000 | -406371/250000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+| HEG2D/square_90_P_45_45_30 | -36163/1000000 | -325467/100000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |

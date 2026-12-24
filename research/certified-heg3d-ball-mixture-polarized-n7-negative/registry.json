@@ -1,0 +1,67 @@
+{
+  "metadata_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "prior_registry_revisions": [
+    "lts_ueg_new_overlap/finite/registry.json",
+    "lts_ueg_n246/frozen/registry.json"
+  ],
+  "source_commit": "25323ffd66b9aefa717bfda79d675f2e8bcf51a5",
+  "attribution": "detochenko #350635 multimode theorem and radial witness, jjoshua2 #352629 positive ball-mixture finite transfer",
+  "count": 0,
+  "tested": 1,
+  "unit": "Hartree/electron",
+  "certificates": [],
+  "excluded": [
+    {
+      "prior_lower_rational": "-4467/50000",
+      "gain_over_prior_floor": -0.000958,
+      "id": "HEG3D/sc_7_P_7_0_5",
+      "N": 7,
+      "Nup": 7,
+      "Ndn": 0,
+      "stretch": "21/20",
+      "split": "8/5",
+      "rs": "5",
+      "b": "19/50",
+      "scales": [
+        "26315809/20000000",
+        "63780883/50000000",
+        "111007069/100000000"
+      ],
+      "lower_endpoint": -0.09029730724364306,
+      "lower_rational": "-45149/500000",
+      "kinetic_electrostatic_comparison_lower": -0.10882646938248264,
+      "kinetic_electrostatic_comparison_upper": -0.10882646938248211,
+      "improvement_lower": 0.018528469382482107,
+      "gain_over_prior_exact": "-479/500000",
+      "lower_total_Ha_rational": "-316043/500000",
+      "official_metadata_blob_sha": "7281610e9f0168998426801a48de50049e4de4f5",
+      "official_best_listed_VMC_Ha_per_e": -0.06642250000000001,
+      "finite_norm_and_tail": {
+        "N": 7,
+        "Nup": 7,
+        "Ndn": 0,
+        "stretch": "21/20",
+        "split": "8/5",
+        "diagnostics": true,
+        "row_norm_upper": 0.9999959968720623,
+        "mode_norm_uppers": [
+          0.9999959968720623,
+          0.9999959914909802,
+          0.9999959895673073
+        ],
+        "grid": 3911,
+        "orbits": 133,
+        "radius_shells": 82,
+        "scales": [
+          "26315809/20000000",
+          "63780883/50000000",
+          "111007069/100000000"
+        ],
+        "self_exact": "1821902410884160242435740714501638986138450530089548079205462473238793519748113933471511403050401341887527666881186390964358397708649125716555705530386041800289474357256674563970747/1909149756905474960600873239118363762653369401766929037562229604213898263117640432465052970701792340179771030162950179134256114917787051483725270407511066657423360000000000000000000",
+        "background_exact": "3015044569645209/23447265625000000",
+        "constant_lower": -1.0828887410888457,
+        "CH_upper": 0.0598544611987479
+      }
+    }
+  ]
+}

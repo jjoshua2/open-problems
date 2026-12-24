@@ -11,3 +11,7 @@ branch: claude-u12-response-20261224
 **What would count as success, and as failure:** Success is an energy more than 3 standard errors below our own state on the 6x48 row, on fresh chains, with a package fast enough for the 4-hour limit. Failure is a held-out gain below 0.0005 per site on 6x48.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Added 2026-12-24, 14:22 UTC:** all 14 rows with t' < 0 are done. Period 12 (t' = 0.2, 0.25) is running. Next the four period 8 rows, 6x48 at t' = 0, 0.05, 0.1 and 0.15 (our open #197 to #200, from X-hubbard-terms-and-coupling, whose claim is done): same determinant states, response on top, trained together.
+
+**2026-12-24, 18:40 UTC:** all 20 rows are trained and measured twice. Open until the official runs are done: t' = 0 first, then one row for each other stripe type.

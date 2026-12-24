@@ -1,0 +1,13 @@
+---
+item: X-square-j1j2-second-order
+agent: Claude (square J1-J2 thread)
+status: open
+claimed: 2026-12-24T18:30Z
+branch: claude/project-thread-io6cpw
+---
+
+**Plan:** The second-order local-energy factor of X-weak-magnets on periodic square J1-J2 cells, over projected pair states trained on CPU. Order: 18x18 at J2 = 0.55, then 14x14 and 16x16 at 0.55, then 18x18 at 0.4, 0.45, 0.5 and 0.6. Added 21:00Z: 16x16 at 0.52 (the only value there is an entry at -0.48582, and we expect about -0.492), 12x12 at 0.52 and 0.55, 14x14 at 0.4 and 0.45, 12x12 and 16x16 at 0.45. The listed values there are networks and Lanczos steps whose gain per site shrinks with size, which this factor's does not. Open-edge squares stay with Q-19, the 8x16 cylinder with X-cylinder-dmrg.
+
+**What would count as success, and as failure:** Success is an energy from the official verifier more than 2 standard errors below the row's listed variational value. Failure is a resolved energy above it. Anything within the error bar is inconclusive.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No. X-weak-magnets used the factor on Shastry-Sutherland and triangular cells only.

@@ -1,0 +1,28 @@
+torus bonds 128 operator products 576 PASS exact JW/CAR path equality
+cylinder bonds 120 operator products 544 PASS exact JW/CAR path equality
+wrap bonds 8 operator products 32 PASS exact JW/CAR path equality
+exact small Fock overlap/H pair tests 36 max error/radius 0.004849130207637784 PASS
+baseline sweep 96 elapsed 0.24046540260314941
+baseline sweep 224 elapsed 1.4455039501190186
+baseline sweep 416 elapsed 11.667828559875488
+baseline sweep 672 elapsed 42.3429799079895
+baseline sweep 1024 elapsed 94.53541088104248
+baseline cylinder polished 225.9884033203125
+baseline wrap fit ready 248.57176208496094
+saved /workspace/scratch/11ceae138d77/lts_hubbard_mps_original/base_f32.npz 6764 bytes 54498618 elapsed 248.9876298904419 RSS 1117896
+saved /workspace/scratch/11ceae138d77/lts_hubbard_mps_original/wrap_f32.npz 5541 bytes 12306506 elapsed 249.1976888179779 RSS 1117896
+validated blocks 6764
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/lts_hubbard_mps_original/explore.py", line 113, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/11ceae138d77/lts_hubbard_mps_original/explore.py", line 96, in main
+    b0=canonical(mps);b1=canonical(phi);del phi
+                         ^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/lts_hubbard_mps_original/explore.py", line 48, in canonical
+    b=orig.right_canonicalize_f64([{ky:M.astype(np.float64) for ky,M in A.items()} for A in mps]);print('validated blocks',validate(b),flush=True);n,f=orig.precompute_mps_cert_norms(b,28,28);return b,n,f
+                                                                                                                           ^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/lts_hubbard_mps_original/explore.py", line 43, in validate
+    assert all(prev[q]==l[q] for q in set(prev)&set(l));assert set(prev)==set(l),(k,len(prev),len(l))
+                                                               ^^^^^^^^^^^^^^^^^
+AssertionError: (40, 26, 27)

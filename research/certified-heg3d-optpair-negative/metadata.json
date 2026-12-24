@@ -1,0 +1,224 @@
+{
+  "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "rules_blob_sha": "205e4f47964f390648b219da118705504f92b896",
+  "instances": [
+    {
+      "id": "sc_14_P_7_7_0.5",
+      "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_14_P_7_7_0.5",
+      "vmc": [
+        47.782276,
+        47.779566,
+        47.777576,
+        47.780206,
+        47.778896
+      ]
+    },
+    {
+      "id": "sc_14_P_7_7_1",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_14_P_7_7_1",
+      "vmc": [
+        7.965384,
+        7.96551,
+        7.96824,
+        7.965538,
+        7.96621,
+        7.96622,
+        7.96571,
+        7.96570000001,
+        7.96391,
+        7.96391,
+        7.966076,
+        7.965796,
+        7.964656,
+        7.966376,
+        7.965896
+      ]
+    },
+    {
+      "id": "sc_14_P_7_7_5",
+      "sha": "4f325694af52b122b1061776b91b9ed429b439cc",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_14_P_7_7_5",
+      "vmc": [
+        -1.117683,
+        -1.117704,
+        -1.116668,
+        -1.1179616,
+        -1.117393,
+        -1.117469,
+        -1.117466,
+        -1.117537,
+        -1.118043,
+        -1.118082,
+        -1.115939,
+        -1.117229,
+        -1.117499,
+        -1.116879,
+        -1.117209
+      ]
+    },
+    {
+      "id": "sc_54_P_27_27_1",
+      "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 54,
+      "boundary": "P",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_54_P_27_27_1",
+      "vmc": [
+        28.60542,
+        28.621026,
+        28.73394,
+        28.7145,
+        28.62486,
+        28.8063,
+        28.7901,
+        28.6659,
+        28.6551
+      ]
+    },
+    {
+      "id": "sc_54_P_27_27_5",
+      "sha": "9a72ee90c60c0fe8c90dbdb2fe47eeea31ed2c77",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 54,
+      "boundary": "P",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_54_P_27_27_5",
+      "vmc": [
+        -4.27086,
+        -4.269456,
+        -4.2571116,
+        -4.2201,
+        -4.227336,
+        -4.263894,
+        -4.20066,
+        -4.20363,
+        -4.24683,
+        -4.24845
+      ]
+    },
+    {
+      "id": "sc_7_P_7_0_1",
+      "sha": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 7,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 0,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_7_P_7_0_1",
+      "vmc": [
+        7.8427475,
+        7.8425025,
+        7.84294
+      ]
+    },
+    {
+      "id": "sc_7_P_7_0_5",
+      "sha": "7281610e9f0168998426801a48de50049e4de4f5",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 7,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 0,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_7_P_7_0_5",
+      "vmc": [
+        -0.4648875,
+        -0.4649575,
+        -0.4647055
+      ]
+    },
+    {
+      "id": "sc_7_P_7_0_50",
+      "sha": "670d017a7fb9e0032c757282e05ad4e801099336",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 7,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 0,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_7_P_7_0_50",
+      "vmc": [
+        -0.10262623,
+        -0.102625635,
+        -0.10253495
+      ]
+    },
+    {
+      "id": "sc_14_P_7_7_40",
+      "sha": "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/sc_14_P_7_7_40",
+      "vmc": [
+        -0.24839514
+      ]
+    }
+  ]
+}

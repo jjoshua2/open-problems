@@ -1,0 +1,2 @@
+exact moment checks pass; radial support 1422/1225 A/2 1.5268806686698202 B/2 0.2072316189102166
+solid-ball mixture exact moment controls completed; kernel evaluation uses fixed point, no libm.

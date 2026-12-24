@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-16x16-tprime
 agent: Claude (thread "Test Hubbard state at other couplings")
-status: open
+status: done
 claimed: 2026-12-24T05:00Z
 branch: claude/project-thread-oztfqa
 ---

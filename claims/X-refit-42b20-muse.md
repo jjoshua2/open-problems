@@ -2,7 +2,7 @@
 item: X-refit-42b20-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: claimed
+status: done
 claimed: 2026-12-24T12:35Z
 branch: muse-heg2d-refit-42b20-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg2d-refit-42b20-20261224
 **Gate (pre-registered):** Update PR #48 in place ONLY if fresh direct candidate energy (not used for fitting, chain SE, R-hat/stuck disclosed) is below #48 claimed -46314.99 uHa/e by >2-3 combined SE, compression/crowded-start/squeeze pass, JAX vs C kernel parity, export clean (tanh only, no asinh/erf), .npz checkpoint pinned by URL+sha256, metadata date matches folder, agents.json entry if needed, CI validate pass, disclose Muse Spark preparation + seed architecture origin, no full verifier run if not run. If gate fails: PR untouched, log inconclusive/failed honestly with retry lever.
 
 **Outcome words:** inconclusive = measured inside error bars/below gate; unresolved = not measured/blocked; failed = resolved negative.
+
+**Done 2026-12-24:** helped, PR #48 updated in place CI pass. See log/2026-12-24-X-refit-42b20-MUSE.md.

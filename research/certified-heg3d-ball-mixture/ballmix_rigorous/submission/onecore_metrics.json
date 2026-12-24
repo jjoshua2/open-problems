@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "wall_s": 338.15116626099916,
+  "cpu_user_s": 327.254577,
+  "cpu_sys_s": 10.602007,
+  "max_rss_kib": 398260,
+  "cpu_affinity": 1,
+  "address_space_cap_bytes": 2147483648
+}

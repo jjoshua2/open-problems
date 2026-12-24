@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_j1j2_transfer/transfer.py", line 129, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_j1j2_transfer/transfer.py", line 105, in main
+    pinned();floors=verify_mag();assert floors=={F(1,5):F(-620065,10**6),F(2,5):F(-551301,10**6),F(1,2):F(-528931,10**6),F(3,5):F(-526311,10**6),F(7,10):F(-564178,10**6),F(4,5):F(-627654,10**6),F(1):F(-768701,10**6)}
+    ^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_j1j2_transfer/transfer.py", line 19, in pinned
+    raw=Path(row['path']).read_bytes();sha=hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest();assert sha==row['sha'],row['path']
+                                                                                                              ^^^^^^^^^^^^^^^
+AssertionError: mag/certificates/j1-5_4x4_r5.json

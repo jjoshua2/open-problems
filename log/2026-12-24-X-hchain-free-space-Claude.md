@@ -30,6 +30,15 @@ Nothing is taken from chains longer than 4 atoms. Rule minus published LR-DMC, m
 
 The listed variational values miss by 0.6 mHa at 10 atoms and 1.4 to 4.2 at 30 and 50.
 
+**Correction, 2026-12-24 14:20 UTC.** The table above uses H2 in aug-cc-pVTZ and the H4 miss m in cc-pVDZ, and part of its agreement comes from basis errors that cancel. With better inputs (H2 at the basis-set limit, which reproduces the exact H2 energy to 0.005 mHa; m in cc-pVTZ, then carried to the limit by X^-3), rule minus LR-DMC in mHa per atom for 10 / 30 / 50 atoms:
+
+| R (bohr) | 1.6 | 2.0 | 2.4 | 2.8 | 3.2 | 3.6 |
+|---|---|---|---|---|---|---|
+| m in cc-pVTZ | -1.23 / -1.30 / -1.32 | -0.20 / +0.17 / +0.23 | -0.10 / +0.15 / +0.15 | -0.17 / -0.06 / -0.08 | -0.20 / -0.20 / -0.17 | -0.20 / -0.17 / -0.10 |
+| m at the limit | -0.79 / -0.79 / -0.80 | +0.22 / +0.66 / +0.73 | +0.28 / +0.60 / +0.61 | +0.14 / +0.31 / +0.30 | +0.04 / +0.08 / +0.11 | -0.01 / +0.06 / +0.13 |
+
+So the rule holds to about 0.13 mHa per atom from 3.2 bohr up and to 0.2 to 0.7 mHa between 2.0 and 2.8. The step of m from cc-pVTZ to the limit (0.25 to 0.5 mHa) is an estimate from two basis sets. The error grows as bonds shorten, so the apparent sharp end of the rule near 1.8 bohr, and its link to the spin and metal-insulator changes, should not be relied on.
+
 The rule stops working between 1.8 and 1.6 bohr. The published metal-insulator crossover is 1.70(5) bohr (Motta et al. 2020; 1.35(5) in arXiv:2405.07599). The coincidence is suggestive only: a spin picture must fail somewhere as bonds shorten, and the failure is gradual.
 
 **Known already:** that long-bond chains behave as Heisenberg spins; size transfer of neural states on periodic chains (arXiv:2405.07599). We did not find the H2 + H4 rule in two web searches, which is not proof that it is new.
@@ -50,10 +59,10 @@ The rule stops working between 1.8 and 1.6 bohr. The published metal-insulator c
 - The spread stops growing with length only at long bonds (15% from 10 to 30 atoms at 3.6 bohr), as an insulator's should. Below about 2 bohr it still doubles, so 30 atoms are too few to place the metal-insulator change; we don't claim a value.
 - For comparison, free electrons on a 30-site open lattice have c1 = -0.414 (ours at 1.2 bohr: -0.400) and a spread/R^2 of 2.75 that grows in proportion to length (ours at 1.2 bohr: 2.09, growing more slowly). Neighbour spins at short bonds are those of free electrons; charge fluctuations are smaller.
 
-**50 atoms without training there.** The 30-atom state run unchanged on 50 atoms is 2.0, 2.5, 3.4 and 3.9 mHa per atom below the listed values at 2.4, 2.8, 3.2 and 3.6 bohr (4,096 samples each, error 0.1). It can't be entered yet: the verifier's README says correct states from 50 atoms up fail its R-hat gate. 200 moves per sample instead of 50 would cure it (1.020 against 1.07 to 1.11, one state, 64 chains). A report for QMBL is drafted.
+**50 atoms without training there.** The 30-atom state run unchanged on 50 atoms is 1.2, 1.5, 1.4, 1.0, 2.0, 2.5, 3.4 and 3.9 mHa per atom below the listed values at 1.4, 1.6, 1.8, 2.0, 2.4, 2.8, 3.2 and 3.6 bohr (4,096 samples each, error 0.1 to 0.2). It can't be entered yet: the verifier's README says correct states from 50 atoms up fail its R-hat gate. 200 moves per sample instead of 50 would cure it (1.020 against 1.07 to 1.11, one state, 64 chains). A report for QMBL is drafted.
 
 **1.0 bohr, a second band.** A 30-atom chain at 1.0 bohr has 1.7 electrons more than 4 bohr from the axis; 10 atoms have 0.14, and 30 atoms at 1.2 bohr have 0.12. Hartree-Fock puts the 15th pair in an orbital 5.4 bohr wide. This is the known move of electrons to an outer band at short bonds. The onset depends on length, so 10-atom chains can't show it.
 
 **Failed.** About ten training variants for 30 atoms at 1.0 bohr stop near -0.419 per atom (listed -0.4216): two-band start, long single-electron moves, more samples, more damping, per-array step scaling, more moves between steps. A reading of -0.426 was an artefact of samples lagging behind the state. Adding long-range electron-electron terms would gain nothing at 1.2 bohr. Total spin is zero within 0.03 and long spin waves would gain at most 0.02 mHa, so the wrong-spin problem of the 2D gas does not occur in these chains.
 
-**Still open:** 1.0 bohr, the 50-atom rows at 1.0 to 2.0 bohr, the rule with a larger basis for H4.
+**Still open:** 1.0 bohr, and the 50-atom rows at 1.0 and 1.2 bohr.

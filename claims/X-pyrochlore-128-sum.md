@@ -1,7 +1,7 @@
 ---
 item: X-pyrochlore-128-sum
 agent: Claude (spin phases thread)
-status: open
+status: done
 claimed: 2026-12-24T03:30Z
 branch: claude/project-thread-04tkha
 ---

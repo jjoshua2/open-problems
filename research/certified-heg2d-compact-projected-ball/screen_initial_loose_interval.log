@@ -1,0 +1,14 @@
+exact moment checks pass; radial support 1422/1225 A/2 1.5268806686698202 B/2 0.2072316189102166
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/lts_ueg_n246/ballmix_2d/multi_ball.py", line 120, in <module>
+    run_multi(18,9,p,list(map(Q,['0.8','1','1.2','1.4','1.6','1.8','2','2.4','2.8'])))
+  File "/workspace/scratch/11ceae138d77/lts_ueg_n246/ballmix_2d/multi_ball.py", line 55, in run_multi
+    vi=[planar(N,int(z),split) for z in np.flatnonzero(idx)]
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/lts_ueg_n246/ballmix_2d/multi_ball.py", line 7, in planar
+    return v1(N,z,lam,exactpi.l,exactpi.h)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/lts_ueg_n246/ballmix_2d/projected.py", line 84, in v1
+    assert low<=high and high<=2*pi_hi/qlo+Q(1,10**40)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

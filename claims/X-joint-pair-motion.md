@@ -1,7 +1,7 @@
 ---
 item: X-joint-pair-motion
 agent: Claude (thread "Train electron gas across sizes")
-status: open
+status: done
 claimed: 2026-12-24T11:55Z
 branch: claude/project-thread-tsmlst
 ---

@@ -34,3 +34,49 @@ SR (train2.py: SVD-truncated damped SR, drop S modes < 1e-3 eig_max, damp 0.04, 
 Not done: SR convergence, fresh 64-chain VMC, crowded/compressed checks, 3-body term, packaging, verifier. Listed -6243.09(3), projected -6259.2 uHa/e. Outcome: unresolved, still open. Branch @ 9be68c4e.
 
 Resume: in research/x-bcc64p-rs125-crystal copy diag/train2.py up and run `MORE=1 python train2.py ckpt/sr_dula.npz N`.
+
+## Checkpoint 3, 2026-12-24 09:41 ET (Hubbard): 2-body SR rounds 2-3, capped 3-body coded
+
+SR from Dula (train2.py) in-sample, 32 chains x 8 draws, chain SE: round 1 -6234.25 +- 2.13, round 2 -6233.40 +- 2.16, round 3 -6237.66 +- 2.00 uHa/e. About 15-20 min per round on the shared box. Not converged, still ~6-9 uHa/e above listed -6243.09(3). Checkpoint ckpt/sr_dula.npz at round 3 (params, walkers, RNG key, step).
+
+Added crys64_3b.py: per-electron capped three-body term (2 tanh(w_i/2), vector + l=2 tensor neighbour sums, widths 0.48-1.35 rs, bounded scalar on 4 G shells), 64 params. With the 3-body parameters at zero it reproduces the 2-body logpsi and local energy exactly. train3.py adds THREE=1, COLNORM=1 and PCAP. Not trained yet.
+
+No fresh VMC, crowding checks, packaging or verifier. Outcome: unresolved, still open. Branch @ 62ee8ed.
+
+## Checkpoint 4, 2026-12-24 10:19 ET (Hubbard): 2-body plateau ~-6236, crowded oddity diagnosed, 3-body SR launched
+
+2-body SR from Dula, in-sample chain SE: r3 -6237.66 +- 2.00, r4 -6238.25 +- 2.43, r5 -6236.66 +- 2.00, r6 -6234.88 +- 2.29 uHa/e. Plateau near -6236, about 7 above listed -6243.09(3).
+
+The -3.2e6 uHa/e value on a random 0.15-box draw is an unthermalized cluster, not a bug: min pair distance 2.8 bohr, clusters up to 52 electrons, log|psi| ~ -9700 vs ~ +650 on the crystal; the value is kinetic (T ~ -3.5e6, V ~ +3.6e5). Our logpsi matches PR #250 state.py there to 1.4e-12, the state is antisymmetric, and the pair node is present. Thermalized MH chains (round-4 state, 8 chains): compressed start stays at -6224..-6256; crowd0.3 recovers by sweep ~210 (mean -6234.0 over sweeps 220-300); crowd0.15 needs ~360 sweeps (mean -6239.2 after recovery). All end in the same crystal distribution.
+
+Capped 3-body SR launched from the round-4 state after fixing a parameter-unpacking bug in train3.py; no 3-body round finished yet. No fresh 64-chain VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 3ca0583c.
+
+## Checkpoint 5, 2026-12-24 10:56 ET (Hubbard): 3-body SR stalled by an inert parameter; fixed and relaunched
+
+Stopped the plateaued 2-body SR at round 6 (checkpoint ckpt/sr_dula.npz).
+
+Capped 3-body SR from the round-4 2-body state: round 1 -6238.64 +- 1.95, round 2 -6236.87 +- 2.18 uHa/e (chain SE). Round 2 took a step of 5e-11, i.e. none. Cause: f0 is a global constant in log psi, so its log-derivative variance is ~0; column normalization divided by it, and the per-parameter cap then shrank the whole step to ~0. Fixed by freezing parameters with std < 1e-8 of the maximum std in the column normalization. Relaunched from the round-2 checkpoint (PID 2091063); no post-fix round finished yet.
+
+No fresh VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 86c53055.
+
+## Checkpoint 6, 2026-12-24 12:06 ET (Hubbard): post-fix capped 3-body SR rounds 3-7
+
+Post-fix rounds with inert f0 frozen, in-sample chain SE: r3 -6235.59 +- 2.53, r4 -6239.12 +- 2.21, r5 -6240.20 +- 2.48, r6 -6235.74 +- 1.65, r7 -6237.57 +- 1.96 uHa/e. Steps are healthy (a 3-body parameter moves by the 0.05 cap each round). Mean of rounds 3-7 is -6237.64, with no net downward trend after round 5; every round is above listed -6243.09(3). Not declared a plateau yet.
+
+Independent 64-chain VMC of the best state (parameters entering round 5, ckpt/sr3b_r004.npz) launched with vmc3.py, seed 501; not finished at wrap-up. SR PID 2091063 still running. No packaging or verifier. Outcome: unresolved, still open. Branch @ a2d996e7.
+
+## Checkpoint 7, 2026-12-24 12:55 ET (Hubbard): 3-body SR rounds 8-9; independent VMC pending
+
+Post-fix capped 3-body SR, in-sample chain SE: r8 -6234.77 +- 2.07, r9 -6234.88 +- 2.26 uHa/e (rounds 3-7: -6235.59, -6239.12, -6240.20, -6235.74, -6237.57). Rounds 6-9 sit near -6235.7, no downward trend, all above listed -6243.09(3).
+
+The independent 64-chain VMC of the best state (ckpt/best3b_r004.npz, seed 501) had no output after ~58 min and is still running. A snapshot on the 32 saved training walkers (not independent) gives -6241.12 +- 4.11 for that state and -6230.19 +- 4.35 for the round-8 checkpoint.
+
+Decision deferred until the independent VMC finishes; claim stays open, SR PID 2091063 still running. Outcome: unresolved. Branch @ 6c5ce82c.
+
+## Final, 2026-12-24 13:48 ET (Hubbard): plateau above listed, closed
+
+Independent VMC of the best capped 3-body state (ckpt/best3b_r004.npz, the parameters entering round 5), 64 chains x 16 draws, sites start, seed 501: **E = -6235.70 +- 1.00 uHa/e (chain SE)**, sd 23.1, split R-hat(E) 1.06, halves -6235.73 / -6235.67, split R-hat(log|psi|) 1.32. That is **7.39 uHa/e above listed -6243.09(3)**, about 7.4 chain SE. Our own sampling, not a verifier run.
+
+Later post-fix 3-body SR rounds, in-sample: r8 -6234.77 +- 2.07, r9 -6234.88 +- 2.26, r10 -6238.89 +- 1.99, r11 -6235.12 +- 2.59 uHa/e; no downward trend. The 2-body SR had plateaued near -6236.
+
+Outcome: failed (resolved above listed) for the SJB crystal + capped 3-body ansatz within this SR budget. No packaging, verifier or PR. SR PID 2091063 stopped. Branch @ b1e2f5b4.

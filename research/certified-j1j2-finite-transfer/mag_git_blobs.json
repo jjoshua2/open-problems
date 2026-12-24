@@ -1,0 +1,49 @@
+{
+  "commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+  "files": [
+    {
+      "path": "mag/proof.py",
+      "sha": "e40a2043742467a4ec8ab6d4c219bbf78efc06f3"
+    },
+    {
+      "path": "mag/optimize.py",
+      "sha": "d6061a4635f87efe431ba7872cc29332731839ce"
+    },
+    {
+      "path": "mag/lattices.py",
+      "sha": "560fff9f6cfc6e2cfc147a5b23e75d14129a7e13"
+    },
+    {
+      "path": "mag/spins.cpp",
+      "sha": "65d9a6dc44d069b7d5b8527101da66e3d47b70cf"
+    },
+    {
+      "path": "mag/certificates/j1-5_4x4_r5.json",
+      "sha": "f3a2fe8904fcca18f5a57c8cd06f043c99dcc4c2"
+    },
+    {
+      "path": "mag/certificates/j2-5_4x4_r5.json",
+      "sha": "bf8c9ae78de66b0419167800ea743d99fe7d6e43"
+    },
+    {
+      "path": "mag/certificates/j1-2_4x4_r5.json",
+      "sha": "791e27ad383a14bf43cd1d4512265d04eb4b954d"
+    },
+    {
+      "path": "mag/certificates/j3-5_4x4_r5.json",
+      "sha": "7870c0f827b5070261033c1271cb4037b8191f14"
+    },
+    {
+      "path": "mag/certificates/j7-10_4x4_r5.json",
+      "sha": "fc13292954c238e753092caf1664ba565fbeaf25"
+    },
+    {
+      "path": "mag/certificates/j4-5_4x4_r5.json",
+      "sha": "ce069bde7485291d21239e270bf6b8c4db903989"
+    },
+    {
+      "path": "mag/certificates/j1_4x4_r5.json",
+      "sha": "4ca1d863cb6155c3b638d0fbaa402e9745668b32"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"U": "16", "count": 817190, "tail": -41040, "minimum": 365760}
+{"U": "84/5", "count": 817190, "tail": -7440, "minimum": 362304}
+{"U": "17", "count": 817190, "tail": 960, "minimum": 361440}
+{"U": "20", "count": 497420, "tail": 7600, "minimum": 365040}
+PASS: 2,948,990 exact rows, four analytic tails, all seven finite geometry and metadata checks

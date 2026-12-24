@@ -2,11 +2,11 @@
  "instance_id": "HEG2D/square_26_P_13_13_5",
  "state": "code/130/ck.npz",
  "sampler": "all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in",
- "energy_total": -3.8894485848974005,
- "sigma_total": 0.00036741467935921503,
- "energy_per_site": -0.1495941763422077,
- "sigma_per_site": 1.413133382150827e-05,
- "variance_total": 0.003957121705140661,
+ "energy_total": -3.8917903442665267,
+ "sigma_total": 0.0003159765555713507,
+ "energy_per_site": -0.14968424401025102,
+ "sigma_per_site": 1.215294444505195e-05,
+ "variance_total": 0.003216727250015333,
  "v_score": null,
  "einf": null,
  "dof": 26,
@@ -20,27 +20,27 @@
   {
    "name": "rhat",
    "status": "pass",
-   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0077"
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0093"
   },
   {
    "name": "ess",
    "status": "pass",
-   "detail": "ESS bulk 38730, tail 52463, IAT 1.60"
+   "detail": "ESS bulk 37141, tail 51255, IAT 1.63"
   },
   {
    "name": "sigma_agreement",
    "status": "pass",
-   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.18"
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.12"
   },
   {
    "name": "thermalisation",
    "status": "pass",
-   "detail": "Geweke z +1.23, halves z +1.62, MSER cut 0.0% (z +0.00)"
+   "detail": "Geweke z +0.60, halves z -0.24, MSER cut 0.0% (z +0.00)"
   },
   {
    "name": "tails",
    "status": "pass",
-   "detail": "Hill tail index 3.03 (sqrt-n 3.03, 0.1% 3.23)"
+   "detail": "Hill tail index 3.00 (sqrt-n 3.00, 0.1% 3.33)"
   },
   {
    "name": "acceptance",
@@ -54,32 +54,32 @@
   }
  ],
  "values": {
-  "e_rhat": 1.0021853580342959,
-  "e_rhat_bulk": 1.0021853580342959,
-  "e_rhat_folded": 1.0003636553264625,
-  "logabs_rhat": 1.007657704222347,
-  "logabs_rhat_bulk": 1.007657704222347,
-  "logabs_rhat_folded": 1.0026569396253497,
-  "ess_bulk": 38730.4447595586,
-  "ess_tail": 52463.01576552834,
-  "ess_raw": 40846.659708399784,
-  "iat": 1.6044396400551464,
-  "tau_netket": 0.3022198200275732,
-  "sigma": 0.00036741467935921503,
-  "sigma_iat": 0.0003112514835736022,
-  "sigma_blocking": 0.0003156733811832523,
-  "sigma_chain_means": 0.00036741467935921503,
-  "sigma_ratio_max_min": 1.1804431424415422,
+  "e_rhat": 1.0019592086843463,
+  "e_rhat_bulk": 1.0019592086843463,
+  "e_rhat_folded": 1.0001619307692375,
+  "logabs_rhat": 1.0092648330174747,
+  "logabs_rhat_bulk": 1.0092648330174747,
+  "logabs_rhat_folded": 1.0024162928502602,
+  "ess_bulk": 37140.594944851684,
+  "ess_tail": 51254.54296583489,
+  "ess_raw": 40293.774832147305,
+  "iat": 1.6264547134887413,
+  "tau_netket": 0.31322735674437063,
+  "sigma": 0.0003159765555713507,
+  "sigma_iat": 0.0002825453351613405,
+  "sigma_blocking": 0.0002847195563619753,
+  "sigma_chain_means": 0.0003159765555713507,
+  "sigma_ratio_max_min": 1.1183216151522024,
   "blocking_out_of_levels": false,
-  "geweke_z": 1.226582437763702,
-  "halves_z": 1.61584132647774,
+  "geweke_z": 0.6045080439427005,
+  "halves_z": -0.23577487660155982,
   "mser_cut_fraction": 0.0,
   "mser_cut_steps": 0,
   "mser_cut_z": 0.0,
-  "alpha": 3.026307707437514,
-  "alpha_sqrt_n": 3.026307707437514,
-  "alpha_0p1pct": 3.2269069832342794,
-  "trim_1e-4_shift_iid_sigma": -0.3310617632448122,
+  "alpha": 3.002009785580191,
+  "alpha_sqrt_n": 3.002009785580191,
+  "alpha_0p1pct": 3.3266164414321553,
+  "trim_1e-4_shift_iid_sigma": -0.013768199883427904,
   "acceptance_mean": 1.0,
   "acceptance_chain_min": 1.0,
   "acceptance_last_over_first": 1.0,
@@ -87,13 +87,13 @@
   "high_chain_fraction": 0.0,
   "high_chain_delta_logabs": 0.0,
   "mode_weight": 0.0,
-  "logabs_chain_median_spread": 1.0570814071307586
+  "logabs_chain_median_spread": 1.1135982354881504
  },
  "n_chains": 128,
  "n_steps": 512,
  "n_samples": 65536,
  "imag_max": 0.0,
- "wall_s": 136.29563768699973,
+ "wall_s": 248.16536518900102,
  "device": "TFRT_CPU_0",
  "netket": null,
  "jax": "0.8.3",
@@ -108,11 +108,11 @@
   "bound_type": "variational",
   "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
  },
- "margin_per_site": 0.00010785634220771962,
- "z_vs_record": 7.472039569488516,
+ "margin_per_site": 0.00019792401025103395,
+ "z_vs_record": 15.828408952879144,
  "beats_qmbl_bar": true,
  "beats_project_bar": true,
- "state_hash": "587129250a3a7ce5",
+ "state_hash": "2fa27a805ba7c075",
  "physics_gates": [
   {
    "name": "madelung",
@@ -122,40 +122,40 @@
   },
   {
    "name": "kinetic_paths",
-   "value": 5.932860825952346e-07,
+   "value": 2.3962377245448904e-06,
    "pass": true,
-   "mean_gap": 1.7151210562893482e-08,
-   "mean_limit": 3.77414679359215e-05,
-   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 5.93e-07); mean 0.98143580 vs 0.98143579, gap 1.72e-08 (limit 3.77e-05: 0.1 of the error bar 3.67e-04)"
+   "mean_gap": 3.026331552025141e-08,
+   "mean_limit": 3.2597655557135065e-05,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.40e-06); mean 0.95013701 vs 0.95013698, gap 3.03e-08 (limit 3.26e-05: 0.1 of the error bar 3.16e-04)"
   },
   {
    "name": "kinetic_estimators",
-   "value": 1.2208838292255166,
+   "value": 0.41351661506414306,
    "pass": true,
    "status": "pass",
-   "detail": "mean -1/2 (lap + grad^2) log psi 0.96649495 vs mean 1/2 |grad log psi|^2 0.97981455 (difference -1.33e-02 +- 1.09e-02)"
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.97325587 vs mean 1/2 |grad log psi|^2 0.97067157 (difference +2.58e-03 +- 6.25e-03)"
   },
   {
    "name": "continuity",
-   "value": 1.2579715047422724e-11,
+   "value": 1.2821521622186083e-11,
    "pass": true,
    "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
   },
   {
    "name": "gradient",
-   "value": 1.9203535307412747,
+   "value": 1.9540350441666812,
    "pass": true,
    "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 8.862 bohr, times 8.862 bohr (max 1000)"
   },
   {
    "name": "compression",
-   "value": 5.453211899021943,
+   "value": 6.734089040270884,
    "pass": true,
-   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.45 (electron 0 to 8 x 0.5)"
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.73 (electron 13 to 17 x 0.5)"
   },
   {
    "name": "repeat",
-   "value": 8.83569166577016e-15,
+   "value": 1.4210854715202004e-14,
    "pass": true,
    "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
   },
@@ -167,27 +167,33 @@
   },
   {
    "name": "twist",
-   "value": 7.105427357601002e-15,
+   "value": 8.881784197001252e-15,
    "pass": true,
    "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
   }
  ],
  "stop": "budget",
- "step_bohr": 0.5103603351253949,
+ "step_bohr": 0.5061511278688624,
  "local_energy": "verifier Ewald (kappa 0.0885173) + kinetic by fwdlap (forward Laplacian)",
  "variant": "first",
  "moves": "all",
  "budget_samples": 65536,
  "qualified": true,
- "__METRIC__": -0.1495941763422077,
+ "__METRIC__": -0.14968424401025102,
  "scorer": "qrec_verify.continuum v1.14.3",
+ "compression_kernel": {
+  "n": 86016,
+  "checked": 5376,
+  "max_diff": 1.6932233393163187e-11,
+  "sent_back": 0
+ },
  "kernel_check": {
   "samples": 32,
-  "max_rel_diff_kinetic": 1.6653345369377348e-15
+  "max_rel_diff_kinetic": 2.6645352591003757e-15
  },
  "evaluator": "verifier's evaluate(); C++ kernel for log|psi| in the moves and for the kinetic energy (jjoshua2/open-problems, research/fast-heg)",
  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
- "state_spec": "jax:code/130/qmbl-heg2d-classic-transfer/square_26_P_13_13_5/state.py:build",
+ "state_spec": "jax:code/130/research/heg2d-refit-26b5-muse/state.py:build",
  "state_framework": "jax",
  "isolation": {
   "load_params": false

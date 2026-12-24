@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 160 formulas, 111 pieces of code, 64 ideas.
+163 papers and other teams' entries, 164 formulas, 117 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -31,6 +31,7 @@ How to add an entry: [README.md](README.md).
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
 | [Averaged Gauss-Newton steps, and a test for missing terms](formulas/averaged-gauss-newton-steps.md) | ours | checked | HEG2D |  |
+| [bcc crystal state does not size-transfer 64 -> 216 verbatim](formulas/bcc-crystal-size-transfer.md) | ours | checked | HEG3D | X-bcc216-rs80-muse |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
 | [Translation-averaged spatial-block asinh gate](formulas/block-averaged-asinh-gate.md) | ours | derived | HEG2D, HEG3D | O-36, F-117, V-002, V-091 |
 | [Bond-orientational order with shared electrons removed](formulas/bond-order-without-shared-electrons.md) | ours | derived | HEG2D | F-028, F-026, F-018, E-013, E-014, E-020 … |
@@ -104,9 +105,11 @@ How to add an entry: [README.md](README.md).
 | [Linear method, and our joint step for orbitals and amplitude](formulas/linear-method-joint-step.md) | paper | checked | HEG2D, HEG3D | E-152, E-153, E-150, E-151, F-139 |
 | [Local energy and the two kinetic estimators (Laplacian and gradient)](formulas/local-energy-kinetic-estimators.md) | standard | checked | HEG2D, HEG3D, Hchain |  |
 | [Uniform exchange count and global spin recoloring for a localized singlet](formulas/localized-spin-recoloring.md) | ours | derived | HEG2D, HEG3D | Q-06 |
+| [Madelung audit and real-space cutoff scaling in the 2D Ewald sum](formulas/madelung-audit-square-cell-cutoff-scaling.md) | ours | derived | HEG2D | X-refit-42b50-muse |
 | [Energy of a wavefunction moved by a coordinate map, on draws from the original](formulas/mapped-state-energy-estimator.md) | standard | checked | HEG2D, HEG3D | E-163, F-038, F-062, F-063 |
 | [Empirical law for the motion-amplitude interaction energy](formulas/motion-amplitude-interaction-law.md) | ours | checked | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Backflow and pairing terms that move the nodes of the 14- and 26-electron states](formulas/moved-node-backflow-and-pairing.md) | ours | derived | HEG3D, HEG2D | V-098, V-097, V-099, V-080, V-105, F-106 … |
+| [Choosing the bond sizes of a matrix product state under a cost limit](formulas/mps-bond-sizes-under-a-cost-limit.md) | ours | checked | J1J2, tJ, Hubbard, Heisenberg, TFIsing |  |
 | [Energy of a matrix product state, and how it follows the discarded weight](formulas/mps-energy-and-truncation-error.md) | standard | checked | TFIsing, Impurity, Hubbard, tJ, J1J2 | E-137, E-141, E-143, E-144 |
 | [Nearest-neighbour backflow for a Hubbard determinant](formulas/nearest-neighbour-backflow-hubbard.md) | paper | unchecked | Hubbard | Q-10 |
 | [Four- and five-electron terms at pair cost](formulas/neighbor-star-contractions.md) | ours | derived | HEG2D, HEG3D | V-017, V-016, V-095, V-082, E-107, E-106 … |
@@ -126,6 +129,7 @@ How to add an entry: [README.md](README.md).
 | [Per-mode SNR constraint for a noisy quadratic step, with adaptive global blend](formulas/per-mode-snr-step-constraint.md) | ours | derived | HEG2D, HEG3D | O-45, E-150, E-151, E-152 |
 | [Smooth periodic pair vector, and the angular background of a uniform gas](formulas/periodic-angular-moments.md) | ours | derived | HEG2D | F-080, F-081, F-092, V-062, F-078 |
 | [Smooth periodic distance, its gradient, and the Gaussian field built on them](formulas/periodic-distance-and-gaussian-field.md) | ours | derived | HEG2D, HEG3D | V-101, V-100, V-019, V-084, V-085, E-029 … |
+| [Backflow beyond half the cell, from plane waves](formulas/plane-wave-backflow-3d.md) | ours | checked | HEG3D |  |
 | [Closed-form energy of the plane-wave determinant](formulas/plane-wave-hartree-fock-energy.md) | standard | checked | HEG2D, HEG3D | E-128 |
 | [Plane-wave Jastrow: one term, four normalizations in our codes](formulas/plane-wave-jastrow-conventions.md) | ours | checked | HEG2D, HEG3D | V-023, V-020, E-111, E-025, F-030, V-058 |
 | [Best single multiplier for a long-wave correction, and its shift with normalization](formulas/profile-scalar-projection.md) | ours | derived | HEG2D | V-060, F-073, E-067 |
@@ -208,9 +212,12 @@ How to add an entry: [README.md](README.md).
 | [Move the whole wavefunction along gradients of density waves](ideas/density-wave-backflow.md) | overtaken | HEG2D | V-034, V-035, V-036, V-037, V-038, V-040 … |
 | [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) | mixed | HEG2D, HEG3D | V-020, V-021, E-027, E-025, F-030, E-111 … |
 | [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) | works | TFIsing | E-137 |
+| [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) | works | tJ | X-tj-rectangular-4x8-6x8-dmrg |
 | [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) | works | Hubbard, J1J2, Heisenberg, TFIsing, Holstein | E-129, E-135, E-138, E-139, E-140, V-104 |
+| [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) | failed | tJ | X-tj-rectangular-4x8-6x8-dmrg |
 | [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) | works | Impurity | E-141, E-142, E-143, E-144, E-175, E-176 … |
 | [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) | works | TFIsing, J1J2, tJ, Hubbard, Heisenberg | E-137, X-exp-fermion-scaling |
+| [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) | mixed | tJ | X-tj-rectangular-4x8-6x8-dmrg |
 | [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) | works | HEG2D, HEG3D | V-067, V-068, V-069, E-112, F-130, E-094 |
 | [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) | works | HEG2D | E-159, E-161, F-142 |
 | [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) | mixed | HEG2D | E-030, E-033, E-042, V-032, V-033, F-035 … |
@@ -222,7 +229,7 @@ How to add an entry: [README.md](README.md).
 | [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) | mixed | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) | failed | HEG2D | V-003, V-005, V-006, V-008, V-009, V-010 … |
 | [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) | mixed | Hubbard, tJ | E-131, E-133, E-134 |
-| [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | works | TFIsing | Q-19 |
+| [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | mixed | TFIsing, J1J2, HEG2D | Q-19 |
 | [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) | mixed | HEG2D | V-062, F-078, F-080, F-081, F-092 |
 | [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) | mixed | HEG2D, HEG3D | E-118, V-018, F-027, V-084, V-085, E-026 … |
 | [More map steps with an amplitude that stays a square](ideas/longer-coordinate-flow.md) | mixed | HEG2D | E-072, E-073, E-074, E-075, E-076, E-077 … |
@@ -264,12 +271,12 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Reuse a fitted Jastrow at another density without refitting](ideas/density-transfer-of-fitted-states.md) (works on HEG2D; carried over: partly)
 - [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
 - [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
 - [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
@@ -284,7 +291,9 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) (mixed on HEG2D)
 - [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
+- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) (mixed on HEG2D, HEG3D; carried over: partly)
 - [More map steps with an amplitude that stays a square](ideas/longer-coordinate-flow.md) (mixed on HEG2D)
 - [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) (mixed on HEG2D, HEG3D)
@@ -304,6 +313,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) (overtaken on HEG2D)
 - [One number for the spin part of the pair Jastrow](ideas/spin-part-of-the-jastrow.md) (overtaken on HEG2D, HEG3D)
 - [Look for crystal order in the 26-electron square cell](ideas/crystal-in-the-26-electron-square.md) (failed on HEG2D)
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 - [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) (failed on HEG2D)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
 
@@ -316,7 +326,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
@@ -328,6 +337,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
+- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
 - [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) (mixed on HEG2D, HEG3D)
 - [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
@@ -339,6 +349,32 @@ Our inference unless marked. Each idea page says what would have to change.
 - [One number for the spin part of the pair Jastrow](ideas/spin-part-of-the-jastrow.md) (overtaken on HEG2D, HEG3D)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
 
+**To J1J2:**
+
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
+- [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
+- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
+- [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
+- [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
+- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
+- [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
+- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
+- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
+- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
+- [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
+- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
+- [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
+- [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
+- [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) (mixed on HEG2D)
+- [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
+- [Add only what the trial cannot already do](ideas/project-new-terms-against-old.md) (mixed on HEG2D; carried over: partly)
+- [Build a total-spin singlet on the nodes of a polarized state](ideas/spin-singlets-from-a-polarized-state.md) (mixed on HEG2D, HEG3D)
+- [Carry corrections to another size, density or dimension](ideas/transfer-between-sizes-densities-and-dimensions.md) (mixed on HEG2D, HEG3D)
+- [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) (overtaken on HEG2D)
+- [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) (failed on HEG2D)
+
 **To HEG3D:**
 
 - [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) (works on HEG2D, HEG3D; carried over: partly)
@@ -347,7 +383,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Add a Gaussian-hole term to the long waves of the outer amplitude](ideas/gaussian-long-wave-correction.md) (works on HEG2D)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Refit all linear amplitude terms of an old entry together with the 30-term block](ideas/refit-frozen-entries-with-the-gated-block.md) (works on HEG2D)
 - [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) (mixed on HEG2D)
@@ -365,37 +400,20 @@ Our inference unless marked. Each idea page says what would have to change.
 - [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) (overtaken on HEG2D)
 - [A simple law for how polarization moves the motion and amplitude costs](ideas/spin-polarization-response.md) (failed on HEG2D)
 
-**To J1J2:**
+**To Heisenberg:**
 
 - [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
-- [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
-- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
-- [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
-- [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
-- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
-- [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
-- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
-- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
-- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
-- [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
-- [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
-- [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) (mixed on HEG2D)
-- [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
-- [Add only what the trial cannot already do](ideas/project-new-terms-against-old.md) (mixed on HEG2D; carried over: partly)
-- [Build a total-spin singlet on the nodes of a polarized state](ideas/spin-singlets-from-a-polarized-state.md) (mixed on HEG2D, HEG3D)
-- [Carry corrections to another size, density or dimension](ideas/transfer-between-sizes-densities-and-dimensions.md) (mixed on HEG2D, HEG3D)
-- [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) (overtaken on HEG2D)
-- [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) (failed on HEG2D)
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
+- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
 
 **To HEG2D:**
 
 - [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
 - [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
@@ -427,16 +445,31 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) (works on TFIsing, J1J2, tJ, Hubbard, Heisenberg)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 
-**To Heisenberg:**
+**To J1-J2:**
 
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
-- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 
 **To TFIsing:**
 
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
+
+**To Transverse-field Ising:**
+
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+
+**To any exact-MPS verification-cost planning:**
+
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
+
+**To any open rectangular lattice DMRG:**
+
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+
+**To impurity:**
+
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 
 
 ## Code
@@ -453,7 +486,11 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Checkpointed SU(2) block2 DMRG runner and Clebsch-Gordan exporter for open tJ lattices](code/block2-su2-tj-dmrg-pipeline.md) | tensor network | Devin (jjoshua2 fleet), built on Q-19 Claude's J1J2 run/export pattern | none found (Q-19 pattern); our adaptation unrestricted | tJ |
 | [2D states with the 20-term periodic field and a true cap](code/bounded-field-states-2d.md) | wavefunction | ChatGPT Codex field on Grok Bot states | Apache-2.0 | HEG2D |
 | [Stochastic reconfiguration step with per-block limits solved jointly](code/bounded-sr-update.md) | optimizer | Codex (jjoshua2) | Apache-2.0 | HEG2D |
+| [Capped crowding + site-collective terms for pinned bcc crystal](code/capped-crowding-site-collective-crystal.md) | wavefunction | Muse (Muse Spark 1.3) |  | HEG3D |
 | [Capped extended state in JAX, with optional neural Jastrow, density triangles and path layers](code/capped-sjb-adapter-with-layers.md) | wavefunction | Grok Bot; cap and path layer by ChatGPT Codex | Apache-2.0 | HEG2D |
+| [C sampler/evaluator for the exact-forward capped three-body layer SJB at 74B/20, with Madelung self term](code/capped-three-body-layer-kernel-74b20-muse.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
+| [JAX HMC sampler/evaluator for the capped three-body SJB state at 21P/30, with entrant paired comparison](code/capped-three-body-sjb-jax-21p30.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
+| [C sampler/evaluator for the capped three-body SJB state at 21P/40](code/capped-three-body-sjb-kernel-21p40.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 21P/5](code/capped-three-body-sjb-kernel-21p5.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 57P/20](code/capped-three-body-sjb-kernel-57p20.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 57P/30](code/capped-three-body-sjb-kernel-57p30.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
@@ -477,6 +514,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Exact diagonalisation of Hubbard cells with the state as a matrix](code/ed-hubbard-matrix-lanczos.md) | analysis | Grok Bot | Apache-2.0 | Hubbard |
 | [Exact diagonalisation for spins: symmetric 6x6 J1-J2, and small Ising and Heisenberg cells](code/ed-spin-lanczos.md) | analysis | Grok Bot | Apache-2.0 | J1J2, Heisenberg, TFIsing |
 | [CPU trainer for the 49-parameter 2D state, with checkpoint transfer](code/extended-sjb-numba-trainer.md) | optimizer | Grok Bot, on the state by patunz and ChatGPT Codex | Apache-2.0 | HEG2D |
+| [Two state.py changes that make slow entries measurable](code/faster-checker-derivatives.md) | wavefunction | Claude, for HEG2D flow-layer states and for tJ PR #109 | Apache-2.0 | HEG2D, tJ |
 | [FermiNet: neural wave functions for electrons](code/ferminet.md) | wavefunction | Google DeepMind | Apache-2.0 | HEG3D, Atom, Molecule |
 | [Starting values for charge shells before neural training](code/finite-shell-start.md) | optimizer | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Positive one-probe estimate of the flow determinant and its slope](code/flow-volume-estimator.md) | kernel | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
@@ -496,6 +534,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [CPU sampler and trainer for a filter-Jastrow state of the 2D Ising model, with a compiled state for the verifier](code/ising-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | TFIsing |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |
 | [CPU trainer and state for repeated backflow in the 2D electron gas](code/iterated-backflow-trainer-2d.md) | wavefunction | Claude | Apache-2.0 | HEG2D |
+| [CPU trainer for a filter-Jastrow state with a learned phase on the open J1-J2 square lattice](code/j1j2-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | J1J2 |
 | [Sampler that visits nodes more often](code/kinetic-guide-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [LaQX: neural quantum states for lattice models](code/laqx.md) | wavefunction | ByteDance (Y. Gu and others) | MIT | Hubbard, J1J2 |
 | [Capped neural 26-electron state with 16 to 40 flow steps](code/long-flow-state-arc.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
@@ -559,6 +598,7 @@ Our inference unless marked. Each idea page says what would have to change.
 
 | Paper | Year | Models | Energies | Compares with ours | Opened |
 |---|---|---|---|---|---|
+| [Accurate neural quantum states for interacting lattice bosons](papers/denis-2025-lattice-bosons.md) | 2025 | Bose-Hubbard | variational | no, there is no Bose-Hubbard cell in the list | part |
 | [Correlation energy and spin polarization in the 2D electron gas](papers/attaccalite-2002.md) | 2002 | HEG2D | projected, extrapolated | no: same cells as ours but a model Coulomb potential instead of the Ewald sum | part |
 | [Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid](papers/azadi-2024.md) | 2024 | HEG2D | projected, extrapolated, variational | only the 90-electron square test (Gamma columns); everything else is twist averaged diffusion | part |
 | [Riemannian geometry and matrix geometric means](papers/bhatia-2005.md) | 2006 | HEG2D | none | no, it is a method paper with no electron-gas energies | not opened |
@@ -569,6 +609,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Phase diagram of the low-density two-dimensional homogeneous electron gas](papers/drummond-2009.md) | 2009 | HEG2D | projected, extrapolated | no: Table I holds diffusion energies extrapolated to infinite size | part |
 | [Quantum Monte Carlo study of the ground state of the two-dimensional Fermi fluid](papers/drummond-2009-fermi-fluid.md) | 2009 | HEG2D | variational, projected, extrapolated | yes for Table I and the three-body value in the text: same cell, Gamma, same Ewald constant (we reproduce its Hartree-Fock energy to nine digits) | part |
 | [One flavor mass reweighting in lattice QCD](papers/finkenrath-2013.md) | 2013 | HEG2D | none | no, it is a method paper with no electron-gas energies | part |
+| ["Fermi Sets: Universal and interpretable neural architectures for fermions"](papers/fu-2026-fermi-sets.md) | 2026 | HEG2D | none | no | part |
 | [Accurate self-attention wavefunctions at large scale](papers/gaggioli-2026.md) | 2026 | HEG2D | variational, projected | no overlap with our entries (triangular cells); usable for our own triangular research states | full |
 | [Pair-distribution functions of the two-dimensional electron gas](papers/gori-giorgi-2004.md) | 2004 | HEG2D | none | no: structure, not energies | part |
 | [Exploiting the hopping parameter expansion in the hybrid Monte Carlo simulation of lattice QCD with two degenerate flavours of Wilson fermions](papers/hasenbusch-2018.md) | 2018 | HEG2D | none | no, it is a method paper with no electron-gas energies | part |
@@ -580,69 +621,143 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Imaginary time density-density correlations for two-dimensional electron gases at high density](papers/motta-2015.md) | 2015 | HEG2D | projected, variational | same cells as PR 86 and hartree per electron, two columns are projected and the RPA column looks variational | part |
 | [A model for pairing in two-dimensional electron gases](papers/nagy-2009.md) | 2009 | HEG2D | none | no, it is a method paper with no electron-gas energies | abstract |
 | [Fast Ewald summation for electrostatic potentials with arbitrary periodicity](papers/shamshirgar-2021.md) | 2021 | HEG2D | none | no, it is a method paper with no electron-gas energies | part |
-| [Unified variational approach description of ground-state phases of the two-dimensional electron gas](papers/smith-2024.md) | 2024 | HEG2D | variational, projected | no for our square cells: the tabulated N 56 cell is rectangular; the N 58 square energies are not printed | part |
+| [Unified variational approach description of ground-state phases of the two-dimensional electron gas](papers/smith-2024.md) | 2024 | HEG2D | variational, projected | no for our square cells. The tabulated N 56 cell is rectangular, and the N 58 square energies are not printed | part |
 | [Wave function optimization in the variational Monte Carlo method](papers/sorella-2005.md) | 2005 | HEG2D | variational | no, it is a method paper with no electron-gas energies | part |
 | [Ground state of the two-dimensional electron gas](papers/tanatar-1989.md) | 1989 | HEG2D | variational, projected | yes for the variational rows (same cell, Ewald with own images, no size correction); the GFMC rows are projected and look too low | not opened |
 | [Optimization of quantum Monte Carlo wave functions by energy minimization](papers/toulouse-2007.md) | 2007 | HEG2D | variational | no, it is a method paper with no electron-gas energies | part |
 | [Optimum and efficient sampling for variational quantum Monte Carlo](papers/trail-2010.md) | 2010 | HEG2D | variational | no, it is a method paper with no electron-gas energies | part |
 | [Energy and variance optimization of many-body wave functions](papers/umrigar-2005.md) | 2005 | HEG2D | variational | no, it is a method paper with no electron-gas energies | part |
 | [m* of two-dimensional electron gas: a neural canonical transformation study](papers/xie-2023.md) | 2023 | HEG2D | variational | yes for one number: N 37 at rs 5, Gamma, Ewald, rydberg per electron | part |
+| [Expressivity of determinantal ansatzes for neural network wave functions](papers/zhan-2025.md) | 2025 | HEG2D, H3 | variational | no 3D cell | part |
 | [Accurate ground-state energies of Wigner crystals from a simple real-space approach](papers/alves-2021.md) | 2021 | HEG2D, HEG3D | extrapolated | partly, classical plus harmonic energy of an infinite crystal, not a bound for a finite cell | part |
+| [A Fixed Universal Determinant is Variationally Complete for Continuum Fermions](papers/carleo-2026-fixed-determinant.md) | 2026 | HEG2D, HEG3D | none | no | part |
 | [Finite-size errors in continuum quantum Monte Carlo calculations](papers/drummond-2008.md) | 2008 | HEG2D, HEG3D | extrapolated | no: about removing size errors, our entries keep them | part |
 | [The uniform electron gas](papers/loos-2016.md) | 2016 | HEG2D, HEG3D | extrapolated | no, a review of infinite-size results | part |
 | [Accepted Slater-Jastrow-backflow entries for the 2D and 3D electron gas (qmbl-heg2d)](papers/patunz-2026.md) | 2026 | HEG2D, HEG3D | variational | yes: official rows, measured twice by the leaderboard verifier | full |
-| [Scaling universal Fermi network toward ground states: a diffusion Monte Carlo assessment](papers/li-2026-funet.md) | 2026 | HEG2D, QDot2D | variational, projected | no overlap with our entries (16 electrons, hexagonal cell) | part |
+| ["Scaling universal Fermi network toward ground states: a diffusion Monte Carlo assessment"](papers/li-2026-funet.md) | 2026 | HEG2D, QDot2D | variational, projected | yes for HEG2D/triangular_16_P_16_0_30, whose listed value comes from this table | part |
 | [Low-density phase diagram of the three-dimensional electron gas](papers/azadi-2022.md) | 2022 | HEG3D | variational, projected, extrapolated | yes for the finite-cell variational rows of the supplement (Gamma, Ewald, hartree); the main text tables are twist averaged or extrapolated | part |
 | [A Collective Description of Electron Interactions: III. Coulomb Interactions in a Degenerate Electron Gas](papers/bohm-1953.md) | 1953 | HEG3D | none | no, it is a method paper with no electron-gas energies | abstract |
 | [Anharmonic contribution to the energy of a dilute electron gas: interpolation for the correlation energy](papers/carr-1961.md) | 1961 | HEG3D | none | no: infinite crystal, but a useful sanity check for low-density crystal entries | abstract |
 | [Discovering quantum phase transitions with fermionic neural networks](papers/cassella-2023.md) | 2023 | HEG3D | variational, projected | same conventions; no density in common with our 14-electron entries, and no 27-electron entry of ours | part |
+| [Single-particle energy renormalization limits coupled-cluster theory for metals](papers/chen-2026-ccsd.md) | 2026 | HEG3D | extrapolated | no, bulk limit | part |
 | [Radial distribution function in a diffusion Monte Carlo simulation of a fermion fluid between the ideal gas and the jellium model](papers/fantoni-2013.md) | 2013 | HEG3D | projected | partly: same cell and Ewald energy, but diffusion with Slater-Jastrow nodes | part |
 | [Inhomogeneous random-phase approximation and many-electron trial wave functions](papers/gaudoin-2001.md) | 2001 | HEG3D | variational | no, one 3D density with an RPA Jastrow and no backflow, used as a test of the trial form | part |
+| [Static response of the strongly coupled electron gas from diffusion Monte Carlo](papers/gunes-2026.md) | 2026 | HEG3D | none | no energies | part |
 | [Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas](papers/gurtubay-2010.md) | 2010 | HEG3D | projected, variational, extrapolated | only the column marked Ewald (Slater-Jastrow diffusion); the variational columns use another interaction | part |
 | [Effects of backflow correlation in the three-dimensional electron gas: quantum Monte Carlo study](papers/kwon-1998.md) | 1998 | HEG3D | variational, projected, extrapolated | yes for the variational rows at finite N; the N = infinity rows are extrapolated | part |
+| ["An auxiliary-field quantum Monte Carlo perspective on the ground state of the dense uniform electron gas: an investigation with Hartree-Fock trial wavefunctions"](papers/lee-2019.md) | 2019 | HEG3D | projected | as reference only; finite basis, not variational | part |
 | [Enhancing neural-network variational Monte Carlo through basis transformation](papers/liu-2026.md) | 2026 | HEG3D | variational | same 14-electron cell as six of our entries, but no density in common | part |
+| ["Combining the transcorrelated method with full configuration interaction quantum Monte Carlo: application to the homogeneous electron gas"](papers/luo-2018.md) | 2018 | HEG3D | extrapolated | as reference only | part |
+| [High-density correlation energy of the electron gas](papers/marques-2026.md) | 2026 | HEG3D | none | no, bulk limit | part |
 | [Computation of the high temperature Coulomb density matrix in periodic boundary conditions](papers/militzer-2009.md) | 2009 | HEG3D | none | no, it is a method paper with no electron-gas energies | part |
 | [Message-passing neural quantum states for the homogeneous electron gas](papers/pescia-2024.md) | 2024 | HEG3D | variational, projected | yes in convention (hartree per electron, Ewald); 14 electrons at rs 20, 50 and 100 bracket our entries | part |
+| [Wigner crystallization of the three-dimensional electron gas from neural quantum states](papers/pescia-2026.md) | 2026 | HEG3D | variational | yes, for the cells in the table below (zero twist, Ewald energy) | part |
 | [A diffusion Monte Carlo algorithm with very small time-step errors](papers/umrigar-1993.md) | 1993 | HEG3D | projected | no, it is a method paper with no electron-gas energies | abstract |
 | [Jastrow correlation factor for periodic systems](papers/whitehead-2016.md) | 2016 | HEG3D | variational, projected | no: quality is given as a share of the correlation energy at a density we do not enter | part |
 | [Neural network ansatz for periodic wave functions and the homogeneous electron gas](papers/wilson-2023.md) | 2023 | HEG3D | variational, projected | yes in convention after halving; 14 electrons at rs 20, 50 and 100, none at our densities | part |
+| [Size extensive auxiliary-field quantum Monte Carlo with perturbative coupled cluster trial wavefunction](papers/zhang-2026-pt2ccsd.md) | 2026 | HEG3D and molecules | projected | as reference only | part |
 | [Inhomogeneous backflow transformations in quantum Monte Carlo](papers/lopez-rios-2006.md) | 2006 | HEG3D, atoms, molecules, solids | variational, projected | yes in convention (hartree per electron, finite cell), but we have no 54-electron simple cubic entry | part |
 | [Theory of finite size effects for electronic quantum Monte Carlo calculations of liquids and solids](papers/holzmann-2016.md) | 2016 | HEG3D, hydrogen, hydrogen-helium | extrapolated | no: size corrections toward infinity | part |
 | [Backflow correlations for the electron gas and metallic hydrogen](papers/holzmann-2003.md) | 2003 | HEG3D, metallic hydrogen | variational, projected | partly: rydberg per electron, a cell we have not entered | part |
 | [Finite-size error in many-body simulations with long-range interactions](papers/chiesa-2006.md) | 2006 | HEG3D, silicon | extrapolated | no: size corrections toward infinity | part |
+| [Probing quantum critical phase from neural network wavefunction](papers/chen-2024.md) | 2024 | Hchain | variational | partly: free space and hartree per atom, but the only printed energy is for 16 atoms, which is not a listed size | full |
+| [Transferable Neural Wavefunctions for Solids](papers/gerard-2024.md) | 2024 | Hchain | variational | no: periodic with twist averaging, while the listed free-space chains are open | full |
+| [Spin-adapted neural-network backflow for symmetry-preserving simulations of strongly correlated electrons](papers/li-2026-spin.md) | 2026 | Hchain | variational | partly: the 50-atom chain is a listed cell, but it is compared only with DMRG | full |
+| [Interpolative Separable Density-Fitting for Transcorrelated Hamiltonians](papers/liao-2026.md) | 2026 | Hchain | extrapolated | no: transcorrelated coupled cluster is not variational, and the finite-chain numbers are in a supplement we did not open | part |
 | [Towards the solution of the many-electron problem in real materials: equation of state of the hydrogen chain with state-of-the-art many-body methods](papers/motta-2017.md) | 2017 | Hchain | variational, projected, extrapolated, exact | yes: total energies in hartree with nuclear repulsion, same bond lengths and basis | part |
-| [Ab initio solution of the many-electron Schrödinger equation with deep neural networks](papers/pfau-2020.md) | 2020 | Hchain | variational | yes, hartree per atom with nuclear repulsion, as the leaderboard lists it | not opened |
+| [Ground-state properties of the hydrogen chain: dimerization, insulator-to-metal transition, and magnetic phases](papers/motta-2020.md) | 2020 | Hchain | projected | no: this paper is about phases, and the finite-chain energies are in the 2017 benchmark | part |
+| [Ab initio solution of the many-electron Schrödinger equation with deep neural networks](papers/pfau-2020.md) | 2020 | Hchain | variational | yes, all-electron, open, free space, nuclear repulsion included; but the 1.0 to 3.6 bohr energies are only in a figure | part |
+| [Accurate Ab-initio Neural-network Solutions to Large-Scale Electronic Structure Problems](papers/scherbela-2025-fire.md) | 2025 | Hchain | variational | partly: same open 10-atom chain in free space, but only in a figure (S1) | full |
+| [Hartree-Fock Density-Matrix Renormalization Group for Very Long Chains](papers/white-2026.md) | 2026 | Hchain | variational | no: the basis is not one of the listed ones | full |
+| [Hybrid tensor network and neural network quantum states for quantum chemistry](papers/wu-2025.md) | 2025 | Hchain | variational | partly: the 50-atom chain is a listed cell, but only errors against DMRG are given | full |
+| [Pinwheel valence-bond-crystal ground state of the spin-1/2 Heisenberg antiferromagnet on the shuriken lattice](papers/astrakhantsev-2021-shuriken.md) | 2021 | Heisenberg | variational, extrapolated | yes at 96, 216 and 384 sites; energies at 216 and 384 appear only in a figure | part |
+| [Closely competing valence bond crystal orders in the ground state of the spin-1/2 antiferromagnetic Heisenberg model on the pyrochlore lattice: a large scale unrestricted variational study](papers/cheng-li-2025.md) | 2025 | Heisenberg | variational, extrapolated | yes at 256 sites (4x4x4 primitive cells); the other sizes are not listed | part |
 | [Vanishing spin gap in a competing spin-liquid phase in the kagome Heisenberg antiferromagnet](papers/iqbal-2014.md) | 2014 | Heisenberg | variational, extrapolated | yes for the S = 0 rows, per site with S.S operators | part |
+| [Comment on "Spin-1/2 Kagome Heisenberg Antiferromagnet: Machine Learning Discovery of the Spinon Pair-Density-Wave Ground State"](papers/kamal-2026.md) | 2026 | Heisenberg | variational | yes at 108 sites, after dividing the total energy by 108 | full |
+| [Z2 spin liquid ground state of the spin-1/2 Kagome antiferromagnetic Heisenberg model](papers/li-2018-kagome-z2.md) | 2018 | Heisenberg | variational | yes; the 972-site listed value has this kind of state behind it, as quoted in arXiv 2611.05174 | part |
+| [Gapless Nature of Spin Liquid in the S = 1/2 Kagome Heisenberg Antiferromagnet with Neural-Network Quantum States](papers/raikos-2026.md) | 2026 | Heisenberg | variational, extrapolated | yes: S.S operators, energy per site, periodic; these are the listed kagome values | part |
+| [Abundance of Hard-Hexagon Crystals in the Quantum Pyrochlore Antiferromagnet](papers/schafer-2023-hexagon.md) | 2023 | Heisenberg | variational | no: infinite lattice | part |
+| [Hexagonal Ground States of Spin-1/2 XXZ Pyrochlore Antiferromagnets: Implications for Cerium-based Dipolar-Octupolar Pyrochlores](papers/schafer-2026-xxz.md) | 2026 | Heisenberg | variational | no: other couplings (XX point) and a 384-site cell that is not listed | part |
+| [Evidence for a Dirac Spin Liquid in the Kagome Heisenberg Antiferromagnet from High-Precision Neural-Network Quantum States](papers/sun-2026.md) | 2026 | Heisenberg | variational | yes: S.S operators, per site, periodic | part |
+| [Ground state of the S=1/2 pyrochlore Heisenberg antiferromagnet: A quantum spin liquid emergent from dimensional reduction](papers/pohle-2023.md) | 2023 | Heisenberg, J1J2 | variational, extrapolated | yes: S.S operators, per site, same cubic cells; it is the source of the listed 128-, 432- and 1024-site values | part |
+| [Approaching the Thermodynamic Limit with Neural-Network Quantum States](papers/viteritti-2026-thermodynamic-limit.md) | 2026 | Heisenberg, J1J2 | variational, extrapolated | yes, the four triangular values are the listed ones | part |
+| [Scalable Ground-State Certification of Quantum Spin Systems via Structured Noncommutative Polynomial Optimization](papers/wang-2026-sdp-lower-bounds.md) | 2026 | Heisenberg, J1J2 | none | yes, per site in units of J1 | part |
 | [Holstein polaron](papers/bonca-1999.md) | 1999 | Holstein | variational, exact | yes: total energy with t=1 and no zero-point term; the infinite-chain value equals the 32-site one to 11 digits at w=1, g=1 | part |
 | [Structure and dynamics of electron-phonon coupled systems using neural quantum states](papers/mahajan-2025.md) | 2025 | Holstein | variational | yes: same Hamiltonian without zero-point energy, total energies, t=1 | part |
-| [Extreme competition between stripes and superconductivity in the hole-doped Hubbard model](papers/chen-stripes-superconductivity-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Basis-free neural-network geminal and Jastrow factors for variational Monte Carlo](papers/kessler-2026.md) | 2026 | Hsheet, H2, H4 | variational | yes for the square of side 2.4 bohr | full |
+| [Neural Network-Augmented Pfaffian Wave-functions for Scalable Simulations of Interacting Fermions](papers/chen-hidden-pfaffian-2025.md) | 2025 | Hubbard | variational | yes, 4x8, 4x12 and 4x16 are listed | part |
+| [Extreme competition between stripes and superconductivity in the hole-doped Hubbard model](papers/chen-stripes-superconductivity-2026.md) | 2026 | Hubbard | variational | yes, the periodic cells match listed rows | part |
 | [Scalable Simulation of Strongly Correlated Fermions with Neural Gaussian Tensor Networks](papers/chi-neural-gaussian-peps-2026.md) | 2026 | Hubbard | variational | yes, except the extrapolated -0.7622(7) | part |
-| [Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions](papers/gu-ace-scale-2026.md) | 2026 | Hubbard | variational | yes, except the rows marked GFMC, which are projected | part |
+| [Neuralized Fermionic Tensor Networks for Quantum Many-Body Systems](papers/du-2025.md) | 2025 | Hubbard | variational | no, open boundaries and relative errors only | part |
+| [Solving the Hubbard model with Neural Quantum States](papers/gu-2025.md) | 2025 | Hubbard | variational | partly (check lattice size, doping, t' and boundary conditions against QMBL Hubbard instances) | part |
 | [Neural Network Backflow with Low-Rank Multi-Determinant Updates](papers/huang-low-rank-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Variational Monte Carlo study of stripes as a function of doping in the t-t' Hubbard model](papers/lechiara-marino-tocchio-2024.md) | 2024 | Hubbard | variational | no for our cells: t' is not zero | part |
+| [Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions](papers/levy-2024.md) | 2024 | Hubbard | variational | yes, it holds two listed values | part |
 | [Investigating the Fermi-Hubbard model by the tensor-backflow method](papers/liang-tensor-backflow-2025.md) | 2025 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Accurate simulation of the Hubbard model with finite fermionic projected entangled pair states](papers/liu-2025.md) | 2025 | Hubbard | variational, extrapolated | yes for the two 4x4 cells we solved exactly; its lattices are open, ours at 8x48 is periodic | part |
 | [Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution](papers/liu-zhang-propagator-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Enhancing Neural Network Backflow](papers/loehr-2025.md) | 2025 | Hubbard | variational | yes, both cells are listed | full |
+| [Toward the thermodynamic limit with twist-conditioned neural network backflow](papers/loehr-2026-twist.md) | 2026 | Hubbard | variational | yes, the periodic cells and couplings match listed rows | full |
 | [Backflow Transformations via Neural Networks for Quantum Many-Body Wave-Functions](papers/luo-clark-2019.md) | 2019 | Hubbard | variational | partly. Same cells as leaderboard rows, but the boundary was not confirmed in the text we read | part |
 | [Stripes in the extended t-t' Hubbard model: a variational Monte Carlo analysis](papers/marino-becca-tocchio-2022.md) | 2022 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Superconductivity in the t-t' Hubbard Model from Symmetry-Preserving Neural-Network Quantum States](papers/rende-2026.md) | 2026 | Hubbard | variational | yes, it holds the listed values at 12x12 and 20x20 | part |
+| [Fermionic Wave Functions from Neural-Network Constrained Hidden States](papers/robledo-moreno-2022.md) | 2022 | Hubbard | variational | partly (check lattice size, boundary conditions, filling and U against QMBL Hubbard rows) | part |
 | [Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states](papers/roth-hidden-pfaffian-2025.md) | 2025 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Multi-reference variational states resolve stripe selection and local d-wave pairing in the Hubbard model](papers/shang-2026.md) | 2026 | Hubbard | variational | yes, it holds two listed values, but their errors are large | part |
+| [Comparing Symmetrized Determinant Neural Quantum States for the Hubbard Model](papers/sharma-2026.md) | 2026 | Hubbard | variational | yes for the 8x8 torus; the 4x8 cylinder matches if the leaderboard's PO row has the same open side | full |
+| ["Differentiable Variational Projector Quantum Monte Carlo: Accurate Simulation of the Hubbard Model"](papers/shi-2026.md) | 2026 | Hubbard | variational | partly: the cells match, but some energies are only figure labels | part |
+| [Beyond Variational Bias: Resolving Intertwined Orders in the Hubbard Model](papers/viteritti-2026.md) | 2026 | Hubbard | variational | partly (exact lattice sizes and boundary conditions should be checked per row when benchmarking) | part |
 | [Stripes and spin-density waves in the doped two-dimensional Hubbard model: Ground state phase diagram](papers/xu-2022.md) | 2022 | Hubbard | projected | partly: same cell and Hamiltonian as our 8x48 entry, but constrained-path energies are not upper bounds | part |
 | [Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions](papers/zhou-hierarchical-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Variational benchmarks for quantum many-body problems (VarBench)](papers/wu-2024.md) | 2024 | Hubbard, J1J2, Heisenberg, Impurity, TFIsing, tV | variational, projected, exact | yes for the impurity cells; the leaderboard took over these instances and their conventions | part |
+| [Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions](papers/gu-ace-scale-2026.md) | 2026 | Hubbard, tJ | variational, projected | Hubbard yes, except the rows marked GFMC, which are projected; t-J no | part |
 | [Fork tensor-product states: efficient multiorbital real-time DMFT solver](papers/bauernfeind-2017.md) | 2017 | Impurity | none | no: it lists no ground-state energy of an impurity instance | part |
+| [Vision Transformer Neural Quantum States for Impurity Models](papers/cao-2024-impurity-transformer.md) | 2024 | Impurity | variational | no, a different bath and geometry from the listed impurity cells | part |
 | [Variational wave functions for frustrated magnetic models](papers/becca-2009.md) | 2009 | J1J2 | variational, exact | yes: S.S per site on the same 6x6 cell | part |
+| [Disentangling Tensor Network States with Deep Neural Networks](papers/fan-2026-cnn-mps.md) | 2026 | J1J2 | variational | yes: S.S per site, J1 = 1, periodic | part |
+| [Intrinsic dimension of quantum sampling data from nearest-neighbor Hamming distances](papers/golubev-2026-vit-rows.md) | 2026 | J1J2 | variational, exact | yes: S.S per site, J1 = 1, periodic | part |
 | [Direct evidence for a gapless Z2 spin liquid by frustrating Neel antiferromagnetism](papers/hu-2013.md) | 2013 | J1J2 | variational, extrapolated, exact | yes for the same L and J2: per site in units of J1 with S.S operators | part |
 | [GCNN with Marshall-sign prefactor on periodic J1-J2 squares (accepted entries)](papers/patunz-2026-j1j2.md) | 2026 | J1J2 | variational | yes: S.S per site, J1=1, periodic, zero total Sz | full |
+| [A simple linear algebra identity to optimize Large-Scale Neural Network Quantum States, with the published 10x10 network](papers/rende-2024-vit-weights.md) | 2024 | J1J2 | variational | yes: S.S per site, J1 = 1, periodic | part |
+| [Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems](papers/viteritti-2026-neural-rvb.md) | 2026 | J1J2 | variational | yes: S.S per site, J1 = 1, periodic, 10x10 | full |
 | [Tensor-product state approach to spin-1/2 square J1-J2 antiferromagnetic Heisenberg model: evidence for deconfined quantum criticality](papers/wang-2016.md) | 2016 | J1J2 | extrapolated | partly: same cells and units, but extrapolated and so not bounds | part |
+| [Empowering deep neural quantum states through efficient optimization (MinSR)](papers/chen-2024-minsr.md) | 2024 | J1J2, Heisenberg | variational, extrapolated | yes for the energies per site; the gaps are extrapolated | part |
+| [High-accuracy variational Monte Carlo for frustrated magnets with deep neural networks](papers/roth-2023-gcnn.md) | 2023 | J1J2, Heisenberg | variational | yes: these are the listed values at 108 sites and at 144 sites with J2 = 0.125 | part |
+| [Generalized Lanczos method for systematic optimization of neural-network quantum states](papers/wang-2025-nqs-lanczos.md) | 2025 | J1J2, Heisenberg | variational | yes for 10x10 at J2 = 0.5 and 0.55, per site in units of J1 | part |
+| [Removing nodal and support-mismatch pathologies in Variational Monte Carlo via blurred sampling](papers/wan-2026-blurred.md) | 2026 | J1J2, Heisenberg, HEG2D | none | no: a sampling method | part |
+| ["Leg-Tied Tensor Network States: Entanglement Beyond Virtual Bonds"](papers/hu-gu-letta-2026.md) | 2026 | J1J2, TFIsing | variational | no: energies are only plotted and no t-J or listed cell is treated | part |
+| [Foundation neural-networks quantum states as a unified Ansatz for multiple hamiltonians, with published J1-J2 networks](papers/rende-2025-foundation-weights.md) | 2025 | J1J2, TFIsing | variational | partly: right cells and units, but no energy per site is given for them | part |
+| [Looking elsewhere: improving variational Monte Carlo gradients by importance sampling](papers/misery-2025-importance-sampling.md) | 2025 | J1J2, TFIsing, molecules | variational | no, 6x6 J1-J2 is not a listed cell and the errors are shown in figures | part |
+| [Evidence for a Z2 Dirac spin liquid in the generalized Shastry-Sutherland model](papers/maity-2025-shastry-partons.md) | 2025 | ShastrySutherland | variational, extrapolated | yes: S.S per site in units of the dimer coupling, periodic | part |
+| [Transformer Wave Function for two dimensional frustrated magnets: emergence of a Spin-Liquid Phase in the Shastry-Sutherland Model](papers/viteritti-2025-shastry.md) | 2025 | ShastrySutherland | variational, extrapolated, exact | yes: S.S per site in units of the dimer coupling, periodic | part |
+| [Design principles of deep translationally-symmetric neural quantum states for frustrated magnets](papers/nutakki-2025-convnext.md) | 2025 | ShastrySutherland, J1J2 | variational | yes: the 10x10 Shastry-Sutherland value is the listed one | part |
 | [Two-dimensional hyperbolic RNN neural quantum state](papers/dao-2026.md) | 2026 | TFIsing | variational | yes: Eq. (17) uses Pauli matrices, J=1, open boundaries; energies are totals | part |
+| [Momentum Stability and Adaptive Control in Stochastic Reconfiguration](papers/wang-2026-momentum.md) | 2026 | TFIsing | variational | no: no hydrogen chain or sheet | part |
+| [Functional neural wavefunction optimization](papers/armegioiu-2025-functional.md) | 2025 | TFIsing, Heisenberg | variational | no, no electron gas | part |
 | [Sparse-QITE: discovering compact generators for quantum imaginary-time evolution via regularization methods](papers/gomez-lurbe-2026.md) | 2026 | TFIsing, Heisenberg | variational, exact | yes after a factor 2 for the h=2 instance, see below | part |
 | [Algorithms for finite projected entangled pair states](papers/lubasch-2014.md) | 2014 | TFIsing, Heisenberg | variational | yes: Pauli matrices, J=1, open boundaries, energy per site | part |
+| [Rayleigh-Gauss-Newton optimization with enhanced sampling for variational Monte Carlo](papers/webber-2022-rgn.md) | 2022 | TFIsing, Heisenberg | variational | no, no electron gas | full |
 | [Matrix product states with backflow correlations](papers/lami-2022.md) | 2022 | TFIsing, J1J2 | variational | yes for Ising 11x11: Pauli matrices, open boundaries, per site | part |
+| [Fine-tuning neural network quantum states](papers/rende-2024-fine-tuning.md) | 2024 | TFIsing, J1J2 | variational | no, chains and 6x6 only | part |
+| [Stochastic Reconfiguration as Statistical Filtering for Overparameterized Neural Quantum States](papers/hur-2026-sr-filter.md) | 2026 | TFIsing, J1J2, Heisenberg | variational | yes for 8x8 at J2 = 0.5, after dividing by four (Pauli units) | part |
 | [Rank-normalization, folding, and localization: an improved R-hat for assessing convergence of MCMC](papers/vehtari-2021.md) | 2021 | all | none | no, it defines the convergence tests the verifier uses | part |
+| [A Kaczmarz-inspired approach to accelerate the optimization of neural network wavefunctions (SPRING)](papers/goldshlager-2024-spring.md) | 2024 | atoms and molecules | variational | no, molecules | part |
 | [Many-body wavefunctions for normal liquid 3He](papers/holzmann-2006.md) | 2006 | helium-3 | variational, projected | no: helium, not electrons | part |
 | [Iterative backflow renormalization procedure for many-body ground-state wave functions of strongly interacting normal Fermi liquids](papers/taddei-2015.md) | 2015 | helium-3 | variational, projected, exact | no: helium | part |
 | [Nonlinear network description for many-body quantum systems in continuous space](papers/ruggeri-2018.md) | 2018 | helium-4, helium-3 | variational, projected | no: helium | part |
-| [Stable diagonal stripes in the t-J model at 1/8 doping from fPEPS calculations](papers/dong-2020.md) | 2020 | tJ | variational | yes, per site in units of t | part |
+| [Neural Wave Functions for High-Pressure Atomic Hydrogen](papers/linteau-2025.md) | 2025 | hydrogen in three dimensions | variational | no: three-dimensional periodic hydrogen is not a listed cell | full |
+| [Variance reduction for forces and pressure in variational Monte Carlo](papers/linteau-2026-variance-reduction.md) | 2026 | hydrogen, electronic structure | variational | no, forces and pressure of hydrogen | part |
+| [Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters](papers/towler-2026.md) | 2026 | none (atoms Be to Ne, LiH, Li2, Be2) | projected | no, no electron gas | part |
+| [Second-order optimisation strategies for neural network quantum states](papers/drissi-2024-decision.md) | 2024 | other | variational | no, a different model | part |
+| [Neural Network Discovery of Paired Wigner Crystals in Artificial Graphene](papers/smith-2026-paired-crystal.md) | 2026 | other | variational, projected | no, an external potential is present | part |
+| [Minimal loop currents in doped Mott insulators](papers/cui-loop-currents-2026.md) | 2026 | tJ | variational | yes for tJ/square_64_O_h1_J0.333333, after dividing by 3 (the paper sets J=1 and t=3) | part |
+| [Stable diagonal stripes in the t-J model at 1/8 doping from fPEPS calculations](papers/dong-2020.md) | 2020 | tJ | variational, extrapolated | yes, per site in units of t | part |
+| [Absence of static stripes in the two-dimensional t-J model by an accurate and systematic quantum Monte Carlo approach](papers/hu-becca-sorella-2012.md) | 2012 | tJ | variational, projected, extrapolated | no: same Hamiltonian, but energies are only plotted and no listed cell is among them | part |
+| [Ground state phase diagram of the t-t'-J model](papers/jiang-ttj-2021.md) | 2021 | tJ | none | no: no table of energies, and longer cylinders than ours | part |
+| [Simulating the two-dimensional t-J model at finite doping with neural quantum states](papers/lange-2025.md) | 2025 | tJ | variational | no: J is 1/3 and energies are only plotted; the one shared cell (open 8x8, 1 hole) has no printed number | part |
 | [Finite compressibility in the low-doping region of the two-dimensional t-J model](papers/lugas-2006.md) | 2006 | tJ | variational, projected, exact | partly: same Hamiltonian, none of its clusters is one of our cells | part |
+| [Density matrix renormalization group and the two-dimensional t-J model](papers/mcculloch-2001.md) | 2001 | tJ | variational, extrapolated | yes for tJ/rectangular-6x16_96_PO_h8_J0.35 (same size, boundaries, holes, J and -n n/4 term; the paper gives totals) | full |
 | [Generalized Lanczos algorithm for variational quantum Monte Carlo](papers/sorella-2001.md) | 2001 | tJ | variational, projected, extrapolated, exact | partly: same Hamiltonian, but none of its clusters is one of our cells | part |
 | [Superconductivity in the two-dimensional t-J model](papers/sorella-2002.md) | 2002 | tJ | variational, projected, extrapolated | yes, same Hamiltonian, cluster and units (per site, t=1) | part |
+| [Particle-hole asymmetry and a fluctuating pair-density-wave state in a lightly doped Mott insulator on the square lattice](papers/wang-pdw-peps-2026.md) | 2026 | tJ | variational, extrapolated | yes for tJ/square_64_O_h8_J0.4 (open 8x8, 8 holes, J=0.4, t'=0, with the -n n/4 term; the paper gives totals in units of t) | part |
+| [Uniform-Charge-Density d-Wave Superconductivity in the Pure t-J Model at 1/8 Doping on an Infinite Cylinder](papers/yu-zhu-vumps-2026.md) | 2026 | tJ | none | no: infinite length, and the paper prints no ground-state energy, only energy changes with a twist | part |

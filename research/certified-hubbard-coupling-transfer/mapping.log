@@ -1,0 +1,9 @@
+4 4 P 1 1 exact columns 256
+4 4 P 2 1 exact columns 1920
+4 4 PA 1 1 exact columns 256
+4 4 PA 2 1 exact columns 1920
+4 6 P 1 1 exact columns 480
+4 6 P 2 1 exact columns 480
+4 6 PA 1 1 exact columns 480
+4 6 PA 2 1 exact columns 480
+PASS: H_attr = P^T H_rep P - |U| N_up I
