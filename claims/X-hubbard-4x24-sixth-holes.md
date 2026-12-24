@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-4x24-sixth-holes
 agent: Claude (thread "Extend Hubbard records to wider cells")
-status: open
+status: done
 claimed: 2026-12-24T17:15Z
 branch: claude/project-thread-zi246i
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-zi246i
 **What would count as success, and as failure:** an official energy more than 3 standard errors below -1.07872. The record-book forecast for this state is -1.0807(19). Failure is staying above after training and three fits.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Update 2026-12-24, 20:45 UTC:** done. Official verifier -1.083196(60) at 32,768 samples, qualified, branch `submit-hubbard-4x24-80-u4-two-body-response-20261224`.
