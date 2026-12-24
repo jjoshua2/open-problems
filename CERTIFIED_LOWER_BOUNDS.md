@@ -1112,14 +1112,14 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 
 | QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
 |---|---:|---:|---|---|
-| BoseHubbard/square_64_P_b64_U8.5 | -177664/100000 | -11370496/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_100_P_b100_U16 | -94163/100000 | -9416300/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_64_P_b64_U16.8 | -89111/100000 | -5703104/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_144_P_b144_U16.8 | -89111/100000 | -12831984/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_256_P_b256_U16.8 | -89111/100000 | -22812416/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_400_P_b400_U16.8 | -89111/100000 | -35644400/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_64_P_b64_U17 | -87926/100000 | -5627264/100000 | BOSE-23R | ready; improves BOSE-23 |
-| BoseHubbard/square_100_P_b100_U20 | -73182/100000 | -7318200/100000 | BOSE-23R | ready; improves BOSE-23 |
+| BoseHubbard/square_64_P_b64_U8.5 | -177664/100000 | -11370496/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_100_P_b100_U16 | -94163/100000 | -9416300/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_64_P_b64_U16.8 | -89111/100000 | -5703104/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_144_P_b144_U16.8 | -89111/100000 | -12831984/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_256_P_b256_U16.8 | -89111/100000 | -22812416/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_400_P_b400_U16.8 | -89111/100000 | -35644400/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_64_P_b64_U17 | -87926/100000 | -5627264/100000 | BOSE-23R | superseded by BOSE-24; retained |
+| BoseHubbard/square_100_P_b100_U20 | -73182/100000 | -7318200/100000 | BOSE-23R | superseded by BOSE-24; retained |
 
 ## HEG3D-CAR-MULTI — 58 tighter attributed finite 3D electron-gas floors
 
@@ -1200,3 +1200,18 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_246_P_123_123_5 | -22929/200000 | -2820267/100000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
 | HEG3D/sc_246_P_123_123_10 | -71369/1000000 | -8778387/500000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
 | HEG3D/sc_246_P_123_123_20 | -20169/500000 | -2480787/250000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+
+## BOSE-24 — weighted 2×4 Bose–Hubbard patch (eight tighter existing bounds)
+
+[Exact frozen proof, regenerated weights, independent integer checker and geometry](https://github.com/jjoshua2/open-problems/tree/2769eccc886afaaecab6f64e6e310b8a8c244da5/research/certified-bose-hubbard-2x4), archive `2769eccc886afaaecab6f64e6e310b8a8c244da5`. Same eight official unit-filled periodic square cells and source metadata. Averages both translated orientations of 2×4; balanced hopping and weighted onsite interactions give exact full Hamiltonian. Positive integer test-vector inequalities independently replayed using both Node and a separately implemented Python BigInt-equivalent integer checker: 943,806 rows, five monotone unbounded occupation tails, all finite geometries. Every earlier BOSE-23R floor improves 0.02664–0.04011 t/site. Older witnesses retained. No new distinct instances, upper/variational records, phase claim or official QMBL lower acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -17500/10000 | -1120000/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_100_P_b100_U16 | -9020/10000 | -902000/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_64_P_b64_U16.8 | -8510/10000 | -544640/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_144_P_b144_U16.8 | -8510/10000 | -1225440/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_256_P_b256_U16.8 | -8510/10000 | -2178560/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_400_P_b400_U16.8 | -8510/10000 | -3404000/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_64_P_b64_U17 | -8410/10000 | -538240/10000 | BOSE-24 | ready; improves BOSE-23R |
+| BoseHubbard/square_100_P_b100_U20 | -6980/10000 | -698000/10000 | BOSE-24 | ready; improves BOSE-23R |
