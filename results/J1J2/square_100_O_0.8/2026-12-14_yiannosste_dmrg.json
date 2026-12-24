@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/J1J2/square_100_O_0.8/2026-12-14_yiannosste_dmrg",
+ "instance_id": "J1J2/square_100_O_0.8",
+ "system": "DMRG matrix product state (QMBL agent)",
+ "team": "yiannosste",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.516810161,
+ "sigma_per_site": null,
+ "remeasured": {
+  "energy_per_site": -0.516810160999204,
+  "sigma_per_site": 0,
+  "agreement_sigmas": 0
+ },
+ "measured": "2026-12-21",
+ "verifier": "op-verify 1 (qrec_verify v1.14)",
+ "target_at_measurement": {
+  "energy_per_site": -0.5156825,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "Chen, Newhouse, Chen, Luo & Soljačić, ANTN: Bridging Autoregressive Neural Networks and Tensor Networks for Quantum Many-Body Simulation, Adv. Neural Inf. Process. Syst. 36 (NeurIPS 2023), 450-476, doi:10.52202/075280-0022, arXiv:2304.01996"
+ },
+ "gap_at_measurement": -0.0021867350549998233,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 943268873,
+   "energy_per_site": -0.516810160999204,
+   "sigma_per_site": 0,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": null,
+   "wall_s": 648.2312220339954,
+   "state_hash": "c45013c41e89065699693cb47e1e0ef1770b3285d5235653e4ac97eda4f413f7",
+   "variant": null,
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  },
+  {
+   "seed": 3808785804,
+   "energy_per_site": -0.516810160999204,
+   "sigma_per_site": 0,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": null,
+   "wall_s": 630.6517051190021,
+   "state_hash": "c45013c41e89065699693cb47e1e0ef1770b3285d5235653e4ac97eda4f413f7",
+   "variant": null,
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  }
+ ],
+ "compute": {
+  "hardware": "4 shared CPU cores, 15 GB RAM (cloud container)",
+  "gpu_hours": null,
+  "cpu_core_hours": 2.2,
+  "notes": "DMRG up to D = 450 took 2336 s of wall time on 3 threads that shared the cores with other runs; our own mps-score took 945 s on 1 thread"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896",
+  "checkpoint": "https://zenodo.org/records/25199641/files/J1J2__square_100_O_0.8__state_D450.h5?download=1",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/J1J2_square_100_O_0.8_2026-12-14_yiannosste_dmrg.h5",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/14"
+ }
+}
