@@ -1,0 +1,58 @@
+{
+ "instance_id": "HEG2D/square_58_P_29_29_1",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 2615415196,
+   "energy_per_site": -0.20388234400265193,
+   "sigma_per_site": 5.771251749491097e-05,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 864.4776915770053,
+   "state_hash": "7275fe5949ed70c0",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 3191412290,
+   "energy_per_site": -0.20387707268833474,
+   "sigma_per_site": 5.568480892837474e-05,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 721.504789491999,
+   "state_hash": "7275fe5949ed70c0",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.06572970371811344,
+ "energy_per_site": -0.2038796141168818,
+ "sigma_per_site": 4.0072783923214325e-05,
+ "energy_total": -11.825017618779144,
+ "sigma_total": 0.002324221467546431,
+ "target": {
+  "energy_per_site": -0.20145000000000002,
+  "sigma_per_site": 0.00025,
+  "method": "VMC",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037"
+ },
+ "gap": -0.01206063100958937,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.20215,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": false
+}
