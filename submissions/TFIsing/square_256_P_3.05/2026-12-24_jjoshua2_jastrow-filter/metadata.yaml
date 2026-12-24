@@ -1,0 +1,27 @@
+system: "Jastrow with learned filters (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "TFIsing/square_256_P_3.05"
+energy_per_site: -3.239612922
+sigma_per_site: 4.35e-07
+sigma_method: "blocking"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "research/tfising-dmrg/state_p.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/bdc8b64b5a64314b453fd20cdc79e64882551e55"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/bdc8b64b5a64314b453fd20cdc79e64882551e55/research/tfising-dmrg/statesP/square_256_P_3.05.npz"
+  checkpoint_sha256: "f424c62632cbaedacbc699ba34832c2501d8f1c1f38ba5e9cfa7610e535d23df"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, 16 GB memory, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.8
+  notes: "Training on 16x16 only. The 8x8 start took less than half a core-hour."
+paper: null
+date: "2026-12-24"

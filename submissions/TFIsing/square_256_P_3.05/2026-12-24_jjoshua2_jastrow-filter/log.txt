@@ -1,0 +1,237 @@
+===== training (vmcc.py) =====
+parameters 1150 start at 0
+10 E -829.28868 +- 0.00111 var 0.0505 acc 0.61 step 0.17 t 24 (eloc 0.67 grad 0.16 solve 0.14)
+20 E -829.32009 +- 0.00068 var 0.0189 acc 0.62 step 0.10 t 47 (eloc 0.68 grad 0.16 solve 0.05)
+30 E -829.33374 +- 0.00044 var 0.0078 acc 0.62 step 0.06 t 71 (eloc 0.68 grad 0.16 solve 0.05)
+40 E -829.33810 +- 0.00030 var 0.0037 acc 0.62 step 0.04 t 95 (eloc 0.68 grad 0.16 solve 0.06)
+50 E -829.33984 +- 0.00023 var 0.0021 acc 0.63 step 0.02 t 119 (eloc 0.67 grad 0.16 solve 0.14)
+60 E -829.34046 +- 0.00020 var 0.0017 acc 0.63 step 0.02 t 143 (eloc 0.68 grad 0.16 solve 0.07)
+70 E -829.34096 +- 0.00019 var 0.0015 acc 0.63 step 0.01 t 167 (eloc 0.66 grad 0.16 solve 0.04)
+80 E -829.34087 +- 0.00019 var 0.0014 acc 0.63 step 0.01 t 190 (eloc 0.68 grad 0.16 solve 0.05)
+90 E -829.34072 +- 0.00018 var 0.0014 acc 0.63 step 0.01 t 214 (eloc 0.69 grad 0.16 solve 0.14)
+100 E -829.34074 +- 0.00018 var 0.0014 acc 0.63 step 0.01 t 239 (eloc 0.68 grad 0.16 solve 0.19)
+110 E -829.34091 +- 0.00018 var 0.0014 acc 0.63 step 0.01 t 263 (eloc 0.69 grad 0.16 solve 0.05)
+120 E -829.34107 +- 0.00018 var 0.0014 acc 0.63 step 0.01 t 287 (eloc 0.68 grad 0.16 solve 0.15)
+130 E -829.34043 +- 0.00018 var 0.0014 acc 0.63 step 0.01 t 311 (eloc 0.67 grad 0.16 solve 0.17)
+140 E -829.34079 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 336 (eloc 0.69 grad 0.17 solve 0.15)
+150 E -829.34063 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 362 (eloc 0.68 grad 0.16 solve 0.17)
+160 E -829.34117 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 386 (eloc 0.68 grad 0.16 solve 0.06)
+170 E -829.34088 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 410 (eloc 0.68 grad 0.16 solve 0.14)
+180 E -829.34093 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 433 (eloc 0.68 grad 0.16 solve 0.14)
+190 E -829.34064 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 457 (eloc 0.68 grad 0.16 solve 0.06)
+200 E -829.34071 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 481 (eloc 0.68 grad 0.16 solve 0.13)
+210 E -829.34068 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 505 (eloc 0.67 grad 0.16 solve 0.16)
+220 E -829.34080 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 528 (eloc 0.68 grad 0.16 solve 0.15)
+230 E -829.34080 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 552 (eloc 0.68 grad 0.16 solve 0.15)
+240 E -829.34093 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 576 (eloc 0.65 grad 0.16 solve 0.15)
+250 E -829.34063 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 599 (eloc 0.67 grad 0.16 solve 0.06)
+260 E -829.34080 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 623 (eloc 0.68 grad 0.16 solve 0.15)
+270 E -829.34094 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 647 (eloc 0.68 grad 0.16 solve 0.12)
+280 E -829.34059 +- 0.00017 var 0.0013 acc 0.63 step 0.01 t 671 (eloc 0.68 grad 0.16 solve 0.16)
+290 E -829.34114 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 695 (eloc 0.67 grad 0.16 solve 0.05)
+300 E -829.34054 +- 0.00018 var 0.0013 acc 0.63 step 0.01 t 719 (eloc 0.67 grad 0.16 solve 0.17)
+eval E -829.34073 +- 0.00009 per site -3.23961225 var 0.00128 n 163840
+
+===== op_verify.py score, seed 1 =====
+[score] TFIsing/square_256_P_3.05: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 20.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 29.9 min
+[score] local-energy check (block 0): max |dE| 2.27e-13, pass True
+[score] 16384 samples, 38.0 min, E_total -829.340835, sigma_total 0.000301
+[score] 32768 samples, 46.4 min, E_total -829.340896, sigma_total 0.000219
+[score] 49152 samples, 54.4 min, E_total -829.340843, sigma_total 0.000214
+[score] 65536 samples, 62.5 min, E_total -829.340955, sigma_total 0.000155
+[score] E/site -3.23961310 +- 6.1e-07, status warn, qualified True, 65536 samples, 1.04 h
+{
+ "status": "warn",
+ "qualified": true,
+ "energy_total": -829.340954658082,
+ "sigma_total": 0.00015523175380101792,
+ "variance_total": 0.0012554707983600194,
+ "n_samples": 65536,
+ "n_burn": 256,
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0129"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 56308, tail 61870, IAT 1.17"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.23, halves z +0.37, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 7.04 (sqrt-n 7.42, 0.1% 7.04)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.023 at +1.14, weight 0.23"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "z_vs_record": 21.581939131893883
+}
+
+===== op_verify.py score, seed 2 =====
+[score] TFIsing/square_256_P_3.05: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 20.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 30.1 min
+[score] local-energy check (block 0): max |dE| 2.27e-13, pass True
+[score] 16384 samples, 37.8 min, E_total -829.340963, sigma_total 0.000304
+[score] 32768 samples, 45.9 min, E_total -829.340866, sigma_total 0.000214
+[score] 49152 samples, 53.8 min, E_total -829.340952, sigma_total 0.000214
+[score] 65536 samples, 61.6 min, E_total -829.340859, sigma_total 0.00016
+[score] E/site -3.23961273 +- 6.2e-07, status warn, qualified True, 65536 samples, 1.03 h
+{
+ "status": "warn",
+ "qualified": true,
+ "energy_total": -829.3408587462466,
+ "sigma_total": 0.00015968641157334802,
+ "variance_total": 0.001281190377035955,
+ "n_samples": 65536,
+ "n_burn": 256,
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0148"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 57121, tail 62088, IAT 1.15"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.17, halves z -0.05, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 6.90 (sqrt-n 7.07, 0.1% 6.90)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.055 at +1.16, weight 0.561"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "z_vs_record": 21.350414927605815
+}
+
+===== op_verify.py combine =====
+{
+ "instance_id": "TFIsing/square_256_P_3.05",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -3.2396131041331326,
+   "sigma_per_site": 6.063740382852263e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3748.9338005160025,
+   "state_hash": "27c9d1e051dc6962",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -3.2396127294775257,
+   "sigma_per_site": 6.237750452083907e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3697.7762031629973,
+   "state_hash": "27c9d1e051dc6962",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.43067140931770476,
+ "energy_per_site": -3.239612922103939,
+ "sigma_per_site": 4.347928565413823e-07,
+ "energy_total": -829.3409080586084,
+ "sigma_total": 0.00011130697127459387,
+ "target": {
+  "energy_per_site": -3.239568,
+  "sigma_per_site": 2e-06,
+  "method": "VMC",
+  "reference": "Wang, Wu, He & Lu, Variational optimization of the amplitude of neural-network quantum many-body ground states, Phys. Rev. B 109, 245120 (2024), arXiv:2308.09664"
+ },
+ "gap": -1.3866695787635856e-05,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+
+===== compiled state against state_p.py (testfst.py) =====
+trained configs: max |diff| 1.5626944147584254e-06 spread 4.261057133246157e-07 | random: 7.395528882625513e-07  log psi [28.2560396  27.02520894]
+us per configuration, thread 14.885759446769953
+
+===== op_verify.py logpsi-check of state_p.py =====
+{
+ "n": 32,
+ "max_abs_dlog_abs": 5.684341886080802e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
