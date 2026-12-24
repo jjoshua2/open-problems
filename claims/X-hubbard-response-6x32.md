@@ -17,3 +17,5 @@ branch: claude-n04-spin-order-sum-20261223
 **Update 2026-12-24, 09:00 UTC:** 6x32 is done, -0.758635(20) from two verifier runs ([log](../log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md)). 6x48 (126+126) and 6x64 are running under this claim.
 
 **Update 2026-12-24, 15:00 UTC:** 6x32 is open as [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287). 6x48 (126+126), the 6x32 state carried over and not trained there: first verifier run -0.758220(25), second going. Twelve short training steps on 6x48 made it worse. 6x64 follows with our own sampler.
+
+**Update 2026-12-24, 18:20 UTC:** 6x48 (126+126) is done, -0.758245(18) from two verifier runs ([log](../log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md)). 6x64 is being measured.

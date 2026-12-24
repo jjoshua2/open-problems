@@ -19,6 +19,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 | 6x32 | 84+84 (1/8) | -0.7483 | **-0.754454(50)** | [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) | own sampling |
 | 6x32 | 84+84 (1/8) | -0.7483 | **-0.758635(20)**, with the two-body response | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | two verifier runs ([log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md)) |
 | 6x48 | 126+126 (1/8) | -0.749102(38), [#29](https://github.com/quantum-many-body-leaderboard/open-problems/pull/29) | **-0.754349(87)** | [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) | own sampling, tables not trained there |
+| 6x48 | 126+126 (1/8) | -0.74910 | **-0.758245(18)**, with the two-body response | not entered yet | two verifier runs ([log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md)) |
 | 6x64 | 168+168 (1/8) | -0.7482 | **-0.754192(73)** | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | own sampling, tables not trained there |
 | 6x48 | 132+132 (1/12) | -0.673028(37), [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) | **-0.680006(55)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | own sampling, crowded starts pass |
 | 6x48 | 132+132 (1/12) | the same | **-0.682918(52)**, with the two-body response | not entered yet | own sampling, two verifier runs under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
