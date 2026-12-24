@@ -1,0 +1,28 @@
+system: "Paired propagator backflow with a two-body response (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "Hubbard/square_144_P_60_2"
+energy_per_site: -1.296682
+sigma_per_site: 0.000019
+sigma_method: "chains"
+samples: 32768
+state:
+  framework: "python"
+  entry_point: "research/hubbard-paired-response/12x12_60_2_uniform/host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/1577db6e978ee5615e346948c8d29ee0ade2cd8c"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/1577db6e978ee5615e346948c8d29ee0ade2cd8c/research/hubbard-paired-response/12x12_60_2_uniform/state.npz"
+  checkpoint_sha256: "b49fdc19b0e4732fd4d5e2a6bb08d818e8460f30ff2e4382d8e9a2451c8fecd9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 16
+  notes: "Rough estimate of the fit and training on this cell and of the measurement. The states it starts from and discarded runs are not counted."
+paper: null
+date: "2026-12-24"
