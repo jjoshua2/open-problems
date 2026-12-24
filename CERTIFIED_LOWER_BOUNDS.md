@@ -1384,3 +1384,17 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | J1J2/square_144_P_0.55 | -0.50000907 S·S | -288.00522432 (Pauli) | SOS `square12_11-20` | ready |
 | J1J2/square_144_P_0.6 | -0.4980599 S·S | -286.8825024 (Pauli) | SOS `square12_3-5` | ready |
 | J1J2/square_196_P_0.5 | -0.50885913 S·S | -398.94555792 (Pauli) | SOS `square14_1-2` | ready |
+
+## HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers
+
+[Exact witnesses, proof generator, source, integer PH mapping controls and independent root replays](https://github.com/jjoshua2/open-problems/tree/aac5d10661094d1b5a96f489ffe62b73dea0ee41/research/certified-hubbard-pqg-ext36-half), archive `aac5d10661094d1b5a96f489ffe62b73dea0ee41`. Original extension of credited detochenko #346726 PQG/local-moment framework with ext36 axial operators and full particle-hole symmetry constraints valid for bipartite half-filled torus. Direct independent exact rational certificates U/t=2,4,6 at 32+32 particles: −1.179705, −0.890960, −0.695931 per site; all raw rational outputs independently reproduced byte-for-byte. Prior strongest floors −1.327604, −1.073100, −0.818596. Four additional exact lower transfers to U=−2/−4 via selective down-spin PH and SU(2) spectral inclusion from half-filled spin-balanced repulsive sector; the energy shift is −|U| N_up/64, not an asserted equality of ground states. Verified 6,272 integer Fock columns on P/PA bipartite cells and all 572 full-PH constraints on explicit mixtures; independent exact row/metadata/shift/total audits passed, actual target boundaries P. Numerical proposals only warm-transferred; no dependence on optimizer convergence. These seven tighten existing instances without adding distinct cases or official acceptance. Relative closure to listed AFQMC centers ~90%, 86%, 77% for U=2,4,6; AFQMC centers are comparators, not rigorous lower endpoints.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_25_-4 | -122673/50000 | -490692/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_28_-2 | -410941/200000 | -410941/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_28_-4 | -8253/3125 | -528192/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_32_-4 | -36137/12500 | -578192/3125 | HUB-EXT36-HALF | ready; SU(2)/PH exact transfer |
+| Hubbard/square_64_P_32_2 | -235941/200000 | -235941/3125 | HUB-EXT36-HALF | ready; direct exact witness |
+| Hubbard/square_64_P_32_4 | -11137/12500 | -178192/3125 | HUB-EXT36-HALF | ready; direct exact witness |
+| Hubbard/square_64_P_32_6 | -695931/1000000 | -695931/15625 | HUB-EXT36-HALF | ready; direct exact witness |

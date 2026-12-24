@@ -111,3 +111,7 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 ### Dec 24: completed 3D compact-smearing sweep
 
 [Three polarized rescue proofs](https://github.com/jjoshua2/open-problems/tree/99674e7a29bd0b4c54def08cb5473735145192b9/research/certified-heg3d-ball-mixture-polarized-stretch) plus [final N7 rs=5 unsuccessful control](https://github.com/jjoshua2/open-problems/tree/b2fec7d7df96eef1e6bddb8441d8fbcb9e622219/research/certified-heg3d-ball-mixture-polarized-n7-negative). The original compact charge-mixture transfer strictly tightens 71/72 existing cubic periodic Gamma problems (55/55 equal-spin; 16/17 polarized). Every improved exact floor reproduced independently; last N7 rs=5 retains its previous Gaussian lower. No phase claim or new accepted QMBL lower category.
+
+### Dec 24: original ext36 transfer at half filling
+
+[Archive aac5d10](https://github.com/jjoshua2/open-problems/tree/aac5d10661094d1b5a96f489ffe62b73dea0ee41/research/certified-hubbard-pqg-ext36-half) independently reproduced three direct exact 8×8 Hubbard floors U=2/4/6 (−1.179705/−0.890960/−0.695931), improving the preceding coupling-derived floors by 0.147899/0.182140/0.122665 t/site. SU(2) and selective PH give four exact transfers to existing attractive U−2/−4 instances. Seven entries tightened, no new distinct rows, no variational upper claim. 6×6/4×4 followup planned separately.
