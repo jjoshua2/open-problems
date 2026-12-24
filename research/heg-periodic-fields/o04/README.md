@@ -44,6 +44,14 @@ Twist-averaged 128e differences (mean of twists; error = sqrt(sum se^2)/2):
 | stripe31 modes [0, 1] [1, 0] [1, 1] [1, -1] (q rs = 14.76, 14.76, 14.76, 25.57) | 21.63 ± 2.81 | 54.99 ± 12.17 | 23.60 ± 6.07 | 39.10 ± 5.20 |
 | stripe32 modes [0, 1] [1, 0] [1, 1] [1, -1] (q rs = 15.24, 15.24, 15.24, 26.39) | 31.14 ± 2.65 | 82.19 ± 6.76 | 27.94 ± 3.91 | 47.09 ± 4.57 |
 | stripe33 modes [0, 1] [1, 0] [1, 1] [1, -1] (q rs = 15.71, 15.71, 15.71, 27.22) | 32.10 ± 4.21 | 77.51 ± 8.51 | 33.14 ± 3.21 | 42.95 ± 2.77 |
+| LPM30_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 9.45, 9.94, 11.15, 15.87) | -2.68 ± 3.06 | -1.79 ± 2.66 | 3.38 ± 4.31 | -4.18 ± 4.30 |
+| LPM31_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 9.76, 10.27, 11.52, 16.40) | 1.17 ± 3.42 | -1.37 ± 2.26 | -4.33 ± 2.90 | -2.53 ± 3.22 |
+| LPM32_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 10.08, 10.60, 11.89, 16.93) | 2.64 ± 2.64 | 5.08 ± 5.99 | 8.31 ± 3.83 | 8.09 ± 3.38 |
+| LPM33_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 10.39, 10.94, 12.27, 17.46) | -1.86 ± 1.62 | -1.11 ± 2.16 | 1.71 ± 1.99 | 0.95 ± 4.99 |
+| Lstripe30_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 9.45, 9.94, 11.15, 15.87) | 13.52 ± 2.78 | 40.95 ± 5.33 | 21.98 ± 3.51 | 28.67 ± 3.53 |
+| Lstripe31_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 9.76, 10.27, 11.52, 16.40) | 10.18 ± 3.01 | 44.22 ± 7.67 | 17.36 ± 4.22 | 16.95 ± 2.49 |
+| Lstripe32_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 10.08, 10.60, 11.89, 16.93) | 10.75 ± 1.84 | 41.47 ± 7.17 | 13.74 ± 4.15 | 21.99 ± 3.58 |
+| Lstripe33_0 modes [0, 1] [1, 0] [1, -1] [1, 1] (q rs = 10.39, 10.94, 12.27, 17.46) | 14.53 ± 3.70 | 40.22 ± 5.13 | 20.69 ± 1.99 | 19.74 ± 2.21 |
 
 | state | slope dE/d<A> : mode 0 | mode 1 | mode 2 | mode 3 |
 |---|---:|---:|---:|---:|
@@ -55,6 +63,14 @@ Twist-averaged 128e differences (mean of twists; error = sqrt(sum se^2)/2):
 | stripe31 | 2.91 ± 1.34 | 4.25 ± 2.64 | 6.42 ± 1.58 | 0.41 ± 2.11 |
 | stripe32 | 5.49 ± 1.05 | 1.09 ± 1.53 | 3.53 ± 1.45 | -3.03 ± 1.16 |
 | stripe33 | -0.69 ± 1.12 | 2.19 ± 1.47 | -0.38 ± 1.31 | 0.00 ± 1.21 |
+| LPM30_0 | -0.41 ± 2.38 | 2.39 ± 2.10 | -0.26 ± 2.21 | 0.56 ± 1.70 |
+| LPM31_0 | 1.85 ± 1.40 | 0.87 ± 1.73 | 1.76 ± 1.10 | 1.98 ± 2.29 |
+| LPM32_0 | 2.48 ± 2.57 | 5.07 ± 2.39 | 0.84 ± 2.21 | 2.16 ± 1.61 |
+| LPM33_0 | 2.01 ± 1.35 | -0.86 ± 0.80 | 0.56 ± 1.43 | 0.29 ± 1.75 |
+| Lstripe30_0 | 2.83 ± 1.78 | 0.12 ± 1.13 | 2.00 ± 1.75 | -0.68 ± 2.15 |
+| Lstripe31_0 | 0.79 ± 0.83 | -1.74 ± 1.35 | 0.18 ± 1.49 | -1.12 ± 1.68 |
+| Lstripe32_0 | 1.84 ± 1.06 | 3.15 ± 1.62 | 0.49 ± 1.21 | 1.11 ± 1.81 |
+| Lstripe33_0 | 1.58 ± 1.63 | -0.50 ± 1.20 | 0.03 ± 1.18 | -0.30 ± 1.08 |
 
 ## Disjoint-bond profiles (per pair, units 1e-9), tail = midpoint separation R >= 6 (rs=1 units)
 
@@ -83,5 +99,11 @@ Twist-averaged 128e differences (mean of twists; error = sqrt(sum se^2)/2):
 - 128e: the stripe is below PM at every density and twist, pinned and projected, and the gap grows with rs. Twist-averaged projected differences: -10.55 ± 1.45, -13.75 ± 1.52, -19.40 ± 1.74, -24.58 ± 1.23 at rs 30, 31, 32, 33. The 128e PM energies differ between twists by 6.08 at rs 31 and 2.92 at rs 32, so optimization/twist scatter of a few uHa/e is present.
 - Projection weights: negative-weight fraction 0.004-0.009 at 64e and 0.001-0.002 at 128e; max |W|/mean W up to 35 at 64e stripe31 (heavy tails), about 1.1 at 128e.
 - A stripe below the fluid is a variational comparison of two trial families. It shows the stripe nodal family wins energetically in these cells, but it is not by itself a thermodynamic phase determination, and the comparison is affected by how well each family is optimized.
-- Spin-mode curvature is d^2E/d<A>^2 with A = |rho_s(g)|^2/N^2 divided by its sample standard deviation, so it is a curvature per unit normalized mode amplitude. At 64e all curvatures are positive: PM 4.3-15.3, stripe 21.6-82.2. 128e results are listed above if present.
-- Disjoint bonds: the raw stripe profile is flat and nonzero at large midpoint separation because the pinned stripe has a static bond expectation; the connected profile subtracts split-sample means by (spin class, internal separation). Distances are in rs=1 units (cell area = pi*N). Only every 40th (64e) or 44th (128e) sample is used, 224 (64e) and 96 (128e) configurations per state.
+- Spin-mode curvature is d^2E/d<A>^2 with A = |rho_s(g)|^2/N^2 divided by its sample standard deviation, so it is a curvature per unit normalized mode amplitude. At 64e all curvatures are positive: PM 4.3-15.3, stripe 21.6-82.2. At 128e (twist 0) the PM fluid curvatures are consistent with zero within about 1-2 SE (-4.3 to +8.3, e.g. rs 30: -2.68 ± 3.06, -1.79 ± 2.66, 3.38 ± 4.31, -4.18 ± 4.30), while the stripe curvatures stay positive (10.2-44.2). The 128e lowest modes have q rs 9.5-17.5 versus 14.3-27.2 at 64e, so the size comparison is not at fixed physical q. Curvature uses a local finite-difference (h = 0.05) estimator; the wide lambda scan loses ESS at |lambda| >= 0.3 and is not used for the curvature. Only twist 0 was analysed at 128e.
+- Disjoint bonds: the raw stripe profile is flat and nonzero at large midpoint separation because the pinned stripe has a static bond expectation; the connected profile subtracts split-sample means by (spin class, internal separation). Distances are in rs=1 units (cell area = pi*N). Every 40th (64e) or 44th (128e) sample is used, 224 (64e) and 96 (128e) configurations per state.
+- 64e connected profiles, rms of the per-pair profile (units 1e-9) and chi2/dof against zero, by midpoint-separation range R:
+  - PM fluid: profiles are consistent with zero at all R within errors of about 3-10 (e.g. rs 32: rms 8.2 at R 0-2, 3.9 at 2-4, 2.5 at 4-6, 3.4 at 6-9). The global N-scaled connected sums are -0.086 ± 0.099, 0.134 ± 0.162, 0.007 ± 0.106, -0.009 ± 0.098 at rs 30-33.
+  - Pinned stripe: strong short-range structure (rms about 92-116 at R 0-2, 29-44 at 2-4), smaller at 4-6 (rms 11-13), then oscillatory structure again at large R (rms 14-23 at 6-9, 33-62 at 9-12, chi2/dof well above 1). Global connected sums 0.48 ± 0.57, 0.42 ± 0.57, 0.55 ± 0.60, 0.37 ± 0.51.
+  - The large-R stripe structure is oscillatory, not a flat plateau. A check at rs 32 that also bins the subtracted bond means by bond orientation (6 angular bins, split-sample) reduces it (stripe32 connected per pair at R 6-9 becomes a few units of 1e-9, versus 20 before) but leaves short-range structure and some large-R oscillations. So part of the large-R stripe signal is residual static order not removed by means binned only on spin class and internal separation. It is measured on the pinned stripe samples, not on the translation-projected state.
+- 128e (twist 0): raw profiles only so far; connected 128e profiles are still being computed. Raw PM profiles are consistent with zero; raw stripe profiles are flat at about 5-8 e-9 per pair out to the largest R, as expected for pinned order. Global N-scaled raw sums: PM 0.581 ± 0.362, -0.109 ± 0.112, 0.069 ± 0.119, 0.132 ± 0.126; stripe 25.30 ± 1.51, 23.07 ± 1.29, 26.13 ± 1.49, 28.42 ± 1.57 at rs 30-33.
+- lowq/phase.md reports N-scaled connected disjoint sums of about -0.31 to -0.33 at rs 32 for its fluid trial; the optimized PM states here give values consistent with zero (0.007 ± 0.106 at 64e rs 32). The states differ (independently optimized here), and the subtraction conventions were only checked for the raw sum, which reproduces the global disjoint sum D on a subset.
