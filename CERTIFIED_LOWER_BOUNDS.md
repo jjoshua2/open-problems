@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**394 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**435 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -793,3 +793,52 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG2D/triangular_91_P_91_0_30 | -140291/3906250 | -12766481/3906250 | HEG2D-SMEAR | ready |
 | HEG2D/triangular_91_P_91_0_40 | -1696497/62500000 | -154381227/62500000 | HEG2D-SMEAR | ready |
 | HEG2D/triangular_169_P_169_0_30 | -35911627/1000000000 | -6069064963/1000000000 | HEG2D-SMEAR | ready |
+
+
+## TFIS-FIN — all 41 finite transverse-field Ising instances (original finite certificates)
+
+[Pinned proof, code, exact CSV tables and unpack/replay instructions](https://github.com/jjoshua2/open-problems/tree/6764a7015d850066a5efb7e215ef5a5ba8bbd3c7/research/certified-tfising-finite). Includes seven exact finite Jordan–Wigner chain enclosures (all existing exact-reference calibrations) and 34 square floors. On square systems, exact weighted 4×4 cluster Pauli decomposition with diagonal gauges and positive integer-vector row-sum PSD proves full-space lower bounds; open boundaries use explicit clipped rectangles and exact finite Pauli term coverage. All 110 clipped local witnesses and five small direct-state checks independently replayed. 28 new useful lower-bound rows (24 variational comparator, four stochastic QMC), plus 13 existing deterministic exact-reference calibrations (seven chains, six square). Near-critical 16×16 periodic h=3.05 lower −3.26098008195 Pauli/site vs listed VMC −3.239568; 21×21 open h=3 lower −3.20388158905 vs listed full-update −3.18243. These are physical Pauli energies: storage total is N times per-site, no factor four. Chain h=1 N=200 total exact rational enclosure width 1.43e-11, a calibration of already-known result rather than new exact solution. No proposition of official score or global best. Distinct count 435.
+
+| QMBL instance | Certified Pauli lower E/site | Certified stored total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| TFIsing/chain_10_O_1 | -3485079609296081/2814749767106560 | -3485079609296081/281474976710656 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_10_P_1 | -1799315621645577/1407374883553280 | -1799315621645577/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_200_O_1 | -71574915565032053/56294995342131200 | -71574915565032053/281474976710656 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_32_P_0.5 | -4789778208450911/4503599627370496 | -4789778208450911/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_32_P_1 | -5736464598514177/4503599627370496 | -5736464598514177/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_8_P_0.5 | -598773430991293/562949953421312 | -598773430991293/70368744177664 | TFIS-FIN | exact-reference calibration |
+| TFIsing/chain_8_P_2 | -2395093723965169/1125899906842624 | -2395093723965169/140737488355328 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_100_O_3 | -4179997138873/1310720000000 | -4179997138873/13107200000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2 | -5781670038109/2378956800000 | -5781670038109/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2.5 | -3302519103019/1189478400000 | -3302519103019/9830400000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2.8 | -897830137331/297369600000 | -897830137331/2457600000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_2.9 | -1846253003369/594739200000 | -1846253003369/4915200000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3 | -7592729457943/2378956800000 | -7592729457943/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3.1 | -7805423164271/2378956800000 | -7805423164271/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3.2 | -1337147214971/396492800000 | -1337147214971/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_3.5 | -2897413981901/792985600000 | -2897413981901/6553600000 | TFIS-FIN | ready |
+| TFIsing/square_121_O_4 | -655542253281/158597120000 | -655542253281/1310720000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_2 | -1839956126489/754974720000 | -1839956126489/5242880000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_2.5 | -1311880562969/471859200000 | -1311880562969/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_3 | -241119702013/75497472000 | -241119702013/524288000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_3.5 | -20697460706053/5662310400000 | -20697460706053/39321600000 | TFIS-FIN | ready |
+| TFIsing/square_144_O_4 | -1463213990911/353894400000 | -1463213990911/2457600000 | TFIS-FIN | ready |
+| TFIsing/square_16_O_1 | -176033005591/104857600000 | -176033005591/6553600000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_16_O_2 | -58830450889/26214400000 | -58830450889/1638400000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_16_O_3 | -328903058279/104857600000 | -328903058279/6553600000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_16_O_3.5 | -378957789767/104857600000 | -378957789767/6553600000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_256_P_3.05 | -256453908781/78643200000 | -256453908781/307200000 | TFIS-FIN | ready |
+| TFIsing/square_36_P_3 | -126525617911/39321600000 | -379576853733/3276800000 | TFIS-FIN | exact-reference calibration |
+| TFIsing/square_400_O_3 | -50381972021279/15728640000000 | -50381972021279/39321600000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2 | -3568940188319/1445068800000 | -3568940188319/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2.5 | -4044074221373/1445068800000 | -4044074221373/3276800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2.8 | -13154687461669/4335206400000 | -13154687461669/9830400000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_2.9 | -40227370663/12902400000 | -281591594641/204800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3 | -9259658646461/2890137600000 | -9259658646461/6553600000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3.1 | -14272624553023/4335206400000 | -14272624553023/9830400000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3.2 | -29330465743741/8670412800000 | -29330465743741/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_3.5 | -31754674577543/8670412800000 | -31754674577543/19660800000 | TFIS-FIN | ready |
+| TFIsing/square_441_O_4 | -7179808950019/1734082560000 | -7179808950019/3932160000 | TFIS-FIN | ready |
+| TFIsing/square_64_O_3 | -8008210125551/2516582400000 | -8008210125551/39321600000 | TFIS-FIN | ready |
+| TFIsing/square_64_P_3.05 | -256453908781/78643200000 | -256453908781/1228800000 | TFIS-FIN | ready |
+| TFIsing/square_9_O_0.5 | -1359783019/983040000 | -4079349057/327680000 | TFIS-FIN | exact-reference calibration |
