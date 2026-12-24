@@ -76,3 +76,4 @@ The same line drawn in 1/U is worse at all three. The terms must move together: 
 | 15 | -0.6352(15) | -0.66382(17) | -0.66690 |
 
 The listed values are from a paired neural state (HFPS). Ours has no pairing term. The start is much worse than on 6x16, so the change of width and the tables at 1/6 holes need training even where the rule in U holds.
+Charge and spin order, pairing and short formulas for the tables: [ORDER.md](ORDER.md), with forecasts in [FORECASTS.md](FORECASTS.md). [PAIRING.md](PAIRING.md): the same states with a d-wave pairing term.
