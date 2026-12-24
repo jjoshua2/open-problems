@@ -22,8 +22,9 @@ Forecasts were committed before the dressed state was sampled.
 | 54 electrons, rs 15 | plus three-electron terms and pairing | -40333.5 ± 1.7 | -13.2 ± 0.6 | -12.6 ± 0.6 | acaced80 |
 | 54 electrons, rs 7.5 | plus three-electron terms and pairing | -65421.9 ± 3.7 | -16.6 ± 0.9 | -15.1 ± 0.9 | 9822e10d |
 | 54 electrons, rs 4 | plus three-electron terms and pairing | -82250.9 ± 7.9 | -21.1 ± 1.1 | -20.9 ± 1.2 | 6b12054a |
+| 54 electrons, rs 3 | plus three-electron terms and pairing | -74930.1 ± 11.7 | -23.8 ± 1.2 | -24.8 ± 1.4 | 7d49fd8f |
 
-- **It transfers.** All twelve forecasts agree with the direct samples within two combined errors, eight of them within one. The effective sample of the forecast is 94 to 100 percent.
+- **It transfers.** All thirteen forecasts agree with the direct samples within two combined errors, nine of them within one. The effective sample of the forecast is 94 to 100 percent.
 - **It overlaps with other terms.** The three-electron terms take most of what the factor finds on a plain parent.
 - **The path matters less for a good parent.** The plain states prefer A read a little way along the drift path, the full state prefers A at the point itself.
 - **The inner state should be the full one.** With an inner state of pair terms only, the gain on the full rs 9 state is -8 to -9 instead of -17 (`inner.py`).
@@ -37,7 +38,7 @@ T is chosen cell by cell, by the energy it predicts. With K = 5e5 / (N rs^2), th
 | T K, full parent | .0156 | .0145 | .0137 | .0133 | .0129 | .0131 |
 | gain | -30.8 | -25.6 | -21.0 | -19.2 | -17.5 | -17.3 |
 
-On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. At 54 electrons and rs 15, T K is .0175 (spread .19 rs) without working three-electron terms and .0113 (.15 rs) with them.
+With 54 electrons and full parents it is lower and as steady: .0126, .0120, .0115 and .0113 at rs 3, 4, 7.5 and 15. On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. At 54 electrons and rs 15, T K is .0175 (spread .19 rs) without working three-electron terms and .0113 (.15 rs) with them.
 
 ## What changed from 2D
 
