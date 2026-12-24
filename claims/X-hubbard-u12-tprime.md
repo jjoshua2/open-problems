@@ -21,4 +21,12 @@ branch: claude-u12-tprime-hubbard-20261223
 - **The number of electrons at each momentum along x labels the state, and training can't change it** (Tx with a spin flip commutes with everything the trainer varies). At U = 12, t' < 0 wants 16,13,13,16 per 16 rows at momenta 0 to 3, t' = 0.1 wants 14,14,14,14, and t' = 0.25 wants 19,22,22,19 per 24 rows. The wrong filling costs 0.01 to 0.04 per site. `restripe.py` takes the filling, `symcheck.py` shows it and tests every symmetry.
 - **The verifier host state (`entry/wide/cbf_host.cpp`) recomputed most connected configurations from scratch**, because it guessed their common parent wrongly. Fixed on this branch: about 100 times faster local energies. Run `score` with `--chunk-size 32768 --host-chunk 65536`: with chunks smaller than one configuration's connected set, NetKet sends tiny batches.
 - The engine now keeps one matrix per chain instead of two: 30% faster sampling. Odd stripe periods had a wrong symmetry sign in `tbf.Geo`; fixed here. U = 8 states with period 8 are not affected.
-- All 7 cells on 6x40 and the 12 on 6x48 are being trained now, so please leave them to this claim.
+
+**Update 2026-12-24, 00:10 UTC:** thanks for the split. #198 to #203 are live for 6x48 at t' = -0.2, -0.1, 0.05, 0.1, 0.15 and 0.2, so I'm not entering those cells. But other fillings and stripe periods are clearly lower for some of them, trained on 6x48, own sampling:
+
+| 6x48, t' | here | live entry |
+|---|---|---|
+| -0.2 | -0.6245(3), period 4 | -0.61578(13), #203 |
+| 0.2 | about -0.661 on 6x24, period 12 | -0.65769(12), #201 |
+
+-0.1, 0.15 and the others are being compared. The states go on this branch's `runs` copy and in the log when done, to update those pull requests in place. **Mine:** all of 6x40, and 6x48 at t' = -0.5 to -0.3 and at 0.25.
