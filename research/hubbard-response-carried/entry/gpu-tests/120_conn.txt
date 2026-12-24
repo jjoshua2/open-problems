@@ -1,0 +1,5 @@
+state backend: C++
+state backend: C++
+1202 {'fresh': 10, 'chain': 0, 'near': 2394, 'redo': 0} compile+run 47.94804668426514 run 23.03104305267334
+vs C++ (np.float64(2.2112089936854318e-11), np.float64(0.0))
+vs scratch 2.7000623958883807e-13 0 wrong signs

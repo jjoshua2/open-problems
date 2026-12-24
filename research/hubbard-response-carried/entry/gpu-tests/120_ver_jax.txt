@@ -1,0 +1,4 @@
+state backend: JAX
+jax sampled 22 s
+energies 37 s 292 10016 {'isolation': "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it", 'transport': 'log psi over a pipe'}
+exit 0

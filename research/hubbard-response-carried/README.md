@@ -17,3 +17,5 @@ Work for X-hubbard-response-6x48-dilute on the `research-index` branch. U = 8, p
 Copy `pbf.*`, `hubbf.*`, `mf.py` and `start.py` from `../hubbard-backflow` next to these files, then `bash build.sh`.
 
 The `fast_host.cpp` inside the two packages is put together from the engine files at commit e2b049a of N-04's branch, a faster version with the same amplitudes.
+
+On a machine with a GPU the packages run `jax_host.py`, written for the 8x48 state (branch `claude-q10-hubbard-backflow-20261223`, commit da59803c) and used here unchanged; otherwise the C++. `entry/gpu-tests/` compares the two on a CPU, since we have no GPU: run its scripts from inside a package folder.

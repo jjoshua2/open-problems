@@ -1,0 +1,5 @@
+fresh64: 53.86 Gflop, 3.90 GB accessed, temp 0.34 GB, args 0.01, out 0.33
+step64: 2.93 Gflop, 2.80 GB accessed, temp 0.21 GB, args 0.36, out 0.35
+[('fusion', 190), ('parameter', 61), ('copy', 24), ('dot', 11), ('constant', 6), ('bitcast', 6), ('get-tuple-element', 6), ('custom-call', 2)]
+parents16: 35.89 Gflop, 2.05 GB accessed, temp 0.18 GB, args 0.01, out 0.42
+near1024: 1.58 Gflop, 6.50 GB accessed, temp 1.53 GB, args 0.43, out 0.00
