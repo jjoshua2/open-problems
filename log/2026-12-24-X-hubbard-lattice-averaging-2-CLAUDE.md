@@ -11,8 +11,8 @@ system: Hubbard 8x8, 28+28, U = 8, t' = -0.2 (listed -0.75058); averaging alone 
 outcome: failed
 evidence: own sampling
 branch: claude/project-thread-2u9rd1, folder research/hubbard-lattice-averaging (symtrain.py)
-commit: 004bce6d4ef381443a94ea54120fb38532d1b877
-pr: https://github.com/jjoshua2/open-problems/pull/34
+commit: 78acdde1f6efd54418768b064a57573bc32a9e15
+pr: https://github.com/jjoshua2/open-problems/pull/37
 ---
 
 **What I tried:** training our compact paired state through the sum over 4 shifts and the odd x-y swap, instead of averaging at the end (idea of arXiv 2612.27931). 53 steps, 1,536 samples a step, 1,337 parameters. The response was fitted afterwards on 4,096 samples.
