@@ -1,21 +1,21 @@
 # HEG2D/square_42_P_21_21_10: refitted size-transfer Slater-Jastrow-backflow state
 
-**Update.** This entry first gave -0.08552500 +- 0.00003122 Ha per electron. Direct sampling puts that state at -0.08546103 +- 0.00000846. The entry now carries a refitted, lower state.
+**Update.** The earlier version of this entry gave -0.08560070 +- 0.00000245 Ha per electron. That number stands. Its three-electron term could hold tight clusters of electrons together, but at a weight far too small to matter. The entry now carries a state in which the term is limited for each electron, refitted and measured again.
 
 **State.** A Slater-Jastrow-backflow state carried over from a 26-electron cell, with a fixed eight-step coordinate map, a softened Coulomb amplitude, Gaussian wavelength terms and a contact term. Now refitted at this size and density:
 
 - the pair, charge-shell and spin-shell coefficients, the backflow coefficients, and the strengths of the amplitude terms, which were fixed numbers before;
-- a three-electron term with 78 coefficients: products of bounded neighbor vectors, from Gaussians of six widths, for same and opposite spin.
+- a three-electron term with 78 coefficients: products of bounded neighbor vectors, from Gaussians of six widths, for same and opposite spin. The exponent of each electron, w, enters as c tanh(w / c) with c = 0.5, so it stays bounded for each electron, however crowded the configuration.
 
-The displacement cost of the old layer is now zero. The fit used the linear method over 2 rounds of 15,360 samples each, chosen on held-out chains.
+The displacement cost of the old layer is now zero. The fit used the linear method, starting from the earlier refitted coefficients and with the limit in place, over 2 more rounds of 20,480 samples each, chosen on held-out chains.
 
 ## Measurement
 
-Our own sampler, not the official verifier: -85600.70 +- 2.45 microhartree per electron, from two runs with new seeds (-85602.16 +- 3.57 and -85599.39 +- 3.37), 64 chains and 61,440 samples each. One run started from uniform random positions and one from a jittered grid. The runs came after the fit. Split R-hat is 1.000 or less. The chain moves in the coordinates before the map and accepts with the exact weight, Jacobian included.
+Our own sampler, not the official verifier: -85609.20 +- 2.48 microhartree per electron, from two runs with new seeds (-85611.29 +- 3.46 and -85606.98 +- 3.56), 64 chains and 61,440 samples each. One run started from uniform random positions and one from a jittered grid. The runs came after the fit. Split R-hat is 1.000 or less. The chain moves in the coordinates before the map and accepts with the exact weight, Jacobian included.
 
-This is 158.2 microhartree per electron below the listed variational value, -0.0854425 +- 0.0000008 (the listed Slater-Jastrow-backflow entry by patunz).
+This is 166.7 microhartree per electron below the listed variational value, -0.0854425 +- 0.0000008 (the listed Slater-Jastrow-backflow entry by patunz).
 
-**Checks.** The verifier's antisymmetry and twist gates pass on two configurations. Its Ewald sum and kinetic energy agree with ours on three sampled configurations, to 0.054 microhartree per electron. Its 20 compression maps, in our own code, all pass on 512 samples. The two forms of the kinetic energy differ by 46 +- 34 and -1 +- 38 microhartree per electron in the two runs. The gradient form has a long tail near the nodes, which short runs miss. With that tail summed from its power law, the difference over both runs is -29 +- 22.
+**Checks.** The verifier's antisymmetry and twist gates pass on two configurations. Its Ewald sum and kinetic energy agree with ours on three sampled configurations, to 0.05 microhartree per electron. Its 20 compression maps, in our own code, all pass on 512 samples. In our own crowding test, 84 chains started with a tight cluster of 3 to 22 electrons in an otherwise ordinary configuration, and every cluster dissolved. The two forms of the kinetic energy differ by -46 +- 41 and 2 +- 32 microhartree per electron in the two runs. The gradient form has a long tail near the nodes, which short runs miss. With that tail summed from its power law, the difference over both runs is -46 +- 26.
 
 **Not done.** No full verifier run.
 
@@ -23,110 +23,110 @@ This is 158.2 microhartree per electron below the listed variational value, -0.0
 
 AI systems built, fitted and measured the state, and wrote this text. A person approved the update.
 
-Code and weights: https://github.com/jjoshua2/open-problems/tree/6c3c1d4e3b26a06f7b355ea098964dfa8bc04a83/research/heg2d-ladder/claude-refits/refit-42b10
+Code and weights: https://github.com/jjoshua2/open-problems/tree/ecb63cc928e55d5a86a9a6aeced514326b6e9015/research/heg2d-ladder/claude-refits/refit-42b10
 
 # Sampler output
 
 Each line: block of 1,280 samples, acceptance (exact weight, mean, surrogate), energy and error in microhartree per electron, spread, time.
 
 ## Run 1
-warm [[89.15, -43.06, 0.94], [89.14, -43.06, 0.96], [92.36, -43.06, 0.92], [92.67, -43.06, 0.88], [94.92, 79.79, 0.9], [94.32, 81.38, 0.88], [93.93, 78.72, 0.9], [93.17, 80.62, 0.91], [95.51, 81.76, 0.9], [93.68, 80.8, 0.89]]
-0 acc [0.892 0.892 0.896] E -85611.83 +- 32.2 sd 1105.1 4s
-1 acc [0.897 0.894 0.9  ] E -85592.23 +- 23.51 sd 871.3 4s
-2 acc [0.892 0.892 0.897] E -85576.04 +- 21.82 sd 777.4 4s
-3 acc [0.887 0.89  0.894] E -85569.06 +- 16.88 sd 721.0 4s
-4 acc [0.895 0.891 0.895] E -85600.94 +- 23.88 sd 779.0 4s
-5 acc [0.893 0.895 0.899] E -85621.92 +- 21.58 sd 733.9 4s
-6 acc [0.886 0.894 0.898] E -85611.37 +- 19.58 sd 690.7 4s
-7 acc [0.902 0.896 0.901] E -85578.21 +- 18.79 sd 730.5 4s
-8 acc [0.902 0.895 0.899] E -85567.21 +- 28.48 sd 863.3 4s
-9 acc [0.895 0.897 0.901] E -85597.0 +- 18.99 sd 731.9 4s
-10 acc [0.891 0.895 0.899] E -85569.51 +- 22.23 sd 709.1 4s
-11 acc [0.898 0.894 0.899] E -85636.53 +- 25.62 sd 955.6 4s
-12 acc [0.892 0.892 0.897] E -85576.92 +- 22.32 sd 798.7 5s
-13 acc [0.89  0.89  0.895] E -85631.43 +- 29.07 sd 1024.1 4s
-14 acc [0.893 0.894 0.899] E -85619.07 +- 27.36 sd 906.1 4s
-15 acc [0.893 0.891 0.895] E -85583.88 +- 22.56 sd 899.3 4s
-16 acc [0.89  0.889 0.893] E -85627.04 +- 27.73 sd 950.1 4s
-17 acc [0.897 0.897 0.902] E -85567.34 +- 20.25 sd 734.0 5s
-18 acc [0.901 0.895 0.9  ] E -85593.04 +- 27.45 sd 945.8 5s
-19 acc [0.888 0.892 0.896] E -85582.26 +- 23.39 sd 697.7 5s
-20 acc [0.898 0.899 0.904] E -85618.0 +- 21.23 sd 747.0 5s
-21 acc [0.896 0.894 0.899] E -85653.21 +- 23.99 sd 958.9 5s
-22 acc [0.898 0.892 0.896] E -85601.41 +- 27.52 sd 929.2 5s
-23 acc [0.89  0.893 0.897] E -85648.03 +- 24.31 sd 776.4 4s
-24 acc [0.887 0.894 0.899] E -85645.19 +- 30.69 sd 1055.8 4s
-25 acc [0.89  0.893 0.897] E -85618.2 +- 26.83 sd 857.5 5s
-26 acc [0.901 0.898 0.902] E -85627.75 +- 26.22 sd 869.3 10s
-27 acc [0.899 0.896 0.9  ] E -85603.79 +- 21.51 sd 810.1 5s
-28 acc [0.895 0.898 0.902] E -85604.32 +- 22.87 sd 883.8 5s
-29 acc [0.893 0.89  0.896] E -85576.9 +- 18.69 sd 786.9 4s
-30 acc [0.885 0.892 0.897] E -85621.31 +- 22.29 sd 732.8 5s
-31 acc [0.897 0.896 0.9  ] E -85651.35 +- 29.28 sd 943.9 5s
-32 acc [0.903 0.895 0.899] E -85592.84 +- 18.27 sd 723.1 5s
-33 acc [0.893 0.891 0.895] E -85589.29 +- 25.07 sd 886.3 4s
-34 acc [0.893 0.889 0.893] E -85591.27 +- 19.12 sd 719.1 4s
-35 acc [0.903 0.895 0.899] E -85580.28 +- 20.56 sd 754.6 3s
-36 acc [0.89  0.893 0.897] E -85576.66 +- 23.94 sd 793.7 4s
-37 acc [0.892 0.894 0.899] E -85554.34 +- 21.28 sd 740.2 4s
-38 acc [0.891 0.897 0.902] E -85579.93 +- 21.1 sd 777.6 8s
-39 acc [0.9   0.895 0.899] E -85610.2 +- 28.25 sd 919.7 9s
-40 acc [0.895 0.896 0.902] E -85599.96 +- 19.39 sd 841.0 8s
-41 acc [0.894 0.893 0.897] E -85611.79 +- 19.54 sd 748.0 7s
-42 acc [0.892 0.894 0.898] E -85592.7 +- 18.57 sd 744.3 7s
-43 acc [0.899 0.898 0.902] E -85599.83 +- 31.68 sd 1056.2 7s
-44 acc [0.897 0.892 0.896] E -85645.37 +- 23.41 sd 892.6 7s
-45 acc [0.892 0.897 0.903] E -85589.84 +- 22.79 sd 847.1 7s
-46 acc [0.899 0.898 0.902] E -85615.56 +- 24.76 sd 777.2 7s
-47 acc [0.893 0.895 0.9  ] E -85591.64 +- 27.55 sd 865.1 7s
+warm [[93.32, 73.83, 0.96], [93.87, 85.91, 0.98], [95.91, 76.96, 0.95], [96.04, 82.35, 0.89], [96.31, 83.37, 0.87], [95.86, 84.11, 0.88], [97.37, 83.13, 0.91], [97.48, 84.15, 0.91], [97.19, 86.61, 0.91], [96.77, 80.86, 0.88]]
+0 acc [0.902 0.899 0.904] E -85628.22 +- 34.99 sd 1315.0 4s
+1 acc [0.894 0.889 0.893] E -85679.51 +- 32.92 sd 1185.4 4s
+2 acc [0.895 0.89  0.894] E -85605.2 +- 32.29 sd 1072.1 4s
+3 acc [0.89  0.888 0.893] E -85578.26 +- 18.8 sd 779.6 4s
+4 acc [0.891 0.891 0.895] E -85621.62 +- 24.67 sd 813.2 4s
+5 acc [0.897 0.895 0.899] E -85583.04 +- 26.03 sd 861.4 4s
+6 acc [0.883 0.887 0.893] E -85584.08 +- 19.88 sd 791.9 4s
+7 acc [0.891 0.887 0.891] E -85613.61 +- 30.96 sd 1198.1 4s
+8 acc [0.887 0.889 0.893] E -85567.67 +- 27.27 sd 883.2 4s
+9 acc [0.891 0.893 0.899] E -85600.16 +- 24.34 sd 872.9 4s
+10 acc [0.891 0.891 0.895] E -85604.63 +- 31.59 sd 1095.5 4s
+11 acc [0.889 0.892 0.897] E -85603.11 +- 23.76 sd 932.6 4s
+12 acc [0.892 0.894 0.899] E -85584.19 +- 20.25 sd 862.0 4s
+13 acc [0.881 0.888 0.893] E -85640.76 +- 29.36 sd 1082.9 4s
+14 acc [0.891 0.889 0.895] E -85592.58 +- 21.49 sd 839.3 4s
+15 acc [0.892 0.892 0.896] E -85605.4 +- 30.25 sd 1020.9 4s
+16 acc [0.885 0.89  0.895] E -85621.73 +- 27.69 sd 996.0 4s
+17 acc [0.892 0.897 0.902] E -85603.84 +- 27.0 sd 1028.2 4s
+18 acc [0.889 0.892 0.898] E -85619.03 +- 32.44 sd 1076.4 4s
+19 acc [0.88  0.889 0.894] E -85612.11 +- 25.99 sd 955.3 4s
+20 acc [0.894 0.896 0.901] E -85609.45 +- 31.7 sd 918.7 4s
+21 acc [0.899 0.897 0.902] E -85590.34 +- 23.3 sd 849.1 4s
+22 acc [0.897 0.891 0.896] E -85638.41 +- 30.83 sd 973.7 4s
+23 acc [0.889 0.891 0.897] E -85621.24 +- 26.05 sd 968.4 4s
+24 acc [0.891 0.892 0.896] E -85617.89 +- 29.55 sd 1064.0 4s
+25 acc [0.894 0.892 0.897] E -85594.08 +- 23.65 sd 871.7 4s
+26 acc [0.886 0.887 0.893] E -85665.56 +- 30.48 sd 1204.8 4s
+27 acc [0.893 0.891 0.896] E -85603.6 +- 25.27 sd 967.9 4s
+28 acc [0.892 0.896 0.902] E -85588.23 +- 27.36 sd 953.3 4s
+29 acc [0.896 0.896 0.9  ] E -85625.9 +- 29.32 sd 1063.0 4s
+30 acc [0.893 0.896 0.9  ] E -85630.99 +- 19.42 sd 880.1 4s
+31 acc [0.895 0.895 0.899] E -85593.97 +- 23.82 sd 897.6 4s
+32 acc [0.893 0.894 0.899] E -85590.95 +- 26.48 sd 984.3 4s
+33 acc [0.894 0.898 0.902] E -85604.69 +- 26.33 sd 931.5 4s
+34 acc [0.894 0.892 0.897] E -85653.75 +- 31.55 sd 1235.5 4s
+35 acc [0.899 0.893 0.897] E -85662.6 +- 34.15 sd 1103.9 4s
+36 acc [0.895 0.895 0.899] E -85580.7 +- 21.25 sd 756.4 4s
+37 acc [0.891 0.895 0.899] E -85647.74 +- 32.48 sd 1126.1 4s
+38 acc [0.889 0.891 0.897] E -85602.35 +- 28.39 sd 937.8 4s
+39 acc [0.89  0.891 0.895] E -85601.79 +- 24.8 sd 900.0 4s
+40 acc [0.884 0.892 0.898] E -85566.85 +- 19.34 sd 706.3 4s
+41 acc [0.899 0.894 0.899] E -85605.27 +- 27.29 sd 901.0 4s
+42 acc [0.903 0.897 0.9  ] E -85590.64 +- 22.91 sd 712.2 4s
+43 acc [0.883 0.886 0.89 ] E -85609.41 +- 26.12 sd 1028.6 4s
+44 acc [0.899 0.893 0.898] E -85581.97 +- 28.29 sd 897.5 4s
+45 acc [0.885 0.891 0.895] E -85643.65 +- 26.89 sd 1018.4 4s
+46 acc [0.885 0.889 0.893] E -85650.5 +- 27.06 sd 932.8 4s
+47 acc [0.882 0.89  0.895] E -85620.67 +- 23.98 sd 930.4 4s
 
 ## Run 2
-warm [[92.64, 79.16, 0.98], [92.86, 79.94, 0.97], [92.96, 74.88, 0.95], [94.37, 82.32, 0.91], [94.41, 83.21, 0.89], [94.38, 80.29, 0.91], [94.87, 79.63, 0.89], [94.97, 84.19, 0.9], [94.35, 82.48, 0.91], [95.0, 81.47, 0.89]]
-0 acc [0.89  0.893 0.897] E -85611.78 +- 24.16 sd 761.3 7s
-1 acc [0.888 0.89  0.895] E -85583.52 +- 22.55 sd 842.0 3s
-2 acc [0.891 0.894 0.898] E -85616.53 +- 26.92 sd 960.4 6s
-3 acc [0.895 0.895 0.9  ] E -85626.59 +- 31.78 sd 1032.7 7s
-4 acc [0.891 0.893 0.896] E -85605.59 +- 20.11 sd 859.9 8s
-5 acc [0.883 0.888 0.892] E -85609.19 +- 22.34 sd 843.2 8s
-6 acc [0.892 0.893 0.898] E -85590.0 +- 22.19 sd 900.7 10s
-7 acc [0.892 0.896 0.9  ] E -85610.76 +- 31.43 sd 1068.4 9s
-8 acc [0.886 0.894 0.898] E -85587.13 +- 28.1 sd 935.5 10s
-9 acc [0.896 0.897 0.902] E -85577.94 +- 24.73 sd 819.7 8s
-10 acc [0.886 0.889 0.894] E -85561.27 +- 17.93 sd 719.1 8s
-11 acc [0.891 0.892 0.897] E -85611.76 +- 25.76 sd 893.2 7s
-12 acc [0.892 0.894 0.897] E -85576.35 +- 23.79 sd 835.7 4s
-13 acc [0.888 0.887 0.891] E -85583.84 +- 18.78 sd 637.8 4s
-14 acc [0.902 0.895 0.899] E -85565.61 +- 19.21 sd 732.7 4s
-15 acc [0.9   0.897 0.9  ] E -85556.3 +- 24.57 sd 820.6 4s
-16 acc [0.889 0.894 0.897] E -85545.1 +- 21.25 sd 709.1 3s
-17 acc [0.887 0.893 0.898] E -85623.35 +- 29.53 sd 950.8 4s
-18 acc [0.89  0.894 0.899] E -85586.61 +- 18.92 sd 688.0 4s
-19 acc [0.898 0.892 0.896] E -85547.85 +- 22.8 sd 831.5 4s
-20 acc [0.897 0.898 0.902] E -85586.72 +- 22.53 sd 776.8 4s
-21 acc [0.893 0.893 0.897] E -85605.87 +- 30.17 sd 1057.4 4s
-22 acc [0.886 0.891 0.896] E -85595.69 +- 19.48 sd 691.5 4s
-23 acc [0.885 0.893 0.898] E -85658.82 +- 26.47 sd 916.3 4s
-24 acc [0.898 0.898 0.902] E -85615.71 +- 22.99 sd 794.4 3s
-25 acc [0.897 0.894 0.898] E -85635.68 +- 21.21 sd 770.4 4s
-26 acc [0.893 0.896 0.901] E -85621.51 +- 24.22 sd 952.0 4s
-27 acc [0.897 0.896 0.9  ] E -85622.05 +- 27.03 sd 910.1 5s
-28 acc [0.903 0.899 0.903] E -85582.91 +- 17.53 sd 683.5 4s
-29 acc [0.893 0.891 0.895] E -85555.7 +- 22.26 sd 718.0 4s
-30 acc [0.897 0.895 0.9  ] E -85613.71 +- 23.85 sd 943.6 4s
-31 acc [0.901 0.891 0.896] E -85609.37 +- 28.04 sd 933.4 4s
-32 acc [0.906 0.897 0.902] E -85634.43 +- 24.48 sd 949.0 4s
-33 acc [0.9   0.893 0.897] E -85576.56 +- 20.43 sd 714.8 5s
-34 acc [0.9   0.896 0.901] E -85613.64 +- 19.57 sd 782.2 5s
-35 acc [0.896 0.893 0.897] E -85576.42 +- 17.98 sd 696.7 5s
-36 acc [0.903 0.898 0.903] E -85648.14 +- 30.07 sd 964.5 5s
-37 acc [0.886 0.891 0.897] E -85606.08 +- 21.48 sd 838.8 4s
-38 acc [0.889 0.894 0.899] E -85619.14 +- 25.51 sd 897.6 4s
-39 acc [0.887 0.89  0.895] E -85590.36 +- 26.79 sd 904.5 4s
-40 acc [0.893 0.893 0.897] E -85639.79 +- 27.11 sd 1015.0 4s
-41 acc [0.898 0.894 0.899] E -85574.91 +- 21.81 sd 718.2 4s
-42 acc [0.888 0.894 0.898] E -85621.11 +- 28.84 sd 1043.0 4s
-43 acc [0.903 0.894 0.899] E -85581.74 +- 21.37 sd 851.4 3s
-44 acc [0.897 0.895 0.9  ] E -85613.22 +- 22.5 sd 845.4 4s
-45 acc [0.909 0.9   0.905] E -85594.18 +- 21.89 sd 747.1 4s
-46 acc [0.898 0.9   0.904] E -85606.21 +- 24.24 sd 888.8 4s
-47 acc [0.897 0.894 0.898] E -85594.14 +- 23.08 sd 840.2 4s
+warm [[94.89, 82.39, 0.98], [95.38, 82.78, 0.97], [96.13, 78.83, 0.95], [96.55, 81.87, 0.9], [97.06, 83.6, 0.88], [96.22, 80.41, 0.89], [96.3, 78.45, 0.89], [96.58, 86.82, 0.89], [96.22, 84.31, 0.88], [96.32, 83.78, 0.89]]
+0 acc [0.893 0.894 0.898] E -85624.02 +- 33.35 sd 1111.3 4s
+1 acc [0.899 0.893 0.899] E -85602.87 +- 21.01 sd 839.9 4s
+2 acc [0.898 0.894 0.898] E -85601.21 +- 27.02 sd 859.0 4s
+3 acc [0.891 0.894 0.899] E -85598.56 +- 26.3 sd 923.8 4s
+4 acc [0.89  0.891 0.896] E -85587.84 +- 33.7 sd 1002.7 4s
+5 acc [0.887 0.892 0.897] E -85590.8 +- 23.81 sd 891.8 4s
+6 acc [0.889 0.894 0.899] E -85599.27 +- 15.99 sd 681.0 4s
+7 acc [0.888 0.891 0.895] E -85608.64 +- 29.26 sd 1085.4 4s
+8 acc [0.886 0.888 0.893] E -85587.38 +- 20.53 sd 800.8 4s
+9 acc [0.897 0.893 0.898] E -85671.42 +- 36.79 sd 1289.9 4s
+10 acc [0.897 0.898 0.903] E -85603.3 +- 27.06 sd 932.1 4s
+11 acc [0.889 0.896 0.901] E -85591.99 +- 23.23 sd 887.2 4s
+12 acc [0.894 0.893 0.898] E -85602.96 +- 29.59 sd 1010.9 4s
+13 acc [0.895 0.89  0.895] E -85601.97 +- 26.0 sd 915.9 4s
+14 acc [0.887 0.889 0.893] E -85602.88 +- 19.84 sd 735.4 4s
+15 acc [0.896 0.891 0.896] E -85637.88 +- 30.13 sd 1030.6 4s
+16 acc [0.888 0.894 0.898] E -85634.33 +- 24.12 sd 799.3 4s
+17 acc [0.884 0.889 0.894] E -85575.93 +- 31.45 sd 1003.0 4s
+18 acc [0.886 0.894 0.899] E -85585.44 +- 23.51 sd 911.8 4s
+19 acc [0.887 0.885 0.889] E -85619.49 +- 20.27 sd 819.6 4s
+20 acc [0.892 0.891 0.896] E -85570.92 +- 23.21 sd 847.7 4s
+21 acc [0.892 0.892 0.897] E -85606.38 +- 27.68 sd 986.0 4s
+22 acc [0.885 0.891 0.896] E -85606.0 +- 30.69 sd 995.5 4s
+23 acc [0.891 0.892 0.896] E -85584.49 +- 23.66 sd 816.2 4s
+24 acc [0.895 0.896 0.901] E -85615.31 +- 27.68 sd 1003.7 4s
+25 acc [0.899 0.888 0.892] E -85597.95 +- 28.33 sd 1007.9 4s
+26 acc [0.897 0.897 0.902] E -85648.66 +- 24.14 sd 968.6 4s
+27 acc [0.898 0.895 0.9  ] E -85615.3 +- 21.23 sd 774.8 4s
+28 acc [0.906 0.896 0.901] E -85640.9 +- 23.16 sd 881.0 4s
+29 acc [0.888 0.888 0.892] E -85625.04 +- 21.98 sd 905.4 4s
+30 acc [0.889 0.891 0.896] E -85603.02 +- 26.28 sd 979.3 4s
+31 acc [0.892 0.891 0.896] E -85536.5 +- 22.78 sd 897.5 4s
+32 acc [0.897 0.893 0.898] E -85638.83 +- 32.24 sd 1130.3 4s
+33 acc [0.891 0.892 0.898] E -85564.48 +- 24.35 sd 875.3 4s
+34 acc [0.894 0.893 0.899] E -85617.09 +- 32.38 sd 1091.6 4s
+35 acc [0.903 0.894 0.899] E -85619.87 +- 24.01 sd 854.9 4s
+36 acc [0.899 0.899 0.904] E -85622.32 +- 25.98 sd 845.5 4s
+37 acc [0.888 0.891 0.896] E -85604.85 +- 23.12 sd 893.2 4s
+38 acc [0.89  0.888 0.894] E -85587.59 +- 18.15 sd 735.9 4s
+39 acc [0.888 0.892 0.897] E -85596.21 +- 18.16 sd 770.3 4s
+40 acc [0.882 0.887 0.893] E -85612.71 +- 25.45 sd 881.8 4s
+41 acc [0.899 0.896 0.899] E -85653.57 +- 26.69 sd 949.2 4s
+42 acc [0.889 0.893 0.898] E -85584.22 +- 18.87 sd 843.7 4s
+43 acc [0.9   0.892 0.895] E -85627.39 +- 27.56 sd 1037.5 4s
+44 acc [0.887 0.886 0.89 ] E -85664.57 +- 36.79 sd 1173.0 4s
+45 acc [0.891 0.895 0.9  ] E -85560.93 +- 20.92 sd 744.5 4s
+46 acc [0.895 0.894 0.898] E -85596.45 +- 29.54 sd 1012.1 4s
+47 acc [0.886 0.888 0.892] E -85605.37 +- 26.04 sd 1003.2 4s
