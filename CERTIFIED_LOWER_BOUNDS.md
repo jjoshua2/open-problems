@@ -1215,3 +1215,44 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | BoseHubbard/square_400_P_b400_U16.8 | -8510/10000 | -3404000/10000 | BOSE-24 | ready; improves BOSE-23R |
 | BoseHubbard/square_64_P_b64_U17 | -8410/10000 | -538240/10000 | BOSE-24 | ready; improves BOSE-23R |
 | BoseHubbard/square_100_P_b100_U20 | -6980/10000 | -698000/10000 | BOSE-24 | ready; improves BOSE-23R |
+
+## HEG3D-BALLMIX — original finite compact charge-mixture transfer, 34 tighter existing lower bounds
+
+[Full proof, signed Fourier arithmetic, exact rational charge mixture, 37-case screen and selected replays](https://github.com/jjoshua2/open-problems/tree/6c72bd4a883a767040b423e0ad27c4cb342c2a7f/research/certified-heg3d-ball-mixture-finite), archive `6c72bd4a883a767040b423e0ad27c4cb342c2a7f`. Thirty-four of 37 tested SC/Gamma equal-spin finite QMBL gases improved over the strongest earlier registry floors: 22/23 N=14, 9/10 N=54, 3/4 N=246. The three misses are preserved as negative controls. Uses positive compact radial smearing and the exact periodic Ewald pair/self/background identity, not an infinite-volume floor substituted into a finite system; omitted image terms are nonnegative. Signed Fourier coefficients, finite CAR normalization and Pauli filling are checked with rigorous outward interval/rational arithmetic. Underlying multimode CAR theorem/witness credited to detochenko #350635; original positive solid-ball mixture and finite transfer jjoshua2. Every exact floor and total independently compared to metadata and prior; second CPU replay reproduced all 34 floors exactly. No new distinct instances, upper records, or accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 530083/5000 | 3710581/2500 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.2 | 12492739/500000 | 87449173/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.3 | 10429691/1000000 | 73007837/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.4 | 5487033/1000000 | 38409231/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.5 | 1634357/500000 | 11440499/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.6 | 2101199/1000000 | 14708393/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.7 | 354941/250000 | 2484587/125000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.8 | 49593/50000 | 347151/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_0.9 | 88321/125000 | 618247/62500 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_1 | 507213/1000000 | 3550491/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_2 | -64819/1000000 | -453733/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_4 | -119057/1000000 | -833399/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_5 | -6853/62500 | -47971/31250 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_6 | -99743/1000000 | -698201/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_7 | -90883/1000000 | -636181/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_8 | -83007/1000000 | -581049/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_9 | -38187/500000 | -267309/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_10 | -70607/1000000 | -494249/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_15 | -51073/1000000 | -357511/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_20 | -1997/50000 | -13979/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_30 | -2783/100000 | -19481/50000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_14_P_7_7_40 | -1067/50000 | -7469/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_0.5 | 3054291/1000000 | 82465857/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_1 | 114763/250000 | 3098601/125000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_2 | -76713/1000000 | -2071251/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_4 | -122409/1000000 | -3305043/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_5 | -55969/500000 | -1511163/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_7.5 | -21931/250000 | -592137/125000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_10 | -35533/500000 | -959391/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_15 | -5123/100000 | -138321/50000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_20 | -1999/50000 | -53973/25000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_5 | -55623/500000 | -6841629/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_10 | -35531/500000 | -4370313/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_20 | -39991/1000000 | -4918893/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
