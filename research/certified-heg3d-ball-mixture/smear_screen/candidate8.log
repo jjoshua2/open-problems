@@ -1,0 +1,7 @@
+screen shell 0 / 150
+screen shell 30 / 150
+screen shell 60 / 150
+screen shell 90 / 150
+screen shell 120 / 150
+{"kind": "gauss", "R_or_a": 0.37, "b": 1.0000860871027546, "mu_bare": 2.679340301633198, "screen_estimated_lower_functional": 0.5009653658926868, "sub": 8}
+{"kind": "ballmix", "fixed_rational_candidate": true, "b": 0.999402, "mu_bare": 2.679724, "screen_estimated_lower_functional": 0.5011302898412517, "sub": 8}

@@ -1,0 +1,48 @@
+screen shell 0 / 150
+screen shell 30 / 150
+screen shell 60 / 150
+screen shell 90 / 150
+screen shell 120 / 150
+{"kind": "gauss", "R_or_a": 0.37, "b": 1.0000860210975189, "mu_bare": 2.6793387874253844, "screen_estimated_lower_functional": 0.5009754453872106, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.2, 0.5, 0.2], "b": 1.0026536521810407, "mu_bare": 2.599038061009309, "screen_estimated_lower_functional": 0.44284634701754033, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.2, 0.5, 0.2], "b": 0.9324321449279144, "mu_bare": 2.479970897537082, "screen_estimated_lower_functional": 0.47725790675865143, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.2, 0.5, 0.5], "b": 0.9707055619648374, "mu_bare": 2.928423279243687, "screen_estimated_lower_functional": 0.2980386882448125, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.2, 0.5, 0.5], "b": 0.9859142976852915, "mu_bare": 2.8065986224668533, "screen_estimated_lower_functional": 0.42208473494088183, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.2, 0.5, 0.8], "b": 0.9351014241373569, "mu_bare": 3.16738418205823, "screen_estimated_lower_functional": 0.06158831137360243, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.2, 0.5, 0.8], "b": 0.9423237068363136, "mu_bare": 3.1136044769438955, "screen_estimated_lower_functional": 0.16371407732140564, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.25, 0.45, 0.2], "b": 1.0021675571133393, "mu_bare": 2.6145501165315217, "screen_estimated_lower_functional": 0.4870607181873281, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.25, 0.45, 0.2], "b": 0.9809629801505475, "mu_bare": 2.554916043282261, "screen_estimated_lower_functional": 0.49149167785827874, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.25, 0.45, 0.5], "b": 0.9801054585069009, "mu_bare": 2.8448886329228693, "screen_estimated_lower_functional": 0.43894136416929574, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.25, 0.45, 0.5], "b": 0.987976392861489, "mu_bare": 2.7805902299391834, "screen_estimated_lower_functional": 0.47667842477076083, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.25, 0.45, 0.8], "b": 0.9538846355277641, "mu_bare": 3.0252922281845107, "screen_estimated_lower_functional": 0.3389948008995468, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.25, 0.45, 0.8], "b": 0.9579026716280964, "mu_bare": 2.9942895664811866, "screen_estimated_lower_functional": 0.37315837877956426, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.45, 0.2], "b": 0.9760975654206215, "mu_bare": 2.5474185177652457, "screen_estimated_lower_functional": 0.49062202874930094, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.45, 0.2], "b": 0.9565152152764803, "mu_bare": 2.5155553422897556, "screen_estimated_lower_functional": 0.48693460945780165, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.45, 0.5], "b": 0.9963484385349803, "mu_bare": 2.718258141964444, "screen_estimated_lower_functional": 0.4922985322439839, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.45, 0.5], "b": 1.0002396975056724, "mu_bare": 2.6787667659566914, "screen_estimated_lower_functional": 0.49862015897445955, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.45, 0.8], "b": 0.9763324259606361, "mu_bare": 2.8602838171203384, "screen_estimated_lower_functional": 0.46327974761531976, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.45, 0.8], "b": 0.9788340232714836, "mu_bare": 2.8402779333440904, "screen_estimated_lower_functional": 0.4726047503487236, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.5, 0.2], "b": 0.9168085388061088, "mu_bare": 2.456661730767511, "screen_estimated_lower_functional": 0.4785579367571481, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.5, 0.2], "b": 0.8836685583567763, "mu_bare": 2.4068901576746518, "screen_estimated_lower_functional": 0.46999869380040793, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.5, 0.5], "b": 1.000669411363922, "mu_bare": 2.666086712612408, "screen_estimated_lower_functional": 0.4909572476082713, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.5, 0.5], "b": 1.0025016872200407, "mu_bare": 2.6022397389255483, "screen_estimated_lower_functional": 0.49497376120968717, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.5, 0.8], "b": 0.9792359596357832, "mu_bare": 2.8422168976124107, "screen_estimated_lower_functional": 0.46613078714658185, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.5, 0.8], "b": 0.9832155936138068, "mu_bare": 2.8111240166978817, "screen_estimated_lower_functional": 0.4783798656593873, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.35, 0.5, 0.2], "b": 0.878146806899901, "mu_bare": 2.399333359215194, "screen_estimated_lower_functional": 0.46922757675766713, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.35, 0.5, 0.2], "b": 0.8601084899419668, "mu_bare": 2.373428504418631, "screen_estimated_lower_functional": 0.4619586071558546, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.35, 0.5, 0.5], "b": 0.9717923036241168, "mu_bare": 2.5408256684330133, "screen_estimated_lower_functional": 0.48989512718955563, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.35, 0.5, 0.5], "b": 0.9506409262990833, "mu_bare": 2.5066695749628285, "screen_estimated_lower_functional": 0.48577251809485145, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.35, 0.5, 0.8], "b": 1.000407779894508, "mu_bare": 2.6743573365049134, "screen_estimated_lower_functional": 0.49936879773120146, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.35, 0.5, 0.8], "b": 1.000971196610196, "mu_bare": 2.6547968718924655, "screen_estimated_lower_functional": 0.499845583693345, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.25, 0.6, 0.2], "b": 0.8717405885384895, "mu_bare": 2.3965461851494507, "screen_estimated_lower_functional": 0.4524289717779564, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.25, 0.6, 0.2], "b": 0.7844023153069024, "mu_bare": 2.277200501492036, "screen_estimated_lower_functional": 0.44481593117178586, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.25, 0.6, 0.5], "b": 0.9975094367959528, "mu_bare": 2.7280627417163554, "screen_estimated_lower_functional": 0.44049396224235027, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.25, 0.6, 0.5], "b": 0.9933893201136667, "mu_bare": 2.578790924765209, "screen_estimated_lower_functional": 0.47472939490397414, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.25, 0.6, 0.8], "b": 0.9607659366742101, "mu_bare": 2.9866528651899973, "screen_estimated_lower_functional": 0.34908972229591195, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.25, 0.6, 0.8], "b": 0.9697846288569693, "mu_bare": 2.9204946910784817, "screen_estimated_lower_functional": 0.3999460369718001, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.6, 0.2], "b": 0.8241066910827948, "mu_bare": 2.3300732923391236, "screen_estimated_lower_functional": 0.4550344280888453, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.6, 0.2], "b": 0.7599202958654355, "mu_bare": 2.2466876322542157, "screen_estimated_lower_functional": 0.4369664425230346, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.6, 0.5], "b": 0.9978149663242137, "mu_bare": 2.5870908217846647, "screen_estimated_lower_functional": 0.47981303503098593, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.6, 0.5], "b": 0.9322199467444007, "mu_bare": 2.4809170135606387, "screen_estimated_lower_functional": 0.4797113021456558, "sub": 4}
+{"kind": "mixpot", "R_or_a": [0.3, 0.6, 0.8], "b": 0.9836391945682487, "mu_bare": 2.8154230592348486, "screen_estimated_lower_functional": 0.46730480446458456, "sub": 4}
+{"kind": "mixcharge", "R_or_a": [0.3, 0.6, 0.8], "b": 0.9906587128178233, "mu_bare": 2.7620204656977148, "screen_estimated_lower_functional": 0.4833470109070577, "sub": 4}
