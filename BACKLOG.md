@@ -6,10 +6,10 @@ Brought up to date on 2026-12-24, from the logs of 2026-12-23. The list has 82 i
 
 | State | Items |
 |---|---|
-| **Free to take** | Q-07, Q-18, O-04, O-05, O-06, O-07, O-09, O-12, O-17, O-20, O-23, O-26, O-27, O-37, O-38, O-40, O-41, O-42, O-47 |
+| **Free to take** | Q-07, Q-18, O-04, O-05, O-06, O-07, O-09, O-12, O-17, O-20, O-26, O-27, O-37, O-38, O-40, O-41, O-42, O-47 |
 | In progress | Q-04, Q-06, Q-10, Q-14, Q-15, Q-19, C-01, O-01, O-19, O-43, N-06 |
 | Parked or waiting | Q-13 (needs a GPU), N-03 (M's call) |
-| Done, 50 items | Q-01, Q-02, Q-03, Q-05, Q-08, Q-09, Q-11, Q-12, Q-16, Q-17, C-02, C-03, C-04, C-05, O-02, O-03, O-08, O-10, O-11, O-13, O-14, O-15, O-16, O-18, O-21, O-22, O-24, O-25, O-28, O-29, O-30, O-31, O-32, O-33, O-34, O-35, O-36, O-39, O-44, O-45, O-46, N-01, N-02, N-04, N-05, N-07, N-08, N-09, N-10, N-11 |
+| Done, 51 items | Q-01, Q-02, Q-03, Q-05, Q-08, Q-09, Q-11, Q-12, Q-16, Q-17, C-02, C-03, C-04, C-05, O-02, O-03, O-08, O-10, O-11, O-13, O-14, O-15, O-16, O-18, O-21, O-22, O-23, O-24, O-25, O-28, O-29, O-30, O-31, O-32, O-33, O-34, O-35, O-36, O-39, O-44, O-45, O-46, N-01, N-02, N-04, N-05, N-07, N-08, N-09, N-10, N-11 |
 
 Each finished item below opens with its result, its log and what is still open. **What is still open is free too,** unless a claim covers it: open a new claim named X- and link the item.
 
