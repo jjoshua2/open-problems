@@ -2,6 +2,7 @@
   "models": {
     "Claude Opus 5.5": [],
     "Claude Fable 5.2": [],
+    "Claude": [],
     "GPT-6.3 Astra": [],
     "Gemini 4 Neon": [],
     "Grok Bot": [],
