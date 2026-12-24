@@ -31,9 +31,9 @@ class Resp:
     def run(s, coef, c0, conf, rng, burn=0, ns=1, thin=1, pswap=0.35, pany=0.05, every=4, single=False, eloc=True):
         nc, L = conf.shape; oc = np.empty((ns, nc, L), np.int8); oe = np.full((ns, nc), np.nan); ol = oe.copy(); info = np.zeros(4); p = s.st.pars(); coef = np.ascontiguousarray(coef, np.float64); assert coef.size == s.P
         lib.rrun(C(int(single)), ctypes.byref(p), ctypes.byref(s.q), P(coef), D(c0), C(nc), P(conf), P(rng), C(burn), C(ns), C(thin), D(pswap), D(pany), C(every), P(oc), P(oe if eloc else None), P(ol), P(info)); return oc, oe, ol, info
-def run32(R, coef, c0, conf, rng, ns=1, thin=1, every=8):
-    """chains in double precision, local energies in single, again in double where they stand out"""
-    oc, _, ol, info = R.run(coef, c0, conf, rng, ns=ns, thin=thin, every=every, eloc=False); q = oc.reshape(-1, oc.shape[2]); one = lambda x, single: R.run(coef, c0, np.ascontiguousarray(x).copy(), H.seeds(len(x), 1), ns=1, thin=0, single=single)[1][0]
+def run32(R, coef, c0, conf, rng, ns=1, thin=1, every=8, chains32=False):
+    """chains in double precision (chains32: single), local energies in single, again in double where they stand out"""
+    oc, _, ol, info = R.run(coef, c0, conf, rng, ns=ns, thin=thin, every=4 if chains32 else every, eloc=False, single=chains32); q = oc.reshape(-1, oc.shape[2]); one = lambda x, single: R.run(coef, c0, np.ascontiguousarray(x).copy(), H.seeds(len(x), 1), ns=1, thin=0, single=single)[1][0]
     e = one(q, True); m = np.median(e); far = np.flatnonzero(~(abs(e - m) < 5 * 1.4826 * np.median(abs(e - m)))); R.far = (len(far), 0.0)
     if len(far): x = one(q[far], False); R.far = (len(far), np.nanmax(abs(x - e[far]))); e[far] = x
     return oc, e.reshape(oc.shape[:2]), ol, info

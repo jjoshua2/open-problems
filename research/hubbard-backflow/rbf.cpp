@@ -199,7 +199,7 @@ int rfeat(const Pars* p, const RPars* q, int n, const int8_t* conf, int K, const
 int rgrad(const Pars* p, const RPars* q, const double* bmat, const double* coef, double c0, int n, const int8_t* conf, double* ol, double* osh, int* osg, int nP, const int* cb, const int* cf0, const int* cfm, const int* chop, const int* ckap, const int* cja, const int* cO, const float* gO, const int* cJ, float* O, int K, const int* lab, float* F) {
   Model m; *(Pars*)&m = *p; m.prep(); tables(); scipy_openblas_set_num_threads64_(1); const int L = m.L, C = 2 * L, KB = m.KB, N = m.N; int bad = 0; const size_t P = (size_t)q->ncl * q->nsh * NTOT;
   #pragma omp parallel reduction(+ : bad)
-  { RChain<double> c; c.init(&m, q, coef, c0); std::vector<double> H((size_t)C * C), g(nP + 1), f(P), fc(K + 1), Lam((size_t)C * C), LT((size_t)C * C), U((size_t)N * C), W1((size_t)N * C), W2((size_t)N * C), TR((size_t)C * C), TE((size_t)N * C), G1((size_t)C * C), G2((size_t)C * C), wt(L);
+  { RChain<double> c; c.init(&m, q, coef, c0); std::vector<double> H((size_t)C * C), g(nP + 1), f(P), fc(K + 1), Lam((size_t)C * C), LT((size_t)C * C), U((size_t)N * C), W1((size_t)N * C), W2((size_t)N * C), TR((size_t)C * C), TE((size_t)N * C), G1((size_t)C * C), G2((size_t)C * C), wt(L), TT((size_t)C * C); std::vector<std::pair<int, int>> nz;
     #pragma omp for schedule(dynamic, 1)
     for (int z = 0; z < n; z++) {
       memcpy(c.s.data(), conf + (size_t)z * L, L); float* Oz = O + (size_t)z * nP; if (!c.refresh()) { bad++; ol[z] = -INFINITY; osh[z] = 0; osg[z] = 0; memset(Oz, 0, sizeof(float) * nP); memset(F + (size_t)z * K, 0, sizeof(float) * K); continue; }
@@ -211,12 +211,14 @@ int rgrad(const Pars* p, const RPars* q, const double* bmat, const double* coef,
         for (int b = 0; b < 4; b++) for (int e = 0; e < 4; e++) { Du& x = v[4 * b + e]; memset(x.d, 0, sizeof x.d); x.v = c.Gl[(size_t)(4 * sl[b] + e) * L + st_[b]]; x.d[4 * b + e] = 1; }
         Du r = bond<Du>(cf, v, v + 4, v + 8, v + 12, q->eta[i], q->eta[j], d == 0); for (int b = 0; b < 4; b++) for (int e = 0; e < 4; e++) Lam[(size_t)((e >> 1) * L + cc[b]) * C + (e & 1) * L + aa[b]] += wt[i] * r.d[4 * b + e];
       }
-      gemm(0, 0, N, C, C, 1.0, c.bTr.data(), C, Lam.data(), C, 0.0, U.data(), C); c.cache(); for (size_t k = 0; k < TR.size(); k++) TR[k] = q->g[k] - c.Q[k];
+      std::fill(U.begin(), U.end(), 0.0); nz.clear(); for (int y = 0; y < C; y++) for (int x = 0; x < C; x++) if (Lam[(size_t)y * C + x] != 0) nz.push_back({y, x});     // Lam holds about 20 entries a row
+      for (int k = 0; k < N; k++) { const double* u = &c.bTr[(size_t)k * C]; double* o = &U[(size_t)k * C]; for (auto& e : nz) o[e.second] += u[e.first] * Lam[(size_t)e.first * C + e.second]; } c.cache(); for (size_t k = 0; k < TR.size(); k++) TR[k] = q->g[k] - c.Q[k];
       for (int k = 0; k < N * C; k++) W1[k] = W2[k] = c.Tr[k]; gemm(0, 1, N, C, C, 1.0, U.data(), C, c.Q.data(), C, 1.0, W1.data(), C); gemm(0, 1, N, C, C, -1.0, U.data(), C, TR.data(), C, 1.0, W2.data(), C);
       std::fill(g.begin(), g.end(), 0.0); std::fill(G1.begin(), G1.end(), 0.0); std::fill(G2.begin(), G2.end(), 0.0); double* o = g.data() + 1;
       for (int k = 0; k < N; k++) for (int y = 0; y < C; y++) { double v = 0; for (int e = 0; e < ES; e++) v += c.E[(size_t)y * ES + e] * W1[(size_t)k * C + m.tg[y * ES + e]]; TE[(size_t)k * C + y] = v; }
       for (int k = 0; k < N; k++) { int r = c.at[k], t = r / L, i = r - t * L, pr = s[i] == 3; const double* e = &TE[(size_t)k * C]; for (int d = 0; d < KB; d++) { int j = m.nbB[i * KB + d]; double x = e[t * L + j]; o[cb[d]] += x; if (d < 5) o[ckap[(d * 2 + pr) * 4 + c.st(s[j], t)]] += x; const double w = c.bel(d, pr, c.st(s[j], t)); if (w != 0) { c.axpy(C, w, &W1[(size_t)k * C], &G1[(size_t)(t * L + j) * C]); c.axpy(C, w, &W2[(size_t)k * C], &G2[(size_t)(t * L + j) * C]); } } }
-      gemm(0, 1, C, C, C, 1.0, Lam.data(), C, TR.data(), C, 0.0, LT.data(), C); gemm(0, 0, C, C, C, 1.0, bmat, C, LT.data(), C, 0.0, H.data(), C);
+      for (int y = 0; y < C; y++) for (int x = 0; x < C; x++) TT[(size_t)x * C + y] = TR[(size_t)y * C + x]; std::fill(LT.begin(), LT.end(), 0.0); for (auto& e : nz) c.axpy(C, Lam[(size_t)e.first * C + e.second], &TT[(size_t)e.second * C], &LT[(size_t)e.first * C]);
+      for (int t = 0; t < 2; t++) gemm(0, 0, L, C, L, 1.0, bmat + (size_t)t * L * (C + 1), C, LT.data() + (size_t)t * L * C, C, 0.0, H.data() + (size_t)t * L * C, C);     // b is diagonal in spin
       for (int y = 0; y < C; y++) {
         const double *u = &G1[(size_t)y * C], *w = &G2[(size_t)y * C], *E = &c.E[(size_t)y * ES]; const int* t = &m.tg[y * ES]; int cd = c.code[y / L][y % L], x = cd & 3; double D = E[0], v = 0; for (int e = 0; e < ES; e++) v += E[e] * u[t[e]];
         o[cf0[cd]] += v; o[cfm[cd]] += D * m.prof[y % L] * u[t[1]]; for (int d = 0; d < 4; d++) o[chop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)]] += D * u[t[2 + d]]; for (int e = 0; e < ES; e++) if (E[e] != 0) c.axpy(C, E[e], w, &H[(size_t)t[e] * C]);
