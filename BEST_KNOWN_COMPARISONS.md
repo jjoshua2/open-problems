@@ -56,3 +56,6 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 
 
 [Original polarized finite HEG extension](https://github.com/jjoshua2/open-problems/tree/fcfd8ca02ae49192dc012a063bd98a66e2e985c4/research/certified-heg3d-polarized-overlap): 17 of 22 official fully polarized SC Gamma rows exceed the finite elementary lower, including all three sizes at r_s=1,2,5,10 and small gains up to r_s=50. This is a verified original extension, not proof of globally optimal floor. The broader split is also worth testing on previously excluded equal-spin low-density rows.
+
+
+[Broader credited square and Shastry transfer](https://github.com/jjoshua2/open-problems/tree/045e4d9dddd41d0e70793baf745125f21604e92e/research/certified-spin-external-transfer-v2): 48 of 51 exact original square v2 entries strengthened, including 25 P and 23 O. L≥24 bound −0.6757536955333511/site derives from verified finite geometry conditions; 6≤L≤22 folded individually. The dimer positivity check at 0.65227935 passed all eight PSD blocks independently, so 12P and 16P Shastry at J=.7 now have certified attributed floors −0.40728793630023213 and −0.40725177735664136, respectively. Both stronger than original −0.408135. These are not claims about the exact phase boundary or the globally strongest lower bounds.

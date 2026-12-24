@@ -613,3 +613,58 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_27_P_27_0_10 | -6751/100000 = -0.06751 Ha | -182277/100000 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_27_P_27_0_30 | -1377/50000 = -0.02754 Ha | -37179/50000 | HEG3D-CAR-POL | ready |
 | HEG3D/sc_27_P_27_0_50 | -863/50000 = -0.01726 Ha | -23301/50000 | HEG3D-CAR-POL | ready |
+
+## Attributed broad finite square and Shastry–Sutherland transfer
+
+[Full finite audit, exact source fractions, dimer replay, metadata table, and dependency](https://github.com/jjoshua2/open-problems/tree/045e4d9dddd41d0e70793baf745125f21604e92e/research/certified-spin-external-transfer-v2). The credited external #277352 square SOS now independently folds exactly at L=6,8,10,12,14,16,18,20,22 (the weaker L6 and other non-improving cases retained only in audit), and has a checked injective patch/incident-bond proof for all L≥24. For open squares, use exact finite embedding of four SU(2)-twirled density matrices into the periodic 2L square with zero intertile spin expectation, not an infinite-size extrapolation. 48 of 51 original v2 square entries improve (25 P, 23 O), two already added above; 46 additional square improvements below. Independently replayed all source folded floor fractions and large-L proof. The external dimer [#324850](https://github.com/lefttosolve2/open-math-agents/pull/324850) exact local positivity at a=13045587/20000000 passed all eight dyadic Gram PSD blocks in independent CPU replay, and finite group-average geometry was independently reproduced. The two mixed Shastry bounds are therefore no longer conditional; prior conditional note above is superseded. These are finite reproductions/adaptations of attributed external coefficients, not our original optimized coefficients. All 48 rows strengthen already existing instances, so the distinct count remains 292.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_100_O | -8915984876481/13194139949612 = -0.675753395866 S·S | -891598487648100/3298534987403 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_100_P | -35709981201369/52677741361910 = -0.677895070634 S·S | -1428399248054760/5267774136191 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1024_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -24346593498159104/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1024_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -24346593498159104/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1296_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -30813657396107616/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1296_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -30813657396107616/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_144_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -3423739710678624/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1600_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -7608310468174720/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1600_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -7608310468174720/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_16384_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -389545495970545664/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1936_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -46030278332457056/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_1936_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -46030278332457056/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_196_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -4660090161757016/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_196_P | -35670625134291/52757703869078 = -0.676121637568 S·S | -13982885052642072/26378851934539 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_2116_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -50309952970805336/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_2304_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -54779835370857984/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_2304_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -54779835370857984/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_2500_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -11887985106523000/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_256_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -6086648374539776/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_2704_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -380415523408736/52047889345 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_2704_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -380415523408736/52047889345 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_3136_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -74561442588112256/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_324_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -7703414349026904/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_324_P | -11887977761005/17591909263226 = -0.675763931199 S·S | -7703409589131240/8795954631613 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_3600_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -17118698553393120/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_400_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -1902077617043680/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_400_P | -8915984876481/13194139949612 = -0.675753395866 S·S | -3566393950592400/3298534987403 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_4096_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -97386373992636416/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_4096_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -97386373992636416/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_484_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -11507569583114264/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_484_P | -8915987552235/13194139948853 = -0.675753598703 S·S | -17261351901126960/13194139948853 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_5184_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -123254629584430464/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_576_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -13694958842714496/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_576_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -13694958842714496/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_6400_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -30433241872698880/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_64_O | -35663913337461/52769343753914 = -0.675845307150 S·S | -4564980907195008/26384671876957 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_64_P | -35869650001587/52560331501550 = -0.682447179781 S·S | -4591315200203136/26280165750775 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_676_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -95103880852184/52047889345 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_676_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -95103880852184/52047889345 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_7744_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -184121113329828224/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_784_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -18640360647028064/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_784_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -18640360647028064/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_900_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -4279674638348280/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_900_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -4279674638348280/1759218659861 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_9216_O | -11887985106523/17592186598610 = -0.675753695533 S·S | -219119341483431936/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_9216_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -219119341483431936/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -429546523854117817743/1054650741085240000000 = -0.407287936300 S·S | -3865918714687060359687/16478917829456875000 (Pauli) | SS-DIMER-FOLD-EXT324850 | attributed verified |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -429808180674501165393/1055386875078280000000 = -0.407251777357 S·S | -859616361349002330786/2061302490387265625 (Pauli) | SS-DIMER-FOLD-EXT324850 | attributed verified |
