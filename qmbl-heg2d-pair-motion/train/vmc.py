@@ -223,6 +223,7 @@ if __name__ == '__main__':
     ap.add_argument('--decay', type=float, default=1e9)
     ap.add_argument('--pair', default='')
     ap.add_argument('--lifts', type=int, default=0, help='classes of opposite-spin pair lifts (state.lift_table)')
+    ap.add_argument('--law', type=int, default=0, help='all lifts of pairs at once by a law of 12 numbers (state.law), for large cells')
     ap.add_argument('--spinwaves', type=int, default=1, help='waves of the spin density, next to those of the density')
     ap.add_argument('--engine', type=int, default=1, help='the compiled engine; 0: JAX')
     ap.add_argument('--newton', type=float, default=0.3, help='damping of the Newton step of the lifts')
@@ -235,7 +236,7 @@ if __name__ == '__main__':
     if st is not None:
         kw = json.loads(str(st['cfg']))
     c = make_cfg(**kw)
-    p = init_params(c, a.seed, pair=a.pair, lifts=a.lifts, spinwaves=bool(a.spinwaves))
+    p = init_params(c, a.seed, pair=a.pair, lifts=a.lifts, spinwaves=bool(a.spinwaves), law_=bool(a.law))
     if st is not None:
         p = {k[2:]: v for k, v in st.items() if k.startswith('p_')}
     elif a.init:

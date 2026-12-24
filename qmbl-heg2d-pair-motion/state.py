@@ -77,6 +77,58 @@ def lift_table(nu, nd, count):
     return dict(lab=lab[:count], K=(Ku.astype(float), Kd.astype(float)), a=a.ravel(), k=i, b=b.ravel(), l=j, c=c)
 
 
+LAW_B, LAW_S, LAW_TOP = (0.3, 0.6, 1.2), (0.0, 0.25, 1.0, 4.0), 8.0  # units of rs
+
+
+@functools.lru_cache
+def law_table(nu, nd):
+    """All lifts of one electron by at most LAW_TOP from occupied waves k to empty waves K, for the law of the lifts: K, one of each pair of waves
+    related by inversion; a, k: positions of K and k; q: position of K - k or k - K among the transfers Q (one of each pair too), s: +1 or -1; d: K^2 - k^2.
+    One such table for each spin, and the transfers Q common to both (integers: units of 2 pi / L)."""
+    m, _ = _grid(14)
+    m = m[np.argsort((m**2).sum(1), kind='stable')]
+    top = int(LAW_TOP * (nu + nd) / (4 * np.pi))  # (2 pi / L)^2 = 4 pi / n
+    out, Q = [], []
+    for n in (nu, nd):
+        h = np.array([g for g in m[:n] if _half(g)])
+        k = np.concatenate([m[:1], h, -h])  # in the order of 1, cos, sin
+        K = np.array([g for g in m[n:] if _half(g)])
+        d = (K**2).sum(1)[:, None] - (k**2).sum(1)
+        a, i = np.nonzero(d <= top)
+        q = K[a] - k[i]
+        s = np.where((q[:, 0] > 0) | ((q[:, 0] == 0) & (q[:, 1] > 0)), 1, -1)
+        use, b = np.unique(a, return_inverse=True)
+        out.append(dict(K=K[use], a=b.ravel(), k=i, s=s, d=d[a, i]))
+        Q.append(q * s[:, None])
+    q, j = np.unique(np.concatenate(Q), axis=0, return_inverse=True)
+    for t, i in zip(out, np.split(j.ravel(), [len(Q[0])])):
+        t['q'] = i
+    return out, q
+
+
+def lifted(y, k, K, L):
+    """the determinant of the electrons y with an occupied wave (columns: 0, +k, -k) replaced by an empty wave K, over the determinant"""
+    ph = y @ k.T
+    inv = jnp.linalg.inv(jnp.concatenate([jnp.ones((y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
+    c, s = jnp.split(inv[1:] / 2, 2)
+    return jnp.exp(1j * (K * 2 * jnp.pi / L) @ y.T) @ jnp.concatenate([inv[:1] + 0j, c - 1j * s, c + 1j * s]).T
+
+
+def law(cq, Y, nup, ks):
+    """All lifts at once, with amplitudes cq[i, j] exp(-LAW_B[i] D - LAW_S[j] q^2) / area, D the lift energy and q the transfer (units of rs). The first
+    factor is a product over the two electrons, so for each q the sum is a product of two "past densities", one of each spin."""
+    n = Y.shape[0]
+    u = 4 * np.pi / n
+    t, Q = law_table(nup, n - nup)
+    past = []
+    for w, y, k in zip(t, (Y[:nup], Y[nup:]), ks):
+        r = lifted(y, k, w['K'], np.sqrt(np.pi * n))[w['a'], w['k']]
+        r = jnp.real(r) + 1j * w['s'] * jnp.imag(r)  # the inverted lift gives the complex conjugate
+        past.append([jax.ops.segment_sum(jnp.exp(-b * u * w['d']) * r, w['q'], len(Q)) for b in LAW_B])
+    F = cq @ jnp.exp(-jnp.outer(jnp.array(LAW_S), u * (Q**2).sum(1))) * 2 / (np.pi * n)
+    return sum(jnp.sum(f * jnp.real(a * jnp.conj(b))) for f, a, b in zip(F, *past))
+
+
 def build(instance):
     q = instance['params']
     nup, n, rs = int(q['N_up']), int(q['N_up']) + int(q['N_dn']), float(q['rs'])
@@ -162,7 +214,7 @@ def build(instance):
             s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
             sign, logabs = sign * s, logabs + la
         if 'f0' in p:
-            q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0)
+            q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0) + (law(p['cq'], X, nup, ks) if 'cq' in p else 0.0)
             sign, logabs = sign * jnp.sign(q), logabs + jnp.log(jnp.abs(q))
         return sign, logabs
 
@@ -209,14 +261,8 @@ def build(instance):
     def lifts(p, Y):
         # pairs of electrons with opposite spins lifted from occupied waves k, l to empty waves K, L of the same total momentum: the two
         # determinants with these waves replaced, over the determinants, times one number cl for each class of lift_table
-        def ratio(y, k, K):
-            ph = y @ k.T
-            inv = jnp.linalg.inv(jnp.concatenate([jnp.ones((y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
-            c, s = jnp.split(inv[1:] / 2, 2)
-            return jnp.exp(1j * (K * 2 * jnp.pi / L) @ y.T) @ jnp.concatenate([inv[:1] + 0j, c - 1j * s, c + 1j * s]).T
-
         t = lift_table(nup, n - nup, p['cl'].size)
-        up, dn = ratio(Y[:nup], ks[0], t['K'][0]), ratio(Y[nup:], ks[1], t['K'][1])
+        up, dn = lifted(Y[:nup], ks[0], t['K'][0], L), lifted(Y[nup:], ks[1], t['K'][1], L)
         return 2 * jnp.sum(p['cl'][t['c']] * jnp.real(up[t['a'], t['k']] * dn[t['b'], t['l']]))  # 2: the inverted lift gives the complex conjugate
 
     def apply_fn(params, x):

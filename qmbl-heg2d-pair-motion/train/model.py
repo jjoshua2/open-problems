@@ -8,7 +8,7 @@ import numpy as np, jax, jax.numpy as jnp
 from collections import namedtuple
 
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from state import lift_table
+from state import LAW_B, LAW_S, law, lift_table
 
 jax.config.update('jax_enable_x64', True)
 Cfg = namedtuple('Cfg', 'n nup L rs K As Av At Mv Mt Mx H layers npw')
@@ -43,7 +43,7 @@ def closed_shell(ns, L):
     return 2 * np.pi / L * k
 
 
-def init_params(c, seed=0, scale=0.02, pair='', lifts=0, spinwaves=False):
+def init_params(c, seed=0, scale=0.02, pair='', lifts=0, spinwaves=False, law_=False):
     r = np.random.default_rng(seed)
     p = {}
     p['u'] = np.zeros((2, c.K))
@@ -77,6 +77,8 @@ def init_params(c, seed=0, scale=0.02, pair='', lifts=0, spinwaves=False):
         p[k] = np.zeros(c.K)
     if lifts:
         p['cl'] = np.zeros(lifts)
+    if law_:
+        p['cq'] = np.zeros((len(LAW_B), len(LAW_S)))
     if spinwaves and 0 < c.nup < c.n:
         p['sw'], p['swb'] = np.zeros(c.npw), np.zeros(c.npw)
     return p
@@ -241,6 +243,8 @@ class Model:
             O = s.extra(p, x, X)
             if 'cl' in p:
                 O = O + s.lifts(p, X)
+            if 'cq' in p:
+                O = O + law(p['cq'], X, c.nup, s.k)
             sg = sg * jnp.sign(1 + O)
             la = la + jnp.log(jnp.abs(1 + O))
         return sg, la
@@ -492,6 +496,7 @@ class Model:
 
     # ---------- value, gradient and Laplacian ----------
     def lap(s, p, x):
+        assert 'cq' not in p, 'the law of all lifts has no Laplacian here: use the compiled engine'
         """returns log|psi|, grad (2n,) and laplacian of log|psi| in units of 1/rs"""
         c = s.c
         n = c.n

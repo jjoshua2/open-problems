@@ -11,6 +11,8 @@
   } sp[2];
   Rs Gud, T1, T2, T3, Qr, Qi, Yr, Yi;
   vector<int> pu, pd;                    // member -> pair of either spin
+  // law of all lifts: strength for each time and transfer, past densities (real and imaginary part) of either spin and their gradients
+  Rs Fl, past[2], dAr[2], dAi[2], Lr, Li;
   vector<double> gY, gx, aF, aH;
   bool ready = false;
 
@@ -39,6 +41,13 @@
     Gud.assign(m * sp[1].s2, R(0)), T1.assign(m * sp[1].s2, R(0)), T2.assign(m * sp[1].s2, R(0)), T3.assign(sp[1].s1 * pad(256), R(0));
     Qr.assign(k * sp[0].s2, R(0)), Qi.assign(k * sp[0].s2, R(0)), Yr.assign(k * sp[1].s2, R(0)), Yi.assign(k * sp[1].s2, R(0));
     gY.resize(D), gx.resize(D), aF.resize(D), aH.resize(3 * n);
+    if (N.nb) {
+      const int r = N.nb * N.nq;
+      vector<double> d = N.strength(p + N.cq);
+      Fl.assign(d.begin(), d.end());
+      for (int s = 0; s < 2; s++) past[s].resize(2 * r), dAr[s].resize(r * sp[s].s2), dAi[s].resize(r * sp[s].s2);
+      Lr.resize(r * sp[1].s2), Li.resize(r * sp[1].s2);
+    }
   }
 
   // log|det| and inverse, row pivots
@@ -284,7 +293,7 @@
         }
       }
     }
-    if (N.ncl > 0) O += lifts(lap);
+    if (N.lifted()) O += lifts(lap);
     for (int k = 0; k < D; k++) lap += gY[k] * LX[k], gO[k] = gx[k];
     for (int k = 0; k < D; k++) axpy(DS, R(gY[k]), &J[k * DS], gO.data());
     return O;
@@ -360,6 +369,38 @@
       }
       O += t * sum;
     }
+    if (N.nb) { // all lifts by the law: products of two past densities
+      const int nb = N.nb, nq = N.nq;
+      for (int s = 0; s < 2; s++) {
+        Spin &q = sp[s];
+        const int m = q.m, *e = N.law[s].data();
+        const double *w = N.lw[s].data();
+        std::fill(past[s].begin(), past[s].end(), R(0)), std::fill(dAr[s].begin(), dAr[s].end(), R(0)), std::fill(dAi[s].begin(), dAi[s].end(), R(0));
+        Rs br(q.s2), bi(q.s2);
+        for (size_t k = 0; k < N.law[s].size() / 4; k++, e += 4, w += nb) {
+          const int a = e[0] * q.s1, c = a + e[1];
+          const R *er = &q.Er[e[1] * q.s1], *ei = &q.Ei[e[1] * q.s1], *r0 = &q.Rr[0][a], *i0 = &q.Ri[0][a], *r1 = &q.Rr[1][a], *i1 = &q.Ri[1][a];
+#pragma GCC ivdep
+          for (int j = 0; j < m; j++) br[j] = r0[j] * er[j] - i0[j] * ei[j], bi[j] = r0[j] * ei[j] + i0[j] * er[j], br[m + j] = r1[j] * er[j] - i1[j] * ei[j], bi[m + j] = r1[j] * ei[j] + i1[j] * er[j];
+          for (int t = 0; t < nb; t++) {
+            const int o = t * nq + e[2];
+            past[s][2 * o] += R(w[t]) * q.Pr[c], past[s][2 * o + 1] += R(w[t] * e[3]) * q.Pi[c];
+            axpy(q.s2, R(w[t]), br.data(), &dAr[s][o * q.s2]), axpy(q.s2, R(w[t] * e[3]), bi.data(), &dAi[s][o * q.s2]);
+          }
+        }
+      }
+      for (int o = 0; o < nb * nq; o++) O += double(Fl[o]) * (past[0][2 * o] * past[1][2 * o] + past[0][2 * o + 1] * past[1][2 * o + 1]);
+      for (int s = 0; s < 2; s++) {
+        Spin &q = sp[s];
+        const int *e = N.law[s].data();
+        const double *w = N.lw[s].data();
+        for (size_t k = 0; k < N.law[s].size() / 4; k++, e += 4, w += nb)
+          for (int t = 0; t < nb; t++) {
+            const int o = t * nq + e[2], c = e[0] * q.s1 + e[1];
+            q.Tr[c] += R(w[t]) * Fl[o] * past[1 - s][2 * o], q.Ti[c] -= R(w[t] * e[3]) * Fl[o] * past[1 - s][2 * o + 1];
+          }
+      }
+    }
     for (int s = 0; s < 2; s++) {
       Spin &q = sp[s];
       const int m = q.m, lo = q.lo, k1 = q.s1, kp = pad(q.nK);
@@ -406,6 +447,11 @@
     gemm(np_, 2 * nu, Qr.data(), u.s2, T1.data(), d.s2, Yr.data(), d.s2, d.s2), gemm(np_, 2 * nu, Qi.data(), u.s2, T1.data(), d.s2, Yi.data(), d.s2, d.s2);
     double r = 0;
     for (int e = 0; e < np_; e++) r += dot(d.s2, &Yr[e * d.s2], &d.Br[e * d.s2]) - dot(d.s2, &Yi[e * d.s2], &d.Bi[e * d.s2]);
+    if (N.nb) {
+      const int no = N.nb * N.nq;
+      gemm(no, 2 * nu, dAr[0].data(), u.s2, T1.data(), d.s2, Lr.data(), d.s2, d.s2), gemm(no, 2 * nu, dAi[0].data(), u.s2, T1.data(), d.s2, Li.data(), d.s2, d.s2);
+      for (int o = 0; o < no; o++) r += Fl[o] * (dot(d.s2, &Lr[o * d.s2], &dAr[1][o * d.s2]) + dot(d.s2, &Li[o * d.s2], &dAi[1][o * d.s2]));
+    }
     lap += 2 * r;
     return O;
   }

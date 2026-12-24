@@ -9,6 +9,7 @@ import numpy as np
 from scipy.special import erfc
 
 from model import closed_shell, lift_table, shells
+from state import LAW_B, LAW_S, law_table
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = [os.path.join(HERE, f) for f in ('engine.cpp', 'wave.hpp', 'energy.hpp', 'bracket.hpp')]
@@ -51,7 +52,7 @@ class Engine:
         whole = lambda k: np.ascontiguousarray(np.round(np.asarray(k) / g), dtype=np.int32).reshape(-1, 2)
         s.c, s.pair, s.spin, s.ncl = c, 'f0' in p, 'sw' in p, np.size(p['cl']) if 'cl' in p else 0
         nc = s.ncl if s.pair else -1
-        s.names = ['u', 'pw', 'pwb'] + (['sw', 'swb'] if s.spin else []) + (['f0', 'f2', 'e0', 'e2'] if s.pair else []) + (['cl'] if s.ncl else [])
+        s.names = ['u', 'pw', 'pwb'] + (['sw', 'swb'] if s.spin else []) + (['f0', 'f2', 'e0', 'e2'] if s.pair else []) + (['cl'] if s.ncl else []) + (['cq'] if 'cq' in p else [])
         for l in range(c.layers):
             s.names += ([f'u{l}'] if l else []) + [f'{k}{l}' for k in 'ws wv wt eta P Q Pt Qt X1 X2 X3 W b uh cv ct'.split()]
         K, mem, first = (np.zeros((0, 2), np.int32),) * 2, np.zeros((0, 4), np.int32), np.zeros(1, np.int32)
@@ -61,11 +62,26 @@ class Engine:
             K = [np.ascontiguousarray(v, np.int32) for v in t['K']]
             mem = np.ascontiguousarray(np.stack([t[k][o] for k in 'akbl'], 1), np.int32)
             first = np.ascontiguousarray(np.searchsorted(t['c'][o], np.arange(s.ncl + 1)), np.int32)
+        if 'cq' in p:  # the law of all lifts brings more empty waves
+            law, Q = law_table(c.nup, c.n - c.nup)
+            both = [np.unique(np.concatenate([a, w['K']]), axis=0, return_inverse=True) for a, w in zip(K, law)]
+            old = [i.ravel()[: len(a)] for a, (_, i) in zip(K, both)]
+            new = [i.ravel()[len(a) :][w['a']] for a, (_, i), w in zip(K, both, law)]
+            K = [np.ascontiguousarray(b, np.int32) for b, _ in both]
+            if s.ncl:
+                mem[:, 0], mem[:, 2] = old[0][mem[:, 0]], old[1][mem[:, 2]]
         dims = np.array([c.n, c.nup, c.K, c.As, c.Av, c.At, c.Mv, c.Mt, c.Mx, c.H, c.layers, c.npw, nc, s.spin, len(G)], np.int32)
         occ = [whole(closed_shell(m, L)) if m else np.zeros((0, 2), np.int32) for m in (c.nup, c.n - c.nup)]
         s.keep = [dims, np.ascontiguousarray(G, float), np.ascontiguousarray(gi, np.int32), *occ, *K, mem, first]
         k = [ptr(a) for a in s.keep]
         s.net = C.c_void_p(s.lib.net_new(k[0], C.c_double(L), C.c_double(c.rs), k[1], k[2], k[3], k[4], len(K[0]), k[5], len(K[1]), k[6], len(mem), k[7], k[8]))
+        if 'cq' in p:
+            u = 4 * np.pi / c.n
+            e = np.ascontiguousarray(np.concatenate([np.stack([a, w['k'], w['q'], w['s']], 1) for a, w in zip(new, law)]), np.int32)
+            w = np.ascontiguousarray(np.exp(-u * np.outer(np.concatenate([w['d'] for w in law]), LAW_B)))
+            lq = np.ascontiguousarray(np.exp(-u * np.outer(LAW_S, (Q**2).sum(1))) * 2 / (np.pi * c.n))
+            nr = np.array([len(a) for a in new], np.int32)
+            s.lib.net_law(s.net, len(LAW_B), len(LAW_S), len(Q), ptr(nr), ptr(e), ptr(w), ptr(lq))
         s.shape = {k: np.shape(p[k]) for k in s.names}
         e = np.cumsum([0] + [int(np.prod(s.shape[k])) for k in s.names])
         s.where = {k: (e[i], e[i + 1]) for i, k in enumerate(s.names)}
