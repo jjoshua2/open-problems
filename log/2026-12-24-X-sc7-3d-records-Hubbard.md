@@ -34,3 +34,13 @@ Plain CI up to 123 plane waves stays above the listed WAP-net values at every rs
 **Worth retrying under other conditions?** Yes: CI x Jastrow, then verifier v1.14.3.
 
 **Does it replace anything?** No.
+
+## Checkpoint 2 (2026-12-24 06:20 ET, Hubbard)
+
+**What I tried:** Wrote a JAX float64 Slater-Jastrow-backflow state for 7 polarized electrons (`research/x-sc7-3d-records/w/pol7.py` on the branch): like-spin pair Jastrow with cusp term (rs/4) R exp(-R^2) plus Gaussians, density shells, capped three-electron field, like-spin backflow, single closed-shell determinant or a plane-wave CI expansion with optimizable coefficients. Local energy by autodiff. Trained at rs 10 with a checkpointed Metropolis + Newton/SR optimizer (`w/train.py`), three-electron terms frozen.
+
+**Result:** No energy below the listed values. Checks: Laplacian agrees with finite differences to about 6e-6 absolute, gradient to 5e-7; the plane-wave determinant alone has the exact kinetic energy 17793.38 uHa/e; 256 evaluations take 0.81 s on one thread. The rs 10 training start (Slater plus bare cusp term) samples at about +30,227 +- 1,469 uHa/e (listed -53,143.6), and over 5 rounds the energy rose: +29,035 +- 2,934, +34,745 +- 2,724, +83,765 +- 2,276, +67,041 +- 2,303 uHa/e. No R-hat, crowding or verifier run.
+
+**Why it failed:** The bare cusp term is a large positive bump at rs 10 (about 1 per pair, peak near 0.66 rs), so the start is a poor state; the optimizer steps were far too large (step measure q about 95-180), and the pair coefficients grew to order 10. Acceptance alternated between about 0.5 and 0.
+
+**Next:** Start from a Jastrow whose Gaussian part cancels the long-range bump of the cusp term, use much smaller steps (CAP about 0.02, larger damping), then add backflow, three-electron terms and CI coefficients. Commit 70ad37584a835382d3d0df9891453aed1a56c2fd on hubbard-x-sc7-3d-records-20261224.
