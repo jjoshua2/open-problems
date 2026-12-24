@@ -18,9 +18,10 @@ Forecasts were committed before the dressed state was sampled.
 | 14 electrons, rs 6 | same | -74403 ± 10 | -21.0 ± 0.8 | -21.2 ± 0.7 | faefe2e |
 | 14 electrons, rs 4 | same | -82559 ± 16 | -25.6 ± 0.9 | -25.9 ± 0.9 | faefe2e |
 | 14 electrons, rs 3 | same | -73950 ± 24 | -30.8 ± 1.1 | -30.7 ± 0.9 | 4cd0f36 |
-| 54 electrons, rs 15 | same, less converged | -40262 ± 2 | -41.4 ± 1.8 | -43.9 ± 1.8 | 495f732 |
+| 54 electrons, rs 15 | no working three-electron terms | -40262 ± 2 | -41.4 ± 1.8 | -43.9 ± 1.8 | 495f732 |
+| 54 electrons, rs 15 | plus three-electron terms and pairing | -40333.5 ± 1.7 | -13.2 ± 0.6 | -12.6 ± 0.6 | acaced80 |
 
-- **It transfers.** All nine forecasts agree with the direct samples within two combined errors, six of them within one (54 electrons: 1.01). The effective sample of the forecast is 97 to 100 percent at 14 electrons and 94 percent at 54.
+- **It transfers.** All ten forecasts agree with the direct samples within two combined errors, seven of them within one. The effective sample of the forecast is 94 to 100 percent.
 - **It overlaps with other terms.** The three-electron terms take most of what the factor finds on a plain parent.
 - **The path matters less for a good parent.** The plain states prefer A read a little way along the drift path, the full state prefers A at the point itself.
 - **The inner state should be the full one.** With an inner state of pair terms only, the gain on the full rs 9 state is -8 to -9 instead of -17 (`inner.py`).
@@ -34,7 +35,7 @@ T is chosen cell by cell, by the energy it predicts. With K = 5e5 / (N rs^2), th
 | T K, full parent | .0156 | .0145 | .0137 | .0133 | .0129 | .0131 |
 | gain | -30.8 | -25.6 | -21.0 | -19.2 | -17.5 | -17.3 |
 
-On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. At 54 electrons and rs 15, T K is .0175 (spread .19 rs), between the two, on a parent whose three-electron terms are not fully converged.
+On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time tau, T K = tau / (2 rs^2), so a free electron would spread by sqrt(2 T K) rs in each direction during that time: .16 to .18 rs for the full parents and .20 rs for the plain ones. Setting that length to 1/6 rs (good parent) or 1/5 rs (plain parent) gives the factor's strength without a scan, over a density range of 27. This is an observation, not a derivation. At 54 electrons and rs 15, T K is .0175 (spread .19 rs) without working three-electron terms and .0113 (.15 rs) with them.
 
 ## What changed from 2D
 
@@ -47,6 +48,8 @@ On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time
 
 - Free pair-like terms inside the capped field (`fg`, `fs`) duplicate `u` and `p`. The fit then ran off along the common direction. They are set to zero.
 - The start and the plain form come from patunz's published state. The refit is 139 ± 10 (rs 9) and 363 ± 26 (rs 4) lower than that state's listed energy. The likely reason is that its pair functions stop at half the box, but I haven't isolated it.
+
+- The limit on the three-electron field was 1.5 for the whole cell. At 54 electrons the field reached it, the refit ran the coefficients up to 6e13, and the terms did nothing. Another thread of this project spotted it in the stored weights. The limit is now 1.5 N / 14, which leaves the 14-electron states as they were. With it, starting from the 14-electron coefficients of rs 9, the terms are worth 71 ± 3 at 54 electrons and rs 15. The run in `data/pair54_15*` is from before this fix.
 
 ## Not checked
 
