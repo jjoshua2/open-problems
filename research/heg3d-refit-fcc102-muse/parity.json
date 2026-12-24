@@ -1,0 +1,19 @@
+{
+ "n07_support": "rejected: this state is written for HEG2D on the square cell",
+ "parity": {
+  "stored": {
+   "n": 240,
+   "max_abs_dlogabs": 9.947598300641403e-14,
+   "mean_dlogabs": -3.161915174132446e-14,
+   "swap_max_abs_dlogabs": 2.842170943040401e-14,
+   "swap_sign_flip": true
+  },
+  "uniform": {
+   "n": 48,
+   "max_abs_dlogabs": 5.329070518200751e-13,
+   "mean_dlogabs": -1.3026616822268503e-14,
+   "swap_max_abs_dlogabs": 2.5579538487363607e-13,
+   "swap_sign_flip": true
+  }
+ }
+}
