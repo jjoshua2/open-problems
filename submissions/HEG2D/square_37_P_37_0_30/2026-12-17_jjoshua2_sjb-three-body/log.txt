@@ -1,3 +1,5 @@
-paired_result gain_uHa_e=5.219304668583959 se=1.072338201858247
-E_claim_uHa_e=-31957.427304668578 sigma_uHa_e=3.335097182866577
-gates={"compression": {"0.08": {"max": -4491.135403674577, "mean": -4595.833178025847, "frac_pos": 0.0}, "0.3": {"max": -2564.885012241018, "mean": -2614.983706802393, "frac_pos": 0.0}, "0.5": {"max": -1069.8276590021956, "mean": -1144.2375765698155, "frac_pos": 0.0}, "0.7": {"max": -324.23068702882875, "mean": -370.09830808720994, "frac_pos": 0.0}, "0.85": {"max": -71.21259216768456, "mean": -95.80254325556814, "frac_pos": 0.0}, "0.95": {"max": -3.6326323095963104, "mean": -13.050860056918784, "frac_pos": 0.0}}, "export": {"custom_calls": ["lapack_dgetrf_ffi"], "has_asinh": false, "compile_s": 1.7, "check_exported_vjp2": "PASS"}, "parity": 9.947598300641403e-14, "params_sha256": "7d6a713e9d43e5e049cde4e03fc50339340b7ae9c5b4d6ee17479855030aee6d"}
+pooled_E_uHa_e=-31960.30 sigma_uHa_e=1.34 banks=[-31964.49+-2.30 rw, -31959.22+-2.39 rw, -31957.13+-2.29 direct] nsamp_per_bank=16384
+paired_gain_49_vs_35_uHa_e=2.72 se=0.55
+vs_listed_uHa_e=-50.9 vs_prev_claim_uHa_e=-2.9 vs_Q04_verifier_prev_uHa_e=-4.8
+gates={"parity_logabs_max":1.7e-13,"periodicity":5.0e-14,"translation":1.1e-13,"swap":5.0e-14,"cusp_fd":0.33333,"squeeze_logabs_mean":{"0.5":-572.96,"0.7":-211.81,"0.85":-81.96},"ordinary_logabs_mean":-39.42,"cluster_E_uHa_e":-31948.89,"squeeze_start_E_uHa_e":-31955.14,"rhat_E_direct":1.080,"rhat_logabs_direct":1.193}
+params_sha256=11a8c345468d2fb3951489a5157e2447f21575b5ab198b17a476ac0d0316da10
