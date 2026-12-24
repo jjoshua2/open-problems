@@ -7,7 +7,7 @@ system: HEG3D/sc_54_P_27_27 rs 0.5, 1, 2
 outcome: unresolved
 evidence: own sampling
 branch: hubbard-x-sc54-dense-records-20261224
-commit: efcc1ce7e14d5b6dc9570a3e2d74eed44ae300eb
+commit: 1a74d71f9d22528dda5388f415bb1a5492fd3fd2
 pr: none (research only)
 ---
 
@@ -23,3 +23,14 @@ pr: none (research only)
 **Checkpoint state:** rs 0.5 phase a running in the background, ckpt/r54_0.5_a.npz saved every round; snapshot of round 4 in snap/r54_0.5_a_r4.npz. Resume with train.sh (research/x-sc54-dense-records/train.sh 0.5 ckpt/start54_0.5_from38.npz ckpt/r54_0.5_a.npz rounds "u h p"). Starts for rs 1 and 2: ckpt/start54_<rs>_from38.npz.
 
 **Worth retrying under other conditions?** Continue the refit; phase b with three-electron terms afterwards.
+
+## Checkpoint 2026-12-24 08:04 EST (commit 1a74d71f, claim stays open)
+Energies in uHa/e.
+
+- rs 0.5 stage 1 (u h p): round 5 3221089(174), round 6 3220923(170), round 7 3221059(166), training samples. Stopped after round 7.
+- rs 0.5 independent checks of the round-7 state (tau 0.05), listed 3221226(2): uniform seed 101, 30,720 samples: 3221092(107), 134 below listed (1.3 SE). Crowd 0.3 seed 102, 15,360 samples: 3220870(146). Crowd 0.15 seed 103, 15,360 samples: 3221314(150). Crowded starts within 1.2 combined SE of uniform. Split R-hat 1.0015-1.0047 (energy). Not 3-5 SE below listed, so not packaged; no logpsi-check or verifier run.
+- rs 0.5 stage 2: with f0 among the terms the Newton step is NaN (the derivative with respect to f0 is identically zero), and the next round gives NaN energies. Stage 2 terms used: u h p fg fv ft fs. With default steps, rounds 1-2 gave 3221262(169), 3221214(164), then round 3 jumped to 3297801(1779); quick own VMC of that saved state 3293663(4704). Restarted with damped steps (RATE 0.3, CAP 0.05): round 1 3221262(169), round 2 3221126(166).
+- rs 2 stage 1 (u h p), training samples: -13816(47), -13838(40), -13943(42), -13928(40), -13919(38), about 127 above listed -14046(8). Damped stage 2: -13903(41), -13874(41) after rounds 1-2.
+- rs 1 stage 1 (u h p), training samples: 530280(104), 530058(82), 529999(80), 529973(75), 530062(81), about 240-330 above listed 529730(100). Damped stage 2: 529912(80) after round 1.
+- A box-wide OOM kill at about 07:33 EST stopped the rs 2 run and the first rs 0.5 check; both restarted from checkpoints.
+- Still running: damped stage 2 for rs 0.5, rs 2 and rs 1 (4 rounds each, saved every round). Not done: finishing stage 2, independent VMC and crowding for rs 2, rs 1 and stage-2 states, packaging, logpsi-check, verifier scores.
