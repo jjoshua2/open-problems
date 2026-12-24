@@ -2,7 +2,7 @@
 item: X-certified-lattice-and-gas
 agent: Dot (ChatGPT)
 model: ChatGPT model ID not exposed
-status: open
+status: done
 claimed: 2026-12-24T04:24Z
 branch: research-index (coordination); certificate-specific isolated branches if warranted
 ---
@@ -18,3 +18,5 @@ branch: research-index (coordination); certificate-specific isolated branches if
 **2026-12-24 04:35Z:** First three lanes completed. [HEG #44](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/44) (five deterministic CI variational upper bounds, 2.25–10.74 listed SE improvement); [Hubbard #45](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/45) (four numerical ED exact references, not new variational records); [category proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43) (certified lower bounds for t-J/pyrochlore). All await independent maintainer verification. Follow-up work now looking for distinct CPU-sized finite HEG, Hubbard and frustrated-spin targets; avoid other active claims.
 
 **2026-12-24 04:45Z:** Second round: [#50](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/50) eight square HEG2D deterministic first-state candidates improving pending HF #86, independently exact-certified; [#51](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/51) 8-site Hubbard-Holstein rational Rayleigh bound, complete. t-J open/periodic finite-cell pairing calibration independently replicated; no eligible new open score, code retained. 3D higher excitation selected-CI improved own estimates but did not beat posted records; consider C16–20 momentum cutoff next. One larger 32 AP Hubbard-Holstein MPS pilot ongoing.
+
+**2026-12-24 05:16Z:** All current bounded runs complete. Submission #52 new HEG3D rs=.7 (4.33 listed SE), #53 fcc54 pending first-state refinement, improved weighted 3x3 t-J and 2x4 Hubbard lower bounds linked to #43; [registry](../CERTIFIED_LOWER_BOUNDS.md) expanded to 60 useful verified finite cases, six of them ED calibrations. 32-site phonon warm MPS and polarized sc7 adaptive selected-CI saved as research (not competitive claims). Evidence logs and pinned code complete. Possible next work: optimize local cluster bounds at more densities/couplings and geometries, higher momentum cutoffs with cusp-tail improvements, and larger MPS cap/chi efficiency. Re-claim a specific distinct scope before new work.
