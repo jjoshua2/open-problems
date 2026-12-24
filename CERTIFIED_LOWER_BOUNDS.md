@@ -60,12 +60,12 @@ Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the
 | Hubbard/square_196_PA_98_8 | -476/625 = -0.7616 t | -93296/625 | HUB24H | ready |
 | Hubbard/square_256_PA_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
 | Hubbard/square_256_PA_107_8 | -4393011/4000000 = -1.09825275 t | -4393011/15625 | HUB24W | ready |
-| Heisenberg/pyrochlore-2x2x3_48_P | −6213/10720 = −0.579570895522 S·S | −37278/335 = −111.277611940 (Pauli) | PY25 | ready |
-| Heisenberg/pyrochlore-2x2x4_64_P | −6213/10720 = −0.579570895522 S·S | −49704/335 = −148.370149254 (Pauli) | PY25 | ready |
-| Heisenberg/pyrochlore-2x2x6_96_P | −6213/10720 = −0.579570895522 S·S | −74556/335 = −222.555223881 (Pauli) | PY25 | ready |
-| Heisenberg/pyrochlore-3x3x3_108_P | −6213/10720 = −0.579570895522 S·S | −167751/670 = −250.374626866 (Pauli) | PY25 | ready |
-| Heisenberg/pyrochlore-2x4x6_192_P | −6213/10720 = −0.579570895522 S·S | −149112/335 = −445.110447761 (Pauli) | PY25 | ready |
-| Heisenberg/pyrochlore-4x4x4_256_P | −6213/10720 = −0.579570895522 S·S | −198816/335 = −593.480597015 (Pauli) | PY25 | ready |
+| Heisenberg/pyrochlore-2x2x3_48_P | −4283/7488 = −0.571981837607 S·S | −4283/39 = −109.820512821 (Pauli) | PY25A | ready |
+| Heisenberg/pyrochlore-2x2x4_64_P | −4283/7488 = −0.571981837607 S·S | −17132/117 = −146.427350427 (Pauli) | PY25A | ready |
+| Heisenberg/pyrochlore-2x2x6_96_P | −4283/7488 = −0.571981837607 S·S | −8566/39 = −219.641025641 (Pauli) | PY25A | ready |
+| Heisenberg/pyrochlore-3x3x3_108_P | −5185/9226 = −0.561998699328 S·S | −1119960/4613 = −242.783438110 (Pauli) | PY25A | ready |
+| Heisenberg/pyrochlore-2x4x6_192_P | −4283/7488 = −0.571981837607 S·S | −17132/39 = −439.282051282 (Pauli) | PY25A | ready |
+| Heisenberg/pyrochlore-4x4x4_256_P | −5185/9226 = −0.561998699328 S·S | −2654720/4613 = −575.486668112 (Pauli) | PY25A | ready |
 
 For the Hubbard/t-J table, t-J chemical-density means holes and Hubbard means total electron density. The Heisenberg certificate uses physical spin operators S=σ/2 with J=1. For the QMBL Pauli convention multiply by four, then by site count for the stored total. Only the six verified primitive FCC-cell identifiers above are covered; the larger conventional cells with similar-looking identifiers are not assumed equivalent.
 
@@ -98,7 +98,10 @@ Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the ear
 - Same benchmark. Exact lower −199011/250000 = −0.796044 t/site, total −50.946816.
 - [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/37b5729c128f3d7b56ddce2715a85dd9fdd7a004/research/certified-lattice-bounds), commit `37b5729c128f3d7b56ddce2715a85dd9fdd7a004`. Run `OPENBLAS_NUM_THREADS=1 python tj_lower.py`, expected `-199011/250000`. Integer Gram residual verifies every local hole sector; full lattice count each bond ten times, each site sixteen times. Independent replay passed. Superseded; keep history.
 
-### PY25 — weighted two-core pyrochlore (25 physical spins, 13 effective)
+### PY25A — anisotropic two-core pyrochlore weights
+- [Pinned proof code and derivation](https://github.com/jjoshua2/open-problems/tree/fee483fb326423dc3dd2710e2377674adb223dcc/research/certified-pyrochlore-double-star), `ANISOTROPIC.md`. `python generate_anisotropic.py; python verify_anisotropic.py` generates and checks independent integer-only Gram certificates. Four narrow periodic tori: −4283/7488 S·S/site; 108 and 256 sites: −5185/9226 S·S/site. Geometry exact cover checked separately for each weight mode, and all high-spin arm sectors bounded by low-spin sector. Supersedes PY25. No Lean formalization.
+
+### PY25 — weighted two-core pyrochlore (historical; 25 physical spins, 13 effective)
 - [Pinned code and exact proof](https://github.com/jjoshua2/open-problems/tree/9b62352f1bb181ab0ae5ca918ff099513bbd7c89/research/certified-pyrochlore-double-star). Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python double_star_certificate.py` to regenerate the integer Gram witness, followed by `python verify_double_star.py` for independent integer-only PSD and exact finite cover verification. Bound −6213/10720 S·S/site, valid on all six cells after excluding self-overlapping orientations. Old bound −0.59942/site superseded. No Lean formalization.
 
 ### PY16 — pyrochlore weighted five-tetrahedron star (historical)
