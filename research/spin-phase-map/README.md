@@ -190,11 +190,13 @@ Direct sampling, factor at t = 0.2, listed values as in result 7:
 |---|---:|---:|---:|---:|
 | 128 | -0.49028(5) | -0.49118(4) | 0.0009(1) | -0.49229 |
 | 256 | -0.48917(4) | -0.49004(7) | 0.0009(1) | -0.48558 |
+| 432 | -0.48769(12) | -0.48877(18) | 0.0011(2) | -0.48851 |
 
 Without the factor the gain at 128 sites is larger, 0.0022(1), so half of it overlaps with what the factor does. The cost per sample is about eight times higher.
 
 - **Different bond orders don't add up.** Copies of the state under other lattice symmetries, which move or turn the pattern, overlap by 0.02 or less at 128 sites (380 random operations out of 1536). A first check of this used the determinant without the sign of the spin amplitude, which is right for the eight operations but not for all others. The number here has the sign.
 - **Fitting the state for the sum** (`mixfit.py`) lowers the sum to about -0.488, but with the factor it gives -0.49119(22), no better than the sum of the old state.
+- **432 sites:** 1,024 samples only, so 0.00026 below the listed value is 1.5 standard errors. The energy was still falling over the four quarters of the run.
 - **Drift:** the 256-site run moves from -0.4903 to -0.4899 over its four quarters, about two standard errors. Repeat it with a longer warm-up before relying on the last digit.
 - **Check:** `runmix.py test` compares amplitudes, local energies and sampled energies with plain sums over all 252 configurations of a 10-site ring, with and without the factor.
 
