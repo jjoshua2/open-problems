@@ -11,7 +11,9 @@ if os.path.exists(ck):
     d = np.load(ck); th, hist, ths, it, cpu = d["th"], list(d["hist"]), list(d["ths"]), int(d["it"]), float(d["cpu"]); Phi = [d[f"Phi{q}"] for q in range(len(cells))]; X = [d[f"x{q}"] for q in range(len(cells))]; R = [d[f"r{q}"] for q in range(len(cells))]
 else:
     th, hist, ths, it, cpu = ref.th0.copy(), [], [], 0, 0.0; Phi = [c.Phi0 for c in cells]
-    if a.init: d = np.load(a.init); th = J.fill(d["th"], ref, [J.Cell(ref, *map(int, z.split(",")[:3])) for z in str(d["cells"]).split(";")]); hist = list(d["hist"]); Phi = [__import__("functools").reduce(c.rotate, hist, c.Phi0) for c in cells]
+    if a.init:
+        th, hist = J.tail(ref, a.init)
+        for o in hist: Phi = [c.rotate(p, o) for c, p in zip(cells, Phi)]
     X = [H.random_conf(c.g.lat, nc, c.nup, c.nup, a.seed + 10 * q) for q, c in enumerate(cells)]; R = [H.seeds(nc, a.seed + 10 * q) for q in range(len(cells))]; T = time.time()
     for q, c in enumerate(cells): c.state(th, Phi[q]).run(X[q], R[q], seeded=False, burn=a.burn, single=True, eloc=False)
     cpu += time.time() - T; say(json.dumps(vars(a)), "numbers", P, "gaps", [round(c.gap, 3) for c in cells])

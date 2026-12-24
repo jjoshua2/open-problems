@@ -1,7 +1,7 @@
 """One set of numbers for every cell: tables, pair factors and orbital generators live on a reference lattice and are mapped to any torus
 whose length holds a whole spin period. Only the starting mean-field orbitals are computed per cell, from the same few constants."""
 import os, numpy as np, hubbf as H, pbf, mf
-LAM, RH, RB, ORBR, PBAR, JX, JY = 8, 1, 3, 6, 0.17, 5, 17      # PBAR: reference density of doubled-or-empty sites in the pair factor of that kind; JX, JY: pair distances 0..4, 0..16
+LAM, RH, RB, ORBR, PBAR, JX, JY = 8, 1, 3, 6, 0.2, 5, 17      # PBAR: reference density of doubled-or-empty sites in the pair factor of that kind; JX, JY: pair distances 0..4, 0..16
 MF0 = [0, 0, 0, -0.05, 0, -0.5, 0, 0, 0, 0]; TAU, U0 = 0.4, 1.3
 KW = dict(gate=True, tieB="uniform", tieH="stripe", tieT="stripe", tieJ="uniform")
 TAB = ("B", "h0", "h", "e0", "e", "t0", "t")
@@ -64,9 +64,14 @@ def fill(th, ref, cells):          # pair distances no training cell has take th
             if not seen[0, x, y]: xc, yc = min(x, a.max()), y; yc = min(y, b[a == xc].max()); out[:, x, y] = t[:, xc, yc]
     r = th.copy(); r[ref.sl("J")] = out.ravel(); return r
 
+def tail(ref, ck, avg=0.25):
+    """averaged numbers of a run and the list of shared orbital steps that leads to them (the last share `avg` of the steps enters with falling weight)"""
+    d = np.load(ck); hist, ths = d["hist"], d["ths"]; n = len(hist); m = max(1, int(round(avg * n))); src = [Cell(ref, *map(int, z.split(",")[:3])) for z in str(d["cells"]).split(";")]; h = list(hist[:n - m + 1])
+    if m > 1: h.append(((1 - np.arange(1, m) / m)[:, None] * hist[n - m + 1:]).sum(0))
+    return fill(ths[-m:].mean(0), ref, src), h
+
 def build(cell, ck, avg=0.25):
-    """state on any cell from a run: replay of the shared orbital steps on that cell's own mean-field orbitals, averaged over the last share `avg` of the steps"""
-    d = np.load(ck); hist, ths = d["hist"], d["ths"]; n = len(hist); m = max(1, int(round(avg * n))); Phi = cell.Phi0
-    for o in hist[:n - m + 1]: Phi = cell.rotate(Phi, o)
-    if m > 1: Phi = cell.rotate(Phi, ((1 - np.arange(1, m) / m)[:, None] * hist[n - m + 1:]).sum(0))
-    src = [Cell(cell.ref, *map(int, z.split(',')[:3])) for z in str(d['cells']).split(';')]; return cell.state(fill(ths[-m:].mean(0), cell.ref, src), Phi)
+    """state on any cell from a run: the shared orbital steps replayed on that cell's own mean-field orbitals"""
+    th, h = tail(cell.ref, ck, avg); Phi = cell.Phi0
+    for o in h: Phi = cell.rotate(Phi, o)
+    return cell.state(th, Phi)
