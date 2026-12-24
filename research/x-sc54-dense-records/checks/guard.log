@@ -20,3 +20,13 @@ TRAINED ckpt/r54_0.5_d.npz Thu Dec 24 08:49:46 EST 2026
 08:49:49 train ckpt/r54_0.5_d.npz done rounds 4
 TRAINED ckpt/r54_2_c.npz Thu Dec 24 08:50:06 EST 2026
 08:50:09 train ckpt/r54_2_c.npz done rounds 4
+EVALDONE b2_r4 crowd:0.3 102 Thu Dec 24 08:51:15 EST 2026
+08:51:18 eval checks/eval_b2_r4_crowd_0.3_102.json done
+08:51:18 eval checks/eval_b2_r4_crowd_0.15_103.json launch
+EVALDONE c05_r4 crowd:0.3 102 Thu Dec 24 08:51:51 EST 2026
+08:51:54 eval checks/eval_c05_r4_crowd_0.3_102.json done
+08:51:54 eval checks/eval_c05_r4_crowd_0.15_103.json launch
+EVALDONE b2_r4 crowd:0.15 103 Thu Dec 24 09:06:06 EST 2026
+09:06:09 eval checks/eval_b2_r4_crowd_0.15_103.json done
+EVALDONE c05_r4 crowd:0.15 103 Thu Dec 24 09:07:26 EST 2026
+09:07:29 eval checks/eval_c05_r4_crowd_0.15_103.json done

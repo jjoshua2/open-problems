@@ -75,3 +75,34 @@ Claude's theory states (steering at 08:28): fork/claude/project-thread-lvyxf2 at
 Nothing packaged, no logpsi-check, no verifier run: no cell is more than 4-5 SE below listed.
 
 Extra-term runs finished at 08:50 EST, round 4 training samples: rs 0.5 (ckpt/r54_0.5_d, snap/r54_0.5_d_r4.npz) 3221023(170); rs 2 (ckpt/r54_2_c, snap/r54_2_c_r4.npz) -13903(37). Not evaluated independently.
+
+## Checkpoint 2026-12-24 09:40 EST (Hubbard): Claude's pair-motion theory states
+Energies in uHa/e. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8). Engine ranges 74 74 12 12 7 4 (full state). Logs: theory/eval/.
+
+Stage-2 dress-3d crowded checks finished (15,360 samples each):
+| rs | uniform | crowd 0.3 | crowd 0.15 |
+|---|---:|---:|---:|
+| 0.5 | 3221141(113) | 3221370(148) | 3221137(176) |
+| 2 | -13806(25) | -13877(38) | -13892(33) |
+Crowding is clean, but neither is below listed by more than 1 SE (rs 2 is above listed).
+
+Claude theory states, own engine sampling, 4 independent runs of 2,000 samples each (seeds 5-8), inverse-variance combination:
+| rs | runs | combined | vs listed |
+|---|---|---:|---:|
+| 0.5 | 3220660(285), 3220614(193), 3220671(255), 3220601(268) | 3220632(121) | 594 below, 4.9 SE |
+| 1 | 529591(120), 529601(129), 529500(150), 529587(191) | 529573(71) | 157 below, 2.2 SE |
+| 2 | -14142(80), -14262(94), -14116(86), -13964(68) | -14095(40) | 49 below, 1.2 SE (runs scatter, chi2/dof 2.4) |
+All three are lower than our dress-3d refits. Longer 20,000-sample runs (seed 21) started at 08:42 were still running at 09:40.
+
+Crowded starts of the theory states (theory/engine_crowd: Claude's energy program with walkers started in a box of edge c*L, 2,000 samples, seed 11):
+| rs | crowd 0.3 | crowd 0.15 |
+|---|---:|---:|
+| 0.5 | 3220797(231) | 3220435(219) |
+| 1 | 529360(157) | 529666(138) |
+| 2 | -14253(82) | -14079(84) |
+All within about 1.5 combined SE of the uniform results. The patched sampler reproduces the uniform result exactly when CROWD is unset (rs 1, 200 samples, seed 5: 0.5295737 both).
+
+Packaged with qmbl-heg3d-pair-amplitude (copied to theory/qmbl-heg3d-pair-amplitude): theory/states/sc_54_P_27_27_<rs>/{params.npz,configs.npz}, configs from theory/make_configs.py. logpsi-check (verifier v1.14.3) passes on all three: max |d log|psi|| 4.1e-13, 2.6e-13, 3.0e-13, phase difference 0 (theory/verify/logpsi_<rs>.log).
+Verifier score not started: another agent's op_verify score (sc_19 polarized rs 1) was running at 09:34-09:38, and scores run one at a time.
+
+Short damped refit of the rs 0.5 theory state with Claude's trainer (ranges 74 74 12 12 7 4, all groups, damp 0.5, 2 steps, 4,000 samples) started 09:31, still running at 09:40; output refit/sc54_rs.txt and refit/sc54_rs.log in /workspace/x_sc54_dense/theory_eval (the script's file names lost the rs tag; fixed copy not yet made).
