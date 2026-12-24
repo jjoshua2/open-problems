@@ -39,3 +39,24 @@ At 66@10 the logged joint3v value is -53902.7 +- 10.9; ours is 54 +- 28 lower, c
 Crowding (crowd3.py): joint3v at 14@40, 0/16 trapped chains for uniform, squeeze 0.3/0.5/0.7, clump and droplet starts. 38@30 and 54@30 still running at commit time.
 
 Still to do: crowding at the other cells, the extended joint fit from joint3v with 14@30, 38@30, 54@30 (66@10), and held-out zero-shot and 4-round refit tests. Outcome stays unresolved.
+
+## Checkpoint 3 (2026-12-24 ~04:57 ET)
+
+Branch `hubbard-x-joint-3d-high-rs-20261224` at d9198efb. Outcome stays unresolved.
+
+Crowding of joint3v (crowd3.py, lean: 6 chains per start; 54@30 and 66@30 with BURN=300, DRAWS=12). Trapped chains:
+
+| Cell | uniform | squeeze 0.3 | squeeze 0.5 | squeeze 0.7 | clump | droplet |
+|---|---|---|---|---|---|---|
+| 38@30 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 |
+| 54@30 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 |
+| 66@30 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 |
+
+The 16-chain run was stopped after 18 min without finishing 38@30 (6 chains still took 515 s for 38@30 under heavy box load). All crowded starts relaxed to the uniform log|psi|.
+
+Extended fit from joint3v with the original eight cells plus 14@30, 38@30, 54@30 (CHAINS=32, DRAWS=8, BURN=600, sequential single-process `joint_seq.py`, RSS ~0.6 GB):
+only round 0 finished (888 s, box load ~30). Weighted E -30891.4, move 0.25. Training-cell energies at round 0: 14@30 -22884.2 +- 21.1, 38@30 -22756.9 +- 15.3 (R-hat 1.52), 54@30 -22705.6 +- 11.2.
+State after round 0 saved as `research/joint-cells/high-rs/rounds/round_01.npz` (= joint3v_hi.npz at commit time). The fit was left running in the background.
+
+Not done: later rounds, held-out comparison of joint3v_hi vs joint3v and carried 54@7.5 (zero-shot and 4-round refit) on 14@40, 38@50, 54@50, 66@20, 66@30, and crowding of joint3v_hi.
+Resume: let the fit finish or restart from the latest rounds/round_XX.npz, then run steps 3 and 4.
