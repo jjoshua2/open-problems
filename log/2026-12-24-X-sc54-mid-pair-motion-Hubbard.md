@@ -30,3 +30,17 @@ JAX vs engine ln|psi|: median difference 4e-14 to 7e-14; a few configs near dete
 **Worth retrying under other conditions?** Yes: finish the 3 training steps, evaluate each checkpoint independently with crowded starts, and continue training if the energy still falls. rs 5 is the closest (47 above after one step).
 
 **Does it replace anything?** No.
+
+## Checkpoint 2026-12-24 12:02 EST (commit f1d1072f)
+The damped training runs finished their 3 steps at 11:23. Trainer energies in uHa/e (training samples; the final line uses 12,000):
+
+| state evaluated | rs 5 | rs 10 | rs 20 |
+|---|---:|---:|---:|
+| theory | -79041(30) | -54282(21) | -31808(18) |
+| after step 0 | -79015(29) | -54318(20) | -31853(17) |
+| after step 1 | -79036(29) | -54331(14) | -31874(11) |
+| after step 2 | -79035(11) | -54364(7) | -31913(7) |
+| listed | -79090 | -54448 | -32052.4 |
+
+rs 5 stopped improving after step 0 and stays about 55 above listed. rs 10 and rs 20 kept falling, by about 20-40 per step, and after step 2 are about 84 and 140 above listed. Crowded starts (0.3, 0.15 L, 8 chains) are clean for the step-1 and step-2 states at all three rs.
+Independent evaluations (20,000 samples seed 41; 4,000 samples seeds 51, 52) of rs 5 steps 0-2 and rs 10, 20 steps 1-2 were still running at 12:02, slowed by a box load average near 40. Nothing packaged beyond the theory states; no verifier run (another agent's op_verify score was running). Claim stays open.
