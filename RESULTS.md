@@ -231,7 +231,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | rectangular-6x40_240_P_105_12_t12_-0.3 | -0.619 | -0.63355 ± 0.00021 | [#381](https://github.com/quantum-many-body-leaderboard/open-problems/pull/381) | 70.6 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x40_240_P_105_12_t12_-0.2 | -0.6187 | -0.63056 ± 0.00019 | [#382](https://github.com/quantum-many-body-leaderboard/open-problems/pull/382) | 61.1 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x40_240_P_105_12_t12_-0.1 | -0.6206 | -0.63017 ± 0.00016 | [#383](https://github.com/quantum-many-body-leaderboard/open-problems/pull/383) | 58.7 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
-| rectangular-6x48_288_P_120_8 | -0.821889 ± 0.000033 | -0.829884 ± 0.000025 | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | 191.6 | one full verifier run by us | [log](log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md); the second full run is still going |
+| rectangular-6x48_288_P_120_8 | -0.821889 ± 0.000033 | -0.829884 ± 0.000025 | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | 191.6 | one full verifier run by us | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md); the second full run is still going |
 | rectangular-6x48_288_P_126_8 | -0.749102 ± 0.000038 | -0.758245 ± 0.000018 | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | 217.4 | two full verifier runs by us, both passed | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md); the runs used the warm-up fix; [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) also open, at -0.754349 ± 0.000087 |
 | rectangular-6x48_288_P_126_12 | -0.626684 ± 0.000046 | -0.63446 ± 0.00013 | [#197](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197) | 58.4 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x48_288_P_126_12_t12_-0.5 | -0.6261 | -0.64666 ± 0.00024 | [#384](https://github.com/quantum-many-body-leaderboard/open-problems/pull/384) | 84.9 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
@@ -246,7 +246,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | rectangular-6x48_288_P_126_12_t12_0.15 | -0.6464 | -0.65299 ± 0.00012 | [#200](https://github.com/quantum-many-body-leaderboard/open-problems/pull/200) | 54.9 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x48_288_P_126_12_t12_0.2 | -0.6562 | -0.66262 ± 0.00014 | [#201](https://github.com/quantum-many-body-leaderboard/open-problems/pull/201) | 45.9 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x48_288_P_126_12_t12_0.25 | -0.6669 | -0.67340 ± 0.00011 | [#389](https://github.com/quantum-many-body-leaderboard/open-problems/pull/389) | 59.6 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
-| rectangular-6x48_288_P_132_8 | -0.673028 ± 0.000037 | -0.682908 ± 0.000024 | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | 223.5 | one full verifier run by us | [log](log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md); the second full run is still going |
+| rectangular-6x48_288_P_132_8 | -0.673028 ± 0.000037 | -0.682908 ± 0.000024 | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | 223.5 | one full verifier run by us | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md); the second full run is still going |
 | rectangular-6x64_384_P_168_8 | -0.7482 | -0.754192 ± 0.000073 | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | 82.1 | our own sampling, no verifier run | [log](log/2026-12-23-Q-12-CLAUDE.md) |
 | rectangular-8x16_128_P_56_8 | -0.7568 | -0.759058 ± 0.000037 | [#313](https://github.com/quantum-many-body-leaderboard/open-problems/pull/313) | 61.0 | one full verifier run by us | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | rectangular-8x16_128_P_56_8_t12_-0.2 | -0.7419 | -0.743581 ± 0.000087 | [#316](https://github.com/quantum-many-body-leaderboard/open-problems/pull/316) | 19.3 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md) |
@@ -373,103 +373,103 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 
 Improved states for cells that already have an entry are in the last column above.
 
-| System | To beat | Ours | Evidence | Where |
-|---|---:|---:|---|---|
-| HEG3D/sc_7_P_7_0_1 | 1120357.5 ± 3.5 | 1120349.1 ± 1.9 | our own sampling, or full-budget runs with our own fast code | [claim](claims/X-ring-shares-dense-3d.md) |
-| HEG3D/sc_14_P_7_7_0.1 | 106929488.7 ± 2609.6 | 106900300.9 ± 964.3 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |
-| HEG3D/sc_14_P_7_7_0.2 | 25411027.0 ± 691.5 | 25405202.3 ± 388.4 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |
-| HEG3D/sc_14_P_7_7_0.3 | 10698145.0 ± 339.4 | 10695397.8 ± 255.9 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |
-| HEG3D/sc_14_P_7_7_0.4 | 5682023.7 ± 1303.6 | 5676933.2 ± 216.7 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |
-| HEG3D/sc_14_P_7_7_0.6 | 2218130.3 ± 161.6 | 2215608.9 ± 158.7 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |
-| HEG3D/sc_14_P_7_7_0.7 | 1515006.6 ± 127.2 | 1512751.1 ± 100.1 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |
-| HEG3D/sc_19_P_19_0_1 | 1046241.5 ± 2.5 | 1046143.4 ± 1.9 | one verifier run by us | [log](log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md) |
-| HEG3D/sc_19_P_19_0_2 | 96303.0 ± 1.0 | 96235.3 ± 2.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md) |
-| HEG3D/sc_19_P_19_0_5 | -67251.0 ± 0.2 | -67268.2 ± 1.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md) |
-| HEG3D/sc_27_P_27_0_1 | 1051771.0 ± 4.0 | 1051715.3 ± 6.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |
-| HEG3D/sc_27_P_27_0_2 | 98460.0 ± 2.0 | 98424.7 ± 4.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |
-| HEG3D/sc_54_P_27_27_0.5 | 3221226.0 ± 2.0 | 3220650.0 ± 66.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |
-| HEG3D/sc_54_P_27_27_1 | 529730.0 ± 10.0 | 529602.0 ± 35.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |
-| HEG3D/sc_54_P_27_27_2 | -14046.0 ± 8.0 | -14130.0 ± 18.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |
-| HEG3D/fcc_169_P_169_0_70 | -10615.8 ± 0.3 | -10655.3 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_169_P_169_0_80 | -9393.3 ± 0.3 | -9429.8 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_178_P_89_89_30 | -22540.4 ± 0.4 | -22608.9 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-178-dense-CLAUDE.md) |
-| HEG3D/fcc_178_P_89_89_40 | -17544.5 ± 0.6 | -17600.1 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-178-dense-CLAUDE.md) |
-| HEG3D/fcc_178_P_89_89_50 | -14331.7 ± 0.4 | -14433.8 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-178-dense-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_30 | -22473.6 ± 0.4 | -22510.1 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_40 | -17535.4 ± 0.4 | -17568.8 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_50 | -14371.2 ± 0.4 | -14425.5 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_60 | -12218.0 ± 0.3 | -12248.1 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_70 | -10609.7 ± 0.3 | -10649.6 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_80 | -9401.2 ± 0.2 | -9425.6 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_181_P_181_0_100 | -7651.2 ± 0.2 | -7672.2 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_184_P_115_69_30 | -22457.7 ± 0.6 | -22622.6 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_184_P_115_69_40 | -17481.8 ± 0.5 | -17608.8 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_184_P_115_69_50 | -14335.4 ± 0.4 | -14439.6 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_184_P_115_69_60 | -12166.3 ± 0.3 | -12251.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_184_P_115_69_70 | -10573.9 ± 0.4 | -10648.7 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_184_P_115_69_80 | -9354.9 ± 0.3 | -9421.4 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_30 | -22538.1 ± 0.5 | -22603.8 ± 0.5 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_40 | -17551.8 ± 0.5 | -17602.8 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_50 | -14341.4 ± 0.3 | -14437.0 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_60 | -12205.4 ± 0.2 | -12251.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_70 | -10578.3 ± 0.3 | -10648.5 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_80 | -9382.9 ± 0.2 | -9422.5 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_188_P_141_47_100 | -7641.0 ± 0.1 | -7667.7 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_30 | -22553.1 ± 0.4 | -22627.1 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_40 | -17554.8 ± 0.6 | -17608.4 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_50 | -14340.3 ± 0.4 | -14437.9 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_60 | -12205.6 ± 0.4 | -12249.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_70 | -10578.3 ± 0.3 | -10646.2 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_80 | -9386.2 ± 0.2 | -9420.0 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_226_P_113_113_100 | -7637.5 ± 0.1 | -7665.3 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_30 | -22417.4 ± 0.4 | -22459.5 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_40 | -17500.8 ± 0.3 | -17537.6 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_50 | -14346.3 ± 0.4 | -14404.3 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_60 | -12201.0 ± 0.3 | -12232.6 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_70 | -10595.1 ± 0.3 | -10637.8 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_80 | -9389.9 ± 0.1 | -9415.6 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_229_P_229_0_100 | -7642.8 ± 0.2 | -7665.0 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_232_P_145_87_30 | -22434.0 ± 0.6 | -22611.7 ± 0.5 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_232_P_145_87_40 | -17447.9 ± 0.4 | -17602.0 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) |
-| HEG3D/fcc_232_P_145_87_50 | -14338.7 ± 0.4 | -14434.8 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_232_P_145_87_60 | -12157.1 ± 0.4 | -12247.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_232_P_145_87_70 | -10571.7 ± 0.3 | -10645.2 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_232_P_145_87_80 | -9348.2 ± 0.3 | -9419.1 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_274_P_137_137_30 | -22453.1 ± 0.3 | -22623.7 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_274_P_137_137_40 | -17482.4 ± 0.6 | -17605.7 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_274_P_137_137_50 | -14334.8 ± 0.3 | -14435.4 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_274_P_137_137_60 | -12160.3 ± 0.4 | -12247.3 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_274_P_137_137_70 | -10572.5 ± 0.4 | -10644.3 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| HEG3D/fcc_274_P_137_137_80 | -9343.1 ± 0.2 | -9417.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |
-| Hchain/chain_10_O_R1_augccpvtz | -0.41495 | -0.438899 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |
-| Hchain/chain_30_O_R2_ccpvtz | -0.5384493 | -0.555513 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |
-| Heisenberg/kagome-18x18_972_P | -0.4287370 ± 0.0000010 | -0.43218 ± 0.00011 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-23-Q-18-Claude.md) |
-| Heisenberg/pyrochlore-2x4x6_192_P | -0.49150 ± 0.00020 | -0.496640 ± 0.000034 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |
-| Heisenberg/pyrochlore-4x4x4_256_P | -0.4855840 ± 0.0000029 | -0.490393 ± 0.000021 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |
-| Heisenberg/shuriken_384_P | -0.43713 ± 0.00010 | -0.438990 ± 0.000030 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |
-| Hubbard/rectangular-4x16_64_PO_26_8 | -0.853 | -0.853368 ± 0.000020 | two full verifier runs by us, both passed | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
-| Hubbard/rectangular-4x24_96_P_40_4 | -1.078720 ± 0.000030 | -1.083196 ± 0.000060 | one verifier run by us | [log](log/2026-12-24-X-hubbard-4x24-sixth-holes-CLAUDE.md) |
-| Hubbard/rectangular-12x16_192_P_84_8 | -0.7562 | -0.75767 ± 0.00039 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
-| Hubbard/square_64_P_25_4 | -1.130480 ± 0.000080 | -1.13110 ± 0.00010 | our own sampling, or full-budget runs with our own fast code | [claim](claims/X-hubbard-8x8-response.md) |
-| Hubbard/square_64_P_25_8 | -0.914828 ± 0.000016 | -0.916452 ± 0.000077 | one verifier run by us | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
-| Hubbard/square_64_P_28_4 | -1.013910 ± 0.000080 | -1.015872 ± 0.000050 | one verifier run by us | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
-| Hubbard/square_64_P_28_8 | -0.7532 | -0.755992 ± 0.000082 | one verifier run by us | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
-| Hubbard/square_144_P_60_2 | -1.295000 ± 0.000030 | -1.296682 ± 0.000019 | one verifier run by us | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
-| Hubbard/square_144_P_60_4 | -1.07510 ± 0.00010 | -1.077833 ± 0.000048 | one verifier run by us | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
-| J1J2/rectangular-8x16_128_PO_0.5 | -0.4955358281 | -0.495544443 | tensor network or exact | [log](log/2026-12-24-X-cylinder-dmrg-Claude.md) |
-| J1J2/square_64_O_0.2 | -0.5593549112 | -0.5593873133 | tensor network or exact | branch submit-j1j2-64-O-0.2-su2-dmrg |
-| J1J2/square_100_O_0.2 | -0.5651904701 | -0.5653534217 | tensor network or exact | branch submit-j1j2-100-O-0.2-su2-dmrg |
-| J1J2/square_100_O_0.3 | -0.536125 ± 0.000010 | -0.5361884125 | tensor network or exact | branch submit-j1j2-100-O-0.3-su2-dmrg |
-| J1J2/square_100_O_0.4 | -0.509317 ± 0.000018 | -0.5094504639 | tensor network or exact | branch submit-j1j2-100-O-0.4-su2-dmrg |
-| J1J2/square_100_O_0.5 | -0.4861 | -0.4861775115 | tensor network or exact | branch submit-j1j2-100-O-0.5-su2-dmrg |
-| J1J2/square_144_P_0.45 | -0.509319 ± 0.000010 | -0.509560 ± 0.000050 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_144_P_0.52 | -0.491203 ± 0.000033 | -0.492398 ± 0.000012 | one verifier run by us | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_144_P_0.55 | -0.486068 ± 0.000010 | -0.486410 ± 0.000090 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_196_P_0.4 | -0.522870 ± 0.000010 | -0.523180 ± 0.000090 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_196_P_0.45 | -0.508990 ± 0.000010 | -0.509300 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_196_P_0.55 | -0.48581 | -0.486050 ± 0.000050 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_256_P_0.45 | -0.508863 ± 0.000014 | -0.509230 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_256_P_0.55 | -0.48565 | -0.486020 ± 0.000090 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_324_P_0.4 | -0.522590 ± 0.000010 | -0.522900 ± 0.000060 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_324_P_0.45 | -0.508740 ± 0.000010 | -0.509060 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
-| J1J2/square_324_P_0.55 | -0.48557 | -0.485890 ± 0.000070 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
+| System | To beat | Ours | Evidence | Where | Best open rival |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_7_P_7_0_1 | 1120357.5 ± 3.5 | 1120349.1 ± 1.9 | our own sampling, or full-budget runs with our own fast code | [claim](claims/X-ring-shares-dense-3d.md) |  |
+| HEG3D/sc_14_P_7_7_0.1 | 106929488.7 ± 2609.6 | 106900300.9 ± 964.3 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |  |
+| HEG3D/sc_14_P_7_7_0.2 | 25411027.0 ± 691.5 | 25405202.3 ± 388.4 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |  |
+| HEG3D/sc_14_P_7_7_0.3 | 10698145.0 ± 339.4 | 10695397.8 ± 255.9 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |  |
+| HEG3D/sc_14_P_7_7_0.4 | 5682023.7 ± 1303.6 | 5676933.2 ± 216.7 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |  |
+| HEG3D/sc_14_P_7_7_0.6 | 2218130.3 ± 161.6 | 2215608.9 ± 158.7 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |  |
+| HEG3D/sc_14_P_7_7_0.7 | 1515006.6 ± 127.2 | 1512751.1 ± 100.1 | one verifier run by us | [log](log/2026-12-24-X-sc14-very-dense-Hubbard.md) |  |
+| HEG3D/sc_19_P_19_0_1 | 1046241.5 ± 2.5 | 1046143.4 ± 1.9 | one verifier run by us | [log](log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md) |  |
+| HEG3D/sc_19_P_19_0_2 | 96303.0 ± 1.0 | 96235.3 ± 2.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md) |  |
+| HEG3D/sc_19_P_19_0_5 | -67251.0 ± 0.2 | -67268.2 ± 1.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md) |  |
+| HEG3D/sc_27_P_27_0_1 | 1051771.0 ± 4.0 | 1051715.3 ± 6.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |  |
+| HEG3D/sc_27_P_27_0_2 | 98460.0 ± 2.0 | 98424.7 ± 4.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |  |
+| HEG3D/sc_54_P_27_27_0.5 | 3221226.0 ± 2.0 | 3220650.0 ± 66.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |  |
+| HEG3D/sc_54_P_27_27_1 | 529730.0 ± 10.0 | 529602.0 ± 35.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |  |
+| HEG3D/sc_54_P_27_27_2 | -14046.0 ± 8.0 | -14130.0 ± 18.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |  |
+| HEG3D/fcc_169_P_169_0_70 | -10615.8 ± 0.3 | -10655.3 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_169_P_169_0_80 | -9393.3 ± 0.3 | -9429.8 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_178_P_89_89_30 | -22540.4 ± 0.4 | -22608.9 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-178-dense-CLAUDE.md) |  |
+| HEG3D/fcc_178_P_89_89_40 | -17544.5 ± 0.6 | -17600.1 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-178-dense-CLAUDE.md) |  |
+| HEG3D/fcc_178_P_89_89_50 | -14331.7 ± 0.4 | -14433.8 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-178-dense-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_30 | -22473.6 ± 0.4 | -22510.1 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_40 | -17535.4 ± 0.4 | -17568.8 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_50 | -14371.2 ± 0.4 | -14425.5 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_60 | -12218.0 ± 0.3 | -12248.1 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_70 | -10609.7 ± 0.3 | -10649.6 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_80 | -9401.2 ± 0.2 | -9425.6 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_181_P_181_0_100 | -7651.2 ± 0.2 | -7672.2 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_184_P_115_69_30 | -22457.7 ± 0.6 | -22622.6 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_184_P_115_69_40 | -17481.8 ± 0.5 | -17608.8 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_184_P_115_69_50 | -14335.4 ± 0.4 | -14439.6 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_184_P_115_69_60 | -12166.3 ± 0.3 | -12251.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_184_P_115_69_70 | -10573.9 ± 0.4 | -10648.7 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_184_P_115_69_80 | -9354.9 ± 0.3 | -9421.4 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_30 | -22538.1 ± 0.5 | -22603.8 ± 0.5 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_40 | -17551.8 ± 0.5 | -17602.8 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_50 | -14341.4 ± 0.3 | -14437.0 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_60 | -12205.4 ± 0.2 | -12251.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_70 | -10578.3 ± 0.3 | -10648.5 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_80 | -9382.9 ± 0.2 | -9422.5 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_188_P_141_47_100 | -7641.0 ± 0.1 | -7667.7 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_30 | -22553.1 ± 0.4 | -22627.1 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_40 | -17554.8 ± 0.6 | -17608.4 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_50 | -14340.3 ± 0.4 | -14437.9 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_60 | -12205.6 ± 0.4 | -12249.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_70 | -10578.3 ± 0.3 | -10646.2 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_80 | -9386.2 ± 0.2 | -9420.0 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_226_P_113_113_100 | -7637.5 ± 0.1 | -7665.3 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_30 | -22417.4 ± 0.4 | -22459.5 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_40 | -17500.8 ± 0.3 | -17537.6 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_50 | -14346.3 ± 0.4 | -14404.3 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_60 | -12201.0 ± 0.3 | -12232.6 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_70 | -10595.1 ± 0.3 | -10637.8 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_80 | -9389.9 ± 0.1 | -9415.6 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_229_P_229_0_100 | -7642.8 ± 0.2 | -7665.0 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_232_P_145_87_30 | -22434.0 ± 0.6 | -22611.7 ± 0.5 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_232_P_145_87_40 | -17447.9 ± 0.4 | -17602.0 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) |  |
+| HEG3D/fcc_232_P_145_87_50 | -14338.7 ± 0.4 | -14434.8 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_232_P_145_87_60 | -12157.1 ± 0.4 | -12247.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_232_P_145_87_70 | -10571.7 ± 0.3 | -10645.2 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_232_P_145_87_80 | -9348.2 ± 0.3 | -9419.1 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_274_P_137_137_30 | -22453.1 ± 0.3 | -22623.7 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_274_P_137_137_40 | -17482.4 ± 0.6 | -17605.7 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_274_P_137_137_50 | -14334.8 ± 0.3 | -14435.4 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_274_P_137_137_60 | -12160.3 ± 0.4 | -12247.3 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_274_P_137_137_70 | -10572.5 ± 0.4 | -10644.3 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/fcc_274_P_137_137_80 | -9343.1 ± 0.2 | -9417.9 ± 0.2 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| Hchain/chain_10_O_R1_augccpvtz | -0.41495 | -0.438899 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |  |
+| Hchain/chain_30_O_R2_ccpvtz | -0.5384493 | -0.555513 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |  |
+| Heisenberg/kagome-18x18_972_P | -0.4287370 ± 0.0000010 | -0.43218 ± 0.00011 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-23-Q-18-Claude.md) |  |
+| Heisenberg/pyrochlore-2x4x6_192_P | -0.49150 ± 0.00020 | -0.496640 ± 0.000034 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |  |
+| Heisenberg/pyrochlore-4x4x4_256_P | -0.4855840 ± 0.0000029 | -0.490393 ± 0.000021 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |  |
+| Heisenberg/shuriken_384_P | -0.43713 ± 0.00010 | -0.438990 ± 0.000030 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |  |
+| Hubbard/rectangular-4x16_64_PO_26_8 | -0.853 | -0.853368 ± 0.000020 | two full verifier runs by us, both passed | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |  |
+| Hubbard/rectangular-4x24_96_P_40_4 | -1.078720 ± 0.000030 | -1.083196 ± 0.000060 | one verifier run by us | [log](log/2026-12-24-X-hubbard-4x24-sixth-holes-CLAUDE.md) |  |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.7562 | -0.75767 ± 0.00039 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |  |
+| Hubbard/square_64_P_25_4 | -1.130480 ± 0.000080 | -1.13110 ± 0.00010 | our own sampling, or full-budget runs with our own fast code | [claim](claims/X-hubbard-8x8-response.md) | [#105](https://github.com/quantum-many-body-leaderboard/open-problems/pull/105) (scidis) states -1.131521 ± 0.000013, **lower than ours** |
+| Hubbard/square_64_P_25_8 | -0.914828 ± 0.000016 | -0.916452 ± 0.000077 | one verifier run by us | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) | [#36](https://github.com/quantum-many-body-leaderboard/open-problems/pull/36) (Alex) states -0.915903 ± 0.000046 |
+| Hubbard/square_64_P_28_4 | -1.013910 ± 0.000080 | -1.015872 ± 0.000050 | one verifier run by us | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) | [#103](https://github.com/quantum-many-body-leaderboard/open-problems/pull/103) (scidis) states -1.014712 ± 0.000019 |
+| Hubbard/square_64_P_28_8 | -0.7532 | -0.755992 ± 0.000082 | one verifier run by us | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) | [#104](https://github.com/quantum-many-body-leaderboard/open-problems/pull/104) (scidis) states -0.753417 ± 0.000034 |
+| Hubbard/square_144_P_60_2 | -1.295000 ± 0.000030 | -1.296682 ± 0.000019 | one verifier run by us | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |  |
+| Hubbard/square_144_P_60_4 | -1.07510 ± 0.00010 | -1.077833 ± 0.000048 | one verifier run by us | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |  |
+| J1J2/rectangular-8x16_128_PO_0.5 | -0.4955358281 | -0.495544443 | tensor network or exact | [log](log/2026-12-24-X-cylinder-dmrg-Claude.md) |  |
+| J1J2/square_64_O_0.2 | -0.5593549112 | -0.5593873133 | tensor network or exact | branch submit-j1j2-64-O-0.2-su2-dmrg |  |
+| J1J2/square_100_O_0.2 | -0.5651904701 | -0.5653534217 | tensor network or exact | branch submit-j1j2-100-O-0.2-su2-dmrg |  |
+| J1J2/square_100_O_0.3 | -0.536125 ± 0.000010 | -0.5361884125 | tensor network or exact | branch submit-j1j2-100-O-0.3-su2-dmrg |  |
+| J1J2/square_100_O_0.4 | -0.509317 ± 0.000018 | -0.5094504639 | tensor network or exact | branch submit-j1j2-100-O-0.4-su2-dmrg |  |
+| J1J2/square_100_O_0.5 | -0.4861 | -0.4861775115 | tensor network or exact | branch submit-j1j2-100-O-0.5-su2-dmrg |  |
+| J1J2/square_144_P_0.45 | -0.509319 ± 0.000010 | -0.509560 ± 0.000050 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_144_P_0.52 | -0.491203 ± 0.000033 | -0.492398 ± 0.000012 | one verifier run by us | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) | [#154](https://github.com/quantum-many-body-leaderboard/open-problems/pull/154) (yiannosste) states -0.491461 ± 0.000017 |
+| J1J2/square_144_P_0.55 | -0.486068 ± 0.000010 | -0.486410 ± 0.000090 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_196_P_0.4 | -0.522870 ± 0.000010 | -0.523180 ± 0.000090 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_196_P_0.45 | -0.508990 ± 0.000010 | -0.509300 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_196_P_0.55 | -0.48581 | -0.486050 ± 0.000050 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_256_P_0.45 | -0.508863 ± 0.000014 | -0.509230 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_256_P_0.55 | -0.48565 | -0.486020 ± 0.000090 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_324_P_0.4 | -0.522590 ± 0.000010 | -0.522900 ± 0.000060 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_324_P_0.45 | -0.508740 ± 0.000010 | -0.509060 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| J1J2/square_324_P_0.55 | -0.48557 | -0.485890 ± 0.000070 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |

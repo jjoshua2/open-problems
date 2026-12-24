@@ -42,8 +42,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 76,jjoshua2,HEG2D/square_58_P_29_29_10,-0.08555198,0.00000093,"full x2, own code",,,log/2026-12-24-X-refit-58b10-MUSE.md,"shared pair-motion numbers give -85579.3 ± 2.2 without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-CLAUDE.md))"
 77,jjoshua2,HEG2D/square_69_P_69_0_10,-0.08475927346087435,5.833652227174374e-06,full x2,-0.08475996,1.1e-06,log/2026-12-24-X-refit-69p10-muse-MUSE.md,"**a lower state is ready, -84802.7 ± 0.6** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 79,jjoshua2,HEG2D/square_74_P_37_37_5,-0.14886320507687165,5.2119557620447376e-05,full x2,-0.14889649,9.89e-06,,
-82,jjoshua2,Impurity/TB-DMFT_9,-112.90428524413696,,exact,,,,"total to beat -112.90428524371; ours is lower by less than 2e-9"
-84,jjoshua2,Impurity/TB-DMFT-SOC_9,-112.87177033766945,,exact,,,,"total to beat -112.87177033737; ours is lower by less than 2e-9"
+82,jjoshua2,Impurity/TB-DMFT_9,-112.90428524413696,,exact,,,,total to beat -112.90428524371; ours is lower by less than 2e-9
+84,jjoshua2,Impurity/TB-DMFT-SOC_9,-112.87177033766945,,exact,,,,total to beat -112.87177033737; ours is lower by less than 2e-9
 86,jjoshua2,HEG2D/square_18_P_9_9_0.1,40.26911033725733,0.012433127409952293,full x2,,,,
 86,jjoshua2,HEG2D/square_18_P_9_9_0.5,0.6070839256085638,0.002486625481942678,full x2,,,,
 86,jjoshua2,HEG2D/square_18_P_9_9_1,-0.16187917106087293,0.001243312740971339,full x2,,,,
@@ -77,7 +77,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 114,jjoshua2,HEG2D/square_113_P_113_0_20,-0.04622536,0.00000084,own sampling,,,log/2026-12-24-X-refit-113p20-MUSE.md,
 115,jjoshua2,HEG2D/square_57_P_57_0_40,-0.02442624,0.00000024,full x2,-0.02442549,2.9e-07,log/2026-12-23-X-refit-57p40-CLAUDE.md,
 116,jjoshua2,HEG2D/square_69_P_69_0_30,-0.03194116,0.00000053,full x2,-0.03194192,2.8e-07,log/2026-12-23-X-refit-69p30-MUSE.md,"**a lower state is ready, -31956.5 ± 0.2** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
-119,jjoshua2,Impurity/TB-DMFT_19,-224.33607130630054,,exact,,,,"total to beat -224.3360713048; ours is lower by less than 2e-9"
+119,jjoshua2,Impurity/TB-DMFT_19,-224.33607130630054,,exact,,,,total to beat -224.3360713048; ours is lower by less than 2e-9
 120,jjoshua2,HEG3D/sc_66_P_33_33_2,-0.00317844,0.00000905,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
 121,jjoshua2,HEG3D/sc_162_P_81_81_20,-0.03151414,0.00001775,own sampling,,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,"**a lower state is ready, -31863.3 ± 0.4** (two full runs with our own fast code), not live yet ([log](log/2026-12-24-X-refit-3d-cubes-CLAUDE.md))"
 124,jjoshua2,HEG3D/sc_114_P_57_57_2,0.00443197,0.00000717,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
@@ -173,8 +173,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 218,scidis,HEG2D/square_42_P_21_21_0.5,0.5996607031818206,0.00028832544869053864,,,,,
 219,scidis,HEG3D/sc_66_P_33_33_2,0.0027390403691878455,5.554319740269448e-05,,,,,
 220,jjoshua2,Hubbard/rectangular-8x48_384_P_176_8,-0.681048,0.000021,full x1,,,log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md,full runs of the GPU version; a second seed is running
-221,jjoshua2,Hubbard/rectangular-6x48_288_P_132_8,-0.682908,0.000024,full x1,,,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md,the second full run is still going
-222,jjoshua2,Hubbard/rectangular-6x48_288_P_120_8,-0.829884,0.000025,full x1,,,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md,the second full run is still going
+221,jjoshua2,Hubbard/rectangular-6x48_288_P_132_8,-0.682908,0.000024,full x1,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,the second full run is still going
+222,jjoshua2,Hubbard/rectangular-6x48_288_P_120_8,-0.829884,0.000025,full x1,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,the second full run is still going
 223,jjoshua2,HEG3D/sc_14_P_7_7_50,-0.014628558,0.00000125,own sampling,,,log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md,"1.8 standard errors below the listed value, which is not enough. The entry says that no value is listed, but there is one, from Pescia and others (2024). Eight seeds give -14628.56 ± 1.25 ([log](log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md))"
 224,jjoshua2,TFIsing/square_121_O_3.2,-3.3578531688272863,,exact,,,,
 225,jjoshua2,Hubbard/rectangular-6x16_96_P_42_8,-0.759349,0.000026,full x2,,,log/2026-12-23-N-04-CLAUDE.md,the two runs differ by 2.04 standard errors and used the warm-up fix; the listed record is scidis [#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118)

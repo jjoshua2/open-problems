@@ -131,7 +131,7 @@ def main():
         out.append("")
     out += ["### States of ours that beat a listed value and are not entered", "",
             "Improved states for cells that already have an entry are in the last column above.", "",
-            "| System | To beat | Ours | Evidence | Where |", "|---|---:|---:|---|---|"]
+            "| System | To beat | Ours | Evidence | Where | Best open rival |", "|---|---:|---:|---|---|---|"]
     words = {"passed": CHECKS["full x2"], "deterministic": "tensor network or exact", "short run": "one verifier run by us",
              "sampling": "our own sampling, or full-budget runs with our own fast code"}
     free = 0
@@ -142,7 +142,11 @@ def main():
         if r["status"] != "not submitted" or e is None or le is None or le - e <= 2 * math.hypot(s or 0, ls or 0):
             continue
         free += 1
-        out.append(f"| {i} | {show(i, le, ls)} | {show(i, e, s)} | {words[r['evidence']]} | {link(r['source'])} |")
+        best = min(rivals.get(i, []), key=lambda x: num(x["energy"]), default=None)
+        riv = ""
+        if best:
+            riv = f"{pr(best['pr'])} ({best['team']}) states {show(i, num(best['energy']), num(best['sigma']))}" + (", **lower than ours**" if num(best["energy"]) < e else "")
+        out.append(f"| {i} | {show(i, le, ls)} | {show(i, e, s)} | {words[r['evidence']]} | {link(r['source'])} | {riv} |")
     page = (ROOT / "RESULTS.md").read_text()
     (ROOT / "RESULTS.md").write_text(page.split(START)[0].rstrip() + "\n\n" + "\n".join(out) + "\n")
     print(f"{sum(map(len, ours.values()))} entries, {len(prs)} pull requests, {len(ours)} cells, {free} states not entered")

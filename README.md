@@ -18,11 +18,11 @@ Brought up to date on 2026-12-24 with every log written by then. Newer results a
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **265** and have started **230** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **265** and have started **228** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 265 have an entry from us, 230 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 265 have an entry from us, 228 are started.">
 </picture>
 
 - **156 of the 265 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
@@ -41,16 +41,16 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-741 experiments are recorded, and 559 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+745 experiments are recorded, and 563 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 1 | 69 | 22 |  | 18 | 0.52% | 461 |
+| 2D gas | 73 | 73 | 4 | 69 | 22 |  | 18 | 0.52% | 465 |
 | 3D gas | 249 | 249 | 134 | 87 | 11 |  | 27 | 0.38% | 146 |
-| Hubbard | 119 | 118 | 34 | 39 | 3 |  | 12 | 0.97% | 54 |
+| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 54 |
 | J1-J2 | 97 | 91 | 26 | 10 | 8 |  | 18 | 0.061% | 14 |
 | Heisenberg | 45 | 44 | 6 | 6 | 6 |  | 3 | 0.8% | 13 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
