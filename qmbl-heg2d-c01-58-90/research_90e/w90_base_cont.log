@@ -171,3 +171,9 @@ block 130 sweeps 1300 acc 0.384 lps 43.2 lpb 43.2 lpb_min 35.5 nn 22.8 minnn 15.
 resume block 130 sweeps 1300
 block 131 sweeps 1310 acc 0.45 lps 43.21 lpb 43.21 lpb_min 35.0 nn 23.2 minnn 15.0 ncl 88.8 rss_mb 919 sec 211
 block 132 sweeps 1320 acc 0.475 lps 43.29 lpb 43.29 lpb_min 34.9 nn 24.0 minnn 16.3 ncl 89.2 rss_mb 919 sec 415
+block 133 sweeps 1330 acc 0.434 lps 42.75 lpb 42.75 lpb_min 34.4 nn 24.0 minnn 17.5 ncl 89.1 rss_mb 939 sec 642
+resume block 133 sweeps 1330
+block 134 sweeps 1340 acc 0.4 lps 42.57 lpb 42.57 lpb_min 33.3 nn 23.6 minnn 15.4 ncl 89.0 rss_mb 870 sec 83
+block 135 sweeps 1350 acc 0.475 lps 42.89 lpb 42.89 lpb_min 33.7 nn 24.3 minnn 19.0 ncl 89.0 rss_mb 890 sec 188
+[wrapper] exit rc=0 try 1 Thu Dec 24 03:09:50 EST 2026
+[wrapper] reached block 135 >= 135 Thu Dec 24 03:10:10 EST 2026

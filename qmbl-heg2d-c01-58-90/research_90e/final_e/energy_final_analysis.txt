@@ -1,0 +1,58 @@
+samples 26 blocks [120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135] chains 24
+block counts {120: 2, 121: 3, 122: 2, 123: 2, 124: 2, 125: 2, 126: 2, 127: 2, 128: 2, 129: 1, 130: 1, 131: 1, 132: 1, 133: 1, 134: 1, 135: 1}
+lp0 of evaluated: mean 42.38 median 42.04 min 33.26 max 50.82
+== all evaluated samples n 26
+baseline E_lap  -31824.55 +- 20.49 (block SE)  sd 95.3
+baseline E_grad -31773.25 +- 127.27 (block SE)
+baseline kinetic balance T_lap - T_grad = -51.30 +- 127.73 (block SE); per-sample sd 635.0
+baseline energy split R-hat over chains (E_lap) nan; (E_grad) nan
+stack        reweighted E_lap -31865.35 ; paired gain vs baseline -40.81 +- 21.29 (block jackknife) ; ESS 0.308 (8 eff of 26)
+stack        reweighted E_grad -31765.29 ; kinetic balance (reweighted T_lap - T_grad) -100.06
+stack        paired gain with gradient estimator 7.96 +- 97.34
+stack        split R-hat over chains: E_stack nan, F_stack nan
+stack        max weight 0.2427, top-5 weight share 0.631
+   block 120 n 2 base -31890.9 gain -65.5
+   block 121 n 3 base -31861.9 gain -54.3
+   block 122 n 2 base -31911.1 gain -3.5
+   block 123 n 2 base -31889.1 gain 52.7
+   block 124 n 2 base -31812.1 gain 51.9
+   block 125 n 2 base -31773.1 gain -48.3
+   block 126 n 2 base -31831.7 gain -87.9
+   block 127 n 2 base -31825.5 gain -54.8
+   block 128 n 2 base -31609.7 gain -16.9
+   block 129 n 1 base -31893.1 gain nan
+   block 130 n 1 base -31860.7 gain nan
+   block 131 n 1 base -31825.3 gain nan
+   block 132 n 1 base -31842.0 gain nan
+   block 133 n 1 base -31795.0 gain nan
+   block 134 n 1 base -31880.4 gain nan
+   block 135 n 1 base -31669.8 gain nan
+   first half blocks: n 17 base -31850.15 gain -16.03 ess 0.349
+   second half blocks: n 9 base -31776.18 gain -84.56 ess 0.647
+   lp0 <= median: n 13 mean lp0 38.62 base -31834.15 gain -68.12 ess 0.373
+   lp0 > median: n 13 mean lp0 46.13 base -31814.94 gain -8.08 ess 0.253
+frozen_half  reweighted E_lap -31846.26 ; paired gain vs baseline -21.71 +- 16.67 (block jackknife) ; ESS 0.751 (20 eff of 26)
+frozen_half  reweighted E_grad -31704.15 ; kinetic balance (reweighted T_lap - T_grad) -142.11
+frozen_half  paired gain with gradient estimator 69.10 +- 100.38
+frozen_half  split R-hat over chains: E_stack nan, F_stack nan
+frozen_half  max weight 0.0882, top-5 weight share 0.381
+   block 120 n 2 base -31890.9 gain -28.4
+   block 121 n 3 base -31861.9 gain 7.5
+   block 122 n 2 base -31911.1 gain -11.5
+   block 123 n 2 base -31889.1 gain 70.7
+   block 124 n 2 base -31812.1 gain 21.4
+   block 125 n 2 base -31773.1 gain 41.0
+   block 126 n 2 base -31831.7 gain -20.0
+   block 127 n 2 base -31825.5 gain -82.4
+   block 128 n 2 base -31609.7 gain -32.0
+   block 129 n 1 base -31893.1 gain nan
+   block 130 n 1 base -31860.7 gain nan
+   block 131 n 1 base -31825.3 gain nan
+   block 132 n 1 base -31842.0 gain nan
+   block 133 n 1 base -31795.0 gain nan
+   block 134 n 1 base -31880.4 gain nan
+   block 135 n 1 base -31669.8 gain nan
+   first half blocks: n 17 base -31850.15 gain -0.84 ess 0.796
+   second half blocks: n 9 base -31776.18 gain -52.41 ess 0.949
+   lp0 <= median: n 13 mean lp0 38.62 base -31834.15 gain -27.11 ess 0.751
+   lp0 > median: n 13 mean lp0 46.13 base -31814.94 gain -14.50 ess 0.756
