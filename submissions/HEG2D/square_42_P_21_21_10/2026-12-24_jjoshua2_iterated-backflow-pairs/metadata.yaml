@@ -1,0 +1,27 @@
+system: "Iterated backflow with pair excitations"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_42_P_21_21_10"
+energy_per_site: -0.08576363
+sigma_per_site: 0.00000110
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f32f150f7a800e28266a1ac691cadbba9414f8c3/research/heg2d-ladder/claude-iterated-backflow/square_42_P_21_21_10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f32f150f7a800e28266a1ac691cadbba9414f8c3/research/heg2d-ladder/claude-iterated-backflow/square_42_P_21_21_10/params.npz"
+  checkpoint_sha256: "429ec77e0123606727102b21c5e39c2e87845b825002720d275d67bb94995141"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 16
+  notes: "Training and both full measurements. Training of the 58-electron state is not counted."
+paper: null
+date: "2026-12-24"
