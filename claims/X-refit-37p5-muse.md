@@ -2,7 +2,7 @@
 item: X-refit-37p5-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T08:28Z
 branch: muse-heg2d-refit-37p5-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg2d-refit-37p5-20261224
 **Gate pre-registered:** update PR #131 in place only if fresh direct confirmation gain vs current #131 weights >3 SE combined paired/direct and gates pass (parity, FD, Ewald, periodicity/antisymmetry, cusp, crowded/squeeze compression, export no asinh/erf). Else PR untouched; log inconclusive if measured inside bars, failed if resolved negative, unresolved if not measured/blocked. Tag Muse/Muse Spark 1.3 outcome for audit.
 
 **If retries FAILED/OVERTAKEN:** No; base refit following N-07, cap addresses F-148.
+
+**Outcome: inconclusive (Muse, Muse Spark 1.3).** Paired gain ~5 +- 4 uHa/e combined, below >3 SE gate; PR #131 untouched. Log: log/2026-12-24-X-refit-37p5-muse-MUSE.md.
