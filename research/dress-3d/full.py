@@ -1,0 +1,5 @@
+"""Refit with more terms, starting from a stored state.  python full.py in.npz out.npz electrons rs iterations tau "terms" [draws]"""
+import sys, numpy as np, fn3, opt3, vmc3
+a, out, N, rs, its, tau, terms = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]), float(sys.argv[6]), sys.argv[7].split(); draws = int(sys.argv[8]) if len(sys.argv) > 8 else 64
+g = fn3.Gas(N, rs); z = np.load(a); P = {k: z[k] for k in fn3.KEYS}; seed = abs(hash(out)) % 10**6; P, x, h = opt3.run(g, P, terms, its, z["x"], tau, seed, draws=draws, log=max(1, its // 6), save=lambda P, x, h: np.savez(out, x=x, hist=h, **P)); np.savez(out, x=x, hist=h, **P)
+xs, a = g.sample(P, x, seed + 999, 20, 160, 10, tau); o = g.ev(P, xs); q = g.derivs(P, xs[:, ::20])[:, opt3.masks(g, ["f0"])]; print("slope of the cap, quantiles", np.quantile(q, [0, .01, .5]).round(3)); print("fresh E %.2f +- %.2f" % vmc3.mean_se(o["E"]), "sd %.0f acc %.2f rhat %.4f %.4f" % (o["E"].std(), a[0], vmc3.rhat(o["E"]), vmc3.rhat(o["val"])))

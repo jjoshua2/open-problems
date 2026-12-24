@@ -1,0 +1,8 @@
+round   1 E   25405705.3 +-   811.2 sd    99311 step 0.002 forecast -70.9 acc 0.73 [12s]
+round   2 E   25404664.7 +-   785.1 sd   101861 step 0.001 forecast -29.2 acc 0.73 [28s]
+round   3 E   25405626.8 +-   821.7 sd    91938 step 0.001 forecast -29.4 acc 0.73 [42s]
+round   4 E   25405493.8 +-   767.4 sd    92512 step 0.001 forecast -16.8 acc 0.73 [58s]
+round   5 E   25406043.7 +-   844.7 sd    99236 step 0.003 forecast -42.6 acc 0.73 [70s]
+round   6 E   25405650.0 +-   805.4 sd    95697 step 0.002 forecast -23.9 acc 0.73 [83s]
+round   7 E   25406118.7 +-   730.9 sd    97243 step 0.002 forecast -21.7 acc 0.73 [98s]
+round   8 E   25405757.3 +-   793.1 sd    93150 step 0.001 forecast -8.7 acc 0.73 [121s]
