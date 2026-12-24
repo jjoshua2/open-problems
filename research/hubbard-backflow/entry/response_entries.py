@@ -10,7 +10,7 @@ README = """# Conditioned propagator backflow with a two-body response on {iid}
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-**Energy {energy:.6f} ± {sigma:.6f} per site**, {measured}. The listed value is {listed} (Marino, Becca and Tocchio 2022, {listed_state} state with Jastrow and backflow), so this is {gain:.4f} per site lower.
+**Energy {energy:.6f} ± {sigma:.6f} per site**, {measured}. {compare}
 
 **State.** psi(x) = J(x) det[R(x) Phi] (c0 + sum_k c_k f_k(x)), with R(x) = P_x B(x) E(x).
 
@@ -50,7 +50,7 @@ BODY = """**Instance:** {iid}
 **AI involvement:** ai
 **AI model and harness:** as named in `metadata.yaml`, Claude Code
 
-The state gives {energy:.5f} ± {sigma:.5f} per site. The listed value is {listed} (Marino, Becca and Tocchio 2022), so this is {gain:.4f} lower. {meas}
+The state gives {energy:.5f} ± {sigma:.5f} per site. {compare_short} {meas}
 {was}
 It is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.
 
@@ -59,7 +59,7 @@ It is one determinant for both spins, whose rows are hopped and mixed by gates t
 - [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.
 - [x] {last}
 """
-LIVE = {("48", -0.2): 203, ("48", -0.1): 202, ("48", 0.2): 201}
+LIVE = {("48", -0.2): 203, ("48", -0.1): 202, ("48", 0.2): 201, ("48", 0.15): 200, ("48", 0.1): 199, ("48", 0.05): 198, ("48", 0.0): 197}
 def warned(off):
     w = [[(g["name"], re.search(r"index (\S+)", str(g.get("detail")))) for g in o["gates"] if g["status"] == "warn"] for o in off]; names = sorted({n for x in w for n, _ in x})
     if not names: return "Every gate passes."
@@ -80,7 +80,11 @@ def collect(out, tags):
             assert json.load(open(f"{F}/O_{tag}_combined.json"))["verified"], tag; e = [o["energy_per_site"] for o in off]; s = [o["sigma_per_site"] for o in off]; w = 1 / np.square(s); r.update(energy=float(np.dot(w, e) / w.sum()), sigma=float(w.sum() ** -.5), samples=sum(o["n_samples"] for o in off), sigma_method="blocking", measured="from two full runs of the verifier with different seeds", meas="It is the combination of two full runs of the verifier with different seeds.", checks="\n".join(checks + ["- Not run: `ed-gate`."]),
                 method="The verifier's `score` with its default sampler and budget, twice, with seeds " + " and ".join(str(o["seed"]) for o in off) + ": " + " and ".join(f"{o['energy_per_site']:.6f} ± {o['sigma_per_site']:.6f}" for o in off) + ", combined with inverse-variance weights. Both runs qualify, and the verifier's `combine` calls them verified. " + warned(off) + " We ran it through `entry/score_ck.py`, which puts back the burn-in that NetKet 3.22.4 skips, writes a restart file, and doesn't round configurations that are integers already. The sampler, the checks and the statistics are the verifier's.\n\n" + method + f" It gives {own[0]:.6f} ± {own[1]:.6f}."); log += "\n\n== verifier score cards ==\n" + "\n".join(json.dumps(o, indent=1).replace("/home/claude/", "") for o in off)
         else: r.update(energy=own[0], sigma=own[1], samples=n, sigma_method="chains", measured="from our own sampling. **The verifier's full `score` has not been run on this state**", method=method, checks="\n".join(checks + ["- Not run: `score`, `score --second` and `ed-gate`."]), meas="It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.")
-        r["gain"] = best["energy"] / L - r["energy"]; r["log"] = log; R[inst["instance_id"]] = r; print(inst["instance_id"], f"{r['energy']:.6f} {r['sigma']:.6f} listed {r['listed']} gain {r['gain']:.4f} ({r['gain'] / r['sigma']:.0f} sigma) lam {g.lam} fill {r['filling']} coefficients {r['ncoef']} official {len(off)}")
+        r["gain"] = best["energy"] / L - r["energy"]
+        if st.t2: r["compare"] = f"The listed value is {r['listed']} (Marino, Becca and Tocchio 2022, {r['listed_state']} state with Jastrow and backflow), so this is {r['gain']:.4f} per site lower."; r["compare_short"] = f"The listed value is {r['listed']} (Marino, Becca and Tocchio 2022), so this is {r['gain']:.4f} lower."
+        else:
+            gf = -182.065 / 288; w = (gf - r["energy"]) / r["sigma"]; assert g.ly == 48 and abs(w) > 3; r["compare"] = r["compare_short"] = f"The best verified entry is {best['energy'] / L:.5f} (pull request 31), so this is {r['gain']:.4f} per site lower. The listed fixed-node GFMC energy is {gf:.5f}; " + (f"this is {gf - r['energy']:.4f} below it, with a variational state." if w > 0 else f"this is {r['energy'] - gf:.4f} above it.")
+        r["log"] = log; R[inst["instance_id"]] = r; print(inst["instance_id"], f"{r['energy']:.6f} {r['sigma']:.6f} listed {r['listed']} gain {r['gain']:.4f} ({r['gain'] / r['sigma']:.0f} sigma) lam {g.lam} fill {r['filling']} coefficients {r['ncoef']} official {len(off)}")
     json.dump(R, open(out, "w"), indent=1)
 META = '''system: "Conditioned propagator backflow with a two-body response (Claude Code)"
 team: "jjoshua2"
@@ -112,19 +116,19 @@ date: "{DATE}"
 '''
 NAME = "conditioned-propagator-backflow"
 def write(src, out, code, art):
-    """entry folders under out/submissions; new cells carry today's date, live ones (#201 to #203) keep their folder and date"""
+    """entry folders under out/submissions; new cells carry today's date, live ones (#197 to #203) keep their folder and date"""
     R = json.load(open(src))
     for iid, r in R.items():
         date = "2026-12-23" if r["pr"] else DATE; d = f"{out}/submissions/{iid}/{date}_jjoshua2_{NAME}"; os.makedirs(d, exist_ok=True); v = dict(r, iid=iid, CODE=CODE, ART=ART, code=code, art=art, DATE=date, hours=os.environ.get("HOURS", "4")); open(f"{d}/README.md", "w").write(README.format(**v)); open(f"{d}/metadata.yaml", "w").write(META.format(**v)); open(f"{d}/log.txt", "w").write(r["log"])
     print(len(R), "entries")
-def key(i): return (i.split("_")[0], float(i.rsplit("_", 1)[1]))
-def cell(i): return i.split("_")[0].split("-")[1], i.split("_t12_")[1]
+def cell(i): return i.split("_")[0].split("-")[1], (i.split("_t12_") + ["0"])[1]
+def key(i): s, t = cell(i); return s, float(t)
 def commits(src, out, wt):
     """one commit per entry in the worktree wt (upstream remote-tracking branch upstream/main): new cells on submit-...-two-body-response-DATE from upstream main, live ones on <live branch>-response on top of the live branch, whose
     ai_model line is kept. Writes entry/publish_u12.py and returns the texts. Nothing is pushed"""
     R = json.load(open(src)); git = lambda *a: subprocess.run(["git", "-C", wt, *a], check=True, text=True, stdout=subprocess.PIPE).stdout.strip(); E = []
     for i in sorted(R, key=key):
-        r = R[i]; s, t = cell(i); live = f"submit-hubbard-{s}-u12-tp{t.replace('-', 'm')}-conditioned-backflow-20261223"; date = "2026-12-23" if r["pr"] else DATE; rel = f"submissions/{i}/{date}_jjoshua2_{NAME}"; new = {k: open(f"{out}/{rel}/{k}").read() for k in ("README.md", "metadata.yaml", "log.txt")}; was = ""; last = "It replaces no earlier entry of ours."; br = live if r["pr"] else f"submit-hubbard-{s}-u12-tp{t.replace('-', 'm')}-two-body-response-{DATE.replace('-', '')}"
+        r = R[i]; s, t = cell(i); live = f"submit-hubbard-{s}-u12-" + (f"tp{t.replace('-', 'm')}-" if t != "0" else "") + "conditioned-backflow-20261223"; date = "2026-12-23" if r["pr"] else DATE; rel = f"submissions/{i}/{date}_jjoshua2_{NAME}"; new = {k: open(f"{out}/{rel}/{k}").read() for k in ("README.md", "metadata.yaml", "log.txt")}; was = ""; last = "It replaces no earlier entry of ours."; br = live if r["pr"] else f"submit-hubbard-{s}-u12-tp{t.replace('-', 'm')}-two-body-response-{DATE.replace('-', '')}"
         if r["pr"]:
             git("fetch", "-q", "origin", live); git("checkout", "-q", "--detach", "FETCH_HEAD"); old = open(f"{wt}/{rel}/metadata.yaml").read(); e0, s0 = (float(re.search(k + r"_per_site: (\S+)", old)[1]) for k in ("energy", "sigma")); new["metadata.yaml"] = re.sub(r"^ai_model: .*$", lambda _: re.search(r"^ai_model: .*$", old, re.M)[0], new["metadata.yaml"], flags=re.M)
             k = new["README.md"].index("**State.**"); new["README.md"] = new["README.md"][:k] + f"**Updated {DATE}.** This state replaces the first one ({e0:.6f} ± {s0:.6f}), which had no response and was not trained on this lattice.\n\n" + new["README.md"][k:]; was = f"\nUpdated {DATE}: the first state here had {e0:.5f} ± {s0:.5f}. The new one has the response and was trained on this cell.\n"; last = "The earlier state of this entry is replaced in the same folder."
@@ -135,7 +139,7 @@ def commits(src, out, wt):
         E.append(dict(pr=r["pr"], branch=br, sha=git("rev-parse", "HEAD"), meta=rel + "/metadata.yaml", title=f"Hubbard {s}, U = 12, t' = {t}, 1/8 holes: propagator backflow with a two-body response", body=BODY.format(**dict(r, iid=i, was=was, last=last)), readme=new["README.md"], metadata=new["metadata.yaml"], iid=i))
     keep = [{k: e[k] for k in ("pr", "branch", "sha", "meta", "title", "body")} for e in E]; open(f"{here}/publish_u12.py", "w").write(SCRIPT.replace("@@", json.dumps(keep, indent=1, ensure_ascii=False))); return R, E
 SCRIPT = '''"""Publish the U = 12 states with a two-body response. Run by jjoshua2, with gh signed in: python3 publish_u12.py [--dry]
-New cells: opens the pull request from the prepared branch. Live entries (201 to 203): moves the entry branch forward to the prepared commit, never forced, and replaces the pull request's title and text. It can be run again. --dry changes nothing."""
+New cells: opens the pull request from the prepared branch. Live entries (197 to 203): moves the entry branch forward to the prepared commit, never forced, and replaces the pull request's title and text. It can be run again. --dry changes nothing."""
 import json, subprocess, sys
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; dry = "--dry" in sys.argv
 E = json.loads(r"""@@""")
