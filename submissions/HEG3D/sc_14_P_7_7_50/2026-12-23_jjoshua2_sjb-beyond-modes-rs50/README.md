@@ -1,10 +1,15 @@
 # Slater-Jastrow-backflow + periodic fields, transferred to rs = 50 (Muse), on HEG3D/sc_14_P_7_7_50
 
 Prepared by an AI system (Muse Spark, via Muse), not checked by a person.
-This is a first user entry for this instance: no entry for
-`HEG3D/sc_14_P_7_7_50` is listed upstream (checked 2026-12-23), so there is
-no listed value to beat; the number below is our own fresh direct estimate,
-and QMBL re-measurement decides the entry.
+Correction (2026-12-23): an earlier version of this text wrongly said no
+value is listed for this instance. The leaderboard does list values for
+`HEG3D/sc_14_P_7_7_50`: the best listed variational row is MP-NQS VMC at
+-14626.3 microhartree/electron (G. Pescia et al., Phys. Rev. B 110,
+035108 (2024)), and a projected FN-DMC row sits at -14628.7
+microhartree/electron. Our estimate below, -14624.7 +- 2.5
+microhartree/electron, is above the best listed variational value, so
+this entry does not beat it. The number below is our own fresh direct
+estimate, and QMBL re-measurement decides the entry.
 
 ## State
 
