@@ -5,7 +5,8 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 This folder is a copy of `qmbl-gas-rounds` (branch `claude/project-thread-g5l0gb`, 5f95ad60) for partly polarized 3D liquids of 130 to 274 electrons. New here:
 
 - **Waves of the spin density** (`cs`, `bs`): per shell of waves a weight for charge times spin and one for spin times spin, next to the charge times charge weights `c` and `b`, both in U and in the first move. Empty by default, so older states load as before.
-- `train/fromq.py` writes a plain state (Slater-Jastrow-backflow with three-body terms, `research/heg3d-fcc/claude-q15` on branch `claude-q15-fcc-20261223`) in the numbers of this one, `train/burn.py` lets the samples settle, `train/compare_plain.py` compares both states part by part.
+- `train/fromq.py` writes a plain state (Slater-Jastrow-backflow with three-body terms, `research/heg3d-fcc/claude-q15` on branch `claude-q15-fcc-20261223`) in the numbers of this one; with `--teach` it adds what training changed in another cell. `train/burn.py` lets the samples settle, `train/compare_plain.py` compares both states part by part.
+- **Trainer:** `--hold` keeps numbers that only rare places feel (two electrons that nearly coincide after the first round) from running away; without it samples end in false pockets with energies far too low. `--push` gives walkers in such pockets a high energy. `--stat` hands the measured curvature on to the next run, also at another density. `train/shrink.py` repairs a state whose numbers have run away, `train/pockets.py` lists walkers in pockets.
 
 ## The state
 
