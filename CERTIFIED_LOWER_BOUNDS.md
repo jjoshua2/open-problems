@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**292 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**321 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -668,3 +668,39 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | Heisenberg/square_9216_P | -11887985106523/17592186598610 = -0.675753695533 S·S | -219119341483431936/8796093299305 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
 | ShastrySutherland/square_144_P_J0.7_Jd1 | -429546523854117817743/1054650741085240000000 = -0.407287936300 S·S | -3865918714687060359687/16478917829456875000 (Pauli) | SS-DIMER-FOLD-EXT324850 | attributed verified |
 | ShastrySutherland/square_256_P_J0.7_Jd1 | -429808180674501165393/1055386875078280000000 = -0.407251777357 S·S | -859616361349002330786/2061302490387265625 (Pauli) | SS-DIMER-FOLD-EXT324850 | attributed verified |
+
+## Original equal-spin broader Coulomb split transfer (HEG3D-CAR-WIDE)
+
+[Proof, rational witness, exact metadata, independent filling audit and complete tables](https://github.com/jjoshua2/open-problems/tree/0a18e77ba48757757eec53f3114a3c002075901f/research/certified-heg3d-equal-broad). Extends preceding finite CAR proof by using a separately varied Gaussian Coulomb split, with exact weighted orbit-multiplicity filling. Independent replay reproduced each of the 29 exact rational floors, total units, and strict improvement over finite elementary lower. 2,000 exact rational weighted-fill controls passed. 29 of 39 official lower-density targets improve elementary bound; ten excluded, including N128 at r_s=110,200. These are new distinct finite entries, no overlap with previous 26 equal-spin and 17 fully polarized rows. Now 72 original finite HEG lower bounds in registry. Original method derives from detochenko #350635 and our overlap strengthening #352629; not a claim of official acceptance or globally strongest lower floor. [Negative optimized disjoint pairing experiment](https://github.com/jjoshua2/open-problems/tree/ca125a6aa712b4672ba722a700f785a0877fbfb0/research/certified-heg3d-optpair-negative): zero of nine representative cases improved strongest prior certified floors; the two original pairs capture almost all the disjoint-pair overlap saving.
+
+| QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_4 | -2477/20000 = -0.12385 Ha | -17339/10000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_5 | -563/5000 = -0.11260 Ha | -3941/2500 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_6 | -10211/100000 = -0.10211 Ha | -71477/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_7 | -9289/100000 = -0.09289 Ha | -65023/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_8 | -8501/100000 = -0.08501 Ha | -59507/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_9 | -7829/100000 = -0.07829 Ha | -54803/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_10 | -7247/100000 = -0.07247 Ha | -50729/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_15 | -1047/20000 = -0.05235 Ha | -7329/10000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_20 | -2043/50000 = -0.04086 Ha | -14301/25000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_30 | -1419/50000 = -0.02838 Ha | -9933/25000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_14_P_7_7_40 | -87/4000 = -0.02175 Ha | -609/2000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_54_P_27_27_4 | -1293/10000 = -0.12930 Ha | -34911/5000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_54_P_27_27_5 | -291/2500 = -0.11640 Ha | -7857/1250 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_54_P_27_27_7.5 | -4523/50000 = -0.09046 Ha | -122121/25000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_54_P_27_27_10 | -3663/50000 = -0.07326 Ha | -98901/25000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_54_P_27_27_15 | -1319/25000 = -0.05276 Ha | -35613/12500 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_54_P_27_27_20 | -513/12500 = -0.04104 Ha | -13851/6250 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_66_P_33_33_5 | -11633/100000 = -0.11633 Ha | -383889/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_66_P_33_33_10 | -1471/20000 = -0.07355 Ha | -48543/10000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_66_P_33_33_20 | -823/20000 = -0.04115 Ha | -27159/10000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_114_P_57_57_5 | -11591/100000 = -0.11591 Ha | -660687/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_114_P_57_57_10 | -3667/50000 = -0.07334 Ha | -209019/25000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_114_P_57_57_20 | -513/12500 = -0.04104 Ha | -29241/6250 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_162_P_81_81_5 | -1459/12500 = -0.11672 Ha | -118179/6250 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_162_P_81_81_10 | -7387/100000 = -0.07387 Ha | -598347/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_162_P_81_81_20 | -4123/100000 = -0.04123 Ha | -333963/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_246_P_123_123_5 | -2323/20000 = -0.11615 Ha | -285729/10000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_246_P_123_123_10 | -3677/50000 = -0.07354 Ha | -452271/25000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_246_P_123_123_20 | -4113/100000 = -0.04113 Ha | -505899/50000 | HEG3D-CAR-WIDE | ready |
