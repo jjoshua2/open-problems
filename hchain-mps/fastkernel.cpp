@@ -2,6 +2,7 @@
 // and a matrix product operator with conserved N and Sz. For our own measurements only; the entry uses the JAX version.
 // Build: g++ -O3 -march=native -ffast-math -fopenmp -shared -fPIC -o libfastkernel.so fastkernel.cpp
 #include <cmath>
+#include <immintrin.h>
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
@@ -15,13 +16,21 @@ int n; double e0; int gid[5][5];
 std::vector<std::unordered_map<int, M>> A;                 // site: (N_left, Z_left, s)
 std::vector<std::vector<M>> W;                             // site: [left charge][bra s][ket s]; the right charge follows
 int key(int nl, int zl, int s) { return ((nl + 8) * 1024 + zl + 256) * 4 + s; }
+// sums of eight scaled rows at a time: o += v[0..7] * rows
+inline void rows8(const double* v, const double* q, int st, int c, double* __restrict o) {
+#pragma GCC ivdep
+  for (int l = 0; l < c; ++l) o[l] += v[0] * q[l] + v[1] * q[l + st] + v[2] * q[l + 2 * st] + v[3] * q[l + 3 * st]
+                                    + v[4] * q[l + 4 * st] + v[5] * q[l + 5 * st] + v[6] * q[l + 6 * st] + v[7] * q[l + 7 * st];
+}
 void mul(const double* x, int m, int k, const double* y, int c, double f, double* out) {   // out += f x(m,k) y(k,c)
-  for (int i = 0; i < m; ++i) for (int j = 0; j < k; ++j) { double v = f * x[i * k + j]; const double* q = y + j * c;
-    if (v != 0) for (int l = 0; l < c; ++l) out[i * c + l] += v * q[l]; }
+  for (int i = 0; i < m; ++i) { double* o = out + i * c; int j = 0; double v[8];
+    for (; j + 8 <= k; j += 8) { for (int t = 0; t < 8; ++t) v[t] = f * x[i * k + j + t]; rows8(v, y + j * c, c, c, o); }
+    for (; j < k; ++j) { double w = f * x[i * k + j]; const double* q = y + j * c; for (int l = 0; l < c; ++l) o[l] += w * q[l]; } }
 }
 void tmul(const double* w, int m, int k, const double* v, int c, double* out) {            // out(k,c) += w(m,k)^T v(m,c)
-  for (int i = 0; i < m; ++i) for (int j = 0; j < k; ++j) { double f = w[i * k + j]; if (f == 0) continue;
-    const double* q = v + i * c; double* o = out + j * c; for (int l = 0; l < c; ++l) o[l] += f * q[l]; }
+  for (int j = 0; j < k; ++j) { double* o = out + j * c; int i = 0; double u[8];
+    for (; i + 8 <= m; i += 8) { double z = 0; for (int t = 0; t < 8; ++t) { u[t] = w[(i + t) * k + j]; z += std::fabs(u[t]); } if (z) rows8(u, v + i * c, c, c, o); }
+    for (; i < m; ++i) { double f = w[i * k + j]; if (f == 0) continue; const double* q = v + i * c; for (int l = 0; l < c; ++l) o[l] += f * q[l]; } }
 }
 }
 extern "C" int fk_init(const char* path) {
@@ -39,6 +48,7 @@ extern "C" int fk_init(const char* path) {
 extern "C" void fk_eloc(const int8_t* x, int B, double* out) {
 #pragma omp parallel for schedule(dynamic, 8)
   for (int s = 0; s < B; ++s) {
+    _mm_setcsr(_mm_getcsr() | 0x8040);                     // flush denormal numbers: they are many times slower
     const int8_t *dn = x + (size_t)s * 2 * n, *up = dn + n;
     M L[NG], R[NG]; std::vector<double> l(1, 1.0), l2, V; L[0].r = L[0].c = 1; L[0].a = {1.0};
     int nl = 0, zl = 0; bool ok = true;

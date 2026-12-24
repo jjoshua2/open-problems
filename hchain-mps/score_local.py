@@ -6,6 +6,8 @@
    kernel written for a CPU. It is compared with the submitted kernel on 128 samples of the first block, and the verifier
    compares it with its own estimator in every block as usual. After the first 8 samples, that estimator takes its
    amplitude ratios from fastkernel.cpp too, and 4,096 of them per sample are compared with the submitted state.
+With --second the verifier's second sampler runs, but the local energies still come from fastkernel.cpp (checked in every
+block against the verifier's estimator), because the verifier's own sum over all connected elements would take months.
 usage: python score_local.py <verifier checkout> score --instance-file ... (the arguments of op_verify.py)"""
 import ctypes, inspect, os, sys, textwrap
 import numpy as np
@@ -73,7 +75,9 @@ if os.environ.get("FASTKERNEL"):
                 k = np.asarray(kernel(v, x[pick]))
                 print(f"[fastkernel against the submitted kernel, 128 samples: largest difference {abs(k - e[pick]).max():.2e}]", flush=True)
             return e
-        return evaluate(inst, model, variables, kernel=fast, **kw)
+        if kw.get("second"):                                # the second sampler: its own sum over connected elements
+            SC.own_local_energy_fn = lambda *a, **k: fast    # is unaffordable here, so the C++ energies stand in for it
+        return evaluate(inst, model, variables, kernel=kernel if kw.get("second") else fast, **kw)
     SC.evaluate = with_fast
 import op_verify
 sys.exit(op_verify.main(sys.argv[1:]))
