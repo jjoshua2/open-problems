@@ -38,23 +38,23 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-507 experiments are recorded, and 425 name an electron-gas cell size. 182 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+508 experiments are recorded, and 426 name an electron-gas cell size. 183 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 |  | 62 | 19 |  | 18 | 0.33% | 356 |
+| 2D gas | 73 | 73 |  | 62 | 19 |  | 18 | 0.33% | 357 |
 | 3D gas | 249 | 249 | 18 | 25 | 6 |  | 27 | 0.5% | 98 |
 | Hubbard | 119 | 118 | 15 | 14 | 1 |  | 12 | 0.76% | 23 |
-| J1-J2 | 97 | 91 | 7 |  |  |  | 18 | 0.079% | 5 |
-| Heisenberg | 45 | 44 | 13 | 1 | 1 |  | 3 | 0.46% | 4 |
+| J1-J2 | 97 | 91 | 9 |  |  |  | 18 | 0.079% | 5 |
+| Heisenberg | 45 | 44 | 10 | 1 | 1 |  | 3 | 0.46% | 4 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 1 |
 | Transverse-field Ising | 24 | 24 | 15 | 6 | 6 |  |  | 0.00023% | 5 |
 | t-J | 10 | 10 |  | 1 |  |  | 3 | 0.33% | 3 |
-| Shastry-Sutherland | 9 | 9 |  |  |  |  | 1 |  |  |
+| Shastry-Sutherland | 9 | 9 | 1 |  |  |  | 1 |  |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 |  | 3 | 3 |  |  |  | 5 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |

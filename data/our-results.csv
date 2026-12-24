@@ -146,9 +146,6 @@ Hchain/chain_70_O_R2.8_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_8_O_R10_none,entered,-0.5000001322,1.849391e-06,short run,172,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_8_O_R15_none,entered,-0.5000000689,5.073031e-07,short run,173,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Heisenberg/kagome-18x18_972_P,not submitted,-0.43218,0.00011,sampling,,log/2026-12-23-Q-18-Claude.md
-Heisenberg/kagome-20x20_1200_P,started,,,,,claims/Q-18.md
-Heisenberg/kagome-24x24_1728_P,started,,,,,claims/Q-18.md
-Heisenberg/kagome-28x28_2352_P,started,,,,,claims/Q-18.md
 Heisenberg/pyrochlore-2x2x2_128_P,not submitted,-0.48965,0.00011,sampling,,log/2026-12-23-X-spin-phase-map-3-Claude.md
 Heisenberg/pyrochlore-2x2x3_48_P,started,,,,,claims/X-pyrochlore-shuriken.md
 Heisenberg/pyrochlore-2x2x4_64_P,entered,-0.49652747,3.68e-05,passed,183,pull request 183 at 4a26366c
@@ -201,6 +198,9 @@ J1J2/square_144_O_0.6,started,,,,,claims/Q-19.md
 J1J2/square_144_O_0.7,started,,,,,claims/Q-19.md
 J1J2/square_64_O_0.5,not submitted,-0.483837281415,,deterministic,,log/2026-12-23-Q-19-J1J2-8x8-Claude.md
 J1J2/square_64_O_0.8,not submitted,-0.50546140986,,deterministic,,log/2026-12-23-Q-19-J1J2-8x8-Claude.md
+J1J2/triangular_196_P_0.125,started,,,,,claims/X-weak-magnets.md
+J1J2/triangular_400_P_0.125,started,,,,,claims/X-weak-magnets.md
+ShastrySutherland/square_256_P_J0.7_Jd1,started,,,,,claims/X-weak-magnets.md
 TFIsing/square_100_O_3,entered,-3.1699812,,deterministic,161,RESULTS.md
 TFIsing/square_121_O_2,not submitted,-2.4007601033,,deterministic,,log/2026-12-23-Q-19-ising-11x11-Claude.md
 TFIsing/square_121_O_2.5,not submitted,-2.7424363534,,deterministic,,log/2026-12-23-Q-19-ising-11x11-Claude.md

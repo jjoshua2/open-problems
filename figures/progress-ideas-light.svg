@@ -20,9 +20,9 @@
 <text x="850" y="454" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">200</text>
 <text x="16" y="113" font-size="13" fill="#191919" text-anchor="start" font-weight="400">26 electrons, 2D</text>
 <rect x="190" y="101" width="199.3" height="16" rx="0" fill="#257de0"/>
-<rect x="391.3" y="101" width="182.8" height="16" rx="0" fill="#c2c2c2"/>
-<path d="M576.1 101h210.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-210.5z" fill="#f47230"/>
-<text x="797.6" y="113" font-size="13" fill="#191919" text-anchor="start" font-weight="400">182</text>
+<rect x="391.3" y="101" width="186.1" height="16" rx="0" fill="#c2c2c2"/>
+<path d="M579.4 101h210.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-210.5z" fill="#f47230"/>
+<text x="800.9" y="113" font-size="13" fill="#191919" text-anchor="start" font-weight="400">183</text>
 <text x="16" y="137" font-size="13" fill="#191919" text-anchor="start" font-weight="400">74 electrons, 2D</text>
 <rect x="190" y="125" width="73.9" height="16" rx="0" fill="#257de0"/>
 <rect x="265.9" y="125" width="70.6" height="16" rx="0" fill="#c2c2c2"/>

@@ -472,8 +472,8 @@
 <rect x="236" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
 <rect x="247.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
 <rect x="259" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
-<rect x="270.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
-<rect x="282" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
+<rect x="270.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
+<rect x="282" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
 <rect x="293.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="305" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="316.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
@@ -575,9 +575,9 @@
 <rect x="282" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
 <rect x="293.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
 <rect x="305" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
-<rect x="316.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
-<rect x="328" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
-<rect x="339.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
+<rect x="316.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
+<rect x="328" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
+<rect x="339.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="351" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="362.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="374" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
@@ -725,7 +725,7 @@
 <rect x="293.5" y="408.5" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <text x="16" y="437" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Shastry-Sutherland</text>
 <text x="176" y="437" font-size="13" fill="#666666" text-anchor="end" font-weight="400">9</text>
-<rect x="190" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
+<rect x="190" y="428" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
 <rect x="201.5" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="213" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="224.5" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
