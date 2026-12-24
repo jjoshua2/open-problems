@@ -1,12 +1,12 @@
 # Other experiments
 
-Brought up to date on 2026-12-23 (evening, US Eastern) with every log written by then. Rows whose source is in `log/` come from there.
+Brought up to date on 2026-12-24 with every log written by then. Rows whose source is in `log/` come from there.
 
-238 tests that are neither failed nor overtaken: gains that still stand, mixed results, and tests that couldn't decide. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
+239 tests that are neither failed nor overtaken: gains that still stand, mixed results, and tests that couldn't decide. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
 
-Electron gas, 2D 127, Electron gas, 3D 18, Electron gas, both dimensions 16, Hubbard 14, t-J 1, J1-J2 3, Heisenberg 4, Transverse-field Ising 4, Holstein 1, Impurity 4, Hydrogen chains 3, Methods 34, Tooling 9.
+Electron gas, 2D 128, Electron gas, 3D 18, Electron gas, both dimensions 16, Hubbard 14, t-J 1, J1-J2 3, Heisenberg 4, Transverse-field Ising 4, Holstein 1, Impurity 4, Hydrogen chains 3, Methods 34, Tooling 9.
 
-Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md](OVERTAKEN.md). All 507 are in [data/experiments.jsonl](data/experiments.jsonl) for searching. New results go in [log/](log/), so read that folder too.
+Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md](OVERTAKEN.md). All 508 are in [data/experiments.jsonl](data/experiments.jsonl) for searching. New results go in [log/](log/), so read that folder too.
 
 ## Electron gas, 2D
 
@@ -139,6 +139,7 @@ Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md]
 | E-199 | helped | Explain why the interaction cost I barely depends on polarization. | rs 10, 22 and 30, polarization 0 to 1 (model) | The first spin term cancels in I: the model drifts by 0.34% at polarization 0.8 and rs 22, and gives 54.4 to 54.7 against 51.7 to 55.6 measured. | theory. The 7% spread that remains is outside the charge model. Next: A spin-dependent motion family should break it. | [O-31](log/2026-12-23-O-31-MUSE.md) |
 | E-208 | mixed | Two full-budget verifier runs on the unchanged entry. | 37 e polarized, rs 20 (PR #47) | The first two seeds differ by 3.7 standard errors (limit 2.5), so the pair does not pass. Four later seeds agree. All six: -46322.55 ± 0.37 µHa/e. | full verifier runs by us. About 1 pair in 4,000 should differ this much. No slow mode was found. Next: A new measurement will most likely pass. | [Q-04-full-checks](log/2026-12-23-Q-04-full-checks-Claude.md) |
 | E-209 | inconclusive | Full-budget runs with the plain verifier on 4 CPU cores. | 37 e polarized, rs 40 (PR #17) | Did not fit: at least 4.7 hours a seed. No energy. | full verifier runs by us. Next: With the fast kernel or a longer limit. | [Q-04-37p40](log/2026-12-23-Q-04-37p40-Claude.md) |
+| E-239 | inconclusive | Direct walks from uniform, crystal and squeezed starts, to check an energy that came from reweighting. | 26 e, rs 50 (PR #15 state) | Interim: -19827.12 ± 2.67 µHa/e pooled, against -19825.06 ± 1.43 in the entry. The squeezed start expands within one block, so no trap has shown up so far. | direct sampling. 10 of 40 blocks walked and 3 scored. Split R-hat is still 1.069 for log\|psi\| and 1.064 for two charge modes, above the goal of 1.05. No verifier run. Next: Let the runs finish (O-08, still open). Two full verifier runs of the same entry are claimed under Q-04. | [O-08](log/2026-12-23-O-08-Hubbard.md) |
 
 ## Electron gas, 3D
 

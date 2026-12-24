@@ -1,26 +1,26 @@
 # Leaderboard rows we hadn't tried, ranked
 
-Brought up to date on 2026-12-24 from the logs, the claims and the files of every open upstream pull request up to [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225). The ranking and the reasons are from 2026-12-23, checked against the leaderboard's data of that day and its verifier (v1.14.2). The items to claim are Q-14 to Q-19 in [BACKLOG.md](BACKLOG.md).
+Brought up to date on 2026-12-24 from the logs, the claims and the files of every open upstream pull request up to [#234](https://github.com/quantum-many-body-leaderboard/open-problems/pull/234). The ranking and the reasons are from 2026-12-23, checked against the leaderboard's data of that day and its verifier (v1.14.2). The items to claim are Q-14 to Q-19 in [BACKLOG.md](BACKLOG.md).
 
 CPU only: M keeps the GPU for other work. **"Our estimate"** marks inference. Long CPU jobs get killed, so save at least every 10 minutes and resume from the save.
 
 ## Where the rows stand
 
-The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On the morning of 2026-12-23, 684 of those had no entry from this account. **Since then we entered 26, have a state for 27 more, and 74 are under a claim. 557 are untouched.** [data/untried.csv](data/untried.csv) lists all 684 with the value to beat, our stage and energy, and the best open rival entry.
+The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On the morning of 2026-12-23, 684 of those had no entry from this account. **Since then we entered 33, have a state for 20 more, and 74 are under a claim. 557 are untouched.** [data/untried.csv](data/untried.csv) lists all 684 with the value to beat, our stage and energy, and the best open rival entry.
 
 | Family | Rows | Entered | State, not entered | Claimed | Untouched | Open rival entries | What is left |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Electron gas, 3D | 225 | 1 | 9 | 9 | 206 | 2 | 114, 162 and 246 electrons (Q-14) and the fcc fluids (Q-15), 119 rows, after a cap on the three-electron term. 14 electrons at rs 3 to 9 is under way |
 | Hydrogen chains and sheets | 151 | 7 |  | 33 | 111 | 14 | 22 atoms (O-43), 10 to 102 atoms (claims X-hchain-…). 75 rows can't be won or scored today, 48 have strong published values |
 | Hubbard | 117 | 13 | 1 | 14 | 89 | 7 | See [HUBBARD.md](HUBBARD.md) |
-| J1-J2 | 91 |  | 3 | 6 | 82 | 1 | 15 open-edge lattices left in Q-19, 2 triangular cells are claimed (X-weak-magnets), 71 periodic ones need a GPU |
+| J1-J2 | 91 | 2 | 1 | 6 | 82 | 1 | 15 open-edge lattices left in Q-19, 2 triangular cells are claimed (X-weak-magnets), 71 periodic ones need a GPU |
 | Heisenberg | 44 | 1 | 9 | 1 | 33 |  | Pyrochlore and shuriken cells, 4 large kagome cells (Q-18), 28 that need a GPU |
-| Transverse-field Ising | 19 | 1 | 5 | 10 | 3 |  | 20x20 and 21x21 are left, and those are out of reach for DMRG |
+| Transverse-field Ising | 19 | 6 |  | 10 | 3 |  | 20x20 and 21x21 are claimed, and those are out of reach for DMRG |
 | Electron gas, 2D | 14 | 3 |  |  | 11 | 2 | 3 more polarized cells after Q-16, the rest have strong values |
 | Shastry-Sutherland | 9 |  |  | 1 | 8 | 1 | Need a GPU, but one is claimed (X-weak-magnets) |
 | t-J | 9 |  |  |  | 9 | 1 | 8 open-edge lattices (Q-19), 1 has a rival entry |
 | Impurity | 5 |  |  |  | 5 |  | Q-07 covers them |
-| **All** | **684** | **26** | **27** | **74** | **557** | **28** |  |
+| **All** | **684** | **33** | **20** | **74** | **557** | **28** |  |
 
 ## What the first day showed
 
@@ -31,8 +31,8 @@ The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On 
 | Q-16, polarized squares at rs 75 | **Done.** 57, 69 and 113 electrons entered as [#177](https://github.com/quantum-many-body-leaderboard/open-problems/pull/177), [#181](https://github.com/quantum-many-body-leaderboard/open-problems/pull/181) and [#182](https://github.com/quantum-many-body-leaderboard/open-problems/pull/182), at 44.08, 28.59 and 19.50 µHa/e below the listed values ([log](log/2026-12-23-Q-16-MUSE.md), [log](log/2026-12-23-Q-16-69-113-MUSE.md)) | Full verifier runs. 113 at rs 40 and 114 at rs 1 are free |
 | Q-17, stretched hydrogen | **Done.** Seven of eight rows entered as [#170](https://github.com/quantum-many-body-leaderboard/open-problems/pull/170) to [#176](https://github.com/quantum-many-body-leaderboard/open-problems/pull/176) ([log](log/2026-12-23-X-q17-hchain-submit-MUSE.md)) | 4 atoms at 10 bohr was only 2.49 standard errors below |
 | Q-18, large kagome | 972 sites: -0.43218(11) against -0.428737(1) with a factor made of the local energy, which beats one Lanczos step. No entry: our machine can't score it ([log](log/2026-12-23-Q-18-Claude.md)) | 16 or more cores and 64 GB. Free to take |
-| Q-19, J1-J2 | 8x8 at J2 = 0.5 and 0.8 and 10x10 at 0.7 lie 9.12e-5, 6.45e-4 and 3.75e-4 below the listed values, contracted by the verifier ([8x8](log/2026-12-23-Q-19-J1J2-8x8-Claude.md), [10x10](log/2026-12-23-Q-19-J1J2-10x10-Claude.md)). Entries are written, not opened | 10x10 at 0.8 and 0.6, then 12x12 at 0.6 and 0.7 |
-| Q-19, Ising | All six open 11x11 rows are below the listed values, five of them only within the rounding of those values. [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) enters h = 3.2 ([log](log/2026-12-23-Q-19-ising-11x11-Claude.md)) | 21x21 is out of reach for DMRG. A sampled state is being tested |
+| Q-19, J1-J2 | 8x8 at J2 = 0.5 and 0.8 and 10x10 at 0.7 lie 9.12e-5, 6.45e-4 and 3.75e-4 below the listed values, contracted by the verifier ([8x8](log/2026-12-23-Q-19-J1J2-8x8-Claude.md), [10x10](log/2026-12-23-Q-19-J1J2-10x10-Claude.md)). The 8x8 states are entered as [#226](https://github.com/quantum-many-body-leaderboard/open-problems/pull/226) and [#228](https://github.com/quantum-many-body-leaderboard/open-problems/pull/228), the 10x10 entry is written but not opened | 10x10 at 0.8 and 0.6, then 12x12 at 0.6 and 0.7 |
+| Q-19, Ising | All six open 11x11 rows are below the listed values, five of them only within the rounding of those values. Entered as [#229](https://github.com/quantum-many-body-leaderboard/open-problems/pull/229) to [#234](https://github.com/quantum-many-body-leaderboard/open-problems/pull/234). [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) and [#227](https://github.com/quantum-many-body-leaderboard/open-problems/pull/227) are second entries of ours at h = 3.2 and 4, with slightly higher energies ([log](log/2026-12-23-Q-19-ising-11x11-Claude.md)) | 21x21 is out of reach for DMRG. A sampled state is being tested |
 | Pyrochlore and shuriken, not judged before | [#183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) enters 64 sites at -0.496527(37). States of ours are also below the listed values at 96, 108, 192 and 256 sites, and on shuriken at 96, 216 and 384. 128 sites misses: -0.48965(11) against -0.49229 ([log](log/2026-12-23-X-spin-phase-map-3-Claude.md), [log](log/2026-12-23-X-lattice-energy-factor-Claude.md)) | Verifier runs, claimed ([X-pyrochlore-shuriken](claims/X-pyrochlore-shuriken.md)). The 48-site bar is now a rival's official -0.503864(15) |
 | 14 electrons in 3D, rs 3 to 9 | Six cells are 261 to 645 µHa/e below the listed values by our own sampling ([rs 9](claims/X-dress-3d-14-rs9.md), [the others](claims/X-dress-3d-14-dense.md)) | Verifier runs, claimed |
 

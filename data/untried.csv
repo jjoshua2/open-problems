@@ -623,8 +623,8 @@ J1J2/square_324_P_0.55,J1J2,324,-0.48557,,VMC,2023,,,needs GPU,,,,,,,,
 J1J2/square_324_P_0.6,J1J2,324,-0.47652,,VMC,2023,,,needs GPU,,,,,,,,
 J1J2/square_400_P_0.5,J1J2,400,-0.4967987,6e-07,VMC,2026,,,needs GPU,,,,,,,,
 J1J2/square_64_O_0.2,J1J2,64,-0.5593549112,,DMRG,2026,,,CPU now,Q-19,Marvin He,,,,,,
-J1J2/square_64_O_0.5,J1J2,64,-0.4837460579,,DMRG,2026,,,CPU now,Q-19,yiannosste,,,"state, not entered",-0.483837281415,,
-J1J2/square_64_O_0.8,J1J2,64,-0.5048166836,,DMRG,2026,,,CPU now,Q-19,yiannosste,,,"state, not entered",-0.50546140986,,
+J1J2/square_64_O_0.5,J1J2,64,-0.4837460579,,DMRG,2026,,,CPU now,Q-19,yiannosste,,,entered,-0.483837281415,,#226
+J1J2/square_64_O_0.8,J1J2,64,-0.5048166836,,DMRG,2026,,,CPU now,Q-19,yiannosste,,,entered,-0.50546140986,,#228
 J1J2/square_64_P_0.1,J1J2,64,-0.633093,,VMC,2026,,,needs GPU,,,,,,,,
 J1J2/square_64_P_0.2,J1J2,64,-0.594508,,VMC,2026,,,needs GPU,,,,,,,,
 J1J2/square_64_P_0.3,J1J2,64,-0.558295,,VMC,2026,,,needs GPU,,,,,,,,
@@ -655,12 +655,12 @@ ShastrySutherland/square_256_P_J0.8_Jd1,ShastrySutherland,256,-0.448881,,VMC,202
 ShastrySutherland/square_324_P_J0.8_Jd1,ShastrySutherland,324,-0.448859,,VMC,2025,,,needs GPU,,,,,,,,
 ShastrySutherland/square_400_O_J0.8_Jd1,ShastrySutherland,400,-0.442928,3e-06,VMC,2024,,,needs GPU,,,,,,,,
 ShastrySutherland/square_64_P_J0.8_Jd1,ShastrySutherland,64,-0.449829,,VMC,2025,,,needs GPU,,,,,,,,
-TFIsing/square_121_O_2,TFIsing,121,-2.40076,,full update,2014,,,CPU later,Q-19,,,,"state, not entered",-2.4007601033,,
-TFIsing/square_121_O_2.5,TFIsing,121,-2.74243,,full update,2014,,,CPU later,Q-19,,,,"state, not entered",-2.7424363534,,
-TFIsing/square_121_O_3.1,TFIsing,121,-3.26457,,full update,2014,,,CPU later,Q-19,,,,"state, not entered",-3.2645742447,,
-TFIsing/square_121_O_3.2,TFIsing,121,-3.35785,,full update,2014,,,CPU later,Q-19,,,,entered,-3.3578531688,,#224
-TFIsing/square_121_O_3.5,TFIsing,121,-3.64116,,full update,2014,,,CPU later,Q-19,,,,"state, not entered",-3.6411613406,,
-TFIsing/square_121_O_4,TFIsing,121,-4.12071,,full update,2014,,,CPU later,Q-19,,,,"state, not entered",-4.1207113632,,
+TFIsing/square_121_O_2,TFIsing,121,-2.40076,,full update,2014,,,CPU later,Q-19,,,,entered,-2.4007601033,,#229
+TFIsing/square_121_O_2.5,TFIsing,121,-2.74243,,full update,2014,,,CPU later,Q-19,,,,entered,-2.7424363534,,#231
+TFIsing/square_121_O_3.1,TFIsing,121,-3.26457,,full update,2014,,,CPU later,Q-19,,,,entered,-3.2645742447,,#230
+TFIsing/square_121_O_3.2,TFIsing,121,-3.35785,,full update,2014,,,CPU later,Q-19,,,,entered,-3.3578535410,,#232
+TFIsing/square_121_O_3.5,TFIsing,121,-3.64116,,full update,2014,,,CPU later,Q-19,,,,entered,-3.6411613406,,#233
+TFIsing/square_121_O_4,TFIsing,121,-4.12071,,full update,2014,,,CPU later,Q-19,,,,entered,-4.1207113632,,#234
 TFIsing/square_144_O_2,TFIsing,144,-2.40960263,,DMRG,2020,,,strong published value,,,,,,,,
 TFIsing/square_256_P_3.05,TFIsing,256,-3.239568,2e-06,VMC,2024,,,strong published value,,,,,,,,
 TFIsing/square_400_O_3,TFIsing,400,-3.18197,,DMRG,,,,CPU later,Q-19,,,,claimed,,,

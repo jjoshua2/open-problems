@@ -1,6 +1,6 @@
 # Best result per system
 
-Brought up to date on 2026-12-24 (new entries read up to #225) from the logs and from the files of every open pull request.
+Brought up to date on 2026-12-24 (new entries read up to #234) from the logs and from the files of every open pull request.
 
 Four kinds of number are kept apart here. Don't mix them in a comparison.
 
@@ -19,16 +19,16 @@ Four kinds of number are kept apart here. Don't mix them in a comparison.
 
 ## Official results from this account
 
-**None of our pull requests has been officially measured yet.** 117 entries are open.
+**None of our pull requests has been officially measured yet.** 126 entries are open.
 
 What the official data does contain from this account is exact rows, submitted through the main QMBL repository and accepted: 17 Holstein chains, 5 small spin systems, 2 small Hubbard clusters, the 6x6 J1-J2 cell at J2 = 0.35, and further small chains (including the 8-site Ising chains).
 
-## Evidence behind the 117 open entries
+## Evidence behind the 126 open entries
 
 | Evidence | Open PRs |
 |---|---:|
 | two full verifier runs by us, both passed | 21 |
-| deterministic (tensor network or exact), no sampling error | 11 |
+| deterministic (tensor network or exact), no sampling error | 20 |
 | one longer verifier run by us, qualified with warnings | 1 |
 | six full-budget seeds by us; the first pair disagrees, so it does not pass yet | 1 |
 | our own sampling pooled with a reduced-budget verifier run that qualified | 7 |
@@ -170,6 +170,13 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 |---|---:|---:|---|---:|---|---|
 | pyrochlore-2x2x4_64_P | -0.49240 ± 0.00020 | -0.496527 ± 0.000037 | [#183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) | 20.3 | two full verifier runs by us, both passed | the runs scored a CPU version of the same function; the JAX version has not been scored |
 
+### J1J2
+
+| System | To beat | Live entry | PR | Margin | Evidence | Better states, rivals, warnings |
+|---|---:|---:|---|---:|---|---|
+| square_64_O_0.5 | -0.4837460579 | -0.4838372814 | [#226](https://github.com/quantum-many-body-leaderboard/open-problems/pull/226) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-J1J2-8x8-Claude.md) |
+| square_64_O_0.8 | -0.5048166836 | -0.5054614099 | [#228](https://github.com/quantum-many-body-leaderboard/open-problems/pull/228) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-J1J2-8x8-Claude.md) |
+
 ### TFIsing
 
 | System | To beat | Live entry | PR | Margin | Evidence | Better states, rivals, warnings |
@@ -178,10 +185,15 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | chain_8_P_2 | -2.1272706 (exact) | -2.1272705588 | [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) | closed by exact row | deterministic (tensor network or exact), no sampling error | can't become a record |
 | square_64_O_3 | -3.1641828125 | -3.1641989839 | [#160](https://github.com/quantum-many-body-leaderboard/open-problems/pull/160) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
 | square_100_O_3 | -3.16977 | -3.1699812074 | [#161](https://github.com/quantum-many-body-leaderboard/open-problems/pull/161) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
+| square_121_O_2 | -2.40076 | -2.4007601033 | [#229](https://github.com/quantum-many-body-leaderboard/open-problems/pull/229) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
+| square_121_O_2.5 | -2.74243 | -2.7424363534 | [#231](https://github.com/quantum-many-body-leaderboard/open-problems/pull/231) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
 | square_121_O_2.8 | -2.99099 | -2.9910639695 | [#164](https://github.com/quantum-many-body-leaderboard/open-problems/pull/164) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
 | square_121_O_2.9 | -3.08073 | -3.0807524687 | [#163](https://github.com/quantum-many-body-leaderboard/open-problems/pull/163) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
 | square_121_O_3 | -3.1721 | -3.1721106743 | [#162](https://github.com/quantum-many-body-leaderboard/open-problems/pull/162) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
-| square_121_O_3.2 | -3.35785 | -3.3578531688 | [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) | below, no error bar | deterministic (tensor network or exact), no sampling error | bond dimension 640; the [Q-19 log](log/2026-12-23-Q-19-ising-11x11-Claude.md) has -3.3578535410 at 768, not entered |
+| square_121_O_3.1 | -3.26457 | -3.2645742447 | [#230](https://github.com/quantum-many-body-leaderboard/open-problems/pull/230) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
+| square_121_O_3.2 | -3.35785 | -3.3578535410 | [#232](https://github.com/quantum-many-body-leaderboard/open-problems/pull/232) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md). Our other entry [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) on this cell is higher, -3.3578531688 |
+| square_121_O_3.5 | -3.64116 | -3.6411613406 | [#233](https://github.com/quantum-many-body-leaderboard/open-problems/pull/233) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
+| square_121_O_4 | -4.12071 | -4.1207113632 | [#234](https://github.com/quantum-many-body-leaderboard/open-problems/pull/234) | below, no error bar | deterministic (tensor network or exact), no sampling error | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md). Our other entry [#227](https://github.com/quantum-many-body-leaderboard/open-problems/pull/227) on this cell is higher, -4.1207105211 |
 
 ### Impurity
 
@@ -230,10 +242,3 @@ Improved states for cells that already have an entry are in the last column abov
 | Heisenberg/shuriken_96_P | -0.438260 ± 0.000012 | -0.439240 ± 0.000040 | our own sampling, no verifier run | `claude/project-thread-2b4jyv`, `research/lattice-energy-factor/README.md` |
 | Hubbard/rectangular-16x32_512_P_224_8 | -0.7507 | -0.75209 ± 0.00020 | our own sampling, no verifier run | [claim](claims/X-hubbard-wide-cells.md) |
 | J1J2/square_100_O_0.7 | -0.4746284271 | -0.4750030883 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-J1J2-10x10-Claude.md) |
-| J1J2/square_64_O_0.5 | -0.4837460579 | -0.4838372814 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-J1J2-8x8-Claude.md) |
-| J1J2/square_64_O_0.8 | -0.5048166836 | -0.5054614099 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-J1J2-8x8-Claude.md) |
-| TFIsing/square_121_O_2 | -2.40076 | -2.4007601033 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
-| TFIsing/square_121_O_2.5 | -2.74243 | -2.7424363534 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
-| TFIsing/square_121_O_3.1 | -3.26457 | -3.2645742447 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
-| TFIsing/square_121_O_3.5 | -3.64116 | -3.6411613406 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
-| TFIsing/square_121_O_4 | -4.12071 | -4.1207113632 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
