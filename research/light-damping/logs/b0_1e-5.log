@@ -1,0 +1,8 @@
+parameters 1534 start at 0 damping 1e-05
+10 E/N -0.458932 +- 0.000048 var/N 0.01924 acc 0.17 step 0.73 size 2.0 t 75
+20 E/N -0.459047 +- 0.000048 var/N 0.01848 acc 0.17 step 0.71 size 1.7 t 146
+30 E/N -0.459614 +- 0.000047 var/N 0.01775 acc 0.16 step 0.66 size 1.7 t 213
+40 E/N -0.459863 +- 0.000047 var/N 0.01800 acc 0.16 step 0.64 size 1.6 t 283
+50 E/N -0.460050 +- 0.000050 var/N 0.02054 acc 0.16 step 0.62 size 1.7 t 353
+60 E/N -0.460037 +- 0.000046 var/N 0.01740 acc 0.16 step 0.58 size 1.4 t 431
+eval E/N -0.460097 +- 0.000064 var/N 0.01590 imag 0.000000
