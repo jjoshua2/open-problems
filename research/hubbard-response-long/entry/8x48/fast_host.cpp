@@ -260,7 +260,7 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
   else {
     #pragma omp parallel reduction(+ : full, nr)
     { auto& c = h->loc[omp_get_thread_num()]; bool have = false; int osg = 1; std::vector<int8_t> par(L);
-      #pragma omp for schedule(dynamic, 1536)
+      #pragma omp for schedule(static)
       for (int64_t r = 0; r < n; r++) { const int8_t* y = &S[r * L]; Val v; if (have && near_value(*c, y, v)) { nr++; put(r, v, osg * hopsign(*c, y)); continue; }
         const int8_t* p = y; // rows of one parent: take the majority of three; rows further apart move different electrons, so they give the parent itself
           static const int far[4][2] = {{7, 17}, {5, 11}, {3, 7}, {1, 2}}; for (int q = 0; q < 4 && p == y; q++) if (r + far[q][1] < n) { const int8_t *a = y, *b = y + (int64_t)far[q][0] * L, *d = y + (int64_t)far[q][1] * L; for (int i = 0; i < L; i++) par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; int at[2];
