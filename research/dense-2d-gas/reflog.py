@@ -1,8 +1,8 @@
-# python3 reflog.py CELL COEF OUT.npz : 32 configurations with log psi from code other than state.py: magnitude from the C++ kernels, sign from a plain numpy version
-import sys,os; sys.path.insert(0,'/home/user/dense'); pass
+# python3 reflog.py CELL COEF OUT.npz CHECKPOINT.npz : 32 configurations with log psi from code other than state.py: magnitude from the C++ kernels, sign from a plain numpy version
+import sys
 import numpy as np,dense,eg
 cell,cf,out=sys.argv[1:4]; g=dense.gas(cell); s=dict(np.load(cf)); X=dense.warm(g,s,32,77,.15,8); dense.use(g,s); m=g.measure(X); l=g.energy(m,s['c'])[1]
-P=dict(np.load(f'/home/user/inst/final-{cell}.npz')); n,nu,L,rs=g.n,g.n//2,g.L,g.rs
+P=dict(np.load(sys.argv[4])); n,nu,L,rs=g.n,g.n//2,g.L,g.rs
 W=np.array([.65,1,1.6,2.5,4,6.5])*4*np.pi**2*n/26; M=sorted([(a*a+b*b,a,b) for a in range(-9,10) for b in range(-9,10)]); low=sorted({e for e,_,_ in M})[1:9]; shells=[(np.array([a,b]),low.index(e),e**.5) for e,a,b in M if 0<e<=low[-1]]; GG=np.array([q[0] for q in shells]); SH=np.array([q[1] for q in shells]); NG=np.array([q[2] for q in shells])
 occ=[2*np.pi/L*np.array([a,b]) for _,a,b in M[:nu]]
 def sign(x):
