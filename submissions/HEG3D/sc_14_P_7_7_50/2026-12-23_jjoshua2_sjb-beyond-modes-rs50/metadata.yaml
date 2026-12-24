@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "Muse Spark"
 harness: "Muse"
 instance: "HEG3D/sc_14_P_7_7_50"
-energy_per_site: -0.014629816
-sigma_per_site: 0.00000221
+energy_per_site: -0.014628558
+sigma_per_site: 0.00000125
 sigma_method: "chains"
-samples: 16384
+samples: 32768
 state:
   framework: "jax"
   entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
@@ -22,7 +22,7 @@ state:
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 6
-  notes: "Own Metropolis sampling, four fresh seeds, 64 chains each, 16384 local-energy configurations; no official verifier run. Estimate -14629.8 +- 2.2 microhartree/electron, below listed best variational -14626.3 (MP-NQS, Pescia et al. 2024) by about 1.6 seed-sigma; see README.md."
+  cpu_core_hours: 9
+  notes: "Own Metropolis sampling, eight fresh seeds, 64 chains each, 32768 local-energy configurations; no official verifier run. Estimate -14628.6 +- 1.3 microhartree/electron, below listed best variational -14626.3 (MP-NQS, Pescia et al. 2024) by 2.2, about 1.8 seed-sigma; see README.md."
 paper: null
 date: "2026-12-23"
