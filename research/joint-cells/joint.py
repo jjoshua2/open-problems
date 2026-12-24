@@ -63,6 +63,39 @@ class Pool:
         return out
 
 
+class SeqPool:
+    """one cell process at a time, started for its job and stopped after it, so memory stays at one cell.
+    The walkers of each cell are kept here between rounds and handed back, because the worker itself forgets them."""
+
+    def __init__(s, cells):
+        s.cells, s.x, s.peak = cells, [None] * len(cells), 0
+
+    def run(s, jobs):
+        import resource
+
+        ctx = mp.get_context("spawn")
+        out = []
+        for i, ((N, rs), j) in enumerate(zip(s.cells, jobs)):
+            j = dict(j)
+            if "x" not in j and s.x[i] is not None:
+                j["x"] = s.x[i]
+            a, b = ctx.Pipe()
+            p = ctx.Process(target=cellworker.serve, args=(b, N, rs, CHAINS, SEED * 1000 + i), daemon=True)
+            p.start()
+            b.close()
+            a.send(j)
+            r = a.recv()
+            a.send(None)
+            p.join(60)
+            if p.is_alive():
+                p.terminate()
+            s.x[i] = r["x"]
+            out.append(r)
+        s.peak = max(s.peak, resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+        print("   peak worker RSS %.0f MB" % (s.peak / 1024), flush=True)
+        return out
+
+
 def show(cell, r):
     return "%d@%g E %.1f +- %.1f sd %.0f flux %.0f +- %.0f arg %.2f/%.2f rhat %.2f" % (*cell, r["E"], r["se"], r["sd"], *r["flux"], *r["arg"], r["rhat"])
 
@@ -185,7 +218,7 @@ def state(f, cell):
 def main(mode, start, out, rounds, *cells):
     cells = [parse(c) for c in cells]
     subprocess_build(cells)
-    pool = Pool(cells)
+    pool = SeqPool(cells) if os.environ.get("SEQ") == "1" else Pool(cells)
     if mode == "test":
         jobs = [dict(theta=t, burn=BURN, draws=DRAWS, thin=thin(*c), curve=0, centre=m) for c, (t, m, _) in ((c, state(start, c)) for c in cells)]
         res = pool.run(jobs)
@@ -207,12 +240,29 @@ def main(mode, start, out, rounds, *cells):
                 Q[:, {("full", "wide"): [0, 1, 2, 4], ("rpa", "rpa6"): [0, 1, 2, 3]}[str(z["basis"]), BASIS]] = old
                 Q = Q.ravel()
         q = np.r_[Q, np.zeros(len(cells))]
+        if os.environ.get("RESUME") and os.path.exists(out):
+            c = np.load(out, allow_pickle=True)
+            assert np.array_equal(np.asarray(c["cells"], float), np.asarray(cells, float)), "checkpoint cells differ"
+            q = np.r_[c["Q"], c["f0"]]
+            rounds_done = int(c["rounds_done"]) if "rounds_done" in c.files else 0
+            rounds = max(0, rounds - rounds_done)
+            if "x0" in c.files and hasattr(pool, "x"):
+                pool.x = [c["x%d" % i] for i in range(len(cells))]
+            print("resume from %s after %d rounds, %d to go" % (out, rounds_done, rounds), flush=True)
+        else:
+            rounds_done = 0
 
         def saver(out, q, x, hist, r):
-            np.savez(out, Q=q[: pr.m], f0=q[pr.m :], basis=BASIS, centre=np.median([v["arg"][0] for v in r]), cells=np.array(cells), args=np.array([v["arg"] for v in r]),
+            nonlocal rounds_done
+            rounds_done += 1
+            tmp = out + ".tmp.npz"
+            np.savez(tmp, Q=q[: pr.m], f0=q[pr.m :], basis=BASIS, rounds_done=rounds_done, **{"x%d" % i: np.asarray(v) for i, v in enumerate(x)}, centre=np.median([v["arg"][0] for v in r]), cells=np.array(cells), args=np.array([v["arg"] for v in r]),
                      E=np.array([h[4] for h in hist]), se=np.array([h[5] for h in hist]))
+            os.replace(tmp, out)
 
         x0, centre = None, 0.0
+        if rounds_done and hasattr(pool, "x") and all(v is not None for v in pool.x):
+            x0 = pool.x  # walkers carried over: no new burn-in from scratch and f0 kept
     else:
         q, centre, x = state(start, cells[0])
         q = q.copy()

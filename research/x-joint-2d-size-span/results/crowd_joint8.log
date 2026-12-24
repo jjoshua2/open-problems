@@ -1,0 +1,14 @@
+joint8_18@30 18@30 uniform lp median -242.8 [10 s]
+   uniform     trapped 0/16 clumped 0  E -31945.9 +- 24.3  lp -242.6 (max -240.9)  start lp median -280.5 max -262.6  nn 1.37  kbal 8.02  rhat 1.10  acc 0.31 0.29 0.34 0.29 0.29
+   squeeze0.3  trapped 0/16 clumped 0  E -31961.8 +- 28.0  lp -242.7 (max -241.4)  start lp median -634.2 max -602.1  nn 1.36  kbal 1.48  rhat 1.14  acc 0.33 0.31 0.31 0.31 0.30
+   squeeze0.5  trapped 0/16 clumped 0  E -31942.6 +- 26.5  lp -242.5 (max -240.8)  start lp median -449.5 max -386.4  nn 1.39  kbal 7.51  rhat 1.13  acc 0.30 0.29 0.29 0.32 0.30
+   squeeze0.7  trapped 0/16 clumped 0  E -31976.5 +- 27.4  lp -243.2 (max -241.0)  start lp median -323.9 max -285.6  nn 1.36  kbal -8.24  rhat 1.08  acc 0.28 0.29 0.30 0.29 0.32
+   clump       trapped 0/16 clumped 0  E -31950.6 +- 14.8  lp -242.7 (max -240.9)  start lp median -369.0 max -327.1  nn 1.39  kbal -0.97  rhat 1.04  acc 0.26 0.30 0.29 0.31 0.30
+   droplet     trapped 0/16 clumped 0  E -31943.6 +- 25.7  lp -242.5 (max -241.4)  start lp median -738.4 max -671.6  nn 1.35  kbal -0.15  rhat 1.17  acc 0.33 0.29 0.30 0.27 0.30
+joint8_42@30 42@30 uniform lp median -414.2 [47 s]
+   uniform     trapped 0/16 clumped 0  E -31944.0 +- 10.5  lp -414.4 (max -410.6)  start lp median -518.5 max -477.8  nn 1.35  kbal -14.09  rhat 1.08  acc 0.38 0.35 0.35 0.37 0.37
+   squeeze0.3  trapped 0/16 clumped 0  E -31918.9 +- 11.9  lp -413.5 (max -410.9)  start lp median -2310.0 max -2127.7  nn 1.36  kbal 18.13  rhat 1.09  acc 0.49 0.37 0.35 0.39 0.37
+   squeeze0.5  trapped 0/16 clumped 0  E -31943.3 +- 14.0  lp -414.6 (max -410.9)  start lp median -1292.0 max -1131.4  nn 1.37  kbal -20.68  rhat 1.09  acc 0.43 0.39 0.40 0.40 0.37
+   squeeze0.7  trapped 0/16 clumped 0  E -31918.3 +- 16.3  lp -414.3 (max -410.3)  start lp median -748.3 max -677.8  nn 1.36  kbal -5.85  rhat 1.17  acc 0.42 0.38 0.37 0.39 0.37
+   clump       trapped 0/16 clumped 0  E -31922.8 +- 10.8  lp -414.2 (max -409.9)  start lp median -926.8 max -687.6  nn 1.36  kbal -5.78  rhat 1.09  acc 0.41 0.37 0.38 0.37 0.38
+   droplet     trapped 0/16 clumped 0  E -31918.8 +- 14.3  lp -413.8 (max -409.6)  start lp median -2622.8 max -2412.6  nn 1.37  kbal 8.90  rhat 1.16  acc 0.51 0.40 0.36 0.35 0.37
