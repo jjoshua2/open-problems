@@ -10,7 +10,7 @@ lattice, N, _, up, down, rs = cell.split("_"); rel = f"qmbl-heg3d-pair-amplitude
 info = json.load(open(here / "results/cells.json"))[cell]                       # listed: best listed value and its error, exact: value, error and source, hf: energy of the plane-wave determinant
 rows = [l.split() for l in open(own)]; e = np.array([float(r[2]) for r in rows]); s = np.array([float(r[4]) for r in rows]); n = np.array([int(r[r.index("samples") + 1]) for r in rows])
 w = 1 / s**2; E = (w * e).sum() / w.sum(); S = w.sum()**-.5; W = np.load(top / rel); numbers = sum(np.count_nonzero(np.triu(W[k])) if k in "va" else np.count_nonzero(W[k]) for k in W.files)
-score = [json.load(open(f)) for f in scores]; ec = info["exact"][0] - info["hf"]; miss = lambda x: 100 * (x - info["exact"][0]) / -ec
+score = [json.load(open(f)) for f in scores]; ec = info["exact"][0] - info["hf"]; miss = lambda x: 100 * (x - info["exact"][0]) / -ec; blur = 100 * (S**2 + info["exact"][1]**2)**.5 / -ec
 gates = lambda s: "; ".join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s["gates"] if g["status"] != "pass") or "none"
 table = "\n".join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site']:.6f} ± {s['sigma_per_site']:.6f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {gates(s)} |" for s in score)
 out = f"{root}/submissions/HEG3D/{cell}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
@@ -19,7 +19,7 @@ open(out + "/README.md", "w").write(f"""# Pair amplitude to second order on HEG3
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies are hartree per electron, errors one standard error.
 
-Energy {E:.7f} ± {S:.7f}, from our own sampling. The best listed value is {info['listed'][0]:.7f} ± {info['listed'][1]:.7f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.{info.get('note', '')}
+Energy {E:.7f} ± {S:.7f}, from our own sampling. The best listed value is {info['listed'][0]:.7f} ± {info['listed'][1]:.7f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f} ± {blur:.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.{info.get('note', '')}
 
 **Idea.** In ring (random-phase) theory the ground state is a sum over two particle-hole pairs with energies d and d'. A trial state keeps a polynomial in d and d'. Order 0 is the pair function, order 1 (d + d') is backflow, order 2 has two terms: d d' is the correlated motion of two electrons, d² + d'² is a second-order backflow. Ring theory also gives the share of the correlation energy that each term takes, with no fitted number, and says that the two second-order terms are what the usual states lack most in the dense gas.
 
@@ -47,7 +47,6 @@ Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's o
 |---|---|---|---|---|
 {table}
 {short}
-
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 64 configurations, against the C++ engine.
@@ -93,4 +92,4 @@ compute:
 paper: null
 date: "{date}"
 """)
-print(out, f"{E:.7f} +- {S:.7f}", f"below listed by {(info['listed'][0] - E) * 1e6:.0f} uHa, missing {miss(E):.2f}%")
+print(out, f"{E:.7f} +- {S:.7f}", f"below listed by {(info['listed'][0] - E) * 1e6:.0f} uHa, missing {miss(E):.2f}({100 * blur:.0f})%")

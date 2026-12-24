@@ -7,6 +7,8 @@ for name,key in (('U','u'),('Y','y'),('S','s'),('T','t')):
     r=[(int(a),int(b),float(x)) for n,a,b,x in rows if n==name]; m=max([b for _,b,_ in r]+[0])+1; A=np.zeros((2,m))
     for a,b,x in r: A[a,b]=x
     out[key]=A
+m=max([int(b) for n,a,b,_ in rows if n=='T' and a=='0']+[-1])+1
+if m<out['t'].shape[1]: out['like']=out['t'][0,:m]                                    # t of like spins, when it ends earlier than that of unlike spins
 r3=[(n,int(a),int(b),float(x)) for n,a,b,x in rows if n[0]=='3']; m=max([max(a%100,b%100) for _,a,b,_ in r3]+[0])+1; v=np.zeros((2*m,2*m)); w=v.copy()
 for n,a,b,x in r3: (v if n=='3v' else w)[a//100*m+a%100,b//100*m+b%100]=x
 out['v']=(v+v.T)/2; out['a']=(w+w.T)/2
