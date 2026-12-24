@@ -303,3 +303,28 @@ Independent replay: all proofs were run again from an exported copy; logs in [`r
 | J1J2/triangular_144_P_0.125 | -26749/50000 = -0.53498 S·S | -962964/3125 = -308.14848 (Pauli) | TRI19 | ready |
 | J1J2/triangular_196_P_0.125 | -26749/50000 = -0.53498 S·S | -1310701/3125 = -419.42432 (Pauli) | TRI19 | ready |
 | J1J2/triangular_400_P_0.125 | -26749/50000 = -0.53498 S·S | -106996/125 = -855.968 (Pauli) | TRI19 | ready |
+
+### Tighter floors for 13 chain instances (2026-12-24, later the same day)
+
+These replace the HOL and MAG rows above for the same instances; the older ones stay valid. [Pinned code and proofs](https://github.com/jjoshua2/open-problems/tree/c407fde98e3c5f17d58a2ddedad80b487debd758/research/proved-bounds), commit `c407fde98e3c5f17d58a2ddedad80b487debd758`. Both kinds are checked in double precision with an error allowance, so for the J1-J2 chains the weaker MAG rows remain the best floors proved in exact arithmetic. All were replayed from an exported copy.
+
+| Key | What | Replay |
+|---|---|---|
+| HOL-C | Positive trial function on a window of up to 11 sites each side, kept configurations chosen by a cost per distance | `./replay.sh holstein` |
+| CG | Coarse-grained marginals on 24 to 38 sites, after Kull, Schuch, Dive and Navascues (Phys. Rev. X 14, 021008); maps from a matrix product state | `./replay.sh chains` |
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.4833384218 t, total | -2.4833384218 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.7772746528 t, total | -2.7772746528 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1518020995 t, total | -3.1518020995 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6542661498 t, total | -3.6542661498 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2381788301 t, total | -4.2381788301 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8526306518 t, total | -4.8526306518 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4808997573 t, total | -5.4808997573 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.1170681750 t, total | -6.1170681750 | HOL-C | ready, double precision with allowance |
+| J1J2/chain_100_P_0.1 | -0.426172894 S.S per site | -170.4691576 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.2 | -0.409128623 S.S per site | -163.6514492 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.3 | -0.393643116 S.S per site | -157.4572464 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.4 | -0.380898314 S.S per site | -152.3593256 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.6 | -0.380922678 S.S per site | -152.3690712 (Pauli) | CG | ready, double precision with allowance |
