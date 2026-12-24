@@ -1921,3 +1921,27 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | tV/square_64_P_32_2 | -277/600 | -2216/75 | TV-CAR-CLUSTER | ready; stochastic comparator |
 | tV/square_64_P_32_4 | -3881/14400 | -3881/225 | TV-CAR-CLUSTER | ready; unverified CT-QMC comparator |
 | Hubbard/square_144_P_72_6 | -725827/1000000 | -6532443/62500 | HUB-PQG-L12-U6-MIN | ready; exact twelfth-root certificate |
+
+### Dec 24: optimized charge weights, remaining cubic sizes through 246 electrons
+
+[Proof and negative controls](https://github.com/jjoshua2/open-problems/tree/a7719741f52ef284398358b2fca89baaec361157/research/certified-heg3d-optimized-charge-weights-largest). 17/19 strict gains at N19/N27 polarized and N162/N246 equal-spin, exact fixed selected replay twice matched, independent charge and geometry/mode audit passed. N27 polarized rs1 and 2 retained stronger prior floors after multiple stretch controls. N19 rs1 improves .011313 Ha/e; N246 rs5 improves .000480. Same method transfers across spin and system size; no physical phase inference or new distinct case.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_162_P_81_81_1 | 47843/100000 | 3875283/50000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_162_P_81_81_5 | -109041/1000000 | -8832321/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_162_P_81_81_10 | -1096/15625 | -177552/15625 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_162_P_81_81_20 | -39431/1000000 | -3193911/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_19_P_19_0_1 | 246161/250000 | 4677059/250000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_19_P_19_0_2 | 8143/125000 | 154717/125000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_19_P_19_0_5 | -86783/1000000 | -1648877/1000000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_19_P_19_0_10 | -32181/500000 | -611439/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_19_P_19_0_20 | -18949/500000 | -360031/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_246_P_123_123_1 | 508797/1000000 | 62582031/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_246_P_123_123_5 | -108317/1000000 | -13322991/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_246_P_123_123_10 | -69913/1000000 | -8599299/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_246_P_123_123_20 | -39389/1000000 | -4844847/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_27_P_27_0_5 | -86563/1000000 | -2337201/1000000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_27_P_27_0_10 | -12779/200000 | -345033/200000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_27_P_27_0_30 | -26557/1000000 | -717039/1000000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_27_P_27_0_50 | -8329/500000 | -224883/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
