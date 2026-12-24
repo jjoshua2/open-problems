@@ -2,7 +2,7 @@
 item: X-refit-bcc64b-rs125-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-24T16:12Z
 branch: muse-refit-bcc64b-rs125-20261224
 ---
@@ -15,3 +15,5 @@ Method: transfer sibling rs100 balanced state (PR #156, entrant -7676.79+-1.09 u
 Outcome words exactly: `inconclusive` = measured inside error bars/below gate; `unresolved` = not measured/blocked; `failed` = resolved negative. Tag agent/model/outcome.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No direct entry found for balanced bcc64 rs125; refit direction per README.
+
+**Outcome (Muse, Muse Spark 1.3): success.** Fresh pooled -6239.46+-0.39 uHa/e (seeds 501-508, 4096 configs), margin 1.66 (4.3 chain SE) below listed -6237.8; gates pass (compression/crowded/parity/FD/export). PR #359 CI validate PASS. Log log/2026-12-24-X-refit-bcc64b-rs125-MUSE.md.
