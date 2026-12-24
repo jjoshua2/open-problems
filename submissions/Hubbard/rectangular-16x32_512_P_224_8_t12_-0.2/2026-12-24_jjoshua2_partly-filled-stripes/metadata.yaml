@@ -1,0 +1,28 @@
+system: "Conditioned propagator backflow (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2"
+energy_per_site: -0.739288
+sigma_per_site: 0.000075
+sigma_method: "chains"
+samples: 16384
+state:
+  framework: "python"
+  entry_point: "research/hubbard-backflow/entry/wide/cbf_host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/816537affc4bdc8ecbd8c3709eeb8a82ad86899e"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/816537affc4bdc8ecbd8c3709eeb8a82ad86899e/research/hubbard-backflow/entry/wide/16x32_t12_-0.2/state.npz"
+  checkpoint_sha256: "56cd1d84af0773bfbcd9d925fe06577e9e60b946db24b45ab2b7432afddbf90c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 14
+  notes: "Rough estimate of the training on 16x16 and 8x32 and of the measurement. The tables it starts from, tests and discarded runs are not counted."
+paper: null
+date: "2026-12-24"
