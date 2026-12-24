@@ -21,7 +21,7 @@ An up electron goes from an occupied wave a to an empty wave A, a down electron 
 | rs 9 | -59203.9 ± 3.9 (242) | -59309.7 ± 3.0 | -59310.8 ± 1.2 |
 | 54 electrons, rs 3 | -74961 (no PR) | -75098.0 ± 9.7 | |
 | rs 4 | -82278 (no PR) | -82369.7 ± 4.9 | |
-| rs 7.5 | -65445.7 ± 4.6 (no PR) | RS75 | |
+| rs 7.5 | -65445.7 ± 4.6 (no PR) | -65491.9 ± 3.3 | |
 | rs 15 | -40351.1 ± 2.1 (no PR) | -40364.5 ± 1.1 | |
 
 The fuller state comes from `../gas-pair-amplitude` (branch claude/project-thread-lvyxf2). It has pair functions and backflow by reciprocal vector, second-order backflow, pairs
