@@ -1057,3 +1057,35 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | Hubbard/square_64_P_32_2 | -342651/250000 | -1370604/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
 | Hubbard/square_64_P_32_4 | -1159101/1000000 | -1159101/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
 | Hubbard/square_64_P_32_6 | -947597/1000000 | -947597/15625 | HUB-COUPLING-TRANSFER (HUB33-GJ) | ready |
+
+
+## HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)
+
+[Full frozen proof, exact direct witnesses, combined transfer, logs, attribution and independent replay](https://github.com/jjoshua2/open-problems/tree/0b3df981f1fb54ab23bcd53452479e47b9729646/research/certified-hubbard-finite-broad). All ten finite-system dyadic witness exact reruns matched raw rational JSON, including two deterministic-reference calibration rows. Root separately replayed 8×8 U8 28+28 ext28 at 91.5s, raw lower −401296348771606923857518196863/475368975085586025561263702016, conservative floor −844179/1000000; this is +0.003096/site over our prior −0.847275, and +0.004186 over credited provisional detochenko −0.848365. The original extension adds 16 additional ordered distinct nearest/diagonal three-body operator combinations on top of ext12, without changing the finite physical target. Full standalone exact interval regeneration passed, and submitted branch for [LTS #348697](https://github.com/lefttosolve2/open-math-agents/pull/348697) is updated to the new lower endpoint. Previous strong upper unchanged and external stronger upper remains attributed. Additional direct 6×6 half-filled U8 lower −0.562124 and 8×8 half-filled U8 −0.564092 are meaningful improvements against prior local-cluster floors. Freeze all actual binary witnesses and original attributed source (detochenko #346726, Apache-2.0). Exact combined finite coupling/PH transfer independent root replay matched all three CSV hashes. Select the maximum of existing registry, fresh direct and combined transferred floors; 24 strict per-ID gains (ten direct including two calibrations, fourteen derived), no additional distinct IDs. Count remains 563. These are rigorous finite lower bounds, not variational scores or an official QMBL acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_7_8 | -85969/100000 | -85969/6250 | HUB-FIN-PQG-DIRECT | exact-reference calibration |
+| Hubbard/square_16_P_8_2 | -594419/500000 | -594419/31250 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_16_P_8_4 | -438837/500000 | -438837/31250 | HUB-FIN-PQG-DIRECT | exact-reference calibration |
+| Hubbard/square_16_P_8_6 | -438837/500000 | -438837/31250 | HUB-FIN-PQG-TRANSFER | exact-reference calibration |
+| Hubbard/square_36_P_18_2 | -116301/100000 | -1046709/25000 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_36_P_18_4 | -442201/500000 | -3979809/125000 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_36_P_18_6 | -693513/1000000 | -6241617/250000 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_36_P_18_8 | -140531/250000 | -1264779/62500 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_25_-4 | -6589/2500 | -105424/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_25_-8 | -922273/250000 | -3689092/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_25_4 | -1284693/1000000 | -1284693/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_25_8 | -493639/500000 | -987278/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_28_-2 | -550651/250000 | -2202604/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_28_-4 | -28231/10000 | -112924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_28_-8 | -1016023/250000 | -4064092/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_28_4 | -536853/500000 | -1073706/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_28_8 | -844179/1000000 | -844179/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -1053347/1000000 | -1053347/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_-4 | -30731/10000 | -122924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_-8 | -1141023/250000 | -4564092/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_2 | -331901/250000 | -1327604/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_4 | -10731/10000 | -42924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_6 | -204649/250000 | -818596/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
+| Hubbard/square_64_P_32_8 | -141023/250000 | -564092/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
