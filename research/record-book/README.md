@@ -85,7 +85,7 @@ python3 averaged_2d.py        # published averaged 2D energies against theory
 python3 smooth_field.py       # how far the 2D size shift can be trusted
 python3 gas2d.py && python3 dense_2d.py    # 2D gas targets, used by targets.py. beyond_2d.csv: states with better zeros. others.csv: open entries of other groups
 python3 gas3d/limits.py && python3 gas3d/crystal.py    # 3D gas: exact energies and crystals, used by targets.py. The headers say how the runs were made
-python3 targets.py            # writes data/targets.csv
+python3 targets.py            # writes data/targets.csv. corrections.csv holds energies and targets that the rules don't know, collected by hand with the work queues; they win over the rules
 python3 method_shares.py && python3 targets.py    # Hubbard, J1-J2 and 3D gas: needs the near-exact rows of the first table, then goes into the second. `test` and `blind` repeat the tests, `learn` refits
 # uhf.py all: mean-field energies of the Hubbard cells, about 25 minutes on 4 cores
 python3 refit_rule.py         # what a refit leaves, and forecasts for cells without one

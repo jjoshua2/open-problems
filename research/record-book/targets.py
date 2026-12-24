@@ -103,6 +103,11 @@ SHARE={r['instance_id']:r for r in csv.DictReader(open('method_shares.csv'))}
 for i,r in SHARE.items():
     one=r['kinds_of_state']=='1'
     if i in P and not any(t[1] in ('exact','lattice vibrations') for t in T[i]): add(i,'method shares',float(r['target']),float(r['sigma']),'joint fit of what %s published states miss%s'%(r['methods'],', only one kind of state tried, so the room may be larger' if one else ''))
+# corrections.csv: energies and targets that the rules above don't know, collected by hand with the work queues (queue/)
+for r in csv.DictReader(open('corrections.csv')):
+    i=r['instance_id']
+    if r['best_energy'] and (i not in best or P.get(i,{}).get('stage')!='entered' or float(r['best_energy'])<best[i][0]): best[i]=(float(r['best_energy']),r['held_by'].split(' (')[0].split(',')[0])
+    if r['target']: T[i]=[(-1,'corrected',float(r['target']),float(r['target_sigma'] or 0),r['note'])]+list(T.get(i,[]))
 from heg_table import bulk
 import method_shares
 def ecorr(i):
@@ -116,7 +121,7 @@ for i in T:
     b,src=best[i]; t=min(T[i]); 
     r=sorted((x for x in T[i] if (x[1]=='curvature' or (x[1],t[1])==('size law','method shares') and fam(i)!='HEG3D') and x[2]<t[2]),key=lambda x:x[2])
     if r: t=r[0]
-    room=b-t[2]; out.append((i,P[i]['stage'],b,src,t[2],t[3],room,100*room/abs(b),t[1],t[4],'; '.join('%s %.6g'%(x[1],x[2]) for x in sorted(T[i]) if x is not t)))
+    room=b-t[2]; out.append((i,P.get(i,{'stage':'untouched'})['stage'],b,src,t[2],t[3],room,100*room/abs(b),t[1],t[4],'; '.join('%s %.6g'%(x[1],x[2]) for x in sorted(T[i]) if x is not t)))
 out.sort(key=lambda r:-r[7])
 if __name__=='__main__':
     with open('data/targets.csv','w') as g:

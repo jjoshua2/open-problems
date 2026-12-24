@@ -9,7 +9,7 @@ HEG3D/sc_7_P_7_0_100,-0.00774557,1.1e-06,Ha per electron,simulation without fixe
 HEG3D/sc_7_P_7_0_2,0.11083322,5.3e-07,Ha per electron,"full diagonalization, basis error from coupled cluster",0.11085,listed
 HEG3D/sc_7_P_7_0_5,-0.06644177,3.7e-06,Ha per electron,"full diagonalization, basis error from coupled cluster",-0.0664225,listed
 HEG3D/sc_7_P_7_0_50,-0.01466179,2.3e-06,Ha per electron,simulation without fixed nodes,-0.01466089,listed
-Heisenberg/honeycomb-7x7_98_P,-0.5460146,0.0000084,"J per site, S.S",our own simulation without a sign problem,-0.54596707,listed
+Heisenberg/honeycomb-7x7_98_P,-0.5460146,0.0000084,"J per site, S.S",our own simulation without a sign problem,-0.5460126,scidis
 Heisenberg/square_1296_O,-0.65777217,1.9e-07,"J per site, S.S","size law through 14 exact simulation energies, open edges",-0.657523,listed
 Heisenberg/square_1600_O,-0.658929141,1.9e-07,"J per site, S.S","size law through 14 exact simulation energies, open edges",-0.658657,listed
 Heisenberg/square_1936_O,-0.659877544,2.0e-07,"J per site, S.S","size law through 14 exact simulation energies, open edges",-0.659565,listed
