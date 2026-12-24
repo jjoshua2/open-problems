@@ -1,0 +1,1 @@
+Reassemble split gzip files by `cat FILE.gz.part* > FILE.gz`, and decompress extra_C25.txt.gz and extra_expanded.txt.gz to original filenames. Then verify archived SHA256SUMS. Exact witness and old candidate parent coefficients included. Root independently reproduced exact interval.
