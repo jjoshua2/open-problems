@@ -1,4 +1,5 @@
-Checkpoint 2026-12-24 10:02 EST. Still running in background (leave them):
-- verifier v1.14.3 score of theory rs 1 (states/packaged/theory_rs1), seed 1, started 09:28; progress in verify/score_theory_rs1_seed1.progress (8192/65536 at 10:01, ~4 min per 4096 samples, so roughly 50-60 more minutes)
-- independent energy of trained rs 5 and rs 10 (states/trained/rs{5,10}_trained_final.txt, 200k, seed 21), started 09:58
-Next: when the rs 1 score ends (verify/scores.out), run logpsi-check and score for the chosen rs 2 state with verify/score_one.sh 2 <packaged_dir> <tag> 1, strictly alone.
+Checkpoint 2026-12-24 10:40 EST. Still running in background (leave them):
+- verifier v1.14.3 score of theory rs 1 (states/packaged/theory_rs1), seed 1, started 09:28; verify/score_theory_rs1_seed1.progress 28672/65536 at 10:36, ~6-7 min per 4096 samples, so roughly 55-65 more minutes
+- independent energy of rs10_trained_more.txt (after 2 more damped steps, damp 0.5) and trained rs 5 seed 77, started 10:37
+Packaged with JAX references: states/packaged/{theory_rs1,theory_rs2,trained_rs2,trained_rs5,trained_rs10}. logpsi-check still owed for rs 2, 5, 10 (op_verify must run alone).
+Next: when the rs 1 score ends, read it; logpsi-check trained_rs2 and trained_rs5; then verify/score_one.sh 2 states/packaged/trained_rs2 trained_rs2 1, then rs 5.
