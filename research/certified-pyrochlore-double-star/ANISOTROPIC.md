@@ -1,0 +1,10 @@
+# Stronger anisotropic double-star certificates
+
+The same 25-spin/two-core embedding can be tightened further by assigning separate weights to each bond role, while preserving exact uniform global coverage. Let weights be a,b,c,d for center-to-core-edge, other core edges, core-to-triplet edges, and internal outer triangle edges, respectively; weights are supplied as integers in units 1/300. Narrow periodic tori use (1072,1022,300,250); wide tori use (8790,3399,300,250). Local arm reduction remains rigorous: the T=3/2 contribution >= 3d/4-5c/4, versus an expectation -3d/4 when placing a maximally mixed T=1/2 arm on the remaining ground state. Since d=5c/6, their difference is exactly zero, proving without strictness that the all-low-spin block has the smallest ground energy. This is an operator bound, not a heuristic claim about sectors.
+
+For each mode, integer matrix M=aA+bB+300C+(L−4500)I, where A,B,C are Pauli sums for the corresponding weighted spin-half edges. The local physical energy on the all-low block is (aA+bB+300C−4500I)/1200. The witness and independently assembled integer-only PSD checker prove H_cluster>=−L/1200 using L=17132 and 62220, respectively. The checker verifies every bond of each original finite cell receives the exact same weight. In both cases each cell's energy per physical site is at least −L/[4(2(a+b)+6(300+250))].
+
+* 48,64,96,192 sites: **−4283/7488 = −0.5719818376068376** (physical S·S/site).
+* 108,256 sites: **−5185/9226 = −0.5619986993279861**.
+
+The earlier −6213/10720 is superseded, but remains independently valid on all six. These are rigorous exact-arithmetic lower bounds, not exact ground energies or new variational upper bounds. Reproduce with `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python generate_anisotropic.py` and then `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python verify_anisotropic.py`. The proof generates two integer factors; the checker only integer-multiplies, verifies no overflow, and checks the exact matrices and covers. See `verify_anisotropic.log`. No claim against stronger third-party thermodynamic bounds.
