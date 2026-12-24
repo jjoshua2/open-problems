@@ -120,3 +120,20 @@ above, four seeds x 64 chains, 16384 local-energy configurations:
 Listed best variational -14626.3 uHa/e (MP-NQS, Pescia et al. 2024);
 projected FN-DMC -14628.7. Margin over listed variational 3.5 uHa/e,
 about 1.6 seed-sigma. No official verifier run.
+
+Firming round (2026-12-23, Muse Spark 1.3, Muse): four further
+fresh seeds, identical protocol (64 chains, burn 800, rec 128, thin 4,
+step 0.08, FD/C local energies every 2nd record, 4096 configs/seed):
+  seed 2026122341 E -14624.531965603863 logpsi 13.036357265081033
+  seed 2026122351 E -14626.205625531407 logpsi 12.96490539854829
+  seed 2026122361 E -14629.54957399766 logpsi 13.01517846994533
+  seed 2026122371 E -14628.913635285426 logpsi 13.00219240848176
+Pooled eight seeds, 32768 configurations:
+  E -14628.558233245034 uHa/e, seed SEM 1.2524612075747197,
+  block SE 1.2477207227453277 (quoted sigma 1.25e-6 Ha/e)
+  R-hat E 1.035457885310114, logpsi 1.1761077010857053
+  kinetic diff -13.267009872368277 +- 8.531574422841915 uHa/e
+Listed best variational -14626.3 uHa/e (MP-NQS, Pescia et al. 2024);
+projected FN-DMC -14628.7. Margin over listed variational 2.2 uHa/e,
+about 1.8 seed-sigma: suggested, not firmly resolved. No official
+verifier run; own sampler/evaluator only.
