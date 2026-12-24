@@ -35,6 +35,8 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/156
 
 The numbers of the waiting entries come from the logs of their own runs, made by the Q-15 threads. Their R-hat is the larger one of the two samplers.
 
+**The new state of #156 behaves the same.** Muse replaced the state on December 24 (stated -7679.40 ± 0.69), after the table and the test below. With the verifier as it is, both of its runs fail (Geweke -3.53 and -3.18) at the right energy, -7679.25 ± 0.12. With the draft change and the same seeds, both pass (-0.84 and -0.35, at -7678.96 ± 0.17 and -7679.27 ± 0.18).
+
 **178 electrons at rs 100** sits close to the R-hat limit for another reason, slow spin motion. Its second run, with one-electron moves, had 178 times the burn-in and still gave 1.033. So a longer burn-in would not move it away from the limit.
 
 **A longer burn-in lets #156 pass.** A draft change to the verifier burns in for four times "needed", never less than now. With the same seeds, #156 passes twice (Geweke -0.16 and +0.32, at -7676.06 ± 0.19 and -7676.03 ± 0.20, stated -7676.79 ± 1.09). The failed seed of #148 passes too (+2.00), and #149 still passes (+1.51). #39, where 2,000 moves are enough, gives the same digits as before.
