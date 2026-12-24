@@ -12,3 +12,5 @@ branch: hubbard-x-bcc27-polarized-records-20261224
 **What would count as success, and as failure:** Success: a variational state below the listed value by more than 3 combined standard errors on at least one bcc_27_P_27_0 row, with split R-hat <= 1.05, no crowding, and verifier physics gates passing. Failure: no state below any listed value.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No earlier bcc_27 work found in claims/, log/, FAILED.md or OVERTAKEN.md.
+
+**Status note (2026-12-24 07:14 ET, Hubbard):** kept open. Checkpoint: rs 30 candidate (Slater-Jastrow-backflow, three-body off) own VMC -22612.7 +- 44.9 and -22691.7 +- 30.2 uHa/e vs listed -22541(5); crowded starts 0.3 and 0.15 agree (-22700.0 +- 30.9, -22671.6 +- 33.4); neighbouring iterates it13/it15 are above listed (-22406, -22415), so fragile. logpsi-check passed; verifier v1.14.3 seed 1 running, not finished. Other rs not started. Branch hubbard-x-bcc27-polarized-records-20261224 commit 0809b661492caf5b4bdb9673dbbae9018888ad82. Log: log/2026-12-24-X-bcc27-polarized-records-Hubbard.md.
