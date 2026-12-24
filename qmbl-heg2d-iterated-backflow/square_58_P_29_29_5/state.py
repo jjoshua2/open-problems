@@ -1,18 +1,23 @@
 # Apache-2.0. Prepared by an AI system, not checked by a person.
-"""Iterated backflow with three-electron features, two-dimensional electron gas, square cell, no twist.
+"""Iterated backflow with three-electron features, momentum-dependent orbitals and pair excitations, two-dimensional
+electron gas, square cell, no twist.
 
-psi = exp(U) det_up[phi_k(X)] det_dn[phi_k(X)],  X = x + xi^0(x) + xi^1(x + xi^0) + ...
+psi = exp(U) det_up[phi_k] det_dn[phi_k] (1 + sum_o c_o sum_{(h,p;h',p') in o} R^up_hp R^dn_h'p'),  X = x + xi^0(x) + xi^1(x + xi^0) + ...
 Each stage builds, from the current coordinates, scalar, vector and quadrupole sums over the other electrons with
 learned radial weights (even in r, zero beyond half the cell). A small tanh layer of their rotation invariants gives a
 bounded amplitude per electron and scales the vector sums into the displacement, whose length is capped smoothly. Pair Jastrow, plane-wave Jastrow and
 plane-wave backflow are added at the first stage. The contact slopes (1 for unlike, 1/3 for like spins, per bohr) sit in
 one fixed pair term on the bare coordinates; every other function is even in r, so they are exact.
+Orbitals: phi_k(i) = A_k(i) exp(i k.X_i + i theta_k(i)). A_k and theta_k are linear in the tanh features, the vector sums and the
+quadrupole sums of all stages, with weights that depend on |k| only. R = M^-1 M_virtual replaces an occupied by an empty plane wave. The
+excitations lift one up and one down electron into the next NVIRT shells, at most GAP units of (2 pi/L)^2 above the ground state, conserve
+momentum and carry one number per symmetry class o (cell symmetries and spin exchange).
 Lengths are in units of rs. build(instance) -> f(params, x) -> (sign, log|psi|)."""
 import numpy as np, jax, jax.numpy as jnp
 jax.config.update('jax_enable_x64', True)
 H_KNOT, W_KNOT = 0.7, 0.6
+NVIRT, GAP = 4, 16
 X_CAP = 0.9      # rs: one stage moves no electron further than this; ordinary moves are 0.1 to 0.6
-CUSP_F = (float(2.4 / np.sqrt(5.)), float(1.5 / np.sqrt(5.)))
 
 
 def _grid():
@@ -39,16 +44,59 @@ def _occupied(ns, L):
     return 2 * np.pi / L * np.array([g for g in m if _half(g)], float)
 
 
+def _excitations(ns):
+    """(h, p, h', p', class, weight) for up h->p and down h'->p', and the orbital lists"""
+    n2 = lambda v: v[0] ** 2 + v[1] ** 2
+    g = sorted(((a, b) for a in range(-8, 9) for b in range(-8, 9)), key=n2)
+    occ = g[:ns]
+    levels = sorted({n2(v) for v in g if n2(v) > n2(occ[-1])})[:NVIRT]
+    vir = [v for v in g if n2(v) in levels]
+    ops = [lambda v, a=a, b=b, s=s: ((a * v[1], b * v[0]) if s else (a * v[0], b * v[1])) for a in (1, -1) for b in (1, -1) for s in (0, 1)]
+    classes = {}
+    for i, h in enumerate(occ):
+        for j, k in enumerate(occ):
+            for a, p in enumerate(vir):
+                r = (h[0] + k[0] - p[0], h[1] + k[1] - p[1])
+                if r in vir and n2(p) + n2(r) - n2(h) - n2(k) <= GAP:
+                    key = min(min((f(h), f(p), f(k), f(r)), (f(k), f(r), f(h), f(p))) for f in ops)
+                    classes.setdefault(key, []).append((i, a, j, vir.index(r)))
+    rows = [q + (o, len(classes[key]) ** -0.5) for o, key in enumerate(sorted(classes)) for q in classes[key]]
+    return occ, vir, np.array([q[:5] for q in rows], int).T, np.array([q[5] for q in rows])
+
+
+def _to_waves(vs):
+    """C with exp(i v.x) = sum_p (1, cos, sin)_p C[p, v] ; the columns cos, sin run over the half set"""
+    half = [v for v in vs if v > (0, 0)]
+    z, m = int((0, 0) in vs), len(half)
+    c = np.zeros((len(vs), len(vs)), complex)
+    for j, v in enumerate(vs):
+        if v == (0, 0):
+            c[0, j] = 1
+        else:
+            s = 1 if v > (0, 0) else -1
+            i = half.index((s * v[0], s * v[1]))
+            c[z + i, j], c[z + m + i, j] = 1, 1j * s
+    return np.array(half, float), c
+
+
 def build(instance):
     q = instance['params']
     nup, n, rs = int(q['N_up']), int(q['N_up']) + int(q['N_dn']), float(q['rs'])
     L = float(np.sqrt(np.pi * n))
+    CUSP_F = float(2.4 / np.sqrt(rs)), float(1.5 / np.sqrt(rs))      # range of the contact term
     Lc = L / 2
     sp = np.array([0] * nup + [1] * (n - nup))
     same = sp[:, None] == sp[None]
     off = jnp.asarray(~np.eye(n, dtype=bool))
     ms, mo = jnp.asarray((same & ~np.eye(n, dtype=bool)).astype(float)), jnp.asarray((~same).astype(float))
-    ks = [jnp.asarray(_occupied(nup, L)), jnp.asarray(_occupied(n - nup, L))]
+    assert n == 2 * nup, 'unpolarized only'
+    occ, vir, (eh, ep, fh, fp, cls), wex = _excitations(nup)
+    ko, co = _to_waves(occ)
+    kv, cv = _to_waves(vir)
+    lev = sorted({v[0] ** 2 + v[1] ** 2 for v in occ})
+    shell = np.array([lev.index(int(v @ v)) - 1 for v in ko])        # the constant orbital has no factor
+    ko, kv, ci = jnp.asarray(2 * np.pi / L * ko), jnp.asarray(2 * np.pi / L * kv), np.linalg.inv(co)
+    qd, qo = ko[:, 0] ** 2 - ko[:, 1] ** 2, 2 * ko[:, 0] * ko[:, 1]
 
     offd = off.astype(float)
     up = jnp.asarray(sp == 0)[:, None]
@@ -62,7 +110,7 @@ def build(instance):
         return a[0] @ w[0] + a[1] @ w[1]
 
     def single(p, x):
-        X, U, hprev = x.reshape(n, 2) / rs, 0., None
+        X, U, hprev, feats = x.reshape(n, 2) / rs, 0., None, []
         layers = sum(k.startswith('ws') for k in p)
         K = p['u'].shape[1]
         G, gi = _shells(L, p['pw'].shape[0])
@@ -112,12 +160,23 @@ def build(instance):
                                  jnp.sum(tt[..., 1] * V[..., 0] - tt[..., 0] * V[..., 1], 1)], -1)
             s2 = jnp.sum(xi * xi, -1, keepdims=True) / X_CAP ** 2
             X, hprev = X + xi * (1 + s2 * s2) ** -0.25, h
-        sign, logabs = 1., U
-        for Y, k in ((X[:nup], ks[0]), (X[nup:], ks[1])):
-            ph = Y @ k.T
-            s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
+            feats.append((h, V, T))
+        h, V, T = (jnp.concatenate([f[i] for f in feats], 1) for i in range(3))
+        wh, wv, wt = (p[k][shell].T for k in ('hm', 'hv', 'ht'))
+        A = 1 + h @ wh + (T[..., 0] @ wt) * qd + (T[..., 1] @ wt) * qo
+        ph = X @ ko.T + (V[..., 0] @ wv) * ko[:, 0] + (V[..., 1] @ wv) * ko[:, 1]
+        M = jnp.concatenate([jnp.ones((n, 1)), A * jnp.cos(ph), A * jnp.sin(ph)], 1)
+        ph = X @ kv.T
+        N = jnp.concatenate([jnp.cos(ph), jnp.sin(ph)], 1)
+        sign, logabs, R = 1., U, []
+        for t in (slice(0, nup), slice(nup, n)):
+            s, la = jnp.linalg.slogdet(M[t])
             sign, logabs = sign * s, logabs + la
-        return sign, logabs
+            r = jnp.linalg.solve(M[t], N[t])
+            a, b = ci.real @ r, ci.imag @ r
+            R.append((a @ cv.real - b @ cv.imag, a @ cv.imag + b @ cv.real))      # real and imaginary part, plane waves
+        ex = 1 + jnp.sum(p['ud'][cls] * wex * (R[0][0][eh, ep] * R[1][0][fh, fp] - R[0][1][eh, ep] * R[1][1][fh, fp]))
+        return sign * jnp.sign(ex), logabs + jnp.log(jnp.abs(ex))
 
     def apply_fn(params, x):
         params = {k: jnp.asarray(v) for k, v in params.items()}

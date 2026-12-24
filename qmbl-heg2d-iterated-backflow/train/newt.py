@@ -25,6 +25,7 @@ def ck(it):
 if new or a.nw>len(st['x']):
     for _ in range(3): key,k=jax.random.split(key);x,ac=R.sample(p,x,k,mc,20)
 for it in range(it0,a.iters):
+    if os.path.exists(a.out+".stop"): break
     key,k=jax.random.split(key);x,ac=R.sample(p,x,k,mc,a.nst);mc*=np.exp(.3*(ac-.65));t1=time.time();e=R.energy(p,x);t2=time.time()
     O,G=[np.asarray(q,dtype=np.float64).reshape(len(x),-1) for q in OG2(R.f32(p),R.sh(jnp.asarray(x,jnp.float32)),R.sh(jnp.asarray(rng.normal(size=x.shape),jnp.float32)))];t3=time.time()
     med=np.median(e);w=5*np.mean(np.clip(abs(e-med),0,.3*E));ok=abs(e-med)<bad_(c);eok=e[ok];ec=np.where(ok,np.clip(e,med-w,med+w),med+E);N=len(e)

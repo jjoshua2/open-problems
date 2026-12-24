@@ -1,9 +1,9 @@
-# 58 electrons, rs 5: repeated backflow with three-electron terms
+# 58 electrons, rs 5: repeated backflow, momentum-dependent orbitals and pair excitations
 
 State and weights for `HEG2D/square_58_P_29_29_5`. Apache-2.0. Prepared by AI systems.
 
 - `state.py`: the state, `build(instance) -> f(params, x) -> (sign, log|psi|)`. Needs only NumPy and JAX.
-- `params.npz`: 3,108 numbers. `instance.json`: the cell.
-- `train/`: the CPU trainer, the search for stuck chains, and a wrapper that runs the official verifier's sampler and gates with a faster local energy.
+- `params.npz`: 3,680 numbers. `instance.json`: the cell. `checks/`: both score files, their combination and the two tests for trapped electrons.
+- The trainer for every density is in `../train/`. `train/` here holds the scripts of the first version of this state (-0.1497836 Ha per electron, commit ae8247b).
 
-Formula, results and failures: branch `research-index`, `library/formulas/iterated-backflow-with-three-electron-features.md` and the log of N-09.
+Formula, results and failures: branch `research-index`, logs of N-09 and X-extended-backflow-58.

@@ -1,0 +1,15 @@
+real terms {'ud': 8904, 'ss': 3644}
+real terms {'ud': 8904, 'ss': 3644}
+ordinary log psi 22.4 +- 2.8, max 31.0
+squeeze 0.6 [(4, 23), (6, 23), (9, 16), (13, 10), (17, 2), (23, -30), (32, -79), (45, -184), (58, -326)]
+squeeze 0.4 [(4, 22), (6, 17), (9, 8), (13, -19), (17, -54), (23, -131), (32, -279), (45, -541), (58, -885)]
+squeeze 0.25 [(4, 21), (6, 14), (9, -9), (13, -65), (17, -126), (23, -256), (32, -516), (45, -1027), (58, -1651)]
+squeeze 0.12 [(4, 15), (6, 5), (9, -40), (13, -118), (17, -232), (23, -465), (32, -916), (45, -1844), (58, -3057)]
+12 log psi min -2876 med 17 max 27 most neighbors within 1.5 rs: max 57 chains above 8: 52 steps [0.0178 0.35  ] t 63
+24 log psi min -2537 med 22 max 29 most neighbors within 1.5 rs: max 57 chains above 8: 12 steps [0.03 0.35] t 130
+36 log psi min -1853 med 23 max 30 most neighbors within 1.5 rs: max 40 chains above 8: 5 steps [0.1188 0.35  ] t 189
+48 log psi min -444 med 23 max 29 most neighbors within 1.5 rs: max 10 chains above 8: 1 steps [0.3012 0.35  ] t 255
+60 log psi min -4 med 22 max 29 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3012 0.35  ] t 320
+72 log psi min 15 med 22 max 29 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3089 0.35  ] t 386
+highest log psi seen in any chain 32.5
+final energies: median -149850, further than .87 Ha: 0
