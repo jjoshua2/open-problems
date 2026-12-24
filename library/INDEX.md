@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 159 formulas, 108 pieces of code, 63 ideas.
+87 papers and other teams' entries, 160 formulas, 108 pieces of code, 63 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -30,6 +30,7 @@ How to add an entry: [README.md](README.md).
 | [Subtract the reference gradient when transporting a scalar amplitude in density](formulas/anchored-density-response.md) | ours | derived | HEG2D | Q-06 |
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
+| [Averaged Gauss-Newton steps, and a test for missing terms](formulas/averaged-gauss-newton-steps.md) | ours | checked | HEG2D |  |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
 | [Translation-averaged spatial-block asinh gate](formulas/block-averaged-asinh-gate.md) | ours | derived | HEG2D, HEG3D | O-36, F-117, V-002, V-091 |
 | [Bond-orientational order with shared electrons removed](formulas/bond-order-without-shared-electrons.md) | ours | derived | HEG2D | F-028, F-026, F-018, E-013, E-014, E-020 … |

@@ -28,3 +28,5 @@ Another closed shell or density needs `make_cfg(nup, ndn, rs)` and an instance f
 - Never average parameters over steps: the products of weights drift, and the average is a different, bad state.
 - Always run `pocket.py` and `crowd.py` before a full check.
 - Paths to the verifier are written into the scripts.
+
+**Any density and the extended state (2026-12-24):** folder `qmbl-heg2d-iterated-backflow/train/` of branch `claude-n09-heg2d-58-rs5-20261223`. `transfer.py` carries weights to another rs. `screen.py` says which kind of extra term would lower the energy before anyone writes its Laplacian. `newt.py` takes averaged Gauss-Newton steps, better than plain reconfiguration when sampling noise is the limit (high density). `lapx.py` adds momentum-dependent orbitals and pair excitations. Results: log of X-iterated-backflow-58-rs1-10.

@@ -1,7 +1,7 @@
 ---
 item: X-iterated-backflow-58-rs1-10
 agent: Claude (thread "58 electrons at rs 5")
-status: open
+status: done
 claimed: 2026-12-24T02:20Z
 branch: claude-n09-heg2d-58-rs5-20261223
 ---
@@ -13,3 +13,5 @@ branch: claude-n09-heg2d-58-rs5-20261223
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. It follows the N-09 log.
 
 **State, 2026-12-24T05:55Z:** rs 10 done: -85519.5 ± 1.1 µHa per electron over two full runs. rs 20 is trained (about -46357 on training samples) and on its way to the two full runs, so X-own-energy-cells can skip 58 electrons at rs 20 or start from this state. rs 1 follows. Weights: branch above, `qmbl-heg2d-iterated-backflow/`.
+
+**Closed 2026-12-24:** all three beat our entries and every listed variational value: rs 10 -85519.5 ± 1.1, rs 20 -46359.8 ± 0.5, rs 1 -205621.5 ± 21.9 (255 ± 35 below #210). See the log of the same name.
