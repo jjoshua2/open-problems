@@ -57,6 +57,7 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 | 12x12, 60+60, U = 4 | -1.0751 | -1.0741(1) | -1.0763(1) | -1.0765 expected |
 | 12x12, 60+60, U = 4, no stripes (`12x12_60_4_uniform`) | -1.0751 | -1.0752(1) | -1.0777(1) | -1.0778 expected |
 | 12x12, 60+60, U = 2 | -1.2950 | -1.2937(1), -1.2946(1) after 90 steps | -1.29573(6) | -1.2960 expected |
+| 12x12, 60+60, U = 2, no stripes (`12x12_60_2_uniform`) | -1.2950 | -1.2958(1) | -1.29670(5) | -1.2968 expected |
 | 4x24, 40+40, U = 4 | -1.07872 | -1.0811(1) | -1.0828(1) | -1.0830 expected |
 | 12x12, 63+63, U = 8 | -0.757472 | -0.7543(2) | -0.7572(2) | -0.7578(2) sampled, -0.7580 expected after a third fit |
 | 8x8, 28+28, U = 8 | -0.7534 | -0.7511(1) | -0.7556(2) | -0.7561 expected |
@@ -69,3 +70,4 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 4x24 at 1/6 holes, U = 4: no stripes, weak d-wave field (`6,0,0,0,0 d:0.02:0.1`), tables of the 12x12 state. Untrained it has -1.0793(6), against -1.0778(11) with stripes.
 12x12 with 63+63 (1/8 holes): stripes 6 apart with a weak d-wave field (`6,1,.4,.08,0 d:0.05:0.1`).
 12x12 at 1/6 holes, U = 4: the state without stripes (`6,0,0,0,0 d:0.02:0.1`) is 0.0013 lower than the striped one in `12x12_60_4`, which was not measured officially.
+The same at U = 2 (`6,0,0,0,0 d:0.01:0.1`): 0.0010 lower than the striped state in `12x12_60_2`.
