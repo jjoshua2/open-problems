@@ -39,3 +39,20 @@ Own VMC with the fixed energy (uHa/e): cusp only -20915.5 +- 59.6; it13 -21113.2
 The continuity failure comes from small jumps of log|psi| on the minimum-image switch planes, which reach the determinant through backflow. These jumps also spoil the finite-difference kinetic energy.
 
 rs 50: 40 rounds of damped SR from it14 (train_d.py), run with the buggy kinetic energy. Training energy stayed near -14400 (listed -14478). Not re-evaluated. rs 70, 90 and 10 not started.
+
+
+## Follow-up 2026-12-24 08:04-08:42 ET (Hubbard)
+
+Branch hubbard-x-bcc27-polarized-records-20261224, commit acddd04f74a08147292a05c49880d744dce75826.
+
+**Boundary continuity fixed.** The jumps came from the minimum image: rounding fractional coordinates switches images at the faces of the centred primitive parallelepiped (2.154 rs units), which lie inside the cutoffs (2.586 and 2.418), while the Wigner-Seitz inradius is 2.6383. Now the displacement is wrapped into the cell and the nearest of the 27 neighbour images is taken, and all real-space pair terms (cusp, pair Jastrow, backflow and three-body envelopes) are tapered with (1-(r/rc)^2)^3 at rc = 0.95 x 2.6383 = 2.5064.
+
+Direct test across 2700 switch-plane crossings, max |d psi|/max|psi| at offsets 1e-6 / 1e-8 / 1e-10: old code 3.78e-4 / 3.76e-4 / 3.76e-4 (a real jump); new code, it14 parameters 1.10e-5 / 1.10e-7 / 1.10e-9; new code with three-body terms 2.75e-5 / 2.75e-7 / 2.75e-9. The new-code differences fall in proportion to the offset, so there is no jump.
+
+Verifier v1.14.3 gate code on the new ansatz: continuity PASS (1.67e-11 for it14 parameters, 3.47e-11 with three-body), kinetic_paths PASS (largest relative 4.0e-8 and 4.6e-8), kinetic_estimators, gradient, antisymmetry and twist PASS. make_local equals the verifier revrev local energy to 1.5e-10 uHa/e.
+
+**rs 30 training (SVD-truncated damped SR, damp 0.03, CAP 0.01, reweighted line search, 16 chains x 8 draws), started from the old it14 parameters:** 8 rounds, training energies -21430 to -21274 uHa/e (+-100 to 130), no improvement; listed -22541(5). Only 8 of 65 S modes pass the 1e-3 cut, the raw direction changes log|psi| by 2000-3000, so the cap shrinks steps to ~3e-6 and parameters barely move. Three-body parameters start at zero, where their gradients vanish, and stay near zero. Peak RSS about 1.9 GB, above the 1.3 GB target. The start (old it14 parameters with the new distances) is about -21180 uHa/e.
+
+Not done: independent VMC and crowded-start checks of a trained state, rs 50, 70, 90, 10, crystal orbitals, a new verifier score. No record beaten. Evidence: research only plus gate checks.
+
+Next: rescale the SR step (parameter-std scaling or a larger cap with line-search rejection), start three-body terms away from zero, fewer draws to cut memory.
