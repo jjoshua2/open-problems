@@ -2,7 +2,7 @@
 item: X-outcome-definitions-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T04:22Z
 branch: research-index (templates only)
 ---
