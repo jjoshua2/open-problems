@@ -1,0 +1,45 @@
+diff -u '--exclude=*.so' '--exclude=__pycache__' '--exclude=.*' -r pm/qmbl-heg2d-pair-motion/train/carry.py pmrun2/train/carry.py
+--- pm/qmbl-heg2d-pair-motion/train/carry.py	2026-12-24 09:54:40.443159276 +0000
++++ pmrun2/train/carry.py	2026-12-24 14:06:06.529352238 +0000
+@@ -150,6 +150,8 @@
+     per = lambda c: c.nup * (c.n - c.nup) / c.n  # up-down pairs within a given distance
+     m2 = m * per(c2) / per(c1)
+     scale = 1 / (1 + m) / (1 - m2 / (1 + m))
++    if scale <= 0 or scale > 1:  # no scaling keeps the relative changes: the sum would outgrow the 1. Keep the mean of the sum as in the source
++        scale = min(1.0, m / m2)
+     for k in own_pair:
+         q[k] = q[k] * scale
+     print('sum over pairs: mean %.3f in the source, %.3f expected here before scaling; weights scaled by %.3f' % (m, m2, scale))
+diff -u '--exclude=*.so' '--exclude=__pycache__' '--exclude=.*' -r pm/qmbl-heg2d-pair-motion/train/cell.py pmrun2/train/cell.py
+--- pm/qmbl-heg2d-pair-motion/train/cell.py	2026-12-24 09:54:40.447159276 +0000
++++ pmrun2/train/cell.py	2026-12-24 14:36:54.783764895 +0000
+@@ -50,6 +50,8 @@
+ walk = 2.2 * (26 / a.n) ** 0.89
+ burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
+ sr = '--useavg 0 --ema .9 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()
++sr += os.environ.get('SR_EXTRA', '').split()  # later options win
++burn = os.environ.get('BURN', burn)
+ pair = [] if a.pair == 'none' or a.nup == a.n else ['--pair', a.pair]  # the term belongs to opposite spins
+ s = np.load(F('start.npz'))
+ if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
+diff -u '--exclude=*.so' '--exclude=__pycache__' '--exclude=.*' -r pm/qmbl-heg2d-pair-motion/train/score_fast.py pmrun2/train/score_fast.py
+--- pm/qmbl-heg2d-pair-motion/train/score_fast.py	2026-12-24 09:54:40.471159277 +0000
++++ pmrun2/train/score_fast.py	2026-12-24 14:19:50.773655526 +0000
+@@ -193,14 +193,15 @@
+ 
+ CT.collect = collect
+ T0 = time.time()
+-card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=4, method='fwdlap')
++CH = 4 if c.n <= 58 else 1  # the verifier's forward Laplacian takes 3 GB for each configuration of 114 electrons
++card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=CH, method='fwdlap')
+ # the generic path of the verifier on recorded samples
+ cell = CT.cell_from_instance(inst)
+ el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f1(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
+ k = kept[:: max(1, len(kept) // 64)]
+ x = np.concatenate([a for a, _ in k])
+ e = np.concatenate([b for _, b in k])
+-d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
++d = np.concatenate([np.asarray(el(x[i : i + CH])[0]) for i in range(0, len(x) - CH + 1, CH)])
+ print('local energy, ours against the verifier on', len(d), 'samples: largest difference', np.max(abs(d - e[: len(d)])))
+ card['seed'] = seed
+ card['variant'] = 'second' if second else 'first'

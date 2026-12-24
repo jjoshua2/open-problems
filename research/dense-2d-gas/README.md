@@ -6,7 +6,7 @@ There are two generations. The first (this folder) has a pair term, charge and s
 
 ## Energies of the second generation (hartree per electron)
 
-Three rounds of backflow with two sums over opposite-spin pairs: their correlated motion, and lifts from just below to just above the Fermi surface. Another thread of this project worked out the form and wrote the trainer (`qmbl-heg2d-pair-motion` on branch `claude/project-thread-g5l0gb`, trained here at commits b20c82e1 and a1d23f18). Each number is two full runs with the verifier's protocol, one moving all electrons at once and one moving them singly.
+Three rounds of backflow with two sums over opposite-spin pairs: their correlated motion, and lifts from just below to just above the Fermi surface. Another thread of this project worked out the form and wrote the trainer (`qmbl-heg2d-pair-motion` on branch `claude/project-thread-g5l0gb`, trained here at commits b20c82e1 and a1d23f18). Each number is two full qualified runs with the verifier's protocol, one moving all electrons at once and one moving them singly. At 114 electrons both move all electrons at once.
 
 | Cell | Second generation | First generation | Best other entry known to us |
 |---|---|---|---|
@@ -20,13 +20,16 @@ Three rounds of backflow with two sums over opposite-spin pairs: their correlate
 | 42, rs 0.1 | 42.16390 ± 0.00023 | 42.16607 ± 0.00046 | 42.1944 ± 0.0022 |
 | 42, rs 0.5 | 0.588859 ± 0.000034 | 0.59012 ± 0.00006 | 0.5997 ± 0.0003 |
 | 42, rs 1 | -0.231650 ± 0.000016 | -0.23075 ± 0.00003 | none |
+| 114, rs 1 | -0.209654 ± 0.000014 | -0.208610 ± 0.000022 (upstream PR 312) | none |
 
-All 20 runs qualify. Of these, 14 carry a warning on their tails, and one of them also on thermalisation (18 electrons, rs 1). The last column holds the energies stated in upstream PRs 211 to 218, not checked by us. At 18 electrons and rs 0.1 the two are level within the error bars.
+At 18, 26 and 42 electrons all 20 runs qualify. Of these, 14 carry a warning on their tails, and one of them also on thermalisation (18 electrons, rs 1). The last column holds the energies stated in upstream PRs 211 to 218, not checked by us. At 18 electrons and rs 0.1 the two are level within the error bars.
 
 - The gain over the first generation is largest at 26 electrons, where the next empty waves lie close above the filled ones: 0.0018 at rs 1, against 0.0009 at 42 electrons and 0.0007 at 18.
 - **We have not separated the parts.** The gain holds three rounds of backflow as well as the two pair sums. Only at rs 10 and 20 did the other thread measure the pair sums alone.
 - **Carrying works over a factor of 20 in density.** The 26-electron state at rs 1 started from one trained at rs 20. It began 0.1 Ha too high and passed the first generation after about 40 steps.
 - **Step size.** At rs 1 a step of `dtau` 2 about doubled the energy spread, so stay below 1. At 42 electrons 60 steps were enough.
+- **114 electrons: one of three runs failed.** The one-electron run (seed 202, -0.209643 ± 0.000021) failed `kinetic_paths` and is left out of the energy, although it agrees. One of its 256 checked samples has two opposite-spin electrons 0.0028 bohr apart, where the check's finite step (0.00018 bohr) is too coarse. On that sample the gap is 0.403 Ha, then 0.101 and 0.027 Ha as the step is halved twice, so the finite differences converge to our value. By the pair distances in the recorded samples, about 4% of runs of this state would fail like this. `pair-motion/kink.py` repeats the test.
+- **Training at 114 electrons** needed changes, all in `pair-motion/trainer-114.patch`. `carry.py` gave a negative scale for the pair sums. The first training there also rose in energy. A restart with smaller steps, above all for the lifts, worked: `SR_EXTRA='--dtau .3 --mu 0 --lam 5e-2 --decay 40 --newton .02'`. We changed these together, so we can't say which one mattered. The verifier's forward Laplacian takes about 3 GB per configuration at this size.
 - `pair-motion/state.py` is a copy of the other thread's file at commit a1d23f18. `pair-motion/params/` and `pair-motion/verifier/` hold our checkpoints and scorecards.
 
 ## Energies of the first generation (hartree per electron)
