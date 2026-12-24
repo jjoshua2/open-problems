@@ -2,7 +2,7 @@
 item: X-refit-37p40-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T13:55Z
 branch: muse-refit-37p40-20261224
 ---
@@ -14,3 +14,5 @@ branch: muse-refit-37p40-20261224
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative. Never merge inconclusive and unresolved -- audit by model needs to know whether a number exists.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-051/F-052/F-053 are transfer-convention negatives for the neural layer at 37/40, not a target-cell refit of a capped explicit three-electron family; F-056 compression warning addressed by per-electron cap 0.5*tanh(w/0.5) plus crowded-start gate.
+
+**Done 2026-12-24:** outcome **failed** (Muse, Muse Spark 1.3). Fresh confirmation -24444.1 +- 2.0 uHa/e, 8.7 +- 2.7 above PR #17 entrant; no PR change. See log `log/2026-12-24-X-refit-37p40-muse-MUSE.md`.
