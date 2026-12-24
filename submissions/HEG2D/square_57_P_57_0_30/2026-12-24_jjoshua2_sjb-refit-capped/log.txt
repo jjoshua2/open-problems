@@ -1,30 +1,6 @@
-Own sampling log, X-refit-57p30-muse (Muse, Muse Spark 1.3, Muse), 2026-12-24.
-No full verifier run; numbers below are our own direct sampling.
-
-Sampler: all-electron Metropolis, step adapted in warm-up to acceptance ~0.45,
-thin 20 steps between samples, 128 chains. Evaluator: own C code (kernel.c in
-the code folder), local energy with analytic gradient/Laplacian and 2D Ewald sum.
-
-Round 1 bank (original weights with 0.5 cap, 8,192 samples):
-  E = -31879.38 +- 3.82 uHa/e (chain-mean SE), local-energy sd 100.8
-  SR step trust radius 0.5, exact-reweighted candidate E = -31905.6 uHa/e
-Round 2 bank (round-1 weights, 8,192 fresh samples):
-  E = -31908.41 +- 3.06 uHa/e, sd 89.0
-  small SR step (ridge 0.3, radius 0.1) reweighted gain 0.96 uHa/e;
-  larger steps (radius >= 0.2) worse by exact reweighting, not taken.
-  Larger caps (0.75/1.0/1.5/uncapped) at the same weights were also worse.
-
-Fresh confirmation (16,384 samples each, seeds 20261226/20261227):
-  refitted:  E = -31908.37 +- 2.25 uHa/e, sd 91.3, ESS ~2874,
-             split R-hat E_loc 1.066, log|psi| 1.148, acceptance 0.452,
-             halves -31907.91 / -31908.83
-  original:  E = -31891.07 +- 2.62 uHa/e, sd 96.4, ESS ~1885,
-             split R-hat E_loc 1.095, log|psi| 1.123, acceptance 0.449
-  direct gain 17.30 +- 3.45 uHa/e
-  paired reweighted gain from refitted samples 24.94 +- 3.25 (ESS fraction 0.62)
-  paired reweighted gain from original samples 21.38 +- 1.70 (ESS fraction 0.71)
-Pre-registered gate (paired/direct gain > 2 SE and > 1 uHa/e): passes.
-
-Export checks: JAX/C log|psi| parity 6.7e-13 (128 configs); periodicity,
-translation, antisymmetry ~1e-13; cusp du/dr(0)=1/3; crowded-start and squeeze
-tests far below ordinary weight (see README.md).
+Extended 49-parameter refit of PR #133 state (Muse, Muse Spark 1.3).
+Seed: previous 35-param refitted state embedded in 8 shells / 5 widths.
+Three SR rounds on direct samples (4096, 4096, 16384 configs).
+Fresh confirmation pooled 128 chains x 128: -31919.21 +- 2.51 uHa/e.
+Gain vs previous packaged -31908.37 +- 2.25: 10.85 (3.2 combined SE).
+Own sampling only; no full verifier run. Parity/squeeze checks in README.
