@@ -1,4 +1,4 @@
-Instance Hchain/chain_30_O_R2_none   state h30B_v2.npz  sha256 37eb9a136020c8a57eff1b58fa3a128458fe1ffcd1fd81ebb6b97243b7cc8f06
+Instance Hchain/chain_30_O_R2_none   state chain_30_R2.npz  sha256 08ee8ebbbceb4e1381f528170a17a4ee339e64a08dc4ca399101e1bd8d3d336d
 Own measurement (measure.py, seed 21, 256 independent chains, all-electron Gaussian moves and up-down exchanges):
   E/atom = -0.5635815 +/- 0.0000935 Ha, 10240 samples, variance of the local energy per atom 0.00131
   first half -0.563592, second half -0.563571
@@ -20,10 +20,13 @@ Official verifier code, op-verify 1 (qrec_verify v1.14.3) (molecule.evaluate thr
   physics compression: pass=True - B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 64 chains; largest B 7.33 (electron 10 to 2 x 0.1)
   physics antisymmetry: pass=True - log psi after swapping two electrons of the same spin = log psi + i pi (36 pairs)
   physics decay: pass=True - log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)
+(This run read an earlier file of the same state. The entry file carries the same function in a form with less rounding; log|psi| of the two agrees to 1e-13 up to a constant.)
+Gate kinetic_paths repeated on this entry's file, loaded the official way (exported), 256 other samples, error bar expected for the full budget:
+  kinetic_paths: pass=True - reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 9.59e-06); mean 15.62016220 vs 15.62016118, gap 1.02e-06 (limit 4.16e-05: 0.1 of the error bar 2.59e-04)
 op_verify.py logpsi-check:
 {
  "n": 16,
- "max_abs_dlog_abs": 1.0658141036401503e-13,
+ "max_abs_dlog_abs": 8.526512829121202e-14,
  "max_abs_dphase": 0.0,
  "pass": true,
  "framework": "jax",

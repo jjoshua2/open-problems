@@ -15,9 +15,9 @@ state:
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/df29a37a51776fc562b29d465c67c9aa97e6bb65"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/df29a37a51776fc562b29d465c67c9aa97e6bb65/research/hydrogen-free-space/states/h30B_v2.npz"
-  checkpoint_sha256: "37eb9a136020c8a57eff1b58fa3a128458fe1ffcd1fd81ebb6b97243b7cc8f06"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b752a871f10b0c7a4904f52b8f214cbfa72add6d"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b752a871f10b0c7a4904f52b8f214cbfa72add6d/research/hydrogen-free-space/states/cells/chain_30_R2.npz"
+  checkpoint_sha256: "08ee8ebbbceb4e1381f528170a17a4ee339e64a08dc4ca399101e1bd8d3d336d"
   licence: "Apache-2.0"
 compute:
   hardware: "4-core CPU"
