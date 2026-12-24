@@ -1,1 +1,6 @@
 [heg] HEG3D/fcc_226_P_113_113_50: one-electron Gaussian Metropolis, 128 chains, 226 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 2
+[heg] HEG3D/fcc_226_P_113_113_50: one-electron Gaussian Metropolis, 128 chains, 226 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 2
+burn-in 1021520 moves, step 14.47, 1715s
+4096 E -14438.6 +- 0.7 1872s
+8192 E -14438.5 +- 0.5 2036s
+12288 E -14438.3 +- 0.5 2184s
