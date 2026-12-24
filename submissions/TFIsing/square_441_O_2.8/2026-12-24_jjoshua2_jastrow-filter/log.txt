@@ -1,0 +1,111 @@
+===== last training stage (vmcc.py) =====
+parameters 3121 start at 0
+10 E -1326.24211 +- 0.00170 var 0.1190 acc 0.52 step 0.24 t 37 (eloc 0.99 grad 0.28 solve 0.32)
+20 E -1326.22780 +- 0.00163 var 0.1087 acc 0.52 step 0.24 t 74 (eloc 1.01 grad 0.28 solve 0.37)
+30 E -1326.22966 +- 0.00156 var 0.0995 acc 0.52 step 0.21 t 111 (eloc 1.01 grad 0.28 solve 0.31)
+40 E -1326.24329 +- 0.00112 var 0.0514 acc 0.51 step 0.14 t 148 (eloc 0.99 grad 0.28 solve 0.32)
+50 E -1326.24941 +- 0.00101 var 0.0418 acc 0.52 step 0.15 t 185 (eloc 1.02 grad 0.28 solve 0.37)
+60 E -1326.24982 +- 0.00097 var 0.0385 acc 0.51 step 0.15 t 222 (eloc 1.00 grad 0.28 solve 0.42)
+70 E -1326.24988 +- 0.00088 var 0.0318 acc 0.51 step 0.11 t 259 (eloc 0.99 grad 0.28 solve 0.36)
+80 E -1326.25258 +- 0.00082 var 0.0278 acc 0.51 step 0.11 t 296 (eloc 0.98 grad 0.28 solve 0.42)
+90 E -1326.25318 +- 0.00080 var 0.0259 acc 0.51 step 0.10 t 333 (eloc 0.99 grad 0.28 solve 0.36)
+100 E -1326.25318 +- 0.00077 var 0.0244 acc 0.51 step 0.10 t 370 (eloc 1.00 grad 0.29 solve 0.41)
+110 E -1326.25369 +- 0.00074 var 0.0225 acc 0.51 step 0.10 t 407 (eloc 1.01 grad 0.29 solve 0.36)
+120 E -1326.25273 +- 0.00074 var 0.0223 acc 0.51 step 0.10 t 444 (eloc 0.99 grad 0.28 solve 0.32)
+130 E -1326.25334 +- 0.00073 var 0.0218 acc 0.51 step 0.09 t 481 (eloc 0.99 grad 0.28 solve 0.42)
+140 E -1326.25229 +- 0.00072 var 0.0211 acc 0.51 step 0.09 t 518 (eloc 0.98 grad 0.28 solve 0.42)
+150 E -1326.25338 +- 0.00070 var 0.0203 acc 0.51 step 0.09 t 555 (eloc 1.00 grad 0.28 solve 0.42)
+160 E -1326.25500 +- 0.00070 var 0.0203 acc 0.51 step 0.09 t 592 (eloc 0.98 grad 0.28 solve 0.31)
+170 E -1326.25308 +- 0.00069 var 0.0195 acc 0.51 step 0.09 t 629 (eloc 1.02 grad 0.28 solve 0.35)
+180 E -1326.25335 +- 0.00069 var 0.0193 acc 0.51 step 0.09 t 666 (eloc 0.99 grad 0.28 solve 0.34)
+190 E -1326.25288 +- 0.00068 var 0.0188 acc 0.51 step 0.09 t 703 (eloc 0.99 grad 0.29 solve 0.34)
+200 E -1326.25265 +- 0.00067 var 0.0185 acc 0.51 step 0.08 t 740 (eloc 1.00 grad 0.28 solve 0.40)
+210 E -1326.25298 +- 0.00066 var 0.0179 acc 0.51 step 0.08 t 777 (eloc 1.00 grad 0.29 solve 0.38)
+220 E -1326.25274 +- 0.00066 var 0.0178 acc 0.51 step 0.08 t 815 (eloc 1.02 grad 0.30 solve 0.33)
+230 E -1326.25472 +- 0.00066 var 0.0177 acc 0.51 step 0.08 t 853 (eloc 1.01 grad 0.28 solve 0.35)
+240 E -1326.25339 +- 0.00065 var 0.0172 acc 0.51 step 0.08 t 890 (eloc 1.00 grad 0.28 solve 0.33)
+250 E -1326.25406 +- 0.00064 var 0.0167 acc 0.51 step 0.08 t 928 (eloc 0.98 grad 0.28 solve 0.32)
+260 E -1326.25274 +- 0.00065 var 0.0171 acc 0.51 step 0.08 t 965 (eloc 1.00 grad 0.28 solve 0.35)
+270 E -1326.25266 +- 0.00064 var 0.0168 acc 0.51 step 0.08 t 1002 (eloc 0.99 grad 0.29 solve 0.32)
+280 E -1326.25435 +- 0.00064 var 0.0168 acc 0.51 step 0.08 t 1039 (eloc 1.00 grad 0.28 solve 0.35)
+290 E -1326.25400 +- 0.00064 var 0.0167 acc 0.51 step 0.08 t 1077 (eloc 1.03 grad 0.29 solve 0.37)
+300 E -1326.25280 +- 0.00064 var 0.0166 acc 0.51 step 0.08 t 1119 (eloc 1.03 grad 0.29 solve 0.45)
+eval E -1326.25314 +- 0.00032 per site -3.00737673 var 0.01659 n 163840
+
+===== measure.py, seed 1 =====
+{
+ "state": "states21",
+ "L": 21,
+ "h": 2.8,
+ "seed": 1,
+ "E": -1326.2531199237771,
+ "sigma": 0.00036077382430071465,
+ "per_site": -3.0073766891695626,
+ "sigma_per_site": 8.180812342419833e-07,
+ "var": 0.01658440466713656,
+ "n": 131072,
+ "tau_sweeps": 1.0286794884681831,
+ "rhat": 1.0001890470202415,
+ "burn_trace": [
+  -1326.2571,
+  -1326.2558,
+  -1326.2544,
+  -1326.2522,
+  -1326.2533,
+  -1326.2538,
+  -1326.2545,
+  -1326.2496
+ ],
+ "half_difference": 0.0007942788547552482,
+ "acc": 0.5119590153769841,
+ "wall_s": 240,
+ "verifier_eloc_max_difference": 0.00012765959422722517,
+ "verifier_eloc_mean_difference": 1.6811094790606756e-05,
+ "listed": -1326.25017,
+ "minus_listed_total": -0.002949923777123331,
+ "z": -8.176656892559064
+}
+
+===== measure.py, seed 2 =====
+{
+ "state": "states21",
+ "L": 21,
+ "h": 2.8,
+ "seed": 2,
+ "E": -1326.2529542438529,
+ "sigma": 0.0003606474385387866,
+ "per_site": -3.007376313478124,
+ "sigma_per_site": 8.177946452126679e-07,
+ "var": 0.016543880929340574,
+ "n": 131072,
+ "tau_sweeps": 1.0304768380121012,
+ "rhat": 1.0003152022669277,
+ "burn_trace": [
+  -1326.2571,
+  -1326.253,
+  -1326.2519,
+  -1326.2611,
+  -1326.2528,
+  -1326.2456,
+  -1326.2548,
+  -1326.2552
+ ],
+ "half_difference": 0.00036029661555403436,
+ "acc": 0.508949608489229,
+ "wall_s": 222,
+ "verifier_eloc_max_difference": 0.00014217691318663128,
+ "verifier_eloc_mean_difference": 8.238836992783641e-06,
+ "listed": -1326.25017,
+ "minus_listed_total": -0.0027842438528296043,
+ "z": -7.720126514998572
+}
+
+===== op_verify.py logpsi-check =====
+{
+ "n": 32,
+ "max_abs_dlog_abs": 1.0448417242514552e-07,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
