@@ -72,3 +72,11 @@ Post-fix capped 3-body SR, in-sample chain SE: r8 -6234.77 +- 2.07, r9 -6234.88 
 The independent 64-chain VMC of the best state (ckpt/best3b_r004.npz, seed 501) had no output after ~58 min and is still running. A snapshot on the 32 saved training walkers (not independent) gives -6241.12 +- 4.11 for that state and -6230.19 +- 4.35 for the round-8 checkpoint.
 
 Decision deferred until the independent VMC finishes; claim stays open, SR PID 2091063 still running. Outcome: unresolved. Branch @ 6c5ce82c.
+
+## Final, 2026-12-24 13:48 ET (Hubbard): plateau above listed, closed
+
+Independent VMC of the best capped 3-body state (ckpt/best3b_r004.npz, the parameters entering round 5), 64 chains x 16 draws, sites start, seed 501: **E = -6235.70 +- 1.00 uHa/e (chain SE)**, sd 23.1, split R-hat(E) 1.06, halves -6235.73 / -6235.67, split R-hat(log|psi|) 1.32. That is **7.39 uHa/e above listed -6243.09(3)**, about 7.4 chain SE. Our own sampling, not a verifier run.
+
+Later post-fix 3-body SR rounds, in-sample: r8 -6234.77 +- 2.07, r9 -6234.88 +- 2.26, r10 -6238.89 +- 1.99, r11 -6235.12 +- 2.59 uHa/e; no downward trend. The 2-body SR had plateaued near -6236.
+
+Outcome: failed (resolved above listed) for the SJB crystal + capped 3-body ansatz within this SR budget. No packaging, verifier or PR. SR PID 2091063 stopped. Branch @ b1e2f5b4.

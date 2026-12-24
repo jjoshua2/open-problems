@@ -2,7 +2,7 @@
 item: X-bcc64p-rs125-crystal
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-24T12:30Z
 branch: hubbard-x-bcc64p-rs125-crystal-20261224
 ---
@@ -26,3 +26,5 @@ branch: hubbard-x-bcc64p-rs125-crystal-20261224
 **State at 2026-12-24 12:06 ET (Hubbard): unresolved, still open.** Post-fix capped 3-body SR rounds 3-7: -6235.59, -6239.12, -6240.20, -6235.74, -6237.57 uHa/e (chain SE ~2), mean -6237.64, above listed -6243.09(3). Independent VMC of best state running. Branch @ a2d996e7.
 
 **State at 2026-12-24 12:55 ET (Hubbard): unresolved, still open.** 3-body SR rounds 8-9: -6234.77 +- 2.07, -6234.88 +- 2.26 uHa/e; rounds 6-9 near -6235.7, above listed -6243.09(3). Independent 64-chain VMC of best state still running. Branch @ 6c5ce82c.
+
+**Final at 2026-12-24 13:48 ET (Hubbard): done, failed (plateau above listed).** Best capped 3-body state, independent 64-chain VMC: -6235.70 +- 1.00 uHa/e (chain SE), 7.39 uHa/e above listed -6243.09(3). Later SR rounds 8-11 stay between -6234.8 and -6238.9. Branch hubbard-x-bcc64p-rs125-crystal-20261224 @ b1e2f5b4.
