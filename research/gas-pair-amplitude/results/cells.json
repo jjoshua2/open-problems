@@ -154,5 +154,77 @@
   "paired": "9.6e-10",
   "note": " That value is a published fixed-node diffusion Monte Carlo energy ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). No exact energy is known for this cell. A size formula fitted to other cells had put it at about 0.00254 before this run.",
   "step": " at commit 5e4478cc"
+ },
+ "sc_114_P_57_57_0.5": {
+  "listed": [
+   3.48453,
+   8e-05
+  ],
+  "hf": 3.549204,
+  "command": "sc 57 57 0.5 state.txt 97 40 14 12 like=40",
+  "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_114_P_57_57_1": {
+  "listed": [
+   0.59877,
+   6e-05
+  ],
+  "hf": 0.652262,
+  "command": "sc 57 57 1 state.txt 97 40 14 12 like=40",
+  "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound. The best listed variational energy is 0.60395(25) ([Kwon, Ceperley and Martin, 1998](https://doi.org/10.1103/PhysRevB.58.6800)). Another entry of our team, pull request 271, has 0.599798(22) from a trained state with backflow and a three-body factor.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_114_P_57_57_2": {
+  "listed": [
+   0.00487,
+   6e-05
+  ],
+  "hf": 0.045546,
+  "command": "sc 57 57 2 state.txt 97 40 14 12 like=40",
+  "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "fcc_102_P_51_51_2": {
+  "listed": [
+   0.00081,
+   2e-05
+  ],
+  "hf": 0.0387078,
+  "command": "fcc 51 51 2 state.txt 90 40 10 11 like=40",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). No exact energy is known for this cell. A size formula fitted to other cells had put it near -0.0008 before this run.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_66_P_33_33_1": {
+  "listed": [
+   0.572895,
+   3.5e-05
+  ],
+  "hf": 0.617622,
+  "command": "sc 33 33 1 state.txt 67 34 10 8 like=34",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([Fantoni, 2013](https://arxiv.org/abs/1304.7298)). The open entry of another team, pull request 206, has 0.570957(18).",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_66_P_33_33_2": {
+  "listed": [
+   -0.00208,
+   4e-05
+  ],
+  "hf": 0.033961,
+  "command": "sc 33 33 2 state.txt 67 34 10 8 like=34",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([Fantoni, 2013](https://arxiv.org/abs/1304.7298)).",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
  }
 }

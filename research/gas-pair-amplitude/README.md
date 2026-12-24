@@ -51,7 +51,8 @@ Every ingredient has its own numbers for like and unlike spins and one number pe
 **The three-electron terms need a cap in large cells.** In a crowd of M electrons their sum grows like M³, while the repulsion in the pair functions grows like M². From about 100 electrons on (102 and 114 at rs 2)
 the state then has a second region of large weight, with all electrons in a small part of the cell. Ordinary sampling never goes there, so the energy looks fine, but the state is worthless. `engine/crowd` finds such
 regions: it starts with all electrons in a small box. The remedy is to let the sum U3 enter as c N tanh(U3 / (c N)) with c = 0.2 (a line `3c 0 0 0.2` in the state file). In normal positions U3 / N is
-0.002 at rs 1, 0.02 at rs 5 and 0.05 at rs 20, so the cap changes nothing there, and every crowd dissolves. The entries with up to 54 electrons pass the test without it.
+0.002 at rs 1, 0.02 at rs 5 and 0.05 at rs 20, so the cap changes nothing there, and every crowd dissolves. The entries with up to 54 electrons pass the test without it. Other threads of this project
+met the same M³ growth in 2D earlier and capped the square of the backflow displacement (hub, `library/formulas/capped-displacement-square.md`).
 
 ## Results
 
@@ -184,6 +185,9 @@ lifts times hat functions of their energy, and "three", stronger three-electron 
 each of them. The curvature comes from the pair amplitudes (`collective/curvature.py`), without noise: a change dA of the amplitudes costs the sum of D dA² over all pairs, D being the
 excitation energy. Its diagonal is scaled to the measured one (median over the cells of one density), and a share of 35% follows the sampled overlaps of the changes instead (`collective/step.py`).
 
+Zaklama, Geier and Fu ([arXiv:2603.02346](https://arxiv.org/abs/2603.02346)) have the same aim for electrons in a two-dimensional trap: one neural network takes the coupling and the number of electrons as input and gives
+states for values it was not trained on. Here the part that is carried from cell to cell is about 80 numbers that multiply a theory.
+
 **These changes are nearly the same in cells of every size.** Each one is a + b sqrt(rs) (`collective/law.py`, `collective/law.txt`). The form of the growth is not settled: a + b ln(1 + rs) forecasts the
 other cells as well, b sqrt(rs) alone nearly as well, a + b rs and a constant worse. Most shares go to zero in the dense limit, where the theory has to be exact; a few do not quite (lifts near 1.5 kF²/2: -0.29).
 The longest wave of a cell needs numbers of its own, because it depends on the shape of the cell.
@@ -287,8 +291,10 @@ electrons in a small box and checks that no weight hides there. `pairdiff` gives
     ./crowd sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt
 
 The state for the QMBL verifier is `../../qmbl-heg3d-pair-amplitude` (JAX). It gives the verifier its gradient and its Laplacian in closed form through a derivative rule. `check.py` compares
-them with plain automatic differentiation of the same psi: they agree to 1e-14 of the largest value. On one core a move takes 1.5 ms at 54 electrons and
-4.2 ms at 114, and a full verifier run (65,536 samples, `--chunk-size 1`) 13 minutes at 14 electrons and two hours at 38. Two things mattered: the XLA compiler computes cosines again for every use unless a matrix product stores them (`keep`), and it has no vector
+them with plain automatic differentiation of the same psi: they agree to 1e-14 of the largest value. With the ranges of the theory states on one core of a busy
+machine a move takes 4 ms at 54 electrons and 16 at 114, a local energy 0.8 s at 114, and a full verifier run (65,536 samples, `--chunk-size 1`) 13 minutes at 14 electrons and two hours at 38. Since 21:25 UTC on 24 December
+2026 the sum over like pairs is done direction by direction and the lifts are grouped by the symmetry of the cell: 1.6 times faster moves and 1.5 times faster local energies at 114 electrons, the same numbers to 1e-13.
+Earlier entries use the older version at their own commits. Two things mattered: the XLA compiler computes cosines again for every use unless a matrix product stores them (`keep`), and it has no vector
 version of sine and cosine (`cossin`). `pack.py` turns a parameter file into its checkpoint. `check.py` compares the state with the
 engine and the rule with plain automatic differentiation.
 

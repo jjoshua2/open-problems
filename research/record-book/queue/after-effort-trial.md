@@ -28,7 +28,8 @@ Timed runs of `/mnt/project-files/effort-trial/`: please close this file, it wou
 
 ## Hubbard (from `hubbard.md`)
 
-| square_50_P_21_8 | -0.823276, listed | -0.825154 | 0.0019 | ask | candidate or reserve cell of the effort trial, ask first |
+| square_50_P_21_8 | -0.823276, listed | -0.825154 | 0.0019 | none | the verifier can't build this cell (found by the thread that runs the trial), so nothing can be scored there |
+| square_36_P_12_4 | -1.18409919, listed | -1.184979 | 0.00088 | ask | trial cell since 2026-12-24, 21:10 UTC, in place of square_50_P_21_8 |
 # Held back: Hubbard cells with open edges (belongs at the top of hubbard.md as job 1)
 
 **Don't put this into `/mnt/project-files` or on the research index before the effort trial has closed.** Two of its five cells, `Hubbard/square_64_O_28_8` and `Hubbard/rectangular-6x16_96_O_42_8`, are of the same kind, and trial sessions can read the project files. `Hubbard/rectangular-8x16_128_O_60_8` is a reserve cell of the trial.

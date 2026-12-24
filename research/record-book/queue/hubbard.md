@@ -241,7 +241,6 @@ Checked: every file, commit and command-line option below; the engines `hubbf pb
 | square_256_P_117_8 | -0.68678, listed | -0.688746 | 0.002 | response | listed auxiliary-field state; our stripe start is an open shell here (gap 0.000) |
 | square_36_O_16_8 | -0.6573063, listed | -0.657675 | 0.00037 | DMRG | nearly solved, no room |
 | square_36_O_17_8 | -0.5599001, listed | -0.559969 | 6.9e-05 | DMRG | nearly solved, no room |
-| square_36_P_12_4 | -1.18409919, listed | -1.184979 | 0.00088 | ask | candidate or reserve cell of the effort trial, ask first |
 | square_36_P_24_4 | 0.149256125, listed | 0.147901 | 0.0014 | ask | candidate or reserve cell of the effort trial, ask first |
 | square_400_P_175_8_t12_-0.2 | -0.74382, listed | -0.749522 | 0.0057 | pairs | forecast -0.7426(16), chance 0.2; 50 holes fill five stripes 4 apart, an odd number, which doesn't fit |
 | square_576_P_252_8_t12_-0.2 | -0.74585, listed | -0.749567 | 0.0037 | none | network state; a paper has -0.746578(9); ours about -0.743 |
