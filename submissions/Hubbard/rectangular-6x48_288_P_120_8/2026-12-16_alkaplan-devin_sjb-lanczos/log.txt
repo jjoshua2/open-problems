@@ -1,0 +1,182 @@
+# Official verifier (op_verify.py v1.12, verifier commit 922cbd9) on one Modal H100 80GB, state_hash 823ee2dd6172a66f
+
+## logpsi-check (op_verify.py logpsi-check, 48 configurations)
++ export QMBL_HUBKERN=/root/work/gpu_kernels
++ QMBL_HUBKERN=/root/work/gpu_kernels
++ nvidia-smi --query-gpu=name,memory.total --format=csv
+name, memory.total [MiB]
+NVIDIA H100 80GB HBM3, 81559 MiB
++ cd qmbl/stripes
++ PYTHONPATH=../../verifier
++ python verify_ls_prep.py ../../state.npz ../../inst.json ../../out/cfg.npz 0
+/usr/local/lib/python3.13/site-packages/numba/cpython/hashing.py:477: UserWarning: FNV hashing is not implemented in Numba. See PEP 456 https://www.python.org/dev/peps/pep-0456/ for rationale over not using FNV. Numba will continue to work, but hashes for built in types will be computed using siphash24. This will permit e.g. dictionaries to continue to behave as expected, however anything relying on the value of the hash opposed to hash as a derived property is likely to not work as expected.
+  warnings.warn(msg)
+JAX reference for 48 configs (961 padded conns each) in 30s; alpha=0.01; E_loc/site mean -0.8179, max imag 2.8e-13; 1+alpha E_loc in [-3.813, 0.284]
++ python verifier/op_verify.py logpsi-check --instance-file inst.json --state python:gpu_kernels/lanczos/host_state.py:build --params state.npz --configs out/cfg.npz
++ tee out/logpsi_check.json
+host_state: U=8.0 alpha=0.01 L=288 nup=120
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.1482370609883219e-11,
+ "max_abs_dphase": 3.797643038629971e-15,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.1482370609883219e-11,
+ "max_abs_dphase": 3.797643038629971e-15,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+## seed 1: op_verify.py score (full run output)
+name, memory.total [MiB]
+NVIDIA H100 80GB HBM3, 81559 MiB
+Wed Dec 16 03:08:31 UTC 2026
++ QMBL_HUBKERN=/root/work/gpu_kernels python verifier/op_verify.py score --instance-file inst.json --state python:gpu_kernels/lanczos/host_state.py:build --params state.npz --seed 1 --out out/score_seed1.json --max-hours 4
+host_state: U=8.0 alpha=0.01 L=288 nup=120
+/usr/local/lib/python3.13/site-packages/numba/cpython/hashing.py:477: UserWarning: FNV hashing is not implemented in Numba. See PEP 456 https://www.python.org/dev/peps/pep-0456/ for rationale over not using FNV. Numba will continue to work, but hashes for built in types will be computed using siphash24. This will permit e.g. dictionaries to continue to behave as expected, however anything relying on the value of the hash opposed to hash as a derived property is likely to not work as expected.
+  warnings.warn(msg)
+[score] Hubbard/rectangular-6x48_288_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.5 min
+[score] local-energy check (block 0): max |dE| 8.53e-14, pass True
+[score] 8192 samples, 10.1 min, E_total -236.771059, sigma_total 0.0587
+[score] 16384 samples, 18.9 min, E_total -236.698247, sigma_total 0.0401
+[score] 24576 samples, 27.8 min, E_total -236.680510, sigma_total 0.036
+[score] 32768 samples, 37.0 min, E_total -236.668287, sigma_total 0.0273
+[score] 40960 samples, 46.5 min, E_total -236.688178, sigma_total 0.0257
+[score] 49152 samples, 55.5 min, E_total -236.702202, sigma_total 0.0248
+[score] 57344 samples, 64.1 min, E_total -236.708738, sigma_total 0.0251
+[score] 65536 samples, 73.1 min, E_total -236.715655, sigma_total 0.0197
+[score] 73728 samples, 82.5 min, E_total -236.706829, sigma_total 0.0176
+[score] 81920 samples, 92.0 min, E_total -236.697817, sigma_total 0.0181
+[score] 90112 samples, 100.8 min, E_total -236.695004, sigma_total 0.0175
+[score] 98304 samples, 109.5 min, E_total -236.702011, sigma_total 0.0178
+[score] 106496 samples, 118.6 min, E_total -236.702700, sigma_total 0.0178
+[score] 114688 samples, 128.0 min, E_total -236.701533, sigma_total 0.0179
+[score] 122880 samples, 137.3 min, E_total -236.696018, sigma_total 0.0181
+[score] 131072 samples, 146.0 min, E_total -236.696582, sigma_total 0.0145
+[score] E/site -0.82186313 +- 5e-05, status warn, qualified True, 131072 samples, 2.43 h
+rc=0
+Wed Dec 16 05:35:11 UTC 2026
+
+## seed 3: op_verify.py score (full run output)
+name, memory.total [MiB]
+NVIDIA H100 80GB HBM3, 81559 MiB
+Wed Dec 16 04:37:13 UTC 2026
++ QMBL_HUBKERN=/root/work/gpu_kernels python verifier/op_verify.py score --instance-file inst.json --state python:gpu_kernels/lanczos/host_state.py:build --params state.npz --seed 3 --out out/score_seed3.json --max-hours 4
+host_state: U=8.0 alpha=0.01 L=288 nup=120
+/usr/local/lib/python3.13/site-packages/numba/cpython/hashing.py:477: UserWarning: FNV hashing is not implemented in Numba. See PEP 456 https://www.python.org/dev/peps/pep-0456/ for rationale over not using FNV. Numba will continue to work, but hashes for built in types will be computed using siphash24. This will permit e.g. dictionaries to continue to behave as expected, however anything relying on the value of the hash opposed to hash as a derived property is likely to not work as expected.
+  warnings.warn(msg)
+[score] Hubbard/rectangular-6x48_288_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 3
+[score] burn-in 256/256 sweeps per chain, 0.4 min
+[score] local-energy check (block 0): max |dE| 1.14e-13, pass True
+[score] 8192 samples, 9.1 min, E_total -236.641383, sigma_total 0.0551
+[score] 16384 samples, 17.1 min, E_total -236.692387, sigma_total 0.036
+[score] 24576 samples, 25.4 min, E_total -236.683665, sigma_total 0.0343
+[score] 32768 samples, 34.0 min, E_total -236.699549, sigma_total 0.0258
+[score] 40960 samples, 43.0 min, E_total -236.686389, sigma_total 0.0256
+[score] 49152 samples, 51.3 min, E_total -236.685311, sigma_total 0.0251
+[score] 57344 samples, 59.4 min, E_total -236.685673, sigma_total 0.025
+[score] 65536 samples, 67.7 min, E_total -236.690759, sigma_total 0.0184
+[score] 73728 samples, 76.4 min, E_total -236.700847, sigma_total 0.0184
+[score] 81920 samples, 85.2 min, E_total -236.701118, sigma_total 0.0179
+[score] 90112 samples, 93.2 min, E_total -236.703688, sigma_total 0.0176
+[score] 98304 samples, 101.3 min, E_total -236.703610, sigma_total 0.0176
+[score] 106496 samples, 109.8 min, E_total -236.710058, sigma_total 0.0176
+[score] 114688 samples, 118.7 min, E_total -236.714263, sigma_total 0.0176
+[score] 122880 samples, 127.3 min, E_total -236.712164, sigma_total 0.0175
+[score] 131072 samples, 135.2 min, E_total -236.709945, sigma_total 0.0128
+[score] E/site -0.82190953 +- 4.5e-05, status warn, qualified True, 131072 samples, 2.25 h
+rc=0
+Wed Dec 16 06:52:53 UTC 2026
+
+## seed 2 (failed the thermalisation gate; replaced by seed 3, not used)
+name, memory.total [MiB]
+NVIDIA H100 80GB HBM3, 81559 MiB
+Wed Dec 16 02:23:09 UTC 2026
++ QMBL_HUBKERN=/root/work/gpu_kernels python verifier/op_verify.py score --instance-file inst.json --state python:gpu_kernels/lanczos/host_state.py:build --params state.npz --seed 2 --out out/score_seed2.json --max-hours 4
+host_state: U=8.0 alpha=0.01 L=288 nup=120
+/usr/local/lib/python3.13/site-packages/numba/cpython/hashing.py:477: UserWarning: FNV hashing is not implemented in Numba. See PEP 456 https://www.python.org/dev/peps/pep-0456/ for rationale over not using FNV. Numba will continue to work, but hashes for built in types will be computed using siphash24. This will permit e.g. dictionaries to continue to behave as expected, however anything relying on the value of the hash opposed to hash as a derived property is likely to not work as expected.
+  warnings.warn(msg)
+[score] Hubbard/rectangular-6x48_288_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 0.4 min
+[score] local-energy check (block 0): max |dE| 1.14e-13, pass True
+[score] 8192 samples, 8.9 min, E_total -236.769567, sigma_total 0.0525
+[score] 16384 samples, 16.7 min, E_total -236.749399, sigma_total 0.0338
+[score] 24576 samples, 24.8 min, E_total -236.780723, sigma_total 0.0352
+[score] 32768 samples, 33.2 min, E_total -236.776926, sigma_total 0.0253
+[score] 40960 samples, 42.0 min, E_total -236.762106, sigma_total 0.0254
+[score] 49152 samples, 50.1 min, E_total -236.773489, sigma_total 0.0251
+[score] 57344 samples, 57.9 min, E_total -236.766425, sigma_total 0.0248
+[score] 65536 samples, 66.0 min, E_total -236.766946, sigma_total 0.0178
+[score] 73728 samples, 74.5 min, E_total -236.764146, sigma_total 0.0178
+[score] 81920 samples, 83.2 min, E_total -236.756521, sigma_total 0.0177
+[score] 90112 samples, 91.1 min, E_total -236.753942, sigma_total 0.0177
+[score] 98304 samples, 99.1 min, E_total -236.748714, sigma_total 0.0176
+[score] 106496 samples, 107.3 min, E_total -236.743775, sigma_total 0.0177
+[score] 114688 samples, 115.9 min, E_total -236.732041, sigma_total 0.0177
+[score] 122880 samples, 124.4 min, E_total -236.737264, sigma_total 0.0177
+[score] 131072 samples, 132.2 min, E_total -236.727747, sigma_total 0.0125
+[score] E/site -0.82197134 +- 4.3e-05, status fail, qualified False, 131072 samples, 2.20 h
+rc=3
+Wed Dec 16 04:35:47 UTC 2026
+
+## op_verify.py combine seeds 1 + 3, against the live QMBL instance file
+{
+    "instance_id": "Hubbard/rectangular-6x48_288_P_120_8",
+    "verifier": "op-verify 1 (qrec_verify v1.12)",
+    "measurements": [
+        {
+            "seed": 1,
+            "energy_per_site": -0.8218631333947588,
+            "sigma_per_site": 5.03964573721303e-05,
+            "status": "warn",
+            "qualified": true,
+            "n_samples": 131072,
+            "wall_s": 8762.108838155,
+            "state_hash": "823ee2dd6172a66f",
+            "variant": "first",
+            "verifier": "op-verify 1 (qrec_verify v1.12)"
+        },
+        {
+            "seed": 3,
+            "energy_per_site": -0.8219095303374204,
+            "sigma_per_site": 4.456088035215997e-05,
+            "status": "warn",
+            "qualified": true,
+            "n_samples": 131072,
+            "wall_s": 8111.969305416,
+            "state_hash": "823ee2dd6172a66f",
+            "variant": "first",
+            "verifier": "op-verify 1 (qrec_verify v1.12)"
+        }
+    ],
+    "variants": [
+        "first",
+        "first"
+    ],
+    "second_sampler": false,
+    "agreement_sigmas": 0.6896953211802024,
+    "energy_per_site": -0.8218891724494308,
+    "sigma_per_site": 3.338271749477928e-05,
+    "energy_total": -236.7040816654361,
+    "sigma_total": 0.009614222638496433,
+    "target": {
+        "energy_per_site": -0.82075,
+        "sigma_per_site": 3.125e-05,
+        "method": "VMC",
+        "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_120_8/VMC-stripes/vmc_hubbard.sh)"
+    },
+    "gap": -0.0013879652140491594,
+    "new_record": true,
+    "below_estimates": [],
+    "problems": [],
+    "verified": true,
+    "claim_ready": true
+}
