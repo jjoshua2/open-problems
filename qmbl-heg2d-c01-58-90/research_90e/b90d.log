@@ -1,0 +1,4 @@
+all step 0.6 acc 0.646 lp -4.3 max 30.0 sec 231
+all step 1.2 acc 0.446 lp -3.8 max 30.3 sec 244
+all step 2.0 acc 0.275 lp -3.5 max 28.6 sec 216
+all step 3.0 acc 0.154 lp -3.5 max 31.0 sec 245
