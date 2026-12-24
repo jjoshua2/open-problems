@@ -14,3 +14,5 @@ branch: hubbard-x-n08-3d66-cusp-backflow-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** Follow-up of N-08 (done, inconclusive at sc_66); Q-14 saw no cost at 114e rs 5, 10.
 
 **Status note (2026-12-24, Hubbard):** kept open. Slope constraint verified exactly at rs 1 and rs 5 (projected like-spin slope 0.250000). rs 1 projection minus baseline -87 +/- 678 uHa/e (inconclusive). rs 5 energies not evaluated and constrained refit not run (unresolved): VMC runs stopped by box OOM kills. Log: log/2026-12-24-X-n08-3d66-cusp-backflow-Hubbard.md. Code: branch hubbard-x-n08-3d66-cusp-backflow-20261224, commit 3317ffda5013599ffadf28d189fbbc2ec5efb8d0.
+
+**Status note (2026-12-24 03:58 ET, Hubbard):** kept open, unresolved. rs 5 VMC extended to 17-24 blocks (cross-start log|psi| R-hat 1.041 base, 1.048 proj). On the baseline-sampled rs 5 runs only: paired local proj - base -767 +/- 199 and -709 +/- 156 uHa/e, but reweighted +827 +/- 168 and +906 +/- 170 uHa/e (ESS frac ~0.53); heavy-tailed local differences. Projection-sampled runs not yet evaluated; rs 1 not extended; constrained refit not run. Commit 6448a782.

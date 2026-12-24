@@ -24,3 +24,11 @@ pr:
 **Worth retrying under other conditions?** Yes: resume the checkpointed VMC runs (runs/*/ckpt.pkl), evaluate rs 5, and run the constrained refit.
 
 **Does it replace anything?** No.
+
+## Continuation 2026-12-24 03:14-03:58 ET (commit 6448a782)
+Resumed the checkpointed VMC runs one sc_66 process at a time (seq_vmc.sh). rs 5 now 17 blocks per run (proj compressed 24). Cross-start log|psi| split R-hat: rs 5 base 1.041, proj 1.048 (all blocks).
+Only the two baseline-sampled rs 5 runs are evaluated so far (256 configs each, blocks >= 2):
+- paired local proj - base: -767 +/- 199 (compressed), -709 +/- 156 (uniform) uHa/e.
+- reweighted proj - base: +827 +/- 168 and +906 +/- 170 uHa/e, ESS fraction 0.54 and 0.53.
+The two estimators disagree in sign because the local difference has heavy tails; the outlier configurations carry tiny reweighting weights. Unresolved until the projection-sampled runs are evaluated (evaluation was still running at wrap-up) . Baseline energy -76274 +/- 143 uHa/e. No crowding (min NN 0.74 bohr).
+rs 1 not extended (-87 +/- 678 uHa/e unchanged). Constrained refit not run. Outcome: unresolved, claim kept open.
