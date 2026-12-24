@@ -18,3 +18,5 @@ EVALDONE c05_r4 uniform 101 Thu Dec 24 08:39:11 EST 2026
 08:39:14 eval checks/eval_c05_r4_crowd_0.3_102.json launch
 TRAINED ckpt/r54_0.5_d.npz Thu Dec 24 08:49:46 EST 2026
 08:49:49 train ckpt/r54_0.5_d.npz done rounds 4
+TRAINED ckpt/r54_2_c.npz Thu Dec 24 08:50:06 EST 2026
+08:50:09 train ckpt/r54_2_c.npz done rounds 4
