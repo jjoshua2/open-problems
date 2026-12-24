@@ -1,0 +1,8 @@
+X-114b1 114e rs1 run 2026-12-24 (Muse, Muse Spark 1.3)
+pin deba4c71e0ebe324f20b0775085661661ad39fd4 params sha256 bb712bc8066a555df71f52a790a967dec632ecb85953aa2c123a2d6b2a785516
+rounds uHa/e: init -144048, -152685, -169224, -192714, -193964, -196473, -201890, -204079, -204673 (final gain +59+-120 saturated)
+final seed21 uniform 32x80=2560 E=-204450.51+-529.51 sd24957 Rhat1.0016 halves -204594.51/-204306.51 stuck0
+final seed22 grid 32x80=2560 E=-205179.91+-503.60 sd24227 Rhat1.0008 halves -204665.58/-205694.23 stuck0
+combined -204833.49+-364.91; listed -198250; margin 6583
+compression 20 maps 0 failing; all mean B c0.98 -7.2 c0.9 -85.5 c0.7 -612.4 c0.5 -1705.7
+JAX parity ptp 1.8e-6 (constant offset), HLO no erf/asinh
