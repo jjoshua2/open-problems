@@ -70,3 +70,16 @@ block 55 sweeps 550 acc 0.444 lps 36.83 lpb 36.83 lpb_min 13.5 nn 20.3 minnn 5.8
 [wrapper] exit rc=0 try 1 Wed Dec 23 22:21:15 EST 2026
 [wrapper] reached block 55 >= 55 Wed Dec 23 22:21:35 EST 2026
 resume block 55 sweeps 550
+block 56 sweeps 560 acc 0.459 lps 36.75 lpb 36.75 lpb_min 14.7 nn 20.5 minnn 8.8 ncl 88.6 rss_mb 982 sec 161
+block 57 sweeps 570 acc 0.422 lps 37.14 lpb 37.14 lpb_min 17.1 nn 21.7 minnn 13.1 ncl 88.6 rss_mb 1039 sec 352
+block 58 sweeps 580 acc 0.425 lps 37.23 lpb 37.23 lpb_min 18.5 nn 22.6 minnn 13.6 ncl 88.6 rss_mb 1039 sec 606
+block 59 sweeps 590 acc 0.444 lps 37.68 lpb 37.68 lpb_min 19.7 nn 22.7 minnn 16.0 ncl 88.6 rss_mb 1039 sec 809
+block 60 sweeps 600 acc 0.428 lps 37.84 lpb 37.84 lpb_min 19.0 nn 22.6 minnn 15.9 ncl 88.5 rss_mb 1039 sec 1147
+block 61 sweeps 610 acc 0.478 lps 38.05 lpb 38.05 lpb_min 19.4 nn 22.3 minnn 15.6 ncl 88.5 rss_mb 1039 sec 1534
+block 62 sweeps 620 acc 0.403 lps 38.08 lpb 38.08 lpb_min 19.9 nn 22.5 minnn 11.9 ncl 88.6 rss_mb 1039 sec 1924
+block 63 sweeps 630 acc 0.456 lps 38.58 lpb 38.58 lpb_min 21.5 nn 22.4 minnn 13.8 ncl 88.7 rss_mb 1040 sec 2240
+block 64 sweeps 640 acc 0.397 lps 38.5 lpb 38.5 lpb_min 22.8 nn 22.6 minnn 11.1 ncl 88.6 rss_mb 1040 sec 2405
+block 65 sweeps 650 acc 0.459 lps 38.56 lpb 38.56 lpb_min 24.1 nn 23.0 minnn 16.4 ncl 88.6 rss_mb 1040 sec 2538
+[wrapper] exit rc=0 try 1 Wed Dec 23 23:04:15 EST 2026
+[wrapper] reached block 65 >= 65 Wed Dec 23 23:04:35 EST 2026
+resume block 65 sweeps 650
