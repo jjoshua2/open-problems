@@ -1,0 +1,360 @@
+{
+  "model": "HEG3D",
+  "lattice": "bcc",
+  "n_sites": 27,
+  "boundary": "P",
+  "params": {
+    "N_up": 27,
+    "N_dn": 0,
+    "rs": 30,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/bcc_27_P_27_0_30",
+  "rows": [
+    {
+      "energy": -0.608607,
+      "sigma": 0.000135,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "FermiNet",
+      "method_detail": "16 dense determinants, 4 layers 512/64",
+      "method_as_published": "FermiNet (16 dense determinants)",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.022541(5)",
+        "note": "Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)",
+          "location": "arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'FermiNet'",
+          "reported_as": "−0.022541(5) Ha per electron",
+          "conversion": "-0.022541 * 27 = -0.608607; sigma 0.000005 * 27 = 0.000135",
+          "note": "Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type variational agrees. FermiNet: 4 layers 512/64, 16 determinants (dense and block coincide for a fully polarized system), 5e4 frozen-parameter samples, reblocked SE; complex wave function for rs <= 1. arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8867.",
+          "source_entry": "SP5-arxiv-2202-05183#30"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+            "Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+          ],
+          "reported_as": "−0.022541(5)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 114",
+          "from": "Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+          "to": "Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "FermiNet",
+            "version": null,
+            "url": "https://github.com/google-deepmind/ferminet"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The modifications to FermiNet were implemented using the JAX Python library [61], extending a development version of the FermiNet [62]. Optimization used a JAX implementation of the Kronecker-factored approximate curvature (KFAC) gradient descent algorithm [23, 46, 63].",
+          "location": "arXiv:2202.05183 (sources/2202.05183.txt), Supplementary Material, FermiNet calculations; refs [61] JAX, [62] FermiNet JAX implementation, [63] KFAC JAX implementation",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -0.606177,
+      "sigma": 0.0000054,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJB",
+      "method_detail": "plane-wave determinant",
+      "method_as_published": "SJB-VMC (gas)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0224510(2)",
+        "note": "Table IV (SI), rs=30.0, column 'SJB-VMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)",
+          "location": "arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-VMC Gas'",
+          "reported_as": "−0.0224510(2) Ha per electron",
+          "conversion": "-0.022451 * 27 = -0.606177; sigma 2e-7 * 27 = 0.0000054",
+          "note": "Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type variational agrees. arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8899.",
+          "source_entry": "SP5-arxiv-2202-05183#31"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+            "Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+          ],
+          "reported_as": "−0.0224510(2)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 115",
+          "from": "Table IV (SI), rs=30.0, column 'SJB-VMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+          "to": "Table IV (SI), rs=30.0, column 'SJB-VMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]",
+          "location": "arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -0.6074649,
+      "sigma": 0.00000135,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": "SJB",
+      "method_detail": "plane-wave determinant",
+      "method_as_published": "SJB-DMC (gas trial state)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.02249870(5)",
+        "note": "Table IV (SI), rs=30.0, column 'SJB-DMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)",
+          "location": "arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-DMC Gas'",
+          "reported_as": "−0.02249870(5) Ha per electron",
+          "conversion": "-0.0224987 * 27 = -0.6074649; sigma 5e-8 * 27 = 0.00000135",
+          "note": "Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type projected agrees (fixed-node DMC on an SJB trial state, extrapolated to zero time step per the SM). arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8931.",
+          "source_entry": "SP5-arxiv-2202-05183#32"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+            "Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+          ],
+          "reported_as": "−0.02249870(5)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 116",
+          "from": "Table IV (SI), rs=30.0, column 'SJB-DMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+          "to": "Table IV (SI), rs=30.0, column 'SJB-DMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]",
+          "location": "arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -0.6078213,
+      "sigma": 0.0000081,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJB",
+      "method_detail": "Gaussian-orbital (crystal) determinant",
+      "method_as_published": "SJB-VMC (crystal)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0225119(3)",
+        "note": "Table IV (SI), rs=30.0, column 'SJB-VMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)",
+          "location": "arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-VMC Crystal'",
+          "reported_as": "−0.0225119(3) Ha per electron",
+          "conversion": "-0.0225119 * 27 = -0.6078213; sigma 3e-7 * 27 = 0.0000081",
+          "note": "Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type variational agrees. arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8963.",
+          "source_entry": "SP5-arxiv-2202-05183#33"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+            "Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+          ],
+          "reported_as": "−0.0225119(3)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 117",
+          "from": "Table IV (SI), rs=30.0, column 'SJB-VMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+          "to": "Table IV (SI), rs=30.0, column 'SJB-VMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]",
+          "location": "arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -0.609174,
+      "sigma": 0.0000054,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": "SJB",
+      "method_detail": "Gaussian-orbital (crystal) determinant",
+      "method_as_published": "SJB-DMC (crystal trial state)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0225620(2)",
+        "note": "Table IV (SI), rs=30.0, column 'SJB-DMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)",
+          "location": "arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-DMC Crystal'",
+          "reported_as": "−0.0225620(2) Ha per electron",
+          "conversion": "-0.022562 * 27 = -0.609174; sigma 2e-7 * 27 = 0.0000054",
+          "note": "Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type projected agrees (fixed-node DMC on an SJB trial state, extrapolated to zero time step per the SM). arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8995.",
+          "source_entry": "SP5-arxiv-2202-05183#34"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+            "Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+          ],
+          "reported_as": "−0.0225620(2)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 118",
+          "from": "Table IV (SI), rs=30.0, column 'SJB-DMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.",
+          "to": "Table IV (SI), rs=30.0, column 'SJB-DMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": null,
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]",
+          "location": "arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    }
+  ]
+}
