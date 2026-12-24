@@ -12,3 +12,5 @@ branch: hubbard-x-bcc64p-rs125-crystal-20261224
 **What would count as success, and as failure:** Success: fresh independent VMC > 5 SE below -6243.09 uHa/e with clean crowding/R-hat, logpsi-check and verifier pass. Failure: resolved at/above listed. Outcome words: `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked; `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**State at 2026-12-24 08:15 ET (Hubbard): unresolved, still open.** Ansatz and Hamiltonian check done (log psi 2.3e-13 vs PR #250 state, local energy 5.6e-17 Ha vs verifier). The start VMC is not usable: A90 gave -5557.77 +- 56.23 uHa/e, R-hat 2.18, but near-site configurations give about -6210..-6350 and chains drift upward, so the MH sampler is suspect. No SR training yet. Branch hubbard-x-bcc64p-rs125-crystal-20261224 @ 0417cdd0. See log/2026-12-24-X-bcc64p-rs125-crystal-Hubbard.md.
