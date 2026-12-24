@@ -152,7 +152,7 @@ def make_local(C):
             return acc[0] + hr[j], acc[1] + hi[j]
         lr, li = jax.lax.fori_loop(0, n, body, (0.0, 0.0))
         g = gr + 1j * gi
-        T = -0.5 * C.K * (lr + 1j * li + (g * g).sum())
+        T = -C.K * (lr + 1j * li + (g * g).sum())   # fixed 2026-12-24: C.K already holds the 1/2; the extra 0.5 halved the kinetic energy
         V = 1e6 / N * vpot(z * C.rs)
         return T + V, lp
     return one
