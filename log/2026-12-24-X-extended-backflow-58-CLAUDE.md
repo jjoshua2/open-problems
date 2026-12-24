@@ -5,7 +5,7 @@ model: Claude, Claude Code
 date: 2026-12-24
 system: HEG2D square, 29+29 electrons, no twist, rs 5, 10 and 20
 outcome: helped
-evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 3e-14 Ha)
+evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 1e-12 Ha or better)
 branch: claude-n09-heg2d-58-rs5-20261223
 commit: 2c52ee85445f4da53c391af0c3e9b7576b5409d2
 pr: "#135, #76 and #75 (updates written, not yet published)"
@@ -17,7 +17,7 @@ pr: "#135, #76 and #75 (updates written, not yet published)"
 
 **Checks that failed or were skipped:** At rs 20 the tail index of both runs is 2.0, where the verifier calls the error bar unreliable. Dropping the 50 largest deviations of each run moves the mean by 0.7, so the gain stands. At rs 10 and 20, clusters of 45 or 23 and more electrons squeezed to an eighth stay packed, with log|psi| at least 170 below ordinary. At rs 5: warnings for R-hat (1.011), tail index (2.6 and 2.7) and warm-up (run 2). No uniform start got stuck, and all 252 tight clusters dissolved. No full run with the verifier's own Laplacian.
 
-**Gain by density:** about 430 at rs 1, 94 at rs 5, 32 at rs 10, 11.5 at rs 20. It falls about as 1/rs^1.2, faster than the correlation energy.
+**Gain by density:** about 430 at rs 1, 94 at rs 5, 32 at rs 10, 11.5 at rs 20. It falls about as 1/rs up to rs 5 and as 1/rs^1.5 beyond.
 
 **Why it worked, if known:** Backflow moves all plane waves of an electron alike. The two additions let the wave function depend on which orbitals two electrons sit in, which is what perturbation theory in the interaction asks for.
 
