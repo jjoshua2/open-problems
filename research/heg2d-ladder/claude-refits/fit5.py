@@ -35,10 +35,10 @@ def main(cell,out,cf,em,dirs):
                 T.append(r)
             for q_,a in enumerate(AL):
                 t=[T[0][q_],T[1][q_]]; m=.5*(t[0][0]+t[1][0]); s=.5*np.hypot(t[0][1],t[1][1]); ess=min(t[0][2],t[1][2])
-                if ess>em and (res is None or m<res[0]): res=(m,s,ess,sh,a)
+                if ess>em and (res is None or m+s<res[0]+res[1]): res=(m,s,ess,sh,a)
         if res is None: print(label,'none'); return None
         dc=solve(np.arange(N),[res[3]])[0]*res[4]; c1=c.copy(); c1[free]+=dc[:nf]; ex=np.zeros(16); ex[xe]=dc[nf:]; e1=np.r_[eta0[0],eta0[1]]+ex*np.tile(eg.etascale(g),2)
-        print(f'{label:18s} Q {q:.2f} held-out gain {res[0]:+.2f} +- {res[1]:.2f} ESS {res[2]:.2f} shift {res[3]:.0e} step {res[4]}',flush=True); return res[0],c1,e1.reshape(2,8),bf0
+        print(f'{label:18s} Q {q:.2f} held-out gain {res[0]:+.2f} +- {res[1]:.2f} ESS {res[2]:.2f} shift {res[3]:.0e} step {res[4]}',flush=True); return res[0]+res[1],c1,e1.reshape(2,8),bf0   # compared by gain plus one error, so a noisy step does not win
     def mk(h):
         def f(d):   # G d on one half, without copying G
             o=np.empty((len(h),eg.NF)); B=500

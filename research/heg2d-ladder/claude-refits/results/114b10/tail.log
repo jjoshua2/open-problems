@@ -1,0 +1,4 @@
+plain difference 48.8 +- 25.7 largest samples [316037. 234440. 167767. 167767.] median 11908.0
+tail from the top 0.03: exponent 1.81 (1.5 expected), difference with the tail summed exactly -81.0 +- 19.2
+tail from the top 0.01: exponent 1.55 (1.5 expected), difference with the tail summed exactly -9.8 +- 23.0
+tail from the top 0.003: exponent 1.60 (1.5 expected), difference with the tail summed exactly -8.1 +- 25.1
