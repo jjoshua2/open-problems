@@ -1,0 +1,5 @@
+resume round 2
+round   3 E   -6237.66 +-   2.00 sd   21.9 modes 10 q 0.0256 r 3.91e-01 rewE -6237.94 ess 1.00 trials [(np.float64(0.39135), -6237.94, np.float64(1.0)), (np.float64(0.19567), -6237.8, np.float64(1.0)), (np.float64(0.09784), -6237.73, np.float64(1.0))] acc 0.50 [1145s]
+round   4 E   -6238.25 +-   2.43 sd   24.5 modes 10 q 0.0281 r 3.55e-01 rewE -6238.60 ess 1.00 trials [(np.float64(0.35543), -6238.6, np.float64(1.0)), (np.float64(0.17771), -6238.43, np.float64(1.0)), (np.float64(0.08886), -6238.34, np.float64(1.0))] acc 0.51 [1956s]
+round   5 E   -6236.66 +-   2.00 sd   22.8 modes 10 q 0.0258 r 3.87e-01 rewE -6237.01 ess 1.00 trials [(np.float64(0.38744), -6237.01, np.float64(1.0)), (np.float64(0.19372), -6236.84, np.float64(1.0)), (np.float64(0.09686), -6236.75, np.float64(1.0))] acc 0.51 [2797s]
+round   6 E   -6234.88 +-   2.29 sd   23.8 modes 10 q 0.0284 r 3.52e-01 rewE -6235.25 ess 1.00 trials [(np.float64(0.35204), -6235.25, np.float64(1.0)), (np.float64(0.17602), -6235.07, np.float64(1.0)), (np.float64(0.08801), -6234.97, np.float64(1.0))] acc 0.52 [3584s]

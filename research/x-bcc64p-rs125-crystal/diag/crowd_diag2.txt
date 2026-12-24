@@ -1,0 +1,8 @@
+0 E -2890888 V 335531 T -3226419 lp -9387.7 npairs<30: 83 cluster sizes>1: [18, 9, 8, 4, 4, 3, 2, 2, 2, 2, 2, 2, 2] rmin 5.91
+1 E -3823641 V 366535 T -4190176 lp -10336.3 npairs<30: 91 cluster sizes>1: [52, 4, 3] rmin 6.28
+2 E -3552734 V 351624 T -3904358 lp -9798.3 npairs<30: 91 cluster sizes>1: [16, 15, 7, 4, 4, 4, 3, 2, 2] rmin 7.28
+3 E -3613228 V 365689 T -3978917 lp -9994.3 npairs<30: 90 cluster sizes>1: [38, 13, 6, 2, 2] rmin 4.09
+4 E -3228046 V 347905 T -3575950 lp -9758.8 npairs<30: 80 cluster sizes>1: [40, 5, 4, 4, 3, 2, 2] rmin 6.45
+5 E -3224958 V 358264 T -3583222 lp -9763.1 npairs<30: 105 cluster sizes>1: [36, 10, 10, 5] rmin 4.29
+6 E -3953661 V 387709 T -4341370 lp -10498.1 npairs<30: 103 cluster sizes>1: [48, 3, 2, 2, 2, 2] rmin 5.00
+7 E -3598785 V 354919 T -3953704 lp -9827.6 npairs<30: 94 cluster sizes>1: [48, 3, 2, 2, 2] rmin 3.34
