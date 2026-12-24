@@ -12,7 +12,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 **What I tried:** Two runs of the official verifier (v1.14.3) at the full 65,536-sample budget on each entry's own unchanged code and weights, with two random seeds drawn before the runs, then `combine`. CPU only. A C++ kernel replaces the two slow inner loops, log|psi| in the moves and the kinetic energy ([library page](../library/code/heg-fast-verifier-kernels.md)). It gives the unmodified verifier's result to every printed digit on the three runs where both exist. Random numbers, Coulomb energy, statistics and gates are the verifier's.
 
-**Result:** 35 entries have both runs, and 32 of them pass. Energies in µHa per electron.
+**Result:** 36 entries have both runs, and 33 of them pass. Energies in µHa per electron.
 
 | Entry | System | Stated in the entry | Evidence before | Two full runs, combined | Shift (sigma) | Seeds differ by (sigma) | Largest R-hat | Below the listed value by | Passes | Crowded starts |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 | [#38](https://github.com/quantum-many-body-leaderboard/open-problems/pull/38) | 2D 21 polarized, rs 30 | -32049.73 ± 3.34 | two full verifier runs by us, both passed: **-32047.4 ± 0.5** | **-32047.41 ± 0.51** | +0.7 | 0.6 | 1.0105 | 30.3 ± 0.6 | yes | clear |
 | [#39](https://github.com/quantum-many-body-leaderboard/open-problems/pull/39) | 2D 21 polarized, rs 40 | -24497.16 ± 2.30 | two full verifier runs by us, both passed: **-24497.0 ± 0.4** | **-24497.00 ± 0.41** | +0.1 | 1.1 | 1.0085 | 34.3 ± 0.4 | yes | clear |
 | [#16](https://github.com/quantum-many-body-leaderboard/open-problems/pull/16) | 2D 21 polarized, rs 75 | -13496.04 ± 1.12 | two full verifier runs by us, both passed: **-13496.8 ± 0.2** | **-13496.76 ± 0.19** | -0.6 | 0.0 | 1.0150 | 39.8 ± 1.0 | yes | clear |
+| [#130](https://github.com/quantum-many-body-leaderboard/open-problems/pull/130) | 2D 26, rs 5 | -149650.29 ± 16.10 | two full verifier runs by us, both passed: **-149601.8 ± 9.2** | **-149677.68 ± 8.42** | -1.5 | 0.7 | 1.0093 | 191.4 ± 8.9 | yes | to do |
 | [#45](https://github.com/quantum-many-body-leaderboard/open-problems/pull/45) | 2D 26, rs 10 | -85510.68 ± 18.44 | two full verifier runs by us, both passed: **-85481.6 ± 3.5** | **-85481.60 ± 3.55** | +1.5 | 1.2 | 1.0115 | 145.4 ± 3.8 | yes | clear |
 | [#41](https://github.com/quantum-many-body-leaderboard/open-problems/pull/41) | 2D 26, rs 20 | -46346.02 ± 9.02 | our own sampling, no verifier run | **-46340.98 ± 1.40** | +0.6 | 0.0 | 1.0133 | 106.7 ± 1.5 | yes | clear |
 | [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) | 2D 26, rs 30 | -31962.07 ± 1.39 | one longer verifier run by us, qualified with warnings | **-31962.16 ± 0.73** | -0.1 | 1.1 | 1.0199 | 112.3 ± 0.8 | yes | clear |
