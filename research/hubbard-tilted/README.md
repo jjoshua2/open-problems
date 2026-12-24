@@ -13,3 +13,8 @@ Put these files over `research/hubbard-backflow` (branch `claude/project-thread-
     python3 make.py q.npz package 288 1                        # verifier files, sites in the order of the verifier's tilted square
 
 `verifier-tilted-hubbard.patch` lets verifier v1.14.3 (83528b6) build the cell, which it refuses although QMBL lists it as supported; `verifier-issue.md` is the text for the maintainers.
+
+`entry/` holds the verifier files of the three states: `host_state.py` with `host.cpp`, `prf.cpp` and `cbf.cpp`, and per cell `instance.json`, `state.npz`, `configs.npz` (for `logpsi-check`). They run with the patched verifier:
+
+    git apply verifier-tilted-hubbard.patch      # in a clone of the verifier at 83528b6
+    python op_verify.py score --instance-file instance.json --state python:host_state.py:build --params state.npz --seed 1 --min-samples 8192 --chunk-size 32768 --host-chunk 65536
