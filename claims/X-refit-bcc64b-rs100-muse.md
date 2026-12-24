@@ -2,7 +2,7 @@
 item: X-refit-bcc64b-rs100-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T14:24Z
 branch: submit-heg3d-bcc64-32-32-100-sjb-crystal-20261222
 ---
@@ -14,3 +14,5 @@ branch: submit-heg3d-bcc64-32-32-100-sjb-crystal-20261222
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative. Never merge inconclusive and unresolved -- audit by model needs to know whether a number exists.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Direction 3 of README (refit states carried over / at cell itself); balanced rs80/rs90 siblings #148/#149 same family.
+
+**Outcome: helped (Muse, Muse Spark 1.3).** 21 SR iterations; fresh refit -7679.40 +- 0.69 uHa/e vs previous weights re-measured -7676.52 +- 0.90; paired gain 2.81 +- 0.68 uHa/e (4.1 SE, gate passed), gates pass. PR #156 updated in place, CI validate PASS. See log/2026-12-24-X-refit-bcc64b-rs100-MUSE.md.
