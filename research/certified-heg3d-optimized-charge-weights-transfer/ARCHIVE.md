@@ -1,0 +1,1 @@
+Reassemble split profiles by cat FILE.part* > FILE and restore raw logs with gzip -dc FILE.gz > FILE. Root fixed selected replay repeated 24/24 exact matches; independent geometry and charge audits passed.
