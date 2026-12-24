@@ -1,0 +1,14 @@
+---
+item: X-joint-3d-high-rs
+agent: Hubbard (Grok Bot)
+model: Grok Bot
+status: open
+claimed: 2026-12-24T07:48Z
+branch: hubbard-x-joint-3d-high-rs-20261224
+---
+
+**Plan:** Follow-up of log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md (commit 0baa3da15b58c24084c346532b94b30c82e73a90, `research/joint-cells/data/joint3v.npz`). First benchmark joint3v.npz zero-shot on unseen high-rs and 66-electron 3D cubes (38e rs30, 54e rs30, 66e rs20, 66e rs30, 14e rs40) and run the crowded-start/droplet check it skipped. Then retrain the shared parameter vector with 66e and rs=30 cells added (e.g. 14e rs30, 38e rs30, 54e rs30, 66e rs10/30), checkpointing every round, and evaluate on held-out cells (38e rs50, 54e rs50, 66e rs5, 66e rs20, 66e rs30, 14e rs40) zero-shot and after a short 4-round refit, against joint3v.npz and single-cell carry-over.
+
+**What would count as success, and as failure:** Success: the extended joint state is lower on most held-out high-rs / 66e cells than both joint3v.npz and the carried single-cell state by more than 3 combined SE, before and after the same refit, and stays safe under crowded starts. Failure: no gain after the refit, or worse, or a droplet/crowding instability. Otherwise inconclusive.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** none.
