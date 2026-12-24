@@ -73,3 +73,16 @@ Continuation training from step 2, trainer samples, uHa/e:
 | listed | -79090 | -54448 | -32052.4 |
 
 rs 10 is flat about 60 above listed. rs 20 flattened near -31944, about 108 above listed. rs 5 improved with the less-damped, larger-sample step to -79087.5(22.6) on trainer samples, within error of listed; not yet confirmed independently. Crowded starts of rs 5 continuation step 0 are clean. Independent 20,000-sample evaluation of that state is running, and further checks are queued at most 2 engine processes at a time. Claim stays open until rs 5 is settled independently.
+
+## Checkpoint 2026-12-24 15:47 EST (commit 654c2f71)
+Independent engine evaluations, 20,000 samples, uHa/e:
+
+| rs | state | result | listed | vs listed |
+|---|---|---:|---:|---:|
+| 5 | continuation step 0, seed 61 | -79059.7(8.7) | -79090 | 30.3 above, 3.4 SE |
+| 10 | continuation step 2, seed 61 | -54376.4(6.3) | -54448 | 71.6 above, 11 SE |
+| 20 | continuation step 2, seed 61 | -31950.4(3.4) | -32052.4 | 102 above, 30 SE |
+
+rs 5 continuation step 0 seed 62 and continuation step 1 seed 61 were still running. rs 5 continuation step 1 on the trainer's final 24,000 samples: -79076.1(9.1).
+Crowded starts: rs 5 continuation steps 0 and 1 and rs 20 continuation step 2 clean. rs 10 continuation step 2 is clean at 0.3 L, but at 0.15 L all 8 chains stayed near ln psi^2 = -540 after 3,000 moves; with 12,000 moves all leave between 2,000 and 4,000 moves and end near 140. Slow relaxation, low-weight region, not hidden high weight.
+Nothing packaged, no verifier run (PID 2125710 still running). Claim stays open until the remaining rs 5 runs finish.
