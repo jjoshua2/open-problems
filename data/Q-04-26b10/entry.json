@@ -4,25 +4,25 @@
  "measurements": [
   {
    "seed": 216033114,
-   "energy_per_site": -0.08548620828996728,
-   "sigma_per_site": 5.146338084254398e-06,
+   "energy_per_site": -0.08550493134860679,
+   "sigma_per_site": 4.613337015831732e-06,
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 207.11041286199998,
-   "state_hash": "1eac5c8025b82d79",
+   "wall_s": 287.3491991780029,
+   "state_hash": "b947822673aa75a9",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.3)"
   },
   {
    "seed": 2765830152,
-   "energy_per_site": -0.0854774028238349,
-   "sigma_per_site": 4.911924144603979e-06,
+   "energy_per_site": -0.08550617587549397,
+   "sigma_per_site": 5.0005470161147045e-06,
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 179.20547585500026,
-   "state_hash": "1eac5c8025b82d79",
+   "wall_s": 281.8910380560046,
+   "state_hash": "b947822673aa75a9",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.3)"
   }
@@ -32,18 +32,18 @@
   "first"
  ],
  "second_sampler": false,
- "agreement_sigmas": 1.2377316121083368,
- "energy_per_site": -0.08548160045154231,
- "sigma_per_site": 3.5532363539952647e-06,
- "energy_total": -2.2225216117401,
- "sigma_total": 9.238414520387688e-05,
+ "agreement_sigmas": 0.18292305202536957,
+ "energy_per_site": -0.08550550356850818,
+ "sigma_per_site": 3.3907584458905765e-06,
+ "energy_total": -2.223143092781213,
+ "sigma_total": 8.8159719593155e-05,
  "target": {
   "energy_per_site": -0.08533624999999999,
   "sigma_per_site": 1.4405e-06,
   "method": "VMC",
   "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
  },
- "gap": -0.001703267386864549,
+ "gap": -0.0019833724649043413,
  "new_record": true,
  "below_estimates": [],
  "problems": [],
