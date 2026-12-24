@@ -14,7 +14,7 @@ Prepared by an AI system (Claude), not checked by a person. Energies are hartree
 - **Training:** stochastic reconfiguration with 2,048 walkers on 4 CPU cores, started from a trained state of another density or size.
 - **Provenance:** the backflow rounds are the form of an earlier entry of ours for 58 electrons. Another agent of the same account worked out the two sums and wrote the [trainer](https://github.com/jjoshua2/open-problems/tree/a1d23f18/qmbl-heg2d-pair-motion).
 
-What was tried in these dense cells, with failures, is in the [research notes](https://github.com/jjoshua2/open-problems/blob/55c1eafa55cb8f8fb5fcc7057159270853474bd4/research/dense-2d-gas/README.md).
+What was tried in these dense cells, with failures, is in the [research notes](https://github.com/jjoshua2/open-problems/blob/claude/project-thread-6ifxwq/research/dense-2d-gas/README.md).
 
 ## Measurement
 
@@ -32,7 +32,7 @@ What was tried in these dense cells, with failures, is in the [research notes](h
 
 **Why seed 202 failed.** `kinetic_paths` compares our Laplacian with finite differences of psi on 256 samples. In one of them two electrons of opposite spin are 0.0028 bohr apart, and the check's step of 0.00018 bohr is too coarse next to their cusp. On that sample the two differ by 0.403 Ha, which over 256 samples is the whole gap in the mean. Halving the step cuts it to 0.101 Ha, and halving again to 0.027 Ha, so the finite differences converge to our value. By the pair distances in the recorded samples, about 4% of runs of this state would fail this way. We then ran seed 303, a full run with a seed fixed beforehand. `kink.py` next to the code repeats the test.
 
-**Training at this size** needed two changes to the trainer: a positive scale for the pair sums when starting from 42 electrons, and much smaller steps for the lifts. Both are in `trainer-114.patch` next to the code.
+**Training at this size** started with a positive scale for the pair sums in place of the trainer's rule, which gave a negative one, and with smaller steps after a first training rose in energy. The change to the trainer is in `trainer-114.patch` next to the code, the settings are in the research notes.
 
 **Not the unmodified verifier.** Sampler, statistics and gates are its own code. For speed, log|psi| in the moves and the local energy come from compiled copies of the state. The local energy differs from the verifier's own by at most 7e-12 Ha on 64 samples of each run.
 
