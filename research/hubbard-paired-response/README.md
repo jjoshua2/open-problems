@@ -3,7 +3,7 @@
 `psi(x) = J(x) Pf[R F R^T] (c0 + sum_k c_k f_k(x))`: the paired conditioned-backflow state of `X-hubbard-pairing-term` (`ppf.cpp`) times the two-body response of N-04, with the anomalous contractions that pairs bring.
 Formulas at the top of `prf.cpp`. A move updates all local contractions by one small matrix, as in the determinant version.
 
-Put these files next to `ppf.py`, `pstart.py` and the rest of `research/hubbard-backflow` on branch `claude/project-thread-oztfqa` (4edbd3b0), and `lfit.py`, `fit.py` of `research/hubbard-response` (0bc001e9) on the path. `bash build.sh hubbf pbf tbf cbf ppf prf`.
+Put these files over `research/hubbard-backflow` on branch `claude/project-thread-oztfqa` (4edbd3b0; `cbf`, `ppf`, `pstart` and `pairtrain` here also know antiperiodic edges), and `lfit.py`, `fit.py` of `research/hubbard-response` (0bc001e9) on the path. `bash build.sh hubbf pbf tbf cbf ppf prf`.
 
     python3 test_prf.py paired.npz one_body.pkl           # contraction rules in Fock space, features operator by operator, moves, local energies, sampler
     python3 pfeat.py state.npz features.npz 20 128 60 22  # features of 20 x 128 samples of the paired state
@@ -19,6 +19,26 @@ Why: at t' = -0.2 the best published states ([Chen et al.](https://arxiv.org/abs
 |---|---|
 | best start without pairs | -0.7290 |
 | pairs, tables from t' = -0.3 (thread "Test Hubbard state at other couplings"), not trained here | -0.7392(3) |
-| the same with the response, 3,584 samples in the fit | -0.7426(8) direct, -0.7421(4) held out |
+| the same after 30 training steps (`pairtrain.py --lr 3`) | -0.7406(1) |
+| with the response, 198 coefficients, 5,120 samples in the fit | -0.7432(2) direct |
+| second fit on samples of that state (`pfeat2.py`, `prefit.py`), 326 coefficients | package `8x16_t12_-0.2`, official run in progress, -0.7436(2) after 8,192 samples |
 
-The 6x16 coefficients times one number gain only 0.0007(3) here, unlike in the unpaired states; the free fit gains 0.0029(4).
+The 6x16 coefficients times one number gain only 0.0007(3) here, unlike in the unpaired states; a free fit gains 0.0029(4) before training and 0.0026(2) after.
+
+## Other cells
+
+`pcarry.py` moves the trained state to another cell of the same stripe period: it fits the short-ranged transformation that training applied to the pair function and applies it to the start on the new cell (misfit 6e-5 on the source).
+`RANGE=4` damps its long-range part. `pscale.py` then fits one number for the carried coefficients, before a free fit.
+
+| cell, t' = -0.2 | listed | carried | with the coefficients times one number |
+|---|---|---|---|
+| 8x18 | -0.7421 | -0.7380(6) | -0.7418(3) direct |
+| 8x20 | -0.7433 | -0.7382(7) | -0.7411 expected |
+| 8x24 | -0.7423 | -0.7389(5) | -0.7422(8) expected |
+| 8x32 | -0.7420 | -0.68 | fails: several levels lie within 0.01 of the Fermi level, and small changes of the pair function change which are filled |
+
+## Antiperiodic edges
+
+`cbf.edges(g, ax, ay)` makes a cell antiperiodic; the paired engines then change the sign of every hop across that edge (`mkap.py`, `test_prf.py tables h.pkl 01`).
+16x16, 107+107 electrons, t' = -0.25, antiperiodic along y (listed -0.7994): best start -0.7894(13), after training on 12x8 with 40+40 electrons -0.7909(13), so about -0.794 with the response. Not enough.
+Nine starts were compared; stripes 8 or 16 apart, stronger pairs, uniform moments and no moments were all higher.

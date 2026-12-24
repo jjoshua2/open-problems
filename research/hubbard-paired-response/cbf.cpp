@@ -41,11 +41,13 @@ struct Pars {
   int L, N, KB; double U; const int *nn, *nbB;               // (L,4) order +y -y +x -x; (L,KB), slot 0 = the site, 1..4 = its neighbours
   const double *Phi, *b, *f0, *fm, *hop, *kap, *ja, *prof, *w, *u, *v;   // (2L,N) (KB) (1024) (1024) (4,4,4) (5,2,4) (1024) (L) (L,L) x 3
   double t2; const int* dg;                                  // diagonal hopping (enters H as -t2, like the 1 of the neighbours) and the four diagonal sites (L,4)
+  const double *sB, *sn, *sd;                                // signs of the outer hopping (L,KB), the neighbours (L,4) and the diagonals (L,4) across an antiperiodic edge; null: none. Read by ppf.cpp and prf.cpp only
 };
 static const int SW[4] = {0, 2, 1, 3}, ES = 6, PW[5] = {1, 4, 16, 64, 256};
 struct Model : Pars {
-  std::vector<std::vector<std::pair<int, int>>> rB; std::vector<int> tg; std::vector<double> ef; bool hask;   // rB[j]: (r, slot) with nbB[r][slot] = j; tg[c][6]: targets of a row of E
+  std::vector<std::vector<std::pair<int, int>>> rB; std::vector<int> tg; std::vector<double> ef, one; bool hask;   // rB[j]: (r, slot) with nbB[r][slot] = j; tg[c][6]: targets of a row of E
   void prep() {
+    if (!sB || !sn || !sd) { one.assign((size_t)L * std::max(KB, 4), 1.0); sB = sn = sd = one.data(); }
     ef.resize(1024); for (int q = 0; q < 1024; q++) ef[q] = exp(f0[q]);
     rB.resize(L); for (int j = 0; j < L; j++) for (int d = 0; d < KB; d++) rB[nbB[j * KB + d]].push_back({j, d});
     tg.resize((size_t)2 * L * ES); for (int c = 0; c < 2 * L; c++) { int i = c % L, o = c - i; tg[c * ES] = c; tg[c * ES + 1] = L - o + i; for (int d = 0; d < 4; d++) tg[c * ES + 2 + d] = o + nn[4 * i + d]; }
