@@ -13,7 +13,8 @@ if __name__ == "__main__":
     inst = OV.load_instance(f"{V}/instances/{iid}.json")
     spec = "jax:"+str(pathlib.Path(__file__).resolve().parent/"state.py")+":build"
     st = EX.load_state(spec, params, inst) if hasattr(EX, "load_state") else None
-    card = MOL.evaluate(inst, st.model, st.variables, seed=seed, min_samples=ns, n_chains=ch, state_id=params, chunk=64)
+    from qrec_verify import progress; progress.start(out+".progress")
+    card = MOL.evaluate(inst, st.model, st.variables, seed=seed, min_samples=ns, n_chains=ch, state_id=params, chunk=int(os.environ.get("CHUNK", "16")))
     card["seed"] = seed; card["verifier"] = OV.VERSION; card["isolation"] = st.info; st.close()
     pathlib.Path(out).write_text(SC.to_json(card))
     print(f"{iid} E/atom {card['energy_per_site']:.7f} +- {card['sigma_per_site']:.2g} status {card['status']} qualified {card['qualified']}")

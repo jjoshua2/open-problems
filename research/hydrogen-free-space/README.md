@@ -16,7 +16,9 @@ Research code and states for the basis-free (`basis: none`) hydrogen instances. 
 | `states/h30A_v1.npz` | from h10, 30 atoms at 2.4, 2.8, 3.2, 3.6 | 240 |
 | `states/h30B_v1.npz` | from h10, 14 atoms (150), 20 atoms (125), 30 atoms at 1.2 to 2.0 (about 250) | |
 
-`states/h30A_v2.npz` and `h30B_v2.npz` are the same two states with three constants subtracted inside log|psi| (psi times a constant). That lowers the floating-point noise in log|psi|, which otherwise can fail the verifier's finite-difference check of the kinetic energy.
+`states/h30A_v2.npz` and `h30B_v2.npz` are the same two states with three constants subtracted inside log|psi| (psi times a constant), which lowers floating-point noise.
+
+`states/cells/` holds one file per instance (`pack_cell.py`): the shared parameters plus every number that depends on the parameters and atoms alone. Entries use these. If those numbers are recomputed inside each compiled function, their last digits differ between two compilations, log|psi| shifts by about 2e-14 for all samples alike, and the verifier's finite-difference check of the kinetic energy (step 1e-4) sees a steady 2.5e-4 hartree. With the stored numbers it is -1.1e-5 +/- 2.0e-5.
 
 A jump from 10 to 30 atoms without retraining works at 2.8 bohr (-0.53834(29) per atom, 768 samples) and fails at 1.8 and 1.4. Growing the chain in steps fixes the short spacings.
 
@@ -47,3 +49,19 @@ The verifier moves all electrons at once with Gaussian steps, 50 moves between r
 | R-hat | 1.084 | 1.048 | 1.038 | 1.042 | 1.043 | 1.040 | 1.043 | 1.052 | 1.064 |
 
 At long bonds the spin pattern turns over slowly, because an up and a down electron have to squeeze past each other. Our own sampler (`swap.py`) adds exchanges of an up and a down electron; `test_swap.py` checks it against exactly known averages.
+
+## A rule from 2 and 4 atoms
+
+From 2.0 bohr up the chain is N spins. With E_S and E_T the singlet and triplet energies of H2 at the same bond length (full CI, aug-cc-pVTZ):
+
+    E_N = -N/2 + (N-1) V + J e(N) + (N-2) m,   V = (E_S + 3 E_T)/4 + 1,   J = E_T - E_S
+
+e(N) is the ground energy of the open spin-1/2 Heisenberg chain, and m is what H4 misses per triple of neighbours (`small.py`, full CI in cc-pVDZ against H2 in the same basis). Nothing comes from a chain longer than 4 atoms. Rule minus published LR-DMC, mHa per atom (`rule_all.py`):
+
+| R (bohr) | 1.0 | 1.2 | 1.4 | 1.6 | 1.8 | 2.0 | 2.4 | 2.8 | 3.2 | 3.6 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 10 atoms | -7.29 | -4.81 | -2.36 | -1.01 | -0.38 | -0.15 | -0.08 | -0.09 | -0.08 | -0.09 |
+| 30 atoms | -7.49 | -8.35 | -3.56 | -1.18 | -0.22 | +0.12 | +0.07 | -0.06 | -0.13 | -0.09 |
+| 50 atoms | -7.27 | -9.23 | -3.89 | -1.22 | -0.15 | +0.16 | +0.05 | -0.09 | -0.11 | -0.03 |
+
+Long-bond chains as Heisenberg spins are known physics; two web searches did not find this parameter-free rule, which is not proof that it is new.

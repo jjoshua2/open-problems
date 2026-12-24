@@ -51,9 +51,7 @@ def _msg(f, A, h):
 
 
 def _lin(p, x): return x@p["w"] + p["b"]
-def _rbf(l, r2):
-    b = jnp.exp(l)
-    return jnp.exp(1. - jnp.sqrt(r2[..., None]/(b*b) + 1.))
+def _rbf(ib2, r2): return jnp.exp(1. - jnp.sqrt(r2[..., None]*ib2 + 1.))
 
 
 def geometry(p, R):
@@ -61,7 +59,7 @@ def geometry(p, R):
     na = R.shape[0]
     d2 = jnp.sum((R[:, None]-R[None])**2, -1)
     off = 1.-jnp.eye(na)
-    f = _rbf(p["rl"]["nn"], d2)
+    f = _rbf(jnp.exp(-2*p["rl"]["nn"]), d2)
     c = jnp.tanh(_lin(p["env"], jnp.einsum("ijk,ij->ik", f, off)))
     dmin = jnp.sqrt(jnp.min(d2 + 1e6*jnp.eye(na)))
     h = -jnp.exp(-(jnp.sqrt(d2+1e-12)/dmin-1.)*3.)*off
@@ -72,7 +70,18 @@ def geometry(p, R):
     dg = jnp.einsum("kmd,id->kmi", p["lam"]["d"], c)
     L = L + jnp.einsum("kmi,ij->kmij", dg, jnp.eye(na))
     L = L.at[:, 0].add(P)
-    return dict(R=R, c=c, L=L)
+    return dict(R=R, c=c, L=L, **constants(p, c))
+
+
+def constants(p, c):
+    """What logpsi needs from the parameters alone. Kept apart so that a state file can hold it (pack_cell.py)."""
+    e = {k: jnp.exp(v) for k, v in p["cusp"].items()}; j = p["jas"]; ref = p.get("ref"); o = dict(
+        ien=jnp.exp(-2*p["rl"]["en"]), iee=jnp.exp(-2*p["rl"]["ee"]), cc=_lin(p["ec"], c), z=-jnp.exp(p["orb"]["z"]),
+        amc=jnp.einsum("kmsd,ad->kmsa", p["orb"]["v"], c), en=-e["en"], ien1=1/e["en"], s=-e["s"], is1=.25/e["s"], o=-e["o"], io1=.5/e["o"])
+    if ref is not None:
+        b = lambda v: jnp.broadcast_to(v, (c.shape[0], v.shape[0]))
+        o["ta"] = jnp.tanh(_lin(j["a1"], jnp.concatenate([b(ref["n"]), b(ref["m"]), c], -1)))
+    return o
 
 
 def logpsi(p, g, x):
@@ -87,11 +96,11 @@ def logpsi(p, g, x):
     up = (jnp.arange(ne) < nu).astype(x.dtype)
     same = up[:, None]*up[None]+(1-up)[:, None]*(1-up)[None]
     opp = 1.-same; same = same-eye
-    fen = _rbf(p["rl"]["en"], ren2); fee = _rbf(p["rl"]["ee"], ree2)
+    fen = _rbf(g["ien"], ren2); fee = _rbf(g["iee"], ree2)
     fs = fee*same[..., None]; fo = fee*opp[..., None]
     fae = jnp.swapaxes(fen, 0, 1)
     # electrons
-    cc = _lin(p["ec"], c)
+    cc = g["cc"]
     h = jnp.tanh(_lin(p["e0"], _msg(fen, p["en"], cc)))
     for q in p["lay"]:
         ms = _msg(fs, q["A_s"], _lin(q["B_s"], h))
@@ -101,7 +110,7 @@ def logpsi(p, g, x):
         ma = _msg(fen, q["Aat"], at)
         h = h + _lin(q["m2"], jnp.tanh(_lin(q["m1"], jnp.concatenate([h, ms, mo, ma], -1))))
     # Jastrow factor
-    j = p["jas"]; cu = p["cusp"]
+    j = p["jas"]
     # `ref` (optional, constants) only shifts log|psi| by a constant: most hidden units sit near a fixed value, and
     # adding hundreds of them up would cost two digits of the finite differences the verifier takes
     ref = p.get("ref")
@@ -109,23 +118,19 @@ def logpsi(p, g, x):
     J = jnp.sum((t if ref is None else t-ref["l"])@j["l2"])
     n1 = jnp.sum(fen[:nu], 0)@j["an"]; n2 = jnp.sum(fen[nu:], 0)@j["an"]
     t = jnp.tanh(_lin(j["a1"], jnp.concatenate([n1+n2, (n1-n2)**2, c], -1)))
-    if ref is not None:
-        b = jnp.broadcast_to
-        t = t-jnp.tanh(_lin(j["a1"], jnp.concatenate([b(ref["n"], n1.shape), b(ref["m"], n1.shape), c], -1)))
+    if ref is not None: t = t-g["ta"]
     J = J + jnp.sum(t@j["a2"])
     J = J + .5*jnp.sum(fs@j["ee_s"]) + .5*jnp.sum(fo@j["ee_o"])
     ren = jnp.sqrt(ren2)
     iu = np.triu_indices(ne, 1)
     ree = jnp.sqrt(ree2[iu]); s = same[iu]
-    a, bs, bo = jnp.exp(cu["en"]), jnp.exp(cu["s"]), jnp.exp(cu["o"])
-    J = J + jnp.sum(jnp.exp(-a*ren))/a - jnp.sum(s*.25*jnp.exp(-bs*ree)/bs + (1-s)*.5*jnp.exp(-bo*ree)/bo)
+    J = J + jnp.sum(jnp.exp(g["en"]*ren))*g["ien1"] - jnp.sum(s*jnp.exp(g["s"]*ree)*g["is1"] + (1-s)*jnp.exp(g["o"]*ree)*g["io1"])
     # pairing determinants
     o = p["orb"]
     d = jnp.sqrt(ren2 + .25)
-    e = jnp.exp(-jnp.exp(o["z"])[..., None, None]*d)                      # K M S i a
+    e = jnp.exp(g["z"][..., None, None]*d)                      # K M S i a
     amp = o["a"][..., None] + jnp.einsum("kmsd,id->kmsi", o["w"], h)      # K M S i
-    amc = jnp.einsum("kmsd,ad->kmsa", o["v"], c)
-    chi = jnp.sum(e*(amp[..., None]+amc[..., None, :]), 2)                # K M i a
+    chi = jnp.sum(e*(amp[..., None]+g["amc"][..., None, :]), 2)                # K M i a
     G = jnp.sum((chi[:, :, :nu]@L)@jnp.swapaxes(chi[:, :, nu:], -1, -2), 1)
     G = G*(1.+jnp.moveaxis(fee[:nu, nu:]@p["lam"]["p"].T, -1, 0))
     sg, ld = jnp.linalg.slogdet(G)
@@ -159,6 +164,9 @@ def build(inst):
     at = chain(n, R) if inst["model"] == "Hchain" else sheet(int(round(n**.5)), R)
 
     def apply(p, x):
-        g = geometry(p, jnp.asarray(at, x.dtype))
+        # `geo` (optional): everything that depends on the parameters and atoms alone, computed once for this instance by
+        # pack_cell.py. Computed inside each compiled function, its last digits differ between two compilations; that
+        # shifts every sample alike, and the verifier's finite differences pick it up.
+        g = p["geo"] if "geo" in p else geometry(p, jnp.asarray(at, x.dtype))
         return jax.vmap(lambda y: logpsi(p, g, y))(x)
     return apply
