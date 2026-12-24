@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**657 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**671 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -1897,3 +1897,27 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_144_P_72_4 | -486241/500000 | -4376169/31250 | HUB-PQG-L12-U4-MIN | ready; exact twelfth-root certificate |
+
+### Dec 24: all 14 spinless t–V cases and L12 half-filled U6
+
+[Spinless t–V proof and independent audit](https://github.com/jjoshua2/open-problems/tree/81ca5efb887b6bce1d29caba84643b577100e2c4/research/certified-spinless-tv-all-14): all 14 official rows absent before this addition, 11 deterministic ED calibrations and three 8×8 stochastic-comparator lower floors, with V4 CT-QMC comparator unverified explicitly. Hamiltonian physical t=1 nearest hopping + Vnn. Five exact Temple/monotone closed-shell certificates use verified finite free gaps and rational one-body projectors; nine weighted translated patches with exact integer Gram residual PSD in all 87 local sectors. Independent Python reconstruction of projector/gap/variance, CAR parity including seams, local PSD residual, total normalization and all pinned metadata blobs matched Node replay. Near V=.01 the four and six square cases are within .0000432/.0003001 total of listed ED. Weaker strong-coupling floors not near saturation. No accepted lower scores or global literature claim; +14 distinct.
+
+[L12 U6 proof](https://github.com/jjoshua2/open-problems/tree/cfe707684361f92707c2929407b42022123e2cd6/research/certified-hubbard-pqg-L12-U6-minimal): U4 warm same-geometry local dual transfer, 800 steps, exact twelfth-root proof. Safe −.725827/site, raw −9315955107114008270421852315043/12834962327310822690154119954432; +.227027 over −.952854, closes 76.83% of old gap to stochastic AFQMC −94.66/144. Root exact replay byte-identical and lossless packed witness re-quantization verified. No new distinct Hubbard instance.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tV/chain_32_P_16_1 | -9449/16800 | -9449/525 | TV-CAR-CLUSTER | ED calibration |
+| tV/chain_32_P_16_2 | -7801/16800 | -7801/525 | TV-CAR-CLUSTER | ED calibration |
+| tV/chain_32_P_16_4 | -667/2100 | -5336/525 | TV-CAR-CLUSTER | ED calibration |
+| tV/square_16_P_5_0.01 | -172513/230400 | -172513/14400 | TV-TEMPLE | ED calibration |
+| tV/square_16_P_5_0.1 | -17003/23040 | -17003/1440 | TV-TEMPLE | ED calibration |
+| tV/square_16_P_5_1 | -3687/5200 | -3687/325 | TV-TEMPLE | ED calibration |
+| tV/square_16_P_5_10 | -36773/57600 | -36773/3600 | TV-CAR-CLUSTER | ED calibration |
+| tV/square_36_P_13_0.01 | -125143/161280 | -125143/4480 | TV-TEMPLE | ED calibration |
+| tV/square_36_P_13_0.1 | -439/576 | -439/16 | TV-TEMPLE | ED calibration |
+| tV/square_36_P_13_1 | -10811/14400 | -10811/400 | TV-CAR-CLUSTER | ED calibration |
+| tV/square_36_P_13_10 | -4151/7200 | -4151/200 | TV-CAR-CLUSTER | ED calibration |
+| tV/square_64_P_32_1 | -360823507/576000000 | -360823507/9000000 | TV-CAR-CLUSTER | ready; stochastic comparator |
+| tV/square_64_P_32_2 | -277/600 | -2216/75 | TV-CAR-CLUSTER | ready; stochastic comparator |
+| tV/square_64_P_32_4 | -3881/14400 | -3881/225 | TV-CAR-CLUSTER | ready; unverified CT-QMC comparator |
+| Hubbard/square_144_P_72_6 | -725827/1000000 | -6532443/62500 | HUB-PQG-L12-U6-MIN | ready; exact twelfth-root certificate |
