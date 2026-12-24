@@ -11,14 +11,18 @@
 #include <algorithm>
 #include <cmath>
 #include <cstring>
+#include <new>
 #include <random>
 #include <vector>
 using std::vector;
+// 64-byte alignment, so that wide loads don't straddle cache lines
+template <class T> struct Aligned { using value_type = T; Aligned() = default; template <class U> Aligned(const Aligned<U> &) {} T *allocate(size_t n) { return static_cast<T *>(::operator new(n * sizeof(T), std::align_val_t(64))); } void deallocate(T *p, size_t) { ::operator delete(p, std::align_val_t(64)); } template <class U> bool operator==(const Aligned<U> &) const { return true; } template <class U> bool operator!=(const Aligned<U> &) const { return false; } };
+using avec = vector<double, Aligned<double>>;
 struct Lat { int N, n, nb; const int *bi, *bj; const double *J, *f; };
 struct Obs { double E, R; };
 struct Par { double t, m, q, p; double weight(const Obs &o) const { double z = o.R / q; return 1 / (1 + (p == 2 ? z * z : std::pow(z, p))); } double F(const Obs &o) const { double u = o.E - m, a = weight(o); return std::exp(-t * a * u) * (1 - t * (1 - a) * u); } };
 struct State {
-  const Lat &L; int N, n; vector<int> spin, slot, up, dn; vector<double> M, w, z; double lg; int sg;
+  const Lat &L; int N, n; vector<int> spin, slot, up, dn; avec M, w, z; double lg; int sg;
   State(const Lat &l) : L(l), N(l.N), n(l.n), spin(N), slot(N), up(n), dn(n), M(size_t(N) * N), w(2 * N), z(2 * N) {}
   void assign(const State &o) { spin = o.spin; slot = o.slot; up = o.up; dn = o.dn; lg = o.lg; sg = o.sg; std::memcpy(M.data(), o.M.data(), M.size() * sizeof(double)); }
   double *blk(int q) { return &M[size_t(2 * slot[q]) * N]; } const double *blk(int q) const { return &M[size_t(2 * slot[q]) * N]; }
