@@ -15,10 +15,10 @@ def load(name):
     return s, json.loads(str(s['instance'])), {k[2:]: np.asarray(v, float) for k, v in s.items() if k.startswith('p_')}
 
 
-HELD = ('H', 'V', 'W', 'E', 'B', 'C', 'A', 'L')
+HELD = ('H', 'V', 'W', 'E', 'B', 'C', 'A', 'L', 'cq', 'u')
 
 
-def common(kind, sc, keep=('V0',)):  # rms change of log|psi| by each number, for numbers of the terms with two sums that of the larger ones in its group, and which are held
+def common(kind, sc, keep=('V0', 'u0')):  # rms change of log|psi| by each number, for the groups in HELD that of the larger ones in the group, and which are held
     out, held = np.array(sc), np.zeros(len(sc))
     for k in set(kind):
         if k.rstrip('0123456789') in HELD:
@@ -34,6 +34,7 @@ if __name__ == '__main__':
     ap.add_argument('--iters', type=int, default=60)
     ap.add_argument('--nw', type=int, default=2048)
     ap.add_argument('--moves', type=int, default=10, help='moves between two uses of a walker')
+    ap.add_argument('--plain', type=int, default=8, help='plain moves after them')
     ap.add_argument('--burn', type=int, default=100)
     ap.add_argument('--share', type=float, default=0.3)
     ap.add_argument('--clip', type=float, default=0.3, help='largest rms change of log|psi| per step')
@@ -58,8 +59,8 @@ if __name__ == '__main__':
 
     def move(m):
         global x, tau
-        x, _, _ = E.sample(p, x, tau / 8, 1, rng.integers(2**62), drift=0)  # moves along the drift never leave a place right next to a zero of psi, plain ones do
         x, l, ac = E.sample(p, x, tau, m, rng.integers(2**62))
+        x, _, _ = E.sample(p, x, tau / 8, a.plain, rng.integers(2**62), drift=0)  # moves along the drift stay next to a zero of psi (3% of the walkers in the end), 10 to 20 plain ones free nearly all
         tau *= np.exp(1.5 * (ac - 0.6))
         return ac
 
@@ -69,6 +70,7 @@ if __name__ == '__main__':
     S, D, F, W = np.zeros((P, P)), np.zeros((P, P)), np.zeros(P), 0.0
     kind = np.array([k for k, w in E.where.items() for _ in range(w.start, w.stop)])[free]
     power = np.array([0.0 if k in ('c', 'cs', 'cq') or k.rstrip('0123456789') in ('u', 'H', 'V', 'W', 'J', 'N', 'O') else 0.5 for k in kind])  # derivatives by moves grow like sqrt(rs)
+    center = np.where(kind == 'u0', E.flat(p)[free], 0.0)
     if a.stat:
         z = np.load(a.stat)
         same = {k for k in set(kind) if (z['kind'] == k).sum() == (kind == k).sum()}
@@ -110,9 +112,9 @@ if __name__ == '__main__':
         sc = np.sqrt(np.diag(S) / W) + 1e-12
         M = D / W / sc / sc[:, None]
         mid, (big_sc, held) = np.median(np.diag(M)), common(kind, sc)
-        pull = a.hold * mid * held * (big_sc / sc) ** 2
+        pull = a.hold * mid * np.maximum(held, kind == 'u0') * (big_sc / sc) ** 2  # the first pair function is held where it started
         M[np.diag_indices(P)] += a.ridge * mid + pull
-        f = F / W / sc - pull * sc * E.flat(p)[free]
+        f = F / W / sc - pull * sc * (E.flat(p)[free] - center)
         V, few, many = np.concatenate(seen) / sc, np.zeros((0, P)), np.zeros(0)
         kap = np.median(np.diag(M)) / N
         for _ in range(12):  # log|psi| of no walker may change by more than `most`: numbers that only a few walkers feel (pairs very close together) would else run away
