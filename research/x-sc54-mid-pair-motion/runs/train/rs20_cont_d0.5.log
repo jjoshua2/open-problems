@@ -2,3 +2,4 @@
   0 E -0.0319145 +- 0.0000106 var/N 0.00001 acc 0.46 step 0.051 neg 0.0032 spread 2.542 | step2 0.4137 x0.17 model 1.00 gain 0.000023 low 3 used 173  602.9s
   1 E -0.0319282 +- 0.0000115 var/N 0.00001 acc 0.47 step 0.050 neg 0.0025 spread 1.058 | step2 0.2207 x0.17 model 0.75 gain 0.000009 low 2 used 176  509.9s
   2 E -0.0319452 +- 0.0000093 var/N 0.00000 acc 0.45 step 0.052 neg 0.0030 spread 3.610 | step2 0.3170 x0.19 model 1.00 gain 0.000009 low 1 used 194  556.7s
+  3 E -0.0319440 +- 0.0000047 var/N 0.00000 acc 0.45 step 0.052 neg 0.0010 spread 1.467 | step2 0.0000 x1.00 model 0.00 gain 0.000000 low 0 used 0  1324.1s final

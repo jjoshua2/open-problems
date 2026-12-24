@@ -92,3 +92,20 @@ rs 5 damp 1.0, 6,000 samples, 2 steps. Trainer energies so far:
 - rs 5: step 2 state -79032(25) on 6,000 samples; step scale 0.76, forecast gain 20. Listed -79090.
 Still running at 14:13.
 Update 14:17: continuation trainer energies. rs 10: -54384(15), -54387(20), -54378(11) (listed -54448), flat. rs 20: -31914.5(10.6), -31928(11.5), -31945(9) (listed -32052.4), still falling slowly. rs 5: step 2 state -79032(25) on 6,000 samples. Not yet evaluated independently; no crowded-start checks of the continuation states yet.
+
+## Checkpoint 2026-12-24 15:01 EST
+Continuation training from step 2 (started 13:48). Trainer energies, uHa/e; `step<k>` is the state saved after continuation update k.
+
+| line | state evaluated | rs 5 (damp 1.0, 6,000) | rs 10 (damp 0.5) | rs 20 (damp 0.5) |
+|---|---|---:|---:|---:|
+| 0 | previous step 2 | -79032(25) | -54384(15) | -31914.5(10.6) |
+| 1 | continuation step 0 | -79087.5(22.6) | -54387(20) | -31928(11.5) |
+| 2 | continuation step 1 | final pending | -54378(11) | -31945(9) |
+| 3 final | continuation step 2 | - | -54389(10) | -31944.0(4.7) |
+| | listed | -79090 | -54448 | -32052.4 |
+
+rs 10 is flat near -54385, about 60 above listed. rs 20 fell to about -31944 and flattened there, about 108 above listed.
+rs 5: the less-damped step lowered the trainer energy to -79087.5(22.6), within error of listed -79090; the final evaluation of continuation step 1 was still running.
+Crowded starts (0.3, 0.15 L, 8 chains) of rs 5 continuation step 0 are clean (`runs/crowd_cont0_rs5.log`).
+Independent 20,000-sample evaluation of rs 5 continuation step 0 (seed 61) started 14:54. `eval/queue_cont.sh` then runs, at most 2 engine processes at a time:
+crowded checks and 20,000-sample evaluations of rs 20 and rs 10 continuation step 2, rs 5 continuation step 1, and a second seed (62) for rs 5 continuation step 0.
