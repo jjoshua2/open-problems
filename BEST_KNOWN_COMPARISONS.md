@@ -103,3 +103,7 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 ### Dec 24: polarized compact charge-mixture transfer
 
 [Archive c7106da](https://github.com/jjoshua2/open-problems/tree/c7106da24055df633192327378553a1b497ca441/research/certified-heg3d-ball-mixture-polarized), 13/17 fully polarized existing floors tightened and independently replayed; four misses retained. With the 52 of 55 equal-spin wins, 65/72 cubic SC/Gamma entries have a stronger original compact-smearing certificate. Followup evaluates the original misses and alternate orbital stretch separately, with no silent replacement of archived proofs.
+
+### Dec 24: completion of the equal-spin gas transfer
+
+[Archive b56d64e](https://github.com/jjoshua2/open-problems/tree/b56d64e6665fcbe815dcfaebf1830fdb41af9e76/research/certified-heg3d-ball-mixture-misses) reproduces strict original improvements to all three prior equal-spin misses; now 55/55 equal-spin SC/Gamma rows stronger, all exact outward floors replayed. Norm scaling was tightened to roughly 4 ppm slack with an independently checked exact strict inequality. 68/72 including the 13 polarized improvements, additional polarized stretch screen separate.

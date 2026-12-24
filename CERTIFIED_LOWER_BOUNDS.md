@@ -1309,3 +1309,13 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_27_P_27_0_10 | -33571/500000 | -906417/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
 | HEG3D/sc_27_P_27_0_30 | -13523/500000 | -365121/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
 | HEG3D/sc_27_P_27_0_50 | -16973/1000000 | -458271/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+
+## HEG3D-BALLMIX-RESCUE — all three original equal-spin misses recovered
+
+[Exact proof, tighter strict CAR mode norms, initial negative controls and independent replay](https://github.com/jjoshua2/open-problems/tree/b56d64e6665fcbe815dcfaebf1830fdb41af9e76/research/certified-heg3d-ball-mixture-misses), archive `b56d64e6665fcbe815dcfaebf1830fdb41af9e76`. Three separate rational witness refinements recover N14 rs=3, N54 rs=3 and N246 rs=1. Norms are still strictly below 1 with exact Fraction audit; all three exact outward floors independently reproduced and source geometry verified. Gains 177, 233, 398 microHa/e respectively. Now **55/55 equal-spin SC/Gamma** existing QMBL gas rows tightened relative to prior registry; combined with 13/17 polarized baseline, 68/72. Original positive compact charge mixture and finite Ewald transfer; underlying detochenko #350635 multimode theorem credited. No new distinct finite rows or official accepted lower-bound category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_3 | -59583/500000 | -417081/250000 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
+| HEG3D/sc_54_P_27_27_3 | -31267/250000 | -844209/125000 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
+| HEG3D/sc_246_P_123_123_1 | 31797/62500 | 3911031/31250 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
