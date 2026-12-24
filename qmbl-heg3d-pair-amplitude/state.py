@@ -38,16 +38,18 @@ def half(lattice, qmax):
     return np.array(w, float), np.array([u.index((key(a)[0], tuple(key(a)[1]))) for a in w])
 
 
-def lifts(lattice, n, dmax=6):
+def lifts(lattice, n, dmax=8):
     """two unlike electrons lifted from k, l to K, L (K in the positive half, the other half gives the complex conjugate) by D = K^2 + L^2 - k^2 - l^2 <= dmax,
     in units of (2 pi)^2 / volume^(2/3); returns occupied and empty vectors, the lifts (k, l, K, L, class) and the classes, sorted by D"""
-    sq = lambda a: sum(b * b for b in a); w, cn = waves(lattice, 60); w.sort(key=lambda a: (sq(a), a)); dmax = dmax * cn**(2 / 3) * (1 + 1e-9)
-    occ = w[:n]; emp = {a: i for i, a in enumerate(w[n:]) if sq(a) < dmax + sq(occ[-1])}; out = []
-    for (i, k), (j, l), (a, K) in itertools.product(enumerate(occ), enumerate(occ), emp.items()):
-        K, a = a, K; Q = tuple(x + y - z for x, y, z in zip(k, l, K))
-        if K < (0, 0, 0) or Q not in emp or sq(K) + sq(Q) - sq(k) - sq(l) > dmax: continue
-        one, two = sorted([(sq(k), sq(K)), (sq(l), sq(Q))]); c = (one[0], two[0], one[1], two[1], sq(tuple(x - y for x, y in zip(K, k))), sq(tuple(x - y for x, y in zip(Q, k)))); out.append((i, j, a, emp[Q], c))
-    cls = sorted({c for *_, c in out}, key=lambda c: (c[2] + c[3] - c[0] - c[1], c)); return np.array(occ, float), np.array(list(emp), float), np.array([(*o, cls.index(c)) for *o, c in out]), cls
+    sq = lambda a: (a * a).sum(-1); w, cn = waves(lattice, 60); w = np.array(sorted(w, key=lambda a: (sum(b * b for b in a), a))); dmax = dmax * cn**(2 / 3) * (1 + 1e-9)
+    occ, emp = w[:n], w[n:]; emp = emp[sq(emp) < dmax + sq(occ[-1])]; e = np.arange(len(emp)); up = e[emp[e, (emp != 0).argmax(1)] > 0]
+    m = 2 * np.abs(w).max() + 2; at = -np.ones((2 * m + 1,) * 3, int); at[tuple(emp.T + m)] = e; out = []
+    for i, k in enumerate(occ):
+        Q = k + occ[:, None] - emp[up]; to = at[tuple(np.moveaxis(Q, -1, 0) + m)]; j, a = np.where((to >= 0) & (sq(emp[up]) + sq(Q) - sq(k) - sq(occ)[:, None] <= dmax)); K, Q = emp[up[a]], Q[j, a]
+        x, y = np.stack([0 * j + sq(k), sq(K)], 1), np.stack([sq(occ[j]), sq(Q)], 1); swap = ((x[:, 0] > y[:, 0]) | ((x[:, 0] == y[:, 0]) & (x[:, 1] > y[:, 1])))[:, None]; x, y = np.where(swap, y, x), np.where(swap, x, y)
+        out.append(np.stack([0 * j + i, j, up[a], to[j, a], x[:, 0], y[:, 0], x[:, 1], y[:, 1], sq(K - k), sq(Q - k)], 1))
+    out = np.concatenate(out); cls, at = np.unique(out[:, 4:], axis=0, return_inverse=True); order = np.argsort(cls[:, 2] + cls[:, 3] - cls[:, 0] - cls[:, 1], kind="stable")
+    return occ * 1., emp * 1., np.concatenate([out[:, :4], np.argsort(order)[at.ravel()][:, None]], 1), [tuple(map(int, c)) for c in cls[order]]
 
 
 def keep(*f):
