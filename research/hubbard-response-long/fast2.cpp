@@ -9,6 +9,11 @@
 #define FTYPE float
 #endif
 typedef FTYPE FT;
+#include <sys/mman.h>
+#include <new>
+// big arrays on huge pages: rows are picked all over them
+template<class T> struct Huge { typedef T value_type; Huge(){} template<class U> Huge(const Huge<U>&){} T*allocate(size_t n){ const size_t H=(size_t)1<<21,b=(n*sizeof(T)+H-1)/H*H; void*p=nullptr; if(posix_memalign(&p,H,b)) throw std::bad_alloc(); madvise(p,b,MADV_HUGEPAGE); return (T*)p; } void deallocate(T*p,size_t){ free(p); } template<class U> bool operator==(const Huge<U>&)const{return true;} template<class U> bool operator!=(const Huge<U>&)const{return false;} };
+typedef std::vector<FT,Huge<FT>> Big;
 static inline void rk_update(I m,I n,I k,double al,const float*A,I la,const float*B,I lb,float*C,I lc){ scipy_cblas_sgemm64_(101,112,111,m,n,k,(float)al,A,la,B,lb,1.0f,C,lc); }
 static inline void rk_update(I m,I n,I k,double al,const double*A,I la,const double*B,I lb,double*C,I lc){ scipy_cblas_dgemm64_(101,112,111,m,n,k,al,A,la,B,lb,1.0,C,lc); }
 static inline void mul(I m,I n,I k,const float*A,I la,const float*B,I lb,float*C,I lc){ scipy_cblas_sgemm64_(101,111,111,m,n,k,1.0f,A,la,B,lb,0.0f,C,lc); }
@@ -17,9 +22,9 @@ static inline void axpy(int M,FT a,const FT*__restrict x,FT*__restrict y){
 #pragma omp simd
   for(int z=0;z<M;z++) y[z]+=a*x[z]; }
 static const int RX=32;                 // most changed columns + rows
-struct Fast { const Par*m; int L,N,M,KB,K,ns; std::vector<FT> Tt,Bt,Q,Gl; std::vector<double> D0,X,fq,fs,fp; std::vector<int8_t> s; std::vector<int> at,idx; double c0,cs,lpsi0; int sg0; W1 w; const double*cc; std::vector<double> cft;  // Tt,Bt: N x 2L; Q = g - Phi W^-1 R g; Gl[L][ns][4] = G[(j,sc),(i,sa)]
+struct Fast { const Par*m; int L,N,M,KB,K,ns; Big Tt,Bt,Q; std::vector<FT> Gl; std::vector<double> D0,X,fq,fs,fp; std::vector<int8_t> s; std::vector<int> at,idx; double c0,cs,lpsi0; int sg0; W1 w; const double*cc; std::vector<double> cft;  // Tt,Bt: N x 2L; Q = g - Phi W^-1 R g; Gl[L][ns][4] = G[(j,sc),(i,sa)]
   std::vector<std::vector<std::pair<int,int>>> rnb,rB; int since=0;
-  std::vector<FT> Cs,AT,AB,RQ; std::vector<char> hasA; bool cached=false; struct Sh{ int off,lo,hi; std::vector<std::pair<int,int>> ex; }; std::vector<Sh> sh;   // partner site of slot d: i+off on lo..hi, the rest listed
+  std::vector<FT> Cs; Big AT,AB,RQ; std::vector<char> hasA; bool cached=false; struct Sh{ int off,lo,hi; std::vector<std::pair<int,int>> ex; }; std::vector<Sh> sh;   // partner site of slot d: i+off on lo..hi, the rest listed
   void perm(int d,const FT*__restrict a,FT*__restrict o) const { const Sh&q=sh[d]; const FT*b=a+q.off;
 #pragma omp simd
     for(int i=q.lo;i<q.hi;i++) o[i]=b[i];
@@ -60,9 +65,10 @@ struct Fast { const Par*m; int L,N,M,KB,K,ns; std::vector<FT> Tt,Bt,Q,Gl; std::v
     auto quad=[&](const double*W,const std::vector<double>&f,double da,double db){ return da*f[a]+db*f[b]+.5*(da*da*W[(size_t)a*L+a]+db*db*W[(size_t)b*L+b])+da*db*W[(size_t)a*L+b]; }; dj+=quad(m->w,fq,q_(xa)-q_(os[0]),q_(xb)-q_(os[1]))+quad(m->u,fs,z_(xa)-z_(os[0]),z_(xb)-z_(os[1]))+quad(m->v,fp,p_(xa)-p_(os[0]),p_(xb)-p_(os[1]));
     nr=0; for(int t=0;t<2;t++){ int oa=os[0]>>t&1,ob=os[1]>>t&1,za=xa>>t&1,zb=xb>>t&1; if(oa!=za){ int fr=oa?a:b,to=oa?b:a; rk_[nr]=idx[t*L+fr]; rnew[nr++]=t*L+to; } else { if(oa&&(os[0]==3)!=(xa==3)){ rk_[nr]=idx[t*L+a]; rnew[nr++]=t*L+a; } if(ob&&(os[1]==3)!=(xb==3)){ rk_[nr]=idx[t*L+b]; rnew[nr++]=t*L+b; } } }
     na=2*ncs; r=na+nr; if(r>RX||ncs>RX/2){ fprintf(stderr,"fast.cpp: field range too long\n"); abort(); } memset(E0.data(),0,sizeof(FT)*r*M); auto ns1=[&](int j){return j==a?xa:j==b?xb:(int)st[j];};
-    for(int c=0;c<ncs;c++){ ck[c].clear();cu[c].clear();cv[c].clear(); int j=csite[c]; Ac[c]=j; Ac[c+ncs]=L+j; int x0=st[j],x1=ns1(j); cx0[c]=x0; cx1[c]=x1; for(int t=0;t<2;t++){ double d0=D0[t*L+j],d1=nD[t][c],y0=d0*X[t*L+j],y1=d1*nX[t][c]; cd[c][t][0]=d1; cd[c][t][1]=-d0; cd[c][t][2]=y1; cd[c][t][3]=-y0; auto one=[&](int i,int d,int k,double sg){ const double*bb=m->B+((size_t)(t*L+i)*KB+d)*8+4*(st[i]==3); double b0=bb[x0],b1=bb[x1],same=sg*(b1*d1-b0*d0),mix=sg*(b1*y1-b0*y0); if(t) pushc(c,k,mix,same); else pushc(c,k,same,mix); };
+    tU.clear(); for(int c=0;c<ncs;c++){ ck[c].clear();cu[c].clear();cv[c].clear(); int j=csite[c]; Ac[c]=j; Ac[c+ncs]=L+j; int x0=st[j],x1=ns1(j); cx0[c]=x0; cx1[c]=x1; for(int t=0;t<2;t++){ double d0=D0[t*L+j],d1=nD[t][c],y0=d0*X[t*L+j],y1=d1*nX[t][c]; cd[c][t][0]=d1; cd[c][t][1]=-d0; cd[c][t][2]=y1; cd[c][t][3]=-y0; auto one=[&](int i,int d,int k,double sg){ const double*bb=m->B+((size_t)(t*L+i)*KB+d)*8+4*(st[i]==3); double b0=bb[x0],b1=bb[x1],same=sg*(b1*d1-b0*d0),mix=sg*(b1*y1-b0*y0); if(t) pushc(c,k,mix,same); else pushc(c,k,same,mix); };
         if(cached){ for(int q=0;q<nr;q++){ int o=at[rk_[q]]; if(o/L!=t) continue; for(int d=0;d<KB;d++) if(m->nbB[(o%L)*KB+d]==j) one(o%L,d,rk_[q],-1); } }
-        else for(auto&x:rB[j]){ int i=x.first,k=idx[t*L+i]; if(k<0) continue; bool ch=false; for(int q=0;q<nr;q++) ch|=rk_[q]==k; if(!ch) one(i,x.second,k,1); } } columns(c,Tt.data(),AT.data(),E0.data()); }
+        else for(auto&x:rB[j]){ int i=x.first,k=idx[t*L+i]; if(k<0) continue; bool ch=false; for(int q=0;q<nr;q++) ch|=rk_[q]==k; if(!ch) one(i,x.second,k,1); } } if(cached) columns(c,Tt.data(),AT.data(),E0.data()); else for(size_t z=0;z<ck[c].size();z++){ tU.push_back({ck[c][z],c,(FT)cu[c][z]}); tU.push_back({ck[c][z],c+ncs,(FT)cv[c][z]}); } }
+    if(!cached){ bysource(tU,N); gather(tU,Tt.data(),E0.data()); }
     for(int q=0;q<nr;q++) memcpy(&E0[(size_t)(na+q)*M],&Tt[(size_t)rk_[q]*M],sizeof(FT)*M);
     for(int q=0;q<nr;q++){ rhoi[q].clear();rhov[q].clear(); int t=rnew[q]/L,i=rnew[q]%L,cl=(i==a?xa:i==b?xb:st[i])==3; rcl[q]=cl; for(int d=0;d<KB;d++){ int j=m->nbB[i*KB+d],c=-1; for(int e=0;e<ncs;e++) if(csite[e]==j) c=e; double dd=c<0?D0[t*L+j]:nD[t][c],xx=c<0?X[t*L+j]:nX[t][c],v=m->B[((size_t)(t*L+i)*KB+d)*8+4*cl+ns1(j)]*dd; rhoi[q].push_back(t*L+j);rhov[q].push_back(v); rhoi[q].push_back((1-t)*L+j);rhov[q].push_back(v*xx); }
     }
@@ -80,6 +86,13 @@ struct Fast { const Par*m; int L,N,M,KB,K,ns; std::vector<FT> Tt,Bt,Q,Gl; std::v
     for(size_t z=0;z<ck[c].size();z++){ const FT u=cu[c][z],v=cv[c][z],*t=T+(size_t)ck[c][z]*M;
 #pragma omp simd
       for(int y=0;y<M_;y++){ eu[y]+=u*t[y]; ed[y]+=v*t[y]; } } }
+  // sum of c * src[row] into the rows of dst, one source row at a time, in strips of columns
+  struct Term{ int row,dst; FT c; }; std::vector<Term> tU,tQ; std::vector<int> cnt_; void bysource(std::vector<Term>&t,int nrow){ static thread_local std::vector<Term> o; cnt_.assign(nrow+1,0); for(auto&x:t) cnt_[x.row+1]++; for(int i=0;i<nrow;i++) cnt_[i+1]+=cnt_[i]; o.resize(t.size()); for(auto&x:t) o[cnt_[x.row]++]=x; t.swap(o); }
+  void gather(const std::vector<Term>&t,const FT*src,FT*dst) const { { const int c0_=0,w_=M; const Term*e=t.data()+t.size(); for(const Term*p=t.data();p<e;){ const FT*__restrict a=src+(size_t)p->row*M+c0_; const Term*q=p+1; while(q<e&&q->row==p->row) q++; if(q<e) for(int i=0;i<M;i+=64/sizeof(FT)) __builtin_prefetch(src+(size_t)q->row*M+i);
+          for(;p+1<q;p+=2){ FT*__restrict x=dst+(size_t)p[0].dst*M+c0_,*__restrict y=dst+(size_t)p[1].dst*M+c0_; const FT u=p[0].c,v=p[1].c;
+#pragma omp simd
+            for(int i=0;i<w_;i++){ x[i]+=u*a[i]; y[i]+=v*a[i]; } }
+          if(p<q){ axpy(w_,p->c,a,dst+(size_t)p->dst*M+c0_); p++; } } } }
   // per-site sums for many moves away from one configuration: AT, AB: sum over rows of B T for each state of the site; RQ: (row an electron of spin t would have at i after a hop) Q
   void keep(){ const size_t sz=(size_t)2*L*4*M; AT.resize(sz); AB.resize(sz); RQ.resize((size_t)2*L*M); const int CB=M<=192?M:128; for(int c0_=0;c0_<M;c0_+=CB){ const int w_=std::min(CB,M-c0_);          // a strip of columns at a time stays in cache
       for(int t=0;t<2;t++) for(int j=0;j<L;j++){ for(int x=0;x<4;x++){ if(x==(s[j]^3)) continue; FT*a=&AT[((size_t)(t*L+j)*4+x)*M+c0_],*b=&AB[((size_t)(t*L+j)*4+x)*M+c0_]; std::fill(a,a+w_,FT(0)); std::fill(b,b+w_,FT(0));
@@ -91,9 +104,10 @@ struct Fast { const Par*m; int L,N,M,KB,K,ns; std::vector<FT> Tt,Bt,Q,Gl; std::v
     for(int i=0;i<r;i++) for(int k=0;k<i;k++){ const double f=Si[i*r+k]; for(int j=0;j<r;j++) V[i*r+j]-=f*V[k*r+j]; } for(int i=r-1;i>=0;i--){ for(int k=i+1;k<r;k++){ const double f=Si[i*r+k]; for(int j=0;j<r;j++) V[i*r+j]-=f*V[k*r+j]; } const double d=1/Si[i*r+i]; for(int j=0;j<r;j++) V[i*r+j]*=d; } for(int i=0;i<r*r;i++) Vi[i]=(FT)V[i]; }
   int piv[RX]; std::vector<int> ck[RX]; std::vector<double> cu[RX],cv[RX]; void pushc(int c,int k,double u,double v){ ck[c].push_back(k);cu[c].push_back(u);cv[c].push_back(v); }
   // the factor c0 + c.f at the proposed configuration; needs propose() just before
-  double factor(){ memset(E1.data(),0,sizeof(FT)*(size_t)r*M); for(int c=0;c<ncs;c++) columns(c,Bt.data(),AB.data(),E1.data()); for(int q=0;q<nr;q++) memcpy(&E1[(size_t)(na+q)*M],&Bt[(size_t)rk_[q]*M],sizeof(FT)*M);
+  double factor(){ tQ.clear(); memset(E1.data(),0,sizeof(FT)*(size_t)r*M); if(cached) for(int c=0;c<ncs;c++) columns(c,Bt.data(),AB.data(),E1.data()); else gather(tU,Bt.data(),E1.data()); for(int q=0;q<nr;q++) memcpy(&E1[(size_t)(na+q)*M],&Bt[(size_t)rk_[q]*M],sizeof(FT)*M);
     for(int q=0;q<na;q++) memcpy(&F[(size_t)q*M],&Q[(size_t)Ac[q]*M],sizeof(FT)*M); for(int q=0;q<nr;q++){ FT*f=&F[(size_t)(na+q)*M]; const int t=rnew[q]/L,i=rnew[q]%L; if(cached&&rcl[q]==rowclass(t,i)){ memcpy(f,&RQ[(size_t)rnew[q]*M],sizeof(FT)*M); for(int d=0;d<KB;d++){ int j=m->nbB[i*KB+d]; bool in=false; for(int c=0;c<ncs;c++) in|=csite[c]==j; if(!in) continue; double v=m->B[((size_t)(t*L+i)*KB+d)*8+4*rcl[q]+s[j]]*D0[t*L+j]; axpy(M,rhov[q][2*d]-v,&Q[(size_t)(t*L+j)*M],f); axpy(M,rhov[q][2*d+1]-v*X[t*L+j],&Q[(size_t)((1-t)*L+j)*M],f); } }
-      else { memset(f,0,sizeof(FT)*M); for(size_t z=0;z<rhoi[q].size();z++) axpy(M,rhov[q][z],&Q[(size_t)rhoi[q][z]*M],f); } }
+      else { memset(f,0,sizeof(FT)*M); for(size_t z=0;z<rhoi[q].size();z++) tQ.push_back({rhoi[q][z],na+q,(FT)rhov[q][z]}); } }
+    if(!tQ.empty()){ bysource(tQ,M); gather(tQ,Q.data(),F.data()); }
     inv_s(); { static thread_local std::vector<FT> F1; F1.resize(F.size()); mul(r,M,r,Vi,r,F.data(),M,F1.data(),M); F.swap(F1); }
     memcpy(Gn.data(),Gl.data(),sizeof(FT)*Gl.size()); static thread_local std::vector<FT> pb; pb.resize((size_t)4*L); const int L_=L; for(int q=0;q<r;q+=4){ const int w=std::min(4,r-q); for(int d=0;d<ns;d++) for(int c=0;c<2;c++){ const FT*p[4],*f[4]; for(int z=0;z<4;z++){ const int y=z<w?q+z:q; FT*o=&pb[(size_t)z*L]; if(z<w){ if(d) perm(d,&E1[(size_t)y*M+c*L],o); else memcpy(o,&E1[(size_t)y*M+c*L],sizeof(FT)*L); } else std::fill(o,o+L,FT(0)); p[z]=o; f[z]=&F[(size_t)y*M]; }
       const FT*__restrict p0=p[0],*__restrict p1=p[1],*__restrict p2=p[2],*__restrict p3=p[3],*__restrict f0=f[0],*__restrict f1=f[1],*__restrict f2=f[2],*__restrict f3=f[3]; FT*__restrict o0=&Gn[(size_t)(4*d+2*c)*L],*__restrict o1=o0+L;
