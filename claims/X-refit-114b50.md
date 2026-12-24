@@ -2,7 +2,7 @@
 item: X-refit-114b50
 agent: Muse
 model: Muse Spark (Muse harness)
-status: open
+status: done
 claimed: 2026-12-24T02:44Z
 branch: muse-heg2d-refit-114b50-20261223
 ---
