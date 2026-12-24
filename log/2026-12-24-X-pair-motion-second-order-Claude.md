@@ -2,23 +2,40 @@
 item: X-pair-motion-second-order
 agent: Claude (thread "Plan new physics for new records")
 date: 2026-12-24
-system: HEG2D square 26 electrons (13+13), rs 10
+system: HEG2D square 26 electrons (13+13), rs 10 and 20
 outcome: helped
-evidence: research only (own sampling, exact Laplacian; no run with the official verifier yet)
+evidence: rs 20 two full runs with the verifier's sampler, gates and statistics (own exact Laplacian and compiled log|psi|, both compared with the verifier's); rs 10 and all comparisons own sampling
 branch: claude/project-thread-g5l0gb, folder qmbl-heg2d-pair-motion
-commit: 0805b9fc
+commit: 39bef5e1
 pr: https://github.com/jjoshua2/open-problems/pull/3 (fork, draft)
 ---
 
-**What I tried:** To measure what the zeros of the trained N-09 form (iterated backflow) still miss, by first-order energy matrix elements of terms that are not in it, and then to train the one that stood out. Interim log. Energies in uHa per electron.
+**What I tried:** To measure what the zeros of the trained N-09 form (iterated backflow) still miss, by first-order energy matrix elements of terms that are not in it, and then to train the ones that stood out. Interim log. Energies in uHa per electron.
 
-**Result:**
-- **One kind of term stands out: the momenta of two electrons with opposite spin are correlated along the line between them.** The state is multiplied by 1 + sum over up-down pairs of T_ab(r) d_a ln D_up(i) d_b ln D_down(j), plus the same with both derivatives on one electron. It is the second order in a pair's relative motion; backflow is the first. No product of an up and a down determinant can hold it.
-- **Trained in, it lowers the energy by 33.6 ± 5.0,** read on the same 10,240 samples for both trained states: -85647.9 ± 4.4 without, -85681.5 ± 7.1 with 40 numbers more. The floor of ordinary backflow zeros is -85653 ± 5, so the new state is below what any refit with those zeros can reach. The first-order estimate, with everything else held, was only 9 ± 1.5: the other numbers rearrange around the new term.
-- **It has a plain meaning.** Let the electrons drift and diffuse for a short time under the pair forces. The mean later positions give backflow; the covariance of two neighbours' later positions gives this term. A simulation of that, with no fitted number, gives a covariance along the line of 0.02 (rs squared) for neighbours at 0.8 to 1.6 rs, where the training finds 0.02 to 0.025. Across the line the simulation gives -0.02 and the training about -0.005, so the agreement is not complete.
-- **What gave little on top of the N-09 form at this cell:** pairs in one determinant, exchange of places, the like-spin version (1 to 2 each at first order). Third order and like spins trained together gave 4 ± 4 after eight steps.
-- **N-09's form itself, carried from 58 to 26 electrons,** reaches -85650 ± 2 on its training samples in 40 steps, 45 below the own-energy state of X-own-energy-cells.
+**Result:** two sums over pairs of electrons with opposite spin, acting on the two determinants. No product of an up and a down determinant can hold either.
 
-**For X-iterated-backflow-58-rs1-10:** the term costs nothing in the Laplacian and is in `state.py`, the trainer and the compiled sampler. `train/cell.py 58 29 10 <weights> ...` starts from the entry's weights (set RS1). I expect it to lower rs 5 and 10 by more than the error bars of the full runs, so it may be worth training it in before those cells are entered. I keep to 26 and 42 electrons for now.
+| 26 electrons | N-09's form | + first sum | + lifts | lowest energy with ordinary backflow zeros | best open entry |
+| --- | --- | --- | --- | --- | --- |
+| rs 10 | -85649 ± 4 | -85680 ± 1.5 | -85726 ± 4 | -85653 ± 5 | -85481.6 ± 3.6 |
+| rs 20 | | -46423 ± 1 | **-46445.4 ± 0.6** (full runs) | -46428.2 ± 1.6 | -46346.0 ± 9.0 |
 
-**Next:** the same at rs 20, 30, 5 and 50, then 42 electrons, then full runs with the verifier's sampler and gates.
+- **First sum: two neighbours of opposite spin move together along the line between them.** T_ab(r) d_a D_up(i) d_b D_down(j), plus the same with both derivatives on one electron (S). It is the second order in a pair's relative motion; backflow is the first. On shared samples it lowers the energy at rs 10 by 33.6 ± 5.0. The first-order estimate with everything else held was only 9 ± 1.5: the other numbers rearrange around the new term.
+- **Second sum: pairs lifted from just below to just above the Fermi surface,** k, l -> K, L with K + L = k + l, one number for each class. A search over all 1,472 such lifts at rs 10 showed one class at 18 standard errors, k^2 = 2, l^2 = 4 -> K^2 = L^2 = 5. The expansion behind the first sum fails there, because the energy of the lift is small.
+- **The lifts follow a rule.** In units of rs, times the area and divided by the usual value of the bracket, the amplitude is about -6 exp(-0.6 D) (1 - 1.1 exp(-q^2)), D the lift energy, q the momentum transfer. It is the same at rs 10 and 20, and zero for equal spins. Thread "Discover formulas across all records" derived the strongest class from the random-phase theory with no fitted number: -2.66 against about -3 trained.
+- **How far from exact (rs 10):** a fixed-node projection from the trained state gives -85743 ± 2, so the positive factor misses about 18. Releasing the zeros (transient estimate, signal still 0.80) changes the energy by -3 ± 6 up to a time of 22 per hartree. So the zeros are nearly exact, and the state is within about 20 ± 10 of the exact energy, 0.07% of the correlation energy. Errors that take longer than that time to relax would not show.
+
+**Tried on top, little or nothing gained:**
+- first sum for equal spins, its third order, pairs in one determinant, exchange of places (0 to 2 each at first order);
+- lifts of equal spins (trained to 0.000 ± 0.003);
+- half of the squared lifts with all exchanges, two collisions at once: 2 ± 1.4 at first order. Should matter more in larger cells, because the sum over pairs loses about spread^2 / (1 + spread^2) of its gain, and the spread (0.42 here) grows with size;
+- an exponential-like function of the bracket: 17 to 24 higher. It counts the same lift twice, which exchange forbids;
+- orbitals that respond to the density of the other spin: 96 higher.
+
+**Traps:**
+- Only relative changes of the bracket 1 + sum matter, and its mean grows with the number of pairs. Weights carried unchanged from 26 to 58 electrons put it near zero. `train/carry.py` rescales them.
+- Ordinary stochastic reconfiguration moves the lifts by 2% of the way per step. Give them a damped Newton step with the lift energy as curvature (`--newton 0.3`), and no momentum.
+- The sizes of T and S quoted in the first version of this log were not divided by the mean of the bracket (about 0.5 at rs 10). So the agreement with simulated later positions holds for the shape, not for the size.
+
+**For others:** the terms cost little in the Laplacian and nothing much in the official sampler. `train/cell.py` takes a trained state of any cell through carry, training, checks and both full runs. States: `/mnt/project-files/heg2d-pair-motion/`. Cells: 26 and 42 electrons here; 58, 74 and 90 with thread "Map electron gas phases and spins"; 26 electrons at rs 1 with thread "Improve dense 2D electron gas records"; 114 free.
+
+**Next:** 26 electrons at rs 30, 50 and 5, then 42 electrons at rs 5 to 50.
