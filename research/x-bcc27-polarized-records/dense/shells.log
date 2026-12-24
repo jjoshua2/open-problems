@@ -1,0 +1,4 @@
+bcc |n|^2=0:1(cum 1) |n|^2=2:12(cum 13) |n|^2=4:6(cum 19) |n|^2=6:24(cum 43) |n|^2=8:12(cum 55) |n|^2=10:24(cum 79) |n|^2=12:8(cum 87)
+bcc 27th wave |n|^2 = 6  28th wave |n|^2 = 6 -> OPEN shell
+sc |n|^2=0:1(cum 1) |n|^2=1:6(cum 7) |n|^2=2:12(cum 19) |n|^2=3:8(cum 27) |n|^2=4:6(cum 33) |n|^2=5:24(cum 57) |n|^2=6:24(cum 81)
+sc 27th wave |n|^2 = 3  28th wave |n|^2 = 4 -> closed shell
