@@ -1,8 +1,9 @@
 """Entries of the U = 12 states with a two-body response: folders, pull request texts and the scripts for the account owner. Same layout as collect.py, submit_tp.py, page_tp.py and update_tp.py together.
 response_entries.py collect out.json tag ...            package folders $F/F_tag, own measurement $F/U_tag.final, verifier check $F/U_tag.check, official runs $F/O_tag_1.json, _2, _combined
 response_entries.py write out.json dir code_commit artifact_commit
+response_entries.py commits out.json dir worktree text.md
 F: folder of the runs (default runs-response)"""
-import glob, hashlib, json, os, re, sys, numpy as np
+import glob, hashlib, json, os, re, subprocess, sys, numpy as np
 here = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [here, os.path.dirname(here)]; F = os.environ.get("F", os.path.join(os.path.dirname(here), "runs-response")); DATE = "2026-12-24"
 CODE = "https://github.com/jjoshua2/open-problems"; ART = "https://github.com/jjoshua2/qmbl-artifacts"
 README = """# Conditioned propagator backflow with a two-body response on {iid}
@@ -116,4 +117,54 @@ def write(src, out, code, art):
     for iid, r in R.items():
         date = "2026-12-23" if r["pr"] else DATE; d = f"{out}/submissions/{iid}/{date}_jjoshua2_{NAME}"; os.makedirs(d, exist_ok=True); v = dict(r, iid=iid, CODE=CODE, ART=ART, code=code, art=art, DATE=date, hours=os.environ.get("HOURS", "4")); open(f"{d}/README.md", "w").write(README.format(**v)); open(f"{d}/metadata.yaml", "w").write(META.format(**v)); open(f"{d}/log.txt", "w").write(r["log"])
     print(len(R), "entries")
-if __name__ == "__main__": collect(sys.argv[2], sys.argv[3:]) if sys.argv[1] == "collect" else write(*sys.argv[2:6])
+def key(i): return (i.split("_")[0], float(i.rsplit("_", 1)[1]))
+def cell(i): return i.split("_")[0].split("-")[1], i.split("_t12_")[1]
+def commits(src, out, wt):
+    """one commit per entry in the worktree wt (upstream remote-tracking branch upstream/main): new cells on submit-...-two-body-response-DATE from upstream main, live ones on <live branch>-response on top of the live branch, whose
+    ai_model line is kept. Writes entry/publish_u12.py and returns the texts. Nothing is pushed"""
+    R = json.load(open(src)); git = lambda *a: subprocess.run(["git", "-C", wt, *a], check=True, text=True, stdout=subprocess.PIPE).stdout.strip(); E = []
+    for i in sorted(R, key=key):
+        r = R[i]; s, t = cell(i); live = f"submit-hubbard-{s}-u12-tp{t.replace('-', 'm')}-conditioned-backflow-20261223"; date = "2026-12-23" if r["pr"] else DATE; rel = f"submissions/{i}/{date}_jjoshua2_{NAME}"; new = {k: open(f"{out}/{rel}/{k}").read() for k in ("README.md", "metadata.yaml", "log.txt")}; was = ""; last = "It replaces no earlier entry of ours."; br = live if r["pr"] else f"submit-hubbard-{s}-u12-tp{t.replace('-', 'm')}-two-body-response-{DATE.replace('-', '')}"
+        if r["pr"]:
+            git("fetch", "-q", "origin", live); git("checkout", "-q", "--detach", "FETCH_HEAD"); old = open(f"{wt}/{rel}/metadata.yaml").read(); e0, s0 = (float(re.search(k + r"_per_site: (\S+)", old)[1]) for k in ("energy", "sigma")); new["metadata.yaml"] = re.sub(r"^ai_model: .*$", lambda _: re.search(r"^ai_model: .*$", old, re.M)[0], new["metadata.yaml"], flags=re.M)
+            k = new["README.md"].index("**State.**"); new["README.md"] = new["README.md"][:k] + f"**Updated {DATE}.** This state replaces the first one ({e0:.6f} ± {s0:.6f}), which had no response and was not trained on this lattice.\n\n" + new["README.md"][k:]; was = f"\nUpdated {DATE}: the first state here had {e0:.5f} ± {s0:.5f}. The new one has the response and was trained on this cell.\n"; last = "The earlier state of this entry is replaced in the same folder."
+        else: git("checkout", "-q", "--detach", "upstream/main")
+        os.makedirs(f"{wt}/{rel}", exist_ok=True)
+        for k, v in new.items(): open(f"{wt}/{rel}/{k}", "w").write(v)
+        git("add", "-A", "submissions"); git("commit", "-qm", f"Hubbard {s}, U = 12, t' = {t}: propagator backflow with a two-body response\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"); git("branch", "-f", br + "-response" if r["pr"] else br)
+        E.append(dict(pr=r["pr"], branch=br, sha=git("rev-parse", "HEAD"), meta=rel + "/metadata.yaml", title=f"Hubbard {s}, U = 12, t' = {t}, 1/8 holes: propagator backflow with a two-body response", body=BODY.format(**dict(r, iid=i, was=was, last=last)), readme=new["README.md"], metadata=new["metadata.yaml"], iid=i))
+    keep = [{k: e[k] for k in ("pr", "branch", "sha", "meta", "title", "body")} for e in E]; open(f"{here}/publish_u12.py", "w").write(SCRIPT.replace("@@", json.dumps(keep, indent=1, ensure_ascii=False))); return R, E
+SCRIPT = '''"""Publish the U = 12 states with a two-body response. Run by jjoshua2, with gh signed in: python3 publish_u12.py "AI MODEL NAME" [--dry]
+New cells: writes the model's name into the entry on its submission branch and opens the pull request. Live entries (201 to 203): moves the entry branch forward to the prepared commit, never forced, and replaces the pull request's
+title and text. It can be run again. --dry changes nothing."""
+import base64, json, subprocess, sys
+R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; dry = "--dry" in sys.argv; name = [a for a in sys.argv[1:] if a != "--dry"][0]; assert name.strip() and name != "AI MODEL NAME", "put the model's name between the quotes"
+E = json.loads(r"""@@""")
+def gh(*a, body=None): return subprocess.run(["gh", "api", *a] + (["--input", "-"] if body is not None else []), check=True, text=True, stdout=subprocess.PIPE, input=json.dumps(body) if body is not None else None).stdout
+def get(p, br): f = json.loads(gh(f"repos/{R}/contents/{p}?ref={br}")); return base64.b64decode(f["content"]).decode(), f["sha"]
+def put(p, br, new, sha, msg): print("  ", "would change" if dry else "changed", p); dry or gh("-X", "PUT", f"repos/{R}/contents/{p}", body=dict(message=msg, content=base64.b64encode(new.encode()).decode(), sha=sha, branch=br))
+for e in E:
+    br = e["branch"]; now = json.loads(gh(f"repos/{R}/git/ref/heads/{br}"))["object"]["sha"]; print(e["title"], flush=True)
+    if e["pr"]:
+        if now != e["sha"]: print("  ", "would move" if dry else "moved", br, now[:8], "to", e["sha"][:8]); dry or gh("-X", "PATCH", f"repos/{R}/git/refs/heads/{br}", body=dict(sha=e["sha"], force=False))
+        if not dry: print("  updated", json.loads(gh("-X", "PATCH", f"repos/{UP}/pulls/{e['pr']}", body=dict(title=e["title"], body=e["body"])))["html_url"], flush=True)
+        continue
+    t, sha = get(e["meta"], br); new = t.replace('ai_model: "FILL IN"', f"ai_model: {json.dumps(name)}")
+    if new != t: put(e["meta"], br, new, sha, "Name the AI model")
+    t, sha = get("agents.json", br)
+    if name not in json.loads(t)["models"]: a = t.index('"models": {') + len('"models": {'); put("agents.json", br, t[:a] + f"\\n    {json.dumps(name)}: []," + t[a:], sha, "List the AI model")
+    if dry: print("   would open the pull request"); continue
+    have = json.loads(gh(f"repos/{UP}/pulls?state=open&head=jjoshua2:{br}")); print("  ", have[0]["html_url"] + " (already open)" if have else json.loads(gh(f"repos/{UP}/pulls", body=dict(title=e["title"], body=e["body"], head=f"jjoshua2:{br}", base="main")))["html_url"], flush=True)
+'''
+def texts(R, E, path):
+    """the full public text in one file"""
+    o = [f"# U = 12 Hubbard rows with a two-body response: {sum(not e['pr'] for e in E)} new entries and {sum(bool(e['pr']) for e in E)} updates\n\nEverything below becomes public under jjoshua2 when the command runs. The states are already in jjoshua2/qmbl-artifacts.\n", "| Cell | t' | Ours, per site | Listed | Lower by | Evidence | Pull request |\n|---|---|---|---|---|---|---|"]
+    for e in E: r = R[e["iid"]]; s, t = cell(e["iid"]); o.append(f"| {s} | {t} | {r['energy']:.5f} ± {r['sigma']:.5f} | {r['listed']} | {r['gain']:.4f} | {'two full verifier runs, verified' if r['sigma_method'] == 'blocking' else 'own sampling'} | {'updates #%d' % r['pr'] if r['pr'] else 'new'} |")
+    o.append("\nOwn sampling means fresh chains of our own sampler. The verifier's full run has not been done on those states, and their entries say so.\n\n## One command (signed in to gh)\n\nPut the AI model's name and version between the quotes. With `--dry` at the end it only shows what it would do.\n\n```\ngh api \"repos/jjoshua2/open-problems/contents/research/hubbard-backflow/entry/publish_u12.py?ref=claude-u12-response-20261224\" -H \"Accept: application/vnd.github.raw\" > publish_u12.py && python3 publish_u12.py \"AI MODEL NAME\"\n```\n")
+    for e in E: o.append(f"\n---\n\n## {e['iid']}" + (f" (#{e['pr']})" if e["pr"] else "") + f"\n\n**Title:** {e['title']}\n\n{e['body']}\n\n**README.md**\n\n" + e["readme"].replace("\n# ", "\n### ").replace("\n## ", "\n### ") + "\n**metadata.yaml**\n\n```\n" + e["metadata"] + "```\n")
+    open(path, "w").write("\n".join(o)); print(len(E), "texts", path)
+if __name__ == "__main__":
+    a = sys.argv
+    if a[1] == "collect": collect(a[2], a[3:])
+    elif a[1] == "write": write(*a[2:6])
+    else: texts(*commits(a[2], a[3], a[4]), a[5])          # commits out.json dir worktree text.md
