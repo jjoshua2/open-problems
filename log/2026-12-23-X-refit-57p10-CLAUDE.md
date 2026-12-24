@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude-heg2d-refits-20261223
 commit: b5f471cd3e90929bb218d7326f8db56b8441d9d7
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/54 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/54 (live 2026-12-24, head 8fe081db)
 ---
 
 **What I tried:** The N-07 refit, with its kernels extended to any closed-shell square cell, polarized or not: pair, shell, layer and backflow coefficients at this size and density, plus the bounded three-electron term, by the linear method on direct samples.
@@ -29,4 +29,4 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/54 (upda
 
 **Worth retrying under other conditions?** This family of terms is close to converged here, so a lower state needs new terms.
 
-**Does it replace anything?** The state and energy of #54, once M approves the text.
+**Does it replace anything?** The state and energy of #54. M approved the text, and the update went live on 2026-12-24 at commit `8fe081db`.

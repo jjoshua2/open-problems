@@ -7,7 +7,7 @@ HEG2D/square_114_P_57_57_10,entered,-0.0851333,1.52e-05,sampling,56,log/2026-12-
 HEG2D/square_114_P_57_57_20,entered,-0.04609345,1.617e-05,sampling,94,RESULTS.md
 HEG2D/square_114_P_57_57_30,entered,-0.03189357,4.2e-07,sampling,141,log/2026-12-23-X-package-114-crowding-CLAUDE.md
 HEG2D/square_114_P_57_57_5,entered,-0.14945355,9.71e-06,sampling,97,log/2026-12-23-N-07-CLAUDE.md
-HEG2D/square_114_P_57_57_50,entered,-0.01977115,2.3e-07,sampling,158,log/2026-12-23-N-07-CLAUDE.md
+HEG2D/square_114_P_57_57_50,entered,-0.01977236,2e-07,sampling,158,log/2026-12-24-X-refit-114b50-CLAUDE.md
 HEG2D/square_18_P_9_9_0.1,entered,40.2691103,0.0124331,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_0.5,entered,0.6070839,0.0024866,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_1,entered,-0.1618792,0.0012433,passed,86,RESULTS.md
@@ -31,12 +31,12 @@ HEG2D/square_37_P_37_0_5,entered,-0.144666072147,1.57918174583e-05,short run,131
 HEG2D/square_37_P_37_0_75,entered,-0.01348023,1.7e-07,passed,22,log/2026-12-23-Q-04-37p75-Claude.md
 HEG2D/square_42_P_21_21_0.1,entered,42.3016617,0.0086132,passed,86,RESULTS.md
 HEG2D/square_42_P_21_21_0.5,entered,0.7096457,0.0017226,passed,86,RESULTS.md
-HEG2D/square_42_P_21_21_10,entered,-0.08546103,8.46e-06,sampling,93,log/2026-12-23-X-refit-42b10-CLAUDE.md
+HEG2D/square_42_P_21_21_10,entered,-0.0856092,2.48e-06,sampling,93,log/2026-12-24-X-refit-42b10-limit-CLAUDE.md
 HEG2D/square_42_P_21_21_20,entered,-0.0463149933324,8.5e-06,sampling,48,RESULTS.md
 HEG2D/square_42_P_21_21_30,entered,-0.0319235,5e-06,sampling,43,RESULTS.md
 HEG2D/square_42_P_21_21_5,entered,-0.150164363295,4.54095500172e-05,short run,142,RESULTS.md
 HEG2D/square_42_P_21_21_50,entered,-0.01978663,3.7e-07,passed,20,log/2026-12-23-Q-04-42b50-Claude.md
-HEG2D/square_57_P_57_0_10,entered,-0.08446228,6.02e-05,sampling,54,RESULTS.md
+HEG2D/square_57_P_57_0_10,entered,-0.08459854,2.06e-06,sampling,54,log/2026-12-23-X-refit-57p10-CLAUDE.md
 HEG2D/square_57_P_57_0_20,entered,-0.0462137588812,4.07303565827e-06,short run,66,RESULTS.md
 HEG2D/square_57_P_57_0_30,entered,-0.0318857855536,3.69956430451e-06,short run,133,RESULTS.md
 HEG2D/square_57_P_57_0_40,entered,-0.02441726,9.03e-06,sampling,115,RESULTS.md

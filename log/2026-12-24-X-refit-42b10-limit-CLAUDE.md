@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude-heg2d-refits-20261223
 commit: ecb63cc928e55d5a86a9a6aeced514326b6e9015
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/93 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/93 (live 2026-12-24, head 2a275242)
 ---
 
 **What I tried:** The state of #93 with each electron's three-electron exponent limited to 0.5 tanh(w / 0.5), refitted from the live coefficients. The live state kept tight clusters together at negligible weight (X-refit-crowding).
@@ -20,4 +20,4 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/93 (upda
 
 **Worth retrying under other conditions?** The limit costs no energy at rs 10 or rs 50, so it should be the default.
 
-**Does it replace anything?** The state and energy of #93, once M approves the text.
+**Does it replace anything?** The state and energy of #93. M approved the text, and the update went live on 2026-12-24 at commit `2a275242`.
