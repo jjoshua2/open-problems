@@ -81,12 +81,23 @@ def cubes():
         else: left.append(f"#{e['pr']}")
     if left and not dry: print("  skipped, because their branches do not hold the new states: " + ", ".join(left), flush=True)
     return left if not dry else None
+def clean(tag, names):
+    """Remove leftovers of an interrupted upload: files of ours in that release that never arrived whole. GitHub keeps their name reserved, and a later run would take them for finished."""
+    p = subprocess.run(["gh", "api", f"repos/{A}/releases/tags/{tag}"], text=True, capture_output=True)
+    if p.returncode: return      # no such release yet
+    for a in json.loads(p.stdout)["assets"]:
+        if a["name"] in names and a["state"] != "uploaded": gh("api", "-X", "DELETE", f"repos/{A}/releases/assets/{a['id']}"); print(f"  removed the unfinished upload of {a['name']}", flush=True)
+def arrived(urls):
+    bad = [u.rsplit("/", 1)[1] for u in urls if not there(u)]
+    if bad: raise Stop("these files are not public yet: " + ", ".join(bad))
 def chains():
     """The nine hydrogen chains, with their own script: it unpacks and uploads the parameter files, fills in the name and opens the pull requests."""
     X = json.loads(file(HC, "hchain-mps/entries.json")); assert len(X) == 9; d = W + "/hchain"; git = lambda *c: subprocess.run(["git", "-C", d, *c], check=True)
     if not os.path.isdir(d + "/.git"): subprocess.run(["git", "init", "-q", d], check=True); git("remote", "add", "origin", f"https://github.com/{R}")
     git("sparse-checkout", "set", "--no-cone", "/hchain-mps/"); git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", HC); git("checkout", "-q", "--force", "--detach", HC)
+    if not dry: clean("v2026.12-hchain-dmrg", [e["asset"] for e in X.values()])
     child(sys.executable, d + "/hchain-mps/finish.py", name, *(["--dry"] if dry else []), cwd=d)
+    if not dry: arrived(f"https://github.com/{A}/releases/download/v2026.12-hchain-dmrg/{e['asset']}" for e in X.values())
     if dry:
         for e in X.values():
             print(f"  would upload {e['asset']} to the release v2026.12-hchain-dmrg of jjoshua2/qmbl-artifacts" if not there(f"https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hchain-dmrg/{e['asset']}") else f"  {e['asset']} is uploaded already")
@@ -101,7 +112,7 @@ def j1j2():
             if 'ai_model: "FILL IN"' in file(e["branch"], e["metadata"]): print("  would change", e["branch"], e["metadata"])
             pull(parse(e["pr"]))
         return
-    d = f"{W}/j1j2"; py = sys.executable
+    clean("v2026.12-j1j2-su2-dmrg", [e["asset"] for e in E]); d = f"{W}/j1j2"; py = sys.executable
     if need:      # build and upload what is missing; the packed states of the other entries are not fetched
         if shutil.disk_usage(W).free < 8e9: raise Stop("this step needs 8 GB of free disk")
         py = W + "/venv/bin/python"; run = lambda *c: subprocess.run(c, check=True); git = lambda *c: run("git", "-C", d, *c)
@@ -112,7 +123,7 @@ def j1j2():
         run(W + "/venv/bin/pip", "install", "-q", "--disable-pip-version-check", "numpy", "h5py==3.16.0")
     else:      # the state files are up: only the names are left, which needs no packages
         os.makedirs(d, exist_ok=True); [open(f"{d}/{f}", "w").write(file(J1, f)) for f in ("finish.py", "entries.json")]
-    P = child(py, d + "/finish.py", name, *JE, cwd=d); assert len(P) == len(JE); [pull(e) for e in P]
+    P = child(py, d + "/finish.py", name, *JE, cwd=d); assert len(P) == len(JE); arrived(e["url"] for e in E); [pull(e) for e in P]
 def exists(b): return not subprocess.run(["gh", "api", f"repos/{R}/branches/{b}"], capture_output=True).returncode
 def hubbard48():
     """The 6x48 Hubbard entry, once its branch is on GitHub with the state that the text describes."""
