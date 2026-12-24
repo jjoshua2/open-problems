@@ -150,9 +150,10 @@ electrons in a small box and checks that no weight hides there.
     ./energy sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt 400000 21
     ./crowd sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt
 
-The state for the QMBL verifier is `../../qmbl-heg3d-pair-amplitude` (JAX). All sums over other electrons depend on the separations only, so their
-derivatives are taken pair by pair in a derivative rule; the kinetic energy costs 14 ms per configuration at 14 electrons and 90 ms at 38 on one core, 7 to 8
-times less than with plain automatic differentiation. `pack.py` turns a parameter file into its checkpoint. `check.py` compares the state with the
+The state for the QMBL verifier is `../../qmbl-heg3d-pair-amplitude` (JAX). It gives the verifier its gradient and its Laplacian in closed form through a derivative rule. `check.py` compares
+them with plain automatic differentiation of the same psi: they agree to 1e-14 of the largest value. On one core a move costs 0.2, 1.2 and 2.7 ms and a kinetic energy 4, 50 and 95 ms at 14, 38
+and 54 electrons, 6 to 9 times and 3 to 5 times less than before. Two things mattered: the XLA compiler computes cosines again for every use unless a matrix product stores them (`keep`), and it has no vector
+version of sine and cosine (`cossin`). `pack.py` turns a parameter file into its checkpoint. `check.py` compares the state with the
 engine and the rule with plain automatic differentiation.
 
     cd qmbl-heg3d-pair-amplitude

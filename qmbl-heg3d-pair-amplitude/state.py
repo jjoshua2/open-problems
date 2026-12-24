@@ -74,8 +74,8 @@ def build(instance, rule=True):                                                 
     p = instance["params"]
     if instance["model"] != "HEG3D" or instance["lattice"] not in ("sc", "bcc", "fcc") or p.get("twist", "Gamma") != "Gamma": raise ValueError("this state is for sc, bcc and fcc cells at Gamma")
     lat = instance["lattice"]; cn = {"sc": 1, "bcc": 2, "fcc": 4}[lat]
-    n = (int(p["N_up"]), int(p["N_dn"])); N = sum(n); rs = float(p["rs"]); L = (4 * np.pi * N * cn / 3)**(1 / 3); b = 2 * np.pi / L; radius = L * {1: .5, 2: 3**.5 / 4, 4: 2**.5 / 4}[cn]
-    sym = np.array([[0, 0, 0, 1, 1, 2], [0, 1, 2, 1, 2, 2]]); at6 = np.array([[0, 1, 2], [1, 3, 4], [2, 4, 5]]); spin = (np.arange(N) >= n[0]) * 1
+    n = (int(p["N_up"]), int(p["N_dn"])); N = sum(n); E = 3 * N; rs = float(p["rs"]); L = (4 * np.pi * N * cn / 3)**(1 / 3); b = 2 * np.pi / L; radius = L * {1: .5, 2: 3**.5 / 4, 4: 2**.5 / 4}[cn]
+    sym = np.array([[0, 0, 0, 1, 1, 2], [0, 1, 2, 1, 2, 2]]); at6 = np.array([[0, 1, 2], [1, 3, 4], [2, 4, 5]]); third = np.array(list(itertools.combinations_with_replacement(range(3), 3))).T; at10 = np.array([[[list(map(tuple, third.T)).index(tuple(sorted((a, b, c)))) for c in range(3)] for b in range(3)] for a in range(3)]); spin = (np.arange(N) >= n[0]) * 1; mine = [slice(0, n[0]), slice(n[0], N)]
     i, j = np.triu_indices(N, 1); pairs = [(i[m], j[m]) for m in (spin[i] == spin[j], spin[i] != spin[j])]             # like pairs (first up-up, then down-down), unlike pairs
     contact = lambda R, ty: -rs * (.25, .5)[ty] * CONTACT * jnp.exp(-R / CONTACT) * jnp.where(R < radius, 1 - (R / radius)**2, 0.)**3
     occ = []
@@ -89,97 +89,168 @@ def build(instance, rule=True):                                                 
         for a, k in enumerate(full):
             if not k.any(): wave[0, a, 0] = 1; continue
             m, sg = next((m, sg) for m in range(h) for sg in (1, -1) if np.allclose(occ[0][m], sg * b * k)); wave[0, a, 1 + m] = .5; wave[1, a, 1 + h + m] = -.5 * sg
+        wave = wave.reshape(-1, n[0])
+    turn = cossin if rule else lambda f: (jnp.cos(f), jnp.sin(f))
+
+    def grid(w, v):
+        """the waves G with their directions g, products of two components of g, |G|^2 and star, for the number of waves in w; how many waves and stars the three-electron terms v use"""
+        G, st = half(lat, TOP); m = w["u"].shape[1]; G, st = b * G[:m], st[:m]; q2 = (G**2).sum(1); g = G / np.sqrt(q2)[:, None]; m3 = v.shape[0] // 2; low = int((st < m3).sum())
+        return G, g, g[:, sym[0]] * g[:, sym[1]], q2, st, low, (np.arange(m3)[:, None] == st[:low]) * 1.
 
     # The sums over other electrons: U, X (backflow), Z (second order) and the pair tensors of the correlated motion, tau_ab(r_ij) = 2 / N sum_G t g_a g_b cos G.r_ij.
     # w: numbers u, y, s, t of every G for like and unlike spins; v, a: three-electron terms; r: positions in rs.
-    turn = cossin if rule else lambda f: (jnp.cos(f), jnp.sin(f))
-
-    @jax.custom_jvp
-    def field(w, v, a, r):
-        G, st = grid(w["u"].shape[1]); g = G / np.sqrt((G**2).sum(1))[:, None]; m2, m4, m3 = w["s"].shape[1], w["t"].shape[1], v.shape[0] // 2; low = int((st < m3).sum()); one = (np.arange(m3)[:, None] == st[:low]) * 1.
-        c, s = keep(*turn(r @ G.T)); tot = lambda f: jnp.stack([f[:n[0]].sum(0), f[n[0]:].sum(0)]); tc, ts = tot(c), tot(s); gg = g[:, sym[0]] * g[:, sym[1]]
-        size = np.array(n)[:, None]; mine = [slice(0, n[0]), slice(n[0], N)]
-        U = (w["u"][0] @ (tc**2 + ts**2 - size).sum(0)) / N + 2 / N * w["u"][1] @ (tc[0] * tc[1] + ts[0] * ts[1])
+    def sums(w, v, a, r, pair_tensors=True):
+        G, g, gg, q2, st, low, one = grid(w, v); m2, m4 = w["s"].shape[1], w["t"].shape[1]
+        c, s = keep(*turn(r @ G.T)); tot = lambda f: jnp.stack([f[I].sum(0) for I in mine]); tc, ts = tot(c), tot(s)
+        U = (w["u"][0] @ (tc**2 + ts**2 - np.array(n)[:, None]).sum(0)) / N + 2 / N * w["u"][1] @ (tc[0] * tc[1] + ts[0] * ts[1])
         # an electron meets the sums over its own spin (0) and the other one (1); its own share is 1 in a sum of cosines and 0 in one of sines
         own = lambda f, z, m: [2 / N * (z[0] * f[t, :m] + z[1] * f[1 - t, :m])[:, None] for t in (0, 1)]
-        X = r + jnp.concatenate([s[I] @ (p * g) - c[I] @ (q * g) for I, p, q in zip(mine, own(tc, w["y"], None), own(ts, w["y"], None))])
-        Z = jnp.concatenate([c[I, :m2] @ (p * gg[:m2]) + s[I, :m2] @ (q * gg[:m2]) for I, p, q in zip(mine, own(tc, w["s"], m2), own(ts, w["s"], m2))]) - 2 / N * w["s"][0] @ gg[:m2]
-        if m3:                                                                                                            # three-electron terms
+        X = r + jnp.concatenate([s[I] @ (x * g) - c[I] @ (y * g) for I, x, y in zip(mine, own(tc, w["y"], None), own(ts, w["y"], None))])
+        Z = jnp.concatenate([c[I, :m2] @ (x * gg[:m2]) + s[I, :m2] @ (y * gg[:m2]) for I, x, y in zip(mine, own(tc, w["s"], m2), own(ts, w["s"], m2))]) - 2 / N * w["s"][0] @ gg[:m2]
+        if low:                                                                                                           # three-electron terms
             cl, sl = c[:, :low], s[:, :low]; C, S = (tc[spin, :low] - cl, tc[1 - spin, :low]), (ts[spin, :low] - sl, ts[1 - spin, :low])     # sums over the like and the unlike others
             A = jnp.concatenate([2 / N * (cl * f + sl * o) @ one.T for f, o in zip(C, S)], 1); V = jnp.concatenate([jnp.einsum("ig,fga->ifa", 2 / N * (sl * f - cl * o), one[:, :, None] * g[:low]) for f, o in zip(C, S)], 1)
             U = U + jnp.einsum("ifa,fh,iha->", V, v, V) + jnp.einsum("if,fh,ih->", A, a, A)
         U = U + sum(contact(jnp.sqrt((nearest(r[i] - r[j], L, cn)**2).sum(1)), ty).sum() for ty, (i, j) in enumerate(pairs))
+        if not pair_tensors: return U, X, Z, None
         tau = tuple(((c[i, :m4] * c[j, :m4] + s[i, :m4] * s[j, :m4]) * (2 / N * t)) @ gg[:m4] for (i, j), t in zip(pairs, w["t"]))
         return U, X, Z, tau
 
-    # Its derivatives.  Every sum depends on r only through the separations r_ij, so three derivatives per pair replace the 3 N of automatic differentiation.
-    # The rule gives the exact gradient and the exact sum of the second derivatives (Laplacian), which is all that a kinetic energy uses; single second
-    # derivatives and derivatives with respect to the parameters are not followed.  check.py compares it with plain automatic differentiation.
-    @field.defjvp
-    def slopes(primals, tangents):
-        r, dr = primals[3], tangents[3]; w, v, a, r0 = jax.lax.stop_gradient(primals); second = ((r - r0) * dr).sum() / (3 * N)
-        G, st = grid(w["u"].shape[1]); q2 = (G**2).sum(1); g = G / np.sqrt(q2)[:, None]; m2, m4, m3 = w["s"].shape[1], w["t"].shape[1], v.shape[0] // 2; low = int((st < m3).sum()); one = (np.arange(m3)[:, None] == st[:low]) * 1.
-        c, s = keep(*cossin(r0 @ G.T)); g2 = g[:, sym[0]] * g[:, sym[1]]; gG = (g[:, :, None] * G[:, None]).reshape(-1, 9); g2G = (g2[:, :, None] * G[:, None]).reshape(-1, 18)
-        dU, lU, DX, DZ, DA, DV, lX, lZ, lA, lV, dT = jnp.zeros((N, 3)), 0., [], [], [], [], 0., 0., [], [], []
+    def slopes(w, v, a, r):
+        """gradients and Laplacians of the same sums, and the pair tensors; derivatives along the 3 N coordinates are the last axis.  Every sum depends on r only through the separations r_ij"""
+        G, g, g2, q2, st, low, one = grid(w, v); m2, m4, m3 = w["s"].shape[1], w["t"].shape[1], len(one); size = np.sqrt(q2)[:, None]; g3 = g[:, third[0]] * g[:, third[1]] * g[:, third[2]] * size
+        c, s = keep(*turn(r @ G.T)); tot = lambda f: jnp.stack([f[I].sum(0) for I in mine]); tc, ts = tot(c), tot(s); own = lambda f, z, t: 2 / N * (z[0] * f[t, :z.shape[1]] + z[1] * f[1 - t, :z.shape[1]])[:, None]
+        sines = lambda z, f: jnp.concatenate([s[I, :z.shape[1]] @ (own(tc, z, t) * f) - c[I, :z.shape[1]] @ (own(ts, z, t) * f) for t, I in enumerate(mine)])        # of every electron, sum_j sum_G z f sin G.r_ij
+        cosines = lambda z, f: jnp.concatenate([c[I, :z.shape[1]] @ (own(tc, z, t) * f) + s[I, :z.shape[1]] @ (own(ts, z, t) * f) for t, I in enumerate(mine)]) - 2 / N * z[0] @ f
 
-        def add(f, F, odd):                                                                                               # dense derivative of sum_j f(r_ij) from the slopes F of the pairs
-            i, j = pairs[f]; D = jnp.zeros((N, N) + F.shape[1:]).at[i, j].set(-F).at[j, i].set(-F if odd else F); return D.at[np.arange(N), np.arange(N)].set(-D.sum(1))
+        def table(z, f, odd, t1, t2):                                                                                     # of every pair, sum_G z f cos or sin G.r_ij; 0 for i = j
+            if 0 in (n[t1], n[t2]): return jnp.zeros((n[t1], n[t2], f.shape[1]))
+            m = len(f); l = 2 / N * (z[(t1 != t2) * 1, :m, None] * f).T; one = lambda x: (x[mine[t1], None, :m] * l).reshape(-1, m); x = (one(s) @ c[mine[t2], :m].T - one(c) @ s[mine[t2], :m].T) if odd else (one(c) @ c[mine[t2], :m].T + one(s) @ s[mine[t2], :m].T)
+            x = x.reshape(n[t1], -1, n[t2]).transpose(0, 2, 1); return x * (1 - np.eye(n[t1]))[:, :, None] if t1 == t2 else x
 
-        def gather(f, F, odd): i, j = pairs[f]; return jnp.zeros((N,) + F.shape[1:]).at[i].add(F).at[j].add(-F if odd else F)
+        def dense(z, f, odd, at):                                                                                         # derivative of sum_j along the coordinates: electron i, component, coordinate
+            x = [[table(z, f, odd, t1, t2) if t1 <= t2 else None for t2 in (0, 1)] for t1 in (0, 1)]; x[1][0] = x[0][1].transpose(1, 0, 2) * (-1 if odd else 1); x = jnp.concatenate([jnp.concatenate(y, 1) for y in x])
+            x = (jnp.eye(N)[:, :, None] * x.sum(1)[:, None] - x)[:, :, at]; return jnp.moveaxis(x, 1, -2).reshape(N, len(at), E)
+        dU, lU = -sines(w["u"], G), -2 * ((w["u"][0] * q2) @ (tc**2 + ts**2 - np.array(n)[:, None]).sum(0) / N + 2 / N * (w["u"][1] * q2) @ (tc[0] * tc[1] + ts[0] * ts[1]))
+        JX, LX, JZ, LZ = dense(w["y"], g2 * size, False, at6) + np.eye(E).reshape(N, 3, E), -2 * sines(w["y"], g * q2[:, None]), -dense(w["s"], g3[:m2], True, at10[sym[0], sym[1]]), -2 * cosines(w["s"], (g2 * q2[:, None])[:m2])
+        T = [(table(w["t"], g2[:m4], False, *t)[:, :, at6], -table(w["t"], g3[:m4], True, *t)[:, :, at10], -2 * table(w["t"], (g2 * q2[:, None])[:m4], False, *t)[:, :, at6]) for t in ((0, 0), (1, 1), (0, 1))]
+        DA, DV, A, V = [], [], [], []
         for ty, (i, j) in enumerate(pairs):
-            cp, sp = keep(2 / N * (c[i] * c[j] + s[i] * s[j]), 2 / N * (s[i] * c[j] - c[i] * s[j])); u, y, z, t = (w[k][ty] for k in "uyst")
-            d = nearest(r0[i] - r0[j], L, cn); R = jnp.sqrt((d**2).sum(1)); h1 = jax.vmap(jax.grad(lambda R: contact(R, ty))); h2 = jax.vmap(jax.grad(jax.grad(lambda R: contact(R, ty))))
-            dU = dU + gather(ty, (h1(R) / R)[:, None] * d - (sp * u) @ G, True); lU = lU + 2 * (h2(R) + 2 * h1(R) / R).sum() - 2 * (cp @ (u * q2)).sum()
-            DX.append(add(ty, ((cp * y) @ gG).reshape(-1, 3, 3), True)); lX = lX - 2 * gather(ty, (sp * (y * q2)) @ g, True)
-            DZ.append(add(ty, -((sp[:, :m2] * z) @ g2G[:m2]).reshape(-1, 6, 3), False)); lZ = lZ - 2 * gather(ty, (cp[:, :m2] * (z * q2[:m2])) @ g2[:m2], False)
-            dT.append((-((sp[:, :m4] * t) @ g2G[:m4]).reshape(-1, 6, 3), -2 * (cp[:, :m4] * (t * q2[:m4])) @ g2[:m4]))
-            DV.append(add(ty, (cp[:, :low] @ (one[:, :, None] * gG[:low]).transpose(1, 0, 2).reshape(low, -1)).reshape(-1, m3, 3, 3), True)); DA.append(add(ty, -(sp[:, :low] @ (one[:, :, None] * G[:low]).transpose(1, 0, 2).reshape(low, -1)).reshape(-1, m3, 3), False))
-            f2 = np.array([q2[:low][st[:low] == f][0] for f in range(m3)]) if m3 else np.zeros(0); fA, fV = cp[:, :low] @ one.T, (sp[:, :low] @ (one[:, :, None] * g[:low]).transpose(1, 0, 2).reshape(low, -1)).reshape(-1, m3, 3)
-            lA.append((gather(ty, fA, False), f2)); lV.append((gather(ty, fV, True), f2))
+            if len(i) == 0: continue
+            d = nearest(r[i] - r[j], L, cn); R = jnp.sqrt((d**2).sum(1)); h1 = jax.vmap(jax.grad(lambda R: contact(R, ty)))(R) / R; h2 = jax.vmap(jax.grad(jax.grad(lambda R: contact(R, ty))))(R); f = h1[:, None] * d
+            dU, lU = dU.at[i].add(f).at[j].add(-f), lU + 2 * (h2 + 2 * h1).sum()
+            if m3 == 0: continue
+            cp, sp = keep(2 / N * (c[i, :low] * c[j, :low] + s[i, :low] * s[j, :low]), 2 / N * (s[i, :low] * c[j, :low] - c[i, :low] * s[j, :low])); star = lambda f: (one[:, :, None] * f[:low].reshape(low, 1, -1).transpose(1, 0, 2)).transpose(1, 0, 2).reshape(low, -1)
+
+            def pairwise(F, odd): D = jnp.zeros((N, N) + F.shape[1:]).at[i, j].set(-F).at[j, i].set(-F if odd else F); return D.at[np.arange(N), np.arange(N)].set(-D.sum(1))
+            gather = lambda F, odd: jnp.zeros((N,) + F.shape[1:]).at[i].add(F).at[j].add(-F if odd else F)
+            DV.append(pairwise((cp @ star(g[:, :, None] * G[:, None])).reshape(-1, m3, 3, 3), True)); DA.append(pairwise(-(sp @ star(G)).reshape(-1, m3, 3), False)); A.append(gather(cp @ one.T, False)); V.append(gather((sp @ star(g)).reshape(-1, m3, 3), True))
         if m3:                                                                                                            # three-electron terms
-            A, V = jnp.concatenate([f for f, _ in lA], 1), jnp.concatenate([f for f, _ in lV], 1); k2 = np.concatenate([f for _, f in lA]); DA, DV = jnp.concatenate(DA, 2), jnp.concatenate(DV, 2); v, a = v + v.T, a + a.T
-            dU = dU + jnp.einsum("ifa,ikfab->kb", jnp.einsum("fh,iha->ifa", v, V), DV) + jnp.einsum("if,ikfb->kb", A @ a, DA)
-            lU = lU + jnp.einsum("ikfab,ikfab->", DV, jnp.einsum("fh,ikhab->ikfab", v, DV)) + jnp.einsum("ikfb,ikfb->", DA, jnp.einsum("fh,ikhb->ikfb", a, DA)) - 2 * jnp.einsum("ifa,fh,iha,h->", V, v, V, k2) - 2 * jnp.einsum("if,fh,ih,h->", A, a, A, k2)
-        DX, DZ = (sum(f).transpose(0, 2, 1, 3).reshape(-1, 3 * N) for f in (DX, DZ)); flat = dr.reshape(-1)
-        return field(*primals), ((dU * dr).sum() + second * lU, dr + (DX @ flat).reshape(N, 3) + second * lX, (DZ @ flat).reshape(N, 6) + second * lZ,
-                                                                tuple(jnp.einsum("pcb,pb->pc", D, dr[i] - dr[j]) + second * l for (D, l), (i, j) in zip(dT, pairs)))
+            if len(A) == 1: v, a = v[:m3, :m3], a[:m3, :m3]
+            k2 = np.array([q2[:low][st[:low] == f][0] for f in range(m3)] * len(A)); A, V, DA, DV = jnp.concatenate(A, 1), jnp.concatenate(V, 1), jnp.concatenate(DA, 2), jnp.concatenate(DV, 2); v, a = v + v.T, a + a.T; vV, aA = jnp.einsum("fh,iha->ifa", v, V), A @ a
+            dU = dU + jnp.einsum("ifa,ikfab->kb", vV, DV) + jnp.einsum("if,ikfb->kb", aA, DA); f2, f1 = DV.transpose(0, 1, 3, 4, 2).reshape(-1, len(k2)), DA.transpose(0, 1, 3, 2).reshape(-1, len(k2))
+            lU = lU + ((f2 @ v) * f2).sum() + ((f1 @ a) * f1).sum() - 2 * ((vV * V).sum(2) @ k2).sum() - 2 * ((aA * A) @ k2).sum()
+        return dU.reshape(-1), lU, JX, JZ, LX, LZ, T
 
-    def grid(m):                                                                                                          # the first m waves and their stars
-        G, st = half(lat, TOP); return b * G[:m], st[:m]
+    def orbitals(t, X, Z, empty):
+        """spin t: waves k, products of their components, number of occupied pairs of waves, phase and size of every wave at every electron, and the orbital matrix (1, cos, sin).
+        det M may vanish while psi does not.  Everything is written with M' = M + z e_i e_k^T, z = +-1, at the largest element of the inverse: M' is well conditioned,
+        det M = v det M', and inverse(M) = B + (column a)(row o) / v.  No formula below divides by v.  B: inverse of M' with the column a behind it."""
+        m = n[t]; k = np.concatenate([occ[t], empty]); k6 = k[:, sym[0]] * k[:, sym[1]] * np.where(sym[0] == sym[1], 1., 2.); h = len(occ[t])
+        al, be = X[mine[t]] @ k.T, Z[mine[t]] @ k6.T; e = jnp.exp(-be); a, o = keep(e * jnp.cos(al), e * jnp.sin(al)); M = jnp.concatenate([jnp.ones((m, 1)), a[:, :h], o[:, :h]], 1)
+        B = jnp.linalg.inv(jax.lax.stop_gradient(M)); at = jnp.argmax(jnp.abs(B)); hit = (jnp.arange(B.size) == at).reshape(B.shape) * 1.; z = jnp.where((B * hit).sum() < 0, -1., 1.)
+        M = M + z * hit.T; sg, ld = jnp.linalg.slogdet(M); B = jnp.linalg.inv(M); col = z * B @ hit.sum(0); return k, k6, h, a, o, sg, ld, jnp.concatenate([B, col[:, None]], 1), hit.sum(1) @ B, 1 - hit.sum(1) @ col
 
-    def single(q, w, x):
-        r = x.reshape(N, 3) / rs; w, v, a = jax.tree.map(lambda f: f + 0 * r[0, 0], (w, q["v"], q["a"]))                    # the verifier's forward Laplacian wants every argument to depend on x
-        U, X, Z, tau = (field if rule else field.fun)(w, v, a, r); sign, ln, D, rat = 1., U, [], []
-        if "l" in q: k1, k2, K, Q, cls = lift[lift[:, 4] < q["l"].shape[0]].T; used, K = np.unique(np.concatenate([K, Q]), return_inverse=True); K, Q = K.reshape(2, -1)
+    def lifted(q):
+        """the lifts k1, k2 -> K, Q with their numbers, and the empty waves they use"""
+        if "l" not in q: return None, np.zeros((0, 3))
+        k1, k2, K, Q, cls = lift[lift[:, 4] < q["l"].shape[0]].T; used, K = np.unique(np.concatenate([K, Q]), return_inverse=True); K, Q = K.reshape(2, -1); return (k1, k2, K, Q, 2 / N * q["l"][cls]), b * emp[used]
+
+    def both(f, m):                                                                                                       # (real and imaginary rows) x (real and imaginary columns) -> complex product, real part first
+        a, c = f[:m], f[m:]; k = f.shape[1] // 2; return jnp.concatenate([a[:, :k] - c[:, k:], a[:, k:] + c[:, :k]], 1)
+
+    def value(q, w, r):
+        U, X, Z, tau = sums(w, q["v"], q["a"], r); sign, ln, D, rat = 1., U, [], []; lift, empty = lifted(q)
         for t in (0, 1):
-            if n[t] == 0: continue
-            I = slice(0, n[0]) if t == 0 else slice(n[0], N); k = occ[t]; h = len(k); kk = np.concatenate([k, b * emp[used]]) if "l" in q else k
-            al = X[I] @ kk.T; be = Z[I] @ (kk[:, sym[0]] * kk[:, sym[1]] * np.where(sym[0] == sym[1], 1., 2.)).T
-            e = jnp.exp(-be); a, o = keep(e * jnp.cos(al), e * jnp.sin(al)); a, ae, o, oe = a[:, :h], a[:, h:], o[:, :h], o[:, h:]; M = jnp.concatenate([jnp.ones((n[t], 1)), a, o], 1)
-            # det M may vanish while psi does not.  Everything is written with M' = M + z e_i e_k^T, z = +-1, at the largest element of the inverse:
-            # M' is well conditioned, det M = v det M', and inverse(M) = B + (column a)(row o) / v.  No formula below divides by v.
-            B = jnp.linalg.inv(jax.lax.stop_gradient(M)); at = jnp.argmax(jnp.abs(B)); hit = (jnp.arange(B.size) == at).reshape(B.shape) * 1.; z = jnp.where((B * hit).sum() < 0, -1., 1.)
-            M = M + z * hit.T; sg, ld = jnp.linalg.slogdet(M); sign, ln = sign * sg, ln + ld; B = jnp.linalg.inv(M)
-            col = z * B @ hit.sum(0); row = hit.sum(1) @ B; v = 1 - hit.sum(1) @ col; dM = jnp.stack([jnp.concatenate([jnp.zeros((n[t], 1)), -o * k[:, m], a * k[:, m]], 1) for m in range(3)])
-            D.append((dM @ B, (dM @ col).T, row, v))                                                                      # d_a of row i times the inverse
-            if "l" in q:                                                                                                  # v R(K <- k), real and imaginary part
-                Br, Bi, cr, ci = wave[0] @ B, wave[1] @ B, wave[0] @ col, wave[1] @ col
-                rat.append((v * (Br @ ae - Bi @ oe) + jnp.outer(cr, row @ ae) - jnp.outer(ci, row @ oe), v * (Br @ oe + Bi @ ae) + jnp.outer(cr, row @ oe) + jnp.outer(ci, row @ ae)))
+            m = n[t]
+            if m == 0: continue
+            k, _, h, a, o, sg, ld, B, row, v = orbitals(t, X, Z, empty); sign, ln = sign * sg, ln + ld; kc = np.concatenate([np.zeros((1, 3)), k[:h], k[:h]]); F = jnp.concatenate([jnp.zeros((m, 1)), -o[:, :h], a[:, :h]], 1)
+            D.append(((F @ (kc[:, :, None] * B[:, None]).reshape(m, -1)).reshape(m, 3, m + 1), row, v))                # d_a of row i times the inverse
+            if lift: f = jnp.concatenate([a[:, h:], o[:, h:]], 1); W = wave @ B; rat.append(both(v * W[:, :m] @ f + jnp.outer(W[:, m], row @ f), m))     # v R(K <- k), real and imaginary part
         P, one, first = 1., [], 0                                                                                         # correlated motion: d_a^i d_b^j acts on the determinants
-        for Da, na, row, v in D:
-            m = len(row); i, j = np.triu_indices(m, 1); dg = jnp.einsum("aii->ia", Da); T = tau[0][first:first + len(i)][:, at6]; first += len(i); one.append(v * dg + na * row[:, None])
-            two = lambda F, H: ((T @ F[:, :, None])[:, :, 0] * H).sum()                               # sum T_ab H_a F_b
-            Dij, Dji = Da[:, i, j].T, Da[:, j, i].T; ri, rj = row[i][:, None], row[j][:, None]
-            P = P * v; one[-1] = (one[-1], v, two(v * dg[j] + na[j] * rj, dg[i]) + two(dg[j], na[i] * ri) - two(v * Dji + na[j] * ri, Dij) - two(Dji, na[i] * rj))
-        if len(D) == 1: P = P + one[0][2]
+        for G, row, v in D:
+            m = len(row); i, j = np.triu_indices(m, 1); T = tau[0][first:first + len(i)][:, at6]; first += len(i); x = np.arange(m); dg, na = G[x, :, x], G[:, :, m]; ri, rj = row[i][:, None], row[j][:, None]
+            two = lambda F, H: ((T @ F[:, :, None])[:, :, 0] * H).sum(); Dij, Dji = G[i, :, j], G[j, :, i]           # sum T_ab H_a F_b
+            one.append((v * dg + na * row[:, None], v, two(v * dg[j] + na[j] * rj, dg[i]) + two(dg[j], na[i] * ri) - two(v * Dji + na[j] * ri, Dij) - two(Dji, na[i] * rj)))
+        if len(D) == 1: P = D[0][2] + one[0][2]
         else:
-            (e0, v0, l0), (e1, v1, l1) = one; T = tau[1].reshape(n[0], n[1], 6)[:, :, at6]; P = P + l0 * v1 + l1 * v0 + (jnp.einsum("ijab,ia->jb", T, e0) * e1).sum()
-        if "l" in q: P = P + 2 / N * (q["l"][cls] * (rat[0][0][k1, K] * rat[1][0][k2, Q] - rat[0][1][k1, K] * rat[1][1][k2, Q])).sum()
+            (e0, v0, l0), (e1, v1, l1) = one; T = tau[1].reshape(n[0], n[1], 6)[:, :, at6]; P = v0 * v1 + l0 * v1 + l1 * v0 + (jnp.einsum("ijab,ia->jb", T, e0) * e1).sum()
+        if lift: k1, k2, K, Q, cl = lift; m = rat[0].shape[1] // 2; P = P + (cl * (rat[0][k1, K] * rat[1][k2, Q] - rat[0][k1, m + K] * rat[1][k2, m + Q])).sum()
         return sign * jnp.sign(P), ln + jnp.log(jnp.abs(P))
 
+    def closed(q, w, r):
+        """gradient and Laplacian of ln|psi|.  Names d. and l. are gradients (the 3 N coordinates are the last axis) and Laplacians."""
+        _, X, Z, _ = sums(w, q["v"], q["a"], r, False); grad, lap, JX, JZ, LX, LZ, tables = slopes(w, q["v"], q["a"], r); lift, empty = lifted(q); S, rat = [], []; ein = jnp.einsum
+        for t in (0, 1):
+            m, I = n[t], mine[t]
+            if m == 0: continue
+            k, k6, h, a, o, _, _, B, row, v = orbitals(t, X, Z, empty); x = np.arange(m); A, O = a[..., None], o[..., None]; zero = lambda f: jnp.zeros((m, 1) + f.shape[2:])
+            da, db, la, lb = k @ JX[I], k6 @ JZ[I], LX[I] @ k.T, LZ[I] @ k6.T; aa, ab, bb = ((f * g).sum(2) for f, g in ((da, da), (da, db), (db, db)))
+            dA, dO = keep(-O * da - A * db, A * da - O * db); lA, lO = -o * la - a * lb + a * (bb - aa) + 2 * o * ab, a * la - o * lb + o * (bb - aa) - 2 * a * ab
+            pick = lambda f, g: jnp.concatenate([zero(f), f[:, :h], g[:, :h]], 1); dM, lM = pick(dA, dO), pick(lA, lO); flat = lambda f: f.reshape(m, -1)
+            W = B.T @ dM; Wm = W[:, :m]                                                                                   # W: slopes of the orbitals times B (electron i, electron j, coordinate); d B = -B W, l B = B H
+            S2 = ein("ije,jle->il", Wm, W); LM = lM @ B; H = 2 * S2 - LM
+            grad = grad + ein("iie->e", Wm); lap = lap + jnp.trace(LM) - jnp.trace(S2); drow, lrow, dv, lv = -(row @ flat(Wm)).reshape(m, E), row @ H[:, :m], row @ W[:, m], -row @ H[:, m]
+            # derivatives of the orbitals with respect to X, times B: G (electron i, component, electron j), and its slopes
+            kc = np.concatenate([np.zeros((1, 3)), k[:h], k[:h]]); KB = (kc[:, :, None] * B[:, None]).reshape(m, -1); G = (pick(-o, a) @ KB).reshape(m, 3, m + 1); Gm = G[:, :, :m].reshape(3 * m, m)
+            Y = (KB.T @ pick(-dO, dA)).reshape(m, 3, m + 1, E); dG = Y - (Gm @ flat(W)).reshape(m, 3, m + 1, E); lG = (pick(-lO, lA) @ KB).reshape(m, 3, m + 1) - 2 * ein("iaje,jle->ial", Y[:, :, :m], W) + (Gm @ H).reshape(m, 3, m + 1)
+            g, dg, lg, na, dna, lna = G[x, :, x], dG[x, :, x], lG[x, :, x], G[:, :, m], dG[:, :, m], lG[:, :, m]; R, dR = row[:, None], drow[:, None]
+            mix = lambda s: (v * g + s * na * R, dv * g[..., None] + v * dg + s * (dna * R[..., None] + na[..., None] * dR), lv * g + v * lg + 2 * dg @ dv + s * (lna * R + na * lrow[:, None] + 2 * (dna * dR).sum(2)))
+            e, de, le = mix(1.); p, dp, lp = mix(2.)
+            # like pairs: l = 1/2 sum_ij T_ab (g_ia p_jb - G_iaj q_jbi)
+            T, DT, LT = tables[t]; G, dG, lG = G[:, :, :m], dG[:, :, :m], lG[:, :, :m]; c = na[..., None] * row; q_, lq = v * G + 2 * c, lv * G + v * lG + 2 * dG @ dv + 2 * (lna[..., None] * row + na[..., None] * lrow + 2 * ein("jbe,ie->jbi", dna, drow))
+            dq = dv * G[..., None] + v * dG + 2 * (dna[:, :, None] * R + na[:, :, None, None] * drow)
+            Pt, Gt, Qt, Ht = ein("ijab,jb->ia", T, p), ein("ijab,ia->jb", T, g), ein("ijab,jbi->iaj", T, q_), ein("ijab,iaj->jbi", T, G); Om = g[:, None, :, None] * p[None, :, None] - G.transpose(0, 2, 1)[..., None] * q_.transpose(2, 0, 1)[:, :, None]
+            l = .5 * ((g * Pt).sum() - (G * Qt).sum()); vec = lambda f, d: f.reshape(-1) @ d.reshape(-1, E); dl = .5 * (vec(Pt, dg) + vec(Gt, dp) - vec(Qt, dG) - vec(Ht, dq))
+            ll = .5 * ((lg * Pt).sum() + (lp * Gt).sum() - (lG * Qt).sum() - (lq * Ht).sum() + (LT * Om).sum()) + ((T.transpose(0, 2, 1, 3).reshape(3 * m, 3 * m) @ dp.reshape(3 * m, E)) * dg.reshape(3 * m, E)).sum()
+            swap = dq.transpose(2, 0, 1, 3); ll = ll - ((T @ swap) * dG.transpose(0, 2, 1, 3)).sum(); f = .5 * ein("ijabc,ijab->ijc", DT, Om); dl = dl.reshape(N, 3).at[I].add(f.sum(1) - f.sum(0)).reshape(-1)
+            own = lambda f: f[..., 3 * I.start:3 * I.stop].reshape(f.shape[:-1] + (m, 3)); bg, bp, bG, bq = own(dg), own(dp), own(dG), own(dq)                # derivatives along the electrons of this spin only
+            Dp, Dg, Dq, Dh = ein("ijabc,jb->ijac", DT, p), ein("ijabc,ia->ijbc", DT, g), ein("ijabc,jbi->ijac", DT, q_), ein("ijabc,iaj->ijbc", DT, G); i, j = x[:, None], x[None]
+            ll = ll + (Dp.sum(1) * bg[x, :, x]).sum() - (Dp * bg[i, :, j]).sum() + (Dg * bp[j, :, i]).sum() - (Dg.sum(0) * bp[x, :, x]).sum()
+            ll = ll - (Dq * bG[i, :, j, i]).sum() + (Dq * bG[i, :, j, j]).sum() - (Dh * bq[j, :, i, i]).sum() + (Dh * bq[j, :, i, j]).sum(); S.append((v, dv, lv, e, de, le, l, dl, ll))
+            if lift:
+                f, df, lf = jnp.concatenate([a[:, h:], o[:, h:]], 1), jnp.concatenate([dA[:, h:], dO[:, h:]], 1), jnp.concatenate([lA[:, h:], lO[:, h:]], 1); F = f.shape[1]; be, ga = wave @ B[:, :m], wave @ B[:, m]
+                Ps = df - f.T @ Wm; La = lf - 2 * ein("ije,jfe->if", Wm, df) + H[:, :m] @ f; rf, bf = row @ f, be @ f; bP = (be @ flat(Ps)).reshape(2 * m, F, E); rP = (row @ flat(Ps)).reshape(F, E); dga = -be @ W[:, m]
+                rat.append((both(v * bf + jnp.outer(ga, rf), m), both(bf[..., None] * dv + v * bP + dga[:, None] * rf[:, None] + ga[:, None, None] * rP, m),
+                            both(lv * bf + v * be @ La + 2 * bP @ dv + jnp.outer(be @ H[:, m], rf) + jnp.outer(ga, row @ La) + 2 * dga @ rP.T, m)))
+        if len(S) == 1: v, dv, lv, _, _, _, l, dl, ll = S[0]; P, dP, lP = v + l, dv + dl, lv + ll
+        else:
+            (v0, dv0, lv0, e0, de0, le0, l0, dl0, ll0), (v1, dv1, lv1, e1, de1, le1, l1, dl1, ll1) = S; T, DT, LT = tables[2]
+            F0, F1 = ein("ijab,jb->ia", T, e1), ein("ijab,ia->jb", T, e0); K0, K1 = ein("ijabc,jb->ijac", DT, e1), ein("ijabc,ia->ijbc", DT, e0); f = ein("ijac,ia->ijc", K0, e0)
+            P = v0 * v1 + l0 * v1 + l1 * v0 + (e0 * F0).sum(); dP = dv0 * (v1 + l1) + dv1 * (v0 + l0) + dl0 * v1 + dl1 * v0 + vec(F0, de0) + vec(F1, de1) + jnp.concatenate([f.sum(1), -f.sum(0)]).reshape(-1)
+            x, y = np.arange(n[0]), np.arange(n[1]); i, j = x[:, None], y[None]; d0, d1 = de0.reshape(n[0], 3, N, 3), de1.reshape(n[1], 3, N, 3); lP = lv0 * (v1 + l1) + lv1 * (v0 + l0) + ll0 * v1 + ll1 * v0 + 2 * (dv0 @ dv1 + dl0 @ dv1 + dl1 @ dv0) + (le0 * F0).sum() + (le1 * F1).sum()
+            lP = lP + 2 * (de0.reshape(-1, E) * (T.transpose(0, 2, 1, 3).reshape(3 * n[0], -1) @ de1.reshape(-1, E))).sum() + ein("ijab,ia,jb->", LT, e0, e1) + 2 * ((K0.sum(1) * d0[x, :, x]).sum() - (K0 * d0[i, :, n[0] + j]).sum() + (K1 * d1[j, :, i]).sum() - (K1.sum(0) * d1[y, :, n[0] + y]).sum())
+        if lift:
+            k1, k2, K, Q, cl = lift; m = rat[0][0].shape[1] // 2
+            re0, im0, re1, im1 = (tuple(f[k, c] for f in s) for s, k, c in ((rat[0], k1, K), (rat[0], k1, m + K), (rat[1], k2, Q), (rat[1], k2, m + Q)))
+            for sg, (f, df, lf), (g, dg, lg) in ((1., re0, re1), (-1., im0, im1)): P = P + sg * cl @ (f * g); dP = dP + sg * ((cl * g) @ df + (cl * f) @ dg); lP = lP + sg * cl @ (lf * g + f * lg + 2 * (df * dg).sum(1))
+        return grad + dP / P, lap + lP / P - dP @ dP / P**2
+
+    # The rule gives the exact gradient and the exact sum of the second derivatives (Laplacian), which is all that a kinetic energy uses; single second
+    # derivatives and derivatives with respect to the parameters are not followed.  check.py compares it with plain automatic differentiation.
+    @jax.custom_jvp
+    def psi(q, w, r): return value(q, w, r)
+
+    @psi.defjvp
+    def follow(primals, tangents):
+        (q, w, r), dr = primals, tangents[2]; q0, w0, r0 = jax.lax.stop_gradient(primals); grad, lap = closed(q0, w0, r0); sign, ln = psi(q, w, r)
+        return (sign, ln), (jnp.zeros_like(sign), grad @ dr.reshape(-1) + ((r - r0) * dr).sum() / E * lap)
+
     def apply_fn(params, x):
-        q = {k: jnp.asarray(v) for k, v in params.items()}; _, st = half(lat, TOP); m = int((st < max(q["u"].shape[1], q["y"].shape[1])).sum()); st = st[:m]                    # numbers of every wave from those of the stars
-        w = {k: jnp.concatenate([q[k], jnp.zeros((2, max(0, st[-1] + 1 - q[k].shape[1])))], 1)[:, st if k in "uy" else st[st < q[k].shape[1]]] for k in "uyst"}
-        return jax.vmap(lambda y: single(q, w, y))(x)
+        q = {k: jnp.asarray(v) for k, v in params.items()}; _, st = half(lat, TOP); st = st[st < max(q["u"].shape[1], q["y"].shape[1])]                    # numbers of every wave from those of the stars
+        w = {k: jnp.concatenate([q[k], jnp.zeros((2, max(0, st[-1] + 1 - q[k].shape[1])))], 1)[:, st if k in "uy" else st[st < q[k].shape[1]]] for k in "uyst"}; q = {k: q[k] for k in q if k in "val"}
+
+        def single(y): r = y.reshape(N, 3) / rs; return (psi if rule else value)(*jax.tree.map(lambda f: f + 0 * r[0, 0], (q, w)), r)          # the verifier's forward Laplacian wants every argument to depend on x
+        return jax.vmap(single)(x)
 
     return apply_fn
