@@ -1,0 +1,69 @@
+{
+ "entry": "submissions/Hubbard/square_64_P_22_4/2026-12-16_alkaplan-devin_pfaffian-b1",
+ "instance_id": "Hubbard/square_64_P_22_4",
+ "system": "NeuralHubbard Pfaffian backflow, C4v B1 projected (Devin)",
+ "team": "Alex Kaplan / Devin",
+ "ai_involvement": "ai",
+ "ai_model": "Devin (Cognition AI)",
+ "harness": "Devin",
+ "energy_per_site": -1.18513552,
+ "sigma_per_site": 0.0000184,
+ "remeasured": {
+  "energy_per_site": -1.1851125934889732,
+  "sigma_per_site": 0.00001783441024920798,
+  "agreement_sigmas": 0.895
+ },
+ "measured": "2026-12-23",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -1.1846,
+  "sigma_per_site": null,
+  "method": "VMC",
+  "reference": "Liang, Investigating the Fermi-Hubbard model by the tensor-backflow method, Phys. Rev. B 113, 155121 (2026), arXiv:2507.01856"
+ },
+ "gap_at_measurement": -0.00045206820867795076,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "verification": "spot check",
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2087914548,
+   "energy_per_site": -1.1851287116651648,
+   "sigma_per_site": 0.000023879060050917546,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 9386.072474577988,
+   "state_hash": "4b4c52f0763137da",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 3864355337,
+   "energy_per_site": -1.1850922612157477,
+   "sigma_per_site": 0.00002681959694675359,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 9392.201666071021,
+   "state_hash": "4b4c52f0763137da",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal)",
+  "gpu_hours": 7,
+  "cpu_core_hours": null,
+  "notes": "about 1.3 H100-hours of SR training, 0.5 of evaluations and sector screens, 0.3 of verifier-path timing, 3.4 of the two verifier measurements (1.69 h and 1.73 h), rounded up; warm start from NeuralHubbard's released 16x16 state"
+ },
+ "licence": "Apache-2.0 AND MIT",
+ "links": {
+  "code": "https://github.com/alkaplan/qmbl-hubbard-8x8/tree/d07aeb900225955f741d4534a960e8e26b0b1f59",
+  "checkpoint": "https://github.com/alkaplan/qmbl-hubbard-8x8/raw/d07aeb900225955f741d4534a960e8e26b0b1f59/u4-nf44/state.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_64_P_22_4_2026-12-16_alkaplan-devin_pfaffian-b1.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/34"
+ }
+}
