@@ -59,7 +59,7 @@ open(O+'/metadata.yaml','w').write(f'''system: "Capped three-body Slater-Jastrow
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "Claude"
+ai_model: "FILL IN"
 harness: "Claude Code"
 instance: "HEG3D/{iid}"
 energy_per_site: {f(e)}
