@@ -1767,3 +1767,39 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_100_P_50_6 | -701327/1000000 | -701327/10000 | HUB-PQG-L10-U6-EXT12 | ready; exact radical certificate |
+
+### Dec 24: direct finite-cell optimization of radial charge weights
+
+[Proof and optimizer archive](https://github.com/jjoshua2/open-problems/tree/7385006fffc80adbb25f567c55e91aea890b26de/research/certified-heg3d-optimized-charge-weights). Precompute signed pure-ball CAR coupling, then for fixed b maximize concave filled-orbital energy minus quadratic Coulomb self and linear background on nonnegative mass simplex. Numerical results proposed only, rational mass and b fixed for exact replay. 29/29 stronger than registered incumbent on N14 equal and N7 polarized through rs0.1–50; repeated selected interval replay and independent exact charge integral, geometry and mode-norm checks passed. N14 rs.1 +.013510 Ha/e, rs2 +.007390, rs3 +.005607. N7 rs1 +.012091. No global optimization claim, new physical phase, new instance, or official lower acceptance.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 10603011/100000 | 74221077/50000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.2 | 24992233/1000000 | 174945631/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.3 | 2086839/200000 | 14607873/100000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.4 | 5490411/1000000 | 38432877/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.5 | 408927/125000 | 2862489/62500 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.6 | 42069/20000 | 294483/10000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.7 | 710847/500000 | 4975929/250000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.8 | 993689/1000000 | 6955823/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_0.9 | 88441/125000 | 619087/62500 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_1 | 31711/62500 | 221977/31250 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_2 | -57429/1000000 | -402003/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_3 | -113559/1000000 | -794913/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_4 | -22969/200000 | -160783/100000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_5 | -106569/1000000 | -745983/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_6 | -24327/250000 | -170289/125000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_7 | -44351/500000 | -310457/250000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_8 | -40611/500000 | -284277/250000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_9 | -7473/100000 | -52311/50000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_10 | -6913/100000 | -48391/50000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_15 | -25009/500000 | -175063/250000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_20 | -39099/1000000 | -273693/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_30 | -27199/1000000 | -190393/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_14_P_7_7_40 | -20857/1000000 | -145999/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_7_P_7_0_1 | 536413/500000 | 3754891/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_7_P_7_0_2 | 42967/500000 | 300769/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_7_P_7_0_5 | -82787/1000000 | -579509/1000000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_7_P_7_0_10 | -63039/1000000 | -441273/1000000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_7_P_7_0_20 | -18763/500000 | -131341/500000 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
+| HEG3D/sc_7_P_7_0_50 | -1041/62500 | -7287/62500 | HEG3D-SC-OPT-CHARGE | ready; exact optimized positive mixture |
