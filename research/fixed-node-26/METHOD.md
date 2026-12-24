@@ -46,7 +46,7 @@ A better plain state gains less: do not add the gain to other improvements.
 
 `psi' = psi_theta exp(-T A[psi_phi])` with separate parameters in front (theta) and inside (phi). The parameters that set the zeros are shared, because the factor is steep at the zeros of phi. `newton.py` takes Newton steps with the kinetic curvature: for `log psi -> log psi + d.O` the energy is `E + d.f + d.G.d`, with `f = 2 cov(E_L, O)`, `G = K <grad O grad O^T>`, and moves along a mode only as far as it stands out of its noise. T, T0 and m are fitted, w and c are held.
 
-26 electrons, rs 30: **ENERGY26** Our open entry [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) states -31962.1 ± 1.4 and the listed one is -31849.9 ± 0.4. The projection at fixed older zeros gave -31996 ± 1.
+26 electrons, rs 30: **-31982.9 ± 1.1** (32,768 fresh samples from stored starts, a second run from random starts follows). Our open entry [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) states -31962.1 ± 1.4 and the listed one is -31849.9 ± 0.4. The projection at fixed older zeros gave -31996 ± 1.
 
 **Guided samples.** Next to a zero E_L and the derivatives of the parameters that move it go like one over the distance, so averages over psi'^2 hang on a few samples: with an earlier form 12 of 16,384 positions held 78% of the variance. The refit therefore samples `psi'^2 (1 + |grad log|D||^2 / b)` and weights each sample back (`newton.weights`), and nothing needs to be cut off. Without this, refits moved towards states with rarer and larger outliers.
 

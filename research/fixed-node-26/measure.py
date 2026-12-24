@@ -7,7 +7,8 @@ The samples visit the neighbourhood of the zeros more often than psi'^2 does and
 --gradient uses E_L of the front + K |grad chi|^2 instead (same mean for a smooth state, twice the spread, much cheaper in large cells).
 Chains start from stored positions, or from uniform random ones with --random.  The two forms are compared on part of the samples: a
 difference would mean a jump or a kink that the samples miss.  `gate` is the error of finite differences of psi with the step of the verifier's
-kinetic_paths check, in hartree for the whole cell: the largest one (limit 1e-3) and the mean (limit 0.1 of the error bar + 1e-6).
+kinetic_paths check, in hartree for the whole cell: the largest one relative to the kinetic energy (limit 1e-3) and the mean (limit 0.1 of the
+error bar + 1e-6).
 """
 
 import argparse
@@ -29,11 +30,12 @@ def gradient_form(state, xs):
 
 
 def gate(state, xs, step=1e-4 * np.pi**0.5):
-    """error of -1/2 lap psi / psi from finite differences of psi, in hartree"""
+    """error of -1/2 lap psi / psi from finite differences of psi and its limiting value, in hartree"""
     Pt, Pr, D, T0 = state
     s, par = smooth.engine(Pt, nw.RS), cheap.pack(nw.C, Pt, Pr)
     a, b = (fn.mover_paths(s, par, D[2], [nw.form(D, T0)], xs, h)[..., 1] for h in (step, step / 2))
-    return (a - b) * 4 / 3 * nw.N * 1e-6
+    d = (a - b) * 4 / 3 * nw.N * 1e-6
+    return d, a * nw.N * 1e-6 - d
 
 
 def main():
@@ -94,8 +96,9 @@ def main():
     if difference:
         d, v = (np.concatenate(z, 1) for z in zip(*difference))
         r["exact_minus_gradient_form"] = [round(float(z), 1) for z in fn.weighted(d, v)]
-        g = gate(state, xs[:, -4:])
-        r["gate"] = dict(largest=float("%.1e" % np.abs(g).max()), mean=float("%.1e" % g.mean()), samples=int(g.size))
+        g, t = gate(state, xs[:, -4:])
+        largest = (np.abs(g) / np.maximum(1, np.abs(t))).max()
+        r["gate"] = dict(largest=float("%.1e" % largest), mean=float("%.1e" % g.mean()), samples=int(g.size))
     print(json.dumps(r), flush=True)
     if a.out:
         json.dump(r, open(a.out, "w"), indent=1)

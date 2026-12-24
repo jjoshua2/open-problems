@@ -52,6 +52,8 @@ lib.mover_energy.argtypes = [D, P, P, P, I, I, P, P, I, I, P, I, D, P]
 lib.mover_energy.restype = None
 lib.mover_paths.argtypes = [D, P, P, P, I, I, P, P, I, I, P, D, P]
 lib.mover_paths.restype = None
+lib.mover_walk.argtypes = [D, P, P, P, I, I, P, P, I, ct.c_long, I, D, P, P, P]
+lib.mover_walk.restype = None
 L = np.sqrt(N * np.pi)
 PARENT = os.environ.get("PARENT26", "/home/user/hpf/research/heg-periodic-fields")
 
@@ -411,6 +413,32 @@ def mover_sample(s, par, m, forms, f, x, seed, burn, count, thin, sub=24, direct
         a.ctypes.data,
     )
     return xs, a
+
+
+def mover_walk(s, par, m, form, x, seed, moves, step):
+    """x after `moves` Metropolis steps for psi'^2 that displace all electrons, log|psi'| there, share of accepted moves per chain"""
+    x = f8(x).reshape(-1, H).copy()
+    ch = len(x)
+    log, a = np.empty(ch), np.empty(ch)
+    par, q = f8(par), rows(m, [form])
+    lib.mover_walk(
+        s.rs,
+        s.b.ctypes.data,
+        s.f.ctypes.data,
+        s.c.ctypes.data,
+        64,
+        s.kind,
+        par.ctypes.data,
+        q.ctypes.data,
+        ch,
+        seed,
+        moves,
+        step,
+        x.ctypes.data,
+        log.ctypes.data,
+        a.ctypes.data,
+    )
+    return x, log, a / moves
 
 
 def mover_energy(s, par, m, forms, x, h=3e-4, nd=0):

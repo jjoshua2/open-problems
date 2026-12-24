@@ -138,6 +138,43 @@ void mover_sample(double rs, const double *b, const double *f, const double *c, 
     acc[3 * ch + 2] = direct ? a2 / (R * direct) : 0;
   }
 }
+// `moves` Metropolis steps for psi'^2 with a Gaussian displacement of all electrons at once, as QMBL's verifier
+// samples. L: log|psi'| at the end, acc: accepted moves per chain
+void mover_walk(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *par,
+                const double *a, int chains, long seed, int moves, double step, double *X_, double *L, double *acc) {
+#pragma omp parallel
+  {
+    Gas G(rs, b, f, c, nc, kind);
+    const std::unique_ptr<Fast> Q(new Fast(G));
+    Mover M(par, a, 1);
+#pragma omp for schedule(dynamic, 1)
+    for (int ch = 0; ch < chains; ch++) {
+      std::mt19937_64 r(seed + 7919L * ch);
+      std::normal_distribution<> nn;
+      std::uniform_real_distribution<> un;
+      double *X = X_ + (long)ch * H, y[H], sg, l, lt = Q->value(X, sg);
+      M(G, X, &l);
+      l += lt;
+      acc[ch] = 0;
+      for (int it = 0; it < moves; it++) {
+        for (int i = 0; i < H; i++) {
+          y[i] = X[i] + step * nn(r);
+          y[i] -= G.L * std::floor(y[i] / G.L);
+        }
+        double q;
+        lt = Q->value(y, sg);
+        M(G, y, &q);
+        q += lt;
+        if (std::log(un(r)) < 2 * (q - l)) {
+          std::copy(y, y + H, X);
+          l = q;
+          acc[ch]++;
+        }
+      }
+      L[ch] = l;
+    }
+  }
+}
 // Per configuration: log psi_theta, sign, E_L of psi_theta; then for every form log|psi'|,
 // sign, E_L of psi_theta + K |grad chi|^2 (same mean over psi'^2 as the local energy of psi'), with the gradient of the
 // factor from forward differences along nd random orthonormal directions
