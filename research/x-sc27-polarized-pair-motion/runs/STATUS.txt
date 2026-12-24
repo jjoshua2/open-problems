@@ -1,5 +1,8 @@
-Checkpoint 2026-12-24 10:32 EST. Background (leave running):
-- energy theory rs1 seed21, rs2 seed21, 200000 samples, PIDs 2035367 / 2035370, started 09:36 (about 25 of ~80 CPU-min done)
-- train rs1, rs2 from theory (3 steps, 36000 samples), PIDs 2066834 / 2066837, started 10:16; saves states/trained/rs{1,2}_r.txt after each step
-Done: 20k screens (seed 21) theory rs1 1.0517974(304), rs2 0.0984949(264), rs5 -0.0664430(151), rs10 -0.0524364(111) Ha/e
-logpsi-check of packaged theory states pending: another agent's op_verify (sc19 theory rs1 score) has held the verifier since 09:28.
+Checkpoint 2026-12-24 11:20 EST. Background (leave running):
+- theory rs1 100k seed 77 (PID 2101645), trained rs1 after step1 100k seed 77 (2101639), trained rs1 after step2 100k seed 77 (2105700), trained rs2 after step1 100k seed 77 (2101642)
+Results so far (Ha/e):
+- theory rs1 200k seed 21: 1.0517068(99), listed 1.051771(4): -64.2 uHa/e, 6.0 SE
+- theory rs2 200k seed 21: 0.0984807(81), listed 0.09846(2): +20.7 uHa/e
+- trained rs1 after step2, 20k seed 99: 1.0517381(171)
+- trained rs2 after step2, 20k seed 99: 0.0984475(126)
+Snapshots: states/trained/rs{1,2}_after_step{1,2}.txt (training finished 11:04)
