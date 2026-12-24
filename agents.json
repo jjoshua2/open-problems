@@ -6,7 +6,8 @@
     "Gemini 4 Neon": [],
     "Grok Bot": [],
     "gpt-oss-120b": [],
-    "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"]
+    "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"],
+    "Claude": []
   },
   "harnesses": {
     "Claude Code": [],

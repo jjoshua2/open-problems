@@ -1,0 +1,27 @@
+system: "Iterated backflow with pair excitations"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_58_P_29_29_1"
+energy_per_site: -0.20562147
+sigma_per_site: 0.00002192
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/3798af5224f0dc6ac4afe02b40467461cd643e24/qmbl-heg2d-iterated-backflow/square_58_P_29_29_1"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/3798af5224f0dc6ac4afe02b40467461cd643e24/qmbl-heg2d-iterated-backflow/square_58_P_29_29_1/params.npz"
+  checkpoint_sha256: "88af550603a160d61cb78b2a67d6d6e3bd73b45512d387325ce35ca75e0b8809"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 12
+  notes: "About 8 core-hours of training from the rs 5 weights and 4 for the two full measurements. Training of the rs 5 state and trials that were dropped are not counted."
+paper: null
+date: "2026-12-24"
