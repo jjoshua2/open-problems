@@ -1,0 +1,77 @@
+Thu Dec 24 01:31:38 EST 2026
+snap blocks 103
+block 95 mean    41.75 median   41.64 min     32.9 n<-10  0 n<-50  0 lag_idx []
+block 96 mean    41.90 median   41.68 min     33.4 n<-10  0 n<-50  0 lag_idx []
+block 97 mean    41.86 median   41.74 min     33.4 n<-10  0 n<-50  0 lag_idx []
+block 98 mean    41.81 median   42.52 min     33.4 n<-10  0 n<-50  0 lag_idx []
+block 99 mean    41.93 median   42.47 min     34.5 n<-10  0 n<-50  0 lag_idx []
+block 100 mean    41.85 median   42.97 min     33.6 n<-10  0 n<-50  0 lag_idx []
+block 101 mean    42.09 median   42.79 min     34.3 n<-10  0 n<-50  0 lag_idx []
+block 102 mean    41.95 median   41.85 min     32.5 n<-10  0 n<-50  0 lag_idx []
+block 103 mean    42.21 median   42.65 min     33.7 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 42.21
+snap_c01 blocks 103
+block  88 mean   41.686 median   40.612 min    30.03 max   57.69
+block  89 mean   41.831 median   40.567 min    32.08 max   56.87
+block  90 mean   42.171 median   41.825 min    32.57 max   55.56
+block  91 mean   42.434 median   42.245 min    33.52 max   55.15
+block  92 mean   42.106 median   41.911 min    33.88 max   54.78
+block  93 mean   42.217 median   42.326 min    33.65 max   55.44
+block  94 mean   42.030 median   42.057 min    33.87 max   51.96
+block  95 mean   41.753 median   41.641 min    32.89 max   49.91
+block  96 mean   41.899 median   41.677 min    33.41 max   49.08
+block  97 mean   41.862 median   41.740 min    33.38 max   47.85
+block  98 mean   41.811 median   42.524 min    33.43 max   47.76
+block  99 mean   41.925 median   42.474 min    34.52 max   47.50
+block 100 mean   41.847 median   42.972 min    33.63 max   49.92
+block 101 mean   42.092 median   42.792 min    34.27 max   49.53
+block 102 mean   41.946 median   41.854 min    32.51 max   49.86
+block 103 mean   42.211 median   42.647 min    33.74 max   48.06
+fit blocks 84-103 mean slope 0.0195 +- 0.0088
+fit blocks 84-103 median slope 0.1105 +- 0.0189
+fit blocks 84-103 min slope 0.2477 +- 0.0443
+fit blocks 94-103 mean slope 0.0244 +- 0.0137
+fit blocks 94-103 median slope 0.0971 +- 0.0472
+fit blocks 94-103 min slope 0.0140 +- 0.0690
+fit blocks 99-103 mean slope 0.0671 +- 0.0364
+fit blocks 99-103 median slope -0.0773 +- 0.1501
+fit blocks 99-103 min slope -0.2676 +- 0.2367
+Spearman chain order blocks 98 vs 103: 0.772
+Spearman chain order blocks 93 vs 103: 0.710
+snap_c01 blocks 75 - 103 split R-hat log|psi| all chains: 2.6827
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.6827 excluded []
+snap_c01 blocks 85 - 103 split R-hat log|psi| all chains: 3.0839
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.0839 excluded []
+snap_c01 blocks 90 - 103 split R-hat log|psi| all chains: 3.2425
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.2425 excluded []
+snap_c01 blocks 95 - 103 split R-hat log|psi| all chains: 4.0985
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 4.0985 excluded []
+96 [23.63, 40.841, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.90
+99 [24.245, 40.662, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.93
+102 [23.424, 40.974, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.95
+103 [23.425, 40.787, 0.0, 0.0, 0.969, 0.011] mean log|psi| 42.21
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    for b in range(90,nb+1): print(b+1,'bottom8 %.2f'%b8[b],'top24 %.2f'%t24[b])
+                                                      ~~^^^
+IndexError: index 103 is out of bounds for axis 0 with size 103
+91 bottom8 36.19 top24 44.51
+92 bottom8 36.32 top24 44.03
+93 bottom8 36.37 top24 44.17
+94 bottom8 36.38 top24 43.91
+95 bottom8 35.98 top24 43.68
+96 bottom8 35.98 top24 43.87
+97 bottom8 36.44 top24 43.67
+98 bottom8 36.47 top24 43.59
+99 bottom8 36.54 top24 43.72
+100 bottom8 36.28 top24 43.70
+101 bottom8 36.20 top24 44.06
+102 bottom8 36.19 top24 43.87
+103 bottom8 37.00 top24 43.95
+bottom8 fit 86 - 103 slope 0.0550 +- 0.0118
+top24 fit 86 - 103 slope -0.0068 +- 0.0110
+bottom8 fit 91 - 103 slope 0.0267 +- 0.0187
+top24 fit 91 - 103 slope -0.0303 +- 0.0173
+bottom8 fit 96 - 103 slope 0.0579 +- 0.0454
+top24 fit 96 - 103 slope 0.0342 +- 0.0222
+last sorted [33.74, 35.6, 36.52, 37.11, 37.81, 38.21, 38.25, 38.75, 38.79, 39.43, 39.8, 40.22, 41.12, 42.34, 42.43, 42.61, 42.68, 42.83, 42.98, 43.4, 44.01, 44.4, 44.75, 45.51, 45.78, 45.94, 47.09, 47.44, 47.5, 47.82, 47.84, 48.06]

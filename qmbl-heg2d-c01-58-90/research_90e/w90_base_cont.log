@@ -114,3 +114,23 @@ resume block 85 sweeps 850
 block 86 sweeps 860 acc 0.431 lps 41.74 lpb 41.74 lpb_min 29.8 nn 23.8 minnn 14.0 ncl 89.0 rss_mb 936 sec 98
 resume block 86 sweeps 860
 block 87 sweeps 870 acc 0.416 lps 41.68 lpb 41.68 lpb_min 29.2 nn 23.6 minnn 14.8 ncl 89.0 rss_mb 900 sec 224
+block 88 sweeps 880 acc 0.45 lps 41.69 lpb 41.69 lpb_min 30.0 nn 23.2 minnn 12.9 ncl 88.8 rss_mb 938 sec 399
+block 89 sweeps 890 acc 0.462 lps 41.83 lpb 41.83 lpb_min 32.1 nn 23.0 minnn 12.5 ncl 88.9 rss_mb 938 sec 600
+block 90 sweeps 900 acc 0.428 lps 42.17 lpb 42.17 lpb_min 32.6 nn 22.7 minnn 11.1 ncl 88.7 rss_mb 969 sec 818
+block 91 sweeps 910 acc 0.478 lps 42.43 lpb 42.43 lpb_min 33.5 nn 23.3 minnn 12.3 ncl 88.7 rss_mb 969 sec 962
+block 92 sweeps 920 acc 0.506 lps 42.11 lpb 42.11 lpb_min 33.9 nn 23.4 minnn 13.9 ncl 89.0 rss_mb 969 sec 1090
+block 93 sweeps 930 acc 0.453 lps 42.22 lpb 42.22 lpb_min 33.7 nn 22.9 minnn 12.7 ncl 89.1 rss_mb 969 sec 1224
+block 94 sweeps 940 acc 0.456 lps 42.03 lpb 42.03 lpb_min 33.9 nn 23.2 minnn 10.5 ncl 89.1 rss_mb 969 sec 1333
+block 95 sweeps 950 acc 0.419 lps 41.75 lpb 41.75 lpb_min 32.9 nn 22.8 minnn 12.9 ncl 88.8 rss_mb 969 sec 1504
+[wrapper] exit rc=0 try 1 Thu Dec 24 01:08:16 EST 2026
+[wrapper] reached block 95 >= 95 Thu Dec 24 01:08:37 EST 2026
+resume block 95 sweeps 950
+block 96 sweeps 960 acc 0.441 lps 41.9 lpb 41.9 lpb_min 33.4 nn 23.6 minnn 14.3 ncl 89.1 rss_mb 906 sec 115
+block 97 sweeps 970 acc 0.488 lps 41.86 lpb 41.86 lpb_min 33.4 nn 23.4 minnn 16.0 ncl 89.0 rss_mb 936 sec 221
+block 98 sweeps 980 acc 0.428 lps 41.81 lpb 41.81 lpb_min 33.4 nn 23.7 minnn 14.9 ncl 89.1 rss_mb 936 sec 384
+block 99 sweeps 990 acc 0.475 lps 41.93 lpb 41.93 lpb_min 34.5 nn 24.2 minnn 16.0 ncl 89.1 rss_mb 954 sec 625
+resume block 99 sweeps 990
+block 100 sweeps 1000 acc 0.4 lps 41.85 lpb 41.85 lpb_min 33.6 nn 23.8 minnn 15.2 ncl 89.2 rss_mb 887 sec 106
+block 101 sweeps 1010 acc 0.469 lps 42.09 lpb 42.09 lpb_min 34.3 nn 24.1 minnn 18.0 ncl 89.0 rss_mb 900 sec 234
+block 102 sweeps 1020 acc 0.472 lps 41.95 lpb 41.95 lpb_min 32.5 nn 23.4 minnn 15.4 ncl 89.1 rss_mb 900 sec 379
+block 103 sweeps 1030 acc 0.5 lps 42.21 lpb 42.21 lpb_min 33.7 nn 23.4 minnn 13.3 ncl 89.0 rss_mb 900 sec 552

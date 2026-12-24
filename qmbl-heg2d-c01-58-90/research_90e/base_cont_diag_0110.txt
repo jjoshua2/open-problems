@@ -1,0 +1,56 @@
+Thu Dec 24 01:10:32 EST 2026
+block 83 mean    41.38 median   40.49 min     33.4 n<-10  0 n<-50  0 lag_idx []
+block 84 mean    41.45 median   40.27 min     29.1 n<-10  0 n<-50  0 lag_idx []
+block 85 mean    41.50 median   40.68 min     29.3 n<-10  0 n<-50  0 lag_idx []
+block 86 mean    41.74 median   41.54 min     29.8 n<-10  0 n<-50  0 lag_idx []
+block 87 mean    41.68 median   40.70 min     29.2 n<-10  0 n<-50  0 lag_idx []
+block 88 mean    41.69 median   40.61 min     30.0 n<-10  0 n<-50  0 lag_idx []
+block 89 mean    41.83 median   40.57 min     32.1 n<-10  0 n<-50  0 lag_idx []
+block 90 mean    42.17 median   41.83 min     32.6 n<-10  0 n<-50  0 lag_idx []
+block 91 mean    42.43 median   42.25 min     33.5 n<-10  0 n<-50  0 lag_idx []
+block 92 mean    42.11 median   41.91 min     33.9 n<-10  0 n<-50  0 lag_idx []
+block 93 mean    42.22 median   42.33 min     33.7 n<-10  0 n<-50  0 lag_idx []
+block 94 mean    42.03 median   42.06 min     33.9 n<-10  0 n<-50  0 lag_idx []
+block 95 mean    41.75 median   41.64 min     32.9 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 41.75
+snap_c01 blocks 95
+block  80 mean   40.534 median   40.405 min    30.35 max   51.92
+block  81 mean   40.806 median   40.632 min    30.08 max   51.56
+block  82 mean   41.391 median   40.504 min    31.47 max   53.05
+block  83 mean   41.382 median   40.486 min    33.36 max   52.95
+block  84 mean   41.447 median   40.266 min    29.10 max   52.95
+block  85 mean   41.497 median   40.680 min    29.34 max   52.83
+block  86 mean   41.740 median   41.542 min    29.83 max   55.80
+block  87 mean   41.683 median   40.704 min    29.24 max   56.94
+block  88 mean   41.686 median   40.612 min    30.03 max   57.69
+block  89 mean   41.831 median   40.567 min    32.08 max   56.87
+block  90 mean   42.171 median   41.825 min    32.57 max   55.56
+block  91 mean   42.434 median   42.245 min    33.52 max   55.15
+block  92 mean   42.106 median   41.911 min    33.88 max   54.78
+block  93 mean   42.217 median   42.326 min    33.65 max   55.44
+block  94 mean   42.030 median   42.057 min    33.87 max   51.96
+block  95 mean   41.753 median   41.641 min    32.89 max   49.91
+fit blocks 76-95 mean slope 0.1072 +- 0.0113
+fit blocks 76-95 median slope 0.1041 +- 0.0182
+fit blocks 76-95 min slope 0.2116 +- 0.0536
+fit blocks 86-95 mean slope 0.0380 +- 0.0275
+fit blocks 86-95 median slope 0.1417 +- 0.0611
+fit blocks 86-95 min slope 0.5118 +- 0.1072
+fit blocks 91-95 mean slope -0.1438 +- 0.0380
+fit blocks 91-95 median slope -0.1062 +- 0.0790
+fit blocks 91-95 min slope -0.1276 +- 0.1281
+Spearman chain order blocks 90 vs 95: 0.815
+Spearman chain order blocks 85 vs 95: 0.715
+snap_c01 blocks 65 - 95 split R-hat log|psi| all chains: 2.8133
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.8133 excluded []
+snap_c01 blocks 75 - 95 split R-hat log|psi| all chains: 3.2092
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.2092 excluded []
+snap_c01 blocks 85 - 95 split R-hat log|psi| all chains: 4.4742
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 4.4742 excluded []
+snap_c01 blocks 90 - 95 split R-hat log|psi| all chains: 4.3843
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 4.3843 excluded []
+84 [23.161, 40.844, 0.0, 0.0, 1.219, 0.012] mean log|psi| 41.45
+87 [23.638, 40.719, 0.0, 0.0, 1.031, 0.011] mean log|psi| 41.68
+90 [22.663, 40.866, 0.0, 0.0, 1.344, 0.011] mean log|psi| 42.17
+93 [22.901, 41.03, 0.0, 0.0, 0.906, 0.011] mean log|psi| 42.22
+95 [22.773, 40.639, 0.0, 0.0, 1.25, 0.011] mean log|psi| 41.75
