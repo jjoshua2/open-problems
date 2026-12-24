@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**198 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**249 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -374,3 +374,61 @@ All ten MAG k18_r7 rows retain their historical original independent estimates. 
 | Heisenberg/kagome-20x20_1200_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −538838669/250000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
 | Heisenberg/kagome-24x24_1728_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −4849548021/1562500 (Pauli) | KAG-EXT344906 | attributed; reproduced |
 | Heisenberg/kagome-28x28_2352_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −26403094781/6250000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+
+## SQ16-4S — original square-lattice nearest-neighbor multispin bound (Dec 24)
+
+[Exact local PSD witness, code, finite mapping, official metadata source SHAs, result table, logs and historical screens](https://github.com/jjoshua2/open-problems/tree/b74f4410838bfa4ea42c0c03808ed592914a848f/research/certified-square-spin-multispin). The 16-spin local Hamiltonian adds eleven balanced four-spin exchange-product gauge terms; every exact D4 and translated orbit sum cancels. Independent replay of all ten projected positive-semidefinite Gram blocks returned **−337691/480000 = −0.7035229166666667 physical S·S/site**, improving the simple five-site cross −0.75. For periodic L×L square cells L≥4, check injectivity and exact bond coverage. For open L×L cells, average the open ground density over SU(2), tile four independently twirled copies into a 2L×2L periodic torus and use the vanishing intertile spin expectations; hence the periodic lower bound also bounds the open energy per site. Where the independently exact degree-star bound −(4L(L−1)+2N)/(8N) is stronger, use it (three small O cases). These are 51 new registry entries, 27 P and 24 O, including one exact ED calibration; 48 use the multispin certificate. Exclude tilted or unconfirmed 38, 40 and 50-site square entries. Neither extrapolated infinite values nor J1J2 screening results replace existing bounds. No claim of exceeding the much stronger thermodynamic LTS pending −0.673596411 or published finite numerical SDP comparators. QMBL Pauli total = 4N E/site.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_100_O | -7/10 S·S | -280 (Pauli) | SQ-STAR-O | ready |
+| Heisenberg/square_100_P | -337691/480000 S·S | -337691/1200 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1024_O | -337691/480000 S·S | -5403056/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1024_P | -337691/480000 S·S | -5403056/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1296_O | -337691/480000 S·S | -9117657/2500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1296_P | -337691/480000 S·S | -9117657/2500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_144_O | -337691/480000 S·S | -1013073/2500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_144_P | -337691/480000 S·S | -1013073/2500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1600_O | -337691/480000 S·S | -337691/75 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1600_P | -337691/480000 S·S | -337691/75 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_16384_O | -337691/480000 S·S | -86448896/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_16_P | -337691/480000 S·S | -337691/7500 (Pauli) | SQ16-4S | ED calibration |
+| Heisenberg/square_1936_O | -337691/480000 S·S | -40860611/7500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_1936_P | -337691/480000 S·S | -40860611/7500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_196_O | -337691/480000 S·S | -16546859/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_196_P | -337691/480000 S·S | -16546859/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_2116_O | -337691/480000 S·S | -178638539/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_2304_O | -337691/480000 S·S | -4052292/625 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_2304_P | -337691/480000 S·S | -4052292/625 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_2500_O | -337691/480000 S·S | -337691/48 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_256_O | -337691/480000 S·S | -1350764/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_256_P | -337691/480000 S·S | -1350764/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_2704_O | -337691/480000 S·S | -57069779/7500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_2704_P | -337691/480000 S·S | -57069779/7500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_3136_P | -337691/480000 S·S | -16546859/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_324_O | -337691/480000 S·S | -9117657/10000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_324_P | -337691/480000 S·S | -9117657/10000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_3600_P | -337691/480000 S·S | -1013073/100 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_36_O | -2/3 S·S | -96 (Pauli) | SQ-STAR-O | ready |
+| Heisenberg/square_36_P | -337691/480000 S·S | -1013073/10000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_400_O | -337691/480000 S·S | -337691/300 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_400_P | -337691/480000 S·S | -337691/300 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_4096_O | -337691/480000 S·S | -21612224/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_4096_P | -337691/480000 S·S | -21612224/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_484_O | -337691/480000 S·S | -40860611/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_484_P | -337691/480000 S·S | -40860611/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_5184_P | -337691/480000 S·S | -9117657/625 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_576_O | -337691/480000 S·S | -1013073/625 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_576_P | -337691/480000 S·S | -1013073/625 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_6400_P | -337691/480000 S·S | -1350764/75 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_64_O | -11/16 S·S | -176 (Pauli) | SQ-STAR-O | ready |
+| Heisenberg/square_64_P | -337691/480000 S·S | -337691/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_676_O | -337691/480000 S·S | -57069779/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_676_P | -337691/480000 S·S | -57069779/30000 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_7744_P | -337691/480000 S·S | -40860611/1875 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_784_O | -337691/480000 S·S | -16546859/7500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_784_P | -337691/480000 S·S | -16546859/7500 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_900_O | -337691/480000 S·S | -1013073/400 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_900_P | -337691/480000 S·S | -1013073/400 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_9216_O | -337691/480000 S·S | -16209168/625 (Pauli) | SQ16-4S | ready |
+| Heisenberg/square_9216_P | -337691/480000 S·S | -16209168/625 (Pauli) | SQ16-4S | ready |
