@@ -91,9 +91,10 @@ class Engine:
         o = s.run(p, x, 2)[3]
         return o[:, np.concatenate([np.arange(*s.where[k]) for k in keys])]
 
-    def sample(s, p, x, tau, steps, cap2, seed):
+    def sample(s, p, x, tau, steps, cap2, seed, guide=0.0):
+        """moves with the distribution |psi|^2 (1 + guide |grad ln|psi||^2)"""
         x = np.array(x, float, order='C')
-        a = s.lib.net_sample(s.net, ptr(s.flat(p)), C.c_long(len(x)), ptr(x), C.c_double(tau), int(steps), C.c_double(cap2), C.c_uint64(int(seed)))
+        a = s.lib.net_sample(s.net, ptr(s.flat(p)), C.c_long(len(x)), ptr(x), C.c_double(tau), int(steps), C.c_double(cap2), C.c_uint64(int(seed)), C.c_double(guide))
         return x, a
 
     def energy(s, p, x):

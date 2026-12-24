@@ -60,7 +60,7 @@ void net_run(Net *N, const Re *p, long nw, const double *x, int level, double *l
 }
 
 // drift and diffusion of all electrons at once with accept or reject: steps moves of length tau (bohr^2), drift limited to sqrt(cap2) per bohr
-double net_sample(Net *N, const Re *p, long nw, double *x, double tau, int steps, double cap2, uint64_t seed) {
+double net_sample(Net *N, const Re *p, long nw, double *x, double tau, int steps, double cap2, uint64_t seed, double guide) {
   N->p.assign(p, p + N->np);
   const int D = 2 * N->n;
   const double rs = N->rs, L = N->L * rs;
@@ -90,6 +90,7 @@ double net_sample(Net *N, const Re *p, long nw, double *x, double tau, int steps
         w.run(1), la = w.la;
         V v2{};
         for (int i = 0; i < D; i++) grad[i] = w.gx[i] / (Re)rs, v2 += grad[i] * grad[i];
+        if (guide > 0) la += (Re)0.5 * Log(1 + (Re)guide * v2); // samples |psi|^2 (1 + guide |grad ln|psi||^2), never zero at a zero of psi
         V s = 1 / Sqrt(1 + v2 / c2);
         for (int i = 0; i < D; i++) drift[i] = grad[i] * s;
       };

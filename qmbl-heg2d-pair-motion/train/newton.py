@@ -26,6 +26,10 @@ if __name__ == '__main__':
     ap.add_argument('--soft', type=float, default=0.25, help='lowest excitation energy believed, in units of the lowest kinetic energy of a wave')
     ap.add_argument('--damp', type=float, default=1e-3)
     ap.add_argument('--floor', type=float, default=0.2, help='numbers whose derivative varies less than this move less')
+    ap.add_argument(
+        '--guide', type=float, default=1.0, help='samples |psi|^2 (1 + guide |grad ln|psi||^2 / its median) and weights back: O and E_L diverge at the zeros'
+    )
+    ap.add_argument('--fast', type=float, default=0.15, help='weight of the curvature from a move of a hundredth of the time, added to that of a full move')
     ap.add_argument('--fromavg', type=int, default=1)
     ap.add_argument('--burn', type=int, default=60)
     ap.add_argument('--seed', type=int, default=0)
@@ -51,51 +55,64 @@ if __name__ == '__main__':
     if go_on:
         F, gain, it0, avg, navg = s['F'], float(s['gain']), int(s['it']), s['avg'], int(s['navg'])
 
-    def move(n):
+    order = np.concatenate([np.arange(*E.where[k]) for k in keys])
+
+    def numbers(x):
+        """derivatives of log|psi| over the numbers, and the weight that undoes the guide"""
+        o = E.run(p, x, 2)
+        return o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
+
+    def move(n, guide):
         global x
-        x, ac = E.sample(p, x, mc, n, cap2, rng.integers(2**62))
+        x, ac = E.sample(p, x, mc, n, cap2, rng.integers(2**62), guide)
         return ac
 
-    def spin():
+    def spin(x, w):
         """<S^2> for S_z = 0 with one random up electron per walker: N_down - N_up x sum over the down electrons of psi(swapped) / psi"""
         nd = c.n - c.nup
         y = np.repeat(x.reshape(N, 1, c.n, 2), nd, 1)
-        i, j = rng.integers(c.nup, size=N)[:, None], np.arange(nd)[None]
-        w = np.arange(N)[:, None]
-        y[w, j, i] = x.reshape(N, c.n, 2)[w, c.nup + j]
-        y[w, j, c.nup + j] = x.reshape(N, c.n, 2)[w, i]
+        i, j, k = rng.integers(c.nup, size=N)[:, None], np.arange(nd)[None], np.arange(N)[:, None]
+        y[k, j, i] = x.reshape(N, c.n, 2)[k, c.nup + j]
+        y[k, j, c.nup + j] = x.reshape(N, c.n, 2)[k, i]
         l0, s0 = E.run(p, x, 0)[:2]
         l, sg = E.run(p, y.reshape(-1, 2 * c.n), 0)[:2]
-        q = nd - c.nup * (np.exp(l.reshape(N, nd) - l0[:, None]) * sg.reshape(N, nd) * s0[:, None]).sum(1)
-        return np.clip(q, *np.percentile(q, [0.2, 99.8])).mean()
+        return nd - c.nup * w @ (np.exp(l.reshape(N, nd) - l0[:, None]) * sg.reshape(N, nd) * s0[:, None]).sum(1) / w.sum()
 
     def batch():
         """force, overlaps and curvatures from fresh samples; the walkers end one move further"""
         global x
-        ac = move(a.nst)
-        e, O = E.energy(p, x)[0], E.numbers(p, x, keys)
+        ac = move(a.nst, guide)
+        e = E.energy(p, x)[0]
+        O, w = numbers(x)
         med = np.median(e)
-        ok = abs(e - med) < bad_(c)
-        w = 5 * np.mean(np.clip(abs(e - med), 0, 0.3 * esc(c)))
-        ec = np.clip(e, med - w, med + w)
-        z, _ = E.sample(p, x, mc, 1, cap2, rng.integers(2**62))
-        d = z - x
-        d -= box * np.round(d / box)
-        dO = E.numbers(p, z, keys) - O
-        O -= O.mean(0)
-        g = -(ec - ec.mean()).astype(np.float32) @ O / N
-        for A, B, t in ((S, O, 1.0), (D, dO, 2 * np.mean(d * d))):
+        ok, top = abs(e - med) < bad_(c), 5 * np.mean(np.clip(abs(e - med), 0, 0.3 * esc(c)))
+        ec = np.where(ok, np.clip(e, med - top, med + top), med + top)  # a walker in a spurious pocket is pushed out of it, however low its energy
+        x0, O0 = x, O
+        O = O0 - (w @ O0 / w.sum()).astype(np.float32)
+        g = -(w * (ec - w @ ec / w.sum())).astype(np.float32) @ O / w.sum()
+        Ow = O * np.sqrt(w)[:, None].astype(np.float32)
+        for A in (S, D):
             A *= np.float32(a.memory)
-            A += (B.T @ B) * np.float32((1 - a.memory) / (t * N))
+        S[:] += (Ow.T @ Ow) * np.float32((1 - a.memory) / w.sum())
+        for step, part in ((0.01, a.fast), (1.0, 1.0)):  # a short move for changes of high energy, which the long one cannot tell from 1 / t
+            x, _ = E.sample(p, x0, step * mc, 1, cap2, rng.integers(2**62), guide)
+            d = x - x0
+            d -= box * np.round(d / box)
+            Oz, v = numbers(x)
+            v = np.sqrt(v * w)
+            Oz = (Oz - O0) * np.sqrt(v)[:, None].astype(np.float32)
+            D[:] += (Oz.T @ Oz) * np.float32((1 - a.memory) * part / (2 * v @ (d * d).mean(1)))
         W[0] = a.memory * W[0] + 1 - a.memory
-        x0, x = x, z
-        return ac, e, ok, g.astype(float), O, x0
+        m = w * ok / (w * ok).sum()
+        E0 = m @ e
+        return ac, E0, np.sqrt(m @ (e - E0) ** 2), np.sqrt((m**2) @ (e - E0) ** 2), ok, g.astype(float), O, x0, w
 
     def save_(it):
+        y, _ = E.sample(p, x, mc, 20, cap2, rng.integers(2**62))  # back to |psi|^2
         save(
             f,
             cfg=json.dumps(kw),
-            x=x,
+            x=y,
             it=it,
             key=np.asarray(jax.random.PRNGKey(it)),
             prev=np.zeros(P),
@@ -108,19 +125,28 @@ if __name__ == '__main__':
             **{'p_' + k: np.asarray(v) for k, v in p.items()},
         )
 
-    move(a.burn)
+    move(a.burn, 0.0)
+    guide = a.guide / np.median((E.run(p, x, 1)[2] ** 2).sum(1))
+    move(a.burn, guide)
     Fw = 0
     for i in range(a.warm):
-        ac, e, ok, g, O, x0 = batch()
-        Fw = Fw + g / a.warm
+        Fw = Fw + batch()[5] / a.warm
     if not go_on:
         F = Fw
     print('%d numbers; first force and curvature from %d batches, t %.0f' % (P, a.warm, time.time() - T0), flush=True)
-    c_ = np.zeros(P)
     tck = time.time()
+    past = []  # the last states with a normal spread of the energy
     for it in range(it0, a.iters):
         t0 = time.time()
-        ac, e, ok, g, O, x0 = batch()
+        ac, E0, sd, err, ok, g, O, x0, w = batch()
+        if len(past) == 5 and (sd > 1.5 * np.median([q[2] for q in past]) or w @ ~ok > 0.003 * w.sum()):
+            p, x, F = past[0][0], past[0][1], 0 * F
+            a.clip, a.share, past = 0.7 * a.clip, 0.7 * a.share, []
+            print(f'{it} back by 5 steps: spread {sd:.4f}, {(~ok).sum()} walkers far off; steps now at most {a.clip:.3f}', flush=True)
+            for _ in range(5):  # fresh force
+                F = F + batch()[5] / 5
+            continue
+        past = (past + [(p, x0, sd)])[-5:]
         mc *= np.exp(0.3 * (ac - 0.65))
         t1 = time.time()
         F = a.mu * F + (1 - a.mu) * g
@@ -136,10 +162,11 @@ if __name__ == '__main__':
         v, l0, u = flat(p, keys), E.value(p, x0), O @ q.astype(np.float32)
         for tr in range(8):  # a step must change log|psi| as the linear model says
             pn = unflat(v + lr * q, p, keys)
-            l = (E.value(pn, x0) - l0)[ok]
+            l = E.value(pn, x0) - l0
             l -= np.median(l)
-            pr, act = lr * float(u[ok].std()), float(np.sqrt(np.mean(np.clip(l, -8 * np.median(abs(l)), 8 * np.median(abs(l))) ** 2)))
-            if act < 1.5 * pr and np.percentile(abs(l), 99) < 6 * pr:
+            pr, top = lr * np.sqrt(w @ u**2 / w.sum()), 8 * np.median(abs(l))
+            act = np.sqrt(w @ np.clip(l, -top, top) ** 2 / w.sum())
+            if act < 1.5 * pr and np.percentile(abs(l), 98) < 6 * pr:
                 break
             lr *= 0.5
         p = pn
@@ -150,10 +177,9 @@ if __name__ == '__main__':
             avg = avg + (v - avg) / navg
         else:
             avg = v
-        eo = e[ok]
         print(
-            f'{it} E {eo.mean()/c.n*1e6:.1f} +- {eo.std()/np.sqrt(N)/c.n*1e6:.1f} bad {(~ok).sum()} sd {eo.std():.4f} acc {ac:.2f} mc {mc:.3f} way {size:.2f} step {pr:.3f}/{act:.3f} still {gain/c.n*1e6:.2f}'
-            + (f' S2 {spin():.2f}' if c.nup * 2 == c.n and it % 5 == 4 else '')
+            f'{it} E {E0/c.n*1e6:.1f} +- {err/c.n*1e6:.1f} bad {(~ok).sum()} sd {sd:.4f} acc {ac:.2f} mc {mc:.3f} way {size:.2f} step {pr:.3f}/{act:.3f} still {gain/c.n*1e6:.2f}'
+            + (f' S2 {spin(x0, w):.2f}' if c.nup * 2 == c.n and it % 5 == 4 else '')
             + f' t {time.time()-T0:.0f} ({t1-t0:.1f},{time.time()-t1:.1f})',
             flush=True,
         )

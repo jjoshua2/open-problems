@@ -5,7 +5,8 @@ carry   SOURCE (a training file or params.npz of any size and density) becomes a
 sr      a few steps of stochastic reconfiguration (vmc.py), 2,048 walkers
 train   Newton steps with the measured curvature of the energy (newton.py), 4,096 walkers; only these remove wrong total spins at low density
 starts  uniform random starts and tight clusters: does any electron stay trapped?
-score   the verifier's own sampler, gates and statistics at full length, twice, then combined"""
+score   the verifier's own sampler, gates and statistics at full length, once per seed (the second one with its second sampler), then combined
+own     our own sampler from random starts, 65,536 samples: a check of the full runs"""
 
 import argparse, json, os, shutil, subprocess, sys, time
 import numpy as np
@@ -97,5 +98,8 @@ for i, seed in enumerate(a.seeds.split(','), 1):
         if failed != ['rhat']:
             break
     open(F(f'score{i}.done'), 'w').write(name + '\n')
-step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'), python=a.python)
-print(open(F('combine.log')).read())
+step('own', 'own.done', 'direct.py', '65536', F('train.npz') + '@avg', START='random')
+print(open(F('own.log')).read())
+if ',' in a.seeds:
+    step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'), python=a.python)
+    print(open(F('combine.log')).read())
