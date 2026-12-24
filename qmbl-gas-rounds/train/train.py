@@ -26,6 +26,7 @@ if __name__ == '__main__':
     ap.add_argument('--share', type=float, default=0.3)
     ap.add_argument('--clip', type=float, default=0.3, help='largest rms change of log|psi| per step')
     ap.add_argument('--memory', type=float, default=0.8)
+    ap.add_argument('--most', type=float, default=1.0, help='largest change of log|psi| of any walker per step')
     ap.add_argument('--ridge', type=float, default=1e-3)
     ap.add_argument('--settle', type=float, default=0.5, help='share of the steps before the mean of the numbers begins')
     ap.add_argument('--fix', default='', help='numbers that stay as they are, for example H0,V0')
@@ -49,7 +50,7 @@ if __name__ == '__main__':
         move(10)
     print('%d numbers, %d free; burnt in, t %.0f' % (E.size, P, time.time() - T0), flush=True)
     S, D, F, W = np.zeros((P, P)), np.zeros((P, P)), np.zeros(P), 0.0
-    avg, navg, log, sizes = 0.0, 0, [], []
+    avg, navg, log, seen = 0.0, 0, [], []
 
     def tame(a):  # rows far larger than the others belong to walkers next to a zero of psi; as they are, a single one can turn the whole step
         r = np.sqrt((a**2 / ((a**2).mean(0) + 1e-300)).mean(1))
@@ -66,11 +67,12 @@ if __name__ == '__main__':
         w = 10 * np.median(abs(e - med))
         ok = abs(e - med) < w
         ec = np.clip(e, med - w, med + w)
-        O0 = tame(O - O.mean(0))
+        O0 = O - O.mean(0)
+        seen = [*seen[-5:], O0]
+        O0 = tame(O0)
         g = -(ec - ec.mean()) @ O0 / N
         y, _, _ = E.sample(p, x, tau, 1, rng.integers(2**62))
         dO = tame(E.run(p, y, 2)[3][:, free] - O)
-        before = S, D, F, W
         dd = (y - x) ** 2
         W = a.memory * W + 1
         S, D, F = a.memory * S + O0.T @ O0 / N, a.memory * D + dO.T @ dO / N / (2 * dd.mean()), a.memory * F + g
@@ -78,13 +80,21 @@ if __name__ == '__main__':
         sc = np.sqrt(np.diag(S) / W) + 1e-12
         M = D / W / sc / sc[:, None]
         M[np.diag_indices(P)] += a.ridge * np.median(np.diag(M))
-        q = np.linalg.solve(M, F / W / sc) / sc
-        gain, size = F @ q / W, np.sqrt(q @ S @ q / W)
-        if len(sizes) > 4 and size > 0.3 + 4 * np.median(sizes[-9:]):  # an accident: leave these samples out
-            (S, D, F, W), q, gain = before, 0 * q, 0.0
-        else:
-            sizes.append(size)
-        lr = min(a.share * W * (1 - a.memory), a.clip / size)  # the first steps rest on few samples
+        V, few, many = np.concatenate(seen) / sc, np.zeros((0, P)), np.zeros(0)
+        kap = np.median(np.diag(M)) / N
+        for _ in range(12):  # log|psi| of no walker may change by more than `most`: numbers that only a few walkers feel (pairs very close together) would else run away
+            q = np.linalg.solve(M + (few * many[:, None]).T @ few * kap, F / W / sc)
+            size = np.sqrt((q / sc) @ S @ (q / sc) / W)
+            lr = min(a.share * W * (1 - a.memory), a.clip / size)  # the first steps rest on few samples
+            d = abs(V @ q) * lr
+            if d.max() < 1.3 * a.most:
+                break
+            big = d > a.most
+            weight = np.zeros(len(V)) if not len(many) else weight
+            weight = np.where(big, np.maximum(weight, 1) * d / a.most, weight)
+            few, many = V[weight > 0], weight[weight > 0]
+        q = q / sc
+        gain = F @ q / W
         F = F - lr * D @ q
         v = E.flat(p)
         v[free] += lr * q
@@ -95,7 +105,7 @@ if __name__ == '__main__':
         log.append((e[ok].mean() / n * 1e6, e[ok].std() / np.sqrt(ok.sum()) / n * 1e6))
         t4 = time.time()
         print(
-            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} still {gain / n * 1e6:.2f}'
+            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
             f' mix {" ".join("%.2f" % v for v in p["t"])} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
             flush=True,
         )
