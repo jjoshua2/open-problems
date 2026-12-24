@@ -1,0 +1,23 @@
+{
+  "N": 90,
+  "Nup": 45,
+  "Ndn": 45,
+  "stretch": "19/20",
+  "grid": 6317,
+  "orbits": 828,
+  "radius_shells": 622,
+  "active_q_radius_count": 3879,
+  "kinetic_integer_sum_each_spin": 320,
+  "kinetic_Ha_per_e_lower": 0.49644920945616483,
+  "kinetic_Ha_per_e_upper": 0.49644920945616483,
+  "scale_audits": [
+    {
+      "scale": "73796819/100000000",
+      "norm_upper": 0.9999959989073276,
+      "norm_lower": 0.9999959989073276
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG2D/square_90_P_45_45_30": "272658c2b3e5e2af0c4323484c81e1c9b337c55f"
+  }
+}
