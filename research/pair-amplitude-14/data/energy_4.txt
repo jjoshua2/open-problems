@@ -1,0 +1,1 @@
+seed 21 samples 200000 : c.txt E -0.0828373 +- 0.0000038 var/N 0.00005 spread 4.503

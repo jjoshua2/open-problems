@@ -8,7 +8,7 @@ log psi  = U + log|det M(y)|
 U        = sum_pairs [cusp R e^{-R^2} + sum_w u_w g_w] + shells of |rho_q|^2 (charge, spin) + cap(three-electron field)
 y_i      = x_i + sum_j [sum_w h_w g_w s_ij + flow k sin k d_ij],   M_ij = sum_q w_q cos q.(y_i - y_j)
 log psi' = log psi - T A(x + drift for S/2),  A = w tanh(q/w),  q = (E_L - m)/(1 + |grad log psi|^2/c)"""
-import itertools, numpy as np, jax, jax.numpy as jnp
+import os, itertools, numpy as np, jax, jax.numpy as jnp
 jax.config.update("jax_enable_x64", True)
 NL = 96  # room for classes of lifts
 A0 = .2  # softening of contacts inside the factor, in rs
@@ -48,7 +48,7 @@ class Cell:
         w = waves(20); m = (w**2).sum(1); s.occ = w[:(s.U - 1) // 2]; u = np.unique(m); s.sh = w[m <= u[7]]; s.shi = np.searchsorted(u, (s.sh**2).sum(1)); top = (s.occ**2).sum(1).max()
         assert (m <= top).sum() == len(s.occ), "not a closed shell"
         left = [q for q in u if q > top][:3]; s.pair = w[np.isin(m, left)]; s.pi = np.searchsorted(left, (s.pair**2).sum(1)); s.orb = np.concatenate([[[0, 0, 0]], s.occ, s.pair]) * s.k
-        s.add_lifts(reach or (8 if N < 20 else 6))
+        s.add_lifts(reach or int(os.environ.get("REACH", 8 if N < 20 else 6)))
         # potential = 1/sqrt(2 tau) + a smooth remainder in cosine stars, fitted once to the exact sum
         s.vw = waves(vm); mm = (s.vw**2).sum(1); star = [tuple(sorted(map(abs, q))) for q in s.vw.tolist()]; names = sorted(set(star)); ix = np.array([names.index(q) for q in star])
         D = np.random.default_rng(0).random((6000, 3)) * s.L; D[:1500] *= .15; v = 1 - np.cos(s.k * D); y = ewald(s.L, D) - 1 / near(v, s.k)

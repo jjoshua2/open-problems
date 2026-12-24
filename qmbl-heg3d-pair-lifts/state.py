@@ -111,7 +111,7 @@ def log_psi(C, table, empty, P, x):
     for z in (y[:n], y[n:]):
         F = jnp.exp(1j * k * z @ C.occupied.T)
         phase_, log_ = jnp.linalg.slogdet(F)
-        ratio.append(jnp.linalg.solve(F, jnp.exp(1j * k * z @ empty.T)))
+        ratio.append(jnp.linalg.inv(F) @ jnp.exp(1j * k * z @ empty.T))  # much faster on CPU than solve in a batch
         sign, value = sign * phase_, value + log_
     a, A, b, B, q = table.T
     S = 1 + ((ratio[0][a, A] * ratio[1][b, B]).real * P["lift"][q]).sum()

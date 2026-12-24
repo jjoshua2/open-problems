@@ -27,7 +27,7 @@ def step(g, P, X, on, chains, guide, ridge=.3, damp=.1, h=1e-4, seed=0, old=Fals
     for t in (.15, .3, .6, 1.):
         z = th.copy(); z[on] += t * dt; q = g.ev(g.unflat(z), X); v = 2 * (q["val"] - o["val"]); v = w * np.exp(v - v.max()).reshape(chains, -1); eq = np.clip(q["E"], *lim); c = (v * (eq - b0).reshape(chains, -1)).sum(1) / v.sum() - (w * (e0 - b0).reshape(chains, -1)).sum(1) / w.sum(); ess = v.sum()**2 / (v**2 / w).sum() / w.sum()
         if ess > .4 and c.sum() < best[1]: best = (t, c.sum(), c.std() * np.sqrt(chains), ess)
-    c = (w * e.reshape(chains, -1)).mean(1) / w.mean(1); return dt, best, f @ dt, (c.mean(), c.std() / np.sqrt(chains), np.sqrt((W * (e - E)**2).mean()))
+    c = (w * (e - E).reshape(chains, -1)).mean(1) / w.mean(); return dt, best, f @ dt, (E, c.std() / np.sqrt(chains), np.sqrt((W * (e - E)**2).mean()))
 def run(g, P, names, its, x, tau, seed, draws=32, thin=4, ridge=.3, damp=.1, old=False, save=None):
     on = masks(g, names); th = g.flat(P); keep = []; hist = []; t0 = time.time(); guide = 1 / (2 * np.median(g.ev(P, x)["g2"])); g.sample(P, x[:1], 0, 1, 1, 1, tau)
     for it in range(its):
