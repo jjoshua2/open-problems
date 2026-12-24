@@ -26,7 +26,7 @@
 <text x="870" y="1010" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
 <text x="16" y="252" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3D gas</text>
 <text x="176" y="252" font-size="13" fill="#666666" text-anchor="end" font-weight="400">89</text>
-<circle cx="635.658" cy="248" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="632.812" cy="248" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="635.963" cy="264" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="658.491" cy="248" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="665.853" cy="256" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
@@ -135,7 +135,7 @@
 <circle cx="710.981" cy="444" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="711.771" cy="476" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="715.313" cy="452" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="716.343" cy="468" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="717.006" cy="468" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="718.902" cy="484" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="721.42" cy="460" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="721.861" cy="444" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>

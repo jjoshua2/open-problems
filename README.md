@@ -48,7 +48,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 4 | 64 | 29 |  | 18 | 0.37% | 407 |
+| 2D gas | 73 | 73 | 4 | 64 | 30 |  | 18 | 0.37% | 407 |
 | 3D gas | 249 | 249 | 149 | 32 | 13 |  | 27 | 0.47% | 119 |
 | Hubbard | 119 | 118 | 25 | 15 | 1 |  | 12 | 0.8% | 44 |
 | J1-J2 | 97 | 91 | 8 | 2 | 2 |  | 18 | 0.075% | 10 |

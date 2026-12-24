@@ -35,9 +35,9 @@
 <text x="424.7" y="161" font-size="13" fill="#191919" text-anchor="start" font-weight="400">69</text>
 <text x="16" y="185" font-size="13" fill="#191919" text-anchor="start" font-weight="400">14 electrons, 3D</text>
 <rect x="190" y="173" width="87.1" height="16" rx="0" fill="#257de0"/>
-<rect x="279.1" y="173" width="64" height="16" rx="0" fill="#c2c2c2"/>
-<path d="M345.1 173h45.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-45.5z" fill="#f47230"/>
-<text x="401.6" y="185" font-size="13" fill="#191919" text-anchor="start" font-weight="400">62</text>
+<rect x="279.1" y="173" width="67.3" height="16" rx="0" fill="#c2c2c2"/>
+<path d="M348.4 173h45.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-45.5z" fill="#f47230"/>
+<text x="404.9" y="185" font-size="13" fill="#191919" text-anchor="start" font-weight="400">63</text>
 <text x="16" y="209" font-size="13" fill="#191919" text-anchor="start" font-weight="400">54 electrons, 3D</text>
 <rect x="190" y="197" width="70.6" height="16" rx="0" fill="#257de0"/>
 <rect x="262.6" y="197" width="64" height="16" rx="0" fill="#c2c2c2"/>

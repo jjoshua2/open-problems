@@ -43,7 +43,7 @@ HEG2D/square_42_P_21_21_5,entered,-0.15019982,8.39e-06,passed,142,log/2026-12-23
 HEG2D/square_42_P_21_21_50,entered,-0.01978663,3.7e-07,passed,20,log/2026-12-23-Q-04-42b50-Claude.md
 HEG2D/square_57_P_57_0_10,entered,-0.08459854,2.06e-06,sampling,54,log/2026-12-23-X-refit-57p10-CLAUDE.md
 HEG2D/square_57_P_57_0_20,entered,-0.0462255357116,3.01048138709e-06,sampling,66,log/2026-12-24-X-refit-57p20-muse-MUSE.md
-HEG2D/square_57_P_57_0_30,entered,-0.03190836935631535,2.2531779049304994e-06,sampling,133,log/2026-12-24-X-refit-57p30-muse-MUSE.md
+HEG2D/square_57_P_57_0_30,entered,-0.03190969,4.9e-07,passed,133,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_57_P_57_0_40,entered,-0.02441726,9.03e-06,sampling,115,RESULTS.md
 HEG2D/square_57_P_57_0_5,entered,-0.14366784,3.61e-06,passed,110,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_57_P_57_0_75,entered,-0.01347152,1.5e-07,passed,177,log/2026-12-23-Q-04-full-checks-Claude.md
@@ -224,7 +224,7 @@ HEG3D/sc_246_P_123_123_1,started,,,,,claims/Q-14.md
 HEG3D/sc_246_P_123_123_10,started,,,,,claims/Q-14.md
 HEG3D/sc_246_P_123_123_20,started,,,,,claims/Q-14.md
 HEG3D/sc_246_P_123_123_5,started,,,,,claims/Q-14.md
-HEG3D/sc_38_P_19_19_0.5,not submitted,3.208184,0.000155,sampling,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
+HEG3D/sc_38_P_19_19_0.5,not submitted,3.208265,0.00014,sampling,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
 HEG3D/sc_38_P_19_19_1,not submitted,0.525319,7.1e-05,sampling,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
 HEG3D/sc_38_P_19_19_2,started,,,,,claims/X-dense-3d-14-38.md
 HEG3D/sc_54_P_27_27_10,not submitted,-0.0544197,1.33e-05,sampling,,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
@@ -234,7 +234,7 @@ HEG3D/sc_54_P_27_27_20,not submitted,-0.0320201,5.2e-06,sampling,,log/2026-12-24
 HEG3D/sc_54_P_27_27_3,started,,,,,claims/X-dress-3d-54.md
 HEG3D/sc_54_P_27_27_4,started,,,,,claims/X-dress-3d-54.md
 HEG3D/sc_54_P_27_27_5,not submitted,-0.0790135,2.92e-05,sampling,,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
-HEG3D/sc_54_P_27_27_50,not submitted,-0.01424169,2.1e-06,sampling,,log/2026-12-23-N-01-MUSE.md
+HEG3D/sc_54_P_27_27_50,not submitted,-0.0144443,7e-06,sampling,,log/2026-12-24-X-joint-3d-high-rs-Hubbard.md
 HEG3D/sc_54_P_27_27_7.5,not submitted,-0.0654457,4.6e-06,sampling,,log/2026-12-24-X-dress-3d-54-CLAUDE.md
 HEG3D/sc_66_P_33_33_1,entered,0.57190954,3.394e-05,passed,145,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG3D/sc_66_P_33_33_10,entered,-0.05377153,2.7e-06,short run,140,log/2026-12-23-Q-04-full-checks-Claude.md
