@@ -12,7 +12,7 @@ Put these files over `research/hubbard-backflow` (branch `claude/project-thread-
     python3 scale.py w.npz f.npz response_12x12.npz q.npz      # one number for the carried coefficients
     python3 make.py q.npz package 288 1                        # verifier files, sites in the order of the verifier's tilted square
 
-`verifier-tilted-hubbard.patch` lets verifier v1.14.3 (83528b6) build the cell, which it refuses although QMBL lists it as supported; `verifier-issue.md` is the text for the maintainers.
+`verifier-tilted-hubbard.patch` lets verifier v1.14.3 (83528b6) build the cell, which it refuses although QMBL lists it as supported; `verifier-issue.md` is the text for the maintainers, filed on 2026-12-24 as [verifier issue 9](https://github.com/quantum-many-body-leaderboard/verifier/issues/9).
 
 `entry/` holds the verifier files of the three states: `host_state.py` with `host.cpp`, `prf.cpp` and `cbf.cpp`, and per cell `instance.json`, `state.npz`, `configs.npz` (for `logpsi-check`). They run with the patched verifier:
 
