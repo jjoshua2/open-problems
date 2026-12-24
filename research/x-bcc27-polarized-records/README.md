@@ -109,3 +109,50 @@ verifier score of a new state. No record beaten.
 
 Next: rescale the SR direction (for example by parameter standard deviations, or a larger cap with the line search
 rejecting bad steps), start three-body parameters away from zero, and keep RSS down (fewer draws).
+
+## Follow-up, 2026-12-24 08:39-09:20 ET: column-normalized SR, fluid vs crystal orbitals
+
+### Crystal-orbital bug
+`sites()` built the 27 crystal sites as g @ A with A the supercell vectors, so all 27 Gaussians sat on one site
+(1 unique site of 27). Fixed to g @ (A/3): 27 distinct primitive bcc sites, nearest-site distance 1.7589 rs units.
+Crystal results before this fix are meaningless.
+
+### SR change (`train_sr.py`)
+Column-normalized O (scale_k = sqrt(mean O_k^2 + 1e-6)), SVD cut 1e-5, damp 0.03, step cap q99.9(d log|psi|) <= 0.5 and
+sqrt(dx^T S dx) <= 0.3, reweighted line search over scales 1 ... 1/128 (ESS > 0.5 and lower reweighted E), 16 chains x 4 draws.
+Peak RSS about 1.3-1.45 GB, still above the 1.2 GB target.
+
+### Unoptimized starts, own VMC, 16 chains (uHa/e)
+| rs | fluid (old it14 params, new distances) | crystal (cusp only, fixed sites) | listed |
+|---|---|---|---|
+| 30 | -21489.5 +- 69.4 | -21185.5 +- 50.4 | -22541(5) |
+| 70 | -10291.3 +- 18.8 | -10320.1 +- 17.1 (R-hat 1.21) | -10693(3) |
+The unoptimized crystal is not dramatically lower than the fluid at rs 30 or 70.
+
+Starting three-body parameters at +-0.02 raised the rs 30 energy from about -21340 to -15822 at round 1; training then
+recovered. Later runs started three-body terms at zero.
+
+### Training and independent VMC (32 chains x 16 draws), uHa/e
+rs 30 fluid, from old it14 parameters: 34 rounds, best independent value it32 (parameters before update 33).
+| state | start | E | split R-hat |
+|---|---|---:|---:|
+| it21 | uniform | -22319.6 +- 23.8 | 1.007 |
+| it23 | uniform | -22325.7 +- 16.3 | 1.007 |
+| it24 | uniform | -22362.9 +- 12.4 | 0.994 |
+| it24 | crowded 0.3 | -22369.3 +- 14.1 | 1.000 |
+| it32 | uniform | -22426.99 +- 10.0 | 0.980 |
+| it32 | crowded 0.15 | -22410.2 +- 11.9 | 1.010 |
+Listed -22541(5). it32 is 114 above the listed value.
+
+rs 70 crystal, from scratch: training -10339, -10417, -10389, -10458, -10514, then unstable (-10944 +- 679, -8493 +- 1424, -6755 +- 1781).
+Independent VMC: it4 -10471.6 +- 8.4 (R-hat 1.22), it5 +2109 +- 1560 (broken). Worse than the fluid.
+
+rs 70 fluid, warm start from rs 30 it24: start -10598.3 +- 5.1; trained it11 -10634.4 +- 4.5, it12 -10634.1 +- 3.2,
+it13 -10617.8 +- 7.2 (R-hat 1.02-1.03). Listed -10693(3). Best is 59 above.
+
+rs 50 fluid, warm start from rs 30 it24: start -14383.1 +- 8.0 (listed -14478(4)); training stayed near -14400 to -14430,
+then jumped to about -13000 at rounds 17-18. Not better than the start.
+
+rs 90 and rs 10, rs 30 it24 parameters transferred: rs 90 -8417.9 +- 4.8 (listed -8496(1)); rs 10 -47778.6 +- 147.4 (listed -50320(5)).
+
+No state is below its listed value. No verifier run was launched. Dense rs 1, 2, 5 and Claude's branch were not checked.

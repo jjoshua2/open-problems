@@ -118,8 +118,10 @@ def logU(C, P, x):
     return .5 * (u * C.off).sum() + S0 @ P["p"][C.shi] + three_body(C, P, x, S0)
 
 def sites(C):
+    # FIXED 2026-12-24: the 27 crystal sites are the primitive bcc lattice points of the 3x3x3 supercell,
+    # spaced by A/3. The old code used g @ A (supercell vectors), which put all 27 orbitals on one site.
     g = np.array(list(itertools.product(range(3), repeat=3)), float)
-    R = g @ C.A
+    R = g @ (C.A / 3)
     # centre
     R = minimg_np(C, R - R.mean(0))
     return R

@@ -7,9 +7,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bcc27 as b, jax, jax.numpy as jnp
 from jax.flatten_util import ravel_pytree
 rs = float(sys.argv[1]); out = sys.argv[2]; rounds = int(sys.argv[3]); MAXSEC = float(os.environ.get("MAXSEC", 1e9))
-chains = int(os.environ.get("CHAINS", 16)); draws = int(os.environ.get("DRAWS", 8))
-seed0 = int(os.environ.get("SEED", 21)); damp = float(os.environ.get("DAMP", 0.03)); capstep = float(os.environ.get("CAP", 0.01))
-trunc = float(os.environ.get("TRUNC", 1e-3)); reeq = int(os.environ.get("REEQ", 8))
+chains = int(os.environ.get("CHAINS", 16)); draws = int(os.environ.get("DRAWS", 4))
+seed0 = int(os.environ.get("SEED", 21)); damp = float(os.environ.get("DAMP", 0.03)); capstep = float(os.environ.get("CAP", 0.5))
+trunc = float(os.environ.get("TRUNC", 1e-5)); capsr = float(os.environ.get("CAPSR", 0.3)); reeq = int(os.environ.get("REEQ", 8))
 crystal = os.environ.get("CRYSTAL", "0") == "1"
 C = b.Cell(rs); P0 = b.init(C, crystal)
 FREE = os.environ.get("FREE", "u h p flow cusp fs f0 fv ft" + (" la" if crystal else "")).split()
@@ -50,15 +50,21 @@ def tune(th, x, lp, key, step):
         else: break
     return step
 def sr_dir(th, X):
+    """Column-normalized damped SR: O_k / scale_k, S_norm, solve (S_norm + damp I) dx_norm = -f_norm on modes
+    >= trunc * max eigenvalue, dx = dx_norm / scale. Returns dx and the column scales."""
     E = np.asarray(E_b(th, X)); O = np.asarray(O_b(th, X)); n = len(X)
     md = np.median(E); s = 1.4826 * np.median(np.abs(E - md)) + 1e-12; ec = np.clip(E, md - 10 * s, md + 10 * s)
-    Oc = (O - O.mean(0)) * MASK; f = (Oc * (ec - ec.mean())[:, None]).mean(0)
-    S = Oc.T @ Oc / n
+    Oc = (O - O.mean(0)) * MASK
+    scale = np.sqrt((Oc ** 2).mean(0) + 1e-6)
+    On = Oc / scale
+    f = (On * (ec - ec.mean())[:, None]).mean(0)
+    S = On.T @ On / n
     w, V = np.linalg.eigh(S)
     keep = (w >= trunc * w.max()) & (w > 0)
-    coef = (V[:, keep].T @ f) / (w[keep] * (1 + damp))
-    dt = -(V[:, keep] @ coef) * MASK
-    return dt, E, int(keep.sum()), len(w)
+    coef = (V[:, keep].T @ f) / (w[keep] + damp)
+    dxn = -(V[:, keep] @ coef)
+    dt = dxn / scale * MASK
+    return dt, E, int(keep.sum()), len(w), S, scale
 def wmean_se(E, lw, chains):
     lw = lw - lw.max(); w = np.exp(lw); ess = w.sum() ** 2 / (w ** 2).sum() / len(w)
     m = (w * E).sum() / w.sum()
@@ -78,10 +84,20 @@ else:
     if os.environ.get("INIT"):
         z = np.load(os.environ["INIT"]); Pi = {k: np.array(z[k] if k in z.files else P0[k], float) for k in P0}
         tb = float(os.environ.get("TBSCALE", 1.0))
+        if os.environ.get("TBINIT"):
+            rngi = np.random.default_rng(seed0 + 7)
+            for k in ("fs", "f0", "fv", "ft"):
+                if np.all(np.asarray(Pi[k]) == 0): Pi[k] = float(os.environ["TBINIT"]) * rngi.choice([-1.0, 1.0], size=np.shape(Pi[k]))
         for k in ("fs", "f0", "fv", "ft"): Pi[k] = Pi[k] * tb
         th = ravel_pytree({k: jnp.asarray(Pi[k], float) for k in P0})[0]
     else:
-        th = flat0
+        Pinit = {k: np.array(v, float) for k, v in P0.items()}
+        if os.environ.get("TBINIT"):
+            rngi = np.random.default_rng(seed0 + 7)
+            for k in ("fs", "f0", "fv", "ft"):
+                Pinit[k] = float(os.environ["TBINIT"]) * rngi.choice([-1.0, 1.0], size=np.shape(Pinit[k]))
+        if os.environ.get("LA"): Pinit["la"] = np.array(float(os.environ["LA"]))
+        th = ravel_pytree({k: jnp.asarray(Pinit[k], float) for k in P0})[0]
     done = 0; hist = []; its = []
     key = jax.random.key(seed0)
     if os.environ.get("START", "uniform") == "uniform":
@@ -98,14 +114,15 @@ if done == 0:
 for it in range(done, done + rounds):
     x, lp, key, xs, acc = sample(th, x, lp, key, 2, draws, 2, step)
     X = xs.reshape(-1, NC)
-    dt, E, nk, npar = sr_dir(th, X)
+    dt, E, nk, npar, Sn, scale = sr_dir(th, X)
     Oc_ = np.asarray(O_b(th, X)); Oc_ = (Oc_ - Oc_.mean(0)) * MASK
     q = np.quantile(np.abs(Oc_ @ dt), .999)          # size of the change in log|psi| (99.9th percentile)
-    r0 = min(1.0, capstep / max(q, 1e-12))
+    snorm = float(np.sqrt(max((dt * scale) @ Sn @ (dt * scale), 0)))   # sqrt(dx^T S dx), S in original units
+    r0 = min(1.0, capstep / max(q, 1e-12), capsr / max(snorm, 1e-12))
     lp0 = np.asarray(LP_b(th, X))
     m0 = E.mean(); c0 = E.reshape(chains, -1).mean(1); se0 = c0.std(ddof=1) / np.sqrt(chains)
     accepted = None; notes = []
-    for sc in (1.0, 0.5, 0.25, 0.125):
+    for sc in (1.0, 0.5, 0.25, 0.125, 0.0625, 0.03125, 0.015625, 0.0078125):
         thn = th + sc * r0 * jnp.asarray(dt)
         lpn = np.asarray(LP_b(thn, X)); En = np.asarray(E_b(thn, X))
         ok = np.isfinite(En) & np.isfinite(lpn)
@@ -121,10 +138,10 @@ for it in range(done, done + rounds):
     lp = LP_b(th, x)
     for _ in range(reeq): x, lp, key, a = sweep(th, x, lp, key, step)
     if acc < 0.35 or acc > 0.65: step = tune(th, x, lp, key, step); lp = LP_b(th, x)
-    hist.append((float(m0), float(se0), float(E.std()), float(q), float(r0), accepted[1] if accepted else 0.0))
+    hist.append((float(m0), float(se0), float(E.std()), float(q), float(r0), accepted[1] if accepted else 0.0, snorm))
     save(th, it + 1, hist, x, key, step, its)
     tb = unravel(th); tbm = max(float(np.max(np.abs(np.asarray(tb[k])))) for k in ("fs", "f0", "fv", "ft"))
-    print(f"round {it+1:3d} E {m0:11.2f} +- {se0:6.2f} sd {E.std():7.0f} modes {nk}/{npar} q {q:.4f} r0 {r0:.2e} "
+    print(f"round {it+1:3d} E {m0:11.2f} +- {se0:6.2f} sd {E.std():7.0f} modes {nk}/{npar} q {q:.4f} sn {snorm:.3f} r0 {r0:.2e} "
           f"{'acc x'+str(accepted[1]) if accepted else 'REJECT'} [{' '.join(notes)}] tb {tbm:.3f} acc {acc:.2f} [{time.time()-t0:.0f}s]", flush=True)
     if time.time() - t0 > MAXSEC:
         print("time limit reached, checkpoint saved", flush=True); break
