@@ -6,7 +6,7 @@
 #include "rbf.cpp"
 typedef RChain<double> Ch;
 static inline double rest(Ch& c) { return c.factor(); }      // ratio of the bracket for the move prepared last
-static inline int sign(const Ch& c) { return c.sg0() * (c.c0 + c.cs < 0 ? -1 : 1); }
+static inline int sign(const Ch& c) { return c.sg0(); }
 #else
 #include "cbf.cpp"
 typedef Chain<double> Ch;

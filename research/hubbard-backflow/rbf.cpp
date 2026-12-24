@@ -1,4 +1,6 @@
-// Two-body response on the conditioned propagator state of cbf.cpp:  psi(x) = J(x) det[R(x) Phi] (c0 + c . f(x)),  R = P_x B(x) E(x).
+// Two-body response on the conditioned propagator state of cbf.cpp:  psi(x) = J(x) det[R(x) Phi] a(x),  R = P_x B(x) E(x).
+//   a = c0 + c . f(x) (soft = 0). The sum c0 - 1 + c . f = sum_i t_i runs over the sites; on a long cell many small t_i add up and 1 + sum t is a poor stand-in for a product. With soft = w > 0:
+//   a = exp(sum_i s_i) (1 + sum_i (t_i - s_i)),  s = t / (1 + (t / w)^2):  small terms multiply, large ones, which grow like 1 / psi0 next to a zero of psi0, stay linear, so psi stays finite.
 //   G = (b Phi) (R Phi)^-1 (R g) = <c~+_a c~_b>, smoothed by g on the annihilation side and b on the creation side;  f = Wick products of G on a site or a bond, sorted by the
 //   states of the two sites in x and the place in the stripe. Channels and tables are those of loc.cpp (N-04, two-body response), partner sites and hoppings are general here.
 // A move is R' = R + U V with rank n (see cbf.cpp). With T = Phi M^-1, bT = b Phi M^-1, Q = g - T R g, S = 1 + V T U:   G' = G + (bT U) S^-1 (V Q),  Q' = Q - (T U) S^-1 (V Q).
@@ -17,11 +19,11 @@ static void tables() {
   }
   done = true;
 }
-struct RPars { const double *g, *bPhi, *eta; int ns, ncl, nsh; const int *nbS, *shS, *bk, *ycl, *dxy; int ly; };   // g (2L,2L; diagonal in spin), bPhi (2L,N), eta (L); nbS (L,ns) partner sites, shS (ns) table, bk (ns) slot of the reverse displacement, ycl (L) class of a site, dxy (ns,2) displacements, ly column length
+struct RPars { const double *g, *bPhi, *eta; int ns, ncl, nsh; const int *nbS, *shS, *bk, *ycl, *dxy; int ly; double soft; };   // g (2L,2L; diagonal in spin), bPhi (2L,N), eta (L); nbS (L,ns) partner sites, shS (ns) table, bk (ns) slot of the reverse displacement, ycl (L) class of a site, dxy (ns,2) displacements, ly column length
 struct Seg { int i, n, off; };
 template <class R> struct RChain : Chain<R> {
   typedef Chain<R> B0; using B0::m; using B0::L; using B0::N; using B0::C; using B0::KB; using B0::s; using B0::E; using B0::nA; using B0::nC; using B0::nR; using B0::A; using B0::Cc; using B0::Rk; using B0::Rn; using B0::mv; using B0::rowB; using B0::dE; using B0::ul; using B0::un; using B0::kl; using B0::nk; using B0::S; using B0::a; using B0::b; using B0::na; using B0::nb_; using B0::cached; using B0::at; using B0::gu; using B0::X_; using B0::r;
-  const RPars* q; std::vector<double> cft; double c0, cs, csn; std::vector<R> bTr, Q, Gl, Gn, X, Y, bG, EQ, RQ, Cs, pm; std::vector<std::vector<Seg>> sg; std::vector<double> wk1, wk2, wk3; int n;
+  const RPars* q; std::vector<double> cft; double c0, av, an; std::vector<double> ts; std::vector<R> bTr, Q, Gl, Gn, X, Y, bG, EQ, RQ, Cs, pm; std::vector<std::vector<Seg>> sg; std::vector<double> wk1, wk2, wk3; int n;
   void init(const Model* m_, const RPars* q_, const double* coef, double c0_) {
     B0::init(m_); q = q_; c0 = c0_; tables(); const int ns = q->ns; bTr.resize((size_t)N * C); Q.resize((size_t)C * C); Gl.resize((size_t)4 * L * ns); Gn = Gl; X.resize((size_t)RM * C); Y = X; Cs.assign((size_t)16 * ns * L, 0); pm.resize((size_t)8 * L); sg.assign(ns, {});
     for (int d = 0; d < ns; d++) for (int i = 0; i < L; i++) { int o = q->nbS[i * ns + d] - i; auto& v = sg[d]; if (v.size() && v.back().off == o) v.back().n++; else v.push_back({i, 1, o}); }
@@ -34,26 +36,29 @@ template <class R> struct RChain : Chain<R> {
   void setc(int i, int d) { const double* c = &cft[(size_t)((q->ycl[i] * q->nsh + q->shS[d]) * 16 + s[i] * 4 + s[q->nbS[i * q->ns + d]]) * 16]; for (int e = 0; e < 16; e++) Cs[(size_t)(d * 16 + e) * L + i] = (R)c[e]; }
   void patch() { for (int e = 0; e < 2; e++) { int i = e ? b : a; for (int d = 0; d < q->ns; d++) { setc(i, d); setc(q->nbS[i * q->ns + d], q->bk[d]); } } }
   // values of the 16 operators of bond (i, j) from the site blocks g, h, and A = G[(i,.),(j,.)], B = G[(j,.),(i,.)]
-  double contract(const R* G) {
-    double z = 0; const double* e_ = q->eta; const int L_ = L; R *h[4], *Aa[4]; for (int e = 0; e < 4; e++) { h[e] = &pm[(size_t)e * L]; Aa[e] = &pm[(size_t)(4 + e) * L]; } const R *u0 = G, *u1 = G + L, *u2 = G + 2 * L, *u3 = G + 3 * L;
-    static thread_local std::vector<R> ev, ew; ev.assign(e_, e_ + L); ew.resize(L); const R* ei = ev.data(); R* ej = ew.data();
+  double bracket(double* w = nullptr) const {                  // a from the site sums ts; w: d log a / d t_i
+    const double m0 = (c0 - 1) / L, f = q->soft > 0 ? 1 / (q->soft * q->soft) : 0; double S1 = 0, D = 0; if (f == 0) { for (int i = 0; i < L; i++) D += ts[i]; if (w) for (int i = 0; i < L; i++) w[i] = 1 / (c0 + D); return c0 + D; }
+    for (int i = 0; i < L; i++) { const double t = ts[i] + m0, u = t / (1 + f * t * t); S1 += u; D += t - u; }
+    if (w) for (int i = 0; i < L; i++) { const double t = ts[i] + m0, u = f * t * t, d = (1 - u) / ((1 + u) * (1 + u)); w[i] = d + (1 - d) / (1 + D); }
+    return exp(S1) * (1 + D); }
+  double contract(const R* G) { const double* e_ = q->eta; const int L_ = L; R *h[4], *Aa[4]; for (int e = 0; e < 4; e++) { h[e] = &pm[(size_t)e * L]; Aa[e] = &pm[(size_t)(4 + e) * L]; } const R *u0 = G, *u1 = G + L, *u2 = G + 2 * L, *u3 = G + 3 * L;
+    static thread_local std::vector<R> ev, ew, yv; yv.assign(L, 0); R* __restrict yy = yv.data(); ev.assign(e_, e_ + L); ew.resize(L); const R* ei = ev.data(); R* ej = ew.data();
     for (int d = 0; d < q->ns; d++) {
       const R *b0 = G + (size_t)(d * 4) * L, *b1 = b0 + L, *b2 = b1 + L, *b3 = b2 + L; for (int e = 0; e < 4; e++) { perm(d, G + (size_t)e * L, h[e]); perm(d, G + (size_t)(q->bk[d] * 4 + e) * L, Aa[e]); } perm(d, ei, ej); const R* c = &Cs[(size_t)d * 16 * L];
-      const R *h0 = h[0], *h1 = h[1], *h2 = h[2], *h3 = h[3], *A0 = Aa[0], *A1 = Aa[1], *A2 = Aa[2], *A3 = Aa[3]; R y = 0;
-      #pragma omp simd reduction(+ : y)
+      const R *h0 = h[0], *h1 = h[1], *h2 = h[2], *h3 = h[3], *A0 = Aa[0], *A1 = Aa[1], *A2 = Aa[2], *A3 = Aa[3];
+      #pragma omp simd
       for (int i = 0; i < L_; i++) { const R g0 = u0[i], g1 = u1[i], g2 = u2[i], g3 = u3[i], ni = g0 + g3, zi = g0 - g3, xi = ei[i] * (g2 + g1), yi = ei[i] * (g2 - g1), nj = h0[i] + h3[i], zj = h0[i] - h3[i], xj = ej[i] * (h2[i] + h1[i]), yj = ej[i] * (h2[i] - h1[i]), ee = ei[i] * ej[i], p0 = A0[i] * b0[i], p1 = A1[i] * b2[i], p2 = A2[i] * b1[i], p3 = A3[i] * b3[i], q0 = A3[i] * b0[i], q1 = A2[i] * b2[i], q2 = A1[i] * b1[i], q3 = A0[i] * b3[i];
-        y += c[i] * (ni * nj - (p0 + p1 + p2 + p3)) + c[L_ + i] * (zi * zj - (p0 - p1 - p2 + p3)) + c[2 * L_ + i] * (xi * xj - ee * (q0 + q1 + q2 + q3)) + c[3 * L_ + i] * (-yi * yj - ee * (q0 - q1 - q2 + q3)) + c[4 * L_ + i] * (ni * xj - ej[i] * (A1[i] * b0[i] + A0[i] * b2[i] + A3[i] * b1[i] + A2[i] * b3[i])) + c[5 * L_ + i] * (ni * zj - (p0 - p1 + p2 - p3)) + c[6 * L_ + i] * ni + c[7 * L_ + i] * xi + c[8 * L_ + i] * zi; }
-      z += y; if (!d) continue; y = 0;
-      #pragma omp simd reduction(+ : y)
-      for (int i = 0; i < L_; i++) y += c[9 * L_ + i] * b0[i] + c[10 * L_ + i] * (b0[i] * u3[i] - u2[i] * b1[i]) + c[11 * L_ + i] * (b0[i] * h3[i] - b2[i] * h1[i]) + c[12 * L_ + i] * b3[i] + c[13 * L_ + i] * (b3[i] * u0[i] - u1[i] * b2[i]) + c[14 * L_ + i] * (b3[i] * h0[i] - b1[i] * h2[i]) + c[15 * L_ + i] * (b0[i] * b3[i] - b2[i] * b1[i]);
-      z += y;
+        yy[i] += c[i] * (ni * nj - (p0 + p1 + p2 + p3)) + c[L_ + i] * (zi * zj - (p0 - p1 - p2 + p3)) + c[2 * L_ + i] * (xi * xj - ee * (q0 + q1 + q2 + q3)) + c[3 * L_ + i] * (-yi * yj - ee * (q0 - q1 - q2 + q3)) + c[4 * L_ + i] * (ni * xj - ej[i] * (A1[i] * b0[i] + A0[i] * b2[i] + A3[i] * b1[i] + A2[i] * b3[i])) + c[5 * L_ + i] * (ni * zj - (p0 - p1 + p2 - p3)) + c[6 * L_ + i] * ni + c[7 * L_ + i] * xi + c[8 * L_ + i] * zi; }
+      if (!d) continue;
+      #pragma omp simd
+      for (int i = 0; i < L_; i++) yy[i] += c[9 * L_ + i] * b0[i] + c[10 * L_ + i] * (b0[i] * u3[i] - u2[i] * b1[i]) + c[11 * L_ + i] * (b0[i] * h3[i] - b2[i] * h1[i]) + c[12 * L_ + i] * b3[i] + c[13 * L_ + i] * (b3[i] * u0[i] - u1[i] * b2[i]) + c[14 * L_ + i] * (b3[i] * h0[i] - b1[i] * h2[i]) + c[15 * L_ + i] * (b0[i] * b3[i] - b2[i] * b1[i]);
     }
-    return z;
+    ts.resize(L); for (int i = 0; i < L; i++) ts[i] = yv[i]; return bracket();
   }
-  template <class T_> void features(const R* G, const int8_t* st, double w, T_* f) const {     // f += w * raw features, (ncl * nsh, 128)
+  template <class T_> void features(const R* G, const int8_t* st, double w_, T_* f, const double* wt = nullptr) const {     // f += w * raw features, (ncl * nsh, 128)
     const int ns = q->ns; const double* E_ = q->eta; auto gl = [&](int d, int e, int i) { return (double)G[(size_t)(4 * d + e) * L + i]; };
     for (int i = 0; i < L; i++) {
-      const double g0[4] = {gl(0, 0, i), gl(0, 1, i), gl(0, 2, i), gl(0, 3, i)}, ni = g0[0] + g0[3], zi = g0[0] - g0[3], xi = E_[i] * (g0[2] + g0[1]), yi = E_[i] * (g0[2] - g0[1]); const int si = st[i];
+      const double w = wt ? w_ * wt[i] : w_, g0[4] = {gl(0, 0, i), gl(0, 1, i), gl(0, 2, i), gl(0, 3, i)}, ni = g0[0] + g0[3], zi = g0[0] - g0[3], xi = E_[i] * (g0[2] + g0[1]), yi = E_[i] * (g0[2] - g0[1]); const int si = st[i];
       for (int d = 0; d < ns; d++) {
         const int j = q->nbS[i * ns + d], sj = st[j], k = q->bk[d]; const double B[4] = {gl(d, 0, i), gl(d, 1, i), gl(d, 2, i), gl(d, 3, i)}, h[4] = {gl(0, 0, j), gl(0, 1, j), gl(0, 2, j), gl(0, 3, j)}, Az[4] = {gl(k, 0, j), gl(k, 1, j), gl(k, 2, j), gl(k, 3, j)};
         const double nj = h[0] + h[3], zj = h[0] - h[3], xj = E_[j] * (h[2] + h[1]), yj = E_[j] * (h[2] - h[1]), ee = E_[i] * E_[j], uu = Az[0], ud = Az[1], du = Az[2], dd = Az[3];
@@ -71,7 +76,7 @@ template <class R> struct RChain : Chain<R> {
     gemm(0, 0, C, N, N, 1.0, q->bPhi, N, this->M.data(), N, 0.0, bT.data(), N); for (int c = 0; c < C; c++) for (int k = 0; k < N; k++) bTr[(size_t)k * C + c] = (R)bT[(size_t)c * N + k];
     std::vector<double>&T0 = this->W2, &G = Eg; gemm(0, 0, C, C, N, 1.0, T0.data(), N, Rg.data(), C, 0.0, G.data(), C); for (size_t z = 0; z < G.size(); z++) Q[z] = (R)(q->g[z] - G[z]);
     for (int i = 0; i < L; i++) for (int d = 0; d < q->ns; d++) { int j = q->nbS[i * q->ns + d]; for (int e = 0; e < 4; e++) { double v = 0; const double* t = &bT[(size_t)((e >> 1) * L + j) * N]; const int c = (e & 1) * L + i; for (int k = 0; k < N; k++) v += t[k] * Rg[(size_t)k * C + c]; Gl[(size_t)(4 * d + e) * L + i] = (R)v; } }
-    if (cft.size()) { for (int i = 0; i < L; i++) for (int d = 0; d < q->ns; d++) setc(i, d); cs = contract(Gl.data()); } return true;
+    if (cft.size()) { for (int i = 0; i < L; i++) for (int d = 0; d < q->ns; d++) setc(i, d); av = contract(Gl.data()); } return true;
   }
   static void axpy(int n, R f, const R* __restrict x, R* __restrict y) {
     #pragma omp simd
@@ -122,12 +127,12 @@ template <class R> struct RChain : Chain<R> {
       }
     }
   }
-  double factor() { local(); const int oa = s[a], ob = s[b]; s[a] = na; s[b] = nb_; patch(); csn = contract(Gn.data()); s[a] = oa; s[b] = ob; patch(); return (c0 + csn) / (c0 + cs); }
+  double factor() { local(); const int oa = s[a], ob = s[b]; s[a] = na; s[b] = nb_; patch(); an = contract(Gn.data()); s[a] = oa; s[b] = ob; patch(); return an / av; }
   void accept() {                                             // right after factor()
-    const int nn_ = n; B0::accept(); gemm(1, 0, N, C, nn_, (R)-1, X_.data(), N, X.data(), C, (R)1, bTr.data(), C); gemm(0, 0, C, C, nn_, (R)-1, gu.data(), nn_, Y.data(), C, (R)1, Q.data(), C); Gl.swap(Gn); cs = csn; patch();
+    const int nn_ = n; B0::accept(); gemm(1, 0, N, C, nn_, (R)-1, X_.data(), N, X.data(), C, (R)1, bTr.data(), C); gemm(0, 0, C, C, nn_, (R)-1, gu.data(), nn_, Y.data(), C, (R)1, Q.data(), C); Gl.swap(Gn); av = an; patch();
   }
-  double logpsi() const { return B0::logpsi() + log(fabs(c0 + cs)); }
-  int sg0() const { return B0::sg; }
+  double logpsi() const { return B0::logpsi() + log(fabs(av)); }
+  int sg0() const { return av < 0 ? -B0::sg : B0::sg; }
   long nf = 0;
   void sweep(double pswap, double pany) {
     for (int z = 0; z < L; z++) {
@@ -182,29 +187,29 @@ int rfeat(const Pars* p, const RPars* q, int n, const int8_t* conf, int K, const
       for (int w = 0; w < 2; w++) { std::fill(g.begin(), g.end(), 0.0); const double* x = w ? h.data() : f.data(); for (size_t k = 0; k < P; k++) g[lab[k] + 1] += x[k]; float* o = (w ? fh : f0) + (size_t)z * K; for (int k = 0; k < K; k++) o[k] = (float)g[k + 1]; }
     } }
   return bad; }
-// derivatives of log|psi| with respect to the numbers of psi0 (classes as in ceval) and class sums of the raw features, a = c0 + c.f. With Lam = d(c.f)/dG and T = Phi M^-1, bT = b Phi M^-1:
-//   dR enters through  W1 = T^T + bT^T Lam Q^T / a,   Phi <- (1 + X) Phi through  R^T (T^T - bT^T Lam (g - Q)^T / a) + b Lam (g - Q)^T / a
-int rgrad(const Pars* p, const RPars* q, const double* bmat, const double* coef, double c0, int n, const int8_t* conf, double* ol, double* oa, int nP, const int* cb, const int* cf0, const int* cfm, const int* chop, const int* ckap, const int* cja, const int* cO, const float* gO, const int* cJ, float* O, int K, const int* lab, float* F) {
+// derivatives of log|psi| with respect to the numbers of psi0 (classes as in ceval) and class sums of the raw features weighted by d log a / d t_i (so F is d log|psi| / d c), osh: sum of these weights (derivative for a shift of every t_i). With Lam = d log a / dG and T = Phi M^-1, bT = b Phi M^-1:
+//   dR enters through  W1 = T^T + bT^T Lam Q^T,   Phi <- (1 + X) Phi through  R^T (T^T - bT^T Lam (g - Q)^T) + b Lam (g - Q)^T
+int rgrad(const Pars* p, const RPars* q, const double* bmat, const double* coef, double c0, int n, const int8_t* conf, double* ol, double* osh, int* osg, int nP, const int* cb, const int* cf0, const int* cfm, const int* chop, const int* ckap, const int* cja, const int* cO, const float* gO, const int* cJ, float* O, int K, const int* lab, float* F) {
   Model m; *(Pars*)&m = *p; m.prep(); tables(); scipy_openblas_set_num_threads64_(1); const int L = m.L, C = 2 * L, KB = m.KB, N = m.N; int bad = 0; const size_t P = (size_t)q->ncl * q->nsh * NTOT;
   #pragma omp parallel reduction(+ : bad)
-  { RChain<double> c; c.init(&m, q, coef, c0); std::vector<double> H((size_t)C * C), g(nP + 1), f(P), fc(K + 1), Lam((size_t)C * C), LT((size_t)C * C), U((size_t)N * C), W1((size_t)N * C), W2((size_t)N * C), TR((size_t)C * C), TE((size_t)N * C), G1((size_t)C * C), G2((size_t)C * C);
+  { RChain<double> c; c.init(&m, q, coef, c0); std::vector<double> H((size_t)C * C), g(nP + 1), f(P), fc(K + 1), Lam((size_t)C * C), LT((size_t)C * C), U((size_t)N * C), W1((size_t)N * C), W2((size_t)N * C), TR((size_t)C * C), TE((size_t)N * C), G1((size_t)C * C), G2((size_t)C * C), wt(L);
     #pragma omp for schedule(dynamic, 1)
     for (int z = 0; z < n; z++) {
-      memcpy(c.s.data(), conf + (size_t)z * L, L); float* Oz = O + (size_t)z * nP; if (!c.refresh()) { bad++; ol[z] = -INFINITY; oa[z] = 1; memset(Oz, 0, sizeof(float) * nP); memset(F + (size_t)z * K, 0, sizeof(float) * K); continue; }
-      const double a = c0 + c.cs; oa[z] = a; ol[z] = c.logpsi(); const int8_t* s = c.s.data(); std::fill(f.begin(), f.end(), 0.0); std::fill(fc.begin(), fc.end(), 0.0); c.features(c.Gl.data(), s, 1.0, f.data()); for (size_t k = 0; k < P; k++) fc[lab[k] + 1] += f[k]; for (int k = 0; k < K; k++) F[(size_t)z * K + k] = (float)fc[k + 1];
+      memcpy(c.s.data(), conf + (size_t)z * L, L); float* Oz = O + (size_t)z * nP; if (!c.refresh()) { bad++; ol[z] = -INFINITY; osh[z] = 0; osg[z] = 0; memset(Oz, 0, sizeof(float) * nP); memset(F + (size_t)z * K, 0, sizeof(float) * K); continue; }
+      c.bracket(wt.data()); osh[z] = 0; for (int i = 0; i < L; i++) osh[z] += wt[i]; ol[z] = c.logpsi(); osg[z] = c.sg0(); const int8_t* s = c.s.data(); std::fill(f.begin(), f.end(), 0.0); std::fill(fc.begin(), fc.end(), 0.0); c.features(c.Gl.data(), s, 1.0, f.data(), wt.data()); for (size_t k = 0; k < P; k++) fc[lab[k] + 1] += f[k]; for (int k = 0; k < K; k++) F[(size_t)z * K + k] = (float)fc[k + 1];
       std::fill(Lam.begin(), Lam.end(), 0.0); const int ns = q->ns;
       for (int i = 0; i < L; i++) for (int d = 0; d < ns; d++) {
         const int j = q->nbS[i * ns + d], bk = q->bk[d], st_[4] = {i, j, j, i}, sl[4] = {0, 0, bk, d}, cc[4] = {i, j, i, j}, aa[4] = {i, j, j, i}; Du v[16]; double cf[16];
         for (int e = 0; e < 16; e++) cf[e] = c.cft[(size_t)((q->ycl[i] * q->nsh + q->shS[d]) * 16 + s[i] * 4 + s[j]) * 16 + e];
         for (int b = 0; b < 4; b++) for (int e = 0; e < 4; e++) { Du& x = v[4 * b + e]; memset(x.d, 0, sizeof x.d); x.v = c.Gl[(size_t)(4 * sl[b] + e) * L + st_[b]]; x.d[4 * b + e] = 1; }
-        Du r = bond<Du>(cf, v, v + 4, v + 8, v + 12, q->eta[i], q->eta[j], d == 0); for (int b = 0; b < 4; b++) for (int e = 0; e < 4; e++) Lam[(size_t)((e >> 1) * L + cc[b]) * C + (e & 1) * L + aa[b]] += r.d[4 * b + e];
+        Du r = bond<Du>(cf, v, v + 4, v + 8, v + 12, q->eta[i], q->eta[j], d == 0); for (int b = 0; b < 4; b++) for (int e = 0; e < 4; e++) Lam[(size_t)((e >> 1) * L + cc[b]) * C + (e & 1) * L + aa[b]] += wt[i] * r.d[4 * b + e];
       }
-      gemm(0, 0, N, C, C, 1 / a, c.bTr.data(), C, Lam.data(), C, 0.0, U.data(), C); c.cache(); for (size_t k = 0; k < TR.size(); k++) TR[k] = q->g[k] - c.Q[k];
+      gemm(0, 0, N, C, C, 1.0, c.bTr.data(), C, Lam.data(), C, 0.0, U.data(), C); c.cache(); for (size_t k = 0; k < TR.size(); k++) TR[k] = q->g[k] - c.Q[k];
       for (int k = 0; k < N * C; k++) W1[k] = W2[k] = c.Tr[k]; gemm(0, 1, N, C, C, 1.0, U.data(), C, c.Q.data(), C, 1.0, W1.data(), C); gemm(0, 1, N, C, C, -1.0, U.data(), C, TR.data(), C, 1.0, W2.data(), C);
       std::fill(g.begin(), g.end(), 0.0); std::fill(G1.begin(), G1.end(), 0.0); std::fill(G2.begin(), G2.end(), 0.0); double* o = g.data() + 1;
       for (int k = 0; k < N; k++) for (int y = 0; y < C; y++) { double v = 0; for (int e = 0; e < ES; e++) v += c.E[(size_t)y * ES + e] * W1[(size_t)k * C + m.tg[y * ES + e]]; TE[(size_t)k * C + y] = v; }
       for (int k = 0; k < N; k++) { int r = c.at[k], t = r / L, i = r - t * L, pr = s[i] == 3; const double* e = &TE[(size_t)k * C]; for (int d = 0; d < KB; d++) { int j = m.nbB[i * KB + d]; double x = e[t * L + j]; o[cb[d]] += x; if (d < 5) o[ckap[(d * 2 + pr) * 4 + c.st(s[j], t)]] += x; const double w = c.bel(d, pr, c.st(s[j], t)); if (w != 0) { c.axpy(C, w, &W1[(size_t)k * C], &G1[(size_t)(t * L + j) * C]); c.axpy(C, w, &W2[(size_t)k * C], &G2[(size_t)(t * L + j) * C]); } } }
-      gemm(0, 1, C, C, C, 1 / a, Lam.data(), C, TR.data(), C, 0.0, LT.data(), C); gemm(0, 0, C, C, C, 1.0, bmat, C, LT.data(), C, 0.0, H.data(), C);
+      gemm(0, 1, C, C, C, 1.0, Lam.data(), C, TR.data(), C, 0.0, LT.data(), C); gemm(0, 0, C, C, C, 1.0, bmat, C, LT.data(), C, 0.0, H.data(), C);
       for (int y = 0; y < C; y++) {
         const double *u = &G1[(size_t)y * C], *w = &G2[(size_t)y * C], *E = &c.E[(size_t)y * ES]; const int* t = &m.tg[y * ES]; int cd = c.code[y / L][y % L], x = cd & 3; double D = E[0], v = 0; for (int e = 0; e < ES; e++) v += E[e] * u[t[e]];
         o[cf0[cd]] += v; o[cfm[cd]] += D * m.prof[y % L] * u[t[1]]; for (int d = 0; d < 4; d++) o[chop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)]] += D * u[t[2 + d]]; for (int e = 0; e < ES; e++) if (E[e] != 0) c.axpy(C, E[e], w, &H[(size_t)t[e] * C]);

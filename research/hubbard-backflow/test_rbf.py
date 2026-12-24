@@ -16,8 +16,8 @@ def Rmat(c):
             for d in range(4): j = g.nn[i, d]; E[a, t * L + j] += D * st.hop[d, z[i], z[j]]
             for d in range(g.KB): j = g.nbB[i, d]; B[a, t * L + j] += st.b[d] + (st.kap[d, int(c[i] == 3), z[j]] if d < 5 else 0)
     return (B @ E)[np.r_[c & 1, c >> 1] > 0]
-for diag in (False, True):
-    R = rbf.Resp(st, .4, diag); lab, K = R.labels(pos=True, iso=False); print("raw", R.P, "classes", K); c = nrm(size=K) * .05; coef = rbf.expand(c, lab); c0 = 1.0; cc = conf[rng.choice(len(conf), 8)]; F, _, _, _, _ = R.feat(cc, lab, K)
+for diag, soft in ((False, 0.0), (True, 0.0), (False, 0.3)):
+    R = rbf.Resp(st, .4, diag, soft); print('soft', soft); lab, K = R.labels(pos=True, iso=False); print("raw", R.P, "classes", K); c = nrm(size=K) * .05; coef = rbf.expand(c, lab); c0 = 1.0; cc = conf[rng.choice(len(conf), 8)]; F, _, _, _, _ = R.feat(cc, lab, K)
     # operators inserted into the determinant: det[R (1 + e1 K1 + e2 K2) Phi], the e1 e2 term is the ordered product, with K = g |i s><j s'| b
     s1 = {'oo': np.eye(2), 'zz': np.diag([1., -1]), 'xx': np.array([[0, 1.], [1, 0]]), 'yy': np.array([[0, -1.], [1, 0]])}; err = []; n_ = 0
     for q, x in enumerate(cc):
@@ -32,8 +32,9 @@ for diag in (False, True):
                     up, dn = np.diag([1., 0]), np.diag([0, 1.]); tt = 4 * a + b; t2 = 4 * SW[a] + SW[b]; o[86 + tt] += d2(sp(i, up, j), sp(i, dn, i)); o[86 + t2] += d2(sp(i, dn, j), sp(i, up, i)); o[102 + tt] += d2(sp(i, up, j), sp(j, dn, j)); o[102 + t2] += d2(sp(i, dn, j), sp(j, up, j))
         ch = np.r_[0:28, 86:118]; full = np.zeros((R.ncl, R.nsh, rbf.NT)); m = lab >= 0; full.ravel()[m] = F[q][lab[m]]; err.append(np.abs(full[..., ch] - f[..., ch]).max() / np.abs(f[..., ch]).max())
     check("operators against inserted determinants", max(err), 1e-6)
-    full = np.concatenate([R.run(coef, c0, conf.copy(), H.seeds(len(conf), 1), ns=1, thin=0, eloc=False)[2][0]]); F, Fh, e0, l0, bad = R.feat(conf, lab, K); a = c0 + F.astype(float) @ c; check("bracket", np.abs(np.abs(a) * np.exp(l0 - full) - 1).max(), 1e-3)
-    _, _, s0, _, _ = st.evaluate(conf, eloc=False); psi0 = s0 * np.exp(l0); psi = np.sign(a) * s0 * np.exp(full); big = np.abs(a) > 1e-3
+    full = np.concatenate([R.run(coef, c0, conf.copy(), H.seeds(len(conf), 1), ns=1, thin=0, eloc=False)[2][0]]); F, Fh, e0, l0, bad = R.feat(conf, lab, K); a = c0 + F.astype(float) @ c
+    if not soft: check("bracket", np.abs(np.abs(a) * np.exp(l0 - full) - 1).max(), 1e-3)
+    _, _, s0, _, _ = st.evaluate(conf, eloc=False); rbf.grad(R, coef, c0, conf, cbf.classes(g, freeze=("O", "J")), np.zeros(R.P, np.int32), 1); a = s0 * R.sg * np.exp(full - l0); psi0 = s0 * np.exp(l0); psi = np.sign(a) * s0 * np.exp(full); big = np.abs(a) > 1e-3
     def ham(psi):
         Hp = 8.0 * (conf == 3).sum(1).reshape((-1,) + (1,) * (psi.ndim - 1)) * psi
         for z, b in enumerate(map(int, bits)):
