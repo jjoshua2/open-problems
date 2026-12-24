@@ -4,7 +4,7 @@ c,COM=sys.argv[1:3];n,rs=map(int,c.split('b'));h=n//2;inst=f'square_{n}_P_{h}_{h
 A,C,K=[json.load(open(f'sc/{c}_{x}.json')) for x in('1','2','comb')]; assert K['verified'] and not K['problems'] and A['qualified'] and C['qualified'],(K['problems'],A['status'],C['status'])
 for f in ('model.py','lapx.py','ext.py','newt.py','vmc.py','pocket.py','crowd.py','export.py','score_fast.py','cpsi.py','psi.cpp','cellx.sh','finish.sh','mkentry.py'): shutil.copy(f,T)
 shutil.copy('state_x.py',B+'/state.py');shutil.copy(f'params_{c}.npz',B+'/params.npz');shutil.copy(f'inst{c}.json',B+'/instance.json')
-for k in '12': json.dump({q:v for q,v in json.load(open(f'sc/{c}_{k}.json')).items() if q!='host'},open(f'{B}/checks/run{k}.json','w'),indent=1)
+for k in '123'[:2+os.path.exists(f'sc/{c}_3.json')]: json.dump({q:v for q,v in json.load(open(f'sc/{c}_{k}.json')).items() if q!='host'},open(f'{B}/checks/run{k}.json','w'),indent=1)
 shutil.copy(f'sc/{c}_comb.json',B+'/checks/combined.json');shutil.copy(f'x{c}.pocket',B+'/checks/pocket.txt');shutil.copy(f'x{c}.crowd',B+'/checks/crowd.txt')
 f=lambda v:f'{v:.8f}';F=lambda d:f"{f(d['energy_per_site'])} +- {f(d['sigma_per_site'])}";ver=re.search(r'v[\d.]+',A['verifier'])[0]
 def st(d):
@@ -48,7 +48,7 @@ md=f"""# HEG2D/{inst}: repeated backflow with pair excitations
 | 1 | all-electron moves | {A['seed']} | {A['n_samples']:,} | {F(A)} | {st(A)} |
 | 2 | one-electron moves (second sampler) | {C['seed']} | {C['n_samples']:,} | {F(C)} | {st(C)} |
 
-They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.
+They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.{I.get('check','')}
 
 **Two changes to the verifier's code**, to make this possible on a CPU. The local energy came from our own hand-written forward Laplacian. It equals the verifier's to {ld:.0e} Ha on 64 samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. The samplers, burn-in, gates and statistics are the verifier's own. Finite differences of psi confirm the kinetic energy on 256 samples of each run. The unchanged program loads the state and returns the same log|psi| on 16 configurations.
 
@@ -56,7 +56,7 @@ This is {(best['energy']/n-K['energy_per_site'])*1e6:.0f} microhartree per elect
 
 **Crowded configurations.** {crowd}
 
-**Cost for the verifier.** Its generic Laplacian needed about 0.25 GB per sample at 58 electrons, and more here.
+**Cost for the verifier.** Its generic Laplacian needed about 0.25 GB per sample at 58 electrons, and {'more' if n>58 else 'less'} here.
 
 ## AI involvement
 

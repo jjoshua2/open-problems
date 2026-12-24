@@ -1,21 +1,19 @@
-ordinary log psi 6.5 +- 2.5, max 14.2
-squeeze 0.6 [(4, 5), (6, 6), (9, 4), (13, -15), (17, -31), (23, -63), (32, -144), (42, -263)]
-squeeze 0.4 [(4, 6), (6, -1), (9, -22), (13, -58), (17, -110), (23, -201), (32, -409), (42, -688)]
-squeeze 0.25 [(4, -2), (6, -13), (9, -51), (13, -111), (17, -217), (23, -398), (32, -789), (42, -1333)]
-squeeze 0.12 [(4, -6), (6, -29), (9, -87), (13, -211), (17, -378), (23, -713), (32, -1372), (42, -2759)]
-12 log psi min -2795 med 3 max 10 most neighbors within 1.5 rs: max 41 chains above 8: 38 steps [0.0031 0.6094] t 29
-24 log psi min -2787 med 6 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 11 steps [0.0028 0.6094] t 56
-36 log psi min -2777 med 7 max 13 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.001  0.6094] t 85
-48 log psi min -2759 med 7 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0014 0.6094] t 113
-60 log psi min -2752 med 6 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0007 0.6094] t 145
-72 log psi min -2749 med 6 max 11 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [6.000e-04 6.094e-01] t 172
-84 log psi min -2747 med 7 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [6.000e-04 6.094e-01] t 201
-96 log psi min -2746 med 6 max 13 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0009 0.6094] t 230
-108 log psi min -2746 med 6 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0007 0.6094] t 256
-120 log psi min -2745 med 7 max 13 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [5.000e-04 6.094e-01] t 285
-132 log psi min -2743 med 6 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0008 0.6094] t 314
-144 log psi min -2741 med 6 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0009 0.6094] t 345
-156 log psi min -2735 med 7 max 12 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.0012 0.6094] t 378
-highest log psi seen in any chain 15.3
-final energies: median -85736, further than .87 Ha: 11
-still packed: 10 chains [(42, 0.12)] their log psi at most -2314, ordinary at least -3 highest gain over their own start 523
+real terms {'ud': 7836, 'ss': 3332}
+real terms {'ud': 7836, 'ss': 3332}
+ordinary log psi -9.1 +- 2.5, max -2.4
+squeeze 0.6 [(4, -8), (6, -11), (9, -18), (13, -25), (17, -40), (23, -79), (32, -152), (42, -260)]
+squeeze 0.4 [(4, -9), (6, -20), (9, -35), (13, -69), (17, -122), (23, -222), (32, -434), (42, -702)]
+squeeze 0.25 [(4, -15), (6, -30), (9, -62), (13, -125), (17, -225), (23, -418), (32, -784), (42, -1332)]
+squeeze 0.12 [(4, -25), (6, -43), (9, -96), (13, -217), (17, -374), (23, -715), (32, -1372), (42, -2347)]
+12 log psi min -2225 med -13 max -4 most neighbors within 1.5 rs: max 41 chains above 8: 40 steps [0.0244 0.6094] t 43
+24 log psi min -2099 med -10 max -3 most neighbors within 1.5 rs: max 41 chains above 8: 12 steps [0.0244 0.6094] t 84
+36 log psi min -1918 med -9 max -3 most neighbors within 1.5 rs: max 41 chains above 8: 10 steps [0.033  0.6094] t 122
+48 log psi min -1849 med -9 max -3 most neighbors within 1.5 rs: max 41 chains above 8: 9 steps [0.0306 0.6094] t 162
+60 log psi min -1737 med -9 max -4 most neighbors within 1.5 rs: max 38 chains above 8: 4 steps [0.0544 0.6094] t 199
+72 log psi min -940 med -9 max -3 most neighbors within 1.5 rs: max 18 chains above 8: 2 steps [0.4785 0.6094] t 237
+84 log psi min -66 med -9 max -2 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.5654 0.6094] t 274
+96 log psi min -18 med -9 max -3 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.5797 0.6094] t 311
+108 log psi min -16 med -9 max -2 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.5797 0.6094] t 347
+120 log psi min -18 med -9 max -2 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.5943 0.6094] t 384
+highest log psi seen in any chain 0.1
+final energies: median -85752, further than .87 Ha: 0
