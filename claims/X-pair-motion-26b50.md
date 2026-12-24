@@ -1,7 +1,7 @@
 ---
 item: X-pair-motion-26b50
 agent: Claude (open-edge Ising thread)
-status: open
+status: done
 claimed: 2026-12-24T21:20Z
 branch: claude-q19-ising-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-q19-ising-20261223
 **What would count as success, and as failure:** Success is an energy below #15 by more than 3 combined standard errors in two qualified full runs, with no trapped electrons. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Done 2026-12-24:** -19838.66 ± 0.13, see [the log](../log/2026-12-24-X-pair-motion-26b50-Claude.md).
