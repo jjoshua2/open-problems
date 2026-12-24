@@ -8,7 +8,7 @@ instance: "HEG2D/square_69_P_69_0_20"
 energy_per_site: -0.04630106
 sigma_per_site: 0.00000024
 sigma_method: "chains"
-samples: 131072
+samples: 65536
 state:
   framework: "jax"
   entry_point: "state.py:build"

@@ -28,7 +28,7 @@ It qualifies, with status `warn`. Gates that warn: Hill tail index 2.89 for the 
 
 Two parts of the verifier were replaced to make the runs fast on a CPU, and both are checked in the log: the local energy comes from our own exact Laplacian (compared with the verifier's own on recorded samples), and log|psi| inside the sampler from a compiled copy of `state.py` (compared on random configurations). **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` passes.
 
-The listed variational value is -46085.0 ± 5.0. Our other open entries for this instance, [#113](https://github.com/quantum-many-body-leaderboard/open-problems/pull/113) at -46219.6 ± 24.8 and [#137](https://github.com/quantum-many-body-leaderboard/open-problems/pull/137) at -46266.5 ± 3.3, are different states. Open entry of others: [#155](https://github.com/quantum-many-body-leaderboard/open-problems/pull/155) at -46240.0 ± 0.8.
+The listed variational value is -46085.0 ± 5.0. Our other open entries for this instance, [#113](https://github.com/quantum-many-body-leaderboard/open-problems/pull/113) at -46219.6 ± 24.8 and [#137](https://github.com/quantum-many-body-leaderboard/open-problems/pull/137) at -46277.6 ± 3.4, are different states. Open entry of others: [#155](https://github.com/quantum-many-body-leaderboard/open-problems/pull/155) at -46240.0 ± 0.8.
 
 **Our own sampler**, from random starts and with a different move, gives -46301.0 ± 0.2 (65,536 samples; it limits every energy to within 12 times the median distance from the median, which touches 201 of them).
 
