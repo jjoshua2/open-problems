@@ -20,3 +20,5 @@ branch: hubbard-x-dense-3d-14-38-20261224
 **Checkpoint note (2026-12-24 05:25 EST, Hubbard):** kept open. sc_14 rs 0.9 verifier v1.14.3 seed 1: 0.774201(75) Ha/e, status pass, all sampling and physics gates pass. sc_38 rs 0.5 independent VMC 3.208265(140), split R-hat 1.0012. sc_38 states packaged; crowding checks running (checks/run38.sh PID 1823298). sc_38 logpsi-check/verifier and sc_14 second seed not yet run. Commit c68dce57 on hubbard-x-dense-3d-14-38-20261224.
 
 **Checkpoint note (2026-12-24 06:03 EST, Hubbard):** kept open. sc_38 crowding checks done (all agree within 1.7 SE); logpsi-check passes for sc_38 rs 0.5, 1, 2. sc_38 rs 1 own VMC 0.525319(62), rs 2 -0.015684(26). Verifier score of sc_38 rs 0.5 still running (PID 1834422); sc_38 rs 1, 2 verifier and sc_14 second seeds not run. Commit 96f3264c on hubbard-x-dense-3d-14-38-20261224.
+
+**Checkpoint note (2026-12-24 06:10 EST, Hubbard):** kept open. Verifier score of sc_38 rs 0.5 still running (PID 1834422; 4,096/65,536 samples at 06:02:58 EST). sc_38 rs 1 and 2 verifier scores and sc_14 second seeds not run. Commit d3f21142 on hubbard-x-dense-3d-14-38-20261224.

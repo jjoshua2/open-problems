@@ -59,3 +59,8 @@ Crowding (sc_38, own VMC; uniform 30,720 samples, crowded 0.3 and 0.15 of the bo
 logpsi-check passes for all three sc_38 packaged states (max |d log|psi|| 7.1e-14, 2.0e-13, 2.6e-13; phase difference 0).
 
 Not done: verifier v1.14.3 scores of sc_38 rs 0.5 (started 05:30 EST, still running at 06:03 EST, PID 1834422), rs 1 and rs 2; second verifier seed on sc_14 rs 0.8 and 0.9.
+
+**Checkpoint (2026-12-24 06:10 EST, Hubbard):** branch hubbard-x-dense-3d-14-38-20261224, commit d3f2114211fb6e46eee6cffe3dc87d0df9f50157 (pushed to fork). Claim stays open.
+- Verifier v1.14.3 score of sc_38 rs 0.5 (seed 1, 65,536 samples) still running, PID 1834422, RSS about 1.05 GB. Progress at 06:02:58 EST: 4,096 of 65,536 samples after 1,921 s of sampling (about 32 min went to burn-in and compilation). No score yet. The box load average is about 37 on 8 cores.
+- Not run: verifier scores of sc_38 rs 1 and 2; second verifier seed on sc_14 rs 0.8 and 0.9.
+- Done as in the 06:03 checkpoint: sc_38 crowding checks (agree within 1.7 SE) and logpsi-check (passes for all three sc_38 states). sc_14 rs 0.8 and 0.9 are verified by seed 1.
