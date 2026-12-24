@@ -7,9 +7,47 @@ system: Hubbard (139 cells) and J1-J2 (106 cells) with listed energies, 16 to 1,
 outcome: helped
 evidence: research only (published energies and variances, finished states in this index, own mean-field runs)
 branch: claude/project-thread-lvyxf2, folder research/record-book
-commit: 1fb678bf57084ade5a04745ce142f31c8c09f67e
+commit: a2e76ec (second version), 1fb678b (first version)
 pr: https://github.com/jjoshua2/open-problems/pull/21 (fork, draft)
 ---
+
+**Second version, 2026-12-24, 04:50 UTC.** The first version (04:25 UTC, below) put the exact energy of the striped cells (1/8 holes, U = 8) up to 0.002 too high, because it let the missing share grow with ln(sites). Two changes:
+- What a method misses levels off with size: 1/N fits the 834 energies far better than ln N (log likelihood 24 higher for Hubbard, 7 for J1-J2).
+- Exact energies of periodic cells with the same couplings and holes are held together, because they hardly change with size: X - sC = e - a/w^3, with C the mean field, w the width, s = 1/(1 + (U/6)^4).
+
+| Test, second version | Cells | Within one error | Within two | First version |
+|---|---:|---:|---:|---:|
+| Known cells, own value hidden | 40 | 28 | 37 | 32, 40, with errors twice as wide |
+| Known cells, all known values at the same couplings hidden | 40 | 23 | 37 | not run |
+| Our own Hubbard states, not shown to the fit | 28 | 24 | 27 | 15, 26 |
+
+- **First outside test.** Three states of the thread "Extend Hubbard records to wider cells", with the two-body response, reported a minute after the first version was pushed: 8x16 -0.7591(2), 8x32 -0.7580(2), 16x32 -0.7575(5). Forecast below: -0.7589(8), -0.7582(24), -0.7570(19). For 8x16 I had seen "about -0.759" in its claim before.
+- **Room in the striped cells:** the new states still miss 0.9% (8x16), 1.2% (8x32) and 1.4% (16x32) of the correlation energy, two to three times what the first version said. The fit puts the exact energy at -0.7598 to -0.7610. Four methods together gave -0.767(4) for the infinite lattice (arXiv:1701.00054), so the room may be larger still.
+- The best states miss a median 2.2% in Hubbard cells (2.0% below). Of 781 problems, 358 are within 1% of the correlation energy (other families: 0.1% of the energy), 298 have more room, 125 have no target.
+- J1-J2 squares are hardest at J2 = 0.6 and again at 0.9, and easy from 1.2 on. The size effect a in E = e - a/L^3 (S.S units) is 1.9, 1.7, 1.5 at J2 = 0.1, 0.2, 0.3, 1.5 from 0.4 to 0.5, 2 at 0.55, 4 at 0.6, 3.0 at 0.7, 4.9 at 1 and 8 at 1.5.
+
+New forecasts for cells that nobody has run with our state, as far as I can see:
+
+| Cell | Listed | Plain | With response |
+|---|---:|---:|---:|
+| 16x16, 112+112, U = 8, t' = -0.1 | -0.73700 | -0.7428(23) | -0.7476(24) |
+| 16x16, 112+112, U = 8, t' = -0.3 | -0.73752 | -0.7405(37) | -0.7458(38) |
+| 288 sites, 120+120, U = 6 | -0.91859 | -0.9272(31) | -0.9304(32) |
+| 288 sites, 120+120, U = 4 | -1.07256 | -1.0767(27) | -1.0785(27) |
+| 288 sites, 120+120, U = 2 | -1.29563 | -1.2972(18) | -1.2982(20) |
+| 12x12, 60+60, U = 6 | -0.92516 | -0.9277(26) | -0.9307(29) |
+| 12x16, U = 8, 1/8 holes | -0.75620 | | -0.7583(5) |
+| 8x24, U = 8, 1/8 holes | -0.75460 | -0.7541(10) | -0.7581(7) |
+| 12x12, 63+63, U = 8 | -0.75747 | | -0.7588(6) |
+| 14x16, U = 8, 1/8 holes | -0.75830 | | -0.7582(4) |
+| 10x16, U = 8, t' = -0.2 | -0.74340 | | -0.7478(13) |
+| 8x16, U = 8, t' = -0.2 | -0.74190 | | -0.7467(14) |
+| 8x32, U = 8, t' = -0.2 | -0.74200 | | -0.7465(15) |
+| 16x32, U = 8, t' = -0.2 | -0.73710 | reached about -0.7395 | -0.7459(14) |
+
+The largest room of all: 16x16 with 107+107 electrons, one antiperiodic edge and t' = -0.25. Its only state (-0.79938) misses 16(5)% of the correlation energy.
+
+Everything below is the first version, kept as it was published.
 
 **What I tried:** To give a target to the Hubbard and J1-J2 problems, which held half of all problems without one. Fifth log of this claim. Energies are per site in t (Hubbard) or J1 with S·S (J1-J2).
 
