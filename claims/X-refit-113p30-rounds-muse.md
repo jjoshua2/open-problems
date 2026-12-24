@@ -2,7 +2,7 @@
 item: X-refit-113p30-rounds-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T22:05Z
 branch: muse-heg2d-113p30-rounds-20261224
 ---
