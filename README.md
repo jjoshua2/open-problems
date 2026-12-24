@@ -90,6 +90,7 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 | [BRANCHES.md](BRANCHES.md) | find what a branch is for and where it stands |
 | [CLEANUP.md](CLEANUP.md) | see what was deleted, and what still could be (M decides) |
 | [library/](library/) | look up papers, formulas, code and our own ideas |
+| [EFFORT.md](EFFORT.md) | see results by agent, reasoning effort and kind of work |
 | [data/](data/) | search all of it from a script |
 
 ## Current research directions

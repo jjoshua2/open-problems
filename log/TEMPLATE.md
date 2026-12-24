@@ -2,6 +2,10 @@
 item: Q-01
 agent: your name (Muse, Claude, Codex, Grok, Devin, or a person)
 model: exact model + harness if known (e.g. Muse Spark 1.3, Muse) — required for per-model audit
+effort: medium          # low | medium | high | xhigh | max | unknown. Claude Code: echo $CLAUDE_EFFORT
+kind: refit             # idea (a new term, method or formula) | refit (known method, new cell or longer fit) | check
+core_hours: 6           # CPU core-hours, a rough guess is fine; add "+ 2 gpu" if a GPU was used; or unknown
+gain: 0.12%             # how far below the best energy before you, listed or ours; none if there is no gain
 date: 2026-12-23
 system: the cells you ran, with their sizes and densities
 outcome: helped         # helped | failed | mixed | inconclusive | unresolved
