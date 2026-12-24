@@ -21,6 +21,10 @@ REFITTED = {
 # not used for the rule: read only after the forecast was written
 TEST = {'square_113_P_113_0_10': (-84579.3, 1.8, 'X-refit-113p10'), 'square_113_P_113_0_5': (-143693.9, 5.8, 'X-refit-113p5'),
         'square_69_P_69_0_30': (-31941.16, .53, 'X-refit-69p30')}
+# forecast with the split by spin, from the 13 states above, before these results were read: (energy, error, log, forecast, its error)
+LATER = {'square_74_P_37_37_5': (-149824.5, 7.9, 'X-refit-74b5', -149813, 85), 'square_74_P_37_37_20': (-46295.5, .7, 'X-refit-74b20', -46279, 11),
+         'square_57_P_57_0_40': (-24426.2, .2, 'X-refit-57p40', -24428, 5), 'square_69_P_69_0_40': (-24432.5, .2, 'X-refit-69p40', -24440, 5),
+         'square_57_P_57_0_30': (-31908.4, 2.3, 'X-refit-57p30-muse', -31918, 6)}
 FACTOR = {'square_26_P_13_13_30': (-31982.3, .7, 'X-own-energy-cells'), 'square_21_P_21_0_30': (-32057.8, .5, 'X-own-energy-cells')}
 
 
@@ -45,8 +49,10 @@ if __name__ == '__main__':
     for i, (e, *_) in TEST.items():
         f = level[i][0] + mean / 100 * correlation(i)
         print('  test     %-24s forecast %.0f, found %.0f, miss %+.0f' % (i, f, e, e - f))
+    for i, (e, s, _, f, err) in LATER.items():
+        print('  later    %-24s forecast %.0f(%.0f), found %.1f(%.1f), miss %+.1f errors' % (i, f, err, e, s, (e - f) / np.hypot(s, err)))
     # with the test states in hand: states with all spins alike leave less, so the forecasts use the mean of the same spin
-    done = {**REFITTED, **TEST}
+    done = {**REFITTED, **TEST, **LATER}
     alike = lambda i: i.split('_')[-2] == '0'
     rest = {}
     for kind, title in ((False, 'balanced'), (True, 'all spins alike')):

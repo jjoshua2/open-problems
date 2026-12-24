@@ -18,6 +18,8 @@ for i,r in P.items():
     if i in byid: k4[i]=(0.25 if fam(i) in SPIN else 1)/byid[i][0]['N']
 # listed energies that no state can have: 1% below the energy of the crystal, although the kinetic energy of the crystal is known (gas3d/crystal.py). The next best value counts
 for i in ('HEG3D/sc_128_P_64_64_110','HEG3D/sc_128_P_64_64_200'): best[i]=(sorted(r['E'] for r in byid[i])[1]*k4[i],'listed')
+# 20x20 Ising at h = 3: the variance of our state leaves at most 0.00004 per site, and the listed value lies 0.00006 lower (hub log 2026-12-24-Q-19-ising-21x21-Claude.md)
+best['TFIsing/square_400_O_3']=(f(P['TFIsing/square_400_O_3']['our_energy']),'ours')
 RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lattice vibrations':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'method shares':4,'size law':5}
 T=collections.defaultdict(list)     # id -> (rank rule, target, sigma, note)
 def add(i,rule,e,s,note):

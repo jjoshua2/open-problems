@@ -6,7 +6,9 @@ fixed-node energies of 26 and 42 electrons and published averaged energies of 50
 All these energies use the zeros of ordinary backflow. At rs 5 and denser, newer states with better zeros lie lower (beyond_2d.csv). With beyond=True, the
 default, the targets start from those: at rs 1 from 18, 42 and 58 electrons and the averages, less LEFT of the correlation energy, which is about what a
 trained state still misses; the published energy of 26 electrons is left out there, because it lies 1.5 mHa above the formula through all the others.
-At rs 5 from a projection of our own that keeps the zeros of such a state for 58 electrons (iterated/dmc.py).
+At rs 5 from a projection of our own that keeps the zeros of such a state for 58 electrons (iterated/dmc.py). That state misses 0.14% of the correlation energy
+against its own projection. At rs 10 two such states are known (58 electrons with three-stage backflow, 26 with correlated pairs on top). Less the same 0.14%
+they lie about 50 uHa/e below the level of ordinary zeros, so BETTER lowers the balanced targets there by that much.
 beyond=False gives the level of ordinary zeros, which refit_rule.py needs.
 All spins alike, rs 5 to 40: e_inf from 31 published averaged energies (2024). lambda = 1 / (published fixed-node mass) at rs 5 and 10 (arXiv:1208.6317),
 which lies inside the bracket that upper bounds give: a cell with a negative shell term bounds lambda from below, one with a positive term from above.
@@ -24,6 +26,7 @@ from heg_table import bulk
 
 FLOOR = {1.: 1e-3}                                               # allowance as a share of the energy: zeros of different quality at different sizes
 LEFT = .004                                                      # share of the correlation energy that a trained state misses
+BETTER = {10.: (50., 20.)}                                       # uHa per electron that better zeros add, and its error
 LAMBDA_ALIKE = {5.: 1.35, 10.: 1.43, 20.: 1.6, 30.: 1.75, 40.: 1.85}
 BALANCED, ALIKE = (26, 42, 58, 74, 90, 114), (21, 37, 57, 69, 113)
 
@@ -99,6 +102,8 @@ def targets(beyond=True):
             if not alike and n in known.get(rs, {}) and rs > 1.:
                 t, s = known[rs][n][0], max(known[rs][n][1], 1.)
                 note = 'fixed-node energy of this cell'
+            if beyond and rs in BETTER and not alike:
+                t, s, note = t - BETTER[rs][0], np.hypot(s, BETTER[rs][1]), note + ', less what better zeros add'
             out['HEG2D/square_%d_P_%d_%d_%g' % (n, n if alike else n // 2, 0 if alike else n // 2, rs)] = (t * 1e-6, s * 1e-6, note)
     return out
 

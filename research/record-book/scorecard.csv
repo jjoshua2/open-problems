@@ -1,5 +1,7 @@
 instance_id,rule,best_before,best_now,first_target,share_of_gap_closed
 HEG3D/sc_14_P_7_7_40,curvature,-0.0178272253,-0.01783063,-0.0178545,0.12
+HEG3D/sc_14_P_7_7_0.4,curvature,5.68202367,5.67830552,5.675014,0.53
+HEG3D/sc_14_P_7_7_0.6,curvature,2.21813027,2.2177668,2.217611,0.70
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,curvature,-0.6309,-0.636951,-0.63691,1.01
 Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,curvature,-0.6147,-0.62332,-0.62268,1.08
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,curvature,-0.6375,-0.643207,-0.64166,1.37
@@ -7,9 +9,9 @@ Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,curvature,-0.6113,-0.62463,-0.613
 HEG3D/sc_14_P_7_7_9,curve in rs,-0.05919813,-0.0592039,-0.059267,0.08
 HEG3D/sc_14_P_7_7_8,curve in rs,-0.06377516,-0.063783,-0.063851,0.10
 HEG3D/sc_14_P_7_7_80,curve in rs,-0.00948984588,-0.00950232655,-0.009517,0.46
-TFIsing/square_441_O_3.1,exact,-3.27406,-3.2740804,-3.2740866,0.77
-TFIsing/square_441_O_3,exact,-3.18243,-3.1824958,-3.1824842,1.21
-TFIsing/square_441_O_2.9,exact,-3.09287,-3.092938,-3.0928884,3.70
+TFIsing/square_441_O_3.1,exact,-3.27406,-3.274079,-3.2740866,0.71
+TFIsing/square_441_O_3,exact,-3.18243,-3.1824942,-3.1824842,1.18
+TFIsing/square_441_O_2.9,exact,-3.09287,-3.0929371,-3.0928884,3.65
 HEG3D/fcc_130_P_65_65_100,moved to Gamma,-0.0076434,-0.0076702,-0.0076818,0.70
 HEG3D/fcc_130_P_65_65_80,moved to Gamma,-0.0093925,-0.0094265,-0.0094395,0.72
 HEG3D/fcc_130_P_65_65_60,moved to Gamma,-0.0122189,-0.0122605,-0.012275,0.74
@@ -29,25 +31,37 @@ HEG3D/fcc_137_P_137_0_40,moved to Gamma,-0.0175368,-0.0175746,-0.0175795,0.89
 HEG3D/fcc_137_P_137_0_30,moved to Gamma,-0.0224803,-0.0225194,-0.022524,0.89
 HEG3D/fcc_178_P_89_89_70,moved to Gamma,-0.0105749,-0.0106455,-0.0106511,0.93
 HEG3D/sc_14_P_7_7_3,near-exact reference,-0.07403449,-0.0740406,-0.0742922102,0.02
+J1J2/triangular_196_P_0.125,near-exact reference,-0.510245,-0.510427,-0.51203,0.10
+J1J2/triangular_400_P_0.125,near-exact reference,-0.507056,-0.50999,-0.51214,0.58
 HEG2D/square_26_P_13_13_0.5,near-exact reference,0.8687449,0.7342,0.736,1.01
-HEG2D/square_18_P_9_9_1,near-exact reference,-0.1618792,-0.2575,-0.2562,1.01
-HEG2D/square_26_P_13_13_0.1,near-exact reference,45.9837693,45.815,45.82,1.03
-HEG2D/square_18_P_9_9_0.1,near-exact reference,40.2691103,40.1324,40.14,1.06
+HEG2D/square_18_P_9_9_1,near-exact reference,-0.1618792,-0.25801,-0.2562,1.02
+HEG2D/square_18_P_9_9_2,near-exact reference,-0.1972949,-0.2716,-0.2695,1.03
+HEG2D/square_26_P_13_13_0.1,near-exact reference,45.9837693,45.8145,45.82,1.03
+HEG2D/square_18_P_9_9_0.1,near-exact reference,40.2691103,40.133,40.14,1.05
 HEG2D/square_18_P_9_9_0.5,near-exact reference,0.6070839,0.49374,0.5007,1.07
-HEG2D/square_42_P_21_21_0.5,near-exact reference,0.7096457,0.5903,0.6002,1.09
-HEG2D/square_42_P_21_21_0.1,near-exact reference,42.3016617,42.1655,42.18,1.12
+HEG2D/square_42_P_21_21_0.5,near-exact reference,0.7096457,0.590124,0.6002,1.09
+HEG2D/square_42_P_21_21_0.1,near-exact reference,42.3016617,42.16607,42.18,1.11
+HEG2D/square_74_P_37_37_20,size law,-0.04629463,-0.0462955,-0.0463213643,0.03
 HEG2D/square_114_P_57_57_50,size law,-0.01977115,-0.01977236,-0.0198060081,0.03
-Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,size law,-0.7371,-0.7395,-0.7478,0.22
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,size law,-0.7423,-0.7427,-0.74878,0.06
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,size law,-0.7371,-0.739288,-0.7478,0.20
+HEG2D/square_57_P_57_0_40,size law,-0.02441726,-0.0244262,-0.0244415204,0.37
+HEG2D/square_57_P_57_0_30,size law,-0.0318857856,-0.0319084,-0.0319408712,0.41
 Hchain/chain_4_O_R10_none,size law,-0.4999977,-0.500002031,-0.500006631,0.48
+Hubbard/rectangular-12x16_192_P_84_8,size law,-0.7562,-0.75767,-0.75914,0.50
 HEG2D/square_21_P_21_0_30,size law,-0.03204741,-0.0320581,-0.0320677152,0.53
+HEG2D/square_69_P_69_0_40,size law,-0.02440922,-0.0244325,-0.0244529194,0.53
 HEG2D/square_42_P_21_21_10,size law,-0.08546103,-0.0856092,-0.0857225597,0.57
+Hubbard/rectangular-8x24_192_P_84_8,size law,-0.7546,-0.75741,-0.75952,0.57
 HEG2D/square_74_P_37_37_10,size law,-0.0852798,-0.08543414,-0.0855230936,0.63
 HEG2D/square_69_P_69_0_30,size law,-0.03190364,-0.03194116,-0.0319605819,0.66
-Hubbard/rectangular-8x16_128_P_56_8,size law,-0.7568,-0.7591,-0.76013,0.69
+Hubbard/rectangular-8x16_128_P_56_8,size law,-0.7568,-0.759058,-0.76013,0.68
 Heisenberg/pyrochlore-4x4x4_256_P,size law,-0.485584046,-0.48917,-0.490694,0.70
-Hubbard/rectangular-16x32_512_P_224_8,size law,-0.752095,-0.7575,-0.759785,0.70
-Hubbard/rectangular-8x32_256_P_112_8,size law,-0.7547,-0.758,-0.7593,0.72
+Hubbard/rectangular-16x32_512_P_224_8,size law,-0.752095,-0.75754,-0.759785,0.71
+Hubbard/rectangular-8x32_256_P_112_8,size law,-0.7547,-0.75797,-0.7593,0.71
+HEG3D/sc_66_P_33_33_10,size law,-0.0537726457,-0.0539338,-0.053987897,0.75
 HEG2D/square_113_P_113_0_5,size law,-0.14292956,-0.1436939,-0.143928635,0.77
+HEG2D/square_74_P_37_37_5,size law,-0.14918147,-0.1498245,-0.150021672,0.77
 Hubbard/rectangular-6x32_192_P_84_8,size law,-0.754454,-0.75868,-0.759904,0.78
 HEG2D/square_114_P_57_57_20,size law,-0.04609345,-0.0462473,-0.0462901055,0.78
 Heisenberg/shuriken_384_P,size law,-0.437128906,-0.43858,-0.438709,0.92
@@ -55,9 +69,12 @@ Hchain/chain_22_O_R1.8_sto6g,size law,-0.52557643,-0.541207146,-0.54120781,1.00
 Hchain/chain_22_O_R2.8_sto6g,size law,-0.46664713,-0.505325074,-0.5053245,1.00
 Hchain/chain_22_O_R1.4_sto6g,size law,-0.50363478,-0.514456979,-0.51445366,1.00
 Hchain/chain_22_O_R1_sto6g,size law,-0.3498063,-0.357508017,-0.35750195,1.00
+HEG2D/square_114_P_57_57_1,size law,-0.19835,-0.20841,-0.208203127,1.02
 HEG2D/square_113_P_113_0_10,size law,-0.08427037,-0.0845793,-0.084571929,1.02
-ShastrySutherland/square_256_P_J0.7_Jd1,size law,-0.37642,-0.38375,-0.383182,1.08
 HEG2D/square_57_P_57_0_10,size law,-0.08446228,-0.08459854,-0.0845863702,1.10
 Hubbard/rectangular-6x16_96_P_42_8,size law,-0.75781048,-0.759349,-0.75919,1.12
+HEG2D/square_26_P_13_13_1,size law,-0.19607442,-0.196666,-0.1965492,1.25
 HEG2D/square_58_P_29_29_5,size law,-0.14905939,-0.1497836,-0.149606977,1.32
+ShastrySutherland/square_256_P_J0.7_Jd1,size law,-0.37642,-0.38608,-0.383182,1.43
+HEG2D/square_58_P_29_29_10,size law,-0.0852537817,-0.0855195,-0.0854296303,1.51
 HEG2D/square_37_P_37_0_10,size law,-0.08485797,-0.08489712,-0.0848784636,1.91

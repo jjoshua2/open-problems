@@ -44,15 +44,15 @@ TFIsing/square_121_O_3.5,-3.64116134,1.0e-06,"per site, Pauli matrices",DMRG run
 TFIsing/square_121_O_4,-4.12071136,1.0e-06,"per site, Pauli matrices",DMRG run until it stops moving,-4.12071136,ours
 TFIsing/square_144_O_2,-2.4095850,0.0000397,"per site, Pauli matrices",our own simulation without a sign problem,-2.40960263,listed
 TFIsing/square_256_P_3.05,-3.2396502,0.0000348,"per site, Pauli matrices",our own simulation without a sign problem,-3.239568,listed
-TFIsing/square_400_O_3,-3.1818972,0.0000268,"per site, Pauli matrices",our own simulation without a sign problem,-3.18197,listed
-TFIsing/square_441_O_2,-2.4522338,0.0000385,"per site, Pauli matrices",our own simulation without a sign problem,-2.45219,listed
-TFIsing/square_441_O_2.5,-2.7734413,0.0000393,"per site, Pauli matrices",our own simulation without a sign problem,-2.7734645,ours
-TFIsing/square_441_O_2.8,-3.0073237,0.0000414,"per site, Pauli matrices",our own simulation without a sign problem,-3.0073768,ours
-TFIsing/square_441_O_2.9,-3.0928884,0.0000343,"per site, Pauli matrices",our own simulation without a sign problem,-3.092938,ours
-TFIsing/square_441_O_3,-3.1824842,0.0000325,"per site, Pauli matrices",our own simulation without a sign problem,-3.1824958,ours
-TFIsing/square_441_O_3.1,-3.2740866,0.0000275,"per site, Pauli matrices",our own simulation without a sign problem,-3.2740804,ours
-TFIsing/square_441_O_3.2,-3.3667450,0.0000296,"per site, Pauli matrices",our own simulation without a sign problem,-3.36672,listed
-TFIsing/square_441_O_3.5,-3.6486906,0.0000253,"per site, Pauli matrices",our own simulation without a sign problem,-3.64873,listed
+TFIsing/square_400_O_3,-3.1818972,0.0000268,"per site, Pauli matrices",our own simulation without a sign problem,-3.1819124,ours
+TFIsing/square_441_O_2,-2.4522338,0.0000385,"per site, Pauli matrices",our own simulation without a sign problem,-2.4521942,ours
+TFIsing/square_441_O_2.5,-2.7734413,0.0000393,"per site, Pauli matrices",our own simulation without a sign problem,-2.7734646,ours
+TFIsing/square_441_O_2.8,-3.0073237,0.0000414,"per site, Pauli matrices",our own simulation without a sign problem,-3.0073765,ours
+TFIsing/square_441_O_2.9,-3.0928884,0.0000343,"per site, Pauli matrices",our own simulation without a sign problem,-3.0929371,ours
+TFIsing/square_441_O_3,-3.1824842,0.0000325,"per site, Pauli matrices",our own simulation without a sign problem,-3.1824942,ours
+TFIsing/square_441_O_3.1,-3.2740866,0.0000275,"per site, Pauli matrices",our own simulation without a sign problem,-3.274079,ours
+TFIsing/square_441_O_3.2,-3.3667450,0.0000296,"per site, Pauli matrices",our own simulation without a sign problem,-3.3667289,ours
+TFIsing/square_441_O_3.5,-3.6486906,0.0000253,"per site, Pauli matrices",our own simulation without a sign problem,-3.6487332,ours
 TFIsing/square_441_O_4,-4.1269589,0.0000242,"per site, Pauli matrices",our own simulation without a sign problem,-4.12694,listed
 TFIsing/square_64_O_3,-3.164199,1.0e-06,"per site, Pauli matrices",DMRG run until it stops moving,-3.164199,ours
 TFIsing/square_64_P_3.05,-3.2416670,0.0000376,"per site, Pauli matrices",our own simulation without a sign problem,-3.241642,listed
