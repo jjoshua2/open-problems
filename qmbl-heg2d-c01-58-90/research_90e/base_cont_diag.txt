@@ -1,0 +1,30 @@
+== w90_base_cont blocks 16 chains 32
+block  1 mean    -3.95 median   -0.74 min   -130.2 n<-10  9 n<-50  2 lag_idx [3, 5, 10, 13, 19, 20, 23, 27, 31]
+block  2 mean    -2.62 median    0.18 min   -127.3 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  3 mean    -0.93 median    2.07 min   -124.9 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  4 mean     0.46 median    3.71 min   -115.1 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  5 mean     2.44 median    5.60 min   -109.6 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+block  6 mean     3.75 median    8.87 min   -107.7 n<-10  5 n<-50  1 lag_idx [3, 13, 20, 23, 27]
+block  7 mean     5.01 median    9.84 min    -99.3 n<-10  5 n<-50  1 lag_idx [3, 13, 20, 23, 27]
+block  8 mean     5.94 median    8.86 min    -89.0 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block  9 mean     7.46 median   10.23 min    -86.5 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block 10 mean     8.52 median   12.58 min    -85.4 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block 11 mean     9.43 median   13.91 min    -81.8 n<-10  4 n<-50  1 lag_idx [3, 13, 20, 27]
+block 12 mean    10.58 median   14.22 min    -83.3 n<-10  3 n<-50  1 lag_idx [3, 20, 27]
+block 13 mean    11.85 median   14.74 min    -77.9 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 14 mean    13.27 median   17.32 min    -73.9 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 15 mean    14.85 median   19.69 min    -71.0 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 16 mean    15.74 median   20.01 min    -67.9 n<-10  2 n<-50  1 lag_idx [20, 27]
+last block: equilibrated chains (log|psi|>-10): 30 mean over them 19.81
+
+w90_base_cont blocks 10 - 16 split R-hat log|psi| all chains: 11.3258
+  excluding chains with last log|psi| <= -10: 30 chains, R-hat 6.4333 excluded [20, 27]
+
+reference old baseline walk block 26: [19.395, 37.748, 0.0, 0.0, 3.25, 0.96] lp -5.4
+block min_nn median_nn n_elec_nn<5 n_elec_nn<10 npairs<25 periodic_spread | mean log|psi| stack | baseline
+1 [19.15, 37.543, 0.0, 0.0, 2.844, 0.961] -3.9 -3.9
+4 [19.588, 38.193, 0.0, 0.0, 2.938, 0.964] 0.5 0.5
+7 [19.753, 38.392, 0.0, 0.0, 2.562, 0.966] 5.0 5.0
+10 [18.879, 38.585, 0.0, 0.0, 2.844, 0.968] 8.5 8.5
+13 [19.339, 38.514, 0.0, 0.0, 2.75, 0.97] 11.9 11.9
+16 [19.383, 38.686, 0.0, 0.0, 2.656, 0.972] 15.7 15.7

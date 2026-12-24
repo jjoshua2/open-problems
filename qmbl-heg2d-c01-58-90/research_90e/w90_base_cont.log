@@ -1,2 +1,18 @@
 block 1 sweeps 10 acc 0.456 lps -3.95 lpb -3.95 lpb_min -130.2 nn 19.2 minnn 12.4 ncl 87.2 rss_mb 944 sec 169
 block 2 sweeps 20 acc 0.484 lps -2.62 lpb -2.62 lpb_min -127.3 nn 20.2 minnn 14.4 ncl 87.4 rss_mb 944 sec 343
+block 3 sweeps 30 acc 0.488 lps -0.93 lpb -0.93 lpb_min -124.9 nn 20.1 minnn 14.2 ncl 87.3 rss_mb 947 sec 493
+block 4 sweeps 40 acc 0.469 lps 0.46 lpb 0.46 lpb_min -115.1 nn 19.6 minnn 11.5 ncl 87.1 rss_mb 965 sec 632
+block 5 sweeps 50 acc 0.478 lps 2.44 lpb 2.44 lpb_min -109.6 nn 18.6 minnn 10.8 ncl 87.2 rss_mb 965 sec 788
+block 6 sweeps 60 acc 0.522 lps 3.75 lpb 3.75 lpb_min -107.7 nn 19.2 minnn 11.1 ncl 87.6 rss_mb 965 sec 959
+block 7 sweeps 70 acc 0.472 lps 5.01 lpb 5.01 lpb_min -99.3 nn 19.8 minnn 10.8 ncl 87.4 rss_mb 965 sec 1103
+block 8 sweeps 80 acc 0.453 lps 5.94 lpb 5.94 lpb_min -89.0 nn 18.3 minnn 7.8 ncl 87.1 rss_mb 965 sec 1247
+resume block 8 sweeps 80
+block 9 sweeps 90 acc 0.472 lps 7.46 lpb 7.46 lpb_min -86.5 nn 18.4 minnn 10.8 ncl 87.1 rss_mb 881 sec 135
+resume block 9 sweeps 90
+block 10 sweeps 100 acc 0.444 lps 8.52 lpb 8.52 lpb_min -85.4 nn 18.9 minnn 11.8 ncl 87.2 rss_mb 933 sec 110
+block 11 sweeps 110 acc 0.441 lps 9.43 lpb 9.43 lpb_min -81.8 nn 19.3 minnn 10.9 ncl 87.2 rss_mb 933 sec 283
+block 12 sweeps 120 acc 0.441 lps 10.58 lpb 10.58 lpb_min -83.3 nn 18.9 minnn 10.9 ncl 87.0 rss_mb 933 sec 487
+block 13 sweeps 130 acc 0.488 lps 11.85 lpb 11.85 lpb_min -77.9 nn 19.3 minnn 12.2 ncl 87.2 rss_mb 933 sec 691
+block 14 sweeps 140 acc 0.453 lps 13.27 lpb 13.27 lpb_min -73.9 nn 19.2 minnn 11.1 ncl 87.4 rss_mb 933 sec 878
+block 15 sweeps 150 acc 0.484 lps 14.85 lpb 14.85 lpb_min -71.0 nn 19.6 minnn 13.4 ncl 87.4 rss_mb 933 sec 1067
+block 16 sweeps 160 acc 0.456 lps 15.74 lpb 15.74 lpb_min -67.9 nn 19.4 minnn 11.9 ncl 87.3 rss_mb 933 sec 1264

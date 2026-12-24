@@ -9,3 +9,5 @@
 [super] (re)launch frozen_half w90_fh_cont Wed Dec 23 19:30:00 EST 2026
 [super] launch stack w90_stack_compr compressed block=0/30 avail=7741MB Wed Dec 23 19:30:52 EST 2026
 [super] launch base w90_base_cont cont block=0/25 avail=5781MB Wed Dec 23 20:09:17 EST 2026
+[super] launch base w90_base_cont cont block=8/25 avail=12535MB Wed Dec 23 20:33:22 EST 2026
+[super] launch base w90_base_cont cont block=9/25 avail=12521MB Wed Dec 23 20:36:37 EST 2026

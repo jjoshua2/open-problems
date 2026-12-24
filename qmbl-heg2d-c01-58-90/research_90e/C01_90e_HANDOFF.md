@@ -38,3 +38,10 @@ Note: triangular lattice starts have very low log|psi| (-645), so the equilibriu
   the crowded configurations stay thousands of log units below equilibrium. Relaxation to equilibrium would take ~100 more blocks.
 - w90_base_cont started 20:09 ET; blocks 1-2: mean log|psi| -3.95, -2.62, but 6 of 32 chains still lag (lowest -130, -68).
 - Still no 90e local energies, paired gain, kinetic balance or R-hat. Claim stays open.
+
+## Update 2026-12-23 ~21:02 ET (Hubbard)
+- Around 20:32 and 20:36 ET every compute job on the box stopped at once (memory then showed ~14 GB free, so not a memory-pressure kill of one job). super90.sh and the w90_base_cont walk died both times; I relaunched super90.sh by hand at 20:33 and 20:36 ET, and the walk resumed from ckpt.pkl (blocks 8 and 9). Check with pgrep -af super90.
+- w90_base_cont reached block 16/25: mean log|psi| -3.95 (block 1) -> 15.74 (block 16), median 20.0, still rising ~1.2-1.5 per block, so not yet plateaued. Lagging chains fell from 9 to 2 (chains 20 at -23.0, 27 at -67.9). Split R-hat of log|psi| over blocks 10-16 is 11.3 (6.4 without the two lagging chains), driven by the upward drift.
+- Crowding diagnostics of the continuation are equilibrium-like (median nn ~38.7, spread 0.97, no electrons with nn < 10).
+- No 90e local energies yet. energy90.py costs ~110 s per sample for 6 states and must run alone (no other 90e process).
+- Diagnostics: lag90.py, rhat90.py, base_cont_diag.txt.
