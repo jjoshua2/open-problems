@@ -58,23 +58,70 @@ rs 10: Emin all dE -28.7 +- 25.2 (held-out -26.0 +- 41.0), <S^2> 0.711 vs base 0
 rs 20: Emin all dE -13.9 +- 6.9 (held-out -5.7 +- 10.5), <S^2> 0.616 vs base 0.195; S2min all dE +100.9 +- 14.1, <S^2> 0.161.
 Independent baseline <S^2> (2,048 samples): rs 10 0.250 +- 0.026, rs 20 0.167 +- 0.023.
 
-## Direct VMC
+## Direct VMC (final, 24/24 records each)
 
 `code/vmctheta.py` samples psi_theta directly (checkpointed every record: walkers, log|psi|, RNG key, step, records). It records E, <S^2>, kinetic and potential parts, and crowding.
 Two bugs were fixed before the runs used here: the burn-in step update turned the scalar step into a per-chain array, and the <S^2> swaps indexed the flat coordinate array by particle number (same class of bug as above). The fixed <S^2> matches `s2eval.py` exactly on bank configurations.
 The runs killed at 20:30-20:32 ET used the buggy <S^2> and are discarded (`out/vmc_s2bug`, not committed).
+Settings: 16 chains, 200 burn-in sweeps, 24 records separated by 10 sweeps, seed 3, all runs started from the same base-state bank configurations, so chain b is matched across runs. `code/vmcpaired.py` reports paired (per-chain difference) and unpaired errors. Raw records: `results/vmc/*.npz`; summaries: `results/vmcpaired_*.json`.
 
-Checkpoint 21:06 ET, 58e rs = 5, 16 chains, 10 sweeps between records, started from base-state bank configurations after 200 burn-in sweeps (`code/vmcanal.py`):
+| run | E (uHa/e) | <S^2> | <S^2> median | K/e | V/e | min-nn/rs | P(count>=5) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 58e rs 5 base | -149018.1 +- 224.0 | 1.461 +- 0.440 | 1.81 | 37688 +- 1083 | -186706 +- 1130 | 0.545 | 0.216 |
+| 58e rs 5 Emin | -149206.7 +- 158.0 | 0.689 +- 0.324 | 0.83 | 38539 +- 1182 | -187746 +- 1143 | 0.546 | 0.190 |
+| 58e rs 50 base | -19769.1 +- 7.4 | 4.219 +- 0.752 | 3.58 | 1025 +- 51 | -20794 +- 51 | 0.912 | 0.003 |
+| 58e rs 50 S2min | -19778.6 +- 9.2 | 3.705 +- 0.634 | 3.81 | 1074 +- 36 | -20853 +- 36 | 0.939 | 0.042 |
 
-| run | records | E (uHa/e) | <S^2> | <S^2> median | K/e | V/e | -V/K | min-nn/rs | P(count>=5) |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| base | 12/24 | -149171.3 +- 276.3 | 0.435 +- 0.523 | 1.114 | 37727 +- 1495 | -186899 +- 1531 | 4.954 | 0.562 | 0.177 |
-| Emin | 11/24 | -149239.9 +- 199.0 | 0.250 +- 0.502 | 0.758 | 38749 +- 1486 | -187989 +- 1434 | 4.851 | 0.552 | 0.199 |
+Differences against base (all 24 records):
 
-Emin minus base: dE = -68.5 +- 340.5 uHa/e, d<S^2> = -0.184 +- 0.725, dK = +1022 +- 2108, dV = -1091 +- 2098 uHa/e.
-This is far too early to confirm or reject the reweighted held-out gain of -137 +- 66 uHa/e. Crowding is unchanged between the two runs.
-The 58e rs = 50 direct runs (base and S2min) are queued behind these two (at most two VMC jobs at once, to stay clear of the box memory limit).
+| comparison | dE paired | dE unpaired | d<S^2> paired | d<S^2> unpaired |
+|---|---:|---:|---:|---:|
+| 58e rs 5, Emin - base | -188.6 +- 292.3 | -188.6 +- 274.1 | -0.772 +- 0.462 | -0.772 +- 0.547 |
+| 58e rs 50, S2min - base | -9.5 +- 10.3 | -9.5 +- 11.8 | -0.514 +- 1.055 | -0.514 +- 0.983 |
 
-## 26 electrons, rs = 50
+Pairing gave no variance reduction (chain correlation of E is -0.15 at rs 5 and +0.25 at rs 50). All records are finite.
 
-At 21:06 ET rw.py is at 288/512 configurations and the independent s2.py baseline (512 samples) is still running. Both were restarted from checkpoints after two box-wide OOM group kills (about 20:32 and 20:36 ET). con.py has not been run yet.
+Equilibration / drift (record means split into halves; quarters for <S^2>):
+
+| run | E rec 1-12 | E rec 13-24 | <S^2> quarters |
+|---|---:|---:|---|
+| 58e rs 5 base | -149171.3 | -148864.8 | 0.22, 0.65, 2.07, 2.90 |
+| 58e rs 5 Emin | -149259.0 | -149154.5 | 0.54, -0.05, 0.89, 1.38 |
+| 58e rs 50 base | -19782.5 | -19755.7 | 4.90, 3.25, 3.76, 4.96 |
+| 58e rs 50 S2min | -19766.7 | -19790.4 | 3.27, 4.02, 3.59, 3.94 |
+
+- 58e rs 5: <S^2> drifts upward through the run in both states (base 0.43 -> 2.49 between halves), so the <S^2> level is not equilibrated after the 200-sweep burn-in; the paired drop -0.77 +- 0.46 is only 1.7 sigma. The energy difference is far too noisy (+-290 uHa/e) to confirm or reject the reweighted held-out gain of -137 +- 66 uHa/e; it is consistent with it and with zero. By thirds, paired dE is +235 +- 350, -714 +- 510, -87 +- 541.
+- 58e rs 50: the two runs drift in opposite directions in energy (per-chain slope +1.9 +- 0.8 uHa/e per record for base, -1.7 +- 1.5 for S2min). Paired dE by thirds: +26.2 +- 20.0, -19.1 +- 13.7, -35.5 +- 15.8; second half -34.7 +- 14.4. The all-record -9.5 +- 10.3 is therefore window dependent, and the run is too short to separate drift from a real shift. The direct <S^2> drop (-0.51 +- 1.06) is smaller than the reweighted one (about -2.0) and not significant. Direct crowding: P(count within 1.5 rs >= 5) is 0.042 for S2min vs 0.003 for base, from 4 chains vs 1 chain, a mild increase; the reweighted crowding check showed no shift.
+
+## 26 electrons, rs = 50 (final, 512 configurations)
+
+`out/rw_square_26_P_13_13_50.npz`: done = 512, all arrays finite, 32 chains, all 169 up-down swaps. The run started at 19:50 ET with the fixed `rw.py` (last modified 18:12 ET) and resumed from 192 after restarts. Swap-index check (`code/swapcheck_small.py`, 8 random configurations including 2 from the first 192): stored swap <S^2> equals the particle-indexed recomputation to 1.2e-13 and differs from the flat-indexed one by up to 3.8, so the stored swaps are correct.
+Baseline <S^2> from stored swaps: 3.686 +- 0.307 (chain error; 0.196 sample error), median 4.315. The independent `s2.py` run (512 draws with replacement from the 32 bank chains) gave 3.23 +- 0.20, median 3.82; the 0.46 difference is about 1.2 combined sigma and consistent with sampling noise. This state is strongly spin contaminated, unlike 26e rs 10 and 20 (about 0.2).
+
+`con.py` (`logs/con_square_26_P_13_13_50.log`, `results/con_square_26_P_13_13_50.json`), base energy -19822.5 +- 3.0 uHa/e:
+
+| fit | split | dE (uHa/e) | <S^2> | base <S^2> | ESS |
+|---|---|---:|---:|---:|---:|
+| Emin | fit A | -4.6 +- 2.6 | 5.095 +- 0.527 | 3.451 +- 0.506 | 0.70 |
+| Emin | held-out B | +1.0 +- 2.7 | 5.097 +- 0.362 | 3.920 +- 0.355 | 0.66 |
+| Emin | all | -1.5 +- 1.9 | 5.096 +- 0.304 | 3.686 +- 0.307 | 0.68 |
+| S2min | fit A | +6.4 +- 4.2 | 1.833 +- 0.485 | 3.451 +- 0.506 | 0.70 |
+| S2min | held-out B | +7.0 +- 3.2 | 2.537 +- 0.457 | 3.920 +- 0.355 | 0.70 |
+| S2min | all | +6.5 +- 2.6 | 2.170 +- 0.335 | 3.686 +- 0.307 | 0.70 |
+| Es2zero | fit A | +9.8 +- 5.9 | 1.362 +- 0.455 | 3.451 +- 0.506 | 0.54 |
+| Es2zero | held-out B | +9.6 +- 4.0 | 2.018 +- 0.499 | 3.920 +- 0.355 | 0.53 |
+| Es2zero | all | +9.6 +- 3.6 | 1.671 +- 0.335 | 3.686 +- 0.307 | 0.54 |
+
+The S^2 = 0 solve on A failed. The Emin fit raises <S^2> (3.69 -> 5.10) for no held-out energy gain; lowering <S^2> costs energy (+6.5 +- 2.6 for S2min, +9.6 +- 3.6 for Es2zero).
+
+Line scan theta = a * theta_fit (`logs/linescan_26_50.log`), all configurations: Emin dE -0.9, -1.5, -1.7, -1.5, -0.7 at a = 0.25 ... 1.25 with <S^2> 4.03, 4.38, 4.74, 5.10, 5.46; S2min dE +1.1, +2.6, +4.4, +6.5, +9.0 with <S^2> 3.29, 2.90, 2.52, 2.17, 1.84.
+
+Weights (`logs/wdiag_26_50.log`): largest weight 0.010 (Emin), 0.008 (S2min), 0.012 (Es2zero); top-5 sums 0.046, 0.034, 0.047. No concentration.
+Crowding (`logs/crowdw_26_50.log`): mean min-nn/rs 1.029 (base), 1.031 (Emin), 1.025 (S2min), 1.026 (Es2zero); weighted P(max count >= 4) 0.229, 0.222, 0.239, 0.241. No crowding shift.
+
+## Conclusion
+
+Refitting the 12-term spin-dependent pair factor lowers <S^2> on every state, but only partly (never to 0 within the ESS >= 0.7 trust region; the <S^2> = 0 fits failed or broke the ESS floor).
+An energy gain appears only for 58e rs 5 in reweighting (held-out -137 +- 66 uHa/e for Emin, -148 +- 56 for S2min); direct VMC gives -189 +- 292 (paired), inconclusive, with <S^2> not equilibrated.
+At 58e rs 50 and 26e rs 50 lowering <S^2> costs nothing measurable or a few uHa/e, and Emin finds no gain. At 26e rs 10 and 20, Emin gains are small and consistent with zero on held-out data while raising <S^2>.
+No repaired state was scored with the official verifier, and nothing was submitted.

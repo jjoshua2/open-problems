@@ -63,3 +63,16 @@ keep 9/24 E/e -149284.3 uHa  S2 0.153 acc 0.37 t=795s
 keep 10/24 E/e -149200.9 uHa  S2 0.272 acc 0.31 t=883s
 keep 11/24 E/e -149175.0 uHa  S2 0.364 acc 0.25 t=974s
 keep 12/24 E/e -149171.3 uHa  S2 0.435 acc 0.27 t=1057s
+keep 13/24 E/e -149164.2 uHa  S2 0.524 acc 0.22 t=1139s
+keep 14/24 E/e -149110.5 uHa  S2 0.647 acc 0.28 t=1222s
+keep 15/24 E/e -149064.1 uHa  S2 0.763 acc 0.29 t=1303s
+keep 16/24 E/e -149015.3 uHa  S2 0.846 acc 0.28 t=1384s
+keep 17/24 E/e -148977.1 uHa  S2 0.941 acc 0.29 t=1466s
+keep 18/24 E/e -148969.3 uHa  S2 0.980 acc 0.26 t=1547s
+keep 19/24 E/e -148977.6 uHa  S2 1.040 acc 0.29 t=1628s
+keep 20/24 E/e -148997.5 uHa  S2 1.125 acc 0.33 t=1709s
+keep 21/24 E/e -149017.7 uHa  S2 1.223 acc 0.31 t=1794s
+keep 22/24 E/e -149012.1 uHa  S2 1.334 acc 0.30 t=1880s
+keep 23/24 E/e -148999.2 uHa  S2 1.411 acc 0.32 t=1936s
+keep 24/24 E/e -149018.1 uHa  S2 1.461 acc 0.18 t=1992s
+saved ../out/vmc/square_58_P_29_29_5_base.npz

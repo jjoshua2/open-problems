@@ -58,3 +58,17 @@ keep 8/24 E/e -149151.0 uHa  S2 0.413 acc 0.29 t=735s
 keep 9/24 E/e -149175.0 uHa  S2 0.384 acc 0.35 t=820s
 keep 10/24 E/e -149163.1 uHa  S2 0.314 acc 0.37 t=909s
 keep 11/24 E/e -149239.9 uHa  S2 0.250 acc 0.34 t=993s
+keep 12/24 E/e -149259.0 uHa  S2 0.244 acc 0.26 t=1075s
+keep 13/24 E/e -149249.4 uHa  S2 0.270 acc 0.33 t=1156s
+keep 14/24 E/e -149237.2 uHa  S2 0.327 acc 0.35 t=1237s
+keep 15/24 E/e -149237.4 uHa  S2 0.372 acc 0.25 t=1320s
+keep 16/24 E/e -149254.7 uHa  S2 0.407 acc 0.35 t=1402s
+keep 17/24 E/e -149307.2 uHa  S2 0.425 acc 0.32 t=1485s
+keep 18/24 E/e -149320.3 uHa  S2 0.459 acc 0.30 t=1567s
+keep 19/24 E/e -149290.0 uHa  S2 0.495 acc 0.33 t=1650s
+keep 20/24 E/e -149268.8 uHa  S2 0.539 acc 0.35 t=1737s
+keep 21/24 E/e -149236.0 uHa  S2 0.581 acc 0.20 t=1828s
+keep 22/24 E/e -149210.0 uHa  S2 0.619 acc 0.29 t=1888s
+keep 23/24 E/e -149204.1 uHa  S2 0.663 acc 0.31 t=1945s
+keep 24/24 E/e -149206.7 uHa  S2 0.689 acc 0.27 t=1988s
+saved ../out/vmc/square_58_P_29_29_5_Emin.npz

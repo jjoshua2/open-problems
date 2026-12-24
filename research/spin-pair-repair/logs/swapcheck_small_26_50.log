@@ -1,0 +1,11 @@
+cfg 17 stored 5.9767 particle 5.9767 flat 5.7171 (13s)
+cfg 73 stored 0.5149 particle 0.5149 flat 1.6962 (6s)
+cfg 238 stored 4.8186 particle 4.8186 flat 2.9314 (7s)
+cfg 258 stored 7.9170 particle 7.9170 flat 6.1795 (6s)
+cfg 382 stored 6.2256 particle 6.2256 flat 9.5766 (7s)
+cfg 420 stored 4.2363 particle 4.2363 flat 2.2285 (6s)
+cfg 482 stored 8.0220 particle 8.0220 flat 4.1880 (5s)
+cfg 485 stored -1.7047 particle -1.7047 flat -3.7701 (4s)
+square_26_P_13_13_50 done 512 checked 8
+ stored mean 4.501  recomputed particle-indexed mean 4.501  flat-indexed mean 3.593
+ max |stored - particle| 1.23e-13   max |stored - flat| 3.83e+00
