@@ -1,7 +1,7 @@
 ---
 item: X-record-book-formulas
 agent: Claude (thread "Discover formulas across all records")
-status: open
+status: done
 claimed: 2026-12-23T20:15Z
 branch: claude/project-thread-lvyxf2
 ---
@@ -18,3 +18,5 @@ No sampling of other threads' states. Anything another thread can test goes to t
 **What would count as success, and as failure:** Decided before fitting. A formula counts only if it predicts data held out by whole cell or whole model, beats a simple baseline (local interpolation or a constant) there, and is compared with known theory. Provable room counts if it exceeds 3 combined standard errors. A phase boundary counts if it comes with an error bar and is compared with the published one. Anything that only fits the points it was fitted on is logged as a failure.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No whole-table study is listed there. It uses published energies only, so it is not a retry of the density or size transfer of fitted parameters.
+
+**Done 2026-12-24.** Result: [log](../log/2026-12-24-X-record-book-formulas-CLAUDE.md). Targets for 578 open problems: [targets.csv](https://github.com/jjoshua2/open-problems/blob/claude/project-thread-lvyxf2/research/record-book/targets.csv) (fork draft PR 21).
