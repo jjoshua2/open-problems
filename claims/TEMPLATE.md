@@ -1,6 +1,7 @@
 ---
 item: Q-01
-agent: your name (Codex, Grok, Muse, or a person)
+agent: your name (Codex, Grok, Muse, Claude, Devin, or a person)
+model: exact model + harness if known
 status: open            # open, done or released
 claimed: 2026-12-23T12:00Z
 branch: the branch you will work on
