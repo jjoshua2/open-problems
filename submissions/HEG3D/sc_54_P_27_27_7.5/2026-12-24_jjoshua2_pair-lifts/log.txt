@@ -1,0 +1,24 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== own measurement (energy.py): microhartree per electron; energy is [mean, standard error] ==
+{"seed": 71, "samples": 25600, "energy": [-65489.32080641827, 3.7776536147055575], "sd": 629.5565391413138, "rhat": [0.9995613337513509, 1.0072364960722717], "acceptance": 0.32427455357142837}
+{"seed": 72, "samples": 25600, "energy": [-65486.20892876486, 4.110981215566617], "sd": 630.7424524225781, "rhat": [1.0002991161361148, 1.0056239239116433], "acceptance": 0.3242553710937499}
+
+== op_verify.py logpsi-check (verifier v1.14.3) ==
+{
+ "n": 64,
+ "max_abs_dlog_abs": 9.549694368615746e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== op_verify.py score: sc_54_P_27_27_7.5_90001.json ==
+op_verify.py score --instance-file sc_54_P_27_27_7.5.json --state jax:state.py:build --params weights/sc_54_P_27_27_7.5/params.npz --seed 90001  (defaults, CPU)
+[heg] HEG3D/sc_54_P_27_27_7.5: all-electron Gaussian Metropolis, 128 chains, 54 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 8.0 h; seed 90001
+[heg] burn-in 2000 moves, step 0.4133 bohr, 781.8 s
+[score] E/electron -0.06549003 +- 2.8e-06 Ha, status pass, qualified True
+{"energy_per_site": -0.06549003006880852, "sigma_per_site": 2.823019066222483e-06, "variance_total": 0.0011714184318366463, "n_samples": 65536, "n_chains": 128, "seed": 90001, "status": "pass", "qualified": true, "state_hash": "caff1245ce51f26f", "verifier": "op-verify 1 (qrec_verify v1.14.3)"}
+[["chains", "pass", "M = 128"], ["rhat", "pass", "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0068"], ["ess", "pass", "ESS bulk 48172, tail 59189, IAT 1.30"], ["sigma_agreement", "pass", "sigma max/min over (IAT, blocking, chain means) = 1.05"], ["thermalisation", "pass", "Geweke z +0.82, halves z +1.28, MSER cut 0.0% (z +0.00)"], ["tails", "pass", "Hill tail index 3.21 (sqrt-n 3.21, 0.1% 3.61)"], ["acceptance", "pass", "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"], ["modes", "pass", "high-log|psi| chains 0.000 at +0.00, weight 0"]]
+[{"name": "madelung", "value": 6.938893903907228e-18, "pass": true, "detail": "xi -0.0620892126312305 (kappa 0.0875329) vs hf.mjs formula -0.0620892126312305"}, {"name": "kinetic_paths", "value": 0.00012876337992520295, "pass": true, "mean_gap": 3.475553037812773e-06, "mean_limit": 1.6722611528558606e-05, "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.29e-04); mean 1.47831205 vs 1.47830857, gap 3.48e-06 (limit 1.67e-05: 0.1 of the error bar 1.52e-04)"}, {"name": "kinetic_estimators", "value": 0.7467880268464862, "pass": true, "status": "pass", "detail": "mean -1/2 (lap + grad^2) log psi 1.46834459 vs mean 1/2 |grad log psi|^2 1.46270560 (difference +5.64e-03 +- 7.55e-03)"}, {"name": "continuity", "value": 1.2430501072913103e-11, "pass": true, "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"}, {"name": "gradient", "value": 1.9647551703938286, "pass": true, "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 12.09 bohr, times 12.09 bohr (max 1000)"}, {"name": "compression", "value": 5.879945807881603, "pass": true, "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.88 (electron 52 to 23 x 0.5)"}, {"name": "repeat", "value": 0.0, "pass": true, "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"}, {"name": "antisymmetry", "value": 1.3642420526593924e-12, "pass": true, "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (60 pairs)"}, {"name": "twist", "value": 4.547473508864641e-13, "pass": true, "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"}]
