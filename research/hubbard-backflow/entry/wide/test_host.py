@@ -1,7 +1,7 @@
 """cbf_host against the engine: random and equilibrated configurations, Markov chains answered row by row, connected configurations. test_host.py state.npz"""
 import os, sys, numpy as np
 H0 = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(H0, "..", ".."), H0]; import cbf, ppf, hubbf as H, cbf_host_state
-f = sys.argv[1]; PAIRED = "F" in np.load(f).files; TOL = 1e-3 if PAIRED else 1e-6      # updates of the Pfaffian lose digits near its zeros
+f = sys.argv[1]; PAIRED = "F" in np.load(f).files; TOL = 1e-6
 st, _ = (ppf if PAIRED else cbf).load(f); g = st.geo; L = g.L; psi = cbf_host_state.build(f); bits = lambda x: np.concatenate([x >> 1, x & 1], 1).astype(np.int8); rng = np.random.default_rng(1)
 def ref(x): _, l, s, _, _ = st.evaluate(x, eloc=False); return l + 1j * np.pi * (s < 0)
 def check(name, a, b): d = np.abs(np.exp(1j * (a.imag - b.imag)) * np.exp(np.minimum(a.real - b.real, 50)) - 1).max(); print(f"{name}: largest relative difference of psi {d:.1e}", "ok" if d < TOL else "FAILED"); return d < TOL

@@ -2,6 +2,7 @@
 // Kept: the antisymmetric matrix Omega = [[Q, -T^T], [T, G]] over electrons and spin orbitals, Q = (R F R^T)^-1, T = F R^T Q, G = F + T (F R^T)^T.
 // A move is R' = R + U V with n columns; with b = U + V^T side by side, K = J + b^T Omega b (2n, 2n): psi'/psi = Pf K / Pf J and Omega' = Omega + (Omega b) K^-1 (Omega b)^T.
 #include "cbf.cpp"
+extern "C" void scipy_zheevd_64_(const char*, const char*, const I*, double*, const I*, double*, double*, const I*, double*, const I*, I*, const I*, I*, size_t, size_t);
 static const int BL = 48;
 static double pfaff(double* a, int n, double* lg, int* sg) {      // destroys a; returns Pf unless lg is given
   double p = 1; if (lg) { *lg = 0; *sg = 1; }
@@ -20,8 +21,14 @@ template <class R> struct PChain {
   const Model* m; const double* F; int L, N, C, KB, D; std::vector<int8_t> s; std::vector<int> at, idx, slot, code[2]; std::vector<double> E, fq, fs, fp, Rm, A2, work; std::vector<R> Om, ob, ot, EY, BU; bool ca = false; std::vector<std::vector<std::pair<int, int>>> r5; std::vector<I> piv; double lj, lpf; int sg; Rng r; long acc = 0, prop = 0;
   int a, b, na, nb_, n; double dj, ratio; int nA, A[24], ncode[24]; double nE[24][ES], dE[24][ES]; std::vector<std::vector<std::pair<int, double>>> bl; double K[4 * RM * RM]; int nR, Rk[4], Rn[4]; bool mv[4];
   std::vector<double> Fd;
+  std::vector<double> W, lam;                              // F = W D W^T: columns 2j, 2j+1 of W span pair j with D(2j, 2j+1) = -lam[j]
+  void split() {
+    std::vector<double> z(2 * (size_t)C * C); for (int c = 0; c < C; c++) for (int e = 0; e < C; e++) z[2 * ((size_t)e * C + c) + 1] = F[(size_t)c * C + e];      // i F, column by column
+    I n_ = C, info, lw = -1, lr = -1, li = -1, iq; double wq[2], rq; std::vector<double> e(C); scipy_zheevd_64_("V", "L", &n_, z.data(), &n_, e.data(), wq, &lw, &rq, &lr, &iq, &li, &info, 1, 1); lw = (I)wq[0]; lr = (I)rq; li = iq; std::vector<double> w1(2 * lw), w2(lr); std::vector<I> w3(li);
+    scipy_zheevd_64_("V", "L", &n_, z.data(), &n_, e.data(), w1.data(), &lw, w2.data(), &lr, w3.data(), &li, &info, 1, 1); W.assign((size_t)C * C, 0); lam.assign(L, 0);
+    for (int j = 0; j < L; j++) { const double* v = &z[2 * (size_t)(C - 1 - j) * C]; lam[j] = e[C - 1 - j]; for (int c = 0; c < C; c++) { W[(size_t)c * C + 2 * j] = M_SQRT2 * v[2 * c]; W[(size_t)c * C + 2 * j + 1] = M_SQRT2 * v[2 * c + 1]; } } }
   void init(const Model* m_, const double* F_) { m = m_; F = F_; L = m->L; N = m->N; C = 2 * L; KB = m->KB; D = N + C; s.assign(L, 0); at.assign(N, 0); idx.assign(C, -1); slot.assign((size_t)L * L, -1); for (int i = 0; i < L; i++) for (int d = 0; d < KB; d++) slot[(size_t)i * L + m->nbB[i * KB + d]] = d;
-    code[0].assign(L, 0); code[1] = code[0]; E.assign((size_t)C * ES, 0); fq.assign(L, 0); fs = fq; fp = fq; Om.assign((size_t)D * D, 0); Rm.assign((size_t)N * C, 0); A2.assign((size_t)N * N, 0); piv.resize(N); bl.resize(2 * RM); ob.assign((size_t)2 * RM * D, 0); ot = ob; EY.assign((size_t)C * D, 0); BU = EY; r5.resize(L); for (int j = 0; j < L; j++) for (auto& e : m->rB[j]) if (e.second < 5) r5[j].push_back(e); }
+    split(); code[0].assign(L, 0); code[1] = code[0]; E.assign((size_t)C * ES, 0); fq.assign(L, 0); fs = fq; fp = fq; Om.assign((size_t)D * D, 0); Rm.assign((size_t)N * C, 0); A2.assign((size_t)N * N, 0); piv.resize(N); bl.resize(2 * RM); ob.assign((size_t)2 * RM * D, 0); ot = ob; EY.assign((size_t)C * D, 0); BU = EY; r5.resize(L); for (int j = 0; j < L; j++) for (auto& e : m->rB[j]) if (e.second < 5) r5[j].push_back(e); }
   static int st(int x, int t) { return t ? SW[x] : x; }
   int star(int i, int t) const { int v = st(s[i], t); for (int d = 0; d < 4; d++) v += PW[d + 1] * st(s[m->nn[4 * i + d]], t); return v; }
   void erow(int c, int cd, double* e) const { double Dd = m->ef[cd]; e[0] = Dd; e[1] = Dd * m->prof[c % L] * m->fm[cd]; int x = cd & 3; for (int d = 0; d < 4; d++) e[2 + d] = Dd * m->hop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)]; }
@@ -30,14 +37,27 @@ template <class R> struct PChain {
     int k = 0; std::fill(idx.begin(), idx.end(), -1); for (int c = 0; c < C; c++) if (s[c % L] >> (c / L) & 1) { if (k >= N) return false; at[k] = c; idx[c] = k++; } if (k != N) return false;
     lj = 0; for (int t = 0; t < 2; t++) for (int i = 0; i < L; i++) { code[t][i] = star(i, t); erow(t * L + i, code[t][i], &E[(size_t)(t * L + i) * ES]); if (!t) lj += m->ja[code[0][i]]; }
     std::fill(Rm.begin(), Rm.end(), 0.0); for (int q = 0; q < N; q++) { int c = at[q], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = bel(d, pr, st(s[j], t)); int o = t * L + j; for (int e = 0; e < ES; e++) Rm[(size_t)q * C + m->tg[o * ES + e]] += x * E[(size_t)o * ES + e]; } }
-    std::vector<double> ZT((size_t)N * C), Q((size_t)N * N); gemm(0, 1, N, C, C, 1.0, Rm.data(), C, F, C, 0.0, ZT.data(), C);      // ZT = (F R^T)^T
-    gemm(0, 1, N, N, C, 1.0, Rm.data(), C, ZT.data(), C, 0.0, A2.data(), N); for (int i = 0; i < N; i++) for (int j = 0; j <= i; j++) { double v = .5 * (A2[(size_t)i * N + j] - A2[(size_t)j * N + i]); A2[(size_t)i * N + j] = v; A2[(size_t)j * N + i] = -v; } Q = A2;
-    pfaff(A2.data(), N, &lpf, &sg); if (!sg) return false;
-    I n_ = N, info; if (work.size() < 64 * (size_t)N) work.resize(64 * (size_t)N); I lw = work.size(); scipy_dgetrf_64_(&n_, &n_, Q.data(), &n_, piv.data(), &info); if (info) return false; scipy_dgetri_64_(&n_, Q.data(), &n_, piv.data(), work.data(), &lw, &info); if (info) return false;
-    std::vector<double> TT((size_t)N * C), G((size_t)C * C); gemm(1, 0, N, C, N, 1.0, Q.data(), N, ZT.data(), C, 0.0, TT.data(), C);     // (Z Q)^T = Q^T Z^T; LAPACK and C order agree for the inverse
-    gemm(1, 0, C, C, N, 1.0, TT.data(), C, ZT.data(), C, 0.0, G.data(), C);
-    for (int i = 0; i < N; i++) { for (int j = 0; j < N; j++) Om[(size_t)i * D + j] = (R)(.5 * (Q[(size_t)i * N + j] - Q[(size_t)j * N + i])); for (int c = 0; c < C; c++) { double v = TT[(size_t)i * C + c]; Om[(size_t)(N + c) * D + i] = (R)v; Om[(size_t)i * D + N + c] = (R)-v; } }
-    for (int c = 0; c < C; c++) for (int e = 0; e < C; e++) Om[(size_t)(N + c) * D + N + e] = (R)(F[(size_t)c * C + e] + .5 * (G[(size_t)c * C + e] - G[(size_t)e * C + c]));
+    // F = W D W^T with D = pairs of size lam, largest first; R W = Ro [1, X] and A = R F R^T = Ro (Do + X De X^T) Ro^T = Ro M Ro^T. Written this way the large amplitudes cancel by hand:
+    //   F - F R^T A^-1 R F has the blocks Do M^-1 X De X^T, -Do M^-1 X De and De - De X^T M^-1 X De, none of which is a difference of large numbers.
+    const int ne = C - N; const size_t N_ = N; auto lu = [&](std::vector<double>& a, double* ld, int* sd) { I n_ = N, info; if (work.size() < 64 * N_) work.resize(64 * N_); I lw = work.size(); scipy_dgetrf_64_(&n_, &n_, a.data(), &n_, piv.data(), &info); if (info) return false;
+      if (ld) { *ld = 0; *sd = 1; for (int i = 0; i < N; i++) { double d = a[(size_t)i * N + i]; *ld += log(fabs(d)); if ((d < 0) != (piv[i] != i + 1)) *sd = -*sd; } } scipy_dgetri_64_(&n_, a.data(), &n_, piv.data(), work.data(), &lw, &info); return info == 0; };
+    std::vector<double> RW(N_ * C), Ri(N_ * N), Re(N_ * ne), X(N_ * ne), XD(N_ * ne), Y(N_ * N), M(N_ * N), P(N_ * N), Q(N_ * N), T1((size_t)C * N), TT((size_t)C * N), G1((size_t)C * C), G2((size_t)C * C), MY(N_ * N), MX(N_ * ne);
+    gemm(0, 0, N, C, C, 1.0, Rm.data(), C, W.data(), C, 0.0, RW.data(), C); for (int i = 0; i < N; i++) { memcpy(&Ri[i * N_], &RW[(size_t)i * C], 8 * N_); memcpy(&Re[(size_t)i * ne], &RW[(size_t)i * C + N], 8 * (size_t)ne); }
+    double ld; int sd; if (!lu(Ri, &ld, &sd)) return false; gemm(0, 0, N, ne, N, 1.0, Ri.data(), N, Re.data(), ne, 0.0, X.data(), ne);
+    auto DR = [&](const double* a, double* o, int w, const double* l, int rows) { for (int j = 0; j < rows; j += 2) for (int q = 0; q < w; q++) { o[(size_t)j * w + q] = -l[j / 2] * a[(size_t)(j + 1) * w + q]; o[(size_t)(j + 1) * w + q] = l[j / 2] * a[(size_t)j * w + q]; } };      // D a
+    const double *lo = lam.data(), *le = lo + N / 2; for (int i = 0; i < N; i++) for (int j = 0; j < ne; j += 2) { XD[(size_t)i * ne + j] = le[j / 2] * X[(size_t)i * ne + j + 1]; XD[(size_t)i * ne + j + 1] = -le[j / 2] * X[(size_t)i * ne + j]; }
+    gemm(0, 1, N, N, ne, 1.0, XD.data(), ne, X.data(), ne, 0.0, Y.data(), N); auto anti = [&](std::vector<double>& a, size_t n) { for (size_t i = 0; i < n; i++) { a[i * n + i] = 0; for (size_t j = 0; j < i; j++) { double v = .5 * (a[i * n + j] - a[j * n + i]); a[i * n + j] = v; a[j * n + i] = -v; } } }; anti(Y, N);
+    std::vector<double> sc(N); double ls = 0; for (int i = 0; i < N; i++) { sc[i] = 1 / sqrt(lo[i / 2]); ls -= log(sc[i]); } M = Y; for (int j = 0; j < N; j += 2) { M[(size_t)j * N + j + 1] -= lo[j / 2]; M[(size_t)(j + 1) * N + j] += lo[j / 2]; }
+    for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) M[(size_t)i * N + j] *= sc[i] * sc[j]; A2 = M; pfaff(A2.data(), N, &lpf, &sg); if (!sg) return false; lpf += ls + ld; sg *= sd;
+    if (!lu(M, nullptr, nullptr)) return false; for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) M[(size_t)i * N + j] *= sc[i] * sc[j]; anti(M, N);      // now M^-1
+    gemm(0, 0, N, N, N, 1.0, M.data(), N, Ri.data(), N, 0.0, P.data(), N); gemm(1, 0, N, N, N, 1.0, Ri.data(), N, P.data(), N, 0.0, Q.data(), N);
+    DR(P.data(), T1.data(), N, lo, N); gemm(1, 0, ne, N, N, -1.0, XD.data(), ne, P.data(), N, 0.0, &T1[N_ * N], N); gemm(0, 0, C, N, C, 1.0, W.data(), C, T1.data(), N, 0.0, TT.data(), N);
+    gemm(0, 0, N, N, N, 1.0, M.data(), N, Y.data(), N, 0.0, MY.data(), N); gemm(0, 0, N, ne, N, -1.0, M.data(), N, XD.data(), ne, 0.0, MX.data(), ne); std::vector<double> oo(N_ * N), oe(N_ * ne), ee((size_t)ne * ne); DR(MY.data(), oo.data(), N, lo, N); DR(MX.data(), oe.data(), ne, lo, N);
+    gemm(1, 0, ne, ne, N, -1.0, XD.data(), ne, MX.data(), ne, 0.0, ee.data(), ne); for (int j = 0; j < ne; j += 2) { ee[(size_t)j * ne + j + 1] -= le[j / 2]; ee[(size_t)(j + 1) * ne + j] += le[j / 2]; }
+    for (int i = 0; i < N; i++) { memcpy(&G1[(size_t)i * C], &oo[i * N_], 8 * N_); for (int j = 0; j < ne; j++) { G1[(size_t)i * C + N + j] = oe[(size_t)i * ne + j]; G1[(size_t)(N + j) * C + i] = -oe[(size_t)i * ne + j]; } } for (int i = 0; i < ne; i++) memcpy(&G1[(size_t)(N + i) * C + N], &ee[(size_t)i * ne], 8 * (size_t)ne);
+    gemm(0, 0, C, C, C, 1.0, W.data(), C, G1.data(), C, 0.0, G2.data(), C); gemm(0, 1, C, C, C, 1.0, G2.data(), C, W.data(), C, 0.0, G1.data(), C);
+    for (int i = 0; i < N; i++) { for (int j = 0; j < N; j++) Om[(size_t)i * D + j] = (R)(.5 * (Q[(size_t)i * N + j] - Q[(size_t)j * N + i])); for (int c = 0; c < C; c++) { double v = TT[(size_t)c * N + i]; Om[(size_t)(N + c) * D + i] = (R)v; Om[(size_t)i * D + N + c] = (R)-v; } }
+    for (int c = 0; c < C; c++) for (int e = 0; e < C; e++) Om[(size_t)(N + c) * D + N + e] = (R)(.5 * (G1[(size_t)c * C + e] - G1[(size_t)e * C + c]));
     for (int i = 0; i < L; i++) { double x = 0, y = 0, p = 0; const double *w = m->w + (size_t)i * L, *u = m->u + (size_t)i * L, *v = m->v + (size_t)i * L; for (int j = 0; j < L; j++) { x += w[j] * ::Q(s[j]); y += u[j] * Sz(s[j]); p += v[j] * Pd(s[j]); } fq[i] = x; fs[i] = y; fp[i] = p; lj += 0.5 * (x * ::Q(s[i]) + y * Sz(s[i]) + p * Pd(s[i])); }
     return true; }
   double prepare(int a_, int b_, int na_, int nb2) {

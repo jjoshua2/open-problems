@@ -32,7 +32,7 @@ static double amplitude(const Ch& c) {                        // |ratio of the d
 }
 static const int SLOTS = 512;                                 // chains kept
 #ifdef PAIRED
-static const int REFRESH = 12; static const double SMALL = 0.1;      // accepted moves between recomputations; a move that shrinks the amplitude more than this is followed by one, as updates lose digits there
+static const int REFRESH = 40; static const double SMALL = 0.1;      // accepted moves between recomputations; a move that shrinks the amplitude more than this is followed by one, as updates lose digits there
 #else
 static const int REFRESH = 200; static const double SMALL = 0;
 #endif
