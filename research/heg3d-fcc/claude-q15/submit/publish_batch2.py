@@ -12,7 +12,7 @@ HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
 J1 = "3bea13e0b69dd07a8aa55798503695fed2b2f588"; JE = ["8x8-0.2", "10x10-0.2", "10x10-0.3", "10x10-0.4", "10x10-0.5"]
 P220 = ("submit-hubbard-8x48-176-propagator-backflow-20261223", "submissions/Hubbard/rectangular-8x48_384_P_176_8/2026-12-23_jjoshua2_propagator-backflow-in-plane-stripe/metadata.yaml")
 H48 = ("submit-hubbard-6x48-two-body-response-20261224", "submissions/Hubbard/rectangular-6x48_288_P_126_8/2026-12-24_jjoshua2_propagator-two-body-response/metadata.yaml")
-MINE = "0b61d651490392c0b4ced9bd6266e0304f2e4931"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
+MINE = "461f2a1ceb9ca3017a17cc949853b020f03318c2"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
 NU12 = 13; NUPD = 7
 V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
 VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
@@ -70,6 +70,17 @@ def update(E):
         elif ok: print("  " + json.loads(gh("api", "-X", "PATCH", f"repos/{UP}/pulls/{e['pr']}", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"]))))["html_url"], flush=True)
         else: bad.append(f"#{e['pr']}")
     if bad: raise Stop("the branches of " + ", ".join(bad) + " still hold the old states, so those pages were left as they are")
+def cubes():
+    """New titles and texts for live 3D cube entries. A page changes only if its branch holds the prepared commit; the others are named and left alone."""
+    E = json.loads(file(MINE, DIR + "/cube-update-pages.json")); assert len(E) == 11; left = []
+    for e in E:
+        p = subprocess.run(["gh", "api", f"repos/{R}/compare/{e['new_head']}...{e['branch']}", "--jq", ".status"], text=True, capture_output=True); ok = p.stdout.strip() in ("identical", "ahead")
+        if p.returncode and not re.search(r"HTTP 4(04|22)", p.stderr + p.stdout): raise Stop(f"the branch of #{e['pr']} could not be read: {p.stderr.strip()[:200]}")
+        if dry: print(f"  would replace the title and text of #{e['pr']}: {e['title']}" + ("" if ok else "   (not now: its branch does not hold the new state, so it would be skipped)")); texts.append((f"#{e['pr']}: {e['title']}", e["body"].strip()))
+        elif ok: print("  " + json.loads(gh("api", "-X", "PATCH", f"repos/{UP}/pulls/{e['pr']}", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"]))))["html_url"], flush=True)
+        else: left.append(f"#{e['pr']}")
+    if left and not dry: print("  skipped, because their branches do not hold the new states: " + ", ".join(left), flush=True)
+    return left if not dry else None
 def chains():
     """The nine hydrogen chains, with their own script: it unpacks and uploads the parameter files, fills in the name and opens the pull requests."""
     X = json.loads(file(HC, "hchain-mps/entries.json")); assert len(X) == 9; d = W + "/hchain"; git = lambda *c: subprocess.run(["git", "-C", d, *c], check=True)
@@ -160,7 +171,7 @@ def there(url):
     except urllib.error.HTTPError as e:
         if e.code == 404: return False
         raise
-STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", lambda: update(lambda: u12()["updates"])), ("update48", (MINE, ""), "New titles and texts of #221 and #222", lambda: update(lambda: json.loads(file(MINE, DIR + "/pages-221-222.json")))), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
+STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", lambda: update(lambda: u12()["updates"])), ("update48", (MINE, ""), "New titles and texts of #221 and #222", lambda: update(lambda: json.loads(file(MINE, DIR + "/pages-221-222.json")))), ("cubes", (MINE, ""), "New titles and texts of 11 electron gas entries, 3D cube (only those whose branch was updated)", cubes), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
     dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
@@ -172,16 +183,18 @@ if __name__ == "__main__":
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
     if shutil.disk_usage(".").free < 1e9: bad.append("it needs 8 GB of free disk")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
-    os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []
+    os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []; skipped = []
     for i, (key, src, what, do) in enumerate(STEPS, 1):
         key += "@" + src[0]      # a finished step counts only for the same commit of its script
         if key in done and not dry: print(f"\n{i}/{len(STEPS)} {what}: finished earlier"); continue
         print(f"\n{i}/{len(STEPS)} {what}", flush=True)
-        try: do()
+        try: left = do()
         except Exception as e:
             why = str(e) if isinstance(e, Stop) else f"{type(e).__name__} {e}" if not isinstance(e, subprocess.CalledProcessError) else f"this call failed: {' '.join(map(str, e.cmd))[:200]}"
             failed.append(f"{i}/{len(STEPS)} {what}: {why}"); print(f"  THIS STEP FAILED: {why}\n  Going on with the next one.", flush=True); continue
+        if left: skipped += left; continue      # looked at again in the next run
         if not dry: done.append(key); json.dump(done, open(log, "w"))
     if dry: open(W + "/texts.md", "w").write("".join(f"# {t}\n\n{b}\n\n---\n\n" for t, b in texts)); print(f"\nPractice run: nothing was changed. The {len(texts)} public texts are in {W}/texts.md")
+    if skipped: print("\nLeft as they are, because their branches do not hold the new states: " + ", ".join(skipped) + ". This is fine for entries you did not say yes to.")
     if failed: sys.exit("\nFAILED STEPS:\n" + "\n".join(failed) + "\nAll other steps are finished. Run the same command again: it does only what is missing. If the lines above mention a rate limit, wait an hour first. If it fails again, send Claude these lines.")
     if not dry: print("\nAll steps are finished.")
