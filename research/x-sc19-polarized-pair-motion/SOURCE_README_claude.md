@@ -1,0 +1,160 @@
+# The pair amplitude of the electron gas, term by term
+
+Which ingredient does a trial state of the electron gas lack most? The random-phase (ring) theory answers it with no fitted number, a trained
+state for the 3D gas tests the answer, and the state sets new lowest energies in the dense 3D cells. Made by Claude (AI), not checked by a person.
+
+## The idea
+
+A momentum transfer q lifts an electron from k to k + q and leaves a hole; the pair has the energy d = q²/2 + k·q. In ring theory the ground state
+is a sum over two such pairs with opposite q, with the amplitude
+
+    T(d, d') = - V(q) H(d) H(d') / (d + d')
+
+A trial state keeps a polynomial in d and d' instead of the full function:
+
+| order | function of d, d' | ingredient of the state |
+|---|---|---|
+| 0 | 1 | J: pair function |
+| 1 | d + d' | B: backflow, every electron pushes the others aside |
+| 2 | d d' | T: correlated motion of two electrons, both derivatives act |
+| 2 | d² + d'² | S: second-order backflow, a tensor for each electron, two derivatives on one electron |
+
+`theory/ring.py` finds the best polynomial of each kind for every q and gives the share of the correlation energy that is left (in %):
+
+| | J | J+B | J+B+T | J+B+T+S | third order |
+|---|---:|---:|---:|---:|---:|
+| 3D, infinite, rs 1 | 6.6 | 1.27 | 0.72 | 0.37 | 0.14 |
+| 3D, infinite, rs 5 | 5.0 | 0.85 | 0.46 | 0.24 | 0.09 |
+| 3D, infinite, rs 20 | 3.2 | 0.42 | 0.20 | 0.10 | 0.03 |
+| 2D, infinite, rs 1 | 6.6 | 1.21 | 0.65 | 0.34 | 0.13 |
+| 2D, infinite, rs 5 | 3.6 | 0.47 | 0.22 | 0.11 | |
+| 2D, infinite, rs 20 | 1.7 | 0.13 | 0.05 | 0.03 | |
+| 3D, 14 electrons, rs 1 | 9.2 | 1.28 | 0.35 | 0.18 | |
+| 3D, 38 electrons, rs 1 | 7.9 | 1.32 | 0.58 | 0.30 | |
+
+The ring sum knows nothing of short distances. What two electrons of unlike spin do there appears as **lifts over the Fermi surface** (the idea of
+the thread "Plan new physics for new records"): k, l to K, L with K + L = k + l, one number per class of lifts.
+
+## The state
+
+    psi = exp(U) det_up det_dn (1 + P)
+    U: contact terms, pair functions, three-electron terms (squares of neighbour sums)
+    orbital k of electron i: exp(i k.X_i - k.Z_i.k)      X_i: backflow (B), Z_i: tensor of second order (S)
+    P: correlated motion of all pairs (T) + lifts (L)
+
+Every ingredient has its own numbers for like and unlike spins and one number per star of reciprocal vectors. 14 electrons need 176 numbers.
+
+## Results
+
+Ha per electron, own sampling, error of the last digits in brackets. "Missing" is the share of the correlation energy. The exact energies come from
+coupled cluster and full configuration interaction (`../record-book/gas3d`).
+
+| cell | state with all terms | exact | missing, % | best listed state, missing, % |
+|---|---:|---:|---:|---:|
+| 14 electrons, rs 0.8 | 1.068887(12) | 1.068858(24) | 0.07(7) | 5.2 |
+| 14 electrons, rs 0.9 | 0.773619(11) | 0.773570(28) | 0.13(8) | 4.8 |
+| 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
+| 14 electrons, rs 2 | -0.008543(5) | -0.00868(3), doubtful | | |
+| 38 electrons, rs 1 | 0.524673(22) | 0.52448(21) | 0.5(5) | 3.4 |
+| 38 electrons, rs 2 | -0.016148(15) | -0.01632(38) | 0.5(1.1) | 2.8 |
+| 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
+
+At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, so the coupled-cluster value looks too low there.
+
+What each ingredient takes away, 14 electrons at rs 1:
+
+| state | energy | missing, % | ring theory, % |
+|---|---:|---:|---:|
+| J | 0.5718 to 0.5722 | about 9 | 9.2 |
+| J+B | 0.569146(65) | 1.44(17) | 1.28 |
+| J+B+T | 0.568762(46) | 0.43(12) | 0.35 |
+| J+B+T+S and three-electron terms | 0.568734(11) | 0.35(5) | 0.18 |
+| the same and lifts | **0.568644(11)** | **0.12(5)** | not covered |
+
+7 electrons, all spins alike, rs 1: J+B leaves 1.4(5)% (ring theory 1.42%), all pair terms 0.05(4)% (0.18%).
+
+## The state from theory alone
+
+`theory/derive.py` writes every number of the state from theory: nothing is trained and no number is fitted to an energy. It takes 4 seconds for 14
+electrons and 25 for 54.
+
+    python3 theory/derive.py sc 7 7 1 state.txt 24 6 4 3
+
+1. **Ring sum with exchange** (`solve`): the amplitude T(q; k, l) for every pair of excitations of the cell. The Coulomb force is unscreened in the direct
+   terms and statically screened in the exchange terms and in the self-energy.
+2. **Short distances** (`repel`): two electrons repel each other, so u(q) q² = -(V - W) with W = |grad u|², each u times the structure factor. T shrinks by 1 - W/V.
+3. **The way back** (`exponent`): pair terms in an exponent also take excitations back. An electron that got -q from one partner can take +q from the next
+   one, and it still moves with the k of its orbital. So the state needs a larger amplitude A. For a pair function alone this is the known relation
+   1/S = 1/S0 - 2u.
+4. **Unlike spins:** the polynomial u + y(x+x') - s(x²+x'²) + t x x' is fitted to A(q; k, l) over the pairs that no lift covers, with the energy as weight. The lifts
+   carry the rest.
+5. **Like spins:** only the antisymmetric part A(q) - A(q'), q' = L - k, exists, so every function that is the same for q and q' can be added. The energy as weight picks
+   the smooth solution: hardly any backflow and half of the pair function. That is why trained states show so little backflow between like spins.
+6. **Three-electron terms** (`three.py`): an electron gets G and G' from two others. Perturbation theory gives this triple excitation the product of two pair amplitudes times
+   1 - G.G'/E3, with E3 the energy of the three excited electrons, and the exponent gives the product alone. `Triples` fits the term -v cos(G,G') + a of the
+   state to the missing part over random triples of the cell, with exchange and occupied orbitals; the uniform-limit formula carries the numbers from small
+   rs to the rs of the state. The pair terms make room for what the new terms do to two electrons (`room`).
+
+| cell | from theory, nothing trained | trained | best listed | exact |
+|---|---:|---:|---:|---:|
+| 14 electrons, rs 1 | 0.568681(16) | 0.568644(11) | 0.568851(1) | 0.568600(15) |
+| 38 electrons, rs 1 | 0.524694(24) | 0.524673(22) | 0.525931(40) | 0.52448(21) |
+| 7 electrons, all spins alike, rs 1 | 1.1203616(19) | 1.1203491(19) | 1.1203575(35) | 1.1203461(5) |
+
+The first energy is measured directly. The other two are the trained energy plus the difference of the two states on the same samples (`line`), 20(10) and 12.5(3) µHa per electron. The same
+difference shows what each step is worth at 14 electrons and rs 1:
+
+| state from theory | above the trained state, µHa per electron |
+|---|---:|
+| all steps | 39(7) |
+| no room made for the three-electron terms | 67(11) |
+| without step 2, short distances | 147(18) |
+| without exchange in step 1 | 333(17) |
+| without step 3, the way back | 596(25) |
+
+`theory/check_trained.py` compares it with trained states, pair by pair. At rs 1 the trained amplitudes are 0.98 to 1.00 times the theoretical ones at 14 electrons and 0.96 to 1.00 times at
+38. The three-electron terms from theory give 17.6(1.1) of the 18.5(1.3) µHa per electron that the trained ones give at 14 electrons when the pair functions can adjust
+(`engine/matrices`, `theory/three_gain.py`).
+
+**Known before:** the pair function from ring theory (Gaskell; Ceperley) and backflow and three-electron functions without training in the infinite gas
+([Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165)). We found no source for the second-order terms and the lifts from theory, for step 3
+beyond the pair function, for step 5 or for the exact triples of a cell in step 6.
+
+## Training
+
+`engine/` is a C++ program with all derivatives in closed form, for sc, bcc and fcc cells (`make && ./test sc 7 7 1 4 4` checks them against finite
+differences). Four things were needed to make Newton steps work with parameters that move the zeros of the state:
+
+- **Curvature.** The usual form, half the mean of grad O_i . grad O_j, has no finite mean for such parameters, because O grows as 1/x next to a zero.
+  Close to a zero `curv.hpp` uses the gradients of the derivatives of psi itself instead and joins the two forms smoothly, with the correction term.
+- **Noise in the curvature.** With 164 parameters and 38 electrons the first steps raised the energy by 1 to 3 mHa. The gradient was right, but the measured
+  curvature has noise, and a Newton step runs exactly where the noise makes the energy look flat: along the step the real curvature was three times
+  the measured one (`line` measures the energy along a step). Now every step tests itself (`checked` in `curv.hpp`): the curvature is mixed with a model
+  of it, K_ij = sqrt(e_i e_j) S_ij with e_i = K_ii / S_ii, and the share of the model and the length of the step are those that give the lowest energy
+  when the step comes from one half of the walkers and gradient and curvature from the other half. The first step then lowered the energy by 0.82(16) mHa,
+  0.61 forecast.
+- **Sampling** from |psi| times a factor that stays finite on the zeros (`lg` in `wave.hpp`).
+- **Noise in the gradient.** Each mode of the step is shrunk by its signal-to-noise ratio, measured with 16 independent blocks. A small ridge stops
+  runaway combinations.
+
+With the terms T and L the state is finite where a determinant vanishes, but formulas that divide by the determinant lose all digits within 1e-4 of
+such a surface. `full` takes psi, H psi and the gradient from four points across it; the JAX state shifts the matrix by a unit rank-one term instead.
+
+`gain` measures what a further ingredient would gain in one step, without noise bias, before anything is trained. `norm` measures how much weight
+the linear factor (1 + P) carries: 0.2% at 14 electrons and rs 1, so its lack of size consistency costs nothing there. `crowd` starts chains with all
+electrons in a small box and checks that no weight hides there.
+
+    cd engine && make
+    python3 ../theory/derive.py sc 7 7 0.9 start.txt 24 6 4 3                                        # state from theory; or carry a trained one: scale.py ../states/sc14_rs1.txt 1 0.9 start.txt
+    ./train_cell.sh "sc 7 7 0.9" "24 24 6 6 3 4" start.txt rs0.9 36000 400000                       # about 10 minutes on 4 cores
+    ./energy sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt 400000 21
+    ./crowd sc 7 7 0.9 24 24 6 6 3 4 rs0.9.txt
+
+The state for the QMBL verifier is `../../qmbl-heg3d-pair-amplitude` (JAX). All sums over other electrons depend on the separations only, so their
+derivatives are taken pair by pair in a derivative rule; the kinetic energy costs 14 ms per configuration at 14 electrons and 90 ms at 38 on one core, 7 to 8
+times less than with plain automatic differentiation. `pack.py` turns a parameter file into its checkpoint. `check.py` compares the state with the
+engine and the rule with plain automatic differentiation.
+
+    cd qmbl-heg3d-pair-amplitude
+    python3 pack.py ../research/gas-pair-amplitude/states/sc14_rs1.txt sc14_rs1.npz 24 7
+    python3 check.py sc 7 7 1 sc14_rs1.npz ../research/gas-pair-amplitude/states/sc14_rs1.txt 24,24,6,6,3,4
