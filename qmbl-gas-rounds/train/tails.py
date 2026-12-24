@@ -1,5 +1,5 @@
 import sys
-from pull import *
+from train import *
 s, inst, p = load(sys.argv[1]); E = Engine(inst, p); n, rs, D = E.n, E.rs, E.dim
 x, tau = s['x'], float(s['tau']); X, e = [], []
 for i in range(int(sys.argv[2])):

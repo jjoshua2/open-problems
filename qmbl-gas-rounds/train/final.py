@@ -6,8 +6,9 @@ import sys
 
 import jax.numpy as jnp
 
+from train import *  # finds state.py
+
 import state
-from train import *
 
 s, inst, p = load(sys.argv[1])
 p = complete(p)

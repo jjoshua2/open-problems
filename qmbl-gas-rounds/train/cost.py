@@ -1,7 +1,7 @@
 """python cost.py STATE.npz STRENGTH LIMIT ...: what the pull costs in energy, 1/2 <|grad B|^2> / n with the samples of the state without it, weighted by exp(2 B)"""
 import sys
 
-from pull import *
+from train import *
 
 s, inst, p = load(sys.argv[1])
 E0 = Engine(inst, {k: v for k, v in p.items() if k != 'pull'})

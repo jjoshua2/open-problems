@@ -1,4 +1,4 @@
-"""python starts.py STATE.npz [walkers] [seconds]: tight clusters of 4 to all electrons as starting points, plain moves: do all of them come apart, and is log|psi| of any cluster above that of ordinary positions?
+"""python starts.py STATE.npz [walkers] [moves]: tight clusters of 4 to all electrons as starting points, plain moves: do all of them come apart, and is log|psi| of any cluster above that of ordinary positions?
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 
 import sys
@@ -8,7 +8,7 @@ from train import *
 
 if __name__ == '__main__':
     s, inst, p = load(sys.argv[1])
-    E, N, T = Engine(inst, p, 'double'), int(sys.argv[2]) if len(sys.argv) > 2 else 252, float(sys.argv[3]) if len(sys.argv) > 3 else 120
+    E, N, T = Engine(inst, p, 'double'), int(sys.argv[2]) if len(sys.argv) > 2 else 252, int(sys.argv[3]) if len(sys.argv) > 3 else 5120
     n, rs, D, c = E.n, E.rs, E.dim, E.cell
     r = np.random.default_rng(8)
     ref = E.run(p, s['x'][:1024], 0)[0]
@@ -26,9 +26,9 @@ if __name__ == '__main__':
     l = E.run(p, x, 0)[0]
     for q in (0.6, 0.4, 0.25, 0.12):
         print('squeezed to', q, [(k, round(float((l[(m == k) & (f == q)] - ref.mean()).max()))) for k in sizes])
-    step, t0, it = np.full(N, 0.02 * rs), time.time(), 0
+    step, it = np.full(N, 0.02 * rs), 0
     top = l.copy()
-    while time.time() - t0 < T:  # each walker with its own step
+    while it < T and (l < ref.min() - 3 * ref.std()).any():  # each walker with its own step
         got = np.zeros(N)
         for _ in range(40):
             y = x + step[:, None] * r.normal(size=x.shape)

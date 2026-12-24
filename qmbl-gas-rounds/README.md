@@ -6,15 +6,17 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 
     psi = exp(U) det[phi_j(X_i)]        one determinant for each spin
 
-`state.py` is the whole state, about 280 to 530 numbers at any number of electrons.
+`state.py` is the whole state. It has about 530 numbers at any number of electrons when all spins are alike, about 1,860 with both spins.
 
 - **Rounds.** The coordinates move from x to X in three rounds. In each round every electron sums over its neighbours at their present places: scalars `h`, vectors `v` and tensors `Q`. It adds to U a pair function and products of these sums, and moves along `v`, along `Q v`, and by terms that depend on what each partner sees of its own neighbours (`C`, `A`, `L`).
 - **Why rounds.** Log psi of a crystal is, to leading order in 1/sqrt(rs), the action of the path on which the electrons fall back to their lattice sites in imaginary time. A round is a step of this path. The forces on it change with the places of the partners, hence the last kind of term.
-- **Order of the crystal.** Close to melting the strength Q of the lattice's density waves, taken over the whole cell, goes up and down as one slow coordinate. The state knows it: a polynomial of Q is part of U at the coordinates of every round, and every round moves the electrons along these waves by a polynomial of Q. These 21 numbers lower 64 electrons in 3D at rs 80 by 4.5. A pull of constant strength brings 0.1, an order that each electron sees around itself about half.
+- **Order of the crystal.** Close to melting the strength Q of the lattice's density waves, taken over the whole cell, goes up and down as one slow coordinate. The state knows it: a polynomial of Q is part of U at the coordinates of every round, and every round moves the electrons along these waves by a polynomial of Q. These 21 numbers lower 64 electrons in 3D at rs 80 by about 5. A pull of constant strength brings 0.1.
+- **Order around each electron.** In a larger crystal the order of the whole cell says little about a single place. The state can also sum over the neighbours of each electron with the lattice's waves as weights, in three windows of the distance: scalars that say how much of the lattice this electron sees, and vectors that point to its planes. They enter like the other sums (`J`, `N`, `O` in U, `x`, `X`, `Y` in the moves; `train/local.py` adds them to a state). What they are worth is not measured yet.
 - **Orbitals.** Sums of plane waves. In a crystal one for each class of waves that differ by reciprocal vectors of the lattice; the lowest wave of each class lies in the first Brillouin zone, the higher ones have a share that depends on their energy (three numbers). We began with Gaussians at the sites. Training drove their width through zero: the best determinant is nearly that of free electrons that fill the first Brillouin zone, with a share of about -0.1 for the next waves, and the order of the crystal comes from U and the moves.
 - **The lattice moves with the electrons.** Its place is read off the phases of its own density waves, so the total momentum is zero and nothing is lost by pinning it.
+- **Lifts.** Liquids with both spins: pairs of electrons of opposite spin are lifted from occupied to empty waves, with an amplitude that is one law of the lift energy and of the momentum they exchange (12 numbers, `cq`). The law holds in every cell shape. It is the 3D form of the term in `qmbl-heg2d-pair-motion`.
 - **Liquid.** Single plane waves. A crystal can also have waves for electrons beyond the number of its sites (57 electrons in the square cell: 56 sites and one wave).
-- **Pull.** `pull`: far from a crystal U can pull the electrons towards the waves of the lattice. A crystal does not feel it, but random starts freeze within the burn-in of the official sampler.
+- **Pull.** `pull`: waves of the lattice that are far weaker than in a crystal can pull the electrons, so that random starts freeze sooner. Trained states don't use it: at 64 electrons 93% of the chains are crystals after the 2,000 moves of the official burn-in and the soft shear waves die out within about 1,200 moves, and any pull that acts often enough to help costs energy (1 to 5 at strength 1.5).
 
 ## A start without sampling
 
@@ -22,7 +24,7 @@ For small displacements the state is a Gaussian, and its energy 1/4 sum Tr(w + D
 
 | Cell | Theory start | Trained | Listed VMC | Published DMC |
 |---|---:|---:|---:|---:|
-| 3D, 64 electrons, spins alike, rs 80 (bcc) | -9379.9 | -9440.7 ± 0.2 | -9408.6 | -9443.4 |
+| 3D, 64 electrons, spins alike, rs 80 (bcc) | -9379.9 | -9441.7 ± 0.1 | -9408.6 | -9443.4 |
 | 2D, 69 electrons, spins alike, rs 75 | -13440.8 | -13491.5 ± 0.1 (without the order terms) | -13430.5 | |
 
 Trained values are from our own sampler, not yet from a full run of the verifier.
@@ -37,7 +39,12 @@ Trained values are from our own sampler, not yet from a full run of the verifier
 | `train/test_engine.py` | engine against automatic differentiation in five cases |
 | `train/start.py`, `theory.py`, `crystal.py` | start from the vibrations of the lattice |
 | `train/train.py` | training: steps scaled by the measured curvature of the energy |
-| `train/carry.py` | a trained crystal as the start for another size, density or spin |
-| `train/pull.py`, `cost.py`, `freeze.py` | the pull: put it in, what it costs, when random starts are crystals |
+| `train/carry.py` | a trained state as the start for another size, density or spin, a liquid from a crystal too |
+| `train/cell.py` | one cell from start to end: carry, train, checks, our own sampling, the verifier's run |
+| `train/local.py` | adds the order around each electron to a state |
+| `train/pull.py`, `cost.py`, `freeze.py` | the pull: put it in, what it costs; when random starts are crystals |
+| `train/starts.py` | do tight clusters of electrons come apart |
+| `train/own.py`, `final.py` | our own sampling run; the numbers of a state alone, for the verifier |
+| `train/worth.py`, `gain.py` | what each group of numbers of a trained state is worth; what the order around each electron would gain |
 | `train/scope.py` | what further terms would gain, before anyone writes them into the engine |
 | `train/score.py` | the verifier's own `evaluate()` with the compiled engine, checked against `state.py` in the log |

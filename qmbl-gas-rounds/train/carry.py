@@ -49,6 +49,25 @@ def pairs(c0, u0, w0, c1, K1, shells, most=10.0):
     return o[:K1], o[K1:], np.abs((A @ o - T1) * W).max()
 
 
+def restar(p, stars, wide):
+    """the terms with the lattice as each electron sees it, for another number of stars of its waves; the last star (the waves of the charge) is the same in both"""
+    G, old, out = p['e0'].size, p['q0'].size, seen(p, stars, wide)
+    new, k = out['q0'].size, min(old, out['q0'].size)
+    i, j = np.triu_indices(old)
+    at = lambda i: i + new - old
+    for r in range(len(p['top'])) if k else ():
+        M = np.zeros((new, new))
+        ok = at(i) >= 0
+        M[at(i[ok]), at(j[ok])] = p[f'N{r}'][ok]
+        out[f'N{r}'] = M[np.triu_indices(new)]
+        for name in 'qJx':
+            out[f'{name}{r}'][-k:] = p[f'{name}{r}'][-k:]
+        out[f'O{r}'][-k:] = p[f'O{r}'][-k:]
+        out[f'Y{r}'][:, -k:] = p[f'Y{r}'][:, -k:]
+        out[f'X{r}'][-k:, :G], out[f'X{r}'][-k:, -k:] = p[f'X{r}'][-k:, :G], p[f'X{r}'][-k:, -k:]
+    return out
+
+
 def two_kinds(p, like=0.5):
     """the same state with numbers of their own for partners of equal and of opposite spin; `like`: share of the partners with equal spin"""
     p, out = complete(p), {}
@@ -68,6 +87,13 @@ def two_kinds(p, like=0.5):
             v = np.tile(v, 2)
         elif a in ('E', 'B', 'C', 'A', 'L') and k != a:
             v = np.tile(v, (2, 2))
+        elif a == 'O' and k != a:
+            v = np.tile(v, (1, 2))
+        elif a == 'Y' and k != a:
+            v = np.tile(v, (2, 1))
+        elif a == 'X' and k != a:
+            G = v.shape[1] - v.shape[0]
+            v = np.concatenate([v[:, :G], v], 1)
         elif a == 'h' and k != a:
             v = np.concatenate([like * v, (1 - like) * v])
         out[k] = v
@@ -84,6 +110,9 @@ if __name__ == '__main__':
     ap.add_argument('--kinds', type=int, default=0, help='2: numbers of their own for partners of opposite spin')
     ap.add_argument('--liquid', action='store_true', help='plane waves also where a crystal is known')
     ap.add_argument('--shells', type=int, default=0, help='of density waves; as many as the source has when 0')
+    ap.add_argument('--lifts', action='store_true', help='a liquid with both spins gets the law of the lifts, zero where the source has none')
+    ap.add_argument('--seen', type=int, default=-1, help='stars for the terms with the lattice as each electron sees it; as in the source when -1')
+    ap.add_argument('--wide', type=float, default=0.0, help='where their windows end')
     a = ap.parse_args()
     s, i0, p0 = load(a.source)
     p0 = complete(p0)
@@ -109,7 +138,7 @@ if __name__ == '__main__':
     for q in range(1, rounds):
         p[f'u{q}'] = g1 / g0 * np.array([refit(value(u), r, w, c1.rc, K1) for u in p0[f'u{q}']])
     for q in range(rounds):
-        for k in 'HVW':
+        for k in 'HVWJNO':
             p[f'{k}{q}'] = p0[f'{k}{q}'] * g1 / g0
     p['b'] = np.interp(np.sqrt(c1.shells[:sh1]), np.sqrt(c0.shells[:sh0]), p0['b'])
     p['reach'] = np.minimum(p0.get('reach', c0.rc), c1.rc)
@@ -119,6 +148,8 @@ if __name__ == '__main__':
         most = max(map(len, waves))  # both spins in one array
         p['wave'] = np.stack([np.concatenate([v, np.zeros((most - len(v), *v.shape[1:]))]) for v in waves])
         x = rng.random((a.walkers, n1, c1.dim)).reshape(a.walkers, -1) * np.tile(c1.box, n1) * rs1
+        p |= seen(p, 0)
+        p['cq'] = p0['cq'] * g1 / g0 if p0['cq'].size and downs else np.zeros((len(LIFT_B) if a.lifts and downs else 0, len(LIFT_S)))
     else:
         p['wave'] = np.stack([orbitals(c1, len(X) + (0 if extra is None else len(extra[i])), lattice, X[0], None if extra is None else extra[i]) for i, X in enumerate(site)])
         p |= dict(lattice=lattice, down=down)
@@ -129,6 +160,9 @@ if __name__ == '__main__':
             p['f'], p['m'] = (np.concatenate([np.zeros((len(v), more, 3)), v], 1) for v in (p['f'], p['m']))
         elif more < 0:
             p['f'], p['m'] = p['f'][:, -more:], p['m'][:, -more:]
+        p['cq'] = np.zeros((0, len(LIFT_S)))
+        stars = (a.seen if a.seen >= 0 else min(p0['q0'].size // WINDOWS + max(more, 0), p['f'].shape[1])) if p0['q0'].size or a.seen > 0 else 0
+        p |= restar(p, stars, a.wide or min(float(p0['wide']) if p0['q0'].size else float(p['reach']), c1.rc))
         X = site.reshape(-1, c1.dim)
         X = np.concatenate([X, rng.random((n1 - len(X), c1.dim)) * c1.box]) if len(X) < n1 else X
         x = (X[None] + rng.normal(size=(a.walkers, n1, c1.dim)) * 0.8 / rs1**0.25).reshape(a.walkers, -1) * rs1
@@ -136,6 +170,10 @@ if __name__ == '__main__':
     for i in range(a.moves // 10):
         x, _, ac = eng.sample(p, x, tau, 10, i)
         tau *= np.exp(1.5 * (ac - 0.6))
+        if p['q0'].size and i == 4 and (p['q0'] == 0).any():  # means of the sums over the lattice that the source doesn't have; their coefficients are zero
+            mean = eng.means(p, x)[0][:, p['e0'].size :]
+            p |= {f'q{q}': np.where(p[f'q{q}'] == 0, mean[q], p[f'q{q}']) for q in range(rounds)}
+            eng = Engine(i1, p)
     e = eng.energy(p, x)[0] / n1 * 1e6
     np.savez(a.out, instance=json.dumps(i1), **({} if liquid else {'site': site}), x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
     if not liquid:

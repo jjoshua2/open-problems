@@ -61,7 +61,7 @@ if __name__ == '__main__':
     step('train', 'train.py', F('start.npz'), F('train.npz'), '--iters', a.iters, '--nw', a.nw, '--clip', 0.2, '--burn', a.burn, '--settle', a.settle)
     if crystal:
         step('freeze', 'freeze.py', F('train.npz'), 256, max(2000, 20 * n))
-    step('starts', 'starts.py', F('train.npz'), 252, 60)
+    step('starts', 'starts.py', F('train.npz'), 252, 5120)
     step('final', 'final.py', F('train.npz'), a.folder)
     step('logpsi', os.path.join(os.environ.get('VERIFIER', '/home/user/verifier_src'), 'op_verify.py'), 'logpsi-check', '--instance-file', a.instance, '--state', f'jax:{HERE}/../state.py:build', '--params', F('params.npz'), '--configs', F('cfg.npz'), python=a.python)
     step('own', 'own.py', F('train.npz'), a.own, F('own.json'))

@@ -12,7 +12,7 @@ from scipy.special import erfc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..'))
-from state import Cell
+from state import LIFT_B, LIFT_S, WINDOWS, Cell, filled, lift_table
 
 ptr = lambda a: None if a is None else a.ctypes.data_as(C.c_void_p)
 f8 = lambda a: np.ascontiguousarray(a, float)
@@ -65,23 +65,6 @@ def waves_of(p):
             out.append(np.concatenate([g, sign[:, None]], 1)[use])
             star += [len(out) - 1] * use.sum()
     return np.concatenate(out), np.array(star)
-
-
-def filled(c, count):
-    """plane waves of lowest energy for `count` electrons: k = 0 and one of each pair k, -k. In an open shell the pairs with the lowest screened exchange energy"""
-    assert count % 2, 'an even number of plane waves has a momentum'
-    m = (count - 1) // 2
-    top = c.k2[m - 1] if m else 0.0
-    full, some = c.k[: m][c.k2[: m] < top - 1e-6], c.k[abs(c.k2 - top) < 1e-6]
-    more = m - len(full)
-    if 0 < more < len(some):
-        inner = np.concatenate([np.zeros((1, c.dim)), full, -full])
-        V = lambda a, b: 1 / (((a[:, None] - b[None]) ** 2).sum(-1) + 0.5) ** ((c.dim - 1) / 2)
-        one = V(some, inner).sum(1)
-        two = V(some, some) + V(some, -some)
-        best = max(itertools.combinations(range(len(some)), more), key=lambda i: round(one[list(i)].sum() + two[np.ix_(i, i)].sum() / 2, 9))
-        some = some[list(best)]
-    return np.concatenate([full, some])
 
 
 def orbitals(c, count, lattice=None, sites=None, extra=None, above=15.0):
@@ -155,7 +138,18 @@ def complete(p):
         p = {'star': np.zeros(len(p.get('order', [])), int), **p}  # older states: one star
         stars = int(p['star'].max()) + 1 if len(p['star']) else 0
         p = {**p, 'f': np.zeros((S + 1, stars, 3)), 'm': np.zeros((S, stars, 3))}
+    if 'q0' not in p:
+        p = {**p, **seen(p, 0)}
+    if 'cq' not in p:
+        p = {**p, 'cq': np.zeros((0, len(LIFT_S)))}
     return p
+
+
+def seen(p, stars, wide=1.0):
+    """zeros for the terms with the lattice as each electron sees it around itself, for the first `stars` stars of its waves; their windows end at `wide`"""
+    G, M = p['e0'].size, stars * WINDOWS
+    size = dict(q=M, J=M, N=M * (M + 1) // 2, O=(M, G), x=M, X=(M, G + M), Y=(G, M))
+    return {'wide': np.array(float(wide)), **{f'{k}{r}': np.zeros(v) for r in range(len(p['top'])) for k, v in size.items()}}
 
 
 class Engine:
@@ -165,7 +159,7 @@ class Engine:
         c = s.cell = Cell(instance['lattice'], s.n)
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
-        s.names = ['t', 'c', 'b', 'f', 'm'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L')]  # the trained numbers, in this order
+        s.names = ['t', 'c', 'b', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
@@ -176,10 +170,20 @@ class Engine:
         lat = np.asarray(p['lattice'], float) if moves else np.eye(c.dim)
         kap, own, gw, gi, gmax, h, tab = ewald(c)
         order, pull = f8(p['order']) if 'order' in p else np.zeros((0, c.dim + 1)), f8(p['pull']) if 'pull' in p else [0.0, 1.0]
-        ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), moves, len(gw), len(tab), len(order), len(orb[0][0]), len(orb[0][1]), len(orb[1][0]), len(orb[1][1])]
+        ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), moves, len(gw), len(tab), len(order), len(orb[0][0]), len(orb[0][1]), len(orb[1][0]), len(orb[1][1]), p['q0'].size // WINDOWS]
+        lifts = []
+        if p['cq'].size:
+            t, Q = lift_table(instance['lattice'], s.nup, s.n - s.nup)
+            assert all(np.allclose(w, orbitals(c, len(w))) for w in (p['wave'][0][: s.nup], p['wave'][1][: s.n - s.nup])), 'lifts need plane waves'
+            for w in t:
+                lifts += [f8(w['K']), i4(np.stack([w['a'], w['i'], w['q'], w['s']], 1)), f8(np.exp(-w['d'][:, None] * np.array(LIFT_B)))]
+            ints += [len(Q)] + [len(v) for w in t for v in (w['K'], w['a'])]
+            lifts.append(f8(np.exp(-np.outer(LIFT_S, (Q**2).sum(1))) * 2 * len(c.points) / c.box.prod()))
+        else:
+            ints, lifts = ints + [0] * 5, [np.zeros(0)] * 7
         h0 = np.concatenate([np.ravel(p[f'h{r}']) for r in range(s.rounds)])
-        s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, *pull, float(p.get('reach', c.rc))]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
-        s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0)))]
+        s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, *pull, float(p.get('reach', c.rc)), float(p['wide'])]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
+        s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
         s.size = s.lib.net_size(s.net)
         n = np.cumsum([0] + [np.size(p[k]) for k in s.names])
@@ -215,8 +219,9 @@ class Engine:
         return o
 
     def means(s, p, x):
-        """mean and spread of the scalar sums h of every round (without the h0 taken off)"""
-        x, v, o = f8(x), s.flat(p), np.empty((2, s.rounds, p['e0'].size))
+        """mean and spread of the scalar sums of every round, h and those over the lattice (without h0 and q0 taken off)"""
+        p = complete(p)
+        x, v, o = f8(x), s.flat(p), np.empty((2, s.rounds, p['e0'].size + p['q0'].size))
         s.lib.net_means(s.net, ptr(v), C.c_long(len(x)), ptr(x), ptr(o))
         return o[0], np.sqrt(np.maximum(o[1] - o[0] ** 2, 0))
 

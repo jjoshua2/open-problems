@@ -1,4 +1,4 @@
-"""engine.cpp against automatic differentiation of state.py: value, sign, gradient, derivatives over the numbers, Laplacian"""
+"""python test_engine.py [name ...]: engine.cpp against automatic differentiation of state.py: value, sign, gradient, derivatives over the numbers, Laplacian"""
 import sys
 import time
 
@@ -46,11 +46,16 @@ def cases():
             p |= {'order': np.concatenate([c.k[3:8], np.array([[1.0], [-1.0], [1.0], [1.0], [-1.0]])], 1), 'pull': np.array([0.7, 0.4]), 'star': np.array([0, 0, 1, 1, 1])}
             S = kw['rounds']
             p |= {'f': rng.standard_normal((S + 1, 2, 3)), 'm': 3 * rng.standard_normal((S, 2, 3))}
+            p |= {k: v if k == 'wide' else 0.15 * rng.standard_normal(v.shape) for k, v in engine.seen(p, 2 if ch == 1 else 1, 0.7 * c.rc).items()}
+        if 'waves' in name and spins == 2:
+            p['cq'] = rng.standard_normal((3, 4))
         yield name, ins, c, p
 
 
 if __name__ == '__main__':
     for name, ins, c, p in cases():
+        if sys.argv[1:] and not any(k in name for k in sys.argv[1:]):
+            continue
         t0 = time.time()
         x = np.random.default_rng(2).random((2, c.n * c.dim)) * np.tile(c.box, c.n) * ins['params']['rs']
         f = state.build(ins)
