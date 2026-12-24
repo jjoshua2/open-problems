@@ -18,18 +18,19 @@ ap.add_argument('--until', default='score')
 ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
 ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to add if the source has none')
 ap.add_argument('--seeds', default='101,202')
+ap.add_argument('--python', default=os.environ.get('VERIFIER_PYTHON', sys.executable), help='interpreter of the full runs: one with the versions of jax and numpy the verifier asks for')
 a = ap.parse_args()
 os.makedirs(a.folder, exist_ok=True)
 F = lambda name: os.path.join(os.path.abspath(a.folder), name)
 env = {**os.environ, 'INST': os.path.abspath(a.instance)}
 
 
-def step(name, done, *cmd, **extra):
+def step(name, done, *cmd, python=sys.executable, **extra):
     if os.path.exists(F(done)):
         return
     t = time.time()
     with open(F(name + '.log'), 'a') as log:
-        code = subprocess.run([sys.executable, '-u', *cmd], cwd=HERE, env={**env, **extra}, stdout=log, stderr=subprocess.STDOUT).returncode
+        code = subprocess.run([python, '-u', *cmd], cwd=HERE, env={**env, **extra}, stdout=log, stderr=subprocess.STDOUT).returncode
     if code:
         sys.exit(f'{name} failed, see {F(name + ".log")}')
     open(F(name + '.done'), 'w').write(f'{time.time() - t:.0f} s\n')
@@ -44,7 +45,7 @@ cfg = '{"layers":3,"K":10,"npw":6,"rs":%s,"nup":%d,"ndn":%d}' % (rs, a.nup, a.n 
 step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1')
 walk = 2.2 * (26 / a.n) ** 0.89
 burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
-sr = '--useavg 0 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()
+sr = '--useavg 0 --ema .9 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()
 pair = [] if a.pair == 'none' else ['--pair', a.pair]
 s = np.load(F('start.npz'))
 if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
@@ -75,6 +76,6 @@ step('crowd', 'crowd.done', 'crowd.py', F('train.npz'), '150')
 if a.until == 'starts':
     sys.exit()
 for i, seed in enumerate(a.seeds.split(','), 1):
-    step(f'score{i}', f'score{i}.done', 'score_fast.py', F('params.npz'), seed, F(f'score{i}.json'), *(['second'] if i == 2 else []))
-step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'))
+    step(f'score{i}', f'score{i}.done', 'score_fast.py', F('params.npz'), seed, F(f'score{i}.json'), *(['second'] if i == 2 else []), python=a.python)
+step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'), python=a.python)
 print(open(F('combine.log')).read())
