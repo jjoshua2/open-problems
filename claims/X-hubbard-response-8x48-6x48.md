@@ -11,3 +11,5 @@ branch: claude-q10-hubbard-backflow-20261223
 **What would count as success, and as failure:** Success is an energy more than 3 standard errors below the live entry from fresh random starts, with a package that finishes a full verifier run. Failure is a gain below 0.0005 per site, or amplitudes too slow to be scored.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Update 2026-12-24, 06:00 UTC, split:** the joint-size thread takes 6x48 at 132+132 and 120+120. This claim keeps **8x48 only**. States, fits and notes for the two 6x48 cells are on the branch in `research/hubbard-response-long/states-6x48/`. So far on 8x48: held-out gain -0.0018(1) from the fit alone, about -0.6807 after 18 steps of joint training.
