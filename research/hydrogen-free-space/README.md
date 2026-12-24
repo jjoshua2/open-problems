@@ -45,10 +45,14 @@ Fresh chains, 10,240 samples each, error from 256 independent chains, with up-do
 
 ## 50 atoms, with no training at that length
 
-`h30A_v1` run unchanged on 50-atom chains (`measure.py --n 50`, 4,096 samples each, 128 independent chains, burn-in 4,000 moves with exchanges, `results/n50_transfer.json`):
+`h30B_v1` (1.4 to 2.0 bohr) and `h30A_v1` (2.4 to 3.6) run unchanged on 50-atom chains (`measure.py --n 50`, 4,096 samples each, 128 independent chains, burn-in 4,000 moves with exchanges, `results/n50_transfer.json`):
 
 | R (bohr) | Ours | Listed | Lower by | LR-DMC |
 |---|---|---|---|---|
+| 1.4 | -0.541139(183) | -0.539960 | 1.18 mHa | -0.541526 |
+| 1.6 | -0.559848(151) | -0.558356 | 1.49 mHa | -0.559922 |
+| 1.8 | -0.565177(138) | -0.563812 | 1.37 mHa | -0.565430 |
+| 2.0 | -0.563420(219) | -0.562419 | 1.00 mHa | -0.564093 |
 | 2.4 | -0.552478(104) | -0.550492 | 1.99 mHa | -0.552615 |
 | 2.8 | -0.538133(96) | -0.535627 | 2.51 mHa | -0.538339 |
 | 3.2 | -0.525560(93) | -0.522209 | 3.35 mHa | |
@@ -97,5 +101,15 @@ e(N) is the ground energy of the open spin-1/2 Heisenberg chain, and m is what H
 | 10 atoms | -7.29 | -4.81 | -2.36 | -1.01 | -0.38 | -0.15 | -0.08 | -0.09 | -0.08 | -0.09 |
 | 30 atoms | -7.49 | -8.35 | -3.56 | -1.18 | -0.22 | +0.12 | +0.07 | -0.06 | -0.13 | -0.09 |
 | 50 atoms | -7.27 | -9.23 | -3.89 | -1.22 | -0.15 | +0.16 | +0.05 | -0.09 | -0.11 | -0.03 |
+
+**Correction.** The table above uses H2 in aug-cc-pVTZ and the H4 miss m in cc-pVDZ, and part of its agreement comes from basis errors that cancel. With better inputs (H2 at the basis-set limit, which reproduces the exact H2 energy to 0.005 mHa; m in cc-pVTZ, then carried to the limit by X^-3), rule minus LR-DMC in mHa per atom for 10 / 30 / 50 atoms:
+
+| R (bohr) | 1.6 | 2.0 | 2.4 | 2.8 | 3.2 | 3.6 |
+|---|---|---|---|---|---|---|
+| m in cc-pVTZ | -1.23 / -1.30 / -1.32 | -0.20 / +0.17 / +0.23 | -0.10 / +0.15 / +0.15 | -0.17 / -0.06 / -0.08 | -0.20 / -0.20 / -0.17 | -0.20 / -0.17 / -0.10 |
+| m at the limit | -0.79 / -0.79 / -0.80 | +0.22 / +0.66 / +0.73 | +0.28 / +0.60 / +0.61 | +0.14 / +0.31 / +0.30 | +0.04 / +0.08 / +0.11 | -0.01 / +0.06 / +0.13 |
+
+So the rule holds to about 0.13 mHa per atom from 3.2 bohr up and to 0.2 to 0.7 mHa between 2.0 and 2.8. The step of m from cc-pVTZ to the limit (0.25 to 0.5 mHa) is an estimate from two basis sets. The error grows as bonds shorten, so the apparent sharp end of the rule near 1.8 bohr, and its link to the spin and metal-insulator changes, should not be relied on.
+(`small_sym.py`, `h2conv.py`, `rule_cbs.py`.)
 
 Long-bond chains as Heisenberg spins are known physics; two web searches did not find this parameter-free rule, which is not proof that it is new.
