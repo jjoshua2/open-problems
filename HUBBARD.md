@@ -7,7 +7,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 ## The short version
 
 - **Propagator backflow won.** One determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. It is in 14 open entries of ours.
-- **The next gain on every one of those cells is the two-body response** ([N-04](log/2026-12-23-N-04-CLAUDE.md)): 0.0042 per site on 6x16, from -0.7551 to -0.759349, and 0.0042 on 6x32, to -0.758635(20). 6x32 is [claimed](claims/X-hubbard-response-6x32.md), and that claim leaves 8x48 to the Q-10 thread. The 6x48 cells of [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) now reach -0.68292(5) and -0.82997(5), 0.0029 and 0.0039 lower, from [fits on small cells with the same share of holes](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md). 6x48 at 1/8 holes and 6x64 are free.
+- **The next gain on every one of those cells is the two-body response** ([N-04](log/2026-12-23-N-04-CLAUDE.md)): 0.0042 per site on 6x16, from -0.7551 to -0.759349, and 0.0042 on 6x32, to -0.758635(20). 6x32 is [claimed](claims/X-hubbard-response-6x32.md), and that claim leaves 8x48 to the Q-10 thread. The 6x48 cells of [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) now reach -0.68291(2) and -0.82988(3), 0.0029 and 0.0038 lower, from [fits on small cells with the same share of holes](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md). 6x48 at 1/8 holes and 6x64 are free.
 - **Don't add amplitude factors, spin-order sums or Lanczos steps** to these states. Each was tried and gave nothing, or can't be scored in time.
 - **Only 6x16 has passed two full verifier runs.** The other energies are our own sampling.
 
@@ -22,9 +22,9 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 | 6x48 | 126+126 (1/8) | -0.74910 | **-0.758245(18)**, with the two-body response | not entered yet | two verifier runs ([log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md)) |
 | 6x64 | 168+168 (1/8) | -0.7482 | **-0.754192(73)** | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | own sampling, tables not trained there |
 | 6x48 | 132+132 (1/12) | -0.673028(37), [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) | **-0.680006(55)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | own sampling, crowded starts pass |
-| 6x48 | 132+132 (1/12) | the same | **-0.682918(52)**, with the two-body response | not entered yet | own sampling, two verifier runs under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
+| 6x48 | 132+132 (1/12) | the same | **-0.682908(24)**, with the two-body response | not entered yet | one verifier run, second under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
 | 6x48 | 120+120 (1/6) | -0.821889(33), [#28](https://github.com/quantum-many-body-leaderboard/open-problems/pull/28) | **-0.826060(65)** | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | own sampling, crowded starts pass |
-| 6x48 | 120+120 (1/6) | the same | **-0.829967(52)**, with the two-body response | not entered yet | own sampling, two verifier runs under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
+| 6x48 | 120+120 (1/6) | the same | **-0.829884(25)**, with the two-body response | not entered yet | one verifier run, second under way ([log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md)) |
 | 8x48 | 176+176 (1/12) | none listed | **-0.678749(45)** | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | own sampling, crowded starts pass; full runs under way |
 | 16x32 | 224+224 (1/8) | -0.7507 | -0.75209(20) | not entered | own sampling, still training ([claim](claims/X-hubbard-wide-cells.md)) |
 
@@ -58,7 +58,7 @@ At **U = 12** on 6x48 with 126+126 electrons, tables trained on 6x16 and interpo
 | 6x48 | -0.67303 ± 0.00004 | The same with every orbital freed | yes | [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) |
 | 6x48 | -0.67820 ± 0.00003 | Fixed-node projection of the period-8 state | not as an entry | VarBench |
 | 6x48 | -0.680006 ± 0.000055 | Our propagator backflow | yes | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) |
-| 6x48 | **-0.682918 ± 0.000052** | The same with a two-body response, mostly fitted on 6x16 (own sampling) | yes | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
+| 6x48 | **-0.682908 ± 0.000024** | The same with a two-body response, mostly fitted on 6x16 | yes | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
 | 6x48 | -0.6862 ± 0.0002 | Constrained-path AFQMC, charge period 8 | no | Xu et al. |
 
 Our live states are within 0.0062 to 0.0067 of AFQMC, which is not an upper bound. With the two-body response 6x48 is within 0.0033. Without it, 8x48 stays 0.0013 above 6x48 at the same filling, while AFQMC sees 0.0008. Period 8 is nearly an open shell on the wider cell, which may be the reason.
