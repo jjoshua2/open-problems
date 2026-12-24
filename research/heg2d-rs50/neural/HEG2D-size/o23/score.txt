@@ -1,0 +1,129 @@
+equal   train  spin26/26_P_13_13_22
+   along map obs -59.61+-1.07 one-res   0.02 two-res   1.66 | amplitude obs  55.78+-1.74 one-res  -3.86 two-res  -4.47 | interaction obs   3.03+-0.52 one-res   3.03 two-res   1.28 | both obs  -0.81+-1.98 one-res  -0.81 two-res  -1.52
+   null  map obs   2.37+-1.08 one-res   2.37 two-res   0.60 | amplitude obs  -0.96+-1.14 one-res  -0.96 two-res  -0.30 | interaction obs  -1.19+-0.45 one-res  -1.19 two-res   0.69 | both obs   0.22+-1.57 one-res   0.22 two-res   0.99
+middle  train  spin26/26_P_21_5_22
+   along map obs -62.04+-1.15 one-res  -2.12 two-res  -0.33 | amplitude obs  57.90+-1.74 one-res  -2.02 two-res  -2.68 | interaction obs   2.41+-0.45 one-res   2.41 two-res   0.51 | both obs  -1.73+-2.19 one-res  -1.73 two-res  -2.50
+   null  map obs   1.12+-0.67 one-res   1.12 two-res  -0.57 | amplitude obs  -3.75+-1.28 one-res  -3.75 two-res  -3.12 | interaction obs  -1.72+-0.28 one-res  -1.72 two-res   0.08 | both obs  -4.34+-1.56 one-res  -4.34 two-res  -3.61
+high    train  spin26/26_P_25_1_22
+   along map obs -62.02+-1.09 one-res  -1.61 two-res   0.44 | amplitude obs  62.05+-2.65 one-res   1.64 two-res   0.88 | interaction obs   2.05+-0.54 one-res   2.05 two-res  -0.12 | both obs   2.08+-3.17 one-res   2.08 two-res   1.20
+   null  map obs   2.13+-1.08 one-res   2.13 two-res   0.52 | amplitude obs  -2.79+-1.40 one-res  -2.79 two-res  -2.19 | interaction obs  -1.24+-0.38 one-res  -1.24 two-res   0.47 | both obs  -1.90+-1.89 one-res  -1.90 two-res  -1.20
+control train  wave_data/50_P_25_25_22
+   along map obs -49.82+-1.00 one-res  -1.21 two-res   1.07 | amplitude obs  47.32+-1.88 one-res  -1.29 two-res  -2.14 | interaction obs   2.58+-0.42 one-res   2.58 two-res   0.16 | both obs   0.08+-2.47 one-res   0.08 two-res  -0.91
+   null  map obs  -0.10+-0.74 one-res  -0.10 two-res   0.19 | amplitude obs  -1.18+-1.46 one-res  -1.18 two-res  -1.29 | interaction obs  -0.93+-0.35 one-res  -0.93 two-res  -1.24 | both obs  -2.21+-1.87 one-res  -2.21 two-res  -2.34
+polar   train  wave_data/45_P_45_0_22
+   along map obs -57.48+-1.50 one-res  -5.68 two-res  -2.95 | amplitude obs  52.15+-2.39 one-res   0.36 two-res  -0.66 | interaction obs   3.81+-0.50 one-res   3.81 two-res   0.91 | both obs  -1.51+-3.18 one-res  -1.51 two-res  -2.69
+   null  map obs   0.09+-1.13 one-res   0.09 two-res   0.35 | amplitude obs  -0.13+-1.12 one-res  -0.13 two-res  -0.23 | interaction obs   0.21+-0.40 one-res   0.21 two-res  -0.07 | both obs   0.17+-1.98 one-res   0.17 two-res   0.05
+outer   train  spin26/50_P_45_5_22
+   along map obs -52.13+-1.35 one-res  -3.22 two-res  -0.78 | amplitude obs  52.21+-3.72 one-res   3.30 two-res   2.39 | interaction obs   1.82+-1.05 one-res   1.82 two-res  -0.76 | both obs   1.90+-5.42 one-res   1.90 two-res   0.84
+   null  map obs   0.16+-1.12 one-res   0.16 two-res   0.50 | amplitude obs   2.22+-1.83 one-res   2.22 two-res   2.09 | interaction obs  -0.51+-0.61 one-res  -0.51 two-res  -0.87 | both obs   1.87+-2.63 one-res   1.87 two-res   1.72
+r08     retro  wave_data/29_P_29_0_08
+   along map obs -113.09+-2.19 one-res   4.22 two-res  12.22 | amplitude obs 100.87+-2.39 one-res -16.44 two-res -19.42 | interaction obs   0.36+-1.43 one-res   0.36 two-res  -8.13 | both obs -11.86+-3.48 one-res -11.86 two-res -15.33
+   null  map obs   1.60+-3.90 one-res   1.60 two-res   1.24 | amplitude obs  -7.87+-1.32 one-res  -7.87 two-res  -7.73 | interaction obs  -3.04+-0.89 one-res  -3.04 two-res  -2.65 | both obs  -9.31+-4.63 one-res  -9.31 two-res  -9.15
+r10     retro  wave_data/37_P_37_0_10
+   along map obs -98.58+-2.80 one-res  -3.04 two-res   3.29 | amplitude obs  88.74+-2.11 one-res  -6.80 two-res  -9.16 | interaction obs   3.46+-1.04 one-res   3.46 two-res  -3.26 | both obs  -6.38+-3.22 one-res  -6.38 two-res  -9.13
+   null  map obs   0.94+-2.59 one-res   0.94 two-res   1.43 | amplitude obs  -4.11+-1.96 one-res  -4.11 two-res  -4.30 | interaction obs  -3.09+-0.98 one-res  -3.09 two-res  -3.62 | both obs  -6.27+-2.96 one-res  -6.27 two-res  -6.48
+r12     retro  challenge/29_P_29_0_12
+   along map obs -87.02+-1.86 one-res   2.48 two-res   7.46 | amplitude obs  85.28+-1.33 one-res  -4.22 two-res  -6.07 | interaction obs   2.32+-0.74 one-res   2.32 two-res  -2.97 | both obs   0.58+-2.19 one-res   0.58 two-res  -1.58
+   null  map obs   2.97+-1.84 one-res   2.97 two-res   2.17 | amplitude obs  -3.54+-1.48 one-res  -3.54 two-res  -3.24 | interaction obs  -2.19+-0.67 one-res  -2.19 two-res  -1.34 | both obs  -2.76+-2.49 one-res  -2.76 two-res  -2.42
+r25a    retro  forecast25/29_P_29_0_25
+   along map obs -58.24+-0.99 one-res  -3.70 two-res  -1.60 | amplitude obs  56.02+-1.90 one-res   1.48 two-res   0.69 | interaction obs   2.82+-0.34 one-res   2.82 two-res   0.59 | both obs   0.60+-2.26 one-res   0.60 two-res  -0.32
+   null  map obs   0.61+-0.77 one-res   0.61 two-res  -0.35 | amplitude obs   0.92+-1.18 one-res   0.92 two-res   1.27 | interaction obs  -1.43+-0.36 one-res  -1.43 two-res  -0.41 | both obs   0.10+-1.38 one-res   0.10 two-res   0.51
+r25b    retro  forecast25/37_P_37_0_25
+   along map obs -53.58+-1.11 one-res  -2.42 two-res   0.03 | amplitude obs  53.42+-2.23 one-res   2.25 two-res   1.34 | interaction obs   3.10+-0.44 one-res   3.10 two-res   0.50 | both obs   2.93+-2.78 one-res   2.93 two-res   1.87
+   null  map obs   1.23+-1.06 one-res   1.23 two-res   1.16 | amplitude obs   0.65+-1.51 one-res   0.65 two-res   0.68 | interaction obs  -1.09+-0.46 one-res  -1.09 two-res  -1.02 | both obs   0.79+-2.47 one-res   0.79 two-res   0.82
+dense   retro  radius14/26_P_25_1_14
+   along map obs -82.16+-1.75 one-res  -0.47 two-res   3.15 | amplitude obs  74.41+-1.42 one-res  -7.27 two-res  -8.62 | interaction obs   2.05+-0.58 one-res   2.05 two-res  -1.80 | both obs  -5.70+-2.32 one-res  -5.70 two-res  -7.27
+   null  map obs   5.54+-1.66 one-res   5.54 two-res   3.91 | amplitude obs  -4.87+-1.11 one-res  -4.87 two-res  -4.27 | interaction obs  -2.09+-0.54 one-res  -2.09 two-res  -0.36 | both obs  -1.42+-1.88 one-res  -1.42 two-res  -0.72
+f20     fresh  future/29_P_29_0_20
+   along map obs -67.69+-2.09 one-res  -4.22 two-res  -1.48 | amplitude obs  55.89+-1.76 one-res  -7.59 two-res  -8.61 | interaction obs   2.46+-0.88 one-res   2.46 two-res  -0.45 | both obs  -9.35+-2.28 one-res  -9.35 two-res -10.53
+   null  map obs  -1.61+-2.45 one-res  -1.61 two-res  -2.57 | amplitude obs  -3.10+-1.28 one-res  -3.10 two-res  -2.74 | interaction obs  -1.61+-0.45 one-res  -1.61 two-res  -0.58 | both obs  -6.32+-2.10 one-res  -6.32 two-res  -5.90
+f20c    fresh  charge/42_P_21_21_20
+   along map obs -57.87+-1.15 one-res  -1.81 two-res   0.78 | amplitude obs  53.71+-1.84 one-res  -2.35 two-res  -3.32 | interaction obs   2.65+-0.68 one-res   2.65 two-res  -0.09 | both obs  -1.51+-2.44 one-res  -1.51 two-res  -2.63
+   null  map obs   0.87+-1.58 one-res   0.87 two-res   0.99 | amplitude obs  -0.13+-2.01 one-res  -0.13 two-res  -0.17 | interaction obs  -0.21+-0.52 one-res  -0.21 two-res  -0.35 | both obs   0.53+-2.58 one-res   0.53 two-res   0.47
+f20h    fresh  half/37_P_37_0_20
+   along map obs -57.62+-1.19 one-res   2.01 two-res   5.09 | amplitude obs  48.49+-2.51 one-res -11.14 two-res -12.29 | interaction obs   2.54+-0.50 one-res   2.54 two-res  -0.72 | both obs  -6.59+-3.05 one-res  -6.59 two-res  -7.92
+   null  map obs   1.19+-0.83 one-res   1.19 two-res   1.19 | amplitude obs  -1.06+-0.85 one-res  -1.06 two-res  -1.06 | interaction obs  -0.84+-0.34 one-res  -0.84 two-res  -0.84 | both obs  -0.72+-1.30 one-res  -0.72 two-res  -0.72
+f30b18  fresh  breadth/18_P_9_9_30
+   along map obs -50.58+-0.87 one-res  -0.48 two-res  -0.59 | amplitude obs  49.21+-1.39 one-res  -0.89 two-res  -0.85 | interaction obs   2.45+-0.25 one-res   2.45 two-res   2.57 | both obs   1.09+-1.72 one-res   1.09 two-res   1.14
+   null  map obs   4.74+-0.75 one-res   4.74 two-res   0.13 | amplitude obs  -0.70+-1.40 one-res  -0.70 two-res   1.02 | interaction obs  -1.54+-0.23 one-res  -1.54 two-res   3.36 | both obs   2.50+-1.71 one-res   2.50 two-res   4.50
+f30b58  fresh  breadth/58_P_29_29_30
+   along map obs -37.00+-1.03 one-res  -0.83 two-res   0.80 | amplitude obs  37.69+-1.74 one-res   1.52 two-res   0.91 | interaction obs   2.57+-0.54 one-res   2.57 two-res   0.84 | both obs   3.26+-2.48 one-res   3.26 two-res   2.56
+   null  map obs  -0.91+-1.03 one-res  -0.91 two-res  -0.63 | amplitude obs   0.83+-1.38 one-res   0.83 two-res   0.73 | interaction obs  -0.34+-0.42 one-res  -0.34 two-res  -0.65 | both obs  -0.42+-2.02 one-res  -0.42 two-res  -0.55
+f30x    fresh  crossed/26_P_13_13_30
+   along map obs -49.50+-0.70 one-res  -0.99 two-res   0.13 | amplitude obs  45.66+-1.66 one-res  -2.85 two-res  -3.27 | interaction obs   1.86+-0.31 one-res   1.86 two-res   0.67 | both obs  -1.98+-1.76 one-res  -1.98 two-res  -2.47
+   null  map obs   0.65+-1.07 one-res   0.65 two-res  -0.96 | amplitude obs   1.55+-1.19 one-res   1.55 two-res   2.15 | interaction obs  -1.64+-0.24 one-res  -1.64 two-res   0.07 | both obs   0.57+-1.58 one-res   0.57 two-res   1.27
+f35     fresh  blind/29_P_29_0_35
+   along map obs -47.71+-0.78 one-res  -4.41 two-res  -3.00 | amplitude obs  43.81+-1.16 one-res   0.51 two-res  -0.01 | interaction obs   2.94+-0.39 one-res   2.94 two-res   1.45 | both obs  -0.96+-1.34 one-res  -0.96 two-res  -1.56
+   null  map obs  -0.11+-0.95 one-res  -0.11 two-res  -1.02 | amplitude obs  -3.10+-0.84 one-res  -3.10 two-res  -2.76 | interaction obs  -1.72+-0.26 one-res  -1.72 two-res  -0.76 | both obs  -4.93+-1.07 one-res  -4.93 two-res  -4.54
+f40     fresh  future/29_P_29_0_40
+   along map obs -41.65+-0.56 one-res  -2.17 two-res  -0.98 | amplitude obs  34.83+-1.06 one-res  -4.65 two-res  -5.09 | interaction obs   2.22+-0.34 one-res   2.22 two-res   0.96 | both obs  -4.60+-1.02 one-res  -4.60 two-res  -5.11
+   null  map obs  -0.03+-0.51 one-res  -0.03 two-res  -0.91 | amplitude obs   0.08+-1.03 one-res   0.08 two-res   0.41 | interaction obs  -0.96+-0.24 one-res  -0.96 two-res  -0.03 | both obs  -0.91+-1.31 one-res  -0.91 two-res  -0.53
+f40c    fresh  charge/37_P_37_0_40
+   along map obs -36.14+-0.49 one-res   0.79 two-res   2.31 | amplitude obs  25.00+-1.17 one-res -11.93 two-res -12.50 | interaction obs   1.77+-0.32 one-res   1.77 two-res   0.16 | both obs  -9.37+-1.29 one-res  -9.37 two-res -10.03
+   null  map obs   0.02+-0.59 one-res   0.02 two-res  -0.13 | amplitude obs  -2.45+-0.85 one-res  -2.45 two-res  -2.40 | interaction obs  -0.63+-0.28 one-res  -0.63 two-res  -0.48 | both obs  -3.06+-1.15 one-res  -3.06 two-res  -3.00
+flagged fresh: ['f20h', 'f40c']
+train.along.map              n=6 RMS one 2.92 two 1.50 | sumsq red 37.6 +- 12.9 | mean|.| one 2.31 two 1.20 | sumabs red 6.62 +- 2.66
+train.along.amplitude        n=6 RMS one 2.39 two 2.54 | sumsq red -4.4 +- 11.2 | mean|.| one 2.08 two 2.20 | sumabs red -0.76 +- 2.90
+train.along.interaction      n=6 RMS one 2.70 two 0.75 | sumsq red 40.3 +- 8.6 | mean|.| one 2.62 two 0.62 | sumabs red 11.95 +- 2.27
+train.along.both             n=6 RMS one 1.52 two 1.77 | sumsq red -4.9 +- 18.2 | mean|.| one 1.35 two 1.61 | sumabs red -1.55 +- 3.12
+train.null.map               n=6 RMS one 1.38 two 0.48 | sumsq red 10.1 +- 6.0 | mean|.| one 1.00 two 0.45 | sumabs red 3.25 +- 1.59
+train.null.amplitude         n=6 RMS one 2.20 two 1.86 | sumsq red 8.4 +- 3.0 | mean|.| one 1.84 two 1.54 | sumabs red 1.81 +- 0.45
+train.null.interaction       n=6 RMS one 1.09 two 0.71 | sumsq red 4.1 +- 2.4 | mean|.| one 0.97 two 0.57 | sumabs red 2.37 +- 1.52
+train.null.both              n=6 RMS one 2.27 two 2.00 | sumsq red 7.0 +- 4.5 | mean|.| one 1.79 two 1.65 | sumabs red 0.80 +- 1.51
+retro.along.map              n=6 RMS one 2.97 two 6.17 | sumsq red -175.3 +- 48.1 | mean|.| one 2.72 two 4.62 | sumabs red -11.41 +- 6.11
+retro.along.amplitude        n=6 RMS one 8.11 two 9.78 | sumsq red -180.0 +- 19.3 | mean|.| one 6.41 two 7.55 | sumabs red -6.85 +- 0.00
+retro.along.interaction      n=6 RMS one 2.56 two 3.86 | sumsq red -50.1 +- 30.7 | mean|.| one 2.35 two 2.87 | sumabs red -3.14 +- 3.79
+retro.along.both             n=6 RMS one 6.10 two 7.93 | sumsq red -154.0 +- 33.7 | mean|.| one 4.67 two 5.92 | sumabs red -7.44 +- 5.16
+retro.null.map               n=6 RMS one 2.73 two 2.04 | sumsq red 19.7 +- 7.3 | mean|.| one 2.15 two 1.71 | sumabs red 2.62 +- 1.55
+retro.null.amplitude         n=6 RMS one 4.40 two 4.26 | sumsq red 7.3 +- 2.0 | mean|.| one 3.66 two 3.58 | sumabs red 0.47 +- 0.00
+retro.null.interaction       n=6 RMS one 2.28 two 1.97 | sumsq red 7.9 +- 2.9 | mean|.| one 2.15 two 1.57 | sumabs red 3.52 +- 0.00
+retro.null.both              n=6 RMS one 4.76 two 4.71 | sumsq red 3.2 +- 3.7 | mean|.| one 3.44 two 3.35 | sumabs red 0.55 +- 1.78
+fresh.along.map              n=9 RMS one 2.40 two 2.24 | sumsq red 6.8 +- 14.4 | mean|.| one 1.97 two 1.68 | sumabs red 2.55 +- 2.90
+fresh.along.amplitude        n=9 RMS one 6.35 two 6.92 | sumsq red -67.7 +- 7.6 | mean|.| one 4.83 two 5.20 | sumabs red -3.41 +- 1.33
+fresh.along.interaction      n=9 RMS one 2.41 two 1.13 | sumsq red 40.8 +- 7.3 | mean|.| one 2.39 two 0.88 | sumabs red 13.56 +- 2.47
+fresh.along.both             n=9 RMS one 5.36 two 6.00 | sumsq red -65.1 +- 11.1 | mean|.| one 4.30 two 4.88 | sumabs red -5.25 +- 0.00
+fresh.null.map               n=9 RMS one 1.78 two 1.17 | sumsq red 16.3 +- 9.0 | mean|.| one 1.13 two 0.95 | sumabs red 1.63 +- 2.41
+fresh.null.amplitude         n=9 RMS one 1.83 two 1.78 | sumsq red 1.6 +- 4.9 | mean|.| one 1.45 two 1.49 | sumabs red -0.43 +- 2.74
+fresh.null.interaction       n=9 RMS one 1.19 two 1.23 | sumsq red -0.9 +- 2.4 | mean|.| one 1.06 two 0.79 | sumabs red 2.38 +- 0.66
+fresh.null.both              n=9 RMS one 3.02 two 3.12 | sumsq red -5.6 +- 7.3 | mean|.| one 2.22 two 2.39 | sumabs red -1.51 +- 0.47
+fresh_screened.along.map     n=7 RMS one 2.59 two 1.40 | sumsq red 33.3 +- 11.5 | mean|.| one 2.13 two 1.11 | sumabs red 7.14 +- 2.90
+fresh_screened.along.amplitude n=7 RMS one 3.71 two 4.20 | sumsq red -27.0 +- 5.9 | mean|.| one 2.91 two 3.15 | sumabs red -1.70 +- 1.33
+fresh_screened.along.interaction n=7 RMS one 2.47 two 1.25 | sumsq red 31.8 +- 6.1 | mean|.| one 2.45 two 1.01 | sumabs red 10.12 +- 2.14
+fresh_screened.along.both    n=7 RMS one 4.27 two 4.79 | sumsq red -32.9 +- 7.8 | mean|.| one 3.25 two 3.71 | sumabs red -3.26 +- 0.00
+fresh_screened.null.map      n=7 RMS one 1.97 two 1.24 | sumsq red 16.3 +- 9.0 | mean|.| one 1.28 two 1.03 | sumabs red 1.73 +- 2.42
+fresh_screened.null.amplitude n=7 RMS one 1.81 two 1.75 | sumsq red 1.3 +- 4.9 | mean|.| one 1.36 two 1.43 | sumabs red -0.48 +- 2.74
+fresh_screened.null.interaction n=7 RMS one 1.29 two 1.35 | sumsq red -1.1 +- 2.4 | mean|.| one 1.15 two 0.83 | sumabs red 2.22 +- 0.66
+fresh_screened.null.both     n=7 RMS one 3.21 two 3.34 | sumsq red -6.0 +- 7.3 | mean|.| one 2.31 two 2.54 | sumabs red -1.58 +- 0.47
+retro+dense_diag.along.map   n=1 RMS one 0.47 two 3.15 | sumsq red -9.7 +- 12.7 | mean|.| one 0.47 two 3.15 | sumabs red -2.67 +- 3.26
+retro+dense_diag.along.amplitude n=1 RMS one 7.27 two 8.62 | sumsq red -21.4 +- 3.8 | mean|.| one 7.27 two 8.62 | sumabs red -1.35 +- 0.00
+retro+dense_diag.along.interaction n=1 RMS one 2.05 two 1.80 | sumsq red 0.9 +- 4.5 | mean|.| one 2.05 two 1.80 | sumabs red 0.25 +- 1.16
+retro+dense_diag.along.both  n=1 RMS one 5.70 two 7.27 | sumsq red -20.4 +- 7.3 | mean|.| one 5.70 two 7.27 | sumabs red -1.57 +- 0.00
+retro+dense_diag.null.map    n=1 RMS one 5.54 two 3.91 | sumsq red 15.4 +- 5.4 | mean|.| one 5.54 two 3.91 | sumabs red 1.62 +- 0.00
+retro+dense_diag.null.amplitude n=1 RMS one 4.87 two 4.27 | sumsq red 5.5 +- 1.3 | mean|.| one 4.87 two 4.27 | sumabs red 0.60 +- 0.00
+retro+dense_diag.null.interaction n=1 RMS one 2.09 two 0.36 | sumsq red 4.2 +- 1.9 | mean|.| one 2.09 two 0.36 | sumabs red 1.72 +- 0.00
+retro+dense_diag.null.both   n=1 RMS one 1.42 two 0.72 | sumsq red 1.5 +- 2.6 | mean|.| one 1.42 two 0.72 | sumabs red 0.70 +- 1.09
+sign retro
+    {'cell': 'r08', 'pred_second_M': 0.36394475848067664, 'obs': 1.6007378922367934, 'se': 3.899078982720863, 'resolved': False, 'agree': True}
+    {'cell': 'r10', 'pred_second_M': -0.4950377221193028, 'obs': 0.9357739052356919, 'se': 2.586328347369386, 'resolved': False, 'agree': False}
+    {'cell': 'r12', 'pred_second_M': 0.7977242125956133, 'obs': 2.965578761519282, 'se': 1.8370785823744387, 'resolved': True, 'agree': True}
+    {'cell': 'r25a', 'pred_second_M': 0.9591451485771822, 'obs': 0.6085901485566865, 'se': 0.7720988970157889, 'resolved': False, 'agree': True}
+    {'cell': 'r25b', 'pred_second_M': 0.07134399333125209, 'obs': 1.2296061742454185, 'se': 1.059176541786208, 'resolved': True, 'agree': True}
+    {'cell': 'dense', 'pred_second_M': 1.6246840243589276, 'obs': 5.537935764572467, 'se': 1.6631868215692802, 'resolved': True, 'agree': True}
+sign fresh
+    {'cell': 'f20', 'pred_second_M': 0.9626253859794248, 'obs': -1.6101276320332545, 'se': 2.4463575663969803, 'resolved': False, 'agree': False}
+    {'cell': 'f20c', 'pred_second_M': -0.12398206682809905, 'obs': 0.8699250670251786, 'se': 1.5818940183353594, 'resolved': False, 'agree': False}
+    {'cell': 'f20h', 'pred_second_M': -0.00047217904483685404, 'obs': 1.1879705079845735, 'se': 0.8327733347866222, 'resolved': True, 'agree': False}
+    {'cell': 'f30b18', 'pred_second_M': 4.616465651379814, 'obs': 4.743396690279042, 'se': 0.7462677183587417, 'resolved': True, 'agree': True}
+    {'cell': 'f30b58', 'pred_second_M': -0.28797657489918677, 'obs': -0.9137736382144794, 'se': 1.0257189453157334, 'resolved': False, 'agree': True}
+    {'cell': 'f30x', 'pred_second_M': 1.607169035508393, 'obs': 0.6498694224937935, 'se': 1.0655241528587684, 'resolved': False, 'agree': True}
+    {'cell': 'f35', 'pred_second_M': 0.9067825066728774, 'obs': -0.10964258055173559, 'se': 0.9478205904622394, 'resolved': False, 'agree': False}
+    {'cell': 'f40', 'pred_second_M': 0.876025522257777, 'obs': -0.03315652985838824, 'se': 0.5109106192505017, 'resolved': False, 'agree': False}
+    {'cell': 'f40c', 'pred_second_M': 0.1492176869626935, 'obs': 0.024208378414186882, 'se': 0.5937607801378464, 'resolved': False, 'agree': True}
+sign fresh_screened
+    {'cell': 'f20', 'pred_second_M': 0.9626253859794248, 'obs': -1.6101276320332545, 'se': 2.4463575663969803, 'resolved': False, 'agree': False}
+    {'cell': 'f20c', 'pred_second_M': -0.12398206682809905, 'obs': 0.8699250670251786, 'se': 1.5818940183353594, 'resolved': False, 'agree': False}
+    {'cell': 'f30b18', 'pred_second_M': 4.616465651379814, 'obs': 4.743396690279042, 'se': 0.7462677183587417, 'resolved': True, 'agree': True}
+    {'cell': 'f30b58', 'pred_second_M': -0.28797657489918677, 'obs': -0.9137736382144794, 'se': 1.0257189453157334, 'resolved': False, 'agree': True}
+    {'cell': 'f30x', 'pred_second_M': 1.607169035508393, 'obs': 0.6498694224937935, 'se': 1.0655241528587684, 'resolved': False, 'agree': True}
+    {'cell': 'f35', 'pred_second_M': 0.9067825066728774, 'obs': -0.10964258055173559, 'se': 0.9478205904622394, 'resolved': False, 'agree': False}
+    {'cell': 'f40', 'pred_second_M': 0.876025522257777, 'obs': -0.03315652985838824, 'se': 0.5109106192505017, 'resolved': False, 'agree': False}
