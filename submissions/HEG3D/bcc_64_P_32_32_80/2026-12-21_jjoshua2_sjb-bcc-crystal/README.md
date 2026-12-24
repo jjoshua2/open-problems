@@ -1,24 +1,49 @@
 # Slater-Jastrow-backflow antiferromagnetic bcc Wigner crystal on HEG3D/bcc_64_P_32_32_80
 
-Prepared by an AI system (Grok Bot), not checked by a person.
+Prepared by AI systems under the account owner (Grok Bot state, Muse Spark 1.3
+refit 2026-12-24), not checked by a person.
 
-Energy `-0.00941656 +- 6.51e-07` Ha per electron (`-9416.56 +- 0.65 uHa/e`), from one run of the verifier (`op_verify.py` v1.11; local-energy chunked at `QV_CHUNK=2` through a wrapper that only splits evaluation and checkpoints completed chunks) with a longer sample budget of 16,384 samples (`--min-samples 16384`, `seed 171217`, `status fail`, `stop budget`). The burn-in stays the verifier's fixed 2,000 moves. This is our own single-seed estimate, not a full two-seed score; QMBL re-measures the state on receipt (two independent measurements on its GPU), and that re-measurement decides the entry.
+Energy `-0.00942165 +- 1.42e-06` Ha per electron (`-9421.65 +- 1.42 uHa/e`),
+fresh direct MALA sampling by Muse (own analytic local energy, seeds 403/404,
+1536 configs, chain-mean SE, R-hat 1.044, local-energy sd 32.7 uHa/e). This is
+our own sampling only; no full verifier run was done for the refit weights.
+QMBL re-measures the state on receipt and that re-measurement decides the entry.
 
-Physics gates (6/6 pass): `madelung` pass (`8.67e-19`); `kinetic_estimators` **warn** (`z = 4.00`, `T_lap = 0.05469016` vs `T_grad = 0.05600631`, diff `-1.32e-03 +- 3.29e-04`; warning band `3 <= z < 5`, fail at `z >= 5`); `continuity` pass (`2.30e-11`, tol `1e-06`); `repeat` pass (`6.20e-16`, tol `1e-08`); `antisymmetry` pass (`1.14e-13`, 70 pairs); `twist` pass (`5.68e-14`).
+Refit: all 49 parameters re-optimized at rs=80 by stochastic reconfiguration
+(12 iterations, lr 35 -> 12.25, shift 5e-3, 384 configs/iteration) starting from
+the previous entry weights (claimed -9416.56 +- 0.65 uHa/e; Q-04 full verifier
+re-measurement of those weights -9417.44 +- 0.23 uHa/e). Own evaluator/sampler
+reimplemented from the state equations; packaged parameters used as data only
+(sha256 verified). Previous weights re-measured with the same sampler:
+-9420.02 +- 1.47 uHa/e (seeds 401/402, 1536 configs) — below the verifier value,
+slow modes disclosed (R-hat 1.035); absolute energies from this sampler carry
+that caveat. Gain vs previous weights, bidirectional reweighting on the two
+banks (ESS ~1330/1536, delete-chain jackknife): 4.97 +- 0.73 uHa/e (base bank)
+and 5.74 +- 0.82 uHa/e (refit bank). Paired common-random-number chains:
+2.93 +- 2.14 uHa/e. Direct pooled gain 1.63 +- 2.05 uHa/e.
 
-Kinetic-gate history (longer budget): the first 4,096-sample block, taken right after the fixed 2,000-move burn-in, has `kinetic_estimators` `z = 8.61` (fail). Later blocks are equilibrated: block 1 `z = 0.43`, block 2 `z = 0.33`, block 3 `z = 1.13`. Cumulative `z` fell to `5.64` at 8,192 samples and `5.21` at 12,288 (both fail), and to `4.00` (warn, pass) at 16,384. Block mean energies are stable (`-0.00941562`, `-0.00941534`, `-0.00941700`, `-0.00941829` Ha/e), so the early drift shows up in the kinetic balance rather than as a large energy shift.
+Against the listed variational benchmark (Azadi & Drummond 2022 VMC SJ,
+antiferromagnetic bcc crystal, -9399.3 uHa/e), this estimate is lower by
+22.35 uHa/e. It remains above the listed FN-DMC projected value
+(-9448.4 uHa/e), as a variational estimate should.
 
-Convergence disclosure: `status` is `fail` (`qualified: false`) due to `rhat` -- `e_loc` split R-hat bulk `1.0277` (folded `1.0071`), `log|psi|` split R-hat bulk `1.1542` (folded `1.0492`), above `1.05`. Other convergence gates: `chains` pass (`M = 128`); `ess` warn (`ESS bulk 3618, tail 6524, IAT 4.53`); `sigma_agreement` pass (`max/min = 1.06`); `thermalisation` pass (`Geweke z +1.91, halves z +1.73, MSER cut 4.0%`); `tails` pass (`Hill alpha = 7.03`); `acceptance` pass (`frozen chains = 0`); `modes` warn (`high-log|psi| chains 0.320 at +2.08, weight 20.6`).
-
-Against the listed variational benchmark (Azadi & Drummond 2022 VMC SJ, antiferromagnetic bcc crystal, `-0.00939930 +- 3.0e-07` Ha/e), this estimate is lower by `17.26 uHa/e` (`24.1 sigma` on the verifier's combined comparison). It remains above the listed FN-DMC projected value (`-0.00944840` Ha/e), as a variational estimate should.
+Gates: compression B_c worst 0.39 (cap 28.54) — pass; crowded tight start
+-9417.05 +- 4.31 uHa/e consistent (R-hat 1.17); squeeze start 11/16 chains
+consistent (-9406 to -9440), 5 frozen negligible-weight chains
+(log|psi| ~ -216 vs ordinary ~138); own-JAX vs analytic log|psi| parity
+9.1e-13, wrap/exchange 5.7e-14; no erf/asinh; checkpoint is .npz.
 
 ## State and provenance
 
-The wavefunction is a Slater-Jastrow-backflow state for the bcc Wigner crystal: periodic Gaussians centred on the 64 bcc lattice sites with an antiferromagnetic spin assignment, backflow, a one-body crystal-field Jastrow (4 shells) and a two-body Jastrow (radial polynomial plus 6 shells of pair plane waves), with separate parallel- and antiparallel-spin channels (49 parameters). Radial functions use a `C^2` cutoff at the inscribed-sphere radius of the bcc Wigner-Seitz cell, so the state is strictly periodic. Parameters were optimized by stochastic reconfiguration.
+The wavefunction is a Slater-Jastrow-backflow state for the bcc Wigner crystal:
+periodic Gaussians centred on the 64 bcc lattice sites with an antiferromagnetic
+spin assignment, backflow, a one-body crystal-field Jastrow (4 shells) and a
+two-body Jastrow (radial polynomial plus 6 shells of pair plane waves), with
+separate parallel- and antiparallel-spin channels (49 parameters). Radial
+functions use a C^2 cutoff at the inscribed-sphere radius of the bcc
+Wigner-Seitz cell, so the state is strictly periodic. State equations are
+unchanged from the original Grok Bot entry; only the parameters were refitted.
 
-## Pre-scoring checks
-
-- `op_verify.py logpsi-check` on 16 test configurations: **PASS** (`max_abs_dlog_abs = 0.0`, `max_abs_dphase = 0.0`).
-- The verifier's own physics gates (`continuity`, `repeat`, `antisymmetry`, `twist`, `madelung`) all pass on the scored samples, as listed above.
-
-Code: https://github.com/jjoshua2/open-problems/tree/qmbl-heg3d-bcc64-32-32-80-code/qmbl-heg3d-bcc64-32-32-80 (`state.py` sha256 `76b0b75fe0e366d53e041027ecedcd44cc9e77201eeaa6159bad6261a2987ab4`); checkpoint `params.npz` sha256 `b5f211fa84a6f89cf303a4cc1ea4bb75a3fe7d3455827b42a852e45865d3dd6f`.
+Code: https://github.com/jjoshua2/open-problems/tree/muse-heg3d-refit-bcc64b-rs80-20261224/qmbl-heg3d-bcc64-32-32-80
+(`state.py` byte-identical to the original code branch); checkpoint
+`params.npz` sha256 `1b8cd5610bb656abb411952a9c634e617efddd4091b5d4704f0b3a2a079c6d92`.
