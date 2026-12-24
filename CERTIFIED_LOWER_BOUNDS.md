@@ -1256,3 +1256,11 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_246_P_123_123_5 | -55623/500000 | -6841629/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
 | HEG3D/sc_246_P_123_123_10 | -35531/500000 | -4370313/250000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
 | HEG3D/sc_246_P_123_123_20 | -39991/1000000 | -4918893/500000 | HEG3D-BALLMIX | ready; original finite compact-smearing improvement |
+
+## HUB-EXT36 — original axial two-hop moment extension
+
+[Full exact certificate, attributed source, code, matched control, independent replay and optimizer restart state](https://github.com/jjoshua2/open-problems/tree/caee0ea1c6ccc347e91a1aa6b091cda4b780b965/research/certified-hubbard-pqg-ext36), archive `caee0ea1c6ccc347e91a1aa6b091cda4b780b965`. Finite periodic 8×8 Hubbard U/t=8, 28+28 particles. Adds eight D4-closed ordered collinear nearest/second-neighbor pairs to the prior PQG+local-moment ext28 relaxation. Outward exact lower −210367/250000 t/site (raw rational −12800247272044619594144614521359/15211807202738752817960438464512) from independently replayed Gram/residual/radical-phase checks, source metadata blob d89ea4d6063f459e5d64b66eaa7623a83a7a942a. Corrected bound improves previous original −0.844179 by 0.002711/site and attributed external −0.848365 by 0.006897/site. Matched numerical 1000-step ext28 warm continuation failed to improve previous exact floor; ext36 proposal was 0.002373/site stronger, supporting operator augmentation rather than just extra optimization. Control proposals are not certified; archive contains exact witness, original source and independent root replay of identical fraction. Underlying detochenko #346726 framework credited. The full certificate is separate from compressed LeftToSolve submission work; no new distinct instance or official lower-bound acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_28_8 | -210367/250000 | -841468/15625 | HUB-EXT36 | ready; original stronger lower |
