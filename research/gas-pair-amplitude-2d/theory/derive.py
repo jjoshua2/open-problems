@@ -10,7 +10,10 @@ The state has s(q) = u + y (x+x') - s (x^2+x'^2) + t x x' for every star of q, x
 covers, the lifts carry the rest. Like spins: s(q) - s(q') is fitted to A(q) - A(q'); their s and t end at q^2 = 3.5 kF^2, more changes nothing (left.py). Weight: energy of the excitation.
 Three-electron terms (three.py): what second-order triples need beyond products of pair amplitudes; the pair terms make room for their action on two electrons.
 
-usage: derive.py lattice N_up N_dn rs out.txt [q2max] [q2max of S and T] [Dmax of the lifts] [q2max of the three-electron terms] [like=q2max of S and T between like spins] [three=strength of the three-electron terms, 1: theory]   ranges in units of (2 pi)^2 / volume^(2/3), N_dn = N_up or 0"""
+Option spin=a,b: like spins follow from the amplitude that unlike spins have after the pair terms acted twice (singlet), from a to b kF on. In 2D spin=1.3,1.6 lowers the energy at all densities
+(NOTES.md, "The spin rule"), in 3D see ../../gas-pair-amplitude/README.md.
+
+usage: derive.py lattice N_up N_dn rs out.txt [q2max] [q2max of S and T] [Dmax of the lifts] [q2max of the three-electron terms] [like=q2max of S and T between like spins] [three=strength of the three-electron terms, 1: theory] [spin=a,b]   ranges in units of (2 pi)^2 / volume^(2/3), N_dn = N_up or 0"""
 import functools
 import itertools
 import sys
@@ -53,6 +56,11 @@ def contact(q, radius, flat=False, scale=.4):
     return ((2 * r * scipy.special.j0(q * r) if flat else 3 * r * np.sin(q * r) / q) * (-scale * np.exp(-r / scale) * (1 - (r / radius) ** 2) ** 3) * w).sum(1)
 
 
+def ramp(x, a, b):
+    """0 below a, 1 above b, straight in ln x between"""
+    return np.clip(np.log(x / a) / np.log(b / a), 0, 1) if a else np.ones(np.shape(x))
+
+
 def ground_state(A, B):
     """T of exp(sum T b+ b+ / 2) for H = b+ A b + (b+ B b+ + h.c.) / 2: B + A T + T A + T B T = 0"""
     e, U = np.linalg.eigh(A - B); e = np.maximum(e, 1e-9); h = (U * np.sqrt(e)) @ U.T; i = (U / np.sqrt(e)) @ U.T
@@ -60,7 +68,7 @@ def ground_state(A, B):
 
 
 class Cell:
-    def __init__(s, lattice, up, down, rs, top_J, top_S, top_lift, top_like=None, rounds=5, ranges=None, dynamic=0.):
+    def __init__(s, lattice, up, down, rs, top_J, top_S, top_lift, top_like=None, rounds=None, ranges=None, dynamic=0., spin=None):
         s.lattice, s.up, s.down, s.rs = lattice, up, down, rs; s.ranges = top_J, top_S, top_lift, top_like; N = s.N = up + down; cells = CELLS[lattice]; s.flat = lattice == 'sq'; s.slopes = SLOPES[s.flat]; s.kf = 2 ** .5 if s.flat else KF; edge = (np.pi * N) ** .5 if s.flat else (4 * np.pi * N * cells / 3) ** (1 / 3); s.b = 2 * np.pi / edge
         s.radius = edge * {1: .5, 2: 3 ** .5 / 4, 4: 2 ** .5 / 4}[cells]; c = cells ** (2 / 3) * (1 + 1e-9); s.scale_q = cells ** (2 / 3); s.top_lift = top_lift * c; s.far = 1.7 * top_J * c
         s.waves = np.array(sorted(vectors(lattice, 2.2 * s.far), key=lambda v: (sum(x * x for x in v), v))); s.sea = s.waves[:up]; s.fermi = int((s.sea ** 2).sum(1).max())
@@ -70,7 +78,11 @@ class Cell:
         s.near = np.array(near); s.star = np.array([index[key(v)] for v in near]); M = 2 * int(np.sqrt(2.2 * s.far)) + 6; s.at = -np.ones((M,) * 3, int); s.at[tuple(s.near.T)] = np.arange(len(near))
         s.dynamic = dynamic; s.v = s.potential(s.q ** 2); s.range = tuple(ranges) if ranges else reach(rs, s.radius, True) if s.flat else (.4, .4)
         s.ct = [z * rs * contact(s.q, s.radius, s.flat, F) for z, F in zip(s.slopes, s.range)]; s.solve(); s.scale = np.ones((2, len(s.stars))); s.amp = s.amp_old = s.amp_like = s.T
-        for _ in range(rounds): s.now = s.like(), s.unlike(1.) if down else None; s.repel(); s.exponent()
+        s.spin, s.rule = spin if down else None, None
+        for _ in range(rounds if rounds is not None else 8 if s.spin else 5):          # the rule averages with the last round
+            s.now = s.like(), s.unlike(1.) if down else None; s.repel()
+            if s.spin: s.singlet()
+            s.exponent()
 
     def potential(s, q2): return 2 * s.rs / s.N / np.sqrt(q2) if s.flat else 3 * s.rs / s.N / q2
 
@@ -118,7 +130,25 @@ class Cell:
         jump = lambda F, b: (F(-sea, b) - blocked[:, None] * F(-sea - q, b)) / s.N; left = E(x, sea) @ np.linalg.inv(np.eye(s.up) - jump(E, sea)); one = left @ jump(P, x)
         return left @ jump(E, x) + one + one.T + left @ jump(lambda a, b: jump(P, a).T, sea) @ left.T
 
-    def pair(s, i): return s.T[i] * s.scale[0, i], s.T[i] * s.scale[1, i]
+    def pair(s, i): return s.rule[i] if s.rule else (s.T[i] * s.scale[0, i], s.T[i] * s.scale[1, i])
+
+    def second_kicks(s, functions):
+        """what pair functions w (one number per star: mean amplitude of the allowed pairs) make when they act twice on the same two electrons, for every star between all k and -l:
+        1 / (2 N) sum over p of w(p) w(q - p) (1 - n(k + p) - n(K - p)) (1 - n(l - p) - n(L + p)), K = k + q, L = l - q, n: 1 inside the Fermi sea.
+        The brackets hold the exchange with the other electrons: a way through an occupied orbital drops out, one through two occupied orbitals changes its sign"""
+        full = lambda v: (v * v).sum(-1) <= s.fermi; half = len(s.at) // 2; out = [[] for _ in functions]
+        for i, k in enumerate(s.k):
+            G = np.array(s.stars[i][1]); p, rest = s.near, G - s.near; ok = np.abs(rest).max(1) < half; j = np.where(ok, s.at[tuple((rest * ok[:, None]).T)], -1); ok = j >= 0; p, rest, one, two = p[ok], rest[ok], s.star[ok], s.star[j[ok]]
+            m = 1. - full(k[:, None] + p[None]) - full(k[:, None] + rest[None])                                       # for the line of l the same table with -l in the place of k
+            for w, o in zip(functions, out): o.append((m * (w[one] * w[two])) @ m.T / 2 / s.N)
+        return out
+
+    def singlet(s):
+        """spin rule. A singlet has F(q) - F(q') for like spins when it has F for unlike ones, F: amplitude found by projection on the Fermi sea. The unlike pair terms A = T (1 - W/V) make
+        F = A + second kicks beyond 1.5 kF (measured, README), a third of A at 2.5 kF and rs 5. Like spins get the numbers that make the difference of these F, their own second kicks counted"""
+        mean = np.array([t.mean() for t in s.T]); unlike, like = s.second_kicks([mean * s.scale[1], mean * s.scale[0]]); z = ramp(s.q / s.kf, *s.spin)
+        new = [(t * (r * b + (1 - r) * a) + r * (d1 - d0), t * b) for t, a, b, r, d1, d0 in zip(s.T, *s.scale, z, unlike, like)]
+        s.rule = [((x + u) / 2, (y + v) / 2) for (x, y), (u, v) in zip(new, s.rule or new)]
 
     def exponent(s, rounds=30):
         """amplitudes that the state needs for its pair terms, so that with their higher orders they give T; like and unlike spins form the sums and differences of the two kinds"""
@@ -212,7 +242,7 @@ class Cell:
 
 if __name__ == '__main__':
     lattice, up, down, rs, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5]; word = dict(a.split('=') for a in sys.argv[6:] if '=' in a); o = [float(a) for a in sys.argv[6:] if '=' not in a]; f = up / 9 * 2.035 if lattice == 'sq' else (up / 7) ** (2 / 3)          # ranges in proportion to kF^2
-    c = Cell(lattice, up, down, rs, o[0] if o else round(24 * f), o[1] if len(o) > 1 else round(5 * f), (o[2] if len(o) > 2 else 4) if down else 0, float(word.get('like', 0)), ranges=[float(a) for a in word['F'].split(',')] if 'F' in word else None, dynamic=float(word.get('dynamic', 0)))
+    c = Cell(lattice, up, down, rs, o[0] if o else round(24 * f), o[1] if len(o) > 1 else round(5 * f), (o[2] if len(o) > 2 else 4) if down else 0, float(word.get('like', 0)), ranges=[float(a) for a in word['F'].split(',')] if 'F' in word else None, dynamic=float(word.get('dynamic', 0)), spin=tuple(map(float, word['spin'].split(','))) if 'spin' in word else None)
     if 'ratio' in word: import carry; carry.apply(c, np.loadtxt(word['ratio']))                                                             # trained / theory of a small cell, see carry.py
     top = o[3] if len(o) > 3 else round(3 * f); extra = c.three(top, strength=float(word.get('three', 1))) if top else None; _, lifts = c.write(out, extra)
     print('stars', c.nJ, c.nS, '| W/T', np.round([a.mean() / b.mean() for a, b in zip(c.amp[:4], c.T)], 3), '| repulsion', np.round(c.scale[:, :6], 3).tolist(), '| lift classes', len(lifts), 'spread %.1e' % max([np.std(v) for v in lifts.values()] or [0]), '| three-electron terms hold %.2f of what is missing' % extra[2] if extra else '')

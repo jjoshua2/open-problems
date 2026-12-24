@@ -2,9 +2,11 @@
 
 The numbers of the longest wave of each cell are not part of the law: they are free in the fit and stay 0 when the law is applied.
 
-usage: law.py fit folder "cells" law.txt [ridge]                       fits the law and prints for every cell the gain of a law from the cells of other sizes
+usage: law.py fit folder "cells" law.txt [ridge] [rule]                fits the law and prints for every cell the gain of a law from the cells of other sizes
        law.py test folder "cells" folder2 "cells2" [ridge]              gain of a law from the first cells in the second
        law.py apply lattice N rs theory.txt strong.txt law.txt out.txt  theory state corrected by the law (files of theory/derive.py, see modes.py)
+With "rule" the law is for states that already have the spin rule and the cut of exchange (derive.py, spin=0,0 cut=1.5,2.2). The folder data/ holds the forces of 17 cells, with the change that the
+rule makes as one more collective change, "rule": law_spin.txt is  law.py fit data "$(cat data/cells.txt)" law_spin.txt 10 rule. law.txt, without the rule, is from the first 14 of these measurements.
 Gains in uHa per electron, negative = lower energy: of the law alone, of the law with the best numbers for the longest wave, of a step with the cell's own numbers (by halves, see step.py)."""
 import sys
 
@@ -21,6 +23,20 @@ def read(f): return {w[0]: np.array(w[1:], float) for w in map(str.split, open(f
 
 
 def at(law, rs): return {n: float(v @ form(rs)) for n, v in law.items()}
+
+
+def base(d, rule):
+    """forces at the state with the spin rule (its change enters with share 1), or at the plain theory; the change itself is then no longer in the list"""
+    if 'rule' not in d['names']:
+        if rule:
+            raise SystemExit(d['name'] + ': the rule was not measured')
+        return d
+    i = d['names'].index('rule')
+    z = np.arange(len(d['names'])) != i
+    b, K = d['b'], d['K']
+    unit = 1e6 / d['N']
+    own = (-2 * b[:, i].mean() + K[i, i]) * unit, 2 * b[:, i].std(ddof=1) / len(b) ** .5 * unit
+    return dict(d, names=[n for n in d['names'] if n != 'rule'], b=(b - K[i] if rule else b)[:, z], K=K[np.ix_(z, z)], rule=own if rule else None)
 
 
 def split(d, own=3.):
@@ -70,7 +86,8 @@ def make(cells, ridge):
 
 def report(cells, laws):
     for d, law in zip(cells, laws):
-        print('%-10s law %4.0f(%.0f)  and longest wave %4.0f  own numbers %4.0f' % (d['name'], *gain(d, law), solve(d, 10.)[3]))
+        rule = 'rule %4.0f(%.0f)  after it: ' % d['rule'] if d.get('rule') else ''
+        print('%-10s %slaw %4.0f(%.0f)  and longest wave %4.0f  own numbers %4.0f' % (d['name'], rule, *gain(d, law), solve(d, 10.)[3]))
 
 
 if __name__ == '__main__':
@@ -85,9 +102,11 @@ if __name__ == '__main__':
         law = make(cells, ridge)
         report(tests, [law] * len(tests))
     else:
+        rule = a[-1] == 'rule'
+        a = a[:-1] if rule else a
         folder, cells, out = a[:3]
         ridge = float(a[3]) if len(a) > 3 else 10.
-        cells = add_curvature([load(folder, c) for c in cells.split()])
+        cells = [base(d, rule) for d in add_curvature([load(folder, c) for c in cells.split()])]
         report(cells, [make([e for e in cells if (e['lattice'], e['N']) != (d['lattice'], d['N'])], ridge) for d in cells])
         law = make(cells, ridge)
-        open(out, 'w').write('# x = a + b sqrt(rs): share by which each collective change enters. From ' + ' '.join(d['name'] for d in cells) + '\n' + ''.join('%s %.4f %.4f\n' % (n, *v) for n, v in law.items()))
+        open(out, 'w').write('# x = a + b sqrt(rs): share by which each collective change enters%s. From ' % (' after the spin rule' if rule else '') + ' '.join(d['name'] for d in cells) + '\n' + ''.join('%s %.4f %.4f\n' % (n, *v) for n, v in law.items()))

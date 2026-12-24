@@ -84,9 +84,27 @@ Forces and curvatures from `engine/matrices` with the parts files, 7000 to 12000
 - Sum rule: sum (2 v - v') T over the theory's amplitudes gives 102% (18 e, rs 1), 107% (18 e, rs 2) and 100% (26 e, rs 1) of E - E_HF. At large q the theory's numbers are exponents u, larger than true amplitudes, so the part
   at small q must be too small. This could fix the enhancement without training.
 
+## The spin rule (24 December, evening)
+What it is and how it was found: `../gas-pair-amplitude/README.md`, "The spin rule". Like spins take the difference F(q) - F(q') of the amplitude that unlike spins really have, not of the one that the pair terms ask for.
+
+- **Sum rule.** Projected energy minus energy of the state from theory at 18 e: 1637(169), 2832(163) and 3140(191) uHa per electron at rs 1, 2 and 5, that is 1.7, 3.8 and 6.7% of the correlation energy (exact state: 0). In 3D it is 0.8 to 3%.
+- **`theory/derive.py ... spin=1.3,1.6`**: the rule for waves from 1.3 to 1.6 kF on. Measured directly on the same samples (`engine/pairdiff`, nothing trained), against the theory without it:
+
+| cell | forecast from forces | measured |
+|---|---:|---:|
+| 18 e, rs 1 | -96(24) | **-66(14)** |
+| 18 e, rs 2 | -135(28) | **-147(15)** |
+| 18 e, rs 5 | -164(26) | **-172(15)** |
+| 26 e, rs 1 | -110(23) | |
+| 26 e, rs 5 | -303(44) | **-226(21)** |
+
+- The place matters here: from 0.9 to 1.2 kF or from 1.7 to 2.1 kF on, the forecast is about half as large, and for all waves it is +73, +20 and -5 at rs 1, 2 and 5. In 3D the rule is best for all waves, together with a cut of the exchange above 2 kF. That cut
+  makes 2D worse at rs 1 and 2 and helps only at rs 5.
+- Still open in 2D: the pair function of unlike spins is too weak at the longest waves (the part c S0 u^2 above is worth 122, 223 and 451 at rs 1, 2 and 5, forecast).
+
 ## Missing
 - Precise energies (errors 0.1 to 0.2 mHa so far), the 2D records' level at rs 1 is not reached, 74 e and larger cells not measured, polarized cells not tried.
 - The law needs more samples per cell (30000 or more), rs 10, more sizes, and its own nodes for the first two waves.
 - Nothing here was checked with the verifier's state code; only the potential energy was compared with its Hamiltonian.
 - c = 0.17 was chosen after seeing the best values of 18 e, rs 1 and 2, and 26 e, rs 1 and 5, so only 42 e is a blind test. Where S0 u^2 comes from is not derived.
-- Data of these runs (states, forces, small scripts such as `one.py`): `/home/user/scratch/flat` on this machine only, folders c18, c26, c42, c58, all.
+- Data of these runs (states, forces, small scripts such as `one.py`): shared project folder, `/mnt/project-files/record-book/gas-forces/flat2d.tar.gz`.

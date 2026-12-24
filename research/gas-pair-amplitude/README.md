@@ -112,7 +112,8 @@ electrons and 25 for 54.
    Then the smallest y, s and t are taken, so that the pair function holds what it can. The pairs do not notice, but three electrons do: with the smallest u, y, s and t instead, one three-electron
    number came out as 1.33 instead of 0.23, and the energy of 54 electrons at rs 5 was 34(5) µHa per electron higher.
 5. **Like spins:** only the antisymmetric part A(q) - A(q'), q' = L - k, exists, so every function that is the same for q and q' can be added. The energy as weight picks
-   the smooth solution: hardly any backflow and half of the pair function. That is why trained states show so little backflow between like spins.
+   the smooth solution: hardly any backflow and half of the pair function. That is why trained states show so little backflow between like spins. From rs 5 on the amplitude
+   that unlike spins have after projection is the better one to take the difference of ("The spin rule").
 6. **Three-electron terms** (`three.py`): an electron gets G and G' from two others. Perturbation theory gives this triple excitation the product of two pair amplitudes times
    1 - G.G'/E3, with E3 the energy of the three excited electrons, and the exponent gives the product alone. `Triples` fits the term -v cos(G,G') + a of the
    state to the missing part over random triples of the cell, with exchange and occupied orbitals; the uniform-limit formula carries the numbers from small
@@ -259,6 +260,94 @@ States made this way: `states/fcc54_rs2.txt` (theory and one step, 0.002637(28))
 `states/law/` (theory and law, no sample of the cell: 54 electrons in the cube at rs 0.5, 1, 2, 5 and 10, engine ranges `59 59 30 30 7 8`; 114 electrons at rs 0.5, 1 and 2, `97 97 40 40 12 14`; 102 electrons in the
 fcc cell at rs 2, `90 90 40 40 11 10`; 66 electrons at rs 1 and 2, `67 67 34 34 8 10`). The files of 54 electrons in `states/theory/` come from the older
 rule for the longest waves.
+
+## The spin rule
+
+From rs 5 on the state from theory misses more than the ring sum can explain. An exact sum rule shows where, and the cure needs no fitted number.
+
+**The test.** For the exact state, the projected energy <sea|H|psi> / <sea|psi> is the energy itself, whatever the reference state. It is a sum over the waves, E_HF + sum over q of V(q)/2 (S_mix(q) - S0(q)), and
+S_mix - S0 is the mean amplitude F(q; k, l) of the electron pairs that the state really has. So one run of samples tests a state wave by wave (`theory/projected.py`). Projected energy minus energy, µHa per electron:
+
+| 14 electrons | rs 1 | rs 2 | rs 5 | rs 10 |
+|---|---:|---:|---:|---:|
+| from theory | -297(23) | -44(33) | 446(32) | 618(28) |
+| from theory with the spin rule and the cut | | | **-61(44)** | **-93(33)** |
+| trained | 26(19) | -20(27) | -26(22) | |
+
+Trained states obey the sum rule although nobody told them to, and the rule below brings the untrained state close to it. In 2D the theory misses it by more: 1637(169), 2832(163) and 3140(191) at 18 electrons and rs 1, 2 and 5, that is 2% to 7% of the correlation energy.
+
+**Where it comes from.** F is not the amplitude A that was put into the pair terms. When the pair terms act twice on the same two electrons, they add
+
+    delta(q; k, l) = 1/(2N) sum over p of w(p) w(q - p) (1 - n(k+p) - n(K-p)) (1 - n(l-p) - n(L+p)),      K = k + q, L = l - q, n = 1 inside the Fermi sea
+
+(`second_kicks`; w: mean amplitude of the allowed pairs). The brackets hold the exchange with the other electrons: a way through an occupied orbital drops out, one through two of them changes sign.
+The first order is negative and delta positive, so at short distances they cancel. 14 electrons at rs 5, energy from the waves of each row, µHa per electron (`projected.py`):
+
+| q/kF | unlike: theory asks | with second kicks | measured, theory | measured, trained | like: theory asks | measured, theory | with the rule | measured, trained |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0.84 | -8173 | -7678 | -8845(128) | -8446(155) | -3511 | -3459(127) | -4208(242) | -3876(144) |
+| 1.19 | -3331 | -2831 | -2898(81) | -3310(102) | -1448 | -1454(84) | -1635(128) | -1727(86) |
+| 1.46 | -2292 | -2007 | -2457(72) | -2506(83) | 215 | 144(52) | 24(87) | 440(63) |
+| 1.69 to 1.88 | -1983 | -1388 | -1232(66) | -1376(70) | 285 | 313(47) | 549(102) | 373(67) |
+| 2.06 to 2.53 | -1417 | -736 | -657(67) | -607(74) | 309 | 425(66) | 337(80) | 383(51) |
+| 2.66 to 3.15 | -607 | -139 | -204(50) | -109(64) | 102 | 93(41) | 132(48) | 76(33) |
+| 3.37 to 4.13 | -276 | -9 | -59(40) | -93(38) | 24 | -39(34) | -20(45) | -5(31) |
+| 4.21 to 5.33 | -169 | 10 | -6(34) | -59(39) | 9 | 53(31) | 55(35) | 19(28) |
+| all | -18249 | -14777 | -16359(161) | -16506(226) | -4015 | -3924(110) | -4766(212) | -4317(127) |
+
+So unlike spins really have less than half of the asked amplitude beyond 2 kF, before and after training. That does no harm: it is how two electrons avoid each other at short range.
+
+**The rule.** Two electrons in a singlet that go from k, l to K, L can do so with q = K - k or with q' = L - k, and like spins have the amplitude F(q) - F(q') when unlike spins have F(q). The theory used A(q) - A(q').
+At the longest waves q' is large, just where A is up to five times larger than F, and because both have the same sign too much was taken away: like spins moved too little there. So the like spins now get
+the numbers that make F(q) - F(q'), their own second kicks counted: `derive.py ... spin=0,0` (`singlet`), or `spin=a,b` for only the waves above b kF.
+
+**No exchange at large transfers.** Leaving the exchange terms out of the ring sum above 2 kF (`cut=1.5,2.2`: all of them below 1.5 kF, none above 2.2) helps as well, by itself and with the rule. We have no derivation for this
+one. The place was chosen among a few on the same forces, so it is a choice, not a result.
+
+Measured directly on the same samples (`engine/pairdiff`), µHa per electron against the old theory, nothing trained:
+
+| | rule from 1.3 to 1.6 kF on | cut | rule at all q, and cut |
+|---|---:|---:|---:|
+| 14 electrons, rs 5 | -16.7(1.7) | -14.0(2.4) | **-22.9(2.7)** |
+| 14 electrons, rs 10 | -41.5(1.6) | -60.6(2.3) | **-74.5(3.8)** |
+| 26 electrons (bcc), rs 5 | -25.4(4.0) | | **-32.0(4.4)** |
+| 2D, 18 electrons, rs 1 / 2 / 5 | -66(14) / -147(15) / -172(15) | | |
+| 2D, 26 electrons, rs 5 | -226(21) | | |
+
+At rs 1 and 2 in 3D the forecast from the measured forces lies between +3 and -10 in all cells. In 2D the cut makes things worse at rs 1 and 2, and the rule is best from 1.3 to 1.6 kF on (`../gas-pair-amplitude-2d/NOTES.md`).
+
+**The law on top of it.** The rule does what the law could not carry from cell to cell: the longest wave of a cell. `collective/law_spin.txt` is the law refitted after the rule and the cut (17 cells, forces in `collective/data`,
+`law.py fit data "$(cat data/cells.txt)" law_spin.txt 10 rule`). Forecast in cells of a size that the fit has not seen, µHa per electron against the old theory:
+
+| electrons | rs | old law | rule, cut and new law | the same with best numbers for the longest wave |
+|---|---:|---:|---:|---:|
+| 14 | 0.5 | 2 | 2 | -9 |
+| 14 | 1 | -5 | -3 | -10 |
+| 14 | 2 | -8 | -3 | -15 |
+| 14 | 5 | -17 | -26 | -49 |
+| 14 | 10 | -30 | -71 | -103 |
+| 14 | 20 | -61 | -162 | -186 |
+| 26 (bcc) | 1 | -10 | -11 | -14 |
+| 26 (bcc) | 2 | -17 | -23 | -34 |
+| 26 (bcc) | 5 | -30 | -64 | -81 |
+| 26 (bcc) | 10 | -52 | -116 | -135 |
+| 38 | 1 | -6 | -6 | -8 |
+| 38 | 2 | -20 | -20 | -28 |
+| 38 | 5 | -63 | -71 | -83 |
+| 38 | 10 | -96 | -125 | -152 |
+| 54 | 1 | -14 | -15 | -16 |
+| 54 | 5 | -50 | -50 | -51 |
+| 54 (fcc) | 2 | -33 | -31 | -36 |
+
+Measured directly, both laws from the cells of other sizes only: rule and new law are below theory and old law by 55.6(4.5) at 14 electrons, rs 10, by 137.8(10.7) at rs 20, by 55.4(5.7) at 26 electrons, rs 10, and by
+52.2(8.3) at 38 electrons, rs 10. At rs 1 and 2 the two are equal. `cell.sh` takes rule and cut by itself when it is given `law_spin.txt`.
+
+**What did not work.** A full second-order theory, the Pauli ladder in place of the factor 1 - W/V, was worse at 14 electrons by 80, 223, 722 and 1822 at rs 1, 2, 5 and 10. Weaker crossed exchange inside the ring sum (2D),
+stronger unlike spins at small q, and the rule with w = u S0 (the kicks then count the Pauli principle twice) all lost.
+
+**Known before:** the relation between the amplitudes of like and unlike spins in a singlet is standard in closed-shell coupled cluster theory, the brackets 1 - n - n are those of Bethe-Goldstone and Galitskii, and separate numbers for
+like and unlike spins are known to spoil the total spin a little ([Huang, Filippi and Umrigar 1998](https://cyrus.lassp.cornell.edu/node/427)). We found no source that uses the relation with the projected amplitude to write
+the like-spin part of a gas state, nor one that uses the projected energy wave by wave to find what a gas state lacks.
 
 ## Training
 

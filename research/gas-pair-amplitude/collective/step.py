@@ -18,6 +18,10 @@ SHARE = .35
 
 def load(folder, cell, blocks=16):
     lattice, up, rs = cell.split('_')
+    packed = os.path.join(folder, cell + '.npz')
+    if os.path.exists(packed):                                                  # only what a law needs (law.py pack)
+        d = dict(np.load(packed))
+        return dict(name=cell, names=list(map(str, d.pop('names'))), lattice=lattice, N=2 * int(up), rs=float(rs), **d)
     f = os.path.join(folder, '%s_' + cell)
     lines = open(f % 'fo' + '.txt').read().split('\n')
     head = lines[0].split()                                                     # "# E energy error var/N variance samples n"
