@@ -39,3 +39,30 @@ States in `states/` (energies per site at U = 8, 1/8 holes, our own sampling, ra
 `cbf.State` takes a diagonal hop `t2` that enters H as `-t2`, like the verifier's. `job.sh` trains and measures one state, `ablate.sh` and `drop.py` switch terms off, `rule.py` compares or interpolates two states,
 `stripes.py` changes the stripe period, `tcells.sh` makes the 6x48 cells at U = 12 with a diagonal hop from the 6x16 states `U12`, `T+25` and `T-25` in `states/coupling/`.
 All raw lines are in `states/coupling/measurements.txt`; the packages for the verifier are in `entry/u12/`.
+
+**Which terms carry the gain** (6x16, U = 8, 1/8 holes; every line trained for 120 steps with `--lr 2 --lr_end 0.5`, then measured from random starts, 102,400 samples). "Field" is the dependence of `f0` and `ja` on the four neighbours; "mixing" is `fm`.
+
+| terms switched on | energy per site | share of the gain |
+|---|---:|---:|
+| none (the published onsite form, same training) | -0.751850(82) | 0 |
+| field | -0.753946(74) | 61% |
+| field, mixing by the site's own state only (4 numbers) | -0.754688(63) | 83% |
+| field, mixing | -0.755047(66) | 93% |
+| field, mixing, outer kernel (no `hop`) | -0.755039(61) | 93% |
+| field, mixing, inner hop (no `kap`) | -0.755262(63) | 100% |
+| mixing, inner hop, outer kernel (no field) | -0.754468(66) | 76% |
+| field, inner hop, outer kernel (no mixing) | -0.754253(67) | 70% |
+| all | -0.755274(62) | 100% |
+
+`kap` adds nothing and `hop` 0.0002. The 4-number mixing is close to one number: -0.68 when the other spin alone sits on the site, -0.20 when both do, about 0 otherwise.
+So an electron's spin is turned mostly where it meets a single electron of the other spin. The states are `states/coupling/pass2_*.npz`; the older `lo_*` files come from a shorter training that had not converged and overstate the mixing.
+
+**A rule for U.** Move every table and pair factor along one straight line in U through the states trained at U = 8 and U = 16: `rule.py --mix states/coupling/pass2_none.npz states/coupling/U16.npz w out.npz U 0` with w = (U - 8) / 8. Same cell, no training at the other U:
+
+| U | nearest trained state unchanged | rule | trained there | recovered |
+|---:|---:|---:|---:|---:|
+| 6 (outside) | -0.8410(13), from 8 | -0.86067(31) | -0.861233(49) | 97% |
+| 12 | -0.5835(25), from 8 | -0.632265(71) | -0.632425(77) | 99.7% |
+| 20 (outside) | -0.5150(15), from 16 | -0.52302(41) | -0.524781(79) | 82% |
+
+The same line drawn in 1/U is worse at all three. The terms must move together: scaling one term, or taking a few of them from the state at the other U, recovers less or makes things worse (`states/coupling/swap.txt`, `swap.py`). The orbitals need not change.
