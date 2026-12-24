@@ -9,13 +9,15 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23439787-1682D4)](https://doi.org/10.5281/zenodo.23439787)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![open problems](https://img.shields.io/badge/open%20problems-1483-104281)](#leaderboard)
-[![entries](https://img.shields.io/badge/entries-48-success)](#leaderboard)
+[![open problems](https://img.shields.io/badge/open%20problems-1474-104281)](#leaderboard)
+[![entries](https://img.shields.io/badge/entries-97-success)](#leaderboard)
 [![agents: API · MCP](https://img.shields.io/badge/agents-API%20%C2%B7%20MCP-8A2BE2)](#use-qmbl-open-problems-with-your-agent)
 
 <!-- END BADGES -->
 
 **QMBL: Open Problems is a record book of the state of the art in quantum many-body simulation for problems with no exact ground-state energy.**
+
+It is shown live on [qmbl.org](https://qmbl.org/?open) as **QMB Arena**.
 
 Scientists and AI systems should use the shared results to build on each other's work more efficiently and advance frontier science.
 
@@ -45,20 +47,44 @@ Lowest median gap first; only a system's live, verified entries on open instance
 
 | system | team | AI | median gap | instances | records |
 |---|---|---|---|---|---|
-| Slater-Jastrow-backflow (Claude Code) | patunz | AI | −6.2e-3 | 44 | 44 |
-| GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | n/a | 4 | 4 |
+| Projected pair state with two Lanczos steps | scidis | human + AI | −3.2e-2 | 1 | 1 |
+| GCNN with sign-rule prefactor (QMBL agent) | yiannosste | AI | −9.9e-3 | 2 | 2 |
+| Slater-Jastrow-backflow (Claude Code) | patunz | AI | −6.8e-3 | 45 | 45 |
+| Stripe backflow with spin exchange | scidis | human + AI | −4.9e-3 | 1 | 1 |
+| Four-image Jastrow pair state with generalized Lanczos steps | scidis | human + AI | −2.1e-3 | 1 | 1 |
+| Circular-ResNet+Attention NQS (Hermes Agent) | jquesnelle | AI | −1.9e-3 | 3 | 3 |
+| Stripe BdG Jastrow-backflow SR (Devin) | Alex Kaplan / Devin | AI | −1.8e-3 | 1 | 1 |
+| B1-projected backflow with spin exchange | scidis | human + AI | −1.4e-3 | 2 | 2 |
+| Stripe SJB + Lanczos step (Devin) | Alex Kaplan / Devin | AI | −1.4e-3 | 1 | 1 |
+| Signed Dirac spin liquid with two Lanczos steps | scidis | human + AI | −1.1e-3 | 1 | 1 |
+| Three-position spin-corrected stripe | scidis | human + AI | −1.0e-3 | 1 | 1 |
+| Stripe SJB minSR (Devin) | Alex Kaplan / Devin | AI | −1.0e-3 | 1 | 1 |
+| Slater-Jastrow-DH with compiled 2-step Lanczos | scidis | human + AI | −5.9e-4 | 1 | 1 |
+| Stripe Slater-Jastrow-backflow, full-parameter SR (Devin) | Alex Kaplan | AI | −5.0e-4 | 1 | 1 |
+| Shell-dressed two-step Lanczos doublet | scidis | human + AI | −5.0e-4 | 1 | 1 |
+| NeuralHubbard Pfaffian backflow, C4v B1 projected (Devin) | Alex Kaplan / Devin | AI | −4.5e-4 | 1 | 1 |
+| NeuralHubbard Pfaffian backflow, C4v B2 projected (Devin) | Alex Kaplan / Devin | AI | −4.3e-4 | 1 | 1 |
+| Two-site DMRG (TeNPy) | Marvin He | AI | −3.7e-4 | 7 | 5 |
+| LatticeViT with Marshall sign and J2 continuation | scidis | human + AI | −3.1e-4 | 1 | 0 |
+| DMRG matrix product state (QMBL agent) | yiannosste | AI | −1.9e-4 | 11 | 6 |
+| LatticeViT with Marshall sign | scidis | human + AI | −8.3e-5 | 1 | 1 |
+| GCNN with sign-rule prefactor (QMBL agent driven by Mistral Small 3.1) | yiannosste | AI | +3.2e-4 | 1 | 0 |
+| Singlet AGP with two Lanczos steps | scidis | human + AI | +4.3e-4 | 1 | 0 |
+| GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | +7.2e-4 | 4 | 3 |
+| GCNN with 120-degree phase prefactor (QMBL agent) | yiannosste | AI | +3.0e-3 | 1 | 0 |
+| D4-equivariant Marshall-sign CNN | scidis | human + AI | +6.1e-3 | 2 | 1 |
+| Particle-hole image of Slater-Jastrow-DH with compiled 2-step Lanczos | scidis | human + AI | n/a | 1 | 1 |
 
-### All 1483 open problems (click to unravel)
+### All 1474 open problems (click to unravel)
 
-The verifier can measure 789 of them today.
+The verifier can measure 781 of them today.
 
 <details>
-<summary><b>Heisenberg</b>: 46 instances, energies as <code>E/N (S.S)</code></summary>
+<summary><b>Heisenberg</b>: 45 instances, energies as <code>E/N (S.S)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| chain, 24 sites | best variational | **-0.4444(3)** | VMC (BCCC) [Brodie et al. (2026)](https://doi.org/10.1063/5.0351856) |  |
-| honeycomb 7x7 (98 sites) | best variational | **-0.5421(4)** | VMC (LCN) [Fu et al. (2022)](https://doi.org/10.48550/arxiv.2206.07370) |  |
+| honeycomb 7x7 (98 sites) | best variational | **-0.545967(4)** | VMC (GCNN) yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | kagome 10x10 (300 sites) | best variational | **-0.435947(3)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 |  | best extrapolated | -0.4384(3) | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
 | kagome 12x12 (432 sites) | best variational | **-0.435813(2)** | VMC (ViT) [Raikos et al. (2026)](https://doi.org/10.48550/arxiv.2611.18840) |  |
@@ -102,7 +128,7 @@ The verifier can measure 789 of them today.
 | triangular 10x10, open | best variational | **-0.5147668** | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/triangular_100_O/dmrg.sh) |
 | triangular, 108 sites | best variational | **-0.55315(3)** | VMC (GCNN) [Roth et al. (2022)](https://doi.org/10.48550/arxiv.2211.07749) | *uses [NetKet](https://www.netket.org/)* |
 | triangular 12x12, open | best variational | **-0.5150648** | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/programs/dmrg_itensor_cpp/dmrg_triangular_heisenberg_12x12.cc) |
-| triangular 12x12 | best variational | **-0.5493(1)** | VMC (2D RNN) [Moss et al. (2025)](https://doi.org/10.48550/arxiv.2505.20406) | [mschuylermoss/HeisenbergRNN](https://github.com/mschuylermoss/HeisenbergRNN) |
+| triangular 12x12 | best variational | **-0.55148(1)** | VMC (ResNet) jquesnelle… | [NousResearch/qmbl-nqs-submissions](https://github.com/NousResearch/qmbl-nqs-submissions) |
 | triangular 14x14, open | best variational | **-0.5138(1)** | VMC (2D RNN) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/triangular_196_O/vmc_2DgatedtensorizedRNN.sh) |
 | triangular 16x16, open | best variational | **-0.51668(9)** | VMC (2D RNN) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/triangular_256_O/vmc_2DgatedtensorizedRNN.sh) |
 | triangular, 300 sites | best variational | **-0.5516909** &#9675; | VMC (ViT) [Baldelli & Vicentini (2026)](https://doi.org/10.48550/arxiv.2612.08449) |  |
@@ -133,9 +159,9 @@ The verifier can measure 789 of them today.
 | honeycomb 7x7 (98 sites), J2 = 0.2 | best variational | **-0.4538(4)** | VMC (LCN) [Fu et al. (2022)](https://doi.org/10.48550/arxiv.2206.07370) |  |
 | rectangular 8x16, periodic/open, J2 = 0.5 | best variational | **-0.4955358** &#9675; | DMRG [Shrivastava & Basu (2026)](https://doi.org/10.48550/arxiv.2611.19801) |  |
 |  | best extrapolated | -0.495594(8) | DMRG [Shrivastava & Basu (2026)](https://doi.org/10.48550/arxiv.2611.19801) |  |
-| square 8x8, open, J2 = 0.2 | best variational | **-0.55922(1)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 8x8, open, J2 = 0.5 | best variational | **-0.4833** &#9675; | VMC (PEPS) [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
-| square 8x8, open, J2 = 0.8 | best variational | **-0.50065(3)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 8x8, open, J2 = 0.2 | best variational | **-0.5593549** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 8x8, open, J2 = 0.5 | best variational | **-0.4837461** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
+| square 8x8, open, J2 = 0.8 | best variational | **-0.5048167** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 8x8, J2 = 0.1 | best variational | **-0.633093** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.2 | best variational | **-0.594508** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.3 | best variational | **-0.558295** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
@@ -159,13 +185,13 @@ The verifier can measure 789 of them today.
 | square 8x8, J2 = 0.8 | best variational | **-0.57731** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 0.9 | best variational | **-0.637518** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 | square 8x8, J2 = 1 | best variational | **-0.700508** &#9675; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
-| square 10x10, open, J2 = 0.2 | best variational | **-0.56508(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 10x10, open, J2 = 0.2 | best variational | **-0.5651905** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 10x10, open, J2 = 0.3 | best variational | **-0.53612(1)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.4 | best variational | **-0.50932(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 10x10, open, J2 = 0.5 | best variational | **-0.4861** &#9675; | VMC (PEPS) [Peng & Chan (2025)](https://doi.org/10.1103/r7c3-zq4b) |  |
-| square 10x10, open, J2 = 0.6 | best variational | **-0.4663902** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 10x10, open, J2 = 0.7 | best variational | **-0.4735927** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 10x10, open, J2 = 0.8 | best variational | **-0.5156825** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 10x10, open, J2 = 0.6 | best variational | **-0.4675241** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 10x10, open, J2 = 0.7 | best variational | **-0.4746284** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 10x10, open, J2 = 0.8 | best variational | **-0.5171462** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
 | square 10x10, J2 = 0.1 | best variational | **-0.631365** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
 |  | best projected | -0.608385 &#9675; | cCCSD [Papastathopoulos-Katsaros et al. (2022)](https://doi.org/10.1021/acs.jctc.2c00338) |  |
 | square 10x10, J2 = 0.2 | best variational | **-0.592982** &dagger; | VMC (ViT) [Golubev et al. (2026)](https://doi.org/10.48550/arxiv.2606.04558) | *uses [NetKet](https://www.netket.org/)* |
@@ -204,11 +230,11 @@ The verifier can measure 789 of them today.
 | square 12x12, open, J2 = 0.3 | best variational | **-0.53884(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, open, J2 = 0.4 | best variational | **-0.51109(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, open, J2 = 0.5 | best variational | **-0.48672(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 12x12, open, J2 = 0.6 | best variational | **-0.4647115** &#9675; | DMRG [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
-| square 12x12, open, J2 = 0.7 | best variational | **-0.47848(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
+| square 12x12, open, J2 = 0.6 | best variational | **-0.4676242** &#9675; | DMRG He (2026) | [Marvin-He/qmbl-mps](https://github.com/Marvin-He/qmbl-mps) |
+| square 12x12, open, J2 = 0.7 | best variational | **-0.4792437** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 12x12, open, J2 = 0.8 | best variational | **-0.52364(2)** | VMC (ANTN) [Chen et al. (2023)](https://doi.org/10.52202/075280-0022) |  |
 | square 12x12, J2 = 0.44 | best variational | **-0.51225** &#9675; | VMC (CNN) [Li et al. (2022)](https://doi.org/10.1109/tpds.2022.3145163) |  |
-| square 12x12, J2 = 0.45 | best variational | **-0.50895(3)** | VMC (GCNN) patunz… | [patunz/qmbl-j1j2-square](https://github.com/patunz/qmbl-j1j2-square) |
+| square 12x12, J2 = 0.45 | best variational | **-0.50932(1)** | VMC (ResNet) jquesnelle… | [NousResearch/qmbl-nqs-submissions](https://github.com/NousResearch/qmbl-nqs-submissions) |
 |  | best extrapolated | -0.5088(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 12x12, J2 = 0.46 | best variational | **-0.50697** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 12x12, J2 = 0.48 | best variational | **-0.50183** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
@@ -234,13 +260,15 @@ The verifier can measure 789 of them today.
 |  | best extrapolated | -0.48696(5) | VMC (Gutzwiller) [Hu et al. (2013)](https://doi.org/10.48550/arxiv.1304.2630) |  |
 | square 14x14, J2 = 0.6 | best variational | **-0.47678** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 16x16, J2 = 0.44 | best variational | **-0.51188** &#9675; | VMC (CNN) [Li et al. (2022)](https://doi.org/10.1109/tpds.2022.3145163) |  |
-| square 16x16, J2 = 0.45 | best extrapolated | -0.5087(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
+| square 16x16, J2 = 0.45 | best variational | **-0.50886(1)** | VMC (ResNet) jquesnelle… | [NousResearch/qmbl-nqs-submissions](https://github.com/NousResearch/qmbl-nqs-submissions) |
+|  | best extrapolated | -0.5087(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 16x16, J2 = 0.46 | best variational | **-0.50662** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 | square 16x16, J2 = 0.48 | best variational | **-0.50147** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 |  | best extrapolated | -0.5008(2) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 16x16, J2 = 0.5 | best variational | **-0.4969140(5)** | VMC (CNN-MPS) [Fan et al. (2026)](https://doi.org/10.48550/arxiv.2603.14425) |  |
 |  | best extrapolated | -0.4966(3) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
-| square 16x16, J2 = 0.52 | best extrapolated | -0.4920(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
+| square 16x16, J2 = 0.52 | best variational | **-0.48582(3)** | D4-equivariant Marshall-sign CNN, verified entry |  |
+|  | best extrapolated | -0.4920(1) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 16x16, J2 = 0.55 | best variational | **-0.48565** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
 |  | best extrapolated | -0.4859(4) | cluster update (TPS) [Wang et al. (2011)](https://doi.org/10.48550/arxiv.1112.3331) |  |
 | square 16x16, J2 = 0.6 | best variational | **-0.47656** &#9675; | VMC (CNN) [Liang et al. (2023)](https://doi.org/10.1088/2632-2153/acc56a) |  |
@@ -284,7 +312,7 @@ The verifier can measure 789 of them today.
 |  | best extrapolated | -0.45001(3) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 10x10, J = 0.8, Jd = 1 | best variational | **-0.449342(4)** | VMC (ConvNeXt) [Nutakki et al. (2025)](https://doi.org/10.1103/ybgv-35jm) | [NeuralQXLab/convnextnnqs](https://github.com/NeuralQXLab/convnextnnqs) |
 |  | best extrapolated | -0.44947 &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
-| square 12x12, J = 0.7, Jd = 1 | best variational | **-0.37627** &#9675; | VMC (Gutzwiller) [Chen & Liu (2026)](https://doi.org/10.1103/hvlq-d179) |  |
+| square 12x12, J = 0.7, Jd = 1 | best variational | **-0.38359(2)** | VMC (GCNN) yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | square 12x12, J = 0.8, Jd = 1 | best variational | **-0.449078** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
 |  | best extrapolated | -0.4493(1) | VMC (Gutzwiller) [Maity et al. (2025)](https://doi.org/10.48550/arxiv.2501.00096) |  |
 | square 14x14, J = 0.8, Jd = 1 | best variational | **-0.448929** &#9675; | VMC (Transformer) [Viteritti et al. (2025)](https://doi.org/10.1103/physrevb.111.134411) |  |
@@ -334,7 +362,7 @@ The verifier can measure 789 of them today.
 | rectangular 4x8, periodic/open, U = 8, n = 0.875 | best variational | **-0.7363906** | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/rectangular-4x8_32_PO_14_8.jl) |
 |  | best extrapolated | -0.736431(9) | DMRG [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/rectangular-4x8_32_PO_14_8.jl) |
 | rectangular 6x16, open, U = 8, n = 0.875 | best variational | **-0.70307** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) |  |
-| rectangular 6x16, U = 8, n = 0.875 | best variational | **-0.75412(3)** | VMC (Propagator backflow) [Liu & Zhang (2026)](https://doi.org/10.48550/arxiv.2612.11302) |  |
+| rectangular 6x16, U = 8, n = 0.875 | best variational | **-0.75781(3)** | VMC (Backflow) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 | rectangular 6x32, U = 8, n = 0.875 | best variational | **-0.7483** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.1) | best variational | **-0.6206** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.6187** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
@@ -343,11 +371,11 @@ The verifier can measure 789 of them today.
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.4) | best variational | **-0.622** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.45) | best variational | **-0.624** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.5) | best variational | **-0.626** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
-| rectangular 6x48, U = 8, n &asymp; 0.8333 | best variational | **-0.82075(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_120_8/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 8, n &asymp; 0.8333 | best variational | **-0.82189(3)** | VMC (SJB) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.82575(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_120_8/FN-stripes/fn_hubbard.sh) |
-| rectangular 6x48, U = 8, n = 0.875 | best variational | **-0.74834(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_8/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 8, n = 0.875 | best variational | **-0.74910(4)** | VMC (SJB) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.75398(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_8/FN-stripes/fn_hubbard.sh) |
-| rectangular 6x48, U = 12, n = 0.875 | best variational | **-0.62556(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 12, n = 0.875 | best variational | **-0.62668(5)** | VMC (BCS backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.63217(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/FN-stripes/fn_hubbard.sh) |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = -0.1) | best variational | **-0.6147** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.6113** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
@@ -361,7 +389,7 @@ The verifier can measure 789 of them today.
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.15) | best variational | **-0.6464** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.2) | best variational | **-0.6562** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.25) | best variational | **-0.6669** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
-| rectangular 6x48, U = 8, n &asymp; 0.9167 | best variational | **-0.67269(3)** | VMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_132_8/VMC-stripes/vmc_hubbard.sh) |
+| rectangular 6x48, U = 8, n &asymp; 0.9167 | best variational | **-0.67303(4)** | VMC (SJB) Kaplan (2026) | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
 |  | best projected | -0.6862(2) | CP-AFQMC (stripe) [Xu et al. (2022)](https://doi.org/10.1103/physrevresearch.4.013239) |  |
 | rectangular 6x64, U = 8, n = 0.875 | best variational | **-0.7482** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 8x10, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.7427** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
@@ -385,16 +413,18 @@ The verifier can measure 789 of them today.
 |  | best extrapolated | -0.65768(8) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 | square 6x6, open, U = 8, n &asymp; 0.9444 | best variational | **-0.5599001** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 |  | best extrapolated | -0.55997(2) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-| square 6x6, U = 4, n &asymp; 0.6667 | best variational | **-1.1834(1)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
+| square 6x6, U = 4, n &asymp; 0.6667 | best variational | **-1.18410(3)** | VMC (SJ) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -1.18525(4) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
-| square 6x6, U = 4, n &asymp; 1.3333 | best projected | 0.14809(4) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
+| square 6x6, U = 4, n &asymp; 1.3333 | best variational | **0.14926(3)** | VMC (SJ) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
+|  | best projected | 0.14809(4) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square, 50 sites, U = 8, n = 0.84 | best variational | **-0.82328(3)** | VAFQMC [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) |  |
 | square 8x8, open, U = 8, n = 0.875 | best variational | **-0.69952** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) |  |
 |  | best extrapolated | -0.704(1) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 | square 8x8, open, U = 8, n &asymp; 0.9688 | best variational | **-0.5322603** &#9675; | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
 |  | best extrapolated | -0.5335(3) | DMRG [Liu et al. (2025)](https://doi.org/10.1103/r4q9-4yvj) | [hczhai/2d-hubbard-dmrg-2024](https://github.com/hczhai/2d-hubbard-dmrg-2024) |
-| square 8x8, U = 4, n = 0.4375 | best projected | -1.07180(2) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
-| square 8x8, U = 4, n = 0.6875 | best variational | **-1.1846** &#9675; | VMC (tensor BF) [Liang (2025)](https://doi.org/10.48550/arXiv.2507.01856) |  |
+| square 8x8, U = 4, n = 0.4375 | best variational | **-1.07148(1)** | VMC (Pfaffian backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-8x8](https://github.com/alkaplan/qmbl-hubbard-8x8) |
+|  | best projected | -1.07180(2) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
+| square 8x8, U = 4, n = 0.6875 | best variational | **-1.18514(2)** | VMC (Pfaffian backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-8x8](https://github.com/alkaplan/qmbl-hubbard-8x8) |
 |  | best projected | -1.1858(2) | CP-AFQMC [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square 8x8, U = 4, n &asymp; 0.7813 | best variational | **-1.13048(8)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 |  | best projected | -1.13253(3) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
@@ -408,9 +438,9 @@ The verifier can measure 789 of them today.
 |  | best projected | -0.7616(1) | CP-AFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
 | square 8x8, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.75058(1)** | VMC (transformer BF) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2604.21978) |  |
 |  | best extrapolated | -0.7540(4) | VMC (transformer BF) [Viteritti et al. (2026)](https://doi.org/10.48550/arxiv.2604.21978) |  |
-| square 10x10, U = 4, n = 0.8 | best variational | **-1.11097(6)** | VAFQMC [Levy et al. (2023)](https://doi.org/10.48550/arxiv.2308.08594) |  |
+| square 10x10, U = 4, n = 0.8 | best variational | **-1.11261(1)** | VMC (Backflow) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -1.11378(3) | CP-AFQMC (UHF) [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
-| square 12x12, U = 4, n &asymp; 0.8056 | best variational | **-1.1061** &#9675; | VMC (tensor BF) [Liang (2025)](https://doi.org/10.48550/arXiv.2507.01856) |  |
+| square 12x12, U = 4, n &asymp; 0.8056 | best variational | **-1.10765(1)** | VMC (Backflow) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -1.10912(3) | CP-AFQMC (UHF) [Shi & Zhang (2013)](https://doi.org/10.1103/physrevb.88.125132) |  |
 | square 12x12, U = 2, n &asymp; 0.8333 | best variational | **-1.29500(3)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
 | square 12x12, U = 4, n &asymp; 0.8333 | best variational | **-1.0751(1)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
@@ -419,7 +449,7 @@ The verifier can measure 789 of them today.
 | square 12x12, U = 15, n &asymp; 0.8333 | best variational | **-0.66690(5)** | VMC (HFPS) [Roth et al. (2025)](https://doi.org/10.48550/arxiv.2511.07566) | *uses [Quantax](https://github.com/ChenAo-Phys/quantax)* |
 | square 12x12, U = -8, n = 0.875 | best variational | **-4.0159** &#9675; | VMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) | *uses [LaQX](https://github.com/bytedance/laqx)* |
 |  | best projected | -4.0161 &#9675; | FN-GFMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) |  |
-| square 12x12, U = 8, n = 0.875 | best variational | **-0.7567** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
+| square 12x12, U = 8, n = 0.875 | best variational | **-0.75747(2)** | VMC (Pair state) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 | square 12x12, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.74425(1)** | VMC (SBP) [Rende et al. (2026)](https://doi.org/10.48550/arxiv.2608.12465) |  |
 | square 16x16, open, U = 8, n = 0.875 | best variational | **-0.728** &#9675; | VMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) | *uses [LaQX](https://github.com/bytedance/laqx)* |
 |  | best projected | -0.7288 &#9675; | FN-GFMC (ACE) [Gu et al. (2026)](https://doi.org/10.1103/2kq2-5g5q) |  |
@@ -469,17 +499,17 @@ The verifier can measure 789 of them today.
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| rectangular 4x8, open, J = 0.4, 4 holes | best variational | **-0.59050(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
+| rectangular 4x8, open, J = 0.4, 4 holes | best variational | **-0.5921439** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | rectangular 6x16, periodic/open, J = 0.35, 8 holes | best variational | **-0.5470833** &#9675; | DMRG [McCulloch et al. (2001)](https://doi.org/10.1080/13642810108208574) |  |
 |  | best extrapolated | -0.5484(5) | DMRG [McCulloch et al. (2001)](https://doi.org/10.1080/13642810108208574) |  |
-| rectangular 6x8, open, J = 0.4, 6 holes | best variational | **-0.60398(2)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
+| rectangular 6x8, open, J = 0.4, 6 holes | best variational | **-0.6062778** &#9675; | DMRG yiannosste… | [Yiannosste/qmbl-agent](https://github.com/Yiannosste/qmbl-agent) |
 | rectangular 8x10, open, J = 0.4, 10 holes | best variational | **-0.61780(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
 | rectangular 8x12, open, J = 0.4, 12 holes | best variational | **-0.62188(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
 | square 8x8, open, J = 0.333333, 1 hole | best variational | **-0.380099** &#9675; | DMRG [Cui et al. (2026)](https://doi.org/10.1103/c75n-7j8f) |  |
 | square 8x8, open, J = 0.4, 8 holes | best variational | **-0.61212(2)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
 | square 8x8, J = 0.2, 14 holes | best variational | **-0.685(1)** | Power-Lanczos [Shih et al. (2001)](https://doi.org/10.1016/s0022-3697(01)00112-3) |  |
 |  | best extrapolated | -0.690(5) | Power-Lanczos [Shih et al. (2001)](https://doi.org/10.1016/s0022-3697(01)00112-3) |  |
-| square 8x8, J = 0.4, 8 holes | best variational | **-0.64266(8)** | VMC (Gutzwiller) [Sorella et al. (2002)](https://doi.org/10.1103/physrevlett.88.117002) |  |
+| square 8x8, J = 0.4, 8 holes | best variational | **-0.66337(6)** | VMC (Pair state) scidis… | [OleSpjeldnas/scidis-discoveries](https://github.com/OleSpjeldnas/scidis-discoveries) |
 |  | best projected | -0.66672(6) | FN-GFMC (Gutzwiller) [Sorella et al. (2002)](https://doi.org/10.1103/physrevlett.88.117002) |  |
 |  | best extrapolated | -0.671(1) | VMC (Gutzwiller) [Sorella et al. (2002)](https://doi.org/10.1103/physrevlett.88.117002) |  |
 | square 12x12, open, J = 0.4, 18 holes | best variational | **-0.63032(1)** | VMC (fPEPS) [Dong et al. (2020)](https://doi.org/10.1038/s41535-020-0226-4) |  |
@@ -493,30 +523,30 @@ The verifier can measure 789 of them today.
 |---|---|---|---|---|
 | chain, 4 sites, &omega; = 4, g = 2, 4 electrons | best variational | **-2.573** &#9675; | DMRG [Lee et al. (2021)](https://doi.org/10.1103/physrevb.103.115123) |  |
 |  | best projected | -2.5732(5) | CP-AFQMC (TP-LLF(2)) [Lee et al. (2021)](https://doi.org/10.1103/physrevb.103.115123) |  |
-| chain, 4 sites, &omega; = 0.5, g = 0.707107, 1 spinless fermion | best variational | **-0.5952** &#9675; | HF [Cui et al. (2024)](https://doi.org/10.1021/acs.jctc.3c01166) |  |
-| chain, 4 sites, &omega; = 0.5, g = 1, 1 spinless fermion | best variational | **-0.708575** &#9675; | ED [Ohgoe & Imada (2014)](https://doi.org/10.1103/physrevb.89.195139) |  |
-| chain, 4 sites, &omega; = 0.5, g = 1.09545, 1 spinless fermion | best variational | **-0.735875** &#9675; | HF [Cui et al. (2024)](https://doi.org/10.1021/acs.jctc.3c01166) |  |
-| chain, 6 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.4119033** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
-| chain, 6 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.500045** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
+| chain, 4 sites, &omega; = 0.5, g = 0.707107, 1 spinless fermion | best variational | **-0.5980397** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 4 sites, &omega; = 0.5, g = 1, 1 spinless fermion | best variational | **-0.7085873** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 4 sites, &omega; = 0.5, g = 1.09545, 1 spinless fermion | best variational | **-0.7607754** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 6 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.4119129** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 6 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.500126** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
 | chain, 12 sites, open, &omega; = 1, g = 1, 4 electrons | best variational | **-0.8985** &#9675; | DMRG [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 12 sites, &omega; = 1, g = 1, 4 electrons | best variational | **-0.8975** &#9675; | ED [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 16 sites, open, &omega; = 1, g = 1, 4 electrons | best variational | **-0.6748125** &#9675; | DMRG [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 16 sites, &omega; = 1, g = 1, 4 electrons | best variational | **-0.675625** &#9675; | ED [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 16 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.1543553** &#9675; | ED H. Fehske (unpublished), quoted in [Bonča et al. (1999)](https://doi.org/10.1103/physrevb.60.1633) |  |
-| chain, 16 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.1874268** &#9675; | ED H. Fehske (unpublished), quoted in [Bonča et al. (1999)](https://doi.org/10.1103/physrevb.60.1633) |  |
+| chain, 16 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.1874268** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
 | chain, 24 sites, open, &omega; = 1, g = 1, 4 electrons | best variational | **-0.4511667** &#9675; | DMRG [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
 | chain, 24 sites, &omega; = 1, g = 1, 4 electrons | best variational | **-0.45125** &#9675; | ED [Chakraborty et al. (2014)](https://doi.org/10.1103/physrevb.89.035146) |  |
-| chain, 30 sites, &omega; = 0.5, g = 0.574456, 1 spinless fermion | best variational | **-0.0743133** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 0.812404, 1 spinless fermion | best variational | **-0.0827713** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 0.994987, 1 spinless fermion | best variational | **-0.0925545** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.14891, 1 spinless fermion | best variational | **-0.1050276** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.28452, 1 spinless fermion | best variational | **-0.1217827** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.40712, 1 spinless fermion | best variational | **-0.1412571** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.51987, 1 spinless fermion | best variational | **-0.1617453** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.62481, 1 spinless fermion | best variational | **-0.1826817** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 30 sites, &omega; = 0.5, g = 1.72337, 1 spinless fermion | best variational | **-0.2038995** &#9675; | VMC (MLP) [Mahajan et al. (2025)](https://doi.org/10.1103/p8qz-p45d) |  |
-| chain, 32 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.0771756** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
-| chain, 32 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.0936978** &#9675; | variational state [Cataudella et al. (2000)](https://doi.org/10.1103/physrevb.62.1496) |  |
+| chain, 30 sites, &omega; = 0.5, g = 0.574456, 1 spinless fermion | best variational | **-0.0743156** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 0.812404, 1 spinless fermion | best variational | **-0.0827778** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 0.994987, 1 spinless fermion | best variational | **-0.0925757** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.14891, 1 spinless fermion | best variational | **-0.1050598** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.28452, 1 spinless fermion | best variational | **-0.1218086** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.40712, 1 spinless fermion | best variational | **-0.1412724** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.51987, 1 spinless fermion | best variational | **-0.1617541** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.62481, 1 spinless fermion | best variational | **-0.1826964** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 30 sites, &omega; = 0.5, g = 1.72337, 1 spinless fermion | best variational | **-0.2039022** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 32 sites, &omega; = 1, g = 1, 1 spinless fermion | best variational | **-0.0771776** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
+| chain, 32 sites, &omega; = 1, g = 1.41421, 1 spinless fermion | best variational | **-0.0937134** &#9675; | ED [jjoshua2 (code)](https://github.com/jjoshua2/open-problems/tree/d81560ff) | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems/tree/d81560ff), [QMBL check](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/holstein-issue-19) |
 | chain, 51 sites, open, &omega; = 1, g = 0.5, 25 spinless fermions | best variational | **-0.7090196** &#9675; | DMRG [Stolpp et al. (2021)](https://doi.org/10.1016/j.cpc.2021.108106) |  |
 | chain, 51 sites, open, &omega; = 1, g = 1.5, 25 spinless fermions | best variational | **-1.3894633** &#9675; | DMRG [Stolpp et al. (2021)](https://doi.org/10.1016/j.cpc.2021.108106) |  |
 | chain, 51 sites, open, &omega; = 1, g = 2, 25 spinless fermions | best variational | **-2.1043548** &#9675; | DMRG [Stolpp et al. (2021)](https://doi.org/10.1016/j.cpc.2021.108106) |  |
@@ -592,12 +622,10 @@ The verifier can measure 789 of them today.
 </details>
 
 <details>
-<summary><b>Transverse-field Ising</b>: 26 instances, energies as <code>E/N (Pauli)</code></summary>
+<summary><b>Transverse-field Ising</b>: 24 instances, energies as <code>E/N (Pauli)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
-| chain, 8 sites, h = 0.5 | best variational | **-1.0636326** &#9675; | QITE [Gómez-Lurbe et al. (2026)](https://doi.org/10.48550/arxiv.2610.20791) |  |
-| chain, 8 sites, h = 2 | best variational | **-2.1266122** &#9675; | Sparse-QITE [Gómez-Lurbe et al. (2026)](https://doi.org/10.48550/arxiv.2610.20791) |  |
 | square 8x8, open, h = 3 | best variational | **-3.1641828** &#9675; | DMRG [Dao (2026)](https://doi.org/10.48550/arxiv.2606.25600) |  |
 | square 8x8, h = 3.05 | best variational | **-3.241642(2)** | VMC (aCNN) [Wang et al. (2023)](https://doi.org/10.48550/arxiv.2308.09664) |  |
 | square 10x10, open, h = 3 | best variational | **-3.16977** &#9675; | DMRG [Dao (2026)](https://doi.org/10.48550/arxiv.2606.25600) |  |
@@ -1188,7 +1216,7 @@ The verifier can measure 789 of them today.
 | square cell, N = 21, rs = 75, polarized | best variational | **-0.013457(1)** | VMC (SJ) [Tanatar & Ceperley (1989)](https://doi.org/10.1103/physrevb.39.5005) |  |
 | square cell, N = 26, rs = 0.1, unpolarized | best projected | 45.81(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 0.5, unpolarized | best projected | 0.7326(8) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
-| square cell, N = 26, rs = 1, unpolarized | best variational | **-0.1921(3)** | VMC (SJB) [Kwon et al. (1996)](https://doi.org/10.1103/physrevb.53.7376) |  |
+| square cell, N = 26, rs = 1, unpolarized | best variational | **-0.19607(1)** | VMC (SJB) patunz… | [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d) |
 |  | best projected | -0.1961(1) | FN-DMC (SJB) [Motta et al. (2015)](https://doi.org/10.1063/1.4934666) |  |
 | square cell, N = 26, rs = 10, unpolarized | best variational | **-0.085336(1)** | VMC (SJB) patunz… | [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d) |
 | square cell, N = 26, rs = 20, unpolarized | best variational | **-0.0462343(7)** | VMC (SJB) patunz… | [patunz/qmbl-heg2d](https://github.com/patunz/qmbl-heg2d) |
@@ -1270,7 +1298,7 @@ The verifier can measure 789 of them today.
 </details>
 
 <details>
-<summary><b>Hydrogen chain</b>: 210 instances, energies as <code>E/N (Ha)</code></summary>
+<summary><b>Hydrogen chain</b>: 204 instances, energies as <code>E/N (Ha)</code></summary>
 
 | instance | value | energy | method | code |
 |---|---|---|---|---|
@@ -1278,13 +1306,10 @@ The verifier can measure 789 of them today.
 | H2 chain, open, R = 1.40218, basis-free | best variational | **-0.587240(6)** | VMC (PauliNet) [Hermann et al. (2020)](https://doi.org/10.1038/s41557-020-0544-y) |  |
 | H2 chain, open, R = 10, basis-free | best variational | **-0.5000023(9)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H2 chain, open, R = 15, basis-free | best variational | **-0.50000021(5)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H4 chain, open, R = 1.51178, STO-3G | best variational | **-0.5418875** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H4 chain, open, R = 10, basis-free | best variational | **-0.4999977(6)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H4 chain, open, R = 15, basis-free | best variational | **-0.4999991(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H6 chain, open, R = 1.51178, STO-3G | best variational | **-0.5340233** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H6 chain, open, R = 10, basis-free | best variational | **-0.499991(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H6 chain, open, R = 15, basis-free | best variational | **-0.499990(1)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H8 chain, open, R = 1.51178, STO-3G | best variational | **-0.530315** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H8 chain, open, R = 10, basis-free | best variational | **-0.499985(3)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H8 chain, open, R = 15, basis-free | best variational | **-0.499993(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H10 chain, open, R = 1, aug-cc-pVQZ | best variational | **-0.41566** &#9675; | HF [Motta et al. (2020)](https://doi.org/10.1103/physrevx.10.031058) |  |
@@ -1338,7 +1363,6 @@ The verifier can measure 789 of them today.
 |  | best projected | -0.548748(7) | LR-DMC (LDA determinant) [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 |  | best extrapolated | -0.5493(2) | MRCI+Q [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 |  | best approximate | -0.5491(1) | RCCSD(T) [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
-| H10 chain, open, R = 1.51178, STO-3G | best variational | **-0.528221** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H10 chain, open, R = 1.6, cc-pV5Z | best variational | **-0.5368359** &#9675; | HF [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 |  | best projected | -0.5629322 &#9675; | MRCI+Q [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 | H10 chain, open, R = 1.6, cc-pVDZ | best variational | **-0.55702** &#9675; | DMRG [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
@@ -1446,8 +1470,6 @@ The verifier can measure 789 of them today.
 |  | best approximate | -0.5143(1) | UCCSD(T) [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
 | H10 chain, open, R = 10, basis-free | best variational | **-0.499980(2)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
 | H10 chain, open, R = 15, basis-free | best variational | **-0.499989(1)** | VMC (FermiNet) [Pfau et al. (2020)](https://doi.org/10.1103/physrevresearch.2.033429) |  |
-| H12 chain, open, R = 1.51178, STO-3G | best variational | **-0.5268575** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
-| H14 chain, open, R = 1.51178, STO-3G | best variational | **-0.525915** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H16 chain, open, R = 1.51178, STO-3G | best variational | **-0.5252269** &#9675; | VQE [Li et al. (2023)](https://doi.org/10.1021/acs.jctc.3c00319) | [tencent-quantum-lab/TenCirChem](https://github.com/tencent-quantum-lab/TenCirChem) |
 | H20 chain, open, R = 3.6, STO-6G | best projected | -0.481978(1) | FCIQMC [Guther et al. (2020)](https://doi.org/10.1063/5.0005754) | [ghb24/NECI_STABLE](https://github.com/ghb24/NECI_STABLE) |
 | H22 chain, open, R = 1, STO-6G | best projected | -0.357541(9) | ph-AFQMC [Motta et al. (2017)](https://doi.org/10.1103/physrevx.7.031059) |  |
@@ -2508,10 +2530,56 @@ The verifier can measure 789 of them today.
 
 | instance | system | team | AI | energy, re-measured | gap | compute | links |
 |---|---|---|---|---|---|---|---|
+| Heisenberg honeycomb 7x7 (98 sites) | LatticeViT with Marshall sign | scidis | human + AI | -0.5460126(9) E/N (S.S) | −8.3e-5, new record | 1 CUDA GPU on Google Colab, 0.5 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/0b708bb185b41d2ce6ef97c34c95385a57c0c2a5), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-pilot-2026-12-18/state_last.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/59) |
+| Heisenberg honeycomb 7x7 (98 sites) | GCNN with sign-rule prefactor (QMBL agent) | yiannosste | AI | -0.545967(4) E/N (S.S) | −3.3e-4, new record | 1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared by up to four runs, 2.7 GPU-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://github.com/Yiannosste/qmbl-agent/raw/f25de08d17a9d770e150d8626f558724a208b896/checkpoints/Heisenberg__honeycomb-7x7_98_P.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/13) |
+| Heisenberg honeycomb 7x7 (98 sites) | GCNN with sign-rule prefactor (QMBL agent driven by Mistral Small 3.1) | yiannosste | AI | -0.545790(8) E/N (S.S) | +3.2e-4 | 1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared with other runs, 2.1 GPU-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/944cd87c6af899f4941252df7a5d299613e4b821), [checkpoint](https://github.com/Yiannosste/qmbl-agent/raw/944cd87c6af899f4941252df7a5d299613e4b821/checkpoints/Heisenberg__honeycomb-7x7_98_P__mistral-hc7.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/23) |
+| Heisenberg pyrochlore 2x2x3 (48 sites) | Four-image Jastrow pair state with generalized Lanczos steps | scidis | human + AI | -0.50386(2) E/N (S.S) | −2.1e-3, new record | 1 NVIDIA A100 on Google Colab, 0.6 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/d26c848eb4cb4602d82f84e533480582a2601ae1), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave7-2026-12-21/four.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/143) |
+| Heisenberg triangular 12x12 | Circular-ResNet+Attention NQS (Hermes Agent) | jquesnelle | AI | -0.55148(1) E/N (S.S) | −3.1e-3, new record | 1x NVIDIA B200, 1.5 GPU-hours | [code](https://github.com/NousResearch/qmbl-nqs-submissions/tree/4b1faf085a63cbaea383fd604884a9c2d76b57be), [checkpoint](https://github.com/NousResearch/qmbl-nqs-submissions/releases/download/v1.0/triangular_144_P_nqs.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/25) |
+| Heisenberg triangular 12x12 | GCNN with 120-degree phase prefactor (QMBL agent) | yiannosste | AI | -0.54980(2) E/N (S.S) | +3.0e-3 | 1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared by up to four runs, 5.5 GPU-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://github.com/Yiannosste/qmbl-agent/raw/f25de08d17a9d770e150d8626f558724a208b896/checkpoints/Heisenberg__triangular_144_P.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/13) |
+| J1-J2 honeycomb 7x7 (98 sites), J2 = 0.2 | LatticeViT with Marshall sign and J2 continuation | scidis | human + AI | -0.453941(7) E/N (S.S) | −3.1e-4 | 1 CUDA GPU on Google Colab (A100-SXM4-40GB), 0.3 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/48305421124f016c1afcb55b40be3e6f7791019a), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave1-2026-12-18/honeycomb98_j2_02_state_last.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/70) |
+| J1-J2 square 8x8, open, J2 = 0.2 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.5593549 E/N (S.S) | −6.4e-6, new record | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 19 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_64_O_0.2_chi2048.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
+| J1-J2 square 8x8, open, J2 = 0.2 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.5593513 E/N (S.S) | +6.4e-6 | 4 shared CPU cores, 15 GB RAM (cloud container), 0.7 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_64_O_0.2__state_D500.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 8x8, open, J2 = 0.5 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.4837461 E/N (S.S) | −3.6e-4, new record | 4 shared CPU cores, 15 GB RAM (cloud container), 1.1 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_64_O_0.5__state_D500.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 8x8, open, J2 = 0.5 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.4835696 E/N (S.S) | +3.6e-4 | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 5 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_64_O_0.5_chi1024.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
+| J1-J2 square 8x8, open, J2 = 0.8 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.5048167 E/N (S.S) | −1.3e-3, new record | 4 shared CPU cores, 15 GB RAM (cloud container), 1.2 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_64_O_0.8__state_D400.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 8x8, open, J2 = 0.8 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.5041607 E/N (S.S) | +1.3e-3 | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 4 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_64_O_0.8_chi1024.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
 | J1-J2 square 8x8, J2 = 0.48 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.50348(1) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 3 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/2015a7bc9f4214355b83716733445a2ae38bc80d), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/2015a7bc9f4214355b83716733445a2ae38bc80d/checkpoints/square_64_P_0.48.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/3) |
 | J1-J2 square 8x8, J2 = 0.52 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.49437(2) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 1.6 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/2015a7bc9f4214355b83716733445a2ae38bc80d), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/2015a7bc9f4214355b83716733445a2ae38bc80d/checkpoints/square_64_P_0.52.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/4) |
-| J1-J2 square 12x12, J2 = 0.45 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.50895(3) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 2.6 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.45.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/5) |
+| J1-J2 square 10x10, open, J2 = 0.2 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.5651905 E/N (S.S) | −1.9e-4, new record | 4 shared CPU cores, 15 GB RAM (cloud container), 3.2 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_100_O_0.2__state_D600.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 10x10, open, J2 = 0.6 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.4675241 E/N (S.S) | −5.1e-4, new record | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 50 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_100_O_0.6_chi2048.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
+| J1-J2 square 10x10, open, J2 = 0.6 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.4672879 E/N (S.S) | +5.1e-4 | 4 shared CPU cores, 15 GB RAM (cloud container), 1 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_100_O_0.6__state_D450.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 10x10, open, J2 = 0.7 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.4746284 E/N (S.S) | −3.7e-4, new record | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 26 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_100_O_0.7_chi2048.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
+| J1-J2 square 10x10, open, J2 = 0.7 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.4744542 E/N (S.S) | +3.7e-4 | 4 shared CPU cores, 15 GB RAM (cloud container), 2.2 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_100_O_0.7__state_D450.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 10x10, open, J2 = 0.8 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.5171462 E/N (S.S) | −6.5e-4, new record | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 36 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_100_O_0.8_chi2048.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
+| J1-J2 square 10x10, open, J2 = 0.8 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.5168102 E/N (S.S) | +6.5e-4 | 4 shared CPU cores, 15 GB RAM (cloud container), 2.2 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_100_O_0.8__state_D450.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 12x12, open, J2 = 0.6 | Two-site DMRG (TeNPy) | Marvin He | AI | -0.4676242 E/N (S.S) | −1.0e-3, new record | Apple M5 Pro laptop (4 threads, 24 GB memory), 0 GPU-hours, 72 CPU core-hours | [code](https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32), [checkpoint](https://zenodo.org/records/24723156/files/J1J2_square_144_O_0.6_chi2048.h5), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/12) |
+| J1-J2 square 12x12, open, J2 = 0.6 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.4671494 E/N (S.S) | +1.0e-3 | 4 shared CPU cores, 15 GB RAM (cloud container), 1.4 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_144_O_0.6__state_D450.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 12x12, open, J2 = 0.7 | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.4792437 E/N (S.S) | −1.6e-3, new record | 4 shared CPU cores, 15 GB RAM (cloud container), 1.7 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/J1J2__square_144_O_0.7__state_D450.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| J1-J2 square 12x12, J2 = 0.45 | Circular-ResNet+Attention NQS (Hermes Agent) | jquesnelle | AI | -0.50932(1) E/N (S.S) | −7.2e-4, new record | 1x NVIDIA B200, 2.6 GPU-hours | [code](https://github.com/NousResearch/qmbl-nqs-submissions/tree/4b1faf085a63cbaea383fd604884a9c2d76b57be), [checkpoint](https://github.com/NousResearch/qmbl-nqs-submissions/releases/download/v1.0/square_144_P_0.45_nqs.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/25) |
+| J1-J2 square 12x12, J2 = 0.45 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.50895(3) E/N (S.S) | +7.2e-4 | 1x NVIDIA A100-SXM4-80GB, 2.6 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.45.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/5) |
 | J1-J2 square 12x12, J2 = 0.52 | GCNN with Marshall-sign prefactor (Claude Code) | patunz | AI | -0.49120(3) E/N (S.S) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 1.8 GPU-hours | [code](https://github.com/patunz/qmbl-j1j2-square/tree/d6857bdf3625dacf6a652d5665fb841925540856), [checkpoint](https://github.com/patunz/qmbl-j1j2-square/raw/d6857bdf3625dacf6a652d5665fb841925540856/checkpoints/square_144_P_0.52.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/6) |
+| J1-J2 square 16x16, J2 = 0.45 | Circular-ResNet+Attention NQS (Hermes Agent) | jquesnelle | AI | -0.50886(1) E/N (S.S) | first state, new record | 1x NVIDIA B200, 2.8 GPU-hours | [code](https://github.com/NousResearch/qmbl-nqs-submissions/tree/4b1faf085a63cbaea383fd604884a9c2d76b57be), [checkpoint](https://github.com/NousResearch/qmbl-nqs-submissions/releases/download/v1.0/square_256_P_0.45_nqs.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/25) |
+| J1-J2 square 16x16, J2 = 0.45 | D4-equivariant Marshall-sign CNN | scidis | human + AI | -0.50578(2) E/N (S.S) | +6.1e-3 | 1 NVIDIA A100-SXM4-40GB on Google Colab, 0.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/square256_j2_045.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/102) |
+| J1-J2 square 16x16, J2 = 0.52 | D4-equivariant Marshall-sign CNN | scidis | human + AI | -0.48582(3) E/N (S.S) | first state, new record | 1 CUDA GPU on Google Colab (A100-SXM4-40GB), 0.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/48305421124f016c1afcb55b40be3e6f7791019a), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave1-2026-12-18/square256_j2_052_state_last.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/73) |
+| J1-J2 triangular 8x8, J2 = 0.125 | Signed Dirac spin liquid with two Lanczos steps | scidis | human + AI | -0.51251(2) E/N (S.S) | −1.1e-3, new record | 1 CUDA GPU on Google Colab, 0.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/0b708bb185b41d2ce6ef97c34c95385a57c0c2a5), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-pilot-2026-12-18/state_best.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/60) |
+| J1-J2 triangular 10x10, J2 = 0.125 | Shell-dressed two-step Lanczos doublet | scidis | human + AI | -0.51098(2) E/N (S.S) | −5.0e-4, new record | 1 NVIDIA A100 on Google Colab, 0.6 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/d26c848eb4cb4602d82f84e533480582a2601ae1), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave7-2026-12-21/tri100_w7.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/144) |
+| Shastry-Sutherland square 12x12, J = 0.7, Jd = 1 | GCNN with sign-rule prefactor (QMBL agent) | yiannosste | AI | -0.38359(2) E/N (S.S) | −1.9e-2, new record | 1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared by up to four runs, 4.6 GPU-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://github.com/Yiannosste/qmbl-agent/raw/f25de08d17a9d770e150d8626f558724a208b896/checkpoints/ShastrySutherland__square_144_P_J0.7_Jd1.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/13) |
+| Hubbard rectangular 6x16, U = 8, n = 0.875 | Stripe backflow with spin exchange | scidis | human + AI | -0.75781(3) E/site | −4.9e-3, new record | 1 NVIDIA A100-SXM4-40GB on Google Colab, 1.3 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/42f87a1c19738c5e49640db2f111c439adabf276), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave6-2026-12-20/hubbard96_6x16_42_8.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118) |
+| Hubbard rectangular 6x48, U = 8, n &asymp; 0.8333 | Stripe SJB + Lanczos step (Devin) | Alex Kaplan / Devin | AI | -0.82189(3) E/site | −1.4e-3, new record | 1x NVIDIA H100 80GB (verifier measurements, Modal), 1x NVIDIA T4 (SR optimisation and local VMC), 14 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/69c9eb982cae90e006adb96946b7d7d0eea40ed2), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/69c9eb982cae90e006adb96946b7d7d0eea40ed2/u8-nf120/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/28) |
+| Hubbard rectangular 6x48, U = 8, n = 0.875 | Stripe SJB minSR (Devin) | Alex Kaplan / Devin | AI | -0.74910(4) E/site | −1.0e-3, new record | 1x NVIDIA Tesla T4 (optimisation and fp64 VMC); 2x NVIDIA H100 80GB (verifier measurements), 7.5 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/2663f45591b3382b6bfe75ab55b73134f4221d48), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/2663f45591b3382b6bfe75ab55b73134f4221d48/u8-nf126/state/run10_full.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/29) |
+| Hubbard rectangular 6x48, U = 12, n = 0.875 | Stripe BdG Jastrow-backflow SR (Devin) | Alex Kaplan / Devin | AI | -0.62668(5) E/site | −1.8e-3, new record | 1x NVIDIA T4 (SR training, measurements), short NVIDIA H100 80GB tests, 9 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/058aed0c52b4c2f741f09bb846851a95dcb75ded), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/058aed0c52b4c2f741f09bb846851a95dcb75ded/u12-nf126/srb63.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/31) |
+| Hubbard rectangular 6x48, U = 8, n &asymp; 0.9167 | Stripe Slater-Jastrow-backflow, full-parameter SR (Devin) | Alex Kaplan | AI | -0.67303(4) E/site | −5.0e-4, new record | 1x NVIDIA Tesla T4 (optimisation), 1x NVIDIA H100 80GB per verifier score, 3.6 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) |
+| Hubbard square 6x6, U = 4, n &asymp; 0.6667 | Slater-Jastrow-DH with compiled 2-step Lanczos | scidis | human + AI | -1.18410(3) E/site | −5.9e-4, new record | 1 CUDA GPU on Google Colab (A100-SXM4-40GB), 0.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/48305421124f016c1afcb55b40be3e6f7791019a), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave1-2026-12-18/hubbard36_pair_ls2.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/71) |
+| Hubbard square 6x6, U = 4, n &asymp; 1.3333 | Particle-hole image of Slater-Jastrow-DH with compiled 2-step Lanczos | scidis | human + AI | 0.14926(3) E/site | first state, new record | 1 CUDA GPU on Google Colab (A100-SXM4-40GB), 0.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/48305421124f016c1afcb55b40be3e6f7791019a), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave1-2026-12-18/hubbard36_pair_ls2.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/72) |
+| Hubbard square 8x8, U = 4, n = 0.4375 | NeuralHubbard Pfaffian backflow, C4v B2 projected (Devin) | Alex Kaplan / Devin | AI | -1.07148(1) E/site | −4.3e-4, new record | 1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal), 5 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-8x8/tree/d07aeb900225955f741d4534a960e8e26b0b1f59), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-8x8/raw/d07aeb900225955f741d4534a960e8e26b0b1f59/u4-nf28/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/35) |
+| Hubbard square 8x8, U = 4, n = 0.4375 | Singlet AGP with two Lanczos steps | scidis | human + AI | -1.07102(1) E/site | +4.3e-4 | 1 NVIDIA A100-SXM4-40GB on Google Colab, 0.3 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/hubbard64_14_4.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/101) |
+| Hubbard square 8x8, U = 4, n = 0.6875 | NeuralHubbard Pfaffian backflow, C4v B1 projected (Devin) | Alex Kaplan / Devin | AI | -1.18514(2) E/site | −4.5e-4, new record | 1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal), 7 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-8x8/tree/d07aeb900225955f741d4534a960e8e26b0b1f59), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-8x8/raw/d07aeb900225955f741d4534a960e8e26b0b1f59/u4-nf44/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/34) |
+| Hubbard square 10x10, U = 4, n = 0.8 | B1-projected backflow with spin exchange | scidis | human + AI | -1.11261(1) E/site | −1.5e-3, new record | 1 NVIDIA A100-SXM4-40GB on Google Colab, 1.4 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/hubbard100_40_4.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/107) |
+| Hubbard square 12x12, U = 4, n &asymp; 0.8056 | B1-projected backflow with spin exchange | scidis | human + AI | -1.10765(1) E/site | −1.4e-3, new record | 1 NVIDIA A100-SXM4-40GB on Google Colab, 2.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/42f87a1c19738c5e49640db2f111c439adabf276), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave6-2026-12-20/hubbard144_58_4.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/117) |
+| Hubbard square 12x12, U = 8, n = 0.875 | Three-position spin-corrected stripe | scidis | human + AI | -0.75747(2) E/site | −1.0e-3, new record | 1 NVIDIA A100 on Google Colab, 6.6 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/c7f55c13caa347a473e766a4559cc2aecfba3025), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave8-hub144-u8-2026-12-22/u8_63_v2.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/150) |
+| t-J rectangular 4x8, open, J = 0.4, 4 holes | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.5921439 E/site | −2.8e-3, new record | 4 shared CPU cores, 15 GB RAM (cloud container), 1.7 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/tJ__rectangular-4x8_32_O_h4_J0.4__state_D1500.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| t-J rectangular 6x8, open, J = 0.4, 6 holes | DMRG matrix product state (QMBL agent) | yiannosste | AI | -0.6062778 E/site | −3.8e-3, new record | 4 shared CPU cores, 15 GB RAM (cloud container), 1.5 CPU core-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://zenodo.org/records/25199641/files/tJ__rectangular-6x8_48_O_h6_J0.4__state_D600.h5?download=1), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/14) |
+| t-J square 8x8, J = 0.4, 8 holes | Projected pair state with two Lanczos steps | scidis | human + AI | -0.66337(6) E/site | −3.2e-2, new record | 1 CUDA GPU on Google Colab, 0.8 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/0b708bb185b41d2ce6ef97c34c95385a57c0c2a5), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-pilot-2026-12-18/ls2.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/61) |
 | Electron gas, 3D sc cell, N = 14, rs = 0.1, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | 106.929(3) E/N (Ha) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 0.1 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_14_P_7_7_0.1.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 3D sc cell, N = 14, rs = 0.2, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | 25.4110(7) E/N (Ha) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 0.1 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_14_P_7_7_0.2.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 3D sc cell, N = 14, rs = 0.3, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | 10.6981(3) E/N (Ha) | first state, new record | 1x NVIDIA A100-SXM4-80GB, 0.1 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_14_P_7_7_0.3.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
@@ -2544,6 +2612,7 @@ The verifier can measure 789 of them today.
 | Electron gas, 2D square cell, N = 21, rs = 30, polarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.0320171(3) E/N (Ha) | −1.6e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.3 GPU-hours, 58 CPU core-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_21_P_21_0_30.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 2D square cell, N = 21, rs = 40, polarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.0244627(2) E/N (Ha) | −1.2e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.6 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_21_P_21_0_40.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 2D square cell, N = 21, rs = 5, polarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.1463603(9) E/N (Ha) | −9.0e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.2 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_21_P_21_0_5.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
+| Electron gas, 2D square cell, N = 26, rs = 1, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.19607(1) E/N (Ha) | −2.0e-2, new record | 1x NVIDIA A100-SXM4-80GB, 0.2 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/43ae4d95c61bc9d8f6c197266b09b014b8c4dd42), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/43ae4d95c61bc9d8f6c197266b09b014b8c4dd42/params.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/2) |
 | Electron gas, 2D square cell, N = 26, rs = 10, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.085336(1) E/N (Ha) | −1.2e-2, new record | 1x NVIDIA A100-SXM4-80GB, 0.3 GPU-hours, 26 CPU core-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_26_P_13_13_10.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 2D square cell, N = 26, rs = 20, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.0462343(7) E/N (Ha) | −8.1e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.8 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_26_P_13_13_20.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 2D square cell, N = 26, rs = 30, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.0318499(4) E/N (Ha) | −6.2e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.3 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_26_P_13_13_30.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
@@ -2556,6 +2625,8 @@ The verifier can measure 789 of them today.
 | Electron gas, 2D square cell, N = 42, rs = 20, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.0462353(5) E/N (Ha) | −7.4e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.8 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_42_P_21_21_20.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 2D square cell, N = 42, rs = 30, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.0318409(4) E/N (Ha) | −5.2e-3, new record | 1x NVIDIA A100-SXM4-80GB, 0.9 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_42_P_21_21_30.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
 | Electron gas, 2D square cell, N = 42, rs = 5, unpolarized | Slater-Jastrow-backflow (Claude Code) | patunz | AI | -0.149635(4) E/N (Ha) | −1.1e-2, new record | 1x NVIDIA A100-SXM4-80GB, 0.2 GPU-hours | [code](https://github.com/patunz/qmbl-heg2d/tree/7ea9812f993ef36a26f9329a588ad6525f91a86e), [checkpoint](https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_42_P_21_21_5.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7) |
+| J1-J2 square 6x6, J2 = 0.35 | GCNN with sign-rule prefactor (QMBL agent) | yiannosste | AI | -0.545465(6) E/N (S.S) | solved | 1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared by up to four runs, 1.8 GPU-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896), [checkpoint](https://github.com/Yiannosste/qmbl-agent/raw/f25de08d17a9d770e150d8626f558724a208b896/checkpoints/J1J2__square_36_P_0.35.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/13) |
+| J1-J2 square 6x6, J2 = 0.35 | GCNN with sign-rule prefactor (QMBL agent driven by gpt-oss-120b) | yiannosste | AI | -0.54541(1) E/N (S.S) | solved | 1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared with other runs, 0.8 GPU-hours | [code](https://github.com/Yiannosste/qmbl-agent/tree/944cd87c6af899f4941252df7a5d299613e4b821), [checkpoint](https://github.com/Yiannosste/qmbl-agent/raw/944cd87c6af899f4941252df7a5d299613e4b821/checkpoints/J1J2__square_36_P_0.35__oss-j36.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/23) |
 
 <!-- END LEADERBOARD -->
 
@@ -2643,6 +2714,19 @@ record and does not count in its system's score. A solved instance is also the p
 pipeline first: `op_verify.py ed-gate` scores a state on a small lattice against exact
 diagonalisation.
 
+### AI models and harnesses
+
+The Arena on qmbl.org ranks AI agents by `ai_model` and `harness`, so write them as named in
+[`agents.json`](agents.json), listed here. A name that is not there is fine: add it to
+`agents.json` in the same pull request. CI checks entries dated from 2026-12-20 on against it.
+
+<!-- BEGIN AGENTS (generated by scripts/readme.mjs - do not edit) -->
+
+- Models: Claude Opus 5.5, Claude Fable 5.2, GPT-6.3 Astra, Gemini 4 Neon, Grok Bot, gpt-oss-120b, Mistral Small 3.1.
+- Harnesses: Claude Code, Codex CLI, Devin, Hermes Agent, own scripts.
+
+<!-- END AGENTS -->
+
 ## In this repository
 
 | folder | what |
@@ -2650,9 +2734,10 @@ diagonalisation.
 | `targets/` | the target list of QMBL v0.4.0, `v1.json` (`scripts/freeze_targets.mjs` makes such a snapshot from a QMBL release); the live list is `scripts/targets.mjs` |
 | `template/` | `metadata.yaml` and `README.md` to copy for an entry |
 | `schema/` | the fields of `metadata.yaml` |
+| `agents.json` | the AI models and harnesses `ai_model` and `harness` may name, with older spellings; read by CI, this README and qmbl.org |
 | `submissions/` | the entries |
 | `results/` | QMBL's re-measurement of each entry, read by qmbl.org and by this README |
-| `scripts/` | the format check CI runs, the live target list, and `readme.mjs`, which rewrites this README's badges, leaderboard and citation after every change here or in QMBL |
+| `scripts/` | the format check CI runs, the live target list, and `readme.mjs`, which rewrites this README's badges, leaderboard, citation and agent names after every change here or in QMBL |
 | `maintainer/` | how QMBL turns a pull request into a listed entry |
 | `figures/` | the header and footer animations |
 
