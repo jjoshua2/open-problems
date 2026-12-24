@@ -46,3 +46,16 @@ Energies in uHa/e. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8).
 - Nothing packaged, no logpsi-check, no verifier run. Next: finish crowding checks, extra-term round 4 and theory-state energies; if a theory state is clearly lower, use it as is or as a refit start; evaluate rs 1 stage 2.
 
 Update 08:51 EST: extra-term runs (ps, orb, flow) finished round 4, training samples rs 0.5 3221023(170), rs 2 -13903(37); not evaluated independently. Branch commit eebd107d70953ad40f8c2a0bb2db3832db9e8410.
+
+## Checkpoint 2026-12-24 09:40 EST (commit 15f357b7, claim stays open)
+Energies in uHa/e, own sampling with Claude's engine at ranges 74 74 12 12 7 4. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8).
+
+Claude's pair-motion theory states (fork/claude/project-thread-lvyxf2, research/gas-pair-amplitude/states/theory), 4 runs of 2,000 samples each:
+- rs 0.5: 3220632(121), 594 below listed, 4.9 SE. Crowded starts: 0.3 3220797(231), 0.15 3220435(219). Clean.
+- rs 1: 529573(71), 157 below listed, 2.2 SE. Crowded starts: 0.3 529360(157), 0.15 529666(138). Clean.
+- rs 2: -14095(40), 49 below listed, 1.2 SE. Crowded starts: 0.3 -14253(82), 0.15 -14079(84). Clean.
+All three are lower than our dress-3d refits. Stage-2 dress-3d crowding finished and is clean: rs 0.5 3221141(113) uniform, 3221370(148) and 3221137(176) crowded; rs 2 -13806(25), -13877(38), -13892(33).
+
+Packaged with qmbl-heg3d-pair-amplitude (theory/states/sc_54_P_27_27_<rs>/). logpsi-check passes on all three (max difference 4e-13). Verifier score not started because another agent's op_verify score was running.
+Short damped refit of the rs 0.5 theory state started, not finished.
+Next: finish the refit and the 20,000-sample runs, more samples for rs 1 and rs 2, then verifier scores one at a time, rs 0.5 first.
