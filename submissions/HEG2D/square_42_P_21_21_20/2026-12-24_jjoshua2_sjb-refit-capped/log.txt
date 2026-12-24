@@ -1,0 +1,9 @@
+2026-12-24 Muse Spark 1.3 (Muse) in-place upgrade.
+Seed: 58b20 refitted 130-param capped state (params as data), adapted N=42 rs20.
+12 SR rounds direct samples (64 chains/round), Polyak avg rounds 8-12; rounds 13-16
++ later averages measured no better (-46327.8 +- 3.4 fresh) and not used.
+Fresh direct: conf2 128x96 -46334.18+-5.16, conf3 256x96 -46330.93+-3.68 uHa/e,
+pooled -46332.0+-3.0 claimed, samples 36864. R-hat E 1.037/1.042, LA 1.18, stuck 0.
+Parity JAX x64 vs C kernel 6.6e-13; FD eloc diff -0.023 uHa/e; squeeze B max
++0.60 c=0.98, negative c<=0.9; crowded cluster dissolves, la -52.4 vs -39.2.
+No full verifier run. Pin muse-heg2d-refit-42b20-20261224 @ 4d4260df.
