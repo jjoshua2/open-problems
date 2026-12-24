@@ -12,6 +12,8 @@ The attached patch (against 83528b6) uses that cluster for the Hubbard model:
 - `build` and `fermi_sea_reference` use it.
 - New test `nk_hubbard_tilted`: ground states of 10 sites, (3, 1), against plane-wave levels at U = 0 with t2 and against a separate exact diagonalisation at U = 8; bond counts and free-electron energy of the 288 sites.
 
+Checked: the new test and four existing Hubbard and t-J tests pass (`nk_free_fermions_tprime_pa`, `nk_einf_trace`, `nk_conserving_operator_matches`, `nk_tj_operator`). `nk_hubbard_ed` needs more memory than our machine has, so it was not run. On four ordinary cells (4x4 P and PA with t2, V1, V2, 6x48 with t2, 8x8 open) the connected elements of 8 random configurations are identical before and after.
+
 `Hubbard/square_50_P_21_8` is also listed as supported and stops with the same kind of error. It needs a decision: 50 = 7² + 1² = 5² + 5², so RULES.md 2.1 does not fix its shape. The patch leaves it refused.
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code).
