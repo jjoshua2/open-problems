@@ -1,0 +1,94 @@
+"""python train.py START.npz OUT.npz: Newton steps with the measured curvature of the energy (the rule of qmbl-heg2d-pair-motion/train/newton.py).
+For a change log|psi| -> log|psi| + sum c_i O_i the energy is E - 2 F.c + c.D.c; D from how far the O_i change in one short move of the walkers.
+Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
+
+import argparse
+import json
+import os
+import time
+
+from engine import *
+
+
+def load(name):
+    s = dict(np.load(name, allow_pickle=True))
+    return s, json.loads(str(s['instance'])), {k[2:]: np.asarray(v, float) for k, v in s.items() if k.startswith('p_')}
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('start')
+    ap.add_argument('out')
+    ap.add_argument('--iters', type=int, default=60)
+    ap.add_argument('--nw', type=int, default=2048)
+    ap.add_argument('--moves', type=int, default=10, help='moves between two uses of a walker')
+    ap.add_argument('--burn', type=int, default=100)
+    ap.add_argument('--share', type=float, default=0.3)
+    ap.add_argument('--clip', type=float, default=0.3, help='largest rms change of log|psi| per step')
+    ap.add_argument('--memory', type=float, default=0.8)
+    ap.add_argument('--ridge', type=float, default=1e-3)
+    ap.add_argument('--fix', default='', help='numbers that stay as they are, for example H0,V0')
+    ap.add_argument('--seed', type=int, default=0)
+    a = ap.parse_args()
+    s, inst, p = load(a.start)
+    E, rng, T0 = Engine(inst, p), np.random.default_rng(a.seed), time.time()
+    n, rs, N = E.n, E.rs, a.nw
+    x, tau = np.resize(s['x'], (N, s['x'].shape[1])), float(s['tau'])
+    fix = set(a.fix.split(',')) | (set() if 'site' in p else {'a'})
+    free = np.concatenate([np.arange(w.start, w.stop) for k, w in E.where.items() if k not in fix])
+    P = len(free)
+
+    def move(m):
+        global x, tau
+        x, l, ac = E.sample(p, x, tau, m, rng.integers(2**62))
+        tau *= np.exp(1.5 * (ac - 0.6))
+        return ac
+
+    for _ in range(max(1, a.burn // 10)):
+        move(10)
+    print('%d numbers, %d free; burnt in, t %.0f' % (E.size, P, time.time() - T0), flush=True)
+    S, D, F, W = np.zeros((P, P)), np.zeros((P, P)), np.zeros(P), 0.0
+    avg, navg, log = 0.0, 0, []
+    for it in range(a.iters):
+        t1 = time.time()
+        ac = move(a.moves)
+        t2 = time.time()
+        e = E.energy(p, x)[0]
+        t3 = time.time()
+        O = E.run(p, x, 2)[3][:, free]
+        med = np.median(e)
+        w = 10 * np.median(abs(e - med))
+        ok = abs(e - med) < w
+        ec = np.clip(e, med - w, med + w)
+        O0 = O - O.mean(0)
+        g = -(ec - ec.mean()) @ O0 / N
+        y, _, _ = E.sample(p, x, tau, 1, rng.integers(2**62))
+        dO = E.run(p, y, 2)[3][:, free] - O
+        dd = (y - x) ** 2
+        W = a.memory * W + 1
+        S, D, F = a.memory * S + O0.T @ O0 / N, a.memory * D + dO.T @ dO / N / (2 * dd.mean()), a.memory * F + g
+        x = y
+        sc = np.sqrt(np.diag(S) / W) + 1e-12
+        M = D / W / sc / sc[:, None]
+        M[np.diag_indices(P)] += a.ridge * np.median(np.diag(M))
+        q = np.linalg.solve(M, F / W / sc) / sc
+        gain, size = F @ q / W, np.sqrt(q @ S @ q / W)
+        lr = min(a.share * W * (1 - a.memory), a.clip / size)  # the first steps rest on few samples
+        F = F - lr * D @ q
+        v = E.flat(p)
+        v[free] += lr * q
+        p = E.unflat(v, p)
+        if it >= a.iters // 2:
+            navg += 1
+            avg = avg + (v - avg) / navg
+        log.append((e[ok].mean() / n * 1e6, e[ok].std() / np.sqrt(ok.sum()) / n * 1e6))
+        t4 = time.time()
+        print(
+            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} still {gain / n * 1e6:.2f}'
+            f' a {p["a"] / rs**0.5:.3f} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
+            flush=True,
+        )
+        last = E.unflat(avg, p) if navg else p
+        if it % 10 == 9 or it == a.iters - 1:
+            np.savez(a.out + '.tmp.npz', instance=s['instance'], x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
+            os.replace(a.out + '.tmp.npz', a.out)
