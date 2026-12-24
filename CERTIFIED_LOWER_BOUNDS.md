@@ -1289,3 +1289,23 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_162_P_81_81_5 | -111797/1000000 | -9055557/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
 | HEG3D/sc_162_P_81_81_10 | -7121/100000 | -576801/50000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
 | HEG3D/sc_162_P_81_81_20 | -40019/1000000 | -3241539/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+
+## HEG3D-BALLMIX-POLAR — original fully spin-polarized finite transfer
+
+[Proof, actual single-spin finite grids, all screen and selected replay controls](https://github.com/jjoshua2/open-problems/tree/c7106da24055df633192327378553a1b497ca441/research/certified-heg3d-ball-mixture-polarized), archive `c7106da24055df633192327378553a1b497ca441`. Thirteen of 17 existing fully spin-polarized SC/Gamma bounds at N=7,19,27 improved; four misses retained. Uses the same exact finite Ewald compact-smearing decomposition, radial CAR witness at stretch 6/5, mode normalization using actual one-spin sector, and signed Fourier coefficient. Root exact audit matched every finite instance, norm guard, rational total and prior; independently replayed all 13 exact outward floors identically. Original compact solid-ball mixture and finite transfer credited separately from detochenko #350635 source theorem/witness. Maximum gains at rs=1: 0.023665, 0.025591 and 0.026282 Ha/e. No new distinct rows or official accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_1 | 212147/200000 | 1485029/200000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_7_P_7_0_2 | 8309/100000 | 58163/100000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_7_P_7_0_20 | -767/20000 | -5369/20000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_7_P_7_0_50 | -53/3125 | -371/3125 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_1 | 973331/1000000 | 18493289/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_2 | 30513/500000 | 579747/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_10 | -67311/1000000 | -1278909/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_20 | -4853/125000 | -92207/125000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_1 | 244133/250000 | 6591591/250000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_2 | 31517/500000 | 850959/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_10 | -33571/500000 | -906417/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_30 | -13523/500000 | -365121/500000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_50 | -16973/1000000 | -458271/1000000 | HEG3D-BALLMIX-POLAR | ready; original finite compact-smearing improvement |
