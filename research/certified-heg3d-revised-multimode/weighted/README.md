@@ -1,0 +1,17 @@
+# Weighted mode price: valid inequality, controlled negative finite result
+
+This is a bounded independent extension of attributed detochenko #350635 revision 25323ffd66b9aefa717bfda79d675f2e8bcf51a5, which credits our #352629 overlapping-function insight. The source theorem and finite implementation are independently archived in ../source and ../finite. Our proposal is a mathematically valid weighted Cauchy generalization; no claim of global novelty is made.
+
+For each q with beta(q)>0, write A_q=sum_i c_i(q) A_{q,i}; source unit-vector price bound is alpha_q <= sum_i alpha_{q,i}. For positive rational t_i=1/gamma_i, impose sum_i t_i c_i(q)^2 <=1. Weighted Cauchy gives
+||sum_i c_i A_{q,i}† ψ||² <= (sum_i t_i c_i²) sum_i (1/t_i)||A_{q,i}†ψ||² <= sum_i gamma_i alpha_{q,i}.
+At beta=0 set A_q=0, since the density-wave term is positive and both commutator coefficients vanish. The price bound via Parseval may still sum all q, which only enlarges the nonnegative right-hand side. Consequently the finite theorem is unchanged except that C_g and C_h become their mode-weighted sums gamma_i C_{g,i}, gamma_i C_{h,i}. No change occurs to wκ, beta κ², finite Ewald normalization, or the separate per-mode f row norms.
+
+The exact constraint is checked over ALL beta-positive cells of the stored certificate, stronger than checking only the finite reciprocal q points. c_i² equals the exact rational raw integer square divided by the sum of the three integer squares, so every test is Fraction arithmetic with no approximate unit vector or optimization assumption. A numerical SLSQP objective proposes weights; the candidates are rounded down to positive rational values and, if needed, uniformly shrunk by their exact maximum constraint. Actual selected weights are rigorously checked. The selected b then undergoes outward interval finite evaluation with the same proven scalar Pauli filling and omitted reciprocal tail. Independent exact 120 rational Fock-space PSD cases pass the weighted inequality in one- and two-spin sectors (audit_fock_weighted.py).
+
+## Controlled comparison
+
+The initial run.log compared weighted modes with a coarser prior b search; some floors improved, but those gains might be unrelated to weighting. controlled.log repeats the exact unweighted price gamma=(1,1,1) over precisely the same finer b grid (0..2 in increments 1/200, plus the original choice) before screening weighted candidates. This isolates weighting from ordinary b refinement.
+
+In all 11 representative completed cases, the weighted price produces **zero additional gain at 1e-6 Hartree/electron certified floor precision** over the fine-grid unweighted control. The two polarized N7 cases choose feasible nonunit weights but the net effect is less than one microhartree/electron at this precision. Thus no new weighted-bound registry claim is warranted. Several genuine unweighted finer-b improvements may strengthen the attributed finite witness, and are separately labelled in the finite registry. We stop the weighted search rather than sweep all systems. This does not disprove usefulness of the weighted inequality on differently optimized future witnesses.
+
+Reproduce with python run.py (NumPy/SciPy, 2 CPU BLAS threads), and python audit_fock_weighted.py (exact rational independent operator controls). unweighted.json pins strongest preceding finite witness results per tested row; prior.json and metadata.json pin the previous registry and actual official QMBL identities. No GPU/WSL usage or public write.
