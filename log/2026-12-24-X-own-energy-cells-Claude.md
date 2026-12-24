@@ -23,7 +23,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/3 (fork, draft)
 
 **Result:** the forecasts held in every cell, within 2.5 errors (the claim's test). The factor gives 0.4 to 0.6 of what the plain state misses, at 2 to 4 times the cost of a state, and most of it is fast motion at fixed zeros.
 
-**Why it stops here:** the pair-motion state (X-pair-motion-second-order) is 27 to 42 lower in the same cells and far cheaper for the official sampler, because it needs no local energy inside the state. On top of that state the factor would still add about 8 at 26 electrons, rs 10, before the new training rule (X-wrong-total-spins).
+**Why it stops here:** the pair-motion state (X-pair-motion-second-order) is 27 to 42 lower in the same cells and far cheaper for the official sampler, because it needs no local energy inside the state. On top of that state the factor would still add about 8 at 26 electrons, rs 10, before the new training rule (X-soft-spin-waves).
 
 **Traps:** a capped term that saturates is a hidden step the sampled energy never sees; a fixed-node projection with a badly behaved guide gave an answer 53 too high with a small error bar. Details in METHOD.md.
 

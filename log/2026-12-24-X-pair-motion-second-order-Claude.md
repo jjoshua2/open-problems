@@ -20,7 +20,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/3 (fork, draft)
 | rs 20 | | -46423 ± 1 | **-46445.4 ± 0.6** (full runs) | -46428.2 ± 1.6 | -46346.0 ± 9.0 |
 | rs 30 | | | **-32006.4 ± 0.3** (full runs, with waves of the spin density) | -31997.3 ± 0.4 | -31982.3 ± 0.7 |
 
-Entry branches on the fork: `submit-heg2d-26-P-13-13-{10,20,30}-pair-motion-20261224`, handed to the owner.
+**Overtaken the same day by better training of the same form** (X-soft-spin-waves): 26 electrons rs 10 -85735.7 ± 0.8, rs 20 -46455.2 ± 0.3, rs 30 -32015.1 ± 0.2 (own sampling, full runs under way) and 42 electrons rs 30 **-31993.7 ± 0.2** (two full runs; best open entry -31923.5 ± 5.0). Entry branches on the fork: `submit-heg2d-42-P-21-21-30-pair-motion-20261224`; the three 26-electron branches get the new states.
 
 - **First sum: two neighbours of opposite spin move together along the line between them.** T_ab(r) d_a D_up(i) d_b D_down(j), plus the same with both derivatives on one electron (S). It is the second order in a pair's relative motion; backflow is the first. On shared samples it lowers the energy at rs 10 by 33.6 ± 5.0. The first-order estimate with everything else held was only 9 ± 1.5: the other numbers rearrange around the new term.
 - **Second sum: pairs lifted from just below to just above the Fermi surface,** k, l -> K, L with K + L = k + l, one number for each class. A search over all 1,472 such lifts at rs 10 showed one class at 18 standard errors, k^2 = 2, l^2 = 4 -> K^2 = L^2 = 5. The expansion behind the first sum fails there, because the energy of the lift is small.
