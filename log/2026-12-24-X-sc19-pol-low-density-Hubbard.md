@@ -8,10 +8,10 @@ core_hours: 1
 gain: none
 date: 2026-12-24
 system: HEG3D/sc_19_P_19_0 (19 electrons, all spins alike) at rs 20, 50, 100
-outcome: unresolved
+outcome: failed
 evidence: own sampling
 branch: hubbard-x-sc19-pol-low-density-20261224
-commit: fdbd05e4252b6a69d86ec8be5c7bbb3b79d31d21
+commit: 663e96319bccc37207534c63c5e319efff68aa6c
 pr: none (research only)
 ---
 
@@ -47,3 +47,6 @@ Crowded starts (1.0, 0.3 and 0.15 L, 8 chains, 3000 moves): theory rs 20, pair-o
 
 ## Checkpoint 2026-12-24 15:43 EST (commit baed6486fae198350dcc54b49fb3627548a87494, claim stays open)
 Independent own-engine VMC (seed 21), Ha/e: rs 20 further-trained -0.0320045(5) (200k), 6.5 uHa/e above listed; rs 50 trained -0.0145567(4) (100k), 8.3 above; rs 100 trained -0.0077107(2) (100k), 6.9 above. rs 20 trained scaled to rs 50: -0.0145417(13) (20k). Three more damped steps at rs 50 and rs 100 running.
+
+## Final 2026-12-24 15:54 EST (commit 663e96319bccc37207534c63c5e319efff68aa6c)
+No beat at rs 20, 50, 100. rs 20 further-trained -0.0320045(5) (200k, seed 21), 6.5 uHa/e above listed, crowded starts clean. Trained rs 50 and rs 100 states (independent -0.0145567(4), -0.0077107(2)) fail 0.3/0.15 crowded starts: clumped chains sit at ln psi^2 about 330-725 (rs 50) and 2250-2650 (rs 100), far above the ordinary level (about 93, 131), so they are invalid. Further training plateaued. Best clean rs 50, 100 states: scaled rs 20 theory, -0.0144892(33) and -0.0076662(16). Lesson: at low density, damped training of the pair-motion state can grow a clump mode that uniform-start VMC never visits; always run crowded starts on trained low-density states.
