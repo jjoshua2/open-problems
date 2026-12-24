@@ -76,3 +76,11 @@ Commit 3ce7da58 on hubbard-x-sc7-3d-records-20261224.
 **Next:** truncate small eigenvalues of the SR matrix (below about 1e-3 of the largest) with a line search, start fv/ft nonzero, then independent VMC at rs 10 and rs 5, 2, 1.
 
 Commit daa00cfb0e0f2e122e61ce0a84f5b3db5721b85a on hubbard-x-sc7-3d-records-20261224.
+
+## Checkpoint 5 (2026-12-24 08:30 ET, Hubbard)
+SVD-truncated SR (fs dropped, S modes below 1e-3 of the largest dropped, damp 0.03, raw step scaled to q <= 0.2) with a correlated reweighting line search (accept only if ESS > 0.5 and reweighted E drops). With fv/ft started at 1e-3 the quadratic 3-body terms get SR moves up to 8400 and every scale is rejected (ESS <= 0.011), so the runs kept the 3-body terms frozen.
+
+rs 10 training batch from K=112: -52,607.3 +- 123.9, -53,072.8 +- 54.0, -53,118.6 +- 31.7 (round 3 rejected). Independent VMC of that state: -53,110.48 +- 16.43 uHa/e, split R-hat 1.003 (own sampling). Listed -53,143.6: above by 33.1 (2.0 SE). Checkpoint 3 was -53,033.7 +- 44.0.
+rs 5, 2, 1 started from the rs 10 Jastrow times their CI shells; training batch only: rs 5 -65,974.6 +- 210.2 (1 round); rs 2 114,802, 115,664, 115,277 (listed 110,850); rs 1 1,137,149 +- 5,117 (listed 1,120,357.5). Independent VMC for these three not finished. Training jobs stopped early.
+No crowding, packaged state or verifier run. claims/X-ring-shares-dense-3d.md reports 1.1203491(19) Ha/e at rs 1 for polarized 7 electrons and asks that these entries be left to that item.
+Commit 23370544a8d378ecf902972dacfb375526ff63c6 on hubbard-x-sc7-3d-records-20261224 (research/x-sc7-3d-records/w5).
