@@ -1,0 +1,38 @@
+{
+  "N": 54,
+  "grid": 26193,
+  "orbits": 722,
+  "radius_shells": 287,
+  "reciprocal_cube_M": 18,
+  "active_q_radius_count": 392,
+  "kinetic_integer_sum_each_spin": 54,
+  "kinetic_Ha_per_e_lower": 1.0634200000697007,
+  "kinetic_Ha_per_e_upper": 1.0634200000697007,
+  "mode_norm_lower": [
+    0.9995860795134005,
+    0.9995918091885866,
+    0.9995883599591382
+  ],
+  "mode_norm_upper": [
+    0.9995860795134005,
+    0.9995918091885866,
+    0.9995883599591382
+  ],
+  "scales": [
+    "10269/10000",
+    "49543/50000",
+    "108191/100000"
+  ],
+  "official_metadata_blobs": {
+    "HEG3D/sc_54_P_27_27_0.5": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "HEG3D/sc_54_P_27_27_1": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "HEG3D/sc_54_P_27_27_2": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "HEG3D/sc_54_P_27_27_3": "e8ac303453f552a938ea640d9ac2e155db4220ff",
+    "HEG3D/sc_54_P_27_27_4": "9b99950b43b7483a1bb3588c46c244b623fb3554",
+    "HEG3D/sc_54_P_27_27_5": "9a72ee90c60c0fe8c90dbdb2fe47eeea31ed2c77",
+    "HEG3D/sc_54_P_27_27_7.5": "c1392421875b0f71e545f852a315c6566b8f4377",
+    "HEG3D/sc_54_P_27_27_10": "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+    "HEG3D/sc_54_P_27_27_15": "d0443565cf817146532d801ca8e8131312f93fa3",
+    "HEG3D/sc_54_P_27_27_20": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4"
+  }
+}
