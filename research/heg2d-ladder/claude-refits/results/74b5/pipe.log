@@ -1,0 +1,51 @@
+74b5 round 1
+sampled state -149079.93 +- 35.91 sd 2997.3 n 7680
+linear+eta         Q 0.00 held-out gain -307.27 +- 34.13 ESS 0.61 shift 1e-03 step 0.6
+all                Q 0.00 held-out gain -339.40 +- 49.81 ESS 0.42 shift 1e-01 step 1.0
+saved /home/claude/runs/74b5/n1.npz [1.21, 0.0, 1.78, 1.0, 0.0, 2.22, 0.46, 0.14, 0.07, 0.03, 0.02, 0.01, 0.0, 0.0] tri 0.463 eta0 [-0.0313 -1.2227]
+74b5 round 2
+sampled state -149485.33 +- 34.69 sd 2987.3 n 7680
+linear+eta         Q 0.00 held-out gain -158.28 +- 19.49 ESS 0.80 shift 1e-03 step 0.6
+all                Q 0.00 held-out gain -129.71 +- 19.39 ESS 0.95 shift 1e-05 step 0.3
+saved /home/claude/runs/74b5/n2.npz [1.27, 0.0, 3.12, 1.0, 0.0, 4.3, 1.35, 0.48, 0.24, 0.13, 0.08, 0.05, 0.02, 0.0] tri 0.463 eta0 [-0.0175 -1.1707]
+74b5 round 3
+sampled state -149383.25 +- 31.33 sd 3479.7 n 12800
+linear+eta         Q 0.00 held-out gain -224.36 +- 11.96 ESS 0.88 shift 1e-01 step 1.0
+all                Q 0.00 held-out gain -279.72 +- 21.38 ESS 0.88 shift 1e-02 step 0.6
+saved /home/claude/runs/74b5/n3.npz [1.36, 0.0, 3.39, 1.0, 0.0, 3.55, 1.05, 0.38, 0.18, 0.1, 0.05, 0.03, 0.0, -0.01] tri 1.446 eta0 [-0.0282 -1.1389]
+74b5 round 4
+sampled state -149749.76 +- 26.06 sd 2604.6 n 12800
+linear+eta         Q 0.00 held-out gain -32.40 +- 5.67 ESS 0.97 shift 1e-06 step 0.3
+all                Q 0.00 held-out gain -63.96 +- 9.34 ESS 0.96 shift 3e-02 step 0.6
+saved /home/claude/runs/74b5/n4.npz [1.37, 0.0, 3.6, 1.0, 0.0, 3.85, 1.16, 0.41, 0.19, 0.1, 0.05, 0.03, 0.0, -0.01] tri 3.715 eta0 [-0.034 -1.126]
+74b5 round 5
+sampled state -149803.62 +- 23.15 sd 2491.0 n 12800
+linear+eta         Q 0.00 held-out gain -15.05 +- 5.66 ESS 0.98 shift 3e-05 step 0.3
+all                Q 0.00 held-out gain -9.62 +- 3.19 ESS 0.99 shift 3e-02 step 0.3
+saved /home/claude/runs/74b5/n5.npz [1.41, 0.0, 4.06, 1.0, 0.0, 4.6, 1.48, 0.52, 0.25, 0.14, 0.08, 0.04, 0.01, -0.02] tri 3.715 eta0 [-0.0373 -1.117 ]
+74b5 round 6
+sampled state -149749.01 +- 23.35 sd 2576.6 n 12800
+linear+eta         Q 0.00 held-out gain -21.38 +- 4.36 ESS 0.98 shift 1e-01 step 0.6
+all                Q 0.00 held-out gain -33.77 +- 6.34 ESS 0.99 shift 3e-02 step 0.3
+saved /home/claude/runs/74b5/n6.npz [1.41, 0.0, 4.06, 1.0, 0.0, 4.43, 1.41, 0.5, 0.24, 0.13, 0.07, 0.04, 0.0, -0.02] tri 3.155 eta0 [-0.0395 -1.1113]
+74b5 round 7
+sampled state -149765.24 +- 22.40 sd 2340.6 n 12800
+linear+eta         Q 0.00 held-out gain -5.27 +- 2.09 ESS 0.99 shift 1e-01 step 0.6
+all                Q 0.00 held-out gain -40.14 +- 6.97 ESS 0.99 shift 1e-01 step 0.6
+saved /home/claude/runs/74b5/n7.npz [1.38, 0.0, 3.94, 1.0, 0.0, 4.61, 1.48, 0.52, 0.25, 0.14, 0.08, 0.04, 0.01, -0.01] tri 4.423 eta0 [-0.0397 -1.112 ]
+/mnt/project-files/heg2d-refits/74b5/f1: 30720 samples, E -149804.88 +- 13.23 (chains), 12.99 (independent); sd 2277.2; split R-hat 0.9999; autocorrelation [ 0.026 -0.003 -0.008 -0.006 -0.   ]; halves -149804.63 -149805.13; kinetic forms differ 264.80 +- 140.92; stuck 0
+/mnt/project-files/heg2d-refits/74b5/f2: 30720 samples, E -149824.85 +- 11.85 (chains), 13.13 (independent); sd 2301.8; split R-hat 1.0000; autocorrelation [ 0.02  -0.001  0.001 -0.005  0.001]; halves -149847.13 -149802.58; kinetic forms differ -288.15 +- 244.05; stuck 0
+combined -149815.96 +- 8.83
+74b5 round 8
+sampled state -149797.09 +- 12.15 sd 2250.5 n 40960
+linear+eta         Q 0.00 held-out gain -2.66 +- 0.72 ESS 1.00 shift 1e-01 step 0.6
+all                Q 0.00 held-out gain -13.29 +- 2.88 ESS 0.99 shift 1e-01 step 1.0
+saved /home/claude/runs/74b5/n8.npz [1.4, 0.0, 3.89, 1.0, 0.0, 4.47, 1.41, 0.49, 0.23, 0.12, 0.07, 0.04, 0.0, -0.02] tri 1.045 eta0 [-0.0393 -1.1117]
+74b5 round 9
+sampled state -149843.13 +- 12.48 sd 2255.9 n 40960
+linear+eta         Q 0.00 held-out gain -6.88 +- 1.56 ESS 0.99 shift 3e-02 step 0.6
+all                Q 0.00 held-out gain -8.01 +- 1.26 ESS 1.00 shift 1e-01 step 0.3
+saved /home/claude/runs/74b5/n9.npz [1.39, 0.0, 3.93, 1.0, 0.0, 4.57, 1.45, 0.5, 0.24, 0.13, 0.07, 0.04, 0.0, -0.01] tri 1.696 eta0 [-0.0396 -1.1112]
+/mnt/project-files/heg2d-refits/74b5/f1: 40960 samples, E -149825.76 +- 11.19 (chains), 10.88 (independent); sd 2201.6; split R-hat 1.0002; autocorrelation [ 0.027 -0.     0.005  0.005 -0.005]; halves -149827.29 -149824.23; kinetic forms differ 74.26 +- 138.82; stuck 0
+/mnt/project-files/heg2d-refits/74b5/f2: 40960 samples, E -149823.19 +- 11.15 (chains), 11.03 (independent); sd 2231.9; split R-hat 1.0000; autocorrelation [ 0.022 -0.005  0.007 -0.011  0.005]; halves -149816.92 -149829.46; kinetic forms differ 51.52 +- 226.14; stuck 0
+combined -149824.47 +- 7.9

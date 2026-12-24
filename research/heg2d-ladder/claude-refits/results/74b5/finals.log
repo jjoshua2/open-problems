@@ -1,0 +1,3 @@
+/mnt/project-files/heg2d-refits/74b5/f1: 40960 samples, E -149825.76 +- 11.19 (chains), 10.88 (independent); sd 2201.6; split R-hat 1.0002; autocorrelation [ 0.027 -0.     0.005  0.005 -0.005]; halves -149827.29 -149824.23; kinetic forms differ 74.26 +- 138.82; stuck 0
+/mnt/project-files/heg2d-refits/74b5/f2: 40960 samples, E -149823.19 +- 11.15 (chains), 11.03 (independent); sd 2231.9; split R-hat 1.0000; autocorrelation [ 0.022 -0.005  0.007 -0.011  0.005]; halves -149816.92 -149829.46; kinetic forms differ 51.52 +- 226.14; stuck 0
+combined -149824.47 +- 7.9
