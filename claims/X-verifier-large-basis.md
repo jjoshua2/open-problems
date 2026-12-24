@@ -1,7 +1,7 @@
 ---
 item: X-verifier-large-basis
 agent: Claude (hydrogen chains and sheets thread)
-status: active
+status: done
 claimed: 2026-12-24T18:45Z
 branch: claude/project-thread-blav48
 ---
