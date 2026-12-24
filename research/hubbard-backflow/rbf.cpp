@@ -91,7 +91,7 @@ template <class R> struct RChain : Chain<R> {
     for (int z = 0; z < nA; z++) for (int e = 0; e < 6; e++) if (dE[z][e] != 0) axpy(C, (R)dE[z][e], &Q[(size_t)m->tg[A[z] * 6 + e] * C], &Y[(size_t)z * C]);
     auto rowEQ = [&](int c, double x, R* o) { if (cached) axpy(C, (R)x, &EQ[(size_t)c * C], o); else for (int e = 0; e < 6; e++) { double v = x * E[(size_t)c * 6 + e]; if (v != 0) axpy(C, (R)v, &Q[(size_t)m->tg[c * 6 + e] * C], o); } };
     for (int z = 0; z < nC; z++) rowEQ(Cc[z], 1.0, &Y[(size_t)(nA + z) * C]);
-    for (int z = 0; z < nR; z++) { if (cached && mv[z]) { R* y = &Y[(size_t)(nA + nC + z) * C]; memcpy(y, &RQ[(size_t)Rn[z] * C], sizeof(R) * C); const int t = Rn[z] / L, i = Rn[z] - t * L, pr = s[i] >> (1 - t) & 1; for (int w = 0; w < 2; w++) { const int j = w ? b : a, k = this->slot[(size_t)i * L + j]; if (k < 0) continue; double x = rowB[z][k] - this->bel(k, pr, this->st(s[j], t)); if (x != 0) axpy(C, (R)x, &EQ[(size_t)(t * L + j) * C], y); } continue; }
+    for (int z = 0; z < nR; z++) { if (cached && mv[z] && (((Rn[z] % L == a ? na : nb_) == 3) == (s[Rn[z] % L] >> (1 - Rn[z] / L) & 1))) { R* y = &Y[(size_t)(nA + nC + z) * C]; memcpy(y, &RQ[(size_t)Rn[z] * C], sizeof(R) * C); const int t = Rn[z] / L, i = Rn[z] - t * L, pr = s[i] >> (1 - t) & 1; for (int w = 0; w < 2; w++) { const int j = w ? b : a, k = this->slot[(size_t)i * L + j]; if (k < 0) continue; double x = rowB[z][k] - this->bel(k, pr, this->st(s[j], t)); if (x != 0) axpy(C, (R)x, &EQ[(size_t)(t * L + j) * C], y); } continue; }
       int o = Rn[z] / L * L, nd = mv[z] ? KB : 5; for (int d = 0; d < nd; d++) if (rowB[z][d] != 0) rowEQ(o + m->nbB[(size_t)(Rn[z] - o) * KB + d], rowB[z][d], &Y[(size_t)(nA + nC + z) * C]); }
     double Z[RM * RM]; R Zr[RM * RM]; memcpy(Z, S, sizeof(double) * n * n);    // Y <- S^-1 Y by LU (an explicit inverse spoils the cancellations next to a zero of psi0)
     for (int k = 0; k < n; k++) {
@@ -127,6 +127,7 @@ template <class R> struct RChain : Chain<R> {
     const int nn_ = n; B0::accept(); gemm(1, 0, N, C, nn_, (R)-1, X_.data(), N, X.data(), C, (R)1, bTr.data(), C); gemm(0, 0, C, C, nn_, (R)-1, gu.data(), nn_, Y.data(), C, (R)1, Q.data(), C); Gl.swap(Gn); cs = csn; patch();
   }
   double logpsi() const { return B0::logpsi() + log(fabs(c0 + cs)); }
+  int sg0() const { return B0::sg; }
   long nf = 0;
   void sweep(double pswap, double pany) {
     for (int z = 0; z < L; z++) {
