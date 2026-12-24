@@ -19,3 +19,23 @@ burn-in 2720 moves, step 1.058, 47s
 gate kinetic_paths 244s
 gate kinetic_estimators_gate 0s
 gate continuity_gates 31s
+gate compression_gate 228s
+gate state_gates 6s
+{'energy_per_site': -0.014437445625601992, 'sigma_per_site': 2.797372286198141e-07, 'status': 'warn', 'qualified': True, 'margin_per_site': 0.00010184562560199088, 'z_vs_record': 208.65234350282506}
+chains pass None M = 128
+rhat warn None max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0146
+ess pass None ESS bulk 24918, tail 43612, IAT 2.23
+sigma_agreement pass None sigma max/min over (IAT, blocking, chain means) = 1.07
+thermalisation pass None Geweke z +0.70, halves z +0.21, MSER cut 0.0% (z +0.00)
+tails pass None Hill tail index 3.70 (sqrt-n 4.29, 0.1% 3.70)
+acceptance pass None mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+modes warn None high-log|psi| chains 0.070 at +1.30, weight 0.945
+madelung True 1.734723475976807e-18 xi -0.00696830419857492 (kappa 0.0105298) vs hf.mjs formula -0.00696830419857492
+kinetic_paths True 7.041623822645615e-07 reverse-over-reverse Hessian trace vs finite differences of psi on 32 samples: each within rtol 0.001 (largest 7.04e-07); mean 0.20394860 vs 0.20394853, gap 7.31e-08 (lim
+kinetic_estimators pass 0.8207341104328059 mean -1/2 (lap + grad^2) log psi 0.20526363 vs mean 1/2 |grad log psi|^2 0.20936146 (difference -4.10e-03 +- 4.99e-03)
+continuity True 3.1325053662101254e-11 largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+gradient True 2.446587913278448 largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 80.6 bohr, times 80.6 bohr (max 1000)
+compression True 5.717461910210494 B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.72 (electr
+repeat True 9.870841800527402e-16 log|psi| of 1024 samples asked again = the sampler's value (tol 1e-08)
+antisymmetry True 1.7053025658242404e-13 log psi after swapping two electrons of the same spin = log psi + i pi (142 pairs)
+twist True 1.1368683772161603e-13 log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
