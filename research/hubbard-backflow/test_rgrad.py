@@ -1,0 +1,6 @@
+"""derivatives of the full state against finite differences on 6x16: test_rgrad.py state (with coef)"""
+import sys, numpy as np, cbf, rbf, hubbf as H
+st, d = cbf.load(sys.argv[1]); rng = np.random.default_rng(1); cls = cbf.classes(st.geo); R = rbf.Resp(st, .4, bool(d["diag"])); c, c0 = d["coef"], float(d["c0"]); lab, K = R.labels(pos=True); x = d["x"][:6]; O, F, a, l, bad = rbf.grad(R, c, c0, x, cls, lab, K); lp = lambda s, c=c: rbf.Resp(s, .4, bool(d["diag"])).run(c, c0, x.copy(), H.seeds(6, 1), ns=1, thin=0, eloc=False)[2][0]; ok = True; print("parameters", cls["n"], K, "log psi", abs(l - lp(st)).max())
+for k in ("b", "f0", "fm", "hop", "kap", "ja", "O", "J"):
+    i, j = cls["r" + k]; dv = np.zeros(cls["n"]); dv[i:j] = rng.normal(size=j - i); h = 1e-5 / max(1, (j - i) ** .5 / 8); fd = (lp(st.updated(cls, h * dv, ortho=False)) - lp(st.updated(cls, -h * dv, ortho=False))) / 2 / h; o = O @ dv; e = abs(fd - o).max() / abs(o).max(); ok &= e < 1e-3; print(k, f"{e:.1e}", o[:3].round(4), fd[:3].round(4))
+u = rng.normal(size=K) * 1e-6; fd = (lp(st, c + rbf.expand(u, lab)) - lp(st, c - rbf.expand(u, lab))) / 2; print("coef", abs(fd - F @ u / a).max() / abs(fd).max()); print("ALL OK" if ok else "FAILED")
