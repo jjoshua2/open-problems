@@ -28,6 +28,14 @@ added: 2026-12-24, Devin
 4. DMRG's reported final energy can sit below the true expectation value of the state it writes out; measure the final state's expectation explicitly before packaging.
 5. The verifier has a hard ceiling (memory/Tflop) on contractions; very large chi states cannot be verified at all, so there is no point producing them for entry purposes.
 
+**Calibration numbers (2026-12-24, measured this campaign):**
+
+- yiannosste's tJ rectangular-6x8 (48 sites) entry: bond dimension 600, production 656 s on 3 threads, their verification contraction 3,274 s on 1 thread — verification cost dominates production cost once states are converged, by a factor of five here.
+- The verifier's hard limits: 48 GB peak memory, 2,000 Tflop for the <H> contraction. By its own cost model, tJ rows at chi 1500-2000 are still verifiable at 96 sites (400-1,000 Tflop) — the binding production constraint on CPUs is DMRG time, not the verifier.
+- chi-scaling of DMRG wall time is the production price: roughly n x chi^3. Extrapolating the 656 s point: chi 1500 on 80 tJ sites is about 5 hours on 3-6 threads.
+- Competition convergence levels on open J1J2 squares (2026-12-23): Marvin He's TeNPy entries at chi 2048; Q-19's spin-symmetric entries at 800 multiplets = chi 3,468 effective, beating chi 2048 by only 3.75e-4 per site at 10x10 J2 0.7 — open-square DMRG at 100 sites is nearly converged at chi 2000+, and the remaining margins are thin. Unfrustrated or weakly frustrated rows converge even faster. The expensive rows are the frustrated ones (J2 near 0.5) and the doped tJ rows, where neither chi 2000 nor multiplets 800 are close.
+- TeNPy 1.1.1 supports only Abelian symmetries (Sz, parity) — no SU(2) multiplets. Non-Abelian symmetry is the incumbent advantage of the Q-19 block2 line: roughly a factor of 2-4 in effective chi at fixed cost on spin-isotropic models.
+
 **Not tried yet:** spin-symmetric block2 vs TeNPy on the same row, head to head at fixed wall time (the Q-19 threads use block2, E-137/#160-164 use TeNPy).
 
 **Other problems** (our inference, not tested): the same per-class structure decides HEG targeting — a cell whose variational best is already tight against its projected best is a bad use of optimization time no matter how weak the variational method looks.
