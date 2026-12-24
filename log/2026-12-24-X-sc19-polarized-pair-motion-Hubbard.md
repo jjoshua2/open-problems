@@ -41,3 +41,12 @@ Energies in Ha/e, own engine VMC, 200,000 samples unless noted. Listed: rs 1 1.0
 - Choice for verification: rs 1 theory state (trained is not lower and has heavy tails). rs 2 trained is 22.7 uHa/e below pooled theory (about 3.7 SE) but its spread is higher; decide after a second seed.
 - Packaging: `package_configs.py` writes params.npz (pack.py) and configs.npz with reference log psi from the JAX state. The C++ engine differs from JAX by up to 4e-4 (rs 1, 2), 0.07 (rs 5) and 3.8 with sign flips (rs 10) at rare uniform-random points where 1 + P < 0, so engine values are not used as the reference. logpsi-check v1.14.3 on theory rs 1: pass, max deviation 3.5e-12.
 - Verifier v1.14.3 score of theory rs 1, seed 1, started 09:28 EST, still running (8192/65536 samples at 10:01); no score yet.
+
+## Checkpoint 2026-12-24 10:40 EST (commit 32fe3279, claim stays open)
+Energies in Ha/e, own engine VMC, 200,000 samples. Listed: rs 2 0.096303(1), rs 5 -0.06725105(25), rs 10 -0.0528624(2).
+
+- rs 2 trained, second seed 77: 0.0962322(40), spread 0.90 (seed 21: 0.0962379(37), spread 2.63). Pooled trained 0.0962353(27), 67.7 uHa/e below listed (23 SE), and 25.4 uHa/e below pooled theory 0.0962606(48) (4.6 SE). Chosen for rs 2: trained.
+- rs 5 trained, seed 21: -0.0672661(22), 15.0 uHa/e below listed (6.8 SE), spread 4.4. Second seed 77 running.
+- rs 10 trained, seed 21: -0.0528591(11), 3.3 uHa/e above listed (3.0 SE), spread 2.3. Two more damped steps (damp 0.5) from it: training samples -0.0528589(24), then -0.0528625(22) (at listed). The state after both extra steps (`states/trained/rs10_trained_more.txt`) has clean crowded starts at 0.3 and 0.15 L; its independent energy is running.
+- Packaged with JAX reference configs: theory rs 1 and rs 2, trained rs 2, rs 5, rs 10 (`states/packaged/`).
+- Verifier v1.14.3 score of theory rs 1, seed 1: still running, 28672/65536 samples at 10:36; no score yet. Its RSS peaked near 1.4 GB once, later 0.95-1.2 GB. logpsi-check for rs 2, 5, 10 not run yet because op_verify must run alone.
