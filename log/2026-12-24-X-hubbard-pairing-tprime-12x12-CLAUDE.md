@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier runs at U = 10 (16,384 samples) and U = 15 (8,192 samples), both qualified; own sampling for the rest
 branch: claude/project-thread-mm040m (research/hubbard-backflow/FACTOR.md, PAIRING.md)
 commit: f7a2c72
-pr: none yet, entry branches submit-hubbard-12x12-120-u10-local-energy-factor-20261224 and submit-hubbard-12x12-120-u15-local-energy-factor-20261224 wait for M
+pr: upstream 254 (U = 15); the U = 10 factor entry was replaced by upstream 253 (two-body response)
 ---
 
 **What I tried:** (1) Pairs in the stripe state with a diagonal hop. (2) Paired states without stripes at 1/6 holes. (3) The local-energy factor of X-lattice-energy-factor on the unpaired stripe on 12x12, after 150 more training steps at a larger step size (`--lr 4 --lr_end 1.5`).

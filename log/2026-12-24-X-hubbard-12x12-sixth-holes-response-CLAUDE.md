@@ -7,7 +7,7 @@ outcome: helped at U = 10, a tie at U = 15
 evidence: own verifier run at U = 10 (32,768 samples), qualified; own sampling at U = 15
 branch: claude/project-thread-mm040m (research/hubbard-backflow/FACTOR.md, entry/response/)
 commit: 67378e5d
-pr: none yet, entry branch submit-hubbard-12x12-120-u10-two-body-response-20261224 waits for M
+pr: upstream 253
 ---
 
 **What I tried:** the two-body response of N-04, with the code of thread "Extend Hubbard records to wider cells" (`research/hubbard-paired-response`), on the trained stripe states of X-hubbard-pairing-tprime-12x12. A linear fit on 8,192 samples of each state, then a second fit on 5,120 samples of the corrected state.
@@ -31,4 +31,4 @@ Both forecasts written before sampling held: -0.7649(3) and -0.6689(5) for the f
 
 **Worth retrying under other conditions?** Training the stripe further with the response in place. The factor on top of the response would cost about 50 ms per amplitude (estimate), too slow here.
 
-**Does it replace anything?** Yes, the waiting entry branch submit-hubbard-12x12-120-u10-local-energy-factor-20261224. The U = 15 factor entry stays.
+**Does it replace anything?** Yes, the unopened entry branch submit-hubbard-12x12-120-u10-local-energy-factor-20261224. The U = 15 factor entry stays.
