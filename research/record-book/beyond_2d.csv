@@ -1,0 +1,4 @@
+rs,N,energy,sigma,source
+1,18,-0.2583819,0.0000525,"variational, entry 213 of another group (scidis), as stated there, not measured by QMBL yet"
+1,58,-0.2053666,0.0000278,"variational, entry 210 of the same group"
+5,58,-0.1498545,0.0000060,"fixed node, own projection with the zeros of N-09 (iterated/dmc.py, step 0.25, 512 walkers, 500 steps)"

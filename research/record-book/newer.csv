@@ -1,5 +1,5 @@
 instance_id,energy,sigma,source
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.6245,0.0003,claims/X-hubbard-u12-tprime.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.62463,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
 ShastrySutherland/square_256_P_J0.7_Jd1,-0.38375,0.00019,"claims/X-weak-magnets.md, own sampling"
 HEG2D/square_114_P_57_57_20,-0.0462473,0.0000047,log/2026-12-23-X-refit-114b20-MUSE.md
 HEG2D/square_26_P_13_13_30,-0.0319823,0.0000007,"thread Plan new physics for new records, own sampling, entry ready"
@@ -17,3 +17,43 @@ HEG3D/sc_14_P_7_7_6,-0.0744361,0.0000064,log/2026-12-23-X-dress-3d-14-CLAUDE.md
 HEG3D/sc_14_P_7_7_7,-0.0689032,0.0000054,log/2026-12-23-X-dress-3d-14-CLAUDE.md
 HEG3D/sc_14_P_7_7_8,-0.0637830,0.0000045,log/2026-12-23-X-dress-3d-14-CLAUDE.md
 HEG3D/sc_14_P_7_7_9,-0.0592039,0.0000039,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.63574,0.0002,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.63429,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.63166,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.6298,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.62865,0.00016,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.6268,0.00013,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.62623,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.63574,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.63345,0.00016,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.63029,0.00016,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.62865,0.00013,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.62704,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.67002,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.62332,0.00013,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.65936,0.00011,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+HEG2D/square_113_P_113_0_10,-0.0845793,0.0000018,log/2026-12-23-X-refit-113p10-CLAUDE.md
+Heisenberg/pyrochlore-4x4x4_256_P,-0.48917,0.00004,log/2026-12-24-X-spin-phase-map-4-Claude.md
+Hubbard/rectangular-16x32_512_P_224_8,-0.754273,0.000066,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, reduced verifier run"
+HEG3D/fcc_130_P_65_65_30,-0.0226628,0.0000006,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_40,-0.0176303,0.0000004,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_50,-0.0144528,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_60,-0.0122605,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_70,-0.0106547,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_80,-0.0094265,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_100,-0.0076702,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_30,-0.0225194,0.0000004,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_40,-0.0175746,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_50,-0.0144297,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_60,-0.0122517,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_70,-0.0106529,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_80,-0.0094279,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_100,-0.0076742,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_60,-0.0122477,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_70,-0.0106455,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_80,-0.0094195,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_100,-0.0076658,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG2D/square_58_P_29_29_5,-0.1497836,0.0000032,log/2026-12-24-N-09-CLAUDE.md
+Hubbard/rectangular-6x32_192_P_84_8,-0.75868,0.0001,claims/X-hubbard-response-6x32.md
+HEG2D/square_113_P_113_0_5,-0.1436939,0.0000058,log/2026-12-23-X-refit-113p5-CLAUDE.md
+Hchain/chain_4_O_R10_none,-0.500002031,3.9e-07,log/2026-12-24-X-q17-4-10-MUSE.md

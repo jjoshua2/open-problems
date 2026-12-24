@@ -18,7 +18,8 @@ REFITTED = {
     'square_114_P_57_57_20': (-46247.3, 4.7, 'X-refit-114b20'), 'square_74_P_37_37_30': (-31907.5, .2, 'X-package-74-crowding'), 'square_114_P_57_57_30': (-31893.6, .4, 'X-package-114-crowding'),
     'square_37_P_37_0_5': (-144661., 9., 'X-refit-37p5'), 'square_57_P_57_0_5': (-143668.5, 4.5, 'X-refit-57p5'),
     'square_37_P_37_0_10': (-84896.3, 1.1, 'X-refit-37p10'), 'square_57_P_57_0_10': (-84598.5, 2.1, 'X-refit-57p10')}
-TEST = {'square_113_P_113_0_10': (-84579.3, 1.8, 'X-refit-113p10')}      # not used for the rule: read only after the forecast was written
+# not used for the rule: read only after the forecast was written
+TEST = {'square_113_P_113_0_10': (-84579.3, 1.8, 'X-refit-113p10'), 'square_113_P_113_0_5': (-143693.9, 5.8, 'X-refit-113p5')}
 FACTOR = {'square_26_P_13_13_30': (-31982.3, .7, 'X-own-energy-cells'), 'square_21_P_21_0_30': (-32057.8, .5, 'X-own-energy-cells')}
 
 
@@ -28,7 +29,7 @@ def correlation(name):
 
 
 if __name__ == '__main__':
-    level = {i[6:]: (1e6 * t, 1e6 * s) for i, (t, s, _) in targets().items()}
+    level = {i[6:]: (1e6 * t, 1e6 * s) for i, (t, s, _) in targets(beyond=False).items()}
     share = lambda i, e: 100 * (e - level[i][0]) / correlation(i)
     for title, states in (('Refitted states', REFITTED), ('Not used for the rule', TEST), ('With the own-energy factor', FACTOR)):
         print(title)
@@ -48,7 +49,7 @@ if __name__ == '__main__':
     mean, spread = np.mean(v), np.std(v, ddof=1)
     state = {r['instance_id'][6:]: r for r in csv.DictReader(open('data/progress.csv')) if r['instance_id'].startswith('HEG2D')}
     with open('refit_forecasts.csv', 'w', newline='') as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator='\n')
         w.writerow('instance_id best_now after_refit error expected_gain'.split())
         for i, (t, s) in sorted(level.items(), key=lambda x: (float(x[0].split('_')[-1]), x[0])):
             if i in done or i not in state or float(i.split('_')[-1]) < 5:

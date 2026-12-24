@@ -7,9 +7,11 @@ P={r['instance_id']:r for r in csv.DictReader(open('data/progress.csv'))}
 f=lambda x: float(x) if x not in('',None) else None
 SPIN=('J1J2','Heisenberg','ShastrySutherland')
 fam=lambda i:i.split('/')[0]
+OTHERS={}                           # energies that other groups state in their entries, not measured by QMBL yet
+for r in csv.DictReader(open('others.csv')): OTHERS.setdefault(r['instance_id'],[]).append((float(r['energy']),'entry %s by %s'%(r['entry'],r['by'])))
 best={}; k4={}
 for i,r in P.items():
-    l,o=f(r['listed_energy']),f(r['our_energy']); c=[(e,s) for e,s in((l,'listed'),(o,'ours')) if e is not None]
+    l,o=f(r['listed_energy']),f(r['our_energy']); c=[(e,s) for e,s in((l,'listed'),(o,'ours'),*OTHERS.get(i,())) if e is not None]
     if c: best[i]=min(c)
     if i in byid: k4[i]=(0.25 if fam(i) in SPIN else 1)/byid[i][0]['N']
 RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lines cross':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'curve in rs':4,'size law':5}
