@@ -37,3 +37,5 @@ The per-bond choice is what makes it fit: [formula and test](../library/formulas
 **Open triangular Heisenberg, 10x10:** -203.09 at 200 multiplets, -204.47 at 400, listed -205.9067. It converges too slowly to get there within the limit. The 12x12 looks the same.
 
 **Rows the verifier can't score:** `chain` and `triangular-XC6x24` lattices of J1-J2 (`lattice ... is not supported`). The 100-site J1-J2 rings have small DMRG values as bars and would be easy.
+
+**Open 8x8 Heisenberg square (from X-heisenberg-cylinder-dmrg), a near miss:** 1,500 multiplets give -158.473196 in total, below the listed -158.472824(1484), and Monte Carlo has -158.473504(45). Cut to the verifier's 2,000 Tflop (up to 1,193 multiplets, 5,161 states) it is -158.472777, 5e-5 above the listed value. At the same number of states a DMRG that conserves only S^z does a little better, because it can break the spin symmetry: at 430 states -158.2475 against -158.2166, an error 12% smaller. Expected gain at the limit: under 1e-4, far inside the listed value's own error bar, so we stop here.
