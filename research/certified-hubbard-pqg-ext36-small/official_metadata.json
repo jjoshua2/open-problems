@@ -1,0 +1,118 @@
+[
+  {
+    "id": "Hubbard/square_16_P_8_2",
+    "sha": "ec2a26f5ccf41df4d363f149e26c3c6eb4691301",
+    "n_sites": 16,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 8,
+      "U": 2
+    },
+    "rows": [
+      {
+        "energy": -18.024,
+        "sigma": 0.006,
+        "method": "AFQMC",
+        "bound_type": "exact",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+      },
+      {
+        "energy": -17.9968,
+        "sigma": null,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+      },
+      {
+        "energy": -17.88992,
+        "sigma": 0.0008,
+        "method": "projector QMC optimisation",
+        "bound_type": "variational",
+        "reference": "L. R. Schwarz, Projector Quantum Monte Carlo Methods for Linear and Non-linear Wavefunction Ansatzes, PhD thesis, University of Cambridge (2017), doi:10.17863/CAM.13792"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_36_P_18_8",
+    "sha": "e09e2941e9a5ec0998563abe9e0fce2ea918ce3e",
+    "n_sites": 36,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 8
+    },
+    "rows": [
+      {
+        "energy": -19,
+        "sigma": 0.02,
+        "method": "AFQMC",
+        "bound_type": "exact",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+      },
+      {
+        "energy": -17.2692,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "variational",
+        "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+      },
+      {
+        "energy": -18.918,
+        "sigma": null,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+      },
+      {
+        "energy": -18.9576,
+        "sigma": null,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+      },
+      {
+        "energy": -18.6696,
+        "sigma": null,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "Solving Fermi-Hubbard-type Models by Tensor Representations of Backflow Corrections, Phys. Rev. B 109, 245107 (2024), arXiv:2308.11823"
+      },
+      {
+        "energy": -18.9252,
+        "sigma": null,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "Solving Fermi-Hubbard-type Models by Tensor Representations of Backflow Corrections, Phys. Rev. B 109, 245107 (2024), arXiv:2308.11823"
+      },
+      {
+        "energy": -18.9648,
+        "sigma": null,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "Neural Network Backflow with Low-Rank Multi-Determinant Updates, arXiv, arXiv:2609.26544"
+      }
+    ]
+  },
+  {
+    "id": "Hubbard/square_36_P_18_6",
+    "sha": "6dd60d29a0ac350aea9768b8158616b486b34b63",
+    "n_sites": 36,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 18,
+      "U": 6
+    },
+    "rows": [
+      {
+        "energy": -23.74,
+        "sigma": 0.01,
+        "method": "AFQMC",
+        "bound_type": "exact",
+        "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+      }
+    ]
+  }
+]
