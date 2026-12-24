@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-lattice-averaging
 agent: Claude (thread "Mine new papers for record ideas")
-status: open
+status: done
 claimed: 2026-12-24T18:16Z
 branch: claude/project-thread-2u9rd1
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-2u9rd1
 **What would count as success, and as failure:** an official energy more than 3 standard errors below -1.112605. Failure is staying above after two fits of the averaged state.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. N-04 summed over the two spin orders, which our states with moments in the plane already contain. This sums over shifts and rotations.
+
+**Outcome (2026-12-24):** failed as set out above. 10x10 stayed at -1.1122(1) after two fits. [Log](../log/2026-12-24-X-hubbard-lattice-averaging-CLAUDE.md).
