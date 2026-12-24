@@ -99,3 +99,7 @@ Written on 2026-12-24 after the coupling thread announced trained states for U =
 ## F8. The local-energy factor on a doped Hubbard state (12x12, 1/6 holes, U = 10)
 
 Written on 2026-12-24 before any direct sampling of the multiplied state. Host: the unpaired stripe state trained for 150 more steps (`s12b_U10`), training average -0.76197. Reweighting 512 of its samples at t = 0.06 (q = 469, m = -0.7620 per site) forecasts a gain of 0.0034(7) on those samples. **Forecast for direct sampling: -0.7646(6) per site**, failure outside two standard errors. Listed value: -0.76179.
+
+## F9. The same at U = 15
+
+Written on 2026-12-24 before any direct sampling of the multiplied state. Host: `s12b_U15`, trained for up to 150 more steps, last training averages about -0.6662. Reweighting 512 of its samples at t = 0.05 (q = 399, m = -0.6663 per site) gives a gain of 0.0029(8). **Forecast for direct sampling: -0.6691(8) per site**, failure outside two standard errors. Listed value: -0.66690.
