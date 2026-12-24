@@ -11,3 +11,5 @@ branch: hubbard-x-sc27-polarized-pair-motion-20261224
 **What would count as success, and as failure:** Success: one or more `HEG3D/sc_27_P_27_0` densities (`r_s = 1, 2, 5, 10`) beat the listed energy by > 3 combined SE with all verifier physics gates and crowded-start checks passing. Failure: trained pair-motion states stay above the listed energies across `r_s = 1, 2, 5, 10` or fail crowding/physics gates.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry there for `sc_27_P_27_0` with second-order pair motion.
+
+**Checkpoint 2026-12-24 09:57 EST (commit 547fdcf6, claim stays open):** theory states from `derive.py sc 27 0 <rs>` with engine ranges `59 59 12 12 7 0` (nothing truncated); JAX-engine ln psi median deviation 3e-14 to 5e-14. Crowded starts at 0.3 and 0.15 L dissolve at all four rs. Theory 200k energies (seed 21) at rs 1 and rs 2 running in background; rs 5, rs 10 and training not started. No logpsi-check or verifier run yet. Log: log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md.
