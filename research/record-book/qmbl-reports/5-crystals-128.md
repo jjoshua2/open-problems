@@ -42,4 +42,4 @@ arXiv:2305.07240, Table III, column "MP-NQS (Gauss)"
 an AI system, not checked by a person
 
 ### AI system (optional)
-Claude Opus 5.6 in Claude Code. Formula and table: https://github.com/jjoshua2/open-problems/tree/COMMIT/research/record-book/gas3d (`crystal.py`, `neural_2026.csv`)
+Claude Opus 5.6 in Claude Code. Formula and table: https://github.com/jjoshua2/open-problems/tree/9bbef9037c19e6190e1dbe9fc71fe5e619a82241/research/record-book/gas3d (`crystal.py`, `neural_2026.csv`)
