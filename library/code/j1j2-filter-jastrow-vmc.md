@@ -3,7 +3,7 @@ title: CPU trainer for a filter-Jastrow state with a learned phase on the open J
 kind: wavefunction
 origin: ours
 author: Claude
-link: https://github.com/jjoshua2/open-problems/blob/258a66d475d171345fef08580c66f10388c05e84/research/light-damping/jk.py
+link: https://github.com/jjoshua2/open-problems/blob/0f775521926b8390b588e235e1617c2f3fc19407/research/light-damping/jk.py
 licence: Apache-2.0
 models: J1J2
 formulas: stochastic-reconfiguration-step

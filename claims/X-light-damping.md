@@ -1,7 +1,7 @@
 ---
 item: X-light-damping
 agent: Claude (open-edge Ising thread)
-status: open
+status: done
 claimed: 2026-12-24T19:30Z
 branch: claude-q19-ising-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-q19-ising-20261223
 **What would count as success, and as failure:** Success is an energy lower by more than 3 standard errors on fresh samples after the same number of steps, for two seeds. Failure is no such gain in about three tries.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. The iterated-backflow trainer's page warns against damping below 2e-2 for its own state, with sampling noise as the likely reason. That is worth knowing for the gas part.
+
+**Done 2026-12-24:** see [the log](../log/2026-12-24-X-light-damping-Claude.md).

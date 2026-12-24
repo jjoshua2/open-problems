@@ -229,7 +229,7 @@ How to add an entry: [README.md](README.md).
 | [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) | mixed | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) | failed | HEG2D | V-003, V-005, V-006, V-008, V-009, V-010 … |
 | [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) | mixed | Hubbard, tJ | E-131, E-133, E-134 |
-| [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | works | TFIsing | Q-19 |
+| [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | mixed | TFIsing, J1J2, HEG2D | Q-19, X-light-damping |
 | [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) | mixed | HEG2D | V-062, F-078, F-080, F-081, F-092 |
 | [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) | mixed | HEG2D, HEG3D | E-118, V-018, F-027, V-084, V-085, E-026 … |
 | [More map steps with an amplitude that stays a square](ideas/longer-coordinate-flow.md) | mixed | HEG2D | E-072, E-073, E-074, E-075, E-076, E-077 … |
@@ -277,7 +277,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
@@ -294,6 +293,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
+- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) (mixed on HEG2D, HEG3D; carried over: partly)
 - [More map steps with an amplitude that stays a square](ideas/longer-coordinate-flow.md) (mixed on HEG2D)
 - [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) (mixed on HEG2D, HEG3D)
@@ -326,7 +326,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
@@ -338,6 +337,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
+- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
 - [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) (mixed on HEG2D, HEG3D)
 - [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
@@ -349,6 +349,32 @@ Our inference unless marked. Each idea page says what would have to change.
 - [One number for the spin part of the pair Jastrow](ideas/spin-part-of-the-jastrow.md) (overtaken on HEG2D, HEG3D)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
 
+**To J1J2:**
+
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
+- [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
+- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
+- [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
+- [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
+- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
+- [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
+- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
+- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
+- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
+- [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
+- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
+- [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
+- [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
+- [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) (mixed on HEG2D)
+- [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
+- [Add only what the trial cannot already do](ideas/project-new-terms-against-old.md) (mixed on HEG2D; carried over: partly)
+- [Build a total-spin singlet on the nodes of a polarized state](ideas/spin-singlets-from-a-polarized-state.md) (mixed on HEG2D, HEG3D)
+- [Carry corrections to another size, density or dimension](ideas/transfer-between-sizes-densities-and-dimensions.md) (mixed on HEG2D, HEG3D)
+- [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) (overtaken on HEG2D)
+- [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) (failed on HEG2D)
+
 **To HEG3D:**
 
 - [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) (works on HEG2D, HEG3D; carried over: partly)
@@ -357,7 +383,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
 - [Add a Gaussian-hole term to the long waves of the outer amplitude](ideas/gaussian-long-wave-correction.md) (works on HEG2D)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Refit all linear amplitude terms of an old entry together with the 30-term block](ideas/refit-frozen-entries-with-the-gated-block.md) (works on HEG2D)
 - [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) (mixed on HEG2D)
@@ -375,42 +400,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) (overtaken on HEG2D)
 - [A simple law for how polarization moves the motion and amplitude costs](ideas/spin-polarization-response.md) (failed on HEG2D)
 
-**To J1J2:**
-
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
-- [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
-- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
-- [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
-- [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
-- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
-- [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
-- [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
-- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
-- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
-- [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
-- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
-- [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
-- [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) (mixed on HEG2D)
-- [Predict the energy of a longer map or stronger amplitude before sampling](ideas/predict-change-before-running.md) (mixed on HEG2D)
-- [Add only what the trial cannot already do](ideas/project-new-terms-against-old.md) (mixed on HEG2D; carried over: partly)
-- [Build a total-spin singlet on the nodes of a polarized state](ideas/spin-singlets-from-a-polarized-state.md) (mixed on HEG2D, HEG3D)
-- [Carry corrections to another size, density or dimension](ideas/transfer-between-sizes-densities-and-dimensions.md) (mixed on HEG2D, HEG3D)
-- [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) (overtaken on HEG2D)
-- [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) (failed on HEG2D)
-
-**To HEG2D:**
-
-- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
-- [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
-- [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (works on TFIsing)
-- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
-- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
-
 **To Heisenberg:**
 
 - [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
@@ -420,6 +409,15 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
+
+**To HEG2D:**
+
+- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
+- [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
+- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
+- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
 
 **To Hchain:**
 
