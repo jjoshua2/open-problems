@@ -10,10 +10,12 @@ Prepared by an AI system (Claude), not checked by a person. Energies are microha
 | 58 electrons, rs 50 | **-19819.4 ± 0.1** (one full run, official sampler) | -19778.3 ± 0.8 (our own measurement) | not known |
 | 74 electrons, rs 30 | **-31971.2 ± 0.2** (one full run, official sampler) | -31907.4 ± 0.2 | -31959.2 ± 2.8 |
 | 74 electrons, rs 50 | **-19817.2 ± 0.1** (one full run, official sampler) | -19751.4 ± 1.7 | not known |
+| 74 electrons, rs 5 | **-150244.5 ± 2.3** (one full run, official sampler) | -150111.6 ± 2.5 | not known |
+| 90 electrons, rs 30 | **-31966.5 ± 0.2** (one full run, official sampler) | -31905.0 ± 0.7 | not known |
 
-90 electrons at rs 30 and 74 at rs 20, 10 and 5 are in progress.
+74 electrons at rs 20 (-46385.5 in the last training steps) and rs 10 (-85619) wait for their full runs.
 
-Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25 ± 0.07 for the two 58-electron states, -31971.3 ± 0.1 and -19817.2 ± 0.1 for 74 electrons. The full runs pass every gate; at rs 50 they warn about R-hat (1.026), the tails and the modes. The total spin at rs 50 is still S^2 of about 5, so that state is not finished (74 electrons: 1.1 at rs 30, 2.4 at rs 50). 2 of 8,192 random starts stayed trapped there, without weight in the energy.
+Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25 ± 0.07 for the two 58-electron states, -31971.3 ± 0.1 and -19817.2 ± 0.1 for 74 electrons. The full runs pass every gate; at rs 50 they warn about R-hat (1.026 and 1.044), the tails and the modes. The total spin at rs 50 is still S^2 of about 5, so that state is not finished (74 electrons: 1.1 at rs 30, 2.4 at rs 50). 2 of 8,192 random starts stayed trapped there, without weight in the energy.
 
 ## What we learned at 58 electrons, rs 30
 
@@ -30,6 +32,22 @@ Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25
 - **Ordinary training gets the spins wrong at low density.** The longest wave of the spin density (free electrons: 0.69) came out as 1.67 after ordinary training and 0.51 after the curvature-scaled steps. At rs 50 ordinary training gave 3.1. The density itself hardly changed.
 
 Trapped electrons: 1 of 10,240 uniform random starts stayed in a tight cluster in the second-round state, without weight in the energy; 0 of 2,048 in the final state.
+
+## Total spin against density
+
+S^2 of the trained states, 0 in a singlet, from swaps of an up and a down electron during the second half of the training:
+
+| | rs 5 | rs 10 | rs 20 | rs 30 | rs 50 |
+|---|---:|---:|---:|---:|---:|
+| 58 electrons | | | | 1.4 ± 0.2 | 5.1 ± 0.4 |
+| 74 electrons | 0.2 ± 0.1 | 0.4 ± 0.2 | 0.7 ± 0.3 | 1.0 ± 0.2 | 2.4 ± 0.3 |
+| 90 electrons | | | | 1.3 ± 0.4 | |
+
+The form holds no exact singlet, and what is left of other spins grows as the gas thins out. At rs 50 it no longer shows in the energy: 58 electrons trained from the 74-electron state came to S^2 = 3.1 ± 0.6 and the same energy within 0.3.
+
+## How often the new terms change the sign
+
+The factor 1 + x has one sign in 97 to 99% of the positions a trained state visits, and the other in 1 to 3% (`tools/sgn.py`, 512 positions per cell, all eight cells). The common sign is negative: the sum outweighs the 1. After a carry to another size this share is worth a look, because x is a sum that grows with the number of electrons (found by the thread "Train electron gas across sizes": 27% in one carried state, which cost 1,000 per electron).
 
 ## Cost at larger sizes
 
