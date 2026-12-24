@@ -618,7 +618,7 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
   O.el = wantL ? -.5 * (O.lap + g2) / g.rs / g.rs + g.potential(r) / g.rs : 0;
 }
 // With pair motion psi stays finite where a determinant vanishes, but the formulas above divide by that determinant and lose their digits
-// within about 1e-4 of such a surface. psi and H psi are smooth there: take them from four points on a line across it (error of order h^4).
+// within about 1e-4 of such a surface. psi and H psi are smooth there: take them from six points on a line across it (error of order h^6).
 void WF::full(const D* r, Out& O, bool wantO, bool wantL) {
   raw(r, O, wantO, wantL);
   if (g.sT == 0 && !hE) return;
@@ -626,13 +626,13 @@ void WF::full(const D* r, Out& O, bool wantO, bool wantL) {
   for (D x : O.gD) f += x * x;
   f = std::sqrt(f);
   if (!(f > 300)) return;
-  const D H = .02;
-  static const D cf[4] = {-1. / 6, 4. / 6, 4. / 6, -1. / 6};
-  static const int st[4] = {-2, -1, 1, 2};
+  const D H = .01;
+  static const D cf[6] = {1. / 20, -6. / 20, 15. / 20, 15. / 20, -6. / 20, 1. / 20};
+  static const int st[6] = {-3, -2, -1, 1, 2, 3};
   V q(N3), Gr(N3, 0.0);
   D a_ = 0, b_ = 0, ref = 0;
   Out z;
-  for (int k = 0; k < 4; k++) {
+  for (int k = 0; k < 6; k++) {
     for (int e = 0; e < N3; e++) q[e] = r[e] + st[k] * H * O.gD[e] / f;
     raw(&q[0], z, false, wantL);
     if (!k) ref = z.ln;

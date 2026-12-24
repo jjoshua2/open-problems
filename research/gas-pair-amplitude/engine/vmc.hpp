@@ -77,8 +77,13 @@ struct VMC {
       step *= std::min(1.5, std::max(0.6, std::sqrt(a / 0.45)));
     }
   }
-  // act: parameters to differentiate; candidates follow them. nb blocks of independent walkers for cov(O,E)
   Res run(long M, const std::vector<int>& act, bool deriv, int every = 1, int nb = 16) {
+    std::vector<Mode> m;
+    for (int i : act) m.push_back({{i, 1.0}});
+    return run(M, m, deriv, every, nb);
+  }
+  // act: changes of the state to differentiate. nb blocks of independent walkers for cov(O,E)
+  Res run(long M, const std::vector<Mode>& act, bool deriv, int every = 1, int nb = 16) {
     Res x;
     int na = act.size(), m = na;
     long per = std::max(1L, M / nt / nwt);
@@ -106,10 +111,16 @@ struct VMC {
       V lE(nb, 0.0), lw(nb, 0.0), kE, kW;
       D l2 = 0, la = 0, ln = 0, lq = 0, lqq = 0;
       Out a, b;
+      auto take = [&](const V& O, V& x) {
+        for (int i = 0; i < na; i++) {
+          x[i] = 0;
+          for (auto& c : act[i]) x[i] += c.second * O[c.first];
+        }
+      };
       auto ev = [&](const D* q, V& o2, V& g2, D& l, int& s) {
         f.full(q, b, true, false);
         o2.resize(m);
-        for (int i = 0; i < na; i++) o2[i] = b.O[act[i]];
+        take(b.O, o2);
         g2 = b.grad;
         l = b.ln;
         s = b.sign;
@@ -134,7 +145,7 @@ struct VMC {
           lq += wt * (1 + a.P);
           lqq += wt * (1 + a.P) * (1 + a.P);
           if (deriv) {
-            for (int j = 0; j < na; j++) o[j] = a.O[act[j]];
+            take(a.O, o);
             for (int j = 0; j < m; j++) {
               lO[B][j] += wt * o[j];
               lOE[B][j] += wt * o[j] * E;

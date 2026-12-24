@@ -28,38 +28,87 @@ inline void save(const std::string& f, const Gas& g, const V& p, const std::stri
           if (p[G.off + t * G.stars + s] != 0) o << G.name << " " << t << " " << s << " " << p[G.off + t * G.stars + s] << "\n";
   }
 }
+// place and value of one line of a parameter file; false: the line does not belong to the terms of g
+inline bool entry(const std::string& l, const Gas& g, int& i, D& x) {
+  if (l.empty() || l[0] == '#') return false;
+  std::istringstream q(l);
+  std::string n;
+  int a, b;
+  q >> n;
+  if (n == "L") {
+    std::array<int, 6> k;
+    for (int& y : k) q >> y;
+    q >> x;
+    for (int c = 0; c < (int)g.cls.size(); c++)
+      if (g.cls[c] == k) {
+        i = g.off("L") + c;
+        return true;
+      }
+    return false;
+  }
+  q >> a >> b >> x;
+  int o = g.off(n);
+  if (o < 0) return false;
+  if (n[0] == '3') {
+    int s1 = a % 100, s2 = b % 100;
+    if (s1 >= g.s3 || s2 >= g.s3) return false;
+    int f1 = a / 100 * g.s3 + s1, f2 = b / 100 * g.s3 + s2;
+    if (f1 > f2) std::swap(f1, f2);
+    i = o + f1 * g.nf - f1 * (f1 - 1) / 2 + f2 - f1;
+    return true;
+  }
+  for (auto& G : g.gr)
+    if (G.name == n && b < G.stars) {
+      i = o + a * G.stars + b;
+      return true;
+    }
+  return false;
+}
 inline bool load(const std::string& f, const Gas& g, V& p) {
   std::ifstream in(f);
   if (!in) return false;
   p.assign(g.np, 0.0);
   std::string l;
-  while (std::getline(in, l)) {
-    if (l.empty() || l[0] == '#') continue;
-    std::istringstream q(l);
-    std::string n;
-    int a, b;
-    D x;
-    q >> n;
-    if (n == "L") {
-      std::array<int, 6> k;
-      for (int& y : k) q >> y;
-      q >> x;
-      for (int c = 0; c < (int)g.cls.size(); c++)
-        if (g.cls[c] == k) p[g.off("L") + c] = x;
-      continue;
-    }
-    q >> a >> b >> x;
-    int o = g.off(n);
-    if (o < 0) continue;
-    if (n[0] == '3') {
-      int s1 = a % 100, s2 = b % 100;
-      if (s1 >= g.s3 || s2 >= g.s3) continue;
-      int f1 = a / 100 * g.s3 + s1, f2 = b / 100 * g.s3 + s2;
-      if (f1 > f2) std::swap(f1, f2);
-      p[o + f1 * g.nf - f1 * (f1 - 1) / 2 + f2 - f1] = x;
-    } else
-      for (auto& G : g.gr)
-        if (G.name == n && b < G.stars) p[o + a * G.stars + b] = x;
-  }
+  int i;
+  D x;
+  while (std::getline(in, l))
+    if (entry(l, g, i, x)) p[i] = x;
   return true;
+}
+// a change of the state: parameters and by how much each of them moves. File (theory/modes.py): a line "mode name", then lines like those of a parameter file
+using Mode = std::vector<std::pair<int, D>>;
+inline std::vector<Mode> load_modes(const std::string& f, const Gas& g, std::vector<std::string>& names) {
+  std::ifstream in(f);
+  std::vector<Mode> m;
+  std::string l;
+  int i;
+  D x;
+  while (std::getline(in, l)) {
+    if (l.rfind("mode ", 0) == 0) {
+      m.emplace_back();
+      names.push_back(l.substr(5));
+    } else if (entry(l, g, i, x))
+      m.back().push_back({i, x});
+  }
+  return m;
+}
+// the changes that a program works with. groups: names of terms, as U,Y,S,T,3v,3a,L (every number by itself), or @file with collective changes
+inline std::vector<Mode> choose(const std::string& groups, const Gas& g, std::vector<std::string>& names) {
+  if (groups[0] == '@') return load_modes(groups.substr(1), g, names);
+  std::vector<Mode> m;
+  std::string mask = "," + groups + ",";
+  for (auto& G : g.gr) {
+    if (mask.find("," + G.name + ",") == std::string::npos) continue;
+    auto add = [&](int k, const std::string& n) {
+      m.push_back({{G.off + k, 1.0}});
+      names.push_back(G.name + " " + n);
+    };
+    if (G.name[0] == '3') {
+      int k = 0;
+      for (int a = 0; a < g.nf; a++)
+        for (int b = a; b < g.nf; b++, k++) add(k, std::to_string(a / g.s3 * 100 + a % g.s3) + " " + std::to_string(b / g.s3 * 100 + b % g.s3));
+    } else
+      for (int k = 0; k < (g.n[1] ? G.types : 1) * G.stars; k++) add(k, std::to_string(k / G.stars) + " " + std::to_string(k % G.stars));
+  }
+  return m;
 }

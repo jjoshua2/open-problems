@@ -20,6 +20,7 @@ import scipy.sparse as sp
 import three
 
 CELLS = dict(sc=1, bcc=2, fcc=4)
+KF = (2.25 * np.pi) ** (1 / 3)
 
 
 def vectors(lattice, top):
@@ -83,6 +84,12 @@ class Cell:
     def basis(s, i, d1, d2):
         x, y = [(s.b ** 2 * d / 2 - s.q[i] ** 2 / 2) / s.q[i] for d in (d1, d2)]; return [np.ones(np.shape(x)), x + y] + ([-(x * x + y * y), x * y] if i < s.nS else [])
 
+    ridge = 1e-4     # small cells have too few pairs on the longest waves to fix u, y, s and t: of all solutions the one with the smallest y, s, t is taken, so that the pair function holds what it can
+
+    def fit(s, B, W, A):
+        M = np.array([b.ravel() * W for b in B]).T; size = np.array([1., KF, KF ** 2, KF ** 2])[:len(B)]; H = M.T @ M / size / size[:, None]; d = np.zeros(len(B)); d[1:] = s.ridge * (W ** 2).sum(); d[0] = 1e-12 * d.sum() + 1e-300
+        return np.linalg.solve(H + np.diag(d), M.T @ (A * W) / size) / size
+
     def excess(s, i, f):
         """what the pair terms f = (u, y, s, t) of the state produce for star i beyond their first order. The state multiplies plane waves of fixed k, so an electron j that got -q from one
         partner can take +q from the next one and is back in its orbital; if k_j - q is occupied, the exchange with that orbital takes the same path. Pair function and orbital terms E do
@@ -99,9 +106,9 @@ class Cell:
             f = np.zeros(4) if i >= s.nJ else s.now[0][i]; two = T * s.scale[0, i]; one = T * s.scale[1, i]
             if i >= s.nJ: s.amp.append(one); s.amp_like.append(two); continue
             if not s.down: s.amp.append(one); s.amp_like.append(two - s.excess(i, f)); continue
-            X, Y = np.meshgrid(s.d[i], s.d[i], indexing='ij'); w = np.sqrt(X + Y).ravel(); fit = np.array([b.ravel() * w for b in s.basis(i, X, Y)]).T; A = s.amp_old[i]
+            X, Y = np.meshgrid(s.d[i], s.d[i], indexing='ij'); w = np.sqrt(X + Y).ravel(); B = s.basis(i, X, Y); A = s.amp_old[i]
             for _ in range(rounds):
-                g = np.zeros(4); g[:fit.shape[1]] = np.linalg.lstsq(fit, A.ravel() * w, rcond=1e-10)[0]; plus, minus = s.excess(i, f + g), s.excess(i, f - g); A = .5 * A + .5 * (one - (plus - minus) / 2)
+                g = np.zeros(4); g[:len(B)] = s.fit(B, w, A.ravel()); plus, minus = s.excess(i, f + g), s.excess(i, f - g); A = .5 * A + .5 * (one - (plus - minus) / 2)
             s.amp.append(A); s.amp_like.append(two - (plus + minus) / 2)
         s.amp_old = s.amp
 
@@ -118,7 +125,7 @@ class Cell:
         out = np.zeros((len(s.stars) if all_stars else s.nJ, 4))
         for i in range(len(out)):
             X, Y = np.meshgrid(s.d[i], s.d[i], indexing='ij'); W = np.sqrt((X + Y) * np.where(X + Y > s.top_lift, 1., weak)).ravel(); B = s.basis(i, X, Y)
-            f = np.linalg.lstsq(np.array([b.ravel() * W for b in B]).T, s.amp[i].ravel() * W, rcond=1e-10)[0]; out[i, :len(f)] = f
+            f = s.fit(B, W, s.amp[i].ravel()); out[i, :len(f)] = f
         return out
 
     def lifts(s, smooth):
@@ -151,6 +158,8 @@ class Cell:
                     if i >= s.nJ and not only_u: target[z] -= sign * ct[i]; continue
                     for f, b in enumerate(s.basis(i, d1[z], d2[z])[:4 if i < s.nL else 2 if i < s.nJ else 1]): I.append(z); J.append(np.full(len(z), first[f] + i)); X.append(sign * b)
             M = sp.csr_matrix((np.concatenate(X), (np.concatenate(I), np.concatenate(J))), shape=(n, m)); W = 1. * many * D; H += (M.T @ sp.diags(W) @ M).toarray(); B += M.T @ (W * target); total += (W * target ** 2).sum()
+        top = np.diag(H)[:nu].copy()
+        for a, k, p in ((first[1], s.nJ, 2), (first[2], s.nL, 4), (first[3], s.nL, 4)): j = np.arange(a, a + k); H[j, j] += s.ridge * KF ** p * top[:k]
         size = np.sqrt(np.diag(H)); size[size == 0] = 1.; f = np.linalg.solve(H / size / size[:, None] + 1e-8 * np.eye(m), B / size) / size; s.like_left = total - f @ B
         if only_u: return f[:nu]
         out = np.zeros((s.nJ, 4)); out[:, 0] = f[:s.nJ]; out[:, 1] = f[nu:nu + s.nJ]; out[:s.nL, 2] = f[first[2]:first[3]]; out[:s.nL, 3] = f[first[3]:]; return out

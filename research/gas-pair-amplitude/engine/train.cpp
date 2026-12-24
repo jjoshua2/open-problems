@@ -1,4 +1,5 @@
 // VMC with Newton steps. usage: train lattice nu nd rs qJ qB qS qT q3 dL in out iters samples groups [damp] [seed] [final] [every] [ridge] [step limit]
+// groups: names of terms, as U,Y,S,T,3v,3a,L, all their numbers are trained; or @file with collective changes (theory/modes.py), one number each
 #include "vmc.hpp"
 // natural size of a step in each number: a share of the largest value among the star and its two neighbours (0: no limit, for terms that start at zero)
 static V scale(const Gas& g, const V& p, D f) {
@@ -23,7 +24,7 @@ int main(int c, char** v) {
   std::string in = v[9], outf = v[10];
   int iters = atoi(v[11]);
   long M = atol(v[12]);
-  std::string mask = std::string(",") + v[13] + ",";
+  std::string mask = v[13];
   D damp = c > 14 ? atof(v[14]) : 1;
   int seed = c > 15 ? atoi(v[15]) : 1;
   long MF = c > 16 ? atol(v[16]) : 4 * M;
@@ -33,13 +34,9 @@ int main(int c, char** v) {
     printf("no parameter file\n");
     return 1;
   }
-  std::vector<int> act;
-  for (auto& G : g.gr) {
-    bool on = mask.find("," + G.name + ",") != std::string::npos;
-    if (!on) continue;
-    int T = g.n[1] ? G.types : 1;
-    for (int i = 0; i < T * G.stars; i++) act.push_back(G.off + i);
-  }
+  bool few = mask[0] == '@';
+  std::vector<std::string> names;
+  std::vector<Mode> act = choose(mask, g, names);
   int na = act.size();
   VMC q(g, p, seed);
   D fl = .8 * gap(g), mu = .02 * gap(g);
@@ -70,14 +67,21 @@ int main(int c, char** v) {
       z = checked(na, Kb, Sb, r.cov, fl, [&](V& K, const V& S) {
         ridge(na, K, S, mu);
         if (tau > 0)
-          for (int i = 0; i < na; i++)
-            if (e[act[i]] > 0) K[(size_t)i * na + i] += lim / e[act[i]] / e[act[i]];
+          for (int i = 0; i < na; i++) {
+            D size = few ? .25 : e[act[i][0].first];
+            if (size > 0) K[(size_t)i * na + i] += lim / size / size;
+          }
       });
       for (int i = 0; i < na; i++)
         for (int j = 0; j < na; j++) d2 += z.x[i] * z.x[j] * r.S[(size_t)i * na + j];
       sc = damp * std::min(1.0, z.len);
       if (sc * sc * d2 > .5) sc = std::sqrt(.5 / d2);
-      for (int i = 0; i < na; i++) q.p[act[i]] += sc * z.x[i];
+      for (int i = 0; i < na; i++)
+        for (auto& c : act[i]) q.p[c.first] += sc * z.x[i] * c.second;
+      if (few) {
+        for (int i = 0; i < na; i++) printf("%s %.3f  ", names[i].c_str(), sc * z.x[i]);
+        printf("\n");
+      }
       save(outf, g, q.p, v[13]);
     }
     printf("%3d E %.7f +- %.7f var/N %.5f acc %.2f step %.3f neg %.4f spread %.3f | step2 %.4f x%.2f model %.2f gain %.6f low %d used %d  %.1fs%s\n",
