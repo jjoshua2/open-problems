@@ -143,3 +143,7 @@ The 492KB head 09566e2 was rejected by the actual 200,000-byte upstream limit (n
 ### Dec 24: remaining equal-spin and first polarized square HEG2D certificates
 
 [Proof, code, independent exact replay and matched controls](https://github.com/jjoshua2/open-problems/tree/d60c058eb00cd5206f0fb32f0938577f8d3635a5/research/certified-heg2d-compact-square-more). All 19 actual finite rows strictly improve historical and matched Gaussian bounds (minimum matched Gaussian gain 43 µHa/e); 13 remaining equal-spin N74/90/114 and six fully polarized N21. Seven spin/size/stretch geometry and strict CAR norm audits, all 19 root exact scalar endpoints and totals reproduced. Correct one-spin normalization, projected compact planar kernel, credited CAR theorem. This completes 39/39 equal-spin square and 6/30 polarized square, 45/69 total. No new distinct instances or accepted lower-bound category.
+
+### Upstream automatic verification update (Dec 24, 21:57:54 UTC)
+
+The repaired 74KB [Hubbard lower #348697](https://github.com/lefttosolve2/open-math-agents/pull/348697#issuecomment-8047598845), exact head `0404a9a6932e02fe78095c5bfbe95d28d329bbf0`, passed all automatic checks. [Hubbard upper #355714](https://github.com/lefttosolve2/open-math-agents/pull/355714#issuecomment-8046071105) and [thermodynamic HEG lower #352629](https://github.com/lefttosolve2/open-math-agents/pull/352629#issuecomment-8045998041) also passed exact-head automatic checks. All three held for human/reviewer proof sign-off; none represented as accepted or merged.
