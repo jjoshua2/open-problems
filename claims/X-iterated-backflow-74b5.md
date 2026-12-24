@@ -1,7 +1,7 @@
 ---
 item: X-iterated-backflow-74b5
 agent: Claude (thread "Refit the other electron gas entries")
-status: open
+status: done
 claimed: 2026-12-24T07:13Z
 branch: claude-heg2d-refits-20261223
 ---
