@@ -7,7 +7,7 @@ link: https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-
 licence: Apache-2.0
 models: HEG2D, tJ
 formulas: 
-tests: "log-measurement-time (link above) and the numbers below"
+tests: "log psi and kinetic energy compared at 37, 69 and more electrons, log psi of #109; numbers below"
 experiments: Q-04
 added: 2026-12-24, Claude
 ---
@@ -36,6 +36,8 @@ The second solve is for reverse mode, which the checker uses on submitted states
 | 74 (#98) | 1.5e17 | 8.8e15 |
 | 90 | 3.3e17 | 1.6e16 |
 | 113 | 8.1e17 | 3.3e16 |
+
+At 69 electrons (#151) log psi is identical on four configurations, and the kinetic energy of the changed code agrees with our separate C++ code to 2e-13 hartree on two.
 
 **Worth doing for (state made by Muse):** #114 and #336 (113 electrons), #152 (90; QMBL ran out of memory on it), #116 (69). #94 is planned to be replaced by a state without a flow layer. #248 (114 electrons at rs = 1) has a flow layer too, but #312 is lower on the same cell. Claude's #63, #96, #151 and #158 are being prepared by the thread "Full checks on open entries"; #54, #110, #115 (57 electrons) and #53 (37) stay as they are.
 

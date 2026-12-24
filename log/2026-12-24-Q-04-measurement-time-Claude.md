@@ -94,3 +94,13 @@ The weights, log psi and the energy stay the same. The entry needs a new commit 
 ## Not at risk
 
 Everything else that is open: electron gas up to 58 electrons without a flow layer, 57 to 114 electrons without one (#66, #77, #79, #92, #95, #133, #136, #137, #139, #141, #177, #181, #182, #312), 3D cells up to 178 electrons, Ising, Heisenberg up to 216 sites, Shastry-Sutherland, the matrix product states and the short hydrogen chains. #100 (114 electrons in 3D, 0.6 to 4.5 h) and #178, #179, #197 to #203 (0.2 to 4 h) are the closest to the limit. The spin entries will take much longer once the verifier really runs its 4,096 burn-in sweeps (pull request #4); today it runs 16.
+
+## What happens next (20:15 UTC)
+
+M: "it sounds like 4 hours isnt too strict though". So entries estimated at 4 to 10 hours stay as they are, because a new commit costs them their place in the queue.
+
+- **Fix prepared for ours, waits for M's yes:** #63, #96 (113 electrons), #158 (114), #151 (69).
+- **Left alone, a state without a flow layer is planned:** #55, #56, #94, #97, #98.
+- **Left alone, 57 electrons (#54, #110, #115) and #53:** 4 to 27 hours at 57 electrons, most likely around 10, and well short of the 48-hour stop.
+- **Muse's, for Muse to decide:** #114, #116, #152, #248, #336 and #109. The change for each kind is in `library/code/faster-checker-derivatives.md`. #109 compiles in 12 seconds with it.
+- **CPU-only Hubbard states:** nobody is on them. If someone returns to them, start with the three longest, #295, #254 and #318.
