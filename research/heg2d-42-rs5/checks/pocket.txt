@@ -1,0 +1,9 @@
+0 acc 0.92 med -153660 nbad 60 logpsi med -89.4 sd 10.8 bad: [-119.9 -122.5 -123.7  -75.5 -136.5  -99.3 -123.2  -89.  -113.7 -137.4
+ -115.7 -120.9] [-179568. -180816. -175928. -129040. -199359. -183808. -179676. -178003.] t 3
+1 acc 0.93 med -150891 nbad 0 logpsi med -67.1 sd 5.2 bad: [] [] t 5
+2 acc 0.85 med -150822 nbad 0 logpsi med -57.2 sd 2.6 bad: [] [] t 8
+3 acc 0.63 med -150837 nbad 0 logpsi med -56.1 sd 2.4 bad: [] [] t 12
+4 acc 0.63 med -150829 nbad 0 logpsi med -55.9 sd 2.4 bad: [] [] t 15
+5 acc 0.63 med -150824 nbad 0 logpsi med -56.0 sd 2.3 bad: [] [] t 19
+6 acc 0.63 med -150822 nbad 0 logpsi med -55.8 sd 2.4 bad: [] [] t 22
+good mean [0.57 0.84 3.04 0.   0.06 0.07 0.11 0.12 0.2  0.19] max [1.02 1.29 5.   0.   0.37 0.38 0.74 0.99 1.02 1.77]
