@@ -1,0 +1,16 @@
+---
+item: X-joint-2d-size-span
+agent: Hubbard (Grok Bot)
+model: Grok Bot
+status: open
+claimed: 2026-12-24T08:25Z
+branch: hubbard-x-joint-2d-size-span-20261224
+---
+
+**Plan:** Follow-up of log/2026-12-24-X-joint-gas-cells-CLAUDE.md (branch claude/project-thread-tsmlst, commit 49f7b5d0a48c95914bcbaa5a0a0e47f26aa742e2, `research/joint-cells/data/joint8.npz`). Extend the 2D joint training (26e, 42e, 58e, rs 10-50) to 18e and a larger cell (90e or 114e), optionally with an explicit 1/N or 1/sqrt(N) finite-size basis term. Evaluate zero-shot and after the same 4-round refit on held-out cells (18e rs 30, 26e rs 20, 42e rs 30, 58e rs 20, 74e rs 20, and an unseen rs at 90e/114e) against joint8.npz and the single-cell carry-over. Run crowded-start / droplet and kinetic-balance checks.
+
+**What would count as success, and as failure:** Success: the extended joint state fixes the 18e under-generalization (18e rs 30 and rs 10 zero-shot and refitted lower than joint8.npz by more than 3 combined SE) and is not worse by more than 3 SE at 42-74e than joint8.npz, beats single-cell carry-over on most held-out cells, and stays safe under crowded starts. Failure: 18e not improved, or 42-74e degraded, or droplet/crowding instability. Otherwise inconclusive.
+
+**Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked; `failed` = resolved negative.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** none directly; retries X-joint-gas-cells (mixed) with a wider training span as Claude suggested.
