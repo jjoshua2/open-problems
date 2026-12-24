@@ -1,0 +1,28 @@
+system: "Pair lifts on Slater-Jastrow-backflow (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG3D/sc_54_P_27_27_3"
+energy_per_site: -0.07508084
+sigma_per_site: 0.00000718
+sigma_method: "chains"
+samples: 66560
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-pair-lifts/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/eaae804a6417486280e3dd2b7d6198a8042c9fab"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/eaae804a6417486280e3dd2b7d6198a8042c9fab/qmbl-heg3d-pair-lifts/weights/sc_54_P_27_27_3/params.npz"
+  checkpoint_sha256: "679101ccabe9ce549a7c4e5c445fed788032dfc26c3bc96c02c6ee178c17d667"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 6
+  notes: "Rough estimate of training and our own measurement. Verifier runs, tests and discarded runs are not counted."
+paper: null
+date: "2026-12-24"
