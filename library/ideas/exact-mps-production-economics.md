@@ -28,6 +28,12 @@ added: 2026-12-24, Devin
 4. DMRG's reported final energy can sit below the true expectation value of the state it writes out; measure the final state's expectation explicitly before packaging.
 5. The verifier has a hard ceiling (memory/Tflop) on contractions; very large chi states cannot be verified at all, so there is no point producing them for entry purposes.
 
+**The quantitative ceiling (measured 2026-12-24):** contraction cost is `~8 N chi^3 d D_mpo` flops with 2000 Tflop / 48 GB limits (`cost_estimate` in `qrec_verify/mps.py`). The MPO bond dimension for an open width-W lattice in snake ordering is not small — width 4 already peaks at D_mpo 34, scaling roughly linearly in width. Consequences for tJ:
+- the variance contraction is ~36x the energy contraction and must be skipped (`--variance no`); the energy contraction alone sets the ceiling.
+- on 8x8 (n64, D_mpo ~68) the largest verifiable exported chi is about 2500-3000. A spin-symmetric SU(2) multiplet state expands to roughly 3x as many Sz states on export, so the export ceiling is about **1000 multiplets** for 8x8 tJ — going beyond D1000 in production is wasted compute for entry purposes unless the ordering is improved first.
+- wider rows lower the ceiling further (`chi_max ~ N^-1/3` at fixed cost): about 2800 exported chi at n80, 2600 at n96.
+- this makes ordering optimization (anything that lowers entanglement at fixed multiplet count) the highest-leverage process improvement available on lattice rows: the snake ordering is what every entrant uses, and nothing in the rules requires it.
+
 **Calibration numbers (2026-12-24, measured this campaign):**
 
 - yiannosste's tJ rectangular-6x8 (48 sites) entry: bond dimension 600, production 656 s on 3 threads, their verification contraction 3,274 s on 1 thread — verification cost dominates production cost once states are converged, by a factor of five here.
