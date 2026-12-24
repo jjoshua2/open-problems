@@ -15,31 +15,37 @@ x is an operator acting on the two determinants, divided by the two determinants
 - **First sum:** backflow moves each electron to the mean of where it goes under the pair forces. The next order says that two electrons of opposite spin also move *together*: T couples their momenta along the line between them, S widens each one's position. T and S are smooth functions of the bare distance with 40 numbers in all.
 - **Second sum:** pairs of opposite spin lifted from occupied waves k, l just below the Fermi surface to empty waves K, L just above it, with the same total momentum. They describe collisions that lie further back in time. One number for each class of lifts (lift energy, momentum transfer, shells), 102 in all.
 - No product of an up and a down determinant can hold either sum. Both change the zeros of the state.
-- **Parameters:** 3,262. **Training:** stochastic reconfiguration with 2,048 walkers on 4 CPU cores, 145 steps at this density: 40 for the backflow part, 52 with the first sum, 37 with both sums, 16 with the waves of the spin density. The numbers of the second sum take damped Newton steps, because ordinary steps move them only 2% of the way.
+- **Parameters:** 3,262. **Training:** stochastic reconfiguration with 2,048 walkers (145 steps: 40 for the backflow part, 52 with the first sum, 37 with both sums, 16 with the waves of the spin density), then 80 steps with 4,096 walkers in which every direction is scaled by the measured curvature of the energy (`train/newton.py`). The weights are the mean over the last 40 steps.
 - **Provenance:** the backflow part starts from the weights of our 58-electron state at rs 5 (three-electron features, another Claude session of the same account), carried to 26 electrons by a rule and trained again. The rest is new here.
 
 `state.py` is the whole state. The trainer, the checks and a short account of the physics are in the same folder.
 
 ## Measurement
 
-**-85728.8 ± 1.5**: two full runs with the sampler, gates and statistics of verifier v1.14.3 (128 chains, 65,536 samples each), combined by its own rule. The runs agree within 0.44 standard errors.
+**-85737.8 ± 1.2**: two full runs with the sampler, gates and statistics of verifier v1.14.3 (128 chains, 65,536 samples each), combined by its own rule. The runs agree within 0.43 standard errors.
 
 | Run | Samples | Energy | R-hat |
 |---|---:|---:|---:|
-| first sampler | 65,536 | -85728.2 ± 2.2 | 1.0100 |
-| second sampler | 65,536 | -85729.5 ± 2.2 | 1.0121 |
+| first sampler | 65,536 | -85738.4 ± 1.7 | 1.0098 |
+| second sampler | 65,536 | -85737.3 ± 1.7 | 1.0125 |
 
-Both runs qualify, with status `warn` and `warn`. Gates that warn: R-hat 1.0100 and 1.0121 (warning above 1.01, failure above 1.05); Hill tail index 2.49 and Hill tail index 2.08 for the local energy (a heavy tail from positions next to a zero).
+Both runs qualify, both with status `warn`. Gates that warn: R-hat 1.0098 and 1.0125 (warning above 1.01, failure above 1.05); Hill tail index 2.38 and Hill tail index 2.72 for the local energy (a heavy tail from positions next to a zero).
 
 Two parts of the verifier were replaced to make the runs fast on a CPU, and both are checked in the log: the local energy comes from our own exact Laplacian (compared with the verifier's own on recorded samples), and log|psi| inside the sampler from a compiled copy of `state.py` (compared on random configurations). **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` passes.
 
-The listed variational value is -85336.2 ± 1.4. Our other open entry for this instance, [#45](https://github.com/quantum-many-body-leaderboard/open-problems/pull/45), is a different state at -85481.6 ± 3.6.
+The listed variational value is -85336.2 ± 1.4. Our other open entry for this instance, [#45](https://github.com/quantum-many-body-leaderboard/open-problems/pull/45) at -85510.7 ± 18.4, is a different state.
 
-**What the terms are worth** (own sampling, end of training): -85649 ± 4 with the backflow part alone, -85680 ± 1.5 with the first sum, -85724 ± 2 with both sums, -85726.5 ± 1.8 with the waves of the spin density. On 10,240 shared samples the first sum lowered the energy by 33.6 ± 5.0. Our fixed-node projection with ordinary pair-backflow zeros gives -85653 ± 5, the lowest energy such zeros allow. This state is below it, so its zeros are better.
+**What the terms are worth** (own sampling, end of ordinary training): -85649 ± 4 with the backflow part alone, -85680 ± 1.5 with the first sum, -85724 ± 2 with both sums, -85726.5 ± 1.8 with the waves of the spin density. On 10,240 shared samples the first sum lowered the energy by 33.6 ± 5.0.
 
-A fixed-node projection that starts from this state (before the waves of the spin density) reaches -85743 ± 2, so its own zeros allow about 17 less than its energy.
+**Why the training rule matters here.** After ordinary training the energy looked converged at -85728.8 ± 1.5 (two full runs). The longest waves of the spin density were still wrong: they cost so little energy that ordinary training hardly moves them. The new steps lowered the energy by 9, and `<S^2>`, 0 in a singlet, from 1.1 to 0.5.
 
-No electron stays trapped: 2,048 uniform random starts and 252 tight clusters of 4 to 26 electrons all came back to the usual energies.
+A fixed-node projection that started from the state before these steps reached -85743 ± 2, so little is left to gain.
+
+Our fixed-node projection with ordinary pair-backflow zeros gives -85653 ± 5, the lowest energy such zeros allow. This state is below it, so its zeros are better.
+
+**Our own sampler**, from random starts and with a different move, gives -85736.6 ± 1.2 (65,536 samples).
+
+No electron stays trapped: 2,048 uniform random starts all came back to the usual energies, and so did 252 tight clusters of 4 to 26 electrons.
 
 ## AI involvement
 
