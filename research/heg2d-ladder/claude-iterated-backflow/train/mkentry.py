@@ -46,7 +46,7 @@ md=f"""# HEG2D/{inst}: repeated backflow with three-electron terms
 | 1 | all-electron moves | {A['seed']} | {A['n_samples']:,} | {F(A)} | {st(A)} |
 | 2 | one-electron moves (second sampler) | {C['seed']} | {C['n_samples']:,} | {F(C)} | {st(C)} |
 
-They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.
+They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.{I.get('check','')}
 
 **Two changes to the verifier's code**, to make this possible on a CPU. The local energy came from our own hand-written forward Laplacian. It equals the verifier's to {ld:.0e} Ha on 64 samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. The samplers, burn-in, gates and statistics are the verifier's own. Finite differences of psi confirm the kinetic energy on 256 samples of each run. The unchanged program loads the state and returns the same log|psi| on 16 configurations.
 
