@@ -1,0 +1,127 @@
+MAG GEOMETRY 1/5 16 16 halo 36
+MAG GEOMETRY 1/5 20 20 halo 36
+MAG GEOMETRY 1/5 24 24 halo 36
+MAG GEOMETRY 1/5 8 8 halo 36
+MAG GEOMETRY 1/5 10 10 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 1/5 -124013/200000 [256, 400, 576, 64, 100]
+MAG GEOMETRY 2/5 16 16 halo 36
+MAG GEOMETRY 2/5 20 20 halo 36
+MAG GEOMETRY 2/5 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 2/5 -551301/1000000 [256, 400, 576]
+MAG GEOMETRY 1/2 16 16 halo 36
+MAG GEOMETRY 1/2 20 20 halo 36
+MAG GEOMETRY 1/2 24 24 halo 36
+MAG GEOMETRY 1/2 8 32 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 1/2 -528931/1000000 [256, 400, 576, 256]
+MAG GEOMETRY 3/5 16 16 halo 36
+MAG GEOMETRY 3/5 20 20 halo 36
+MAG GEOMETRY 3/5 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 3/5 -526311/1000000 [256, 400, 576]
+MAG GEOMETRY 7/10 16 16 halo 36
+MAG GEOMETRY 7/10 20 20 halo 36
+MAG GEOMETRY 7/10 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 7/10 -282089/500000 [256, 400, 576]
+MAG GEOMETRY 4/5 16 16 halo 36
+MAG GEOMETRY 4/5 20 20 halo 36
+MAG GEOMETRY 4/5 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 4/5 -313827/500000 [256, 400, 576]
+MAG GEOMETRY 1 10 10 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 1 -768701/1000000 [100]
+DIAGONAL PROVED GEOMETRY 200 bonds floor S.S/site -1123447/1600000
+TILE 8 16 PO parent 8 32 NN,NNN/internal,seam [(496, 16), (480, 32)]
+RESULT J1J2/rectangular-8x16_128_PO_0.5 -528931/1000000 -0.528931
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.2 -124013/200000 -0.620065
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.3 -585683/1000000 -0.585683
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.4 -551301/1000000 -0.551301
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.5 -528931/1000000 -0.528931
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.6 -526311/1000000 -0.526311
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.7 -282089/500000 -0.564178
+TILE 10 10 OO parent 20 20 NN,NNN/internal,seam [(720, 80), (648, 152)]
+RESULT J1J2/square_100_O_0.8 -313827/500000 -0.627654
+RESULT J1J2/square_100_P_0.1 -1367472097978834483/2107109654476400000 -0.6489800353169757
+RESULT J1J2/square_100_P_1.2 -1454611/1600000 -0.909131875
+RESULT J1J2/square_100_P_1.5 -17916451/16000000 -1.1197781875
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.2 -124013/200000 -0.620065
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.3 -585683/1000000 -0.585683
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.4 -551301/1000000 -0.551301
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.5 -528931/1000000 -0.528931
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.6 -526311/1000000 -0.526311
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.7 -282089/500000 -0.564178
+TILE 12 12 OO parent 24 24 NN,NNN/internal,seam [(1056, 96), (968, 184)]
+RESULT J1J2/square_144_O_0.8 -313827/500000 -0.627654
+TILE 8 8 OO parent 16 16 NN,NNN/internal,seam [(448, 64), (392, 120)]
+RESULT J1J2/square_64_O_0.2 -124013/200000 -0.620065
+TILE 8 8 OO parent 16 16 NN,NNN/internal,seam [(448, 64), (392, 120)]
+RESULT J1J2/square_64_O_0.5 -528931/1000000 -0.528931
+TILE 8 8 OO parent 16 16 NN,NNN/internal,seam [(448, 64), (392, 120)]
+RESULT J1J2/square_64_O_0.8 -313827/500000 -0.627654
+RESULT J1J2/square_64_P_0.1 -273841887816382403/420482652012400000 -0.6512560898904977
+TOTAL 22 new 18 improved 4

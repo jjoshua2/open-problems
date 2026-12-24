@@ -1,0 +1,99 @@
+MAG GEOMETRY 1/5 16 16 halo 36
+MAG GEOMETRY 1/5 20 20 halo 36
+MAG GEOMETRY 1/5 24 24 halo 36
+MAG GEOMETRY 1/5 8 8 halo 36
+MAG GEOMETRY 1/5 10 10 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 1/5 -124013/200000 [256, 400, 576, 64, 100]
+MAG GEOMETRY 2/5 16 16 halo 36
+MAG GEOMETRY 2/5 20 20 halo 36
+MAG GEOMETRY 2/5 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 2/5 -551301/1000000 [256, 400, 576]
+MAG GEOMETRY 1/2 16 16 halo 36
+MAG GEOMETRY 1/2 20 20 halo 36
+MAG GEOMETRY 1/2 24 24 halo 36
+MAG GEOMETRY 1/2 8 32 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 1/2 -528931/1000000 [256, 400, 576, 256]
+MAG GEOMETRY 3/5 16 16 halo 36
+MAG GEOMETRY 3/5 20 20 halo 36
+MAG GEOMETRY 3/5 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 3/5 -526311/1000000 [256, 400, 576]
+MAG GEOMETRY 7/10 16 16 halo 36
+MAG GEOMETRY 7/10 20 20 halo 36
+MAG GEOMETRY 7/10 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 7/10 -282089/500000 [256, 400, 576]
+MAG GEOMETRY 4/5 16 16 halo 36
+MAG GEOMETRY 4/5 20 20 halo 36
+MAG GEOMETRY 4/5 24 24 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 4/5 -313827/500000 [256, 400, 576]
+MAG GEOMETRY 1 10 10 halo 36
+  sector (1, 1, 1) dimension 1731: positive
+  sector (1, 1, -1) dimension 1539: positive
+  sector (1, -1, 1) dimension 1568: positive
+  sector (1, -1, -1) dimension 1632: positive
+  sector (-1, 1, 1) dimension 1568: positive
+  sector (-1, 1, -1) dimension 1632: positive
+  sector (-1, -1, 1) dimension 1568: positive
+  sector (-1, -1, -1) dimension 1632: positive
+MAG PROVED 1 -768701/1000000 [100]
+DIAGONAL PROVED GEOMETRY 200 bonds floor S.S/site -1123447/1600000
+TILE 8 16 PO parent 8 32 NN,NNN/internal,seam [(496, 16), (480, 32)]
+RESULT J1J2/rectangular-8x16_128_PO_0.5 -528931/1000000 -0.528931
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_j1j2_transfer/transfer.py", line 129, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_j1j2_transfer/transfer.py", line 117, in main
+    X,Y=(8,16) if bc=='PO' else (isqrt(n),isqrt(n));assert X*Y==n;parent=tile_check(X,Y,bc);lo=floors[h];method='MAG finite torus + twirled product tile'+(' + exact affine midpoint' if h==F(3,10) else '')
+                                                                         ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_j1j2_transfer/transfer.py", line 52, in tile_check
+    nx=1 if bc[0]=='P' else 2;ny=1 if bc[1]=='P' else 2;L1,L2=nx*X,ny*Y;E=edges(X,Y,bc);parent=edges(L1,L2,'PP');counts=[]
+                                      ~~^^^
+IndexError: string index out of range
