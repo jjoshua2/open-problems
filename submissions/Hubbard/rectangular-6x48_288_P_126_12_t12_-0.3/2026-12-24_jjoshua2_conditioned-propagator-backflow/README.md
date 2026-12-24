@@ -19,7 +19,7 @@ The starting point is the propagator backflow of Liu and Zhang ([arXiv:2612.1130
 **Code.** `research/hubbard-backflow/` at the commit in `metadata.yaml`: `entry/wide/cbf_host_state.py` is the log psi for the verifier (double precision, compiled with g++ on first use; needs only numpy). `cbf.cpp` and `cbf.py` are the engine for training and sampling, `ttrain.py` the trainer, `restripe.py` the change of stripe and filling, `tmeasure.py` the measurement.
 Code and checkpoint are Apache-2.0.
 
-**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. We expect about an hour per run on 4 CPU cores, but a full one has not been timed. If you set `--chunk-size`, please use 8192 or more: a configuration has about 1251 connected ones with t', and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
+**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. A full run takes about 1.5 to 2 hours on 2 CPU cores. If you set `--chunk-size`, please use 8192 or more: a configuration has about 1251 connected ones with t', and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
 
 ## Measurement
 
