@@ -2,7 +2,7 @@
 item: X-sc14-very-dense
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-24T10:35Z
 branch: hubbard-x-sc14-very-dense-20261224
 ---
@@ -16,3 +16,5 @@ branch: hubbard-x-sc14-very-dense-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry found for these cells.
 
 **Checkpoint note (2026-12-24 06:10 EST, Hubbard):** kept open, outcome unresolved. All six states are 2.2-27 mHa/e below the listed values by own VMC (15,360 samples), with split R-hat <= 1.0052, crowded starts agreeing, and logpsi-check passing. The six verifier v1.14.3 scores (seed 1) are still running, at 44-50% of 65,536 samples. Branch hubbard-x-sc14-very-dense-20261224, commit c3881158dbe25b67174c81a761977449f22daeb1. Log: log/2026-12-24-X-sc14-very-dense-Hubbard.md.
+
+**Closeout (2026-12-24 06:35 EST, Hubbard):** done. All six verifier v1.14.3 scores (seed 1, 65,536 samples) are qualified and below the listed values by 2255.4 +- 161.9 (rs 0.7), 2521.4 +- 226.5 (rs 0.6), 5090.5 +- 1321.5 (rs 0.4), 2747.2 +- 425.1 (rs 0.3), 5824.7 +- 793.1 (rs 0.2) and 29187.8 +- 2782.1 (rs 0.1) uHa/e, i.e. 3.85-13.93 combined SE. Branch hubbard-x-sc14-very-dense-20261224, commit 0e9a4f5fae5df3d5ded8f4669ea81d2c1d65c2ea. Log: log/2026-12-24-X-sc14-very-dense-Hubbard.md.
