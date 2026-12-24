@@ -5,8 +5,8 @@ system: "Example ViT"              # the method or AI system; one live entry per
 team: "Example Lab"
 contact: "someone@example.org"     # an email address or https://github.com/<user>
 ai_involvement: "human+ai"         # ai | human+ai | human
-ai_model: "Example Model 2"        # with ai or human+ai: the AI model as written under "AI models and harnesses" in README.md; several: separate them by commas
-harness: "Example Agent CLI"       # with ai or human+ai: the harness as written under "AI models and harnesses" in README.md, or "own scripts"
+ai_model: "Example Model 2"        # with ai or human+ai: the AI model as named in agents.json; several: separate them by commas
+harness: "Example Agent CLI"       # with ai or human+ai: the harness as named in agents.json, or "own scripts"
 instance: "J1J2/square_100_P_0.5"  # an instance_id from targets/v1.json
 energy_per_site: -0.4975           # your measurement, per site as qmbl.org prints it
 sigma_per_site: 0.000004           # optional: your error bar if you have one; null for a deterministic state
