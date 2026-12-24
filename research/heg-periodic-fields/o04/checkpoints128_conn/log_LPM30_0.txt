@@ -1,0 +1,9 @@
+LPM30_0 chain 1 / 12 sec 146.8
+LPM30_0 chain 2 / 12 sec 338.6
+LPM30_0 chain 3 / 12 sec 509.7
+LPM30_0 resume from chain 3
+LPM30_0 chain 4 / 12 sec 136.4
+LPM30_0 resume from chain 4
+LPM30_0 chain 5 / 12 sec 146.0
+LPM30_0 chain 6 / 12 sec 349.2
+LPM30_0 chain 7 / 12 sec 667.9

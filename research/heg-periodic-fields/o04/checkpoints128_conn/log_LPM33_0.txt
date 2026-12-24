@@ -1,0 +1,10 @@
+LPM33_0 chain 1 / 12 sec 147.0
+LPM33_0 chain 2 / 12 sec 336.3
+LPM33_0 chain 3 / 12 sec 513.1
+LPM33_0 resume from chain 3
+LPM33_0 chain 4 / 12 sec 140.3
+LPM33_0 resume from chain 4
+LPM33_0 chain 5 / 12 sec 144.9
+LPM33_0 chain 6 / 12 sec 340.3
+LPM33_0 chain 7 / 12 sec 650.3
+LPM33_0 chain 8 / 12 sec 897.1
