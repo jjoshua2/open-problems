@@ -1,0 +1,28 @@
+system: "Stripe SJB + Lanczos step (Devin)"
+team: "Alex Kaplan / Devin"
+contact: "https://github.com/alkaplan"
+ai_involvement: "ai"
+ai_model: "Devin (Cognition AI)"
+harness: "Devin"
+instance: "Hubbard/rectangular-6x48_288_P_120_8"
+energy_per_site: -0.82188917
+sigma_per_site: 0.0000334
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "u8-nf120/host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/tree/69c9eb982cae90e006adb96946b7d7d0eea40ed2"
+  checkpoint_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/raw/69c9eb982cae90e006adb96946b7d7d0eea40ed2/u8-nf120/state.npz"
+  checkpoint_sha256: "66be830ab8c032670a7d41dbd65efebb597c4e0b07dc7a7742678f53bc69d1bd"
+  licence: "Apache-2.0"
+compute:
+  hardware: "1x NVIDIA H100 80GB (verifier measurements, Modal), 1x NVIDIA T4 (SR optimisation and local VMC)"
+  gpu_hours: 14
+  cpu_core_hours: null
+  notes: "about 11.7 H100-hours of verifier measurements (7.8 for the three Lanczos seeds, 1.6 for a diagnostic measurement of the SR state, 2.3 lost to a workspace shutdown and a pilot), plus a few T4-hours of SR and local VMC"
+paper: null
+date: "2026-12-16"

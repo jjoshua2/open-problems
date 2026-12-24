@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/J1J2/square_100_O_0.8/2026-12-14_marvin-he_tenpy-dmrg",
+ "instance_id": "J1J2/square_100_O_0.8",
+ "system": "Two-site DMRG (TeNPy)",
+ "team": "Marvin He",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.5",
+ "harness": "Claude Code",
+ "energy_per_site": -0.517146191033,
+ "sigma_per_site": null,
+ "remeasured": {
+  "energy_per_site": -0.5171461910328476,
+  "sigma_per_site": 0,
+  "agreement_sigmas": 0
+ },
+ "measured": "2026-12-21",
+ "verifier": "op-verify 1 (qrec_verify v1.14)",
+ "target_at_measurement": {
+  "energy_per_site": -0.5156825,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "Chen, Newhouse, Chen, Luo & Soljačić, ANTN: Bridging Autoregressive Neural Networks and Tensor Networks for Quantum Many-Body Simulation, Adv. Neural Inf. Process. Syst. 36 (NeurIPS 2023), 450-476, doi:10.52202/075280-0022, arXiv:2304.01996"
+ },
+ "gap_at_measurement": -0.0028383569987345415,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 1593781888,
+   "energy_per_site": -0.5171461910328476,
+   "sigma_per_site": 0,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": null,
+   "wall_s": 811.288709038985,
+   "state_hash": "73b85e6c9705d9f87b9bec9a75175473b7cb62583dd7c6eecc4e27afd945e2ed",
+   "variant": null,
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  },
+  {
+   "seed": 1878659867,
+   "energy_per_site": -0.5171461910328476,
+   "sigma_per_site": 0,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": null,
+   "wall_s": 796.7755396860011,
+   "state_hash": "73b85e6c9705d9f87b9bec9a75175473b7cb62583dd7c6eecc4e27afd945e2ed",
+   "variant": null,
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  }
+ ],
+ "compute": {
+  "hardware": "Apple M5 Pro laptop (4 threads, 24 GB memory)",
+  "gpu_hours": 0,
+  "cpu_core_hours": 36,
+  "notes": "4 threads times wall time over every bond dimension."
+ },
+ "licence": "MIT AND CC-BY-4.0",
+ "links": {
+  "code": "https://github.com/Marvin-He/qmbl-mps/tree/76d085d8d41fa7d25eeffd3a82b6ce8becfa5e32",
+  "checkpoint": "https://zenodo.org/records/24723156/files/J1J2_square_100_O_0.8_chi2048.h5",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/J1J2_square_100_O_0.8_2026-12-14_marvin-he_tenpy-dmrg.h5",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/12"
+ }
+}
