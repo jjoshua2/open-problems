@@ -1,0 +1,35 @@
+parity kernels vs packaged entry: spread 1.977e-07
+parity entry form vs kernels: spread 8.139e-07
+inverse check 1.0339817890780978e-10 samples 512
+('all', 0.98) mean B -12.6 max -1.6 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.9) mean B -229.6 max -181.2 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.7) mean B -1949.9 max -1822.5 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.5) mean B -5725.1 max -5538.6 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -14.5 max 1.1 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -14.0 max 1.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -13.8 max 3.1 fractions [0.004 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -13.8 max 2.0 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -14.2 max 1.0 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -14.5 max 0.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -14.0 max 1.4 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -14.4 max 4.3 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.1) mean B -20.8 max -7.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.6 max -5.1 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -21.4 max -5.5 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.9 max -1.0 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -21.4 max -7.9 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -21.0 max -1.5 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.9 max -8.7 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.5 max -3.6 fractions [0. 0. 0.] not invertible 0 ok
+maps failing 0
+
+90b30: ordinary log weight 327.7 +- 8.4, highest 352.7; 108 droplets
+  round 1: outside 7, above 0, droplets of 4 or more left 7, log weight -3187 to 348.7  370s
+  round 2: outside 4, above 0, droplets of 4 or more left 3, log weight -3082 to 352.1  748s
+  round 3: outside 3, above 0, droplets of 4 or more left 3, log weight -3082 to 353.7  1225s
+  round 4: outside 2, above 0, droplets of 4 or more left 2, log weight -3069 to 347.4  1671s
+  round 5: outside 1, above 0, droplets of 4 or more left 1, log weight -3047 to 344.5  2222s
+  round 6: outside 1, above 0, droplets of 4 or more left 1, log weight -3037 to 347.0  2792s
+
+kinetic tail: plain -5.8 +- 6.1; top 0.003 exactly -13.0 +- 6.0
+packaged direct baseline: -31859.25 +- 1.41 (7680 samples, R-hat 1.0023, stuck 0)

@@ -1,0 +1,6 @@
+keep/90b30/f1: 7680 samples, E -31905.96 +- 1.01 (chains), 0.96 (independent); sd 84.5; split R-hat 1.0020; autocorrelation [ 0.13   0.02   0.018 -0.02  -0.006]; halves -31906.22 -31905.71; kinetic forms differ 5.37 +- 11.47; stuck 0
+keep/90b30/f2: 7680 samples, E -31903.85 +- 1.10 (chains), 1.00 (independent); sd 87.8; split R-hat 1.0016; autocorrelation [ 0.148  0.029 -0.016  0.015 -0.004]; halves -31904.06 -31903.65; kinetic forms differ -16.89 +- 11.80; stuck 0
+combined -31905.0 +- 0.74
+keep/90b30/f1: 7680 samples, E -31905.96 +- 1.01 (chains), 0.96 (independent); sd 84.5; split R-hat 1.0020; autocorrelation [ 0.13   0.02   0.018 -0.02  -0.006]; halves -31906.22 -31905.71; kinetic forms differ 5.37 +- 11.47; stuck 0
+keep/90b30/f2: 7680 samples, E -31903.85 +- 1.10 (chains), 1.00 (independent); sd 87.8; split R-hat 1.0016; autocorrelation [ 0.148  0.029 -0.016  0.015 -0.004]; halves -31904.06 -31903.65; kinetic forms differ -16.89 +- 11.80; stuck 0
+combined -31905.0 +- 0.74

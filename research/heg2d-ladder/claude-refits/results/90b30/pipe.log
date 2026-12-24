@@ -1,0 +1,23 @@
+90b30 round 1
+sampled state -31860.70 +- 2.17 sd 111.8 n 3840
+linear+eta         Q 0.00 held-out gain -16.61 +- 1.19 ESS 0.74 shift 1e-06 step 0.6
+all                Q 0.00 held-out gain -39.55 +- 2.75 ESS 0.35 shift 3e-04 step 1.0
+saved runs/90b30/n1.npz [3.31, 0.0, 6.42, 1.0, 0.0, 3.98, 1.43, 0.26, 0.95, -0.16, -0.2, -0.21, -0.19, -0.15] tri 4.088 eta0 [ 0.0024 -1.3051]
+90b30 round 2
+sampled state -31895.63 +- 1.99 sd 103.9 n 3840
+linear+eta         Q 0.00 held-out gain -2.98 +- 0.64 ESS 0.94 shift 3e-02 step 1.0
+all                Q 0.00 held-out gain -3.83 +- 1.03 ESS 0.92 shift 3e-02 step 1.0
+saved runs/90b30/n2.npz [3.32, 0.0, 6.44, 1.0, 0.0, 7.68, 2.66, 0.55, 1.05, -0.12, -0.18, -0.2, -0.19, -0.15] tri 3.979 eta0 [ 0.0031 -1.3053]
+90b30 round 3
+sampled state -31903.62 +- 1.28 sd 84.3 n 7680
+linear+eta         Q 0.00 held-out gain -0.55 +- 0.43 ESS 0.80 shift 1e-05 step 0.6
+all                Q 0.00 held-out gain -0.54 +- 0.49 ESS 0.86 shift 1e-03 step 0.6
+saved runs/90b30/n3.npz [3.32, 0.0, 6.34, 1.0, 0.0, 7.17, 2.42, 0.44, 0.97, -0.17, -0.22, -0.23, -0.21, -0.16] tri 3.979 eta0 [-0.0047 -1.3295]
+round 3 adds nothing clear, final is keep/90b30/c2.npz
+keep/90b30/f1: 7680 samples, E -31905.96 +- 1.01 (chains), 0.96 (independent); sd 84.5; split R-hat 1.0020; autocorrelation [ 0.13   0.02   0.018 -0.02  -0.006]; halves -31906.22 -31905.71; kinetic forms differ 5.37 +- 11.47; stuck 0
+keep/90b30/f2: 7680 samples, E -31903.85 +- 1.10 (chains), 1.00 (independent); sd 87.8; split R-hat 1.0016; autocorrelation [ 0.148  0.029 -0.016  0.015 -0.004]; halves -31904.06 -31903.65; kinetic forms differ -16.89 +- 11.80; stuck 0
+combined -31905.0 +- 0.74
+round 3 adds nothing clear, final is keep/90b30/c2.npz
+keep/90b30/f1: 7680 samples, E -31905.96 +- 1.01 (chains), 0.96 (independent); sd 84.5; split R-hat 1.0020; autocorrelation [ 0.13   0.02   0.018 -0.02  -0.006]; halves -31906.22 -31905.71; kinetic forms differ 5.37 +- 11.47; stuck 0
+keep/90b30/f2: 7680 samples, E -31903.85 +- 1.10 (chains), 1.00 (independent); sd 87.8; split R-hat 1.0016; autocorrelation [ 0.148  0.029 -0.016  0.015 -0.004]; halves -31904.06 -31903.65; kinetic forms differ -16.89 +- 11.80; stuck 0
+combined -31905.0 +- 0.74

@@ -1,0 +1,4 @@
+sampled state -31903.62 +- 1.28 sd 84.3 n 7680
+linear+eta         Q 0.00 held-out gain -0.55 +- 0.43 ESS 0.80 shift 1e-05 step 0.6
+all                Q 0.00 held-out gain -0.54 +- 0.49 ESS 0.86 shift 1e-03 step 0.6
+saved runs/90b30/n3.npz [3.32, 0.0, 6.34, 1.0, 0.0, 7.17, 2.42, 0.44, 0.97, -0.17, -0.22, -0.23, -0.21, -0.16] tri 3.979 eta0 [-0.0047 -1.3295]
