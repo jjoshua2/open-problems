@@ -14,12 +14,12 @@ score = [json.load(open(f)) for f in scores]; ec = info["exact"][0] - info["hf"]
 gates = lambda s: "; ".join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s["gates"] if g["status"] != "pass") or "none"
 table = "\n".join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site']:.6f} ± {s['sigma_per_site']:.6f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {gates(s)} |" for s in score)
 out = f"{root}/submissions/HEG3D/{cell}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
-short = "" if min(s["n_samples"] for s in score) >= 65536 else "Runs with fewer than 65,536 samples are shorter than the official ones.\n"; polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
+short = "" if min(s["n_samples"] for s in score) >= 65536 else "\nRuns with fewer than 65,536 samples are shorter than the official ones.\n"; polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
 open(out + "/README.md", "w").write(f"""# Pair amplitude to second order on HEG3D/{cell}
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies are hartree per electron, errors one standard error.
 
-Energy {E:.6f} ± {S:.6f}, from our own sampling. The best listed value is {info['listed'][0]:.6f} ± {info['listed'][1]:.6f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.{info.get('note', '')}
+Energy {E:.7f} ± {S:.7f}, from our own sampling. The best listed value is {info['listed'][0]:.7f} ± {info['listed'][1]:.7f}. {info['exact'][2]} {info['exact'][0]:.6f} ± {info['exact'][1]:.6f}, so this state misses {miss(E):.2f}% of the correlation energy and the listed one {miss(info['listed'][0]):.1f}%.{info.get('note', '')}
 
 **Idea.** In ring (random-phase) theory the ground state is a sum over two particle-hole pairs with energies d and d'. A trial state keeps a polynomial in d and d'. Order 0 is the pair function, order 1 (d + d') is backflow, order 2 has two terms: d d' is the correlated motion of two electrons, d² + d'² is a second-order backflow. Ring theory also gives the share of the correlation energy that each term takes, with no fitted number, and says that the two second-order terms are what the usual states lack most in the dense gas.
 
@@ -46,7 +46,6 @@ Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's o
 | seed | samples | energy | status | gates that did not pass outright |
 |---|---|---|---|---|
 {table}
-
 {short}
 
 ## Checks

@@ -14,6 +14,7 @@
 #           K + L = k + l;  one number l_c per class c = (k^2, l^2, K^2, L^2, |K-k|^2, |L-k|^2) of lifts over the Fermi surface
 # Like and unlike spins have their own numbers everywhere.  In the random-phase theory of the gas, u, y, s and t are the first terms of the
 # exact pair amplitude in powers of the two particle-hole energies: constant, d + d', d^2 + d'^2 and d d'.
+import functools
 import itertools
 import math
 import numpy as np
@@ -92,6 +93,17 @@ def build(instance, rule=True):                                                 
             if not k.any(): wave[0, a, 0] = 1; continue
             m, sg = next((m, sg) for m in range(h) for sg in (1, -1) if np.allclose(occ[0][m], sg * b * k)); wave[0, a, 1 + m] = .5; wave[1, a, 1 + h + m] = -.5 * sg
         wave = wave.reshape(-1, n[0])
+
+        @functools.lru_cache
+        def transfers(classes):
+            """the lifts sorted by transfer q = K - k = l - L: for every q (one of each pair +-q) the orbitals k and their empty waves k + q, up to the class number classes, and the class of k with
+            the partner l = -k' in the same list (classes: no such lift).  R(-K <- -k) is the complex conjugate of R(K <- k), so both spins use the same list"""
+            i, j, K, Q, c = lift[lift[:, 4] < classes].T; o, e = full.astype(int), emp.astype(int); minus = np.array([np.where((o == -a).all(1))[0][0] for a in o]); back = np.array([np.where((e == -a).all(1))[0][0] for a in e]); q = e[K] - o[i]
+            first = q[np.arange(len(q)), (q != 0).argmax(1)] > 0; i, K, j, Q = np.where(first, i, minus[i]), np.where(first, K, back[K]), np.where(first, minus[j], j), np.where(first, back[Q], Q); q = np.where(first[:, None], q, -q)          # l = -k' goes to -(k' + q)
+            _, q = np.unique(q, axis=0, return_inverse=True); q = q.ravel(); F = len(e); legs = np.unique(np.concatenate([q * n[0] * F + i * F + K, q * n[0] * F + j * F + Q])); s, a = legs // (n[0] * F), legs % (n[0] * F)
+            place = np.arange(len(legs)) - np.searchsorted(s, s); m = place.max() + 1; orb, wav, on = np.zeros((s[-1] + 1, m), int), np.zeros((s[-1] + 1, m), int), np.zeros((s[-1] + 1, m)); orb[s, place], wav[s, place], on[s, place] = a // F, a % F, 1.
+            at = lambda i, K: place[np.searchsorted(legs, q * n[0] * F + i * F + K)]; table = np.full((s[-1] + 1, m, m), classes); table[q, at(i, K), at(j, Q)] = c; table[q, at(j, Q), at(i, K)] = c; used, wav = np.unique(wav, return_inverse=True)
+            return orb, wav.reshape(orb.shape), on, table, emp[used]
     turn = cossin if rule else lambda f: (jnp.cos(f), jnp.sin(f))
 
     def grid(w, v):
@@ -114,9 +126,12 @@ def build(instance, rule=True):                                                 
             A = jnp.concatenate([2 / N * (cl * f + sl * o) @ one.T for f, o in zip(C, S)], 1); V = jnp.concatenate([jnp.einsum("ig,fga->ifa", 2 / N * (sl * f - cl * o), one[:, :, None] * g[:low]) for f, o in zip(C, S)], 1)
             U = U + jnp.einsum("ifa,fh,iha->", V, v, V) + jnp.einsum("if,fh,ih->", A, a, A)
         U = U + sum(contact(jnp.sqrt((nearest(r[i] - r[j], L, cn)**2).sum(1)), ty).sum() for ty, (i, j) in enumerate(pairs))
-        if not pair_tensors: return U, X, Z, None
-        tau = tuple(((c[i, :m4] * c[j, :m4] + s[i, :m4] * s[j, :m4]) * (2 / N * t)) @ gg[:m4] for (i, j), t in zip(pairs, w["t"]))
-        return U, X, Z, tau
+        if not pair_tensors: return U, X, Z, None, None
+        i, j = pairs[0]; tau = ((c[i, :m4] * c[j, :m4] + s[i, :m4] * s[j, :m4]) * (2 / N * w["t"][0])) @ gg[:m4]
+
+        def unlike(e0, e1):                                                                                               # sum_ij e0_i tau e1_j over unlike pairs
+            f, h = ([((e @ g[:m4].T) * x[I, :m4]).sum(0) for x in (c, s)] for e, I in zip((e0, e1), mine)); return 2 / N * w["t"][1] @ (f[0] * h[0] + f[1] * h[1])
+        return U, X, Z, tau, unlike
 
     def slopes(w, v, a, r):
         """gradients and Laplacians of the same sums, and the pair tensors; derivatives along the 3 N coordinates are the last axis.  Every sum depends on r only through the separations r_ij"""
@@ -159,20 +174,20 @@ def build(instance, rule=True):                                                 
         det M may vanish while psi does not.  Everything is written with M' = M + z e_i e_k^T, z = +-1, at the largest element of the inverse: M' is well conditioned,
         det M = v det M', and inverse(M) = B + (column a)(row o) / v.  No formula below divides by v.  B: inverse of M' with the column a behind it."""
         m = n[t]; k = np.concatenate([occ[t], empty]); k6 = k[:, sym[0]] * k[:, sym[1]] * np.where(sym[0] == sym[1], 1., 2.); h = len(occ[t])
-        al, be = X[mine[t]] @ k.T, Z[mine[t]] @ k6.T; e = jnp.exp(-be); a, o = keep(e * jnp.cos(al), e * jnp.sin(al)); M = jnp.concatenate([jnp.ones((m, 1)), a[:, :h], o[:, :h]], 1)
+        al, be = X[mine[t]] @ k.T, Z[mine[t]] @ k6.T; e = jnp.exp(-be); a, o = turn(al); a, o = keep(e * a, e * o); M = jnp.concatenate([jnp.ones((m, 1)), a[:, :h], o[:, :h]], 1)
         B = jnp.linalg.inv(jax.lax.stop_gradient(M)); at = jnp.argmax(jnp.abs(B)); hit = (jnp.arange(B.size) == at).reshape(B.shape) * 1.; z = jnp.where((B * hit).sum() < 0, -1., 1.)
         M = M + z * hit.T; sg, ld = jnp.linalg.slogdet(M); B = jnp.linalg.inv(M); col = z * B @ hit.sum(0); return k, k6, h, a, o, sg, ld, jnp.concatenate([B, col[:, None]], 1), hit.sum(1) @ B, 1 - hit.sum(1) @ col
 
     def lifted(q):
-        """the lifts k1, k2 -> K, Q with their numbers, and the empty waves they use"""
+        """the lifts by transfer (see transfers) with their numbers 2 l / N, and the empty waves they use"""
         if "l" not in q: return None, np.zeros((0, 3))
-        k1, k2, K, Q, cls = lift[lift[:, 4] < q["l"].shape[0]].T; used, K = np.unique(np.concatenate([K, Q]), return_inverse=True); K, Q = K.reshape(2, -1); return (k1, k2, K, Q, 2 / N * q["l"][cls]), b * emp[used]
+        orb, wav, on, table, used = transfers(q["l"].shape[0]); return (orb, wav, on, 2 / N * jnp.concatenate([q["l"], jnp.zeros(1)])[table]), b * used
 
     def both(f, m):                                                                                                       # (real and imaginary rows) x (real and imaginary columns) -> complex product, real part first
         a, c = f[:m], f[m:]; k = f.shape[1] // 2; return jnp.concatenate([a[:, :k] - c[:, k:], a[:, k:] + c[:, :k]], 1)
 
     def value(q, w, r):
-        U, X, Z, tau = sums(w, q["v"], q["a"], r); sign, ln, D, rat = 1., U, [], []; lift, empty = lifted(q)
+        U, X, Z, tau, unlike = sums(w, q["v"], q["a"], r); sign, ln, D, rat = 1., U, [], []; lift, empty = lifted(q)
         for t in (0, 1):
             m = n[t]
             if m == 0: continue
@@ -181,18 +196,18 @@ def build(instance, rule=True):                                                 
             if lift: f = jnp.concatenate([a[:, h:], o[:, h:]], 1); W = wave @ B; rat.append(both(v * W[:, :m] @ f + jnp.outer(W[:, m], row @ f), m))     # v R(K <- k), real and imaginary part
         P, one, first = 1., [], 0                                                                                         # correlated motion: d_a^i d_b^j acts on the determinants
         for G, row, v in D:
-            m = len(row); i, j = np.triu_indices(m, 1); T = tau[0][first:first + len(i)][:, at6]; first += len(i); x = np.arange(m); dg, na = G[x, :, x], G[:, :, m]; ri, rj = row[i][:, None], row[j][:, None]
+            m = len(row); i, j = np.triu_indices(m, 1); T = tau[first:first + len(i)][:, at6]; first += len(i); x = np.arange(m); dg, na = G[x, :, x], G[:, :, m]; ri, rj = row[i][:, None], row[j][:, None]
             two = lambda F, H: ((T @ F[:, :, None])[:, :, 0] * H).sum(); Dij, Dji = G[i, :, j], G[j, :, i]           # sum T_ab H_a F_b
             one.append((v * dg + na * row[:, None], v, two(v * dg[j] + na[j] * rj, dg[i]) + two(dg[j], na[i] * ri) - two(v * Dji + na[j] * ri, Dij) - two(Dji, na[i] * rj)))
         if len(D) == 1: P = D[0][2] + one[0][2]
         else:
-            (e0, v0, l0), (e1, v1, l1) = one; T = tau[1].reshape(n[0], n[1], 6)[:, :, at6]; P = v0 * v1 + l0 * v1 + l1 * v0 + (jnp.einsum("ijab,ia->jb", T, e0) * e1).sum()
-        if lift: k1, k2, K, Q, cl = lift; m = rat[0].shape[1] // 2; P = P + (cl * (rat[0][k1, K] * rat[1][k2, Q] - rat[0][k1, m + K] * rat[1][k2, m + Q])).sum()
+            (e0, v0, l0), (e1, v1, l1) = one; P = v0 * v1 + l0 * v1 + l1 * v0 + unlike(e0, e1)
+        if lift: orb, wav, on, C = lift; f, g = (jnp.stack([R[orb, wav], R[orb, R.shape[1] // 2 + wav]]) * on for R in rat); P = P + ((C @ g[..., None])[..., 0] * f).sum()
         return sign * jnp.sign(P), ln + jnp.log(jnp.abs(P))
 
     def closed(q, w, r):
         """gradient and Laplacian of ln|psi|.  Names d. and l. are gradients (the 3 N coordinates are the last axis) and Laplacians."""
-        _, X, Z, _ = sums(w, q["v"], q["a"], r, False); grad, lap, JX, JZ, LX, LZ, tables = slopes(w, q["v"], q["a"], r); lift, empty = lifted(q); S, rat = [], []; ein = jnp.einsum
+        _, X, Z, *_ = sums(w, q["v"], q["a"], r, False); grad, lap, JX, JZ, LX, LZ, tables = slopes(w, q["v"], q["a"], r); lift, empty = lifted(q); S, rat = [], []; ein = jnp.einsum
         for t in (0, 1):
             m, I = n[t], mine[t]
             if m == 0: continue
@@ -233,9 +248,8 @@ def build(instance, rule=True):                                                 
             x, y = np.arange(n[0]), np.arange(n[1]); i, j = x[:, None], y[None]; d0, d1 = de0.reshape(n[0], 3, N, 3), de1.reshape(n[1], 3, N, 3); lP = lv0 * (v1 + l1) + lv1 * (v0 + l0) + ll0 * v1 + ll1 * v0 + 2 * (dv0 @ dv1 + dl0 @ dv1 + dl1 @ dv0) + (le0 * F0).sum() + (le1 * F1).sum()
             lP = lP + 2 * (de0.reshape(-1, E) * (T.transpose(0, 2, 1, 3).reshape(3 * n[0], -1) @ de1.reshape(-1, E))).sum() + ein("ijab,ia,jb->", LT, e0, e1) + 2 * ((K0.sum(1) * d0[x, :, x]).sum() - (K0 * d0[i, :, n[0] + j]).sum() + (K1 * d1[j, :, i]).sum() - (K1.sum(0) * d1[y, :, n[0] + y]).sum())
         if lift:
-            k1, k2, K, Q, cl = lift; m = rat[0][0].shape[1] // 2
-            re0, im0, re1, im1 = (tuple(f[k, c] for f in s) for s, k, c in ((rat[0], k1, K), (rat[0], k1, m + K), (rat[1], k2, Q), (rat[1], k2, m + Q)))
-            for sg, (f, df, lf), (g, dg, lg) in ((1., re0, re1), (-1., im0, im1)): P = P + sg * cl @ (f * g); dP = dP + sg * ((cl * g) @ df + (cl * f) @ dg); lP = lP + sg * cl @ (lf * g + f * lg + 2 * (df * dg).sum(1))
+            orb, wav, on, C = lift; (f, df, lf), (g, dg, lg) = ([jnp.stack([R[orb, wav], R[orb, R.shape[1] // 2 + wav]]) * on.reshape(on.shape + (1,) * (R.ndim - 2)) for R in s] for s in rat)
+            Cf, Cg = ((C @ x[..., None])[..., 0] for x in (f, g)); P = P + (Cg * f).sum(); dP = dP + vec(Cg, df) + vec(Cf, dg); lP = lP + (Cg * lf).sum() + (Cf * lg).sum() + 2 * ((C @ dg) * df).sum()
         return grad + dP / P, lap + lP / P - dP @ dP / P**2
 
     # The rule gives the exact gradient and the exact sum of the second derivatives (Laplacian), which is all that a kinetic energy uses; single second
