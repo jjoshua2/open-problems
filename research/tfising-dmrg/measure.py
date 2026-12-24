@@ -7,7 +7,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('state'); ap.add_argument('seed'
 ap.add_argument('--n', type=int, default=256); ap.add_argument('--gap', type=int, default=2); ap.add_argument('--threads', default='4'); ap.add_argument('--inst'); ap.add_argument('--out'); a = ap.parse_args()
 os.environ['OMP_NUM_THREADS'] = a.threads; here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here)
 import numpy as np, vmcc
-z = np.load(a.state); L, h = int(z['L']), float(z['h']); g = vmcc.Geo(L, int(z['K']), 10 ** 6); st = vmcc.State(g, {k: z[k] for k in vmcc.KEYS}); rng = np.random.default_rng(a.seed)
+z = np.load(a.state); L, h = int(z['L']), float(z['h']); g = vmcc.Geo(L, int(z['K']), 10 ** 6); st = vmcc.State(g, vmcc.params(z, g)); rng = np.random.default_rng(a.seed)
 X = rng.choice(np.array([-1, 1], np.int8), (a.chains, g.N)); S = rng.integers(1, 2 ** 63, a.chains, dtype=np.uint64); t = time.time(); tr = []
 for k in range(8): st.sweep(X, S, a.burn // 8); tr.append(st.eloc(X, h).mean())
 E = []; 

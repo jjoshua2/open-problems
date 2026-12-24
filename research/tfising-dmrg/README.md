@@ -15,4 +15,17 @@ Check: 4x4 at h = 3 gives -50.1866238827 in double precision (exact: -50.1866238
 
 ## 21x21: a sampled state
 
-DMRG is too expensive there. `vmcc.py` optimises log psi(s) = 1/2 s.J.s + sum_R [a.u_R + c.tanh(B u_R + b_R)], where u_R = log cosh of 16 filters of 7x7 spins around site R. `kern.cpp` holds the compiled kernels (`g++ -O3 -march=native -ffast-math -fopenmp -shared -fPIC -o kern.so kern.cpp -lmvec -lm`, needs AVX-512), `vmc.py` is the same state in JAX, `transfer.py` starts a large lattice from a trained small one, `state.py` is what the official verifier loads, and `measure.py` measures a state from random spins.
+DMRG is too expensive there. The state is positive, with s = +1 or -1 on the sites:
+
+    log psi(s) = 1/2 s.J.s + sum_R [ a.u_R + c.tanh(B u_R + b_R) ] + log 2cosh( m.s + sum_R d.tanh(t_R) )
+
+t_R are 16 linear filters of the 7x7 spins around site R and u_R = log cosh(t_R). The last term lets the state describe both magnetised sectors, which it needs for h < 3.
+
+- `vmcc.py` optimises it with stochastic reconfiguration, using the compiled kernels of `kern.cpp` (`g++ -O3 -march=native -mprefer-vector-width=512 -ffast-math -fopenmp -shared -fPIC -o kern.so kern.cpp -lmvec -lm`, needs AVX-512).
+- `transfer.py` starts a large lattice from a trained small one. `vmc.py` is the state in JAX, and `state.py` is what the official verifier loads.
+- `measure.py` measures a state from random spins and compares local energies with the verifier's own operator. `refpsi.py` writes the reference for `logpsi-check`.
+- `states21/` holds the 21x21 states.
+
+    python vmcc.py 21 2.9 runs/w21_2.9 --init START.npz --steps 300 --mu 0 --gap 2 --diag 1e-6 --eval 40 --threads 4
+
+**The damping matters most.** Going from `--diag 1e-3` to `1e-6` of the mean diagonal, solved in double precision, took the variance on 11x11 at h = 2.9 from 0.033 to 0.0013 with the same parameters. Networks with twice the filters or 9x9 windows gained nothing at the old damping.

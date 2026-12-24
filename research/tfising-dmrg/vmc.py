@@ -39,7 +39,9 @@ class Model:
     def theta(s, p, x):         # x (..., N)
         y = jnp.concatenate([x, jnp.zeros_like(x[..., :1])], -1); return y[..., s.nbr] @ p['W']
     def logpsi(s, p, x):
-        return .5 * jnp.einsum('...i,...i->...', x @ s.Jm(p), x) + s.g(p, s.theta(p, x), p['b'][s.site]).sum(-1)
+        return .5 * jnp.einsum('...i,...i->...', x @ s.Jm(p), x) + s.g(p, s.theta(p, x), p['b'][s.site]).sum(-1) + (s.lc(x @ p['m'][s.site] + (jnp.tanh(s.theta(p, x)) @ p['d']).sum(-1)) if 'd' in p else 0.)
+    @staticmethod
+    def lc(t): t = jnp.abs(t); return t + jnp.log1p(jnp.exp(-2 * t))      # logpsi alone knows the odd part (m, d); the optimiser is vmcc.py
     def cache(s, p, x):
         t = s.theta(p, x); return t, s.g(p, t, p['b'][s.site]), x @ s.Jm(p)
     def dflip(s, p, x, t, g0, jx, i):       # one sample; change of log psi when site i flips (i scalar)
