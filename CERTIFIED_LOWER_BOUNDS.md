@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**321 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**394 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -712,3 +712,84 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_64_P_28_8 | -33891/40000 = -0.847275 t | -33891/625 | HUB-PQG-EXT12 | ready |
+
+
+## HEG2D-SMEAR — original finite two-dimensional jellium lower bounds (73 new instances)
+
+[Exact proof, rational checker, official metadata, and independent replay](https://github.com/jjoshua2/open-problems/tree/71f76eb125e2182121a573e1391a3722ab6f60fe/research/certified-heg2d-smear), pinned at `71f76eb125e2182121a573e1391a3722ab6f60fe`. [Machine-readable exact registry](https://github.com/jjoshua2/open-problems/blob/71f76eb125e2182121a573e1391a3722ab6f60fe/research/certified-heg2d-smear/registry.json). Covers all 69 square and 4 triangular Gamma instances at upstream 8f93cdc52874c5da118c520485f6ce9b5d2eda16. For a finite 2D periodic Coulomb gas, isotropic three-dimensional shell smearing (only a proof device; physical electrons remain in the plane) yields positive Fourier modes, compact nonnegative interaction deficit and explicit self/background restoration: $V/N \ge -\sqrt{AB}/r_s$. Optimizing rational shell weights gives certified coefficient 5553638227/5000000000, stronger than uniform-ball coefficient $\sqrt{216/175}$. Combine with exact spin-resolved Pauli kinetic minima and outward rational rounding. Independent Fraction replay reproduced every row byte-for-byte and the independently reconstructed reciprocal geometry audit matched all rows (maximum floating cross-check discrepancy 3.55e-14). This is wider lower-bound coverage, not a new official QMBL score, global frontier claim or claim about phase. Distinct-instance total 394.
+
+| QMBL instance | Certified lower E/electron (Ha) | Certified stored total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 8858709233/250000000 | 79728383097/125000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_18_P_9_9_0.5 | -89942689/250000000 | -809484201/125000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_18_P_9_9_1 | -40331657/62500000 | -362984913/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_18_P_9_9_2 | -21950427/50000000 | -197553843/25000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_5 | -5731003/31250000 | -120351063/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_10 | -101384407/1000000000 | -2129072547/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_20 | -53114293/1000000000 | -1115400153/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_30 | -35947771/1000000000 | -754903191/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_40 | -27162669/1000000000 | -570416049/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_21_P_21_0_75 | -2927493/200000000 | -61477353/200000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_0.1 | 8188555869/200000000 | 106451226297/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_0.5 | -139453059/1000000000 | -1812889767/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_1 | -36889193/62500000 | -479559509/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_5 | -201325507/1000000000 | -2617231591/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_10 | -105867759/1000000000 | -1376280867/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_20 | -54235131/1000000000 | -705056703/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_30 | -36445921/1000000000 | -473796973/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_26_P_13_13_50 | -22006353/1000000000 | -286082589/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_5 | -182491241/1000000000 | -6752175917/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_10 | -101159193/1000000000 | -3742890141/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_20 | -5305799/100000000 | -196314563/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_30 | -35922747/1000000000 | -1329141639/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_40 | -27148593/1000000000 | -1004497941/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_37_P_37_0_75 | -14633461/1000000000 | -541438057/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_0.1 | 37334515029/1000000000 | 784024815609/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_0.5 | -17736477/62500000 | -372466017/31250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_1 | -626309731/1000000000 | -13152504351/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_5 | -202768813/1000000000 | -4258145073/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_10 | -53114293/500000000 | -1115400153/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_20 | -27162669/500000000 | -570416049/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_30 | -36486013/1000000000 | -766206273/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_42_P_21_21_50 | -11010393/500000000 | -231218253/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_5 | -181920767/1000000000 | -10369483719/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_10 | -50508287/500000000 | -2878972359/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_20 | -10604467/200000000 | -604454619/200000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_30 | -35906901/1000000000 | -2046693357/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_40 | -169623/6250000 | -9668511/6250000 | HEG2D-SMEAR | ready |
+| HEG2D/square_57_P_57_0_75 | -7315463/500000000 | -416981391/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_1 | -301346819/500000000 | -8739057751/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_5 | -201824169/1000000000 | -5852900901/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_10 | -4239697/40000000 | -122951213/20000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_20 | -27133149/500000000 | -786861321/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_30 | -36459773/1000000000 | -1057333417/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_58_P_29_29_50 | -1100567/50000000 | -31916443/25000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_5 | -91224181/500000000 | -6294468489/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_10 | -101148473/1000000000 | -6979244637/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_20 | -5305531/100000000 | -366081639/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_30 | -8980389/250000000 | -619646841/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_40 | -27147923/1000000000 | -1873206687/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_69_P_69_0_75 | -14633271/1000000000 | -1009695699/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_1 | -615049039/1000000000 | -22756814443/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_5 | -40463677/200000000 | -1497156049/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_10 | -106115979/1000000000 | -3926291223/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_20 | -27148593/500000000 | -1004497941/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_30 | -36473501/1000000000 | -1349519537/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_74_P_37_37_50 | -11008141/500000000 | -407301217/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_90_P_45_45_30 | -7294529/200000000 | -65650761/20000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_5 | -182071709/1000000000 | -20574103117/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_10 | -10105431/100000000 | -1141913703/100000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_20 | -53031769/1000000000 | -5992589897/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_30 | -17955547/500000000 | -2028976811/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_40 | -13571019/500000000 | -1533525147/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_113_P_113_0_75 | -14631597/1000000000 | -1653370461/1000000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_1 | -607918111/1000000000 | -34651332327/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_5 | -50508287/250000000 | -2878972359/125000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_10 | -10604467/100000000 | -604454619/50000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_20 | -54279359/1000000000 | -3093923463/500000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_30 | -18232789/500000000 | -1039268973/250000000 | HEG2D-SMEAR | ready |
+| HEG2D/square_114_P_57_57_50 | -2201343/100000000 | -125476551/50000000 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_16_P_16_0_30 | -35890631/1000000000 | -35890631/62500000 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_91_P_91_0_30 | -140291/3906250 | -12766481/3906250 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_91_P_91_0_40 | -1696497/62500000 | -154381227/62500000 | HEG2D-SMEAR | ready |
+| HEG2D/triangular_169_P_169_0_30 | -35911627/1000000000 | -6069064963/1000000000 | HEG2D-SMEAR | ready |
