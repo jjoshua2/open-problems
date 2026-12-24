@@ -180,3 +180,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 - Whether a pull request is open was read from the upstream repository's git references, not from its page.
 - Raw data files and code were not re-run or checked.
 - Upstream comments were read only in part. A maintainer's note on a pull request may be missing here.
+
+## Machine-readable certified lower bounds
+
+[Best verified lower-bound index](BEST_CERTIFIED_LOWER_BOUNDS.md) and [CSV](BEST_CERTIFIED_LOWER_BOUNDS.csv) select the strongest exact floor per instance from the [full historical registry](CERTIFIED_LOWER_BOUNDS.md). The index is a pinned reproducible snapshot; regenerate with [the generator](generate_best_lower_bounds.py) when the registry advances.
