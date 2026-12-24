@@ -46,11 +46,11 @@ extern "C" void logpsi(const int8_t *x, int nc, int ns, double *re, double *im) 
       for (int i = 0; i < N; i++) c[i] = int(row(k)[i]) + row(k + 1)[i] + row(k + 2)[i] > 0 ? 1 : -1; int s = 0; for (int i = 0; i < N; i++) s += c[i];
       if (s) std::copy(row(k), row(k) + N, c.begin());
       while (e < nc) { int g = Slot::diff(row(e), c.data(), u, d); if (g < 0 || g > (s ? 4 : 1)) break; e++; } }
-    if (e - k < 3) { lone.push_back(k++); continue; } start.push_back(k); start.push_back(e); centre.push_back(c); k = e; }
+    if (e - k < 3) { lone.push_back(k++); continue; } for (int p = k; p < e; p += 64) { start.push_back(p); start.push_back(std::min(e, p + 64)); centre.push_back(c); } k = e; }     // pieces of 64 rows, to share the work between cores
   bool chain = int(lone.size()) == nc && nc <= 4096; if (chain && int(slots.size()) < nc) slots.resize(nc);
 #pragma omp parallel
   { std::unique_ptr<Slot> own;
-#pragma omp for schedule(dynamic, 4) nowait
+#pragma omp for schedule(dynamic, 1) nowait
     for (int g = 0; g < int(centre.size()); g++) { if (!own) own.reset(new Slot); own->load(centre[g].data()); for (int k = start[2 * g]; k < start[2 * g + 1]; k++) { Val v; if (!own->eval(row(k), v)) { own->load(row(k)); v = own->base; } put(k, v); } }
 #pragma omp for schedule(dynamic, 8)
     for (int l = 0; l < int(lone.size()); l++) { int k = lone[l]; if (chain) { if (!slots[k]) { slots[k].reset(new Slot); slots[k]->load(row(k)); } put(k, slots[k]->get(row(k))); } else { if (!own) own.reset(new Slot); own->load(row(k)); put(k, own->base); } }
