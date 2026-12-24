@@ -66,7 +66,7 @@ if __name__ == "__main__":
         "engine: local energy of phi    %.1e" % largest(c[:, 0], q["E"]),
         "gradient %.1e" % largest(g, np.reshape(q["grad"], (-1, 2 * N))),
     )
-    D, T0 = nw.dressing(c[None, :, 0], np.full((1, 1), N / 5), c[None, :, 3])
+    D, T0 = nw.dressing(c[None, :, 0], np.full((1, 1), N / 5), c[None, :, 3], 0.0)
     D[4] = D[1] / 4
     v = jnp.asarray(nw.settings(D, T0))
     u = jax.lax.map(lambda y: nw.A(P, F, v, y), X)

@@ -100,15 +100,17 @@ def form(D, T0, T=None):
     return [D[0] if T is None else T, D[1], T0, D[3], D[4]]  # the factor as a row for mover.h
 
 
-def dressing(E, g2, near):
-    """a factor for a plain state from its own samples of the local energy, |grad log psi|^2 and q (nearness to a zero), nothing fitted.
+def dressing(E, g2, near, n):
+    """a factor for a plain state from its own samples of the local energy, |grad log psi|^2, q (nearness to a zero) and the part of the local energy that
+    diverges at the zeros; nothing fitted.
 
     T = d N / (20 t), t = kinetic energy per electron: the inverse energy of five quanta of the mean zero-point motion (4 t / d each).
+    h = typical value of n, about the kinetic energy of free electrons.  Any other value makes a narrow dent or ridge at every zero, T (h - n) deep.
     """
     T = 2 * N / (20 * K * g2.mean())
     md = np.median(E)
     w = 11 * 1.4826 * np.median(np.abs(E - md))
-    return np.array([T, w, md, 15 * np.median(near), 0.0]), 0.7 * T
+    return np.array([T, w, md, 15 * np.median(near), np.median(n)]), 0.7 * T
 
 
 # ---------------------------------------------------------------- the factor in JAX (parameter derivatives); its settings as smooth parameters
@@ -193,11 +195,13 @@ def value(Pt, Pr, D, T0, x):
 
 def plain_statistics(Pt, xs):
     """what `dressing` needs from samples of a plain state"""
-    o = smooth.engine(Pt, RS).ev(xs)[0].reshape(-1, 6)
-    q = fn.cheap_pass(smooth.engine(Pt, RS), cheap.pack(C, Pt, {k: Pt[k] for k in OWN}), xs, False)[0].reshape(
-        len(o), -1
-    )
-    return o[:, 4], o[:, 3], q[:, 3]
+    s, x = smooth.engine(Pt, RS), xs.reshape(-1, 2 * N)
+    o = s.ev(x)[0]
+    q, g = fn.cheap_pass(s, cheap.pack(C, Pt, {k: Pt[k] for k in OWN}), x, False)
+    zeros = cheap.pack(C, Pt, {k: 0 * Pt[k] for k in OWN})
+    zeros[2] = 1e-9  # no contact term either: the gradient is that of log|D|
+    d = fn.cheap_pass(s, zeros, x, False)[1]
+    return o[:, 4], o[:, 3], q[:, 3], o[:, 4] - q[:, 0] - 2 * K * ((g - d) * d).sum(1)
 
 
 # ---------------------------------------------------------------- one step
