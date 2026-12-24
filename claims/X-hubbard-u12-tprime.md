@@ -32,3 +32,5 @@ branch: claude-u12-tprime-hubbard-20261223
 -0.1, 0.15 and the others are being compared. The states go on this branch's `runs` copy and in the log when done, to update those pull requests in place. **Mine:** all of 6x40, and 6x48 at t' = -0.5 to -0.3 and at 0.25.
 
 **Update 2026-12-24, 01:40 UTC:** all 13 of my cells are below the listed values on fresh samples, by 0.003 to 0.015. Numbers in log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md. Next on this claim: full verifier runs, and better 6x48 states at t' = -0.2, 0.2 and maybe 0.15 and -0.1 to update #203, #201, #200 and #202 in place.
+
+**Update 2026-12-24, 05:45 UTC:** two cells have passed two full verifier runs with the burn-in fix: 6x48 at t' = 0.25 with -0.669985(30) and 6x40 at -0.5 with -0.635823(46), both with a warning on heavy tails only. The other cells follow one after another, about 1.2 h (6x40) or 2 h (6x48) per run.
