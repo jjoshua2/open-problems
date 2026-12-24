@@ -577,3 +577,15 @@ Complete [fixed and joint weighted 3×3 gauge proofs, combined standalone v4, ex
 | HEG3D/sc_114_P_57_57_2 | -11369/100000 = -0.11369 Ha | -648033/50000 | HEG3D-CAR | ready |
 | HEG3D/sc_162_P_81_81_1 | 44357/100000 = 0.44357 Ha | 3592917/50000 | HEG3D-CAR | ready |
 | HEG3D/sc_246_P_123_123_1 | 5901/12500 = 0.47208 Ha | 725823/6250 | HEG3D-CAR | ready |
+
+## Attributed finite frontier improvements: Hubbard PQG and folded square SOS
+
+The [Hubbard external PQG audit](https://github.com/jjoshua2/open-problems/tree/89ad69fad3462bfe15ac692e0f2b94c0c22416e0/research/certified-hubbard-external-346726) reproduces detochenko's provisional [LeftToSolve #346726](https://github.com/lefttosolve2/open-math-agents/pull/346726), pinned head 233385b42ab8b2674d3e3724f8315071903efe11. Original run reproduced; independent exact dyadic integer Gram PSD and rational Fourier residual audit yields raw −0.8483646385728713/site and safe floor −169673/200000. Applies only to 8×8 P, 28+28, U/t=8; no automatic transfer to different size or filling. Archive includes source license/NOTICE, witness, checksums and exact verifier. Not our original result.
+
+The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/tree/008456c70624ce991145b2df282935f2a0f03fb9/research/certified-square-external-folded) adapts mrcoven94's external [LeftToSolve #277352](https://github.com/lefttosolve2/open-math-agents/pull/277352) witness to actual 12×12 and 16×16 periodic systems. The exact finite algebra differs from the original L≥64 proof: recalculate overlap signatures, stationarity identities and all incident bonds. Independent rerun reproduced both exact floors, including 3396 and 194 changed overlapping products. Source SHA and external credit retained; folded code is ours, original coefficients externally sourced. Metadata pinned at QMBL commit 8f93cdc52874c5da118c520485f6ce9b5d2eda16, blob 36bedf778300f1e2ada0f349ea91921e9fe61550 (144) and 9a23cc8ab43e47506ac94422124a34fb950b12b5 (256). This square proof does not certify the conditional Shastry mixture; its external dimer PSD is not independently replayed yet. All three rows supersede weaker original bounds but don't increase distinct instance count. Do not submit externally attributed coefficients as original.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_64_P_28_8 | -169673/200000 = -0.848365 t | -169673/3125 | HUB-PQG-EXT346726 | attributed verified |
+| Heisenberg/square_144_P | -35678994258411/52732537054262 = -0.6766030282536409 S·S | -10275550346422368/26366268527131 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+| Heisenberg/square_256_P | -35663913337461/52769343753914 = -0.6758453071498685 S·S | -18259923628780032/26384671876957 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
