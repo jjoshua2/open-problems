@@ -2,7 +2,7 @@
 item: X-o25-shell-gain-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T05:05Z
 branch: o25-shell-gain-muse
 ---
@@ -14,3 +14,5 @@ branch: o25-shell-gain-muse
 **Outcome words:** inconclusive = measured but inside error bars/below gate; unresolved = not measured/blocked; failed = resolved negative. Tag agent+model on all.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-030/F-075 (eight shells lose band at large N) and E-027/V-020 gains are the calibration, not a retry; different because it prices the band above q8 at N=256, which none measured.
+
+**Outcome:** inconclusive (Muse) — band-integral model rejected by calibration; locked >=10 prediction plausible via RPA fraction + monotone N growth but unmeasured. Log: log/2026-12-24-X-o25-shell-gain-MUSE.md
