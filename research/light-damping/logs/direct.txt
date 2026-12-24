@@ -1,0 +1,8 @@
+/home/claude/pm/c26b5/sr.npz                       E -150098.12 +- 3.67   spread 1312.5, outside 483 of 131072 (without cutting them -150099.55 +- 4.65), acceptance 0.65
+/home/claude/pm/c26b5/train.npz@avg                E -150184.63 +- 2.48   spread 895.8, outside 562 of 131072 (without cutting them -150220.61 +- 31.65), acceptance 0.62
+/home/claude/pm/d/a_2e-2_1.npz@avg                 E -150176.32 +- 2.61   spread 945.2, outside 546 of 131072 (without cutting them -150176.45 +- 2.91), acceptance 0.65
+/home/claude/pm/d/a_2e-2_2.npz@avg                 E -150181.72 +- 2.66   spread 955.9, outside 597 of 131072 (without cutting them -150183.94 +- 3.24), acceptance 0.65
+/home/claude/pm/d/a_2e-3_1.npz@avg                 E -150178.81 +- 2.68   spread 947.9, outside 569 of 131072 (without cutting them -150183.19 +- 3.90), acceptance 0.65
+/home/claude/pm/d/a_2e-3_2.npz@avg                 E -150177.55 +- 2.58   spread 937.5, outside 594 of 131072 (without cutting them -150178.90 +- 3.32), acceptance 0.65
+/home/claude/pm/d/a_2e-4_1.npz@avg                 E -150166.82 +- 2.67   spread 976.0, outside 496 of 131072 (without cutting them -150165.53 +- 4.26), acceptance 0.65
+/home/claude/pm/d/a_2e-4_2.npz@avg                 E -150168.41 +- 2.73   spread 974.8, outside 538 of 131072 (without cutting them -150220.54 +- 51.12), acceptance 0.65

@@ -1,0 +1,4 @@
+arm_s1_n40_3e-2.npz 0.0 +- 0.0 eff 1.00
+g1.npz 9.5 +- 1.6 eff 1.00
+arm_s1_n40_3e-3.npz -0.7 +- 2.3 eff 1.00
+arm_s1_n40_1e-3.npz -3.6 +- 2.2 eff 1.00

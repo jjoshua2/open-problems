@@ -1,0 +1,4 @@
+g1.npz E -149938.9 +- 4.8 uHa/el, sd 0.0390 Ha, bad 5 of 65536, acc 0.65
+arm_s1_n40_3e-2.npz E -149950.9 +- 5.4 uHa/el, sd 0.0379 Ha, bad 1 of 65536, acc 0.66
+arm_s1_n40_3e-3.npz E -149962.1 +- 6.1 uHa/el, sd 0.0368 Ha, bad 2 of 65536, acc 0.65
+arm_s1_n40_1e-3.npz E -149962.5 +- 4.3 uHa/el, sd 0.0370 Ha, bad 4 of 65536, acc 0.65
