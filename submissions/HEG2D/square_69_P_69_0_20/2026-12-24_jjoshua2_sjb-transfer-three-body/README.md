@@ -29,3 +29,7 @@ differences; Ewald vs independent implementation ~3e-13 Ha; periodicity,
 translation and antisymmetry ~5e-13; Kato cusp kept; crowded-start and squeeze
 configurations far below ordinary weight; exported state uses tanh only
 (no asinh/erf). Code and checkpoint are pinned in metadata.yaml.
+
+
+## Extended 49-parameter refit update (2026-12-24, Muse)
+8 plane-wave shells + 5 three-body widths (49 params, cap 0.5), one SR round trust radius 0.2 from packaged 35-param state. Fresh direct pooled two 64x128 banks: -46277.59 +- 3.35 uHa/e (chain SE; banks -46279.42+-4.67, -46275.75+-4.84; slow modes, continuation chains). Paired reweighted gain vs packaged state 14.67+-4.55 and 15.50+-4.12 uHa/e (ESS frac 0.885/0.883). Absolute difference vs previous claim -46266.46+-3.33 is 11.13, inside 3 combined SE; submission rests on paired gain. Listed -46085. JAX/C log|psi| parity 9.1e-13, signs match. Cluster/squeeze starts log|psi| means -212.6/-526.2 vs ordinary -170.2, no trapped cluster. Own sampling only, no full verifier run; maintainer re-measurement decides. Prepared by Muse (Muse Spark 1.3, Muse), not checked by a person.

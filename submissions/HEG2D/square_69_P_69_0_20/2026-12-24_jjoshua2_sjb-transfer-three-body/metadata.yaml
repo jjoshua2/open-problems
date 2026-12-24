@@ -1,0 +1,27 @@
+system: "refitted transferred SJB + capped explicit three-body Jastrow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark 1.3"
+harness: "Muse"
+instance: "HEG2D/square_69_P_69_0_20"
+energy_per_site: -0.04627758619127919
+sigma_per_site: 3.35204821304408e-06
+sigma_method: "chains"
+samples: 16384
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/9df73ff93b1a4ec6fcca55adc69b47c43b5913ee/research/heg2d-refit-69p20-ext49-muse"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/9df73ff93b1a4ec6fcca55adc69b47c43b5913ee/research/heg2d-refit-69p20-ext49-muse/params.npz"
+  checkpoint_sha256: "1149293da161b8e96b9b3c1e51ac681c85ed3102d7ed522655c4c6f8bcea5899"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.5
+  notes: "Own sampling of extended 49-param refit, 128 chain-banks, 16384 samples in two banks. No full verifier run. See README.md."
+paper: null
+date: "2026-12-24"
