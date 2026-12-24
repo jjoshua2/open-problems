@@ -15,14 +15,14 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **110** and have started **112** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **121** and have started **103** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 110 have an entry from us, 112 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 121 have an entry from us, 103 are started.">
 </picture>
 
-- **86 of the 110 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **87 of the 121 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
 - **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Our own sampling and short runs count as weaker evidence.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
@@ -38,21 +38,21 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-487 experiments are recorded, and 418 name an electron-gas cell size. 176 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+512 experiments are recorded, and 433 name an electron-gas cell size. 176 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 |  | 62 | 16 |  | 18 | 0.33% | 354 |
-| 3D gas | 249 | 249 | 19 | 24 | 3 |  | 27 | 0.58% | 96 |
-| Hubbard | 119 | 118 | 25 | 4 |  |  | 12 | 0.75% | 13 |
-| J1-J2 | 97 | 91 | 7 |  |  |  | 18 | 0.073% | 5 |
-| Heisenberg | 45 | 44 | 12 |  |  |  | 3 | 0.62% |  |
+| 2D gas | 73 | 73 |  | 62 | 19 |  | 18 | 0.33% | 362 |
+| 3D gas | 249 | 249 | 18 | 25 | 6 |  | 27 | 0.5% | 100 |
+| Hubbard | 119 | 118 | 16 | 13 |  |  | 12 | 0.76% | 21 |
+| J1-J2 | 97 | 91 | 7 |  |  |  | 18 | 0.079% | 6 |
+| Heisenberg | 45 | 44 | 13 | 1 | 1 |  | 3 | 0.46% |  |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 1 |
-| Transverse-field Ising | 24 | 24 | 16 | 5 | 5 |  |  | 0.00073% | 3 |
+| Transverse-field Ising | 24 | 24 | 16 | 5 | 5 |  |  | 0.00023% | 3 |
 | t-J | 10 | 10 |  | 1 |  |  | 3 | 0.33% | 3 |
 | Shastry-Sutherland | 9 | 9 |  |  |  |  | 1 |  |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
@@ -64,7 +64,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 55 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 59 on methods and tools are in none.
 
 </details>
 

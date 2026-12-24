@@ -148,12 +148,15 @@ def cells_named(text, dims):
 
 def ideas():
     """Every recorded experiment and log: (family, outcome, gas cells)."""
-    out = []
+    out, folded = [], set()
     for line in (ROOT / "data/experiments.jsonl").read_text().splitlines():
         x = json.loads(line)
         out.append((x["area"], x["outcome"], x["system"]))
+        folded.update(s["path"].split("/")[-1] for s in x["sources"] if s["path"].startswith("log/"))
     unread = []
     for f in sorted((ROOT / "log").glob("2*.md")):
+        if f.name in folded:   # already a row of experiments.jsonl
+            continue
         text = f.read_text()
         system, outcome = (re.search(rf"^{k}:\s*(.+)$", text, re.M) for k in ("system", "outcome"))
         if not (system and outcome):
