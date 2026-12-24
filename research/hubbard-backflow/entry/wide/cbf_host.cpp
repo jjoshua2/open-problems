@@ -16,7 +16,7 @@ static inline int sign(const Ch& c) { return c.sg; }
 #include <memory>
 static const int SLOTS = 512, REFRESH = 1000, WIN = 63;                  // chains kept; accepted moves between recomputations
 struct Value { double l; int sg; };
-struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last, last2; int age = 0, order = 1; bool ready = false; Value now{0, 1}; };    // last, last2: the two configurations asked most recently; ready: c is prepared for the move to last
+struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last, last2; int age = 0, order = 1; bool live = false; };    // last, last2: the two configurations asked most recently; live: c holds a configuration
                                                                                              // order: sign of the electrons' order in c against the order by site
 struct Host { Model m;
 #ifdef RESPONSE
@@ -25,6 +25,7 @@ struct Host { Model m;
 #else
   void init(Ch& c) const { c.init(&m); }
 #endif
+  std::vector<std::unique_ptr<Ch>> desk;                      // one per thread: work space for the chains, so that it stays in the cache
   std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<Kept> slot, local; long full = 0, step = 0, near = 0; };
 
 // sites where a and b differ, at most `most` of them; returns most + 1 when there are more
@@ -72,35 +73,47 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
   auto put = [&](int64_t r, Value v) { out[2 * r] = v.l; out[2 * r + 1] = v.sg < 0 ? M_PI : 0.0; };
   auto fresh = [&](Kept& k, const int8_t* y) {                // matrices of y from scratch
     if (!k.c) { k.c.reset(new Ch); h->init(*k.c); }
-    memcpy(k.c->s.data(), y, L); k.age = 0; k.order = 1; if (k.c->refresh()) return true; k.c.reset(); return false; };
+    memcpy(k.c->s.data(), y, L); k.age = 0; k.order = 1; return k.live = k.c->refresh(); };
   int at[4]; bool chains = n <= SLOTS && !(n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4);
   if (chains) {
     if (h->slot.empty()) h->slot.resize(SLOTS);
+    while ((int)h->desk.size() < omp_get_max_threads()) { h->desk.emplace_back(new Ch); h->init(*h->desk.back()); }
+    struct Lent { Ch *c, *d; Lent(Ch* c_, Ch* d_) : c(c_), d(d_) { if (c) c->lend(*d); } ~Lent() { if (c) c->lend(*d); } };
+    std::vector<int> turn; for (int w = 0; w < 2; w++) for (int64_t r = 0; r < n; r++) { const Kept& k = h->slot[r]; int d[2]; if ((k.live && differ(L, k.c->s.data(), &S[r * L], d, 2) <= 2) == (w == 1)) turn.push_back((int)r); }      // chains that moved cost most and go first
     #pragma omp parallel for schedule(dynamic, 1) reduction(+ : full, step, near)
-    for (int64_t r = 0; r < n; r++) {
-      Kept& k = h->slot[r]; const int8_t* y = &S[r * L]; Value v;
-      auto asked = [&](bool ready) { std::swap(k.last, k.last2); k.last.assign(y, y + L); k.ready = ready; };
-      if (k.c && near_value(*k.c, y, k.order, v)) { near++; asked(memcmp(y, k.c->s.data(), L)); k.now = v; put(r, v); continue; }
-      bool done = false; for (int w = 0; w < 2 && k.c && !done; w++) {       // the chain moved to one of the configurations asked before
+    for (int64_t q = 0; q < n; q++) { const int64_t r = turn[q];
+      Kept& k = h->slot[r]; const int8_t* y = &S[r * L]; Value v; if (!k.c) { k.c.reset(new Ch); h->init(*k.c); { Ch none; k.c->lend(none); } }
+      Lent lent(k.c.get(), h->desk[omp_get_thread_num()].get());
+      auto asked = [&]() { std::swap(k.last, k.last2); k.last.assign(y, y + L); };
+      if (k.live && near_value(*k.c, y, k.order, v)) { near++; asked(); put(r, v); continue; }
+      bool done = false; for (int w = 0; w < 2 && k.live && !done; w++) {       // the chain moved to one of the configurations asked before
         const std::vector<int8_t>& to = w ? k.last2 : k.last; int d[2]; Value u; if ((int)to.size() != L || !memcmp(k.c->s.data(), to.data(), L)) continue;
         if (differ(L, to.data(), y, d, 2) > 2) continue;
-        if (!w && k.ready) u = k.now; else if (k.ready = false, !near_value(*k.c, to.data(), k.order, u)) continue;
+        if (!near_value(*k.c, to.data(), k.order, u)) continue;
         if (!std::isfinite(u.l)) continue;
-        k.c->accept(); step++; k.order = u.sg * sign(*k.c); k.ready = false;
+        k.c->accept(); step++; k.order = u.sg * sign(*k.c);
         if (++k.age >= REFRESH) { std::vector<int8_t> t(to); if (!fresh(k, t.data())) break; }
-        if (near_value(*k.c, y, k.order, v)) { near++; asked(memcmp(y, k.c->s.data(), L)); put(r, v); done = true; }
+        if (near_value(*k.c, y, k.order, v)) { near++; asked(); put(r, v); done = true; }
       }
-      if (done) { k.now = v; continue; }
-      full++; asked(false); if (fresh(k, y)) put(r, {k.c->logpsi(), sign(*k.c)}); else put(r, {-INFINITY, 1});
+      if (done) continue;
+      full++; asked(); if (fresh(k, y)) put(r, {k.c->logpsi(), sign(*k.c)}); else put(r, {-INFINITY, 1});
     }
   } else {
-    const int64_t share = n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4 ? 2048 : 8;       // rows per thread at a time: unrelated rows are each computed from scratch
+    std::vector<int64_t> part(1, 0);                          // runs of rows with one parent (at most 4 sites from one row to the next); unrelated rows go eight at a time
+    std::vector<char> cut(n + 1, 1);
+    {
+      #pragma omp parallel for schedule(static)
+      for (int64_t r = 1; r < n; r++) { int d[4]; cut[r] = differ(L, &S[r * L], &S[(r - 1) * L], d, 4) > 4; }
+      for (int64_t r = 1; r <= n; r++) if (r == n || r - part.back() >= 2048 || (cut[r] && (r + 1 >= n || !cut[r + 1] || r - part.back() >= 8))) part.push_back(r); }
     if ((int)h->local.size() < omp_get_max_threads()) h->local.resize(omp_get_max_threads());
     #pragma omp parallel reduction(+ : full, near)
-    { Kept& k = h->local[omp_get_thread_num()]; bool have = (bool)k.c; std::vector<int8_t> par(L);      // a parent from the call before still serves
-      #pragma omp for schedule(dynamic, share)
-      for (int64_t r = 0; r < n; r++) {
-        const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
+    { Kept& k = h->local[omp_get_thread_num()]; bool have = k.live; std::vector<int8_t> par(L);      // a parent from the call before still serves
+      #pragma omp for schedule(dynamic, 1)
+      for (int64_t g = 0; g < (int64_t)part.size() - 1; g++) for (int64_t r = part[g]; r < part[g + 1]; r++) {
+        const int8_t* y = &S[r * L]; Value v; if (cut[r] && cut[r + 1]) {                 // on its own: the value and nothing else
+          if (!k.c) { k.c.reset(new Ch); h->init(*k.c); }
+          full++; memcpy(k.c->s.data(), y, L); have = k.live = false; if (k.c->refresh(true)) put(r, {k.c->logpsi(), sign(*k.c)}); else put(r, {-INFINITY, 1}); continue; }
+        if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
         const int8_t* from = y;                               // majority of three neighbouring rows: their parent, if it has the right electron numbers
         int mu = 0, md = 0; for (int i = 0; i < L; i++) { mu += y[i] & 1; md += y[i] >> 1; }
         for (int back = 0; back < 2 && from == y && n >= 3; back++) {      // site by site the commonest state among the next (or previous) rows: the parent, unless the window runs into another parent's rows

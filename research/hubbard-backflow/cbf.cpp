@@ -51,6 +51,20 @@ struct Model : Pars {
     hask = false; for (int q = 0; q < 40; q++) if (kap[q] != 0) hask = true;
   }
 };
+// y += sum_k f[k] A[id[k]] for rows of length w of a matrix with row length ld, eight rows at a time
+template <class R> static inline void mix(int w, int n, const R* A, size_t ld, const int* id, const R* f, R* __restrict y) {
+  int k = 0; for (; k + 8 <= n; k += 8) {
+    const R *a0 = A + id[k] * ld, *a1 = A + id[k + 1] * ld, *a2 = A + id[k + 2] * ld, *a3 = A + id[k + 3] * ld, *a4 = A + id[k + 4] * ld, *a5 = A + id[k + 5] * ld, *a6 = A + id[k + 6] * ld, *a7 = A + id[k + 7] * ld;
+    const R f0 = f[k], f1 = f[k + 1], f2 = f[k + 2], f3 = f[k + 3], f4 = f[k + 4], f5 = f[k + 5], f6 = f[k + 6], f7 = f[k + 7];
+    #pragma omp simd
+    for (int q = 0; q < w; q++) y[q] += f0 * a0[q] + f1 * a1[q] + f2 * a2[q] + f3 * a3[q] + f4 * a4[q] + f5 * a5[q] + f6 * a6[q] + f7 * a7[q]; }
+  for (; k + 2 <= n; k += 2) { const R *a0 = A + id[k] * ld, *a1 = A + id[k + 1] * ld; const R f0 = f[k], f1 = f[k + 1];
+    #pragma omp simd
+    for (int q = 0; q < w; q++) y[q] += f0 * a0[q] + f1 * a1[q]; }
+  if (k < n) { const R* a0 = A + id[k] * ld; const R f0 = f[k];
+    #pragma omp simd
+    for (int q = 0; q < w; q++) y[q] += f0 * a0[q]; }
+}
 template <class R> struct Chain {
   const Model* m; int L, N, C, KB; std::vector<int8_t> s; std::vector<R> T, Tr, TEr, gu, VM, X_, Ud, G, GE; std::vector<int> at, idx, code[2]; std::vector<double> E, fq, fs, fp, M, W, work; std::vector<I> piv;
   double lj, logdet; int sg; bool cached = false; Rng r; long acc = 0, prop = 0;
@@ -67,7 +81,7 @@ template <class R> struct Chain {
     double D = m->ef[cd]; e[0] = D; e[1] = D * m->prof[c % L] * m->fm[cd]; int x = cd & 3; for (int d = 0; d < 4; d++) e[2 + d] = D * m->hop[(d * 4 + x) * 4 + (cd / PW[d + 1] & 3)];
   }
   double bel(int slot, int paired, int xj) const { return m->b[slot] + (slot < 5 ? m->kap[(slot * 2 + paired) * 4 + xj] : 0.0); }
-  bool refresh() {
+  bool refresh(bool = false) {
     cached = false; int k = 0; std::fill(idx.begin(), idx.end(), -1);
     for (int c = 0; c < C; c++) if (s[c % L] >> (c / L) & 1) { if (k >= N) return false; at[k] = c; idx[c] = k++; }
     if (k != N) return false;
@@ -75,7 +89,7 @@ template <class R> struct Chain {
     W.assign((size_t)C * N, 0);                               // E Phi
     for (int c = 0; c < C; c++) for (int e = 0; e < ES; e++) { double x = E[(size_t)c * ES + e]; if (x == 0) continue; const double* p = m->Phi + (size_t)m->tg[c * ES + e] * N; double* o = &W[(size_t)c * N]; for (int z = 0; z < N; z++) o[z] += x * p[z]; }
     M.assign((size_t)N * N, 0); piv.resize(N);
-    for (int q = 0; q < N; q++) { int c = at[q], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = bel(d, pr, st(s[j], t)); if (x == 0) continue; double* y = &M[(size_t)q * N]; const double* p = &W[(size_t)(t * L + j) * N]; for (int z = 0; z < N; z++) y[z] += x * p[z]; } }
+    for (int q = 0; q < N; q++) { int c = at[q], t = c / L, i = c - t * L, pr = s[i] == 3, id[128]; double f[128]; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; f[d] = bel(d, pr, st(s[j], t)); id[d] = t * L + j; } mix(N, KB, W.data(), N, id, f, &M[(size_t)q * N]); }
     I n = N, info; scipy_dgetrf_64_(&n, &n, M.data(), &n, piv.data(), &info); if (info) return false;
     logdet = 0; sg = 1; for (int i = 0; i < N; i++) { double d = M[(size_t)i * N + i]; logdet += log(fabs(d)); if (d < 0) sg = -sg; if (piv[i] != i + 1) sg = -sg; }
     if (work.size() < 64 * (size_t)N) work.resize(64 * (size_t)N);
@@ -89,15 +103,18 @@ template <class R> struct Chain {
     return true;
   }
   std::vector<double> W2, cf; std::vector<R> Tk; std::vector<int> on; int tl[512];
-  void addrow(R* g, R* ge, double x, int k) const { const R *t = &Tr[(size_t)k * C], *e = &TEr[(size_t)k * C]; const R f = (R)x;
-    #pragma omp simd
-    for (int q = 0; q < C; q++) g[q] += f * t[q];
-    #pragma omp simd
-    for (int q = 0; q < C; q++) ge[q] += f * e[q]; }
+  enum { BL = 96 }; std::vector<int> on1, onk; std::vector<R> onf, W3;
+  void lists() {                                              // by column y of B: the electrons k with an entry there, and the entries (onk, onf from on1[y] on)
+    on1.assign(C + 1, 0); onk.clear(); onf.clear();
+    for (int y = 0; y < C; y++) { const int t = y / L, j = y - t * L, xj = st(s[j], t); for (auto& e : m->rB[j]) { const int k = idx[t * L + e.first]; if (k < 0) continue; const double x = bel(e.second, s[e.first] == 3, xj); if (x != 0) { onk.push_back(k); onf.push_back((R)x); } } on1[y + 1] = (int)onk.size(); } }
+  void lend(Chain& o) {                                      // swap the work space, which holds nothing between two evaluations
+    VM.swap(o.VM); X_.swap(o.X_); Ud.swap(o.Ud); gu.swap(o.gu); Tk.swap(o.Tk); Zk.swap(o.Zk); M.swap(o.M); W.swap(o.W); W2.swap(o.W2); work.swap(o.work); Tr.swap(o.Tr); TEr.swap(o.TEr); G.swap(o.G); GE.swap(o.GE); W3.swap(o.W3); }
   void cache() {                                              // G[y] = sum_k B(r_k, y) T[k], GE likewise with TE; valid until the next accept
-    G.assign((size_t)C * C, 0); GE = G; Tr.resize(T.size()); TEr.resize(T.size()); for (int c = 0; c < C; c++) for (int k = 0; k < N; k++) { Tr[(size_t)k * C + c] = T[(size_t)c * N + k]; }
-    std::fill(TEr.begin(), TEr.end(), (R)0); for (int k = 0; k < N; k++) { const R* t = &Tr[(size_t)k * C]; R* o = &TEr[(size_t)k * C]; for (int c = 0; c < C; c++) { const double* e = &E[(size_t)c * ES]; const int* g = &m->tg[c * ES]; double v = 0; for (int z = 0; z < ES; z++) v += e[z] * t[g[z]]; o[c] = (R)v; } }
-    for (int k = 0; k < N; k++) { int c = at[k], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = bel(d, pr, st(s[j], t)); if (x != 0) addrow(&G[(size_t)(t * L + j) * C], &GE[(size_t)(t * L + j) * C], x, k); } }
+    // a block of BL columns at a time, so that its rows stay in the cache
+    G.resize((size_t)C * C); GE.resize((size_t)C * C); Tr.resize(T.size()); TEr.resize(T.size()); W3.assign(T.size(), 0); lists(); R f[ES];
+    for (int c = 0; c < C; c++) { for (int z = 0; z < ES; z++) f[z] = (R)E[(size_t)c * ES + z]; mix(N, ES, T.data(), N, &m->tg[c * ES], f, &W3[(size_t)c * N]); }
+    for (int c0 = 0; c0 < C; c0 += 16) for (int k = 0; k < N; k++) for (int c = c0; c < std::min(C, c0 + 16); c++) { Tr[(size_t)k * C + c] = T[(size_t)c * N + k]; TEr[(size_t)k * C + c] = W3[(size_t)c * N + k]; }
+    for (int q = 0; q < C; q += BL) { const int w = std::min((int)BL, C - q); for (int y = 0; y < C; y++) { const int n = on1[y + 1] - on1[y]; const int* k = onk.data() + on1[y]; const R* x = onf.data() + on1[y]; R *g = &G[(size_t)y * C + q], *ge = &GE[(size_t)y * C + q]; std::fill(g, g + w, (R)0); mix(w, n, Tr.data() + q, C, k, x, g); std::fill(ge, ge + w, (R)0); mix(w, n, TEr.data() + q, C, k, x, ge); } }
     cached = true;
   }
   double prepare(int a_, int b_, int na_, int nb2) {          // sites a, b take the states na, nb; returns psi'/psi
@@ -143,16 +160,14 @@ template <class R> struct Chain {
     for (int y = 0; y < nR; y++) { int z = nA + nC + y; un[z] = 0; put(z, Rk[y], 1.0); for (int q = 0; q < nR; q++) Ur[q][z] = q == y; }
     if (cached) for (int q = 0; q < nk; q++) functional(&Tr[(size_t)kl[q] * C], &TEr[(size_t)kl[q] * C], &Zk[(size_t)q * RM]);
     else {                                                    // V M^-1 on all rows at once
-      auto lin = [&](R* o, double x, const R* t) { const R f = (R)x;
-        #pragma omp simd
-        for (int k = 0; k < N; k++) o[k] += f * t[k]; };
+      int id[512]; R f[512]; auto lin = [&](int q, int n_) { mix(N, n_, T.data(), N, id, f, &VM[(size_t)q * N]); };
       memset(VM.data(), 0, sizeof(R) * n * N);
-      for (int q = 0; q < nA; q++) for (int e = 0; e < ES; e++) if (dE[q][e] != 0) lin(&VM[(size_t)q * N], dE[q][e], &T[(size_t)m->tg[A[q] * ES + e] * N]);
-      for (int q = 0; q < nC; q++) for (int e = 0; e < ES; e++) lin(&VM[(size_t)(nA + q) * N], E[(size_t)Cc[q] * ES + e], &T[(size_t)m->tg[Cc[q] * ES + e] * N]);
+      for (int q = 0; q < nA; q++) { int k = 0; for (int e = 0; e < ES; e++) if (dE[q][e] != 0) { id[k] = m->tg[A[q] * ES + e]; f[k++] = (R)dE[q][e]; } lin(q, k); }
+      for (int q = 0; q < nC; q++) { for (int e = 0; e < ES; e++) { id[e] = m->tg[Cc[q] * ES + e]; f[e] = (R)E[(size_t)Cc[q] * ES + e]; } lin(nA + q, ES); }
       for (int q = 0; q < nR; q++) {                          // a row of B' E T: first gather what multiplies each row of T
         int o = Rn[q] / L * L, nd = mv[q] ? KB : 5, nt = 0; const int* t = m->nbB + (size_t)(Rn[q] - o) * KB;
         for (int d = 0; d < nd; d++) { double x = rowB[q][d]; if (x == 0) continue; int c = o + t[d]; const double* e = &E[(size_t)c * ES]; const int* g = &m->tg[c * ES]; for (int z = 0; z < ES; z++) { double v = x * e[z]; if (v == 0) continue; if (!on[g[z]]) { on[g[z]] = 1; tl[nt++] = g[z]; } cf[g[z]] += v; } }
-        for (int z = 0; z < nt; z++) { lin(&VM[(size_t)(nA + nC + q) * N], cf[tl[z]], &T[(size_t)tl[z] * N]); cf[tl[z]] = 0; on[tl[z]] = 0; }
+        for (int z = 0; z < nt; z++) { f[z] = (R)cf[tl[z]]; cf[tl[z]] = 0; on[tl[z]] = 0; } mix(N, nt, T.data(), N, tl, f, &VM[(size_t)(nA + nC + q) * N]);
       }
       for (int v = 0; v < n; v++) { const R* o = &VM[(size_t)v * N]; for (int q = 0; q < nk; q++) Zk[(size_t)q * RM + v] = o[kl[q]]; }
     }

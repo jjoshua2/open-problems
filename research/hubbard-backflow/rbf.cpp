@@ -27,7 +27,7 @@ template <class R> struct RChain : Chain<R> {
   typedef Chain<R> B0; using B0::m; using B0::L; using B0::N; using B0::C; using B0::KB; using B0::s; using B0::E; using B0::nA; using B0::nC; using B0::nR; using B0::A; using B0::Cc; using B0::Rk; using B0::Rn; using B0::mv; using B0::rowB; using B0::dE; using B0::ul; using B0::un; using B0::kl; using B0::nk; using B0::S; using B0::a; using B0::b; using B0::na; using B0::nb_; using B0::cached; using B0::at; using B0::gu; using B0::X_; using B0::r;
   const RPars* q; std::vector<double> cft; double c0, av, an; std::vector<double> ts; std::vector<R> bTr, Q, Gl, Gn, X, Y, bG, EQ, RQ, Cs, pm; std::vector<std::vector<Seg>> sg; std::vector<double> wk1, wk2, wk3; int n;
   void init(const Model* m_, const RPars* q_, const double* coef, double c0_) {
-    B0::init(m_); q = q_; c0 = c0_; tables(); const int ns = q->ns; bTr.resize((size_t)N * C); Q.resize((size_t)C * C); Gl.resize((size_t)4 * L * ns); Gn = Gl; X.resize((size_t)RM * C); Y = X; Cs.assign((size_t)16 * ns * L, 0); pm.resize((size_t)8 * L); sg.assign(ns, {});
+    B0::init(m_); q = q_; c0 = c0_; tables(); const int ns = q->ns; bTr.resize((size_t)N * C); Q.resize((size_t)C * C); Gl.resize((size_t)4 * L * ns); Gn = Gl; X.resize((size_t)RM * C); Y = X; Y.resize(X.size() + 64); X.resize(X.size() + 64); Cs.assign((size_t)16 * ns * L, 0); pm.resize((size_t)8 * L); sg.assign(ns, {});
     for (int d = 0; d < ns; d++) for (int i = 0; i < L; i++) { int o = q->nbS[i * ns + d] - i; auto& v = sg[d]; if (v.size() && v.back().off == o) v.back().n++; else v.push_back({i, 1, o}); }
     if (coef) { cft.assign((size_t)q->ncl * q->nsh * 256, 0);
       for (int y = 0; y < q->ncl; y++) for (int h = 0; h < q->nsh; h++) for (int u = 0; u < 4; u++) for (int v = 0; v < 4; v++) {
@@ -81,43 +81,46 @@ template <class R> struct RChain : Chain<R> {
       }
     }
   }
-  bool refresh() {
+  bool refresh(bool light = false) {                         // light: only what the value needs, no moves from here
     if (!B0::refresh()) return false; auto &Rg = wk1, &bT = wk2, &Eg = wk3; Rg.assign((size_t)N * C, 0); Eg.assign((size_t)C * C, 0); bT.resize((size_t)C * N);
     for (int c = 0; c < C; c++) for (int e = 0; e < 6; e++) { double x = E[(size_t)c * 6 + e]; if (x == 0) continue; const double* p = q->g + (size_t)m->tg[c * 6 + e] * C; double* o = &Eg[(size_t)c * C]; for (int z = 0; z < C; z++) o[z] += x * p[z]; }
-    for (int k = 0; k < N; k++) { int c = at[k], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = this->bel(d, pr, this->st(s[j], t)); if (x == 0) continue; double* o = &Rg[(size_t)k * C]; const double* p = &Eg[(size_t)(t * L + j) * C]; for (int z = 0; z < C; z++) o[z] += x * p[z]; } }
+    for (int k = 0; k < N; k++) { int c = at[k], t = c / L, i = c - t * L, pr = s[i] == 3, id[128]; double f[128]; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; f[d] = this->bel(d, pr, this->st(s[j], t)); id[d] = t * L + j; } mix(C, KB, Eg.data(), C, id, f, &Rg[(size_t)k * C]); }
     gemm(0, 0, C, N, N, 1.0, q->bPhi, N, this->M.data(), N, 0.0, bT.data(), N); for (int c = 0; c < C; c++) for (int k = 0; k < N; k++) bTr[(size_t)k * C + c] = (R)bT[(size_t)c * N + k];
-    std::vector<double>&T0 = this->W2, &G = Eg; gemm(0, 0, C, C, N, 1.0, T0.data(), N, Rg.data(), C, 0.0, G.data(), C); for (size_t z = 0; z < G.size(); z++) Q[z] = (R)(q->g[z] - G[z]);
-    for (int i = 0; i < L; i++) for (int d = 0; d < q->ns; d++) { int j = q->nbS[i * q->ns + d]; for (int e = 0; e < 4; e++) { double v = 0; const double* t = &bT[(size_t)((e >> 1) * L + j) * N]; const int c = (e & 1) * L + i; for (int k = 0; k < N; k++) v += t[k] * Rg[(size_t)k * C + c]; Gl[(size_t)(4 * d + e) * L + i] = (R)v; } }
+    if (!light) { std::vector<double>&T0 = this->W2, &G = Eg; gemm(0, 0, C, C, N, 1.0, T0.data(), N, Rg.data(), C, 0.0, G.data(), C); for (size_t z = 0; z < G.size(); z++) Q[z] = (R)(q->g[z] - G[z]); }
+    auto& Rt = this->W; Rt.resize((size_t)C * N); for (int c0 = 0; c0 < C; c0 += 16) for (int k = 0; k < N; k++) for (int c = c0; c < std::min(C, c0 + 16); c++) Rt[(size_t)c * N + k] = Rg[(size_t)k * C + c];
+    for (int i = 0; i < L; i++) for (int d = 0; d < q->ns; d++) { int j = q->nbS[i * q->ns + d]; for (int e = 0; e < 4; e++) { double v = 0; const double *t = &bT[(size_t)((e >> 1) * L + j) * N], *u = &Rt[(size_t)((e & 1) * L + i) * N];
+      #pragma omp simd reduction(+ : v)
+      for (int k = 0; k < N; k++) v += t[k] * u[k];
+      Gl[(size_t)(4 * d + e) * L + i] = (R)v; } }
     if (cft.size()) { for (int i = 0; i < L; i++) for (int d = 0; d < q->ns; d++) setc(i, d); av = contract(Gl.data()); } return true;
   }
   static void axpy(int n, R f, const R* __restrict x, R* __restrict y) {
     #pragma omp simd
     for (int z = 0; z < n; z++) y[z] += f * x[z]; }
   void cache() {
-    B0::cache(); bG.assign((size_t)C * C, 0); EQ.assign((size_t)C * C, 0);
-    for (int k = 0; k < N; k++) { int c = at[k], t = c / L, i = c - t * L, pr = s[i] == 3; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = this->bel(d, pr, this->st(s[j], t)); if (x != 0) axpy(C, (R)x, &bTr[(size_t)k * C], &bG[(size_t)(t * L + j) * C]); } }
-    for (int c = 0; c < C; c++) for (int e = 0; e < 6; e++) if (E[(size_t)c * 6 + e] != 0) axpy(C, (R)E[(size_t)c * 6 + e], &Q[(size_t)m->tg[c * 6 + e] * C], &EQ[(size_t)c * C]);
-    RQ.assign((size_t)C * C, 0);                              // the row an electron would have on each empty spin orbital, other electrons as they are
-    for (int c = 0; c < C; c++) { int t = c / L, i = c - t * L; if (s[i] >> t & 1) continue; const int pr = s[i] >> (1 - t) & 1; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = this->bel(d, pr, this->st(s[j], t)); if (x != 0) axpy(C, (R)x, &EQ[(size_t)(t * L + j) * C], &RQ[(size_t)c * C]); } }
+    // RQ: the row an electron would have on each empty spin orbital, other electrons as they are
+    B0::cache(); bG.resize((size_t)C * C); EQ.resize((size_t)C * C); RQ.resize((size_t)C * C); R f[128]; auto &on1 = this->on1, &onk = this->onk; auto& onf = this->onf; std::vector<int> r1(C + 1, 0), rk; std::vector<R> rf;
+    for (int c = 0; c < C; c++) { const int t = c / L, i = c - t * L; if (!(s[i] >> t & 1)) { const int pr = s[i] >> (1 - t) & 1; for (int d = 0; d < KB; d++) { int j = m->nbB[i * KB + d]; double x = this->bel(d, pr, this->st(s[j], t)); if (x != 0) { rk.push_back(t * L + j); rf.push_back((R)x); } } } r1[c + 1] = (int)rk.size(); }
+    for (int q = 0; q < C; q += this->BL) { const int w = std::min((int)this->BL, C - q);
+      for (int c = 0; c < C; c++) for (R* z : {&bG[(size_t)c * C + q], &EQ[(size_t)c * C + q], &RQ[(size_t)c * C + q]}) std::fill(z, z + w, (R)0);
+      for (int y = 0; y < C; y++) mix(w, on1[y + 1] - on1[y], bTr.data() + q, C, &onk[on1[y]], &onf[on1[y]], &bG[(size_t)y * C + q]);
+      for (int c = 0; c < C; c++) { for (int e = 0; e < 6; e++) f[e] = (R)E[(size_t)c * 6 + e]; mix(w, 6, Q.data() + q, C, &m->tg[c * 6], f, &EQ[(size_t)c * C + q]); }
+      for (int c = 0; c < C; c++) if (r1[c + 1] > r1[c]) mix(w, r1[c + 1] - r1[c], EQ.data() + q, C, &rk[r1[c]], &rf[r1[c]], &RQ[(size_t)c * C + q]); }
   }
   // Gl at the proposed configuration (into Gn); right after prepare()
   void local() {
-    n = nA + nC + nR; std::fill(X.begin(), X.begin() + (size_t)n * C, (R)0); std::fill(Y.begin(), Y.begin() + (size_t)n * C, (R)0);
-    for (int z = 0; z < n; z++) { R* o = &X[(size_t)z * C]; if (cached && z < nA) memcpy(o, &bG[(size_t)A[z] * C], sizeof(R) * C); for (int l = 0; l < un[z]; l++) axpy(C, (R)ul[z][l].second, &bTr[(size_t)kl[ul[z][l].first] * C], o); }
+    int id[512]; R f[512]; n = nA + nC + nR; std::fill(X.begin(), X.begin() + (size_t)n * C, (R)0); std::fill(Y.begin(), Y.begin() + (size_t)n * C, (R)0);
+    for (int z = 0; z < n; z++) { R* o = &X[(size_t)z * C]; if (cached && z < nA) memcpy(o, &bG[(size_t)A[z] * C], sizeof(R) * C); for (int l = 0; l < un[z]; l++) { id[l] = kl[ul[z][l].first]; f[l] = (R)ul[z][l].second; } mix(C, un[z], bTr.data(), C, id, f, o); }
     // a moved row leaves its old row behind: -(old row) shows up only in V T U, since (old row) Q = 0
-    for (int z = 0; z < nA; z++) for (int e = 0; e < 6; e++) if (dE[z][e] != 0) axpy(C, (R)dE[z][e], &Q[(size_t)m->tg[A[z] * 6 + e] * C], &Y[(size_t)z * C]);
-    auto rowEQ = [&](int c, double x, R* o) { if (cached) axpy(C, (R)x, &EQ[(size_t)c * C], o); else for (int e = 0; e < 6; e++) { double v = x * E[(size_t)c * 6 + e]; if (v != 0) axpy(C, (R)v, &Q[(size_t)m->tg[c * 6 + e] * C], o); } };
+    for (int z = 0; z < nA; z++) { int k = 0; for (int e = 0; e < 6; e++) if (dE[z][e] != 0) { id[k] = m->tg[A[z] * 6 + e]; f[k++] = (R)dE[z][e]; } mix(C, k, Q.data(), C, id, f, &Y[(size_t)z * C]); }
+    auto rowEQ = [&](int c, double x, R* o) { if (cached) axpy(C, (R)x, &EQ[(size_t)c * C], o); else { for (int e = 0; e < 6; e++) f[e] = (R)(x * E[(size_t)c * 6 + e]); mix(C, 6, Q.data(), C, &m->tg[c * 6], f, o); } };
     for (int z = 0; z < nC; z++) rowEQ(Cc[z], 1.0, &Y[(size_t)(nA + z) * C]);
     for (int z = 0; z < nR; z++) { if (cached && mv[z] && (((Rn[z] % L == a ? na : nb_) == 3) == (s[Rn[z] % L] >> (1 - Rn[z] / L) & 1))) { R* y = &Y[(size_t)(nA + nC + z) * C]; memcpy(y, &RQ[(size_t)Rn[z] * C], sizeof(R) * C); const int t = Rn[z] / L, i = Rn[z] - t * L, pr = s[i] >> (1 - t) & 1; for (int w = 0; w < 2; w++) { const int j = w ? b : a, k = this->slot[(size_t)i * L + j]; if (k < 0) continue; double x = rowB[z][k] - this->bel(k, pr, this->st(s[j], t)); if (x != 0) axpy(C, (R)x, &EQ[(size_t)(t * L + j) * C], y); } continue; }
       const int o = Rn[z] / L * L, nd = mv[z] ? KB : 5; R* y = &Y[(size_t)(nA + nC + z) * C]; const int* t = m->nbB + (size_t)(Rn[z] - o) * KB;
-      if (cached) { for (int d = 0; d < nd; d++) if (rowB[z][d] != 0) axpy(C, (R)rowB[z][d], &EQ[(size_t)(o + t[d]) * C], y); continue; }
+      if (cached) { int k = 0; for (int d = 0; d < nd; d++) if (rowB[z][d] != 0) { id[k] = o + t[d]; f[k++] = (R)rowB[z][d]; } mix(C, k, EQ.data(), C, id, f, y); continue; }
       int nt = 0; auto &cf = this->cf; auto &on = this->on; int* tl = this->tl;      // first gather what multiplies each row of Q
       for (int d = 0; d < nd; d++) { double x = rowB[z][d]; if (x == 0) continue; int c = o + t[d]; const double* e = &E[(size_t)c * 6]; const int* g = &m->tg[c * 6]; for (int k = 0; k < 6; k++) { double v = x * e[k]; if (v == 0) continue; if (!on[g[k]]) { on[g[k]] = 1; tl[nt++] = g[k]; } cf[g[k]] += v; } }
-      int k = 0; for (; k + 4 <= nt; k += 4) { const R *a0 = &Q[(size_t)tl[k] * C], *a1 = &Q[(size_t)tl[k + 1] * C], *a2 = &Q[(size_t)tl[k + 2] * C], *a3 = &Q[(size_t)tl[k + 3] * C]; const R f0 = (R)cf[tl[k]], f1 = (R)cf[tl[k + 1]], f2 = (R)cf[tl[k + 2]], f3 = (R)cf[tl[k + 3]];
-        #pragma omp simd
-        for (int q_ = 0; q_ < C; q_++) y[q_] += f0 * a0[q_] + f1 * a1[q_] + f2 * a2[q_] + f3 * a3[q_]; }
-      for (; k < nt; k++) axpy(C, (R)cf[tl[k]], &Q[(size_t)tl[k] * C], y);
-      for (k = 0; k < nt; k++) { cf[tl[k]] = 0; on[tl[k]] = 0; }
+      for (int k = 0; k < nt; k++) { f[k] = (R)cf[tl[k]]; cf[tl[k]] = 0; on[tl[k]] = 0; } mix(C, nt, Q.data(), C, tl, f, y);
     }
     double Z[RM * RM]; R Zr[RM * RM]; memcpy(Z, S, sizeof(double) * n * n);    // Y <- S^-1 Y by LU (an explicit inverse spoils the cancellations next to a zero of psi0)
     for (int k = 0; k < n; k++) {
@@ -126,28 +129,34 @@ template <class R> struct RChain : Chain<R> {
       double id = 1 / Z[k * n + k]; for (int x = k + 1; x < n; x++) { double f = Z[x * n + k] *= id; if (f != 0) for (int y = k + 1; y < n; y++) Z[x * n + y] -= f * Z[k * n + y]; }
     }
     for (int k = 0; k < n * n; k++) Zr[k] = (R)Z[k]; for (int k = 0; k < n; k++) Zr[k * n + k] = (R)(1 / Z[k * n + k]);
-    const int W_ = 64 / sizeof(R); typedef R VT __attribute__((vector_size(64), aligned(sizeof(R)), may_alias)); alignas(64) R tl_[RM * 64];
-    for (int c = 0; c < C; c += 4 * W_) {                     // both triangular solves on a few columns at a time
-      const int w = std::min(4 * W_, C - c), T = 4 * W_; for (int k = 0; k < n; k++) { memcpy(tl_ + k * T, &Y[(size_t)k * C + c], sizeof(R) * w); for (int y = w; y < T; y++) tl_[k * T + y] = 0; } VT* t = (VT*)tl_;
-      for (int x = 1; x < n; x++) { VT a0 = t[4 * x], a1 = t[4 * x + 1], a2 = t[4 * x + 2], a3 = t[4 * x + 3]; for (int k = 0; k < x; k++) { const R f = Zr[x * n + k]; a0 -= f * t[4 * k]; a1 -= f * t[4 * k + 1]; a2 -= f * t[4 * k + 2]; a3 -= f * t[4 * k + 3]; } t[4 * x] = a0; t[4 * x + 1] = a1; t[4 * x + 2] = a2; t[4 * x + 3] = a3; }
-      for (int x = n - 1; x >= 0; x--) { VT a0 = t[4 * x], a1 = t[4 * x + 1], a2 = t[4 * x + 2], a3 = t[4 * x + 3]; for (int k = x + 1; k < n; k++) { const R f = Zr[x * n + k]; a0 -= f * t[4 * k]; a1 -= f * t[4 * k + 1]; a2 -= f * t[4 * k + 2]; a3 -= f * t[4 * k + 3]; } const R f = Zr[x * n + x]; t[4 * x] = f * a0; t[4 * x + 1] = f * a1; t[4 * x + 2] = f * a2; t[4 * x + 3] = f * a3; }
+    const int W_ = 64 / sizeof(R), T = 8 * W_; typedef R VT __attribute__((vector_size(64), aligned(sizeof(R)), may_alias)); alignas(64) R tl_[RM * 8 * 64 / sizeof(R)];
+    for (int c = 0; c < C; c += T) {                          // both triangular solves on a few columns at a time
+      const int w = std::min(T, C - c); for (int k = 0; k < n; k++) { memcpy(tl_ + k * T, &Y[(size_t)k * C + c], sizeof(R) * w); for (int y = w; y < T; y++) tl_[k * T + y] = 0; } VT* t = (VT*)tl_;
+      auto sub = [&](int x, int k0, int k1, R g) { VT *o = t + 8 * x, a0 = o[0], a1 = o[1], a2 = o[2], a3 = o[3], a4 = o[4], a5 = o[5], a6 = o[6], a7 = o[7];
+        for (int k = k0; k < k1; k++) { const R h = Zr[x * n + k]; const VT* v = t + 8 * k; a0 -= h * v[0]; a1 -= h * v[1]; a2 -= h * v[2]; a3 -= h * v[3]; a4 -= h * v[4]; a5 -= h * v[5]; a6 -= h * v[6]; a7 -= h * v[7]; }
+        o[0] = g * a0; o[1] = g * a1; o[2] = g * a2; o[3] = g * a3; o[4] = g * a4; o[5] = g * a5; o[6] = g * a6; o[7] = g * a7; };
+      for (int x = 1; x < n; x++) sub(x, 0, x, 1);
+      for (int x = n - 1; x >= 0; x--) sub(x, x + 1, n, Zr[x * n + x]);
       for (int k = 0; k < n; k++) memcpy(&Y[(size_t)k * C + c], tl_ + k * T, sizeof(R) * w);
     }
-    // Gn = Gl + X^T Y on the kept bonds, tile by tile: 2 W sites of one column of the lattice, with X packed for the three columns around them and one site more at both ends, so that every partner is at a fixed offset
-    const int ly = q->ly, lx = L / ly, T = 2 * W_, H = T + 2, PX = 6 * H, PY = 2 * T; alignas(64) R px[RM * 6 * 34], py[RM * 2 * 32];
-    for (int x = 0; x < lx; x++) for (int i0 = 0; i0 < ly; i0 += T) {
-      const int k = std::min(T, ly - i0); const bool in = i0 > 0 && i0 + k < ly; if (k < T) { memset(py, 0, sizeof(R) * n * PY); memset(px, 0, sizeof(R) * n * PX); }
-      for (int z = 0; z < n; z++) for (int c = 0; c < 2; c++) {
-        memcpy(py + z * PY + c * T, &Y[(size_t)z * C + c * L + x * ly + i0], sizeof(R) * k);
-        for (int dx = -1; dx <= 1; dx++) { const R* u = &X[(size_t)z * C + c * L + ((x + dx + lx) % lx) * ly]; R* p = px + z * PX + (3 * c + dx + 1) * H; if (in) memcpy(p, u + i0 - 1, sizeof(R) * (k + 2)); else { p[0] = u[i0 ? i0 - 1 : ly - 1]; memcpy(p + 1, u + i0, sizeof(R) * k); p[k + 1] = u[i0 + k < ly ? i0 + k : 0]; } }
-      }
-      for (int d = 0; d < q->ns; d++) for (int e = 0; e < 4; e++) {
-        const R *u = px + (3 * (e >> 1) + q->dxy[2 * d] + 1) * H + 1 + q->dxy[2 * d + 1], *w = py + (e & 1) * T, *gl = &Gl[(size_t)(4 * d + e) * L + x * ly + i0]; R* o = &Gn[(size_t)(4 * d + e) * L + x * ly + i0]; VT a0{}, a1{};
-        for (int z = 0; z < n; z++, u += PX, w += PY) { a0 += *(const VT*)u * *(const VT*)w; a1 += *(const VT*)(u + W_) * *(const VT*)(w + W_); }
-        if (k == T) { *(VT*)o = a0 + *(const VT*)gl; *(VT*)(o + W_) = a1 + *(const VT*)(gl + W_); } else { alignas(64) R t[32]; *(VT*)t = a0; *(VT*)(t + W_) = a1; for (int y = 0; y < k; y++) o[y] = gl[y] + t[y]; }
+    // Gn = Gl + X^T Y on the kept bonds. X is copied with a border of one site all round (and room to read past it), so that every partner is at a fixed offset; 2 W sites of one column of the lattice at a time
+    const int ly = q->ly, lx = L / ly, H = 2 * W_, LY = ly + 2 + H, SP = (lx + 2) * LY, SX = 2 * SP; if (XP.size() < (size_t)RM * SX) XP.resize((size_t)RM * SX);
+    for (int z = 0; z < n; z++) for (int t = 0; t < 2; t++) for (int x = -1; x <= lx; x++) { const R* u = &X[(size_t)z * C + t * L + ((x + lx) % lx) * ly]; R* p = &XP[(size_t)z * SX + t * SP + (x + 1) * LY]; p[0] = u[ly - 1]; memcpy(p + 1, u, sizeof(R) * ly); p[ly + 1] = u[0]; }
+    for (int x = 0; x < lx; x++) for (int i0 = 0; i0 < ly; i0 += H) {
+      const int k = std::min(H, ly - i0), at_ = x * ly + i0;
+      for (int d = 0; d < q->ns; d++) {
+        const R *u = &XP[(size_t)(x + 1 + q->dxy[2 * d]) * LY + 1 + i0 + q->dxy[2 * d + 1]], *v = &Y[at_]; VT a0{}, a1{}, a2{}, a3{}, a4{}, a5{}, a6{}, a7{};
+        for (int z = 0; z < n; z++, u += SX, v += C) { const VT u0 = *(const VT*)u, u1 = *(const VT*)(u + W_), u2 = *(const VT*)(u + SP), u3 = *(const VT*)(u + SP + W_), v0 = *(const VT*)v, v1 = *(const VT*)(v + W_), v2 = *(const VT*)(v + L), v3 = *(const VT*)(v + L + W_);
+          a0 += u0 * v0; a1 += u1 * v1; a2 += u0 * v2; a3 += u1 * v3; a4 += u2 * v0; a5 += u3 * v1; a6 += u2 * v2; a7 += u3 * v3; }
+        const VT a[8] = {a0, a1, a2, a3, a4, a5, a6, a7};
+        for (int e = 0; e < 4; e++) { const R* g = &Gl[(size_t)(4 * d + e) * L + at_]; R* o = &Gn[(size_t)(4 * d + e) * L + at_]; const R* s_ = (const R*)&a[2 * e];
+          #pragma omp simd
+          for (int y = 0; y < k; y++) o[y] = g[y] + s_[y]; }
       }
     }
   }
+  std::vector<R> XP;
+  void lend(RChain& o) { B0::lend(o); Gn.swap(o.Gn); X.swap(o.X); Y.swap(o.Y); XP.swap(o.XP); pm.swap(o.pm); bG.swap(o.bG); EQ.swap(o.EQ); RQ.swap(o.RQ); wk1.swap(o.wk1); wk2.swap(o.wk2); wk3.swap(o.wk3); }
   double factor() { local(); const int oa = s[a], ob = s[b]; s[a] = na; s[b] = nb_; patch(); an = contract(Gn.data()); s[a] = oa; s[b] = ob; patch(); return an / av; }
   void accept() {                                             // right after factor()
     const int nn_ = n; B0::accept(); gemm(1, 0, N, C, nn_, (R)-1, X_.data(), N, X.data(), C, (R)1, bTr.data(), C); gemm(0, 0, C, C, nn_, (R)-1, gu.data(), nn_, Y.data(), C, (R)1, Q.data(), C); Gl.swap(Gn); av = an; patch();
