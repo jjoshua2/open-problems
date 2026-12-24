@@ -23,7 +23,7 @@ The verifier (v1.14.3) on our own machine, **one run of the two**, at full budge
 |---|---:|---|
 | seed 2, second sampler | -0.510427 ± 0.000037 | warn, qualified: True |
 
-The listed variational value is -0.510245(28), the same kind of spin liquid with two Lanczos steps. The gain over it is small, 0.00018 per site.
+The listed variational value is -0.510245(7), the same kind of spin liquid with two Lanczos steps. The gain over it is small, 0.00018 per site.
 
 - **Not run:** the first sampler, with parallel tempering, which needs many hours on our 4 cores.
 - **The error bar is less reliable than it looks.** The tails gate warns: Hill tail index 1.74, and below 2 the variance is infinite. The mean stays finite.
