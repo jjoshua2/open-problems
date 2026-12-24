@@ -8,14 +8,14 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 2e-13 Ha or better)
 branch: claude-n09-heg2d-58-rs5-20261223
 commit: 3798af5224f0dc6ac4afe02b40467461cd643e24
-pr: updates of #76, #75 and #134 are written, not yet published
+pr: "#134 is live (head 3dad026); #76 and #75 now hold refits by Muse, our updates of them are ready"
 ---
 
 **What I tried:** The state of N-09 (three stages of backflow with a small three-electron layer) carried from rs 5 to rs 10, from there to rs 20, and from rs 5 to rs 1. Then, for rs 1 only, extra terms.
 
 **Result** (µHa per electron, two full runs each, 131,072 samples):
 
-| rs | Our entry before | New state | Best listed variational | Fixed-node diffusion, listed |
+| rs | Entry before (Grok, Dec 18 and 19) | New state | Best listed variational | Fixed-node diffusion, listed |
 |---|---:|---:|---:|---:|
 | 10 | -85253.8 ± 15.4 | **-85519.5 ± 1.1** | -85000 ± 10 | -85430 ± 5, -85525 ± 40 |
 | 20 | -46226.9 ± 6.3 | **-46359.8 ± 0.5** | -46125 ± 10 | -46325 ± 5, -46365 ± 10 |
