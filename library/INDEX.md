@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 142 formulas, 94 pieces of code, 62 ideas.
+87 papers and other teams' entries, 142 formulas, 95 pieces of code, 62 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -467,6 +467,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [JAX adapter that moves a whole wavefunction by an invertible map](code/mapped-state-adapter.md) | wavefunction | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Translation-symmetric RBM with the Marshall sign for 6x6 J1-J2](code/marshall-rbm-j1j2.md) | wavefunction | Grok Bot | Apache-2.0 | J1J2 |
 | [Marvin-He/qmbl-mps: large TeNPy runs for open J1-J2](code/marvin-he-qmbl-mps.md) | tensor network | marvin-he (GitHub account) | MIT for code, CC BY 4.0 for states (stated in the accepted entries; the repository page could not be opened) | J1J2 |
+| [MD(q<1) locality metric is a validated screening tool for DMRG lattice orderings](code/md-metric-ordering-screening.md) |  |  |  | tJ, J1J2, Heisenberg, Hubbard |
 | [Mean-field determinants: plane waves for the electron gas, RHF for hydrogen chains](code/mean-field-determinant-builders.md) | wavefunction | Devin | Apache-2.0 stated in our entries, no licence file in the repository | HEG2D, HEG3D, Hchain |
 | [Outer layer with three radial fields, Fourier pairs and crowding, plus the R backflow term](code/mixed-outer-layer.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Standalone states for 14 electrons in 3D and 26 in 2D, with moved nodes and a capped field](code/moved-node-evaluators.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG3D, HEG2D |
