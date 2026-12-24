@@ -11,3 +11,5 @@ branch: claude/project-thread-zi246i
 **What would count as success, and as failure:** an official energy more than 3 standard errors below the listed variational one. Failure is staying above after training from three different starts.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Update 2026-12-24, 14:20 UTC:** open upstream entries already have lower energies on three of the four cells: PR 36 (25+25, U = 8, -0.915903), PR 32 (28+28, U = 4, -1.014313), PR 33 (25+25, U = 4, -1.130737). Those are the values to beat. 28+28 at U = 8 (listed -0.7532): checkerboard moments with d-wave pairs, trained to -0.7513(1), with the two-body response -0.7556(2) in own sampling, about -0.7561 expected after a second fit; waits for the official verifier. 25+25 at U = 8: -0.9140(3) with the response, training on.
