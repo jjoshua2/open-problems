@@ -15,6 +15,7 @@ except Exception as e:  # no compiler, or a processor without AVX-512
     Engine = None
 
 ND = jax.local_device_count()
+f32 = lambda v: v.astype(np.float32)
 
 
 def flat(p, keys):
@@ -99,12 +100,12 @@ class Runner:
         return np.asarray(y, dtype=np.float64).reshape(x.shape), float(np.mean(a))
 
     def og(s, p, x):
-        """derivatives of log|psi| over the numbers in s.keys, per walker"""
+        """derivatives of log|psi| over the numbers in s.keys, per walker, in single precision"""
         if s.eng:
-            return s.eng.numbers(p, x, s.keys).astype(float)
+            return s.eng.numbers(p, x, s.keys)
         n = int(np.ceil(len(x) / ND) * ND)
         y = np.concatenate([x] * ND)[:n]
-        return np.asarray(s.og_(s.f32(p), s.sh(jnp.asarray(y, jnp.float32))), dtype=np.float64).reshape(n, -1)[: len(x)]
+        return np.array(s.og_(s.f32(p), s.sh(jnp.asarray(y, jnp.float32)))).reshape(n, -1)[: len(x)]
 
     def lp(s, p, x):
         return s.eng.value(p, x) if s.eng else np.asarray(s.lp_(p, s.sh(x))).ravel()
@@ -333,31 +334,33 @@ if __name__ == '__main__':
         good = (p, x, prev, eok.std())
         nrev = 0
         Om = O.mean(0)
-        O = O - Om
+        O -= Om
         if len(xb):
             O = np.concatenate([O, R.og(p, xb) - Om])
             ec = np.concatenate([ec, np.full(len(xb), med + (a.push * esc(c)))])
-        sd = np.sqrt((O**2).mean(0) + a.floor**2)
+        sd = np.sqrt(np.einsum('ij,ij->j', O, O).astype(float) / len(O) + a.floor**2)
         sc = sd if sc is None else np.maximum(0.9 * sc + 0.1 * sd, sd)
-        O = O / sc / np.sqrt(N)
+        O *= (1 / (sc * np.sqrt(N))).astype(np.float32)
         ep = -(ec - ec[:N][ok].mean()) / np.sqrt(N)
         y = a.mu * prev * sc
-        Tm = O @ O.T
+        Tm = (O @ O.T).astype(float)  # the damping lam is far above the rounding of single precision
         v = flat(p, keys)
         l0 = R.lp(p, x)
         for tr in range(8):  # accept a step only if log psi really moves as the linear model says
             M = Tm.copy()
             M[np.diag_indices(len(M))] += lam
-            d = O.T @ sl.solve(M, ep - O @ y, assume_a='pos') + y
+            M = sl.cho_factor(M, lower=True, overwrite_a=True, check_finite=False)
+            d = O.T @ f32(sl.cho_solve(M, ep - O @ f32(y))) + y
             lr = a.shrink * (a.dtau / esc(c)) / (1 + it / a.decay)
             d = d * np.maximum(1, np.where(curv > 0, a.newton / (lr * np.maximum(curv, 1e-30)), 0))
-            nm = lr * np.linalg.norm((O @ d)[:N])
+            Od = (O @ f32(d))[:N].astype(float)
+            nm = lr * np.linalg.norm(Od)
             lr *= min(1, a.clip / nm)
             q = unflat(v + lr * d / sc, p, keys)
             l = (R.lp(q, x) - l0)[ok]
             l = l - np.median(l)
             act = float(np.sqrt(np.mean(np.clip(l, -8 * np.median(abs(l)), 8 * np.median(abs(l))) ** 2)))
-            u_ = (O @ d)[:N][ok] * np.sqrt(N)
+            u_ = Od[ok] * np.sqrt(N)
             pr = lr * float(u_.std())
             if act < 1.4 * pr and np.percentile(abs(l), 99) < 5 * pr:
                 break

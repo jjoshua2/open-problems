@@ -6,7 +6,7 @@ train   stochastic reconfiguration (vmc.py), 2,048 walkers
 starts  uniform random starts and tight clusters: does any electron stay trapped?
 score   the verifier's own sampler, gates and statistics at full length, twice, then combined"""
 
-import argparse, os, subprocess, sys, time
+import argparse, json, os, shutil, subprocess, sys, time
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -80,6 +80,17 @@ step('crowd', 'crowd.done', 'crowd.py', F('train.npz'), '%.0f' % (60 * max(1, a.
 if a.until == 'starts':
     sys.exit()
 for i, seed in enumerate(a.seeds.split(','), 1):
-    step(f'score{i}', f'score{i}.done', 'score_fast.py', F('params.npz'), seed, F(f'score{i}.json'), *(['second'] if i == 2 else []), python=a.python)
+    for size in (65536, 131072, 262144, 524288):  # at large rs the chains mix slowly: the same ones go on until the R-hat gate passes
+        out, name = F(f'score{i}.json'), f'score{i}_{size}'
+        if os.path.exists(F(f'score{i}.done')):
+            break
+        step(name, name + '.done', 'score_fast.py', F('params.npz'), seed, out, *(['second'] if i == 2 else []), str(size), python=a.python)
+        r = json.load(open(out))
+        failed = [g['name'] for g in r['gates'] if g['status'] == 'fail'] + [g['name'] for g in r['physics_gates'] if not g['pass']]
+        print(name, '%.2f +- %.2f' % (r['energy_per_site'] * 1e6, r['sigma_per_site'] * 1e6), 'failed gates:', failed, flush=True)
+        shutil.copy(F(name + '.log'), F(f'score{i}.log'))
+        if failed != ['rhat']:
+            break
+    open(F(f'score{i}.done'), 'w').write(name + '\n')
 step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'), python=a.python)
 print(open(F('combine.log')).read())

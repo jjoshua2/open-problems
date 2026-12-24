@@ -4,6 +4,7 @@ import ctypes as C
 import os
 import subprocess
 
+os.environ.setdefault('OMP_WAIT_POLICY', 'passive')  # idle threads leave the processor to others
 import numpy as np
 from scipy.special import erfc
 
