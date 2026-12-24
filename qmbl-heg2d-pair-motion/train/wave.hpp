@@ -1,5 +1,5 @@
-// The pair-motion state for 16 walkers at a time in single precision: log|psi|, sign, and by reverse differentiation its gradient over the
-// electrons and over all numbers of the state. The formulas are those of ../state.py; lengths in units of rs.
+// The pair-motion state for 16 walkers at a time in single precision (REAL float) or 8 in double: log|psi|, sign, and by reverse differentiation
+// its gradient over the electrons and over all numbers of the state. The formulas are those of ../state.py; lengths in units of rs.
 #pragma once
 #include <algorithm>
 #include <cmath>
@@ -7,23 +7,26 @@
 #include <cstring>
 #include <vector>
 using std::vector;
-typedef float V __attribute__((vector_size(64)));
-const int VL = 16;
-extern "C" {
-V _ZGVeN16v_expf(V);
-V _ZGVeN16v_sinf(V);
-V _ZGVeN16v_cosf(V);
-V _ZGVeN16v_tanhf(V);
-V _ZGVeN16v_logf(V);
-}
-static inline V Exp(V x) { return _ZGVeN16v_expf(x); }
-static inline V Sin(V x) { return _ZGVeN16v_sinf(x); }
-static inline V Cos(V x) { return _ZGVeN16v_cosf(x); }
-static inline V Tanh(V x) { return _ZGVeN16v_tanhf(x); }
-static inline V Log(V x) { return _ZGVeN16v_logf(x); }
-static inline V set(float a) { return V{} + a; }
-static inline V Sqrt(V x) { return (V)_mm512_sqrt_ps((__m512)x); }
-static inline V Round(V x) { return (V)_mm512_roundscale_ps((__m512)x, _MM_FROUND_TO_NEAREST_INT | _MM_FROUND_NO_EXC); }
+typedef REAL Re; // float or double
+typedef Re V __attribute__((vector_size(64)));
+const int VL = 64 / sizeof(Re);
+typedef float V16 __attribute__((vector_size(64)));
+typedef double V8 __attribute__((vector_size(64)));
+#define VECTOR_FUNCTION(NAME, F) \
+  extern "C" V16 _ZGVeN16v_##F##f(V16); \
+  extern "C" V8 _ZGVeN8v_##F(V8); \
+  static inline V16 NAME(V16 x) { return _ZGVeN16v_##F##f(x); } \
+  static inline V8 NAME(V8 x) { return _ZGVeN8v_##F(x); }
+VECTOR_FUNCTION(Exp, exp)
+VECTOR_FUNCTION(Sin, sin)
+VECTOR_FUNCTION(Cos, cos)
+VECTOR_FUNCTION(Tanh, tanh)
+VECTOR_FUNCTION(Log, log)
+static inline V set(Re a) { return V{} + a; }
+static inline V16 Sqrt(V16 x) { return (V16)_mm512_sqrt_ps((__m512)x); }
+static inline V8 Sqrt(V8 x) { return (V8)_mm512_sqrt_pd((__m512d)x); }
+static inline V16 Round(V16 x) { return (V16)_mm512_roundscale_ps((__m512)x, _MM_FROUND_TO_NEAREST_INT | _MM_FROUND_NO_EXC); }
+static inline V8 Round(V8 x) { return (V8)_mm512_roundscale_pd((__m512d)x, _MM_FROUND_TO_NEAREST_INT | _MM_FROUND_NO_EXC); }
 static inline V Max(V a, V b) { return a > b ? a : b; }
 
 template <class T> struct Al {
@@ -37,7 +40,7 @@ template <class T> struct Al {
 };
 typedef vector<V, Al<V>> Vs;
 
-const float KNOT = .7f, WIDTH2 = .36f, MOVE_CAP2 = .81f, CORE2 = .25f; // as in state.py
+const Re KNOT = .7, WIDTH2 = .36, MOVE_CAP2 = .81, CORE2 = .25; // as in state.py
 
 struct Layer {
   int nin, u, ws, wv, wt, eta, P, Q, Pt, Qt, X1, X2, X3, W, b, uh, cv, ct; // where each block starts in the list of numbers
@@ -46,10 +49,10 @@ struct Net {
   int n, nup, K, As, Av, At, Mv, Mt, Mx, H, nl, npw, ncl, np; // ncl < 0: no terms of opposite spins
   bool spin;                                                   // waves of the spin density
   double L, rs;
-  vector<float> p;
+  vector<Re> p;
   int pw, pwb, sw, swb, f0, cl; // f0, f2, e0, e2 follow each other
   vector<Layer> la;
-  vector<float> G; // waves of the density and their shells
+  vector<Re> G; // waves of the density and their shells
   vector<double> Gd;
   vector<int> gi;
   vector<int> kx[2], ky[2]; // occupied waves without the constant, one of each pair (integers, units of 2 pi / L)
@@ -84,7 +87,7 @@ struct Radial {
     K = K_, kb = K / 2;
     for (int k = 0; k < K; k++) m[k] = set(std::exp(-(k - kb) * (k - kb) * KNOT * KNOT / 2 / WIDTH2)), n_[k] = set(std::exp(-k * k * KNOT * KNOT / 2 / WIDTH2));
   }
-  inline void at(V r2, V r, float Lc) {
+  inline void at(V r2, V r, Re Lc) {
     V s = Max(1 - r2 / (Lc * Lc), V{}), d = r - kb * KNOT;
     c0 = s * s * s, e1 = -6 / (Lc * Lc) * s * s - c0 / WIDTH2, e2 = c0 * (KNOT / WIDTH2) / r;
     base = Exp(-d * d / (2 * WIDTH2)), q = Exp(d * (KNOT / WIDTH2)), qi = 1 / q, g0 = Exp(-r2 / (2 * WIDTH2)), t = Exp(-r * (KNOT / WIDTH2));
@@ -101,7 +104,7 @@ struct Radial {
     for (int k = kb - 1; k >= 0; k--) B[k] = b * m[k], b *= qi;
     for (int k = 0; k < K; k++) {
       V u = B[k], w = g * n_[k];
-      B[k] = c0 * (u + w), D[k] = e1 * (u + w) + e2 * (float)k * (u - w), g *= t;
+      B[k] = c0 * (u + w), D[k] = e1 * (u + w) + e2 * (Re)k * (u - w), g *= t;
     }
   }
 };
@@ -132,14 +135,14 @@ struct Wave {
   V *sums(int l, int i) { return &S[((l * n + i) * 2) * 5 * K]; }
 
   void layers() {
-    const float L = N.L, Lc = L / 2, rs = N.rs, Fc[2] = {2.4f / std::sqrt(rs), 1.5f / std::sqrt(rs)}, ga[2] = {rs / 3, rs};
-    const float *p = N.p.data();
+    const Re L = N.L, Lc = L / 2, rs = N.rs, Fc[2] = {Re(2.4) / std::sqrt(rs), Re(1.5) / std::sqrt(rs)}, ga[2] = {rs / 3, rs};
+    const Re *p = N.p.data();
     const int As = N.As, Av = N.Av, At = N.At, Mv = N.Mv, Mt = N.Mt, Mx = N.Mx, H = N.H, G = N.gi.size();
     V U{};
     std::fill(S.begin(), S.end(), V{}), std::fill(e.begin(), e.end(), V{});
     for (int k = 0; k < G; k++) { // long waves of the density and of the spin density
       V *c = &C[k * n], *s = &Sn[k * n], a{}, b{}, az{}, bz{};
-      float Gx = N.G[2 * k], Gy = N.G[2 * k + 1];
+      Re Gx = N.G[2 * k], Gy = N.G[2 * k + 1];
       for (int i = 0; i < n; i++) {
         V ph = X[2 * i] * Gx + X[2 * i + 1] * Gy;
         c[i] = Cos(ph), s[i] = Sin(ph);
@@ -148,7 +151,7 @@ struct Wave {
       }
       rc[k] = a, rs_[k] = b, rz[k] = az, rw[k] = bz;
       int q = N.gi[k];
-      float w = p[N.pwb + q] / n, wz = N.spin ? p[N.swb + q] / n : 0;
+      Re w = p[N.pwb + q] / n, wz = N.spin ? p[N.swb + q] / n : 0;
       U += p[N.pw + q] / n * (a * a + b * b);
       if (N.spin) U += p[N.sw + q] / n * (az * az + bz * bz);
       for (int i = 0; i < n; i++) {
@@ -217,7 +220,7 @@ struct Wave {
     static thread_local vector<double> a;
     static thread_local vector<int> piv;
     a.resize(q * q), piv.resize(q);
-    float *in = (float *)M[s].data(), *out = (float *)A[s].data();
+    Re *in = (Re *)M[s].data(), *out = (Re *)A[s].data();
     for (int w = 0; w < VL; w++) {
       for (int i = 0; i < q * q; i++) a[i] = in[i * VL + w];
       double l = 0, sign = 1;
@@ -251,7 +254,7 @@ struct Wave {
   // powers of exp(2 pi i x / L) for every electron at its moved place: [electron][power 0..13] real and imaginary parts
   void powers() {
     const V *Y = &X[N.nl * 2 * n];
-    float g_ = 2 * M_PI / N.L;
+    Re g_ = 2 * M_PI / N.L;
     for (int d = 0; d < 2; d++) {
       Vs &t = d ? py : px;
       for (int i = 0; i < n; i++) {
@@ -269,7 +272,7 @@ struct Wave {
 
   // determinants, and with grad the derivatives of log|psi| over the moved coordinates (bX), the bare ones (gx) and the numbers of the bracket (gp)
   void determinants(bool grad) {
-    const float g_ = 2 * M_PI / N.L;
+    const Re g_ = 2 * M_PI / N.L;
     const bool pair = N.ncl >= 0;
     sg = set(1);
     powers();
@@ -287,7 +290,7 @@ struct Wave {
       for (int i = 0; i < q; i++) {
         V fx{}, fy{}, xx{}, xy{}, yy{};
         for (int k = 0; k < nk; k++) {
-          float kx = N.kx[s][k] * g_, ky = N.ky[s][k] * g_;
+          Re kx = N.kx[s][k] * g_, ky = N.ky[s][k] * g_;
           V c = Ms[i * q + 1 + k], sn = Ms[i * q + 1 + nk + k], ac = a[(1 + k) * q + i], as = a[(1 + nk + k) * q + i], u = c * as - sn * ac, v = -(c * ac + sn * as);
           fx += kx * u, fy += ky * u, xx += kx * kx * v, xy += kx * ky * v, yy += ky * ky * v;
         }
@@ -300,7 +303,7 @@ struct Wave {
     }
     // sum over pairs of opposite spin
     const int nu = m[0];
-    const float L = N.L, Lc = L / 2, *p = N.p.data() + N.f0;
+    const Re L = N.L, Lc = L / 2, *p = N.p.data() + N.f0;
     V O{};
     std::fill(bF.begin(), bF.end(), V{}), std::fill(bH.begin(), bH.end(), V{});
     V gf[4 * 32];
@@ -349,10 +352,10 @@ struct Wave {
         for (int s = 0; s < 2; s++) std::fill(bP[s].begin(), bP[s].end(), V{});
       const int *e_ = N.mem.data();
       const V *Pu = P[0].data(), *Pd = P[1].data();
-      const float *cl = N.p.data() + N.cl;
+      const Re *cl = N.p.data() + N.cl;
       for (int c = 0; c < N.ncl; c++) {
         V sum{};
-        float t = 2 * cl[c];
+        Re t = 2 * cl[c];
         for (int k = N.first[c]; k < N.first[c + 1]; k++) {
           int a = 2 * e_[4 * k] * m[0] + e_[4 * k + 1], b = 2 * e_[4 * k + 2] * m[1] + e_[4 * k + 3];
           V ar = Pu[a], ai = Pu[a + m[0]], br = Pd[b], bi = Pd[b + m[1]];
@@ -381,7 +384,7 @@ struct Wave {
       for (int i = 0; i < q; i++) {
         V t3[4] = {};
         for (int k = 0; k < nk; k++) {
-          float kx = N.kx[s][k] * g_, ky = N.ky[s][k] * g_;
+          Re kx = N.kx[s][k] * g_, ky = N.ky[s][k] * g_;
           V c = Ms[i * q + 1 + k], sn = Ms[i * q + 1 + nk + k];
           const V *ac = a + (1 + k) * q, *as = a + (1 + nk + k) * q;
           V *u0 = w + i * q, *u1 = w + (q + i) * q, *v0 = w2 + i * q, *v1 = w2 + (q + i) * q, *v2 = w2 + (2 * q + i) * q;
@@ -412,7 +415,7 @@ struct Wave {
           V *br = &bP[s][2 * k * q], *bi = br + q, cr[64], ci[64];
           cr[0] = br[0], ci[0] = bi[0];
           for (int c = 1; c <= nk; c++) cr[c] = .5f * (br[c] + br[nk + c]), ci[nk + c] = .5f * (br[c] - br[nk + c]), ci[c] = .5f * (bi[c] + bi[nk + c]), cr[nk + c] = .5f * (bi[nk + c] - bi[c]);
-          float Kx = N.Kx[s][k] * g_, Ky = N.Ky[s][k] * g_;
+          Re Kx = N.Kx[s][k] * g_, Ky = N.Ky[s][k] * g_;
           V qr[64], qi[64];
           std::fill(qr, qr + q, V{}), std::fill(qi, qi + q, V{});
           for (int c = 0; c < q; c++) {
@@ -432,8 +435,8 @@ struct Wave {
 
   // back through the stages; with numbers also the gradient over them
   void back(bool numbers) {
-    const float L = N.L, Lc = L / 2, rs = N.rs, Fc[2] = {2.4f / std::sqrt(rs), 1.5f / std::sqrt(rs)}, ga[2] = {rs / 3, rs};
-    const float *p = N.p.data();
+    const Re L = N.L, Lc = L / 2, rs = N.rs, Fc[2] = {Re(2.4) / std::sqrt(rs), Re(1.5) / std::sqrt(rs)}, ga[2] = {rs / 3, rs};
+    const Re *p = N.p.data();
     const int As = N.As, Av = N.Av, At = N.At, Mv = N.Mv, Mt = N.Mt, Mx = N.Mx, H = N.H, G = N.gi.size(), NZ = As + Mv + Mt + Mx + H;
     std::fill(bh.begin(), bh.end(), V{});
     for (int l = N.nl - 1; l >= 0; l--) {
@@ -533,24 +536,24 @@ struct Wave {
       if (!l)
         for (int k = 0; k < G; k++) {
           const V *c = &C[k * n], *s = &Sn[k * n];
-          float Gx = N.G[2 * k], Gy = N.G[2 * k + 1];
+          Re Gx = N.G[2 * k], Gy = N.G[2 * k + 1];
           int gi = N.gi[k];
-          float w = p[N.pwb + gi] / n, wz = N.spin ? p[N.swb + gi] / n : 0, a = 2 * p[N.pw + gi] / n, az = N.spin ? 2 * p[N.sw + gi] / n : 0;
+          Re w = p[N.pwb + gi] / n, wz = N.spin ? p[N.swb + gi] / n : 0, a = 2 * p[N.pw + gi] / n, az = N.spin ? 2 * p[N.sw + gi] / n : 0;
           V Sa{}, Ca{}, Sz{}, Cz{};
           for (int i = 0; i < n; i++) {
             V b = be[2 * i] * Gx + be[2 * i + 1] * Gy, bz_ = i < m[0] ? b : -b;
             Sa += b * s[i], Ca += b * c[i], Sz += bz_ * s[i], Cz += bz_ * c[i];
           }
           for (int j = 0; j < n; j++) {
-            float zj = j < m[0] ? 1 : -1;
+            Re zj = j < m[0] ? 1 : -1;
             V b = be[2 * j] * Gx + be[2 * j + 1] * Gy;
             V t = w * (b * (c[j] * rc[k] + s[j] * rs_[k]) - s[j] * Sa - c[j] * Ca) + a * (c[j] * rs_[k] - s[j] * rc[k]);
             if (N.spin) t += zj * (wz * (b * (c[j] * rz[k] + s[j] * rw[k]) - s[j] * Sz - c[j] * Cz) + az * (c[j] * rw[k] - s[j] * rz[k]));
             bX[2 * j] += t * Gx, bX[2 * j + 1] += t * Gy;
           }
           if (numbers) {
-            pg[N.pw + gi] += (rc[k] * rc[k] + rs_[k] * rs_[k]) / (float)n, pg[N.pwb + gi] += (Sa * rc[k] - Ca * rs_[k]) / (float)n;
-            if (N.spin) pg[N.sw + gi] += (rz[k] * rz[k] + rw[k] * rw[k]) / (float)n, pg[N.swb + gi] += (Sz * rz[k] - Cz * rw[k]) / (float)n;
+            pg[N.pw + gi] += (rc[k] * rc[k] + rs_[k] * rs_[k]) / (Re)n, pg[N.pwb + gi] += (Sa * rc[k] - Ca * rs_[k]) / (Re)n;
+            if (N.spin) pg[N.sw + gi] += (rz[k] * rz[k] + rw[k] * rw[k]) / (Re)n, pg[N.swb + gi] += (Sz * rz[k] - Cz * rw[k]) / (Re)n;
           }
         }
       bh.swap(bhp);

@@ -1,6 +1,6 @@
 """The verifier's own evaluate() for the electron gas (its sampler, gates and statistics, unmodified files), with two
 changes: (1) inside collect() the local energy comes from our hand-written forward Laplacian instead of the generic one, in
-double precision and compiled (energy.hpp; without a compiler model.py's), checked against the verifier's own on 64 of the
+double precision and compiled (engine.py; without it model.py's), checked against the verifier's own on 64 of the
 recorded samples, (2) finished energy blocks and sampler states are saved so a killed run resumes. score_fast.py STATE_PARAMS.npz SEED OUT.json [second] [min_samples]
 """
 
@@ -58,22 +58,33 @@ class M:
         return f0(v, x)
 
 
-# the sampler's log psi comes from a compiled copy of the state (psi.cpp); the repeat gate compares it with state.py
-FAST = None
-if os.path.exists(os.path.join(HERE, 'libpsi.so')) and not os.environ.get('SLOW'):
-    from cpsi import Psi
+# the sampler's log psi and the local energy come from compiled copies of the state: engine.py in double precision, or without AVX-512 psi.cpp and the
+# trainer's JAX Laplacian. log psi is compared with state.py here, the energy with the verifier's own at the end, and the repeat gate checks both
+FAST, E = None, None
+if not os.environ.get('SLOW'):
+    try:
+        from engine import Engine
 
-    _q = Psi(c, p)
-    FAST = lambda x: _q(np.asarray(x))
-    _x = np.random.default_rng(1).uniform(size=(64, 2 * c.n)) * c.L * c.rs
-    _a = f0(p, jnp.asarray(_x))
-    _b = _q(_x)
-    print(
-        'compiled log psi against state.py on 64 random configurations: largest difference',
-        np.abs(np.asarray(_a[1]) - _b[1]).max(),
-        bool((np.asarray(_a[0]) == _b[0]).all()),
-        flush=True,
-    )
+        E = Engine(c, p, 'double')
+        _q = lambda x: tuple(E.run(p, x, 0)[1::-1])
+    except Exception as e:
+        print('no compiled engine:', e)
+    if E is None and os.path.exists(os.path.join(HERE, 'libpsi.so')):
+        from cpsi import Psi
+
+        _q = Psi(c, p)
+        E = False
+    if E is not None:
+        FAST = lambda x: _q(np.asarray(x))
+        _x = np.random.default_rng(1).uniform(size=(64, 2 * c.n)) * c.L * c.rs
+        _a = f0(p, jnp.asarray(_x))
+        _b = _q(_x)
+        print(
+            'compiled log psi against state.py on 64 random configurations: largest difference',
+            np.abs(np.asarray(_a[1]) - _b[1]).max(),
+            bool((np.asarray(_a[0]) == _b[0]).all()),
+            flush=True,
+        )
 rs2 = c.rs**2
 
 
@@ -85,18 +96,13 @@ def parts(x):
 
 
 fast = pm(parts)
-if not os.environ.get('SLOW'):
-    try:
-        from engine import Engine
+if E:
 
-        E = Engine(c, p, 'double')
+    def fast(x):
+        e, _, _, l, g = E.energy(p, x.reshape(-1, x.shape[-1]))
+        return e, l + g, -g
 
-        def fast(x):
-            e, _, _, l, g = E.energy(p, x.reshape(-1, x.shape[-1]))
-            return e, l + g, -g
 
-    except Exception as e:
-        print('no compiled energy:', e)
 cache = out + '.blocks'
 os.makedirs(cache, exist_ok=True)
 orig = CT.local_energy_parts_fn

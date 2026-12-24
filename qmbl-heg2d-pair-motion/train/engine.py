@@ -44,7 +44,7 @@ def ewald(L):
 
 class Engine:
     def __init__(s, c, p, real='float'):
-        s.lib, L = library(real), c.L
+        s.lib, s.dt, L = library(real), {'float': np.float32, 'double': float}[real], c.L
         G, gi = shells(L, c.npw)
         g = 2 * np.pi / L
         whole = lambda k: np.ascontiguousarray(np.round(np.asarray(k) / g), dtype=np.int32).reshape(-1, 2)
@@ -72,13 +72,13 @@ class Engine:
         assert s.size == e[-1], (s.size, e[-1])
         s.ewald = ewald(L * c.rs)
 
-    def flat(s, p, dt=np.float32):
-        return np.concatenate([np.asarray(p[k], dt).ravel() for k in s.names])
+    def flat(s, p, dt=None):
+        return np.concatenate([np.asarray(p[k], dt or s.dt).ravel() for k in s.names])
 
     def run(s, p, x, level):
         x = np.ascontiguousarray(x, float)
         n, D = x.shape
-        out = [np.empty(n), np.empty(n), np.empty((n, D)) if level else None, np.empty((n, s.size), np.float32) if level > 1 else None]
+        out = [np.empty(n), np.empty(n), np.empty((n, D)) if level else None, np.empty((n, s.size), s.dt) if level > 1 else None]
         s.lib.net_run(s.net, ptr(s.flat(p)), C.c_long(n), ptr(x), level, *[None if a is None else ptr(a) for a in out])
         return out
 

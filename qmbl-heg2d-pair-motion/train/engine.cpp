@@ -4,6 +4,15 @@
 #include <cstdint>
 #include "energy.hpp"
 
+static inline V16 lanes(__v16su r, V16) { return (V16)_mm512_cvtepi32_ps((__m512i)r); }
+static inline V8 lanes(__v16su r, V8) { return (V8)_mm512_cvtepi32_pd(_mm512_castsi512_si256((__m512i)r)); }
+// tails of the pair functions fall below the smallest normal numbers, which makes a processor crawl: they count as zero inside the loops
+struct Flush {
+  unsigned old = _mm_getcsr();
+  Flush() { _mm_setcsr(old | 0x8040); }
+  ~Flush() { _mm_setcsr(old); }
+};
+
 extern "C" {
 // dims: n nup K As Av At Mv Mt Mx H nl npw ncl spin nG; G: waves (2 nG, per rs) and their shells gi; occ[s]: pairs of integers; lifts: empty waves of
 // both spins, members (4 integers each, sorted by class) and the first member of every class
@@ -26,11 +35,12 @@ void net_free(Net *N) { delete N; }
 int net_size(const Net *N) { return N->np; }
 
 // x: walkers x 2n in bohr. level 0: la, sg; 1: also g (per bohr); 2: also o (walkers x numbers)
-void net_run(Net *N, const float *p, long nw, const double *x, int level, double *la, double *sg, double *g, float *o) {
+void net_run(Net *N, const Re *p, long nw, const double *x, int level, double *la, double *sg, double *g, Re *o) {
   N->p.assign(p, p + N->np);
   const int D = 2 * N->n;
 #pragma omp parallel
   {
+    Flush zero;
     Wave w(*N);
 #pragma omp for schedule(dynamic, 1)
     for (long b = 0; b < (nw + VL - 1) / VL; b++) {
@@ -50,13 +60,14 @@ void net_run(Net *N, const float *p, long nw, const double *x, int level, double
 }
 
 // drift and diffusion of all electrons at once with accept or reject: steps moves of length tau (bohr^2), drift limited to sqrt(cap2) per bohr
-double net_sample(Net *N, const float *p, long nw, double *x, double tau, int steps, double cap2, uint64_t seed) {
+double net_sample(Net *N, const Re *p, long nw, double *x, double tau, int steps, double cap2, uint64_t seed) {
   N->p.assign(p, p + N->np);
   const int D = 2 * N->n;
   const double rs = N->rs, L = N->L * rs;
   double kept = 0;
 #pragma omp parallel reduction(+ : kept)
   {
+    Flush zero;
     Wave w(*N);
     Vs X(D), Y(D), g(D), f(D), xi(D);
 #pragma omp for schedule(dynamic, 1)
@@ -69,16 +80,16 @@ double net_sample(Net *N, const float *p, long nw, double *x, double tau, int st
       auto uniform = [&] { // in (0, 1]
         U r = s0 + s3, t = s1 << 9;
         s2 ^= s0, s3 ^= s1, s1 ^= s2, s0 ^= s3, s2 ^= t, s3 = (s3 << 11) | (s3 >> 21);
-        return ((V)_mm512_cvtepi32_ps((__m512i)(r >> 8)) + 1) * 5.9604645e-8f;
+        return (lanes(r >> 8, V{}) + 1) * Re(5.9604645e-8);
       };
       for (int i = 0; i < D; i++)
         for (int k = 0; k < VL; k++) X[i][k] = x[std::min(b * VL + k, nw - 1) * D + i];
-      const float st = std::sqrt(tau), t2 = 2 * tau, c2 = cap2;
+      const Re st = std::sqrt(tau), t2 = 2 * tau, c2 = cap2;
       auto eval = [&](const Vs &q, Vs &grad, Vs &drift, V &la) {
-        for (int i = 0; i < D; i++) w.X[i] = q[i] / (float)rs;
+        for (int i = 0; i < D; i++) w.X[i] = q[i] / (Re)rs;
         w.run(1), la = w.la;
         V v2{};
-        for (int i = 0; i < D; i++) grad[i] = w.gx[i] / (float)rs, v2 += grad[i] * grad[i];
+        for (int i = 0; i < D; i++) grad[i] = w.gx[i] / (Re)rs, v2 += grad[i] * grad[i];
         V s = 1 / Sqrt(1 + v2 / c2);
         for (int i = 0; i < D; i++) drift[i] = grad[i] * s;
       };
@@ -87,14 +98,14 @@ double net_sample(Net *N, const float *p, long nw, double *x, double tau, int st
       eval(X, g, f, la);
       for (int t = 0; t < steps; t++) {
         for (int i = 0; i < D; i += 2) {
-          V r = Sqrt(-2 * Log(uniform())), a = (float)(2 * M_PI) * uniform();
+          V r = Sqrt(-2 * Log(uniform())), a = (Re)(2 * M_PI) * uniform();
           xi[i] = r * Cos(a), xi[i + 1] = r * Sin(a);
         }
-        for (int i = 0; i < D; i++) Y[i] = X[i] + (float)tau * f[i] + st * xi[i];
+        for (int i = 0; i < D; i++) Y[i] = X[i] + (Re)tau * f[i] + st * xi[i];
         eval(Y, h, fb, lb);
         V q{};
         for (int i = 0; i < D; i++) {
-          V back = X[i] - Y[i] - (float)tau * fb[i], fwd = st * xi[i];
+          V back = X[i] - Y[i] - (Re)tau * fb[i], fwd = st * xi[i];
           q += fwd * fwd - back * back;
         }
         auto ok = Log(uniform()) < 2 * (lb - la) + q / t2;
@@ -117,6 +128,7 @@ void net_energy(Net *N, const double *p, long nw, const double *x, const double 
   const int D = 2 * N->n;
 #pragma omp parallel
   {
+    Flush zero;
     Local q(*N, H, E, p);
 #pragma omp for schedule(dynamic, 4)
     for (long k = 0; k < nw; k++) {

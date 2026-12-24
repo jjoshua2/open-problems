@@ -89,12 +89,14 @@ CPU only. `train/cell.py` takes a trained state of any cell and does the rest: c
 
 `--python` names the interpreter of the full runs. It needs the package versions the verifier asks for (jax 0.8.3 for v1.14.3); training also runs on newer ones.
 
-A step takes about 3 s at 26 electrons on 4 cores with the compiled engine, 15 s without. Needs jax, numpy, scipy and g++, and AVX-512 for the engine (without it the JAX functions take over). `train/test_model.py` checks the hand-written Laplacian and the three versions of the state against each other, `train/test_engine.py` the engine against them.
+A step takes about 2 s at 26 electrons on 4 cores with the compiled engine, 15 s without, and grows roughly like the square of the electron number. Needs jax, numpy, scipy and g++, and AVX-512 for the engine (without it the JAX functions take over). `train/test_model.py` checks the hand-written Laplacian and the three versions of the state against each other, `train/test_engine.py` the engine against them.
 
 - `train/model.py`: the state and its Laplacian. `train/vmc.py`: stochastic reconfiguration, resumes from its output file.
-- `train/engine.py`, `train/engine.cpp`: the state compiled for training. `wave.hpp` moves 16 walkers at a time in single precision and gives log|psi|, its gradient and its derivatives over all numbers. `energy.hpp` and `bracket.hpp` give the local energy; in double precision it is within 1e-14 Ha of the verifier's and serves the full runs too. The loops up to the determinants in `energy.hpp` follow `ibf.cpp` of the thread that wrote `research/record-book` (branch `claude/project-thread-lvyxf2`).
+- `train/engine.py`, `train/engine.cpp`: the state compiled, in single precision for training and in double for the full runs. `wave.hpp` moves 16 (or 8) walkers at a time and gives log|psi|, its gradient and its derivatives over all numbers. `energy.hpp` and `bracket.hpp` give the local energy, in double precision within 1e-14 Ha of the verifier's. A full run repeated with it had the same positions to the last bit in all blocks. The loops up to the determinants in `energy.hpp` follow `ibf.cpp` of the thread that wrote `research/record-book` (branch `claude/project-thread-lvyxf2`).
 - `train/carry.py`: from one size and density to another. `train/compare.py`: several states on shared samples.
-- `train/pocket.py`, `train/crowd.py`: random starts and tight clusters. `train/score_fast.py`, `train/comb.py`: the full runs and their combination. `train/psi.cpp`, `train/cpsi.py`: compiled log|psi| for the sampler.
+- `train/pocket.py`, `train/crowd.py`: random starts and tight clusters. `train/score_fast.py`, `train/comb.py`: the full runs and their combination. `train/psi.cpp`, `train/cpsi.py`: compiled log|psi| for processors without AVX-512.
 - `state.py`: what the verifier loads.
+
+A trap worth knowing in single precision: the tails of the Gaussians fall below the smallest normal number, and a processor handles such numbers about 100 times slower. The engine tells it to count them as zero, which made the state 6 times faster at 114 electrons.
 
 The rest, apart from the two new sums, `compare.py`, `cell.py`, `rule.py` and the tests, is N-09's code, made independent of the cell size.
