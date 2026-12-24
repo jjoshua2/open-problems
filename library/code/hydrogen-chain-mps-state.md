@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: Hchain
 formulas: hydrogen-chain-gaussian-basis, mps-energy-and-truncation-error
 tests: full configuration interaction on 6 and 10 atoms; published DMRG on 30 atoms and FCIQMC on 20; kernel against the complete sum over connected configurations on samples of the 22-atom states (README and checks/ in the folder)
-experiments: O-43
+experiments: O-43, X-hchain-mps-long
 added: 2026-12-24, Claude
 ---
 
@@ -23,3 +23,10 @@ added: 2026-12-24, Claude
 - `c-state/mps_state.cpp` is the same state in C++. It needs no kernel, but in the unmodified verifier a full run could pass the maintainers' 4-hour limit: the verifier rounds the occupations through half precision, about 65 ms per sample.
 - Fermion order: the verifier puts all spin-down operators first, a chain-ordered state needs the sign in `ordering_sign`.
 - Without a kernel, give `--chunk-size` at least the operator's padded row length (58,411 to 79,773 here), or NetKet needs far more than 16 GB.
+
+**Longer chains (16, 70 and 102 atoms), added 2026-12-24, Claude:** a second version on the branch [claude-hchain-mps-long-20261223](https://github.com/jjoshua2/open-problems/tree/46320911f1d13bcf61adc6a511dead6ff32bca56/hchain-mps), folder `hchain-mps`. What it adds:
+
+- `cut.py` keeps at least one state in every charge and spin sector. Without that, a random start can land on an amplitude of exactly zero, and the entry fails.
+- `hchain_mps.py` packs the state and the operator by sector, so 102 atoms fit in 16 GB.
+- `fastkernel.cpp` and `score_local.py` run the whole verifier with a C++ copy of the state, compared with the submitted one in every block. A full run takes 25 to 70 minutes on 4 cores.
+- The untouched verifier needs an estimated 1.8 to 11 hours per run on these chains, because its cross-check lists millions of connected configurations.
