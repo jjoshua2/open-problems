@@ -70,3 +70,8 @@ Not done: verifier v1.14.3 scores of sc_38 rs 0.5 (started 05:30 EST, still runn
 - Restarted at 06:30:56 EST through `verify/run38_scores.sh`, which runs sc_38 rs 0.5, 1 and 2 one at a time. Killed again by a box-wide OOM group kill at 06:40:21 EST, before its first progress line.
 - Restarted again at 06:41:32 EST: wrapper PID 1895871, verifier PID 1895874 (nice 19, RSS about 1.1 GB), still in burn-in at 06:48 EST.
 - Not run: verifier scores of sc_38 rs 1 and 2 (queued after rs 0.5 in the same script); second verifier seed on sc_14 rs 0.8 and 0.9.
+
+**Checkpoint (2026-12-24 07:28 EST, Hubbard):** branch hubbard-x-dense-3d-14-38-20261224, commit 7c14bfa2baef3803a9a3676da66b01ca227e2489 (pushed to fork). Claim stays open. No sc_38 verifier score has finished.
+- The sequential script `verify/run38_scores.sh` (wrapper PID 1895871) and the verifier v1.14.3 score of sc_38 rs 0.5 (PID 1895874, seed 1, 65,536 samples, started 06:41:32 EST) ran without interruption since the restart; no further OOM kill. RSS about 0.9-1.1 GB.
+- Progress of sc_38 rs 0.5: 4,096/65,536 at 06:54:25 EST (762 s of sampling), 8,192 at 07:02:53 (1,270 s), 12,288 at 07:12:17 (1,834 s), 16,384 at 07:25:01 (2,598 s). Blocks of 4,096 take about 8.5-12.7 min, so rs 0.5 is expected around 09:30 EST, with rs 1 and rs 2 after it in the same script.
+- Not run: verifier scores of sc_38 rs 1 and 2 (queued); second verifier seed on sc_14 rs 0.8 and 0.9.
