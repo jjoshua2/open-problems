@@ -1508,3 +1508,13 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG2D/triangular_91_P_91_0_30 | -35481/1000000 | -3228771/1000000 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
 | HEG2D/triangular_91_P_91_0_40 | -5387/200000 | -490217/200000 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
 | HEG2D/triangular_169_P_169_0_30 | -3551/100000 | -600119/100000 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
+
+### Dec 24: 10×10 half-filled Hubbard exact coupling transfer
+
+[Proof, source, selected full witnesses and independent replay](https://github.com/jjoshua2/open-problems/tree/28186a77e92053013456e936fa45e42fcaa348bf/research/certified-hubbard-pqg-L10-couplings). Warm numerical proposal transfer U2→4→6→8, rebuilding exact affine constraints at each coupling; exact lower verification independent of optimizer. All three original finite scores reproduced byte-for-byte by root, closing 71–81% of old gaps to listed AFQMC stochastic estimates; the U2 original separately archived. No claim of upper score or accepted QMBL lower class. Selected witnesses reconstruct from parts; original manifest also inventories intermediate restart data retained by research lane.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_50_4 | -459747/500000 | -459747/5000 | HUB-PQG-L10-COUPLINGS | ready; exact radical certificate |
+| Hubbard/square_100_P_50_6 | -723677/1000000 | -723677/10000 | HUB-PQG-L10-COUPLINGS | ready; exact radical certificate |
+| Hubbard/square_100_P_50_8 | -146547/250000 | -146547/2500 | HUB-PQG-L10-COUPLINGS | ready; exact radical certificate |
