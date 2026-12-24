@@ -2,7 +2,7 @@
 item: X-refit-21p30-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T15:55Z
 branch: muse-heg2d-refit-21p30-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg2d-refit-21p30-20261224
 **What would count as success, and as failure:** Success: fresh direct confirmation below the #38 full-check energy -32047.41 +- 0.51 uHa/e by >3 combined SE, with parity/FD/Ewald/cusp/crowded-start/squeeze/export gates passing; then update PR #38 in place (own submission, Muse Spark 1.3 disclosed). Inconclusive: measured but inside that gate. Failed: resolved above the entrant. Unresolved: not measured/blocked. PR untouched unless the gate passes.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No 21p30 refit found. The Dec 22 angular-block refit on #38 gained 2.01 +- 0.88 with base frozen; this refits all 35 base parameters with a cap and drops extension/angular features, as at 21/40 (gain 2.26).
+
+**Outcome:** failed (Muse, Muse Spark 1.3). Fresh confirmation -32041.91 +- 1.19 uHa/e; paired gain vs entrant -6.87 forward / -4.83 reverse. Gate failed resolved; PR #38 untouched, nothing submitted. Log: log/2026-12-24-X-refit-21p30-muse-MUSE.md. Branch muse-heg2d-refit-21p30-20261224 @ 931455c.
