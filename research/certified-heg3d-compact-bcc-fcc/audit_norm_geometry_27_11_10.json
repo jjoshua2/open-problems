@@ -1,0 +1,93 @@
+{
+  "N": 27,
+  "Nup": 27,
+  "Ndn": 0,
+  "shape": "bcc",
+  "stretch": "11/10",
+  "grid": 17549,
+  "orbits": 474,
+  "radius_shells": 191,
+  "reciprocal_cube_M": 20,
+  "active_q_radius_count": 474,
+  "kinetic_integer_sum_all_spins": 96,
+  "elementary_baseline": {
+    "HEG3D/bcc_27_P_27_0_1": {
+      "lower_rational": "247631111/250000000",
+      "upper_diagnostic": 0.9905244445683568
+    },
+    "HEG3D/bcc_27_P_27_0_2": {
+      "lower_rational": "22631111/1000000000",
+      "upper_diagnostic": 0.022631111142089187
+    },
+    "HEG3D/bcc_27_P_27_0_3": {
+      "lower_rational": "-89941729/1000000000",
+      "upper_diagnostic": -0.08994172838129369
+    },
+    "HEG3D/bcc_27_P_27_0_5": {
+      "lower_rational": "-104379023/1000000000",
+      "upper_diagnostic": -0.10437902221726574
+    },
+    "HEG3D/bcc_27_P_27_0_10": {
+      "lower_rational": "-17773689/250000000",
+      "upper_diagnostic": -0.07109475555431644
+    },
+    "HEG3D/bcc_27_P_27_0_30": {
+      "lower_rational": "-13949709/500000000",
+      "upper_diagnostic": -0.027899417283812938
+    },
+    "HEG3D/bcc_27_P_27_0_70": {
+      "lower_rational": "-6235661/500000000",
+      "upper_diagnostic": -0.012471321541924825
+    },
+    "HEG3D/bcc_27_P_27_0_50": {
+      "lower_rational": "-17243791/1000000000",
+      "upper_diagnostic": -0.017243790222172657
+    },
+    "HEG3D/bcc_27_P_27_0_0.5": {
+      "lower_rational": "2881048889/500000000",
+      "upper_diagnostic": 5.762097778273427
+    },
+    "HEG3D/bcc_27_P_27_0_0.2": {
+      "lower_rational": "21381555557/500000000",
+      "upper_diagnostic": 42.76311111420892
+    },
+    "HEG3D/bcc_27_P_27_0_90": {
+      "lower_rational": "-4883301/500000000",
+      "upper_diagnostic": -0.009766601920423659
+    }
+  },
+  "kinetic_Ha_per_e_lower": 1.8905244445683567,
+  "kinetic_Ha_per_e_upper": 1.8905244445683567,
+  "scale_audits": [
+    {
+      "scales": [
+        "6223741/5000000",
+        "305323/250000",
+        "130375269/100000000"
+      ],
+      "mode_norm_lower": [
+        0.9999959980415626,
+        0.9999959873546661,
+        0.9999959986424548
+      ],
+      "mode_norm_upper": [
+        0.9999959980415626,
+        0.9999959873546661,
+        0.9999959986424548
+      ]
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG3D/bcc_27_P_27_0_1": "44ffbaa61f48c85aaeb5546782145e06caa47d28",
+    "HEG3D/bcc_27_P_27_0_2": "50cf552deee0d3d7c8c79e27a322084b3237868a",
+    "HEG3D/bcc_27_P_27_0_3": "f3c4a9625fcba270eccdf76941f4f7736fb2fb71",
+    "HEG3D/bcc_27_P_27_0_5": "7dbdd59695484712a037abcb0ae289f80d2388e5",
+    "HEG3D/bcc_27_P_27_0_10": "457c21bf746286b50476399e64c1625df17103aa",
+    "HEG3D/bcc_27_P_27_0_30": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "HEG3D/bcc_27_P_27_0_70": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+    "HEG3D/bcc_27_P_27_0_50": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    "HEG3D/bcc_27_P_27_0_0.5": "2c84888d212ef1fa40a807885057b43ba5041c0a",
+    "HEG3D/bcc_27_P_27_0_0.2": "29ee921f5487a896731446b3142af393c5068fcd",
+    "HEG3D/bcc_27_P_27_0_90": "b9d6ee0953a61081a295520c81f186fbb6351c40"
+  }
+}
