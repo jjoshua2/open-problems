@@ -26,9 +26,17 @@ def slater(Phi):
     J = np.kron(np.eye(Phi.shape[1] // 2), [[0, 1.], [-1, 0]]); return Phi @ J @ Phi.T
 class State:
     def __init__(s, base, F): s.b, s.F, s.geo, s.N, s.U = base, np.ascontiguousarray(F, np.float64), base.geo, base.N, base.U
-    def run(s, conf, rng, burn=0, ns=1, thin=1, pswap=0.35, pany=0.05, every=4, eloc=True, **_):
+    def run(s, conf, rng, burn=0, ns=1, thin=1, pswap=0.35, pany=0.05, every=4, eloc=True, single=True):
         nc, L = conf.shape; oc = np.empty((ns, nc, L), np.int8); oe = np.full((ns, nc), np.nan); ol = oe.copy(); info = np.zeros(3); p = s.b.pars()
-        lib.prun2(ctypes.byref(p), P(s.F), C(nc), P(conf), P(rng), C(burn), C(ns), C(thin), D(pswap), D(pany), C(every), P(oc), P(oe if eloc else None), P(ol), P(info)); return oc, oe, ol, info
+        lib.prun2(C(int(single)), ctypes.byref(p), P(s.F), C(nc), P(conf), P(rng), C(burn), C(ns), C(thin), D(pswap), D(pany), C(every), P(oc), P(oe if eloc else None), P(ol), P(info)); return oc, oe, ol, info
     def evaluate(s, conf, dF=None, eloc=True):
         conf = np.ascontiguousarray(conf, np.int8); n = len(conf); e = np.zeros(n) if eloc else None; l = np.zeros(n); sg = np.zeros(n, np.int32); nF = 0 if dF is None else len(dF); O = np.zeros((n, nF)) if nF else None; d = np.ascontiguousarray(dF, np.float64) if nF else None; p = s.b.pars()
         bad = lib.peval2(ctypes.byref(p), P(s.F), C(n), P(conf), P(e), P(l), P(sg), C(nF), P(d), P(O)); return e, l, sg, O, bad
+    def derivatives(s, conf, cls, dF):
+        """log|psi|, O[n][classes of cbf + pair directions]; the orbital classes act as F <- (1 + X) F (1 + X)^T"""
+        conf = np.ascontiguousarray(conf, np.int8); n = len(conf); l = np.zeros(n); sg = np.zeros(n, np.int32); nP = cls["n"]; d = np.ascontiguousarray(dF, np.float64); O = np.empty((n, nP + len(d)), np.float32); p = s.b.pars()
+        bad = lib.peval3(ctypes.byref(p), P(s.F), C(n), P(conf), P(l), P(sg), C(nP), *[P(cls[k]) for k in ("b", "f0", "fm", "hop", "kap", "ja", "O", "gO", "J")], C(len(d)), P(d), P(O)); return l, O, bad
+    def updated(s, cls, step, dF):
+        n = cls["n"]; b = s.b.updated(cls, step[:n], ortho=False); x = np.append(step[:n], 0.0); X = np.eye(len(s.F)) + x[cls["O"]] * cls["gO"]; F = X @ (s.F + np.tensordot(step[n:], dF, 1)) @ X.T; F = (F - F.T) / 2; return State(b, F)
+    def save(s, path, **extra): s.b.save(path, F=s.F, **extra)
+def load(path): b, d = cbf.load(path); return State(b, d["F"]), d
