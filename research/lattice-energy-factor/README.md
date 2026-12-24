@@ -91,20 +91,40 @@ This is own sampling: 32 chains, 1,920 configurations. The two halves of the run
 
 At 400 sites the result is level with the listed value, 1.5 standard errors below it. At 100 sites it is above.
 
-**Official verifier (v1.14.3), one or two runs so far**, listed values in the table above. The samples come from `entry/fast.cpp`.
+**Official verifier (v1.14.3), first-order factor.** The samples come from `entry/fast.cpp`. All finished runs are qualified, with warnings.
 
-| Cell | First sampler | Second sampler |
-|---|---:|---:|
-| pyrochlore 64 | running | -0.496513(53) |
-| pyrochlore 96 | running | -0.495781(45) |
-| pyrochlore 108 | running | -0.489306(44) |
-| shuriken 96 | running | -0.439237(27) |
+| Cell | First sampler | Second sampler | Combined |
+|---|---:|---:|---:|
+| pyrochlore 64 | -0.496541(51) | -0.496513(53) | -0.496527(37) |
+| pyrochlore 96 | -0.495759(43) | -0.495781(45) | -0.495770(31) |
+| shuriken 96 | -0.439339(25) | -0.439237(27), repaired burn-in -0.439307(26) | -0.439323(18) |
+| pyrochlore 108 | stopped | -0.489306(44) | |
+| pyrochlore 192 | not run | -0.495525(27) | |
+| pyrochlore 256 | not run | -0.487742(33) | |
+| shuriken 216 | not run | -0.438902(19) | |
 
-All finished runs are qualified, with warnings.
+The two released runs on shuriken 96 differ by 2.8 sigma. With 256 sweeps of working burn-in the second sampler agrees with the first (0.9 sigma), and so does our own long run, -0.43932(1). The missing runs were dropped because the second-order factor is better.
+
+## Second order
+
+The thread on weak magnet records took the factor to second order in imaginary time. `second/` applies it to these cells, with forecasts committed before sampling. It lowers the energy by a further 0.0007 to 0.0014 per site.
+
+| Cell | Forecast | Sampled | Listed |
+|---|---:|---:|---:|
+| pyrochlore 96 | -0.49695(33) | -0.49653(69) | -0.4917(4) |
+| pyrochlore 108 | -0.49130(22) | -0.49095(14) | -0.4871(1) |
+| pyrochlore 192 | -0.49683(14) | -0.49668(10) | -0.4915(2) |
+| pyrochlore 256 | -0.49019(25) | -0.49045(14) | -0.485584(3) |
+| pyrochlore 432 | -0.48905(17) | | -0.48851(3) |
+| shuriken 96 | -0.43997(11) | -0.44003(4) | -0.43826(1) |
+| shuriken 216 | -0.43962(9) | -0.43960(7) | -0.4376(1) |
+| shuriken 384 | -0.43939(13) | | -0.4371(1) |
+
+On pyrochlore 96 one chain from a random start read far too high for part of the run, which gives the large error.
 
 ## The verifier's burn-in
 
-The verifier (v1.14.3) skips most of its burn-in on lattices: 16 sweeps run instead of 4,096 ([its issue 2](https://github.com/quantum-many-body-leaderboard/verifier/issues/2)). From random starts these states relax from above: at 64 sites the energy is -0.4914(21) in sweeps 16 to 32, and -0.49653(12) in sweeps 80 to 144. So the missing burn-in can only make the result look worse here. Our own runs burn in for 400 sweeps, and stored and random starts agree.
+The verifier (v1.14.3) skips most of its burn-in on lattices: 16 sweeps run instead of 4,096 ([its issue 2](https://github.com/quantum-many-body-leaderboard/verifier/issues/2)). From random starts these states relax from above: at 64 sites the energy is -0.4914(21) in sweeps 16 to 32, and -0.49653(12) in sweeps 80 to 144. So the missing burn-in makes the result look worse here, not better. Our own runs burn in for 400 sweeps, and stored and random starts agree.
 
 ## What didn't work
 
