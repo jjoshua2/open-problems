@@ -4,7 +4,7 @@
     python joint.py refit  start.npz out.npz rounds N@rs               one cell, all its own parameters free
     python joint.py test   start.npz out.json 0 N@rs ...               energies of the states a shared file gives for these cells
 
-env: CHAINS, DRAWS, BASIS (full or one), CORES, BURN, SEED
+env: DIM (2 or 3), CHAINS, DRAWS, BASIS (full or one), CORES, BURN, SEED
 
 For log psi -> log psi + d.O a cell's energy is E + d.f + d.G.d with f = 2 cov(E_L, O), G = K <grad O grad O^T> (research/fixed-node-26/newton.py).
 Cells are weighted by (rs / 30)^1.5, the size of the energies of the zero-point motion, so a relative loss counts the same at every density."""
@@ -18,8 +18,12 @@ import time
 
 import numpy as np
 
-import cellworker
-import law
+if os.environ.get("DIM", "2") == "3":
+    import cellworker3 as cellworker
+    import law3 as law
+else:
+    import cellworker
+    import law
 
 env = lambda k, d: type(d)(os.environ.get(k, d))
 CHAINS, DRAWS, BASIS, CORES, BURN, SEED = env("CHAINS", 128), env("DRAWS", 24), env("BASIS", "full"), env("CORES", 4), env("BURN", 3000), env("SEED", 1)
@@ -61,7 +65,7 @@ def show(cell, r):
 
 
 def thin(N, rs):
-    return int(round(30 * (N / 26) ** 0.5))
+    return int(round(30 * (N / 26) ** 0.5)) if law.__name__ == "law" else int(round(8 * (N / 14) ** 0.4))
 
 
 class Problem:
@@ -79,11 +83,15 @@ class Problem:
                 s.A.append(np.c_[a, e])
         else:
             s.A, s.b = [np.eye(law.n)], [np.zeros(law.n)]
+        s.centred = law.__name__ == "law3"  # the field stays far inside its cap, so f0 is no more than a norm: keep the field centred instead of fitting f0
+        if s.centred:
+            for a in s.A:
+                a[F0] = 0
         s.w = np.array([(rs / 30) ** 1.5 for _, rs in cells])
         s.w /= s.w.sum()
 
 
-def newton(pr, pool, q, rounds, out, saver, x0=None):
+def newton(pr, pool, q, rounds, out, saver, x0=None, centre=0.0):
     m = len(q)
     G = S = 0
     nz = 0
@@ -92,16 +100,19 @@ def newton(pr, pool, q, rounds, out, saver, x0=None):
         jobs = []
         for i, ((N, rs), A, b) in enumerate(zip(pr.cells, pr.A, pr.b)):
             first = it == 0
-            j = dict(theta=A @ q + b, burn=(BURN if x0 is None else 600) if first else 20 * thin(N, rs), draws=DRAWS, thin=thin(N, rs), curve=1 if it < 3 else 4)
+            j = dict(theta=A @ q + b, burn=(BURN if x0 is None else 600) if first else (20 if law.__name__ == "law" else 8) * thin(N, rs), draws=DRAWS, thin=thin(N, rs), curve=1 if it < 3 else 4)
             if first and x0 is None:
-                j["centre"] = 0.0
+                j["centre"] = centre
             if first and x0 is not None:
                 j["x"] = x0[i]
             jobs.append(j)
         rs_ = pool.run(jobs)
         if it == 0 and x0 is None:  # f0 was set by the workers
             for i, r in enumerate(rs_):
-                q[pr.m + i if pr.shared else F0] = r["theta"][F0]
+                if pr.centred:
+                    pr.b[i][F0] = r["theta"][F0]
+                else:
+                    q[pr.m + i if pr.shared else F0] = r["theta"][F0]
         f = sum(w * A.T @ r["f"] for w, A, r in zip(pr.w, pr.A, rs_))
         g = sum(w * A.T @ r["G"] @ A for w, A, r in zip(pr.w, pr.A, rs_))
         damp = sum(w * MU * 5e5 / N / rs**2 * A.T @ r["S"] @ A for w, A, r, (N, rs) in zip(pr.w, pr.A, rs_, pr.cells))
@@ -111,7 +122,8 @@ def newton(pr, pool, q, rounds, out, saver, x0=None):
         nz += k_
         S = (it * S + damp) / (it + 1)
         hist.append((q.copy(), f, W, sum(w * r["E"] for w, r in zip(pr.w, rs_)), [r["E"] for r in rs_], [r["se"] for r in rs_]))
-        d = np.sqrt(np.diag(G)) + 1e-12
+        d = np.sqrt(np.diag(G))
+        d = np.where(d > 0, d, 1.0)  # numbers that are held have no gradient and stay where they are
         M = (G + S) / d[:, None] / d + 2 * law.n / nz * np.eye(m)
         l, V = np.linalg.eigh(M)
         U = V / np.sqrt(np.maximum(l, 1e-9)) / d[:, None]
@@ -125,7 +137,7 @@ def newton(pr, pool, q, rounds, out, saver, x0=None):
         lim = 1.0
         for (N, rs), A, r in zip(pr.cells, pr.A, rs_):  # no cell may change too much in a round
             v = A @ dq
-            lim = min(lim, 0.35 / max(np.sqrt(v @ r["S"] @ v), 1e-9), np.sqrt(5e5 / N / rs**2 / max(v @ r["G"] @ v, 1e-9)))
+            lim = min(lim, env("STEP", 0.35) / max(np.sqrt(v @ r["S"] @ v), 1e-9), np.sqrt(5e5 / N / rs**2 / max(v @ r["G"] @ v, 1e-9)))
         gain = -((keep * (2 - keep)) * a * a).sum()
         print("round %d  weighted E %.1f  modes %d/%d  model gain %.1f  step %.2f  [%.0f s]" % (it, hist[-1][3], (keep > 0).sum(), m, gain, lim, time.time() - t0))
         for c, r in zip(pr.cells, rs_):
@@ -133,6 +145,9 @@ def newton(pr, pool, q, rounds, out, saver, x0=None):
         sys.stdout.flush()
         q = q + lim * dq
         x = [r["x"] for r in rs_]
+        if pr.centred:
+            for b, r in zip(pr.b, rs_):
+                b[F0] -= r["arg"][0]
         saver(out, q, x, hist, rs_)
     return q
 
@@ -148,11 +163,13 @@ def state(f, cell):
         f, c = f.split(":")
         z = np.load(f)
         th = law.flat({k: z[k] for k in law.ORDER})
-        return (th if parse(c) == cell else law.cell(law.lift(th, *parse(c), "one"), *cell, "one")), 0.0, z["x"] if parse(c) == cell and "x" in z.files else None
+        if parse(c) == cell:
+            return th, None, z["x"] if "x" in z.files else None
+        return law.cell(law.lift(th, *parse(c), "one"), *cell, "one"), 0.0, None
     z = np.load(f)
     if "theta" in z.files:
         assert tuple(z["cell"]) == cell
-        return z["theta"], 0.0, z["x"]
+        return z["theta"], None, z["x"]
     return law.cell(z["Q"], *cell, str(z["basis"])), float(z["centre"]), None
 
 
@@ -181,22 +198,31 @@ def main(mode, start, out, rounds, *cells):
             np.savez(out, Q=q[: pr.m], f0=q[pr.m :], basis=BASIS, centre=np.median([v["arg"][0] for v in r]), cells=np.array(cells), args=np.array([v["arg"] for v in r]),
                      E=np.array([h[4] for h in hist]), se=np.array([h[5] for h in hist]))
 
-        x0 = None
+        x0, centre = None, 0.0
     else:
         q, centre, x = state(start, cells[0])
         q = q.copy()
         x0 = None if x is None else [x[np.random.default_rng(SEED).choice(len(x), CHAINS, replace=len(x) < CHAINS)]]
 
         def saver(out, q, x, hist, r):
-            np.savez(out, theta=q, cell=np.array(cells[0]), x=x[0], E=np.array([h[4] for h in hist]), se=np.array([h[5] for h in hist]))
+            np.savez(out, theta=pr.A[0] @ q + pr.b[0], cell=np.array(cells[0]), x=x[0], E=np.array([h[4] for h in hist]), se=np.array([h[5] for h in hist]))
 
-    newton(pr, pool, q, rounds, out, saver, x0)
+    if mode == "refit" and pr.centred:
+        pr.b[0][F0] = q[F0]
+    newton(pr, pool, q, rounds, out, saver, x0, centre)
 
 
 def subprocess_build(cells):
     """compile the engines before the workers need them"""
     import subprocess
 
+    if law.__name__ == "law3":  # fn3.py compiles its own
+        sys.path.insert(0, os.environ.get("DRESS3D", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dress-3d")))
+        import fn3
+
+        for N in {N for N, _ in cells}:
+            fn3.lib(N)
+        return
     here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../fixed-node-26")
     src = max(os.path.getmtime(os.path.join(here, f)) for f in ("engine.cpp", "exchange.h", "clock.h", "cheap.h", "fast.h", "fields.h", "mover.h"))
     todo = [N for N in {N for N, _ in cells} if not os.path.exists(f"{here}/engine{N}.so") or os.path.getmtime(f"{here}/engine{N}.so") < src]

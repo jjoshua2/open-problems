@@ -24,7 +24,10 @@ def serve(pipe, N, rs, chains, seed):
         return (f(eps) - f(0)) / eps
 
     while True:
-        job = pipe.recv()
+        try:
+            job = pipe.recv()
+        except EOFError:
+            return
         if job is None:
             return
         t0 = time.time()
