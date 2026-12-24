@@ -7,7 +7,7 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | --- | --- | --- |
 | `quantum-dot/` | two electrons in a 2D harmonic trap, seven traps | both sides, 14 digits |
 | `atoms-sto3g/` | eight atoms in the STO-3G basis | both sides, 2e-12 Ha apart |
-| `holstein/` | one electron on Holstein rings | both sides, gap from 2e-10 to about 1e-2 of the hopping |
+| `holstein/` | one electron on Holstein rings | both sides, gap from 6e-11 to 2.2e-3 of the hopping |
 | `magnets/` | kagome, shuriken, Shastry-Sutherland, square J1-J2 | lower side for every periodic cell that holds the cluster |
 
 `RESULTS.md` lists every number, `bounds.csv` the lower bounds alone, `holstein/runs.txt` the Holstein commands. Each folder's README gives the proof. `replay.sh` checks everything again.
