@@ -1,0 +1,27 @@
+113p20 round 1
+/home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/s1 walkers dropped as stuck at the start: 2
+sampled state -46130.91 +- 3.83 sd 161.4 n 3720
+linear+eta         Q 0.00 held-out gain -93.35 +- 3.31 ESS 0.50 shift 1e-06 step 1.0
+all                Q 0.00 held-out gain -91.48 +- 3.57 ESS 0.45 shift 1e-05 step 1.0
+saved /home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/n1.npz [2.66, 0.0, 3.72, 1.0, 0.0, 9.02, 3.19, 1.73, 0.15, -0.04, -0.11, -0.13, -0.13, -0.11] tri 0.0 eta0 [-0.8651 -1.2487]
+113p20 round 2
+sampled state -46195.75 +- 2.60 sd 123.6 n 3840
+linear+eta         Q 0.00 held-out gain -13.05 +- 2.14 ESS 0.83 shift 3e-04 step 1.0
+all                Q 0.00 held-out gain -34.71 +- 2.39 ESS 0.74 shift 1e-04 step 1.0
+saved /home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/n2.npz [3.23, 0.0, 4.9, 1.0, 0.0, 9.02, 3.29, 1.79, 0.16, -0.06, -0.15, -0.18, -0.19, -0.17] tri 0.255 eta0 [-1.0407 -1.2487]
+113p20 round 3
+sampled state -46220.48 +- 1.20 sd 84.7 n 7680
+linear+eta         Q 0.00 held-out gain -0.67 +- 0.17 ESS 0.99 shift 3e-03 step 0.6
+all                Q 0.00 held-out gain -0.92 +- 0.32 ESS 0.99 shift 3e-05 step 0.6
+saved /home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/n3.npz [3.34, 0.0, 4.98, 1.0, 0.0, 9.18, 3.36, 1.82, 0.17, -0.06, -0.15, -0.18, -0.2, -0.18] tri 0.334 eta0 [-1.0831 -1.2487]
+113p20 round 4
+/home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/s4 walkers dropped as stuck at the start: 1
+sampled state -46225.07 +- 1.18 sd 80.2 n 7560
+linear+eta         Q 0.00 held-out gain -0.15 +- 0.12 ESS 1.00 shift 3e-02 step 0.6
+all                Q 0.00 held-out gain -0.33 +- 0.14 ESS 1.00 shift 1e-01 step 1.0
+saved /home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/n4.npz [3.34, 0.0, 5.0, 1.0, 0.0, 9.17, 3.36, 1.82, 0.18, -0.05, -0.15, -0.18, -0.2, -0.18] tri 0.366 eta0 [-1.0809 -1.2487]
+round 4 adds nothing clear, final is /home/hatch/workspace/qmbl-refit-113p20b/work/ke/113p20/c3.npz
+round 4 adds nothing clear, final is /home/hatch/workspace/qmbl-refit-113p20b/work/ke/113p20/c3.npz
+/home/hatch/workspace/qmbl-refit-113p20b/work/ke/113p20/f1: 7680 samples, E -46225.89 +- 1.00 (chains), 0.90 (independent); sd 79.3; split R-hat 1.0010; autocorrelation [ 0.173  0.024 -0.003  0.003  0.   ]; halves -46225.86 -46225.91; kinetic forms differ 17.50 +- 35.91; stuck 1
+/home/hatch/workspace/qmbl-refit-113p20b/work/ke/113p20/f2: 7680 samples, E -46224.10 +- 1.56 (chains), 0.98 (independent); sd 86.0; split R-hat 1.0081; autocorrelation [0.22  0.051 0.02  0.017 0.017]; halves -46223.50 -46224.69; kinetic forms differ 46.76 +- 36.80; stuck 0
+combined -46225.36 +- 0.84

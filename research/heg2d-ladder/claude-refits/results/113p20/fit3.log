@@ -1,0 +1,4 @@
+sampled state -46220.48 +- 1.20 sd 84.7 n 7680
+linear+eta         Q 0.00 held-out gain -0.67 +- 0.17 ESS 0.99 shift 3e-03 step 0.6
+all                Q 0.00 held-out gain -0.92 +- 0.32 ESS 0.99 shift 3e-05 step 0.6
+saved /home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/n3.npz [3.34, 0.0, 4.98, 1.0, 0.0, 9.18, 3.36, 1.82, 0.17, -0.06, -0.15, -0.18, -0.2, -0.18] tri 0.334 eta0 [-1.0831 -1.2487]

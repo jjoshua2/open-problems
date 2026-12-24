@@ -1,0 +1,3 @@
+/home/hatch/workspace/qmbl-refit-113p20b/work/ke/113p20/f1: 7680 samples, E -46225.89 +- 1.00 (chains), 0.90 (independent); sd 79.3; split R-hat 1.0010; autocorrelation [ 0.173  0.024 -0.003  0.003  0.   ]; halves -46225.86 -46225.91; kinetic forms differ 17.50 +- 35.91; stuck 1
+/home/hatch/workspace/qmbl-refit-113p20b/work/ke/113p20/f2: 7680 samples, E -46224.10 +- 1.56 (chains), 0.98 (independent); sd 86.0; split R-hat 1.0081; autocorrelation [0.22  0.051 0.02  0.017 0.017]; halves -46223.50 -46224.69; kinetic forms differ 46.76 +- 36.80; stuck 0
+combined -46225.36 +- 0.84

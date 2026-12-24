@@ -1,0 +1,5 @@
+/home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/s1 walkers dropped as stuck at the start: 2
+sampled state -46130.91 +- 3.83 sd 161.4 n 3720
+linear+eta         Q 0.00 held-out gain -93.35 +- 3.31 ESS 0.50 shift 1e-06 step 1.0
+all                Q 0.00 held-out gain -91.48 +- 3.57 ESS 0.45 shift 1e-05 step 1.0
+saved /home/hatch/workspace/qmbl-refit-113p20b/work/runs/113p20/n1.npz [2.66, 0.0, 3.72, 1.0, 0.0, 9.02, 3.19, 1.73, 0.15, -0.04, -0.11, -0.13, -0.13, -0.11] tri 0.0 eta0 [-0.8651 -1.2487]
