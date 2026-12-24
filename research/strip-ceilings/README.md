@@ -56,5 +56,5 @@ half of it is stored and searched. That makes the search four times faster.
 | 3200 | -0.7132 |
 
 The limit of this form is about -0.7165. The other 0.05 is lost at the two seams. A second layer of gates gained 0.0003, and electron numbers that differ between
-the strips gained nothing. Strips of eight rows (one state for the whole torus, two gate layers fewer) reached -0.7149 with 1894 multiplets, but a proof needs joint
+the strips gained nothing. One strip of eight rows (the whole torus, with one seam instead of two) reached -0.7149 with 1894 multiplets, but a proof needs joint
 densities of both edges, which is too slow for ten minutes.
