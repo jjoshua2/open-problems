@@ -88,9 +88,12 @@ def inverse(F):
 
 
 def quadrupole(s):
-    X, Y, Z = s[..., 0], s[..., 1], s[..., 2]
+    """sqrt(3) (x y, y z, x z, (x^2 - y^2) / 2) and z^2 - (x^2 + y^2) / 2, written as matrix products because the compiler otherwise repeats the work below for every component"""
     r3 = np.sqrt(3.0)
-    return jnp.stack([r3 * X * Y, r3 * Y * Z, r3 * X * Z, r3 / 2 * (X * X - Y * Y), Z * Z - (X * X + Y * Y) / 2], -1)
+    left = np.eye(3)[:, [0, 1, 0, 0, 1, 2]]
+    right = np.eye(3)[:, [1, 2, 2, 0, 1, 2]]
+    mix = np.array([[r3, 0, 0, 0, 0], [0, r3, 0, 0, 0], [0, 0, r3, 0, 0], [0, 0, 0, r3 / 2, -0.5], [0, 0, 0, -r3 / 2, -0.5], [0, 0, 0, 0, 1]])
+    return ((s @ left) * (s @ right)) @ mix
 
 
 def fields(C, P, x):
@@ -135,10 +138,12 @@ def log_psi(C, table, empty, P, x):
     U += cap(three, 1.5 * N / 14)
 
     sign, value, ratio = 1.0, U, []
-    for z in (y[:n], y[n:]):
-        F = jnp.exp(1j * k * z @ C.occupied.T)
+    angles = y @ (k * np.concatenate([C.occupied, empty])).T  # in one product, or the compiler repeats the sums behind y
+    waves = jax.lax.complex(jnp.cos(angles), jnp.sin(angles))
+    for w in (waves[:n], waves[n:]):
+        F = w[:, :n]
         phase_, log_ = jnp.linalg.slogdet(F)
-        ratio.append(inverse(F) @ jnp.exp(1j * k * z @ empty.T))
+        ratio.append(inverse(F) @ w[:, n:])
         sign, value = sign * phase_, value + log_
     a, A, b, B, q = table.T
     S = 1 + ((ratio[0][a, A] * ratio[1][b, B]).real * P["lift"][q]).sum()
