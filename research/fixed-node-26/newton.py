@@ -31,12 +31,11 @@ N, H, RS = fn.N, fn.H, env("RS", 30)
 C = js.Cell(N, RS, fn.U)
 K = C.K
 STEP = env("STEP", 0.13 * (26 / N) ** 0.55 * (30 / RS) ** 0.25)
-MU, SUB, EFF = (
-    env("MU", 0.37) * K,
-    int(env("SUB", 24)),
-    0.8,
-)  # damping, cheap moves per test of the factor, effective share of independent samples
-SAFE = env("SAFE", 1.0)  # errors of the curvature added to it
+MU, SUB = env("MU", 0.37) * K, int(env("SUB", 24))  # damping, cheap moves per test of the factor
+SAFE, FOLDS = (
+    env("SAFE", 1.0),
+    16,
+)  # errors of the curvature added to it; groups of chains for the noise of the gradient
 KEYS = tuple(js.init())
 NODAL = ("h", "flow", "orb")
 OWN = tuple(k for k in KEYS if k not in NODAL)  # OWN: parameters phi has for itself
@@ -272,22 +271,34 @@ def with_error(G, floor, blocks):
 
 
 def step(q, G, S, floor, blocks, rounds, least=0.0):
-    """change of the parameters, its size, the damping used (at least `least`), the number of modes that move and the gain the model expects.
-    rounds: (point, gradient, its covariance)"""
+    """change of the parameters, its size, the damping (at least `least`), the number of modes that move and the gain to expect, tested on samples that did
+    not choose the step.  rounds: (point, gradients from FOLDS separate groups of chains).
+
+    The noise of the gradient, not the curvature, limits a refit where the local energy spreads widely.  Modes of the curvature move as far as they stand
+    out of their noise, and the damping and the threshold are those with the best energy on the group of chains left out.
+    """
     M, d = with_error(G, floor, blocks)
+    M = M * d[:, None] * d
+    f = np.mean([g + 2 * M @ (q - p) for p, g in rounds], 0)  # gradients at q
+    best = None
     for damp in [least, *(max(least, 0.1 * K) * 2.0 ** np.arange(1, 24))]:
-        # modes of the curvature, U'MU = 1.  Step along a mode only as far as it stands out of the noise of its estimate.
-        l, B = np.linalg.eigh(M + damp * S / d[:, None] / d)
+        l, B = np.linalg.eigh((M + damp * S) / d[:, None] / d)
         l = np.sqrt(np.maximum(l, 1e-9))
-        U, back = B / l / d[:, None], B.T * l[:, None] * d  # from modes to parameters and back
-        a = np.mean([back @ (p - q) - 0.5 * U.T @ f for p, f, _ in rounds], 0)
-        noise = np.einsum("ik,ij,jk->k", U, np.mean([c for _, _, c in rounds], 0), U) / 4 / (EFF * len(rounds))
-        keep = np.clip(1 - 1.5 * noise / np.maximum(a * a, 1e-30), 0, 1)
-        dq = U @ (keep * a)
-        size = np.sqrt(dq @ S @ dq)
-        if size < 0.2 and dq @ G @ dq < K:
-            break
-    return dq, size, damp, (keep > 0).sum(), -(keep * (2 - keep) * a * a).sum()
+        U = B / l / d[:, None]  # modes, in which M + damp S = 1
+        a = -0.5 * f @ U  # best amplitudes by group and mode
+        curve = np.eye(len(l)) - damp * U.T @ S @ U
+        rest = (a.sum(0) - a) / (FOLDS - 1)
+        noise = np.array([np.delete(a, i, 0).var(0) for i in range(FOLDS)]) / (FOLDS - 2)
+        for strict in (1.5, 4, 10):
+            moves = np.clip(1 - strict * noise / np.maximum(rest**2, 1e-30), 0, 1) * rest
+            gains = np.einsum("ik,kl,il->i", moves, curve, moves) - 2 * (moves * a).sum(1)
+            mean = a.mean(0)
+            keep = np.clip(1 - strict * a.var(0) / (FOLDS - 1) / np.maximum(mean**2, 1e-30), 0, 1)
+            dq = U @ (keep * mean)
+            size = np.sqrt(dq @ S @ dq)
+            if size < 0.2 and dq @ G @ dq < K and (best is None or gains.mean() < best[-2]):
+                best = dq, size, damp, (keep > 0).sum(), gains.mean(), gains.std() / np.sqrt(FOLDS)
+    return best
 
 
 def main(start, out, rounds, draws, mode):
@@ -382,10 +393,10 @@ def main(start, out, rounds, draws, mode):
         centre = W @ O / len(e)
         O = O - centre
         F = 2 * (W * (e - mean))[:, None] * O
-        f, noise = F.mean(0), F.T @ F / len(e) ** 2  # gradient of the energy and the covariance of its error
+        f = F.reshape(FOLDS, -1, m).mean(1)  # gradient of the energy, from groups of chains
         S = S + ((O * W[:, None]).T @ O / len(e) - S) / (len(hist) + 1)
 
-        every = 1 if len(hist) < 3 else 4  # the curvature needs many samples early, few later
+        every = max(1, len(e) // (3072 if len(hist) < 3 else 1024))  # the curvature needs many samples early, few later
         j = np.arange(it % every, len(Y), every)
         z = rng.normal(size=(len(j), N, 2))
         around = [Y[j], Y[j] + eps * z, Y[j] - eps * z]
@@ -397,19 +408,19 @@ def main(start, out, rounds, draws, mode):
         )  # less noise from the direction, same mean
         blocks += curvature(O[j], *(slopes(q, v) - centre for v in around[1:]), l, sign, eps, W[j], V, moves)
         if len(hold):
-            for M in (S, noise, *(g for _, g in blocks[-16:])):
+            for M in (S, *(g for _, g in blocks[-16:])):
                 M[hold], M[:, hold] = 0, 0
-                M[hold, hold] = M is not noise
-            f[hold] = 0
+                M[hold, hold] = 1
+            f[:, hold] = 0
         G = sum(c * g for c, g in blocks) / sum(c for c, _ in blocks)
-        hist.append((q.copy(), f, noise))
+        hist.append((q.copy(), f))
         energies.append((mean, np.sqrt((W * (e - mean) ** 2).mean())))
         k = int(0.4 * len(hist))
         damp = 0.0
         here = value(*P, xs.reshape(len(e), -1))[0]
         while True:
             # the samples must also stand for the next state: a rare position whose weight explodes is caught here
-            dq, size, damp, moved, gain = step(q, G, S, S * least[:, None] * least + prior, blocks, hist[k:], damp)
+            dq, size, damp, moved, *gain = step(q, G, S, S * least[:, None] * least + prior, blocks, hist[k:], damp)
             change = value(*split(q + dq), xs.reshape(len(e), -1))[0] - here
             w = W * np.exp(2 * (change - np.median(change)))
             share = w.sum() ** 2 / (w**2).sum() * (W**2).sum() / W.sum() ** 2
@@ -423,7 +434,7 @@ def main(start, out, rounds, draws, mode):
             extra = f"T {1e3 * P[2][0]:.2f} T0 {1e3 * P[3]:.2f} w {P[2][1]:.0f} c {P[2][3]:.0f} h {P[2][4]:.0f}"
         print(
             f"round {it:2d} E {mean:9.1f} +- {se:.1f} sd {energies[-1][1]:.0f} {1.4826 * np.median(np.abs(e - np.median(e))):.0f}"
-            f"  mean from round {k} {E.mean():9.1f} +- {se / np.sqrt(len(E)):.1f}  move {size:.3f} damp {damp / K:.1f} share {share:.2f} modes {moved}/{m} model gain {gain:.1f} {extra}"
+            f"  mean from round {k} {E.mean():9.1f} +- {se / np.sqrt(len(E)):.1f}  move {size:.3f} damp {damp / K:.1f} share {share:.2f} modes {moved}/{m} expected gain {gain[0]:.1f} +- {gain[1]:.1f} {extra}"
             f" acc {' '.join('%.2f' % v for v in acc)} [{ts:.0f}/{te:.0f}/{time.time() - t0:.0f}s]",
             flush=True,
         )
