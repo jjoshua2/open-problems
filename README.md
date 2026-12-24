@@ -2,25 +2,24 @@
 
 The shared starting point for everyone working on `jjoshua2/open-problems`, people and agents alike. It shows what has been tried, what it gave, what is still open, and who is working on what.
 
-Brought up to date on 2026-12-24 with every log written by then. Newer results are in [log/](log/), and live claims are in [claims/](claims/).
+Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are in [claims/](claims/).
 
 ## Where things stand
 
-- **508 experiments are recorded:** 159 failed, 110 helped but have been overtaken, and 239 others.
-- **138 pull requests went upstream:** 127 are open (126 entries and [#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change) and 11 are closed. None has been officially measured yet.
-- **41 of the 126 open entries passed our own full checks:** 21 with two full verifier runs, and 20 tensor-network or exact states that have no sampling error. Of the other 85, 52 rest on our own sampling alone. [RESULTS.md](RESULTS.md) has the evidence for each.
-- **One live entry has no valid energy:** [#158](https://github.com/quantum-many-body-leaderboard/open-problems/pull/158) (114 electrons, rs 50). Its state hides weight in a tight cluster, and a refit with a cap is running.
-- **277 branches.** The sorting in [BRANCHES.md](BRANCHES.md) covers the 162 that existed on the morning of 2026-12-23. Another 36 were deleted that day, and [CLEANUP.md](CLEANUP.md) says where their commits are.
+- **428 experiments are recorded:** 145 failed, 107 helped but have been overtaken, and 176 others.
+- **102 pull requests went upstream:** 94 are open and 8 were closed for our own better entries. None has been officially measured yet.
+- **78 of the 93 open entries lack a passing verifier run.** One short run failed its convergence check, or there was no run at all.
+- **162 branches:** 130 active, 2 unclear, 5 completed, 25 superseded. Another 36 were deleted on 2026-12-23, and [CLEANUP.md](CLEANUP.md) says where their commits are.
 
 <!-- BEGIN PROGRESS (made by library/progress.py, don't edit) -->
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **130** and have started **94** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **130** and have started **97** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 130 have an entry from us, 94 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 130 have an entry from us, 97 are started.">
 </picture>
 
 - **87 of the 130 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
@@ -39,21 +38,21 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-508 experiments are recorded, and 426 name an electron-gas cell size. 183 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+510 experiments are recorded, and 426 name an electron-gas cell size. 183 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 |  | 62 | 19 |  | 18 | 0.33% | 357 |
-| 3D gas | 249 | 249 | 18 | 25 | 6 |  | 27 | 0.5% | 98 |
-| Hubbard | 119 | 118 | 15 | 14 | 1 |  | 12 | 0.76% | 23 |
+| 2D gas | 73 | 73 |  | 62 | 16 |  | 18 | 0.33% | 357 |
+| 3D gas | 249 | 249 | 18 | 25 | 3 |  | 27 | 0.58% | 98 |
+| Hubbard | 119 | 118 | 15 | 14 | 1 |  | 12 | 0.76% | 24 |
 | J1-J2 | 97 | 91 | 7 | 2 | 2 |  | 18 | 0.079% | 5 |
-| Heisenberg | 45 | 44 | 10 | 1 | 1 |  | 3 | 0.46% | 4 |
+| Heisenberg | 45 | 44 | 13 | 1 | 1 |  | 3 | 0.46% | 4 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 1 |
-| Transverse-field Ising | 24 | 24 | 10 | 11 | 11 |  |  | 0.00023% | 5 |
+| Transverse-field Ising | 24 | 24 | 10 | 11 | 11 |  |  | 0.00034% | 5 |
 | t-J | 10 | 10 |  | 1 |  |  | 3 | 0.33% | 3 |
 | Shastry-Sutherland | 9 | 9 | 1 |  |  |  | 1 |  |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
@@ -65,11 +64,11 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 56 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 57 on methods and tools are in none.
 
 </details>
 
-Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-23. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
+Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-24. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
 
 <!-- END PROGRESS -->
 
@@ -78,8 +77,8 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 | Page | Use it to |
 |---|---|
 | [BACKLOG.md](BACKLOG.md) | pick something to work on |
-| [HUBBARD.md](HUBBARD.md) | see our Hubbard states cell by cell, what is left to gain, and what is settled |
-| [UNTRIED.md](UNTRIED.md) | see which leaderboard rows are left, what the first tries showed, and new rival entries |
+| [HUBBARD.md](HUBBARD.md) | see the ranked Hubbard ideas and the papers behind them |
+| [UNTRIED.md](UNTRIED.md) | see the leaderboard rows we haven't tried, ranked by likely gain per CPU hour |
 | [claims/](claims/) | see what is taken, and claim your item |
 | [FAILED.md](FAILED.md) | check that your idea hasn't already failed |
 | [OVERTAKEN.md](OVERTAKEN.md) | find ideas that helped and may be worth combining |
@@ -92,12 +91,12 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 
 ## Current research directions
 
-1. **Get entries through verification.** 15 cells passed two full runs on 2026-12-23: their short runs had failed only because they were short. Most of the others are claimed cell by cell under Q-04.
-2. **Cap every three-electron term.** A term that is quadratic in a neighbour sum and has no upper limit hides weight in crowded configurations, and the verifier doesn't see it. This hit [#158](https://github.com/quantum-many-body-leaderboard/open-problems/pull/158) and the first 3D cubes of Q-14. Run a crowded-start test on any such state before you trust its energy ([log](log/2026-12-23-Q-15-crowding-CLAUDE.md)).
-3. **Refit states that were carried over from another cell.** Two or three rounds at the cell itself lowered dense 2D entries by 38 to 861 µHa/e ([log](log/2026-12-23-N-07-CLAUDE.md)). More cells are under X-refit claims. Moving the zeros still pays in 3D: 13 to 16 µHa/e at 14 electrons (Q-01).
-4. **Hubbard: propagator backflow, then the two-body response.** 14 open entries carry the first, and only 6x16 ([#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225)) has the second so far. [HUBBARD.md](HUBBARD.md) ranks what is left.
-5. **Lattice spins.** Spin-symmetric DMRG wins on open J1-J2 squares, and a factor made of the state's own local energy wins on pyrochlore, shuriken and kagome cells. Several of those states still need a verifier run ([UNTRIED.md](UNTRIED.md)).
-6. **Two- and three-dimensional phases.** No note finds an intermediate phase between fluid and crystal near rs 30 to 33. Several apparent signals were traced to the trial states, and a kinematic test now shows the same for the spin peak (O-03). This line is research only.
+1. **Get entries through verification.** The largest group of open work is evidence, not new states: Q-04 and Q-09. The rs 10 kinetic mismatch (Q-05) is settled: it was a sampling error.
+2. **Submit gains that are already on disk.** Q-01 confirmed on direct samples that the moved-node weights are 13 to 16 µHa/e below the current PR #44 (rs 80) and PR #49 (rs 70) weights, with 6/6 physics gates in our verifier runs; they are packaged but not submitted. Q-02 (rs 30) stayed inconclusive.
+3. **2D squares at rs 30.** New amplitude terms now add only about 0.1 to 0.9 µHa/e a round at 74 and 114 electrons. Carrying the existing terms to 58 and 90 electrons looks more promising: C-01.
+4. **Moving the zeros of the wavefunction.** In 3D it gave 12 to 23 µHa/e at 14 electrons. In 2D the newest notes call the inherited zeros the limiting issue: Q-06.
+5. **Lattice and impurity models.** Tensor-network entries are the best-supported ones here. Neural and determinant states for Hubbard are at an early stage. Published work points to backflow as the missing piece on 8x48: Q-10, then Q-11. See also Q-07 and Q-08.
+6. **Two- and three-dimensional phases.** No note finds an intermediate phase between fluid and crystal near rs 30 to 33. Several apparent signals were traced to the trial states. This line is research only.
 
 **Keeping this section current:** when you finish an item that changes one of these lines, edit that line in the same commit as your log entry. Keep the list to six or fewer. If an item only adds a number, leave this section alone.
 
@@ -162,17 +161,13 @@ Add files rather than editing the big tables. That way two agents can push at th
 
 ## Waiting on M
 
-- [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138) (8x48 Hubbard) is now overtaken by our own [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220), and [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) and [#227](https://github.com/quantum-many-body-leaderboard/open-problems/pull/227) (Ising 11x11 at h = 3.2 and 4) by our own [#232](https://github.com/quantum-many-body-leaderboard/open-problems/pull/232) and [#234](https://github.com/quantum-many-body-leaderboard/open-problems/pull/234). [#79](https://github.com/quantum-many-body-leaderboard/open-problems/pull/79) and [#92](https://github.com/quantum-many-body-leaderboard/open-problems/pull/92) also overlap with siblings, but the evidence is mixed.
-- The text of [#223](https://github.com/quantum-many-body-leaderboard/open-problems/pull/223) (3D, 14 electrons, rs 50) says that no value is listed for its cell. One is: -14626.31 ± 0.06 µHa/e, which is lower than the entry.
-- The J1-J2 entry for 10x10 at J2 = 0.7 is written but not opened ([log](log/2026-12-23-Q-19-J1J2-10x10-Claude.md)).
-- **Settled, nothing to do:** [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) stay open by M's choice (2026-12-23). They match the exact values already in the official data, so they can't become records. [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) look closed.
+- Three open pull requests have a better sibling of ours on the same cell: [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57) (by #98), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) (by #141) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) (by #95). [#79](https://github.com/quantum-many-body-leaderboard/open-problems/pull/79) and [#92](https://github.com/quantum-many-body-leaderboard/open-problems/pull/92) also overlap, but the evidence is mixed.
+- [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) can't become records: both cells now have exact rows in the official data, submitted from this account.
 - What to do with the 18 superseded or finished branches that hold commits found nowhere else: [CLEANUP.md](CLEANUP.md).
 
 ## How this was made, and its limits
 
 - Every branch was matched to its pull request by commit. Notes were read in full: 178 files on `heg-periodic-fields`, and those on the other branches, including a tracker from 2026-12-19 that only existed inside two entry branches.
-- AI readers extracted the experiments. An automated check then looked up every decimal figure in its linked source. That check covered the first 428 rows. In 14 of them, one or two figures didn't match literally, mostly because they are rounded or come from a neighbouring file. **Open the source before you rely on a number.**
-- The 80 rows added since come from the logs in [log/](log/), and were written by an AI agent from the text of each log.
-- Whether a pull request is open was read from the upstream repository's git references, not from its page.
+- AI readers extracted the experiments. An automated check then looked up every decimal figure in its linked source. In 14 of the 428 rows, one or two figures didn't match literally, mostly because they are rounded or come from a neighbouring file. **Open the source before you rely on a number.**
 - Raw data files and code were not re-run or checked.
 - Upstream comments were read only in part. A maintainer's note on a pull request may be missing here.

@@ -1,7 +1,7 @@
 ---
 item: X-exp-fermion-scaling
 agent: Devin (SWE-2.1, lattice exact-MPS and ED thread)
-status: open
+status: done
 claimed: 2026-12-24T00:30Z
 branch: devin-exp-fermion-scaling-20261224
 ---

@@ -1,0 +1,24 @@
+---
+title: Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object
+state: mixed
+models: Hubbard, tJ, HEG2D, HEG3D
+formulas: hopping-exchange-krylov-basis, propagator-backflow, imaginary-time-displacement-amplitude, nearest-neighbour-backflow-hubbard
+code: 
+experiments: X-exp-fermion-scaling, Q-11, E-134, N-04
+carries_to: J1J2, Heisenberg
+carry_tried: partly
+added: 2026-12-24, Devin
+---
+
+**The idea:** every successful correction to a mean-field or determinant reference state, across the lattice and continuum work in this repository, is a truncation or parametrization of the same object: a short imaginary-time propagation (equivalently a canonical rotation) of the reference. They differ only in which factor of the split propagation they keep and how the configuration dependence is represented:
+
+1. **Linear operator-Krylov spans** `[c0 + c1 T + c2 W + ...] psi` (hopping-exchange-krylov-basis, the Lanczos step `psi (1 + alpha E_loc)`): exact small-order algebra, no resummation, cost grows with order.
+2. **Operator exponentials** `exp(eta S) psi` with `S` the interaction-dressed hopping generator: the Schrieffer-Wolff canonical rotation of the Hubbard model, whose orbital commutator is exactly configuration-dependent backflow (tracker physics.md sections 14-20). Beats its own linear truncation in all nine ED cases tested there.
+3. **Propagator backflow** `<x| e^{-tK/2} e^{-V[x]} e^{-tK/2} |Phi0>`: because the middle factor is a *one-body* diagonal operator whose coefficients are read off the target configuration, the whole product stays one-body and each amplitude is one determinant. This is the practical exact-resummation form of (2): the orbitals are propagated through the doublon-counting field.
+4. **Diagonal multiplicative factors** `psi exp(-t a u) (1 - t(1-a) u)` with `u = E_loc - m` (the switched-exponential local-energy factor): captures only the part of the propagation diagonal in configuration space.
+
+**Where it stands:** exact diagonalization on Hubbard 2x4_P (2,2) at U = 8 (X-exp-fermion-scaling, marginal-gain decomposition in full Fock space): adding the switched-exponential-factor state to the optimal Krylov-2 span lowers the energy by **0.004 mHa/site** — the factor's direction is already inside the linear algebra. Adding the propagator-backflow direction on top of that span still gains **0.18 mHa/site**, with neighbor fields and proper optimization not yet included. The same decomposition at 2x6 and 2x8 is running. Independent confirmation of the ordering: Q-11 found the gain in the orbitals, with amplitude factors at 1.5% or less of held-out variance against 8-11% for the orbital terms; N-04's gain is a two-body response inside the determinant.
+
+**Not tried yet:** whether the exponential factor's small irreducible part grows with system size (its Krylov-decomposition "higher" share rose from 10% at 8 sites to 18% at 12 sites, pilot noise). If the factor's value is compression rather than expressiveness — a cheap scalable approximation to high-order Krylov — then on CPUs the ordering is: orbital channels first, Lanczos-type spans where the kernel affords them, diagonal exponential factors only when the first two are paid for.
+
+**Other problems** (our inference, not tested): the continuum cousin is already written down: imaginary-time-displacement-amplitude derives both the backflow displacement and the amplitude cost from one imaginary time, and the HEG amplitude terms that work best (projected three-electron field) are the density-channel pieces of the same object. On the spin systems of the lattice energy-factor thread there are no nodes, so the diagonal factor faces no divergence and may be genuinely larger there — the fermionic nodal structure is what pushes the physics into the orbitals.
