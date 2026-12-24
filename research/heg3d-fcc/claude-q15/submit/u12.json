@@ -1,0 +1,186 @@
+{
+ "new": [
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5",
+   "branch": "submit-hubbard-6x40-u12-tpm0.5-two-body-response-20261224",
+   "sha": "7f24331cff7288e30013d0f4f26b289837771db8",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.5, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64573 ± 0.00031 per site. The listed value is -0.6260 (Marino, Becca and Tocchio 2022), so this is 0.0197 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45",
+   "branch": "submit-hubbard-6x40-u12-tpm0.45-two-body-response-20261224",
+   "sha": "1c64fec2eace0c90fd23556d63e7a25947428caa",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.45, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64191 ± 0.00022 per site. The listed value is -0.6240 (Marino, Becca and Tocchio 2022), so this is 0.0179 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4",
+   "branch": "submit-hubbard-6x40-u12-tpm0.4-two-body-response-20261224",
+   "sha": "00cd043e9fa6ab7bd1f09a257099aa94610704d5",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.4, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63887 ± 0.00026 per site. The listed value is -0.6220 (Marino, Becca and Tocchio 2022), so this is 0.0169 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35",
+   "branch": "submit-hubbard-6x40-u12-tpm0.35-two-body-response-20261224",
+   "sha": "411dd1d6bc71709a8f8d28fb74eb58252500c771",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.35, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63572 ± 0.00025 per site. The listed value is -0.6202 (Marino, Becca and Tocchio 2022), so this is 0.0155 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3",
+   "branch": "submit-hubbard-6x40-u12-tpm0.3-two-body-response-20261224",
+   "sha": "2d9f04b80f8fc53246174fe91fbb60c01b20a453",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.3, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63355 ± 0.00021 per site. The listed value is -0.6190 (Marino, Becca and Tocchio 2022), so this is 0.0146 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2",
+   "branch": "submit-hubbard-6x40-u12-tpm0.2-two-body-response-20261224",
+   "sha": "6a8aac2448b3dc484598778b52479c25e4225308",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.2, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63056 ± 0.00019 per site. The listed value is -0.6187 (Marino, Becca and Tocchio 2022), so this is 0.0119 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1",
+   "branch": "submit-hubbard-6x40-u12-tpm0.1-two-body-response-20261224",
+   "sha": "cea9552574f0c7850f2d915bf14cccdddc1c4223",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x40, U = 12, t' = -0.1, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63017 ± 0.00016 per site. The listed value is -0.6206 (Marino, Becca and Tocchio 2022), so this is 0.0096 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5",
+   "branch": "submit-hubbard-6x48-u12-tpm0.5-two-body-response-20261224",
+   "sha": "2d0315ca03a985fe89f3b996bac0be5600549105",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.5, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64666 ± 0.00024 per site. The listed value is -0.6261 (Marino, Becca and Tocchio 2022), so this is 0.0206 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45",
+   "branch": "submit-hubbard-6x48-u12-tpm0.45-two-body-response-20261224",
+   "sha": "5de5e68e44101300f8802d3905e92c9fcb60b801",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.45, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64260 ± 0.00025 per site. The listed value is -0.6202 (Marino, Becca and Tocchio 2022), so this is 0.0224 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4",
+   "branch": "submit-hubbard-6x48-u12-tpm0.4-two-body-response-20261224",
+   "sha": "a2c94e546a090d4aeb2bb76f912e22b333c81120",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.4, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63810 ± 0.00023 per site. The listed value is -0.6162 (Marino, Becca and Tocchio 2022), so this is 0.0219 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35",
+   "branch": "submit-hubbard-6x48-u12-tpm0.35-two-body-response-20261224",
+   "sha": "a45b8a46b0e901d957b8ce73f519184afd7f8c8a",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.35, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63458 ± 0.00020 per site. The listed value is -0.6135 (Marino, Becca and Tocchio 2022), so this is 0.0211 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3",
+   "branch": "submit-hubbard-6x48-u12-tpm0.3-two-body-response-20261224",
+   "sha": "73e665d16833822db20fe9e6283d82eca161ca40",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.3, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63088 ± 0.00020 per site. The listed value is -0.6118 (Marino, Becca and Tocchio 2022), so this is 0.0191 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": null,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.25",
+   "branch": "submit-hubbard-6x48-u12-tp0.25-two-body-response-20261224",
+   "sha": "6624b59c8392a848338c29b1f4ab60e88781bf6e",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_0.25/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = 0.25, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_0.25\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.67340 ± 0.00011 per site. The listed value is -0.6669 (Marino, Becca and Tocchio 2022), so this is 0.0065 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  }
+ ],
+ "updates": [
+  {
+   "pr": 203,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2",
+   "branch": "submit-hubbard-6x48-u12-tpm0.2-conditioned-backflow-20261223",
+   "sha": "04daf4b8282c51a8f3d3a13895da9562e57a6ed4",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.2, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.62743 ± 0.00017 per site. The listed value is -0.6113 (Marino, Becca and Tocchio 2022), so this is 0.0161 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.61578 ± 0.00013. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 202,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1",
+   "branch": "submit-hubbard-6x48-u12-tpm0.1-conditioned-backflow-20261223",
+   "sha": "636edfe018f9095e61cbc4314f36cb47acfedb0e",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = -0.1, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.62655 ± 0.00016 per site. The listed value is -0.6147 (Marino, Becca and Tocchio 2022), so this is 0.0119 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.62203 ± 0.00011. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 197,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12",
+   "branch": "submit-hubbard-6x48-u12-conditioned-backflow-20261223",
+   "sha": "27b3fcf86e03db83e6d54272e33c872c47e72a00",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = 0, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63446 ± 0.00013 per site. The best verified entry is -0.62668 (pull request 31), so this is 0.0078 per site lower. The listed fixed-node GFMC energy is -0.63217; this is 0.0023 below it, with a variational state. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.63156 ± 0.00011. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 198,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.05",
+   "branch": "submit-hubbard-6x48-u12-tp0.05-conditioned-backflow-20261223",
+   "sha": "b344ad1d710b6b4c9f93d304c430d4c689faaf2c",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_0.05/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = 0.05, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_0.05\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63997 ± 0.00013 per site. The listed value is -0.6309 (Marino, Becca and Tocchio 2022), so this is 0.0091 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.63695 ± 0.00012. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 199,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.1",
+   "branch": "submit-hubbard-6x48-u12-tp0.1-conditioned-backflow-20261223",
+   "sha": "f1406296c032aa7ecc5de3f1a18f325919514ac9",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_0.1/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = 0.1, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_0.1\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64622 ± 0.00012 per site. The listed value is -0.6375 (Marino, Becca and Tocchio 2022), so this is 0.0087 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.64321 ± 0.00012. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 200,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.15",
+   "branch": "submit-hubbard-6x48-u12-tp0.15-conditioned-backflow-20261223",
+   "sha": "c073c124374d3e3b181a845997eac7046634cb25",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_0.15/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = 0.15, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_0.15\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.65299 ± 0.00012 per site. The listed value is -0.6464 (Marino, Becca and Tocchio 2022), so this is 0.0066 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.65000 ± 0.00012. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 201,
+   "iid": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.2",
+   "branch": "submit-hubbard-6x48-u12-tp0.2-conditioned-backflow-20261223",
+   "sha": "869e20b6471bf883146b7b55387f4a930a62a295",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_0.2/2026-12-23_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "title": "Hubbard 6x48, U = 12, t' = 0.2, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_0.2\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.66262 ± 0.00014 per site. The listed value is -0.6562 (Marino, Becca and Tocchio 2022), so this is 0.0064 lower. It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.\n\nUpdated 2026-12-24: the first state here had -0.65769 ± 0.00012. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  }
+ ]
+}

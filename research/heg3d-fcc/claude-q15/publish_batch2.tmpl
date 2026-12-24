@@ -1,7 +1,7 @@
 """Open the batch of new pull requests shown to jjoshua2 on 2026-12-24, one step after the other. Run by jjoshua2, with gh signed in, on Linux or WSL.
 Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]
 --no-verifier leaves out the pull request on the verifier.
-The step for the page of pull request #220 changes it only when the new state is on that branch.
+The step for the page of pull request #220 changes it only when the GPU version of the state is on that branch.
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch2/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script or takes files that were prepared earlier, fetched at a fixed commit.
@@ -13,7 +13,7 @@ J1 = "3bea13e0b69dd07a8aa55798503695fed2b2f588"; JE = ["8x8-0.2", "10x10-0.2", "
 P220 = ("submit-hubbard-8x48-176-propagator-backflow-20261223", "@@M220@@")
 H48 = ("submit-hubbard-6x48-two-body-response-20261224", "submissions/Hubbard/rectangular-6x48_288_P_126_8/2026-12-24_jjoshua2_propagator-two-body-response/metadata.yaml")
 MINE = "@@MINE@@"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = @@N@@
-U12 = ("@@U12@@", "@@U12P@@"); NU12 = @@NU12@@; UPD = ("@@UPD@@", "@@UPDP@@")      # an empty commit leaves the step out
+NU12 = 13; NUPD = 7
 V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
 VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
 # names in the shared agents.json: agents/sources.txt on research-index at 00b3e0c37f6a820fe2d4a24e2480d21411c321db, with the rule of agents/agents_json.py there
@@ -50,10 +50,23 @@ def entries(src, n):
     f = fetch(*src); E = rows(f); assert len(E) == n; TITLES.update(e["title"] for e in E)
     P = child(sys.executable, f, name, "--open", *(["--dry"] if dry else []))
     if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
+def holds(e):
+    """True if the branch holds the energy that the text gives."""
+    v = re.search(r"The state gives (-0\.\d+) ", e["body"])[1]; return re.search(rf"^energy_per_site: {re.escape(v)}0*$", file(e["branch"], e["meta"]), re.M)
+def u12(): X = json.loads(file(MINE, DIR + "/u12.json")); assert len(X["new"]) == NU12 and len(X["updates"]) == NUPD; return X
+def hubbard12():
+    """The new Hubbard entries at U = 12. Their branches are complete already."""
+    bad = [e["branch"] for e in u12()["new"] if not (holds(e) and (pull(e) or True))]
+    if bad: raise Stop("these branches do not hold the state that the text describes, so they were not opened: " + ", ".join(bad))
 def update():
-    """New titles and texts for live pull requests, and their better states, with the script that prepared them."""
-    f = fetch(*UPD); child(sys.executable, f, *(["--dry"] if dry else []))
-    if dry: [(print(f"  would replace the title and text of #{e['pr']}: {e['title']}"), texts.append((f"#{e['pr']}: {e['title']}", e["body"]))) for e in rows(f)]
+    """New titles and texts for the live pull requests at U = 12, each once its branch holds the new state."""
+    bad = []
+    for e in u12()["updates"]:
+        ok = holds(e)
+        if dry: print(f"  would replace the title and text of #{e['pr']}: {e['title']}" + ("" if ok else "   (not yet: its branch still holds the old state)")); texts.append((f"#{e['pr']}: {e['title']}", e["body"].strip()))
+        elif ok: print("  " + json.loads(gh("api", "-X", "PATCH", f"repos/{UP}/pulls/{e['pr']}", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"]))))["html_url"], flush=True)
+        else: bad.append(f"#{e['pr']}")
+    if bad: raise Stop("the branches of " + ", ".join(bad) + " still hold the old states, so those pages were left as they are")
 def chains():
     """The nine hydrogen chains, with their own script: it unpacks and uploads the parameter files, fills in the name and opens the pull requests."""
     X = json.loads(file(HC, "hchain-mps/entries.json")); assert len(X) == 9; d = W + "/hchain"; git = lambda *c: subprocess.run(["git", "-C", d, *c], check=True)
@@ -97,12 +110,12 @@ def hubbard48():
     if f"energy_per_site: {e}\n" not in file(b, m): raise Stop(f"the branch {b} does not hold the state that the text describes, so this entry was not opened")
     if not dry: pull(dict(branch=b, title=title, body=body.strip()))
 def page220():
-    """The new title and description of #220, once its branch holds the state they describe."""
-    title, body = file(MINE, DIR + "/page-220.md").split("\n\n", 1); body = body.strip(); b, m = P220; e = re.search(r"Energy (-0\.\d+) ", body)[1]
+    """The new title and description of #220, once its branch holds the GPU version that they describe."""
+    title, body = file(MINE, DIR + "/page-220.md").split("\n\n", 1); body = body.strip(); b, m = P220
     if dry: print(f"  would replace the title and text of #220: {title}"); texts.append(("#220: " + title, body))
-    if f"energy_per_site: {e}\n" not in file(b, m):
-        if dry: print("  (not yet: its branch still holds the old state, and until the new one is there this step stops)"); return
-        raise Stop("the branch of #220 still holds the old state, so its page was left as it is")
+    if not re.search(r'entry_point: "[^"]*entry/8x48-gpu/', file(b, m)):
+        if dry: print("  (not yet: its branch does not hold the GPU version, and until it does this step stops)"); return
+        raise Stop("the branch of #220 does not hold the GPU version yet, so its page was left as it is")
     if not dry: print("  " + json.loads(gh("api", "-X", "PATCH", f"repos/{UP}/pulls/220", "--input", "-", input=json.dumps(dict(title=title, body=body))))["html_url"], flush=True)
 def verifier():
     """One commit on a new branch of the verifier fork, made from the prepared patch, and its pull request."""
@@ -126,7 +139,7 @@ def verifier():
     print("  " + json.loads(gh("api", f"repos/{VUP}/pulls", "--input", "-", input=json.dumps(dict(title=title, body=body, head=f"jjoshua2:{VBR}", base="main"))))["html_url"], flush=True)
 def agents():
     """One identical agents.json on every branch, so that the pull requests do not clash with each other."""
-    B = [e["branch"] for src in (FCC, U12) if src[0] for e in rows(fetch(*src))] + [e["branch"] for e in json.loads(file(HC, "hchain-mps/entries.json")).values()] + [X[k]["branch"] for X in [json.loads(file(J1, "entries.json"))] for k in JE] + [H48[0]]; assert len(B) == len(set(B)) == NFCC + NU12 + 10 + len(JE); bad = []; total = len(B)
+    B = [e["branch"] for e in rows(fetch(*FCC))] + [e["branch"] for e in u12()["new"]] + [e["branch"] for e in json.loads(file(HC, "hchain-mps/entries.json")).values()] + [X[k]["branch"] for X in [json.loads(file(J1, "entries.json"))] for k in JE] + [H48[0]]; assert len(B) == len(set(B)) == NFCC + NU12 + 10 + len(JE); bad = []; total = len(B)
     if not exists(H48[0]): B.remove(H48[0]); (print(f"  ({H48[0]} is not on GitHub yet)") if dry else bad.append(H48[0] + " (not on GitHub yet)"))
     t = shared(gh("api", f"repos/{UP}/contents/agents.json?ref=main", "-H", "Accept: application/vnd.github.raw"), NAMES)
     print("  sha256", hashlib.sha256(t.encode()).hexdigest()); n = 0
@@ -144,9 +157,9 @@ def there(url):
     except urllib.error.HTTPError as e:
         if e.code == 404: return False
         raise
-STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", U12, f"{NU12} Hubbard entries, U = 12", lambda: entries(U12, NU12)), ("update", UPD, "Live U = 12 entries: new texts", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
+STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
-    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[1][0]]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
+    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
     name = args[0].strip(); bad = []
     if name not in NAMES["models"]: sys.exit(f'Nothing was changed. "{name}" is not one of the names in the shared agents.json. Give one name, exactly as in the list: ' + "; ".join(NAMES["models"]))
