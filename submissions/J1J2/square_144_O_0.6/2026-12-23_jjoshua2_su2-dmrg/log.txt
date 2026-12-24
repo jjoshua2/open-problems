@@ -1,4 +1,4 @@
-# DMRG (block2, SU(2), 2 threads): one line per sweep
+# DMRG (block2, SU(2), 4 threads): one line per sweep
 sweep multiplets noise energy_per_site(S.S) max_discarded_weight wall_s
 1 400 yes -0.4227409411 6.08e-20 9
 2 400 yes -0.4514901424 4.96e-15 3
