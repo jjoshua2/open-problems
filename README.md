@@ -18,14 +18,14 @@ Brought up to date on 2026-12-24 with every log written by then. Newer results a
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **144** and have started **243** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **224** and have started **251** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 144 have an entry from us, 243 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 224 have an entry from us, 251 are started.">
 </picture>
 
-- **96 of the 144 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **137 of the 224 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
 - **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Our own sampling and short runs count as weaker evidence.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
@@ -41,33 +41,33 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-628 experiments are recorded, and 494 name an electron-gas cell size. 195 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+683 experiments are recorded, and 529 name an electron-gas cell size. 202 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 4 | 64 | 30 |  | 18 | 0.37% | 407 |
-| 3D gas | 249 | 249 | 149 | 32 | 13 |  | 27 | 0.47% | 119 |
-| Hubbard | 119 | 118 | 25 | 15 | 1 |  | 12 | 0.8% | 44 |
-| J1-J2 | 97 | 91 | 8 | 2 | 2 |  | 18 | 0.075% | 10 |
-| Heisenberg | 45 | 44 | 9 | 3 | 3 |  | 3 | 0.8% | 4 |
+| 2D gas | 73 | 73 | 2 | 68 | 21 |  | 18 | 0.51% | 434 |
+| 3D gas | 249 | 249 | 149 | 69 | 14 |  | 27 | 0.39% | 132 |
+| Hubbard | 119 | 118 | 47 | 26 | 2 |  | 12 | 0.7% | 51 |
+| J1-J2 | 97 | 91 | 13 | 10 | 8 |  | 18 | 0.036% | 10 |
+| Heisenberg | 45 | 44 | 6 | 6 | 6 |  | 3 | 0.8% | 4 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 1 |
-| Transverse-field Ising | 24 | 24 | 11 | 11 | 11 |  |  | 0.00025% | 5 |
-| t-J | 10 | 10 | 4 | 1 |  |  | 3 | 0.33% | 3 |
+| Transverse-field Ising | 24 | 24 | 2 | 20 | 12 |  |  | 0.00025% | 5 |
+| t-J | 10 | 10 | 5 | 3 | 2 |  | 3 | 0.21% | 4 |
 | Shastry-Sutherland | 9 | 9 |  | 1 |  |  | 1 | 2.6% |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 |  | 3 | 3 |  |  |  | 5 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |
-| Hydrogen chains | 204 | 152 | 30 | 12 | 4 |  |  | 0.0033% | 7 |
+| Hydrogen chains | 204 | 152 | 24 | 18 | 4 |  |  | 0.0036% | 9 |
 | Hydrogen sheets | 3 | 3 | 3 |  |  |  |  |  |  |
 | Atoms | 114 |  |  |  |  |  |  |  |  |
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 78 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 83 on methods and tools are in none.
 
 </details>
 
