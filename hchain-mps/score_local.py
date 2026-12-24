@@ -18,8 +18,9 @@ src = textwrap.dedent(inspect.getsource(S.MCState.sample))
 old = "if self.n_discard_per_chain > 0:"
 assert old in src
 exec(compile(src.replace(old, "if n_discard_per_chain > 0:"), "MCState.sample (patched)", "exec"), S.__dict__)
-S.MCState.sample = S.__dict__.pop("sample")
-print("[warm-up fix applied to MCState.sample]", flush=True)
+patched = S.__dict__.pop("sample")
+if os.environ.get("NO_WARMUP_FIX"): print("[NetKet as it is: no warm-up]", flush=True)
+else: S.MCState.sample = patched; print("[warm-up fix applied to MCState.sample]", flush=True)
 v = sys.argv.pop(1)
 sys.path.insert(0, v)
 from qrec_verify import score as SC
