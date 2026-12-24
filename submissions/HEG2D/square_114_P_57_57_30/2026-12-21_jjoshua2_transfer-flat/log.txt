@@ -1,3 +1,5 @@
+O-01 R-backflow upgrade: bridge gain 0.239 +- 0.093 uHa/e, anchored -31893.81 +- 0.43 uHa/e, checkpoint sha256 33a26b5e..., parity std 1.4e-14, compression pass, no full verifier run.
+
 Corrected stated energy: -31893.57 +- 0.42 uHa/e (two independent direct runs, 102400 samples), replacing anchored -31896.05 +- 2.42. Same state/checkpoint (npz, sha256 8ae54c82...).
 
 op_verify.py logpsi-check (verifier v1.14.2), 64 configurations, reference values from the independent C++ code:
