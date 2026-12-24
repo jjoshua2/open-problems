@@ -9,10 +9,10 @@ Work for X-hubbard-response-6x48-dilute on the `research-index` branch. U = 8, p
 | `rfit.py` | trains the determinant and the response together; `--anchor` and `--resp` take them from a run on another cell |
 | `rcarry.py`, `rfinal.py` | state file on another cell without training (one factor refitted), or after training there |
 | `rmeas.py` | energy from fresh random starts |
-| `starts3.py`, `hidden.py` | crowded starts; checks whether large log psi is real or rounding |
+| `starts2.py`, `starts3.py`, `hidden.py` | crowded starts; checks whether large log psi is real or rounding |
 | `pack.sh`, `off.sh` | package for the official verifier, resumable official run |
 | `entry/6x48_132`, `entry/6x48_120` | the two packages |
-| `runs/` | states and logs; `q1.sh` to `q5.sh` are the exact commands |
+| `runs/` | states and logs; `q1.sh` to `q6.sh` are the exact commands |
 
 Copy `pbf.*`, `hubbf.*`, `mf.py` and `start.py` from `../hubbard-backflow` next to these files, then `bash build.sh`.
 
