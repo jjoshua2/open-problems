@@ -3,11 +3,41 @@
 #define POLY9(c,x) (c[0]+x*(c[1]+x*(c[2]+x*(c[3]+x*(c[4]+x*(c[5]+x*(c[6]+x*(c[7]+x*c[8]))))))))
 #define POLY8(c,x) (c[0]+x*(c[1]+x*(c[2]+x*(c[3]+x*(c[4]+x*(c[5]+x*(c[6]+x*c[7])))))))
 struct F{int n;V X[3],Y,Vc,P[2],A,co,si,Gc,Gs;double u2,C[2][256],Q[2][256];std::vector<I> pv;std::vector<char> ch;
-  F(){n=S.n;for(auto&v:X)v.resize(n+8);Y.resize(3*n+8);Vc.resize(NC*3*n+8);int m=std::max(S.ms[0],S.ms[1]);for(int s=0;s<2;s++)P[s].resize(S.ms[s]*S.ms[s]);A.resize(m*m);pv.resize(m);co.resize(std::max(n,S.nG));si.resize(std::max(n,S.nG));ch.resize(n);}};
+  F(){n=S.n;for(auto&v:X)v.resize(n+8);Y.resize(3*n+8);Vc.resize(NC*3*n+8);int m=std::max(S.ms[0],S.ms[1]);for(int s=0;s<2;s++)P[s].resize(S.ms[s]*S.ms[s]);A.resize((m+8)*(m+8)+8);pv.resize(m);co.resize(std::max(n,S.nG));si.resize(std::max(n,S.nG));ch.resize(n);}};
 static inline void orb(double*p,double yx,double yy,double yz,const double*k,int nk){p[0]=1;
   #pragma omp simd
   for(int a=0;a<nk;a++){double f=k[3*a]*yx+k[3*a+1]*yy+k[3*a+2]*yz;p[1+a]=std::cos(f);p[1+nk+a]=std::sin(f);}}
-static double ldet(F&f){double lg=0;for(int s=0;s<2;s++){I M=S.ms[s],info;if(!M)continue;memcpy(f.A.data(),f.P[s].data(),8*M*M);BL(dgetrf)(&M,&M,f.A.data(),&M,f.pv.data(),&info);double pr=1;for(int i=0;i<M;i++){pr*=std::fabs(f.A[i+M*i]);if((i&7)==7){lg+=std::log(pr);pr=1;}}lg+=std::log(pr);}return lg;}
+// blocked right-looking LU with partial pivoting, column-major, lda multiple of 8; returns log|det|
+static double lu(double*A,int n,int ld){
+  const int nb=8;double lg=0,pr=1;alignas(64) double B[8*512];
+  for(int k=0;k<n;k+=nb){int b=std::min(nb,n-k);int pv[8];
+    for(int j=k;j<k+b;j++){double*c=A+(size_t)ld*j;int p=j;double mx=std::fabs(c[j]);{__m512d v=_mm512_set1_pd(mx);int i=j+1;for(;i+8<=n;i+=8)v=_mm512_max_pd(v,_mm512_abs_pd(_mm512_loadu_pd(c+i)));double m2=_mm512_reduce_max_pd(v);for(;i<n;i++)m2=std::max(m2,std::fabs(c[i]));if(m2>mx){p=j+1;while(p<n-1&&std::fabs(c[p])!=m2)p++;mx=m2;}}
+      if(p!=j)for(int q=k;q<k+b;q++)std::swap(A[j+(size_t)ld*q],A[p+(size_t)ld*q]);
+      pv[j-k]=p;pr*=mx;if((j&7)==7){lg+=std::log(pr);pr=1;}
+      double iv=1/c[j];
+      #pragma omp simd
+      for(int i=j+1;i<n;i++)c[i]*=iv;
+      for(int q=j+1;q<k+b;q++){double*d=A+(size_t)ld*q,f=d[j];
+        #pragma omp simd
+        for(int i=j+1;i<n;i++)d[i]-=f*c[i];}}
+    int k2=k+b;if(k2>=n)break; int m=n-k2;
+    // triangular solve for U12 and update, 4 columns at a time
+    const double*L=A+(size_t)ld*k+k2;
+    for(int q=k2;q<n;q+=6){int w=std::min(6,n-q);double u[8][6];for(int z=0;z<w;z++){double*d=A+(size_t)ld*(q+z)+k;for(int a=0;a<b;a++)std::swap(d[a],d[pv[a]-k]);for(int a=0;a<b;a++){double t=d[a];for(int e=0;e<a;e++)t-=A[k+a+(size_t)ld*(k+e)]*u[e][z];u[a][z]=t;d[a]=t;}}
+      if(w==6&&b==8){__m512d U;for(int i=0;i<m;i+=16){int r=m-i;__mmask8 m0=r>=8?0xff:(1<<r)-1,m1=r>=16?0xff:r>8?(1<<(r-8))-1:0;__m512d x[6],y[6];double*d=A+(size_t)ld*q+k2+i;
+          #pragma GCC unroll 6
+          for(int z=0;z<6;z++){x[z]=_mm512_maskz_loadu_pd(m0,d+ld*z);y[z]=_mm512_maskz_loadu_pd(m1,d+ld*z+8);}
+          #pragma GCC unroll 8
+          for(int a=0;a<8;a++){__m512d l0=_mm512_maskz_loadu_pd(m0,L+(size_t)ld*a+i),l1=_mm512_maskz_loadu_pd(m1,L+(size_t)ld*a+i+8);
+            #pragma GCC unroll 6
+            for(int z=0;z<6;z++){U=_mm512_set1_pd(u[a][z]);x[z]=_mm512_fnmadd_pd(l0,U,x[z]);y[z]=_mm512_fnmadd_pd(l1,U,y[z]);}}
+          #pragma GCC unroll 6
+          for(int z=0;z<6;z++){_mm512_mask_storeu_pd(d+ld*z,m0,x[z]);_mm512_mask_storeu_pd(d+ld*z+8,m1,y[z]);}}}
+      else for(int z=0;z<w;z++){double*d=A+(size_t)ld*(q+z)+k2;for(int a=0;a<b;a++){const double f=u[a][z],*l=L+(size_t)ld*a;
+          #pragma omp simd
+          for(int i=0;i<m;i++)d[i]-=f*l[i];}}}}
+  return lg+std::log(pr);}
+static double ldet(F&f){double lg=0;for(int s=0;s<2;s++){int M=S.ms[s];if(!M)continue;int ld=(M+7)&~7;double*a=f.A.data();a+=(-(intptr_t)a>>3)&7;for(int j=0;j<M;j++)memcpy(a+(size_t)ld*j,&f.P[s][(size_t)M*j],8*M);lg+=lu(a,M,ld);}return lg;}
 static double tri3(const V&Vc,int n){double f=0;const double*v=Vc.data();for(int a=0;a<3;a++)for(int c=0;c<NC;c++){const double*vc=v+(c*3+a)*n;for(int d=0;d<=c;d++){double t=S.T[c][d]*(c==d?1:2);if(t==0)continue;const double*vd=v+(d*3+a)*n;double q=0;
   #pragma omp simd reduction(+:q)
   for(int i=0;i<n;i++)q+=vc[i]*vd[i];

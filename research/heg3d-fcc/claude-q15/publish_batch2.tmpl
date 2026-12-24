@@ -4,11 +4,13 @@ Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch2/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script or takes files that were prepared earlier, fetched at a fixed commit.
-Needs git, gh, Python 3.11 or later and 1 GB of disk. Files go to the folder publish-batch2 in the current directory."""
+Needs git, gh, Python 3.11 or later with venv, and 8 GB of disk for building the J1-J2 files. Files go to the folder publish-batch2 in the current directory."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse as U, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch2")
 HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
+J1 = "3bea13e0b69dd07a8aa55798503695fed2b2f588"; JE = ["8x8-0.2", "10x10-0.2", "10x10-0.3", "10x10-0.4", "10x10-0.5"]
 MINE = "@@MINE@@"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = @@N@@
+U12 = ("@@U12@@", "@@U12P@@"); NU12 = @@NU12@@; UPD = ("@@UPD@@", "@@UPDP@@")      # an empty commit leaves the step out
 V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
 VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
 # names in the shared agents.json: agents/sources.txt on research-index at 00b3e0c37f6a820fe2d4a24e2480d21411c321db, with the rule of agents/agents_json.py there
@@ -45,6 +47,10 @@ def entries(src, n):
     f = fetch(*src); E = rows(f); assert len(E) == n; TITLES.update(e["title"] for e in E)
     P = child(sys.executable, f, name, "--open", *(["--dry"] if dry else []))
     if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
+def update():
+    """New titles and texts for live pull requests, and their better states, with the script that prepared them."""
+    f = fetch(*UPD); child(sys.executable, f, *(["--dry"] if dry else []))
+    if dry: [(print(f"  would replace the title and text of #{e['pr']}: {e['title']}"), texts.append((f"#{e['pr']}: {e['title']}", e["body"]))) for e in rows(f)]
 def chains():
     """The nine hydrogen chains, with their own script: it unpacks and uploads the parameter files, fills in the name and opens the pull requests."""
     X = json.loads(file(HC, "hchain-mps/entries.json")); assert len(X) == 9; d = W + "/hchain"; git = lambda *c: subprocess.run(["git", "-C", d, *c], check=True)
@@ -56,6 +62,27 @@ def chains():
             print(f"  would upload {e['asset']} to the release v2026.12-hchain-dmrg of jjoshua2/qmbl-artifacts" if not there(f"https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hchain-dmrg/{e['asset']}") else f"  {e['asset']} is uploaded already")
             if 'ai_model: "FILL IN"' in file(e["branch"], e["metadata"]): print("  would change", e["branch"], e["metadata"])
             pull(e)
+def j1j2():
+    """Five J1-J2 entries, with their own script: it builds the state files from the packed blocks, checks and uploads them, and fills in the name."""
+    X = json.loads(file(J1, "entries.json")); E = [X[k] for k in JE]; need = [e for e in E if not there(e["url"])]
+    if dry:
+        for e in E:
+            print(f"  would build {e['asset']} and upload it to the release v2026.12-j1j2-su2-dmrg of {A}" if e in need else f"  {e['asset']} is uploaded already")
+            if 'ai_model: "FILL IN"' in file(e["branch"], e["metadata"]): print("  would change", e["branch"], e["metadata"])
+            pull(parse(e["pr"]))
+        return
+    d = f"{W}/j1j2"; py = sys.executable
+    if need:      # build and upload what is missing; the packed states of the other entries are not fetched
+        if shutil.disk_usage(W).free < 8e9: raise Stop("this step needs 8 GB of free disk")
+        py = W + "/venv/bin/python"; run = lambda *c: subprocess.run(c, check=True); git = lambda *c: run("git", "-C", d, *c)
+        if not os.path.isdir(d + "/.git"): run("git", "init", "-q", d); git("remote", "add", "origin", f"https://github.com/{R}")
+        git("sparse-checkout", "set", "--no-cone", "/finish.py", "/build.py", "/entries.json", *(f"/packed/{e['packed']}/" for e in need))
+        git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", J1); git("checkout", "-q", "--force", "--detach", J1)
+        if not os.path.exists(W + "/venv/bin/pip"): run(sys.executable, "-m", "venv", W + "/venv")
+        run(W + "/venv/bin/pip", "install", "-q", "--disable-pip-version-check", "numpy", "h5py==3.16.0")
+    else:      # the state files are up: only the names are left, which needs no packages
+        os.makedirs(d, exist_ok=True); [open(f"{d}/{f}", "w").write(file(J1, f)) for f in ("finish.py", "entries.json")]
+    P = child(py, d + "/finish.py", name, *JE, cwd=d); assert len(P) == len(JE); [pull(e) for e in P]
 def verifier():
     """One commit on a new branch of the verifier fork, made from the prepared patch, and its pull request."""
     title, body = file(MINE, DIR + "/verifier-burn-in/text.md").split("\n\n", 1); d = W + "/verifier"; shutil.rmtree(d, ignore_errors=True)
@@ -78,7 +105,7 @@ def verifier():
     print("  " + json.loads(gh("api", f"repos/{VUP}/pulls", "--input", "-", input=json.dumps(dict(title=title, body=body, head=f"jjoshua2:{VBR}", base="main"))))["html_url"], flush=True)
 def agents():
     """One identical agents.json on every branch, so that the pull requests do not clash with each other."""
-    B = [e["branch"] for e in rows(fetch(*FCC))] + [e["branch"] for e in json.loads(file(HC, "hchain-mps/entries.json")).values()]; assert len(B) == len(set(B)) == NFCC + 9; bad = []
+    B = [e["branch"] for src in (FCC, U12) if src[0] for e in rows(fetch(*src))] + [e["branch"] for e in json.loads(file(HC, "hchain-mps/entries.json")).values()] + [X[k]["branch"] for X in [json.loads(file(J1, "entries.json"))] for k in JE]; assert len(B) == len(set(B)) == NFCC + NU12 + 9 + len(JE); bad = []
     t = shared(gh("api", f"repos/{UP}/contents/agents.json?ref=main", "-H", "Accept: application/vnd.github.raw"), NAMES)
     print("  sha256", hashlib.sha256(t.encode()).hexdigest()); n = 0
     for b in B:
@@ -95,9 +122,9 @@ def there(url):
     except urllib.error.HTTPError as e:
         if e.code == 404: return False
         raise
-STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
+STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", U12, f"{NU12} Hubbard entries, U = 12", lambda: entries(U12, NU12)), ("update", UPD, "Live U = 12 entries: new texts", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
-    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
+    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[1][0]]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
     name = args[0].strip(); bad = []
     if name not in NAMES["models"]: sys.exit(f'Nothing was changed. "{name}" is not one of the names in the shared agents.json. Give one name, exactly as in the list: ' + "; ".join(NAMES["models"]))
@@ -105,7 +132,7 @@ if __name__ == "__main__":
     if sys.version_info < (3, 11): bad.append("it needs Python 3.11 or later")
     if not (shutil.which("git") and shutil.which("gh")): bad.append("git and gh must be installed")
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
-    if shutil.disk_usage(".").free < 1e9: bad.append("it needs 1 GB of free disk")
+    if shutil.disk_usage(".").free < 1e9: bad.append("it needs 8 GB of free disk")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []
     for i, (key, src, what, do) in enumerate(STEPS, 1):
