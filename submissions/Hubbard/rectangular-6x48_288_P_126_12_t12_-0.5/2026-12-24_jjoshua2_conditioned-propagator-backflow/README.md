@@ -2,7 +2,7 @@
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-**Energy -0.635737 ± 0.000172 per site**, from our own sampling. **The verifier's full `score` has not finished on this state yet**. The listed value is -0.6261 (Marino, Becca and Tocchio 2022, uniform state with Jastrow and backflow), so this is 0.0096 per site lower.
+**Energy -0.635660 ± 0.000042 per site**, from two full runs of the verifier with different seeds. The listed value is -0.6261 (Marino, Becca and Tocchio 2022, uniform state with Jastrow and backflow), so this is 0.0096 per site lower.
 
 **State.** One determinant for both spins together, times a Jastrow factor: psi(x) = J(x) det[P_x B(x) E(x) Phi]. Phi holds the 252 occupied orbitals of a bond-centred stripe with its moments in the plane.
 Here the charge period is 4 and the spin period is 8, with 48, 39, 39, 48 electrons at the momenta 0, 1, 2 and 3 (in units of 2 pi / 6) across the ladder, where a translation also flips the in-plane moment. E(x) and B(x) are local gates that depend on the configuration:
@@ -23,14 +23,16 @@ Code and checkpoint are Apache-2.0.
 
 ## Measurement
 
-Our own C++ sampler in single precision, from the saved state: 128 chains from random configurations, 200 sweeps of burn-in, 96 samples per chain two sweeps apart, a seed not used in training. R-hat 1.0013. The error bar comes from the spread of the chain means.
+The verifier's `score` with its default sampler and budget, twice, with seeds 103037 and 103074: -0.635720 ± 0.000057 and -0.635586 ± 0.000062, combined with inverse-variance weights. Both runs qualify, and the verifier's `combine` calls them verified. Every gate passes. We ran it through `entry/score_ck.py`, which puts back the burn-in that NetKet 3.22.4 skips, writes a restart file, and doesn't round configurations that are integers already. The sampler, the checks and the statistics are the verifier's.
+
+Our own C++ sampler in single precision, from the saved state: 128 chains from random configurations, 200 sweeps of burn-in, 96 samples per chain two sweeps apart, a seed not used in training. R-hat 1.0013. The error bar comes from the spread of the chain means. It gives -0.635737 ± 0.000172.
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 48 configurations (no difference).
 - The engine's local energies agree with the verifier's Hamiltonian, t' included, to 3e-13 on 3 configurations with every connected configuration.
 - On 4x4 with 2+2 electrons and t' = -0.35, over all 14,400 configurations, the engine's amplitudes match a separately written determinant, its local energies match a separately built Hamiltonian, and its samples match the exact energy of the state.
-- Not run: `score`, `score --second` and `ed-gate`.
+- Not run: `ed-gate`.
 
 ## AI involvement
 
