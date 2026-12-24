@@ -1,0 +1,34 @@
+{
+ "final_cluster": {
+  "logabs_first_mean": -180.2669464827501,
+  "logabs_first_max": -46.49873015714864,
+  "logabs_last_mean": 304.6998136830541,
+  "logabs_last_max": 329.4934828801272,
+  "logabs_all_max": 330.7211458674162,
+  "acc": 0.4792578125
+ },
+ "final_cluster2": {
+  "logabs_first_mean": -781.5535078252753,
+  "logabs_first_max": -699.519117981739,
+  "logabs_last_mean": 153.9260641187438,
+  "logabs_last_max": 197.38915695070673,
+  "logabs_all_max": 197.38915695070673,
+  "acc": 0.49210937499999996
+ },
+ "orig_cluster": {
+  "logabs_first_mean": -140.26042486907193,
+  "logabs_first_max": -15.703465809848012,
+  "logabs_last_mean": 271.57591710255747,
+  "logabs_last_max": 292.52469741495315,
+  "logabs_all_max": 292.52469741495315,
+  "acc": 0.4782421875
+ },
+ "orig_cluster2": {
+  "logabs_first_mean": -628.8396335725212,
+  "logabs_first_max": -549.7468172902118,
+  "logabs_last_mean": 142.53773169881066,
+  "logabs_last_max": 172.16201209384622,
+  "logabs_all_max": 172.16201209384622,
+  "acc": 0.48019531249999997
+ }
+}
