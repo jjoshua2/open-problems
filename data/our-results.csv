@@ -67,7 +67,7 @@ HEG2D/square_74_P_37_37_5,entered,-0.15011164,2.52e-06,sampling,92,log/2026-12-2
 HEG2D/square_74_P_37_37_50,entered,-0.0197514410055,1.73514348147e-06,short run,21,RESULTS.md
 HEG2D/square_90_P_45_45_30,entered,-0.031905,7.4e-07,sampling,152,log/2026-12-24-X-refit-90b30-MUSE.md
 HEG2D/triangular_16_P_16_0_30,not submitted,-0.0318788,8.8e-06,sampling,,log/2026-12-24-X-tri16-rs30-muse.md
-HEG3D/bcc_64_P_32_32_100,entered,-0.00767639,1.4e-07,short run,156,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/bcc_64_P_32_32_100,entered,-0.007679397,6.86e-07,sampling,156,log/2026-12-24-X-refit-bcc64b-rs100-MUSE.md
 HEG3D/bcc_64_P_32_32_80,entered,-0.00941744,2.3e-07,short run,148,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG3D/bcc_64_P_32_32_90,entered,-0.00845562,1.7e-07,passed,149,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG3D/bcc_64_P_64_0_100,not submitted,-0.00767247,2.34e-06,sampling,,log/2026-12-24-X-bcc64p-rs90-MUSE.md
