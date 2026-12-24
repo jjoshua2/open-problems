@@ -1,0 +1,1 @@
+cd /home/claude/index; for i in 1 2 3 4; do git fetch -q origin research-index && git rebase -q FETCH_HEAD && git push -q origin HEAD:research-index && break; sleep 3; done; git log --oneline -1; git fetch -q origin research-index; git rev-list --left-right --count HEAD...FETCH_HEAD
