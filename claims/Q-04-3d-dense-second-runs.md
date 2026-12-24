@@ -11,3 +11,5 @@ branch: claude/project-thread-hsu13k
 **What would count as success, and as failure:** Success is, per entry, two full-budget runs in which every gate passes or warns and which agree within 2.5 sigma with each other and with the entry's stated energy. Failure is any failed gate at full budget, or a disagreement.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Paused 2026-12-24 19:12 UTC** to free the machine for other work; to be resumed by the same thread. 0 of 38 runs finished. The first four runs (14 electrons, rs 3 and 4, both samplers) were stopped after burn-in, before an energy was reported, and will start again with the same seeds. No result yet, good or bad. Seeds and queue: /mnt/project-files/verifier-runs/3d-dense-2026-12-24/.
