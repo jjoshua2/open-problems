@@ -42,3 +42,7 @@ The 6x16 coefficients times one number gain only 0.0007(3) here, unlike in the u
 `cbf.edges(g, ax, ay)` makes a cell antiperiodic; the paired engines then change the sign of every hop across that edge (`mkap.py`, `test_prf.py tables h.pkl 01`).
 16x16, 107+107 electrons, t' = -0.25, antiperiodic along y (listed -0.7994): best start -0.7894(13), after training on 12x8 with 40+40 electrons -0.7909(13), so about -0.794 with the response. Not enough.
 Nine starts were compared; stripes 8 or 16 apart, stronger pairs, uniform moments and no moments were all higher.
+
+## Determinant states
+
+`c2p.py state.npz out.npz` turns a cbf determinant state into the paired form without pairs, with the same energies and log psi, so that `pfeat.py`, `pfitsave.py`, `pmeas.py` and `make.py` work on it for any stripe period.
