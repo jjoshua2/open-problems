@@ -1,0 +1,15 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== op_verify.py score --seed 1 --min-samples 16384 --chunk-size 8192 --host-chunk 65536 (verifier v1.14.3) ==
+[score] Hubbard/square_144_P_60_10: hop 0.75 + site exchange 0.25, 64 chains; budget 16384 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.6 min
+[score] local-energy check (block 0): max |dE| 5.68e-14, pass True
+[score] 8192 samples, 108.8 min, E_total -110.125335, sigma_total 0.0149
+[score] 16384 samples, 207.1 min, E_total -110.107032, sigma_total 0.0104
+[score] E/site -0.76463217 +- 7.2e-05, status warn, qualified True, 16384 samples, 3.45 h
+
+== own sampler (factor.py direct), last line ==
+runs/s12b_U10.npz U 10 t 0.06 samples 6144: E -0.76525 +- 0.00027 var/L 0.0245 accepted 0.86 [4864s]
+
+== op_verify.py logpsi-check ==
+{"n": 48, "max_abs_dlog_abs": 7.105427357601002e-15, "max_abs_dphase": 0.0, "pass": true, "framework": "python"}
