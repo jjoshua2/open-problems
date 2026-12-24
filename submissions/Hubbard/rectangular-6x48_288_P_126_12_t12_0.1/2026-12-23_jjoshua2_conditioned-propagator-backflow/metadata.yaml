@@ -1,28 +1,27 @@
-system: "Conditioned propagator backflow (Claude Code)"
+system: "Conditioned propagator backflow with a two-body response (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "Claude Opus 5.6"
 harness: "Claude Code"
 instance: "Hubbard/rectangular-6x48_288_P_126_12_t12_0.1"
-energy_per_site: -0.643207
-sigma_per_site: 0.000118
+energy_per_site: -0.646221
+sigma_per_site: 0.000119
 sigma_method: "chains"
-samples: 12800
+samples: 5120
 state:
-  framework: "jax"
-  entry_point: "research/hubbard-backflow/entry/state.py:build"
+  framework: "python"
+  entry_point: "research/hubbard-backflow/entry/wide/rbf_host_state.py:build"
   build: null
   kernel: null
-  adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/8c79d997ef9e638ee002529a04a33f1dfb052697"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8c79d997ef9e638ee002529a04a33f1dfb052697/research/hubbard-backflow/entry/u12/t0.1/state.npz"
-  checkpoint_sha256: "5078946ce2feef95361dc88aa7e700944d41693d6a96b702604fae51a94a2c0d"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/228e0101085d77d736ef2cc07b07930a4081166c"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4018d9fa0ceff5123b903df23134cc937ae7e9dc/hubbard-u12-tprime-response/6x48_t0.1/state.npz"
+  checkpoint_sha256: "b4b71f3828ce3c2104a9ee20af87f43b4da76da8adf29783f5f8f5a55be11120"
   licence: "Apache-2.0"
 compute:
   hardware: "4-core Intel Xeon 2.1 GHz virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 7
-  notes: "Rough estimate of training on 6x16 (U = 8, then U = 12) and measurement. The trainings are shared with our other U = 12 entries on this lattice. Tests and discarded runs are not counted."
+  cpu_core_hours: 5
+  notes: "Rough share of the training and measuring of all the U = 12 cells with t' together, tests included."
 paper: null
 date: "2026-12-23"
