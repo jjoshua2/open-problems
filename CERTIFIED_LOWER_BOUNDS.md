@@ -1497,3 +1497,14 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG2D/square_74_P_37_37_5 | -189849/1000000 | -7024413/500000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
 | HEG2D/square_74_P_37_37_50 | -10983/500000 | -406371/250000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
 | HEG2D/square_90_P_45_45_30 | -36163/1000000 | -325467/100000 | HEG2D-COMPACT-SQUARE-MORE | ready; original projected compact Coulomb kernel |
+
+### Dec 24: actual triangular finite 2D compact Coulomb proof
+
+[Proof, code, exact witnesses and independent rational geometry/normalization checks](https://github.com/jjoshua2/open-problems/tree/8af9c6723d8ddaf21d7ca59e75df522f5f262c40/research/certified-heg2d-compact-triangular). All four actual fully polarized triangular periodic Gamma instances, N=16/91/169, strictly improve historical exact charge-smearing floor by 209–440 µHa/e. Actual reciprocal squared metric 8π/(sqrt(3)N)·(a²+b²−ab), independent explicit D6 orbit enumeration, exact CAR norm below one, projected compact kernel verified; selected fixed-witness endpoints identical. Direct all-row N16 calibration matched the symmetry-accelerated floor. Retains attributed CAR theorem and earlier 2D radial witness. Historical comparison only; no matched triangular Gaussian CAR comparison, no phase claim, no new distinct instance/accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/triangular_16_P_16_0_30 | -35451/1000000 | -35451/62500 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
+| HEG2D/triangular_91_P_91_0_30 | -35481/1000000 | -3228771/1000000 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
+| HEG2D/triangular_91_P_91_0_40 | -5387/200000 | -490217/200000 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
+| HEG2D/triangular_169_P_169_0_30 | -3551/100000 | -600119/100000 | HEG2D-COMPACT-TRIANGULAR | ready; exact triangular geometry |
