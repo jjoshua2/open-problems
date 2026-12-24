@@ -1,7 +1,7 @@
 """Two-body response on a conditioned propagator state (rbf.cpp): psi = psi0 (c0 + c . f). Labels tie the raw features: iso (x and y bonds alike), pos (place in the stripe)."""
 import ctypes, os, numpy as np, hubbf as H, cbf
 lib = ctypes.CDLL(os.path.join(os.path.dirname(os.path.abspath(__file__)), "librbf.so")); P = H.P; C, D, VP = ctypes.c_int, ctypes.c_double, ctypes.c_void_p
-NC = dict(oo=7, zz=7, xx=7, yy=7, ox=10, oz=6, n=10, x=10, z=6, hop=16, hi=16, hj=16, ph=10); O = np.r_[0, np.cumsum(list(NC.values()))]; NM = list(NC); NT = 128
+NC = dict(oo=7, zz=7, xx=7, yy=7, ox=10, oz=6, n=10, x=10, z=6, hop=16, hi=16, hj=16, ph=10); O = np.r_[0, np.cumsum(list(NC.values()))]; NM = list(NC); D9 = NM[:9]; NT = 128
 class RPars(ctypes.Structure): _fields_ = [(k, VP) for k in ("g", "bPhi", "eta")] + [(k, C) for k in ("ns", "ncl", "nsh")] + [(k, VP) for k in ("nbS", "shS", "bk", "ycl")]
 def filters(g, t2, N, tau):
     """imaginary-time filters of the free band: g damps empty levels, b filled ones. H = -sum t c+c - t2 (diagonal)"""
