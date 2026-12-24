@@ -1,18 +1,18 @@
 """Orbitals tied to a short-ranged one-body Hamiltonian h during training. A free rotation of the orbitals has 2,304 symmetric parameters on 16x32 and grows
-with the cell; h has a few hundred on any cell, and its values carry over between cells. OneBody holds h on one cell, gives the occupied orbitals (the same number
-at every momentum along x) and the matrix that turns derivatives for the rotation classes of tbf.classes into derivatives for h."""
+with the cell; h has a few hundred on any cell, and its values carry over between cells. OneBody holds h on one cell, gives the occupied orbitals (by default the same number
+at every momentum along x; see meanfield.by_momentum) and the matrix that turns derivatives for the rotation classes of tbf.classes into derivatives for h."""
 import pickle, numpy as np, scipy.sparse as sp, meanfield, tbf
 
 class OneBody:
-    def __init__(s, par, G, N):
-        s.G, s.N = G, N; s.keys = sorted(par); lab, sg, keys = meanfield.basis(G); at = {key: (k, q) for k, (key, q) in keys.items()}; L = G.L; s.mat = []
+    def __init__(s, par, G, N, counts=None):
+        s.G, s.N, s.counts = G, N, counts; s.keys = sorted(par); lab, sg, keys = meanfield.basis(G); at = {key: (k, q) for k, (key, q) in keys.items()}; L = G.L; s.mat = []
         for key in s.keys: k, q = at[key]; i, j = np.nonzero(lab == k); m = sp.csr_matrix((sg[i, j] * q, (i, j)), shape=(2 * L, 2 * L)); s.mat.append((m + m.T) / 2)
         s.x = np.array([par[k] for k in s.keys]); c = tbf.classes(G, freeze=("B", "h0", "J")); s.row = np.nonzero((G.lat.x == 0) & (G.lat.y < G.lam))[0]; cl = c["O"][s.row]; s.n = c["O"].max() + 1
         _, first = np.unique(cl, return_index=True); assert len(first) == s.n, "every class needs a member in the first rows"; s.first, s.sign = first, c["gO"][s.row].ravel()[first]; s.cl, s.g = c["O"], c["gO"]
         s.solve()
     def par(s): return dict(zip(s.keys, s.x))
     def solve(s):
-        h = sum(x * m for x, m in zip(s.x, s.mat)).toarray(); s.occ, s.emp, s.eo, s.eu = meanfield.by_momentum(h, s.G, s.N, full=True); return s.occ
+        h = sum(x * m for x, m in zip(s.x, s.mat)).toarray(); s.occ, s.emp, s.eo, s.eu, s.counts = meanfield.by_momentum(h, s.G, s.N, full=True, counts=s.counts); return s.occ
     def jac(s):
         """(rotation classes, parameters of h): Phi changes by (1 + X) Phi with X = sum_k dh_k sum_{u, o} |u><u|h_k|o><o| / (e_o - e_u)"""
         out = np.empty((s.n, len(s.x))); D = s.eo[None] - s.eu[:, None]; head = s.emp[s.row]

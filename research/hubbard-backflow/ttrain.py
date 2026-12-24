@@ -4,7 +4,7 @@ ap = argparse.ArgumentParser(); A = ap.add_argument
 A("--out", required=True); A("--init", default="start"); A("--lx", type=int, default=6); A("--ly", type=int, default=16); A("--nel", type=int, default=84); A("--lam", type=int, default=8)
 A("--rh", type=int, default=0); A("--rb", type=int, default=4); A("--tau", type=float, default=0.4); A("--u", type=float, default=1.0)
 A("--chains", type=int, default=256); A("--per", type=int, default=32); A("--thin", type=int, default=2); A("--burn", type=int, default=300); A("--steps", type=int, default=100); A("--minutes", type=float, default=9)
-A("--lr", type=float, default=0.1); A("--lr_end", type=float, default=0, help="geometric decay to this rate over --steps"); A("--shift", type=float, default=1e-3); A("--b1", type=float, default=0.95); A("--b2", type=float, default=0.995); A("--maxnorm", type=float, default=0.3); A("--freeze", default=""); A("--seed", type=int, default=1); A("--kind", default="tbf"); A("--save_min", type=float, default=2); A("--every", type=int, default=10); A("--onebody", default="", help="pickled one-body parameters (meanfield.py): train them instead of a free rotation of the orbitals"); A("--U", type=float); A("--t2", type=float)
+A("--lr", type=float, default=0.1); A("--lr_end", type=float, default=0, help="geometric decay to this rate over --steps"); A("--shift", type=float, default=1e-3); A("--b1", type=float, default=0.95); A("--b2", type=float, default=0.995); A("--maxnorm", type=float, default=0.3); A("--freeze", default=""); A("--seed", type=int, default=1); A("--kind", default="tbf"); A("--save_min", type=float, default=2); A("--every", type=int, default=10); A("--onebody", default="", help="pickled one-body parameters (meanfield.py): train them instead of a free rotation of the orbitals"); A("--counts", default="", help="electrons per momentum in the one-body filling: global fills by energy, for partly filled stripes"); A("--U", type=float); A("--t2", type=float)
 a = ap.parse_args(); T00 = time.time(); mod = dict(tbf=tbf, cbf=cbf)[a.kind]; ck = a.out + ".npz"; log = open(a.out + ".log", "a")
 def say(*s): t = " ".join(map(str, s)); print(t, flush=True); log.write(t + "\n"); log.flush()
 if os.path.exists(ck): st, d = mod.load(ck)
@@ -18,7 +18,7 @@ L = st.geo.L; cls = mod.classes(st.geo, freeze=tuple(filter(None, a.freeze.split
 say(json.dumps(vars(a)), "parameters", {k[1:]: v[1] - v[0] for k, v in cls.items() if k[0] == "r"})
 if a.onebody:                                                    # vector of parameters: every class except the rotations, then h
     import onebody
-    ob = onebody.OneBody(pickle.load(open(a.onebody if not os.path.exists(a.out + ".h.pkl") else a.out + ".h.pkl", "rb")), st.geo, st.N); st.Phi = np.ascontiguousarray(ob.occ); rO = np.arange(*cls["rO"]); rest = np.setdiff1d(np.arange(nP), rO); full = nP
+    ob = onebody.OneBody(pickle.load(open(a.onebody if not os.path.exists(a.out + ".h.pkl") else a.out + ".h.pkl", "rb")), st.geo, st.N, a.counts or None); st.Phi = np.ascontiguousarray(ob.occ); rO = np.arange(*cls["rO"]); rest = np.setdiff1d(np.arange(nP), rO); full = nP
     sh = np.sqrt((cls["size"][rO][:, None] * ob.jac() ** 2).sum(0)); sh = np.where(sh > 1e-6 * sh.max(), 1 / np.maximum(sh, 1e-300), 0.0)      # 0: no effect on the occupied space
     sc = np.concatenate([sc[rest], sh]).astype(np.float32); nP = len(sc); say("one-body parameters", len(ob.x), "all", nP)
 x = d["x"][np.arange(nc) % len(d["x"])].copy() if "x" in d else H.random_conf(st.geo.lat, nc, a.nel // 2, a.nel // 2, a.seed)
