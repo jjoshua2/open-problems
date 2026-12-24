@@ -30,6 +30,8 @@ moving together and lifts. At rs 9 both states give the same energy, at rs 4 the
 At 54 electrons our targets for the exact energy (thread "Discover formulas across all records", a fit, not a bound) are -75156, -82451, -65561 and -40422 at rs 3, 4, 7.5 and 15. The lifts
 state is still 69, 85, 72 and 58 above them.
 
+Full runs of the official verifier (65,536 samples, default settings) at 54 electrons: rs 3 -75088.2 ± 8.2 (pass, qualified), rs 4 -82367.3 ± 5.7 (pass, qualified), rs 15 -40360.7 ± 1.5 (qualified, warning on thermalisation).
+
 ## What we learned
 
 - One class of lifts does most of the work at 14 electrons: from the first shell to the second, with squared momentum transfer 3. It alone forecast about -126 of -135 at rs 4.
@@ -38,7 +40,7 @@ state is still 69, 85, 72 and 58 above them.
   energy went up at the fourth step.
 - Lifts carry between densities at 54 electrons: the numbers of rs 15 times (rs/15)^0.7 lowered the energy by about 100 at rs 4 before any training, and those of rs 4 started rs 3 and 7.5.
 - 8,192 samples a step are enough to train this state steadily at 54 electrons. The fuller state ran off there with 12,000 to 16,000.
-- Total spin, measured by swapping opposite spins (`spin.py`): 0.004 ± 0.002 (14 electrons, rs 3), 0.008 ± 0.004 (rs 9), 0.20 ± 0.14 (54 electrons, rs 15). The ground state has 0.
+- Total spin, measured by swapping opposite spins (`spin.py`): 0.004 ± 0.002 (14 electrons, rs 3), 0.008 ± 0.004 (rs 9), -0.003 ± 0.022 (54 electrons, rs 3), 0.16 ± 0.08 (rs 15). The ground state has 0.
 - The forecast of `screen.py` for further terms at rs 4 was at most 15. The fuller state found 33, so this forecast is too low when many terms are missing at once.
 
 ## Files
