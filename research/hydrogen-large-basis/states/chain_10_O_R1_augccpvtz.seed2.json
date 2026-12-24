@@ -3,8 +3,8 @@
  "kind": "mps",
  "deterministic": true,
  "seed": 2,
- "state": "entry/c10r1.D200.h5",
- "state_hash": "bf147d48c64103ac8d6e6f80957f377203955b3a723708c2aaaddd896528884f",
+ "state": "chain_10_O_R1_augccpvtz.h5",
+ "state_hash": "4830f54261a1c3d05fdae2191769268960b743a5b00e1f5d2c4755ebcda20913",
  "chi_max": 428,
  "bond_dims": [
   1,
@@ -128,8 +128,8 @@
   "scaling": "flop ~ 5 n^3 chi^3 / 3 before the charges; memory ~ n^2 chi^2 / 2 + 2 n^4",
   "tflop_second_cut": 0.494138309456
  },
- "integrals_wall_s": 27.183847269000125,
- "contraction_wall_s": 25.521448278999742,
+ "integrals_wall_s": 36.19228600099996,
+ "contraction_wall_s": 32.741597946000184,
  "peak_gb": 0.201687552,
  "parts": {
   "4|0": -13.924895552452966,
@@ -142,15 +142,15 @@
  },
  "cut": 25,
  "sampling": {
-  "n_samples": 48,
+  "n_samples": 100,
   "seed": 2,
-  "mean_total": -4.394847419021503,
-  "stderr_total": 0.0021128109633939958,
-  "sample_variance_total": 0.0002142705680178175,
-  "z": -2.774098079172319,
+  "mean_total": -4.388876409104594,
+  "stderr_total": 0.0018371595644261357,
+  "sample_variance_total": 0.00033751552651624286,
+  "z": 0.05980160016074356,
   "imag_max": 0.0,
   "connected_per_sample": 70876,
-  "wall_s": 66.98945832899972
+  "wall_s": 127.99333610099984
  },
  "stated_energy_total": -4.388986274186303,
  "variance_total": null,
@@ -184,7 +184,7 @@
   {
    "name": "sampling",
    "status": "pass",
-   "detail": "48 perfect samples, NetKet local energies: -4.39484742 +- 0.0021 vs exact -4.38898627, z -2.77 (limit 4.0)"
+   "detail": "100 perfect samples, NetKet local energies: -4.38887641 +- 0.0018 vs exact -4.38898627, z +0.06 (limit 4.0)"
   },
   {
    "name": "stated energy",
@@ -199,8 +199,8 @@
  "energy_per_site": -0.4388986274186298,
  "sigma_per_site": 0.0,
  "method": "exact MPS contraction",
- "wall_s": 151.64874594399998,
- "n_samples": 48,
+ "wall_s": 238.97045551800056,
+ "n_samples": 100,
  "record": {
   "energy_total": -4.1495,
   "energy_per_site": -0.41495,

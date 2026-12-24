@@ -22,6 +22,7 @@
 | random states on H4, own orbitals and Loewdin orbitals, against NetKet's operator | 1e-10 |
 | H4 cc-pVDZ, block2 DMRG | block2's energy to 2e-14; 1e-9 Ha above pyscf's FCI |
 | RHF determinant of H10 cc-pVTZ (140 orbitals) written as an MPS | pyscf's RHF energy to 1e-8 |
+| hydrogen routes that already worked (dense and factorised integrals, NetKet operator, determinant kernel), old code against new | identical to the last bit |
 | non-orthonormal orbitals, wrong sizes, mixed particle numbers, wrong stated energy | refused or failed |
 
 **Two real rows**, with block2 states in natural orbitals. Every gate passes, except that the sampling cross-check is skipped with a warning for 30 atoms.
@@ -44,4 +45,4 @@ These two are random states with realistic charge sectors. The estimate for bond
 
 **New gate.** `second cut`: the energy is summed again with the chain cut at N/3 instead of N/2, which moves terms between all parts of the sum. The two must agree to 1e-9 relative. The sampling cross-check is limited to 80 orbitals and is skipped with a warning above that, so there the second cut is the main safeguard.
 
-**What was not tested.** Real states above 60 orbitals, sheets, and a GPU. The code is numpy only. There is no variance (`<H²>`) for hydrogen, so those cards carry no V-score.
+**What was not tested.** `nk_chem_large` and the largest chains of `nk_chem` need more than the 16 GB of our machine; `nk_chem_large` stops at the same allocation with the unchanged v1.14.3. Real states above 60 orbitals, sheets, and a GPU. The code is numpy only. There is no variance (`<H²>`) for hydrogen, so those cards carry no V-score.
