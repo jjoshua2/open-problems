@@ -131,3 +131,11 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 ## Dec 24: LTS Hubbard lower submission size repair and independent replay
 
 The 492KB head 09566e2 was rejected by the actual 200,000-byte upstream limit (not the older local validator limit). The replacement [PR #348697](https://github.com/lefttosolve2/open-math-agents/pull/348697) head `0404a9a6932e02fe78095c5bfbe95d28d329bbf0` claims [−0.84182, −0.643652] t/site using a 73,910-byte asset-free cold checker (archive [f44653b](https://github.com/jjoshua2/open-problems/tree/f44653b2b8d7f71f2a1388818909437018184098/research/certified-hubbard-pqg-ext36-cold200k)). Two fresh one-core replays reproduced exact raw lower `-4268483717771872760371167912869/5070602400912917605986812821504`, outward −0.84181, and identical upper. First took 450.795s; independent second took 586.47s (concurrent cloud workloads), 898164 KiB peak RSS, 2GiB cap, exit 0; exact comparison passes. Source SHA256 `f7cb2c8787fea54985cfc2d5ee019cbb62e448768c609ced36a6cfb393dd00f7`. Time margin on the second replay is narrow. Upstream review pending; full stronger −0.841468 remains archived separately.
+
+### Dec 24: exact 10×10 periodic Hubbard Fourier extension
+
+[Proof, source, exact witness and independent replay](https://github.com/jjoshua2/open-problems/tree/8418e7a17ceb59d2a73e43867af51289e4db85f1/research/certified-hubbard-pqg-L10). Exact radical phase enclosure for tenth roots of unity, with independent symbolic phase and prior L4 regression controls. Minimal global PQG/local moment variant, 800 CPU iterations, exact raw lower `-120449655034993790290083547216707/99035203142830421991929937920000`; root replay identical. Improves existing finite lower −1.38068 by 0.164449 t/site, closing 77.7% of its gap to listed stochastic AFQMC −1.16908. No new distinct instance or upper score.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_50_2 | -1216231/1000000 | -1216231/10000 | HUB-PQG-L10 | ready; exact radical certificate |

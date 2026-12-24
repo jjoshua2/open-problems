@@ -1463,3 +1463,11 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG2D/square_58_P_29_29_30 | -36157/1000000 | -1048553/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
 | HEG2D/square_58_P_29_29_5 | -94867/500000 | -2751143/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
 | HEG2D/square_58_P_29_29_50 | -21967/1000000 | -637043/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+
+### Dec 24: exact 10×10 periodic Hubbard Fourier extension
+
+[Proof, source, exact witness and independent replay](https://github.com/jjoshua2/open-problems/tree/8418e7a17ceb59d2a73e43867af51289e4db85f1/research/certified-hubbard-pqg-L10). Exact radical phase enclosure for tenth roots of unity, with independent symbolic phase and prior L4 regression controls. Minimal global PQG/local moment variant, 800 CPU iterations, exact raw lower `-120449655034993790290083547216707/99035203142830421991929937920000`; root replay identical. Improves existing finite lower −1.38068 by 0.164449 t/site, closing 77.7% of its gap to listed stochastic AFQMC −1.16908. No new distinct instance or upper score.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_50_2 | -1216231/1000000 | -1216231/10000 | HUB-PQG-L10 | ready; exact radical certificate |
