@@ -1,0 +1,2 @@
+{'E_HF_per_electron': np.float64(0.04061955177221851), 'kinetic_per_electron': np.float64(0.28134567113244424), 'exchange_per_electron': np.float64(-0.12221689276095332), 'xi': -0.23701845319854487, 'open_shell': False}
+83528b6fd8fe40032b6ff8f5d33c30b8a3db42be
