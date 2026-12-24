@@ -145,3 +145,7 @@ F15, step 1 (2026-12-24 22:05 UTC): the state without stripes, 20 training steps
 ## F16. 288 sites, U = 6, without stripes
 
 Written on 2026-12-24 (23:00 UTC) before any sampling of the corrected state. The state of F15 carried to the 288 sites has -0.92540(19) on 3,072 samples, its response coefficients (second fit) times 0.84 gain 0.0036(2). **Forecast for the verifier: -0.9290(3) per site**, against -0.92859(12) for the striped state of F12. Listed value: -0.91859.
+
+## F17. Stripes or none at U = 10 on 12x12
+
+Written on 2026-12-24 (23:05 UTC) before any run. The state without stripes, minus the stripe, both corrected: -0.0010(1), -0.0014(1), -0.0008(3) at U = 2, 4, 6. At U = 10 its training had stopped 0.002 above the stripe, without the response, and the response favoured the state without stripes by 0.0011 at U = 6. **Forecast: at U = 10 it ends 0.000 to 0.002 above the stripe, so stripes set in between U = 6 and 10.** To compare with: the stripe has -0.76243(16) before the response, -0.76465(16) after the first fit, -0.765174(79) after the second. Same number of samples for each fit (8,192 for the parent there, 5,120 here).
