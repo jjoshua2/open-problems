@@ -9,12 +9,16 @@ import jax.numpy as jnp
 out,f,n,rs,seed=sys.argv[1],sys.argv[2],int(sys.argv[3]),float(sys.argv[4]),int(sys.argv[5]); second=len(sys.argv)>6 and sys.argv[6]=='second'; budget=int(sys.argv[7]) if len(sys.argv)>7 else 65536
 if n>=114: Mo.KINETIC_PATHS_SAMPLES=64
 if len(sys.argv)>8: Mo.KINETIC_PATHS_SAMPLES=int(sys.argv[8])
+if n>=162: Mo.KINETIC_PATHS_SAMPLES=16 if n<200 else 8  # each sample costs minutes at these sizes
 g,th,_=export.load(f,n,rs); par=export.params(g,th); I=export.inst(n,rs); tgt=json.load(open(H+'/bars.json')).get(f'{n}_{rs:g}')
 if tgt: I['rows']=[dict(energy=tgt[0]*n,sigma=tgt[1]*n,method='VMC',bound_type='variational',reference='Kwon, Ceperley, Martin 1998')]
 class M:
     exported=True
     def __init__(s,f): s.f=f
-    def apply(s,v,x): return s.f(v,x)
+    def apply(s,v,x): # large batches in slices, to fit in memory
+        if x.shape[0]<=32: return s.f(v,x)
+        def one(y): a,b=s.f(v,y[None]); return a[0],b[0]
+        return jax.lax.map(one,x,batch_size=32)
 def collect(model,variables,cell,*,seed,n_chains,n_burn,thin,block,min_samples,max_seconds,chunk=64,method='',target_acc=.5,log=print,moves='all'):
     if moves=='one': n_burn=300*n  # 300 sweeps; the verifier uses max(2000, 20 N) sweeps
     ck=out+'.ck.npz'; t0=time.time(); N=3*n; mode=0 if moves=='all' else 1; lp=jax.jit(C.logpsi_fn(model,variables)); step=(0.3 if moves=='all' else 1.0)*cell.A[0,0]/n**(1/3)

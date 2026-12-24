@@ -6,7 +6,7 @@ a,b=[json.load(open(f'runs/v_{n}_{rs}_s{k}.json')) for k in (1,2)]; E=np.array([
 gate=lambda c,k:next(g for g in c['gates']+c['physics_gates'] if g['name']==k); warns=[[g['name'] for g in c['gates']+c['physics_gates'] if g.get('status')=='warn'] for c in (a,b)]; fails=[[g['name'] for g in c['gates']+c['physics_gates'] if g.get('status')=='fail' or g.get('pass') is False] for c in (a,b)]
 assert a['qualified'] and b['qualified'],(fails,warns); z=(E[0]-E[1])/np.hypot(*s); f=lambda v,q:f'{v*1e6:.1f} +- {q*1e6:.1f}'; csum=hashlib.sha256(open(root+'/params.npz','rb').read()).hexdigest(); ns=a['n_samples']+b['n_samples']
 paths=min(int(re.search(r'on (\d+) samples',gate(c,'kinetic_paths')['detail']).group(1)) for c in (a,b)); extra=json.load(open('extra.json')).get(cell,'')
-cr=open(f'runs/c{n}_{rs}.crowd').read(); q=re.search(r'trapped (\d+) of (\d+)',cr); assert q.group(1)=='0',cr; cw=q.group(2); q=re.search(r'E of the rest (\S+) \+- (\S+), ordinary (\S+) \+- (\S+)',cr); ce=f'{q.group(1)} +- {q.group(2)} microhartree per electron from crowded starts and {q.group(3)} +- {q.group(4)} from ordinary ones, in short runs'
+cr=open(f'runs/c{n}_{rs}.crowd').read(); q=re.search(r'trapped (\d+) of (\d+)',cr); assert q.group(1)=='0',cr; cw=q.group(2); dq=re.search(r'trapped (\d+) of (\d+)',open(f'runs/c{n}_{rs}.drop').read()); assert dq.group(1)=='0'; dw=dq.group(2); q=re.search(r'E of the rest (\S+) \+- (\S+), ordinary (\S+) \+- (\S+)',cr); ce=f'{q.group(1)} +- {q.group(2)} microhartree per electron from crowded starts and {q.group(3)} +- {q.group(4)} from ordinary ones, in short runs'
 wt='No gate failed. '+('Warnings: '+'; '.join(f"run {i+1}: {', '.join(x)}" for i,x in enumerate(warns) if x)+' (a tail-index warning means that the local energy has rare large values next to nodes).' if any(warns) else 'No warnings.')
 md=f'''# HEG3D/{cell}: Slater-Jastrow-backflow with a three-body factor
 
@@ -33,7 +33,7 @@ The runs differ by {abs(z):.1f} combined standard errors. The listed variational
 
 **Checks.** {wt} Kinetic energy from the Laplacian against the gradient: {gate(a,'kinetic_estimators')['value']:.1f} and {gate(b,'kinetic_estimators')['value']:.1f} standard errors apart.{extra} Largest B in the compression check: {gate(a,'compression')['value']:.1f} and {gate(b,'compression')['value']:.1f}.
 
-**Crowded starts.** Without a cap, a three-body term like this one can put its weight where electrons crowd together, and ordinary chains never see it. So we started {cw} chains from crowded or spin-separated configurations (all electrons squeezed, a dense clump, spins in separate layers, one spin squeezed). All of them relaxed to the ordinary state: {ce}.
+**Crowded starts.** Without a cap, a three-body term like this one can put its weight where electrons crowd together, and ordinary chains never see it. So we started {cw} chains from crowded or spin-separated configurations (all electrons squeezed, a dense clump, spins in separate layers, one spin squeezed). All of them relaxed to the ordinary state: {ce}. {dw} more chains started with a single dense cluster of 6 to 30 electrons, and all of those clusters dissolved.
 
 ## AI involvement
 
@@ -44,13 +44,15 @@ Code and weights: https://github.com/jjoshua2/open-problems/tree/{sha}/research/
 open(sub+'/README.md','w').write(md)
 log=md+'\n# Output of the two runs\n'
 for k in (1,2): log+=f'\n## Run {k}\n\n'+open(f'runs/v_{n}_{rs}_s{k}.log').read()
+chk=subprocess.run([sys.executable,'op_verify.py','logpsi-check','--instance-file',root+'/instance.json','--state','jax:'+root+'/state.py:build','--params',root+'/params.npz','--configs',root+'/configs.npz'],cwd='/home/claude/ext-verifier',text=True,capture_output=True).stdout
+assert '"pass": true' in chk,chk; log+='\n# op_verify.py logpsi-check\n\n'+chk+'\n# Crowded-start test\n\n'+cr+open(f'runs/c{n}_{rs}.drop').read()
 open(sub+'/log.txt','w').write(log)
-open(sub+'/metadata.yaml','w').write(f'''system: "Slater-Jastrow-backflow + spin shells + three-body Jastrow"
+open(sub+'/metadata.yaml','w').write(f'''system: "Slater-Jastrow-backflow + capped three-body Jastrow (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
-harness: "agent CLIs"
+ai_model: "FILL IN"
+harness: "Claude Code"
 instance: "HEG3D/{cell}"
 energy_per_site: {e:.8f}
 sigma_per_site: {se:.8f}
@@ -71,6 +73,6 @@ compute:
   cpu_core_hours: {dict([(114,2),(162,4),(246,8)])[n]}
   notes: "Two runs of 65,536 samples through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
 paper: null
-date: "2026-12-23"
+date: "2026-12-24"
 ''')
 print(cell,f'{e*1e6:.1f} +- {se*1e6:.1f}  lower by {(bar-e)*1e6:.0f}  z12 {z:.2f}  warns {warns}')
