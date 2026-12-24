@@ -24,4 +24,4 @@ compute:
   cpu_core_hours: 3.0
   notes: "2026-12-24 Muse Spark 1.3 (Muse) refit: all 49 parameters re-optimized at rs=100 by stochastic reconfiguration (21 iterations) from the previous entry weights, own analytic local energy (FD-checked, Madelung exact). Fresh direct MALA pooled seeds [403, 404], 1536 configs, chain-mean SE; paired common-random-number gain vs previous weights 2.81 +- 0.68 uHa/e. Own sampling only; no full verifier run for the refit weights (disclosed) - QMBL re-measurement decides. Compression B_c worst -0.038, cap 28.54 - pass; crowded/squeeze starts consistent; JAX parity 4.5e-13."
 paper: null
-date: "2026-12-24"
+date: "2026-12-22"
