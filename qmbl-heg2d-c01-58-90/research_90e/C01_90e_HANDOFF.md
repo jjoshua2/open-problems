@@ -27,3 +27,14 @@ Still to do: equilibrate (watch lpb plateau and chain spread), crowded-start rel
 local energies with energy90.py (checkpointed per sample, ~110 s/sample for 6 states) on equilibrated samples,
 paired comparison vs baseline, kinetic balance TL vs TG, split R-hat, then commit to branch and log.
 Note: triangular lattice starts have very low log|psi| (-645), so the equilibrium is not the plain triangular lattice.
+
+## Update 2026-12-23 ~20:17 ET (Hubbard)
+- super90.sh revised: runs AT MOST ONE 90e walk at a time, launches only if MemAvailable >= 3500 MB, priority queue
+  stack_compr -> base_cont -> stack_cont -> base_compr (frozen_half disabled, maxblocks 0). run90.sh stops a walk at MAXBLOCKS.
+- w90_stack_compr ran blocks 1-25 (16 chains, ~90 s/block) without being killed. Stopped at block 25 to free the slot for the continuations.
+  Mean log|psi| of stack rose steadily -8015 (block 1) -> -6522 (block 25), ~61 per block, still ~6500 below the old baseline walk (-5).
+  The cluster expands only slowly: periodic spread 0.102 -> 0.162 (equilibrium ~0.96), pairs closer than 25 bohr 354 -> 225,
+  median nn distance ~9-10 bohr (equilibrium ~38), ~12-16 electrons with nn < 5 bohr. No tight-cluster trap with high weight:
+  the crowded configurations stay thousands of log units below equilibrium. Relaxation to equilibrium would take ~100 more blocks.
+- w90_base_cont started 20:09 ET; blocks 1-2: mean log|psi| -3.95, -2.62, but 6 of 32 chains still lag (lowest -130, -68).
+- Still no 90e local energies, paired gain, kinetic balance or R-hat. Claim stays open.

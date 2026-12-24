@@ -95,7 +95,7 @@ def sweep():
     return acc / (blk * len(X))
 
 t0 = time.time()
-MAXB = int(os.environ.get('MAXBLOCKS', '100000'))
+MAXB = int(os.environ.get("MAXBLOCKS", "100000"))
 while st['block'] < MAXB:
     a = sweep(); st['block'] += 1
     lb = np.asarray(lpb(jnp.asarray(st['X'])))

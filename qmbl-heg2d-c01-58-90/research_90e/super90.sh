@@ -1,28 +1,37 @@
 #!/bin/bash
-# C-01 90e supervisor: keeps the queued walks alive, restarting them (they resume from ckpt.pkl) after OOM kills.
-# Runs at most PAR walks at once. Stop everything with: touch /workspace/c01_58_90/w90_STOP
+# C-01 90e supervisor (revised 2026-12-23 ~19:32 ET): runs AT MOST ONE 90e walk at a time, in priority order,
+# and launches a walk only when MemAvailable >= MINMEM MB (default 3500). Each walk stops itself at its MAXBLOCKS
+# (dir/STOP is touched), then the next queued walk starts. Walks resume from ckpt.pkl after kills.
+# Stop everything with: touch /workspace/c01_58_90/w90_STOP
 cd /workspace/c01_58_90
 echo 1000 > /proc/self/oom_score_adj
-PAR=${PAR:-3}
-Q="base w90_base_cont cont 32 101
-stack w90_stack_cont cont 32 102
-frozen_half w90_fh_cont cont 32 103
-stack w90_stack_compr compressed 16 104
-base w90_base_compr compressed 16 105"
+MINMEM=${MINMEM:-3500}
+# tag outdir start nchains seed maxblocks   (priority order)
+Q="stack w90_stack_compr compressed 16 104 25
+base w90_base_cont cont 32 101 25
+stack w90_stack_cont cont 32 102 25
+base w90_base_compr compressed 16 105 25
+frozen_half w90_fh_cont cont 32 103 0"
+nblk() { if [ -f "$1/ckpt.pkl" ]; then /workspace/hubbard/venv/bin/python -c "import pickle;print(pickle.load(open('$1/ckpt.pkl','rb'))['block'])" 2>/dev/null || echo 0; else echo 0; fi; }
 while true; do
   [ -f w90_STOP ] && exit 0
-  n=$(pgrep -fc "walk90_c01.py")
-  echo "$Q" | while read tag out start nch seed; do
+  # if any 90e walk/energy process is alive, wait
+  if pgrep -f "walk90_c01.py|energy90.py" >/dev/null || pgrep -f "run90.sh" >/dev/null; then sleep 30; continue; fi
+  launched=0
+  while read tag out start nch seed mb; do
     [ -z "$tag" ] && continue
+    b=$(nblk $out)
+    if [ "$b" -ge "$mb" ]; then touch "$out/STOP"; continue; fi
     [ -f "$out/STOP" ] && continue
-    if ! pgrep -f "walk90_c01.py $tag $out " >/dev/null && ! pgrep -f "run90.sh $tag $out " >/dev/null; then
-      if [ $(pgrep -fc "walk90_c01.py") -lt $PAR ]; then
-        mkdir -p $out
-        echo "[super] (re)launch $tag $out $(date)" >> super90.log
-        setsid nohup ./run90.sh $tag $out $start $nch $seed 10 1.2 >/dev/null 2>&1 </dev/null &
-        sleep 45
-      fi
-    fi
-  done
-  sleep 60
+    av=$(free -m | awk '/^Mem:/{print $7}')
+    if [ "$av" -lt "$MINMEM" ]; then echo "[super] wait: avail ${av} MB < ${MINMEM} $(date)" >> super90.log; launched=1; break; fi
+    mkdir -p $out
+    echo "[super] launch $tag $out $start block=$b/$mb avail=${av}MB $(date)" >> super90.log
+    MAXBLOCKS=$mb setsid nohup ./run90.sh $tag $out $start $nch $seed 10 1.2 >/dev/null 2>&1 </dev/null &
+    launched=1
+    sleep 60
+    break
+  done <<< "$Q"
+  if [ $launched -eq 0 ]; then echo "[super] queue finished $(date)" >> super90.log; exit 0; fi
+  sleep 30
 done
