@@ -22,6 +22,7 @@ struct Par{
   int ntri,nvec;                                                      // three-wave density Jastrow (tables below)
   int v9; double v9h,v9a2,v9c2,v9a1,v9c1,v9l1,v9c,v9s; int v9first,v9n;  // Gaussian path layer
   int nkdn;
+  double tcap;                                                       // limit of the three-body exponent of each electron (0: none)
 } par;
 static double kvf[256];
 static int TR[40000][5];static double TV[512][2],TC[8192];static double TK[40000][4];
@@ -98,7 +99,7 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){
   const Par&p=par;const double L=p.L,iL=1/L,Lc=p.Lc,wL2=1/(p.wLc*p.wLc),kk=2*M_PI/L;
   static thread_local AL double X[2][NP];for(int i=0;i<N;i++){X[0][i]=x[2*i];X[1][i]=x[2*i+1];}
   for(int i=N;i<NP;i++)X[0][i]=X[1][i]=0;
-  static thread_local S y[N][DIM]; S s0,s1,s2;zero(s0);zero(s1);zero(s2);sign=1;
+  static thread_local S y[N][DIM]; S s0,s1,s2,wi;zero(s0);zero(s1);zero(s2);sign=1;
   const int hasp=1,hasa=NDN>0;
   // density waves
   if(p.nG){static thread_local AL double c[NP],s[NP];
@@ -113,6 +114,7 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){
   static thread_local S Z[NZ],A[NA],F[NF],Qn[12],Vb[6][2];
   for(int i=0;i<N;i++){
     for(int a=0;a<2;a++){zero(y[i][a]);if constexpr(std::is_same_v<S,double>)y[i][a]=X[a][i];else{y[i][a].v=X[a][i];y[i][a].g[a*NP+i]=1;}}
+    if(p.tcap>0)zero(wi);
     if(p.three)for(int z=0;z<NZ;z++)zero(Z[z]); if(p.ang)for(int z=0;z<NA;z++)zero(A[z]); if(p.field)for(int z=0;z<NF;z++)zero(F[z]);if(p.nn)for(int z=0;z<12;z++)zero(Qn[z]);if(p.bf)for(int z=0;z<6;z++){zero(Vb[z][0]);zero(Vb[z][1]);}
     for(int jv=0;jv<NV;jv++){int j0=8*jv;__mmask8 off=0,same=0;for(int q=0;q<8;q++){int j=j0+q;if(j<N&&j!=i)off|=1<<q;if(j<N&&j!=i&&((j<NUP)==(i<NUP)))same|=1<<q;}
       if(!off)continue;__mmask8 anti=off&~same;
@@ -150,12 +152,14 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){
       if(p.nn){double kh=M_PI/L;Q sx=Sin(dX*kh),sy=Sin(dY*kh);Q sb=(sx*sx+sy*sy)*(N/(M_PI*M_PI));
         for(int c=0;c<6;c++){Q z=(sb-NC[c])*(1/NW[c]);Q f=Exp(z*z*(-.5))*.5;acc(Qn[c],i,jv,sel(same,f,zero_));if(hasa)acc(Qn[6+c],i,jv,sel(anti,f,zero_));}
         if(p.bf){Q vx=Sin(dX*kk)*(1/(2*M_PI)),vy=Sin(dY*kk)*(1/(2*M_PI));for(int c=0;c<3;c++){Q f=Exp(sb*(-BE[c]));Q fx=f*vx,fy=f*vy;acc(Vb[c][0],i,jv,sel(same,fx,zero_));acc(Vb[c][1],i,jv,sel(same,fy,zero_));if(hasa){acc(Vb[3+c][0],i,jv,sel(anti,fx,zero_));acc(Vb[3+c][1],i,jv,sel(anti,fy,zero_));}}}}
+      if(p.tcap>0){acc(wi,i,jv,pr1*.5);pr1=zero_;}
       // pair sums: half of every ordered pair; the one-sided accumulation below is symmetric over (i,j)
       if constexpr(std::is_same_v<S,double>){s0+=.5*hsum(pr0);s1+=.5*hsum(pr1);s2+=.5*hsum(pr2);}
       else{S*ss[3]={&s0,&s1,&s2};Q*pp[3]={&pr0,&pr1,&pr2};for(int c=0;c<3;c++){ss[c]->v+=.5*hsum(pp[c]->v);ss[c]->l+=hsum(pp[c]->l);for(int a=0;a<2;a++)ss[c]->g[a*NP+i]+=hsum(pp[c]->g[a]);}}
     }
     // per-electron nonlinear parts
-    if(p.three){for(int w=0;w<3;w++)for(int m=0;m<7;m++){const double*c=p.cq[w][m];S*z=Z+4*(7*w+m);for(int q=0;q<(m?2:1);q++){if(c[0])addmul(s1,c[0],z[q],z[q]);if(hasa){if(c[1])addmul(s1,c[1],z[q],z[2+q]);if(c[2])addmul(s1,c[2],z[2+q],z[2+q]);}}}
+    if(p.three){for(int w=0;w<3;w++)for(int m=0;m<7;m++){const double*c=p.cq[w][m];S*z=Z+4*(7*w+m);S&to=p.tcap>0?wi:s1;for(int q=0;q<(m?2:1);q++){if(c[0])addmul(to,c[0],z[q],z[q]);if(hasa){if(c[1])addmul(to,c[1],z[q],z[2+q]);if(c[2])addmul(to,c[2],z[2+q],z[2+q]);}}}
+      if(p.tcap>0)axpy(s1,p.tcap,Tanh(wi*(1/p.tcap)));
       if(p.ext){if(hasa)for(int z=0;z<21;z++){axpy(Z[4*z],1,Z[4*z+2]);axpy(Z[4*z+1],1,Z[4*z+3]);}
         const int I1[3]={0,0,1},I2[3]={1,2,2};for(int c=0;c<3;c++)for(int m=0;m<5;m++)for(int q=0;q<2;q++)addmul(s1,p.cx[c][m],Z[4*(7*I1[c]+MS5[m])+q],Z[4*(7*I2[c]+MS5[m])+q]);
         static thread_local S T[7][2];for(int w=0;w<3;w++){for(int m5=0;m5<5;m5++){int m=MS5[m5];S&a=Z[4*(7*w+m)],&b=Z[4*(7*w+m)+1];S q=a*a+b*b;double s=p.sat[w][m];S h=q*(1/(s*s))+1.;S ih=Inv(Sqrt(h))*(1/s);T[m][0]=a*ih;T[m][1]=b*ih;S qq=q*(1/(s*s))*Inv(h);addmul(s1,p.c4[w][m5],qq,qq);}

@@ -5,7 +5,7 @@ HERE=os.path.dirname(os.path.abspath(__file__));d=C.c_double;i=C.c_int
 class Par(C.Structure):
     _fields_=[('L',d),('Lc',d),('rs',d),('u',d*16*2),('eta',d*16*2),('nu',i),('neta',i),('nG',i),('G',d*2*128),('pG',d*128),('qG',d*128),('nk',i),('k',d*2*128),
      ('three',i),('w',d*3),('wLc',d),('cq',d*3*7*3),('ext',i),('cx',d*5*3),('cb',d*5*3),('c4',d*5*3),('sat',d*7*3),('ang',i),('t30',d*30),('toff',d),('tRs',d),
-     ('field',i),('cf',d*5*4),('cl',d),('c0',d),('agp',i),('nb',i),('kb',d*2*128),('sb',i*128),('bcs',d*16),('g1',d),('capw',d),('nn',i),('H',i),('nw',d*64*12),('nb_',d*64),('na',d*64),('bf',i),('bw',d*8*12),('bb',d*8),('bc',d*9*6),('ntri',i),('nvec',i),('v9',i),('v9h',d),('v9a2',d),('v9c2',d),('v9a1',d),('v9c1',d),('v9l1',d),('v9c',d),('v9s',d),('v9first',i),('v9n',i),('nkdn',i)]
+     ('field',i),('cf',d*5*4),('cl',d),('c0',d),('agp',i),('nb',i),('kb',d*2*128),('sb',i*128),('bcs',d*16),('g1',d),('capw',d),('nn',i),('H',i),('nw',d*64*12),('nb_',d*64),('na',d*64),('bf',i),('bw',d*8*12),('bb',d*8),('bc',d*9*6),('ntri',i),('nvec',i),('v9',i),('v9h',d),('v9a2',d),('v9c2',d),('v9a1',d),('v9c1',d),('v9l1',d),('v9c',d),('v9s',d),('v9first',i),('v9n',i),('nkdn',i),('tcap',d)]
 def fill(a,v): 
     v=np.asarray(v,float); b=np.ctypeslib.as_array(a); b[...]=0; b[tuple(slice(0,s) for s in v.shape)]=v
 MS=(1,2,3,4,6);WS=(1.2,2.,3.);sat=lambda m,w:3*np.exp(-.5*(2/w)**2)*(2/w)**m
@@ -80,6 +80,7 @@ def sjb(P,inst,p):
     else:
         base(P,nu,nd,rs,p['u_par'],p['u_anti'],p['eta_par'],p['eta_anti'],p['p'])
         three(P,n,rs,p['c3'],'spin' if len(p['c3'])==60 else 'blind')
+        if 'tcap' in p: P.tcap=float(p['tcap']);assert not {'cext','field'}&set(p)
         if 'cext' in p: ext(P,n,p['cext'])
         if 'agp_bcs' in p:
             h=half(10);e=[a*a+b*b for a,b in h];occ=(nu-1)//2;up=sorted({z for z in e if z>e[occ-1]})[:len(p['agp_bcs'])];kb=[(g,-1) for g in h[:occ]]+[(g,up.index(z)) for g,z in zip(h,e) if z in up]

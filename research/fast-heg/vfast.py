@@ -82,6 +82,7 @@ def _hostlp(x):
 def collect(model, variables, *a, **k):
     r = _col(model, variables, *a, **k)
     if not KG: r['logpsi'] = _pieces(r['logpsi'])
+    global _L; import fcntl; _L = open('gates_kg.lock' if KG else 'gates.lock', 'w'); fcntl.flock(_L, fcntl.LOCK_EX)   # one run at a time in the gates of each kind: they need several GB
     if KG:       # a plain host function: jitted callbacks of this size can hang on one core
         ENTRY.append(jax.jit(CT.logpsi_fn(model, variables))); r['logpsi'] = _hostlp
     return r
