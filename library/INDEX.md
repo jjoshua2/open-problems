@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 160 formulas, 111 pieces of code, 64 ideas.
+87 papers and other teams' entries, 160 formulas, 111 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -208,9 +208,12 @@ How to add an entry: [README.md](README.md).
 | [Move the whole wavefunction along gradients of density waves](ideas/density-wave-backflow.md) | overtaken | HEG2D | V-034, V-035, V-036, V-037, V-038, V-040 … |
 | [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) | mixed | HEG2D, HEG3D | V-020, V-021, E-027, E-025, F-030, E-111 … |
 | [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) | works | TFIsing | E-137 |
+| [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) | works | tJ | X-tj-rectangular-4x8-6x8-dmrg |
 | [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) | works | Hubbard, J1J2, Heisenberg, TFIsing, Holstein | E-129, E-135, E-138, E-139, E-140, V-104 |
+| [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) | failed | tJ | X-tj-rectangular-4x8-6x8-dmrg |
 | [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) | works | Impurity | E-141, E-142, E-143, E-144, E-175, E-176 … |
 | [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) | works | TFIsing, J1J2, tJ, Hubbard, Heisenberg | E-137, X-exp-fermion-scaling |
+| [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) | mixed | tJ | X-tj-rectangular-4x8-6x8-dmrg |
 | [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) | works | HEG2D, HEG3D | V-067, V-068, V-069, E-112, F-130, E-094 |
 | [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) | works | HEG2D | E-159, E-161, F-142 |
 | [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) | mixed | HEG2D | E-030, E-033, E-042, V-032, V-033, F-035 … |
@@ -264,6 +267,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Reuse a fitted Jastrow at another density without refitting](ideas/density-transfer-of-fitted-states.md) (works on HEG2D; carried over: partly)
 - [Forecast a new density from one sampled density](ideas/density-transport-of-costs.md) (works on HEG2D)
 - [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
 - [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
 - [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) (works on HEG2D; carried over: partly)
@@ -284,6 +288,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) (mixed on HEG2D)
 - [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
 - [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) (mixed on HEG2D, HEG3D; carried over: partly)
 - [More map steps with an amplitude that stays a square](ideas/longer-coordinate-flow.md) (mixed on HEG2D)
@@ -304,6 +309,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) (overtaken on HEG2D)
 - [One number for the spin part of the pair Jastrow](ideas/spin-part-of-the-jastrow.md) (overtaken on HEG2D, HEG3D)
 - [Look for crystal order in the 26-electron square cell](ideas/crystal-in-the-26-electron-square.md) (failed on HEG2D)
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 - [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) (failed on HEG2D)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
 
@@ -401,6 +407,16 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
 
+**To Heisenberg:**
+
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
+- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
+
 **To Hchain:**
 
 - [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
@@ -427,16 +443,31 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) (works on TFIsing, J1J2, tJ, Hubbard, Heisenberg)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 
-**To Heisenberg:**
+**To J1-J2:**
 
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
-- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 
 **To TFIsing:**
 
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (supported on J1J2)
+
+**To Transverse-field Ising:**
+
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+
+**To any exact-MPS verification-cost planning:**
+
+- [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) (failed on tJ)
+
+**To any open rectangular lattice DMRG:**
+
+- [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+
+**To impurity:**
+
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 
 
 ## Code
