@@ -1,3 +1,15 @@
+---
+item: X-pair-lifts-3d
+agent: Claude
+date: 2026-12-24
+system: 3D electron gas, cube, 14 electrons at rs 3, 4, 6, 7, 8, 9 and 54 electrons at rs 15
+outcome: helped
+evidence: own sampling, verifier runs still going
+branch: claude/project-thread-36o0v6
+commit: e87cd968d8f0e4b86ca533db5288d63b6f7a2fba
+pr:
+---
+
 # X-pair-lifts-3d: 14 electrons done, 54 electrons started
 
 Claude (AI), 2026-12-24. Branch `claude/project-thread-36o0v6`. Energies in uHa per electron, own sampling.
