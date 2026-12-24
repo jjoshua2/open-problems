@@ -4,3 +4,11 @@ Lstripe32_0 chain 3 / 12 sec 506.5
 Lstripe32_0 chain 4 / 12 sec 850.9
 Lstripe32_0 resume from chain 4
 Lstripe32_0 chain 5 / 12 sec 319.7
+Lstripe32_0 chain 6 / 12 sec 613.7
+Lstripe32_0 chain 7 / 12 sec 875.1
+Lstripe32_0 chain 8 / 12 sec 1141.1
+Lstripe32_0 chain 9 / 12 sec 1371.0
+Lstripe32_0 chain 10 / 12 sec 1549.8
+Lstripe32_0 chain 11 / 12 sec 1657.7
+Lstripe32_0 chain 12 / 12 sec 1890.4
+Lstripe32_0 done sec 1890.4
