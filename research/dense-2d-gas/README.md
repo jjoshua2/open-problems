@@ -69,6 +69,8 @@ S0 is the exact structure factor of the free electrons in that cell, so shell ef
 - **Frozen walkers.** One walker stuck next to a node spoiled a whole 114-electron fit. They are now replaced during warm-up and dropped if they never move.
 - **The verifier's finite-difference step is fixed at 0.0001 bohr.** In dense cells it is not small compared with the closest opposite-spin pair, where psi has its kink. One of our runs at 42 electrons, rs 0.5 failed that check. In our own test of 512 samples the largest gaps all sat on pairs closer than 0.03 bohr, and the rest agreed to 1e-6.
 
+- **Memory at 114 electrons.** The verifier's continuity check evaluates 4,096 configurations at once, which needs about 15 GB for this state. `fastverify.py` takes them 256 at a time. The arithmetic is the same.
+
 ## Files
 
 | File | What it does |
@@ -80,3 +82,4 @@ S0 is the exact structure factor of the free electrons in that cell, so shell ef
 | `laws.py`, `lawtest.py`, `base.py`, `laws/` | pair functions per shell, the laws, their tests and the states they were read from |
 | `mp2.py`, `mp3.py` | second and third order |
 | `export.py`, `fastverify.py`, `fdtest.py`, `verifier/` | checkpoint export with checks, verifier runs, the finite-difference test, scorecards |
+| `reflog.py` | reference values for the verifier's `logpsi-check`: magnitude from the C++ kernels, sign from a separate numpy version |

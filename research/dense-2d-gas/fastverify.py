@@ -25,6 +25,10 @@ def _host(cell,ewald):
 src=inspect.getsource(CT.collect)
 for a,b in (("    eloc = jax.jit(local_energy_parts_fn(model, variables, cell, ewald, method))\n","    eloc = _host(cell, ewald)\n"),("    run = jax.jit(run, static_argnums=4)\n","    run = _runner(cell, n_chains, moves)\n")):
     assert src.count(a)==1; src=src.replace(a,b)
+if G.n>58:   # memory: the kinetic_paths and continuity gates take fewer configurations at a time; same arithmetic
+    from qrec_verify import molecule as MO
+    kp=MO.kinetic_paths; MO.kinetic_paths=lambda *a,**k: kp(*a,**dict(k,chunk=2))
+    cg=inspect.getsource(CT.continuity_gates); assert cg.count('chunk=4096')==1; exec(compile(cg.replace('chunk=4096','chunk=256'),'continuity in batches','exec'),CT.__dict__)
 CT.__dict__.update(_runner=_runner,_host=_host); exec(compile(src,'collect with kernels','exec'),CT.__dict__)
 ev=CT.evaluate
 def evaluate(*a,**k): r=ev(*a,**k); r['evaluator']="verifier's evaluate(); C++ kernels for log|psi| in the moves and for the kinetic energy"; return r
