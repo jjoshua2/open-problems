@@ -50,3 +50,15 @@ Note: triangular lattice starts have very low log|psi| (-645), so the equilibriu
 - w90_base_cont reached block 25/25 at 21:24 ET with log|psi| still rising (mean 23.06, median 27.2), so it was extended to 35 blocks.
 - super90.sh was restarted at 21:28 ET with base maxblocks 35. w90_stack_cont had started at 21:25 ET and was paused after block 1 by touching w90_stack_cont/STOP (checkpoint kept). When w90_base_cont plateaus, remove w90_stack_cont/STOP so the supervisor resumes it.
 - At block 31: mean 28.24, median 29.9; chain 27 still lagging at -21.7. No 90e energies scored yet.
+
+## Update 2026-12-23 ~22:24 ET (Hubbard)
+- w90_base_cont reached block 35 at 21:47 ET: mean log|psi| 30.08, median 32.09, chain 27 still at -15.2. Still rising, so extended to 45, then 50, then 55, then 65 blocks.
+  Block 45: mean 33.96, median 33.41 (median flat 33.0-33.4 over blocks 40-45, mean still +0.3/block).
+  Block 50: mean 35.37, median 34.95. Block 55 (22:21 ET): mean 36.83, median 36.90, lowest chain 13.5, no chain below -10.
+  Still rising ~0.3 per block in both mean and median; not plateaued. Split R-hat of log|psi| blocks 45-55 is 6.26, blocks 50-55 is 7.83.
+  Chain ordering is persistent (Spearman rank correlation of per-chain log|psi| between blocks 50 and 55 is 0.95): chains mix very slowly.
+  Crowding stays equilibrium-like (median nn ~40 bohr, spread ~0.015).
+- At 21:48:03 ET, between block 35 finishing and the limit being raised, the old supervisor launched w90_base_compr (compressed start) for one block:
+  it went from block 1 to block 2 (log|psi| -8049 -> -8004), then was stopped; it is now held by w90_base_compr/STOP. Still one 90e process at a time apart from that ~1 minute.
+- w90_stack_cont still paused at block 1 (STOP set). No 90e energies scored yet. Claim stays open.
+- Resume: super90.sh runs w90_base_cont to 65; check plateau with lag90.py / rhat90.py before releasing w90_stack_cont.

@@ -1,4 +1,4 @@
-== w90_base_cont blocks 31 chains 32
+== w90_base_cont blocks 55 chains 32
 block  1 mean    -3.95 median   -0.74 min   -130.2 n<-10  9 n<-50  2 lag_idx [3, 5, 10, 13, 19, 20, 23, 27, 31]
 block  2 mean    -2.62 median    0.18 min   -127.3 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
 block  3 mean    -0.93 median    2.07 min   -124.9 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
@@ -30,15 +30,42 @@ block 28 mean    25.65 median   28.45 min    -29.9 n<-10  1 n<-50  0 lag_idx [27
 block 29 mean    26.49 median   28.16 min    -25.0 n<-10  1 n<-50  0 lag_idx [27]
 block 30 mean    27.24 median   29.43 min    -26.0 n<-10  1 n<-50  0 lag_idx [27]
 block 31 mean    28.24 median   29.91 min    -21.7 n<-10  1 n<-50  0 lag_idx [27]
-last block: equilibrated chains (log|psi|>-10): 31 mean over them 29.85
-
-w90_base_cont blocks 20 - 31 split R-hat log|psi| all chains: 6.5649
-  excluding chains with last log|psi| <= -10: 31 chains, R-hat 4.9463 excluded [27]
-w90_base_cont blocks 25 - 31 split R-hat log|psi| all chains: 9.8843
-  excluding chains with last log|psi| <= -10: 31 chains, R-hat 7.6317 excluded [27]
-
-reference old baseline walk block 26: [19.395, 37.748, 0.0, 0.0, 3.25, 0.96] lp -5.4
-== w90_base_cont blocks 31
+block 32 mean    28.62 median   31.18 min    -20.1 n<-10  1 n<-50  0 lag_idx [27]
+block 33 mean    29.47 median   31.83 min    -19.5 n<-10  1 n<-50  0 lag_idx [27]
+block 34 mean    29.85 median   31.89 min    -18.9 n<-10  1 n<-50  0 lag_idx [27]
+block 35 mean    30.08 median   32.09 min    -15.2 n<-10  1 n<-50  0 lag_idx [27]
+block 36 mean    30.36 median   31.83 min    -14.1 n<-10  1 n<-50  0 lag_idx [27]
+block 37 mean    30.76 median   32.41 min    -14.1 n<-10  1 n<-50  0 lag_idx [27]
+block 38 mean    31.35 median   32.37 min     -9.8 n<-10  0 n<-50  0 lag_idx []
+block 39 mean    31.66 median   32.43 min     -7.9 n<-10  0 n<-50  0 lag_idx []
+block 40 mean    32.31 median   33.36 min     -5.4 n<-10  0 n<-50  0 lag_idx []
+block 41 mean    32.69 median   33.39 min     -5.3 n<-10  0 n<-50  0 lag_idx []
+block 42 mean    32.90 median   32.93 min     -1.3 n<-10  0 n<-50  0 lag_idx []
+block 43 mean    33.54 median   33.19 min      0.2 n<-10  0 n<-50  0 lag_idx []
+block 44 mean    33.81 median   33.45 min      2.7 n<-10  0 n<-50  0 lag_idx []
+block 45 mean    33.96 median   33.41 min      3.5 n<-10  0 n<-50  0 lag_idx []
+block 46 mean    34.47 median   33.95 min      3.7 n<-10  0 n<-50  0 lag_idx []
+block 47 mean    34.82 median   35.22 min      7.6 n<-10  0 n<-50  0 lag_idx []
+block 48 mean    34.91 median   34.95 min     10.3 n<-10  0 n<-50  0 lag_idx []
+block 49 mean    34.88 median   35.12 min      8.9 n<-10  0 n<-50  0 lag_idx []
+block 50 mean    35.37 median   34.95 min      7.5 n<-10  0 n<-50  0 lag_idx []
+block 51 mean    35.61 median   35.30 min      7.9 n<-10  0 n<-50  0 lag_idx []
+block 52 mean    35.99 median   35.95 min      9.3 n<-10  0 n<-50  0 lag_idx []
+block 53 mean    36.08 median   36.08 min     11.9 n<-10  0 n<-50  0 lag_idx []
+block 54 mean    36.45 median   35.84 min     12.5 n<-10  0 n<-50  0 lag_idx []
+block 55 mean    36.83 median   36.90 min     13.5 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 36.83
+w90_base_cont blocks 20 - 35 split R-hat log|psi| all chains: 5.5675
+  excluding chains with last log|psi| <= -10: 31 chains, R-hat 4.1204 excluded [27]
+w90_base_cont blocks 35 - 45 split R-hat log|psi| all chains: 6.9918
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 6.9918 excluded []
+w90_base_cont blocks 40 - 50 split R-hat log|psi| all chains: 6.4519
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 6.4519 excluded []
+w90_base_cont blocks 45 - 55 split R-hat log|psi| all chains: 6.2568
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 6.2568 excluded []
+w90_base_cont blocks 50 - 55 split R-hat log|psi| all chains: 7.8270
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 7.8270 excluded []
+== w90_base_cont blocks 55
 3 [20.074, 37.916, 0.0, 0.0, 2.688, 0.037] mean log|psi| -0.93
 6 [19.19, 38.226, 0.0, 0.0, 2.438, 0.035] mean log|psi| 3.75
 9 [18.433, 38.512, 0.0, 0.0, 2.938, 0.032] mean log|psi| 7.46
@@ -49,10 +76,43 @@ reference old baseline walk block 26: [19.395, 37.748, 0.0, 0.0, 3.25, 0.96] lp 
 24 [21.518, 39.293, 0.0, 0.0, 1.906, 0.024] mean log|psi| 22.57
 27 [20.227, 39.615, 0.0, 0.0, 2.125, 0.023] mean log|psi| 24.59
 30 [20.774, 39.638, 0.0, 0.062, 1.844, 0.021] mean log|psi| 27.24
-31 [21.513, 39.624, 0.0, 0.0, 1.844, 0.02] mean log|psi| 28.24
+33 [20.42, 39.83, 0.0, 0.0, 1.594, 0.02] mean log|psi| 29.47
+36 [20.374, 39.736, 0.0, 0.062, 1.562, 0.017] mean log|psi| 30.36
+39 [20.861, 39.888, 0.0, 0.0, 1.875, 0.017] mean log|psi| 31.66
+42 [21.433, 39.996, 0.0, 0.0, 1.781, 0.016] mean log|psi| 32.90
+45 [20.739, 39.925, 0.0, 0.0, 1.562, 0.015] mean log|psi| 33.96
+48 [21.149, 39.876, 0.0, 0.0, 1.312, 0.015] mean log|psi| 34.91
+51 [21.565, 40.454, 0.0, 0.0, 1.438, 0.015] mean log|psi| 35.61
+54 [21.088, 40.27, 0.0, 0.0, 1.688, 0.015] mean log|psi| 36.45
+55 [20.287, 40.223, 0.0, 0.062, 1.562, 0.015] mean log|psi| 36.83
 == w90_stack_cont blocks 1
 1 [19.323, 37.786, 0.0, 0.0, 3.031, 0.039] mean log|psi| 3.30
-
 == w90_stack_cont blocks 1 chains 32
 block  1 mean     3.30 median    7.59 min   -122.5 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
 last block: equilibrated chains (log|psi|>-10): 26 mean over them 14.22
+31 lowest4 [-21.7   3.4  13.2  17.9] q25 25.2 med 29.91 mean 28.24 max 45.3 sd 12.22
+32 lowest4 [-20.1   5.1  16.3  17.7] q25 26.4 med 31.18 mean 28.62 max 45.9 sd 11.77
+33 lowest4 [-19.5   8.6  19.1  20.2] q25 26.8 med 31.83 mean 29.47 max 46.3 sd 11.45
+34 lowest4 [-18.9  12.   19.1  20. ] q25 28.0 med 31.89 mean 29.85 max 45.1 sd 11.13
+35 lowest4 [-15.2  12.8  19.7  20.1] q25 27.6 med 32.09 mean 30.08 max 44.4 sd 10.58
+36 lowest4 [-14.1  13.8  19.7  20.5] q25 28.0 med 31.83 mean 30.36 max 44.4 sd 10.40
+37 lowest4 [-14.1  15.6  17.1  18.2] q25 28.6 med 32.41 mean 30.76 max 44.4 sd 10.52
+38 lowest4 [-9.8 16.8 17.2 19. ] q25 28.7 med 32.37 mean 31.35 max 44.9 sd 10.13
+39 lowest4 [-7.9 16.  18.2 19.9] q25 30.6 med 32.43 mean 31.66 max 44.9 sd 9.80
+40 lowest4 [-5.4 17.8 19.5 23.1] q25 30.5 med 33.36 mean 32.31 max 44.9 sd 9.27
+41 lowest4 [-5.3 19.3 19.3 25. ] q25 30.6 med 33.39 mean 32.69 max 45.8 sd 9.23
+42 lowest4 [-1.3 19.6 19.7 26.3] q25 30.0 med 32.93 mean 32.90 max 46.5 sd 8.75
+43 lowest4 [ 0.2 19.8 21.3 26.9] q25 30.9 med 33.19 mean 33.54 max 47.0 sd 8.53
+44 lowest4 [ 2.7 19.6 21.6 26.4] q25 31.3 med 33.45 mean 33.81 max 48.4 sd 8.32
+45 lowest4 [ 3.5 20.2 21.8 27.1] q25 31.5 med 33.41 mean 33.96 max 49.2 sd 8.32
+46 lowest4 [ 3.7 22.2 22.6 26.1] q25 32.0 med 33.95 mean 34.47 max 49.8 sd 8.39
+47 lowest4 [ 7.6 23.4 23.6 24.1] q25 31.7 med 35.22 mean 34.82 max 49.5 sd 7.96
+48 lowest4 [10.3 20.  22.9 24.2] q25 32.2 med 34.95 mean 34.91 max 50.8 sd 8.03
+49 lowest4 [ 8.9 20.5 22.3 22.8] q25 31.9 med 35.12 mean 34.88 max 49.7 sd 8.28
+50 lowest4 [ 7.5 21.5 21.8 23.5] q25 31.4 med 34.95 mean 35.37 max 51.3 sd 8.81
+51 lowest4 [ 7.9 19.6 21.9 23.5] q25 31.4 med 35.30 mean 35.61 max 51.8 sd 9.03
+52 lowest4 [ 9.3 21.5 22.2 26.4] q25 32.9 med 35.95 mean 35.99 max 50.9 sd 8.68
+53 lowest4 [11.9 23.3 24.3 26.5] q25 32.9 med 36.08 mean 36.08 max 50.4 sd 8.00
+54 lowest4 [12.5 22.  23.9 27.5] q25 33.5 med 35.84 mean 36.45 max 52.8 sd 8.13
+55 lowest4 [13.5 22.  24.6 28.1] q25 34.1 med 36.90 mean 36.83 max 50.8 sd 7.81
+spearman chain log|psi| block 50 vs 55: 0.946

@@ -1,0 +1,4 @@
+block 1 sweeps 10 acc 0.5 lps -8049.03 lpb -8049.03 lpb_min -8082.1 nn 4.6 minnn 1.5 ncl 1.0 rss_mb 627 sec 131
+resume block 1 sweeps 10
+resume block 1 sweeps 10
+block 2 sweeps 20 acc 0.444 lps -8003.58 lpb -8003.58 lpb_min -8052.0 nn 2.9 minnn 0.6 ncl 1.0 rss_mb 645 sec 36

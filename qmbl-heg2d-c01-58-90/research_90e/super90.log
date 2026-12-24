@@ -13,3 +13,12 @@
 [super] launch base w90_base_cont cont block=9/25 avail=12521MB Wed Dec 23 20:36:37 EST 2026
 [super] launch stack w90_stack_cont cont block=0/25 avail=9947MB Wed Dec 23 21:25:11 EST 2026
 [super] launch base w90_base_cont cont block=25/35 avail=9985MB Wed Dec 23 21:28:02 EST 2026
+[super] launch base w90_base_compr compressed block=1/25 avail=11976MB Wed Dec 23 21:48:03 EST 2026
+[super] launch base w90_base_cont cont block=35/45 avail=12135MB Wed Dec 23 21:49:06 EST 2026
+[super] queue finished Wed Dec 23 22:02:07 EST 2026
+[super] launch base w90_base_cont cont block=45/50 avail=9239MB Wed Dec 23 22:02:20 EST 2026
+[super] queue finished Wed Dec 23 22:08:21 EST 2026
+[super] queue finished Wed Dec 23 22:09:04 EST 2026
+[super] launch base w90_base_cont cont block=50/55 avail=11312MB Wed Dec 23 22:09:50 EST 2026
+[super] queue finished Wed Dec 23 22:21:51 EST 2026
+[super] launch base w90_base_cont cont block=55/65 avail=10888MB Wed Dec 23 22:21:56 EST 2026
