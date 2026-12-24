@@ -13,3 +13,21 @@ A90 start VMC (24 chains, 12 draws, 40 burn, seed 109, start near sites): -5557.
 
 ## Next
 Find why MH drifts (compare sampled vs near-site configurations: displacements, defects, acceptance), then evaluate the three starts, SR-train, crowded/compressed-start checks.
+
+## Checkpoint 2 (2026-12-24 09:00 ET, Hubbard): A90 drift diagnosed, density-scaled start Dula found, SR started
+
+Sampler check: diag/trace.py runs the same MH sweep (2*(lp_new-lp_old), Gaussian proposal, fractional wrap) at rs=90 with A90 (= PR #250 params). 8 chains, sweeps >= 60: mean of snapshot means -8457.68 uHa/e (PR #250 fresh VMC -8456.95 +- 1.43). Sampler is correct; stored lp equals recomputed logpsi (lpdrift 0).
+
+Cause of A90 drift at rs125: parameter scaling, not the sampler. A90 final configs sit on the sites (assigned displacement ~50-60 bohr, no vacancies) but have kinetic T ~ +470..600 uHa/e vs ~60..390 for fresh near-site configs (diag/diag2), i.e. the rs90 pair Jastrow is too weak at rs125. B90la (alpha shift only) is worse: displacement grows to 155 and E becomes positive (+16000 by sweep 90).
+
+Start traces at rs125 (8 chains, mean of snapshot means over sweeps >= 50):
+- Dula = A90 with u_par *= 125/90 and log_alpha -= 1.5 ln(125/90): -6234.05, stable (disp ~55). Best start.
+- Du = u_par *= 125/90 only: -6206.99, stable.
+- Cext (linear rs extrapolation): -6206.9, stable.
+- Dusu = u_par *= sqrt(125/90) + alpha shift: ~-6140, drifts.
+- A90: ~-5200..-5500 and still drifting; B90la: diverges.
+
+SR: diag/train2.py = SVD-truncated damped SR (S modes < 1e-3 eig_max dropped; metric G + damp*S, damp 0.04), CAP 0.01 on the SR norm, reweighted line search over r, r/2, r/4 accepting only ESS > 0.5 and lower reweighted E; checkpoint each round to ckpt/sr_dula.npz (params, walkers x, RNG key, step) and ckpt/sr_dula_rNNN.npz.
+Round 1 from Dula (32 chains x 8 draws): E -6234.25 +- 2.13 (chain SE), sd 22.5, 10 modes kept, accepted r 0.367, reweighted E -6234.58, ESS 1.00. First round ~20 min including compiles. Resume: `MORE=1 python train2.py ckpt/sr_dula.npz N` from the research dir (script lives in diag/, run with it on path or copy up).
+
+Not done: SR convergence, fresh 64-chain VMC, crowded/compressed-start checks, 3-body term, packaging, verifier. Listed -6243.09(3), projected -6259.2 uHa/e.

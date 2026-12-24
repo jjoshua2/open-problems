@@ -1,0 +1,1 @@
+round   1 E   -6234.25 +-   2.13 sd   22.5 modes 10 q 0.0273 r 3.67e-01 rewE -6234.58 ess 1.00 trials [(np.float64(0.36687), -6234.58, np.float64(1.0)), (np.float64(0.18343), -6234.42, np.float64(1.0)), (np.float64(0.09172), -6234.34, np.float64(1.0))] acc 0.53 [1215s]
