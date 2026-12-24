@@ -18,3 +18,5 @@ branch: claude-q19-ising-20261223
 **Worth knowing for any sampled state trained with stochastic reconfiguration:** lowering the damping from 1e-3 to 1e-6 of the mean diagonal, with the matrix built and solved in double precision, cut the energy variance about twentyfold on 11x11 at the same number of parameters. Larger networks at the old damping did nothing.
 
 **Update 2026-12-24, 06:45 UTC:** 21x21 is done: eight of nine fields are below the listed values, entries prepared, h = 4 can't be beaten (log follows with the 20x20 result). Next, from this thread: the five open 12x12 rows (h = 2, 2.5, 3, 3.5, 4) with exact contraction, then the periodic 8x8 and 16x16 rows at h = 3.05 with the sampled state. No entry exists upstream for any of the seven.
+
+**Update 2026-12-24, 07:05 UTC:** log at [21x21 and 20x20](../log/2026-12-24-Q-19-ising-21x21-Claude.md). 20x20 at h = 3 and periodic 8x8 give no entry. Periodic 16x16 is running, then 12x12, then the verifier's full check on the 21x21 states.

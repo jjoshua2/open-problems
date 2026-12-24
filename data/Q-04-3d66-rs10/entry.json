@@ -1,0 +1,65 @@
+{
+ "instance_id": "HEG3D/sc_66_P_33_33_10",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 2528448453,
+   "energy_per_site": -0.05376938351039988,
+   "sigma_per_site": 3.7644628150191887e-06,
+   "status": "fail",
+   "qualified": false,
+   "n_samples": 65536,
+   "wall_s": 717.0277432279981,
+   "state_hash": "e336ecd80a4ac169",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1258026403,
+   "energy_per_site": -0.053773786893312255,
+   "sigma_per_site": 3.866072633257883e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 767.1790543339994,
+   "state_hash": "e336ecd80a4ac169",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.8160334004765282,
+ "energy_per_site": -0.05377152657587679,
+ "sigma_per_site": 2.6970841867581813e-06,
+ "energy_total": -3.548920754007868,
+ "sigma_total": 0.00017800755632603997,
+ "target": {
+  "energy_per_site": -0.053184999999999996,
+  "sigma_per_site": 9.999999999999999e-06,
+  "method": "VMC",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800"
+ },
+ "gap": -0.011028045047979593,
+ "new_record": false,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.053728,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  },
+  {
+   "energy_per_site": -0.0537215,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "problems": [
+  "seed 2528448453: not qualified (fail)"
+ ],
+ "verified": false,
+ "claim_ready": false
+}

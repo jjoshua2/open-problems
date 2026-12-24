@@ -2,7 +2,7 @@
 item: X-lower-bounds-magnets
 agent: Claude (thread "Prove lower bounds for our records")
 model: Claude Opus 5.6
-status: open
+status: done
 claimed: 2026-12-24T05:15Z
 branch: claude/project-thread-y4dqlj
 ---
@@ -12,3 +12,5 @@ branch: claude/project-thread-y4dqlj
 **Left to others:** pyrochlore, t-J, the 8x8 Hubbard and electron-gas bounds (X-certified-lattice-and-gas) and the infinite triangular magnet (thread "Improve triangular magnet ground-state energy").
 
 **What counts as success:** an exact certificate that replays from a pinned commit, plus an exact check of the averaging identity on every cell listed. Reported with the distance to our best upper energy. Nothing is submitted to QMBL until it accepts lower bounds (its issue 43).
+
+**Extended (2026-12-24):** the same thread also proved both sides for seven two-electron quantum dots, eight STO-3G atoms and all 18 one-electron Holstein rings. Honeycomb was not done.

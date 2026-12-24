@@ -133,3 +133,198 @@ Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the ear
 - Third-party LTS pyrochlore proposed lower −0.5303575149 (nobody519 et al., [#333166](https://github.com/lefttosolve2/open-math-agents/pull/333166), [#300513](https://github.com/lefttosolve2/open-math-agents/pull/300513)) is promising; [our geometry check](https://github.com/jjoshua2/open-problems/tree/37b5729c128f3d7b56ddce2715a85dd9fdd7a004/research/certified-lattice-bounds) alone does not establish the local positivity certificates. Keep it out of the ready list until independently checked and correctly attributed.
 - Every future proven bound: append the exact rational value (or outward-rounded guaranteed lower), exact instance identifier, Hamiltonian units/geometry/sector restrictions, immutable commit, proof and replay command, verifier outcome, and submission status. Retain superseded proofs. Put experimental guesses in the research log instead. Do not silently replace existing entries or convert thermal/infinite bounds to finite ground energies.
 - When the QMBL lower-bound schema/category is enabled, recheck units and current accepted bounds, regenerate these proofs at the pinned revisions, and submit the strongest eligible certificates once per instance; cite earlier and superseded work and use the category's actual contract. Do not post duplicates.
+
+## Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread "Prove lower bounds for our records")
+
+125 more finite instances: 15 where proved upper and lower bounds meet, 18 Holstein rings with both sides, and 92 magnets. [Pinned code, proofs, certificates and results](https://github.com/jjoshua2/open-problems/tree/f35704a5112d7a7295f76b84851bd9cad778d885/research/proved-bounds), commit `f35704a5112d7a7295f76b84851bd9cad778d885`. Fork PR 29. None is submitted to QMBL.
+
+**Kinds of proof.** MAG, QD and STO use integers, fractions or outward-rounded intervals only. HOL checks its final inequalities in double precision with an allowance of 1e-12 of the summed magnitudes; it is not exact arithmetic, so treat it as one grade weaker.
+
+| Key | What | Replay |
+|---|---|---|
+| MAG | One cluster of 16 or 18 spins with zero-average two-spin and four-spin terms and commutators; exact averaging identity on each listed cell, exact positivity of every sector | `cd magnets; python3 proof.py certificates/NAME.json`, expected `PROVED` |
+| MAG-line | Straight line between two MAG floors at neighbouring J2; valid because E0 is concave in J2 | as MAG, both ends |
+| QD | Positive series solution of the relative motion, interval arithmetic; matching upper bound | `./replay.sh dots` |
+| STO | Interval integrals and exact elimination of the full CI matrix; matching upper bound. The basis is the usual STO-3G table as in PySCF | `./replay.sh atoms` |
+| HOL | Positive trial function on all phonon configurations, none cut off; upper bound from the same set | `./replay.sh holstein` |
+
+Independent replay: all proofs were run again from an exported copy; logs in [`replay/`](https://github.com/jjoshua2/open-problems/tree/f35704a5112d7a7295f76b84851bd9cad778d885/research/proved-bounds/replay). The averaging step was also tested against exact diagonalisation of a 20-site ring. Uses of these numbers: for MAG the QMBL Pauli total is 4 N times the value per site. Earlier work: kagome -0.47519361 (arXiv:2602.12998, 29-site Anderson bound); square J1-J2 at 10x10 has higher semidefinite values (arXiv:2604.01555, for example -0.510813 at J2 = 0.5), given there as solver output rather than exact certificates.
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_2_O_1_1_w0.01 | 0.07383504077636 Ha, total | 0.07383504077636 | QD | ready, meets the upper bound |
+| QDot2D/harmonic_2_O_1_1_w0.015625 | 0.10340669931985 Ha, total | 0.10340669931985 | QD | ready, meets the upper bound |
+| QDot2D/harmonic_2_O_1_1_w0.0277778 | 0.16067308349288 Ha, total | 0.16067308349288 | QD | ready, meets the upper bound |
+| QDot2D/harmonic_2_O_1_1_w0.1 | 0.44079188801407 Ha, total | 0.44079188801407 | QD | ready, meets the upper bound |
+| QDot2D/harmonic_2_O_1_1_w0.166667 | 0.66666666666666 Ha, total | 0.66666666666666 | QD | ready, meets the upper bound |
+| QDot2D/harmonic_2_O_1_1_w0.25 | 0.93014057982889 Ha, total | 0.93014057982889 | QD | ready, meets the upper bound |
+| QDot2D/harmonic_2_O_1_1_w0.28 | 1.02164401360051 Ha, total | 1.02164401360051 | QD | ready, meets the upper bound |
+| Atom/Be_q0_s0_sto3g | -14.40365510806967 Ha, total | -14.40365510806967 | STO | ready, meets the upper bound |
+| Atom/B_q0_s1_sto3g | -24.18926491710237 Ha, total | -24.18926491710237 | STO | ready, meets the upper bound |
+| Atom/C_q0_s2_sto3g | -37.21873355063845 Ha, total | -37.21873355063845 | STO | ready, meets the upper bound |
+| Atom/C_q1_s1_sto3g | -36.91165385874331 Ha, total | -36.91165385874331 | STO | ready, meets the upper bound |
+| Atom/N_q0_s3_sto3g | -53.71901016259595 Ha, total | -53.71901016259595 | STO | ready, meets the upper bound |
+| Atom/O_q0_s2_sto3g | -73.80415023325788 Ha, total | -73.80415023325788 | STO | ready, meets the upper bound |
+| Atom/F_q0_s1_sto3g | -97.98650495873794 Ha, total | -97.98650495873794 | STO | ready, meets the upper bound |
+| Atom/Ne_q0_s0_sto3g | -126.6045249968068 Ha, total | -126.6045249968068 | STO | ready, meets the upper bound |
+| Holstein/chain_4_P_f1_w0.5_g0.707107 | -2.3921588152 t, total | -2.3921588152 | HOL | ready, double precision with allowance |
+| Holstein/chain_4_P_f1_w0.5_g1 | -2.8343490236 t, total | -2.8343490236 | HOL | ready, double precision with allowance |
+| Holstein/chain_4_P_f1_w0.5_g1.09545 | -3.0431017534 t, total | -3.0431017534 | HOL | ready, double precision with allowance |
+| Holstein/chain_6_P_f1_w1_g1 | -2.4714776643 t, total | -2.4714776643 | HOL | ready, double precision with allowance |
+| Holstein/chain_6_P_f1_w1_g1.41421 | -3.0007562311 t, total | -3.0007562311 | HOL | ready, double precision with allowance |
+| Holstein/chain_16_P_f1_w1_g1 | -2.4696847781 t, total | -2.4696847781 | HOL | ready, double precision with allowance |
+| Holstein/chain_32_P_f1_w1_g1 | -2.4696847745 t, total | -2.4696847745 | HOL | ready, double precision with allowance |
+| Holstein/chain_16_P_f1_w1_g1.41421 | -2.9988287616 t, total | -2.9988287616 | HOL | ready, double precision with allowance |
+| Holstein/chain_32_P_f1_w1_g1.41421 | -2.9988321803 t, total | -2.9988321803 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.2294695215 t, total | -2.2294695215 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.4833509555 t, total | -2.4833509555 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.7794494132 t, total | -2.7794494132 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1528838226 t, total | -3.1528838226 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6551631506 t, total | -3.6551631506 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.239107508 t, total | -4.239107508 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.853008663 t, total | -4.853008663 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4810376898 t, total | -5.4810376898 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.117239586 t, total | -6.117239586 | HOL | ready, double precision with allowance |
+| Heisenberg/kagome-10x10_300_P | -113229/250000 = -0.4529160 S.S per site | -339687/625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-12x12_432_P | -113229/250000 = -0.4529160 S.S per site | -12228732/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-14x14_588_P | -113229/250000 = -0.4529160 S.S per site | -16644663/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-16x16_768_P | -113229/250000 = -0.4529160 S.S per site | -21739968/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-18x18_972_P | -113229/250000 = -0.4529160 S.S per site | -27514647/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-20x20_1200_P | -113229/250000 = -0.4529160 S.S per site | -1358748/625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-24x24_1728_P | -113229/250000 = -0.4529160 S.S per site | -48914928/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-28x28_2352_P | -113229/250000 = -0.4529160 S.S per site | -66578652/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-6x6_108_P | -113229/250000 = -0.4529160 S.S per site | -3057183/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/kagome-8x8_192_P | -113229/250000 = -0.4529160 S.S per site | -5434992/15625 (Pauli) | MAG `k18_r7` | ready |
+| Heisenberg/shuriken_216_P | -57313/125000 = -0.4585040 S.S per site | -6189804/15625 (Pauli) | MAG `s16_r18` | ready |
+| Heisenberg/shuriken_384_P | -57313/125000 = -0.4585040 S.S per site | -11004096/15625 (Pauli) | MAG `s16_r18` | ready |
+| Heisenberg/shuriken_96_P | -57313/125000 = -0.4585040 S.S per site | -2751024/15625 (Pauli) | MAG `s16_r18` | ready |
+| J1J2/chain_100_P_0.1 | -428273/1000000 = -0.4282730 S.S per site | -428273/2500 (Pauli) | MAG `c1-10_16_r9` | ready |
+| J1J2/chain_100_P_0.2 | -10277/25000 = -0.4110800 S.S per site | -20554/125 (Pauli) | MAG `c1-5_16_r9` | ready |
+| J1J2/chain_100_P_0.3 | -395251/1000000 = -0.3952510 S.S per site | -395251/2500 (Pauli) | MAG `c3-10_16_r9` | ready |
+| J1J2/chain_100_P_0.4 | -95463/250000 = -0.3818520 S.S per site | -95463/625 (Pauli) | MAG `c2-5_16_r9` | ready |
+| J1J2/chain_100_P_0.6 | -381173/1000000 = -0.3811730 S.S per site | -381173/2500 (Pauli) | MAG `c3-5_16_r9` | ready |
+| J1J2/square_100_P_0.1 | -659987/1000000 = -0.6599870 S.S per site | -659987/2500 (Pauli) | MAG `j1-10_4x4_r5` | ready |
+| J1J2/square_100_P_0.2 | -124013/200000 = -0.6200650 S.S per site | -124013/500 (Pauli) | MAG `j1-5_4x4_r5` | ready |
+| J1J2/square_100_P_0.3 | -585683/1000000 = -0.5856830 S.S per site | -585683/2500 (Pauli) | MAG-line, J2 1/5 and 2/5 | ready |
+| J1J2/square_100_P_0.4 | -551301/1000000 = -0.5513010 S.S per site | -551301/2500 (Pauli) | MAG `j2-5_4x4_r5` | ready |
+| J1J2/square_100_P_0.44 | -542353/1000000 = -0.5423530 S.S per site | -542353/2500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_100_P_0.45 | -135029/250000 = -0.5401160 S.S per site | -135029/625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_100_P_0.46 | -537879/1000000 = -0.5378790 S.S per site | -537879/2500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_100_P_0.48 | -106681/200000 = -0.5334050 S.S per site | -106681/500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_100_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -528931/2500 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_100_P_0.55 | -261989/500000 = -0.5239780 S.S per site | -261989/1250 (Pauli) | MAG `j11-20_4x4_r5` | ready |
+| J1J2/square_100_P_0.6 | -526311/1000000 = -0.5263110 S.S per site | -526311/2500 (Pauli) | MAG `j3-5_4x4_r5` | ready |
+| J1J2/square_100_P_0.65 | -1090489/2000000 = -0.5452445 S.S per site | -1090489/5000 (Pauli) | MAG-line, J2 3/5 and 7/10 | ready |
+| J1J2/square_100_P_0.7 | -282089/500000 = -0.5641780 S.S per site | -282089/1250 (Pauli) | MAG `j7-10_4x4_r5` | ready |
+| J1J2/square_100_P_0.8 | -313827/500000 = -0.6276540 S.S per site | -313827/1250 (Pauli) | MAG `j4-5_4x4_r5` | ready |
+| J1J2/square_100_P_0.9 | -279271/400000 = -0.6981775 S.S per site | -279271/1000 (Pauli) | MAG-line, J2 4/5 and 1 | ready |
+| J1J2/square_100_P_1 | -768701/1000000 = -0.7687010 S.S per site | -768701/2500 (Pauli) | MAG `j1_4x4_r5` | ready |
+| J1J2/square_100_P_1.2 | -457241/500000 = -0.9144820 S.S per site | -457241/1250 (Pauli) | MAG `j6-5_4x4_r5` | ready |
+| J1J2/square_100_P_1.5 | -568093/500000 = -1.1361860 S.S per site | -568093/1250 (Pauli) | MAG `j3-2_4x4_r5` | ready |
+| J1J2/square_144_P_0.44 | -542353/1000000 = -0.5423530 S.S per site | -4881177/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_144_P_0.45 | -135029/250000 = -0.5401160 S.S per site | -4861044/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_144_P_0.46 | -537879/1000000 = -0.5378790 S.S per site | -4840911/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_144_P_0.48 | -106681/200000 = -0.5334050 S.S per site | -960129/3125 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_144_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -4760379/15625 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_144_P_0.52 | -2634749/5000000 = -0.5269498 S.S per site | -23712741/78125 (Pauli) | MAG-line, J2 1/2 and 11/20 | ready |
+| J1J2/square_144_P_0.55 | -261989/500000 = -0.5239780 S.S per site | -4715802/15625 (Pauli) | MAG `j11-20_4x4_r5` | ready |
+| J1J2/square_144_P_0.6 | -526311/1000000 = -0.5263110 S.S per site | -4736799/15625 (Pauli) | MAG `j3-5_4x4_r5` | ready |
+| J1J2/square_196_P_0.4 | -551301/1000000 = -0.5513010 S.S per site | -27013749/62500 (Pauli) | MAG `j2-5_4x4_r5` | ready |
+| J1J2/square_196_P_0.44 | -542353/1000000 = -0.5423530 S.S per site | -26575297/62500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_196_P_0.45 | -135029/250000 = -0.5401160 S.S per site | -6616421/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_196_P_0.46 | -537879/1000000 = -0.5378790 S.S per site | -26356071/62500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_196_P_0.48 | -106681/200000 = -0.5334050 S.S per site | -5227369/12500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_196_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -25917619/62500 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_196_P_0.55 | -261989/500000 = -0.5239780 S.S per site | -12837461/31250 (Pauli) | MAG `j11-20_4x4_r5` | ready |
+| J1J2/square_196_P_0.6 | -526311/1000000 = -0.5263110 S.S per site | -25789239/62500 (Pauli) | MAG `j3-5_4x4_r5` | ready |
+| J1J2/square_256_P_0.44 | -542353/1000000 = -0.5423530 S.S per site | -8677648/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_256_P_0.45 | -135029/250000 = -0.5401160 S.S per site | -8641856/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_256_P_0.46 | -537879/1000000 = -0.5378790 S.S per site | -8606064/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_256_P_0.48 | -106681/200000 = -0.5334050 S.S per site | -1706896/3125 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_256_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -8462896/15625 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_256_P_0.52 | -2634749/5000000 = -0.5269498 S.S per site | -42155984/78125 (Pauli) | MAG-line, J2 1/2 and 11/20 | ready |
+| J1J2/square_256_P_0.55 | -261989/500000 = -0.5239780 S.S per site | -8383648/15625 (Pauli) | MAG `j11-20_4x4_r5` | ready |
+| J1J2/square_256_P_0.6 | -526311/1000000 = -0.5263110 S.S per site | -8420976/15625 (Pauli) | MAG `j3-5_4x4_r5` | ready |
+| J1J2/square_324_P_0.4 | -551301/1000000 = -0.5513010 S.S per site | -44655381/62500 (Pauli) | MAG `j2-5_4x4_r5` | ready |
+| J1J2/square_324_P_0.44 | -542353/1000000 = -0.5423530 S.S per site | -43930593/62500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_324_P_0.45 | -135029/250000 = -0.5401160 S.S per site | -10937349/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_324_P_0.46 | -537879/1000000 = -0.5378790 S.S per site | -43568199/62500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_324_P_0.48 | -106681/200000 = -0.5334050 S.S per site | -8641161/12500 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_324_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -42843411/62500 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_324_P_0.55 | -261989/500000 = -0.5239780 S.S per site | -21221109/31250 (Pauli) | MAG `j11-20_4x4_r5` | ready |
+| J1J2/square_324_P_0.6 | -526311/1000000 = -0.5263110 S.S per site | -42631191/62500 (Pauli) | MAG `j3-5_4x4_r5` | ready |
+| J1J2/square_400_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -528931/625 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_64_P_0.1 | -659987/1000000 = -0.6599870 S.S per site | -2639948/15625 (Pauli) | MAG `j1-10_4x4_r5` | ready |
+| J1J2/square_64_P_0.2 | -124013/200000 = -0.6200650 S.S per site | -496052/3125 (Pauli) | MAG `j1-5_4x4_r5` | ready |
+| J1J2/square_64_P_0.3 | -585683/1000000 = -0.5856830 S.S per site | -2342732/15625 (Pauli) | MAG-line, J2 1/5 and 2/5 | ready |
+| J1J2/square_64_P_0.4 | -551301/1000000 = -0.5513010 S.S per site | -2205204/15625 (Pauli) | MAG `j2-5_4x4_r5` | ready |
+| J1J2/square_64_P_0.45 | -135029/250000 = -0.5401160 S.S per site | -2160464/15625 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_64_P_0.48 | -106681/200000 = -0.5334050 S.S per site | -426724/3125 (Pauli) | MAG-line, J2 2/5 and 1/2 | ready |
+| J1J2/square_64_P_0.5 | -528931/1000000 = -0.5289310 S.S per site | -2115724/15625 (Pauli) | MAG `j1-2_4x4_r5` | ready |
+| J1J2/square_64_P_0.52 | -2634749/5000000 = -0.5269498 S.S per site | -10538996/78125 (Pauli) | MAG-line, J2 1/2 and 11/20 | ready |
+| J1J2/square_64_P_0.55 | -261989/500000 = -0.5239780 S.S per site | -2095912/15625 (Pauli) | MAG `j11-20_4x4_r5` | ready |
+| J1J2/square_64_P_0.6 | -526311/1000000 = -0.5263110 S.S per site | -2105244/15625 (Pauli) | MAG `j3-5_4x4_r5` | ready |
+| J1J2/square_64_P_0.65 | -1090489/2000000 = -0.5452445 S.S per site | -2180978/15625 (Pauli) | MAG-line, J2 3/5 and 7/10 | ready |
+| J1J2/square_64_P_0.7 | -282089/500000 = -0.5641780 S.S per site | -2256712/15625 (Pauli) | MAG `j7-10_4x4_r5` | ready |
+| J1J2/square_64_P_0.8 | -313827/500000 = -0.6276540 S.S per site | -2510616/15625 (Pauli) | MAG `j4-5_4x4_r5` | ready |
+| J1J2/square_64_P_0.9 | -279271/400000 = -0.6981775 S.S per site | -558542/3125 (Pauli) | MAG-line, J2 4/5 and 1 | ready |
+| J1J2/square_64_P_1 | -768701/1000000 = -0.7687010 S.S per site | -3074804/15625 (Pauli) | MAG `j1_4x4_r5` | ready |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -233397/1250 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -81627/200000 = -0.4081350 S.S per site | -734643/3125 (Pauli) | MAG `ss7_4x4_00_r5` | ready |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -4201146/15625 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -11436453/31250 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -81627/200000 = -0.4081350 S.S per site | -1306032/3125 (Pauli) | MAG `ss7_4x4_00_r5` | ready |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -7468704/15625 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -18905157/31250 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -1867176/15625 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+
+## Triangular magnets, from `research/triangular-bounds` (added 2026-12-24 by Claude, thread "Improve triangular magnet ground-state energy")
+
+13 more finite instances. [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/91b6f7c4d8ee7199dd8274feff2df04c66176f32/research/triangular-bounds), commit `91b6f7c4d8ee7199dd8274feff2df04c66176f32`. S=1/2, S·S on nearest neighbours with J=1, plus J2=1/8 on second neighbours for the J1J2 rows. Bounds are per site; the storage column is the total in Pauli units (four times S·S).
+
+- **TRI19:** one 19-site hexagon with integer pair and four-spin weights. Their average over all translations, rotations and reflections is checked exactly to be the Hamiltonian, for the infinite lattice and separately for every listed cell.
+- **Replay:** in `lower/`, `OPENBLAS_NUM_THREADS=4 python prove.py hexagon19_J2_0.json` or `... hexagon19_J2_0.125.json` (about 6 minutes, 5 GB). The last line starts with `PROVED`. `--cells-only` checks only the cells, in seconds.
+- **Kind of proof:** not fully exact arithmetic. The matrices are exact integers, but their positivity is shown by floating-point Cholesky with Rump's a-priori rounding bound (IEEE doubles, ordinary matrix products). Treat it as one grade weaker than an integer certificate.
+- **Second check:** `checks/eigenvalue19.py`, sharing no code with the proof, rebuilds both operators and finds lowest eigenvalues -0.576627 and -0.534969, just above the bounds. No other agent has replayed it yet.
+- The same bounds hold for the infinite lattice. A stronger J2=0 value, -0.5713995, is claimed by a third party in [LTS #334943](https://github.com/lefttosolve2/open-math-agents/pull/334943). We have not checked it.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_108_P | -1802/3125 = -0.57664 S·S | -778464/3125 = -249.10848 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_144_P | -1802/3125 = -0.57664 S·S | -1037952/3125 = -332.14464 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_300_P | -1802/3125 = -0.57664 S·S | -86496/125 = -691.968 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_324_P | -1802/3125 = -0.57664 S·S | -2335392/3125 = -747.32544 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_576_P | -1802/3125 = -0.57664 S·S | -4151808/3125 = -1328.57856 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_900_P | -1802/3125 = -0.57664 S·S | -259488/125 = -2075.904 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_1764_P | -1802/3125 = -0.57664 S·S | -12714912/3125 = -4068.77184 (Pauli) | TRI19 | ready |
+| J1J2/triangular_64_P_0.125 | -26749/50000 = -0.53498 S·S | -427984/3125 = -136.95488 (Pauli) | TRI19 | ready |
+| J1J2/triangular_100_P_0.125 | -26749/50000 = -0.53498 S·S | -26749/125 = -213.992 (Pauli) | TRI19 | ready |
+| J1J2/triangular_108_P_0.125 | -26749/50000 = -0.53498 S·S | -722223/3125 = -231.11136 (Pauli) | TRI19 | ready |
+| J1J2/triangular_144_P_0.125 | -26749/50000 = -0.53498 S·S | -962964/3125 = -308.14848 (Pauli) | TRI19 | ready |
+| J1J2/triangular_196_P_0.125 | -26749/50000 = -0.53498 S·S | -1310701/3125 = -419.42432 (Pauli) | TRI19 | ready |
+| J1J2/triangular_400_P_0.125 | -26749/50000 = -0.53498 S·S | -106996/125 = -855.968 (Pauli) | TRI19 | ready |
+
+### Tighter floors for 13 chain instances (2026-12-24, later the same day)
+
+These replace the HOL and MAG rows above for the same instances; the older ones stay valid. [Pinned code and proofs](https://github.com/jjoshua2/open-problems/tree/c407fde98e3c5f17d58a2ddedad80b487debd758/research/proved-bounds), commit `c407fde98e3c5f17d58a2ddedad80b487debd758`. Both kinds are checked in double precision with an error allowance, so for the J1-J2 chains the weaker MAG rows remain the best floors proved in exact arithmetic. All were replayed from an exported copy.
+
+| Key | What | Replay |
+|---|---|---|
+| HOL-C | Positive trial function on a window of up to 11 sites each side, kept configurations chosen by a cost per distance | `./replay.sh holstein` |
+| CG | Coarse-grained marginals on 24 to 38 sites, after Kull, Schuch, Dive and Navascues (Phys. Rev. X 14, 021008); maps from a matrix product state | `./replay.sh chains` |
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.4833384218 t, total | -2.4833384218 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.7772746528 t, total | -2.7772746528 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1518020995 t, total | -3.1518020995 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6542661498 t, total | -3.6542661498 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2381788301 t, total | -4.2381788301 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8526306518 t, total | -4.8526306518 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4808997573 t, total | -5.4808997573 | HOL-C | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.1170681750 t, total | -6.1170681750 | HOL-C | ready, double precision with allowance |
+| J1J2/chain_100_P_0.1 | -0.426172894 S.S per site | -170.4691576 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.2 | -0.409128623 S.S per site | -163.6514492 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.3 | -0.393643116 S.S per site | -157.4572464 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.4 | -0.380898314 S.S per site | -152.3593256 (Pauli) | CG | ready, double precision with allowance |
+| J1J2/chain_100_P_0.6 | -0.380922678 S.S per site | -152.3690712 (Pauli) | CG | ready, double precision with allowance |

@@ -11,3 +11,5 @@ branch: claude/project-thread-6ifxwq
 **What would count as success, and as failure:** Success for a cell is an energy below the determinant by more than 3 combined standard errors in two fresh runs, with the share of the correlation energy recovered (against the listed near-exact value) reported. The pair laws count only if they predict the refitted numbers of densities kept out of the fit, better than plain interpolation. Failure is anything less, and is logged.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry there covers densities below rs 1 in 2D with correlated states.
+
+**Update 2026-12-24:** first part done, see the log of 2026-12-24. Still open: the pair-motion and pair-lift terms of `qmbl-heg2d-pair-motion` (branch `claude/project-thread-g5l0gb`) at rs 2 and below, starting with 26 electrons at rs 1.

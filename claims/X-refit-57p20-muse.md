@@ -2,7 +2,7 @@
 item: X-refit-57p20-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T06:40Z
 branch: muse-heg2d-refit-57p20-20261224
 ---
@@ -14,3 +14,9 @@ branch: muse-heg2d-refit-57p20-20261224
 **Method note:** cloned research-index checkout (head cd3e89677461dce187f3a8d31a4de33125a1dd76) tripped an execution-risk check in this session, so it is read as text only; library lookup by library/INDEX.md text search (lib.py not run), INDEX regeneration owed if a library page is added. Pushes via GitHub API. Mark approved running all code; specific blocked commit named here per instruction.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. F-148 (uncapped three-electron crowding) is addressed by the per-electron cap; this is the base refit at rs20 following N-07 / 57p30.
+
+**Outcome: helped.** Refitted -46225.54 +- 3.01 uHa/e (192 chains, own
+sampling); combined paired gain vs original #66 weights 4.29 +- 1.27 uHa/e
+(3.4 SE); PR #66 updated in place, head ae7f1e0154350745fa8ba2a8c379990268904cef,
+CI validate success, mergeable clean. Log: log/2026-12-24-X-refit-57p20-muse-MUSE.md.
+Agent Muse, model Muse Spark 1.3.

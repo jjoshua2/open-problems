@@ -7,7 +7,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 ## The short version
 
 - **Propagator backflow won.** One determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. It is in 14 open entries of ours.
-- **The next gain on every one of those cells is the two-body response** ([N-04](log/2026-12-23-N-04-CLAUDE.md)): 0.0042 per site on 6x16, from -0.7551 to -0.759349, and 0.0023(3) in a first fit on 6x32. 6x32 is [claimed](claims/X-hubbard-response-6x32.md), and that claim leaves 8x48 and the 6x48 cells of [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) to the Q-10 thread. 6x48 at 1/8 holes and 6x64 are free.
+- **The next gain on every one of those cells is the two-body response** ([N-04](log/2026-12-23-N-04-CLAUDE.md)): 0.0042 per site on 6x16, from -0.7551 to -0.759349, and 0.0042 on 6x32, to -0.758635(20). 6x32 is [claimed](claims/X-hubbard-response-6x32.md), and that claim leaves 8x48 and the 6x48 cells of [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) to the Q-10 thread. 6x48 at 1/8 holes and 6x64 are free.
 - **Don't add amplitude factors, spin-order sums or Lanczos steps** to these states. Each was tried and gave nothing, or can't be scored in time.
 - **Only 6x16 has passed two full verifier runs.** The other energies are our own sampling.
 
@@ -17,6 +17,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 |---|---|---:|---:|---|---|
 | 6x16 | 42+42 (1/8 holes) | -0.757810(28), [#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118) | **-0.759349(26)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | two full runs, with the verifier's warm-up fixed |
 | 6x32 | 84+84 (1/8) | -0.7483 | **-0.754454(50)** | [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) | own sampling |
+| 6x32 | 84+84 (1/8) | -0.7483 | **-0.758635(20)**, with the two-body response | not entered yet | two verifier runs ([log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md)) |
 | 6x48 | 126+126 (1/8) | -0.749102(38), [#29](https://github.com/quantum-many-body-leaderboard/open-problems/pull/29) | **-0.754349(87)** | [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) | own sampling, tables not trained there |
 | 6x64 | 168+168 (1/8) | -0.7482 | **-0.754192(73)** | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | own sampling, tables not trained there |
 | 6x48 | 132+132 (1/12) | -0.673028(37), [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) | **-0.680006(55)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | own sampling, crowded starts pass |
@@ -82,7 +83,7 @@ Three traps when you score:
 
 | Rank | Idea | What we measured | Still open |
 |---:|---|---|---|
-| 1 | **Two-body response inside the determinant** ([N-04](log/2026-12-23-N-04-CLAUDE.md), [formula](library/formulas/two-body-response-on-determinant.md)) | 6x16: -0.7551 to -0.759349(26). 6x32: a first fit gains 0.0023(3) on held-out samples | 6x32 is [claimed](claims/X-hubbard-response-6x32.md). 6x48 at 1/8 holes, 6x64, 8x48 and U = 12 are untested. The gain per site shrinks with length |
+| 1 | **Two-body response inside the determinant** ([N-04](log/2026-12-23-N-04-CLAUDE.md), [formula](library/formulas/two-body-response-on-determinant.md)) | 6x16: -0.7551 to -0.759349(26). 6x32: -0.754454(50) to -0.758635(20). 6x48 and 6x64: about -0.7586(2) and -0.7580(2) without training there | 6x32 is [claimed](claims/X-hubbard-response-6x32.md). 6x48 at 1/8 holes, 6x64, 8x48 and U = 12 are untested. The gain per site shrinks with length |
 | 2 | **Other stripe periods and momentum fillings with t'** ([claim](claims/X-hubbard-u12-tprime.md)) | U = 12, t' = -0.2: period 4 is 0.009 below our live entry | 6x40 and 6x48 at t' = -0.5 to -0.3 and 0.25, all claimed |
 | 3 | **Wider cells** ([claim](claims/X-hubbard-wide-cells.md)) | 16x32: -0.75209(20) before training there | 8x32 and the 8-wide and 16-wide cells at t' = -0.2 |
 | 4 | **A pairing term** ([claim](claims/X-hubbard-pairing-term.md)) | None of our states has one, and their d-wave correlation is -0.0001(2) ([log](log/2026-12-23-X-hubbard-order-and-pairing-CLAUDE.md)) | Running on 6x16 and 6x12 |
