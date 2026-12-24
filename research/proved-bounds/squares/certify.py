@@ -2,6 +2,7 @@
 
     python3 certify.py square 10 1/2 12/25 9/20        J1 = 1 and these J2
     python3 certify.py shastry 12 7/10 4/5             dimer coupling 1 and these J
+    python3 certify.py polish square 10 1/2            improve stored certificates
 """
 import os
 import sys
@@ -13,9 +14,10 @@ import proof
 import solve
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GRID = 2.0**-28
-COLD = ((1e-1, 150), (3e-2, 200), (1e-2, 300), (3e-3, 300), (1e-3, 450))
-WARM = ((1e-2, 200), (3e-3, 300), (1e-3, 450))
+GRID = 2.0**-30
+COLD = ((3e-2, 250), (1e-2, 300), (3e-3, 300), (1e-3, 200))
+WARM = ((1e-2, 200), (3e-3, 300), (1e-3, 200))
+POLISH = 300
 
 
 def problem(kind, L, value, log=print, **choice):
@@ -28,12 +30,12 @@ def problem(kind, L, value, log=print, **choice):
 
 def pack(path, Z, lam):
     rows = [np.rint((z + z.T)[np.tril_indices(len(z))] / (2 * GRID)).astype(np.int32) for Zb in Z for z in Zb]
-    np.savez_compressed(path, z=np.concatenate(rows), lam=lam)
+    np.savez_compressed(path, z=np.concatenate(rows), lam=lam, grid=GRID)
 
 
 def unpack(path, P):
     data = np.load(path, allow_pickle=False)
-    z, i, Z = data["z"] * GRID, 0, []
+    z, i, Z = data["z"] * float(data["grid"]), 0, []
     for b in P.blocks:
         Z.append([])
         for _ in b.k:
@@ -64,6 +66,9 @@ def replay(kind, L, value, log=print, solver=None, **choice):
 
 
 if __name__ == "__main__":
+    again = sys.argv[1] == "polish"
+    if again:
+        del sys.argv[1]
     kind, L = sys.argv[1], int(sys.argv[2])
     os.makedirs(os.path.join(HERE, "certificates"), exist_ok=True)
     w = None
@@ -72,6 +77,11 @@ if __name__ == "__main__":
         P = problem(kind, L, value, log=lambda *a, **k: None)
         S = solve.Solver(P)
         print(name(kind, L, value), len(P.keys), "moments, set up in", round(time.time() - start), "s", flush=True)
+        path = os.path.join(HERE, "certificates", name(kind, L, value) + ".npz")
+        if again:
+            pack(path, *S.polish(*unpack(path, P), POLISH))
+            replay(kind, L, value, solver=S)
+            continue
         plan = COLD if w is None else WARM
         for i, (rho, steps) in enumerate(plan):
             if i:
@@ -79,8 +89,9 @@ if __name__ == "__main__":
                 w = S.w
             S.rho = rho
             S.run(steps, memory=20, every=steps, w=w)
-        Z, lam = S.result()
-        pack(os.path.join(HERE, "certificates", name(kind, L, value) + ".npz"), Z, lam)
+        s = S.s, S.u
+        pack(path, *S.polish(*S.result(), POLISH))
+        S.s, S.u = s
         replay(kind, L, value, solver=S)
         S.change(WARM[0][0])
         w = S.w

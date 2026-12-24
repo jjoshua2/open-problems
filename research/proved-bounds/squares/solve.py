@@ -87,6 +87,18 @@ class Solver:
                 best = low, new, lam
         return best
 
+    def polish(self, Z, lam, steps):
+        """Alternate between exactly matching the energy and positive matrices; recovers most of the lift."""
+        P = self.P
+        for _ in range(steps):
+            w = self.flat(Z)
+            self.lib.split(len(self.size), ptr(self.size), ptr(self.start), ptr(w), ptr(self.buffer), *self.lapack)
+            Z = self.view(self.buffer.copy())
+            y, nu = self.solve(floor(P, Z, lam)[1][1:], np.zeros(self.e))
+            Z = [[a + b for a, b in zip(x, s)] for x, s in zip(Z, P.blocks_of(np.concatenate([[0.0], y])))]
+            lam = lam + nu * self.eq_scale
+        return Z, lam
+
     def step(self, w, relax):
         """One Douglas-Rachford step on w = S + U."""
         P = self.P
