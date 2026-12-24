@@ -142,6 +142,8 @@ def two_kinds(p, like=0.5):
             v = np.concatenate([v[:, :G], v], 1)
         elif a == 'h' and k != a:
             v = np.concatenate([like * v, (1 - like) * v])
+        elif a == 'D' and k != a and not len(v):  # no rows: only the size changes
+            v = np.zeros((0, sum(p[b + k[1:]].size * (2 if b == 'e' else 4) for b in 'eEBCAL')))
         elif a == 'D' and k != a:  # every row holds e, E, B, C, A, L
             shapes = [p[b + k[1:]].shape for b in 'eEBCAL']
             parts = np.split(v, np.cumsum([np.prod(b, dtype=int) for b in shapes])[:-1], 1)

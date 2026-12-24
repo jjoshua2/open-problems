@@ -38,6 +38,7 @@ def cases():
         ('triangular 12+12, moves with the order around, from the second round on', q('triangular', 12, 12, 40), 2, 1, dict(rounds=3, K=6, shells=2, gr=2, lr=2, first=1)),
         ('bcc 9+7, moves with the order of the whole cell, its square', q('bcc', 9, 7, 80), 1, 0, dict(rounds=2, K=5, shells=2, gr=3, lr=2, first=1)),
         ('sc 1+7, moves with the order around, its square', q('sc', 1, 7, 30), 1, 0, dict(rounds=3, K=5, shells=2, gr=3, lr=2, first=1)),
+        ('bcc 9+7 crystal, one determinant', q('bcc', 9, 7, 80), 1, 0, dict(rounds=2, K=5, shells=2, gr=3, lr=2, first=1)),
         ('fcc 14 alike, one round, no sums', q('fcc', 14, 0, 30), 1, 0, dict(rounds=1, K=5, shells=2, gr=0, lr=0, first=1)),
     ]:
         c = state.Cell(ins['lattice'], ins['params']['N_up'] + ins['params']['N_dn'])
@@ -45,7 +46,9 @@ def cases():
         nup, ndn = ins['params']['N_up'], ins['params']['N_dn']
         spins, most = 1 + (ndn > 0), max(nup, ndn)
         p['wave'] = np.stack([mixed(c, rng, most) if extra < nup else engine.orbitals(c, most)] * spins)
-        for w, count in zip(p['wave'], (nup, ndn)):
+        if 'one determinant' in name:  # of all electrons; other orbitals for the rows of the down electrons
+            p |= {'joint': 1, 'wave': np.stack([mixed(c, rng, c.n) for _ in range(2)])}
+        for w, count in zip(p['wave'], (nup, ndn) if 'joint' not in p else ()):
             w[count:] = 0
         if extra < nup:
             p['lattice'] = np.linalg.inv(c.k[: c.dim] if c.dim == 2 and ins['lattice'] != 'square' else np.eye(c.dim) * 2 * np.pi * 2 / c.box).T * 2 * np.pi

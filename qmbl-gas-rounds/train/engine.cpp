@@ -47,7 +47,8 @@ struct Net {
   int nq = 0; vector<double> Fs, cq;  // transfers; for each width exp(-s q^2) 2 / volume; numbers of the law
   double kap, self; vector<double> gw; vector<int> gi; int gmax[D]; // Ewald
   vector<double> tab; double tabh;    // erfc(kap r)
-  int nsp(int s) const { return s ? n - nup : nup; }
+  bool joint = false; // one determinant of all electrons, each spin with its own waves in every orbital
+  int nsp(int s) const { return joint ? n : s ? n - nup : nup; } int dets() const { return joint ? 1 : 1 + (nup < n); }
   int round_size() const { return C * K + G * (G + 1) + L * (L + 1) / 2 + G + 4 * G * G + L * G + wq * (wq + 1) / 2 + 3 * wq * G + wq * (wq + 2); }
   double reach() const { return std::max(std::max(std::min(rg, (first + gr + 1) * H_), wq ? wide : 0.), gated ? span : 0.); } // of the sums over neighbours
   int before() const { return NT + 2 * ns + 3 * nps * (2 * S + 1) + (nq ? NB * NS : 0); }
@@ -154,8 +155,9 @@ struct Walk {
     x.resize(D * S), Y.resize(D * S), F.resize(D * S), lam.resize(D * S);
   }
   bool same(int i, int j) const { return (i < N.nup) == (j < N.nup); }
-  double cusp(int i, int j) const { return N.rs * (same(i, j) ? (D == 3 ? 1. / 4 : 1. / 3) : (D == 3 ? 1. / 2 : 1.)); }
-  double csize(int i, int j) const { return (same(i, j) ? 2.4 : 1.5) / std::sqrt(N.rs); }
+  bool alike(int i, int j) const { return same(i, j) || (N.joint && N.C == 1); }  // one determinant and one kind of partners: the same contact term for all pairs
+  double cusp(int i, int j) const { return N.rs * (alike(i, j) ? (D == 3 ? 1. / 4 : 1. / 3) : (D == 3 ? 1. / 2 : 1.)); }
+  double csize(int i, int j) const { return (alike(i, j) ? 2.4 : 1.5) / std::sqrt(N.rs); }
   int kind(int i, int part) const { return N.C == 1 ? 0 : ((i >= N.nup) != part); } // of partners in block `part`
   struct Near { int at, ct; const int *id; const double *nr, *ne[D]; };
   Near near(const Stage &q, int i, int part) const { // partners in one block: the short list, or everybody where most are within reach
@@ -242,26 +244,28 @@ struct Walk {
   // orbital j of electron i: sum over its waves q of mix(x) cos(q y_i + phase); derivatives over y
   vector<double> oc[2], os[2]; // cos and sin of the waves
   void orbitals(int s, int lv, vector<double> &M, vector<double> *d1, vector<double> *d2) {
-    const Net::Orb &q = N.orb[s]; const int m = N.nsp(s), lo = s ? N.nup : 0, Sm = (m + 7) / 8 * 8, n1 = lv ? D : 0, n2 = lv > 1 ? D2 : 0;
-    static thread_local vector<double> t; t.assign((1 + n1 + n2) * m * Sm, 0.); oc[s].resize(q.nq * Sm), os[s].resize(q.nq * Sm); // rows: orbitals
+    const int m = N.nsp(s), lo = s ? N.nup : 0, Sm = (m + 7) / 8 * 8, n1 = lv ? D : 0, n2 = lv > 1 ? D2 : 0;
+    static thread_local vector<double> t; t.assign((1 + n1 + n2) * m * Sm, 0.);
+    for (int h = s; h < (N.joint ? 2 : s + 1); h++) { const Net::Orb &q = N.orb[h]; const int i0 = N.joint && h ? N.nup : 0, i1 = N.joint && !h ? N.nup : m; oc[h].resize(q.nq * Sm), os[h].resize(q.nq * Sm); // rows: orbitals
     for (int u = 0, e = 0; u < q.nq; u++) {
-      const double *K = &q.q[u * D]; double *cs = &oc[s][u * Sm], *sn = &os[s][u * Sm];
-      IVDEP for (int i = 0; i < m; i++) { double a = 0; for (int c = 0; c < D; c++) a += K[c] * Y[c * S + lo + i]; cs[i] = std::cos(a), sn[i] = std::sin(a); }
+      const double *K = &q.q[u * D]; double *cs = &oc[h][u * Sm], *sn = &os[h][u * Sm];
+      IVDEP for (int i = i0; i < i1; i++) { double a = 0; for (int c = 0; c < D; c++) a += K[c] * Y[c * S + lo + i]; cs[i] = std::cos(a), sn[i] = std::sin(a); }
       for (; e < q.ne && q.iq[e] == u; e++) {
         const double a = q.w[e] * q.ec[e], b = q.w[e] * q.es[e];
-        double *o = &t[q.col[e] * Sm]; const size_t next = (size_t)m * Sm; IVDEP for (int i = 0; i < m; i++) o[i] += a * cs[i] + b * sn[i];
-        for (int c = 0; c < n1; c++) { double *g = o + (1 + c) * next; const double x1 = K[c] * b, x2 = -K[c] * a; IVDEP for (int i = 0; i < m; i++) g[i] += x1 * cs[i] + x2 * sn[i]; }
-        if (n2) for (int c = 0, l = 0; c < D; c++) for (int d = c; d < D; d++, l++) { double *g = o + (1 + D + l) * next; const double x1 = -K[c] * K[d] * a, x2 = -K[c] * K[d] * b; IVDEP for (int i = 0; i < m; i++) g[i] += x1 * cs[i] + x2 * sn[i]; }
+        double *o = &t[q.col[e] * Sm]; const size_t next = (size_t)m * Sm; IVDEP for (int i = i0; i < i1; i++) o[i] += a * cs[i] + b * sn[i];
+        for (int c = 0; c < n1; c++) { double *g = o + (1 + c) * next; const double x1 = K[c] * b, x2 = -K[c] * a; IVDEP for (int i = i0; i < i1; i++) g[i] += x1 * cs[i] + x2 * sn[i]; }
+        if (n2) for (int c = 0, l = 0; c < D; c++) for (int d = c; d < D; d++, l++) { double *g = o + (1 + D + l) * next; const double x1 = -K[c] * K[d] * a, x2 = -K[c] * K[d] * b; IVDEP for (int i = i0; i < i1; i++) g[i] += x1 * cs[i] + x2 * sn[i]; }
       }
-    }
+    } }
     M.assign(m * Sm, 0.); if (n1) d1->assign(n1 * m * Sm, 0.); if (n2) d2->assign(n2 * m * Sm, 0.);
     for (int l = 0; l < 1 + n1 + n2; l++) { const double *in = &t[(size_t)l * m * Sm]; double *out = l == 0 ? &M[0] : l <= n1 ? &(*d1)[(l - 1) * m * Sm] : &(*d2)[(l - 1 - n1) * m * Sm];
       for (int a = 0; a < m; a += 16) for (int j = 0; j < m; j++) for (int i = a; i < std::min(m, a + 16); i++) out[i * Sm + j] = in[j * Sm + i]; }
   }
   void mixing(int s, double *o) const { // derivatives of log|det| over the mixing numbers; M: the inverse
-    const Net::Orb &q = N.orb[s]; const int m = N.nsp(s), Sm = (m + 7) / 8 * 8;
-    for (int e = 0; e < q.ne; e++) if (q.w0[e] < 1) { const double *cs = &oc[s][q.iq[e] * Sm], *sn = &os[s][q.iq[e] * Sm], *y = &M[s][q.col[e] * Sm], a = q.ec[e], b = q.es[e]; double t = 0; IVDEP for (int i = 0; i < m; i++) t += (a * cs[i] + b * sn[i]) * y[i];
-      for (int j = 0; j < NT; j++) o[j] += q.dw[e * NT + j] * t; }
+    const int m = N.nsp(s), Sm = (m + 7) / 8 * 8;
+    for (int h = s; h < (N.joint ? 2 : s + 1); h++) { const Net::Orb &q = N.orb[h]; const int i0 = N.joint && h ? N.nup : 0, i1 = N.joint && !h ? N.nup : m;
+    for (int e = 0; e < q.ne; e++) if (q.w0[e] < 1) { const double *cs = &oc[h][q.iq[e] * Sm], *sn = &os[h][q.iq[e] * Sm], *y = &M[s][q.col[e] * Sm], a = q.ec[e], b = q.es[e]; double t = 0; IVDEP for (int i = i0; i < i1; i++) t += (a * cs[i] + b * sn[i]) * y[i];
+      for (int j = 0; j < NT; j++) o[j] += q.dw[e * NT + j] * t; } }
   }
 
   // one round forwards: returns its part of U, writes the moved coordinates
@@ -624,7 +628,7 @@ struct Walk {
     Y = x; for (int s = 0; s < N.S; s++) { st[s].z = Y; waves(s, Y.data()); val += forward(s, Y.data()); val += order(s, Y.data()); } waves(N.S, Y.data()); val += order(N.S, nullptr);
     phases(lv > 0); for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) Y[c * S + i] -= sh[c];
     sg = 1;
-    for (int s = 0; s < 1 + (N.nup < n); s++) {
+    for (int s = 0; s < N.dets(); s++) {
       const int m = N.nsp(s), Sm = (m + 7) / 8 * 8, lo = s ? N.nup : 0; double z;
       orbitals(s, lv ? 1 : 0, M[s], &W[s], nullptr);
       if (!lv && !N.nq) { val += logdet(M[s].data(), m, Sm, z), sg *= z; continue; }
@@ -882,7 +886,7 @@ struct Walk {
     }
     lap += order_lap(N.S, k.J.data(), SD, nullptr);
     if (N.moves) for (int a = 0; a < D; a++) for (int i = 0; i < n; i++) { real *b = &k.J[(a * n + i) * SD]; for (int c = 0; c < D; c++) { const double *t = &T[(a * D + c) * S]; IVDEP for (int j = 0; j < n; j++) b[c * n + j] -= t[j]; } }
-    for (int s = 0; s < 1 + (N.nup < n); s++) {
+    for (int s = 0; s < N.dets(); s++) {
       const int m = N.nsp(s), Sm = (m + 7) / 8 * 8, Sr = pad<real>(m), lo = s ? N.nup : 0; vector<double> &Q = Q2[s];
       orbitals(s, 2, A[s], &W[s], &Q);
       k.it.assign(m * Sm, 0.); for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) k.it[i * Sm + j] = M[s][j * Sm + i]; // rows: electrons
@@ -933,6 +937,7 @@ Net *net_new(const int *I, const double *F, const double *box, const double *pts
   return N;
 }
 void net_free(Net *N) { delete N; }
+void net_joint(Net *N, int j) { N->joint = j; }
 int net_size(const Net *N) { return N->size(); }
 static void set(Net *N, const double *p) {
   const int G = N->G, L = N->L; auto take = [&](vector<double> &v, int k) { v.assign(p, p + k), p += k; };

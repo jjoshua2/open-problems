@@ -14,6 +14,7 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 - **Order around each electron.** In a larger crystal the order of the whole cell says little about a single place. The state can also sum over the neighbours of each electron with the lattice's waves as weights, in three windows of the distance: scalars that say how much of the lattice this electron sees, and vectors that point to its planes. They enter like the other sums (`J`, `N`, `O` in U, `x`, `X`, `Y` in the moves; `train/local.py` adds them to a state). What they are worth is not measured yet.
 - **Moves that depend on the order.** `D`: the numbers of the moves of a round (120 with one spin, 470 with both) can change with the order around each electron and with its square. The order s_i is the mean, over the electrons within `span` of electron i, of how well each fits the lattice that all form together; with `span` 0 it is Q for all. The powers count from `mid`, so the numbers keep their meaning in other cells. A crystal near melting is at times almost a liquid, and the two need different zeros. `train/grow.py` puts them into a state, and one more round too.
 - **Orbitals.** Sums of plane waves. In a crystal one for each class of waves that differ by reciprocal vectors of the lattice; the lowest wave of each class lies in the first Brillouin zone, the higher ones have a share that depends on their energy (three numbers). We began with Gaussians at the sites. Training drove their width through zero: the best determinant is nearly that of free electrons that fill the first Brillouin zone, with a share of about -0.1 for the next waves, and the order of the crystal comes from U and the moves.
+- **Both spins in one determinant.** With `joint` psi has one determinant of all electrons, each spin with waves of its own. If both use the same waves, psi is the state of the crystal with all spins alike: antisymmetric in all coordinates, hence also within each spin, with total spin n/2. So every crystal trained with spins alike is at once a state of the cell with equal numbers of up and down electrons, with the same energy (`train/both.py`). At these densities published diffusion Monte Carlo finds the crystals with spins alike and with alternating spins 5 (rs 80) to 0.5 (rs 125) apart. Two determinants are worse here: random starts don't find the order of the spins within the official burn-in.
 - **The lattice moves with the electrons.** Its place is read off the phases of its own density waves, so the total momentum is zero and nothing is lost by pinning it.
 - **Lifts.** Liquids with both spins: pairs of electrons of opposite spin are lifted from occupied to empty waves, with an amplitude that is one law of the lift energy and of the momentum they exchange (12 numbers, `cq`). The law holds in every cell shape. It is the 3D form of the term in `qmbl-heg2d-pair-motion`.
 - **Liquid.** Single plane waves. A crystal can also have waves for electrons beyond the number of its sites (57 electrons in the square cell: 56 sites and one wave).
@@ -25,10 +26,11 @@ For small displacements the state is a Gaussian, and its energy 1/4 sum Tr(w + D
 
 | Cell | Theory start | Trained | Listed VMC | Published DMC |
 |---|---:|---:|---:|---:|
-| 3D, 64 electrons, spins alike, rs 80 (bcc) | -9379.9 | -9441.7 ± 0.1 | -9408.6 | -9443.4 |
+| 3D, 64 electrons, spins alike, rs 80 (bcc) | -9379.9 | -9441.76 ± 0.12 (full run of the verifier's sampler) | -9408.6 | -9443.4 |
+| 3D, 32 + 32 electrons, rs 80 (bcc) | | the same function | -9399.3 | -9448.4 |
 | 2D, 69 electrons, spins alike, rs 75 | -13440.8 | -13491.5 ± 0.1 (without the order terms) | -13430.5 | |
 
-Trained values are from our own sampler, not yet from a full run of the verifier.
+The value in 2D is from our own sampler, not yet from a full run of the verifier.
 
 Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --fresh`): the pair function for which the energy of exp(U) times free electrons is lowest in the hypernetted-chain sums, for any density, spin and dimension. At short distance it obeys the Schroedinger equation of two electrons in the field of the others, for equal spins that of their relative motion with l = 1; long waves have the zero-point motion of the plasma. 54 electrons in 3D at rs 15 start at -39916 ± 27 with no fitted number and no moves (random-phase approximation: -39779 ± 36, with twice the spread); five steps of training on 86 numbers bring -40262 ± 14 (listed: -40175.0). A liquid can also start from a crystal's numbers, with the short distances from theory, because electrons of a crystal never come closer than about 0.9. Near rs 80 that works (130 electrons: -9428 with no training), at rs 50 it is far worse than the theory start (54 electrons: median -14215 against -14341, with 14 times the spread).
 
@@ -39,11 +41,12 @@ Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --
 | `state.py` | the state for the verifier (JAX) |
 | `states/` | trained weights, one folder for each instance |
 | `train/engine.cpp`, `engine.py` | the same function compiled: many walkers at once, derivatives, moves, local energies |
-| `train/test_engine.py` | engine against automatic differentiation in nine cases |
+| `train/test_engine.py` | engine against automatic differentiation in ten cases |
 | `train/start.py`, `theory.py`, `crystal.py` | start from the vibrations of the lattice |
 | `train/parquet.py` | the best pair function of a liquid from theory alone |
 | `train/train.py` | training: steps scaled by the measured curvature of the energy |
 | `train/carry.py` | a trained state as the start for another size, density or spin, a liquid from a crystal too |
+| `train/both.py` | a crystal with spins alike as the state of the cell with both spins |
 | `train/cell.py` | one cell from start to end: carry, train, checks, our own sampling, the verifier's run |
 | `train/local.py` | adds the order around each electron to a state |
 | `train/grow.py` | adds moves that depend on the order, or one more round, to a state without changing it |

@@ -211,7 +211,8 @@ def build(instance):
             u = p[f'u{s}']
             U = U + ((on[..., None] * split(radial(r, c.rc, u.shape[1]), len(u))) @ u.ravel()).sum() / 2
             if s == 0:
-                U = U + (on * contact(r, c.rc, rs, c.dim, jnp.asarray(same))).sum() / 2
+                alike = same | ('joint' in p and len(u) == 1)  # one determinant and one kind of partners: one contact term for all pairs
+                U = U + (on * contact(r, c.rc, rs, c.dim, jnp.asarray(alike))).sum() / 2
             Uo, move = order(p, s, z) if 'f' in p and p['f'].size else (0.0, 0.0)
             U = U + Uo
             for s2, w, b in zip(c.shells, p['c'], p['b']) if s == 0 else ():  # density waves in U and in the first move
@@ -259,11 +260,14 @@ def build(instance):
             a = x @ (2 * np.pi * jnp.linalg.inv(p['lattice']))
             m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['down'])
             z = z - jnp.arctan2((m * jnp.sin(a)).sum(0), (m * jnp.cos(a)).sum(0)) / (2 * np.pi) @ p['lattice']
-        sign, val = 1.0, U
+        sign, val, rows = 1.0, U, []
+        joint = 'joint' in p  # one determinant of all electrons: the rows of the up electrons from wave[0], those of the down electrons from wave[1], n orbitals each
         for i, (lo, hi) in enumerate([(0, nup), (nup, n)][: 1 + (nup < n)]):
-            w = p['wave'][i][: hi - lo]  # (orbital, wave, [q, phase, weight, energy above the orbital's lowest wave])
+            w = p['wave'][i][: n if joint else hi - lo]  # (orbital, wave, [q, phase, weight, energy above the orbital's lowest wave])
             mix = jnp.exp(-w[..., -1:] / jnp.array([6.0, 3.0, 1.5, 0.75])) @ jnp.append(p['t'], 1 - p['t'].sum())  # shares of the waves, 1 for the lowest
-            sg, la = jnp.linalg.slogdet((jnp.cos(z[lo:hi] @ jnp.moveaxis(w[..., : c.dim], -1, -2) + w[..., c.dim][:, None]) * (w[..., c.dim + 1] * mix)[:, None]).sum(-1))
+            rows.append((jnp.cos(z[lo:hi] @ jnp.moveaxis(w[..., : c.dim], -1, -2) + w[..., c.dim][:, None]) * (w[..., c.dim + 1] * mix)[:, None]).sum(-1).T)  # (electron, orbital)
+        for M in [jnp.concatenate(rows)] if joint else rows:
+            sg, la = jnp.linalg.slogdet(M)
             sign, val = sign * sg, val + la
         if 'cq' in p and p['cq'].size:
             q = 1 + lifts(p, z)

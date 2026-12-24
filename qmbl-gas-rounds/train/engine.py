@@ -173,7 +173,8 @@ class Engine:
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
         kw, ks = f8(c.k[use]), i4(np.searchsorted(c.shells, c.k2[use]))
-        orb = [entries(w[:k]) for w, k in zip(p['wave'], (s.nup, s.n - s.nup)) if k]
+        joint = 'joint' in p
+        orb = [entries(w[: s.n if joint else k]) for w, k in zip(p['wave'], (s.nup, s.n - s.nup)) if k]
         orb.append((np.zeros((0, c.dim)), np.zeros((0, 5))))
         moves = 'lattice' in p
         lat = np.asarray(p['lattice'], float) if moves else np.eye(c.dim)
@@ -198,6 +199,7 @@ class Engine:
         s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, float(p.get('reach', c.rc)), float(p['wide']), float(p['span']), *ramp.ravel()]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
         s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts, f8(p['mid'])]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
+        s.lib.net_joint(s.net, int(joint))
         s.size = s.lib.net_size(s.net)
         n = np.cumsum([0] + [np.size(p[k]) for k in s.names])
         s.where = {k: slice(n[i], n[i + 1]) for i, k in enumerate(s.names)}
