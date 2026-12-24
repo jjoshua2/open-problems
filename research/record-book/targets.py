@@ -1,6 +1,8 @@
 """One target table for every open problem we can say something about.
 target = energy per particle (same units as progress.csv: S.S per site for spin models) that the exact ground state should reach or pass, and the rule behind it.
-Rules, most trusted first: near-exact reference in the record book; variational and fixed-node lines crossing; exact dense limit; fixed-node value moved to Gamma, or 2D fixed-node energies and the size formula through them; curvature in a coupling (rigorous); smooth curve in rs; shares of the correlation energy that each method misses (Hubbard, J1-J2); size law."""
+Rules, most trusted first: exact (solved by us) and converged tensor network; near-exact reference (record book, or coupled cluster in gas3d); lattice vibrations
+(3D crystals); exact dense limit; fixed-node value moved to Gamma, or 2D fixed-node energies and the size formula through them; curvature in a coupling (rigorous);
+shares of the correlation energy that each method misses (Hubbard, J1-J2, 3D gas); size law."""
 import sys,csv,pickle,re,collections
 from groups import byid,INF
 P={r['instance_id']:r for r in csv.DictReader(open('data/progress.csv'))}
@@ -14,7 +16,9 @@ for i,r in P.items():
     l,o=f(r['listed_energy']),f(r['our_energy']); c=[(e,s) for e,s in((l,'listed'),(o,'ours'),*OTHERS.get(i,())) if e is not None]
     if c: best[i]=min(c)
     if i in byid: k4[i]=(0.25 if fam(i) in SPIN else 1)/byid[i][0]['N']
-RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lines cross':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'curve in rs':4,'method shares':4.5,'size law':5}
+# listed energies that no state can have: 1% below the energy of the crystal, although the kinetic energy of the crystal is known (gas3d/crystal.py). The next best value counts
+for i in ('HEG3D/sc_128_P_64_64_110','HEG3D/sc_128_P_64_64_200'): best[i]=(sorted(r['E'] for r in byid[i])[1]*k4[i],'listed')
+RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lattice vibrations':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'method shares':4,'size law':5}
 T=collections.defaultdict(list)     # id -> (rank rule, target, sigma, note)
 def add(i,rule,e,s,note):
     if i in best and e<=best[i][0]+1e-12: T[i].append((RANK[rule],rule,e,s,note))
@@ -85,21 +89,24 @@ for l in open('data/size_rule.txt'):
 for l in open('data/audit2.txt'):
     m=re.search(r'E/N (\S+) \+- \S+ \((.*) (\S+/\S+)\) room >= (\S+) per',l)
     if m: add(m[3],'curvature',float(m[1])-float(m[4])*(1e-6 if m[3].startswith('HEG') else 1),0,'energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)')
-for rs,e in {4:-82770,6:-74530,7:-68984,8:-63851,9:-59267,30:-23012,40:-17869,60:-12397,70:-10764,80:-9517,90:-8532}.items():
-    add('HEG3D/sc_14_P_7_7_%g'%rs,'curve in rs',e*1e-6,0,'smooth curve through the best published states')
-for i,e,s in (('HEG3D/sc_54_P_27_27_5',-.079136,1.3e-5),('HEG3D/sc_54_P_27_27_10',-.054507,7e-6),('HEG3D/sc_54_P_27_27_20',-.032101,9e-6)): add(i,'lines cross',e,s,'two guide states, variational and fixed-node energies')
+# the 3D gas: exact and nearly exact energies (gas3d/limits.py) and crystals (gas3d/crystal.py) take the place of everything else said about the same cell
+for name,rule in (('exact',None),('crystals','lattice vibrations')):
+    for r in csv.DictReader(open('gas3d/%s.csv'%name)):
+        i,e,s=r['instance_id'],float(r['energy']),float(r.get('sigma') or 0); note=r.get('source') or r['note']
+        if i not in best or note.startswith('two guide'): T.pop(i,None); continue        # the joint fit takes those in and does better
+        T.pop(i,None); add(i,rule or ('exact' if note.startswith(('full','simulation')) else 'near-exact reference'),min(e,best[i][0]) if e-best[i][0]<2*s else e,s,note)
 for i in ('Heisenberg/pyrochlore-3x3x3_108_P','Heisenberg/pyrochlore-4x4x4_256_P'): add(i,'size law',-.4925,5e-4,'published extrapolated values at 128, 432 and 1024 sites, -0.4928 to -0.4921')
 add('ShastrySutherland/square_256_P_J0.7_Jd1','size law',-0.383182,0,'6x6 exact and 12x12')
 SHARE={r['instance_id']:r for r in csv.DictReader(open('method_shares.csv'))}
 for i,r in SHARE.items():
     one=r['kinds_of_state']=='1'
-    if i in P: add(i,'method shares',float(r['target']),float(r['sigma']),'joint fit of what %s published states miss%s'%(r['methods'],', only one kind of state tried, so the room may be larger' if one else ''))
+    if i in P and not any(t[1] in ('exact','lattice vibrations') or t[0]==5 and fam(i)=='HEG3D' for t in T[i]): add(i,'method shares',float(r['target']),float(r['sigma']),'joint fit of what %s published states miss%s'%(r['methods'],', only one kind of state tried, so the room may be larger' if one else ''))
 from heg_table import bulk
 import method_shares
 def ecorr(i):
     if fam(i) in method_shares.FAMILIES:
         c=method_shares.uncorrelated(i)
-        return abs(c/method_shares.UNIT[fam(i)]-min(T[i])[2]) if c is not None else ''
+        if c is not None: return abs(c/method_shares.UNIT[fam(i)]-min(T[i])[2])
     if not fam(i).startswith('HEG'): return ''
     p=byid[i][0]['params']; a=i.split('_'); nu,nd,rs=int(a[-3]),int(a[-2]),float(a[-1]); return abs(bulk(3 if fam(i)=='HEG3D' else 2,rs,(nu-nd)/(nu+nd))[2])
 out=[]

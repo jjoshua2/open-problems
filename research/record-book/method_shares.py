@@ -1,11 +1,11 @@
-"""Target energies for lattice cells from what each method usually misses.
+"""Target energies for lattice cells and the 3D electron gas from what each method usually misses.
 
 Every variational energy E of a method in a cell is written as E = X + S (C - X): X is the exact energy, C the energy of a state without correlation (mean field for the
-Hubbard model, best classical order for the magnets) and S the share of the correlation energy that the method misses. All cells of a family are fitted at once. The
+Hubbard model, best classical order for the magnets, plane-wave Hartree-Fock for the gas) and S the share of the correlation energy that the method misses. All cells of a family are fitted at once. The
 exact energies are unknowns, held to the known value where there is one, and to each other in periodic cells with the same couplings and holes, where they hardly
 change with size. ln S is a sum of random parts:
     ansatz, paper          what the method misses everywhere
-    cell, smooth, size     how hard the cell is: its own part, a part that is smooth in the couplings, and one that goes with 1/sites
+    cell, smooth, size     how hard the cell is: its own part, a part that is smooth in the couplings (density and polarization for the gas), and one that goes with 1/sites
     paper x size           methods lose accuracy with size at different speeds
     paper near             one paper's method in neighbouring cells
     rest                   Student distribution, so outliers count less
@@ -25,18 +25,27 @@ import numpy as np
 from scipy.optimize import minimize
 
 from groups import INF, byid
+from heg import lowest
+from heg_table import bulk
 
-FAMILIES = {'Hubbard': 30, 'J1J2': 36}                        # smallest cell used
-UNIT = {'Hubbard': 1., 'J1J2': 4.}                            # rows of the magnets use Pauli matrices, targets.csv uses S.S
+FAMILIES = {'Hubbard': 30, 'J1J2': 36, 'HEG3D': 7}            # smallest cell used
+UNIT = {'Hubbard': 1., 'J1J2': 4., 'HEG3D': 1.}               # rows of the magnets use Pauli matrices, targets.csv uses S.S
+LARGE = {'Hubbard': 100, 'J1J2': 100, 'HEG3D': 14}            # size from which the missing share levels off
+DIGITS = {'Hubbard': 6, 'J1J2': 6, 'HEG3D': 8}
 FIXED_NODE = {'FN-GFMC', 'LR-DMC', 'FN-DMC', 'GFMC'}          # upper bounds too
 SKIP = {'ED', 'VQE', 'HF', 'UHF', 'GHF'}
+ROUGH = 'constrained path', 'two guide states'                 # known energies on which the fit can improve
 read = lambda name: list(csv.DictReader(open(name)))
 MEANFIELD = {r['instance_id']: float(r['mean_field']) for r in read('uhf.csv')}
 TARGET = {r['instance_id']: r for r in read('data/targets.csv') if r['rule'] != 'method shares'}
+GAS = {r['instance_id']: (float(r['energy']), float(r['sigma']), 'near-exact' if not r['source'].startswith('two guide') else 'two guide states') for r in read('gas3d/exact.csv')}
+CRYSTALS = {r['instance_id'] for r in read('gas3d/crystals.csv')}     # these have targets of their own
 OWN = [(r['instance_id'], r['recipe'], float(r['energy'])) for r in read('own_states.csv')]
 OWN += [(r['instance_id'], 'conditioned backflow', float(r['our_energy'])) for r in read('data/progress.csv')
         if r['our_energy'] and r['family'] == 'Hubbard' and r['instance_id'] not in {o[0] for o in OWN}]
 OWN += [(r['instance_id'], 'SU(2) DMRG', float(r['our_energy'])) for r in read('data/progress.csv') if r['our_energy'] and r['family'] == 'J1J2']
+OWN += [(r['instance_id'], 'refit', float(r['our_energy'])) for r in read('data/progress.csv')
+        if r['our_energy'] and r['family'] == 'HEG3D' and float(r['our_sigma'] or 0) < 3e-5 and r['instance_id'] not in {o[0] for o in OWN}]
 
 sites = lambda i: int(i.split('/')[1].split('_')[1])
 par = lambda i: byid[i][0]['params']
@@ -50,7 +59,11 @@ def width(i):
 
 @lru_cache(None)
 def uncorrelated(i):
-    """energy per site without correlation"""
+    """energy per site (per electron for the gas) without correlation"""
+    if family(i) == 'HEG3D':
+        lattice, n, _, up, down, rs = i.split('/')[1].split('_')
+        if lattice == 'fcc' or i in CRYSTALS: return None
+        t, x = lowest(lattice, int(n), int(up), int(down)); return t / float(rs) ** 2 + x / float(rs)
     if family(i) == 'Hubbard':
         if i in MEANFIELD or sites(i) <= 400:
             return MEANFIELD.get(i)
@@ -73,6 +86,8 @@ def uncorrelated(i):
 @lru_cache(None)
 def reference(i):
     """exact energy per site, its error, and where it comes from"""
+    if family(i) == 'HEG3D':
+        return GAS.get(i)
     exact = INF[i]['ex']
     if exact and exact['method'] in ('ED', 'AFQMC', 'DMRG', 'SSE', 'QMC'):
         return exact['E'] / sites(i), (exact['s'] or 0) / sites(i), 'exact'
@@ -108,6 +123,8 @@ def place(i):
     p = par(i)
     if family(i) == 'Hubbard':
         return 'square', (math.log(p['U']) / .5, (1 - 2 * int(i.split('/')[1].split('_')[3]) / sites(i)) / .06, p.get('t2', 0) / .2)
+    if family(i) == 'HEG3D':
+        return 'gas', (math.log(p['rs']) / 1., (p['N_up'] - p['N_dn']) / sites(i) / .5)
     return i.split('/')[1].split('_')[0].split('-')[0], (p['J2'] / .08,)
 
 
@@ -120,7 +137,7 @@ def smooth(cells, others):
 
 
 same = lambda a, b: np.array([[float(x == y) for y in b] for x in a])
-size = lambda cells: np.array([1 - 100 / sites(i) for i in cells])       # what a method misses levels off with size: far more likely than growth with ln(sites)
+size = lambda cells: np.array([1 - LARGE[family(i)] / sites(i) for i in cells])       # what a method misses levels off with size: far more likely than growth with ln(sites)
 
 
 def parts(m, c, m2, c2):
@@ -131,12 +148,20 @@ def parts(m, c, m2, c2):
 
 
 def tied(cells):
-    """precision matrix and shift that hold the exact energies of periodic cells with the same couplings and holes together: X - s C = e - a / w^3 + rest.
-    e is free, w is the width of the cell, a is normal, and s takes out the shell effects at weak coupling. The numbers are the most likely ones for all energies"""
-    P, shift, group = np.zeros((len(cells),) * 2), np.zeros(len(cells)), {}
+    """precision matrix and shift that hold exact energies together.
+    Periodic lattice cells with the same couplings and holes: X - s C = e - a / w^3 + rest. e is free, w is the width of the cell, a is normal, and s takes out the
+    shell effects at weak coupling. The numbers are the most likely ones for all energies.
+    Gas cells with the same electrons: (C - X) / (correlation energy of the infinite gas) = a straight line in ln rs + a smooth curve of size .1 that bends over 2.7 in ln rs.
+    These two numbers are the most likely ones for the exact energies of 7 and 14 electrons from rs .1 to 100"""
+    P, shift, group, gas = np.zeros((len(cells),) * 2), np.zeros(len(cells)), {}, {}
     for k, i in enumerate(cells):
-        if i.split('/')[1].split('_')[2] in ('P', 'PA'):
-            group.setdefault(couplings(i), []).append(k)
+        if family(i) == 'HEG3D': gas.setdefault(i.rsplit('_', 1)[0], []).append(k)
+        elif i.split('/')[1].split('_')[2] in ('P', 'PA'): group.setdefault(couplings(i), []).append(k)
+    for g in gas.values():
+        if len(g) < 3: continue
+        rs = np.array([par(cells[k])['rs'] for k in g]); x = np.log(rs); H = np.vander(x, 2); a = -np.array([bulk(3, r, .5 * place(cells[g[0]])[1][1])[2] for r in rs])
+        Vi = np.linalg.inv(.1 ** 2 * np.exp(-.5 * (np.subtract.outer(x, x) / 2.7) ** 2) + 1e-8 * np.eye(len(g)))
+        P[np.ix_(g, g)] = (Vi - Vi @ H @ np.linalg.inv(H.T @ Vi @ H) @ H.T @ Vi) / np.outer(a, a); shift[g] = [-uncorrelated(cells[k]) for k in g]
     for g in group.values():
         if len(g) < 2: continue
         n = np.array([sites(cells[k]) for k in g]); v = np.array([min(width(cells[k]), m ** .5) for k, m in zip(g, n)]) ** -3.; u = par(cells[g[0]]).get('U')
@@ -167,7 +192,7 @@ class Shares:
         self.C = np.array([uncorrelated(i) for i in self.cells]); self.best = np.full(len(self.cells), 9e9); np.minimum.at(self.best, self.k, self.E)
         ref = [None if i in hide else reference(i) for i in self.cells]
         self.known = np.array([r is not None for r in ref])
-        self.x0 = np.array([r[0] if r else 0. for r in ref]); self.sx = np.array([max(r[1], 2e-5 * abs(r[0])) if r else 1. for r in ref])
+        self.x0 = np.array([r[0] if r else 0. for r in ref]); self.sx = np.array([max(r[1], 2e-5 * abs(r[0]) if family(i) != 'HEG3D' else 1e-4 * (c - r[0])) if r else 1. for r, i, c in zip(ref, self.cells, self.C)])
         self.K = parts(self.m, self.c, self.m, self.c); s = np.ix_(self.q, self.q); self.Kv = [self.K[0][s], self.K[3][s]]
         self.P, self.shift = tied(self.cells)
         self.n = len(rows); self.trust = np.ones(self.n + len(self.q)); self.spread = np.array(self.START if spread is None else spread, float)
@@ -255,7 +280,9 @@ class Shares:
 
 
 def cells_of(name):
-    return [i for i in byid if family(i) == name and sites(i) >= FAMILIES[name] and uncorrelated(i) is not None and par(i).get('U', 1) > 0]
+    # left out: 14 electrons below rs .5, where the energy is known and the one published state is far off, for reasons that say nothing about other cells
+    return [i for i in byid if family(i) == name and sites(i) >= FAMILIES[name] and uncorrelated(i) is not None and par(i).get('U', 1) > 0
+            and not (i in GAS and par(i)['rs'] < .5)]
 
 
 def spreads():
@@ -276,7 +303,7 @@ def learn(names):
 
 def test(names):
     """forecast the known cells: each one hidden alone, then together with all cells of the same couplings and holes"""
-    out = []
+    out = [list(r.values()) for r in read('shares_test.csv') if family(r['instance_id']) not in names]
     for name in names:
         cells = cells_of(name); full = Shares(cells, spreads().get(name))
         for way in 'cell', 'couplings':
@@ -287,7 +314,7 @@ def test(names):
                 if b - r < 2 * sr or (b - r) / (c - r) < 1e-3: continue                  # the best state is already exact within the error
                 h = Shares(cells, full.spread, [i] if way == 'cell' else [j for j in full.cells if couplings(j) == couplings(i)], full.u); x, s = h.X[k], h.error(k)
                 z.append((x - r) / math.hypot(s, sr)); part.append((b - x) / (b - r)); wide.append(s / (c - r)); u = UNIT[name]
-                out.append([i, way, *('%.6f' % (v / u) for v in (b, r, sr, x, s)), '%.2f' % z[-1], '%.2f' % part[-1], len(energies(i)), kind])
+                out.append([i, way, *('%.*f' % (DIGITS[name], v / u) for v in (b, r, sr, x, s)), '%.2f' % z[-1], '%.2f' % part[-1], len(energies(i)), kind])
             z = np.array(z)
             print('%s, %d known cells, %s hidden: %d within one error, %d within two, rms %.2f errors; forecast room / true room: median %.2f, 68%% between %.2f and %.2f; '
                   'typical error %.2f%% of the correlation energy' % (name, len(z), way, (abs(z) < 1).sum(), (abs(z) < 2).sum(), (z ** 2).mean() ** .5,
@@ -317,8 +344,8 @@ def main():
         for i, d, s in zip(fit.cells, *fit.difficulty(fit.cells)):
             k = fit.at[i]
             hard.append([i, '%.2f' % math.exp(d), '%.2f' % math.exp(s), len(energies(i)), 'yes' if fit.known[k] else 'no'])
-            if not fit.known[k] or reference(i)[2] == 'constrained path':
-                out.append([i, '%.6f' % (fit.best[k] / u), '%.6f' % (fit.X[k] / u), '%.6f' % (fit.error(k) / u),
+            if not fit.known[k] or reference(i)[2] in ROUGH:
+                out.append([i, *('%.*f' % (DIGITS[name], v / u) for v in (fit.best[k], fit.X[k], fit.error(k))),
                             '%.2f' % (100 * (fit.best[k] - fit.X[k]) / (fit.C[k] - fit.X[k])), len(energies(i)), fit.kinds[k]])
         if name == 'Hubbard':
             still = {r['instance_id']: float(r['listed_energy'] or 'nan') for r in read('data/progress.csv') if r['verifier_can_score'] == 'True'}

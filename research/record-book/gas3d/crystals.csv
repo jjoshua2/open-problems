@@ -1,0 +1,27 @@
+instance_id,energy,sigma,note
+HEG3D/bcc_216_P_108_108_100,-0.0076858,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_108_108_125,-0.0062526,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_108_108_80,-0.0094329,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_108_108_90,-0.0084688,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_216_0_100,-0.0076831,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_216_0_125,-0.0062512,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_216_0_80,-0.0094292,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_216_P_216_0_90,-0.0084661,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_256_256_100,-0.0076820,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_256_256_125,-0.0062495,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_256_256_80,-0.0094262,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_256_256_90,-0.0084641,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_512_0_100,-0.0076810,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_512_0_125,-0.0062482,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_512_0_80,-0.0094241,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_512_P_512_0_90,-0.0084620,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_32_32_100,-0.0077004,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_32_32_125,-0.0062627,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_32_32_80,-0.0094514,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_32_32_90,-0.0084843,3.0e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_64_0_100,-0.0076977,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_64_0_125,-0.0062607,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_64_0_80,-0.0094449,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_64_0_90,-0.0084805,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/sc_128_P_64_64_110,-0.0070370,2.5e-06,phonon formula; the listed energy is lower than any state can reach
+HEG3D/sc_128_P_64_64_200,-0.0040236,1.5e-06,phonon formula; the listed energy is lower than any state can reach

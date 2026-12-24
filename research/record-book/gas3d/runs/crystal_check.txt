@@ -1,0 +1,121 @@
+bcc         27  static -0.8959293  zero point 1.263776  sum rule off by 2e-15
+bcc         64  static -0.8959293  zero point 1.303251  sum rule off by 4e-15
+bcc        216  static -0.8959293  zero point 1.322259  sum rule off by 2e-15
+bcc        512  static -0.8959293  zero point 1.326269  sum rule off by 9e-16
+sc          54  static -0.8959293  zero point 1.309453  sum rule off by 9e-16
+sc         128  static -0.8959293  zero point 1.320892  sum rule off by 9e-16
+rect-3x3x2  36  static -0.8959293  zero point 1.302658  sum rule off by 9e-16
+bcc_216_P_108_108_100            FN-DMC SJ       -0.0076828  c -0.458  antiferromagnetic bcc crystal; extrapolated:
+bcc_216_P_108_108_100            VMC    SJ       -0.0076592  c -0.221  antiferromagnetic bcc crystal
+bcc_216_P_108_108_125            FN-DMC SJ       -0.0062496  c -0.442  antiferromagnetic bcc crystal; extrapolated:
+bcc_216_P_108_108_125            VMC    SJ       -0.0062350  c -0.214  antiferromagnetic bcc crystal
+bcc_216_P_108_108_80             FN-DMC SJ       -0.0094299  c -0.504  antiferromagnetic bcc crystal; extrapolated:
+bcc_216_P_108_108_80             VMC    SJ       -0.0093763  c -0.161  antiferromagnetic bcc crystal
+bcc_216_P_108_108_90             FN-DMC SJ       -0.0084658  c -0.483  antiferromagnetic bcc crystal; extrapolated:
+bcc_216_P_108_108_90             VMC    SJ       -0.0084357  c -0.240  antiferromagnetic bcc crystal
+bcc_216_P_216_0_100              FN-DMC SJ       -0.0076816  c -0.446  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_216_P_216_0_100              VMC    SJ       -0.0076584  c -0.214  ferromagnetic bcc crystal
+bcc_216_P_216_0_125              FN-DMC SJ       -0.0062497  c -0.443  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_216_P_216_0_125              VMC    SJ       -0.0062350  c -0.215  ferromagnetic bcc crystal
+bcc_216_P_216_0_80               FN-DMC SJ       -0.0094277  c -0.490  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_216_P_216_0_80               VMC    SJ       -0.0093905  c -0.252  ferromagnetic bcc crystal
+bcc_216_P_216_0_90               FN-DMC SJ       -0.0084646  c -0.474  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_216_P_216_0_90               VMC    SJ       -0.0084348  c -0.233  ferromagnetic bcc crystal
+bcc_27_P_27_0_90                 FN-DMC SJB      -0.0085137  c -0.317  Gaussian-orbital (crystal) determinant
+bcc_27_P_27_0_90                 VMC    FermiNet -0.0084960  c -0.173  16 dense determinants, 4 layers 512/64
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084936  c -0.154  Wigner-crystal Slater determinant of Gaussia
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084927  c -0.147  Gaussian-orbital (crystal) determinant
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084927  c -0.146  Wigner-crystal Slater determinant of Gaussia
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084926  c -0.146  Wigner-crystal Slater determinant of Gaussia
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084925  c -0.145  Wigner-crystal Slater determinant of Gaussia
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084925  c -0.145  Wigner-crystal Slater determinant of Gaussia
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084925  c -0.145  Wigner-crystal Slater determinant of Gaussia
+bcc_27_P_27_0_90                 FN-DMC SJB      -0.0084862  c -0.094  plane-wave determinant
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084277  c 0.380  plane-wave determinant
+bcc_27_P_27_0_90                 VMC    SJB      -0.0084224  c 0.423  Wigner-crystal Slater determinant of Gaussia
+bcc_512_P_256_256_100            FN-DMC SJ       -0.0076790  c -0.460  antiferromagnetic bcc crystal; extrapolated:
+bcc_512_P_256_256_100            VMC    SJ       -0.0076557  c -0.226  antiferromagnetic bcc crystal
+bcc_512_P_256_256_125            FN-DMC SJ       -0.0062465  c -0.439  antiferromagnetic bcc crystal; extrapolated:
+bcc_512_P_256_256_125            VMC    SJ       -0.0062318  c -0.210  antiferromagnetic bcc crystal
+bcc_512_P_256_256_80             FN-DMC SJ       -0.0094232  c -0.497  antiferromagnetic bcc crystal; extrapolated:
+bcc_512_P_256_256_80             VMC    SJ       -0.0093843  c -0.248  antiferromagnetic bcc crystal
+bcc_512_P_256_256_90             FN-DMC SJ       -0.0084611  c -0.483  antiferromagnetic bcc crystal; extrapolated:
+bcc_512_P_256_256_90             VMC    SJ       -0.0084311  c -0.241  antiferromagnetic bcc crystal
+bcc_512_P_512_0_100              FN-DMC SJ       -0.0076795  c -0.465  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_512_P_512_0_100              VMC    SJ       -0.0076578  c -0.248  ferromagnetic bcc crystal
+bcc_512_P_512_0_125              FN-DMC SJ       -0.0062467  c -0.441  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_512_P_512_0_125              VMC    SJ       -0.0062326  c -0.222  ferromagnetic bcc crystal
+bcc_512_P_512_0_80               FN-DMC SJ       -0.0094226  c -0.493  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_512_P_512_0_80               VMC    SJ       -0.0093887  c -0.276  ferromagnetic bcc crystal
+bcc_512_P_512_0_90               FN-DMC SJ       -0.0084605  c -0.479  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_512_P_512_0_90               VMC    SJ       -0.0084332  c -0.257  ferromagnetic bcc crystal
+bcc_64_P_32_32_100               FN-DMC SJ       -0.0076974  c -0.414  antiferromagnetic bcc crystal; extrapolated:
+bcc_64_P_32_32_100               VMC    SJ       -0.0076713  c -0.152  antiferromagnetic bcc crystal
+bcc_64_P_32_32_125               FN-DMC SJ       -0.0062597  c -0.387  antiferromagnetic bcc crystal; extrapolated:
+bcc_64_P_32_32_125               VMC    SJ       -0.0062378  c -0.045  antiferromagnetic bcc crystal
+bcc_64_P_32_32_80                FN-DMC SJ       -0.0094484  c -0.452  antiferromagnetic bcc crystal; extrapolated:
+bcc_64_P_32_32_80                VMC    SJ       -0.0093993  c -0.138  antiferromagnetic bcc crystal
+bcc_64_P_32_32_90                FN-DMC SJ       -0.0084813  c -0.429  antiferromagnetic bcc crystal; extrapolated:
+bcc_64_P_32_32_90                VMC    SJ       -0.0084487  c -0.165  antiferromagnetic bcc crystal
+bcc_64_P_64_0_100                FN-DMC None     -0.0076962  c -0.401  Gaussian exponent C = 0.00011 [Eq. (7)]; VMC
+bcc_64_P_64_0_100                FN-DMC None     -0.0076962  c -0.401  Gaussian exponent C = 0.00011 [Eq. (7)]; VMC
+bcc_64_P_64_0_100                FN-DMC None     -0.0076960  c -0.400  Gaussian exponent C = 0.0001503 (opt.); VMC 
+bcc_64_P_64_0_100                FN-DMC None     -0.0076957  c -0.397  Gaussian exponent C = 0.0001553 (opt.); VMC 
+bcc_64_P_64_0_100                VMC    SJB      -0.0076803  c -0.243  Gaussian exponent C = 0.0001503 (opt.); VMC 
+bcc_64_P_64_0_100                VMC    SJB      -0.0076786  c -0.226  Gaussian exponent C = 0.00011 [Eq. (7)]; VMC
+bcc_64_P_64_0_100                VMC    SJ       -0.0076737  c -0.177  Gaussian exponent C = 0.0001553 (opt.); VMC 
+bcc_64_P_64_0_100                VMC    SJ       -0.0076719  c -0.159  Gaussian exponent C = 0.00011 [Eq. (7)]; VMC
+bcc_64_P_64_0_100                VMC    SJ       -0.0076715  c -0.155  ferromagnetic bcc crystal
+bcc_64_P_64_0_125                FN-DMC SJ       -0.0062592  c -0.380  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_64_P_64_0_125                VMC    SJ       -0.0062431  c -0.128  ferromagnetic bcc crystal
+bcc_64_P_64_0_80                 FN-DMC SJ       -0.0094434  c -0.420  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_64_P_64_0_80                 VMC    SJ       -0.0094086  c -0.197  ferromagnetic bcc crystal
+bcc_64_P_64_0_90                 FN-DMC SJ       -0.0084790  c -0.410  ferromagnetic bcc crystal; extrapolated: Δτ 
+bcc_64_P_64_0_90                 VMC    SJ       -0.0084503  c -0.177  ferromagnetic bcc crystal
+rect-3x3x2_36_P_18_18_100        VMC    MP-NQS   -0.0076929  c -0.362  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_100        VMC    MP-NQS   -0.0076928  c -0.362  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_100        VMC    MP-NQS   -0.0076878  c -0.312  1 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_100        VMC    MP-NQS   -0.0076877  c -0.310  1 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_80         VMC    MP-NQS   -0.0094562  c -0.497  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_80         VMC    MP-NQS   -0.0094561  c -0.496  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_80         VMC    MP-NQS   -0.0094492  c -0.452  1 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_80         VMC    MP-NQS   -0.0094490  c -0.450  1 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.6       VMC    MP-NQS   -0.0087903  c -0.458  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.6       VMC    MP-NQS   -0.0087902  c -0.457  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.6       VMC    MP-NQS   -0.0087901  c -0.457  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.6       VMC    MP-NQS   -0.0087901  c -0.457  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.7       VMC    MP-NQS   -0.0087809  c -0.458  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.7       VMC    MP-NQS   -0.0087809  c -0.457  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.7       VMC    MP-NQS   -0.0087808  c -0.457  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.7       VMC    MP-NQS   -0.0087808  c -0.457  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.8       VMC    MP-NQS   -0.0087716  c -0.457  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.8       VMC    MP-NQS   -0.0087715  c -0.457  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.8       VMC    MP-NQS   -0.0087715  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.8       VMC    MP-NQS   -0.0087715  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.9       VMC    MP-NQS   -0.0087623  c -0.456  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_86.9       VMC    MP-NQS   -0.0087623  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.9       VMC    MP-NQS   -0.0087623  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_86.9       VMC    MP-NQS   -0.0087622  c -0.456  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_87         VMC    MP-NQS   -0.0087530  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_87         VMC    MP-NQS   -0.0087530  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_87         VMC    MP-NQS   -0.0087529  c -0.455  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_87         VMC    MP-NQS   -0.0087528  c -0.455  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_87.1       VMC    MP-NQS   -0.0087438  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_87.1       VMC    MP-NQS   -0.0087438  c -0.456  2 message-passing iterations, Gaussian-orbit
+rect-3x3x2_36_P_18_18_87.1       VMC    MP-NQS   -0.0087436  c -0.455  2 message-passing iterations, plane-wave ref
+rect-3x3x2_36_P_18_18_87.1       VMC    MP-NQS   -0.0087436  c -0.454  2 message-passing iterations, plane-wave ref
+sc_128_P_64_64_110               VMC    MP-NQS   -0.0071121  c -1.358  Gaussian orbitals on bcc sites
+sc_128_P_64_64_110               VMC    MP-NQS   -0.0070203  c -0.247  plane-wave orbitals
+sc_128_P_64_64_110               FN-DMC SJ       -0.0070095  c -0.117  
+sc_128_P_64_64_200               VMC    MP-NQS   -0.0040615  c -1.954  Gaussian orbitals on bcc sites
+sc_128_P_64_64_200               VMC    MP-NQS   -0.0040023  c 0.414  plane-wave orbitals
+sc_128_P_64_64_200               FN-DMC SJ       -0.0039923  c 0.814  
+sc_54_P_27_27_100                VMC    MP-NQS   -0.0076920  c -0.422  Gaussian orbitals on bcc sites
+sc_54_P_27_27_100                VMC    MP-NQS   -0.0076793  c -0.295  plane-wave orbitals
+sc_54_P_27_27_100                FN-DMC SJ       -0.0076740  c -0.242  
+HEG3D/bcc_64_P_64_0_125,-0.0062607,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_64_0_80,-0.0094449,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/bcc_64_P_64_0_90,-0.0084805,1.5e-06,published fixed-node energy less the usual error of its nodes
+HEG3D/sc_128_P_64_64_110,-0.0070370,2.5e-06,phonon formula; the listed energy is lower than any state can reach
+HEG3D/sc_128_P_64_64_200,-0.0040236,1.5e-06,phonon formula; the listed energy is lower than any state can reach
+

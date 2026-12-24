@@ -55,6 +55,26 @@ def hf(dim,lattice,N,nu,nd):
         k=K[:ns]; D=k[:,None]-k[None]; q2=(D**2).sum(-1); np.fill_diagonal(q2,np.inf)
         X+=-0.5*((4*pi/V/q2) if dim==3 else (2*pi/V/np.sqrt(q2))).sum()
     return T/N, X/N+0.5*madelung(A), closed
+@lru_cache(None)
+def lowest(lattice,N,nu,nd):
+    """hf() with the best filling of a 3D open shell. The kinetic energy leaves the filling free, the exchange energy does not: at 27 electrons in the bcc cell
+    the best filling lies 0.0101/rs Ha per electron below the first one that comes to hand. Swaps from random starts, which all end at the same energy"""
+    T,X,closed=hf(3,lattice,N,nu,nd)
+    if closed: return T,X
+    A=cell(3,lattice,N); V=abs(np.linalg.det(A)); B=2*pi*np.linalg.inv(A).T; n=np.arange(-6,7); rng=np.random.default_rng(0)
+    K=np.array(np.meshgrid(n,n,n,indexing='ij')).reshape(3,-1).T@B; k2=(K**2).sum(1); o=np.argsort(k2,kind='stable'); K=K[o]; k2=k2[o]; E=0
+    for ns in filter(None,(nu,nd)):
+        core=np.flatnonzero(k2<k2[ns-1]*(1-1e-9)); shell=np.flatnonzero(abs(k2-k2[ns-1])<=1e-9*k2[ns-1]); i=np.concatenate([core,shell]); c=len(core)
+        q=((K[i][:,None]-K[i][None])**2).sum(-1); np.fill_diagonal(q,np.inf); W=4*pi/V/q; h=-W[c:,:c].sum(1); J=-W[c:,c:]; best=np.inf
+        for _ in range(100):
+            s=np.zeros(len(shell),bool); s[rng.choice(len(shell),ns-c,replace=False)]=True
+            while not s.all():
+                g=h+J@s; a=np.flatnonzero(s); b=np.flatnonzero(~s); d=g[b][None]-g[a][:,None]-J[np.ix_(a,b)]; k=np.unravel_index(d.argmin(),d.shape)
+                if d[k]>-1e-12: break
+                s[a[k[0]]]=False; s[b[k[1]]]=True
+            best=min(best,h@s+.5*s@J@s)
+        E+=best-.5*W[:c,:c].sum()
+    return T,E/N+.5*madelung(A)
 if __name__=='__main__':
     print('sc madelung check (V=1): ', madelung(np.eye(3)), 'expected -2.8372975')
     print('square madelung (A=1):', madelung(np.eye(2)), 'expected -3.9002649')
