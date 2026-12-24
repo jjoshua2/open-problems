@@ -1,0 +1,14 @@
+{
+ "model": "HEG3D",
+ "lattice": "fcc",
+ "n_sites": 137,
+ "boundary": "P",
+ "params": {
+  "N_up": 137,
+  "N_dn": 0,
+  "rs": 60,
+  "twist": "Gamma"
+ },
+ "instance_id": "HEG3D/fcc_137_P_137_0_60",
+ "rows": []
+}

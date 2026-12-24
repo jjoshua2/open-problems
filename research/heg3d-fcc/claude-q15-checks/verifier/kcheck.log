@@ -1,0 +1,32 @@
+137p 30 HEG3D/fcc_137_P_137_0_30 logpsi rel diff 1.6e-15 sampler value 7.2e-16 drift after 300 one-electron moves 5.7e-13
+137p 40 HEG3D/fcc_137_P_137_0_40 logpsi rel diff 7.1e-16 sampler value 1.1e-15 drift after 300 one-electron moves 4.5e-13
+137p 50 HEG3D/fcc_137_P_137_0_50 logpsi rel diff 2.2e-15 sampler value 7.8e-16 drift after 300 one-electron moves 8.0e-13
+137p 60 HEG3D/fcc_137_P_137_0_60 logpsi rel diff 7.4e-16 sampler value 5.6e-16 drift after 300 one-electron moves 1.6e-12
+  fwdlap 39s E [-16758.3 -17595.2 -14429.9 -14430.6] max diff uHa/e: E 3.4e-05 lap 3.8e-11 grad 2.5e-10
+  fwdlap 39s E [-19690.5 -20170.6 -17608.7 -17588.7] max diff uHa/e: E 4.2e-05 lap 4.9e-11 grad 6.2e-10
+  fwdlap 40s E [-24446.2 -24360.2 -22578.1 -22279.7] max diff uHa/e: E 5.5e-05 lap 4.7e-11 grad 6.3e-10
+  fwdlap 40s E [-14783.5 -15777.  -12230.9 -12240.9] max diff uHa/e: E 2.8e-05 lap 2.0e-11 grad 5.7e-10
+137p 70 HEG3D/fcc_137_P_137_0_70 logpsi rel diff 1.0e-15 sampler value 1.1e-15 drift after 300 one-electron moves 3.4e-13
+137p 80 HEG3D/fcc_137_P_137_0_80 logpsi rel diff 1.5e-15 sampler value 6.6e-16 drift after 300 one-electron moves 3.4e-13
+137p 100 HEG3D/fcc_137_P_137_0_100 logpsi rel diff 1.3e-15 sampler value 1.1e-15 drift after 300 one-electron moves 1.7e-12
+  fwdlap 39s E [-13474.3 -14761.3 -10633.2 -10621.4] max diff uHa/e: E 2.5e-05 lap 3.5e-11 grad 9.5e-11
+  fwdlap 40s E [-12473.4 -13636.4  -9453.5  -9448.4] max diff uHa/e: E 2.1e-05 lap 1.8e-11 grad 8.1e-10
+  fwdlap 41s E [-11084.5 -12333.4  -7663.   -7681.3] max diff uHa/e: E 1.7e-05 lap 9.5e-11 grad 1.8e-09
+178 60 HEG3D/fcc_178_P_89_89_60 logpsi rel diff 1.5e-15 sampler value 1.1e-15 drift after 300 one-electron moves 6.1e-12
+178 80 HEG3D/fcc_178_P_89_89_80 logpsi rel diff 4.7e-15 sampler value 3.0e-15 drift after 300 one-electron moves 1.1e-12
+178 100 HEG3D/fcc_178_P_89_89_100 logpsi rel diff 9.4e-16 sampler value 1.2e-15 drift after 300 one-electron moves 2.7e-12
+xargs: timeout: terminated by signal 9
+  hessian 59s E [-16758.3 -17595.2 -14429.9 -14430.6] max diff uHa/e: E 3.4e-05 lap 3.3e-11 grad 2.7e-10
+178 60 HEG3D/fcc_178_P_89_89_60 logpsi rel diff 1.5e-15 sampler value 1.1e-15 drift after 300 one-electron moves 6.1e-12
+178 80 HEG3D/fcc_178_P_89_89_80 logpsi rel diff 4.7e-15 sampler value 3.0e-15 drift after 300 one-electron moves 1.1e-12
+xargs: timeout: terminated by signal 9
+xargs: timeout: terminated by signal 9
+178 60 HEG3D/fcc_178_P_89_89_60 logpsi rel diff 1.5e-15 sampler value 1.1e-15 drift after 300 one-electron moves 5.0e-12
+  fwdlap 26s E [-17709.2 -18811.2 -12235.7 -12259.2] max diff uHa/e: E 3.3e-05 lap 2.0e-11 grad 2.8e-09
+178 80 HEG3D/fcc_178_P_89_89_80 logpsi rel diff 4.7e-15 sampler value 2.2e-15 drift after 300 one-electron moves 1.1e-12
+  fwdlap 27s E [-14550.1 -15215.   -9425.1  -9428.4] max diff uHa/e: E 2.5e-05 lap 1.6e-11 grad 1.5e-10
+178 100 HEG3D/fcc_178_P_89_89_100 logpsi rel diff 9.4e-16 sampler value 1.2e-15 drift after 300 one-electron moves 2.7e-12
+  fwdlap 27s E [-12451.  -13238.6  -7672.3  -7673.2] max diff uHa/e: E 2.0e-05 lap 1.1e-11 grad 2.5e-11
+178 70 HEG3D/fcc_178_P_89_89_70 logpsi rel diff 2.9e-15 sampler value 4.5e-15 drift after 300 one-electron moves 2.6e-12
+  fwdlap 30s E [-15812.4 -16493.1 -10639.9 -10647.2] max diff uHa/e: E 2.8e-05 lap 1.8e-11 grad 7.6e-11
+  hessian 38s E [-15812.4 -16493.1 -10639.9 -10647.2] max diff uHa/e: E 2.8e-05 lap 2.0e-11 grad 7.6e-11
