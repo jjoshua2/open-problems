@@ -1,17 +1,18 @@
-Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-== own measurement (tmeasure.py): energy per site, error bar, variance per site, R-hat, quarters of the run, doublons per site, samples ==
-runs/m48_0.2.npz U 12 t2 0.2 it 0 E/site -0.657689 +- 0.000123 var/L 0.0432 Rhat 1.0014 tau 1.3 quarters -0.65754(22) -0.65764(26) -0.65772(24) -0.65786(25) D 0.02149 n 12800 burn 175s total 364s [0.26360485 0.00094126 0.        ]
+== own measurement (rmeas.py): energy per site, error bar, variance per site, R-hat, samples ==
+state.npz E/site -0.662622 +- 0.000140 var/L 0.0257 Rhat 1.0024 tau 1.1 n 5120 burn 119s total 424s [2.44645249e-01 4.08820064e-08 0.00000000e+00 4.04281197e-01] (54, np.float64(0.006493534369440113))
 
-== op_verify.py logpsi-check (verifier v1.14.3) ==
+== op_verify.py logpsi-check, then local energies of the engine against the verifier's Hamiltonian ==
 {
  "n": 48,
- "max_abs_dlog_abs": 9.947598300641403e-14,
+ "max_abs_dlog_abs": 0.0,
  "max_abs_dphase": 0.0,
  "pass": true,
- "framework": "jax",
+ "framework": "python",
  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
 }
-
-== entry/check_energy.py: total local energies, engine against the verifier ==
-t0.2 verifier [-184.38342813 -186.64588152 -194.88912603] engine [-184.38342813 -186.64588152 -194.88912603] largest difference 7.077012946720106e-12
+F_P48_p020 verifier (-189.42128582806413+5.681395638481179e-15j) engine -189.42128582806345 difference 6.821446861315267e-13 connected 1239
+F_P48_p020 verifier (-189.57748817678197+5.723848370860036e-15j) engine -189.57748817678257 difference 5.968833432618957e-13 connected 1237
+F_P48_p020 verifier (-193.37155218623485+7.514863577856227e-15j) engine -193.37155218623315 difference 1.705319123853753e-12 connected 1217
+log psi, largest difference 0.0
