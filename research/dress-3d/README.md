@@ -21,8 +21,9 @@ Forecasts were committed before the dressed state was sampled.
 | 54 electrons, rs 15 | no working three-electron terms | -40262 ± 2 | -41.4 ± 1.8 | -43.9 ± 1.8 | 495f732 |
 | 54 electrons, rs 15 | plus three-electron terms and pairing | -40333.5 ± 1.7 | -13.2 ± 0.6 | -12.6 ± 0.6 | acaced80 |
 | 54 electrons, rs 7.5 | plus three-electron terms and pairing | -65421.9 ± 3.7 | -16.6 ± 0.9 | -15.1 ± 0.9 | 9822e10d |
+| 54 electrons, rs 4 | plus three-electron terms and pairing | -82250.9 ± 7.9 | -21.1 ± 1.1 | -20.9 ± 1.2 | 6b12054a |
 
-- **It transfers.** All eleven forecasts agree with the direct samples within two combined errors, seven of them within one. The effective sample of the forecast is 94 to 100 percent.
+- **It transfers.** All twelve forecasts agree with the direct samples within two combined errors, eight of them within one. The effective sample of the forecast is 94 to 100 percent.
 - **It overlaps with other terms.** The three-electron terms take most of what the factor finds on a plain parent.
 - **The path matters less for a good parent.** The plain states prefer A read a little way along the drift path, the full state prefers A at the point itself.
 - **The inner state should be the full one.** With an inner state of pair terms only, the gain on the full rs 9 state is -8 to -9 instead of -17 (`inner.py`).
