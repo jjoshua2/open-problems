@@ -7,7 +7,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 ## The short version
 
 - **Propagator backflow won.** One determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. It is in 14 open entries of ours.
-- **The next gain on every one of those cells is the two-body response** ([N-04](log/2026-12-23-N-04-CLAUDE.md)): 0.0042 per site on 6x16, from -0.7551 to -0.759349, and 0.0042 on 6x32, to -0.758635(20). 6x32 is [claimed](claims/X-hubbard-response-6x32.md), and that claim leaves 8x48 and the 6x48 cells of [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) to the Q-10 thread. 6x48 at 1/8 holes and 6x64 are free.
+- **The next gain on every one of those cells is the two-body response** ([N-04](log/2026-12-23-N-04-CLAUDE.md)): 0.0042 per site on 6x16, from -0.7551 to -0.759349, and 0.0042 on 6x32, to -0.758635(20). 6x32 is [claimed](claims/X-hubbard-response-6x32.md), and that claim leaves 8x48 to the Q-10 thread. The 6x48 cells of [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) now reach -0.68292(5) and -0.82997(5), 0.0029 and 0.0039 lower, from [fits on small cells with the same share of holes](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md). 6x48 at 1/8 holes and 6x64 are free.
 - **Don't add amplitude factors, spin-order sums or Lanczos steps** to these states. Each was tried and gave nothing, or can't be scored in time.
 - **Only 6x16 has passed two full verifier runs.** The other energies are our own sampling.
 
@@ -54,10 +54,11 @@ At **U = 12** on 6x48 with 126+126 electrons, tables trained on 6x16 and interpo
 | 6x48 | -0.67269 ± 0.00003 | Stripe of period 8, Jastrow and backflow | yes | [VarBench code](https://github.com/varbench/methods/tree/main/scripts/Hubbard/rectangular-6x48_288_P_132_8/VMC-stripes) |
 | 6x48 | -0.67303 ± 0.00004 | The same with every orbital freed | yes | [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) |
 | 6x48 | -0.67820 ± 0.00003 | Fixed-node projection of the period-8 state | not as an entry | VarBench |
-| 6x48 | **-0.680006 ± 0.000055** | Our propagator backflow | yes | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) |
+| 6x48 | -0.680006 ± 0.000055 | Our propagator backflow | yes | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) |
+| 6x48 | **-0.682918 ± 0.000052** | The same with a two-body response, mostly fitted on 6x16 (own sampling) | yes | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
 | 6x48 | -0.6862 ± 0.0002 | Constrained-path AFQMC, charge period 8 | no | Xu et al. |
 
-Our states are within 0.0062 to 0.0067 of AFQMC, which is not an upper bound. 8x48 stays 0.0013 above 6x48 at the same filling, while AFQMC sees 0.0008. Period 8 is nearly an open shell on the wider cell, which may be the reason.
+Our live states are within 0.0062 to 0.0067 of AFQMC, which is not an upper bound. With the two-body response 6x48 is within 0.0033. Without it, 8x48 stays 0.0013 above 6x48 at the same filling, while AFQMC sees 0.0008. Period 8 is nearly an open shell on the wider cell, which may be the reason.
 
 ## The limit that decides most of this: scoring time
 
