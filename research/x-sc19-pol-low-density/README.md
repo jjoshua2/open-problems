@@ -25,3 +25,14 @@ package_configs.py's own comparison divides the packaged positions (bohr) by rs 
 (median 2e-12) but not at rs 50, 100. Feeding the same bohr positions to the engine undivided agrees with JAX to 2e-14 at
 all three rs (logs/parity_*.log), so the packaged configs.npz (reference from JAX) are right and only that printed
 comparison uses the wrong units at large rs.
+
+## Continuation (15:27-15:42 EST)
+- Three more damped steps at rs 20 (`rs20_d05_more.txt`): training samples -0.0319973(22), -0.0320053(17), -0.0320033(16).
+  Independent 200,000 samples, seed 21: -0.0320045(5) Ha/e, 6.5 uHa/e above listed -0.03201095(5) (spread 1.21).
+- rs 50, damped training from the scaled rs 20 theory state: -0.0144881(19), -0.0145377(12), -0.0145548(8).
+  Independent 100,000 samples, seed 21: -0.0145567(4) Ha/e, 8.3 uHa/e above listed -0.014564975(25) (spread 1.60).
+- rs 100, damped training from the scaled rs 20 theory state: -0.0076667(11), -0.0076976(6), -0.0077078(4).
+  Independent 100,000 samples, seed 21: -0.0077107(2) Ha/e, 6.9 uHa/e above listed -0.007717605(10) (spread 0.13).
+- rs 20 further-trained state scaled by (50/20)^0.7 (`states/theory/rs50_from_trained_rs20_more.txt`), 20,000 samples:
+  -0.0145417(13), worse than the rs 50 trained state.
+- Three more damped steps (seed 17) from the trained rs 50 and rs 100 states are running.
