@@ -319,6 +319,20 @@ Independent replay: all proofs were run again from an exported copy; logs in [`r
 | J1J2/triangular_196_P_0.125 | -26749/50000 = -0.53498 S·S | -1310701/3125 = -419.42432 (Pauli) | TRI19 | ready |
 | J1J2/triangular_400_P_0.125 | -26749/50000 = -0.53498 S·S | -106996/125 = -855.968 (Pauli) | TRI19 | ready |
 
+## TRI-EXT334943 — stronger attributed triangular bound reproduced and transferred
+
+The seven TRI19 nearest-neighbor rows above remain as historical original work. The following stronger, external lower certificate has been independently replayed and mapped to all seven actual QMBL periodic cells. See [proof and logs](https://github.com/jjoshua2/open-problems/tree/6c0a855fa653e9a0e90bb3797c7b54370ef1917d/research/certified-external-frontier-audit), [external #334943](https://github.com/lefttosolve2/open-math-agents/pull/334943). This is credited to nobody519 and predecessor authors, not a new original research record. J2=0.125 rows remain unchanged.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_108_P | −1428498853/2500000000 = −0.5713995412 S·S | −38569469031/156250000 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+| Heisenberg/triangular_144_P | −1428498853/2500000000 = −0.5713995412 S·S | −12856489677/39062500 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+| Heisenberg/triangular_300_P | −1428498853/2500000000 = −0.5713995412 S·S | −4285496559/6250000 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+| Heisenberg/triangular_324_P | −1428498853/2500000000 = −0.5713995412 S·S | −115708407093/156250000 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+| Heisenberg/triangular_576_P | −1428498853/2500000000 = −0.5713995412 S·S | −12856489677/9765625 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+| Heisenberg/triangular_900_P | −1428498853/2500000000 = −0.5713995412 S·S | −12856489677/6250000 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+| Heisenberg/triangular_1764_P | −1428498853/2500000000 = −0.5713995412 S·S | −629967994173/156250000 (Pauli) | TRI-EXT334943 | attributed; reproduced |
+
 ### Tighter floors for 13 chain instances (2026-12-24, later the same day)
 
 These replace the HOL and MAG rows above for the same instances; the older ones stay valid. [Pinned code and proofs](https://github.com/jjoshua2/open-problems/tree/c407fde98e3c5f17d58a2ddedad80b487debd758/research/proved-bounds), commit `c407fde98e3c5f17d58a2ddedad80b487debd758`. Both kinds are checked in double precision with an error allowance, so for the J1-J2 chains the weaker MAG rows remain the best floors proved in exact arithmetic. All were replayed from an exported copy.
