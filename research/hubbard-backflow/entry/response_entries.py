@@ -1,0 +1,119 @@
+"""Entries of the U = 12 states with a two-body response: folders, pull request texts and the scripts for the account owner. Same layout as collect.py, submit_tp.py, page_tp.py and update_tp.py together.
+response_entries.py collect out.json tag ...            package folders $F/F_tag, own measurement $F/U_tag.final, verifier check $F/U_tag.check, official runs $F/O_tag_1.json, _2, _combined
+response_entries.py write out.json dir code_commit artifact_commit
+F: folder of the runs (default runs-response)"""
+import glob, hashlib, json, os, re, sys, numpy as np
+here = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [here, os.path.dirname(here)]; F = os.environ.get("F", os.path.join(os.path.dirname(here), "runs-response")); DATE = "2026-12-24"
+CODE = "https://github.com/jjoshua2/open-problems"; ART = "https://github.com/jjoshua2/qmbl-artifacts"
+README = """# Conditioned propagator backflow with a two-body response on {iid}
+
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+**Energy {energy:.6f} ± {sigma:.6f} per site**, {measured}. The listed value is {listed} (Marino, Becca and Tocchio 2022, {listed_state} state with Jastrow and backflow), so this is {gain:.4f} per site lower.
+
+**State.** psi(x) = J(x) det[R(x) Phi] (c0 + sum_k c_k f_k(x)), with R(x) = P_x B(x) E(x).
+
+The first part is one determinant for both spins together, times a Jastrow factor. Phi holds the {nel} occupied orbitals of a bond-centred stripe with its moments in the plane: charge period {period}, spin period {spin}, and {filling} electrons at the momenta 0, 1, 2 and 3 (in units of 2 pi / 6) across the ladder, where a translation also flips the in-plane moment. E(x) and B(x) are local gates that depend on the configuration:
+
+- E(x) multiplies each site by a field, mixes the two spins, and hops to the four neighbours. The field and the mixing are tables over the occupations of a site and its four neighbours. The hop strengths are a table over the occupations at both ends.
+- B(x) hops up to four sites away. Its onsite and nearest-neighbour parts depend on the occupations at both ends.
+- J has charge, spin and doublon-holon pair factors and one table over a site and its four neighbours.
+
+The bracket is a linear response. Each f_k is a sum over sites and nearest-neighbour bonds of a two-electron operator placed inside the determinant: density and spin correlations, hops next to a spectator electron, pair hops, and the one-electron terms. The operators are smoothed by the free band over an imaginary time of 0.4. With G(b, a) = [b Phi (R Phi)^-1 R g](b, a), where g and b are the two smoothing matrices, every f_k is a Wick product of entries of G. The coefficients are {ncoef} numbers that depend on the occupations of the two sites and on the place in the stripe. The bracket can move the zeros of the determinant, which a Jastrow factor can't.
+
+Where the determinant vanishes to rounding (an entry of G above 1e7), psi is defined as zero.
+
+The determinant part starts from the propagator backflow of Liu and Zhang ([arXiv:2612.11302](https://arxiv.org/abs/2612.11302)) and is the ansatz of our entries at U = 8 (pull requests 178 to 180), with t' added. A linear response of this kind was first used here in pull request 118 (scidis); the smoothed local operators are those of our 6x16 entry (pull request 225).
+
+**Training.** First the determinant alone, then all numbers together by stochastic reconfiguration on a CPU, about 2,000 samples per step. For t' = -0.5 the response was found on 6x16, where the same stripe fits, and then trained on 6x48. The other cells started from that state's changes and were trained on their own lattice.
+
+**Code.** `research/hubbard-backflow/` at the commit in `metadata.yaml`: `entry/wide/rbf_host_state.py` is the log psi for the verifier (double precision, compiled with g++ on first use; needs only numpy). `cbf.cpp` and `rbf.cpp` are the engine, `rtrain.py` the trainer, `rmeas.py` the measurement, `test_rbf.py` and `test_rgrad.py` the tests.
+Code and checkpoint are Apache-2.0.
+
+**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. {timing} If you set `--chunk-size`, please use 8192 or more: a configuration has about {conn} connected ones with t', and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
+
+## Measurement
+
+{method}
+
+## Checks
+
+{checks}
+
+## AI involvement
+
+Claude in Claude Code wrote the code for the response with t', chose the stripes and fillings, trained the states and measured them. The account owner set the goal and the general direction.
+"""
+BODY = """**Instance:** {iid}
+**System:** Conditioned propagator backflow with a two-body response (Claude Code)
+**AI involvement:** ai
+**AI model and harness:** as named in `metadata.yaml`, Claude Code
+
+The state gives {energy:.5f} ± {sigma:.5f} per site. The listed value is {listed} (Marino, Becca and Tocchio 2022), so this is {gain:.4f} lower. {meas}
+{was}
+It is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.
+
+- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.
+- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.
+- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.
+- [x] {last}
+"""
+LIVE = {("48", -0.2): 203, ("48", -0.1): 202, ("48", 0.2): 201}
+def warned(off):
+    w = [[(g["name"], re.search(r"index (\S+)", str(g.get("detail")))) for g in o["gates"] if g["status"] == "warn"] for o in off]; names = sorted({n for x in w for n, _ in x})
+    if not names: return "Every gate passes."
+    if names == ["tails"] and all(w): return "Both have one warning, on heavy tails of the local energy (Hill index " + " and ".join(x[0][1][1] for x in w) + ")."
+    return "Warnings: " + "; ".join(f"seed {o['seed']}: " + (", ".join(n for n, _ in x) or "none") for o, x in zip(off, w)) + "."
+def collect(out, tags):
+    import cbf, rbf, widen
+    R = {}
+    for tag in tags:
+        f = f"{F}/F_{tag}"; inst = json.load(open(f"{f}/instance.json")); best = min(inst["rows"], key=lambda r: r["energy"]); L = inst["n_sites"]; st, Rs, c, c0, _ = rbf.load(f"{f}/state.npz"); g = st.geo; line = open(f"{F}/U_{tag}.final").read().strip(); m = re.search(r"E/site (\S+) \+- (\S+) var/L (\S+) Rhat (\S+) tau (\S+) n (\d+)", line); n = int(m[6]); own = (float(m[1]), float(m[2])); chk = open(f"{F}/U_{tag}.check").read()
+        assert '"pass": true' in chk, tag; d = [float(x) for x in re.findall(r"difference (\S+) connected", chk)]; assert len(d) == 3 and max(d) < 1e-8, (tag, d); lp = float(re.search(r'"max_abs_dlog_abs": (\S+?),', chk)[1]); fill = np.rint(widen.filling(st) * g.ly / 16).astype(int); off = [json.load(open(q)) for q in sorted(glob.glob(f"{F}/O_{tag}_[12].json"))]
+        log = "Prepared by an AI system (Claude in Claude Code), not checked by a person.\n\n== own measurement (rmeas.py): energy per site, error bar, variance per site, R-hat, samples ==\n" + re.sub(r"^\S+", "state.npz", line) + "\n\n== op_verify.py logpsi-check, then local energies of the engine against the verifier's Hamiltonian ==\n" + chk; nc = int(os.environ.get("NC", 256))
+        method = f"Our own C++ sampler, chains in double precision, from the saved state: {nc} chains from random configurations, 24 sweeps of the determinant alone and 24 of the full state as burn-in, {n // nc} samples per chain two sweeps apart, a seed not used in training. R-hat {m[4]}. The error bar comes from the spread of the chain means."
+        checks = [f"- `op_verify.py logpsi-check` passes on 48 configurations ({'no difference' if lp == 0 else f'largest difference {lp:.0e}'}).", f"- The engine's local energies agree with the verifier's Hamiltonian, t' included, to {max(d):.0e} on 3 configurations with every connected configuration.", "- On 4x4 with 2+2 electrons and t' = -0.35, over all 14,400 configurations, the two-electron operators match operators inserted into a separately written determinant, the local energies match a separately built Hamiltonian, and the samples follow the exact distribution of the state."]
+        if os.path.exists(f"{F}/U_{tag}.crowd"): checks.append("- Chains started from extreme arrangements (all electrons packed as pairs, all holes in one block, up and down spins apart) reach the energy of chains from random starts.")
+        r = dict(tag=tag, folder=f"hubbard-u12-tprime-response/6x{g.ly}_t{st.t2:g}", period=g.lam, spin=2 * g.lam if g.lam % 2 == 0 else f"{2 * g.lam} ({g.lam} together with a spin flip)", filling=", ".join(map(str, fill[:4])), nel=st.N, ncoef=int((np.unique(c) != 0).sum()), conn=re.search(r"connected (\d+)", chk)[1], listed=f"{best['energy'] / L:.4f}", listed_state=best["method_detail"].split(" +")[0], sha256=hashlib.sha256(open(f"{f}/state.npz", "rb").read()).hexdigest(), timing=os.environ.get("TIMING", ""), pr=LIVE.get((str(g.ly), st.t2)))
+        if len(off) == 2:
+            assert json.load(open(f"{F}/O_{tag}_combined.json"))["verified"], tag; e = [o["energy_per_site"] for o in off]; s = [o["sigma_per_site"] for o in off]; w = 1 / np.square(s); r.update(energy=float(np.dot(w, e) / w.sum()), sigma=float(w.sum() ** -.5), samples=sum(o["n_samples"] for o in off), sigma_method="blocking", measured="from two full runs of the verifier with different seeds", meas="It is the combination of two full runs of the verifier with different seeds.", checks="\n".join(checks + ["- Not run: `ed-gate`."]),
+                method="The verifier's `score` with its default sampler and budget, twice, with seeds " + " and ".join(str(o["seed"]) for o in off) + ": " + " and ".join(f"{o['energy_per_site']:.6f} ± {o['sigma_per_site']:.6f}" for o in off) + ", combined with inverse-variance weights. Both runs qualify, and the verifier's `combine` calls them verified. " + warned(off) + " We ran it through `entry/score_ck.py`, which puts back the burn-in that NetKet 3.22.4 skips, writes a restart file, and doesn't round configurations that are integers already. The sampler, the checks and the statistics are the verifier's.\n\n" + method + f" It gives {own[0]:.6f} ± {own[1]:.6f}."); log += "\n\n== verifier score cards ==\n" + "\n".join(json.dumps(o, indent=1).replace("/home/claude/", "") for o in off)
+        else: r.update(energy=own[0], sigma=own[1], samples=n, sigma_method="chains", measured="from our own sampling. **The verifier's full `score` has not been run on this state**", method=method, checks="\n".join(checks + ["- Not run: `score`, `score --second` and `ed-gate`."]), meas="It comes from our own sampling, on fresh chains that were not used in training. The verifier's full `score` has not been run on this state; its `logpsi-check` passes, and our local energies agree with its Hamiltonian.")
+        r["gain"] = best["energy"] / L - r["energy"]; r["log"] = log; R[inst["instance_id"]] = r; print(inst["instance_id"], f"{r['energy']:.6f} {r['sigma']:.6f} listed {r['listed']} gain {r['gain']:.4f} ({r['gain'] / r['sigma']:.0f} sigma) lam {g.lam} fill {r['filling']} coefficients {r['ncoef']} official {len(off)}")
+    json.dump(R, open(out, "w"), indent=1)
+META = '''system: "Conditioned propagator backflow with a two-body response (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "{iid}"
+energy_per_site: {energy:.6f}
+sigma_per_site: {sigma:.6f}
+sigma_method: "{sigma_method}"
+samples: {samples}
+state:
+  framework: "python"
+  entry_point: "research/hubbard-backflow/entry/wide/rbf_host_state.py:build"
+  build: null
+  kernel: null
+  code_url: "{CODE}/tree/{code}"
+  checkpoint_url: "{ART}/raw/{art}/{folder}/state.npz"
+  checkpoint_sha256: "{sha256}"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon 2.1 GHz virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: {hours}
+  notes: "Rough share of the training and measuring of all the U = 12 cells with t' together, tests included."
+paper: null
+date: "{DATE}"
+'''
+NAME = "conditioned-propagator-backflow"
+def write(src, out, code, art):
+    """entry folders under out/submissions; new cells carry today's date, live ones (#201 to #203) keep their folder and date"""
+    R = json.load(open(src))
+    for iid, r in R.items():
+        date = "2026-12-23" if r["pr"] else DATE; d = f"{out}/submissions/{iid}/{date}_jjoshua2_{NAME}"; os.makedirs(d, exist_ok=True); v = dict(r, iid=iid, CODE=CODE, ART=ART, code=code, art=art, DATE=date, hours=os.environ.get("HOURS", "4")); open(f"{d}/README.md", "w").write(README.format(**v)); open(f"{d}/metadata.yaml", "w").write(META.format(**v)); open(f"{d}/log.txt", "w").write(r["log"])
+    print(len(R), "entries")
+if __name__ == "__main__": collect(sys.argv[2], sys.argv[3:]) if sys.argv[1] == "collect" else write(*sys.argv[2:6])

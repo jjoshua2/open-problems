@@ -1,7 +1,7 @@
 """Stochastic reconfiguration of the conditioned propagator state and its two-body response together (after jtrain.py of N-04). Resumable; keeps a running average in out_avg.npz.
 rtrain.py out --init state.npz (with coef, c0, tau, diag)"""
 import argparse, os, time, numpy as np, scipy.linalg as sl, cbf, rbf, tbf, hubbf as H
-ap = argparse.ArgumentParser(); A = ap.add_argument; A("out"); A("--init"); A("--spec", default="dict(pos=True)"); A("--chains", type=int, default=256); A("--per", type=int, default=16); A("--thin", type=int, default=1); A("--burn", type=int, default=20); A("--steps", type=int, default=50); A("--minutes", type=float, default=1e9); A("--lr", type=float, default=.06); A("--shift", type=float, default=.03); A("--b1", type=float, default=0, help="part of the last step that is kept where the samples say little"); A("--eps", type=float, default=3e-3)
+ap = argparse.ArgumentParser(); A = ap.add_argument; A("out"); A("--init"); A("--spec", default="dict(pos=True)"); A("--chains", type=int, default=256); A("--per", type=int, default=16); A("--thin", type=int, default=1); A("--burn", type=int, default=20); A("--steps", type=int, default=50); A("--upto", type=int, default=10 ** 9, help="stop at this step, counted from the start"); A("--minutes", type=float, default=1e9); A("--lr", type=float, default=.06); A("--shift", type=float, default=.03); A("--b1", type=float, default=0, help="part of the last step that is kept where the samples say little"); A("--eps", type=float, default=3e-3)
 A("--maxd", type=float, default=.3); A("--seed", type=int, default=1); A("--soft", type=float, default=-1); A("--ema", type=float, default=.93); A("--freeze", default=""); A("--fix0", type=int, default=0, help="1: response only"); A("--save_min", type=float, default=3); a = ap.parse_args(); ck = a.out + ".npz"; log = open(a.out + ".log", "a"); T00 = time.time(); EK = ("b", "f0", "fm", "hop", "kap", "ja", "w", "u", "v")
 def say(*s): t = " ".join(map(str, s)); print(t, flush=True); log.write(t + "\n"); log.flush()
 fresh = not os.path.exists(ck); st, R, c, c0, d = rbf.load(a.init if fresh else ck); tau, diag, soft = R.tau, bool(d["diag"]), R.q.soft
@@ -16,7 +16,7 @@ def average():
     if avg is None: avg = cur; return
     m = min(avg["m"] + 1, 1 / (1 - a.ema)); avg = {k: avg[k] + (cur[k] - avg[k]) / m if k != "m" else m for k in cur}
 def save(): _, v = np.linalg.eigh(avg["P"]); store(a.out + "_avg.npz", cbf.State(st.geo, st.N, v[:, -st.N:], U=st.U, t2=st.t2, prof=st.prof, **{k: avg[k] for k in EK}), avg["c"], avg["c0"], mass=avg["m"], x=x); store(ck, st, c, c0, x=x, rng=r, it=it, prev=prev)
-prev = d["prev"].copy() if not fresh and "prev" in d and len(d["prev"]) == PA + K + 1 else np.zeros(PA + K + 1); end = it + a.steps; last = time.time()
+prev = d["prev"].copy() if not fresh and "prev" in d and len(d["prev"]) == PA + K + 1 else np.zeros(PA + K + 1); end = min(a.upto, it + a.steps); last = time.time()
 while it < end and time.time() - T00 < 60 * a.minutes:
     t0 = time.time(); oc, oe, ol, info = rbf.run32(R, c, c0, x, r, ns=a.per, thin=a.thin, chains32=False); t1 = time.time(); e = oe.ravel().copy(); n = len(e); q = oc.reshape(n, L); med = np.median(e); s = 1.4826 * np.median(abs(e - med))
     R_ = R; O, F, av, _, bad = rbf.grad(R, c, c0, q, cls, lab, K); t2 = time.time(); X = np.hstack([O * sc, F, av[:, None] / L]).astype(np.float64)
