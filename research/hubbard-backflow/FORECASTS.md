@@ -139,3 +139,9 @@ Written on 2026-12-24 before any sampling of the corrected state. Start: the 12x
 Written on 2026-12-24 with the start of the state without stripes known (-0.9270(8) on 256 samples, tables of the striped state and a weak d-wave field) and before its training. On 12x12 with 60+60 electrons the state without stripes lies 0.0010(1) below the striped one at U = 2 and 0.0014(1) below at U = 4, both with the response. Exchange, which pays for stripes, grows with U. **Forecast: at U = 6 the two states, trained and corrected alike, differ by less than 0.001 per site; the stripes set in between U = 5 and 8.** The striped state with its first response fit has -0.9286(2).
 
 F15, step 1 (2026-12-24 22:05 UTC): the state without stripes, 20 training steps, has -0.92551(19) on 5,120 samples; its first response fit gains 0.0037(3) on held-out chains (stripes: -0.9260(2), then -0.9286(2)). Expected for its corrected state in direct sampling: -0.9292(4).
+
+**Outcome of F15: passed, with the sign open to the last.** 5,120 direct samples of the corrected state without stripes give -0.92942(17), 0.0008(3) below the stripe at the same stage. A second fit gains 0.0004(1) more on held-out chains. At 1/6 holes on 12x12 the order without stripes is therefore lowest at U = 2, 4 and 6.
+
+## F16. 288 sites, U = 6, without stripes
+
+Written on 2026-12-24 (23:00 UTC) before any sampling of the corrected state. The state of F15 carried to the 288 sites has -0.92540(19) on 3,072 samples, its response coefficients (second fit) times 0.84 gain 0.0036(2). **Forecast for the verifier: -0.9290(3) per site**, against -0.92859(12) for the striped state of F12. Listed value: -0.91859.
