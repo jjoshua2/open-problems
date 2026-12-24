@@ -1,0 +1,3 @@
+# Standalone saved witness replay
+
+Run `python replay_archive.py 2`, `python replay_archive.py 4`, and `python replay_archive.py 6` in this folder. The credited pinned operator enumerator (detochenko #346726, Apache-2.0) is bundled as source/run.py, original Git blob ca1b7e106f633520c9e577363dd4fabe32c18a07. LICENSE and NOTICE preserved. This verifies each saved exact rational lower without reoptimizing or assuming previous coupling transfers. Independently reproduced logs are included. For the four derived attractive sectors the exact SU(2)/selective particle-hole argument in README.md, integer Fock-column controls and rational shifts in bounds.csv complete the transfer. The optimizer seeds are described in README.md and are not needed for exact replay.
