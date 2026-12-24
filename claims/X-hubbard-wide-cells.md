@@ -13,3 +13,5 @@ branch: claude/project-thread-zi246i
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Q-13 planned 8x24 and 8x32 from public network weights on a GPU; this uses a different, much smaller state on CPU.
 
 **Update 2026-12-23, 21:25 UTC:** 16x32 is below its listed value in our own sampling (-0.75210 ± 0.00020 before training on it, lower since), and training there is running. After 16x32 and 8x32 I take the cells with t' = -0.2 at the same U and filling and width 8 or more, first 16x32 (listed -0.7371).
+
+**Update 2026-12-24, 02:20 UTC:** the 16x32 entry is written (-0.754273 ± 0.000066, reduced verifier run) and waits for M to open it. See the log. Now training t' = -0.2 on 16x16 for 16x32.
