@@ -1,0 +1,24 @@
+{"allocation": [1, 1, 1], "lower_screen": -0.8236981588750881}
+{"allocation": [0.99, 0.99, 1], "lower_screen": -0.8243011144616462}
+{"allocation": [0.975, 0.975, 1], "lower_screen": -0.8252331985466671}
+{"allocation": [0.95, 0.95, 1], "lower_screen": -0.8268700716429136}
+{"allocation": [0.9, 0.9, 1], "lower_screen": -0.830514012789887}
+{"allocation": [0.85, 0.85, 1], "error": "check failed: variances of the second scale"}
+{"allocation": [0.99, 1, 0.5], "lower_screen": -0.8237475209510894}
+{"allocation": [0.99, 1, 1], "lower_screen": -0.8238848913848268}
+{"allocation": [0.99, 1, 2], "lower_screen": -0.8242219631429498}
+{"allocation": [0.975, 1, 0.5], "lower_screen": -0.823821489840305}
+{"allocation": [0.975, 1, 1], "lower_screen": -0.8241708224779019}
+{"allocation": [0.975, 1, 2], "lower_screen": -0.8250312818711789}
+{"allocation": [0.95, 1, 0.5], "lower_screen": -0.8239445668238299}
+{"allocation": [0.95, 1, 1], "lower_screen": -0.8246627432830868}
+{"allocation": [0.95, 1, 2], "lower_screen": -0.8264502762353348}
+{"allocation": [1, 0.99, 0.5], "lower_screen": -0.824251529811456}
+{"allocation": [1, 0.99, 1], "lower_screen": -0.8241117906596072}
+{"allocation": [1, 0.99, 2], "lower_screen": -0.8237764029822049}
+{"allocation": [1, 0.975, 0.5], "lower_screen": -0.8251083906996638}
+{"allocation": [1, 0.975, 1], "lower_screen": -0.8247429824745292}
+{"allocation": [1, 0.975, 2], "lower_screen": -0.8238939437131376}
+{"allocation": [1, 0.95, 0.5], "lower_screen": -0.8266171276024523}
+{"allocation": [1, 0.95, 1], "lower_screen": -0.8258262523526533}
+{"allocation": [1, 0.95, 2], "lower_screen": -0.8240903160102402}
