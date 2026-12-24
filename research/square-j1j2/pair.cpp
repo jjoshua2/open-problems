@@ -90,7 +90,22 @@ static Obs2 obs2_all(const State &S, const Near &nr, vector<double> &h, Work &w)
     o.W += -.5 * L.J[b] * (D + P[si] * diag); }
   return o;
 }
+// The same for a kernel that couples every pair of sites (K, N x N, zero diagonal): plain matrix products, O(N^3).
+static const double *KD = nullptr;
+static Obs2 obs2_dense(const State &S, const double *K, Work &w) {
+  const int N = S.N, n = S.n; const double *M = S.M.data(); Obs2 o{0, 0, 0}; const size_t NN = size_t(N) * N, nn = size_t(n) * n; w.Y.assign(NN, 0.); w.P.resize(nn); w.Y2.assign(nn, 0.); static thread_local vector<double> C, g, kd, ku, F, A; C.resize(NN); g.resize(nn); kd.resize(nn); ku.resize(nn); F.assign(N, 0.); A.assign(nn, 0.);
+  for (int i = 0; i < N; i++) { double y = 0; const double *k = K + size_t(i) * N; for (int j = 0; j < N; j++) y += k[j] * S.spin[j]; F[i] = y; o.E += .125 * S.spin[i] * y; }
+  for (int q = 0; q < n; q++) { const double *k = K + size_t(S.dn[q]) * N, *u = K + size_t(S.up[q]) * N; for (int p = 0; p < n; p++) { g[size_t(q) * n + p] = -.5 * k[S.up[p]]; kd[size_t(q) * n + p] = k[S.dn[p]]; ku[size_t(q) * n + p] = u[S.up[p]]; } }
+  for (int q = 0; q < n; q++) { const double *a = M + size_t(2 * q) * N, *b = a + N; for (int p = 0; p < n; p++) { double G = g[size_t(q) * n + p], P = a[2 * p] * b[2 * p + 1] - a[2 * p + 1] * b[2 * p], h = G * P; w.P[size_t(q) * n + p] = P; o.E += h; o.R += h * h;
+      double *c0 = &C[size_t(2 * p) * N + 2 * q], *c1 = c0 + N; c0[0] = G * b[2 * p + 1]; c0[1] = -G * a[2 * p + 1]; c1[0] = -G * b[2 * p]; c1[1] = G * a[2 * p]; } }
+  auto mul = [](const double *a, const double *b, double *c, int m) { for (int i = 0; i < m; i++) { double *z = c + size_t(i) * m; int k = 0; for (; k + 3 < m; k += 4) { const double *y = b + size_t(k) * m, *v = y + m, *r = v + m, *s = r + m; double p = a[size_t(i) * m + k], q = a[size_t(i) * m + k + 1], t = a[size_t(i) * m + k + 2], u = a[size_t(i) * m + k + 3]; for (int j = 0; j < m; j++) z[j] += p * y[j] + q * v[j] + t * r[j] + u * s[j]; } for (; k < m; k++) { const double *y = b + size_t(k) * m; double p = a[size_t(i) * m + k]; for (int j = 0; j < m; j++) z[j] += p * y[j]; } } };
+  auto trace = [](const double *a, int m) { double z = 0; for (int r = 0; r < m; r++) for (int c = 0; c < m; c++) z += a[size_t(r) * m + c] * a[size_t(c) * m + r]; return z; };
+  mul(C.data(), M, w.Y.data(), N); vector<double> &gt = C; for (int q = 0; q < n; q++) for (int p = 0; p < n; p++) gt[size_t(p) * n + q] = g[size_t(q) * n + p]; mul(gt.data(), w.P.data(), w.Y2.data(), n); o.W = trace(w.Y2.data(), n) - trace(w.Y.data(), N); mul(kd.data(), w.P.data(), A.data(), n); mul(w.P.data(), ku.data(), A.data(), n);
+  for (int q = 0; q < n; q++) for (int p = 0; p < n; p++) { size_t k = size_t(q) * n + p; double G = g[k], kk = -2 * G; o.W += G * (w.P[k] * -.5 * (F[S.up[p]] - F[S.dn[q]] + 2 * kk) + .5 * A[k] - .5 * kk); }
+  return o;
+}
 static Obs2 obs2(const State &S, const Near &nr, vector<double> &h) {
+  if (KD) { static thread_local Work w; return obs2_dense(S, KD, w); }
   if (nr.ptr[S.L.nb] < 0) { static thread_local Work w; Near n2{nr.ptr + S.L.nb + 1, nr.idx}; return obs2_all(S, n2, h, w); }
   const Lat &L = S.L; const int N = L.N, nb = L.nb; const double *M = S.M.data(); Obs2 o{0, 0, 0};
   for (int b = 0; b < nb; b++) { int i = L.bi[b], j = L.bj[b]; double J = L.J[b]; if (S.spin[i] == S.spin[j]) { h[b] = 0; o.E += J / 4; continue; } if (S.spin[i] < 0) std::swap(i, j); double r = .5 * J * S.ratio(i, j); h[b] = r; o.E += r - J / 4; o.R += r * r; }
@@ -158,6 +173,7 @@ void derivs_full(int N, int nb, const int *bi, const int *bj, const double *J, c
     for (int r = 0; r < n; r++) for (int c = 0; c < n; c++) add(S.up[c], S.dn[r], -(1 - sum) * S.M[size_t(2 * r + 1) * N + 2 * c]); }
 }
 void energy_couplings(const double *j) { JH = j; }
+void dense_kernel(const double *k) { KD = k; }     // null: the kernel is the bond list again
 // second-order state.  tw = t, m, q, s, w, t1, c, k.  c > 0 samples sqrt(F^2 + c^2) in place of F: a guide without zeros, for tuning (then use every = 0).
 // Sampling in three stages: |psi|^2, then the first-order factor with t1 = tw[5], then the rest.  every: local energy of Psi for one sample in `every` (NaN otherwise).
 // out per sample: E_L, R, W, F, local energy of Psi

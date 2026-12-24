@@ -34,10 +34,24 @@ The second bracket is the lowest variational value listed on 24 December 2026. 1
 - **Staggered order in f** (`sym=2`, J2 = 0.4, 10x10): lowers the plain state by 0.0005 but, after the two steps, ends 0.0005 above the singlet.
 - **Stripe or plaquette freedom** (2 x 2 supercell, J2 = 0.55 and 0.6, 10x10): no gain.
 
+## Beyond the pocket: 10x10 at J2 = 0.65 and 0.9
+
+Here the ground state has stripes, and a uniform singlet f stops at -0.585 at J2 = 0.9 (listed -0.63417). With stripes in f (supercell 2x1, `fit.py ... sup=2x1 stripe=1 stag=.3`) the same state gets close, but not below:
+
+| J2 | plain | two steps in H | total spin removed as well (`spin.py`) | listed |
+|---|---|---|---|---|
+| 0.65 | -0.4836(2) | -0.4909(2) | not run | -0.49467 |
+| 0.9 | -0.6166(3) | -0.6291(3) to -0.6297(5) | 0.0016 lower on the same samples | -0.63417 |
+
+**Why it stops:** the stripes break spin symmetry. At J2 = 0.9 the plain state has <S^2> = 8.9(7), and only 10% of its weight has total spin 0 (15% at 0.65). `project.py` estimates the energy of that part alone: 0.0044(12) lower at 0.65, and 0.005 to 0.009 lower, each with an error of 0.003 or more, at 0.9. If two steps gained as much on it as on the plain state, both cells would land about on the listed values. So a state projected on total spin 0 (sums of Pfaffians over spin rotations) is the next thing to try, best with f trained under the projection.
+
+`spin.py` does the cheap version: the factor is made of K = H + c sum of S_i.S_j over all pairs, which costs no new code in the verifier state (its K is a full matrix). It gives about a third of the gain.
+
 ## Files
 
 - `fit.py` trains f. `two.py` samples and solves for t and s. `measure2.py` measures the energy directly. `table.py`, `setnum.py`: a longer sample for t and s.
 - `pair.cpp`, `pair.py`, `second.py`, `cells.py`: ratios, E_L, W, lattices. `test_second.py`: check against all configurations of a 4x4 cell.
+- `spin.py`, `project.py`: total spin, as above. `second.dense` switches the factor to a kernel that couples all pairs.
 - `entry/state.py` is the state for the verifier, `entry/fast.cpp` the same function for CPUs, `entry/make_entry.py` writes and compares both. In them k = 1e-9 switches the exponential off.
 
 Licence Apache-2.0.

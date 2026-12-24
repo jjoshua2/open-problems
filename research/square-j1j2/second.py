@@ -3,10 +3,15 @@ import numpy as np, pair
 from numpy.ctypeslib import ndpointer as nd
 import ctypes; I = ctypes.c_int; ip, dp = pair.ip, pair.dp; _l = pair._l
 _l.run2.argtypes = [I, I, ip, ip, dp, dp, ip, ip, dp, I, ctypes.c_long, I, I, I, I, ip, dp, ip, dp]; _l.table2.argtypes = [I, I, ip, ip, dp, dp, ip, ip, I, ip, dp]
-_l.energy_couplings.argtypes = [ctypes.c_void_p]
+_l.energy_couplings.argtypes = [ctypes.c_void_p]; _l.dense_kernel.argtypes = [ctypes.c_void_p]
 def _H(c):
     """couplings of the Hamiltonian: c.H if the factor's kernel c.J is another operator"""
     c._h = np.ascontiguousarray(getattr(c, 'H', c.J), float); _l.energy_couplings(c._h.ctypes.data); return c._h
+def dense(c, lam=0., K=None):
+    """from now on the factor is made of K = H + lam sum over all pairs of S_i.S_j (or of the matrix K); None: back to the bond list"""
+    if lam is None: c._k = None; _l.dense_kernel(None); return
+    if K is None: K = np.zeros((c.N, c.N)); np.add.at(K, (c.bi, c.bj), c.J); K = K + K.T + lam * (1 - np.eye(c.N))
+    c._k = np.ascontiguousarray(K, float); _l.dense_kernel(c._k.ctypes.data)
 def near(c, rc, slow=False):
     """bonds b' with a site at most rc steps (along bonds) from a site of b; rc < 0: all bonds"""
     n = len(c.bi)
