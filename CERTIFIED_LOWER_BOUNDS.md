@@ -1945,3 +1945,11 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HEG3D/sc_27_P_27_0_10 | -12779/200000 | -345033/200000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
 | HEG3D/sc_27_P_27_0_30 | -26557/1000000 | -717039/1000000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
 | HEG3D/sc_27_P_27_0_50 | -8329/500000 | -224883/500000 | HEG3D-SC-OPT-CHARGE-LARGE | ready; exact optimized positive mixture |
+
+### Dec 24: 12×12 Hubbard half-filled U8 warm minimal finite PQG
+
+[Exact L12 U8 packed proof](https://github.com/jjoshua2/open-problems/tree/4275768288e5b8750bf81852ab2b7b3b442bcf31/research/certified-hubbard-pqg-L12-U8-minimal). Same-geometry U6 transfer, 800 steps, exact twelfth-root proof. Safe −0.586980/site, raw −60270854651715385658797516255259/102679698618486581521232959635456; +0.149113333 from prior −.736093333; closes 70.5% gap to listed AFQMC −75.54/144 total. Packed input all ten dyadic checker arrays equal; root independent replay on decoded packed input byte-identical. No new distinct case or accepted lower result.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_144_P_72_8 | -29349/50000 | -264141/3125 | HUB-PQG-L12-U8-MIN | ready; exact twelfth-root certificate |
