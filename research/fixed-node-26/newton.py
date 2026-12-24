@@ -33,6 +33,7 @@ K = C.K
 STEP = env("STEP", 0.13 * (26 / N) ** 0.55 * (30 / RS) ** 0.25)
 MU, SUB = env("MU", 0.37) * K, int(env("SUB", 24))  # damping, cheap moves per test of the factor
 GUIDE = env("GUIDE", 26)  # how much more often the neighbourhood of the zeros is visited
+LEAST = env("LEAST", 0.3)  # a refit stops after five rounds when two in a row expect to gain less than this
 SAFE, FOLDS = (
     env("SAFE", 1.0),
     16,
@@ -371,7 +372,7 @@ def main(start, out, rounds, draws, mode):
     least = np.sqrt(np.where(moves, 6 * K, MU))  # modes with less curvature than this times <O^2> are damped
     S = 0
     hist, blocks, energies = [], [], []
-    backs = 0
+    backs = small = 0
     t0 = time.time()
     rng = np.random.default_rng(int(time.time()))
     eps = 1e-3
@@ -444,6 +445,10 @@ def main(start, out, rounds, draws, mode):
         q = q + dq
         P = split(q)
         save(out, *((P[0], None, None, 0.0) if alone else P), x, hist=np.array(energies))
+        small = small + 1 if gain[0] > -LEAST else 0
+        if len(hist) >= 5 and small > 1:
+            print("nothing left to gain", flush=True)
+            break
 
 
 if __name__ == "__main__":

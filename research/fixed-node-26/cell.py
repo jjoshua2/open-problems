@@ -1,13 +1,16 @@
 """Take one cell through all steps: start from another cell's plain state, refit, forecast (committed and pushed before the test), test, joint
 refit, energy from stored and from random starts.  Finished steps are skipped, so an interrupted run can be repeated.
+If the source has a factor, the whole state is carried over and goes straight to the joint refit.
 
-    python cell.py CELL rs source_plain.npz N_source rs_source folder        CELL: 42 for 21 + 21 electrons, 21p for 21 with one spin
+    python cell.py CELL rs source.npz N_source rs_source folder        CELL: 42 for 21 + 21 electrons, 21p for 21 with one spin
 """
 
 import os
 import subprocess
 import sys
 import time
+
+import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -55,13 +58,16 @@ if __name__ == "__main__":
 
     run("start", start, env, "transfer.py", SOURCE, N1, RS1, start)
     partial = f"{FOLDER}/running.npz"
-    run("plain", plain, env, "newton.py", start, partial, 12, 16 * more, "alone", partial=partial)
-    if not os.path.exists(dressed):
-        run("forecast", dressed, env, "forecast.py", "forecast", plain, dressed, 901, 48 * more, report)
-        publish(f"Forecast for {title}, before sampling", report)
-    if not os.path.exists(f"{FOLDER}/test.log"):
-        run("test", f"{FOLDER}/test.done", env, "forecast.py", "test", dressed, 902, 48 * more, report)
-        publish(f"Test of the forecast for {title}", report)
+    if "D" in np.load(start).files:
+        dressed = start
+    else:
+        run("plain", plain, env, "newton.py", start, partial, 12, 16 * more, "alone", partial=partial)
+        if not os.path.exists(dressed):
+            run("forecast", dressed, env, "forecast.py", "forecast", plain, dressed, 901, 48 * more, report)
+            publish(f"Forecast for {title}, before sampling", report)
+        if not os.path.exists(f"{FOLDER}/test.log"):
+            run("test", f"{FOLDER}/test.done", env, "forecast.py", "test", dressed, 902, 48 * more, report)
+            publish(f"Test of the forecast for {title}", report)
     run("joint", joint, env, "newton.py", dressed, partial, 10, (8 if few else 12) * more, "joint", partial=partial)
     run("stored", f"{HERE}/{energy[0]}", env, "measure.py", joint, 903, 256, 64 * more, "--out", energy[0])
     run("random", f"{HERE}/{energy[1]}", env, "measure.py", joint, 904, 256, 64 * more, "--random", "--out", energy[1])
