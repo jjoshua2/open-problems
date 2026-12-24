@@ -163,7 +163,7 @@ struct Fast {
       }
       const double h = c * c + s * s - N;
       a += G.field[32 + sm[q]] * h;
-      if (sm[q] < 4) J += G.p[sm[q]] * h + G.ps[sm[q]] * (cs * cs + sd * sd - N);
+      J += G.p[sm[q]] * h + G.ps[sm[q]] * (cs * cs + sd * sd - N);
     }
     J += Gas::cap(a);
 #pragma omp simd

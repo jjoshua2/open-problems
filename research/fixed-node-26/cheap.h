@@ -1,6 +1,6 @@
 // The factor's energy for phi = e^U D, U = pair functions and shells (see cheap.py), in one pass over the pairs:
 // complete = false: B = V - K (lap U + |grad U|^2 + 2 grad U . grad log|D|).  complete = true: the local energy E = B -
-// K (lap log|D| + |grad log|D||^2). par: [L, k, rs, nsh, norb, nv, v0, u[7][2], h[7][2], p[4], ps[4], flow[2], b[7]]
+// K (lap log|D| + |grad log|D||^2). par: [L, k, rs, nsh, norb, nv, v0, u[7][2], h[7][2], p[8], ps[8], flow[2], b[7]]
 // then nsh x (a, b, shell), norb x (qx, qy, weight), nv x (a, b, c), and [0] or [1, three-electron field of phi: 4 x (g
 // like, g unlike, v like, v unlike, v mixed, t like, t unlike, t mixed), 8 shells, constant]. cos and sin of (a k x + b
 // k y) for all electrons and small integers a >= 0, b, from products of the first harmonics
@@ -31,7 +31,7 @@ struct Harmonics {
   }
 };
 struct Cheap {
-  double L, k, rs, v0, u[2][7], h[2][7], p[4], ps[4], fl[2], b[7], K;
+  double L, k, rs, v0, u[2][7], h[2][7], p[8], ps[8], fl[2], b[7], K;
   int nsh, norb, nv;
   const double *sh, *orb, *pot, *fld;
   mutable vector<double> M, Bi;
@@ -55,12 +55,12 @@ struct Cheap {
         h[s][w] = a[14 + 2 * w + s];
       }
     a += 28;
-    std::copy(a, a + 4, p);
-    std::copy(a + 4, a + 8, ps);
-    fl[0] = a[8];
-    fl[1] = a[9];
-    std::copy(a + 10, a + 17, b);
-    a += 17;
+    std::copy(a, a + 8, p);
+    std::copy(a + 8, a + 16, ps);
+    fl[0] = a[16];
+    fl[1] = a[17];
+    std::copy(a + 18, a + 25, b);
+    a += 25;
     sh = a;
     orb = sh + 3 * nsh;
     pot = orb + 3 * norb;
@@ -353,7 +353,6 @@ struct Cheap {
     }
     for (int q = 0; q < nsh; q++) {
       const int m = int(sh[3 * q + 2]);
-      if (m >= 4) continue;
       const double qx = k * sh[3 * q], qy = k * sh[3 * q + 1];
       alignas(64) double c[N], s[N];
       double a = 0, d = 0, as = 0, ds = 0;

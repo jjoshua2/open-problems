@@ -5,7 +5,7 @@ U_phi holds pair functions and |rho_q|^2 shells only; D is the determinant of th
 
 import numpy as np, jax, jax.numpy as jnp, jstate as js
 
-PHI = dict(u=(7, 2), p=(4,), ps=(4,))
+PHI = dict(u=(7, 2), p=(8,), ps=(8,))
 
 
 def forces(C, P, F, x, value=True, complete=False):
@@ -39,8 +39,7 @@ def forces(C, P, F, x, value=True, complete=False):
     q2 = k * k * (C.sh**2).sum(1)
     rho = [(g, g @ co, g @ si) for g in (jnp.ones(N), C.sig)]
     sh = [a * a + bb * bb - N for _, a, bb in rho]
-    w4 = lambda p: jnp.concatenate([p, jnp.zeros(4)])[C.shi]
-    for (g, a, bb), S, c in zip(rho, sh, (w4(F["p"]), w4(F["ps"]))):
+    for (g, a, bb), S, c in zip(rho, sh, (F["p"][C.shi], F["ps"][C.shi])):
         fr += 2 * k * (g[:, None] * (bb * co - a * si) * c) @ C.sh
         lap += (2 * q2 * (-S)) @ c
     if "fg" in F:
@@ -98,7 +97,7 @@ def forces(C, P, F, x, value=True, complete=False):
         u = mix(P["u"], 0) + C.cusp * ex * r
         out.update(
             sign=sg,
-            val=ld + 0.5 * u.sum() + sh[0] @ w4(P["p"]) + sh[1] @ w4(P["ps"]) + field(C, P, E, s, ss, sh[0], off),
+            val=ld + 0.5 * u.sum() + sh[0] @ P["p"][C.shi] + sh[1] @ P["ps"][C.shi] + field(C, P, E, s, ss, sh[0], off),
         )
     return out
 

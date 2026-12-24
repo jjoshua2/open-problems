@@ -5,7 +5,7 @@
 // its Laplacian (forward mode), so a new determinant or operator needs only its value formula.
 //
 // psi(X) = exp(U(X)) * S(X)
-//   U  smooth positive factor: pair polynomial, four plane-wave shells, capped three-electron field
+//   U  smooth positive factor: pair polynomial, up to eight plane-wave shells, capped three-electron field
 //      (same form as research/heg-periodic-fields/nodes/state.py, whose numbers it must reproduce)
 //   S  the part with the zeros, selected by `kind`
 //        0  plane waves at the bare positions
@@ -151,11 +151,11 @@ struct Wave {
 };
 struct Gas {
   double rs, L, k, rc, alpha, bg;
-  double f[2][2][9] = {}, p[4];  // [same/anti][u / eta][power]
+  double f[2][2][9] = {}, p[8] = {};  // [same/anti][u / eta][power]
   double field[41], c[64];
   int kind, nw13;
   bool soft;
-  double pu[2][7], ph_[2][7], ps[4];  // smooth pair functions (c[40] = 1), see jstate.py
+  double pu[2][7], ph_[2][7], ps[8] = {};  // smooth pair functions (c[40] = 1), see jstate.py
   vector<Wave> w;
   Gas(double r, const double *base, const double *fld, const double *node, int nc, int kd) : rs(r), kind(kd) {
     L = std::sqrt(N * pi);
@@ -176,7 +176,8 @@ struct Gas {
           pu[s][q] = base[36 + 2 * q + s];
           ph_[s][q] = base[50 + 2 * q + s];
         }
-      std::copy(base + 64, base + 68, ps);
+      std::copy(base + 64, base + 72, ps);
+      std::copy(base + 72, base + 76, p + 4);
     }
     std::copy(base + 32, base + 36, p);
     std::copy(fld, fld + 41, field);
@@ -425,7 +426,7 @@ struct Gas {
       T h = C * C;
       fma_(h, S, S);
       h = h + T(-double(N));
-      if (idx < 4) J += p[idx] * h;
+      J += p[idx] * h;
       a += field[32 + idx] * h;
     }
     if (soft) {
@@ -435,7 +436,7 @@ struct Gas {
           pr = q.m;
           id++;
         }
-        if (id > 3) break;
+        if (id > 7) break;
         T C(0.), S(0.);
         swave(C, S, x, q);
         T h = C * C;

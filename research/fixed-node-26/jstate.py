@@ -175,8 +175,8 @@ def init():
     return dict(
         u=z((7, 2)),
         h=z((7, 2)),
-        p=z(4),
-        ps=z(4),
+        p=z(8),
+        ps=z(8),
         fg=z((4, 2)),
         fv=z((4, 3)),
         ft=z((4, 3)),
@@ -231,8 +231,7 @@ def local(C, P, x):
         shv.append(a * a + b * b - N)
         shg.append(2 * sg[:, None] * (b * co - a * si))
         shl.append(2 * q2 * (N - a * a - b * b))
-    pc = jnp.concatenate([P["p"], jnp.zeros(4)])[C.shi]
-    ps = jnp.concatenate([P["ps"], jnp.zeros(4)])[C.shi]
+    pc, ps = P["p"][C.shi], P["ps"][C.shi]
     for c, i in ((pc, 0), (ps, 1)):
         val += shv[i] @ c
         gr += k * (shg[i] * c) @ C.sh

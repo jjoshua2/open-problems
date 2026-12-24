@@ -65,11 +65,12 @@ def load(f):
     """front, positive part of phi, D = [T, w, m, c, h], T0, positions (None where the file has none)"""
     z = np.load(f)
     x = z["x"] if "x" in z.files else None
-    Pt = {k: np.asarray(z[k], float) for k in KEYS}
+    size = lambda k, v: np.append(v, np.zeros(8 - len(v))) if k in ("p", "ps") else v  # older files have four shells
+    Pt = {k: size(k, np.asarray(z[k], float)) for k in KEYS}
     if "D" not in z.files or not z["D"].size:
         return Pt, {k: Pt[k].copy() for k in OWN}, None, 0.0, x
     D = z["D"].copy()
-    Pr = {k: np.asarray(z["phi_" + k], float) for k in OWN}
+    Pr = {k: size(k, np.asarray(z["phi_" + k], float)) for k in OWN}
     if len(D) == 4:
         D = np.append(D, 0.0)  # files without the level h next to the zeros
     return Pt, Pr, D, float(z["T0"]), x

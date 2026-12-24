@@ -41,8 +41,8 @@ def move(P, N1, rs1, N2, rs2):
     for k in ("u", "p", "fg", "fv", "ft", "fs"):
         P[k] = P[k] * np.sqrt(rs2 / rs1)
     P["u"] -= rs2 * tail
-    for k, n in (("p", 4), ("ps", 4), ("fs", 8)):
-        P[k] = np.interp(q2[:n], q1[:n], P[k]) * N1 / N2
+    for k in ("p", "ps", "fs"):
+        P[k] = np.interp(q2, q1, P[k]) * N1 / N2
     if N1 != N2:
         P["orb"] = 0 * P["orb"]
         P["flow"] = P["flow"] * N1 / N2

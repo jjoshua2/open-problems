@@ -83,7 +83,7 @@ def positive(C, F, g, x):
     h = []
     for z, c in ((jnp.ones(N), F["p"]), (C.sig, F["ps"])):
         a, v = z @ co, z @ si
-        c = jnp.concatenate([c, jnp.zeros(4)])[C.shi]
+        c = jnp.concatenate([c, jnp.zeros(8 - len(c))])[C.shi]
         h.append(a * a + v * v - N)
         f += 2 * k * (z[:, None] * (v * co - a * si) * c) @ C.sh
         lap -= (2 * q2 * h[-1]) @ c
