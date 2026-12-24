@@ -10,6 +10,7 @@ Work for Q-10, N-11 and X-hubbard-6x48-other-fillings of the [research index](ht
 | `test_pbf.py 1 1 1` | every 4x4 configuration against NetKet's Hamiltonian and an independent determinant; derivatives; symmetry |
 | `ptrain.py` | stochastic reconfiguration on symmetry-tied tables, resumable, `--eval N` for a quick energy |
 | `transfer.py` | carries a trained state to another cell, filling or stripe period. **Look at the overlap it prints:** a fit far below e^-1 means the new orbitals are not the trained ones |
+| `joint.py`, `jfit.py`, `jmulti.py` | one set of numbers for any list of cells: fit, carry by replaying the orbital steps, compare. Results in `joint-fit/`. **Use this instead of `transfer.py` for a new cell** |
 | `compare.py` | energy difference of two states on common samples, about 0.00004 per site in a minute |
 | `measure.py` | independent energy from random starts with R-hat, resumable |
 | `inner_gain.py`, `counts_gain.py` | which further terms carry local-energy variance, on held-out samples |
