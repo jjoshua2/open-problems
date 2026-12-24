@@ -2,15 +2,33 @@
 with its own local energy.  Positions in units of rs.  Every pair function is infinitely differentiable away from contact (no cut at half the box).
 
 log psi  = U + log|det M(y)|
-U        = sum_pairs [cusp r e^{-r^2} + sum_w a_w g_w, r = sqrt(2 tau)] + shells of |rho_q|^2 (charge, spin) + cap(three-electron field),  g_w = exp(-tau/w^2), tau ~ r^2/2 periodic
+U        = sum_pairs [cusp r e^{-r^2} + sum_w a_w g_w + ripples, r = sqrt(2 tau)] + shells of |rho_q|^2 (charge, spin) + cap(three-electron field),  g_w = exp(-tau/w^2), tau ~ r^2/2 periodic
+ripples  = sum_n c_n L_n(q) e^{-q/2}, q = 2 tau / .75^2, n = 1 .. 12 (Laguerre polynomials): the pair function of a dense liquid oscillates with the distance between neighbours
 y_i      = x_i + sum_j sum_w h_w g_w s_ij + long-wave flow,  M_ij = sum_q w_q cos q.(y_i - y_j)
 log psi' = log psi - T A(x + drift for T/2),  A = w tanh(q/w),  q = (E_L - m)/(1 + |grad log psi|^2/c)"""
+
+from math import comb, factorial
 
 import numpy as np, jax, jax.numpy as jnp
 
 jax.config.update("jax_enable_x64", True)
 FW = np.array([0.48, 0.68, 0.95, 1.35])
 PW = np.array([0.34, 0.48, 0.68, 0.95, 1.35, 1.9, 2.7])  # field and pair widths
+RW, RN = 0.75, 12  # width and number of the ripples
+LAGUERRE = np.array([[(-1) ** k * comb(n, k) / factorial(k) for n in range(1, RN + 1)] for k in range(RN + 1)])
+
+
+def ripples(C, c, tau):
+    """ripples of the pair function with coefficients c (n, like or unlike spins): value and first two derivatives in tau"""
+    a, b = LAGUERRE @ c, -1 / RW**2
+    q = -2 * b * tau
+    v0 = v1 = v2 = 0
+    for n in reversed(range(RN + 1)):
+        v2 = v2 * q + v1
+        v1 = v1 * q + v0
+        v0 = v0 * q + C.same * a[n, 0] + C.anti * a[n, 1]
+    e = jnp.exp(b * tau)
+    return e * v0, b * e * (v0 - 2 * v1), b * b * e * (v0 - 4 * v1 + 8 * v2)
 
 
 class J:  # function of a pair separation: value, two slopes, Laplacian
@@ -174,6 +192,7 @@ def init():
     z = np.zeros
     return dict(
         u=z((7, 2)),
+        ur=z((RN, 2)),
         h=z((7, 2)),
         p=z(8),
         ps=z(8),
@@ -218,6 +237,8 @@ def local(C, P, x):
     cu = jnp.einsum("kc,ijc->ijk", P["u"], ch)
     lj = lambda j, c: J(*((getattr(j, a) * c).sum(-1) for a in "vabl"))
     u = lj(pg, cu) + t.fn(r * ex, c1, c2) * C.cusp
+    if "ur" in P:
+        u = u + t.fn(*ripples(C, P["ur"], tau))
     val = 0.5 * (u.v * off).sum()
     gr = jnp.stack([(u.a * off).sum(1), (u.b * off).sum(1)], -1)
     lap = (u.l * off).sum()

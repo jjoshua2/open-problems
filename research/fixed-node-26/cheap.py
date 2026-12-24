@@ -32,6 +32,9 @@ def forces(C, P, F, x, value=True, complete=False):
     c2 = C.cusp * ex * (-6 * r + 4 * r**3)
     # phi: force and Laplacian of its pair and shell part
     f1, f2 = mix(F["u"], 1), mix(F["u"], 2)
+    if "ur" in F:
+        _, w1, w2 = js.ripples(C, F["ur"], tau)
+        f1, f2 = f1 + w1, f2 + w2
     fr = ((f1 + c1)[..., None] * s).sum(1)
     lap = ((f1 + c1) * lt + (f2 + (c2 - c1) / r**2) * ss).sum()
     ph = k * x @ C.sh.T
@@ -94,7 +97,7 @@ def forces(C, P, F, x, value=True, complete=False):
         out["E"] = out["B"] - C.K * lnd
         out["nodal"] = -C.K * (lnd + 2 * (fr * g).sum())  # the part of E that diverges at the zeros
     if value:
-        u = mix(P["u"], 0) + C.cusp * ex * r
+        u = mix(P["u"], 0) + C.cusp * ex * r + (js.ripples(C, P["ur"], tau)[0] if "ur" in P else 0)
         out.update(
             sign=sg,
             val=ld + 0.5 * u.sum() + sh[0] @ P["p"][C.shi] + sh[1] @ P["ps"][C.shi] + field(C, P, E, s, ss, sh[0], off),
@@ -194,6 +197,8 @@ def pack(C, P, F):
             F["ps"],
             P["flow"],
             -1 / js.PW**2,
+            (js.LAGUERRE @ F["ur"]).ravel() if "ur" in F else np.zeros(2 * js.RN + 2),
+            [-1 / js.RW**2],
             np.c_[C.sh, C.shi].ravel(),
             np.c_[C.orb, wt].ravel(),
             np.c_[C.vw, C.vc].ravel(),

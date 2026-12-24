@@ -5,11 +5,13 @@ import numpy as np, fn, jstate as js, pairshape as ps
 
 def engine(P, rs):
     P = {k: np.asarray(v, float) for k, v in P.items()}
-    b = np.zeros(76)
+    b = np.zeros(102)
     b[32:36], b[72:76] = P["p"][:4], P["p"][4:]
     b[36:50] = P["u"].ravel()
     b[50:64] = P["h"].ravel()
     b[64:72] = P["ps"]
+    if "ur" in P:
+        b[76:] = (js.LAGUERRE @ P["ur"]).ravel()
     f = np.concatenate([np.concatenate([P["fg"], P["fv"], P["ft"]], 1).ravel(), P["fs"], [P["f0"]]])
     c = np.zeros(64)
     c[14:17] = P["orb"]

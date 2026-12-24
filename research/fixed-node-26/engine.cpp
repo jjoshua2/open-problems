@@ -156,6 +156,8 @@ struct Gas {
   int kind, nw13;
   bool soft;
   double pu[2][7], ph_[2][7], ps[8] = {};  // smooth pair functions (c[40] = 1), see jstate.py
+  double pr[2][13];  // ripples of the pair function: a polynomial in q = 2 tau / .75^2 times e^{-q / 2}
+  bool rippled = false;
   vector<Wave> w;
   Gas(double r, const double *base, const double *fld, const double *node, int nc, int kd) : rs(r), kind(kd) {
     L = std::sqrt(N * pi);
@@ -178,6 +180,8 @@ struct Gas {
         }
       std::copy(base + 64, base + 72, ps);
       std::copy(base + 72, base + 76, p + 4);
+      for (int q = 0; q < 13; q++)
+        for (int s = 0; s < 2; s++) rippled |= (pr[s][q] = base[76 + 2 * q + s]) != 0;
     }
     std::copy(base + 32, base + 36, p);
     std::copy(fld, fld + 41, field);
@@ -336,6 +340,16 @@ struct Gas {
             P2 g = fn(t, e0, be * e0, be * be * e0);
             A = A + pu[b][q] * g;
             B = B + ph_[b][q] * g;
+          }
+          if (rippled) {
+            const double be = -1 / sq(.75), q = -2 * be * t.v, e0 = std::exp(be * t.v);
+            double v0 = 0, v1 = 0, v2 = 0;
+            for (int n = 12; n >= 0; n--) {
+              v2 = v2 * q + v1;
+              v1 = v1 * q + v0;
+              v0 = v0 * q + pr[b][n];
+            }
+            A = A + fn(t, e0 * v0, be * e0 * (v0 - 2 * v1), be * be * e0 * (v0 - 4 * v1 + 8 * v2));
           }
           put(J, i, j, 1, A);
           if (kind)

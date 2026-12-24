@@ -1,9 +1,10 @@
 // The factor's energy for phi = e^U D, U = pair functions and shells (see cheap.py), in one pass over the pairs:
 // complete = false: B = V - K (lap U + |grad U|^2 + 2 grad U . grad log|D|).  complete = true: the local energy E = B -
-// K (lap log|D| + |grad log|D||^2). par: [L, k, rs, nsh, norb, nv, v0, u[7][2], h[7][2], p[8], ps[8], flow[2], b[7]]
-// then nsh x (a, b, shell), norb x (qx, qy, weight), nv x (a, b, c), and [0] or [1, three-electron field of phi: 4 x (g
-// like, g unlike, v like, v unlike, v mixed, t like, t unlike, t mixed), 8 shells, constant]. cos and sin of (a k x + b
-// k y) for all electrons and small integers a >= 0, b, from products of the first harmonics
+// K (lap log|D| + |grad log|D||^2). par: [L, k, rs, nsh, norb, nv, v0, u[7][2], h[7][2], p[8], ps[8], flow[2], b[7],
+// ripples[13][2] (powers of q = -2 br tau times e^{-q / 2}), br] then nsh x (a, b, shell), norb x (qx, qy, weight), nv
+// x (a, b, c), and [0] or [1, three-electron field of phi: 4 x (g like, g unlike, v like, v unlike, v mixed, t like, t
+// unlike, t mixed), 8 shells, constant]. cos and sin of (a k x + b k y) for all electrons and small integers a >= 0, b,
+// from products of the first harmonics
 struct Harmonics {
   alignas(64) double C[8][N], S[8][N], D[8][N], F[8][N];
   void fill(const double *sx, const double *cx, const double *sy, const double *cy) {
@@ -31,7 +32,8 @@ struct Harmonics {
   }
 };
 struct Cheap {
-  double L, k, rs, v0, u[2][7], h[2][7], p[8], ps[8], fl[2], b[7], K;
+  double L, k, rs, v0, u[2][7], h[2][7], p[8], ps[8], fl[2], b[7], rp[2][13], br, K;
+  bool rippled = false;
   int nsh, norb, nv;
   const double *sh, *orb, *pot, *fld;
   mutable vector<double> M, Bi;
@@ -61,6 +63,10 @@ struct Cheap {
     fl[1] = a[17];
     std::copy(a + 18, a + 25, b);
     a += 25;
+    for (int n = 0; n < 13; n++)
+      for (int s = 0; s < 2; s++) rippled |= (rp[s][n] = a[2 * n + s]) != 0;
+    br = a[26];
+    a += 27;
     sh = a;
     orb = sh + 3 * nsh;
     pot = orb + 3 * norb;
@@ -316,6 +322,23 @@ struct Cheap {
           e2[j] += hh * bw * bw;
         }
         if (keep) std::copy(e, e + N, keep);
+      }
+      if (rippled) {
+        alignas(64) double v0[N] = {}, v1[N] = {}, v2[N] = {};
+        for (int n = 12; n >= 0; n--)
+#pragma omp simd
+          for (int j = 0; j < N; j++) {
+            const double q = -2 * br * ta[j];
+            v2[j] = v2[j] * q + v1[j];
+            v1[j] = v1[j] * q + v0[j];
+            v0[j] = v0[j] * q + lk[j] * rp[0][n] + (1 - lk[j]) * rp[1][n];
+          }
+#pragma omp simd
+        for (int j = 0; j < N; j++) {
+          const double e = on[j] * br * std::exp(br * ta[j]);
+          f1[j] += e * (v0[j] - 2 * v1[j]);
+          f2[j] += e * br * (v0[j] - 4 * v1[j] + 8 * v2[j]);
+        }
       }
 #pragma omp simd reduction(+ : fx, fy, l, mx, my, lx, lyy)
       for (int j = 0; j < N; j++) {

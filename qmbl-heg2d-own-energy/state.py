@@ -13,8 +13,11 @@ n_b = -K (lap D + 2 grad U_b . grad D) / D of E_b diverge; s goes to zero there,
 is replaced by the constant h, smoothly.
 Positions inside are in units of rs, energies in microhartree per electron.
 
-    U   = sum_pairs [ cusp r exp(-r^2) + sum_w u_w g_w, r = sqrt(2 tau) ] + sum_shells (p_s |rho_q|^2 + ps_s |sigma_q|^2) + cap(field)
+    U   = sum_pairs [ cusp r exp(-r^2) + sum_w u_w g_w + ripples, r = sqrt(2 tau) ]
+          + sum_shells (p_s |rho_q|^2 + ps_s |sigma_q|^2) + cap(field)
     g_w = exp(-tau / w^2) with a periodic tau ~ r^2 / 2, so nothing is cut off at half the box
+    ripples = sum_n ur_n L_n(q) exp(-q / 2), q = 2 tau / .75^2, n = 1 .. 12, L_n the Laguerre polynomials: the pair
+          function of a dense liquid oscillates with the distance between neighbours
     D   = det_ij sum_q o_q cos q.(y_i - y_j)  (i up, j down; with one spin the determinant of the filled plane waves)
     y_i = x_i + sum_j sum_w h_w g_w s_ij + long-wave flow
 
@@ -22,13 +25,17 @@ The pair potential inside E_b is 1 / sqrt(2 tau) plus a cosine series fitted to 
 parameter file).  It is part of the trial state only: the Hamiltonian the state is measured with does not contain it.
 """
 
+from math import comb, factorial
+
 import jax
 import jax.numpy as jnp
 import numpy as np
 
 PW = np.array([0.34, 0.48, 0.68, 0.95, 1.35, 1.9, 2.7])
 FW = (0.48, 0.68, 0.95, 1.35)  # widths of the pair functions and of the fields
-INNER = ("u", "p", "ps", "fg", "fv", "ft", "fs", "f0")  # parameters that phi_b has for itself
+INNER = ("u", "ur", "p", "ps", "fg", "fv", "ft", "fs", "f0")  # parameters that phi_b has for itself
+RW = 0.75  # width of the ripples
+LAGUERRE = np.array([[(-1) ** k * comb(n, k) / factorial(k) for n in range(1, 13)] for k in range(13)])
 
 
 def waves(mmax):
@@ -60,6 +67,21 @@ class Cell:
         s.vw = waves(50)
 
 
+def ripples(C, F, tau):
+    """ripples of the pair function: value and first two derivatives with respect to tau"""
+    if "ur" not in F:
+        return 0.0, 0.0, 0.0
+    a, b = LAGUERRE @ F["ur"], -1 / RW**2
+    q = -2 * b * tau
+    v0 = v1 = v2 = 0.0
+    for n in reversed(range(13)):
+        v2 = v2 * q + v1
+        v1 = v1 * q + v0
+        v0 = v0 * q + C.same * a[n, 0] + C.anti * a[n, 1]
+    e = jnp.exp(b * tau)
+    return e * v0, b * e * (v0 - 2 * v1), b * b * e * (v0 - 4 * v1 + 8 * v2)
+
+
 def positive(C, F, g, x):
     """gradient and Laplacian of U: pair functions, shells and the capped three-electron field"""
     N, k = C.N, C.k
@@ -74,7 +96,8 @@ def positive(C, F, g, x):
     ex = jnp.exp(-r * r) * off * C.cusp
     c1 = ex * (1 - 2 * r * r) / r
     c2 = (ex * (-6 * r + 4 * r**3) - c1) / r**2
-    f1, f2 = mix(F["u"], 1) + c1, mix(F["u"], 2) + c2
+    r1, r2 = ripples(C, F, tau)[1:]
+    f1, f2 = mix(F["u"], 1) + c1 + r1, mix(F["u"], 2) + c2 + r2
     f = (f1[..., None] * s).sum(1)
     lap = (f1 * lt + f2 * ss).sum()
     ph = k * x @ C.sh.T
@@ -236,7 +259,7 @@ def forces(C, P, F, x, front):
         return (
             sign,
             ld
-            + 0.5 * (mix(P["u"], 0) + C.cusp * jnp.exp(-r * r) * off * r).sum()
+            + 0.5 * (mix(P["u"], 0) + C.cusp * jnp.exp(-r * r) * off * r + ripples(C, P, tau)[0]).sum()
             + z[0] @ w4(P["p"])
             + z[1] @ w4(P["ps"])
             + a * (1 + (a / 1.5) ** 6) ** (-1 / 6),
@@ -276,7 +299,7 @@ def build(instance):
     C = Cell(N, U, float(p["rs"]))
 
     def one(P, x):
-        F = {k: P["phi_" + k] for k in INNER}
+        F = {k: P["phi_" + k] for k in INNER if "phi_" + k in P}
         T, w, m, c, h = P["D"]
         s = lambda g: 1 / (1 + jnp.sqrt(((g * g).sum(-1) ** 2).sum()) / c)
         sign, val, gu, gd = forces(C, P, F, x, True)

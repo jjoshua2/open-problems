@@ -50,11 +50,13 @@ if __name__ == "__main__":
     report, final = f"data/forecast_{CELL}_{RS}.json", f"data/own_energy{CELL}_{RS}.npz"
     energy = [f"data/energy_{CELL}_{RS}_{k}.json" for k in ("stored", "random")]
     title = f"{N} {'polarized ' if CELL.endswith('p') else ''}electrons at rs {RS}"
-    few = N > 50  # fewer samples per round: they cost N^4, and the energy per electron spreads less in a larger cell
+    few = (
+        N > 50
+    )  # fewer samples per round of the joint refit: they cost N^4, and the energy per electron spreads less in a larger cell
 
     run("start", start, env, "transfer.py", SOURCE, N1, RS1, start)
     partial = f"{FOLDER}/running.npz"
-    run("plain", plain, env, "newton.py", start, partial, 12, 8 if few else 16, "alone", partial=partial)
+    run("plain", plain, env, "newton.py", start, partial, 12, 16, "alone", partial=partial)
     if not os.path.exists(dressed):
         run("forecast", dressed, env, "forecast.py", "forecast", plain, dressed, 901, 48, report)
         publish(f"Forecast for {title}, before sampling", report)

@@ -13,7 +13,7 @@ import jstate as js
 import newton as nw
 import smooth
 
-SIZE = dict(u=0.3, h=0.1, p=0.05, ps=0.02, fg=0.3, fv=0.3, ft=0.3, fs=0.01, f0=0.5, orb=0.05, flow=0.01)
+SIZE = dict(u=0.3, ur=0.05, h=0.1, p=0.05, ps=0.02, fg=0.3, fv=0.3, ft=0.3, fs=0.01, f0=0.5, orb=0.05, flow=0.01)
 
 
 def largest(a, b):

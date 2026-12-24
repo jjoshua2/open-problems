@@ -20,6 +20,10 @@ struct Mover {
     std::copy(C.gd, C.gd + H, gd);
     for (int k = 0; k < nf; k++) {
       const double *q = fm + W * k;
+      if (q[0] == 0) {  // a plain state: only gd2 is wanted
+        l[k] = 0;
+        continue;
+      }
       if (!k || !std::equal(q + 2, q + 4, q + 2 - W)) {
         const double b = near / (near + q[3]);
         for (int i = 0; i < H; i++) y[i] = x[i] + C.K * q[2] * (g[i] - b * gd[i]);
