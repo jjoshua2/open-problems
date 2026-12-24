@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/J1J2/square_36_P_0.35/2026-12-15_yiannosste_gcnn-gpt-oss-120b",
+ "instance_id": "J1J2/square_36_P_0.35",
+ "system": "GCNN with sign-rule prefactor (QMBL agent driven by gpt-oss-120b)",
+ "team": "yiannosste",
+ "ai_involvement": "ai",
+ "ai_model": "gpt-oss-120b",
+ "harness": "own loop (agent/slm/loop.py in the code repository), built with Claude Code",
+ "energy_per_site": -0.54541257,
+ "sigma_per_site": 0.0000104,
+ "remeasured": {
+  "energy_per_site": -0.5454031481269669,
+  "sigma_per_site": 0.000010406477746319911,
+  "agreement_sigmas": 0.64
+ },
+ "measured": "2026-12-21",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "target_at_measurement": {
+  "energy_per_site": -0.54134,
+  "sigma_per_site": 0.00001,
+  "method": "VMC",
+  "reference": "arXiv:0905.4854"
+ },
+ "gap_at_measurement": -0.0075231277939925775,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 4159135920,
+   "energy_per_site": -0.545397541859795,
+   "sigma_per_site": 0.000014183027532621016,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 234.20208755508065,
+   "state_hash": "20b3e822e22f4976",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2319290125,
+   "energy_per_site": -0.5454096859973285,
+   "sigma_per_site": 0.00001531617087937948,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 241.68703846097924,
+   "state_hash": "20b3e822e22f4976",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared with other runs",
+  "gpu_hours": 0.8,
+  "cpu_core_hours": null,
+  "notes": "800 SR steps in 0.6 h and 2 verifier measurements in 0.1 h on a shared GPU. The model ran on Azure AI Foundry (pay per token): 479,714 input and 13,771 output tokens in 83 agent steps."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/Yiannosste/qmbl-agent/tree/944cd87c6af899f4941252df7a5d299613e4b821",
+  "checkpoint": "https://github.com/Yiannosste/qmbl-agent/raw/944cd87c6af899f4941252df7a5d299613e4b821/checkpoints/J1J2__square_36_P_0.35__oss-j36.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/J1J2_square_36_P_0.35_2026-12-15_yiannosste_gcnn-gpt-oss-120b.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/23"
+ }
+}
