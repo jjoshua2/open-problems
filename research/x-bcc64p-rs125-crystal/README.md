@@ -53,3 +53,16 @@ The -3.2e6 uHa/e crowded oddity (crowd_diag*.py, node_check*.py): the random 0.1
 Thermalization (crowd_trace.py, round-4 snapshot, 8 chains): compressed-lattice start stays at -6224..-6256 throughout (mean over sweeps 220-300: -6233.7). crowd0.3 starts near -3.0e5 and reaches the crystal by sweep ~210 (mean sweeps 220-300: -6234.0). crowd0.15 starts near -3.3e6, is at -4857 by sweep 300 (step stuck at 0.026 rs), and after continuation with step adaptation reaches -6230..-6249 within 60 more sweeps (mean -6239.2 over continuation sweeps 60-100). All starts end in the same crystal distribution; no stuck clusters.
 
 Capped 3-body SR: first launch crashed (train3.py passed 64-param th through the 27-param unflatten in the energy function; fixed with UF). Relaunched (PID 2061090): THREE=1 COLNORM=1 PCAP=0.05 INIT=ckpt/snap_r4.npz (round-4 2-body params + 3-body init 0.05*normal), output ckpt/sr3b.npz. No round finished yet at wrap-up.
+
+## Checkpoint 5 (2026-12-24 10:56 ET, Hubbard): capped 3-body SR stalled by inert parameter; fixed and relaunched
+
+Stopped the plateaued 2-body run (PID 2014220) at round 6; checkpoint ckpt/sr_dula.npz (rounds 1-6: -6234.25, -6233.40, -6237.66, -6238.25, -6236.66, -6234.88 uHa/e).
+
+Capped 3-body SR (train3.py, THREE=1 COLNORM=1 PCAP=0.05, from round-4 2-body state):
+- round 1: E -6238.64 +- 1.95 (chain SE), sd 21.4, 42 modes kept, step r 6.05e-4 (PCAP-limited); f0 moved to -0.05.
+- round 2: E -6236.87 +- 2.18, step r 5.35e-11, i.e. no update.
+Cause: f0 (index 59) is a global constant added to log psi (N * 2 tanh(scal/2) with scal = (f0 + S0.fs)/N), so its centered log-derivative is ~0. Column normalization divided by its ~0 std, producing a huge dt component, and the per-parameter cap PCAP shrank the whole step to ~0.
+Fix: in COLNORM, parameters with std < 1e-8 of the max std are frozen (columns zeroed, logged as 'frozen inert params'). Previous version kept as train3_v1.py.
+Relaunched with MORE=1 from ckpt/sr3b.npz (round 2) as PID 2091063, log train_sr3b_b.txt. No post-fix round finished at wrap-up.
+
+No fresh VMC, packaging or verifier. Listed -6243.09(3) uHa/e.

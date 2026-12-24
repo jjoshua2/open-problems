@@ -50,8 +50,13 @@ def sr_dir(th, X, seed):
     S = Oc.T @ Oc / n
     cn = np.ones(Oc.shape[1])
     if os.environ.get("COLNORM", "0") == "1":
-        cn = np.sqrt(np.maximum(np.diag(S), 0)) + 1e-12
+        cn = np.sqrt(np.maximum(np.diag(S), 0))
+        dead = cn < 1e-8 * cn.max()   # constant / inert parameters (e.g. a global log-psi offset): freeze them
+        cn = np.where(dead, 1.0, cn)
+        if dead.any(): print("frozen inert params:", np.where(dead)[0].tolist(), flush=True)
         Oc = Oc / cn; S = S / cn[:, None] / cn[None, :]; f = f / cn; dO = dO / cn
+        if dead.any():
+            Oc[:, dead] = 0.0; S[dead, :] = 0.0; S[:, dead] = 0.0; S[dead, dead] = 1.0; f[dead] = 0.0; dO[:, dead] = 0.0
     r = (dO * dO).sum(1) / ((dO * dO).mean(0).sum() + 1e-30); keep = r < np.quantile(r, .999); dO = dO[keep]
     G = dO.T @ dO / len(dO)
     A = G + damp * S
