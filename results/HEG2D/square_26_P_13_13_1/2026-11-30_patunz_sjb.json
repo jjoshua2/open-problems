@@ -1,0 +1,81 @@
+{
+ "entry": "submissions/HEG2D/square_26_P_13_13_1/2026-11-30_patunz_sjb",
+ "instance_id": "HEG2D/square_26_P_13_13_1",
+ "system": "Slater-Jastrow-backflow (Claude Code)",
+ "team": "patunz",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.5",
+ "harness": "Claude Code",
+ "energy_per_site": -0.19607442,
+ "sigma_per_site": 0.0000115,
+ "remeasured": {
+  "energy_per_site": -0.19606369134227636,
+  "sigma_per_site": 0.00006145721908660803,
+  "agreement_sigmas": 0.172
+ },
+ "measured": "2026-12-22",
+ "verifier": "op-verify 1 (qrec_verify v1.11)",
+ "target_at_measurement": {
+  "energy_per_site": -0.19215,
+  "sigma_per_site": 0.00025,
+  "method": "VMC",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Transient-estimate Monte Carlo in the two-dimensional electron gas, Phys. Rev. B 53, 7376 (1996), doi:10.1103/PhysRevB.53.7376"
+ },
+ "gap_at_measurement": -0.020423731459797097,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3627118230,
+   "energy_per_site": -0.1961590099264447,
+   "sigma_per_site": 0.00008828206396003236,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 97.38956481698551,
+   "state_hash": "f06ce08f30c6e5ec"
+  },
+  {
+   "seed": 1094915159,
+   "energy_per_site": -0.19597406195577452,
+   "sigma_per_site": 0.00008560692520182617,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 317.8318474419939,
+   "state_hash": "f06ce08f30c6e5ec"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100-SXM4-80GB",
+  "gpu_hours": 0.2,
+  "cpu_core_hours": null,
+  "notes": "2000 SR iterations with 4096 chains (about 7 minutes) and two verifier scores of 75 s each"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/patunz/qmbl-heg2d/tree/43ae4d95c61bc9d8f6c197266b09b014b8c4dd42",
+  "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/43ae4d95c61bc9d8f6c197266b09b014b8c4dd42/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_26_P_13_13_1_2026-11-30_patunz_sjb.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/2"
+ },
+ "second_measurement": {
+  "seed": 4095013312,
+  "energy_per_site": -0.1960253152996638,
+  "sigma_per_site": 0.00009075033348313458,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 80.63001710199751,
+  "state_hash": "f06ce08f30c6e5ec",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.12)",
+  "measured": "2026-12-15",
+  "paired_with_seed": 1094915159,
+  "agreement_sigmas": 0.411,
+  "claim_ready": true,
+  "problems": []
+ }
+}
