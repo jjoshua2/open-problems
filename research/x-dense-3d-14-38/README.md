@@ -24,3 +24,10 @@ Physics gates madelung, kinetic_paths, kinetic_estimators, continuity, gradient,
 The verifier score of sc_14 rs 0.9 and all 38-electron checks were not run before the time limit.
 
 Files: `refit.py`, `evaluate.py`, `package.py`, `state.py` + `jstate3.py` (verifier state), `ckpt/` (states and logs), `snap/` (38-electron snapshots and evaluations), `states/` (packaged), `verify/` (verifier outputs).
+
+## Checkpoint 2026-12-24 05:25 EST (Hubbard)
+
+- sc_14 rs 0.9: verifier v1.14.3 score, seed 1, 65,536 samples: 0.774201(75) Ha/e, 1225 uHa/e below listed 0.77542578(57), 631 above target 0.773570(28). Status pass, qualified true. All sampling gates pass (max split R-hat 1.0041). Physics gates madelung, kinetic_paths, kinetic_estimators, continuity, gradient, compression, repeat, antisymmetry, twist all pass.
+- sc_38 states packaged from the round-14 finals (`snap/r38_*_final.npz`, identical to `ckpt/r38_*_a.npz`) into `states/sc_38_P_19_19_{0.5,1,2}/`.
+- sc_38 rs 0.5: independent VMC (tau 0.05, seed 101, 256 chains x 120 draws = 30,720 samples, uniform start): 3.208265(140) Ha/e, 1161 uHa/e below listed 3.20942588, 1135 above target 3.20713(10). Split R-hat 1.0012 (energy), 1.0066 (log|psi|). Kinetic balance -14811 +- 118862 (heavy tails).
+- Still running in background: `checks/run38.sh` (PID 1823298), sequential crowded-start and uniform checks of the three sc_38 states (tau 0.05; crowded 0.3 and 0.15 use 15,360 samples each). Not yet done: logpsi-check and verifier runs on the sc_38 states, second verifier seed on sc_14.
