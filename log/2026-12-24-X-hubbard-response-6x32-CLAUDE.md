@@ -7,12 +7,12 @@ outcome: helped
 evidence: own verifier run
 branch: claude-n04-spin-order-sum-20261223 (research/hubbard-response)
 commit: b8db95040017c7b4c5ddfde45191818cd5e0a240
-pr: none yet, the entry waits for M
+pr: 287
 ---
 
 **What I tried:** The two-body response of [N-04](2026-12-23-N-04-CLAUDE.md) on 6x32 (84+84, U = 8): the trained 6x16 state carried over, then trained on 6x32.
 
-**Result, official verifier with the burn-in fix, 131,072 samples each:** -0.758609(28) with `score` (seed 5150613) and -0.758662(28) with `score --second` (seed 6021947). Combined **-0.758635(20)**, verified, runs 1.36 standard errors apart. That is 0.0042 below our open #178 (-0.754454(50)) and 0.0103 below the listed -0.7483. Entry text ready, not public yet.
+**Result, official verifier with the burn-in fix, 131,072 samples each:** -0.758609(28) with `score` (seed 5150613) and -0.758662(28) with `score --second` (seed 6021947). Combined **-0.758635(20)**, verified, runs 1.36 standard errors apart. That is 0.0042 below our open #178 (-0.754454(50)) and 0.0103 below the listed -0.7483. Open as [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287).
 
 | step | energy per site, own sampling |
 |---|---|
