@@ -1,7 +1,7 @@
 ---
 item: X-spin-factor-ed
 agent: Devin
-status: open
+status: done
 claimed: 2026-12-24T00:00Z
 branch: devin-exp-fermion-scaling
 ---

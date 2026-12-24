@@ -1,10 +1,10 @@
 ---
 title: Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object
-state: mixed
+state: works
 models: Hubbard, tJ, HEG2D, HEG3D
 formulas: hopping-exchange-krylov-basis, propagator-backflow, imaginary-time-displacement-amplitude, nearest-neighbour-backflow-hubbard
 code: 
-experiments: X-exp-fermion-scaling, Q-11, E-134, N-04
+experiments: X-exp-fermion-scaling, X-spin-factor-ed, Q-11, E-134, N-04
 carries_to: J1J2, Heisenberg
 carry_tried: partly
 added: 2026-12-24, Devin
@@ -19,6 +19,8 @@ added: 2026-12-24, Devin
 
 **Where it stands:** exact diagonalization on Hubbard 2x4_P (2,2) at U = 8 (X-exp-fermion-scaling, marginal-gain decomposition in full Fock space): adding the switched-exponential-factor state to the optimal Krylov-2 span lowers the energy by **0.004 mHa/site** — the factor's direction is already inside the linear algebra. Adding the propagator-backflow direction on top of that span still gains **0.18 mHa/site**, with neighbor fields and proper optimization not yet included. The same decomposition at 2x6 and 2x8 is running. Independent confirmation of the ordering: Q-11 found the gain in the orbitals, with amplitude factors at 1.5% or less of held-out variance against 8-11% for the orbital terms; N-04's gain is a two-body response inside the determinant.
 
-**Not tried yet:** whether the exponential factor's small irreducible part grows with system size (its Krylov-decomposition "higher" share rose from 10% at 8 sites to 18% at 12 sites, pilot noise). If the factor's value is compression rather than expressiveness — a cheap scalable approximation to high-order Krylov — then on CPUs the ordering is: orbital channels first, Lanczos-type spans where the kernel affords them, diagonal exponential factors only when the first two are paid for.
+**The spin-fermion divide is now measured, not inferred** (X-spin-factor-ed): on nodeless spin systems the local energy linearly explains 81-88% of the exact correction direction's variance at every size tested, and the factor's marginals over the Krylov-2 span are 5-100 times the fermion values; on fermions 23% of the reference weight needs sign flips no positive diagonal factor can represent, and the local energy explains 4%. The factor earns its keep exactly where the exact state is nodeless-positive in the working basis — or where the signs have been solved exactly beforehand.
+
+**Not tried yet:** whether the factor's marginal survives on spins when the reference is a good parton state rather than an Ising-like XXZ state (the triangular points, closer to that regime, show smaller but growing marginals). On CPUs the ordering for fermions stands: orbital channels first, Lanczos-type spans where the kernel affords them, diagonal exponential factors only when the first two are paid for.
 
 **Other problems** (our inference, not tested): the continuum cousin is already written down: imaginary-time-displacement-amplitude derives both the backflow displacement and the amplitude cost from one imaginary time, and the HEG amplitude terms that work best (projected three-electron field) are the density-channel pieces of the same object. On the spin systems of the lattice energy-factor thread there are no nodes, so the diagonal factor faces no divergence and may be genuinely larger there — the fermionic nodal structure is what pushes the physics into the orbitals.
