@@ -4,7 +4,7 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 import argparse
 import json
 
-from engine import Engine
+from engine import *
 from theory import *
 
 
@@ -72,16 +72,16 @@ if __name__ == '__main__':
     a = ap.parse_args()
     inst = json.load(open(a.instance))
     q = inst['params']
-    n, rs, kinds = int(q['N_up']) + int(q['N_dn']), float(q['rs']), 1 + (int(q['N_dn']) > 0)
+    ndn, rs, kinds = int(q['N_dn']), float(q['rs']), 1 + (int(q['N_dn']) > 0)
+    n = int(q['N_up']) + ndn
     c = Cell(inst['lattice'], n)
     lattice, site, down, extra, P = lattice_of(inst)
     K = int(np.ceil(c.rc / STEP)) + 1
     o, E, exact = start(c, P, K, a.shells, a.smooth)
     s = np.sqrt(rs)
     p = empty(kinds, K, kinds * a.sums, kinds * a.tensors, a.rounds)
-    p |= dict(a=np.array(o['a'] * s), c=o['c'] * s, b=np.zeros(a.shells), u0=np.tile(o['u'] * s, (kinds, 1)), lattice=lattice, site=site, down=down, first=np.array(a.first), top=np.tile(a.top, (a.rounds, 1)))
-    if extra is not None:
-        p['waves'] = extra
+    wave = np.stack([orbitals(c, len(X) + (0 if extra is None else len(extra[i])), lattice, X[0], None if extra is None else extra[i]) for i, X in enumerate(site)])
+    p |= dict(wave=wave, t=shares(lambda x: np.exp(-x / (4 * o['a'] * s))), c=o['c'] * s, b=np.zeros(a.shells), u0=np.tile(o['u'] * s, (kinds, 1)), lattice=lattice, down=down, first=np.array(a.first), top=np.tile(a.top, (a.rounds, 1)))
     rng = np.random.default_rng(0)
     X = site.reshape(-1, c.dim)
     X = np.concatenate([X, rng.random((n - len(X), c.dim)) * c.box]) if len(X) < n else X
@@ -96,6 +96,6 @@ if __name__ == '__main__':
     eng = Engine(inst, p)
     e = eng.energy(p, x)[0] / n * 1e6
     lat = madelung(P) / rs + exact / rs**1.5
-    np.savez(a.out, instance=json.dumps(inst), x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
-    print('%d numbers; harmonic crystal %.1f uHa per electron, this state above it by %.2f in the same theory; a %.3f; sampled %.1f +- %.1f, spread %.1f' % (eng.size, lat * 1e6, (E - exact) / rs**1.5 * 1e6, p['a'] / s, e.mean(), e.std() / len(e) ** 0.5, e.std()))
+    np.savez(a.out, instance=json.dumps(inst), site=site, x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
+    print('%d numbers; harmonic crystal %.1f uHa per electron, this state above it by %.2f in the same theory; width %.3f; sampled %.1f +- %.1f, spread %.1f' % (eng.size, lat * 1e6, (E - exact) / rs**1.5 * 1e6, o['a'], e.mean(), e.std() / len(e) ** 0.5, e.std()))
     print('scalar sums', np.round(h[0], 3), 'spread', np.round(spread[0], 3))

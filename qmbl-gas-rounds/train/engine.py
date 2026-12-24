@@ -51,15 +51,79 @@ def ewald(c):
 
 
 def waves_of(p):
-    """the shortest waves of the lattice, each with its sign for the down spins"""
+    """the shortest waves of the lattice, each with its sign for the down spins, and their stars: with both spins first those of the spins, then those of the charge"""
     G = 2 * np.pi * np.linalg.inv(p['lattice']).T
     dim = len(G)
-    m = np.stack(np.meshgrid(*[np.arange(-2, 3)] * dim, indexing='ij'), -1).reshape(-1, dim)
+    m = np.stack(np.meshgrid(*[np.arange(-3, 4)] * dim, indexing='ij'), -1).reshape(-1, dim)
     m = m[[tuple(v) > (0,) * dim for v in m.tolist()]]
-    g = m @ G
+    g, sign, out, star = m @ G, np.prod(np.where(m % 2 == 0, 1.0, p['down']), 1), [], []
     k2 = (g**2).sum(1)
-    use = k2 < 1.35 * k2.min()  # a stretched triangular lattice has three slightly different ones
-    return np.concatenate([g, np.prod(np.where(m % 2 == 0, 1.0, p['down']), 1)[:, None]], 1)[use]
+    for s in (-1, 1):
+        if (sign == s).any():
+            use = (sign == s) & (k2 < 1.35 * k2[sign == s].min())  # a stretched triangular lattice has three slightly different ones
+            out.append(np.concatenate([g, sign[:, None]], 1)[use])
+            star += [len(out) - 1] * use.sum()
+    return np.concatenate(out), np.array(star)
+
+
+def orbitals(c, count, lattice=None, sites=None, extra=None, above=15.0):
+    """The orbitals of one spin as sums of waves: array (orbital, wave, [q, phase, weight, energy above the lowest wave of this orbital]).
+    Crystal: one for each class of waves that differ by reciprocal vectors of the lattice (vectors in rows, `sites` a point of it), so the lowest ones fill its first
+    Brillouin zone; its waves up to the energy `above`. extra: [k, phase] of further plane waves. Without a lattice: `count` plane waves of lowest energy, closed shells"""
+    out = []
+    if lattice is None:
+        for q in c.k[: (count + 1) // 2] if count % 2 == 0 else np.concatenate([np.zeros((1, c.dim)), c.k[: (count - 1) // 2]]):
+            out += [[[*q, 0.0, 1.0, 0.0]]] + ([[[*q, -np.pi / 2, 1.0, 0.0]]] if q.any() else [])
+    else:
+        q = np.concatenate([np.zeros((1, c.dim)), np.stack([c.k, -c.k], 1).reshape(-1, c.dim)])
+        q = q[(q**2).sum(1) < above + 2.2 * (2 * np.pi) ** 2 / abs(np.linalg.det(lattice)) ** (2 / c.dim)]
+        f = q @ lattice.T / (2 * np.pi)
+        key = lambda v: tuple(u % 1 for u in np.round(v % 1, 6).tolist())
+        classes = {}
+        for v, g in zip(q, f):
+            classes.setdefault(key(g), []).append(v)
+        done = set()
+        for k, v in sorted(classes.items(), key=lambda a: min((b**2).sum() for b in a[1])):
+            if k in done:
+                continue
+            other = key(-np.array(k))
+            done |= {k, other}
+            v = np.array(v)
+            e = (v**2).sum(1)
+            v, e = v[e < e.min() + above], e[e < e.min() + above]
+            e = np.where(e - e.min() < 1e-6, 0.0, e - e.min())
+            own = k == other
+            if own:  # -q is in the same class: one of each pair
+                some = np.array([tuple(u) >= (0,) * c.dim for u in np.round(v, 6).tolist()])
+                v, e = v[some], e[some]
+            weight = np.where(v.any(1) & own, 2.0, 1.0)
+            for phase in (0.0,) if own else (0.0, -np.pi / 2):
+                out.append([[*u, phase - (u @ sites if sites is not None else 0.0), w, y] for u, w, y in zip(v, weight, e)])
+    out += [[[*w, 1.0, 0.0]] for w in (extra if extra is not None else [])]
+    assert len(out) == count, (len(out), count)
+    most = max(map(len, out))
+    return np.array([w + [[0.0] * (c.dim + 3)] * (most - len(w)) for w in out])
+
+
+def shares(f, x=np.linspace(0, 15, 61)):
+    """the numbers t of the state for which the share of a wave of energy x in its orbital is closest to f(x)"""
+    e = np.exp(-x[:, None] / np.array([6.0, 3.0, 1.5, 0.75]))
+    A = e[:, :3] - e[:, 3:]
+    return np.linalg.solve(A.T @ A + 1e-4 * np.eye(3), A.T @ (f(x) - e[:, 3]))
+
+
+def entries(wave):
+    """the same as a list sorted by wave: waves q, one of each pair q, -q, and rows [wave, orbital, factor of its cos, of its sin, energy]"""
+    dim = wave.shape[-1] - 3
+    index, rows = {}, []
+    for j, w in enumerate(np.asarray(wave)):
+        for *q, phase, weight, x in w[w[:, dim + 1] != 0].tolist():
+            sign = 1 if tuple(np.round(q, 7).tolist()) >= (0,) * dim else -1
+            q = tuple(np.round(np.array(q) * sign, 12).tolist())
+            i = index.setdefault(tuple(np.round(q, 7)), (len(index), q))[0]
+            c, s = weight * np.cos(phase), -weight * sign * np.sin(phase)
+            rows.append([i, j, c if abs(c) > 1e-13 else 0.0, s if abs(s) > 1e-13 else 0.0, x])
+    return np.array([q for _, q in sorted(index.values())]).reshape(-1, dim), np.array(sorted(rows))
 
 
 def complete(p):
@@ -68,11 +132,10 @@ def complete(p):
     if 'C0' not in p:
         p = {**p, **{f'{k}{r}': np.zeros((G, G)) for r in range(S) for k in 'CAL'}}
     if 'lattice' in p and 'order' not in p:
-        p = {**p, 'order': waves_of(p)}
-    if 'order' in p and 'star' not in p:
-        p = {**p, 'star': np.zeros(len(p['order']), int)}
+        p = {**p, **dict(zip(('order', 'star'), waves_of(p)))}
     if 'f' not in p:
-        stars = int(p['star'].max()) + 1 if 'star' in p else 0
+        p = {'star': np.zeros(len(p.get('order', [])), int), **p}  # older states: one star
+        stars = int(p['star'].max()) + 1 if len(p['star']) else 0
         p = {**p, 'f': np.zeros((S + 1, stars, 3)), 'm': np.zeros((S, stars, 3))}
     return p
 
@@ -84,23 +147,20 @@ class Engine:
         c = s.cell = Cell(instance['lattice'], s.n)
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
-        s.names = ['a', 'c', 'b', 'f', 'm'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L')]  # the trained numbers, in this order
+        s.names = ['t', 'c', 'b', 'f', 'm'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L')]  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
         kw, ks = f8(c.k[use]), i4(np.searchsorted(c.shells, c.k2[use]))
-        star = f8(c.k[c.k2 == c.shells[0]])
-        width = 2 * c.dim / (len(star) * c.shells[0])
-        site = f8(p['site']) if 'site' in p else np.zeros((1 + (s.nup < s.n), 0, c.dim))
-        waves = [f8(w) for w in p['waves']] if 'waves' in p else [np.zeros((0, c.dim + 1))] * 2
+        orb = [entries(w) for w in p['wave'][: 1 + (s.nup < s.n)]]
+        orb.append((np.zeros((0, c.dim)), np.zeros((0, 5))))
         moves = 'lattice' in p
         lat = np.asarray(p['lattice'], float) if moves else np.eye(c.dim)
         kap, own, gw, gi, gmax, h, tab = ewald(c)
         order, pull = f8(p['order']) if 'order' in p else np.zeros((0, c.dim + 1)), f8(p['pull']) if 'pull' in p else [0.0, 1.0]
-        ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), len(star) if site.shape[1] else 0, site.shape[1]]
-        ints += [len(waves[0]), len(waves[-1]) if s.nup < s.n else 0, moves, len(gw), len(tab), len(order)]
+        ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), moves, len(gw), len(tab), len(order), len(orb[0][0]), len(orb[0][1]), len(orb[1][0]), len(orb[1][1])]
         h0 = np.concatenate([np.ravel(p[f'h{r}']) for r in range(s.rounds)])
-        s.keep = [i4(ints), f8([c.rc, s.rs, width, kap, own, h, *pull, float(p.get('reach', c.rc))]), f8(c.box), f8(c.points), kw, ks, star, site, waves[0], waves[-1], f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
+        s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, *pull, float(p.get('reach', c.rc))]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
         s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0)))]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
         s.size = s.lib.net_size(s.net)

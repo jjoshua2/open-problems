@@ -34,7 +34,7 @@ if __name__ == '__main__':
     E, rng, T0 = Engine(inst, p), np.random.default_rng(a.seed), time.time()
     n, rs, N = E.n, E.rs, a.nw
     x, tau = np.resize(s['x'], (N, s['x'].shape[1])), float(s['tau'])
-    fix = set(a.fix.split(',')) | (set() if 'site' in p else {'a'})
+    fix = set(a.fix.split(',')) | (set() if p['wave'][..., -1].any() else {'t'})  # plane waves have no mixing
     free = np.concatenate([np.arange(w.start, w.stop) for k, w in E.where.items() if k not in fix])
     P = len(free)
 
@@ -85,10 +85,10 @@ if __name__ == '__main__':
         t4 = time.time()
         print(
             f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} still {gain / n * 1e6:.2f}'
-            f' a {p["a"] / rs**0.5:.3f} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
+            f' mix {" ".join("%.2f" % v for v in p["t"])} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
             flush=True,
         )
         last = E.unflat(avg, p) if navg else p
         if it % 10 == 9 or it == a.iters - 1:
-            np.savez(a.out + '.tmp.npz', instance=s['instance'], x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
+            np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
             os.replace(a.out + '.tmp.npz', a.out)

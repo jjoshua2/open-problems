@@ -188,6 +188,23 @@ def families(c, first, G, G0=None, lattice=None):
     wavemoves1 = lambda z: wavemoves(z, (0, 1, 2, 3))
     wavemoves2 = lambda z: wavemoves(z, (0, 1, 2, 3, 4, 5))
 
+    def seen(z, wide=1.0):  # the order around each electron: neighbours in a window, weighted with the waves of the lattice
+        d, r2 = c.nearest(z[:, None] - z[None])
+        w = jnp.where(off, jnp.clip(1 - jnp.where(off, r2, 1.0) / (wide * c.rc) ** 2, 0, None) ** 3, 0.0)
+        return (w * jnp.cos(d @ G0.T).mean(-1)).sum(1)
+
+    def local(z):
+        q = seen(z) / 5
+        return jnp.stack([q.sum(), (q**2).sum(), (q**3).sum()]), None
+
+    def localmoves(z):  # along the gradients of the same sums
+        return None, jnp.stack([jax.grad(lambda z: ((seen(z) / 5) ** k).sum())(z) for k in (1, 2, 3)], -1)
+
+    def local2(z):  # and what else it sees: two windows, the radial sums
+        h = base(z)[3]
+        q, t = seen(z) / 5, seen(z, 0.7) / 3
+        return jnp.stack([q.sum(), (q**2).sum(), (q**3).sum(), t.sum(), (t**2).sum(), (t**3).sum(), (q * t).sum(), *(q @ h), *(t @ h)]), None
+
     def fieldmoves(z):  # towards the lattice points: gradients of its periodic waves, four stars
         y = frame(z)
         return None, jnp.stack([jnp.sin(y @ k.T) @ k / len(k) for k in stars(4)], -1)
@@ -243,35 +260,7 @@ def families(c, first, G, G0=None, lattice=None):
         by = lambda a, b: jnp.einsum('il,ima->ialm', a, b).reshape(n, D, -1)
         return None, jnp.concatenate([jnp.swapaxes(s, 1, 2), by(q, s), by(h, s), by(q, v)], -1)
 
-    return dict(landaumoves=landaumoves, wavemoves=wavemoves, wavemoves1=wavemoves1, wavemoves2=wavemoves2, waveorder=waveorder, latticesums=latticesums, latticemoves=latticemoves, pairglobal=pairglobal, productsglobal=productsglobal, movesglobal=movesglobal, cubic1=cubic1, cubicsums=cubicsums, cubicmoves=cubicmoves, fieldmoves=fieldmoves, gatedmoves=gatedmoves, invariants=invariants, second=second, third=third, density=density, densitymoves=densitymoves, ordered=ordered, orderedmoves=orderedmoves, pair=pair, finepair=finepair, products=products, octupole=octupole, fourth=fourth, long=long, cubic=cubic, chain=chain, ownmoves=ownmoves, gates=gates, partners=partners, partnersum=partnersum, partnervec=partnervec, partnerlong=partnerlong, round4=round4, tensormoves=tensormoves)
-
-
-def orbitals(c, first, G, lattice):
-    """name -> (number of terms, factor on the site orbitals): their shape, widths that depend on what an electron sees around it, and a periodic field of the lattice"""
-    m = np.stack(np.meshgrid(*[np.arange(-3, 4)] * c.dim, indexing='ij'), -1).reshape(-1, c.dim)
-    gg = m @ (2 * np.pi * np.linalg.inv(lattice).T)
-    k2 = np.round((gg**2).sum(1), 6)
-    stars = [gg[k2 == v] for v in np.unique(k2)[1:7]]
-    off = jnp.asarray(~np.eye(c.n, dtype=bool))
-
-    def sums(z):
-        d, r2 = c.nearest(z[:, None] - z[None])
-        r = jnp.sqrt(jnp.where(off, r2, 1.0))
-        h = (jnp.where(off & (r < c.rc), 1.0, 0.0)[..., None] * radial(r, c.rc, G, first)).sum(1)
-        return h - h.mean(0)
-
-    shape = lambda q, z0, z, lo, hi, e: 1 + (jnp.stack([q**2, q**3, jnp.exp(q / 2) - 1, jnp.exp(q * 3 / 4) - 1, jnp.exp(-q) - 1], -1) @ e)
-    before = lambda q, z0, z, lo, hi, e: jnp.exp(-q * (sums(z0)[lo:hi] @ e)[:, None])
-    after = lambda q, z0, z, lo, hi, e: jnp.exp(-q * (sums(z)[lo:hi] @ e)[:, None])
-    waves = lambda z: jnp.stack([jnp.cos(z @ k.T).mean(1) for k in stars], 1)
-    field = lambda q, z0, z, lo, hi, e: jnp.exp(waves(z)[lo:hi] @ e)[:, None]
-    gated = lambda q, z0, z, lo, hi, e: jnp.exp(waves(z)[lo:hi, 0] * (sums(z)[lo:hi] @ e))[:, None]
-    def order(z):
-        a = z @ stars[0].T
-        return ((jnp.cos(a).sum(0) ** 2 + jnp.sin(a).sum(0) ** 2) / c.n**2).mean()
-
-    widthglobal = lambda q, z0, z, lo, hi, e: jnp.exp(-q * (order(z) * e[0] + order(z) ** 2 * e[1]))
-    return dict(widthglobal=(2, widthglobal), field=(len(stars), field), gated=(G, gated), shape=(5, shape), widthbefore=(G, before), widthafter=(G, after))
+    return dict(local=local, localmoves=localmoves, local2=local2, landaumoves=landaumoves, wavemoves=wavemoves, wavemoves1=wavemoves1, wavemoves2=wavemoves2, waveorder=waveorder, latticesums=latticesums, latticemoves=latticemoves, pairglobal=pairglobal, productsglobal=productsglobal, movesglobal=movesglobal, cubic1=cubic1, cubicsums=cubicsums, cubicmoves=cubicmoves, fieldmoves=fieldmoves, gatedmoves=gatedmoves, invariants=invariants, second=second, third=third, density=density, densitymoves=densitymoves, ordered=ordered, orderedmoves=orderedmoves, pair=pair, finepair=finepair, products=products, octupole=octupole, fourth=fourth, long=long, cubic=cubic, chain=chain, ownmoves=ownmoves, gates=gates, partners=partners, partnersum=partnersum, partnervec=partnervec, partnerlong=partnerlong, round4=round4, tensormoves=tensormoves)
 
 
 def extended(instance, p, hooks):
@@ -284,9 +273,7 @@ def extended(instance, p, hooks):
     body = body.replace('def build(instance):', 'def build_ext(instance, hook):').replace('def single(p, x):', 'def single(p, x, eps):')
     body = body.replace('        for s in range(rounds):\n            d, r2', '        for s in range(rounds):\n            z_in = z\n            d, r2').replace('            z = z + move\n', '            U, more = hook(s, z_in, U, eps)\n            z = z + move + more\n')
     body = body.replace("        if 'lattice' in p:  # where", "        U, _ = hook(rounds, z, U, eps)\n        if 'lattice' in p:  # where") + '    return single\n'
-    old = "jnp.exp(-p['a'] * width * (1 - jnp.cos((z[lo:hi, None] - p['site'][i]) @ star.T)).sum(-1))"
-    body = body.replace(old, "orbital(width * (1 - jnp.cos((z[lo:hi, None] - p['site'][i]) @ star.T)).sum(-1), p['a'], z_start, z, lo, hi, eps)").replace('        z, U, rounds = x, 0.0,', '        z_start = x\n        z, U, rounds = x, 0.0,')
-    assert body.count('hook(') == 2 and 'z_in = z\n' in body and body.count('orbital(') == 1 and 'z_start = x\n' in body
+    assert body.count('hook(') == 2 and 'z_in = z\n' in body
     space = dict(globals())
     exec(body, space)
 
@@ -301,14 +288,6 @@ def extended(instance, p, hooks):
                     move = move + b @ e
         return U, move
 
-    def orbital(q, a, z0, z, lo, hi, eps):  # q: the Gaussian exponent over a, for electrons lo..hi and all sites
-        f = jnp.exp(-a * q)
-        for (r, g), e in zip(hooks, eps):
-            if r < 0:
-                f = f * g(q * a, z0, z, lo, hi, e)
-        return f
-
-    space['orbital'] = orbital
     return space['build_ext'](instance, hook)
 
 
@@ -320,15 +299,20 @@ if __name__ == '__main__':
     if star is not None:
         size = np.where(star.any(1), (star**2).sum(1), np.inf)
         star = star[(size < 1.35 * size.min()) & np.array([tuple(v) > (0,) * E.dim for v in np.round(star, 6).tolist()])]
-    fam, orb = families(E.cell, int(p['first']), min(5, p['e0'].size), star, p.get('lattice')), orbitals(E.cell, int(p['first']), min(5, p['e0'].size), p['lattice'])
+    fam = families(E.cell, int(p['first']), min(5, p['e0'].size), star, p.get('lattice'))
+    without = [k[2:].split(',') for k in sys.argv[3:] if k.startswith('--')]  # --f,m: as if the state didn't have these numbers
+    sys.argv = [k for k in sys.argv if not k.startswith('--')]
+    keep = np.ones(E.size, bool)
+    for k in sum(without, []):
+        keep[E.where[k]] = False
     names = sys.argv[3:] or [f'{k}@{r}' for k in fam for r in ((0, S) if fam[k](jnp.zeros((E.n, E.dim)) + jnp.arange(E.n)[:, None] * 0.37)[1] is None else (0, S - 1))]
     x, tau = s['x'], float(s['tau'])
     X, Y, e, O, dO, dd = [], [], [], [], [], []
     for i in range(int(np.ceil(Ns / len(x)))):
         x, _, a = E.sample(p, x, tau, 12, 500 + i)
         y, _, _ = E.sample(p, x, tau, 1, 9000 + i)
-        o = E.run(p, x, 2)[3]
-        X.append(x), Y.append(y), e.append(E.energy(p, x)[0]), O.append(o), dO.append(E.run(p, y, 2)[3] - o), dd.append(((y - x) ** 2).mean())
+        o = E.run(p, x, 2)[3][:, keep]
+        X.append(x), Y.append(y), e.append(E.energy(p, x)[0]), O.append(o), dO.append(E.run(p, y, 2)[3][:, keep] - o), dd.append(((y - x) ** 2).mean())
     X, Y, e, O, dO = map(np.concatenate, (X, Y, e, O, dO))
     t2, N, n = 2 * np.mean(dd), len(e), E.n
     med = np.median(e)
@@ -349,8 +333,8 @@ if __name__ == '__main__':
     print('own numbers: still to gain %.2f, noise %.2f' % (g0, n0), flush=True)
     for name in names:
         t = time.time()
-        hooks = [(int(k.split('@')[1]), fam[k.split('@')[0]]) if '@' in k else (-1, orb[k][1]) for k in name.split('+')]
-        shape = [orb[k][0] if r < 0 else next(a for a in jax.eval_shape(f, jnp.zeros((n, E.dim))) if a is not None).shape[-1] for (r, f), k in zip(hooks, name.split('+'))]
+        hooks = [(int(k.split('@')[1]), fam[k.split('@')[0]]) for k in name.split('+')]
+        shape = [next(a for a in jax.eval_shape(f, jnp.zeros((n, E.dim))) if a is not None).shape[-1] for _, f in hooks]
         f = extended(inst, p, hooks)
         g = jax.jit(lambda X: jax.lax.map(lambda x: jnp.concatenate(jax.grad(lambda eps: f(p, x, eps)[1])([jnp.zeros(k) for k in shape])), X, batch_size=16))
         C, C1 = (np.concatenate([np.asarray(g(Z[i : i + 1024])) for i in range(0, N, 1024)]) for Z in (X, Y))

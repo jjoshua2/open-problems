@@ -95,8 +95,6 @@ def build(instance):
     c = Cell(instance['lattice'], n)
     same = np.asarray((np.arange(n)[:, None] < nup) == (np.arange(n) < nup))
     off = jnp.asarray(~np.eye(n, dtype=bool))
-    star = c.k[c.k2 == c.shells[0]]  # the sum of k k over the shortest waves is a multiple of 1, so 1 - cos gives a round Gaussian
-    width = 2 * c.dim / (len(star) * c.shells[0])
     eye = jnp.eye(c.dim)
 
     def split(a, channels):  # radial functions for partners of the same spin and of the other one
@@ -157,19 +155,16 @@ def build(instance):
             a = x @ (2 * np.pi * jnp.linalg.inv(p['lattice']))
             m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['down'])
             z = z - jnp.arctan2((m * jnp.sin(a)).sum(0), (m * jnp.cos(a)).sum(0)) / (2 * np.pi) @ p['lattice']
-        if 'pull' in p:  # far from a crystal only: a pull towards the waves of the lattice, so that random starts freeze soon
+        if 'pull' in p:  # far from a crystal only: a pull towards the waves of the lattice (its first star), so that random starts freeze soon
             a = x @ p['order'][:, :-1].T
             m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['order'][:, -1])
-            Q = (((m * jnp.cos(a)).sum(0) ** 2 + (m * jnp.sin(a)).sum(0) ** 2) / n**2).mean()
+            Q = (((m * jnp.cos(a)).sum(0) ** 2 + (m * jnp.sin(a)).sum(0) ** 2) / n**2 * (p['star'] == 0)).sum() / (p['star'] == 0).sum()
             U = U - p['pull'][0] * n * jnp.clip(1 - Q / p['pull'][1], 0, None) ** 3
         sign, val = 1.0, U
         for i, (lo, hi) in enumerate([(0, nup), (nup, n)][: 1 + (nup < n)]):
-            m = []
-            if 'site' in p:
-                m.append(jnp.exp(-p['a'] * width * (1 - jnp.cos((z[lo:hi, None] - p['site'][i]) @ star.T)).sum(-1)))
-            if 'waves' in p:
-                m.append(jnp.cos(z[lo:hi] @ p['waves'][i][:, :-1].T + p['waves'][i][:, -1]))
-            sg, la = jnp.linalg.slogdet(jnp.concatenate(m, 1))
+            w = p['wave'][i]  # (orbital, wave, [q, phase, weight, energy above the orbital's lowest wave])
+            mix = jnp.exp(-w[..., -1:] / jnp.array([6.0, 3.0, 1.5, 0.75])) @ jnp.append(p['t'], 1 - p['t'].sum())  # shares of the waves, 1 for the lowest
+            sg, la = jnp.linalg.slogdet((jnp.cos(z[lo:hi] @ jnp.moveaxis(w[..., : c.dim], -1, -2) + w[..., c.dim][:, None]) * (w[..., c.dim + 1] * mix)[:, None]).sum(-1))
             sign, val = sign * sg, val + la
         return sign, val
 

@@ -18,7 +18,7 @@ G = 2 * np.pi * np.linalg.inv(p['lattice']).T
 z = np.where(np.arange(n)[:, None] < E.nup, 1.0, p['down'])
 order = lambda x: abs((z * np.exp(1j * (x.reshape(len(x), n, D) / rs) @ G.T)).sum(1) / n).min(1)
 q = np.percentile(order(y), 2)
-print(sys.argv[1], 'a %.3f sqrt(rs): at rest E %.1f, order %.2f, 2%% below %.2f' % (p['a'] / rs**0.5, ref[0], order(y).mean(), q), flush=True)
+print(sys.argv[1], 'at rest E %.1f, order %.2f, 2%% below %.2f' % (ref[0], order(y).mean(), q), flush=True)
 x = (r.random((W, n, D)) * c.box).reshape(W, -1) * rs
 st, done = 0.3 * (c.box.prod() / len(c.points)) ** (1 / D) / n ** (1 / D) * rs, 0
 while done < M:

@@ -12,7 +12,7 @@ import state
 
 def numbers(c, rng, rounds, ch, K, shells, gr, lr, first, size=0.15):
     G, L = ch * gr, ch * lr
-    p = {'a': 0.4, 'c': -0.3 * rng.random(shells), 'b': 0.1 * rng.standard_normal(shells), 'first': first, 'reach': 0.8 * c.rc, 'top': np.stack([[0.7, 0.5]] * rounds)}
+    p = {'t': rng.standard_normal(3), 'c': -0.3 * rng.random(shells), 'b': 0.1 * rng.standard_normal(shells), 'first': first, 'reach': 0.8 * c.rc, 'top': np.stack([[0.7, 0.5]] * rounds)}
     for s in range(rounds):
         p |= {f'u{s}': size * rng.standard_normal((ch, K)), f'h{s}': rng.random(G), f'H{s}': size * rng.standard_normal(G * (G + 1) // 2), f'V{s}': size * rng.standard_normal(G * (G + 1) // 2)}
         p |= {f'W{s}': size / 4 * rng.standard_normal(L * (L + 1) // 2), f'e{s}': size * rng.standard_normal(G), f'E{s}': size * rng.standard_normal((G, G)), f'B{s}': size / 3 * rng.standard_normal((L, G))}
@@ -20,36 +20,32 @@ def numbers(c, rng, rounds, ch, K, shells, gr, lr, first, size=0.15):
     return p
 
 
-def waves(c, count):
-    """closed shell of plane waves: 1, cos, sin"""
-    w = [np.zeros(c.dim + 1)]
-    for k in c.k[: (count - 1) // 2]:
-        w += [np.append(k, 0.0), np.append(k, -np.pi / 2)]
-    return np.array(w)
+def mixed(c, rng, count):
+    """orbitals made of three random waves each, of random energies"""
+    k = c.k[rng.integers(0, 40, (count, 3))] * rng.choice([-1, 1], (count, 3, 1))
+    return np.concatenate([k, 6 * rng.random((count, 3, 1)), rng.standard_normal((count, 3, 1)), 14 * rng.random((count, 3, 1)) * (rng.random((count, 3, 1)) < 0.8)], -1)
 
 
 def cases():
     rng = np.random.default_rng(1)
     q = lambda l, u, d, rs: {'lattice': l, 'params': {'N_up': u, 'N_dn': d, 'rs': rs}}
     for name, ins, ch, extra, kw in [
-        ('bcc 16 alike, sites', q('bcc', 16, 0, 80), 1, 0, dict(rounds=3, K=5, shells=2, gr=3, lr=2, first=1)),
+        ('bcc 16 alike, crystal', q('bcc', 16, 0, 80), 1, 0, dict(rounds=3, K=5, shells=2, gr=3, lr=2, first=1)),
         ('sc 7+7, waves', q('sc', 7, 7, 5), 2, 7, dict(rounds=2, K=5, shells=1, gr=2, lr=1, first=0)),
         ('square 9+9, waves, one kind', q('square', 9, 9, 10), 1, 9, dict(rounds=3, K=6, shells=3, gr=3, lr=2, first=1)),
-        ('triangular 12+12, sites and a wave', q('triangular', 12, 12, 40), 2, 1, dict(rounds=2, K=6, shells=2, gr=2, lr=2, first=1)),
+        ('triangular 12+12, crystal', q('triangular', 12, 12, 40), 2, 1, dict(rounds=2, K=6, shells=2, gr=2, lr=2, first=1)),
         ('fcc 14 alike, one round, no sums', q('fcc', 14, 0, 30), 1, 0, dict(rounds=1, K=5, shells=2, gr=0, lr=0, first=1)),
     ]:
         c = state.Cell(ins['lattice'], ins['params']['N_up'] + ins['params']['N_dn'])
         p = numbers(c, rng, ch=ch, **kw)
         spins, nup = 1 + (ins['params']['N_dn'] > 0), ins['params']['N_up']
+        p['wave'] = np.stack([mixed(c, rng, nup) if extra < nup else engine.orbitals(c, nup)] * spins)
         if extra < nup:
-            p['site'] = rng.random((spins, nup - extra, c.dim)) * c.box
             p['lattice'] = np.linalg.inv(c.k[: c.dim] if c.dim == 2 and ins['lattice'] != 'square' else np.eye(c.dim) * 2 * np.pi * 2 / c.box).T * 2 * np.pi
             p['down'] = np.array([1.0, -1.0, 1.0][: c.dim])
             p |= {'order': np.concatenate([c.k[3:8], np.array([[1.0], [-1.0], [1.0], [1.0], [-1.0]])], 1), 'pull': np.array([0.7, 0.4]), 'star': np.array([0, 0, 1, 1, 1])}
             S = kw['rounds']
             p |= {'f': rng.standard_normal((S + 1, 2, 3)), 'm': 3 * rng.standard_normal((S, 2, 3))}
-        if extra:
-            p['waves'] = np.stack([waves(c, extra) if extra > 1 else np.array([[*c.k[2], 0.3]])] * spins)
         yield name, ins, c, p
 
 

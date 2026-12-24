@@ -1,5 +1,5 @@
 """python carry.py SOURCE.npz INSTANCE.json OUT.npz [--walkers 1024]: a trained crystal as the start for another size, density or spin.
-The numbers of the sums stay (those in U grow like sqrt(rs)); pair function, density waves and orbital width are the harmonic theory of the new cell plus what training added to the theory in the old one.
+The numbers of the sums stay (those in U grow like sqrt(rs)); pair function and density waves are the harmonic theory of the new cell plus what training added to the theory in the old one.
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 
 import argparse
@@ -39,7 +39,7 @@ if __name__ == '__main__':
     w = np.where(r < 0.5, 1e-4, np.where(r < 1.2, 0.3, 1.0))
     rounds, kinds = len(p0['top']), len(p0['u0'])
     value = lambda u: np.asarray(radial(jnp.asarray(r), c0.rc, K0)) @ u
-    p = {k: v for k, v in p0.items() if k not in ('waves', 'order', 'pull')}
+    p = {k: v for k, v in p0.items() if k not in ('order', 'star', 'f', 'm')}
     for q in range(rounds):
         u = [refit(value(p0[f'u{q}'][k] / g0 - (t0['u'] if q == 0 else 0)), r, w, c1.rc, K1) + (t1['u'] if q == 0 else 0) for k in range(kinds)]
         p[f'u{q}'] = np.array(u) * g1
@@ -48,10 +48,15 @@ if __name__ == '__main__':
     k0, k1 = np.sqrt(c0.shells[:sh0]), np.sqrt(c1.shells[:sh1])
     p['c'] = (t1['c'] + np.interp(k1, k0, p0['c'] / g0 - t0['c'])) * g1
     p['b'] = np.interp(k1, k0, p0['b'])
-    p['a'] = t1['a'] * p0['a'] / g0 / t0['a'] * g1
-    p |= dict(lattice=lattice, site=site, down=down, reach=np.minimum(p0.get('reach', c0.rc), c1.rc))
-    if extra is not None:
-        p['waves'] = extra
+    p['wave'] = np.stack([orbitals(c1, len(X) + (0 if extra is None else len(extra[i])), lattice, X[0], None if extra is None else extra[i]) for i, X in enumerate(site)])
+    p |= dict(lattice=lattice, down=down, reach=np.minimum(p0.get('reach', c0.rc), c1.rc))
+    p['f'], p['m'] = p0['f'] * g1 / g0, p0['m']  # functions of the order of the charge, and of the spins if there are both
+    p['order'], p['star'] = waves_of(p)
+    more = int(p['star'].max()) + 1 - p['f'].shape[1]
+    if more > 0:
+        p['f'], p['m'] = (np.concatenate([np.zeros((len(v), more, 3)), v], 1) for v in (p['f'], p['m']))
+    elif more < 0:
+        p['f'], p['m'] = p['f'][:, -more:], p['m'][:, -more:]
     rng = np.random.default_rng(0)
     X = site.reshape(-1, c1.dim)
     X = np.concatenate([X, rng.random((n1 - len(X), c1.dim)) * c1.box]) if len(X) < n1 else X
@@ -62,5 +67,5 @@ if __name__ == '__main__':
         tau *= np.exp(1.5 * (ac - 0.6))
     e = eng.energy(p, x)[0] / n1 * 1e6
     lat = madelung(P1) / rs1 + exact / rs1**1.5
-    np.savez(a.out, instance=json.dumps(i1), x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
-    print('%d numbers; harmonic crystal %.1f uHa per electron; a %.3f sqrt(rs), theory %.3f; sampled %.1f +- %.1f, spread %.1f, acceptance %.2f' % (eng.size, lat * 1e6, p['a'] / g1, t1['a'], e.mean(), e.std() / len(e) ** 0.5, e.std(), ac))
+    np.savez(a.out, instance=json.dumps(i1), site=site, x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
+    print('%d numbers; harmonic crystal %.1f uHa per electron; sampled %.1f +- %.1f, spread %.1f, acceptance %.2f' % (eng.size, lat * 1e6, e.mean(), e.std() / len(e) ** 0.5, e.std(), ac))
