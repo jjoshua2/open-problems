@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 140 formulas, 93 pieces of code, 61 ideas.
+87 papers and other teams' entries, 142 formulas, 93 pieces of code, 62 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -26,6 +26,7 @@ How to add an entry: [README.md](README.md).
 |---|---|---|---|---|
 | [Energy, gradient and exact curvature for linear amplitude coefficients](formulas/amplitude-response-derivatives.md) | standard | checked | HEG2D, HEG3D | E-053, E-165, V-030, V-035 |
 | [Best step along one amplitude direction, and joint node and amplitude solve](formulas/amplitude-step-and-block-solve.md) | ours | derived | HEG2D, HEG3D | E-149, E-116, E-152, E-157, V-083, E-150 … |
+| [anchor-state-scalable](formulas/anchor-state-scalable.md) |  |  |  |  |
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
@@ -41,6 +42,7 @@ How to add an entry: [README.md](README.md).
 | [How two verifier runs become one entry](formulas/combining-two-measurements.md) | standard | checked | all | E-137, E-138 |
 | [Compression gate: do the samples carry the weight of the wavefunction?](formulas/compression-gate.md) | standard | checked | HEG2D, HEG3D, Hchain | F-141, F-095, F-097, V-107 |
 | [Bound on how often a compressible configuration can occur](formulas/compression-probability-bound.md) | ours | derived | HEG2D, HEG3D | F-141, F-095, E-049, E-098, V-107 |
+| [Connected orientational correlation with split-sample covariance control](formulas/connected-orientational-covariance-control.md) |  |  |  |  |
 | [Constraining backflow coefficients for zero like-spin contact slope](formulas/constrained-backflow-contact-slope.md) | ours | derived | HEG3D, HEG2D | N-08, F-068, F-097 |
 | [Error of the electron contact slope caused by backflow and a coordinate map](formulas/contact-slope-after-flow.md) | ours | derived | HEG2D | E-065, E-066, F-068 |
 | [Curvature of the motion/amplitude cost ratios in density](formulas/cost-ratio-curvature.md) | ours | derived | HEG2D | O-24, E-060, E-087, E-169, F-077 |
@@ -171,6 +173,7 @@ How to add an entry: [README.md](README.md).
 |---|---|---|---|
 | [A few smooth backflow terms on the 54, 74 and 114 electron states](ideas/backflow-for-large-cells.md) | mixed | HEG2D, HEG3D | V-075, V-073, E-104, E-005, F-003, F-007 … |
 | [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) | works | HEG2D, HEG3D | V-071, F-056, V-051 |
+| [Bath ordering entropy vs Schmidt tail (impurity)](ideas/bath-ordering-entropy-tail.md) | mixed | Impurity | O-42, F-135 |
 | [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) | mixed | HEG2D, HEG3D | E-094, V-101, V-084, V-100, E-111, V-019 |
 | [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) | mixed | HEG2D | E-063, E-068, E-069, E-070, E-085, F-072 … |
 | [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) | works | HEG2D, HEG3D | F-141, F-142, F-095, F-097, E-049, E-050 … |
@@ -254,6 +257,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Checks that catch a sampler or an estimator that is quietly wrong](ideas/sampling-near-nodes-and-hidden-bias.md) (works on HEG2D, HEG3D)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [A few smooth backflow terms on the 54, 74 and 114 electron states](ideas/backflow-for-large-cells.md) (mixed on HEG2D, HEG3D; carried over: partly)
+- [Bath ordering entropy vs Schmidt tail (impurity)](ideas/bath-ordering-entropy-tail.md) (mixed on Impurity)
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
 - [Predict energy changes from independent density-wave oscillators](ideas/collective-oscillator-pricing.md) (mixed on HEG2D)
 - [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) (mixed on HEG2D)
