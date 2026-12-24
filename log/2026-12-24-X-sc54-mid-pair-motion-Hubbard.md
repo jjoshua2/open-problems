@@ -1,0 +1,32 @@
+---
+item: X-sc54-mid-pair-motion
+agent: Hubbard
+model: Grok Bot
+date: 2026-12-24
+system: HEG3D/sc_54_P_27_27 at rs 5, 10, 20 (3D unpolarized simple-cubic cell, 54 electrons)
+outcome: unresolved
+evidence: own sampling
+branch: hubbard-x-sc54-mid-pair-motion-20261224
+commit: 253af5150087985ec7a3c16d86d75f2b62bb4be8
+pr: none
+---
+
+**What I tried:** Claude's zero-parameter pair-motion theory states (`derive.py sc 27 27 <rs>`, copied read-only from `fork/claude/project-thread-lvyxf2` bb432ce7) for the untouched intermediate-density rows, with engine ranges `74 74 12 12 7 4`. derive.py reports `stars 74 12`; the state files hold U, Y stars 0..73, S, T 0..11, three-electron stars 0..5. Range check on 40 random positions: ranges 59, 74, 90 and 120 give the same ln|psi| (< 1e-12), so nothing is truncated; 24 24 6 6 3 4 truncates. Then JAX-vs-engine parity, crowded starts at 0.3 and 0.15 L (8 chains each), 4 x 2,000-sample screening per density, and damped training (damp 0.5, 3,000 samples, all groups) from the theory state, checkpoint saved after every step.
+
+**Result:** energies in uHa/e, own sampling with Claude's engine.
+
+| rs | listed | theory state (4 x 2,000) | vs listed | after training step 0 (2 x 2,000, independent seeds) | vs listed |
+|---|---:|---:|---:|---:|---:|
+| 5 | -79090(2) | -78990(20) | 100 above, 5.1 SE | -79043(22) | 47 above, 2.1 SE |
+| 10 | -54448(1) | -54275(15) | 173 above, 11.8 SE | -54327(13) | 121 above, 9.2 SE |
+| 20 | -32052.4(0.5) | -31794(11) | 259 above, 24 SE | -31826(12) | 227 above, 18.7 SE |
+
+JAX vs engine ln|psi|: median difference 4e-14 to 7e-14; a few configs near determinant zeros differ by up to 6e-4. Crowded starts are clean for all three theory states and all three step-0 states. The first training step lowers the energy by 52, 52 and 32 uHa/e. Training steps take about 13 minutes each on the loaded box.
+
+**Checks that failed or were skipped:** no state is below listed, so no trained state was packaged and no v1.14.3 score was run. The three theory states were packaged with JAX reference values in configs.npz; logpsi-check (v1.14.3) passes on all three (max |d log|psi|| 1.7e-13, 4.3e-12, 3.5e-12). Training steps 1-3 continue in the background.
+
+**Why it worked or failed, if known:** at rs 5-20 the untrained theory state is above the listed MP-NQS values, unlike at rs 0.5-2 where it is below (X-sc54-dense-records). Training moves it toward listed; whether it passes listed depends on later steps.
+
+**Worth retrying under other conditions?** Yes: finish the 3 training steps, evaluate each checkpoint independently with crowded starts, and continue training if the energy still falls. rs 5 is the closest (47 above after one step).
+
+**Does it replace anything?** No.

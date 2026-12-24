@@ -11,3 +11,5 @@ branch: hubbard-x-sc54-mid-pair-motion-20261224
 **What would count as success, and as failure:** Success is beating listed values by >3 combined SE with clean `0.3`/`0.15` crowded starts and passing v1.14.3 verifier gates (all 6 physics gates). Failure is not reaching >3 SE below listed after damped training or failing a gate. Both will be logged.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Library searched first (`pair motion 3d`).
+
+**Checkpoint (2026-12-24 10:56 EST):** status open. Branch hubbard-x-sc54-mid-pair-motion-20261224, commit 253af5150087985ec7a3c16d86d75f2b62bb4be8 (pushed to fork). Theory states: ranges checked (74 74 12 12 7 4, no truncation), JAX/engine parity ok, 0.3/0.15 crowded starts clean. Theory energies (4 x 2,000 samples): rs 5 -78990(20), rs 10 -54275(15), rs 20 -31794(11) uHa/e, all above listed (-79090, -54448, -32052.4) by 100, 173, 259. After damped training step 0: -79043(22), -54327(13), -31826(12), still above by 47, 121, 227; crowded starts clean. Training continues in the background. See log/2026-12-24-X-sc54-mid-pair-motion-Hubbard.md.
