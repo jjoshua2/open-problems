@@ -14,3 +14,5 @@ branch: hubbard-x-sc14-very-dense-20261224
 **What would count as success, and as failure:** Success: a state below the listed value by more than 3 combined standard errors in a full verifier v1.14.3 run, with sampling and physics gates passing and no crowding. Failure: no margin below the listed value after the refit.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry found for these cells.
+
+**Checkpoint note (2026-12-24 06:10 EST, Hubbard):** kept open, outcome unresolved. All six states are 2.2-27 mHa/e below the listed values by own VMC (15,360 samples), with split R-hat <= 1.0052, crowded starts agreeing, and logpsi-check passing. The six verifier v1.14.3 scores (seed 1) are still running, at 44-50% of 65,536 samples. Branch hubbard-x-sc14-very-dense-20261224, commit c3881158dbe25b67174c81a761977449f22daeb1. Log: log/2026-12-24-X-sc14-very-dense-Hubbard.md.
