@@ -29,6 +29,8 @@ For small displacements the state is a Gaussian, and its energy 1/4 sum Tr(w + D
 
 Trained values are from our own sampler, not yet from a full run of the verifier.
 
+Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --fresh`): the pair function for which the energy of exp(U) times free electrons is lowest in the hypernetted-chain sums, for any density, spin and dimension. At short distance it obeys the Schroedinger equation of two electrons in the field of the others, for equal spins that of their relative motion with l = 1; long waves have the zero-point motion of the plasma. 54 electrons in 3D at rs 15 start at -39916 ± 27 with no fitted number and no moves (random-phase approximation: -39779 ± 36, with twice the spread); five steps of training on 86 numbers bring -40262 ± 14 (listed: -40175.0). A liquid can also start from a crystal's numbers, with the short distances from theory, because electrons of a crystal never come closer than about 0.9. Near rs 80 that works (130 electrons: -9428 with no training), at rs 50 it is far worse than the theory start (54 electrons: median -14215 against -14341, with 14 times the spread).
+
 ## Files
 
 | File | What it does |
@@ -38,6 +40,7 @@ Trained values are from our own sampler, not yet from a full run of the verifier
 | `train/engine.cpp`, `engine.py` | the same function compiled: many walkers at once, derivatives, moves, local energies |
 | `train/test_engine.py` | engine against automatic differentiation in five cases |
 | `train/start.py`, `theory.py`, `crystal.py` | start from the vibrations of the lattice |
+| `train/parquet.py` | the best pair function of a liquid from theory alone |
 | `train/train.py` | training: steps scaled by the measured curvature of the energy |
 | `train/carry.py` | a trained state as the start for another size, density or spin, a liquid from a crystal too |
 | `train/cell.py` | one cell from start to end: carry, train, checks, our own sampling, the verifier's run |

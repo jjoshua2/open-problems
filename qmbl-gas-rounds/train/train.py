@@ -42,6 +42,7 @@ if __name__ == '__main__':
 
     def move(m):
         global x, tau
+        x, _, _ = E.sample(p, x, tau / 8, 1, rng.integers(2**62), drift=0)  # moves along the drift never leave a place right next to a zero of psi, plain ones do
         x, l, ac = E.sample(p, x, tau, m, rng.integers(2**62))
         tau *= np.exp(1.5 * (ac - 0.6))
         return ac

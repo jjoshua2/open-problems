@@ -28,6 +28,7 @@ if __name__ == '__main__':
         tau *= np.exp(1.0 * (ac - 0.6))
     e = []
     while len(e) * N < a.samples:
+        x, _, _ = E.sample(p, x, tau / 8, 1, rng.integers(2**62), drift=0)  # out of places right next to a zero of psi
         x, _, ac = E.sample(p, x, tau, a.moves, rng.integers(2**62))
         e.append(E.energy(p, x)[0] / n * 1e6)
         if len(e) % 8 == 0:

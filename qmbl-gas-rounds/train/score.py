@@ -5,6 +5,7 @@
 import os
 import sys
 
+os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')  # batches of determinants are ten times slower with its own threads
 os.environ.setdefault('XLA_FLAGS', '--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1')
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, '..'), os.environ.get('VERIFIER', '/home/user/verifier_src')]
