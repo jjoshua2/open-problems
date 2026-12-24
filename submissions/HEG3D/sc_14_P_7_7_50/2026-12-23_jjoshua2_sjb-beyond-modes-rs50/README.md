@@ -9,9 +9,9 @@ value is listed for this instance. The leaderboard does list values for
 microhartree/electron. The first version of this entry estimated
 -14624.7 +- 2.5 microhartree/electron, above that listed value. The
 state has since been improved with two further SR steps (below); our
-fresh four-seed estimate is now -14629.8 +- 2.2 microhartree/electron,
-below the listed variational value by 3.5 (about 1.6 seed-sigma) and
-below the projected FN-DMC row within errors. QMBL re-measurement
+fresh eight-seed estimate is now -14628.6 +- 1.3 microhartree/electron,
+below the listed variational value by 2.2 (about 1.8 seed-sigma) and
+at the projected FN-DMC row within errors. QMBL re-measurement
 decides the entry.
 
 ## State
@@ -49,23 +49,26 @@ Licence: Apache-2.0 for code and checkpoint, as for the parent entries.
 Own Metropolis sampling, not the official verifier (no verifier run; the
 `op_verify.py logpsi-check` output is therefore not in `log.txt` — instead
 `log.txt` holds our own symmetry, compression and kinetic-balance checks).
-Four fresh seeds (2026122301, 2026122311, 2026122321, 2026122331),
-64 chains each, burn-in 800 sweeps, 128 records thinned by 4, local
-energies by finite differences on every second record: 16,384
-configurations in total.
+Eight fresh seeds (2026122301, 2026122311, 2026122321, 2026122331,
+2026122341, 2026122351, 2026122361, 2026122371; the last four added
+2026-12-23 to firm the estimate), 64 chains each, burn-in 800 sweeps,
+128 records thinned by 4, local energies by finite differences on
+every second record: 32,768 configurations in total.
 
-- Energy: -14629.82 microhartree/electron pooled (seed values
-  -14624.49, -14634.74, -14628.30, -14631.74); block standard error
-  1.76, seed-to-seed standard error of the mean 2.21, and the larger
-  figure is quoted as `sigma_per_site` (2.21e-6 Ha/electron). This is
-  3.5 microhartree/electron below the listed best variational value
-  (-14626.3, MP-NQS) and 1.1 below the projected FN-DMC row
-  (-14628.7), both within about 1.6 seed-sigma, so the margin over the
-  listed value is not yet firmly resolved by our own sampling.
-- Split R-hat: 1.037-1.041 for the local energy, 1.16-1.17 for
-  log|psi| (the slow structural mode seen in the parent entries).
-- Kinetic balance: pooled over the four seeds, Laplacian minus
-  gradient-squared kinetic estimators differ by -5.3 +- 11.5
+- Energy: -14628.56 microhartree/electron pooled (seed values
+  -14624.49, -14634.74, -14628.30, -14631.74, -14624.53, -14626.21,
+  -14629.55, -14628.91); block standard error 1.25, seed-to-seed
+  standard error of the mean 1.25, quoted as `sigma_per_site`
+  (1.25e-6 Ha/electron). This is 2.2 microhartree/electron below the
+  listed best variational value (-14626.3, MP-NQS), about 1.8
+  seed-sigma, and 0.1 above the projected FN-DMC row (-14628.7),
+  within errors. The margin over the listed value is therefore
+  suggested but not yet firmly resolved by our own sampling; the
+  earlier four-seed estimate was -14629.8 +- 2.2.
+- Split R-hat (eight seeds pooled): 1.035 for the local energy, 1.176
+  for log|psi| (the slow structural mode seen in the parent entries).
+- Kinetic balance: pooled over the eight seeds, Laplacian minus
+  gradient-squared kinetic estimators differ by -13.3 +- 8.5
   microhartree/electron.
 - Compression: mean log|psi| falls monotonically as sampled
   configurations are compressed toward their centroid (about 12.7-13.3
@@ -84,7 +87,7 @@ bidirectional reweighting between those two states on both saved banks
 (ESS fraction 0.997 each way) puts the five-step state 3.2 +- 1.7
 microhartree/electron below the transferred one; its fresh two-seed
 direct value was -14624.72 +- 2.46. The claimed energy above is the
-direct fresh four-seed value for the seven-step state, not an anchored
+direct fresh eight-seed value for the seven-step state, not an anchored
 or reweighted one.
 
 ## AI involvement
