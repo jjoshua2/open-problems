@@ -3,7 +3,7 @@ Usage: python3 publish_all.py "AI MODEL NAME" [--dry]
 --dry changes nothing anywhere online. It prints every write the real run would make, and saves the full public texts to publish-all/texts.md.
 It asks nothing on the way, stops with a message if a step fails, and can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script that was prepared earlier, fetched at a fixed commit. This file adds only the order, the checks and the opening of pull requests.
-Needs git, gh, Python 3.11 or later with venv, and 3 GB of disk if the J1-J2 files still have to be built. Files go to the folder publish-all in the current directory."""
+Needs git, gh, Python 3.11 or later with venv, and 6 GB of disk if the J1-J2 files still have to be built. Files go to the folder publish-all in the current directory."""
 import base64, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse as U, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-all")
 U12 = "27baab4e413e4fbd3b5936572e97136819986652"; J = "7da0714f2adccb0934b1efe0cfd1c959982ceae6"
@@ -64,7 +64,7 @@ def j1j2():
     if not need:      # the state files are up: only the names and the pull requests are left, which needs no packages
         os.makedirs(d, exist_ok=True); [open(f"{d}/{f}", "w").write(file(J, f)) for f in ("finish.py", "entries.json")]
         P = child(sys.executable, d + "/finish.py", name, *JE, cwd=d); assert len(P) == 3; [pull(e) for e in P]; return
-    if shutil.disk_usage(W).free < 3e9: raise Stop("this step needs 3 GB of free disk")
+    if shutil.disk_usage(W).free < 6e9: raise Stop("this step needs 6 GB of free disk")
     v = W + "/venv"; run = lambda *c: subprocess.run(c, check=True)
     if not os.path.isdir(d + "/.git"): run("git", "init", "-q", d)
     run("git", "-C", d, "fetch", "-q", "--depth", "1", f"https://github.com/{R}", J); run("git", "-C", d, "checkout", "-q", "--force", "--detach", J)

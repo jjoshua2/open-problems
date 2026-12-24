@@ -16,3 +16,6 @@ burn-in 2720 moves, step 1.058, 47s
 57344 E -14437.6 +- 0.3 1034s
 61440 E -14437.5 +- 0.3 1100s
 65536 E -14437.4 +- 0.3 1177s
+gate kinetic_paths 244s
+gate kinetic_estimators_gate 0s
+gate continuity_gates 31s
