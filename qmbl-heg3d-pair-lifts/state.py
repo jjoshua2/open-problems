@@ -73,45 +73,123 @@ def cap(a, c):
     return a * (1 + (a / c) ** 6) ** (-1 / 6)
 
 
-def log_psi(C, table, empty, P, x):
-    """sign and log|psi| of one configuration, x of shape (N, 3) in units of rs"""
-    n, N, k, off = C.n, C.N, C.k, 1 - np.eye(C.N)
-    d = x[:, None] - x[None]
-    sn, v = jnp.sin(k * d), 1 - jnp.cos(k * d)
-    s = sn * (1 + v / 3 + 2 * v * v / 15) / k  # periodic separation vector, d near contact
-    tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum(-1) / k**2  # r^2 / 2 near contact
-    channel = np.stack([C.same, C.anti], -1)
-    g = jnp.exp(-tau[..., None] / PAIR_WIDTHS**2)
+def make_field(C):
+    """field(P, x) -> (pair part of U, backflow positions y, three-electron sums A, their two-electron part), x of shape (N, 3) in units of rs.
 
-    R = jnp.sqrt(2 * tau + np.eye(N))  # the diagonal is not used
-    U = 0.5 * (off * (jnp.einsum("wc,ijc,ijw->ij", P["u"], channel, g) + C.cusp * R * jnp.exp(-R * R))).sum()
+    Everything here is a sum over pairs of a function of the separation, so the derivative rule needs three derivatives per pair instead of the 3 N of automatic
+    differentiation.  It gives the exact gradient and the exact sum of the second derivatives (Laplacian), which is all that a kinetic energy uses; single second derivatives and
+    derivatives with respect to the parameters are not followed.  (The device is that of qmbl-heg3d-pair-amplitude/state.py.)  check.py compares it with plain differentiation."""
+    N, k = C.N, C.k
+    I, J = np.triu_indices(N, 1)
+    channel = (C.anti[I, J] > 0) * 1
+    cusp = C.cusp[I, J]
+    r3 = np.sqrt(3.0)
+
+    def pair(P, c, cusp, d):
+        """37 numbers of one pair: even ones first (U, two-electron part of the three-electron field, 4 x 5 quadrupoles), then odd ones (backflow, 4 x 3 vectors)"""
+        sn, v = jnp.sin(k * d), 1 - jnp.cos(k * d)
+        s = sn * (1 + v / 3 + 2 * v * v / 15) / k  # periodic separation vector, d near contact
+        tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum() / k**2  # r^2 / 2 near contact
+        g, f = jnp.exp(-tau / PAIR_WIDTHS**2), jnp.exp(-tau / FIELD_WIDTHS**2)
+        R = jnp.sqrt(2 * tau)
+        X, Y, Z = s
+        r2 = s @ s
+        quadrupole = jnp.stack([r3 * X * Y, r3 * Y * Z, r3 * X * Z, r3 / 2 * (X * X - Y * Y), Z * Z - (X * X + Y * Y) / 2])
+        u = g @ P["u"][:, c] + cusp * R * jnp.exp(-R * R)
+        two = 2 * (f * f) @ (r2 * P["fv"][:, c] + r2 * r2 * P["ft"][:, c])
+        move = (g @ P["h"][:, c]) * s + k * (P["flow"][0] * jnp.where(c == 0, 1.0, -1.0) + P["flow"][1]) * sn
+        return jnp.concatenate([jnp.stack([u, two]), jnp.outer(f, quadrupole).ravel(), move, jnp.outer(f, s).ravel()])
+
+    # which pairs belong to an electron and a channel; matrix products are much faster than scattered sums on a CPU
+    first, last = np.zeros((2 * N, len(I))), np.zeros((2 * N, len(I)))
+    first[2 * I + channel, np.arange(len(I))] = 1
+    last[2 * J + channel, np.arange(len(I))] = 1
+    even, odd = first + last, first - last
+    apart = (odd[::2] + odd[1::2]).T  # positions to separations
+
+    def gather(z):
+        """sums over the partners of each electron, by channel: (N, 2, 37)"""
+        return jnp.concatenate([even @ z[:, :22], odd @ z[:, 22:]], 1).reshape(N, 2, 37)
+
+    def split(t, x):
+        return t[:, :, 0].sum() / 2, x + t[:, :, 22:25].sum(1), t[:, :, 25:].reshape(N, 2, 4, 3), t[:, :, 2:22].reshape(N, 2, 4, 5), t[:, :, 1].sum() / 2
+
+    pairs = jax.vmap(pair, (None, 0, 0, 0))
+
+    @jax.custom_jvp
+    def field(P, x):
+        return split(gather(pairs(P, channel, cusp, apart @ x)), x)
+
+    @field.defjvp
+    def rule(primals, tangents):
+        (P, x), dx = primals, tangents[1]
+        P0, x0 = jax.lax.stop_gradient((P, x))
+        second = ((x - x0) * dx).sum() / (3 * N)  # zero, with a slope that puts the Laplacian into the second derivatives
+        d = apart @ x0
+        one = jax.vmap(jax.jacfwd(pair, 3), (None, 0, 0, 0))(P0, channel, cusp, d)
+        curve = jax.vmap(lambda c, q, d: sum(jax.jvp(lambda z: jax.jvp(lambda t: pair(P0, c, q, t), (z,), (e,))[1], (d,), (e,))[1] for e in jnp.eye(3)))(channel, cusp, d)
+        t = gather(jnp.einsum("pma,pa->pm", one, apart @ dx)) + second * gather(2 * curve)
+        return field(P, x), split(t, dx)
+
+    return field
+
+
+@jax.custom_jvp
+def inverse(F):
+    """Gauss-Jordan elimination with row pivoting; jnp.linalg.inv takes 30 ms in a batch on our CPU at 27 x 27, this takes well under 1 ms"""
+    n = len(F)
+
+    def step(c, M):
+        column = jnp.where(jnp.arange(n) >= c, jnp.abs(M[:, c]), -1.0)
+        p = jnp.argmax(column)
+        top = M[p] / M[p, c]
+        M = M.at[p].set(M[c])
+        M = M - M[:, c][:, None] * top
+        return M.at[c].set(top)
+
+    M = jax.lax.fori_loop(0, n, step, jnp.concatenate([F, jnp.eye(n, dtype=F.dtype)], 1))
+    return M[:, n:]
+
+
+@inverse.defjvp
+def inverse_rule(primals, tangents):
+    G = inverse(*primals)
+    return G, -G @ tangents[0] @ G
+
+
+@jax.custom_jvp
+def determinant(F):
+    """sign (phase) and log|det F|; only the logarithm is differentiated, with `inverse`, because the rule of jnp.linalg.slogdet solves a linear system"""
+    return tuple(jnp.linalg.slogdet(F))
+
+
+@determinant.defjvp
+def determinant_rule(primals, tangents):
+    sign, value = determinant(*primals)
+    return (sign, value), (jnp.zeros_like(sign), (inverse(*primals) * tangents[0].T).sum().real)
+
+
+def log_psi(C, field, table, empty, P, x):
+    """sign and log|psi| of one configuration, x of shape (N, 3) in units of rs"""
+    n, N, k = C.n, C.N, C.k
+    mine = {key: P[key] + 0 * x[0, 0] for key in ("u", "h", "flow", "fv", "ft")}  # the verifier's forward Laplacian wants every argument to depend on x
+    U, y, vectors, quadrupoles, two = field(mine, x)
 
     phase = k * x @ C.shell.T
     for weight, coefficient in ((np.ones(N), P["p"]), (C.spin, P["ps"])):
         U += ((weight @ jnp.cos(phase)) ** 2 + (weight @ jnp.sin(phase)) ** 2 - N) @ coefficient[C.shell_of]
 
     # three-electron field: squares of each electron's summed vectors and quadrupoles, without the two-electron part
-    f = jnp.exp(-tau[..., None] / FIELD_WIDTHS**2)
-    r2 = (s * s).sum(-1)
-    X, Y, Z = s[..., 0], s[..., 1], s[..., 2]
-    r3 = np.sqrt(3.0)
-    quadrupole = jnp.stack([r3 * X * Y, r3 * Y * Z, r3 * X * Z, r3 / 2 * (X * X - Y * Y), Z * Z - (X * X + Y * Y) / 2], -1)
-    field = 0.0
-    for basis, c, power in ((s, P["fv"], r2), (quadrupole, P["ft"], r2 * r2)):
-        A = jnp.einsum("ijw,ijc,ijm->wicm", f, channel, basis)
-        field += (jnp.einsum("w,wim->", c[:, 0], A[:, :, 0] ** 2) + jnp.einsum("w,wim->", c[:, 1], A[:, :, 1] ** 2) + 2 * jnp.einsum("w,wim->", c[:, 2], A[:, :, 0] * A[:, :, 1]))
-        field -= jnp.einsum("ijw,ijc,ij,wc->", f * f, channel, power, c[:, :2])
-    U += cap(field, 1.5 * N / 14)
-
-    eta = off * jnp.einsum("wc,ijc,ijw->ij", P["h"], channel, g)
-    wave = k * (P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off)
-    y = x + (eta[..., None] * s + wave[..., None] * sn).sum(1)
+    three = -two
+    for A, c in ((vectors, P["fv"]), (quadrupoles, P["ft"])):
+        three += (c[:, 0] * (A[:, 0] ** 2).sum((0, 2)) + c[:, 1] * (A[:, 1] ** 2).sum((0, 2)) + 2 * c[:, 2] * (A[:, 0] * A[:, 1]).sum((0, 2))).sum()
+    U += cap(three, 1.5 * N / 14)
 
     sign, value, ratio = 1.0, U, []
     for z in (y[:n], y[n:]):
         F = jnp.exp(1j * k * z @ C.occupied.T)
-        phase_, log_ = jnp.linalg.slogdet(F)
-        ratio.append(jnp.linalg.inv(F) @ jnp.exp(1j * k * z @ empty.T))  # much faster on CPU than solve in a batch
+        phase_, log_ = determinant(F)
+        ratio.append(inverse(F) @ jnp.exp(1j * k * z @ empty.T))
         sign, value = sign * phase_, value + log_
     a, A, b, B, q = table.T
     S = 1 + ((ratio[0][a, A] * ratio[1][b, B]).real * P["lift"][q]).sum()
@@ -119,8 +197,9 @@ def log_psi(C, table, empty, P, x):
     return jnp.sign(sign.real) * jnp.sign(S), value + jnp.log(jnp.abs(S))
 
 
-def build(instance):
+def build(instance, rule=True):  # rule=False: plain automatic differentiation, for tests
     C = Cell(instance)
+    field = make_field(C) if rule else make_field(C).fun
     tables = {}
 
     def apply_fn(params, x):
@@ -135,6 +214,6 @@ def build(instance):
                 raise ValueError(f"no set of lifts has {count} classes")
         table, empty = tables[count]
         P = {key: jnp.asarray(value) for key, value in params.items()}
-        return jax.vmap(lambda z: log_psi(C, table, empty, P, z.reshape(C.N, 3) / C.rs))(x)
+        return jax.vmap(lambda z: log_psi(C, field, table, empty, P, z.reshape(C.N, 3) / C.rs))(x)
 
     return apply_fn
