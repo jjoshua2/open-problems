@@ -21,7 +21,7 @@ Q-01 to Q-09 are taken from the repository's own notes, and Q-10 to Q-13 from pu
 
 ### Q-01: Put the moved-node states into the 3D 14-electron entries
 
-**Done, 2026-12-23** ([log](log/2026-12-23-Q-01-Hubbard.md)). The moved zeros are 13.159 ± 1.336 µHa/e lower at rs 80 and 14.728 ± 1.591 at rs 70, on fresh direct samples. The rs 80 state is now in [#44](https://github.com/quantum-many-body-leaderboard/open-problems/pull/44) and passed two full runs. **Still open:** The rs 70 state is not in [#49](https://github.com/quantum-many-body-leaderboard/open-problems/pull/49) yet (claim X-submit-3d14-moved-nodes). The same terms at other 14-electron densities.
+**Done, 2026-12-23** ([log](log/2026-12-23-Q-01-Hubbard.md)). The moved zeros are 13.159 ± 1.336 µHa/e lower at rs 80 and 14.728 ± 1.591 at rs 70, on fresh direct samples. The rs 80 state is now in [#44](https://github.com/quantum-many-body-leaderboard/open-problems/pull/44) and the rs 70 state in [#49](https://github.com/quantum-many-body-leaderboard/open-problems/pull/49); each passed two full runs. **Still open:** The same terms at other 14-electron densities.
 
 For rs 80, `nodes/params-14_80.npz` measured **14.32 ± 0.73 µHa/e lower** than the exact weights [#44](https://github.com/quantum-many-body-leaderboard/open-problems/pull/44) still carries. For rs 70, `nodes/params-14_70.npz` was 15.53 ± 0.93 lower than the weights [#49](https://github.com/quantum-many-body-leaderboard/open-problems/pull/49) had then; that PR has since gained 1.742 ± 0.298 from a different change, so the two may partly add up.
 
