@@ -1,0 +1,15 @@
+5 24_24_6_6_3_4 rows 40 max |dlogpsi| vs 120-range: 28.7  max |dE_loc|: 3.45e+03 signs differ: 17
+5 59_59_12_12_7_4 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 7.9e-10 signs differ: 0
+5 74_74_12_12_7_4 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 7.9e-10 signs differ: 0
+5 90_90_14_14_9_5 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 2.9e-10 signs differ: 0
+5 120_120_16_16_12_6 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 0 signs differ: 0
+10 24_24_6_6_3_4 rows 40 max |dlogpsi| vs 120-range: 48  max |dE_loc|: 2.13e+03 signs differ: 22
+10 59_59_12_12_7_4 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 3.09e-08 signs differ: 0
+10 74_74_12_12_7_4 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 3.09e-08 signs differ: 0
+10 90_90_14_14_9_5 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 1.02e-12 signs differ: 0
+10 120_120_16_16_12_6 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 0 signs differ: 0
+20 24_24_6_6_3_4 rows 40 max |dlogpsi| vs 120-range: 51.5  max |dE_loc|: 676 signs differ: 18
+20 59_59_12_12_7_4 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 1.92e-09 signs differ: 0
+20 74_74_12_12_7_4 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 1.92e-09 signs differ: 0
+20 90_90_14_14_9_5 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 9.95e-13 signs differ: 0
+20 120_120_16_16_12_6 rows 40 max |dlogpsi| vs 120-range: 0  max |dE_loc|: 0 signs differ: 0

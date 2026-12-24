@@ -1,0 +1,6 @@
+{'u': (2, 74), 'y': (2, 74), 's': (2, 12), 't': (2, 12), 'v': (12, 12), 'a': (12, 12), 'l': (24,)}
+rs 5 JAX vs engine: median 3.91e-14, max 3.73e-04; n>1e-6: 3; signs equal up to global: True
+{'u': (2, 74), 'y': (2, 74), 's': (2, 12), 't': (2, 12), 'v': (12, 12), 'a': (12, 12), 'l': (24,)}
+rs 10 JAX vs engine: median 6.57e-14, max 6.37e-04; n>1e-6: 5; signs equal up to global: True
+{'u': (2, 74), 'y': (2, 74), 's': (2, 12), 't': (2, 12), 'v': (12, 12), 'a': (12, 12), 'l': (24,)}
+rs 20 JAX vs engine: median 6.75e-14, max 4.16e-04; n>1e-6: 2; signs equal up to global: True

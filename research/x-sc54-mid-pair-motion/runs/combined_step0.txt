@@ -1,0 +1,9 @@
+  energy_step0_rs5_n2000_s31.log -79058.1 36.7
+  energy_step0_rs5_n2000_s32.log -79033.8 28.0
+5 n=2 combined -79042.7(22.3) listed -79090.0 vs listed +47.3 = +2.12 SE chi2/dof 0.28
+  energy_step0_rs10_n2000_s31.log -54319.8 16.4
+  energy_step0_rs10_n2000_s32.log -54340.2 21.6
+10 n=2 combined -54327.3(13.1) listed -54448.0 vs listed +120.7 = +9.24 SE chi2/dof 0.57
+  energy_step0_rs20_n2000_s31.log -31821.7 15.0
+  energy_step0_rs20_n2000_s32.log -31833.4 20.5
+20 n=2 combined -31825.8(12.1) listed -32052.4 vs listed +226.6 = +18.72 SE chi2/dof 0.21

@@ -1,0 +1,15 @@
+  energy_theory_rs5_n2000_s5.log -78977.5 35.8
+  energy_theory_rs5_n2000_s6.log -79043.4 37.9
+  energy_theory_rs5_n2000_s7.log -78940.5 41.8
+  energy_theory_rs5_n2000_s8.log -78992.5 43.0
+5 n=4 combined -78990.2(19.7) listed -79090.0 vs listed +99.8 = +5.08 SE chi2/dof 1.17
+  energy_theory_rs10_n2000_s5.log -54276.6 25.6
+  energy_theory_rs10_n2000_s6.log -54286.5 30.9
+  energy_theory_rs10_n2000_s7.log -54252.3 36.7
+  energy_theory_rs10_n2000_s8.log -54277.7 27.3
+10 n=4 combined -54275.3(14.7) listed -54448.0 vs listed +172.7 = +11.79 SE chi2/dof 0.18
+  energy_theory_rs20_n2000_s5.log -31777.0 22.9
+  energy_theory_rs20_n2000_s6.log -31807.7 19.2
+  energy_theory_rs20_n2000_s7.log -31775.0 22.9
+  energy_theory_rs20_n2000_s8.log -31805.6 20.8
+20 n=4 combined -31793.5(10.6) listed -32052.4 vs listed +258.9 = +24.34 SE chi2/dof 0.69
