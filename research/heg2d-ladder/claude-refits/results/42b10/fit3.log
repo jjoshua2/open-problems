@@ -1,5 +1,4 @@
-sampled state -85610.22 +- 5.65 sd 841.8 n 23040
-linear+eta         Q 0.00 held-out gain -4.11 +- 1.59 ESS 0.97 shift 1e-06 step 1.0
-linear+tri         Q 0.00 held-out gain -7.21 +- 2.12 ESS 0.98 shift 3e-02 step 1.0
-all                Q 0.00 held-out gain -12.96 +- 6.56 ESS 0.95 shift 1e-06 step 0.6
-saved /home/claude/runs/42b10/n3.npz [1.98, 0.0, 2.49, 1.0, 0.0, 5.73, 1.44, 0.44, 0.11, 0.0, -0.04, -0.06, -0.07, -0.06] tri 34.959 eta0 [-0.1129 -1.1948]
+sampled state -85604.50 +- 6.53 sd 959.8 n 20480
+linear+eta         Q 0.00 held-out gain -0.23 +- 0.27 ESS 1.00 shift 3e-02 step 0.3
+all                Q 0.00 held-out gain -1.57 +- 1.02 ESS 0.99 shift 1e-01 step 1.0
+saved /home/claude/runs/42b10/n3.npz [1.96, 0.0, 2.51, 1.0, 0.0, 4.99, 1.28, 0.46, 0.14, 0.03, -0.02, -0.04, -0.06, -0.06] tri 22.69 eta0 [-0.1596 -1.208 ]
