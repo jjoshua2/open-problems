@@ -11,3 +11,5 @@ branch: hubbard-x-sc19-polarized-pair-motion-20261224
 **What would count as success, and as failure:** Success: one or more `HEG3D/sc_19_P_19_0` densities (`r_s = 1, 2, 5, 10`) beat the listed energy by > 3 combined SE with all verifier physics gates and crowded-start checks passing. Failure: trained pair-motion states stay above the listed energies across `r_s = 1, 2, 5, 10` or fail crowding/physics gates.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry there for `sc_19_P_19_0` with second-order pair motion.
+
+**Checkpoint 2026-12-24 09:14 EST (commit 90df5362, claim stays open):** theory states, own VMC: rs 1 1.0461247(83) (listed 1.0462415(25), 116.8 uHa/e below, ~13 SE); rs 2 0.0962634(66) (listed 0.096303(1), 39.6 uHa/e below, ~5.9 SE). Crowded starts at 0.3 and 0.15 L dissolve at all four rs. rs 5, rs 10 and second-seed runs, and training at rs 1 and rs 2, running in background. No logpsi-check or verifier run yet. Log: log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md.
