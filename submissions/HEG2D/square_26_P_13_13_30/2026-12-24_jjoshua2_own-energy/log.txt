@@ -1,0 +1,62 @@
+# Code: https://github.com/jjoshua2/open-problems/tree/93c165641a2866004a71994e9cecb06dce6483c2  (research/fixed-node-26, qmbl-heg2d-own-energy).  NE=26 RS=30, energies in microhartree per electron.
+
+$ python measure.py v26f.npz 91001 256 128                     # stored starts
+8192 samples: -31981.13 +- 2.12  [75 s]
+ 16384 samples: -31981.90 +- 1.53  [165 s]
+ 24576 samples: -31981.76 +- 1.22  [288 s]
+ 32768 samples: -31982.90 +- 1.06  [443 s]
+{"E": -31982.9, "se": 1.06, "sd": 854.1, "robust_sd": 112.0, "samples": 32768, "chains": 256, "seed": 91001, "start": "stored", "form": "exact", "rhat_energy": 1.0151, "rhat_log": 1.0444, "halves": [-31981.9, -31983.9], "largest": 11078512, "acceptance": [0.32, 0.73, 0.35], "seconds": 443, "exact_minus_gradient_form": [2.1, 5.5], "gate": {"largest": 0.0011, "mean": 1.6e-06, "samples": 1024}}
+
+$ python measure.py v26f.npz 91002 256 128 --random            # random starts
+8192 samples: -31979.32 +- 1.97  [152 s]
+ 16384 samples: -31981.81 +- 1.41  [362 s]
+ 24576 samples: -31981.89 +- 1.13  [491 s]
+ 32768 samples: -31981.63 +- 0.98  [632 s]
+{"E": -31981.63, "se": 0.98, "sd": 746.7, "robust_sd": 112.3, "samples": 32768, "chains": 256, "seed": 91002, "start": "random", "form": "exact", "rhat_energy": 1.0004, "rhat_log": 1.0452, "halves": [-31981.8, -31981.5], "largest": 11581923, "acceptance": [0.32, 0.73, 0.35], "seconds": 632, "exact_minus_gradient_form": [-10.7, 5.4], "gate": {"largest": 0.0003, "mean": -1.2e-06, "samples": 1024}}
+
+$ python rehearse.py <verifier v1.14.3> instance.json v26f.npz 261224 65536
+burn-in 2000 moves, step 1.980 bohr, 57 s
+  8192 samples: -31984.94 +- 2.44  [309 s]
+ 16384 samples: -31983.09 +- 2.20  [949 s]
+ 24576 samples: -31983.57 +- 1.71  [1057 s]
+ 32768 samples: -31983.59 +- 1.43  [1187 s]
+ 40960 samples: -31982.18 +- 2.00  [1889 s]
+ 49152 samples: -31982.66 +- 1.74  [2159 s]
+ 57344 samples: -31982.97 +- 1.55  [2483 s]
+ 65536 samples: -31982.82 +- 1.55  [2702 s]
+65536 samples: -31982.82 +- 1.55, warn
+  pass chains M = 128
+  warn rhat max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0223
+  pass ess ESS bulk 30905, tail 47375, IAT 1.08
+  pass sigma_agreement sigma max/min over (IAT, blocking, chain means) = 1.03
+  pass thermalisation Geweke z -0.73, halves z -0.50, MSER cut 0.0% (z +0.00)
+  warn tails Hill tail index 1.54 (sqrt-n 2.28, 0.1% 1.54); below 2: variance infinite, sigma unreliable
+  pass acceptance mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  pass modes high-log|psi| chains 0.000 at +0.00, weight 0
+
+$ python gates.py <verifier v1.14.3> qmbl-heg2d-own-energy/states/square_26_P_13_13_30 v26f.npz 4e-5
+pass madelung xi -0.0143850455633404 (kappa 0.0147529) vs hf.mjs formula -0.0143850455633404
+pass kinetic_paths reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.66e-05); mean 0.10637378 vs 0.10637346, gap 3.21e-07 (limit 5.00e-06: 0.1 of the error bar 4.00e-05)
+pass continuity largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron (tol 1e-06)
+pass gradient largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 53.17 bohr, times 53.17 bohr (max 1000)
+pass compression B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 8 chains; largest B 9.36 (electron 19 to 21 x 0.5)
+pass antisymmetry log psi after swapping two electrons of the same spin = log psi + i pi (32 pairs)
+pass twist log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+367 s
+
+$ op_verify.py logpsi-check --instance-file instance.json --state jax:state.py:build --params params.npz --configs cfg.npz
+{
+ "n": 32,
+ "max_abs_dlog_abs": 4.121147867408581e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+$ python compressed.py v26f.npz                                # squeezed starts; from a later commit, which prints the median energy
+log|psi| of usual positions 21.3 +- 2.4, energy -31969
+squeezed to 0.20: log|psi| -1163 (highest -1137) at the start, 21.8 +- 1.9 at the end, energy -31969, chains left behind 0 of 16
+squeezed to 0.40: log|psi| -479 (highest -455) at the start, 22.0 +- 2.5 at the end, energy -31969, chains left behind 0 of 16
+squeezed to 0.60: log|psi| -162 (highest -148) at the start, 21.6 +- 2.4 at the end, energy -32046, chains left behind 0 of 16
+squeezed to 0.85: log|psi| -3 (highest 3) at the start, 22.1 +- 2.2 at the end, energy -31958, chains left behind 0 of 16
