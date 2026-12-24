@@ -21,3 +21,14 @@ Code: `research/hubbard-response` and `research/hubbard-backflow` at commit `0bc
 
 Own sampling, energies per site. One number is fitted per cell; everything else comes from 6x16. The best multiple of the 6x16 coefficients relative to c0 changes little with size,
 and the gain per site falls slowly, from 0.0042 at 128 sites to 0.0028 at 512. The folders `8x16`, `12x16`, `8x32` and `16x32` are packages for the official verifier.
+
+## 16x16 with t' = -0.1
+
+Listed -0.73700. Stripes 8 apart, one hole per site along each. `16x16_t12_-0.1` is the package, with the faster host of 6bb8bec (branch `claude-n04-spin-order-sum-20261223`). Files of `diagonal-hop` on top, `T2=-0.1`:
+
+    python3 transfer.py state-6x16.npz a816.npz 8 16 56 8 "[-.1,-.0184,-.4763,-.0549,.0086,-.5519,.0001,-.0089,.0304,.7101]"
+    python3 ptrain.py --out runs/q816 --init a816.npz --mix 1 --chains 128 --per 32 --thin 2 --burn 150 --steps 20 --lr 0.03 --shift 0.02      # 0.1 is too fast
+    python3 transfer.py runs/q816_avg.npz b1616.npz 16 16 112 8 "[-.1, ...]"
+    python3 ffeats.py b1616.npz runs/f1616 5 61; python3 ginit2.py b1616.npz runs/f1616 x 0.1 r1616.npz state-6x16.npz
+
+Own sampling, per site: 8x16 untrained -0.7400(4), trained about -0.7410; 16x16 determinant -0.7406, with the 6x16 response times one fitted number -0.74422(35). Gain on held-out chains 0.0033(4).
