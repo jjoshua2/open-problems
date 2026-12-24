@@ -53,7 +53,7 @@ The reason is written out in [the formula page](../library/formulas/filling-per-
 
 - Training at full size at t' = 0.1, from period 8: -0.6433 in training, level with the interpolated state in #199 (-0.64321). Period 12 at 0.15: -0.6492, above #200 (-0.65000). So the interpolation from 6x16 is as good as full-size training where the stripe is right. 0.05 not tried.
 - Period 8 at strongly negative t': X-hubbard-terms-and-coupling found it stuck near -0.615 on 6x16 at t' = -0.5. Period 4 trains to about -0.6366 there.
-- Period 8 at t' = 0.25: -0.6655(3) on 6x24, above the listed value. Period 12 with the right filling gives -0.6707(2).
+- Period 8 at t' = 0.25: -0.6655(3) on 6x16, above the listed value. Period 12 with the right filling gives -0.6707(2) on 6x24.
 - 6x40 with period 4 and 39, 33, 33, 39 electrons, an open shell: only -0.617.
 - Tables trained at negative t' carried to positive t' stall above the listed value. Starting again from the U = 8 state works.
 - New one-body terms on the period-4 state: a screen on common samples found nothing that takes off more than 4% of the variance.
