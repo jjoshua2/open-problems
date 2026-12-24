@@ -1,7 +1,7 @@
 """Checks of the paired two-body response: (1) the contraction rules against operators written out in the full Fock space of 8 modes, (2) features of prf.cpp against dense matrices, operator by operator, on a 4x4 cell,
 (3) local energy and features after moves against fresh evaluations, (4) the sampler's running values, (5) without pairs the anomalous part vanishes."""
 import itertools, sys, numpy as np, ppf, prf, cbf, hubbf as H, pstart, pairscan
-rng = np.random.default_rng(3)
+rng = np.random.default_rng(3); ANTI = tuple(map(int, sys.argv[3])) if len(sys.argv) > 3 else (0, 0)      # third argument 01: antiperiodic along y
 def fock():
     M, N = 8, 4; dim = 2 ** M; ann = []
     for p in range(M):
@@ -20,10 +20,10 @@ def fock():
     for q in rng.integers(M, size=(200, 4)): i, j, k, l = q; w = max(w, abs(bra @ Cg[i] @ Cg[j] @ Ab[k] @ Ab[l] @ psi / n - (Hh[i, j] * A[k, l] - G[k, i] * G[l, j] + G[l, i] * G[k, j])))
     return w
 print("contraction rules against Fock space:", fock())
-pr, _ = ppf.load(sys.argv[1]); st0 = pr.b; g8 = st0.geo; st, h = pstart.base(sys.argv[1], sys.argv[2], 4, 8, -.2) if len(sys.argv) > 2 else (st0, None)
+pr, _ = ppf.load(sys.argv[1]); st0 = pr.b; g8 = st0.geo; st, h = pstart.base(sys.argv[1], sys.argv[2], 4, 8, -.2, ANTI) if len(sys.argv) > 2 else (st0, None)
 F = None
 if h is None: s = pr
-else: s, inf = pstart.paired(st, h, "d", .3)
+else: s, inf = pstart.paired(st, h, "d", .3, .1 if any(ANTI) else 0.0)
 s.b.t2 = -.2; g = s.geo; L = g.L; R = prf.Resp(s); x = H.random_conf(g.lat, 6, s.N // 2, s.N // 2, 4); r = H.seeds(6, 1); s.run(x, r, burn=30, ns=0, eloc=False); f, fh, e, l, sg = R.feat(x); e1, l1, sg1, *_ = s.evaluate(x); print("cell", g.lx, g.ly, "electrons", s.N, "classes", R.ncl); print("psi0: energy", abs(e - e1).max(), "log", abs(l - l1).max(), "sign", (sg != sg1).sum())
 # (2) dense: rebuild R(x) from amplitudes of the tables in python is long, so use derivatives of log Pf with respect to F instead: <c+_a c+_b> = d log Pf / d F_ab (antisymmetric pair)
 z = x[:1]; dF = []; idx = []
@@ -44,7 +44,7 @@ for i in range(L):
         T[o + ev] += np.real(B4(pauli[0], pauli[0], i, j)); T[o + 7 + ev] += np.real(B4(pauli[3], pauli[3], i, j)); T[o + 14 + ev] += E[i] * E[j] * np.real(B4(pauli[1], pauli[1], i, j)); T[o + 21 + ev] += E[i] * E[j] * np.real(B4(pauli[2], pauli[2], i, j)); T[o + 28 + as_] += E[j] * np.real(B4(pauli[0], pauli[1], i, j)); T[o + 44 + as_] += G[i, i] + G[L + i, L + i]; T[o + 54 + as_] += E[i] * (G[L + i, i] + G[i, L + i])
         if d:
             for u in range(2):
-                v = 1 - u; tt = FLP[a] * 4 + FLP[b] if u else a * 4 + b; iu, iv, ju, jv = u * L + i, v * L + i, u * L + j, v * L + j; T[o + 70 + tt] += G[ju, iu]; T[o + 86 + tt] += w4(iu, iv, iv, ju); T[o + 102 + tt] += w4(iu, jv, jv, ju)
+                v = 1 - u; tt = FLP[a] * 4 + FLP[b] if u else a * 4 + b; ed = s.b.geo.wrap[i, j] if any(ANTI) else 1; iu, iv, ju, jv = u * L + i, v * L + i, u * L + j, v * L + j; T[o + 70 + tt] += ed * G[ju, iu]; T[o + 86 + tt] += ed * w4(iu, iv, iv, ju); T[o + 102 + tt] += ed * w4(iu, jv, jv, ju)
             T[o + 118 + as_] += w4(i, L + i, L + j, j)
 skip = np.zeros(128, bool); skip[38:44] = skip[64:70] = True; m = ~np.tile(skip, R.P // 128); print("features against written-out operators:", abs(T - f[0])[m].max(), "of", abs(T[m]).max(), "| oz, z entries left out")
 T0 = T.copy()
@@ -53,8 +53,9 @@ def moves(c):
     for i in range(L):
         for hop, nb in ((1., s.geo.nn[i]), (s.b.t2, s.b.dg[i])):
             for j in nb:
+                edge = -1 if (ANTI[1] and abs(i % g.ly - j % g.ly) == g.ly - 1) ^ (ANTI[0] and abs(i // g.ly - j // g.ly) == g.lx - 1) else 1
                 for bit in (1, 2):
-                    if c[i] & bit and not c[j] & bit: y = c.copy(); y[i] ^= bit; y[j] ^= bit; yield hop, y
+                    if c[i] & bit and not c[j] & bit: y = c.copy(); y[i] ^= bit; y[j] ^= bit; yield hop * edge, y
 def sgn(c, y): return 1
 w = 0; c0, coef = 1.0, coef / (abs(f @ coef).max() * 3)
 for k in range(2):
@@ -64,3 +65,6 @@ for k in range(2):
     rt = np.array([fsign(x[k], y) for y in Y]) * sg[k] * sy * np.exp(ly - l[k]); hand = U * f[k] - (hs * rt) @ fy; w = max(w, abs(hand - fh[k]).max() / abs(fh[k]).max()); E0 = U - (hs * rt).sum(); en = (c0 * E0 + hand @ coef) / (c0 + f[k] @ coef); o = R.run(coef, c0, x[k:k + 1].copy(), H.seeds(1, 1), burn=0, ns=1, thin=0); print("energy by hand", en, "engine", o[1][0, 0], "log psi", o[2][0, 0] - l[k] - np.log(abs(c0 + f[k] @ coef)))
 print("H f by hand, relative:", w)
 o = R.run(coef, c0, x.copy(), H.seeds(6, 9), burn=20, ns=2, thin=2, every=60); f2, _, _, l2, _ = R.feat(o[0].reshape(-1, L), h=False); print("sampler: acceptance", o[3][0], "drift", o[3][1], "log psi after moves", abs(l2 + np.log(abs(c0 + f2 @ coef)) - o[2].ravel()).max())
+# (5) moving a configuration by one stripe period, or by two sites along the stripes, changes nothing but the sign, also with antiperiodic edges (the edge then lies elsewhere)
+for a, b in ((2, 0), (0, g.lam)) if g.ly > g.lam or any(ANTI) else ((2, 0),):
+    y = np.empty_like(x); y[:, ((g.lat.x + a) % g.lx) * g.ly + (g.lat.y + b) % g.ly] = x; f3, h3, e3, l3, _ = R.feat(y); print("moved by", (a, b), "log psi", abs(l3 - l).max(), "energy", abs(e3 - e).max(), "features", abs(f3 - f).max(), "H f", abs(h3 - fh).max() / abs(fh).max())

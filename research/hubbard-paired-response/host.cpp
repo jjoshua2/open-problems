@@ -58,7 +58,7 @@ Host* host_new(const Pars* p, const double* F, const RPar* r, const double* coef
   auto keep = [&](const double*& a, size_t n) { h->store.emplace_back(a, a + n); a = h->store.back().data(); };
   auto keepi = [&](const int*& a, size_t n) { h->istore.emplace_back(a, a + n); a = h->istore.back().data(); };
   keep(q.Phi, 2 * L * p->N); keep(q.b, p->KB); keep(q.f0, 1024); keep(q.fm, 1024); keep(q.hop, 64); keep(q.kap, 40); keep(q.ja, 1024);
-  keep(q.prof, L); keep(q.w, L * L); keep(q.u, L * L); keep(q.v, L * L); keepi(q.nn, 4 * L); keepi(q.nbB, L * p->KB); keepi(q.dg, 4 * L); if (F) { h->F = F; keep(h->F, 4 * L * L); } h->m.prep(); return h;
+  keep(q.prof, L); keep(q.w, L * L); keep(q.u, L * L); keep(q.v, L * L); keepi(q.nn, 4 * L); keepi(q.nbB, L * p->KB); keepi(q.dg, 4 * L); if (q.sB) { keep(q.sB, L * p->KB); keep(q.sn, 4 * L); keep(q.sd, 4 * L); } if (F) { h->F = F; keep(h->F, 4 * L * L); } h->m.prep(); return h;
 }
 void host_stats(Host* h, int64_t* o) { o[0] = h->full; o[1] = h->step; o[2] = h->near; }
 void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out (n, 2): log|psi|, phase

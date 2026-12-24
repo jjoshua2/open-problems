@@ -7,7 +7,7 @@ class Resp:
         g = st.geo; l = g.lat; L = g.L; s.st, s.L, s.N = st, L, st.N; S = lambda a, b: (a % g.lx) * g.ly + b % g.ly; dl = pbf.disp(g.lx, g.ly, rmax); fold = lambda u, v: (min(u, g.lx - u), min(v, g.ly - v))
         s.nbS = np.stack([S(l.x + u, l.y + v) for u, v in dl], 1).astype(np.int32).copy(); s.shells = sh = sorted({fold(*q) for q in dl}, key=lambda q: (sum(q), -q[0])); back = [dl.index((-u % g.lx, -v % g.ly)) for u, v in dl]; s.shS = np.array([[sh.index(fold(*q)) for q in dl], back], np.int32).copy()
         yy = l.y % g.lam; s.ycl = np.minimum(yy, g.lam - 1 - yy).astype(np.int32).copy(); s.ncl = (g.lam + 1) // 2; s.nsh = len(sh); s.eta = np.ascontiguousarray(np.sign(st.b.prof), np.float64); s.P = s.ncl * s.nsh * NT
-        xy = np.stack([l.x, l.y], 1); k = xy * (2 * np.pi / np.array([g.lx, g.ly])); e = -2 * np.cos(k).sum(1); e -= np.sort(e)[st.N // 2 - 1]; ph = np.exp(1j * (xy @ k.T)); f = lambda v: np.ascontiguousarray(((ph * np.exp(-tau * np.maximum(0, v))) @ ph.conj().T).real / L); s.g, s.b = f(e), f(-e)
+        xy = np.stack([l.x, l.y], 1); k = (xy + .5 * np.array([getattr(g, "ax", 0), getattr(g, "ay", 0)])) * (2 * np.pi / np.array([g.lx, g.ly])); e = -2 * np.cos(k).sum(1); e -= np.sort(e)[st.N // 2 - 1]; ph = np.exp(1j * (xy @ k.T)); f = lambda v: np.ascontiguousarray(((ph * np.exp(-tau * np.maximum(0, v))) @ ph.conj().T).real / L); s.g, s.b = f(e), f(-e)
         s.p = p = RPar(); p.ns, p.nsh, p.ncl = s.nbS.shape[1], s.nsh, s.ncl
         for q in ("nbS", "shS", "ycl", "eta", "g", "b"): setattr(p, q, getattr(s, q).ctypes.data)
     def feat(s, conf, h=True):

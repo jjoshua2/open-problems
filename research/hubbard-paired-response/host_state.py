@@ -7,10 +7,10 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 C, D, VP = ctypes.c_int, ctypes.c_double, ctypes.c_void_p
-KEYS = ("Phi", "b", "f0", "fm", "hop", "kap", "ja", "prof", "w", "u", "v"); RKEYS = ("eta", "g", "b_")
+KEYS = ("Phi", "b", "f0", "fm", "hop", "kap", "ja", "prof", "w", "u", "v"); RKEYS = ("eta", "g", "b_"); SIGNS = ("sB", "sn", "sd")
 
 class Pars(ctypes.Structure):
-    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS] + [("t2", D), ("dg", VP)]      # t2, dg: diagonal hopping, only used for energies
+    _fields_ = [("L", C), ("N", C), ("KB", C), ("U", D), ("nn", VP), ("nbB", VP)] + [(k, VP) for k in KEYS] + [("t2", D), ("dg", VP)] + [(k, VP) for k in SIGNS]      # t2, dg: diagonal hopping, only used for energies; SIGNS: hops across an antiperiodic edge, absent on periodic cells
 class RPar(ctypes.Structure): _fields_ = [(k, C) for k in ("ns", "nsh", "ncl")] + [(k, VP) for k in ("nbS", "shS", "ycl") + RKEYS]
 
 def library():
@@ -36,7 +36,7 @@ def build(params_path):
     def ptr(a, t): a = np.ascontiguousarray(a, t); keep.append(a); return a.ctypes.data
     L = int(d["L"]); p = Pars(); p.L, p.N, p.KB, p.U, p.t2 = L, int(d["N"]), d["nbB"].shape[1], float(d["U"]), float(d["t2"]); d["Phi"] = np.zeros((2 * L, p.N))      # the orbitals are not used, F is
     for k in ("nn", "nbB", "dg"): setattr(p, k, ptr(d[k], np.int32))
-    for k in KEYS: setattr(p, k, ptr(d[k], np.float64))
+    for k in KEYS + tuple(q for q in SIGNS if q in d): setattr(p, k, ptr(d[k], np.float64))
     r = RPar(); r.ns, r.nsh, r.ncl = d["nbS"].shape[1], int(d["nsh"]), int(d["ncl"])
     for k in ("nbS", "shS", "ycl"): setattr(r, k, ptr(d[k], np.int32))
     for k in RKEYS: setattr(r, k, ptr(d[k], np.float64))
