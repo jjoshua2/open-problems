@@ -7,6 +7,7 @@
 import os
 import sys
 import time
+from decimal import ROUND_FLOOR, Decimal
 from fractions import Fraction
 import relax
 import numpy as np
@@ -48,6 +49,11 @@ def unpack(path, P):
     return Z, data["lam"]
 
 
+def down(x, digits=9):
+    """Decimal text that is not above x."""
+    return str((Decimal(float(x))).quantize(Decimal(1).scaleb(-digits), ROUND_FLOOR))
+
+
 def name(kind, L, value):
     v = Fraction(value)
     return f"{kind}{L}_{v.numerator}-{v.denominator}"
@@ -60,7 +66,7 @@ def replay(kind, L, value, log=print, solver=None, **choice):
     Z, lam = unpack(os.path.join(HERE, "certificates", name(kind, L, value) + ".npz"), P)
     _, Z, lam = S.repair(Z, lam)
     bound, parts = proof.prove(P, Z, lam)
-    log(f"{name(kind, L, value)} proved {bound:.9f} "
+    log(f"{name(kind, L, value)} proved {down(bound)} "
         + " ".join(f"{k} {v:.2e}" for k, v in parts.items() if k != "value"), flush=True)
     return bound
 

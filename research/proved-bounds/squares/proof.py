@@ -44,7 +44,7 @@ def rounding(P, Z, lam):
         terms = np.diff(A.tocsc().indptr) + 16 * len(b.k) + b.gather.size // A.shape[0] * 16 + 200
         out += 2 * EPS * terms * (A.T @ r)
     size = abs(P.B).T @ abs(lam)
-    return out + 2 * EPS * (P.B.shape[0] + 20) * size + 8 * EPS * abs(P.c)
+    return out + 2 * EPS * (P.B.shape[0] + 20) * size + 2 * EPS * (len(P.int_bonds) + 10) * abs(P.c)
 
 
 def prove(P, Z, lam):

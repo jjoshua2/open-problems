@@ -50,38 +50,38 @@ J1J2/chain_100_P_0.2,-0.409128623,S.S per site,chains/j0.2
 J1J2/chain_100_P_0.3,-0.393643116,S.S per site,chains/j0.3
 J1J2/chain_100_P_0.4,-0.380898314,S.S per site,chains/j0.4
 J1J2/chain_100_P_0.6,-0.380922678,S.S per site,chains/j0.6
-J1J2/square_100_P_0.1,-659987/1000000,S.S per site,magnets/j1-10_4x4_r5.json
-J1J2/square_100_P_0.2,-124013/200000,S.S per site,magnets/j1-5_4x4_r5.json
-J1J2/square_100_P_0.3,-585683/1000000,S.S per site,magnets/line between J2 = 1/5 and 2/5
-J1J2/square_100_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
-J1J2/square_100_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_100_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_100_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_100_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_100_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_100_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
-J1J2/square_100_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
-J1J2/square_100_P_0.65,-1090489/2000000,S.S per site,magnets/line between J2 = 3/5 and 7/10
-J1J2/square_100_P_0.7,-282089/500000,S.S per site,magnets/j7-10_4x4_r5.json
-J1J2/square_100_P_0.8,-313827/500000,S.S per site,magnets/j4-5_4x4_r5.json
-J1J2/square_100_P_0.9,-279271/400000,S.S per site,magnets/line between J2 = 4/5 and 1
-J1J2/square_100_P_1,-768701/1000000,S.S per site,magnets/j1_4x4_r5.json
-J1J2/square_100_P_1.2,-457241/500000,S.S per site,magnets/j6-5_4x4_r5.json
-J1J2/square_100_P_1.5,-568093/500000,S.S per site,magnets/j3-2_4x4_r5.json
-J1J2/square_144_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_144_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_144_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_144_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_144_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_144_P_0.52,-2634749/5000000,S.S per site,magnets/line between J2 = 1/2 and 11/20
-J1J2/square_144_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
-J1J2/square_144_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
+J1J2/square_100_P_0.1,-0.63586240,S.S per site,squares/square10_1-10.npz
+J1J2/square_100_P_0.2,-0.59802711,S.S per site,squares/square10_1-5.npz
+J1J2/square_100_P_0.3,-0.56352330,S.S per site,squares/square10_3-10.npz
+J1J2/square_100_P_0.4,-0.53223553,S.S per site,squares/square10_2-5.npz
+J1J2/square_100_P_0.44,-0.52147710,S.S per site,squares/square10_11-25.npz
+J1J2/square_100_P_0.45,-0.51900776,S.S per site,squares/square10_9-20.npz
+J1J2/square_100_P_0.46,-0.51662123,S.S per site,squares/square10_23-50.npz
+J1J2/square_100_P_0.48,-0.51216263,S.S per site,squares/square10_12-25.npz
+J1J2/square_100_P_0.5,-0.50820160,S.S per site,squares/square10_1-2.npz
+J1J2/square_100_P_0.55,-0.50043598,S.S per site,squares/square10_11-20.npz
+J1J2/square_100_P_0.6,-0.49871562,S.S per site,squares/square10_3-5.npz
+J1J2/square_100_P_0.65,-0.51018052,S.S per site,squares/square10_13-20.npz
+J1J2/square_100_P_0.7,-0.53230434,S.S per site,squares/square10_7-10.npz
+J1J2/square_100_P_0.8,-0.58744463,S.S per site,squares/square10_4-5.npz
+J1J2/square_100_P_0.9,-0.64824948,S.S per site,squares/square10_9-10.npz
+J1J2/square_100_P_1,-0.71157021,S.S per site,squares/square10_1-1.npz
+J1J2/square_100_P_1.2,-0.84202849,S.S per site,squares/square10_6-5.npz
+J1J2/square_100_P_1.5,-1.04200221,S.S per site,squares/square10_3-2.npz
+J1J2/square_144_P_0.44,-0.52177593,S.S per site,squares/square12_11-25.npz
+J1J2/square_144_P_0.45,-0.51947564,S.S per site,"squares/line, J2 11/25 and 1/2"
+J1J2/square_144_P_0.46,-0.51717535,S.S per site,"squares/line, J2 11/25 and 1/2"
+J1J2/square_144_P_0.48,-0.51257477,S.S per site,"squares/line, J2 11/25 and 1/2"
+J1J2/square_144_P_0.5,-0.50797419,S.S per site,squares/square12_1-2.npz
+J1J2/square_144_P_0.52,-0.50478815,S.S per site,"squares/line, J2 1/2 and 11/20"
+J1J2/square_144_P_0.55,-0.50000907,S.S per site,squares/square12_11-20.npz
+J1J2/square_144_P_0.6,-0.49805990,S.S per site,squares/square12_3-5.npz
 J1J2/square_196_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
 J1J2/square_196_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
 J1J2/square_196_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
 J1J2/square_196_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
 J1J2/square_196_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_196_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
+J1J2/square_196_P_0.5,-0.50885913,S.S per site,squares/square14_1-2.npz
 J1J2/square_196_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
 J1J2/square_196_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
 J1J2/square_256_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
@@ -101,21 +101,21 @@ J1J2/square_324_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
 J1J2/square_324_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
 J1J2/square_324_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
 J1J2/square_400_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_64_P_0.1,-659987/1000000,S.S per site,magnets/j1-10_4x4_r5.json
-J1J2/square_64_P_0.2,-124013/200000,S.S per site,magnets/j1-5_4x4_r5.json
-J1J2/square_64_P_0.3,-585683/1000000,S.S per site,magnets/line between J2 = 1/5 and 2/5
-J1J2/square_64_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
-J1J2/square_64_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_64_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_64_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_64_P_0.52,-2634749/5000000,S.S per site,magnets/line between J2 = 1/2 and 11/20
-J1J2/square_64_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
+J1J2/square_64_P_0.1,-0.63680818,S.S per site,squares/square8_1-10.npz
+J1J2/square_64_P_0.2,-0.59880251,S.S per site,squares/square8_1-5.npz
+J1J2/square_64_P_0.3,-0.56361681,S.S per site,squares/square8_3-10.npz
+J1J2/square_64_P_0.4,-0.53266304,S.S per site,squares/square8_2-5.npz
+J1J2/square_64_P_0.45,-0.51955144,S.S per site,squares/square8_9-20.npz
+J1J2/square_64_P_0.48,-0.51275869,S.S per site,squares/square8_12-25.npz
+J1J2/square_64_P_0.5,-0.50884047,S.S per site,squares/square8_1-2.npz
+J1J2/square_64_P_0.52,-0.50525850,S.S per site,squares/square8_13-25.npz
+J1J2/square_64_P_0.55,-0.50123513,S.S per site,squares/square8_11-20.npz
 J1J2/square_64_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
-J1J2/square_64_P_0.65,-1090489/2000000,S.S per site,magnets/line between J2 = 3/5 and 7/10
-J1J2/square_64_P_0.7,-282089/500000,S.S per site,magnets/j7-10_4x4_r5.json
-J1J2/square_64_P_0.8,-313827/500000,S.S per site,magnets/j4-5_4x4_r5.json
-J1J2/square_64_P_0.9,-279271/400000,S.S per site,magnets/line between J2 = 4/5 and 1
-J1J2/square_64_P_1,-768701/1000000,S.S per site,magnets/j1_4x4_r5.json
+J1J2/square_64_P_0.65,-0.51219746,S.S per site,squares/square8_13-20.npz
+J1J2/square_64_P_0.7,-0.53427563,S.S per site,squares/square8_7-10.npz
+J1J2/square_64_P_0.8,-0.58993710,S.S per site,squares/square8_4-5.npz
+J1J2/square_64_P_0.9,-0.65127141,S.S per site,squares/square8_9-10.npz
+J1J2/square_64_P_1,-0.71509667,S.S per site,squares/square8_1-1.npz
 ShastrySutherland/square_100_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
 ShastrySutherland/square_144_P_J0.7_Jd1,-81627/200000,S.S per site,magnets/ss7_4x4_00_r5.json
 ShastrySutherland/square_144_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json

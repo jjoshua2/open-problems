@@ -10,6 +10,7 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | `holstein/` | one electron on Holstein rings | both sides, gap from 6e-11 to 8e-6 of the hopping |
 | `chains/` | J1-J2 chains with 24 to 38 or more sites | lower side, 0.03% to 0.18% below the best energies |
 | `magnets/` | kagome, shuriken, Shastry-Sutherland, square J1-J2 | lower side for every periodic cell that holds the cluster |
+| `squares/` | square J1-J2 magnets of 64 to 196 sites | lower side for each cell and coupling, 0.6% to 4% below the best energies |
 
 `RESULTS.md` lists every number, `bounds.csv` the lower bounds alone, `holstein/runs.txt` the Holstein commands. Each folder's README gives the proof. `replay.sh` checks everything again.
 
@@ -18,7 +19,7 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 Three standards are used, and each result says which:
 
 - **exact**: integers and fractions only, or intervals with outward rounding (`quantum-dot`, `atoms-sto3g`, `magnets/proof.py`).
-- **double with allowance** (`holstein`; `chains`, see its README): each final check is a short sum of positive terms, evaluated in
+- **double with allowance** (`holstein`; `chains` and `squares`, see their READMEs): each final check is a short sum of positive terms, evaluated in
   double precision, with 1e-12 of the sum of all magnitudes subtracted. That is over 100 times the error
   such a sum can make. The iteration that found the trial function needs no accuracy at all.
 

@@ -31,4 +31,4 @@ Operator ranges (largest squared distance between any two sites): all pairs; thr
 - `certify.py`: search and prove. `replay.py`: prove the stored certificates again.
 - `check_exact.py`: compares everything assumed above with the exact ground state on 16 sites.
 
-Certificates hold the matrices Z before the repair step, rounded to a grid of about 1e-9.
+`floors.csv` lists the floors, rounded down. Certificates hold the matrices Z before the repair step, rounded to a grid of about 1e-9.

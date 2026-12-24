@@ -47,7 +47,7 @@ Holstein rings, one electron, total energy in units of the hopping. The gap is t
 
 ## Lower side proved: magnets
 
-Energy per site, S.S units, couplings as in the instance. Chain floors come from `chains/`; the older 16-site certificates in `magnets/` are weaker. QMBL's Pauli total is 4 N times this. The floors also hold on the infinite lattice. Square, kagome, shuriken and Shastry-Sutherland floors are exact arithmetic; chain floors are double precision with an allowance.
+Energy per site, S.S units, couplings as in the instance. Chain floors come from `chains/` and the square cells of 64 to 196 sites with eight decimals from `squares/`; the older 16-site certificates in `magnets/` are weaker. QMBL's Pauli total is 4 N times this. The floors from `magnets/` and `chains/` also hold on the infinite lattice; those from `squares/` only on the cell they name. Square, kagome, shuriken and Shastry-Sutherland floors are exact arithmetic; chain floors are double precision with an allowance.
 
 | instance | lower | best energy | gap | certificate |
 | --- | ---: | ---: | ---: | --- |
@@ -69,38 +69,38 @@ Energy per site, S.S units, couplings as in the instance. Chain floors come from
 | J1J2/chain_100_P_0.3 | -0.393643116 | -0.393127 | 0.13% | chain j0.3 |
 | J1J2/chain_100_P_0.4 | -0.380898314 | -0.380388 | 0.13% | chain j0.4 |
 | J1J2/chain_100_P_0.6 | -0.380922678 | -0.380804 | 0.031% | chain j0.6 |
-| J1J2/square_100_P_0.1 | -659987/1000000 = -0.659987 | -0.631365 | 4.5% | j1-10_4x4_r5 |
-| J1J2/square_100_P_0.2 | -124013/200000 = -0.620065 | -0.592982 | 4.6% | j1-5_4x4_r5 |
-| J1J2/square_100_P_0.3 | -585683/1000000 = -0.585683 | -0.556912 | 5.2% | line between J2 = 1/5 and 2/5 |
-| J1J2/square_100_P_0.4 | -551301/1000000 = -0.551301 | -0.524361 | 5.1% | j2-5_4x4_r5 |
-| J1J2/square_100_P_0.44 | -542353/1000000 = -0.542353 | -0.512730 | 5.8% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_100_P_0.45 | -135029/250000 = -0.540116 | -0.510010 | 5.9% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_100_P_0.46 | -537879/1000000 = -0.537879 | -0.507440 | 6% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_100_P_0.48 | -106681/200000 = -0.533405 | -0.502310 | 6.2% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_100_P_0.5 | -528931/1000000 = -0.528931 | -0.497694 | 6.3% | j1-2_4x4_r5 |
-| J1J2/square_100_P_0.55 | -261989/500000 = -0.523978 | -0.486930 | 7.6% | j11-20_4x4_r5 |
-| J1J2/square_100_P_0.6 | -526311/1000000 = -0.526311 | -0.478390 | 10% | j3-5_4x4_r5 |
-| J1J2/square_100_P_0.65 | -1090489/2000000 = -0.545245 | -0.494672 | 10% | line between J2 = 3/5 and 7/10 |
-| J1J2/square_100_P_0.7 | -282089/500000 = -0.564178 | -0.519035 | 8.7% | j7-10_4x4_r5 |
-| J1J2/square_100_P_0.8 | -313827/500000 = -0.627654 | -0.574130 | 9.3% | j4-5_4x4_r5 |
-| J1J2/square_100_P_0.9 | -279271/400000 = -0.698178 | -0.634170 | 10% | line between J2 = 4/5 and 1 |
-| J1J2/square_100_P_1 | -768701/1000000 = -0.768701 | -0.696700 | 10% | j1_4x4_r5 |
-| J1J2/square_100_P_1.2 | -457241/500000 = -0.914482 | -0.825650 | 11% | j6-5_4x4_r5 |
-| J1J2/square_100_P_1.5 | -568093/500000 = -1.136186 | -1.023710 | 11% | j3-2_4x4_r5 |
-| J1J2/square_144_P_0.44 | -542353/1000000 = -0.542353 | -0.512250 | 5.9% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_144_P_0.45 | -135029/250000 = -0.540116 | -0.509319 | 6% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_144_P_0.46 | -537879/1000000 = -0.537879 | -0.506970 | 6.1% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_144_P_0.48 | -106681/200000 = -0.533405 | -0.501830 | 6.3% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_144_P_0.5 | -528931/1000000 = -0.528931 | -0.496989 | 6.4% | j1-2_4x4_r5 |
-| J1J2/square_144_P_0.52 | -2634749/5000000 = -0.526950 | -0.491203 | 7.3% | line between J2 = 1/2 and 11/20 |
-| J1J2/square_144_P_0.55 | -261989/500000 = -0.523978 | -0.486068 | 7.8% | j11-20_4x4_r5 |
-| J1J2/square_144_P_0.6 | -526311/1000000 = -0.526311 | -0.477150 | 10% | j3-5_4x4_r5 |
+| J1J2/square_100_P_0.1 | -0.63586240 | -0.631365 | 0.7% | square10_1-10 |
+| J1J2/square_100_P_0.2 | -0.59802711 | -0.592982 | 0.9% | square10_1-5 |
+| J1J2/square_100_P_0.3 | -0.56352330 | -0.556912 | 1.2% | square10_3-10 |
+| J1J2/square_100_P_0.4 | -0.53223553 | -0.524361 | 1.5% | square10_2-5 |
+| J1J2/square_100_P_0.44 | -0.52147710 | -0.512730 | 1.7% | square10_11-25 |
+| J1J2/square_100_P_0.45 | -0.51900776 | -0.510010 | 1.8% | square10_9-20 |
+| J1J2/square_100_P_0.46 | -0.51662123 | -0.507440 | 1.8% | square10_23-50 |
+| J1J2/square_100_P_0.48 | -0.51216263 | -0.502310 | 2.0% | square10_12-25 |
+| J1J2/square_100_P_0.5 | -0.50820160 | -0.497694 | 2.1% | square10_1-2 |
+| J1J2/square_100_P_0.55 | -0.50043598 | -0.486930 | 2.8% | square10_11-20 |
+| J1J2/square_100_P_0.6 | -0.49871562 | -0.478390 | 4.2% | square10_3-5 |
+| J1J2/square_100_P_0.65 | -0.51018052 | -0.494672 | 3.1% | square10_13-20 |
+| J1J2/square_100_P_0.7 | -0.53230434 | -0.519035 | 2.6% | square10_7-10 |
+| J1J2/square_100_P_0.8 | -0.58744463 | -0.574130 | 2.3% | square10_4-5 |
+| J1J2/square_100_P_0.9 | -0.64824948 | -0.634170 | 2.2% | square10_9-10 |
+| J1J2/square_100_P_1 | -0.71157021 | -0.696700 | 2.1% | square10_1-1 |
+| J1J2/square_100_P_1.2 | -0.84202849 | -0.825650 | 2.0% | square10_6-5 |
+| J1J2/square_100_P_1.5 | -1.04200221 | -1.023710 | 1.8% | square10_3-2 |
+| J1J2/square_144_P_0.44 | -0.52177593 | -0.512250 | 1.9% | square12_11-25 |
+| J1J2/square_144_P_0.45 | -0.51947564 | -0.509319 | 2.0% | line, J2 11/25 and 1/2 |
+| J1J2/square_144_P_0.46 | -0.51717535 | -0.506970 | 2.0% | line, J2 11/25 and 1/2 |
+| J1J2/square_144_P_0.48 | -0.51257477 | -0.501830 | 2.1% | line, J2 11/25 and 1/2 |
+| J1J2/square_144_P_0.5 | -0.50797419 | -0.496989 | 2.2% | square12_1-2 |
+| J1J2/square_144_P_0.52 | -0.50478815 | -0.491203 | 2.8% | line, J2 1/2 and 11/20 |
+| J1J2/square_144_P_0.55 | -0.50000907 | -0.486068 | 2.9% | square12_11-20 |
+| J1J2/square_144_P_0.6 | -0.49805990 | -0.477150 | 4.4% | square12_3-5 |
 | J1J2/square_196_P_0.4 | -551301/1000000 = -0.551301 | -0.522870 | 5.4% | j2-5_4x4_r5 |
 | J1J2/square_196_P_0.44 | -542353/1000000 = -0.542353 | -0.512000 | 5.9% | line between J2 = 2/5 and 1/2 |
 | J1J2/square_196_P_0.45 | -135029/250000 = -0.540116 | -0.508990 | 6.1% | line between J2 = 2/5 and 1/2 |
 | J1J2/square_196_P_0.46 | -537879/1000000 = -0.537879 | -0.506750 | 6.1% | line between J2 = 2/5 and 1/2 |
 | J1J2/square_196_P_0.48 | -106681/200000 = -0.533405 | -0.501590 | 6.3% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_196_P_0.5 | -528931/1000000 = -0.528931 | -0.496740 | 6.5% | j1-2_4x4_r5 |
+| J1J2/square_196_P_0.5 | -0.50885913 | -0.496740 | 2.4% | square14_1-2 |
 | J1J2/square_196_P_0.55 | -261989/500000 = -0.523978 | -0.485810 | 7.9% | j11-20_4x4_r5 |
 | J1J2/square_196_P_0.6 | -526311/1000000 = -0.526311 | -0.476780 | 10% | j3-5_4x4_r5 |
 | J1J2/square_256_P_0.44 | -542353/1000000 = -0.542353 | -0.511880 | 6% | line between J2 = 2/5 and 1/2 |
@@ -120,21 +120,21 @@ Energy per site, S.S units, couplings as in the instance. Chain floors come from
 | J1J2/square_324_P_0.55 | -261989/500000 = -0.523978 | -0.485570 | 7.9% | j11-20_4x4_r5 |
 | J1J2/square_324_P_0.6 | -526311/1000000 = -0.526311 | -0.476520 | 10% | j3-5_4x4_r5 |
 | J1J2/square_400_P_0.5 | -528931/1000000 = -0.528931 | -0.496799 | 6.5% | j1-2_4x4_r5 |
-| J1J2/square_64_P_0.1 | -659987/1000000 = -0.659987 | -0.633093 | 4.2% | j1-10_4x4_r5 |
-| J1J2/square_64_P_0.2 | -124013/200000 = -0.620065 | -0.594508 | 4.3% | j1-5_4x4_r5 |
-| J1J2/square_64_P_0.3 | -585683/1000000 = -0.585683 | -0.558295 | 4.9% | line between J2 = 1/5 and 2/5 |
-| J1J2/square_64_P_0.4 | -551301/1000000 = -0.551301 | -0.525653 | 4.9% | j2-5_4x4_r5 |
-| J1J2/square_64_P_0.45 | -135029/250000 = -0.540116 | -0.511331 | 5.6% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_64_P_0.48 | -106681/200000 = -0.533405 | -0.503485 | 5.9% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_64_P_0.5 | -528931/1000000 = -0.528931 | -0.498963 | 6% | j1-2_4x4_r5 |
-| J1J2/square_64_P_0.52 | -2634749/5000000 = -0.526950 | -0.494370 | 6.6% | line between J2 = 1/2 and 11/20 |
-| J1J2/square_64_P_0.55 | -261989/500000 = -0.523978 | -0.488820 | 7.2% | j11-20_4x4_r5 |
+| J1J2/square_64_P_0.1 | -0.63680818 | -0.633093 | 0.6% | square8_1-10 |
+| J1J2/square_64_P_0.2 | -0.59880251 | -0.594508 | 0.7% | square8_1-5 |
+| J1J2/square_64_P_0.3 | -0.56361681 | -0.558295 | 1.0% | square8_3-10 |
+| J1J2/square_64_P_0.4 | -0.53266304 | -0.525653 | 1.3% | square8_2-5 |
+| J1J2/square_64_P_0.45 | -0.51955144 | -0.511331 | 1.6% | square8_9-20 |
+| J1J2/square_64_P_0.48 | -0.51275869 | -0.503485 | 1.8% | square8_12-25 |
+| J1J2/square_64_P_0.5 | -0.50884047 | -0.498963 | 2.0% | square8_1-2 |
+| J1J2/square_64_P_0.52 | -0.50525850 | -0.494370 | 2.2% | square8_13-25 |
+| J1J2/square_64_P_0.55 | -0.50123513 | -0.488820 | 2.5% | square8_11-20 |
 | J1J2/square_64_P_0.6 | -526311/1000000 = -0.526311 | -0.481606 | 9.3% | j3-5_4x4_r5 |
-| J1J2/square_64_P_0.65 | -1090489/2000000 = -0.545245 | -0.498312 | 9.4% | line between J2 = 3/5 and 7/10 |
-| J1J2/square_64_P_0.7 | -282089/500000 = -0.564178 | -0.522091 | 8.1% | j7-10_4x4_r5 |
-| J1J2/square_64_P_0.8 | -313827/500000 = -0.627654 | -0.577310 | 8.7% | j4-5_4x4_r5 |
-| J1J2/square_64_P_0.9 | -279271/400000 = -0.698178 | -0.637518 | 9.5% | line between J2 = 4/5 and 1 |
-| J1J2/square_64_P_1 | -768701/1000000 = -0.768701 | -0.700508 | 9.7% | j1_4x4_r5 |
+| J1J2/square_64_P_0.65 | -0.51219746 | -0.498312 | 2.8% | square8_13-20 |
+| J1J2/square_64_P_0.7 | -0.53427563 | -0.522091 | 2.3% | square8_7-10 |
+| J1J2/square_64_P_0.8 | -0.58993710 | -0.577310 | 2.2% | square8_4-5 |
+| J1J2/square_64_P_0.9 | -0.65127141 | -0.637518 | 2.2% | square8_9-10 |
+| J1J2/square_64_P_1 | -0.71509667 | -0.700508 | 2.1% | square8_1-1 |
 | ShastrySutherland/square_100_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.449342 | 3.9% | ss8_4x4_00_r5 |
 | ShastrySutherland/square_144_P_J0.7_Jd1 | -81627/200000 = -0.408135 | -0.383594 | 6.4% | ss7_4x4_00_r5 |
 | ShastrySutherland/square_144_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.449078 | 3.9% | ss8_4x4_00_r5 |
