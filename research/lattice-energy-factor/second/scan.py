@@ -1,0 +1,8 @@
+"""Tune the second-order factor on a pair state and forecast its energy by reweighting.
+python scan.py host.npz samples t s out.json [chains] [burn]      t, s: the factor the samples are drawn with; samples: per chain"""
+import json, sys, time, numpy as np, hosts, pair, second
+c, x, name = hosts.load(sys.argv[1]); n, t, s, out = int(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), sys.argv[5]; C = int(sys.argv[6]) if len(sys.argv) > 6 else 32; B = int(sys.argv[7]) if len(sys.argv) > 7 else 20; t0 = time.time(); x = np.concatenate([x] * (C // len(x) + 1))[:C]; nr = second.near(c, -1)
+x, o, a, xs = c.run(x, pair.HOST, 1, 80, 200, 2, 0, mode=0); m, se = pair.mean_se(o[..., 0]); q = 1.5 * float(np.median(o[..., 1])); T = second.table2(c, nr, xs[:, -1])[:, -1]; w = float(np.median(T[:, 2])); k = 4 * float(np.median(np.abs(T[:, 2] - w))); print(name, f"pair state {m/c.N:.6f}({se/c.N:.6f}) var/N {o[..., 0].var()/c.N:.4f} {time.time()-t0:.0f} s", flush=True)
+tw = [t, m, q, s, w, .25, .5, k]; x, o, a, xs = second.run2(c, nr, x, tw, 2, B, n, 2, 0); X = xs.reshape(-1, c.N); T = second.table2(c, nr, X); print(f"{len(X)} samples, acceptance {a.mean():.3f}, {time.time()-t0:.0f} s", flush=True)
+one = second.tune(c, T, X, tw, C, start=[.25, m, np.log(q), 0., np.log(k)], free=(0,)); r = second.tune(c, T, X, tw, C, free=(0, 3)); print("first order %.6f(%.6f)" % one[1:3], "| second order %.6f(%.6f), effective share of samples %.3f" % r[1:], np.round(r[0], 4))
+json.dump(dict(zip(("t", "m", "q", "s", "w", "_", "__", "k"), map(float, r[0])), first=one[1], first_se=one[2], forecast=float(r[1]), se=float(r[2])), open(out, "w"), indent=1)

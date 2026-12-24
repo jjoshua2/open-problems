@@ -1,3 +1,5 @@
 libpair.so
 __pycache__/
 entry/*.so
+second/*.so
+second/__pycache__/
