@@ -122,10 +122,10 @@ Hchain/chain_10_O_R3.2_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_10_O_R3.6_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_16_O_R1.51178_sto3g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_20_O_R3.6_sto6g,started,,,,,claims/X-hchain-mps-long.md
-Hchain/chain_22_O_R1.4_sto6g,entered,-0.50363478,0.00012,passed,89,RESULTS.md
-Hchain/chain_22_O_R1.8_sto6g,entered,-0.52557643,0.00012,passed,89,RESULTS.md
-Hchain/chain_22_O_R1_sto6g,entered,-0.3498063,0.00011,passed,89,RESULTS.md
-Hchain/chain_22_O_R2.8_sto6g,entered,-0.46664713,0.00014,passed,89,RESULTS.md
+Hchain/chain_22_O_R1.4_sto6g,entered,-0.514456978693,0.000000010,passed,89,RESULTS.md
+Hchain/chain_22_O_R1.8_sto6g,entered,-0.541207146196,0.000000005,passed,89,RESULTS.md
+Hchain/chain_22_O_R1_sto6g,entered,-0.357508016871,0.000000029,passed,89,RESULTS.md
+Hchain/chain_22_O_R2.8_sto6g,entered,-0.505325074387,0.000000001,passed,89,RESULTS.md
 Hchain/chain_30_O_R1.2_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_30_O_R1.4_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_30_O_R1.6_none,started,,,,,claims/X-hchain-free-space.md
