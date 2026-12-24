@@ -1,4 +1,19 @@
 instance_id,energy,sigma,source
 Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.6245,0.0003,claims/X-hubbard-u12-tprime.md
-HEG2D/square_57_P_57_0_10,-0.0845985,0.0000021,log/2026-12-23-X-refit-57p10-CLAUDE.md
 ShastrySutherland/square_256_P_J0.7_Jd1,-0.38375,0.00019,"claims/X-weak-magnets.md, own sampling"
+HEG2D/square_114_P_57_57_20,-0.0462473,0.0000047,log/2026-12-23-X-refit-114b20-MUSE.md
+HEG2D/square_26_P_13_13_30,-0.0319823,0.0000007,"thread Plan new physics for new records, own sampling, entry ready"
+HEG2D/square_21_P_21_0_30,-0.0320581,0.0000007,"thread Plan new physics for new records, own sampling"
+HEG2D/square_18_P_9_9_0.5,0.49374,0.00011,"thread Improve dense 2D electron gas records, two verifier runs"
+HEG2D/square_18_P_9_9_0.1,40.1324,0.0010,"thread Improve dense 2D electron gas records, own sampling"
+HEG2D/square_18_P_9_9_1,-0.2575,0.0001,"thread Improve dense 2D electron gas records, own sampling"
+HEG2D/square_26_P_13_13_0.1,45.8150,0.0012,"thread Improve dense 2D electron gas records, own sampling"
+HEG2D/square_26_P_13_13_0.5,0.7342,0.0002,"thread Improve dense 2D electron gas records, own sampling"
+HEG2D/square_42_P_21_21_0.1,42.1655,0.0011,"thread Improve dense 2D electron gas records, own sampling"
+HEG2D/square_42_P_21_21_0.5,0.5903,0.0002,"thread Improve dense 2D electron gas records, own sampling"
+HEG3D/sc_14_P_7_7_3,-0.0740406,0.0000146,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_4,-0.0826027,0.0000103,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_6,-0.0744361,0.0000064,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_7,-0.0689032,0.0000054,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_8,-0.0637830,0.0000045,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_9,-0.0592039,0.0000039,log/2026-12-23-X-dress-3d-14-CLAUDE.md

@@ -1,6 +1,6 @@
 """One target table for every open problem we can say something about.
 target = energy per particle (same units as progress.csv: S.S per site for spin models) that the exact ground state should reach or pass, and the rule behind it.
-Rules, most trusted first: near-exact reference in the record book; variational and fixed-node lines crossing; fixed-node value moved to Gamma; curvature in a coupling (rigorous); smooth curve in rs; size law."""
+Rules, most trusted first: near-exact reference in the record book; variational and fixed-node lines crossing; exact dense limit; fixed-node value moved to Gamma, or 2D fixed-node energies and the size formula through them; curvature in a coupling (rigorous); smooth curve in rs; size law."""
 import sys,csv,pickle,re,collections
 from groups import byid,INF
 P={r['instance_id']:r for r in csv.DictReader(open('data/progress.csv'))}
@@ -12,7 +12,7 @@ for i,r in P.items():
     l,o=f(r['listed_energy']),f(r['our_energy']); c=[(e,s) for e,s in((l,'listed'),(o,'ours')) if e is not None]
     if c: best[i]=min(c)
     if i in byid: k4[i]=(0.25 if fam(i) in SPIN else 1)/byid[i][0]['N']
-RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lines cross':1,'moved to Gamma':2,'curvature':3,'curve in rs':4,'size law':5}
+RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lines cross':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'curve in rs':4,'size law':5}
 T=collections.defaultdict(list)     # id -> (rank rule, target, sigma, note)
 def add(i,rule,e,s,note):
     if i in best and e<=best[i][0]+1e-12: T[i].append((RANK[rule],rule,e,s,note))
@@ -28,7 +28,7 @@ def spread(r,rows):
 for i in best:
     if i not in byid: continue
     gas=fam(i).startswith('HEG'); rs=(byid[i][0]['params'] or {}).get('rs')
-    c=[(r['E']*k4[i],spread(r,byid[i])*k4[i],r['method']+(' '+str(r['detail'])[:0])) for r in byid[i] if (r['bt'],r['method']) in REF and not (gas and r['method']=='ph-AFQMC' and rs and rs>2) and not(fam(i)=='Hchain' and r['method']=='ph-AFQMC' and r['bt']=='projected')]
+    c=[(r['E']*k4[i],spread(r,byid[i])*k4[i],r['method']+(' '+str(r['detail'])[:0])) for r in byid[i] if (r['bt'],r['method']) in REF and not (gas and r['method']=='ph-AFQMC' and rs and (rs>2 or fam(i)=='HEG2D')) and not(fam(i)=='Hchain' and r['method']=='ph-AFQMC' and r['bt']=='projected')]
     c=[x for x in c if x[0]<=best[i][0]+1e-12]      # a reference above the best state on record is too high
     if c:
         # the reference with the smallest error, exact-like methods first
@@ -37,6 +37,9 @@ for i in best:
 for r in pickle.load(open('data/room.pkl','rb')):
     small=(r['dim']==3 and r['N']<54 and r['rs']<=5) or (r['dim']==2 and r['rs']<1) or (r['dim']==3 and r['N']<27)
     if r['line'] is not None and r['ncell']>1 and not small and r['room']>0: add(r['id'],'size law',(r['E']-r['room'])*1e-6,0,'electron-gas size formula, best sibling cell')
+import dense_2d,gas2d
+for i,e,s,note in dense_2d.rows(): add(i,'dense limit',e,s,note)
+for i,(e,s,note) in gas2d.targets().items(): add(i,'fixed-node level',e,s,note)
 for r in csv.DictReader(open('data/fcc_gamma_targets.csv')):
     add(r['instance_id'],'moved to Gamma',float(r['gamma_target_uHa_per_e'])*1e-6,float(r['target_sigma'])*1e-6,'listed fixed-node value with the shell shift put back')
 import open_square as Q
