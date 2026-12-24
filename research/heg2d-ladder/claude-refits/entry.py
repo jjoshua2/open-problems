@@ -75,7 +75,7 @@ compute:
 paper: null
 date: "2026-12-23"
 '''
-name=INFO['folder'].split('_',1)[1]; O=f'{KE}/entry/submissions/HEG2D/{inst}/2026-12-23_{name}'; os.makedirs(O,exist_ok=True)
+name=INFO.get('newname') or INFO['folder'].split('_',1)[1]; O=f'{KE}/entry/submissions/HEG2D/{inst}/2026-12-23_{name}'; os.makedirs(O,exist_ok=True)
 log=txt+'\n# Sampler output\n\nEach line: block of 1,280 samples, acceptance (exact weight, mean, surrogate), energy and error in microhartree per electron, spread, time.\n'+''.join(f'\n## Run {k}\n'+open(f'{KE}/f{k}.log').read() for k in (1,2))
 for f,t in (('README.md',txt),('metadata.yaml',meta),('log.txt',log)): open(f'{O}/{f}','w').write(t)
 print(json.dumps(dict(cell=cell,pr=INFO['pr'],new=[E,S],packaged=INFO.get('oldstate',[pE,pS]),old=INFO['old'],target=INFO['target'],gain=INFO['gain'] if 'gain' in INFO else [oldE-E,(oldS**2+S**2)**.5] if ag else [pE-E,(pS**2+S**2)**.5],crowd=[dr[1],int(dr[2]),int(dr[3])],gates=gates,maps_failing=bad,kin=dkin,kin_tail=[float(tm[1]),float(tm[2])],rhat=max(float(r[4]) for r in runs),stuck=[r[9] for r in runs],halves=[(float(r[5])-float(r[6])) for r in runs])))
