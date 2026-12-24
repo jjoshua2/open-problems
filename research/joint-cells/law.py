@@ -47,6 +47,10 @@ def offset(rs):
     return b
 
 
+def known(N, rs, basis="full"):
+    return offset(rs)
+
+
 def flat(P):
     return np.concatenate([np.ravel(np.concatenate([P[k], np.zeros(8 - len(P[k]))]) if k in ("p", "ps") else P[k]) for k in ORDER]).astype(float)
 

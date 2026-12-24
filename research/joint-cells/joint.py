@@ -4,7 +4,7 @@
     python joint.py refit  start.npz out.npz rounds N@rs               one cell, all its own parameters free
     python joint.py test   start.npz out.json 0 N@rs ...               energies of the states a shared file gives for these cells
 
-env: DIM (2 or 3), CHAINS, DRAWS, BASIS (full or one), CORES, BURN, SEED
+env: DIM (2 or 3), CHAINS, DRAWS, BASIS (full; in 3D also wide and rpa, see law3.py), CORES, BURN, SEED
 
 For log psi -> log psi + d.O a cell's energy is E + d.f + d.G.d with f = 2 cov(E_L, O), G = K <grad O grad O^T> (research/fixed-node-26/newton.py).
 Cells are weighted by (rs / 30)^1.5, the size of the energies of the zero-point motion, so a relative loss counts the same at every density."""
@@ -27,6 +27,7 @@ else:
 
 env = lambda k, d: type(d)(os.environ.get(k, d))
 CHAINS, DRAWS, BASIS, CORES, BURN, SEED = env("CHAINS", 128), env("DRAWS", 24), env("BASIS", "full"), env("CORES", 4), env("BURN", 3000), env("SEED", 1)
+ONE = "rpa1" if BASIS == "rpa" else "one"  # how a state is carried from one cell
 MU, EFF = 0.37, 0.8
 F0 = law.START["f0"]
 
@@ -76,7 +77,7 @@ class Problem:
         if shared:
             M = [law.matrix(N, rs, BASIS) for N, rs in cells]
             s.m = M[0].shape[1]
-            s.A, s.b = [], [law.offset(rs) for _, rs in cells]
+            s.A, s.b = [], [law.known(N, rs, BASIS) for N, rs in cells]
             for i, a in enumerate(M):
                 e = np.zeros((law.n, len(cells)))
                 e[F0, i] = 1
@@ -165,7 +166,7 @@ def state(f, cell):
         th = law.flat({k: z[k] for k in law.ORDER})
         if parse(c) == cell:
             return th, None, z["x"] if "x" in z.files else None
-        return law.cell(law.lift(th, *parse(c), "one"), *cell, "one"), 0.0, None
+        return law.cell(law.lift(th, *parse(c), ONE), *cell, ONE), 0.0, None
     z = np.load(f)
     if "theta" in z.files:
         assert tuple(z["cell"]) == cell
@@ -191,7 +192,13 @@ def main(mode, start, out, rounds, *cells):
             z = np.load(f)
             Q = law.lift(law.flat({k: z[k] for k in law.ORDER}), *parse(c), BASIS)
         else:
-            Q = np.load(start)["Q"]
+            z = np.load(start)
+            Q = z["Q"]
+            if str(z["basis"]) != BASIS:  # full -> wide: the new functions start at zero
+                assert (str(z["basis"]), BASIS) == ("full", "wide")
+                old, Q = Q.reshape(-1, 4), np.zeros((len(Q) // 4, 6))
+                Q[:, [0, 1, 2, 4]] = old
+                Q = Q.ravel()
         q = np.r_[Q, np.zeros(len(cells))]
 
         def saver(out, q, x, hist, r):
