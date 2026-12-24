@@ -1,0 +1,18 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement (tmeasure.py): energy per site, error bar, variance per site, R-hat, quarters of the run, samples ==
+state.npz it 0 E/site -0.628646 +- 0.000160 var/L 0.0606 Rhat 1.0013 tau 1.2 quarters -0.62882(31) -0.62896(32) -0.62845(30) -0.62836(29) n 12288 burn 51s total 128s [0.27203315 0.00086047 0.        ]
+
+== op_verify.py logpsi-check, then local energies of the engine against the verifier's Hamiltonian ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+F_P40_m030 verifier (-147.99514166245868+7.127091078218613e-15j) engine -147.99514166245865 difference 2.93016892718413e-14 connected 1011
+F_P40_m030 verifier (-145.83537321257728-1.0638065455020143e-14j) engine -145.83537321257725 difference 3.034735579208853e-14 connected 1025
+F_P40_m030 verifier (-153.5945557073465-6.976665498624274e-15j) engine -153.59455570734656 difference 5.726995834872728e-14 connected 1017
+log psi, largest difference 0.0
