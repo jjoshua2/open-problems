@@ -1,0 +1,15 @@
+commutator bounds [260, 217, 158, 84] ladder cost 12194
+character (1, 1, False)
+sector 7915 scale bits 45 residual bound 1349774 margin 4194304
+character (1, -1, False)
+sector 7509 scale bits 45 residual bound 1293720 margin 4194304
+character (1, -1, True)
+sector 15414 scale bits 44 residual bound 3050619 margin 4194304
+character (-1, 1, False)
+sector 7761 scale bits 45 residual bound 1328305 margin 4194304
+character (-1, -1, False)
+sector 7621 scale bits 45 residual bound 1309789 margin 4194304
+character (-1, -1, True)
+sector 15372 scale bits 45 residual bound 2198775 margin 4194304
+central gains [29630, 30214, 5956, 29854, 30047, 20786]
+LOWER -235597664839/412316860416
