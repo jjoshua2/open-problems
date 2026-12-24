@@ -13,3 +13,5 @@ Engine and tools come from `research/hubbard-paired-response` on branch `claude/
 
 Own sampling, energies per site: held-out gain of the first fit 0.0025(1) at U = 10 and 0.0026(4) at U = 15, then -0.76465(16) and -0.66879(25) sampled directly. The second fit gains 0.0005(1) and 0.0001(1) on held-out chains.
 An amplitude costs about a quarter of that with the local-energy factor.
+
+Official verifier (v1.14.3, seed 1), U = 10, second fit: **-0.765174(79)** from 32,768 samples in 1.15 hours, qualified, warnings for tails and modes. Forecast: -0.7651(2).

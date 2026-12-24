@@ -30,6 +30,19 @@ Official verifier (v1.14.3, `score`, seed 1): **U = 10: -0.764632(72)** from 16,
    So 0.0033 of energy comes from short-range corrections, and the stripe is not an artefact of a state that is still too high. The moments lie in the spin plane, so the z peaks here show only part of the spin order.
 3. **Pairing is not needed to pass the listed state.** On this cell at U = 10 the paired state without stripes had reached -0.7599 after about 50 steps, 0.002 above the stripe's -0.7620, and its training was stopped there. The paired stripe was not trained on this cell.
 
+## The two-body response instead of the factor
+
+Added later on 2026-12-24 (item `X-hubbard-12x12-sixth-holes-response`). The response of N-04 multiplies the same parent states by `c0 + sum_k c_k f_k`, with `f_k` two-electron operators on a site or a bond; steps and files are in `entry/response/`. Energies per site:
+
+| U | parent, 8,192 samples | first fit, 198 coefficients | second fit, 326 coefficients | with the factor, official |
+|---|---|---|---|---|
+| 10 | -0.76243(16) | -0.76465(16) | **-0.765174(79)**, official, 32,768 samples | -0.764632(72) |
+| 15 | -0.66630(21) | -0.66879(25) | not sampled, held-out gain 0.0001(1) | -0.66863(12) |
+
+- The first fit gains 0.0025(1) and 0.0026(4) on held-out chains. That is below the 0.003 the claim had set as its limit, and it ties with the factor.
+- A second fit, on samples of the corrected state and with one coefficient per bond direction, gains another 0.0005(1) at U = 10. That puts the response 0.00054 (5 standard errors) below the factor. At U = 15 it gains nothing measurable.
+- An amplitude costs about a quarter of the factor's in the verifier. The two were not combined: the factor on top would need the local energy of the corrected state, about 50 ms per amplitude by estimate.
+
 ## Limits
 
 - The multiplied state does not vanish where `psi` does, so its local energy has a longer tail. See the outcome of F8 for the one extreme sample.
