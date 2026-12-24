@@ -5,3 +5,4 @@ Lstripe33_0 resume from chain 3
 Lstripe33_0 chain 4 / 12 sec 186.2
 Lstripe33_0 chain 5 / 12 sec 503.2
 Lstripe33_0 chain 6 / 12 sec 820.6
+Lstripe33_0 chain 7 / 12 sec 1139.2
