@@ -1,0 +1,30 @@
+    energy_step0_rs5_n20000_s41.log -79008.8 7.6 spread 4.118
+    energy_step0_rs5_n2000_s31.log -79058.1 36.7 spread 0.596
+    energy_step0_rs5_n2000_s32.log -79033.8 28.0 spread 0.408
+    energy_step0_rs5_n4000_s51.log -79013.1 29.5 spread 4.755
+    energy_step0_rs5_n4000_s52.log -79027.6 22.7 spread 1.523
+rs 5 step 0: 20k: -79008.8(7.6) vs listed +81.2 = +10.3 SE | 4k: -79022.2(18.0) vs listed +67.8 = +3.7 SE | all: -79013.7(6.7) vs listed +76.3 = +10.9 SE
+    energy_step1_rs5_n20000_s41.log -79033.6 11.2 spread 1.139
+    energy_step1_rs5_n4000_s51.log -79035.2 23.2 spread 0.707
+    energy_step1_rs5_n4000_s52.log -79009.9 39.9 spread 1.082
+rs 5 step 1: 20k: -79033.6(11.2) vs listed +56.4 = +5.0 SE | 4k: -79028.8(20.1) vs listed +61.2 = +3.0 SE | all: -79032.5(9.8) vs listed +57.5 = +5.8 SE
+    energy_step2_rs5_n20000_s41.log -79053.5 9.9 spread 35.754
+    energy_step2_rs5_n4000_s51.log -79073.8 24.0 spread 0.758
+    energy_step2_rs5_n4000_s52.log -79009.8 22.9 spread 14.688
+rs 5 step 2: 20k: -79053.5(9.9) vs listed +36.5 = +3.6 SE | 4k: -79040.3(16.6) vs listed +49.7 = +3.0 SE | all: -79050.0(8.5) vs listed +40.0 = +4.6 SE
+    energy_step1_rs10_n20000_s41.log -54344.7 7.1 spread 1.979
+    energy_step1_rs10_n4000_s51.log -54362.0 15.9 spread 22.671
+    energy_step1_rs10_n4000_s52.log -54362.4 13.6 spread 0.601
+rs 10 step 1: 20k: -54344.7(7.1) vs listed +103.3 = +14.4 SE | 4k: -54362.2(10.3) vs listed +85.8 = +8.3 SE | all: -54350.3(5.9) vs listed +97.7 = +16.5 SE
+    energy_step2_rs10_n20000_s41.log -54355.8 4.0 spread 3.541
+    energy_step2_rs10_n4000_s51.log -54382.4 17.4 spread 0.542
+    energy_step2_rs10_n4000_s52.log -54380.8 15.1 spread 2.212
+rs 10 step 2: 20k: -54355.8(4.0) vs listed +92.2 = +22.4 SE | 4k: -54381.5(11.4) vs listed +66.5 = +5.8 SE | all: -54358.6(3.8) vs listed +89.4 = +22.9 SE
+    energy_step1_rs20_n20000_s41.log -31879.7 3.7 spread 2.772
+    energy_step1_rs20_n4000_s51.log -31878.4 10.0 spread 3.900
+    energy_step1_rs20_n4000_s52.log -31896.2 9.8 spread 2.070
+rs 20 step 1: 20k: -31879.7(3.7) vs listed +172.7 = +46.3 SE | 4k: -31887.5(7.0) vs listed +164.9 = +23.5 SE | all: -31881.4(3.3) vs listed +171.0 = +51.7 SE
+    energy_step2_rs20_n20000_s41.log -31913.6 3.8 spread 14.184
+    energy_step2_rs20_n4000_s51.log -31923.8 9.0 spread 0.494
+    energy_step2_rs20_n4000_s52.log -31914.4 9.5 spread 4.599
+rs 20 step 2: 20k: -31913.6(3.8) vs listed +138.8 = +36.2 SE | 4k: -31919.4(6.5) vs listed +133.0 = +20.3 SE | all: -31915.1(3.3) vs listed +137.3 = +41.3 SE

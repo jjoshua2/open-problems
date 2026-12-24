@@ -67,3 +67,27 @@ rs 5 stopped improving after step 0 (the step-1 model share was 0.00, with 37 lo
 Crowded starts (0.3, 0.15 L, 8 chains) are clean for step 1 and step 2 at all three rs (`runs/crowd_step1_*`, `runs/crowd_step2_*`).
 Independent evaluations started 11:29 (20,000 samples, seed 41: rs 5 steps 0-2, rs 10 and 20 steps 1-2) and 11:42 (4,000 samples, seeds 51, 52, same states).
 None had finished at 12:02; the box load average was about 40. They keep running in the background and write to /workspace/x_sc54_mid/runs/.
+
+## Checkpoint 2026-12-24 14:13 EST
+Independent engine evaluations of the saved trained states (`runs/energy_step*_n20000_s41.log`, `runs/energy_step*_n4000_s5*.log`,
+combination `runs/combined_indep.txt`). uHa/e:
+
+| rs | state | 20,000 samples, seed 41 | 2 x 4,000, seeds 51, 52 | all independent runs | listed | 20k vs listed |
+|---|---|---:|---:|---:|---:|---:|
+| 5 | step 0 | -79008.8(7.6) | -79022(18) | -79014(7) | -79090 | 81 above |
+| 5 | step 1 | -79033.6(11.2) | -79029(20) | -79033(10) | -79090 | 56 above |
+| 5 | step 2 | -79053.5(9.9) | -79040(17) | -79050(9) | -79090 | 36.5 above, 3.6 SE |
+| 10 | step 1 | -54344.7(7.1) | -54362(10) | -54350(6) | -54448 | 103 above |
+| 10 | step 2 | -54355.8(4.0) | -54382(11) | -54359(4) | -54448 | 92 above |
+| 20 | step 1 | -31879.7(3.7) | -31888(7) | -31881(3) | -32052.4 | 173 above |
+| 20 | step 2 | -31913.6(3.8) | -31919(7) | -31915(3) | -32052.4 | 139 above |
+
+The earlier 2 x 2,000-sample estimate of rs 5 step 0 (-79043(22)) was low by chance; the 20,000-sample run gives -79009(8).
+Some runs report a large spread of the linear factor (rs 5 step 2 20k: 35.8); their energies agree with the other runs.
+
+Continued training from step 2, started 13:48 (`train/train_from.sh`): rs 10 and rs 20 damp 0.5, 3,000 samples, 3 steps;
+rs 5 damp 1.0, 6,000 samples, 2 steps. Trainer energies so far:
+- rs 10: step 2 state -54384(15); after continuation step 0: -54387(20). Listed -54448.
+- rs 20: step 2 state -31914.5(10.6); after continuation step 0: -31928(11.5). Listed -32052.4.
+- rs 5: step 2 state -79032(25) on 6,000 samples; step scale 0.76, forecast gain 20. Listed -79090.
+Still running at 14:13.
