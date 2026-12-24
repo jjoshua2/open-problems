@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 161 formulas, 112 pieces of code, 67 ideas.
+89 papers and other teams' entries, 162 formulas, 112 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -31,6 +31,7 @@ How to add an entry: [README.md](README.md).
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
 | [Averaged Gauss-Newton steps, and a test for missing terms](formulas/averaged-gauss-newton-steps.md) | ours | checked | HEG2D |  |
+| [bcc crystal state does not size-transfer 64 -> 216 verbatim](formulas/bcc-crystal-size-transfer.md) | ours | checked | HEG3D | X-bcc216-rs80-muse |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
 | [Translation-averaged spatial-block asinh gate](formulas/block-averaged-asinh-gate.md) | ours | derived | HEG2D, HEG3D | O-36, F-117, V-002, V-091 |
 | [Bond-orientational order with shared electrons removed](formulas/bond-order-without-shared-electrons.md) | ours | derived | HEG2D | F-028, F-026, F-018, E-013, E-014, E-020 … |
@@ -650,6 +651,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Structure and dynamics of electron-phonon coupled systems using neural quantum states](papers/mahajan-2025.md) | 2025 | Holstein | variational | yes: same Hamiltonian without zero-point energy, total energies, t=1 | part |
 | [Extreme competition between stripes and superconductivity in the hole-doped Hubbard model](papers/chen-stripes-superconductivity-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Scalable Simulation of Strongly Correlated Fermions with Neural Gaussian Tensor Networks](papers/chi-neural-gaussian-peps-2026.md) | 2026 | Hubbard | variational | yes, except the extrapolated -0.7622(7) | part |
+| [Solving the Hubbard model with Neural Quantum States](papers/gu-2025.md) | 2025 | Hubbard | variational | partly (check lattice size, doping, t' and boundary conditions against QMBL Hubbard instances) | part |
 | [Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions](papers/gu-ace-scale-2026.md) | 2026 | Hubbard | variational | yes, except the rows marked GFMC, which are projected | part |
 | [Neural Network Backflow with Low-Rank Multi-Determinant Updates](papers/huang-low-rank-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Variational Monte Carlo study of stripes as a function of doping in the t-t' Hubbard model](papers/lechiara-marino-tocchio-2024.md) | 2024 | Hubbard | variational | no for our cells: t' is not zero | part |
@@ -659,6 +661,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Backflow Transformations via Neural Networks for Quantum Many-Body Wave-Functions](papers/luo-clark-2019.md) | 2019 | Hubbard | variational | partly. Same cells as leaderboard rows, but the boundary was not confirmed in the text we read | part |
 | [Stripes in the extended t-t' Hubbard model: a variational Monte Carlo analysis](papers/marino-becca-tocchio-2022.md) | 2022 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states](papers/roth-hidden-pfaffian-2025.md) | 2025 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Beyond Variational Bias: Resolving Intertwined Orders in the Hubbard Model](papers/viteritti-2026.md) | 2026 | Hubbard | variational | partly (exact lattice sizes and boundary conditions should be checked per row when benchmarking) | part |
 | [Stripes and spin-density waves in the doped two-dimensional Hubbard model: Ground state phase diagram](papers/xu-2022.md) | 2022 | Hubbard | projected | partly: same cell and Hamiltonian as our 8x48 entry, but constrained-path energies are not upper bounds | part |
 | [Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions](papers/zhou-hierarchical-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Variational benchmarks for quantum many-body problems (VarBench)](papers/wu-2024.md) | 2024 | Hubbard, J1J2, Heisenberg, Impurity, TFIsing, tV | variational, projected, exact | yes for the impurity cells; the leaderboard took over these instances and their conventions | part |
