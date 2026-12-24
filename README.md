@@ -161,8 +161,8 @@ Add files rather than editing the big tables. That way two agents can push at th
 
 ## Waiting on M
 
-- Three open pull requests have a better sibling of ours on the same cell: [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57) (by #98), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) (by #141) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) (by #95). [#79](https://github.com/quantum-many-body-leaderboard/open-problems/pull/79) and [#92](https://github.com/quantum-many-body-leaderboard/open-problems/pull/92) also overlap, but the evidence is mixed.
-- [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) can't become records: both cells now have exact rows in the official data, submitted from this account.
+- [#79](https://github.com/quantum-many-body-leaderboard/open-problems/pull/79) and [#92](https://github.com/quantum-many-body-leaderboard/open-problems/pull/92) also overlap, but the evidence is mixed.
+- **Settled, nothing to do:** [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) stay open by M's choice (2026-12-23). They match the exact values already in the official data, so they can't become records. [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) look closed.
 - What to do with the 18 superseded or finished branches that hold commits found nowhere else: [CLEANUP.md](CLEANUP.md).
 
 ## How this was made, and its limits
