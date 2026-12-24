@@ -1,0 +1,103 @@
+DMRG (block2, SU(2)); D: spin multiplets, dw: largest discarded weight; the operator is compressed loosely until the last D, so earlier energies can lie slightly off
+Hchain/chain_70_O_R2.8_sto6g D=60 E=-35.387607483 E/N=-0.505537250 dw=1.34e-07 28s
+Hchain/chain_70_O_R2.8_sto6g D=120 E=-35.387612205 E/N=-0.505537317 dw=2.34e-09 6s
+Hchain/chain_70_O_R2.8_sto6g D=200 E=-35.387612296 E/N=-0.505537319 dw=9.63e-11 10s
+Hchain/chain_70_O_R2.8_sto6g D=201 E=-35.387618877 E/N=-0.505537413 dw=9.45e-11 60s
+Hchain/chain_70_O_R2.8_sto6g cut K201 to D=48 E=-35.387605291 E/N=-0.505537218 21s
+
+score_local.py, seed 1
+[warm-up fix applied to MCState.sample]
+[generic_local_energy: nonzero elements only, 8192 amplitudes per call]
+[score] Hchain/chain_70_O_R2.8_sto6g: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.1 min
+[fastkernel against the submitted kernel, 128 samples: largest difference 5.97e-13]
+[score] local-energy check (block 0): max |dE| 2.51e-08, pass True
+[score] 8192 samples, 6.4 min, E_total -35.387600, sigma_total 7.95e-05
+[score] 16384 samples, 9.0 min, E_total -35.387564, sigma_total 5.05e-05
+[score] 24576 samples, 11.6 min, E_total -35.387569, sigma_total 4.86e-05
+[score] 32768 samples, 14.5 min, E_total -35.387607, sigma_total 3.55e-05
+[score] 40960 samples, 17.4 min, E_total -35.387618, sigma_total 3.43e-05
+[score] 49152 samples, 19.4 min, E_total -35.387585, sigma_total 3.53e-05
+[score] 57344 samples, 21.9 min, E_total -35.387583, sigma_total 3.56e-05
+[score] 65536 samples, 24.8 min, E_total -35.387587, sigma_total 2.51e-05
+[score] 73728 samples, 27.8 min, E_total -35.387586, sigma_total 2.35e-05
+[score] 81920 samples, 30.7 min, E_total -35.387589, sigma_total 2.33e-05
+[score] 90112 samples, 33.5 min, E_total -35.387586, sigma_total 2.31e-05
+[score] 98304 samples, 36.2 min, E_total -35.387585, sigma_total 2.33e-05
+[score] 106496 samples, 38.7 min, E_total -35.387582, sigma_total 2.36e-05
+[score] 114688 samples, 40.7 min, E_total -35.387579, sigma_total 2.4e-05
+[score] 122880 samples, 42.6 min, E_total -35.387585, sigma_total 2.36e-05
+[score] 131072 samples, 44.4 min, E_total -35.387590, sigma_total 1.69e-05
+[score] E/site -0.50553699 +- 2.4e-07, status warn, qualified True, 131072 samples, 0.74 h
+
+score_local.py, seed 2
+[warm-up fix applied to MCState.sample]
+[generic_local_energy: nonzero elements only, 8192 amplitudes per call]
+[score] Hchain/chain_70_O_R2.8_sto6g: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 0.1 min
+[fastkernel against the submitted kernel, 128 samples: largest difference 5.12e-13]
+[score] local-energy check (block 0): max |dE| 7.54e-08, pass True
+[score] 8192 samples, 4.6 min, E_total -35.387554, sigma_total 6.13e-05
+[score] 16384 samples, 6.0 min, E_total -35.387548, sigma_total 4.76e-05
+[score] 24576 samples, 7.4 min, E_total -35.387567, sigma_total 3.85e-05
+[amplitude ratios against the submitted state: largest relative difference 4.1e-15]
+[score] 32768 samples, 8.6 min, E_total -35.387574, sigma_total 3.14e-05
+[score] 40960 samples, 9.8 min, E_total -35.387563, sigma_total 2.98e-05
+[score] 49152 samples, 11.0 min, E_total -35.387571, sigma_total 2.87e-05
+[score] 57344 samples, 12.4 min, E_total -35.387574, sigma_total 2.96e-05
+[amplitude ratios against the submitted state: largest relative difference 1.3e-14]
+[score] 65536 samples, 13.8 min, E_total -35.387573, sigma_total 2.35e-05
+[score] 73728 samples, 15.1 min, E_total -35.387577, sigma_total 2.34e-05
+[score] 81920 samples, 16.3 min, E_total -35.387589, sigma_total 2.22e-05
+[score] 90112 samples, 17.7 min, E_total -35.387584, sigma_total 2.3e-05
+[amplitude ratios against the submitted state: largest relative difference 5.7e-15]
+[score] 98304 samples, 19.1 min, E_total -35.387574, sigma_total 2.3e-05
+[score] 106496 samples, 20.9 min, E_total -35.387581, sigma_total 2.22e-05
+[score] 114688 samples, 22.6 min, E_total -35.387582, sigma_total 2.25e-05
+[score] 122880 samples, 24.5 min, E_total -35.387590, sigma_total 2.34e-05
+[amplitude ratios against the submitted state: largest relative difference 3.8e-15]
+[score] 131072 samples, 26.2 min, E_total -35.387594, sigma_total 1.85e-05
+[score] E/site -0.50553705 +- 2.6e-07, status warn, qualified True, 131072 samples, 0.44 h
+
+score_local.py without the warm-up fix, seed 3
+[NetKet as it is: no warm-up]
+[generic_local_energy: nonzero elements only, 8192 amplitudes per call]
+[score] Hchain/chain_70_O_R2.8_sto6g: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 3
+[score] burn-in 256/256 sweeps per chain, 0.0 min
+[fastkernel against the submitted kernel, 128 samples: largest difference 7.96e-13]
+[score] local-energy check (block 0): max |dE| 8.75e-07, pass True
+[score] 8192 samples, 1.5 min, E_total -35.387664, sigma_total 0.000309
+[score] 16384 samples, 2.6 min, E_total -35.387639, sigma_total 0.000157
+[score] 24576 samples, 3.8 min, E_total -35.387604, sigma_total 0.00015
+[log psi of the sampler against the submitted state: largest difference 2.0e-13]
+[amplitude ratios against the submitted state: largest relative difference 7.1e-15]
+[score] 32768 samples, 4.8 min, E_total -35.387613, sigma_total 8.06e-05
+[score] 40960 samples, 5.8 min, E_total -35.387607, sigma_total 7.88e-05
+[score] 49152 samples, 6.7 min, E_total -35.387627, sigma_total 7.95e-05
+[score] 57344 samples, 7.7 min, E_total -35.387607, sigma_total 7.91e-05
+[log psi of the sampler against the submitted state: largest difference 2.0e-13]
+[amplitude ratios against the submitted state: largest relative difference 2.9e-15]
+[score] 65536 samples, 8.6 min, E_total -35.387606, sigma_total 4.44e-05
+[score] 73728 samples, 9.6 min, E_total -35.387594, sigma_total 4.44e-05
+[score] 81920 samples, 10.6 min, E_total -35.387590, sigma_total 4.43e-05
+[score] 90112 samples, 11.6 min, E_total -35.387586, sigma_total 4.39e-05
+[log psi of the sampler against the submitted state: largest difference 2.0e-13]
+[amplitude ratios against the submitted state: largest relative difference 9.4e-15]
+[score] 98304 samples, 12.6 min, E_total -35.387585, sigma_total 4.35e-05
+[score] 106496 samples, 13.5 min, E_total -35.387582, sigma_total 4.34e-05
+[score] 114688 samples, 14.4 min, E_total -35.387582, sigma_total 4.29e-05
+[score] 122880 samples, 15.4 min, E_total -35.387585, sigma_total 4.26e-05
+[log psi of the sampler against the submitted state: largest difference 2.0e-13]
+[amplitude ratios against the submitted state: largest relative difference 3.4e-15]
+[score] 131072 samples, 16.4 min, E_total -35.387591, sigma_total 2.49e-05
+[score] E/site -0.50553702 +- 3.6e-07, status warn, qualified True, 131072 samples, 0.27 h
+
+op_verify.py logpsi-check
+{
+ "n": 32,
+ "max_abs_dlog_abs": 1.4210854715202004e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "flax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
