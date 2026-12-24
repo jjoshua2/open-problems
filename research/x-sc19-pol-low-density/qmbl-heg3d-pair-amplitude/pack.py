@@ -1,0 +1,17 @@
+"""parameter text file of the C++ engine -> npz for state.py. usage: pack.py params.txt out.npz qmax [N_up] [lattice]"""
+import sys, numpy as np
+rows=[l.split() for l in open(sys.argv[1]) if l[0]!='#']; L=[r for r in rows if r[0]=='L']; rows=[r for r in rows if r[0]!='L']; qmax=int(sys.argv[3])
+from state import half, lifts
+lat=sys.argv[5] if len(sys.argv)>5 else 'sc'; _,st=half(lat,qmax); ns=st.max()+1; out={}
+for name,key in (('U','u'),('Y','y'),('S','s'),('T','t')):
+    r=[(int(a),int(b),float(x)) for n,a,b,x in rows if n==name]; m=max([b for _,b,_ in r]+[0])+1; A=np.zeros((2,m))
+    for a,b,x in r: A[a,b]=x
+    out[key]=A
+r3=[(n,int(a),int(b),float(x)) for n,a,b,x in rows if n[0]=='3']; m=max([max(a%100,b%100) for _,a,b,_ in r3]+[0])+1; v=np.zeros((2*m,2*m)); w=v.copy()
+for n,a,b,x in r3: (v if n=='3v' else w)[a//100*m+a%100,b//100*m+b%100]=x
+out['v']=(v+v.T)/2; out['a']=(w+w.T)/2
+if L:
+    cls=lifts(lat,int(sys.argv[4]))[3]; m=[cls.index(tuple(map(int,r[1:7]))) for r in L]; out['l']=np.zeros(max(m)+1); out['l'][m]=[float(r[7]) for r in L]
+bad={n for n,*_ in rows}-{'U','Y','S','T','3v','3a'}
+if bad: raise SystemExit('groups not in state.py: %s'%bad)
+np.savez(sys.argv[2],**out); print({k:np.shape(v) for k,v in out.items()})

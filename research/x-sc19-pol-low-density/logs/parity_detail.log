@@ -1,0 +1,6 @@
+rs 20 n 64 median |diff| 1.51e-12 n within 1e-9: 36 n > 1e-3: 28
+  largest diffs [5.711 6.041 6.744 7.009]  sign flips among them [-1, -1, -1, -1]
+rs 50 n 64 median |diff| 1.64e+01 n within 1e-9: 0 n > 1e-3: 64
+  largest diffs [24.288 24.302 25.108 25.163]  sign flips among them [-1, -1, -1, -1]
+rs 100 n 64 median |diff| 3.27e+01 n within 1e-9: 0 n > 1e-3: 64
+  largest diffs [45.422 49.096 49.543 52.483]  sign flips among them [-1, -1, -1, -1]

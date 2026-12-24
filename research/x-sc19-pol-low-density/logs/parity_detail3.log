@@ -1,0 +1,8 @@
+rs 20 uniform box, rs units jax input = x*rs median abs dev 2.97e+00 max 4.72e+00
+rs 20 uniform box, rs units jax input = x median abs dev 3.13e+00 max 1.45e+01
+rs 20 uniform box, bohr units jax input = x*rs median abs dev 2.04e-14 max 1.31e-04
+rs 20 uniform box, bohr units jax input = x median abs dev 4.65e+00 max 2.47e+01
+rs 100 uniform box, rs units jax input = x*rs median abs dev 7.31e+00 max 1.79e+01
+rs 100 uniform box, rs units jax input = x median abs dev 8.73e+00 max 2.50e+01
+rs 100 uniform box, bohr units jax input = x*rs median abs dev 2.14e-14 max 4.85e-02
+rs 100 uniform box, bohr units jax input = x median abs dev 8.48e+00 max 4.56e+01

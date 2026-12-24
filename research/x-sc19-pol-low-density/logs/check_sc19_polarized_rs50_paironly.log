@@ -1,0 +1,2 @@
+ln psi against the engine: median deviation 5.3e-02, largest 6.5e-01; signs equal up to one global: True
+derivative rule against plain automatic differentiation: gradient 5.6e-16 of 5.6e-01, Laplacian 2.2e-16 of 8.7e-01

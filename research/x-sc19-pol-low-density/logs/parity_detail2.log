@@ -1,0 +1,9 @@
+rs 20 jax range -459.011 -416.121 engine range -453.301 -416.121
+  diff - median(diff): median abs 2.05e-12 max 7.01e+00 median diff -0.0000 std diff 2.3348
+  check-style: median abs dev 1.58e-14, max 1.35e-04, median diff -0.0000
+rs 50 jax range -1484.591 -1438.199 engine range -1469.619 -1421.004
+  diff - median(diff): median abs 3.83e+00 max 1.25e+01 median diff -16.4197 std diff 4.7844
+  check-style: median abs dev 2.36e-14, max 1.70e-03, median diff -0.0000
+rs 100 jax range -2698.537 -2649.557 engine range -2668.271 -2607.821
+  diff - median(diff): median abs 7.19e+00 max 1.98e+01 median diff -32.6814 std diff 8.6533
+  check-style: median abs dev 3.28e-14, max 5.34e-13, median diff -0.0000
