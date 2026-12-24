@@ -6,10 +6,10 @@ Two electrons go from k, l inside the Fermi sea to K, L outside, q = K - k. Thre
   exponent  the pair terms of the state also take excitations back, so A is larger than T
 Like spins, singlet state: A(q) - A(q'), q' = L - k.
 The state has s(q) = u + y (x+x') - s (x^2+x'^2) + t x x' for every star of q, x = k.q/|q|, x' = -l.q/|q|. Unlike spins: s is fitted to A over the pairs that no lift
-covers, the lifts carry the rest. Like spins: s(q) - s(q') is fitted to A(q) - A(q'). Weight: energy of the excitation.
+covers, the lifts carry the rest. Like spins: s(q) - s(q') is fitted to A(q) - A(q'); their s and t end at q^2 = 3.5 kF^2, more changes nothing (left.py). Weight: energy of the excitation.
 Three-electron terms (three.py): what second-order triples need beyond products of pair amplitudes; the pair terms make room for their action on two electrons.
 
-usage: derive.py lattice N_up N_dn rs out.txt [q2max] [q2max of S and T] [Dmax of the lifts] [q2max of the three-electron terms]   ranges in units of (2 pi)^2 / volume^(2/3), N_dn = N_up or 0"""
+usage: derive.py lattice N_up N_dn rs out.txt [q2max] [q2max of S and T] [Dmax of the lifts] [q2max of the three-electron terms] [like=q2max of S and T between like spins]   ranges in units of (2 pi)^2 / volume^(2/3), N_dn = N_up or 0"""
 import functools
 import itertools
 import sys
@@ -49,13 +49,13 @@ def ground_state(A, B):
 
 
 class Cell:
-    def __init__(s, lattice, up, down, rs, top_J, top_S, top_lift, rounds=5):
-        s.lattice, s.up, s.down, s.rs = lattice, up, down, rs; s.ranges = top_J, top_S, top_lift; N = s.N = up + down; cells = CELLS[lattice]; edge = (4 * np.pi * N * cells / 3) ** (1 / 3); s.b = 2 * np.pi / edge
+    def __init__(s, lattice, up, down, rs, top_J, top_S, top_lift, top_like=None, rounds=5):
+        s.lattice, s.up, s.down, s.rs = lattice, up, down, rs; s.ranges = top_J, top_S, top_lift, top_like; N = s.N = up + down; cells = CELLS[lattice]; edge = (4 * np.pi * N * cells / 3) ** (1 / 3); s.b = 2 * np.pi / edge
         s.radius = edge * {1: .5, 2: 3 ** .5 / 4, 4: 2 ** .5 / 4}[cells]; c = cells ** (2 / 3) * (1 + 1e-9); s.scale_q = cells ** (2 / 3); s.top_lift = top_lift * c; s.far = 1.7 * top_J * c
         s.waves = np.array(sorted(vectors(lattice, 2.2 * s.far), key=lambda v: (sum(x * x for x in v), v))); s.sea = s.waves[:up]; s.fermi = int((s.sea ** 2).sum(1).max())
         if down not in (0, up) or (s.waves[up] ** 2).sum() <= s.fermi: raise SystemExit('closed shells only, N_dn = N_up or 0')
         near = [v for v in vectors(lattice, s.far) if any(v)]; s.stars = sorted({key(v) for v in near}); index = {k: i for i, k in enumerate(s.stars)}
-        s.nJ = sum(q2 <= top_J * c for q2, _ in s.stars); s.nS = sum(q2 <= top_S * c for q2, _ in s.stars); s.q = s.b * np.sqrt([q2 for q2, _ in s.stars])
+        s.nJ = sum(q2 <= top_J * c for q2, _ in s.stars); s.nS = sum(q2 <= top_S * c for q2, _ in s.stars); s.nL = min(s.nS, sum(q2 <= (top_like * c if top_like else max(6 * c, 3.5 * s.fermi)) for q2, _ in s.stars)); s.q = s.b * np.sqrt([q2 for q2, _ in s.stars])
         s.near = np.array(near); s.star = np.array([index[key(v)] for v in near]); M = 2 * int(np.sqrt(2.2 * s.far)) + 6; s.at = -np.ones((M,) * 3, int); s.at[tuple(s.near.T)] = np.arange(len(near))
         s.v = 3 * rs / N / s.q ** 2; s.solve(); s.scale = np.ones((2, len(s.stars))); s.amp = s.amp_old = s.amp_like = s.T
         for _ in range(rounds): s.now = s.like(), s.unlike(1.) if down else None; s.repel(); s.exponent()
@@ -139,7 +139,7 @@ class Cell:
         for a in range(s.up):
             for c in range(a):
                 k, l = s.sea[a], s.sea[c]; m = max(max((tuple(k[list(p)] * e), tuple(l[list(p)] * e)), (tuple(l[list(p)] * e), tuple(k[list(p)] * e))) for p, e in turns); pairs[m] = pairs.get(m, 0) + 1
-        ct = .25 * contact(s.q, s.radius) * 3 / 4 / np.pi * s.rs; nu = len(s.stars); m = nu + s.nJ + 2 * s.nS; H = np.zeros((m, m)); B = np.zeros(m); first = (0, nu, nu + s.nJ, nu + s.nJ + s.nS); E = s.waves[s.up:]; total = 0.
+        ct = .25 * contact(s.q, s.radius) * 3 / 4 / np.pi * s.rs; nu = len(s.stars); m = nu + s.nJ + 2 * s.nL; H = np.zeros((m, m)); B = np.zeros(m); first = (0, nu, nu + s.nJ, nu + s.nJ + s.nL); E = s.waves[s.up:]; total = 0.
         for (k, l), many in pairs.items():
             a, c = place[k], place[l]; k, l = np.array(k), np.array(l); L = k + l - E; q, p = E - k, L - k; ok = ((L ** 2).sum(1) > s.fermi) & ((q * q).sum(1) <= s.far) & ((p * p).sum(1) <= s.far); q, p = q[ok], p[ok]; n = len(q)
             if not n: continue
@@ -149,11 +149,11 @@ class Cell:
                 for i in np.unique(star):
                     z = rows[star == i]; target[z] += sign * s.amp_like[i][i1[z], i2[z]]
                     if i >= s.nJ and not only_u: target[z] -= sign * ct[i]; continue
-                    for f, b in enumerate(s.basis(i, d1[z], d2[z])[:4 if i < s.nJ else 1]): I.append(z); J.append(np.full(len(z), first[f] + i)); X.append(sign * b)
+                    for f, b in enumerate(s.basis(i, d1[z], d2[z])[:4 if i < s.nL else 2 if i < s.nJ else 1]): I.append(z); J.append(np.full(len(z), first[f] + i)); X.append(sign * b)
             M = sp.csr_matrix((np.concatenate(X), (np.concatenate(I), np.concatenate(J))), shape=(n, m)); W = 1. * many * D; H += (M.T @ sp.diags(W) @ M).toarray(); B += M.T @ (W * target); total += (W * target ** 2).sum()
         size = np.sqrt(np.diag(H)); size[size == 0] = 1.; f = np.linalg.solve(H / size / size[:, None] + 1e-8 * np.eye(m), B / size) / size; s.like_left = total - f @ B
         if only_u: return f[:nu]
-        out = np.zeros((s.nJ, 4)); out[:, 0] = f[:s.nJ]; out[:, 1] = f[nu:nu + s.nJ]; out[:s.nS, 2] = f[first[2]:first[3]]; out[:s.nS, 3] = f[first[3]:]; return out
+        out = np.zeros((s.nJ, 4)); out[:, 0] = f[:s.nJ]; out[:, 1] = f[nu:nu + s.nJ]; out[:s.nL, 2] = f[first[2]:first[3]]; out[:s.nL, 3] = f[first[3]:]; return out
 
     def three(s, top, count=100000):
         """three-electron terms (three.py) for waves up to top, whose share is taken out of the pair amplitudes"""
@@ -165,7 +165,7 @@ class Cell:
             o.write('# %s %d %d rs %g from theory, nothing trained\n' % (s.lattice, s.up, s.down, s.rs))
             for i in range(s.nJ):
                 for kind, f in enumerate(two):
-                    for name, x in zip('UYST'[:4 if i < s.nS else 2], f[i] - np.array([(.25 + .25 * kind) * ct[i], 0, 0, 0])): o.write('%s %d %d %.10g\n' % (name, kind, i, x))
+                    for name, x in zip('UYST'[:4 if i < (s.nS if kind else s.nL) else 2], f[i] - np.array([(.25 + .25 * kind) * ct[i], 0, 0, 0])): o.write('%s %d %d %.10g\n' % (name, kind, i, x))
             for c, v in sorted(lifts.items(), key=lambda a: (a[0][2] + a[0][3] - a[0][0] - a[0][1], a[0])): o.write('L %d %d %d %d %d %d %.8g\n' % (*c, np.mean(v)))
             if extra:
                 legs, x, _ = extra; name = [a // legs.n * 100 + a % legs.n for a in range(len(legs.table))]
@@ -174,6 +174,8 @@ class Cell:
 
 
 if __name__ == '__main__':
-    lattice, up, down, rs, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5]; o = [float(a) for a in sys.argv[6:]]; f = (up / 7) ** (2 / 3)
-    c = Cell(lattice, up, down, rs, o[0] if o else round(24 * f), o[1] if len(o) > 1 else round(5 * f), (o[2] if len(o) > 2 else 4) if down else 0); top = o[3] if len(o) > 3 else round(3 * f); extra = c.three(top) if top else None; _, lifts = c.write(out, extra)
+    lattice, up, down, rs, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5]; word = dict(a.split('=') for a in sys.argv[6:] if '=' in a); o = [float(a) for a in sys.argv[6:] if '=' not in a]; f = (up / 7) ** (2 / 3)
+    c = Cell(lattice, up, down, rs, o[0] if o else round(24 * f), o[1] if len(o) > 1 else round(5 * f), (o[2] if len(o) > 2 else 4) if down else 0, float(word.get('like', 0)))
+    if 'ratio' in word: import carry; carry.apply(c, np.loadtxt(word['ratio']))                                                             # trained / theory of a small cell, see carry.py
+    top = o[3] if len(o) > 3 else round(3 * f); extra = c.three(top) if top else None; _, lifts = c.write(out, extra)
     print('stars', c.nJ, c.nS, '| W/T', np.round([a.mean() / b.mean() for a, b in zip(c.amp[:4], c.T)], 3), '| repulsion', np.round(c.scale[:, :6], 3).tolist(), '| lift classes', len(lifts), 'spread %.1e' % max([np.std(v) for v in lifts.values()] or [0]), '| three-electron terms hold %.2f of what is missing' % extra[2] if extra else '')

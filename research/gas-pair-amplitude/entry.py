@@ -13,6 +13,9 @@ w = 1 / s**2; E = (w * e).sum() / w.sum(); S = w.sum()**-.5; W = np.load(top / r
 score = [json.load(open(f)) for f in scores]; ec = info["exact"][0] - info["hf"]; miss = lambda x: 100 * (x - info["exact"][0]) / -ec; blur = 100 * (S**2 + info["exact"][1]**2)**.5 / -ec
 gates = lambda s: "; ".join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s["gates"] if g["status"] != "pass") or "none"
 table = "\n".join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site']:.6f} ± {s['sigma_per_site']:.6f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {gates(s)} |" for s in score)
+theory = info["training"] == "none"                                             # a state written from theory alone
+made = ("**Nothing was trained.** Every number comes from random-phase theory for this cell and density: `python3 theory/derive.py {info.get('command')}` writes the state in seconds to minutes on one CPU core. No number was fitted, to this cell or to any other." if theory else
+        f"**Training.** {info['training']} Newton steps on the energy, with a curvature that stays finite at the zeros of the state, on 4 CPU cores. The share of a model curvature and the length of each step are chosen on independent walkers.")
 out = f"{root}/submissions/HEG3D/{cell}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
 short = "" if min(s["n_samples"] for s in score) >= 65536 else "\nRuns with fewer than 65,536 samples are shorter than the official ones.\n"; polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
 open(out + "/README.md", "w").write(f"""# Pair amplitude to second order on HEG3D/{cell}
@@ -33,7 +36,7 @@ Energy {E:.7f} ± {S:.7f}, from our own sampling. The best listed value is {info
 
 Like and unlike spins have their own numbers. The state stays finite where a determinant vanishes, so its zeros are not those of the determinants.
 
-**Training.** {info['training']} Newton steps on the energy, with a curvature that stays finite at the zeros of the state, on 4 CPU cores. The share of a model curvature and the length of each step are chosen on independent walkers.
+{made}
 
 **Code.** At the commit in `metadata.yaml`: `qmbl-heg3d-pair-amplitude/state.py` is the log psi for the verifier (JAX, double precision), `research/gas-pair-amplitude/` holds the theory, the C++ engine used for training and sampling and a README with all results. The JAX state hands the verifier its gradient and Laplacian in closed form through a derivative rule. That is several times faster than plain automatic differentiation and agrees with it to rounding (`check.py`). Code and checkpoint are Apache-2.0.
 
@@ -56,7 +59,7 @@ Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's o
 
 ## AI involvement
 
-Claude Opus 5.6 in Claude Code found the terms, wrote the code, trained the state and measured it. The account owner set the goal and the general direction.
+Claude Opus 5.6 in Claude Code found the terms, wrote the code, {'derived' if theory else 'trained'} the state and measured it. The account owner set the goal and the general direction.
 """)
 lines = ["Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.", "", "== own measurement (engine/energy): hartree per electron, variance per electron =="] + [l.rstrip() for l in open(own)] + ["", "== op_verify.py logpsi-check (verifier v1.14.3) ==", open(check).read().strip()]
 for f, s in zip(scores, score):
@@ -88,7 +91,7 @@ compute:
   hardware: "4-core Intel Xeon virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: {hours}
-  notes: "Rough estimate of training and our own measurement. Verifier runs, tests and discarded runs are not counted."
+  notes: "Rough estimate of {'deriving the state' if theory else 'training'} and our own measurement. Verifier runs, tests and discarded runs are not counted."
 paper: null
 date: "{date}"
 """)
