@@ -2,12 +2,64 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**Eight distinct verified finite QMBL instances currently have a ready lower bound.** All proofs are computational exact-arithmetic certificates with derivations, not Lean formalizations; proof checkers ran independently of candidate optimization. For each instance, the largest valid lower bound is the preferred submission. The commits below are deliberately pinned rather than linking mutable branch heads.
+**60 distinct finite QMBL instances now have useful independently checked rigorous lower bounds:** 54 potential lower-bound submissions (48 Hubbard/t-J plus six pyrochlore), and six calibration cases with deterministic exact references. These are not 60 new records. All proofs are computational exact-arithmetic certificates with derivations, not Lean formalizations; proof checkers ran independently of candidate optimization. For each instance, the largest valid lower bound is the preferred submission. The commits below are deliberately pinned rather than linking mutable branch heads.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
-| tJ/square_64_P_h8_J0.4 | **−121597/160000 = −0.75998125** t | −48.6388 | TJ3 | ready, highest |
-| Hubbard/square_64_P_28_8 | **−32267/31250 = −1.032544** t | −66.082816 | HUB24W | ready, highest |
+| Hubbard/square_16_P_5_8 | -36327/25000 = -1.45308 t | -72654/3125 | HUB24W | ED calibration |
+| Hubbard/square_16_P_7_8 | -32267/31250 = -1.032544 t | -258136/15625 | HUB24W | ED calibration |
+| Hubbard/square_16_P_8_8 | -476/625 = -0.7616 t | -7616/625 | HUB24H | ED calibration |
+| Hubbard/square_36_P_18_8 | -476/625 = -0.7616 t | -17136/625 | HUB24H | ready |
+| Hubbard/square_64_P_25_8 | -238049/200000 = -1.190245 t | -238049/3125 | HUB24W | ready |
+| Hubbard/square_64_P_28_8 | -32267/31250 = -1.032544 t | -1032544/15625 | HUB24W | ready |
+| Hubbard/square_64_P_32_8 | -476/625 = -0.7616 t | -30464/625 | HUB24H | ready |
+| Hubbard/square_100_P_50_8 | -476/625 = -0.7616 t | -1904/25 | HUB24H | ready |
+| Hubbard/square_144_P_63_8 | -32267/31250 = -1.032544 t | -2323224/15625 | HUB24W | ready |
+| Hubbard/square_144_P_72_8 | -476/625 = -0.7616 t | -68544/625 | HUB24H | ready |
+| Hubbard/square_196_P_98_8 | -476/625 = -0.7616 t | -93296/625 | HUB24H | ready |
+| Hubbard/square_256_P_106_8 | -2222789/2000000 = -1.1113945 t | -4445578/15625 | HUB24W | ready |
+| Hubbard/square_256_P_108_8 | -1085111/1000000 = -1.085111 t | -4340444/15625 | HUB24W | ready |
+| Hubbard/square_256_P_109_8 | -4287877/4000000 = -1.07196925 t | -4287877/15625 | HUB24W | ready |
+| Hubbard/square_256_P_110_8 | -423531/400000 = -1.0588275 t | -847062/3125 | HUB24W | ready |
+| Hubbard/square_256_P_111_8 | -4182743/4000000 = -1.04568575 t | -4182743/15625 | HUB24W | ready |
+| Hubbard/square_256_P_112_8 | -32267/31250 = -1.032544 t | -4130176/15625 | HUB24W | ready |
+| Hubbard/square_256_P_113_8 | -4077609/4000000 = -1.01940225 t | -4077609/15625 | HUB24W | ready |
+| Hubbard/square_256_P_114_8 | -2012521/2000000 = -1.0062605 t | -4025042/15625 | HUB24W | ready |
+| Hubbard/square_256_P_115_8 | -158899/160000 = -0.99311875 t | -158899/625 | HUB24W | ready |
+| Hubbard/square_256_P_116_8 | -979977/1000000 = -0.979977 t | -3919908/15625 | HUB24W | ready |
+| Hubbard/square_256_P_117_8 | -3867341/4000000 = -0.96683525 t | -3867341/15625 | HUB24W | ready |
+| Hubbard/square_256_P_118_8 | -1907387/2000000 = -0.9536935 t | -3814774/15625 | HUB24W | ready |
+| Hubbard/square_256_P_120_8 | -92741/100000 = -0.92741 t | -741928/3125 | HUB24W | ready |
+| Hubbard/square_256_P_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
+| Hubbard/square_1024_P_448_8 | -32267/31250 = -1.032544 t | -16520704/15625 | HUB24W | ready |
+| tJ/square_18_P_h2_J0.4 | -198851/270000 = -0.7364851851851851 t | -198851/15000 | TJ3 | ED calibration |
+| tJ/square_26_P_h2_J0.4 | -264673/390000 = -0.678648717948718 t | -264673/15000 | TJ3 | ED calibration |
+| tJ/square_26_P_h4_J0.4 | -210283/260000 = -0.8087807692307692 t | -210283/10000 | TJ3 | ED calibration |
+| tJ/square_64_P_h8_J0.4 | -121597/160000 = -0.75998125 t | -121597/2500 | TJ3 | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -32267/31250 = -1.032544 t | -3613904/15625 | HUB24W | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -32267/31250 = -1.032544 t | -8260352/15625 | HUB24W | ready |
+| Hubbard/rectangular-4x12_48_P_21_8 | -32267/31250 = -1.032544 t | -774408/15625 | HUB24W | ready |
+| Hubbard/rectangular-4x16_64_P_28_8 | -32267/31250 = -1.032544 t | -1032544/15625 | HUB24W | ready |
+| Hubbard/rectangular-4x8_32_P_14_8 | -32267/31250 = -1.032544 t | -516272/15625 | HUB24W | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -32267/31250 = -1.032544 t | -1548816/15625 | HUB24W | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -33079/30000 = -1.1026333333333334 t | -198474/625 | HUB24W | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -32267/31250 = -1.032544 t | -4646448/15625 | HUB24W | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -721841/750000 = -0.9624546666666667 t | -4331046/15625 | HUB24W | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -32267/31250 = -1.032544 t | -6195264/15625 | HUB24W | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -32267/31250 = -1.032544 t | -2065088/15625 | HUB24W | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -32267/31250 = -1.032544 t | -3097632/15625 | HUB24W | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -32267/31250 = -1.032544 t | -4130176/15625 | HUB24W | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -721841/750000 = -0.9624546666666667 t | -5774728/15625 | HUB24W | ready |
+| Hubbard/square_16_PA_8_8 | -476/625 = -0.7616 t | -7616/625 | HUB24H | ready |
+| Hubbard/square_36_PA_18_8 | -476/625 = -0.7616 t | -17136/625 | HUB24H | ready |
+| Hubbard/square_64_PA_32_8 | -476/625 = -0.7616 t | -30464/625 | HUB24H | ready |
+| Hubbard/square_100_PA_50_8 | -476/625 = -0.7616 t | -1904/25 | HUB24H | ready |
+| Hubbard/square_144_PA_72_8 | -476/625 = -0.7616 t | -68544/625 | HUB24H | ready |
+| Hubbard/square_196_PA_98_8 | -476/625 = -0.7616 t | -93296/625 | HUB24H | ready |
+| Hubbard/square_256_PA_128_8 | -476/625 = -0.7616 t | -121856/625 | HUB24H | ready |
+| Hubbard/square_256_PA_107_8 | -4393011/4000000 = -1.09825275 t | -4393011/15625 | HUB24W | ready |
 | Heisenberg/pyrochlore-2x2x3_48_P | −29971/50000 = −0.59942 S·S | −115.08864 (Pauli) | PY16 | ready |
 | Heisenberg/pyrochlore-2x2x4_64_P | −29971/50000 = −0.59942 S·S | −153.45152 (Pauli) | PY16 | ready |
 | Heisenberg/pyrochlore-2x2x6_96_P | −29971/50000 = −0.59942 S·S | −230.17728 (Pauli) | PY16 | ready |
@@ -15,7 +67,17 @@ Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the
 | Heisenberg/pyrochlore-2x4x6_192_P | −29971/50000 = −0.59942 S·S | −460.35456 (Pauli) | PY16 | ready |
 | Heisenberg/pyrochlore-4x4x4_256_P | −29971/50000 = −0.59942 S·S | −613.80608 (Pauli) | PY16 | ready |
 
-The Heisenberg certificate uses physical spin operators S=σ/2 with J=1. For the QMBL Pauli convention multiply by four, then by site count for the stored total. Only the six verified primitive FCC-cell identifiers above are covered; the larger conventional cells with similar-looking identifiers are not assumed equivalent.
+For the Hubbard/t-J table, t-J chemical-density means holes and Hubbard means total electron density. The Heisenberg certificate uses physical spin operators S=σ/2 with J=1. For the QMBL Pauli convention multiply by four, then by site count for the stored total. Only the six verified primitive FCC-cell identifiers above are covered; the larger conventional cells with similar-looking identifiers are not assumed equivalent.
+
+## Full density and geometry transfer proof
+
+[Exact table, metadata snapshot, verifier and all seven local witnesses](https://github.com/jjoshua2/open-problems/tree/52c28820daf1a7c1f53013afe9032b7f837339e2/research/certified-density-transfer), commit `52c28820daf1a7c1f53013afe9032b7f837339e2`. [Download machine-readable bounds.csv](https://github.com/jjoshua2/open-problems/blob/52c28820daf1a7c1f53013afe9032b7f837339e2/research/certified-density-transfer/bounds.csv). It includes all 56 inspected Hubbard/t-J rows with exact official source blob SHAs, each affine bound, exact total/site, strongest proof key, listed comparison type and exclusion reason. Run `python transfer.py` to regenerate the exact table offline, and `OPENBLAS_NUM_THREADS=1 python weighted_2x4_half.py` to reproduce the new half-filling local certificate. Earlier witness copies under proofs/ rerun independently. All weighted cover and AP seam gauge checks passed, and the table was independently reproduced byte-for-byte.
+
+The table excludes one weak low-density case (cluster line inferior to the rigorously enclosed free-fermion kinetic bound) and one unconfirmed 50-site geometry. Those are documented in the CSV, not ready for submissions. For Hubbard, affine inequalities depend on electron density; for t-J on hole density. The cluster Hamiltonian sums all local translated orientations exactly, including tilted t-J geometries and antiperiodic signs in PA cells. Every local particle count is certified, so no assumption of uniform local density enters the proof. At each checked finite site count and density we take the largest valid affine bound; each result uses the same pinned underlying positivity certificate. No assumption about any thermodynamic phase follows.
+
+### HUB24H — half-filling optimized weighted 2×4 (new)
+ 
+Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the earlier weighted line −0.822276 at half filling. Signed reflection block PSD checks and exact orientation covering independently passed. See `weighted_2x4_half.py` and its output in the linked package. Because chemical potentials equal half the local U, the proof is particle-hole symmetric; the exact density transfer file evaluates the appropriate affine inequality. No new variational result.
 
 ## Proof and code registry
 
