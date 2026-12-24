@@ -120,6 +120,20 @@ The thread on weak magnet records took the factor to second order in imaginary t
 | shuriken 216 | -0.43962(9) | -0.43960(7) | -0.4376(1) |
 | shuriken 384 | -0.43939(13) | | -0.4371(1) |
 
+Official verifier (v1.14.3), second-order factor. Runs are qualified, with warnings, unless a line says otherwise.
+
+| Cell | First sampler | Second sampler | Combined | Listed |
+|---|---:|---:|---:|---:|
+| pyrochlore 96 | -0.497191(35) | -0.497172(47) | -0.497184(28) | -0.4917(4) |
+| pyrochlore 108 | -0.490967(45) | -0.491000(41) | -0.490985(30) | -0.4871(1) |
+| pyrochlore 192 | -0.496672(33) | -0.496640(34) | -0.496657(24) | -0.4915(2) |
+| pyrochlore 256 | running | -0.490393(21) | | -0.485584(3) |
+| shuriken 96 | -0.440004(21) | -0.439952(25) | -0.439982(16) | -0.43826(1) |
+| shuriken 216 | -0.439490(19) | -0.439492(17) | -0.439491(13) | -0.4376(1) |
+| shuriken 384 | too slow here | -0.438992(33), failed | | -0.4371(1) |
+
+Shuriken 384 failed the thermalisation gate: the verifier skips most of its burn-in, and this cell settles too slowly for that. The tail warnings are stronger than at first order (tail index 1.5 to 2.1 against 2.3 to 2.6), so the error bars are less certain.
+
 On pyrochlore 96 one chain from a random start read far too high for part of the run, which gives the large error.
 
 ## The verifier's burn-in
