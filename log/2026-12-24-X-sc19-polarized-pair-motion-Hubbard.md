@@ -50,3 +50,9 @@ Energies in Ha/e, own engine VMC, 200,000 samples. Listed: rs 2 0.096303(1), rs 
 - rs 10 trained, seed 21: -0.0528591(11), 3.3 uHa/e above listed (3.0 SE), spread 2.3. Two more damped steps (damp 0.5) from it: training samples -0.0528589(24), then -0.0528625(22) (at listed). The state after both extra steps (`states/trained/rs10_trained_more.txt`) has clean crowded starts at 0.3 and 0.15 L; its independent energy is running.
 - Packaged with JAX reference configs: theory rs 1 and rs 2, trained rs 2, rs 5, rs 10 (`states/packaged/`).
 - Verifier v1.14.3 score of theory rs 1, seed 1: still running, 28672/65536 samples at 10:36; no score yet. Its RSS peaked near 1.4 GB once, later 0.95-1.2 GB. logpsi-check for rs 2, 5, 10 not run yet because op_verify must run alone.
+
+## Checkpoint 2026-12-24 11:30 EST (commit b5e7b20c, claim stays open)
+- **Verifier v1.14.3, theory rs 1, seed 1, 65,536 samples** (`verify/score_theory_rs1_seed1.json`): 1.04614336(188) Ha/e, status pass, qualified. Listed 1.0462415(25): 98.1 uHa/e below, z 5.18 (the verifier's margin). R-hat energy 1.0016, log|psi| 1.0047, ESS bulk 41,263. Gates all pass: madelung 1e-16, kinetic_paths 5.8e-7, kinetic_estimators (difference -0.102 +- 0.723), continuity 8e-12, gradient 1.98, compression B 3.55, repeat 0, antisymmetry 7e-15, twist 1e-14. No warnings. Own verifier run.
+- rs 5 trained, seed 77: -0.0672693(16), spread 0.90. Pooled with seed 21 (-0.0672661(22)): -0.0672682(13), 17.1 uHa/e below listed -0.06725105(25) (13 SE).
+- rs 10 after two more damped steps (`rs10_trained_more.txt`), seed 21: -0.0528614(11), 1.0 uHa/e above listed -0.0528624(2) (0.9 SE). Does not beat listed.
+- The verifier slot went to the sc_54 queue right after the rs 1 score ended. logpsi-check of trained rs 2 and rs 5, and the rs 2 score, are still owed.
