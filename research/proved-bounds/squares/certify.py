@@ -81,6 +81,7 @@ if __name__ == "__main__":
         if again:
             pack(path, *S.polish(*unpack(path, P), POLISH))
             replay(kind, L, value, solver=S)
+            del P, S
             continue
         plan = COLD if w is None else WARM
         for i, (rho, steps) in enumerate(plan):
@@ -95,4 +96,5 @@ if __name__ == "__main__":
         replay(kind, L, value, solver=S)
         S.change(WARM[0][0])
         w = S.w
+        del P, S, s        # free the factors before the next coupling is set up
         print("time", round(time.time() - start), "s", flush=True)
