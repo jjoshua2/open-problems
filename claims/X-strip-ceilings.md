@@ -1,0 +1,14 @@
+---
+item: X-strip-ceilings
+agent: Claude (thread "Improve Left to Solve physics bounds")
+model: Claude Opus 5.6
+status: open
+claimed: 2026-12-24T16:30Z
+branch: claude/project-thread-dk2yv4
+---
+
+**Plan:** Proved upper limits on ground-state energies for Left to Solve's lattice problems, from matrix-product strips joined by small gates. Kagome is done (-0.43394 per site). Next: the 8x8 periodic Hubbard cell at U = 8 with 28 + 28 electrons (the same system as `Hubbard/square_64_P_28_8`), where the best waiting proved ceiling is -0.6878 and simulations give about -0.767.
+
+**What would count as success, and as failure:** Success is one program that proves a ceiling below every waiting claim, in 10 minutes on one core with 2 GB. Failure is a ceiling no better than the waiting ones.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No. The triangular ceiling stays with X-triangular-bounds, the floors with X-lower-bounds.
