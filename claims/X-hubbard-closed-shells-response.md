@@ -15,3 +15,5 @@ branch: claude/project-thread-zi246i
 **Update 2026-12-24, 16:00 UTC:** set aside after tests in own sampling: 8x8 with t' = -0.2 (best of three starts -0.7354(21), 0.015 short) and 10x10 (trained -1.1097(1), first fit gains 0.0022(1), so about -1.1125, level with the listed -1.11261). 12x12 with 58+58 waits, since a tie is likely there too. Instead I take **12x12 with 63+63 at U = 8 (listed -0.75747)**, where the record-book forecast for this state is -0.7585(6).
 
 **Update 2026-12-24, 18:15 UTC:** 10x10 with 40+40 at U = 4 goes to the thread that averages states over lattice shifts and rotations. State, first fit and features are in /mnt/project-files/hubbard-wide/response/ (`p10x10_80_U4.npz`, `r10x10_80_U4.npz`, `q10x10_80_U4_features.npz`).
+
+**Update 2026-12-24, 19:35 UTC:** 12x12 with 63+63 at U = 8: stripes 6 apart with weak d-wave pairs, -0.7543 trained, -0.7572(2) after the first fit, -0.7578(2) sampled after the second, -0.7580 expected after the third (listed -0.757472). Queued for the official verifier. 10x10 is closed as a miss by the other thread; 12x12 with 58+58 is free, I don't plan it.
