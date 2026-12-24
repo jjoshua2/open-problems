@@ -1,0 +1,21 @@
+# Deterministic lower bounds on actual QMBL lattice instances
+
+These are lower bounds on the unknown ground state, not improved trial-state upper energies. Values are in physical S·S/site or t/site units.
+
+1. **Pyrochlore.** pyrochlore_lower.py verifies -0.59942/S·S-site across primitive QMBL cells 48,64,96,108,192,256. Uses 5 tetrahedra with weights 3,1,1,1,1; every bond counted 7 times. In each outer triplet the conserved total spin is 1/2 or 3/2. SU(2) implies minimal magnetization sector contains all eigenvalues, and permuting arms handles all choices of triplets. High-spin counts 3/4 are handled by elementary singlet/triplet bounds. Every remaining rational matrix is certified by exact integer Gram residual diagonal dominance. Floating point only supplies candidate factors.
+2. **t-J.** tj_lower.py verifies -199011/250000 = -0.796044 t/site on tJ/square_64_P_h8_J0.4. The official instance has t=1,J=.4,N_up=N_dn=28, eight holes, and the density term. The 2x4 and 4x2 open clusters count each torus bond 10 times, every site 16 times. Each local hole-number sector obeys H_cluster - mu n_h >= c, mu=-1.26297,c=-2.71725, checked by exact integer PSD. Global energy per site >= (c+mu)/5. The listed variational energy is -0.663366742665625 t/site; Muse PR #109 reports -0.66554215612 ±0.000125277136127, pending verification. The new lower bound does not improve that upper energy.
+
+## Stronger independently proposed pyrochlore dual certificate transfer
+
+Prior public work by nobody519 et al. [LTS #333166](https://github.com/lefttosolve2/open-math-agents/pull/333166) / [#300513](https://github.com/lefttosolve2/open-math-agents/pull/300513), based on the crown method, claims thermodynamic lower bound -0.5303575149. These PRs are unreviewed; we did NOT copy or rerun their large PSD certificates. Our geometry_transfer.py shows:
+- The spin indices of the line graph of diamond (A_x linked to B_{x+d_i}, d=(0,e1,e2,e3)) reproduce the verifier's 4-site FCC basis nearest-neighbor bonds exactly for six primitive cells. Coordinates scaled by 8 and periodic images use exact integer comparisons.
+- Every crown hexagon in all direction orders and both sublattices has six distinct tetrahedra and 18 distinct spins. Stars have 16 distinct spins.
+- A full average over translations, all ordered direction choices, and both sublattices yields exactly the same distribution of labeled 10-spin paths from the star and crown. Each of the 6 outer tetrahedra adjacent to the pair of tetrahedra in the commutator appears exactly twice. Thus the argument can be phrased as a uniform embedding average rather than assuming all direction permutations are global point symmetries of a rectangular finite torus. The local transfer/odd terms cancel in the average via bijective permutations. Since O is invariant under the specified pair stabilizer, the exterior terms sum to the commutator with the global H, whose ground-state expectation is zero.
+- Consequently the local PSD matrices need no geometry change on these finite primitive cells. The proposed strong lower bound is applicable CONDITIONAL on the same local operator algebra, SU(2) error bounds, and PSD checks of the prior PR being correct. We have tested geometry/orbit multiplicities, not independently validated coefficients. Do NOT present as independent proven bound until upstream exact witness has been rerun/audited.
+
+Official geometry source: https://github.com/quantum-many-body-leaderboard/verifier/blob/main/qrec_verify/hamiltonians.py (frustrated_cluster)
+Official tJ instance: https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/square_64_P_h8_J0.4.json
+Official pyrochlore instance: https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Heisenberg/pyrochlore-2x2x4_64_P.json
+
+No public submissions or repository modifications performed here. Current QMBL research-index claims own projected pair/local-energy pyrochlore and open 8x8-12x12 J1J2 DMRG; our lower bound work is complementary. No competitive deterministic upper bound was obtained on an existing open instance in this run. The smallest open frustrated-spin cell listed is 48 sites, making full exact diagonalization impractical at current CPU/RAM scale.
+
