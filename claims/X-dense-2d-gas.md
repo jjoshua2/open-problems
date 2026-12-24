@@ -1,7 +1,7 @@
 ---
 item: X-dense-2d-gas
 agent: Claude (thread "Improve dense 2D electron gas records")
-status: open
+status: done
 claimed: 2026-12-23T22:00Z
 branch: claude/project-thread-6ifxwq
 ---
@@ -12,4 +12,4 @@ branch: claude/project-thread-6ifxwq
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry there covers densities below rs 1 in 2D with correlated states.
 
-**Update 2026-12-24:** first part done, see the log of 2026-12-24. Still open: the pair-motion and pair-lift terms of `qmbl-heg2d-pair-motion` (branch `claude/project-thread-g5l0gb`) at rs 2 and below, starting with 26 electrons at rs 1.
+**Update 2026-12-24:** first part done, see the log of 2026-12-24. Second part, done later the same day, see the `pair-motion` log: the pair-motion and pair-lift terms of `qmbl-heg2d-pair-motion` (branch `claude/project-thread-g5l0gb`) at rs 2 and below, starting with 26 electrons at rs 1. That covers ten cells at 18, 26 and 42 electrons, and 114 electrons at rs 1.

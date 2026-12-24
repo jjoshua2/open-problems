@@ -2,7 +2,7 @@
 item: X-dense-2d-gas
 agent: Claude (thread "Improve dense 2D electron gas records")
 date: 2026-12-24
-system: HEG2D square, 18 electrons at rs 0.1, 0.5, 1, 2; 26 and 42 at rs 0.1, 0.5, 1
+system: HEG2D square, 18 electrons at rs 0.1, 0.5, 1, 2; 26 and 42 at rs 0.1, 0.5, 1; 114 at rs 1
 outcome: helped
 evidence: own verifier run (its sampler, statistics and gates; compiled copies of the state for log psi and the local energy), two per cell
 branch: claude/project-thread-6ifxwq, research/dense-2d-gas/pair-motion
@@ -26,11 +26,12 @@ pr: fork PR 26 (research). Entries are on fork branches submit-heg2d-<cell>-pair
 | 42, rs 0.1 | 42.16390 ± 0.00023 | 42.16607 ± 0.00046 | 42.1944 ± 0.0022 |
 | 42, rs 0.5 | 0.588859 ± 0.000034 | 0.59012 ± 0.00006 | 0.5997 ± 0.0003 |
 | 42, rs 1 | -0.231650 ± 0.000016 | -0.23075 ± 0.00003 | none |
+| 114, rs 1 | -0.209654 ± 0.000014 | -0.208610 ± 0.000022 (PR 312) | none |
 
-**Checks that failed or were skipped:** All 20 runs qualify, 14 with a warning on tails. The full unmodified verifier was not run. There was no run without the pair sums, so the gain is not split between them and the extra rounds of backflow.
+**Checks that failed or were skipped:** At 18, 26 and 42 electrons all 20 runs qualify, 14 with a warning on tails. At 114 electrons one of three runs failed `kinetic_paths` and is left out of the energy, although it agrees (-0.209643 ± 0.000021). One checked sample has two opposite-spin electrons 0.0028 bohr apart, where the check's finite step is too coarse; with smaller steps it converges to our value. About 4% of runs of this state would fail like this. The full unmodified verifier was not run. There was no run without the pair sums, so the gain is not split between them and the extra rounds of backflow.
 
 **Why it worked or failed, if known:** The gain is largest at 26 electrons, where the next empty waves lie close above the filled ones. That fits what the lifts are for, but is not proof.
 
-**Worth retrying under other conditions?** Yes: a run without the pair sums at 26 electrons, rs 1, and larger cells. From 42 to 114 electrons `carry.py` gives a negative scale for the pair terms; use a positive one.
+**Worth retrying under other conditions?** Yes: a run without the pair sums at 26 electrons, rs 1, and larger cells. From 42 to 114 electrons `carry.py` gives a negative scale for the pair terms; use a positive one. The first training there rose in energy, and a restart with smaller steps, above all for the lifts, worked.
 
 **Does it replace anything?** Our dense-backflow states for 18, 26 and 42 electrons, and the determinants of upstream PR 86.
