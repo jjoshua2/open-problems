@@ -1,0 +1,4 @@
+sampled state -24414.10 +- 0.77 sd 36.4 n 1920
+linear+eta         Q 0.00 held-out gain -0.60 +- 0.23 ESS 0.98 shift 1e-06 step 0.6
+all                Q 0.00 held-out gain -0.46 +- 0.15 ESS 0.98 shift 3e-03 step 0.6
+saved /home/hatch/workspace/qmbl-refit-113p40-muse/runs/113p40/n2.npz [4.67, 0.0, 5.85, 1.0, 0.0, 2.81, 2.24, 1.21, 0.61, 1.27, 0.08, -0.03, -0.14, -0.19] tri 1.542 eta0 [-0.8792 -1.2487]
