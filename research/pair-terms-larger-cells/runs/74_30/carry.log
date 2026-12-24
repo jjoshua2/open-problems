@@ -1,0 +1,9 @@
+pair function, rms error of the fit 0.0001 1.18
+pair function, rms error of the fit 0.0002 1.58
+law of the lifts (times exp(-b D), columns exp(-s q^2)): [[0.41, 0.22, -5.03, -1.19], [3.77, 1.99, 2.2, 1.99], [-1.53, -1.51, 1.25, 1.24]]
+sum over pairs: mean -1.508 in the source, -1.924 expected here before scaling; weights scaled by 0.706
+pw [-12.66  -4.93  -1.4   -0.78  -0.1   -0.03] -> [-15.2   -7.14  -2.4   -1.47  -0.41  -0.25]
+pwb [6.138 2.34  0.71  0.405 0.057 0.015] -> [6.941 3.528 1.217 0.749 0.228 0.144]
+waves of the spin density [ 0.23  0.08  0.01 -0.   -0.03 -0.03] and in the backflow [-0.243 -0.056  0.043  0.053  0.06   0.051]
+largest weights {'pw': 15.2, 'pwb': 6.9} before {'pw': 12.7, 'pwb': 6.1, 'cq': 6.6}
+walkers on a jittered grid

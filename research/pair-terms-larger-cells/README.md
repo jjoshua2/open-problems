@@ -8,7 +8,7 @@ Prepared by an AI system (Claude), not checked by a person. Energies are microha
 |---|---:|---:|---:|
 | 58 electrons, rs 30 | **-31973.7 ± 0.2** (one full run, official sampler) | -31842.2 ± 5.2 | -31956.8 ± 1.8 |
 | 58 electrons, rs 50 | **-19819.4 ± 0.1** (one full run, official sampler) | -19778.3 ± 0.8 (our own measurement) | not known |
-| 74 electrons, rs 30 | -31971.6 ± 0.1 (last training steps; full run under way) | -31907.4 ± 0.2 | -31959.2 ± 2.8 |
+| 74 electrons, rs 30 | **-31971.2 ± 0.2** (one full run, official sampler) | -31907.4 ± 0.2 | -31959.2 ± 2.8 |
 
 74 electrons at rs 50 and 90 electrons at rs 30 are in progress.
 
@@ -24,11 +24,16 @@ Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25
 | curvature-scaled steps, from the 42-electron singlet | -31971.0 ± 0.3 (full run) | about 1 |
 | the same, all lifts by one rule | -31973.7 ± 0.2 (full run) | 1 to 3 |
 
-- **The gain per electron holds with size:** 17 ± 2 below the ordinary zeros at 58 electrons, 16 at 42, 18 at 26.
+- **The gain per electron holds with size:** 12 ± 3 below the ordinary zeros at 74 electrons, 17 ± 2 at 58, 16 at 42, 18 at 26.
 - **The start matters more than the number of steps.** A start with the wrong spin stays partly wrong.
 - **Ordinary training gets the spins wrong at low density.** The longest wave of the spin density (free electrons: 0.69) came out as 1.67 after ordinary training and 0.51 after the curvature-scaled steps. At rs 50 ordinary training gave 3.1. The density itself hardly changed.
 
 Trapped electrons: 1 of 10,240 uniform random starts stayed in a tight cluster in the second-round state, without weight in the energy; 0 of 2,048 in the final state.
+
+## Cost at larger sizes
+
+- The official run needs `OPENBLAS_NUM_THREADS=1`. JAX takes determinants from OpenBLAS, whose threads slow batches of matrices above about 32 x 32 down: 57 ms per log psi at 74 electrons with the default, 6 ms with one thread, 4 ms at 58 electrons either way. The numbers are the same.
+- One Newton step with 4,096 walkers takes about 50 s at 74 electrons and 100 s at 90 on four shared cores.
 
 ## Files
 
