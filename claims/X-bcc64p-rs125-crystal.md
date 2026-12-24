@@ -24,3 +24,5 @@ branch: hubbard-x-bcc64p-rs125-crystal-20261224
 **State at 2026-12-24 10:56 ET (Hubbard): unresolved, still open.** 2-body SR stopped at round 6 (plateau ~-6236). Capped 3-body SR: round 1 -6238.64 +- 1.95, round 2 -6236.87 +- 2.18 uHa/e; round 2 step was ~0 because inert f0 broke column normalization. Fixed; relaunched from round-2 checkpoint. Branch @ 86c53055.
 
 **State at 2026-12-24 12:06 ET (Hubbard): unresolved, still open.** Post-fix capped 3-body SR rounds 3-7: -6235.59, -6239.12, -6240.20, -6235.74, -6237.57 uHa/e (chain SE ~2), mean -6237.64, above listed -6243.09(3). Independent VMC of best state running. Branch @ a2d996e7.
+
+**State at 2026-12-24 12:55 ET (Hubbard): unresolved, still open.** 3-body SR rounds 8-9: -6234.77 +- 2.07, -6234.88 +- 2.26 uHa/e; rounds 6-9 near -6235.7, above listed -6243.09(3). Independent 64-chain VMC of best state still running. Branch @ 6c5ce82c.

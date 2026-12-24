@@ -64,3 +64,11 @@ No fresh VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 8
 Post-fix rounds with inert f0 frozen, in-sample chain SE: r3 -6235.59 +- 2.53, r4 -6239.12 +- 2.21, r5 -6240.20 +- 2.48, r6 -6235.74 +- 1.65, r7 -6237.57 +- 1.96 uHa/e. Steps are healthy (a 3-body parameter moves by the 0.05 cap each round). Mean of rounds 3-7 is -6237.64, with no net downward trend after round 5; every round is above listed -6243.09(3). Not declared a plateau yet.
 
 Independent 64-chain VMC of the best state (parameters entering round 5, ckpt/sr3b_r004.npz) launched with vmc3.py, seed 501; not finished at wrap-up. SR PID 2091063 still running. No packaging or verifier. Outcome: unresolved, still open. Branch @ a2d996e7.
+
+## Checkpoint 7, 2026-12-24 12:55 ET (Hubbard): 3-body SR rounds 8-9; independent VMC pending
+
+Post-fix capped 3-body SR, in-sample chain SE: r8 -6234.77 +- 2.07, r9 -6234.88 +- 2.26 uHa/e (rounds 3-7: -6235.59, -6239.12, -6240.20, -6235.74, -6237.57). Rounds 6-9 sit near -6235.7, no downward trend, all above listed -6243.09(3).
+
+The independent 64-chain VMC of the best state (ckpt/best3b_r004.npz, seed 501) had no output after ~58 min and is still running. A snapshot on the 32 saved training walkers (not independent) gives -6241.12 +- 4.11 for that state and -6230.19 +- 4.35 for the round-8 checkpoint.
+
+Decision deferred until the independent VMC finishes; claim stays open, SR PID 2091063 still running. Outcome: unresolved. Branch @ 6c5ce82c.
