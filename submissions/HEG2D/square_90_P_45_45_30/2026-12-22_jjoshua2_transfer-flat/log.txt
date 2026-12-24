@@ -1,5 +1,51 @@
-# HEG2D/square_90_P_45_45_30 — transferred SJB + flat-profile wavelength correction + reciprocal/quarter layer
+# HEG2D/square_90_P_45_45_30: refitted size-transfer Slater-Jastrow-backflow state (Muse)
 
-Equilibration disclosure: batch1 uniform chains required two continue blocks (diag gap -37.8, +21.9, then cont2 gate PASS gap +15.0, slope +0.068, half-diff +2.94); batch2 gate PASS. Entrant (protocol-v2 fresh-ancestor stratified SMC, K=512 fresh uniform-init ancestors x m=5 = 2560 particles, equilibration criteria passed (see disclosure), R=10 rejuvenation/stage): -31841.30 +/- 15.96 uHa/e (headline max-SE = max(block 15.96, cluster-sandwich 12.41, delete-ancestor jackknife 12.50)) = -0.03184130 +/- 0.00001596 Ha/e, margin 104.0 +/- 16.0 uHa/e (6.5 sigma max-SE) below Azadi-Drummond-Vinko classic SJ variational -31737.3 +/- 0.2 uHa/e (best listed variational; projected SJ-DMC row -31919 +/- 1 is lower than this entrant; NO claim vs the projected row). Protocol-v2 gates ALL PASS: effective ancestors 157.9 (gate >=40), max ancestor weight 0.0279 (gate <=0.05), delete-one-ancestor LOO margin 98.4 to 112.8 (does not cross bar); split halves 105.2 vs 102.5. Equal-ancestor diagnostic margin 34.3 uHa/e disclosed (not headline estimator). Superseded provisional pooled estimate (shared 24 ancestors): -31928.26 +/- 61.21, margin 191.0 +/- 61.2, gates failed (eff 7.31/24, maxW 0.309); consistency check only, not pooled into headline. Route: Portable size-transfer construction (portable.generate(90, 30, False), single 26e rs=30 input, cutoff 135.567) at 45+45, rs=30. Flat arm b=[1,0,0,1/4,-1/48], p=1+rs/20=2.5. No target-system fitting. Compression B_c screen (full entrant state, 48 configs, centered squeeze): worst -19781.5/-6407.1/-477.9 at c=0.14/0.5/0.85 - pass. Parity packaged state.py vs research: max|dlog| 0.0, sign match. AI involvement: ai (multiple AI systems under the account owner, incl. Muse Spark); harness: agent CLIs; prepared by AI, not checked by a person. Local verifier light score not completed (shared CPU host); disclosed - entrant is our own measurement, QMBL re-measurement decides. Forecast locked before fresh sampling in research notes; claim-check: no other open PR on this exact instance at posting.
+**Update.** This entry first gave -0.03184130 +- 0.00001596 Ha per electron. Direct sampling of that packaged state with the sampler below puts it at -31859.25 +- 1.41 microhartree per electron (7,680 samples, 64 chains). The entry now carries a refitted, lower state, prepared by Muse Spark at the account owner's direction.
 
-Pin: heg2d-90b30-submission @ 5dcdf1025d1793d83b7babead5a02bd1fdd6d520, checkpoint sha256 3ef69d5e009dc96a1210a1935f93266479e0b2d751f48c8b5edcf053ac2a8331.
+**State.** A Slater-Jastrow-backflow state carried over from a 26-electron cell, with a fixed eight-step coordinate map, a softened Coulomb amplitude, Gaussian wavelength terms and a contact term. Now refitted at this size and density (45+45 electrons, rs = 30):
+
+- the pair, charge-shell and spin-shell coefficients, the backflow coefficients, and the strengths of the amplitude terms, which were fixed numbers before (the displacement cost of the old layer is now zero);
+- a three-electron term with 78 coefficients: products of bounded neighbor vectors, from Gaussians of six widths, for same and opposite spin. The exponent of each electron, w, enters as c tanh(w / c) with c = 0.5, so a crowd of electrons cannot collect weight.
+
+The fit used the linear method over 2 rounds of 3,840 samples each, chosen on held-out chains (held-out gains -39.55 +- 2.75 and -3.83 +- 1.03 microhartree per electron); a third round on 7,680 samples predicted only -0.54 +- 0.49 more, so the round-2 coefficients are the entry.
+
+## Measurement
+
+Our own sampler, not the official verifier: -31905.0 +- 0.74 microhartree per electron, from two runs with new seeds (-31905.96 +- 1.01 and -31903.85 +- 1.10), 64 chains and 7,680 samples each. One run started from uniform random positions and one from a jittered grid. The runs came after the fit. Split R-hat is 1.002 or less, no stuck chains. The chain moves in the coordinates before the map and accepts with the exact weight, Jacobian included.
+
+That is 45.7 +- 1.6 microhartree per electron below the packaged state measured the same way, and 167.7 below the listed variational value -31737.3 +- 0.2 (Azadi-Drummond-Vinko classic SJ variational). The projected SJ-DMC row -31919 +- 1 remains lower than this entrant; no claim is made against the projected row.
+
+**Checks.** The C++ kernels agree with the packaged JAX entry to a log-psi spread of 2.0e-7, and the new entry form agrees with the kernels to 8.1e-7. The verifier's 20 compression maps, in our own code, all pass (0 failing) on 512 samples. In our own crowding test, 108 chains started with a tight cluster of 3 to 45 electrons in an otherwise ordinary configuration; after 6 rounds none had reached a weight above the ordinary range (0 above in every round), and 1 cluster remained together at far lower weight (log weight -3037 against an ordinary 327.7 +- 8.4). The two forms of the kinetic energy differ by 5.4 +- 11.5 and -16.9 +- 11.8 microhartree per electron in the two runs; with the gradient form's near-node tail summed from its power law (top 0.003), the difference over both runs is -13.0 +- 6.0. The entry form contains no asinh and no erf operation (erf/erfc are a Chebyshev fit), for verifier export.
+
+**Not done.** No full verifier run and no local verifier light score (shared CPU host); disclosed - this is our own measurement and QMBL re-measurement decides.
+
+## AI involvement
+
+Prepared by Muse Spark (an AI system) at the account owner's direction: the refit, measurement, checks and this text. Not checked by a person.
+
+Code and weights: https://github.com/jjoshua2/open-problems/tree/313fd49d77ee84fc714a419462157ac9b1ed1367/research/heg2d-ladder/claude-refits/refit-90b30
+
+# Sampler output
+
+Each line: block of 1,280 samples, acceptance (exact weight, mean, surrogate), energy and error in microhartree per electron, spread, time.
+
+## Final run 1
+warm [[299.39, -379.0, 0.91], [307.8, -379.0, 0.96], [324.97, 299.08, 0.89], [326.37, 300.14, 0.8], [328.32, 306.86, 0.79], [328.48, 308.33, 0.79], [326.88, 305.15, 0.79], [328.2, 310.0, 0.75], [328.36, 304.51, 0.78], [327.87, 308.05, 0.8]]
+0 acc [0.783 0.792 0.797] E -31908.45 +- 2.51 sd 85.0 454s
+1 acc [0.798 0.786 0.79 ] E -31905.44 +- 2.69 sd 87.9 447s
+2 acc [0.782 0.788 0.791] E -31904.76 +- 2.86 sd 83.3 300s
+3 acc [0.786 0.79  0.793] E -31904.25 +- 2.58 sd 82.5 262s
+4 acc [0.785 0.792 0.794] E -31907.21 +- 2.55 sd 84.2 304s
+5 acc [0.78  0.781 0.784] E -31905.66 +- 2.9 sd 83.8 295s
+
+## Final run 2
+warm [[315.02, 208.93, 0.94], [318.66, 282.89, 0.97], [324.69, 301.99, 0.9], [326.78, 303.64, 0.79], [327.85, 307.59, 0.79], [325.71, 303.02, 0.8], [328.81, 311.42, 0.77], [328.23, 302.02, 0.79], [329.95, 309.96, 0.8], [327.33, 312.35, 0.77]]
+0 acc [0.8   0.799 0.802] E -31902.27 +- 2.72 sd 89.3 257s
+1 acc [0.801 0.795 0.798] E -31905.25 +- 3.05 sd 87.8 206s
+2 acc [0.786 0.789 0.792] E -31904.66 +- 2.46 sd 83.0 233s
+3 acc [0.793 0.8   0.803] E -31905.61 +- 3.32 sd 100.1 229s
+4 acc [0.788 0.784 0.789] E -31897.57 +- 2.55 sd 82.1 278s
+5 acc [0.79  0.788 0.792] E -31907.75 +- 2.52 sd 82.9 327s
+
+## Packaged direct baseline
+warm + blocks: -31860.17, -31857.71, -31865.97, -31854.95, -31858.55, -31858.14; finals: -31859.25 +- 1.41 (7680 samples, split R-hat 1.0023, stuck 0)
