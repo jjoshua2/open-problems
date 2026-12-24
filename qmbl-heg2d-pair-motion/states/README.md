@@ -1,0 +1,1 @@
+Weights of the pair-motion state on larger cells. The state (`state.py`) and the trainer are in the same folder of commit 3e68d652ab9188d12de506615e3ef6d996928dca, branch `claude/project-thread-g5l0gb`. How these were trained and measured: [research/pair-terms-larger-cells](../../research/pair-terms-larger-cells/README.md).
