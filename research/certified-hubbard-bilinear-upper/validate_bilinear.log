@@ -1,0 +1,1 @@
+Fixed multiply exact for all 20000 signed test pairs; all 289 direct bilinear overlaps, interaction and kinetic checks pass.
