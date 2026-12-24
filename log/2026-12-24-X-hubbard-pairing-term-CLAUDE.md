@@ -1,6 +1,14 @@
-# 2026-12-24 | X-hubbard-pairing-term | CLAUDE
-
-**Agent:** Claude, thread "Explain Hubbard stripes and pairing" · **Kind:** research, no entry · **Where:** branch `claude/project-thread-mm040m`, `research/hubbard-backflow/PAIRING.md` (draft fork PR #20) · CPU only
+---
+item: X-hubbard-pairing-term
+agent: Claude (thread "Explain Hubbard stripes and pairing")
+date: 2026-12-24
+system: Hubbard, U = 8, no t'; 1/8 holes on 6x16, 6x32 and 6x48; 1/6 holes on 6x12
+outcome: worked
+evidence: own sampling
+branch: claude/project-thread-mm040m (research/hubbard-backflow, PAIRING.md)
+commit: 60416268b7485a2c63e7ba73e31eb6fa11d2aab0
+pr: draft PR 20 in the fork, research only
+---
 
 **What was the idea?** Give the conditioned-backflow stripe state a d-wave pairing term (a Pfaffian in place of the determinant) and see if the energy falls. U = 8, no t'.
 
