@@ -1,0 +1,27 @@
+system: "refitted Slater-Jastrow + displacement layer (Muse X-114b1)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG2D/square_114_P_57_57_1"
+energy_per_site: -0.20483349
+sigma_per_site: 0.00036491
+sigma_method: "chains"
+samples: 5120
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-114b1/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/deba4c71e0ebe324f20b0775085661661ad39fd4"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/deba4c71e0ebe324f20b0775085661661ad39fd4/qmbl-heg2d-114b1/params.npz"
+  checkpoint_sha256: "bb712bc8066a555df71f52a790a967dec632ecb85953aa2c123a2d6b2a785516"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 3.0
+  notes: "X-114b1 (2026-12-24, Muse Spark 1.3 / Muse, at account owner direction; owner approved running cloned code generally 2026-12-23 and directed each agent to submit its own improved PRs). Listed Tanatar-Ceperley SJ VMC row -0.19825 Ha/e (-198250 uHa/e); UNTRIED.md named 114 rs1 free, no open entry found. Construction: same-N sibling start (N-07 refitted 114 rs5 layer state, PR #97 family) physically rescaled to rs1, then 7 linear-method refit rounds at rs1 (pair Jastrow shells, plane-wave charge/spin shells, displacement-layer strengths and core-term mix; eta backflow and three-electron term stayed zero). Direct energies by round (uHa/e): init -144048, then -152685, -169224, -192714, -193964, -196473, -201890, -204079, -204673; final linear gain +59+-120 (saturated). Fresh direct finals, HMC sampler, analytic local energies: seed21 (uniform starts) 32 chains x 80 blocks = 2560 samples E=-204450.51+-529.51 chain SEM, sd 24957, split R-hat 1.0016, halves -204594.51/-204306.51, stuck 0; seed22 (jittered-grid starts) 2560 samples E=-205179.91+-503.60, sd 24227, R-hat 1.0008, halves -204665.58/-205694.23, stuck 0; combined -204833.49+-364.91 uHa/e, 6583 uHa/e below listed (~18 chain SE). Local-energy sd is large (~24.6k uHa/e, natural at rs1 for this family); kinetic-form difference estimates are noisy (17521+-9059 and 3909+-14932) and disclosed. Compression screen (official 20 maps, 256 sampled configs): 0 failing; all-compression mean B -7.2 (c=0.98), -85.5 (0.9), -612.4 (0.7), -1705.7 (0.5), max negative; pair maps ok. JAX state.py log|psi| parity vs C kernels: constant offset, ptp 1.8e-6 over 8 configs; StableHLO lowering has no mhlo.erf/asinh (lapack slogdet only). Incomplete light score; QMBL re-measurement decides. AI-prepared, not checked by a person."
+paper: null
+date: "2026-12-24"
