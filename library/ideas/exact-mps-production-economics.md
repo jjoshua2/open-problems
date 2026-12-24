@@ -32,6 +32,7 @@ added: 2026-12-24, Devin
 - the variance contraction is ~36x the energy contraction and must be skipped (`--variance no`); the energy contraction alone sets the ceiling.
 - on 8x8 (n64, D_mpo ~68) the largest verifiable exported chi is about 2500-3000. A spin-symmetric SU(2) multiplet state expands to roughly 3x as many Sz states on export, so the export ceiling is about **1000 multiplets** for 8x8 tJ — going beyond D1000 in production is wasted compute for entry purposes unless the ordering is improved first.
 - wider rows lower the ceiling further (`chi_max ~ N^-1/3` at fixed cost): about 2800 exported chi at n80, 2600 at n96.
+- measured on the hilbert-ordered tJ 8x8 production state (2026-12-24): a D900-multiplet checkpoint expands to chi 2962 (factor 3.29) and costs **2437 Tflop — over the limit**; the practical export cap for this row is about 800-840 multiplets. Production planning must therefore cap bond dimension at what exports, or compress in the SU(2) representation before export. Note hilbert orderings raise the *peak* MPO dimension (90 vs snake 66 on 8x8, same mean) which slightly worsens the ceiling even as they reduce the entanglement.
 - this makes ordering optimization (anything that lowers entanglement at fixed multiplet count) the highest-leverage process improvement available on lattice rows: the snake ordering is what every entrant uses, and nothing in the rules requires it.
 
 **Calibration numbers (2026-12-24, measured this campaign):**
