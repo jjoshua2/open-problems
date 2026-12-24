@@ -44,3 +44,6 @@ Crowded starts (1.0, 0.3 and 0.15 L, 8 chains, 3000 moves): theory rs 20, pair-o
 **Worth retrying under other conditions?** Continue training at rs 20; train from the scaled rs 20 state at rs 50 and rs 100.
 
 **Does it replace anything?** No entry of ours exists on these cells.
+
+## Checkpoint 2026-12-24 15:43 EST (commit baed6486fae198350dcc54b49fb3627548a87494, claim stays open)
+Independent own-engine VMC (seed 21), Ha/e: rs 20 further-trained -0.0320045(5) (200k), 6.5 uHa/e above listed; rs 50 trained -0.0145567(4) (100k), 8.3 above; rs 100 trained -0.0077107(2) (100k), 6.9 above. rs 20 trained scaled to rs 50: -0.0145417(13) (20k). Three more damped steps at rs 50 and rs 100 running.
