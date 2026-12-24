@@ -212,12 +212,12 @@ How to add an entry: [README.md](README.md).
 | [Move the whole wavefunction along gradients of density waves](ideas/density-wave-backflow.md) | overtaken | HEG2D | V-034, V-035, V-036, V-037, V-038, V-040 … |
 | [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) | mixed | HEG2D, HEG3D | V-020, V-021, E-027, E-025, F-030, E-111 … |
 | [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) | works | TFIsing | E-137 |
-| [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) | works | tJ | X-tj-rectangular-4x8-6x8-dmrg |
+| [Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles](ideas/dmrg-ordering-orientation-rectangles.md) | works | tJ | E-240 |
 | [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) | works | Hubbard, J1J2, Heisenberg, TFIsing, Holstein | E-129, E-135, E-138, E-139, E-140, V-104 |
-| [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) | failed | tJ | X-tj-rectangular-4x8-6x8-dmrg |
+| [Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve](ideas/exact-mps-compression-not-free.md) | failed | tJ | E-240, E-241 |
 | [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) | works | Impurity | E-141, E-142, E-143, E-144, E-175, E-176 … |
 | [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) | works | TFIsing, J1J2, tJ, Hubbard, Heisenberg | E-137, X-exp-fermion-scaling |
-| [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) | mixed | tJ | X-tj-rectangular-4x8-6x8-dmrg |
+| [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) | mixed | tJ | E-240 |
 | [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) | works | HEG2D, HEG3D | V-067, V-068, V-069, E-112, F-130, E-094 |
 | [Better proposals for states with expensive layers](ideas/faster-mixing-for-layered-states.md) | works | HEG2D | E-159, E-161, F-142 |
 | [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) | mixed | HEG2D | E-030, E-033, E-042, V-032, V-033, F-035 … |
