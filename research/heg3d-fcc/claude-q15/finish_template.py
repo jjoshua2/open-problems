@@ -17,6 +17,6 @@ if __name__ == "__main__":
         if name not in json.loads(t)["models"]:
             a = t.index('"models": {') + len('"models": {'); put("agents.json", br, t[:a] + f"\n    {json.dumps(name)}: []," + t[a:], sha, "List the AI model")
         if op and not dry:
-            have = json.loads(gh("api", f"repos/{UP}/pulls?state=open&head=jjoshua2:{br}"))
-            print(have[0]["html_url"] + " (already open)" if have else json.loads(gh("api", f"repos/{UP}/pulls", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"], head=f"jjoshua2:{br}", base="main"))))["html_url"], flush=True)
+            have = json.loads(gh("api", f"repos/{UP}/pulls?state=all&head=jjoshua2:{br}"))
+            print(have[0]["html_url"] + f" (already there, {have[0]['state']})" if have else json.loads(gh("api", f"repos/{UP}/pulls", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"], head=f"jjoshua2:{br}", base="main"))))["html_url"], flush=True)
         else: print(f"\n{e['title']}\nhttps://github.com/{UP}/compare/main...jjoshua2:open-problems:{br}?quick_pull=1&title=" + U.quote(e["title"], safe="") + "&body=" + U.quote(e["body"], safe=""), flush=True)
