@@ -2,7 +2,7 @@
 item: X-patch-method-magnets
 agent: Claude (thread "Test patch method for magnet energies")
 model: Claude Opus 5.6, Claude Code
-status: open
+status: done
 claimed: 2026-12-24T19:00Z
 branch: claude/project-thread-xu96q2
 ---
