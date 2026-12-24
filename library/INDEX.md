@@ -229,7 +229,7 @@ How to add an entry: [README.md](README.md).
 | [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) | mixed | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) | failed | HEG2D | V-003, V-005, V-006, V-008, V-009, V-010 … |
 | [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) | mixed | Hubbard, tJ | E-131, E-133, E-134 |
-| [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | mixed | TFIsing, J1J2, HEG2D | Q-19, X-light-damping |
+| [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | mixed | TFIsing, J1J2, HEG2D | Q-19 |
 | [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) | mixed | HEG2D | V-062, F-078, F-080, F-081, F-092 |
 | [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) | mixed | HEG2D, HEG3D | E-118, V-018, F-027, V-084, V-085, E-026 … |
 | [More map steps with an amplitude that stays a square](ideas/longer-coordinate-flow.md) | mixed | HEG2D | E-072, E-073, E-074, E-075, E-076, E-077 … |

@@ -4,7 +4,7 @@ state: mixed
 models: TFIsing, J1J2, HEG2D
 formulas: stochastic-reconfiguration-step
 code: ising-filter-jastrow-vmc, j1j2-filter-jastrow-vmc
-experiments: Q-19, X-light-damping
+experiments: Q-19
 carries_to: J1J2, Hubbard, tJ
 carry_tried: partly
 added: 2026-12-24, Claude
