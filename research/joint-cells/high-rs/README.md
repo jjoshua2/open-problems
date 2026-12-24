@@ -34,3 +34,28 @@ So there is no zero-shot table, no extended training, no refit and no crowding r
 2. `crowd3.py` on joint3v at those cells.
 3. Continue the joint fit from joint3v.npz with the original eight cells plus 14@30, 38@30, 54@30 and 66@10, snapshotting each round;
    evaluate on held-out 38@50, 54@50, 66@5, 66@20, 66@30, 14@40, zero-shot and after a 4-round refit.
+
+## Checkpoint 2 (2026-12-24 ~04:09 ET)
+
+The default 66@10 baseline (128 chains x 24 draws) was still running after 16 minutes of wall time with no output, so it was stopped.
+All tests below use CHAINS=32 DRAWS=12 BURN=1000 (384 samples), one cell per command, so each JSON is written as soon as it finishes.
+
+Zero-shot energies (microhartree per electron), `results/zs_*.json`:
+
+| Cell | joint3v | carried 54@7.5 | joint3v - carried |
+|---|---:|---:|---:|
+| 14@40 | -17598.3 +- 19.9 | -17314.5 +- 30.3 | -284 +- 36 |
+| 38@30 | -22737.3 +- 12.9 | -22503.2 +- 25.6 | -234 +- 29 |
+| 54@30 | -22699.0 +- 11.5 | -22550.9 +- 16.1 | -148 +- 20 |
+| 66@10 | -53956.5 +- 26.2 | -53719.2 +- 31.2 | -237 +- 41 |
+| 66@20 | -31876.7 +- 14.2 | -31640.1 +- 20.6 | -237 +- 25 |
+| 66@30 | -22603.0 +- 11.8 | -22470.2 +- 13.1 | -133 +- 18 |
+
+66@10 logged by Claude: joint3v -53902.7 +- 10.9, near54 -53687.9 +- 19.9. Ours is 54 +- 28 lower (about 1.9 SE), consistent within noise.
+R-hat 1.02 to 1.12 everywhere. At 66@30 the field argument sd of joint3v is 2.35 (carried: 0.36).
+
+Crowding (`crowd3.py`, defaults): joint3v at 14@40 has 0/16 trapped chains for every start (uniform, squeeze 0.3/0.5/0.7, clump, droplet).
+38@30 and 54@30 were still running.
+
+Not done yet: crowding at 38@30, 54@30, 66@20, 66@30; the extended joint fit; held-out tests and 4-round refits.
+Timing: 14@40 about 5 s, 38@30 about 43 s, 54@30 about 100 s, 66 cells about 3 min per test at these settings.

@@ -1,0 +1,11 @@
+14@40 uniform lp median 2798.6 [78 s]
+   uniform     trapped 0/16  E -17585.8 +- 24.0  lp 2798.7 (max 2799.8)  start lp median 2769.4 max 2781.3  flux 46  acc 0.83 0.75 0.68 0.63 0.61
+   squeeze0.3  trapped 0/16  E -17618.5 +- 17.7  lp 2798.8 (max 2799.8)  start lp median 2538.2 max 2571.5  flux -65  acc 0.61 0.60 0.60 0.60 0.60
+   squeeze0.5  trapped 0/16  E -17593.1 +- 19.4  lp 2798.3 (max 2799.5)  start lp median 2684.6 max 2719.3  flux -229  acc 0.60 0.60 0.60 0.61 0.61
+   squeeze0.7  trapped 0/16  E -17610.0 +- 22.8  lp 2799.0 (max 2800.0)  start lp median 2747.7 max 2776.4  flux 224  acc 0.60 0.60 0.60 0.60 0.60
+   clump       trapped 0/16  E -17598.9 +- 20.5  lp 2798.4 (max 2799.6)  start lp median 2726.2 max 2783.0  flux -129  acc 0.60 0.60 0.60 0.60 0.60
+   droplet     trapped 0/16  E -17585.9 +- 20.5  lp 2799.0 (max 2800.5)  start lp median 2434.6 max 2484.3  flux 76  acc 0.60 0.60 0.60 0.60 0.61
+
+real	1m18.139s
+user	1m12.376s
+sys	0m0.318s

@@ -1,0 +1,15 @@
+03:28:20 start: test data/joint3v.npz /workspace/x_joint_3d_high_rs/results/time_joint3v_small.json 0 14@40 38@30 CHAINS=32 DRAWS=12 BURN=1000
+/workspace/hubbard/venv/bin/python: can't open file '/workspace/x_joint_3d_high_rs/repo/research/joint-cells/test': [Errno 2] No such file or directory
+
+real	0m0.012s
+user	0m0.012s
+sys	0m0.000s
+03:28:20 end rc=0
+03:28:25 start: joint.py test data/joint3v.npz /workspace/x_joint_3d_high_rs/results/time_joint3v_small.json 0 14@40 38@30 CHAINS=32 DRAWS=12 BURN=1000
+14@40 E -17598.3 +- 19.9 sd 334 flux 121 +- 77 arg -0.09/0.23 rhat 1.08  [4 s]
+38@30 E -22737.3 +- 12.9 sd 198 flux 193 +- 78 arg 0.08/0.62 rhat 1.02  [42 s]
+
+real	0m57.389s
+user	0m54.926s
+sys	0m0.785s
+03:29:22 end rc=0

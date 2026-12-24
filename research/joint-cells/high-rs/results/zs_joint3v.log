@@ -1,0 +1,28 @@
+03:29:25 start: joint.py test data/joint3v.npz /workspace/x_joint_3d_high_rs/results/zs_joint3v_66at10.json 0 66@10 CHAINS=32 DRAWS=12 BURN=1000
+66@10 E -53956.5 +- 26.2 sd 519 flux -385 +- 785 arg 0.01/0.31 rhat 1.03  [165 s]
+
+real	2m46.233s
+user	2m42.068s
+sys	0m0.345s
+03:32:12 end rc=0
+03:32:12 start: joint.py test data/joint3v.npz /workspace/x_joint_3d_high_rs/results/zs_joint3v_54at30.json 0 54@30 CHAINS=32 DRAWS=12 BURN=1000
+54@30 E -22699.0 +- 11.5 sd 177 flux 26 +- 46 arg 0.01/1.06 rhat 1.03  [101 s]
+
+real	1m46.751s
+user	1m43.514s
+sys	0m0.447s
+03:33:58 end rc=0
+03:33:58 start: joint.py test data/joint3v.npz /workspace/x_joint_3d_high_rs/results/zs_joint3v_66at20.json 0 66@20 CHAINS=32 DRAWS=12 BURN=1000
+66@20 E -31876.7 +- 14.2 sd 258 flux -337 +- 264 arg 0.08/0.86 rhat 1.04  [178 s]
+
+real	2m59.164s
+user	2m42.045s
+sys	0m0.484s
+03:36:57 end rc=0
+03:36:57 start: joint.py test data/joint3v.npz /workspace/x_joint_3d_high_rs/results/zs_joint3v_66at30.json 0 66@30 CHAINS=32 DRAWS=12 BURN=1000
+66@30 E -22603.0 +- 11.8 sd 192 flux 127 +- 68 arg 0.23/2.35 rhat 1.03  [178 s]
+
+real	2m59.307s
+user	2m42.164s
+sys	0m0.600s
+03:39:57 end rc=0
