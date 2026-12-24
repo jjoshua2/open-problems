@@ -290,16 +290,13 @@ struct Cheap {
         a2[j] = ax[j] * ax[j] + ay[j] * ay[j];
         zx[j] = k * s_ * (-qx + 3 * c_ * wx + s_ * s_ * (4. / 15));
         zy[j] = k * u_ * (-qy + 3 * d_ * wy + u_ * u_ * (4. / 15));
-        double dx = xi - x[2 * j], dy = yi - x[2 * j + 1];
-        dx -= L * std::nearbyint(dx * iL);
-        dy -= L * std::nearbyint(dy * iL);
-        const double r2 = dx * dx + dy * dy + 1 - on[j], r = std::sqrt(r2),
+        const double r2 = 2 * ta[j] + 1 - on[j], r = std::sqrt(r2),
                      ex = on[j] * rs * (1 - lk[j] * (2. / 3)) * std::exp(-r2), c1 = ex * (1 - 2 * r2) / r,
                      c2 = ex * r * (-6 + 4 * r2);
-        fx += c1 * dx;
-        fy += c1 * dy;
-        l += c2 + c1;
-        v += on[j] / std::sqrt(2 * ta[j] + 1 - on[j]);
+        fx += c1 * ax[j];
+        fy += c1 * ay[j];
+        l += (c2 - c1) * a2[j] / r2 + c1 * (bx[j] + by[j]);
+        v += on[j] / r;
       }
       for (int w = 0; w < 7; w++) {
         const double bw = b[w], u0 = u[0][w], u1 = u[1][w], h0 = h[0][w], h1_ = h[1][w];

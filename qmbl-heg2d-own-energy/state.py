@@ -12,7 +12,7 @@ formula of psi, so psi is an ordinary explicit function of the positions and any
 zero of phi_b, where E_b and g diverge, the drift and the exponent of the factor go smoothly to zero.  Positions inside
 are in units of rs, energies in microhartree per electron.
 
-    U   = sum_pairs [ cusp r exp(-r^2) + sum_w u_w g_w ] + sum_shells (p_s |rho_q|^2 + ps_s |sigma_q|^2) + cap(field)
+    U   = sum_pairs [ cusp r exp(-r^2) + sum_w u_w g_w, r = sqrt(2 tau) ] + sum_shells (p_s |rho_q|^2 + ps_s |sigma_q|^2) + cap(field)
     g_w = exp(-tau / w^2) with a periodic tau ~ r^2 / 2, so nothing is cut off at half the box
     D   = det_ij sum_q o_q cos q.(y_i - y_j),   y_i = x_i + sum_j sum_w h_w g_w s_ij + long-wave flow   (i up, j down)
 
@@ -58,7 +58,7 @@ class Cell:
         s.vw = waves(50)
 
 
-def positive(C, F, g, x, d):
+def positive(C, F, g, x):
     """gradient and Laplacian of U: pair functions, shells and the capped three-electron field"""
     N, k = C.N, C.k
     off = 1 - C.eye
@@ -68,14 +68,13 @@ def positive(C, F, g, x, d):
     ss = (s * s).sum(-1)
     b = -1 / PW**2
     mix = lambda c, n: jnp.einsum("ijk,ijk->ij", E, jnp.einsum("kc,ijc->ijk", c * (b**n)[:, None], ch))
-    e = d - C.L * jnp.round(d / C.L)
-    r = jnp.sqrt((e * e).sum(-1) + C.eye)
+    r = jnp.sqrt(2 * tau + C.eye)
     ex = jnp.exp(-r * r) * off * C.cusp
     c1 = ex * (1 - 2 * r * r) / r
-    c2 = ex * (-6 * r + 4 * r**3)
-    f1, f2 = mix(F["u"], 1), mix(F["u"], 2)
-    f = (f1[..., None] * s + c1[..., None] * e).sum(1)
-    lap = (f1 * lt + f2 * ss + c2 + c1).sum()
+    c2 = (ex * (-6 * r + 4 * r**3) - c1) / r**2
+    f1, f2 = mix(F["u"], 1) + c1, mix(F["u"], 2) + c2
+    f = (f1[..., None] * s).sum(1)
+    lap = (f1 * lt + f2 * ss).sum()
     ph = k * x @ C.sh.T
     co, si = jnp.cos(ph), jnp.sin(ph)
     q2 = k * k * (C.sh**2).sum(1)
@@ -175,7 +174,7 @@ def forces(C, P, F, x, front):
     ss = (s * s).sum(-1)
     E = jnp.exp(tau[..., None] * b) * off[..., None]
     mix = lambda c, n: jnp.einsum("ijk,ijk->ij", E, jnp.einsum("kc,ijc->ijk", c * (b**n)[:, None], ch))
-    fr, lap = positive(C, F, (E, s, s1, s2, tau), x, d)
+    fr, lap = positive(C, F, (E, s, s1, s2, tau), x)
     # determinant of the moved positions y and its gradient
     h0, h1 = mix(P["h"], 0), mix(P["h"], 1)
     fl = P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off
@@ -193,8 +192,7 @@ def forces(C, P, F, x, front):
     g = Gy + (dg * near).sum(1) + ((h1 * (dg * s).sum(-1))[..., None] * s).sum(1)
     grad = fr + g
     if front:
-        e = d - C.L * jnp.round(d / C.L)
-        r = jnp.sqrt((e * e).sum(-1) + C.eye)
+        r = jnp.sqrt(2 * tau + C.eye)
         sign, ld = jnp.linalg.slogdet(M)
         ph = k * x @ C.sh.T
         z = [(w @ jnp.cos(ph)) ** 2 + (w @ jnp.sin(ph)) ** 2 - N for w in (jnp.ones(N), C.sig)]

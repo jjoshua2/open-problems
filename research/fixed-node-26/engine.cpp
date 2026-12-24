@@ -324,11 +324,11 @@ struct Gas {
         double dx = x[2 * i] - x[2 * j], dy = x[2 * i + 1] - x[2 * j + 1];
         double ex = dx - L * std::nearbyint(dx / L), ey = dy - L * std::nearbyint(dy / L), r2 = ex * ex + ey * ey;
         if (soft) {
-          double r = std::sqrt(r2), e = std::exp(-r2), g = b ? rs : rs / 3;
-          P2 R{r, ex / r, ey / r, 1 / r};
-          put(J, i, j, g, fn(R, r * e, e * (1 - 2 * r2), e * r * (4 * r2 - 6)));
           static const double pw[7] = {.34, .48, .68, .95, 1.35, 1.9, 2.7};
           P2 s[2], t = periodic_t(k, dx, dy, s);
+          // contact r exp(-r^2) with the periodic distance r = sqrt(2 t): smooth where a pair is half a cell apart
+          const double q2 = 2 * t.v, r = std::sqrt(q2), e = std::exp(-q2), d1 = e * (1 - 2 * q2) / r;
+          put(J, i, j, b ? rs : rs / 3, fn(t, r * e, d1, (e * r * (4 * q2 - 6) - d1) / q2));
           P2 A{0, 0, 0, 0}, B{0, 0, 0, 0};
           for (int q = 0; q < 7; q++) {
             double be = -1 / sq(pw[q]), e0 = std::exp(be * t.v);

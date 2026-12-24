@@ -26,15 +26,14 @@ def forces(C, P, F, x, value=True, complete=False):
     E = jnp.exp(tau[..., None] * b) * off[..., None]
     ch = jnp.stack([C.same, C.anti], -1)
     mix = lambda c, n: jnp.einsum("ijk,ijk->ij", E, jnp.einsum("kc,ijc->ijk", c * (b**n)[:, None], ch))
-    r = jnp.sqrt((lambda e: (e * e).sum(-1))(d - C.L * jnp.round(d / C.L)) + C.eye)
-    e = d - C.L * jnp.round(d / C.L)
+    r = jnp.sqrt(2 * tau + C.eye)  # periodic distance
     ex = jnp.exp(-r * r) * off
     c1 = C.cusp * ex * (1 - 2 * r * r) / r
     c2 = C.cusp * ex * (-6 * r + 4 * r**3)
     # phi: force and Laplacian of its pair and shell part
     f1, f2 = mix(F["u"], 1), mix(F["u"], 2)
-    fr = (f1[..., None] * s + c1[..., None] * e).sum(1)
-    lap = (f1 * lt + f2 * ss + c2 + c1).sum()
+    fr = ((f1 + c1)[..., None] * s).sum(1)
+    lap = ((f1 + c1) * lt + (f2 + (c2 - c1) / r**2) * ss).sum()
     ph = k * x @ C.sh.T
     co, si = jnp.cos(ph), jnp.sin(ph)
     q2 = k * k * (C.sh**2).sum(1)
@@ -64,11 +63,7 @@ def forces(C, P, F, x, value=True, complete=False):
         + ((h1 * (dg * s).sum(-1))[..., None] * s).sum(1)
     )
     pc = k * x @ C.vw.T
-    V = (
-        0.5 * (off / jnp.sqrt(2 * tau + C.eye)).sum()
-        + 0.5 * ((jnp.cos(pc).sum(0) ** 2 + jnp.sin(pc).sum(0) ** 2) @ C.vc)
-        + C.v0
-    )
+    V = 0.5 * (off / r).sum() + 0.5 * ((jnp.cos(pc).sum(0) ** 2 + jnp.sin(pc).sum(0) ** 2) @ C.vc) + C.v0
     out = dict(
         gu=fr,
         gd=g,

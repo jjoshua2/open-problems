@@ -2,7 +2,7 @@
 with its own local energy.  Positions in units of rs.  Every pair function is infinitely differentiable away from contact (no cut at half the box).
 
 log psi  = U + log|det M(y)|
-U        = sum_pairs [cusp r e^{-r^2} + sum_w a_w g_w] + shells of |rho_q|^2 (charge, spin) + cap(three-electron field),  g_w = exp(-tau/w^2), tau ~ r^2/2 periodic
+U        = sum_pairs [cusp r e^{-r^2} + sum_w a_w g_w, r = sqrt(2 tau)] + shells of |rho_q|^2 (charge, spin) + cap(three-electron field),  g_w = exp(-tau/w^2), tau ~ r^2/2 periodic
 y_i      = x_i + sum_j sum_w h_w g_w s_ij + long-wave flow,  M_ij = sum_q w_q cos q.(y_i - y_j)
 log psi' = log psi - T A(x + drift for T/2),  A = w tanh(q/w),  q = (E_L - m)/(1 + |grad log psi|^2/c)"""
 
@@ -210,15 +210,14 @@ def local(C, P, x):
         G[w] = t.fn(e, b * e, b * b * e)
     ch = jnp.stack([C.same, C.anti], -1)
     # --- positive factor: pairs
-    e = d - C.L * jnp.round(d / C.L)
-    r = jnp.sqrt((e * e).sum(-1) + C.eye)
+    r = jnp.sqrt(2 * tau + C.eye)  # periodic distance
     ex = jnp.exp(-r * r)
-    f1 = ex * (1 - 2 * r * r)
-    f2 = ex * (-6 * r + 4 * r**3)
+    c1 = ex * (1 - 2 * r * r) / r
+    c2 = (ex * (-6 * r + 4 * r**3) - c1) / r**2
     pg = stack([G[w] for w in PW])
     cu = jnp.einsum("kc,ijc->ijk", P["u"], ch)
     lj = lambda j, c: J(*((getattr(j, a) * c).sum(-1) for a in "vabl"))
-    u = lj(pg, cu) + J(r * ex, f1 * e[..., 0] / r, f1 * e[..., 1] / r, f2 + f1 / r) * C.cusp
+    u = lj(pg, cu) + t.fn(r * ex, c1, c2) * C.cusp
     val = 0.5 * (u.v * off).sum()
     gr = jnp.stack([(u.a * off).sum(1), (u.b * off).sum(1)], -1)
     lap = (u.l * off).sum()

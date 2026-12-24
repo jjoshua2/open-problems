@@ -85,16 +85,12 @@ struct Fast {
       double A = 0, mx = 0, my = 0;
 #pragma omp simd reduction(+ : A, mx, my)
       for (int j = 0; j < N; j++) {
-        double dx = xi - px[j], dy = yi - py[j];
-        dx -= L * std::nearbyint(dx * iL);
-        dy -= L * std::nearbyint(dy * iL);
-        const double r2 = dx * dx + dy * dy, r = std::sqrt(r2);
-        A += (lk[j] * (1. / 3) + 1 - lk[j]) * G.rs * r * std::exp(-r2);  // zero at j = i
         const double snx = sxi * cx[j] - cxi * sx[j], csx = cxi * cx[j] + sxi * sx[j], sny = syi * cy[j] - cyi * sy[j],
                      csy = cyi * cy[j] + syi * sy[j], vx = 1 - csx, vy = 1 - csy;
         X[j] = snx * (1 + vx / 3 + 2 * vx * vx / 15) * ik;
         Y[j] = sny * (1 + vy / 3 + 2 * vy * vy / 15) * ik;
         t[j] = (vx * (1 + vx / 6 + 2 * vx * vx / 45) + vy * (1 + vy / 6 + 2 * vy * vy / 45)) * ik2;
+        A += (lk[j] * (1. / 3) + 1 - lk[j]) * G.rs * std::sqrt(2 * o[j] * t[j]) * std::exp(-2 * t[j]);
         const double x2 = X[j] * X[j], y2 = Y[j] * Y[j], fw = k * (lk[j] * f0 + (1 - lk[j]) * f1);
         ss[j] = x2 + y2;
         T1[j] = .5 * (x2 - y2);
