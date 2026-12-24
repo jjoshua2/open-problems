@@ -1434,3 +1434,32 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | BoseHubbard/square_400_P_b400_U16.8 | -401/500 | -1604/5 | BOSE-33 | ready; stronger 3×3 weighted patch |
 | BoseHubbard/square_64_P_b64_U17 | -79/100 | -1264/25 | BOSE-33 | ready; stronger 3×3 weighted patch |
 | BoseHubbard/square_100_P_b100_U20 | -33/50 | -66 | BOSE-33 | ready; stronger 3×3 weighted patch |
+
+## HEG2D-COMPACT-LARGER — 22 further finite square equal-spin improvements
+
+[Full proof method, exact witnesses, shared grid experiment, matched Gaussian controls, 10 size/stretch independent Fraction geometry/norm audits and scalar replays](https://github.com/jjoshua2/open-problems/tree/0f8b39aafd3ac7a9590e636405c8976369fc6435/research/certified-heg2d-compact-larger-square), archive `0f8b39aafd3ac7a9590e636405c8976369fc6435`. All 22 actual periodic Gamma equal-spin square N26/42/58 rows exceed strongest stored prior *and* best Gaussian control in matched radial stretch/tight norm screen; 8/8 N26, 8/8 N42, 6/6 N58, total 26/26 including prior N18. Root independently replayed all 22 exact outward floors identically, official metadata and rational totals/control gains checked. The new shared reciprocal grid evaluator was checked against 24 N18 scalar exact outcomes with identical tight norms. At rs=50, all three strongest prior shell-only rows now improve, including N58 lower −0.021967 versus prior −0.02201134 Ha/e. Minimum gain over matched Gaussian screen 66 microHa/e. Properly projected original compact Coulomb kernel with old 2D-specific 73-mode CAR witness, attributed detochenko #350635 theorem. No new distinct rows or accepted lower category. Further square and triangular geometry work separate.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_26_P_13_13_0.1 | 8688933/200000 | 112956129/100000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_0.5 | 323327/1000000 | 4203251/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_1 | -413949/1000000 | -5381337/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_10 | -20407/200000 | -265291/100000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_20 | -13323/250000 | -173199/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_30 | -9023/250000 | -117299/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_5 | -188239/1000000 | -2447107/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_26_P_13_13_50 | -5487/250000 | -71331/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_0.1 | 19965409/500000 | 419273589/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_0.5 | 19901/100000 | 417921/50000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_1 | -55123/125000 | -1157583/62500 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_10 | -25587/250000 | -537327/125000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_20 | -53377/1000000 | -1120917/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_30 | -1807/50000 | -37947/25000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_5 | -94543/500000 | -1985403/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_42_P_21_21_50 | -21963/1000000 | -461223/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_1 | -428823/1000000 | -12435867/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_10 | -3203/31250 | -92887/15625 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_20 | -53417/1000000 | -1549093/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_30 | -36157/1000000 | -1048553/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_5 | -94867/500000 | -2751143/250000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
+| HEG2D/square_58_P_29_29_50 | -21967/1000000 | -637043/500000 | HEG2D-COMPACT-LARGER | ready; original projected compact Coulomb kernel |
