@@ -52,7 +52,11 @@ def width(i):
 def uncorrelated(i):
     """energy per site without correlation"""
     if family(i) == 'Hubbard':
-        return MEANFIELD.get(i)
+        if i in MEANFIELD or sites(i) <= 400:
+            return MEANFIELD.get(i)
+        # periodic cells above 400 sites: the largest one computed with the same couplings and holes. From 128 sites up the value moves by at most 0.005 per site
+        alike = [j for j in MEANFIELD if j in byid and '_P_' in j and '_P_' in i and sites(j) >= 128 and par(j)['U'] > 0 and place(j) == place(i)]
+        return MEANFIELD[max(alike, key=sites)] if alike else None
     a, j, n = i.split('/')[1].split('_'), par(i)['J2'], sites(i)
     if a[0].startswith('square'):
         l = round(n ** .5)
@@ -289,12 +293,12 @@ def main():
                 out.append([i, '%.6f' % (fit.best[k] / u), '%.6f' % (fit.X[k] / u), '%.6f' % (fit.error(k) / u),
                             '%.2f' % (100 * (fit.best[k] - fit.X[k]) / (fit.C[k] - fit.X[k])), len(energies(i)), fit.kinds[k]])
         if name == 'Hubbard':
-            still = {r['instance_id'] for r in read('data/progress.csv') if r['verifier_can_score'] == 'True'}
+            still = {r['instance_id']: float(r['listed_energy'] or 'nan') for r in read('data/progress.csv') if r['verifier_can_score'] == 'True'}
             cells = [i for i in fit.cells if i in still and i.split('/')[1].split('_')[2] == 'P' and sites(i) >= 64]
             for recipe in ('conditioned backflow', 'conditioned backflow, response'):
                 E = fit.forecast(('VMC', recipe, 'ours'), cells)
                 for i, e in zip(cells, E.T):
-                    listed = min([v for m, (v, _) in energies(i).items() if m[2] != 'ours'], default=float('nan')); mine = energies(i).get(('VMC', recipe, 'ours'))
+                    listed = still[i]; mine = energies(i).get(('VMC', recipe, 'ours'))
                     plan.append([i, recipe, '%.5f' % listed, '%.5f' % np.median(e), '%.5f' % ((np.quantile(e, .84) - np.quantile(e, .16)) / 2), '%.2f' % (e < listed).mean(), '%.5f' % mine[0] if mine else ''])
     write('method_shares.csv', 'instance_id,best_energy,target,sigma,share_missed_percent,methods,kinds_of_state', out)
     write('cell_difficulty.csv', 'instance_id,difficulty,error_factor,methods,energy_known', hard)
