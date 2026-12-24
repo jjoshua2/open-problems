@@ -1,27 +1,27 @@
-system: "patunz Slater-Jastrow-backflow + refit blind 18 three-body + 45 extension + gated angular30 (Muse upgrade of Grok Bot entrant; angular recipe Codex)"
+system: "patunz Slater-Jastrow-backflow + capped three-electron term, 8 plane-wave shells, 5 three-body widths, SR-refitted at target (Muse upgrade)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
-harness: "agent CLIs"
+ai_model: "Muse Spark"
+harness: "Muse"
 instance: "HEG2D/square_37_P_37_0_30"
-energy_per_site: -0.031957427305
-sigma_per_site: 3.3351e-06
+energy_per_site: -0.03196030
+sigma_per_site: 1.34e-06
 sigma_method: "chains"
-samples: 1152
+samples: 49152
 state:
   framework: "jax"
-  entry_point: "qmbl-heg2d-37p30-upgrade/state.py:build"
+  entry_point: "qmbl-heg2d-37p30-refit/state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/8b86c4ee36395220f4c52c29db08b415cf62f981"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8b86c4ee36395220f4c52c29db08b415cf62f981/qmbl-heg2d-37p30-upgrade/states/square_37_P_37_0_30/params.npz"
-  checkpoint_sha256: "7d6a713e9d43e5e049cde4e03fc50339340b7ae9c5b4d6ee17479855030aee6d"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b2e0873d7906db933e16fa8a1bf9289721375fe5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b2e0873d7906db933e16fa8a1bf9289721375fe5/qmbl-heg2d-37p30-refit/states/square_37_P_37_0_30/params.npz"
+  checkpoint_sha256: "11a8c345468d2fb3951489a5157e2447f21575b5ab198b17a476ac0d0316da10"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 1.0
-  notes: "In-place upgrade (2026-12-22, Muse) of the queued Grok Bot entrant (-0.031952208 +- 3.16e-06 Ha/electron). Joint stochastic-reconfiguration refit of blind 18 three-body + 45 extension + gated angular30 coefficients (patunz 36 base parameters frozen; angular block = pair/dipole/quadrupole, gated s=2, recipe from Codex heg-periodic-fields 9c27f19), exact analytic local energies, Polyak-averaged checkpoints. Fresh paired verification: 576 parent-sampled + 576 candidate-sampled configs, exact local energies, reweighting both directions (ESS 0.994/0.993), paired gain 5.22 +- 1.07 microhartree/electron vs the queued entrant (directions 4.88 +- 1.41 and 5.56 +- 1.61). Claimed energy anchors to the queued claim minus the paired gain: -0.031957427 +- 3.34e-06 Ha/electron, 48.0 microhartree/electron below the listed patunz row (-0.03190945). Local estimate only, not a full verifier two-seed score; QMBL re-measurement decides. Compression audit on sampled configs: max B_c -3.63 at c=0.95, -71.2 at c=0.85, -4491 at c=0.08 (no worse than parent). StableHLO export check (vjp order 2) PASS, arcsinh in log form, custom calls ['lapack_dgetrf_ffi']. AI-prepared, not checked by a person."
+  cpu_core_hours: 2.0
+  notes: "In-place upgrade (2026-12-24, Muse Spark 1.3 in Muse) of this PR's previous state (claimed -0.03195743 +- 3.34e-06 Ha/electron; Q-04 verifier re-measurement -31955.48 +- 0.52 microhartree/electron). Capped three-electron SJB: patunz base (Apache-2.0), Grok Bot 57-electron rs=30 transfer, density/size-scaled to 37e rs=30, SR-refitted at target (35 params, Polyak rounds 2-5), extended to 8 plane-wave shells and 5 three-body widths (49 params) and SR-refitted (Polyak extension rounds 1-4); per-electron cap 0.5*tanh(w/0.5). Pooled energy over three fresh 128x128 banks (two reweighted ESS~0.99, one direct): -31960.30 +- 1.34 microhartree/electron chain-jackknife; banks -31964.49+-2.30, -31959.22+-2.39, direct -31957.13+-2.29; slow modes disclosed (R-hat E 1.08, log|psi| 1.19 direct bank). 50.9 below listed patunz row, 4.8 below Q-04 verifier value of previous state (~3.3 combined SE). Paired 49-vs-35 gain 2.72 +- 0.55. Local estimate only, not a full verifier two-seed score; QMBL re-measurement decides. Gates: JAX/C log|psi| parity 1.7e-13; periodicity/translation/swap <=1.1e-13; cusp 1/3; squeeze log|psi| means -573/-212/-82 (c=0.5/0.7/0.85) vs ordinary -39.4; crowded cluster/squeeze starts recover. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-17"
