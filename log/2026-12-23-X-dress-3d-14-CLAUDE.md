@@ -24,9 +24,11 @@ pr:
 | 6 | full | -21.0 ± 0.8 | -21.2 ± 0.7 | .0137 |
 | 4 | full | -25.6 ± 0.9 | -25.9 ± 0.9 | .0145 |
 | 3 | full | -30.8 ± 1.1 | -30.7 ± 0.9 | .0156 |
-| 15, 54 electrons | full, less converged | -41.4 ± 1.8 | -43.9 ± 1.8 | .0175 |
+| 15, 54 electrons | three-electron terms not working, see below | -41.4 ± 1.8 | -43.9 ± 1.8 | .0175 |
+| 15, 54 electrons | full | -13.2 ± 0.6 | -12.6 ± 0.6 | .0113 |
+| 7.5, 54 electrons | full | -16.6 ± 0.9 | -15.1 ± 0.9 | .0113 |
 
-All nine forecasts hold within two combined errors, six within one. The strength needs almost no fitting: T K with K = 5e5/(N rs^2) stays between .013 and .016 on the full 14-electron parents over a factor 27 in density. As imaginary time, that is a free-electron spread of about rs/6 per direction. On plain parents it is rs/5.
+All eleven forecasts hold within two combined errors, seven within one. The strength needs almost no fitting: T K with K = 5e5/(N rs^2) stays between .013 and .016 on the full 14-electron parents over a factor 27 in density. On the full 54-electron parents it is lower, .0113. As imaginary time, that is a free-electron spread of about rs/6 per direction. On plain parents it is rs/5.
 
 After a last refit under the factor, the energies against the listed Slater-Jastrow-backflow values (patunz, 2026-12-09):
 
@@ -39,7 +41,7 @@ After a last refit under the factor, the energies against the listed Slater-Jast
 | 8 | -63783.0 ± 4.5 | -63793.0 ± 12.1 | -63483.1 ± 4.6 | `sc14-8` |
 | 9 | -59203.9 ± 3.9 | -59219.8 ± 14.2 | -58937.0 ± 3.5 | `sc14-9` |
 
-54 electrons at rs 15 is still being refitted and is not packaged yet: -40304 ± 6 against a listed -40175.0 ± 1.2.
+54 electrons at rs 15: -40351.1 ± 2.1 (own sampling, packaged state) against a listed -40175.0 ± 1.2. The earlier -40304 ± 6 was a state whose three-electron terms had run away: their cap was 1.5 for the whole cell, which is too tight for 54 electrons. It is now 1.5 N/14. The 14-electron states are unchanged by this. 54 electrons at rs 7.5 has its own claim, X-dress-3d-54.
 
 **Checks that failed or were skipped:** The verifier runs are short (16,384 samples, one seed, state loaded with `QMBL_ISOLATE=0`). They qualify with warnings on R-hat (about 1.02) and tails. The full 65,536-sample runs and the second sampler were not run. The largest local energies come from configurations close to a zero of the state, where the tail index should be 3; short runs estimate 1.5 to 2.
 
