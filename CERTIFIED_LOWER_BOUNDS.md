@@ -1409,3 +1409,28 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG2D/square_18_P_9_9_0.5 | 25767/200000 | 231903/100000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
 | HEG2D/square_18_P_9_9_1 | -18027/40000 | -162243/20000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
 | HEG2D/square_18_P_9_9_2 | -370773/1000000 | -3336957/500000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+
+## HUB-EXT36-SMALL — direct 4×4 U2 and 6×6 U6/U8 half-filled lower bounds
+
+[Exact proof, source, pinned geometry, all numerical initialization controls and independent root replays](https://github.com/jjoshua2/open-problems/tree/762ee178f89d346715adefb1d3cc3b98b98ddd74/research/certified-hubbard-pqg-ext36-small), archive `762ee178f89d346715adefb1d3cc3b98b98ddd74`. All three fixed half-filled periodic nearest-neighbor Hubbard entries strictly improve: 4×4 U=2 lower −1.133848 vs −1.188838 (gain .054990), 6×6 U=6 −.691217 vs −.693513 (gain .002296), 6×6 U=8 −.559494 vs −.562124 (gain .002630). Ext36 axial operator structure and true full PH constraints applied directly at each finite geometry, exact rational phases and dyadic Gram/residual certificates. All raw rational outputs independently root-replayed identically; exact official metadata, finite totals and prior comparisons verified. Existing AFQMC (stochastic exact label) comparator centers not rigorous ground-energy lower. No deterministic ED result asserted; previously archived PA exact reference cannot transfer to P. Underlying detochenko #346726 PQG/CAR framework credited. No new distinct rows or official lower acceptance.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_8_2 | -141731/125000 | -283462/15625 | HUB-EXT36-SMALL | ready; direct exact witness |
+| Hubbard/square_36_P_18_8 | -279747/500000 | -2517723/125000 | HUB-EXT36-SMALL | ready; direct exact witness |
+| Hubbard/square_36_P_18_6 | -691217/1000000 | -6220953/250000 | HUB-EXT36-SMALL | ready; direct exact witness |
+
+
+## BOSE-33 — weighted nine-site Bose–Hubbard 3×3 patch, seven tighter bounds
+
+[Exact weighted patch proof, independent Python integer checker, regenerated JS proof and frozen witnesses](https://github.com/jjoshua2/open-problems/tree/690977f8a958d8665dde4f8facb67e5cdba273c8/research/certified-bose-hubbard-3x3), archive `690977f8a958d8665dde4f8facb67e5cdba273c8`. Original 3×3 enlargement of BOSE-24. Every local nearest-neighbor bond weighted 1/6 and onsite coefficient U degree/48; translated patches exactly cover physical tori, chemical shifts cancel at fixed unit filling. All 2,948,990 integer occupation rows independently checked, four analytic unbounded occupation tails from one-body row bound −17n/36 and sorted marginal onsite costs, all finite source/geometry cases. Four couplings U/t=16,16.8,17,20 improve seven existing floors by .038–.052 t/site; U/t=8.5 earlier 2×4 retained (no qualified new bound). No Fock occupation cutoff, new distinct rows, variational upper record or official lower-bound acceptance. Geometry and finite physics proved rather than importing a perturbative coefficient.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_100_P_b100_U16 | -17/20 | -85 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_64_P_b64_U16.8 | -401/500 | -6416/125 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_144_P_b144_U16.8 | -401/500 | -14436/125 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_256_P_b256_U16.8 | -401/500 | -25664/125 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_400_P_b400_U16.8 | -401/500 | -1604/5 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_64_P_b64_U17 | -79/100 | -1264/25 | BOSE-33 | ready; stronger 3×3 weighted patch |
+| BoseHubbard/square_100_P_b100_U20 | -33/50 | -66 | BOSE-33 | ready; stronger 3×3 weighted patch |

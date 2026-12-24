@@ -119,3 +119,7 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 ### Dec 24: original compact Coulomb proof transferred to 2D
 
 [Archive 6b545c8](https://github.com/jjoshua2/open-problems/tree/6b545c8acf8534715aef20e976ab7b3829a7fe43/research/certified-heg2d-compact-projected-ball): all four selected N18 equal-spin squares strictly beat historical prior and matched Gaussian controls, root fixed-witness replay identical. New projected compact kernel generalizes; newer 3D orbital ansatz failed, old 2D-specific CAR radial witness retained. Further actual square sizes N26/N42/N58 tested separately. No accepted QMBL lower class.
+
+### Dec 24: three smaller Hubbard and seven Bose–Hubbard stronger bounds
+
+[Hubbard direct proof](https://github.com/jjoshua2/open-problems/tree/762ee178f89d346715adefb1d3cc3b98b98ddd74/research/certified-hubbard-pqg-ext36-small): exact independently replayed 4×4 U2 and 6×6 U6/U8 outperform prior floors. [Bose 3×3 proof](https://github.com/jjoshua2/open-problems/tree/690977f8a958d8665dde4f8facb67e5cdba273c8/research/certified-bose-hubbard-3x3): 7 existing finite bounds tightened after 2,948,990 integer row checks and analytic all-occupation tails, independently replayed. Earlier U=8.5 Bose floor retained. These are original lower proofs, not new accepted QMBL upper records.
