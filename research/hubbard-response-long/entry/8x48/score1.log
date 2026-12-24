@@ -1,0 +1,86 @@
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 0, 28.5 min so far]
+[score] local-energy check (block 0): max |dE| 2.73e-12, pass True
+exit 143
+Traceback (most recent call last):
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+    ~~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.BufferedWriter name=6>
+BrokenPipeError: [Errno 32] Broken pipe
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 3, 52.4 min so far]
+[score] 8192 samples, 59.3 min, E_total -261.503119, sigma_total 0.0317
+exit 143
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 7, 80.5 min so far]
+[score] 16384 samples, 87.3 min, E_total -261.512959, sigma_total 0.024
+[score] 24576 samples, 113.0 min, E_total -261.500648, sigma_total 0.0222
+[score] 32768 samples, 140.2 min, E_total -261.492921, sigma_total 0.018
+exit 143
+Traceback (most recent call last):
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+    ~~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.BufferedWriter name=6>
+BrokenPipeError: [Errno 32] Broken pipe
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 14.0 h; seed 1
+[continued at block 16, 140.2 min so far]
+[score] 40960 samples, 166.0 min, E_total -261.502625, sigma_total 0.0155
+[score] 49152 samples, 191.8 min, E_total -261.503487, sigma_total 0.0156
+[score] 57344 samples, 217.9 min, E_total -261.499017, sigma_total 0.0157
+[score] 65536 samples, 245.9 min, E_total -261.508508, sigma_total 0.0114
+[score] 73728 samples, 271.9 min, E_total -261.512103, sigma_total 0.0111
+[score] 81920 samples, 298.4 min, E_total -261.508494, sigma_total 0.0111
+[score] 90112 samples, 323.3 min, E_total -261.508287, sigma_total 0.0111
+[score] 98304 samples, 350.2 min, E_total -261.509880, sigma_total 0.0111
+[score] 106496 samples, 375.1 min, E_total -261.513598, sigma_total 0.0111
+[score] 114688 samples, 397.6 min, E_total -261.516369, sigma_total 0.011
+[score] 122880 samples, 422.3 min, E_total -261.521610, sigma_total 0.0111
+[score] 131072 samples, 448.0 min, E_total -261.522515, sigma_total 0.008
+[score] E/site -0.68104822 +- 2.1e-05, status warn, qualified True, 131072 samples, 7.47 h
+exit 0
