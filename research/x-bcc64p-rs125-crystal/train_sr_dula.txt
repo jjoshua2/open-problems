@@ -1,1 +1,3 @@
 round   1 E   -6234.25 +-   2.13 sd   22.5 modes 10 q 0.0273 r 3.67e-01 rewE -6234.58 ess 1.00 trials [(np.float64(0.36687), -6234.58, np.float64(1.0)), (np.float64(0.18343), -6234.42, np.float64(1.0)), (np.float64(0.09172), -6234.34, np.float64(1.0))] acc 0.53 [1215s]
+round   2 E   -6233.40 +-   2.16 sd   21.5 modes 10 q 0.0240 r 4.16e-01 rewE -6233.71 ess 1.00 trials [(np.float64(0.41603), -6233.71, np.float64(1.0)), (np.float64(0.20801), -6233.56, np.float64(1.0)), (np.float64(0.10401), -6233.48, np.float64(1.0))] acc 0.51 [2153s]
+time limit reached, checkpoint saved

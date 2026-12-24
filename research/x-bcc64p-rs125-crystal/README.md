@@ -31,3 +31,15 @@ SR: diag/train2.py = SVD-truncated damped SR (S modes < 1e-3 eig_max dropped; me
 Round 1 from Dula (32 chains x 8 draws): E -6234.25 +- 2.13 (chain SE), sd 22.5, 10 modes kept, accepted r 0.367, reweighted E -6234.58, ESS 1.00. First round ~20 min including compiles. Resume: `MORE=1 python train2.py ckpt/sr_dula.npz N` from the research dir (script lives in diag/, run with it on path or copy up).
 
 Not done: SR convergence, fresh 64-chain VMC, crowded/compressed-start checks, 3-body term, packaging, verifier. Listed -6243.09(3), projected -6259.2 uHa/e.
+
+## Checkpoint 3 (2026-12-24 09:41 ET, Hubbard): 2-body SR rounds 2-3, capped 3-body term coded
+
+SR from Dula continued (train2.py, resumed with MORE=1 after the round-2 MAXSEC stop). In-sample energies (32 chains x 8 draws, chain SE):
+- round 1: -6234.25 +- 2.13
+- round 2: -6233.40 +- 2.16
+- round 3: -6237.66 +- 2.00
+Each round takes ~15-20 min under the shared box load. Not converged; still ~6-9 uHa/e above listed -6243.09(3).
+
+Capped 3-body: crys64_3b.py adds the bcc27-lane per-electron capped three-body term (displacements in rs units, C2 cutoff at RC=497.6 bohr, Gaussian widths 0.48/0.68/0.95/1.35 rs, vector + l=2 tensor neighbour sums, w_i = 1/2(|Zv|^2+|Zt|^2), sum_i 2 tanh(w_i/2), plus bounded scalar (f0 + S0.fs)/N on the first 4 G shells). 27 + 37 = 64 params. Check (check3b.py): with 3-body params zero, logpsi and local energy equal the 2-body ones exactly (diff 0.0). train3.py = train2 + THREE=1 (init 3-body at TBSCALE*normal, default 0.05), COLNORM=1 column-normalized SR, PCAP per-parameter move cap. Not yet trained.
+
+Resume 2-body: `MORE=1 python train2.py ckpt/sr_dula.npz N`. Start 3-body: `THREE=1 COLNORM=1 PCAP=0.05 INIT=ckpt/sr_dula.npz python train3.py ckpt/sr3b.npz N`.
