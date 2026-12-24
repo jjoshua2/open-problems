@@ -50,3 +50,20 @@ State after step 0, independent engine evaluation, 2 x 2,000 samples, seeds 31, 
 Crowded starts (0.3, 0.15 L, 8 chains) of the step-0 states are clean at all three rs (`runs/crowd_step0_rs*.log`).
 No state is below listed, so nothing further was packaged and no verifier score was run. Training continues in the background (steps 1-3);
 the watcher keeps saving each step to `train/ckpt/`.
+
+## Checkpoint 2026-12-24 12:02 EST
+The damped training runs (3 steps, 3,000 samples, damp 0.5) finished at 11:23. `step<k>` is the state saved after update k;
+`final` equals `step2` (the last iteration only evaluates). Trainer energies (training samples, 3,000 per step, 12,000 on the final line):
+
+| line | state evaluated | rs 5 | rs 10 | rs 20 |
+|---|---|---:|---:|---:|
+| 0 | theory | -79041(30) | -54282(21) | -31808(18) |
+| 1 | after step 0 | -79015(29) | -54318(20) | -31853(17) |
+| 2 | after step 1 | -79036(29) | -54331(14) | -31874(11) |
+| 3 final | after step 2 | -79035(11) | -54364(7) | -31913(7) |
+| | listed | -79090 | -54448 | -32052.4 |
+
+rs 5 stopped improving after step 0 (the step-1 model share was 0.00, with 37 low modes). rs 10 and rs 20 kept falling by about 20-40 uHa/e per step.
+Crowded starts (0.3, 0.15 L, 8 chains) are clean for step 1 and step 2 at all three rs (`runs/crowd_step1_*`, `runs/crowd_step2_*`).
+Independent evaluations started 11:29 (20,000 samples, seed 41: rs 5 steps 0-2, rs 10 and 20 steps 1-2) and 11:42 (4,000 samples, seeds 51, 52, same states).
+None had finished at 12:02; the box load average was about 40. They keep running in the background and write to /workspace/x_sc54_mid/runs/.
