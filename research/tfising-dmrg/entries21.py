@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Write the leaderboard entry folders for the sampled 21x21 states from the measurement files. python entries21.py CODE_URL BASE_URL OUT DATE h [h ...]"""
-import json, os, sys, hashlib, numpy as np
+import json, os, re, sys, hashlib, numpy as np
 code, base, out, date = sys.argv[1:5]; W = '/home/claude/w'
 for h in sys.argv[5:]:
     iid = f'TFIsing/square_441_O_{h}'; P = f'{W}/states21/square_441_O_{h}.npz'; m = [json.load(open(f'{W}/meas/{h}_{s}.json')) for s in (1, 2)]; inst = json.load(open(f'{W}/qmbl/data/TFIsing/square_441_O_{h}.json'))
-    w = [1 / x['sigma'] ** 2 for x in m]; E = sum(a * x['E'] for a, x in zip(w, m)) / sum(w); sg = sum(w) ** -.5; bar = min(r['energy'] for r in inst['rows'] if r.get('bound_type') == 'variational'); N = 441
-    z = np.load(P); npar = sum(z[k].size for k in ('J', 'W', 'B', 'b', 'c', 'a', 'm', 'd')); e, se, d = E / N, sg / N, (E - bar) / N; log = open(f'{W}/runs/w21_{h}.log').read(); hrs = (300 * 4.6 * 4) / 3600
+    w = [1 / x['sigma'] ** 2 for x in m]; E = sum(a * x['E'] for a, x in zip(w, m)) / sum(w); sg = (1 / sum(w) + 5e-5 ** 2) ** .5; bar = min(r['energy'] for r in inst['rows'] if r.get('bound_type') == 'variational'); N = 441
+    z = np.load(P); npar = sum(z[k].size for k in ('J', 'W', 'B', 'b', 'c', 'a', 'm', 'd')); e, se, d = E / N, sg / N, (E - bar) / N; log = open(f'{W}/runs/w21_{h}.log').read(); hrs = float(re.findall(r'300 E .* t (\d+) ', log)[-1]) * 4 / 3600
     f = f'{out}/submissions/{iid}/{date}_jjoshua2_jastrow-filter'; os.makedirs(f, exist_ok=True)
     note = 'The listed value is printed to five decimals per site. ' + ('The difference is larger than that rounding.' if abs(d) > 5e-6 else 'The difference is smaller than that rounding, so in physical terms the two agree.')
     open(f + '/README.md', 'w').write(f'''# Jastrow state with learned filters on {iid}
@@ -34,8 +34,9 @@ lowered the variance about twentyfold against 1e-3, at the same number of parame
 
 Our own sampling, not the official verifier: two runs with different seeds, each with 1024 chains from random spins, 512 sweeps of single flips to forget the start,
 then {m[0]['n']} samples two sweeps apart. The runs give {m[0]['E']:.5f} +- {m[0]['sigma']:.5f} and {m[1]['E']:.5f} +- {m[1]['sigma']:.5f} in the total, with split R-hat
-{m[0]['rhat']:.4f} and {m[1]['rhat']:.4f}. The error bar comes from the spread of the chain means. The energy variance is {m[0]['var']:.4f} in the total. On 48 samples our local energies agree with those
-from the verifier's operator and code to {max(x['verifier_eloc_max_difference'] for x in m):.0e} in the total. We did not run `op_verify.py score` at this size, because its sampler needs about 8e9 evaluations of
+{m[0]['rhat']:.4f} and {m[1]['rhat']:.4f}. The error bar comes from the spread of the chain means, plus 5e-5 in the total for
+single-precision rounding in our kernels, added in quadrature. The energy variance is {m[0]['var']:.4f} in the total. Against the verifier's operator and
+local-energy code in double precision, on 48 samples of each run, single local energies differ by up to {max(x['verifier_eloc_max_difference'] for x in m):.0e} and their mean by up to {max(abs(x['verifier_eloc_mean_difference']) for x in m):.0e} in the total. We did not run `op_verify.py score` at this size, because its sampler needs about 8e9 evaluations of
 log psi and we only had four CPU cores. The same code on the open 4x4 lattice passes every gate of it. `log.txt` has the training log, both measurements and `logpsi-check`.
 
 ## AI involvement
