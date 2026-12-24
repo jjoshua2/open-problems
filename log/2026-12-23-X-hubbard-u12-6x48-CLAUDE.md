@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude/project-thread-oztfqa (research/hubbard-backflow), entry branches submit-hubbard-6x48-u12-*
 commit: 8c79d997ef9e638ee002529a04a33f1dfb052697
-pr: entries written and pushed, upstream pull requests not opened yet; research in fork PR 19
+pr: upstream #197 to #203; research in fork PR 19
 ---
 
 **What I tried:** The conditioned propagator-backflow state of Q-11, trained at U = 12 on 6x16 (from the U = 8 state) at t' = 0, 0.25 and -0.25. Six 6x48 cells with t' were then built by linear interpolation of tables, pair factors and occupied projector in t', and carried to 6x48. Nothing was trained on 6x48 or at those six t'.
