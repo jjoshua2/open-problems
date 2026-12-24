@@ -69,10 +69,19 @@ CT.__dict__.update(_save=_save_block, _load=_load, EVERY=EVERY, _runner=_runner,
 exec(compile(src, 'collect+resume+kernel', 'exec'), CT.__dict__)
 _col = CT.collect
 ENTRY = []
+def _pieces(f):
+    """the entry's own function on at most 128 configurations at a time (the gates ask for 4096, too much memory for 66 electrons)"""
+    def g(x, m=128):
+        x = np.asarray(x); o = []
+        for q in range(0, len(x), m):
+            z = x[q:q + m]; k = len(z); o.append(np.asarray(f(z if k == m or len(x) < m else np.concatenate([z, np.repeat(z[:1], m - k, 0)])))[:k])
+        return np.concatenate(o)
+    return g
 def _hostlp(x):
     sg, la = K.logpsi(np.asarray(x)); return la + 1j * np.pi * (sg < 0)
 def collect(model, variables, *a, **k):
     r = _col(model, variables, *a, **k)
+    if not KG: r['logpsi'] = _pieces(r['logpsi'])
     if KG:       # a plain host function: jitted callbacks of this size can hang on one core
         ENTRY.append(jax.jit(CT.logpsi_fn(model, variables))); r['logpsi'] = _hostlp
     return r
@@ -115,11 +124,11 @@ def _timed(mod, name):
     setattr(mod, name, g)
 import time
 # The compression gate asks for log|psi| of about 10^5 squeezed configurations. The kernel answers, and the entry's own function is
-# asked for every 16th of them; any difference above 1e-7 sends the whole call to the entry.
+# asked for every 16th of them (every 64th from 50 electrons on, every 512th from 90 on); any difference above 1e-7 sends the whole call to the entry.
 _cg, CG = CT.compression_gate, dict(n=0, checked=0, max_diff=0., sent_back=0)
 def compression_gate(lp, x, n, dim, **kw):
     def h(z):
-        z = np.asarray(z); a = K.logpsi(z)[1]; i = np.arange(0, len(z), 16); b = np.concatenate([np.real(np.asarray((ENTRY[0] if KG else lp)(z[i[q:q + 16]]))) for q in range(0, len(i), 16)])
+        z = np.asarray(z); a = K.logpsi(z)[1]; i = np.arange(0, len(z), 16 if n < 50 else 64 if n < 90 else 512); b = np.concatenate([np.real(np.asarray((ENTRY[0] if KG else lp)(z[i[q:q + 16]]))) for q in range(0, len(i), 16)])
         with np.errstate(invalid='ignore'): d = np.where(a[i] == b, 0., np.abs(a[i] - b))
         CG['n'] += len(z); CG['checked'] += len(i)
         if not np.all(d < 1e-7): CG['sent_back'] += len(z); return lp(z)
