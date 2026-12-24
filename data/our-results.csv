@@ -387,3 +387,5 @@ tJ/square_64_O_h1_J0.333333,started,,,,,claims/X-hilbert-ordering-dmrg.md
 tJ/square_64_O_h8_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md
 tJ/square_64_P_h8_J0.4,entered,-0.66554215612,0.000125277136127,sampling,109,RESULTS.md
 HEG2D/square_21_P_21_0_5,entered,-0.146377057,0.000003052,own sampling,252,log/2026-12-24-X-refit-21p5-muse.md
+tJ/rectangular-6x8_48_O_h6_J0.4,entered,-0.6075265570,,deterministic,334,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
+tJ/rectangular-4x8_32_O_h4_J0.4,entered,-0.5922910583,,deterministic,335,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
