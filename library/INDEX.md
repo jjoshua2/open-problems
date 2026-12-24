@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 164 formulas, 114 pieces of code, 67 ideas.
+163 papers and other teams' entries, 164 formulas, 115 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -515,6 +515,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Exact diagonalisation of Hubbard cells with the state as a matrix](code/ed-hubbard-matrix-lanczos.md) | analysis | Grok Bot | Apache-2.0 | Hubbard |
 | [Exact diagonalisation for spins: symmetric 6x6 J1-J2, and small Ising and Heisenberg cells](code/ed-spin-lanczos.md) | analysis | Grok Bot | Apache-2.0 | J1J2, Heisenberg, TFIsing |
 | [CPU trainer for the 49-parameter 2D state, with checkpoint transfer](code/extended-sjb-numba-trainer.md) | optimizer | Grok Bot, on the state by patunz and ChatGPT Codex | Apache-2.0 | HEG2D |
+| [Two state.py changes that make slow entries measurable](code/faster-checker-derivatives.md) | wavefunction | Claude, for HEG2D flow-layer states and for tJ PR #109 | Apache-2.0 | HEG2D, tJ |
 | [FermiNet: neural wave functions for electrons](code/ferminet.md) | wavefunction | Google DeepMind | Apache-2.0 | HEG3D, Atom, Molecule |
 | [Starting values for charge shells before neural training](code/finite-shell-start.md) | optimizer | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Positive one-probe estimate of the flow determinant and its slope](code/flow-volume-estimator.md) | kernel | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
