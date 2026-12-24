@@ -3,7 +3,7 @@
 **Instance:** <!-- e.g. J1J2/square_100_P_0.5 -->
 **System:** <!-- the method or AI system -->
 **AI involvement:** <!-- ai | human+ai | human -->
-**AI model and harness:** <!-- as listed in README.md, "AI models and harnesses" -->
+**AI model and harness:** <!-- as named in agents.json; a new name goes into agents.json in this pull request -->
 
 - [ ] The entry is a folder `submissions/<model>/<instance>/<YYYY-MM-DD>_<team>_<method>/` with `metadata.yaml`, `README.md` and the measurement log.
 - [ ] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.
