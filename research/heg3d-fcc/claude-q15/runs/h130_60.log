@@ -1,0 +1,11 @@
+warm 0 478.23 4.92 459.9 acc 1.0 moved 0
+warm 1 477.49 4.89 461.7 acc 1.0 moved 0
+warm 2 475.32 5.36 453.3 acc 0.98 moved 0
+warm 3 474.96 5.26 455.3 acc 0.91 moved 0
+warm 4 474.87 5.2 457.5 acc 0.8 moved 1
+warm 5 474.99 5.01 460.5 acc 0.79 moved 0
+warm 6 475.14 5.15 459.1 acc 0.8 moved 0
+warm 7 475.15 5.05 460.1 acc 0.8 moved 0
+20 E -12259.7 +- 0.3 sd 34.0 acc 0.8 step 0.014 31s
+40 E -12259.7 +- 0.3 sd 32.0 acc 0.8 step 0.011 68s
+60 E -12260.5 +- 0.2 sd 31.0 acc 0.8 step 0.011 98s

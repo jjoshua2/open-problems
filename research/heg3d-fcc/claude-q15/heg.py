@@ -65,7 +65,7 @@ def lc_of(z):
 def transfer(g,f,power=.5):
     """start from an optimized file of another size, cell or density: functions keep their shape in r/rs, the Jastrow part scales as rs^power"""
     z=np.load(f); n0,rs0=int(z['n']),float(z['rs']); l0=lc_of(z); ns=(len(z['c'])-2*KU-NT-2*KE)//2; c=z['c']; K=[KU,KU,ns,ns,NT,KE,KE]; o=np.cumsum([0]+K); part=dict(zip(('up','ua','pc','ps','T','ep','ea'),[c[a:b] for a,b in zip(o,o[1:])])); th=np.zeros(g.B.shape[1]); sc=g.rs/rs0; am=sc**power
-    if 'nu' in z and (int(z['nu']),int(z['nd']))==(g.nu,g.nd) and abs(l0*sc/g.Lc-1)<1e-9 and ns==g.ns:   # same cell, only the density differs
+    if 'nu' in z and (int(z['nu']),int(z['nd']))==(g.nu,g.nd) and abs(sc-1)<1e-9 and ns==g.ns:   # same cell and density
         q=np.r_[am*part['up'],am*part['ua'],am*part['pc'],am*part['ps'],am*part['T']/sc**2,part['ep'],part['ea']]; q[1]=g.c0[1]+3*q[0]; q[KU+1]=g.c0[KU+1]+3*q[KU]; return np.linalg.lstsq(g.B,q-g.c0,rcond=None)[0]
     for sp in ('up','ua','ep','ea'):
         if not (g.lab==sp).any(): continue

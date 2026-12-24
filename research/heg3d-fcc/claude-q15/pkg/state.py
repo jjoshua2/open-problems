@@ -87,14 +87,14 @@ def build(instance):
         for mask in (pick, 1.0 - pick):
             f = base * mask
             for k in range(4):
-                V.append(jnp.sum(f[..., None] * d, axis=1))
+                V.append(jnp.einsum("ij,ija->ia", f, d))
                 f = f * x
         V = jnp.stack(V)                                # (8, n, 3)
         w = jnp.einsum("cia,cd,dia->i", V, params["T"], V)
         cap = params["cap"]                             # keeps crowded configurations from gaining weight
         la = la + cap * jnp.sum(jnp.tanh(w / cap))
         eta = jnp.where(same, poly(x, params["eta_same"]), poly(x, params["eta_opp"]))
-        y = r + jnp.sum(eta[..., None] * d, axis=1)
+        y = r + jnp.einsum("ij,ija->ia", eta, d)
         sign = 1.0
         for ys, mk in ((y[:nu], params["m_up"]), (y[nu:], params["m_dn"])):
             if ys.shape[0] == 0:
