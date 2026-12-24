@@ -156,3 +156,17 @@ then jumped to about -13000 at rounds 17-18. Not better than the start.
 rs 90 and rs 10, rs 30 it24 parameters transferred: rs 90 -8417.9 +- 4.8 (listed -8496(1)); rs 10 -47778.6 +- 147.4 (listed -50320(5)).
 
 No state is below its listed value. No verifier run was launched. Dense rs 1, 2, 5 and Claude's branch were not checked.
+
+## Pivot check, 2026-12-24 09:18-09:25 ET: dense rows and Claude's theory states
+
+Claude's `research/gas-pair-amplitude` was copied read-only from `fork/claude/project-thread-lvyxf2` at `bb432ce7`
+(local copy only, nothing pushed to that branch). `theory/derive.py bcc 27 0 <rs>` stops with
+`closed shells only, N_dn = N_up or 0` for rs = 0.2, 0.5, 1, 2, 3 and 5, and `bcc 27 27 1` is rejected too
+(`dense/derive_bcc27.log`). For comparison, `derive.py sc 27 0 1` runs and writes a state.
+
+Reason (`dense/shells.py`, using derive.py's own reciprocal-vector list): the bcc primitive cell has an fcc reciprocal
+lattice with shells |n|^2 = 0: 1, 2: 12, 4: 6, 6: 24, so 1 + 12 + 6 = 19 and the |n|^2 = 6 shell holds 8 of its 24 waves
+at 27 electrons. The 27th and 28th waves both have |n|^2 = 6, so the Fermi sea is open. The verifier agrees
+(`occupied_k` reports the cell as open shell). For sc, 27 = 1 + 6 + 12 + 8 is closed (27th wave |n|^2 = 4, 28th |n|^2 = 5).
+
+So no theory states were generated for the dense bcc_27_P_27_0 rows, and they were not measured here.

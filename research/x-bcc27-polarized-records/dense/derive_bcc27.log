@@ -1,0 +1,8 @@
+derive.py bcc 27 0 0.2 -> closed shells only, N_dn = N_up or 0
+derive.py bcc 27 0 0.5 -> closed shells only, N_dn = N_up or 0
+derive.py bcc 27 0 1 -> closed shells only, N_dn = N_up or 0
+derive.py bcc 27 0 2 -> closed shells only, N_dn = N_up or 0
+derive.py bcc 27 0 3 -> closed shells only, N_dn = N_up or 0
+derive.py bcc 27 0 5 -> closed shells only, N_dn = N_up or 0
+derive.py bcc 27 27 1 -> closed shells only, N_dn = N_up or 0
+derive.py sc 27 0 1 -> stars 74 12 | W/T [1. 1. 1. 1.] | repulsion [[0.988, 0.981, 0.977, 0.976, 0.975, 0.978], [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]] | lift classes 0 spread 0.0e+00 | three-electron terms hold 0.41 of what is missing
