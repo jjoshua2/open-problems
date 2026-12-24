@@ -1,7 +1,7 @@
 ---
 title: Saturating pair-Jastrow cusp forms (erf vs exponential vs polynomial cutoff)
 origin: ours
-source: pair-cusp-with-backflow
+source:
 models: HEG2D, HEG3D
 status: derived
 checked_how: exact derivatives and numeric tail moments / pair local energy, Muse 2026-12-23, O-29
@@ -36,3 +36,5 @@ muse-o29-saturating-cusp-20261223 at 83ea0c8.
 
 **Other problems** (our inference, not tested): Hubbard doublon-holon
 factors have no cusp; a saturating form there is just a range choice.
+
+The exact contact slopes are on [pair-cusp-with-backflow](pair-cusp-with-backflow.md).

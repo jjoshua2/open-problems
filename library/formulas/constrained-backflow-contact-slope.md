@@ -1,7 +1,7 @@
 ---
 title: Constraining backflow coefficients for zero like-spin contact slope
 origin: ours
-source: pair-cusp-with-backflow
+source:
 models: HEG3D, HEG2D
 status: derived
 checked_how: Muse, 2026-12-23: symbolic derivative and finite-difference check eta'(0)=0 to 2e-10 for L=4,8 (branch n08-like-spin-cusp-muse, commit f8777d5320cc79ccbdb29d274921bc4d54abf1de)

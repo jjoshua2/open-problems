@@ -13,7 +13,7 @@ added: 2026-12-23, Muse
 ---
 
 $$
-\Psi_1(x) = \big[(1+\alpha H)\Psi_0\big](x) = \Psi_0(x)\,\big(1+\alpha E_L(x)\big),
+\Psi_1(x) = \big((1+\alpha H)\Psi_0\big)(x) = \Psi_0(x)\,\big(1+\alpha E_L(x)\big),
 \qquad E_L(x)=\frac{(H\Psi_0)(x)}{\Psi_0(x)}
 $$
 
