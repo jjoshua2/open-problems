@@ -1,0 +1,39 @@
+Own sampling log, X-refit-21p5-muse (Muse, Muse Spark 1.3, Muse), 2026-12-24.
+No full verifier run; numbers below are our own direct sampling.
+
+Sampler: all-electron Metropolis, step adapted in warm-up to acceptance
+~0.45, thin 4 steps between samples, 128 chains unless stated.
+Evaluator: own C code (kernel5.c in the code folder), local energy with
+analytic gradient/Laplacian and 2D Ewald sum. Starting weights: patunz
+listed-state checkpoint for this cell (u_par, eta_par, p; c3 = 0,
+cap 0.5), sha256 2f104b91e1a6c1fae667c13dea173e8451a7c1025bde5088ae8f7cfe4798d1a9.
+Pilot at starting weights (32x256): E = -146323.2 uHa/e, sd 1050.6.
+Round 1 bank (starting weights, 128x512): E = -146373.3 +- 12.6 uHa/e
+(chain-mean SE), sd 999.3. SR step ridge 0.03, trust radius 0.03
+(standardised parameters); exact-reweighted paired gain about
+15 uHa/e on subsets (radius 0.06 was worse).
+Round 2 bank (round-1 weights, 128x512): E = -146383.6 +- 9.7, sd 874.5.
+Further SR steps (radii 0.003-0.03, ridges 0.03-3, masks all/p+c3/c3)
+gave no resolved gain by exact reweighting; a step from the
+confirmation bank (ridge 0.1, radius 0.015) gave a fresh bank
+-146368.3 +- 7.7, sd 867.5, and was not taken. Cap scan 0.25-2.0:
+negligible reweighted change.
+Fresh confirmation of round-1 weights, uniform init, warm-up 800:
+  run 1 (seed 2026122501): E = -146370.90 +- 4.55 uHa/e,
+    sd 887.2, ESS ~37,983, split R-hat E_loc
+    1.003, log|psi| 1.011, acc 0.457
+  run 2 (seed 2026122502): E = -146383.21 +- 4.07 uHa/e,
+    sd 880.3, ESS ~46,831, split R-hat E_loc
+    1.003, log|psi| 1.011, acc 0.451
+  pooled: E = -146377.06 +- 3.05 uHa/e, 524,288 samples
+  margin vs listed -146360.28 uHa/e: 16.78 uHa/e = 5.50 pooled chain SE
+Gate (fresh direct below listed by >2-3 SE, R-hat, compression/crowded,
+parity, clean export): see README.md checks.
+Export checks: state-equation parity 2.3e-14
+(128 configs, signs match); periodicity/translation/antisymmetry
+~2e-14; cusp du/dr(0)=1/3 by construction; crowded-start initial
+log|psi| mean -347 (max
+-306) vs ordinary ~9.3, dissolves;
+squeeze log|psi| means -65.3/
+-15.8/3.5
+vs ordinary 9.3, finite local energies.
