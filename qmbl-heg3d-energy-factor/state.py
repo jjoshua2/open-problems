@@ -55,7 +55,7 @@ def pairs(C, x):
     k = C.k; d = x[:, None] - x[None]; sn, cs = jnp.sin(k * d), jnp.cos(k * d); v = 1 - cs; q = 1 + v / 3 + 2 * v * v / 15; q1 = 1 / 3 + 4 * v / 15
     s0 = sn * q / k; s1 = cs * q + sn * sn * q1; s2 = k * sn * (-q + 3 * cs * q1 + sn * sn * 4 / 15); tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum(-1) / k**2
     return sn, cs, J(tau, s0, s1.sum(-1)), (s0, s1, s2)
-def cap(a): z = 1 + (a / 1.5)**6; return a * z**(-1 / 6), z**(-7 / 6), -7 * (a / 1.5)**5 / 1.5 * z**(-13 / 6)
+def cap(a, c): z = 1 + (a / c)**6; return a * z**(-1 / 6), z**(-7 / 6), -7 * (a / c)**5 / c * z**(-13 / 6)      # c = 1.5 at 14 electrons, in proportion to N
 
 
 def local(C, P, F, x, a0):
@@ -97,7 +97,7 @@ def local(C, P, F, x, a0):
     la += 2 * (v2 * ss * ss + 2 * v1 * kap + v0 * sig + q2 * ss**3 + 4 * q1 * ss * kap + q0 * ((s * s + 3 * ss[..., None]) * s1 * s1).sum(-1)).sum()
     B = b[:, None, None]; D1 = B * Z2 + E1[..., None] * I3; D2 = B[..., None] * Z3 + I3[:, None, :] * F2[..., :, :, None] + I3[None, :, :] * jnp.swapaxes(F2, -1, -2)[..., :, :, None]
     la += 2 * jnp.einsum("stw,iswac,itwac->", M(P["fv"]), D1, D1) + 2 * (1.5 * jnp.einsum("stw,iswabc,itwabc->", M(P["ft"]), D2, D2) - .5 * jnp.einsum("stw,iswc,itwc->", M(P["ft"]), jnp.einsum("iswaac->iswc", D2), jnp.einsum("iswaac->iswc", D2)))
-    front += cap(af)[0]; f, f1, f2 = cap(a); gr += f1 * ga; lap += f1 * la + f2 * (ga * ga).sum()
+    front += cap(af, 1.5 * C.N / 14)[0]; f, f1, f2 = cap(a, 1.5 * C.N / 14); gr += f1 * ga; lap += f1 * la + f2 * (ga * ga).sum()
     # moved positions
     s0, s1, s2 = X
     g = lj(jnp.einsum("wc,ijc->ijw", P["h"], ch)); fl = P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off

@@ -60,7 +60,7 @@ def pairs(C, x):
     s0 = sn * q / k; s1 = cs * q + sn * sn * q1; s2 = k * sn * (-q + 3 * cs * q1 + sn * sn * 4 / 15); tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum(-1) / k**2
     return sn, cs, J(tau, s0, s1.sum(-1)), [J(s0[..., a], s1[..., a, None] * np.eye(3)[a], s2[..., a]) for a in range(3)]
 def near(v, k): return (2 * (v * (1 + v / 6 + 2 * v * v / 45 + v**3 / 70 + 8 * v**4 / 1575 + 4 * v**5 / 2079)).sum(-1))**.5 / k  # distance to high order in v = 1 - cos
-def cap(a): z = 1 + (a / 1.5)**6; return a * z**(-1 / 6), z**(-7 / 6), -7 * (a / 1.5)**5 / 1.5 * z**(-13 / 6)
+def cap(a, c): z = 1 + (a / c)**6; return a * z**(-1 / 6), z**(-7 / 6), -7 * (a / c)**5 / c * z**(-13 / 6)      # c = 1.5 at 14 electrons, in proportion to N
 
 def local(C, P, x, a0=0.):
     """x (N,3) -> dict: log|psi|, sign, gradient (N,3), Laplacian of the log, squared gradient, potential, local energy.
@@ -86,7 +86,7 @@ def local(C, P, x, a0=0.):
             M = jnp.array([[c[0], c[2]], [c[2], c[1]]]); h = [g * b for b in basis]; hv, hg, hl = jnp.stack([b.v for b in h]), jnp.stack([b.g for b in h]), jnp.stack([b.l for b in h])
             Z = jnp.einsum("mij,ijs->mis", hv, ch); W = 2 * Z @ M; w_ = jnp.einsum("mis,ijs->mij", W, ch); a += .5 * (W * Z).sum(); z = jnp.einsum("mij,mija->ija", w_, hg); ga += z.sum(1) - z.sum(0); D = jnp.einsum("mija,ijs->misa", hg, ch)
             la += 2 * (w_ * hl).sum() + 2 * ((hg**2).sum((0, -1)) * by((M[0, 0], M[1, 1]))).sum() + 2 * jnp.einsum("misa,st,mita->", D, M, D)
-    f, f1, f2 = cap(a); val += f; gr += f1 * ga; lap += f1 * la + f2 * (ga * ga).sum()
+    f, f1, f2 = cap(a, 1.5 * C.N / 14); val += f; gr += f1 * ga; lap += f1 * la + f2 * (ga * ga).sum()
     # moved positions
     g = lj(jnp.einsum("wc,ijc->ijw", P["h"], ch)); fl = P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off
     bf = [g * X[a] + J(k * sn[..., a], (k * k * cs[..., a, None]) * np.eye(3)[a], -k**3 * sn[..., a]) * fl for a in range(3)]
