@@ -576,7 +576,7 @@ Complete [fixed and joint weighted 3×3 gauge proofs, combined standalone v4, ex
 | HEG3D/sc_114_P_57_57_1 | 11991/25000 = 0.47964 Ha | 683487/12500 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_114_P_57_57_2 | -11369/100000 = -0.11369 Ha | -648033/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_162_P_81_81_1 | 44357/100000 = 0.44357 Ha | 3592917/50000 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI; retained |
-| HEG3D/sc_246_P_123_123_1 | 5901/12500 = 0.47208 Ha | 725823/6250 | HEG3D-CAR | ready |
+| HEG3D/sc_246_P_123_123_1 | 5901/12500 = 0.47208 Ha | 725823/6250 | HEG3D-CAR | superseded by HEG3D-CAR-MULTI-N246; retained |
 
 ## Attributed finite frontier improvements: Hubbard PQG and folded square SOS
 
@@ -701,9 +701,9 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_162_P_81_81_5 | -1459/12500 = -0.11672 Ha | -118179/6250 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_162_P_81_81_10 | -7387/100000 = -0.07387 Ha | -598347/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
 | HEG3D/sc_162_P_81_81_20 | -4123/100000 = -0.04123 Ha | -333963/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI; retained |
-| HEG3D/sc_246_P_123_123_5 | -2323/20000 = -0.11615 Ha | -285729/10000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_246_P_123_123_10 | -3677/50000 = -0.07354 Ha | -452271/25000 | HEG3D-CAR-WIDE | ready |
-| HEG3D/sc_246_P_123_123_20 | -4113/100000 = -0.04113 Ha | -505899/50000 | HEG3D-CAR-WIDE | ready |
+| HEG3D/sc_246_P_123_123_5 | -2323/20000 = -0.11615 Ha | -285729/10000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI-N246; retained |
+| HEG3D/sc_246_P_123_123_10 | -3677/50000 = -0.07354 Ha | -452271/25000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI-N246; retained |
+| HEG3D/sc_246_P_123_123_20 | -4113/100000 = -0.04113 Ha | -505899/50000 | HEG3D-CAR-WIDE | superseded by HEG3D-CAR-MULTI-N246; retained |
 
 ## Original extended Hubbard PQG dual (HUB-PQG-EXT12)
 
@@ -1189,3 +1189,14 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 ## HUB-EXT28-COMPACT — complementary upper audit and weaker compact historical lower
 
 [Joint proof and credited audit](https://github.com/jjoshua2/open-problems/tree/7273375c41b63c12c782d71f1fc6fdb11028455a/research/certified-hubbard-complementary-upper), archive `7273375c41b63c12c782d71f1fc6fdb11028455a`: exact reverified compact/repaired 8×8 P, 28+28, U/t=8 lower −0.844222/site = −422111/500000 t/site, stored total −3376888/62500 t. This lower is weaker than the strongest standalone −0.844179/site and is retained only as the practical single-file certificate with credited raidwaleed upper −0.68782524/site. Independent replay and checks passed; no new instance or official acceptance. See [frontier comparison](BEST_KNOWN_COMPARISONS.md).
+
+## HEG3D-CAR-MULTI-N246 — last four finite 246-electron transfers
+
+[Proof, code, exact rational inputs, independent Fraction geometry and selected replay](https://github.com/jjoshua2/open-problems/tree/031447935ee2e1e68e158b20e5533de7c2616693/research/certified-heg3d-revised-n246), archive `031447935ee2e1e68e158b20e5533de7c2616693`. Completes the four previously untested cubic periodic Gamma N=246, 123+123 entries in the attributed revised multimode transfer. All four tightened. Shared signed reciprocal grid traversal uses exact squared distances and omits only identically zero terms, with all 23 SC14 controls unchanged. Selected witnesses independently replayed; root repeated exact 119825-point multiplicity and mode norm checks, all four source metadata/previous floors and exact totals. Previous 58 + four = 62 improvements of 72 tested, ten misses, no remaining untested row. No new distinct instances or official acceptance. The source theorem/witness is credited to detochenko #350635.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_246_P_123_123_1 | 254177/500000 | 31263771/250000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+| HEG3D/sc_246_P_123_123_5 | -22929/200000 | -2820267/100000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+| HEG3D/sc_246_P_123_123_10 | -71369/1000000 | -8778387/500000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
+| HEG3D/sc_246_P_123_123_20 | -20169/500000 | -2480787/250000 | HEG3D-CAR-MULTI-N246 | ready; attributed finite transfer |
