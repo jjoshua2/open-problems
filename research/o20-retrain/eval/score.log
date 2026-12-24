@@ -1,0 +1,10 @@
+Wed Dec 23 23:04:00 EST 2026
+a 0 True []
+a 1 True []
+b 0 False ['0_plasma-shift_120', '0_plasma-shift_64', '0_plasma-shift_24', '0_plasma-shift_decay', '0_plasma-edge_120', '0_plasma-edge_64', '0_plasma-edge_24', '0_plasma-edge_decay', '0_prior-edge_120', '0_prior-edge_64', '0_prior-edge_24', '0_prior-edge_decay', '0_shift-edge_120', '0_shift-edge_64', '0_shift-edge_24', '0_shift-edge_decay', '0_prior-shift_120', '0_prior-shift_64', '0_prior-shift_24', '0_prior-shift_decay', '0_plasma_24-120', '0_plasma_64-120', '0_ref-plasma', '0_shift_24-120', '0_shift_64-120', '0_ref-shift', '0_edge_24-120', '0_edge_64-120', '0_ref-edge', '0_prior_24-120', '0_prior_64-120', '0_ref-prior', '1_plasma-shift_120', '1_plasma-shift_64', '1_plasma-shift_24', '1_plasma-shift_decay', '1_plasma-edge_120', '1_plasma-edge_64', '1_plasma-edge_24', '1_plasma-edge_decay', '1_prior-edge_120', '1_prior-edge_64', '1_prior-edge_24', '1_prior-edge_decay', '1_shift-edge_120', '1_shift-edge_64', '1_shift-edge_24', '1_shift-edge_decay', '1_prior-shift_120', '1_prior-shift_64', '1_prior-shift_24', '1_prior-shift_decay', '1_plasma_24-120', '1_plasma_64-120', '1_ref-plasma', '1_shift_24-120', '1_shift_64-120', '1_ref-shift', '1_edge_24-120', '1_edge_64-120', '1_ref-edge', '1_prior_24-120', '1_prior_64-120', '1_ref-prior']
+b 1 True []
+c 0 True []
+c 1 True ['0_shift_24-120']
+d 0 True []
+d 1 True []
+Wed Dec 23 23:04:03 EST 2026

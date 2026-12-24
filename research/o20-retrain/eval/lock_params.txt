@@ -1,0 +1,51 @@
+Parameter-space distances between arms (retrained paths), Euclidean norm of parameter difference; init/24/64/120 (24,64,120 = mean of last 8 post-update states)
+-- training seed 0
+  plasma-shift: 0: all 0.192 shells 0.1924 hidden 0.000 | 24: all 3.280 shells 0.1520 hidden 3.276 | 64: all 5.863 shells 0.0880 hidden 5.861 | 120: all 7.309 shells 0.0594 hidden 7.308
+  plasma-edge: 0: all 0.191 shells 0.1908 hidden 0.000 | 24: all 3.505 shells 0.1508 hidden 3.501 | 64: all 5.880 shells 0.0906 hidden 5.878 | 120: all 7.091 shells 0.0640 hidden 7.090
+  plasma-prior: 0: all 0.194 shells 0.1945 hidden 0.000 | 24: all 3.591 shells 0.1600 hidden 3.586 | 64: all 6.343 shells 0.0987 hidden 6.342 | 120: all 7.685 shells 0.0654 hidden 7.683
+  shift-edge: 0: all 0.003 shells 0.0027 hidden 0.000 | 24: all 3.024 shells 0.0019 hidden 3.023 | 64: all 5.495 shells 0.0035 hidden 5.494 | 120: all 6.613 shells 0.0050 hidden 6.612
+  shift-prior: 0: all 0.015 shells 0.0148 hidden 0.000 | 24: all 2.859 shells 0.0109 hidden 2.858 | 64: all 5.604 shells 0.0113 hidden 5.601 | 120: all 6.655 shells 0.0075 hidden 6.651
+  edge-prior: 0: all 0.015 shells 0.0146 hidden 0.000 | 24: all 2.938 shells 0.0119 hidden 2.938 | 64: all 4.973 shells 0.0088 hidden 4.971 | 120: all 5.922 shells 0.0039 hidden 5.920
+  plasma: shell coeffs at init [-0.482, -0.2334, -0.1064, -0.0763, -0.0268, -0.0203, -0.0147, -0.0115]
+  plasma: shell coeffs at 120  [-0.5952, -0.3107, -0.1382, -0.0881, -0.0299, -0.0156, -0.0129, -0.004]
+  shift: shell coeffs at init [-0.613, -0.3591, -0.1612, -0.1082, -0.0308, -0.0212, -0.0134, -0.0054]
+  shift: shell coeffs at 120  [-0.6067, -0.3631, -0.159, -0.1019, -0.0289, -0.0195, -0.0122, -0.0037]
+  edge: shell coeffs at init [-0.6121, -0.3582, -0.1602, -0.1072, -0.0299, -0.0202, -0.0125, -0.0044]
+  edge: shell coeffs at 120  [-0.608, -0.3679, -0.1596, -0.1019, -0.0283, -0.0192, -0.0117, -0.0035]
+  prior: shell coeffs at init [-0.6046, -0.3705, -0.1612, -0.1065, -0.0295, -0.0192, -0.012, -0.0025]
+  prior: shell coeffs at 120  [-0.6117, -0.3684, -0.16, -0.1018, -0.0276, -0.0185, -0.0113, -0.0036]
+-- training seed 1
+  plasma-shift: 0: all 0.192 shells 0.1924 hidden 0.000 | 24: all 3.415 shells 0.1469 hidden 3.410 | 64: all 6.239 shells 0.0842 hidden 6.238 | 120: all 7.698 shells 0.0602 hidden 7.696
+  plasma-edge: 0: all 0.191 shells 0.1908 hidden 0.000 | 24: all 3.333 shells 0.1447 hidden 3.328 | 64: all 6.187 shells 0.0801 hidden 6.186 | 120: all 7.809 shells 0.0573 hidden 7.808
+  plasma-prior: 0: all 0.194 shells 0.1945 hidden 0.000 | 24: all 3.281 shells 0.1484 hidden 3.276 | 64: all 5.743 shells 0.0797 hidden 5.741 | 120: all 7.153 shells 0.0547 hidden 7.152
+  shift-edge: 0: all 0.003 shells 0.0027 hidden 0.000 | 24: all 2.750 shells 0.0037 hidden 2.750 | 64: all 5.200 shells 0.0067 hidden 5.200 | 120: all 6.782 shells 0.0089 hidden 6.781
+  shift-prior: 0: all 0.015 shells 0.0148 hidden 0.000 | 24: all 2.806 shells 0.0085 hidden 2.806 | 64: all 5.122 shells 0.0083 hidden 5.121 | 120: all 6.393 shells 0.0113 hidden 6.391
+  edge-prior: 0: all 0.015 shells 0.0146 hidden 0.000 | 24: all 2.791 shells 0.0113 hidden 2.791 | 64: all 5.030 shells 0.0031 hidden 5.029 | 120: all 6.583 shells 0.0037 hidden 6.583
+  plasma: shell coeffs at init [-0.482, -0.2334, -0.1064, -0.0763, -0.0268, -0.0203, -0.0147, -0.0115]
+  plasma: shell coeffs at 120  [-0.6063, -0.3129, -0.1393, -0.0918, -0.0296, -0.0158, -0.0126, -0.0039]
+  shift: shell coeffs at init [-0.613, -0.3591, -0.1612, -0.1082, -0.0308, -0.0212, -0.0134, -0.0054]
+  shift: shell coeffs at 120  [-0.6095, -0.368, -0.1604, -0.1025, -0.0281, -0.0199, -0.0116, -0.0036]
+  edge: shell coeffs at init [-0.6121, -0.3582, -0.1602, -0.1072, -0.0299, -0.0202, -0.0125, -0.0044]
+  edge: shell coeffs at 120  [-0.6012, -0.3653, -0.1593, -0.1018, -0.0281, -0.0186, -0.0115, -0.0036]
+  prior: shell coeffs at init [-0.6046, -0.3705, -0.1612, -0.1065, -0.0295, -0.0192, -0.012, -0.0025]
+  prior: shell coeffs at 120  [-0.5999, -0.3621, -0.1593, -0.1027, -0.0283, -0.0194, -0.0118, -0.0034]
+
+Training-batch energy (history col 0, uHa/e) at selected updates, and pressure score (col 2)
+  seed0 plasma u1:-19718.1 u8:-19720.7 u24:-19781.7 u64:-19804.0 u120:-19796.0  pressure120 -55.2
+  seed0 shift  u1:-19792.6 u8:-19796.4 u24:-19803.7 u64:-19807.2 u120:-19808.9  pressure120 -56.1
+  seed0 edge   u1:-19799.0 u8:-19808.2 u24:-19806.6 u64:-19806.7 u120:-19804.7  pressure120 -56.4
+  seed0 prior  u1:-19796.0 u8:-19807.5 u24:-19796.0 u64:-19810.3 u120:-19795.4  pressure120 -56.4
+  seed1 plasma u1:-19721.5 u8:-19761.3 u24:-19800.3 u64:-19792.4 u120:-19809.8  pressure120 -55.9
+  seed1 shift  u1:-19802.0 u8:-19808.3 u24:-19799.5 u64:-19795.4 u120:-19811.0  pressure120 -56.5
+  seed1 edge   u1:-19797.7 u8:-19790.4 u24:-19795.2 u64:-19802.2 u120:-19807.3  pressure120 -56.1
+  seed1 prior  u1:-19799.5 u8:-19807.7 u24:-19798.5 u64:-19803.5 u120:-19797.5  pressure120 -56.2
+
+Shell-coefficient difference plasma minus shift, per shell (init, 24, 64, 120):
+  seed0 step   0: [0.1309, 0.1257, 0.0548, 0.0318, 0.004, 0.0008, -0.0013, -0.0061]
+  seed0 step  24: [0.0906, 0.1115, 0.0434, 0.0235, 0.0019, 0.0023, -0.0008, -0.0035]
+  seed0 step  64: [0.0349, 0.0737, 0.0283, 0.0167, -0.0003, 0.0042, -0.0006, -0.0008]
+  seed0 step 120: [0.0116, 0.0525, 0.0208, 0.0138, -0.001, 0.0039, -0.0007, -0.0003]
+  seed1 step   0: [0.1309, 0.1257, 0.0548, 0.0318, 0.004, 0.0008, -0.0013, -0.0061]
+  seed1 step  24: [0.0841, 0.1102, 0.0428, 0.0226, 0.0018, 0.0028, -0.001, -0.0031]
+  seed1 step  64: [0.0255, 0.0737, 0.0281, 0.0142, -0.0003, 0.0033, -0.0011, -0.0008]
+  seed1 step 120: [0.0032, 0.0551, 0.021, 0.0107, -0.0016, 0.0041, -0.001, -0.0003]
