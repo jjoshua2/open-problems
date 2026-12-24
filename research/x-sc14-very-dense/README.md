@@ -33,3 +33,19 @@ Exact energies: research/record-book/gas3d/exact.csv (commit 9bbef903).
 
 logpsi-check (verifier v1.14.3) passes on all six packaged states (`verify/logpsi_<rs>.log`).
 Verifier v1.14.3 score, seed 1, 65,536 samples: started on all six at 05:45-05:48 EST, still running at 06:08 EST (rs 0.7 at 32,768/65,536; others 24,576-28,672/65,536), about 25 samples/s under the shared load. PIDs 1846849 (0.7), 1849602 (0.6), 1849772 (0.4), 1849709 (0.3), 1849784 (0.2), 1849835 (0.1). Outputs will be `verify/score_<rs>_seed1.json`.
+
+## Final 2026-12-24 06:35 EST (Hubbard): all six verifier scores finished
+
+Verifier v1.14.3 score, seed 1, 65,536 samples, all finished 06:25-06:28 EST. Energies Ha/e, SE in parentheses in the last digits. Listed SE is the listed sigma_total / 14. Exact: research/record-book/gas3d/exact.csv (fork/claude/project-thread-lvyxf2, commit 9bbef903), coupled cluster with scaled triples.
+
+| Cell | Verifier E/e (Ha/e) | Listed (Ha/e) | Below listed (uHa/e) | SE of margin | Exact (Ha/e) | Above exact (uHa/e) | status | qualified | max split R-hat | Hill index |
+|---|---|---|---:|---:|---|---:|---|---|---:|---:|
+| rs 0.7 | 1.51275113(10006) | 1.51500656(12723) | 2255.4 | 13.93 | 1.51225026 | 500.9 +- 102.0 | warn | True | 1.0044 | 2.87 |
+| rs 0.6 | 2.21560890(15867) | 2.21813027(16157) | 2521.4 | 11.13 | 2.21488509 | 723.8 +- 159.6 | warn | True | 1.0045 | 2.91 |
+| rs 0.4 | 5.67693322(21668) | 5.68202367(130359) | 5090.5 | 3.85 | 5.67616479 | 768.4 +- 216.9 | warn | True | 1.0030 | 2.97 |
+| rs 0.3 | 10.69539783(25591) | 10.69814504(33944) | 2747.2 | 6.46 | 10.69521435 | 183.5 +- 256.0 | warn | True | 1.0032 | 2.76 |
+| rs 0.2 | 25.40520227(38837) | 25.41102697(69153) | 5824.7 | 7.34 | 25.40487424 | 328.0 +- 388.4 | warn | True | 1.0033 | 2.55 |
+| rs 0.1 | 106.90030090(96434) | 106.92948866(260957) | 29187.8 | 10.49 | 106.90006366 | 237.2 +- 964.3 | warn | True | 1.0029 | 2.85 |
+
+All six are below the listed value by more than 3 combined SE (beats_qmbl_bar and beats_project_bar True on all six). status is warn only because of the tails gate (Hill tail index 2.55-2.97, a warning, not a failure); every other sampling gate (chains, rhat, ess, sigma_agreement, thermalisation, acceptance, modes) passes, frozen chains 0, high-log|psi| chain fraction 0, and all nine physics gates (madelung, kinetic_paths, kinetic_estimators, continuity, gradient, compression, repeat, antisymmetry, twist) pass on all six. No value lies below the exact estimate.
+Outputs: verify/score_<rs>_seed1.json and .log. Research only, no upstream PR.
