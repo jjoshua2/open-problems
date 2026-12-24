@@ -17,12 +17,21 @@ T=collections.defaultdict(list)     # id -> (rank rule, target, sigma, note)
 def add(i,rule,e,s,note):
     if i in best and e<=best[i][0]+1e-12: T[i].append((RANK[rule],rule,e,s,note))
 REF={('extrapolated',m) for m in('FCIQMC','CCSDTQ','CCSDTQ5','DMRG','VMC','SBDMRG','MRCI+Q','MRCI-F12+Q','FCI','ph-AFQMC','Power-Lanczos')}|{('approximate','Transcorrelated FCIQMC'),('projected','ph-AFQMC')}
+# what a published extrapolation is worth, as a share of the error of the paper's best state (extrap.py: 23 VMC and 8 DMRG values with an exact answer)
+MISS={'VMC':.3,'Power-Lanczos':.3,'DMRG':.5,'SBDMRG':.5}
+def spread(r,rows):
+    """Error of a listed reference. The quoted error of an extrapolation is usually too small."""
+    s=r['s'] or 0
+    if r['bt']!='extrapolated' or r['method'] not in MISS: return s
+    same=[q['E'] for q in rows if q['bt']=='variational' and q['ref']==r['ref'] and not q['flag'] and q['method'].split('-')[0]==r['method'].split('-')[0]]
+    return max(s,MISS[r['method']]*(min(same)-r['E'])) if same else s
 for i in best:
     if i not in byid: continue
     gas=fam(i).startswith('HEG'); rs=(byid[i][0]['params'] or {}).get('rs')
-    c=[(r['E']*k4[i],(r['s'] or 0)*k4[i],r['method']+(' '+str(r['detail'])[:0])) for r in byid[i] if (r['bt'],r['method']) in REF and not (gas and r['method']=='ph-AFQMC' and rs and rs>2) and not(fam(i)=='Hchain' and r['method']=='ph-AFQMC' and r['bt']=='projected')]
+    c=[(r['E']*k4[i],spread(r,byid[i])*k4[i],r['method']+(' '+str(r['detail'])[:0])) for r in byid[i] if (r['bt'],r['method']) in REF and not (gas and r['method']=='ph-AFQMC' and rs and rs>2) and not(fam(i)=='Hchain' and r['method']=='ph-AFQMC' and r['bt']=='projected')]
+    c=[x for x in c if x[0]<=best[i][0]+1e-12]      # a reference above the best state on record is too high
     if c:
-        # the reference with the smallest quoted error, exact-like methods first
+        # the reference with the smallest error, exact-like methods first
         order=lambda x:(0 if any(q in x[2] for q in('FCIQMC','CCSDTQ','FCI','DMRG')) else 1, x[1] or 1)
         c.sort(key=order); add(i,'near-exact reference',c[0][0],c[0][1],c[0][2])
 for r in pickle.load(open('data/room.pkl','rb')):
@@ -66,6 +75,7 @@ for l in open('data/size_rule.txt'):
     m=re.search(r'e (\S+)  room >= (\S+) = (\S+)%  (\S+)\s+(\S+)$',l.rstrip())
     if not m or m[4]=='exact' or 'n=1.0' in key: continue
     N=int(re.search(r'N (\d+)',l)[1])
+    if 'pyrochlore' in m[5]: continue          # boxes two cells wide (64, 96, 192 sites) lie lower than the cubic ones, so one size law can't hold them all
     if N>=96 and float(m[2])>1e-4: add(m[5],'size law',float(m[1])-float(m[2]),0,'neighbouring lattice sizes')
 for l in open('data/audit2.txt'):
     m=re.search(r'E/N (\S+) \+- \S+ \((.*) (\S+/\S+)\) room >= (\S+) per',l)
@@ -73,6 +83,7 @@ for l in open('data/audit2.txt'):
 for rs,e in {4:-82770,6:-74530,7:-68984,8:-63851,9:-59267,30:-23012,40:-17869,60:-12397,70:-10764,80:-9517,90:-8532}.items():
     add('HEG3D/sc_14_P_7_7_%g'%rs,'curve in rs',e*1e-6,0,'smooth curve through the best published states')
 for i,e,s in (('HEG3D/sc_54_P_27_27_5',-.079136,1.3e-5),('HEG3D/sc_54_P_27_27_10',-.054507,7e-6),('HEG3D/sc_54_P_27_27_20',-.032101,9e-6)): add(i,'lines cross',e,s,'two guide states, variational and fixed-node energies')
+for i in ('Heisenberg/pyrochlore-3x3x3_108_P','Heisenberg/pyrochlore-4x4x4_256_P'): add(i,'size law',-.4925,5e-4,'published extrapolated values at 128, 432 and 1024 sites, -0.4928 to -0.4921')
 add('ShastrySutherland/square_256_P_J0.7_Jd1','size law',-0.383182,0,'6x6 exact and 12x12')
 from heg_table import bulk
 def ecorr(i):

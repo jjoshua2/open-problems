@@ -11,6 +11,8 @@ def lam(dim,rs,z):
     return l0+(l1-l0)*z*z
 P={r['instance_id']:r for r in csv.DictReader(open('data/progress.csv'))}
 C={r['instance_id']:r for r in csv.DictReader(open('data/cells.csv'))}
+# energies of states whose three-body factor has no upper limit: no bounds, but good estimates of what a trained state reaches
+EST={r['instance_id']:float(r['energy'])*1e6 for r in csv.DictReader(open('estimates.csv'))}
 from smooth import smooth
 need=collections.defaultdict(set)
 for i,c in C.items():
@@ -35,17 +37,16 @@ for i,c in C.items():
     if not closed or N>300: continue
     cand=[]
     if c['best_variational']: cand.append((float(c['best_variational'])/N,float(c['bv_sigma'] or 0)/N,'listed '+c['bv_method'][:18]))
-    if c['our_best_total']: cand.append((float(c['our_best_total'])/N,float(c['our_sigma'] or 0)/N,'ours'))
     q=P.get(i)
     if q and q['our_energy']: cand.append((float(q['our_energy']),float(q['our_sigma'] or 0),'ours '+q['stage']))
     t,x,co=bulk(dim,rs,z); dT=1e6*(T0/rs**2-t); s=SM[(dim,c['lattice'],N,round(z,4))][rs]; L=lam(dim,rs,z); base=1e6*(t+x+co)+s+L*dT
     pr=(float(c['best_projected'])/N*1e6-base,float(c['bp_sigma'] or 0)/N*1e6,c['bp_method'][:16]) if c['best_projected'] else None
     b=min(cand) if cand else None
-    rows.append(dict(id=i,dim=dim,lat=c['lattice'],N=N,z=round(z,3),rs=rs,E=b and b[0]*1e6,s=b and b[1]*1e6,src=b and b[2],rest=b and b[0]*1e6-base,proj=pr,dT=dT,L=L,base=base,ec=1e6*co,open=c['solved']!='True'))
+    rows.append(dict(id=i,dim=dim,lat=c['lattice'],N=N,z=round(z,3),rs=rs,E=b and b[0]*1e6,s=b and b[1]*1e6,src=b and b[2],rest=b and b[0]*1e6-base,est=EST[i]-base if i in EST else None,proj=pr,dT=dT,L=L,base=base,ec=1e6*co,open=c['solved']!='True'))
 G=collections.defaultdict(list)
 for r in rows: G[(r['dim'],r['rs'],r['z'])].append(r)
 for k,L in G.items():
-    big=[r['rest'] for r in L if r['rest'] is not None and r['N']>=(26 if r['z']<.99 else 19)]
+    big=[min(v for v in (r['rest'],r['est']) if v is not None) for r in L if (r['rest'],r['est'])!=(None,None) and r['N']>=(26 if r['z']<.99 else 19)]
     line=min(big) if big else None
     for r in L: r['line']=line; r['room']=None if (line is None or r['rest'] is None) else r['rest']-line; r['ncell']=len(big)
 pickle.dump(rows,open('data/room.pkl','wb'))

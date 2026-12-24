@@ -1,20 +1,40 @@
-import sys
-from groups import *
+"""How far can a published zero-variance (or zero-truncation) extrapolation be trusted as a target?
+
+For every problem with an exact answer: the miss of the extrapolated value, against the error of the best state of the same paper and
+method. A miss of 0.2 means that the extrapolation removed 80% of the remaining error."""
+import collections
+import math
+
 import numpy as np
-res=[]
-for i,rr in byid.items():
-    I=INF[i]; ex=I['ex']
-    if ex is None: continue
-    r0=rr[0]; N=r0['N']; u=0.25 if r0['model'] in('Heisenberg','J1J2','ShastrySutherland','Kitaev') else 1.0
-    for r in rr:
-        if r['bt']!='extrapolated': continue
-        # best variational row of the same reference
-        same=[q for q in rr if q['bt']=='variational' and q['ref']==r['ref'] and not q['flag'] and q['method'].split('-')[0]==r['method'].split('-')[0]]
-        d=(r['E']-ex['E'])*u/N; s=math.hypot(r['s'] or 0,ex['s'] or 0)*u/N
-        dv=(min(q['E'] for q in same)-ex['E'])*u/N if same else None
-        res.append((r0['model'],i,r['method'],r['ansatz'],str(r['detail'])[:50],d,s,dv,r['flag'],str(r['ref'])[:28],ex['method']))
-res.sort()
-for x in res: print('%-10s %-36s %-7s %-10s err %+.2e +- %.1e  room %s  ratio %s %s| %s | ex:%s'%(x[0],x[1].split('/')[1],x[2],x[3],x[5],x[6],'%.2e'%x[7] if x[7] is not None else None,'%.2f'%(x[5]/x[7]) if x[7] else None,x[8] or '',x[9],x[10]))
-v=[x for x in res if x[7] and x[7]>0]
-r=np.array([x[5]/x[7] for x in v]); print(len(res),len(v),'median ratio',np.median(r),'frac below exact',np.mean(r<0))
-sig=[x for x in res if abs(x[5])>2*x[6]]; print('2-sigma off:',len(sig),'below',sum(x[5]<0 for x in sig))
+
+from groups import INF, byid
+
+SPIN_HALF = ('Heisenberg', 'J1J2', 'ShastrySutherland', 'Kitaev')      # listed with Pauli matrices, shown here with S·S
+
+
+def cases(smallest_error=1e-6):
+    for name, rows in byid.items():
+        exact = INF[name]['ex']
+        if exact is None:
+            continue
+        unit = (0.25 if rows[0]['model'] in SPIN_HALF else 1.0) / rows[0]['N']
+        for r in rows:
+            if r['bt'] != 'extrapolated':
+                continue
+            family = r['method'].split('-')[0]
+            same = [q['E'] for q in rows if q['bt'] == 'variational' and q['ref'] == r['ref'] and not q['flag'] and q['method'].split('-')[0] == family]
+            if not same or (min(same) - exact['E']) * unit < smallest_error:
+                continue
+            sigma = math.hypot(r['s'] or 0, exact['s'] or 0) * unit
+            yield name, family, str(r['ref'])[:40], (min(same) - exact['E']) * unit, (r['E'] - exact['E']) * unit, sigma
+
+
+if __name__ == '__main__':
+    groups = collections.defaultdict(list)
+    for name, family, paper, error, miss, sigma in sorted(cases()):
+        print('%-42s %-5s error of the state %.1e  miss of the extrapolation %+.1e +- %.0e  ratio %+.2f | %s' % (name, family, error, miss, sigma, miss / error, paper))
+        groups[family].append((miss / error, abs(miss) / sigma if sigma else math.inf, paper))
+    for family, v in groups.items():
+        ratio = np.array([x[0] for x in v])
+        print('%s: %d values from %d papers, median |miss| / error %.2f, nine in ten below %.2f, %d below the exact energy, %d within two of their own error bars'
+              % (family, len(v), len({x[2] for x in v}), np.median(abs(ratio)), np.percentile(abs(ratio), 90), (ratio < 0).sum(), sum(x[1] < 2 for x in v)))

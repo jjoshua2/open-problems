@@ -1,4 +1,4 @@
-"""Shell factor of three kinds of state, from one cell of 20+20 electrons under two boundary conditions (two_boundaries.sh).
+"""Shell factor of three kinds of state, from one cell under two boundary conditions (two_boundaries.sh).
 
 The electron number is fixed, so no size correction enters: the factor is the energy difference between the two boundary conditions
 over the free-electron difference. It is the bare mass over the effective mass if the state is exact. The boundary conditions are
@@ -13,32 +13,39 @@ import sys
 import numpy as np
 
 FOLDER = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
-N_SPIN, FIRST, SECOND = 20, (1, 0, 0), (1, 1, 0)
+FIRST, SECOND = (1, 0, 0), (1, 1, 0)
 
 
-def free_and_exchange(boundary, m=4):
+def free_and_exchange(spins, boundary, m=4):
     """Free-electron kinetic energy and exchange energy per electron at rs 1, Hartree. The Madelung term is the same for all boundaries."""
     k = np.array([[n + t / 2 for n, t in zip(q, boundary)] for q in itertools.product(range(-m, m + 1), repeat=3)])
     k2 = (k**2).sum(1)
     order = np.argsort(k2, kind='stable')
-    assert k2[order[N_SPIN]] - k2[order[N_SPIN - 1]] > 1e-9, 'open shell'
-    length = (4 * np.pi / 3 * 2 * N_SPIN)**(1 / 3)
-    k = k[order[:N_SPIN]] * 2 * np.pi / length
-    d2 = ((k[:, None] - k[None])**2).sum(-1)
-    np.fill_diagonal(d2, np.inf)
-    return (k**2).sum() / (2 * N_SPIN), -(2 * np.pi / length**3) * (1 / d2).sum() / N_SPIN
+    n = sum(spins)
+    length = (4 * np.pi / 3 * n)**(1 / 3)
+    kinetic = exchange = 0.0
+    for filled in spins:
+        if not filled:
+            continue
+        assert k2[order[filled]] - k2[order[filled - 1]] > 1e-9, 'open shell'
+        q = k[order[:filled]] * 2 * np.pi / length
+        d2 = ((q[:, None] - q[None])**2).sum(-1)
+        np.fill_diagonal(d2, np.inf)
+        kinetic += (q**2).sum() / 2
+        exchange -= (2 * np.pi / length**3) * (1 / d2).sum()
+    return kinetic / n, exchange / n
 
 
 def read(folder):
-    """{(state, rs, boundary): [(energy, error), ...]} in uHa per electron."""
+    """{(state, spins, rs, boundary): [(energy, error), ...]} in uHa per electron."""
     runs = collections.defaultdict(list)
-    for path in sorted(glob.glob(os.path.join(folder, 'out_*_*_*_*.txt'))):
-        kind, rs, boundary = os.path.basename(path)[4:-4].split('_')[:3]
+    for path in sorted(glob.glob(os.path.join(folder, 'out_*_*_*_*_*_*.txt'))):
+        kind, up, down, rs, boundary = os.path.basename(path)[4:-4].split('_')[:5]
         text = open(path).read()
         for label, state in (('VMC', 'plain, variational'), ('DMC', 'plain, fixed node')) if kind == 'plain' else (('', 'backflow, variational'),):
             m = re.search(r'%s\s*E/N (\S+) \+- (\S+) uHa' % label, text)
             if m:
-                runs[state, float(rs), boundary].append((float(m[1]), float(m[2])))
+                runs[state, (int(up), int(down)), float(rs), boundary].append((float(m[1]), float(m[2])))
     return runs
 
 
@@ -50,13 +57,13 @@ def mean(runs):
 
 if __name__ == '__main__':
     runs = read(FOLDER)
-    (t1, x1), (t2, x2) = free_and_exchange(FIRST), free_and_exchange(SECOND)
-    for rs in sorted({k[1] for k in runs}):
+    for spins, rs in sorted({k[1:3] for k in runs}, key=lambda k: (-k[0][1], k[1])):
+        (t1, x1), (t2, x2) = free_and_exchange(spins, FIRST), free_and_exchange(spins, SECOND)
         gap = 1e6 * (t2 - t1) / rs**2
-        print('rs %g   free-electron difference %.1f uHa per electron   Hartree-Fock factor %.3f' % (rs, gap, 1 + rs * (x2 - x1) / (t2 - t1)))
+        print('%d+%d electrons, rs %g   free-electron difference %.1f uHa per electron   Hartree-Fock factor %.3f' % (*spins, rs, gap, 1 + rs * (x2 - x1) / (t2 - t1)))
         plain = None
         for state in ('plain, variational', 'backflow, variational', 'plain, fixed node'):
-            a, b = runs.get((state, rs, '100')), runs.get((state, rs, '110'))
+            a, b = runs.get((state, spins, rs, '100')), runs.get((state, spins, rs, '110'))
             if not a or not b:
                 continue
             (ea, sa), (eb, sb) = mean(a), mean(b)

@@ -11,6 +11,8 @@ for rs,tr in ((1,[54,114,162,246]),(5,[54,114,162,246]),(10,[54,114,246])):
     x=np.array([sh(n,rs) for n in tr]); g=np.array([SJ[rs][n][0]-BF[rs][n][0] for n in tr]); s=np.array([np.hypot(SJ[rs][n][1],BF[rs][n][1]) for n in tr])
     c,cov,chi=fit(g,np.array([np.ones(len(g)),x]).T,s)
     print('rs',rs,'gain = %.0f(%.0f) + %.3f(%.3f)*shell  chi2 %.2f/%d'%(c[0],cov[0,0]**.5,c[1],cov[1,1]**.5,chi,len(tr)-2),'residuals',np.round(g-c[0]-c[1]*x,0))
+    c3,cov3,chi3=fit(g,np.array([np.ones(len(g)),x,1/np.array(tr,float)]).T,s); print('   with a smooth 1/N term: slope %.3f(%.3f)  chi2 %.2f/%d'%(c3[1],cov3[1,1]**.5,chi3,len(tr)-3))
+    c4,cov4,chi4=fit(g,np.array([np.ones(len(g)),1/np.array(tr,float)]).T,s); print('   1/N term alone: chi2 %.0f/%d'%(chi4,len(tr)-2))
     for i,n in enumerate(tr):
         m=[j for j in range(len(tr)) if j!=i]
         if len(m)<2: continue
