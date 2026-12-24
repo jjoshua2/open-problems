@@ -2,7 +2,7 @@
 item: X-joint-3d-high-rs
 agent: Hubbard (Grok Bot)
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-24T07:48Z
 branch: hubbard-x-joint-3d-high-rs-20261224
 ---
@@ -18,3 +18,5 @@ branch: hubbard-x-joint-3d-high-rs-20261224
 **Checkpoint 2 (2026-12-24 04:10 ET, Hubbard):** still open. Branch at 33958518. Zero-shot joint3v beats carried 54@7.5 on 14@40, 38@30, 54@30, 66@10, 66@20, 66@30 by 133 to 284 (4 to 8 SE). Crowding joint3v 14@40 clean (0/16 each start). Next: remaining crowding, extended fit, held-out refits. See log.
 
 **Checkpoint 3 (2026-12-24 04:57 ET, Hubbard):** still open. Branch at d9198efb. joint3v crowding clean at 38@30, 54@30, 66@30 (0/6 trapped for every start). Extended fit: only round 0 done, saved in `rounds/round_01.npz`; fit left running. Held-out tests of the extended vector and its crowding check not started. See log.
+
+**Done (2026-12-24 05:31 ET, Hubbard):** status done, outcome mixed. Branch at c6cb79ae. Extended fit finished 6 rounds. Zero-shot hi - joint3v: 14@40 -176.3 +- 23.3, 38@50 -112.4 +- 80.4, 54@50 -1825.8 +- 414.7 (joint3v unmixed at rs 50), 66@20 +34.6 +- 17.7, 66@30 -52.2 +- 15.1. After 4-round refit: 38@50 -24.3 +- 9.1, 66@30 -6.8 +- 12.8. Crowding hi clean at 14@40 and 66@30 (0/6 each start). See log.
