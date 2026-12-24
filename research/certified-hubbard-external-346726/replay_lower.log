@@ -1,0 +1,17 @@
+  23.0 s  9195+23021 variables, 702 equalities, blocks [62, 62, 20, 20]
+  57.1 s  iteration 500: energy per site -0.847444 (approximate)
+  86.2 s  iteration 1000: energy per site -0.847935 (approximate)
+ 120.6 s  iteration 1500: energy per site -0.848150 (approximate)
+ 151.5 s  iteration 2000: energy per site -0.848280 (approximate)
+ 186.4 s  iteration 2500: energy per site -0.848236 (approximate)
+ 186.7 s  dual value -0.84815665, loss from positivity 2.1e-03, residual 3.8e-08, rounding 2.5e-08
+candidate 0 -0.8502812656508365
+ 187.1 s  dual value -0.84825958, loss from positivity 3.7e-04, residual 3.8e-08, rounding 2.5e-08
+candidate 1 -0.8486291888010322
+ 187.5 s  dual value -0.84834329, loss from positivity 2.1e-05, residual 3.8e-08, rounding 2.5e-08
+candidate 2 -0.8483643274771439
+ 188.0 s  dual value -0.84843013, loss from positivity 2.1e-06, residual 3.8e-08, rounding 2.5e-08
+candidate 3 -0.8484323141294612
+ 188.5 s  dual value -0.84854680, loss from positivity 2.0e-06, residual 3.7e-08, rounding 2.5e-08
+candidate 4 -0.8485489109148174
+{"lower": "-0.848365", "raw": -0.8483643274771439, "seconds": 188.5210781097412, "rss_kib": 401620}
