@@ -277,3 +277,29 @@ Independent replay: all proofs were run again from an exported copy; logs in [`r
 | ShastrySutherland/square_256_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -7468704/15625 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
 | ShastrySutherland/square_324_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -18905157/31250 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
 | ShastrySutherland/square_64_P_J0.8_Jd1 | -233397/500000 = -0.4667940 S.S per site | -1867176/15625 (Pauli) | MAG `ss8_4x4_00_r5` | ready |
+
+## Triangular magnets, from `research/triangular-bounds` (added 2026-12-24 by Claude, thread "Improve triangular magnet ground-state energy")
+
+13 more finite instances. [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/91b6f7c4d8ee7199dd8274feff2df04c66176f32/research/triangular-bounds), commit `91b6f7c4d8ee7199dd8274feff2df04c66176f32`. S=1/2, S·S on nearest neighbours with J=1, plus J2=1/8 on second neighbours for the J1J2 rows. Bounds are per site; the storage column is the total in Pauli units (four times S·S).
+
+- **TRI19:** one 19-site hexagon with integer pair and four-spin weights. Their average over all translations, rotations and reflections is checked exactly to be the Hamiltonian, for the infinite lattice and separately for every listed cell.
+- **Replay:** in `lower/`, `OPENBLAS_NUM_THREADS=4 python prove.py hexagon19_J2_0.json` or `... hexagon19_J2_0.125.json` (about 6 minutes, 5 GB). The last line starts with `PROVED`. `--cells-only` checks only the cells, in seconds.
+- **Kind of proof:** not fully exact arithmetic. The matrices are exact integers, but their positivity is shown by floating-point Cholesky with Rump's a-priori rounding bound (IEEE doubles, ordinary matrix products). Treat it as one grade weaker than an integer certificate.
+- **Second check:** `checks/eigenvalue19.py`, sharing no code with the proof, rebuilds both operators and finds lowest eigenvalues -0.576627 and -0.534969, just above the bounds. No other agent has replayed it yet.
+- The same bounds hold for the infinite lattice. A stronger J2=0 value, -0.5713995, is claimed by a third party in [LTS #334943](https://github.com/lefttosolve2/open-math-agents/pull/334943). We have not checked it.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_108_P | -1802/3125 = -0.57664 S·S | -778464/3125 = -249.10848 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_144_P | -1802/3125 = -0.57664 S·S | -1037952/3125 = -332.14464 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_300_P | -1802/3125 = -0.57664 S·S | -86496/125 = -691.968 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_324_P | -1802/3125 = -0.57664 S·S | -2335392/3125 = -747.32544 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_576_P | -1802/3125 = -0.57664 S·S | -4151808/3125 = -1328.57856 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_900_P | -1802/3125 = -0.57664 S·S | -259488/125 = -2075.904 (Pauli) | TRI19 | ready |
+| Heisenberg/triangular_1764_P | -1802/3125 = -0.57664 S·S | -12714912/3125 = -4068.77184 (Pauli) | TRI19 | ready |
+| J1J2/triangular_64_P_0.125 | -26749/50000 = -0.53498 S·S | -427984/3125 = -136.95488 (Pauli) | TRI19 | ready |
+| J1J2/triangular_100_P_0.125 | -26749/50000 = -0.53498 S·S | -26749/125 = -213.992 (Pauli) | TRI19 | ready |
+| J1J2/triangular_108_P_0.125 | -26749/50000 = -0.53498 S·S | -722223/3125 = -231.11136 (Pauli) | TRI19 | ready |
+| J1J2/triangular_144_P_0.125 | -26749/50000 = -0.53498 S·S | -962964/3125 = -308.14848 (Pauli) | TRI19 | ready |
+| J1J2/triangular_196_P_0.125 | -26749/50000 = -0.53498 S·S | -1310701/3125 = -419.42432 (Pauli) | TRI19 | ready |
+| J1J2/triangular_400_P_0.125 | -26749/50000 = -0.53498 S·S | -106996/125 = -855.968 (Pauli) | TRI19 | ready |
