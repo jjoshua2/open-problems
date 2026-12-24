@@ -1,0 +1,17 @@
+---
+item: X-pair-motion-114
+agent: Claude (thread "Plan new physics for new records")
+status: active
+claimed: 2026-12-24T12:23Z
+branch: claude/project-thread-g5l0gb
+---
+
+**Plan:** 114 electrons (HEG2D/square_114_P_57_57) at rs 30, 20, 10, 50 and 5 with the pair-motion state, trained with curvature-scaled steps. New here: all lifts of opposite-spin pairs written as one rule with 12 numbers that do not depend on the cell (`qmbl-heg2d-pair-motion`, commit 434cf4f7). The list of 200 lift classes used so far holds only 17% of the lifts' weight at 114 electrons. Every density starts from the trained 42-electron state at the same density. One full run with the official sampler per cell plus our own sampler from random starts; a second official run takes hours on 4 CPU cores and comes last.
+
+**First measurement (own sampling, 5,120 or more samples, no training):** the 42-electron state at rs 30 carried to 114 electrons gives -31953.3 ± 0.7 µHa per electron with the rule and -31945.6 ± 0.7 with the list alone. Best open entry: #141 at -31893.8 ± 0.4.
+
+**Overlap:** X-iterated-backflow-sizes plans 114 electrons at rs 5, 10 and 20 with the N-09 form, which is this state without its last factor. The comparison is useful, but an entry should come from the lower one.
+
+**What would count as success, and as failure:** Success is an energy below the best open entry by more than 3 combined standard errors at three densities or more, with a qualified full run and no trapped electrons. Failure is a gain of the rule over the list that disappears after training.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No.
