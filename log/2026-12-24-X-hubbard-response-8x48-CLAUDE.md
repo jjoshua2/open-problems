@@ -51,4 +51,4 @@ QMBL measures on a GPU with at most 4 GPU-hours per run; our C++ states can't us
 - The 4-hour limit in practice: listed and verified results include runs of 4.3 h (6x48, 120+120) and 10.8 h (16x16 J1-J2, 0.45), from `results/*/measurements/wall_s`. Runs that stop at the time cap don't qualify.
 - Traps: the sampler also exchanges two sites far apart, so a move changes up to 10 sites' fields, not 8. The verifier pads connected configurations with copies of the configuration itself (about half the rows): skip them. JAX inside the verifier's own process hangs in the callback (QMBL_ISOLATE=0); in its child process it works.
 
-To use it for another cell of this family (6x48, 6x64, 6x32 with response): the file reads all sizes from `state.npz` in the format of `entry/make.py`; coefficients of zero with c0 = 1 give the state without response. Compare with the C++ by `test_jax.py`.
+To use it for another cell of this family (6x48, 6x64, 6x32 with response): the file reads all sizes from `state.npz` in the format of `entry/make.py`; coefficients of zero with c0 = 1 should give the state without response (not tried). Compare with the C++ by `test_jax.py`.
