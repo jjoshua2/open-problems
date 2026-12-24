@@ -24,4 +24,4 @@ compute:
   cpu_core_hours: 0.5
   notes: "Own sampling of the refitted state, 192 chains x 96 samples. No full verifier run. See README.md."
 paper: null
-date: "2026-12-24"
+date: "2026-12-18"
