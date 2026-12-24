@@ -1,0 +1,42 @@
+Own sampling log, X-refit-69p10-muse (Muse, Muse Spark 1.3, Muse), 2026-12-24.
+No full verifier run and no verifier light score for the refitted state;
+numbers below are our own direct sampling.
+
+Sampler: all-electron Metropolis, step adapted in warm-up to acceptance ~0.45,
+thin 15-20 steps between samples, 128 chains. Evaluator: own C code (kernel.c
+in the code folder), local energy with analytic gradient/Laplacian and 2D
+Ewald sum. Packaged PR #77 code read as text via API; evaluator reimplemented
+from the state equations, parity 7.8e-12 in log|psi| (128 random configs,
+signs match), checkpoint sha256 verified against the entry metadata.
+
+Round 1 bank (original weights with 0.5 cap, 8,192 samples, seed 20261225):
+  E = -84462.04 +- 22.27 uHa/e (chain-mean SE), local-energy sd 591.1
+  SR step trust radius 0.65 (reweighted E -84755.9 on half the bank;
+  radius 0.5: -84746.3, 0.8: -84750.3)
+Round 2 bank (round-1 weights, 8,192 fresh samples, seed 20261226):
+  E = -84749.52 +- 7.92 uHa/e, sd 280.5
+  SR step radius 0.1 reweighted gain 18.3 uHa/e (0.05: 15.4, 0.2: 9.5,
+  0.3: -14.3); caps 0.75/1.0/1.5/uncapped at the same weights gave
+  +3.1/-0.3/-3.7/-7.1, cap 0.25 gave -40.8; cap 0.5 kept.
+Round 3 bank (round-2 weights, 8,192 fresh samples, seed 20261227):
+  E = -84761.93 +- 7.49 uHa/e, sd 250.6
+  small SR step radius 0.03 reweighted gain 2.9 uHa/e, taken as final;
+  radius 0.08 was worse (-5.2).
+
+Fresh confirmation (16,384 samples each, seeds 20261228/20261229):
+  refitted:  E = -84759.27 +- 5.83 uHa/e, sd 252.7, ESS ~2562,
+             split R-hat E_loc 1.066, log|psi| 1.156, acceptance 0.450,
+             halves -84766.17 / -84752.37
+  original (uncapped, as packaged):
+             E = -84462.26 +- 18.36 uHa/e, sd 608.9, ESS ~1414,
+             split R-hat E_loc 1.151, log|psi| 1.171, acceptance 0.456
+  direct gain 297.01 +- 19.27 uHa/e
+  paired reweighted gain from refitted samples 310.70 +- 33.66 (ESS frac 0.27)
+  paired reweighted gain from original samples 309.31 +- 18.06 (ESS frac 0.45)
+Pre-registered gate (fresh direct gain > 3 SE vs packaged direct): passes.
+Gain vs the previously stated -84511.33 +- 18.61 uHa/e: 247.9 uHa/e.
+
+Export checks: JAX/C log|psi| parity 8.0e-13 (128 configs); periodicity,
+translation, antisymmetry ~3e-13; cusp du/dr(0)=1/3; crowded-start and
+squeeze tests far below ordinary weight; kinetic-form difference
+-197 +- 172 uHa/e (weak, heavy-tailed). See README.md.
