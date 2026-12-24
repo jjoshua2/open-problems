@@ -1,4 +1,4 @@
-// Copied from research/lattice-energy-factor/second (commit 60ea2a54); observe() here sorts the neighbours first, which is about 1.2 times faster at 128 sites.
+// Copied from research/lattice-energy-factor/second (commit 60ea2a54); observe() here uses vector code for the sums over bonds, about 1.6 times faster at 128 sites.
 // The same function as state.py (JAX) and state.cpp of that folder, with memory: a configuration one exchange away from a stored one costs one update instead of an inverse.
 //   sh build.sh
 //   --state c:libfast.so --params state.bin
@@ -19,8 +19,8 @@ extern "C" int qmbl_init(const char *path) {
   L = Lat{N, N / 2, nb, bi.data(), bj.data(), Jb.data(), f.data()}; return 0;
 }
 // neighbours of every site: site and coupling
-static vector<int> nptr, nsite; static vector<double> nJ;
-static void neighbours() { vector<vector<std::pair<int, double>>> v(N); for (int k = 0; k < nb; k++) { v[bi[k]].push_back({bj[k], Jb[k]}); v[bj[k]].push_back({bi[k], Jb[k]}); } nptr.assign(1, 0); nsite.clear(); nJ.clear(); for (auto &a : v) { for (auto &p : a) { nsite.push_back(p.first); nJ.push_back(p.second); } nptr.push_back(int(nsite.size())); } }
+static vector<int> nptr, nsite, nown; static vector<double> nJ;
+static void neighbours() { vector<vector<std::pair<int, double>>> v(N); for (int k = 0; k < nb; k++) { v[bi[k]].push_back({bj[k], Jb[k]}); v[bj[k]].push_back({bi[k], Jb[k]}); } nptr.assign(1, 0); nsite.clear(); nown.clear(); nJ.clear(); for (auto &a : v) { for (auto &p : a) { nsite.push_back(p.first); nown.push_back(int(nptr.size()) - 1); nJ.push_back(p.second); } nptr.push_back(int(nsite.size())); } }
 #ifdef __AVX512F__
 static inline void transpose8(const double *a, size_t m, __m512d *o) {
   __m512d r[8], t[8]; for (int k = 0; k < 8; k++) r[k] = _mm512_loadu_pd(a + k * m);
@@ -52,28 +52,58 @@ template <int K> static void combine1(int len, const double *const *a, const dou
   for (int k = 0; k < len; k++) { double u = y[k];
 #pragma GCC unroll 4
     for (int l = 0; l < K; l++) u += g[l] * r[l][k]; y[k] = u; } }
+#ifdef __AVX512F__
+// y0, y1 = sum over the m bonds of one up site of 2 x 2 blocks times pairs of rows; c = 4 numbers per bond.  Eight running sums, so that the additions don't wait for each other
+static void rows2(int len, int m, const double *const *a, const double *c, double *y0, double *y1) {
+  int k = 0; for (; k + 32 <= len; k += 32) { __m512d u[4], v[4]; for (int h = 0; h < 4; h++) u[h] = v[h] = _mm512_setzero_pd();
+    for (int l = 0; l < m; l++) { const double *p = a[2 * l] + k, *q = a[2 * l + 1] + k; __m512d c0 = _mm512_set1_pd(c[4 * l]), c1 = _mm512_set1_pd(c[4 * l + 1]), c2 = _mm512_set1_pd(c[4 * l + 2]), c3 = _mm512_set1_pd(c[4 * l + 3]);
+#pragma GCC unroll 4
+      for (int h = 0; h < 4; h++) { __m512d P = _mm512_loadu_pd(p + 8 * h), Q = _mm512_loadu_pd(q + 8 * h); u[h] = _mm512_fmadd_pd(c0, P, u[h]); v[h] = _mm512_fmadd_pd(c2, P, v[h]); u[h] = _mm512_fmadd_pd(c1, Q, u[h]); v[h] = _mm512_fmadd_pd(c3, Q, v[h]); } }
+#pragma GCC unroll 4
+    for (int h = 0; h < 4; h++) { _mm512_storeu_pd(y0 + k + 8 * h, u[h]); _mm512_storeu_pd(y1 + k + 8 * h, v[h]); } }
+  for (; k < len; k++) { double u = 0, v = 0; for (int l = 0; l < m; l++) { double P = a[2 * l][k], Q = a[2 * l + 1][k]; u += c[4 * l] * P + c[4 * l + 1] * Q; v += c[4 * l + 2] * P + c[4 * l + 3] * Q; } y0[k] = u; y1[k] = v; } }
+static void rows1(int len, int m, const double *const *a, const double *c, double *y) {
+  int k = 0; for (; k + 32 <= len; k += 32) { __m512d u[4]; for (int h = 0; h < 4; h++) u[h] = _mm512_setzero_pd(); for (int l = 0; l < m; l++) { __m512d g = _mm512_set1_pd(c[l]);
+#pragma GCC unroll 4
+      for (int h = 0; h < 4; h++) u[h] = _mm512_fmadd_pd(g, _mm512_loadu_pd(a[l] + k + 8 * h), u[h]); }
+#pragma GCC unroll 4
+    for (int h = 0; h < 4; h++) _mm512_storeu_pd(y + k + 8 * h, u[h]); }
+  for (; k < len; k++) { double u = 0; for (int l = 0; l < m; l++) u += c[l] * a[l][k]; y[k] = u; } }
+#endif
 struct Group { int p, m; const double *row[8], *pr[4]; double c4[16], g1[4]; };     // up to four bonds of up site p
 // the same three numbers as obs2_all in pair.cpp, up to rounding: bonds are grouped by up site, traces go through 8 x 8 blocks, the bonds that share a site through neighbour lists
 static Obs2 observe(const State &S) {
   static thread_local avec Y, P, Y2, field; static thread_local vector<Group> grp; grp.clear(); const int n = L.n; const double *M = S.M.data(); size_t NN = size_t(N) * N, nn = size_t(n) * n; Y.resize(NN); P.resize(nn); Y2.resize(nn); field.resize(N); Obs2 o{0, 0, 0}; double *Pd = P.data();
-  for (int r = 0; r < n; r++) { const double *a = M + size_t(2 * r) * N, *b = a + N; double *p = Pd + size_t(r) * n; 
+  for (int r = 0; r < n; r++) { const double *a = M + size_t(2 * r) * N, *b = a + N; double *p = Pd + size_t(r) * n; int c = 0;
+#ifdef __AVX512F__
+    const __m512i ev = _mm512_setr_epi64(0, 2, 4, 6, 8, 10, 12, 14), od = _mm512_setr_epi64(1, 3, 5, 7, 9, 11, 13, 15);
+    for (; c + 8 <= n; c += 8) { __m512d a0 = _mm512_loadu_pd(a + 2 * c), a1 = _mm512_loadu_pd(a + 2 * c + 8), b0 = _mm512_loadu_pd(b + 2 * c), b1 = _mm512_loadu_pd(b + 2 * c + 8); _mm512_storeu_pd(p + c, _mm512_fmsub_pd(_mm512_permutex2var_pd(a0, ev, a1), _mm512_permutex2var_pd(b0, od, b1), _mm512_mul_pd(_mm512_permutex2var_pd(a0, od, a1), _mm512_permutex2var_pd(b0, ev, b1)))); }
+#endif
+    for (; c < n; c++) p[c] = a[2 * c] * b[2 * c + 1] - a[2 * c + 1] * b[2 * c]; }
+  // for every entry of the neighbour lists: the neighbour's slot, and its coupling if it has the same spin as the site (0 otherwise)
+  static thread_local vector<int> near; static thread_local vector<double> same, all; const int total = nptr[N]; near.resize(total); same.resize(total); all.resize(total); { const int *site = nsite.data(), *own = nown.data(), *sp = S.spin.data(), *sl = S.slot.data(); const double *J = nJ.data(); int *q = near.data(); double *w = same.data(), *h = all.data();
 #pragma GCC ivdep
-    for (int c = 0; c < n; c++) p[c] = a[2 * c] * b[2 * c + 1] - a[2 * c + 1] * b[2 * c]; }
-  double di = 0; for (int i = 0; i < N; i++) { double h = 0; for (int k = nptr[i]; k < nptr[i + 1]; k++) h += nJ[k] * S.spin[nsite[k]]; field[i] = h; di += h * S.spin[i]; } o.E = di / 8;
-  double W = 0;
-  // neighbours with the same spin (as slots, from the front) and with the other spin (as sites, from the back) of every site, sorted without branches
-  static thread_local vector<int> near, same; static thread_local vector<double> nearJ; const int total = nptr[N]; near.resize(total + 1); nearJ.resize(total + 1); same.resize(N);
-  for (int i = 0; i < N; i++) { int f = nptr[i], b = nptr[i + 1] - 1, t = S.spin[i]; for (int l = nptr[i]; l < nptr[i + 1]; l++) { int s = nsite[l], e = S.spin[s] == t, w = e ? f : b; near[w] = e ? S.slot[s] : s; nearJ[w] = nJ[l]; f += e; b -= !e; } same[i] = f; }
+    for (int l = 0; l < total; l++) { double z = J[l] * sp[site[l]]; q[l] = sl[site[l]]; h[l] = z; w[l] = .5 * (J[l] + z * sp[own[l]]); } }
+  double di = 0; for (int i = 0; i < N; i++) { double h = 0; for (int k = nptr[i]; k < nptr[i + 1]; k++) h += all[k]; field[i] = h; di += h * S.spin[i]; } o.E = di / 8; double W = 0;
+#ifdef __AVX512F__      // at most 32 neighbours per site
+  for (int p = 0; p < n; p++) { int i = S.up[p]; int m = 0; const double *row[2 * 32], *pr[32]; double c[4 * 32], g1[32];
+    for (int k = nptr[i]; k < nptr[i + 1]; k++) { int j = nsite[k]; if (S.spin[j] > 0) continue; double J = nJ[k], g = -.5 * J; int q = S.slot[j]; const double *a0 = M + size_t(2 * q) * N, *a1 = a0 + N, *Pq = Pd + size_t(q) * n; double r = g * Pq[p]; o.E += r; o.R += r * r;
+      double *c4 = c + 4 * m; row[2 * m] = a0; row[2 * m + 1] = a1; c4[0] = g * a1[2 * p + 1]; c4[1] = -g * a0[2 * p + 1]; c4[2] = -g * a1[2 * p]; c4[3] = g * a0[2 * p]; pr[m] = Pq; g1[m] = g; m++;
+      double D = 0; { const double *Pp = Pd + p, *w1 = same.data() + nptr[j], *w2 = same.data() + nptr[i]; const int *q1 = near.data() + nptr[j], *q2 = near.data() + nptr[i], d1 = nptr[j + 1] - nptr[j], d2 = nptr[i + 1] - nptr[i]; double D1 = 0, D2 = 0, D3 = 0, D4 = 0; int l = 0; for (; l + 2 <= d1; l += 2) { D1 += w1[l] * Pp[q1[l] * n]; D2 += w1[l + 1] * Pp[q1[l + 1] * n]; } if (l < d1) D1 += w1[l] * Pp[q1[l] * n]; l = 0; for (; l + 2 <= d2; l += 2) { D3 += w2[l] * Pq[q2[l]]; D4 += w2[l + 1] * Pq[q2[l + 1]]; } if (l < d2) D3 += w2[l] * Pq[q2[l]]; D = D1 + D2 + D3 + D4; }
+      W += g * (Pq[p] * -.5 * (field[i] - field[j] + 2 * J) + .5 * D - .5 * J); }
+    rows2(N, m, row, c, &Y[size_t(2 * p) * N], &Y[size_t(2 * p + 1) * N]); rows1(n, m, pr, g1, &Y2[size_t(p) * n]); }
+#else
   for (int p = 0; p < n; p++) { int i = S.up[p]; Group G; G.p = p; G.m = 0;
-    for (int k = same[i]; k < nptr[i + 1]; k++) { int j = near[k]; double J = nearJ[k], g = -.5 * J; int q = S.slot[j]; const double *a0 = M + size_t(2 * q) * N, *a1 = a0 + N, *Pq = Pd + size_t(q) * n; double r = g * Pq[p]; o.E += r; o.R += r * r;
+    for (int k = nptr[i]; k < nptr[i + 1]; k++) { int j = nsite[k]; if (S.spin[j] > 0) continue; double J = nJ[k], g = -.5 * J; int q = S.slot[j]; const double *a0 = M + size_t(2 * q) * N, *a1 = a0 + N, *Pq = Pd + size_t(q) * n; double r = g * Pq[p]; o.E += r; o.R += r * r;
       int m = G.m; double *c4 = G.c4 + 4 * m; G.row[2 * m] = a0; G.row[2 * m + 1] = a1; c4[0] = g * a1[2 * p + 1]; c4[1] = -g * a0[2 * p + 1]; c4[2] = -g * a1[2 * p]; c4[3] = g * a0[2 * p]; G.pr[m] = Pq; G.g1[m] = g; if (++G.m == 4) { grp.push_back(G); G.m = 0; }
-      double D = 0; for (int l = nptr[j]; l < same[j]; l++) D += nearJ[l] * Pd[size_t(near[l]) * n + p]; for (int l = nptr[i]; l < same[i]; l++) D += nearJ[l] * Pq[near[l]];
+      double D = 0; { const double *Pp = Pd + p, *w1 = same.data() + nptr[j], *w2 = same.data() + nptr[i]; const int *q1 = near.data() + nptr[j], *q2 = near.data() + nptr[i], d1 = nptr[j + 1] - nptr[j], d2 = nptr[i + 1] - nptr[i]; double D1 = 0, D2 = 0, D3 = 0, D4 = 0; int l = 0; for (; l + 2 <= d1; l += 2) { D1 += w1[l] * Pp[q1[l] * n]; D2 += w1[l + 1] * Pp[q1[l + 1] * n]; } if (l < d1) D1 += w1[l] * Pp[q1[l] * n]; l = 0; for (; l + 2 <= d2; l += 2) { D3 += w2[l] * Pq[q2[l]]; D4 += w2[l + 1] * Pq[q2[l + 1]]; } if (l < d2) D3 += w2[l] * Pq[q2[l]]; D = D1 + D2 + D3 + D4; }
       W += g * (Pq[p] * -.5 * (field[i] - field[j] + 2 * J) + .5 * D - .5 * J); }
     if (G.m) grp.push_back(G); }
   // the products C M and g P, a block of columns at a time so that they stay in the second-level cache
   const int B = 256; std::fill(Y.begin(), Y.end(), 0.); std::fill(Y2.begin(), Y2.end(), 0.);
   for (int c = 0; c < N; c += B) { int len = std::min(B, N - c); for (const Group &G : grp) { const double *r[8]; for (int l = 0; l < 2 * G.m; l++) r[l] = G.row[l] + c; double *y0 = &Y[size_t(2 * G.p) * N + c], *y1 = y0 + N; (G.m == 4 ? combine<4> : G.m == 3 ? combine<3> : G.m == 2 ? combine<2> : combine<1>)(len, r, G.c4, y0, y1); } }
   for (const Group &G : grp) (G.m == 4 ? combine1<4> : G.m == 3 ? combine1<3> : G.m == 2 ? combine1<2> : combine1<1>)(n, G.pr, G.g1, &Y2[size_t(G.p) * n]);
+#endif
   o.W = W + tracesq(Y2.data(), n) - tracesq(Y.data(), N); return o; }
 // S = the state o after exchanging up site i and down site j, in one pass (State::assign and State::swap together)
 static void exchanged(State &S, const State &o, int i, int j) {

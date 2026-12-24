@@ -26,8 +26,10 @@ struct Many {
   double ratio(int i, int j, Obs *first = nullptr) const { double m = top(), z = 0, zz = 0, u = 0, w = 0, e = 0, r = 0; for (int v = 0; v < ng; v++) { int p = at(v, i), q = at(v, j); double a = S[v].sg * std::exp(S[v].lg - m), b = a * S[v].ratio(p, q); z += a; zz += b; if (first) { Obs f = S[v].elx(p, q); u += std::fabs(b); w += b * b; e += b * f.E; r += b * b * f.R; } } if (first) *first = Obs{e / zz, r / w * (u / zz) * (u / zz)}; return zz / z; }
   // the exchanged configuration in a scratch copy
   Sum near(Many &A, int i, int j) const { for (int v = 0; v < ng; v++) { int p = at(v, i), q = at(v, j); if (std::fabs(S[v].ratio(p, q)) > 1e-6) exchanged(A.S[v], S[v], p, q); else { vector<int> y(X); y[i] = -1; y[j] = 1; A.one(v, y.data()); } A.o[v] = observe(A.S[v]); } return join(A.S, A.o); }
-  // the same without keeping the matrices: one scratch state that stays in the cache
-  Sum peek(int i, int j) const { static thread_local std::unique_ptr<Many> A; if (!A || A->S[0].N != N) A.reset(new Many(1)); State &T = A->S[0]; double l[64], g[64]; Obs2 q[64]; for (int v = 0; v < ng; v++) { int a = at(v, i), b = at(v, j); if (std::fabs(S[v].ratio(a, b)) > 1e-6) exchanged(T, S[v], a, b); else { vector<int> y(X); y[i] = -1; y[j] = 1; rebuild(T, v, y.data()); } l[v] = T.lg; g[v] = T.sg; q[v] = observe(T); } return join(l, g, q); }
+  // the same without keeping the matrices: one scratch state that stays in the cache.  now = {i, j}: first carry out this exchange, which must be safe(), so that every matrix is read from memory once
+  Sum peek(int i, int j, const int *now = nullptr) { static thread_local std::unique_ptr<Many> A; if (!A || A->S[0].N != N) A.reset(new Many(1)); State &T = A->S[0]; double l[64], g[64]; Obs2 q[64]; if (now) { X[now[0]] = -1; X[now[1]] = 1; }
+    for (int v = 0; v < ng; v++) { int a = at(v, i), b = at(v, j); if (v + 1 < ng) for (size_t k = 0; k < size_t(N) * N; k += 64) __builtin_prefetch(&S[v + 1].M[k], 0, 2); if (now) S[v].swap(at(v, now[0]), at(v, now[1]));
+      if (std::fabs(S[v].ratio(a, b)) > 1e-6) exchanged(T, S[v], a, b); else { vector<int> y(X); y[i] = -1; y[j] = 1; rebuild(T, v, y.data()); } l[v] = T.lg; g[v] = T.sg; q[v] = observe(T); } return join(l, g, q); }
   bool safe(int i, int j) const { for (int v = 0; v < ng; v++) if (!(std::fabs(S[v].ratio(at(v, i), at(v, j))) > 1e-3)) return false; return true; }
   void swap(int i, int j) { X[i] = -1; X[j] = 1; if (safe(i, j)) for (int v = 0; v < ng; v++) S[v].swap(at(v, i), at(v, j)); else set(X.data()); }
 };
@@ -38,9 +40,11 @@ struct Memory {      // Slot of fast.cpp for the sum
   void load(const int8_t *y) { vector<int> z(y, y + N); S.set(z.data()); x.assign(y, y + N); age = 0; base = value(S.see()); last = x; vlast = base; }
   bool move(int i, int j) { if (++age > 64 || !S.safe(i, j)) return false; S.swap(i, j); x[i] = -1; x[j] = 1; return true; }
   bool eval(const int8_t *y, Val &v) {
-    int u[4], d[4], k = Slot::diff(y, x.data(), u, d); if (k < 0) return false; if (k == 0) { v = base; return true; } if (std::equal(y, y + N, last.data())) { v = vlast; return true; }
-    if (k > 1) { int a[4], b[4]; if (Slot::diff(y, last.data(), a, b) == 1 && Slot::diff(last.data(), x.data(), u, d) == 1) { if (!move(u[0], d[0])) return false; base = vlast; } else { while (k > 1) { if (!move(u[k - 1], d[k - 1])) return false; k--; } base = value(S.see()); } if (Slot::diff(y, x.data(), u, d) != 1) return false; }
-    v = value(S.peek(u[0], d[0])); std::copy(y, y + N, last.begin()); vlast = v; return true; }
+    int u[4], d[4], now[2]; bool go = false; int k = Slot::diff(y, x.data(), u, d); if (k == 0) { v = base; return true; } if (std::equal(y, y + N, last.data())) { v = vlast; return true; }
+    int a[4], b[4], c[4], e[4]; if (k != 1 || last != x) { if (Slot::diff(y, last.data(), a, b) == 1 && Slot::diff(last.data(), x.data(), c, e) == 1 && k != 1) go = true; }      // the last proposal was accepted
+    if (go) { if (++age > 64 || !S.safe(c[0], e[0])) return false; now[0] = c[0]; now[1] = e[0]; x = last; base = vlast; v = value(S.peek(a[0], b[0], now)); }
+    else { if (k < 0) return false; if (k > 1) { while (k > 1) { if (!move(u[k - 1], d[k - 1])) return false; k--; } base = value(S.see()); if (Slot::diff(y, x.data(), u, d) != 1) return false; } v = value(S.peek(u[0], d[0])); }
+    std::copy(y, y + N, last.begin()); vlast = v; return true; }
   Val get(const int8_t *y) { Val v; if (!eval(y, v)) { load(y); v = base; } return v; }
 };
 static vector<std::unique_ptr<Memory>> memory;
