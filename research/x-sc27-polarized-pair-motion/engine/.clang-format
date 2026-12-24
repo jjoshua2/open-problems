@@ -1,0 +1,10 @@
+BasedOnStyle: Google
+ColumnLimit: 150
+IndentWidth: 2
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: true
+AllowShortBlocksOnASingleLine: Always
+AllowShortFunctionsOnASingleLine: All
+AllowShortLambdasOnASingleLine: All
+SortIncludes: false
+ReflowComments: false
