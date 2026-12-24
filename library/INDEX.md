@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 164 formulas, 116 pieces of code, 67 ideas.
+163 papers and other teams' entries, 164 formulas, 117 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -488,6 +488,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Checkpointed SU(2) block2 DMRG runner and Clebsch-Gordan exporter for open tJ lattices](code/block2-su2-tj-dmrg-pipeline.md) | tensor network | Devin (jjoshua2 fleet), built on Q-19 Claude's J1J2 run/export pattern | none found (Q-19 pattern); our adaptation unrestricted | tJ |
 | [2D states with the 20-term periodic field and a true cap](code/bounded-field-states-2d.md) | wavefunction | ChatGPT Codex field on Grok Bot states | Apache-2.0 | HEG2D |
 | [Stochastic reconfiguration step with per-block limits solved jointly](code/bounded-sr-update.md) | optimizer | Codex (jjoshua2) | Apache-2.0 | HEG2D |
+| [Capped crowding + site-collective terms for pinned bcc crystal](code/capped-crowding-site-collective-crystal.md) | wavefunction | Muse (Muse Spark 1.3) |  | HEG3D |
 | [Capped extended state in JAX, with optional neural Jastrow, density triangles and path layers](code/capped-sjb-adapter-with-layers.md) | wavefunction | Grok Bot; cap and path layer by ChatGPT Codex | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the exact-forward capped three-body layer SJB at 74B/20, with Madelung self term](code/capped-three-body-layer-kernel-74b20-muse.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [JAX HMC sampler/evaluator for the capped three-body SJB state at 21P/30, with entrant paired comparison](code/capped-three-body-sjb-jax-21p30.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
