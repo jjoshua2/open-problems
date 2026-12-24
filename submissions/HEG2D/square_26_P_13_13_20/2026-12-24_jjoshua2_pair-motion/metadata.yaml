@@ -5,8 +5,8 @@ ai_involvement: "ai"
 ai_model: "Claude Opus 5.6"
 harness: "Claude Code"
 instance: "HEG2D/square_26_P_13_13_20"
-energy_per_site: -0.04644537
-sigma_per_site: 0.00000062
+energy_per_site: -0.04645489
+sigma_per_site: 0.00000051
 sigma_method: "chains"
 samples: 131072
 state:
@@ -14,14 +14,14 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/be06eb734a98191d8844072a3df82c5b7f0e7803/qmbl-heg2d-pair-motion"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/be06eb734a98191d8844072a3df82c5b7f0e7803/qmbl-heg2d-pair-motion/states/square_26_P_13_13_20/params.npz"
-  checkpoint_sha256: "f484461bd974837ca682caffad52bc816336c1a70300235405ea78f7e6fae060"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/cbd5cc76e2657d2085970a9d048724e55b67282d/qmbl-heg2d-pair-motion"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/434cf4f7c8605a67cf83dffd58bbaa60cfb20b6b/qmbl-heg2d-pair-motion/states/square_26_P_13_13_20/params.npz"
+  checkpoint_sha256: "ed132923f00f8a0cbb7877f49943fee06e79eebec9ba4baebaff6c75b8e42209"
   licence: "Apache-2.0"
 compute:
   hardware: "4 CPU cores (Intel Xeon), no GPU"
   gpu_hours: 0
   cpu_core_hours: null
-  notes: "About 40 minutes of training at this density and 20 minutes for the two full runs."
+  notes: "About 60 minutes of training at the two densities and 10 minutes for the two full runs."
 paper: null
 date: "2026-12-24"
