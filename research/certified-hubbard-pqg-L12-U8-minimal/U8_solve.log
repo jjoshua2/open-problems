@@ -1,0 +1,30 @@
+54.92s dimensions 97286 3299 510 [14, 14, 4, 4] RSS KiB 854892
+58.09s solver built RSS KiB 1395780
+58.25s warm seed: L12 U6 same-sector minimal primal and dual, rho change preserves unscaled dual multipliers 0.012 to 0.008 RSS KiB 1396164
+90.22s iteration 100 approx energy -0.5842095833406332 rho 0.008 scaled primal residual 0.000230121374318343 scaled dual residual 0.0004602740345456467 RSS KiB 1396420
+123.99s iteration 200 approx energy -0.5841221060162426 rho 0.008 scaled primal residual 9.209250935792742e-05 scaled dual residual 0.00020149442919220614 RSS KiB 1396420
+157.63s iteration 300 approx energy -0.5843624418975735 rho 0.008 scaled primal residual 5.658082106141329e-05 scaled dual residual 0.00012179843059691662 RSS KiB 1396420
+190.46s iteration 400 approx energy -0.5844990738155248 rho 0.008 scaled primal residual 3.937921452048647e-05 scaled dual residual 8.775122742116719e-05 RSS KiB 1396420
+192.05s proposal 8 400 0 -0.6712545962677813 RSS KiB 1689120
+194.07s proposal 8 400 1 -0.6146317468561664 RSS KiB 1689120
+196.05s proposal 8 400 2 -0.5997292287710085 RSS KiB 1689120
+198.25s proposal 8 400 3 -0.5919964749456426 RSS KiB 1689120
+200.81s proposal 8 400 4 -0.5890623072438009 RSS KiB 1689120
+203.99s proposal 8 400 5 -0.588757956773683 RSS KiB 1689120
+208.06s proposal 8 400 6 -0.5888565068998944 RSS KiB 1689120
+213.68s proposal 8 400 7 -0.5890043360038002 RSS KiB 1689120
+{"U": 8, "L": 12, "nf": 72, "rows": [[400, -0.588757956773683]], "best_step": 400, "proposal": -0.588757956773683, "elapsed": 213.89990210533142, "rss_kib": 1689120, "no": [14, 14, 4, 4], "nz": 3299, "neq": 510}
+249.79s iteration 500 approx energy -0.5845944322141504 rho 0.008 scaled primal residual 3.0193725393227325e-05 scaled dual residual 6.995507851361627e-05 RSS KiB 1689120
+291.37s iteration 600 approx energy -0.5846561733628052 rho 0.008 scaled primal residual 2.4806245805959594e-05 scaled dual residual 5.878147625874419e-05 RSS KiB 1689120
+336.52s iteration 700 approx energy -0.5846971586700482 rho 0.008 scaled primal residual 2.142749069489981e-05 scaled dual residual 5.168645539501311e-05 RSS KiB 1689120
+386.67s iteration 800 approx energy -0.5847265899717005 rho 0.008 scaled primal residual 1.910543276536372e-05 scaled dual residual 4.67765502472666e-05 RSS KiB 1689120
+389.59s proposal 8 800 0 -0.6344777637790451 RSS KiB 1689368
+392.43s proposal 8 800 1 -0.60255705341416 RSS KiB 1689368
+394.85s proposal 8 800 2 -0.5935178750083683 RSS KiB 1689372
+397.59s proposal 8 800 3 -0.5887094812970856 RSS KiB 1689372
+400.21s proposal 8 800 4 -0.5870192757632712 RSS KiB 1689372
+403.51s proposal 8 800 5 -0.5869791040028048 RSS KiB 1689372
+407.36s proposal 8 800 6 -0.5870774166249978 RSS KiB 1689372
+412.52s proposal 8 800 7 -0.587227255640918 RSS KiB 1689372
+{"U": 8, "L": 12, "nf": 72, "rows": [[400, -0.588757956773683], [800, -0.5869791040028048]], "best_step": 800, "proposal": -0.5869791040028048, "elapsed": 412.71643829345703, "rss_kib": 1689372, "no": [14, 14, 4, 4], "nz": 3299, "neq": 510}
+solve_exit=0

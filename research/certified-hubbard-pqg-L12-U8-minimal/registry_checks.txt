@@ -1,0 +1,1 @@
+Live registry 4b70c3dae88444b71a5f7d8307c0e86c448c137d, strongest prior -55207/75000=-0.736093333333. Live official metadata f54320ca2322bba162ada0303b7dea227e773e62, Nf72 U8 P 144 sites, AFQMC -75.54±.02 total, best listed VMC -75.5136 total.

@@ -1,0 +1,10 @@
+X real (112, 144, 144) identical exact integer checker input
+mu real (510,) identical exact integer checker input
+F0 real (28, 14, 14) identical exact integer checker input
+F0 imag (28, 14, 14) identical exact integer checker input
+F1 real (28, 14, 14) identical exact integer checker input
+F1 imag (28, 14, 14) identical exact integer checker input
+F2 real (28, 4, 4) identical exact integer checker input
+F2 imag (28, 4, 4) identical exact integer checker input
+F3 real (28, 4, 4) identical exact integer checker input
+F3 imag (28, 4, 4) identical exact integer checker input
