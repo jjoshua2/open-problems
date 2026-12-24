@@ -1,0 +1,11 @@
+{
+ "8x16-0.5": {
+  "packed": "j1j2-8x16-0.5",
+  "asset": "J1J2-rectangular-8x16_128_PO_0.5-D952.h5",
+  "sha256": "a2972fb9018e94b556177c3ef117a966b5b9df83e62174009197407691531a31",
+  "branch": "submit-j1j2-8x16-PO-0.5-su2-dmrg",
+  "metadata": "submissions/J1J2/rectangular-8x16_128_PO_0.5/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "J1J2/rectangular-8x16_128_PO_0.5: spin-symmetric DMRG, up to 952 multiplets",
+  "body": "**Instance:** J1J2/rectangular-8x16_128_PO_0.5\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 952 spin multiplets per bond gives -0.4955444435 per site (S.S). The best listed variational value is -0.4955358281 (DMRG, Shrivastava and Basu 2026), so this is 8.6e-6 lower. Our own `mps-score` (v1.14.3, seed 1) contracts the file to the stated energy and qualifies it. The status is `warn` because the sampling cross-check is skipped at this size.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n- [x] It replaces no earlier entry of ours.\n"
+ }
+}
