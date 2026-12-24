@@ -1,0 +1,28 @@
+system: "Pairing-backflow determinant state"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "Hchain/chain_30_O_R2_none"
+energy_per_site: -0.5635815
+sigma_per_site: 0.0000935
+sigma_method: "chains"
+samples: 10240
+state:
+  framework: "jax"
+  entry_point: "research/hydrogen-free-space/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/df29a37a51776fc562b29d465c67c9aa97e6bb65"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/df29a37a51776fc562b29d465c67c9aa97e6bb65/research/hydrogen-free-space/states/h30B_v2.npz"
+  checkpoint_sha256: "37eb9a136020c8a57eff1b58fa3a128458fe1ffcd1fd81ebb6b97243b7cc8f06"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core CPU"
+  gpu_hours: 0
+  cpu_core_hours: 30
+  notes: "One parameter file for several spacings; core hours cover the whole shared training. Local verifier-code run at 64 chains x 256 records: -0.563680 +/- 8.5e-05 Ha/atom, status warn. Prepared by AI at the account owner's direction, not checked by a person."
+paper: null
+date: "2026-12-24"
