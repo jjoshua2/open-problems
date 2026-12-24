@@ -1,0 +1,7 @@
+w 0.1: 0.44079188801407 <= E0 <= 0.44079188801409   lower proved: True  upper proved: True   (R = 30.0)
+w 0.25: 0.93014057982889 <= E0 <= 0.93014057982891   lower proved: True  upper proved: True   (R = 19.0)
+w 0.28: 1.02164401360051 <= E0 <= 1.02164401360053   lower proved: True  upper proved: True   (R = 18.0)
+w 1/36: 0.16067308349288 <= E0 <= 0.16067308349290   lower proved: True  upper proved: True   (R = 56.875)
+w 1/6: 0.66666666666666 <= E0 <= 0.66666666666668   lower proved: True  upper proved: True   (R = 23.25)
+w 0.01: 0.07383504077636 <= E0 <= 0.07383504077638   lower proved: True  upper proved: True   (R = 107.625)
+w 0.015625: 0.10340669931985 <= E0 <= 0.10340669931987   lower proved: True  upper proved: True   (R = 86.125)
