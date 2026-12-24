@@ -1,0 +1,27 @@
+system: "SU(2) exact-MPS DMRG (block2, short-axis snake)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "SWE-2.1"
+harness: "Devin"
+instance: "tJ/rectangular-6x8_48_O_h6_J0.4"
+energy_per_site: -0.6075265570
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/main/lattice-dmrg"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/tJ-rectangular-6x8_48_O_h6_J0.4-su2-ysnake-D1000.h5"
+  checkpoint_sha256: "01a84dc5bcbdaf1aaad50d6c1c10faa133f1cb51ac92409acada6ebf84ec0653"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU only, AMD Ryzen 9 5950X (16c/32t), no GPU"
+  gpu_hours: null
+  cpu_core_hours: 60.0
+  notes: "SU(2) multiplet DMRG converged to 1000 multiplets with short-axis snake ordering (noise ramp 1e-3 to 0, thorough per-chi convergence), Clebsch-Gordan expanded to a chi 3287 Sz-resolved MPS, then two exact verifier contractions (energy only, variance skipped over the memory gate). still chi-scaling at chi1000 (~0.2 mHa/100); converged high for durability."
+paper: null
+date: "2026-12-24"

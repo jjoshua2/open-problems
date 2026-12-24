@@ -1,0 +1,79 @@
+# === v6x8_1.log ===
+[mps] tJ/rectangular-6x8_48_O_h6_J0.4: tJ/rectangular-6x8_48_O_h6_J0.4: 164 pair terms, 0 on-site terms, max D 50; chi_max 3287; <H> needs 1.62e+03 Tflop, 12.9 GB; file 10.4 GB
+[mps] contraction layers=1: site 8/48, 240.3 s
+[mps] contraction layers=1: site 16/48, 4300.8 s
+[mps] contraction layers=1: site 24/48, 8481.5 s
+[mps] contraction layers=1: site 32/48, 12520.2 s
+[mps] contraction layers=1: site 40/48, 16796.3 s
+[mps] contraction layers=1: site 48/48, 17073.1 s
+[mps-score] E/site -0.607526556998 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+
+
+# === v6x8_2.log ===
+[mps] tJ/rectangular-6x8_48_O_h6_J0.4: tJ/rectangular-6x8_48_O_h6_J0.4: 164 pair terms, 0 on-site terms, max D 50; chi_max 3287; <H> needs 1.62e+03 Tflop, 12.9 GB; file 10.4 GB
+[mps] contraction layers=1: site 8/48, 569.0 s
+[mps] contraction layers=1: site 16/48, 4759.2 s
+[mps] contraction layers=1: site 24/48, 8807.9 s
+[mps] contraction layers=1: site 32/48, 12845.3 s
+[mps] contraction layers=1: site 40/48, 16873.1 s
+[mps] contraction layers=1: site 48/48, 17048.4 s
+[mps-score] E/site -0.607526556998 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+
+
+# === combine ===
+[orch] start Thu Dec 24 04:42:32 EST 2026
+[orch] both 6x8 cards present Thu Dec 24 08:56:32 EST 2026
+{
+ "instance_id": "tJ/rectangular-6x8_48_O_h6_J0.4",
+ "verifier": "op-verify 1 (qrec_verify v1.14)",
+ "measurements": [
+  {
+   "seed": 1234,
+   "energy_per_site": -0.6075265569975496,
+   "sigma_per_site": 0.0,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": null,
+   "wall_s": 17673.103501844977,
+   "state_hash": "01a84dc5bcbdaf1aaad50d6c1c10faa133f1cb51ac92409acada6ebf84ec0653",
+   "variant": null,
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  },
+  {
+   "seed": 5678,
+   "energy_per_site": -0.6075265569975496,
+   "sigma_per_site": 0.0,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": null,
+   "wall_s": 17563.379289311997,
+   "state_hash": "01a84dc5bcbdaf1aaad50d6c1c10faa133f1cb51ac92409acada6ebf84ec0653",
+   "variant": null,
+   "verifier": "op-verify 1 (qrec_verify v1.14)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.6075265569975496,
+ "sigma_per_site": 0.0,
+ "energy_total": -29.161274735882383,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.6039800000000001,
+  "sigma_per_site": 2e-05,
+  "method": "VMC",
+  "reference": "Dong, Wang, Han, Yang & He, Stable diagonal stripes in the t-J model at n_h = 1/8 doping from fPEPS calculations, npj Quantum Mater. 5, 28 (2020), doi:10.1038/s41535-020-0226-4, arXiv:1908.10000"
+ },
+ "gap": -0.005871977544868334,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+[orch] 6x8 combined Thu Dec 24 08:56:33 EST 2026: verified True E -0.6075265569975496
+[orch] 4x8 verification done Thu Dec 24 10:09:24 EST 2026
