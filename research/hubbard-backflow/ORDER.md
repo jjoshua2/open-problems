@@ -42,6 +42,25 @@ Spins lie in the plane, so the spin order is read from spin exchange, <Sx Sx + S
 
 ![Charge wave against squared spin wave; energy against moment](order.png)
 
+### Are the long spin waves right?
+
+Training can leave the softest spin waves wrong while the energy looks converged. In the 2D electron gas it did (thread "Plan new physics for new records"): `<S^2>` was 9.1 for 42 electrons, with false ferromagnetic correlations at long distance. `spin2.py` tests our states. It exchanges all pairs of opposite spins and gives `<S^2>` and the in-plane (Sxx + Syy) and out-of-plane (Szz) structure factors at every momentum; on 4x4 it matches the exact `<S^2>` to 14 digits. In an ordered antiferromagnet all of them must vanish at long waves (Goldstone's theorem), also when the moments point in a fixed plane.
+
+| state | electrons | `<S^2>` | per site | in-plane at the longest wave | largest, at |
+|---|---|---|---|---|---|
+| 6x16, 1/8 holes, U = 8 | 84 | 3.0(6) | 0.031 | 0.067(5) | 2.8, stripe wave |
+| the same from a strong start | 84 | 4.2(10) | 0.044 | 0.055(5) | 3.6, stripe wave |
+| the same from a middle start | 84 | 0.7(3) | 0.007 | 0.054(6) | 1.5, stripe wave |
+| 6x16 without stripes | 84 | 1.8(3) | 0.019 | 0.055(5) | 2.6, (pi, pi) |
+| 6x16 without stripes, paired | 84 | 0.3(2) | 0.003 | 0.047(5) | 1.9, (pi, pi) |
+| 6x24, 1/12 holes, U = 8 | 132 | 2.8(13) | 0.020 | 0.046(6) | 3.6, stripe wave |
+| 12x12, 1/6 holes, U = 10 | 120 | 4.2(7) | 0.029 | 0.101(10) | 2.8, stripe wave |
+| 12x12, 1/6 holes, U = 15 | 120 | 5.1(7) | 0.035 | 0.086(6) | 3.2, stripe wave |
+
+- **No false ferromagnetism.** The long waves are weak in every state and the largest peak is always the antiferromagnetic or stripe one.
+- **The size of the moment is the soft direction here.** The peak still differs by a factor of 2.4 between the starts on 6x16, while their energies differ by less than 0.002. So the moment is uncertain by about the spread between starts (0.25 to 0.32), and the period was put in, as said above.
+- `<S^2>` is not exactly 0, so the states are not pure singlets. A state with fixed moments on a finite cell can't be one.
+
 ## What the learned tables mean
 
 `f0`, `fm` and `ja` hold 1,016 independent numbers. `project.py` finds the closest state (quantum metric) in which they follow a short formula:
