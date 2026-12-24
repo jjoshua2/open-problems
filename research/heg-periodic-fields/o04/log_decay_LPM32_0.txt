@@ -1,0 +1,1 @@
+LPM32_0 configs 96 sec 1128.0
