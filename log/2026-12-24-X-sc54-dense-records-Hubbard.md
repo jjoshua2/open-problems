@@ -59,3 +59,15 @@ All three are lower than our dress-3d refits. Stage-2 dress-3d crowding finished
 Packaged with qmbl-heg3d-pair-amplitude (theory/states/sc_54_P_27_27_<rs>/). logpsi-check passes on all three (max difference 4e-13). Verifier score not started because another agent's op_verify score was running.
 Short damped refit of the rs 0.5 theory state started, not finished.
 Next: finish the refit and the 20,000-sample runs, more samples for rs 1 and rs 2, then verifier scores one at a time, rs 0.5 first.
+
+## Checkpoint 2026-12-24 10:16 EST (commit c07238d4, claim stays open)
+Energies in uHa/e, own sampling with Claude's engine. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8).
+
+Claude theory states, all runs combined (inverse variance):
+- rs 0.5: 5 runs, 3220650(66), 576 below listed, 8.7 SE.
+- rs 1: 9 runs, 529602(35), 128 below listed, 3.7 SE.
+- rs 2: 9 runs, -14130(18), 84 below listed, 4.8 SE; runs scatter somewhat (chi2/dof 1.9), and the 20,000-sample run reports a large spread (6.35) of the linear factor (1+P).
+Crowded starts (0.3, 0.15) were clean for all three in the previous checkpoint.
+rs 0.5 refit with Claude's trainer: step 0 3220431(149), step 1 3220487(174), no improvement visible; final step not finished.
+Verifier scores not started: another agent's v1.14.3 score ran throughout. theory/verify/queue.sh will score rs 0.5, 1, 2 one at a time once no op_verify score is running.
+Next: collect the queued verifier scores and the refit final step.

@@ -22,3 +22,5 @@ branch: hubbard-x-sc54-dense-records-20261224
 **Update (2026-12-24 08:51 EST):** extra-term runs finished round 4, training samples rs 0.5 3221023(170), rs 2 -13903(37). Branch commit eebd107d70953ad40f8c2a0bb2db3832db9e8410. Status open.
 
 **Checkpoint (2026-12-24 09:40 EST):** status open, no verifier score yet. Branch commit 15f357b77210adb1b795d347c4be8c9bd6c4240a (pushed to fork). Claude theory states, own sampling: rs 0.5 3220632(121) uHa/e, 594 below listed 3221226 (4.9 SE), clean crowding; rs 1 529573(71), 157 below listed 529730 (2.2 SE); rs 2 -14095(40), 49 below listed -14046 (1.2 SE). Packaged, logpsi-check passes on all three; verifier waiting for another agent's score to finish. See log.
+
+**Checkpoint (2026-12-24 10:16 EST):** status open, verifier scores pending. Branch commit c07238d417207aff27125ea523df996e704f9eb4 (pushed to fork). Claude theory states, own sampling, all runs combined: rs 0.5 3220650(66) uHa/e (8.7 SE below listed), rs 1 529602(35) (3.7 SE below), rs 2 -14130(18) (4.8 SE below). Verifier queued behind another agent's score. See log.
