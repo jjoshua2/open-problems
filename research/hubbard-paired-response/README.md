@@ -57,6 +57,7 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 | 12x12, 60+60, U = 4 | -1.0751 | -1.0741(1) | -1.0763(1) | -1.0765 expected |
 | 12x12, 60+60, U = 2 | -1.2950 | -1.2937(1), -1.2946(1) after 90 steps | -1.29573(6) | -1.2960 expected |
 | 4x24, 40+40, U = 4 | -1.07872 | -1.0811(1) | -1.0828(1) | -1.0830 expected |
+| 12x12, 63+63, U = 8 | -0.757472 | -0.7543(2) | -0.7572(2) | -0.7578(2) sampled, -0.7580 expected after a third fit |
 | 8x8, 28+28, U = 8 | -0.7534 | -0.7511(1) | -0.7556(2) | -0.7561 expected |
 | 8x8, 28+28, U = 4 | -1.0147 | -1.0126(1) | -1.0152(1) | -1.0156 expected |
 | 8x8, 25+25, U = 8 | -0.9159 | -0.9115(1) | -0.9150(2) | -0.9164(2) sampled, -0.9167 expected after a third fit |
@@ -65,3 +66,4 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 12x12: stripes 6 apart without pairs, tables on a straight line in U through trained states. 8x8 with 28+28: checkerboard moments with a weak d-wave field, `mkap.py ... d:0.05:0.1` (the last number is an on-site part; without it the pair amplitude of some levels is infinite).
 8x8 with 25+25: closed momentum shell, no moments.
 4x24 at 1/6 holes, U = 4: no stripes, weak d-wave field (`6,0,0,0,0 d:0.02:0.1`), tables of the 12x12 state. Untrained it has -1.0793(6), against -1.0778(11) with stripes.
+12x12 with 63+63 (1/8 holes): stripes 6 apart with a weak d-wave field (`6,1,.4,.08,0 d:0.05:0.1`).
