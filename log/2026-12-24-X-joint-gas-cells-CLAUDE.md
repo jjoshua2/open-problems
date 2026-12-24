@@ -28,7 +28,7 @@ At 42 to 74 electrons the shared numbers are as good as a refit of the cell. At 
 
 **The claim's own test:** success was set as more than 3 combined errors on most cells, before and after the refit. Before the refit the first training passes on 5 of 7. After it the first training passes on 2 of 7 and the second on 2 of the 5 cells refitted (58 and 74 electrons). So it is met before a refit, and after one only for large cells.
 
-**Result, 3D (failed so far):** Trained on 14 electrons at rs 3, 9, 20, 38 at rs 6, 15 and 54 at rs 4, 8, 15. Before a refit it is lower than the state carried from 54 electrons at rs 15 on 5 of 8 unseen cells, and far worse at rs 5 with 54 and 66 electrons. After the refit the carried state is lower: 29 ± 13 (38 electrons, rs 10), 96 ± 14 (54, rs 10), 136 ± 15 (66, rs 10).
+**Result, 3D (failed here, solved in [the 3D log](2026-12-24-X-joint-gas-cells-3d-CLAUDE.md) of the same day):** Trained on 14 electrons at rs 3, 9, 20, 38 at rs 6, 15 and 54 at rs 4, 8, 15. Before a refit it is lower than the state carried from 54 electrons at rs 15 on 5 of 8 unseen cells, and far worse at rs 5 with 54 and 66 electrons. After the refit the carried state is lower: 29 ± 13 (38 electrons, rs 10), 96 ± 14 (54, rs 10), 136 ± 15 (66, rs 10).
 
 **Checks that failed or were skipped:** No official verifier run and no crowded-start test. One refit broke in all three seeds (18 electrons, rs 10, from one cell) because its first step was too large. The table has both arms with a smaller step. In 3D the law was changed after looking at the test cells, so only 54 electrons at rs 5 and 20 are clean tests.
 
