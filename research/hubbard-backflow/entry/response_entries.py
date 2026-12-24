@@ -31,7 +31,7 @@ The determinant part starts from the propagator backflow of Liu and Zhang ([arXi
 **Code.** `research/hubbard-backflow/` at the commit in `metadata.yaml`: `entry/wide/rbf_host_state.py` is the log psi for the verifier (double precision, compiled with g++ on first use; needs only numpy). `cbf.cpp` and `rbf.cpp` are the engine, `rtrain.py` the trainer, `rmeas.py` the measurement, `test_rbf.py` and `test_rgrad.py` the tests.
 Code and checkpoint are Apache-2.0.
 
-**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. {timing} If you set `--chunk-size`, please use 8192 or more: a configuration has about {conn} connected ones with t', and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
+**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. {timing} If you set `--chunk-size`, please use 8192 or more: a configuration has about {conn} connected ones, and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
 
 ## Measurement
 
