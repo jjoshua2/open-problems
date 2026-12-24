@@ -11,6 +11,20 @@ Prepared by an AI system (Claude), not checked by a person. Energies are per sit
 
 Only two numbers, t and s, matter in the factor (m shifts them, w is a constant), and `two.py` finds them from a 3 x 3 eigenvalue problem.
 
+## Results
+
+Direct sampling with our own code, the samples that chose t and s:
+
+| J2 | 12x12 | 14x14 | 16x16 | 18x18 |
+|---|---|---|---|---|
+| 0.4 | | -0.52318(9) (-0.52287) | | -0.52290(6) (-0.52259) |
+| 0.45 | -0.50956(5) (-0.50932) | -0.50930(3) (-0.50899) | -0.50923(3) (-0.50886) | -0.50906(3) (-0.50874) |
+| 0.5 | | -0.49668(5) (-0.49674) | | -0.49659(6) (-0.49651) |
+| 0.52 | -0.49235(8) (-0.49120) | | -0.49223(5) (-0.48582) | |
+| 0.55 | -0.48641(9) (-0.48607) | -0.48605(5) (-0.48581) | -0.48602(9) (-0.48565) | -0.48589(7) (-0.48557) |
+
+The second bracket is the lowest variational value listed on 24 December 2026. 14x14 at 0.5 misses and 18x18 at 0.5 ties. The 10x10 cell at 0.55 ties as well. The official verifier (second sampler) gives -0.492398(12) for 12x12 at 0.52.
+
 ## What we tried on the factor
 
 - **Exponential form** (the one that won on Shastry-Sutherland): no better than the polynomial here, at 14x14 and 18x18, and rare configurations in the switching region between the two forms raise the energy. `shape.py` compares five forms on stored tables.
