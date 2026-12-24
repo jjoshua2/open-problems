@@ -11,4 +11,6 @@ branch: the branch you will work on
 
 **What would count as success, and as failure:** decide before you run anything.
 
+**Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative. Never merge inconclusive and unresolved -- audit by model needs to know whether a number exists.
+
 **If this retries something in FAILED.md or OVERTAKEN.md:** its ID, and what is different this time.
