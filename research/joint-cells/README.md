@@ -6,7 +6,7 @@ M's question: why train on one cell and carry the state to others, instead of tr
 
 **Answer.** In 2D, yes. The first shared set of numbers, trained on seven cells together, beats the state carried from one cell on all seven cells kept out of the training. The second training is 13 to 73 lower again from 26 to 74 electrons and needs no refit at the three of those cells where one was tried (42, 58 and 74 electrons). The state carried from one cell is still 44 ± 9 (58 electrons) and 57 ± 8 (74 electrons) higher after the same short refit. At 42 electrons, and at 18 electrons and rs 30, that refit catches up. At 18 electrons, below the trained sizes, the second training is worse than the first and only as good as the carried state at rs 30.
 
-In 3D, not yet. After the same refit the state carried from 54 electrons is lower than the jointly trained one at 38, 54 and 66 electrons.
+In 3D, yes since the sixth training. Without a refit it is lower than the states carried from 54 electrons on all eight unseen cells, and as good as a short refit of the cell at 14, 38 and 54 electrons. At 66 electrons, above the trained sizes, a refit still gains 31 ± 13. Five earlier 3D trainings lost to a carried state.
 
 ## How
 
@@ -56,7 +56,47 @@ At 18 electrons and rs 10 the refit of the carried state broke with the standard
 
 ## 3D
 
-Same construction (`law3.py`), trained on 14 electrons at rs 3, 9, 20, 38 at rs 6, 15 and 54 at rs 4, 8, 15. The pair function starts from the random-phase approximation, which has no fitted number and reproduces the fitted ones at rs 3 to 15 well. "one54" is the state of 54 electrons at rs 15, "one14" that of 14 electrons at rs 9, carried by the same law.
+Same construction (`law3.py`), trained on 14 electrons at rs 3, 9, 20, 38 at rs 6, 15 and 54 at rs 4, 8, 15. The pair function starts from the random-phase approximation, which has no fitted number and reproduces the fitted ones at rs 3 to 15 well.
+
+### Sixth training
+
+Two things changed, and their shares are not separated:
+
+- the two fixes of the second 2D training: samples guided to the zeros with weights, and the direct curvature for the parameters that move the zeros;
+- a new start (`init3.py`), fitted to seven states of `research/dress-3d`: 14 electrons at rs 3, 4, 6, 9 and 54 electrons at rs 4, 7.5, 15. The 54-electron ones are newer, with three-electron terms that work. The start alone was already lower than the end of the fifth training at 54 electrons, rs 4 and 8. Ten rounds then gained 97 ± 22 at 54 electrons and rs 15, 230 ± 37 at rs 8 and 114 ± 91 at rs 4.
+
+So the shared numbers also know those seven cells. None of the test cells is among them. "near54" is the state of 54 electrons at rs 7.5 carried by the same law, "far54" that at rs 15.
+
+| Cell | joint3v | near54 | Difference | joint3v, refitted | near54, refitted | Difference |
+|---|---:|---:|---:|---:|---:|---:|
+| 14 electrons, rs 5 | -79659.8 ± 71.9 | -72868.7 ± 303.6 | -6791 ± 312 | -79698.0 ± 41.3 | -79381.1 ± 60.2 | -317 ± 73 |
+| 14 electrons, rs 7 | -68870.8 ± 45.7 | -65090.7 ± 171.2 | -3780 ± 177 | -68909.1 ± 28.5 | -68671.1 ± 34.1 | -238 ± 44 |
+| 38 electrons, rs 10 | -54652.0 ± 13.8 | -54151.7 ± 27.8 | -500 ± 31 | -54636.0 ± 7.2 | -54600.0 ± 11.1 | -36 ± 13 |
+| 54 electrons, rs 5 | -79013.5 ± 29.2 | -78208.8 ± 76.6 | -805 ± 82 |  |  |  |
+| 54 electrons, rs 10 | -54419.7 ± 13.3 | -54234.3 ± 17.2 | -185 ± 22 | -54401.1 ± 7.1 | -54399.3 ± 8.3 | -2 ± 11 |
+| 54 electrons, rs 20 | -32020.1 ± 5.2 | -31781.6 ± 10.5 | -239 ± 12 |  |  |  |
+| 66 electrons, rs 5 | -77116.5 ± 24.6 | -75188.8 ± 96.9 | -1928 ± 100 |  |  |  |
+| 66 electrons, rs 10 | -53902.7 ± 10.9 | -53687.9 ± 19.9 | -215 ± 23 | -53933.8 ± 7.7 | -53873.3 ± 9.5 | -61 ± 12 |
+
+| Cell | joint3v | far54 | Difference | joint3v, refitted | far54, refitted | Difference |
+|---|---:|---:|---:|---:|---:|---:|
+| 14 electrons, rs 5 | -79659.8 ± 71.9 | -68552.6 ± 494.0 | -11107 ± 499 | -79698.0 ± 41.3 |  |  |
+| 14 electrons, rs 7 | -68870.8 ± 45.7 | -62852.0 ± 229.1 | -6019 ± 234 | -68909.1 ± 28.5 |  |  |
+| 38 electrons, rs 10 | -54652.0 ± 13.8 | -54007.8 ± 36.8 | -644 ± 39 | -54636.0 ± 7.2 |  |  |
+| 54 electrons, rs 5 | -79013.5 ± 29.2 | 142884.7 ± 2589.3 | -221898 ± 2589 |  |  |  |
+| 54 electrons, rs 10 | -54419.7 ± 13.3 | -53710.3 ± 39.4 | -709 ± 42 | -54401.1 ± 7.1 |  |  |
+| 54 electrons, rs 20 | -32020.1 ± 5.2 | -31919.6 ± 8.4 | -101 ± 10 |  |  |  |
+| 66 electrons, rs 5 | -77116.5 ± 24.6 | 157156.2 ± 2053.4 | -234273 ± 2054 |  |  |  |
+| 66 electrons, rs 10 | -53902.7 ± 10.9 | -51694.8 ± 82.1 | -2208 ± 83 | -53933.8 ± 7.7 |  |  |
+
+- Without a refit the joint state is lower than both carried states on all eight cells. The refit of the joint state gains 31 ± 13 at 66 electrons, rs 10, and nothing measurable at the other four cells.
+- After the same refit it is lower than the carried state on four of five cells. At 54 electrons, rs 10, both end at the same energy.
+- Against the fifth training it is lower by 209 ± 22 at 54 electrons, rs 10, by 1747 ± 89 at rs 5 and by 395 ± 26 at 66 electrons, rs 10.
+- The state from rs 15 is the best of its own cell, yet breaks down at rs 5. Its three-electron terms do not follow the scaling. That is what a single cell cannot teach.
+
+### Fifth training
+
+"one54" is an older state of 54 electrons at rs 15, "one14" that of 14 electrons at rs 9.
 
 | Cell | joint3u | one54 | Difference | joint3u, refitted | one54, refitted | Difference |
 |---|---:|---:|---:|---:|---:|---:|
@@ -80,7 +120,7 @@ Same construction (`law3.py`), trained on 14 electrons at rs 3, 9, 20, 38 at rs 
 | 66 electrons, rs 5 | -72973.5 ± 136.2 | 439737.1 ± 3148.7 | -512711 ± 3152 |  |  |  |
 | 66 electrons, rs 10 | -53507.9 ± 23.6 | 148620.9 ± 787.1 | -202129 ± 787 | -53756.2 ± 12.3 |  |  |
 
-**It does not pay off here yet.** Without a refit the joint state is lower than the 54-electron state on five of eight cells and far worse at rs 5 with 54 and 66 electrons. After the refit the 54-electron start is 29 to 136 lower at 38, 54 and 66 electrons. Likely causes, not separated: the three-electron term is learned too strong at 54 electrons and rs 4, where it runs into its cap; the sampling is noisy (14-electron cells at high density rule the error); and the curvature for the zeros is still the old one. This was the fifth 3D training. Four earlier ones were worse, and the law was changed after looking at the same test cells, so only 54 electrons at rs 5 and 20 are clean tests.
+It lost to the carried state after the refit at 38, 54 and 66 electrons. The sixth training shows why: at 54 electrons and rs 4 it sat 2,600 above the energy reached now, with the three-electron term near its cap. The old Newton steps did not get out of there. The law was changed after looking at the same test cells through the first five trainings. It was not changed for the sixth.
 
 ## What we learned about carrying a state
 
@@ -97,4 +137,4 @@ Same construction (`law3.py`), trained on 14 electrons at rs 3, 9, 20, 38 at rs 
 
 ## Files
 
-`law.py`, `law3.py` (2D and 3D laws), `joint.py` (fit, refit, test), `cellworker.py`, `cellworker3.py` (one cell in its own process), `guided.py` (the 2D Newton step), `init3.py` (3D start), `table.py` (the tables above). `data/joint8.npz` holds the shared 2D numbers, `joint7.npz` those of the first training, `joint3u.npz` the 3D ones. 3D needs `research/dress-3d` of branch `claude/project-thread-36o0v6`, given by `DRESS3D`. Licence Apache-2.0. Starting weights: patunz (Apache-2.0), then ChatGPT Codex's refit.
+`law.py`, `law3.py` (2D and 3D laws), `joint.py` (fit, refit, test), `cellworker.py`, `cellworker3.py` (one cell in its own process), `guided.py` (the Newton step), `init3.py` (3D start), `table.py` (the tables above). `data/joint8.npz` holds the shared 2D numbers, `joint7.npz` those of the first training, `joint3v.npz` the 3D ones (`joint3u.npz`: fifth training). 3D needs `research/dress-3d` of branch `claude/project-thread-36o0v6` at 245b149 or later, given by `DRESS3D`. Licence Apache-2.0. Starting weights: patunz (Apache-2.0), then ChatGPT Codex's refit.

@@ -1,4 +1,4 @@
-"""The joint Newton step for cellworker.py: research/fixed-node-26/newton.py (with_error, step) for a sum over cells."""
+"""The joint Newton step for cellworker.py and cellworker3.py: research/fixed-node-26/newton.py (with_error, step) for a sum over cells."""
 
 import os
 import time
@@ -7,6 +7,19 @@ import numpy as np
 
 EFF = 0.8
 TRUST = float(os.environ.get("TRUST", 0.25))  # largest change of ln psi in one step (standard deviation); a start far off needs 0.1
+
+
+def curvature(O, O1, O2, l, sign, eps, W, V, moves, K, blocks=8):
+    """newton.curvature of research/fixed-node-26, for any engine: the second-order energy of ln psi -> ln psi + d.O, one matrix per block of samples"""
+    r1, r2 = (sign[i] * sign[0] * np.exp(l[i] - l[0]) for i in (1, 2))
+    R = (O1 - O2) / (2 * eps)
+    Q = (r1[:, None] * O1 - r2[:, None] * O2) / (2 * eps)
+    out = []
+    for i in np.array_split(np.arange(len(O)), blocks):
+        w = W[i][:, None]
+        zeros = K * (Q[i] * w).T @ Q[i] + (O[i] * w * V[i][:, None]).T @ O[i]
+        out.append((len(i), np.where(moves[:, None] | moves, zeros, K * (R[i] * w).T @ R[i]) / len(i)))
+    return out
 
 
 def with_error(G, floor, cells):
@@ -45,7 +58,10 @@ def fit(pr, pool, q, rounds, out, saver, x0, centre, show, thin, burn, draws, F0
         res = pool.run(jobs)
         if it == 0 and x0 is None:
             for i, r in enumerate(res):
-                q[pr.m + i if pr.shared else F0] = r["theta"][F0]
+                if pr.centred:
+                    pr.b[i][F0] = r["theta"][F0]
+                else:
+                    q[pr.m + i if pr.shared else F0] = r["theta"][F0]
         for i, r in enumerate(res):
             store[i] += r["blocks"]
             S[i] = S[i] + (r["S"] - S[i]) / (it + 1)
@@ -78,5 +94,8 @@ def fit(pr, pool, q, rounds, out, saver, x0, centre, show, thin, burn, draws, F0
             print("   " + show(c, r) + "  [%.0f + %.0f s]" % r["t"], flush=True)
         q = q + dq
         x = [r["x"] for r in res]
+        if pr.centred:
+            for b, r in zip(pr.b, res):
+                b[F0] -= r["arg"][0]
         saver(out, q, x, hist, res)
     return q

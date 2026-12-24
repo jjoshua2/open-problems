@@ -6,7 +6,7 @@ import os
 import numpy as np
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
-SETS = (("2D, first training", "joint", "one26"), ("2D, second training", "joint8", "joint", "one26r"), ("3D, from 54 electrons", "joint3u", "one54"), ("3D, from 14 electrons", "joint3u", "one14"))
+SETS = (("2D, first training", "joint", "one26"), ("2D, second training", "joint8", "joint", "one26r"), ("3D, sixth training", "joint3v", "near54"), ("3D, sixth training, carried from rs 15", "joint3v", "far54"), ("3D, fifth training, from 54 electrons", "joint3u", "one54"), ("3D, fifth training, from 14 electrons", "joint3u", "one14"))
 
 
 def load(name):

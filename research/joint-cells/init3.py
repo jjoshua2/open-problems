@@ -1,6 +1,6 @@
 """Start for the joint 3D fit: the shared numbers that come closest to a few states fitted to single cells.
 
-python init3.py out.npz file:N@rs ...        three-electron terms are taken from the 14-electron states only"""
+python init3.py out.npz file:N@rs ...        three-electron terms are taken from every state, so give only states that have working ones"""
 
 import os
 import sys
@@ -20,7 +20,7 @@ if __name__ == "__main__":
         t = law.flat({k: z[k] for k in law.ORDER}) - law.known(N, rs, BASIS)
         A, s = law.matrix(N, rs, BASIS), law.scale(N, rs)
         use = np.ones(law.n, bool)
-        for k in ("f0", "fg", "fs") + (("fv", "ft") if N != 14 else ()):
+        for k in ("f0", "fg", "fs"):
             use[law.START[k] : law.START[k] + law.SIZE[k]] = False
         rows.append((A / s[:, None])[use])
         y.append((t / s)[use])

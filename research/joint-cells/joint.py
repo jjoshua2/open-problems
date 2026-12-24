@@ -30,7 +30,6 @@ else:
 env = lambda k, d: type(d)(os.environ.get(k, d))
 CHAINS, DRAWS, BASIS, CORES, BURN, SEED = env("CHAINS", 128), env("DRAWS", 24), env("BASIS", "full"), env("CORES", 4), env("BURN", 3000), env("SEED", 1)
 ONE = "rpa1" if BASIS.startswith("rpa") else "one"  # how a state is carried from one cell
-MU, EFF = 0.37, 0.8
 F0 = law.START["f0"]
 
 
@@ -92,69 +91,6 @@ class Problem:
                 a[F0] = 0
         s.w = np.array([(rs / 30) ** 1.5 for _, rs in cells])
         s.w /= s.w.sum()
-
-
-def newton(pr, pool, q, rounds, out, saver, x0=None, centre=0.0):
-    if law.__name__ == "law":  # 2D: guided samples and the direct curvature for the zeros
-        return guided.fit(pr, pool, q, rounds, out, saver, x0, centre, show, thin, BURN, DRAWS, F0)
-    m = len(q)
-    G = S = 0
-    nz = 0
-    hist, x, t0 = [], x0, time.time()
-    for it in range(rounds):
-        jobs = []
-        for i, ((N, rs), A, b) in enumerate(zip(pr.cells, pr.A, pr.b)):
-            first = it == 0
-            j = dict(theta=A @ q + b, burn=(BURN if x0 is None else 600) if first else (20 if law.__name__ == "law" else 8) * thin(N, rs), draws=DRAWS, thin=thin(N, rs), curve=1 if it < 3 else 4)
-            if first and x0 is None:
-                j["centre"] = centre
-            if first and x0 is not None:
-                j["x"] = x0[i]
-            jobs.append(j)
-        rs_ = pool.run(jobs)
-        if it == 0 and x0 is None:  # f0 was set by the workers
-            for i, r in enumerate(rs_):
-                if pr.centred:
-                    pr.b[i][F0] = r["theta"][F0]
-                else:
-                    q[pr.m + i if pr.shared else F0] = r["theta"][F0]
-        f = sum(w * A.T @ r["f"] for w, A, r in zip(pr.w, pr.A, rs_))
-        g = sum(w * A.T @ r["G"] @ A for w, A, r in zip(pr.w, pr.A, rs_))
-        damp = sum(w * MU * 5e5 / N / rs**2 * A.T @ r["S"] @ A for w, A, r, (N, rs) in zip(pr.w, pr.A, rs_, pr.cells))
-        W = sum(w * w * r["sdc"] ** 2 * A.T @ r["S"] @ A / (EFF * r["n"]) for w, A, r in zip(pr.w, pr.A, rs_))  # covariance of f / 2
-        k_ = rs_[0]["m"]
-        G = (nz * G + k_ * g) / (nz + k_) if nz else g
-        nz += k_
-        S = (it * S + damp) / (it + 1)
-        hist.append((q.copy(), f, W, sum(w * r["E"] for w, r in zip(pr.w, rs_)), [r["E"] for r in rs_], [r["se"] for r in rs_]))
-        d = np.sqrt(np.diag(G))
-        d = np.where(d > 0, d, 1.0)  # numbers that are held have no gradient and stay where they are
-        M = (G + S) / d[:, None] / d + 2 * law.n / nz * np.eye(m)
-        l, V = np.linalg.eigh(M)
-        U = V / np.sqrt(np.maximum(l, 1e-9)) / d[:, None]
-        k = max(0, min(it, int(0.4 * (it + 1))))
-        late = hist[k:]
-        back = M * d[:, None] * d
-        a = np.mean([U.T @ (back @ (h[0] - q)) - 0.5 * U.T @ h[1] for h in late], 0)
-        noise = np.einsum("ik,ij,jk->k", U, np.mean([h[2] for h in late], 0) / len(late), U)
-        keep = np.clip(1 - 1.5 * noise / np.maximum(a * a, 1e-30), 0, 1)
-        dq = U @ (keep * a)
-        lim = 1.0
-        for (N, rs), A, r in zip(pr.cells, pr.A, rs_):  # no cell may change too much in a round
-            v = A @ dq
-            lim = min(lim, env("STEP", 0.35) / max(np.sqrt(v @ r["S"] @ v), 1e-9), np.sqrt(5e5 / N / rs**2 / max(v @ r["G"] @ v, 1e-9)))
-        gain = -((keep * (2 - keep)) * a * a).sum()
-        print("round %d  weighted E %.1f  modes %d/%d  model gain %.1f  step %.2f  [%.0f s]" % (it, hist[-1][3], (keep > 0).sum(), m, gain, lim, time.time() - t0))
-        for c, r in zip(pr.cells, rs_):
-            print("   " + show(c, r) + "  [%.0f + %.0f s]" % r["t"])
-        sys.stdout.flush()
-        q = q + lim * dq
-        x = [r["x"] for r in rs_]
-        if pr.centred:
-            for b, r in zip(pr.b, rs_):
-                b[F0] -= r["arg"][0]
-        saver(out, q, x, hist, rs_)
-    return q
 
 
 def widened(Q, basis):
@@ -223,7 +159,7 @@ def main(mode, start, out, rounds, *cells):
 
     if mode == "refit" and pr.centred:
         pr.b[0][F0] = q[F0]
-    newton(pr, pool, q, rounds, out, saver, x0, centre)
+    guided.fit(pr, pool, q, rounds, out, saver, x0, centre, show, thin, BURN, DRAWS, F0)
 
 
 def subprocess_build(cells):
