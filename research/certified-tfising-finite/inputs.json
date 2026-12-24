@@ -1,0 +1,851 @@
+{
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "rows": [
+    {
+      "id": "TFIsing/chain_200_O_1",
+      "n": 200,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "path": "data/TFIsing/chain_200_O_1.json",
+      "sha": "4a0c0a12901060c587057188c433f87afd9c832f",
+      "best": {
+        "variational": {
+          "energy": -254.28508,
+          "sigma": 0.00006,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -254.28518159,
+          "sigma": null,
+          "method": "Exact solution",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/chain_10_O_1",
+      "n": 10,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "path": "data/TFIsing/chain_10_O_1.json",
+      "sha": "8fcaee5631b01b641812728017de234ddbdebbdc",
+      "best": {
+        "exact": {
+          "energy": -12.381489999654734,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -12.381718,
+          "sigma": 0.000022,
+          "method": "VMC",
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "TFIsing/chain_10_P_1",
+      "n": 10,
+      "boundary": "P",
+      "params": {
+        "h": 1
+      },
+      "path": "data/TFIsing/chain_10_P_1.json",
+      "sha": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+      "best": {
+        "exact": {
+          "energy": -12.784906442999322,
+          "sigma": null,
+          "method": "Exact solution",
+          "verified": true
+        },
+        "variational": {
+          "energy": -12.785231,
+          "sigma": 0.000048,
+          "method": "VMC",
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "TFIsing/chain_32_P_1",
+      "n": 32,
+      "boundary": "P",
+      "params": {
+        "h": 1
+      },
+      "path": "data/TFIsing/chain_32_P_1.json",
+      "sha": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+      "best": {
+        "exact": {
+          "energy": -40.76003249419223,
+          "sigma": null,
+          "method": "Exact solution",
+          "verified": true
+        },
+        "variational": {
+          "energy": -40.76003249394725,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/chain_32_P_0.5",
+      "n": 32,
+      "boundary": "P",
+      "params": {
+        "h": 0.5
+      },
+      "path": "data/TFIsing/chain_32_P_0.5.json",
+      "sha": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+      "best": {
+        "exact": {
+          "energy": -34.03342111916819,
+          "sigma": null,
+          "method": "Exact solution",
+          "verified": true
+        },
+        "variational": {
+          "energy": -34.033633,
+          "sigma": 0.000056,
+          "method": "VMC",
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_2.5",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 2.5
+      },
+      "path": "data/TFIsing/square_121_O_2.5.json",
+      "sha": "cc57345c1123b813fd7ee086f53d59f216a35473",
+      "best": {
+        "variational": {
+          "energy": -331.83403,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/chain_8_P_0.5",
+      "n": 8,
+      "boundary": "P",
+      "params": {
+        "h": 0.5
+      },
+      "path": "data/TFIsing/chain_8_P_0.5.json",
+      "sha": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+      "best": {
+        "exact": {
+          "energy": -8.509082235140285,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -8.509061,
+          "sigma": null,
+          "method": "QITE",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/chain_8_P_2",
+      "n": 8,
+      "boundary": "P",
+      "params": {
+        "h": 2
+      },
+      "path": "data/TFIsing/chain_8_P_2.json",
+      "sha": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+      "best": {
+        "exact": {
+          "energy": -17.018164470280535,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -17.012898,
+          "sigma": null,
+          "method": "Sparse-QITE",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_2.8",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 2.8
+      },
+      "path": "data/TFIsing/square_121_O_2.8.json",
+      "sha": "81d43ac4d970fb2b85384dc50532b203af3499fd",
+      "best": {
+        "variational": {
+          "energy": -361.90979,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_100_O_3",
+      "n": 100,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_100_O_3.json",
+      "sha": "db3614fa5f3e123c7b458e99047200c83add0064",
+      "best": {
+        "variational": {
+          "energy": -316.977,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_3.2",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 3.2
+      },
+      "path": "data/TFIsing/square_121_O_3.2.json",
+      "sha": "5479b61691bfe4763729c7a13ec6e7b3fb045336",
+      "best": {
+        "variational": {
+          "energy": -406.29985,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_3.1",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 3.1
+      },
+      "path": "data/TFIsing/square_121_O_3.1.json",
+      "sha": "8418444c6a0bdaf6d293e646e1e3027793b4546d",
+      "best": {
+        "variational": {
+          "energy": -395.01297,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_2.9",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 2.9
+      },
+      "path": "data/TFIsing/square_121_O_2.9.json",
+      "sha": "ef1c66bd09e7a92490027a458498078ca1f4016b",
+      "best": {
+        "variational": {
+          "energy": -372.76833,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_3.5",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 3.5
+      },
+      "path": "data/TFIsing/square_121_O_3.5.json",
+      "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+      "best": {
+        "variational": {
+          "energy": -440.58036,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_2",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 2
+      },
+      "path": "data/TFIsing/square_121_O_2.json",
+      "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+      "best": {
+        "variational": {
+          "energy": -290.49196,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_3",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_121_O_3.json",
+      "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+      "best": {
+        "variational": {
+          "energy": -383.8241,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        },
+        "projected": {
+          "energy": -383.82652,
+          "sigma": 0.00484,
+          "method": "CP-AFQMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_144_O_2",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "h": 2
+      },
+      "path": "data/TFIsing/square_144_O_2.json",
+      "sha": "c9ae3bd412b2dcc482f1d4d66b0778b0f98906a3",
+      "best": {
+        "variational": {
+          "energy": -346.98277872,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_121_O_4",
+      "n": 121,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "path": "data/TFIsing/square_121_O_4.json",
+      "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+      "best": {
+        "variational": {
+          "energy": -498.60591,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_144_O_3.5",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "h": 3.5
+      },
+      "path": "data/TFIsing/square_144_O_3.5.json",
+      "sha": "3a9ab99150c9186a687a6556680bb36094003134",
+      "best": {
+        "variational": {
+          "energy": -524.5171056,
+          "sigma": 0.0000432,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -524.50992,
+          "sigma": 0.00576,
+          "method": "QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_144_O_2.5",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "h": 2.5
+      },
+      "path": "data/TFIsing/square_144_O_2.5.json",
+      "sha": "617a216c6095610cd1fbedd1b90cf4b6ebc1aa86",
+      "best": {
+        "variational": {
+          "energy": -395.66232,
+          "sigma": 0.000072,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -395.6544,
+          "sigma": 0.00432,
+          "method": "QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_16_O_3.5",
+      "n": 16,
+      "boundary": "O",
+      "params": {
+        "h": 3.5
+      },
+      "path": "data/TFIsing/square_16_O_3.5.json",
+      "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+      "best": {
+        "exact": {
+          "energy": -57.824369776403735,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -57.82436977,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_144_O_3",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_144_O_3.json",
+      "sha": "5a9827fd6d0cd47d8cc779d9dd3ed9f3e96a2ff6",
+      "best": {
+        "variational": {
+          "energy": -457.041866,
+          "sigma": 0.000027,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -457.03872,
+          "sigma": 0.00576,
+          "method": "QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_16_O_2",
+      "n": 16,
+      "boundary": "O",
+      "params": {
+        "h": 2
+      },
+      "path": "data/TFIsing/square_16_O_2.json",
+      "sha": "60b40c9f58619446d48152b51bc38084f00dd2e7",
+      "best": {
+        "exact": {
+          "energy": -35.90725762040889,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -35.90725762,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_144_O_4",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "path": "data/TFIsing/square_144_O_4.json",
+      "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+      "best": {
+        "variational": {
+          "energy": -593.53892352,
+          "sigma": 0.00000864,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -593.53632,
+          "sigma": 0.00576,
+          "method": "QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_16_O_1",
+      "n": 16,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "path": "data/TFIsing/square_16_O_1.json",
+      "sha": "6f34452d3d082932d63d38ab9c5dc1aacef1f4f7",
+      "best": {
+        "exact": {
+          "energy": -26.8605046395279,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -26.86050464,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_2.5",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 2.5
+      },
+      "path": "data/TFIsing/square_441_O_2.5.json",
+      "sha": "43412a6c3bf716b7253fdfe328de12c27fb2b3bd",
+      "best": {
+        "variational": {
+          "energy": -1223.09586,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_256_P_3.05",
+      "n": 256,
+      "boundary": "P",
+      "params": {
+        "h": 3.05
+      },
+      "path": "data/TFIsing/square_256_P_3.05.json",
+      "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+      "best": {
+        "variational": {
+          "energy": -829.329408,
+          "sigma": 0.000512,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_400_O_3",
+      "n": 400,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_400_O_3.json",
+      "sha": "c6ebcefe8c663635fcca01d9707fd2d9655b9ebf",
+      "best": {
+        "variational": {
+          "energy": -1272.788,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_36_P_3",
+      "n": 36,
+      "boundary": "P",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_36_P_3.json",
+      "sha": "1bfdcf3b4ac868aef796ad7515c941226dca4a6b",
+      "best": {
+        "exact": {
+          "energy": -115.23270730371848,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -115.23270149009103,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_16_O_3",
+      "n": 16,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_16_O_3.json",
+      "sha": "810aeccf057d0be40c62e1b36e582dcc0a0ba146",
+      "best": {
+        "exact": {
+          "energy": -50.18662388277774,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -50.18662388,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_3.1",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 3.1
+      },
+      "path": "data/TFIsing/square_441_O_3.1.json",
+      "sha": "aa07a9d5a630ffeb068425177db404c9d0a4c925",
+      "best": {
+        "variational": {
+          "energy": -1443.86046,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_2.8",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 2.8
+      },
+      "path": "data/TFIsing/square_441_O_2.8.json",
+      "sha": "a89c9e60ec68997400a7756044d679f1fdfe93f1",
+      "best": {
+        "variational": {
+          "energy": -1326.25017,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_2.9",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 2.9
+      },
+      "path": "data/TFIsing/square_441_O_2.9.json",
+      "sha": "e5232efbc91556f60a3131b6f3796afdfca4fee3",
+      "best": {
+        "variational": {
+          "energy": -1363.95567,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_3.2",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 3.2
+      },
+      "path": "data/TFIsing/square_441_O_3.2.json",
+      "sha": "5503902342da43fc39e4ab684792d42714d9f6c6",
+      "best": {
+        "variational": {
+          "energy": -1484.72352,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_2",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 2
+      },
+      "path": "data/TFIsing/square_441_O_2.json",
+      "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+      "best": {
+        "variational": {
+          "energy": -1081.41579,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_64_P_3.05",
+      "n": 64,
+      "boundary": "P",
+      "params": {
+        "h": 3.05
+      },
+      "path": "data/TFIsing/square_64_P_3.05.json",
+      "sha": "3d97ed6fc6965e1c848bbc50162b41b2182e5404",
+      "best": {
+        "variational": {
+          "energy": -207.465088,
+          "sigma": 0.000128,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_3.5",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 3.5
+      },
+      "path": "data/TFIsing/square_441_O_3.5.json",
+      "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+      "best": {
+        "variational": {
+          "energy": -1609.08993,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_3",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_441_O_3.json",
+      "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+      "best": {
+        "variational": {
+          "energy": -1403.45163,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_64_O_3",
+      "n": 64,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "path": "data/TFIsing/square_64_O_3.json",
+      "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      "best": {
+        "variational": {
+          "energy": -202.5077,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_441_O_4",
+      "n": 441,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "path": "data/TFIsing/square_441_O_4.json",
+      "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+      "best": {
+        "variational": {
+          "energy": -1819.98054,
+          "sigma": null,
+          "method": "full update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "TFIsing/square_9_O_0.5",
+      "n": 9,
+      "boundary": "O",
+      "params": {
+        "h": 0.5
+      },
+      "path": "data/TFIsing/square_9_O_0.5.json",
+      "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+      "best": {
+        "exact": {
+          "energy": -12.44916,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "approximate": {
+          "energy": -12.4479,
+          "sigma": null,
+          "method": "PT2",
+          "verified": true
+        }
+      }
+    }
+  ]
+}
