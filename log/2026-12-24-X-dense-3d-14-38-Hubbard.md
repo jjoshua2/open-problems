@@ -39,3 +39,23 @@ pr: none (research only)
 - The three sc_38 states are packaged in states/sc_38_P_19_19_{0.5,1,2}/ from the round-14 finals.
 - Still running: checks/run38.sh (PID 1823298), sequential crowded (0.3, 0.15) and uniform checks of sc_38 rs 0.5, 1, 2.
 - Not done: crowding results, logpsi-check and verifier runs on the three sc_38 states, second verifier seed on sc_14 rs 0.8 and 0.9.
+
+**Checkpoint (2026-12-24 06:03 EST, Hubbard):** branch hubbard-x-dense-3d-14-38-20261224, commit 96f3264ccc91cc6a829a595b408c8923569703ce (pushed to fork). Claim stays open: no sc_38 verifier score has finished yet.
+
+| Cell | Listed (Ha/e) | Ours (Ha/e) | Below listed (uHa/e) | Target (Ha/e) | Above target (uHa/e) | Evidence |
+|---|---:|---:|---:|---:|---:|---|
+| sc_14 rs 0.8 | 1.07090813(75) | 1.069364(87) | 1544 | 1.068858(24) | 506 | verifier v1.14.3, seed 1, 65,536 samples |
+| sc_14 rs 0.9 | 0.77542578(57) | 0.774201(75) | 1225 | 0.773570(28) | 631 | verifier v1.14.3, seed 1, 65,536 samples |
+| sc_38 rs 0.5 | 3.20942588(140) | 3.208265(140) | 1161 | 3.20713(10) | 1135 | own VMC, 30,720 samples, round-14 final |
+| sc_38 rs 1 | 0.52593058(40) | 0.525319(62) | 612 | 0.52448(21) | 839 | own VMC, 30,720 samples, round-14 final |
+| sc_38 rs 2 | -0.01537508(19) | -0.015684(26) | 309 | -0.01632(38) | 636 | own VMC, 30,720 samples, round-14 final |
+
+Crowding (sc_38, own VMC; uniform 30,720 samples, crowded 0.3 and 0.15 of the box 15,360 each), difference from uniform in combined SE:
+- rs 0.5: uniform 3208264.6(139.8), crowd 0.3 3208085.2(184.3) (-0.78 SE), crowd 0.15 3208468.2(188.8) (+0.87 SE) uHa/e.
+- rs 1: uniform 525318.5(61.7), crowd 0.3 525446.1(90.8) (+1.16 SE), crowd 0.15 525300.4(86.3) (-0.17 SE) uHa/e.
+- rs 2: uniform -15684.3(26.4), crowd 0.3 -15726.1(37.4) (-0.91 SE), crowd 0.15 -15761.2(38.0) (-1.66 SE) uHa/e.
+- Split R-hat (energy) 1.0012-1.0030. Kinetic balance consistent with 0 in all nine runs (largest 1.6 SE).
+
+logpsi-check passes for all three sc_38 packaged states (max |d log|psi|| 7.1e-14, 2.0e-13, 2.6e-13; phase difference 0).
+
+Not done: verifier v1.14.3 scores of sc_38 rs 0.5 (started 05:30 EST, still running at 06:03 EST, PID 1834422), rs 1 and rs 2; second verifier seed on sc_14 rs 0.8 and 0.9.
