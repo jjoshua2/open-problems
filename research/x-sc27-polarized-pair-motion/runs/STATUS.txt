@@ -1,8 +1,12 @@
-Checkpoint 2026-12-24 11:20 EST. Background (leave running):
-- theory rs1 100k seed 77 (PID 2101645), trained rs1 after step1 100k seed 77 (2101639), trained rs1 after step2 100k seed 77 (2105700), trained rs2 after step1 100k seed 77 (2101642)
-Results so far (Ha/e):
-- theory rs1 200k seed 21: 1.0517068(99), listed 1.051771(4): -64.2 uHa/e, 6.0 SE
-- theory rs2 200k seed 21: 0.0984807(81), listed 0.09846(2): +20.7 uHa/e
-- trained rs1 after step2, 20k seed 99: 1.0517381(171)
-- trained rs2 after step2, 20k seed 99: 0.0984475(126)
-Snapshots: states/trained/rs{1,2}_after_step{1,2}.txt (training finished 11:04)
+Checkpoint 2026-12-24 11:30 EST. No jobs of ours running.
+rs 1 (listed 1.051771(4) Ha/e):
+- theory 200k seed 21: 1.0517068(99)  (-64.2 uHa/e, 6.0 SE); theory 100k seed 77: 1.0517300(140) (-41.0, 2.8 SE); pooled 1.0517145(81) (-56.5, 6.3 SE)
+- trained after step 1, 100k seed 77: 1.0517007(103) (-70.3, 6.4 SE), spread 0.835
+- trained after step 2, 100k seed 77: 1.0517153(67) (-55.7, 7.1 SE), spread 0.085; 20k seed 99: 1.0517381(171)
+- crowded starts 0.3/0.15 clean for trained after step 1 and step 2 (and theory)
+- packaged: states/packaged/theory_rs1, trained_rs1_after1, trained_rs1_after2 (configs from JAX). logpsi-check + verifier pending: verifier slot busy.
+rs 2 (listed 0.09846(2)):
+- theory 200k seed 21: 0.0984807(81) (+20.7)
+- trained after step 1, 100k seed 77: 0.0984247(46) (-35.3, 1.7 SE); trained after step 2, 20k seed 99: 0.0984475(126) (-12.5)
+- crowded starts clean for trained after step 1
+rs 5, rs 10: theory 20k +109, +165 uHa/e above listed. rs 5 training not started.
