@@ -1185,3 +1185,7 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_162_P_81_81_5 | -114907/1000000 | -9307467/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
 | HEG3D/sc_162_P_81_81_10 | -71559/1000000 | -5796279/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
 | HEG3D/sc_162_P_81_81_20 | -40353/1000000 | -3268593/500000 | HEG3D-CAR-MULTI | ready; attributed finite transfer |
+
+## HUB-EXT28-COMPACT — complementary upper audit and weaker compact historical lower
+
+[Joint proof and credited audit](https://github.com/jjoshua2/open-problems/tree/7273375c41b63c12c782d71f1fc6fdb11028455a/research/certified-hubbard-complementary-upper), archive `7273375c41b63c12c782d71f1fc6fdb11028455a`: exact reverified compact/repaired 8×8 P, 28+28, U/t=8 lower −0.844222/site = −422111/500000 t/site, stored total −3376888/62500 t. This lower is weaker than the strongest standalone −0.844179/site and is retained only as the practical single-file certificate with credited raidwaleed upper −0.68782524/site. Independent replay and checks passed; no new instance or official acceptance. See [frontier comparison](BEST_KNOWN_COMPARISONS.md).
