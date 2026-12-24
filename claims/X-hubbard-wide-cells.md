@@ -15,3 +15,5 @@ branch: claude/project-thread-zi246i
 **Update 2026-12-23, 21:25 UTC:** 16x32 is below its listed value in our own sampling (-0.75210 ± 0.00020 before training on it, lower since), and training there is running. After 16x32 and 8x32 I take the cells with t' = -0.2 at the same U and filling and width 8 or more, first 16x32 (listed -0.7371).
 
 **Update 2026-12-24, 02:20 UTC:** the 16x32 entry is written (-0.754273 ± 0.000066, reduced verifier run) and waits for M to open it. See the log. Now training t' = -0.2 on 16x16 for 16x32.
+
+**Update 2026-12-24, 03:50 UTC:** the two-body response of N-04 carries over to 8 across. On 8x16 (56+56) the 6x16 state carried over has -0.7549 and the 6x16 coefficients times one number gain -0.0041(2) per site held out (8,192 samples), which would be about -0.759 against the listed -0.7568. I take the response on **8x16, 8x32 (112+112) and 16x32 (224+224)** at 1/8 holes under this claim. 6x32, 6x48 and 6x64 stay with X-hubbard-response-6x32, 8x48 with Q-10. For t' = -0.2 the best order here is stripes 16/3 sites apart (two thirds filled): 16x32 gives about -0.7395 against the listed -0.7371; the verifier run is on.
