@@ -1,10 +1,9 @@
-# 128e connected disjoint-bond profiles: partial checkpoint (2026-12-24 00:51 ET)
+# 128e connected disjoint-bond profiles: partial checkpoint (2026-12-24 01:37 ET)
 
-No 128e connected profile (banks/dconnL*.npz) is finished yet.
+Finished: the four 128e twist-0 PM connected profiles, banks/dconnLPM30_0.npz .. dconnLPM33_0.npz.
+Not finished: the four 128e stripe connected profiles, banks/dconnLstripe{30..33}_0.npz.
 
-The eight decay_conn.py jobs left running on Dec 23 were killed by a box-wide out-of-memory event at about 00:20 ET on Dec 24, before writing any output (decay_conn.py writes its .npz only at the end). They were restarted with run_ckpt.py, which does the same computation as decay_conn.py but saves the per-chain accumulators after every chain (ck_<key>.npz, field `done` = number of completed chains out of 12). supervise.sh restarts killed jobs from these checkpoints, at most 4 at a time.
+Progress at 01:36 ET, chains done out of 12: Lstripe30_0 5, Lstripe31_0 5, Lstripe32_0 5, Lstripe33_0 3.
+A box-wide out-of-memory event at 01:21 ET killed the stripe jobs and supervise.sh; supervise.sh was restarted at 01:28 ET with MAXPAR=3, and the jobs resumed from their per-chain checkpoints (ck_<key>.npz, field done = completed chains out of 12). The jobs and supervise.sh were left running.
 
-Progress at checkpoint time (chains done / 12): LPM30_0 7, LPM31_0 8, LPM32_0 7, LPM33_0 8; Lstripe30_0..Lstripe33_0 0 (queued behind the PM jobs).
-Each chain takes about 3-5 minutes of wall time under the current box load.
-
-Resume: copy ck_*.npz to /workspace/o04_conn_ckpt/ and run supervise.sh (or run_ckpt.py <key>), from research/heg-periodic-fields with PYTHONPATH=o04:competition:lowq:spinfit:spectra:joint:response:exchange:lattice. When all eight banks/dconnL*.npz exist, run decay_analyse.py and summary.py and update README.md.
+Resume: copy ck_*.npz to /workspace/o04_conn_ckpt/ (only if newer than the ones there) and run supervise.sh from /workspace/o04_conn_ckpt, or run_ckpt.py <key> from research/heg-periodic-fields with PYTHONPATH=o04:competition:lowq:spinfit:spectra:joint:response:exchange:lattice. When all four banks/dconnLstripe*.npz exist, rerun decay_analyse.py and summary.py and update README.md.

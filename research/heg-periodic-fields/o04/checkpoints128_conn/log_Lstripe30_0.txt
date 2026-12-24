@@ -1,0 +1,6 @@
+Lstripe30_0 chain 1 / 12 sec 227.7
+Lstripe30_0 chain 2 / 12 sec 371.8
+Lstripe30_0 chain 3 / 12 sec 520.4
+Lstripe30_0 chain 4 / 12 sec 852.6
+Lstripe30_0 resume from chain 4
+Lstripe30_0 chain 5 / 12 sec 331.9

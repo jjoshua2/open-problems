@@ -3,7 +3,7 @@
 cd /workspace/o04_phase_rs30/research/heg-periodic-fields
 export PYTHONPATH=o04:competition:lowq:spinfit:spectra:joint:response:exchange:lattice OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 KEYS="LPM30_0 LPM31_0 LPM32_0 LPM33_0 Lstripe30_0 Lstripe31_0 Lstripe32_0 Lstripe33_0"
-MAXPAR=4
+MAXPAR=3
 while true; do
   left=0
   running=$(pgrep -fc "run_ckpt.py" )

@@ -7,3 +7,9 @@ LPM32_0 chain 4 / 12 sec 147.8
 LPM32_0 chain 5 / 12 sec 349.1
 LPM32_0 chain 6 / 12 sec 661.7
 LPM32_0 chain 7 / 12 sec 910.7
+LPM32_0 chain 8 / 12 sec 1247.8
+LPM32_0 chain 9 / 12 sec 1445.0
+LPM32_0 chain 10 / 12 sec 1631.2
+LPM32_0 chain 11 / 12 sec 1797.8
+LPM32_0 chain 12 / 12 sec 2015.3
+LPM32_0 done sec 2015.3

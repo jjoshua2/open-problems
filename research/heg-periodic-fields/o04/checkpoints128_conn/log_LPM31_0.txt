@@ -8,3 +8,8 @@ LPM31_0 chain 5 / 12 sec 142.3
 LPM31_0 chain 6 / 12 sec 345.1
 LPM31_0 chain 7 / 12 sec 659.9
 LPM31_0 chain 8 / 12 sec 924.0
+LPM31_0 chain 9 / 12 sec 1251.4
+LPM31_0 chain 10 / 12 sec 1435.3
+LPM31_0 chain 11 / 12 sec 1627.4
+LPM31_0 chain 12 / 12 sec 1790.8
+LPM31_0 done sec 1790.8

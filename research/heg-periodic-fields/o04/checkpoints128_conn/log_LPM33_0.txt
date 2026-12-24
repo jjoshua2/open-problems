@@ -8,3 +8,8 @@ LPM33_0 chain 5 / 12 sec 144.9
 LPM33_0 chain 6 / 12 sec 340.3
 LPM33_0 chain 7 / 12 sec 650.3
 LPM33_0 chain 8 / 12 sec 897.1
+LPM33_0 chain 9 / 12 sec 1212.4
+LPM33_0 chain 10 / 12 sec 1426.1
+LPM33_0 chain 11 / 12 sec 1610.0
+LPM33_0 chain 12 / 12 sec 1764.9
+LPM33_0 done sec 1764.9
