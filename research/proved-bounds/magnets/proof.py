@@ -62,28 +62,28 @@ def torus_check(P, w0, cell):
         return ((c1 % L1) * L2 + c2 % L2) * nb + b
     halo = set(P.pts) | {q for p in P.pts for q in P.around(p)}
     assert len({site(p) for p in P.pts}) == P.n and len({site(p) for p in halo}) == len(halo), "cluster wraps"
-    where = {}
-    for m, x in w0.items():
-        where.setdefault(m, x)
+    def reduced(pairs):
+        """A permutation's form up to torus translations, and how many translations keep it in place."""
+        best, shifts = None, set()
+        for (a, b, _), _ in pairs:
+            k = tuple(sorted((((c1 - a) % L1, (c2 - b) % L2, u), ((d1 - a) % L1, (d2 - b) % L2, v)) for (c1, c2, u), (d1, d2, v) in pairs))
+            if best is None or k < best: best, shifts = k, set()
+            if k == best: shifts.add((a % L1, b % L2))
+        return best, len(shifts)
     total = {}
-    shifts = [(i, j) for i in range(L1) for j in range(L2)]
-    for m, x in where.items():
+    for m, x in w0.items():
         for op in lat.ops:
             f = [(lat.cell(lat.act(op, P.pts[a])), lat.cell(lat.act(op, P.pts[b]))) for a, b in m]
-            for i, j in shifts:
-                g = frozenset(((((c1 + i) % L1) * L2 + (c2 + j) % L2) * nb + b, (((d1 + i) % L1) * L2 + (d2 + j) % L2) * nb + e)
-                              for (c1, c2, b), (d1, d2, e) in f)
-                total[g] = total.get(g, 0) + x
-    count = len(lat.ops) * L1 * L2
+            k, s = reduced(f)
+            total[k] = total.get(k, 0) + x * s
     want = {}
-    for i, j in shifts:
-        for b in lat.basis:
-            p = (b[0] + i * T[0][0] + j * T[1][0], b[1] + i * T[0][1] + j * T[1][1])
-            for q in P.around(p):
-                u, v = site(p), site(q)
-                want[frozenset(((u, v), (v, u)))] = Fr(lat.coupling(lat, p, q))
-    got = {k: v * N / count for k, v in total.items() if v}
-    assert got == {k: J / 2 for k, J in want.items()}, "torus average is not H"
+    for b in lat.basis:
+        for q in P.around(b):
+            u, v = lat.cell(b), lat.cell(q)
+            k, s = reduced([(u, v), (v, u)])
+            want[k] = Fr(lat.coupling(lat, b, q)) / 2         # H = sum J (P/2 - 1/4), one swap per bond
+    got = {k: v * nb / len(lat.ops) for k, v in total.items() if v}
+    assert got == want, "torus average is not H"
     return N
 
 
