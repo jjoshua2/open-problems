@@ -10,7 +10,7 @@ else: it=0; avg=None; r=H.seeds(nc,a.seed); x=d["x"][np.arange(nc)%len(d["x"])].
 def align(p,q): u,_,v=np.linalg.svd(p.T@q); return p@(u@v)
 end=it+a.steps; last=time.time()
 while it<end:
-    t0=time.time(); oc,oe,ol,info=R.run(c,c0,x,r,ns=a.per,thin=a.thin); t1=time.time(); e=oe.ravel(); n=len(e); O,F,av,_,bad=joint.grad(st,R,c,c0,oc.reshape(n,L),cls,sc); Fr=red(F).astype(np.float64); ia=1/av; mu=(Fr*ia[:,None]).mean(0)/ia.mean(); Oc=(Fr-mu)*ia[:,None]; X=np.hstack([O.astype(np.float64),Oc,ia[:,None]]); t2=time.time()
+    t0=time.time(); oc,oe,ol,info=R.run32(c,c0,x,r,ns=a.per,thin=a.thin); t1=time.time(); e=oe.ravel(); n=len(e); O,F,av,_,bad=joint.grad(st,R,c,c0,oc.reshape(n,L),cls,sc); Fr=red(F).astype(np.float64); ia=1/av; mu=(Fr*ia[:,None]).mean(0)/ia.mean(); Oc=(Fr-mu)*ia[:,None]; X=np.hstack([O.astype(np.float64),Oc,ia[:,None]]); t2=time.time()
     med=np.median(e); s=1.4826*np.median(abs(e-med)); ec=np.clip(e,med-6*s,med+6*s); m0=np.median(X,0); lim=np.maximum(6*np.percentile(abs(X-m0),99,axis=0),12*X.std(0))+1e-12; X=np.clip(X,m0-lim,m0+lim); X-=X.mean(0); sd=X.std(0); keep=sd>1e-7; v=sd**2; vb=np.r_[np.full(PA,v[:PA].mean()),np.full(K,np.median(v[PA:PA+K])),v[-1]]; sd[~keep]=1; X/=sd; X[:,~keep]=0; pbf.lib.pthreads(4); S=X.T@X/n; f=X.T@(ec-ec.mean())/n; S[np.diag_indices(len(S))]+=a.shift+a.eps*vb/np.maximum(v,1e-14); dx=sl.solve(S,f,assume_a="pos"); q=np.sqrt(((X@dx)**2).mean()); h=a.lr*min(1,a.maxd/(a.lr*q)); dx=-h*dx/sd*keep
     st=st.updated(cls,dx[:PA]*sc); dc=dx[PA:PA+K]; c=c+np.append(dc,0)[lab]*(lab>=0); c0=c0+dx[-1]-mu@dc; z=1/np.median(np.abs(av)); c*=z; c0*=z; R=fast.Resp(st,(.4,),1); it+=1
     if avg is None: avg=[st,c.copy(),c0,1.0]
