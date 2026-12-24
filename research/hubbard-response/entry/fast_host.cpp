@@ -42,12 +42,18 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
           la.clear(); lb.clear(); ok = near_value(*c, y, v); if (ok && memcmp(c->s.data(), y, L)) { keep(y); h->ready[r] = std::isfinite(v.l); } } }
       if (!ok) { full++; h->ready[r] = 0; bool good = fresh(c, y); h->age[r] = 0; la.clear(); lb.clear(); v = {good ? (c->lpsi0+log(fabs(c->c0+c->cs))) : -INFINITY, good ? csign(*c) : 1}; if (!good) { put(r, v, 1); c.reset(); la.clear(); continue; } h->osg[r] = ordersign(*c); }
       put(r, v, h->osg[r] * hopsign(*c, y)); } }
-  else {
+  else {      // connected configurations: consecutive rows of one parent differ on at most four sites, so the parents' blocks are found first
+    std::vector<char> cut(n, 0); cut[0] = 1;
+    #pragma omp parallel for schedule(static)
+    for (int64_t r = 1; r < n; r++) { int at[4]; cut[r] = differ(L, &S[(r - 1) * L], &S[r * L], at, 4) > 4; }
+    std::vector<int64_t> b; for (int64_t r = 0; r < n; r++) if (cut[r]) b.push_back(r); b.push_back(n);
+    if ((int)b.size() - 1 < 4 * nt) { std::vector<int64_t> q; const int64_t most = std::max<int64_t>(64, n / (4 * nt)); for (size_t k = 0; k + 1 < b.size(); k++) for (int64_t r = b[k]; r < b[k + 1]; r += most) q.push_back(r); q.push_back(n); b.swap(q); }
     #pragma omp parallel reduction(+ : full, nr)
-    { auto& c = h->loc[omp_get_thread_num()]; bool have = false; int osg = 1; std::vector<int8_t> par(L);
-      #pragma omp for schedule(dynamic, 1536)
-      for (int64_t r = 0; r < n; r++) { const int8_t* y = &S[r * L]; Val v; if (have && near_value(*c, y, v)) { nr++; put(r, v, osg * hopsign(*c, y)); continue; }
-        const int8_t* p = y; if (r + 2 < n) { const int8_t *a = y, *b = y + L, *d = y + 2 * L; for (int i = 0; i < L; i++) par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; int at[2]; if (differ(L, par.data(), a, at, 2) <= 2 && differ(L, par.data(), b, at, 2) <= 2 && differ(L, par.data(), d, at, 2) <= 2) { int nu = 0, nd = 0; for (int i = 0; i < L; i++) { nu += up(par[i]); nd += dn(par[i]); } if (nu + nd == h->p.N && nu * 2 == h->p.N) p = par.data(); } }
-        full++; have = fresh(c, p); if (have) osg = ordersign(*c); if (!have || !near_value(*c, y, v)) { have = fresh(c, y); full++; if (!have) { put(r, {-INFINITY, 1}, 1); continue; } osg = ordersign(*c); v = {(c->lpsi0+log(fabs(c->c0+c->cs))), csign(*c)}; } put(r, v, osg * hopsign(*c, y)); } } }
+    { auto& c = h->loc[omp_get_thread_num()]; std::vector<int8_t> par(L);
+      #pragma omp for schedule(dynamic, 1)
+      for (int64_t k = 0; k < (int64_t)b.size() - 1; k++) { if (b[k + 1] == b[k] + 1) { if (!c) { c.reset(new Fast); c->cc = h->coef.data(); c->init(&h->p, h->coef.data(), h->c0); } std::vector<int>& at_ = c->at; int sg; double cs; const int8_t* y = &S[b[k] * L]; place(y, L, at_.data()); const double l = eval(h->p, y, at_.data(), c->w, sg, nullptr, c->cc, &cs); full++; if (!(l > -1e299)) put(b[k], {-INFINITY, 1}, 1); else { const double f = c->c0 + cs; put(b[k], {l + log(fabs(f)), sg * (f < 0 ? -1 : 1)}, 1); } continue; }     // a configuration on its own
+        bool have = false; int osg = 1; for (int64_t r = b[k]; r < b[k + 1]; r++) { const int8_t* y = &S[r * L]; Val v; if (have && near_value(*c, y, v)) { nr++; put(r, v, osg * hopsign(*c, y)); continue; }
+        const int8_t* p = y; if (r + 2 < b[k + 1]) { const int8_t *a = y, *b_ = y + L, *d = y + 2 * L; for (int i = 0; i < L; i++) par[i] = a[i] == b_[i] || a[i] == d[i] ? a[i] : b_[i]; int at[2]; if (differ(L, par.data(), a, at, 2) <= 2 && differ(L, par.data(), b_, at, 2) <= 2 && differ(L, par.data(), d, at, 2) <= 2) { int nu = 0, nd = 0; for (int i = 0; i < L; i++) { nu += up(par[i]); nd += dn(par[i]); } if (nu + nd == h->p.N && nu * 2 == h->p.N) p = par.data(); } }
+        full++; have = fresh(c, p); if (have) osg = ordersign(*c); if (!have || !near_value(*c, y, v)) { have = fresh(c, y); full++; if (!have) { put(r, {-INFINITY, 1}, 1); continue; } osg = ordersign(*c); v = {(c->lpsi0+log(fabs(c->c0+c->cs))), csign(*c)}; } put(r, v, osg * hopsign(*c, y)); } } } }
   h->full += full; h->step += step; h->near_ += nr; }
 }
