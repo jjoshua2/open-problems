@@ -1889,3 +1889,11 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | J1J2/triangular_144_P_0.125 | -52843/100000 = -0.52843 S·S | -951174/3125 = -304.37568 (Pauli) | ENT16 | ready |
 | J1J2/triangular_196_P_0.125 | -52843/100000 = -0.52843 S·S | -2589307/6250 = -414.28912 (Pauli) | ENT16 | ready |
 | J1J2/triangular_400_P_0.125 | -52843/100000 = -0.52843 S·S | -105686/125 = -845.488 (Pauli) | ENT16 | ready |
+
+### Dec 24: 12×12 Hubbard half-filled U4 minimal finite PQG
+
+[Exact L12 proof and packed witness](https://github.com/jjoshua2/open-problems/tree/d2a2cee5d06b621aa8a8998ed4f819911d09de22/research/certified-hubbard-pqg-L12-U4-minimal). Finite P 72+72 U4; new exact twelfth-root phase basis using (1,√3)/2, symbolic and independent hopping checks. 800-step cold minimal relaxation produced −0.972482/site (raw −49927071726074822146835659274639/51339849309243290760616479817728), +.197132 over −1.169614, closes 63.8% of gap to listed stochastic AFQMC −123.95/144 total. Root replay byte-identical; 181.66s, 856MiB-class peak. Lossless dyadic quantized witness stores only symmetric upper triangle; decoded inputs match all quantized integers in original exact checker. Code, phase checks and witness retained; no new distinct instance, no official lower category.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_144_P_72_4 | -486241/500000 | -4376169/31250 | HUB-PQG-L12-U4-MIN | ready; exact twelfth-root certificate |
