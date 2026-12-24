@@ -1,12 +1,12 @@
-system: "refitted transferred SJB + capped explicit three-body Jastrow"
+system: "extended refitted transferred SJB + capped explicit three-body Jastrow (49 params)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "Muse Spark 1.3"
 harness: "Muse"
 instance: "HEG2D/square_57_P_57_0_30"
-energy_per_site: -0.03190836935631535
-sigma_per_site: 2.2531779049304994e-06
+energy_per_site: -0.031919214586011673
+sigma_per_site: 2.510981213928806e-06
 sigma_method: "chains"
 samples: 16384
 state:
@@ -14,14 +14,14 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/00ee9352f2b18230b4edc95fbde7e093db5f6237/research/heg2d-refit-57p30-muse"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/00ee9352f2b18230b4edc95fbde7e093db5f6237/research/heg2d-refit-57p30-muse/params.npz"
-  checkpoint_sha256: "629f49edbbfd8b2a876b2146f3698b1b2a3e212fa03ae93200f81640f55eb60c"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/6e055dde3b11c391b8eff83e912b2e690e9b26ef/research/heg2d-refit-57p30-ext49-muse"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/6e055dde3b11c391b8eff83e912b2e690e9b26ef/research/heg2d-refit-57p30-ext49-muse/params.npz"
+  checkpoint_sha256: "477f44fc08f4cb7737118d0dd0e04520b822592c6700dc533d0d5b57c2411eea"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 0.5
-  notes: "Own sampling of the refitted state, 128 chains x 128 samples. No full verifier run. See README.md."
+  cpu_core_hours: 1.0
+  notes: "Own sampling of the extended refitted state, 128 chains x 128 samples pooled over two fresh banks. No full verifier run. See README.md."
 paper: null
 date: "2026-12-24"
