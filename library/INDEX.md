@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-89 papers and other teams' entries, 162 formulas, 112 pieces of code, 67 ideas.
+91 papers and other teams' entries, 162 formulas, 112 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -660,6 +660,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution](papers/liu-zhang-propagator-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Backflow Transformations via Neural Networks for Quantum Many-Body Wave-Functions](papers/luo-clark-2019.md) | 2019 | Hubbard | variational | partly. Same cells as leaderboard rows, but the boundary was not confirmed in the text we read | part |
 | [Stripes in the extended t-t' Hubbard model: a variational Monte Carlo analysis](papers/marino-becca-tocchio-2022.md) | 2022 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Fermionic Wave Functions from Neural-Network Constrained Hidden States](papers/robledo-moreno-2022.md) | 2022 | Hubbard | variational | partly (check lattice size, boundary conditions, filling and U against QMBL Hubbard rows) | part |
 | [Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states](papers/roth-hidden-pfaffian-2025.md) | 2025 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
 | [Beyond Variational Bias: Resolving Intertwined Orders in the Hubbard Model](papers/viteritti-2026.md) | 2026 | Hubbard | variational | partly (exact lattice sizes and boundary conditions should be checked per row when benchmarking) | part |
 | [Stripes and spin-density waves in the doped two-dimensional Hubbard model: Ground state phase diagram](papers/xu-2022.md) | 2022 | Hubbard | projected | partly: same cell and Hamiltonian as our 8x48 entry, but constrained-path energies are not upper bounds | part |
@@ -679,6 +680,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Iterative backflow renormalization procedure for many-body ground-state wave functions of strongly interacting normal Fermi liquids](papers/taddei-2015.md) | 2015 | helium-3 | variational, projected, exact | no: helium | part |
 | [Nonlinear network description for many-body quantum systems in continuous space](papers/ruggeri-2018.md) | 2018 | helium-4, helium-3 | variational, projected | no: helium | part |
 | [Stable diagonal stripes in the t-J model at 1/8 doping from fPEPS calculations](papers/dong-2020.md) | 2020 | tJ | variational | yes, per site in units of t | part |
+| [Simulating the two-dimensional t-J model at finite doping with neural quantum states](papers/lange-2025.md) | 2025 | tJ | variational | partly (check lattice size, boundary conditions, J/t, t' and doping against QMBL tJ rows) | part |
 | [Finite compressibility in the low-doping region of the two-dimensional t-J model](papers/lugas-2006.md) | 2006 | tJ | variational, projected, exact | partly: same Hamiltonian, none of its clusters is one of our cells | part |
 | [Generalized Lanczos algorithm for variational quantum Monte Carlo](papers/sorella-2001.md) | 2001 | tJ | variational, projected, extrapolated, exact | partly: same Hamiltonian, but none of its clusters is one of our cells | part |
 | [Superconductivity in the two-dimensional t-J model](papers/sorella-2002.md) | 2002 | tJ | variational, projected, extrapolated | yes, same Hamiltonian, cluster and units (per site, t=1) | part |
