@@ -1,0 +1,52 @@
+{
+ "instance_id": "HEG3D/bcc_64_P_32_32_90",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 3436157591,
+   "energy_per_site": -0.008455471265265375,
+   "sigma_per_site": 2.4018220019725006e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1223.3329490079996,
+   "state_hash": "255a8d7682f01ac6",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 834729939,
+   "energy_per_site": -0.00845579537236146,
+   "sigma_per_site": 2.551544031345239e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1046.781167008001,
+   "state_hash": "255a8d7682f01ac6",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.9249213705017543,
+ "energy_per_site": -0.008455623531190717,
+ "sigma_per_site": 1.7488806008872234e-07,
+ "energy_total": -0.5411599059962059,
+ "sigma_total": 1.119283584567823e-05,
+ "target": {
+  "energy_per_site": -0.00844873,
+  "sigma_per_site": 6e-08,
+  "method": "VMC",
+  "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)"
+ },
+ "gap": -0.000815925137945855,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
