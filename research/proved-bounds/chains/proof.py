@@ -14,9 +14,9 @@ def norm(M):                                    # an upper bound on the largest 
 
 
 def floor_of(S, scale):
-    """A number e with S + e >= 0 for the exact matrix that S approximates; entries of S are off by at most scale * 1e-14."""
+    """A number e with S + e >= 0 for the exact matrix that S approximates; entries of S are off by at most scale * 2e-13."""
     n = len(S)
-    slack = n * scale * 1e-14 + 1e-13           # rounding in S (row sums), then in the factorisation: far above n^2 U
+    slack = n * scale * 2e-13                     # row sums of the rounding error in S: 4 d^1.5 U |X| per entry, d <= 72
     low = np.linalg.eigvalsh(S)[0]              # a guess; the factorisation below decides
     e = max(0.0, -low) + 4 * slack
     while True:

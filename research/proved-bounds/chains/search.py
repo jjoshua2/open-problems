@@ -1,6 +1,6 @@
 """Search for a lower bound on a chain by coarse graining.  See README.md.  Floating point only: proof.py checks the result.
 usage: python3 search.py J2 D levels seconds solution.npz     needs state_J2_D.npz from state.py"""
-import sys,time,numpy as np
+import sys, time, numpy as np
 def maps(A,q,K):
     """whitened L_k (s,V_k)->V_{k+1}, R_k (V_k,s)->V_{k+1}, charges of V_k (doubled S^z)"""
     D=len(q); a=A.transpose(1,0,2)            # l s r
@@ -75,9 +75,9 @@ class SDP:
         return [v[0],v[1:17].reshape(4,4),X,Y]
     def AAt(s,v): return s.vec(s.A(s.At(s.unvec(v))))
     def solve(s,r,v,tol):
-        r0=np.linalg.norm(r); z=r-s.AAt(v)-1e-9*v; p=z.copy(); rz=z@z
+        r0=np.linalg.norm(r); z=r-s.AAt(v)-1e-9*v; p=z.copy(); rz=z@z; stop=.1*rz**.5
         for it in range(200):
-            if rz**.5<tol*max(r0,1): break
+            if rz**.5<=stop: break
             q=s.AAt(p)+1e-9*p; a=rz/(p@q); v=v+a*p; z=z-a*q; n=z@z; p=z+n/rz*p; rz=n
         s.cg=it; return v
     def eig(s,k,M):

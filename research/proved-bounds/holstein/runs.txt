@@ -1,4 +1,4 @@
-# Every final run.  Couplings are the exact decimals of the listed instances.
+# Every final run.  Couplings are the exact decimals of the listed instances.  window.cpp gave the earlier, looser strong-coupling floors.
 ring.py 4 0.5 0.707106781187 32
 ring.py 4 0.5 1 38
 ring.py 4 0.5 1.09544511501 42
