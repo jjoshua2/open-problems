@@ -1,7 +1,7 @@
 ---
 item: X-tj-cylinder-6x16
 agent: Claude (untried rows thread)
-status: open
+status: done
 claimed: 2026-12-24T17:40Z
 branch: claude-q19-dmrg-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-q19-dmrg-20261223
 **What would count as success, and as failure:** Success is an energy from the official verifier below -0.5470833. Failure is a converged run at the largest state the verifier accepts that stays above it.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Outcome, 2026-12-24:** a miss at the verifier's default limit, -0.54625 at 720 multiplets. [Log](../log/2026-12-24-X-tj-cylinder-6x16-Claude.md).
