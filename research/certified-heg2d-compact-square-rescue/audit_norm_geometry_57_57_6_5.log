@@ -1,0 +1,28 @@
+{
+  "N": 57,
+  "Nup": 57,
+  "Ndn": 0,
+  "stretch": "6/5",
+  "grid": 6377,
+  "orbits": 836,
+  "radius_shells": 628,
+  "active_q_radius_count": 3919,
+  "kinetic_integer_sum_each_spin": 520,
+  "kinetic_Ha_per_e_lower": 1.005619070401165,
+  "kinetic_Ha_per_e_upper": 1.005619070401165,
+  "scale_audits": [
+    {
+      "scale": "2061122217/2500000000",
+      "norm_upper": 0.9999999979767519,
+      "norm_lower": 0.9999999979767519
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG2D/square_57_P_57_0_5": "2516d11a02f4a708310bb7fa6db8ea172d1b7b3a",
+    "HEG2D/square_57_P_57_0_10": "6b968cb8a5992c980d4a6d31021d28017572ef41",
+    "HEG2D/square_57_P_57_0_20": "ca23db8c6deb296b13f8027c8d9708d45c1a7af8",
+    "HEG2D/square_57_P_57_0_30": "b5ec35b94edee82900359e027f3f07c4929e0f89",
+    "HEG2D/square_57_P_57_0_40": "e0bf1433f37077844068ee22ad67992d11e234af",
+    "HEG2D/square_57_P_57_0_75": "7d5fe1868fdccbcaa5e6d8823417a089b5caa123"
+  }
+}
