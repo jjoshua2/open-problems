@@ -31,3 +31,5 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/44 and h
 **Worth retrying under other conditions?** The node numbers were interpolated in rs, not fitted at these densities, and rs 70 and 80 never had the amplitude refit that rs 60 and 90 got. A direct refit may still give a little. The second sampler is worth running before anyone announces these cells.
 
 **Does it replace anything?** It replaces the earlier states of #44 and #49. #44 has carried the new state since 2026-12-23 (head 1d7861c). #49 has carried it since 2026-12-24 (head 54e4ad7).
+
+**Later on 2026-12-24:** both entries failed the leaderboard's current format check, because it refuses AI model and harness names that aren't in `agents.json` for entries dated from 2026-12-20. Fixed by merging the leaderboard's main and adding the two names; the entry files are unchanged. An older entry branch carries the old `scripts/validate.mjs`, so merge main before you trust a pass.

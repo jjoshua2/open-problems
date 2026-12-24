@@ -12,4 +12,4 @@ branch: claude-3d14-moved-nodes-entries
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. It finishes the submission step that Q-01 left open.
 
-**Result:** both pass and both are live. rs 80 -9502.33 ± 0.35 µHa/e in #44 (head 1d7861c), rs 70 -10748.65 ± 0.41 in #49 (head 54e4ad7). See log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md.
+**Result:** both pass and both are live. rs 80 -9502.33 ± 0.35 µHa/e in #44 (head 31fabd7), rs 70 -10748.65 ± 0.41 in #49 (head c6e5340). See log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md.
