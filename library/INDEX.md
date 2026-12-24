@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 135 formulas, 90 pieces of code, 58 ideas.
+87 papers and other teams' entries, 136 formulas, 91 pieces of code, 58 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -154,6 +154,7 @@ How to add an entry: [README.md](README.md).
 | [t-J Hamiltonian with the density term, and what a mismatch would cost](formulas/tj-hamiltonian-convention.md) | standard | checked | tJ | V-103, E-134 |
 | [Zero total momentum: projected crystal energy and the size of the gain](formulas/translation-projected-energy.md) | ours | derived | HEG2D, HEG3D | E-119, E-010, E-008, E-170, V-013, V-077 … |
 | [Transverse-field Ising convention, and the exact energy of the periodic chain](formulas/transverse-field-ising-convention.md) | standard | checked | TFIsing | E-137, E-138, E-139 |
+| [Two-body response inside a determinant, with smoothed operators](formulas/two-body-response-on-determinant.md) | ours | checked | Hubbard | N-04 |
 | [Move with a cheap density, correct with the exact one](formulas/two-stage-block-acceptance.md) | paper | checked | all | E-161 |
 | [Overlap, off-diagonal energy and best mix of two states from samples of both](formulas/two-trial-bridge.md) | standard | checked | HEG2D, HEG3D | E-153, E-152 |
 | [One capped field with 57 numbers for the 14-electron cubic cell](formulas/unified-spin-charge-field-3d.md) | ours | checked | HEG3D | V-084, V-085, E-111, V-100 |
@@ -433,6 +434,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Periodic HNC structure factor and pair function of a pair Jastrow](code/hnc-charge-proxy.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Holstein chains in a generated phonon basis](code/holstein-exact-diagonalisation.md) | analysis | Grok Bot | Apache-2.0 | Holstein |
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
+| [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |
 | [Sampler that visits nodes more often](code/kinetic-guide-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
