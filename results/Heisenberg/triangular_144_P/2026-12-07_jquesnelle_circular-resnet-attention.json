@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/Heisenberg/triangular_144_P/2026-12-07_jquesnelle_circular-resnet-attention",
+ "instance_id": "Heisenberg/triangular_144_P",
+ "system": "Circular-ResNet+Attention NQS (Hermes Agent)",
+ "team": "jquesnelle",
+ "ai_involvement": "ai",
+ "ai_model": "unknown",
+ "harness": "Hermes Agent",
+ "energy_per_site": -0.5514765,
+ "sigma_per_site": 0.0000103,
+ "remeasured": {
+  "energy_per_site": -0.5514776102283933,
+  "sigma_per_site": 0.000009799205178013355,
+  "agreement_sigmas": 0.078
+ },
+ "measured": "2026-12-20",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "target_at_measurement": {
+  "energy_per_site": -0.5493287510347222,
+  "sigma_per_site": 0.00009793055555555556,
+  "method": "VMC",
+  "reference": "Moss, Wiersema, Hibat-Allah, Carrasquilla & Melko, Leveraging recurrence in neural network wavefunctions for large-scale simulations of Heisenberg antiferromagnets on the triangular lattice, Phys. Rev. B 112, 134449 (2025), arXiv:2505.20406"
+ },
+ "gap_at_measurement": -0.003909769807664866,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 455510232,
+   "energy_per_site": -0.5514820855758609,
+   "sigma_per_site": 0.000013667082575831914,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 10345.988641512,
+   "state_hash": "1b8c1cbdeaa3607d",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 555355799,
+   "energy_per_site": -0.5514728755403409,
+   "sigma_per_site": 0.000014057501023875665,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 10370.592916448,
+   "state_hash": "1b8c1cbdeaa3607d",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA B200",
+  "gpu_hours": 1.545,
+  "cpu_core_hours": null,
+  "notes": "1.46 GPU-hours training (360 MinSR+SPRING iterations, 4,096 samples each); 0.085 GPU-hours (307 s) for the entrant's own measurement"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/NousResearch/qmbl-nqs-submissions/tree/4b1faf085a63cbaea383fd604884a9c2d76b57be",
+  "checkpoint": "https://github.com/NousResearch/qmbl-nqs-submissions/releases/download/v1.0/triangular_144_P_nqs.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Heisenberg_triangular_144_P_2026-12-07_jquesnelle_circular-resnet-attention.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/25"
+ }
+}
