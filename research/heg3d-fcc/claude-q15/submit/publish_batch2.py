@@ -12,7 +12,7 @@ HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
 J1 = "3bea13e0b69dd07a8aa55798503695fed2b2f588"; JE = ["8x8-0.2", "10x10-0.2", "10x10-0.3", "10x10-0.4", "10x10-0.5"]
 P220 = ("submit-hubbard-8x48-176-propagator-backflow-20261223", "submissions/Hubbard/rectangular-8x48_384_P_176_8/2026-12-23_jjoshua2_propagator-backflow-in-plane-stripe/metadata.yaml")
 H48 = ("submit-hubbard-6x48-two-body-response-20261224", "submissions/Hubbard/rectangular-6x48_288_P_126_8/2026-12-24_jjoshua2_propagator-two-body-response/metadata.yaml")
-MINE = "713133ed9a26dd46e6da56e2100f0f5872e0dfee"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
+MINE = "8871de3005b9122d4f823ba880eeff09c53eeb42"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
 NU12 = 13; NUPD = 7
 V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
 VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
@@ -52,16 +52,19 @@ def entries(src, n):
     if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
 def holds(e):
     """True if the branch holds the energy that the text gives."""
-    v = float(re.search(r"The state gives (-0\.\d+) ", e["body"])[1]); return abs(float(re.search(r"^energy_per_site: (\S+)$", file(e["branch"], e["meta"]), re.M)[1]) - v) < 6e-6
+    v = e["energy"] if "energy" in e else float(re.search(r"The state gives (-0\.\d+) ", e["body"])[1]); 
+    try: t = file(e["branch"], e["meta"])
+    except subprocess.CalledProcessError: return False      # the new folder is not on the branch yet
+    return abs(float(re.search(r"^energy_per_site: (\S+)", t, re.M)[1]) - v) < 6e-6
 def u12(): X = json.loads(file(MINE, DIR + "/u12.json")); assert len(X["new"]) == NU12 and len(X["updates"]) == NUPD; return X
 def hubbard12():
     """The new Hubbard entries at U = 12. Their branches are complete already."""
     bad = [e["branch"] for e in u12()["new"] if not (holds(e) and (pull(e) or True))]
     if bad: raise Stop("these branches do not hold the state that the text describes, so they were not opened: " + ", ".join(bad))
-def update():
-    """New titles and texts for the live pull requests at U = 12, each once its branch holds the new state."""
+def update(E):
+    """New titles and texts for live pull requests, each once its branch holds the new state."""
     bad = []
-    for e in u12()["updates"]:
+    for e in E():
         ok = holds(e)
         if dry: print(f"  would replace the title and text of #{e['pr']}: {e['title']}" + ("" if ok else "   (not yet: its branch still holds the old state)")); texts.append((f"#{e['pr']}: {e['title']}", e["body"].strip()))
         elif ok: print("  " + json.loads(gh("api", "-X", "PATCH", f"repos/{UP}/pulls/{e['pr']}", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"]))))["html_url"], flush=True)
@@ -157,7 +160,7 @@ def there(url):
     except urllib.error.HTTPError as e:
         if e.code == 404: return False
         raise
-STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
+STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", lambda: update(lambda: u12()["updates"])), ("update48", (MINE, ""), "New titles and texts of #221 and #222", lambda: update(lambda: json.loads(file(MINE, DIR + "/pages-221-222.json")))), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
     dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
