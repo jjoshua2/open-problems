@@ -9,7 +9,7 @@ Take a trial state, compute its own local energy a short way along the path its 
 Positions x in units of rs, `K = 5e5/(N rs^2)`, so per electron `E_L = V - K(lap log psi + |grad log psi|^2)`. The same K holds in 2D and 3D. The plain state is `phi = e^U D`: U has all smooth terms, D the zeros.
 
 ```
-log psi'(x) = log psi(x) - T u / (1 + (u / w)^2),      u = E_L(y) - (1 - a(y)) n(y) - m
+log psi'(x) = log psi(x) - T u / (1 + (u / w)^2),      u = E_L(y) - (1 - a(y)) (n(y) - h) - m
 y           = x + K T0 [grad U(x) + a(x) grad log|D|(x)]
 a           = 1 / (1 + q / c),    q = (sum_i |grad_i log|D||^4)^(1/2)
 n           = -K (lap D + 2 grad U . grad D) / D       the part of E_L that diverges at the zeros
@@ -17,15 +17,16 @@ n           = -K (lap D + 2 grad U . grad D) / D       the part of E_L that dive
 
 Why: to first order, what a state is missing at fixed zeros is the integral over imaginary time of E_L along drifting random walks that start at x. The formula replaces that integral by one point, reached by the drift for half the time. Using the local energy to improve a state is an old idea: [Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165) used one such step on paper to derive the shape of three-body and backflow terms. My short literature search found nobody evaluating it directly as the state, which doesn't prove it is new.
 
-At a zero of psi, `grad log|D|` and n diverge and nothing else does. Dividing both by `1 + q/c` makes u and y smooth through the zero, so psi' keeps the zeros of psi and has no kinks. q is large only when some electron is next to a zero, so an ordinary position is not touched.
+At a zero of psi, `grad log|D|` and n diverge and nothing else does. The fade a takes the first to zero and the second to a constant h, so u and y are smooth through the zero, psi' keeps the zeros of psi and has no kinks. q is large only when some electron is next to a zero, so an ordinary position is not touched. With h above zero the factor makes positions next to a zero a little less likely.
 
 | Setting | Rule, from samples of the plain state |
 |---|---|
 | T, strength | `d N / (20 t)`, t = kinetic energy per electron, d = dimension: the inverse energy of five quanta of the mean zero-point motion (`4 t / d` each). After a joint refit T comes out about 1.6 times that |
 | T0, drift | `0.7 T` |
 | m, centre | median of E_L |
-| w, bound | `4 sqrt(3)` robust standard deviations of E_L |
+| w, bound | 11 robust standard deviations of E_L. Before 2026-12-24 01:40 UTC it was `4 sqrt(3)`; in the entry for 26 electrons it still is |
 | c, fade | `15 x median of q`. It is not critical: 40 to 160 changes the gain by at most 2 |
+| h, value at the zeros | 0 for a plain state, fitted in the joint refit. The entry for 26 electrons has h = 0 |
 
 ## Forecast and test
 
@@ -37,8 +38,9 @@ At a zero of psi, `grad log|D|` and n diverge and nothing else does. Dividing bo
 | 42 electrons, rs 30 | patunz's published state | first form, no drift | -49.9 ± 12.4 | -53.9 ± 7.3 |
 | 42 electrons, rs 30 | patunz's published state | first form, two points | -83.6 ± 9.5 | -87.2 ± 14.4 |
 | 42 electrons, rs 30 | refitted smooth state | smooth form, T = d N / (8 t) | -11.1 ± 2.7 | -15.7 ± 3.0 |
+| 21 polarized electrons, rs 30 | refitted smooth state | the form above, w = 4 sqrt(3) | -8.1 ± 0.3 | -7.8 ± 0.2 |
 
-These are earlier forms with the same idea. The first had a `tanh` for the bound and a drift that was limited, not faded. The smooth form of the last row faded the whole factor with `|grad log psi|^2`, which is not small at ordinary positions either. On the same samples of the plain 26-electron state it gains 34.8 and the present form 32.4 to 33.4 in first order, with the other parameters following. The present form has a much weaker tail of huge energies near the zeros: a random position there carries 10 to 20 times less.
+The first four rows are earlier forms with the same idea. The first had a `tanh` for the bound and a drift that was limited, not faded. The smooth form of the fourth row faded the whole factor with `|grad log psi|^2`, which is not small at ordinary positions either. On the same samples of the plain 26-electron state it gains 34.8 and the present form 32.4 to 33.4 in first order, with the other parameters following. The present form has a much weaker tail of huge energies near the zeros: a random position there carries 10 to 20 times less.
 
 A better plain state gains less: do not add the gain to other improvements.
 
@@ -46,7 +48,9 @@ A better plain state gains less: do not add the gain to other improvements.
 
 `psi' = psi_theta exp(-T A[psi_phi])` with separate parameters in front (theta) and inside (phi). The parameters that set the zeros are shared, because the factor is steep at the zeros of phi. `newton.py` takes Newton steps with the kinetic curvature: for `log psi -> log psi + d.O` the energy is `E + d.f + d.G.d`, with `f = 2 cov(E_L, O)`, `G = K <grad O grad O^T>`, and moves along a mode only as far as it stands out of its noise. T, T0 and m are fitted, w and c are held.
 
-26 electrons, rs 30: **-31982.9 ± 1.1** (32,768 fresh samples from stored starts, a second run from random starts follows). Our open entry [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) states -31962.1 ± 1.4 and the listed one is -31849.9 ± 0.4. The projection at fixed older zeros gave -31996 ± 1.
+26 electrons, rs 30, with h = 0: **-31982.3 ± 0.7**, three measurements together (stored starts -31982.9 ± 1.1, random starts -31981.6 ± 1.0, the verifier's protocol -31982.8 ± 1.5). This is the state of the entry. Our open entry [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) states -31962.1 ± 1.4 and the listed one is -31849.9 ± 0.4.
+
+With h fitted (542) and w at 11 robust deviations, a second joint refit lies 2.7 ± 0.9 lower on the same samples, so near -31985.
 
 **Guided samples.** Next to a zero E_L and the derivatives of the parameters that move it go like one over the distance, so averages over psi'^2 hang on a few samples: with an earlier form 12 of 16,384 positions held 78% of the variance. The refit therefore samples `psi'^2 (1 + |grad log|D||^2 / b)` and weights each sample back (`newton.weights`), and nothing needs to be cut off. Without this, refits moved towards states with rarer and larger outliers.
 
@@ -63,7 +67,13 @@ The local energy of psi' itself (all second derivatives, `fn.mover_energy`) has 
 
 560 explicit terms for three and four electrons at once (chains, stars, waves of bond order and strain, pairs of cell angles) would lower the plain 26-electron state by 14.7 ± 1.3 in first order. With the factor in place the same terms gain 0.4. The factor gains about 35. So one formula with five numbers stands in for the smooth many-electron terms one would otherwise add by hand, and more.
 
-What it doesn't reach: following drift-diffusion paths from single positions (`descend.h`), the lowest state with the plain state's zeros is 57 below it, so about 20 are left at 26 electrons. No smooth term of a few electrons that I tried catches them (330 terms of ten kinds together 1.9). A second application of the idea, with the local energy of psi' itself, would gain 6.3 at about 100 times the cost.
+## What is still missing at 26 electrons, rs 30
+
+Projection with 512 branching walkers (`fn.dmc`, time step 10) gives the lowest energy that a set of zeros allows: -31997.9 ± 0.8 with the zeros of the plain state, -31997.1 ± 0.5 with those of the refitted state. The refit hardly moved the zeros: the two states disagree about the sign on 0.05% of psi^2, while leaving out the backflow changes it on 1.9%. So about 15 are missing in the smooth factor.
+
+- **It is fast motion.** Imaginary time that starts from psi' lowers the energy by 8.8 ± 0.5 within 50 atomic units, 12.3 ± 0.8 within 150 and about 16 in all. The factor's own T is 64 atomic units.
+- **What does not catch it**, as first-order gains with all other parameters following (cross-validated, 12,288 guided samples of psi'): three-electron backflow of 12 kinds, at most 0.2 each; a swap of an up and a down spin 0.05; log|D| 0.5; all 169 terms that move the zeros together 1.5 ± 0.5; 30 other drift paths 0.1 to 0.3 each; other functions of u nothing.
+- **What does:** the constant h at the zeros about 2, now part of the form. Weights of their own for `|grad U|^2` and `grad U . grad log|D|` in u 1.2 ± 0.1 (8% and 25% more weight), not used yet. The local energy of psi' itself, faded near the zeros: 6.0 ± 0.5 at about 100 times the cost.
 
 ## What went wrong, so you can avoid it
 
@@ -73,6 +83,7 @@ What it doesn't reach: following drift-diffusion paths from single positions (`d
 - **A fade for every electron on its own.** An electron with a small share in a zero gets an ever narrower notch.
 - **Kinks in the plain state.** patunz's pair polynomials stop at half the box with a jump in the third derivative. The kinetic energy of psi' then has a surface term that samples never see: about -309 at 26 electrons and +754 at 42 (`kink.py`). Every pair function has to be smooth: here Gaussians `exp(-tau/w^2)` of a periodic `tau ~ r^2/2`, plus a cusp term `r e^{-r^2}`.
 - **Different zeros inside and in front.** A free refit of phi took the spread from 290 to over 4,000.
+- **A guide with a long tail in the projection.** With the front of psi' alone as the walkers' guide, whose local energy has a long low tail, the projection gave -31943.6 ± 1.7: 53 too high, with a small error bar. A plain state refitted at the same zeros (`FIX=h,flow,orb newton.py ... alone`) gave -31997.1.
 - **Contact of two electrons, untested below rs 30.** At zero distance the direction of the drift is undefined. The 3D work on this branch's formula (`claude/project-thread-36o0v6`) needed a softened contact inside the factor at high density.
 - **Plain Newton steps on 160 parameters with 4,000 samples** raised the energy by 100 and more.
 

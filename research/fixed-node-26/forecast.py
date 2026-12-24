@@ -58,7 +58,7 @@ def forecast(plain, dressed, seed, draws, report):
     kinetic = nw.K * o[..., 3].mean()
     print("N %d rs %g: plain state %.1f +- %.1f," % (nw.N, nw.RS, *energy), end=" ")
     print("R-hat %.3f, kinetic %.0f, flux %.0f +- %.0f" % (fn.rhat(e0), kinetic, *flux))
-    print("T %.3fe-3, T0 %.3fe-3, w %.0f, m %.0f, c %.0f" % (1e3 * D[0], 1e3 * T0, *D[1:]))
+    print("T %.3fe-3, T0 %.3fe-3, w %.0f, m %.0f, c %.0f" % (1e3 * D[0], 1e3 * T0, *D[1:4]))
     scan = []
     for f, (l, e) in zip(FACTORS, forms):
         gain, se, share = difference(l - l0, e0, e)

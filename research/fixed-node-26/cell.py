@@ -50,17 +50,18 @@ if __name__ == "__main__":
     report, final = f"data/forecast_{CELL}_{RS}.json", f"data/own_energy{CELL}_{RS}.npz"
     energy = [f"data/energy_{CELL}_{RS}_{k}.json" for k in ("stored", "random")]
     title = f"{N} {'polarized ' if CELL.endswith('p') else ''}electrons at rs {RS}"
+    few = N > 50  # fewer samples per round: they cost N^4, and the energy per electron spreads less in a larger cell
 
     run("start", start, env, "transfer.py", SOURCE, N1, RS1, start)
     partial = f"{FOLDER}/running.npz"
-    run("plain", plain, env, "newton.py", start, partial, 12, 16, "alone", partial=partial)
+    run("plain", plain, env, "newton.py", start, partial, 12, 8 if few else 16, "alone", partial=partial)
     if not os.path.exists(dressed):
         run("forecast", dressed, env, "forecast.py", "forecast", plain, dressed, 901, 48, report)
         publish(f"Forecast for {title}, before sampling", report)
     if not os.path.exists(f"{FOLDER}/test.log"):
         run("test", f"{FOLDER}/test.done", env, "forecast.py", "test", dressed, 902, 48, report)
         publish(f"Test of the forecast for {title}", report)
-    run("joint", joint, env, "newton.py", dressed, partial, 10, 12, "joint", partial=partial)
+    run("joint", joint, env, "newton.py", dressed, partial, 10, 8 if few else 12, "joint", partial=partial)
     run("stored", f"{HERE}/{energy[0]}", env, "measure.py", joint, 903, 256, 64, "--out", energy[0])
     run("random", f"{HERE}/{energy[1]}", env, "measure.py", joint, 904, 256, 64, "--random", "--out", energy[1])
     subprocess.run(["cp", joint, f"{HERE}/{final}"], check=True)

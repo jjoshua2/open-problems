@@ -2,9 +2,10 @@
 
     python newton.py start.npz out.npz rounds draws alone|joint        env NE, RS, CHAINS, STEP, FIX, HYPER, SUB, MU
 
-A = u / (1 + (u / w)^2), u = E_phi(x_mid) - m, x_mid = x + K T0 grad log phi (mover.h).  What diverges at the zeros, grad log|D| in the drift and
--K (lap D + 2 grad U . grad D) / D in E_phi, is divided by 1 + q / c, where q = (sum_i |grad_i log|D||^4)^(1/2) is large next to a zero only.
-alone: psi_theta without the factor.  joint: theta, T, the positive part of phi and the factor's T0 and m.  The parameters that set the zeros (h, flow, orb) are shared by theta and
+A = u / (1 + (u / w)^2), u = E_phi(x_mid) - m, x_mid = x + K T0 grad log phi (mover.h).  What diverges at the zeros fades there by the factor
+1 / (1 + q / c), where q = (sum_i |grad_i log|D||^4)^(1/2) is large next to a zero only: grad log|D| in the drift goes to zero and
+-K (lap D + 2 grad U . grad D) / D in E_phi to a constant h.
+alone: psi_theta without the factor.  joint: theta, T, the positive part of phi and the factor's T0, m and h.  The parameters that set the zeros (h, flow, orb) are shared by theta and
 phi, because the factor is steep at the zeros of phi.  The cap w and the fade c are held (HYPER=1 frees them, HYPER=0 holds T0 and m too): the energy hardly depends on them,
 but steep values give rare huge local energies.  FIX: names of parameters of the front to hold.
 
@@ -35,7 +36,7 @@ MU, SUB, EFF = (
 KEYS = tuple(js.init())
 NODAL = ("h", "flow", "orb")
 OWN = tuple(k for k in KEYS if k not in NODAL)  # OWN: parameters phi has for itself
-SET = ("T0", "m", "w", "c")
+SET = ("T0", "m", "w", "c", "h")
 NS = len(SET)
 
 devices = NamedSharding(Mesh(np.array(jax.devices()), "d"), PartitionSpec("d"))
@@ -61,7 +62,7 @@ def whole(Pt, Pr):
 
 
 def load(f):
-    """front, positive part of phi, D = [T, w, m, c], T0, positions (None where the file has none)"""
+    """front, positive part of phi, D = [T, w, m, c, h], T0, positions (None where the file has none)"""
     z = np.load(f)
     x = z["x"] if "x" in z.files else None
     Pt = {k: np.asarray(z[k], float) for k in KEYS}
@@ -69,8 +70,8 @@ def load(f):
         return Pt, {k: Pt[k].copy() for k in OWN}, None, 0.0, x
     D = z["D"].copy()
     Pr = {k: np.asarray(z["phi_" + k], float) for k in OWN}
-    if len(D) != 4:
-        raise ValueError(f + " holds an older form of the factor")
+    if len(D) == 4:
+        D = np.append(D, 0.0)  # files without the level h next to the zeros
     return Pt, Pr, D, float(z["T0"]), x
 
 
@@ -85,7 +86,7 @@ def save(f, Pt, Pr, D, T0, x, **kw):
 
 
 def form(D, T0, T=None):
-    return [D[0] if T is None else T, D[1], T0, D[3]]  # the factor as a row for mover.h
+    return [D[0] if T is None else T, D[1], T0, D[3], D[4]]  # the factor as a row for mover.h
 
 
 def dressing(E, g2, near):
@@ -95,25 +96,25 @@ def dressing(E, g2, near):
     """
     T = 2 * N / (20 * K * g2.mean())
     md = np.median(E)
-    w = 3**0.5 * 4 * 1.4826 * np.median(np.abs(E - md))
-    return np.array([T, w, md, 15 * np.median(near)]), 0.7 * T
+    w = 11 * 1.4826 * np.median(np.abs(E - md))
+    return np.array([T, w, md, 15 * np.median(near), 0.0]), 0.7 * T
 
 
 # ---------------------------------------------------------------- the factor in JAX (parameter derivatives); its settings as smooth parameters
 def settings(D, T0):
-    return np.array([T0 * 1e3, D[2] / 100, np.log(D[1]), np.log(D[3])])
+    return np.array([T0 * 1e3, D[2] / 100, np.log(D[1]), np.log(D[3]), D[4] / 100])
 
 
 def unset(v):
-    T0, m, w, c = v[0] * 1e-3, v[1] * 100, *map(np.exp if isinstance(v, np.ndarray) else jnp.exp, v[2:])
-    return T0, w, m, c
+    w, c = map(np.exp if isinstance(v, np.ndarray) else jnp.exp, v[2:4])
+    return v[0] * 1e-3, w, v[1] * 100, c, v[4] * 100
 
 
 def A(Pt, Pr, v, y):
-    T0, w, m, c = unset(v)
+    T0, w, m, c, h = unset(v)
     o = cheap.forces(C, Pt, Pr, y, False, False)
     q = cheap.forces(C, Pt, Pr, y + K * T0 * (o["gu"] + o["gd"] / (1 + o["near"] / c)), False, True)
-    u = q["E"] - q["nodal"] * q["near"] / (q["near"] + c) - m
+    u = q["E"] - (q["nodal"] - h) * q["near"] / (q["near"] + c) - m
     return u / (1 + (u / w) ** 2)
 
 
@@ -199,8 +200,8 @@ def main(start, out, rounds, draws, mode):
         """parameters q = (theta, T, phi, settings) as the state's pieces"""
         if alone:
             return npy(un(jnp.asarray(q))), None, None, 0.0
-        T0, w, m, c = unset(q[-NS:])
-        return npy(un(jnp.asarray(q[:n]))), npy(uf(jnp.asarray(q[n + 1 : -NS]))), np.array([q[n], w, m, c]), T0
+        T0, w, m, c, h = unset(q[-NS:])
+        return npy(un(jnp.asarray(q[:n]))), npy(uf(jnp.asarray(q[n + 1 : -NS]))), np.array([q[n], w, m, c, h]), T0
 
     m = len(q)
     hold = (
@@ -213,7 +214,7 @@ def main(start, out, rounds, draws, mode):
     )
     hold = np.r_[hold, np.zeros(m - n, bool)]
     if not alone:
-        hold[-NS + {"0": 0, "1": NS}.get(os.environ.get("HYPER"), 2) :] = os.environ.get("HYPER") != "1"
+        hold[-NS:] = dict(zip("01", ([True] * NS, [False] * NS))).get(os.environ.get("HYPER"), [k in "wc" for k in SET])
     hold = np.flatnonzero(hold)
     front = pmap(jax.grad(lambda t, y: js.value(C, un(t), y)))
     factor = pmap(jax.value_and_grad(lambda p, y: A(un(p[:n]), uf(p[n:-NS]), p[-NS:], y)))

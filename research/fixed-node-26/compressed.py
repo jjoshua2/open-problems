@@ -20,7 +20,7 @@ if __name__ == "__main__":
     x0 = base * np.repeat(FACTORS, each)[:, None]
     normal, energy = nw.energy(Pt, Pr, D, T0, base)
     first, _ = nw.energy(Pt, Pr, D, T0, x0)
-    print("log|psi| of usual positions %.1f +- %.1f, energy %.0f" % (normal.mean(), normal.std(), energy.mean()))
+    print("log|psi| of usual positions %.1f +- %.1f, energy %.0f" % (normal.mean(), normal.std(), np.median(energy)))
     end = x0
     for turn in range(4):
         end = nw.sample(Pt, Pr, D, T0, end, 5 + turn, 60, 1)[0][:, -1]

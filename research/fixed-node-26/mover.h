@@ -1,18 +1,19 @@
-// The factor: log|psi'| = log|psi_theta| - T u / (1 + (u / w)^2),  u = E - n (1 - a(y)) - m,
+// The factor: log|psi'| = log|psi_theta| - T u / (1 + (u / w)^2),  u = E - (n - h) (1 - a(y)) - m,
 //   y = x + K T0 (grad U(x) + a(x) grad log|D|(x)),   a = 1 / (1 + near / c),   near = (sum_i |grad_i log|D||^4)^(1/2).
 // E is the local energy of phi = e^U D at y and n = -K (lap D + 2 grad U . grad D) / D the part of it that diverges at
-// the zeros of D.  u and y are smooth through a zero.  A form is a row [T, w, T0, c].
+// the zeros of D, replaced there by the constant h.  u and y are smooth through a zero.
+// A form is a row [T, w, T0, c, h].
 struct Mover {
   Cheap C;
   double m;
   int nf;
   const double *fm;
   mutable double gd2 = 0;  // |grad log|D||^2 at x in the last call
-  static constexpr int W = 4;
+  static constexpr int W = 5;
   Mover(const double *par, const double *a, int n) : C(par), m(a[0]), nf(n), fm(a + 1) {}
   // log of psi'_k / psi_theta
   void operator()(const Gas &G, const double *x, double *l) const {
-    double g[H], gd[H], y[H], e[H], h2, u = 0;
+    double g[H], gd[H], y[H], e[H], h2, E = 0;
     C(G, x, g, h2, false);
     const double near = C.near;
     gd2 = C.gd2;
@@ -22,9 +23,9 @@ struct Mover {
       if (!k || !std::equal(q + 2, q + 4, q + 2 - W)) {
         const double b = near / (near + q[3]);
         for (int i = 0; i < H; i++) y[i] = x[i] + C.K * q[2] * (g[i] - b * gd[i]);
-        u = C(G, y, e, h2, true) - m;
-        u -= C.nodal * C.near / (C.near + q[3]);
+        E = C(G, y, e, h2, true);
       }
+      const double u = E - (C.nodal - q[4]) * C.near / (C.near + q[3]) - m;
       l[k] = -q[0] * u / (1 + sq(u / q[1]));
     }
   }

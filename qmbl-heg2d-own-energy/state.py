@@ -1,7 +1,7 @@
 """2D electron gas (closed shells, equal spins or one spin, square cell, Gamma point): a Slater-Jastrow-backflow state
 that carries its own local energy.
 
-    log psi = log|phi_a(x)| - T u / (1 + (u / w)^2),   u = E_b(x_mid) - (1 - s(x_mid)) n_b(x_mid) - m
+    log psi = log|phi_a(x)| - T u / (1 + (u / w)^2),   u = E_b(x_mid) - (1 - s(x_mid)) (n_b(x_mid) - h) - m
     x_mid   = x + K T0 [grad U_b(x) + s(x) grad log|D|(x)],   K = 5e5 / (N rs^2)
     s       = 1 / (1 + (sum_i |grad_i log|D||^4)^(1/2) / c)
 
@@ -9,7 +9,8 @@ phi_a = exp(U_a) D and phi_b = exp(U_b) D are explicit states with the same dete
 E_b is the local energy of phi_b, written out in closed form, and x_mid the point to which phi_b drifts in the time
 T0 / 2.  Its gradient, its Laplacian and the drift are part of the formula of psi, so psi is an ordinary explicit
 function of the positions and any program can differentiate it.  At a zero of D, grad log|D| and the part
-n_b = -K (lap D + 2 grad U_b . grad D) / D of E_b diverge; s goes to zero there, so that both stay finite and smooth.
+n_b = -K (lap D + 2 grad U_b . grad D) / D of E_b diverge; s goes to zero there, so that the drift stays finite and n_b
+is replaced by the constant h, smoothly.
 Positions inside are in units of rs, energies in microhartree per electron.
 
     U   = sum_pairs [ cusp r exp(-r^2) + sum_w u_w g_w, r = sqrt(2 tau) ] + sum_shells (p_s |rho_q|^2 + ps_s |sigma_q|^2) + cap(field)
@@ -276,11 +277,11 @@ def build(instance):
 
     def one(P, x):
         F = {k: P["phi_" + k] for k in INNER}
-        T, w, m, c = P["D"]
+        T, w, m, c, h = P["D"]
         s = lambda g: 1 / (1 + jnp.sqrt(((g * g).sum(-1) ** 2).sum()) / c)
         sign, val, gu, gd = forces(C, P, F, x, True)
         E, nodal, g1 = forces(C, P, F, x + C.K * P["T0"] * (gu + s(gd) * gd), False)
-        u = E - (1 - s(g1)) * nodal - m
+        u = E - (1 - s(g1)) * (nodal - h) - m
         return sign, val - T * u / (1 + (u / w) ** 2)
 
     return lambda P, x: jax.vmap(lambda y: one(P, y.reshape(N, 2) / C.rs))(x)
