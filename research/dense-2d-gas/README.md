@@ -21,7 +21,7 @@ Three rounds of backflow with two sums over opposite-spin pairs: their correlate
 | 42, rs 0.5 | 0.588859 ± 0.000034 | 0.59012 ± 0.00006 | 0.5997 ± 0.0003 |
 | 42, rs 1 | -0.231650 ± 0.000016 | -0.23075 ± 0.00003 | none |
 
-All runs qualify; about half carry a warning on their tails. The last column holds the energies stated in upstream PRs 211 to 218, not checked by us. At 18 electrons and rs 0.1 the two are level within the error bars.
+All 20 runs qualify. Of these, 14 carry a warning on their tails, and one of them also on thermalisation (18 electrons, rs 1). The last column holds the energies stated in upstream PRs 211 to 218, not checked by us. At 18 electrons and rs 0.1 the two are level within the error bars.
 
 - The gain over the first generation is largest at 26 electrons, where the next empty waves lie close above the filled ones: 0.0018 at rs 1, against 0.0009 at 42 electrons and 0.0007 at 18.
 - **We have not separated the parts.** The gain holds three rounds of backflow as well as the two pair sums. Only at rs 10 and 20 did the other thread measure the pair sums alone.
