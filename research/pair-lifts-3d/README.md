@@ -13,12 +13,12 @@ An up electron goes from an occupied wave a to an empty wave A, a down electron 
 
 | cell | with the local-energy factor (upstream PR) | with lifts (this folder) | the fuller state (`../pair-amplitude-14`) |
 |---|---:|---:|---:|
-| 14 electrons, rs 3 | -74040.6 ± 15 (237) | -74279.5 ± 10.6 | |
-| rs 4 | -82602.7 ± 10.3 (238) | -82801.4 ± 7.3 | -82837.3 ± 3.8 |
-| rs 6 | -74436.1 ± 6 (239) | -74590.5 ± 4.7 | |
-| rs 7 | -68903.2 ± 5 (240) | -69037.7 ± 4.1 | |
-| rs 8 | -63783.0 ± 5 (241) | -63895.3 ± 4.5 | |
-| rs 9 | -59203.9 ± 3.9 (242) | -59309.7 ± 3.0 | -59312.2 ± 2.1 |
+| 14 electrons, rs 3 | -74040.6 ± 15 (237) | -74279.5 ± 10.6 | -74294.2 ± 3.0 |
+| rs 4 | -82602.7 ± 10.3 (238) | -82801.4 ± 7.3 | -82834.4 ± 2.4 |
+| rs 6 | -74436.1 ± 6 (239) | -74590.5 ± 4.7 | -74594.8 ± 1.7 |
+| rs 7 | -68903.2 ± 5 (240) | -69037.7 ± 4.1 | -69041.6 ± 1.6 |
+| rs 8 | -63783.0 ± 5 (241) | -63895.3 ± 4.5 | -63901.7 ± 1.3 |
+| rs 9 | -59203.9 ± 3.9 (242) | -59309.7 ± 3.0 | -59310.8 ± 1.2 |
 | 54 electrons, rs 15 | -40351.1 ± 2.1 (no PR) | -40364.9 ± 1.4 | |
 
 The fuller state comes from `../gas-pair-amplitude` (branch claude/project-thread-lvyxf2). It has pair functions and backflow by reciprocal vector, second-order backflow, pairs
