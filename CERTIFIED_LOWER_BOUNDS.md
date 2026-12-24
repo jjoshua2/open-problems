@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**583 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**594 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -1584,3 +1584,21 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 |---|---:|---:|---|---|
 | Hubbard/square_100_P_40_4 | -1183559/1000000 | -1183559/10000 | HUB-PQG-L10-DOPED-MINIMAL | superseded by ext12 |
 | Hubbard/square_100_P_40_4 | -1159653/1000000 | -1159653/10000 | HUB-PQG-L10-DOPED-EXT12 | ready; exact radical certificate |
+
+### Dec 24: eleven more finite primitive FCC/BCC lower certificates
+
+[Proof, actual metadata, geometry and independent exact root replay](https://github.com/jjoshua2/open-problems/tree/c031444872fbf9ab3b687f1d059885f1852db45a/research/certified-heg3d-compact-bcc-fcc-more). New finite instances: equal-spin FCC102/178/226 rs2, compact-ball mixtures gain .100306/.101151/.103649 Ha/e over the independent elementary floor; eight BCC64 cases at rs80/90/100/125 both spin sectors, uniform λ=.975 improves all. All 11 root exact endpoints and independent parity/norm/Pauli/elementary comparisons matched. Eleven new distinct instances, not earlier record claims or accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/bcc_64_P_32_32_100 | -1091/125000 | -8728/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_32_32_125 | -7021/1000000 | -7021/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_32_32_80 | -10837/1000000 | -10837/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_32_32_90 | -2417/250000 | -9668/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_64_0_100 | -8679/1000000 | -8679/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_64_0_125 | -1747/250000 | -6988/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_64_0_80 | -673/62500 | -10768/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/bcc_64_P_64_0_90 | -9611/1000000 | -9611/15625 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/fcc_102_P_51_51_2 | -73513/1000000 | -3749163/500000 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/fcc_178_P_89_89_2 | -33127/500000 | -2948303/250000 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+| HEG3D/fcc_226_P_113_113_2 | -17561/250000 | -1984393/125000 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
