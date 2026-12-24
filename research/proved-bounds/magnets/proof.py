@@ -14,7 +14,7 @@ import lattices
 from optimize import Problem, compose, as_swaps, lib
 
 COUPLINGS = {"kagome": lambda a: lattices.kagome(), "shuriken": lambda a: lattices.shuriken(),
-             "square": lattices.square, "shastry": lattices.shastry}
+             "square": lattices.square, "chain": lattices.chain, "shastry": lattices.shastry}
 
 
 def exact_weights(P, cert):

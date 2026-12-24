@@ -2,14 +2,15 @@
 
 usage: python3 search.py CLUSTER REACH4 SECONDS [cells...]
 CLUSTER  k12 k14 k16 k18 (kagome), s12 s16 (shuriken), ss7_4x4_00 (Shastry-Sutherland J = 0.7, a 4x4 patch
-         with corner (0,0)), j1/2_4x4 (square, J2 = 1/2)
+         with corner (0,0)), j1/2_4x4 (square, J2 = 1/2),
+         c2/5_16 (16 sites of a chain with J2 = 2/5)
 REACH4   squared distance allowed inside four-spin terms and commutators; 0 uses two-spin terms only
 cells    periodic cells such as 6x6 (unit cells along the two axes) on which to check the averaging identity
 """
 import math, sys
 import numpy as np
 from fractions import Fraction as Fr
-from lattices import kagome, shuriken, shastry, square
+from lattices import chain, kagome, shuriken, shastry, square
 from optimize import Problem, adopt
 import certify, proof
 
@@ -32,6 +33,8 @@ def get(name):
         S = shuriken(); core = [p for p in S.sites(2) if p[0] ** 2 + p[1] ** 2 <= 4]
         tips = sorted((p for p in core if p[0] ** 2 + p[1] ** 2 == 4), key=lambda p: math.atan2(p[1], p[0]))
         return S, grown(S, core, tips if name == "s16" else [tips[0], tips[2]]), "shuriken", None
+    if name[0] == "c":
+        J2, n = name[1:].split("_"); return chain(Fr(J2)), [(i, 0) for i in range(int(n))], "chain", str(Fr(J2))
     parts = name.split("_"); a, b = map(int, parts[1].split("x"))
     ox, oy = (int(parts[2][0]), int(parts[2][1])) if len(parts) > 2 else (0, 0)
     pts = [(i + ox, j + oy) for i in range(a) for j in range(b)]

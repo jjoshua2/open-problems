@@ -174,6 +174,7 @@ int main(int argc, char** argv) {
     double q = num / den, step = (1 - q) * push / gg;  // first-order change of E that makes q = 1
     if (it % 8 == 7) {
       if (step * last < 0) cap = max(0.3 * min(cap, fabs(step)), 1e-12);  // passed the answer: smaller steps
+      else if (fabs(step) > cap) cap *= 1.5;
       E = min(E + max(-cap, min(cap, step)), -g * g / w - 0.02);  // stay below every n0 ladder
       last = step;
     }

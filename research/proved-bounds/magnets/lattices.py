@@ -81,6 +81,12 @@ def square(J2):
     return Lattice(f"square J2={J2}", [(0, 0)], T, [(m, (0, 0)) for m in D4], couple, (1, 0, 1))
 
 
+def chain(J2):
+    """A chain, written as uncoupled rows of the plane; its periodic cells are L x 1."""
+    couple = lambda L, p, q: 0 if p[1] != q[1] else Fr(1) if L.r2(p, q) == 1 else Fr(J2) if L.r2(p, q) == 4 else 0
+    return Lattice(f"chain J2={J2}", [(0, 0)], ((1, 0), (0, 1)), [((1, 0, 0, 1), (0, 0)), ((-1, 0, 0, 1), (0, 0))], couple, (1, 0, 1))
+
+
 def shastry(J):
     """J on the square bonds, 1 on the dimers: (0,0)-(1,1) and (2,1)-(1,2), repeated by (2,0), (0,2)."""
     def couple(L, p, q):
