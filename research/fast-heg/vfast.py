@@ -67,6 +67,7 @@ src = ins(src, "    eloc = jax.jit(local_energy_parts_fn(model, variables, cell,
 src = ins(src, "    run = jax.jit(run, static_argnums=4)\n", "    run = _runner(cell, n_chains, moves)\n")
 CT.__dict__.update(_save=_save_block, _load=_load, EVERY=EVERY, _runner=_runner, _host=_host)
 exec(compile(src, 'collect+resume+kernel', 'exec'), CT.__dict__)
+if os.environ.get('QBURN'): CT.HEG['n_burn'] = int(os.environ['QBURN'])       # diagnostic only
 _col = CT.collect
 ENTRY = []
 def _pieces(f):
@@ -82,10 +83,15 @@ def _hostlp(x):
 def collect(model, variables, *a, **k):
     r = _col(model, variables, *a, **k)
     if not KG: r['logpsi'] = _pieces(r['logpsi'])
-    global _L; import fcntl; _L = open('gates_kg.lock' if KG else 'gates.lock', 'w'); fcntl.flock(_L, fcntl.LOCK_EX)   # one run at a time in the gates of each kind: they need several GB
     if KG:       # a plain host function: jitted callbacks of this size can hang on one core
         ENTRY.append(jax.jit(CT.logpsi_fn(model, variables))); r['logpsi'] = _hostlp
-    return r
+    global _L; import fcntl         # at most three runs at a time in the gates of each kind: they need several GB
+    while True:
+        for q in '012':
+            _L = open(('gates_kg.lock' if KG else 'gates.lock') + q, 'w')
+            try: fcntl.flock(_L, fcntl.LOCK_EX | fcntl.LOCK_NB); return r
+            except OSError: pass
+        _t.sleep(5)
 CT.collect = collect
 from qrec_verify import molecule as MO
 KM = os.environ.get('KM', 'fwdlap')       # the verifier's forward Laplacian; 'revrev', the one of an exported state, where that gives nan (19, 21)

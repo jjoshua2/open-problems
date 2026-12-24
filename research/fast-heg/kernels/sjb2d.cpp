@@ -12,7 +12,7 @@ struct Par{
   double L,Lc,rs; double u[2][16],eta[2][16]; int nu,neta;          // [0] same spin, [1] opposite; full polynomials in bohr
   int nG; double G[128][2],pG[128],qG[128];                          // half set of G, coefficient of |rho|^2-n and of |rho_s|^2-n
   int nk; double k[128][2];                                          // orbitals (both spins use a prefix) half set
-  int three; double w[3],wLc; double cq[3][7][3];                    // three-body: coefficient of pp,pa,aa (pair diagonal removed) for z^m
+  int three,nw3; double w[5],wLc; double cq[5][7][3];                    // three-body: coefficient of pp,pa,aa (pair diagonal removed) for z^m
   int ext; double cx[3][5],cb[3][5],c4[3][5],sat[3][7];              // extension: cross width, bispectrum, quartic
   int ang; double t30[30],toff,tRs;                                  // gated angular block
   int field; double cf[4][5],cl,c0;                                  // periodic-field layer: 4 widths x (same pair, anti pair, pp, aa, pa), weight of three+ext, constant
@@ -110,12 +110,12 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){
         double v=cf*(C*C+Z*Z-N);
         if constexpr(std::is_same_v<S,double>)s0+=v;else{s0.v+=v;s0.l+=cf*(-2*G2*(C*C+Z*Z)+2*N*G2);
           for(int j=0;j<N;j++){double e=t&&j>=NUP?-1:1,q=2*cf*e*(-C*s[j]+Z*c[j]);s0.g[j]+=q*gx;s0.g[NP+j]+=q*gy;}}}}}
-  constexpr int NZ=3*7*4,NA=2*2*4,NF=4*2*2;
+  const int n3=p.nw3?p.nw3:3;constexpr int NZ=5*7*4,NA=2*2*4,NF=4*2*2;
   static thread_local S Z[NZ],A[NA],F[NF],Qn[12],Vb[6][2];
   for(int i=0;i<N;i++){
     for(int a=0;a<2;a++){zero(y[i][a]);if constexpr(std::is_same_v<S,double>)y[i][a]=X[a][i];else{y[i][a].v=X[a][i];y[i][a].g[a*NP+i]=1;}}
     if(p.tcap>0)zero(wi);
-    if(p.three)for(int z=0;z<NZ;z++)zero(Z[z]); if(p.ang)for(int z=0;z<NA;z++)zero(A[z]); if(p.field)for(int z=0;z<NF;z++)zero(F[z]);if(p.nn)for(int z=0;z<12;z++)zero(Qn[z]);if(p.bf)for(int z=0;z<6;z++){zero(Vb[z][0]);zero(Vb[z][1]);}
+    if(p.three)for(int z=0;z<28*n3;z++)zero(Z[z]); if(p.ang)for(int z=0;z<NA;z++)zero(A[z]); if(p.field)for(int z=0;z<NF;z++)zero(F[z]);if(p.nn)for(int z=0;z<12;z++)zero(Qn[z]);if(p.bf)for(int z=0;z<6;z++){zero(Vb[z][0]);zero(Vb[z][1]);}
     for(int jv=0;jv<NV;jv++){int j0=8*jv;__mmask8 off=0,same=0;for(int q=0;q<8;q++){int j=j0+q;if(j<N&&j!=i)off|=1<<q;if(j<N&&j!=i&&((j<NUP)==(i<NUP)))same|=1<<q;}
       if(!off)continue;__mmask8 anti=off&~same;
       vd dx=X[0][i]-vload(X[0]+j0),dy=X[1][i]-vload(X[1]+j0),mx=dx-L*vround(dx*iL),my=dy-L*vround(dy*iL);
@@ -127,9 +127,9 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){
         Q es=polyc(r,c3,p.eta[0],p.neta),ea=polyc(r,c3,p.eta[1],p.neta);Q e=sel(same,es,sel(anti,ea,zero_));
         acc(y[i][0],i,jv,e*dX);acc(y[i][1],i,jv,e*dY);}
       if(p.three){__mmask8 iw=lt(val(r2),V(p.wLc*p.wLc))&off;if(iw){
-        Q ct=1.-r2*wL2;ct=sel(iw,ct*ct*ct,zero_);Q g[3],zr[7],zi[7],r2m[7];cst(zr[0],1);cst(zi[0],0);cst(r2m[0],1);
+        Q ct=1.-r2*wL2;ct=sel(iw,ct*ct*ct,zero_);Q g[5],zr[7],zi[7],r2m[7];cst(zr[0],1);cst(zi[0],0);cst(r2m[0],1);
         double sc=1/p.rs;Q ux=dX*sc,uy=dY*sc,rr=r2*(sc*sc);for(int m=1;m<7;m++){zr[m]=zr[m-1]*ux-zi[m-1]*uy;zi[m]=zr[m-1]*uy+zi[m-1]*ux;r2m[m]=r2m[m-1]*rr;}
-        for(int w=0;w<3;w++){double iw2=1/p.w[w];g[w]=Exp(r2*(-.5*iw2*iw2))*ct;double sm=1,iwr=p.rs*iw2;
+        for(int w=0;w<n3;w++){double iw2=1/p.w[w];g[w]=Exp(r2*(-.5*iw2*iw2))*ct;double sm=1,iwr=p.rs*iw2;
           for(int m=0;m<7;m++,sm*=iwr){if(m==5&&!p.cq[w][5][0]&&!p.cq[w][5][1]&&!p.cq[w][5][2])continue;Q tr=g[w]*zr[m]*sm,ti=g[w]*zi[m]*sm;S*z=Z+4*(7*w+m);
             acc(z[0],i,jv,sel(same,tr,zero_));if(m)acc(z[1],i,jv,sel(same,ti,zero_));if(hasa){acc(z[2],i,jv,sel(anti,tr,zero_));if(m)acc(z[3],i,jv,sel(anti,ti,zero_));}
             Q d2=g[w]*g[w]*r2m[m]*(sm*sm);if(p.cq[w][m][0]||p.cq[w][m][2])pr1=pr1+sel(same,d2*(-2*p.cq[w][m][0]),sel(anti,d2*(-2*p.cq[w][m][2]),zero_));}}
@@ -158,7 +158,7 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){
       else{S*ss[3]={&s0,&s1,&s2};Q*pp[3]={&pr0,&pr1,&pr2};for(int c=0;c<3;c++){ss[c]->v+=.5*hsum(pp[c]->v);ss[c]->l+=hsum(pp[c]->l);for(int a=0;a<2;a++)ss[c]->g[a*NP+i]+=hsum(pp[c]->g[a]);}}
     }
     // per-electron nonlinear parts
-    if(p.three){for(int w=0;w<3;w++)for(int m=0;m<7;m++){const double*c=p.cq[w][m];S*z=Z+4*(7*w+m);S&to=p.tcap>0?wi:s1;for(int q=0;q<(m?2:1);q++){if(c[0])addmul(to,c[0],z[q],z[q]);if(hasa){if(c[1])addmul(to,c[1],z[q],z[2+q]);if(c[2])addmul(to,c[2],z[2+q],z[2+q]);}}}
+    if(p.three){for(int w=0;w<n3;w++)for(int m=0;m<7;m++){const double*c=p.cq[w][m];S*z=Z+4*(7*w+m);S&to=p.tcap>0?wi:s1;for(int q=0;q<(m?2:1);q++){if(c[0])addmul(to,c[0],z[q],z[q]);if(hasa){if(c[1])addmul(to,c[1],z[q],z[2+q]);if(c[2])addmul(to,c[2],z[2+q],z[2+q]);}}}
       if(p.tcap>0)axpy(s1,p.tcap,Tanh(wi*(1/p.tcap)));
       if(p.ext){if(hasa)for(int z=0;z<21;z++){axpy(Z[4*z],1,Z[4*z+2]);axpy(Z[4*z+1],1,Z[4*z+3]);}
         const int I1[3]={0,0,1},I2[3]={1,2,2};for(int c=0;c<3;c++)for(int m=0;m<5;m++)for(int q=0;q<2;q++)addmul(s1,p.cx[c][m],Z[4*(7*I1[c]+MS5[m])+q],Z[4*(7*I2[c]+MS5[m])+q]);

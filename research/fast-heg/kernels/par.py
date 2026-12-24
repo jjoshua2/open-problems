@@ -4,11 +4,11 @@ from itertools import product
 HERE=os.path.dirname(os.path.abspath(__file__));d=C.c_double;i=C.c_int
 class Par(C.Structure):
     _fields_=[('L',d),('Lc',d),('rs',d),('u',d*16*2),('eta',d*16*2),('nu',i),('neta',i),('nG',i),('G',d*2*128),('pG',d*128),('qG',d*128),('nk',i),('k',d*2*128),
-     ('three',i),('w',d*3),('wLc',d),('cq',d*3*7*3),('ext',i),('cx',d*5*3),('cb',d*5*3),('c4',d*5*3),('sat',d*7*3),('ang',i),('t30',d*30),('toff',d),('tRs',d),
+     ('three',i),('nw3',i),('w',d*5),('wLc',d),('cq',d*3*7*5),('ext',i),('cx',d*5*3),('cb',d*5*3),('c4',d*5*3),('sat',d*7*3),('ang',i),('t30',d*30),('toff',d),('tRs',d),
      ('field',i),('cf',d*5*4),('cl',d),('c0',d),('agp',i),('nb',i),('kb',d*2*128),('sb',i*128),('bcs',d*16),('g1',d),('capw',d),('nn',i),('H',i),('nw',d*64*12),('nb_',d*64),('na',d*64),('bf',i),('bw',d*8*12),('bb',d*8),('bc',d*9*6),('ntri',i),('nvec',i),('v9',i),('v9h',d),('v9a2',d),('v9c2',d),('v9a1',d),('v9c1',d),('v9l1',d),('v9c',d),('v9s',d),('v9first',i),('v9n',i),('nkdn',i),('tcap',d)]
 def fill(a,v): 
     v=np.asarray(v,float); b=np.ctypeslib.as_array(a); b[...]=0; b[tuple(slice(0,s) for s in v.shape)]=v
-MS=(1,2,3,4,6);WS=(1.2,2.,3.);sat=lambda m,w:3*np.exp(-.5*(2/w)**2)*(2/w)**m
+SRC=[''];KNOWN=set();MS=(1,2,3,4,6);WS=(1.2,2.,3.);sat=lambda m,w:3*np.exp(-.5*(2/w)**2)*(2/w)**m
 def half(kmax):
     h=[p for p in product(range(-kmax,kmax+1),repeat=2) if p>(0,0)]; return sorted(h,key=lambda p:p[0]**2+p[1]**2)
 def ushape(free,g,Lc): return np.r_[free[:1],(3*Lc**2*free[0]-g)/Lc**3,free[1:]]
@@ -78,8 +78,16 @@ def sjb(P,inst,p):
         if 'c3' in p: t=p['j3_tri'].astype(np.int32).copy(order='C');v=p['j3_vec'].astype(float).copy(order='C');P.ntri=len(t);P.nvec=len(v);lib.set_triads(t.ctypes.data_as(C.c_void_p),v.ctypes.data_as(C.c_void_p),p['c3'].ctypes.data_as(C.c_void_p),len(t),len(v),len(p['c3']))
         return lib
     else:
-        base(P,nu,nd,rs,p['u_par'],p['u_anti'],p['eta_par'],p['eta_anti'],p['p'])
+        base(P,nu,nd,rs,p['u_par'],p['u_anti'],p['eta_par'],p['eta_anti'],p['p'],pspin=p.get('ps'))
+        assert set(p)<={'u_par','u_anti','eta_par','eta_anti','p','ps','c3','c3ext','tcap','cext','agp_bcs','agp_g1','ang','ang_center'}|KNOWN,set(p)
         three(P,n,rs,p['c3'],'spin' if len(p['c3'])==60 else 'blind')
+        if 'c3ext' in p:      # two more widths, coefficients of all, same-spin and opposite-spin sums
+            import re;ws=eval(re.search(r'WS=(\([\d.,]+\))',open(f"{HERE}/../{SRC[0]}").read()).group(1));assert ws[:3]==WS and len(ws)==5
+            P.nw3=5;W=np.array(ws)*rs
+            for j in range(5): P.w[j]=W[j]
+            for a,(w,m) in enumerate(product((3,4),MS)):
+                e=p['c3ext'][3*a:3*a+3];v=np.array([1,2,1])*e[0]+np.array([1,0,0])*e[1]+np.array([0,0,1])*e[2]
+                for z in range(3): P.cq[w][m][z]=-v[z]/n
         if 'tcap' in p: P.tcap=float(p['tcap']);assert not {'cext','field'}&set(p)
         if 'cext' in p: ext(P,n,p['cext'])
         if 'agp_bcs' in p:
@@ -90,7 +98,7 @@ def sjb(P,inst,p):
 def rawpar(P_):
     info=json.load(open(f'{HERE}/../code/{P_}/info.json'));return {k:np.asarray(v,float) for k,v in np.load(f"{HERE}/../{info['params']}").items()}
 def kernel(P_): # P_ = PR number
-    info=json.load(open(f'{HERE}/../code/{P_}/info.json'));inst=json.load(open(f"/home/claude/qmbl/data/{info['instance']}.json"));p={k:np.asarray(v,float) for k,v in np.load(f"{HERE}/../{info['params']}").items()}
+    info=json.load(open(f'{HERE}/../code/{P_}/info.json'));SRC[0]=info['file'];inst=json.load(open(f"/home/claude/qmbl/data/{info['instance']}.json"));p={k:np.asarray(v,float) for k,v in np.load(f"{HERE}/../{info['params']}").items()}
     q=inst['params'];n=int(q['N_up'])+int(q['N_dn']);dim=int(inst['model'][3])
     if 'cutoff' in p and inst['model']=='HEG2D' and 'log_change' in open(f"{HERE}/../{info['file']}").read():
         from parflow import flow;P,lib=flow(info,inst,p)
