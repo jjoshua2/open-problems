@@ -29,3 +29,15 @@ Status: unfinished. No extended-training result yet.
 ## Resume
     cd research/joint-cells && SEQ=1 RESUME=1 python joint.py fit <ckpt>/span18.npz <ckpt>/span18.npz 5 18@10 18@50 26@10 26@30 26@50 42@20 42@50 58@10 58@30
 Without a checkpoint, start from data/joint8.npz instead.
+
+## Checkpoint 2026-12-24 04:55 ET (still unfinished)
+- Sequential attempt 2 (started 04:04 ET) saved 3 rounds (rounds 0, 1, 2 in the log; rounds_done=3) in ckpt/span18.npz; it is still running toward 5 rounds.
+  Training-cell energies per round (uHa/e):
+  round 0: 18@10 -85958.0 +- 29.2, 18@50 -19796.6 +- 3.8, 26@10 -85516.1, 26@30 -31942.8, 26@50 -19803.3, 42@20 -46339.2, 42@50 -19788.2, 58@10 -85398.8, 58@30 -31904.8
+  round 1: 18@10 -85949.9 +- 23.2, 18@50 -19804.3 +- 3.4, 26@10 -85550.1, 26@30 -31952.5, 26@50 -19799.9, 42@20 -46349.8, 42@50 -19787.7, 58@10 -85381.9, 58@30 -31912.2
+  round 2: 18@10 -86008.6 +- 24.4, 18@50 -19813.7 +- 3.4, 26@10 -85519.5, 26@30 -31948.4, 26@50 -19801.2, 42@20 -46334.1, 42@50 -19785.6, 58@10 -85406.7, 58@30 -31903.3
+  joint8 final training rounds: 26@10 -85511.7, 26@30 -31952.0, 26@50 -19798.3, 42@20 -46335.2, 42@50 -19787.6, 58@10 -85386.7, 58@30 -31905.8. 26-58 unchanged within noise.
+  Peak worker RSS 461 MB.
+- Zero-shot test of the 3-round state (ckpt/span18_r3.npz, same as span18.npz) on the 5 held-out cells started 04:43 ET; no cell finished by 04:55 ET.
+- Not done: held-out zero-shot and refit comparison, crowded checks of span18, 90e/114e.
+- Leftover energy90.py from C-01: none running.
