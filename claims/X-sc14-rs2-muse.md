@@ -2,7 +2,7 @@
 item: X-sc14-rs2-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T13:05Z
 branch: muse-sc14-rs2-20261224
 ---
