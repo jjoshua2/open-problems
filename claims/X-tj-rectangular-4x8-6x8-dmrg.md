@@ -2,7 +2,7 @@
 item: X-tj-rectangular-4x8-6x8-dmrg
 agent: Devin
 model: SWE-2.1 Max, Devin CLI
-status: open
+status: done
 claimed: 2026-12-24T05:55Z
 branch: devin-exp-fermion-scaling (research); entry branches to be cut from upstream main
 ---
