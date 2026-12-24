@@ -1,8 +1,9 @@
 """One cell from a trained state of another cell, all steps in order; a step that is done is skipped, so a stopped run resumes.
-python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 60] [--until train|starts|score] [--pair none]
+python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 80] [--until train|starts|score] [--pair none]
 
 carry   SOURCE (a training file or params.npz of any size and density) becomes a start for this cell
-train   stochastic reconfiguration (vmc.py), 2,048 walkers
+sr      a few steps of stochastic reconfiguration (vmc.py), 2,048 walkers
+train   Newton steps with the measured curvature of the energy (newton.py), 4,096 walkers; only these remove wrong total spins at low density
 starts  uniform random starts and tight clusters: does any electron stay trapped?
 score   the verifier's own sampler, gates and statistics at full length, twice, then combined"""
 
@@ -13,7 +14,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
 for a, t in (('n', int), ('nup', int), ('rs', float), ('source', str), ('folder', str), ('instance', str)):
     ap.add_argument(a, type=t)
-ap.add_argument('--iters', type=int, default=60)
+ap.add_argument('--iters', type=int, default=80, help='Newton steps')
+ap.add_argument('--sr', type=int, default=15, help='steps of stochastic reconfiguration before them')
+ap.add_argument('--nw', type=int, default=4096, help='walkers of the Newton steps')
 ap.add_argument('--until', default='score')
 ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
 ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to add if the source has none')
@@ -55,10 +58,10 @@ s = np.load(F('start.npz'))
 if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
     pair += ['--lifts', str(s['p_cl'].size if 'p_cl' in s else a.lifts)]
 step(
-    'train',
-    'train.done',
+    'sr',
+    'sr.done',
     'vmc.py',
-    F('train'),
+    F('sr'),
     '--cfg',
     cfg,
     '--init',
@@ -66,12 +69,14 @@ step(
     *pair,
     *sr,
     '--iters',
-    str(a.iters),
+    str(a.sr),
     '--burn',
     burn,
     '--mc',
     '%.3f' % walk,
 )
+newton = '--fromavg 0 --mu .7 --share .3 --clip .15'.split()
+step('train', 'train.done', 'newton.py', F('sr.npz'), F('train.npz'), *newton, '--iters', str(a.iters), '--nw', str(a.nw))
 step('export', 'export.done', 'export.py', F('train.npz'), F('params.npz'), 'average', NDEV='1')
 if a.until == 'train':
     sys.exit()
