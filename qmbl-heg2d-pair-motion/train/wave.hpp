@@ -48,7 +48,7 @@ struct Layer {
 struct Net {
   int n, nup, K, As, Av, At, Mv, Mt, Mx, H, nl, npw, ncl, np; // ncl < 0: no terms of opposite spins
   bool spin;                                                   // waves of the spin density
-  double L, rs, gd[2] = {0, 1}; // gd: strength and range of the term against tight clusters (crowding in state.py)
+  double L, rs;
   vector<Re> p;
   int pw, pwb, sw, swb, f0, cl; // f0, f2, e0, e2 follow each other
   vector<Layer> la;
@@ -154,29 +154,6 @@ struct Wave {
   }
   V *sums(int l, int i) { return &S[((l * n + i) * 2) * 5 * K]; }
 
-  // crowding of state.py: with back its slope is added to the gradient over the electrons, else its value to U
-  void crowding(bool back, V &U) {
-    const Re L = N.L, A = N.gd[0], c = 1 / (N.gd[1] * N.gd[1]);
-    V near[64 * 2], squares{};
-    for (int turn = 0; turn <= (int)back; turn++) {
-      if (!turn) std::fill(near, near + n, V{});
-      for (int i = 0; i < n; i++)
-        for (int j = i + 1; j < n; j++) {
-          V dx = X[2 * i] - X[2 * j], dy = X[2 * i + 1] - X[2 * j + 1];
-          dx -= L * Round(dx / L), dy -= L * Round(dy / L);
-          V t = Max(1 - (dx * dx + dy * dy) * c, V{}), t2 = t * t, w = t2 * t2;
-          if (!turn) near[i] += w, near[j] += w, squares += 2 * w * w;
-          else {
-            V s = 16 * A * c * (near[i] + near[j] - 2 * w) * t * t2;
-            gx[2 * i] += s * dx, gx[2 * i + 1] += s * dy, gx[2 * j] -= s * dx, gx[2 * j + 1] -= s * dy;
-          }
-        }
-    }
-    if (back) return;
-    V sum{};
-    for (int i = 0; i < n; i++) sum += near[i] * near[i];
-    U -= A * (sum - squares);
-  }
   void layers() {
     const Re L = N.L, Lc = L / 2, rs = N.rs, Fc[2] = {Re(2.4) / std::sqrt(rs), Re(1.5) / std::sqrt(rs)}, ga[2] = {rs / 3, rs};
     const Re *p = N.p.data();
@@ -254,7 +231,6 @@ struct Wave {
         X[(l + 1) * 2 * n + 2 * i] = x[2 * i] + ex * f, X[(l + 1) * 2 * n + 2 * i + 1] = x[2 * i + 1] + ey * f;
       }
     }
-    if (N.gd[0] != 0) crowding(false, U);
     la = U;
   }
 
@@ -638,7 +614,6 @@ struct Wave {
       bh.swap(bhp);
     }
     for (int i = 0; i < 2 * n; i++) gx[i] += bX[i];
-    if (N.gd[0] != 0) crowding(true, la);
   }
 
   // positions in units of rs are in X; level 0: value, 1: also the gradient over the electrons (gx, per rs), 2: also over the numbers (gp)

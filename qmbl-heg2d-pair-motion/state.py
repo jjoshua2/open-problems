@@ -129,13 +129,6 @@ def law(cq, Y, nup, ks):
     return sum(jnp.sum(f * jnp.real(a * jnp.conj(b))) for f, a, b in zip(F, *past))
 
 
-def crowding(gd, r2):
-    """Zero unless an electron has two others closer than gd[1]. Training never sees such tight clusters at low density, and what the trained functions
-    do there can trap a walker. This term slopes outwards and lets it go; gd is set by hand, not trained."""
-    w = jnp.maximum(1 - r2 / gd[1] ** 2, 0.0) ** 4
-    return gd[0] * (jnp.sum(w.sum(1) ** 2) - jnp.sum(w * w))
-
-
 def build(instance):
     q = instance['params']
     nup, n, rs = int(q['N_up']), int(q['N_up']) + int(q['N_dn']), float(q['rs'])
@@ -179,8 +172,6 @@ def build(instance):
             xi = 0.0
             if l == 0:
                 U = U - 0.5 * jnp.sum(cut * (ms * rs / 3 * CUSP_F[0] * jnp.exp(-r / CUSP_F[0]) + mo * rs * CUSP_F[1] * jnp.exp(-r / CUSP_F[1])))
-                if 'gd' in p:
-                    U = U - crowding(p['gd'], r2 + 1e9 * ~off)
                 ph = X @ G.T
                 C, S = jnp.cos(ph), jnp.sin(ph)
                 rc, rd = C.sum(0), S.sum(0)

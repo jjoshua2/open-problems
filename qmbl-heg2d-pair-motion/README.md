@@ -74,11 +74,7 @@ The first state has long ferromagnetic fluctuations, the second suppresses them 
 
 Both sums belong to opposite spins and are left out. What remains is N-09's form with one determinant.
 
-One small term is new here. Training never sees three electrons within half a unit of rs of each other, and what the trained functions do there can trap a walker: at 21 electrons, rs 20, 8 of 4,096 random starts were still stuck in such a cluster after 1,240 moves. The official sampler starts from random positions, so one of its 128 chains could get stuck too. The term (parameter `gd`, `crowding` in `state.py`) is subtracted from `U`:
-
-    20 sum_i sum_{j != k} w(r_ij) w(r_ik),    w(r) = (1 - r^2)^4 for r < 1, else 0
-
-It vanishes unless an electron has two others within a distance of rs, and it is set by hand, not trained. No start of 4,096 stays stuck with it. It changes log|psi| by more than 0.01 at 1 in 1,000 ordinary positions, and the energy by nothing that 2,048 of them could show. `train/test_crowding.py` checks it in the sampler and the engine.
+A warning about our own checks: they move the electrons along a drift, and with such moves 1 random start in 500 (21 electrons, rs 20) stays in a tight cluster of three electrons, where the drift changes too fast. With plain moves of all electrons, as in the official sampler, none of 8,192 stays. A term against such clusters was tried and is not needed.
 
 ## Results so far
 

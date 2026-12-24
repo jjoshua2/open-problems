@@ -6,7 +6,7 @@
 #include <cstring>
 #include <algorithm>
 extern "C" {
-struct Par{int n,nup,K,As,Av,At,Mv,Mt,Mx,H,nl,nG,nk,pair;double rs,L;const double*u,*ws,*wv,*wt,*P,*Q,*Pt,*Qt,*X1,*X2,*X3,*W,*b,*uh,*eta,*cv,*ct,*G,*pw,*pwb,*sw,*swb,*k,*f0,*f2,*e0,*e2;int nK,nm;const double*Ks,*T;const int*mem;int nb,nq,nl0,nl1;const int*law;const double*wl,*Fl;double gd[2];};
+struct Par{int n,nup,K,As,Av,At,Mv,Mt,Mx,H,nl,nG,nk,pair;double rs,L;const double*u,*ws,*wv,*wt,*P,*Q,*Pt,*Qt,*X1,*X2,*X3,*W,*b,*uh,*eta,*cv,*ct,*G,*pw,*pwb,*sw,*swb,*k,*f0,*f2,*e0,*e2;int nK,nm;const double*Ks,*T;const int*mem;int nb,nq,nl0,nl1;const int*law;const double*wl,*Fl;};
 // law of all lifts: nl0 and nl1 replacements of either spin (empty wave, occupied wave, transfer, sign), their weights for each of nb times, and the strength per time and transfer
 }
 static const int M=128;
@@ -36,8 +36,7 @@ static void one(const Par&q,const double*x,double&la,double&sg){
    for(int j=0;j<n;j++){double e=xs[i]-xs[j],f=ys[i]-ys[j];e-=L*std::nearbyint(e*iL);f-=L*std::nearbyint(f*iL);double r2=e*e+f*f;r2=(j==i)?1.:r2;double c=std::max(1-r2/(Lc*Lc),0.);c=c*c*c;c=(j==i)?0.:c;dx[j]=e;dy[j]=f;r[j]=std::sqrt(r2);cut[j]=c;T1[j]=e*e-f*f;T2[j]=2*e*f;}
    for(int j=0;j<n;j++){env[j]=cut[j]*std::exp(-r[j]*r[j]/.72);qq[j]=std::exp(r[j]*(.7/.36));}
    for(int j=0;j<n;j++){qi[j]=1/qq[j];a[j]=1;ai[j]=1;}
-   if(l==0){bool up=i<nup;double s1=0,s2=0;for(int j=0;j<nup;j++)s1+=cut[j]*std::exp(-r[j]/(up?Fp:Fo));for(int j=nup;j<n;j++)s2+=cut[j]*std::exp(-r[j]/(up?Fo:Fp));cs=up?q.rs/3*Fp*s1+q.rs*Fo*s2:q.rs*Fo*s1+q.rs/3*Fp*s2;U-=.5*cs;
-    if(q.gd[0]!=0){double s=0,s2=0;for(int j=0;j<n;j++){double t=j==i?0.:std::max(1-r[j]*r[j]/(q.gd[1]*q.gd[1]),0.);t*=t;t*=t;s+=t;s2+=t*t;}U-=q.gd[0]*(s*s-s2);}}
+   if(l==0){bool up=i<nup;double s1=0,s2=0;for(int j=0;j<nup;j++)s1+=cut[j]*std::exp(-r[j]/(up?Fp:Fo));for(int j=nup;j<n;j++)s2+=cut[j]*std::exp(-r[j]/(up?Fo:Fp));cs=up?q.rs/3*Fp*s1+q.rs*Fo*s2:q.rs*Fo*s1+q.rs/3*Fp*s2;U-=.5*cs;}
    for(int k=0;k<K;k++){for(int h_=0;h_<2;h_++){int lo=h_?nup:0,hi=h_?n:nup;double s=0,vx=0,vy=0,ta=0,tb=0;for(int j=lo;j<hi;j++){double B=env[j]*(a[j]+ai[j]);s+=B;vx+=B*dx[j];vy+=B*dy[j];ta+=B*T1[j];tb+=B*T2[j];}
      int c=(h_==(i>=nup))?0:1;sums[c][0][k]=s*ck[k];sums[c][1][k]=vx*ck[k];sums[c][2][k]=vy*ck[k];sums[c][3][k]=ta*ck[k];sums[c][4][k]=tb*ck[k];}
     for(int j=0;j<n;j++){a[j]*=qq[j];ai[j]*=qi[j];}}

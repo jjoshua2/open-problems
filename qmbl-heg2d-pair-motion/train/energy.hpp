@@ -251,32 +251,6 @@ struct Local {
             }
           }
         }
-      if (l == 0 && N.gd[0] != 0) { // crowding of state.py: value, gradient and Laplacian
-        const double A = N.gd[0], c = 1 / (N.gd[1] * N.gd[1]);
-        vector<double> near(n, 0.);
-        for (int turn = 0; turn < 2; turn++)
-          for (int i = 0; i < n; i++) {
-            double sx = 0, sy = 0, s2 = 0;
-            for (int j = 0; j < n; j++) {
-              if (j == i) continue;
-              double bx = X[2 * i] - X[2 * j], by = X[2 * i + 1] - X[2 * j + 1];
-              bx -= L * std::nearbyint(bx / L), by -= L * std::nearbyint(by / L);
-              double r2 = bx * bx + by * by, t = 1 - r2 * c;
-              if (t <= 0) continue;
-              double w = t * t * t * t, w1 = -8 * c * t * t * t, lw = 2 * w1 + 48 * c * c * t * t * r2; // w'/r and its Laplacian over one electron
-              if (!turn) {
-                near[i] += w;
-                continue;
-              }
-              double g = 2 * (near[i] + near[j] - 2 * w) * w1;
-              gU[2 * i] -= A * g * bx, gU[2 * i + 1] -= A * g * by;
-              U += A * w * w;
-              sx += w1 * bx, sy += w1 * by, s2 += w1 * w1 * r2;
-              lU -= A * (4 * near[i] * lw - 4 * (w1 * w1 * r2 + w * lw)); // the last bracket: from the squares
-            }
-            if (turn) U -= A * near[i] * near[i], lU -= 2 * A * (sx * sx + sy * sy + s2);
-          }
-      }
       const int sv = As + 1, nv = Av + 1, vy = sv + nv, tx = vy + nv, ty = tx + At;
       for (int i = 0; i < n; i++) {
         Tri &F = f;

@@ -8,7 +8,7 @@ import numpy as np, jax, jax.numpy as jnp
 from collections import namedtuple
 
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from state import LAW_B, LAW_S, crowding, law, lift_table
+from state import LAW_B, LAW_S, law, lift_table
 
 jax.config.update('jax_enable_x64', True)
 Cfg = namedtuple('Cfg', 'n nup L rs K As Av At Mv Mt Mx H layers npw')
@@ -188,8 +188,6 @@ class Model:
                 r = jnp.sqrt(r2)
                 cu = jnp.maximum(1 - r2 / s.Lc**2, 0.0) ** 3
                 U = U - 0.5 * jnp.sum(cu * (s.ms * c.rs / 3 * s.F[0] * jnp.exp(-r / s.F[0]) + s.mo * c.rs * s.F[1] * jnp.exp(-r / s.F[1])))
-                if 'gd' in p:
-                    U = U - crowding(p['gd'], r2 + 1e9 * ~s.off)
                 ph = X @ s.G.T
                 C = jnp.cos(ph)
                 S = jnp.sin(ph)
@@ -498,7 +496,7 @@ class Model:
 
     # ---------- value, gradient and Laplacian ----------
     def lap(s, p, x):
-        assert not {'cq', 'gd'} & set(p), 'no Laplacian here for the law of all lifts and the term against clusters: use the compiled engine'
+        assert 'cq' not in p, 'the law of all lifts has no Laplacian here: use the compiled engine'
         """returns log|psi|, grad (2n,) and laplacian of log|psi| in units of 1/rs"""
         c = s.c
         n = c.n

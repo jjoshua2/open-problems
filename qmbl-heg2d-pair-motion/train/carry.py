@@ -101,7 +101,6 @@ for l in range(c1.layers):
 own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl', 'cq') if k in p and not one]  # terms of opposite spins
 if one:
     q = {k: v for k, v in q.items() if k not in ('f0', 'f2', 'e0', 'e2', 'cl', 'cq', 'sw', 'swb')}
-    q.setdefault('gd', np.array([20.0, 1.0]))  # see crowding in state.py: without it 1 random start in 1,000 stays trapped at 21 electrons, rs 20
 
 for k in own_pair:
     if k not in ('cl', 'cq'):
@@ -145,9 +144,7 @@ if 'cl' in own_pair or 'cq' in own_pair:
                     COUNT -= 10
             COUNT = int((lab2[:, 0] * u2 <= 7.8).sum())
         lab2 = lift_table(c2.nup, c2.n - c2.nup, COUNT)['lab']
-        q['cl'] = sum(cq[i, j] * np.exp(-b * lab2[:, 0] * u2 - s_ * lab2[:, 1] * u2) for i, b in enumerate(LAW_B) for j, s_ in enumerate(LAW_S)) / (
-            np.pi * c2.n
-        )
+        q['cl'] = sum(cq[i, j] * np.exp(-b * lab2[:, 0] * u2 - s_ * lab2[:, 1] * u2) for i, b in enumerate(LAW_B) for j, s_ in enumerate(LAW_S)) / (np.pi * c2.n)
         print('lifts: %d classes up to energy %.2f' % (COUNT, lab2[-1, 0] * u2))
 if own_pair:
     # The state is 1 + sum over pairs. Only the sum's changes relative to 1 + its mean matter, and the mean grows with the number of pairs,

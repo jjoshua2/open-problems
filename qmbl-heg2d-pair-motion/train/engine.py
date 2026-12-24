@@ -52,13 +52,7 @@ class Engine:
         whole = lambda k: np.ascontiguousarray(np.round(np.asarray(k) / g), dtype=np.int32).reshape(-1, 2)
         s.c, s.pair, s.spin, s.ncl = c, 'f0' in p, 'sw' in p, np.size(p['cl']) if 'cl' in p else 0
         nc = s.ncl if s.pair else -1
-        s.names = (
-            ['u', 'pw', 'pwb']
-            + (['sw', 'swb'] if s.spin else [])
-            + (['f0', 'f2', 'e0', 'e2'] if s.pair else [])
-            + (['cl'] if s.ncl else [])
-            + (['cq'] if 'cq' in p else [])
-        )
+        s.names = ['u', 'pw', 'pwb'] + (['sw', 'swb'] if s.spin else []) + (['f0', 'f2', 'e0', 'e2'] if s.pair else []) + (['cl'] if s.ncl else []) + (['cq'] if 'cq' in p else [])
         for l in range(c.layers):
             s.names += ([f'u{l}'] if l else []) + [f'{k}{l}' for k in 'ws wv wt eta P Q Pt Qt X1 X2 X3 W b uh cv ct'.split()]
         K, mem, first = (np.zeros((0, 2), np.int32),) * 2, np.zeros((0, 4), np.int32), np.zeros(1, np.int32)
@@ -88,8 +82,6 @@ class Engine:
             lq = np.ascontiguousarray(np.exp(-u * np.outer(LAW_S, (Q**2).sum(1))) * 2 / (np.pi * c.n))
             nr = np.array([len(a) for a in new], np.int32)
             s.lib.net_law(s.net, len(LAW_B), len(LAW_S), len(Q), ptr(nr), ptr(e), ptr(w), ptr(lq))
-        if 'gd' in p:  # set by hand, so not among the names
-            s.lib.net_crowding(s.net, *map(C.c_double, p['gd']))
         s.shape = {k: np.shape(p[k]) for k in s.names}
         e = np.cumsum([0] + [int(np.prod(s.shape[k])) for k in s.names])
         s.where = {k: (e[i], e[i + 1]) for i, k in enumerate(s.names)}
@@ -118,9 +110,7 @@ class Engine:
     def sample(s, p, x, tau, steps, cap2, seed, guide=0.0):
         """moves with the distribution |psi|^2 (1 + guide |grad ln|psi||^2)"""
         x = np.array(x, float, order='C')
-        a = s.lib.net_sample(
-            s.net, ptr(s.flat(p)), C.c_long(len(x)), ptr(x), C.c_double(tau), int(steps), C.c_double(cap2), C.c_uint64(int(seed)), C.c_double(guide)
-        )
+        a = s.lib.net_sample(s.net, ptr(s.flat(p)), C.c_long(len(x)), ptr(x), C.c_double(tau), int(steps), C.c_double(cap2), C.c_uint64(int(seed)), C.c_double(guide))
         return x, a
 
     def energy(s, p, x):

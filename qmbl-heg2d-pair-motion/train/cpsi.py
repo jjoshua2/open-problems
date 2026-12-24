@@ -12,7 +12,7 @@ class Par(C.Structure):
         + [(k, D) for k in 'u ws wv wt P Q Pt Qt X1 X2 X3 W b uh eta cv ct G pw pwb sw swb k f0 f2 e0 e2'.split()]
         + [('nK', C.c_int), ('nm', C.c_int), ('Ks', D), ('T', D), ('mem', C.POINTER(C.c_int))]
         + [(k, C.c_int) for k in ('nb', 'nq', 'nl0', 'nl1')]
-        + [('law', C.POINTER(C.c_int)), ('wl', D), ('Fl', D), ('gd', C.c_double * 2)]
+        + [('law', C.POINTER(C.c_int)), ('wl', D), ('Fl', D)]
     )
 
 
@@ -59,13 +59,12 @@ class Psi:
             for a, k_, b, l, z in zip(t['a'], t['k'], t['b'], t['l'], t['c']):
                 rows.append((0, at(t['K'][0][a]), k_, 1, at(t['K'][1][b]), l))
                 T.append(2 * p['cl'][z])
-
         def give(key, a, kind=float):
             a = np.ascontiguousarray(a, dtype=kind)
             s.keep.append(a)
             setattr(q, key, a.ctypes.data_as(D if kind is float else C.POINTER(C.c_int)))
 
-        q.nb, q.gd = 0, tuple(map(float, p.get('gd', (0, 1))))
+        q.nb = 0
         if 'cq' in p:  # the law of all lifts
             t, Q = law_table(c.nup, c.n - c.nup)
             u = 4 * np.pi / c.n
