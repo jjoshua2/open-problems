@@ -1,10 +1,12 @@
 """The joint Newton step for cellworker.py: research/fixed-node-26/newton.py (with_error, step) for a sum over cells."""
 
+import os
 import time
 
 import numpy as np
 
 EFF = 0.8
+TRUST = float(os.environ.get("TRUST", 0.25))  # largest change of ln psi in one step (standard deviation); a start far off needs 0.1
 
 
 def with_error(G, floor, cells):
@@ -67,8 +69,10 @@ def fit(pr, pool, q, rounds, out, saver, x0, centre, show, thin, burn, draws, F0
             dq = U @ (keep * a)
             v = [A @ dq for A in pr.A]
             size = max(np.sqrt(u @ s @ u) for u, s in zip(v, S))
-            if size < 0.25 and all(u @ g @ u < 5e5 / N / rs**2 for u, g, (N, rs) in zip(v, G, pr.cells)):
+            if size < TRUST and all(u @ g @ u < 5e5 / N / rs**2 for u, g, (N, rs) in zip(v, G, pr.cells)):
                 break
+        else:  # no damping is enough: one bad block of the curvature rules the step, so shorten it
+            dq, a = 0.8 * TRUST / size * dq, 0 * a
         print("round %d  weighted E %.1f  modes %d/%d  model gain %.1f  damp %.1f  move %.2f  [%.0f s]" % (it, hist[-1][3], (keep > 0).sum(), m, -(keep * (2 - keep) * a * a).sum(), damp, size, time.time() - t0))
         for c, r in zip(pr.cells, res):
             print("   " + show(c, r) + "  [%.0f + %.0f s]" % r["t"], flush=True)

@@ -6,7 +6,7 @@ import os
 import numpy as np
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
-SETS = (("2D, first training", "joint", "one26"), ("2D, second training against the first", "joint8", "joint"), ("3D, from 54 electrons", "joint3u", "one54"), ("3D, from 14 electrons", "joint3u", "one14"))
+SETS = (("2D, first training", "joint", "one26"), ("2D, second training", "joint8", "joint", "one26r"), ("3D, from 54 electrons", "joint3u", "one54"), ("3D, from 14 electrons", "joint3u", "one14"))
 
 
 def load(name):
@@ -17,12 +17,13 @@ def show(p):
     return "%.1f ± %.1f" % (p["E"], p["se"])
 
 
-for title, a, b in SETS:
+for title, a, b, *other in SETS:
+    c2 = other[0] if other else b  # the arm of the refits, if it is not b
     A, B = (load(f"{D}/held_{k}.json") for k in (a, b))
-    print(f"\n{title}\n\n| Cell | {a} | {b} | Difference | {a}, refitted | {b}, refitted | Difference |\n|---|---:|---:|---:|---:|---:|---:|")
+    print(f"\n{title}\n\n| Cell | {a} | {b} | Difference | {a}, refitted | {c2}, refitted | Difference |\n|---|---:|---:|---:|---:|---:|---:|")
     for c in sorted(A, key=lambda c: tuple(map(float, c.split("@")))):
         row = []
-        for p, q in ((A, B), [load(f"{D}/refit_{k}_{c}.json") for k in (a, b)]):
+        for p, q in ((A, B), [load(f"{D}/refit_{k}_{c}.json") for k in (a, c2)]):
             p, q = p.get(c), q.get(c)
             row += [show(p) if p else "", show(q) if q else "", "%.0f ± %.0f" % (p["E"] - q["E"], np.hypot(p["se"], q["se"])) if p and q else ""]
         print("| " + " | ".join(["%s electrons, rs %s" % tuple(c.split("@"))] + row) + " |")
