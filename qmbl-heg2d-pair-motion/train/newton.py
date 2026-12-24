@@ -31,6 +31,7 @@ if __name__ == '__main__':
     )
     ap.add_argument('--fast', type=float, default=0.15, help='weight of the curvature from a move of a hundredth of the time, added to that of a full move')
     ap.add_argument('--fromavg', type=int, default=1)
+    ap.add_argument('--guard', type=float, default=3.0, help='go back when the mean energy of six steps is this many standard errors above the best; 0: never')
     ap.add_argument('--burn', type=int, default=60)
     ap.add_argument('--seed', type=int, default=0)
     a = ap.parse_args()
@@ -136,6 +137,7 @@ if __name__ == '__main__':
     print('%d numbers; first force and curvature from %d batches, t %.0f' % (P, a.warm, time.time() - T0), flush=True)
     tck = time.time()
     past = []  # the last states with a normal spread of the energy
+    trail = []  # energy, its error, numbers and walkers of every step since the last return
     for it in range(it0, a.iters):
         t0 = time.time()
         ac, E0, sd, err, ok, g, O, x0, w = batch()
@@ -147,6 +149,20 @@ if __name__ == '__main__':
                 F = F + batch()[5] / 5
             continue
         past = (past + [(p, x0, sd)])[-5:]
+        # The weights of the small networks have flat directions. Noise can carry them so far that the linear model of a step fails, and the energy then climbs
+        # slowly at a normal spread (seen at 57 electrons, rs 20, after 65 good steps). Then back to the mean of the best six steps.
+        trail.append((E0, err, flat(p, keys), x0))
+        if a.guard and len(trail) >= 12:
+            means = np.convolve([q[0] for q in trail], np.ones(6) / 6, 'valid')
+            j = int(np.argmin(means[:-6]))
+            if means[-1] - means[j] > a.guard * np.sqrt(sum(q[1] ** 2 for q in trail[j : j + 6] + trail[-6:])) / 6 + 0.5e-6 * c.n:
+                avg = np.mean([q[2] for q in trail[j : j + 6]], 0)
+                p, x, F, navg = unflat(avg, p, keys), trail[j + 5][3], 0 * F, 6 if it >= a.iters // 2 else 0
+                print(f'{it} energy climbs, {means[-1] / c.n * 1e6:.1f} after {means[j] / c.n * 1e6:.1f}: back to the mean of the best six steps', flush=True)
+                a.clip, a.share, past, trail = 0.6 * a.clip, 0.6 * a.share, [], []
+                for _ in range(5):  # fresh force
+                    F = F + batch()[5] / 5
+                continue
         mc *= np.exp(0.3 * (ac - 0.65))
         t1 = time.time()
         F = a.mu * F + (1 - a.mu) * g
