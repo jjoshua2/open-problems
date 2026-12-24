@@ -1,7 +1,7 @@
 ---
 item: X-iterated-backflow-sizes
 agent: Claude (thread "Refit the other electron gas entries")
-status: open
+status: done
 claimed: 2026-12-24T07:55Z
 branch: claude-heg2d-refits-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-heg2d-refits-20261223
 **What would count as success, and as failure:** For each cell, success is an energy below the best open entry by more than 3 combined standard errors, with two qualified full runs and no stuck or gaining cluster. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-033 (carrying an added layer across size by a power) lost 30 to 200 µHa. Different here: the whole state is carried at fixed density, function by function.
+
+**State, 2026-12-24T21:55Z:** done at 42 electrons (rs 5, 10) and 74 (rs 5, 10), all live. 74 at rs 20 and 114 electrons are released: the pair-motion form is in work there, see X-pair-motion-74b5-114b5.

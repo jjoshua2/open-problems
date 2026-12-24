@@ -11,3 +11,5 @@ branch: claude-heg2d-refits-20261223
 **What would count as success, and as failure:** Success is an energy below the present state by more than 3 combined standard errors with both full runs qualified. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**State, 2026-12-24T21:55Z:** 42 electrons at rs 5 and 10 are live. 74 at rs 5 is in its first full run. Everything else of this claim is released: the pair-motion form is lower at 42 electrons, rs 10 (#346) and is in work at 74 and 114 electrons, see X-pair-motion-74b5-114b5.
