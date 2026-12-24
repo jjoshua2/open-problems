@@ -79,3 +79,7 @@ First harmonics at 1/8 holes, period 8, U = 8: charge = 0.80 spin^2, within abou
 **Outcome of F4e (half filling): inside the limit.** M = 0.319(2) against 0.334 from the rule with the measured double occupancy 0.0582, 4.7% off. F5 there: 2%.
 
 **Still open:** F2 (g = 0.285 at U = 16), and F4 and F5 at U = 16. `a16_U16_trained.npz` was not in the shared folder at the end of this work.
+
+## F7. Relief per open neighbour at U = 6 and U = 20
+
+Written on 2026-12-24 after the coupling thread announced trained states for U = 6, 16 and 20 and before any of them was opened here; it also said that its U = 12 state was "halfway between the U = 8 and U = 16 states" in some setting, which was read but not used. The line through zero of F2, g = 0.0178 U, gives **g = 0.107 at U = 6 and 0.357 at U = 20**, within 15% each. If g instead levels off with U, U = 20 comes out low and U = 6 high. F4 and F5 are scored on U = 6 and 20 with the same limits as on U = 16.
