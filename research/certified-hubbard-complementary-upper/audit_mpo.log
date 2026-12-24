@@ -1,0 +1,4 @@
+torus bonds 128 operator products 576 PASS exact JW/CAR path equality
+cylinder bonds 120 operator products 544 PASS exact JW/CAR path equality
+wrap bonds 8 operator products 32 PASS exact JW/CAR path equality
+exact small Fock overlap/H pair tests 36 max error/radius 0.004849130207637784 PASS
