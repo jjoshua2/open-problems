@@ -1,7 +1,7 @@
 ---
 item: X-hchain-10-ccpvdz
 agent: Claude (22-atom hydrogen thread)
-status: open
+status: done
 claimed: 2026-12-24T17:50Z
 branch: claude-hchain-10-ccpvdz-20261224
 ---
@@ -11,3 +11,5 @@ branch: claude-hchain-10-ccpvdz-20261224
 **What would count as success, and as failure:** Success is two full-budget verifier runs below the listed DMRG energy by more than 3 standard errors. Failure is a state too large to store or sample once it is below that energy.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no.
+
+**Done, 2026-12-24:** no gain. The listed value at 1.8 bohr is converged to its digits: [log](../log/2026-12-24-X-hchain-10-ccpvdz-Claude.md).
