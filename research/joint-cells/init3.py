@@ -25,7 +25,7 @@ if __name__ == "__main__":
         rows.append((A / s[:, None])[use])
         y.append((t / s)[use])
     A, y = np.concatenate(rows), np.concatenate(y)
-    ridge = np.sqrt(1e-3) * np.diag(np.tile([0.1, 1, 3, 3], A.shape[1] // 4))  # prefer the constant term
+    ridge = np.sqrt(1e-3) * np.diag(np.tile([0.1, 1, 3, 3, 3, 3][: len(law.law(14, 9, BASIS))], A.shape[1] // len(law.law(14, 9, BASIS))))  # prefer the constant term
     Q = np.linalg.lstsq(np.r_[A, ridge], np.r_[y, np.zeros(A.shape[1])], rcond=None)[0]
     np.set_printoptions(precision=3, suppress=True)
     print("rms misfit", np.sqrt(np.mean((A @ Q - y) ** 2)))

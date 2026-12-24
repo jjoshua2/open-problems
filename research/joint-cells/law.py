@@ -7,6 +7,7 @@ cell pulled back through A.  What is known is built in, what is not known gets a
 - the contact of two electrons goes like rs instead.  The state's cusp term rs c r exp(-r^2) reaches to 2 rs, so what it does beyond contact is taken out
   with the smooth pair functions (b).  Without this split a state carried from rs 30 to 10 loses 12% of its energy, with it 1% (26 electrons);
 - waves: a function of |q| rs divided by N, the charge part with the q^(-3/2) of the plasmons of a 2D gas;
+- ripples: one per neighbour distance, in rs, times sqrt(rs);
 - pairing beyond the Fermi sea: a function of |q|^2 / kF^2 at the cell's own open shells;
 - every number then depends on density through 1, s, s^2 with s = log(rs / 20), and on size through 1 and NU(N) = 26 / N - 1/2.
 
@@ -14,7 +15,7 @@ The constant f0 of the three-electron field belongs to a cell: free in training,
 
 import numpy as np
 
-SHAPE = dict(u=(7, 2), h=(7, 2), p=(8,), ps=(8,), fg=(4, 2), fv=(4, 3), ft=(4, 3), fs=(8,), f0=(), orb=(3,), flow=(2,))
+SHAPE = dict(u=(7, 2), h=(7, 2), p=(8,), ps=(8,), fg=(4, 2), fv=(4, 3), ft=(4, 3), fs=(8,), f0=(), orb=(3,), flow=(2,), ur=(12, 2))
 ORDER = sorted(SHAPE)  # the order of jax.flatten_util.ravel_pytree
 SIZE = {k: int(np.prod(SHAPE[k])) for k in ORDER}
 START = dict(zip(ORDER, np.cumsum([0] + [SIZE[k] for k in ORDER])))
@@ -52,7 +53,14 @@ def known(N, rs, basis="full"):
 
 
 def flat(P):
-    return np.concatenate([np.ravel(np.concatenate([P[k], np.zeros(8 - len(P[k]))]) if k in ("p", "ps") else P[k]) for k in ORDER]).astype(float)
+    """states of one cell may have four wave shells and no ripples"""
+    P = {**P, **{k: np.append(P[k], np.zeros(8 - len(P[k]))) for k in ("p", "ps")}}
+    return np.concatenate([np.ravel(P.get(k, np.zeros(SHAPE[k]))) for k in ORDER]).astype(float)
+
+
+def widen(Q, basis="full"):
+    """shared numbers fitted without ripples (the last block)"""
+    return np.r_[Q, np.zeros(matrix(26, 30, basis).shape[1] - len(Q))]
 
 
 def unflat(t):
@@ -62,7 +70,7 @@ def unflat(t):
 def scale(N, rs):
     """physical scaling of every cell parameter, relative to 26 electrons at rs 30"""
     r, v = np.sqrt(rs / 30), 26 / N
-    return np.concatenate([np.full(SIZE[k], dict(u=r, h=1, p=r * v, ps=v, fg=r, fv=r, ft=r, fs=r * v, f0=1, orb=1, flow=v)[k]) for k in ORDER])
+    return np.concatenate([np.full(SIZE[k], dict(u=r, h=1, p=r * v, ps=v, fg=r, fv=r, ft=r, fs=r * v, f0=1, orb=1, flow=v, ur=r)[k]) for k in ORDER])
 
 
 def momenta(N):

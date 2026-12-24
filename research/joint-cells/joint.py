@@ -18,6 +18,8 @@ import time
 
 import numpy as np
 
+import guided
+
 if os.environ.get("DIM", "2") == "3":
     import cellworker3 as cellworker
     import law3 as law
@@ -27,7 +29,7 @@ else:
 
 env = lambda k, d: type(d)(os.environ.get(k, d))
 CHAINS, DRAWS, BASIS, CORES, BURN, SEED = env("CHAINS", 128), env("DRAWS", 24), env("BASIS", "full"), env("CORES", 4), env("BURN", 3000), env("SEED", 1)
-ONE = "rpa1" if BASIS == "rpa" else "one"  # how a state is carried from one cell
+ONE = "rpa1" if BASIS.startswith("rpa") else "one"  # how a state is carried from one cell
 MU, EFF = 0.37, 0.8
 F0 = law.START["f0"]
 
@@ -93,6 +95,8 @@ class Problem:
 
 
 def newton(pr, pool, q, rounds, out, saver, x0=None, centre=0.0):
+    if law.__name__ == "law":  # 2D: guided samples and the direct curvature for the zeros
+        return guided.fit(pr, pool, q, rounds, out, saver, x0, centre, show, thin, BURN, DRAWS, F0)
     m = len(q)
     G = S = 0
     nz = 0
@@ -153,6 +157,10 @@ def newton(pr, pool, q, rounds, out, saver, x0=None, centre=0.0):
     return q
 
 
+def widened(Q, basis):
+    return law.widen(Q, basis) if law.__name__ == "law" else Q
+
+
 def parse(c):
     N, rs = c.split("@")
     return int(N), float(rs)
@@ -163,7 +171,7 @@ def state(f, cell):
     if ":" in f:
         f, c = f.split(":")
         z = np.load(f)
-        th = law.flat({k: z[k] for k in law.ORDER})
+        th = law.flat({k: z[k] for k in law.ORDER if k in z.files})
         if parse(c) == cell:
             return th, None, z["x"] if "x" in z.files else None
         return law.cell(law.lift(th, *parse(c), ONE), *cell, ONE), 0.0, None
@@ -171,7 +179,7 @@ def state(f, cell):
     if "theta" in z.files:
         assert tuple(z["cell"]) == cell
         return z["theta"], None, z["x"]
-    return law.cell(z["Q"], *cell, str(z["basis"])), float(z["centre"]), None
+    return law.cell(widened(z["Q"], str(z["basis"])), *cell, str(z["basis"])), float(z["centre"]), None
 
 
 def main(mode, start, out, rounds, *cells):
@@ -190,14 +198,13 @@ def main(mode, start, out, rounds, *cells):
         if ":" in start:
             f, c = start.split(":")
             z = np.load(f)
-            Q = law.lift(law.flat({k: z[k] for k in law.ORDER}), *parse(c), BASIS)
+            Q = law.lift(law.flat({k: z[k] for k in law.ORDER if k in z.files}), *parse(c), BASIS)
         else:
             z = np.load(start)
-            Q = z["Q"]
-            if str(z["basis"]) != BASIS:  # full -> wide: the new functions start at zero
-                assert (str(z["basis"]), BASIS) == ("full", "wide")
+            Q = widened(z["Q"], str(z["basis"]))
+            if str(z["basis"]) != BASIS:  # the new functions start at zero
                 old, Q = Q.reshape(-1, 4), np.zeros((len(Q) // 4, 6))
-                Q[:, [0, 1, 2, 4]] = old
+                Q[:, {("full", "wide"): [0, 1, 2, 4], ("rpa", "rpa6"): [0, 1, 2, 3]}[str(z["basis"]), BASIS]] = old
                 Q = Q.ravel()
         q = np.r_[Q, np.zeros(len(cells))]
 

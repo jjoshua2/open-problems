@@ -94,7 +94,7 @@ def momenta(N):
 
 def law(N, rs, basis="full"):
     s, v = np.log(rs / 7), N0 / N - 0.4
-    return np.array(dict(full=[1, s, s * s, v], wide=[1, s, s * s, s**3, v, v * s], rpa=[1, s, s * s, v], one=[1.0], rpa1=[1.0])[basis])
+    return np.array(dict(full=[1, s, s * s, v], wide=[1, s, s * s, s**3, v, v * s], rpa=[1, s, s * s, v], rpa6=[1, s, s * s, v, v * s, v * s * s], one=[1.0], rpa1=[1.0])[basis])
 
 
 def matrix(N, rs, basis="full"):

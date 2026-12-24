@@ -61,7 +61,7 @@ def serve(pipe, N, rs, chains, seed):
             z = rng.normal(size=(len(j), N, 3))
             O = g.derivs(P, Y)
             R = (g.derivs(P, Y[j] + 1e-4 * z) - g.derivs(P, Y[j] - 1e-4 * z)) / 2e-4
-            for k in law.FIXED:
+            for k in law.FIXED + tuple(os.environ.get("HOLD", "").split()):
                 O[:, law.START[k] : law.START[k] + law.SIZE[k]] = R[:, law.START[k] : law.START[k] + law.SIZE[k]] = 0
             md = np.median(f_)
             cut = 8 * np.median(np.abs(f_ - md))
