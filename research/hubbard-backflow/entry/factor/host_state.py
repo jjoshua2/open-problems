@@ -52,7 +52,8 @@ def build(params_path):
     for k, v in a.items(): setattr(p, k, v.ctypes.data)
     m, q, t = (float(d[k]) for k in ("m", "q", "t")); ptr = lambda z: z.ctypes.data_as(VP); none = [None] * 9
     def logpsi(x):
-        x = np.ascontiguousarray(x, np.int8).reshape(-1, 2 * L); n = len(x); c = np.ascontiguousarray(x[:, L:] + 2 * x[:, :L], np.int8)      # NetKet's order: down first
+        x = np.ascontiguousarray(x, np.int8).reshape(-1, 2 * L); _, i, back = np.unique(np.packbits(x > 0, axis=1), axis=0, return_index=True, return_inverse=True)     # NetKet pads with repeated configurations
+        x = x[i]; n = len(x); c = np.ascontiguousarray(x[:, L:] + 2 * x[:, :L], np.int8)      # NetKet's order: down first
         e, l, r = np.zeros(n), np.zeros(n), np.zeros(n); sg = np.zeros(n, np.int32); lib.crr(ptr(r)); lib.ceval(ctypes.byref(p), C(n), ptr(c), ptr(e), ptr(l), ptr(sg), C(0), *none, None); lib.crr(None)
-        u = e - m; b = 1 / (1 + (r / q) ** 2); k = 1 - t * (1 - b) * u; return l - t * b * u + np.log(np.abs(k)) + 1j * np.pi * ((sg < 0) ^ (k < 0))
+        u = e - m; b = 1 / (1 + (r / q) ** 2); k = 1 - t * (1 - b) * u; return (l - t * b * u + np.log(np.abs(k)) + 1j * np.pi * ((sg < 0) ^ (k < 0)))[back.ravel()]
     logpsi.keep = (a, p); return logpsi
