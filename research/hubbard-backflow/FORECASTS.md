@@ -107,3 +107,7 @@ Written on 2026-12-24 before any direct sampling of the multiplied state. Host: 
 **Outcome of F8: passed.** 6,144 direct samples give -0.76525(27), 0.0007 below the forecast of -0.7646(6) and 0.0035 below the listed value. One sample next to a node of the wave function has a local energy of -1.49 per site; it is a true value (the parent's energy there is reproduced from its moves) and stays in the average. Without it the mean would be -0.7651.
 
 **Outcome of F9: passed.** 2,304 direct samples give -0.66886(22), against the forecast of -0.6691(8), 0.0020 below the listed value. 6,144 samples were planned; I stopped earlier to free the CPU for the official score, which draws its own samples.
+
+## F10. The two-body response on the 12x12 states
+
+Written on 2026-12-24 before any sampling of the corrected states. A linear fit of 198 coefficients (N-04, code of the wide-cells thread) on 8,192 samples of each stripe state, regulator 0.3, gains 0.0025(1) at U = 10 and 0.0026(4) at U = 15 on held-out chains; the states themselves have -0.76243(16) and -0.66630(21) on those samples. **Forecast for direct sampling: -0.7649(3) at U = 10 and -0.6689(5) at U = 15.** Both held-out gains are below the 0.003 that the claim set as the limit for success, so the response alone is not expected to beat the states with the local-energy factor.
