@@ -13,7 +13,7 @@ import jstate as js
 import newton as nw
 import smooth
 
-SIZE = dict(u=0.3, h=0.1, p=0.05, ps=0.02, fg=0.3, fv=0.3, ft=0.3, fs=0.01, f0=0.5, orb=0.05, flow=0.01)
+SIZE = dict(u=0.3, ur=0.05, h=0.1, p=0.05, ps=0.02, fg=0.3, fv=0.3, ft=0.3, fs=0.01, f0=0.5, orb=0.05, flow=0.01)
 
 
 def largest(a, b):
@@ -60,8 +60,15 @@ if __name__ == "__main__":
         "factor: local energy of phi    %.1e" % largest(q["E"], full["E"]),
         "gradient %.1e" % largest(q["grad"], full["grad"]),
     )
-    c, g = fn.cheap_pass(s, cheap.pack(C, P, F), x)
+    par = cheap.pack(C, P, F)
+    c, g = fn.cheap_pass(s, par, x)
     print(
         "engine: local energy of phi    %.1e" % largest(c[:, 0], q["E"]),
         "gradient %.1e" % largest(g, np.reshape(q["grad"], (-1, 2 * N))),
     )
+    D, T0 = nw.dressing(c[None, :, 0], np.full((1, 1), N / 5), c[None, :, 3])
+    D[4] = D[1] / 4
+    v = jnp.asarray(nw.settings(D, T0))
+    u = jax.lax.map(lambda y: nw.A(P, F, v, y), X)
+    o = fn.mover_energy(s, par, D[2], [nw.form(D, T0)], x, 0)
+    print("engine: log of the factor      %.1e" % largest(o[:, 3] - o[:, 0], -D[0] * u))

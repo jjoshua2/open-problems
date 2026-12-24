@@ -7,6 +7,7 @@ refit, energy from stored and from random starts.  Finished steps are skipped, s
 import os
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -28,7 +29,13 @@ def run(name, out, env, *command, partial=None):
 
 
 def publish(message, *files):
-    git = lambda *a: subprocess.run(["git", *a], cwd=HERE, check=True, stdout=subprocess.DEVNULL)
+    def git(*a):
+        for wait in (3, 10, 30, 0):  # someone else may hold the lock of the repository, or the network may be away
+            if not subprocess.run(["git", *a], cwd=HERE, stdout=subprocess.DEVNULL).returncode:
+                return
+            time.sleep(wait)
+        sys.exit("git " + a[0] + " failed")
+
     git("add", *files)
     git("commit", "-q", "-m", message + "\n\n" + os.environ.get("TRAILER", ""), "--", *files)
     git("push", "-q")
@@ -43,6 +50,9 @@ if __name__ == "__main__":
     report, final = f"data/forecast_{CELL}_{RS}.json", f"data/own_energy{CELL}_{RS}.npz"
     energy = [f"data/energy_{CELL}_{RS}_{k}.json" for k in ("stored", "random")]
     title = f"{N} {'polarized ' if CELL.endswith('p') else ''}electrons at rs {RS}"
+    few = (
+        N > 50
+    )  # fewer samples per round of the joint refit: they cost N^4, and the energy per electron spreads less in a larger cell
 
     run("start", start, env, "transfer.py", SOURCE, N1, RS1, start)
     partial = f"{FOLDER}/running.npz"
@@ -53,7 +63,7 @@ if __name__ == "__main__":
     if not os.path.exists(f"{FOLDER}/test.log"):
         run("test", f"{FOLDER}/test.done", env, "forecast.py", "test", dressed, 902, 48, report)
         publish(f"Test of the forecast for {title}", report)
-    run("joint", joint, env, "newton.py", dressed, partial, 10, 12, "joint", partial=partial)
+    run("joint", joint, env, "newton.py", dressed, partial, 10, 8 if few else 12, "joint", partial=partial)
     run("stored", f"{HERE}/{energy[0]}", env, "measure.py", joint, 903, 256, 64, "--out", energy[0])
     run("random", f"{HERE}/{energy[1]}", env, "measure.py", joint, 904, 256, 64, "--random", "--out", energy[1])
     subprocess.run(["cp", joint, f"{HERE}/{final}"], check=True)

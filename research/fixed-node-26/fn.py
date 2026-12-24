@@ -9,7 +9,7 @@ H = 2 * N
 SO = f"{HERE}/engine{N}.so" if U == N // 2 else f"{HERE}/engine{N}_{U}.so"
 if not os.path.exists(SO) or os.path.getmtime(SO) < max(
     os.path.getmtime(f"{HERE}/{a}")
-    for a in ("engine.cpp", "exchange.h", "clock.h", "cheap.h", "fast.h", "fields.h", "mover.h")
+    for a in ("engine.cpp", "exchange.h", "clock.h", "cheap.h", "fast.h", "fields.h", "mover.h", "descend.h")
 ):
     subprocess.run(["bash", HERE + "/build.sh", str(N), str(U)], check=True)
 lib = ct.CDLL(SO)
@@ -44,12 +44,16 @@ lib.denergy.argtypes = [D, P, P, P, P, P, P, I, I, P, I, P, I, D, P]
 lib.denergy.restype = None
 lib.clocks.argtypes = [D, P, P, P, I, I, P, I, P, I, D, P, P, P]
 lib.clocks.restype = None
-lib.mover_sample.argtypes = [D, P, P, P, I, I, P, P, I, P, I, ct.c_long, I, I, I, I, I, D, P, P, P]
+lib.mover_sample.argtypes = [D, P, P, P, I, I, P, P, I, P, I, ct.c_long, I, I, I, I, I, D, D, P, P, P]
 lib.mover_sample.restype = None
 lib.mover_action.argtypes = [D, P, P, P, I, I, P, P, I, I, P, I, D, P]
 lib.mover_action.restype = None
 lib.mover_energy.argtypes = [D, P, P, P, I, I, P, P, I, I, P, I, D, P]
 lib.mover_energy.restype = None
+lib.mover_paths.argtypes = [D, P, P, P, I, I, P, P, I, I, P, D, P]
+lib.mover_paths.restype = None
+lib.mover_walk.argtypes = [D, P, P, P, I, I, P, P, I, ct.c_long, I, D, P, P, P]
+lib.mover_walk.restype = None
 L = np.sqrt(N * np.pi)
 PARENT = os.environ.get("PARENT26", "/home/user/hpf/research/heg-periodic-fields")
 
@@ -268,11 +272,11 @@ def cheap_eval(s, par, tw, x, complete=False):
 
 
 def cheap_pass(s, par, x, complete=True):
-    """energy the factor is built from, |grad log phi|^2, |grad log D|^2; grad log phi"""
+    """energy the factor is built from, |grad log phi|^2, |grad log D|^2, (sum_i |grad_i log D|^4)^(1/2); grad log phi"""
     x = f8(x)
     sh = x.shape[:-1]
     x = x.reshape(-1, H)
-    o = np.empty((len(x), 3))
+    o = np.empty((len(x), 4))
     g = np.empty((len(x), H))
     par = f8(par)
     lib.cheap_pass(
@@ -289,7 +293,7 @@ def cheap_pass(s, par, x, complete=True):
         o.ctypes.data,
         g.ctypes.data,
     )
-    return o.reshape(*sh, 3), g.reshape(*sh, H)
+    return o.reshape(*sh, 4), g.reshape(*sh, H)
 
 
 def cheap_svmc(s, par, tw, x, seed, burn, count, thin, step=0.13, sub=8, complete=False):
@@ -372,13 +376,18 @@ def clocks(s, tw, x, h=1e-4, nd=0):
     return e, a, da
 
 
-def mover_sample(s, par, m, forms, f, x, seed, burn, count, thin, sub=24, direct=2, step=0.13):
-    """samples of the mixture sum_k psi'_k^2 exp(-2 f_k); m: centre of the energy, forms: rows [T, Tn, w, c, cn, s, T0, c2] (mover.h).  Acceptance columns: cheap moves, factor tests, direct moves"""
+def rows(m, forms):
+    """m and one row [T, w, T0, c] per form, as mover.h reads them"""
+    return f8(np.concatenate([[m], np.ravel(forms)]))
+
+
+def mover_sample(s, par, m, forms, f, x, seed, burn, count, thin, sub=24, direct=2, step=0.13, guide=0.0):
+    """samples of the mixture sum_k psi'_k^2 exp(-2 f_k), times 1 + guide |grad log|D||^2 to visit the zeros more often; m: centre of the energy, forms: rows [T, w, T0, c].  Acceptance columns: cheap moves, factor tests, direct moves"""
     x = f8(x).reshape(-1, H).copy()
     ch = len(x)
     xs = np.empty((ch, count, H))
     a = np.empty((ch, 3))
-    par, q, f = f8(par), f8(np.concatenate([[m], np.ravel(forms)])), f8(f)
+    par, q, f = f8(par), rows(m, forms), f8(f)
     lib.mover_sample(
         s.rs,
         s.b.ctypes.data,
@@ -398,11 +407,38 @@ def mover_sample(s, par, m, forms, f, x, seed, burn, count, thin, sub=24, direct
         sub,
         direct,
         step,
+        guide,
         x.ctypes.data,
         xs.ctypes.data,
         a.ctypes.data,
     )
     return xs, a
+
+
+def mover_walk(s, par, m, form, x, seed, moves, step):
+    """x after `moves` Metropolis steps for psi'^2 that displace all electrons, log|psi'| there, share of accepted moves per chain"""
+    x = f8(x).reshape(-1, H).copy()
+    ch = len(x)
+    log, a = np.empty(ch), np.empty(ch)
+    par, q = f8(par), rows(m, [form])
+    lib.mover_walk(
+        s.rs,
+        s.b.ctypes.data,
+        s.f.ctypes.data,
+        s.c.ctypes.data,
+        64,
+        s.kind,
+        par.ctypes.data,
+        q.ctypes.data,
+        ch,
+        seed,
+        moves,
+        step,
+        x.ctypes.data,
+        log.ctypes.data,
+        a.ctypes.data,
+    )
+    return x, log, a / moves
 
 
 def mover_energy(s, par, m, forms, x, h=3e-4, nd=0):
@@ -412,7 +448,7 @@ def mover_energy(s, par, m, forms, x, h=3e-4, nd=0):
     x = x.reshape(-1, H)
     n = len(forms)
     o = np.empty((len(x), 3 + 3 * n))
-    par, q = f8(par), f8(np.concatenate([[m], np.ravel(forms)]))
+    par, q = f8(par), rows(m, forms)
     lib.mover_energy(
         s.rs,
         s.b.ctypes.data,
@@ -432,6 +468,32 @@ def mover_energy(s, par, m, forms, x, h=3e-4, nd=0):
     return o.reshape(*sh, 3 + 3 * n)
 
 
+def mover_paths(s, par, m, forms, x, h):
+    """-K lap psi / psi from finite differences of psi with step h: psi_theta, then psi' per form"""
+    x = f8(x)
+    sh = x.shape[:-1]
+    x = x.reshape(-1, H)
+    n = len(forms)
+    o = np.empty((len(x), n + 1))
+    par, q = f8(par), rows(m, forms)
+    lib.mover_paths(
+        s.rs,
+        s.b.ctypes.data,
+        s.f.ctypes.data,
+        s.c.ctypes.data,
+        64,
+        s.kind,
+        par.ctypes.data,
+        q.ctypes.data,
+        n,
+        len(x),
+        x.ctypes.data,
+        h,
+        o.ctypes.data,
+    )
+    return o.reshape(*sh, n + 1)
+
+
 def mover_action(s, par, m, forms, x, nd=13, h=1e-6):
     """like mover_energy for forms that keep the zeros, with E_L of psi_theta + K |grad chi|^2 as energy: same mean, a tenth of the cost"""
     x = f8(x)
@@ -439,7 +501,7 @@ def mover_action(s, par, m, forms, x, nd=13, h=1e-6):
     x = x.reshape(-1, H)
     n = len(forms)
     o = np.empty((len(x), 3 + 3 * n))
-    par, q = f8(par), f8(np.concatenate([[m], np.ravel(forms)]))
+    par, q = f8(par), rows(m, forms)
     lib.mover_action(
         s.rs,
         s.b.ctypes.data,
@@ -457,6 +519,20 @@ def mover_action(s, par, m, forms, x, nd=13, h=1e-6):
         o.ctypes.data,
     )
     return o.reshape(*sh, 3 + 3 * n)
+
+
+def descend(s, par, x, seed, tau, eb, copies, steps, every):
+    """mean weight of the descendants of every position, up to a constant the missing amplitude Psi0 / phi, for two halves of the copies, and the mean of E_L - eb on
+    the way (descend.h): (positions, 4, times)"""
+    x = f8(x).reshape(-1, H)
+    par = f8(par)
+    o = np.empty((len(x), 4, steps // every))
+    lib.descend.argtypes = [D, P, P, P, I, I, P, I, P, ct.c_long, D, D, I, I, I, P]
+    lib.descend.restype = None
+    lib.descend(
+        s.rs, s.b.ctypes.data, s.f.ctypes.data, s.c.ctypes.data, 64, s.kind, par.ctypes.data, len(x), x.ctypes.data, seed, tau, eb, copies, steps, every, o.ctypes.data
+    )  # fmt: skip
+    return o
 
 
 def dmc(s, x, seed, tau, eb, burn, count):
@@ -494,6 +570,13 @@ def load(name="modes/all-26_30.npz", rs=30, kind=1):
 
 def start(m, seed):
     return (np.random.default_rng(seed).random((m, H)) - 0.5) * L
+
+
+def weighted(e, w):
+    """weighted mean and its standard error over chains (axis 0)"""
+    a, b = (w * e).sum(1), w.sum(1)
+    m = a.sum() / b.sum()
+    return m, np.sqrt(((a - m * b) ** 2).sum() * len(a) / (len(a) - 1)) / b.sum()
 
 
 def mean_se(e):

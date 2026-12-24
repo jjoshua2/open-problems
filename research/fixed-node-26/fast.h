@@ -110,6 +110,15 @@ struct Fast {
           my += h * Y[j];
         }
       }
+      if (G.rippled) {
+        const double b = -1 / sq(.75);
+        alignas(64) double v[N] = {};
+        for (int n = 12; n >= 0; n--)
+#pragma omp simd
+          for (int j = 0; j < N; j++) v[j] = v[j] * (-2 * b * t[j]) + lk[j] * G.pr[0][n] + (1 - lk[j]) * G.pr[1][n];
+#pragma omp simd reduction(+ : A)
+        for (int j = 0; j < N; j++) A += o[j] * v[j] * std::exp(b * t[j]);
+      }
       J += .5 * A;
       yx[i] = xi + mx;
       yy[i] = yi + my;

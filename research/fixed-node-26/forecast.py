@@ -3,7 +3,7 @@
     python forecast.py forecast plain.npz dressed.npz seed draws report.json        env NE, RS, CHAINS
     python forecast.py test dressed.npz seed draws report.json
 
-Every setting comes from the samples by formula (newton.dressing): T = d N / (16 t), t = kinetic energy per electron.  The forecast is a reweighted
+Every setting comes from the samples by formula (newton.dressing): T = d N / (20 t), t = kinetic energy per electron.  The forecast is a reweighted
 average over the plain state's samples.  T is also scanned, only to see how close the formula is to the best.  The test samples the dressed state
 itself; its gain is paired, the plain state's energy being reweighted back from the same samples.
 """
@@ -27,10 +27,12 @@ def jackknife(f, chains):
     return float(f(keep)), float(np.sqrt((chains - 1) / chains * ((parts - parts.mean()) ** 2).sum()))
 
 
-def difference(chi, own, other):
-    """energy `other` averaged with the weights exp(2 chi) minus the plain mean of `own`, its error, and the effective share of the samples"""
-    w = np.exp(2 * (chi - chi.mean()))
-    gain, se = jackknife(lambda i: (w[i] * other[i]).sum() / w[i].sum() - own[i].mean(), len(chi))
+def difference(chi, own, other, base=1.0):
+    """energy `other` averaged with the weights base exp(2 chi) minus `own` averaged with base, its error, and the effective share of the samples"""
+    v = np.broadcast_to(base, own.shape)
+    w = v * np.exp(2 * (chi - chi.mean()))
+    mean = lambda w, e: (w * e).sum() / w.sum()
+    gain, se = jackknife(lambda i: mean(w[i], other[i]) - mean(v[i], own[i]), len(chi))
     return round(gain, 2), round(se, 2), round(float(w.sum() ** 2 / (w**2).sum() / w.size), 3)
 
 
@@ -49,14 +51,14 @@ def start(f, seed):
 def forecast(plain, dressed, seed, draws, report):
     Pt, _, _, _, x = start(plain, seed)
     xs, o, _ = nw.sample(Pt, None, None, 0, x, seed, 60, draws, thin=4)
-    D, T0 = nw.dressing(o[..., 4], o[..., 3])
+    D, T0 = nw.dressing(*nw.plain_statistics(Pt, xs))
     Pr = {k: Pt[k].copy() for k in nw.OWN}
     l0, e0, forms = actions(Pt, Pr, D, [nw.form(D, f * T0, f * D[0]) for f in FACTORS], xs)
     energy, flux = fn.mean_se(e0), fn.mean_se(nw.K * (-o[..., 2] - 2 * o[..., 3]))
     kinetic = nw.K * o[..., 3].mean()
     print("N %d rs %g: plain state %.1f +- %.1f," % (nw.N, nw.RS, *energy), end=" ")
     print("R-hat %.3f, kinetic %.0f, flux %.0f +- %.0f" % (fn.rhat(e0), kinetic, *flux))
-    print("T %.3fe-3, w %.0f, m %.0f, c %.0f, c2 %.0f" % (1e3 * D[0], -D[1], D[2], D[3], D[4]))
+    print("T %.3fe-3, T0 %.3fe-3, w %.0f, m %.0f, c %.0f" % (1e3 * D[0], 1e3 * T0, *D[1:4]))
     scan = []
     for f, (l, e) in zip(FACTORS, forms):
         gain, se, share = difference(l - l0, e0, e)
@@ -66,16 +68,17 @@ def forecast(plain, dressed, seed, draws, report):
     out = dict(
         electrons=nw.N, rs=nw.RS, samples=int(e0.size), plain=[round(v, 2) for v in energy], kinetic=round(kinetic, 1)
     )
-    out["settings"] = dict(T=D[0], T0=T0, w=-D[1], m=D[2], c=D[3], c2=D[4])
+    out["settings"] = dict(T=D[0], T0=T0, w=D[1], m=D[2], c=D[3])
     json.dump(out | dict(forecast=scan[FACTORS.index(1.0)], scan=scan), open(report, "w"), indent=1)
 
 
 def test(dressed, seed, draws, report):
     Pt, Pr, D, T0, x = start(dressed, seed)
-    xs, _, _ = nw.sample(Pt, Pr, D, T0, x, seed, 60, draws)
+    xs, _, _ = nw.sample(Pt, Pr, D, T0, x, seed, 60, draws, guided=True)
+    v = nw.weights(Pt, Pr, D, T0, xs)
     l0, e0, [(l, e)] = actions(Pt, Pr, D, [nw.form(D, T0)], xs)
-    gain, se, share = difference(l0 - l, e, e0)
-    energy = fn.mean_se(e)
+    gain, se, share = difference(l0 - l, e, e0, v)
+    energy = fn.weighted(e, v)
     out = json.load(open(report))
     out["sampled"] = dict(
         gain=-gain,

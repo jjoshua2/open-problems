@@ -1,9 +1,10 @@
 // The factor's energy for phi = e^U D, U = pair functions and shells (see cheap.py), in one pass over the pairs:
 // complete = false: B = V - K (lap U + |grad U|^2 + 2 grad U . grad log|D|).  complete = true: the local energy E = B -
-// K (lap log|D| + |grad log|D||^2). par: [L, k, rs, nsh, norb, nv, v0, u[7][2], h[7][2], p[4], ps[4], flow[2], b[7]]
-// then nsh x (a, b, shell), norb x (qx, qy, weight), nv x (a, b, c), and [0] or [1, three-electron field of phi: 4 x (g
-// like, g unlike, v like, v unlike, v mixed, t like, t unlike, t mixed), 8 shells, constant]. cos and sin of (a k x + b
-// k y) for all electrons and small integers a >= 0, b, from products of the first harmonics
+// K (lap log|D| + |grad log|D||^2). par: [L, k, rs, nsh, norb, nv, v0, u[7][2], h[7][2], p[8], ps[8], flow[2], b[7],
+// ripples[13][2] (powers of q = -2 br tau times e^{-q / 2}), br] then nsh x (a, b, shell), norb x (qx, qy, weight), nv
+// x (a, b, c), and [0] or [1, three-electron field of phi: 4 x (g like, g unlike, v like, v unlike, v mixed, t like, t
+// unlike, t mixed), 8 shells, constant]. cos and sin of (a k x + b k y) for all electrons and small integers a >= 0, b,
+// from products of the first harmonics
 struct Harmonics {
   alignas(64) double C[8][N], S[8][N], D[8][N], F[8][N];
   void fill(const double *sx, const double *cx, const double *sy, const double *cy) {
@@ -31,11 +32,15 @@ struct Harmonics {
   }
 };
 struct Cheap {
-  double L, k, rs, v0, u[2][7], h[2][7], p[4], ps[4], fl[2], b[7], K;
+  double L, k, rs, v0, u[2][7], h[2][7], p[8], ps[8], fl[2], b[7], rp[2][13], br, K;
+  bool rippled = false;
   int nsh, norb, nv;
   const double *sh, *orb, *pot, *fld;
   mutable vector<double> M, Bi;
-  mutable double gd2 = 0;  // gd2: |grad log|D||^2 of the last call, large near the zeros only
+  // left by the last call: the gradient gd of log|D|, its square gd2, near = sqrt(sum_i |gd_i|^4), which the few
+  // electrons next to a zero dominate, and after a complete call the part of the local energy that diverges at the
+  // zeros
+  mutable double gd[H], gd2 = 0, near = 0, nodal = 0;
   Cheap(const double *a) {
     L = a[0];
     k = a[1];
@@ -52,12 +57,16 @@ struct Cheap {
         h[s][w] = a[14 + 2 * w + s];
       }
     a += 28;
-    std::copy(a, a + 4, p);
-    std::copy(a + 4, a + 8, ps);
-    fl[0] = a[8];
-    fl[1] = a[9];
-    std::copy(a + 10, a + 17, b);
-    a += 17;
+    std::copy(a, a + 8, p);
+    std::copy(a + 8, a + 16, ps);
+    fl[0] = a[16];
+    fl[1] = a[17];
+    std::copy(a + 18, a + 25, b);
+    a += 25;
+    for (int n = 0; n < 13; n++)
+      for (int s = 0; s < 2; s++) rippled |= (rp[s][n] = a[2 * n + s]) != 0;
+    br = a[26];
+    a += 27;
     sh = a;
     orb = sh + 3 * nsh;
     pot = orb + 3 * norb;
@@ -314,6 +323,23 @@ struct Cheap {
         }
         if (keep) std::copy(e, e + N, keep);
       }
+      if (rippled) {
+        alignas(64) double v0[N] = {}, v1[N] = {}, v2[N] = {};
+        for (int n = 12; n >= 0; n--)
+#pragma omp simd
+          for (int j = 0; j < N; j++) {
+            const double q = -2 * br * ta[j];
+            v2[j] = v2[j] * q + v1[j];
+            v1[j] = v1[j] * q + v0[j];
+            v0[j] = v0[j] * q + lk[j] * rp[0][n] + (1 - lk[j]) * rp[1][n];
+          }
+#pragma omp simd
+        for (int j = 0; j < N; j++) {
+          const double e = on[j] * br * std::exp(br * ta[j]);
+          f1[j] += e * (v0[j] - 2 * v1[j]);
+          f2[j] += e * br * (v0[j] - 4 * v1[j] + 8 * v2[j]);
+        }
+      }
 #pragma omp simd reduction(+ : fx, fy, l, mx, my, lx, lyy)
       for (int j = 0; j < N; j++) {
         const double fw = on[j] * (lk[j] * fl[0] - (1 - lk[j]) * fl[0] + fl[1]),
@@ -350,7 +376,6 @@ struct Cheap {
     }
     for (int q = 0; q < nsh; q++) {
       const int m = int(sh[3 * q + 2]);
-      if (m >= 4) continue;
       const double qx = k * sh[3 * q], qy = k * sh[3 * q + 1];
       alignas(64) double c[N], s[N];
       double a = 0, d = 0, as = 0, ds = 0;
@@ -445,7 +470,7 @@ struct Cheap {
         }
       }
     }
-    double f2 = 0, fg = 0, gg = 0;
+    double f2 = 0, fg = 0, gg = 0, g4 = 0;
     g2 = 0;
     for (int i = 0; i < N; i++) {
       double gx = Gy[2 * i], gy = Gy[2 * i + 1];
@@ -460,11 +485,15 @@ struct Cheap {
       f2 += fx * fx + fy * fy;
       fg += fx * gx + fy * gy;
       gg += gx * gx + gy * gy;
+      g4 += sq(gx * gx + gy * gy);
+      gd[2 * i] = gx;
+      gd[2 * i + 1] = gy;
       g[2 * i] = fx + gx;
       g[2 * i + 1] = fy + gy;
       g2 += sq(g[2 * i]) + sq(g[2 * i + 1]);
     }
     gd2 = gg;
+    near = std::sqrt(g4);
     const double B = 1e6 / N / rs * (V + v0) - K * (lap + f2 + 2 * fg);
     if (!complete) return B;
     double ld2 = gg;
@@ -571,6 +600,7 @@ struct Cheap {
       }
       for (int m = 0; m < H; m++) ld2 += p[m] * j[m];
     }
+    nodal = -K * (ld2 + 2 * fg);
     return B - K * ld2;
   }
 };
@@ -606,9 +636,10 @@ void cheap_pass(double rs, const double *b, const double *f, const double *c, in
     Cheap C(par);
 #pragma omp for schedule(static)
     for (int s = 0; s < m; s++) {
-      double *o = out + 3 * (long)s;
+      double *o = out + 4 * (long)s;
       o[0] = C(G, x + (long)s * H, g + (long)s * H, o[1], complete);
       o[2] = C.gd2;
+      o[3] = C.near;
     }
   }
 }

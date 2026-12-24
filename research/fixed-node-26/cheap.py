@@ -5,7 +5,7 @@ U_phi holds pair functions and |rho_q|^2 shells only; D is the determinant of th
 
 import numpy as np, jax, jax.numpy as jnp, jstate as js
 
-PHI = dict(u=(7, 2), p=(4,), ps=(4,))
+PHI = dict(u=(7, 2), p=(8,), ps=(8,))
 
 
 def forces(C, P, F, x, value=True, complete=False):
@@ -32,6 +32,9 @@ def forces(C, P, F, x, value=True, complete=False):
     c2 = C.cusp * ex * (-6 * r + 4 * r**3)
     # phi: force and Laplacian of its pair and shell part
     f1, f2 = mix(F["u"], 1), mix(F["u"], 2)
+    if "ur" in F:
+        _, w1, w2 = js.ripples(C, F["ur"], tau)
+        f1, f2 = f1 + w1, f2 + w2
     fr = ((f1 + c1)[..., None] * s).sum(1)
     lap = ((f1 + c1) * lt + (f2 + (c2 - c1) / r**2) * ss).sum()
     ph = k * x @ C.sh.T
@@ -39,8 +42,7 @@ def forces(C, P, F, x, value=True, complete=False):
     q2 = k * k * (C.sh**2).sum(1)
     rho = [(g, g @ co, g @ si) for g in (jnp.ones(N), C.sig)]
     sh = [a * a + bb * bb - N for _, a, bb in rho]
-    w4 = lambda p: jnp.concatenate([p, jnp.zeros(4)])[C.shi]
-    for (g, a, bb), S, c in zip(rho, sh, (w4(F["p"]), w4(F["ps"]))):
+    for (g, a, bb), S, c in zip(rho, sh, (F["p"][C.shi], F["ps"][C.shi])):
         fr += 2 * k * (g[:, None] * (bb * co - a * si) * c) @ C.sh
         lap += (2 * q2 * (-S)) @ c
     if "fg" in F:
@@ -69,6 +71,7 @@ def forces(C, P, F, x, value=True, complete=False):
         gd=g,
         grad=fr + g,
         g2=((fr + g) ** 2).sum(),
+        near=jnp.sqrt(((g * g).sum(-1) ** 2).sum()),  # |grad log|D||^2, dominated by the electrons next to a zero
         B=1e6 / N / C.rs * V - C.K * (lap + (fr * fr).sum() + 2 * (fr * g).sum()),
     )
     if (
@@ -90,12 +93,14 @@ def forces(C, P, F, x, value=True, complete=False):
         J = (-Q.transpose(0, 2, 1, 3) + (Q.sum(1) + jnp.eye(2))[:, :, None] * C.eye[:, None, :, None]).reshape(
             2 * N, 2 * N
         )
-        out["E"] = out["B"] - C.K * ((Gy * ly).sum() + ((Hy @ J) * J).sum() + (g * g).sum())
+        lnd = (Gy * ly).sum() + ((Hy @ J) * J).sum() + (g * g).sum()
+        out["E"] = out["B"] - C.K * lnd
+        out["nodal"] = -C.K * (lnd + 2 * (fr * g).sum())  # the part of E that diverges at the zeros
     if value:
-        u = mix(P["u"], 0) + C.cusp * ex * r
+        u = mix(P["u"], 0) + C.cusp * ex * r + (js.ripples(C, P["ur"], tau)[0] if "ur" in P else 0)
         out.update(
             sign=sg,
-            val=ld + 0.5 * u.sum() + sh[0] @ w4(P["p"]) + sh[1] @ w4(P["ps"]) + field(C, P, E, s, ss, sh[0], off),
+            val=ld + 0.5 * u.sum() + sh[0] @ P["p"][C.shi] + sh[1] @ P["ps"][C.shi] + field(C, P, E, s, ss, sh[0], off),
         )
     return out
 
@@ -192,6 +197,8 @@ def pack(C, P, F):
             F["ps"],
             P["flow"],
             -1 / js.PW**2,
+            (js.LAGUERRE @ F["ur"]).ravel() if "ur" in F else np.zeros(2 * js.RN + 2),
+            [-1 / js.RW**2],
             np.c_[C.sh, C.shi].ravel(),
             np.c_[C.orb, wt].ravel(),
             np.c_[C.vw, C.vc].ravel(),
