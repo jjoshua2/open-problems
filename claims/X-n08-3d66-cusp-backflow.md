@@ -12,3 +12,5 @@ branch: hubbard-x-n08-3d66-cusp-backflow-20261224
 **What would count as success, and as failure:** Success: exact zero like-spin backflow slope by construction (finite-difference check) and a paired energy difference that is not worse than baseline beyond error. Failure: the constraint worsens the paired energy by more than 2 SE, or creates crowding / kinetic mismatch. Inside error bars = inconclusive.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** Follow-up of N-08 (done, inconclusive at sc_66); Q-14 saw no cost at 114e rs 5, 10.
+
+**Status note (2026-12-24, Hubbard):** kept open. Slope constraint verified exactly at rs 1 and rs 5 (projected like-spin slope 0.250000). rs 1 projection minus baseline -87 +/- 678 uHa/e (inconclusive). rs 5 energies not evaluated and constrained refit not run (unresolved): VMC runs stopped by box OOM kills. Log: log/2026-12-24-X-n08-3d66-cusp-backflow-Hubbard.md. Code: branch hubbard-x-n08-3d66-cusp-backflow-20261224, commit 3317ffda5013599ffadf28d189fbbc2ec5efb8d0.
