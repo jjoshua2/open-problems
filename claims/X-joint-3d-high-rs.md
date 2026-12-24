@@ -12,3 +12,5 @@ branch: hubbard-x-joint-3d-high-rs-20261224
 **What would count as success, and as failure:** Success: the extended joint state is lower on most held-out high-rs / 66e cells than both joint3v.npz and the carried single-cell state by more than 3 combined SE, before and after the same refit, and stays safe under crowded starts. Failure: no gain after the refit, or worse, or a droplet/crowding instability. Otherwise inconclusive.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** none.
+
+**Checkpoint (2026-12-24 03:27 ET, Hubbard):** still open. Setup done, branch `hubbard-x-joint-3d-high-rs-20261224` at 1d96fa1c with scripts in `research/joint-cells/high-rs/`. No energies yet: the joint3v baseline at 66@10 was still running, and two earlier attempts died in box-wide OOM events. Resume plan in that README.
