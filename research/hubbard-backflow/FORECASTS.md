@@ -119,3 +119,7 @@ Written on 2026-12-24 before any sampling of the corrected states. A linear fit 
 Written on 2026-12-24 before sampling the refitted states. A second linear fit on those samples (326 coefficients, the two hop directions separate, regulator 0.3) gains 0.0005(1) at U = 10 and 0.0001(1) at U = 15 on held-out chains. **Forecast: -0.7651(2) at U = 10 and -0.6689(3) at U = 15.**
 
 **Outcome of F11 at U = 10: passed.** The official verifier gives -0.765174(79) from 32,768 samples, 0.00054 (5 combined standard errors) below the state with the local-energy factor, -0.764632(72). U = 15 was not run: the expected difference from the factor state, 0.0003 at most, is not above 3 standard errors at an affordable length.
+
+## F12. The two-body response on the 288-site cell, U = 6
+
+Written on 2026-12-24 before any sampling of the corrected state. The cell is the tilted square of `research/hubbard-tilted/`, 120+120 electrons. The start is the 12x12 stripe state of the wide-cells thread, carried over and not trained on this cell: -0.92594(13) on 5,120 samples. The response coefficients fitted on 12x12, times one number (0.84), gain 0.0026(2) on held-out chains, as much as a free fit of 198 coefficients (0.0025(1)). **Forecast for direct sampling: -0.9286(2) per site.** Listed value: -0.91859.
