@@ -28,3 +28,35 @@
 [BLOCK 22/400] iters=880 acc=0.997 step=1.800 logpsi=65.63 rg=0.3998 mind=0.1156 dt=131.1s rss=0.68GB
 [BLOCK 23/400] iters=920 acc=1.000 step=1.800 logpsi=65.19 rg=0.4002 mind=0.1138 dt=104.5s rss=0.68GB
 [BLOCK 24/400] iters=960 acc=0.997 step=1.800 logpsi=64.37 rg=0.4003 mind=0.1065 dt=99.8s rss=0.68GB
+[BLOCK 25/400] iters=1000 acc=1.000 step=1.800 logpsi=64.95 rg=0.4012 mind=0.1089 dt=97.6s rss=0.68GB
+[BLOCK 26/400] iters=1040 acc=0.997 step=1.800 logpsi=66.06 rg=0.4000 mind=0.1144 dt=86.7s rss=0.68GB
+[BLOCK 27/400] iters=1080 acc=0.997 step=1.800 logpsi=65.85 rg=0.4002 mind=0.1159 dt=81.3s rss=0.68GB
+[BLOCK 28/400] iters=1120 acc=0.994 step=1.800 logpsi=65.90 rg=0.4019 mind=0.1113 dt=86.9s rss=0.68GB
+[BLOCK 29/400] iters=1160 acc=0.997 step=1.800 logpsi=66.10 rg=0.4015 mind=0.1084 dt=108.2s rss=0.68GB
+[BLOCK 30/400] iters=1200 acc=1.000 step=1.800 logpsi=65.29 rg=0.4010 mind=0.1096 dt=114.8s rss=0.68GB
+[WALL] stop before block 30
+[DONE] 1441.873633146286
+[RESUME] block 30/400 iters=1200
+[BLOCK 31/400] iters=1240 acc=1.000 step=1.800 logpsi=66.72 rg=0.4010 mind=0.1192 dt=127.9s rss=0.77GB
+[BLOCK 32/400] iters=1280 acc=0.994 step=1.800 logpsi=66.43 rg=0.4032 mind=0.1102 dt=86.5s rss=0.77GB
+[BLOCK 33/400] iters=1320 acc=0.997 step=1.800 logpsi=66.44 rg=0.4031 mind=0.1143 dt=85.1s rss=0.77GB
+[RESUME-PARTIAL] block 33 records done 3
+[RESUME] block 33/400 iters=1332
+[BLOCK 34/400] iters=1360 acc=0.994 step=1.800 logpsi=65.18 rg=0.4021 mind=0.1107 dt=68.8s rss=0.79GB
+[BLOCK 35/400] iters=1400 acc=0.997 step=1.800 logpsi=65.08 rg=0.4017 mind=0.1159 dt=75.5s rss=0.79GB
+[BLOCK 36/400] iters=1440 acc=1.000 step=1.800 logpsi=65.49 rg=0.4015 mind=0.1112 dt=76.7s rss=0.79GB
+[BLOCK 37/400] iters=1480 acc=0.994 step=1.800 logpsi=64.94 rg=0.4008 mind=0.1131 dt=77.1s rss=0.79GB
+[BLOCK 38/400] iters=1520 acc=0.997 step=1.800 logpsi=65.46 rg=0.4025 mind=0.1115 dt=75.6s rss=0.79GB
+[BLOCK 39/400] iters=1560 acc=0.994 step=1.800 logpsi=65.05 rg=0.4015 mind=0.1128 dt=73.6s rss=0.79GB
+[BLOCK 40/400] iters=1600 acc=1.000 step=1.800 logpsi=65.70 rg=0.4004 mind=0.1121 dt=59.4s rss=0.79GB
+[BLOCK 41/400] iters=1640 acc=0.997 step=1.800 logpsi=65.86 rg=0.4003 mind=0.1062 dt=62.6s rss=0.79GB
+[RESUME-PARTIAL] block 41 records done 2
+[RESUME] block 41/400 iters=1648
+[BLOCK 42/400] iters=1680 acc=0.997 step=1.800 logpsi=65.98 rg=0.3989 mind=0.1135 dt=66.3s rss=0.79GB
+[BLOCK 43/400] iters=1720 acc=1.000 step=1.800 logpsi=65.67 rg=0.3988 mind=0.1115 dt=62.2s rss=0.79GB
+[BLOCK 44/400] iters=1760 acc=1.000 step=1.800 logpsi=65.88 rg=0.3993 mind=0.1147 dt=64.6s rss=0.79GB
+[BLOCK 45/400] iters=1800 acc=0.997 step=1.800 logpsi=65.51 rg=0.3981 mind=0.1177 dt=77.6s rss=0.79GB
+[BLOCK 46/400] iters=1840 acc=1.000 step=1.800 logpsi=65.72 rg=0.3981 mind=0.1124 dt=76.2s rss=0.79GB
+[BLOCK 47/400] iters=1880 acc=0.997 step=1.800 logpsi=66.47 rg=0.4000 mind=0.1197 dt=75.1s rss=0.79GB
+[BLOCK 48/400] iters=1920 acc=1.000 step=1.800 logpsi=65.38 rg=0.3995 mind=0.1126 dt=107.2s rss=0.79GB
+[BLOCK 49/400] iters=1960 acc=1.000 step=1.800 logpsi=65.23 rg=0.4014 mind=0.1124 dt=107.0s rss=0.79GB

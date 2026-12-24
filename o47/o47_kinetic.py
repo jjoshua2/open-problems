@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""O-47 kinetic balance: for each frozen ADJUST arm, T_lap = -1/2 (lap log|psi| + |grad log|psi||^2) and
-T_grad = 1/2 |grad log|psi||^2 on recorded direct |psi_shape|^2 samples (every stride-th record).
-Under the arm's own |psi|^2, <T_lap> = <T_grad>; evaluated on shape samples both are reweighted by
-w = |psi_arm|^2/|psi_shape|^2 (lw). Reports the weighted balance <T_lap - T_grad>_arm (uHa/e) with chain-jackknife SE,
-plus the unweighted shape-sample balance. Reverse-mode Hessian diagonals (no fwdlap). Checkpointed per block."""
+"""O-47 kinetic balance (fixed 2026-12-24).
+
+Why the 2026-12-23 version missed the stored arm energies: it compared T_lap (kinetic only, and without the
+1e6/26 uHa/e conversion) with the stored local energy E = T + V. With V = ewald(x/L) added and converted,
+E_direct = 1e6 (T_lap + V/L)/26 of adjust_state.model still differs from the stored jet-based arm energy by
+a configuration-dependent -45..+70 uHa/e, although finite differences of the autograd gradient reproduce
+T_lap exactly and the native state reproduces its stored energy exactly. The direct value is the exact
+kinetic energy of the evaluated frozen arm; the stored jet value is kept as a cross-check.
+
+For each arm: T_lap = -1/2 (lap log|psi| + |grad log|psi||^2), T_grad = 1/2 |grad log|psi||^2 (bohr, Hartree),
+on recorded direct |psi_shape|^2 samples. Under the arm's own |psi|^2, <T_lap> = <T_grad>; on shape samples
+both are reweighted by w = |psi_arm|^2/|psi_shape|^2. Checkpointed per block."""
 import os, sys, json, time, glob, argparse, resource
 try:
     open('/proc/self/oom_score_adj', 'w').write('1000')
 except Exception:
     pass
 HERE = '/workspace/o47_marginal_start'
-sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, 'o47'))
 SD = os.path.join(HERE, 'research/heg2d-rs50/neural/HEG2D-size')
 BB = os.path.join(HERE, 'research/heg2d-rs50/neural/')
 os.chdir(SD)
@@ -19,11 +26,11 @@ import numpy as np, jax
 jax.config.update('jax_enable_x64', True)
 import jax.numpy as jnp
 import adjust_state as AS
+from cell_eval import ewald
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--rundir', required=True)
-ap.add_argument('--stride', type=int, default=4)
-ap.add_argument('--burn-blocks', type=int, default=0)
+ap.add_argument('--stride', type=int, default=10)
 ap.add_argument('--max-wall-s', type=float, default=2400)
 a = ap.parse_args()
 rd = a.rundir if os.path.isabs(a.rundir) else os.path.join(HERE, a.rundir)
@@ -51,7 +58,7 @@ def atomic_savez(path, **kw):
 
 outp = os.path.join(rd, f'kinetic_s{a.stride}.npz')
 store = {f'{k}_{q}': [] for k in KEYS for q in ['log', 'tl', 'tg']}
-store.update(rec=[], chain=[])
+store.update(rec=[], chain=[], V=[])
 done = 0
 if os.path.exists(outp):
     z = np.load(outp); done = int(z['done_blocks'])
@@ -60,19 +67,21 @@ blocks = sorted(glob.glob(os.path.join(rd, 'block_*.npz')))
 t0 = time.time()
 print(f'[KIN] {rd} blocks {len(blocks)} done {done}', flush=True)
 for bi in range(done, len(blocks)):
-    if time.time() - t0 > a.max_wall_s - 120:
+    if time.time() - t0 > a.max_wall_s - 180:
         print('[WALL] stop', flush=True); break
-    if bi < a.burn_blocks:
-        done = bi + 1; continue
     z = np.load(blocks[bi]); X = z['x']; R, C = X.shape[:2]
     for ri in range(0, R, a.stride):
-        row = {k: [] for k in store if k not in ('rec', 'chain')}
+        row = {k: [] for k in store if k not in ('rec', 'chain', 'V')}
+        Vs = []
         for c in range(C):
-            x = jnp.asarray(X[ri, c] % L)
+            x = X[ri, c] % L
+            Vs.append(ewald((x / L).reshape(1, 26, 2), False)[0])
+            xj = jnp.asarray(x)
             for k in KEYS:
-                lg, tl, tg = (float(v) for v in P[k](x))
+                lg, tl, tg = (float(v) for v in P[k](xj))
                 row[f'{k}_log'].append(lg); row[f'{k}_tl'].append(tl); row[f'{k}_tg'].append(tg)
         for k in row: store[k].append(np.array(row[k]))
+        store['V'].append(np.array(Vs))
         store['rec'].append(np.full(C, bi * R + ri)); store['chain'].append(np.arange(C))
     done = bi + 1
     atomic_savez(outp, done_blocks=done, **{k: np.array(v) for k, v in store.items()})

@@ -1,0 +1,19 @@
+cfg 0 0 flow(y)-y max 0.01152275646838452
+  inverse residual 3.3306690738754696e-16  |x - y| 0.009663476433480866
+  V(p) -247.30679624771392 V(preimage) -250.9295422498306  native log at preimage 84.1862769739267 native log at p 81.92852682455396 stored log_native 81.92852682455393
+  base        stored -19854.646 arms(p) -19854.646 arms(preimage) -19866.209 direct T+V(p) -19839.681
+  shape       stored -19854.674 arms(p) -19854.674 arms(preimage) -19865.510 direct T+V(p) -19846.961
+  shape_dual  stored -19854.542 arms(p) -19854.542 arms(preimage) -19865.410 direct T+V(p) -19848.218
+  eb          stored -19853.443 arms(p) -19853.443 arms(preimage) -19864.817 direct T+V(p) -19854.594
+  eb_dual     stored -19853.188 arms(p) -19853.188 arms(preimage) -19864.643 direct T+V(p) -19855.908
+  shape_solo  stored -19853.934 arms(p) -19853.934 arms(preimage) -19865.338 direct T+V(p) -19849.808
+cfg 4 5 flow(y)-y max 0.011002517721381277
+  inverse residual 3.3306690738754696e-16  |x - y| 0.00941984641842153
+  V(p) -243.22412802787397 V(preimage) -247.71204878098814  native log at preimage 79.14141932815977 native log at p 76.27095685752693 stored log_native 76.27095685752693
+  base        stored -19816.046 arms(p) -19816.046 arms(preimage) -19837.058 direct T+V(p) -19775.598
+  shape       stored -19814.839 arms(p) -19814.839 arms(preimage) -19835.806 direct T+V(p) -19758.014
+  shape_dual  stored -19815.418 arms(p) -19815.418 arms(preimage) -19836.179 direct T+V(p) -19764.227
+  eb          stored -19814.013 arms(p) -19814.013 arms(preimage) -19835.241 direct T+V(p) -19743.875
+  eb_dual     stored -19814.436 arms(p) -19814.436 arms(preimage) -19835.523 direct T+V(p) -19750.191
+  shape_solo  stored -19814.690 arms(p) -19814.690 arms(preimage) -19835.995 direct T+V(p) -19758.972
+rss 0.999176

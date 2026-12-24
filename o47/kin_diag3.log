@@ -1,0 +1,31 @@
+cfg 0,0 base        scored -19854.646 jvp -19839.681 diff +14.966 | fd(h=0.002) -19839.681 diff +14.966 | fd(h=0.0005) -19839.681 diff +14.966
+cfg 0,0 shape       scored -19854.674 jvp -19846.961 diff +7.713 | fd(h=0.002) -19846.961 diff +7.713 | fd(h=0.0005) -19846.961 diff +7.713
+cfg 0,0 shape_dual  scored -19854.542 jvp -19848.218 diff +6.323
+cfg 0,0 eb          scored -19853.443 jvp -19854.594 diff -1.151
+cfg 0,0 eb_dual     scored -19853.188 jvp -19855.908 diff -2.720
+cfg 0,0 shape_solo  scored -19853.934 jvp -19849.808 diff +4.126
+cfg 2,3 base        scored -19846.629 jvp -19836.193 diff +10.436 | fd(h=0.002) -19836.193 diff +10.436 | fd(h=0.0005) -19836.193 diff +10.436
+cfg 2,3 shape       scored -19846.736 jvp -19844.998 diff +1.738 | fd(h=0.002) -19844.998 diff +1.738 | fd(h=0.0005) -19844.998 diff +1.738
+cfg 2,3 shape_dual  scored -19846.178 jvp -19848.086 diff -1.909
+cfg 2,3 eb          scored -19847.028 jvp -19838.124 diff +8.904
+cfg 2,3 eb_dual     scored -19846.457 jvp -19841.176 diff +5.281
+cfg 2,3 shape_solo  scored -19845.947 jvp -19845.843 diff +0.104
+cfg 4,5 base        scored -19816.046 jvp -19775.598 diff +40.447
+cfg 4,5 shape       scored -19814.839 jvp -19758.014 diff +56.825
+cfg 4,5 shape_dual  scored -19815.418 jvp -19764.227 diff +51.190
+cfg 4,5 eb          scored -19814.013 jvp -19743.875 diff +70.138
+cfg 4,5 eb_dual     scored -19814.436 jvp -19750.191 diff +64.245
+cfg 4,5 shape_solo  scored -19814.690 jvp -19758.972 diff +55.717
+cfg 6,2 base        scored -19888.441 jvp -19851.856 diff +36.585
+cfg 6,2 shape       scored -19883.547 jvp -19860.727 diff +22.820
+cfg 6,2 shape_dual  scored -19882.819 jvp -19864.042 diff +18.777
+cfg 6,2 eb          scored -19883.655 jvp -19866.741 diff +16.914
+cfg 6,2 eb_dual     scored -19883.014 jvp -19869.985 diff +13.029
+cfg 6,2 shape_solo  scored -19883.303 jvp -19857.673 diff +25.630
+cfg 8,7 base        scored -19678.403 jvp -19703.066 diff -24.663
+cfg 8,7 shape       scored -19673.901 jvp -19717.151 diff -43.250
+cfg 8,7 shape_dual  scored -19674.219 jvp -19713.429 diff -39.210
+cfg 8,7 eb          scored -19673.485 jvp -19715.317 diff -41.832
+cfg 8,7 eb_dual     scored -19673.890 jvp -19711.541 diff -37.651
+cfg 8,7 shape_solo  scored -19673.954 jvp -19720.419 diff -46.465
+rss 1.3687

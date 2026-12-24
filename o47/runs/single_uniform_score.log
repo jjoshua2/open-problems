@@ -55,3 +55,23 @@ KeyError: 'T'
 [SCORE] block 11/12 t=31s rss=0.56GB
 [SCORE] block 12/12 t=34s rss=0.56GB
 [DONE] 12
+/workspace/hubbard/venv/bin/python: can't open file '/workspace/o47_marginal_start/score_runs.py': [Errno 2] No such file or directory
+[SCORE] /workspace/o47_marginal_start/runs/single_uniform blocks available 18 done 12
+[SCORE] block 13/18 t=30s rss=0.53GB
+[SCORE] block 14/18 t=36s rss=0.53GB
+[SCORE] block 15/18 t=41s rss=0.53GB
+[SCORE] block 16/18 t=47s rss=0.54GB
+[SCORE] block 17/18 t=52s rss=0.54GB
+[SCORE] block 18/18 t=59s rss=0.54GB
+[DONE] 18
+[SCORE] /workspace/o47_marginal_start/runs/single_uniform blocks available 25 done 18
+[SCORE] block 19/25 t=26s rss=0.56GB
+[SCORE] block 20/25 t=31s rss=0.56GB
+[SCORE] block 21/25 t=36s rss=0.56GB
+[SCORE] block 22/25 t=43s rss=0.56GB
+[SCORE] block 23/25 t=49s rss=0.56GB
+[SCORE] block 24/25 t=55s rss=0.56GB
+[SCORE] block 25/25 t=60s rss=0.56GB
+[DONE] 25
+[SCORE] /workspace/o47_marginal_start/runs/single_uniform blocks available 25 done 25
+[DONE] 25

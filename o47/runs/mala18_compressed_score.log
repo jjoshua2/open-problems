@@ -20,3 +20,35 @@
 [SCORE] block 19/20 t=569s rss=0.50GB
 [SCORE] block 20/20 t=573s rss=0.50GB
 [DONE] 20
+/workspace/hubbard/venv/bin/python: can't open file '/workspace/o47_marginal_start/score_runs.py': [Errno 2] No such file or directory
+[SCORE] /workspace/o47_marginal_start/runs/mala18_compressed blocks available 30 done 20
+[SCORE] block 21/30 t=28s rss=0.53GB
+[SCORE] block 22/30 t=33s rss=0.53GB
+[SCORE] block 23/30 t=39s rss=0.53GB
+[SCORE] block 24/30 t=44s rss=0.53GB
+[SCORE] block 25/30 t=49s rss=0.53GB
+[SCORE] block 26/30 t=54s rss=0.53GB
+[SCORE] block 27/30 t=60s rss=0.53GB
+[SCORE] block 28/30 t=65s rss=0.53GB
+[SCORE] block 29/30 t=69s rss=0.53GB
+[SCORE] block 30/30 t=74s rss=0.53GB
+[DONE] 30
+[SCORE] /workspace/o47_marginal_start/runs/mala18_compressed blocks available 47 done 30
+[SCORE] block 31/47 t=31s rss=0.55GB
+[SCORE] block 32/47 t=36s rss=0.56GB
+[SCORE] block 33/47 t=43s rss=0.56GB
+[SCORE] block 34/47 t=49s rss=0.56GB
+[SCORE] block 35/47 t=54s rss=0.56GB
+[SCORE] block 36/47 t=61s rss=0.56GB
+[SCORE] block 37/47 t=65s rss=0.56GB
+[SCORE] block 38/47 t=69s rss=0.56GB
+[SCORE] block 39/47 t=73s rss=0.56GB
+[SCORE] block 40/47 t=79s rss=0.57GB
+[SCORE] block 41/47 t=84s rss=0.57GB
+[SCORE] block 42/47 t=89s rss=0.57GB
+[SCORE] block 43/47 t=96s rss=0.57GB
+[SCORE] block 44/47 t=102s rss=0.57GB
+[SCORE] block 45/47 t=107s rss=0.57GB
+[SCORE] block 46/47 t=111s rss=0.57GB
+[SCORE] block 47/47 t=116s rss=0.58GB
+[DONE] 47

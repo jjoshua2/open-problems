@@ -1,0 +1,9 @@
+positions equal xu? 0.0 u vs native grad 0.0
+base scored direct -19854.64635473908 stored -19854.64635473908
+  grad autodiff vs jet base: max diff 10.022389002272703  norm 40.70406028576861
+  log base model 68.60895350684918
+positions equal xu? 0.0 u vs native grad 0.0
+base scored direct -19816.045539861778 stored -19816.045539861778
+  grad autodiff vs jet base: max diff 7.7770516009424995  norm 37.2243305848088
+  log base model 62.89815781630152
+rss 0.983572

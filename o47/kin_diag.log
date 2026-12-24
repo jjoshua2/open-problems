@@ -1,0 +1,16 @@
+rec check [0 2 4] 600
+config 60 0 0 V -247.30679624771392 native E [-19822.34673373]
+  base        log_model 68.608954 lw_scored -27.931825  E_scored -19854.646  T_lap(uHa/e) 1209.301  E_kin -19839.681  diff +14.966  lap -0.11453 |g|^2 0.05165
+  shape       log_model 68.688269 lw_scored -27.749473  E_scored -19854.674  T_lap(uHa/e) 1202.021  E_kin -19846.961  diff +7.713  lap -0.11407 |g|^2 0.05157
+  shape_dual  log_model 68.695217 lw_scored -27.753327  E_scored -19854.542  T_lap(uHa/e) 1200.763  E_kin -19848.218  diff +6.323  lap -0.11426 |g|^2 0.05182
+  eb          log_model 68.804497 lw_scored -27.544546  E_scored -19853.443  T_lap(uHa/e) 1194.388  E_kin -19854.594  diff -1.151  lap -0.11412 |g|^2 0.05201
+  eb_dual     log_model 68.811431 lw_scored -27.548394  E_scored -19853.188  T_lap(uHa/e) 1193.073  E_kin -19855.908  diff -2.720  lap -0.11431 |g|^2 0.05227
+  shape_solo  log_model 68.673185 lw_scored -27.797986  E_scored -19853.934  T_lap(uHa/e) 1199.173  E_kin -19849.808  diff +4.126  lap -0.11425 |g|^2 0.05189
+config 60 2 3 V -250.04507662277678 native E [-19814.40184475]
+  base        log_model 69.798410 lw_scored -26.151391  E_scored -19846.629  T_lap(uHa/e) 1445.852  E_kin -19836.193  diff +10.436  lap -0.11378 |g|^2 0.03860
+  shape       log_model 69.842709 lw_scored -26.025514  E_scored -19846.736  T_lap(uHa/e) 1437.046  E_kin -19844.998  diff +1.738  lap -0.11317 |g|^2 0.03845
+  shape_dual  log_model 69.842359 lw_scored -26.034429  E_scored -19846.178  T_lap(uHa/e) 1433.958  E_kin -19848.086  diff -1.909  lap -0.11291 |g|^2 0.03834
+  eb          log_model 69.817359 lw_scored -26.064303  E_scored -19847.028  T_lap(uHa/e) 1443.921  E_kin -19838.124  diff +8.904  lap -0.11334 |g|^2 0.03826
+  eb_dual     log_model 69.817009 lw_scored -26.073219  E_scored -19846.457  T_lap(uHa/e) 1440.868  E_kin -19841.176  diff +5.281  lap -0.11307 |g|^2 0.03815
+  shape_solo  log_model 69.838020 lw_scored -26.041610  E_scored -19845.947  T_lap(uHa/e) 1436.202  E_kin -19845.843  diff +0.104  lap -0.11316 |g|^2 0.03848
+rss 1.111164
