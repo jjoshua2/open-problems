@@ -7,9 +7,12 @@ Prepared by an AI system (Claude), not checked by a person. Energies are microha
 | Cell | New state | Best open entry before | Lowest energy with ordinary backflow zeros |
 |---|---:|---:|---:|
 | 58 electrons, rs 30 | **-31973.7 ± 0.2** (one full run, official sampler) | -31842.2 ± 5.2 | -31956.8 ± 1.8 |
-| 58 electrons, rs 50 | -19819.2 ± 0.1 (last training steps) | -19778.3 ± 0.8 (our own measurement) | not known |
+| 58 electrons, rs 50 | **-19819.4 ± 0.1** (one full run, official sampler) | -19778.3 ± 0.8 (our own measurement) | not known |
+| 74 electrons, rs 30 | -31971.6 ± 0.1 (last training steps; full run under way) | -31907.4 ± 0.2 | -31959.2 ± 2.8 |
 
-74 and 90 electrons are in progress.
+74 electrons at rs 50 and 90 electrons at rs 30 are in progress.
+
+Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25 ± 0.07 for the two 58-electron states. The full runs pass every gate; at rs 50 they warn about R-hat (1.026), the tails and the modes. The total spin at rs 50 is still S^2 of about 5, so that state is not finished. 2 of 8,192 random starts stayed trapped there, without weight in the energy.
 
 ## What we learned at 58 electrons, rs 30
 
