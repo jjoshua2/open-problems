@@ -1319,3 +1319,13 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG3D/sc_14_P_7_7_3 | -59583/500000 | -417081/250000 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
 | HEG3D/sc_54_P_27_27_3 | -31267/250000 | -844209/125000 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
 | HEG3D/sc_246_P_123_123_1 | 31797/62500 | 3911031/31250 | HEG3D-BALLMIX-RESCUE | ready; original finite compact-smearing improvement |
+
+## HEG3D-BALLMIX-POLAR-REST — three more polarized rows via orbital-support stretch
+
+[Exact new witnesses, all stretch controls and independent replay](https://github.com/jjoshua2/open-problems/tree/99674e7a29bd0b4c54def08cb5473735145192b9/research/certified-heg3d-ball-mixture-polarized-stretch), archive `99674e7a29bd0b4c54def08cb5473735145192b9`. Changing the auxiliary radial witness support from stretch 6/5 to 11/10 or 23/20 (not changing the Hamiltonian) yields three further tighter finite polarized floors, exact norm checks for each grid and all three root-replayed. N7 rs=5 remains a no-win after nine additional bounded lower stretches; [negative-control archive](https://github.com/jjoshua2/open-problems/tree/b2fec7d7df96eef1e6bddb8441d8fbcb9e622219/research/certified-heg3d-ball-mixture-polarized-n7-negative) preserves exact inputs and screen, best candidate −0.090298 below prior Gaussian −0.089340, which remains active. **Final original compact-smearing sweep 71/72** SC periodic Gamma HEG3D rows tightened: 55/55 equal-spin and 16/17 fully polarized. No additional distinct rows, new accepted upper records or official lower category. Underlying CAR theorem/witness credited to detochenko #350635, compact charge-mixture and finite transfer original.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_10 | -65549/1000000 | -458843/1000000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_19_P_19_0_5 | -47481/500000 | -902139/500000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_27_P_27_0_5 | -94749/1000000 | -2558223/1000000 | HEG3D-BALLMIX-POLAR-REST | ready; original finite compact-smearing improvement |

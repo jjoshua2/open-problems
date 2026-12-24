@@ -107,3 +107,7 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 ### Dec 24: completion of the equal-spin gas transfer
 
 [Archive b56d64e](https://github.com/jjoshua2/open-problems/tree/b56d64e6665fcbe815dcfaebf1830fdb41af9e76/research/certified-heg3d-ball-mixture-misses) reproduces strict original improvements to all three prior equal-spin misses; now 55/55 equal-spin SC/Gamma rows stronger, all exact outward floors replayed. Norm scaling was tightened to roughly 4 ppm slack with an independently checked exact strict inequality. 68/72 including the 13 polarized improvements, additional polarized stretch screen separate.
+
+### Dec 24: completed 3D compact-smearing sweep
+
+[Three polarized rescue proofs](https://github.com/jjoshua2/open-problems/tree/99674e7a29bd0b4c54def08cb5473735145192b9/research/certified-heg3d-ball-mixture-polarized-stretch) plus [final N7 rs=5 unsuccessful control](https://github.com/jjoshua2/open-problems/tree/b2fec7d7df96eef1e6bddb8441d8fbcb9e622219/research/certified-heg3d-ball-mixture-polarized-n7-negative). The original compact charge-mixture transfer strictly tightens 71/72 existing cubic periodic Gamma problems (55/55 equal-spin; 16/17 polarized). Every improved exact floor reproduced independently; last N7 rs=5 retains its previous Gaussian lower. No phase claim or new accepted QMBL lower category.
