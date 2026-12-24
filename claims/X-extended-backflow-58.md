@@ -11,3 +11,5 @@ branch: claude-n09-heg2d-58-rs5-20261223
 **What would count as success, and as failure:** Success is an energy below the present state by more than 3 combined standard errors with both full runs qualified. Failure is no resolved gain on 40,000 training samples.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**State, 2026-12-24T12:45Z:** at rs 5 the two additions lower the training average from -149784 to -149866 ± 3 in 50 steps (one hour on 4 cores), variance of the total energy 0.0033 to 0.0019 Ha². Full checks are running. Anyone who refits a closed-shell 2D cell with repeated backflow can start from `train/newt.py` with `EXT=4,16` (branch above); `--dt 4` at rs 5, scaled as (rs/5)^1.6.
