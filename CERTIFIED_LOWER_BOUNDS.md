@@ -1641,3 +1641,23 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/fcc_178_P_89_89_60 | -1787/125000 | -159043/62500 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
 | HEG3D/fcc_178_P_89_89_70 | -12327/1000000 | -1097103/500000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
 | HEG3D/fcc_178_P_89_89_80 | -2709/250000 | -241101/125000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+
+### Dec 24: ten cubic uniform-charge refinements and 10×10 half-filled Hubbard U4 continuation
+
+[SC uniform-ball certificates](https://github.com/jjoshua2/open-problems/tree/a978f0128d8b29344f7942abaad17efa9be5d27b/research/certified-heg3d-sc-uniform): 10 strict improvements among 34 previously registered cubic finite instances, all rs20–50. Exact selected replay and independent Fraction norm and geometry audits passed. The 24 missed candidates retain their strongest historical floors. Original 3-mode CAR theorem attributed to detochenko #350635; auxiliary charge kernel, no phase claim.
+
+[U4 continued PQG proof](https://github.com/jjoshua2/open-problems/tree/a978f0128d8b29344f7942abaad17efa9be5d27b/research/certified-hubbard-pqg-L10-U4-ext12): independent exact checker reproduced raw lower −26881090907432633114852689021867/29710560942849126597578981376000 per site, safe −0.904766/site vs previous −0.919494. Source, selected witness, exact proof and numerical controls preserved. No change to distinct instance count.
+
+| QMBL instance | Certified physical lower E/site or E/e | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_50 | -3357/200000 | -23499/200000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_27_P_27_0_50 | -3367/200000 | -90909/200000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_14_P_7_7_20 | -19873/500000 | -139111/250000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_14_P_7_7_30 | -27473/1000000 | -192311/500000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_14_P_7_7_40 | -10491/500000 | -73437/250000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_54_P_27_27_20 | -399/10000 | -10773/5000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_66_P_33_33_20 | -3987/100000 | -131571/50000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_114_P_57_57_20 | -39941/1000000 | -2276637/500000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_162_P_81_81_20 | -4997/125000 | -404757/62500 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| HEG3D/sc_246_P_123_123_20 | -39931/1000000 | -4911513/500000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
+| Hubbard/square_100_P_50_4 | -452383/500000 | -452383/5000 | HUB-PQG-L10-U4-EXT12 | ready; exact radical certificate |
