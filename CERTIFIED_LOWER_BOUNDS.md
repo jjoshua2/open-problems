@@ -1816,3 +1816,11 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/sc_246_P_123_123_5 | -108797/1000000 | -13382031/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
 | HEG3D/sc_246_P_123_123_10 | -70131/1000000 | -8626113/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
 | HEG3D/sc_246_P_123_123_20 | -39471/1000000 | -4854933/500000 | HEG3D-SC-TWO-BALL-LARGE | ready; exact large held-out transfer |
+
+### Dec 24: half-filled 10×10 Hubbard U8 continued ext12 certificate
+
+[Exact U8 proof](https://github.com/jjoshua2/open-problems/tree/09c09f4a6202afb487b507cde250dcb6afb5fc46/research/certified-hubbard-pqg-L10-U8-ext12). Warm local primal/dual transfer from U6 and minimal U8, 1,000 iterations and PSD repair. Independent exact root replay raw fraction byte-identical −168529842037532377198531347077113/297105609428491265975789813760000, safe −0.567239/site, +0.018949 over previous −0.586188. Closes 31.17% remaining gap to listed stochastic AFQMC −.5254 (not another lower comparator). Full selected proof witness and source archived; no new distinct instance.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_50_8 | -567239/1000000 | -567239/10000 | HUB-PQG-L10-U8-EXT12 | ready; exact radical certificate |
