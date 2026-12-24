@@ -24,14 +24,14 @@ Holstein/chain_32_P_f1_w1_g1,-2.4696847745,t total,holstein
 Holstein/chain_16_P_f1_w1_g1.41421,-2.9988287616,t total,holstein
 Holstein/chain_32_P_f1_w1_g1.41421,-2.9988321803,t total,holstein
 Holstein/chain_30_P_f1_w0.5_g0.574456,-2.2294695215,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g0.812404,-2.4833509555,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g0.994987,-2.7794494132,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.14891,-3.1528838226,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.28452,-3.6551631506,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.40712,-4.239107508,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.51987,-4.853008663,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.62481,-5.4810376898,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.72337,-6.117239586,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g0.812404,-2.4833384218,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g0.994987,-2.7772746528,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.14891,-3.1518020995,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.28452,-3.6542661498,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.40712,-4.2381788301,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.51987,-4.8526306518,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.62481,-5.4808997573,t total,holstein
+Holstein/chain_30_P_f1_w0.5_g1.72337,-6.1170681750,t total,holstein
 Heisenberg/kagome-10x10_300_P,-113229/250000,S.S per site,magnets/k18_r7.json
 Heisenberg/kagome-12x12_432_P,-113229/250000,S.S per site,magnets/k18_r7.json
 Heisenberg/kagome-14x14_588_P,-113229/250000,S.S per site,magnets/k18_r7.json
@@ -45,11 +45,11 @@ Heisenberg/kagome-8x8_192_P,-113229/250000,S.S per site,magnets/k18_r7.json
 Heisenberg/shuriken_216_P,-57313/125000,S.S per site,magnets/s16_r18.json
 Heisenberg/shuriken_384_P,-57313/125000,S.S per site,magnets/s16_r18.json
 Heisenberg/shuriken_96_P,-57313/125000,S.S per site,magnets/s16_r18.json
-J1J2/chain_100_P_0.1,-428273/1000000,S.S per site,magnets/c1-10_16_r9.json
-J1J2/chain_100_P_0.2,-10277/25000,S.S per site,magnets/c1-5_16_r9.json
-J1J2/chain_100_P_0.3,-395251/1000000,S.S per site,magnets/c3-10_16_r9.json
-J1J2/chain_100_P_0.4,-95463/250000,S.S per site,magnets/c2-5_16_r9.json
-J1J2/chain_100_P_0.6,-381173/1000000,S.S per site,magnets/c3-5_16_r9.json
+J1J2/chain_100_P_0.1,-0.426172894,S.S per site,chains/j0.1
+J1J2/chain_100_P_0.2,-0.409128623,S.S per site,chains/j0.2
+J1J2/chain_100_P_0.3,-0.393643116,S.S per site,chains/j0.3
+J1J2/chain_100_P_0.4,-0.380898314,S.S per site,chains/j0.4
+J1J2/chain_100_P_0.6,-0.380922678,S.S per site,chains/j0.6
 J1J2/square_100_P_0.1,-659987/1000000,S.S per site,magnets/j1-10_4x4_r5.json
 J1J2/square_100_P_0.2,-124013/200000,S.S per site,magnets/j1-5_4x4_r5.json
 J1J2/square_100_P_0.3,-585683/1000000,S.S per site,magnets/line between J2 = 1/5 and 2/5
