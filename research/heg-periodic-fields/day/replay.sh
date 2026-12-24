@@ -42,9 +42,13 @@ case "${1:-help}" in
     measure tiny128 720200 128 --tw 1 --fit pilot --chains 4 --burn 12 --count 16 --original
     ;;
   solids|fluids) bash day/sweep.sh "$1" ;;
+  matchflux) research_cpu day/matchflux.py ;;
+  survey) research_cpu day/survey.py ;;
   final32) research_cpu day/final32.py ;;
   crossing) research_cpu day/crossing.py ;;
   results) research_cpu day/results.py ;;
-  balance|direct|fresh|recheck|replacement|joint|secondfit|bridges|check2|metric|wide|reproject|order|confirm|flux|kinetic|liquids|replicate|nextfit|third|walls|sound|twins|long2) bash "day/$1.sh" ;;
+  refine64) bash day/refine30.sh 64 ;;
+  refine128) bash day/refine30.sh 128 ;;
+  prior|recover|echo|fourth|rematch|axisrun|physics|quarter|diagnostics|gasrepeat|gasfull|late|balance|direct|fresh|recheck|replacement|joint|secondfit|bridges|check2|metric|mobility|fluidspin|wide|reproject|order|confirm|flux|kinetic|liquids|replicate|nextfit|third|walls|sound|twins|long2) bash "day/$1.sh" ;;
   *) echo 'See day/README.md for the order of replay stages.'; exit 2 ;;
 esac

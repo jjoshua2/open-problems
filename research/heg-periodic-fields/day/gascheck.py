@@ -17,12 +17,14 @@ def test(n, tw, spin, key=None):
     test = s.ev(x + [0.41, -0.31], 1)[0]
     assert test[1] == v[1]
     tr = abs(v[0] - test[0])
-    w = x.copy()
-    w[0] += s.L[tw]
-    a = s.ev(w)[0]
-    assert a[1] == -v[1]
-    tr = max(tr, abs(v[0] - a[0]))
     m = s.up
+    for idx in {0, n - 1}:
+        for axis in (0, 1):
+            w = x.copy()
+            w[idx] += s.L[axis]
+            a = s.ev(w)[0]
+            assert a[1] == v[1] * (-1 if axis == 0 or tw else 1)
+            tr = max(tr, abs(v[0] - a[0]))
     X = x.copy()
     X[[0, 1]] = X[[1, 0]]
     h = s.ev(X)[0]

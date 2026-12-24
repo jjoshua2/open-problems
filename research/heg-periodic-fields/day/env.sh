@@ -6,20 +6,10 @@ if (( OMP_NUM_THREADS > 16 || OMP_NUM_THREADS < 1 )); then export OMP_NUM_THREAD
 mkdir -p work/day day/data
 research_cpu() { nice -n 12 python3 "$@"; }
 measure() {
-  if [[ -s work/day/$1.npz && -s day/data/$1.json ]]; then
-    research_cpu -c 'import sys,json;assert json.load(open("day/data/"+sys.argv[1]+".json")).get("valid",True)' "$1"
-    echo "Already present $1"
-    return 0
-  fi
   date -u
   research_cpu day/sample2.py "$@"
 }
 gas_measure() {
-  if [[ -s work/day/$1.npz && -s day/data/$1.json ]]; then
-    research_cpu -c 'import sys,json; assert json.load(open("day/data/"+sys.argv[1]+".json"))["valid"]' "$1"
-    echo "Already present $1"
-    return 0
-  fi
   date -u
   research_cpu day/gas.py "$@"
 }

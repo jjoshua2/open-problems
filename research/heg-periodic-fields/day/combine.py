@@ -67,7 +67,7 @@ def pool(keys):
         count=z[4],
         peakKiB=max(k["peakKiB"] for k in d),
         seconds=sum(k["seconds"] for k in d),
-        vsPriorPolar=diff(tab[0], ref(d[0])),
+        **(dict(vsPriorPolar=diff(tab[0], ref(d[0]))) if d[0]["rs"] == 32 else {}),
     )
     return summary
 

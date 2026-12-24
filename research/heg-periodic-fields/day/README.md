@@ -1,5 +1,7 @@
 # Independent BCC54 verification and triangular-crystal tests
 
+[Main results and caveats](findings.md) · [Density scan](scan.md) · [Repeat commands](handoff.md)
+
 [Methods and equations](method.md) · [CPU replay](replay.sh) · [Previous native result](../follow/README.md)
 
 ## BCC54 verification
@@ -48,7 +50,7 @@ The original [short 10](data/audithung10.json), [short 11](data/audithung11.json
 
 ## Triangular density fits at 32
 
-The [pilot](data/pilot.json) fits 95 coefficients at N = 64 from 16 × 192 older snapshots. Its interpolation law is fixed in [densities.py](densities.py). Both final 128 twists use that same law. Larger fits use separate training chains for each cell. They include every quadratic wave in the selected disk and all cubic couplings to the first Bragg star with both other waves in that disk. This is a finite basis. The per-cell mesh has 95 parameters at 64 and 883 at 128. The [scalar energy identity and node tests](method.md) distinguish paired gains, surrogate predictions and new direct energies.
+The [pilot](data/pilot.json) fits 95 coefficients at N = 64 from 16 × 192 older snapshots. Its interpolation law is fixed in [densities.py](densities.py). Both final 128 twists use that same law. Larger fits use separate training chains for each cell. They include every quadratic wave in the selected disk and all cubic couplings to the first Bragg star with both other waves in that disk. This is a finite basis. The per-cell mesh has 95 parameters at 64 and 882 at 128. The [scalar energy identity and node tests](method.md) distinguish paired gains, surrogate predictions and new direct energies.
 
 Continue from recheck with the following commands. The original failed polarized bank is deliberately regenerated for diagnosis in direct and excluded. Only replacement produces the valid 11 training bank. The archived invalid preliminary score is retained for provenance and excluded from replay and conclusions.
 
@@ -58,7 +60,7 @@ for stage in direct replacement fresh joint secondfit check2 bridges results; do
 done
 ```
 
-Run the stages sequentially under the 16-thread cap. Per-run JSON records contain seeds, fit identifiers, weights, kinetic diagnostics, per-chain estimates, lag and split checks, seconds and peak KiB. Parameter files contain the exact basis names and weights. The raw NPZ files are regenerated under work/day. Reuse files only if their names and parameters match a clean replay. The direct tests condition on previously fitted coefficients.
+Run the stages sequentially under the 16-thread cap. Per-run JSON records contain seeds, fit identifiers, weights, kinetic diagnostics, per-chain estimates, lag and split checks, seconds and peak KiB. Parameter files contain the exact basis names and weights. The raw NPZ files are regenerated under work/day. Replaying a measurement stage now regenerates each requested direct bank even if the name exists. Use fresh scratch for independent work. The two deliberate failures and prerequisite imports have separate guards. The direct tests condition on previously fitted coefficients.
 
 ## What transferred
 
@@ -92,7 +94,7 @@ done
 
 The two-twist steps train separate updates then average the resulting parameters. Both scalar coefficients and backflow change. The [initial 128 fit](twins.sh) uses every other configuration of the density refit runs, 12,288 per spin and twist. The [next step](nextfit.sh) uses 11,264 per spin and twist. Each test has distinct chains and seeds. The paired loss from removing a block is estimated by the [reverse scalar identity](remove.py) on separate samples. The configuration-wise kinetic metric and the alternative suppressed-pole diagnostic are saved separately. The former alone determines the trial steps. Selection and fit uncertainty are outside these Monte Carlo errors.
 
-## Interim kinetic warning and confirmation protocol
+## Second-fit kinetic warning and confirmation protocol
 
 [The second fit](data/twinSummary.json) had a significant discrepancy on the **polarized** 128/11 trial. On the **original projected stripe** the two-sampler audit above had already removed the earlier apparent imbalance. Do not conflate these tests. Combining the later polarized HMC, smaller-step HMC, MALA and longer-trajectory HMC gave a signed residual +6.32 ± 2.84 and a regularized pinned residual +3.76 ± .99. Across 221,184 draws the latter is a 3.78 SE discrepancy. [Partial balances](data/flux11.json) point to the short-range scalar pair field at +7.03 ± 1.57. [Twist 10](data/flux10.json) gave −.21 ± 3.55 for that field. This is a diagnostic on a selected problem case. There is no established cause and no post hoc correction to the estimates.
 

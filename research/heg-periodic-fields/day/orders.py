@@ -22,9 +22,10 @@ def fields(x, d):
         G[1:2] / 4,
         star[:1] / 2,
         star,
+        (G[:1] / 2 + G[1:2] / 4),
         k[(r >= 1) & (r < 2)],
     ]
-    labels = ["minimum", "fixed", "stripe", "Bragg", "band12"]
+    labels = ["minimum", "fixed", "stripe", "Bragg", "offAxis", "band12"]
     if d["fit"] and "pattern" in data(d["fit"]):
         q = data("cell_" + d["fit"] + "1" + str(d["tw"]))["q"]
         qs.append(np.array([q]))
@@ -64,7 +65,8 @@ def measure(key):
     assert d["valid"]
     source = "paired_" + key if key.startswith("domain") else key
     x, y = bank("day/" + source)
-    t = np.linspace(0, x.shape[1], 128, endpoint=False, dtype=int)
+    size = 512 if key.startswith("domainL") else 128
+    t = np.linspace(0, x.shape[1], size, endpoint=False, dtype=int)
     v, meta = fields(x[:, t], d)
     w = y[:, t, 0]
     a = stats(average(v, w))
@@ -75,10 +77,22 @@ def measure(key):
         source=source,
         samples=w.size,
         ess=w.mean() ** 2 / (w * w).mean(),
+        maxRelativeWeight=abs(w / w.mean()).max(),
+        minLeaveOneMass=((w.sum() - w.sum(1)) / w.sum()).min(),
+        units="S(q)/N using spin signs +/-1, qScaled=q*rs",
         rs=d["rs"],
     )
     if d["spin"] in ("pure", "gasS"):
-        result["quadrupole"] = report("day/" + source, d)
+        r = report("day/" + source, d, samples=size)
+        c = r["checks"]
+        r["unreliable"] = bool(
+            c["essFraction"] < 0.1 or min(c[k] for k in c if k.startswith("min")) <= 0
+        )
+        result["quadrupole"] = r
+        if d["rs"] == 32 and not key.startswith("domain"):
+            result["omitStripe"] = report(
+                "day/" + source, d, omit_stripe=True, samples=size
+            )
     result["seconds"] = time.monotonic() - start
     out("order_" + key, result)
     print(
@@ -121,11 +135,12 @@ def smooth(prefix, tw):
     u = (np.sqrt([31.0, 32.0]) - np.sqrt(30.0)) / (np.sqrt(33.0) - np.sqrt(30.0))
 
     def mix(t):
-        return weigh((1 - t) * ell[0] + t * ell[-1])[0]
+        return weigh((1 - t) * ell[0] + t * ell[-1])
 
     ends = (table[0] + table[-1]) / 2
     line = (u.mean() - 0.5) * (table[-1] - table[0])
-    interp = (mix(u[0]) + mix(u[1])) / 2
+    interpolated, extra = zip(*(mix(t) for t in u))
+    interp = (interpolated[0] + interpolated[1]) / 2
     actual = (table[1] + table[2]) / 2
     nonlin = interp - ends - line
     residual = actual - interp
@@ -137,6 +152,8 @@ def smooth(prefix, tw):
         samples=w.size,
         logDensitySD=[a.std() for a in ell],
         essAndTail=tails,
+        interpolationEssAndTail=extra,
+        endpointPrediction=[stats(a * unit) for a in interpolated],
         S=[stats(a * unit) for a in table],
         line=stats(unit * line),
         curvature=stats(unit * nonlin),

@@ -36,7 +36,7 @@ def trial(d, fit):
 
 def envelope(d, fit):
     a = trial(d, fit)
-    lib(a, "./work/day/scalar%d.so" % d["n"])
+    lib(a, "./work/day/scalar%s%d.so" % (getattr(a, "suffix", ""), d["n"]))
     return a
 
 
@@ -58,22 +58,30 @@ def deriv(a, x, idx):
     return (row(u) - row(v)) / (2 * eps)
 
 
-def train(key, tag, stride=4, ridge=0.05, rate=0.85, limit=0.3, poly=0):
+def train(key, tag, stride=4, ridge=0.05, rate=0.85, limit=0.3, poly=0, full=0):
     stride = int(stride)
     ridge, rate, limit = map(float, (ridge, rate, limit))
     d = data(key)
     s = trial(d, d["fit"])
     a = envelope(d, d["fit"])
     assert list(s.p) == d["p"]
-    assert d["rs"] == 32 and d["valid"]
+    assert d["rs"] == s.rs and d["valid"]
     assert not s.domain and s.elastic is None
     start = time.monotonic()
     X, y = bank("day/" + key)
     X = X[:, ::stride]
     E = y[:, ::stride, 4]
     spec = data(s.fit)["basis"] if s.fit else dict(cut=1.3, mesh=64)
+    if int(full):
+        spec = dict(spec, mesh=s.n)
     b = Basis(s.n, **spec)
     x = X.reshape(-1, s.n, 2)
+    w0 = s.w if s.fit else 0.0
+    if s.fit and b.names != s.basis.names:
+        w0 = s.basis.expand(s.w, b)
+        np.testing.assert_allclose(
+            b.ev(x[:20], w0), s.basis.ev(x[:20], s.w), atol=1e-9, rtol=1e-10
+        )
     e = E.ravel()
     idx = NODE[1:] if s.spin.startswith("gas") else NODE.copy()
     if int(poly):
@@ -167,7 +175,7 @@ def train(key, tag, stride=4, ridge=0.05, rate=0.85, limit=0.3, poly=0):
         assert p[0] > 0 or s.spin.startswith("gas")
         return dict(
             params=p,
-            w=w[:nf] + (s.w if s.fit else 0.0),
+            w=w[:nf] + w0,
             sd=np.std(V @ w),
             pred=-2 * beta @ w - w @ G @ w,
             delta=w[nf:],

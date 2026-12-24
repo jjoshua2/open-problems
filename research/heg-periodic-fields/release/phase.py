@@ -35,7 +35,7 @@ def free(n, tw, B, g):
     return C, S, env["validate"]()["error"]
 
 
-def report(key, spec=None, omit_stripe=False, slope=None):
+def report(key, spec=None, omit_stripe=False, slope=None, samples=40, omit_axis=None):
     if spec is None:
         spec = read("release/data/" + key)["spec"]
     n = spec["n"]
@@ -59,6 +59,13 @@ def report(key, spec=None, omit_stripe=False, slope=None):
         / (q**4 * 1.8**2 * 0.75**3)
         * np.exp(2j * (np.angle(k[:, 0] + 1j * k[:, 1]) + np.pi / 6))
     )
+    if omit_axis is not None:
+        assert not omit_stripe
+        target = np.asarray(omit_axis) @ b
+        mask = np.linalg.norm(k[:, None] - np.array([target, -target]), axis=2)
+        mask = mask.min(axis=1) < 1e-8
+        assert mask.sum() == 1
+        v[mask] = 0
     if omit_stripe:
         # Suppress all three symmetry-related stripe wavevectors in the bond
         # kernel only. Retain the independent measurement at the chosen axis.
@@ -74,7 +81,7 @@ def report(key, spec=None, omit_stripe=False, slope=None):
     weights = bank["rows"][:, :, 0]
     sign = np.repeat([1.0, -1.0], m)
     # Estimate each channel on the same deterministic time subsample.
-    skip = max(1, x.shape[1] // 40)
+    skip = max(1, x.shape[1] // samples)
     x = x[:, ::skip]
     weights = weights[:, ::skip]
     results = []
@@ -113,6 +120,7 @@ def report(key, spec=None, omit_stripe=False, slope=None):
     z = np.array(results).reshape(*weights.shape, -1)
 
     extra = []
+    checks = {}
 
     def jk(w, z):
         a = (w[:, :, None] * z).sum(1)
@@ -128,6 +136,14 @@ def report(key, spec=None, omit_stripe=False, slope=None):
         # Radial means are disjoint only. Global connected subtraction has no radial conditioning.
         var = b[:, 10] - abs(Q) ** 2
         axisVar = b[:, 18] - b[:, 4] ** 2
+        checks.update(
+            essFraction=w.mean() ** 2 / (w * w).mean(),
+            maxRelativeWeight=abs(w / w.mean()).max(),
+            minLeaveOneMass=((u.sum() - u) / u.sum()).min(),
+            minRadialCount=b[:, 13:18:2].min(),
+            minAxisVariance=axisVar.min(),
+            minQuadrupoleVariance=var.min(),
+        )
         explained = abs(b[:, 19] + 1j * b[:, 20] - Q * b[:, 4]) ** 2 / axisVar
         y = np.c_[
             b[:, :6],
@@ -157,6 +173,7 @@ def report(key, spec=None, omit_stripe=False, slope=None):
         qStripe=np.linalg.norm(b[0]) / 2,
         skip=skip,
         measurements=weights.size,
+        **(dict(checks=checks) if samples != 40 else {}),
         names="chargeMin chargeStripe chargeBragg spinMin spinStripe spinBragg Nvar NdisjointConnected D0_2.5 D2.5_4.5 D4.5_6.5 explained Nresidual stripeCV2".split()
         + extra,
         estimate=estimate,

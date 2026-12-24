@@ -134,3 +134,20 @@ For the Hamiltonian numerator multiply each B by the potential plus the mean loc
 For pinned score g each partial log amplitude $f_j$ supplies a separate expectation-zero identity $-K(\Delta f_j+2g\cdot\nabla f_j)$. For the determinant contribution use the remainder after all smooth or cusp-bearing scalar terms. Their sum equals the raw pinned balance sample by sample. [Diagnostics](diagnose.py) omit successive blocks in the scalar evaluator and reconstruct these terms, including the entire nonlinear dependence within each gate. The code also estimates autocorrelation and batch errors and checks every coordinate of the log gradient plus the full gradient trace at the first point and the extrema of both balances. These identities probe sampling and derivative consistency. They do not authorize a posteriori shifts of the energy.
 
 The [broader shift test](wide.py) uses an independent displacement mixture with widths 1.18 and 2.36 times the original width and probabilities .84, .13 and .03 for the two wrapped Gaussians and uniform component. Its left, center, right anchor masses are .15, .70, .15. The new estimates on each job share all physical coordinates with the old estimates. Quote the paired change separately and count the job only once in absolute energies.
+
+## Matched score checks and sampling uncertainty
+
+[Matched flux](matchflux.py) uses the pinned measures of two fits or twists. With fraction $g$ of the draws from B and $f=1-g$, solve for the offset c in $p=\mathrm{logistic}(2\log |B/A|-c)$ so that $\bar p=g$. The offset absorbs the unequal stratum mass. The A and B expectations are $a=\overline{(1-p)u}/f$ and $b=\overline{pv}/g$. Put $w=p(1-p)$ and $h=(p-g)/\bar w$. Linearizing both ratios and the offset equation gives influences
+
+$$
+ I_a=((1-p)(u-a)+h\overline{w(u-a)})/f,
+ \qquad I_b=(p(v-b)-h\overline{w(v-b)})/g.
+$$
+
+Take differences before computing chain and batch errors, keeping job fractions fixed. Each comparison is a separate solve. Overlap is $\bar w/(fg)$. The pinned pair flux uses the full pair log factor, including its cusp. It has no reason to track the absolute projected energy. [Reevaluation](bankcheck.py) separately samples one point from every chain and checks its pinned local energy and pinned balance against the currently stored fit.
+
+The alternative HMC schedule uses PCG64DXSM and draws a step independently in each chain at every refresh. It is uniform about the specified step with the specified relative half-width. That step is fixed over the entire trajectory. Every kick and drift has unit Jacobian even for a clipped force, and velocity reversal inverts the trajectory. With a full Metropolis test every component preserves the desired distribution. The initial round-trip test exercises the vector of step sizes. The default schedule retains Philox and a fixed step. The new repeat changes multiple aspects together, so cannot identify a cause of a bad split.
+
+## Testing the density scaling assumption
+
+Let $L(r)$ be the saving of the density response over the square-root amplitude law. Both parameter paths coincide at 32. The first-order contribution to $[L(33)-L(31)]/2$ is $-2b_{32}^T(\delta w_{33}-\delta w_{31})/2$, using the half gradient at the reference. An exact stationary point would remove this term. Odd curvature, shared training error and finite steps also matter. [report30.py](report30.py) compares the observed odd component with the in-sample linear prediction, making no independence claim. Its winding check uses the same final twist 10 for both sizes and rescales the measured 64 cost by the squared ratio of the physical spiral wavevectors. The norm adjustment, spin projection and changing spatial correlations can all change this coefficient.

@@ -1,5 +1,7 @@
 # Transferring electron-gas correlations between 2D and 3D
 
+**[Q-06 findings, matching the polarized crystal and fluid](day/findings.md)** · [Full 30–33 scan](day/scan.md) · [Independent CPU repeats](day/handoff.md)
+
 **[Independent BCC54 verification and triangular-crystal tests](day/README.md)** · [Derivations and CPU estimators](day/method.md)
 
 **[New BCC54 energies, charge correlations and 128-electron sampling](follow/README.md)** · [Releasing the polarized nodes](release/README.md) · [Spin and momentum projection](release/method.md)

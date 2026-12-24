@@ -18,7 +18,12 @@ def combine(terms, p):
 
     def pair(a, b):
         w = coef[a, 0] * coef[b, 2] / den
-        return np.c_[w, 0.5 * w * (terms[a, 0, :, 2] + terms[b, 2, :, 2])]
+        wt = 0.5 * w * (terms[a, 0, :, 2] + terms[b, 2, :, 2])
+        if terms.shape[-1] == 3:
+            return np.c_[w, wt]
+        # Endpoint gradients have already been multiplied by sqrt(K).
+        cross = (terms[a, 0, :, 3:] * terms[b, 2, :, 3:]).sum(1)
+        return np.c_[w, wt, wt - w * cross]
 
     return (
         np.stack([pair(0, 0) + pair(1, 1), pair(0, 1) + pair(1, 0)], axis=1)
@@ -26,7 +31,7 @@ def combine(terms, p):
     )
 
 
-def test(key, seed):
+def test(key, seed, kinetic=False):
     start = time.monotonic()
     d = data(key)
     assert d["valid"]
@@ -61,7 +66,10 @@ def test(key, seed):
             for i in [-1, 0, 1]:
                 pos = z + (i - anchor[sl, None, None]) * u[sl, None, :] * 0.5
                 v = s.ev(pos, int(i != 0))
-                q.append(np.c_[v[:, :2], s.kinetic(v)])
+                el = np.c_[v[:, :2], s.kinetic(v)]
+                if kinetic:
+                    el = np.c_[el, np.sqrt(s.K) * v[:, 5:]]
+                q.append(el)
             a.append(q)
         f = np.array(a)
         val = combine(f, p[sl])
@@ -69,10 +77,10 @@ def test(key, seed):
             symmetry = abs(combine(f[::-1], p[sl]) - val).max()
             assert symmetry < 1.0e-7
         values.append(val)
-    v = np.vstack(values).reshape(*X.shape[:2], 2, 2)
+    v = np.vstack(values).reshape(*X.shape[:2], 2, 3 if kinetic else 2)
     v[:, :, 1] *= m - 1
     v[:, :, :, 1] += v[:, :, :, 0] * (Y[:, :, 1] - Y[:, :, 2])[:, :, None]
-    a, b = v.sum(2).transpose(2, 0, 1)
+    a, b = v.sum(2)[:, :, :2].transpose(2, 0, 1)
 
     def ratio(b, a):
         y = b.sum(1)
@@ -110,6 +118,12 @@ def test(key, seed):
         peakKiB=resource.getrusage(0).ru_maxrss,
         symmetry=symmetry,
     )
+    if kinetic:
+        from diagnose import batches
+
+        result["balance"] = stat(ratio(v[:, :, :, 2].sum(2), a))
+        result["blocks"] = batches(influence)
+        assert np.isfinite(v).all()
     # Keep remeasured weights for phase observables, including signs. Do not
     # divide by tiny individual denominators to create a new local energy.
     np.savez("work/day/paired_" + key + ".npz", x=X, rows=np.stack([a, b], axis=2))

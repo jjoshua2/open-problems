@@ -15,16 +15,28 @@ def leap(s, x, v, z, step, leaps):
         v = step * z[:, 5:]
         return v if s.original else np.clip(v, -1.5, 1.5)
 
+    dx = step[:, :, None] if np.ndim(step) else step
     v = v + kick(z)
     for i in range(leaps):
-        x = x + step * v.reshape(x.shape)
+        x = x + dx * v.reshape(x.shape)
         z = s.ev(x)
         v = v + (1 if i == leaps - 1 else 2) * kick(z)
     return x, -v, z
 
 
-def sample(s, seed, chains, burn, count, step, leaps):
-    rng = np.random.Generator(np.random.Philox(seed))
+def sample(s, seed, chains, burn, count, step, leaps, jitter=0.0):
+    assert 0 <= jitter < 1
+    rng = np.random.Generator(
+        np.random.PCG64DXSM(seed) if jitter else np.random.Philox(seed)
+    )
+
+    def interval():
+        # Exogenous, independent of the endpoints. Each trajectory uses
+        # one constant step per chain for all drifts and both half kicks.
+        if jitter:
+            return step * rng.uniform(1 - jitter, 1 + jitter, (chains, 1))
+        return step
+
     if hasattr(s, "start"):
         x = s.start(rng, chains)
     else:
@@ -37,15 +49,16 @@ def sample(s, seed, chains, burn, count, step, leaps):
         x[::2] = s.redraw(x[::2], rng)[0]
     z = s.ev(x)
     t = rng.normal(size=z[:, 5:].shape)
-    l = leap(s, x, t, z, step, leaps)
-    xr, tr, _ = leap(s, *l, step, leaps)
+    h = interval()
+    l = leap(s, x, t, z, h, leaps)
+    xr, tr, _ = leap(s, *l, h, leaps)
     rev = max(abs(xr - x).max(), abs(tr - t).max())
     assert rev < 1.0e-6, rev
     rates = np.zeros((3, 2))
     bank = []
     for i in range(-burn, count):
         v = rng.normal(size=z[:, 5:].shape)
-        y, r, u = leap(s, x, v, z, step, leaps)
+        y, r, u = leap(s, x, v, z, interval(), leaps)
         lr = 0.5 * ((v - r) * (v + r)).sum(1)
 
         def accept(mode):
@@ -212,10 +225,13 @@ def run(a):
     s.original = a.original
     start = time.monotonic()
     if a.mala:
+        assert not a.jitter
         x, acc = s.draw(a.seed, a.chains, a.burn, a.count, a.leaps, a.step)
         rev = None
     else:
-        x, acc, rev = sample(s, a.seed, a.chains, a.burn, a.count, a.step, a.leaps)
+        x, acc, rev = sample(
+            s, a.seed, a.chains, a.burn, a.count, a.step, a.leaps, a.jitter
+        )
     draw = time.monotonic() - start
     print(name, "draw", draw, acc, flush=True)
     rows, b, checks = project(s, x, a.seed + 5000000)
@@ -265,6 +281,7 @@ if __name__ == "__main__":
     for k, d in dict(tw=0, count=512, burn=500, chains=16, leaps=5, rs=32).items():
         p.add_argument("--" + k, default=d, type=int)
     p.add_argument("--step", type=float, default=0.124)
+    p.add_argument("--jitter", type=float, default=0.0)
     p.add_argument("--spin", default="pure")
     p.add_argument("--fit")
     p.add_argument("--original", action="store_true")

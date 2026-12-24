@@ -90,6 +90,22 @@ class Basis:
         self.lib.argtypes = [I, I, I, V, V, V, I, I, V, V, V, V, V]
         self.lib.restype = None
 
+    def expand(self, w, full):
+        """Lift evaluated coefficients onto the unrestricted symmetry mesh."""
+        assert full.n == self.n and np.array_equal(full.g, self.g)
+        value = {}
+        for (j, *term), c in zip(self.term, self.coef):
+            t = tuple(term)
+            value[t] = value.get(t, 0.0) + w[j] * c
+        v = np.full(len(full.names), np.nan)
+        for (j, *term), c in zip(full.term, full.coef):
+            a = value.pop(tuple(term)) / c
+            if np.isfinite(v[j]):
+                assert abs(v[j] - a) < 1e-10
+            v[j] = a
+        assert not value and np.isfinite(v).all()
+        return v
+
     def ev(self, x, w=None):
         x = np.ascontiguousarray(x, float).reshape(-1, self.n * 2)
         if w is not None:

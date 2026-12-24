@@ -14,7 +14,7 @@ from densities import Basis
 
 class Gas(State):
     def __init__(self, n, tw, spin, fit=None, rs=32):
-        super().__init__(n, "fixed", rs, tw)
+        super().__init__(n, "fixed", rs, tw if n == 128 else 0)
         self.up = {"gasP": n, "gasH": 3 * n // 4, "gasS": n // 2}[spin]
         self.domain = self.elastic = None
         self.spin = spin
@@ -73,7 +73,11 @@ class Gas(State):
             assert not p[i:j].any()
         assert self.up == p[99] and p[0] == 0 and p[104] == int(self.up == n)
         np.testing.assert_array_equal(p[73:81], p[81:89])
-        lib(self, f"./work/day/gas{n}.so")
+        self.suffix = ""
+        if fit and "ceiling" in d:
+            assert (n, d["ceiling"], d["inverseWidth"]) == (128, -7.5, 2.0)
+            self.suffix = "cap"
+        lib(self, f"./work/day/gas{self.suffix}{n}.so")
 
     def ev(self, x, mode=0):
         z = State.ev(self, x, mode)
@@ -121,7 +125,9 @@ def measure(a):
     s.attempts = None
     if not a.legacy:
         s.start = s.guarded
-    X, accept, rev = sample(s, a.seed, a.chains, a.burn, a.count, a.step, a.leaps)
+    X, accept, rev = sample(
+        s, a.seed, a.chains, a.burn, a.count, a.step, a.leaps, a.jitter
+    )
     elapsed = time.monotonic() - start
     print(a.name, "draw", accept, elapsed, flush=True)
     vals = []
@@ -177,6 +183,7 @@ if __name__ == "__main__":
     for k, d in dict(tw=0, count=1248, burn=950, chains=16, leaps=6, rs=32).items():
         p.add_argument("--" + k, type=int, default=d)
     p.add_argument("--fit")
+    p.add_argument("--jitter", type=float, default=0.0)
     p.add_argument("--legacy", action="store_true")
     p.add_argument("--step", type=float, default=0.096)
     measure(p.parse_args())

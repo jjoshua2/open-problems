@@ -4,7 +4,7 @@ import subprocess
 from compile2 import replace, source
 
 
-def build(n):
+def build(n, capped=False):
     s = source(n)
     i = s.index("    double cut=n==128?")
     j = s.index("    if(!integrate(order,grid", i)
@@ -34,9 +34,13 @@ def build(n):
     s = replace(s, "(i<m?0.:1.)-t", "1.", 2)
     s = replace(s, "(i/D<m?0.:1.)-t", "1.")
     s = replace(s, "s=(i<m)==(j<m)?1.:-1.,grad", "s=1.,grad")
+    suffix = "cap" if capped else ""
+    if capped:
+        from ceiling import patch
+        s = patch(s)
     subprocess.run(
         "/usr/bin/g++ -Irelease -std=c++17 -O3 -march=native -fopenmp -fno-math-errno -shared -fPIC -x c++ - -lopenblas -o".split()
-        + [f"work/day/gas{n}.so"],
+        + [f"work/day/gas{suffix}{n}.so"],
         input=s,
         text=True,
         check=True,

@@ -1,0 +1,17 @@
+{
+ "n": 64,
+ "tw": 1,
+ "spin": "gasP",
+ "S": 32.0,
+ "free": 1110.0074234245865,
+ "occupationGap": [
+  0.08538697880149404,
+  null
+ ],
+ "freeLog": 1.4210854715202004e-13,
+ "freeKinetic": 0.0,
+ "kineticFD": 7.974855343996346e-08,
+ "potential": 7.421476766467094e-10,
+ "raising": 0.0,
+ "translateSwapWrap": 1.1368683772161603e-13
+}

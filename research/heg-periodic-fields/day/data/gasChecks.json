@@ -65,7 +65,7 @@
   "kineticFD": 1.5313358220359063e-07,
   "potential": 7.166818249970675e-10,
   "raising": 8.137480080375375e-15,
-  "translateSwapWrap": 0.0
+  "translateSwapWrap": 1.1368683772161603e-13
  },
  {
   "n": 128,
@@ -82,7 +82,7 @@
   "kineticFD": 8.225104625170232e-08,
   "potential": 5.427864380180836e-09,
   "raising": 6.94431507175539e-14,
-  "translateSwapWrap": 0.0
+  "translateSwapWrap": 2.2737367544323206e-13
  },
  {
   "n": 128,
@@ -116,7 +116,7 @@
   "kineticFD": 1.4091245531533403e-07,
   "potential": 7.166818249970675e-10,
   "raising": 3.2664228133697956e-14,
-  "translateSwapWrap": 0.0
+  "translateSwapWrap": 1.1368683772161603e-13
  },
  {
   "n": 128,
