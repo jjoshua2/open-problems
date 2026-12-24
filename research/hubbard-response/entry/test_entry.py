@@ -7,6 +7,6 @@ def cmp(c,v):
     global w,bad; l,s=ref(c); w=max(w,abs(v.real-l).max()); bad+=(np.cos(v.imag)*s<0).sum()
 for k in range(120):
     for z in range(nc): move(x,z)
-    n=(x&1).sum(1); assert (n==42).all() and ((x>>1).sum(1)==42).all(); v=lp(to(x))
+    n=(x&1).sum(1); assert (n==st.N[0]).all() and ((x>>1).sum(1)==st.N[1]).all(); v=lp(to(x))
     if k%6==0: cmp(x,v)
 con=np.repeat(x[:3],40,0); [move(con,z) for z in range(len(con))]; cmp(con,lp(to(con))); print("max |d log psi| (float32 features)",w,"sign errors",bad)
