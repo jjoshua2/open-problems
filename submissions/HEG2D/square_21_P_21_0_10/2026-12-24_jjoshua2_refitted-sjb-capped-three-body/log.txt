@@ -1,0 +1,38 @@
+Own sampling log, X-refit-21p10-muse (Muse, Muse Spark 1.3, Muse), 2026-12-24.
+No full verifier run; numbers below are our own direct sampling.
+
+Sampler: all-electron Metropolis, step adapted in warm-up to acceptance ~0.45,
+thin 10 steps between samples unless stated, 128 chains for confirmation.
+Evaluator: own C code (kernel.c in the code folder), local energy with
+analytic gradient/Laplacian and 2D Ewald sum. Starting weights: patunz
+listed-state checkpoint for this cell (u_par, eta_par, p; c3 = 0, cap 0.5).
+
+Round 1 bank (starting weights, 64 chains x 128, thin 5, 8,192 samples):
+  E = -85368.89 +- 18.13 uHa/e (chain-mean SE), local-energy sd 546.7
+  SR step ridge 0.3, trust radius 0.06, exact-reweighted E = -85408.3 uHa/e
+  (radius 0.15 gained only ~3 uHa/e; radius >= 0.3 was worse)
+Round 2 bank (round-1 weights, 128 chains x 128 fresh samples):
+  E = -85415.51 +- 6.52 uHa/e, sd 432.1
+  small p+c3 SR step (ridge 3, radius 0.02) reweighted gain ~1.6 uHa/e;
+  larger steps plateaued or were worse. Cap 0.25/0.75/1.0/uncapped at
+  round-1 weights changed the reweighted energy negligibly.
+
+Fresh confirmation (128 chains x 256 = 32,768 samples each,
+seeds 20261225 final / 20261226 base):
+  refitted:  E = -85413.58 +- 4.41 uHa/e, sd 428.4, ESS ~10845,
+             split R-hat E_loc 1.010, log|psi| 1.027, acceptance 0.455,
+             halves -85406.56 / -85420.60
+  base:      E = -85375.51 +- 5.87 uHa/e, sd 536.1, ESS ~8200,
+             split R-hat E_loc 1.015, log|psi| 1.032, acceptance 0.449
+  direct gain 38.07 +- 7.35 uHa/e
+  paired reweighted gain from refitted samples 28.44 +- 4.57 (ESS fraction 0.983)
+  paired reweighted gain from base samples 32.67 +- 3.96 (ESS fraction 0.984)
+  margin vs listed -85387.7 uHa/e: 25.9 uHa/e = 5.9 chain SE
+Gate (fresh direct below listed by >2-3 SE, R-hat, compression/crowded,
+parity, clean export): passes on own sampling.
+
+Export checks: state-equation parity 2.1e-12 (128 configs, signs match);
+periodicity/translation/antisymmetry ~2e-14; cusp du/dr(0)=1/3;
+crowded-start initial log|psi| mean -519 (max -472) vs ordinary ~15,
+dissolves to E -85404.7 uHa/e; squeeze log|psi| means -91.5/-21.6/5.6
+vs ordinary 14.5, finite local energies (see README.md).
