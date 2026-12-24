@@ -22,3 +22,20 @@ pr: none
 **Worth retrying under other conditions?** Yes: rerun VMC of it14 with more samples, finish the verifier, then smaller SR steps with three-body terms added slowly, and warm-start the other rs.
 
 **Does it replace anything?** No.
+
+
+## Follow-up 2026-12-24 07:14-08:05 ET (Hubbard)
+
+Branch hubbard-x-bcc27-polarized-records-20261224, commit 1191ba94d81c39bbfd4be64935af499e5a2a98d9.
+
+**Result:** the rs 30 gain reported at the last checkpoint was wrong. Our local energy (`make_local`) had an extra factor 1/2 on the kinetic energy: it computed -0.5 * C.K, and C.K = 5e5/N/rs^2 already contains the 1/2. The bare-Slater check used jax.hessian, not `make_local`, so it did not catch this.
+
+Verifier v1.14.3, seed 1, on bcc27_rs30_it14.npz (packaged/score_rs30_seed1.json): E = -21354.2 +- 16.7 uHa/e against listed -22541(5). status fail, qualified false. It stopped on the time cap (`--max-hours 0.2`) after 16,384 of 65,536 samples. R-hat warn (1.037), ess warn. Physics gates `kinetic_paths` fail and `continuity` fail (4.39e-5 > 1e-6).
+
+Evidence for the bug: on the same configurations, the verifier's revrev kinetic energy was exactly 2.00000 times ours, and the potentials agreed. After the fix, our local energy matches the verifier's to 3e-11.
+
+Own VMC with the fixed energy (uHa/e): cusp only -20915.5 +- 59.6; it13 -21113.2 +- 52.8; it14 -21370.2 +- 35.8 (crowded 0.3: -21344.2 +- 52.0; crowded 0.15: -21345.4 +- 46.6); it15 -21108.8 +- 45.6. it14 is genuinely about 260 below its neighbours, but it is about 1170 above the listed value. Evidence: our own sampling plus our own verifier run.
+
+The continuity failure comes from small jumps of log|psi| on the minimum-image switch planes, which reach the determinant through backflow. These jumps also spoil the finite-difference kinetic energy.
+
+rs 50: 40 rounds of damped SR from it14 (train_d.py), run with the buggy kinetic energy. Training energy stayed near -14400 (listed -14478). Not re-evaluated. rs 70, 90 and 10 not started.
