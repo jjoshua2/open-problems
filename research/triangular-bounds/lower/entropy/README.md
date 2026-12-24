@@ -67,7 +67,7 @@ At the optimum all of these stand still:
 
     L <- ln rho_B,   X_j <- X_j + a T (ln rho_{R_j} - ln rho_{h_j(R_j)}),   ln T <- ln T - b (S(rho_C) - S(rho_B)).
 
-The search moves them together, in single precision, about 60 rounds of 8 seconds. The code is in `../../search/entropy/`.
+The search moves them together, in single precision, 30 to 40 rounds of 6 seconds on 4 cores (with `exchange.so`). The code is in `../../search/entropy/`: `search.py`, then `store.py` for the data file.
 
 The iteration for L is slow for one reason: a change of L by a symmetric operator on the inner sites (the sites that no symmetry of C takes to c) nearly reproduces itself. Without quantum
 fluctuations it would do so exactly. Anderson acceleration stalls on these many slow directions. The heavy-ball method, L <- L + 2.9 (ln rho_B - L) + 0.5 (L - last L), settles them in
