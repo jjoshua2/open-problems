@@ -13,8 +13,14 @@ PW = np.array([.34, .48, .68, .95, 1.35, 1.9, 2.7])      # pair / backflow Gauss
 FW = np.array([.48, .68, .95, 1.35])                     # three-body widths
 
 def minimg(C, d):
+    """True nearest lattice image (2026-12-24 fix): rounding fractional coordinates picks the image inside the
+    centred primitive parallelepiped, whose faces lie at 0.71 * (nearest lattice length / 2) for this bcc cell, so the
+    image switched inside the cutoff radius and psi jumped. Here all 27 neighbour images are compared."""
     f = d @ C.Ainv
-    return (f - jnp.round(f)) @ C.A
+    d = (f - jnp.floor(f)) @ C.A      # wrap into the primitive cell first, so inputs outside the cell (twist gate) work
+    cand = d[..., None, :] - C.IMGS
+    k = jnp.argmin((cand ** 2).sum(-1), axis=-1)
+    return jnp.take_along_axis(cand, k[..., None, None], axis=-2)[..., 0, :]
 
 class Cell:
     def __init__(s, rs, nsh=8, lat="bcc"):
@@ -25,7 +31,10 @@ class Cell:
         s.B = 2 * np.pi * np.linalg.inv(s.A).T                     # rows reciprocal vectors (1/rs units)
         s.L = abs(np.linalg.det(s.A)) ** (1 / 3)
         mm = np.array(list(itertools.product(range(-2, 3), repeat=3)), float) @ s.A
-        ll = np.linalg.norm(mm, axis=1); s.dnn = ll[ll > 1e-9].min(); s.RC = 0.98 * s.dnn / 2                  # cube-equivalent side
+        ll = np.linalg.norm(mm, axis=1); s.dnn = ll[ll > 1e-9].min(); s.RC = 0.95 * s.dnn / 2
+        s.IMGS = np.array(list(itertools.product((-1, 0, 1), repeat=3)), float) @ s.A
+        s.RINS = s.dnn / 2                      # inradius of the bcc Wigner-Seitz cell = half shortest lattice vector
+        s.RCUT = 0.95 * s.RINS                  # all real-space pair terms vanish C2 here                  # cube-equivalent side
         s.K = 5e5 / N / rs ** 2                                   # kinetic prefactor for uHa/e
         s.eye = np.eye(N); s.off = 1 - s.eye
         ku, kd, s.open = cn.occupied_k(cell)
@@ -72,8 +81,8 @@ B_CUSP = float(os.environ.get("BCUSP", 2.0))
 def cusp_pair(C, P, R):
     # repulsive parallel-spin cusp: d u / d r -> +1/4 (in bohr) as r -> 0; in rs units slope rs/4.
     b = B_CUSP
-    t = jnp.minimum(2 * R / C.L, 1.) ** 2
-    cut = jnp.where(2 * R / C.L < 1., (1 - t) ** 3, 0.)
+    t = jnp.minimum(R / C.RCUT, 1.) ** 2
+    cut = jnp.where(R < C.RCUT, (1 - t) ** 3, 0.)
     return -P["cusp"] * C.rs / (4 * B_CUSP) * jnp.exp(-b * R) * cut
 
 def cap(a, c):
@@ -152,7 +161,7 @@ def make_local(C):
             return acc[0] + hr[j], acc[1] + hi[j]
         lr, li = jax.lax.fori_loop(0, n, body, (0.0, 0.0))
         g = gr + 1j * gi
-        T = -0.5 * C.K * (lr + 1j * li + (g * g).sum())
+        T = -C.K * (lr + 1j * li + (g * g).sum())   # fixed 2026-12-24: C.K already holds the 1/2; the extra 0.5 halved the kinetic energy
         V = 1e6 / N * vpot(z * C.rs)
         return T + V, lp
     return one

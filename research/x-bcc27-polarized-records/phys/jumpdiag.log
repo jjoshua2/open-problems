@@ -1,0 +1,22 @@
+2.881e-04 (34, 2, 'ws') logpsi 5.5351 5.5348 dphase 9.42e-12
+2.881e-04 (34, 25, 'ws') logpsi 5.5348 5.5351 dphase 1.13e-12
+1.750e-04 (34, 19, 'ws') logpsi 5.5349 5.5350 dphase 6.23e-12
+1.750e-04 (34, 8, 'ws') logpsi 5.5350 5.5349 dphase 3.33e-12
+1.391e-05 (42, 10, 'ws') logpsi -0.1982 -0.1982 dphase 8.77e-13
+1.391e-05 (42, 17, 'ws') logpsi -0.1982 -0.1982 dphase 1.57e-12
+1.180e-05 (147, 13, 'ws') logpsi 10.2138 10.2138 dphase 1.55e-14
+1.180e-05 (147, 14, 'ws') logpsi 10.2138 10.2138 dphase 4.53e-14
+scan ws i j 6 5
+-1e-02 log|psi| 10.516532 phase -1.570796 min pair dist 0.6021 npair<rc 15
+-1e-03 log|psi| 8.270065 phase -1.570796 min pair dist 0.5986 npair<rc 15
+-1e-04 log|psi| 6.427187 phase -1.570796 min pair dist 0.5983 npair<rc 15
+-1e-05 log|psi| 5.669534 phase -1.570796 min pair dist 0.5982 npair<rc 15
+-1e-06 log|psi| 5.549262 phase -1.570796 min pair dist 0.5982 npair<rc 15
+-1e-07 log|psi| 5.536399 phase -1.570796 min pair dist 0.5982 npair<rc 15
++0e+00 log|psi| 5.534959 phase -1.570796 min pair dist 0.5982 npair<rc 15
++1e-07 log|psi| 5.533518 phase -1.570796 min pair dist 0.5982 npair<rc 15
++1e-06 log|psi| 5.520450 phase -1.570796 min pair dist 0.5982 npair<rc 15
++1e-05 log|psi| 5.379417 phase -1.570796 min pair dist 0.5982 npair<rc 15
++1e-04 log|psi| 4.714963 phase 1.570796 min pair dist 0.5982 npair<rc 15
++1e-03 log|psi| 8.130110 phase 1.570796 min pair dist 0.5978 npair<rc 15
++1e-02 log|psi| 10.493792 phase 1.570796 min pair dist 0.5945 npair<rc 15

@@ -1,0 +1,53 @@
+{
+ "rs": 30.0,
+ "params": "phys/test_old_it14.npz",
+ "nsamp": 128,
+ "gates": [
+  {
+   "name": "continuity",
+   "value": 1.3004819461079304e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.532490159487274,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 48.36 bohr, times 48.36 bohr (max 1000)"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 4.646452413307346e-08,
+   "pass": true,
+   "mean_gap": 7.133066359799045e-10,
+   "mean_limit": 1e-06,
+   "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 128 samples: each within rtol 0.001 (largest 4.65e-08); mean 0.07394256 vs 0.07394256, gap 7.13e-10 (limit 1.00e-06: 0.1 of the error bar 0.00e+00)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.0036403376740217,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.07394256 vs mean 1/2 |grad log psi|^2 0.08195488 (difference -8.01e-03 +- 7.98e-03)"
+  },
+  {
+   "name": "compression",
+   "value": 3.609946799810166,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 8 samples of each of 16 chains; largest B 3.61 (electron 25 to 11 x 0.5)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.4210854715202004e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 0.3879613392903636,
+   "pass": false,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "boundary_jump_max": 4.948664195936203e-05
+}

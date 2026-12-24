@@ -1,0 +1,2 @@
+revrev n 32 verifier mean -21178.50 our mean -21178.50 diff mean 3.64e-12 max|diff| 1.49e-10
+fdpsi n 32 verifier mean -21178.50 our mean -21178.50 diff mean -5.27e-05 max|diff| 0.00169

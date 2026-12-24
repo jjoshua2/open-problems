@@ -1,0 +1,3 @@
+kinetic_paths PASS reverse-over-reverse Hessian trace vs finite differences of psi on 64 samples: each within rtol 0.001 (largest 3.99e-08); mean 0.07440470 vs 0.07440469, gap 2.49e-09 (limit 1.00e-06: 0.1 of the error bar 0.00e+00)
+kinetic_estimators PASS mean -1/2 (lap + grad^2) log psi 0.07440470 vs mean 1/2 |grad log psi|^2 0.07220032 (difference +2.20e-03 +- 6.69e-03)
+peak RSS MB 792

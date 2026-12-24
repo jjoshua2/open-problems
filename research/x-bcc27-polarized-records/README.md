@@ -59,3 +59,53 @@ it14 really is about 260 uHa/e below it13 and it15, but every state is above the
 The small jumps behind the continuity failure sit on the minimum-image switch planes: log|psi| jumps by up to 6e-3 on random configurations (smooth6.py), and the determinant sees the jump through backflow (smooth6.py). On |psi|^2 samples the jumps are <= 2.4e-5 (jumps.py). These jumps also spoil the finite-difference kinetic energy (kincmp.py, outl.py).
 
 rs 50: train_d.py (damped SR, damp 0.05, CAP 0.008, 16 MH re-equilibration sweeps, cusp and three-body frozen), warm start from it14, 40 rounds (rs/d50.log). This ran with the buggy kinetic energy, and the training energy stayed near -14400 (listed -14478). Not evaluated with the fixed energy. rs 70, 90, 10 and the crystal-orbital test were not started.
+
+## Follow-up, 2026-12-24 08:04-08:42 ET: boundary continuity fixed; rs 30 SR run did not improve
+
+### Cause of the boundary jumps
+The minimum image was taken by rounding fractional coordinates. That picks the image inside the centred primitive
+parallelepiped, whose faces for this bcc cell are at 2.154 rs units, while half the nearest lattice vector (the
+Wigner-Seitz inradius) is 2.638. The cutoffs (RC 2.586 and the cusp cutoff L/2 = 2.418) reached past 2.154, so pair
+terms were nonzero where the image switched. The fix in `bcc27.py`: wrap the displacement into the primitive cell, then
+take the nearest of the 27 neighbour images (checked equal to a 729-image search on 1e5 random displacements), and taper
+every real-space pair term (cusp Jastrow, pair Jastrow, backflow envelope, three-body envelope) with (1-(r/rc)^2)^3,
+rc = 0.95 x 2.6383 = 2.5064. The old code is kept as `bcc27_old_fracround.py`.
+
+### Checks before training (verifier v1.14.3 gate code, seed 1)
+Boundary-jump test (`gatecheck.py`): max |d psi| / max|psi| across 2700 crossings of the parallelepiped faces and the
+WS faces, at offsets 1e-6, 1e-8, 1e-10:
+| state | 1e-6 | 1e-8 | 1e-10 |
+|---|---|---|---|
+| old code, it14 parameters | 3.780e-4 | 3.764e-4 | 3.764e-4 (a real jump) |
+| new code, it14 parameters | 1.095e-5 | 1.095e-7 | 1.095e-9 (falls with the offset: continuous) |
+| new code, it14 + random three-body terms | 2.752e-5 | 2.752e-7 | 2.752e-9 (continuous) |
+The extrapolated jump is below 1e-10 in both new-code cases.
+
+Verifier gates on the new code:
+- it14 parameters: continuity PASS 1.67e-11, gradient PASS 3.58, antisymmetry PASS, twist PASS 1.1e-12;
+  kinetic_paths PASS (largest relative 3.99e-8, mean gap 2.5e-9), kinetic_estimators PASS (`kincheck.py`, 64 samples).
+- it14 + three-body: continuity PASS 3.47e-11, gradient PASS 8.05, antisymmetry PASS, twist PASS;
+  kinetic_paths PASS (largest relative 4.59e-8), kinetic_estimators PASS.
+- Local energy: `make_local` equals the verifier's revrev local energy to 1.5e-10 uHa/e on 32 configurations
+  (means -21178.50 both), and the verifier's fdpsi energy agrees to 0.0017 at most (`eloc_check.py`).
+Note: the earlier verifier continuity value 4.39e-5 was measured on sampled paths; on the 16 uniform configurations
+used here the old code also passes the continuity gate (1.67e-11), so the direct switch-plane test above is the check
+that separates the two versions.
+
+### rs 30 training with the smooth ansatz (`train_sr.py`)
+SVD-truncated damped SR: S eigenmodes below 1e-3 of the largest dropped, damp 0.03, CAP 0.01 on the 99.9th percentile
+of |d log|psi||, reweighted line search (scales 1, 1/2, 1/4, 1/8; accept if ESS > 0.5 and the reweighted energy is
+below the current mean), 16 chains x 8 draws, start = old it14 parameters. 8 rounds (`sr/t30.log`):
+training energies -21430, -21476, -21477, -21358, -21406, -21400, -21376, -21274 uHa/e (+-100 to 130).
+No improvement. Only 8 of 65 modes survive the 1e-3 cut, and the raw SR direction changes log|psi| by about 2000-3000
+at its 99.9th percentile, so the cap shrinks every step to about 3e-6 to 6e-6 and the parameters hardly move.
+The three-body parameters start at zero, where their gradients vanish (the three-body term is quadratic in them), so
+they stay near zero (0.001). Peak RSS of this run was about 1.9 GB, above the 1.3 GB target.
+The start itself, old it14 parameters under the new distances, gives about -21180 uHa/e (eloc_check), above the listed
+-22541(5).
+
+Not done: independent VMC and crowded starts of a trained state (none improved), rs 50, 70, 90, 10, crystal orbitals,
+verifier score of a new state. No record beaten.
+
+Next: rescale the SR direction (for example by parameter standard deviations, or a larger cap with the line search
+rejecting bad steps), start three-body parameters away from zero, and keep RSS down (fewer draws).

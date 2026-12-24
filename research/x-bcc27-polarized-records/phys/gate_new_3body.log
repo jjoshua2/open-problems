@@ -1,0 +1,7 @@
+continuity PASS 3.473e-11
+gradient PASS 8.051e+00
+antisymmetry PASS 5.507e-13
+twist PASS 1.123e-12
+eps 1e-06: max |d psi|/max|psi| across 2700 switch-plane crossings: 2.752e-05; median 3.902e-07
+eps 1e-08: max |d psi|/max|psi| across 2700 switch-plane crossings: 2.752e-07; median 3.902e-09
+eps 1e-10: max |d psi|/max|psi| across 2700 switch-plane crossings: 2.752e-09; median 3.902e-11
