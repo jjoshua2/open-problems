@@ -1,7 +1,7 @@
 import numpy as np, heg, time, sys
 n=int(sys.argv[1]); rs=float(sys.argv[2]); g=heg.Gas(n,rs); r=np.random.default_rng(1); z=np.load('/home/claude/w/p66_10.npz'); th=g.carry(z,66,10.)
 print('nf',g.nf,'free',len(th),'ew',)
-th[g.lab=='T']=r.normal(size=36)*1e-3/ g.Lc**2; th[g.lab=='ps']=.01*r.normal(size=g.ns); g.set(th)
+th[g.lab=='T']=r.normal(size=36)*1e-1/ g.Lc**2; th[g.lab=='ps']=.01*r.normal(size=g.ns); g.set(th)
 X=g.start(4,3); x=X[0]; l,gr=g.grad(x); h=1e-4*rs
 i=r.choice(3*n,12); fd=[]
 for a in i:

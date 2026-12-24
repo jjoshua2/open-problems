@@ -1,0 +1,76 @@
+# python entry.py N RS [CODE_SHA] : writes the entry folder (code side) and the submission folder from runs/v_N_RS_s1.json, _s2.json
+import re,sys,json,os,hashlib,numpy as np,subprocess
+n,rs=int(sys.argv[1]),sys.argv[2]; sha=sys.argv[3] if len(sys.argv)>3 else 'PIN_SHA'; m=n//2; cell=f'sc_{n}_P_{m}_{m}_{rs}'; root='/home/claude/q14b/research/heg3d-cubes/claude-q14/entries/'+cell; sub=f'/home/claude/q14/sub/{cell}'; os.makedirs(sub,exist_ok=True)
+if not os.path.exists(root+'/params.npz'): subprocess.run([sys.executable,'pack.py',f'runs/{os.environ.get("RUN","c")}{n}_{rs}.npz',str(n),rs,root],check=True)
+a,b=[json.load(open(f'runs/v_{n}_{rs}_s{k}.json')) for k in (1,2)]; E=np.array([a['energy_per_site'],b['energy_per_site']]); s=np.array([a['sigma_per_site'],b['sigma_per_site']]); w=1/s**2; e=(E@w)/w.sum(); se=w.sum()**-.5; bar,sb=json.load(open('bars.json'))[f'{n}_{rs}']
+gate=lambda c,k:next(g for g in c['gates']+c['physics_gates'] if g['name']==k); warns=[[g['name'] for g in c['gates']+c['physics_gates'] if g.get('status')=='warn'] for c in (a,b)]; fails=[[g['name'] for g in c['gates']+c['physics_gates'] if g.get('status')=='fail' or g.get('pass') is False] for c in (a,b)]
+assert a['qualified'] and b['qualified'],(fails,warns); z=(E[0]-E[1])/np.hypot(*s); f=lambda v,q:f'{v*1e6:.1f} +- {q*1e6:.1f}'; csum=hashlib.sha256(open(root+'/params.npz','rb').read()).hexdigest(); ns=a['n_samples']+b['n_samples']
+paths=min(int(re.search(r'on (\d+) samples',gate(c,'kinetic_paths')['detail']).group(1)) for c in (a,b)); extra=json.load(open('extra.json')).get(cell,'')
+cr=open(f'runs/c{n}_{rs}.crowd').read(); q=re.search(r'trapped (\d+) of (\d+)',cr); assert q.group(1)=='0',cr; cw=q.group(2); q=re.search(r'E of the rest (\S+) \+- (\S+), ordinary (\S+) \+- (\S+)',cr); ce=f'{q.group(1)} +- {q.group(2)} microhartree per electron from crowded starts and {q.group(3)} +- {q.group(4)} from ordinary ones, in short runs'
+wt='No gate failed. '+('Warnings: '+'; '.join(f"run {i+1}: {', '.join(x)}" for i,x in enumerate(warns) if x)+' (a tail-index warning means that the local energy has rare large values next to nodes).' if any(warns) else 'No warnings.')
+md=f'''# HEG3D/{cell}: Slater-Jastrow-backflow with a three-body factor
+
+**State.** Plane-wave determinants of backflow coordinates times a Jastrow factor, for {m}+{m} electrons in the simple cubic cell at the Gamma point:
+
+- pair terms and backflow for same and opposite spin, polynomials cut off smoothly at half the cell, with the exact contact slopes. The like-spin backflow has zero slope at contact, so it doesn't spoil the cusp;
+- plane-wave terms on the first 8 shells for the charge density and for the spin density;
+- a three-body term: products of eight vectors per electron, each a sum over neighbors (four radial shapes, same and opposite spin), 36 coefficients. Each electron's term is capped at 2 by a tanh.
+
+83 free numbers. The fit used stochastic reconfiguration on 400 to 600 walkers and started from smaller cells of ours. The Slater-Jastrow-backflow form follows patunz/qmbl-heg2d (Apache-2.0). The code is an independent implementation.
+
+## Measurement
+
+**{f(e,se)} microhartree per electron**, from two runs made after the fit:
+
+| run | moves | samples | energy | split R-hat |
+|---|---|---:|---:|---:|
+| 1 | all electrons | {a['n_samples']} | {f(E[0],s[0])} | {gate(a,'rhat')['detail'].split('=')[-1].strip()} |
+| 2 | one electron | {b['n_samples']} | {f(E[1],s[1])} | {gate(b,'rhat')['detail'].split('=')[-1].strip()} |
+
+The runs differ by {abs(z):.1f} combined standard errors. The listed variational value is {f(bar,sb)} (Kwon, Ceperley and Martin, 1998, Slater-Jastrow). This state is {(bar-e)*1e6:.0f} microhartree per electron lower, {abs((bar-e)/bar)*100:.2f}%.
+
+**How it was measured.** This is not an official verifier run. We called the verifier's own evaluate() for the electron gas (v1.14.3), with its statistics and its checks of the state, and ran the inner loops in our own CPU code: the same Metropolis moves and the local energy. Our local energy matches the verifier's to 1e-9 relative on test configurations, and the packaged state.py returns the sampler's log|psi| to 1e-12. One difference: run 2 was warmed up for 300 sweeps, where the verifier uses {max(2000,20*n)}. The check of two kinetic-energy codes used {paths} samples{'' if paths==256 else ', where the verifier uses 256'}.
+
+**Checks.** {wt} Kinetic energy from the Laplacian against the gradient: {gate(a,'kinetic_estimators')['value']:.1f} and {gate(b,'kinetic_estimators')['value']:.1f} standard errors apart.{extra} Largest B in the compression check: {gate(a,'compression')['value']:.1f} and {gate(b,'compression')['value']:.1f}.
+
+**Crowded starts.** Without a cap, a three-body term like this one can put its weight where electrons crowd together, and ordinary chains never see it. So we started {cw} chains from crowded or spin-separated configurations (all electrons squeezed, a dense clump, spins in separate layers, one spin squeezed). All of them relaxed to the ordinary state: {ce}.
+
+## AI involvement
+
+AI systems built, fitted and measured the state, and wrote this text. A person approved the submission.
+
+Code and weights: https://github.com/jjoshua2/open-problems/tree/{sha}/research/heg3d-cubes/claude-q14/entries/{cell}
+'''
+open(sub+'/README.md','w').write(md)
+log=md+'\n# Output of the two runs\n'
+for k in (1,2): log+=f'\n## Run {k}\n\n'+open(f'runs/v_{n}_{rs}_s{k}.log').read()
+open(sub+'/log.txt','w').write(log)
+open(sub+'/metadata.yaml','w').write(f'''system: "Slater-Jastrow-backflow + spin shells + three-body Jastrow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
+harness: "agent CLIs"
+instance: "HEG3D/{cell}"
+energy_per_site: {e:.8f}
+sigma_per_site: {se:.8f}
+sigma_method: "chains"
+samples: {ns}
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/{sha}/research/heg3d-cubes/claude-q14/entries/{cell}"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/{sha}/research/heg3d-cubes/claude-q14/entries/{cell}/params.npz"
+  checkpoint_sha256: "{csum}"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores"
+  gpu_hours: 0
+  cpu_core_hours: {dict([(114,2),(162,4),(246,8)])[n]}
+  notes: "Two runs of 65,536 samples through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+paper: null
+date: "2026-12-23"
+''')
+print(cell,f'{e*1e6:.1f} +- {se*1e6:.1f}  lower by {(bar-e)*1e6:.0f}  z12 {z:.2f}  warns {warns}')

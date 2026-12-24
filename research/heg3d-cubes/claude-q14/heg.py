@@ -5,7 +5,8 @@ def halfset(mmax=6):
     m=np.array([(a,b,c) for a in range(-mmax,mmax+1) for b in range(-mmax,mmax+1) for c in range(-mmax,mmax+1)]); m=m[[tuple(v)>(0,0,0) for v in m]]; e=(m**2).sum(1); o=np.lexsort((m[:,2],m[:,1],m[:,0],e)); return m[o],e[o]
 class Gas:
     """Raw coefficient vector c: u same[9], u opp[9] (basis (x-1)^3 x^k), pc[S], ps[S], T upper triangle[36], eta same[8], eta opp[8]."""
-    def __init__(s,n,rs,ns=8,kapL=8.):
+    def __init__(s,n,rs,ns=8,kapL=8.,cap=2.):
+        s.cap=cap; lib.setcap(D(cap))
         s.n,s.rs,s.ns=n,rs,ns; s.L=(n*4*np.pi/3)**(1/3)*rs; s.Lc=s.L/2; m,e=halfset(); q=2*np.pi/s.L
         nk=(n//2-1)//2; assert e[nk-1]<e[nk]; s.k=m[:nk]*q; sh=np.unique(e)[:ns]; keep=np.isin(e,sh); s.G=m[keep]*q; s.sh=np.searchsorted(sh,e[keep]).astype(np.int32)
         k=np.ascontiguousarray(s.k,float); G=np.ascontiguousarray(s.G,float); lib.setup(n,D(s.L),D(s.Lc),ns,len(G),P(G),P(s.sh),nk,P(k),D(kapL)); s.nf=lib.nfeat()

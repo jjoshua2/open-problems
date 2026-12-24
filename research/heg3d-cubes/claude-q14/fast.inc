@@ -18,10 +18,13 @@ static void shell(Q&q,int i0,int i1,double sg){for(int i=i0;i<i1;i++){int s=i<S.
 static void qinit(Q&q,const double*R){const int n=S.n;for(int a=0;a<3;a++){q.p[a].resize(n);q.B[a].assign(n,0.);for(int i=0;i<n;i++)q.p[a][i]=R[3*i+a];}q.Vc.assign(NC*3*n,0.);q.u=0;for(int s=0;s<2;s++){q.C[s].assign(S.nG,0.);q.D[s].assign(S.nG,0.);}for(int i=1;i<n;i++)pairrow(q,i,0,i,1.);shell(q,0,n,1.);}
 static double qlog(const Q&q,V&A,std::vector<I>&pv){const int n=S.n,m=S.m,nk=S.nk;double l=q.u;
   for(int k=0;k<S.nG;k++){double a=q.C[0][k]+q.C[1][k],b=q.D[0][k]+q.D[1][k],c=q.C[0][k]-q.C[1][k],d=q.D[0][k]-q.D[1][k];int s=S.sh[k];l+=S.pc[s]*(a*a+b*b-n)+S.ps[s]*(c*c+d*d-n);}
-  for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){double t=S.T[c][d]*(c==d?1:2),z=0;if(t==0)continue;const double*a=&q.Vc[c*3*n],*b=&q.Vc[d*3*n];
+  if(S.tri){static thread_local V w3;w3.assign(n,0.);double*w=w3.data();for(int c=0;c<NC;c++)for(int d=c;d<NC;d++){double t=S.T[c][d]*(c==d?1:2);if(t==0)continue;const double*a=&q.Vc[c*3*n],*b=&q.Vc[d*3*n];
+    #pragma omp simd
+    for(int i=0;i<n;i++)w[i]+=t*(a[i]*b[i]+a[n+i]*b[n+i]+a[2*n+i]*b[2*n+i]);}
+    const double cp=S.cap,ic=1/cp;double z=0;
     #pragma omp simd reduction(+:z)
-    for(int i=0;i<3*n;i++)z+=a[i]*b[i];
-    l+=t*z;}
+    for(int i=0;i<n;i++)z+=std::tanh(w[i]*ic);
+    l+=cp*z;}
   A.resize(m*m);for(int s=0;s<2;s++){ // columns = orbitals
     double y[3][256];for(int a=0;a<3;a++)for(int i=0;i<m;i++)y[a][i]=q.p[a][s*m+i]+q.B[a][s*m+i];for(int i=0;i<m;i++)A[i]=1;
     for(int a=0;a<nk;a++){const double*k=&S.k[3*a];double*c=&A[(size_t)m*(1+a)],*d=&A[(size_t)m*(1+nk+a)],k0=k[0],k1=k[1],k2=k[2];

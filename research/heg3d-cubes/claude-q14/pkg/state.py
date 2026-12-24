@@ -3,7 +3,7 @@
 Slater-Jastrow-backflow with a three-body force-squared factor.
 
   log|psi| = sum_{i<j} u_s(r_ij) + sum_shells [pc_m (|rho_G|^2 - N) + ps_m (|sigma_G|^2 - N)]
-             + sum_i sum_{c<=d} t_cd (2 - delta_cd) V_ic . V_id + log|det_up(y)| + log|det_dn(y)|
+             + sum_i cap tanh(w_i / cap) + log|det_up(y)| + log|det_dn(y)|,   w_i = sum_cd T_cd V_ic . V_id
   y_i = r_i + sum_j eta_s(r_ij) d_ij,   V_ic = sum_j g_c(r_ij) d_ij
 
 s is same or opposite spin. All radial functions are (x-1)^3 x^k with x = r/Lc, Lc = L/2, and vanish for x >= 1.
@@ -81,8 +81,8 @@ def build(instance):
                 V.append(jnp.sum(f[..., None] * d, axis=1))
                 f = f * x
         V = jnp.stack(V)                                # (8, n, 3)
-        M = jnp.einsum("cia,dia->cd", V, V)
-        la = la + jnp.sum(params["T"] * M)
+        w = jnp.einsum("cd,cia,dia->i", params["T"], V, V)
+        la = la + params["cap"] * jnp.sum(jnp.tanh(w / params["cap"]))
         eta = jnp.where(same, poly(x, params["eta_same"]), poly(x, params["eta_opp"]))
         y = r + jnp.sum(eta[..., None] * d, axis=1)
         sign = 1.0

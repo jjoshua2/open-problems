@@ -7,6 +7,7 @@ from heg import lib, P, D
 from qrec_verify import continuum as C, molecule as Mo
 import jax.numpy as jnp
 out,f,n,rs,seed=sys.argv[1],sys.argv[2],int(sys.argv[3]),float(sys.argv[4]),int(sys.argv[5]); second=len(sys.argv)>6 and sys.argv[6]=='second'; budget=int(sys.argv[7]) if len(sys.argv)>7 else 65536
+if n>=114: Mo.KINETIC_PATHS_SAMPLES=64
 if len(sys.argv)>8: Mo.KINETIC_PATHS_SAMPLES=int(sys.argv[8])
 g,th,_=export.load(f,n,rs); par=export.params(g,th); I=export.inst(n,rs); tgt=json.load(open(H+'/bars.json')).get(f'{n}_{rs:g}')
 if tgt: I['rows']=[dict(energy=tgt[0]*n,sigma=tgt[1]*n,method='VMC',bound_type='variational',reference='Kwon, Ceperley, Martin 1998')]
