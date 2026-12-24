@@ -40,3 +40,15 @@ Fits alone on 6x48: -0.0020(1) at 132+132 and -0.0023(1) at 120+120, held out. T
 **Worth retrying under other conditions?** The damped block response on longer cells, where the loss is larger.
 
 **Does it replace anything?** It will replace the state of our own #220.
+
+## GPU version of the state for QMBL's checker (Dec 24, 18:20 UTC)
+
+QMBL measures on a GPU with at most 4 GPU-hours per run; our C++ states can't use it. `research/hubbard-response-long/entry/8x48-gpu/` (branch claude-q10-hubbard-backflow-20261223, commit da59803) has `jax_host.py`: the same log psi in JAX, kept matrices per chain, rank-24 updates, connected configurations by common parent. Needs only the verifier's own JAX. No GPU here, so tested on CPU only.
+
+- Against the C++: 1.4e-12 on 48 configurations, 2.3e-13 on 752 connected ones, at most 2.7e-10 along chains of 500 steps (rounding, equal in both). In the verifier with the same seed: same chains, dE/E 2.2e-10.
+- Estimate for an A100: 2 to 3.5 h per run (4.7 GB memory traffic per step of 64 chains; the verifier's own host-state loop costs up to ~4 ms per step on one slow core). Not timed.
+- How others compare: alkaplan's 6x48 entries (288 orbitals, CuPy, cached rank-k updates) took 76 to 86 min on their H100 and 138 to 150 min at QMBL.
+- The 4-hour limit in practice: listed and verified results include runs of 4.3 h (6x48, 120+120) and 10.8 h (16x16 J1-J2, 0.45), from `results/*/measurements/wall_s`. Runs that stop at the time cap don't qualify.
+- Traps: the sampler also exchanges two sites far apart, so a move changes up to 10 sites' fields, not 8. The verifier pads connected configurations with copies of the configuration itself (about half the rows): skip them. JAX inside the verifier's own process hangs in the callback (QMBL_ISOLATE=0); in its child process it works.
+
+To use it for another cell of this family (6x48, 6x64, 6x32 with response): the file reads all sizes from `state.npz` in the format of `entry/make.py`; coefficients of zero with c0 = 1 give the state without response. Compare with the C++ by `test_jax.py`.
