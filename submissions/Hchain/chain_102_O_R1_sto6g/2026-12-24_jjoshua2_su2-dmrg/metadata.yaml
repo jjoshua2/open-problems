@@ -1,0 +1,28 @@
+system: "Hydrogen-chain DMRG (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "Hchain/chain_102_O_R1_sto6g"
+energy_per_site: -0.340906010
+sigma_per_site: 2.02e-06
+sigma_method: "chains"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "hchain_mps.py:build_model"
+  build: null
+  kernel: "hchain_mps.py:make_kernel"
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/5ef22f479b66a3650579393efb0783147a5cd540/hchain-mps"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hchain-dmrg/chain_102_O_R1_sto6g-D90.msgpack"
+  checkpoint_sha256: "848c4b611d60307ab27a8b838f7e666d1e6bb0bc8abc3b64500edbd249722aad"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon 2.1 GHz virtual machine, 16 GB memory, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4
+  notes: "DMRG, estimated. Our two verifier measurements took another 3.9 hours on the same 4 cores."
+paper: null
+date: "2026-12-24"
