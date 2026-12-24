@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 1e-14 Ha)
 branch: claude-heg2d-refits-20261223
 commit: f32f150f7a800e28266a1ac691cadbba9414f8c3
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/93 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/93 (live with M's yes, head 906aadeb)
 ---
 
 **What I tried:** Orbital factors by shell and up-down pair excitations (X-extended-backflow-58) on the repeated-backflow state of 42 electrons at rs 10, 36 averaged Gauss-Newton steps with `--dt 12`.

@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 5e-15 Ha)
 branch: claude-heg2d-refits-20261223
 commit: 5648b5e6d8c8b9a3406d2c3c497bf18b385868ce
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/142 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/142 (live with M's yes, head 849dc36a)
 ---
 
 **What I tried:** The two additions of X-extended-backflow-58 (orbital factors by shell, up-down pair excitations into the next four shells; `EXT=4,16 newt.py --dt 4 --lam .1 --floor .1 --gam .97`) on the repeated-backflow state of 42 electrons at rs 5. The code runs unchanged at this size.

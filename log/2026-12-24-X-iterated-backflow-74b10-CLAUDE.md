@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from the N-09 formula, equal to 1e-14 Ha)
 branch: claude-heg2d-refits-20261223
 commit: 801405225d794c9005807622fb56a032d015411b
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/55 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/55 (live with M's yes, head 7f0a5317)
 ---
 
 **What I tried:** The 58-electron repeated-backflow state at rs 10 carried to 74 electrons (`resize.py`), then 6 + 20 steps of stochastic reconfiguration.

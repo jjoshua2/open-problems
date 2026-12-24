@@ -38,10 +38,10 @@ HEG2D/square_37_P_37_0_75,entered,-0.01348023,1.7e-07,passed,22,log/2026-12-23-Q
 HEG2D/square_42_P_21_21_0.1,entered,42.16389836,0.00022792,sampling,306,entry text of #306
 HEG2D/square_42_P_21_21_0.5,entered,0.58885944,3.418e-05,sampling,307,entry text of #307
 HEG2D/square_42_P_21_21_1,entered,-0.23165007,1.598e-05,sampling,308,entry text of #308
-HEG2D/square_42_P_21_21_10,entered,-0.08578257,8.7e-07,sampling,346,entry text of #346
+HEG2D/square_42_P_21_21_10,entered,-0.08576363,1.1e-06,sampling,93,log/2026-12-24-X-extended-backflow-42b10-CLAUDE.md
 HEG2D/square_42_P_21_21_20,entered,-0.04643245,3.5e-07,sampling,347,entry text of #347
 HEG2D/square_42_P_21_21_30,entered,-0.0319937,1.9e-07,sampling,309,entry text of #309
-HEG2D/square_42_P_21_21_5,entered,-0.15071061,3.47e-06,sampling,142,log/2026-12-24-X-iterated-backflow-42b5-CLAUDE.md
+HEG2D/square_42_P_21_21_5,entered,-0.15080339,2.75e-06,sampling,142,log/2026-12-24-X-extended-backflow-42b5-CLAUDE.md
 HEG2D/square_42_P_21_21_50,entered,-0.01982684,1.1e-07,sampling,348,entry text of #348
 HEG2D/square_57_P_57_0_10,entered,-0.08459854,2.06e-06,sampling,54,log/2026-12-23-X-refit-57p10-CLAUDE.md
 HEG2D/square_57_P_57_0_20,entered,-0.04622311,7.1e-07,passed,66,log/2026-12-23-Q-04-full-checks-Claude.md
@@ -62,7 +62,7 @@ HEG2D/square_69_P_69_0_40,entered,-0.02443248,1.8e-07,sampling,151,log/2026-12-2
 HEG2D/square_69_P_69_0_5,entered,-0.14430234,2.92e-06,passed,136,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_69_P_69_0_75,entered,-0.01345929,1.8e-07,passed,181,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_74_P_37_37_1,entered,-0.2170072,0.00015862,sampling,139,entry text of #139
-HEG2D/square_74_P_37_37_10,entered,-0.08542996,2.16e-06,passed,55,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_74_P_37_37_10,entered,-0.08556670,9.7e-07,sampling,55,log/2026-12-24-X-iterated-backflow-74b10-CLAUDE.md
 HEG2D/square_74_P_37_37_20,entered,-0.04629552,6.7e-07,sampling,98,log/2026-12-23-X-refit-74b20-CLAUDE.md
 HEG2D/square_74_P_37_37_30,entered,-0.03197117,2.1e-07,sampling,349,entry text of #349
 HEG2D/square_74_P_37_37_5,entered,-0.15011164,2.52e-06,sampling,92,log/2026-12-24-X-iterated-backflow-74b5-CLAUDE.md
