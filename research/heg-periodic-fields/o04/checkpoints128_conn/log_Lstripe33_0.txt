@@ -6,3 +6,9 @@ Lstripe33_0 chain 4 / 12 sec 186.2
 Lstripe33_0 chain 5 / 12 sec 503.2
 Lstripe33_0 chain 6 / 12 sec 820.6
 Lstripe33_0 chain 7 / 12 sec 1139.2
+Lstripe33_0 chain 8 / 12 sec 1420.5
+Lstripe33_0 chain 9 / 12 sec 1693.8
+Lstripe33_0 chain 10 / 12 sec 2015.9
+Lstripe33_0 chain 11 / 12 sec 2296.6
+Lstripe33_0 chain 12 / 12 sec 2578.0
+Lstripe33_0 done sec 2578.0
