@@ -1,0 +1,29 @@
+uniform blocks 22 records (110, 16)
+crystal blocks 22 records (110, 16)
+compressed blocks 22 records (110, 16)
+--- burn records 10
+logabs  uniform: 53.0730+-0.0617 rhat=1.024 | crystal: 52.9724+-0.0670 rhat=1.037 | compressed: 53.2382+-0.0564 rhat=1.065 | across starts rhat=1.043
+rg      uniform: 0.4001+-0.0001 rhat=1.001 | crystal: 0.4002+-0.0001 rhat=1.002 | compressed: 0.4004+-0.0001 rhat=1.003 | across starts rhat=1.002
+m2      uniform: 0.0013+-0.0000 rhat=0.998 | crystal: 0.0013+-0.0000 rhat=1.001 | compressed: 0.0012+-0.0000 rhat=1.007 | across starts rhat=1.002
+S10     uniform: 0.0343+-0.0006 rhat=0.998 | crystal: 0.0331+-0.0006 rhat=1.001 | compressed: 0.0324+-0.0006 rhat=1.007 | across starts rhat=1.002
+S52     uniform: 1.6478+-0.0177 rhat=1.009 | crystal: 1.6059+-0.0156 rhat=1.036 | compressed: 1.6486+-0.0191 rhat=1.025 | across starts rhat=1.023
+mind    uniform: 51.1252+-0.1763 rhat=1.004 | crystal: 51.5316+-0.1652 rhat=1.004 | compressed: 51.2391+-0.1662 rhat=1.001 | across starts rhat=1.003
+--- burn records 15
+logabs  uniform: 53.0784+-0.0638 rhat=1.026 | crystal: 52.9786+-0.0701 rhat=1.040 | compressed: 53.2455+-0.0581 rhat=1.067 | across starts rhat=1.045
+rg      uniform: 0.4001+-0.0001 rhat=1.000 | crystal: 0.4002+-0.0001 rhat=1.002 | compressed: 0.4004+-0.0001 rhat=1.003 | across starts rhat=1.002
+m2      uniform: 0.0013+-0.0000 rhat=0.998 | crystal: 0.0013+-0.0000 rhat=1.002 | compressed: 0.0012+-0.0000 rhat=1.004 | across starts rhat=1.002
+S10     uniform: 0.0344+-0.0006 rhat=0.998 | crystal: 0.0334+-0.0007 rhat=1.002 | compressed: 0.0325+-0.0006 rhat=1.004 | across starts rhat=1.002
+S52     uniform: 1.6537+-0.0182 rhat=1.010 | crystal: 1.6113+-0.0161 rhat=1.039 | compressed: 1.6522+-0.0198 rhat=1.025 | across starts rhat=1.024
+mind    uniform: 51.1526+-0.1844 rhat=1.004 | crystal: 51.5363+-0.1693 rhat=1.003 | compressed: 51.2386+-0.1707 rhat=1.001 | across starts rhat=1.003
+uniform rg per block [0.3949 0.4013 0.4    0.4008 0.399  0.3992 0.4001 0.3996 0.4007 0.401
+ 0.3997 0.3998 0.4003 0.4001 0.4001 0.3996 0.4007 0.3996 0.4014 0.3997
+ 0.3999 0.4   ] S52 [1.429 1.791 1.536 1.591 1.639 1.596 1.677 1.775 1.747 1.882 1.559 1.65
+ 1.351 1.59  1.731 1.588 1.479 1.73  1.714 1.822 1.628 1.673]
+crystal rg per block [0.4004 0.4003 0.4006 0.4006 0.4004 0.3999 0.4003 0.4003 0.4009 0.4003
+ 0.3992 0.3994 0.4003 0.4007 0.4003 0.4002 0.4005 0.3998 0.4006 0.3998
+ 0.3993 0.4006] S52 [1.101 1.568 1.504 1.48  1.536 1.602 1.557 1.651 1.542 1.675 1.607 1.674
+ 1.532 1.602 1.699 1.729 1.607 1.516 1.751 1.623 1.575 1.657]
+compressed rg per block [0.2953 0.399  0.4003 0.4007 0.4003 0.3999 0.4003 0.4011 0.4004 0.4011
+ 0.4    0.4007 0.3988 0.4007 0.4004 0.401  0.4012 0.4002 0.4001 0.4004
+ 0.4009 0.4002] S52 [0.976 1.407 1.579 1.714 1.531 1.423 1.887 1.531 1.633 1.678 1.626 1.853
+ 1.548 1.587 1.599 1.716 1.533 1.845 1.885 1.684 1.584 1.534]

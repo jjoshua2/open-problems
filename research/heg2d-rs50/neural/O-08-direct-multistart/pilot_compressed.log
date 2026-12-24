@@ -1,0 +1,35 @@
+[START] compressed c=0.25 logpsi mean -711.60 min -777.66 m2 0.8188 rg 0.0996
+[BLOCK 1/6] sweeps=10 acc=0.550 step=30.00 logpsi=-112.76 m2=0.1869 rg=0.2953 S10=4.860 dt=483.4s rss=0.41GB
+[BLOCK 2/6] sweeps=20 acc=0.524 step=30.00 logpsi=50.81 m2=0.0017 rg=0.3990 S10=0.045 dt=385.9s rss=0.41GB
+[BLOCK 3/6] sweeps=30 acc=0.503 step=30.00 logpsi=53.10 m2=0.0012 rg=0.4003 S10=0.031 dt=344.7s rss=0.41GB
+[BLOCK 4/6] sweeps=40 acc=0.503 step=30.00 logpsi=53.23 m2=0.0013 rg=0.4007 S10=0.033 dt=490.8s rss=0.41GB
+[BLOCK 5/6] sweeps=50 acc=0.515 step=30.00 logpsi=52.58 m2=0.0013 rg=0.4003 S10=0.033 dt=434.1s rss=0.41GB
+[BLOCK 6/6] sweeps=60 acc=0.512 step=30.00 logpsi=52.75 m2=0.0013 rg=0.3999 S10=0.034 dt=446.9s rss=0.41GB
+[DONE] 2591.6496484279633
+[RESUME] block 6/40 sweeps=60
+[BLOCK 7/40] sweeps=70 acc=0.503 step=30.00 logpsi=53.42 m2=0.0013 rg=0.4003 S10=0.034 dt=510.5s rss=0.41GB
+[BLOCK 8/40] sweeps=80 acc=0.508 step=30.00 logpsi=53.23 m2=0.0013 rg=0.4011 S10=0.033 dt=551.1s rss=0.41GB
+[RESUME] block 8/40 sweeps=80
+[RESUME] block 8/40 sweeps=80
+[BLOCK 9/40] sweeps=90 acc=0.522 step=30.00 logpsi=53.63 m2=0.0012 rg=0.4004 S10=0.031 dt=432.7s rss=0.40GB
+[BLOCK 10/40] sweeps=100 acc=0.509 step=30.00 logpsi=53.11 m2=0.0011 rg=0.4011 S10=0.028 dt=528.3s rss=0.40GB
+[RESUME] block 10/40 sweeps=100
+[RESUME] block 10/40 sweeps=100
+[RESUME] block 10/40 sweeps=100
+[RESUME] block 10/40 sweeps=100
+[RESUME] block 10/40 sweeps=100
+[BLOCK 11/40] sweeps=110 acc=0.522 step=30.00 logpsi=53.47 m2=0.0014 rg=0.4000 S10=0.035 dt=482.1s rss=0.41GB
+[BLOCK 12/40] sweeps=120 acc=0.504 step=30.00 logpsi=53.63 m2=0.0012 rg=0.4007 S10=0.031 dt=496.6s rss=0.41GB
+[BLOCK 13/40] sweeps=130 acc=0.522 step=30.00 logpsi=52.60 m2=0.0015 rg=0.3988 S10=0.040 dt=446.9s rss=0.42GB
+[BLOCK 14/40] sweeps=140 acc=0.513 step=30.00 logpsi=52.87 m2=0.0013 rg=0.4007 S10=0.034 dt=505.7s rss=0.42GB
+[BLOCK 15/40] sweeps=150 acc=0.510 step=30.00 logpsi=52.93 m2=0.0014 rg=0.4004 S10=0.036 dt=534.4s rss=0.42GB
+[BLOCK 16/40] sweeps=160 acc=0.508 step=30.00 logpsi=53.52 m2=0.0011 rg=0.4010 S10=0.028 dt=475.9s rss=0.42GB
+[BLOCK 17/40] sweeps=170 acc=0.505 step=30.00 logpsi=53.04 m2=0.0012 rg=0.4012 S10=0.030 dt=457.0s rss=0.42GB
+[BLOCK 18/40] sweeps=180 acc=0.522 step=30.00 logpsi=53.78 m2=0.0012 rg=0.4002 S10=0.030 dt=460.9s rss=0.42GB
+[RESUME] block 18/40 sweeps=180
+[RESUME-PARTIAL] block 18 records done 1/5
+[RESUME] block 18/40 sweeps=182
+[BLOCK 19/40] sweeps=190 acc=0.509 step=30.00 logpsi=53.45 m2=0.0012 rg=0.4001 S10=0.031 dt=371.8s rss=0.41GB
+[BLOCK 20/40] sweeps=200 acc=0.507 step=30.00 logpsi=53.57 m2=0.0012 rg=0.4004 S10=0.032 dt=575.9s rss=0.41GB
+[BLOCK 21/40] sweeps=210 acc=0.514 step=30.00 logpsi=53.46 m2=0.0012 rg=0.4009 S10=0.031 dt=620.1s rss=0.41GB
+[BLOCK 22/40] sweeps=220 acc=0.509 step=30.00 logpsi=53.41 m2=0.0012 rg=0.4002 S10=0.032 dt=618.7s rss=0.41GB

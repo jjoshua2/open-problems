@@ -1,0 +1,52 @@
+BURN=1
+uniform: complete eblocks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], partial ['eblock_010_s2.npz:44'], used (block>=1) [1, 2, 3, 4, 5, 6, 7, 8, 9]
+crystal: complete eblocks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], partial [], used (block>=1) [1, 2, 3, 4, 5, 6, 7, 8, 9]
+compressed: complete eblocks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], partial [], used (block>=1) [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  uniform: E = -19825.13 +- 2.66 (chain scatter) ; time-block se 2.02 (ESS 27.0 of 27 scored records); per-chain means std 10.63
+  crystal: E = -19824.09 +- 2.45 (chain scatter) ; time-block se 3.12 (ESS 18.6 of 27 scored records); per-chain means std 9.81
+  compressed: E = -19829.88 +- 2.17 (chain scatter) ; time-block se 3.44 (ESS 23.8 of 27 scored records); per-chain means std 8.67
+POOLED (['uniform', 'crystal', 'compressed']): E = -19826.37 +- 1.42 (all-chain scatter, 48 chains); start means [-19825.13 -19824.09 -19829.88]
+  inverse-variance combination -19826.74 +- 1.39, chi2 3.63 / 2 dof
+  energy split R-hat across all starts/chains: 1.004
+  energy split R-hat within uniform: 1.003
+  energy split R-hat within crystal: 1.008
+  energy split R-hat within compressed: 0.998
+  pooled - balance bridge -19824.95+-1.11: -1.42
+  pooled - PR15 verifier -19825.06+-1.43: -1.31
+--- structure (records after burn 5 )
+logabs  uniform 53.0659 rh 1.029 | crystal 52.9953 rh 1.030 | compressed 53.1226 rh 1.056 | all-starts rh 1.039
+rg      uniform 0.4001 rh 1.002 | crystal 0.4002 rh 0.999 | compressed 0.4004 rh 1.002 | all-starts rh 1.001
+S10     uniform 0.0343 rh 0.997 | crystal 0.0332 rh 1.003 | compressed 0.0330 rh 1.006 | all-starts rh 1.002
+S52     uniform 1.6547 rh 1.013 | crystal 1.6041 rh 1.030 | compressed 1.6371 rh 1.023 | all-starts rh 1.022
+m2      uniform 0.0013 rh 0.997 | crystal 0.0013 rh 1.003 | compressed 0.0013 rh 1.006 | all-starts rh 1.002
+BURN=2
+uniform: complete eblocks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], partial ['eblock_010_s2.npz:44'], used (block>=2) [2, 3, 4, 5, 6, 7, 8, 9]
+crystal: complete eblocks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], partial [], used (block>=2) [2, 3, 4, 5, 6, 7, 8, 9]
+compressed: complete eblocks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], partial [], used (block>=2) [2, 3, 4, 5, 6, 7, 8, 9]
+  uniform: E = -19825.16 +- 2.38 (chain scatter) ; time-block se 2.23 (ESS 24.0 of 24 scored records); per-chain means std 9.51
+  crystal: E = -19823.00 +- 2.62 (chain scatter) ; time-block se 3.25 (ESS 17.4 of 24 scored records); per-chain means std 10.48
+  compressed: E = -19831.31 +- 2.13 (chain scatter) ; time-block se 3.08 (ESS 17.3 of 24 scored records); per-chain means std 8.52
+POOLED (['uniform', 'crystal', 'compressed']): E = -19826.49 +- 1.44 (all-chain scatter, 48 chains); start means [-19825.16 -19823.   -19831.31]
+  inverse-variance combination -19827.08 +- 1.36, chi2 7.03 / 2 dof
+  energy split R-hat across all starts/chains: 1.009
+  energy split R-hat within uniform: 1.000
+  energy split R-hat within crystal: 1.017
+  energy split R-hat within compressed: 1.001
+  pooled - balance bridge -19824.95+-1.11: -1.54
+  pooled - PR15 verifier -19825.06+-1.43: -1.43
+--- structure (records after burn 10 )
+logabs  uniform 53.0730 rh 1.024 | crystal 52.9724 rh 1.037 | compressed 53.2382 rh 1.065 | all-starts rh 1.043
+rg      uniform 0.4001 rh 1.001 | crystal 0.4002 rh 1.002 | compressed 0.4004 rh 1.003 | all-starts rh 1.002
+S10     uniform 0.0343 rh 0.998 | crystal 0.0331 rh 1.001 | compressed 0.0324 rh 1.007 | all-starts rh 1.002
+S52     uniform 1.6478 rh 1.009 | crystal 1.6059 rh 1.036 | compressed 1.6486 rh 1.025 | all-starts rh 1.023
+m2      uniform 0.0013 rh 0.998 | crystal 0.0013 rh 1.001 | compressed 0.0012 rh 1.007 | all-starts rh 1.002
+burn blocks 1
+  uniform: <T_lap> 2.822392e-02  <T_grad> 2.803653e-02  diff +1.874e-04 +- 8.154e-04 Ha (+7.21 +- 31.36 uHa/e), 0.23 sigma, 432 cfgs
+  crystal: <T_lap> 2.844823e-02  <T_grad> 2.773864e-02  diff +7.096e-04 +- 7.190e-04 Ha (+27.29 +- 27.65 uHa/e), 0.99 sigma, 432 cfgs
+  compressed: <T_lap> 2.770711e-02  <T_grad> 2.849315e-02  diff -7.860e-04 +- 7.663e-04 Ha (-30.23 +- 29.47 uHa/e), 1.03 sigma, 432 cfgs
+  pooled: diff +3.698e-05 +- 4.431e-04 Ha (+1.42 +- 17.04 uHa/e), 0.08 sigma
+burn blocks 2
+  uniform: <T_lap> 2.821681e-02  <T_grad> 2.805028e-02  diff +1.665e-04 +- 7.902e-04 Ha (+6.41 +- 30.39 uHa/e), 0.21 sigma, 384 cfgs
+  crystal: <T_lap> 2.855003e-02  <T_grad> 2.770325e-02  diff +8.468e-04 +- 8.840e-04 Ha (+32.57 +- 34.00 uHa/e), 0.96 sigma, 384 cfgs
+  compressed: <T_lap> 2.820529e-02  <T_grad> 2.802977e-02  diff +1.755e-04 +- 7.976e-04 Ha (+6.75 +- 30.68 uHa/e), 0.22 sigma, 384 cfgs
+  pooled: diff +3.963e-04 +- 4.684e-04 Ha (+15.24 +- 18.02 uHa/e), 0.85 sigma

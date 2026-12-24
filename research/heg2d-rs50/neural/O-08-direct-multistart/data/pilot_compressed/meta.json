@@ -1,0 +1,14 @@
+{
+ "start": "compressed",
+ "c": 0.25,
+ "seed": 11,
+ "chains": 16,
+ "completed_blocks": 22,
+ "sweeps": 220,
+ "step": 30.0,
+ "params": "scaled_310052.npz",
+ "sweeps_per_record": 2,
+ "records_per_block": 5,
+ "blocks": 6,
+ "L": 451.8888386354951
+}
