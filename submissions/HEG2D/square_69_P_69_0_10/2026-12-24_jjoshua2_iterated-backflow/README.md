@@ -18,13 +18,14 @@ All electrons have the same spin, so there is one determinant of plane waves.
 
 ## Measurement
 
-**-84802.7 ± 0.6**: one full run with the first sampler, the gates and the statistics of verifier v1.14.3 (128 chains, 65,536 samples). We did not run its second sampler. Our own sampler agrees, see below.
+**-84802.3 ± 0.4**: two full runs with the sampler, gates and statistics of verifier v1.14.3 (128 chains, 65,536 samples each), combined by its own rule. The runs agree within 0.96 standard errors.
 
 | Run | Samples | Energy | R-hat |
 |---|---:|---:|---:|
 | first sampler | 65,536 | -84802.7 ± 0.6 | 1.0079 |
+| second sampler | 65,536 | -84801.8 ± 0.6 | 1.0096 |
 
-It qualifies, with status `warn`. Gates that warn: kinetic_estimators: mean -1/2; Hill tail index 2.70 for the local energy (a heavy tail from positions next to a zero).
+Both runs qualify, both with status `warn`. Gates that warn: the two ways to measure the kinetic energy: 0.96557 and 0.95423 Ha per cell, a difference of 3.8 standard errors and 0.96506 and 0.96205 Ha per cell, a difference of 0.6 standard errors; Hill tail index 2.70 and Hill tail index 2.63 for the local energy (a heavy tail from positions next to a zero).
 
 Two parts of the verifier were replaced to make the runs fast on a CPU, and both are checked in the log: the local energy comes from our own exact Laplacian (compared with the verifier's own on recorded samples), and log|psi| inside the sampler from a compiled copy of `state.py` (compared on random configurations). **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` passes.
 
