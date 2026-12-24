@@ -1,0 +1,583 @@
+=== combined.json ===
+{
+  "instance_id": "Heisenberg/pyrochlore-2x2x3_48_P",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.5038742333317819,
+      "sigma_per_site": 2.3235559926485643e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 1602.4036541509995,
+      "state_hash": "e2f2a1de3365003a",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.5038561369281989,
+      "sigma_per_site": 2.064858253494371e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 432.37597068900504,
+      "state_hash": "e2f2a1de3365003a",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 0.5821653457931828,
+  "energy_per_site": -0.5038641220384056,
+  "sigma_per_site": 1.5434674072041137e-05,
+  "energy_total": -96.74191143137386,
+  "sigma_total": 0.0029634574218318985,
+  "target": {
+    "energy_per_site": -0.5028,
+    "sigma_per_site": 0.00019999999999999998,
+    "method": "VMC",
+    "reference": "N. Astrakhantsev, T. Westerhout, A. Tiwari, K. Choo, A. Chen, M. H. Fischer, G. Carleo & T. Neupert, Broken-Symmetry Ground States of the Heisenberg Model on the Pyrochlore Lattice, Phys. Rev. X 11, 041021 (2021), arXiv:2101.08787, doi:10.1103/PhysRevX.11.041021"
+  },
+  "gap": -0.0021163922800428742,
+  "new_record": true,
+  "below_estimates": [],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== check.json (op_verify.py logpsi-check) ===
+{
+  "n": 64,
+  "max_abs_dlog_abs": 1.0658141036401503e-14,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
+
+=== score_1.json ===
+{
+  "instance_id": "Heisenberg/pyrochlore-2x2x3_48_P",
+  "state": "four.msgpack",
+  "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+  "energy_total": -96.74385279970214,
+  "sigma_total": 0.004461227505885243,
+  "energy_per_site": -0.5038742333317819,
+  "sigma_per_site": 2.3235559926485643e-05,
+  "variance_total": 1.261082623746276,
+  "v_score": 0.00646752358166988,
+  "einf": 0.0,
+  "dof": 48,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 256"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0096"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 52227, tail 53430, IAT 1.03"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.10"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.44, halves z +1.11, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.12 (sqrt-n 2.12, 0.1% 2.20)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9812, chain min 0.9570, last/first 1.02, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0031204138734306,
+    "e_rhat_bulk": 1.0013833601780944,
+    "e_rhat_folded": 1.0031204138734306,
+    "logabs_rhat": 1.0096356982025656,
+    "logabs_rhat_bulk": 1.0096356982025656,
+    "logabs_rhat_folded": 1.0023129255932957,
+    "ess_bulk": 52227.055219853566,
+    "ess_tail": 53430.05684935626,
+    "ess_raw": 63362.864019969966,
+    "iat": 1.0342966817179402,
+    "tau_netket": 0.0171483408589701,
+    "sigma": 0.004461227505885243,
+    "sigma_iat": 0.004461227505885243,
+    "sigma_blocking": 0.004340967489357666,
+    "sigma_chain_means": 0.004040890728291448,
+    "sigma_ratio_max_min": 1.104020822600051,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.436017547668549,
+    "halves_z": 1.111605093027826,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.120229299362977,
+    "alpha_sqrt_n": 2.120229299362977,
+    "alpha_0p1pct": 2.1965345862066075,
+    "trim_1e-4_shift_iid_sigma": 0.03334152149505644,
+    "acceptance_mean": 0.981201171875,
+    "acceptance_chain_min": 0.95703125,
+    "acceptance_last_over_first": 1.016183879093199,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 1.3471394767021754
+  },
+  "n_chains": 256,
+  "n_steps": 256,
+  "n_samples": 65536,
+  "imag_max": 9.556081731950376e-14,
+  "wall_s": 1602.4036541509995,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 1,
+  "n_burn": 4096,
+  "record": {
+    "energy_total": -96.5376,
+    "sigma_total": 0.0384,
+    "energy_per_site": -0.5028,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "N. Astrakhantsev, T. Westerhout, A. Tiwari, K. Choo, A. Chen, M. H. Fischer, G. Carleo & T. Neupert, Broken-Symmetry Ground States of the Heisenberg Model on the Pyrochlore Lattice, Phys. Rev. X 11, 041021 (2021), arXiv:2101.08787, doi:10.1103/PhysRevX.11.041021"
+  },
+  "margin_per_site": 0.0010742333317819892,
+  "z_vs_record": 5.335281444485692,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "state_hash": "e2f2a1de3365003a",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 1.9895196601282805e-13,
+      "max_rel": 2.0567211694898383e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.1316282072803006e-13,
+      "max_rel": 2.2101627791963727e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.2737367544323206e-13,
+      "max_rel": 2.3505268554738653e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.5631940186722204e-13,
+      "max_rel": 1.5953586772741047e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.5631940186722204e-13,
+      "max_rel": 1.6208457834009636e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 5.90454023108387e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 8.526512829121202e-14,
+      "max_rel": 8.870884836348304e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.8474111129762605e-13,
+      "max_rel": 1.9132758048808695e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.5631940186722204e-13,
+      "max_rel": 1.5829106767094797e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-13,
+      "max_rel": 1.4492743787262e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.984279490192421e-13,
+      "max_rel": 2.950803177428892e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.8474111129762605e-13,
+      "max_rel": 1.9218398097190556e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-13,
+      "max_rel": 1.4693500091209974e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 4.263256414560601e-14,
+      "max_rel": 4.42279071079534e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 5.886677723940825e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 5.911541905276751e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    }
+  ],
+  "repeat_check": {
+    "n": 736,
+    "max_diff": 8.881784197001252e-16,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "netket generic, cross-checked",
+  "variant": "first",
+  "budget_samples": 65536,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.5038742333317819,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "flax:qmbl/code/wave7_pyro48/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "Heisenberg/pyrochlore-2x2x3_48_P",
+  "state": "four.msgpack",
+  "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+  "energy_total": -96.74037829021418,
+  "sigma_total": 0.003964527846709192,
+  "energy_per_site": -0.5038561369281989,
+  "sigma_per_site": 2.064858253494371e-05,
+  "variance_total": 0.9548206329831247,
+  "v_score": 0.004897195818427218,
+  "einf": 0.0,
+  "dof": 48,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 1024"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0206"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 59198, tail 57618, IAT 0.99"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +1.17, halves z +0.19, MSER cut 8.3% (z +1.54)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.34 (sqrt-n 2.34, 0.1% 2.49)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9839, chain min 0.9688, last/first 1.07, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.004 at +1.07, weight 0.0334"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0110093526396382,
+    "e_rhat_bulk": 1.0042913045721533,
+    "e_rhat_folded": 1.0110093526396382,
+    "logabs_rhat": 1.0206075549747406,
+    "logabs_rhat_bulk": 1.0206075549747406,
+    "logabs_rhat_folded": 1.0057972145803544,
+    "ess_bulk": 59197.79147030791,
+    "ess_tail": 57617.75576932006,
+    "ess_raw": 66491.73600317855,
+    "iat": 0.9856262437916667,
+    "tau_netket": -0.007186878104166627,
+    "sigma": 0.003964527846709192,
+    "sigma_iat": 0.0037894576831250023,
+    "sigma_blocking": 0.003953950524767821,
+    "sigma_chain_means": 0.003964527846709192,
+    "sigma_ratio_max_min": 1.0461992660226296,
+    "blocking_out_of_levels": false,
+    "geweke_z": 1.1677282113658198,
+    "halves_z": 0.1917067685591816,
+    "mser_cut_fraction": 0.08333333333333333,
+    "mser_cut_steps": 5,
+    "mser_cut_z": 1.5379630072807629,
+    "alpha": 2.3357060445357076,
+    "alpha_sqrt_n": 2.3357060445357076,
+    "alpha_0p1pct": 2.490913647425622,
+    "trim_1e-4_shift_iid_sigma": 0.3563897934374619,
+    "acceptance_mean": 0.9838714599609375,
+    "acceptance_chain_min": 0.96875,
+    "acceptance_last_over_first": 1.0667708944042733,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.00390625,
+    "high_chain_delta_logabs": 1.0732821176593577,
+    "mode_weight": 0.033419583811769564,
+    "logabs_chain_median_spread": 2.402715499219868
+  },
+  "n_chains": 1024,
+  "n_steps": 64,
+  "n_samples": 65536,
+  "imag_max": 1.1767729232122521e-13,
+  "wall_s": 432.37597068900504,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 2,
+  "n_burn": 4096,
+  "record": {
+    "energy_total": -96.5376,
+    "sigma_total": 0.0384,
+    "energy_per_site": -0.5028,
+    "method": "VMC",
+    "bound_type": "variational",
+    "reference": "N. Astrakhantsev, T. Westerhout, A. Tiwari, K. Choo, A. Chen, M. H. Fischer, G. Carleo & T. Neupert, Broken-Symmetry Ground States of the Heisenberg Model on the Pyrochlore Lattice, Phys. Rev. X 11, 041021 (2021), arXiv:2101.08787, doi:10.1103/PhysRevX.11.041021"
+  },
+  "margin_per_site": 0.0010561369281988735,
+  "z_vs_record": 5.252763980359078,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "state_hash": "e2f2a1de3365003a",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 2.1316282072803006e-13,
+      "max_rel": 2.187765130086591e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 9.947598300641403e-14,
+      "max_rel": 1.029741035931286e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.1316282072803006e-13,
+      "max_rel": 2.2073014720797804e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-13,
+      "max_rel": 1.4697049718828468e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    }
+  ],
+  "repeat_check": {
+    "n": 48,
+    "max_diff": 2.1567492772831268e-16,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+  "variant": "second",
+  "budget_samples": 65536,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.5038561369281989,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "state_spec": "flax:qmbl/code/wave7_pyro48/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== info.json ===
+{
+  "instance_id": "Heisenberg/pyrochlore-2x2x3_48_P",
+  "model": "Heisenberg",
+  "params": {},
+  "boundary": "P",
+  "n_sites": 48,
+  "per_site_divisor": 192.0,
+  "dof": 48,
+  "einf": 0.0,
+  "target": {
+    "energy_per_site": -0.5028,
+    "sigma_per_site": 0.00019999999999999998,
+    "method": "VMC",
+    "bound_type": "variational"
+  },
+  "qmbl_record": {
+    "energy_per_site": -0.5028,
+    "method": "VMC",
+    "bound_type": "variational"
+  },
+  "budget_samples": 65536,
+  "sampler": {
+    "n_chains": 256,
+    "n_replicas": 16,
+    "n_burn": 4096,
+    "min_samples": 65536,
+    "block": 16
+  },
+  "known_state": {
+    "instance_id": "Heisenberg/pyrochlore-2x2x3_48_P",
+    "state": "pyrochlore configuration pair (frustrated_check)",
+    "energy_total": -48.0,
+    "e_loc": [
+      -48.0,
+      -48.0
+    ],
+    "expected_total": -48.0,
+    "energy_per_site": -0.25,
+    "expected_per_site": -0.25,
+    "pass": true
+  }
+}
+
+=== A100 timing probe (microseconds per evaluation) ===
+{
+  "device": "cuda:0",
+  "batches": {
+    "1024": {
+      "ok": true,
+      "median_us_per_eval": 11.17407031614448,
+      "all_us": [
+        11.12657910340431,
+        11.146990232191456,
+        11.17407031614448,
+        11.189972660474723,
+        11.191345699046451
+      ],
+      "finite": true
+    },
+    "4096": {
+      "ok": true,
+      "median_us_per_eval": 10.509392090796155,
+      "all_us": [
+        9.872766357332807,
+        9.879743895879756,
+        10.509392090796155,
+        11.801015624257616,
+        11.822992918908426
+      ],
+      "finite": true
+    }
+  },
+  "ceiling_us": 33.29
+}

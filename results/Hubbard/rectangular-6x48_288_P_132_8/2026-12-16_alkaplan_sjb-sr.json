@@ -1,0 +1,69 @@
+{
+ "entry": "submissions/Hubbard/rectangular-6x48_288_P_132_8/2026-12-16_alkaplan_sjb-sr",
+ "instance_id": "Hubbard/rectangular-6x48_288_P_132_8",
+ "system": "Stripe Slater-Jastrow-backflow, full-parameter SR (Devin)",
+ "team": "Alex Kaplan",
+ "ai_involvement": "ai",
+ "ai_model": "Devin",
+ "harness": "Devin (Cognition AI)",
+ "energy_per_site": -0.6730281363,
+ "sigma_per_site": 0.0000371301,
+ "remeasured": {
+  "energy_per_site": -0.6729922635722936,
+  "sigma_per_site": 0.00003782166010802985,
+  "agreement_sigmas": 0.677
+ },
+ "measured": "2026-12-23",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -0.6726909722222223,
+  "sigma_per_site": 0.00003125,
+  "method": "VMC",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_132_8/VMC-stripes/vmc_hubbard.sh)"
+ },
+ "gap_at_measurement": -0.0005012168911140791,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "verification": "spot check",
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2001685862,
+   "energy_per_site": -0.6729648246781101,
+   "sigma_per_site": 0.00005269234267514154,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8985.060398661997,
+   "state_hash": "a5cae4a99809a96b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 1498027301,
+   "energy_per_site": -0.6730214244845089,
+   "sigma_per_site": 0.00005432062495704682,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8277.027808121988,
+   "state_hash": "a5cae4a99809a96b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA Tesla T4 (optimisation), 1x NVIDIA H100 80GB per verifier score",
+  "gpu_hours": 3.6,
+  "cpu_core_hours": null,
+  "notes": "about 0.8 T4 hours for 140 SR steps and local checks, 2.75 H100 hours for two verifier scores"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/alkaplan/qmbl-hubbard-6x48/tree/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427",
+  "checkpoint": "https://github.com/alkaplan/qmbl-hubbard-6x48/raw/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/state.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_rectangular-6x48_288_P_132_8_2026-12-16_alkaplan_sjb-sr.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/30"
+ }
+}
