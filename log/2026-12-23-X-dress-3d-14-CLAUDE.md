@@ -26,9 +26,9 @@ pr:
 | 3 | full | -30.8 ± 1.1 | -30.7 ± 0.9 | .0156 |
 | 15, 54 electrons | three-electron terms not working, see below | -41.4 ± 1.8 | -43.9 ± 1.8 | .0175 |
 | 15, 54 electrons | full | -13.2 ± 0.6 | -12.6 ± 0.6 | .0113 |
-| 7.5, 54 electrons | full | -16.6 ± 0.9 | -15.1 ± 0.9 | .0113 |
+| 7.5, 54 electrons | full | -16.6 ± 0.9 | -15.1 ± 0.9 | .0115 |
 
-All eleven forecasts hold within two combined errors, seven within one. The strength needs almost no fitting: T K with K = 5e5/(N rs^2) stays between .013 and .016 on the full 14-electron parents over a factor 27 in density. On the full 54-electron parents it is lower, .0113. As imaginary time, that is a free-electron spread of about rs/6 per direction. On plain parents it is rs/5.
+All eleven forecasts hold within two combined errors, seven within one. The strength needs almost no fitting: T K with K = 5e5/(N rs^2) stays between .013 and .016 on the full 14-electron parents over a factor 27 in density. On the full 54-electron parents it is lower, .0113 and .0115. As imaginary time, that is a free-electron spread of about rs/6 per direction. On plain parents it is rs/5.
 
 After a last refit under the factor, the energies against the listed Slater-Jastrow-backflow values (patunz, 2026-12-09):
 
