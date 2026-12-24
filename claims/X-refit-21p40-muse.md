@@ -2,7 +2,7 @@
 item: X-refit-21p40-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24
 branch: muse-heg2d-refit-21p40-20261224
 ---
@@ -58,3 +58,9 @@ per-electron cap addresses the uncapped three-electron crowding defect
 (F-148 line); the angular-block candidate at 21/40 (0.52 +- 0.68) is a
 different feature set. This is the base 35-parameter refit at rs 40 following
 the 57/30, 69/20, 69/10, 57/20 refits.
+
+**Outcome:** helped. Fresh direct -24499.26 +- 0.61 uHa/e, gain 2.26 uHa/e =
+3.08 combined SE vs entrant -24497.00 +- 0.41, gates pass; PR #39 updated in
+place (head 906e0bed3f5551a6fa43d8e12e4ca9197f0fce3b, CI validate success,
+mergeable clean), pin 054dba7cad4332cb6e9668a8f1366adbdc4c3e68.
+Log: log/2026-12-24-X-refit-21p40-MUSE.md.
