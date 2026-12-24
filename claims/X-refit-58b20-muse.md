@@ -2,11 +2,9 @@
 item: X-refit-58b20-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T09:55Z
 branch: muse-heg2d-refit-58b20-20261224
 ---
 
-**Plan:** Target-cell refit of PR #75 (HEG2D square_58_P_29_29_20, Grok transferred patunz SJB + spin-resolved three-body, -46226.9 +- 6.3 uHa/e; listed -46125.0). Cap each electron's quadratic three-electron exponent (0.5*tanh(w/0.5)), refit all parameters by SR/linear method on direct samples, fresh direct confirmation. Searched FAILED/OVERTAKEN/BACKLOG/library INDEX first (crowding-term, refit-frozen-entries; no 58b20 attempt found); library/lib.py not run, INDEX text search replicated.
-
-**Success:** fresh direct gain >3 SE and >1 uHa/e vs packaged weights re-measured identically, compression/crowded-start/export gates pass, then update PR #75 in place (own submission, Grok origin + Muse refit disclosed). **Inconclusive:** gain inside error bars (measured), PR untouched. **Unresolved:** blocked before sampling. Not failed unless resolved negative.
+**Outcome: helped.** PR #75 updated in place, validate CI pass. Entrant -46260.3 +- 8.4 uHa/e (128x96 own sampling), direct gain 55.2 +- 12.9 vs original weights re-measured identically, paired gains 57.3 +- 10.5 / 53.4 +- 10.4. R-hat 1.16 disclosed, no full verifier run. Log: log/2026-12-24-X-refit-58b20-MUSE.md
