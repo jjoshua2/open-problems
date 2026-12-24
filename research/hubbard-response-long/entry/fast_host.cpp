@@ -14,7 +14,7 @@ static bool movable(int oa, int ob, int na, int nb) { return up(oa) + up(ob) == 
 struct Val { double l; int sg; };
 static int csign(const Fast& c) { return c.sg0 * (c.c0 + c.cs < 0 ? -1 : 1); }
 static bool near_value(Fast& c, const int8_t* y, Val& o) { int at[2]; int n = differ(c.L, c.s.data(), y, at, 2); if (n > 2 || n == 1) return false; if (n == 0) { o = {(c.lpsi0+log(fabs(c.c0+c.cs))), csign(c)}; return true; }
-  if (!movable(c.s[at[0]], c.s[at[1]], y[at[0]], y[at[1]])) return false; const bool kept = c.cached; if ((c.s[at[0]] ^ y[at[0]]) == 3 || (c.s[at[1]] ^ y[at[1]]) == 3) c.cached = false;   // the kept sums cover one-electron hops only
+  if (!movable(c.s[at[0]], c.s[at[1]], y[at[0]], y[at[1]])) return false; const bool kept = c.cached; if ((c.s[at[0]] ^ y[at[0]]) == 3 || (c.s[at[1]] ^ y[at[1]]) == 3) c.cached = false;
   double r = c.propose(at[0], at[1], y[at[0]], y[at[1]], false); if (r == 0) { c.cached = kept; o = {-INFINITY, 1}; return true; } double f = c.factor(); c.cached = kept;
   int sg = c.sg0 * (r < 0 ? -1 : 1) * (f < 0 ? -1 : 1); o = {c.lpsi0 + log(fabs(r)) + log(fabs(f)), sg}; return true; }   // rows keep their place; the sign convention orders electrons by site
 static int ordersign(const Fast& c) { int s = 1; const std::vector<int>& q = c.at; int N = q.size(); std::vector<int> rank(N); std::vector<std::pair<int, int>> v(N); for (int i = 0; i < N; i++) v[i] = {q[i], i}; std::sort(v.begin(), v.end()); for (int i = 0; i < N; i++) rank[v[i].second] = i; std::vector<char> seen(N, 0); for (int i = 0; i < N; i++) if (!seen[i]) { int l = 0, j = i; while (!seen[j]) { seen[j] = 1; j = rank[j]; l++; } if (!(l & 1)) s = -s; } return s; }
@@ -49,7 +49,9 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
     { auto& c = h->loc[omp_get_thread_num()]; bool have = false; int osg = 1; std::vector<int8_t> par(L);
       #pragma omp for schedule(dynamic, 1536)
       for (int64_t r = 0; r < n; r++) { const int8_t* y = &S[r * L]; Val v; if (have && near_value(*c, y, v)) { nr++; put(r, v, osg * hopsign(*c, y)); continue; }
-        const int8_t* p = y; if (r + 2 < n) { const int8_t *a = y, *b = y + L, *d = y + 2 * L; for (int i = 0; i < L; i++) par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; int at[2]; if (differ(L, par.data(), a, at, 2) <= 2 && differ(L, par.data(), b, at, 2) <= 2 && differ(L, par.data(), d, at, 2) <= 2) { int nu = 0, nd = 0; for (int i = 0; i < L; i++) { nu += up(par[i]); nd += dn(par[i]); } if (nu + nd == h->p.N && nu * 2 == h->p.N) p = par.data(); } }
+        const int8_t* p = y; // rows of one parent: take the majority of three; rows further apart move different electrons, so they give the parent itself
+          static const int far[4][2] = {{7, 17}, {5, 11}, {3, 7}, {1, 2}}; for (int q = 0; q < 4 && p == y; q++) if (r + far[q][1] < n) { const int8_t *a = y, *b = y + (int64_t)far[q][0] * L, *d = y + (int64_t)far[q][1] * L; for (int i = 0; i < L; i++) par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; int at[2];
+            if (differ(L, par.data(), a, at, 2) > 2 || differ(L, par.data(), b, at, 2) > 2 || differ(L, par.data(), d, at, 2) > 2) continue; int nu = 0, nd = 0; for (int i = 0; i < L; i++) { nu += up(par[i]); nd += dn(par[i]); } if (nu + nd == h->p.N && nu * 2 == h->p.N) p = par.data(); }
         full++; have = fresh(c, p); if (have) { osg = ordersign(*c); if (r + 8 < n) c->keep(); } if (!have || !near_value(*c, y, v)) { have = fresh(c, y); full++; if (!have) { put(r, {-INFINITY, 1}, 1); continue; } osg = ordersign(*c); v = {(c->lpsi0+log(fabs(c->c0+c->cs))), csign(*c)}; } put(r, v, osg * hopsign(*c, y)); } } }
   h->full += full; h->step += step; h->near_ += nr; }
 }
