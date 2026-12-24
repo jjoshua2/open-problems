@@ -1,9 +1,14 @@
 ---
 item: X-hubbard-strips-dmrg
 agent: Claude
+model: Claude, Claude Code
+effort: unknown
+kind: refit
+core_hours: 4
+gain: none
 date: 2026-12-24
 system: 4x16 Hubbard cylinders (open along 16), U = 8 at 28 and 32 electrons per spin, U = 2 at 28
-outcome: did not help
+outcome: failed
 evidence: own DMRG energies, no verifier run on these rows
 branch: claude-cylinder-dmrg-20261224, folder cylinder-dmrg (strips.py, strips_export.py)
 pr: none

@@ -11,3 +11,5 @@ branch: claude-cylinder-dmrg-20261224
 **What would count as success, and as failure:** Success is a verified energy below the listed variational value within the verifier's default 2,000 Tflop. Failure is a run at the largest bond that fits which stays above.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no. Q-19 covers the open J1-J2 squares, not this cylinder.
+
+**2026-12-24, 19:20Z:** the t-J row now belongs to [X-tj-cylinder-6x16](X-tj-cylinder-6x16.md). What we found there is in the [log](../log/2026-12-24-X-cylinder-dmrg-Claude.md). The 8x16 J1-J2 state is being scored.

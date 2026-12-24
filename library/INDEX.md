@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-91 papers and other teams' entries, 162 formulas, 113 pieces of code, 67 ideas.
+91 papers and other teams' entries, 164 formulas, 113 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -105,9 +105,11 @@ How to add an entry: [README.md](README.md).
 | [Linear method, and our joint step for orbitals and amplitude](formulas/linear-method-joint-step.md) | paper | checked | HEG2D, HEG3D | E-152, E-153, E-150, E-151, F-139 |
 | [Local energy and the two kinetic estimators (Laplacian and gradient)](formulas/local-energy-kinetic-estimators.md) | standard | checked | HEG2D, HEG3D, Hchain |  |
 | [Uniform exchange count and global spin recoloring for a localized singlet](formulas/localized-spin-recoloring.md) | ours | derived | HEG2D, HEG3D | Q-06 |
+| [Madelung audit and real-space cutoff scaling in the 2D Ewald sum](formulas/madelung-audit-square-cell-cutoff-scaling.md) | ours | derived | HEG2D | X-refit-42b50-muse |
 | [Energy of a wavefunction moved by a coordinate map, on draws from the original](formulas/mapped-state-energy-estimator.md) | standard | checked | HEG2D, HEG3D | E-163, F-038, F-062, F-063 |
 | [Empirical law for the motion-amplitude interaction energy](formulas/motion-amplitude-interaction-law.md) | ours | checked | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Backflow and pairing terms that move the nodes of the 14- and 26-electron states](formulas/moved-node-backflow-and-pairing.md) | ours | derived | HEG3D, HEG2D | V-098, V-097, V-099, V-080, V-105, F-106 … |
+| [Choosing the bond sizes of a matrix product state under a cost limit](formulas/mps-bond-sizes-under-a-cost-limit.md) | own | checked | J1J2, tJ, Hubbard, Heisenberg, TFIsing |  |
 | [Energy of a matrix product state, and how it follows the discarded weight](formulas/mps-energy-and-truncation-error.md) | standard | checked | TFIsing, Impurity, Hubbard, tJ, J1J2 | E-137, E-141, E-143, E-144 |
 | [Nearest-neighbour backflow for a Hubbard determinant](formulas/nearest-neighbour-backflow-hubbard.md) | paper | unchecked | Hubbard | Q-10 |
 | [Four- and five-electron terms at pair cost](formulas/neighbor-star-contractions.md) | ours | derived | HEG2D, HEG3D | V-017, V-016, V-095, V-082, E-107, E-106 … |
