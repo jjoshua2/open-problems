@@ -1,0 +1,12 @@
+[SCORE] /workspace/o47_marginal_start/runs/malafix_uniform blocks available 10 done 0
+[SCORE] block 1/10 t=15s rss=0.55GB
+[SCORE] block 2/10 t=18s rss=0.56GB
+[SCORE] block 3/10 t=20s rss=0.56GB
+[SCORE] block 4/10 t=23s rss=0.56GB
+[SCORE] block 5/10 t=26s rss=0.56GB
+[SCORE] block 6/10 t=28s rss=0.58GB
+[SCORE] block 7/10 t=31s rss=0.58GB
+[SCORE] block 8/10 t=33s rss=0.58GB
+[SCORE] block 9/10 t=35s rss=0.58GB
+[SCORE] block 10/10 t=38s rss=0.59GB
+[DONE] 10

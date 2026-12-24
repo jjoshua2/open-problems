@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "/workspace/o47_marginal_start/score_runs.py", line 15, in <module>
+    import score_arms as SA
+  File "/workspace/o47_marginal_start/score_arms.py", line 9, in <module>
+    import adjust_features as af
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/adjust_features.py", line 3, in <module>
+    import cell_bank as cb, cell26, cell_score as cs
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/cell_bank.py", line 3, in <module>
+    from cell_eval import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/cell_eval.py", line 3, in <module>
+    from cell26 import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/cell26.py", line 10, in <module>
+    from arc_density import native
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/arc_density.py", line 3, in <module>
+    from arc_affine import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/arc_affine.py", line 3, in <module>
+    from arc_lock import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/arc_lock.py", line 3, in <module>
+    from arc_guide import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/arc_guide.py", line 3, in <module>
+    from arc_path import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/arc_path.py", line 3, in <module>
+    import refine_tilt as prev
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_tilt.py", line 3, in <module>
+    from refine_proposal import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_proposal.py", line 3, in <module>
+    from refine_long import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_long.py", line 3, in <module>
+    from refine_holdout import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_holdout.py", line 3, in <module>
+    from refine_pair import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_pair.py", line 3, in <module>
+    from refine_search import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_search.py", line 3, in <module>
+    from refine_neural import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_neural.py", line 3, in <module>
+    import refine_test as rt
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_test.py", line 3, in <module>
+    from refine_lock import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_lock.py", line 4, in <module>
+    from refine_model import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-size/refine_model.py", line 3, in <module>
+    from base import *
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-tangent/base.py", line 11, in <module>
+    from generate import features,fields,potential,tau50,energy,mul,dot
+  File "/workspace/o47_marginal_start/research/heg2d-rs50/neural/HEG2D-hierarchy/generate.py", line 11, in <module>
+    T=Path(os.environ['T'])
+           ~~~~~~~~~~^^^^^
+  File "<frozen os>", line 717, in __getitem__
+KeyError: 'T'
+[SCORE] /workspace/o47_marginal_start/runs/single_uniform blocks available 12 done 7
+[SCORE] block 8/12 t=21s rss=0.56GB
+[SCORE] block 9/12 t=24s rss=0.56GB
+[SCORE] block 10/12 t=27s rss=0.56GB
+[SCORE] block 11/12 t=31s rss=0.56GB
+[SCORE] block 12/12 t=34s rss=0.56GB
+[DONE] 12

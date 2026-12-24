@@ -1,0 +1,15 @@
+{
+ "family": "mala",
+ "start": "uniform",
+ "seed": 104,
+ "chains": 8,
+ "completed_blocks": 8,
+ "iters": 160,
+ "step": 3.400468485338594,
+ "key": "shape",
+ "steps_per_record": 4,
+ "records_per_block": 5,
+ "blocks": 3,
+ "L": 451.8888386354951,
+ "target_acc": 0.57
+}

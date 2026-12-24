@@ -1,0 +1,15 @@
+{
+ "family": "all",
+ "start": "compressed",
+ "seed": 103,
+ "chains": 8,
+ "completed_blocks": 45,
+ "iters": 900,
+ "step": 9.108021563362858,
+ "key": "shape",
+ "steps_per_record": 4,
+ "records_per_block": 5,
+ "blocks": 3,
+ "L": 451.8888386354951,
+ "target_acc": 0.35
+}

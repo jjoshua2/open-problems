@@ -1,0 +1,5 @@
+[START] all compressed logpsi mean -1174.63 min -1207.67 rg 0.0551 step 4.067
+[BLOCK 1/3] iters=20 acc=0.600 step=5.222 logpsi=-1051.54 rg=0.0687 mind=0.0062 dt=14.6s rss=0.53GB
+[BLOCK 2/3] iters=40 acc=0.544 step=6.339 logpsi=-866.14 rg=0.0964 mind=0.0085 dt=6.1s rss=0.54GB
+[BLOCK 3/3] iters=60 acc=0.525 step=7.551 logpsi=-662.73 rg=0.1303 mind=0.0125 dt=5.6s rss=0.54GB
+[DONE] 30.2067391872406

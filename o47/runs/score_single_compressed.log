@@ -1,0 +1,9 @@
+[SCORE] /workspace/o47_marginal_start/runs/single_compressed blocks available 7 done 0
+[SCORE] block 1/7 t=15s rss=0.55GB
+[SCORE] block 2/7 t=17s rss=0.56GB
+[SCORE] block 3/7 t=20s rss=0.56GB
+[SCORE] block 4/7 t=23s rss=0.56GB
+[SCORE] block 5/7 t=25s rss=0.56GB
+[SCORE] block 6/7 t=28s rss=0.57GB
+[SCORE] block 7/7 t=30s rss=0.57GB
+[DONE] 7

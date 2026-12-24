@@ -1,0 +1,32 @@
+[RESUME] block 3/60 iters=60
+[BLOCK 4/60] iters=80 acc=0.287 step=3.951 logpsi=70.86 rg=0.4025 mind=0.1392 dt=45.1s rss=0.80GB
+[BLOCK 5/60] iters=100 acc=0.244 step=3.951 logpsi=72.12 rg=0.4025 mind=0.1436 dt=31.8s rss=0.80GB
+[BLOCK 6/60] iters=120 acc=0.281 step=3.951 logpsi=72.14 rg=0.4028 mind=0.1475 dt=37.7s rss=0.80GB
+[BLOCK 7/60] iters=140 acc=0.294 step=3.951 logpsi=72.32 rg=0.4034 mind=0.1469 dt=41.2s rss=0.80GB
+[BLOCK 8/60] iters=160 acc=0.344 step=3.951 logpsi=71.96 rg=0.4038 mind=0.1412 dt=46.4s rss=0.80GB
+Traceback (most recent call last):
+  File "/workspace/o47_marginal_start/sampler.py", line 239, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/o47_marginal_start/sampler.py", line 219, in main
+    atomic_savez(os.path.join(a.outdir, 'partial_block.npz'), block=b, nrec=ri + 1, X=np.array(X), LP=np.array(LP),
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 accs=np.array(accs), sw=np.array(sw), x_cur=x, lp_cur=lp, step=step, iters=iters,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 rng_state=np.array(rng.bit_generator.state, dtype=object))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/o47_marginal_start/sampler.py", line 28, in atomic_savez
+    tmp = path + '.tmp.npz'; np.savez(tmp, **kw); os.replace(tmp, path)
+                             ~~~~~~~~^^^^^^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 673, in savez
+    _savez(file, args, kwds, False, allow_pickle=allow_pickle)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 779, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/zipfile/__init__.py", line 1383, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/pilot_mala_compressed/partial_block.npz.tmp.npz'

@@ -1,0 +1,24 @@
+[START] single uniform logpsi mean -40.48 min -93.57 rg 0.3497 step 16.500
+[BLOCK 1/400] iters=40 acc=0.537 step=16.500 logpsi=58.34 rg=0.3954 mind=0.1033 dt=218.8s rss=0.52GB
+[BLOCK 2/400] iters=80 acc=0.531 step=16.500 logpsi=65.91 rg=0.3999 mind=0.1132 dt=197.2s rss=0.52GB
+[BLOCK 3/400] iters=120 acc=0.537 step=16.500 logpsi=64.85 rg=0.4004 mind=0.1098 dt=215.4s rss=0.52GB
+[BLOCK 4/400] iters=160 acc=0.527 step=16.500 logpsi=64.88 rg=0.4006 mind=0.1118 dt=246.2s rss=0.52GB
+[BLOCK 5/400] iters=200 acc=0.541 step=16.500 logpsi=65.82 rg=0.3996 mind=0.1141 dt=321.8s rss=0.52GB
+[BLOCK 6/400] iters=240 acc=0.544 step=16.500 logpsi=66.14 rg=0.3992 mind=0.1158 dt=313.6s rss=0.52GB
+[BLOCK 7/400] iters=280 acc=0.531 step=16.500 logpsi=65.84 rg=0.4008 mind=0.1146 dt=561.3s rss=0.52GB
+[BLOCK 8/400] iters=320 acc=0.529 step=16.500 logpsi=65.97 rg=0.4009 mind=0.1147 dt=536.8s rss=0.52GB
+[WALL] stop before block 8
+[DONE] 2615.36269903183
+[RESUME] block 8/400 iters=320
+[BLOCK 9/400] iters=360 acc=0.526 step=16.500 logpsi=65.36 rg=0.4007 mind=0.1132 dt=232.1s rss=0.50GB
+[BLOCK 10/400] iters=400 acc=0.528 step=16.500 logpsi=65.51 rg=0.4018 mind=0.1116 dt=173.2s rss=0.51GB
+[BLOCK 11/400] iters=440 acc=0.538 step=16.500 logpsi=65.13 rg=0.3997 mind=0.1110 dt=188.2s rss=0.51GB
+[BLOCK 12/400] iters=480 acc=0.531 step=16.500 logpsi=64.98 rg=0.3998 mind=0.1127 dt=190.2s rss=0.51GB
+[WALL] stop before block 12
+[DONE] 783.8789782524109
+[RESUME] block 12/400 iters=480
+[BLOCK 13/400] iters=520 acc=0.519 step=16.500 logpsi=65.12 rg=0.3999 mind=0.1163 dt=284.9s rss=0.50GB
+[RESUME-PARTIAL] block 13 records done 5
+[RESUME] block 13/400 iters=540
+[BLOCK 14/400] iters=560 acc=0.531 step=16.500 logpsi=65.03 rg=0.4005 mind=0.1095 dt=669.4s rss=0.48GB
+[BLOCK 15/400] iters=600 acc=0.525 step=16.500 logpsi=65.60 rg=0.4000 mind=0.1146 dt=235.9s rss=0.48GB

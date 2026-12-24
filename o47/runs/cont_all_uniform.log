@@ -1,0 +1,70 @@
+[RESUME] block 3/60 iters=60
+[BLOCK 4/60] iters=80 acc=0.344 step=5.288 logpsi=35.16 rg=0.3760 mind=0.0738 dt=10.9s rss=0.50GB
+[BLOCK 5/60] iters=100 acc=0.350 step=5.288 logpsi=43.03 rg=0.3820 mind=0.0782 dt=5.1s rss=0.51GB
+[BLOCK 6/60] iters=120 acc=0.319 step=5.288 logpsi=48.06 rg=0.3864 mind=0.0816 dt=4.6s rss=0.51GB
+[BLOCK 7/60] iters=140 acc=0.312 step=5.288 logpsi=50.96 rg=0.3897 mind=0.0867 dt=4.0s rss=0.51GB
+[BLOCK 8/60] iters=160 acc=0.263 step=5.288 logpsi=55.17 rg=0.3923 mind=0.0883 dt=4.3s rss=0.51GB
+[BLOCK 9/60] iters=180 acc=0.312 step=5.288 logpsi=58.20 rg=0.3924 mind=0.0942 dt=4.3s rss=0.51GB
+[BLOCK 10/60] iters=200 acc=0.256 step=5.288 logpsi=59.84 rg=0.3938 mind=0.0980 dt=4.2s rss=0.51GB
+[BLOCK 11/60] iters=220 acc=0.244 step=5.288 logpsi=61.48 rg=0.3964 mind=0.1072 dt=4.2s rss=0.51GB
+[BLOCK 12/60] iters=240 acc=0.244 step=5.288 logpsi=62.55 rg=0.3993 mind=0.1173 dt=4.3s rss=0.51GB
+[BLOCK 13/60] iters=260 acc=0.206 step=5.288 logpsi=63.19 rg=0.3985 mind=0.1135 dt=4.2s rss=0.51GB
+[BLOCK 14/60] iters=280 acc=0.256 step=5.288 logpsi=63.18 rg=0.3992 mind=0.1077 dt=4.1s rss=0.51GB
+[BLOCK 15/60] iters=300 acc=0.287 step=5.288 logpsi=62.85 rg=0.3989 mind=0.0991 dt=4.1s rss=0.51GB
+[BLOCK 16/60] iters=320 acc=0.269 step=5.288 logpsi=62.52 rg=0.3991 mind=0.1066 dt=4.7s rss=0.51GB
+[BLOCK 17/60] iters=340 acc=0.244 step=5.288 logpsi=63.44 rg=0.3990 mind=0.1033 dt=4.6s rss=0.51GB
+[BLOCK 18/60] iters=360 acc=0.231 step=5.288 logpsi=63.81 rg=0.3985 mind=0.1024 dt=4.5s rss=0.51GB
+[BLOCK 19/60] iters=380 acc=0.275 step=5.288 logpsi=63.68 rg=0.3970 mind=0.1033 dt=5.0s rss=0.51GB
+[BLOCK 20/60] iters=400 acc=0.237 step=5.288 logpsi=63.75 rg=0.3989 mind=0.1092 dt=4.7s rss=0.51GB
+[BLOCK 21/60] iters=420 acc=0.237 step=5.288 logpsi=64.24 rg=0.4011 mind=0.1064 dt=4.7s rss=0.51GB
+[BLOCK 22/60] iters=440 acc=0.231 step=5.288 logpsi=64.50 rg=0.4012 mind=0.1065 dt=5.1s rss=0.51GB
+[BLOCK 23/60] iters=460 acc=0.200 step=5.288 logpsi=64.76 rg=0.4003 mind=0.1057 dt=4.6s rss=0.51GB
+[BLOCK 24/60] iters=480 acc=0.237 step=5.288 logpsi=64.40 rg=0.4004 mind=0.1142 dt=5.1s rss=0.51GB
+[BLOCK 25/60] iters=500 acc=0.263 step=5.288 logpsi=64.74 rg=0.4011 mind=0.1115 dt=5.0s rss=0.51GB
+[BLOCK 26/60] iters=520 acc=0.269 step=5.288 logpsi=64.38 rg=0.4001 mind=0.1130 dt=4.6s rss=0.51GB
+[BLOCK 27/60] iters=540 acc=0.281 step=5.288 logpsi=64.44 rg=0.4002 mind=0.1092 dt=4.7s rss=0.51GB
+[BLOCK 28/60] iters=560 acc=0.194 step=5.288 logpsi=64.72 rg=0.4003 mind=0.1102 dt=4.8s rss=0.51GB
+[BLOCK 29/60] iters=580 acc=0.194 step=5.288 logpsi=64.62 rg=0.3990 mind=0.1088 dt=4.8s rss=0.51GB
+[BLOCK 30/60] iters=600 acc=0.194 step=5.288 logpsi=64.74 rg=0.4013 mind=0.1163 dt=4.9s rss=0.51GB
+[BLOCK 31/60] iters=620 acc=0.169 step=5.288 logpsi=64.66 rg=0.4004 mind=0.1120 dt=5.4s rss=0.51GB
+[BLOCK 32/60] iters=640 acc=0.244 step=5.288 logpsi=64.91 rg=0.4013 mind=0.1112 dt=4.6s rss=0.51GB
+[BLOCK 33/60] iters=660 acc=0.225 step=5.288 logpsi=65.21 rg=0.3990 mind=0.1053 dt=6.1s rss=0.51GB
+[BLOCK 34/60] iters=680 acc=0.225 step=5.288 logpsi=64.74 rg=0.3982 mind=0.1141 dt=5.5s rss=0.51GB
+[BLOCK 35/60] iters=700 acc=0.200 step=5.288 logpsi=65.09 rg=0.3993 mind=0.1158 dt=4.9s rss=0.51GB
+[BLOCK 36/60] iters=720 acc=0.206 step=5.288 logpsi=65.17 rg=0.4000 mind=0.1084 dt=5.2s rss=0.51GB
+[BLOCK 37/60] iters=740 acc=0.250 step=5.288 logpsi=64.66 rg=0.4008 mind=0.1064 dt=5.4s rss=0.51GB
+[BLOCK 38/60] iters=760 acc=0.231 step=5.288 logpsi=64.62 rg=0.4003 mind=0.1123 dt=4.9s rss=0.51GB
+[BLOCK 39/60] iters=780 acc=0.181 step=5.288 logpsi=64.56 rg=0.4004 mind=0.1105 dt=5.3s rss=0.51GB
+[BLOCK 40/60] iters=800 acc=0.206 step=5.288 logpsi=64.59 rg=0.4016 mind=0.1093 dt=5.4s rss=0.51GB
+[BLOCK 41/60] iters=820 acc=0.212 step=5.288 logpsi=65.07 rg=0.4006 mind=0.1135 dt=5.0s rss=0.51GB
+[BLOCK 42/60] iters=840 acc=0.212 step=5.288 logpsi=65.56 rg=0.3999 mind=0.1148 dt=5.6s rss=0.51GB
+[BLOCK 43/60] iters=860 acc=0.212 step=5.288 logpsi=65.85 rg=0.3980 mind=0.1157 dt=4.7s rss=0.51GB
+[BLOCK 44/60] iters=880 acc=0.225 step=5.288 logpsi=65.65 rg=0.3993 mind=0.1148 dt=5.3s rss=0.51GB
+[BLOCK 45/60] iters=900 acc=0.169 step=5.288 logpsi=65.85 rg=0.4011 mind=0.1184 dt=4.7s rss=0.51GB
+[BLOCK 46/60] iters=920 acc=0.206 step=5.288 logpsi=66.17 rg=0.4024 mind=0.1188 dt=5.2s rss=0.51GB
+Traceback (most recent call last):
+  File "/workspace/o47_marginal_start/sampler.py", line 239, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/o47_marginal_start/sampler.py", line 219, in main
+    atomic_savez(os.path.join(a.outdir, 'partial_block.npz'), block=b, nrec=ri + 1, X=np.array(X), LP=np.array(LP),
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 accs=np.array(accs), sw=np.array(sw), x_cur=x, lp_cur=lp, step=step, iters=iters,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 rng_state=np.array(rng.bit_generator.state, dtype=object))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/o47_marginal_start/sampler.py", line 28, in atomic_savez
+    tmp = path + '.tmp.npz'; np.savez(tmp, **kw); os.replace(tmp, path)
+                             ~~~~~~~~^^^^^^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 673, in savez
+    _savez(file, args, kwds, False, allow_pickle=allow_pickle)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 779, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/zipfile/__init__.py", line 1383, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/pilot_all_uniform/partial_block.npz.tmp.npz'

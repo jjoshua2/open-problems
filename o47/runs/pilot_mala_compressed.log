@@ -1,0 +1,5 @@
+[START] mala compressed logpsi mean -1169.25 min -1201.68 rg 0.0551 step 9.038
+[BLOCK 1/3] iters=20 acc=0.625 step=9.549 logpsi=57.03 rg=0.3890 mind=0.1048 dt=45.9s rss=0.80GB
+[BLOCK 2/3] iters=40 acc=0.188 step=7.074 logpsi=67.70 rg=0.4018 mind=0.1243 dt=28.3s rss=0.81GB
+[BLOCK 3/3] iters=60 acc=0.206 step=5.240 logpsi=69.53 rg=0.4012 mind=0.1321 dt=28.5s rss=0.81GB
+[DONE] 106.85187935829163

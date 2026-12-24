@@ -1,0 +1,10 @@
+[START] mala compressed logpsi mean -1164.76 min -1200.25 rg 0.0565 step 3.600
+[BLOCK 1/400] iters=40 acc=0.113 step=3.600 logpsi=-1026.02 rg=0.0932 mind=0.0138 dt=132.8s rss=0.81GB
+[BLOCK 2/400] iters=80 acc=0.303 step=3.600 logpsi=-817.02 rg=0.1332 mind=0.0291 dt=125.5s rss=0.81GB
+[BLOCK 3/400] iters=120 acc=0.372 step=3.600 logpsi=-699.82 rg=0.1743 mind=0.0455 dt=162.8s rss=0.81GB
+[BLOCK 4/400] iters=160 acc=0.372 step=3.600 logpsi=-692.81 rg=0.1841 mind=0.0467 dt=116.9s rss=0.81GB
+[BLOCK 5/400] iters=200 acc=0.362 step=3.600 logpsi=-691.67 rg=0.1842 mind=0.0442 dt=112.9s rss=0.81GB
+[BLOCK 6/400] iters=240 acc=0.369 step=3.600 logpsi=-687.80 rg=0.1844 mind=0.0431 dt=217.8s rss=0.81GB
+[BLOCK 7/400] iters=280 acc=0.412 step=3.600 logpsi=-641.88 rg=0.1946 mind=0.0430 dt=240.1s rss=0.81GB
+[BLOCK 8/400] iters=320 acc=0.494 step=3.600 logpsi=-540.72 rg=0.2230 mind=0.0582 dt=249.9s rss=0.81GB
+[BLOCK 9/400] iters=360 acc=0.497 step=3.600 logpsi=-535.27 rg=0.2261 mind=0.0568 dt=254.6s rss=0.81GB

@@ -1,0 +1,39 @@
+[START] mala compressed logpsi mean -1165.51 min -1218.68 rg 0.0564 step 1.800
+[BLOCK 1/400] iters=40 acc=0.559 step=1.800 logpsi=-827.74 rg=0.1008 mind=0.0218 dt=219.2s rss=0.81GB
+[BLOCK 2/400] iters=80 acc=0.794 step=1.800 logpsi=-441.90 rg=0.1781 mind=0.0472 dt=103.2s rss=0.81GB
+[BLOCK 3/400] iters=120 acc=0.966 step=1.800 logpsi=-174.61 rg=0.2462 mind=0.0662 dt=82.4s rss=0.81GB
+[BLOCK 4/400] iters=160 acc=1.000 step=1.800 logpsi=-35.67 rg=0.3000 mind=0.0813 dt=78.2s rss=0.81GB
+[BLOCK 5/400] iters=200 acc=0.988 step=1.800 logpsi=15.15 rg=0.3324 mind=0.0902 dt=65.2s rss=0.81GB
+[BLOCK 6/400] iters=240 acc=1.000 step=1.800 logpsi=38.89 rg=0.3543 mind=0.0968 dt=52.2s rss=0.81GB
+[BLOCK 7/400] iters=280 acc=1.000 step=1.800 logpsi=52.26 rg=0.3718 mind=0.1092 dt=73.5s rss=0.81GB
+[BLOCK 8/400] iters=320 acc=1.000 step=1.800 logpsi=58.02 rg=0.3846 mind=0.1110 dt=73.5s rss=0.81GB
+[BLOCK 9/400] iters=360 acc=1.000 step=1.800 logpsi=61.05 rg=0.3930 mind=0.1085 dt=72.2s rss=0.81GB
+[BLOCK 10/400] iters=400 acc=1.000 step=1.800 logpsi=61.61 rg=0.3963 mind=0.1096 dt=79.0s rss=0.81GB
+[BLOCK 11/400] iters=440 acc=0.994 step=1.800 logpsi=62.90 rg=0.3971 mind=0.0997 dt=58.2s rss=0.81GB
+[BLOCK 12/400] iters=480 acc=0.997 step=1.800 logpsi=64.34 rg=0.3983 mind=0.1116 dt=44.8s rss=0.81GB
+[BLOCK 13/400] iters=520 acc=0.997 step=1.800 logpsi=64.57 rg=0.3993 mind=0.1110 dt=187.3s rss=0.81GB
+[BLOCK 14/400] iters=560 acc=1.000 step=1.800 logpsi=64.33 rg=0.3993 mind=0.1115 dt=43.2s rss=0.81GB
+[BLOCK 15/400] iters=600 acc=1.000 step=1.800 logpsi=64.03 rg=0.3997 mind=0.1083 dt=47.5s rss=0.81GB
+[BLOCK 16/400] iters=640 acc=1.000 step=1.800 logpsi=65.32 rg=0.4001 mind=0.1123 dt=55.8s rss=0.81GB
+[BLOCK 17/400] iters=680 acc=0.997 step=1.800 logpsi=65.21 rg=0.4008 mind=0.1152 dt=77.0s rss=0.81GB
+[WALL] stop before block 17
+[DONE] 1433.6101624965668
+[RESUME] block 17/400 iters=680
+[BLOCK 18/400] iters=720 acc=1.000 step=1.800 logpsi=64.40 rg=0.4007 mind=0.1113 dt=150.9s rss=0.80GB
+[BLOCK 19/400] iters=760 acc=0.994 step=1.800 logpsi=65.37 rg=0.4015 mind=0.1112 dt=82.0s rss=0.80GB
+[BLOCK 20/400] iters=800 acc=0.997 step=1.800 logpsi=65.36 rg=0.4011 mind=0.1111 dt=996.1s rss=0.80GB
+[RESUME-PARTIAL] block 20 records done 8
+[RESUME] block 20/400 iters=832
+E1223 23:51:42.519150 1567069 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_step_mala for CPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1223 23:51:51.534983 1563956 slow_operation_alarm.cc:140] The operation took 2m9.016611095s
+
+********************************
+[Compiling module jit_step_mala for CPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+[BLOCK 21/400] iters=840 acc=0.997 step=1.800 logpsi=65.14 rg=0.3992 mind=0.1089 dt=533.0s rss=0.69GB
+[BLOCK 22/400] iters=880 acc=0.997 step=1.800 logpsi=64.18 rg=0.3990 mind=0.1002 dt=129.8s rss=0.70GB
+[BLOCK 23/400] iters=920 acc=0.997 step=1.800 logpsi=64.60 rg=0.3995 mind=0.1122 dt=105.5s rss=0.70GB
+[BLOCK 24/400] iters=960 acc=0.991 step=1.800 logpsi=64.95 rg=0.3992 mind=0.1118 dt=104.4s rss=0.70GB

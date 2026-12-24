@@ -1,0 +1,10 @@
+[START] mala uniform logpsi mean -16.24 min -49.63 rg 0.3702 step 3.600
+[BLOCK 1/400] iters=40 acc=0.816 step=3.600 logpsi=49.63 rg=0.3889 mind=0.0998 dt=96.1s rss=0.81GB
+[BLOCK 2/400] iters=80 acc=0.478 step=3.600 logpsi=68.22 rg=0.4022 mind=0.1312 dt=85.7s rss=0.81GB
+[BLOCK 3/400] iters=120 acc=0.428 step=3.600 logpsi=70.74 rg=0.4046 mind=0.1348 dt=73.6s rss=0.81GB
+[BLOCK 4/400] iters=160 acc=0.331 step=3.600 logpsi=72.22 rg=0.4038 mind=0.1379 dt=71.4s rss=0.81GB
+[BLOCK 5/400] iters=200 acc=0.344 step=3.600 logpsi=72.17 rg=0.4046 mind=0.1406 dt=69.1s rss=0.81GB
+[BLOCK 6/400] iters=240 acc=0.338 step=3.600 logpsi=72.68 rg=0.4045 mind=0.1418 dt=68.7s rss=0.81GB
+[BLOCK 7/400] iters=280 acc=0.281 step=3.600 logpsi=72.78 rg=0.4039 mind=0.1456 dt=64.4s rss=0.81GB
+[BLOCK 8/400] iters=320 acc=0.394 step=3.600 logpsi=72.39 rg=0.4034 mind=0.1463 dt=81.1s rss=0.81GB
+[BLOCK 9/400] iters=360 acc=0.344 step=3.600 logpsi=71.93 rg=0.4029 mind=0.1385 dt=82.1s rss=0.81GB
