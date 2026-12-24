@@ -1,7 +1,7 @@
 """tight clusters of 4 to 58 electrons as starting points: do they fall apart, and does any gain log psi against ordinary chains?"""
 from vmc import *
 s=dict(np.load(sys.argv[1],allow_pickle=True));c=make_cfg(**json.loads(str(s['cfg'])));p={k[2:]:np.asarray(v) for k,v in s.items() if k.startswith('p_')}
-R=Runner(c,sorted(p));L=c.L*c.rs;r=np.random.default_rng(8);sizes=[4,6,9,13,17,23,32,45,c.n];N=252;X=s['x'][:N].copy().reshape(N,c.n,2);m=np.array([sizes[i%9] for i in range(N)]);f=np.array([[.6,.4,.25,.12][(i//9)%4] for i in range(N)])
+R=Runner(c,sorted(p));L=c.L*c.rs;r=np.random.default_rng(8);sizes=[k for k in (4,6,9,13,17,23,32,45) if k<.8*c.n]+[c.n];N=252;X=s['x'][:N].copy().reshape(N,c.n,2);m=np.array([sizes[i%len(sizes)] for i in range(N)]);f=np.array([[.6,.4,.25,.12][(i//9)%4] for i in range(N)])
 for i in range(N):
     o=X[i,r.integers(c.n)].copy();d=X[i]-o;d-=L*np.round(d/L);j=np.argsort((d**2).sum(1))[:m[i]];X[i,j]=(o+d[j]*f[i]+r.normal(size=(m[i],2))*.02*c.rs)
 x=(X%L).reshape(N,-1);lp=lambda x:np.asarray(R.lp(p,R.sh(x))).ravel();l=lp(x);lp0=l.copy();ref=lp(s['x'][:1024]);print('ordinary log psi %.1f +- %.1f, max %.1f'%(ref.mean(),ref.std(),ref.max()));top=l.copy()

@@ -1,0 +1,24 @@
+ordinary log psi 11.3 +- 2.4, max 18.7
+squeeze 0.6 [(4, 12), (6, 9), (9, 3), (13, -3), (17, -17), (23, -42), (32, -95), (42, -174)]
+squeeze 0.4 [(4, 10), (6, 9), (9, -7), (13, -31), (17, -70), (23, -135), (32, -279), (42, -496)]
+squeeze 0.25 [(4, 8), (6, -1), (9, -24), (13, -69), (17, -132), (23, -271), (32, -540), (42, -934)]
+squeeze 0.12 [(4, 4), (6, -15), (9, -54), (13, -128), (17, -241), (23, -465), (32, -925), (42, -1620)]
+12 log psi min -1223 med 9 max 19 most neighbors within 1.5 rs: max 41 chains above 8: 26 steps [0.0949 0.35  ] t 25
+24 log psi min -90 med 11 max 17 most neighbors within 1.5 rs: max 6 chains above 8: 0 steps [0.3329 0.35  ] t 50
+36 log psi min 4 med 11 max 16 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.3329 0.35  ] t 72
+48 log psi min 4 med 11 max 18 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.35 0.35] t 96
+60 log psi min 3 med 11 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3167 0.35  ] t 119
+72 log psi min -0 med 11 max 17 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.3414 0.35  ] t 143
+84 log psi min 5 med 12 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3247 0.35  ] t 166
+96 log psi min 5 med 11 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3414 0.35  ] t 189
+108 log psi min 4 med 11 max 18 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3329 0.35  ] t 210
+120 log psi min 2 med 11 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3414 0.35  ] t 233
+132 log psi min 3 med 11 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3167 0.35  ] t 257
+144 log psi min 3 med 11 max 20 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.3414 0.35  ] t 283
+156 log psi min 4 med 11 max 16 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3247 0.35  ] t 304
+168 log psi min 2 med 11 max 18 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.3247 0.35  ] t 326
+180 log psi min 3 med 11 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3247 0.35  ] t 350
+192 log psi min 1 med 11 max 18 most neighbors within 1.5 rs: max 5 chains above 8: 0 steps [0.3247 0.35  ] t 372
+204 log psi min 5 med 11 max 17 most neighbors within 1.5 rs: max 4 chains above 8: 0 steps [0.3167 0.35  ] t 397
+highest log psi seen in any chain 20.5
+final energies: median -150682, further than .87 Ha: 0

@@ -15,14 +15,14 @@ def st(d):
         s=g['detail']
         if g['name']=='rhat': o.append('R-hat '+f"{float(re.search(r'= ([\d.]+)',s)[1]):.3f}")
         elif g['name']=='tails': o.append('tail index '+f"{float(re.search(r'index ([\d.]+)',s)[1]):.1f}")
-        elif g['name']=='modes': o.append('a group of chains with higher log|psi|')
+        elif g['name']=='modes': o.append('a group of chains with higher weight')
         elif g['name']=='kinetic_estimators': o.append('the two kinetic energy estimators')
         elif g['name']=='thermalisation': o.append('thermalisation')
         elif g['name']=='ess': o.append('effective sample size')
         else: o.append(g['name'])
     return 'qualified, '+(', '.join(o[:-1])+' and '+o[-1] if len(o)>1 else o[0])+(' is a warning' if len(o)==1 else ' are warnings')
 ld=max(float(re.search(r'most ([\d.e+-]+) Ha',d['local_energy_note'])[1]) for d in(A,C)); rows=[r for r in json.load(open(f'inst{c}.json'))['rows']]
-best=min((r for r in rows if r['bound_type']=='variational'),key=lambda r:r['energy']);ref=re.search(r'^(.*?), .*\((\d{4})\)',best['reference']);dg=5
+best=min((r for r in rows if r['bound_type']=='variational'),key=lambda r:r['energy']);ref=re.search(r'^(.*?), .*\((\d{4})\)',best['reference']) or ['',best['reference'].split(',')[0],'2026 entry on this leaderboard'];dg=5
 pk=open(f't{c}.pocket').read();nb=[int(x) for x in re.findall(r'nbad (\d+)',pk)];cr=open(f't{c}.crowd').read();ordm=float(re.search(r'ordinary log psi .*max ([\d.-]+)',cr)[1]);hi=float(re.search(r'highest log psi seen in any chain ([\d.-]+)',cr)[1]);left=int(re.search(r'further than [\d.]+ Ha: (\d+)',cr)[1])
 last=int(re.findall(r'chains above 8: (\d+)',cr)[-1]);lk=re.search(r'their log psi at most (-?\d+), ordinary at least (-?\d+)',cr);lg=lambda p:[l for l in open(p) if ' E ' in l]
 s1,s2=len(lg(I['logs'][0])),len(lg(I['logs'][1]));npar=sum(v.size for v in np.load(f'params_{c}.npz').values())
