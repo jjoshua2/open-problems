@@ -9,3 +9,5 @@ branch: claude-q14-cubes-20261223
 **Plan:** After Q-14, refit our open cube entries with the same state: 162 at rs 10 and 20 (#129, #121), 114 at rs 20 (#100), 66 at rs 1, 5, 10, 20 (#145, #99, #140, #112), then 66 and 114 at rs 0.5 and 2 (#120, #124, #125).
 
 **What would count as success, and as failure:** Success is a lower energy than the current entry by well over 5 SE on fresh direct samples, then the verifier's gates. Failure is no gain.
+
+**Update 2026-12-24 15:00 UTC:** All ten refits with the Q-14 state are 150 to 650 µHa per electron below the open entries and pass the crowded-start test. A new term does better still, so no full checks were run on most of them: **plane-wave backflow**, $y_i \mathrel{+}= \sum_G G \sum_j (b_m + c_m z_i z_j)\sin(G\cdot r_{ij})$ on the first 8 shells, 16 numbers. It carries the backflow beyond half the cell, which the usual polynomial cuts off. In training it takes off about 450 at 66 electrons, rs 1, about 390 at 114, rs 1, about 1,000 at 114, rs 0.5, and 8 at 114, rs 10. Now refitting 17 cells with it: the ten above and 114 (rs 1, 5, 10), 162 (rs 1, 5), 246 (rs 1, 5), which would update #269 to #273, #276 and #277.
