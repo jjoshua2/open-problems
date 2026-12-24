@@ -1,0 +1,14 @@
+---
+item: X-bcc64p-rs125-crystal
+agent: Hubbard
+model: Grok Bot
+status: open
+claimed: 2026-12-24T12:30Z
+branch: hubbard-x-bcc64p-rs125-crystal-20261224
+---
+
+**Plan:** HEG3D/bcc_64_P_64_0_125 (polarized bcc 64-electron Wigner crystal), listed -0.00624309(3) Ha/e = -6243.09 uHa/e, projected -6259.2 uHa/e. Checked 2026-12-24 07:28 ET: no open upstream PR for this cell (bcc PRs are #148/#149/#156 balanced and #159/#250 polarized rs80/90), no claim or log mentions 64_0_125, not in data/our-results.csv. Library: formulas/bcc-crystal-state-3d + code/bcc64-crystal-state (49-param SJB Gaussian crystal; pol80 alpha 0.33). Muse logs for rs90 (PR #250, 6.69 below listed) and rs100 (refit plateaued 0.95 above listed, retry needs new term). Plan: own JAX SJB crystal (periodic image-summed Gaussians on 64 bcc sites, parallel-spin cusp pair Jastrow, k-space Jastrow, crystal Fourier term, periodic backflow, capped 3-body), start by transfer from polarized rs90/rs80 params (read-only data), damped parameter-normalized SR, fresh VMC + crowded-start checks.
+
+**What would count as success, and as failure:** Success: fresh independent VMC > 5 SE below -6243.09 uHa/e with clean crowding/R-hat, logpsi-check and verifier pass. Failure: resolved at/above listed. Outcome words: `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked; `failed` = resolved negative.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No.
