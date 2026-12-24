@@ -2,7 +2,7 @@
 item: X-refit-37p30-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T17:13Z
 branch: muse-heg2d-refit-37p30-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg2d-refit-37p30-20261224
 **What would count as success, and as failure:** Success: fresh direct energy below PR #40's current state by >3 combined SE (paired gain >3 SE and >1 uHa/e), compression/crowded-start/parity/export gates pass, then update PR #40 in place. Inconclusive: measured gain inside error bars/below gate. Failed: resolved worse. Unresolved: blocked/not measured.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-148/F-152 are the uncapped three-body defect; different here: per-electron tanh cap plus crowded-start test.
+
+**Result:** helped; PR #40 updated in place to -31960.30 +- 1.34 uHa/e pooled, CI pass. See log/2026-12-24-X-refit-37p30-muse.md.
