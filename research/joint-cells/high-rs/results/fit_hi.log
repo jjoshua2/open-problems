@@ -1,0 +1,50 @@
+04:38:02 start: joint.py fit data/joint3v.npz high-rs/joint3v_hi.npz 6 14@3 14@9 14@20 38@6 38@15 54@4 54@8 54@15 14@30 38@30 54@30 CHAINS=32 DRAWS=8 BURN=600
+04:39:10 start: high-rs/joint_seq.py fit data/joint3v.npz high-rs/joint3v_hi.npz 6 14@3 14@9 14@20 38@6 38@15 54@4 54@8 54@15 14@30 38@30 54@30 CHAINS=32 DRAWS=8 BURN=600
+Traceback (most recent call last):
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/joint_seq.py", line 188, in <module>
+    main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), *sys.argv[5:])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/joint_seq.py", line 127, in main
+    subprocess_build(cells)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/joint_seq.py", line 175, in subprocess_build
+    import fn3
+ModuleNotFoundError: No module named 'fn3'
+
+real	0m0.090s
+user	0m0.082s
+sys	0m0.008s
+04:39:10 end rc=0
+Process SpawnProcess-6:
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/cellworker3.py", line 96, in serve
+    pipe.send(r)
+    ~~~~~~~~~^^^
+  File "/usr/lib/python3.13/multiprocessing/connection.py", line 206, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/multiprocessing/connection.py", line 420, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+04:39:47 start: high-rs/joint_seq.py fit data/joint3v.npz high-rs/joint3v_hi.npz 6 14@3 14@9 14@20 38@6 38@15 54@4 54@8 54@15 14@30 38@30 54@30 CHAINS=32 DRAWS=8 BURN=600
+round 0  weighted E -30891.4  modes 189/383  model gain -22.9  damp 0.0  move 0.25  [888 s]
+   14@3 E -73702.2 +- 291.8 sd 4388 flux 3606 +- 7769 arg 0.01/0.04 rhat 1.11  [11 + 0 s]
+   14@9 E -59243.6 +- 85.7 sd 1158 flux -229 +- 1346 arg 0.01/0.17 rhat 0.98  [15 + 0 s]
+   14@20 E -32387.7 +- 24.4 sd 388 flux 176 +- 289 arg 0.05/0.18 rhat 0.99  [13 + 0 s]
+   38@6 E -74106.7 +- 68.2 sd 1078 flux 3390 +- 1965 arg -0.03/0.20 rhat 1.00  [164 + 6 s]
+   38@15 E -40417.6 +- 27.7 sd 372 flux 104 +- 359 arg -0.02/0.34 rhat 1.05  [140 + 3 s]
+   54@4 E -82239.6 +- 73.8 sd 1640 flux -2594 +- 2884 arg 0.04/0.13 rhat 0.99  [88 + 2 s]
+   54@8 E -63019.0 +- 48.4 sd 680 flux 91 +- 1110 arg 0.02/0.19 rhat 1.04  [91 + 2 s]
+   54@15 E -40347.3 +- 17.3 sd 278 flux 373 +- 299 arg -0.06/0.37 rhat 1.04  [96 + 2 s]
+   14@30 E -22884.2 +- 21.1 sd 342 flux -95 +- 143 arg 0.18/0.26 rhat 1.01  [14 + 0 s]
+   38@30 E -22756.9 +- 15.3 sd 206 flux -360 +- 257 arg 0.40/0.71 rhat 1.52  [138 + 2 s]
+   54@30 E -22705.6 +- 11.2 sd 177 flux -52 +- 85 arg 0.00/0.85 rhat 1.03  [96 + 2 s]

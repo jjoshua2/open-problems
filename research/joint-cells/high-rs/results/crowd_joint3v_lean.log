@@ -1,0 +1,48 @@
+04:12:00 start: env CHAINS=6 high-rs/crowd3.py ../data/joint3v.npz /workspace/x_joint_3d_high_rs/results/crowd_joint3v_lean.json 38@30 54@30 66@30 CHAINS=6 DRAWS= BURN=
+/workspace/hubbard/venv/bin/python: can't open file '/workspace/x_joint_3d_high_rs/repo/research/joint-cells/env': [Errno 2] No such file or directory
+
+real	0m0.030s
+user	0m0.013s
+sys	0m0.000s
+04:12:00 end rc=0
+04:12:05 start: high-rs/crowd3.py ../data/joint3v.npz /workspace/x_joint_3d_high_rs/results/crowd_joint3v_lean.json 38@30 54@30 66@30 CHAINS=6 DRAWS= BURN=
+Traceback (most recent call last):
+  File "/workspace/x_joint_3d_high_rs/repo/research/joint-cells/high-rs/crowd3.py", line 18, in <module>
+    import fn3, law3 as law
+ModuleNotFoundError: No module named 'fn3'
+
+real	0m0.077s
+user	0m0.073s
+sys	0m0.004s
+04:12:05 end rc=0
+04:12:15 start: /workspace/x_joint_3d_high_rs/scripts/crowd3.py ../data/joint3v.npz /workspace/x_joint_3d_high_rs/results/crowd_joint3v_lean.json 38@30 54@30 66@30 CHAINS=6 DRAWS= BURN=
+Traceback (most recent call last):
+  File "/workspace/x_joint_3d_high_rs/scripts/crowd3.py", line 131, in <module>
+    o = run(f, N, rs)
+  File "/workspace/x_joint_3d_high_rs/scripts/crowd3.py", line 62, in run
+    th = theta_of(f, N, rs)
+  File "/workspace/x_joint_3d_high_rs/scripts/crowd3.py", line 53, in theta_of
+    z = np.load(f)
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../data/joint3v.npz'
+
+real	0m1.317s
+user	0m0.847s
+sys	0m0.203s
+04:12:16 end rc=0
+04:12:39 start: /workspace/x_joint_3d_high_rs/scripts/crowd3.py /workspace/x_joint_3d_high_rs/repo/research/joint-cells/data/joint3v.npz /workspace/x_joint_3d_high_rs/results/crowd_joint3v_lean.json 38@30 54@30 66@30 CHAINS=6 DRAWS= BURN=
+38@30 uniform lp median 2298.7 [515 s]
+   uniform     trapped 0/6  E -22760.5 +- 19.1  lp 2298.6 (max 2299.6)  start lp median 2237.2 max 2246.6  flux 143  acc 0.86 0.79 0.71 0.65 0.62
+   squeeze0.3  trapped 0/6  E -22726.1 +- 10.9  lp 2298.1 (max 2299.4)  start lp median 994.8 max 1076.7  flux 95  acc 0.62 0.61 0.60 0.59 0.61
+   squeeze0.5  trapped 0/6  E -22743.0 +- 23.6  lp 2298.9 (max 2299.3)  start lp median 1764.1 max 1780.8  flux 151  acc 0.60 0.60 0.60 0.60 0.59
+   squeeze0.7  trapped 0/6  E -22797.1 +- 16.6  lp 2298.0 (max 2299.6)  start lp median 2120.9 max 2163.0  flux -278  acc 0.60 0.60 0.60 0.60 0.60
+   clump       trapped 0/6  E -22758.3 +- 16.0  lp 2298.4 (max 2299.4)  start lp median 1866.5 max 2145.2  flux 237  acc 0.60 0.60 0.61 0.60 0.61
+   droplet     trapped 0/6  E -22739.6 +- 25.2  lp 2299.1 (max 2299.5)  start lp median 439.4 max 612.3  flux 310  acc 0.61 0.59 0.60 0.60 0.61
+Terminated
+
+real	9m50.248s
+user	7m35.414s
+sys	0m1.143s
+04:22:29 end rc=0

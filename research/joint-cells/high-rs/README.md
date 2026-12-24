@@ -59,3 +59,25 @@ Crowding (`crowd3.py`, defaults): joint3v at 14@40 has 0/16 trapped chains for e
 
 Not done yet: crowding at 38@30, 54@30, 66@20, 66@30; the extended joint fit; held-out tests and 4-round refits.
 Timing: 14@40 about 5 s, 38@30 about 43 s, 54@30 about 100 s, 66 cells about 3 min per test at these settings.
+
+## Checkpoint 3 (2026-12-24 ~04:56 ET)
+
+Crowding of joint3v, lean settings (`results/crowd_joint3v_lean.json`): 38@30 with CHAINS=6 (default burn 1500), 54@30 and 66@30 with CHAINS=6 BURN=300 DRAWS=12.
+The earlier 16-chain run (PID 1762022) was stopped after 18 min without finishing 38@30.
+
+| Cell | uniform | squeeze 0.3 | squeeze 0.5 | squeeze 0.7 | clump | droplet |
+|---|---|---|---|---|---|---|
+| 14@40 (16 chains) | 0/16 | 0/16 | 0/16 | 0/16 | 0/16 | 0/16 |
+| 38@30 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 |
+| 54@30 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 |
+| 66@30 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 | 0/6 |
+
+Every crowded start relaxed to the uniform-start log|psi| (e.g. 66@30 droplet start median -5998, sampled -721.1 vs uniform -722.1).
+
+Extended fit: `joint_seq.py` is joint.py with the cell pool run as threads in one process (sequential, CORES=1, RSS ~0.6 GB), same CLI and RNG streams.
+Command: `joint_seq.py fit data/joint3v.npz high-rs/joint3v_hi.npz 6 14@3 14@9 14@20 38@6 38@15 54@4 54@8 54@15 14@30 38@30 54@30`, CHAINS=32 DRAWS=8 BURN=600.
+Round 0 done at 04:54 ET (888 s): weighted E -30891.4, move 0.25; 14@30 -22884.2 +- 21.1, 38@30 -22756.9 +- 15.3 (rhat 1.52), 54@30 -22705.6 +- 11.2.
+`rounds/round_01.npz` is the state after round 0. The fit was left running in the background; resume by passing the latest `rounds/round_XX.npz` as start.
+Note: `joint3v_hi.npz` is rewritten after every round, so the committed copy is the round-0 state.
+
+Not done: rounds 1-5, held-out zero-shot and 4-round refit tests of the extended vector, crowding of the extended vector.

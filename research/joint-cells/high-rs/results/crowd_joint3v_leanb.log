@@ -1,0 +1,20 @@
+04:22:30 start: /workspace/x_joint_3d_high_rs/scripts/crowd3.py /workspace/x_joint_3d_high_rs/repo/research/joint-cells/data/joint3v.npz /workspace/x_joint_3d_high_rs/results/crowd_joint3v_lean.json 54@30 66@30 CHAINS=6 DRAWS=12 BURN=300
+54@30 uniform lp median 967.6 [376 s]
+   uniform     trapped 0/6  E -22669.1 +- 30.1  lp 967.7 (max 969.1)  start lp median 852.6 max 869.6  flux -81  acc 0.86 0.79 0.70 0.64 0.62
+   squeeze0.3  trapped 0/6  E -22694.7 +- 14.1  lp 968.0 (max 970.0)  start lp median -1650.1 max -1468.6  flux 37  acc 0.65 0.59 0.59 0.60 0.61
+   squeeze0.5  trapped 0/6  E -22674.9 +- 31.6  lp 968.4 (max 969.8)  start lp median 2.5 max 72.8  flux 261  acc 0.62 0.58 0.61 0.59 0.60
+   squeeze0.7  trapped 0/6  E -22720.4 +- 16.3  lp 967.7 (max 968.9)  start lp median 617.5 max 654.0  flux 140  acc 0.62 0.61 0.59 0.60 0.61
+   clump       trapped 0/6  E -22726.7 +- 24.1  lp 968.4 (max 969.8)  start lp median 165.2 max 542.9  flux -100  acc 0.59 0.59 0.61 0.59 0.61
+   droplet     trapped 0/6  E -22695.5 +- 11.5  lp 968.3 (max 970.4)  start lp median -2522.5 max -2486.4  flux 78  acc 0.62 0.60 0.59 0.60 0.60
+66@30 uniform lp median -722.1 [523 s]
+   uniform     trapped 0/6  E -22580.4 +- 23.0  lp -722.1 (max -719.8)  start lp median -846.5 max -822.9  flux -44  acc 0.85 0.79 0.70 0.65 0.61
+   squeeze0.3  trapped 0/6  E -22589.6 +- 32.4  lp -721.4 (max -719.5)  start lp median -4512.7 max -4092.5  flux -1  acc 0.63 0.56 0.62 0.62 0.57
+   squeeze0.5  trapped 0/6  E -22642.1 +- 26.6  lp -722.0 (max -719.7)  start lp median -2192.2 max -2001.6  flux -199  acc 0.61 0.58 0.61 0.58 0.61
+   squeeze0.7  trapped 0/6  E -22601.7 +- 20.0  lp -720.7 (max -719.2)  start lp median -1213.7 max -1118.3  flux 156  acc 0.61 0.61 0.59 0.60 0.59
+   clump       trapped 0/6  E -22633.3 +- 14.1  lp -722.1 (max -721.4)  start lp median -1589.3 max -1160.8  flux -126  acc 0.61 0.61 0.60 0.59 0.60
+   droplet     trapped 0/6  E -22579.3 +- 26.0  lp -721.1 (max -720.6)  start lp median -5997.9 max -5718.6  flux 280  acc 0.61 0.60 0.60 0.60 0.59
+
+real	14m59.018s
+user	12m42.264s
+sys	0m1.519s
+04:37:29 end rc=0
