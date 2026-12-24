@@ -1,0 +1,28 @@
+system: "Propagator backflow with two-body response (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "Hubbard/rectangular-6x48_288_P_126_8"
+energy_per_site: -0.758245
+sigma_per_site: 0.000018
+sigma_method: "chains"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "research/hubbard-response/entry/6x48/host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/e93c1a4ab62578c04b63c67217fce4492b6063dc"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/e93c1a4ab62578c04b63c67217fce4492b6063dc/research/hubbard-response/entry/6x48/state.npz"
+  checkpoint_sha256: "dc3a49b8a4ffd36921ec454e8642e58f15c932e042bdcb76745c4ca380d58da7"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 34
+  notes: "Rough estimate, nearly all of it the two measurements. The 6x16 and 6x32 states it comes from and discarded runs are not counted."
+paper: null
+date: "2026-12-24"
