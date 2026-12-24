@@ -6,7 +6,7 @@ import numpy as np
 
 
 def numbers(file):
-    rows = [l.split() for l in open(file) if l[0] == '3']; return {(w[0], int(w[1]), int(w[2])): float(w[3]) for w in rows}
+    rows = [l.split() for l in open(file) if l[:2] in ('3v', '3a')]; return {(w[0], int(w[1]), int(w[2])): float(w[3]) for w in rows}
 
 
 def solve(A, B):

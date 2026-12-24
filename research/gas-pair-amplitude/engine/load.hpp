@@ -4,13 +4,16 @@
 #include <sstream>
 #include <map>
 // parameter files: lines "name type star value"; three-electron terms: "3v f1 f2 value" with f = type*100+star;
+// "3c 0 0 value": their cap per electron, see wave.hpp (no line: no cap);
 // lifts: "L k2 l2 K2 L2 q2 x2 value", the class of the lift in units of (2pi/L)^2
 inline void save(const std::string& f, const Gas& g, const V& p, const std::string& note) {
   std::ofstream o(f);
   o.precision(14);
   o << "# " << g.n[0] << " " << g.n[1] << " " << g.rs << " " << note << "\n";
   for (auto& G : g.gr) {
-    if (G.name[0] == '3') {
+    if (G.name == "3c") {
+      if (G.stars && p[G.off] != 0) o << "3c 0 0 " << p[G.off] << "\n";
+    } else if (G.name[0] == '3') {
       int m = 0;
       for (int a = 0; a < g.nf; a++)
         for (int b = a; b < g.nf; b++, m++)
@@ -49,6 +52,10 @@ inline bool entry(const std::string& l, const Gas& g, int& i, D& x) {
   q >> a >> b >> x;
   int o = g.off(n);
   if (o < 0) return false;
+  if (n == "3c") {
+    i = o;
+    return g.s3 > 0;
+  }
   if (n[0] == '3') {
     int s1 = a % 100, s2 = b % 100;
     if (s1 >= g.s3 || s2 >= g.s3) return false;

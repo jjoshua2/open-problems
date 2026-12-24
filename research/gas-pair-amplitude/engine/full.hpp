@@ -160,6 +160,9 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
     }
   // ---- three-electron terms
   if (S) {
+    const D top = cap(), th = top > 0 ? std::tanh(U3 / top) : 0, dth = 1 - th * th;  // slope of the cap
+    V g3(N3, 0.0);
+    D l3 = 0, sq = 0;
     V C1(nf * nf), C0(nf * nf);
     int m = 0;
     for (int s = 0; s < nf; s++)
@@ -173,8 +176,8 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
             v += A3[i * nf + s] * A3[i * nf + u];
             for (int c = 0; c < 3; c++) w += F3[(i * nf + s) * 3 + c] * F3[(i * nf + u) * 3 + c];
           }
-          O.O[o3 + m] = w;
-          O.O[o0 + m] = v;
+          O.O[o3 + m] = dth * w;
+          O.O[o0 + m] = dth * v;
         }
       }
     V Q1(N * nf * 3, 0.0), Q0(N * nf, 0.0), Hi(N * nf * 6, 0.0);
@@ -187,8 +190,8 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
     for (int i = 0; i < N; i++)
       for (int f = 0; f < nf; f++) {
         int s = f % S;
-        lap -= 2 * g.G2[s] * Q0[i * nf + f] * A3[i * nf + f];
-        for (int c = 0; c < 3; c++) lap -= 2 * g.G2[s] * Q1[(i * nf + f) * 3 + c] * F3[(i * nf + f) * 3 + c];
+        l3 -= 2 * g.G2[s] * Q0[i * nf + f] * A3[i * nf + f];
+        for (int c = 0; c < 3; c++) l3 -= 2 * g.G2[s] * Q1[(i * nf + f) * 3 + c] * F3[(i * nf + f) * 3 + c];
       }
     for (int z = 0; z < np2; z++) {
       int i = pairs[z][0], j = pairs[z][1], ty = pairs[z][2];
@@ -203,8 +206,8 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
           D x = 0;
           for (int a_ = 0; a_ < 3; a_++) x += kk[s] * H[S6[a_][b_]] * (Q1[(i * nf + f) * 3 + a_] - Q1[(j * nf + f) * 3 + a_]);
           x -= kk[s] * v[b_] * (Q0[i * nf + f] + Q0[j * nf + f]);
-          gr[3 * i + b_] += x;
-          gr[3 * j + b_] -= x;
+          g3[3 * i + b_] += x;
+          g3[3 * j + b_] -= x;
         }
         if (wantL)
           for (int u = 0; u < S; u++) {
@@ -212,7 +215,7 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
             const D *H2_ = &HH[((size_t)z * sH + u) * 6], *v2 = &VV[((size_t)z * S + u) * 3];
             D t = H[0] * H2_[0] + H[3] * H2_[3] + H[5] * H2_[5] + 2 * (H[1] * H2_[1] + H[2] * H2_[2] + H[4] * H2_[4]),
               w = v[0] * v2[0] + v[1] * v2[1] + v[2] * v2[2];
-            lap += 2 * kk[s] * kk[u] * (C1[f * nf + f2] * t + C0[f * nf + f2] * w);
+            l3 += 2 * kk[s] * kk[u] * (C1[f * nf + f2] * t + C0[f * nf + f2] * w);
           }
       }
     }
@@ -221,9 +224,15 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
         for (int f = 0; f < nf; f++)
           for (int f2 = 0; f2 < nf; f2++) {
             const D *H = &Hi[(i * nf + f) * 6], *H2_ = &Hi[(i * nf + f2) * 6], *v = &F3[(i * nf + f) * 3], *v2 = &F3[(i * nf + f2) * 3];
-            lap += C1[f * nf + f2] * (H[0] * H2_[0] + H[3] * H2_[3] + H[5] * H2_[5] + 2 * (H[1] * H2_[1] + H[2] * H2_[2] + H[4] * H2_[4])) +
+            l3 += C1[f * nf + f2] * (H[0] * H2_[0] + H[3] * H2_[3] + H[5] * H2_[5] + 2 * (H[1] * H2_[1] + H[2] * H2_[2] + H[4] * H2_[4])) +
                    C0[f * nf + f2] * kk[f % S] * kk[f2 % S] * (v[0] * v2[0] + v[1] * v2[1] + v[2] * v2[2]);
           }
+    for (int e = 0; e < N3; e++) {
+      gr[e] += dth * g3[e];
+      sq += g3[e] * g3[e];
+    }
+    lap += dth * l3 - (top > 0 ? 2 * th * dth / top * sq : 0);
+    if (wantO && top > 0) O.O[oC] = N * (th - U3 / top * dth);
   }
   // ---- derivatives of 1+P with respect to the exponents alpha_m(i)=k_m.X_i, beta_m(i)=k_m.Z_i.k_m, then of everything with respect to X and Z
   static thread_local V Ur, Ui;

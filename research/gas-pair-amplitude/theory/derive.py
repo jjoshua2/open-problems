@@ -21,6 +21,7 @@ import three
 
 CELLS = dict(sc=1, bcc=2, fcc=4)
 KF = (2.25 * np.pi) ** (1 / 3)
+CAP = .2                                                                          # of the three-electron sum per electron (engine/wave.hpp). In normal positions the sum is .002 at rs 1, .02 at rs 5, .05 at rs 20
 
 
 def vectors(lattice, top):
@@ -181,6 +182,7 @@ class Cell:
             if extra:
                 legs, x, _ = extra; name = [a // legs.n * 100 + a % legs.n for a in range(len(legs.table))]
                 for k, (a, b) in enumerate(legs.names): o.write('3v %d %d %.8g\n3a %d %d %.8g\n' % (name[a], name[b], x[k], name[a], name[b], x[legs.m + k]))
+                o.write('3c 0 0 %g\n' % CAP)
         return two, lifts
 
 

@@ -46,7 +46,7 @@ def line(name, x): return ' '.join(name) + ' %.10g' % x
 def strong_three(state, strong):
     """100% stronger three-electron terms with the pair terms that go with them"""
     p, q = numbers(state), numbers(strong)
-    return {k: 2 * (q[k] - p[k]) for k in p}
+    return {k: 2 * (q[k] - p[k]) for k in p if k[0] != '3c'}
 
 
 def modes(lattice, N, rs, state, strong, nodes=NODES):

@@ -1,7 +1,7 @@
 # The pair amplitude of the electron gas, term by term
 
 Which ingredient does a trial state of the electron gas lack most? The random-phase (ring) theory answers it with no fitted number, a trained
-state for the 3D gas tests the answer, and the state sets new lowest energies in the dense 3D cells. Made by Claude (AI), not checked by a person.
+state for the 3D gas tests the answer, and the state gives the lowest variational energies so far in the dense 3D cells. Made by Claude (AI), not checked by a person.
 
 ## The idea
 
@@ -32,6 +32,10 @@ A trial state keeps a polynomial in d and d' instead of the full function:
 | 3D, 14 electrons, rs 1 | 9.2 | 1.28 | 0.35 | 0.18 | |
 | 3D, 38 electrons, rs 1 | 7.9 | 1.32 | 0.58 | 0.30 | |
 
+Published states of 54 electrons ([López Ríos and others 2006](https://arxiv.org/abs/0801.0518), variational energies against our estimates of the exact ones) leave 6.9(4), 4.7(1), 4.0(1) and 3.4(1)% with J
+at rs 1, 5, 10 and 20, and 1.9(4), 1.2(1), 1.1(1) and 1.1(1)% with J+B. So the theory is right for J at all these densities. With backflow the published states leave 0.3 to 0.6% more than the theory's best, and
+relative to it the gap grows as the gas gets thinner.
+
 The ring sum knows nothing of short distances. What two electrons of unlike spin do there appears as **lifts over the Fermi surface** (the idea of
 the thread "Plan new physics for new records"): k, l to K, L with K + L = k + l, one number per class of lifts.
 
@@ -44,10 +48,15 @@ the thread "Plan new physics for new records"): k, l to K, L with K + L = k + l,
 
 Every ingredient has its own numbers for like and unlike spins and one number per star of reciprocal vectors. 14 electrons need 176 numbers.
 
+**The three-electron terms need a cap in large cells.** In a crowd of M electrons their sum grows like M³, while the repulsion in the pair functions grows like M². From about 100 electrons on (102 and 114 at rs 2)
+the state then has a second region of large weight, with all electrons in a small part of the cell. Ordinary sampling never goes there, so the energy looks fine, but the state is worthless. `engine/crowd` finds such
+regions: it starts with all electrons in a small box. The remedy is to let the sum U3 enter as c N tanh(U3 / (c N)) with c = 0.2 (a line `3c 0 0 0.2` in the state file). In normal positions U3 / N is
+0.002 at rs 1, 0.02 at rs 5 and 0.05 at rs 20, so the cap changes nothing there, and every crowd dissolves. The entries with up to 54 electrons pass the test without it.
+
 ## Results
 
 Ha per electron, own sampling, error of the last digits in brackets. "Missing" is the share of the correlation energy. The exact energies come from
-coupled cluster and full configuration interaction (`../record-book/gas3d`).
+coupled cluster and full configuration interaction (`../record-book/gas3d`; 14 electrons at rs 2 and 5: [Luo and Alavi 2018](https://arxiv.org/abs/1712.07524), Table 1).
 
 | cell | state with all terms | exact | missing, % | best listed state, missing, % |
 |---|---:|---:|---:|---:|
@@ -55,21 +64,22 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`).
 | 14 electrons, rs 0.8 | 1.068887(12) | 1.068858(24) | 0.07(7) | 5.2 |
 | 14 electrons, rs 0.9 | 0.773619(11) | 0.773570(28) | 0.13(8) | 4.8 |
 | 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
-| 14 electrons, rs 2 | -0.008543(5) | -0.00868(3), doubtful | | |
-| 14 electrons, rs 5 | -0.079932(3) | -0.080030(59) | 0.45(27) | 0.76 |
+| 14 electrons, rs 2 | -0.008543(5) | -0.008675(21) | 0.42(7) | |
+| 14 electrons, rs 5 | -0.079932(3) | -0.080025(21) | 0.42(10) | 0.74 |
 | 38 electrons, rs 0.5 (from theory, nothing trained) | 3.207209(45) | 3.20713(10) | 0.2(2) | 4.7 |
 | 38 electrons, rs 1 | 0.524653(28) | 0.52448(21) | 0.4(5) | 3.4 |
 | 38 electrons, rs 2 | -0.016149(9) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
 
 Larger cells have no exact energy. 54 electrons in the fcc cell at rs 2 (theory and one step in 40 numbers): **0.002637(28)**, against a published fixed-node energy of 0.00426(2)
-([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). States of 102 electrons (fcc) at rs 2 and of 114 electrons at rs 0.5, 1 and 2, made from theory and the law below without any sample of these
-cells, are being measured.
+([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). States of 102 electrons (fcc) at rs 2 and of 114 electrons at rs 0.5, 1 and 2, made from theory, the law below and the cap, without any
+sample of these cells, are being measured.
 
 The verifier's own full runs (65,536 samples) of nine of these states agree: 3.412518(62), 1.068946(33), 0.773618(30), 0.568681(30), -0.008563(14) and -0.079931(8) at 14 electrons (rs 0.5, 0.8, 0.9, 1, 2, 5) and
 3.207186(47), 0.524650(25) and -0.016158(14) at 38 (rs 0.5, 1, 2). They are entries upstream (pull requests 337 to 342 and 350 to 352).
 
-At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, so the coupled-cluster value looks too low there.
+At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, but coupled cluster (-0.00868(3)) and the FCIQMC value in the table agree with each other. So a straight line
+from energy and variance does not end at the exact energy there.
 
 What each ingredient takes away, 14 electrons at rs 1:
 
@@ -114,12 +124,13 @@ electrons and 25 for 54.
 | 38 electrons, rs 1 | 0.524694(24) | 0.524673(22) | 0.525931(40) | 0.52448(21) |
 | 7 electrons, all spins alike, rs 1 | 1.1203616(19) | 1.1203491(19) | 1.1203575(35) | 1.1203461(5) |
 | 14 electrons, rs 0.5 | 3.41248(8) | 3.412439(19) | 3.412684(4) | 3.412404(13) |
-| 14 electrons, rs 5 | -0.079849(14) | -0.079932(3) | -0.079863 | -0.080030(59) |
+| 14 electrons, rs 5 | -0.079849(14) | -0.079932(3) | -0.079863 | -0.080025(21) |
 | 54 electrons, rs 1 | **0.529511(41)** | | 0.52973(10) | about 0.52934(17) |
 | 54 electrons, rs 5 | -0.079013(15) | | -0.079090(2) | about -0.07919(2) |
 | 114 electrons, rs 1, without lifts and three-electron terms | **0.599091(84)** | | 0.60395(25) | about 0.59877(6) |
 
-"About" marks our estimates (`../record-book/targets.csv`). At 54 electrons and rs 1 the auxiliary-field energy, which is not an upper bound, is 0.529670(20). The best earlier states
+"About" marks our estimates (`../record-book/targets.csv`). At 54 electrons and rs 1 two methods that give no upper bound end above our variational energy: 0.529670(20) from auxiliary fields and
+0.529726(37) from transcorrelated FCIQMC. The listed value at 114 electrons is a Slater-Jastrow energy of 1998; auxiliary fields give 0.59877(6) there. The best earlier states
 without training at 54 electrons gave 0.53015(10) at rs 1 and -0.078865(5) at rs 5 (Holzmann, Ceperley, Pierleoni and Esler 2003, Table II). At rs 5 training is worth 84(14) µHa per electron
 for 14 electrons and the listed neural network at 54 lies 78(15) below the state from theory: the ring sum is a theory of the dense gas.
 
@@ -160,20 +171,22 @@ and gives good energies: 0.56866 at 14 electrons, rs 1 (exact 0.568600(15)), -0.
 are no better than those of the ring theory: with the forces measured below their energies at 14 electrons come out 4(5) µHa per electron lower at rs 1, 27(9) higher at rs 2 and 126(14) higher
 at rs 5. So all states here come from the ring theory.
 
-**Known before:** the pair function from ring theory (Gaskell; Ceperley) and backflow and three-electron functions without training in the infinite gas
-([Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165)). We found no source for the second-order terms and the lifts from theory, for step 3
-beyond the pair function, for step 5 or for the exact triples of a cell in step 6.
+**Known before:** the pair function from ring theory (Gaskell; Ceperley); backflow and three-electron functions without training in the infinite gas, from the same expansion of the amplitude in the energies of
+the pairs ([Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165), Eqs. 34 to 38); pair amplitudes of the infinite gas in closed form at high density
+([Porter 2021](https://arxiv.org/abs/2109.01493)); coupled-cluster amplitudes as the state of a Monte Carlo method in these cells, in momentum space ([Roggero, Mukherjee and Pederiva 2013](https://arxiv.org/abs/1304.1549)).
+We found no source for the shares of the second-order terms T and S, for these terms and the lifts from theory, for step 3 beyond the pair function, for step 5 or for the exact triples of a cell in step 6.
 
 ## One law for what the theory misses
 
 A state of 54 electrons has about 700 numbers. Training them one by one needs many samples, because every number costs noise. But the theory is wrong in a simple way: its numbers want to be
 multiplied by smooth functions of the wave number. `collective/modes.py` writes about 40 such changes: U, Y, S and T for like and unlike spins times hat functions of ln q, the
 lifts times hat functions of their energy, and "three", stronger three-electron terms while the pair terms make room, so that no pair amplitude changes. `engine/matrices` measures the force on
-each of them. The curvature comes from the pair amplitudes alone (`collective/curvature.py`), without noise: a change dA of the amplitudes costs the sum of D dA² over all pairs, D being the
-excitation energy.
+each of them. The curvature comes from the pair amplitudes (`collective/curvature.py`), without noise: a change dA of the amplitudes costs the sum of D dA² over all pairs, D being the
+excitation energy. Its diagonal is scaled to the measured one (median over the cells of one density), and a share of 35% follows the sampled overlaps of the changes instead (`collective/step.py`).
 
-**These changes are the same in cells of every size.** Each one is a + b sqrt(rs) (`collective/law.py`, `collective/law.txt`), and b sqrt(rs) alone does nearly as well: the theory becomes exact in the
-dense limit, and what it misses grows like the ratio of the plasma energy to the Fermi energy. Only the longest wave of a cell needs numbers of its own, because it depends on the shape of the cell.
+**These changes are nearly the same in cells of every size.** Each one is a + b sqrt(rs) (`collective/law.py`, `collective/law.txt`). The form of the growth is not settled: a + b ln(1 + rs) forecasts the
+other cells as well, b sqrt(rs) alone nearly as well, a + b rs and a constant worse. Most shares go to zero in the dense limit, where the theory has to be exact; a few do not quite (lifts near 1.5 kF²/2: -0.29).
+The longest wave of a cell needs numbers of its own, because it depends on the shape of the cell.
 
 The test: fit the law to the cells of all other sizes, then forecast its gain in a cell that the fit has not seen, from the forces measured there. µHa per electron against the state from theory alone;
 the last column is a step with the cell's own numbers, taken from one half of the walkers and judged on the other half. The rows with a star
@@ -182,24 +195,29 @@ use `law.txt` itself, on cells that were measured after it was made.
 | cell | law alone | law, and best numbers for the longest wave | all numbers its own |
 |---|---:|---:|---:|
 | 14 electrons, rs 0.5 | 2(2) | -8 | -11 |
-| 14 electrons, rs 1 | -5(2) | -10 | -14 |
-| 14 electrons, rs 2 | -8(3) | -18 | -27 |
-| 14 electrons, rs 5 | -16(6) | -57 | -70 |
-| 14 electrons, rs 10 | -30(7) | -98 | -119 |
-| 14 electrons, rs 20 | -60(11) | -154 | -183 |
+| 14 electrons, rs 1 | -5(1) | -10 | -14 |
+| 14 electrons, rs 2 | -7(3) | -17 | -27 |
+| 14 electrons, rs 5 | -15(5) | -56 | -70 |
+| 14 electrons, rs 10 | -28(7) | -97 | -119 |
+| 14 electrons, rs 20 | -59(11) | -153 | -183 |
 | 26 electrons (bcc), rs 2 | -16(3) | -33 | -34 |
-| 26 electrons (bcc), rs 5 | -30(6) | -76 | -79 |
-| 26 electrons (bcc), rs 10 | -49(7) | -119 | -120 |
-| 38 electrons, rs 1 | -6(2) | -7 | -7 |
-| 38 electrons, rs 2 | -18(4) | -28 | -30 |
-| 38 electrons, rs 5 | -57(10) | -82 | -86 |
+| 26 electrons (bcc), rs 5 | -29(5) | -75 | -79 |
+| 26 electrons (bcc), rs 10 | -48(7) | -118 | -120 |
+| 38 electrons, rs 1 | -5(2) | -6 | -7 |
+| 38 electrons, rs 2 | -17(4) | -27 | -30 |
+| 38 electrons, rs 5 | -56(10) | -81 | -86 |
 | 54 electrons, rs 1 | -13(3) | -15 | -17 |
-| 54 electrons, rs 5 | -52(11) | -56 | -53 |
-| 26 electrons (bcc), rs 1 * | -10(2) | -15 | -14 |
-| 38 electrons, rs 10 * | -106(16) | -152 | -147 |
-| 54 electrons (fcc), rs 2 * | -34(7) | -37 | -40 |
+| 54 electrons, rs 5 | -51(11) | -55 | -53 |
+| 26 electrons (bcc), rs 1 * | -10(2) | -14 | -14 |
+| 38 electrons, rs 10 * | -104(16) | -150 | -146 |
+| 54 electrons (fcc), rs 2 * | -33(7) | -36 | -40 |
+| 114 electrons, rs 1 * | -22(7) | -42 | -13, few samples |
 
-The larger the cell, the less its longest wave counts, so from 54 electrons on the law alone is enough. Its largest shares, and those of the pair function for comparison:
+Measured directly (`engine/pairdiff`), the law from the other sizes gains -1(4), -7(2), -15(4) and -54(5) at 14 electrons and rs 2, 5, 10 and 20, somewhat less than the forecasts -7, -15, -28 and -59.
+An earlier version of the law capped the curvature of all changes at 1.3 times the theory. For the shortest waves of like spins the measured curvature is 4 times the theory in all cells, so that change came out twice as
+large as it should be, and the energy was 5.5(4) µHa per electron too high at 14 electrons and rs 5. An independent review (a second AI session) found it.
+
+The larger the cell, the less its longest wave counts. Up to 26 electrons the law alone gives about a third of what the cell's own numbers give, from 38 electrons on most of it. Its largest shares, and those of the pair function for comparison:
 
 | share by which the term changes | rs 1 | rs 2 | rs 5 | rs 10 |
 |---|---:|---:|---:|---:|
@@ -214,8 +232,8 @@ The larger the cell, the less its longest wave counts, so from 54 electrons on t
 | pair function, unlike spins, 1.6 to 3 kF | -0.02 to 0.01 | -0.02 to 0.00 | -0.03 to 0.01 | -0.05 to 0.03 |
 
 So the theory gets the pair function of unlike spins right, and it is the terms of higher order that need help. For the pairs as a whole, 54 electrons at rs 5: the amplitude of unlike spins has to
-grow by 4% near 0.9 kF and to shrink by 3 to 7% between 1.5 and 2.6 kF, that of like spins has to grow by 4 to 8% between 0.7 and 1.9 kF and to shrink by 4 to 12% above 3.3 kF. At rs 1 all changes
-up to 2.5 kF are 3% or less. Numbers of like spins alone can change much more, their pair function near 4 kF by a half at rs 1 and by 85% at rs 5, because only the part of the amplitude that changes
+grow by 3% near 0.9 kF and to shrink by 4 to 6% between 1.6 and 2.7 kF, that of like spins has to grow by 4 to 8% between 0.5 and 1.9 kF and to shrink by 12 to 15% above 3.3 kF. At rs 1 all changes
+up to 3.3 kF are about 3% or less. Numbers of like spins alone can change much more, their pair function near 4.5 kF by 28% at rs 1 and by 50% at rs 5, because only the part of the amplitude that changes
 sign with q and q' counts.
 
     cd collective
@@ -230,10 +248,12 @@ sign with q and q' counts.
 | 54 electrons, rs 5 | -49 | -37(8) |
 | 54 electrons (fcc), rs 2 | -34 | -37(12) |
 
-One step takes nearly all there is: at 14 electrons, rs 5 it gives -0.079912(13), all 176 numbers trained give -0.079932(3).
+At 14 electrons and rs 5 the step gives -0.079912(13), all 176 numbers trained give -0.079932(3), and the exact energy is -0.080025(21). So the 40 changes find 63 of the 176(25) µHa per electron that the theory
+misses there, and training every number finds 20 more. The rest needs further terms.
 
 States made this way: `states/fcc54_rs2.txt` (theory and one step, 0.002637(28)), `states/sc54_rs5.txt` (theory and one step, about -0.07910(2), at the level of the listed -0.079090(2)) and
-`states/law/` (54 electrons in the cube at rs 0.5, 1, 2, 5 and 10, theory and law, not measured; engine ranges `59 59 30 30 7 8`). The files of 54 electrons in `states/theory/` come from the older
+`states/law/` (theory and law, no sample of the cell: 54 electrons in the cube at rs 0.5, 1, 2, 5 and 10, engine ranges `59 59 30 30 7 8`; 114 electrons at rs 0.5, 1 and 2, `97 97 40 40 12 14`; 102 electrons in the
+fcc cell at rs 2, `90 90 40 40 11 10`; 66 electrons at rs 1 and 2, `67 67 34 34 8 10`). The files of 54 electrons in `states/theory/` come from the older
 rule for the longest waves.
 
 ## Training

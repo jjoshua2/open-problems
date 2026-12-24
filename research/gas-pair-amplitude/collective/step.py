@@ -33,7 +33,8 @@ def load(folder, cell, blocks=16):
 
 
 def add_curvature(cells):
-    """K of every cell; the measured diagonal is noisy, so its ratio to theory is the median over all cells of the same density"""
+    """K of every cell; the measured diagonal is noisy, so its ratio to theory is the median over all cells of the same density.
+    Only the pair functions U are measured well enough to go far above theory: the shortest waves of like spins (U0_4.5) cost about 4 times as much as theory says"""
     for rs in {d['rs'] for d in cells}:
         same = [d for d in cells if d['rs'] == rs]
         ratio = {}
@@ -42,7 +43,7 @@ def add_curvature(cells):
                 if d['theory'][i, i] > 0:
                     ratio.setdefault(n, []).append(d['measured'][:, i, i].mean() / d['theory'][i, i])
         for d in same:
-            z = np.sqrt([np.clip(np.median(ratio.get(n, [1.])), .3, 1.3) for n in d['names']])
+            z = np.sqrt([np.clip(np.median(ratio.get(n, [1.])), .3, 6. if n[0] == 'U' else 1.3) for n in d['names']])
             K = d['theory'] * np.outer(z, z)
             diag = np.diag(K).copy()
             if 'three' in d['names']:

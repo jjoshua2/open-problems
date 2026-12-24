@@ -1,5 +1,5 @@
 // Does the state hide weight where all electrons crowd together? Chains start inside a box of edge s L and run freely.
-// usage: crowd lattice nu nd rs qJ qB qS qT q3 dL params [moves]
+// usage: crowd lattice nu nd rs qJ qB qS qT q3 dL params [moves] [edges s, default 1 .5 .35 .2 .1]
 #include "vmc.hpp"
 int main(int c, char** v) {
   Gas g;
@@ -9,7 +9,10 @@ int main(int c, char** v) {
   int M = c > 12 ? atoi(v[12]) : 3000;
   WF f(g);
   f.setp(&p[0]);
-  for (D s : {1.0, 0.5, 0.35, 0.2, 0.1}) {
+  V starts;
+  for (int i = 13; i < c; i++) starts.push_back(atof(v[i]));
+  if (starts.empty()) starts = {1.0, 0.5, 0.35, 0.2, 0.1};
+  for (D s : starts) {
     std::mt19937_64 R(5);
     std::normal_distribution<D> n;
     std::uniform_real_distribution<D> u;
@@ -48,5 +51,6 @@ int main(int c, char** v) {
         }
     }
     printf("  mean distance at the end %.3f L\n", size / (g.N * (g.N - 1) / 2) / g.L);
+    fflush(stdout);
   }
 }

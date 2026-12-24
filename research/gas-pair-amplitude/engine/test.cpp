@@ -1,6 +1,6 @@
 #include "full.hpp"
 #include <chrono>
-// analytic derivatives against finite differences; timing. usage: test lattice nup ndn rs seed dL [big]
+// analytic derivatives against finite differences; timing. usage: test lattice nup ndn rs seed dL [big] [nocap]
 int main(int c, char** v) {
   std::string lat = v[1];
   v++;
@@ -19,6 +19,7 @@ int main(int c, char** v) {
   for (D& x : p) x = 0.05 * n(R);
   for (int i = g.off("3v"); i < g.off("L"); i++) p[i] *= 0.3;
   for (int i = g.off("L"); i < g.np; i++) p[i] *= .5;
+  p[g.off("3c")] = c > 7 ? 0 : .02;  // eighth argument: no cap on the three-electron terms
   w.setp(&p[0]);
   V r(3 * g.N);
   for (D& x : r) x = g.L * u(R);

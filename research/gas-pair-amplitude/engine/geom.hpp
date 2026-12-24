@@ -232,6 +232,7 @@ struct Gas {
     add("3a", 1, nf * (nf + 1) / 2);
     makelifts(dL);
     add("L", 1, cls.size());
+    add("3c", 1, s3 ? 1 : 0);
     kap = 7.5 / l0;
     D vol = l0 * l0 * l0;
     emax = (int)std::ceil(10 * std::sqrt(unit()));
