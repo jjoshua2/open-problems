@@ -1,7 +1,7 @@
 """Projected pair state times a second-order factor of its own local energy, for S = 1/2 magnets (one spin per site, total S^z = 0).
 
     psi(x) = det f(up sites, down sites)                                   (host; f is an N x N table)
-    Psi(x) = psi(x) exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 1000 q)^2)
+    Psi(x) = psi(x) exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 100000 q)^2)
     u = E_L(x) - m,    E_L = (H psi)(x) / psi(x),    W = (H^2 psi)(x) / psi(x) - E_L(x)^2
     a = 1 / (1 + (R/q)^2 + ((W-w)/k)^2),    R = sum over bonds of (J r / 2)^2,    r = psi(x with the bond exchanged) / psi(x)
 
@@ -42,7 +42,7 @@ def build(instance):
         u = E - p["m"]
         v = W - p["w"]
         a = 1.0 / (1.0 + (R / p["q"]) ** 2 + (v / p["k"]) ** 2)
-        s = p["s"] / (1.0 + 1e-6 * (R / p["q"]) ** 2)
+        s = p["s"] / (1.0 + 1e-10 * (R / p["q"]) ** 2)
         G = -p["t"] * u + s * v
         F = 1.0 + (1.0 - a) * (G + s * u * u)
         odd = odd + (F < 0)

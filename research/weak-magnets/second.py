@@ -18,7 +18,7 @@ def run2(c, nr, x, tw, seed, burn, count, thin, every=1):
 def table2(c, nr, X): X = np.ascontiguousarray(X, np.int32); o = np.empty((len(X), len(c.bi) + 1, 4)); _l.table2(c.N, len(c.bi), c.bi, c.bj, c.J, c.f, *nr, len(X), X, o); return o
 def F2(o, t, m, q, s, w, t1=0, c=0, k=1e9):
     """the factor, from the last axis E, R, W; non-finite entries (exact zeros of psi) are left out by the caller"""
-    u = o[..., 0] - m; v = o[..., 2] - w; a = 1 / (1 + (o[..., 1] / q)**2 + (v / k)**2); s = s / (1 + 1e-6 * (o[..., 1] / q)**2); return np.exp(np.clip(a * (-t * u + s * v), -np.inf, 300)) * (1 + (1 - a) * (-t * u + s * (v + u * u)))
+    u = o[..., 0] - m; v = o[..., 2] - w; a = 1 / (1 + (o[..., 1] / q)**2 + (v / k)**2); s = s / (1 + 1e-10 * (o[..., 1] / q)**2); return np.exp(np.clip(a * (-t * u + s * v), -np.inf, 300)) * (1 + (1 - a) * (-t * u + s * (v + u * u)))
 def logF(o, *tw): f = F2(o, *tw); return np.log(np.abs(f)), np.sign(f)
 def energy(c, T, X, tw):
     """local energy of Psi and log F from the tables, X the configurations"""

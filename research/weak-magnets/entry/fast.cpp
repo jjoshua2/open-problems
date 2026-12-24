@@ -17,7 +17,7 @@ extern "C" int qmbl_init(const char *path) {
 }
 struct Val { double re; int neg; };
 // log|Psi| and its sign, from a state whose matrix is up to date
-static Val value(const State &S, double lg, int neg) { static thread_local Work w; static thread_local vector<double> h; h.resize(nb); Obs2 o = obs2_all(S, Near{ptr.data(), idx.data()}, h, w); double z = o.R / P.q, s = P.s / (1 + 1e-6 * z * z), u = o.E - P.m, v = o.W - P.w, a = 1 / (1 + z * z + v * v / (P.k * P.k)), G = -P.t * u + s * v, F = 1 + (1 - a) * (G + s * u * u); return {lg + std::min(300., a * G) + std::log(std::fabs(F)), neg ^ (F < 0)}; }
+static Val value(const State &S, double lg, int neg) { static thread_local Work w; static thread_local vector<double> h; h.resize(nb); Obs2 o = obs2_all(S, Near{ptr.data(), idx.data()}, h, w); double z = o.R / P.q, s = P.s / (1 + 1e-10 * z * z), u = o.E - P.m, v = o.W - P.w, a = 1 / (1 + z * z + v * v / (P.k * P.k)), G = -P.t * u + s * v, F = 1 + (1 - a) * (G + s * u * u); return {lg + std::min(300., a * G) + std::log(std::fabs(F)), neg ^ (F < 0)}; }
 struct Slot {
   State S; Val base; vector<int8_t> x, last; Val vlast; int age = 0; Slot() : S(L), x(N), last(N) {}
   void load(const int8_t *y) { vector<int> z(y, y + N); S.set(z.data()); int odd = 0; for (int i = 0; i < N; i++) { x[i] = y[i]; if (y[i] > 0) odd ^= i & 1; } if (odd) S.sg = -S.sg; age = 0; base = value(S, S.lg, S.sg < 0); last = x; vlast = base; }
@@ -25,7 +25,7 @@ struct Slot {
   static int diff(const int8_t *y, const int8_t *z, int *u, int *d) { int a = 0, b = 0; for (int i = 0; i < N; i++) if (y[i] != z[i]) { if (z[i] > 0) { if (a == 4) return -1; u[a++] = i; } else { if (b == 4) return -1; d[b++] = i; } } return a == b ? a : -1; }
   bool move(int i, int j) { double r = S.ratio(i, j); if (!(std::fabs(r) > 1e-3) || ++age > 64) return false; S.swap(i, j); x[i] = -1; x[j] = 1; return true; }
   // one exchange away: the matrix is updated in a scratch copy, or rebuilt if the update would divide by a small ratio
-  Val near(const int8_t *y, int i, int j) { static thread_local std::unique_ptr<State> A; if (!A || A->N != N) A.reset(new State(L)); double r = S.ratio(i, j); if (std::fabs(r) > 1e-3) { A->assign(S); A->swap(i, j); return value(*A, A->lg, A->sg < 0); }
+  Val near(const int8_t *y, int i, int j) { static thread_local std::unique_ptr<State> A; if (!A || A->N != N) A.reset(new State(L)); double r = S.ratio(i, j); if (std::fabs(r) > 1e-6) { A->assign(S); A->swap(i, j); return value(*A, A->lg, A->sg < 0); }
     vector<int> z(y, y + N); A->set(z.data()); int odd = 0; for (int k = 0; k < N; k++) if (y[k] > 0) odd ^= k & 1; return value(*A, A->lg, (A->sg < 0) ^ odd); }
   bool eval(const int8_t *y, Val &v) {      // false: too far away, or an update would be inaccurate
     int u[4], d[4], k = diff(y, x.data(), u, d); if (k < 0) return false; if (k == 0) { v = base; return true; }

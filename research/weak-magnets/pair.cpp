@@ -9,6 +9,9 @@
 //            [ -B(b,a)                     Y(b,p) = B(b,.) f(.,p)            ]       psi(p and q exchanged) / psi = -det M[q,p]
 // A second exchange uses the Schur complement of the first block, and accepting one is a block pivot.  Both cost O(1) per entry.
 #include <algorithm>
+#ifdef __AVX512F__
+#include <immintrin.h>
+#endif
 #include <cmath>
 #include <cstring>
 #include <random>
@@ -31,9 +34,11 @@ struct State {
       double d = D[c * n + c]; lg += std::log(std::fabs(d)); if (d < 0) sg = -sg; double e = 1 / d; for (int k = 0; k < n; k++) { D[c * n + k] *= e; I[c * n + k] *= e; }
       for (int r = 0; r < n; r++) if (r != c) { double g = D[r * n + c]; if (g == 0) continue; double *dr = &D[r * n], *dc = &D[c * n], *ir = &I[r * n], *ic = &I[c * n]; for (int k = c; k < n; k++) dr[k] -= g * dc[k]; for (int k = 0; k < n; k++) ir[k] -= g * ic[k]; } }
     // I = B, B[b][a]
-    for (int s = 0; s < n; s++) { double *m0 = &M[size_t(2 * s) * N], *m1 = m0 + N; vector<double> X(n, 0.); const double *fq = &L.f[size_t(dn[s]) * N];
+    vector<double> G(size_t(n) * n), X(n), V(n), Y(n); for (int k = 0; k < n; k++) for (int c = 0; c < n; c++) G[k * n + c] = L.f[size_t(up[k]) * N + up[c]];
+    for (int s = 0; s < n; s++) { double *m0 = &M[size_t(2 * s) * N], *m1 = m0 + N; const double *fq = &L.f[size_t(dn[s]) * N], *bs = &I[size_t(s) * n]; for (int c = 0; c < n; c++) { X[c] = 0; V[c] = fq[up[c]]; Y[c] = 0; }
       for (int k = 0; k < n; k++) { double g = fq[dn[k]]; const double *b = &I[size_t(k) * n]; for (int c = 0; c < n; c++) X[c] += g * b[c]; }
-      const double *bs = &I[size_t(s) * n]; for (int c = 0; c < n; c++) { double y = 0, v = fq[up[c]]; for (int k = 0; k < n; k++) { double g = L.f[size_t(up[k]) * N + up[c]]; y += bs[k] * g; v -= X[k] * g; } m0[2 * c] = X[c]; m0[2 * c + 1] = v; m1[2 * c] = -bs[c]; m1[2 * c + 1] = y; } }
+      for (int k = 0; k < n; k++) { double g = X[k], h = bs[k]; const double *b = &G[size_t(k) * n]; for (int c = 0; c < n; c++) { V[c] -= g * b[c]; Y[c] += h * b[c]; } }
+      for (int c = 0; c < n; c++) { m0[2 * c] = X[c]; m0[2 * c + 1] = V[c]; m1[2 * c] = -bs[c]; m1[2 * c + 1] = Y[c]; } }
   }
   double ratio(int p, int q) const { const double *m = blk(q) + 2 * slot[p]; return -(m[0] * m[N + 1] - m[1] * m[N]); }
   Obs el() const { Obs o{0, 0}; for (int b = 0; b < L.nb; b++) { int i = L.bi[b], j = L.bj[b]; double J = L.J[b]; if (spin[i] == spin[j]) { o.E += J / 4; continue; } if (spin[i] < 0) std::swap(i, j); double r = .5 * J * ratio(i, j); o.E += r - J / 4; o.R += r * r; } return o; }
@@ -61,16 +66,28 @@ struct State {
 // Second order.  W = sum_b h_b [E_L(x_b) - E_L(x)],  h_b = J_b r_b / 2: how E_L changes along the moves of H.  It is the second term of imaginary time,
 //   log psi(tau) = log psi - tau E_L + tau^2/2 W + ...,  W = (H^2 psi)/psi - E_L^2, a sum of connected pairs of bonds, so its size grows like N and distant pairs can be dropped (near lists).
 //   factor: F = exp(a (-t u + s v)) (1 + (1 - a) (-t u + s (v + u^2))),  v = W - w,  a = 1 / (1 + (R/q)^2 + (v/k)^2).  (v/k)^2 is needed because W has a long tail that exp() would blow up.  Near a zero of psi, a -> 0 and two Lanczos steps remain: v + u^2 = (H^2 psi)/psi + ... diverges only like 1/psi, but only if W holds all pairs.
-//   Closer still, W loses its digits to rounding, so s fades as s / (1 + (R / 1000 q)^2) and one Lanczos step remains there.
+//   Closer still, W loses its digits to rounding, so s fades as s / (1 + (R / 100000 q)^2) and one Lanczos step remains there.
 struct Near { const int *ptr, *idx; };
 struct Obs2 { double E, R, W; };
-struct Par2 { double t, m, q, s, w, c, k; double G(const Obs2 &o) const { double f = F(o); return c == 0 ? f : std::sqrt(f * f + c * c); } double F(const Obs2 &o) const { double z = o.R / q, y = s / (1 + 1e-6 * z * z), u = o.E - m, v = o.W - w, a = 1 / (1 + z * z + v * v / (k * k)); return std::exp(std::min(300., a * (-t * u + y * v))) * (1 + (1 - a) * (-t * u + y * (v + u * u))); } };
+struct Par2 { double t, m, q, s, w, c, k; double G(const Obs2 &o) const { double f = F(o); return c == 0 ? f : std::sqrt(f * f + c * c); } double F(const Obs2 &o) const { double z = o.R / q, y = s / (1 + 1e-10 * z * z), u = o.E - m, v = o.W - w, a = 1 / (1 + z * z + v * v / (k * k)); return std::exp(std::min(300., a * (-t * u + y * v))) * (1 + (1 - a) * (-t * u + y * (v + u * u))); } };
 // All pairs of bonds at once.  For bonds b (up i, down j) and l (up p, down q) that share no site, psi(both exchanged) / psi(b exchanged) = -det(B - A Q^-1 G) with the 2 x 2 blocks B = M[q,p], A = M[q,i], G = M[j,p], Q = M[j,i], and
 //   det(B - A Q^-1 G) = det B - sum cof(B) . (A Q^-1 G) + det A det G / det Q.
 // The sum over l of the second term is Q^-1 . Z[j,i] with Z = M C M, C sparse (the cofactors of the bonds' blocks), and of the third (P S P)[j,i] / det Q with P the minors.  Only the entries on bonds are needed: O(nb N) instead of O(nb^2).
 // Bonds that share a site with b give 0 in these sums and are added one by one (nr must hold exactly those).
 struct Work { vector<double> Y, Yt, P, Y2, Y2t, g; vector<int> id; };
-static void transpose(const double *a, double *b, int n) { for (int r0 = 0; r0 < n; r0 += 8) for (int c0 = 0; c0 < n; c0 += 8) for (int r = r0; r < std::min(n, r0 + 8); r++) for (int c = c0; c < std::min(n, c0 + 8); c++) b[size_t(c) * n + r] = a[size_t(r) * n + c]; }
+static void transpose(const double *a, double *b, int n) {
+  int m = n & ~7;
+#ifdef __AVX512F__
+  for (int r = 0; r < m; r += 8) for (int c = 0; c < m; c += 8) {
+    __m512d x[8], y[8]; for (int k = 0; k < 8; k++) x[k] = _mm512_loadu_pd(a + size_t(r + k) * n + c);
+    for (int k = 0; k < 8; k += 2) { y[k] = _mm512_unpacklo_pd(x[k], x[k + 1]); y[k + 1] = _mm512_unpackhi_pd(x[k], x[k + 1]); }
+    for (int k = 0; k < 2; k++) { __m512d p = _mm512_shuffle_f64x2(y[k], y[k + 2], 0x88), q = _mm512_shuffle_f64x2(y[k], y[k + 2], 0xdd), u = _mm512_shuffle_f64x2(y[k + 4], y[k + 6], 0x88), v = _mm512_shuffle_f64x2(y[k + 4], y[k + 6], 0xdd);
+      __m512d z[4] = {_mm512_shuffle_f64x2(p, u, 0x88), _mm512_shuffle_f64x2(q, v, 0x88), _mm512_shuffle_f64x2(p, u, 0xdd), _mm512_shuffle_f64x2(q, v, 0xdd)}; for (int l = 0; l < 4; l++) _mm512_storeu_pd(b + size_t(c + 2 * l + k) * n + r, z[l]); } }
+#else
+  m = 0;
+#endif
+  for (int r = 0; r < n; r++) for (int c = r < m ? m : 0; c < n; c++) b[size_t(c) * n + r] = a[size_t(r) * n + c];
+}
 static Obs2 obs2_all(const State &S, const Near &nr, vector<double> &h, Work &w) {
   const Lat &L = S.L; const int N = L.N, n = L.n, nb = L.nb; const double *M = S.M.data(); Obs2 o{0, 0, 0}; size_t NN = size_t(N) * N, nn = size_t(n) * n; w.Y.assign(NN, 0.); w.Yt.resize(NN); w.P.resize(nn); w.Y2.assign(nn, 0.); w.Y2t.resize(nn);
   for (int r = 0; r < n; r++) { const double *a = M + size_t(2 * r) * N, *b = a + N; double *p = &w.P[size_t(r) * n]; for (int c = 0; c < n; c++) p[c] = a[2 * c] * b[2 * c + 1] - a[2 * c + 1] * b[2 * c]; }
