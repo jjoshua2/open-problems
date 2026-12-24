@@ -1264,3 +1264,28 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_64_P_28_8 | -210367/250000 | -841468/15625 | HUB-EXT36 | ready; original stronger lower |
+
+## HEG3D-BALLMIX-REST — original finite charge-mixture transfer to four additional sizes
+
+[Proof, code, all 18 exact witnesses and controls, including tighter mode normalization](https://github.com/jjoshua2/open-problems/tree/c9ff15b0197e3b007955052c4e6c4b9ecb8d575d/research/certified-heg3d-ball-mixture-remaining), archive `c9ff15b0197e3b007955052c4e6c4b9ecb8d575d`. All 18 equal-spin cubic periodic Gamma instances at N=38,66,114,162 improved over strongest prior floors, independently root-replayed exactly and matched official metadata, rational totals and strict CAR norm checks. The N114 rs=1 difficult case improved from 0.515327 to 0.515815 Ha/e after rational normalization tightened to ~4 parts per million below 1 while remaining strictly less than 1 by exact Fraction audit. Combined with 34 earlier wins: 52/55 equal-spin existing instances tightened. Three prior misses retained; followup tested separately. Underlying multimode CAR theorem/witness credited to detochenko #350635. New positive compact solid-ball mixture with finite Ewald image/self/background decomposition and signed Fourier interval evaluation is original transfer. No new distinct rows or official accepted lower-bound category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_38_P_19_19_0.5 | 1901/625 | 72238/625 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_38_P_19_19_1 | 227181/500000 | 4316439/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_38_P_19_19_2 | -77577/1000000 | -1473963/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_1 | 60661/125000 | 2001813/62500 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_2 | -14149/200000 | -466917/100000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_5 | -111139/1000000 | -3667587/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_10 | -8859/125000 | -292347/62500 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_66_P_33_33_20 | -9983/250000 | -329439/125000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_0.5 | 20573/6250 | 1172661/3125 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_1 | 103163/200000 | 5880291/100000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_2 | -67299/1000000 | -3836043/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_5 | -55619/500000 | -3170283/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_10 | -35481/500000 | -2022417/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_114_P_57_57_20 | -19983/500000 | -1139031/250000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_1 | 119579/250000 | 9685899/125000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_5 | -111797/1000000 | -9055557/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_10 | -7121/100000 | -576801/50000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
+| HEG3D/sc_162_P_81_81_20 | -40019/1000000 | -3241539/500000 | HEG3D-BALLMIX-REST | ready; original finite compact-smearing improvement |
