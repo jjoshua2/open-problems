@@ -45,7 +45,9 @@ def cases():
             p['site'] = rng.random((spins, nup - extra, c.dim)) * c.box
             p['lattice'] = np.linalg.inv(c.k[: c.dim] if c.dim == 2 and ins['lattice'] != 'square' else np.eye(c.dim) * 2 * np.pi * 2 / c.box).T * 2 * np.pi
             p['down'] = np.array([1.0, -1.0, 1.0][: c.dim])
-            p |= {'order': np.concatenate([c.k[3:6], np.array([[1.0], [-1.0], [1.0]])], 1), 'pull': np.array([0.7, 0.4])}
+            p |= {'order': np.concatenate([c.k[3:8], np.array([[1.0], [-1.0], [1.0], [1.0], [-1.0]])], 1), 'pull': np.array([0.7, 0.4]), 'star': np.array([0, 0, 1, 1, 1])}
+            S = kw['rounds']
+            p |= {'f': rng.standard_normal((S + 1, 2, 3)), 'm': 3 * rng.standard_normal((S, 2, 3))}
         if extra:
             p['waves'] = np.stack([waves(c, extra) if extra > 1 else np.array([[*c.k[2], 0.3]])] * spins)
         yield name, ins, c, p
@@ -61,6 +63,7 @@ if __name__ == '__main__':
         la, sg, g, o = E.run(p, x, 2)
         e, la2, sg2, lap, g2 = E.energy(p, x)
         s1, l1 = f(p, x)
+        p = engine.complete(p)
         num = {k: p[k] for k in E.names}
         rest = {k: v for k, v in p.items() if k not in num}
         dp = jax.jit(jax.vmap(jax.grad(lambda n, x: val({**rest, **n}, x)), (None, 0)))({k: jnp.asarray(v) for k, v in num.items()}, x)

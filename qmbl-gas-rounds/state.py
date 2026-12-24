@@ -102,6 +102,18 @@ def build(instance):
     def split(a, channels):  # radial functions for partners of the same spin and of the other one
         return a if channels == 1 else jnp.concatenate([a * same[..., None], a * ~same[..., None]], -1)
 
+    def order(p, s, z):  # the density waves of the lattice at the coordinates of a round: a factor and moves that depend on their strength
+        G, star, D = p['order'][:, :-1], jax.nn.one_hot(p['star'].astype(int), p['f'].shape[1]), c.dim
+        up = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['order'][:, -1])
+        C, S = up * jnp.cos(z @ G.T), up * jnp.sin(z @ G.T)
+        A, B, count = C.mean(0), S.mean(0), star.sum(0)
+        Q = ((A**2 + B**2) @ star / count)[:, None] ** jnp.arange(4)
+        U = n * (p['f'][s] * Q[:, 1:]).sum()
+        if s == len(p['m']):
+            return U, 0.0
+        w = star @ ((p['m'][s] * Q[:, :3]).sum(1) / count) * D / (G**2).sum(1)
+        return U, -(S * A - C * B) @ (G * w[:, None])
+
     def single(p, x):
         x = x.reshape(n, c.dim) / rs
         z, U, rounds = x, 0.0, len(p['top'])
@@ -113,7 +125,8 @@ def build(instance):
             U = U + ((on[..., None] * split(radial(r, c.rc, u.shape[1]), len(u))) @ u.ravel()).sum() / 2
             if s == 0:
                 U = U + (on * contact(r, c.rc, rs, c.dim, jnp.asarray(same))).sum() / 2
-            move = 0.0
+            Uo, move = order(p, s, z) if 'f' in p and p['f'].size else (0.0, 0.0)
+            U = U + Uo
             for s2, w, b in zip(c.shells, p['c'], p['b']) if s == 0 else ():  # density waves in U and in the first move
                 k = c.k[c.k2 == s2]
                 a = z @ k.T
@@ -138,11 +151,13 @@ def build(instance):
                 U = U + (w / jnp.sqrt(1 + (w / p['top'][s, 0]) ** 2)).sum()
                 move = move + xi / jnp.sqrt(1 + (xi**2).sum(1, keepdims=True) / p['top'][s, 1] ** 2)
             z = z + move
+        if 'f' in p and p['f'].size:
+            U = U + order(p, rounds, z)[0]
         if 'lattice' in p:  # where the lattice sits
             a = x @ (2 * np.pi * jnp.linalg.inv(p['lattice']))
             m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['down'])
             z = z - jnp.arctan2((m * jnp.sin(a)).sum(0), (m * jnp.cos(a)).sum(0)) / (2 * np.pi) @ p['lattice']
-        if 'order' in p:  # far from a crystal only: a pull towards the waves of the lattice, so that random starts freeze soon
+        if 'pull' in p:  # far from a crystal only: a pull towards the waves of the lattice, so that random starts freeze soon
             a = x @ p['order'][:, :-1].T
             m = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, p['order'][:, -1])
             Q = (((m * jnp.cos(a)).sum(0) ** 2 + (m * jnp.sin(a)).sum(0) ** 2) / n**2).mean()

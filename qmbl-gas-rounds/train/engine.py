@@ -50,12 +50,31 @@ def ewald(c):
     return kap, -c.n * kap / np.sqrt(np.pi) - back * c.n**2, gw, g, gmax, h, tab
 
 
+def waves_of(p):
+    """the shortest waves of the lattice, each with its sign for the down spins"""
+    G = 2 * np.pi * np.linalg.inv(p['lattice']).T
+    dim = len(G)
+    m = np.stack(np.meshgrid(*[np.arange(-2, 3)] * dim, indexing='ij'), -1).reshape(-1, dim)
+    m = m[[tuple(v) > (0,) * dim for v in m.tolist()]]
+    g = m @ G
+    k2 = (g**2).sum(1)
+    use = k2 < 1.35 * k2.min()  # a stretched triangular lattice has three slightly different ones
+    return np.concatenate([g, np.prod(np.where(m % 2 == 0, 1.0, p['down']), 1)[:, None]], 1)[use]
+
+
 def complete(p):
     """zeros for the terms that an older state doesn't have"""
-    if 'C0' in p:
-        return p
-    G = p['e0'].size
-    return {**p, **{f'{k}{r}': np.zeros((G, G)) for r in range(len(p['top'])) for k in 'CAL'}}
+    S, G = len(p['top']), p['e0'].size
+    if 'C0' not in p:
+        p = {**p, **{f'{k}{r}': np.zeros((G, G)) for r in range(S) for k in 'CAL'}}
+    if 'lattice' in p and 'order' not in p:
+        p = {**p, 'order': waves_of(p)}
+    if 'order' in p and 'star' not in p:
+        p = {**p, 'star': np.zeros(len(p['order']), int)}
+    if 'f' not in p:
+        stars = int(p['star'].max()) + 1 if 'star' in p else 0
+        p = {**p, 'f': np.zeros((S + 1, stars, 3)), 'm': np.zeros((S, stars, 3))}
+    return p
 
 
 class Engine:
@@ -65,7 +84,7 @@ class Engine:
         c = s.cell = Cell(instance['lattice'], s.n)
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
-        s.names = ['a', 'c', 'b'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L')]  # the trained numbers, in this order
+        s.names = ['a', 'c', 'b', 'f', 'm'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L')]  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
@@ -77,12 +96,12 @@ class Engine:
         moves = 'lattice' in p
         lat = np.asarray(p['lattice'], float) if moves else np.eye(c.dim)
         kap, own, gw, gi, gmax, h, tab = ewald(c)
-        order, pull = (f8(p['order']), f8(p['pull'])) if 'order' in p else (np.zeros((0, c.dim + 1)), [0.0, 1.0])
+        order, pull = f8(p['order']) if 'order' in p else np.zeros((0, c.dim + 1)), f8(p['pull']) if 'pull' in p else [0.0, 1.0]
         ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), len(star) if site.shape[1] else 0, site.shape[1]]
         ints += [len(waves[0]), len(waves[-1]) if s.nup < s.n else 0, moves, len(gw), len(tab), len(order)]
         h0 = np.concatenate([np.ravel(p[f'h{r}']) for r in range(s.rounds)])
         s.keep = [i4(ints), f8([c.rc, s.rs, width, kap, own, h, *pull, float(p.get('reach', c.rc))]), f8(c.box), f8(c.points), kw, ks, star, site, waves[0], waves[-1], f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
-        s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order]
+        s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0)))]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
         s.size = s.lib.net_size(s.net)
         n = np.cumsum([0] + [np.size(p[k]) for k in s.names])

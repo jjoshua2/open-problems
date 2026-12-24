@@ -12,7 +12,7 @@ from train import *
 from state import *
 
 
-def families(c, first, G, G0=None):
+def families(c, first, G, G0=None, lattice=None):
     """name -> function of the coordinates of a round: scalars (terms of U) and vectors (n x dim x terms of the move)"""
     n, D = c.n, c.dim
     off = jnp.asarray(~np.eye(n, dtype=bool))
@@ -131,11 +131,127 @@ def families(c, first, G, G0=None):
         w = ((jnp.sin(a) * C - jnp.cos(a) * S) / jnp.sqrt(C**2 + S**2 + 1e-4)) @ G0
         return None, jnp.stack([v, w], -1)
 
-    return dict(density=density, densitymoves=densitymoves, ordered=ordered, orderedmoves=orderedmoves, pair=pair, finepair=finepair, products=products, octupole=octupole, fourth=fourth, long=long, cubic=cubic, chain=chain, ownmoves=ownmoves, gates=gates, partners=partners, partnersum=partnersum, partnervec=partnervec, partnerlong=partnerlong, round4=round4, tensormoves=tensormoves)
+    def invariants(z):  # Landau's invariants of the density waves of the crystal: squares, triangles of waves, fourth order, further stars
+        R = lambda G: (jnp.cos(z @ G.T).sum(0) / n, jnp.sin(z @ G.T).sum(0) / n)
+        (C, S), size = R(G0), np.round((G0**2).sum(1), 6)
+        full = np.concatenate([G0, -G0])
+        C2, S2 = jnp.concatenate([C, C]), jnp.concatenate([S, -S])
+        tri = [(i, j, k) for i in range(len(full)) for j in range(i) for k in range(j) if abs(full[i] + full[j] + full[k]).max() < 1e-6]
+        i, j, k = np.array(tri).T
+        T = ((C2[i] + 1j * S2[i]) * (C2[j] + 1j * S2[j]) * (C2[k] + 1j * S2[k])).real.mean()
+        a = C**2 + S**2
+        Q = a.mean()
+        m = np.stack(np.meshgrid(*[np.arange(-3, 4)] * D, indexing='ij'), -1).reshape(-1, D)
+        gg = m @ (2 * np.pi * np.linalg.inv(lattice).T)
+        k2 = np.round((gg**2).sum(1), 6)
+        far = []
+        for v in np.unique(k2)[1:]:
+            if v > 1.35 * k2[k2 > 0].min() and len(far) < 2:
+                Cg, Sg = R(gg[k2 == v])
+                far.append((Cg**2 + Sg**2).mean())
+        return n * jnp.stack([Q, Q**2, Q**3, T, T * Q, T * T, (a**2).mean(), (a**3).mean(), *far]), None
+
+    def second(z):
+        return invariants(z)[0][jnp.array([0, 1, 2, 8, 9])], None
+
+    def third(z):
+        return invariants(z)[0][:6], None
+
+    def frame(z):  # coordinates from the lattice point that the density waves show
+        a = z @ (2 * np.pi * np.linalg.inv(lattice))
+        return z - jnp.arctan2(jnp.sin(a).sum(0), jnp.cos(a).sum(0)) / (2 * np.pi) @ lattice
+
+    def stars(count):
+        m = np.stack(np.meshgrid(*[np.arange(-3, 4)] * D, indexing='ij'), -1).reshape(-1, D)
+        gg = m @ (2 * np.pi * np.linalg.inv(lattice).T)
+        k2 = np.round((gg**2).sum(1), 6)
+        return [gg[k2 == v] for v in np.unique(k2)[1 : 1 + count]]
+
+    def landaumoves(z):  # moves of all electrons with the gradient of a function of the order
+        a = z @ G0.T
+        C, S = jnp.cos(a).sum(0) / n, jnp.sin(a).sum(0) / n
+        Q = (C**2 + S**2).mean()
+        return None, ((jnp.sin(a) * C - jnp.cos(a) * S) @ G0)[..., None] * jnp.stack([1.0, Q, Q**2])
+
+    def wavemoves(z, terms=(0, 1, 2)):  # the same with the strength of each wave for itself: powers of |rho_k|^2, one over |rho_k|
+        a = z @ G0.T
+        C, S = jnp.cos(a).sum(0) / n, jnp.sin(a).sum(0) / n
+        q = C**2 + S**2
+        w = [jnp.ones_like(q), q, q**2, 1 / jnp.sqrt(q + 1e-4), jnp.ones_like(q) * q.mean(), jnp.ones_like(q) * q.mean() ** 2]
+        return None, jnp.stack([(jnp.sin(a) * C - jnp.cos(a) * S) @ (G0 * w[t][:, None]) for t in terms], -1)
+
+    def waveorder(z):
+        a = z @ G0.T
+        q = (jnp.cos(a).sum(0) ** 2 + jnp.sin(a).sum(0) ** 2) / n**2
+        return n * jnp.stack([q.mean(), (q**2).mean(), (q**3).mean(), jnp.sqrt(q + 1e-4).mean()]), None
+
+    wavemoves1 = lambda z: wavemoves(z, (0, 1, 2, 3))
+    wavemoves2 = lambda z: wavemoves(z, (0, 1, 2, 3, 4, 5))
+
+    def fieldmoves(z):  # towards the lattice points: gradients of its periodic waves, four stars
+        y = frame(z)
+        return None, jnp.stack([jnp.sin(y @ k.T) @ k / len(k) for k in stars(4)], -1)
+
+    def gatedmoves(z):
+        y, h, k = frame(z), base(z)[3], stars(1)[0]
+        return None, (jnp.sin(y @ k.T) @ k / len(k))[..., None] * h[:, None]
+
+    def order(z):
+        a = z @ G0.T
+        return ((jnp.cos(a).sum(0) ** 2 + jnp.sin(a).sum(0) ** 2) / n**2).mean()
+
+    pairglobal = lambda z: (pair(z)[0] * order(z), None)
+    productsglobal = lambda z: (products(z)[0] * order(z), None)
+    movesglobal = lambda z: (None, jnp.swapaxes(base(z)[4], 1, 2) * order(z))
+
+    def harmonics(d, r):  # of the directions of the lattice: cubic ones of fourth and sixth order, or the sixfold one
+        if D == 3:
+            e2 = (d / r[..., None]) ** 2
+            k4 = (e2**2).sum(-1) - 3 / 5
+            return k4, e2.prod(-1) + k4 / 22 - 1 / 105
+        t = (jnp.arctan2(d[..., 1], d[..., 0]) - np.arctan2(*lattice[0][::-1])) * 6
+        return jnp.cos(t), jnp.cos(2 * t)
+
+    def cubic1(z):  # pair functions that know the directions of the lattice
+        d, r, g, h, v = base(z)
+        return jnp.concatenate([(g * k[..., None]).sum((0, 1)) for k in harmonics(d, r)]), None
+
+    def cubicsums(z):  # and products of their sums
+        d, r, g, h, v = base(z)
+        k = (g * harmonics(d, r)[0][..., None]).sum(1)
+        return jnp.concatenate([(k.T @ k)[iu], (k.T @ h).ravel()]), None
+
+    def cubicmoves(z):  # moves along d and along the gradient of the harmonic
+        d, r, g, h, v = base(z)
+        k = harmonics(d, r)[0]
+        out = [jnp.einsum('ijl,ij,ija->ial', g, k, d)]
+        if D == 3:
+            out.append(jnp.einsum('ijl,ija->ial', g, d**3 / r[..., None] ** 2))
+        return None, jnp.concatenate(out, -1)
+
+    def latticesums(z):  # the order that an electron sees around it: neighbours weighted with the waves of the lattice
+        d, r, g, h, v = base(z)
+        q = (g * jnp.cos(d @ G0.T).mean(-1)[..., None]).sum(1)
+        return jnp.concatenate([q.sum(0), (q.T @ q)[iu], (q.T @ h).ravel()]), None
+
+    def latticemoves(z):
+        d, r, g, h, v = base(z)
+        a = d @ G0.T
+        q = (g * jnp.cos(a).mean(-1)[..., None]).sum(1)
+        q = q - q.mean(0)
+        s = jnp.einsum('ijl,ija->ila', g, jnp.sin(a) @ G0 / len(G0))
+        by = lambda a, b: jnp.einsum('il,ima->ialm', a, b).reshape(n, D, -1)
+        return None, jnp.concatenate([jnp.swapaxes(s, 1, 2), by(q, s), by(h, s), by(q, v)], -1)
+
+    return dict(landaumoves=landaumoves, wavemoves=wavemoves, wavemoves1=wavemoves1, wavemoves2=wavemoves2, waveorder=waveorder, latticesums=latticesums, latticemoves=latticemoves, pairglobal=pairglobal, productsglobal=productsglobal, movesglobal=movesglobal, cubic1=cubic1, cubicsums=cubicsums, cubicmoves=cubicmoves, fieldmoves=fieldmoves, gatedmoves=gatedmoves, invariants=invariants, second=second, third=third, density=density, densitymoves=densitymoves, ordered=ordered, orderedmoves=orderedmoves, pair=pair, finepair=finepair, products=products, octupole=octupole, fourth=fourth, long=long, cubic=cubic, chain=chain, ownmoves=ownmoves, gates=gates, partners=partners, partnersum=partnersum, partnervec=partnervec, partnerlong=partnerlong, round4=round4, tensormoves=tensormoves)
 
 
-def orbitals(c, first, G):
-    """name -> (number of terms, factor on the site orbitals): their shape, and widths that depend on what an electron sees around it"""
+def orbitals(c, first, G, lattice):
+    """name -> (number of terms, factor on the site orbitals): their shape, widths that depend on what an electron sees around it, and a periodic field of the lattice"""
+    m = np.stack(np.meshgrid(*[np.arange(-3, 4)] * c.dim, indexing='ij'), -1).reshape(-1, c.dim)
+    gg = m @ (2 * np.pi * np.linalg.inv(lattice).T)
+    k2 = np.round((gg**2).sum(1), 6)
+    stars = [gg[k2 == v] for v in np.unique(k2)[1:7]]
     off = jnp.asarray(~np.eye(c.n, dtype=bool))
 
     def sums(z):
@@ -147,7 +263,15 @@ def orbitals(c, first, G):
     shape = lambda q, z0, z, lo, hi, e: 1 + (jnp.stack([q**2, q**3, jnp.exp(q / 2) - 1, jnp.exp(q * 3 / 4) - 1, jnp.exp(-q) - 1], -1) @ e)
     before = lambda q, z0, z, lo, hi, e: jnp.exp(-q * (sums(z0)[lo:hi] @ e)[:, None])
     after = lambda q, z0, z, lo, hi, e: jnp.exp(-q * (sums(z)[lo:hi] @ e)[:, None])
-    return dict(shape=(5, shape), widthbefore=(G, before), widthafter=(G, after))
+    waves = lambda z: jnp.stack([jnp.cos(z @ k.T).mean(1) for k in stars], 1)
+    field = lambda q, z0, z, lo, hi, e: jnp.exp(waves(z)[lo:hi] @ e)[:, None]
+    gated = lambda q, z0, z, lo, hi, e: jnp.exp(waves(z)[lo:hi, 0] * (sums(z)[lo:hi] @ e))[:, None]
+    def order(z):
+        a = z @ stars[0].T
+        return ((jnp.cos(a).sum(0) ** 2 + jnp.sin(a).sum(0) ** 2) / c.n**2).mean()
+
+    widthglobal = lambda q, z0, z, lo, hi, e: jnp.exp(-q * (order(z) * e[0] + order(z) ** 2 * e[1]))
+    return dict(widthglobal=(2, widthglobal), field=(len(stars), field), gated=(G, gated), shape=(5, shape), widthbefore=(G, before), widthafter=(G, after))
 
 
 def extended(instance, p, hooks):
@@ -196,7 +320,7 @@ if __name__ == '__main__':
     if star is not None:
         size = np.where(star.any(1), (star**2).sum(1), np.inf)
         star = star[(size < 1.35 * size.min()) & np.array([tuple(v) > (0,) * E.dim for v in np.round(star, 6).tolist()])]
-    fam, orb = families(E.cell, int(p['first']), min(5, p['e0'].size), star), orbitals(E.cell, int(p['first']), min(5, p['e0'].size))
+    fam, orb = families(E.cell, int(p['first']), min(5, p['e0'].size), star, p.get('lattice')), orbitals(E.cell, int(p['first']), min(5, p['e0'].size), p['lattice'])
     names = sys.argv[3:] or [f'{k}@{r}' for k in fam for r in ((0, S) if fam[k](jnp.zeros((E.n, E.dim)) + jnp.arange(E.n)[:, None] * 0.37)[1] is None else (0, S - 1))]
     x, tau = s['x'], float(s['tau'])
     X, Y, e, O, dO, dd = [], [], [], [], [], []

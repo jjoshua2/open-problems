@@ -12,6 +12,7 @@ using std::vector;
 constexpr int D = DIM, D2 = D * (D + 1) / 2; // coordinates, different entries of a symmetric tensor
 constexpr double H_ = 0.5;                   // STEP of state.py
 constexpr int MF = 24;                       // most sums over neighbours of one kind
+constexpr int MS = 4;                        // most stars of the lattice
 #define IVDEP _Pragma("GCC ivdep")
 
 #ifndef REAL
@@ -36,12 +37,14 @@ struct Net {
   vector<double> site[2], extra[2]; int nx[2];
   bool moves; double Gm[D * D], Pm[D * D], zd[D]; // waves of the lattice, its vectors over 2 pi, sign of the down spins
   double pb, pq; vector<double> po;   // pull towards order: strength, limit, waves with the sign of the down spins
+  int nps, npw; vector<int> ps, pm; vector<double> pk, f, m; // stars of these waves: number of stars and waves, star of each wave, waves in a star, D / (waves k^2); factors and moves that depend on their order, 3 numbers each
   double a; vector<double> c, b; vector<Round> R;
   double kap, self; vector<double> gw; vector<int> gi; int gmax[D]; // Ewald
   vector<double> tab; double tabh;    // erfc(kap r)
   int nsp(int s) const { return s ? n - nup : nup; }
   int round_size() const { return C * K + G * (G + 1) + L * (L + 1) / 2 + G + 4 * G * G + L * G; }
-  int size() const { return 1 + 2 * ns + S * round_size(); }
+  int before() const { return 1 + 2 * ns + 3 * nps * (2 * S + 1); }
+  int size() const { return before() + S * round_size(); }
 };
 // polynomial of a sum of cubic B-splines on every interval of width H_, even at 0: value = c0 + c1 t + c2 t^2 + c3 t^3
 static vector<double> pieces(const double *w, int K, int m) {
@@ -126,8 +129,10 @@ struct Walk {
   };
   vector<Stage> st; vector<double> x, Y, F, lam, T, tmp; vector<double> M[2], A[2], W[2]; vector<int> piv;
   vector<double> wc, ws; // cos and sin of the density waves
+  struct Order { vector<double> c, s, l, A, B, P, R; double Q[MS], W[MS], f1[MS], f2[MS], b0[MS], b1[MS], b2[MS]; }; // of the waves of the lattice, at the coordinates of a round
+  vector<Order> od;
   double sg, sh[D], cth[D];
-  Walk(const Net &N) : N(N), n(N.n), S((N.n + 7) / 8 * 8), st(N.S) {
+  Walk(const Net &N) : N(N), n(N.n), S((N.n + 7) / 8 * 8), st(N.S), od(N.S + 1) {
     int m = (int)std::ceil(N.rc / H_) + 1;
     for (int s = 0; s < N.S; s++) { Stage &q = st[s];
       q.z.resize(D * S), q.R.resize(D * n * S), q.r.resize(n * S), q.h.resize(N.G * S), q.v.resize(N.G * D * S), q.Q.resize(N.L * D2 * S), q.fh.resize(N.G * S), q.fv.resize(N.G * D * S), q.fQ.resize(N.L * D2 * S);
@@ -325,7 +330,8 @@ struct Walk {
   void backward(int s, double *o) {
     Stage &q = st[s]; const Round &P = N.R[s]; const int G = N.G, L = N.L, K = N.K; const double irc2 = 1 / (N.rc * N.rc), irg2 = 1 / (N.rg * N.rg), rc = N.rc; static thread_local vector<double> add; add.assign(D * S, 0.);
     double *oc = nullptr, *ob = nullptr, *ou = nullptr, *oH, *oV, *oW, *oe, *oE, *oB, *oC, *oA, *oL;
-    if (o) { oc = o + 1, ob = oc + N.ns, ou = ob + N.ns + s * N.round_size(), oH = ou + N.C * K, oV = oH + G * (G + 1) / 2, oW = oV + G * (G + 1) / 2, oe = oW + L * (L + 1) / 2, oE = oe + G, oB = oE + G * G, oC = oB + L * G, oA = oC + G * G, oL = oA + G * G; }
+    if (o) { oc = o + 1, ob = oc + N.ns, ou = o + N.before() + s * N.round_size(), oH = ou + N.C * K, oV = oH + G * (G + 1) / 2, oW = oV + G * (G + 1) / 2, oe = oW + L * (L + 1) / 2, oE = oe + G, oB = oE + G * G, oC = oB + L * G, oA = oC + G * G, oL = oA + G * G; }
+    order_back(s, lam.data(), add.data(), o ? o + 1 + 2 * N.ns : nullptr, o ? o + 1 + 2 * N.ns + 3 * N.nps * (N.S + 1) : nullptr);
     std::fill(q.fh.begin(), q.fh.end(), 0.), std::fill(q.fv.begin(), q.fv.end(), 0.), std::fill(q.fQ.begin(), q.fQ.end(), 0.);
     for (int i = 0; i < n && G; i++) {
       double h[MF], v[MF][D], Q[MF][D][D], fh[MF] = {}, fv[MF][D] = {}, fQ[MF][D][D] = {}, mu[D]; load(q, P, i, h, v, Q);
@@ -410,6 +416,58 @@ struct Walk {
     for (int c = 0; c < D * S; c++) lam[c] += add[c];
   }
 
+  // The order of the crystal: A_k = sum_i s_i cos(k z_i) / n, B_k with sin, Q the mean of A^2 + B^2 over a star. At every round n (f1 Q + f2 Q^2 + f3 Q^3) in U and
+  // the move (m1 + m2 Q + m3 Q^2) v_i, v_i = -sum_k D / (waves k^2) k (sin_i A_k - cos_i B_k), towards the planes that all electrons form together.
+  double order(int r, const double *z, double *out) {
+    if (!N.nps) return 0;
+    Order &q = od[r]; const int K = N.npw; q.c.resize(K * S), q.s.resize(K * S), q.l.assign(K * S, 0.), q.A.assign(K, 0.), q.B.assign(K, 0.), q.P.assign(K, 0.), q.R.assign(K, 0.); double U = 0;
+    for (int t = 0; t < N.nps; t++) q.Q[t] = q.W[t] = 0;
+    for (int k = 0; k < K; k++) { const double *G = &N.po[k * (D + 1)]; double *a = &q.c[k * S], *b = &q.s[k * S], c0 = 0, s0 = 0;
+      IVDEP for (int i = 0; i < n; i++) { double t = 0, y = i < N.nup ? 1. : G[D]; for (int c = 0; c < D; c++) t += G[c] * z[c * S + i]; a[i] = y * std::cos(t), b[i] = y * std::sin(t); c0 += a[i], s0 += b[i]; }
+      q.A[k] = c0 / n, q.B[k] = s0 / n, q.Q[N.ps[k]] += (q.A[k] * q.A[k] + q.B[k] * q.B[k]) / N.pm[N.ps[k]]; }
+    for (int t = 0; t < N.nps; t++) { const double Q = q.Q[t], *f = &N.f[(r * N.nps + t) * 3], *m = r < N.S ? &N.m[(r * N.nps + t) * 3] : nullptr;
+      U += n * Q * (f[0] + Q * (f[1] + Q * f[2])), q.f1[t] = n * (f[0] + Q * (2 * f[1] + Q * 3 * f[2])), q.f2[t] = n * (2 * f[1] + Q * 6 * f[2]);
+      q.b0[t] = m ? m[0] + Q * (m[1] + Q * m[2]) : 0, q.b1[t] = m ? m[1] + Q * 2 * m[2] : 0, q.b2[t] = m ? 2 * m[2] : 0; }
+    if (r < N.S) for (int k = 0; k < K; k++) { const double *G = &N.po[k * (D + 1)], w = -N.pk[k] * q.b0[N.ps[k]], *a = &q.c[k * S], *b = &q.s[k * S]; if (w == 0) continue;
+      for (int c = 0; c < D; c++) IVDEP for (int i = 0; i < n; i++) out[c * S + i] += w * G[c] * (b[i] * q.A[k] - a[i] * q.B[k]); }
+    return U;
+  }
+  void order_back(int r, const double *la, double *add, double *of, double *om) { // la: over the moved coordinates (null at the end)
+    if (!N.nps) return;
+    Order &q = od[r]; const int K = N.npw;
+    if (la) for (int k = 0; k < K; k++) { const double *G = &N.po[k * (D + 1)], *a = &q.c[k * S], *b = &q.s[k * S]; double *l = &q.l[k * S], p0 = 0, r0 = 0;
+      IVDEP for (int i = 0; i < n; i++) { double t = 0; for (int c = 0; c < D; c++) t += G[c] * la[c * S + i]; l[i] = t, p0 += t * b[i], r0 += t * a[i]; }
+      q.P[k] = p0, q.R[k] = r0, q.W[N.ps[k]] -= N.pk[k] * (p0 * q.A[k] - r0 * q.B[k]); }
+    if (of) for (int t = 0; t < N.nps; t++) { double Q = q.Q[t], y = n * Q, z = q.W[t]; for (int e = 0; e < 3; e++, y *= Q, z *= Q) { of[(r * N.nps + t) * 3 + e] += y; if (la) om[(r * N.nps + t) * 3 + e] += z; } }
+    for (int k = 0; k < K; k++) { const int t = N.ps[k]; const double *G = &N.po[k * (D + 1)], *a = &q.c[k * S], *b = &q.s[k * S], *l = &q.l[k * S], w = q.b0[t] * N.pk[k], u = (q.b1[t] * q.W[t] + q.f1[t]) * 2 / (N.pm[t] * n);
+      const double x1 = w * q.P[k] / n - u * q.A[k], x2 = w * q.R[k] / n + u * q.B[k], x3 = w * q.A[k], x4 = w * q.B[k];
+      for (int c = 0; c < D; c++) IVDEP for (int i = 0; i < n; i++) add[c * S + i] += G[c] * (x1 * b[i] + x2 * a[i] - l[i] * (x3 * a[i] + x4 * b[i])); }
+  }
+  // its part of the Laplacian; J: d(coordinates of the round) / dx, null for the unit matrix; dJ: what the move adds to J, null at the end
+  double order_lap(int r, const real *J, int SD, real *dJ) {
+    if (!N.nps) return 0;
+    Order &q = od[r]; const int K = N.npw, nD = n * D; static thread_local vector<real> v; v.assign((4 * K + 2 * N.nps) * SD, 0); double sum = 0, q2[MS] = {}, w2[MS] = {}; static thread_local vector<double> pj; pj.assign(D * D * S, 0.);
+    for (int a = 0; a < D; a++) for (int b = a; b < D; b++) for (int i = 0; i < n; i++) { double t = a == b; if (J) { real y = 0; const real *p = &J[(size_t)(a * n + i) * SD], *o = &J[(size_t)(b * n + i) * SD]; IVDEP for (int x = 0; x < nD; x++) y += p[x] * o[x]; t = y; } pj[(a * D + b) * S + i] = pj[(b * D + a) * S + i] = t; }
+    bool moves = false; for (int t = 0; t < N.nps; t++) moves |= q.b0[t] != 0 || q.b1[t] != 0;
+    real *vQ = &v[4 * K * SD], *vW = vQ + N.nps * SD; auto dot = [&](const real *a, const real *b) { real t = 0; IVDEP for (int x = 0; x < nD; x++) t += a[x] * b[x]; return (double)t; };
+    for (int k = 0; k < K; k++) { const int t = N.ps[k]; const double *G = &N.po[k * (D + 1)], *a = &q.c[k * S], *b = &q.s[k * S], *l = &q.l[k * S], A = q.A[k], B = q.B[k], P = q.P[k], R = q.R[k], in = 1. / n, ka = N.pk[k];
+      real *v1 = &v[4 * k * SD], *v2 = v1 + SD, *v3 = v2 + SD, *v4 = v3 + SD; // of A, B, P, R
+      for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) { const real g1 = -b[i] * G[c] * in, g2 = a[i] * G[c] * in, g3 = l[i] * a[i] * G[c], g4 = -l[i] * b[i] * G[c];
+        if (!J) { v1[c * n + i] = g1, v2[c * n + i] = g2, v3[c * n + i] = g3, v4[c * n + i] = g4; continue; }
+        const real *p = &J[(size_t)(c * n + i) * SD]; if (moves) { IVDEP for (int x = 0; x < nD; x++) v1[x] += g1 * p[x], v2[x] += g2 * p[x], v3[x] += g3 * p[x], v4[x] += g4 * p[x]; } else IVDEP for (int x = 0; x < nD; x++) v1[x] += g1 * p[x], v2[x] += g2 * p[x]; }
+      double lA = 0, lB = 0, lP = 0, lR = 0; for (int i = 0; i < n; i++) { double y = 0; for (int c = 0; c < D; c++) for (int d = 0; d < D; d++) y += G[c] * G[d] * pj[(c * D + d) * S + i]; lA -= a[i] * y * in, lB -= b[i] * y * in, lP -= l[i] * b[i] * y, lR -= l[i] * a[i] * y; }
+      const double f = 2. / N.pm[t]; q2[t] += f * (dot(v1, v1) + dot(v2, v2) + A * lA + B * lB); { real *o = vQ + t * SD; const real x1 = f * A, x2 = f * B; IVDEP for (int x = 0; x < nD; x++) o[x] += x1 * v1[x] + x2 * v2[x]; }
+      if (moves) { w2[t] -= ka * (lP * A + P * lA + 2 * dot(v3, v1) - lR * B - R * lB - 2 * dot(v4, v2)); real *o = vW + t * SD; const real x1 = -ka * P, x2 = ka * R, x3 = -ka * A, x4 = ka * B; IVDEP for (int x = 0; x < nD; x++) o[x] += x1 * v1[x] + x2 * v2[x] + x3 * v3[x] + x4 * v4[x]; } }
+    for (int t = 0; t < N.nps; t++) { const real *a = vQ + t * SD, *b = vW + t * SD; sum += (q.b1[t] * q.W[t] + q.f1[t]) * q2[t] + (q.b2[t] * q.W[t] + q.f2[t]) * dot(a, a); if (moves) sum += q.b0[t] * w2[t] + 2 * q.b1[t] * dot(a, b); }
+    if (dJ && moves) for (int i = 0; i < n; i++) { double M_[D][D] = {}, V[MS][D] = {};
+      for (int k = 0; k < K; k++) { const int t = N.ps[k]; const double *G = &N.po[k * (D + 1)], a = q.c[k * S + i], b = q.s[k * S + i], w = -N.pk[k] * q.b0[t], y = w * (a * q.A[k] + b * q.B[k]); for (int c = 0; c < D; c++) { V[t][c] -= N.pk[k] * G[c] * (b * q.A[k] - a * q.B[k]); for (int d = 0; d < D; d++) M_[c][d] += y * G[c] * G[d]; } }
+      for (int c = 0; c < D; c++) { real *o = &dJ[(size_t)(c * n + i) * SD];
+        for (int d = 0; d < D; d++) { const real m = M_[c][d]; if (!J) { o[d * n + i] += m; continue; } const real *p = &J[(size_t)(d * n + i) * SD]; IVDEP for (int x = 0; x < nD; x++) o[x] += m * p[x]; }
+        for (int k = 0; k < K; k++) { const real w = -N.pk[k] * q.b0[N.ps[k]] * N.po[k * (D + 1) + c], x1 = w * q.s[k * S + i], x2 = -w * q.c[k * S + i], *p1 = &v[4 * k * SD], *p2 = p1 + SD; IVDEP for (int x = 0; x < nD; x++) o[x] += x1 * p1[x] + x2 * p2[x]; }
+        for (int t = 0; t < N.nps; t++) { const real w = V[t][c] * q.b1[t], *p = vQ + t * SD; IVDEP for (int x = 0; x < nD; x++) o[x] += w * p[x]; } } }
+    return sum;
+  }
+
   // pull towards the waves of the lattice, for electrons far from ordered: -b n (1 - Q / Q0)^3, Q the mean of |rho_G|^2 / n^2
   double pt, pl; vector<double> pg; // 1 - Q / Q0, Laplacian, gradient
   double pull(bool jac) {
@@ -436,7 +494,7 @@ struct Walk {
     slopes = lv > 0;
     for (int i = 0; i < n; i++) for (int c = 0; c < D; c++) x[c * S + i] = xb[i * D + c] / N.rs;
     double val = 0; if (o) std::fill(o, o + N.size(), 0.);
-    Y = x; for (int s = 0; s < N.S; s++) { st[s].z = Y; val += forward(s, Y.data()); }
+    Y = x; for (int s = 0; s < N.S; s++) { st[s].z = Y; val += forward(s, Y.data()); val += order(s, st[s].z.data(), Y.data()); } val += order(N.S, Y.data(), nullptr);
     phases(lv > 0); for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) Y[c * S + i] -= sh[c];
     val += pull(lv > 0);
     sg = 1;
@@ -450,6 +508,7 @@ struct Walk {
       if (o) { double t = 0; for (int i = 0; i < m; i++) for (int j = 0; j < N.nsite; j++) { double e = A[s][i * Sm + j]; if (e > 0) t += e * std::log(e) * M[s][j * Sm + i]; } o[0] += t / N.a; } // width of the orbitals
     }
     if (!lv) return val;
+    order_back(N.S, nullptr, F.data(), o ? o + 1 + 2 * N.ns : nullptr, nullptr);
     lam = F; for (int s = N.S - 1; s >= 0; s--) { if (!s) lamw = lam; backward(s, o); }
     double Ft[D] = {}; for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) Ft[c] += F[c * S + i];
     if (N.moves) for (int c = 0; c < D; c++) for (int b = 0; b < D; b++) for (int i = 0; i < n; i++) lam[c * S + i] -= Ft[b] * T[(b * D + c) * S + i];
@@ -485,7 +544,7 @@ struct Walk {
 
 
   // Laplacian of log|psi| over x: every round adds the second derivatives of what it does, contracted with P = J J^T, J = d(present coordinates) / dx
-  struct Work { vector<real> J, Jt, T, X, P, Ms, Pn, Y, Gr, It, Wt, Wr, E, Z, row; vector<double> Q, wt, it, K, dg, nr, ne, fl, dl, fa, da; };
+  struct Work { vector<real> dJ, J, Jt, T, X, P, Ms, Pn, Y, Gr, It, Wt, Wr, E, Z, row; vector<double> Q, wt, it, K, dg, nr, ne, fl, dl, fa, da; };
   double laplacian() {
     static thread_local Work k; static thread_local vector<double> mus; const int nD = n * D, SD = pad<real>(nD), G = N.G, L = N.L, F1 = G * (1 + D) + L * D2, FP = pad<real>(F1); const double irc2 = 1 / (N.rc * N.rc), irg2 = 1 / (N.rg * N.rg), rc = N.rc; double lap = 0;
     for (int s = 0; s < N.S; s++) {
@@ -595,6 +654,7 @@ struct Walk {
           }
         }
       }
+      if (N.nps) k.dJ.assign(nD * SD, 0), lap += order_lap(s, s ? k.J.data() : nullptr, SD, k.dJ.data());
       // d(moved) / dx = d(before) / dx + the limit of (T times it)
       if (s) { k.Jt.assign(nD * SD, 0); for (int a = 0; a < nD; a += 32) for (int b = 0; b < nD; b += 32) for (int c = a; c < std::min(nD, a + 32); c++) for (int d = b; d < std::min(nD, b + 32); d++) k.Jt[(size_t)d * SD + c] = k.J[(size_t)c * SD + d];
         k.X.resize(nD * SD); mulT(k.T.data(), SD, nD, k.Jt.data(), SD, nD, nD, k.X.data(), SD, false); }
@@ -608,6 +668,7 @@ struct Walk {
         for (int c = 0; c < D; c++) for (int d = 0; d < D; d++) lap += X[c][d] * (-k3 * (l0[c] * xi[d] + l0[d] * xi[c] + (c == d) * lx) + k5 * lx * xi[c] * xi[d]);
         for (int a = 0; a < D; a++) { real *o = &k.J[(size_t)(a * n + i) * SD]; for (int b = 0; b < D; b++) { const real t = k1 * (a == b) - k3 * xi[a] * xi[b], *z = x[b]; IVDEP for (int j = 0; j < nD; j++) o[j] += t * z[j]; } }
       }
+      if (N.nps) for (size_t x = 0; x < nD * (size_t)SD; x++) k.J[x] += k.dJ[x];
       if (!s) for (int w = 0; w < N.nw; w++) { // density waves
         const double *cs = &wc[w * S], *sn = &ws[w * S], *K_ = &N.kw[w * D]; double C = 0, Sn = 0, k2 = 0, a = 0, b = 0; const double y = N.b[N.ks[w]] / n; for (int c = 0; c < D; c++) k2 += K_[c] * K_[c];
         for (int i = 0; i < n; i++) { double kl = 0; for (int c = 0; c < D; c++) kl += K_[c] * lamw[c * S + i]; C += cs[i], Sn += sn[i], a += kl * cs[i], b += kl * sn[i]; }
@@ -615,6 +676,7 @@ struct Walk {
         if (y != 0) for (int i = 0; i < n; i++) { double own = cs[i] * C + sn[i] * Sn; for (int c = 0; c < D; c++) { real *o = &k.J[(size_t)(c * n + i) * SD]; for (int d = 0; d < D; d++) { double t = y * K_[c] * K_[d]; IVDEP for (int j = 0; j < n; j++) o[d * n + j] -= t * (cs[i] * cs[j] + sn[i] * sn[j]); o[d * n + i] += t * own; } } }
       }
     }
+    lap += order_lap(N.S, k.J.data(), SD, nullptr);
     if (N.moves) for (int a = 0; a < D; a++) for (int i = 0; i < n; i++) { real *b = &k.J[(a * n + i) * SD]; for (int c = 0; c < D; c++) { const double *t = &T[(a * D + c) * S]; IVDEP for (int j = 0; j < n; j++) b[c * n + j] -= t[j]; } }
     for (int s = 0; s < 1 + (N.nup < n); s++) {
       const int m = N.nsp(s), Sm = (m + 7) / 8 * 8, Sr = pad<real>(m), lo = s ? N.nup : 0; vector<double> &Q = k.Q;
@@ -647,11 +709,13 @@ struct Walk {
 extern "C" {
 // I: n, nup, S, C, K, first, gr, lr, ns, np, nw, nstar, nsite, nx0, nx1, moves, nG, nt, waves of the pull ; F: rc, rs, width, kap, self, tabh, strength and limit of the pull, reach of the sums ; h0: means of the scalars (S x C gr), top: limits (S x 2)
 Net *net_new(const int *I, const double *F, const double *box, const double *pts, const double *kw, const int *ks, const double *star, const double *site, const double *extra0, const double *extra1,
-             const double *Gm, const double *Pm, const double *zd, const double *h0, const double *top, const double *gw, const int *gi, const int *gmax, const double *tab, const double *order) {
+             const double *Gm, const double *Pm, const double *zd, const double *h0, const double *top, const double *gw, const int *gi, const int *gmax, const double *tab, const double *order, const int *star_of) {
   Net *N = new Net;
   N->n = I[0], N->nup = I[1], N->S = I[2], N->C = I[3], N->K = I[4], N->first = I[5], N->gr = I[6], N->lr = I[7], N->G = N->C * N->gr, N->L = N->C * N->lr, N->ns = I[8], N->np = I[9], N->nw = I[10], N->nstar = I[11], N->nsite = I[12];
   N->nx[0] = I[13], N->nx[1] = I[14], N->moves = I[15]; const int nG = I[16], nt = I[17];
-  N->rc = F[0], N->rs = F[1], N->width = F[2], N->kap = F[3], N->self = F[4], N->tabh = F[5], N->pb = F[6], N->pq = F[7], N->rg = std::min(F[8], F[0]), N->dense = std::pow(std::min(N->rg, (N->first + N->gr + 1) * H_), D) > 0.4 * N->n, N->po.assign(order, order + I[18] * (D + 1));
+  N->rc = F[0], N->rs = F[1], N->width = F[2], N->kap = F[3], N->self = F[4], N->tabh = F[5], N->pb = F[6], N->pq = F[7], N->rg = std::min(F[8], F[0]), N->dense = std::pow(std::min(N->rg, (N->first + N->gr + 1) * H_), D) > 0.4 * N->n, N->npw = I[18], N->po.assign(order, order + I[18] * (D + 1));
+  N->ps.assign(star_of, star_of + N->npw), N->nps = 0; for (int t : N->ps) N->nps = std::max(N->nps, t + 1); N->pm.assign(N->nps, 0); for (int t : N->ps) N->pm[t]++;
+  for (int k = 0; k < N->npw; k++) { double g = 0; for (int c = 0; c < D; c++) g += order[k * (D + 1) + c] * order[k * (D + 1) + c]; N->pk.push_back(D / (N->pm[N->ps[k]] * g)); }
   std::copy(box, box + D, N->box), N->pts.assign(pts, pts + N->np * D), N->kw.assign(kw, kw + N->nw * D), N->ks.assign(ks, ks + N->nw), N->star.assign(star, star + N->nstar * D);
   for (int s = 0; s < 1 + (N->nup < N->n); s++) { if (N->nsite) N->site[s].assign(site + s * N->nsite * D, site + (s + 1) * N->nsite * D); const double *e = s ? extra1 : extra0; if (N->nx[s]) N->extra[s].assign(e, e + N->nx[s] * (D + 1)); }
   if (N->moves) std::copy(Gm, Gm + D * D, N->Gm), std::copy(Pm, Pm + D * D, N->Pm), std::copy(zd, zd + D, N->zd);
@@ -663,7 +727,7 @@ void net_free(Net *N) { delete N; }
 int net_size(const Net *N) { return N->size(); }
 static void set(Net *N, const double *p) {
   const int G = N->G, L = N->L; N->a = *p++; auto take = [&](vector<double> &v, int k) { v.assign(p, p + k), p += k; };
-  take(N->c, N->ns), take(N->b, N->ns);
+  take(N->c, N->ns), take(N->b, N->ns), take(N->f, 3 * N->nps * (N->S + 1)), take(N->m, 3 * N->nps * N->S);
   for (auto &r : N->R) take(r.u, N->C * N->K), take(r.H, G * (G + 1) / 2), take(r.V, G * (G + 1) / 2), take(r.W, L * (L + 1) / 2), take(r.e, G), take(r.E, G * G), take(r.B, L * G), take(r.C, G * G), take(r.A, G * G), take(r.L, G * G);
 }
 void net_run(Net *N, const double *p, long nw, const double *x, int lv, double *la, double *sg, double *g, double *o) {
