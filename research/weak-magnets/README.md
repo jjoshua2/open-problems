@@ -27,9 +27,11 @@ Start from any state psi and its local energy E_L = (H psi)/psi. Imaginary time 
 |---|---:|---:|---:|
 | Shastry-Sutherland 16x16, J = 0.7 | -0.38177(11) | -0.38623(13) | -0.37642 |
 | Triangular 14x14, J2 = 0.125 | -0.50256(16) | -0.5110(3) | -0.510245 |
-| Triangular 20x20, J2 = 0.125 | -0.50254(8) | -0.50999(16) | -0.507056 |
+| Triangular 20x20, J2 = 0.125 | -0.50254(8) | -0.50956(13) | -0.507056 |
 
-**Official verifier (v1.14.3), second sampler, full budget:** Shastry-Sutherland 16x16 gives **-0.386080(36)**, qualified with warnings (`runs/ss16_second.*`). Triangular 14x14 gives **-0.510427(37)**, qualified with warnings (`runs/tri14_second.*`); its tail index is 1.74, below 2, so the error bar there is not reliable. The first sampler needs about 10 hours per cell on our 4 cores, half of it outside the state, so it has not been run in full.
+**Official verifier (v1.14.3), second sampler, full budget:** Shastry-Sutherland 16x16 gives **-0.386080(36)**, qualified with warnings (`runs/ss16_second.*`). Triangular 14x14 gives **-0.510427(37)**, qualified with warnings (`runs/tri14_second.*`); its tail index is 1.74, below 2, so the error bar there is not reliable. Triangular 20x20 has no verifier energy: a run needs about 14 hours on our 4 cores, and we stopped it after its first of four blocks, whose local-energy check passed.
+
+**Small samples read low.** On both triangular cells the first direct sample was lower than the longer one: -0.5110(3) then -0.510427(37) at 14x14, -0.50999(16) then -0.50956(13) at 20x20. Rare configurations near zeros of the state raise the mean, and a short run misses them. The first sampler needs about 10 hours per cell on our 4 cores, half of it outside the state, so it has not been run in full.
 
 First order against second order, on the same samples, reweighted:
 
