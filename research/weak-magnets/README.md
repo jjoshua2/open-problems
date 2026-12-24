@@ -40,6 +40,8 @@ First order against second order, on the same samples, reweighted:
 
 **A check against an exact answer.** On the 6x6 Shastry-Sutherland cell the same steps give -0.3876(3), reweighted. The exact energy is -0.388578, so the state is just above it, as it must be.
 
+**What order the Shastry-Sutherland state has** (`order.py`). It is a crystal of singlets on empty plaquettes, those without a dimer bond. The four bonds around every second empty plaquette have S.S of -0.41 to -0.42, all other square bonds -0.15 to -0.17, and the dimers +0.03. The staggered correlation at the largest distance is 0.0009(8), so no magnetic order is seen. That is the phase usually given for J = 0.7 ([review of the boundaries](https://arxiv.org/abs/2502.14091)). The training started from a magnet and found this by itself.
+
 ## What we learned
 
 - **Shastry-Sutherland:** pair states started from singlets end in the plain dimer state (-0.375). A start from a pi-flux sea in a staggered field does not, and is far lower.
@@ -55,7 +57,7 @@ First order against second order, on the same samples, reweighted:
 ## Files
 
 - `pair.cpp`, `pair.py`, `second.py`: ratios, E_L, W, sampling and the choice of the numbers. `build.sh` builds the library. `test_second.py` compares everything with all configurations of a 16-site cell.
-- `cells.py`: the lattices, in the verifier's site order. `fit.py`: trains the plain state. `scan.py`: samples and chooses the numbers. `measure2.py`: direct energy. `refit2.py`: training with the factor in place.
+- `cells.py`: the lattices, in the verifier's site order. `fit.py`: trains the plain state. `scan.py`: samples and chooses the numbers. `measure2.py`: direct energy. `order.py`: magnetic order and bond pattern. `refit2.py`: training with the factor in place.
 - `entry/state.py`: the state in JAX for the verifier. `entry/fast.cpp`: the same function for CPUs. `entry/make_entry.py` writes the files of an entry and compares the two.
 
 Licence Apache-2.0.
