@@ -1,0 +1,30 @@
+69p30 ../../results/69p30/final.npz log psi, entry form against the kernels: spread 4.3644089942063147e-07 of 9.597085680888426
+inverse check 7.759126674500294e-11 samples 512
+('all', 0.98) mean B -7.8 max 3.1 fractions [0.002 0.    0.   ] not invertible 0 ok
+('all', 0.9) mean B -140.5 max -93.4 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.7) mean B -1184.0 max -1075.8 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.5) mean B -3430.3 max -3287.7 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -12.8 max 1.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -13.4 max 1.7 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -13.9 max -0.3 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -13.4 max 3.0 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -13.6 max 0.3 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -12.8 max 0.1 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -13.3 max 1.6 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -13.9 max 0.9 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -21.1 max -5.9 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.8 max -7.7 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -21.0 max -4.5 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.9 max -8.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -21.0 max -4.4 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.6 max -6.3 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.8 max -6.6 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -20.8 max -6.4 fractions [0. 0. 0.] not invertible 0 ok
+maps failing 0
+69p30: ordinary log weight -89.4 +- 19.1, highest -69.7; 96 droplets
+  round 1: outside 0, above 0, droplets of 4 or more left 0, log weight -105 to -73.1  530s
+RESULT 69p30 PASS droplets left 0 above ordinary 0 highest -71.7
+plain difference 5.1 +- 7.8 largest samples [19993. 16752. 15798. 14959.] median 2307.0
+tail from the top 0.03: exponent 2.15 (1.5 expected), difference with the tail summed exactly -25.5 +- 6.3
+tail from the top 0.01: exponent 1.59 (1.5 expected), difference with the tail summed exactly -5.5 +- 7.2
+tail from the top 0.003: exponent 1.62 (1.5 expected), difference with the tail summed exactly -3.8 +- 7.2
