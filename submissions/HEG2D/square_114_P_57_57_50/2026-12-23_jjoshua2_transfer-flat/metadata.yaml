@@ -5,8 +5,8 @@ ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_114_P_57_57_50"
-energy_per_site: -0.01977115
-sigma_per_site: 0.00000023
+energy_per_site: -0.01977236
+sigma_per_site: 0.00000020
 sigma_method: "chains"
 samples: 40960
 state:
@@ -14,14 +14,14 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/d9ec89a5a0d96cf85995e79f689ad7b752760489/research/heg2d-ladder/claude-n07/refit-114b50"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/d9ec89a5a0d96cf85995e79f689ad7b752760489/research/heg2d-ladder/claude-n07/refit-114b50/params.npz"
-  checkpoint_sha256: "7533c3b7081f904da44096aaaf3084fbd970ece487829d135504140d0fc284ae"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/8b0477246a36728f6fc5ab1d862693f05bf64554/research/heg2d-ladder/claude-refits/refit-114b50"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8b0477246a36728f6fc5ab1d862693f05bf64554/research/heg2d-ladder/claude-refits/refit-114b50/params.npz"
+  checkpoint_sha256: "c9b1cfeefedb6612c14ccc4b1c8b8ce021c762eed7faac7e59937c538156c0ad"
   licence: "Apache-2.0"
 compute:
   hardware: "4 CPU cores"
   gpu_hours: 0
-  cpu_core_hours: 8
+  cpu_core_hours: 2
   notes: "Own sampling of the refitted state, two runs of 20,480 samples. No full verifier run. See README.md."
 paper: null
 date: "2026-12-23"
