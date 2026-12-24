@@ -2,7 +2,7 @@
 item: X-refit-113p30-capped-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T19:10Z
 branch: muse-heg2d-refit-113p30-capped-20261224
 ---
