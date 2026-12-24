@@ -1,0 +1,27 @@
+system: "Stripe SJB minSR (Devin)"
+team: "Alex Kaplan / Devin"
+contact: "https://github.com/alkaplan"
+ai_involvement: "ai"
+ai_model: "Devin (Cognition AI)"
+harness: "Devin"
+instance: "Hubbard/rectangular-6x48_288_P_126_8"
+energy_per_site: -0.7491024655
+sigma_per_site: 0.0000380009
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "u8-nf126/state/host_state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/tree/2663f45591b3382b6bfe75ab55b73134f4221d48"
+  checkpoint_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/raw/2663f45591b3382b6bfe75ab55b73134f4221d48/u8-nf126/state/run10_full.npz"
+  checkpoint_sha256: "fd6db5a242b28246b5b246df795159eb0c3c14dbce10f3e4e48668ce8d5d2885"
+  licence: "Apache-2.0"
+compute:
+  hardware: "1x NVIDIA Tesla T4 (optimisation and fp64 VMC); 2x NVIDIA H100 80GB (verifier measurements)"
+  gpu_hours: 7.5
+  cpu_core_hours: null
+  notes: "About 4.5 T4 hours of minSR (about 777 steps, 1024 walkers) and fp64 VMC, plus 3.0 H100 hours for two op_verify.py score runs (1.39 h and 1.63 h)."
+paper: null
+date: "2026-12-16"
