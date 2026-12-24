@@ -32,3 +32,8 @@ real-space CI expansion; its Laplacian matches finite differences to ~4e-6 relat
 
 Files: d6.bin (cut-6 eigenvectors, rs 1, 2, 5, 10, 20, 50), st6_rs10*.npz (expanded determinant states at rs 10, thresholds 0, 1e-3, 3e-4).
 Build the evaluator with `g++ -O3 -march=native -fopenmp -shared -fPIC ciev.cpp -o ciev.so`.
+
+## Checkpoint 2 (2026-12-24 06:20 EST)
+
+See `w/README.md`. A JAX Slater-Jastrow-backflow state for the polarized 7-electron cell was written and its derivatives checked,
+but the first rs 10 optimization diverged (start energy about +30,000 uHa/e, rising). No result below the listed values yet.
