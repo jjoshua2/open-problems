@@ -1,0 +1,20 @@
+58b50 round 1
+sampled state -19764.56 +- 0.46 sd 61.0 n 15360
+linear+eta         Q 0.00 held-out gain -4.64 +- 0.43 ESS 0.87 shift 1e-04 step 0.3
+all                Q 0.00 held-out gain -6.76 +- 0.73 ESS 0.77 shift 1e-06 step 0.3
+saved /home/user/r58/runs/58b50/n1.npz [6.95, 0.0, 6.25, 1.0, 0.0, 5.59, -1.02, -0.9, -0.21, 0.11, 1.21, 0.22, 0.17, 0.04] tri 40.298 eta0 [-0.0432 -1.3506]
+58b50 round 2
+sampled state -19772.48 +- 0.44 sd 55.5 n 15360
+linear+eta         Q 0.00 held-out gain -3.72 +- 0.24 ESS 0.85 shift 3e-04 step 0.6
+all                Q 0.00 held-out gain -4.79 +- 0.32 ESS 0.81 shift 3e-04 step 0.6
+saved /home/user/r58/runs/58b50/n2.npz [7.13, 0.0, 6.92, 1.0, 0.0, 10.1, 0.57, -0.54, -0.13, 0.09, 1.16, 0.17, 0.11, -0.01] tri 85.817 eta0 [-0.0668 -1.4042]
+58b50 round 3
+sampled state -19778.84 +- 0.39 sd 55.9 n 23040
+linear+eta         Q 0.00 held-out gain -0.65 +- 0.08 ESS 0.98 shift 1e-02 step 1.0
+all                Q 0.00 held-out gain -1.09 +- 0.10 ESS 0.98 shift 1e-02 step 1.0
+saved /home/user/r58/runs/58b50/n3.npz [7.14, 0.0, 6.97, 1.0, 0.0, 8.95, 0.13, -0.67, -0.19, 0.06, 1.15, 0.16, 0.1, -0.01] tri 74.928 eta0 [-0.0649 -1.4103]
+58b50 round 4
+sampled state -19778.71 +- 0.30 sd 53.9 n 30720
+linear+eta         Q 0.00 held-out gain -0.64 +- 0.12 ESS 0.98 shift 3e-04 step 0.3
+all                Q 0.00 held-out gain -3.21 +- 0.44 ESS 0.55 shift 1e-06 step 0.6
+saved /home/user/r58/runs/58b50/n4.npz [7.07, 0.0, 6.84, 1.0, 0.0, 20.87, 2.99, -0.55, -0.36, -0.11, 1.02, 0.06, 0.05, -0.03] tri 146.348 eta0 [-0.0315 -1.3935]

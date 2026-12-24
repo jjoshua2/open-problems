@@ -1,0 +1,6 @@
+58b50 gate antisymmetry 5.684341886080802e-14 True
+58b50 gate twist 7.105427357601002e-14 True
+58b50 local energy, verifier -19774.59725762985 ours -19774.59718251902
+58b50 local energy, verifier -19755.617172005772 ours -19755.618315159103
+58b50 local energy, verifier -19786.733772653493 ours -19786.734246179712
+RESULT gates True maxdiff 0.001
