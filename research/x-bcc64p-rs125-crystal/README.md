@@ -66,3 +66,17 @@ Fix: in COLNORM, parameters with std < 1e-8 of the max std are frozen (columns z
 Relaunched with MORE=1 from ckpt/sr3b.npz (round 2) as PID 2091063, log train_sr3b_b.txt. No post-fix round finished at wrap-up.
 
 No fresh VMC, packaging or verifier. Listed -6243.09(3) uHa/e.
+
+## Checkpoint 6 (2026-12-24 12:06 ET, Hubbard): post-fix capped 3-body SR rounds 3-7
+
+Post-fix rounds (inert f0 = index 59 frozen), in-sample 32 chains x 8 draws, chain SE:
+- round 3: -6235.59 +- 2.53, step r 1.26e-3
+- round 4: -6239.12 +- 2.21, step r 6.93e-4
+- round 5: -6240.20 +- 2.48, step r 1.20e-3
+- round 6: -6235.74 +- 1.65, step r 1.26e-3
+- round 7: -6237.57 +- 1.96, step r 9.66e-4
+Steps are healthy: each round moves some 3-body parameter by the PCAP limit 0.05 (2-body parameters move <= 0.0007 per round). Mean of rounds 3-7: -6237.64 uHa/e, no net downward trend after round 5; all rounds are above listed -6243.09(3). Not below listed; not yet declared a plateau.
+
+Independent VMC of the best state: the round-5 energy is measured on the parameters entering round 5, i.e. ckpt/sr3b_r004.npz (copied to ckpt/best3b_r004.npz). vmc3.py (vmc.py with THREE=1 support) launched: 64 chains, 16 draws, sites start, seed 501, log vmc_ind3b_r004_sites.txt. Not finished at wrap-up.
+
+PID 2091063 still running. No packaging or verifier.

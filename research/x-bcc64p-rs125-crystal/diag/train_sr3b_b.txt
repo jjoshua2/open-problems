@@ -1,1 +1,11 @@
 resume round 2
+frozen inert params: [59]
+round   3 E   -6235.59 +-   2.53 sd   23.8 modes 43 q 0.0357 r 1.26e-03 rewE -6235.59 ess 1.00 trials [(np.float64(0.00126), -6235.59, np.float64(1.0)), (np.float64(0.00063), -6235.59, np.float64(1.0)), (np.float64(0.00031), -6235.59, np.float64(1.0))] acc 0.51 [789s]
+frozen inert params: [59]
+round   4 E   -6239.12 +-   2.21 sd   22.1 modes 41 q 0.0333 r 6.93e-04 rewE -6239.12 ess 1.00 trials [(np.float64(0.00069), -6239.12, np.float64(1.0)), (np.float64(0.00035), -6239.12, np.float64(1.0)), (np.float64(0.00017), -6239.12, np.float64(1.0))] acc 0.53 [1614s]
+frozen inert params: [59]
+round   5 E   -6240.20 +-   2.48 sd   23.4 modes 42 q 0.0351 r 1.20e-03 rewE -6240.21 ess 1.00 trials [(np.float64(0.0012), -6240.21, np.float64(1.0)), (np.float64(0.0006), -6240.21, np.float64(1.0)), (np.float64(0.0003), -6240.2, np.float64(1.0))] acc 0.53 [2190s]
+frozen inert params: [59]
+round   6 E   -6235.74 +-   1.65 sd   19.3 modes 42 q 0.0285 r 1.26e-03 rewE -6235.74 ess 1.00 trials [(np.float64(0.00126), -6235.74, np.float64(1.0)), (np.float64(0.00063), -6235.74, np.float64(1.0)), (np.float64(0.00031), -6235.74, np.float64(1.0))] acc 0.51 [2696s]
+frozen inert params: [59]
+round   7 E   -6237.57 +-   1.96 sd   21.8 modes 42 q 0.0324 r 9.66e-04 rewE -6237.57 ess 1.00 trials [(np.float64(0.00097), -6237.57, np.float64(1.0)), (np.float64(0.00048), -6237.57, np.float64(1.0)), (np.float64(0.00024), -6237.57, np.float64(1.0))] acc 0.54 [3867s]
