@@ -8,7 +8,7 @@ own=[l for l in open(f'runs/s_h{c}_{rs}.log') if 'samples E' in l][-1]; m=re.sea
 warn=[[g['name'] for g in r['gates']+r['physics_gates'] if g.get('status')=='warn'] for r,_ in R]; lc=open(src+'/logpsi-check.txt').read(); assert '"pass": true' in lc; dl=json.loads(lc)['max_abs_dlog_abs']
 sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day='2026-12-24'
 D=f'submissions/HEG3D/{iid}/{day}_jjoshua2_capped-three-body-sjb'; O='out/'+D; os.makedirs(O,exist_ok=True); path=f'research/heg3d-fcc/claude-q15-checks/entries/{iid}'; base=f'https://github.com/jjoshua2/open-problems'
-f=lambda x:f'{x:.8f}'; pol='unpolarized' if n[0]==n[1] else 'fully polarized' if n[1]==0 else f'{n[0]} up, {n[1]} down'; ex='' if n[1] else ' Terms between opposite spins drop out here.'
+f=lambda x:f'{x:.8f}'; pol='unpolarized' if n[0]==n[1] else 'fully polarized' if n[1]==0 else f'{n[0]} up, {n[1]} down'; ex='' if n[1] else ' Terms between opposite spins and the spin density waves drop out here.'
 it=int(z0['k']); W=len(z0['X'])
 def tail(f):
     z=np.load(f); q=1e6/N; Kl=np.concatenate(z['s_tl'],1)*q; Kg=np.concatenate(z['s_tg'],1)*q; off=np.median(Kg); k=Kg-off; tc=np.quantile(k,.99); m=k<tc; d=(Kl-off-np.where(m,k,0)-3*tc*(~m)).mean(1); r=(Kl-Kg).mean(1); return d.mean(),d.std(ddof=1)/len(d)**.5,r.mean(),r.std(ddof=1)/len(r)**.5
