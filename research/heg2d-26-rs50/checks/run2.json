@@ -1,0 +1,185 @@
+{
+ "instance_id": "HEG2D/square_26_P_13_13_50",
+ "state": "7bcbc6b1d8190007",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.5158065305904938,
+ "sigma_total": 5.354959741125535e-06,
+ "energy_per_site": -0.01983871271501899,
+ "sigma_per_site": 2.0595999004328983e-07,
+ "variance_total": 3.308156913421303e-07,
+ "v_score": null,
+ "einf": null,
+ "dof": 26,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0261"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 13039, tail 19491, IAT 4.15"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.19"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.35, halves z +0.96, MSER cut 2.0% (z +1.56)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.16 (sqrt-n 3.16, 0.1% 3.19)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.016 at +1.17, weight 0.162"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0085645027703734,
+  "e_rhat_bulk": 1.0085645027703734,
+  "e_rhat_folded": 1.0051767890417256,
+  "logabs_rhat": 1.0260769858673369,
+  "logabs_rhat_bulk": 1.0260769858673369,
+  "logabs_rhat_folded": 1.0048637227671153,
+  "ess_bulk": 13039.106109434719,
+  "ess_tail": 19491.0887755768,
+  "ess_raw": 15783.765839103313,
+  "iat": 4.152114309605289,
+  "tau_netket": 1.5760571548026445,
+  "sigma": 5.354959741125535e-06,
+  "sigma_iat": 4.578125943005358e-06,
+  "sigma_blocking": 4.509709488366679e-06,
+  "sigma_chain_means": 5.354959741125535e-06,
+  "sigma_ratio_max_min": 1.187428980722434,
+  "blocking_out_of_levels": false,
+  "geweke_z": 1.3487891367367721,
+  "halves_z": 0.9609715240316884,
+  "mser_cut_fraction": 0.0196078431372549,
+  "mser_cut_steps": 10,
+  "mser_cut_z": 1.5606889787937017,
+  "alpha": 3.163411573301998,
+  "alpha_sqrt_n": 3.163411573301998,
+  "alpha_0p1pct": 3.1889614348895967,
+  "trim_1e-4_shift_iid_sigma": 0.1485751806435939,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.015625,
+  "high_chain_delta_logabs": 1.1704280690822486,
+  "mode_weight": 0.16234575220647823,
+  "logabs_chain_median_spread": 2.3171374746204094
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 338.32930541038513,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 202,
+ "n_burn": 52000,
+ "record": {
+  "energy_total": -0.511134,
+  "sigma_total": 0.000104,
+  "energy_per_site": -0.019659,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "margin_per_site": 0.00017971271501899128,
+ "z_vs_record": 44.86873967868649,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "7bcbc6b1d8190007",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.00863102733800426 (kappa 0.00885173) vs hf.mjs formula -0.00863102733800427"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 4.92177445951536e-08,
+   "pass": true,
+   "mean_gap": 2.469617947642444e-10,
+   "mean_limit": 1.5354959741125535e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 4.92e-08); mean 0.02855635 vs 0.02855635, gap 2.47e-10 (limit 1.54e-06: 0.1 of the error bar 5.35e-06)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.461612343344405,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.02826848 vs mean 1/2 |grad log psi|^2 0.02807853 (difference +1.90e-04 +- 1.30e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.7910450900160413e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.662462755579896,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 88.62 bohr, times 88.62 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 5.165182442120628,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.17 (electron 24 to 3 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 4.313339728463717e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 5.684341886080802e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (32 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 5.684341886080802e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 17.653631953952594,
+ "local_energy": "verifier Ewald (kappa 0.00885173) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.01983871271501899,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 4.33e-15 Ha on 64 samples"
+}
