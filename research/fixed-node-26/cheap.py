@@ -69,6 +69,7 @@ def forces(C, P, F, x, value=True, complete=False):
         gd=g,
         grad=fr + g,
         g2=((fr + g) ** 2).sum(),
+        near=jnp.sqrt(((g * g).sum(-1) ** 2).sum()),  # |grad log|D||^2, dominated by the electrons next to a zero
         B=1e6 / N / C.rs * V - C.K * (lap + (fr * fr).sum() + 2 * (fr * g).sum()),
     )
     if (
@@ -90,7 +91,9 @@ def forces(C, P, F, x, value=True, complete=False):
         J = (-Q.transpose(0, 2, 1, 3) + (Q.sum(1) + jnp.eye(2))[:, :, None] * C.eye[:, None, :, None]).reshape(
             2 * N, 2 * N
         )
-        out["E"] = out["B"] - C.K * ((Gy * ly).sum() + ((Hy @ J) * J).sum() + (g * g).sum())
+        lnd = (Gy * ly).sum() + ((Hy @ J) * J).sum() + (g * g).sum()
+        out["E"] = out["B"] - C.K * lnd
+        out["nodal"] = -C.K * (lnd + 2 * (fr * g).sum())  # the part of E that diverges at the zeros
     if value:
         u = mix(P["u"], 0) + C.cusp * ex * r
         out.update(

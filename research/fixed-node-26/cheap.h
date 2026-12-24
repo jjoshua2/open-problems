@@ -35,7 +35,10 @@ struct Cheap {
   int nsh, norb, nv;
   const double *sh, *orb, *pot, *fld;
   mutable vector<double> M, Bi;
-  mutable double gd2 = 0;  // gd2: |grad log|D||^2 of the last call, large near the zeros only
+  // left by the last call: the gradient gd of log|D|, its square gd2, near = sqrt(sum_i |gd_i|^4), which the few
+  // electrons next to a zero dominate, and after a complete call the part of the local energy that diverges at the
+  // zeros
+  mutable double gd[H], gd2 = 0, near = 0, nodal = 0;
   Cheap(const double *a) {
     L = a[0];
     k = a[1];
@@ -445,7 +448,7 @@ struct Cheap {
         }
       }
     }
-    double f2 = 0, fg = 0, gg = 0;
+    double f2 = 0, fg = 0, gg = 0, g4 = 0;
     g2 = 0;
     for (int i = 0; i < N; i++) {
       double gx = Gy[2 * i], gy = Gy[2 * i + 1];
@@ -460,11 +463,15 @@ struct Cheap {
       f2 += fx * fx + fy * fy;
       fg += fx * gx + fy * gy;
       gg += gx * gx + gy * gy;
+      g4 += sq(gx * gx + gy * gy);
+      gd[2 * i] = gx;
+      gd[2 * i + 1] = gy;
       g[2 * i] = fx + gx;
       g[2 * i + 1] = fy + gy;
       g2 += sq(g[2 * i]) + sq(g[2 * i + 1]);
     }
     gd2 = gg;
+    near = std::sqrt(g4);
     const double B = 1e6 / N / rs * (V + v0) - K * (lap + f2 + 2 * fg);
     if (!complete) return B;
     double ld2 = gg;
@@ -571,6 +578,7 @@ struct Cheap {
       }
       for (int m = 0; m < H; m++) ld2 += p[m] * j[m];
     }
+    nodal = -K * (ld2 + 2 * fg);
     return B - K * ld2;
   }
 };
@@ -606,9 +614,10 @@ void cheap_pass(double rs, const double *b, const double *f, const double *c, in
     Cheap C(par);
 #pragma omp for schedule(static)
     for (int s = 0; s < m; s++) {
-      double *o = out + 3 * (long)s;
+      double *o = out + 4 * (long)s;
       o[0] = C(G, x + (long)s * H, g + (long)s * H, o[1], complete);
       o[2] = C.gd2;
+      o[3] = C.near;
     }
   }
 }

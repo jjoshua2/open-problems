@@ -1,53 +1,31 @@
-// The factor in the forms compared here.  u = E_phi - m and d = |grad log|D||^2 (large near the zeros only) at x_mid =
-// x + K T0 g(x) / (1 + |g(x)|^2 / c2), g = grad log phi:
-//   psi' = psi_theta exp(-T A) (1 - Tn b u(x)),    A = u / (1 + ((d / c)^2 + (u / w)^2)^s)^(1/s),    b = z / (1 + z),
-//   z = (d(x) / cn)^2.
-// s = 1 is the Lorentz form, s = 2 stays linear longer; both fall back to zero for |u| >> w and at the zeros of phi.  c
-// < 0 fades with |g|^2 / |c| instead of (d / c)^2 (first smooth form). Tn > 0 also moves the zeros: at a zero of phi
-// psi' ~ phi - Tn (H - m) phi, a short step of the propagator.  form = [T, Tn, w, c, cn, s, T0, c2]; neighbours with
-// equal T0, c2 share the path.
+// The factor: log|psi'| = log|psi_theta| - T u / (1 + (u / w)^2),  u = E - n (1 - a(y)) - m,
+//   y = x + K T0 (grad U(x) + a(x) grad log|D|(x)),   a = 1 / (1 + near / c),   near = (sum_i |grad_i log|D||^4)^(1/2).
+// E is the local energy of phi = e^U D at y and n = -K (lap D + 2 grad U . grad D) / D the part of it that diverges at
+// the zeros of D.  u and y are smooth through a zero.  A form is a row [T, w, T0, c].
 struct Mover {
   Cheap C;
   double m;
   int nf;
   const double *fm;
-  bool node = false;
-  static constexpr int W = 8;
-  Mover(const double *par, const double *a, int n) : C(par), m(a[0]), nf(n), fm(a + 1) {
-    for (int k = 0; k < n; k++) node = node || fm[W * k + 1];
-  }
-  // x + drift for the time T0 / 2.  c2 > 0: K T0 g / (1 + |g|^2 / c2), smooth through the zeros.  c2 = 0: limited
-  // electron by electron, c2 < 0: limited with the whole |g|^2 / |c2|, both by the exact solution of d' = 2 K / d next
-  // to a zero: points on the two sides of a zero move apart, so the factor jumps where psi' = 0 (psi' stays continuous,
-  // with a kink at its zero).
-  void drift(double t, double c2, const double *x, const double *g, double g2, double *y) const {
-    const double a = 2 * C.K * t;
-    if (c2 == 0)
-      for (int i = 0; i < N; i++) {
-        const double f = a / (1 + std::sqrt(1 + a * (sq(g[2 * i]) + sq(g[2 * i + 1]))));
-        y[2 * i] = x[2 * i] + f * g[2 * i];
-        y[2 * i + 1] = x[2 * i + 1] + f * g[2 * i + 1];
-      }
-    else {
-      const double f = c2 > 0 ? .5 * a / (1 + g2 / c2) : a / (1 + std::sqrt(1 + a * g2 / -c2));
-      for (int i = 0; i < H; i++) y[i] = x[i] + f * g[i];
-    }
-  }
-  // log of |psi'_k / psi_theta| and the sign of the ratio
-  void operator()(const Gas &G, const double *x, double *l, double *s) const {
-    double d[H], y[H], e[H], g2, h2 = 0, u = 0, d1 = 0;
-    const double u0 = C(G, x, d, g2, node) - m, d0 = C.gd2;
+  mutable double gd2 = 0;  // |grad log|D||^2 at x in the last call
+  static constexpr int W = 4;
+  Mover(const double *par, const double *a, int n) : C(par), m(a[0]), nf(n), fm(a + 1) {}
+  // log of psi'_k / psi_theta
+  void operator()(const Gas &G, const double *x, double *l) const {
+    double g[H], gd[H], y[H], e[H], h2, u = 0;
+    C(G, x, g, h2, false);
+    const double near = C.near;
+    gd2 = C.gd2;
+    std::copy(C.gd, C.gd + H, gd);
     for (int k = 0; k < nf; k++) {
       const double *q = fm + W * k;
-      if (!k || q[6] != q[6 - W] || q[7] != q[7 - W]) {
-        drift(q[6], q[7], x, d, g2, y);
+      if (!k || !std::equal(q + 2, q + 4, q + 2 - W)) {
+        const double b = near / (near + q[3]);
+        for (int i = 0; i < H; i++) y[i] = x[i] + C.K * q[2] * (g[i] - b * gd[i]);
         u = C(G, y, e, h2, true) - m;
-        d1 = C.gd2;
+        u -= C.nodal * C.near / (C.near + q[3]);
       }
-      const double z = sq(d0 / q[4]), r = 1 - q[1] * u0 * z / (1 + z),
-                   v = (q[3] < 0 ? h2 / -q[3] : sq(d1 / q[3])) + sq(u / q[2]);
-      l[k] = -q[0] * u / std::pow(1 + std::pow(v, q[5]), 1 / q[5]) + (q[1] ? std::log(std::fabs(r)) : 0.);
-      s[k] = q[1] ? std::copysign(1., r) : 1;
+      l[k] = -q[0] * u / (1 + sq(u / q[1]));
     }
   }
 };
@@ -94,12 +72,13 @@ void fast_vmc(double rs, const double *b, const double *f, const double *c, int 
     acc[ch] = double(a) / (double(count) * thin);
   }
 }
-// Samples of p(x) = sum_k psi'_k^2 exp(-2 f_k).  A round is `sub` cheap moves for psi_theta^2 with one test of p /
-// psi_theta^2, then `direct` moves tested with p itself: the ratio p / psi_theta^2 is unbounded at the zeros of
-// psi_theta, so chains need the direct moves there.
+// Samples of p(x) = sum_k psi'_k^2 exp(-2 f_k) (1 + guide |grad log|D||^2); with guide > 0 the zeros are visited more
+// often, and averages over psi'^2 weight each sample with 1 / (1 + guide |grad log|D||^2).  A round is `sub` cheap
+// moves for psi_theta^2 with one test of p / psi_theta^2, then `direct` moves tested with p itself: the ratio p /
+// psi_theta^2 is unbounded at the zeros of psi_theta, so chains need the direct moves there.
 void mover_sample(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *par,
                   const double *a, int nf, const double *fr, int chains, long seed, int burn, int count, int thin,
-                  int sub, int direct, double step, double *X_, double *xs, double *acc) {
+                  int sub, int direct, double step, double guide, double *X_, double *xs, double *acc) {
 #pragma omp parallel for schedule(dynamic, 1)
   for (int ch = 0; ch < chains; ch++) {
     Gas G(rs, b, f, c, nc, kind);
@@ -108,11 +87,11 @@ void mover_sample(double rs, const double *b, const double *f, const double *c, 
     std::mt19937_64 r(seed + 7919L * ch);
     std::normal_distribution<> nn;
     std::uniform_real_distribution<> un;
-    double *X = X_ + (long)ch * H, y[H], z[H], sg, lk[64], sk[64];
+    double *X = X_ + (long)ch * H, y[H], z[H], sg, lk[64];
     long a0 = 0, a1 = 0, a2 = 0;
     auto chi = [&](const double *q) {
-      M(G, q, lk, sk);
-      return mixture(nf, lk, fr);
+      M(G, q, lk);
+      return mixture(nf, lk, fr) + std::log1p(guide * M.gd2);
     };
     double l = Q->value(X, sg), s = chi(X);  // s = log(p / psi_theta^2)
     for (long it = -burn; it < (long)count * thin; it++) {
@@ -159,7 +138,7 @@ void mover_sample(double rs, const double *b, const double *f, const double *c, 
     acc[3 * ch + 2] = direct ? a2 / (R * direct) : 0;
   }
 }
-// Forms with Tn = 0 only.  Per configuration: log psi_theta, sign, E_L of psi_theta; then for every form log|psi'|,
+// Per configuration: log psi_theta, sign, E_L of psi_theta; then for every form log|psi'|,
 // sign, E_L of psi_theta + K |grad chi|^2 (same mean over psi'^2 as the local energy of psi'), with the gradient of the
 // factor from forward differences along nd random orthonormal directions
 void mover_action(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *par,
@@ -171,14 +150,14 @@ void mover_action(double rs, const double *b, const double *f, const double *c, 
 #pragma omp for schedule(dynamic, 1)
     for (int s = 0; s < m; s++) {
       const double *X = x + (long)s * H;
-      double y[H], o[6], g[H], l0[64], l[64], sg[64], S[64] = {}, sc, *q = out + (long)s * (3 + 3 * nf);
+      double y[H], o[6], g[H], l0[64], l[64], S[64] = {}, sc, *q = out + (long)s * (3 + 3 * nf);
       vector<double> Z;
       const int D = frame(nd, s, Z, sc);
       G.full(X, o, g);
-      M(G, X, l0, sg);
+      M(G, X, l0);
       for (int j = 0; j < D; j++) {
         for (int i = 0; i < H; i++) y[i] = X[i] + h * Z[j * H + i];
-        M(G, y, l, sg);
+        M(G, y, l);
         for (int k = 0; k < nf; k++) S[k] += sc * sq((l[k] - l0[k]) / h);
       }
       q[0] = o[0];
@@ -189,6 +168,35 @@ void mover_action(double rs, const double *b, const double *f, const double *c, 
         q[4 + 3 * k] = o[1];
         q[5 + 3 * k] = o[4] + M.C.K * S[k];
       }
+    }
+  }
+}
+// per configuration: -K lap psi / psi of psi_theta and of psi' for every form, from central differences of psi itself
+// with step h along the coordinates, as the verifier's gate takes them
+void mover_paths(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *par,
+                 const double *a, int nf, int m, const double *x, double h, double *out) {
+#pragma omp parallel
+  {
+    Gas G(rs, b, f, c, nc, kind);
+    const std::unique_ptr<Fast> Q(new Fast(G));
+    Mover M(par, a, nf);
+#pragma omp for schedule(dynamic, 1)
+    for (int s = 0; s < m; s++) {
+      const double *X = x + (long)s * H;
+      double y[H], l0[64], l[64], S[65] = {}, t, ty;
+      M(G, X, l0);
+      const double lt = Q->value(X, t);
+      std::copy(X, X + H, y);
+      for (int i = 0; i < H; i++)
+        for (int e = -1; e < 2; e += 2) {
+          y[i] = X[i] + e * h;
+          const double ly = Q->value(y, ty), r = ty * t * std::exp(ly - lt);
+          M(G, y, l);
+          S[0] += r - 1;
+          for (int k = 0; k < nf; k++) S[k + 1] += r * std::exp(l[k] - l0[k]) - 1;
+          y[i] = X[i];
+        }
+      for (int k = 0; k <= nf; k++) out[(long)s * (nf + 1) + k] = -M.C.K * S[k] / (h * h);
     }
   }
 }
@@ -207,9 +215,9 @@ void mover_energy(double rs, const double *b, const double *f, const double *c, 
 #pragma omp for schedule(dynamic, 1)
     for (int s = 0; s < m; s++) {
       const double *X = x + (long)s * H;
-      double y[H], o[6], g[H], l0[64], s0[64], l[64], sg[64], S[64] = {}, t, sc, *q = out + (long)s * (3 + 3 * nf);
+      double y[H], o[6], g[H], l0[64], l[64], S[64] = {}, t, sc, *q = out + (long)s * (3 + 3 * nf);
       G.full(X, o, g);
-      M(G, X, l0, s0);
+      M(G, X, l0);
       const double lt = Q->value(X, t);
       if (h > 0) {
         vector<double> Z;
@@ -221,9 +229,9 @@ void mover_energy(double rs, const double *b, const double *f, const double *c, 
             for (int j = 0; j < H; j++) y[j] = X[j] + e * h * z[j];
             double ty;
             const double ly = Q->value(y, ty), r = ty * t * std::exp(ly - lt);
-            M(G, y, l, sg);
+            M(G, y, l);
             v0 += r - 1;
-            for (int k = 0; k < nf; k++) v[k] += r * sg[k] * s0[k] * std::exp(l[k] - l0[k]) - 1;
+            for (int k = 0; k < nf; k++) v[k] += r * std::exp(l[k] - l0[k]) - 1;
           }
           for (int k = 0; k < nf; k++) S[k] += sc * (v[k] - v0);
         }
@@ -233,7 +241,7 @@ void mover_energy(double rs, const double *b, const double *f, const double *c, 
       q[2] = o[4];
       for (int k = 0; k < nf; k++) {
         q[3 + 3 * k] = lt + l0[k];
-        q[4 + 3 * k] = t * s0[k];
+        q[4 + 3 * k] = t;
         q[5 + 3 * k] = h > 0 ? o[4] - K * S[k] / (h * h) : 0;
       }
     }

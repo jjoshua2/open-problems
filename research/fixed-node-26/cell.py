@@ -7,6 +7,7 @@ refit, energy from stored and from random starts.  Finished steps are skipped, s
 import os
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -28,7 +29,13 @@ def run(name, out, env, *command, partial=None):
 
 
 def publish(message, *files):
-    git = lambda *a: subprocess.run(["git", *a], cwd=HERE, check=True, stdout=subprocess.DEVNULL)
+    def git(*a):
+        for wait in (3, 10, 30, 0):  # someone else may hold the lock of the repository, or the network may be away
+            if not subprocess.run(["git", *a], cwd=HERE, stdout=subprocess.DEVNULL).returncode:
+                return
+            time.sleep(wait)
+        sys.exit("git " + a[0] + " failed")
+
     git("add", *files)
     git("commit", "-q", "-m", message + "\n\n" + os.environ.get("TRAILER", ""), "--", *files)
     git("push", "-q")

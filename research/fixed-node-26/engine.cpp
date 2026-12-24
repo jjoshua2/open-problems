@@ -881,4 +881,5 @@ void dmc(double rs, const double *b, const double *f, const double *c, int nc, i
 #include "clock.h"
 #include "cheap.h"
 #include "mover.h"
+#include "descend.h"
 #include "fields.h"

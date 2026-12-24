@@ -2,14 +2,17 @@
 
     python newton.py start.npz out.npz rounds draws alone|joint        env NE, RS, CHAINS, STEP, FIX, HYPER, SUB, MU
 
-A = u / (1 + |g|^2 / c + (u / w)^2) at x_mid = x + K T0 g(x) / (1 + |g(x)|^2 / c2), u = E_phi - m, g = grad log phi (mover.h, s = 1).
+A = u / (1 + (u / w)^2), u = E_phi(x_mid) - m, x_mid = x + K T0 grad log phi (mover.h).  What diverges at the zeros, grad log|D| in the drift and
+-K (lap D + 2 grad U . grad D) / D in E_phi, is divided by 1 + q / c, where q = (sum_i |grad_i log|D||^4)^(1/2) is large next to a zero only.
 alone: psi_theta without the factor.  joint: theta, T, the positive part of phi and the factor's T0 and m.  The parameters that set the zeros (h, flow, orb) are shared by theta and
-phi, because the factor is steep at the zeros of phi.  The cap w and the fades c, c2 are held (HYPER=1 frees them, HYPER=0 holds T0 and m too): the energy hardly depends on them,
+phi, because the factor is steep at the zeros of phi.  The cap w and the fade c are held (HYPER=1 frees them, HYPER=0 holds T0 and m too): the energy hardly depends on them,
 but steep values give rare huge local energies.  FIX: names of parameters of the front to hold.
 
 For log psi -> log psi + d.O the energy is E + d.f + d.G.d + ..., f = 2 cov(E_L, O), G = K <grad O grad O^T>, so each round of samples at q_i estimates the optimum as q_i - G^-1 f_i / 2.
 The next point is the mean of the estimates of the later rounds: all samples count, and no mode is slow.  G comes from random directions; modes with G < MU <O^2> (excitation energy
 per electron below MU) are damped.  E_L is the exact local energy of psi': its spread is half that of E_theta + K |grad chi|^2, so a round is worth four.
+With the factor the samples come from psi'^2 (1 + |grad log|D||^2 / b) and carry weights: next to a zero E_L and the derivatives of the parameters
+that move it diverge, and averages over psi'^2 alone are carried there by a few samples.
 """
 
 import os, sys, time
@@ -32,7 +35,7 @@ MU, SUB, EFF = (
 KEYS = tuple(js.init())
 NODAL = ("h", "flow", "orb")
 OWN = tuple(k for k in KEYS if k not in NODAL)  # OWN: parameters phi has for itself
-SET = ("T0", "m", "w", "c", "c2")
+SET = ("T0", "m", "w", "c")
 NS = len(SET)
 
 devices = NamedSharding(Mesh(np.array(jax.devices()), "d"), PartitionSpec("d"))
@@ -58,7 +61,7 @@ def whole(Pt, Pr):
 
 
 def load(f):
-    """front, positive part of phi, D = [T, w, m, c, c2], T0, positions (None where the file has none)"""
+    """front, positive part of phi, D = [T, w, m, c], T0, positions (None where the file has none)"""
     z = np.load(f)
     x = z["x"] if "x" in z.files else None
     Pt = {k: np.asarray(z[k], float) for k in KEYS}
@@ -66,10 +69,8 @@ def load(f):
         return Pt, {k: Pt[k].copy() for k in OWN}, None, 0.0, x
     D = z["D"].copy()
     Pr = {k: np.asarray(z["phi_" + k], float) for k in OWN}
-    if D[1] > 0:
-        D = np.array(
-            [D[0], -(3**0.5) * D[1], D[2], D[3], 1.4 * D[3]]
-        )  # files of the first form, A = w tanh(u / (1 + |g|^2 / c) / w)
+    if len(D) != 4:
+        raise ValueError(f + " holds an older form of the factor")
     return Pt, Pr, D, float(z["T0"]), x
 
 
@@ -84,50 +85,75 @@ def save(f, Pt, Pr, D, T0, x, **kw):
 
 
 def form(D, T0, T=None):
-    return [D[0] if T is None else T, 0.0, abs(D[1]), -D[3], 60.0, 1.0, T0, D[4]]  # the factor as a row for mover.h
+    return [D[0] if T is None else T, D[1], T0, D[3]]  # the factor as a row for mover.h
 
 
-def dressing(E, g2):
-    """a factor for a plain state from its own samples of the local energy and |grad log psi|^2, nothing fitted.
+def dressing(E, g2, near):
+    """a factor for a plain state from its own samples of the local energy, |grad log psi|^2 and q (nearness to a zero), nothing fitted.
 
-    T = d N / (16 t), t = kinetic energy per electron: the inverse energy of four quanta of the mean zero-point motion (4 t / d each).
-    After a joint refit T comes out near twice that, d N / (8 t)."""
-    T = 2 * N / (16 * K * g2.mean())
+    T = d N / (20 t), t = kinetic energy per electron: the inverse energy of five quanta of the mean zero-point motion (4 t / d each).
+    """
+    T = 2 * N / (20 * K * g2.mean())
     md = np.median(E)
-    g = np.median(g2)
-    return np.array([T, -(3**0.5) * 4 * 1.4826 * np.median(np.abs(E - md)), md, 2 * g, 2.8 * g]), 0.8 * T
+    w = 3**0.5 * 4 * 1.4826 * np.median(np.abs(E - md))
+    return np.array([T, w, md, 15 * np.median(near)]), 0.7 * T
 
 
 # ---------------------------------------------------------------- the factor in JAX (parameter derivatives); its settings as smooth parameters
 def settings(D, T0):
-    return np.array([T0 * 1e3, D[2] / 100, np.log(abs(D[1])), np.log(D[3]), np.log(D[4])])
+    return np.array([T0 * 1e3, D[2] / 100, np.log(D[1]), np.log(D[3])])
 
 
 def unset(v):
-    T0, m, w, c, c2 = v[0] * 1e-3, v[1] * 100, *map(np.exp if isinstance(v, np.ndarray) else jnp.exp, v[2:])
-    return T0, -w, m, c, c2
+    T0, m, w, c = v[0] * 1e-3, v[1] * 100, *map(np.exp if isinstance(v, np.ndarray) else jnp.exp, v[2:])
+    return T0, w, m, c
 
 
 def A(Pt, Pr, v, y):
-    T0, w, m, c, c2 = unset(v)
+    T0, w, m, c = unset(v)
     o = cheap.forces(C, Pt, Pr, y, False, False)
-    q = cheap.forces(C, Pt, Pr, y + K * T0 * o["grad"] / (1 + o["g2"] / c2), False, True)
-    u = q["E"] - m
-    return u / (1 + q["g2"] / c + (u / w) ** 2)
+    q = cheap.forces(C, Pt, Pr, y + K * T0 * (o["gu"] + o["gd"] / (1 + o["near"] / c)), False, True)
+    u = q["E"] - q["nodal"] * q["near"] / (q["near"] + c) - m
+    return u / (1 + (u / w) ** 2)
 
 
 # ---------------------------------------------------------------- sampling
-def sample(Pt, Pr, D, T0, x, seed, burn, draws, thin=3, sub=None):
-    """positions from psi'^2, columns of the front as in State.ev, acceptances"""
+def guide(D):
+    """1 / b of the guided samples: b is about twice the median of |grad log|D||^2"""
+    return 1.7 / D[3]
+
+
+def sample(Pt, Pr, D, T0, x, seed, burn, draws, thin=3, sub=None, guided=False):
+    """positions from psi'^2, or from psi'^2 (1 + guide |grad log|D||^2) if guided; columns of the front as in State.ev; acceptances"""
     s = smooth.engine(Pt, RS)
     sub = sub or SUB
     if D is None:
         xs, o, a = s.vmc(x, seed, 24 * burn, draws, thin * sub, STEP)
         return xs, o, [a.mean()]
     xs, a = fn.mover_sample(
-        s, cheap.pack(C, Pt, Pr), D[2], [form(D, T0)], [0.0], x, seed, burn, draws, thin, sub, 1, STEP
+        s,
+        cheap.pack(C, Pt, Pr),
+        D[2],
+        [form(D, T0)],
+        [0.0],
+        x,
+        seed,
+        burn,
+        draws,
+        thin,
+        sub,
+        1,
+        STEP,
+        guided * guide(D),
     )
     return xs, s.ev(xs)[0].reshape(*xs.shape[:2], -1), a.mean(0)
+
+
+def weights(Pt, Pr, D, T0, xs):
+    """what guided samples count in averages over psi'^2"""
+    if D is None:
+        return np.ones(xs.shape[:-1])
+    return 1 / (1 + guide(D) * fn.cheap_pass(smooth.engine(Pt, RS), cheap.pack(C, Pt, Pr), xs, False)[0][..., 2])
 
 
 def energy(Pt, Pr, D, T0, xs):
@@ -138,6 +164,15 @@ def energy(Pt, Pr, D, T0, xs):
         return o[..., 0], o[..., 4]
     o = fn.mover_energy(s, cheap.pack(C, Pt, Pr), D[2], [form(D, T0)], xs)
     return o[..., 3], o[..., 5]
+
+
+def plain_statistics(Pt, xs):
+    """what `dressing` needs from samples of a plain state"""
+    o = smooth.engine(Pt, RS).ev(xs)[0].reshape(-1, 6)
+    q = fn.cheap_pass(smooth.engine(Pt, RS), cheap.pack(C, Pt, {k: Pt[k] for k in OWN}), xs, False)[0].reshape(
+        len(o), -1
+    )
+    return o[:, 4], o[:, 3], q[:, 3]
 
 
 def main(start, out, rounds, draws, mode):
@@ -151,8 +186,7 @@ def main(start, out, rounds, draws, mode):
         Pr = D = None
         T0 = 0.0
     elif D is None:
-        xs, o, _ = sample(Pt, None, None, 0, x, 1, 40, 8)
-        D, T0 = dressing(o[..., 4], o[..., 3])
+        D, T0 = dressing(*plain_statistics(Pt, sample(Pt, None, None, 0, x, 1, 40, 8)[0]))
     th, un = ravel_pytree({k: jnp.asarray(v) for k, v in Pt.items()})
     n = len(th)
     npy = lambda P: {k: np.asarray(v) for k, v in P.items()}
@@ -165,8 +199,8 @@ def main(start, out, rounds, draws, mode):
         """parameters q = (theta, T, phi, settings) as the state's pieces"""
         if alone:
             return npy(un(jnp.asarray(q))), None, None, 0.0
-        T0, w, m, c, c2 = unset(q[-NS:])
-        return npy(un(jnp.asarray(q[:n]))), npy(uf(jnp.asarray(q[n + 1 : -NS]))), np.array([q[n], w, m, c, c2]), T0
+        T0, w, m, c = unset(q[-NS:])
+        return npy(un(jnp.asarray(q[:n]))), npy(uf(jnp.asarray(q[n + 1 : -NS]))), np.array([q[n], w, m, c]), T0
 
     m = len(q)
     hold = (
@@ -199,10 +233,12 @@ def main(start, out, rounds, draws, mode):
     eps = 1e-3
     for it in range(rounds):
         P = split(q)
-        xs, o, acc = sample(*P, x, int(time.time()) % 10**7, 6, draws)
+        xs, o, acc = sample(*P, x, int(time.time()) % 10**7, 6, draws, guided=not alone)
         x = xs[:, -1]
         ts = time.time() - t0
         e = energy(*P, xs)[1].reshape(-1)
+        W = weights(*P, xs).reshape(-1)
+        W /= W.mean()
         te = time.time() - t0
         Y = xs.reshape(-1, N, 2)
         every = 1 if it < 3 else 4
@@ -210,15 +246,20 @@ def main(start, out, rounds, draws, mode):
         z = rng.normal(size=(len(j), N, 2))  # the curvature needs many samples early, few later
         O = slopes(q, Y)
         R = (slopes(q, Y[j] + eps * z) - slopes(q, Y[j] - eps * z)) / (2 * eps)  # O and z . grad O
+        mean, se = fn.weighted(e.reshape(ch, -1), W.reshape(ch, -1))
+        sd = np.sqrt((W * (e - mean) ** 2).mean())
         md = np.median(e)
-        cut = 8 * np.median(np.abs(e - md))
+        cut = (8 if alone else 1000) * np.median(np.abs(e - md))
         ec = np.clip(e, md - cut, md + cut)
+        robust = 1.4826 * np.median(np.abs(e - md))
         lo, hi = np.quantile(O, [0.0005, 0.9995], axis=0)
         O = np.clip(O, lo, hi)
-        O = O - O.mean(0)
-        f = 2 * O.T @ (ec - ec.mean()) / len(e)
+        O = O - W @ O / len(e)
+        f = 2 * O.T @ (W * (ec - W @ ec / len(e))) / len(e)
+        R = R * np.sqrt(W[j])[:, None]
         cl = 8 * np.sqrt((R**2).mean(0))
         R = np.clip(R, -cl, cl)
+        O = O * np.sqrt(W)[:, None]
         w = len(R) / (nz + len(R))
         nz += len(R)
         G = (1 - w) * G + w * K * R.T @ R / len(R)
@@ -227,7 +268,7 @@ def main(start, out, rounds, draws, mode):
         if len(hold):
             G[hold], G[:, hold], S[hold], S[:, hold], f[hold] = 0, 0, 0, 0, 0
             G[hold, hold] = S[hold, hold] = 1
-        hist.append((q.copy(), f, e.mean(), e.std(), ec.std()))
+        hist.append((q.copy(), f, mean, sd, ec.std() if alone else np.sqrt((W * W * (ec - mean) ** 2).mean())))
         # modes of the curvature: U'GU = 1, U'SU = 1/omega.  Step along a mode only as far as it stands out of the noise sigma^2 / (n omega) of its estimate.
         d = np.sqrt(np.diag(G)) + 1e-12
         M = (G + MU * S) / d[:, None] / d + 2 * m / nz * np.eye(m)
@@ -246,16 +287,15 @@ def main(start, out, rounds, draws, mode):
         lim = min(
             lim, 1 / max(np.max(np.abs(dq) / (1 + np.abs(q))), 1e-9)
         )  # no parameter may more than double in a round
-        c = e.reshape(ch, -1).mean(1)
         E = np.array([h[2] for h in late])
         D, T0 = P[2], P[3]
         fx = fn.mean_se(K * (-o[..., 2] - 2 * o[..., 3])) if alone else None
         print(
-            f"round {it:2d} E {e.mean():9.1f} +- {c.std() / np.sqrt(ch):.1f} sd {e.std():.0f}  mean from round {k} {E.mean():9.1f} +- {c.std() / np.sqrt(ch * len(E)):.1f}  move {size:.3f} modes {(keep > 0).sum()}/{m} model gain {gain:.1f}"
+            f"round {it:2d} E {mean:9.1f} +- {se:.1f} sd {sd:.0f} {robust:.0f}  mean from round {k} {E.mean():9.1f} +- {se / np.sqrt(len(E)):.1f}  move {size:.3f} modes {(keep > 0).sum()}/{m} model gain {gain:.1f}"
             + (
                 " flux %.0f +- %.0f" % fx
                 if alone
-                else f" T {1e3 * D[0]:.2f} T0 {1e3 * T0:.2f} w {-D[1]:.0f} c {D[3]:.0f} {D[4]:.0f}"
+                else f" T {1e3 * D[0]:.2f} T0 {1e3 * T0:.2f} w {D[1]:.0f} c {D[3]:.0f}"
             )
             + " acc "
             + " ".join("%.2f" % v for v in acc)

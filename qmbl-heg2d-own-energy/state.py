@@ -1,20 +1,21 @@
-"""2D electron gas (balanced closed shells, square cell, Gamma point): a Slater-Jastrow-backflow state that carries its
-own local energy.
+"""2D electron gas (closed shells, equal spins or one spin, square cell, Gamma point): a Slater-Jastrow-backflow state
+that carries its own local energy.
 
-    log psi = log|phi_a(x)| - T u / (1 + |g(x_mid)|^2 / c + (u / w)^2),   u = E_b(x_mid) - m,   g = grad log phi_b
-    x_mid   = x + K T0 g(x) / (1 + |g(x)|^2 / c0),   K = 5e5 / (N rs^2)
-
-x_mid is the point phi_b drifts to in the time T0 / 2, with the drift fading at the zeros of phi_b.
+    log psi = log|phi_a(x)| - T u / (1 + (u / w)^2),   u = E_b(x_mid) - (1 - s(x_mid)) n_b(x_mid) - m
+    x_mid   = x + K T0 [grad U_b(x) + s(x) grad log|D|(x)],   K = 5e5 / (N rs^2)
+    s       = 1 / (1 + (sum_i |grad_i log|D||^4)^(1/2) / c)
 
 phi_a = exp(U_a) D and phi_b = exp(U_b) D are explicit states with the same determinant D, so they share their zeros.
-E_b is the local energy of phi_b, written out in closed form.  Its gradient, its Laplacian and the drift are part of the
-formula of psi, so psi is an ordinary explicit function of the positions and any program can differentiate it.  At a
-zero of phi_b, where E_b and g diverge, the drift and the exponent of the factor go smoothly to zero.  Positions inside
-are in units of rs, energies in microhartree per electron.
+E_b is the local energy of phi_b, written out in closed form, and x_mid the point to which phi_b drifts in the time
+T0 / 2.  Its gradient, its Laplacian and the drift are part of the formula of psi, so psi is an ordinary explicit
+function of the positions and any program can differentiate it.  At a zero of D, grad log|D| and the part
+n_b = -K (lap D + 2 grad U_b . grad D) / D of E_b diverge; s goes to zero there, so that both stay finite and smooth.
+Positions inside are in units of rs, energies in microhartree per electron.
 
     U   = sum_pairs [ cusp r exp(-r^2) + sum_w u_w g_w, r = sqrt(2 tau) ] + sum_shells (p_s |rho_q|^2 + ps_s |sigma_q|^2) + cap(field)
     g_w = exp(-tau / w^2) with a periodic tau ~ r^2 / 2, so nothing is cut off at half the box
-    D   = det_ij sum_q o_q cos q.(y_i - y_j),   y_i = x_i + sum_j sum_w h_w g_w s_ij + long-wave flow   (i up, j down)
+    D   = det_ij sum_q o_q cos q.(y_i - y_j)  (i up, j down; with one spin the determinant of the filled plane waves)
+    y_i = x_i + sum_j sum_w h_w g_w s_ij + long-wave flow
 
 The pair potential inside E_b is 1 / sqrt(2 tau) plus a cosine series fitted to the Ewald sum (pot_c and pot_0 in the
 parameter file).  It is part of the trial state only: the Hamiltonian the state is measured with does not contain it.
@@ -35,8 +36,8 @@ def waves(mmax):
 
 
 class Cell:
-    def __init__(s, N, rs):
-        s.N, s.U, s.rs, s.L = N, N // 2, rs, np.sqrt(N * np.pi)
+    def __init__(s, N, U, rs):
+        s.N, s.U, s.rs, s.L = N, U, rs, np.sqrt(N * np.pi)
         s.k = 2 * np.pi / s.L
         s.K = 5e5 / N / rs**2
         up = np.arange(N) < s.U
@@ -54,7 +55,7 @@ class Cell:
         left = [q for q in size if q > (s.occ**2).sum(1).max()][:3]
         s.pair = w[np.isin(m, left)]
         s.pi = np.searchsorted(left, (s.pair**2).sum(1))
-        s.orb = np.concatenate([[[0, 0]], s.occ, s.pair]) * s.k
+        s.orb = np.concatenate([[[0, 0]], s.occ, s.pair][: 3 if U < N else 2]) * s.k
         s.vw = waves(50)
 
 
@@ -154,10 +155,52 @@ def field(C, P, E, s, shell, ss, more=None):
     return a, fa, la + pl.sum() + 2 * (T * (U1 * lt + U2 * ss) + U0 * LT + 2 * U1 * (X * Tx + Y * Ty)).sum()
 
 
+def determinant(C, P, y, front):
+    """sign, log|D|, gradient and (not in front) second derivatives at the moved positions y.  D pairs up with down spins
+    in plane waves up to three shells above the filled ones; with one spin only it is the determinant of the filled ones
+    """
+    N, U, o = C.N, C.U, C.orb
+    th = y @ o.T
+    co, si = jnp.cos(th), jnp.sin(th)
+    if U == N:
+        wave = jnp.concatenate([co, si[:, 1:]], 1)  # electrons in rows, waves in columns
+        q = np.concatenate([o, o[1:]])
+        turn = jnp.concatenate([-si, co[:, 1:]], 1)
+        B = jnp.linalg.inv(wave)
+        G = jnp.stack([(turn * q[:, a]) @ B for a in (0, 1)])
+        grad = jnp.stack([jnp.diag(G[0]), jnp.diag(G[1])], -1)
+        if front:
+            return *jnp.linalg.slogdet(wave), grad, None
+        same = -jnp.stack([jnp.stack([((wave * q[:, a] * q[:, c]) * B.T).sum(1) for c in (0, 1)]) for a in (0, 1)])
+        H = jnp.einsum("abi,ij->iajb", same, C.eye) - jnp.einsum("aij,bji->iajb", G, G)
+        return None, None, grad, H.reshape(2 * N, 2 * N)
+    wt = jnp.concatenate([jnp.ones(1), 2 * jnp.ones(len(C.occ)), 2 * P["orb"][C.pi]])
+    cu, su, cd, sd = co[:U], si[:U], co[U:], si[U:]
+    M = (cu * wt) @ cd.T + (su * wt) @ sd.T
+    B = jnp.linalg.inv(M)
+    up = -((su * (B.T @ cd) - cu * (B.T @ sd)) * wt) @ o
+    grad = jnp.concatenate([up, -((sd * (B @ cu) - cd * (B @ su)) * wt) @ o])
+    if front:
+        return *jnp.linalg.slogdet(M), grad, None
+    Mg = jnp.stack([-((su * wt * o[:, a]) @ cd.T - (cu * wt * o[:, a]) @ sd.T) for a in (0, 1)])
+    Mh = jnp.stack(
+        [
+            jnp.stack([-((cu * wt * o[:, a] * o[:, c]) @ cd.T + (su * wt * o[:, a] * o[:, c]) @ sd.T) for c in (0, 1)])
+            for a in (0, 1)
+        ]
+    )
+    MB, BM, I = Mg @ B, B @ Mg, jnp.eye(U)
+    uu = jnp.einsum("ji,abij->iab", B, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("aik,bki->iakb", MB, MB)
+    dd = jnp.einsum("ji,abij->jab", B, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("bjl,alj->jalb", BM, BM)
+    ud = jnp.einsum("ji,abij->iajb", B, jnp.einsum("aik,bkj->abij", MB, Mg) - Mh)
+    H = jnp.concatenate([jnp.concatenate([uu, ud], 2), jnp.concatenate([ud.transpose(2, 3, 0, 1), dd], 2)], 0)
+    return None, None, grad, H.reshape(2 * N, 2 * N)
+
+
 def forces(C, P, F, x, front):
-    """P holds U_a and D, F holds U_b.  front: sign and log|phi_a|, and grad log phi_b.
-    Otherwise: grad log phi_b, its square and the local energy of phi_b."""
-    N, U, k = C.N, C.U, C.k
+    """P holds U_a and D, F holds U_b.  front: sign and log|phi_a|, grad U_b, grad log|D|.
+    Otherwise: the local energy of phi_b, its part that diverges at the zeros of D, grad log|D|."""
+    N, k = C.N, C.k
     d = x[:, None] - x[None]
     sn, cs = jnp.sin(k * d), jnp.cos(k * d)
     v = 1 - cs
@@ -179,21 +222,12 @@ def forces(C, P, F, x, front):
     h0, h1 = mix(P["h"], 0), mix(P["h"], 1)
     fl = P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off
     y = x + (h0[..., None] * s + (k * sn) * fl[..., None]).sum(1)
-    wt = jnp.concatenate([jnp.ones(1), 2 * jnp.ones(len(C.occ)), 2 * P["orb"][C.pi]])
-    o = C.orb
-    th = y @ o.T
-    co, si = jnp.cos(th), jnp.sin(th)
-    cu, su, cd, sd = co[:U], si[:U], co[U:], si[U:]
-    M = (cu * wt) @ cd.T + (su * wt) @ sd.T
-    B = jnp.linalg.inv(M)
-    Gy = jnp.concatenate([-((su * (B.T @ cd) - cu * (B.T @ sd)) * wt) @ o, -((sd * (B @ cu) - cd * (B @ su)) * wt) @ o])
+    sign, ld, Gy, Hy = determinant(C, P, y, front)
     dg = Gy[:, None] - Gy[None]
     near = h0[..., None] * s1 + (k * k * cs) * fl[..., None]
     g = Gy + (dg * near).sum(1) + ((h1 * (dg * s).sum(-1))[..., None] * s).sum(1)
-    grad = fr + g
     if front:
         r = jnp.sqrt(2 * tau + C.eye)
-        sign, ld = jnp.linalg.slogdet(M)
         ph = k * x @ C.sh.T
         z = [(w @ jnp.cos(ph)) ** 2 + (w @ jnp.sin(ph)) ** 2 - N for w in (jnp.ones(N), C.sig)]
         w4 = lambda p: jnp.concatenate([p, jnp.zeros(4)])[C.shi]
@@ -205,7 +239,8 @@ def forces(C, P, F, x, front):
             + z[0] @ w4(P["p"])
             + z[1] @ w4(P["ps"])
             + a * (1 + (a / 1.5) ** 6) ** (-1 / 6),
-            grad,
+            fr,
+            g,
         )
     # Laplacian of log|D| = grad_y . lap y + tr(J' H J),  J = dy/dx,  H = second derivatives with respect to y
     h2 = mix(P["h"], 2)
@@ -217,49 +252,35 @@ def forces(C, P, F, x, front):
     ).sum(1)
     Q = h1[..., None, None] * s[..., :, None] * s[..., None, :] + near[..., None] * jnp.eye(2)
     J = (-Q.transpose(0, 2, 1, 3) + (Q.sum(1) + jnp.eye(2))[:, :, None] * C.eye[:, None, :, None]).reshape(2 * N, 2 * N)
-    Mg = jnp.stack([-((su * wt * o[:, a]) @ cd.T - (cu * wt * o[:, a]) @ sd.T) for a in (0, 1)])
-    Mh = jnp.stack(
-        [
-            jnp.stack([-((cu * wt * o[:, a] * o[:, c]) @ cd.T + (su * wt * o[:, a] * o[:, c]) @ sd.T) for c in (0, 1)])
-            for a in (0, 1)
-        ]
-    )
-    MB, BM, I = Mg @ B, B @ Mg, jnp.eye(U)
-    uu = jnp.einsum("ji,abij->iab", B, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("aik,bki->iakb", MB, MB)
-    dd = jnp.einsum("ji,abij->jab", B, Mh)[:, :, None] * I[:, None, :, None] - jnp.einsum("bjl,alj->jalb", BM, BM)
-    ud = jnp.einsum("ji,abij->iajb", B, jnp.einsum("aik,bkj->abij", MB, Mg) - Mh)
-    Hy = jnp.concatenate([jnp.concatenate([uu, ud], 2), jnp.concatenate([ud.transpose(2, 3, 0, 1), dd], 2)], 0).reshape(
-        2 * N, 2 * N
-    )
-    lap += (Gy * ly).sum() + ((Hy @ J) * J).sum()
+    nodal = -C.K * ((Gy * ly).sum() + ((Hy @ J) * J).sum() + (g * g).sum() + 2 * (fr * g).sum())
     ph = k * x @ C.vw.T
     V = (
         0.5 * (off / jnp.sqrt(2 * tau + C.eye)).sum()
         + 0.5 * ((jnp.cos(ph).sum(0) ** 2 + jnp.sin(ph).sum(0) ** 2) @ P["pot_c"])
         + P["pot_0"]
     )
-    g2 = (grad * grad).sum()
-    return grad, g2, 1e6 / N / C.rs * V - C.K * (lap + g2)
+    return 1e6 / N / C.rs * V - C.K * (lap + (fr * fr).sum()) + nodal, nodal, g
 
 
 def build(instance):
     p = instance["params"]
-    N = int(p["N_up"]) + int(p["N_dn"])
+    N, U = int(p["N_up"]) + int(p["N_dn"]), int(p["N_up"])
     if (
         instance["model"] != "HEG2D"
         or instance["lattice"] != "square"
-        or p["N_up"] != p["N_dn"]
+        or U not in (N, N / 2)
         or p.get("twist", "Gamma") != "Gamma"
     ):
-        raise ValueError("balanced square 2D cells at Gamma only")
-    C = Cell(N, float(p["rs"]))
+        raise ValueError("square 2D cells at Gamma with equal spins or one spin only")
+    C = Cell(N, U, float(p["rs"]))
 
     def one(P, x):
         F = {k: P["phi_" + k] for k in INNER}
-        T, w, m, c, c0 = P["D"]
-        sign, val, g = forces(C, P, F, x, True)
-        _, g2, E = forces(C, P, F, x + C.K * P["T0"] * g / (1 + (g * g).sum() / c0), False)
-        u = E - m
-        return sign, val - T * u / (1 + g2 / c + (u / w) ** 2)
+        T, w, m, c = P["D"]
+        s = lambda g: 1 / (1 + jnp.sqrt(((g * g).sum(-1) ** 2).sum()) / c)
+        sign, val, gu, gd = forces(C, P, F, x, True)
+        E, nodal, g1 = forces(C, P, F, x + C.K * P["T0"] * (gu + s(gd) * gd), False)
+        u = E - (1 - s(g1)) * nodal - m
+        return sign, val - T * u / (1 + (u / w) ** 2)
 
     return lambda P, x: jax.vmap(lambda y: one(P, y.reshape(N, 2) / C.rs))(x)

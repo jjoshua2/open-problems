@@ -3,7 +3,8 @@
     python transfer.py source.npz N_source rs_source out.npz        env NE, RS of the new cell
 
 Lengths in units of rs carry over.  Charge terms grow like sqrt(rs) (zero-point motion against the Coulomb force), shell terms are functions of
-|q| rs divided by N.  The argument of the capped three-electron field is a sum over all electrons, so its constant f0 has to be set again in every
+|q| rs divided by N.  The contact term rs r exp(-r^2) grows like rs, as it must at contact, but where electrons really are (r > 0.9) it is part of the
+charge term: this tail, written in the Gaussians of the pair function, moves with the rest (law of the thread "Train electron gas across sizes").  The argument of the capped three-electron field is a sum over all electrons, so its constant f0 has to be set again in every
 cell: far from zero the cap turns the field into a step, whose kinetic energy no sample ever sees.
 """
 
@@ -20,6 +21,10 @@ import newton as nw
 import smooth
 
 FIELD = ("f0", "fg", "fv", "ft", "fs")
+TAIL = np.array(
+    [0.034, -0.917, 0.699, 0.578, -0.185, 0.065, -0.013]
+)  # r exp(-r^2) beyond r = 0.9 in the Gaussians of jstate.PW
+CONTACT = np.array([1 / 3, 1])  # strength of the contact term for equal and opposite spins, in units of rs
 
 
 def shells(N):
@@ -31,8 +36,11 @@ def shells(N):
 def move(P, N1, rs1, N2, rs2):
     P = {k: np.array(v, float) for k, v in P.items()}
     q1, q2 = shells(N1), shells(N2)
+    tail = np.outer(TAIL, CONTACT)
+    P["u"] += rs1 * tail
     for k in ("u", "p", "fg", "fv", "ft", "fs"):
         P[k] = P[k] * np.sqrt(rs2 / rs1)
+    P["u"] -= rs2 * tail
     for k, n in (("p", 4), ("ps", 4), ("fs", 8)):
         P[k] = np.interp(q2[:n], q1[:n], P[k]) * N1 / N2
     if N1 != N2:
