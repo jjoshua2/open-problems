@@ -1,0 +1,82 @@
+[
+  {
+    "id": "BoseHubbard/square_64_P_b64_U8.5",
+    "N": 64,
+    "U10": 85,
+    "lower_site": "-180996/100000",
+    "lower_total": "-11583744/100000",
+    "best_listed_VMC_per_site": -1.544668,
+    "sigma_per_site": 0.000003,
+    "source_blob_sha": "5157176f4ea2aa86872df97bed0848e10ca53a61"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U16",
+    "N": 100,
+    "U10": 160,
+    "lower_site": "-96893/100000",
+    "lower_total": "-9689300/100000",
+    "best_listed_VMC_per_site": -0.58972,
+    "sigma_per_site": 0.00003,
+    "source_blob_sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad"
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U16.8",
+    "N": 64,
+    "U10": 168,
+    "lower_site": "-91759/100000",
+    "lower_total": "-5872576/100000",
+    "best_listed_VMC_per_site": -0.54783,
+    "sigma_per_site": 0.00006,
+    "source_blob_sha": "1a555848b949863ac476ccf5b51b4293af9efea0"
+  },
+  {
+    "id": "BoseHubbard/square_144_P_b144_U16.8",
+    "N": 144,
+    "U10": 168,
+    "lower_site": "-91759/100000",
+    "lower_total": "-13213296/100000",
+    "best_listed_VMC_per_site": -0.5432,
+    "sigma_per_site": 0.00007000000000000001,
+    "source_blob_sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89"
+  },
+  {
+    "id": "BoseHubbard/square_256_P_b256_U16.8",
+    "N": 256,
+    "U10": 168,
+    "lower_site": "-91759/100000",
+    "lower_total": "-23490304/100000",
+    "best_listed_VMC_per_site": -0.54191,
+    "sigma_per_site": 0.00007,
+    "source_blob_sha": "873307c72401cf42746c708c709d5e3e1aedf486"
+  },
+  {
+    "id": "BoseHubbard/square_400_P_b400_U16.8",
+    "N": 400,
+    "U10": 168,
+    "lower_site": "-91759/100000",
+    "lower_total": "-36703600/100000",
+    "best_listed_VMC_per_site": -0.54182,
+    "sigma_per_site": 0.00004,
+    "source_blob_sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375"
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U17",
+    "N": 64,
+    "U10": 170,
+    "lower_site": "-90552/100000",
+    "lower_total": "-5795328/100000",
+    "best_listed_VMC_per_site": -0.53804,
+    "sigma_per_site": 0.00002,
+    "source_blob_sha": "c9e3cf4ae252265143ef255b4e8018f761ac6650"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "N": 100,
+    "U10": 200,
+    "lower_site": "-75503/100000",
+    "lower_total": "-7550300/100000",
+    "best_listed_VMC_per_site": -0.43329,
+    "sigma_per_site": 0.00003,
+    "source_blob_sha": "3b7597be54b377d2ec98ad54a7c736663f321192"
+  }
+]
