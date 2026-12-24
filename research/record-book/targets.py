@@ -1,6 +1,6 @@
 """One target table for every open problem we can say something about.
 target = energy per particle (same units as progress.csv: S.S per site for spin models) that the exact ground state should reach or pass, and the rule behind it.
-Rules, most trusted first: near-exact reference in the record book; variational and fixed-node lines crossing; exact dense limit; fixed-node value moved to Gamma, or 2D fixed-node energies and the size formula through them; curvature in a coupling (rigorous); smooth curve in rs; size law."""
+Rules, most trusted first: near-exact reference in the record book; variational and fixed-node lines crossing; exact dense limit; fixed-node value moved to Gamma, or 2D fixed-node energies and the size formula through them; curvature in a coupling (rigorous); smooth curve in rs; shares of the correlation energy that each method misses (Hubbard, J1-J2); size law."""
 import sys,csv,pickle,re,collections
 from groups import byid,INF
 P={r['instance_id']:r for r in csv.DictReader(open('data/progress.csv'))}
@@ -14,7 +14,7 @@ for i,r in P.items():
     l,o=f(r['listed_energy']),f(r['our_energy']); c=[(e,s) for e,s in((l,'listed'),(o,'ours'),*OTHERS.get(i,())) if e is not None]
     if c: best[i]=min(c)
     if i in byid: k4[i]=(0.25 if fam(i) in SPIN else 1)/byid[i][0]['N']
-RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lines cross':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'curve in rs':4,'size law':5}
+RANK={'exact':-1,'converged tensor network':-1,'near-exact reference':0,'lines cross':1,'dense limit':1,'moved to Gamma':2,'fixed-node level':2,'curvature':3,'curve in rs':4,'method shares':4.5,'size law':5}
 T=collections.defaultdict(list)     # id -> (rank rule, target, sigma, note)
 def add(i,rule,e,s,note):
     if i in best and e<=best[i][0]+1e-12: T[i].append((RANK[rule],rule,e,s,note))
@@ -90,14 +90,22 @@ for rs,e in {4:-82770,6:-74530,7:-68984,8:-63851,9:-59267,30:-23012,40:-17869,60
 for i,e,s in (('HEG3D/sc_54_P_27_27_5',-.079136,1.3e-5),('HEG3D/sc_54_P_27_27_10',-.054507,7e-6),('HEG3D/sc_54_P_27_27_20',-.032101,9e-6)): add(i,'lines cross',e,s,'two guide states, variational and fixed-node energies')
 for i in ('Heisenberg/pyrochlore-3x3x3_108_P','Heisenberg/pyrochlore-4x4x4_256_P'): add(i,'size law',-.4925,5e-4,'published extrapolated values at 128, 432 and 1024 sites, -0.4928 to -0.4921')
 add('ShastrySutherland/square_256_P_J0.7_Jd1','size law',-0.383182,0,'6x6 exact and 12x12')
+SHARE={r['instance_id']:r for r in csv.DictReader(open('method_shares.csv'))}
+for i,r in SHARE.items():
+    one=r['kinds_of_state']=='1'
+    if i in P: add(i,'method shares',float(r['target']),float(r['sigma']),'joint fit of what %s published states miss%s'%(r['methods'],', only one kind of state tried, so the room may be larger' if one else ''))
 from heg_table import bulk
+import method_shares
 def ecorr(i):
+    if fam(i) in method_shares.FAMILIES:
+        c=method_shares.uncorrelated(i)
+        return abs(c/method_shares.UNIT[fam(i)]-min(T[i])[2]) if c is not None else ''
     if not fam(i).startswith('HEG'): return ''
     p=byid[i][0]['params']; a=i.split('_'); nu,nd,rs=int(a[-3]),int(a[-2]),float(a[-1]); return abs(bulk(3 if fam(i)=='HEG3D' else 2,rs,(nu-nd)/(nu+nd))[2])
 out=[]
 for i in T:
     b,src=best[i]; t=min(T[i]); 
-    r=[x for x in T[i] if x[1]=='curvature' and x[2]<t[2]]
+    r=sorted((x for x in T[i] if (x[1]=='curvature' or (x[1],t[1])==('size law','method shares')) and x[2]<t[2]),key=lambda x:x[2])
     if r: t=r[0]
     room=b-t[2]; out.append((i,P[i]['stage'],b,src,t[2],t[3],room,100*room/abs(b),t[1],t[4],'; '.join('%s %.6g'%(x[1],x[2]) for x in sorted(T[i]) if x is not t)))
 out.sort(key=lambda r:-r[7])

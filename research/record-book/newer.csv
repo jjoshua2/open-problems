@@ -63,3 +63,9 @@ TFIsing/square_441_O_2.8,-3.0073768,,"claims/Q-19-ising.md, own sampling, listed
 TFIsing/square_441_O_2.9,-3.092938,,"claims/Q-19-ising.md, own sampling, listed value less the printed drop"
 TFIsing/square_441_O_3,-3.1824958,,"claims/Q-19-ising.md, own sampling, listed value less the printed drop"
 TFIsing/square_441_O_3.1,-3.2740804,,"claims/Q-19-ising.md, own sampling, listed value less the printed drop"
+Hchain/chain_22_O_R1_sto6g,-0.357508017,0.000000029,log/2026-12-24-O-43-CLAUDE.md
+Hchain/chain_22_O_R1.4_sto6g,-0.514456979,0.00000001,log/2026-12-24-O-43-CLAUDE.md
+Hchain/chain_22_O_R1.8_sto6g,-0.541207146,0.000000005,log/2026-12-24-O-43-CLAUDE.md
+Hchain/chain_22_O_R2.8_sto6g,-0.505325074,0.000000001,log/2026-12-24-O-43-CLAUDE.md
+J1J2/square_100_O_0.6,-0.467855210913,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md
+J1J2/square_100_O_0.8,-0.517837080489,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md

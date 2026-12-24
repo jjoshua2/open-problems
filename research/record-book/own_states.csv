@@ -1,0 +1,6 @@
+instance_id,recipe,energy,source
+Hubbard/rectangular-6x16_96_P_42_8,conditioned backflow,-0.7551,"log/2026-12-23-N-04-CLAUDE.md, state before the response"
+Hubbard/rectangular-6x32_192_P_84_8,conditioned backflow,-0.754454,"entry #178"
+Hubbard/square_256_P_112_8,conditioned backflow,-0.7545,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, training average"
+Hubbard/rectangular-6x16_96_P_42_8,"conditioned backflow, response",-0.759349,log/2026-12-23-N-04-CLAUDE.md
+Hubbard/rectangular-6x32_192_P_84_8,"conditioned backflow, response",-0.75868,"claims/X-hubbard-response-6x32.md, own sampling"
