@@ -45,4 +45,21 @@ At most M phonons are kept in the window. Fuller windows are eliminated above th
 `window w g L M iterations 0 1 q` gives the lower bound; q scales B and is chosen for the best result, and any q gives a valid bound.
 With q = 0 it gives the energy of the best state without phonons outside the window: an upper bound on the same rings.
 
-Build both with `g++ -O3 -march=native -fopenmp`.
+## The window with costs: `costs.cpp` (every ring with N >= 2L + 3)
+
+The same idea with L up to 11. Each phonon at distance d costs c_d, and a configuration is kept when the total cost is at most Q.
+The number n_0 at the electron does not count, so it needs no cut:
+
+- For n_0 > T0 the trial function continues as F(n_0) / F(n_0 - 1) = c / sqrt(n_0), c = 1.5 g / w. Its local energy there is at least
+  w n_0 / 3 - g c - (the largest charge below), which is checked once at n_0 = T0 + 1. Because c_1 (T0 + 1) > Q, no hop links these
+  configurations to other kept ones.
+- A configuration y outside has at most two kept neighbours, one per hop, since removing a phonon at the electron leaves its cost
+  unchanged. H on the outside is at least floor(y), so each neighbour x may use half of floor(y) - T. By 2 |x y| <= a x^2 + y^2 / a
+  that charges x with a = 2 / (floor(y) - T).
+- A hop brings back an unknown number k of phonons from outside the window. For each direction the worst k is taken: either the
+  result is kept, and the gain is F(new) B(lost) / (B(k) F) - w k, or it is not, and the charge is a - w k. As k grows past
+  the first configuration that is not kept, a - w k only falls.
+
+`costs w g Q T0 iterations q c_1 ... c_L`; q = 0 gives the upper bound from the same set, on rings with N >= 2L + 1.
+
+Build all three with `g++ -O3 -march=native -fopenmp`.
