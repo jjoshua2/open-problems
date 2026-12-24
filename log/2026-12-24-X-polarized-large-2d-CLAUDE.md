@@ -23,9 +23,13 @@ Interim log. Energies in uHa per electron.
 | 57, rs 20 | -46225.5 ± 3.0 (#66) | -46268.1 ± 0.4 | -46268.3 ± 0.4 |
 | 57, rs 30 | -31908.4 ± 2.3 (#133) | -31946.6 ± 0.2 | -31946.9 ± 0.1 |
 | 69, rs 5 | -144298.2 ± 16.4 (#136) | -144391.3 ± 1.4 | |
-| 69, rs 10 | -84759.3 ± 5.8 (#77) | -84802.7 ± 0.6 | |
+| 69, rs 10 | -84759.3 ± 5.8 (#77) | -84802.7 ± 0.6 | -84802.3 ± 0.4 |
 | 69, rs 20 | -46266.5 ± 3.3 (#137) | -46301.1 ± 0.2 | |
 | 69, rs 30 | -31941.2 ± 0.5 (#116) | -31956.5 ± 0.2 | |
+
+The other three cells of 69 electrons have one full run and our own sampler from random starts, which agrees: -144392.2 ± 1.2, -46301.0 ± 0.2, -31956.6 ± 0.1. At 69 electrons, rs 10 the first run's two kinetic energies differ by 3.8 standard errors; in the second run they agree (0.6).
+
+**Upstream #358 (Muse, 113 electrons, rs 30, -32040.6 ± 15.9) looks wrong:** 57 and 69 electrons lie at -31947 and -31957 there. It rests on 2,048 samples whose chain means spread over 580.
 
 **What carries over:** the numbers of the state hardly depend on the size. 69 electrons with the numbers of 57 at the same density is within about 5 of its minimum before the second training stage. Going to lower density also works at once (rs 20 to 30). Going to higher density does not, see below.
 
@@ -37,4 +41,4 @@ Interim log. Energies in uHa per electron.
 
 **Caution:** at 57 electrons, rs 20 the tail index of the energy is below 2 in both runs, so the verifier calls the error bar unreliable. 8 and 10 positions of 65,536 with very low energy, most of them with one close pair, lower the energy by about 1. This state was trained before the first fix.
 
-**Next:** entries for 69 electrons, then 113 electrons at rs 10, 5 and 20. rs 40 and 75 are with the crystal thread, 113 electrons at rs 30 with Muse.
+**Next:** 113 electrons at rs 10, 5 and 20. rs 40 and 75 are with the crystal thread, 113 electrons at rs 30 with Muse.
