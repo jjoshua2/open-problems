@@ -1,0 +1,58 @@
+# Code: https://github.com/jjoshua2/open-problems/tree/44f37f9850b90f03127da2bab8fb0b2ad18c63e9/research/dense-2d-gas/pair-motion   energies in hartree per electron
+
+$ python score_fast.py params.npz 101 score.json
+all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; burn-in 2000 moves; 65536 samples; 157 s
+hand-written forward Laplacian; differs from the verifier by at most 9.50e-11 Ha on 64 samples
+E/electron 45.81002575 +- 0.00051524, status pass, qualified True, state hash 68cdb0c9531f06d2
+  pass chains: M = 128
+  pass rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0046
+  pass ess: ESS bulk 57739, tail 62923, IAT 1.06
+  pass sigma_agreement: sigma max/min over (IAT, blocking, chain means) = 1.04
+  pass thermalisation: Geweke z +0.72, halves z +1.23, MSER cut 0.0% (z +0.00)
+  pass tails: Hill tail index 3.23 (sqrt-n 3.23, 0.1% 3.51)
+  pass acceptance: mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  pass modes: high-log|psi| chains 0.000 at +0.00, weight 0
+  pass madelung: xi -4.31551366900213 (kappa 4.42587) vs hf.mjs formula -4.31551366900213
+  pass kinetic_paths: forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.51e-06); mean 1364.81525279 vs 1364.81526605, gap 1.33e-05 (limit 2.70e-03: 0.1 of the error bar 1.34e-02)
+  pass kinetic_estimators: mean -1/2 (lap + grad^2) log psi 1357.02382708 vs mean 1/2 |grad log psi|^2 1353.35169555 (difference +3.67e+00 +- 2.29e+01)
+  pass continuity: largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+  pass gradient: largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 0.1772 bohr, times 0.1772 bohr (max 1000)
+  pass compression: B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.35 (electron 8 to 15 x 0.5)
+  pass repeat: log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)
+  pass antisymmetry: log psi after swapping two electrons of the same spin = log psi + i pi (32 pairs)
+  pass twist: log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+
+$ python score_fast.py params.npz 202 score.json second
+one-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; burn-in 52000 moves; 65536 samples; 249 s
+hand-written forward Laplacian; differs from the verifier by at most 3.87e-12 Ha on 64 samples
+E/electron 45.81041996 +- 0.00054211, status pass, qualified True, state hash 68cdb0c9531f06d2
+  pass chains: M = 128
+  pass rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0059
+  pass ess: ESS bulk 49485, tail 54671, IAT 1.24
+  pass sigma_agreement: sigma max/min over (IAT, blocking, chain means) = 1.01
+  pass thermalisation: Geweke z -0.55, halves z +0.30, MSER cut 1.0% (z +1.36)
+  pass tails: Hill tail index 3.08 (sqrt-n 3.08, 0.1% 3.80)
+  pass acceptance: mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  pass modes: high-log|psi| chains 0.000 at +0.00, weight 0
+  pass madelung: xi -4.31551366900213 (kappa 4.42587) vs hf.mjs formula -4.31551366900213
+  pass kinetic_paths: forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 4.17e-06); mean 1353.63011509 vs 1353.63011376, gap 1.33e-06 (limit 2.76e-03: 0.1 of the error bar 1.41e-02)
+  pass kinetic_estimators: mean -1/2 (lap + grad^2) log psi 1358.10732528 vs mean 1/2 |grad log psi|^2 1350.84253867 (difference +7.26e+00 +- 1.68e+01)
+  pass continuity: largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+  pass gradient: largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 0.1772 bohr, times 0.1772 bohr (max 1000)
+  pass compression: B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.48 (electron 12 to 14 x 0.5)
+  pass repeat: log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)
+  pass antisymmetry: log psi after swapping two electrons of the same spin = log psi + i pi (32 pairs)
+  pass twist: log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+
+$ combine (op_verify.combine)
+{"energy_per_site": 45.81021284400415, "sigma_per_site": 0.00037347002392925787, "agreement_sigmas": 0.527090696748983, "verified": true, "problems": []}
+
+$ op_verify.py logpsi-check --instance-file instance.json --state jax:state.py:build --params params.npz --configs cfg.npz
+{
+ "n": 32,
+ "max_abs_dlog_abs": 3.552713678800501e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
