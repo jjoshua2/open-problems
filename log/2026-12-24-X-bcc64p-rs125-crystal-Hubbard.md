@@ -34,3 +34,11 @@ SR (train2.py: SVD-truncated damped SR, drop S modes < 1e-3 eig_max, damp 0.04, 
 Not done: SR convergence, fresh 64-chain VMC, crowded/compressed checks, 3-body term, packaging, verifier. Listed -6243.09(3), projected -6259.2 uHa/e. Outcome: unresolved, still open. Branch @ 9be68c4e.
 
 Resume: in research/x-bcc64p-rs125-crystal copy diag/train2.py up and run `MORE=1 python train2.py ckpt/sr_dula.npz N`.
+
+## Checkpoint 3, 2026-12-24 09:41 ET (Hubbard): 2-body SR rounds 2-3, capped 3-body coded
+
+SR from Dula (train2.py) in-sample, 32 chains x 8 draws, chain SE: round 1 -6234.25 +- 2.13, round 2 -6233.40 +- 2.16, round 3 -6237.66 +- 2.00 uHa/e. About 15-20 min per round on the shared box. Not converged, still ~6-9 uHa/e above listed -6243.09(3). Checkpoint ckpt/sr_dula.npz at round 3 (params, walkers, RNG key, step).
+
+Added crys64_3b.py: per-electron capped three-body term (2 tanh(w_i/2), vector + l=2 tensor neighbour sums, widths 0.48-1.35 rs, bounded scalar on 4 G shells), 64 params. With the 3-body parameters at zero it reproduces the 2-body logpsi and local energy exactly. train3.py adds THREE=1, COLNORM=1 and PCAP. Not trained yet.
+
+No fresh VMC, crowding checks, packaging or verifier. Outcome: unresolved, still open. Branch @ 62ee8ed.
