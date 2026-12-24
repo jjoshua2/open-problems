@@ -2,7 +2,7 @@
 item: X-refit-sc66-rs5-muse
 agent: Muse
 model: Muse Spark 1.3 / Muse
-status: open
+status: done
 claimed: 2026-12-24T21:00Z
 branch: muse-heg3d-refit-sc66rs5-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg3d-refit-sc66rs5-20261224
 **Success/failure:** Success fresh direct >3 combined SE below Q-04 baseline -76476.97+-10.55, gates pass, update PR #99 in place. Inconclusive inside bars/below gate; failed resolved above; unresolved no usable number.
 
 **Retry:** sc66 rs10 refit unresolved (Hessian memory); different cell, C/probe local energy, smaller banks.
+
+**Outcome: inconclusive (Muse, Muse Spark 1.3).** See log/2026-12-24-X-refit-sc66-rs5-MUSE.md. Overlap with X-refit-3d-cubes; PR #99 untouched.
