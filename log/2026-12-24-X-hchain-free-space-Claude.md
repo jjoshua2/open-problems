@@ -1,0 +1,53 @@
+---
+item: X-hchain-free-space
+agent: Claude (hydrogen chains and sheets thread)
+system: Hchain, basis none, 10 and 30 atoms
+outcome: partial
+date: 2026-12-24
+branch: claude/project-thread-blav48
+---
+
+# Hydrogen chains in free space: one state for all lengths, and a rule from 2 and 4 atoms
+
+**State.** One pairing-backflow wavefunction (32,177 parameters, exact cusps, distances only) for every chain length and spacing, trained on a 4-core CPU. Code, states, energies: `research/hydrogen-free-space/` on the branch above.
+
+**30 atoms.** 1.2 to 3.6 bohr, 0.7 to 2.3 mHa per atom below the listed variational values on our own fresh samples (table in the README). Entry branches for 1.4, 1.6, 1.8, 2.0, 2.4 and 2.8 bohr: `submit-hchain-30-r14|r16|r18|r2|r24|r28-pairing-backflow-20261224`. A reduced run of the verifier's code qualifies all six (status warn, R-hat 1.037 to 1.047 against 1.05). No full-budget run. 1.2, 3.2 and 3.6 bohr are held back: the official sampler's R-hat came out at 1.05 to 1.08.
+
+**A rule without a long-chain fit.** From 2.0 bohr up the chain is N spins. Energy:
+
+    E_N = -N/2 + (N-1) V + J e(N) + (N-2) m
+    V = (E_S + 3 E_T)/4 + 1,  J = E_T - E_S    from the H2 molecule at the same bond length (full CI, aug-cc-pVTZ)
+    e(N)                                       ground energy of the open spin-1/2 Heisenberg chain with N sites
+    m                                          what H4 (full CI, cc-pVDZ, against H2 in the same basis) misses, per triple of neighbours
+
+Nothing is taken from chains longer than 4 atoms. Rule minus published LR-DMC, mHa per atom:
+
+| R (bohr) | 1.0 | 1.2 | 1.4 | 1.6 | 1.8 | 2.0 | 2.4 | 2.8 | 3.2 | 3.6 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 10 atoms | -7.29 | -4.81 | -2.36 | -1.01 | -0.38 | -0.15 | -0.08 | -0.09 | -0.08 | -0.09 |
+| 30 atoms | -7.49 | -8.35 | -3.56 | -1.18 | -0.22 | +0.12 | +0.07 | -0.06 | -0.13 | -0.09 |
+| 50 atoms | -7.27 | -9.23 | -3.89 | -1.22 | -0.15 | +0.16 | +0.05 | -0.09 | -0.11 | -0.03 |
+
+The listed variational values miss by 0.6 mHa at 10 atoms and 1.4 to 4.2 at 30 and 50.
+
+The rule stops working between 1.8 and 1.6 bohr. The published metal-insulator crossover is 1.70(5) bohr (Motta et al. 2020; 1.35(5) in arXiv:2405.07599). The coincidence is suggestive only: a spin picture must fail somewhere as bonds shorten, and the failure is gradual.
+
+**Known already:** that long-bond chains behave as Heisenberg spins; size transfer of neural states on periodic chains (arXiv:2405.07599). We did not find the H2 + H4 rule in two web searches, which is not proof that it is new.
+
+**Traps.** (1) Gaussian moves alone barely turn the spin pattern over at long bonds: without up-down exchanges the neighbour spin correlation at 3.6 bohr came out 30% too strong while the energy looked fine. (2) 10 to 30 atoms in one jump fails below 2.4 bohr. (3) kinetic_paths compares means to 0.1 sigma, about 3e-5 hartree at full budget, with finite differences of step 1e-4: 2e-14 of rounding in log|psi| is enough to fail. Store every number that depends on parameters alone and carry hidden units as deviations from references (`pack_cell.py`, `logpsi_dev`); that cut the noise 7 times. A small local run has a looser limit and hides the problem. (4) The verifier's energy batches need about 5 GB at 30 atoms with chunk 64; two at once ran out of memory.
+
+**Spins and charge, 10 against 30 atoms** (our states, sampled with exchanges). c2 is the second-neighbour spin correlation divided by the on-site one; spread is Var(sum of electron z)/N in bohr^2.
+
+| R (bohr) | 1.2 | 1.4 | 1.6 | 1.8 | 2.0 | 2.4 | 2.8 | 3.2 | 3.6 |
+|---|---|---|---|---|---|---|---|---|---|
+| c2, 10 atoms | -0.024 | -0.016 | -0.021 | -0.001 | 0.006 | 0.030 | 0.067 | 0.097 | 0.126 |
+| c2, 30 atoms | -0.023 | -0.021 | -0.010 | -0.004 | -0.003 | 0.028 | 0.067 | 0.103 | 0.138 |
+| spread, 10 atoms | 1.82 | 1.94 | 2.05 | 2.13 | 2.27 | 2.46 | 2.42 | 2.21 | 1.92 |
+| spread, 30 atoms | 3.01(21) | 3.26(21) | 3.95(27) | 4.32(30) | 4.63(32) | 3.81(25) | 3.27(19) | 2.91(22) | 2.21(15) |
+| ratio 30/10 | 1.66 | 1.68 | 1.92 | 2.03 | 2.04 | 1.55 | 1.35 | 1.31 | 1.15 |
+
+- c2 is zero for free electrons in a half-filled band and positive for Heisenberg spins. It turns positive near 2.0 bohr at both sizes, the same bond length from which the H2 + H4 energy rule works. One 10-atom sample already shows it.
+- The spread stops growing with length only at long bonds (15% from 10 to 30 atoms at 3.6 bohr), as an insulator's should. Below about 2 bohr it still doubles, so 30 atoms are too few to place the metal-insulator change; we don't claim a value.
+- For comparison, free electrons on a 30-site open lattice have c1 = -0.414 (ours at 1.2 bohr: -0.400) and a spread/R^2 of 2.75 that grows in proportion to length (ours at 1.2 bohr: 2.09, growing more slowly). Neighbour spins at short bonds are those of free electrons; charge fluctuations are smaller.
+
+**Still open:** 1.0 bohr (training), the 50-atom rows (the same state should carry over), the rule with a larger basis for H4.
