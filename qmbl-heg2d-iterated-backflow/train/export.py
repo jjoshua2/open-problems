@@ -1,5 +1,5 @@
 import sys;sys.path.insert(0,'/home/claude/n09/m')
-from vmc import *;import state
+from vmc import *;state=__import__('state_x' if os.environ.get('EXT') else 'state')
 s=dict(np.load(sys.argv[1],allow_pickle=True));c=make_cfg(**json.loads(str(s['cfg'])));p={k[2:]:np.asarray(v) for k,v in s.items() if k.startswith('p_')}
 if len(sys.argv)>3: p=unflat(s['avg'],p,[str(k) for k in s['keys']])
 np.savez(sys.argv[2],**p);f=state.build(json.load(open(__import__('os').environ['INST'])));m=Model(c);x=jnp.asarray(s['x'][:16])

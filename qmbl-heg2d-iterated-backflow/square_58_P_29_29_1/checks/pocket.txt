@@ -1,0 +1,10 @@
+real terms {'ud': 8904, 'ss': 3644}
+real terms {'ud': 8904, 'ss': 3644}
+0 acc 0.88 med -213558 nbad 28 logpsi med -5.0 sd 7.9 bad: [-18.5 -22.7 -19.5 -14.  -21.3 -13.1 -15.3  -8.5   1.  -18.4 -17.7 -28.6] [  36194.   81601. -540286. -597047.   33887.  272529. -718838. -421631.] t 62
+1 acc 0.89 med -207064 nbad 3 logpsi med 7.2 sd 6.0 bad: [-11.6  -6.3   0.7] [1581225.  668613.   -3395.] t 110
+2 acc 0.83 med -205627 nbad 0 logpsi med 19.3 sd 3.2 bad: [] [] t 161
+3 acc 0.65 med -205682 nbad 0 logpsi med 22.9 sd 2.3 bad: [] [] t 234
+4 acc 0.65 med -205283 nbad 0 logpsi med 23.2 sd 2.3 bad: [] [] t 304
+5 acc 0.65 med -205746 nbad 0 logpsi med 23.2 sd 2.3 bad: [] [] t 379
+6 acc 0.65 med -205672 nbad 0 logpsi med 23.2 sd 2.4 bad: [] [] t 458
+good mean [0.32 0.7  3.49 0.   0.1  0.1  0.15 0.15 0.26 0.25] max [0.67 1.24 6.   0.   0.67 0.64 0.96 1.18 2.27 1.46]

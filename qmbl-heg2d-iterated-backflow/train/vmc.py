@@ -3,6 +3,12 @@ import os
 os.environ.setdefault('XLA_FLAGS','--xla_force_host_platform_device_count=%s --xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'%os.environ.get('NDEV','4'))
 import sys,time,json,argparse,numpy as np,jax,jax.numpy as jnp,scipy.linalg as sl
 from model import *
+if os.environ.get("EXT"):
+    from lapx import ModelX;import functools
+    _nv,_gap=map(int,os.environ["EXT"].split(","));_mc={}
+    def Model(c,dt=jnp.float64):
+        if (c,dt) not in _mc: _mc[c,dt]=ModelX(c,dt,nvs=_nv,gap=_gap)
+        return _mc[c,dt]
 ND=jax.local_device_count()
 def flat(p,keys): return np.concatenate([np.asarray(p[k]).ravel() for k in keys])
 def unflat(v,p,keys):

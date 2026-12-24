@@ -6,11 +6,15 @@ import os,sys
 os.environ.setdefault('XLA_FLAGS','--xla_force_host_platform_device_count=4 --xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1')
 VD='/home/claude/quantum-many-body-leaderboard/verifier';sys.path[:0]=['/home/claude/n09/m',VD]
 import json,time,hashlib,numpy as np,jax,jax.numpy as jnp;jax.config.update('jax_enable_x64',True)
-import op_verify,state;from qrec_verify import continuum as CT,score as SC
+import op_verify;state=__import__('state_x' if os.environ.get('EXT') else 'state');from qrec_verify import continuum as CT,score as SC
 from model import *
 pf,seed,out=sys.argv[1],int(sys.argv[2]),sys.argv[3];second='second' in sys.argv;ms=[int(a) for a in sys.argv[4:] if a.isdigit()]
 inst=json.load(open(os.environ['INST']));f0=state.build(inst);p={k:np.asarray(v) for k,v in np.load(pf).items()}
-nl=sum(k.startswith('ws') for k in p);c=make_cfg(layers=nl,K=p['u'].shape[1],npw=p['pw'].shape[0],H=p['b0'].size,rs=float(inst['params']['rs']));m=Model(c);V=ewald_fn(c)
+nl=sum(k.startswith('ws') for k in p);c=make_cfg(layers=nl,K=p['u'].shape[1],npw=p['pw'].shape[0],H=p['b0'].size,rs=float(inst['params']['rs']))
+if 'ud' in p:
+    from lapx import ModelX;_nv,_g=map(int,os.environ['EXT'].split(','));m=ModelX(c,nvs=_nv,gap=_g)
+else: m=Model(c)
+V=ewald_fn(c)
 ND=4;pm=lambda g:jax.pmap(lambda x:jax.lax.map(g,x))
 f1=state.build(inst)
 # 128 chains: spread over the 4 cores, one configuration at a time (faster here than a big batch); same function f0

@@ -1,0 +1,16 @@
+real terms {'ud': 8904, 'ss': 3644}
+real terms {'ud': 8904, 'ss': 3644}
+ordinary log psi 23.1 +- 2.4, max 29.2
+squeeze 0.6 [(4, 28), (6, 24), (9, 21), (13, 21), (17, 13), (23, 1), (32, -19), (45, -61), (58, -127)]
+squeeze 0.4 [(4, 24), (6, 21), (9, 14), (13, 10), (17, -10), (23, -41), (32, -95), (45, -211), (58, -385)]
+squeeze 0.25 [(4, 23), (6, 19), (9, 8), (13, -9), (17, -36), (23, -95), (32, -210), (45, -453), (58, -737)]
+squeeze 0.12 [(4, 20), (6, 13), (9, -2), (13, -37), (17, -86), (23, -180), (32, -382), (45, -769), (58, -1293)]
+12 log psi min -1294 med 20 max 28 most neighbors within 1.5 rs: max 57 chains above 8: 59 steps [0.0035 0.0966] t 72
+24 log psi min -1216 med 23 max 29 most neighbors within 1.5 rs: max 57 chains above 8: 25 steps [0.0046 0.0966] t 142
+36 log psi min -1128 med 23 max 28 most neighbors within 1.5 rs: max 57 chains above 8: 16 steps [0.0062 0.0966] t 206
+48 log psi min -1007 med 23 max 29 most neighbors within 1.5 rs: max 55 chains above 8: 11 steps [0.009  0.0966] t 264
+60 log psi min -859 med 24 max 31 most neighbors within 1.5 rs: max 44 chains above 8: 7 steps [0.0115 0.0966] t 330
+72 log psi min -678 med 23 max 29 most neighbors within 1.5 rs: max 32 chains above 8: 7 steps [0.0176 0.0966] t 401
+highest log psi seen in any chain 31.1
+final energies: median -206062, further than .87 Ha: 7
+still packed: 7 chains [(58, 0.12)] their log psi at most -137, ordinary at least 14 highest gain over their own start 1172
