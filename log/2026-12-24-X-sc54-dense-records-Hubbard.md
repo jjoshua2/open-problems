@@ -44,3 +44,5 @@ Energies in uHa/e. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8).
 - Extra terms ps, orb, flow (dress-3d; f0 gives NaN steps) added on rs 0.5 and rs 2, damped, 3 of 4 rounds at wrap-up: rs 0.5 3221223(174), 3220833(175), 3221041(176); rs 2 -13824(43), -13869(41), -13835(39). No gain visible yet.
 - Claude's theory states (fork/claude/project-thread-lvyxf2 74829a0a, research/gas-pair-amplitude/states/theory/sc54_rs{0.5,1,2}.txt) copied read-only into theory/. The engine ranges must be at least "59 59 12 12 7 4"; the 14-electron ranges "24 24 6 6 3 4" silently drop stars (log psi changes by 4-10). Energies of the full theory states were still being measured at wrap-up.
 - Nothing packaged, no logpsi-check, no verifier run. Next: finish crowding checks, extra-term round 4 and theory-state energies; if a theory state is clearly lower, use it as is or as a refit start; evaluate rs 1 stage 2.
+
+Update 08:51 EST: extra-term runs (ps, orb, flow) finished round 4, training samples rs 0.5 3221023(170), rs 2 -13903(37); not evaluated independently. Branch commit eebd107d70953ad40f8c2a0bb2db3832db9e8410.
