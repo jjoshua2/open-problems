@@ -103,3 +103,7 @@ Written on 2026-12-24 before any direct sampling of the multiplied state. Host: 
 ## F9. The same at U = 15
 
 Written on 2026-12-24 before any direct sampling of the multiplied state. Host: `s12b_U15`, trained for up to 150 more steps, last training averages about -0.6662. Reweighting 512 of its samples at t = 0.05 (q = 399, m = -0.6663 per site) gives a gain of 0.0029(8). **Forecast for direct sampling: -0.6691(8) per site**, failure outside two standard errors. Listed value: -0.66690.
+
+**Outcome of F8: passed.** 6,144 direct samples give -0.76525(27), 0.0007 below the forecast of -0.7646(6) and 0.0035 below the listed value. One sample next to a node of the wave function has a local energy of -1.49 per site; it is a true value (the parent's energy there is reproduced from its moves) and stays in the average. Without it the mean would be -0.7651.
+
+**Outcome of F9: passed.** 2,304 direct samples give -0.66886(22), against the forecast of -0.6691(8), 0.0020 below the listed value. 6,144 samples were planned; I stopped earlier to free the CPU for the official score, which draws its own samples.

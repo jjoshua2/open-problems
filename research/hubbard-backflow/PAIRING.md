@@ -40,6 +40,19 @@ The striped 6x16 and 6x12 rows pool two samples each; the first sample alone gav
 - **Known:** stripes suppress pair correlations at 1/8 holes ([Marino, Becca, Tocchio](https://arxiv.org/abs/2111.04623)), and stripes and uniform d-wave states lie within about 0.01 t ([Darmawan et al.](https://arxiv.org/abs/1808.06327)). [Qin et al.](https://arxiv.org/abs/1910.08931) find no superconductivity in the model without t'. Our results agree.
 - **We have not seen before:** the size of these effects in a state as low as this one, and a trained pair function reduced to a short field and carried to longer cells.
 
+## Follow-up: a diagonal hop and 1/6 holes
+
+Item `X-hubbard-pairing-tprime-12x12`, same day, own sampling.
+
+| cell | state | paired | unpaired | long-distance d-wave, paired |
+|---|---|---|---|---|
+| 6x16, 1/8 holes, U = 12, t' = +0.25 | stripe | -0.66699(14) | -0.66674(7) | 0.0006(2) |
+| 6x16, 1/8 holes, U = 12, t' = -0.25 | stripe | -0.61480(18), fewer steps | -0.61512(11) | -0.0001(2) |
+
+- **No clear gain from pairs in the stripe with either sign of t'.** At t' = +0.25 there is a hint of d-wave order at three standard errors. The t' = -0.25 row is not a fair comparison: the paired state had fewer than 20 steps against 50.
+- **At 1/6 holes the unstriped paired state comes closer to the stripe.** 6x12, U = 8: training averages of about -0.8276 without stripes after 85 steps, against -0.82930(11) for the paired stripe, a gap of 0.002 (0.0044 at 1/8 holes). 12x12, U = 10: about -0.7599 after about 50 steps against -0.7620 for the unpaired stripe. Both unstriped trainings were stopped, not converged, so these gaps are upper limits.
+- On 12x12 the listed value was passed without pairs, with the local-energy factor: [FACTOR.md](FACTOR.md).
+
 ## Limits
 
 - One width (6) and 8 rows of distance at most, so "order" means within the cell.

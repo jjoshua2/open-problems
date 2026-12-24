@@ -34,4 +34,4 @@ States in `states/` (energies per site at U = 8, 1/8 holes, our own sampling, ra
 
 `h_par.pkl` holds the fitted one-body parameters behind `w16x32.npz`.
 
-Charge and spin order, pairing and short formulas for the tables: [ORDER.md](ORDER.md), with forecasts in [FORECASTS.md](FORECASTS.md). [PAIRING.md](PAIRING.md): the same states with a d-wave pairing term.
+Charge and spin order, pairing and short formulas for the tables: [ORDER.md](ORDER.md), with forecasts in [FORECASTS.md](FORECASTS.md). [PAIRING.md](PAIRING.md): the same states with a d-wave pairing term. [FACTOR.md](FACTOR.md): the states multiplied by a factor of their own local energy, which passes the listed values on 12x12 at 1/6 holes.
