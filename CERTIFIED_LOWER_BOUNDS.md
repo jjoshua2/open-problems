@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**594 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**615 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -1613,3 +1613,31 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 |---|---:|---:|---|---|
 | Hubbard/square_100_P_50_2 | -1193117/1000000 | -1193117/10000 | HUB-PQG-L10-HALF-EXT12 | ready; exact radical certificate |
 | BoseHubbard/square_64_P_b64_U8.5 | -17/10 | -544/5 | BOSE-3X3-ORBIT-U8P5 | ready; all occupation sectors certified |
+
+### Dec 24: 21 new low-density primitive FCC lower certificates
+
+[Proof, exact official metadata, independent geometry and root replay](https://github.com/jjoshua2/open-problems/tree/86b5faad81026e839a3a8e352fa9e781e20d177f/research/certified-heg3d-fcc-low-density). All 21 previously uncovered finite actual FCC rows for N130/178 equal-spin and N137 fully polarized rs30/40/50/60/70/80/100 strictly improve the independent elementary kinetic minus 0.9/rs floor. Root independently replayed all exact selected values and primitive geometry/norm checks passed. Uniform ball wins across densities, including matched compact-mixture screen at rs30, gains from ~.00125 to .00015 Ha/e. No claim of improving an existing external record or accepted QMBL lower category; 21 new distinct instances.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/fcc_130_P_65_65_100 | -8727/1000000 | -113451/100000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_130_P_65_65_30 | -6887/250000 | -89531/25000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_130_P_65_65_40 | -4209/200000 | -54717/20000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_130_P_65_65_50 | -4257/250000 | -55341/25000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_130_P_65_65_60 | -143/10000 | -1859/1000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_130_P_65_65_70 | -12329/1000000 | -160277/100000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_130_P_65_65_80 | -10837/1000000 | -140881/100000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_100 | -347/40000 | -47539/40000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_30 | -6781/250000 | -928997/250000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_40 | -20779/1000000 | -2846723/1000000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_50 | -16847/1000000 | -2308039/1000000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_60 | -3543/250000 | -485391/250000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_70 | -1529/125000 | -209473/125000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_137_P_137_0_80 | -269/25000 | -36853/25000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_100 | -4363/500000 | -388307/250000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_30 | -27519/1000000 | -2449191/500000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_40 | -21029/1000000 | -1871581/500000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_50 | -17019/1000000 | -1514691/500000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_60 | -1787/125000 | -159043/62500 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_70 | -12327/1000000 | -1097103/500000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_178_P_89_89_80 | -2709/250000 | -241101/125000 | HEG3D-FCC-LOW-DENSITY | ready; exact primitive uniform-ball proof |
