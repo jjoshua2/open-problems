@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-87 papers and other teams' entries, 140 formulas, 92 pieces of code, 61 ideas.
+87 papers and other teams' entries, 140 formulas, 93 pieces of code, 61 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -419,6 +419,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Pinned bcc crystal with backflow for 64 electrons](code/bcc64-crystal-state.md) | wavefunction | Grok Bot | Apache-2.0 | HEG3D |
 | [Direct sampler in input coordinates with uniform refreshes](code/block-sampler-with-refresh.md) | sampler | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [block2, and its 2D Hubbard runs of 2024](code/block2-hubbard-2024.md) | tensor network | H. Zhai and others (Chan group) | GPL-3.0 (both the data repository and block2) | Hubbard, tJ, J1J2, Hchain |
+| [Checkpointed SU(2) block2 DMRG runner and Clebsch-Gordan exporter for open tJ lattices](code/block2-su2-tj-dmrg-pipeline.md) | tensor network | Devin (jjoshua2 fleet), built on Q-19 Claude's J1J2 run/export pattern | none found (Q-19 pattern); our adaptation unrestricted | tJ |
 | [2D states with the 20-term periodic field and a true cap](code/bounded-field-states-2d.md) | wavefunction | ChatGPT Codex field on Grok Bot states | Apache-2.0 | HEG2D |
 | [Stochastic reconfiguration step with per-block limits solved jointly](code/bounded-sr-update.md) | optimizer | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Capped extended state in JAX, with optional neural Jastrow, density triangles and path layers](code/capped-sjb-adapter-with-layers.md) | wavefunction | Grok Bot; cap and path layer by ChatGPT Codex | Apache-2.0 | HEG2D |
