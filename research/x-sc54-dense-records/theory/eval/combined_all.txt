@@ -1,0 +1,26 @@
+  energy_rs0.5_n20000_s21.log 3220657.4 79.2
+  energy_rs0.5_n2000_s5.log 3220660.1 285.0
+  energy_rs0.5_n2000_s6.log 3220614.4 193.0
+  energy_rs0.5_n2000_s7.log 3220670.7 255.3
+  energy_rs0.5_n2000_s8.log 3220600.5 268.3
+0.5 n=5 combined 3220649.9(66.3) listed 3221226.0 below 576.1 = 8.70 SE chi2/dof 0.02
+  energy_rs1_n20000_s21.log 529569.5 52.6
+  energy_rs1_n2000_s12.log 529696.4 89.1
+  energy_rs1_n2000_s13.log 529677.4 151.1
+  energy_rs1_n2000_s14.log 529429.8 138.1
+  energy_rs1_n2000_s5.log 529591.0 120.4
+  energy_rs1_n2000_s6.log 529601.2 129.0
+  energy_rs1_n2000_s7.log 529500.1 149.7
+  energy_rs1_n2000_s8.log 529586.8 190.8
+  energy_rs1_n2000_s9.log 529917.8 169.4
+1 n=9 combined 529601.6(34.9) listed 529730.0 below 128.4 = 3.68 SE chi2/dof 0.91
+  energy_rs2_n20000_s21.log -14162.3 23.1
+  energy_rs2_n2000_s12.log -14010.2 103.0
+  energy_rs2_n2000_s13.log -14164.1 80.4
+  energy_rs2_n2000_s14.log -14017.5 62.2
+  energy_rs2_n2000_s5.log -14142.0 80.1
+  energy_rs2_n2000_s6.log -14262.3 94.4
+  energy_rs2_n2000_s7.log -14116.3 86.4
+  energy_rs2_n2000_s8.log -13964.1 67.5
+  energy_rs2_n2000_s9.log -14114.9 76.5
+2 n=9 combined -14130.4(17.8) listed -14046.0 below 84.4 = 4.76 SE chi2/dof 1.86

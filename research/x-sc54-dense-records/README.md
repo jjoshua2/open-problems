@@ -106,3 +106,20 @@ Packaged with qmbl-heg3d-pair-amplitude (copied to theory/qmbl-heg3d-pair-amplit
 Verifier score not started: another agent's op_verify score (sc_19 polarized rs 1) was running at 09:34-09:38, and scores run one at a time.
 
 Short damped refit of the rs 0.5 theory state with Claude's trainer (ranges 74 74 12 12 7 4, all groups, damp 0.5, 2 steps, 4,000 samples) started 09:31, still running at 09:40; output refit/sc54_rs.txt and refit/sc54_rs.log in /workspace/x_sc54_dense/theory_eval (the script's file names lost the rs tag; fixed copy not yet made).
+
+## Checkpoint 2026-12-24 10:16 EST (Hubbard): theory states with more samples
+Energies in uHa/e, own sampling with Claude's engine, ranges 74 74 12 12 7 4. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8). Logs and combination in theory/eval/ (combined_all.txt).
+
+The 20,000-sample runs (seed 21) finished: rs 0.5 3220657(79), rs 1 529569(53), rs 2 -14162(23). The rs 2 run reports spread 6.35 of the linear factor (1+P), against 0.14-0.34 in the 2,000-sample runs; its energy agrees with the others.
+Four more 2,000-sample runs (seeds 9, 12, 13, 14) for rs 1 and rs 2.
+Inverse-variance combination of all runs:
+| rs | runs | combined | vs listed | chi2/dof |
+|---|---:|---:|---:|---:|
+| 0.5 | 5 | 3220650(66) | 576 below, 8.7 SE | 0.02 |
+| 1 | 9 | 529602(35) | 128 below, 3.7 SE | 0.91 |
+| 2 | 9 | -14130(18) | 84 below, 4.8 SE | 1.86 |
+Crowded-start checks (0.3, 0.15) from the previous checkpoint remain clean for all three.
+
+rs 0.5 damped refit with Claude's trainer (2 steps, 4,000 samples, damp 0.5, 620 parameters): step 0 E 3220431(149), step 1 E 3220487(174), forecast gains 5 and 3 uHa/e per step, step scale 0.10. No improvement visible; the final evaluation step had not finished at 10:16. Saved state after step 0: theory/eval/refit/sc54_rs0.5_refit_after_step0.txt (the running job writes refit/sc54_rs.txt). The filename bug in refit_theory.sh is fixed.
+
+Verifier: another agent's v1.14.3 score (sc_19 polarized rs 1) ran throughout, at 12,288 of 65,536 samples at 10:08, about 7.5 min per 1,024 samples. theory/verify/queue.sh waits until no op_verify score runs, then scores rs 0.5, 1, 2 one at a time with theory/verify/score.sh (seed 1); log theory/verify/queue.log.
