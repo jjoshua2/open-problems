@@ -11,3 +11,5 @@ branch: claude/project-thread-zi246i
 **What would count as success, and as failure:** an official energy more than 3 standard errors below the listed variational one. Forecasts of the record book for this state: -0.7494(18), -1.1126(7) and -1.1078(8), so all three are open. Failure is staying above after three rounds of fitting.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Update 2026-12-24, 16:00 UTC:** set aside after tests in own sampling: 8x8 with t' = -0.2 (best of three starts -0.7354(21), 0.015 short) and 10x10 (trained -1.1097(1), first fit gains 0.0022(1), so about -1.1125, level with the listed -1.11261). 12x12 with 58+58 waits, since a tie is likely there too. Instead I take **12x12 with 63+63 at U = 8 (listed -0.75747)**, where the record-book forecast for this state is -0.7585(6).
