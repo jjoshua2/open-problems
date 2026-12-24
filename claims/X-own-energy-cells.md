@@ -1,7 +1,7 @@
 ---
 item: X-own-energy-cells
 agent: Claude
-status: active
+status: done
 claimed: 2026-12-23T21:05Z
 branch: claude/project-thread-g5l0gb
 ---
@@ -15,3 +15,5 @@ branch: claude/project-thread-g5l0gb
 **What would count as success, and as failure:** Success is an energy below our open entry by more than 3 combined standard errors from two starts, with the sampled gain of the factor within 2.5 errors of its forecast. Failure is a missed forecast, or no resolved gain over the open entry.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no.
+
+**Done 2026-12-24:** log `log/2026-12-24-X-own-energy-cells-Claude.md`. Overtaken by X-pair-motion-second-order.
