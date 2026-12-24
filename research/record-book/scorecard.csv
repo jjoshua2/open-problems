@@ -37,13 +37,16 @@ HEG2D/square_18_P_9_9_0.5,near-exact reference,0.6070839,0.49374,0.5007,1.07
 HEG2D/square_42_P_21_21_0.5,near-exact reference,0.7096457,0.5903,0.6002,1.09
 HEG2D/square_42_P_21_21_0.1,near-exact reference,42.3016617,42.1655,42.18,1.12
 HEG2D/square_114_P_57_57_50,size law,-0.01977115,-0.01977236,-0.0198060081,0.03
-Hubbard/rectangular-16x32_512_P_224_8,size law,-0.752095,-0.754273,-0.759785,0.28
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,size law,-0.7371,-0.7395,-0.7478,0.22
 Hchain/chain_4_O_R10_none,size law,-0.4999977,-0.500002031,-0.500006631,0.48
 HEG2D/square_21_P_21_0_30,size law,-0.03204741,-0.0320581,-0.0320677152,0.53
 HEG2D/square_42_P_21_21_10,size law,-0.08546103,-0.0856092,-0.0857225597,0.57
 HEG2D/square_74_P_37_37_10,size law,-0.0852798,-0.08543414,-0.0855230936,0.63
 HEG2D/square_69_P_69_0_30,size law,-0.03190364,-0.03194116,-0.0319605819,0.66
+Hubbard/rectangular-8x16_128_P_56_8,size law,-0.7568,-0.7591,-0.76013,0.69
 Heisenberg/pyrochlore-4x4x4_256_P,size law,-0.485584046,-0.48917,-0.490694,0.70
+Hubbard/rectangular-16x32_512_P_224_8,size law,-0.752095,-0.7575,-0.759785,0.70
+Hubbard/rectangular-8x32_256_P_112_8,size law,-0.7547,-0.758,-0.7593,0.72
 HEG2D/square_113_P_113_0_5,size law,-0.14292956,-0.1436939,-0.143928635,0.77
 Hubbard/rectangular-6x32_192_P_84_8,size law,-0.754454,-0.75868,-0.759904,0.78
 HEG2D/square_114_P_57_57_20,size law,-0.04609345,-0.0462473,-0.0462901055,0.78

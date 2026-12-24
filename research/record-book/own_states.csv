@@ -7,3 +7,7 @@ Hubbard/rectangular-6x32_192_P_84_8,"conditioned backflow, response",-0.75868,"c
 Hubbard/square_144_P_60_10,conditioned backflow,-0.75983,log/2026-12-24-X-hubbard-12x12-sixth-holes-CLAUDE.md
 Hubbard/square_144_P_60_15,conditioned backflow,-0.66382,log/2026-12-24-X-hubbard-12x12-sixth-holes-CLAUDE.md
 Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,conditioned backflow,-0.7395,"claims/X-hubbard-wide-cells.md, about"
+Hubbard/rectangular-8x16_128_P_56_8,"conditioned backflow, response",-0.7591,"thread Extend Hubbard records to wider cells, own sampling, 2026-12-24 04:26 UTC"
+Hubbard/rectangular-8x32_256_P_112_8,"conditioned backflow, response",-0.7580,"thread Extend Hubbard records to wider cells, own sampling, 2026-12-24 04:26 UTC"
+Hubbard/rectangular-16x32_512_P_224_8,"conditioned backflow, response",-0.7575,"thread Extend Hubbard records to wider cells, own sampling, 2026-12-24 04:26 UTC"
+Hubbard/rectangular-16x32_512_P_224_8,conditioned backflow,-0.754273,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, reduced verifier run"

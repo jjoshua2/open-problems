@@ -2,9 +2,10 @@
 
 Every variational energy E of a method in a cell is written as E = X + S (C - X): X is the exact energy, C the energy of a state without correlation (mean field for the
 Hubbard model, best classical order for the magnets) and S the share of the correlation energy that the method misses. All cells of a family are fitted at once. The
-exact energies are unknowns, held to the known value where there is one. ln S is a sum of random parts:
+exact energies are unknowns, held to the known value where there is one, and to each other in periodic cells with the same couplings and holes, where they hardly
+change with size. ln S is a sum of random parts:
     ansatz, paper          what the method misses everywhere
-    cell, smooth, size     how hard the cell is: its own part, a part that is smooth in the couplings, and one that grows with ln(sites)
+    cell, smooth, size     how hard the cell is: its own part, a part that is smooth in the couplings, and one that goes with 1/sites
     paper x size           methods lose accuracy with size at different speeds
     paper near             one paper's method in neighbouring cells
     rest                   Student distribution, so outliers count less
@@ -12,7 +13,7 @@ The published variances v enter in the same way through ln((E - X) / v), with pa
 maximum likelihood (Laplace approximation) and kept in shares_spread.csv.
 
     python3 method_shares.py          targets for all cells: method_shares.csv, cell_difficulty.csv, method_forecasts.csv
-    python3 method_shares.py test     leave each known cell out in turn: shares_test.csv
+    python3 method_shares.py test     forecast every known cell without its own value, and without all values at its couplings: shares_test.csv
     python3 method_shares.py blind    forecast our own finished Hubbard states from three of them and all published energies: shares_blind.csv
     python3 method_shares.py learn    fit the spreads again (a minute per family)
 """
@@ -29,7 +30,6 @@ FAMILIES = {'Hubbard': 30, 'J1J2': 36}                        # smallest cell us
 UNIT = {'Hubbard': 1., 'J1J2': 4.}                            # rows of the magnets use Pauli matrices, targets.csv uses S.S
 FIXED_NODE = {'FN-GFMC', 'LR-DMC', 'FN-DMC', 'GFMC'}          # upper bounds too
 SKIP = {'ED', 'VQE', 'HF', 'UHF', 'GHF'}
-ALONE = 2.                                                    # error factor where only one kind of state was tried, because it may sit in the wrong order (blind test on 24 of our states)
 read = lambda name: list(csv.DictReader(open(name)))
 MEANFIELD = {r['instance_id']: float(r['mean_field']) for r in read('uhf.csv')}
 TARGET = {r['instance_id']: r for r in read('data/targets.csv') if r['rule'] != 'method shares'}
@@ -111,13 +111,16 @@ def place(i):
     return i.split('/')[1].split('_')[0].split('-')[0], (p['J2'] / .08,)
 
 
+couplings = lambda i: (place(i)[0], *np.round(place(i)[1], 2))
+
+
 def smooth(cells, others):
     P = [place(i) for i in others]
     return np.array([[(a == b) * math.exp(-.5 * sum((x - y) ** 2 for x, y in zip(u, v))) for b, v in P] for a, u in (place(i) for i in cells)])
 
 
 same = lambda a, b: np.array([[float(x == y) for y in b] for x in a])
-size = lambda cells: np.array([math.log(sites(i) / 100) for i in cells])
+size = lambda cells: np.array([1 - 100 / sites(i) for i in cells])       # what a method misses levels off with size: far more likely than growth with ln(sites)
 
 
 def parts(m, c, m2, c2):
@@ -125,6 +128,27 @@ def parts(m, c, m2, c2):
     A, P = same([a[:2] for a in m], [a[:2] for a in m2]), same(m, m2)
     a, b, near = size(c), size(c2), smooth(c, c2)
     return [A, P, same(c, c2), near, np.outer(a, b), P * np.outer(a, b), P * near * np.exp(-.5 * np.subtract.outer(a, b) ** 2)]
+
+
+def tied(cells):
+    """precision matrix and shift that hold the exact energies of periodic cells with the same couplings and holes together: X - s C = e - a / w^3 + rest.
+    e is free, w is the width of the cell, a is normal, and s takes out the shell effects at weak coupling. The numbers are the most likely ones for all energies"""
+    P, shift, group = np.zeros((len(cells),) * 2), np.zeros(len(cells)), {}
+    for k, i in enumerate(cells):
+        if i.split('/')[1].split('_')[2] in ('P', 'PA'):
+            group.setdefault(couplings(i), []).append(k)
+    for g in group.values():
+        if len(g) < 2: continue
+        n = np.array([sites(cells[k]) for k in g]); v = np.array([min(width(cells[k]), m ** .5) for k, m in zip(g, n)]) ** -3.; u = par(cells[g[0]]).get('U')
+        bc = [cells[k].split('/')[1].split('_')[2] for k in g]; doped = u and abs(place(cells[g[0]])[1][1]) > .01
+        if u: mean, spread, s = .7, .4 * (1 + (4 / u) ** 3), 1 / (1 + (u / 6) ** 4)
+        else:                                                 # measured from 6x6 on. The stripe order beyond J2 = 0.6 has a far larger size effect than the Neel order
+            mean = 4 * (np.interp(par(cells[g[0]])['J2'], (.5, .55, .6, .65, 1, 1.5), (1.5, 2, 3.8, 3.3, 4.9, 8)) if place(cells[g[0]])[0] == 'square' else .8)
+            spread, s = .2 * mean, 0
+        V = spread ** 2 * (same(bc, bc) + .25 * np.eye(len(g))) * np.outer(v, v) + np.diag((.15 / n) ** 2 * bool(doped) + 1e-10)
+        Vi = np.linalg.inv(V); one = Vi.sum(0)
+        P[np.ix_(g, g)] = Vi - np.outer(one, one) / one.sum(); shift[g] = mean * v - s * np.array([uncorrelated(cells[k]) for k in g])
+    return P, shift
 
 
 class Shares:
@@ -145,6 +169,7 @@ class Shares:
         self.known = np.array([r is not None for r in ref])
         self.x0 = np.array([r[0] if r else 0. for r in ref]); self.sx = np.array([max(r[1], 2e-5 * abs(r[0])) if r else 1. for r in ref])
         self.K = parts(self.m, self.c, self.m, self.c); s = np.ix_(self.q, self.q); self.Kv = [self.K[0][s], self.K[3][s]]
+        self.P, self.shift = tied(self.cells)
         self.n = len(rows); self.trust = np.ones(self.n + len(self.q)); self.spread = np.array(self.START if spread is None else spread, float)
         # ln of the distance of X below the best state
         self.u = np.log(np.where(self.known, np.maximum(self.best - self.x0, .5 * self.sx), .01 * (self.C - self.best))) if start is None else start.copy()
@@ -171,16 +196,16 @@ class Shares:
 
         def f(u):
             d, X, up, full, y = self.data(u); Ay = A @ y; e = d[self.k]
-            slope = np.concatenate([e / up - e / full, (e / up)[self.q]]); z = np.where(self.known, (X - self.x0) / self.sx, 0)
-            return (.5 * y @ Ay + np.log(up).sum() - u.sum() + .5 * (z * z).sum(),
-                    np.bincount(kk, slope * Ay, n) + np.bincount(self.k, e / up, n) - 1 - z * d / self.sx)
+            slope = np.concatenate([e / up - e / full, (e / up)[self.q]]); z = np.where(self.known, (X - self.x0) / self.sx, 0); t = X + self.shift; Pt = self.P @ t
+            return (.5 * y @ Ay + np.log(up).sum() - u.sum() + .5 * (z * z).sum() + .5 * t @ Pt,
+                    np.bincount(kk, slope * Ay, n) + np.bincount(self.k, e / up, n) - 1 - z * d / self.sx - Pt * d)
         r = minimize(f, self.u, jac=True, method='L-BFGS-B', bounds=[(-16, 0)] * n, options=dict(maxiter=400, maxcor=30, ftol=1e-11, gtol=1e-5))
         return r.x, r.fun
 
     def curvature(self, u, A):
         d, X, up, full, y = self.data(u); e = d[self.k]; n, N = len(self.cells), len(y); q = e / up
         J = np.zeros((N, n)); J[np.arange(self.n), self.k] = q - e / full; J[np.arange(self.n, N), self.k[self.q]] = q[self.q]
-        return J.T @ A @ J + np.diag(np.where(self.known, (d / self.sx) ** 2, 0) + np.maximum(np.bincount(self.k, q * (1 - q), n), 0) + 1e-6)
+        return J.T @ A @ J + d[:, None] * self.P * d + np.diag(np.where(self.known, (d / self.sx) ** 2, 0) + np.maximum(np.bincount(self.k, q * (1 - q), n), 0) + 1e-6)
 
     def loss(self, t):
         A, det = self.inverse(np.exp(t)); u, value = self.solve(A)
@@ -203,7 +228,7 @@ class Shares:
         self.y = y[:self.n]; self.X = self.best - np.exp(self.u); self.cov = np.linalg.inv(self.curvature(self.u, A))
         kinds = [set() for _ in self.cells]
         for m, k in zip(self.m, self.k): kinds[k].add(m[1])
-        self.kinds = np.array([len(s) for s in kinds]); g = np.where((self.kinds == 1) & ~self.known, ALONE, 1.); self.cov *= np.outer(g, g)
+        self.kinds = np.array([len(s) for s in kinds])
 
     def error(self, k):
         """half the width between the 16% and 84% points of X"""
@@ -250,21 +275,24 @@ def learn(names):
 
 
 def test(names):
+    """forecast the known cells: each one hidden alone, then together with all cells of the same couplings and holes"""
     out = []
     for name in names:
-        cells = cells_of(name); full = Shares(cells, spreads().get(name)); z, part, wide = [], [], []
-        for i in full.cells:
-            if not reference(i): continue
-            (r, sr, kind), c, k = reference(i), uncorrelated(i), full.at[i]; b = full.best[k]
-            if b - r < 2 * sr or (b - r) / (c - r) < 1e-3: continue                      # the best state is already exact within the error
-            h = Shares(cells, full.spread, (i,), full.u); x, s = h.X[k], h.error(k)
-            z.append((x - r) / math.hypot(s, sr)); part.append((b - x) / (b - r)); wide.append(s / (c - r)); u = UNIT[name]
-            out.append([i, *('%.6f' % (v / u) for v in (b, r, sr, x, s)), '%.2f' % z[-1], '%.2f' % part[-1], len(energies(i)), kind])
-        z = np.array(z)
-        print('%s: %d known cells left out in turn, %.0f%% within one error, %.0f%% within two, rms %.2f errors; forecast room / true room: median %.2f, 68%% between %.2f and %.2f; '
-              'typical error %.2f%% of the correlation energy' % (name, len(z), 100 * (abs(z) < 1).mean(), 100 * (abs(z) < 2).mean(), (z ** 2).mean() ** .5,
-                                                                  *np.quantile(part, (.5, .16, .84)), 100 * np.median(wide)))
-    write('shares_test.csv', 'instance_id,best_energy,known,known_sigma,forecast,forecast_sigma,off_in_sigma,room_over_true_room,methods,kind_of_reference', out)
+        cells = cells_of(name); full = Shares(cells, spreads().get(name))
+        for way in 'cell', 'couplings':
+            z, part, wide = [], [], []
+            for i in full.cells:
+                if not reference(i): continue
+                (r, sr, kind), c, k = reference(i), uncorrelated(i), full.at[i]; b = full.best[k]
+                if b - r < 2 * sr or (b - r) / (c - r) < 1e-3: continue                  # the best state is already exact within the error
+                h = Shares(cells, full.spread, [i] if way == 'cell' else [j for j in full.cells if couplings(j) == couplings(i)], full.u); x, s = h.X[k], h.error(k)
+                z.append((x - r) / math.hypot(s, sr)); part.append((b - x) / (b - r)); wide.append(s / (c - r)); u = UNIT[name]
+                out.append([i, way, *('%.6f' % (v / u) for v in (b, r, sr, x, s)), '%.2f' % z[-1], '%.2f' % part[-1], len(energies(i)), kind])
+            z = np.array(z)
+            print('%s, %d known cells, %s hidden: %d within one error, %d within two, rms %.2f errors; forecast room / true room: median %.2f, 68%% between %.2f and %.2f; '
+                  'typical error %.2f%% of the correlation energy' % (name, len(z), way, (abs(z) < 1).sum(), (abs(z) < 2).sum(), (z ** 2).mean() ** .5,
+                                                                      *np.quantile(part, (.5, .16, .84)), 100 * np.median(wide)))
+    write('shares_test.csv', 'instance_id,hidden,best_energy,known,known_sigma,forecast,forecast_sigma,off_in_sigma,room_over_true_room,methods,kind_of_reference', out)
 
 
 def blind():

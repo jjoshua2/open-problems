@@ -1,177 +1,177 @@
 instance_id,recipe,listed,forecast,sigma,chance_to_beat_listed,reached
-Hubbard/rectangular-16x32_512_P_224_8,conditioned backflow,-0.75070,-0.75437,0.00084,1.00,-0.75427
-Hubbard/rectangular-6x32_192_P_84_8,conditioned backflow,-0.74830,-0.75458,0.00096,1.00,-0.75445
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,conditioned backflow,-0.62060,-0.62626,0.00084,1.00,-0.62623
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,conditioned backflow,-0.61870,-0.62687,0.00083,1.00,-0.62680
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,conditioned backflow,-0.61900,-0.62871,0.00073,1.00,-0.62865
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,conditioned backflow,-0.62020,-0.62981,0.00066,1.00,-0.62980
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,conditioned backflow,-0.62200,-0.63169,0.00061,1.00,-0.63166
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,conditioned backflow,-0.62400,-0.63428,0.00058,1.00,-0.63429
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,conditioned backflow,-0.62600,-0.63571,0.00049,1.00,-0.63574
-Hubbard/rectangular-6x48_288_P_120_8,conditioned backflow,-0.82189,-0.82576,0.00076,1.00,-0.82606
-Hubbard/rectangular-6x48_288_P_126_12,conditioned backflow,-0.62668,-0.63157,0.00075,1.00,-0.63156
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,conditioned backflow,-0.61470,-0.62326,0.00090,1.00,-0.62332
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,conditioned backflow,-0.61130,-0.62464,0.00100,1.00,-0.62463
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,conditioned backflow,-0.61180,-0.62695,0.00086,1.00,-0.62704
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,conditioned backflow,-0.61350,-0.62864,0.00075,1.00,-0.62865
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,conditioned backflow,-0.61620,-0.63024,0.00068,1.00,-0.63029
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,conditioned backflow,-0.62020,-0.63344,0.00062,1.00,-0.63345
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,conditioned backflow,-0.62610,-0.63574,0.00044,1.00,-0.63574
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,conditioned backflow,-0.63090,-0.63698,0.00068,1.00,-0.63695
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,conditioned backflow,-0.63750,-0.64302,0.00073,1.00,-0.64321
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,conditioned backflow,-0.64640,-0.65004,0.00059,1.00,-0.65000
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,conditioned backflow,-0.65620,-0.65938,0.00057,1.00,-0.65936
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,conditioned backflow,-0.66690,-0.67004,0.00062,1.00,-0.67002
-Hubbard/rectangular-6x48_288_P_126_8,conditioned backflow,-0.74910,-0.75402,0.00080,1.00,-0.75435
-Hubbard/rectangular-6x48_288_P_132_8,conditioned backflow,-0.67303,-0.67958,0.00081,1.00,-0.68001
-Hubbard/rectangular-6x64_384_P_168_8,conditioned backflow,-0.74820,-0.75425,0.00081,1.00,-0.75419
-Hubbard/rectangular-6x16_96_P_42_8,"conditioned backflow, response",-0.75781,-0.75934,0.00017,1.00,-0.75935
-Hubbard/rectangular-6x32_192_P_84_8,"conditioned backflow, response",-0.74830,-0.75865,0.00019,1.00,-0.75868
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,"conditioned backflow, response",-0.62060,-0.62941,0.00160,1.00,
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,"conditioned backflow, response",-0.61870,-0.62997,0.00177,1.00,
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,"conditioned backflow, response",-0.61900,-0.63107,0.00182,1.00,
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,"conditioned backflow, response",-0.62020,-0.63186,0.00157,1.00,
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,"conditioned backflow, response",-0.62200,-0.63355,0.00151,1.00,
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,"conditioned backflow, response",-0.62400,-0.63604,0.00144,1.00,
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,"conditioned backflow, response",-0.62600,-0.63737,0.00138,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,"conditioned backflow, response",-0.61470,-0.62660,0.00188,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,"conditioned backflow, response",-0.61130,-0.62803,0.00222,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,"conditioned backflow, response",-0.61180,-0.62973,0.00216,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,"conditioned backflow, response",-0.61350,-0.63101,0.00199,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,"conditioned backflow, response",-0.61620,-0.63229,0.00176,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,"conditioned backflow, response",-0.62020,-0.63525,0.00163,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,"conditioned backflow, response",-0.62610,-0.63722,0.00140,1.00,
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,"conditioned backflow, response",-0.63090,-0.63944,0.00133,1.00,
-Hubbard/rectangular-6x48_288_P_126_8,"conditioned backflow, response",-0.74910,-0.75746,0.00127,1.00,
-Hubbard/rectangular-6x48_288_P_132_8,"conditioned backflow, response",-0.67303,-0.68216,0.00138,1.00,
-Hubbard/square_256_P_112_8_t12_-0.1,"conditioned backflow, response",-0.73700,-0.74696,0.00515,1.00,
-Hubbard/square_64_P_25_8,"conditioned backflow, response",-0.91483,-0.91919,0.00148,1.00,
-Hubbard/square_64_P_28_4,"conditioned backflow, response",-1.01391,-1.01711,0.00096,1.00,
-Hubbard/square_256_P_112_8_t12_-0.1,conditioned backflow,-0.73700,-0.74293,0.00428,0.99,
-Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,"conditioned backflow, response",-0.74340,-0.74760,0.00348,0.99,
-Hubbard/rectangular-6x48_288_P_120_8,"conditioned backflow, response",-0.82189,-0.82894,0.00133,0.99,
-Hubbard/rectangular-6x48_288_P_126_12,"conditioned backflow, response",-0.62668,-0.63449,0.00127,0.99,
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,"conditioned backflow, response",-0.63750,-0.64559,0.00143,0.99,
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,"conditioned backflow, response",-0.64640,-0.65206,0.00130,0.99,
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,"conditioned backflow, response",-0.65620,-0.66135,0.00157,0.99,
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,"conditioned backflow, response",-0.66690,-0.67193,0.00163,0.99,
-Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,"conditioned backflow, response",-0.74270,-0.74747,0.00363,0.99,
-Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,"conditioned backflow, response",-0.74560,-0.74997,0.00349,0.99,
-Hubbard/rectangular-8x16_128_P_56_8,"conditioned backflow, response",-0.75680,-0.75891,0.00079,0.99,
-Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,"conditioned backflow, response",-0.74190,-0.74611,0.00178,0.99,
-Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,"conditioned backflow, response",-0.74210,-0.74678,0.00338,0.99,
-Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,"conditioned backflow, response",-0.74330,-0.74796,0.00355,0.99,
-Hubbard/square_288_P_120_6,"conditioned backflow, response",-0.91859,-0.92893,0.01130,0.99,
-Hubbard/square_64_P_25_4,"conditioned backflow, response",-1.13048,-1.13193,0.00054,0.99,
-Hubbard/rectangular-6x64_384_P_168_8,"conditioned backflow, response",-0.74820,-0.75701,0.00151,0.98,
-Hubbard/rectangular-8x24_192_P_84_8,"conditioned backflow, response",-0.75460,-0.75757,0.00226,0.98,
-Hubbard/square_144_P_60_10,"conditioned backflow, response",-0.76179,-0.76473,0.00169,0.98,
-Hubbard/square_256_P_112_8_t12_-0.3,"conditioned backflow, response",-0.73752,-0.74644,0.00864,0.98,
-Hubbard/square_64_P_28_8,"conditioned backflow, response",-0.75320,-0.75531,0.00081,0.98,
-Hubbard/rectangular-12x16_192_P_84_8,"conditioned backflow, response",-0.75620,-0.75849,0.00172,0.97,
-Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,"conditioned backflow, response",-0.74400,-0.74840,0.00353,0.97,
-Hubbard/rectangular-8x32_256_P_112_8,"conditioned backflow, response",-0.75470,-0.75823,0.00244,0.97,
-Hubbard/square_144_P_60_6,"conditioned backflow, response",-0.92516,-0.92851,0.00436,0.97,
-Hubbard/square_288_P_120_4,"conditioned backflow, response",-1.07256,-1.07874,0.00996,0.97,
-Hubbard/rectangular-16x32_512_P_224_8,"conditioned backflow, response",-0.75070,-0.75701,0.00192,0.96,
-Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,"conditioned backflow, response",-0.74230,-0.74668,0.00348,0.96,
-Hubbard/square_144_P_63_8,"conditioned backflow, response",-0.75747,-0.75902,0.00089,0.96,
-Hubbard/square_288_P_120_2,"conditioned backflow, response",-1.29563,-1.29934,0.00811,0.96,
-Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,conditioned backflow,-0.73710,-0.73987,0.00129,0.95,-0.73950
-Hubbard/square_288_P_120_6,conditioned backflow,-0.91859,-0.92611,0.01045,0.95,
-Hubbard/square_144_P_60_15,"conditioned backflow, response",-0.66690,-0.66908,0.00188,0.95,
-Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,"conditioned backflow, response",-0.74200,-0.74659,0.00205,0.94,
-Hubbard/square_144_P_63_8_t12_-0.2,"conditioned backflow, response",-0.74425,-0.74632,0.00106,0.93,
-Hubbard/square_144_P_60_4,"conditioned backflow, response",-1.07510,-1.07724,0.00404,0.92,
-Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,"conditioned backflow, response",-0.73710,-0.74400,0.00312,0.91,
-Hubbard/square_144_P_60_2,"conditioned backflow, response",-1.29500,-1.29605,0.00233,0.91,
-Hubbard/square_288_P_120_4,conditioned backflow,-1.07256,-1.07714,0.00919,0.87,
-Hubbard/square_144_P_58_4,"conditioned backflow, response",-1.10765,-1.10827,0.00071,0.87,
-Hubbard/square_256_P_112_8_t12_-0.3,conditioned backflow,-0.73752,-0.74211,0.00719,0.84,
-Hubbard/square_400_P_175_8_t12_-0.2,"conditioned backflow, response",-0.74382,-0.74616,0.00246,0.84,
-Hubbard/square_100_P_40_4,"conditioned backflow, response",-1.11261,-1.11303,0.00049,0.83,
-Hubbard/square_288_P_120_2,conditioned backflow,-1.29563,-1.29820,0.00725,0.82,
-Hubbard/rectangular-4x24_96_P_40_4,"conditioned backflow, response",-1.07872,-1.07976,0.00297,0.81,
-Hubbard/rectangular-14x16_224_P_98_8,"conditioned backflow, response",-0.75830,-0.75893,0.00084,0.79,
-Hubbard/square_256_P_116_8,"conditioned backflow, response",-0.70135,-0.70209,0.00081,0.79,
-Hubbard/square_64_P_28_8_t12_-0.2,"conditioned backflow, response",-0.75058,-0.75176,0.00136,0.79,
-Hubbard/square_256_P_114_8,"conditioned backflow, response",-0.73038,-0.73125,0.00089,0.78,
-Hubbard/square_256_P_113_8,"conditioned backflow, response",-0.74455,-0.74525,0.00094,0.77,
-Hubbard/square_256_P_117_8,"conditioned backflow, response",-0.68678,-0.68749,0.00106,0.77,
-Hubbard/square_256_P_118_8,"conditioned backflow, response",-0.67215,-0.67280,0.00103,0.77,
-Hubbard/square_256_P_111_8,"conditioned backflow, response",-0.77196,-0.77270,0.00100,0.75,
-Hubbard/square_256_P_120_8,"conditioned backflow, response",-0.64053,-0.64110,0.00096,0.75,
-Hubbard/square_256_P_108_8,"conditioned backflow, response",-0.81198,-0.81251,0.00103,0.73,
-Hubbard/square_256_P_115_8,"conditioned backflow, response",-0.71584,-0.71641,0.00090,0.73,
-Hubbard/square_64_P_22_4,"conditioned backflow, response",-1.18514,-1.18533,0.00036,0.72,
-Hubbard/square_256_P_106_8,"conditioned backflow, response",-0.83788,-0.83841,0.00115,0.71,
-Hubbard/square_256_P_109_8,"conditioned backflow, response",-0.79896,-0.79941,0.00092,0.71,
-Hubbard/square_256_P_110_8,"conditioned backflow, response",-0.78530,-0.78581,0.00078,0.71,
-Hubbard/square_64_P_14_4,"conditioned backflow, response",-1.07148,-1.07161,0.00033,0.69,
-Hubbard/square_576_P_252_8_t12_-0.2,"conditioned backflow, response",-0.74585,-0.74700,0.00312,0.68,
-Hubbard/square_256_P_114_6,"conditioned backflow, response",-0.84058,-0.84085,0.00080,0.63,
-Hubbard/square_256_P_112_6,"conditioned backflow, response",-0.86592,-0.86615,0.00079,0.61,
-Hubbard/rectangular-8x32_256_P_112_8,conditioned backflow,-0.75470,-0.75502,0.00157,0.57,
-Hubbard/square_144_P_60_4,conditioned backflow,-1.07510,-1.07539,0.00352,0.56,
-Hubbard/square_64_P_25_8,conditioned backflow,-0.91483,-0.91512,0.00262,0.56,
-Hubbard/square_64_P_28_4,conditioned backflow,-1.01391,-1.01412,0.00208,0.56,
-Hubbard/square_144_P_60_6,conditioned backflow,-0.92516,-0.92552,0.00362,0.54,
-Hubbard/square_256_P_112_8_t12_-0.2,"conditioned backflow, response",-0.74660,-0.74662,0.00149,0.51,
-Hubbard/square_144_P_60_2,conditioned backflow,-1.29500,-1.29502,0.00181,0.50,
-Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,conditioned backflow,-0.74560,-0.74512,0.00314,0.44,
-Hubbard/square_1024_P_448_8_t12_-0.2,"conditioned backflow, response",-0.74760,-0.74706,0.00510,0.44,
-Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,conditioned backflow,-0.74400,-0.74348,0.00291,0.43,
-Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,conditioned backflow,-0.74210,-0.74165,0.00300,0.43,
-Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,conditioned backflow,-0.74340,-0.74289,0.00296,0.42,
-Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,conditioned backflow,-0.74270,-0.74226,0.00305,0.42,
-Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,conditioned backflow,-0.74330,-0.74263,0.00313,0.42,
-Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,conditioned backflow,-0.74230,-0.74172,0.00281,0.42,
-Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,conditioned backflow,-0.74200,-0.74148,0.00276,0.41,
-Hubbard/square_256_P_114_4,"conditioned backflow, response",-1.00849,-1.00836,0.00077,0.40,
-Hubbard/square_64_P_25_4,conditioned backflow,-1.13048,-1.13018,0.00138,0.39,
-Hubbard/square_1024_P_448_8,"conditioned backflow, response",-0.75873,-0.75808,0.00357,0.39,
-Hubbard/rectangular-8x24_192_P_84_8,conditioned backflow,-0.75460,-0.75412,0.00132,0.38,
-Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,conditioned backflow,-0.74190,-0.74108,0.00268,0.37,
-Hubbard/square_256_P_112_4,"conditioned backflow, response",-1.02916,-1.02901,0.00063,0.37,
-Hubbard/square_256_P_112_8,"conditioned backflow, response",-0.76011,-0.75976,0.00100,0.34,
-Hubbard/rectangular-4x24_96_P_40_4,conditioned backflow,-1.07872,-1.07785,0.00253,0.33,
-Hubbard/rectangular-4x16_64_P_28_8,"conditioned backflow, response",-0.76645,-0.76613,0.00074,0.33,
-Hubbard/rectangular-12x16_192_P_84_8,conditioned backflow,-0.75620,-0.75513,0.00111,0.18,
-Hubbard/square_256_P_120_8,conditioned backflow,-0.64053,-0.63939,0.00115,0.13,
-Hubbard/square_144_P_58_4,conditioned backflow,-1.10765,-1.10643,0.00126,0.12,
-Hubbard/square_400_P_175_8_t12_-0.2,conditioned backflow,-0.74382,-0.74174,0.00197,0.12,
-Hubbard/square_144_P_60_10,conditioned backflow,-0.76179,-0.76007,0.00113,0.07,-0.75983
-Hubbard/square_256_P_118_8,conditioned backflow,-0.67215,-0.67079,0.00125,0.07,
-Hubbard/rectangular-8x16_128_P_56_8,conditioned backflow,-0.75680,-0.75539,0.00104,0.06,
-Hubbard/square_64_P_14_4,conditioned backflow,-1.07148,-1.07055,0.00096,0.06,
-Hubbard/square_144_P_63_8_t12_-0.2,conditioned backflow,-0.74425,-0.74130,0.00231,0.05,
-Hubbard/square_64_P_22_4,conditioned backflow,-1.18514,-1.18404,0.00098,0.05,
-Hubbard/square_100_P_40_4,conditioned backflow,-1.11261,-1.11100,0.00131,0.04,
-Hubbard/square_256_P_117_8,conditioned backflow,-0.68678,-0.68522,0.00114,0.04,
-Hubbard/square_144_P_63_8,conditioned backflow,-0.75747,-0.75535,0.00113,0.03,
-Hubbard/square_64_P_28_8,conditioned backflow,-0.75320,-0.75068,0.00176,0.03,
-Hubbard/square_144_P_60_15,conditioned backflow,-0.66690,-0.66415,0.00128,0.02,-0.66382
-Hubbard/square_1024_P_448_8_t12_-0.2,conditioned backflow,-0.74760,-0.74270,0.00304,0.01,
-Hubbard/square_256_P_106_8,conditioned backflow,-0.83788,-0.83438,0.00180,0.01,
-Hubbard/square_256_P_115_8,conditioned backflow,-0.71584,-0.71400,0.00105,0.01,
-Hubbard/square_256_P_116_8,conditioned backflow,-0.70135,-0.69962,0.00102,0.01,
-Hubbard/square_576_P_252_8_t12_-0.2,conditioned backflow,-0.74585,-0.74227,0.00211,0.01,
-Hubbard/square_64_P_28_8_t12_-0.2,conditioned backflow,-0.75058,-0.74489,0.00401,0.01,
-Hubbard/rectangular-14x16_224_P_98_8,conditioned backflow,-0.75830,-0.75567,0.00099,0.00,
-Hubbard/rectangular-4x16_64_P_28_8,conditioned backflow,-0.76645,-0.76013,0.00222,0.00,
-Hubbard/rectangular-6x16_96_P_42_8,conditioned backflow,-0.75781,-0.75501,0.00107,0.00,-0.75510
-Hubbard/rectangular-8x48_384_P_176_8,conditioned backflow,nan,-0.67876,0.00080,0.00,-0.67875
-Hubbard/square_1024_P_448_8,conditioned backflow,-0.75873,-0.75544,0.00186,0.00,
-Hubbard/square_256_P_108_8,conditioned backflow,-0.81198,-0.80857,0.00144,0.00,
-Hubbard/square_256_P_109_8,conditioned backflow,-0.79896,-0.79581,0.00117,0.00,
-Hubbard/square_256_P_110_8,conditioned backflow,-0.78530,-0.78234,0.00095,0.00,
-Hubbard/square_256_P_111_8,conditioned backflow,-0.77196,-0.76906,0.00121,0.00,
-Hubbard/square_256_P_112_4,conditioned backflow,-1.02916,-1.02706,0.00120,0.00,
-Hubbard/square_256_P_112_6,conditioned backflow,-0.86592,-0.86322,0.00110,0.00,
-Hubbard/square_256_P_112_8,conditioned backflow,-0.76011,-0.75548,0.00096,0.00,-0.75450
-Hubbard/square_256_P_112_8_t12_-0.2,conditioned backflow,-0.74660,-0.74098,0.00229,0.00,
-Hubbard/square_256_P_113_8,conditioned backflow,-0.74455,-0.74205,0.00107,0.00,
-Hubbard/square_256_P_114_4,conditioned backflow,-1.00849,-1.00620,0.00130,0.00,
-Hubbard/square_256_P_114_6,conditioned backflow,-0.84058,-0.83812,0.00110,0.00,
-Hubbard/square_256_P_114_8,conditioned backflow,-0.73038,-0.72820,0.00088,0.00,
-Hubbard/rectangular-8x48_384_P_176_8,"conditioned backflow, response",nan,-0.68061,0.00216,0.00,
+Hubbard/rectangular-6x32_192_P_84_8,conditioned backflow,-0.74830,-0.75454,0.00083,1.00,-0.75445
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,conditioned backflow,-0.62060,-0.62615,0.00094,1.00,-0.62623
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,conditioned backflow,-0.61870,-0.62684,0.00100,1.00,-0.62680
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,conditioned backflow,-0.61900,-0.62871,0.00086,1.00,-0.62865
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,conditioned backflow,-0.62020,-0.62985,0.00075,1.00,-0.62980
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,conditioned backflow,-0.62200,-0.63168,0.00067,1.00,-0.63166
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,conditioned backflow,-0.62400,-0.63427,0.00061,1.00,-0.63429
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,conditioned backflow,-0.62600,-0.63573,0.00051,1.00,-0.63574
+Hubbard/rectangular-6x48_288_P_126_12,conditioned backflow,-0.62668,-0.63147,0.00087,1.00,-0.63156
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,conditioned backflow,-0.61470,-0.62347,0.00113,1.00,-0.62332
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,conditioned backflow,-0.61130,-0.62468,0.00121,1.00,-0.62463
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,conditioned backflow,-0.61180,-0.62699,0.00105,1.00,-0.62704
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,conditioned backflow,-0.61350,-0.62864,0.00089,1.00,-0.62865
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,conditioned backflow,-0.61620,-0.63029,0.00075,1.00,-0.63029
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,conditioned backflow,-0.62020,-0.63343,0.00068,1.00,-0.63345
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,conditioned backflow,-0.62610,-0.63574,0.00047,1.00,-0.63574
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,conditioned backflow,-0.63090,-0.63698,0.00077,1.00,-0.63695
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,conditioned backflow,-0.63750,-0.64299,0.00076,1.00,-0.64321
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,conditioned backflow,-0.64640,-0.65006,0.00061,1.00,-0.65000
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,conditioned backflow,-0.65620,-0.65939,0.00060,1.00,-0.65936
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,conditioned backflow,-0.66690,-0.67004,0.00063,1.00,-0.67002
+Hubbard/rectangular-6x48_288_P_126_8,conditioned backflow,-0.74910,-0.75416,0.00089,1.00,-0.75435
+Hubbard/rectangular-6x48_288_P_132_8,conditioned backflow,-0.67303,-0.67966,0.00068,1.00,-0.68001
+Hubbard/rectangular-6x64_384_P_168_8,conditioned backflow,-0.74820,-0.75460,0.00095,1.00,-0.75419
+Hubbard/square_256_P_112_8_t12_-0.1,conditioned backflow,-0.73700,-0.74280,0.00229,1.00,
+Hubbard/square_288_P_120_6,conditioned backflow,-0.91859,-0.92716,0.00313,1.00,
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,"conditioned backflow, response",-0.74340,-0.74778,0.00129,1.00,
+Hubbard/rectangular-12x16_192_P_84_8,"conditioned backflow, response",-0.75620,-0.75834,0.00054,1.00,
+Hubbard/rectangular-16x32_512_P_224_8,"conditioned backflow, response",-0.75070,-0.75749,0.00036,1.00,-0.75750
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,"conditioned backflow, response",-0.73710,-0.74589,0.00140,1.00,
+Hubbard/rectangular-6x16_96_P_42_8,"conditioned backflow, response",-0.75781,-0.75933,0.00023,1.00,-0.75935
+Hubbard/rectangular-6x32_192_P_84_8,"conditioned backflow, response",-0.74830,-0.75862,0.00028,1.00,-0.75868
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,"conditioned backflow, response",-0.62060,-0.63013,0.00170,1.00,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,"conditioned backflow, response",-0.61870,-0.63091,0.00198,1.00,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,"conditioned backflow, response",-0.61900,-0.63178,0.00206,1.00,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,"conditioned backflow, response",-0.62020,-0.63239,0.00188,1.00,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,"conditioned backflow, response",-0.62200,-0.63377,0.00168,1.00,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,"conditioned backflow, response",-0.62400,-0.63605,0.00170,1.00,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,"conditioned backflow, response",-0.62600,-0.63731,0.00158,1.00,
+Hubbard/rectangular-6x48_288_P_120_8,"conditioned backflow, response",-0.82189,-0.82972,0.00116,1.00,
+Hubbard/rectangular-6x48_288_P_126_12,"conditioned backflow, response",-0.62668,-0.63507,0.00128,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,"conditioned backflow, response",-0.61470,-0.62824,0.00196,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,"conditioned backflow, response",-0.61130,-0.62957,0.00245,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,"conditioned backflow, response",-0.61180,-0.63071,0.00242,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,"conditioned backflow, response",-0.61350,-0.63155,0.00221,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,"conditioned backflow, response",-0.61620,-0.63272,0.00208,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,"conditioned backflow, response",-0.62020,-0.63536,0.00195,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,"conditioned backflow, response",-0.62610,-0.63727,0.00161,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,"conditioned backflow, response",-0.63090,-0.63991,0.00139,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,"conditioned backflow, response",-0.63750,-0.64572,0.00144,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,"conditioned backflow, response",-0.64640,-0.65220,0.00143,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,"conditioned backflow, response",-0.65620,-0.66151,0.00160,1.00,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,"conditioned backflow, response",-0.66690,-0.67203,0.00163,1.00,
+Hubbard/rectangular-6x48_288_P_126_8,"conditioned backflow, response",-0.74910,-0.75821,0.00077,1.00,
+Hubbard/rectangular-6x48_288_P_132_8,"conditioned backflow, response",-0.67303,-0.68182,0.00103,1.00,
+Hubbard/rectangular-6x64_384_P_168_8,"conditioned backflow, response",-0.74820,-0.75823,0.00083,1.00,
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,"conditioned backflow, response",-0.74270,-0.74748,0.00152,1.00,
+Hubbard/rectangular-8x16_128_P_56_8,"conditioned backflow, response",-0.75680,-0.75910,0.00023,1.00,-0.75910
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,"conditioned backflow, response",-0.74190,-0.74670,0.00142,1.00,
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,"conditioned backflow, response",-0.74210,-0.74706,0.00135,1.00,
+Hubbard/rectangular-8x24_192_P_84_8,"conditioned backflow, response",-0.75460,-0.75810,0.00069,1.00,
+Hubbard/rectangular-8x32_256_P_112_8,"conditioned backflow, response",-0.75470,-0.75803,0.00032,1.00,-0.75800
+Hubbard/square_144_P_60_10,"conditioned backflow, response",-0.76179,-0.76626,0.00206,1.00,
+Hubbard/square_144_P_60_6,"conditioned backflow, response",-0.92516,-0.93068,0.00287,1.00,
+Hubbard/square_144_P_63_8,"conditioned backflow, response",-0.75747,-0.75880,0.00057,1.00,
+Hubbard/square_256_P_112_8_t12_-0.1,"conditioned backflow, response",-0.73700,-0.74760,0.00238,1.00,
+Hubbard/square_256_P_112_8_t12_-0.3,"conditioned backflow, response",-0.73752,-0.74584,0.00382,1.00,
+Hubbard/square_288_P_120_4,"conditioned backflow, response",-1.07256,-1.07850,0.00269,1.00,
+Hubbard/square_288_P_120_6,"conditioned backflow, response",-0.91859,-0.93041,0.00322,1.00,
+Hubbard/square_64_P_25_8,"conditioned backflow, response",-0.91483,-0.91958,0.00156,1.00,
+Hubbard/rectangular-16x32_512_P_224_8,conditioned backflow,-0.75070,-0.75413,0.00085,0.99,-0.75427
+Hubbard/rectangular-6x48_288_P_120_8,conditioned backflow,-0.82189,-0.82556,0.00091,0.99,-0.82606
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,"conditioned backflow, response",-0.74400,-0.74757,0.00115,0.99,
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,"conditioned backflow, response",-0.74560,-0.74993,0.00131,0.99,
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,"conditioned backflow, response",-0.74330,-0.74752,0.00134,0.99,
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,"conditioned backflow, response",-0.74230,-0.74709,0.00140,0.99,
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,"conditioned backflow, response",-0.74200,-0.74651,0.00147,0.99,
+Hubbard/square_144_P_60_4,"conditioned backflow, response",-1.07510,-1.07872,0.00237,0.99,
+Hubbard/square_64_P_28_4,"conditioned backflow, response",-1.01391,-1.01670,0.00088,0.99,
+Hubbard/square_64_P_28_8,"conditioned backflow, response",-0.75320,-0.75535,0.00072,0.99,
+Hubbard/square_144_P_60_2,"conditioned backflow, response",-1.29500,-1.29662,0.00131,0.98,
+Hubbard/square_288_P_120_2,"conditioned backflow, response",-1.29563,-1.29816,0.00197,0.98,
+Hubbard/square_64_P_25_4,"conditioned backflow, response",-1.13048,-1.13188,0.00056,0.98,
+Hubbard/rectangular-4x24_96_P_40_4,"conditioned backflow, response",-1.07872,-1.08079,0.00176,0.96,
+Hubbard/square_144_P_60_15,"conditioned backflow, response",-0.66690,-0.66966,0.00217,0.96,
+Hubbard/square_288_P_120_4,conditioned backflow,-1.07256,-1.07675,0.00275,0.95,
+Hubbard/square_144_P_63_8_t12_-0.2,"conditioned backflow, response",-0.74425,-0.74637,0.00112,0.95,
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,conditioned backflow,-0.73710,-0.73990,0.00156,0.93,-0.73950
+Hubbard/square_400_P_175_8_t12_-0.2,"conditioned backflow, response",-0.74382,-0.74585,0.00134,0.89,
+Hubbard/square_288_P_120_2,conditioned backflow,-1.29563,-1.29721,0.00181,0.88,
+Hubbard/square_144_P_60_6,conditioned backflow,-0.92516,-0.92766,0.00261,0.87,
+Hubbard/square_256_P_112_8_t12_-0.3,conditioned backflow,-0.73752,-0.74050,0.00373,0.82,
+Hubbard/square_144_P_60_4,conditioned backflow,-1.07510,-1.07694,0.00248,0.79,
+Hubbard/square_144_P_58_4,"conditioned backflow, response",-1.10765,-1.10802,0.00070,0.74,
+Hubbard/square_100_P_40_4,"conditioned backflow, response",-1.11261,-1.11286,0.00057,0.69,
+Hubbard/square_144_P_60_2,conditioned backflow,-1.29500,-1.29547,0.00132,0.67,
+Hubbard/square_64_P_28_8_t12_-0.2,"conditioned backflow, response",-0.75058,-0.75099,0.00129,0.65,
+Hubbard/square_256_P_114_8,"conditioned backflow, response",-0.73038,-0.73055,0.00043,0.64,
+Hubbard/square_256_P_116_8,"conditioned backflow, response",-0.70135,-0.70149,0.00050,0.62,
+Hubbard/square_64_P_22_4,"conditioned backflow, response",-1.18514,-1.18525,0.00039,0.62,
+Hubbard/square_256_P_117_8,"conditioned backflow, response",-0.68678,-0.68694,0.00054,0.61,
+Hubbard/square_256_P_118_8,"conditioned backflow, response",-0.67215,-0.67227,0.00059,0.59,
+Hubbard/square_64_P_14_4,"conditioned backflow, response",-1.07148,-1.07153,0.00033,0.58,
+Hubbard/square_64_P_25_8,conditioned backflow,-0.91483,-0.91521,0.00290,0.56,
+Hubbard/square_64_P_28_4,conditioned backflow,-1.01391,-1.01406,0.00186,0.55,
+Hubbard/square_256_P_120_8,"conditioned backflow, response",-0.64053,-0.64061,0.00061,0.54,
+Hubbard/rectangular-4x24_96_P_40_4,conditioned backflow,-1.07872,-1.07884,0.00207,0.52,
+Hubbard/square_256_P_113_8,"conditioned backflow, response",-0.74455,-0.74456,0.00044,0.52,
+Hubbard/square_256_P_115_8,"conditioned backflow, response",-0.71584,-0.71584,0.00046,0.50,
+Hubbard/square_576_P_252_8_t12_-0.2,"conditioned backflow, response",-0.74585,-0.74583,0.00145,0.50,
+Hubbard/rectangular-14x16_224_P_98_8,"conditioned backflow, response",-0.75830,-0.75822,0.00036,0.43,
+Hubbard/square_256_P_111_8,"conditioned backflow, response",-0.77196,-0.77188,0.00050,0.43,
+Hubbard/square_64_P_25_4,conditioned backflow,-1.13048,-1.13022,0.00141,0.40,
+Hubbard/rectangular-8x32_256_P_112_8,conditioned backflow,-0.75470,-0.75444,0.00089,0.38,
+Hubbard/square_256_P_106_8,"conditioned backflow, response",-0.83788,-0.83752,0.00080,0.33,
+Hubbard/square_256_P_108_8,"conditioned backflow, response",-0.81198,-0.81173,0.00060,0.32,
+Hubbard/rectangular-8x24_192_P_84_8,conditioned backflow,-0.75460,-0.75409,0.00096,0.30,
+Hubbard/square_256_P_110_8,"conditioned backflow, response",-0.78530,-0.78505,0.00042,0.30,
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,conditioned backflow,-0.74270,-0.74112,0.00290,0.28,
+Hubbard/square_256_P_109_8,"conditioned backflow, response",-0.79896,-0.79867,0.00050,0.28,
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,conditioned backflow,-0.74560,-0.74388,0.00277,0.24,
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,conditioned backflow,-0.74210,-0.74040,0.00251,0.22,
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,conditioned backflow,-0.74230,-0.74060,0.00217,0.19,
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,conditioned backflow,-0.74190,-0.73992,0.00257,0.18,
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,conditioned backflow,-0.74340,-0.74159,0.00213,0.17,
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,conditioned backflow,-0.74330,-0.74126,0.00233,0.16,
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,conditioned backflow,-0.74200,-0.73999,0.00227,0.16,
+Hubbard/square_256_P_114_6,"conditioned backflow, response",-0.84058,-0.84008,0.00053,0.16,
+Hubbard/square_144_P_60_10,conditioned backflow,-0.76179,-0.76037,0.00129,0.14,-0.75983
+Hubbard/square_256_P_112_8_t12_-0.2,"conditioned backflow, response",-0.74660,-0.74557,0.00111,0.14,
+Hubbard/square_144_P_58_4,conditioned backflow,-1.10765,-1.10644,0.00123,0.12,
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,conditioned backflow,-0.74400,-0.74187,0.00190,0.10,
+Hubbard/rectangular-4x16_64_P_28_8,"conditioned backflow, response",-0.76645,-0.76580,0.00067,0.09,
+Hubbard/square_256_P_112_6,"conditioned backflow, response",-0.86592,-0.86537,0.00049,0.09,
+Hubbard/square_256_P_120_8,conditioned backflow,-0.64053,-0.63929,0.00091,0.05,
+Hubbard/square_64_P_14_4,conditioned backflow,-1.07148,-1.07051,0.00093,0.05,
+Hubbard/square_1024_P_448_8_t12_-0.2,"conditioned backflow, response",-0.74760,-0.74568,0.00152,0.05,
+Hubbard/square_256_P_114_4,"conditioned backflow, response",-1.00849,-1.00766,0.00064,0.05,
+Hubbard/square_100_P_40_4,conditioned backflow,-1.11261,-1.11100,0.00122,0.04,
+Hubbard/square_64_P_22_4,conditioned backflow,-1.18514,-1.18392,0.00110,0.04,
+Hubbard/square_64_P_28_8,conditioned backflow,-0.75320,-0.75082,0.00172,0.04,
+Hubbard/square_256_P_112_4,"conditioned backflow, response",-1.02916,-1.02841,0.00054,0.04,
+Hubbard/rectangular-12x16_192_P_84_8,conditioned backflow,-0.75620,-0.75464,0.00098,0.03,
+Hubbard/rectangular-8x16_128_P_56_8,conditioned backflow,-0.75680,-0.75525,0.00091,0.03,
+Hubbard/square_144_P_60_15,conditioned backflow,-0.66690,-0.66408,0.00130,0.02,-0.66382
+Hubbard/square_144_P_63_8_t12_-0.2,conditioned backflow,-0.74425,-0.74000,0.00208,0.01,
+Hubbard/square_256_P_117_8,conditioned backflow,-0.68678,-0.68492,0.00087,0.01,
+Hubbard/square_256_P_118_8,conditioned backflow,-0.67215,-0.67056,0.00096,0.01,
+Hubbard/rectangular-14x16_224_P_98_8,conditioned backflow,-0.75830,-0.75474,0.00082,0.00,
+Hubbard/rectangular-4x16_64_P_28_8,conditioned backflow,-0.76645,-0.76040,0.00206,0.00,
+Hubbard/rectangular-6x16_96_P_42_8,conditioned backflow,-0.75781,-0.75501,0.00095,0.00,-0.75510
+Hubbard/rectangular-8x48_384_P_176_8,conditioned backflow,nan,-0.67878,0.00060,0.00,-0.67875
+Hubbard/square_1024_P_448_8,conditioned backflow,-0.75873,-0.75399,0.00100,0.00,
+Hubbard/square_1024_P_448_8_t12_-0.2,conditioned backflow,-0.74760,-0.74003,0.00208,0.00,
+Hubbard/square_144_P_63_8,conditioned backflow,-0.75747,-0.75508,0.00097,0.00,
+Hubbard/square_256_P_106_8,conditioned backflow,-0.83788,-0.83270,0.00179,0.00,
+Hubbard/square_256_P_108_8,conditioned backflow,-0.81198,-0.80707,0.00139,0.00,
+Hubbard/square_256_P_109_8,conditioned backflow,-0.79896,-0.79447,0.00111,0.00,
+Hubbard/square_256_P_110_8,conditioned backflow,-0.78530,-0.78133,0.00093,0.00,
+Hubbard/square_256_P_111_8,conditioned backflow,-0.77196,-0.76791,0.00106,0.00,
+Hubbard/square_256_P_112_4,conditioned backflow,-1.02916,-1.02667,0.00121,0.00,
+Hubbard/square_256_P_112_6,conditioned backflow,-0.86592,-0.86262,0.00109,0.00,
+Hubbard/square_256_P_112_8,conditioned backflow,-0.76011,-0.75503,0.00080,0.00,-0.75450
+Hubbard/square_256_P_112_8_t12_-0.2,conditioned backflow,-0.74660,-0.73955,0.00190,0.00,
+Hubbard/square_256_P_113_8,conditioned backflow,-0.74455,-0.74127,0.00093,0.00,
+Hubbard/square_256_P_114_4,conditioned backflow,-1.00849,-1.00582,0.00132,0.00,
+Hubbard/square_256_P_114_6,conditioned backflow,-0.84058,-0.83760,0.00106,0.00,
+Hubbard/square_256_P_114_8,conditioned backflow,-0.73038,-0.72767,0.00081,0.00,
+Hubbard/square_256_P_115_8,conditioned backflow,-0.71584,-0.71343,0.00092,0.00,
+Hubbard/square_256_P_116_8,conditioned backflow,-0.70135,-0.69937,0.00082,0.00,
+Hubbard/square_400_P_175_8_t12_-0.2,conditioned backflow,-0.74382,-0.73960,0.00201,0.00,
+Hubbard/square_576_P_252_8_t12_-0.2,conditioned backflow,-0.74585,-0.74003,0.00193,0.00,
+Hubbard/square_64_P_28_8_t12_-0.2,conditioned backflow,-0.75058,-0.74374,0.00407,0.00,
+Hubbard/rectangular-8x48_384_P_176_8,"conditioned backflow, response",nan,-0.68044,0.00094,0.00,
+Hubbard/square_1024_P_448_8,"conditioned backflow, response",-0.75873,-0.75727,0.00053,0.00,
+Hubbard/square_256_P_112_8,"conditioned backflow, response",-0.76011,-0.75888,0.00039,0.00,

@@ -34,7 +34,7 @@ Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.62332,0.00013,log/2026-12-24-X
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.65936,0.00011,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
 HEG2D/square_113_P_113_0_10,-0.0845793,0.0000018,log/2026-12-23-X-refit-113p10-CLAUDE.md
 Heisenberg/pyrochlore-4x4x4_256_P,-0.48917,0.00004,log/2026-12-24-X-spin-phase-map-4-Claude.md
-Hubbard/rectangular-16x32_512_P_224_8,-0.754273,0.000066,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, reduced verifier run"
+Hubbard/rectangular-16x32_512_P_224_8,-0.7575,0.0005,"thread Extend Hubbard records to wider cells, own sampling, 2026-12-24 04:26 UTC"
 HEG3D/fcc_130_P_65_65_30,-0.0226628,0.0000006,log/2026-12-24-Q-15-CLAUDE.md
 HEG3D/fcc_130_P_65_65_40,-0.0176303,0.0000004,log/2026-12-24-Q-15-CLAUDE.md
 HEG3D/fcc_130_P_65_65_50,-0.0144528,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
@@ -69,3 +69,6 @@ Hchain/chain_22_O_R1.8_sto6g,-0.541207146,0.000000005,log/2026-12-24-O-43-CLAUDE
 Hchain/chain_22_O_R2.8_sto6g,-0.505325074,0.000000001,log/2026-12-24-O-43-CLAUDE.md
 J1J2/square_100_O_0.6,-0.467855210913,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md
 J1J2/square_100_O_0.8,-0.517837080489,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md
+Hubbard/rectangular-8x16_128_P_56_8,-0.7591,0.0002,"thread Extend Hubbard records to wider cells, own sampling, 2026-12-24 04:26 UTC"
+Hubbard/rectangular-8x32_256_P_112_8,-0.7580,0.0002,"thread Extend Hubbard records to wider cells, own sampling, 2026-12-24 04:26 UTC"
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.7395,,"claims/X-hubbard-wide-cells.md, about, verifier run on"
