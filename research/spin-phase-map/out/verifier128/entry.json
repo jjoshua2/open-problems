@@ -1,0 +1,52 @@
+{
+ "instance_id": "Heisenberg/pyrochlore-2x2x2_128_P",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.4926282050522185,
+   "sigma_per_site": 3.530258356001927e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 29427.040477266997,
+   "state_hash": "f6975cfad426f52a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.49265700356913833,
+   "sigma_per_site": 3.394973762301115e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2901.3583366759995,
+   "state_hash": "f6975cfad426f52a",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.5879872850564712,
+ "energy_per_site": -0.49264316667586444,
+ "sigma_per_site": 2.447038057917084e-05,
+ "energy_total": -252.2333013380426,
+ "sigma_total": 0.01252883485653547,
+ "target": {
+  "energy_per_site": -0.49229,
+  "sigma_per_site": 7e-05,
+  "method": "VMC",
+  "reference": "Ground state of the $S$=1/2 pyrochlore Heisenberg antiferromagnet: A quantum spin liquid emergent from dimensional reduction, arXiv:2311.11561"
+ },
+ "gap": -0.000717395591753714,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

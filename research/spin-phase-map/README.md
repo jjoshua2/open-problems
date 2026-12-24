@@ -215,7 +215,7 @@ Energy per site at 128 sites, own sampling. The listed variational value is -0.4
 | `m128_2`, fitted for the sum, 30 steps | -0.48863(10) | -0.4920(2) reweighted | -0.4930(2) reweighted |
 | `m128_3`, 90 more steps | -0.48866(11) | -0.4918(1) reweighted | -0.49280(11) direct, 5,120 samples; forecast -0.4929(1) |
 
-- **Official verifier (v1.14.3), on our machine, second sampler:** -0.492657(34), full budget, qualified (`out/verifier128/`). It warns that the tail of the local energy is heavy (Hill index 1.49), so the error bar is less certain than it looks. The first sampler's run is still going.
+- **Official verifier (v1.14.3), on our machine:** -0.492628(35) with the first sampler and -0.492657(34) with the second, both at full budget and qualified. Combined: **-0.492643(24)** (`out/verifier128/`). Both warn that the tail of the local energy is heavy (Hill index 1.43 and 1.49), so the error bars are less certain than they look. The entry is on the fork branch `submit-heisenberg-pyrochlore-128-sum-second-order-factor-20261224`.
 - **Refitting with the factor in place went wrong** (`refit.py`). The direction was real: a slope found on one half of the samples held on the other half at 4 standard errors. But one step that changed the full state by 0.009 in overlap raised the plain sum from -0.4867 to -0.470, and the next samples sat near -0.42. The factor hides damage to the state under it, and the linear estimate of the step's size misses it. Fit the plain sum first, then tune the factor.
 - **Too few samples per step make the state worse:** 1,600 per step did, 6,400 did not.
 - **The large switch numbers q from free fits** (up to 466) are noise. Between q = 25 and 85 the energy is flat within 0.00002(3), so q stays at 1.5 times the median R.
