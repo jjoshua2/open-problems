@@ -15,9 +15,9 @@ def tail(f):
 KT=[tail(p+'.ck.npz') for _,p in R]; rh=[re.search(r'= ([\d.]+)',[g['detail'] for g in r['gates'] if g['name']=='rhat'][0])[1] for r,_ in R]
 KC=json.load(open('runs/kcheck.json'))[f'{c}_{rs}']
 KP=int(re.search(r'on (\d+) samples',[g['detail'] for g in R[0][0]['physics_gates'] if g['name']=='kinetic_paths'][0])[1]); CH=round(2+sum(r['wall_s'] for r,_ in R)*2.5/3600)
-XT=''
+XT=''; RE=[r['values']['e_rhat'] for r,_ in R]
 if os.path.exists(f'runs/x_h{c}_{rs}.log'):
-    xl=re.findall(r'(\d+) samples E (\S+) \+- (\S+) .*?Klap-Kgrad (\S+) \+- (\S+)',open(f'runs/x_h{c}_{rs}.log').read())[-1]; XT=f"- One run's kinetic check warned, so {int(xl[0]):,} more samples were drawn with gradient-guided moves. There the two kinetic energies differ by {xl[3]} ± {xl[4]}, and the energy is {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n"
+    xl=re.findall(r'(\d+) samples E (\S+) \+- (\S+) .*?Klap-Kgrad (\S+) \+- (\S+)',open(f'runs/x_h{c}_{rs}.log').read())[-1]; XT=(f"- The first run settled slowly. Mean log|psi| rose by about 2 over its first quarter and then levelled off, while the energy stayed flat. The slow part is the spin density at the longest wavelength. The second run shows no such drift. {int(xl[0]):,} more samples, drawn with gradient-guided moves from random starts, level off at the same log|psi| and give {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n" if (c,rs)==('178','100') else None) or f"- One run's kinetic check warned, so {int(xl[0]):,} more samples were drawn with gradient-guided moves. There the two kinetic energies differ by {xl[3]} ± {xl[4]}, and the energy is {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n"
 wtxt='; '.join(f"seed {r['seed']}: {', '.join(x) if x else 'none'}" for (r,_),x in zip(R,warn))
 open(O+'/README.md','w').write(f'''# Capped three-body Slater-Jastrow-backflow state on HEG3D/{iid}
 
@@ -55,7 +55,7 @@ Combined by inverse variance. The runs differ by {z:.1f} combined standard error
 - Crowded starts: 128 chains begun with all electrons squeezed to 35%, 55% or 75% of the cell, or half of them in a clump, all relax to {float(k[1])/1e6:.8f} ± {float(k[2])/1e6:.8f}.
 - Separate fresh samples with gradient-guided moves: {float(m[2])/1e6:.8f} ± {float(m[3])/1e6:.8f} ({int(m[1]):,} samples).
 - The two kinetic energies differ by {KT[0][2]:.1f} ± {KT[0][3]:.1f} and {KT[1][2]:.1f} ± {KT[1][3]:.1f} microhartree per electron. The gradient form has a long tail next to the nodes, which finite runs undercount. With that tail summed from its power law the differences are {KT[0][0]:.1f} ± {KT[0][1]:.1f} and {KT[1][0]:.1f} ± {KT[1][1]:.1f}. The energy uses the other form.
-{XT}- Largest split R-hat: {rh[0]} and {rh[1]} (the verifier warns above 1.01).
+{XT}- Largest split R-hat: {rh[0]} and {rh[1]} (the verifier warns above 1.01). This is the larger of the values for the energy and for log|psi|. For the energy alone it is {RE[0]:.4f} and {RE[1]:.4f}.
 - Not run: the unmodified `op_verify.py score`.
 
 ## AI involvement
