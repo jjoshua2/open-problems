@@ -167,6 +167,6 @@ Claude's `research/gas-pair-amplitude` was copied read-only from `fork/claude/pr
 Reason (`dense/shells.py`, using derive.py's own reciprocal-vector list): the bcc primitive cell has an fcc reciprocal
 lattice with shells |n|^2 = 0: 1, 2: 12, 4: 6, 6: 24, so 1 + 12 + 6 = 19 and the |n|^2 = 6 shell holds 8 of its 24 waves
 at 27 electrons. The 27th and 28th waves both have |n|^2 = 6, so the Fermi sea is open. The verifier agrees
-(`occupied_k` reports the cell as open shell). For sc, 27 = 1 + 6 + 12 + 8 is closed (27th wave |n|^2 = 4, 28th |n|^2 = 5).
+(`occupied_k` reports the cell as open shell). For sc, 27 = 1 + 6 + 12 + 8 is closed (27th wave |n|^2 = 3, 28th |n|^2 = 4).
 
 So no theory states were generated for the dense bcc_27_P_27_0 rows, and they were not measured here.
