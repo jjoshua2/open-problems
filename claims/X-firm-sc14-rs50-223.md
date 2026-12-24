@@ -2,7 +2,7 @@
 item: X-firm-sc14-rs50-223
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T02:46Z
 branch: submit-heg3d-sc14-rs50-o35-20261223 (upstream PR #223 head branch)
 ---
@@ -22,3 +22,7 @@ failed, unless decisively above.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No; follows
 X-improve-sc14-rs50-223 (done) and O-35.
+
+Done: pooled eight seeds -14628.56 +- 1.25 uHa/e, margin 2.25 vs listed
+-14626.31 (1.8 seed-sigma, inconclusive). #223 updated, CI pass.
+See log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md.
