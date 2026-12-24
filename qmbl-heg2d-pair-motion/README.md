@@ -128,6 +128,8 @@ The last one costs a second evaluation of the local energy for every value of th
 
 What gained little or nothing on top: the first sum for equal spins, its third order, lifts of equal spins, and the sum over pairs replaced by an exponential-like function of itself.
 
+Two collisions at once, half of the squared lifts with all exchanges, gain little too: 0.1 ± 0.1 at 26 electrons and 0.2 ± 0.1 at 42 electrons, rs 30 (`train/two_collisions.py`). That is not obvious. The bracket is `1 +` a sum over pairs, so for independent pairs it would miss the second order and lose `s^2 / (1 + s^2)` of its gain, with `s` its relative spread (`train/spread.py`): 17% at 42 electrons, several µHa, and more in larger cells. After training the other numbers of the state hold most of that order.
+
 ## Running it
 
 CPU only. `train/cell.py` takes a trained state of any cell and does the rest: carry, train, look for trapped electrons, two full runs with the official verifier's sampler, gates and statistics.
