@@ -14,7 +14,7 @@ lowered the variance about twentyfold against 1e-3, at the same number of parame
 
 | | per site |
 |---|---|
-| this state | -3.2740790 +- 2.3e-07 |
+| this state | -3.2740790 +- 2.5e-07 |
 | listed (full update: Lubasch, Cirac and Banuls) | -3.27406 |
 | difference | -1.9e-05 |
 
@@ -24,8 +24,9 @@ The listed value is printed to five decimals per site. The difference is larger 
 
 Our own sampling, not the official verifier: two runs with different seeds, each with 1024 chains from random spins, 512 sweeps of single flips to forget the start,
 then 131072 samples two sweeps apart. The runs give -1443.86878 +- 0.00014 and -1443.86891 +- 0.00014 in the total, with split R-hat
-1.0005 and 1.0002. The error bar comes from the spread of the chain means. The energy variance is 0.0025 in the total. On 48 samples our local energies agree with those
-from the verifier's operator and code to 2e-04 in the total. We did not run `op_verify.py score` at this size, because its sampler needs about 8e9 evaluations of
+1.0005 and 1.0002. The error bar comes from the spread of the chain means, plus 5e-5 in the total for
+single-precision rounding in our kernels, added in quadrature. The energy variance is 0.0025 in the total. Against the verifier's operator and
+local-energy code in double precision, on 48 samples of each run, single local energies differ by up to 2e-04 and their mean by up to 4e-05 in the total. We did not run `op_verify.py score` at this size, because its sampler needs about 8e9 evaluations of
 log psi and we only had four CPU cores. The same code on the open 4x4 lattice passes every gate of it. `log.txt` has the training log, both measurements and `logpsi-check`.
 
 ## AI involvement

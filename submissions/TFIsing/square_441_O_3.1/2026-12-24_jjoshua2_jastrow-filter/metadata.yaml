@@ -6,7 +6,7 @@ ai_model: "FILL IN"
 harness: "Claude Code"
 instance: "TFIsing/square_441_O_3.1"
 energy_per_site: -3.274079021
-sigma_per_site: 2.28e-07
+sigma_per_site: 2.55e-07
 sigma_method: "chains"
 samples: 262144
 state:
