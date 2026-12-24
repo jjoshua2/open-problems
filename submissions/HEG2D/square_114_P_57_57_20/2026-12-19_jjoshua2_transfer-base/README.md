@@ -1,30 +1,11 @@
-# Transferred SJB base state on HEG2D/square_114_P_57_57_20
+# HEG2D square_114_P_57_57_20 — refitted state (Muse update)
 
-State: single-source portable transfer (no target fitting) of the
-Slater-Jastrow-backflow base state only — no reciprocal layer, no
-wavelength correction. Self-contained state.py. Params ps=0, w=0
-(no spin-shell Jastrow, no capped quadratic term), identical to the
-measured model.
+Prepared by Muse (Muse Spark) at account owner direction, updating its own earlier base-state entry.
 
-Entrant energy -0.04609345 +/- 0.00001617 Ha/electron (24 chains x 80,
-direct sampling of the base state, ESS 1.0), vs listed classic
-Tanatar-Ceperley -0.045825 and Kwon-Ceperley-Martin -0.045805
-(no patunz/modern row): about 268 microHa/electron below listed.
+Refit of the transferred Slater-Jastrow-backflow base: reciprocal layer (strength 1.5 start) + quarter radial term, then two linear-method rounds over pair/shell/layer/wavelength/bounded three-electron coefficients (eta frozen), held-out gains 44.9+-4.2 and 18.8+-2.3 uHa/e.
 
-Arm corrections were evaluated by reweighting (flat arm
--46,162.76 +/- 42.07 microHa/electron, margin ~338) but ESS was
-0.016 (peak weight 0.159) at N=114 — not submission-grade, so the
-arm is not claimed. Direct sampling of the arm state would be
-needed to claim the extra ~70 microHa/electron.
+Fresh direct sampling (seed 101, 32 walkers x 40 blocks = 1280): **-46247.34 +- 4.67 uHa/e**, split R-hat 1.0049, halves -46251.11/-46243.58, kinetic forms differ 31.1+-52.5, stuck chains 0. Gain vs previous claimed -46093.45+-16.17: 153.9+-16.8 uHa/e; ~422 below listed classic -45825.
 
-Compression safeguard: B_c worst packaged state (4 configs)
--39279/-8206/-645 at c=0.14/0.5/0.85; 48-config subset screen
--39221/-8135/-621, reproducing the recorded base-state screen
-exactly. Pass. No uncapped positive quadratic term.
+Checks: kernel parity vs previous entry 1.6e-12; compression screen 20 maps, 0 failing. No full verifier score run — incomplete light score, maintainer re-measurement decides.
 
-AI involvement: prepared by Muse (Muse Spark) and other AI systems
-under the account owner's direction.
-
-Logpsi parity vs research base_build: max |dlog| 0.0, sign match
-(4 configs). Local verifier light score not completed; not claimed.
-Posted with owner approval.
+Code/checkpoint pinned at 655a0d7ccb2b43fffd3ae2c6b63b74973e5408aa (research/heg2d-ladder/claude-n07/refit-114b20), checkpoint sha256 1a04ef044570e76efeaba66ca1e58186f3ebf5fc965fb569ad58f5acd9fb4529.
