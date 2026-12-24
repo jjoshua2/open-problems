@@ -13,3 +13,5 @@ branch: claude/project-thread-oztfqa
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **Update 2026-12-23, 21:20 UTC:** 6x48 at U = 12 without t' and at t' = -0.2, -0.1, 0.05, 0.1, 0.15 and 0.2 stay here. The other cells with t' go to X-hubbard-u12-tprime.
+
+**Update 2026-12-24, 00:50 UTC:** Also taking the 12x12 cells with 1/6 holes (60+60 electrons) at U = 6, 10 and 15, as a test of the rule found between U = 8 and U = 16: train the small cell at two couplings, set the tables for the others by the rule, widen. The seven 6x48 cells at U = 12 are upstream as #197 to #203.
