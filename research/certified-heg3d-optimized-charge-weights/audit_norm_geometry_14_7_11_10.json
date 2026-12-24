@@ -1,0 +1,58 @@
+{
+  "N": 14,
+  "Nup": 7,
+  "Ndn": 7,
+  "stretch": "11/10",
+  "grid": 9045,
+  "orbits": 277,
+  "radius_shells": 141,
+  "reciprocal_cube_M": 12,
+  "active_q_radius_count": 193,
+  "kinetic_integer_sum_all_spins": 12,
+  "kinetic_Ha_per_e_lower": 1.120912867754346,
+  "kinetic_Ha_per_e_upper": 1.120912867754346,
+  "scale_audits": [
+    {
+      "scales": [
+        "22376753/25000000",
+        "41153657/50000000",
+        "95080841/100000000"
+      ],
+      "mode_norm_lower": [
+        0.9999959980302551,
+        0.9999959865403509,
+        0.9999959903810169
+      ],
+      "mode_norm_upper": [
+        0.9999959980302551,
+        0.9999959865403509,
+        0.9999959903810169
+      ]
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG3D/sc_14_P_7_7_0.1": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "HEG3D/sc_14_P_7_7_0.2": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "HEG3D/sc_14_P_7_7_0.3": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "HEG3D/sc_14_P_7_7_0.4": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "HEG3D/sc_14_P_7_7_0.5": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "HEG3D/sc_14_P_7_7_0.6": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "HEG3D/sc_14_P_7_7_0.7": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "HEG3D/sc_14_P_7_7_0.8": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "HEG3D/sc_14_P_7_7_0.9": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "HEG3D/sc_14_P_7_7_1": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "HEG3D/sc_14_P_7_7_2": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "HEG3D/sc_14_P_7_7_3": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "HEG3D/sc_14_P_7_7_4": "c7326eef430e911403904bb4dcc3e68e3c2f5a69",
+    "HEG3D/sc_14_P_7_7_5": "4f325694af52b122b1061776b91b9ed429b439cc",
+    "HEG3D/sc_14_P_7_7_6": "34181b5ad9ac13228945afe43fb7498a1f98552d",
+    "HEG3D/sc_14_P_7_7_7": "dfd9b09357f1d9da338cbee17e8880d62581b194",
+    "HEG3D/sc_14_P_7_7_8": "394924eb6d173f11720949183c92c907495f2e4a",
+    "HEG3D/sc_14_P_7_7_9": "686138660589171819f87cdc43b88f6cccc18329",
+    "HEG3D/sc_14_P_7_7_10": "3cd945a40fd84e3130b3f025b15f6fd1fc591a5b",
+    "HEG3D/sc_14_P_7_7_15": "d52eb28037dfaa97871c89b7ea519378614b102e",
+    "HEG3D/sc_14_P_7_7_20": "a234ecb1727f8e84e82092ea29baaf3f1a754d62",
+    "HEG3D/sc_14_P_7_7_30": "a4aded0a49d8e04a2787f31d9e249aa6d8e5a704",
+    "HEG3D/sc_14_P_7_7_40": "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5"
+  }
+}
