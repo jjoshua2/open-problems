@@ -102,9 +102,17 @@ def logpsi(p, g, x):
         h = h + _lin(q["m2"], jnp.tanh(_lin(q["m1"], jnp.concatenate([h, ms, mo, ma], -1))))
     # Jastrow factor
     j = p["jas"]; cu = p["cusp"]
-    J = jnp.sum(jnp.tanh(_lin(j["l1"], h))@j["l2"])
+    # `ref` (optional, constants) only shifts log|psi| by a constant: most hidden units sit near a fixed value, and
+    # adding hundreds of them up would cost two digits of the finite differences the verifier takes
+    ref = p.get("ref")
+    t = jnp.tanh(_lin(j["l1"], h))
+    J = jnp.sum((t if ref is None else t-ref["l"])@j["l2"])
     n1 = jnp.sum(fen[:nu], 0)@j["an"]; n2 = jnp.sum(fen[nu:], 0)@j["an"]
-    J = J + jnp.sum(jnp.tanh(_lin(j["a1"], jnp.concatenate([n1+n2, (n1-n2)**2, c], -1)))@j["a2"])
+    t = jnp.tanh(_lin(j["a1"], jnp.concatenate([n1+n2, (n1-n2)**2, c], -1)))
+    if ref is not None:
+        b = jnp.broadcast_to
+        t = t-jnp.tanh(_lin(j["a1"], jnp.concatenate([b(ref["n"], n1.shape), b(ref["m"], n1.shape), c], -1)))
+    J = J + jnp.sum(t@j["a2"])
     J = J + .5*jnp.sum(fs@j["ee_s"]) + .5*jnp.sum(fo@j["ee_o"])
     ren = jnp.sqrt(ren2)
     iu = np.triu_indices(ne, 1)

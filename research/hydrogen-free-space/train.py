@@ -3,7 +3,7 @@ geometries of the same N at once. One parameter set is trained on all of them.""
 import argparse, os, pickle, time
 import jax, jax.numpy as jnp, numpy as np, scipy.linalg as sl
 import jax.flatten_util
-import wf, lap
+import swap, wf, lap
 
 ap = argparse.ArgumentParser()
 A = ap.add_argument
@@ -50,14 +50,17 @@ def lpg(p, x):
 
 @jax.jit
 def sample(p, x, key, step, nm):
-    lp = lpg(p, x)
+    """nm Gaussian moves, every second one followed by an up-down exchange."""
+    r0 = jnp.sqrt(jnp.sum((geo[:, 1]-geo[:, 0])**2, -1)); gg = jax.vmap(lambda R: wf.geometry(p, R))(geo)
+    f = lambda g, y: jax.vmap(lambda z: wf.logpsi(p, g, z)[1])(y)
+    mv = lambda sw: jax.vmap(lambda g, r, y, l, k, h: swap.step(lambda z: f(g, z), n, r, y, l, k, h, sw))
     def body(i, s):
         x, lp, key, acc = s
         key, k1, k2 = jax.random.split(key, 3)
-        y = x+step[:, None, None]*jax.random.normal(k1, x.shape, x.dtype)
-        l2 = lpg(p, y); ok = jnp.log(jax.random.uniform(k2, lp.shape)) < 2*(l2-lp)
-        return jnp.where(ok[..., None], y, x), jnp.where(ok, l2, lp), key, acc+jnp.mean(ok, 1)
-    x, lp, key, acc = jax.lax.fori_loop(0, nm, body, (x, lp, key, jnp.zeros(ng, x.dtype)))
+        x, lp, a = mv(False)(gg, r0, x, lp, jax.random.split(k1, ng), step)
+        x, lp = jax.lax.cond(i % 2 == 0, lambda z: mv(True)(gg, r0, *z, jax.random.split(k2, ng), step)[:2], lambda z: z, (x, lp))
+        return x, lp, key, acc+a
+    x, lp, key, acc = jax.lax.fori_loop(0, nm, body, (x, lpg(p, x), key, jnp.zeros(ng, x.dtype)))
     return x, key, acc/nm
 
 
