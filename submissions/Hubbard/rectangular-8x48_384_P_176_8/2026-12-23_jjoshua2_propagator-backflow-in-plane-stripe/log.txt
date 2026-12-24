@@ -1,30 +1,56 @@
-Prepared by an AI system (Claude in Claude Code), not checked by a person.
+Lines of the verifier run by us; warnings of NetKet and the tracebacks of our own stops ("exit 143") are left out.
 
-== own measurement (own C++ sampler): energy per site, as reported in README.md ==
-E/site -0.678749 +- 0.000045   128 chains from random configurations, burn-in 220 sweeps, 256 samples per chain two sweeps apart, double precision, n 32768, seed 11
-Split R-hat 0.9999 for the energy and 1.0099 for log psi. The error bar comes from the spread of the chain means.
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 0, 28.5 min so far]
+[score] local-energy check (block 0): max |dE| 2.73e-12, pass True
+exit 143
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 3, 52.4 min so far]
+[score] 8192 samples, 59.3 min, E_total -261.503119, sigma_total 0.0317
+exit 143
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 7, 80.5 min so far]
+[score] 16384 samples, 87.3 min, E_total -261.512959, sigma_total 0.024
+[score] 24576 samples, 113.0 min, E_total -261.500648, sigma_total 0.0222
+[score] 32768 samples, 140.2 min, E_total -261.492921, sigma_total 0.018
+exit 143
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 14.0 h; seed 1
+[continued at block 16, 140.2 min so far]
+[score] 40960 samples, 166.0 min, E_total -261.502625, sigma_total 0.0155
+[score] 49152 samples, 191.8 min, E_total -261.503487, sigma_total 0.0156
+[score] 57344 samples, 217.9 min, E_total -261.499017, sigma_total 0.0157
+[score] 65536 samples, 245.9 min, E_total -261.508508, sigma_total 0.0114
+[score] 73728 samples, 271.9 min, E_total -261.512103, sigma_total 0.0111
+[score] 81920 samples, 298.4 min, E_total -261.508494, sigma_total 0.0111
+[score] 90112 samples, 323.3 min, E_total -261.508287, sigma_total 0.0111
+[score] 98304 samples, 350.2 min, E_total -261.509880, sigma_total 0.0111
+[score] 106496 samples, 375.1 min, E_total -261.513598, sigma_total 0.0111
+[score] 114688 samples, 397.6 min, E_total -261.516369, sigma_total 0.011
+[score] 122880 samples, 422.3 min, E_total -261.521610, sigma_total 0.0111
+[score] 131072 samples, 448.0 min, E_total -261.522515, sigma_total 0.008
+[score] E/site -0.68104822 +- 2.1e-05, status warn, qualified True, 131072 samples, 7.47 h
+exit 0
 
-== op_verify.py logpsi-check (verifier v1.14.3, commit 83528b6) ==
-Command: op_verify.py logpsi-check --instance-file rectangular-8x48_384_P_176_8.json --state python:research/hubbard-backflow/entry/8x48/host_state.py:build --params state.npz --configs configs.npz
+tests of seed 1
+  chains: pass, M = 64
+  rhat: pass, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0038
+  ess: pass, ESS bulk 114368, tail 119899, IAT 1.12
+  sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.05
+  thermalisation: pass, Geweke z +0.27, halves z +1.72, MSER cut 0.0% (z +0.00)
+  tails: pass, Hill tail index 3.33 (sqrt-n 3.38, 0.1% 3.33)
+  acceptance: pass, mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0
+  modes: warn, high-log|psi| chains 0.016 at +1.49, weight 0.31
+
+op_verify.py logpsi-check
 {
  "n": 48,
- "max_abs_dlog_abs": 2.842170943040401e-14,
+ "max_abs_dlog_abs": 3.126388037344441e-13,
  "max_abs_dphase": 0.0,
  "pass": true,
  "framework": "python",
  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
 }
-
-== op_verify.py logpsi-check (verifier v1.11) ==
-Command: op_verify.py logpsi-check --instance-file rectangular-8x48_384_P_176_8.json --state python:research/hubbard-backflow/entry/8x48/host_state.py:build --params state.npz --configs configs.npz
-{
- "n": 48,
- "max_abs_dlog_abs": 2.842170943040401e-14,
- "max_abs_dphase": 0.0,
- "pass": true,
- "framework": "python"
-}
-
-The configurations and their log psi in configs.npz come from the training engine (research/hubbard-backflow/entry/configs.py).
-State and checkpoint: research/hubbard-backflow/entry/8x48/ at commit 4338921c537db4a3e4ce54310dcebb80a80e1e99; sha256 of state.npz f0e8cf68db236757589926d72d06f388a7a014b5bed933c246c23a4b6ccb0e08.
-The verifier's score has not been run on this state for this entry.
