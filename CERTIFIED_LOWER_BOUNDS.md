@@ -1602,3 +1602,14 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/fcc_102_P_51_51_2 | -73513/1000000 | -3749163/500000 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
 | HEG3D/fcc_178_P_89_89_2 | -33127/500000 | -2948303/250000 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
 | HEG3D/fcc_226_P_113_113_2 | -17561/250000 | -1984393/125000 | HEG3D-COMPACT-NONCUBIC-MORE | ready; exact primitive geometry |
+
+### Dec 24: half-filled L10 ext12 and final Bose 3×3 patch improvement
+
+[Half-filled Hubbard proof and full selected witness](https://github.com/jjoshua2/open-problems/tree/ab592b8d1a6b145ee7fdc3b043ac7d24889f2a28/research/certified-hubbard-pqg-L10-half-ext12): exact U2 lower −1.193117/site, gain .023114 over minimal −1.216231, about 49% of remaining gap to listed stochastic AFQMC −1.16908. Root independent raw fraction replay identical. U4 300-step trial did not beat existing exact lower and is retained as negative, not promoted.
+
+[Final Bose 3×3 orbit certificate](https://github.com/jjoshua2/open-problems/tree/ab592b8d1a6b145ee7fdc3b043ac7d24889f2a28/research/certified-bose-hubbard-3x3-U8p5-orbit): U=8.5 periodic 64-site unit filling, −17/10/site, +.050 over previous −7/4. D4 orbit search and scaled integer positive weights enabled 400,356 representatives. Independent Python verification expanded all 3,124,550 occupation rows; exact integer residual minimum 293527599379200, exact analytic all-higher-sector tail −116640/72000, periodic patch coverage and source metadata pass. Completes 8/8 earlier Bose 3×3 improvements. Targeted rigorous comparator check found no stronger matching Bose floor; not a global literature claim. Listed stochastic variational estimate −1.544668(3) is not a rigorous lower comparator. Both entries already registered, distinct count unchanged.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_50_2 | -1193117/1000000 | -1193117/10000 | HUB-PQG-L10-HALF-EXT12 | ready; exact radical certificate |
+| BoseHubbard/square_64_P_b64_U8.5 | -17/10 | -544/5 | BOSE-3X3-ORBIT-U8P5 | ready; all occupation sectors certified |
