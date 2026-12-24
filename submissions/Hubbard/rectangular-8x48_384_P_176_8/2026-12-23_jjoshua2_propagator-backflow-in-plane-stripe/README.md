@@ -17,7 +17,7 @@ The first orbitals and pair factors were taken from the published 6x48 states of
 
 **Training.** On a CPU. psi0 by stochastic reconfiguration, first on 6x16 with 42+42 electrons, then on 8x48 for 74 steps of 2,048 samples. The c_k by a linear fit on 8,192 samples, judged on held-out chains. Then all 1,561 numbers together for 48 steps of 2,048 samples. The checkpoint is a running average of the last steps.
 
-**Code.** `research/hubbard-response-long/entry/8x48/` at the commit in `metadata.yaml`: `host_state.py` is the log psi for the verifier, `fast_host.cpp` the C++ behind it, in double precision. The training code is two folders up. Code and checkpoint are Apache-2.0.
+**Code.** `research/hubbard-response-long/entry/8x48-gpu/` at the commit in `metadata.yaml`: `host_state.py` is the log psi for the verifier. On a machine with a GPU it runs `jax_host.py`, otherwise `fast_host.cpp`, both in double precision. The training code is two folders up. Code and checkpoint are Apache-2.0.
 
 ## Measurement
 
@@ -35,8 +35,11 @@ The verifier was v1.14.3 with three changes of ours, none of which touches how e
 - it saves after every block and can continue after a stop. The first run was stopped and continued several times, partly to put in faster builds of the same C++ (amplitudes equal to 3e-13);
 - it doesn't round configurations that are integers already, only to save time.
 
+The runs above used the C++ on a CPU.
+
 ## Checks
 
+- The JAX version gives the same log psi as the C++: largest difference 1.4e-12 on 48 configurations (`logpsi-check`), 2.3e-13 on 752 connected ones. Inside the verifier, with 8 chains and the same seed, both give the same chains and the same local energies to 2.2e-10 relative. **We had no GPU, so all of this ran on a CPU.**
 - The verifier's two local-energy evaluations agree on this state to 3e-12.
 - `op_verify.py logpsi-check` passes on 48 configurations (largest difference 3e-13, output in `log.txt`).
 - The fast amplitude ratios match a from-scratch evaluation to 1e-12.
@@ -45,8 +48,13 @@ The verifier was v1.14.3 with three changes of ours, none of which touches how e
 
 ## Running it
 
-It needs NumPy and g++. The C++ is compiled on first use against the OpenBLAS inside the NumPy wheel. It uses all CPU cores and no GPU. On a machine with 16 GB pass `--chunk-size 49152`, because the default evaluates all connected configurations of a block at once.
-**One measurement takes about 7 hours on 4 CPU cores with the changes above, and probably 8 to 9 with the unmodified verifier. That is past the 4-hour default of `maintainer/remeasure.sh`. Please give the script a longer limit as its fourth argument, or use a host with many CPU cores: we expect about 3 hours on 16, but haven't timed it.** The state this one replaces took about 3.5 hours on the same 4 cores.
+It needs NumPy and g++, and nothing beyond the verifier's own JAX for the GPU. Where JAX sees a GPU, the state first compares four configurations with the C++ and goes back to the CPU if they differ or the GPU fails.
+It takes about 4 GB of GPU memory next to the verifier's own; if both don't fit, set `XLA_PYTHON_CLIENT_MEM_FRACTION` below 0.75 for the verifier.
+
+**We expect one measurement to take about 2 to 3.5 hours on an A100. This is an estimate from operation counts and the verifier's own time per step, not a timing.** On 4 CPU cores it takes about 7 hours with the changes above.
+
+Both versions keep the matrices of the last configurations between calls and update them, like the listed 6x48 entries of alkaplan. The verifier's `adapters/README.md` asks for no state between calls: here a value depends on earlier calls only through rounding, at most about 3e-10 in log psi in our tests, against 1e-8 (relative) allowed by its repeat test.
+On a CPU with 16 GB pass `--chunk-size 49152`, because the default evaluates all connected configurations of a block at once.
 
 ## AI involvement
 
