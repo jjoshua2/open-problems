@@ -4,6 +4,7 @@
 //   soft = -(n + w / 10): blocks of rows along y with T_b = sum_{i in b} t_i, a = prod_b (1 + u_b) (1 + sum_b (T_b - u_b)), u = T / (1 + (T / w)^2). (Without the cut w the product grows like 1 / psi0^2 and fails.)
 //   G = (b Phi) (R Phi)^-1 (R g) = <c~+_a c~_b>, smoothed by g on the annihilation side and b on the creation side;  f = Wick products of G on a site or a bond, sorted by the
 //   states of the two sites in x and the place in the stripe. Channels and tables are those of loc.cpp (N-04, two-body response), partner sites and hoppings are general here.
+// Where det[R Phi] vanishes to rounding (an entry of G above 1e7: configurations with exact symmetry, mostly) the bracket can't be computed and psi is defined as zero. Without this, chains from random starts get stuck there.
 // A move is R' = R + U V with rank n (see cbf.cpp). With T = Phi M^-1, bT = b Phi M^-1, Q = g - T R g, S = 1 + V T U:   G' = G + (bT U) S^-1 (V Q),  Q' = Q - (T U) S^-1 (V Q).
 #include "cbf.cpp"
 static const int NTOT = 128;                                  // 0 oo,7 zz,14 xx,21 yy (7 each) | 28 ox(10) | 38 oz(6) | 44 n(10) 54 x(10) 64 z(6) | 70 hop(16) 86 hop*n_i(16) 102 hop*n_j(16) 118 pair hop(10)
@@ -48,7 +49,11 @@ template <class R> struct RChain : Chain<R> {
     for (int i = 0; i < L; i++) { const double t = ts[i] + m0, u = t / (1 + f * t * t); S1 += u; D += t - u; }
     if (w) for (int i = 0; i < L; i++) { const double t = ts[i] + m0, u = f * t * t, d = (1 - u) / ((1 + u) * (1 + u)); w[i] = d + (1 - d) / (1 + D); }
     return exp(S1) * (1 + D); }
-  double contract(const R* G) { const double* e_ = q->eta; const int L_ = L; R *h[4], *Aa[4]; for (int e = 0; e < 4; e++) { h[e] = &pm[(size_t)e * L]; Aa[e] = &pm[(size_t)(4 + e) * L]; } const R *u0 = G, *u1 = G + L, *u2 = G + 2 * L, *u3 = G + 3 * L;
+  double contract(const R* G) {
+    { R big = 0; const int n4 = 4 * L * q->ns;
+      #pragma omp simd reduction(max : big)
+      for (int i = 0; i < n4; i++) big = std::max(big, std::fabs(G[i])); if (!(big < (R)1e7)) { ts.assign(L, 0); return 0; } }
+    const double* e_ = q->eta; const int L_ = L; R *h[4], *Aa[4]; for (int e = 0; e < 4; e++) { h[e] = &pm[(size_t)e * L]; Aa[e] = &pm[(size_t)(4 + e) * L]; } const R *u0 = G, *u1 = G + L, *u2 = G + 2 * L, *u3 = G + 3 * L;
     static thread_local std::vector<R> ev, ew, yv; yv.assign(L, 0); R* __restrict yy = yv.data(); ev.assign(e_, e_ + L); ew.resize(L); const R* ei = ev.data(); R* ej = ew.data();
     for (int d = 0; d < q->ns; d++) {
       const R *b0 = G + (size_t)(d * 4) * L, *b1 = b0 + L, *b2 = b1 + L, *b3 = b2 + L; for (int e = 0; e < 4; e++) { perm(d, G + (size_t)e * L, h[e]); perm(d, G + (size_t)(q->bk[d] * 4 + e) * L, Aa[e]); } perm(d, ei, ej); const R* c = &Cs[(size_t)d * 16 * L];
@@ -146,7 +151,8 @@ template <class R> struct RChain : Chain<R> {
       double c = r.uni(); int i = r.below(L), j, x, y;
       if (c < pswap + pany) { j = c < pswap ? m->nn[4 * i + r.below(4)] : (i + 1 + r.below(L - 1)) % L; x = s[j]; y = s[i]; if (x == y) continue; }
       else { j = m->nn[4 * i + r.below(4)]; int bit = 1 + r.below(2); if (!((s[i] ^ s[j]) & bit)) continue; x = s[i] ^ bit; y = s[j] ^ bit; }
-      this->prop++; double v = this->prepare(i, j, x, y); if (!(r.uni() < v * v)) continue; nf++; v = factor(); if (r.uni() < v * v) { accept(); this->acc++; }
+      this->prop++; double v = this->prepare(i, j, x, y); const double w = std::min(4.0, std::max(0.25, v * v));     // first test on psi0 alone, its ratio cut to 1/4 .. 4: next to a zero of psi0 the bracket makes up for any ratio, and an uncut first test traps the chain
+      if (v == 0 || !(r.uni() < w)) continue; nf++; v *= factor(); if (r.uni() < v * v / w) { accept(); this->acc++; }
     }
   }
   template <class F> double connected(F&& f) {                // sum of H(x, x') psi0(x') / psi0(x) times f, x' != x

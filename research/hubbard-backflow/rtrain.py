@@ -18,7 +18,7 @@ def average():
 def save(): _, v = np.linalg.eigh(avg["P"]); store(a.out + "_avg.npz", cbf.State(st.geo, st.N, v[:, -st.N:], U=st.U, t2=st.t2, prof=st.prof, **{k: avg[k] for k in EK}), avg["c"], avg["c0"], mass=avg["m"], x=x); store(ck, st, c, c0, x=x, rng=r, it=it, prev=prev)
 prev = d["prev"].copy() if not fresh and "prev" in d and len(d["prev"]) == PA + K + 1 else np.zeros(PA + K + 1); end = it + a.steps; last = time.time()
 while it < end and time.time() - T00 < 60 * a.minutes:
-    t0 = time.time(); oc, oe, ol, info = rbf.run32(R, c, c0, x, r, ns=a.per, thin=a.thin, chains32=True); t1 = time.time(); e = oe.ravel().copy(); n = len(e); q = oc.reshape(n, L); med = np.median(e); s = 1.4826 * np.median(abs(e - med))
+    t0 = time.time(); oc, oe, ol, info = rbf.run32(R, c, c0, x, r, ns=a.per, thin=a.thin, chains32=False); t1 = time.time(); e = oe.ravel().copy(); n = len(e); q = oc.reshape(n, L); med = np.median(e); s = 1.4826 * np.median(abs(e - med))
     R_ = R; O, F, av, _, bad = rbf.grad(R, c, c0, q, cls, lab, K); t2 = time.time(); X = np.hstack([O * sc, F, av[:, None] / L]).astype(np.float64)
     ec = np.clip(e, med - 6 * s, med + 6 * s); m0 = np.median(X, 0); lim = np.maximum(6 * np.percentile(abs(X - m0), 99, axis=0), 12 * X.std(0)) + 1e-12; X = np.clip(X, m0 - lim, m0 + lim); X -= X.mean(0); sd = X.std(0); keep = sd > 1e-7; v = sd ** 2; vb = np.r_[np.full(PA, v[:PA].mean()), np.full(K, np.median(v[PA:PA + K])), v[-1]]
     if a.fix0: keep[:PA] = False
