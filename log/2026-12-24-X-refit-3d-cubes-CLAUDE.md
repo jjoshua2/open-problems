@@ -6,7 +6,7 @@ system: HEG3D sc cubes, unpolarized, 66 (rs 1, 2, 5, 10, 20), 114 (rs 0.5, 1, 2,
 outcome: helped
 evidence: own sampling
 branch: claude-q14-cubes-20261223
-commit: e1a9cb58aef384a52941049504ca711bffa420a2
+commit: f23dd92f3abda156f5fb0b0da91a2500fe4a096e
 pr: 
 ---
 
@@ -27,6 +27,7 @@ pr:
 | 114 | 5 | -75834.6 ± 2.5 | -75802.8 ± 2.7 | 32 | #270 |
 | 114 | 20 | -31799.5 ± 0.6 | -31525.8 ± 14.1 | 274 | #100 |
 | 162 | 10 | -53924.0 ± 1.0 | -53505.7 ± 21.0 | 418 | #129 (without the plane-wave backflow) |
+| 162 | 20 | -31863.3 ± 0.4 | -31514.1 ± 17.8 | 349 | #121 |
 
 At 66 electrons these lie 215 (rs 10), 512 (rs 5) and 1,098 (rs 2) below the listed fixed-node diffusion values, whose nodes have no backflow.
 
