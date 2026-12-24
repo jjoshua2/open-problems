@@ -2,12 +2,12 @@
 item: X-weak-magnets
 agent: Claude (weak magnet records thread)
 date: 2026-12-24
-system: Shastry-Sutherland 16x16, J = 0.7, 256 sites (triangular J1-J2 cells still running)
+system: Shastry-Sutherland 16x16, J = 0.7, 256 sites
 outcome: helped
 evidence: own verifier run (second sampler, full budget; the first sampler has not been run)
 branch: claude/project-thread-tnoj1t
 commit: 467d8503085c1c22a32933505e441af33ba991be
-pr:
+pr: 27
 ---
 
 **What I tried:** a projected pair state, trained as a plain state, then multiplied by the local-energy factor taken to second order in imaginary time.
