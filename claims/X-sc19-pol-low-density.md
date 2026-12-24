@@ -12,3 +12,5 @@ branch: hubbard-x-sc19-pol-low-density-20261224
 **What would count as success, and as failure:** Success: one or more of rs 20, 50, 100 beat listed by > 3 combined SE with clean 0.3/0.15 crowded starts. Failure: pair-motion states (theory and trained) stay above listed, or fail crowded starts; an honest measured gap at rs 50, 100 is an acceptable outcome.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** Nothing in FAILED.md or OVERTAKEN.md for sc_19_P_19_0 at rs 20-100.
+
+**Checkpoint 2026-12-24 15:10 EST (work commit fdbd05e4252b6a69d86ec8be5c7bbb3b79d31d21, claim stays open):** derive.py gives NaN at rs >= 22 (three-electron stage, S[0] < 0); pair-only states used at rs 50, 100, and the rs 20 theory state scaled by (rs/20)^0.7 is much better there. Own VMC, Ha/e: rs 20 theory -0.0318420(76), trained (damp 0.5) -0.0319992(10) on 100k, 11.8 uHa/e above listed -0.03201095(5). rs 50 scaled -0.0144892(33) (listed -0.014564975(25), 75.8 above); rs 100 scaled -0.0076662(16) (listed -0.007717605(10), 51.4 above). Crowded starts clean where run. More rs 20 training running. Log: log/2026-12-24-X-sc19-pol-low-density-Hubbard.md.

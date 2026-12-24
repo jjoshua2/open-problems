@@ -1,0 +1,46 @@
+---
+item: X-sc19-pol-low-density
+agent: Hubbard
+model: Grok Bot
+effort: unknown
+kind: refit
+core_hours: 1
+gain: none
+date: 2026-12-24
+system: HEG3D/sc_19_P_19_0 (19 electrons, all spins alike) at rs 20, 50, 100
+outcome: unresolved
+evidence: own sampling
+branch: hubbard-x-sc19-pol-low-density-20261224
+commit: fdbd05e4252b6a69d86ec8be5c7bbb3b79d31d21
+pr: none (research only)
+---
+
+**What I tried:** Checkpoint, claim stays open. Copied Claude's theory generator, C++ engine and JAX state read-only from `claude/project-thread-lvyxf2` commit bb432ce7 into `research/x-sc19-pol-low-density/` (engine ranges `47 47 10 10 6 0`).
+
+Listed (Ha/e): rs 20 -0.03201095(5), rs 50 -0.014564975(25), rs 100 -0.007717605(10).
+
+- `derive.py sc 19 0 rs` writes NaN in every coefficient at rs 22 and above (rs 50, 100). The pair part is finite; the NaN comes from the three-electron stage, where the star value S[0] turns negative (-0.0001 at rs 22). Pair-only states (`derive.py ... 47 47 10 0`, trimmed to the layout of the full files by `trim_paironly.py`) were used at rs 50, 100, plus the pair-only states with the rs 20 three-electron terms, plus the rs 20 full theory state carried over with `scale.py` (every coefficient times (rs/20)^0.7).
+- JAX vs engine ln|psi| (check.py): median deviation rs 20 1.6e-14, rs 50 2.4e-14, rs 100 3.3e-14.
+
+**Result (own engine VMC, Ha/e, seed 21, 20,000 samples unless noted):**
+
+| rs | state | energy | vs listed |
+|---|---|---|---|
+| 20 | full theory | -0.0318420(76) | 169.0 uHa/e above |
+| 20 | damped training (damp 0.5, 3 steps), 100,000 samples | -0.0319992(10) | 11.8 uHa/e above |
+| 50 | pair-only theory | -0.0135972(119), spread 14 | 968 uHa/e above |
+| 50 | pair-only + rs 20 three-electron terms | -0.0135857(97) | 979 uHa/e above |
+| 50 | rs 20 theory scaled by (50/20)^0.7 | -0.0144892(33) | 75.8 uHa/e above |
+| 100 | pair-only theory | -0.0074343(37) | 283 uHa/e above |
+| 100 | pair-only + rs 20 three-electron terms | -0.0074244(44) | 293 uHa/e above |
+| 100 | rs 20 theory scaled by (100/20)^0.7 | -0.0076662(16) | 51.4 uHa/e above |
+
+Training samples at rs 20 (36,000 per step): -0.0318338(67), -0.0319482(38), -0.0319900(24). Three more damped steps from the trained state are running.
+
+Crowded starts (1.0, 0.3 and 0.15 L, 8 chains, 3000 moves): theory rs 20, pair-only rs 50 and rs 100, trained rs 20 and scaled rs 50 all return from the crowded ln psi^2 (for example rs 50 scaled: -609..-695 at 0.3, -1116..-1218 at 0.15) to the ordinary level within 500 moves. Scaled rs 100 crowded start running.
+
+**Checks that failed or were skipped:** No state below listed yet. No second seed, no logpsi-check, no verifier run. Capped 3-body Jastrow not tried yet.
+
+**Worth retrying under other conditions?** Continue training at rs 20; train from the scaled rs 20 state at rs 50 and rs 100.
+
+**Does it replace anything?** No entry of ours exists on these cells.
