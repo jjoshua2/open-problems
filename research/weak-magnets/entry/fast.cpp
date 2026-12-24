@@ -30,9 +30,9 @@ struct Slot {
   bool eval(const int8_t *y, Val &v) {      // false: too far away, or an update would be inaccurate
     int u[4], d[4], k = diff(y, x.data(), u, d); if (k < 0) return false; if (k == 0) { v = base; return true; }
     if (std::equal(y, y + N, last.data())) { v = vlast; return true; }
-    if (k > 1) { int a[4], b[4]; if (diff(y, last.data(), a, b) == 1 && diff(last.data(), x.data(), u, d) == 1) { if (!move(u[0], d[0])) return false; }
-      else while (k > 1) { if (!move(u[k - 1], d[k - 1])) return false; k--; }
-      base = value(S, S.lg, S.sg < 0); if (diff(y, x.data(), u, d) != 1) return false; }
+    if (k > 1) { int a[4], b[4]; if (diff(y, last.data(), a, b) == 1 && diff(last.data(), x.data(), u, d) == 1) { if (!move(u[0], d[0])) return false; base = vlast; }     // the last proposal was accepted
+      else { while (k > 1) { if (!move(u[k - 1], d[k - 1])) return false; k--; } base = value(S, S.lg, S.sg < 0); }
+      if (diff(y, x.data(), u, d) != 1) return false; }
     v = near(y, u[0], d[0]); std::copy(y, y + N, last.begin()); vlast = v; return true; }
   Val get(const int8_t *y) { Val v; if (!eval(y, v)) { load(y); v = base; } return v; }
 };
