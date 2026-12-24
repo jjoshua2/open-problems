@@ -1,0 +1,11 @@
+sampled state -19776.34 +- 0.52 sd 59.4 n 15360
+shift 1e-01 step 1.0 held-out gain -1.70 +- 0.33 ESS 0.98  17s
+shift 1e-02 step 1.0 held-out gain -2.01 +- 0.83 ESS 0.91  18s
+shift 3e-03 step 1.0 held-out gain -1.63 +- 1.57 ESS 0.77  17s
+shift 1e-03 step 1.0 held-out gain -0.71 +- 2.67 ESS 0.44  17s
+shift 3e-04 step 1.0 held-out gain -3.05 +- 1.35 ESS 0.68  19s
+shift 1e-04 step 1.0 held-out gain -0.92 +- 1.91 ESS 0.59  16s
+shift 1e-05 step 1.0 held-out gain +15.97 +- 3.48 ESS 0.44  17s
+shift 1e-02 step 0.5 held-out gain -1.73 +- 0.30
+chosen shift 1e-02 step 1.0 held-out gain -2.01 +- 0.83 ESS 0.91
+saved /home/user/r58/k1.npz [7.11, 0.0, 6.94, 1.0, 0.0, 24.49, 5.73, 0.85, 0.4, 0.33, 1.29, 0.24, 0.14, 0.0] tri 79.29 eta0 [-0.0655 -1.4106] plane waves [0.0003, 0.0, -0.0, -0.0001, -0.0, 0.0, 0.0001, -0.0001, -0.0003, -0.0, 0.0, 0.0001, 0.0, -0.0001, -0.0001, 0.0001] bounded [-0.0, 0.001, -0.0, 0.0, 0.001, -0.0, 0.001, -0.002, -0.001, -0.005, 0.008, -0.04]

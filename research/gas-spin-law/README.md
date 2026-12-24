@@ -67,7 +67,7 @@ Take the positions from a state and ask how free electrons would hand out the sp
 | 58 electrons, rs 5 | 3.6 ± 0.7 |
 | 12 others, 2D and 3D | -0.02 to 1.5, errors 0.1 to 0.6 |
 
-Three small cells (26 electrons at rs 10, 20 and 50) are near 1 and also clearly above 0. The swap ratios have long tails, so these errors may be too small. The two worst states also have too much spin fluctuation at long wavelength compared with free spins at the same positions. Refitting their spin-dependent pair factor is the obvious repair. The energy it would gain has not been measured.
+Three small cells (26 electrons at rs 10, 20 and 50) are near 1 and also clearly above 0. The swap ratios have long tails, so these errors may be too small. The two worst states also have too much spin fluctuation at long wavelength compared with free spins at the same positions. **Tried since, at rs 50:** a refit cut `<S^2>` from 5.6 ± 0.6 (second reading) to 2.5 ± 0.3, and the energy changed by only 0.9 ± 0.8 microhartree per electron ([heg2d-58b50](../heg2d-58b50/README.md)). So mixed spin is a warning sign, not a source of energy we can resolve there.
 
 ## 4. Polarized against balanced liquid
 

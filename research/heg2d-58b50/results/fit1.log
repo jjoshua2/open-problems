@@ -1,0 +1,4 @@
+sampled state -19764.56 +- 0.46 sd 61.0 n 15360
+linear+eta         Q 0.00 held-out gain -4.64 +- 0.43 ESS 0.87 shift 1e-04 step 0.3
+all                Q 0.00 held-out gain -6.76 +- 0.73 ESS 0.77 shift 1e-06 step 0.3
+saved /home/user/r58/runs/58b50/n1.npz [6.95, 0.0, 6.25, 1.0, 0.0, 5.59, -1.02, -0.9, -0.21, 0.11, 1.21, 0.22, 0.17, 0.04] tri 40.298 eta0 [-0.0432 -1.3506]

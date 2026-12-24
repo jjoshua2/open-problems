@@ -1,0 +1,8 @@
+sampled state -19776.34 +- 0.52 sd 59.4 n 15360
+shift 1e-01 step 1.0 held-out gain -1.72 +- 0.32 ESS 0.98  14s
+shift 1e-02 step 1.0 held-out gain +14.97 +- 3.92 ESS 0.04  14s
+shift 3e-03 step 1.0 held-out gain -2.37 +- 1.17 ESS 0.86  14s
+shift 1e-03 step 1.0 held-out gain -2.09 +- 2.11 ESS 0.59  15s
+shift 3e-04 step 1.0 held-out gain -3.62 +- 1.44 ESS 0.66  15s
+shift 1e-04 step 1.0 held-out gain -0.70 +- 1.08 ESS 0.63  15s
+shift 1e-05 step 1.0 held-out gain +2.82 +- 1.12 ESS 0.63  16s
