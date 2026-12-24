@@ -1,0 +1,122 @@
+[
+  {
+    "key": [
+      4,
+      4,
+      "P",
+      7,
+      8
+    ],
+    "lower": "-85969/100000",
+    "source": "cal_L4_U8_nf7_ext12.exact.json",
+    "proof_sha256": "d02fed3f717918431ca994cd77173c549d632e35d9d04751d1e2fd925ba274da"
+  },
+  {
+    "key": [
+      4,
+      4,
+      "P",
+      8,
+      4
+    ],
+    "lower": "-438837/500000",
+    "source": "cal_L4_U4_nf8_ext12_ph.exact.json",
+    "proof_sha256": "5a71222c34f477e91c74003041fe05486ab3d0cbc04f1398e3df7577a7ad74cd"
+  },
+  {
+    "key": [
+      6,
+      6,
+      "P",
+      18,
+      2
+    ],
+    "lower": "-116301/100000",
+    "source": "L6_U2_nf18.exact.json",
+    "proof_sha256": "958a0e122f31780dcee3e5120d794306ff5dd987d5f2ade293fc9cd9b62a58c5"
+  },
+  {
+    "key": [
+      6,
+      6,
+      "P",
+      18,
+      4
+    ],
+    "lower": "-442201/500000",
+    "source": "L6_U4_nf18.exact.json",
+    "proof_sha256": "de9440bc5b05317fe9b0aab2e61f94471cc9db41654a3132138c7852f9f9f296"
+  },
+  {
+    "key": [
+      6,
+      6,
+      "P",
+      18,
+      6
+    ],
+    "lower": "-693513/1000000",
+    "source": "L6_U6_nf18.exact.json",
+    "proof_sha256": "dce5c4da49d47d5662f5ea3daaa6dfb6b0dcaa4445cea2d6c1ce0008d9b33767"
+  },
+  {
+    "key": [
+      6,
+      6,
+      "P",
+      18,
+      8
+    ],
+    "lower": "-140531/250000",
+    "source": "L6_U8_nf18.exact.json",
+    "proof_sha256": "205468f265eef2eb9adcfdd16e97159a752b0b7421616654c752abb46e87d691"
+  },
+  {
+    "key": [
+      8,
+      8,
+      "P",
+      25,
+      8
+    ],
+    "lower": "-493639/500000",
+    "source": "L8_U8_nf25_ext12.exact.json",
+    "proof_sha256": "6e532667bcd4c3168643a96b307e0020a56c5591a9726bd6730b894f162e66ce"
+  },
+  {
+    "key": [
+      8,
+      8,
+      "P",
+      28,
+      4
+    ],
+    "lower": "-536853/500000",
+    "source": "L8_U4_nf28_ext12.exact.json",
+    "proof_sha256": "75a1b7f442fcd360444efa5cb809f15f8d363a42bee021271b1bf36e981869d7"
+  },
+  {
+    "key": [
+      8,
+      8,
+      "P",
+      28,
+      8
+    ],
+    "lower": "-844179/1000000",
+    "source": "L8_U8_nf28_ext28.exact.json",
+    "proof_sha256": "cc6365d75bb72269c100c16d2b52d0037b8a8071f1fb07e8276fbb5ca359b171"
+  },
+  {
+    "key": [
+      8,
+      8,
+      "P",
+      32,
+      8
+    ],
+    "lower": "-141023/250000",
+    "source": "L8_U8_nf32_ext12_ph.exact.json",
+    "proof_sha256": "7ec20ff430ef61b3a9d1195cdbb2d3dc89ded9b73293c104d423deea8f946bfc"
+  }
+]
