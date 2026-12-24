@@ -1,0 +1,27 @@
+system: "Stripe Slater-Jastrow-backflow, full-parameter SR (Devin)"
+team: "Alex Kaplan"
+contact: "https://github.com/alkaplan"
+ai_involvement: "ai"
+ai_model: "Devin"
+harness: "Devin (Cognition AI)"
+instance: "Hubbard/rectangular-6x48_288_P_132_8"
+energy_per_site: -0.6730281363
+sigma_per_site: 0.0000371301
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "u8-nf132/stripes/host_gen.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/tree/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427"
+  checkpoint_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/raw/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/state.npz"
+  checkpoint_sha256: "c6f4661a8b7e89e531f1d85802f45cc88c9e9f2ba3a050d4598ca82bbbc4f9a2"
+  licence: "Apache-2.0"
+compute:
+  hardware: "1x NVIDIA Tesla T4 (optimisation), 1x NVIDIA H100 80GB per verifier score"
+  gpu_hours: 3.6
+  cpu_core_hours: null
+  notes: "about 0.8 T4 hours for 140 SR steps and local checks, 2.75 H100 hours for two verifier scores"
+paper: null
+date: "2026-12-16"
