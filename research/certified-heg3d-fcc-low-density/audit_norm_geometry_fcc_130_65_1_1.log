@@ -1,0 +1,73 @@
+{
+  "N": 130,
+  "Nup": 65,
+  "Ndn": 65,
+  "shape": "fcc",
+  "stretch": "1",
+  "grid": 63375,
+  "orbits": 1628,
+  "radius_shells": 516,
+  "reciprocal_cube_M": 39,
+  "active_q_radius_count": 1776,
+  "kinetic_integer_sum_all_spins": 1200,
+  "elementary_baseline": {
+    "HEG3D/fcc_130_P_65_65_30": {
+      "lower_rational": "-28795157/1000000000",
+      "upper_diagnostic": -0.02879515691326536
+    },
+    "HEG3D/fcc_130_P_65_65_40": {
+      "lower_rational": "-5455569/250000000",
+      "upper_diagnostic": -0.021822275763711766
+    },
+    "HEG3D/fcc_130_P_65_65_50": {
+      "lower_rational": "-17566257/1000000000",
+      "upper_diagnostic": -0.01756625648877553
+    },
+    "HEG3D/fcc_130_P_65_65_60": {
+      "lower_rational": "-1469879/100000000",
+      "upper_diagnostic": -0.01469878922831634
+    },
+    "HEG3D/fcc_130_P_65_65_70": {
+      "lower_rational": "-6317923/500000000",
+      "upper_diagnostic": -0.012635845147334453
+    },
+    "HEG3D/fcc_130_P_65_65_80": {
+      "lower_rational": "-11080569/1000000000",
+      "upper_diagnostic": -0.011080568940927942
+    },
+    "HEG3D/fcc_130_P_65_65_100": {
+      "lower_rational": "-1778313/200000000",
+      "upper_diagnostic": -0.008891564122193883
+    }
+  },
+  "kinetic_Ha_per_e_lower": 1.0843587780611752,
+  "kinetic_Ha_per_e_upper": 1.0843587780611752,
+  "scale_audits": [
+    {
+      "scales": [
+        "51665713/50000000",
+        "3079113/3125000",
+        "98786177/100000000"
+      ],
+      "mode_norm_lower": [
+        0.9999959969733019,
+        0.9999959935247125,
+        0.9999959865146821
+      ],
+      "mode_norm_upper": [
+        0.9999959969733019,
+        0.9999959935247125,
+        0.9999959865146821
+      ]
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG3D/fcc_130_P_65_65_30": "f83eb566a260a3b4dcabc6ff932c3c57dcb08d88",
+    "HEG3D/fcc_130_P_65_65_40": "2a2d9ca43f51c121a97e1167fce47cac0c6051e8",
+    "HEG3D/fcc_130_P_65_65_50": "993abbe93d1fca69203f747fbebbd2497c4027b1",
+    "HEG3D/fcc_130_P_65_65_60": "8e107f3f627363f57000f8cec1cbc70ffc0fb108",
+    "HEG3D/fcc_130_P_65_65_70": "775f907805ac18f03dd0a7ba2f567094dce25e4f",
+    "HEG3D/fcc_130_P_65_65_80": "ac0c1c74aeabafd068bad79c836b9c47535ba4b2",
+    "HEG3D/fcc_130_P_65_65_100": "0a468ee907def1b9deea6f0830fec489716f595d"
+  }
+}
