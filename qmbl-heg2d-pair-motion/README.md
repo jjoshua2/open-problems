@@ -32,6 +32,12 @@ We looked for them by linear response: all 1,472 opposite-spin and 348 like-spin
 
 Trained, their amplitudes follow a simple rule. In units of rs, times the area of the cell and divided by the usual value of the bracket, `-c` is about `6 exp(-0.6 D) (1 - 1.1 exp(-q^2))`. It hardly depends on the momentum transfer except at the smallest ones, as for a contact repulsion. It is the same at rs 10, 20 and 30 within the errors (`train/rule.py`), as for hard disks. For equal spins it is zero, which is what a contact interaction gives. `train/carry.py` uses this rule to start other sizes.
 
+A list of classes runs out of reach as the cell grows. 200 classes hold every lift up to `D = 7.7` at 26 electrons, 6.0 at 42, 4.3 at 58 and 2.2 at 114. By the rule above that is 97%, 94%, 70% and 17% of the weight `sum c^2 D`. So the state can also hold all lifts at once (parameter `cq`, `train/cell.py ... --law 1`):
+
+    c(k,l -> K,L) = sum_{m,j} g_mj exp(-b_m D) exp(-s_j q^2) / (pi N),    b = 0.3, 0.6, 1.2    s = 0, 0.25, 1, 4
+
+These 12 numbers do not depend on the size of the cell. `D` is a sum over the two electrons, so for each `b_m` the sum over all lifts splits into one sum over the momentum transfer `q` of `A_up(q) conj(A_down(q))`, where `A(q) = sum_k exp(-b_m (|k+q|^2 - k^2)) (wave k replaced by k + q)` is the density wave `q` of one spin as it was a time `b_m` ago. That takes about as long as the other parts of the state: 4% more per value at 26 electrons, 9% at 42. Lifts of one electron go up to an energy of 8. Fitted to the trained list at 42 electrons, rs 30, the 12 numbers reproduce all but 2 of the 41 µHa that the lifts are worth. The list stays in the state and holds only the deviations. `train/test_law.py` checks the rule against a plain sum over every lift, and the compiled code against automatic derivatives.
+
 Ordinary training misses these lifts. A mode of energy `D` relaxes over `1 / (time step x D)` steps of stochastic reconfiguration, here hundreds. `train/vmc.py` gives them a damped Newton step with the lift energy as the curvature.
 
 What screening theory says about both sums is worked out in `research/gas-pair-amplitude` (branch `claude/project-thread-lvyxf2`, commit 3da4a4ef, another thread of this project). Its ring amplitude `-V(q) / (d + d')`, with `d` and `d'` the energies of the two electrons' lifts, gives the pair factor, backflow and the first sum as its orders 0, 1 and 2, and the strongest class of lifts above as what these orders leave out: -2.66 with no fitted number, against about -3 here.
@@ -81,13 +87,19 @@ On 10,240 shared samples (`train/compare.py`) the first sum lowered the energy a
 
 Full runs with the official sampler, gates and statistics, two per cell (128 chains, 65,536 samples each):
 
-| cell | energy | listed | best open entry before |
-| --- | --- | --- | --- |
-| 26 electrons, rs 10, with spin waves | -85728.8 ± 1.5 | -85336.2 | -85481.6 ± 3.6 |
-| 26 electrons, rs 20 | -46445.4 ± 0.6 | -46234.3 | -46346.0 ± 9.0 |
-| 26 electrons, rs 30, with spin waves | -32006.4 ± 0.3 | -31849.9 | -31982.3 ± 0.7 |
+| cell | energy | after ordinary training | listed | best open entry of others |
+| --- | --- | --- | --- | --- |
+| 26 electrons, rs 10 | -85737.8 ± 1.2 | -85728.8 ± 1.5 | -85336.2 | -85510.7 ± 18.4 |
+| 26 electrons, rs 20 | -46454.9 ± 0.5 | -46445.4 ± 0.6 | -46234.3 | -46346.0 ± 9.0 |
+| 26 electrons, rs 30 | -32015.0 ± 0.3 | -32006.4 ± 0.3 | -31849.9 | |
+| 42 electrons, rs 30 | -31993.7 ± 0.2 | -31976.9 ± 0.3 (own sampling) | -31840.9 | -31923.5 ± 5.0 |
 
-At rs 30 the first run took 131,072 samples: at 65,536 it gave -32007.5 ± 0.5, but log|psi| of its chains had not mixed well enough for the verifier's gate (R-hat 1.057, limit 1.05).
+Carried from the 42-electron state at rs 30 to other sizes at the same density, without any training (own sampling, `train/carry.py`):
+
+| cell | with the list of lifts | with the rule for all lifts | best open entry |
+| --- | --- | --- | --- |
+| 58 electrons | -31964.9 ± 0.8 | -31966.6 ± 0.7 | -31846.4 |
+| 114 electrons | -31945.6 ± 0.7 | -31953.3 ± 0.7 | -31893.8 ± 0.4 |
 
 ## How far from the exact energy
 

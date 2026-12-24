@@ -58,12 +58,25 @@ struct Net {
   vector<int> kx[2], ky[2]; // occupied waves without the constant, one of each pair (integers, units of 2 pi / L)
   vector<int> Kx[2], Ky[2]; // empty waves of the lifts
   vector<int> mem, first;   // lifts: empty and occupied wave of both spins, sorted by class; first member of each class
+  // law of all lifts (state.py): for each spin the lifts of one electron (empty wave, occupied wave, transfer, sign) and their weights at nb times;
+  // lq: the ns shapes at the nq transfers
+  int nb = 0, ns = 0, nq = 0, cq = 0;
+  vector<int> law[2];
+  vector<double> lw[2], lq;
+  vector<double> strength(const double *c) const { // amplitude for each time and transfer; c: the numbers cq
+    vector<double> F(nb * nq, 0.);
+    for (int t = 0; t < nb; t++)
+      for (int j = 0; j < ns; j++)
+        for (int q = 0; q < nq; q++) F[t * nq + q] += c[t * ns + j] * lq[j * nq + q];
+    return F;
+  }
+  bool lifted() const { return ncl > 0 || nb > 0; }
   void layout() {
     int o = 0;
     auto take = [&](int m) { o += m; return o - m; };
     int u0 = take(2 * K);
     pw = take(npw), pwb = take(npw), sw = spin ? take(npw) : 0, swb = spin ? take(npw) : 0;
-    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0;
+    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = nb ? take(nb * ns) : 0;
     la.resize(nl);
     for (int l = 0; l < nl; l++) {
       Layer &q = la[l];
@@ -114,6 +127,8 @@ struct Wave {
   int n, K, m[2];
   Radial R;
   Vs X, S, Vxy, T, z, h, y, g, t1, t2, e, C, Sn, bX, bh, bhp, bS, gx, gp, M[2], A[2], W[2], W2[2], F, Hs, bF, bH, P[2], bP[2], f[2], Rk[2], Qk[2], px, py;
+  Vs past[2];
+  vector<Re> Fl, lw[2];
   V la, sg, rc[64], rs_[64], rz[64], rw[64], bracket;
   explicit Wave(const Net &N) : N(N), n(N.n), K(N.K) {
     m[0] = N.nup, m[1] = n - N.nup;
@@ -125,12 +140,17 @@ struct Wave {
     for (int s = 0; s < 2; s++) {
       int q = m[s];
       M[s].resize(q * q), A[s].resize(q * q), W[s].resize(2 * q * q), W2[s].resize(3 * q * q);
-      if (N.ncl > 0) {
+      if (N.lifted()) {
         int k = N.Kx[s].size();
         f[s].resize(2 * k * q), P[s].resize(2 * k * q), bP[s].resize(2 * k * q), Rk[s].resize(4 * k * q), Qk[s].resize(2 * k * q);
       }
     }
     px.resize(2 * 14 * n), py.resize(2 * 14 * n);
+    if (N.nb) {
+      vector<double> d = N.strength(vector<double>(N.p.begin() + N.cq, N.p.begin() + N.cq + N.nb * N.ns).data());
+      Fl.assign(d.begin(), d.end());
+      for (int s = 0; s < 2; s++) lw[s].assign(N.lw[s].begin(), N.lw[s].end()), past[s].resize(2 * N.nb * N.nq);
+    }
   }
   V *sums(int l, int i) { return &S[((l * n + i) * 2) * 5 * K]; }
 
@@ -331,7 +351,7 @@ struct Wave {
         V gx_ = rad * dx + q1 * (ux * dv + vx * du) + 2 * q3 * (dx * xx + dy * xy), gy_ = rad * dy + q1 * (uy * dv + vy * du) + 2 * q3 * (dx * xy + dy * yy);
         gx[2 * i] += gx_, gx[2 * i + 1] += gy_, gx[2 * j] -= gx_, gx[2 * j + 1] -= gy_;
       }
-    if (N.ncl > 0) { // lifts of two electrons
+    if (N.lifted()) { // lifts of two electrons
       for (int s = 0; s < 2; s++) {
         int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0, nK = N.Kx[s].size();
         const V *a = A[s].data();
@@ -368,6 +388,40 @@ struct Wave {
         O += t * sum;
         if (grad) gp[N.cl + c] = 2 * sum;
       }
+      if (N.nb) { // all lifts by the law: products of two past densities
+        const int nq = N.nq, nb = N.nb;
+        for (int s = 0; s < 2; s++) {
+          std::fill(past[s].begin(), past[s].end(), V{});
+          const int *e = N.law[s].data(), q = m[s];
+          const Re *w = lw[s].data();
+          for (size_t r = 0; r < N.law[s].size() / 4; r++, e += 4, w += nb) {
+            V re = P[s][2 * e[0] * q + e[1]], im = (Re)e[3] * P[s][(2 * e[0] + 1) * q + e[1]], *b = &past[s][2 * e[2]];
+            for (int t = 0; t < nb; t++, b += 2 * nq) b[0] += w[t] * re, b[1] += w[t] * im;
+          }
+        }
+        for (int t = 0; t < nb; t++)
+          for (int k = 0; k < nq; k++) {
+            const V *a = &past[0][2 * (t * nq + k)], *b = &past[1][2 * (t * nq + k)];
+            V z = a[0] * b[0] + a[1] * b[1];
+            O += Fl[t * nq + k] * z;
+            if (grad)
+              for (int j = 0; j < N.ns; j++) gp[N.cq + t * N.ns + j] += (Re)N.lq[j * nq + k] * z;
+          }
+        if (grad)
+          for (int s = 0; s < 2; s++) {
+            const int *e = N.law[s].data(), q = m[s];
+            const Re *w = lw[s].data();
+            for (size_t r = 0; r < N.law[s].size() / 4; r++, e += 4, w += nb) {
+              const V *b = &past[1 - s][2 * e[2]];
+              V re{}, im{};
+              for (int t = 0; t < nb; t++, b += 2 * nq) {
+                Re c = w[t] * Fl[t * nq + e[2]];
+                re += c * b[0], im += c * b[1];
+              }
+              bP[s][2 * e[0] * q + e[1]] += re, bP[s][(2 * e[0] + 1) * q + e[1]] += (Re)e[3] * im;
+            }
+          }
+      }
     }
     bracket = 1 + O;
     V ab = Max(bracket, -bracket), iq = 1 / bracket;
@@ -376,6 +430,7 @@ struct Wave {
     for (int i = 0; i < 2 * n; i++) gx[i] *= iq, bX[i] = F[i];
     for (int k = 0; k < 4 * K; k++) gp[N.f0 + k] = gf[k] * iq;
     for (int c = 0; c < N.ncl; c++) gp[N.cl + c] *= iq;
+    for (int c = 0; c < N.nb * N.ns; c++) gp[N.cq + c] *= iq;
     for (int s = 0; s < 2; s++) {
       int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0;
       const V *a = A[s].data(), *Ms = M[s].data();
@@ -408,7 +463,7 @@ struct Wave {
         }
         bX[2 * (lo + j)] -= iq * sx, bX[2 * (lo + j) + 1] -= iq * sy;
       }
-      if (N.ncl > 0) {
+      if (N.lifted()) {
         int nK = N.Kx[s].size();
         for (int k = 0; k < nK; k++) {
           const V *u = &f[s][2 * k * q], *v = u + q;

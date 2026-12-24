@@ -4,6 +4,7 @@ total backflow at every wavelength; what enters the exponent grows like sqrt(rs)
 
 import os, sys
 from vmc import *
+from state import LAW_B, LAW_S
 
 src, out, N2, U2, rs2 = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), float(sys.argv[5])
 s = dict(np.load(src, allow_pickle=True))
@@ -97,32 +98,39 @@ for l in range(c1.layers):
         q['pwb'] = between(waves('pwb', 'swb'), 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
         if 'sw' in q:
             q['swb'] = between(p.get('swb', np.zeros(c1.npw)), 1.0) - (FT(Y(odd(e)), k2) - FT(Y(odd([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
-own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl') if k in p and not one]  # terms of opposite spins
+own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl', 'cq') if k in p and not one]  # terms of opposite spins
 if one:
-    q = {k: v for k, v in q.items() if k not in ('f0', 'f2', 'e0', 'e2', 'cl', 'sw', 'swb')}
+    q = {k: v for k, v in q.items() if k not in ('f0', 'f2', 'e0', 'e2', 'cl', 'cq', 'sw', 'swb')}
 
 for k in own_pair:
-    if k != 'cl':
+    if k not in ('cl', 'cq'):
         q[k] = fit(B1 @ p[k], inside, p[k])  # the pair terms next to the determinants keep their size
 
 
-def lift_law(lab, cl, c):
-    """the lifts of a trained state as a smooth function of lift energy and transfer (units of rs), times the area; hardly any of it depends on the density"""
-    u = (2 * np.pi / c.L) ** 2
-    basis = lambda D, q2: np.stack([np.exp(-b * D) * f for b in (0.3, 0.6, 1.2) for f in (np.ones_like(q2), np.exp(-q2))], 1)
-    t = lift_table(c.nup, c.n - c.nup, len(cl))
-    D, q2 = lab[:, 0] * u, lab[:, 1] * u
-    w = np.sqrt(np.bincount(t['c'], minlength=len(cl)) * D)[:, None]
-    A = basis(D, q2) * w
-    H = A.T @ A
-    a = np.linalg.solve(H + 1e-3 * np.trace(H) / len(H) * np.eye(len(H)), A.T @ (cl[:, None] * w * np.pi * c.n))[:, 0]
-    return lambda D, q2: basis(D, q2) @ a
+def lift_law(p, c):
+    """the lifts of a trained state as the 12 numbers of state.law: hardly any of them depends on size or density"""
+    if 'cl' not in p:
+        return p['cq']
+    t, u = lift_table(c.nup, c.n - c.nup, len(p['cl'])), (2 * np.pi / c.L) ** 2
+    D, q2 = t['lab'][:, 0] * u, t['lab'][:, 1] * u
+    A = np.stack([np.exp(-b * D - s * q2) for b in LAW_B for s in LAW_S], 1)
+    y = p['cl'] * np.pi * c.n + (A @ p['cq'].ravel() if 'cq' in p else 0)
+    w = np.sqrt(np.bincount(t['c'], minlength=len(D)) * D)[:, None]
+    H = (A * w).T @ (A * w)
+    return np.linalg.solve(H + 1e-3 * np.trace(H) / len(H) * np.eye(len(H)), (A * w).T @ (y * w[:, 0])).reshape(len(LAW_B), len(LAW_S))
 
 
-COUNT = int(os.environ.get('LIFTS', 0))  # classes of lifts here; 0: up to lift energy 7.8 (hbar^2/2m)/rs^2, at most 200
-if 'cl' in own_pair:
-    lab1 = lift_table(c1.nup, c1.n - c1.nup, len(p['cl']))['lab']
-    if (c1.n, c1.nup) == (c2.n, c2.nup) and COUNT in (0, len(p['cl'])):
+# lifts here: with LAW=1 all of them by the law, and a list of LIFTS classes (default 200) for what the law misses, which starts at zero.
+# Without it the list alone; LIFTS=0: up to lift energy 7.8 (hbar^2/2m)/rs^2, at most 200 classes
+COUNT = int(os.environ.get('LIFTS', 0))
+if 'cl' in own_pair or 'cq' in own_pair:
+    cq = lift_law(p, c1)
+    print('law of the lifts (times exp(-b D), columns exp(-s q^2)):', np.round(cq, 2).tolist())
+    q.pop('cq', None)
+    if int(os.environ.get('LAW', 'cq' in p)):
+        q['cq'], q['cl'] = cq.copy(), np.zeros(COUNT or 200)
+        own_pair = [k for k in own_pair if k not in ('cl', 'cq')] + ['cl', 'cq']
+    elif (c1.n, c1.nup) == (c2.n, c2.nup) and COUNT in (0, len(p.get('cl', []))) and 'cq' not in p:
         q['cl'] = p['cl'].copy()
     else:
         u2 = (2 * np.pi / c2.L) ** 2
@@ -136,14 +144,14 @@ if 'cl' in own_pair:
                     COUNT -= 10
             COUNT = int((lab2[:, 0] * u2 <= 7.8).sum())
         lab2 = lift_table(c2.nup, c2.n - c2.nup, COUNT)['lab']
-        q['cl'] = lift_law(lab1, p['cl'], c1)(lab2[:, 0] * u2, lab2[:, 1] * u2) / (np.pi * c2.n)
-        print('lifts: %d classes up to energy %.2f, from %d in the source' % (COUNT, lab2[-1, 0] * u2, len(p['cl'])))
+        q['cl'] = sum(cq[i, j] * np.exp(-b * lab2[:, 0] * u2 - s_ * lab2[:, 1] * u2) for i, b in enumerate(LAW_B) for j, s_ in enumerate(LAW_S)) / (np.pi * c2.n)
+        print('lifts: %d classes up to energy %.2f' % (COUNT, lab2[-1, 0] * u2))
 if own_pair:
     # The state is 1 + sum over pairs. Only the sum's changes relative to 1 + its mean matter, and the mean grows with the number of pairs,
     # so the weights are scaled to keep these relative changes per pair as they were.
     m1 = Model(c1)
     pj = {k: jnp.asarray(v) for k, v in p.items()}
-    off = {**pj, **{k: 0 * pj[k] for k in own_pair}}
+    off = {**pj, **{k: 0 * pj[k] for k in own_pair if k in pj}}
     both = jax.jit(jax.vmap(lambda x: (m1.logpsi(pj, x), m1.logpsi(off, x))))
     (s1, a1), (s2, a2) = both(jnp.asarray(s['x'][:512]))
     m = float(np.median(np.asarray(s1 * s2 * jnp.exp(a1 - a2)))) - 1

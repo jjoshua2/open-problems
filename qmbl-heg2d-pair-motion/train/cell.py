@@ -21,6 +21,7 @@ ap.add_argument('--nw', type=int, default=4096, help='walkers of the Newton step
 ap.add_argument('--until', default='score')
 ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
 ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to add if the source has none')
+ap.add_argument('--law', type=int, default=0, help='1: all lifts by a law of 12 numbers, next to the list; for 58 electrons and more')
 ap.add_argument('--seeds', default='101,202')
 ap.add_argument(
     '--python',
@@ -50,7 +51,7 @@ if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):  # 
     subprocess.run(['g++', '-O3', '-march=native', '-ffast-math', '-shared', '-fPIC', '-pthread', src, '-o', lib], check=True)
 rs = f'{a.rs:g}'
 cfg = '{"layers":3,"K":10,"npw":6,"rs":%s,"nup":%d,"ndn":%d}' % (rs, a.nup, a.n - a.nup)
-step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1')
+step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1', LAW=str(a.law))
 walk = 2.2 * (26 / a.n) ** 0.89
 burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
 sr = '--useavg 0 --ema .9 --nw 2048 --floor .2 --tmax 1e9 --dtau .5 --decay 60 --mu .9 --lam 2e-2 --lam0 .1 --clip .2'.split()
@@ -58,6 +59,8 @@ pair = [] if a.pair == 'none' or a.nup == a.n else ['--pair', a.pair]  # the ter
 s = np.load(F('start.npz'))
 if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
     pair += ['--lifts', str(s['p_cl'].size if 'p_cl' in s else a.lifts)]
+if pair and 'p_cq' in s:
+    pair += ['--law', '1']
 step(
     'sr',
     'sr.done',

@@ -31,6 +31,13 @@ Net *net_new(const int *d, double L, double rs, const double *G, const int *gi, 
   N->layout();
   return N;
 }
+// the law of all lifts: nr[s] lifts of one electron (4 integers each, both spins one after the other), weights (nb each), shapes (ns x nq)
+void net_law(Net *N, int nb, int ns, int nq, const int *nr, const int *e, const double *w, const double *lq) {
+  N->nb = nb, N->ns = ns, N->nq = nq;
+  for (int s = 0; s < 2; e += 4 * nr[s], w += nb * nr[s], s++) N->law[s].assign(e, e + 4 * nr[s]), N->lw[s].assign(w, w + nb * nr[s]);
+  N->lq.assign(lq, lq + ns * nq);
+  N->layout();
+}
 void net_free(Net *N) { delete N; }
 int net_size(const Net *N) { return N->np; }
 
