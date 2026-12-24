@@ -11,3 +11,9 @@ branch: claude-hchain-mps-long-20261223
 **What would count as success, and as failure:** Success is two full-budget verifier runs per chain (with the warm-up fix) that agree with the DMRG energy within error, inside the maintainers' 4 hours per measurement. Failure is a chain whose official check does not fit that time on 4 CPU cores; the timing is then the result.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no.
+
+**Progress, 2026-12-24 02:35 UTC:** all chains solved, full verifier runs under way. Code: branch `claude-hchain-mps-long-20261223`, folder `hchain-mps/`. Useful for O-43 too:
+
+- The entry is a flax state with its own local-energy kernel (contracted with the Hamiltonian as a matrix product operator). A full-budget check then needs minutes for the energies instead of hours, on 4 CPU cores.
+- Plain truncated states are exactly zero on a few configurations that the unfixed sampler starts from. That makes an energy non-finite and fails the entry. `cut.py` keeps one state in every charge and spin sector, which removes the zeros.
+- 16 atoms: another team entered -0.5254558(13) on 2026-12-23 (PR 196). 20 atoms: another team's PR 58 already has the same energy as ours, so we won't enter it.
