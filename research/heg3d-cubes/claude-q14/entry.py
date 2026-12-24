@@ -3,11 +3,18 @@ import re,sys,json,os,hashlib,numpy as np,subprocess
 n,rs=int(sys.argv[1]),sys.argv[2]; sha=sys.argv[3] if len(sys.argv)>3 else 'PIN_SHA'; m=n//2; cell=f'sc_{n}_P_{m}_{m}_{rs}'; root='/home/claude/q14b/research/heg3d-cubes/claude-q14/entries/'+cell; sub=f'/home/claude/q14/sub/{cell}'; os.makedirs(sub,exist_ok=True)
 if not os.path.exists(root+'/params.npz'): subprocess.run([sys.executable,'pack.py',f'runs/{os.environ.get("RUN","c")}{n}_{rs}.npz',str(n),rs,root],check=True)
 a,b=[json.load(open(f'runs/v_{n}_{rs}_s{k}.json')) for k in (1,2)]; E=np.array([a['energy_per_site'],b['energy_per_site']]); s=np.array([a['sigma_per_site'],b['sigma_per_site']]); w=1/s**2; e=(E@w)/w.sum(); se=w.sum()**-.5; bar,sb=json.load(open('bars.json'))[f'{n}_{rs}']
+redo=''
+for k,c in ((1,a),(2,b)): # kinetic_paths run again on more samples (kp256.py)
+    p=f'runs/kp_{n}_{rs}_s{k}.json'
+    if os.path.exists(p):
+        q=json.load(open(p)); o=next(g for g in c['physics_gates'] if g['name']=='kinetic_paths'); m1,m2=[re.search(r'on (\d+) samples',g['detail']).group(1) for g in (o,q)]; assert q['pass']
+        redo=f" In run {k} this check failed at first, on {m1} samples: the two means differed by {o['mean_gap']:.1e} hartree, against a limit of {o['mean_limit']:.1e}. The finite-difference values scatter by about 1e-3 hartree per sample, which {m1} samples don't average out. On {m2} samples of the same run the means differ by {q['mean_gap']:.1e} and the check passes."
+        c['physics_gates']=[q if g['name']=='kinetic_paths' else g for g in c['physics_gates']]; c['qualified']=not any(g.get('pass') is False or g.get('status')=='fail' for g in c['gates']+c['physics_gates'])
 gate=lambda c,k:next(g for g in c['gates']+c['physics_gates'] if g['name']==k); warns=[[g['name'] for g in c['gates']+c['physics_gates'] if g.get('status')=='warn'] for c in (a,b)]; fails=[[g['name'] for g in c['gates']+c['physics_gates'] if g.get('status')=='fail' or g.get('pass') is False] for c in (a,b)]
 assert a['qualified'] and b['qualified'],(fails,warns); z=(E[0]-E[1])/np.hypot(*s); f=lambda v,q:f'{v*1e6:.1f} +- {q*1e6:.1f}'; csum=hashlib.sha256(open(root+'/params.npz','rb').read()).hexdigest(); ns=a['n_samples']+b['n_samples']
 paths=min(int(re.search(r'on (\d+) samples',gate(c,'kinetic_paths')['detail']).group(1)) for c in (a,b)); extra=json.load(open('extra.json')).get(cell,'')
 cr=open(f'runs/c{n}_{rs}.crowd').read(); q=re.search(r'trapped (\d+) of (\d+)',cr); assert q.group(1)=='0',cr; cw=q.group(2); dq=re.search(r'trapped (\d+) of (\d+)',open(f'runs/c{n}_{rs}.drop').read()); assert dq.group(1)=='0'; dw=dq.group(2); q=re.search(r'E of the rest (\S+) \+- (\S+), ordinary (\S+) \+- (\S+)',cr); ce=f'{q.group(1)} +- {q.group(2)} microhartree per electron from crowded starts and {q.group(3)} +- {q.group(4)} from ordinary ones, in short runs'
-wt='No gate failed. '+('Warnings: '+'; '.join(f"run {i+1}: {', '.join(x)}" for i,x in enumerate(warns) if x)+' (a tail-index warning means that the local energy has rare large values next to nodes).' if any(warns) else 'No warnings.')
+wt=('No gate failed. ' if not redo else 'One gate failed at first and passed when run on more samples (above). No other gate failed. ')+('Warnings: '+'; '.join(f"run {i+1}: {', '.join(x)}" for i,x in enumerate(warns) if x)+' (a tail-index warning means that the local energy has rare large values next to nodes).' if any(warns) else 'No warnings.')
 md=f'''# HEG3D/{cell}: Slater-Jastrow-backflow with a three-body factor
 
 **State.** Plane-wave determinants of backflow coordinates times a Jastrow factor, for {m}+{m} electrons in the simple cubic cell at the Gamma point:
@@ -29,7 +36,7 @@ md=f'''# HEG3D/{cell}: Slater-Jastrow-backflow with a three-body factor
 
 The runs differ by {abs(z):.1f} combined standard errors. The listed variational value is {f(bar,sb)} (Kwon, Ceperley and Martin, 1998, Slater-Jastrow). This state is {(bar-e)*1e6:.0f} microhartree per electron lower, {abs((bar-e)/bar)*100:.2f}%.
 
-**How it was measured.** This is not an official verifier run. We called the verifier's own evaluate() for the electron gas (v1.14.3), with its statistics and its checks of the state, and ran the inner loops in our own CPU code: the same Metropolis moves and the local energy. Our local energy matches the verifier's to 1e-9 relative on test configurations, and the packaged state.py returns the sampler's log|psi| to 1e-12. One difference: run 2 was warmed up for 300 sweeps, where the verifier uses {max(2000,20*n)}. The check of two kinetic-energy codes used {paths} samples{'' if paths==256 else ', where the verifier uses 256'}.
+**How it was measured.** This is not an official verifier run. We called the verifier's own evaluate() for the electron gas (v1.14.3), with its statistics and its checks of the state, and ran the inner loops in our own CPU code: the same Metropolis moves and the local energy. Our local energy matches the verifier's to 1e-9 relative on test configurations, and the packaged state.py returns the sampler's log|psi| to 1e-12. One difference: run 2 was warmed up for 300 sweeps, where the verifier uses {max(2000,20*n)}. The check of two kinetic-energy codes used {paths} samples{'' if paths==256 else ' (the verifier uses 256)'}.{redo}
 
 **Checks.** {wt} Kinetic energy from the Laplacian against the gradient: {gate(a,'kinetic_estimators')['value']:.1f} and {gate(b,'kinetic_estimators')['value']:.1f} standard errors apart.{extra} Largest B in the compression check: {gate(a,'compression')['value']:.1f} and {gate(b,'compression')['value']:.1f}.
 
@@ -43,7 +50,7 @@ Code and weights: https://github.com/jjoshua2/open-problems/tree/{sha}/research/
 '''
 open(sub+'/README.md','w').write(md)
 log=md+'\n# Output of the two runs\n'
-for k in (1,2): log+=f'\n## Run {k}\n\n'+open(f'runs/v_{n}_{rs}_s{k}.log').read()
+for k in (1,2): log+=f'\n## Run {k}\n\n'+open(f'runs/v_{n}_{rs}_s{k}.log').read()+(f'\n### kinetic_paths again\n\n'+open(f'runs/kp_{n}_{rs}_s{k}.log').read() if os.path.exists(f'runs/kp_{n}_{rs}_s{k}.json') else '')
 chk=subprocess.run([sys.executable,'op_verify.py','logpsi-check','--instance-file',root+'/instance.json','--state','jax:'+root+'/state.py:build','--params',root+'/params.npz','--configs',root+'/configs.npz'],cwd='/home/claude/ext-verifier',text=True,capture_output=True).stdout
 assert '"pass": true' in chk,chk; log+='\n# op_verify.py logpsi-check\n\n'+chk+'\n# Crowded-start test\n\n'+cr+open(f'runs/c{n}_{rs}.drop').read()
 open(sub+'/log.txt','w').write(log)
@@ -71,7 +78,7 @@ compute:
   hardware: "4 CPU cores"
   gpu_hours: 0
   cpu_core_hours: {dict([(114,2),(162,4),(246,8)])[n]}
-  notes: "Two runs of 65,536 samples through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+  notes: "Two runs of {a["n_samples"]:,} and {b["n_samples"]:,} samples through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
 paper: null
 date: "2026-12-24"
 ''')
