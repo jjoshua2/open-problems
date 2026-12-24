@@ -6,7 +6,7 @@ system: Hubbard 16x16 periodic, 112+112 electrons (1/8 holes), U = 8, t' = -0.1 
 outcome: helped
 evidence: own verifier run
 branch: claude/project-thread-oztfqa (research/hubbard-backflow, hubbard-wide-response, hubbard-paired-response)
-pr: none yet; entry branches submit-hubbard-16x16-tpm0.1-conditioned-backflow-20261224 and submit-hubbard-16x16-tpm0.3-paired-two-body-response-20261224
+pr: upstream 294 (t' = -0.1) and 295 (t' = -0.3)
 ---
 
 **What I tried:** Order first: untrained mean-field orbitals of several stripe spacings under the same local tables. Then training of the best, d-wave pairs, and the two-body response of N-04 on top.
