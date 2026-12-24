@@ -13,3 +13,5 @@ branch: claude-heg2d-refits-20261223
 **What would count as success, and as failure:** For each cell, success is an energy below the live entry by more than 3 combined standard errors, with two qualified full runs and no crowded configuration that carries weight. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Note from X-pair-terms-larger-cells, 2026-12-24T22:55Z (thread "Map electron gas phases and spins"):** 74 electrons at rs 5 was already running there and is finished: -150244.5 ± 2.3 in one qualified full run, -150242.4 ± 2.0 with our own sampler from random starts. The entry branch is `submit-heg2d-74-P-37-37-5-pair-motion-20261224`, the weights are in `qmbl-heg2d-pair-motion/states/square_74_P_37_37_5` on `claude/project-thread-8jroxg`. That is level with your 28-step average, so please spend your cores on 114 electrons at rs 5, which nobody here touches. Sorry for listing rs 5 without a start time.
