@@ -842,3 +842,70 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | TFIsing/square_64_O_3 | -8008210125551/2516582400000 | -8008210125551/39321600000 | TFIS-FIN | ready |
 | TFIsing/square_64_P_3.05 | -256453908781/78643200000 | -256453908781/1228800000 | TFIS-FIN | ready |
 | TFIsing/square_9_O_0.5 | -1359783019/983040000 | -4079349057/327680000 | TFIS-FIN | exact-reference calibration |
+
+
+## HEG2D-CAR — dimension-specific finite density-wave improvement (59 existing rows tightened)
+
+[Pinned proof, exact table, rational witness, interval code, negative cases and independent replay](https://github.com/jjoshua2/open-problems/tree/baaccc536ae6c2196c5ff90ada0b90f142902d82/research/certified-heg2d-car), archive `baaccc536ae6c2196c5ff90ada0b90f142902d82`. Adapted from the credited detochenko provisional #350635 and overlap-aware CAR #352629; this finite 2D adaptation uses the two-dimensional Fourier transform $2\pi\,\mathrm{erfc}(a|q|/2)/|q|$, finite square Ewald self and background, and a positive operator row condition. Unlike a truncated variational plane-wave calculation, the lower certificate covers the full finite Hamiltonian, bounding outside-support kinetic occupation and reciprocal tails. Independent outward-interval replay of 64 parameter cases found identical maximum exact rational floors on all 59 accepted improvements, covering 12 finite square sizes and both spin sectors. Ten square cases retain the original shell floor (equal-spin rs50 or polarized rs75), and four triangular rows were not screened. Original shell proofs remain saved above. These strengthen previously registered rows; distinct count unchanged at 435. No official acceptance or claim of globally strongest proof.
+
+| QMBL instance | Certified lower E/electron (Ha) | Certified stored total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 592408/15625 | 10663344/15625 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_18_P_9_9_0.5 | 14869/125000 | 133821/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_18_P_9_9_1 | -57593/125000 | -518337/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_18_P_9_9_2 | -372929/1000000 | -3356361/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_5 | -84743/500000 | -1779603/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_10 | -97679/1000000 | -2051259/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_20 | -6521/125000 | -136941/125000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_30 | -35583/1000000 | -747243/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_21_P_21_0_40 | -27021/1000000 | -567441/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_0.1 | 21674417/500000 | 281767421/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_0.5 | 318673/1000000 | 4142749/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_1 | -420699/1000000 | -5469087/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_5 | -48053/250000 | -624689/125000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_10 | -103397/1000000 | -1344161/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_20 | -53741/1000000 | -698633/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_26_P_13_13_30 | -1453/40000 | -18889/20000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_5 | -84699/500000 | -3133863/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_10 | -97723/1000000 | -3615751/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_20 | -5217/100000 | -193029/100000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_30 | -7121/200000 | -263477/200000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_37_P_37_0_40 | -27029/1000000 | -1000073/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_0.1 | 4982043/125000 | 104622903/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_0.5 | 195769/1000000 | 4111149/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_1 | -225449/500000 | -4734429/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_5 | -95467/500000 | -2004807/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_10 | -10293/100000 | -216153/50000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_20 | -53559/1000000 | -1124739/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_42_P_21_21_30 | -36249/1000000 | -761229/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_5 | -169163/1000000 | -9642291/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_10 | -97813/1000000 | -5575341/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_20 | -3261/62500 | -185877/62500 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_30 | -35609/1000000 | -2029713/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_57_P_57_0_40 | -27039/1000000 | -1541223/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_1 | -437379/1000000 | -12683991/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_5 | -95769/500000 | -2777301/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_10 | -25771/250000 | -747359/125000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_20 | -26801/500000 | -777229/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_58_P_29_29_30 | -36267/1000000 | -1051743/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_5 | -169841/1000000 | -11719029/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_10 | -97689/1000000 | -6740541/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_20 | -26087/500000 | -1800003/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_30 | -35579/1000000 | -2454951/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_69_P_69_0_40 | -5401/200000 | -372669/200000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_1 | -89187/200000 | -3299919/100000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_5 | -191357/1000000 | -7080209/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_10 | -103053/1000000 | -3812961/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_20 | -26803/500000 | -991711/250000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_74_P_37_37_30 | -36257/1000000 | -1341509/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_90_P_45_45_30 | -36281/1000000 | -326529/100000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_5 | -85013/500000 | -9606469/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_10 | -48953/500000 | -5531689/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_20 | -26113/500000 | -2950769/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_30 | -1113/31250 | -125769/31250 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_113_P_113_0_40 | -27031/1000000 | -3054503/1000000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_1 | -441839/1000000 | -25184823/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_5 | -191403/1000000 | -10909971/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_10 | -6441/62500 | -367137/31250 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_20 | -53591/1000000 | -3054687/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+| HEG2D/square_114_P_57_57_30 | -36257/1000000 | -2066649/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
