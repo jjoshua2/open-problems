@@ -1,0 +1,28 @@
+system: "Propagator backflow with two-body response (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "Hubbard/rectangular-6x16_96_P_42_8"
+energy_per_site: -0.759349
+sigma_per_site: 0.000026
+sigma_method: "chains"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "research/hubbard-response/entry/6x16/host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/cb3a6b4658e23c68fb13bed3af08b774bdace076"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/cb3a6b4658e23c68fb13bed3af08b774bdace076/research/hubbard-response/entry/6x16/state.npz"
+  checkpoint_sha256: "b10fff98129e544b7369706d7708abe42badaa8836b0b65b3f128d88a82cd04f"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 11
+  notes: "Rough estimate: 6 core-hours for the fit and joint training, 5 for the two measurements. The state it starts from and discarded runs are not counted."
+paper: null
+date: "2026-12-23"
