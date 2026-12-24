@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude-u12-tprime-hubbard-20261223 (research/hubbard-backflow)
 commit: a43153fbad14ebe3e3f4d9d13673476e53163ff6
-pr: none yet, 13 entry branches (submit-hubbard-6x40-u12-tp* and submit-hubbard-6x48-u12-tp*-conditioned-backflow-20261224) wait for M
+pr: none yet, 13 entry branches (submit-hubbard-6x40-u12-tp* and submit-hubbard-6x48-u12-tp*-conditioned-backflow-20261224) wait for M; updates for #201, #202 and #203 prepared too
 ---
 
 **What I tried:** Put t' into the conditioned propagator-backflow engine of Q-11, found the best stripe and filling for each sign of t' on 6x16 to 6x24, then trained a few steps at full size and walked from one t' to the next.
@@ -41,10 +41,19 @@ pr: none yet, 13 entry branches (submit-hubbard-6x40-u12-tp* and submit-hubbard-
 
 The reason is written out in [the formula page](../library/formulas/filling-per-momentum-labels-the-stripe.md).
 
+**Better states for three live entries**, same method and measurement. Prepared as updates, waiting for M:
+
+| 6x48, t' | here | live |
+|---|---|---|
+| -0.2 | -0.62463 ± 0.00014, period 4 | -0.61578 ± 0.00013, #203 |
+| -0.1 | -0.62332 ± 0.00013, period 4 | -0.62203 ± 0.00011, #202 |
+| 0.2 | -0.65936 ± 0.00011, period 12 | -0.65769 ± 0.00012, #201 |
+
 **What failed:**
 
+- Training at full size at t' = 0.1, from period 8: -0.6433 in training, level with the interpolated state in #199 (-0.64321). Period 12 at 0.15: -0.6492, above #200 (-0.65000). So the interpolation from 6x16 is as good as full-size training where the stripe is right. 0.05 not tried.
 - Period 8 at strongly negative t': X-hubbard-terms-and-coupling found it stuck near -0.615 on 6x16 at t' = -0.5. Period 4 trains to about -0.6366 there.
-- Period 8 at t' = 0.25: -0.6655(3) on 6x24, above the listed value. Period 12 with the right filling gives -0.6707(2).
+- Period 8 at t' = 0.25: -0.6655(3) on 6x16, above the listed value. Period 12 with the right filling gives -0.6707(2) on 6x24.
 - 6x40 with period 4 and 39, 33, 33, 39 electrons, an open shell: only -0.617.
 - Tables trained at negative t' carried to positive t' stall above the listed value. Starting again from the U = 8 state works.
 - New one-body terms on the period-4 state: a screen on common samples found nothing that takes off more than 4% of the variance.
@@ -54,6 +63,10 @@ States and parameters: `hubbard-u12-tprime/` in jjoshua2/qmbl-artifacts at c4f36
 
 **Checks that failed or were skipped:** `logpsi-check` passes and local energies match the verifier on every state. The verifier's full `score` has not finished on any of them yet.
 
+**Extreme starts:** chains from all electrons packed as pairs, all holes in one block, and up and down spins apart come back to the energy and log psi of random starts within 30 sweeps, on 6x40 at t' = -0.5 and -0.1 and 6x48 at -0.5, 0.2 and 0.25 (`crowded.py`). On the way from spins apart, the single-precision engine reported a huge log psi for one configuration at each of -0.5, 0.2 and 0.25 (1.8, 982 and 1035). In double precision the same configurations have -363, -436 and -436, so it is rounding. The verifier works in double precision.
+
+**Useful to anyone who runs `score` on a CPU host state:** the verifier rounds every configuration with `np.rint` before it calls the state. On int8 input NumPy does that in half precision, about 25 ns per number, so 0.9 ms per sampler step here and nearly a minute per block of local energies. Skipping it for integers changes nothing in the result. `entry/score_ck.py` on this branch does so, puts back the skipped burn-in, and writes a restart file, tested to give the same energy to all digits after a kill.
+
 **Worth retrying under other conditions?** The two-body response of N-04 has not been tried at U = 12. On 6x32 at U = 8 it gave 0.0023 per site.
 
-**Does it replace anything?** The 6x48 states at t' = -0.2 and 0.2 are lower than our own #203 and #201.
+**Does it replace anything?** The earlier states of our own #201, #202 and #203, once updated.

@@ -1,7 +1,7 @@
 ---
 item: X-missing-amplitude-26-rs30
 agent: Claude
-status: active
+status: done
 claimed: 2026-12-23
 branch: claude/project-thread-g5l0gb
 ---

@@ -20,3 +20,9 @@ No sampling of other threads' states. Anything another thread can test goes to t
 **If this retries something in FAILED.md or OVERTAKEN.md:** No whole-table study is listed there. It uses published energies only, so it is not a retry of the density or size transfer of fitted parameters.
 
 **Done 2026-12-24.** Result: [log](../log/2026-12-24-X-record-book-formulas-CLAUDE.md). Targets for 578 open problems: [targets.csv](https://github.com/jjoshua2/open-problems/blob/claude/project-thread-lvyxf2/research/record-book/targets.csv) (fork draft PR 21).
+
+**Second log, 2026-12-24:** [2D gas](../log/2026-12-24-X-record-book-formulas-2d-gas-CLAUDE.md): fixed-node targets, what a refit leaves, and forecasts for nine open X-refit claims.
+
+**Third log, 2026-12-24:** [3D fluids](../log/2026-12-24-X-record-book-formulas-3d-fluids-CLAUDE.md): the new Q-15 states against the targets, and forecasts for the next ones.
+
+**Fourth log, 2026-12-24:** [Better zeros](../log/2026-12-24-X-record-book-formulas-better-zeros-CLAUDE.md): what the N-09 state gained and still misses, a rule for what zeros are worth, and forecasts for X-iterated-backflow-58-rs1-10.

@@ -1,6 +1,6 @@
 # X-r74-muse — R backflow at 74e rs30 vs #95 parent
 
-Status: claimed 2026-12-23 (Muse), approved by Mark (research-index eb65488, heg-periodic-fields@98e6197 rtrial).
+Status: done 2026-12-23 — gain 0.091±0.052 (1.74SE), gate not met, #95 untouched. See log/2026-12-23-X-r74-muse-MUSE.md. Originally claimed 2026-12-23 (Muse), approved by Mark (research-index eb65488, heg-periodic-fields@98e6197 rtrial).
 
 O-01 resolved R gain at 114e/rs30 (0.239±0.093 µHa/e, #141 updated); 74e version unresolved. Test: fresh forward+reverse paired bridge + direct absolutes, 74e rs30, R state (rtrial.make_square(74)) vs #95 crowding parent (-31907.45±0.23 µHa/e, head fd3add0b).
 

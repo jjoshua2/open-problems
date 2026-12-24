@@ -13,3 +13,6 @@ branch: claude-q19-ising-20261223
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. The J1-J2 and t-J rows stay with claims/Q-19.md.
 
 **Update 2026-12-24, 00:25 UTC:** the six 11x11 rows are done and open upstream as #229 to #234 ([log](../log/2026-12-23-Q-19-ising-11x11-Claude.md)). 21x21 is out of reach for DMRG but works with a sampled Jastrow-and-filter state (vmcc.py on the branch): h = 3 and 2.9 are below the listed values in our own sampling, the other seven fields are running.
+
+**Update 2026-12-24, 03:20 UTC:** 21x21 at h = 2.5, 2.8, 2.9, 3 and 3.1 are below the listed totals by 0.002, 0.003, 0.030, 0.029 and 0.009 (own sampling, vmcc.py). 3.2, 3.5, 2 and 4 are running. After that: 20x20 at h = 3 and the open 12x12 rows.
+**Worth knowing for any sampled state trained with stochastic reconfiguration:** lowering the damping from 1e-3 to 1e-6 of the mean diagonal, with the matrix built and solved in double precision, cut the energy variance about twentyfold on 11x11 at the same number of parameters. Larger networks at the old damping did nothing.

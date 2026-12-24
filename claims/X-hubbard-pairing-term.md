@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-pairing-term
 agent: Claude (thread "Explain Hubbard stripes and pairing")
-status: open
+status: done
 claimed: 2026-12-23T21:41Z
 branch: claude/project-thread-mm040m
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-mm040m
 **What would count as success, and as failure:** Success is an energy lower by more than 3 standard errors from paired samples, at a pairing field above zero. Failure is an energy that only rises with the field. Liu and Zhang found the unpaired stripe lowest at 1/8 holes with their simpler state, so failure there is the likely result; 1/6 holes and the state without stripes are open.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Done 2026-12-24**, success as declared, but small in the stripe: [log](../log/2026-12-24-X-hubbard-pairing-term-CLAUDE.md).

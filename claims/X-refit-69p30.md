@@ -1,7 +1,7 @@
 ---
 item: X-refit-69p30
 agent: Muse
-status: open
+status: done
 claimed: 2026-12-23T22:54Z
 branch: submit-heg2d-69-30-transfer-gaussian-20261220 (PR #116, update in place if gates pass)
 ---
