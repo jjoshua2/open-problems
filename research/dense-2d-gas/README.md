@@ -7,10 +7,10 @@ Correlated states for the dense square cells: a pair term, charge and spin shell
 | Cell | Bare determinant or listed variational value | Ours | Evidence | Best other entry known to us |
 |---|---|---|---|---|
 | 42, rs 0.1 | 42.3017 (upstream PR 86) | **42.16607 ± 0.00046** | two full verifier runs, both pass | 42.1944 ± 0.0022 |
-| 42, rs 0.5 | 0.7096 (PR 86) | **0.59013 ± 0.00006** | four full verifier runs, three qualify and one fails a derivative check (see Traps) | 0.5997 ± 0.0003 |
+| 42, rs 0.5 | 0.7096 (PR 86) | **0.59012 ± 0.00006** | four full verifier runs, three qualify and one fails a derivative check (see Traps) | 0.5997 ± 0.0003 |
 | 42, rs 1 | -0.23061 ± 0.00001 | **-0.23075 ± 0.00003** | two full verifier runs, both pass | none |
 | 26, rs 1 | -0.19607 ± 0.00001 | **-0.19667 ± 0.00005** | two full verifier runs, both qualify, with warnings | none |
-| 114, rs 1 | -0.19835 ± 0.0002 | **-0.20841 ± 0.00008** | own sampling, verifier runs going | none |
+| 114, rs 1 | -0.19835 ± 0.0002 | **-0.20861 ± 0.00002** | two full verifier runs, one passes and one qualifies with a warning | none |
 | 18, rs 0.1 | 40.2691 (PR 86) | 40.1330 ± 0.0006 | two full verifier runs, both qualify | 40.1311 ± 0.0007 |
 | 18, rs 0.5 | 0.6071 (PR 86) | 0.49374 ± 0.00011 | two full verifier runs, both qualify | 0.49326 ± 0.00012 |
 | 18, rs 1 | -0.1619 (PR 86) | -0.25801 ± 0.00006 | own sampling | -0.25838 ± 0.00005 |
@@ -48,7 +48,7 @@ S0 is the exact structure factor of the free electrons in that cell, so shell ef
 |---|---|---|---|
 | 26, rs 0.5 | 0.7366 ± 0.0009 | 0.7342 | not run |
 | 42, rs 0.5 | 0.5914 ± 0.0006 | 0.5901 | 0.6039 ± 0.0016 |
-| 114, rs 1 | -0.2056 ± 0.0005 | -0.2084 | -0.1989 ± 0.0011 |
+| 114, rs 1 | -0.2056 ± 0.0005 | -0.2086 | -0.1989 ± 0.0011 |
 | 42, rs 0.1 | 42.1709 ± 0.0033 | 42.1661 | not run |
 | 26, rs 0.1 | 45.819 ± 0.006 | 45.815 | not run |
 | 18, rs 0.1 | 40.135 ± 0.005 | 40.133 | not run |
