@@ -1,0 +1,10 @@
+cluster representatives 6194
+PSD block 6194 scale 53 residual 29770575
+PSD block 5996 scale 53 residual 29142805
+PSD block 6031 scale 53 residual 29274320
+PSD block 6089 scale 53 residual 29799528
+PSD block 6066 scale 53 residual 29579442
+PSD block 6124 scale 53 residual 29253121
+PSD block 6159 scale 53 residual 29346166
+PSD block 5961 scale 53 residual 28482877
+LOCAL DIMER PSD PASSED 13045587/20000000 elapsed 66.58104429599916
