@@ -115,3 +115,7 @@ Original square Heisenberg v2: [−0.702154375/site](https://github.com/jjoshua2
 ### Dec 24: original ext36 transfer at half filling
 
 [Archive aac5d10](https://github.com/jjoshua2/open-problems/tree/aac5d10661094d1b5a96f489ffe62b73dea0ee41/research/certified-hubbard-pqg-ext36-half) independently reproduced three direct exact 8×8 Hubbard floors U=2/4/6 (−1.179705/−0.890960/−0.695931), improving the preceding coupling-derived floors by 0.147899/0.182140/0.122665 t/site. SU(2) and selective PH give four exact transfers to existing attractive U−2/−4 instances. Seven entries tightened, no new distinct rows, no variational upper claim. 6×6/4×4 followup planned separately.
+
+### Dec 24: original compact Coulomb proof transferred to 2D
+
+[Archive 6b545c8](https://github.com/jjoshua2/open-problems/tree/6b545c8acf8534715aef20e976ab7b3829a7fe43/research/certified-heg2d-compact-projected-ball): all four selected N18 equal-spin squares strictly beat historical prior and matched Gaussian controls, root fixed-witness replay identical. New projected compact kernel generalizes; newer 3D orbital ansatz failed, old 2D-specific CAR radial witness retained. Further actual square sizes N26/N42/N58 tested separately. No accepted QMBL lower class.

@@ -1398,3 +1398,14 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | Hubbard/square_64_P_32_2 | -235941/200000 | -235941/3125 | HUB-EXT36-HALF | ready; direct exact witness |
 | Hubbard/square_64_P_32_4 | -11137/12500 | -178192/3125 | HUB-EXT36-HALF | ready; direct exact witness |
 | Hubbard/square_64_P_32_6 | -695931/1000000 | -695931/15625 | HUB-EXT36-HALF | ready; direct exact witness |
+
+## HEG2D-COMPACT — original projected compact charge-mixture proof in the physical plane
+
+[Finite 2D proof, kernel moments and exact rational Hankel interval checker, witnesses, all matched controls and independent replays](https://github.com/jjoshua2/open-problems/tree/6b545c8acf8534715aef20e976ab7b3829a7fe43/research/certified-heg2d-compact-projected-ball), archive `6b545c8acf8534715aef20e976ab7b3829a7fe43`. Four existing equal-spin square periodic Gamma N18 benchmarks improved over historical strongest certified floors **and** best matched Gaussian screen by 0.016059,0.002024,0.001598,0.001123 Ha/e at rs=.1,.5,1,2. Correct 2D projected 1/r Fourier coefficient nonnegative by 3D projection, exact compact background π E[D] not the 3D second moment; exact rational pair moments and outward 700-decimal Hankel series, finite Ewald self/background and nonnegative image potential. Independent checks of reference moment formula, direct rational sums, actual finite reciprocal geometry/CAR norm and selected identical root endpoints all passed. Retained old dimension-specific 2D 73-mode radial witness; transferring newer 3D radial witness NO-WIN on all four (negative controls frozen). Underlying detochenko #350635 CAR credited; original compact kernel and correct planar transfer. No new distinct instance, accepted lower category, upper record or phase claim. Further sizes tested separately.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 1187223/31250 | 10685007/15625 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+| HEG2D/square_18_P_9_9_0.5 | 25767/200000 | 231903/100000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+| HEG2D/square_18_P_9_9_1 | -18027/40000 | -162243/20000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
+| HEG2D/square_18_P_9_9_2 | -370773/1000000 | -3336957/500000 | HEG2D-COMPACT | ready; original projected compact Coulomb kernel |
