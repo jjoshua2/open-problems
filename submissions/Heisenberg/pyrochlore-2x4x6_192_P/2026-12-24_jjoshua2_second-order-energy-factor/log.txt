@@ -1,0 +1,222 @@
+$ op_verify.py score --state c:libfast.so --params state.bin --seed 1
+[score] Heisenberg/pyrochlore-2x4x6_192_P: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 30.0 h; seed 1
+[score] burn-in 256/4096 sweeps per chain, 0.0 min
+[score] burn-in 512/4096 sweeps per chain, 0.0 min
+[score] burn-in 768/4096 sweeps per chain, 0.0 min
+[score] burn-in 1024/4096 sweeps per chain, 0.0 min
+[score] burn-in 1280/4096 sweeps per chain, 0.0 min
+[score] burn-in 1536/4096 sweeps per chain, 0.0 min
+[score] burn-in 1792/4096 sweeps per chain, 0.0 min
+[score] burn-in 2048/4096 sweeps per chain, 0.0 min
+[score] burn-in 2304/4096 sweeps per chain, 0.0 min
+[score] burn-in 2560/4096 sweeps per chain, 0.0 min
+[score] burn-in 2816/4096 sweeps per chain, 0.0 min
+[score] burn-in 3072/4096 sweeps per chain, 0.0 min
+[score] burn-in 3328/4096 sweeps per chain, 0.0 min
+[score] burn-in 3584/4096 sweeps per chain, 0.0 min
+[score] burn-in 3840/4096 sweeps per chain, 0.0 min
+[score] burn-in 4096/4096 sweeps per chain, 0.0 min
+[score] local-energy check (block 0): max |dE| 3.84e-10, pass True
+[score] 16384 samples, 150.7 min, E_total -381.368010, sigma_total 0.0526
+[score] 32768 samples, 272.1 min, E_total -381.413564, sigma_total 0.0366
+[score] 49152 samples, 397.4 min, E_total -381.441302, sigma_total 0.0344
+[score] 65536 samples, 513.0 min, E_total -381.444241, sigma_total 0.0251
+[score] E/site -0.49667219 +- 3.3e-05, status warn, qualified True, 65536 samples, 8.55 h
+
+{
+ "energy_per_site": -0.49667218896846227,
+ "sigma_per_site": 3.265528555512716e-05,
+ "status": "warn",
+ "qualified": true,
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0108"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 59848, tail 60532, IAT 1.02"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.44, halves z +1.27, MSER cut 7.8% (z +1.46)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.79 (sqrt-n 1.79, 0.1% 2.76); below 2: variance infinite, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.004 at +1.11, weight 0.0361"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "variant": "first"
+}
+
+$ op_verify.py score --state c:libfast.so --params state.bin --seed 2 --second
+[score] Heisenberg/pyrochlore-2x4x6_192_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering; budget 65536 samples; cap 30.0 h; seed 2
+[score] burn-in 256/4096 sweeps per chain, 0.2 min
+[score] burn-in 512/4096 sweeps per chain, 0.4 min
+[score] burn-in 768/4096 sweeps per chain, 0.6 min
+[score] burn-in 1024/4096 sweeps per chain, 0.8 min
+[score] burn-in 1280/4096 sweeps per chain, 1.0 min
+[score] burn-in 1536/4096 sweeps per chain, 1.2 min
+[score] burn-in 1792/4096 sweeps per chain, 1.4 min
+[score] burn-in 2048/4096 sweeps per chain, 1.6 min
+[score] burn-in 2304/4096 sweeps per chain, 1.8 min
+[score] burn-in 2560/4096 sweeps per chain, 2.1 min
+[score] burn-in 2816/4096 sweeps per chain, 2.3 min
+[score] burn-in 3072/4096 sweeps per chain, 2.5 min
+[score] burn-in 3328/4096 sweeps per chain, 2.7 min
+[score] burn-in 3584/4096 sweeps per chain, 2.9 min
+[score] burn-in 3840/4096 sweeps per chain, 3.1 min
+[score] burn-in 4096/4096 sweeps per chain, 3.3 min
+[score] local-energy check (block 0): max |dE| 6.26e-10, pass True
+[score] 65536 samples, 35.0 min, E_total -381.419818, sigma_total 0.0264
+[score] E/site -0.49664039 +- 3.4e-05, status warn, qualified True, 65536 samples, 0.58 h
+
+{
+ "energy_per_site": -0.4966403882619912,
+ "sigma_per_site": 3.435055455038218e-05,
+ "status": "warn",
+ "qualified": true,
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0263"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 63611, tail 62514, IAT 0.98"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "warn",
+   "detail": "Geweke z +0.26, halves z -1.32, MSER cut 25.0% (z -0.97)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.89 (sqrt-n 1.89, 0.1% 2.46); below 2: variance infinite, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.107 at +1.28, weight 1.4"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "variant": "second"
+}
+
+$ op_verify.py logpsi-check --state jax:state.py:build --params state.npz
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+$ op_verify.py combine
+{
+ "instance_id": "Heisenberg/pyrochlore-2x4x6_192_P",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.49667218896846227,
+   "sigma_per_site": 3.265528555512716e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 30777.346351300002,
+   "state_hash": "0acf836568623af9",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.4966403882619912,
+   "sigma_per_site": 3.435055455038218e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2099.3918683379998,
+   "state_hash": "0acf836568623af9",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.6709654483655428,
+ "energy_per_site": -0.4966570926685018,
+ "sigma_per_site": 2.3667404143506908e-05,
+ "energy_total": -381.4326471694094,
+ "sigma_total": 0.018176566382213304,
+ "target": {
+  "energy_per_site": -0.4915,
+  "sigma_per_site": 0.00019999999999999998,
+  "method": "VMC",
+  "reference": "N. Astrakhantsev, T. Westerhout, A. Tiwari, K. Choo, A. Chen, M. H. Fischer, G. Carleo & T. Neupert, Broken-Symmetry Ground States of the Heisenberg Model on the Pyrochlore Lattice, Phys. Rev. X 11, 041021 (2021), arXiv:2101.08787, doi:10.1103/PhysRevX.11.041021"
+ },
+ "gap": -0.01049255883723659,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
