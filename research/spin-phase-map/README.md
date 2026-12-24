@@ -145,7 +145,7 @@ Cautions:
 
 The published pair state for 128 sites is lower than ours was (-0.48602 against -0.4839, [Pohle et al.](https://arxiv.org/abs/2311.11561)), with the same bond order: the hexagon pattern repeats every 16-site cubic cell. So the shortfall was the fit, not the order. Building in that repeat halves the numbers to fit, and one of twelve starts reaches -0.4848.
 
-Copying that state to a larger box by its amplitudes f failed: -0.4147 at 256 sites. The reason is that f is not unique. With one spin on every site,
+Copying it to a larger box by its amplitudes f failed: -0.4147 at 256 sites, for the version fitted with pairs up to 0.95 cells only. The reason is that f is not unique. With one spin on every site,
 
     f_ij  ->  g_i (f_ij + D_i delta_ij) g_j      and      f  ->  inv(f)
 
@@ -155,8 +155,8 @@ leave the state unchanged for any site factors g and any diagonal D (the second 
 
 | Copied to | f copied | band copied |
 |---|---:|---:|
-| 256 sites | -0.4147(11) | -0.4815(2) |
-| 432 sites | -0.4014(13) | -0.4822(2) |
+| 256 sites | -0.4147(11) | -0.4819(3), and -0.4815(2) for the full-range fit |
+| 432 sites | -0.4014(13) | -0.4822(2) for the full-range fit |
 
 Refined there, with the local-energy factor at t = 0.2 (own sampling):
 
