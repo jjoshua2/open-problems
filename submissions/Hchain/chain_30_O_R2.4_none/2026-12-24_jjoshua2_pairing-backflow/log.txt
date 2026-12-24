@@ -1,0 +1,34 @@
+Instance Hchain/chain_30_O_R2.4_none   state chain_30_R2.4.npz  sha256 979de50a0a73462eef03bb6fc99e5edb9406518c4f073459679152ce59f986cd
+Own measurement (measure.py, seed 21, 256 independent chains, all-electron Gaussian moves and up-down exchanges):
+  E/atom = -0.5522786 +/- 0.0000572 Ha, 10240 samples, variance of the local energy per atom 0.00052
+  first half -0.552237, second half -0.552320
+Official verifier code, op-verify 1 (qrec_verify v1.14.3) (molecule.evaluate through verify.py, state traced in process with QMBL_ISOLATE=0), reduced to 32 chains x 256 records on a 4-core CPU, seed 1:
+  E/atom = -0.552203 +/- 6.6e-05 Ha, status warn, qualified True
+  gate chains: pass - M = 32
+  gate rhat: warn - max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0409
+  gate ess: warn - ESS bulk 4719, tail 5531, IAT 1.63
+  gate sigma_agreement: pass - sigma max/min over (IAT, blocking, chain means) = 1.08
+  gate thermalisation: pass - Geweke z +0.51, halves z +0.93, MSER cut 0.0% (z +0.00)
+  gate tails: warn - Hill tail index 2.99 (sqrt-n 2.99, 0.1% nan)
+  gate acceptance: pass - mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  gate modes: warn - high-log|psi| chains 0.156 at +1.45, weight 2.87
+  physics coulomb: pass=True - potential on 16 samples and the nuclear repulsion 37.437339136505 vs pyscf point charges (gto.mole.energy_nuc)
+  physics kinetic_paths: pass=True - forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.99e-05); mean 13.63152782 vs 13.63152756, gap 2.62e-07 (limit 2.13e-04: 0.1 of the error bar 1.99e-03)
+  physics kinetic_estimators: pass=True - mean -1/2 (lap + grad^2) log psi 13.95213284 vs mean 1/2 |grad log psi|^2 13.96596123 (difference -1.38e-02 +- 1.26e-01)
+  physics continuity: pass=True - largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)
+  physics gradient: pass=True - largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)
+  physics compression: pass=True - B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of 32 chains; largest B 7.34 (electron 9 to 10 x 0.5)
+  physics antisymmetry: pass=True - log psi after swapping two electrons of the same spin = log psi + i pi (36 pairs)
+  physics decay: pass=True - log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)
+Gate kinetic_paths repeated on this entry's file, loaded the official way (exported), 256 other samples, error bar expected for the full budget:
+  kinetic_paths: pass=True - reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 9.31e-06); mean 13.54781648 vs 13.54781553, gap 9.50e-07 (limit 2.99e-05: 0.1 of the error bar 1.64e-04)
+Pooled (inverse variance): E/atom = -0.5522465 +/- 0.0000433 Ha, 18432 samples
+op_verify.py logpsi-check:
+{
+ "n": 16,
+ "max_abs_dlog_abs": 8.526512829121202e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
