@@ -1,0 +1,30 @@
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 7130481
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 11.3 min
+[score] local-energy check (block 0): max |dE| 8.61e-12, pass True
+exit 137
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 7130481
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[continued at block 3, 24.0 min so far]
+[score] 8192 samples, 28.7 min, E_total -196.696959, sigma_total 0.029
+[score] 16384 samples, 46.0 min, E_total -196.687310, sigma_total 0.0211
+[score] 24576 samples, 64.0 min, E_total -196.692341, sigma_total 0.0203
+[score] 32768 samples, 82.5 min, E_total -196.686068, sigma_total 0.0139
+[score] 40960 samples, 101.0 min, E_total -196.676980, sigma_total 0.0137
+[score] 49152 samples, 120.8 min, E_total -196.675769, sigma_total 0.0137
+[score] 57344 samples, 138.6 min, E_total -196.682169, sigma_total 0.014
+[score] 65536 samples, 156.7 min, E_total -196.676927, sigma_total 0.0098
+[score] 73728 samples, 174.3 min, E_total -196.679323, sigma_total 0.00961
+[score] 81920 samples, 191.9 min, E_total -196.676112, sigma_total 0.00963
+[score] 90112 samples, 210.4 min, E_total -196.679513, sigma_total 0.00962
+[score] 98304 samples, 227.9 min, E_total -196.679594, sigma_total 0.00958
+[score] 106496 samples, 247.9 min, E_total -196.678146, sigma_total 0.0098
+[score] 114688 samples, 267.3 min, E_total -196.676222, sigma_total 0.00977
+[score] 122880 samples, 286.9 min, E_total -196.677965, sigma_total 0.00978
+[score] 131072 samples, 305.2 min, E_total -196.677611, sigma_total 0.00687
+[score] E/site -0.68290837 +- 2.4e-05, status pass, qualified True, 131072 samples, 5.09 h
+exit 0
