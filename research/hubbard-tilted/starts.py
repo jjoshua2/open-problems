@@ -1,7 +1,7 @@
 """Starts on the tilted 288-site cell from 12x12 tables: with the source's stripe, or without stripes and moments, unpaired or with a weak d-wave field.
-starts.py tables.npz out.npz kind chains samples; kind: stripe, plain (free electrons, a closed shell here), or d:field:reg"""
+starts.py tables.npz out.npz kind chains samples; kind: stripe, plain (free electrons, a closed shell here), or d:field:reg. The word notail keeps the old tail of the doublon-hole factor"""
 import sys, time, numpy as np, cbf, ppf, partial, pstart, meanfield as mf, hubbf as H
-src, _ = cbf.load(sys.argv[1]); out, kind, nc, ns = sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]); G = cbf.Geo(12, 24, src.geo.lam, 0, src.geo.rb); N = src.N * 288 // src.geo.L; b, k = mf.tables(src, G); T = {q: getattr(src, q) for q in ("f0", "fm", "hop", "kap", "ja")}
+src, _ = cbf.load(sys.argv[1]); out, kind, nc, ns = sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]); G = cbf.Geo(12, 24, src.geo.lam, 0, src.geo.rb); N = src.N * 288 // src.geo.L; Dx = np.load(sys.argv[1])["x"]; P = np.isin(Dx, (0, 3)).sum(1).mean(); print("doublon-hole tail", src.v[0, 78], "sites", P); b, k = mf.tables(src, G, None if "notail" in sys.argv else P); T = {q: getattr(src, q) for q in ("f0", "fm", "hop", "kap", "ja")}
 if kind == "stripe": st = cbf.State(G, N, mf.orbitals(mf.fit(src), G, N), b, U=src.U, **k, **T)
 else:
     h, prof = partial.matrix(G, 0, 0.0, 0.0, 0.0); e, v = np.linalg.eigh(h); print("gap", e[N] - e[N - 1]); st = cbf.State(G, N, v[:, :N], b, U=src.U, prof=prof, **k, **T)

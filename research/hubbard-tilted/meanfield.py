@@ -51,8 +51,9 @@ def parameters(h, G):
     lab, sg, keys = basis(G); par = {}
     for k, (key, s) in keys.items(): i, j = np.argwhere(lab == k)[0]; par[key] = float((h[i, j] + h[j, i]) / 2 * sg[i, j] * s)
     return par
-def tables(st, G):
-    """hopping and pair factors by displacement; the largest old distances are reused beyond the old size"""
+def tables(st, G, P=None):
+    """hopping and pair factors by displacement; the largest old distances are reused beyond the old size. P: number of empty and doubly occupied sites on the old cell; on the tilted
+    cell the doublon-hole factor then loses its tail v0, which acts as a field v0 P on every such site and goes to the diagonal (as in pcarry.py)"""
     g = st.geo; old = {}
     for (a, c), v in zip(pbf.disp(g.lx, g.ly, g.rb), st.b): old[(a, c)] = v
     b = []
@@ -61,7 +62,7 @@ def tables(st, G):
     for q in "wuv": m = np.zeros((hx + 1, hy + 1)); m[d(o, "x", g.lx), d(o, "y", g.ly)] = getattr(st, q); k[q] = (m - m[-1, -1] * (q != "v"))[X, Y]
     if (G.lx, G.ly) in H.SKEW:                                   # average over equally short images
         w, X, Y = H.images(G.lx, G.ly, l.x[None] - l.x[:, None], l.y[None] - l.y[:, None]); X, Y = np.minimum(abs(X), hx), np.minimum(abs(Y), hy)
-        for q in "wuv": m = np.zeros((hx + 1, hy + 1)); m[d(o, "x", g.lx), d(o, "y", g.ly)] = getattr(st, q); m = m - m[-1, -1] * (q != "v"); k[q] = (w * m[X, Y]).sum(0)
+        for q in "wuv": m = np.zeros((hx + 1, hy + 1)); m[d(o, "x", g.lx), d(o, "y", g.ly)] = getattr(st, q); t = m[-1, -1] if q != "v" or P is not None else 0; k[q] = (w * (m - t)[X, Y]).sum(0) + (np.eye(G.L) * 2 * t * P if q == "v" and P is not None else 0)
     return np.array(b), k
 if __name__ == "__main__":
     st, _ = cbf.load(sys.argv[1]); lx, ly = map(int, sys.argv[3:5]); N = int(sys.argv[5]) if len(sys.argv) > 5 else st.N * lx * ly // st.geo.L; par = fit(st); G = cbf.Geo(lx, ly, st.geo.lam, 0, st.geo.rb); b, k = tables(st, G)

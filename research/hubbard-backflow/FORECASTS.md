@@ -123,3 +123,9 @@ Written on 2026-12-24 before sampling the refitted states. A second linear fit o
 ## F12. The two-body response on the 288-site cell, U = 6
 
 Written on 2026-12-24 before any sampling of the corrected state. The cell is the tilted square of `research/hubbard-tilted/`, 120+120 electrons. The start is the 12x12 stripe state of the wide-cells thread, carried over and not trained on this cell: -0.92594(13) on 5,120 samples. The response coefficients fitted on 12x12, times one number (0.84), gain 0.0026(2) on held-out chains, as much as a free fit of 198 coefficients (0.0025(1)). **Forecast for direct sampling: -0.9286(2) per site.** Listed value: -0.91859.
+
+**Outcome of F12: passed.** 3,840 direct samples give -0.92859(12). A second fit on them gains nothing on held-out chains (198 and 326 coefficients), unlike on 12x12, so the coefficients of 12x12 are kept.
+
+## F13. The same at U = 4
+
+Written on 2026-12-24 before any sampling of the corrected state. The start is the 12x12 state without stripes of the wide-cells thread (weak d-wave pairs), carried to the 288 sites with its pair function: -1.07553 on 3,072 samples. Its 12x12 response coefficients times 0.90 gain 0.0025(3) there. **Forecast for the verifier: -1.0780(3) per site.** Listed value: -1.07256.
