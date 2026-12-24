@@ -2,7 +2,7 @@
 item: X-refit-bcc64b-rs80-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T19:15Z
 branch: muse-heg3d-refit-bcc64b-rs80-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg3d-refit-bcc64b-rs80-20261224
 **What would count as success, and as failure:** Success: paired gain vs packaged weights >3 SE and >0.3 uHa/e on fresh direct samples, compression/crowded-start gates pass, then update PR #148 in place (own submission, Grok origin + Muse refit disclosed) with CI validate pass. Failure/inconclusive: gain inside error bars or below gate -- log tagged Muse, PR untouched.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Outcome:** helped (Muse). Refit -9421.65 +- 1.42 uHa/e, reweighted gain 4.97 +- 0.73 / 5.74 +- 0.82, PR #148 updated in place CI pass. Log: log/2026-12-24-X-refit-bcc64b-rs80-MUSE.md.
