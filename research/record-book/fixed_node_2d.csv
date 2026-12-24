@@ -9,6 +9,7 @@ rs,N,energy,sigma,source
 20,26,-0.0464282,0.0000016,"own, zeros trained at this size"
 20,42,-0.0464033,0.0000022,"own, 256 walkers, zeros carried from 26 electrons"
 20,58,-0.0463549,0.0000038,"own, 256 walkers, zeros carried from 26 electrons"
+20,74,-0.0463583,0.0000029,"own, 192 walkers, zeros carried from 26 electrons"
 30,26,-0.0319973,0.0000004,"thread Plan new physics for new records, zeros trained at this size"
 30,42,-0.0319776,0.0000014,"own, 256 walkers, zeros carried from 26 electrons"
 30,58,-0.0319568,0.0000018,"own, 256 walkers, zeros carried from 26 electrons"

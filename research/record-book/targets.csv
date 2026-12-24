@@ -295,8 +295,8 @@ J1J2/square_100_P_0.55,untouched,-0.48693,listed,-0.488,1.3e-03,0.0011,0.220,,ne
 HEG3D/sc_38_P_19_19_1,untouched,0.52593058,listed,0.52477974,2.6e-05,0.0012,0.219,1.93,near-exact reference,FCIQMC ,
 Hubbard/square_256_P_112_8_t12_-0.2,untouched,-0.7466,listed,-0.7482,1.9e-03,0.0016,0.214,,near-exact reference,VMC ,
 HEG3D/sc_14_P_7_7_5,untouched,-0.079863,listed,-0.0800249286,2.1e-05,0.00016,0.203,0.57,near-exact reference,Transcorrelated FCIQMC ,
-HEG2D/square_114_P_57_57_20,entered,-0.0462473,ours,-0.0463401663,5.6e-06,9.3e-05,0.201,0.53,fixed-node level,size formula through fixed-node energies,size law -0.0462901
 HEG2D/square_26_P_13_13_10,passed,-0.0854816,ours,-0.085653,5.0e-06,0.00017,0.201,0.57,fixed-node level,fixed-node energy of this cell,
+HEG2D/square_114_P_57_57_20,entered,-0.0462473,ours,-0.0463398157,4.8e-06,9.3e-05,0.200,0.53,fixed-node level,size formula through fixed-node energies,size law -0.0462901
 Heisenberg/triangular_144_P,untouched,-0.5514765,listed,-0.552567,,0.0011,0.198,,size law,neighbouring lattice sizes,
 HEG2D/square_42_P_21_21_50,passed,-0.01978663,ours,-0.0198251689,,3.9e-05,0.195,0.48,size law,"electron-gas size formula, best sibling cell",
 J1J2/square_100_P_0.45,untouched,-0.51001,listed,-0.511,1.5e-03,0.00099,0.194,,near-exact reference,DMRG ,
@@ -318,7 +318,6 @@ Heisenberg/kagome-12x12_432_P,untouched,-0.435813,listed,-0.43652,1.2e-03,0.0007
 HEG2D/square_74_P_37_37_30,entered,-0.03190745,ours,-0.0319592,2.8e-06,5.2e-05,0.162,0.42,fixed-node level,fixed-node energy of this cell,size law -0.0319618
 J1J2/square_144_P_0.52,untouched,-0.49120333,listed,-0.491998,,0.00079,0.162,,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",
 HEG3D/sc_14_P_7_7_30,passed,-0.02297627,ours,-0.023012,,3.6e-05,0.156,0.42,curve in rs,smooth curve through the best published states,
-HEG2D/square_69_P_69_0_30,entered,-0.03190364,ours,-0.0319531136,3.3e-06,4.9e-05,0.155,1.04,fixed-node level,size formula through fixed-node energies,size law -0.0319606
 HEG3D/sc_14_P_7_7_80,passed,-0.00950232655,ours,-0.009517,,1.5e-05,0.154,0.38,curve in rs,smooth curve through the best published states,
 HEG2D/square_74_P_37_37_10,entered,-0.08543414,ours,-0.0855637485,1.2e-05,0.00013,0.152,0.43,fixed-node level,size formula through fixed-node energies,size law -0.085494
 HEG3D/sc_54_P_27_27_20,untouched,-0.0320524,listed,-0.032101,9.0e-06,4.9e-05,0.152,0.42,lines cross,"two guide states, variational and fixed-node energies",
@@ -328,9 +327,9 @@ HEG2D/square_18_P_9_9_1,passed,-0.2583819,entry 213 by scidis,-0.258765675,3.8e-
 Hubbard/square_1024_P_448_8,untouched,-0.758727,listed,-0.759847,,0.0011,0.148,,size law,neighbouring lattice sizes,
 Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,untouched,-0.7456,listed,-0.74666,,0.0011,0.142,,size law,neighbouring lattice sizes,
 J1J2/square_324_P_0.4,untouched,-0.52259,listed,-0.52333,2.2e-04,0.00074,0.142,,near-exact reference,VMC ,
-HEG2D/square_74_P_37_37_20,entered,-0.04629463,ours,-0.0463597474,6.4e-06,6.5e-05,0.141,0.37,fixed-node level,size formula through fixed-node energies,size law -0.0463214
 HEG2D/square_57_P_57_0_30,entered,-0.0318882,entry 155 by yiannosste,-0.03193267,3.3e-06,4.4e-05,0.139,0.94,fixed-node level,size formula through fixed-node energies,size law -0.0319409
 HEG3D/fcc_130_P_65_65_80,progress,-0.0094265,ours,-0.0094395,2.3e-06,1.3e-05,0.138,0.34,moved to Gamma,listed fixed-node value with the shell shift put back,size law -0.0094302
+HEG2D/square_74_P_37_37_20,entered,-0.04629463,ours,-0.0463583,2.9e-06,6.4e-05,0.138,0.36,fixed-node level,fixed-node energy of this cell,size law -0.0463214
 HEG3D/sc_14_P_7_7_40,passed,-0.01783063,ours,-0.0178551,,2.4e-05,0.137,0.36,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",curve in rs -0.017869
 HEG2D/square_42_P_21_21_10,entered,-0.0856092,ours,-0.0857258,7.4e-06,0.00012,0.136,0.39,fixed-node level,fixed-node energy of this cell,size law -0.0856935
 J1J2/square_324_P_0.5,untouched,-0.496513,listed,-0.49717,3.2e-04,0.00066,0.132,,near-exact reference,VMC ,size law -0.496853
@@ -430,6 +429,7 @@ Heisenberg/square_1600_O,untouched,-0.658657,listed,-0.658929141,1.9e-07,0.00027
 Hubbard/rectangular-4x16_64_PO_28_8,untouched,-0.750832813,listed,-0.751140625,1.5e-04,0.00031,0.041,,near-exact reference,DMRG ,
 Heisenberg/square_1296_O,untouched,-0.657523,listed,-0.65777217,1.9e-07,0.00025,0.038,,exact,"size law through 14 exact simulation energies, open edges",size law -0.657773
 HEG2D/square_57_P_57_0_5,entered,-0.14366846,ours,-0.143722674,2.7e-05,5.4e-05,0.038,0.39,fixed-node level,size formula through fixed-node energies,size law -0.143674
+HEG2D/square_69_P_69_0_30,entered,-0.03194116,ours,-0.0319531136,3.3e-06,1.2e-05,0.037,0.25,fixed-node level,size formula through fixed-node energies,size law -0.0319606
 J1J2/square_256_P_0.6,untouched,-0.47656,listed,-0.47673,,0.00017,0.036,,size law,neighbouring lattice sizes,
 Heisenberg/square_900_O,untouched,-0.655241,listed,-0.655465653,1.6e-07,0.00022,0.034,,exact,"size law through 14 exact simulation energies, open edges",size law -0.655461
 HEG2D/square_113_P_113_0_5,entered,-0.1436939,ours,-0.143742959,1.6e-05,4.9e-05,0.034,0.35,fixed-node level,size formula through fixed-node energies,
@@ -471,21 +471,19 @@ TFIsing/square_256_P_3.05,untouched,-3.239568,listed,-3.2396502,3.5e-05,8.2e-05,
 Hchain/chain_10_O_R10_none,entered,-0.499997794,ours,-0.500007921,1.0e-07,1e-05,0.002,,size law,van der Waals pull and spin exchange between free atoms,
 TFIsing/square_441_O_2,progress,-2.45219,listed,-2.4522338,3.9e-05,4.4e-05,0.002,,exact,our own simulation without a sign problem,
 Hchain/chain_6_O_R10_none,entered,-0.499998594,ours,-0.500007347,1.0e-07,8.8e-06,0.002,,size law,van der Waals pull and spin exchange between free atoms,
-TFIsing/square_441_O_3,progress,-3.18243,listed,-3.1824842,3.2e-05,5.4e-05,0.002,,exact,our own simulation without a sign problem,
 HEG3D/rect-3x3x2_36_P_18_18_86.7,untouched,-0.00878091944,listed,-0.0087810669,,1.5e-07,0.002,0.00,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",
 Hchain/chain_8_O_R10_none,entered,-0.500000132,ours,-0.500007706,1.0e-07,7.6e-06,0.002,,size law,van der Waals pull and spin exchange between free atoms,
 Hchain/chain_4_O_R10_none,progress,-0.500002031,ours,-0.500006631,1.0e-07,4.6e-06,0.001,,size law,van der Waals pull and spin exchange between free atoms,
 QDot2D/harmonic_2_O_1_1_w0.015625,unscorable,0.0517038203,listed,0.0517033497,,4.7e-07,0.001,,exact,"two electrons, solved exactly by two methods",
-TFIsing/square_441_O_3.1,progress,-3.27406,listed,-3.2740866,2.8e-05,2.7e-05,0.001,,exact,our own simulation without a sign problem,
 HEG2D/square_18_P_9_9_0.1,passed,40.1310985,entry 211 by scidis,40.1307759,2.0e-04,0.00032,0.001,0.19,dense limit,"exact dense limit through third order, joined to the best energy at rs 1",
 TFIsing/square_64_P_3.05,untouched,-3.241642,listed,-3.241667,3.8e-05,2.5e-05,0.001,,exact,our own simulation without a sign problem,
 TFIsing/square_441_O_3.2,progress,-3.36672,listed,-3.366745,3.0e-05,2.5e-05,0.001,,exact,our own simulation without a sign problem,
 HEG3D/sc_54_P_27_27_1,untouched,0.52973,listed,0.529726211,3.7e-05,3.8e-06,0.001,0.01,near-exact reference,Transcorrelated FCIQMC ,size law 0.529191
-TFIsing/square_441_O_2.9,progress,-3.09287,listed,-3.0928884,3.4e-05,1.8e-05,0.001,,exact,our own simulation without a sign problem,
 QDot2D/harmonic_2_O_1_1_w0.28,unscorable,0.510825,listed,0.510822007,,3e-06,0.001,,exact,"two electrons, solved exactly by two methods",
 HEG3D/rect-3x3x2_36_P_18_18_87,untouched,-0.00875301667,listed,-0.0087530673,,5.1e-08,0.001,0.00,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",
 TFIsing/square_441_O_4,progress,-4.12694,listed,-4.1269589,2.4e-05,1.9e-05,0.000,,exact,our own simulation without a sign problem,
 Hchain/chain_2_O_R10_none,untouched,-0.5000023,listed,-0.500004496,1.0e-07,2.2e-06,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+TFIsing/square_441_O_3.1,progress,-3.2740804,ours,-3.2740866,2.8e-05,6.2e-06,0.000,,exact,our own simulation without a sign problem,
 Hchain/chain_10_O_R15_none,entered,-0.500000011,ours,-0.500000571,1.0e-07,5.6e-07,0.000,,size law,van der Waals pull and spin exchange between free atoms,
 Hchain/chain_8_O_R15_none,entered,-0.500000069,ours,-0.500000555,1.0e-07,4.9e-07,0.000,,size law,van der Waals pull and spin exchange between free atoms,
 Hchain/chain_2_O_R15_none,untouched,-0.50000021,listed,-0.500000313,1.0e-07,1e-07,0.000,,size law,van der Waals pull and spin exchange between free atoms,
@@ -493,8 +491,10 @@ Hchain/chain_2_O_R1.4_none,untouched,-0.58723776,listed,-0.587237857,1.0e-12,9.7
 Hchain/chain_6_O_R15_none,entered,-0.500000479,ours,-0.500000528,1.0e-07,4.9e-08,0.000,,size law,van der Waals pull and spin exchange between free atoms,
 TFIsing/square_144_O_2,untouched,-2.40960263,listed,-2.40960263,4.0e-05,0,0.000,,exact,our own simulation without a sign problem,
 TFIsing/square_400_O_3,progress,-3.18197,listed,-3.18197,2.7e-05,0,0.000,,exact,our own simulation without a sign problem,
-TFIsing/square_441_O_2.5,progress,-2.77346,listed,-2.77346,3.9e-05,0,0.000,,exact,our own simulation without a sign problem,
-TFIsing/square_441_O_2.8,progress,-3.00737,listed,-3.00737,4.1e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_2.5,progress,-2.7734645,ours,-2.7734645,3.9e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_2.8,progress,-3.0073768,ours,-3.0073768,4.1e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_2.9,progress,-3.092938,ours,-3.092938,3.4e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_3,progress,-3.1824958,ours,-3.1824958,3.2e-05,0,0.000,,exact,our own simulation without a sign problem,
 TFIsing/square_441_O_3.5,progress,-3.64873,listed,-3.64873,2.5e-05,0,0.000,,exact,our own simulation without a sign problem,
 TFIsing/square_121_O_2,passed,-2.4007601,ours,-2.4007601,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
 TFIsing/square_121_O_2.5,passed,-2.74243635,ours,-2.74243635,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
