@@ -109,7 +109,16 @@ template <class R> struct RChain : Chain<R> {
     auto rowEQ = [&](int c, double x, R* o) { if (cached) axpy(C, (R)x, &EQ[(size_t)c * C], o); else for (int e = 0; e < 6; e++) { double v = x * E[(size_t)c * 6 + e]; if (v != 0) axpy(C, (R)v, &Q[(size_t)m->tg[c * 6 + e] * C], o); } };
     for (int z = 0; z < nC; z++) rowEQ(Cc[z], 1.0, &Y[(size_t)(nA + z) * C]);
     for (int z = 0; z < nR; z++) { if (cached && mv[z] && (((Rn[z] % L == a ? na : nb_) == 3) == (s[Rn[z] % L] >> (1 - Rn[z] / L) & 1))) { R* y = &Y[(size_t)(nA + nC + z) * C]; memcpy(y, &RQ[(size_t)Rn[z] * C], sizeof(R) * C); const int t = Rn[z] / L, i = Rn[z] - t * L, pr = s[i] >> (1 - t) & 1; for (int w = 0; w < 2; w++) { const int j = w ? b : a, k = this->slot[(size_t)i * L + j]; if (k < 0) continue; double x = rowB[z][k] - this->bel(k, pr, this->st(s[j], t)); if (x != 0) axpy(C, (R)x, &EQ[(size_t)(t * L + j) * C], y); } continue; }
-      int o = Rn[z] / L * L, nd = mv[z] ? KB : 5; for (int d = 0; d < nd; d++) if (rowB[z][d] != 0) rowEQ(o + m->nbB[(size_t)(Rn[z] - o) * KB + d], rowB[z][d], &Y[(size_t)(nA + nC + z) * C]); }
+      const int o = Rn[z] / L * L, nd = mv[z] ? KB : 5; R* y = &Y[(size_t)(nA + nC + z) * C]; const int* t = m->nbB + (size_t)(Rn[z] - o) * KB;
+      if (cached) { for (int d = 0; d < nd; d++) if (rowB[z][d] != 0) axpy(C, (R)rowB[z][d], &EQ[(size_t)(o + t[d]) * C], y); continue; }
+      int nt = 0; auto &cf = this->cf; auto &on = this->on; int* tl = this->tl;      // first gather what multiplies each row of Q
+      for (int d = 0; d < nd; d++) { double x = rowB[z][d]; if (x == 0) continue; int c = o + t[d]; const double* e = &E[(size_t)c * 6]; const int* g = &m->tg[c * 6]; for (int k = 0; k < 6; k++) { double v = x * e[k]; if (v == 0) continue; if (!on[g[k]]) { on[g[k]] = 1; tl[nt++] = g[k]; } cf[g[k]] += v; } }
+      int k = 0; for (; k + 4 <= nt; k += 4) { const R *a0 = &Q[(size_t)tl[k] * C], *a1 = &Q[(size_t)tl[k + 1] * C], *a2 = &Q[(size_t)tl[k + 2] * C], *a3 = &Q[(size_t)tl[k + 3] * C]; const R f0 = (R)cf[tl[k]], f1 = (R)cf[tl[k + 1]], f2 = (R)cf[tl[k + 2]], f3 = (R)cf[tl[k + 3]];
+        #pragma omp simd
+        for (int q_ = 0; q_ < C; q_++) y[q_] += f0 * a0[q_] + f1 * a1[q_] + f2 * a2[q_] + f3 * a3[q_]; }
+      for (; k < nt; k++) axpy(C, (R)cf[tl[k]], &Q[(size_t)tl[k] * C], y);
+      for (k = 0; k < nt; k++) { cf[tl[k]] = 0; on[tl[k]] = 0; }
+    }
     double Z[RM * RM]; R Zr[RM * RM]; memcpy(Z, S, sizeof(double) * n * n);    // Y <- S^-1 Y by LU (an explicit inverse spoils the cancellations next to a zero of psi0)
     for (int k = 0; k < n; k++) {
       int p = k; for (int x = k + 1; x < n; x++) if (fabs(Z[x * n + k]) > fabs(Z[p * n + k])) p = x;
