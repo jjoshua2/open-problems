@@ -1,0 +1,24 @@
+class constraints OK (11965 classes)  6.8s
+cluster 0 block D3[1, 1, 1, 1, 1, 1]+1 d= 4090 time   28.4s scale 2^17 margin 61215774191223 lift 1612
+cluster 0 block D3[1, 1, 1, 1, 1, 1]-1 d= 4090 time   12.1s scale 2^17 margin 61215774191223 lift 1613
+cluster 0 block D3[1, 1, 1, -1, -1, -1]+1 d= 4020 time   12.1s scale 2^17 margin 111526944000298 lift 1622
+cluster 0 block D3[1, 1, 1, -1, -1, -1]-1 d= 4020 time   13.7s scale 2^17 margin 111226055949458 lift 1618
+cluster 0 block D3E+1                  d= 8100 time   66.3s scale 2^15 margin 27314226416969 lift 1059
+cluster 0 block D3E-1                  d= 8100 time   99.0s scale 2^15 margin 27311408120050 lift 1059
+cluster 0 common lift 1059
+cluster 1 block D2[1, 1, 1, 1]+1       d= 1667 time   12.0s scale 2^18 margin 255468073522626 lift 1858
+cluster 1 block D2[1, 1, 1, 1]-1       d= 1603 time    3.0s scale 2^18 margin 255806140672113 lift 1861
+cluster 1 block D2[1, 1, -1, -1]+1     d= 1632 time    3.0s scale 2^18 margin 518926482929962 lift 1887
+cluster 1 block D2[1, 1, -1, -1]-1     d= 1568 time    3.2s scale 2^18 margin 519459566139477 lift 1889
+cluster 1 block D2[1, -1, -1, 1]+1     d= 1568 time    2.9s scale 2^18 margin 519500986048161 lift 1889
+cluster 1 block D2[1, -1, -1, 1]-1     d= 1632 time    5.6s scale 2^18 margin 519069492424752 lift 1888
+cluster 1 block D2[1, -1, 1, -1]+1     d= 1568 time    3.4s scale 2^18 margin 519640562802242 lift 1890
+cluster 1 block D2[1, -1, 1, -1]-1     d= 1632 time    3.4s scale 2^18 margin 519202514332437 lift 1888
+cluster 1 common lift 1858
+cluster 2 block Z2[1, 1]+1             d= 3235 time   28.4s scale 2^18 margin 248401407888198 lift 1807
+cluster 2 block Z2[1, 1]-1             d= 3235 time   11.4s scale 2^18 margin 248276571913308 lift 1806
+cluster 2 block Z2[1, -1]+1            d= 3200 time   10.7s scale 2^18 margin 505570645942760 lift 1839
+cluster 2 block Z2[1, -1]-1            d= 3200 time   11.1s scale 2^18 margin 505685555566593 lift 1839
+cluster 2 common lift 1806
+verified e0 >= -538838669/1200000000 = -0.449032224   total 336.3s
+{"interval": ["-538838669/1200000000", "-3/8"]}
