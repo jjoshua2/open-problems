@@ -1,0 +1,27 @@
+system: "Conditioned propagator backflow with a two-body response (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45"
+energy_per_site: -0.642604
+sigma_per_site: 0.000254
+sigma_method: "chains"
+samples: 5120
+state:
+  framework: "python"
+  entry_point: "research/hubbard-backflow/entry/wide/rbf_host_state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/228e0101085d77d736ef2cc07b07930a4081166c"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/4018d9fa0ceff5123b903df23134cc937ae7e9dc/hubbard-u12-tprime-response/6x48_t-0.45/state.npz"
+  checkpoint_sha256: "fa047408e14dfe8c2f45a15996e1b4a7cad8e198dd9abc1f780226e7dcd7c37b"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon 2.1 GHz virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 5
+  notes: "Rough share of the training and measuring of all the U = 12 cells with t' together, tests included."
+paper: null
+date: "2026-12-24"
