@@ -78,8 +78,20 @@ First harmonics at 1/8 holes, period 8, U = 8: charge = 0.80 spin^2, within abou
 
 **Outcome of F4e (half filling): inside the limit.** M = 0.319(2) against 0.334 from the rule with the measured double occupancy 0.0582, 4.7% off. F5 there: 2%.
 
-**Still open:** F2 (g = 0.285 at U = 16), and F4 and F5 at U = 16. `a16_U16_trained.npz` was not in the shared folder at the end of this work.
+**Outcomes at U = 6, 16 and 20 (2026-12-24, states of the coupling thread, opened after F7 was committed), k = 2.61 fixed, rms relative to the rms moment:**
+
+| U | F4 | F5 | null (sine, same amplitude) |
+|---|---|---|---|
+| 6 | 4.3%, inside the limit but no better than the null | 1.1% | 4.5% |
+| 16 | 5.1%, **passed** | 1.6% | 7.7% |
+| 20 | 6.4%, **passed** | 2.1% | 8.2% |
+
+So at 1/8 holes with period 8 one number describes the moments from U = 6 to U = 20. The failures at other fillings and periods stand.
+
+**Outcome of F2 (U = 16): failed.** g = 0.230, 19% below the forecast of 0.285 (limit 15%).
 
 ## F7. Relief per open neighbour at U = 6 and U = 20
 
 Written on 2026-12-24 after the coupling thread announced trained states for U = 6, 16 and 20 and before any of them was opened here; it also said that its U = 12 state was "halfway between the U = 8 and U = 16 states" in some setting, which was read but not used. The line through zero of F2, g = 0.0178 U, gives **g = 0.107 at U = 6 and 0.357 at U = 20**, within 15% each. If g instead levels off with U, U = 20 comes out low and U = 6 high. F4 and F5 are scored on U = 6 and 20 with the same limits as on U = 16.
+
+**Outcome of F7.** U = 6: g = 0.104 against 0.107, **passed**. U = 20: g = 0.222 against 0.357, **failed**. The strength grows in proportion to U up to about U = 12 (0.104, 0.141 to 0.161, 0.217 at U = 6, 8, 12) and then stays at 0.22 to 0.23. At U = 8 the two trainings we have give 0.141 and 0.161, so single values are uncertain by about 15%.

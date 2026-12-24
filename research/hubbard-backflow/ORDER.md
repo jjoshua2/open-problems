@@ -19,22 +19,24 @@ Spins lie in the plane, so the spin order is read from spin exchange, <Sx Sx + S
 - **At half filling** the same kind of state gives M = 0.319(2) on 6x16 after a short training. The exact value for the infinite lattice is 0.280(5) (Qin, Shi, Zhang, arXiv:1605.09421), so these states probably overstate moments, though ours is a finite cell and not converged (-0.5176 per site).
 - **Holes repel.** <h h> relative to independent holes with the same rows: 0.60 and 0.68 for neighbours (across, along), 0.93 on the diagonal, 0.95 to 1 beyond. No sign of bound pairs in the hole positions.
 - **A hole weakens the spin bonds around it.** S.S on a bond of two spins: -0.294(1) with no hole among its six neighbours, -0.251(1) with one, -0.231(2) with two, then flat.
-- **Pairing.** The d-wave bond correlation at least 5 rows apart is -0.0001(2) on 6x16, so an order parameter above about 0.02 is excluded for this state. This is weak evidence about the model: the state is one unpaired determinant and was never given a pairing term. Published work without t' also finds no long-range pairing (Qin et al., PRX 10, 031016). The samples have heavy tails; `pairfar.py` prints how much they matter.
+- **Pairing.** The d-wave bond correlation at least 5 rows apart is -0.0001(2) on 6x16, so an order parameter above about 0.02 is excluded for this state. This is weak evidence about the model: the state is one unpaired determinant and was never given a pairing term. [PAIRING.md](PAIRING.md) has the states with a pairing term. Published work without t' also finds no long-range pairing (Qin et al., PRX 10, 031016). The samples have heavy tails; `pairfar.py` prints how much they matter.
 
 ## How much of the order was put in
 
 - **The period and the direction were put in**, through the symmetry that ties the orbital parameters. Nothing here tests them.
 - **The size is set by the energy.** Scaling the spin part of the fitted one-body Hamiltonian while keeping the tables: moment x0.69 costs 0.0055 t per site, x0.84 costs 0.0034, x1.11 costs 0.0012, x1.23 costs 0.0111 (right panel). The tables were trained at x1, which favours x1.
-- **Other starts on 6x16** move towards the reference but had not converged when they were stopped:
+- **Other starts on 6x16**, with the larger step size found by X-hubbard-wide-cells (0.02 x number of sites):
 
-| start | steps | spin wave: start, end | energy at the end |
-|---|---|---|---|
-| reference (`a16_ext`) | 230 | 0.299 | -0.7549 |
-| strong stripe | 160 | 0.383, 0.365 | -0.7464(3) |
-| middle stripe | 100 | 0.135, 0.155 | -0.7500(4) |
-| almost no order | 60 | 0.053 at the end | -0.7452 |
-| antiferromagnet, no stripe | 80 | uniform M = 0.127 | -0.7467(3) |
-| stripe of period 4 | 80 | 0.168 | -0.7412(4) |
+| start | spin wave: start, end | energy at the end |
+|---|---|---|
+| reference (`a16_ext`) | 0.299 | -0.7549 |
+| strong stripe | 0.383, 0.323 | -0.75376(9) |
+| middle stripe | 0.135, 0.246 | -0.75430(12) |
+| antiferromagnet, no stripe | no stripe can form | -0.74770(8) |
+| almost no order, small step, stopped early | 0.053 | -0.7452 |
+| stripe of period 4, small step, stopped early | 0.168 | -0.7412(4) |
+
+  A start above and a start below the reference both move towards it, in energy too, but they had not met when stopped. So the strength of the stripe is not simply inherited from the start; it lies between 0.25 and 0.32.
 
 - **Imaginary time.** For any trial state d<O>/dtau = -2 cov(O_loc, E_loc). At first order the spin order falls by 1.0(3)% on the way to -0.7595. Going from the onsite state to the full state it really fell by 4.5% where the same formula said 0.5%, so this first-order estimate is far too small and does not bound the bias.
 
@@ -50,13 +52,13 @@ Spins lie in the plane, so the spin order is read from spin exchange, <Sx Sx + S
 | `exit` | 14 | -0.75395(38) |
 | `exit1` | 11 | -0.75311(38) |
 
-**The main term is a count of exits.** An electron passing a site that already holds the opposite spin is suppressed, by less the more of the four neighbours it could leave to: `log D = const + g n_open`, with g = 0.12 to 0.14 at U = 8 and 0.22 at U = 12. The gain g grows with U, against our forecast that it would fall as 1/U. A line through zero, g = 0.018 U, fits both; U = 16 is the open test. The spin-mixing gate `fm` can be replaced by neighbour counts with no measurable loss.
+**The main term is a count of exits.** An electron passing a site that already holds the opposite spin is suppressed, by less the more of the four neighbours it could leave to: `log D = const + g n_open`, with g = 0.10, 0.14 to 0.16, 0.22, 0.23 and 0.22 at U = 6, 8, 12, 16 and 20. It grows with U up to about 12 and then levels off; both of our forecasts for it above U = 12 were wrong. The spin-mixing gate `fm` can be replaced by neighbour counts with no measurable loss.
 
 ## Rules that were tested
 
 1. **Every hole on a line flips the antiferromagnet** (hidden order, exact in one dimension at large U). **Rejected.** The correlation with hole-parity signs decays to zero within about 7 sites, while the plain one stays near 0.1. At fixed distance beyond 6 sites the sign does not depend on how many holes lie between. The sign pattern is tied to the lattice and not to the holes. Our states have fixed walls by construction, so this rejects the rule for them and not for a fluctuating stripe.
-2. **Diluted molecular field**, 2 M_i / s_i = tanh(2.61 n_i <M>_nn / s_mean). Fits U = 8 and 12 at 1/8 holes to 2% and half filling to 5%, misses 1/6 holes by 10.6%, 1/12 holes by 27% and period 4 by 47%. **Rejected as a law.** Read locally it looks better, but plain smoothness does as well (`localnull.py`).
-3. **Charge wave = 0.79 x (spin wave)^2**, first harmonics. Four published methods whose charge waves differ by a factor 4.6 give 0.66 to 0.92 (exponent 2.25), our two trained states 0.76 and 0.78. The square is the known Landau form (Zachar, Kivelson, Emery, PRB 57, 1422); the common coefficient across methods is what we haven't seen stated. **It missed its own forecast**: the half-trained middle start gave 1.12 against 0.64 to 0.96. U = 12 gives 0.66, and other fillings and periods 0.99 to 1.59. Use it to compare converged states at this one point.
+2. **Diluted molecular field**, 2 M_i / s_i = tanh(2.61 n_i <M>_nn / s_mean). Fits U = 8 and 12 at 1/8 holes to 2% and half filling to 5%, misses 1/6 holes by 10.6%, 1/12 holes by 27% and period 4 by 47%. At 1/8 holes it also passed its forecast at U = 16 and 20 (5% and 6%) without refitting. **Rejected as a law** across fillings and periods. Read locally it looks better, but plain smoothness does as well (`localnull.py`).
+3. **Charge wave = 0.79 x (spin wave)^2**, first harmonics. Four published methods whose charge waves differ by a factor 4.6 give 0.66 to 0.92 (exponent 2.25), our two trained states 0.76 and 0.78. The square is the known Landau form (Zachar, Kivelson, Emery, PRB 57, 1422); the common coefficient across methods is what we haven't seen stated. **It missed its own forecast**: the half-trained middle start gave 1.12 against 0.64 to 0.96 (0.70 once trained further, 0.83 from the strong start). The number falls with U: 0.86, 0.78, 0.66, 0.62, 0.58 at U = 6, 8, 12, 16, 20, and other fillings and periods 0.99 to 1.59. Use it to compare converged states at this one point.
 
 Consistent with rule 3, weakening only the spin part (moment x0.69) takes the charge wave to 38%, while removing the charge field leaves 90% of the moment. Spin leads, as Xu et al. (PRR 4, 013239) also concluded.
 
