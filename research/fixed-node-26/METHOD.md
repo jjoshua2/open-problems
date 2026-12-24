@@ -63,7 +63,7 @@ A better plain state gains less: do not add the gain to other improvements.
 
 With h fitted (542) and w at 11 robust deviations, a second joint refit lies 2.7 ± 0.9 lower on the same samples, so near -31985.
 
-42 electrons, rs 30, with ripples (below): **@E42@**, two measurements (stored starts -31967.0 ± 0.9, random starts @R42@). The plain state is at -31931.6 ± 1.0, the unfitted factor brings it to -31951.1 ± 1.8. Our open entry [#43](https://github.com/quantum-many-body-leaderboard/open-problems/pull/43) states -31923.5 ± 5.0, the listed one is -31840.9 ± 0.4. The floor for our zeros is -31977.6 ± 1.4 (branch `claude/project-thread-lvyxf2`).
+42 electrons, rs 30, with ripples (below): **-31966.6 ± 0.6**, two measurements (stored starts -31967.0 ± 0.9, random starts -31966.2 ± 0.8). The plain state is at -31931.6 ± 1.0, the unfitted factor brings it to -31951.1 ± 1.8. Our open entry [#43](https://github.com/quantum-many-body-leaderboard/open-problems/pull/43) states -31923.5 ± 5.0, the listed one is -31840.9 ± 0.4. The floor for our zeros is -31977.6 ± 1.4 (branch `claude/project-thread-lvyxf2`).
 
 **Guided samples.** Next to a zero E_L and the derivatives of the parameters that move it go like one over the distance, so averages over psi'^2 hang on a few samples: with an earlier form 12 of 16,384 positions held 78% of the variance. The refit therefore samples `psi'^2 (1 + |grad log|D||^2 / b)` and weights each sample back (`newton.weights`), and nothing needs to be cut off. Without this, refits moved towards states with rarer and larger outliers.
 
@@ -79,6 +79,18 @@ The local energy of psi' itself (all second derivatives, `fn.mover_energy`) has 
 ## Ripples in the pair function
 
 Seven Gaussians per spin pair looked flexible enough. A screen of 561 smooth terms at 42 electrons, rs 30, found that most of what the plain state missed was in the pair function itself: a damped oscillation in the distance. The state now has `sum_n c_n L_n(z) e^{-z/2}`, `z = 2 tau / 0.75^2`, n = 1 to 12, for like and unlike spins (`ur`). In units of rs the same functions serve every cell. The plain energy went from -31914 ± 2 to -31931.6 ± 1.0 at 42 electrons and from -31937 ± 2 to -31947 ± 1 at 26. Repeating the screen, more pair functions and density waves gain 0.0 ± 0.2. The same ripples in the backflow gain nothing.
+
+## A pattern in the fitted zeros: they move with the state's own force
+
+The backflow moves the positions in the determinant by `K_i = grad_i sum_j Y(r_ij)`, and the force of the smooth part is `F_i = grad_i sum_j u(r_ij)`. In our refitted states the two are proportional wave by wave, `Y_k = lambda_k u_k`, and `lambda_k` in units of `1 / sqrt(2 rs)` (the time scale of a plasma oscillation, in positions of units rs) is nearly the same function of k at rs 10 to 50, for 26 and 42 electrons and for 21 polarized ones: about 0.95 at k = 0.7, 0.7 at k = 1, 0.5 at k = 2, 0.2 at k = 3.
+
+Perturbation theory gives such a law without a fitted number. A density wave k pushes a pair (p, p + k) out of the filled shells, and the answer lasts as long as the wave and the pair take to dephase:
+
+`lambda(k) = 2 kappa <(k.p)^2 / (omega(k) + kappa (k^2 + 2 k.p))> / <(k.p)^2>`, over filled p with p + k empty, `kappa = 1 / (2 rs^2)`,
+
+with `omega = kappa sqrt((k^2 / S0)^2 + 2 k / (rs^3 kappa^2))` for density waves, `omega = kappa k^2 / S0` for spin waves and S0(k) the structure factor of the filled shells. Fitted over formula: 0.8 to 1.1 for density waves with k up to 2.2, 0.35 to 0.7 near k = 3; 0.6 to 2 for spin waves, about 1.4 on average.
+
+What it is worth at 26 electrons, rs 30, with the same positive factor: no backflow -31857.6 ± 4.6, the formula -31903.9 ± 4.3, fitted zeros -31952.2 ± 3.0. So half of the gain follows from the law. The rest is in the short-range part and the spin part.
 
 ## What the factor replaces
 
