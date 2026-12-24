@@ -4,11 +4,13 @@ python cell.py SOURCE.npz INSTANCE.json FOLDER [--iters 25] [--nw 2048] [--until
 carry   SOURCE becomes a start for this cell (carry.py)
 grow    with --grow: new numbers for the state (grow.py)
 train   Newton steps with the measured curvature of the energy (train.py)
+ramp    crystals: the term that drives random starts towards order (ramp.py), if the state has none; the steps below use ramped.npz then
 freeze  crystals: do random starts become crystals within the burn-in of the verifier (freeze.py)?
 starts  do tight clusters of electrons come apart (starts.py)?
 final   params.npz and the verifier's own check of log psi
 own     our own sampler (own.py)
 score   the verifier's sampler, gates and statistics (score.py), once for each seed, the second one with its second sampler
+twin    with --twin INSTANCE: the same crystal as the state of the cell with both spins, in FOLDER_both (both.py)
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 
 import argparse
@@ -17,6 +19,8 @@ import os
 import subprocess
 import sys
 import time
+
+import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -36,6 +40,7 @@ if __name__ == '__main__':
     ap.add_argument('--samples', type=int, default=65536, help="of the run with the verifier's sampler")
     ap.add_argument('--seeds', default='101')
     ap.add_argument('--until', default='score')
+    ap.add_argument('--twin', default='', help='instance with both spins')
     ap.add_argument('--python', default=os.environ.get('VERIFIER_PYTHON', sys.executable), help='interpreter with the versions of jax and numpy the verifier asks for')
     a = ap.parse_args()
     a.source, a.instance, a.folder = map(os.path.abspath, (a.source, a.instance, a.folder))
@@ -63,11 +68,17 @@ if __name__ == '__main__':
     if a.grow:
         step('grow', 'grow.py', F('start.npz'), F('grown.npz'), *a.grow.split())
     step('train', 'train.py', F('grown.npz' if a.grow else 'start.npz'), F('train.npz'), '--iters', a.iters, '--nw', a.nw, '--clip', 0.2, '--burn', a.burn, '--settle', a.settle)
+    T = F('train.npz')
     if crystal:
-        step('freeze', 'freeze.py', F('train.npz'), 256, max(2000, 20 * n))
-    step('starts', 'starts.py', F('train.npz'), 252, 5120)
-    step('final', 'final.py', F('train.npz'), a.folder)
+        if 'p_ramp' not in np.load(T).files:
+            step('ramp', 'ramp.py', T, F('ramped.npz'), *(['--share', 0.25] if q['lattice'] == 'bcc' else ['--late', 0.0725]))
+            T = F('ramped.npz')
+        step('freeze', 'freeze.py', T, 256, max(2000, 20 * n))
+    step('starts', 'starts.py', T, 252, 5120)
+    step('final', 'final.py', T, a.folder)
     step('logpsi', os.path.join(os.environ.get('VERIFIER', '/home/user/verifier_src'), 'op_verify.py'), 'logpsi-check', '--instance-file', a.instance, '--state', f'jax:{HERE}/../state.py:build', '--params', F('params.npz'), '--configs', F('cfg.npz'), python=a.python)
-    step('own', 'own.py', F('train.npz'), a.own, F('own.json'))
+    step('own', 'own.py', T, a.own, F('own.json'))
     for i, seed in enumerate(a.seeds.split(',')):
         step(f'score{i + 1}', 'score.py', a.instance, F('params.npz'), seed, F(f'score{i + 1}.json'), a.samples, *(['second'] if i else []), python=a.python)
+    if a.twin:
+        step('twin', 'both.py', a.folder, os.path.abspath(a.twin), a.folder + '_both', a.python)

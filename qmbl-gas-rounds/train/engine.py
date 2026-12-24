@@ -140,6 +140,8 @@ def complete(p):
         p = {**p, 'f': np.zeros((S + 1, stars, 3)), 'm': np.zeros((S, stars, 3))}
     if 'q0' not in p:
         p = {**p, **seen(p, 0)}
+    if 'cs' not in p:
+        p = {**p, 'cs': np.zeros((2, 0)), 'bs': np.zeros((2, 0))}
     if 'cq' not in p:
         p = {**p, 'cq': np.zeros((0, len(LIFT_S)))}
     if 'D0' not in p:
@@ -167,7 +169,7 @@ class Engine:
         c = s.cell = Cell(instance['lattice'], s.n)
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
-        s.names = ['t', 'c', 'b', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]
+        s.names = ['t', 'c', 'b', 'cs', 'bs', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]
         s.names += [f'D{r}' for r in range(s.rounds)]  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
@@ -195,6 +197,8 @@ class Engine:
         else:
             ints, lifts = ints + [0] * 5, [np.zeros(0)] * 7
         ints += [len(p[f'D{r}']) for r in range(s.rounds)]
+        ints.append(p['cs'].shape[1])
+        assert p['cs'].shape[1] in (0, shells) and p['bs'].shape == p['cs'].shape
         h0 = np.concatenate([np.ravel(p[f'h{r}']) for r in range(s.rounds)])
         s.keep = [i4(ints), f8([c.rc, s.rs, kap, own, h, float(p.get('reach', c.rc)), float(p['wide']), float(p['span']), *ramp.ravel()]), f8(c.box), f8(c.points), kw, ks, *map(f8, (*orb[0], *orb[1])), f8((2 * np.pi * np.linalg.inv(lat)).T), f8(lat / (2 * np.pi))]
         s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts, f8(p['mid'])]

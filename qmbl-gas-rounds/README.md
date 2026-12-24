@@ -16,6 +16,7 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 - **Orbitals.** Sums of plane waves. In a crystal one for each class of waves that differ by reciprocal vectors of the lattice; the lowest wave of each class lies in the first Brillouin zone, the higher ones have a share that depends on their energy (three numbers). We began with Gaussians at the sites. Training drove their width through zero: the best determinant is nearly that of free electrons that fill the first Brillouin zone, with a share of about -0.1 for the next waves, and the order of the crystal comes from U and the moves.
 - **Both spins in one determinant.** With `joint` psi has one determinant of all electrons, each spin with waves of its own. If both use the same waves, psi is the state of the crystal with all spins alike: antisymmetric in all coordinates, hence also within each spin, with total spin n/2. So every crystal trained with spins alike is at once a state of the cell with equal numbers of up and down electrons, with the same energy (`train/both.py`). At these densities published diffusion Monte Carlo finds the crystals with spins alike and with alternating spins 5 (rs 80) to 0.5 (rs 125) apart. Two determinants are worse here: random starts don't find the order of the spins within the official burn-in.
 - **The lattice moves with the electrons.** Its place is read off the phases of its own density waves, so the total momentum is zero and nothing is lost by pinning it.
+- **Waves of the spin density** (`cs`, `bs`): for every shell of waves a weight for charge times spin and one for spin times spin, next to the charge times charge weights `c` and `b`, in U and in the first move. Empty by default.
 - **Lifts.** Liquids with both spins: pairs of electrons of opposite spin are lifted from occupied to empty waves, with an amplitude that is one law of the lift energy and of the momentum they exchange (12 numbers, `cq`). The law holds in every cell shape. It is the 3D form of the term in `qmbl-heg2d-pair-motion`.
 - **Liquid.** Single plane waves. A crystal can also have waves for electrons beyond the number of its sites (57 electrons in the square cell: 56 sites and one wave).
 - **Ramp.** `ramp`: random starts have to become crystals within the 2,000 moves of the official burn-in. The exact state has a flat local energy also on the way from disorder to order, and there its logarithm climbs steeply with the order; a state trained at rest knows nothing about it, its local energy is 50 to 100 uHa per electron too high there and the drive towards order too weak. U gets -A n (1 - Q/b)^3 for Q < b, with Q the strength of the lattice's waves at the last coordinates and b near the 4% point of Q at rest. At 64 electrons, rs 80, A 0.31, b 0.55 the chains are about 700 moves ahead and the energy at rest changes by less than 0.03 uHa per electron.
@@ -41,10 +42,11 @@ Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --
 | `state.py` | the state for the verifier (JAX) |
 | `states/` | trained weights, one folder for each instance |
 | `train/engine.cpp`, `engine.py` | the same function compiled: many walkers at once, derivatives, moves, local energies |
-| `train/test_engine.py` | engine against automatic differentiation in ten cases |
+| `train/test_engine.py` | engine against automatic differentiation in eleven cases |
 | `train/start.py`, `theory.py`, `crystal.py` | start from the vibrations of the lattice |
 | `train/parquet.py` | the best pair function of a liquid from theory alone |
-| `train/train.py` | training: steps scaled by the measured curvature of the energy |
+| `train/train.py` | training: steps scaled by the measured curvature of the energy. `--hold` keeps numbers that only rare places feel from running away, `--push` gives walkers in false pockets (energies far too low) a high energy, `--stat` hands the measured curvature on to the next run |
+| `train/shrink.py` | repairs a state whose numbers have run away |
 | `train/carry.py` | a trained state as the start for another size, density or spin, a liquid from a crystal too |
 | `train/both.py` | a crystal with spins alike as the state of the cell with both spins |
 | `train/cell.py` | one cell from start to end: carry, train, checks, our own sampling, the verifier's run |

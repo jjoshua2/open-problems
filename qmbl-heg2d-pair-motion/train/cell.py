@@ -25,6 +25,7 @@ ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to a
 ap.add_argument('--law', type=int, default=0, help='1: all lifts by a law of 12 numbers, next to the list; for 58 electrons and more')
 ap.add_argument('--crystal', type=int, default=0, help='sites of a crystal: electrons near the sites of the lowest crystal of the cell instead of a liquid')
 ap.add_argument('--seeds', default='101,202')
+ap.add_argument('--sizes', default='65536,131072,262144,524288', help='samples of a full run; the next one is taken only if the R-hat gate fails')
 ap.add_argument(
     '--python',
     default=os.environ.get('VERIFIER_PYTHON', sys.executable),
@@ -93,9 +94,9 @@ step('crowd', 'crowd.done', 'crowd.py', F('train.npz'), '%.0f' % (60 * max(1, a.
 if a.until == 'starts':
     sys.exit()
 for i, seed in enumerate(a.seeds.split(','), 1):
-    for size in (65536, 131072, 262144, 524288):  # at large rs the chains mix slowly: the same ones go on until the R-hat gate passes
+    for size in map(int, a.sizes.split(',')):  # at large rs the chains mix slowly: the same ones go on until the R-hat gate passes
         out, name = F(f'score{i}.json'), f'score{i}_{size}'
-        if os.path.exists(F(f'score{i}.done')):
+        if os.path.exists(F(f'score{i}.done')) and os.path.exists(out):
             break
         step(name, name + '.done', 'score_fast.py', F('params.npz'), seed, out, *(['second'] if i == 2 else []), str(size), python=a.python)
         r = json.load(open(out))

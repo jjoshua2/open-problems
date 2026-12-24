@@ -8,6 +8,7 @@ x -> X in S rounds. In round s every electron i sums over the others, with short
 adds to U a pair function of the present distances and w_i = h.H.h + v.V.v + Q.W.Q, and moves by
     xi_i = sum_l (e_l + sum_m E_lm h_m) v_l + sum_lm B_lm Q_l v_m + sum_j sum_lm g_l(r_ij) (C_lm h_m(j) d_ij + A_lm v_m(j) + L_lm (v_m(j).d_ij) d_ij),
 the last sum with what the partner j sees of its own neighbours.
+`cs`, `bs`: the same waves with the spin density (charge times spin, spin times spin), for liquids with both spins.
 w_i and xi_i are kept finite, so no arrangement of the electrons can run away. Round 0 also has the contact term and the longest density waves.
 
 Orbitals phi_j are sums of waves cos(q y + phase). Crystal: one orbital for each class of waves that differ by reciprocal vectors of the lattice, so the lowest ones fill its first
@@ -215,12 +216,19 @@ def build(instance):
                 U = U + (on * contact(r, c.rc, rs, c.dim, jnp.asarray(alike))).sum() / 2
             Uo, move = order(p, s, z) if 'f' in p and p['f'].size else (0.0, 0.0)
             U = U + Uo
-            for s2, w, b in zip(c.shells, p['c'], p['b']) if s == 0 else ():  # density waves in U and in the first move
+            for m, (s2, w, b) in enumerate(zip(c.shells, p['c'], p['b'])) if s == 0 else ():  # density waves in U and in the first move
                 k = c.k[c.k2 == s2]
                 a = z @ k.T
-                C, S = jnp.cos(a).sum(0), jnp.sin(a).sum(0)
-                U = U + w * (C**2 + S**2).sum() / n
-                move = move + b / n * (jnp.sin(a) * C - jnp.cos(a) * S) @ k
+                C, S = jnp.cos(a), jnp.sin(a)
+                for sign, w, b in ((0, w, b), (1, p['cs'][:, m], p['bs'][:, m])) if 'cs' in p and p['cs'].size else ((0, w, b),):  # sign 1: with those of the spin density
+                    if sign:
+                        spin = jnp.where(jnp.arange(n)[:, None] < nup, 1.0, -1.0)
+                        C0, S0, C1, S1 = C.sum(0), S.sum(0), (spin * C).sum(0), (spin * S).sum(0)
+                        U = U + (2 * w[0] * (C0 * C1 + S0 * S1) + w[1] * (C1**2 + S1**2)).sum() / n
+                        move = move + (b[0] * (S * (C1 + spin * C0) - C * (S1 + spin * S0)) + b[1] * spin * (S * C1 - C * S1)) @ k / n
+                    else:
+                        U = U + w * (C.sum(0) ** 2 + S.sum(0) ** 2).sum() / n
+                        move = move + b / n * (S * C.sum(0) - C * S.sum(0)) @ k
             G, L, ch = p[f'e{s}'].size, p[f'B{s}'].shape[0], len(u)
             if G:
                 g = on[..., None] * radial(r, p.get('reach', c.rc), G // ch, p['first'])

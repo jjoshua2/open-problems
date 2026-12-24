@@ -15,6 +15,18 @@ def load(name):
     return s, json.loads(str(s['instance'])), {k[2:]: np.asarray(v, float) for k, v in s.items() if k.startswith('p_')}
 
 
+HELD = ('H', 'V', 'W', 'E', 'B', 'C', 'A', 'L')
+
+
+def common(kind, sc, keep=('V0',)):  # rms change of log|psi| by each number, for numbers of the terms with two sums that of the larger ones in its group, and which are held
+    out, held = np.array(sc), np.zeros(len(sc))
+    for k in set(kind):
+        if k.rstrip('0123456789') in HELD:
+            j = kind == k
+            out[j], held[j] = np.quantile(sc[j], 0.8), k not in keep
+    return out, held
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('start')
@@ -30,6 +42,10 @@ if __name__ == '__main__':
     ap.add_argument('--ridge', type=float, default=1e-3)
     ap.add_argument('--settle', type=float, default=0.5, help='share of the steps before the mean of the numbers begins')
     ap.add_argument('--fix', default='', help='numbers that stay as they are, for example H0,V0')
+    ap.add_argument('--quiet', type=int, default=0, help='steps that only collect force and curvature before the numbers change')
+    ap.add_argument('--stat', default='', help='OUT.npz.stat.npz of an earlier run, also at another density: its curvature is where this one starts')
+    ap.add_argument('--push', type=float, default=1.0, help='energy that walkers far too low get, in units of the clipping width above the median')
+    ap.add_argument('--hold', type=float, default=1e-4, help='pull towards zero on numbers of terms with two sums, on the common scale of their group: those that only rare places feel would else run away')
     ap.add_argument('--seed', type=int, default=0)
     a = ap.parse_args()
     s, inst, p = load(a.start)
@@ -51,6 +67,19 @@ if __name__ == '__main__':
         move(10)
     print('%d numbers, %d free; burnt in, t %.0f' % (E.size, P, time.time() - T0), flush=True)
     S, D, F, W = np.zeros((P, P)), np.zeros((P, P)), np.zeros(P), 0.0
+    kind = np.array([k for k, w in E.where.items() for _ in range(w.start, w.stop)])[free]
+    power = np.array([0.0 if k in ('c', 'cs', 'cq') or k.rstrip('0123456789') in ('u', 'H', 'V', 'W', 'J', 'N', 'O') else 0.5 for k in kind])  # derivatives by moves grow like sqrt(rs)
+    if a.stat:
+        z = np.load(a.stat)
+        same = {k for k in set(kind) if (z['kind'] == k).sum() == (kind == k).sum()}
+        i, j = np.isin(kind, list(same)), np.isin(z['kind'], list(same))
+        assert (kind[i] == z['kind'][j]).all()
+        g = (rs / float(z['rs'])) ** power[i]
+        w0 = min(float(z['W']), 7.0)
+        for M, old, f in ((S, z['S'], 1), (D, z['D'], (float(z['rs']) / rs) ** 2)):
+            M[np.ix_(i, i)] = old[np.ix_(j, j)] * g * g[:, None] * f * w0 / float(z['W'])
+        W = w0 if i.all() else 0.0
+        print('curvature of an earlier run for %d of %d numbers' % (i.sum(), P), flush=True)
     avg, navg, log, seen = 0.0, 0, [], []
 
     def tame(a):  # rows far larger than the others belong to walkers next to a zero of psi; as they are, a single one can turn the whole step
@@ -67,7 +96,7 @@ if __name__ == '__main__':
         med = np.median(e)
         w = 10 * np.median(abs(e - med))
         ok = abs(e - med) < w
-        ec = np.clip(e, med - w, med + w)
+        ec = np.where(e < med - w, med + a.push * w, np.clip(e, med - w, med + w))  # energies far too low belong to false pockets, where |psi| has a sharp peak: pushed out, not rewarded
         O0 = O - O.mean(0)
         seen = [*seen[-5:], O0]
         O0 = tame(O0)
@@ -80,13 +109,16 @@ if __name__ == '__main__':
         x = y
         sc = np.sqrt(np.diag(S) / W) + 1e-12
         M = D / W / sc / sc[:, None]
-        M[np.diag_indices(P)] += a.ridge * np.median(np.diag(M))
+        mid, (big_sc, held) = np.median(np.diag(M)), common(kind, sc)
+        pull = a.hold * mid * held * (big_sc / sc) ** 2
+        M[np.diag_indices(P)] += a.ridge * mid + pull
+        f = F / W / sc - pull * sc * E.flat(p)[free]
         V, few, many = np.concatenate(seen) / sc, np.zeros((0, P)), np.zeros(0)
         kap = np.median(np.diag(M)) / N
         for _ in range(12):  # log|psi| of no walker may change by more than `most`: numbers that only a few walkers feel (pairs very close together) would else run away
-            q = np.linalg.solve(M + (few * many[:, None]).T @ few * kap, F / W / sc)
+            q = np.linalg.solve(M + (few * many[:, None]).T @ few * kap, f)
             size = np.sqrt((q / sc) @ S @ (q / sc) / W)
-            lr = min(a.share * W * (1 - a.memory), a.clip / size)  # the first steps rest on few samples
+            lr = min(a.share * W * (1 - a.memory), a.clip / size) * (it >= a.quiet)  # the first steps rest on few samples
             d = abs(V @ q) * lr
             if d.max() < 1.3 * a.most:
                 break
@@ -95,7 +127,7 @@ if __name__ == '__main__':
             weight = np.where(big, np.maximum(weight, 1) * d / a.most, weight)
             few, many = V[weight > 0], weight[weight > 0]
         q = q / sc
-        gain = F @ q / W
+        gain = f @ (q * sc)
         F = F - lr * D @ q
         v = E.flat(p)
         v[free] += lr * q
@@ -106,7 +138,7 @@ if __name__ == '__main__':
         log.append((e[ok].mean() / n * 1e6, e[ok].std() / np.sqrt(ok.sum()) / n * 1e6))
         t4 = time.time()
         print(
-            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
+            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} low {(e < med - w).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
             f' mix {" ".join("%.2f" % v for v in p["t"])} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
             flush=True,
         )
@@ -114,3 +146,4 @@ if __name__ == '__main__':
         if it % 10 == 9 or it == a.iters - 1:
             np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
             os.replace(a.out + '.tmp.npz', a.out)
+            np.savez(a.out + '.stat.npz', S=S.astype(np.float32), D=D.astype(np.float32), W=W, kind=kind, rs=rs)

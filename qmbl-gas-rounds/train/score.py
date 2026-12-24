@@ -52,7 +52,7 @@ def fast(x):
 cache = out + '.blocks'
 os.makedirs(cache, exist_ok=True)
 orig, jit0, col = CT.local_energy_parts_fn, jax.jit, CT.collect
-inside, cnt, kept, NB = [False], [0], [], [None]
+inside, cnt, kept, NB, off = [False], [0], [], [None], []
 
 
 def patched(model, variables, cell, ew, method='fwdlap'):
@@ -104,6 +104,9 @@ def jit(f, *a, **k):
         fn = f'{cache}/smp_{i:05d}.npz'
         if os.path.exists(fn):
             d = np.load(fn)
+            if i % 16 == 0:  # positions recorded by an earlier run must belong to this state
+                off.append(np.abs(E.run(p, d['x'], 0)[0] - d['la']).max())
+                assert off[-1] < 1e-6, off
             return jnp.asarray(d['x']), jnp.asarray(d['la']), None
         x, la, a = g(key, x, la, step, m)
         np.savez(fn + '.tmp.npz', x=np.asarray(x), la=np.asarray(la))
@@ -135,6 +138,8 @@ k = kept[:: max(1, len(kept) // some)]
 x, e = np.concatenate([a for a, _ in k]), np.concatenate([b for _, b in k])
 d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
 worst = np.max(abs(d - e[: len(d)]))
+if off:
+    print('took positions recorded before; log|psi| of every 16th step against the recorded one: largest difference', max(off))
 print('local energy, ours against the verifier on', len(d), 'samples: largest difference', worst)
 card |= dict(seed=seed, variant='second' if second else 'first', verifier=op_verify.VERSION, wall_s=time.time() - T0)
 card['local_energy_note'] = f'hand-written forward Laplacian; differs from the verifier by at most {worst:.2e} Ha on {len(d)} samples'
