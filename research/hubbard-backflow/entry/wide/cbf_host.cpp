@@ -2,12 +2,42 @@
 // Input: int8 configurations (n, 2 L), down occupations first. Double precision throughout.
 // A row is evaluated as a small determinant from a nearby configuration whose matrices are kept: for batches of Markov chains the
 // configuration the same row held before, for connected configurations their common parent. Any other row is computed from scratch.
+// With -DPAIRED the state is the Pfaffian of ppf.cpp, with a pair function F in place of the orbitals.
+#ifdef PAIRED
+#include "ppf.cpp"
+typedef PChain<double> Ch;
+#else
 #include "cbf.cpp"
-#include <memory>
 typedef Chain<double> Ch;
-static const int SLOTS = 512, REFRESH = 200;                  // chains kept; accepted moves between recomputations
+#endif
+#include <memory>
+static bool refreshed(Ch& c) {
+#ifdef PAIRED
+  c.ca = false;
+#endif
+  return c.refresh();
+}
+static void fixed(Ch& c) {                                    // products kept for many proposals from one configuration
+  c.cache();
+#ifdef PAIRED
+  c.ca = true;
+#endif
+}
+static double amplitude(const Ch& c) {                        // |ratio of the determinants or Pfaffians| after prepare()
+#ifdef PAIRED
+  return fabs(c.ratio);
+#else
+  return fabs(c.det);
+#endif
+}
+static const int SLOTS = 512;                                 // chains kept
+#ifdef PAIRED
+static const int REFRESH = 12; static const double SMALL = 0.1;      // accepted moves between recomputations; a move that shrinks the amplitude more than this is followed by one, as updates lose digits there
+#else
+static const int REFRESH = 200; static const double SMALL = 0;
+#endif
 struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last; int age = 0, order = 1; bool have = false; };      // order: sign of the electrons' order in c against the order by site
-struct Host { Model m; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<Kept> slot, local; long full = 0, step = 0, near = 0; };
+struct Host { Model m; const double* F = nullptr; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<Kept> slot, local; long full = 0, step = 0, near = 0; };
 
 // sites where a and b differ, at most `most` of them; returns most + 1 when there are more
 static int differ(int L, const int8_t* a, const int8_t* b, int* at, int most) {
@@ -30,7 +60,7 @@ static bool near_value(Ch& c, const int8_t* y, int order, Value& o) {
   if ((xa & 1) + (xb & 1) != (ya & 1) + (yb & 1) || (xa >> 1) + (xb >> 1) != (ya >> 1) + (yb >> 1)) return false;
   int jumped = 0; for (int t = 0; t < 2; t++) if ((xa ^ ya) >> t & 1) for (int i = a + 1; i < b; i++) jumped += y[i] >> t & 1;
   const double r = c.prepare(a, b, ya, yb);
-  o = {r == 0 ? -INFINITY : c.logpsi() + c.dj + log(fabs(c.det)), c.sg * order * (r < 0 ? -1 : 1) * (jumped & 1 ? -1 : 1)}; return true;
+  o = {r == 0 ? -INFINITY : c.logpsi() + c.dj + log(amplitude(c)), c.sg * order * (r < 0 ? -1 : 1) * (jumped & 1 ? -1 : 1)}; return true;
 }
 // Common parent of row r and its neighbours, site by site the state most of WINDOW rows have. One electron gives up to 8 rows in a row that share a changed
 // site (16 with diagonal hops), so the window is wider than twice that. False if r is not one move away from the result.
@@ -45,12 +75,12 @@ static bool parent(int L, const int8_t* S, int64_t n, int64_t r, int8_t* par) {
   return false;
 }
 extern "C" {
-Host* host_new(const Pars* p) {                               // copies the arrays
+Host* host_new(const Pars* p, const double* F) {              // copies the arrays; F: pair function or null
   Host* h = new Host; *(Pars*)&h->m = *p; Pars& q = h->m; const size_t L = p->L;
   auto keep = [&](const double*& a, size_t n) { h->store.emplace_back(a, a + n); a = h->store.back().data(); };
   auto keepi = [&](const int*& a, size_t n) { h->istore.emplace_back(a, a + n); a = h->istore.back().data(); };
   keep(q.Phi, 2 * L * p->N); keep(q.b, p->KB); keep(q.f0, 1024); keep(q.fm, 1024); keep(q.hop, 64); keep(q.kap, 40); keep(q.ja, 1024);
-  keep(q.prof, L); keep(q.w, L * L); keep(q.u, L * L); keep(q.v, L * L); keepi(q.nn, 4 * L); keepi(q.nbB, L * p->KB); keepi(q.dg, 4 * L); h->m.prep(); return h;
+  keep(q.prof, L); keep(q.w, L * L); keep(q.u, L * L); keep(q.v, L * L); keepi(q.nn, 4 * L); keepi(q.nbB, L * p->KB); keepi(q.dg, 4 * L); if (F) { h->F = F; keep(h->F, 4 * L * L); } h->m.prep(); return h;
 }
 void host_stats(Host* h, int64_t* o) { o[0] = h->full; o[1] = h->step; o[2] = h->near; }
 void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out (n, 2): log|psi|, phase
@@ -59,8 +89,14 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
   for (int64_t r = 0; r < n; r++) for (int i = 0; i < L; i++) S[r * L + i] = (int8_t)(x[r * 2 * L + L + i] + 2 * x[r * 2 * L + i]);
   auto put = [&](int64_t r, Value v) { out[2 * r] = v.l; out[2 * r + 1] = v.sg < 0 ? M_PI : 0.0; };
   auto fresh = [&](Kept& k, const int8_t* y) {                // matrices of y from scratch
-    if (!k.c) { k.c.reset(new Ch); k.c->init(&h->m); }
-    memcpy(k.c->s.data(), y, L); k.age = 0; k.order = 1; if (k.c->refresh()) return true; k.c.reset(); return false; };
+    if (!k.c) { k.c.reset(new Ch); 
+#ifdef PAIRED
+      k.c->init(&h->m, h->F);
+#else
+      k.c->init(&h->m);
+#endif
+    }
+    memcpy(k.c->s.data(), y, L); k.age = 0; k.order = 1; if (refreshed(*k.c)) return true; k.c.reset(); return false; };
   int at[4]; bool chains = n <= SLOTS && !(n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4);
   if (chains) {
     if (h->slot.empty()) h->slot.resize(SLOTS);
@@ -69,8 +105,8 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
       Kept& k = h->slot[r]; const int8_t* y = &S[r * L]; Value v;
       if (k.c && near_value(*k.c, y, k.order, v)) { near++; k.last.assign(y, y + L); put(r, v); continue; }
       if (k.c && memcmp(k.c->s.data(), k.last.data(), L) && near_value(*k.c, k.last.data(), k.order, v) && std::isfinite(v.l)) {      // the chain moved to the configuration asked last
-        k.c->accept(); step++;
-        if (++k.age >= REFRESH) { if (!fresh(k, k.last.data())) k.age = 0; } else k.order = order_sign(*k.c);
+        const bool lossy = amplitude(*k.c) < SMALL; k.c->accept(); step++;
+        if (++k.age >= REFRESH || lossy) { if (!fresh(k, k.last.data())) k.age = 0; } else k.order = order_sign(*k.c);
         if (k.c && near_value(*k.c, y, k.order, v)) { near++; k.last.assign(y, y + L); put(r, v); continue; }
       }
       full++; k.last.assign(y, y + L); if (fresh(k, y)) put(r, {k.c->logpsi(), k.c->sg}); else put(r, {-INFINITY, 1});
@@ -84,10 +120,10 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
       for (int64_t r = 0; r < n; r++) {
         const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
         const int8_t* from = parent(L, S.data(), n, r, par.data()) ? par.data() : y;
-        full++; have = fresh(k, from); if (have) k.c->cache();
+        full++; have = fresh(k, from); if (have) fixed(*k.c);
         if (have && near_value(*k.c, y, 1, v)) { put(r, v); continue; }
         full++; have = fresh(k, y); if (!have) { put(r, {-INFINITY, 1}); continue; }
-        k.c->cache(); put(r, {k.c->logpsi(), k.c->sg});
+        fixed(*k.c); put(r, {k.c->logpsi(), k.c->sg});
       }
     }
   }
