@@ -12,7 +12,7 @@ pr: 99, 100, 112, 120, 124, 125, 129, 140, 145, 270, 271 (updated)
 
 **What I tried:** The Q-14 state (backflow, 8 charge and 8 spin shells, 36 capped three-body numbers) on our older cube entries, then the same state with [plane-wave backflow](../library/formulas/plane-wave-backflow-3d.md), 16 more numbers. 60 to 120 steps of stochastic reconfiguration from the state of a neighboring cell.
 
-**Result, µHa per electron.** Two full runs each, 65,536 fresh samples a run, through the verifier's own `evaluate()` with our CPU kernels. Not official runs. Live since 2026-12-24 21:28 UTC, except #121, which waits for the next batch. The column "open entry" shows what each pull request held before.
+**Result, µHa per electron.** Two full runs each, 65,536 fresh samples a run, through the verifier's own `evaluate()` with our CPU kernels. Not official runs. Live since 2026-12-24 21:25 UTC, except #121, which waits for the next batch. The column "open entry" shows what each pull request held before.
 
 | electrons | rs | new | open entry | lower by | pull request |
 |---:|---:|---:|---:|---:|---|
