@@ -2,7 +2,7 @@
 
 Corrections to published rows on [qmbl.org](https://qmbl.org), and exact energies for seven open problems. They go to `quantum-many-body-leaderboard/quantum-many-body-leaderboard` as four issues.
 
-In each numbered file the first line is the title and everything from line 3 on is the body. The headings are those of QMBL's own forms, as its CONTRIBUTING.md asks for issues opened through the API.
+In each numbered file the first line is the title and everything from line 3 on is the body. The headings of 2 to 4 are those of QMBL's own form for a row, as its CONTRIBUTING.md asks for issues opened through the API. Report 1 is free text: QMBL takes new results as pull requests to Open Problems, and the entry check there has no place for an exact solution, so the report also asks how to enter it.
 
 | File | What it says |
 |---|---|
