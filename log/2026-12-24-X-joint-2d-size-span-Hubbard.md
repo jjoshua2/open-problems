@@ -26,3 +26,22 @@ Crowded starts of joint8, 16 chains per kind (uniform, squeezed to 0.3, 0.5, 0.7
 **Does it replace anything?** No.
 
 **Checkpoint (2026-12-24 04:55 ET), outcome still unresolved:** The 18e-extended training (18@10, 18@50 plus joint8's seven cells, SEQ=1) saved 3 rounds in `research/x-joint-2d-size-span/ckpt/span18.npz` and keeps running toward 5. Training-cell energies per round, µHa/e: round 0 18@10 -85958.0 ± 29.2, 18@50 -19796.6 ± 3.8; round 1 18@10 -85949.9 ± 23.2, 18@50 -19804.3 ± 3.4; round 2 18@10 -86008.6 ± 24.4, 18@50 -19813.7 ± 3.4. The 26-58 cells stayed within noise of joint8's final rounds (round 2: 26@10 -85519.5, 26@30 -31948.4, 26@50 -19801.2, 42@20 -46334.1, 42@50 -19785.6, 58@10 -85406.7, 58@30 -31903.3; joint8 -85511.7, -31952.0, -19798.3, -46335.2, -19787.6, -85386.7, -31905.8). Training R-hat 0.99-1.05, peak worker RSS 461 MB. These are training-sample energies, not held-out tests. The zero-shot test of the 3-round state on 18@30, 26@20, 42@30, 58@20, 74@20 started at 04:43 ET and had finished no cell by 04:55 ET. Refits, crowded checks of span18, and 90e/114e are not done. No leftover energy90.py was running. Commit cf7a7c3f.
+
+**Checkpoint (2026-12-24 05:40 ET), outcome still unresolved:** commit 590ca8fa on hubbard-x-joint-2d-size-span-20261224. The 18e-extended training finished 5 rounds (span18, peak worker RSS 497 MB).
+
+Zero-shot, 3,072 samples, µHa/e:
+
+| cell | span18 | joint8 | span18 - joint8 | one26 carry (Claude) |
+|---|---:|---:|---:|---:|
+| 18@30 | -32010.0 ± 5.4 (R-hat 1.05) | -31953.1 ± 8.6 | -56.9 ± 10.2 | -31950.1 ± 8.0 |
+| 18@10 | -86094.3 ± 22.8 (1.02) | -85861.5 ± 31.4 (Claude) | -232.8 ± 38.8 | -85653.0 ± 46.2 |
+| 26@20 | -46350.1 ± 7.6 (1.05) | -46357.5 ± 8.3 | +7.4 ± 11.3 | -46332.7 ± 11.3 |
+| 42@30 | -31928.8 ± 4.1 (1.07) | -31918.9 ± 4.0 | -9.9 ± 5.7 | -31857.9 ± 5.2 |
+| 58@20 | -46273.9 ± 5.9 (1.06) | -46295.2 ± 6.2 | +21.3 ± 8.6 | -46067.9 ± 11.7 |
+| 74@20 | -46274.8 ± 6.1 (1.10) | -46292.7 ± 5.6 | +17.9 ± 8.3 | -45980.5 ± 13.1 |
+
+After the same 4-round refit, fresh test: 18@30 span18 -32021.0 ± 4.9 (R-hat 1.04) vs joint8 -32006.7 ± 5.7 (1.04), -14.3 ± 7.5; 42@30 span18 -31935.0 ± 4.0 (1.08) vs joint8 -31932.3 ± 3.9 (1.08), -2.7 ± 5.6.
+
+Crowded starts of span18 (16 chains per kind): 0 trapped and 0 still clumped in every kind at 18@30, 42@30 and 74@20.
+
+Still running: 90@30 and 114@30 zero-shot (span18, joint8), our own carry-over run, and the 74@20 refits (2 of 4 rounds). Preliminary: 18e fixed, 58e and 74e about 18-21 µHa/e worse zero-shot (about 2.2 SE), so likely mixed. Claim stays open.

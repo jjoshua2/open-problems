@@ -1,10 +1,12 @@
 instance_id,status,energy,sigma,evidence,pr,source
 HEG2D/square_113_P_113_0_10,entered,-0.08427037,0.00010298,sampling,63,RESULTS.md
-HEG2D/square_113_P_113_0_20,entered,-0.04613128,3.063e-05,sampling,114,RESULTS.md
+HEG2D/square_113_P_113_0_20,entered,-0.04622536,8.4e-07,sampling,114,log/2026-12-24-X-refit-113p20-MUSE.md
+HEG2D/square_113_P_113_0_40,started,,,,,claims/X-refit-113p40-muse.md
 HEG2D/square_113_P_113_0_5,entered,-0.14292956,0.00030158,sampling,96,RESULTS.md
 HEG2D/square_113_P_113_0_75,entered,-0.013444,7.2e-07,sampling,182,log/2026-12-23-Q-16-69-113-MUSE.md
+HEG2D/square_114_P_57_57_1,entered,-0.20483349,0.00036491,sampling,248,log/2026-12-24-X-114b1-MUSE.md
 HEG2D/square_114_P_57_57_10,entered,-0.0851333,1.52e-05,sampling,56,log/2026-12-23-X-pr56-energy-CLAUDE.md
-HEG2D/square_114_P_57_57_20,entered,-0.04609345,1.617e-05,sampling,94,RESULTS.md
+HEG2D/square_114_P_57_57_20,entered,-0.04624734,4.67e-06,sampling,94,entry text of #94
 HEG2D/square_114_P_57_57_30,entered,-0.03189357,4.2e-07,sampling,141,log/2026-12-23-X-package-114-crowding-CLAUDE.md
 HEG2D/square_114_P_57_57_5,entered,-0.14945355,9.71e-06,sampling,97,log/2026-12-23-N-07-CLAUDE.md
 HEG2D/square_114_P_57_57_50,entered,-0.01977236,2e-07,sampling,158,log/2026-12-24-X-refit-114b50-CLAUDE.md
@@ -12,17 +14,19 @@ HEG2D/square_18_P_9_9_0.1,entered,40.2691103,0.0124331,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_0.5,entered,0.6070839,0.0024866,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_1,entered,-0.1618792,0.0012433,passed,86,RESULTS.md
 HEG2D/square_18_P_9_9_2,entered,-0.1972949,0.0006217,passed,86,RESULTS.md
+HEG2D/square_21_P_21_0_10,entered,-0.085413582476,4.414797954262009e-06,sampling,249,log/2026-12-24-X-refit-21p10-muse.md
 HEG2D/square_21_P_21_0_20,entered,-0.04649114,7.2e-07,passed,46,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_21_P_21_0_30,entered,-0.03204741,5.1e-07,passed,38,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_21_P_21_0_40,entered,-0.024497,4.1e-07,passed,39,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_21_P_21_0_75,entered,-0.01349676,1.9e-07,passed,16,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_26_P_13_13_0.1,entered,45.9837693,0.0118517,passed,86,RESULTS.md
 HEG2D/square_26_P_13_13_0.5,entered,0.8687449,0.0023703,passed,86,RESULTS.md
+HEG2D/square_26_P_13_13_1,not submitted,-0.19666628,5.132e-05,sampling,,branch submit-heg2d-26-P-13-13-1-dense-backflow-20261224
 HEG2D/square_26_P_13_13_10,entered,-0.0854816,3.55e-06,passed,45,log/2026-12-23-Q-04-full-checks-Claude.md
-HEG2D/square_26_P_13_13_20,entered,-0.04634602043,9.02377e-06,sampling,41,RESULTS.md
-HEG2D/square_26_P_13_13_30,entered,-0.0319620674877,1.38961678253e-06,short run,42,RESULTS.md
+HEG2D/square_26_P_13_13_20,entered,-0.04634098,1.4e-06,passed,41,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_26_P_13_13_30,entered,-0.03198232,6.5e-07,sampling,236,log/2026-12-24-X-missing-amplitude-26-rs30-CLAUDE.md
 HEG2D/square_26_P_13_13_5,entered,-0.14960183,9.16e-06,passed,130,log/2026-12-23-Q-04-full-checks-Claude.md
-HEG2D/square_26_P_13_13_50,entered,-0.0198250556075,1.43185917814e-06,short run,15,RESULTS.md
+HEG2D/square_26_P_13_13_50,entered,-0.01982478,2.7e-07,passed,15,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_37_P_37_0_10,entered,-0.08489712,1.41e-06,passed,53,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_37_P_37_0_20,entered,-0.04632255,3.7e-07,short run,47,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_37_P_37_0_30,entered,-0.03195548,5.2e-07,passed,40,log/2026-12-23-Q-04-full-checks-Claude.md
@@ -31,22 +35,23 @@ HEG2D/square_37_P_37_0_5,entered,-0.14464905,2.86e-06,passed,131,log/2026-12-23-
 HEG2D/square_37_P_37_0_75,entered,-0.01348023,1.7e-07,passed,22,log/2026-12-23-Q-04-37p75-Claude.md
 HEG2D/square_42_P_21_21_0.1,entered,42.3016617,0.0086132,passed,86,RESULTS.md
 HEG2D/square_42_P_21_21_0.5,entered,0.7096457,0.0017226,passed,86,RESULTS.md
-HEG2D/square_42_P_21_21_10,entered,-0.0856092,2.48e-06,sampling,93,log/2026-12-24-X-refit-42b10-limit-CLAUDE.md
-HEG2D/square_42_P_21_21_20,entered,-0.0463149933324,8.5e-06,sampling,48,RESULTS.md
-HEG2D/square_42_P_21_21_30,entered,-0.0319235,5e-06,sampling,43,RESULTS.md
-HEG2D/square_42_P_21_21_5,entered,-0.150164363295,4.54095500172e-05,short run,142,RESULTS.md
+HEG2D/square_42_P_21_21_1,not submitted,-0.23074974,3.336e-05,sampling,,branch submit-heg2d-42-P-21-21-1-dense-backflow-20261224
+HEG2D/square_42_P_21_21_10,entered,-0.08560894,2.99e-06,passed,93,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_42_P_21_21_20,entered,-0.04631082,1.21e-06,passed,48,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_42_P_21_21_30,entered,-0.03192234,7.2e-07,passed,43,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_42_P_21_21_5,entered,-0.15019982,8.39e-06,passed,142,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_42_P_21_21_50,entered,-0.01978663,3.7e-07,passed,20,log/2026-12-23-Q-04-42b50-Claude.md
 HEG2D/square_57_P_57_0_10,entered,-0.08459854,2.06e-06,sampling,54,log/2026-12-23-X-refit-57p10-CLAUDE.md
 HEG2D/square_57_P_57_0_20,entered,-0.0462255357116,3.01048138709e-06,sampling,66,log/2026-12-24-X-refit-57p20-muse-MUSE.md
-HEG2D/square_57_P_57_0_30,entered,-0.03190836935631535,2.2531779049304994e-06,sampling,133,log/2026-12-24-X-refit-57p30-muse-MUSE.md
+HEG2D/square_57_P_57_0_30,entered,-0.03190969,4.9e-07,passed,133,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_57_P_57_0_40,entered,-0.02441726,9.03e-06,sampling,115,RESULTS.md
-HEG2D/square_57_P_57_0_5,entered,-0.14366846,4.48e-06,sampling,110,log/2026-12-23-X-refit-57p5-CLAUDE.md
-HEG2D/square_57_P_57_0_75,entered,-0.01347158,6.5e-07,sampling,177,log/2026-12-23-Q-16-MUSE.md
+HEG2D/square_57_P_57_0_5,entered,-0.14366784,3.61e-06,passed,110,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG2D/square_57_P_57_0_75,entered,-0.01347152,1.5e-07,passed,177,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_58_P_29_29_1,entered,-0.204364665071,0.000217403703501,short run,134,RESULTS.md
 HEG2D/square_58_P_29_29_10,entered,-0.0852537817154,1.53687619221e-05,short run,76,RESULTS.md
 HEG2D/square_58_P_29_29_20,entered,-0.0462269082145,6.30325340428e-06,short run,75,RESULTS.md
-HEG2D/square_58_P_29_29_30,entered,-0.0318421760923,5.15795733557e-06,short run,74,RESULTS.md
-HEG2D/square_58_P_29_29_5,entered,-0.149059390235,4.13052734385e-05,short run,135,RESULTS.md
+HEG2D/square_58_P_29_29_30,entered,-0.031846426,4.45e-06,sampling,74,log/2026-12-24-X-refit-58b30-MUSE.md
+HEG2D/square_58_P_29_29_5,entered,-0.14978358,3.23e-06,passed,135,log/2026-12-24-N-09-CLAUDE.md
 HEG2D/square_58_P_29_29_50,entered,-0.0197732504641,1.94236184506e-06,short run,19,RESULTS.md
 HEG2D/square_69_P_69_0_10,entered,-0.08475927346087435,5.833652227174374e-06,sampling,77,log/2026-12-24-X-refit-69p10-muse-MUSE.md
 HEG2D/square_69_P_69_0_20,entered,-0.04626645916722692,3.331561312647668e-06,sampling,137,log/2026-12-24-X-refit-69p20-muse-MUSE.md
@@ -55,55 +60,194 @@ HEG2D/square_69_P_69_0_40,entered,-0.02440922,6.47e-06,sampling,151,RESULTS.md
 HEG2D/square_69_P_69_0_5,entered,-0.144298234628,1.64380377474e-05,short run,136,RESULTS.md
 HEG2D/square_69_P_69_0_75,entered,-0.01345909,8e-07,sampling,181,log/2026-12-23-Q-16-69-113-MUSE.md
 HEG2D/square_74_P_37_37_1,entered,-0.216403048394,0.000201165855251,short run,139,RESULTS.md
-HEG2D/square_74_P_37_37_10,entered,-0.08543414,7.45e-06,sampling,55,log/2026-12-23-X-refit-74b10-MUSE.md
+HEG2D/square_74_P_37_37_10,entered,-0.08542996,2.16e-06,passed,55,log/2026-12-23-Q-04-full-checks-Claude.md
 HEG2D/square_74_P_37_37_20,entered,-0.04629463,1.669e-05,sampling,98,RESULTS.md
 HEG2D/square_74_P_37_37_30,entered,-0.03190745,2.3e-07,sampling,95,log/2026-12-23-X-package-74-crowding-CLAUDE.md
 HEG2D/square_74_P_37_37_5,entered,-0.14918147,0.00010125,sampling,92,RESULTS.md
 HEG2D/square_74_P_37_37_50,entered,-0.0197514410055,1.73514348147e-06,short run,21,RESULTS.md
 HEG2D/square_90_P_45_45_30,entered,-0.031905,7.4e-07,sampling,152,log/2026-12-24-X-refit-90b30-MUSE.md
-HEG3D/bcc_64_P_32_32_100,entered,-0.00767678738953,1.094223e-06,sampling,156,RESULTS.md
-HEG3D/bcc_64_P_32_32_80,entered,-0.0094165631091,6.51168677456e-07,short run,148,RESULTS.md
-HEG3D/bcc_64_P_32_32_90,entered,-0.008455804933,5.4197724468e-07,short run,149,RESULTS.md
-HEG3D/bcc_64_P_64_0_80,entered,-0.00941623962277,7.09099094041e-07,short run,159,RESULTS.md
+HEG2D/triangular_16_P_16_0_30,not submitted,-0.0318788,8.8e-06,sampling,,log/2026-12-24-X-tri16-rs30-muse.md
+HEG3D/bcc_64_P_32_32_100,entered,-0.00767639,1.4e-07,short run,156,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/bcc_64_P_32_32_80,entered,-0.00941744,2.3e-07,short run,148,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/bcc_64_P_32_32_90,entered,-0.00845562,1.7e-07,passed,149,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/bcc_64_P_64_0_100,not submitted,-0.00767247,2.34e-06,sampling,,log/2026-12-24-X-bcc64p-rs90-MUSE.md
+HEG3D/bcc_64_P_64_0_80,entered,-0.00941676,2e-07,passed,159,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/bcc_64_P_64_0_90,entered,-0.008456948934,1.434052e-06,sampling,250,log/2026-12-24-X-bcc64p-rs90-MUSE.md
 HEG3D/fcc_102_P_51_51_2,entered,0.00075617,0.00022704,sampling,126,RESULTS.md
-HEG3D/fcc_130_P_65_65_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_130_P_65_65_100,not submitted,-0.00767014,9e-08,sampling,,branch submit-heg3d-fcc-130-65-65-rs100-capped-sjb-20261224
+HEG3D/fcc_130_P_65_65_30,not submitted,-0.02266331,3.1e-07,sampling,,branch submit-heg3d-fcc-130-65-65-rs30-capped-sjb-20261224
+HEG3D/fcc_130_P_65_65_40,not submitted,-0.01763027,2.3e-07,sampling,,branch submit-heg3d-fcc-130-65-65-rs40-capped-sjb-20261224
+HEG3D/fcc_130_P_65_65_50,not submitted,-0.01445236,2e-07,sampling,,branch submit-heg3d-fcc-130-65-65-rs50-capped-sjb-20261224
+HEG3D/fcc_130_P_65_65_60,not submitted,-0.01226054,1.6e-07,sampling,,branch submit-heg3d-fcc-130-65-65-rs60-capped-sjb-20261224
+HEG3D/fcc_130_P_65_65_70,not submitted,-0.01065486,1.4e-07,sampling,,branch submit-heg3d-fcc-130-65-65-rs70-capped-sjb-20261224
+HEG3D/fcc_130_P_65_65_80,not submitted,-0.00942668,1.2e-07,sampling,,branch submit-heg3d-fcc-130-65-65-rs80-capped-sjb-20261224
+HEG3D/fcc_136_P_85_51_30,not submitted,-0.0226132,5e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_136_P_85_51_40,not submitted,-0.017605,4e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_136_P_85_51_50,not submitted,-0.0144379,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_136_P_85_51_60,not submitted,-0.0122508,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_136_P_85_51_70,not submitted,-0.0106483,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_136_P_85_51_80,not submitted,-0.0094221,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_100,not submitted,-0.00767416,8e-08,sampling,,branch submit-heg3d-fcc-137-137-0-rs100-capped-sjb-20261224
+HEG3D/fcc_137_P_137_0_30,not submitted,-0.02251857,2.1e-07,sampling,,branch submit-heg3d-fcc-137-137-0-rs30-capped-sjb-20261224
+HEG3D/fcc_137_P_137_0_40,not submitted,-0.01757504,1.7e-07,sampling,,branch submit-heg3d-fcc-137-137-0-rs40-capped-sjb-20261224
+HEG3D/fcc_137_P_137_0_50,not submitted,-0.01442969,1.3e-07,sampling,,branch submit-heg3d-fcc-137-137-0-rs50-capped-sjb-20261224
+HEG3D/fcc_137_P_137_0_60,not submitted,-0.01225151,1.2e-07,sampling,,branch submit-heg3d-fcc-137-137-0-rs60-capped-sjb-20261224
+HEG3D/fcc_137_P_137_0_70,not submitted,-0.01065273,1e-07,sampling,,branch submit-heg3d-fcc-137-137-0-rs70-capped-sjb-20261224
+HEG3D/fcc_137_P_137_0_80,not submitted,-0.00942819,9e-08,sampling,,branch submit-heg3d-fcc-137-137-0-rs80-capped-sjb-20261224
+HEG3D/fcc_140_P_105_35_100,not submitted,-0.007668,1e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_140_P_105_35_30,not submitted,-0.0225888,5e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_140_P_105_35_40,not submitted,-0.0175955,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_140_P_105_35_50,not submitted,-0.0144339,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_140_P_105_35_60,not submitted,-0.0122491,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_140_P_105_35_70,not submitted,-0.0106477,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_140_P_105_35_80,not submitted,-0.009422,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_152_P_133_19_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_152_P_133_19_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_152_P_133_19_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_152_P_133_19_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_152_P_133_19_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_152_P_133_19_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_178_P_89_89_100,not submitted,-0.0076658,1e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
 HEG3D/fcc_178_P_89_89_2,entered,0.00875874,0.00019032,sampling,127,RESULTS.md
+HEG3D/fcc_178_P_89_89_30,not submitted,-0.0226098,5e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_40,not submitted,-0.0176,4e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_50,not submitted,-0.0144335,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_60,not submitted,-0.0122474,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_70,not submitted,-0.0106455,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_80,not submitted,-0.0094195,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_181_P_181_0_100,started,,,,,claims/Q-15.md
+HEG3D/fcc_181_P_181_0_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_181_P_181_0_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_181_P_181_0_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_181_P_181_0_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_181_P_181_0_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_181_P_181_0_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_115_69_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_115_69_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_115_69_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_115_69_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_115_69_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_115_69_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_161_23_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_161_23_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_161_23_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_161_23_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_161_23_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_184_P_161_23_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_100,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_188_P_141_47_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_216_P_189_27_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_216_P_189_27_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_216_P_189_27_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_216_P_189_27_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_216_P_189_27_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_216_P_189_27_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_226_P_113_113_100,not submitted,-0.0076653,1e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
 HEG3D/fcc_226_P_113_113_2,entered,0.00189417,0.00019559,sampling,128,RESULTS.md
+HEG3D/fcc_226_P_113_113_30,not submitted,-0.0226271,6e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_226_P_113_113_40,not submitted,-0.0176084,4e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_226_P_113_113_50,not submitted,-0.0144379,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_226_P_113_113_60,not submitted,-0.0122499,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_226_P_113_113_70,not submitted,-0.0106462,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_226_P_113_113_80,not submitted,-0.00942,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_229_P_229_0_100,started,,,,,claims/Q-15.md
+HEG3D/fcc_229_P_229_0_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_229_P_229_0_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_229_P_229_0_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_229_P_229_0_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_229_P_229_0_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_229_P_229_0_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_232_P_145_87_30,not submitted,-0.0226117,5e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_232_P_145_87_40,not submitted,-0.0176018,4e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_232_P_145_87_50,not submitted,-0.0144348,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_232_P_145_87_60,not submitted,-0.0122479,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_232_P_145_87_70,not submitted,-0.0106452,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_232_P_145_87_80,not submitted,-0.0094191,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_244_P_183_61_100,started,,,,,claims/Q-15.md
+HEG3D/fcc_244_P_183_61_30,started,,,,,claims/Q-15.md
+HEG3D/fcc_244_P_183_61_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_244_P_183_61_50,started,,,,,claims/Q-15.md
+HEG3D/fcc_244_P_183_61_60,started,,,,,claims/Q-15.md
+HEG3D/fcc_244_P_183_61_70,started,,,,,claims/Q-15.md
+HEG3D/fcc_244_P_183_61_80,started,,,,,claims/Q-15.md
+HEG3D/fcc_274_P_137_137_30,not submitted,-0.0226237,6e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_274_P_137_137_40,not submitted,-0.0176057,4e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_274_P_137_137_50,not submitted,-0.0144354,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_274_P_137_137_60,not submitted,-0.0122473,3e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_274_P_137_137_70,not submitted,-0.0106443,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_274_P_137_137_80,not submitted,-0.0094179,2e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
 HEG3D/fcc_54_P_27_27_2,entered,0.0409134,0.0002121,passed,90,RESULTS.md
 HEG3D/sc_114_P_57_57_0.5,entered,3.48668227,0.00082119,sampling,125,RESULTS.md
-HEG3D/sc_114_P_57_57_1,started,,,,,claims/Q-14.md
-HEG3D/sc_114_P_57_57_10,not submitted,-0.0535589,8.5e-06,sampling,,log/2026-12-23-Q-14-CLAUDE.md
+HEG3D/sc_114_P_57_57_1,not submitted,0.59979823,2.162e-05,sampling,,branch submit-heg3d-sc114-1-sjb-three-body-20261224
+HEG3D/sc_114_P_57_57_10,not submitted,-0.0535648,1.14e-06,sampling,,branch submit-heg3d-sc114-10-sjb-three-body-20261224
 HEG3D/sc_114_P_57_57_2,entered,0.0049769,0.00022787,sampling,124,RESULTS.md
 HEG3D/sc_114_P_57_57_20,entered,-0.03152582,1.411e-05,sampling,100,RESULTS.md
-HEG3D/sc_114_P_57_57_5,started,,,,,claims/Q-14.md
-HEG3D/sc_14_P_7_7_3,not submitted,-0.07403449,2.927e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/pair14_3_direct31.json
+HEG3D/sc_114_P_57_57_5,not submitted,-0.07580284,2.74e-06,sampling,,branch submit-heg3d-sc114-5-sjb-three-body-20261224
+HEG3D/sc_14_P_7_7_0.5,started,,,,,claims/X-ring-shares-dense-3d.md
+HEG3D/sc_14_P_7_7_0.8,not submitted,1.069364,8.7e-05,short run,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
+HEG3D/sc_14_P_7_7_0.9,not submitted,0.773656,1.4e-05,sampling,,claims/X-ring-shares-dense-3d.md
+HEG3D/sc_14_P_7_7_1,not submitted,0.568629,1.4e-05,sampling,,claims/X-ring-shares-dense-3d.md
+HEG3D/sc_14_P_7_7_100,started,,,,,claims/X-sc14-rs20-100-muse.md
+HEG3D/sc_14_P_7_7_15,started,,,,,claims/X-sc14-rs20-100-muse.md
+HEG3D/sc_14_P_7_7_2,started,,,,,claims/X-ring-shares-dense-3d.md
+HEG3D/sc_14_P_7_7_20,started,,,,,claims/X-sc14-rs20-100-muse.md
+HEG3D/sc_14_P_7_7_3,entered,-0.07404055,1.456e-05,sampling,237,entry text of #237
 HEG3D/sc_14_P_7_7_30,entered,-0.02297627,1.28e-06,passed,52,log/2026-12-23-Q-04-full-checks-Claude.md
-HEG3D/sc_14_P_7_7_4,not submitted,-0.08261686,1.677e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_4_energy51.json
+HEG3D/sc_14_P_7_7_4,entered,-0.08260266,1.034e-05,sampling,238,entry text of #238
 HEG3D/sc_14_P_7_7_40,entered,-0.01783063,9.8e-07,passed,51,log/2026-12-23-Q-04-3d14-rs40-Claude.md
-HEG3D/sc_14_P_7_7_50,entered,-0.014624719,2.46e-06,sampling,223,log/2026-12-23-O-35-MUSE.md
-HEG3D/sc_14_P_7_7_6,not submitted,-0.07444495,1.056e-05,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_6_energy51.json
+HEG3D/sc_14_P_7_7_5,not submitted,-0.079698,4.13e-05,sampling,,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
+HEG3D/sc_14_P_7_7_50,entered,-0.014628558,1.25e-06,sampling,223,log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md
+HEG3D/sc_14_P_7_7_6,entered,-0.07443612,6.39e-06,sampling,239,entry text of #239
 HEG3D/sc_14_P_7_7_60,entered,-0.01238213,4.7e-07,passed,50,log/2026-12-23-Q-04-3d14-rs60-Claude.md
-HEG3D/sc_14_P_7_7_7,not submitted,-0.0689055,9.82e-06,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_7_energy51.json
-HEG3D/sc_14_P_7_7_70,entered,-0.0107362510155,2.85852337582e-06,short run,49,RESULTS.md
-HEG3D/sc_14_P_7_7_8,not submitted,-0.06377516,7.79e-06,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_8_energy51.json
+HEG3D/sc_14_P_7_7_7,entered,-0.06890318,5.39e-06,sampling,240,entry text of #240
+HEG3D/sc_14_P_7_7_70,entered,-0.010748650478,4.137758089224715e-07,passed,49,log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md
+HEG3D/sc_14_P_7_7_8,entered,-0.06378299,4.5e-06,sampling,241,entry text of #241
 HEG3D/sc_14_P_7_7_80,entered,-0.00950232654897309,3.5296529379265416e-07,passed,44,pull request 44 at 1d7861c8
-HEG3D/sc_14_P_7_7_9,not submitted,-0.05919813,6.53e-06,sampling,,branch claude/project-thread-36o0v6: research/dress-3d/data/dressed14_9_energy51.json
+HEG3D/sc_14_P_7_7_9,entered,-0.05920387,3.94e-06,sampling,242,entry text of #242
 HEG3D/sc_14_P_7_7_90,entered,-0.00852192,2.7e-07,passed,65,log/2026-12-23-Q-04-3d14-rs90-Claude.md
-HEG3D/sc_162_P_81_81_1,started,,,,,claims/Q-14.md
+HEG3D/sc_162_P_81_81_1,not submitted,0.55508541,1.399e-05,sampling,,branch submit-heg3d-sc162-1-sjb-three-body-20261224
 HEG3D/sc_162_P_81_81_10,entered,-0.0535057,2.1e-05,sampling,129,RESULTS.md
 HEG3D/sc_162_P_81_81_20,entered,-0.03151414,1.775e-05,sampling,121,RESULTS.md
-HEG3D/sc_162_P_81_81_5,started,,,,,claims/Q-14.md
+HEG3D/sc_162_P_81_81_5,not submitted,-0.07745514,1.91e-06,sampling,,branch submit-heg3d-sc162-5-sjb-three-body-20261224
 HEG3D/sc_246_P_123_123_1,started,,,,,claims/Q-14.md
 HEG3D/sc_246_P_123_123_10,started,,,,,claims/Q-14.md
 HEG3D/sc_246_P_123_123_20,started,,,,,claims/Q-14.md
 HEG3D/sc_246_P_123_123_5,started,,,,,claims/Q-14.md
+HEG3D/sc_38_P_19_19_0.5,not submitted,3.208265,0.00014,sampling,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
+HEG3D/sc_38_P_19_19_1,not submitted,0.525319,7.1e-05,sampling,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md
+HEG3D/sc_38_P_19_19_2,started,,,,,claims/X-dense-3d-14-38.md
+HEG3D/sc_54_P_27_27_10,not submitted,-0.0544197,1.33e-05,sampling,,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
 HEG3D/sc_54_P_27_27_100,not submitted,-0.00768249,4e-07,sampling,,log/2026-12-23-N-01-MUSE.md
-HEG3D/sc_54_P_27_27_50,not submitted,-0.01424169,2.1e-06,sampling,,log/2026-12-23-N-01-MUSE.md
-HEG3D/sc_66_P_33_33_1,entered,0.57203626255,0.000184055336228,short run,145,RESULTS.md
-HEG3D/sc_66_P_33_33_10,entered,-0.0537726457105,1.47717389892e-05,short run,140,RESULTS.md
-HEG3D/sc_66_P_33_33_2,entered,-0.00261578,0.00030576,sampling,120,RESULTS.md
-HEG3D/sc_66_P_33_33_20,entered,-0.03165645,2.272e-05,sampling,112,RESULTS.md
-HEG3D/sc_66_P_33_33_5,entered,-0.07648735,9.836e-05,sampling,99,RESULTS.md
+HEG3D/sc_54_P_27_27_15,not submitted,-0.0403649,1.4e-06,sampling,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md
+HEG3D/sc_54_P_27_27_20,not submitted,-0.0320201,5.2e-06,sampling,,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
+HEG3D/sc_54_P_27_27_3,started,,,,,claims/X-dress-3d-54.md
+HEG3D/sc_54_P_27_27_4,started,,,,,claims/X-dress-3d-54.md
+HEG3D/sc_54_P_27_27_5,not submitted,-0.0790135,2.92e-05,sampling,,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
+HEG3D/sc_54_P_27_27_50,not submitted,-0.0144443,7e-06,sampling,,log/2026-12-24-X-joint-3d-high-rs-Hubbard.md
+HEG3D/sc_54_P_27_27_7.5,not submitted,-0.0654457,4.6e-06,sampling,,log/2026-12-24-X-dress-3d-54-CLAUDE.md
+HEG3D/sc_66_P_33_33_1,entered,0.57190954,3.394e-05,passed,145,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/sc_66_P_33_33_10,entered,-0.05377153,2.7e-06,short run,140,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/sc_66_P_33_33_2,entered,-0.00263311,2.974e-05,passed,120,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/sc_66_P_33_33_20,entered,-0.03162767,2.05e-06,passed,112,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/sc_66_P_33_33_5,entered,-0.07647697,1.055e-05,passed,99,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/sc_7_P_7_0_1,started,,,,,claims/X-sc7-3d-records.md
+HEG3D/sc_7_P_7_0_10,started,,,,,claims/X-sc7-3d-records.md
+HEG3D/sc_7_P_7_0_100,started,,,,,claims/X-sc7-3d-records.md
+HEG3D/sc_7_P_7_0_2,started,,,,,claims/X-sc7-3d-records.md
+HEG3D/sc_7_P_7_0_20,started,,,,,claims/X-sc7-3d-records.md
+HEG3D/sc_7_P_7_0_5,started,,,,,claims/X-sc7-3d-records.md
+HEG3D/sc_7_P_7_0_50,started,,,,,claims/X-sc7-3d-records.md
 Hchain/chain_102_O_R1.4_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_102_O_R1.8_sto6g,started,,,,,claims/X-hchain-mps-long.md
 Hchain/chain_102_O_R1_sto6g,started,,,,,claims/X-hchain-mps-long.md
@@ -127,15 +271,16 @@ Hchain/chain_22_O_R1.8_sto6g,entered,-0.541207146196,0.000000005,passed,89,RESUL
 Hchain/chain_22_O_R1_sto6g,entered,-0.357508016871,0.000000029,passed,89,RESULTS.md
 Hchain/chain_22_O_R2.8_sto6g,entered,-0.505325074387,0.000000001,passed,89,RESULTS.md
 Hchain/chain_30_O_R1.2_none,started,,,,,claims/X-hchain-free-space.md
-Hchain/chain_30_O_R1.4_none,started,,,,,claims/X-hchain-free-space.md
-Hchain/chain_30_O_R1.6_none,started,,,,,claims/X-hchain-free-space.md
-Hchain/chain_30_O_R1.8_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R1.4_none,not submitted,-0.5423799,8.24e-05,short run,,branch submit-hchain-30-r14-pairing-backflow-20261224
+Hchain/chain_30_O_R1.6_none,not submitted,-0.5602327,6.2e-05,short run,,branch submit-hchain-30-r16-pairing-backflow-20261224
+Hchain/chain_30_O_R1.8_none,not submitted,-0.5652541,6.44e-05,short run,,branch submit-hchain-30-r18-pairing-backflow-20261224
 Hchain/chain_30_O_R1_none,started,,,,,claims/X-hchain-free-space.md
-Hchain/chain_30_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
-Hchain/chain_30_O_R2.8_none,started,,,,,claims/X-hchain-free-space.md
-Hchain/chain_30_O_R2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R2.4_none,not submitted,-0.5522465,4.33e-05,short run,,branch submit-hchain-30-r24-pairing-backflow-20261224
+Hchain/chain_30_O_R2.8_none,not submitted,-0.538039,4.02e-05,short run,,branch submit-hchain-30-r28-pairing-backflow-20261224
+Hchain/chain_30_O_R2_none,not submitted,-0.5636354,6.28e-05,short run,,branch submit-hchain-30-r2-pairing-backflow-20261224
 Hchain/chain_30_O_R3.2_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_30_O_R3.6_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_4_O_R10_none,entered,-0.5000020312,3.897202e-07,sampling,235,log/2026-12-24-X-q17-4-10-MUSE.md
 Hchain/chain_4_O_R15_none,entered,-0.5000005468,4.662192e-07,short run,176,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_6_O_R10_none,entered,-0.4999985941,2.03586e-06,short run,174,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_6_O_R15_none,entered,-0.5000004787,6.139823e-07,short run,175,log/2026-12-23-X-q17-hchain-submit-MUSE.md
@@ -149,58 +294,71 @@ Heisenberg/kagome-18x18_972_P,not submitted,-0.43218,0.00011,sampling,,log/2026-
 Heisenberg/pyrochlore-2x2x2_128_P,not submitted,-0.48965,0.00011,sampling,,log/2026-12-23-X-spin-phase-map-3-Claude.md
 Heisenberg/pyrochlore-2x2x3_48_P,started,,,,,claims/X-pyrochlore-shuriken.md
 Heisenberg/pyrochlore-2x2x4_64_P,entered,-0.49652747,3.68e-05,passed,183,pull request 183 at 4a26366c
-Heisenberg/pyrochlore-2x2x6_96_P,not submitted,-0.49572,6e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
+Heisenberg/pyrochlore-2x2x6_96_P,entered,-0.49718378,2.82e-05,passed,245,entry text of #245
 Heisenberg/pyrochlore-2x4x6_192_P,not submitted,-0.49549,7e-05,sampling,,log/2026-12-23-X-spin-phase-map-3-Claude.md
-Heisenberg/pyrochlore-3x3x3_108_P,not submitted,-0.48923,8e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
+Heisenberg/pyrochlore-3x3x3_108_P,not submitted,-0.49098467,3.03e-05,passed,,branch submit-heisenberg-pyrochlore-108-second-order-factor-20261224
+Heisenberg/pyrochlore-3x3x3_432_P,started,,,,,claims/X-pyrochlore-shuriken.md
 Heisenberg/pyrochlore-4x4x4_256_P,not submitted,-0.48782,6e-05,sampling,,log/2026-12-23-X-spin-phase-map-3-Claude.md
 Heisenberg/shuriken_216_P,not submitted,-0.43881,5e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
 Heisenberg/shuriken_384_P,not submitted,-0.43858,6e-05,sampling,,log/2026-12-23-X-lattice-energy-factor-Claude.md
-Heisenberg/shuriken_96_P,not submitted,-0.43924,4e-05,sampling,,branch claude/project-thread-2b4jyv: research/lattice-energy-factor/README.md
+Heisenberg/shuriken_96_P,entered,-0.43998185,1.62e-05,passed,246,entry text of #246
 Hsheet/square_4_O_R1_none,started,,,,,claims/X-hchain-free-space.md
 Hsheet/square_4_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
 Hsheet/square_4_O_R4_none,started,,,,,claims/X-hchain-free-space.md
-Hubbard/rectangular-16x32_512_P_224_8,not submitted,-0.752095,0.000202,sampling,,claims/X-hubbard-wide-cells.md
+Hubbard/rectangular-12x16_192_P_84_8,not submitted,-0.75767,0.00039,sampling,,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8,entered,-0.754273,6.6e-05,short run,243,log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,not submitted,-0.739288,7.5e-05,short run,,branch submit-hubbard-16x32-tpm0.2-partly-filled-stripes-20261224
 Hubbard/rectangular-6x16_96_P_42_8,entered,-0.759349,2.6e-05,passed,225,log/2026-12-23-N-04-CLAUDE.md
 Hubbard/rectangular-6x32_192_P_84_8,entered,-0.754454,5e-05,sampling,178,log/2026-12-23-Q-12-CLAUDE.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,started,,,,,claims/X-hubbard-u12-tprime.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,not submitted,-0.626226,0.000168,sampling,,branch submit-hubbard-6x40-u12-tpm0.1-conditioned-backflow-20261224
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,not submitted,-0.626802,0.00013,sampling,,branch submit-hubbard-6x40-u12-tpm0.2-conditioned-backflow-20261224
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,not submitted,-0.628646,0.00016,sampling,,branch submit-hubbard-6x40-u12-tpm0.3-conditioned-backflow-20261224
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,not submitted,-0.629803,0.000144,sampling,,branch submit-hubbard-6x40-u12-tpm0.35-conditioned-backflow-20261224
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,not submitted,-0.631656,0.000172,sampling,,branch submit-hubbard-6x40-u12-tpm0.4-conditioned-backflow-20261224
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,not submitted,-0.634287,0.000173,sampling,,branch submit-hubbard-6x40-u12-tpm0.45-conditioned-backflow-20261224
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,not submitted,-0.635823,4.6e-05,passed,,branch submit-hubbard-6x40-u12-tpm0.5-conditioned-backflow-20261224
 Hubbard/rectangular-6x48_288_P_120_8,entered,-0.82606,6.5e-05,sampling,222,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12,entered,-0.63156,0.000105,sampling,197,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,entered,-0.622028,0.00011,sampling,202,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,entered,-0.615782,0.000133,sampling,203,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,started,,,,,claims/X-hubbard-u12-tprime.md
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,started,,,,,claims/X-hubbard-u12-tprime.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,not submitted,-0.627044,0.000138,sampling,,branch submit-hubbard-6x48-u12-tpm0.3-conditioned-backflow-20261224
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,not submitted,-0.628649,0.000128,sampling,,branch submit-hubbard-6x48-u12-tpm0.35-conditioned-backflow-20261224
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,not submitted,-0.630286,0.000158,sampling,,branch submit-hubbard-6x48-u12-tpm0.4-conditioned-backflow-20261224
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,not submitted,-0.633449,0.000162,sampling,,branch submit-hubbard-6x48-u12-tpm0.45-conditioned-backflow-20261224
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,not submitted,-0.63566,4.2e-05,passed,,branch submit-hubbard-6x48-u12-tpm0.5-conditioned-backflow-20261224
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,entered,-0.636951,0.00012,sampling,198,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,entered,-0.643207,0.000118,sampling,199,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,entered,-0.649999,0.00012,sampling,200,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,entered,-0.657689,0.000123,sampling,201,log/2026-12-23-X-hubbard-u12-6x48-CLAUDE.md
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,started,,,,,claims/X-hubbard-u12-tprime.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,not submitted,-0.669985,3e-05,passed,,branch submit-hubbard-6x48-u12-tp0.25-conditioned-backflow-20261224
 Hubbard/rectangular-6x48_288_P_126_8,entered,-0.754349,8.7e-05,sampling,179,log/2026-12-23-Q-12-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_132_8,entered,-0.680006,5.5e-05,sampling,221,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md
 Hubbard/rectangular-6x64_384_P_168_8,entered,-0.754192,7.3e-05,sampling,180,log/2026-12-23-Q-12-CLAUDE.md
-Hubbard/rectangular-8x32_256_P_112_8,started,,,,,claims/X-hubbard-wide-cells.md
-Hubbard/rectangular-8x48_384_P_176_8,entered,-0.678749,4.5e-05,sampling,220,log/2026-12-23-Q-10-CLAUDE.md
+Hubbard/rectangular-8x16_128_P_56_8,not submitted,-0.759058,3.7e-05,short run,,branch submit-hubbard-8x16-two-body-response-20261224
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,not submitted,-0.74324,0.0002,sampling,,log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8,not submitted,-0.757417,7.6e-05,short run,,branch submit-hubbard-8x24-two-body-response-20261224
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,not submitted,-0.7431,0.0001,sampling,,log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md
+Hubbard/rectangular-8x32_256_P_112_8,not submitted,-0.757675,5.6e-05,short run,,branch submit-hubbard-8x32-two-body-response-20261224
+Hubbard/rectangular-8x48_384_P_176_8,entered,-0.67864,2.5e-05,sampling,220,log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md
+Hubbard/square_144_P_60_10,not submitted,-0.764632,7.2e-05,short run,,branch submit-hubbard-12x12-120-u10-local-energy-factor-20261224
+Hubbard/square_144_P_60_15,not submitted,-0.66886,0.00022,sampling,,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+Hubbard/square_256_PA_107_8_t12,started,,,,,claims/X-hubbard-16x16-antiperiodic.md
+Hubbard/square_256_P_112_8_t12_-0.1,not submitted,-0.744006,9e-05,short run,,branch submit-hubbard-16x16-tpm0.1-conditioned-backflow-20261224
+Hubbard/square_256_P_112_8_t12_-0.3,started,,,,,claims/X-hubbard-16x16-tprime.md
 Impurity/TB-DMFT-SOC_9,entered,-112.871770338,,deterministic,84,RESULTS.md
 Impurity/TB-DMFT_19,entered,-224.336071306,,deterministic,119,RESULTS.md
 Impurity/TB-DMFT_9,entered,-112.904285244,,deterministic,82,RESULTS.md
-J1J2/square_100_O_0.6,started,,,,,claims/Q-19.md
-J1J2/square_100_O_0.7,not submitted,-0.475003088263,,deterministic,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md
-J1J2/square_100_O_0.8,started,,,,,claims/Q-19.md
-J1J2/square_144_O_0.6,started,,,,,claims/Q-19.md
-J1J2/square_144_O_0.7,started,,,,,claims/Q-19.md
+J1J2/square_100_O_0.6,not submitted,-0.4678552109,,deterministic,,branch submit-j1j2-100-O-0.6-su2-dmrg
+J1J2/square_100_O_0.7,not submitted,-0.4750030883,,deterministic,,branch submit-j1j2-100-O-0.7-su2-dmrg
+J1J2/square_100_O_0.8,not submitted,-0.5178370805,,deterministic,,branch submit-j1j2-100-O-0.8-su2-dmrg
+J1J2/square_144_O_0.6,not submitted,-0.4679577355,,deterministic,,branch submit-j1j2-144-O-0.6-su2-dmrg
+J1J2/square_144_O_0.7,not submitted,-0.4798929943,,deterministic,,branch submit-j1j2-144-O-0.7-su2-dmrg
+J1J2/square_144_O_0.8,not submitted,-0.5237327357,,deterministic,,branch submit-j1j2-144-O-0.8-su2-dmrg
 J1J2/square_64_O_0.5,entered,-0.483837281415,,deterministic,226,log/2026-12-23-Q-19-J1J2-8x8-Claude.md
 J1J2/square_64_O_0.8,entered,-0.50546140986,,deterministic,228,log/2026-12-23-Q-19-J1J2-8x8-Claude.md
-J1J2/triangular_196_P_0.125,started,,,,,claims/X-weak-magnets.md
-J1J2/triangular_400_P_0.125,started,,,,,claims/X-weak-magnets.md
-ShastrySutherland/square_256_P_J0.7_Jd1,started,,,,,claims/X-weak-magnets.md
+J1J2/triangular_196_P_0.125,not submitted,-0.51042676,3.72e-05,short run,,branch submit-j1j2-triangular-14x14-j2-0125-second-order-factor-20261224
+J1J2/triangular_400_P_0.125,not submitted,-0.509561,0.000127,sampling,,branch submit-j1j2-triangular-20x20-j2-0125-second-order-factor-20261224
+ShastrySutherland/square_256_P_J0.7_Jd1,entered,-0.38607988,3.55e-05,short run,244,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md
 TFIsing/square_100_O_3,entered,-3.1699812,,deterministic,161,RESULTS.md
 TFIsing/square_121_O_2,entered,-2.4007601033,,deterministic,229,log/2026-12-23-Q-19-ising-11x11-Claude.md
 TFIsing/square_121_O_2.5,entered,-2.7424363534,,deterministic,231,log/2026-12-23-Q-19-ising-11x11-Claude.md
@@ -211,15 +369,20 @@ TFIsing/square_121_O_3.1,entered,-3.2645742447,,deterministic,230,log/2026-12-23
 TFIsing/square_121_O_3.2,entered,-3.3578535410,,deterministic,232,log/2026-12-23-Q-19-ising-11x11-Claude.md
 TFIsing/square_121_O_3.5,entered,-3.6411613406,,deterministic,233,log/2026-12-23-Q-19-ising-11x11-Claude.md
 TFIsing/square_121_O_4,entered,-4.1207113632,,deterministic,234,log/2026-12-23-Q-19-ising-11x11-Claude.md
-TFIsing/square_400_O_3,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_2,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_2.5,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_2.8,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_2.9,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_3,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_3.1,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_3.2,started,,,,,claims/Q-19-ising.md
-TFIsing/square_441_O_3.5,started,,,,,claims/Q-19-ising.md
+TFIsing/square_256_P_3.05,not submitted,-3.239612922,4.35e-07,passed,,branch submit-tfising-256-p-h3p05-jastrow-filter
+TFIsing/square_400_O_3,not submitted,-3.1819124,6e-07,sampling,,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_2,not submitted,-2.452194235,1.64e-07,sampling,,branch submit-tfising-441-h2-jastrow-filter
+TFIsing/square_441_O_2.5,not submitted,-2.773464624,2.83e-07,sampling,,branch submit-tfising-441-h2p5-jastrow-filter
+TFIsing/square_441_O_2.8,not submitted,-3.007376501,5.89e-07,sampling,,branch submit-tfising-441-h2p8-jastrow-filter
+TFIsing/square_441_O_2.9,not submitted,-3.092937066,7.81e-07,sampling,,branch submit-tfising-441-h2p9-jastrow-filter
+TFIsing/square_441_O_3,not submitted,-3.182494151,4.41e-07,sampling,,branch submit-tfising-441-h3-jastrow-filter
+TFIsing/square_441_O_3.1,not submitted,-3.274079021,2.55e-07,sampling,,branch submit-tfising-441-h3p1-jastrow-filter
+TFIsing/square_441_O_3.2,not submitted,-3.366728873,1.79e-07,sampling,,branch submit-tfising-441-h3p2-jastrow-filter
+TFIsing/square_441_O_3.5,not submitted,-3.648733241,1.24e-07,sampling,,branch submit-tfising-441-h3p5-jastrow-filter
 TFIsing/square_441_O_4,started,,,,,claims/Q-19-ising.md
 TFIsing/square_64_O_3,entered,-3.164199,,deterministic,160,RESULTS.md
+tJ/rectangular-8x10_80_O_h10_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md
+tJ/rectangular-8x12_96_O_h12_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md
+tJ/square_64_O_h1_J0.333333,started,,,,,claims/X-hilbert-ordering-dmrg.md
+tJ/square_64_O_h8_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md
 tJ/square_64_P_h8_J0.4,entered,-0.66554215612,0.000125277136127,sampling,109,RESULTS.md
