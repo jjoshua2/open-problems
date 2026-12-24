@@ -9,7 +9,7 @@ runs = [json.load(open(f)) for f in own]; w = np.array([r["samples"] for r in ru
 W = np.load(f"{here}/../../{rel}"); numbers = sum(np.size(W[k]) for k in W.files); classes = W["lift"].size; reach, lifts, empty = {39: (8, 1694, 86), 69: (6, 6468, 66)}[classes]
 score = [json.load(open(f)) for f in scores]; row = lambda s: f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {'; '.join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s['gates'] if g['status'] != 'pass') or 'none'} |"
 out = f"{root}/submissions/HEG3D/{name}/{date}_jjoshua2_pair-lifts"; os.makedirs(out, exist_ok=True)
-verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's own process with `QMBL_ISOLATE=0`, because the default isolated mode takes the derivatives another way and is much slower on our CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
+verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, default settings except the number of samples, CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
 replaces = "" if older is None else f"\nThis state is meant to replace our earlier one for the same instance, PR {older[0]} ({older[1]:.1f}), which has no lifts.\n"
 open(out + "/README.md", "w").write(f"""# Pair lifts on HEG3D/{name}
 
@@ -40,6 +40,7 @@ Energy {E:.1f} ± {S:.1f}, from our own sampling. The listed variational value i
 
 - `op_verify.py logpsi-check` passes on 64 configurations, against the C++ engine.
 - The gradients and Laplacian of the lifts in the engine match automatic differentiation of the JAX version (`test_lifts.py`).
+- `state.py` has its own rules for some derivatives, which make the kinetic energy much cheaper. `check.py` next to it compares them with plain automatic differentiation: gradient and Laplacian agree to rounding.
 
 ## AI involvement
 
