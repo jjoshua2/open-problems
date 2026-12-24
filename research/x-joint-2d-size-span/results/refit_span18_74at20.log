@@ -1,0 +1,6 @@
+   peak worker RSS 447 MB
+round 0  weighted E -46280.8  modes 62/114  model gain -10.2  damp 1.6  move 0.21  [774 s]
+   74@20 E -46280.8 +- 6.3 sd 194 flux -80 +- 56 arg 0.07/0.62 rhat 1.03  [718 + 54 s]
+   peak worker RSS 465 MB
+round 1  weighted E -46279.3  modes 62/114  model gain -6.3  damp 0.0  move 0.18  [1072 s]
+   74@20 E -46279.3 +- 5.6 sd 182 flux -43 +- 63 arg 0.14/0.57 rhat 1.03  [213 + 84 s]

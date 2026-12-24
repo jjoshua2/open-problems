@@ -41,3 +41,31 @@ Without a checkpoint, start from data/joint8.npz instead.
 - Zero-shot test of the 3-round state (ckpt/span18_r3.npz, same as span18.npz) on the 5 held-out cells started 04:43 ET; no cell finished by 04:55 ET.
 - Not done: held-out zero-shot and refit comparison, crowded checks of span18, 90e/114e.
 - Leftover energy90.py from C-01: none running.
+
+## Checkpoint 2026-12-24 05:40 ET (still unfinished)
+
+Training reached 5 rounds (rounds_done=5) at 05:09 ET, peak worker RSS 497 MB. Final training round (uHa/e): 18@10 -86079.1 +- 20.1, 18@50 -19825.5 +- 2.6, 26@10 -85529.6, 26@30 -31949.5, 26@50 -19797.8, 42@20 -46328.9, 42@50 -19787.4, 58@10 -85386.7, 58@30 -31909.8. ckpt/span18_r5.npz = ckpt/span18.npz.
+
+Zero-shot, 3,072 samples, uHa/e (gain = span18 - joint8, negative = span18 lower):
+
+| cell | span18 5 rounds | joint8 (this branch) | gain | carry one26 (Claude) |
+|---|---:|---:|---:|---:|
+| 18@30 | -32010.0 +- 5.4 (R-hat 1.05) | -31953.1 +- 8.6 | -56.9 +- 10.2 | -31950.1 +- 8.0 |
+| 18@10 | -86094.3 +- 22.8 (1.02) | -85861.5 +- 31.4 (Claude) | -232.8 +- 38.8 | -85653.0 +- 46.2 |
+| 26@20 | -46350.1 +- 7.6 (1.05) | -46357.5 +- 8.3 | +7.4 +- 11.3 | -46332.7 +- 11.3 |
+| 42@30 | -31928.8 +- 4.1 (1.07) | -31918.9 +- 4.0 | -9.9 +- 5.7 | -31857.9 +- 5.2 |
+| 58@20 | -46273.9 +- 5.9 (1.06) | -46295.2 +- 6.2 | +21.3 +- 8.6 | -46067.9 +- 11.7 |
+| 74@20 | -46274.8 +- 6.1 (1.10) | -46292.7 +- 5.6 | +17.9 +- 8.3 | -45980.5 +- 13.1 |
+
+3-round state (span18_r3): 18@30 -31995.3 +- 5.8, 26@20 -46353.9 +- 8.4, 42@30 -31933.0 +- 4.4, 58@20 -46288.3 +- 6.0, 74@20 -46290.5 +- 5.3.
+
+4-round refit, then fresh test (3,072 samples):
+- 18@30: span18 -32021.0 +- 4.9 (R-hat 1.04), joint8 -32006.7 +- 5.7 (1.04), gain -14.3 +- 7.5. Claude: joint8 refitted -32010.9 +- 5.0, one26r refitted -32021.1 +- 4.5.
+- 42@30: span18 -31935.0 +- 4.0 (1.08), joint8 -31932.3 +- 3.9 (1.08), gain -2.7 +- 5.6. Claude joint8 refitted -31925.2 +- 3.2.
+- 74@20: both refits at 2 of 4 rounds, still running.
+
+Crowded-start / droplet check of span18 (crowd2.py, 16 chains per kind): 0 trapped, 0 still clumped in every kind at 18@30, 42@30 and 74@20. Droplet start log|psi| far below uniform starts (-556 vs -122 at 18@30, -2252 vs -189 at 42@30, -5216 vs -302 at 74@20).
+
+Still running in background: span18 and joint8 zero-shot at 90@30 and 114@30 (PIDs 1819458, 1819460), carry-over own_energy26_30:26@30 on held-out cells (PID 1819462), 74@20 refits (PIDs 1821873 span18, 1822355 joint8).
+
+Preliminary reading: adding 18e fixes the 18e extrapolation (about -57 at rs 30, -233 at rs 10 zero-shot) and is neutral at 26@20 and 42@30, but costs about +18 to +21 at 58@20 and 74@20 zero-shot (about 2.2 SE each). Outcome so far: mixed.

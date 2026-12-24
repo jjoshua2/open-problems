@@ -1,0 +1,7 @@
+span18_74@20 74@20 uniform lp median -133.7 [260 s]
+   uniform     trapped 0/16 clumped 0  E -46288.9 +- 16.5  lp -134.3 (max -130.5)  start lp median -302.0 max -243.0  nn 1.33  kbal 4.81  rhat 1.07  acc 0.47 0.41 0.42 0.41 0.42
+   squeeze0.3  trapped 0/16 clumped 0  E -46264.2 +- 16.1  lp -136.9 (max -134.5)  start lp median -4456.1 max -4186.4  nn 1.32  kbal -28.76  rhat 1.09  acc 0.54 0.48 0.46 0.43 0.42
+   squeeze0.5  trapped 0/16 clumped 0  E -46297.6 +- 20.7  lp -136.0 (max -131.2)  start lp median -1965.1 max -1679.4  nn 1.32  kbal -21.15  rhat 1.08  acc 0.52 0.50 0.44 0.42 0.42
+   squeeze0.7  trapped 0/16 clumped 0  E -46294.1 +- 17.6  lp -135.2 (max -132.6)  start lp median -807.0 max -660.3  nn 1.33  kbal -13.40  rhat 1.11  acc 0.51 0.43 0.44 0.42 0.41
+   clump       trapped 0/16 clumped 0  E -46252.6 +- 13.7  lp -135.8 (max -132.1)  start lp median -1165.6 max -939.9  nn 1.32  kbal -10.90  rhat 1.08  acc 0.51 0.43 0.40 0.43 0.42
+   droplet     trapped 0/16 clumped 0  E -46264.8 +- 17.2  lp -136.8 (max -130.4)  start lp median -5215.7 max -4892.0  nn 1.32  kbal -33.02  rhat 1.13  acc 0.52 0.53 0.48 0.44 0.42
