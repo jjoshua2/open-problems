@@ -357,3 +357,20 @@ These replace the HOL and MAG rows above for the same instances; the older ones 
 | J1J2/chain_100_P_0.3 | -0.393643116 S.S per site | -157.4572464 (Pauli) | CG | ready, double precision with allowance |
 | J1J2/chain_100_P_0.4 | -0.380898314 S.S per site | -152.3593256 (Pauli) | CG | ready, double precision with allowance |
 | J1J2/chain_100_P_0.6 | -0.380922678 S.S per site | -152.3690712 (Pauli) | CG | ready, double precision with allowance |
+
+## KAG-EXT344906 — stronger attributed kagome bound reproduced and transferred
+
+All ten MAG k18_r7 rows retain their historical original independent estimates. The stronger external lower endpoint is independently reproduced from [LTS #344906](https://github.com/lefttosolve2/open-math-agents/pull/344906) by FMP-engineer with predecessor authors credited. [Pinned proof and replay logs](https://github.com/jjoshua2/open-problems/tree/83227e0b82c79a6c305cea85a75e990989443355/research/certified-external-frontier-audit). All 18 spectral blocks and exact class constraints passed. Finite graph, all cluster embeddings and all commutator support identities verified on actual periodic cells. These are attributed, not our original records.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/kagome-6x6_108_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −4849548021/25000000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-8x8_192_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −538838669/1562500 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-10x10_300_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −538838669/1000000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-12x12_432_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −4849548021/6250000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-14x14_588_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −26403094781/25000000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-16x16_768_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −538838669/390625 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-18x18_972_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −43645932189/25000000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-20x20_1200_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −538838669/250000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-24x24_1728_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −4849548021/1562500 (Pauli) | KAG-EXT344906 | attributed; reproduced |
+| Heisenberg/kagome-28x28_2352_P | −538838669/1200000000 ≈ −0.4490322241666667 S·S | −26403094781/6250000 (Pauli) | KAG-EXT344906 | attributed; reproduced |
