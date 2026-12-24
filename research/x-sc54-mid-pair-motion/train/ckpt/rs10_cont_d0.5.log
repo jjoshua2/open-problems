@@ -1,3 +1,4 @@
 620 parameters
   0 E -0.0543842 +- 0.0000150 var/N 0.00002 acc 0.46 step 0.059 neg 0.0010 spread 0.485 | step2 0.0656 x0.31 model 0.75 gain 0.000016 low 2 used 174  603.8s
   1 E -0.0543867 +- 0.0000195 var/N 0.00002 acc 0.45 step 0.060 neg 0.0012 spread 0.406 | step2 0.2555 x0.06 model 0.00 gain 0.000014 low 26 used 177  510.9s
+  2 E -0.0543776 +- 0.0000110 var/N 0.00002 acc 0.46 step 0.059 neg 0.0015 spread 1.092 | step2 0.0092 x0.17 model 1.00 gain 0.000005 low 2 used 201  546.6s

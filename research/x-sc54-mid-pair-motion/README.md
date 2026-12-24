@@ -91,3 +91,4 @@ rs 5 damp 1.0, 6,000 samples, 2 steps. Trainer energies so far:
 - rs 20: step 2 state -31914.5(10.6); after continuation step 0: -31928(11.5). Listed -32052.4.
 - rs 5: step 2 state -79032(25) on 6,000 samples; step scale 0.76, forecast gain 20. Listed -79090.
 Still running at 14:13.
+Update 14:17: continuation trainer energies. rs 10: -54384(15), -54387(20), -54378(11) (listed -54448), flat. rs 20: -31914.5(10.6), -31928(11.5), -31945(9) (listed -32052.4), still falling slowly. rs 5: step 2 state -79032(25) on 6,000 samples. Not yet evaluated independently; no crowded-start checks of the continuation states yet.
