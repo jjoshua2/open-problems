@@ -1,0 +1,34 @@
+# X-sc7-3d-records: 3D 7-electron polarized gas (checkpoint)
+
+Prepared by an AI system (Grok Bot), research only, no upstream PR. Checkpoint, not finished: no state has been sampled or verified yet.
+
+## Listed values and targets (Ha per electron)
+
+The QMBL rows store total energies; divide by 7.
+
+| rs | listed best (total) | listed (Ha/e) | exact target (record book) | room (uHa/e) |
+|---:|---:|---:|---:|---:|
+| 1 | 7.8425025(245e-6) | 1.1203575(35) | 1.1203461(5) | 11.4 |
+| 2 | 0.77595(7e-6) | 0.110850(1) | 0.1108332(5) | 16.8 |
+| 5 | -0.4649575(35e-6) | -0.0664225(5) | -0.0664418(37) | 19.3 |
+| 10 | -0.3720052(175e-6) | -0.0531436(2.5) | -0.053173(11) | 29.4 |
+| 20 | -0.22588265 | -0.03226895(1.5) | -0.0322726(17) (joint fit) | 3.7 |
+| 50 | -0.10262623 | -0.01466089(0.15) | -0.0146618(23) | 0.9 |
+| 100 | -0.054225815 | -0.007746545(0.1) | -0.0077456(11) | listed below target |
+
+No open or closed upstream PR mentions sc_7.
+
+## Approach
+
+Plane-wave full CI is the natural multi-determinant (like-spin excitation) state for 7 polarized electrons.
+Claude's `research/record-book/gas3d/fci.cpp` (branch claude/project-thread-lvyxf2) gives, at cut 6 (81 plane waves), E/N =
+1.1205954640, 0.1110402495, -0.0662946690, -0.0530505206 at rs 1, 2, 5, 10, all above the listed values; cut 9 (123 waves) gives
+-0.0531095378 at rs 10, still 34 uHa/e above listed. So plain CI cannot win; the plan is CI times a Jastrow (cusp) factor.
+
+`fci_dump.cpp` adds an eigenvector dump to fci.cpp. `expand.py` turns the cubic-symmetry orbit coefficients into individual
+determinants (character = sign of the permutation of the HF orbitals). `ciev.cpp` evaluates psi, gradient and Laplacian of the
+real-space CI expansion; its Laplacian matches finite differences to ~4e-6 relative at h = 1e-3 (`fd.log`).
+`vmc.py` is a checkpointed Metropolis VMC (not yet run to a result).
+
+Files: d6.bin (cut-6 eigenvectors, rs 1, 2, 5, 10, 20, 50), st6_rs10*.npz (expanded determinant states at rs 10, thresholds 0, 1e-3, 3e-4).
+Build the evaluator with `g++ -O3 -march=native -fopenmp -shared -fPIC ciev.cpp -o ciev.so`.

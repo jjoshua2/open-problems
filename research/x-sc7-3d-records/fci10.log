@@ -1,0 +1,6 @@
+cut 10 M 147 states 5648086  (20.6 s)
+reference state 00010203040506, energy per electron at rs 1: 1.131262
+it 0 (288 s)  -0.047014252  res 7.8e+00
+it 1 (508 s)  -0.051503412  res 4.8e+00
+it 2 (718 s)  -0.052753637  res 2.8e+00
+it 3 (873 s)  -0.053051009  res 1.5e+00
