@@ -14,12 +14,13 @@ def disp(lx, ly, rmax):                # distinct displacements with |dx| + |dy|
     return [k for k, _ in sorted(o.items(), key=lambda t: t[1])]
 
 class Geo:
-    def __init__(s, lx, ly, lam, rh=2, rb=3, mix=0):
-        s.lx, s.ly, s.lam, s.rh, s.rb, s.mix = lx, ly, lam, rh, rb, mix; l = s.lat = H.Lattice(lx, ly); s.L = l.L; S = lambda a, b: (a % lx) * ly + b % ly; s.S = S
+    def __init__(s, lx, ly, lam, rh=2, rb=3, mix=0, walls=1):
+        s.lx, s.ly, s.lam, s.rh, s.rb, s.mix, s.walls = lx, ly, lam, rh, rb, mix, walls; l = s.lat = H.Lattice(lx, ly); s.L = l.L; S = lambda a, b: (a % lx) * ly + b % ly; s.S = S
         s.nb = np.stack([S(l.x + a, l.y + b) for a, b in disp(lx, ly, rh)[1:]], 1).astype(np.int32).copy(); s.nbB = np.stack([S(l.x + a, l.y + b) for a, b in disp(lx, ly, rb)], 1).astype(np.int32).copy(); s.K, s.KB = s.nb.shape[1], s.nbB.shape[1]
         s.nn = l.nn; x, y = l.x, l.y
         s.gen = [(S(x + 1, y), 1), (S(x, y + lam), 1), (S(-x, y), 0), (S(x, -1 - y), 0)]            # site map, spin flip: symmetry of the bond-centred stripe
         s.stag = (-1.0) ** (x + y + y // lam)              # sign of the order parameter (up to its slow envelope)
+        if walls > 1: s.stag = np.rint((-1.0) ** (x + y) * np.sign(np.round(np.sin(walls * np.pi / lam * (y + .5)), 9)))      # odd number of walls in lam rows: stripes lam / walls apart
         if mix: s.gen = [(m, 0) for m, _ in s.gen] + [(np.arange(s.L), 1)]                       # order in the spin x-y plane: translations keep up and down
         s.uni = [(S(x + 1, y), 0), (S(x, y + 1), 0), (np.arange(s.L), 1), (S(-x, y), 0), (S(x, -y), 0)]    # full symmetry of the torus
     def labels(s, n, maps):
@@ -97,7 +98,7 @@ class PState:
         x = np.append(d, 0.0); k = {q: getattr(s, q) + x[cls[q]] for q in ("B", "h0", "h", "t0", "t", "cn")}; J = x[cls["J"]]; k["e0"] = s.e0 + x[cls["e0"]] * cls["sE"][:, :, None]; k["e"] = s.e + x[cls["e"]] * cls["sE"][:, :, None, None, None]
         for i, q in enumerate("wuv"): k[q] = getattr(s, q) + 0.5 * (J[i] + J[i].T)
         O = x[cls["O"]] * cls["sO"]; O = [O.reshape(2 * s.geo.L, -1)] if s.geo.mix else O; Phi = [np.linalg.qr(p + o @ p)[0] for p, o in zip(s.Phi, O)]; return PState(s.geo, *s.N, Phi, s.U, **k)
-    def save(s, path, **extra): g = s.geo; np.savez(path + ".tmp.npz", geo=[g.lx, g.ly, g.lam, g.rh, g.rb, g.mix], nel=s.N, Phi0=s.Phi[0], Phi1=s.Phi[-1], U=s.U, **{q: getattr(s, q) for q in s.KEYS}, **extra); os.replace(path + ".tmp.npz", path)
+    def save(s, path, **extra): g = s.geo; np.savez(path + ".tmp.npz", geo=[g.lx, g.ly, g.lam, g.rh, g.rb, g.mix, g.walls], nel=s.N, Phi0=s.Phi[0], Phi1=s.Phi[-1], U=s.U, **{q: getattr(s, q) for q in s.KEYS}, **extra); os.replace(path + ".tmp.npz", path)
 
 def load(path):
     d = dict(np.load(path)); g = Geo(*map(int, d["geo"])); n = tuple(map(int, d["nel"])) if "nel" in d else (d["Phi0"].shape[1], d["Phi1"].shape[1])
