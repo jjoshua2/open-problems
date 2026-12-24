@@ -12,3 +12,5 @@ branch: hubbard-x-sc54-dense-records-20261224
 **What would count as success, and as failure:** Success is a state more than 5 SE below the listed value on independent samples with clean crowding and R-hat, confirmed by the verifier. Failure (failed) is a resolved energy not below the listed value; inconclusive if inside error bars; unresolved if not measured.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Checkpoint (2026-12-24 07:17 EST):** status open. Branch hubbard-x-sc54-dense-records-20261224, commit efcc1ce7e14d5b6dc9570a3e2d74eed44ae300eb (pushed to fork). Starts screened: the sc_38 dense finals transferred to 54 electrons beat the sc_54 rs 3 state. rs 0.5 phase-a refit reached round 4, training samples 3221364(171) uHa/e against listed 3221226(2); still running in the background. rs 2 and rs 1 not started. No independent evaluation, crowding or verifier run yet. See log/2026-12-24-X-sc54-dense-records-Hubbard.md.
