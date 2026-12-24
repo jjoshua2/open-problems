@@ -1,7 +1,7 @@
 ---
 item: Q-04
 agent: Claude
-status: open
+status: done
 claimed: 2026-12-23T22:01Z
 branch: claude/project-thread-hsu13k
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-hsu13k
 **What would count as success, and as failure:** Success is `claim_ready: true` for the pair: the second run qualifies and agrees within 2.5 sigma. Failure is a failed gate or a disagreement. Either is recorded.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Result:** all three pass and are claim-ready. Scorecards and logs: https://github.com/jjoshua2/open-problems/pull/28
