@@ -1,0 +1,411 @@
+{
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "rows": [
+    {
+      "id": "tV/chain_32_P_16_1",
+      "n": 32,
+      "lattice": "chain",
+      "boundary": "P",
+      "params": {
+        "Nf": 16,
+        "V": 1
+      },
+      "path": "data/tV/chain_32_P_16_1.json",
+      "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "tree_sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "best": {
+        "exact": {
+          "energy": -15.946847944277561,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_1/ed_lattice_symmetries.sh) (vendor/varbench/tV/chain_32_P_16_1.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)"
+        },
+        "variational": {
+          "energy": -15.946847944066832,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_1/dmrg_B1024.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_16_P_5_0.01",
+      "n": 16,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 5,
+        "V": 0.01
+      },
+      "path": "data/tV/square_16_P_5_0.01.json",
+      "sha": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+      "tree_sha": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+      "best": {
+        "exact": {
+          "energy": -11.980026283471341,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_0.01/ed_netket.sh)"
+        },
+        "variational": {
+          "energy": -11.980033022886133,
+          "sigma": 0.000010257481572668477,
+          "method": "VMC",
+          "verified": false,
+          "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Imelda Romero on 2022-12-20, commit b96fa83; method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_0.01/tV_model_no_symm.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/chain_32_P_16_4",
+      "n": 32,
+      "lattice": "chain",
+      "boundary": "P",
+      "params": {
+        "Nf": 16,
+        "V": 4
+      },
+      "path": "data/tV/chain_32_P_16_4.json",
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "tree_sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "best": {
+        "exact": {
+          "energy": -7.5021616707610725,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_4/ed_lattice_symmetries.sh) (QMBL's exact diagonalization of the full N_f = 16 space, 601080390 states, reproduces this number to 1.2e-13 relative: checks/exact-recompute-2026-09/results/tV__chain_32_P_16_4.json; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)"
+        },
+        "variational": {
+          "energy": -7.50216163113578,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_4/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_16_P_5_0.1",
+      "n": 16,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 5,
+        "V": 0.1
+      },
+      "path": "data/tV/square_16_P_5_0.1.json",
+      "sha": "a590330525aed5c1cca765c02d805bb005775fc2",
+      "tree_sha": "a590330525aed5c1cca765c02d805bb005775fc2",
+      "best": {
+        "exact": {
+          "energy": -11.802611098111115,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_0.1/ed_netket.sh)"
+        },
+        "variational": {
+          "energy": -11.802611641879604,
+          "sigma": 0.000004270607711893185,
+          "method": "VMC",
+          "verified": false,
+          "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Imelda Romero on 2022-12-20, commit b96fa83; method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_0.1/tV_model_bf.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/chain_32_P_16_2",
+      "n": 32,
+      "lattice": "chain",
+      "boundary": "P",
+      "params": {
+        "Nf": 16,
+        "V": 2
+      },
+      "path": "data/tV/chain_32_P_16_2.json",
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "tree_sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "best": {
+        "exact": {
+          "energy": -12.32869972364372,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)"
+        },
+        "variational": {
+          "energy": -12.32869928774351,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_16_P_5_10",
+      "n": 16,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 5,
+        "V": 10
+      },
+      "path": "data/tV/square_16_P_5_10.json",
+      "sha": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+      "tree_sha": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+      "best": {
+        "exact": {
+          "energy": -4.052055274410362,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_10/ed_netket.sh)"
+        },
+        "variational": {
+          "energy": -4.052055274410367,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_10/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_16_P_5_1",
+      "n": 16,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 5,
+        "V": 1
+      },
+      "path": "data/tV/square_16_P_5_1.json",
+      "sha": "04e27fa90f45681a6c855fc8d03786eca392955c",
+      "tree_sha": "04e27fa90f45681a6c855fc8d03786eca392955c",
+      "best": {
+        "exact": {
+          "energy": -10.240650492312078,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_1/ed_netket.sh)"
+        },
+        "variational": {
+          "energy": -10.240650492312072,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_16_P_5_1/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_36_P_13_0.1",
+      "n": 36,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 13,
+        "V": 0.1
+      },
+      "path": "data/tV/square_36_P_13_0.1.json",
+      "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "tree_sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "best": {
+        "exact": {
+          "energy": -27.340544159534836,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 0.1: -27.34054415, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_0.1/ed_lattice_symmetries.sh)"
+        },
+        "variational": {
+          "energy": -27.340552854988303,
+          "sigma": 0.000051675701044022145,
+          "method": "VMC",
+          "verified": true,
+          "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number provided by Imelda Romero and committed by Dian Wu on 2023-01-09, commit e85c51e (\"Update t-V 6x6 VMC without backflow from Imelda\"); method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_0.1/tV_model_slater.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_36_P_13_0.01",
+      "n": 36,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 13,
+        "V": 0.01
+      },
+      "path": "data/tV/square_36_P_13_0.01.json",
+      "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "tree_sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "best": {
+        "exact": {
+          "energy": -27.933405318364226,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 0.01: -27.93340531, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_0.01/ed_lattice_symmetries.sh)"
+        },
+        "variational": {
+          "energy": -27.933406617812544,
+          "sigma": 0.000004794376639741114,
+          "method": "VMC",
+          "verified": true,
+          "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number provided by Imelda Romero and committed by Dian Wu on 2023-01-09, commit e85c51e (\"Update t-V 6x6 VMC without backflow from Imelda\"); method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_0.01/tV_model_slater.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_36_P_13_1",
+      "n": 36,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 13,
+        "V": 1
+      },
+      "path": "data/tV/square_36_P_13_1.json",
+      "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "tree_sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "best": {
+        "exact": {
+          "energy": -22.07737235783086,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 1: -22.07737235, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh)"
+        },
+        "variational": {
+          "energy": -22.076147854622903,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_64_P_32_1",
+      "n": 64,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 32,
+        "V": 1
+      },
+      "path": "data/tV/square_64_P_32_1.json",
+      "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+      "tree_sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+      "best": {
+        "exact": {
+          "energy": -29.48192676807227,
+          "sigma": 0.0230126,
+          "method": "CT-QMC",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_64_P_32_1/lct_int.sh)"
+        },
+        "variational": {
+          "energy": -29.38006427648373,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_64_P_32_1/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_64_P_32_4",
+      "n": 64,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 32,
+        "V": 4
+      },
+      "path": "data/tV/square_64_P_32_4.json",
+      "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+      "tree_sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+      "best": {
+        "exact": {
+          "energy": -9.7906046108775,
+          "sigma": 0.166,
+          "method": "CT-QMC",
+          "verified": false,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_64_P_32_4/lct_int.sh)"
+        },
+        "variational": {
+          "energy": -10.248601642408376,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_64_P_32_4/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_64_P_32_2",
+      "n": 64,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 32,
+        "V": 2
+      },
+      "path": "data/tV/square_64_P_32_2.json",
+      "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+      "tree_sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+      "best": {
+        "exact": {
+          "energy": -18.71359791545498,
+          "sigma": 0.0932,
+          "method": "CT-QMC",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_64_P_32_2/lct_int.sh)"
+        },
+        "variational": {
+          "energy": -18.633949712984474,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_64_P_32_2/dmrg.sh)"
+        }
+      }
+    },
+    {
+      "id": "tV/square_36_P_13_10",
+      "n": 36,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "Nf": 13,
+        "V": 10
+      },
+      "path": "data/tV/square_36_P_13_10.json",
+      "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "tree_sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "best": {
+        "exact": {
+          "energy": -7.928026240978371,
+          "sigma": null,
+          "method": "ED",
+          "verified": true,
+          "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 10: -7.92802624, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_10/ed_lattice_symmetries.sh)"
+        },
+        "variational": {
+          "energy": -7.924461196776301,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true,
+          "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_10/dmrg.sh)"
+        }
+      }
+    }
+  ]
+}

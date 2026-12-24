@@ -1,0 +1,8 @@
+shape 4 4 edges 24 nn groups 4 long groups 11
+gauge variables 13
+V 1.0 uniform -0.5987307942458864
+V 1.0 OPT -0.5290625214154909 alpha 91674 iterations 22 success True
+V 2.0 uniform -0.2753429304454047
+V 2.0 OPT -0.33356153169569036 alpha 100000 iterations 13 success True
+V 4.0 uniform -0.23247679410106992
+V 4.0 OPT -0.17792103918676316 alpha 100000 iterations 17 success True

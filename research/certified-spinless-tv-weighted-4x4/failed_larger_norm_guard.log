@@ -1,0 +1,30 @@
+coverage 4 4 1 all physical NN pairs 128 weighted multiplier 24
+sector 0 dimension 1 b 2398000 blocks 1
+sector 1 dimension 16 b -737271 blocks 4
+sector 2 dimension 120 b -2226842 blocks 4
+sector 3 dimension 560 b -3363653 blocks 4
+sector 4 dimension 1820 b -3817318 blocks 4
+sector 5 dimension 4368 b -4194847 blocks 4
+sector 6 dimension 8008 b -4508194 blocks 4
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 109, in verify
+    try:margin=exact_psd(C,lens,b)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 86, in exact_psd
+    maxr=int(abs(R).max());assert maxr**2*n<2**62
+                                  ^^^^^^^^^^^^^^^
+AssertionError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 122, in <module>
+    rows=[verify(Path(p)) for p in sys.argv[1:]]
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 111, in verify
+    b-=5000;margin=exact_psd(C,lens,b)
+                   ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 86, in exact_psd
+    maxr=int(abs(R).max());assert maxr**2*n<2**62
+                                  ^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,27 @@
+coverage 4 3 1 all physical NN pairs 128 weighted multiplier 17
+sector 0 dimension 1 b 1699900 blocks 1
+sector 1 dimension 12 b -210419 blocks 4
+sector 2 dimension 66 b -1348918 blocks 4
+sector 3 dimension 220 b -2065262 blocks 4
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 109, in verify
+    try:margin=exact_psd(C,lens,b)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 94, in exact_psd
+    assert margin>0,(n,b,margin)
+           ^^^^^^^^
+AssertionError: (128, -2639465, -53832366)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 122, in <module>
+    rows=[verify(Path(p)) for p in sys.argv[1:]]
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 111, in verify
+    b-=400;margin=exact_psd(C,lens,b)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 94, in exact_psd
+    assert margin>0,(n,b,margin)
+           ^^^^^^^^
+AssertionError: (128, -2639865, -58753652)

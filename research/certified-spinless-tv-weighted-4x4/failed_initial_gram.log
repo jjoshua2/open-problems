@@ -1,0 +1,25 @@
+coverage 4 3 1 all physical NN pairs 128 weighted multiplier 17
+/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py:59: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  D=diags(s,format='csr');assert (D@A[m,:][:,m]@D-A).nnz==0
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 109, in verify
+    try:margin=exact_psd(C,lens,b)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 94, in exact_psd
+    assert margin>0,(n,b,margin)
+           ^^^^^^^^
+AssertionError: (1, 1699900, 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 122, in <module>
+    rows=[verify(Path(p)) for p in sys.argv[1:]]
+          ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 111, in verify
+    b-=400;margin=exact_psd(C,lens,b)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_weighted/verify.py", line 94, in exact_psd
+    assert margin>0,(n,b,margin)
+           ^^^^^^^^
+AssertionError: (1, 1699500, -42963)
