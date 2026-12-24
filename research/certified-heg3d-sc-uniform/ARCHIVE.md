@@ -1,0 +1,1 @@
+Reassemble any split file with `cat FILE.part* > FILE`, then verify the SHA256 manifest. U4 selected witness only is archived; excluded numerical warm/optimizer checkpoint files are recorded in candidate manifest, not necessary for exact replay. Root exact U4 replay matched agent JSON byte-for-byte (221.96 s).

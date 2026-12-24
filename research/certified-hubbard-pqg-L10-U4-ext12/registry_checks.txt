@@ -1,0 +1,1 @@
+Live registry 64763394841865d1cabcd353e38e752e5e7ab99d, strongest actual 10×10 half-filled U4 floor -459747/500000 = -0.919494. Previous same-sector ext12 300-step candidate only -0.9439169439 (not certified); hash 95b9f618958314fcf3312bda591560b817238d663cd06955ccf128204ff13253.
