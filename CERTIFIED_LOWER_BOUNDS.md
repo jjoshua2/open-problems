@@ -432,3 +432,58 @@ All ten MAG k18_r7 rows retain their historical original independent estimates. 
 | Heisenberg/square_900_P | -337691/480000 S·S | -1013073/400 (Pauli) | SQ16-4S | ready |
 | Heisenberg/square_9216_O | -337691/480000 S·S | -16209168/625 (Pauli) | SQ16-4S | ready |
 | Heisenberg/square_9216_P | -337691/480000 S·S | -16209168/625 (Pauli) | SQ16-4S | ready |
+
+## SQ16-4S-v2 — improved four-spin shape expansion
+
+Extends the earlier 16-spin D4 certificate with arbitrary disjoint two-pair shapes. Complete [v2 witness, independent exact replay, historical checkpoint, finite mapping and dependencies](https://github.com/jjoshua2/open-problems/tree/c9c74f157211ccd1aa33254f9fc33f28f6289041/research/certified-square-spin-v2). All ten PSD blocks and the exact shape cancellation passed independently. New floor **−1123447/1600000 = −0.702154375 S·S/site**, improvement +0.0013685417; 48 finite entries strengthened, three open-degree-star bounds still strongest. Not an external best-known claim. Supersedes the corresponding SQ16-4S rows; those remain historical.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_100_P | -1123447/1600000 S·S | -1123447/4000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1024_O | -1123447/1600000 S·S | -8987576/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1024_P | -1123447/1600000 S·S | -8987576/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1296_O | -1123447/1600000 S·S | -90999207/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1296_P | -1123447/1600000 S·S | -90999207/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_144_O | -1123447/1600000 S·S | -10111023/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_144_P | -1123447/1600000 S·S | -10111023/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1600_O | -1123447/1600000 S·S | -1123447/250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1600_P | -1123447/1600000 S·S | -1123447/250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_16384_O | -1123447/1600000 S·S | -143801216/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_16_P | -1123447/1600000 S·S | -1123447/25000 (Pauli) | SQ16-4S-v2 | ED calibration |
+| Heisenberg/square_1936_O | -1123447/1600000 S·S | -135937087/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_1936_P | -1123447/1600000 S·S | -135937087/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_196_O | -1123447/1600000 S·S | -55048903/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_196_P | -1123447/1600000 S·S | -55048903/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_2116_O | -1123447/1600000 S·S | -594303463/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_2304_O | -1123447/1600000 S·S | -20222046/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_2304_P | -1123447/1600000 S·S | -20222046/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_2500_O | -1123447/1600000 S·S | -1123447/160 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_256_O | -1123447/1600000 S·S | -2246894/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_256_P | -1123447/1600000 S·S | -2246894/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_2704_O | -1123447/1600000 S·S | -189862543/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_2704_P | -1123447/1600000 S·S | -189862543/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_3136_P | -1123447/1600000 S·S | -55048903/6250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_324_O | -1123447/1600000 S·S | -90999207/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_324_P | -1123447/1600000 S·S | -90999207/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_3600_P | -1123447/1600000 S·S | -10111023/1000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_36_P | -1123447/1600000 S·S | -10111023/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_400_O | -1123447/1600000 S·S | -1123447/1000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_400_P | -1123447/1600000 S·S | -1123447/1000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_4096_O | -1123447/1600000 S·S | -35950304/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_4096_P | -1123447/1600000 S·S | -35950304/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_484_O | -1123447/1600000 S·S | -135937087/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_484_P | -1123447/1600000 S·S | -135937087/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_5184_P | -1123447/1600000 S·S | -90999207/6250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_576_O | -1123447/1600000 S·S | -10111023/6250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_576_P | -1123447/1600000 S·S | -10111023/6250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_6400_P | -1123447/1600000 S·S | -2246894/125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_64_P | -1123447/1600000 S·S | -1123447/6250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_676_O | -1123447/1600000 S·S | -189862543/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_676_P | -1123447/1600000 S·S | -189862543/100000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_7744_P | -1123447/1600000 S·S | -135937087/6250 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_784_O | -1123447/1600000 S·S | -55048903/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_784_P | -1123447/1600000 S·S | -55048903/25000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_900_O | -1123447/1600000 S·S | -10111023/4000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_900_P | -1123447/1600000 S·S | -10111023/4000 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_9216_O | -1123447/1600000 S·S | -80888184/3125 (Pauli) | SQ16-4S-v2 | ready |
+| Heisenberg/square_9216_P | -1123447/1600000 S·S | -80888184/3125 (Pauli) | SQ16-4S-v2 | ready |
