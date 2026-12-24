@@ -1,17 +1,21 @@
-# Proved upper bounds for 2D magnets from strips joined by gates
+# Proved upper bounds for 2D lattice models from strips joined by gates
 
-Trial states for infinite lattices: identical infinite matrix-product strips, joined across every seam by small orthogonal gates.
-Energies are per site, S.S units, J = 1.
+Trial states: identical matrix-product strips, joined across every seam by small orthogonal gates. Energies are per site; magnets in S.S units with J = 1,
+the Hubbard model with t = 1.
 
 | lattice | bound | status |
 |---|---|---|
 | kagome | **e_0 <= -0.43394** | proved by `kagome/run.py` in about 7 minutes on one core (0.9 GB) |
+| Hubbard 8x8, periodic, U = 8, 28 + 28 electrons | **e_0 <= -0.7131** | proved by `hubbard-8x8/run.py` in about 4.5 minutes on one core (1.2 GB) |
 | square | about -0.6670 (8 rows, 512 states) | floating point only, not proved |
 
-The last run of the program gave -0.433971 with an error allowance of 3e-7 (437 s, 0.85 GB).
+The last run of the kagome program gave -0.433971 with an error allowance of 3e-7 (437 s, 0.85 GB).
 
 For comparison (24 December 2026, Left to Solve): kagome mark -0.4332, best waiting claim we found -0.433871 (#296279). Square mark -0.668047, best
 waiting claims about -0.66682. The square result would beat those claims but not the mark, so it was not turned into a proof.
+
+8x8 Hubbard, same day: best waiting ceilings -0.69103 (#355714) and -0.6878 (#349888), best waiting floor -0.84157 (#348697). Simulations give about -0.767.
+The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error allowance 7.5e-7.
 
 ## Files
 
@@ -20,6 +24,10 @@ waiting claims about -0.66682. The square result would beat those claims but not
   of any gate circuit and the fit of the edge couplings, `loop3.py` the self-consistent loop, `cert.py` the proof code, `build.py`
   writes `run.py`, `full.py` growth from nothing, `indep.py` compares the proof code with the older Sz-only code (`u1.py`, `dens.py`).
   `kagome_couplings.pkl` holds the fitted numbers. These are working scripts with paths of the machine they ran on.
+* `hubbard-8x8/`: the Left to Solve submission. `README.md` there holds the proof.
+* `hubbard-search/`: `part1.py` to `part5.py` are the parts of `run.py`, joined by `build.py` with the stored numbers. `offline/` holds the PyTorch programs that
+  found the gates and couplings (`offline/v2/` is the last loop). `tests/` holds the checks named in the entry's README. `sched.py` times a search plan.
+  `row8.py` is an experiment with strips of eight rows.
 * `square/`: the square-lattice search (Sz-conserving), with its couplings `M8.pkl`.
 
 ## What mattered
@@ -35,3 +43,18 @@ waiting claims about -0.66682. The square result would beat those claims but not
 
 Strips of 5 or 6 rows (-0.4324 and -0.4315 at about 1050 states, against -0.4337 for 4 rows, before relaxation), three-spin gates on the triangles next to
 the seam (no gain), gates that break spin symmetry on the square lattice (no gain).
+
+## Hubbard 8x8
+
+The strip is four rows high and closed to a ring of eight, with 28 electrons and total spin zero. It is symmetric under the half turn (site k to 31-k), so only
+half of it is stored and searched. That makes the search four times faster.
+
+| multiplets on a bond | energy per site |
+|---|---|
+| 800 | -0.7040 |
+| 1600 | -0.7095 |
+| 3200 | -0.7132 |
+
+The limit of this form is about -0.7165. The other 0.05 is lost at the two seams. A second layer of gates gained 0.0003, and electron numbers that differ between
+the strips gained nothing. Strips of eight rows (one state for the whole torus, two gate layers fewer) reached -0.7149 with 1894 multiplets, but a proof needs joint
+densities of both edges, which is too slow for ten minutes.
