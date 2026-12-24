@@ -23,6 +23,7 @@ Official verifier code, op-verify 1 (qrec_verify v1.14.3) (molecule.evaluate thr
 (This run read an earlier file of the same state. The entry file carries the same function in a form with less rounding; log|psi| of the two agrees to 1e-13 up to a constant.)
 Gate kinetic_paths repeated on this entry's file, loaded the official way (exported), 256 other samples, error bar expected for the full budget:
   kinetic_paths: pass=True - reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 9.59e-06); mean 15.62016220 vs 15.62016118, gap 1.02e-06 (limit 4.16e-05: 0.1 of the error bar 2.59e-04)
+Pooled (inverse variance): E/atom = -0.5636354 +/- 0.0000628 Ha, 26624 samples
 op_verify.py logpsi-check:
 {
  "n": 16,
