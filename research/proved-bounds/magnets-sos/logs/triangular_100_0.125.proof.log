@@ -1,0 +1,3 @@
+triangular_100_0.125: value -0.535940113, remainder costs 1.5e-05, rounding 1.7e-11, traces [np.float64(1323.3), np.float64(185.2), np.float64(102.1), np.float64(6091.9)]
+PROVED triangular_100_0.125 100 sites: energy per site >= -0.5359550   before -0.53498, best energy -0.510721, gap 4.94%   (least eigenvalues ['-9.7e-18', '-1.8e-18', '-1.0e-18', '-2.5e-19'])
+peak memory 0.9 GB

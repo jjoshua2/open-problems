@@ -1,0 +1,6 @@
+205514 entry classes, 122904 linked, 54 equalities linked
+236870 moments reduced to 20723 (803 combinations), 35 equalities; 351 more entries are free
+    20      44s energy -0.5351908 dual -0.5325655 floor -0.7032534 step 1.98e-01 primal 8.6e-04 least -1.5e-04 rho 4.0e-04 rejected 0
+    40      95s energy -0.5343628 dual -0.5322287 floor -0.6676542 step 1.49e-01 primal 6.5e-04 least -1.2e-04 rho 4.0e-04 rejected 0
+    17      45s energy -0.5330208 dual -0.5320383 floor -0.6476920 step 2.70e-01 primal 1.2e-03 least -1.0e-04 rho 1.0e-04 rejected 0
+stopped by hand: the estimate says it cannot beat the old floor -0.551301

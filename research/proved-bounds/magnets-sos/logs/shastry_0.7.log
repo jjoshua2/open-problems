@@ -1,0 +1,12 @@
+89961 moments reduced to 13547, 15 equalities
+shastry_0.7 blocks [220, 105, 72, 104] momenta 10 set up in 7 s
+   100      31s energy -0.4060251 dual -0.3887841 step 2.33e-01 primal 1.2e-03 dual 3.1e-02 rho 3.0e-03 rejected 0
+   100      31s energy -0.4135690 dual -0.4063015 step 1.57e-01 primal 7.3e-04 dual 9.2e-03 rho 1.0e-03 rejected 0
+   200      61s energy -0.4144496 dual -0.4104962 step 8.49e-02 primal 3.7e-04 dual 3.0e-03 rho 1.0e-03 rejected 0
+   250      73s energy -0.4146729 dual -0.4114436 step 6.91e-02 primal 3.0e-04 dual 1.8e-03 rho 1.0e-03 rejected 0
+polished on the search momenta: value -0.41687411268465857 floor -0.4185217910394148 119 s
+89961 moments reduced to 13547, 15 equalities
+fine momenta 22 value at the start -0.4168741119218647 floor -0.42410891519471794
+fine momenta: value -0.4168938999584886 floor -0.4201061999203394 8 s
+fine momenta: value -0.41689773470936087 floor -0.4192361895293297 17 s
+fine momenta: value -0.4169010348700935 floor -0.4188583507393427 25 s

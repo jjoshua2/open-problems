@@ -1,0 +1,13 @@
+strip4x8_0-1 101924 moments, 41995 variables, blocks [133, 47, 34, 40] set up in 22 s
+   100      32s energy -0.3012004 dual -0.1729188 floor -5.1811197 step 2.79e-01 primal 2.6e-03 dual 5.5e-01 rho 1.5e-02 rejected 0
+   100      29s energy -0.5157213 dual -0.3619361 floor -3.9565006 step 3.97e-01 primal 1.6e-03 dual 2.3e-01 rho 5.0e-03 rejected 0
+   120      34s energy -0.6242076 dual -0.6155666 floor -1.5531326 step 2.70e-01 primal 7.2e-04 dual 1.9e-02 rho 1.5e-03 rejected 0
+   150      33s energy -0.6272472 dual -0.6260400 floor -0.6452463 step 1.16e-01 primal 2.9e-04 dual 8.5e-04 rho 5.0e-04 rejected 0
+strip4x8_0-1 proved -0.632327764 per site, mismatch 5.67e-03 positivity 1.51e-10 rounding 1.28e-10
+time 160 s
+strip4x8_1-5 101924 moments, 42045 variables, blocks [133, 47, 34, 40] set up in 10 s
+    60      12s energy -0.5546531 dual -0.5021079 floor -1.4014063 step 2.85e-01 primal 8.4e-04 dual 8.6e-02 rho 5.0e-03 rejected 0
+   100      22s energy -0.5681250 dual -0.5663559 floor -0.6472622 step 6.97e-02 primal 2.0e-04 dual 3.8e-03 rho 1.5e-03 rejected 0
+   150      31s energy -0.5676903 dual -0.5663678 floor -0.5710701 step 3.79e-02 primal 1.1e-04 dual 2.3e-04 rho 5.0e-04 rejected 0
+strip4x8_1-5 proved -0.567154230 per site, mismatch 7.11e-04 positivity 2.85e-10 rounding 9.60e-11
+time 85 s

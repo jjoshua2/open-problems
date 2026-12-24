@@ -1,0 +1,12 @@
+730062 moments reduced to 208059, 1 equalities
+triangular_100_0.125 blocks [259, 60, 51, 59] momenta 14 set up in 200 s
+   100      74s energy -0.2504033 dual -0.0794678 step 2.49e-01 primal 3.4e-03 dual 7.7e-01 rho 3.0e-02 rejected 0
+   200     137s energy -0.3962031 dual -0.1986276 step 1.72e-01 primal 1.5e-03 dual 4.5e-01 rho 3.0e-02 rejected 0
+   230     161s energy -0.4305667 dual -0.2262047 step 1.57e-01 primal 1.2e-03 dual 4.1e-01 rho 3.0e-02 rejected 0
+   100      64s energy -0.5244631 dual -0.4798771 step 1.54e-01 primal 8.9e-04 dual 5.4e-02 rho 1.0e-02 rejected 0
+   140      92s energy -0.5311519 dual -0.5085517 step 9.93e-02 primal 5.6e-04 dual 2.5e-02 rho 1.0e-02 rejected 0
+   100      75s energy -0.5359841 dual -0.5323341 step 6.22e-02 primal 3.3e-04 dual 2.9e-03 rho 3.0e-03 rejected 0
+   110      84s energy -0.5354353 dual -0.5338092 step 5.75e-02 primal 3.1e-04 dual 4.0e-03 rho 3.0e-03 rejected 0
+polished on the search momenta: value -0.5370618523165082 floor -0.5370630767989997 571 s
+triangular_100_0.125: value -0.537061852, remainder costs 1.7e-05, rounding 1.8e-11, traces [np.float64(1323.3), np.float64(185.2), np.float64(102.1), np.float64(6091.9)]
+PROVED triangular_100_0.125 100 sites: energy per site >= -0.5370813   before -0.53498, best energy -0.510721, gap 5.16%   (least eigenvalues ['-9.2e-10', '-7.3e-10', '-2.0e-10', '-2.2e-10'])

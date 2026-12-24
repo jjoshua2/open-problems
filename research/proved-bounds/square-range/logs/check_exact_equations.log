@@ -1,0 +1,6 @@
+block 0: 5 entries compared, 1 nonzero, largest difference 3.7e-16
+block 1: 5 entries compared, 4 nonzero, largest difference 7.2e-16
+block 2: 5 entries compared, 5 nonzero, largest difference 3.6e-16
+block 3: 5 entries compared, 5 nonzero, largest difference 4.8e-15
+energy per site -0.5286202094621786 -0.5286202094621789
+51 stationarity equations hold; all passed

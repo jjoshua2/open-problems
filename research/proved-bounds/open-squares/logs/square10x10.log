@@ -1,0 +1,13 @@
+square10x10_4-5 271062 moments, 264067 variables, blocks [818, 360, 203, 91] set up in 64 s
+   100     156s energy -0.5281614 dual -0.4829154 floor -2.0282194 step 3.72e-01 primal 1.8e-03 dual 4.3e-02 rho 2.4e-03 rejected 0
+   100     171s energy -0.5460933 dual -0.5367004 floor -0.7767973 step 1.93e-01 primal 6.9e-04 dual 4.4e-03 rho 8.0e-04 rejected 0
+   120     162s energy -0.5457082 dual -0.5430666 floor -0.5528171 step 9.03e-02 primal 3.1e-04 dual 2.2e-04 rho 2.4e-04 rejected 0
+   150     217s energy -0.5456456 dual -0.5430296 floor -0.5453818 step 8.01e-02 primal 2.7e-04 dual 5.9e-05 rho 8.0e-05 rejected 0
+square10x10_4-5 proved -0.543446277 per site, mismatch 2.52e-04 positivity 5.72e-10 rounding 6.96e-12
+time 831 s
+square10x10_7-10 271062 moments, 264067 variables, blocks [818, 360, 203, 91] set up in 47 s
+    60     104s energy -0.5002942 dual -0.5001754 floor -0.7077249 step 2.33e-01 primal 8.5e-04 dual 6.5e-03 rho 8.0e-04 rejected 0
+   100     130s energy -0.5023482 dual -0.5005539 floor -0.5070229 step 1.03e-01 primal 3.9e-04 dual 3.8e-04 rho 2.4e-04 rejected 0
+   150     188s energy -0.5022603 dual -0.5004514 floor -0.5018008 step 8.38e-02 primal 3.1e-04 dual 6.0e-05 rho 8.0e-05 rejected 0
+square10x10_7-10 proved -0.500671054 per site, mismatch 1.16e-04 positivity 5.70e-10 rounding 7.10e-12
+time 517 s

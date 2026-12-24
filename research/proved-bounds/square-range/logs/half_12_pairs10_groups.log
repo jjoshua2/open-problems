@@ -1,0 +1,34 @@
+block kind 0: 187 operators, 159661 classes, 3302827 terms
+block kind 0: 25 operators, 3113 classes, 15971 terms
+block kind 0: 18 operators, 1642 classes, 3158 terms
+block kind 1: 22 operators, 2399 classes, 157597 terms
+keys 218818 width 10 34.77544450759888
+166826 entry classes, 96267 linked, 54 equalities linked
+218818 moments reduced to 7777 (789 combinations), 35 equalities; 242 more entries are free
+setup 90.07542943954468 [187, 25, 18, 22] 187 206 0.665883 vars 7776 lu 804391
+   100      38s energy -0.4186191 dual -0.3118062 floor -0.8918467 step 1.64e-01 primal 2.1e-03 least -1.4e-02 rho 3.0e-02 rejected 0
+   200      82s energy -0.4584439 dual -0.4110477 floor -0.7435142 step 7.52e-02 primal 7.9e-04 least -7.3e-03 rho 3.0e-02 rejected 0
+   250     106s energy -0.4682191 dual -0.4261064 floor -0.7172581 step 6.22e-02 primal 6.2e-04 least -6.5e-03 rho 3.0e-02 rejected 0
+   100      47s energy -0.4957648 dual -0.4677557 floor -0.6322331 step 9.11e-02 primal 7.2e-04 least -2.8e-03 rho 1.0e-02 rejected 0
+   200      92s energy -0.5030448 dual -0.4881315 floor -0.5930097 step 5.19e-02 primal 3.7e-04 least -1.4e-03 rho 1.0e-02 rejected 0
+   300     127s energy -0.5057625 dual -0.4952935 floor -0.5730852 step 3.43e-02 primal 2.3e-04 least -8.1e-04 rho 1.0e-02 rejected 0
+   100      35s energy -0.5076837 dual -0.5041379 floor -0.5431083 step 4.34e-02 primal 2.7e-04 least -2.2e-04 rho 3.0e-03 rejected 0
+   200      69s energy -0.5081237 dual -0.5061951 floor -0.5282767 step 2.23e-02 primal 1.4e-04 least -1.1e-04 rho 3.0e-03 rejected 0
+   300     105s energy -0.5081827 dual -0.5070328 floor -0.5207565 step 1.45e-02 primal 8.9e-05 least -6.9e-05 rho 3.0e-03 rejected 0
+   400     138s energy -0.5081916 dual -0.5073339 floor -0.5169463 step 1.11e-02 primal 6.8e-05 least -4.9e-05 rho 3.0e-03 rejected 0
+   100      38s energy -0.5082870 dual -0.5075356 floor -0.5126678 step 1.75e-02 primal 1.1e-04 least -2.6e-05 rho 1.0e-03 rejected 0
+   200      75s energy -0.5082726 dual -0.5076112 floor -0.5109470 step 1.32e-02 primal 7.9e-05 least -1.7e-05 rho 1.0e-03 rejected 0
+   300     109s energy -0.5082847 dual -0.5076332 floor -0.5101841 step 1.09e-02 primal 6.5e-05 least -1.3e-05 rho 1.0e-03 rejected 0
+   400     144s energy -0.5082846 dual -0.5076483 floor -0.5098243 step 9.74e-03 primal 5.8e-05 least -1.1e-05 rho 1.0e-03 rejected 0
+12 floor -0.5098242680643711 least [-1.11894855e-05 -2.80989363e-06 -7.36700512e-07 -1.58890995e-06]
+14 floor -0.6516829103543638 least [-5.76898887e-05 -5.44109171e-03 -7.36700512e-07 -3.22297009e-03]
+16 floor -0.810665367431466 least [-8.24484958e-05 -1.16877316e-02 -7.36700512e-07 -1.70746239e-03]
+20 floor -1.1718009766892044 least [-4.76251070e-05 -2.64789372e-02 -7.36700512e-07 -2.62050493e-03]
+24 floor -1.6199421100516158 least [-8.24484958e-05 -4.41904407e-02 -7.36700512e-07 -3.05131036e-03]
+polished (np.float64(-0.5084814121439787), array([-2.94535852e-06, -3.18980899e-06, -2.57219695e-07, -8.38891547e-07])) 627.1450536251068
+12 floor -0.5084814121439787 least [-2.94535852e-06 -3.18980899e-06 -2.57219695e-07 -8.38891547e-07]
+14 floor -0.6515398077359453 least [-5.66515497e-05 -5.43556254e-03 -2.57219695e-07 -3.22302344e-03]
+16 floor -0.8105066801220688 least [-8.13176302e-05 -1.16822712e-02 -2.57219695e-07 -1.70724656e-03]
+20 floor -1.1716280280280644 least [-4.63957826e-05 -2.64736429e-02 -2.57219695e-07 -2.62042780e-03]
+24 floor -1.6197924552535283 least [-8.13176302e-05 -4.41853417e-02 -2.57219695e-07 -3.05131356e-03]
+GB 0.633844

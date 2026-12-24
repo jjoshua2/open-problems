@@ -1,0 +1,12 @@
+pyro32b pyrochlore((2,2,2)) sites 32 point group 48 distances [np.float64(0.0), np.float64(2.0), np.float64(6.0), np.float64(8.0), np.float64(10.0), np.float64(16.0)]
+blocks [224, 109, 76, 108]
+block kind 0: 224 operators, 4589 entries of 401408, 20957 terms, 8 translations
+block kind 0: 109 operators, 1179 entries of 95048, 2347 terms, 8 translations
+block kind 0: 76 operators, 664 entries of 46208, 1155 terms, 8 translations
+block kind 1: 108 operators, 1170 entries of 93312, 44422 terms, 8 translations
+12960 moments reduced to 2705, 0 equalities
+set up 9 s
+   200      25s energy -0.5449090 dual -0.5354417 step 1.76e-01 primal 6.7e-04 dual 5.1e-03 rho 1.0e-03 rejected 0
+   400      46s energy -0.5403867 dual -0.5359290 step 7.61e-02 primal 2.9e-04 dual 1.7e-03 rho 1.0e-03 rejected 0
+   600      62s energy -0.5389341 dual -0.5358485 step 5.49e-02 primal 2.1e-04 dual 6.4e-04 rho 1.0e-03 rejected 0
+SURVEY pyro32b | pyrochlore((2,2,2)) | pairs=99,triples=8,hang=3,fours=2,chiral=6,local=99,odd=6 | 1 | blocks [224, 109, 76, 108] | variables 2705 | primal -0.538934 dual -0.535848 floor -1.997591 | 74 s 0.17 GB
