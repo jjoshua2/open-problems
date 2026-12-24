@@ -1,0 +1,5 @@
+Instance Hchain/chain_4_O_R10_none state: free-atom 1s determinants + pair factor a=-0.8 L=1.5
+Fresh direct own sampling: E/atom = -0.5000020312 +/- 3.897e-07 Ha (6144000 configs, 4096 chains, chain-mean SE, acceptance 0.998, seed 20261224)
+Listed variational FermiNet: -0.4999977(6) Ha/atom; margin 4.33 uHa/atom.
+Analytic local energy vs finite-difference: max diff 1.3e-6 Ha total, 64 configs.
+No full verifier score run; maintainer re-measurement decides.
