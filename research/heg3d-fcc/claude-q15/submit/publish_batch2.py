@@ -5,7 +5,7 @@ The step for the page of pull request #220 changes it only when the GPU version 
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch2/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script or takes files that were prepared earlier, fetched at a fixed commit.
-Needs git, gh, Python 3.11 or later with venv, and 8 GB of disk for building the J1-J2 files. Files go to the folder publish-batch2 in the current directory."""
+Needs git, gh, Python 3.11 or later with venv, and 4.5 GB of disk for building the J1-J2 files. Files go to the folder publish-batch2 in the current directory."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse as U, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch2")
 HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
@@ -114,7 +114,7 @@ def j1j2():
         return
     clean("v2026.12-j1j2-su2-dmrg", [e["asset"] for e in E]); d = f"{W}/j1j2"; py = sys.executable
     if need:      # build and upload what is missing; the packed states of the other entries are not fetched
-        if shutil.disk_usage(W).free < 8e9: raise Stop("this step needs 8 GB of free disk")
+        if shutil.disk_usage(W).free < 4.5e9: raise Stop(f"this step needs 4.5 GB of free disk, and {shutil.disk_usage(W).free / 1e9:.1f} GB are free here")
         py = W + "/venv/bin/python"; run = lambda *c: subprocess.run(c, check=True); git = lambda *c: run("git", "-C", d, *c)
         if not os.path.isdir(d + "/.git"): run("git", "init", "-q", d); git("remote", "add", "origin", f"https://github.com/{R}")
         git("sparse-checkout", "set", "--no-cone", "/finish.py", "/build.py", "/entries.json", *(f"/packed/{e['packed']}/" for e in need))
@@ -192,7 +192,7 @@ if __name__ == "__main__":
     if sys.version_info < (3, 11): bad.append("it needs Python 3.11 or later")
     if not (shutil.which("git") and shutil.which("gh")): bad.append("git and gh must be installed")
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
-    if shutil.disk_usage(".").free < 1e9: bad.append("it needs 8 GB of free disk")
+    if shutil.disk_usage(".").free < 1e9: bad.append("it needs 4.5 GB of free disk")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []; skipped = []
     for i, (key, src, what, do) in enumerate(STEPS, 1):
