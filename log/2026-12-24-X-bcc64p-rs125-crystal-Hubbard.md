@@ -42,3 +42,11 @@ SR from Dula (train2.py) in-sample, 32 chains x 8 draws, chain SE: round 1 -6234
 Added crys64_3b.py: per-electron capped three-body term (2 tanh(w_i/2), vector + l=2 tensor neighbour sums, widths 0.48-1.35 rs, bounded scalar on 4 G shells), 64 params. With the 3-body parameters at zero it reproduces the 2-body logpsi and local energy exactly. train3.py adds THREE=1, COLNORM=1 and PCAP. Not trained yet.
 
 No fresh VMC, crowding checks, packaging or verifier. Outcome: unresolved, still open. Branch @ 62ee8ed.
+
+## Checkpoint 4, 2026-12-24 10:19 ET (Hubbard): 2-body plateau ~-6236, crowded oddity diagnosed, 3-body SR launched
+
+2-body SR from Dula, in-sample chain SE: r3 -6237.66 +- 2.00, r4 -6238.25 +- 2.43, r5 -6236.66 +- 2.00, r6 -6234.88 +- 2.29 uHa/e. Plateau near -6236, about 7 above listed -6243.09(3).
+
+The -3.2e6 uHa/e value on a random 0.15-box draw is an unthermalized cluster, not a bug: min pair distance 2.8 bohr, clusters up to 52 electrons, log|psi| ~ -9700 vs ~ +650 on the crystal; the value is kinetic (T ~ -3.5e6, V ~ +3.6e5). Our logpsi matches PR #250 state.py there to 1.4e-12, the state is antisymmetric, and the pair node is present. Thermalized MH chains (round-4 state, 8 chains): compressed start stays at -6224..-6256; crowd0.3 recovers by sweep ~210 (mean -6234.0 over sweeps 220-300); crowd0.15 needs ~360 sweeps (mean -6239.2 after recovery). All end in the same crystal distribution.
+
+Capped 3-body SR launched from the round-4 state after fixing a parameter-unpacking bug in train3.py; no 3-body round finished yet. No fresh 64-chain VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 3ca0583c.
