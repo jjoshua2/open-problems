@@ -1,0 +1,44 @@
+t2_onlyE0 dict(spec=base(2)+E0()) moments 7716 eqs 30 blocks [38, 27, 37, 8] setup 4s
+   250       4s energy -0.5169772 dual -0.5029024 floor -0.8701289 step 3.44e-02 primal 4.2e-04 dual 2.1e-02 rho 3.0e-02 rejected 0
+   300       5s energy -0.5184669 dual -0.5172160 floor -0.5223228 step 6.79e-03 primal 7.8e-05 dual 5.6e-04 rho 1.0e-02 rejected 0
+   300       6s energy -0.5181430 dual -0.5171377 floor -0.5176744 step 5.07e-03 primal 5.8e-05 dual 6.8e-05 rho 3.0e-03 rejected 0
+   200       4s energy -0.5181079 dual -0.5171021 floor -0.5173785 step 4.89e-03 primal 5.6e-05 dual 2.0e-05 rho 1.0e-03 rejected 0
+t2_onlyE0	J2=1/2 L=6	dict(spec=base(2)+E0())	moments 7716	eqs 30	blocks [38, 27, 37, 8]	floor -0.517120	primal -0.518108	0.018 s/step	setup 4s	total 27s	0.16 GB
+t2_none dict(spec=base(2)) moments 2566 eqs 16 blocks [38, 27, 37] setup 3s
+   250       3s energy -0.5194198 dual -0.5155488 floor -0.5951978 step 1.56e-02 primal 2.9e-04 dual 4.6e-03 rho 3.0e-02 rejected 0
+   300       3s energy -0.5190445 dual -0.5185596 floor -0.5213011 step 3.23e-03 primal 5.8e-05 dual 2.4e-04 rho 1.0e-02 rejected 0
+   300       3s energy -0.5189544 dual -0.5185944 floor -0.5195235 step 2.38e-03 primal 4.2e-05 dual 3.7e-05 rho 3.0e-03 rejected 0
+   200       2s energy -0.5189384 dual -0.5186014 floor -0.5188529 step 2.15e-03 primal 3.8e-05 dual 9.6e-06 rho 1.0e-03 rejected 0
+t2_none	J2=1/2 L=6	dict(spec=base(2))	moments 2566	eqs 16	blocks [38, 27, 37]	floor -0.518612	primal -0.518938	0.011 s/step	setup 3s	total 17s	0.12 GB
+t2_E0far dict(spec=base(2)+E0(A,2)) moments 21572 eqs 54 blocks [38, 27, 37, 23] setup 39s
+   250      35s energy -0.4924057 dual -0.4430196 floor -2.2361543 step 7.35e-02 primal 7.1e-04 dual 7.2e-02 rho 3.0e-02 rejected 0
+   300      40s energy -0.5185465 dual -0.5131635 floor -0.8814440 step 1.97e-02 primal 1.5e-04 dual 4.1e-03 rho 1.0e-02 rejected 0
+   300      38s energy -0.5187317 dual -0.5166454 floor -0.5461648 step 9.66e-03 primal 7.0e-05 dual 2.6e-04 rho 3.0e-03 rejected 0
+   200      23s energy -0.5186753 dual -0.5168244 floor -0.5248540 step 8.96e-03 primal 6.5e-05 dual 7.3e-05 rho 1.0e-03 rejected 0
+t2_E0far	J2=1/2 L=6	dict(spec=base(2)+E0(A,2))	moments 21572	eqs 54	blocks [38, 27, 37, 23]	floor -0.517375	primal -0.518675	0.129 s/step	setup 39s	total 211s	1.07 GB
+t2_E0q dict(spec=base(2)+E0(2,2,2)) moments 23363 eqs 34 blocks [38, 27, 37, 11] setup 34s
+   250      19s energy -0.5072106 dual -0.4703514 floor -2.7245343 step 4.98e-02 primal 5.1e-04 dual 7.0e-02 rho 3.0e-02 rejected 0
+   300      23s energy -0.5182348 dual -0.5162227 floor -0.5783797 step 8.85e-03 primal 7.4e-05 dual 2.3e-03 rho 1.0e-02 rejected 0
+   300      23s energy -0.5180412 dual -0.5166157 floor -0.5395224 step 7.30e-03 primal 6.0e-05 dual 6.5e-04 rho 3.0e-03 rejected 0
+   200      14s energy -0.5179410 dual -0.5166853 floor -0.5252184 step 8.28e-03 primal 6.7e-05 dual 3.0e-04 rho 1.0e-03 rejected 0
+t2_E0q	J2=1/2 L=6	dict(spec=base(2)+E0(2,2,2))	moments 23363	eqs 34	blocks [38, 27, 37, 11]	floor -0.517272	primal -0.517941	0.076 s/step	setup 34s	total 134s	1.03 GB
+Can't expand MemType 0: jcol 31831
+Traceback (most recent call last):
+  File "/home/user/open-problems/research/proved-bounds/squares/trials/stronger/trial.py", line 26, in <module>
+    main(sys.argv[1],sys.argv[2],int(sys.argv[3]),eval(sys.argv[4]),text=sys.argv[4],**kw)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/open-problems/research/proved-bounds/squares/trials/stronger/trial.py", line 9, in main
+    S=solve.Solver(P); t1=time.time()
+  File "/home/user/open-problems/research/proved-bounds/squares/trials/stronger/solve.py", line 44, in __init__
+    self.lu = sla.splu(M + 1e-9 * sp.identity(self.m, format="csc"), permc_spec="MMD_AT_PLUS_A", diag_pivot_thresh=0,
+              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       options=dict(SymmetricMode=True))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py", line 444, in splu
+    return _superlu.gstrf(N, A.nnz, A.data, indices, indptr,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          csc_construct_func=csc_construct_func,
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          ilu=False, options=_options)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemError: gstrf was called with invalid arguments

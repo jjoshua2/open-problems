@@ -1,0 +1,6 @@
+s_loc|dict(spec=base(5)+E0())
+f_q01c|mk(5,q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4))|dict(plan=((3e-2,200),(1e-2,300),(3e-3,500),(1e-3,400)))
+f_q0A|mk(5,chi=5,q0=(5,lambda d:d[1]==1 and d[2]<=2))|dict(plan=((3e-2,200),(1e-2,300),(3e-3,500),(1e-3,400)))
+s_nn5|mk()
+s_nn5col|mk((8,lambda d:d[0]==1 and d[2]<=5 or d[2]==4))
+s_nn10|mk(nn(10))

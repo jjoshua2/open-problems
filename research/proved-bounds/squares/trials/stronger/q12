@@ -1,0 +1,6 @@
+k_base|mk(2)
+h_light|mk(nn(5),q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4))|dict(plan=((3e-2,150),(1e-2,300),(3e-3,400),(1e-3,300)),polish=150)
+h_noq0|mk(nn(5),q1=has(SQ,L4,T4,Z4))|dict(plan=((3e-2,150),(1e-2,300),(3e-3,400),(1e-3,300)),polish=150)
+k_L4|mk(2,q1=has(SQ,L4))
+k_T4|mk(2,q1=has(SQ,T4))
+k_Z4|mk(2,q1=has(SQ,Z4))

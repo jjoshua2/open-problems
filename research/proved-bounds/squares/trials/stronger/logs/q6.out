@@ -1,0 +1,6 @@
+d_full5 dict(spec=base(5)+E0(A,2)) moments 43851 32984 eqs 67 blocks [142, 63, 37, 23] setup 9s
+   250      24s energy -0.4795777 dual -0.4330020 floor -2.0608870 step 6.77e-02 primal 6.3e-04 dual 6.9e-02 rho 3.0e-02 rejected 0
+   400      38s energy -0.5113510 dual -0.5089146 floor -0.7358393 step 1.16e-02 primal 7.9e-05 dual 2.5e-03 rho 1.0e-02 rejected 0
+   600      55s energy -0.5114821 dual -0.5111445 floor -0.5158949 step 3.04e-03 primal 2.0e-05 dual 5.7e-05 rho 3.0e-03 rejected 0
+  1000      92s energy -0.5114088 dual -0.5111618 floor -0.5114398 step 2.06e-03 primal 1.4e-05 dual 5.1e-06 rho 1.0e-03 rejected 0
+d_full5	J2=1/2 L=6	dict(spec=base(5)+E0(A,2))	moments 43851>32984	eqs 67	blocks [142, 63, 37, 23]	floor -0.511169	primal -0.511409	0.093 s/step	setup 9s	total 233s	0.41 GB

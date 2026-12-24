@@ -1,0 +1,51 @@
+k_BENT mk(2,q1=has(SQ,BENT)) moments 34530 12677 eqs 39 blocks [86, 27, 19, 23] setup 10s
+   250       8s energy -0.4910464 dual -0.4446723 floor -2.1528062 step 7.09e-02 primal 6.8e-04 dual 6.8e-02 rho 3.0e-02 rejected 0
+   400      12s energy -0.5161563 dual -0.5132312 floor -0.6998224 step 1.29e-02 primal 9.5e-05 dual 2.5e-03 rho 1.0e-02 rejected 0
+   600      18s energy -0.5161779 dual -0.5153947 floor -0.5357177 step 5.59e-03 primal 4.0e-05 dual 1.5e-04 rho 3.0e-03 rejected 0
+  1000      31s energy -0.5160763 dual -0.5154594 floor -0.5162123 step 4.23e-03 primal 3.0e-05 dual 5.9e-06 rho 1.0e-03 rejected 0
+proof k_BENT -0.5154819461824065 {'value': np.float64(-0.5154631903033289), 'mismatch': np.float64(1.8736414801182245e-05), 'positivity': np.float64(3.581409114272052e-10), 'rounding': np.float64(3.6898364231933667e-10)}
+k_BENT	J2=1/2 L=6	mk(2,q1=has(SQ,BENT))	moments 34530>12677	eqs 39	blocks [86, 27, 19, 23]	floor -0.515482	proved -0.515482	dual -0.515459	primal -0.516076	0.030 s/step	setup 10s	total 84s	0.20 GB
+k_PAR mk(2,q1=has(SQ,PAR,SHIFT)) moments 42704 16603 eqs 42 blocks [98, 27, 19, 23] setup 15s
+   250       9s energy -0.4900723 dual -0.4387245 floor -2.3235831 step 7.38e-02 primal 7.1e-04 dual 7.2e-02 rho 3.0e-02 rejected 0
+   400      15s energy -0.5167040 dual -0.5132995 floor -0.7416210 step 1.40e-02 primal 1.0e-04 dual 2.7e-03 rho 1.0e-02 rejected 0
+   600      23s energy -0.5167739 dual -0.5159491 floor -0.5344778 step 6.11e-03 primal 4.3e-05 dual 1.7e-04 rho 3.0e-03 rejected 0
+  1000      43s energy -0.5166979 dual -0.5160314 floor -0.5179915 step 4.54e-03 primal 3.1e-05 dual 1.2e-05 rho 1.0e-03 rejected 0
+proof k_PAR -0.5161668370635548 {'value': np.float64(-0.5160527179107031), 'mismatch': np.float64(0.0001140044968013534), 'positivity': np.float64(4.3309906461842903e-10), 'rounding': np.float64(2.1779360191881323e-10)}
+k_PAR	J2=1/2 L=6	mk(2,q1=has(SQ,PAR,SHIFT))	moments 42704>16603	eqs 42	blocks [98, 27, 19, 23]	floor -0.516167	proved -0.516167	dual -0.516031	primal -0.516698	0.040 s/step	setup 15s	total 115s	0.24 GB
+k_DIA mk(2,q1=has(SQ,DIA),q0=has(SQ,DIA)) moments 22916 3909 eqs 20 blocks [44, 30, 19, 23] setup 8s
+   250       4s energy -0.4943972 dual -0.4441231 floor -2.4025167 step 7.58e-02 primal 7.4e-04 dual 7.2e-02 rho 3.0e-02 rejected 0
+   400       7s energy -0.5175326 dual -0.5154583 floor -0.6808235 step 1.05e-02 primal 7.9e-05 dual 1.9e-03 rho 1.0e-02 rejected 0
+   600      10s energy -0.5174440 dual -0.5165952 floor -0.5339373 step 5.53e-03 primal 4.0e-05 dual 1.4e-04 rho 3.0e-03 rejected 0
+  1000      16s energy -0.5173669 dual -0.5166594 floor -0.5175051 step 4.42e-03 primal 3.2e-05 dual 5.2e-06 rho 1.0e-03 rejected 0
+proof k_DIA -0.5167046287297332 {'value': np.float64(-0.5166638829130725), 'mismatch': np.float64(4.0704823204515055e-05), 'positivity': np.float64(2.2533138893297803e-10), 'rounding': np.float64(6.300329603831775e-11)}
+k_DIA	J2=1/2 L=6	mk(2,q1=has(SQ,DIA),q0=has(SQ,DIA))	moments 22916>3909	eqs 20	blocks [44, 30, 19, 23]	floor -0.516705	proved -0.516705	dual -0.516659	primal -0.517367	0.016 s/step	setup 8s	total 49s	0.13 GB
+k_q0c mk(2,q0=has(SQ,L4,T4,Z4)) moments 69802 17718 eqs 54 blocks [38, 75, 19, 23] setup 27s
+   250      10s energy -0.4806693 dual -0.4278031 floor -3.3421539 step 7.50e-02 primal 7.2e-04 dual 7.8e-02 rho 3.0e-02 rejected 0
+   400      18s energy -0.5150078 dual -0.5092754 floor -0.9351250 step 2.24e-02 primal 1.5e-04 dual 6.0e-03 rho 1.0e-02 rejected 0
+   600      29s energy -0.5155414 dual -0.5147177 floor -0.5377762 step 5.64e-03 primal 3.6e-05 dual 2.5e-04 rho 3.0e-03 rejected 0
+  1000      43s energy -0.5153406 dual -0.5148421 floor -0.5155486 step 3.24e-03 primal 2.0e-05 dual 1.2e-05 rho 1.0e-03 rejected 0
+proof k_q0c -0.5148671636245873 {'value': np.float64(-0.5148495964794856), 'mismatch': np.float64(1.75482300583318e-05), 'positivity': np.float64(2.4224585837673113e-10), 'rounding': np.float64(1.1231919903554915e-09)}
+k_q0c	J2=1/2 L=6	mk(2,q0=has(SQ,L4,T4,Z4))	moments 69802>17718	eqs 54	blocks [38, 75, 19, 23]	floor -0.514867	proved -0.514867	dual -0.514842	primal -0.515341	0.044 s/step	setup 27s	total 138s	0.32 GB
+k_gs dict(spec=mk(2)["spec"]+[(1,[(0,0),(1,2),(2,2)]),(1,[(6,2),(7,2)])]) moments 22902 2937 eqs 16 blocks [38, 27, 19, 23, 17, 16] setup 7s
+   250       4s energy -0.4153791 dual -0.3049770 floor -3.7705590 step 9.55e-02 primal 6.6e-04 dual 3.0e-01 rho 3.0e-02 rejected 0
+   400       6s energy -0.5119830 dual -0.4838965 floor -1.4057324 step 5.77e-02 primal 2.4e-04 dual 4.1e-02 rho 1.0e-02 rejected 0
+   600      10s energy -0.5172102 dual -0.5163400 floor -0.5374817 step 5.84e-03 primal 2.2e-05 dual 1.9e-04 rho 3.0e-03 rejected 0
+  1000      16s energy -0.5170242 dual -0.5163836 floor -0.5172555 step 4.16e-03 primal 1.5e-05 dual 1.1e-05 rho 1.0e-03 rejected 0
+proof k_gs -0.5165549231665948 {'value': np.float64(-0.5163911726920078), 'mismatch': np.float64(0.00016358668378653647), 'positivity': np.float64(1.5294598070487457e-10), 'rounding': np.float64(5.0956724735451304e-11)}
+k_gs	J2=1/2 L=6	dict(spec=mk(2)["spec"]+[(1,[(0,0),(1,2),(2,2)]),(1,[(6,2),(7,2)])])	moments 22902>2937	eqs 16	blocks [38, 27, 19, 23, 17, 16]	floor -0.516555	proved -0.516555	dual -0.516384	primal -0.517024	0.016 s/step	setup 7s	total 48s	0.17 GB
+finished
+j60_std dict(spec=base(5)+E0()) moments 34549 32804 eqs 47 blocks [142, 63, 37, 8] setup 8s
+   150      15s energy -0.4936752 dual -0.4676900 floor -1.5000103 step 6.27e-02 primal 8.8e-04 dual 4.9e-02 rho 3.0e-02 rejected 0
+   300      33s energy -0.5057669 dual -0.5045134 floor -0.5388308 step 1.00e-02 primal 1.2e-04 dual 1.2e-03 rho 1.0e-02 rejected 0
+   400      46s energy -0.5056765 dual -0.5052058 floor -0.5069583 step 4.33e-03 primal 4.9e-05 dual 7.1e-05 rho 3.0e-03 rejected 0
+   300      31s energy -0.5056319 dual -0.5052259 floor -0.5057597 step 3.91e-03 primal 4.4e-05 dual 2.0e-05 rho 1.0e-03 rejected 0
+proof j60_std -0.5052534932632917 {'value': np.float64(-0.505253488894996), 'mismatch': np.float64(3.899537882513645e-09), 'positivity': np.float64(3.2631702744443974e-10), 'rounding': np.float64(1.3806687213365098e-10)}
+j60_std	J2=3/5 L=6	dict(spec=base(5)+E0())	moments 34549>32804	eqs 47	blocks [142, 63, 37, 8]	floor -0.505253	proved -0.505253	dual -0.505226	primal -0.505632	0.109 s/step	setup 8s	total 151s	0.40 GB
+j60_new mk(5,q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4)) moments 91528 59139 eqs 67 blocks [238, 75, 19, 23] setup 60s
+   150      41s energy -0.4519834 dual -0.3513199 floor -5.0180023 step 1.28e-01 primal 1.3e-03 dual 1.8e-01 rho 3.0e-02 rejected 0
+   300      85s energy -0.5022070 dual -0.4988062 floor -0.7001438 step 2.07e-02 primal 1.5e-04 dual 4.9e-03 rho 1.0e-02 rejected 0
+   400     120s energy -0.5028734 dual -0.5020622 floor -0.5221262 step 6.96e-03 primal 4.9e-05 dual 2.8e-04 rho 3.0e-03 rejected 0
+   300      75s energy -0.5028381 dual -0.5021912 floor -0.5063328 step 5.53e-03 primal 3.8e-05 dual 4.8e-05 rho 1.0e-03 rejected 0
+proof j60_new -0.5022643729456141 {'value': np.float64(-0.502248102762736), 'mismatch': np.float64(1.625052001050275e-05), 'positivity': np.float64(1.1554989831367723e-09), 'rounding': np.float64(2.253429622675077e-09)}
+j60_new	J2=3/5 L=6	mk(5,q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4))	moments 91528>59139	eqs 67	blocks [238, 75, 19, 23]	floor -0.502264	proved -0.502264	dual -0.502191	primal -0.502838	0.279 s/step	setup 60s	total 425s	0.91 GB
+finished

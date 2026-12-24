@@ -1,0 +1,2 @@
+j60_std|dict(spec=base(5)+E0())|dict(plan=((3e-2,150),(1e-2,300),(3e-3,400),(1e-3,300)))
+j60_new|mk(5,q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4))|dict(plan=((3e-2,150),(1e-2,300),(3e-3,400),(1e-3,300)))
