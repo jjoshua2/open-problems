@@ -52,6 +52,8 @@ On the plain parents it is .0205 (rs 4) and .0200 (rs 9). Read as imaginary time
 
 - The limit on the three-electron field was 1.5 for the whole cell. At 54 electrons the field reached it, the refit ran the coefficients up to 6e13, and the terms did nothing. Another thread of this project spotted it in the stored weights. The limit is now 1.5 N / 14, which leaves the 14-electron states as they were. With it, starting from the 14-electron coefficients of rs 9, the terms are worth 71 ± 3 at 54 electrons and rs 15. The run in `data/pair54_15*` is from before this fix.
 
+- The refits here use `K <grad O . grad O>` as the curvature for all parameters. For those that move the zeros (backflow, shell weights) that is too large, because the integration by parts behind it drops a surface term at the zeros. The thread on the 2D gas found this. `nodal.py` uses the right form, with samples that visit the zeros more often. At 14 electrons and rs 4 the old curvature was 1.5 to 200 times too large, median about 40. Correcting it hardly matters for the energy: eight steps of 57,344 samples forecast 7 per electron in total, and the fresh energy did not change (-82564 ± 16 against -82568 ± 5 averaged over the eight steps). So these zeros are at the best this form of backflow can do. Going lower needs new terms in the zeros or in the positive factor.
+
 ## Not checked
 
 Cells above 54 electrons, other shapes, twists, polarized gases. The estimate that about 50 per electron is still missing at rs 9 comes from interpolating published neural-network energies at other densities.

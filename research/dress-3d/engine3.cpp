@@ -170,20 +170,20 @@ void factors(const Cell *c, const double *p, const double *front, const double *
     }
     delete w; }
 }
-// Langevin moves with psi_front^2; with T > 0 each block of `thin` moves is accepted or rejected as one with exp(-2 T dA), A built from `p`
-void sample(const Cell *c, const double *front, const double *p, const double *D, double T, long m, long seed, int burn, int draws, int thin, double tau, double *x, double *xs, double *acc) {
+// Langevin moves with psi_front^2 (1 + guide |grad log psi|^2), which visits the zeros more often when guide > 0; with T > 0 each block of `thin` moves is accepted or rejected as one with exp(-2 T dA), A built from `p`
+void sample(const Cell *c, const double *front, const double *p, const double *D, double T, long m, long seed, int burn, int draws, int thin, double tau, double guide, double *x, double *xs, double *acc) {
 #pragma omp parallel
   { auto *w = new Work;
 #pragma omp for schedule(dynamic, 1)
     for (long i = 0; i < m; i++) {
       const Par &F = *(const Par *)front; std::mt19937_64 r(seed * 1000003 + i); std::normal_distribution<double> n; std::uniform_real_distribution<double> u; double *z = x + i * H, g[H], y[H], gy[H], mean[H]; double A = T > 0 ? factor(*c, *(const Par *)p, D, z, *w) : 0, na = 0, nb = 0; std::vector<double> keep(H);
-      Out o = local(*c, F, z, 0, g, *w, false); auto lim = [&](const double *g, int i) { return 2 * tau / (1 + std::sqrt(1 + 4 * tau * (sq(g[3 * i]) + sq(g[3 * i + 1]) + sq(g[3 * i + 2])))); };
+      Out o = local(*c, F, z, 0, g, *w, false); auto near = [&](const Out &q) { return guide > 0 ? std::log1p(guide * q.g2) : 0.; }; auto lim = [&](const double *g, int i) { return 2 * tau / (1 + std::sqrt(1 + 4 * tau * (sq(g[3 * i]) + sq(g[3 * i + 1]) + sq(g[3 * i + 2])))); };
       for (int b = 0; b < burn + draws; b++) {
         std::copy(z, z + H, keep.begin()); Out old = o; double og[H]; std::copy(g, g + H, og);
         for (int t = 0; t < thin; t++) {
           double f = 0, e = 0; for (int j = 0; j < N; j++) { double l = lim(g, j); for (int a = 0; a < 3; a++) { int q = 3 * j + a; double d = std::sqrt(tau) * n(r); y[q] = z[q] + l * g[q] + d; f += d * d; } }
           Out q = local(*c, F, y, 0, gy, *w, false); for (int j = 0; j < N; j++) { double l = lim(gy, j); for (int a = 0; a < 3; a++) { int s = 3 * j + a; e += sq(z[s] - y[s] - l * gy[s]); } }
-          if (std::log(u(r)) < 2 * (q.val - o.val) + (f - e) / (2 * tau)) { std::copy(y, y + H, z); std::copy(gy, gy + H, g); o = q; na++; }
+          if (std::log(u(r)) < 2 * (q.val - o.val) + near(q) - near(o) + (f - e) / (2 * tau)) { std::copy(y, y + H, z); std::copy(gy, gy + H, g); o = q; na++; }
         }
         if (T > 0) { double B = factor(*c, *(const Par *)p, D, z, *w); if (std::log(u(r)) < -2 * T * (B - A)) { A = B; nb++; } else { std::copy(keep.begin(), keep.end(), z); std::copy(og, og + H, g); o = old; } }
         if (b >= burn) std::copy(z, z + H, xs + ((long)i * draws + b - burn) * H);
