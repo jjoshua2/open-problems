@@ -8,6 +8,7 @@ older = {"3": (237, -74040.6), "4": (238, -82602.7), "6": (239, -74436.1), "7": 
 raw = [q for q in open(f"{here}/data/energy_{rs}.txt").read().splitlines() if " E " in q]; val = lambda q, k: float(q.split(f" {k} ")[1].split()[0]); e = np.array([val(q, "E") for q in raw]) * 1e6; s = np.array([val(q, "+-") for q in raw]) * 1e6; w = np.array([int(q.split("samples ")[1].split()[0]) for q in raw], float)
 E = (w * e).sum() / w.sum(); S = np.sqrt(((w * s)**2).sum()) / w.sum(); n = int(w.sum()); W = np.load(f"{here}/../../{rel}"); numbers = 176; tested = len(np.load(f"{here}/../../qmbl-heg3d-pair-amplitude/weights/{name}/configs.npz")["x"])
 score = [json.load(open(f)) for f in scores]; row = lambda s: f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']}{', qualified' if s['qualified'] else ', not qualified'} | {'; '.join(f"{g['name']} {g['status']} ({g['detail'].replace('|', '&#124;')})" for g in s['gates'] if g['status'] != 'pass') or 'none'} |"
+left = "" if tested == 64 else f" We left out {64 - tested} of 64 positions, where the two differ by more than 1e-9 (at most 3e-6), because the engine interpolates psi next to a zero of a determinant."
 out = f"{root}/submissions/HEG3D/{name}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
 verifier = "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes." if not score else "Our runs of the verifier's `score` (v1.14.3, CPU, state loaded in the scorer's own process with `QMBL_ISOLATE=0`, because the default isolated mode takes the derivatives another way and is much slower on our CPU):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n" + "\n".join(map(row, score)) + ("" if all(s["n_samples"] >= 65536 for s in score) else "\n\nThis run is shorter than the official 65,536 samples.")
 open(out + "/README.md", "w").write(f"""# Pair-amplitude state on HEG3D/{name}
@@ -28,7 +29,7 @@ This state is meant to replace our earlier one for the same instance, PR {older[
 - In the random-phase theory of the gas, the pair functions, backflow, Z and the first part of P are the first terms of the exact pair amplitude, ordered by powers of the two particle-hole energies.
 - P changes where the state is zero, which pair functions cannot do.
 
-**Training.** Newton steps on the energy on a CPU (`research/gas-pair-amplitude/engine/train.cpp`), first the pair functions and the backflow, then all terms. {'The start was our 14-electron state at rs 1 with every number scaled by (rs / 1)^0.7.' if rs == '4' else 'The start was our state at rs 4 with every number scaled by (rs / 4)^0.7. The steps are in `research/pair-amplitude-14/train.sh`.'} No weights of other teams were used.
+**Training.** Newton steps on the energy on a CPU (`research/gas-pair-amplitude/engine/train.cpp`), first the pair functions and the backflow, then all terms. {'The start was our 14-electron state at rs 1 with every number scaled by (rs / 1)^0.7.' if rs == '4' else 'The start was our state at rs 4 with every number scaled by (rs / 4)^0.7. The steps are in `research/pair-amplitude-14/train.sh`.'}
 
 **Code.** At the commit in `metadata.yaml`: `qmbl-heg3d-pair-amplitude/state.py` is the log psi for the verifier (JAX, double precision), `research/gas-pair-amplitude/` holds the theory and the C++ engine used for training and sampling, and `research/pair-amplitude-14/` the parameters and raw results of this cell. Code and checkpoint are Apache-2.0.
 
@@ -40,7 +41,7 @@ This state is meant to replace our earlier one for the same instance, PR {older[
 
 ## Checks
 
-- `op_verify.py logpsi-check` passes on {tested} configurations, against the C++ engine. We left out {64 - tested} of 64 positions where the engine and this state differ by more than 1e-9. The engine interpolates psi next to a zero of a determinant.
+- `op_verify.py logpsi-check` passes on {tested} configurations, against the C++ engine.{left}
 
 ## AI involvement
 

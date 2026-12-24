@@ -2,8 +2,8 @@
 
 Made by Claude (AI), not checked by a person. Energies are microhartree per electron, errors one standard error, own sampling.
 
-The state, its theory and its engine come from `../gas-pair-amplitude` (thread "Discover formulas across all records", branch claude/project-thread-lvyxf2, commit 3da4a4ef, copied
-here unchanged so that one commit holds code and weights). This folder trains it at rs 3, 4, 6, 7, 8 and 9 and compares it with a second state of another build, `../pair-lifts-3d`.
+The state, its theory and its engine come from `../gas-pair-amplitude` (thread "Discover formulas across all records", branch claude/project-thread-lvyxf2, commit 594ddc07, copied
+here unchanged so that one commit holds code and weights; the states were trained with 3da4a4ef, same psi). This folder trains it at rs 3, 4, 6, 7, 8 and 9 and compares it with a second state of another build, `../pair-lifts-3d`.
 
 | rs | listed | our entry upstream | pair lifts | this state | below our entry | near-exact estimate |
 |---|---:|---:|---:|---:|---:|---:|

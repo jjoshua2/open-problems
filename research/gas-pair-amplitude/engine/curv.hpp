@@ -8,6 +8,7 @@ struct Curv {
   int na;
   V K, cA, sO, a, d, A;
   D ss = 0, cu = 0, n = 0, a2;
+  bool full = true;
   Curv(int na_, D a2_) : na(na_), K((size_t)na_ * na_, 0.0), cA(na_, 0.0), sO(na_, 0.0), a(na_), d(na_), A(na_), a2(a2_) {}
   // eval(r,o,grad,ln|psi|,sign); de=(E_L-E) rs^2; w: weight
   template <class F>
@@ -42,7 +43,8 @@ struct Curv {
     }
     eval(&q[0], o2, g2, l2, s2);
     for (int i = 0; i < na; i++) d[i] = (o2[i] - O[i]) / h;
-    D a4 = a2 * a2, c = u * u / (u * u + a4), c1 = 2 * u * a4 / ((u * u + a4) * (u * u + a4)), s = w * (c * (lapln + u + 2 * de) + c1 * du);
+    D a4 = a2 * a2, c = u * u / (u * u + a4), c1 = 2 * u * a4 / ((u * u + a4) * (u * u + a4)),
+      s = w * (c * (lapln + u) + 2 * de * (full ? 1 : c) + c1 * du);
     n += w;
     ss += s;
     cu += w * c * u;
@@ -205,3 +207,64 @@ struct Modes {
     return x;
   }
 };
+// Newton step with a check on independent samples. The measured K has noise, and a step K^-1 b looks for the directions where the noise makes K too small.
+// Remedy: mix K with a model of it, K_ij = sqrt(e_i e_j) S_ij, e_i = K_ii/S_ii (every function excites at its own energy). The share a of the model and the
+// length of the step are those that give the lowest energy -2 x.b + x.K.x when x comes from one half of the walkers and b, K from the other half.
+inline V mixed(int n, const V& K, const V& S, D a) {
+  V e(n), M = K;
+  for (int i = 0; i < n; i++) {
+    D s = S[(size_t)i * n + i];
+    e[i] = s > 0 ? std::sqrt(std::max(0.0, K[(size_t)i * n + i]) / s) : 0;
+  }
+  for (int i = 0; i < n; i++)
+    for (int j = 0; j < n; j++) M[(size_t)i * n + j] = (1 - a) * K[(size_t)i * n + j] + a * e[i] * e[j] * S[(size_t)i * n + j];
+  return M;
+}
+struct Checked {
+  V x;
+  D gain = 0, share = 0, len = 0;
+  int low = 0, used = 0;
+};
+template <class F>
+Checked checked(int n, const V* Kh, const V* Sh, const std::vector<V>& cov, D floor, F&& limit) {  // limit(K,S): ridge and step limits, added to K
+  int nb = cov.size(), h = nb / 2;
+  std::vector<V> c[2] = {{cov.begin(), cov.begin() + h}, {cov.begin() + h, cov.end()}};
+  V b[2] = {V(n, 0.0), V(n, 0.0)};
+  for (int z = 0; z < 2; z++)
+    for (auto& u : c[z])
+      for (int i = 0; i < n; i++) b[z][i] -= u[i] / h;
+  const D as[7] = {0, .1, .2, .35, .5, .75, 1};
+  D sc[7], ln[7];
+#pragma omp parallel for schedule(dynamic)
+  for (int q = 0; q < 7; q++) {
+    D u = 0, d = 0;
+    for (int z = 0; z < 2; z++) {
+      V K = mixed(n, Kh[z], Sh[z], as[q]);
+      limit(K, Sh[z]);
+      Modes m(n, K, Sh[z], floor);
+      V x = m.solve(c[z]);
+      const V& k = Kh[1 - z];
+      for (int i = 0; i < n; i++) {
+        u += x[i] * b[1 - z][i];
+        for (int j = 0; j < n; j++) d += x[i] * x[j] * k[(size_t)i * n + j];
+      }
+    }
+    sc[q] = u > 0 && d > 0 ? u * u / d / 2 : 0;
+    ln[q] = u > 0 && d > 0 ? u / d : 0;
+  }
+  int q = 0;
+  for (int i = 1; i < 7; i++)
+    if (sc[i] > sc[q]) q = i;
+  Checked r;
+  r.gain = sc[q];
+  r.share = as[q];
+  r.len = ln[q];
+  V K(Kh[0]), S(Sh[0]);
+  for (size_t i = 0; i < K.size(); i++) K[i] = .5 * (Kh[0][i] + Kh[1][i]), S[i] = .5 * (Sh[0][i] + Sh[1][i]);
+  K = mixed(n, K, S, r.share);
+  limit(K, S);
+  Modes m(n, K, S, floor);
+  r.low = m.low;
+  r.x = m.solve(cov, nullptr, &r.used);
+  return r;
+}

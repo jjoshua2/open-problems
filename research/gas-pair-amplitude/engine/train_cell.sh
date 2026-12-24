@@ -1,14 +1,17 @@
 #!/bin/bash
-# Trains one 14-electron cell, starting from the state of another density: every number is scaled by (rs/start_rs)^0.7.
-# usage: train_cell.sh rs start.txt start_rs name     (about 7 minutes on 4 cores; writes name.txt, name.log, name.e)
+# Trains one cell from a start file and measures its energy.
+# usage: train_cell.sh "sc 7 7 0.9" "24 24 6 6 3 4" start.txt name samples energy_samples
+#   cell: lattice (sc, bcc, fcc), electrons of each spin, rs
+#   ranges: largest |G|^2 of U, Y, S, T and the three-electron terms, highest lift, in units of (2 pi)^2 / volume^(2/3)
+#   start: a state of the same cell at another density (scale.py) or a state from theory (../theory/start.py)
+# 14 electrons, 16000 samples, 400000 energy samples: about 7 minutes on 4 cores. Writes name.txt, name.log and name.e.
 set -e
-rs=$1; name=$4; here=$(dirname "$0")
-cell="7 7 $rs 24 24 6 6 3 4 4" # electrons, rs, ranges |G|^2 of U, Y, S, T and the three-electron terms, lifts up to D = 4 with K^2 <= 4
-awk -v f="$(python3 -c "print(($rs/$3)**0.7)")" '/^#/ {print; next} {$NF = sprintf("%.12g", $NF * f); print}' "$2" > "$name.start"
+here=$(dirname "$0"); cell="$1 $2"; name=$4; samples=$5
+read -r _ _ down _ <<< "$1"
+terms=U,Y,S,T,L; [ "$down" = 0 ] && terms=U,Y,S,T
 {
-  "$here/train" $cell "$name.start" "$name.txt" 2 20000 U,Y 1 11 100 4
-  "$here/train" $cell "$name.txt" "$name.txt" 2 30000 U,Y,S,T,L 1 12 100 4
-  "$here/train" $cell "$name.txt" "$name.txt" 4 40000 U,Y,S,T,3v,3a,L 1 13 100 4
-  "$here/train" $cell "$name.txt" "$name.txt" 2 80000 U,Y,S,T,3v,3a,L 0.7 14 100 4
+  "$here/train" $cell "$3" "$name.txt" 1 "$samples" U,Y 1 11 100 2
+  "$here/train" $cell "$name.txt" "$name.txt" 2 "$samples" $terms 1 12 100 2
+  "$here/train" $cell "$name.txt" "$name.txt" 3 $((3 * samples / 2)) $terms,3v,3a 1 13 100 2
 } > "$name.log" 2>&1
-"$here/energy" $cell "$name.txt" 400000 21 > "$name.e"
+"$here/energy" $cell "$name.txt" "$6" 21 > "$name.e"

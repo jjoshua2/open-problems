@@ -1,5 +1,6 @@
 #pragma once
 #include "wave.hpp"
+#include "kernel.hpp"
 // ln|psi| with its gradient, its Laplacian (hence the local energy) and its derivatives with respect to the parameters, all in closed form
 void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
   D ln = value(r, O.sign);
@@ -18,11 +19,9 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
   for (auto& pr : pairs) {
     int i = pr[0], j = pr[1];
     D d[3], r2 = 0;
-    for (int c = 0; c < 3; c++) {
-      d[c] = r[3 * i + c] - r[3 * j + c];
-      d[c] -= g.L * std::round(d[c] / g.L);
-      r2 += d[c] * d[c];
-    }
+    for (int c = 0; c < 3; c++) d[c] = r[3 * i + c] - r[3 * j + c];
+    g.mic(d);
+    for (int c = 0; c < 3; c++) r2 += d[c] * d[c];
     D x = std::sqrt(r2), f, f1, f2;
     contact(x, pr[2], f, f1, f2);
     lap += 2 * (f2 + 2 * f1 / x);
@@ -399,6 +398,12 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
     D dl = 0;
     V LGd(N3, 0.0), gge;
     if (T) gge.assign((size_t)N3 * N3, 0.0);
+    auto dot_ = [](const D* x, const D* y, size_t M) {
+      D z = 0;
+#pragma omp simd reduction(+ : z)
+      for (size_t e = 0; e < M; e++) z += x[e] * y[e];
+      return z;
+    };
     auto dot = [&](const D* x, const D* y) {
       D z = 0;
 #pragma omp simd reduction(+ : z)
@@ -454,78 +459,76 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
         }
       for (int i = 0; i < n; i++) dl += R[i * n + i];
       R0 = R;
-      // K_e = (d_e Phi) A, all e of one element next to each other: [i][j][e]
-      K.assign((size_t)nn * N3, 0.0);
-      if (T) {
-        Mx.assign((size_t)3 * nn * N3, 0.0);
-        Gx2[t].resize((size_t)3 * nn * N3);
-      }
-      for (int i = 0; i < n; i++)
-        for (int j = 0; j < n; j++) {
-          D* k_ = &K[(size_t)(i * n + j) * N3];
+      // K_e = (d_e Phi) A, all e of one element next to each other: [i][j][e]; Mx the same with one more derivative: [a][i][j][e]
+      const size_t row = (size_t)n * N3;
+      K.assign((size_t)n * row, 0.0);
+      if (T) Mx.assign((size_t)3 * n * row, 0.0);
+      static thread_local V c1, c2, KT, KK, MK;
+      c1.resize(n * Hh);
+      c2.resize(n * Hh);
+      for (int i = 0; i < n; i++) {
+        const D *x = &da[(size_t)i * Hh * N3], *y = &db[(size_t)i * Hh * N3];
+        for (int j = 0; j < n; j++)
           for (int m = 0; m < Hh; m++) {
-            const D *x = &da[((size_t)i * Hh + m) * N3], *y = &db[((size_t)i * Hh + m) * N3];
-            D u = Pm[t][(m * n + i) * n + j], v = Qm[t][(m * n + i) * n + j];
-#pragma omp simd
-            for (int e = 0; e < N3; e++) k_[e] += u * x[e] + v * y[e];
-            if (T)
-              for (int a_ = 0; a_ < 3; a_++) {
-                D k = kx[t][3 * m + a_];
-                if (k != 0) {
-                  D* w = &Mx[(size_t)((a_ * n + i) * n + j) * N3];
-                  D ku = k * u, kv = k * v;
-#pragma omp simd
-                  for (int e = 0; e < N3; e++) w[e] += kv * x[e] - ku * y[e];
-                }
-              }
+            c1[j * Hh + m] = Pm[t][(m * n + i) * n + j];
+            c2[j * Hh + m] = Qm[t][(m * n + i) * n + j];
           }
-        }
+        axpys(n, Hh, N3, &c1[0], Hh, x, N3, &K[i * row], N3, 1);
+        if (g.sS) axpys(n, Hh, N3, &c2[0], Hh, y, N3, &K[i * row], N3, 1);
+        if (T)
+          for (int a_ = 0; a_ < 3; a_++) {
+            for (int j = 0; j < n; j++)
+              for (int m = 0; m < Hh; m++) {
+                D k = kx[t][3 * m + a_];
+                c1[j * Hh + m] = k * Qm[t][(m * n + i) * n + j];
+                c2[j * Hh + m] = -k * Pm[t][(m * n + i) * n + j];
+              }
+            D* z = &Mx[(size_t)(a_ * n + i) * row];
+            axpys(n, Hh, N3, &c1[0], Hh, x, N3, z, N3, 1);
+            if (g.sS) axpys(n, Hh, N3, &c2[0], Hh, y, N3, z, N3, 1);
+          }
+      }
+      KT.resize((size_t)n * row);
+      for (int l = 0; l < n; l++)
+        for (int j = 0; j < n; j++) std::copy(&K[(size_t)(l * n + j) * N3], &K[(size_t)(l * n + j) * N3] + N3, &KT[(size_t)(j * n + l) * N3]);
       if (!need) {
-        for (int i = 0; i < n; i++)
-          for (int j = 0; j < n; j++) dl -= dot(&K[(size_t)(i * n + j) * N3], &K[(size_t)(j * n + i) * N3]);
+        for (int i = 0; i < n; i++) dl -= dot_(&K[i * row], &KT[i * row], row);
         continue;
       }
-      for (int i = 0; i < n; i++)
-        for (int j = 0; j < n; j++) {
-          D x = 0;
-          for (int l = 0; l < n; l++) x += dot(&K[(size_t)(i * n + l) * N3], &K[(size_t)(l * n + j) * N3]);
-          R[i * n + j] -= 2 * x;
-          if (i == j) dl -= x;
-        }
+      KK.assign(nn, 0.0);
+      gram(n, n, row, &K[0], row, &KT[0], row, &KK[0], n, 1);
+      for (int i = 0; i < nn; i++) R[i] -= 2 * KK[i];
+      for (int i = 0; i < n; i++) dl -= KK[i * n + i];
       if (T) {
-        for (int a_ = 0; a_ < 3; a_++)
-          for (int i = 0; i < n; i++)
-            for (int j = 0; j < n; j++) {
-              D* z = &Gx2[t][(size_t)((a_ * n + i) * n + j) * N3];
-              const D* w = &Mx[(size_t)((a_ * n + i) * n + j) * N3];
-              for (int e = 0; e < N3; e++) z[e] = w[e];
-              D x = 0;
-              for (int l = 0; l < n; l++) {
-                const D* k_ = &K[(size_t)(l * n + j) * N3];
-                x += dot(&Mx[(size_t)((a_ * n + i) * n + l) * N3], k_);
-                add_(z, -G0[(a_ * n + i) * n + l], k_);
-              }
-              LG[(a_ * n + i) * n + j] -= 2 * x;
-              if (i == j)
-                for (int e = 0; e < N3; e++) gge[(size_t)(3 * (o + i) + a_) * N3 + e] = z[e];
-            }
+        MK.assign(3 * nn, 0.0);
+        gram(3 * n, n, row, &Mx[0], row, &KT[0], row, &MK[0], n, 1);
+        for (int i = 0; i < 3 * nn; i++) LG[i] -= 2 * MK[i];
+        Gx2[t].assign(Mx.begin(), Mx.end());
+        axpys(3 * n, n, row, G0, n, &K[0], row, &Gx2[t][0], row, -1);
         for (int a_ = 0; a_ < 3; a_++)
           for (int i = 0; i < n; i++) {
-            D* z = &LG[(a_ * n + i) * n];
-            const D* gi = &G0[(a_ * n + i) * n];
-            for (int l = 0; l < n; l++) {
-              D x = gi[l];
-              for (int j = 0; j < n; j++) z[j] -= x * R[l * n + j];
-            }
-            LGd[3 * (o + i) + a_] = z[i];
+            const D* z = &Gx2[t][(size_t)((a_ * n + i) * n + i) * N3];
+            std::copy(z, z + N3, &gge[(size_t)(3 * (o + i) + a_) * N3]);
           }
+        axpys(3 * n, n, n, G0, n, &R[0], n, &LG[0], n, -1);
+        for (int a_ = 0; a_ < 3; a_++)
+          for (int i = 0; i < n; i++) LGd[3 * (o + i) + a_] = LG[(a_ * n + i) * n + i];
         LG2[t] = LG;
       }
       if (H2) {  // lifts: chi_e(j,K) = d_e phi_K(j) - sum_i K_e,ji phi_K(i);  d_e R = A chi_e;  lap R = A eta
+        const size_t rw = (size_t)hE * N3;
         expo(hE, kE, kE6, ea, eb);
-        cr.assign((size_t)n * hE * N3, 0.0);
-        ci_.assign((size_t)n * hE * N3, 0.0);
-        for (int j = 0; j < n; j++)
+        cr.assign((size_t)n * rw, 0.0);
+        ci_.assign((size_t)n * rw, 0.0);
+        static thread_local V et, eu, ct, cu, nr, ni, er0, ei0;
+        et.resize(hE * n);
+        eu.resize(hE * n);
+        for (int m = 0; m < hE; m++)
+          for (int i = 0; i < n; i++) {
+            et[m * n + i] = Er[(o + i) * hE + m];
+            eu[m * n + i] = Ei[(o + i) * hE + m];
+          }
+        for (int j = 0; j < n; j++) {
           for (int m = 0; m < hE; m++) {
             D *x = &cr[((size_t)j * hE + m) * N3], *y = &ci_[((size_t)j * hE + m) * N3];
             const D *u = &ea[((size_t)j * hE + m) * N3], *v = &eb[((size_t)j * hE + m) * N3];
@@ -535,44 +538,39 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
               x[e] = -ei * u[e] - er * v[e];
               y[e] = er * u[e] - ei * v[e];
             }
-            for (int i = 0; i < n; i++) {
-              const D* k_ = &K[(size_t)(j * n + i) * N3];
-              add_(x, -Er[(o + i) * hE + m], k_);
-              add_(y, -Ei[(o + i) * hE + m], k_);
-            }
           }
+          axpys(hE, n, N3, &et[0], n, &K[j * row], N3, &cr[j * rw], N3, -1);
+          axpys(hE, n, N3, &eu[0], n, &K[j * row], N3, &ci_[j * rw], N3, -1);
+        }
+        ct.resize((size_t)hE * row);
+        cu.resize((size_t)hE * row);
+        for (int m = 0; m < hE; m++)
+          for (int i = 0; i < n; i++) {
+            const D *x = &cr[((size_t)i * hE + m) * N3], *y = &ci_[((size_t)i * hE + m) * N3];
+            std::copy(x, x + N3, &ct[(size_t)(m * n + i) * N3]);
+            std::copy(y, y + N3, &cu[(size_t)(m * n + i) * N3]);
+          }
+        nr.assign(n * hE, 0.0);
+        ni.assign(n * hE, 0.0);
+        gram(n, hE, row, &K[0], row, &ct[0], row, &nr[0], hE, -2);
+        gram(n, hE, row, &K[0], row, &cu[0], row, &ni[0], hE, -2);
+        axpys(n, n, hE, &R0[0], n, &Er[o * hE], hE, &nr[0], hE, -1);
+        axpys(n, n, hE, &R0[0], n, &Ei[o * hE], hE, &ni[0], hE, -1);
         for (int j = 0; j < n; j++)
           for (int m = 0; m < hE; m++) {
             const D *u = &ea[((size_t)j * hE + m) * N3], *v = &eb[((size_t)j * hE + m) * N3];
             D l1 = 0, l2 = 0;
             for (int c = 0; c < 3; c++) l1 += kE[3 * m + c] * LX[3 * (o + j) + c];
             for (int c = 0; c < 6; c++) l2 += kE6[6 * m + c] * LZ[6 * (o + j) + c];
-            D x = -l2 + dot(v, v) - dot(u, u), y = l1 - 2 * dot(u, v), er = Er[(o + j) * hE + m], ei = Ei[(o + j) * hE + m], nr = er * x - ei * y,
-              ni = er * y + ei * x;
-            for (int i = 0; i < n; i++) {
-              nr -= R0[j * n + i] * Er[(o + i) * hE + m];
-              ni -= R0[j * n + i] * Ei[(o + i) * hE + m];
-              const D* k_ = &K[(size_t)(j * n + i) * N3];
-              nr -= 2 * dot(k_, &cr[((size_t)i * hE + m) * N3]);
-              ni -= 2 * dot(k_, &ci_[((size_t)i * hE + m) * N3]);
-            }
-            lapP += Ur[(o + j) * hE + m] * nr - Ui[(o + j) * hE + m] * ni;
+            D x = -l2 + dot(v, v) - dot(u, u), y = l1 - 2 * dot(u, v), er = Er[(o + j) * hE + m], ei = Ei[(o + j) * hE + m];
+            lapP += Ur[(o + j) * hE + m] * (nr[j * hE + m] + er * x - ei * y) - Ui[(o + j) * hE + m] * (ni[j * hE + m] + er * y + ei * x);
           }
-        dRr[t].assign((size_t)n * hE * N3, 0.0);
-        dRi[t].assign((size_t)n * hE * N3, 0.0);
-        for (int k = 0; k < n; k++)
-          for (int j = 0; j < n; j++) {
-            D x = Ar[t][k * n + j], y = Ai[t][k * n + j];
-            for (int m = 0; m < hE; m++) {
-              const D *u = &cr[((size_t)j * hE + m) * N3], *v = &ci_[((size_t)j * hE + m) * N3];
-              D *z = &dRr[t][((size_t)k * hE + m) * N3], *w = &dRi[t][((size_t)k * hE + m) * N3];
-#pragma omp simd
-              for (int e = 0; e < N3; e++) {
-                z[e] += x * u[e] - y * v[e];
-                w[e] += x * v[e] + y * u[e];
-              }
-            }
-          }
+        dRr[t].assign((size_t)n * rw, 0.0);
+        dRi[t].assign((size_t)n * rw, 0.0);
+        axpys(n, n, rw, &Ar[t][0], n, &cr[0], rw, &dRr[t][0], rw, 1);
+        axpys(n, n, rw, &Ai[t][0], n, &ci_[0], rw, &dRr[t][0], rw, -1);
+        axpys(n, n, rw, &Ar[t][0], n, &ci_[0], rw, &dRi[t][0], rw, 1);
+        axpys(n, n, rw, &Ai[t][0], n, &cr[0], rw, &dRi[t][0], rw, 1);
       }
     }
     lap += dl;

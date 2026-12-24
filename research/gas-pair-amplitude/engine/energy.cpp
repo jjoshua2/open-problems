@@ -1,8 +1,8 @@
-// energy of a state. usage: energy nu nd rs qJ qB qS qT q3 dL KL params samples [seed]
+// energy of a state. usage: energy lattice nu nd rs qJ qB qS qT q3 dL params samples [seed]
 #include "vmc.hpp"
 int main(int c, char** v) {
   Gas g;
-  g.setup(atoi(v[1]), atoi(v[2]), atof(v[3]), atoi(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atoi(v[10]));
+  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atof(v[10]));
   v += 2;
   c -= 2;
   V p;

@@ -1,10 +1,10 @@
-// ln|psi| and local energy at given positions (units of rs). usage: value nu nd rs qJ qB qS qT q3 dL KL params < positions
+// ln|psi| and local energy at given positions (units of rs). usage: value lattice nu nd rs qJ qB qS qT q3 dL params < positions
 #include "full.hpp"
 #include "load.hpp"
 #include <iostream>
 int main(int c, char** v) {
   Gas g;
-  g.setup(atoi(v[1]), atoi(v[2]), atof(v[3]), atoi(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atoi(v[10]));
+  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atof(v[10]));
   v += 2;
   c -= 2;
   V p;
