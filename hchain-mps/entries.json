@@ -1,0 +1,74 @@
+{
+ "16": {
+  "asset": "chain_16_O_R1.51178_sto3g-D110.msgpack",
+  "sha256": "11dd0af34e2e8fd30b167f6c434994185ee5927412601038be1222e54e46911a",
+  "branch": "submit-hchain-16-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_16_O_R1.51178_sto3g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_16_O_R1.51178_sto3g: matrix product state from DMRG, 110 multiplets",
+  "body": "**Instance:** Hchain/chain_16_O_R1.51178_sto3g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 110 spin multiplets gives -0.52545921(3) hartree per atom. The best listed value is -0.5252269 (UCCSD, Li et al. 2023), so this is 2.32e-4 lower. It equals the full configuration interaction value in the verifier's instance file, -0.525459217, to 1e-9.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "70_1": {
+  "asset": "chain_70_O_R1_sto6g-D90.msgpack",
+  "sha256": "8b3bada51c1fc9f605ddf63ae30a271c52e6d459137378e2b92fcd9d84d5b4dc",
+  "branch": "submit-hchain-70-r1-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_70_O_R1_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_70_O_R1_sto6g: matrix product state from DMRG, 90 multiplets",
+  "body": "**Instance:** Hchain/chain_70_O_R1_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 90 spin multiplets gives -0.34300471(162) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.343030(14), is projected and 25 microhartree per atom lower.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "70_1.4": {
+  "asset": "chain_70_O_R1.4_sto6g-D90.msgpack",
+  "sha256": "1a39b834feb995341b37d45ccc2432dadc27e3f43dcaf72a8c6e70169a8585ad",
+  "branch": "submit-hchain-70-r1.4-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_70_O_R1.4_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_70_O_R1.4_sto6g: matrix product state from DMRG, 90 multiplets",
+  "body": "**Instance:** Hchain/chain_70_O_R1.4_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 90 spin multiplets gives -0.51131734(67) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.511254(9), is projected and 63 microhartree per atom higher, by more than its error bar; a second measurement with the verifier's other sampler agrees with ours.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "70_1.8": {
+  "asset": "chain_70_O_R1.8_sto6g-D64.msgpack",
+  "sha256": "dad3acefa29bc22a00dfc3dbca5690a3f6b7d2c5e3250777a4cdd2131bcc47b1",
+  "branch": "submit-hchain-70-r1.8-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_70_O_R1.8_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_70_O_R1.8_sto6g: matrix product state from DMRG, 64 multiplets",
+  "body": "**Instance:** Hchain/chain_70_O_R1.8_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 64 spin multiplets gives -0.54068528(56) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.540734(11), is projected and 49 microhartree per atom lower.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "70_2.8": {
+  "asset": "chain_70_O_R2.8_sto6g-D48.msgpack",
+  "sha256": "f2c3c06d38ccc7395c2948d22ed6cf5b5f353fc553844c7bd7391bf1fd94f967",
+  "branch": "submit-hchain-70-r2.8-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_70_O_R2.8_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_70_O_R2.8_sto6g: matrix product state from DMRG, 48 multiplets",
+  "body": "**Instance:** Hchain/chain_70_O_R2.8_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 48 spin multiplets gives -0.50553702(18) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.505604(11), is projected and 67 microhartree per atom lower.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: modes, rhat, tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "102_1": {
+  "asset": "chain_102_O_R1_sto6g-D90.msgpack",
+  "sha256": "848c4b611d60307ab27a8b838f7e666d1e6bb0bc8abc3b64500edbd249722aad",
+  "branch": "submit-hchain-102-r1-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_102_O_R1_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_102_O_R1_sto6g: matrix product state from DMRG, 90 multiplets",
+  "body": "**Instance:** Hchain/chain_102_O_R1_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 90 spin multiplets gives -0.34090601(202) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.340875(15), is projected and 31 microhartree per atom higher, by more than its error bar; a second measurement with the verifier's other sampler agrees with ours.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "102_1.4": {
+  "asset": "chain_102_O_R1.4_sto6g-D90.msgpack",
+  "sha256": "f3b8fabd131d87be0732dabd06f357441930bdef64d47d98fbf9dc6a89d60338",
+  "branch": "submit-hchain-102-r1.4-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_102_O_R1.4_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_102_O_R1.4_sto6g: matrix product state from DMRG, 90 multiplets",
+  "body": "**Instance:** Hchain/chain_102_O_R1.4_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 90 spin multiplets gives -0.51088403(83) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.511254(12), is projected and 370 microhartree per atom lower.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "102_1.8": {
+  "asset": "chain_102_O_R1.8_sto6g-D64.msgpack",
+  "sha256": "6d2caea7d8a69860fb3f73a2370979372db7fee98b808b504b26985d8c3aaef7",
+  "branch": "submit-hchain-102-r1.8-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_102_O_R1.8_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_102_O_R1.8_sto6g: matrix product state from DMRG, 64 multiplets",
+  "body": "**Instance:** Hchain/chain_102_O_R1.8_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 64 spin multiplets gives -0.54061836(73) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.540686(19), is projected and 68 microhartree per atom lower.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: rhat, tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ "102_2.8": {
+  "asset": "chain_102_O_R2.8_sto6g-D48.msgpack",
+  "sha256": "85f53665c78ed99c0f3ccf24a720b7bd443a12c6c925fd0bfd6f68dc51bfbfc0",
+  "branch": "submit-hchain-102-r2.8-su2-dmrg",
+  "metadata": "submissions/Hchain/chain_102_O_R2.8_sto6g/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "title": "Hchain/chain_102_O_R2.8_sto6g: matrix product state from DMRG, 48 multiplets",
+  "body": "**Instance:** Hchain/chain_102_O_R2.8_sto6g\n**System:** Hydrogen-chain DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps 48 spin multiplets gives -0.50557045(22) hartree per atom. There is no listed variational value. The listed ph-AFQMC value, -0.505649(20), is projected and 79 microhartree per atom lower.\n\nOur own measurement (v1.14.3, 131,072 samples from each of two seeds) qualifies with both seeds. The status is `warn` for: modes, rhat, tails. It ran with the warm-up fix of verifier pull request 4 and a faster cross-check; the README lists what we changed and what an unmodified run costs.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ }
+}
