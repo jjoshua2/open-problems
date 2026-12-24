@@ -2,7 +2,7 @@
 item: X-refit-bcc64p-rs100-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T10:15Z
 branch: muse-heg3d-refit-bcc64p-rs100-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg3d-refit-bcc64p-rs100-20261224
 **What would count as success, and as failure:** Success: fresh direct pooled energy >2-3 SE below listed -7680.3 uHa/e with gates passing; then submit own upstream PR and check CI. Failure: resolved at/above listed or failed gate (measured negative, logged). Outcome words: `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. It is the logged retry of X-bcc64p-rs90-muse's rs100 arm with the full SR budget that lane named.
+
+**Outcome: inconclusive (Muse, Muse Spark 1.3).** Full SR budget (31 iterations over 4 phases, two starts) plateaued at fresh pooled -7679.35 +- 1.35 uHa/e (best phase), 0.95 above listed -7680.3 (0.7 chain SE, inside error bars, below submission gate). No PR. See log/2026-12-24-X-refit-bcc64p-rs100-MUSE.md. Retry: new term or much larger statistics; same-family SR saturated.
