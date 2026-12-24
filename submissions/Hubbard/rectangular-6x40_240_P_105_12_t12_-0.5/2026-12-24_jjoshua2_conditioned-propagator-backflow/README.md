@@ -23,7 +23,7 @@ Code and checkpoint are Apache-2.0.
 
 ## Measurement
 
-The verifier's `score` with its default settings, twice, with seeds 102037 and 102074: -0.635841 ± 0.000062 and -0.635800 ± 0.000069, combined with inverse-variance weights. NetKet 3.22.4 skips the burn-in that `score` asks for, so we ran it with that burn-in put back.
+The verifier's `score` with its default sampler and budget, twice, with seeds 102037 and 102074: -0.635841 ± 0.000062 and -0.635800 ± 0.000069, combined with inverse-variance weights. Both runs qualify, and the verifier's `combine` calls them verified. Both have one warning, on heavy tails of the local energy (Hill index 2.85 and 2.95). We ran it through `entry/score_ck.py`, which puts back the burn-in that NetKet 3.22.4 skips, writes a restart file, and doesn't round configurations that are integers already. The sampler, the checks and the statistics are the verifier's.
 
 Our own C++ sampler in single precision, from the saved state: 128 chains from random configurations, 200 sweeps of burn-in, 96 samples per chain two sweeps apart, a seed not used in training. R-hat 1.0017. The error bar comes from the spread of the chain means. It gives -0.635739 ± 0.000199.
 

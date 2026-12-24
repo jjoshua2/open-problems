@@ -21,7 +21,7 @@ log psi, largest difference 0.0
 == verifier score cards ==
 {
  "instance_id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5",
- "state": "/home/claude/w/research/hubbard-backflow/runs/F_P40_m050/state.npz",
+ "state": "research/hubbard-backflow/runs/F_P40_m050/state.npz",
  "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
  "energy_total": -152.6019137923364,
  "sigma_total": 0.01486211610673355,
@@ -663,7 +663,7 @@ log psi, largest difference 0.0
  "__METRIC__": -0.6358413074680683,
  "scorer": "qrec_verify.score v1.12",
  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
- "state_spec": "python:/home/claude/w/research/hubbard-backflow/entry/wide/cbf_host_state.py:build",
+ "state_spec": "python:research/hubbard-backflow/entry/wide/cbf_host_state.py:build",
  "state_framework": "python",
  "isolation": {
   "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
@@ -676,7 +676,7 @@ log psi, largest difference 0.0
 }
 {
  "instance_id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5",
- "state": "/home/claude/w/research/hubbard-backflow/runs/F_P40_m050/state.npz",
+ "state": "research/hubbard-backflow/runs/F_P40_m050/state.npz",
  "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
  "energy_total": -152.5920373061251,
  "sigma_total": 0.016450199835008027,
@@ -1318,7 +1318,7 @@ log psi, largest difference 0.0
  "__METRIC__": -0.6358001554421879,
  "scorer": "qrec_verify.score v1.12",
  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
- "state_spec": "python:/home/claude/w/research/hubbard-backflow/entry/wide/cbf_host_state.py:build",
+ "state_spec": "python:research/hubbard-backflow/entry/wide/cbf_host_state.py:build",
  "state_framework": "python",
  "isolation": {
   "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
