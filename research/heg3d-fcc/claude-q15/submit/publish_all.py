@@ -1,15 +1,14 @@
 """Run every prepared publishing step that waits on jjoshua2, one after the other. Run by jjoshua2, with gh signed in, on Linux or WSL.
 Usage: python3 publish_all.py "AI MODEL NAME" [--dry]
---dry changes nothing anywhere online. It prints every write the real run would make, and saves the full public texts to publish-all/texts.md.
+--dry changes nothing anywhere online. It prints every write the real run would make, and saves the full public texts to publish-all-2/texts.md.
 It asks nothing on the way, stops with a message if a step fails, and can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script that was prepared earlier, fetched at a fixed commit. This file adds only the order, the checks and the opening of pull requests.
-Needs git, gh, Python 3.11 or later with venv, and 6 GB of disk if the J1-J2 files still have to be built. Files go to the folder publish-all in the current directory."""
+Needs git, gh, Python 3.11 or later with venv, and 6 GB of disk if the J1-J2 files still have to be built. Files go to the folder publish-all-2 in the current directory, and a folder publish-all from the earlier version is not used."""
 import base64, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse as U, urllib.request
-R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-all")
-U12 = "27baab4e413e4fbd3b5936572e97136819986652"; J = "7da0714f2adccb0934b1efe0cfd1c959982ceae6"
+R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-all-2")
+J = "7da0714f2adccb0934b1efe0cfd1c959982ceae6"
 FCC = ("104ae189da6036234fc18ed17ddf6876f1139dd6", "research/heg3d-fcc/claude-q15/submit/finish_fcc_130_137.py")
-OPEN = (U12, "research/hubbard-backflow/entry/finish_u12.py"); UPD = (U12, "research/hubbard-backflow/entry/update_u12.py")
-ISING = ("bdc8b64b5a64314b453fd20cdc79e64882551e55", "research/tfising-dmrg/finish21.py")
+ISING = ("bdc8b64b5a64314b453fd20cdc79e64882551e55", "research/tfising-dmrg/finish21.py"); PERIODIC = ("b38205c5e24dd3389927ae1e24e3bf0104af5f2f", "research/tfising-dmrg/finish16.py")
 P89 = ("ae5f696fde6f97211303d0cdac8a8a0c1da414a4", "data/O-43/pr-89-page.md"); T89 = "Hchain 22 atoms, STO-6G: converged DMRG matrix product states (4 rows)"
 JE = ["10x10-0.6", "10x10-0.7", "10x10-0.8"]
 class Stop(Exception): pass
@@ -36,11 +35,8 @@ def entries(src, n):
     f = fetch(*src); E = rows(f); assert len(E) == n; TITLES.update(e["title"] for e in E)
     P = child(sys.executable, f, name, "--open", *(["--dry"] if dry else []))
     if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
-def update():
-    f = fetch(*UPD); child(sys.executable, f, *(["--dry"] if dry else []))
-    if dry: [(print(f"  would replace the title and text of #{e['pr']}: {e['title']}"), texts.append((f"#{e['pr']}: {e['title']}", e["body"]))) for e in rows(f)]
-def ising():
-    P = child(sys.executable, fetch(*ISING), name, *(["--dry"] if dry else [])); assert len(P) == 8; [pull(e) for e in P]
+def ising(src, n):
+    P = child(sys.executable, fetch(*src), name, *(["--dry"] if dry else [])); assert len(P) == n; [pull(e) for e in P]
 def page89():
     f = fetch(*P89)
     if dry: print(f"  would replace the title and text of #89: {T89}"); texts.append(("#89: " + T89, open(f).read())); return
@@ -71,8 +67,8 @@ def j1j2():
     if not os.path.exists(v + "/bin/pip"): run(sys.executable, "-m", "venv", v)
     run(v + "/bin/pip", "install", "-q", "numpy", "h5py==3.16.0")
     P = child(v + "/bin/python", d + "/finish.py", name, *JE, cwd=d); assert len(P) == 3; [pull(e) for e in P]
-STEPS = [("fcc", "14 electron gas entries, fcc cell, 130 and 137 electrons", lambda: entries(FCC, 14)), ("u12", "13 Hubbard entries, U = 12", lambda: entries(OPEN, 13)), ("update", "Better states for #201, #202 and #203", update),
-         ("ising", "8 Ising entries, 21x21", ising), ("page89", "Title and text of #89", page89), ("j1j2", "3 J1-J2 entries, 10x10 (builds and uploads the state files if they are not up yet)", j1j2)]
+STEPS = [("fcc", FCC, "14 electron gas entries, fcc cell, 130 and 137 electrons", lambda: entries(FCC, 14)), ("ising21", ISING, "8 Ising entries, 21x21", lambda: ising(ISING, 8)), ("ising16", PERIODIC, "1 Ising entry, periodic 16x16", lambda: ising(PERIODIC, 1)),
+         ("page89", P89, "Title and text of #89", page89), ("j1j2", (J, ""), "3 J1-J2 entries, 10x10 (builds and uploads the state files if they are not up yet)", j1j2)]
 if __name__ == "__main__":
     dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a != "--dry"]
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_all.py "AI MODEL NAME" [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
@@ -85,7 +81,8 @@ if __name__ == "__main__":
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []
-    for i, (key, what, do) in enumerate(STEPS, 1):
+    for i, (key, src, what, do) in enumerate(STEPS, 1):
+        key += "@" + src[0]      # a finished step counts only for the same commit of its script
         if key in done and not dry: print(f"\n{i}/{len(STEPS)} {what}: finished earlier"); continue
         print(f"\n{i}/{len(STEPS)} {what}", flush=True)
         try: do()

@@ -1,0 +1,2 @@
+166s 12800 samples E -7672.38 +- 0.15 (naive 0.11) sd 12 | halves 0.1 +- 0.3 | Klap-Kgrad -2.2 +- 2.4 | T 561.4 V -8233.8 | rhat-like 1.0094
+256s 20480 samples E -7672.25 +- 0.11 (naive 0.09) sd 12 | halves 0.3 +- 0.2 | Klap-Kgrad -4.6 +- 3.2 | T 561.5 V -8233.8 | rhat-like 1.0048
