@@ -14,3 +14,5 @@ branch: hubbard-x-joint-3d-high-rs-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** none.
 
 **Checkpoint (2026-12-24 03:27 ET, Hubbard):** still open. Setup done, branch `hubbard-x-joint-3d-high-rs-20261224` at 1d96fa1c with scripts in `research/joint-cells/high-rs/`. No energies yet: the joint3v baseline at 66@10 was still running, and two earlier attempts died in box-wide OOM events. Resume plan in that README.
+
+**Checkpoint 2 (2026-12-24 04:10 ET, Hubbard):** still open. Branch at 33958518. Zero-shot joint3v beats carried 54@7.5 on 14@40, 38@30, 54@30, 66@10, 66@20, 66@30 by 133 to 284 (4 to 8 SE). Crowding joint3v 14@40 clean (0/16 each start). Next: remaining crowding, extended fit, held-out refits. See log.
