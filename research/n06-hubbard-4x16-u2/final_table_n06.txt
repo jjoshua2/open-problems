@@ -1,0 +1,64 @@
+Nf=26: n=800 samples, all finite. L0 host samples -81.9928 +- 0.0445; hostcheck -81.9819 +- 0.0095; hostcheck - listed +0.2751; local-energy variance 1.582
+   L1 robust(b): Ritz -82.1964, boot sd 0.1184, rob 0.0283, median -82.1981, bias -0.0192 | gain -0.2036 +- 0.1163 (rob 0.0394) 95% [-0.3334,-0.1368] | E = hostcheck+gain -82.1855 +- 0.1167 (rob 0.0405) | vs host -0.2036 | vs listed -82.257: +0.0715
+        maxw: Ritz -82.1964 sd 0.074 rob 0.028 | gain -0.2036 +- 0.078 | E -82.1855 +- 0.079 | vs listed +0.0715 | tail<-1 0/2000 min -82.78
+        lowest: Ritz -82.1964 sd 1.189 rob 0.029 | gain -0.2036 +- 1.183 | E -82.1855 +- 1.183 | vs listed +0.0715 | tail<-1 20/2000 min -116.42
+        pick_phys_old: Ritz -82.1964 sd 0.118 rob 0.028 | gain -0.2036 +- 0.116 | E -82.1855 +- 0.117 | vs listed +0.0715 | tail<-1 8/2000 min -84.33
+        robust_low: Ritz -82.1035 sd 0.392 rob 0.152 | gain -0.1107 +- 0.392 | E -82.0926 +- 0.392 | vs listed +0.1644 | tail<-1 64/2000 min -84.95
+        robust_avg: Ritz -82.1327 sd 0.474 rob 0.120 | gain -0.1399 +- 0.483 | E -82.1218 +- 0.483 | vs listed +0.1352 | tail<-1 112/2000 min -84.89
+        robust tail<-1 8/2000; roots(b) [(-82.1964, 0.97226), (-74.8553, 0.02774)]; roots(low) [(-82.1035, 0.99231), (-67.7062, 0.00769)]; gram rel eig ['1.0e+00', '1.0e+00']
+   L2 robust(b): Ritz -82.1848, boot sd 0.0940, rob 0.0326, median -82.1903, bias -0.0122 | gain -0.1919 +- 0.1077 (rob 0.0664) 95% [-0.3405,-0.0625] | E = hostcheck+gain -82.1738 +- 0.1081 (rob 0.0671) | vs host -0.1919 | vs listed -82.257: +0.0832
+        maxw: Ritz -82.1848 sd 0.049 rob 0.033 | gain -0.1919 +- 0.076 | E -82.1738 +- 0.077 | vs listed +0.0832 | tail<-1 0/2000 min -82.52
+        lowest: Ritz -82.1848 sd 1.187 rob 0.033 | gain -0.1919 +- 1.182 | E -82.1738 +- 1.183 | vs listed +0.0832 | tail<-1 17/2000 min -116.41
+        pick_phys_old: Ritz -82.1848 sd 0.094 rob 0.033 | gain -0.1919 +- 0.108 | E -82.1738 +- 0.108 | vs listed +0.0832 | tail<-1 4/2000 min -84.16
+        robust_low: Ritz -82.0992 sd 0.400 rob 0.157 | gain -0.1064 +- 0.400 | E -82.0883 +- 0.400 | vs listed +0.1687 | tail<-1 66/2000 min -84.98
+        robust_avg: Ritz -82.1258 sd 0.493 rob 0.133 | gain -0.1330 +- 0.502 | E -82.1149 +- 0.502 | vs listed +0.1421 | tail<-1 119/2000 min -84.94
+        robust tail<-1 4/2000; roots(b) [(-82.1848, 0.97374), (-74.8668, 0.02626)]; roots(low) [(-82.0992, 0.9926), (-67.7105, 0.0074)]; gram rel eig ['8.3e-07', '5.0e-01', '1.0e+00']
+   L2 - L1 = +0.0117 +- 0.0637
+Nf=28: n=800 samples, all finite. L0 host samples -80.4330 +- 0.0451; hostcheck -80.4273 +- 0.0100; hostcheck - listed +0.2887; local-energy variance 1.629
+   L1 robust(b): Ritz -80.7021, boot sd 0.3526, rob 0.0992, median -80.6973, bias -0.0920 | gain -0.2692 +- 0.3420 (rob 0.0846) 95% [-1.3707,+0.0394] | E = hostcheck+gain -80.6965 +- 0.3421 (rob 0.0852) | vs host -0.2692 | vs listed -80.716: +0.0195
+        maxw: Ritz -80.7021 sd 0.225 rob 0.072 | gain -0.2692 +- 0.232 | E -80.6965 +- 0.232 | vs listed +0.0195 | tail<-1 0/2000 min -81.41
+        lowest: Ritz -80.7021 sd 42.324 rob 0.131 | gain -0.2692 +- 42.318 | E -80.6965 +- 42.318 | vs listed +0.0195 | tail<-1 134/2000 min -1390.92
+        pick_phys_old: Ritz -80.7021 sd 0.353 rob 0.099 | gain -0.2692 +- 0.342 | E -80.6965 +- 0.342 | vs listed +0.0195 | tail<-1 65/2000 min -83.48
+        robust_low: Ritz -80.5129 sd 0.380 rob 0.126 | gain -0.0799 +- 0.379 | E -80.5072 +- 0.379 | vs listed +0.2088 | tail<-1 61/2000 min -83.44
+        robust_avg: Ritz -80.5459 sd 0.492 rob 0.130 | gain -0.1129 +- 0.497 | E -80.5402 +- 0.497 | vs listed +0.1758 | tail<-1 124/2000 min -83.32
+        robust tail<-1 65/2000; roots(b) [(-80.7021, 0.95016), (-75.3017, 0.04984)]; roots(low) [(-80.5129, 0.99609), (-60.0556, 0.00391)]; gram rel eig ['1.0e+00', '1.0e+00']
+   L2 robust(b): Ritz -80.6775, boot sd 0.2394, rob 0.0666, median -80.6955, bias -0.0572 | gain -0.2446 +- 0.2414 (rob 0.0948) 95% [-0.8443,+0.0080] | E = hostcheck+gain -80.6719 +- 0.2416 (rob 0.0953) | vs host -0.2446 | vs listed -80.716: +0.0441
+        maxw: Ritz -80.6775 sd 0.151 rob 0.065 | gain -0.2446 +- 0.169 | E -80.6719 +- 0.169 | vs listed +0.0441 | tail<-1 0/2000 min -81.32
+        lowest: Ritz -80.6775 sd 42.428 rob 0.078 | gain -0.2446 +- 42.422 | E -80.6719 +- 42.422 | vs listed +0.0441 | tail<-1 115/2000 min -1390.92
+        pick_phys_old: Ritz -80.6775 sd 0.239 rob 0.067 | gain -0.2446 +- 0.241 | E -80.6719 +- 0.242 | vs listed +0.0441 | tail<-1 28/2000 min -83.41
+        robust_low: Ritz -80.5071 sd 0.383 rob 0.129 | gain -0.0741 +- 0.381 | E -80.5014 +- 0.381 | vs listed +0.2146 | tail<-1 61/2000 min -83.37
+        robust_avg: Ritz -80.5361 sd 0.518 rob 0.144 | gain -0.1031 +- 0.523 | E -80.5304 +- 0.523 | vs listed +0.1856 | tail<-1 126/2000 min -83.39
+        robust tail<-1 28/2000; roots(b) [(-80.6775, 0.95424), (-75.326, 0.04576)]; roots(low) [(-80.5071, 0.99637), (-60.0613, 0.00363)]; gram rel eig ['1.3e-06', '5.0e-01', '1.0e+00']
+   L2 - L1 = +0.0246 +- 0.2514
+Nf=30: n=500 samples, all finite. L0 host samples -77.5130 +- 0.0595; hostcheck -77.5120 +- 0.0154; hostcheck - listed +0.5620; local-energy variance 1.766
+   L1 robust(b): Ritz -77.8317, boot sd 0.2965, rob 0.0798, median -77.8370, bias -0.0765 | gain -0.3187 +- 0.2811 (rob 0.0675) 95% [-1.0495,-0.2363] | E = hostcheck+gain -77.8307 +- 0.2816 (rob 0.0692) | vs host -0.3187 | vs listed -78.074: +0.2433
+        maxw: Ritz -77.8317 sd 0.182 rob 0.072 | gain -0.3187 +- 0.187 | E -77.8307 +- 0.188 | vs listed +0.2433 | tail<-1 0/2000 min -78.57
+        lowest: Ritz -77.8317 sd 4.334 rob 0.083 | gain -0.3187 +- 4.328 | E -77.8307 +- 4.328 | vs listed +0.2433 | tail<-1 60/2000 min -269.00
+        pick_phys_old: Ritz -77.8317 sd 0.296 rob 0.080 | gain -0.3187 +- 0.281 | E -77.8307 +- 0.282 | vs listed +0.2433 | tail<-1 44/2000 min -80.59
+        robust_low: Ritz -78.0603 sd 0.497 rob 0.231 | gain -0.5473 +- 0.489 | E -78.0593 +- 0.489 | vs listed +0.0147 | tail<-1 95/2000 min -80.51
+        robust_avg: Ritz -77.9125 sd 0.694 rob 0.530 | gain -0.3995 +- 0.693 | E -77.9115 +- 0.693 | vs listed +0.1625 | tail<-1 214/2000 min -80.47
+        robust tail<-1 44/2000; roots(b) [(-77.8317, 0.94833), (-71.6634, 0.05167)]; roots(low) [(-78.0603, 0.85495), (-74.2868, 0.14505)]; gram rel eig ['1.0e+00', '1.0e+00']
+   L2 robust(b): Ritz -77.8474, boot sd 0.2472, rob 0.0601, median -77.8618, bias -0.0610 | gain -0.3344 +- 0.2443 (rob 0.0904) 95% [-0.8714,-0.1754] | E = hostcheck+gain -77.8464 +- 0.2447 (rob 0.0917) | vs host -0.3344 | vs listed -78.074: +0.2276
+        maxw: Ritz -77.8474 sd 0.143 rob 0.058 | gain -0.3344 +- 0.164 | E -77.8464 +- 0.164 | vs listed +0.2276 | tail<-1 0/2000 min -78.47
+        lowest: Ritz -77.8474 sd 4.331 rob 0.061 | gain -0.3344 +- 4.326 | E -77.8464 +- 4.326 | vs listed +0.2276 | tail<-1 51/2000 min -269.01
+        pick_phys_old: Ritz -77.8474 sd 0.247 rob 0.060 | gain -0.3344 +- 0.244 | E -77.8464 +- 0.245 | vs listed +0.2276 | tail<-1 32/2000 min -80.42
+        robust_low: Ritz -78.0725 sd 0.501 rob 0.239 | gain -0.5596 +- 0.492 | E -78.0716 +- 0.492 | vs listed +0.0024 | tail<-1 93/2000 min -80.43
+        robust_avg: Ritz -77.9269 sd 0.722 rob 0.574 | gain -0.4139 +- 0.721 | E -77.9259 +- 0.721 | vs listed +0.1481 | tail<-1 215/2000 min -80.52
+        robust tail<-1 32/2000; roots(b) [(-77.8474, 0.94609), (-71.6479, 0.05391)]; roots(low) [(-78.0725, 0.85269), (-74.2747, 0.14731)]; gram rel eig ['-1.0e-06', '5.0e-01', '1.0e+00']
+   L2 - L1 = -0.0157 +- 0.1248
+Nf=32: n=500 samples, all finite. L0 host samples -74.4243 +- 0.0609; hostcheck -74.2651 +- 0.0122; hostcheck - listed +0.6839; local-energy variance 1.850
+   L1 robust(b): Ritz -74.8011, boot sd 0.4808, rob 0.1713, median -74.5607, bias +0.1163 | gain -0.3768 +- 0.4874 (rob 0.2009) 95% [-2.0157,+0.1506] | E = hostcheck+gain -74.6419 +- 0.4875 (rob 0.2012) | vs host -0.3768 | vs listed -74.949: +0.3071
+        maxw: Ritz -74.8011 sd 0.237 rob 0.143 | gain -0.3768 +- 0.248 | E -74.6419 +- 0.249 | vs listed +0.3071 | tail<-1 0/2000 min -75.35
+        lowest: Ritz -74.8011 sd 144.841 rob 4.369 | gain -0.3768 +- 144.835 | E -74.6419 +- 144.835 | vs listed +0.3071 | tail<-1 634/2000 min -5669.52
+        pick_phys_old: Ritz -74.8011 sd 0.481 rob 0.171 | gain -0.3768 +- 0.487 | E -74.6419 +- 0.488 | vs listed +0.3071 | tail<-1 111/2000 min -77.45
+        robust_low: Ritz -74.4588 sd 0.110 rob 0.046 | gain -0.0346 +- 0.111 | E -74.2997 +- 0.111 | vs listed +0.6493 | tail<-1 5/2000 min -76.77
+        robust_avg: Ritz -74.4567 sd 0.082 rob 0.039 | gain -0.0325 +- 0.087 | E -74.2976 +- 0.088 | vs listed +0.6514 | tail<-1 3/2000 min -76.58
+        robust tail<-1 111/2000; roots(b) [(-74.8011, 0.83101), (-72.5711, 0.16899)]; roots(low) [(-74.4588, 0.99935), (-20.9282, 0.00065)]; gram rel eig ['1.0e+00', '1.0e+00']
+   L2 robust(b): Ritz -74.5165, boot sd 0.2343, rob 0.0676, median -74.4892, bias -0.0209 | gain -0.0923 +- 0.2488 (rob 0.1048) 95% [-0.8128,+0.0612] | E = hostcheck+gain -74.3574 +- 0.2491 (rob 0.1055) | vs host -0.0923 | vs listed -74.949: +0.5916
+        maxw: Ritz -74.5165 sd 0.126 rob 0.063 | gain -0.0923 +- 0.140 | E -74.3574 +- 0.141 | vs listed +0.5916 | tail<-1 0/2000 min -75.19
+        lowest: Ritz -74.5165 sd 210.150 rob 5.234 | gain -0.0923 +- 210.142 | E -74.3574 +- 210.142 | vs listed +0.5916 | tail<-1 658/2000 min -6163.87
+        pick_phys_old: Ritz -74.5165 sd 0.234 rob 0.068 | gain -0.0923 +- 0.249 | E -74.3574 +- 0.249 | vs listed +0.5916 | tail<-1 30/2000 min -76.98
+        robust_low: Ritz -74.4486 sd 0.112 rob 0.045 | gain -0.0244 +- 0.113 | E -74.2895 +- 0.114 | vs listed +0.6595 | tail<-1 5/2000 min -76.80
+        robust_avg: Ritz -74.4382 sd 0.087 rob 0.040 | gain -0.0139 +- 0.092 | E -74.2790 +- 0.093 | vs listed +0.6700 | tail<-1 3/2000 min -76.65
+        robust tail<-1 30/2000; roots(b) [(-74.5165, 0.94331), (-72.8537, 0.05668)]; roots(low) [(-74.4486, 0.99952), (-20.9374, 0.00047)]; gram rel eig ['8.6e-06', '5.0e-01', '1.0e+00']
+   L2 - L1 = +0.2846 +- 0.4182

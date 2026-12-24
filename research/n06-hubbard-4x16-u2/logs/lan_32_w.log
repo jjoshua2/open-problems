@@ -1,0 +1,224 @@
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+uhf_32 k 21 host -74.40053+-0.31055 L1 -74.40091+-135.90367 L2 -74.45950+-382.52448 t 77s
+uhf_32 k 31 host -74.42332+-0.17223 L1 -92.08916+-581.96614 L2 -176.21634+-332.40909 t 171s
+uhf_32 k 41 host -74.68776+-0.25061 L1 -110.78821+-582.84371 L2 -394.70674+-450.12980 t 256s
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+uhf_32 k 51 host -74.65643+-0.22022 L1 -181.86326+-93.07252 L2 -74.72570+-577.15278 t 61s
+uhf_32 k 61 host -74.65643+-0.20116 L1 -148.19495+-196.17005 L2 -74.72997+-433.64163 t 133s
+uhf_32 k 71 host -74.66744+-0.18112 L1 -74.65837+-6.60992 L2 -74.73719+-432.18020 t 197s
+uhf_32 k 81 host -74.57794+-0.16676 L1 -97.32406+-146.09475 L2 -419.12319+-480.44539 t 284s
+uhf_32 k 91 host -74.59644+-0.12851 L1 -74.59344+-366.82678 L2 -74.65838+-267.91335 t 364s
+uhf_32 k 101 host -74.63850+-0.16638 L1 -74.62393+-0.14428 L2 -74.69555+-0.17148 t 440s
+uhf_32 k 111 host -74.50464+-0.16212 L1 -78.51325+-56.80683 L2 -208.08366+-247.06506 t 506s
+uhf_32 k 121 host -74.61719+-0.16552 L1 -74.61234+-200.04234 L2 -74.68285+-198.23043 t 561s
+uhf_32 k 131 host -74.63782+-0.14743 L1 -74.62972+-13963.10383 L2 -74.69955+-0.14805 t 616s
+uhf_32 k 141 host -74.60960+-0.14068 L1 -74.60909+-876.50613 L2 -74.67761+-320.37719 t 674s
+uhf_32 k 151 host -74.56167+-0.14689 L1 -93.67951+-65.82455 L2 -351.36956+-435.38352 t 733s
+uhf_32 k 161 host -74.52488+-0.13770 L1 -77.40374+-58.21030 L2 -223.19978+-375.06875 t 817s
+uhf_32 k 171 host -74.49207+-0.14038 L1 -74.74479+-8.76464 L2 -171.13595+-198.14888 t 21s
+uhf_32 k 181 host -74.47103+-0.13740 L1 -76.74880+-595.06878 L2 -182.66718+-212.31373 t 75s
+uhf_32 k 191 host -74.45614+-0.12333 L1 -75.82286+-39.44550 L2 -164.75980+-175.39465 t 164s
+uhf_32 k 201 host -74.45471+-0.13333 L1 -74.82725+-27.33045 L2 -150.03104+-210.87391 t 27s
+uhf_32 k 211 host -74.43015+-0.11904 L1 -74.76373+-0.86319 L2 -132.70743+-98.98892 t 77s
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+Traceback (most recent call last):
+  File "/workspace/n06_hubbard_4x16_u2/lanczos.py", line 77, in <module>
+    r, ncf, err = E.krylov(ou[0], od[0], A, N, Mu, Md, Vc, Vs, g, U, 1500000)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+uhf_32 k 221 host -74.43520+-0.13243 L1 -74.86628+-17.98374 L2 -137.59975+-159.30739 t 114s
+uhf_32 k 231 host -74.45306+-0.10154 L1 -74.76086+-3.13060 L2 -137.40693+-84.16774 t 215s
+uhf_32 k 241 host -74.44972+-0.11528 L1 -74.84050+-3.48646 L2 -137.35538+-108.07182 t 314s
+uhf_32 k 251 host -74.44922+-0.08754 L1 -75.26285+-8.09687 L2 -148.50780+-96.93003 t 389s
+uhf_32 k 261 host -74.42588+-0.09294 L1 -74.75313+-1.30752 L2 -126.82522+-75.78920 t 474s
+uhf_32 k 271 host -74.44824+-0.10988 L1 -74.82235+-3.61041 L2 -142.37920+-116.03777 t 593s
+uhf_32 k 281 host -74.45023+-0.09737 L1 -74.90534+-4.96348 L2 -152.86402+-121.63520 t 691s
+uhf_32 k 291 host -74.46187+-0.08179 L1 -75.07580+-7.79634 L2 -165.14324+-110.86273 t 809s
+uhf_32 k 301 host -74.46879+-0.08007 L1 -76.22437+-14.73164 L2 -196.37153+-152.90908 t 902s
+uhf_32 k 311 host -74.47368+-0.09479 L1 -77.76948+-19.44704 L2 -214.11981+-227.47754 t 1024s
+uhf_32 k 321 host -74.48473+-0.09544 L1 -79.35874+-32.52632 L2 -223.16069+-276.92931 t 1121s
+uhf_32 k 331 host -74.46479+-0.06774 L1 -79.50360+-27.42934 L2 -209.45940+-182.85077 t 1228s
+uhf_32 k 341 host -74.45692+-0.06972 L1 -75.55043+-10.24116 L2 -176.85076+-118.13917 t 1340s
+uhf_32 k 351 host -74.44367+-0.07989 L1 -76.02534+-12.36835 L2 -172.08697+-120.90326 t 1439s
+uhf_32 k 361 host -74.44964+-0.08129 L1 -77.61277+-19.01977 L2 -186.14304+-144.16768 t 1550s
+uhf_32 k 371 host -74.43927+-0.07285 L1 -75.89960+-9.89741 L2 -169.79581+-112.20644 t 1657s
+uhf_32 k 381 host -74.44324+-0.06978 L1 -75.68170+-8.28158 L2 -178.73131+-118.31756 t 1762s
+uhf_32 k 391 host -74.45036+-0.06794 L1 -75.75723+-8.54662 L2 -179.79170+-106.60757 t 1865s
+uhf_32 k 401 host -74.43909+-0.06563 L1 -75.00643+-4.19615 L2 -169.46110+-83.29432 t 1974s
+uhf_32 k 411 host -74.42831+-0.06077 L1 -74.97721+-4.75744 L2 -163.47228+-74.50679 t 2071s
+uhf_32 k 421 host -74.44713+-0.06282 L1 -77.00722+-15.39193 L2 -205.16753+-140.21611 t 2167s
+uhf_32 k 431 host -74.43519+-0.07082 L1 -75.03088+-5.94749 L2 -179.40369+-102.29225 t 2247s
+uhf_32 k 441 host -74.41212+-0.07205 L1 -74.67272+-1.36613 L2 -149.27983+-77.39986 t 2313s
+uhf_32 k 451 host -74.42980+-0.07403 L1 -74.85528+-4.16044 L2 -173.82165+-103.43124 t 2378s
+uhf_32 k 461 host -74.43335+-0.07056 L1 -75.10856+-8.54669 L2 -174.80558+-108.93411 t 2413s
+uhf_32 k 471 host -74.42571+-0.06432 L1 -74.80312+-4.00857 L2 -163.63696+-82.50060 t 2460s
+uhf_32 k 481 host -74.43416+-0.06925 L1 -75.40695+-7.65642 L2 -181.25531+-104.83551 t 2510s
+uhf_32 k 491 host -74.42588+-0.06263 L1 -74.86738+-3.20104 L2 -166.76832+-79.14550 t 2562s
+uhf_32 k 500 host -74.42425+-0.05807 L1 -74.80109+-2.08924 L2 -162.22561+-77.58503 t 2603s

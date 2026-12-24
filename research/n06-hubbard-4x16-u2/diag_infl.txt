@@ -1,0 +1,20 @@
+26 outliers [169] d2 [np.float64(-144.2)]
+    L1 base -82.1964 drop-outliers [-82.1929] | jk20 gain err robust 0.0405 maxw 0.0405
+    L2 base -82.1848 drop-outliers [-82.1985] | jk20 gain err robust 0.0740 maxw 0.0740
+   L1 gain -0.2036 sd 0.1163 (-1.75 sigma) | maxw gain sd 0.0783 | corrected -82.1855 vs listed +0.0715 (0.61 sigma)
+   L2 gain -0.1919 sd 0.1077 (-1.78 sigma) | maxw gain sd 0.0764 | corrected -82.1738 vs listed +0.0832 (0.77 sigma)
+28 outliers [308, 330, 581, 775] d2 [np.float64(-69.4), np.float64(-57.4), np.float64(-84.6), np.float64(-354.4)]
+    L1 base -80.7021 drop-outliers [-80.6999 -80.6968 -80.6864 -80.6853] | jk20 gain err robust 0.1289 maxw 0.1289
+    L2 base -80.6775 drop-outliers [-80.6865 -80.6815 -80.6753 -80.7131] | jk20 gain err robust 0.0974 maxw 0.0974
+   L1 gain -0.2692 sd 0.3420 (-0.79 sigma) | maxw gain sd 0.2320 | corrected -80.6965 vs listed +0.0195 (0.06 sigma)
+   L2 gain -0.2446 sd 0.2414 (-1.01 sigma) | maxw gain sd 0.1692 | corrected -80.6719 vs listed +0.0441 (0.18 sigma)
+30 outliers [14] d2 [np.float64(-60.3)]
+    L1 base -77.8317 drop-outliers [-77.8188] | jk20 gain err robust 0.0622 maxw 0.0622
+    L2 base -77.8474 drop-outliers [-77.8465] | jk20 gain err robust 0.1039 maxw 0.1039
+   L1 gain -0.3187 sd 0.2811 (-1.13 sigma) | maxw gain sd 0.1872 | corrected -77.8307 vs listed +0.2433 (0.86 sigma)
+   L2 gain -0.3344 sd 0.2443 (-1.37 sigma) | maxw gain sd 0.1638 | corrected -77.8464 vs listed +0.2276 (0.93 sigma)
+32 outliers [299] d2 [np.float64(-93.0)]
+    L1 base -74.8011 drop-outliers [-74.6776] | jk20 gain err robust 2.0576 maxw 1.9345
+    L2 base -74.5165 drop-outliers [-74.5142] | jk20 gain err robust 1.2165 maxw 0.5108
+   L1 gain -0.3768 sd 0.4874 (-0.77 sigma) | maxw gain sd 0.2484 | corrected -74.6419 vs listed +0.3071 (0.63 sigma)
+   L2 gain -0.0923 sd 0.2488 (-0.37 sigma) | maxw gain sd 0.1404 | corrected -74.3574 vs listed +0.5916 (2.38 sigma)

@@ -1,0 +1,55 @@
+19:13:00 start nf 26 at 614
+19:13:05 start nf 28 at 560
+19:19:38 start nf 26 at 684
+19:19:43 start nf 28 at 620
+19:21:49 start nf 26 at 701
+19:21:54 start nf 28 at 633
+19:24:55 watchdog+lanczos killed by box OOM; restarting
+19:24:55 start nf 26 at 733
+19:25:00 start nf 28 at 659
+19:28:17 second box OOM killed watchdog, keeper and lanczos; restarting
+19:28:17 start nf 26 at 763
+19:28:23 start nf 28 at 686
+19:31:29 start nf 30 at 11
+19:39:39 start nf 32 at 8
+19:41:46 start nf 32 at 17
+19:42:51 start nf 32 at 17
+19:43:57 start nf 32 at 17
+19:45:02 start nf 32 at 17
+19:46:08 start nf 32 at 17
+19:47:14 start nf 32 at 17
+19:48:19 start nf 32 at 17
+19:49:25 start nf 32 at 17
+19:50:30 start nf 32 at 17
+19:51:36 start nf 32 at 17
+19:52:42 start nf 32 at 17
+19:53:47 start nf 32 at 17
+19:54:53 start nf 32 at 17
+19:55:58 start nf 32 at 17
+19:57:04 start nf 32 at 17
+19:58:09 start nf 32 at 17
+19:59:15 start nf 32 at 17
+20:00:20 start nf 32 at 17
+20:05:28 start nf 32 at 42
+20:06:34 start nf 32 at 42
+20:07:39 start nf 32 at 42
+20:08:45 start nf 32 at 42
+20:09:51 start nf 32 at 42
+20:10:56 start nf 32 at 42
+20:12:02 start nf 32 at 42
+20:13:07 start nf 32 at 42
+20:14:13 start nf 32 at 42
+20:15:19 start nf 32 at 42
+20:16:24 start nf 32 at 42
+20:17:30 start nf 32 at 42
+20:18:36 start nf 32 at 42
+20:33:16 box OOM killed watchdog/keeper/lanczos; restarting
+20:33:16 start nf 32 at 165
+20:36:34 box OOM killed watchdog/keeper/lanczos; restarting
+20:36:35 start nf 32 at 194
+20:38:41 start nf 32 at 211
+20:39:46 start nf 32 at 211
+20:40:52 start nf 32 at 211
+20:41:57 start nf 32 at 211
+21:25:27 all targets reached
+21:25:37 keeper: all done, exiting
