@@ -209,3 +209,11 @@ int wfeat(const Pars* q, const double* F, const RPar* rp, int n, const int8_t* c
       c.moves([&](double v) { c.blocks(); int oa = c.s[c.a], o2 = c.s[c.b]; c.s[c.a] = c.na; c.s[c.b] = c.nb_; c.scatter(c.Gn.data(), c.Hn.data(), c.An.data(), f.data()); c.s[c.a] = oa; c.s[c.b] = o2; e -= v; for (int k = 0; k < W; k++) h[k] -= v * f[k]; }); e0[z] = e; } }
   return bad; }
 }
+// psi = psi0 (c0 + c . f): log |psi|, its sign and, if e is given, the local energy
+extern "C" int wval(const Pars* q, const double* F, const RPar* rp, const double* coef, double c0, int n, const int8_t* conf, double* e, double* l, int* sg) {
+  Model m; *(Pars*)&m = *q; m.prep(); scipy_openblas_set_num_threads64_(1); const int L = m.L; int bad = 0;
+  #pragma omp parallel reduction(+ : bad)
+  { RChain c; c.start(&m, F, rp, coef, c0);
+    #pragma omp for schedule(dynamic, 1)
+    for (int z = 0; z < n; z++) { memcpy(c.s.data(), conf + (size_t)z * L, L); if (!c.rebuild()) { bad++; continue; } const double v = c.c0 + c.cs; l[z] = c.logpsi() + log(fabs(v)); sg[z] = v < 0 ? -c.sg : c.sg; if (e) e[z] = c.energy(); } }
+  return bad; }
