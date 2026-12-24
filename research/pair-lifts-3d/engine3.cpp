@@ -45,10 +45,10 @@ static bool inverse(double (&A)[U][U], double (&B)[U][U], double &ld, double &sg
 }
 // The pair lifts: determinants -> determinants (1 + S),  S = sum over lifts c_class (wave a of the up determinant replaced by A) (wave b of the down one by B),  A + B = a + b.
 // With F the waves at the moved positions, V = F_occupied^-1 and R = V F_empty, S = sum c R_up[a][A] R_down[b][B].  Moving electron i along x changes R by V[.][i] e_ix, where
-// e_ix = d_x F_empty(i) - d_x F_occupied(i) R, so every derivative is a product of these small vectors.  Adds log|1 + S| to Gy and Hy, returns 1 + S; w.cls: d log psi / d c.
+// e_ix = d_x F_empty(i) - d_x F_occupied(i) R, so every derivative is a product of these small vectors.  Adds log|1 + S| to Gy and Hy, returns 1 + S; w.cls: d log psi / d c.  second = false leaves out Hy.
 typedef std::complex<double> cd;
 static inline cd mulc(cd a, cd b) { return {a.real() * b.real() - a.imag() * b.imag(), a.real() * b.imag() + a.imag() * b.real()}; }
-static double lifted(const Cell &c, const double *C, Work &w) {
+static double lifted(const Cell &c, const double *C, Work &w, bool second) {
   const int E = c.nem, T = c.nli; const double k = c.k; w.z.assign(2 * (U * U * 2 + U * E * 3 + 3 * U * E + 3 * U * U + 3 * U * U + U * E) + U * E, cd(0)); w.cls.assign(NL, 0.);
   cd *z = w.z.data(); auto take = [&](int n) { cd *q = z; z += n; return q; }; cd *F[2], *V[2], *R[2], *P[2], *G[2], *X[2], *Q[2], *t[2], *vv[2];
   for (int s = 0; s < 2; s++) {
@@ -76,22 +76,23 @@ static double lifted(const Cell &c, const double *C, Work &w) {
       for (int j = 0; j < U; j++) { cd f = 0; for (int e = 0; e < E; e++) f += mulc(vv[s][j * E + e], x[e]); Q[s][(3 * i + b) * U + j] = f; }
       g[3 * (i + s * U) + b] = Q[s][(3 * i + b) * U + i].real() * D;
     }
+    if (!second) continue;
     for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) for (int j = 0; j < U; j++) for (int d = 0; d < 3; d++) w.Hy[3 * (i + s * U) + b][3 * (j + s * U) + d] -= D * (mulc(t[s][(3 * j + d) * U + i], Q[s][(3 * i + b) * U + j]) + mulc(t[s][(3 * i + b) * U + j], Q[s][(3 * j + d) * U + i])).real();
     for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) for (int d = 0; d <= b; d++) {
       double f = 0; for (int e = 0; e < E; e++) f -= k * k * c.em[3 * e + b] * c.em[3 * e + d] * mulc(vv[s][i * E + e], G[s][i * E + e]).real();
       for (int a = 0; a < U; a++) if (int o = c.oc[3 * a + b] * c.oc[3 * a + d]) { cd u = 0; for (int e = 0; e < E; e++) u += mulc(vv[s][i * E + e], R[s][a * E + e]); f += k * k * o * mulc(u, F[s][i * U + a]).real(); }
       int A = 3 * (i + s * U) + b, B = 3 * (i + s * U) + d; w.Hy[A][B] += D * f; if (b != d) w.Hy[B][A] += D * f; }
   }
-  for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) {   // one electron of each spin
+  if (second) for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) {   // one electron of each spin
     std::fill(W, W + U * E, cd(0)); const cd *x = X[0] + (3 * i + b) * E; for (int l = 0; l < T; l++) { const int *q = c.li + 5 * l; double f = C[q[4]]; if (f != 0) W[q[2] * E + q[3]] += f * mulc(V[0][q[0] * U + i], x[q[1]]); }
     for (int j = 0; j < U; j++) { cd u[512]; std::fill(u, u + E, cd(0)); for (int a = 0; a < U; a++) { cd f = V[1][a * U + j]; for (int e = 0; e < E; e++) u[e] += mulc(f, W[a * E + e]); }
       for (int d = 0; d < 3; d++) { const cd *r = X[1] + (3 * j + d) * E; double f = 0; for (int e = 0; e < E; e++) f += u[e].real() * r[e].real() - u[e].imag() * r[e].imag(); w.Hy[3 * i + b][3 * (j + U) + d] += D * f; w.Hy[3 * (j + U) + d][3 * i + b] += D * f; } }
   }
-  for (int i = 0; i < H; i++) { w.Gy[i] += g[i]; for (int j = 0; j < H; j++) w.Hy[i][j] -= g[i] * g[j]; }
+  for (int i = 0; i < H; i++) { w.Gy[i] += g[i]; if (second) for (int j = 0; j < H; j++) w.Hy[i][j] -= g[i] * g[j]; }
   for (double &q : w.cls) q *= D; return 1 + S;
 }
 // log psi, gradient, Laplacian, local energy; der: d log psi / d parameter.  a0 softens contacts, as in jstate3.local
-static Out local(const Cell &c, const Par &P, const double *x, double a0, double *gr, Work &w, bool pot = true, double *der = nullptr) {
+static Out local(const Cell &c, const Par &P, const double *x, double a0, double *gr, Work &w, bool pot = true, double *der = nullptr) {   // pot = false: no potential and no Laplacian
   Out o{}; const double k = c.k, ik2 = 1 / (k * k), r3 = std::sqrt(3.); double val = 0, lap = 0, a = P.f0, la = 0, V = 0; double *ga = w.ga;
   std::fill(gr, gr + H, 0.); std::fill(ga, ga + H, 0.); std::memset(w.Z, 0, sizeof w.Z); std::memset(w.DS, 0, sizeof w.DS); std::memset(w.J, 0, sizeof w.J); std::memset(w.ly, 0, sizeof w.ly); std::copy(x, x + H, w.y); for (int i = 0; i < H; i++) w.J[i][i] = 1;
   bool field = P.f0 != 0; for (const double *q = &P.fg[0][0]; q < &P.fs[0] + 8; q++) field |= *q != 0; field |= der != nullptr; double shr[8] = {0}, sht[8] = {0}, capf = 0;
@@ -159,12 +160,12 @@ static Out local(const Cell &c, const Par &P, const double *x, double a0, double
     w.M[i][j] = m; for (int b = 0; b < 3; b++) w.Mg[b][i][j] = g[b]; for (int b = 0; b < 6; b++) w.Mh[b][i][j] = h[b]; }
   double ld, sg; inverse(w.M, w.B, ld, sg); val += ld;
   auto mm = [](const double (&A)[U][U], const double (&B)[U][U], double (&C)[U][U]) { std::memset(C, 0, sizeof C); for (int i = 0; i < U; i++) for (int l = 0; l < U; l++) { double z = A[i][l]; for (int j = 0; j < U; j++) C[i][j] += z * B[l][j]; } };
-  for (int b = 0; b < 3; b++) { mm(w.Mg[b], w.B, w.MB[b]); mm(w.B, w.Mg[b], w.BM[b]); } for (int b = 0; b < 3; b++) for (int d = 0; d < 3; d++) mm(w.MB[b], w.Mg[d], w.MBM[b][d]);
+  for (int b = 0; b < 3; b++) { mm(w.Mg[b], w.B, w.MB[b]); mm(w.B, w.Mg[b], w.BM[b]); } if (pot) for (int b = 0; b < 3; b++) for (int d = 0; d < 3; d++) mm(w.MB[b], w.Mg[d], w.MBM[b][d]);
   for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) { w.Gy[3 * i + b] = w.MB[b][i][i]; w.Gy[3 * (i + U) + b] = -w.BM[b][i][i]; }
-  for (int i = 0; i < U; i++) for (int j = 0; j < U; j++) for (int b = 0; b < 3; b++) for (int d = 0; d < 3; d++) {
+  if (pot) for (int i = 0; i < U; i++) for (int j = 0; j < U; j++) for (int b = 0; b < 3; b++) for (int d = 0; d < 3; d++) {
     w.Hy[3 * i + b][3 * j + d] = -w.MB[b][i][j] * w.MB[d][j][i]; w.Hy[3 * (i + U) + b][3 * (j + U) + d] = -w.BM[b][j][i] * w.BM[d][i][j]; double z = w.B[j][i] * (w.MBM[b][d][i][j] - w.Mh[ab[b][d]][i][j]); w.Hy[3 * i + b][3 * (j + U) + d] = z; w.Hy[3 * (j + U) + d][3 * i + b] = z; }
-  for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) for (int d = 0; d < 3; d++) { double z = 0, y = 0; for (int j = 0; j < U; j++) { z += w.B[j][i] * w.Mh[ab[b][d]][i][j]; y += w.B[i][j] * w.Mh[ab[b][d]][j][i]; } w.Hy[3 * i + b][3 * i + d] += z; w.Hy[3 * (i + U) + b][3 * (i + U) + d] += y; }
-  { bool any = der != nullptr; for (double q : P.lift) any |= q != 0; if (any && c.ncl) { double t = lifted(c, P.lift, w); val += std::log(std::fabs(t)); if (t < 0) sg = -sg; } }
+  if (pot) for (int i = 0; i < U; i++) for (int b = 0; b < 3; b++) for (int d = 0; d < 3; d++) { double z = 0, y = 0; for (int j = 0; j < U; j++) { z += w.B[j][i] * w.Mh[ab[b][d]][i][j]; y += w.B[i][j] * w.Mh[ab[b][d]][j][i]; } w.Hy[3 * i + b][3 * i + d] += z; w.Hy[3 * (i + U) + b][3 * (i + U) + d] += y; }
+  { bool any = der != nullptr; for (double q : P.lift) any |= q != 0; if (any && c.ncl) { double t = lifted(c, P.lift, w, pot); val += std::log(std::fabs(t)); if (t < 0) sg = -sg; } }
   if (der) {   // everything is linear in its parameter except through the cap and the moved positions
     Par &d = *(Par *)der; std::memset(der, 0, sizeof(Par)); const double *G = w.Gy; int n = 0; for (int q = 0; q < c.ncl; q++) d.lift[q] = w.cls[q];
     for (int i = 0; i < 4; i++) { d.p[i] = shr[i]; d.ps[i] = sht[i]; } for (int i = 0; i < 8; i++) d.fs[i] = capf * shr[i]; d.f0 = capf;
@@ -175,8 +176,9 @@ static Out local(const Cell &c, const Par &P, const double *x, double a0, double
     for (int i = 0; i < N; i++) for (int f = 0; f < NF; f++) for (int m = 0; m < 8; m++) { double *q = m < 3 ? d.fv[f] : d.ft[f], a = w.Z[i][0][f][m], b = w.Z[i][1][f][m]; q[0] += capf * a * a; q[1] += capf * b * b; q[2] += capf * 2 * a * b; }
     for (int q = 0; q < c.norb; q++) if (c.oi[q] >= 0) { double C[N], S[N]; for (int i = 0; i < N; i++) { double t = 0; for (int b = 0; b < 3; b++) t += c.orb[3 * q + b] * w.y[3 * i + b]; C[i] = std::cos(t); S[i] = std::sin(t); } double t = 0; for (int i = 0; i < U; i++) for (int j = 0; j < U; j++) t += w.B[j][i] * (C[i] * C[j + U] + S[i] * S[j + U]); d.orb[c.oi[q]] += 2 * t; }
   }
-  std::memset(w.JJ, 0, sizeof w.JJ); for (int i = 0; i < H; i++) for (int l = 0; l < H; l++) { double z = w.J[i][l]; for (int j = 0; j < H; j++) w.JJ[i][j] += z * w.J[l][j]; }
-  double t = 0; for (int i = 0; i < H; i++) { double z = 0; for (int j = 0; j < H; j++) { t += w.Hy[i][j] * w.JJ[i][j]; z += w.J[i][j] * w.Gy[j]; } gr[i] += z; t += w.Gy[i] * w.ly[i]; } lap += t;
+  if (pot) { std::memset(w.JJ, 0, sizeof w.JJ); for (int i = 0; i < H; i++) for (int l = 0; l < H; l++) { double z = w.J[i][l]; for (int j = 0; j < H; j++) w.JJ[i][j] += z * w.J[l][j]; }
+  double t = 0; for (int i = 0; i < H; i++) { for (int j = 0; j < H; j++) t += w.Hy[i][j] * w.JJ[i][j]; t += w.Gy[i] * w.ly[i]; } lap += t; }
+  for (int i = 0; i < H; i++) { double z = 0; for (int j = 0; j < H; j++) z += w.J[i][j] * w.Gy[j]; gr[i] += z; }
   double g2 = 0; for (int i = 0; i < H; i++) g2 += sq(gr[i]);
   if (pot) { double C[1024], S[1024]; rho(c, x, c.vw, c.nvw, C, S, 0, N); double z = 0; for (int q = 0; q < c.nvw; q++) z += c.vc[q] * (C[q] * C[q] + S[q] * S[q]); V = 1e6 / N / c.rs * (V + .5 * z + c.v0); }
   o.val = val; o.sign = sg; o.lap = lap; o.V = V; o.g2 = g2; o.E = V - c.K * (lap + g2); return o;
