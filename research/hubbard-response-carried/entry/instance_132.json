@@ -1,0 +1,12 @@
+{
+ "model": "Hubbard",
+ "lattice": "rectangular-6x48",
+ "n_sites": 288,
+ "boundary": "P",
+ "params": {
+  "Nf": 132,
+  "U": 8
+ },
+ "instance_id": "Hubbard/rectangular-6x48_288_P_132_8",
+ "rows": []
+}

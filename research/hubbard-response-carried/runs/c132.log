@@ -1,0 +1,3 @@
+(6, 48, 132) gap 0.102
+linear fit on 8192 samples: anchor -0.67938, held-out gain -0.00233 +- 0.00029, weight share 0.27, numbers 792
+linear fit on 8192 samples: anchor -0.67938, held-out gain -0.00289 +- 0.00033, weight share 0.15, numbers 1, factor 1.284

@@ -1,0 +1,17 @@
+# Two-body response fitted on a small cell and carried to 6x48
+
+Work for X-hubbard-response-6x48-dilute on the `research-index` branch. U = 8, periodic, no t'. The state is the propagator determinant of `../hubbard-backflow` times the two-body response of N-04 (branch `claude-n04-spin-order-sum-20261223`, `research/hubbard-response`), whose engine files are copied here (`fast.*`, `loc.*`, `joint.*`, `fit.py`, `lfit.py`). `fast2.cpp` is Q-10's faster version with a fix: the sums kept for local energies left out exchange moves, so they are dropped after each energy.
+
+| File | What it does |
+|---|---|
+| `cells.py` | every number on a reference lattice, mapped to any torus, for any stripe period |
+| `afit.py` | fits the determinant alone on a small cell |
+| `rfit.py` | trains the determinant and the response together; `--anchor` and `--resp` take them from a run on another cell |
+| `rcarry.py`, `rfinal.py` | state file on another cell without training (one factor refitted), or after training there |
+| `rmeas.py` | energy from fresh random starts |
+| `starts3.py`, `hidden.py` | crowded starts; checks whether large log psi is real or rounding |
+| `pack.sh`, `off.sh` | package for the official verifier, resumable official run |
+| `entry/6x48_132`, `entry/6x48_120` | the two packages |
+| `runs/` | states and logs; `q1.sh` to `q4.sh` are the exact commands |
+
+Copy `pbf.*`, `hubbf.*`, `mf.py` and `start.py` from `../hubbard-backflow` next to these files, then `bash build.sh`.

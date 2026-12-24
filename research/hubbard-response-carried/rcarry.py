@@ -1,0 +1,3 @@
+"""Carry a run of rfit.py to another cell: replay the orbital steps, keep the response numbers, fit one common factor there. rcarry.py run.npz lam lx,ly,nup out.npz chunks seed"""
+import sys, numpy as np, cells as J, resplib as Q
+run, lam, cell, out, chunks, seed = sys.argv[1], int(sys.argv[2]), tuple(map(int, sys.argv[3].split(","))), sys.argv[4], int(sys.argv[5]), int(sys.argv[6]); c = J.Cell(J.Ref(lam), *cell); st = J.build(c, run); co, _ = J.coefs(run); F, Hh, e, x = Q.sample(st, chunks, seed); print(cell, "gap", round(c.gap, 4)); Q.linear(F, Hh, e, c.L, ncl=lam // 2); k, c0 = Q.linear(F, Hh, e, c.L, coef=co, ncl=lam // 2); st.save(out, coef=k, c0=c0, taus=[.4], rmax=1, x=x)

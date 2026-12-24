@@ -1,0 +1,8 @@
+1024 E/site -0.828964 +- 0.000395 var 0.0278 R-hat 1.0445 logpsi 1.2426 halves +0.000363 acc 0.138 drift 6e-12 25/s
+2048 E/site -0.828995 +- 0.000337 var 0.0446 R-hat 1.0190 logpsi 1.1103 halves -0.000060 acc 0.138 drift 2e-11 28/s
+3072 E/site -0.829188 +- 0.000262 var 0.0385 R-hat 1.0138 logpsi 1.0818 halves -0.000510 acc 0.137 drift 5e-11 28/s
+4096 E/site -0.829228 +- 0.000204 var 0.0346 R-hat 1.0089 logpsi 1.0566 halves -0.000468 acc 0.137 drift 4e-12 26/s
+5120 E/site -0.829198 +- 0.000177 var 0.0342 R-hat 1.0077 logpsi 1.0538 halves -0.000016 acc 0.137 drift 4e-11 26/s
+6144 E/site -0.829194 +- 0.000173 var 0.0353 R-hat 1.0061 logpsi 1.0503 halves -0.000013 acc 0.137 drift 1e-11 28/s
+7168 E/site -0.829273 +- 0.000151 var 0.0339 R-hat 1.0038 logpsi 1.0349 halves -0.000085 acc 0.137 drift 3e-11 28/s
+8192 E/site -0.829287 +- 0.000139 var 0.0335 R-hat 1.0031 logpsi 1.0327 halves -0.000116 acc 0.137 drift 4e-10 27/s
