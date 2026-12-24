@@ -23,6 +23,6 @@ compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 3
-  notes: "Own Metropolis sampling, two fresh seeds, 64 chains each, 8192 local-energy configurations; no official verifier run. First user entry for this instance. See README.md."
+  notes: "Own Metropolis sampling, two fresh seeds, 64 chains each, 8192 local-energy configurations; no official verifier run. Does not beat the listed best variational -14626.3 microhartree/electron (MP-NQS, Pescia et al. 2024); see README.md correction."
 paper: null
 date: "2026-12-23"
