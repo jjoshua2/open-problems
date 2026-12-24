@@ -1,0 +1,221 @@
+{
+  "metadata_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "registry_prior_commit": "354616b1f518b75fcb74be91ced251b8e055f3c4",
+  "source_commit": "25323ffd66b9aefa717bfda79d675f2e8bcf51a5",
+  "attribution": "detochenko #350635 revised multi-mode witness; independently enclosed finite N246 transfer",
+  "count": 4,
+  "tested": 4,
+  "unit": "Hartree/electron",
+  "certificates": [
+    {
+      "prior_lower_rational": "5901/12500",
+      "gain_over_prior_floor": 0.036274,
+      "id": "HEG3D/sc_246_P_123_123_1",
+      "N": 246,
+      "Nup": 123,
+      "Ndn": 123,
+      "stretch": "1",
+      "split": "37/100",
+      "rs": "1",
+      "b": "1",
+      "scales": [
+        "99091/100000",
+        "10031/10000",
+        "12629/12500"
+      ],
+      "lower_endpoint": 0.5083543310637982,
+      "lower_rational": "254177/500000",
+      "kinetic_electrostatic_comparison_lower": 0.21371843820687128,
+      "kinetic_electrostatic_comparison_upper": 0.213718438206878,
+      "improvement_lower": 0.294635561793122,
+      "gain_over_prior_exact": "18137/500000",
+      "lower_total_Ha_rational": "31263771/250000",
+      "official_metadata_blob_sha": "770e6ebfd169076d9f676854e8aaca32411522fa",
+      "official_best_listed_VMC_Ha_per_e": 0.5969,
+      "finite_norm_and_tail": {
+        "N": 246,
+        "Nup": 123,
+        "Ndn": 123,
+        "stretch": "1",
+        "split": "37/100",
+        "diagnostics": true,
+        "row_norm_upper": 0.9995913128419597,
+        "mode_norm_uppers": [
+          0.9995823869255197,
+          0.9995861362822571,
+          0.9995913128419597
+        ],
+        "grid": 119825,
+        "orbits": 2963,
+        "radius_shells": 782,
+        "scales": [
+          "99091/100000",
+          "10031/10000",
+          "12629/12500"
+        ],
+        "tail_upper": 1.9139996960443312e-18,
+        "self_upper": 1.384591554690451,
+        "constant_lower": -1.5761742122955835,
+        "CH_upper": 0.0708398858710207
+      }
+    },
+    {
+      "prior_lower_rational": "-2323/20000",
+      "gain_over_prior_floor": 0.001505,
+      "id": "HEG3D/sc_246_P_123_123_5",
+      "N": 246,
+      "Nup": 123,
+      "Ndn": 123,
+      "stretch": "1",
+      "split": "4/5",
+      "rs": "5",
+      "b": "3/8",
+      "scales": [
+        "99091/100000",
+        "10031/10000",
+        "12629/12500"
+      ],
+      "lower_endpoint": -0.11464455400819293,
+      "lower_rational": "-22929/200000",
+      "kinetic_electrostatic_comparison_lower": -0.13545126247172523,
+      "kinetic_electrostatic_comparison_upper": -0.13545126247172481,
+      "improvement_lower": 0.020806262471724818,
+      "gain_over_prior_exact": "301/200000",
+      "lower_total_Ha_rational": "-2820267/100000",
+      "official_metadata_blob_sha": "3c8a3fd000e0d40071013a16ddc74b72e94d7bf5",
+      "official_best_listed_VMC_Ha_per_e": -0.07443,
+      "finite_norm_and_tail": {
+        "N": 246,
+        "Nup": 123,
+        "Ndn": 123,
+        "stretch": "1",
+        "split": "4/5",
+        "diagnostics": true,
+        "row_norm_upper": 0.9995913128419597,
+        "mode_norm_uppers": [
+          0.9995823869255197,
+          0.9995861362822571,
+          0.9995913128419597
+        ],
+        "grid": 119825,
+        "orbits": 2963,
+        "radius_shells": 782,
+        "scales": [
+          "99091/100000",
+          "10031/10000",
+          "12629/12500"
+        ],
+        "tail_upper": 1.4122634744109018e-20,
+        "self_upper": 0.5657587425625277,
+        "constant_lower": -0.9452369794359531,
+        "CH_upper": 0.0708398858710207
+      }
+    },
+    {
+      "prior_lower_rational": "-3677/50000",
+      "gain_over_prior_floor": 0.002171,
+      "id": "HEG3D/sc_246_P_123_123_10",
+      "N": 246,
+      "Nup": 123,
+      "Ndn": 123,
+      "stretch": "1",
+      "split": "4/5",
+      "rs": "10",
+      "b": "49/200",
+      "scales": [
+        "99091/100000",
+        "10031/10000",
+        "12629/12500"
+      ],
+      "lower_endpoint": -0.07136834869908372,
+      "lower_rational": "-71369/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.07886281561793133,
+      "kinetic_electrostatic_comparison_upper": -0.07886281561793118,
+      "improvement_lower": 0.007493815617931179,
+      "gain_over_prior_exact": "2171/1000000",
+      "lower_total_Ha_rational": "-8778387/500000",
+      "official_metadata_blob_sha": "3051cc436e5599ab2db1e5f04ba4f3771a3a5b6a",
+      "official_best_listed_VMC_Ha_per_e": -0.05274,
+      "finite_norm_and_tail": {
+        "N": 246,
+        "Nup": 123,
+        "Ndn": 123,
+        "stretch": "1",
+        "split": "4/5",
+        "diagnostics": true,
+        "row_norm_upper": 0.9995913128419597,
+        "mode_norm_uppers": [
+          0.9995823869255197,
+          0.9995861362822571,
+          0.9995913128419597
+        ],
+        "grid": 119825,
+        "orbits": 2963,
+        "radius_shells": 782,
+        "scales": [
+          "99091/100000",
+          "10031/10000",
+          "12629/12500"
+        ],
+        "tail_upper": 1.4122634744109018e-20,
+        "self_upper": 0.5657587425625277,
+        "constant_lower": -0.9452369794359531,
+        "CH_upper": 0.0708398858710207
+      }
+    },
+    {
+      "prior_lower_rational": "-4113/100000",
+      "gain_over_prior_floor": 0.000792,
+      "id": "HEG3D/sc_246_P_123_123_20",
+      "N": 246,
+      "Nup": 123,
+      "Ndn": 123,
+      "stretch": "1",
+      "split": "4/5",
+      "rs": "20",
+      "b": "31/200",
+      "scales": [
+        "99091/100000",
+        "10031/10000",
+        "12629/12500"
+      ],
+      "lower_endpoint": -0.040337172585270316,
+      "lower_rational": "-20169/500000",
+      "kinetic_electrostatic_comparison_lower": -0.04221570390448285,
+      "kinetic_electrostatic_comparison_upper": -0.04221570390448278,
+      "improvement_lower": 0.0018777039044827817,
+      "gain_over_prior_exact": "99/125000",
+      "lower_total_Ha_rational": "-2480787/250000",
+      "official_metadata_blob_sha": "ad6c26c8288e05b28926c04f6ca75af0c4e036a1",
+      "official_best_listed_VMC_Ha_per_e": -0.031375,
+      "finite_norm_and_tail": {
+        "N": 246,
+        "Nup": 123,
+        "Ndn": 123,
+        "stretch": "1",
+        "split": "4/5",
+        "diagnostics": true,
+        "row_norm_upper": 0.9995913128419597,
+        "mode_norm_uppers": [
+          0.9995823869255197,
+          0.9995861362822571,
+          0.9995913128419597
+        ],
+        "grid": 119825,
+        "orbits": 2963,
+        "radius_shells": 782,
+        "scales": [
+          "99091/100000",
+          "10031/10000",
+          "12629/12500"
+        ],
+        "tail_upper": 1.4122634744109018e-20,
+        "self_upper": 0.5657587425625277,
+        "constant_lower": -0.9452369794359531,
+        "CH_upper": 0.0708398858710207
+      }
+    }
+  ],
+  "excluded_tested": [],
+  "untested_official": []
+}
