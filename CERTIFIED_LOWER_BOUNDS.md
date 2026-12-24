@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**435 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**453 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -909,3 +909,33 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | HEG2D/square_114_P_57_57_10 | -6441/62500 | -367137/31250 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
 | HEG2D/square_114_P_57_57_20 | -53591/1000000 | -3054687/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
 | HEG2D/square_114_P_57_57_30 | -36257/1000000 | -2066649/500000 | HEG2D-CAR | ready; improves HEG2D-SMEAR |
+
+
+## J1J2-FIN-TRANSFER — 18 new O/PO and four stronger periodic bounds
+
+[Proof, pinned source witness, exact checker, table, and dependency copies](https://github.com/jjoshua2/open-problems/tree/d0b092037694a9f419ba1fcfa02496b3f11b5720/research/certified-j1j2-finite-transfer), archive `d0b092037694a9f419ba1fcfa02496b3f11b5720`. Independently revalidated 56 exact MAG PSD blocks (existing original certificates), rotated local halo injectivity, actual finite tori and all seam bonds. A global spin-rotation twirl and independent tiles transfer the finite periodic lower to open squares and mixed-boundary cylinders while preserving exact internal energy and giving zero crossing-bond expectation. Four periodic improvements: exact .1 convex combination of existing MAG .2 and attributed external finite folded H(0) witness; for 10×10 J2≥1 original SQ16-4S-v2 exact diagonal embedding plus MAG H(1) with full operator product cancellation. Preserve original authors' credit; no new optimizer or new variational score. Fresh independent replay regenerated all 22 rows byte-for-byte. Physical S·S energy/site converted to QMBL Pauli storage by 4N. Distinct count 453.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/rectangular-8x16_128_PO_0.5 | -528931/1000000 S·S | -4231448/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.2 | -124013/200000 S·S | -124013/500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.3 | -585683/1000000 S·S | -585683/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.4 | -551301/1000000 S·S | -551301/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.5 | -528931/1000000 S·S | -528931/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.6 | -526311/1000000 S·S | -526311/2500 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.7 | -282089/500000 S·S | -282089/1250 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_O_0.8 | -313827/500000 S·S | -313827/1250 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_100_P_0.1 | -1367472097978834483/2107109654476400000 S·S | -1367472097978834483/5267774136191000 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+| J1J2/square_100_P_1.2 | -1454611/1600000 S·S | -1454611/4000 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+| J1J2/square_100_P_1.5 | -17916451/16000000 S·S | -17916451/40000 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
+| J1J2/square_144_O_0.2 | -124013/200000 S·S | -1116117/3125 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.3 | -585683/1000000 S·S | -5271147/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.4 | -551301/1000000 S·S | -4961709/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.5 | -528931/1000000 S·S | -4760379/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.6 | -526311/1000000 S·S | -4736799/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.7 | -282089/500000 S·S | -5077602/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_144_O_0.8 | -313827/500000 S·S | -5648886/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_O_0.2 | -124013/200000 S·S | -496052/3125 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_O_0.5 | -528931/1000000 S·S | -2115724/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_O_0.8 | -313827/500000 S·S | -2510616/15625 | J1J2-FIN-TRANSFER | ready; finite transfer |
+| J1J2/square_64_P_0.1 | -273841887816382403/420482652012400000 S·S | -547683775632764806/3285020718846875 | J1J2-FIN-TRANSFER | improves prior; attribution retained |
