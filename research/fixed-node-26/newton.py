@@ -32,6 +32,7 @@ C = js.Cell(N, RS, fn.U)
 K = C.K
 STEP = env("STEP", 0.13 * (26 / N) ** 0.55 * (30 / RS) ** 0.25)
 MU, SUB = env("MU", 0.37) * K, int(env("SUB", 24))  # damping, cheap moves per test of the factor
+GUIDE = env("GUIDE", 26)  # how much more often the neighbourhood of the zeros is visited
 SAFE, FOLDS = (
     env("SAFE", 1.0),
     16,
@@ -135,8 +136,10 @@ SLOPE = pmap(jax.grad(lambda p, y: A(*p, y), argnums=1))  # gradient of A with r
 
 # ---------------------------------------------------------------- sampling
 def guide(D):
-    """1 / b of the guided samples: b is about twice the median of |grad log|D||^2"""
-    return 1.7 / D[3]
+    """1 / b of the guided samples: b is a tenth of the median of |grad log|D||^2, so most samples are near a zero for some electron.  The error of the energy
+    hardly depends on b, that of the forces on the zeros does: at 26 electrons, rs 10, 4570 with b = c / 1.7, 2910 with this one
+    """
+    return GUIDE / D[3]
 
 
 def plain(c):
@@ -379,7 +382,7 @@ def main(start, out, rounds, draws, mode):
         ts = time.time() - t0
         e = energy(*P, xs)[1].reshape(-1)
         W = weights(*P, xs).reshape(-1)
-        near = 1 / (1 + ((1 / W - 1) / 4) ** 2)  # one at ordinary positions, zero next to the zeros
+        near = 1 / (1 + ((1 / W - 1) / (2.4 * GUIDE)) ** 2)  # one at ordinary positions, zero next to the zeros
         W /= W.mean()
         te = time.time() - t0
         Y = xs.reshape(-1, N, 2)

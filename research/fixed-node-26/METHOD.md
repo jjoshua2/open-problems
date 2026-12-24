@@ -44,6 +44,7 @@ At a zero of psi, `grad log|D|` and n diverge and nothing else does. The fade a 
 | 26 electrons, rs 50 | refitted smooth state | the same | -14.8 ± 0.6 | -15.0 ± 0.7 |
 | 26 electrons, rs 20 | refitted smooth state | the form above, h = 0 | -28.6 ± 1.7 | -29.8 ± 1.5 |
 | 42 electrons, rs 30 | refitted state with ripples | the form above, h = 0 | -22.6 ± 1.1 | -21.9 ± 0.7 |
+| 26 electrons, rs 20 | refitted state with ripples | the form above | -37.2 ± 0.7 | -38.1 ± 0.8 |
 
 The first four rows are earlier forms with the same idea. The first had a `tanh` for the bound and a drift that was limited, not faded. The smooth form of the fourth row faded the whole factor with `|grad log psi|^2`, which is not small at ordinary positions either. On the same samples of the plain 26-electron state it gains 34.8 and the present form 32.4 to 33.4 in first order, with the other parameters following. The present form has a much weaker tail of huge energies near the zeros: a random position there carries 10 to 20 times less.
 
@@ -65,7 +66,7 @@ With h fitted (542) and w at 11 robust deviations, a second joint refit lies 2.7
 
 42 electrons, rs 30, with ripples (below): **-31966.6 ± 0.6**, two measurements (stored starts -31967.0 ± 0.9, random starts -31966.2 ± 0.8). The plain state is at -31931.6 ± 1.0, the unfitted factor brings it to -31951.1 ± 1.8. Our open entry [#43](https://github.com/quantum-many-body-leaderboard/open-problems/pull/43) states -31923.5 ± 5.0, the listed one is -31840.9 ± 0.4. The floor for our zeros is -31977.6 ± 1.4 (branch `claude/project-thread-lvyxf2`).
 
-**Guided samples.** Next to a zero E_L and the derivatives of the parameters that move it go like one over the distance, so averages over psi'^2 hang on a few samples: with an earlier form 12 of 16,384 positions held 78% of the variance. The refit therefore samples `psi'^2 (1 + |grad log|D||^2 / b)` and weights each sample back (`newton.weights`), and nothing needs to be cut off. Without this, refits moved towards states with rarer and larger outliers.
+**Guided samples.** Next to a zero E_L and the derivatives of the parameters that move it go like one over the distance, so averages over psi'^2 hang on a few samples: with an earlier form 12 of 16,384 positions held 78% of the variance. The refit therefore samples `psi'^2 (1 + |grad log|D||^2 / b)` and weights each sample back (`newton.weights`), and nothing needs to be cut off. Without this, refits moved towards states with rarer and larger outliers. How strong the guide is hardly matters for the energy, but it does for the forces on the zeros: at 26 electrons, rs 10, their noise falls from 4,570 with b = c / 1.7 (used until 2026-12-24 05:30 UTC) to 2,910 with b = c / 26, a tenth of the usual `|grad log|D||^2`.
 
 The local energy of psi' itself (all second derivatives, `fn.mover_energy`) has half the spread of `E_L + K |grad chi|^2`: 165 against 314. A sample of it is worth four.
 
@@ -90,7 +91,7 @@ Perturbation theory gives such a law without a fitted number. A density wave k p
 
 with `omega = kappa sqrt((k^2 / S0)^2 + 2 k / (rs^3 kappa^2))` for density waves, `omega = kappa k^2 / S0` for spin waves and S0(k) the structure factor of the filled shells. Fitted over formula: 0.8 to 1.1 for density waves with k up to 2.2, 0.35 to 0.7 near k = 3; 0.6 to 2 for spin waves, about 1.4 on average.
 
-What it is worth at 26 electrons, rs 30, with the same positive factor: no backflow -31857.6 ± 4.6, the formula -31903.9 ± 4.3, fitted zeros -31952.2 ± 3.0. So half of the gain follows from the law. The rest is in the short-range part and the spin part.
+What it is worth at 26 electrons, rs 30, with the same positive factor: no backflow -31857.6 ± 4.6, the formula -31903.9 ± 4.3, fitted zeros -31952.2 ± 3.0. So half of the gain follows from the law. The rest is in the short-range part and the spin part. `backflow_law.py` prints the table for any state and samples the three energies.
 
 ## What the factor replaces
 
