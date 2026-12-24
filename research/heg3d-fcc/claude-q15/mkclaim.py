@@ -4,7 +4,7 @@ o=subprocess.run([sys.executable,'summ.py'],capture_output=True,text=True).stdou
 for l in o.splitlines():
     m=re.match(r'h(\S+?)_(\d+)\s+(\d+):(\d+) rs\s+\d+ E (\S+)\((\S+)\).*below bar (\S+)',l)
     if m and 'trapped 0 of' in open(f'runs/c_h{m[1]}_{m[2]}.log').read(): R.setdefault((m[1],int(m[3]),int(m[4])),[]).append((int(m[2]),m[7]))
-note={'130':'done, two runs each','137p':'done by the helper, two runs each','178':'helper: rs 60, 70, 80 and 100 done, rs 30, 40 and 50 open','136':'this claim: rs 50 done, the rest running','140':'helper, claim X-q15-checks-140','226':'rs 50 is this claim (first run qualified, second after 136). The rest is open for the helper','184a':'this claim, after 136'}
+note={'130':'done, open as #255 to #261','137p':'done by the helper, open as #262 to #268','178':'helper: rs 60, 70, 80 and 100 done, rs 30, 40 and 50 open','136':'this claim: rs 50 done, the rest running','140':'helper, claim X-q15-checks-140','226':'rs 50 is this claim (first run qualified, second after 136). The rest is open for the helper','184a':'this claim, after 136'}
 s+=f'''
 ## Fitted cells, and who runs the full checks
 

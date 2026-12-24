@@ -1,0 +1,12 @@
+electron gas: burn in until the electrons have covered their spacing
+
+The burn-in was 2000 all-electron moves (20 N above 100 electrons) at every density. At low density the tuned step is a
+small part of the electron spacing, and crystal states, whose electrons start from uniform random positions and have to
+find their lattice sites, are not settled by then. Both runs of HEG3D/bcc_64_P_32_32_100 fail the thermalisation gate
+for this reason, with the right energy.
+
+The burn-in now goes on until it is four times the moves a random walk of the tuned step needs to cover the spacing,
+between n_burn and 10 n_burn. Where n_burn is enough already, a seed gives the same numbers as before.
+test_burn_in_covers_the_electron_spacing checks the rule and that collect() follows it.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

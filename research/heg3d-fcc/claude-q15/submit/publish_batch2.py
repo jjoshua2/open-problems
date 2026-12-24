@@ -1,0 +1,122 @@
+"""Open the batch of new pull requests shown to jjoshua2 on 2026-12-24, one step after the other. Run by jjoshua2, with gh signed in, on Linux or WSL.
+Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]
+--no-verifier leaves out the pull request on the verifier.
+--dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch2/texts.md.
+It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
+Each step runs a script or takes files that were prepared earlier, fetched at a fixed commit.
+Needs git, gh, Python 3.11 or later and 1 GB of disk. Files go to the folder publish-batch2 in the current directory."""
+import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse as U, urllib.request
+R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch2")
+HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
+MINE = "@@MINE@@"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = @@N@@
+V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
+VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
+# names in the shared agents.json: agents/sources.txt on research-index at 00b3e0c37f6a820fe2d4a24e2480d21411c321db, with the rule of agents/agents_json.py there
+NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
+def shared(text, names):
+    """The leaderboard's agents.json with the missing names added after its last entry, byte for byte as agents_json.py writes it."""
+    have = json.loads(text)
+    for k in names:
+        new = sorted(set(names[k]) - set(have[k]), key=lambda s: (s.lower(), s)); m = re.search(r'("%s": \{\n.*?)(\n  \})' % k, text, re.S)
+        if new: text = text[:m.end(1)] + "".join(",\n    " + json.dumps(n, ensure_ascii=False) + ": []" for n in new) + text[m.start(2):]
+    got = json.loads(text); assert all(set(names[k]) | set(have[k]) == set(got[k]) and all(got[k][n] == have[k][n] for n in have[k]) for k in names); return text
+class Stop(Exception): pass
+def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
+def file(sha, path): return gh("api", f"repos/{R}/contents/{path}?ref={sha}", "-H", "Accept: application/vnd.github.raw")
+def fetch(sha, path): f = f"{W}/{sha[:8]}_{os.path.basename(path)}"; open(f, "w").write(file(sha, path)); return f
+def parse(url): q = U.parse_qs(U.urlsplit(url).query); return dict(branch=U.urlsplit(url).path.split("jjoshua2:open-problems:")[1], title=q["title"][0], body=q["body"][0])
+def child(*cmd, cwd=None):
+    """Run a prepared script, show its lines, and return the pull request pages it printed."""
+    pages = []; p = subprocess.Popen([str(c) for c in cmd], cwd=cwd or W, text=True, stdout=subprocess.PIPE, env=dict(os.environ, PYTHONUNBUFFERED="1"))
+    for l in p.stdout:
+        if l.startswith(f"https://github.com/{UP}/compare/"): pages.append(parse(l.strip()))
+        elif dry and l.startswith("would change") and l.rstrip().endswith(" agents.json"): pass      # listed in step 1
+        elif l.strip() and not re.match(r"h = [\d.]+:|.*press Create pull request", l) and not (dry and any(l.strip() == t for t in TITLES)): print("  " + l.rstrip(), flush=True)
+    if p.wait(): raise Stop(f"{os.path.basename(str(cmd[1]))} ended with an error (see the lines above)")
+    return pages
+TITLES = set(); texts = []
+def pull(e):
+    if dry: print(f"  would open a pull request: {e['title']}   (from {e['branch']})"); texts.append((e["title"], e["body"])); return
+    have = json.loads(gh("api", f"repos/{UP}/pulls?state=all&head=jjoshua2:{e['branch']}"))
+    if have: print(f"  {have[0]['html_url']} (already there, {have[0]['state']})", flush=True); return
+    print("  " + json.loads(gh("api", f"repos/{UP}/pulls", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"], head=f"jjoshua2:{e['branch']}", base="main"))))["html_url"], flush=True); time.sleep(1)
+def rows(f): return json.loads(re.search(r'E = json\.loads\(r"""(.*?)"""\)', open(f).read(), re.S)[1])
+def entries(src, n):
+    f = fetch(*src); E = rows(f); assert len(E) == n; TITLES.update(e["title"] for e in E)
+    P = child(sys.executable, f, name, "--open", *(["--dry"] if dry else []))
+    if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
+def chains():
+    """The nine hydrogen chains, with their own script: it unpacks and uploads the parameter files, fills in the name and opens the pull requests."""
+    X = json.loads(file(HC, "hchain-mps/entries.json")); assert len(X) == 9; d = W + "/hchain"; git = lambda *c: subprocess.run(["git", "-C", d, *c], check=True)
+    if not os.path.isdir(d + "/.git"): subprocess.run(["git", "init", "-q", d], check=True); git("remote", "add", "origin", f"https://github.com/{R}")
+    git("sparse-checkout", "set", "--no-cone", "/hchain-mps/"); git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", HC); git("checkout", "-q", "--force", "--detach", HC)
+    child(sys.executable, d + "/hchain-mps/finish.py", name, *(["--dry"] if dry else []), cwd=d)
+    if dry:
+        for e in X.values():
+            print(f"  would upload {e['asset']} to the release v2026.12-hchain-dmrg of jjoshua2/qmbl-artifacts" if not there(f"https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hchain-dmrg/{e['asset']}") else f"  {e['asset']} is uploaded already")
+            if 'ai_model: "FILL IN"' in file(e["branch"], e["metadata"]): print("  would change", e["branch"], e["metadata"])
+            pull(e)
+def verifier():
+    """One commit on a new branch of the verifier fork, made from the prepared patch, and its pull request."""
+    title, body = file(MINE, DIR + "/verifier-burn-in/text.md").split("\n\n", 1); d = W + "/verifier"; shutil.rmtree(d, ignore_errors=True)
+    raw = lambda p: subprocess.run(["gh", "api", f"repos/{V}/contents/{p}?ref={VBASE}", "-H", "Accept: application/vnd.github.raw"], check=True, stdout=subprocess.PIPE).stdout
+    for p in VSHA: os.makedirs(os.path.dirname(f"{d}/{p}"), exist_ok=True); open(f"{d}/{p}", "wb").write(raw(p))
+    subprocess.run(["git", "init", "-q", d], check=True); open(d + "/p.patch", "w").write(file(MINE, DIR + "/verifier-burn-in/burn-in-low-density.patch")); subprocess.run(["git", "-C", d, "apply", "p.patch"], check=True)
+    for p, h in VSHA.items():
+        if hashlib.sha256(open(f"{d}/{p}", "rb").read()).hexdigest() != h: raise Stop(f"{p} is not the tested file")
+    print("  the patch gives the three tested files", flush=True)
+    if dry: print(f"  would make the branch {VBR} on {V}, one commit on {VBASE[:8]}, files {', '.join(VSHA)}"); print(f"  would open a pull request on {VUP}: {title}"); texts.append((f"{VUP}: {title}", body)); return
+    have = json.loads(gh("api", f"repos/{VUP}/pulls?state=all&head=jjoshua2:{VBR}"))
+    if have: print(f"  {have[0]['html_url']} (already there, {have[0]['state']})", flush=True); return
+    if subprocess.run(["gh", "api", f"repos/{V}/git/ref/heads/{VBR}"], capture_output=True).returncode:
+        post = lambda p, **k: json.loads(gh("api", f"repos/{V}/git/{p}", "--input", "-", input=json.dumps(k)))["sha" if p != "refs" else "ref"]
+        base = json.loads(gh("api", f"repos/{V}/git/commits/{VBASE}"))["tree"]["sha"]; tree = post("trees", base_tree=base, tree=[dict(path=p, mode="100644", type="blob", content=open(f"{d}/{p}").read()) for p in VSHA])
+        new = post("commits", message=file(MINE, DIR + "/verifier-burn-in/message.txt"), tree=tree, parents=[VBASE])
+        for p in VSHA:
+            if hashlib.sha256(subprocess.run(["gh", "api", f"repos/{V}/contents/{p}?ref={new}", "-H", "Accept: application/vnd.github.raw"], check=True, stdout=subprocess.PIPE).stdout).hexdigest() != VSHA[p]: raise Stop(f"{p} arrived changed, so no branch was made")
+        post("refs", ref=f"refs/heads/{VBR}", sha=new)
+    print("  " + json.loads(gh("api", f"repos/{VUP}/pulls", "--input", "-", input=json.dumps(dict(title=title, body=body, head=f"jjoshua2:{VBR}", base="main"))))["html_url"], flush=True)
+def agents():
+    """One identical agents.json on every branch, so that the pull requests do not clash with each other."""
+    B = [e["branch"] for e in rows(fetch(*FCC))] + [e["branch"] for e in json.loads(file(HC, "hchain-mps/entries.json")).values()]; assert len(B) == len(set(B)) == NFCC + 9; bad = []
+    t = shared(gh("api", f"repos/{UP}/contents/agents.json?ref=main", "-H", "Accept: application/vnd.github.raw"), NAMES)
+    print("  sha256", hashlib.sha256(t.encode()).hexdigest()); n = 0
+    for b in B:
+        f = json.loads(gh("api", f"repos/{R}/contents/agents.json?ref={b}"))
+        if base64.b64decode(f["content"]).decode() == t: continue
+        if dry: print("  would change", b, "agents.json"); continue
+        try: gh("api", "-X", "PUT", f"repos/{R}/contents/agents.json", "--input", "-", input=json.dumps(dict(message="agents.json: one list for all our entries", content=base64.b64encode(t.encode()).decode(), sha=f["sha"], branch=b))); n += 1
+        except subprocess.CalledProcessError: bad.append(b)
+    if dry: texts.append(("agents.json, the same file on all entry branches", "```json\n" + t + "\n```"))
+    else: print(f"  the same file is on {len(B) - len(bad)} of {len(B)} branches ({n} changed)", flush=True)
+    if bad: raise Stop("not written on " + ", ".join(bad))
+def there(url):
+    try: return urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60).status == 200
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return False
+        raise
+STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
+if __name__ == "__main__":
+    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
+    if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
+    name = args[0].strip(); bad = []
+    if name not in NAMES["models"]: sys.exit(f'Nothing was changed. "{name}" is not one of the names in the shared agents.json. Give one name, exactly as in the list: ' + "; ".join(NAMES["models"]))
+    if not sys.platform.startswith("linux"): bad.append("run it on Linux or WSL")
+    if sys.version_info < (3, 11): bad.append("it needs Python 3.11 or later")
+    if not (shutil.which("git") and shutil.which("gh")): bad.append("git and gh must be installed")
+    elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
+    if shutil.disk_usage(".").free < 1e9: bad.append("it needs 1 GB of free disk")
+    if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
+    os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []
+    for i, (key, src, what, do) in enumerate(STEPS, 1):
+        key += "@" + src[0]      # a finished step counts only for the same commit of its script
+        if key in done and not dry: print(f"\n{i}/{len(STEPS)} {what}: finished earlier"); continue
+        print(f"\n{i}/{len(STEPS)} {what}", flush=True)
+        try: do()
+        except Exception as e:
+            why = str(e) if isinstance(e, Stop) else f"{type(e).__name__} {e}" if not isinstance(e, subprocess.CalledProcessError) else f"this call failed: {' '.join(map(str, e.cmd))[:200]}"
+            failed.append(f"{i}/{len(STEPS)} {what}: {why}"); print(f"  THIS STEP FAILED: {why}\n  Going on with the next one.", flush=True); continue
+        if not dry: done.append(key); json.dump(done, open(log, "w"))
+    if dry: open(W + "/texts.md", "w").write("".join(f"# {t}\n\n{b}\n\n---\n\n" for t, b in texts)); print(f"\nPractice run: nothing was changed. The {len(texts)} public texts are in {W}/texts.md")
+    if failed: sys.exit("\nFAILED STEPS:\n" + "\n".join(failed) + "\nAll other steps are finished. Run the same command again: it does only what is missing. If the lines above mention a rate limit, wait an hour first. If it fails again, send Claude these lines.")
+    if not dry: print("\nAll steps are finished.")
