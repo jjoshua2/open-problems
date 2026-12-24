@@ -34,3 +34,13 @@ Energies in uHa/e.
 - rs 1 stage 1 (u h p), training samples: 530280(104), 530058(82), 529999(80), 529973(75), 530062(81), about 240-330 above listed 529730(100). Damped stage 2: 529912(80) after round 1.
 - A box-wide OOM kill at about 07:33 EST stopped the rs 2 run and the first rs 0.5 check; both restarted from checkpoints.
 - Still running: damped stage 2 for rs 0.5, rs 2 and rs 1 (4 rounds each, saved every round). Not done: finishing stage 2, independent VMC and crowding for rs 2, rs 1 and stage-2 states, packaging, logpsi-check, verifier scores.
+
+## Checkpoint 2026-12-24 08:50 EST (commit 49f3d90e, claim stays open)
+Energies in uHa/e. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8).
+
+- Box-wide OOM kills at about 08:17-08:21 EST (other agents' large jobs) stopped the runs; relaunched at 08:21 under checks/guard.sh, which waits for free memory and restarts killed jobs.
+- Stage 2 (damped, u h p fg fv ft fs) finished 4 rounds. Training samples: rs 0.5 3221020(168), rs 2 -13887(44), rs 1 530004(94) at round 4.
+- Independent VMC (seed 101, 30,720 samples, uniform start): rs 0.5 stage-2 round 4 (snap/r54_0.5_c_r4.npz) 3221141(113), 85 below listed (0.8 SE), R-hat 1.0016. rs 2 stage-2 round 4 (snap/r54_2_b_r4.npz) -13806(25), 240 above listed, R-hat 1.0009. Stage 2 did not improve on rs 0.5 stage 1 (3221092(107)). Crowded-start checks of both were running at wrap-up. rs 1 stage 2 not yet evaluated independently.
+- Extra terms ps, orb, flow (dress-3d; f0 gives NaN steps) added on rs 0.5 and rs 2, damped, 3 of 4 rounds at wrap-up: rs 0.5 3221223(174), 3220833(175), 3221041(176); rs 2 -13824(43), -13869(41), -13835(39). No gain visible yet.
+- Claude's theory states (fork/claude/project-thread-lvyxf2 74829a0a, research/gas-pair-amplitude/states/theory/sc54_rs{0.5,1,2}.txt) copied read-only into theory/. The engine ranges must be at least "59 59 12 12 7 4"; the 14-electron ranges "24 24 6 6 3 4" silently drop stars (log psi changes by 4-10). Energies of the full theory states were still being measured at wrap-up.
+- Nothing packaged, no logpsi-check, no verifier run. Next: finish crowding checks, extra-term round 4 and theory-state energies; if a theory state is clearly lower, use it as is or as a refit start; evaluate rs 1 stage 2.
