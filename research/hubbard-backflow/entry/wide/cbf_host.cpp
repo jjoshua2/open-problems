@@ -71,10 +71,11 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
       full++; asked(false); if (fresh(k, y)) put(r, {k.c->logpsi(), k.c->sg}); else put(r, {-INFINITY, 1});
     }
   } else {
+    const int64_t share = n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4 ? 2048 : 8;       // rows per thread at a time: unrelated rows are each computed from scratch
     if ((int)h->local.size() < omp_get_max_threads()) h->local.resize(omp_get_max_threads());
     #pragma omp parallel reduction(+ : full, near)
     { Kept& k = h->local[omp_get_thread_num()]; bool have = (bool)k.c; std::vector<int8_t> par(L);      // a parent from the call before still serves
-      #pragma omp for schedule(dynamic, 2048)
+      #pragma omp for schedule(dynamic, share)
       for (int64_t r = 0; r < n; r++) {
         const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
         const int8_t* from = y;                               // majority of three neighbouring rows: their parent, if it has the right electron numbers

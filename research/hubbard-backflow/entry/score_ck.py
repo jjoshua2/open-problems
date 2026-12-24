@@ -1,4 +1,5 @@
-"""op_verify.py with (1) the one-line burn-in fix of NetKet 3.23.0 for NetKet 3.22.4 and (2) a restart file for fermion and spin `score` runs, so that a killed machine costs minutes.
+"""op_verify.py with (1) the one-line burn-in fix of NetKet 3.23.0 for NetKet 3.22.4 (2) a restart file for fermion and spin `score` runs, so that a killed machine costs minutes,
+and (3) no rounding of configurations that are integers already: np.rint turns int8 into float16, which costs more time than the state itself and changes nothing.
 usage: SCORE_CKPT=file python score_ck.py <verifier checkout> score --instance-file ...    (the arguments of op_verify.py)
 The restart file holds the chains with their random keys, the verifier's own generator and everything recorded so far. Sampling, checks and statistics are the verifier's code, unchanged."""
 import inspect, os, pickle, sys, textwrap, time
@@ -24,6 +25,10 @@ def _ck_load(vs, rng, seed, min_samples):
     d = pickle.load(open(PATH, "rb")); assert (d["seed"], d["min_samples"]) == (seed, min_samples), "restart file of another run"
     leaves, tree = jax.tree_util.tree_flatten(vs.sampler_state); vs.sampler_state = jax.tree_util.tree_unflatten(tree, [unpack(x, l) for x, l in zip(d["chains"], leaves, strict=True)])
     rng.bit_generator.state = d["rng"]; last[0] = time.time(); print(f"[restarted after {d['b']} blocks, {d['wall'] / 60:.1f} min]", flush=True); return d
+from qrec_verify import external as EX
+_call = textwrap.dedent(inspect.getsource(EX.HostLogPsi.__call__)); _old = "np.rint(x.reshape(-1, self.n_dof)).astype(np.int8)"; assert _call.count(_old) == 1
+EX._int8 = lambda a: a.astype(np.int8) if a.dtype.kind in "iub" else np.rint(a).astype(np.int8)
+exec(compile(_call.replace(_old, "_int8(x.reshape(-1, self.n_dof))"), "HostLogPsi.__call__ (patched)", "exec"), EX.__dict__); EX.HostLogPsi.__call__ = EX.__dict__.pop("__call__")
 src = inspect.getsource(SC.collect_adaptive); names = KEYS[:-2]
 def sub(a, b):
     global src; assert src.count(a) == 1, a; src = src.replace(a, b)
