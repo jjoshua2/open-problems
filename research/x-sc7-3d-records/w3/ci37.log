@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/x_sc7_3d/w3/train2.py", line 103, in <module>
+    dt, q, E = sr_step(th, X, chains, seed=seed0 + it)
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/x_sc7_3d/w3/train2.py", line 66, in sr_step
+    E, _ = E_b(th, X); E = np.asarray(E); O = np.asarray(O_b(th, X)); n = len(X)
+                           ~~~~~~~~~~^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/array.py", line 443, in __array__
+    return np.asarray(self._value, dtype=dtype, **kwds)
+                      ^^^^^^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/profiler.py", line 359, in wrapper
+    return func(*args, **kwargs)
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/array.py", line 643, in _value
+    npy_value, did_copy = self._single_device_array_to_np_array_did_copy()
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+jax.errors.JaxRuntimeError: INTERNAL: Buffer Definition Event: Error preparing computation: Out of memory allocating 21919512792 bytes.

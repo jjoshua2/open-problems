@@ -37,3 +37,11 @@ Build the evaluator with `g++ -O3 -march=native -fopenmp -shared -fPIC ciev.cpp 
 
 See `w/README.md`. A JAX Slater-Jastrow-backflow state for the polarized 7-electron cell was written and its derivatives checked,
 but the first rs 10 optimization diverged (start energy about +30,000 uHa/e, rising). No result below the listed values yet.
+
+## Checkpoint 3 (2026-12-24 06:57 EST)
+
+See `w3/README.md`. The checkpoint-2 start was not a bare Slater: the cusp term (rs/4) R exp(-R^2) is always on in `pol7.py`.
+With it off, the bare Slater at rs 10 samples at -46,882 +- 118 uHa/e (verifier HF -47,014.25), and its kinetic energy matches the
+verifier pointwise to 2e-6 uHa/e; the fitted potential differs by up to 0.23 uHa/e. With a repulsive tapered cusp the start is
+-51,039 +- 78. Optimized Jastrow + backflow: -52,205 +- 36. Times the cut-6 CI with fixed coefficients, K=112 determinants:
+-53,034 +- 44, still about 110 uHa/e above the listed -53,143.6. No crowding or verifier run.
