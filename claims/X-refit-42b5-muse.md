@@ -2,7 +2,7 @@
 item: X-refit-42b5-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T18:45Z
 branch: muse-heg2d-refit-42b5-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg2d-refit-42b5-20261224
 **What would count as success, and as failure:** Success is fresh direct energy below packaged #142 claim by >3 SE (or >2 SE with large margin vs listed, disclosed), R-hat/stuck/compression/crowded/parity/FD/export (.npz, no erf/asinh) gates pass, Madelung audit agreement <0.1 uHa/e; then update PR #142 in place with Muse disclosure. Failure/inconclusive: gain inside error bars/below gate (inconclusive) or resolved negative/failed gate (failed); PR untouched, log either way tagged Muse / Muse Spark 1.3.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No 42b5 refit there. F-148/F-152 crowding: per-electron cap + crowded test here.
+
+**Outcome (Muse):** unresolved/overtaken by #142 iterated backflow -150710.61; log/2026-12-24-X-refit-42b5-muse.md. PR untouched.
