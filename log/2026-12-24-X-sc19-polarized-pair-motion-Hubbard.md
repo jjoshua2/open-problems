@@ -25,3 +25,19 @@ pr: none (research only)
 **Worth retrying under other conditions?** Continue: collect running energies, finish training, evaluate trained states, then logpsi-check and sequential v1.14.3 scores for states below listed by > 3 SE.
 
 **Does it replace anything?** No entry of ours exists on these cells.
+
+## Checkpoint 2026-12-24 10:02 EST (commit 86411b2b, claim stays open)
+Energies in Ha/e, own engine VMC, 200,000 samples unless noted. Listed: rs 1 1.0462415(25), rs 2 0.096303(1), rs 5 -0.06725105(25), rs 10 -0.0528624(2).
+
+| rs | theory, seed 21 | theory, seed 77 | pooled theory | trained (3 steps), independent seed 21 |
+|---|---|---|---|---|
+| 1 | 1.0461247(83) | 1.0461508(93) | 1.0461363(62), 105.2 uHa/e below listed (15.8 SE) | 1.0461337(56), spread 43 (heavy tails) |
+| 2 | 0.0962634(66) | 0.0962576(69) | 0.0962606(48), 42.4 uHa/e below listed (8.7 SE) | 0.0962379(37), spread 2.6 |
+| 5 | -0.0672031(40), 48.0 uHa/e above listed | | | running |
+| 10 | -0.0527410(45), 121.4 uHa/e above listed | | | running |
+
+- Training samples (36,000 per step): rs 5 -0.0671829(109), -0.0672688(51), -0.0672756(52); rs 10 -0.0527395(90), -0.0528521(21), -0.0528570(24). rs 1 and rs 2 training gave no clear gain over theory. The "final" lines of the training logs use only 100 samples and are not meaningful.
+- Crowded starts (0.3 and 0.15 L, 8 chains): trained rs 1, 2, 5, 10 all return to the ordinary ln psi^2 within 500 moves, as the theory states did.
+- Choice for verification: rs 1 theory state (trained is not lower and has heavy tails). rs 2 trained is 22.7 uHa/e below pooled theory (about 3.7 SE) but its spread is higher; decide after a second seed.
+- Packaging: `package_configs.py` writes params.npz (pack.py) and configs.npz with reference log psi from the JAX state. The C++ engine differs from JAX by up to 4e-4 (rs 1, 2), 0.07 (rs 5) and 3.8 with sign flips (rs 10) at rare uniform-random points where 1 + P < 0, so engine values are not used as the reference. logpsi-check v1.14.3 on theory rs 1: pass, max deviation 3.5e-12.
+- Verifier v1.14.3 score of theory rs 1, seed 1, started 09:28 EST, still running (8192/65536 samples at 10:01); no score yet.
