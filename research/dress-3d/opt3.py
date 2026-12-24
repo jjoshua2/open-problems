@@ -20,4 +20,4 @@ def run(g, P, names, its, x, tau, seed, draws=64, thin=5, rate=.7, T=0., D=None,
         if it % log == log - 1: print(f"it {it+1:4d} E {hist[-1][0]:10.1f} +- {hist[-1][1]:.1f} sd {e.std():.0f} step {q:.3f} forecast {gain:.1f} acc {np.round(a, 2)} [{time.time() - t0:.0f}s]", flush=True)
         th = th.copy(); th[on] += r * dt
         if save: save(g.unflat(np.mean(keep, 0) if keep else th), x, np.array(hist))
-    return g.unflat(np.mean(keep, 0)), x, np.array(hist)
+    return g.unflat(np.mean(keep, 0) if keep else th), x, np.array(hist)
