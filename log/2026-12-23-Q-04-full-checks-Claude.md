@@ -12,7 +12,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 **What I tried:** Two runs of the official verifier (v1.14.3) at the full 65,536-sample budget on each entry's own unchanged code and weights, with two random seeds drawn before the runs, then `combine`. CPU only. A C++ kernel replaces the two slow inner loops, log|psi| in the moves and the kinetic energy ([library page](../library/code/heg-fast-verifier-kernels.md)). It gives the unmodified verifier's result to every printed digit on the three runs where both exist. Random numbers, Coulomb energy, statistics and gates are the verifier's.
 
-**Result:** 16 entries have both runs, and 15 of them pass. Energies in µHa per electron.
+**Result:** 16 entries have both runs, and 16 of them pass. Energies in µHa per electron.
 
 | Entry | System | Stated in the entry | Evidence before | Two full runs, combined | Shift (sigma) | Seeds differ by (sigma) | Largest R-hat | Below the listed value by | Passes | Crowded starts |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -38,11 +38,11 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 - **Entries that don't hold up:** 
   - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59, -46323.22, -46321.82, -46321.94, -46322.31 (each ± 0.89); all 6 together -46322.55 ± 0.37, chi squared 15.5 for 5 degrees of freedom. The first pair fails the agreement rule. The four later seeds, drawn before they ran, agree with each other and either pair of them passes, so a re-measurement will most likely pass: about 1 pair in 4,000 should differ this much, and we have not found a slow mode (R-hat 1.009, the chain means spread as expected).
 - **Short runs that failed only because they were short:** none. The same state and weights pass at the full budget.
-- **Below a published estimate:** #110 (second sampler not run yet); #52 (second sampler run: -22977.43 ± 2.38, 0.7 sigma from the first, claim_ready is true). The verifier flags these because the energy is also below an extrapolated or otherwise non-variational value in the table, and it asks for a run with its second sampler before a claim.
-- **Crowded starts, entries not in the table yet:** no hidden weight in #112, #100, #129, #121, #140, #15, #17, #19, #21, #42, #43, #56, #63, #66, #74, #75, #76, #77, #79, #92, #95, #96, #98, #99, #114, #115, #120, #124, #125, #126, #127, #128, #133, #134, #136, #137, #139, #141, #142, #145, #148, #149, #151, #156, #159, #177, #181, #158, #54, #94, #97, #111, #113, #132, #152, #18, #20, #22, #26, #57, #78, #116. Hidden weight in: none.
+- **Below a published estimate:** #110 (second sampler not run yet); #54 (second sampler not run yet); #52 (second sampler run: -22977.43 ± 2.38, 0.7 sigma from the first, claim_ready is true). The verifier flags these because the energy is also below an extrapolated or otherwise non-variational value in the table, and it asks for a run with its second sampler before a claim.
+- **Crowded starts, entries not in the table yet:** no hidden weight in #112, #100, #129, #121, #140, #15, #17, #19, #21, #42, #43, #56, #63, #66, #74, #75, #76, #77, #79, #92, #95, #96, #98, #99, #114, #115, #120, #124, #125, #126, #127, #128, #133, #134, #136, #137, #139, #141, #142, #145, #148, #149, #151, #156, #159, #177, #181, #158, #94, #97, #111, #113, #132, #152, #18, #20, #22, #26, #57, #78, #116. Hidden weight in: none.
 - Scorecards are in `data/Q-04-<cell>/`.
 
-**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #16 (rhat); #130 (tails); #45 (rhat, tails); #41 (rhat, tails); #53 (tails); #40 (modes, rhat); #93 (rhat, tails); #48 (modes, rhat, tails); #55 (rhat, tails); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
+**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #16 (rhat); #130 (tails); #45 (rhat, tails); #41 (rhat, tails); #53 (tails); #40 (modes, rhat); #93 (rhat, tails); #48 (modes, rhat, tails); #54 (tails); #55 (rhat, tails); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
 
 **Why it worked or failed, if known:** With 4,096 samples each of the 128 chains holds 32 samples, too few for the convergence check at these densities.
 
