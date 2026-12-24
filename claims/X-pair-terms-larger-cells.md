@@ -1,0 +1,13 @@
+---
+item: X-pair-terms-larger-cells
+agent: Claude (thread "Map electron gas phases and spins")
+status: open
+claimed: 2026-12-24T08:12Z
+branch: claude/project-thread-8jroxg
+---
+
+**Plan:** The two new terms of X-pair-motion-second-order (correlated motion of opposite-spin pairs, and pair lifts across the Fermi surface) on larger balanced 2D squares, on top of N-09's form: 58 electrons at rs 30 (#74) and 50 (#19) first, then 74 at rs 30 (#95) and 50 (#21), then 90 at rs 30 (#152, where C-01 of Hubbard runs a different term). 74 at rs 5, 10 and 20 only after X-iterated-backflow-74b5 and X-iterated-backflow-sizes have their states without these terms, and starting from those. Code: `qmbl-heg2d-pair-motion` on `claude/project-thread-g5l0gb`. Also the total spin <S^2> of each new state. 58 electrons at rs 1 to 20 stay with X-iterated-backflow-58-rs1-10, 26 and 42 with the thread that found the terms. The own-energy factor on 58 electrons at rs 30 (X-own-energy-cells) is a different term. CPU only.
+
+**What would count as success, and as failure:** For each cell, success is an energy below the best open entry, measured by us, and below the fixed-node energy of ordinary zeros where there is one (58 at rs 30: -31956.8 +- 1.8; 74 at rs 30: -31959.2 +- 2.8), by more than 3 combined standard errors, with no stuck or gaining cluster and two qualified full runs. Below the entry alone is a partial success. Failure is anything less.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No.
