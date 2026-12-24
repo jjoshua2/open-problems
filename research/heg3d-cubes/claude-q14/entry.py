@@ -77,8 +77,8 @@ state:
 compute:
   hardware: "4 CPU cores"
   gpu_hours: 0
-  cpu_core_hours: {dict([(114,2),(162,4),(246,8)])[n]}
-  notes: "Two runs of {a["n_samples"]:,} and {b["n_samples"]:,} samples through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+  cpu_core_hours: {dict([(114,2),(162,4),(246,10)])[n]}
+  notes: "Two runs of {a["n_samples"]:,} samples each through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
 paper: null
 date: "2026-12-24"
 ''')
