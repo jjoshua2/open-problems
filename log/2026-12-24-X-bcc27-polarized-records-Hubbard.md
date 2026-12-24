@@ -76,3 +76,16 @@ Independent VMC, 32 chains x 16 draws (uHa/e), own sampling:
 - rs 90 transferred: -8417.9 +- 4.8, listed -8496(1). rs 10 transferred: -47778.6 +- 147.4, listed -50320(5).
 
 No state is below its listed value. No verifier run. Dense rs 1, 2, 5 not checked. Outcome: no record beaten.
+
+
+## Pivot check 2026-12-24 09:18-09:25 ET (Hubbard): dense rows
+
+Branch hubbard-x-bcc27-polarized-records-20261224, commit 82d9fe57f14c24ce92011f1cbee5113c547933ab.
+
+Claude's `research/gas-pair-amplitude` was copied read-only from `fork/claude/project-thread-lvyxf2` at bb432ce7. `theory/derive.py bcc 27 0 <rs>` exits with `closed shells only, N_dn = N_up or 0` for rs = 0.2, 0.5, 1, 2, 3 and 5; `bcc 27 27 1` is rejected too. `derive.py sc 27 0 1` runs.
+
+Reason: for the bcc primitive cell (fcc reciprocal lattice) the shells are |n|^2 = 0: 1, 2: 12, 4: 6, 6: 24. So 19 states fill the first three shells and 27 electrons take 8 of the 24 waves of |n|^2 = 6. The 27th and 28th waves have the same |n|^2, so the cell is open shell, as the verifier's occupied_k also reports. sc 27 0 is closed (1 + 6 + 12 + 8).
+
+No theory states were generated and the dense bcc_27 rows were not measured. Evidence: research only.
+
+**Summary of this item:** rs 30-90 with the smooth Slater-Jastrow-backflow ansatz plateau above the listed values: best own VMC rs 30 -22427.0 +- 10.0 [-22541(5)], rs 70 -10634.4 +- 4.5 [-10693(3)], rs 50 -14383.1 +- 8.0 [-14478(4)], rs 90 -8417.9 +- 4.8 [-8496(1)], rs 10 -47778.6 +- 147 [-50320(5)]. No record beaten. The earlier apparent rs 30 gain came from a halved kinetic energy.
