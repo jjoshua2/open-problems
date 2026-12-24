@@ -13,8 +13,8 @@ typedef vector<double, Al<double>> Ds;
 
 static inline Q ld(const R *p) { return *(const Q *)p; }
 static inline void st(R *p, Q v) { *(Q *)p = v; }
-// O (m x nc) = A (m x k) B (k x nc); nc a multiple of QL
-template <int RR, int CC> static inline void kern(int k, const R *A, int lda, const R *B, int ldb, R *O, int ldo) {
+// O (m x nc) = A (m x k) B (k x nc); nc a multiple of QL. With T the first factor is stored as its transpose (k x m)
+template <int RR, int CC, bool T> static inline void kern(int k, const R *A, int lda, const R *B, int ldb, R *O, int ldo) {
   Q a[RR][CC];
   for (int r = 0; r < RR; r++)
     for (int c = 0; c < CC; c++) a[r][c] = Q{};
@@ -22,25 +22,26 @@ template <int RR, int CC> static inline void kern(int k, const R *A, int lda, co
     Q b[CC];
     for (int c = 0; c < CC; c++) b[c] = ld(B + q * ldb + c * QL);
     for (int r = 0; r < RR; r++) {
-      R s = A[r * lda + q];
+      R s = T ? A[q * lda + r] : A[r * lda + q];
       for (int c = 0; c < CC; c++) a[r][c] += s * b[c];
     }
   }
   for (int r = 0; r < RR; r++)
     for (int c = 0; c < CC; c++) st(O + r * ldo + c * QL, a[r][c]);
 }
-template <int CC> static void cols(int m, int k, const R *A, int lda, const R *B, int ldb, R *O, int ldo) {
+template <int CC, bool T> static void cols(int m, int k, const R *A, int lda, const R *B, int ldb, R *O, int ldo) {
   int i = 0;
-  for (; i + 6 <= m; i += 6) kern<6, CC>(k, A + i * lda, lda, B, ldb, O + i * ldo, ldo);
-  if (m - i >= 4) kern<4, CC>(k, A + i * lda, lda, B, ldb, O + i * ldo, ldo), i += 4;
-  if (m - i >= 2) kern<2, CC>(k, A + i * lda, lda, B, ldb, O + i * ldo, ldo), i += 2;
-  if (m - i >= 1) kern<1, CC>(k, A + i * lda, lda, B, ldb, O + i * ldo, ldo);
+  const int up = T ? 1 : lda;
+  for (; i + 6 <= m; i += 6) kern<6, CC, T>(k, A + i * up, lda, B, ldb, O + i * ldo, ldo);
+  if (m - i >= 4) kern<4, CC, T>(k, A + i * up, lda, B, ldb, O + i * ldo, ldo), i += 4;
+  if (m - i >= 2) kern<2, CC, T>(k, A + i * up, lda, B, ldb, O + i * ldo, ldo), i += 2;
+  if (m - i >= 1) kern<1, CC, T>(k, A + i * up, lda, B, ldb, O + i * ldo, ldo);
 }
-static void gemm(int m, int k, const R *A, int lda, const R *B, int ldb, R *O, int ldo, int nc) {
+template <bool T = false> static void gemm(int m, int k, const R *A, int lda, const R *B, int ldb, R *O, int ldo, int nc) {
   int c = 0;
-  for (; c + 4 * QL <= nc; c += 4 * QL) cols<4>(m, k, A, lda, B + c, ldb, O + c, ldo);
-  if (nc - c >= 2 * QL) cols<2>(m, k, A, lda, B + c, ldb, O + c, ldo), c += 2 * QL;
-  if (nc - c >= QL) cols<1>(m, k, A, lda, B + c, ldb, O + c, ldo);
+  for (; c + 4 * QL <= nc; c += 4 * QL) cols<4, T>(m, k, A, lda, B + c, ldb, O + c, ldo);
+  if (nc - c >= 2 * QL) cols<2, T>(m, k, A, lda, B + c, ldb, O + c, ldo), c += 2 * QL;
+  if (nc - c >= QL) cols<1, T>(m, k, A, lda, B + c, ldb, O + c, ldo);
 }
 static inline R hsum(Q s) {
   R r = 0;
@@ -120,13 +121,19 @@ struct Ewald {
 // the numbers of the state in the order the loops want them
 struct Weights {
   struct Stage {
-    Rs pair, P, Q, Pt, Qt, X1, X2, X3, W, b, uh, cv, ct; // pair: [like or unlike][k][scalars, u / 2, vectors, eta, tensors]
+    Rs pair, P, Q, Pt, Qt, X1, X2, X3, W, b, uh, cv, ct; // pair: [like or unlike][k][channel]
   };
   vector<Stage> la;
   Rs pw, pwb, sw, swb; // per wave, divided by the number of electrons
-  int NC;
+  int C, CS;           // channels: sums over pairs of B(r) P(x, y) with P = 1 (scalars, u / 2), x and y (vectors, eta), x^2 - y^2 and 2 x y (tensors)
+  Rs part[5];          // for each P which channels it belongs to (1 or 0)
   Weights(const Net &N, const double *p) {
-    NC = N.As + 1 + N.Av + 1 + N.At;
+    C = N.As + 1 + 2 * (N.Av + 1) + 2 * N.At, CS = (C + QL - 1) / QL * QL;
+    const int size[5] = {N.As + 1, N.Av + 1, N.Av + 1, N.At, N.At};
+    for (int g = 0, o = 0; g < 5; o += size[g++]) {
+      part[g].assign(CS, R(0));
+      for (int a = 0; a < size[g]; a++) part[g][o + a] = 1;
+    }
     for (int l = 0; l < N.nl; l++) {
       const Layer &q = N.la[l];
       auto cut = [&](int o, int m) { return Rs(p + o, p + o + m); };
@@ -136,9 +143,13 @@ struct Weights {
           int ck = c * N.K + k;
           for (int a = 0; a < N.As; a++) s.pair.push_back(p[q.ws + ck * N.As + a]);
           s.pair.push_back(p[q.u + ck] / 2);
-          for (int a = 0; a < N.Av; a++) s.pair.push_back(p[q.wv + ck * N.Av + a]);
-          s.pair.push_back(p[q.eta + ck]);
-          for (int a = 0; a < N.At; a++) s.pair.push_back(p[q.wt + ck * N.At + a]);
+          for (int t = 0; t < 2; t++) {
+            for (int a = 0; a < N.Av; a++) s.pair.push_back(p[q.wv + ck * N.Av + a]);
+            s.pair.push_back(p[q.eta + ck]);
+          }
+          for (int t = 0; t < 2; t++)
+            for (int a = 0; a < N.At; a++) s.pair.push_back(p[q.wt + ck * N.At + a]);
+          s.pair.resize((ck + 1) * CS, R(0));
         }
       s.P = cut(q.P, N.Mv * N.Av), s.Q = cut(q.Q, N.Mv * N.Av), s.Pt = cut(q.Pt, N.Mt * N.At), s.Qt = cut(q.Qt, N.Mt * N.At);
       s.X1 = cut(q.X1, N.Mx * N.Av), s.X2 = cut(q.X2, N.Mx * N.Av), s.X3 = cut(q.X3, N.Mx * N.At);
@@ -154,17 +165,19 @@ struct Local {
   const Weights &H_;
   const Ewald &ew;
   const double *p;
-  int n, D, DS, C, NC, K;
+  int n, D, DS, C, CS, K;
   vector<double> X, LX;
-  Rs J, G, a0, a1, a2, dx, dy, B, gU, LXf, nJ, w0, w1, w2;
+  Rs J, G, a0, a1, a2, dx, dy, B, gU, LXf, nJ, w0, w1, w2, knots;
   vector<Tri> hp, hn;
   Tri f, A, Bq, Cq, Dq, z, y, g, t1, t2, xi, m1, m2;
   Ds Z[2], W[2], X2[2], X3[2], X4[2], F2[2], H2[2]; // per spin: inverse and rows of derivatives times it
   vector<double> F, H;                              // first and second derivatives of the determinants over the moved coordinates
   Local(const Net &N, const Weights &H_, const Ewald &ew, const double *p)
-      : N(N), H_(H_), ew(ew), p(p), n(N.n), D(2 * n), DS((D + QL - 1) / QL * QL), C(N.As + 1 + 2 * (N.Av + 1) + 2 * N.At), NC(H_.NC), K(N.K), X(D), LX(D), J(D * DS), G(D * DS), a0(n * n * NC), a1(n * n * NC),
-        a2(n * n * NC), dx(n * n), dy(n * n), B(C * DS), gU(DS), LXf(DS), nJ(D * DS), w0(K), w1(K), w2(K), hp(n, Tri(N.H, DS)), hn(n, Tri(N.H, DS)), f(C, DS), A(16, DS), Bq(16, DS), Cq(16, DS), Dq(16, DS),
-        z(N.As + N.Mv + N.Mt + N.Mx + N.H, DS), y(N.H, DS), g(N.Av, DS), t1(N.Av, DS), t2(N.Av, DS), xi(2, DS), m1(16, DS), m2(16, DS), F(D), H(3 * n) {}
+      : N(N), H_(H_), ew(ew), p(p), n(N.n), D(2 * n), DS((D + QL - 1) / QL * QL), C(H_.C), CS(H_.CS), K(N.K), X(D), LX(D), J(D * DS), G(D * DS), a0(n * n * CS), a1(n * n * CS),
+        a2(n * n * CS), dx(n * n), dy(n * n), B(D * CS), gU(DS), LXf(DS), nJ(D * DS), w0(K + QL), w1(K + QL), w2(K + QL), knots(K + QL), hp(n, Tri(N.H, DS)), hn(n, Tri(N.H, DS)), f(CS, DS), A(16, DS), Bq(16, DS), Cq(16, DS), Dq(16, DS),
+        z(N.As + N.Mv + N.Mt + N.Mx + N.H, DS), y(N.H, DS), g(N.Av, DS), t1(N.Av, DS), t2(N.Av, DS), xi(2, DS), m1(16, DS), m2(16, DS), F(D), H(3 * n) {
+    for (int k = 0; k < K; k++) knots[k] = R(.7) * k;
+  }
 
   void gram() {
     for (int i = 0; i < D; i++)
@@ -194,24 +207,20 @@ struct Local {
           dx[i * n + j] = ax, dy[i * n + j] = ay, dx[j * n + i] = -ax, dy[j * n + i] = -ay;
           R r2 = ax * ax + ay * ay, r = std::sqrt(r2);
           int c = (i < nu) != (j < nu);
-          R *b0 = &a0[(i * n + j) * NC], *b1 = &a1[(i * n + j) * NC], *b2 = &a2[(i * n + j) * NC];
-          std::fill(b0, b0 + NC, R(0)), std::fill(b1, b1 + NC, R(0)), std::fill(b2, b2 + NC, R(0));
+          R *b0 = &a0[(i * n + j) * CS], *b1 = &a1[(i * n + j) * CS], *b2 = &a2[(i * n + j) * CS];
+          std::fill(b0, b0 + CS, R(0)), std::fill(b1, b1 + CS, R(0)), std::fill(b2, b2 + CS, R(0));
           R s = 1 - r2 / (Lc * Lc);
           if (s > 0) {
             R c0 = s * s * s, c1 = -6 * r / (Lc * Lc) * s * s, c2 = -6 / (Lc * Lc) * s * s + 24 * r2 / (Lc * Lc * Lc * Lc) * s, ir = 1 / r, ir2 = 1 / r2;
-            const R *Wk = q.pair.data() + c * K * NC, iw = R(1 / .36);
-            R *f0 = w0.data(), *f1 = w1.data(), *f2 = w2.data();
-#pragma omp simd
-            for (int k = 0; k < K; k++) {
-              R ck = R(.7) * k, u = r - ck, v = r + ck, a = std::exp(R(-.5) * iw * u * u), b = std::exp(R(-.5) * iw * v * v);
-              R g0 = a + b, g1 = (-u * a - v * b) * iw, g2 = ((u * u * iw - 1) * a + (v * v * iw - 1) * b) * iw;
-              R h1 = (g1 * c0 + g0 * c1) * ir, h2 = g2 * c0 + 2 * g1 * c1 + g0 * c2;
-              f0[k] = g0 * c0, f1[k] = h1, f2[k] = (h2 - h1) * ir2;
+            const R *Wk = q.pair.data() + c * K * CS, iw = R(1 / .36), c12 = 2 * c1;
+            for (int k = 0; k < K; k += QL) { // Gaussians around 0.7 k, mirrored at zero, times the cutoff: value, (d/dr) / r, and that once more
+              Q ck = ld(&knots[k]), u = r - ck, v = r + ck, a = Exp(R(-.5) * iw * u * u), b = Exp(R(-.5) * iw * v * v);
+              Q g0 = a + b, g1 = (-u * a - v * b) * iw, g2 = ((u * u * iw - 1) * a + (v * v * iw - 1) * b) * iw, h1 = (g1 * c0 + g0 * c1) * ir, h2 = g2 * c0 + g1 * c12 + g0 * c2;
+              st(&w0[k], g0 * c0), st(&w1[k], h1), st(&w2[k], (h2 - h1) * ir2);
             }
             for (int k = 0; k < K; k++) {
-              const R *wk = Wk + k * NC, x0 = f0[k], x1 = f1[k], x2 = f2[k];
-#pragma omp simd
-              for (int a = 0; a < NC; a++) b0[a] += x0 * wk[a], b1[a] += x1 * wk[a], b2[a] += x2 * wk[a];
+              const R *wk = Wk + k * CS;
+              axpy(CS, w0[k], wk, b0), axpy(CS, w1[k], wk, b1), axpy(CS, w2[k], wk, b2);
             }
             if (l == 0) {
               R e = -ga[c] * Fc[c] * std::exp(-r / Fc[c]), e1 = -e / Fc[c], e2 = e / (Fc[c] * Fc[c]);
@@ -219,7 +228,7 @@ struct Local {
               b0[As] += q0, b1[As] += q1, b2[As] += (q2 - q1) * ir2;
             }
           }
-          std::copy(b0, b0 + NC, &a0[(j * n + i) * NC]), std::copy(b1, b1 + NC, &a1[(j * n + i) * NC]), std::copy(b2, b2 + NC, &a2[(j * n + i) * NC]);
+          std::copy(b0, b0 + CS, &a0[(j * n + i) * CS]), std::copy(b1, b1 + CS, &a1[(j * n + i) * CS]), std::copy(b2, b2 + CS, &a2[(j * n + i) * CS]);
         }
       if (l) gram();
       nJ = J;
@@ -245,40 +254,41 @@ struct Local {
       const int sv = As + 1, nv = Av + 1, vy = sv + nv, tx = vy + nv, ty = tx + At;
       for (int i = 0; i < n; i++) {
         Tri &F = f;
-        std::fill(F.v.begin(), F.v.end(), R(0)), std::fill(F.l.begin(), F.l.end(), R(0)), std::fill(B.begin(), B.end(), R(0));
-        R *Bp = B.data();
+        // sums over the neighbours of B(r) P(x, y), all channels at once. b0 = B, b1 = B'/r, b2 = b1'/r; gradient b1 x_a P + b0 dP/dx_a, and so on
+        const int HV = CS / QL;
+        Q fv[8] = {}, fl[8] = {}, ex[8] = {}, ey[8] = {};
         for (int j = 0; j < n; j++) {
           if (j == i) continue;
-          const R *b0 = &a0[(i * n + j) * NC], *b1 = &a1[(i * n + j) * NC], *b2 = &a2[(i * n + j) * NC];
-          R x_ = dx[i * n + j], y_ = dy[i * n + j], x2 = x_ * x_, y2 = y_ * y_, xy = x_ * y_, q1 = x2 - y2, q2 = 2 * xy, pxx = 2, pyy = 2, pxy = 0;
+          const R *b0 = &a0[(i * n + j) * CS], *b1 = &a1[(i * n + j) * CS], *b2 = &a2[(i * n + j) * CS];
+          R x_ = dx[i * n + j], y_ = dy[i * n + j], pxx = 2, pyy = 2, pxy = 0; // p: inner products of the gradients of the two components
           if (l) {
             const R *Gm = G.data();
             int a = 2 * i, b = 2 * j;
             pxx = Gm[a * DS + a] + Gm[b * DS + b] - 2 * Gm[a * DS + b], pyy = Gm[(a + 1) * DS + a + 1] + Gm[(b + 1) * DS + b + 1] - 2 * Gm[(a + 1) * DS + b + 1];
             pxy = 2 * (Gm[a * DS + a + 1] + Gm[b * DS + b + 1] - Gm[a * DS + b + 1] - Gm[(a + 1) * DS + b]);
           }
-          auto put = [&](int c, R v, R gx, R gy, R hxx, R hyy, R hxy) {
-            F.v[c] += v, F.l[c] += hxx * pxx + hyy * pyy + hxy * pxy;
-            Bp[c * DS + 2 * j] = -gx, Bp[c * DS + 2 * j + 1] = -gy, Bp[c * DS + 2 * i] += gx, Bp[c * DS + 2 * i + 1] += gy;
-          };
-          for (int c = 0; c <= As; c++) put(c, b0[c], b1[c] * x_, b1[c] * y_, b1[c] + b2[c] * x2, b1[c] + b2[c] * y2, b2[c] * xy);
-          for (int c = 0; c < nv; c++) {
-            R v0 = b0[sv + c], v1 = b1[sv + c], v2 = b2[sv + c];
-            put(sv + c, v0 * x_, v1 * x2 + v0, v1 * xy, v2 * x2 * x_ + 3 * v1 * x_, v2 * y2 * x_ + v1 * x_, v2 * x2 * y_ + v1 * y_);
-            put(vy + c, v0 * y_, v1 * xy, v1 * y2 + v0, v2 * x2 * y_ + v1 * y_, v2 * y2 * y_ + 3 * v1 * y_, v2 * xy * y_ + v1 * x_);
-          }
-          for (int c = 0; c < At; c++) {
-            R t0 = b0[sv + nv + c], t1 = b1[sv + nv + c], t2 = b2[sv + nv + c];
-            put(tx + c, t0 * q1, t1 * x_ * q1 + 2 * t0 * x_, t1 * y_ * q1 - 2 * t0 * y_, (t1 + t2 * x2) * q1 + 4 * t1 * x2 + 2 * t0, (t1 + t2 * y2) * q1 - 4 * t1 * y2 - 2 * t0, t2 * xy * q1);
-            put(ty + c, t0 * q2, t1 * x_ * q2 + 2 * t0 * y_, t1 * y_ * q2 + 2 * t0 * x_, (t1 + t2 * x2) * q2 + 4 * t1 * xy, (t1 + t2 * y2) * q2 + 4 * t1 * xy, t2 * xy * q2 + 2 * t1 * (x2 + y2) + 2 * t0);
+          const R q1 = x_ * x_ - y_ * y_, q2 = 2 * x_ * y_, s1 = pxx + pyy, s2 = x_ * x_ * pxx + y_ * y_ * pyy + x_ * y_ * pxy, t1 = 2 * x_ * pxx + y_ * pxy, t2 = 2 * y_ * pyy + x_ * pxy, u1 = 2 * (pxx - pyy), u2 = 2 * pxy;
+          R *ox = &B[2 * j * CS], *oy = ox + CS;
+          for (int h = 0; h < HV; h++) {
+            const int o = h * QL;
+            Q one = ld(&H_.part[0][o]), kx = ld(&H_.part[1][o]), ky = ld(&H_.part[2][o]), kt = ld(&H_.part[3][o]), ku = ld(&H_.part[4][o]);
+            Q P = one + x_ * kx + y_ * ky + q1 * kt + q2 * ku, Px = kx + 2 * x_ * kt + 2 * y_ * ku, Py = ky - 2 * y_ * kt + 2 * x_ * ku;
+            Q e0 = ld(b0 + o), e1 = ld(b1 + o), e2 = ld(b2 + o), ep = e1 * P, gx = x_ * ep + e0 * Px, gy = y_ * ep + e0 * Py;
+            fv[h] += e0 * P, fl[h] += s1 * ep + s2 * (e2 * P) + e1 * (t1 * Px + t2 * Py) + e0 * (u1 * kt + u2 * ku);
+            st(ox + o, -gx), st(oy + o, -gy), ex[h] += gx, ey[h] += gy;
           }
         }
-        if (l == 0)
-          F.j = B;
-        else {
-          gemm(C, D, Bp, DS, J.data(), DS, F.j.data(), DS, DS);
-          for (int c = 0; c < C; c++) F.l[c] += dot(DS, Bp + c * DS, LXf.data());
+        for (int h = 0; h < HV; h++) st(&F.v[h * QL], fv[h]), st(&B[2 * i * CS + h * QL], ex[h]), st(&B[(2 * i + 1) * CS + h * QL], ey[h]);
+        if (l == 0) {
+          std::fill(F.j.begin(), F.j.end(), R(0));
+          for (int k = 0; k < D; k++)
+            for (int c = 0; c < C; c++) F.j[c * DS + k] = B[k * CS + c];
+        } else {
+          gemm<true>(C, D, B.data(), CS, J.data(), DS, F.j.data(), DS, DS);
+          for (int k = 0; k < D; k++)
+            for (int h = 0; h < HV; h++) fl[h] += LXf[k] * ld(&B[k * CS + h * QL]);
         }
+        for (int h = 0; h < HV; h++) st(&F.l[h * QL], fl[h]);
         U += F.v[As], lU += F.l[As];
         axpy(DS, 1, &F.j[As * DS], gU.data());
         z.zero(nin); // features

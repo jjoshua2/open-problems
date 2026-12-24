@@ -76,7 +76,7 @@ step('export', 'export.done', 'export.py', F('train.npz'), F('params.npz'), 'ave
 if a.until == 'train':
     sys.exit()
 step('pocket', 'pocket.done', 'pocket.py', F('train.npz'))
-step('crowd', 'crowd.done', 'crowd.py', F('train.npz'), '150')
+step('crowd', 'crowd.done', 'crowd.py', F('train.npz'), '%.0f' % (60 * max(1, a.n / 26) ** 1.5))
 if a.until == 'starts':
     sys.exit()
 for i, seed in enumerate(a.seeds.split(','), 1):

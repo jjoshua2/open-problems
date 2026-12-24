@@ -5,7 +5,7 @@ from vmc import *
 s = dict(np.load(sys.argv[1], allow_pickle=True))
 c = make_cfg(**json.loads(str(s['cfg'])))
 p = {k[2:]: np.asarray(v) for k, v in s.items() if k.startswith('p_')}
-R = Runner(c, sorted(p))
+R = Runner(c, sorted(p), Engine(c, p, 'double') if Engine else None)
 L = c.L * c.rs
 r = np.random.default_rng(8)
 sizes = sorted({min(k, c.n) for k in (4, 6, 9, 13, 17, 23, 32, 45, c.n)})
@@ -30,42 +30,29 @@ top = l.copy()
 for F in (0.6, 0.4, 0.25, 0.12):
     print('squeeze', F, [(k, round(float(l[(m == k) & (f == F)].max()))) for k in sizes])
 # random walk with a step per chain, tuned by its own acceptance
-off = lambda st: jax.pmap(lambda p, x, k, sg, n: jax.lax.map(lambda t: walk(p, *t), (x, k, sg)), in_axes=(None, 0, 0, 0, None), static_broadcasted_argnums=4)
-
-
-def walk(p, x, k, sg):
-    def st(q, k):
-        x, l = q
-        a, b = jax.random.split(k)
-        y = x + sg * jax.random.normal(a, x.shape, x.dtype)
-        ln = R.m.logpsi(p, y)[1]
-        ac = jnp.log(jax.random.uniform(b)) < 2 * (ln - l)
-        return (jnp.where(ac, y, x), jnp.where(ac, ln, l)), (ac, ln * ac + l * (1 - ac))
-
-    (x, l), (a, h) = jax.lax.scan(st, (x, R.m.logpsi(p, x)[1]), jax.random.split(k, 60))
-    return x, l, a.mean(), h.max()
-
-
-W = jax.pmap(lambda p, x, k, sg: jax.lax.map(lambda t: walk(p, *t), (x, k, sg)), in_axes=(None, 0, 0, 0))
 S0 = c.rs / 5
 sg = np.full(N, 0.01 * S0)
-key = jax.random.PRNGKey(3)
 T = time.time()
 it = 0
 while time.time() - T < float(sys.argv[2]):
-    key, k = jax.random.split(key)
-    x, l, a, h = [np.asarray(q).reshape(N, *q.shape[2:]) for q in W(p, R.sh(x), R.sh(jax.random.split(k, N)), R.sh(sg))]
-    sg = np.clip(sg * np.exp(1.5 * (a - 0.4)), 1e-5 * S0, 0.35 * S0 * (c.rs / 5) ** -0.2)
-    top = np.maximum(top, h)
+    got = np.zeros(N)
+    for _ in range(60):
+        y = x + sg[:, None] * r.normal(size=x.shape)
+        ln = lp(y)
+        ok = np.log(r.uniform(size=N)) < 2 * (ln - l)
+        x, l = np.where(ok[:, None], y, x), np.where(ok, ln, l)
+        top = np.maximum(top, l)
+        got += ok / 60
+    sg = np.clip(sg * np.exp(1.5 * (got - 0.4)), 1e-5 * S0, 0.35 * S0 * (c.rs / 5) ** -0.2)
     it += 1
-    if it % 12 == 0:
+    if it % 12 == 0 and np.log2(it / 12) % 1 == 0:
         y = x.reshape(N, c.n, 2)
         d = y[:, :, None] - y[:, None]
         d -= L * np.round(d / L)
         nb = ((np.sqrt((d**2).sum(-1)) < 1.5 * c.rs).sum(-1) - 1).max(1)
         print(
-            it,
-            'log psi min %.0f med %.0f max %.0f' % (l.min(), np.median(l), l.max()),
+            60 * it,
+            'moves: log psi min %.0f med %.0f max %.0f' % (l.min(), np.median(l), l.max()),
             'most neighbors within 1.5 rs: max',
             nb.max(),
             'chains above 8:',
@@ -75,6 +62,7 @@ while time.time() - T < float(sys.argv[2]):
             't %.0f' % (time.time() - T),
             flush=True,
         )
+print(60 * it, 'moves in all')
 print('highest log psi seen in any chain %.1f' % top.max())
 e = R.energy(p, x)
 print('final energies: median %.0f, further than .87 Ha: %d' % (np.median(e) / c.n * 1e6, (abs(e - np.median(e)) > bad_(c)).sum()))

@@ -55,6 +55,7 @@ Full runs with the official sampler, gates and statistics, two per cell (128 cha
 
 | cell | energy | listed | best open entry before |
 | --- | --- | --- | --- |
+| 26 electrons, rs 10, with spin waves | -85728.8 ± 1.5 | -85336.2 | -85481.6 ± 3.6 |
 | 26 electrons, rs 20 | -46445.4 ± 0.6 | -46234.3 | -46346.0 ± 9.0 |
 | 26 electrons, rs 30, with spin waves | -32006.4 ± 0.3 | -31849.9 | -31982.3 ± 0.7 |
 

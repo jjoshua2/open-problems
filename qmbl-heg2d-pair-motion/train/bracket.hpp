@@ -199,7 +199,12 @@
     gemm(2 * nu, 2 * nu, sp[0].FY.data(), sp[0].s2, Gud.data(), sp[1].s2, T1.data(), sp[1].s2, sp[1].s2);
     gemm(2 * nu, 2 * nd, T1.data(), sp[1].s2, sp[1].FYt.data(), sp[1].s2, T2.data(), sp[1].s2, sp[1].s2);
     // sum over pairs: T = a + b d d, S = c + e d d; all four are functions of s = d^2 with derivatives over s
-    const double L = N.L, Lc = L / 2, *w4 = p + N.f0;
+    const double L = N.L, Lc = L / 2;
+    alignas(64) double kn[32] = {}, wp[4][32] = {};
+    for (int k = 0; k < K; k++) {
+      kn[k] = .7 * k;
+      for (int t = 0; t < 4; t++) wp[t][k] = p[N.f0 + t * K + k];
+    }
     double bare = 0, mixed = 0;
     for (int i = 0; i < nu; i++)
       for (int j = nu; j < n; j++) {
@@ -207,15 +212,16 @@
         d[0] -= L * std::nearbyint(d[0] / L), d[1] -= L * std::nearbyint(d[1] / L);
         double s = d[0] * d[0] + d[1] * d[1], r = std::sqrt(s), cu = 1 - s / (Lc * Lc);
         if (cu <= 0) continue;
-        double c0 = cu * cu * cu, c1 = -3 * cu * cu / (Lc * Lc), c2 = 6 * cu / (Lc * Lc * Lc * Lc), v[4] = {}, v1[4] = {}, v2[4] = {}, B0[32], B1[32], B2[32];
-#pragma omp simd
-        for (int k = 0; k < K; k++) {
-          double ck = .7 * k, iw = 1 / .36, u = r - ck, t = r + ck, a = std::exp(-.5 * iw * u * u), b = std::exp(-.5 * iw * t * t), g0 = a + b, g1 = (-u * a - t * b) * iw, g2 = ((u * u * iw - 1) * a + (t * t * iw - 1) * b) * iw;
-          double h1 = g1 / (2 * r), h2 = (g2 - g1 / r) / (4 * s);
-          B0[k] = g0 * c0, B1[k] = h1 * c0 + g0 * c1, B2[k] = h2 * c0 + 2 * h1 * c1 + g0 * c2;
+        double c0 = cu * cu * cu, c1 = -3 * cu * cu / (Lc * Lc), c2 = 6 * cu / (Lc * Lc * Lc * Lc), v[4] = {}, v1[4] = {}, v2[4] = {};
+        for (int k = 0; k < K; k += 8) {
+          V8 ck = *(const V8 *)&kn[k], u = r - ck, t = r + ck, a = Exp(-.5 / .36 * u * u), b = Exp(-.5 / .36 * t * t), g0 = a + b, g1 = (-u * a - t * b) * (1 / .36);
+          V8 g2 = ((u * u / .36 - 1) * a + (t * t / .36 - 1) * b) * (1 / .36), h1 = g1 / (2 * r), h2 = (g2 - g1 / r) / (4 * s);
+          V8 f0 = g0 * c0, f1 = h1 * c0 + g0 * c1, f2 = h2 * c0 + 2 * h1 * c1 + g0 * c2;
+          for (int t = 0; t < 4; t++) {
+            const V8 w = *(const V8 *)&wp[t][k];
+            v[t] += _mm512_reduce_add_pd((__m512d)(w * f0)), v1[t] += _mm512_reduce_add_pd((__m512d)(w * f1)), v2[t] += _mm512_reduce_add_pd((__m512d)(w * f2));
+          }
         }
-        for (int t = 0; t < 4; t++)
-          for (int k = 0; k < K; k++) v[t] += w4[t * K + k] * B0[k], v1[t] += w4[t * K + k] * B1[k], v2[t] += w4[t * K + k] * B2[k];
         double ex = std::exp(-4 * s), h = -std::expm1(-4 * s) / s, h1 = (4 * ex - h) / s, h2 = (-16 * ex - 2 * h1) / s;
         double a[2], a1[2], a2[2], b[2], b1[2], b2[2];
         for (int t = 0; t < 2; t++) {
