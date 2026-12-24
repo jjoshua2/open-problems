@@ -1,20 +1,13 @@
 
 
 def _pairs(v):
-    """Sum over the first axis in pairs: the rounding error grows with log2 of the number of terms, not with the number."""
+    """Sum of all entries, added in pairs: the rounding error grows with log2 of the number of terms, not with the number."""
+    v = v.ravel()
     while v.shape[0] > 1:
         k = v.shape[0]//2; w = v[:k]+v[k:2*k]
         v = w if v.shape[0] % 2 == 0 else jnp.concatenate([w, v[2*k:]])
     return v[0]
 
-
-def _mm(a, b):
-    """a@b, with the sums taken in pairs."""
-    if a.ndim == 1: return _pairs(a[:, None]*b)
-    return _pairs(jnp.moveaxis(a[..., None]*b[..., None, :, :], -2, 0))
-
-
-def _sum(v, axis=None): return _pairs(v.ravel() if axis is None else jnp.moveaxis(v, axis, 0))
 
 # The same function in deviation form. Most hidden units sit near a fixed value; carried in full, their rounding errors add up
 # to about 2e-14 in log|psi|, which finite differences with step 1e-4 turn into 2e-4 hartree. Here every unit is carried as its
@@ -60,11 +53,11 @@ def logpsi_dev(p, g, v, x, probe=None):
         rec += [da, du]; dh = dh+_dt(du, k["ty"])@q["m2"]["w"]
     j = p["jas"]; ref = p["ref"]; dl = dh@j["l1"]["w"]+v["cl"]; rec.append(dl)
     if probe: return rec
-    J = _sum(_dt(dl, v["tl"])*j["l2"])
+    J = _pairs(_dt(dl, v["tl"])*j["l2"])
     n1 = jnp.sum(fen[:nu], 0)@j["an"]; n2 = jnp.sum(fen[nu:], 0)@j["an"]
-    J = J + _sum(_dt((n1+n2-ref["n"])@j["a1"]["w"][:D]+((n1-n2)**2-ref["m"])@j["a1"]["w"][D:2*D], v["ja"])*j["a2"]) + .5*_sum(fs*j["ee_s"]+fo*j["ee_o"])
+    J = J + _pairs(_dt((n1+n2-ref["n"])@j["a1"]["w"][:D]+((n1-n2)**2-ref["m"])@j["a1"]["w"][D:2*D], v["ja"])*j["a2"]) + .5*_pairs(fs*j["ee_s"]+fo*j["ee_o"])
     iu = np.triu_indices(ne, 1); ree = jnp.sqrt(ree2[iu]); s = same[iu]
-    J = J + _sum(jnp.exp(g["en"]*jnp.sqrt(ren2)))*g["ien1"] - _sum(s*jnp.exp(g["s"]*ree)*g["is1"] + (1-s)*jnp.exp(g["o"]*ree)*g["io1"])
+    J = J + _pairs(jnp.exp(g["en"]*jnp.sqrt(ren2)))*g["ien1"] - _pairs(s*jnp.exp(g["s"]*ree)*g["is1"] + (1-s)*jnp.exp(g["o"]*ree)*g["io1"])
     o = p["orb"]; e = jnp.exp(g["z"][..., None, None]*jnp.sqrt(ren2+.25))
     amp = v["amp"][..., None]+jnp.moveaxis((dh@o["w"].reshape(-1, D).T).reshape(ne, *o["a"].shape), 0, -1)
     chi = jnp.sum(e*(amp[..., None]+g["amc"][..., None, :]), 2)

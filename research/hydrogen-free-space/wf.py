@@ -43,7 +43,6 @@ def init(key, cfg=DEF):
         mix=jnp.zeros(K))
 
 
-# state.py replaces these two by versions that add in pairs (smaller rounding error, slower on a CPU)
 def _mm(a, b): return a@b
 def _sum(v, axis=None): return jnp.sum(v, axis)
 
