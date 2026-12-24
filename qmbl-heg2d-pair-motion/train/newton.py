@@ -179,8 +179,16 @@ if __name__ == '__main__':
         M = (D + np.float32(a.soft * unit + max(gain, 0)) * S) / np.float32(W[0])
         M /= sc.astype(np.float32)[:, None]
         M /= sc.astype(np.float32)
-        M[np.diag_indices(P)] += np.float32(a.damp * np.median(np.diag(M)))
-        q = sl.cho_solve(sl.cho_factor(M, lower=True, overwrite_a=True, check_finite=False), (F / sc).astype(np.float32)) / sc
+        dg = np.diag(M).copy()
+        for own in (1e-5, 1e-4, 1e-3, 1e-2):  # numbers that nearly do the same thing leave the matrix singular in single precision, more so at high density
+            M[np.diag_indices(P)] = dg * np.float32(1 + own) + np.float32(a.damp * np.median(dg))
+            try:
+                q = sl.cho_solve(sl.cho_factor(M, lower=True, check_finite=False), (F / sc).astype(np.float32)) / sc
+                break
+            except np.linalg.LinAlgError:
+                print(f'{it} matrix singular with a damping of {own:g} of the diagonal', flush=True)
+        else:
+            raise SystemExit('the curvature matrix stays singular')
         gain = float(F @ q)
         size = np.sqrt(max(0, q @ (S @ q.astype(np.float32)) / W[0]))
         lr = min(a.share, a.clip / size)
