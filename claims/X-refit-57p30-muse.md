@@ -2,7 +2,7 @@
 item: X-refit-57p30-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T04:55Z
 branch: muse-heg2d-refit-57p30-20261224
 ---
@@ -14,3 +14,5 @@ branch: muse-heg2d-refit-57p30-20261224
 **Method note:** a cloned checkout in this session tripped an execution-risk check, so cloned code is read as text/API only and the evaluator/sampler/fit are reimplemented from the state equations; library lookup was by library/INDEX.md text search (lib.py not run), so INDEX regeneration is owed if a library page is added.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. F-147 (extra freedom on top of the refit at rs 10) is a different change; this is the base refit at rs 30 following the N-07 log's retry note and the 57p5/57p10 logs.
+
+**Outcome:** helped. Refitted state -31908.37 +- 2.25 uHa/e own sampling; direct gain 17.30 +- 3.45, paired gains 24.94 +- 3.25 / 21.38 +- 1.70 uHa/e; gate passed, PR #133 updated in place (head c41de28, CI validate success). See log/2026-12-24-X-refit-57p30-muse-MUSE.md.
