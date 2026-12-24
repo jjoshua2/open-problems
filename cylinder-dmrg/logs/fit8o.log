@@ -1,0 +1,7 @@
+two-site sweeps at the chosen bonds [-158.47319290503202, -158.47278529117668] 504s
+one-site sweeps [-158.4727765723535, -158.47277670855183] 689s
+Traceback (most recent call last):
+  File "/home/claude/work/cyl/cyl.py", line 86, in <module>
+    E = unit*float(d.expectation(ket, mpo, ket)/d.expectation(ket, d.get_identity_mpo(), ket)); print('energy', repr(E), 'per site', E/N/unit, flush=True)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero

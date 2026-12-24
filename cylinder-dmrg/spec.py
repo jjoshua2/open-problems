@@ -21,7 +21,7 @@ for k in range(N-1, 0, -1):
     for a, s, c, r in T[k]: X.setdefault(a, []).append(r @ C[c] * np.sqrt((c[1]+1)/(a[1]+1)))
     C = {}
     for a, l in X.items():
-        U, S, _ = np.linalg.svd(np.hstack(l), full_matrices=False); C[a] = U*S; rec += [(k, a[0], a[1], v*v) for v in S]
+        w2, U = np.linalg.eigh(sum(x @ x.T for x in l)); S = np.sqrt(np.maximum(w2, 0)); C[a] = U*S; rec += [(k, a[0], a[1], v*v) for v in S]
     w = sum((a[1]+1)*(M**2).sum() for a, M in C.items())
     if k in (N-1, N//2, 1): print(k, 'norm', w, flush=True)
 np.savez(dst, rec=np.array(rec), order=order); shutil.rmtree(scr, ignore_errors=True); print('done', f'{time.time()-t0:.0f}s')

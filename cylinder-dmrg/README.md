@@ -1,4 +1,4 @@
-# Spin-symmetric DMRG on cylinders (index items X-cylinder-dmrg and X-hubbard-strips-dmrg)
+# Spin-symmetric DMRG on cylinders (index items X-cylinder-dmrg, X-heisenberg-cylinder-dmrg and X-hubbard-strips-dmrg)
 
 SU(2) DMRG in block2 for the leaderboard verifier's own J1-J2, Heisenberg and t-J lattices, with the final state cut to the largest size that the verifier contracts by default (2,000 Tflop).
 

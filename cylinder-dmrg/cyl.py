@@ -81,7 +81,8 @@ def sweeps(ns, label, shift=0):
     G.solve(ns, ket.center == 0, 0); ket.save_data(); print(label, [unit*float(e[0]) for e in G.energies], f'{time.time()-t0:.0f}s', flush=True)
 if ket.dot == 2: sweeps(int(os.environ.get('SW2', '2')), 'two-site sweeps at the chosen bonds')
 if ket.dot != 1: ket = d.adjust_mps(ket, dot=1)[0]
-sweeps(int(os.environ.get('SW', '4')), 'one-site sweeps')
+sweeps(int(os.environ.get('SW', '4')), 'one-site sweeps'); print('center', ket.center, flush=True)
+if ket.center != N-1: sweeps(1, 'one more')          # the alignment below needs the center at the right end
 for r in (0, N-1): d.align_mps_center(ket, ref=r)
 E = unit*float(d.expectation(ket, mpo, ket)/d.expectation(ket, d.get_identity_mpo(), ket)); print('energy', repr(E), 'per site', E/N/unit, flush=True)
 py = MPSTools.from_block2(ket); two = lambda q: (int(q.n), int(q.twos)); os.makedirs(fout, exist_ok=True)
