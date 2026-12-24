@@ -2,7 +2,7 @@
 item: X-o31-spin-motion-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-24T04:30Z
 branch: x-o31-spin-motion-muse
 ---
