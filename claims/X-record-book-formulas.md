@@ -22,3 +22,5 @@ No sampling of other threads' states. Anything another thread can test goes to t
 **Done 2026-12-24.** Result: [log](../log/2026-12-24-X-record-book-formulas-CLAUDE.md). Targets for 578 open problems: [targets.csv](https://github.com/jjoshua2/open-problems/blob/claude/project-thread-lvyxf2/research/record-book/targets.csv) (fork draft PR 21).
 
 **Second log, 2026-12-24:** [2D gas](../log/2026-12-24-X-record-book-formulas-2d-gas-CLAUDE.md): fixed-node targets, what a refit leaves, and forecasts for nine open X-refit claims.
+
+**Third log, 2026-12-24:** [3D fluids](../log/2026-12-24-X-record-book-formulas-3d-fluids-CLAUDE.md): the new Q-15 states against the targets, and forecasts for the next ones.
