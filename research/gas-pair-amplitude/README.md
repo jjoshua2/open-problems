@@ -176,7 +176,8 @@ excitation energy.
 dense limit, and what it misses grows like the ratio of the plasma energy to the Fermi energy. Only the longest wave of a cell needs numbers of its own, because it depends on the shape of the cell.
 
 The test: fit the law to the cells of all other sizes, then forecast its gain in a cell that the fit has not seen, from the forces measured there. µHa per electron against the state from theory alone;
-the last column is a step with the cell's own numbers, taken from one half of the walkers and judged on the other half. The rows with a star are cells that were measured after `law.txt` was made.
+the last column is a step with the cell's own numbers, taken from one half of the walkers and judged on the other half. The rows with a star
+use `law.txt` itself, on cells that were measured after it was made.
 
 | cell | law alone | law, and best numbers for the longest wave | all numbers its own |
 |---|---:|---:|---:|
@@ -194,6 +195,7 @@ the last column is a step with the cell's own numbers, taken from one half of th
 | 38 electrons, rs 5 | -57(10) | -82 | -86 |
 | 54 electrons, rs 1 | -13(3) | -15 | -17 |
 | 54 electrons, rs 5 | -52(11) | -56 | -53 |
+| 26 electrons (bcc), rs 1 * | -10(2) | -15 | -14 |
 | 38 electrons, rs 10 * | -106(16) | -152 | -147 |
 | 54 electrons (fcc), rs 2 * | -34(7) | -37 | -40 |
 
