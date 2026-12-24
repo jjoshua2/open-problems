@@ -33,3 +33,5 @@ On 6x16 at U = 12: -0.63243(8) at t' = 0, -0.66641(7) at 0.25, -0.61468(10) at -
 **Worth retrying under other conditions?** Other stripe periods: 12 for t' of 0.15 and up, 5 or 6 for negative t'. Those cells are in X-hubbard-u12-tprime.
 
 **Does it replace anything?** It would overtake #31 on the t' = 0 cell once measured.
+
+**Update 2026-12-24, from the index check:** the seven entries are open as [#197](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197) to [#203](https://github.com/quantum-many-body-leaderboard/open-problems/pull/203), one for each t' in the table.
