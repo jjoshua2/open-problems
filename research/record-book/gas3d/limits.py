@@ -4,9 +4,10 @@
 in up to 2301 plane waves; the small rest, exact minus CCD, follows the perturbative triples (T).
 Dense gas, 14 to 54 electrons: exact = CCD + beta (T) in the full basis (ccdt.cpp). beta tends to 1 at high density. 1/beta - 1 = c rs^p with c = .080, p = .84 for 7
 electrons and c = .195, p = .87 for 14 (fitted to published transcorrelated FCIQMC energies at rs .5, 1, 2 and 5). Other sizes take the value of the same polarization
-with a wide error. Dilute gas: walk.cpp, a simulation without fixed nodes. runs/walk.csv holds its runs, each with the error of its time step. That error goes as the step
-squared and is the same per electron in every cell of one density, so all runs at a density are extrapolated together. Large dilute cells: neural.py, published neural-network
-states and their variance. Energies marked "rough" only steady the joint fit of method_shares.py, which does better there.
+with a wide error. Dilute gas: walk.cpp, a simulation without fixed nodes, which gives two estimates (runs/walk.csv, see walk_fit.py). The error of the time step in the
+first, per electron, is taken as the same in every cell of one density and proportional to step^1.5 (between the first and the second power in the runs), so all runs at a
+density are extrapolated together. The second is averaged over the steps. The energy is the mean of the two, and half their difference goes into its error.
+Large dilute cells: neural.py, published neural-network states and their variance. Energies marked "rough" only steady the joint fit of method_shares.py, which does better there.
 
     python3 gas3d/limits.py
 """
@@ -71,13 +72,16 @@ def dense(cell):
 
 
 def walked():
-    """energies of the simulation at zero time step: E(cell, step) = E(cell) + c(rs) step^2"""
-    runs = [(r['instance_id'], float(r['step']), float(r['energy']), float(r['sigma'])) for r in csv.DictReader(open(HERE + '/runs/walk.csv'))]; out = {}
+    """energies of the simulation at zero time step, with their errors"""
+    runs = [(r['instance_id'], *(float(r[k]) for k in ('step', 'decay', 'decay_sigma', 'mixed', 'mixed_sigma'))) for r in csv.DictReader(open(HERE + '/runs/walk.csv'))]; out = {}
     for rs in sorted({r[0].split('_')[-1] for r in runs}, key=float):
-        here = [r for r in runs if r[0].split('_')[-1] == rs]; cells = sorted({r[0] for r in here}); s = np.array([r[3] for r in here]); top = max(r[1] for r in here)
-        X = np.array([[r[0] == c for c in cells] + [(r[1] / top) ** 2] for r in here], float) / s[:, None]; V = np.linalg.inv(X.T @ X); x = V @ X.T @ (np.array([r[2] for r in here]) / s)
-        out |= {c: (x[k], V[k, k] ** .5) for k, c in enumerate(cells)}
-        print('rs %s: a step of %.4f lowers the energy by %.1f(%.1f) uHa' % (rs, top, -1e6 * x[-1], 1e6 * V[-1, -1] ** .5))
+        here = [r for r in runs if r[0].split('_')[-1] == rs]; cells = sorted({r[0] for r in here}); n = len(cells)
+        step, e, s, m, sm = np.array([r[1:] for r in here]).T; of = np.array([[r[0] == c for c in cells] for r in here], float); top = step.max()
+        X = np.c_[of, (step / top) ** 1.5] / s[:, None]; V = np.linalg.inv(X.T @ X); x = V @ X.T @ (e / s); late = 1 / (of.T @ sm ** -2); y = late * (of.T @ (m / sm ** 2))
+        print('rs %s: a step of %.4f lowers the first estimate by %.1f(%.1f) uHa' % (rs, top, -1e6 * x[-1], 1e6 * V[-1, -1] ** .5))
+        for k, c in enumerate(cells):
+            d, sd, u, su = x[k], V[k, k] ** .5, y[k], late[k] ** .5; out[c] = (d + u) / 2, np.hypot((sd + su) / 2, (d - u) / 2)
+            print('    %-22s decay %.2f(%.2f)  mixed %.2f(%.2f)  mean %.2f(%.2f)' % (c, 1e6 * d, 1e6 * sd, 1e6 * u, 1e6 * su, 1e6 * out[c][0], 1e6 * out[c][1]))
     return out
 
 

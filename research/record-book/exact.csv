@@ -1,14 +1,14 @@
 instance_id,exact_energy,uncertainty,unit,how,best_variational_energy,held_by
-HEG3D/sc_14_P_7_7_100,-0.00773467,1.1e-06,Ha per electron,simulation without fixed nodes,-0.00773024,listed
-HEG3D/sc_14_P_7_7_50,-0.01463020,3.0e-06,Ha per electron,simulation without fixed nodes,-0.01462631,listed
-HEG3D/sc_19_P_19_0_100,-0.00772033,1.2e-06,Ha per electron,simulation without fixed nodes,-0.00771899,listed
-HEG3D/sc_19_P_19_0_50,-0.01457164,3.0e-06,Ha per electron,simulation without fixed nodes,-0.01456685,listed
+HEG3D/sc_14_P_7_7_100,-0.00773357,1.3e-06,Ha per electron,simulation without fixed nodes,-0.00773024,listed
+HEG3D/sc_14_P_7_7_50,-0.01462850,2.9e-06,Ha per electron,simulation without fixed nodes,-0.01462631,listed
+HEG3D/sc_19_P_19_0_100,-0.00771927,1.4e-06,Ha per electron,simulation without fixed nodes,-0.00771899,listed
+HEG3D/sc_19_P_19_0_50,-0.01456766,3.6e-06,Ha per electron,simulation without fixed nodes,-0.01456685,listed
 HEG3D/sc_7_P_7_0_1,1.12034609,5.0e-07,Ha per electron,"full diagonalization, basis error from coupled cluster",1.1203575,listed
 HEG3D/sc_7_P_7_0_10,-0.05317264,1.1e-05,Ha per electron,"full diagonalization, basis error from coupled cluster",-0.0531436,listed
-HEG3D/sc_7_P_7_0_100,-0.00774641,9.8e-07,Ha per electron,simulation without fixed nodes,-0.007746545,listed
+HEG3D/sc_7_P_7_0_100,-0.00774557,1.1e-06,Ha per electron,simulation without fixed nodes,-0.007746545,listed
 HEG3D/sc_7_P_7_0_2,0.11083322,5.3e-07,Ha per electron,"full diagonalization, basis error from coupled cluster",0.11085,listed
 HEG3D/sc_7_P_7_0_5,-0.06644177,3.7e-06,Ha per electron,"full diagonalization, basis error from coupled cluster",-0.0664225,listed
-HEG3D/sc_7_P_7_0_50,-0.01466364,2.5e-06,Ha per electron,simulation without fixed nodes,-0.01466089,listed
+HEG3D/sc_7_P_7_0_50,-0.01466179,2.3e-06,Ha per electron,simulation without fixed nodes,-0.01466089,listed
 Heisenberg/honeycomb-7x7_98_P,-0.5460146,0.0000084,"J per site, S.S",our own simulation without a sign problem,-0.54596707,listed
 Heisenberg/square_1296_O,-0.65777217,1.9e-07,"J per site, S.S","size law through 14 exact simulation energies, open edges",-0.657523,listed
 Heisenberg/square_1600_O,-0.658929141,1.9e-07,"J per site, S.S","size law through 14 exact simulation energies, open edges",-0.658657,listed
