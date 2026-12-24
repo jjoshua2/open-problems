@@ -45,3 +45,8 @@ Note: triangular lattice starts have very low log|psi| (-645), so the equilibriu
 - Crowding diagnostics of the continuation are equilibrium-like (median nn ~38.7, spread 0.97, no electrons with nn < 10).
 - No 90e local energies yet. energy90.py costs ~110 s per sample for 6 states and must run alone (no other 90e process).
 - Diagnostics: lag90.py, rhat90.py, base_cont_diag.txt.
+
+## Update 2026-12-23 ~21:45 ET
+- w90_base_cont reached block 25/25 at 21:24 ET with log|psi| still rising (mean 23.06, median 27.2), so it was extended to 35 blocks.
+- super90.sh was restarted at 21:28 ET with base maxblocks 35. w90_stack_cont had started at 21:25 ET and was paused after block 1 by touching w90_stack_cont/STOP (checkpoint kept). When w90_base_cont plateaus, remove w90_stack_cont/STOP so the supervisor resumes it.
+- At block 31: mean 28.24, median 29.9; chain 27 still lagging at -21.7. No 90e energies scored yet.

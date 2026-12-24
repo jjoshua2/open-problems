@@ -1,5 +1,6 @@
 #!/bin/bash
 # C-01 90e supervisor (revised 2026-12-23 ~19:32 ET): runs AT MOST ONE 90e walk at a time, in priority order,
+# 21:29 ET: w90_base_cont extended to 35 blocks (log|psi| still rising at block 25); w90_stack_cont paused after block 1 via STOP.
 # and launches a walk only when MemAvailable >= MINMEM MB (default 3500). Each walk stops itself at its MAXBLOCKS
 # (dir/STOP is touched), then the next queued walk starts. Walks resume from ckpt.pkl after kills.
 # Stop everything with: touch /workspace/c01_58_90/w90_STOP
@@ -8,7 +9,7 @@ echo 1000 > /proc/self/oom_score_adj
 MINMEM=${MINMEM:-3500}
 # tag outdir start nchains seed maxblocks   (priority order)
 Q="stack w90_stack_compr compressed 16 104 25
-base w90_base_cont cont 32 101 25
+base w90_base_cont cont 32 101 35
 stack w90_stack_cont cont 32 102 25
 base w90_base_compr compressed 16 105 25
 frozen_half w90_fh_cont cont 32 103 0"

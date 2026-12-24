@@ -1,4 +1,4 @@
-== w90_base_cont blocks 16 chains 32
+== w90_base_cont blocks 31 chains 32
 block  1 mean    -3.95 median   -0.74 min   -130.2 n<-10  9 n<-50  2 lag_idx [3, 5, 10, 13, 19, 20, 23, 27, 31]
 block  2 mean    -2.62 median    0.18 min   -127.3 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
 block  3 mean    -0.93 median    2.07 min   -124.9 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
@@ -15,16 +15,44 @@ block 13 mean    11.85 median   14.74 min    -77.9 n<-10  2 n<-50  1 lag_idx [20
 block 14 mean    13.27 median   17.32 min    -73.9 n<-10  2 n<-50  1 lag_idx [20, 27]
 block 15 mean    14.85 median   19.69 min    -71.0 n<-10  2 n<-50  1 lag_idx [20, 27]
 block 16 mean    15.74 median   20.01 min    -67.9 n<-10  2 n<-50  1 lag_idx [20, 27]
-last block: equilibrated chains (log|psi|>-10): 30 mean over them 19.81
+block 17 mean    16.43 median   20.25 min    -66.2 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 18 mean    17.25 median   20.56 min    -62.8 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 19 mean    18.33 median   21.09 min    -56.5 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 20 mean    19.25 median   22.94 min    -54.4 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 21 mean    20.08 median   24.21 min    -53.2 n<-10  2 n<-50  1 lag_idx [20, 27]
+block 22 mean    20.66 median   24.22 min    -47.9 n<-10  2 n<-50  0 lag_idx [20, 27]
+block 23 mean    21.68 median   26.12 min    -43.4 n<-10  1 n<-50  0 lag_idx [27]
+block 24 mean    22.57 median   27.64 min    -42.0 n<-10  1 n<-50  0 lag_idx [27]
+block 25 mean    23.06 median   27.24 min    -42.9 n<-10  1 n<-50  0 lag_idx [27]
+block 26 mean    23.75 median   28.21 min    -39.2 n<-10  1 n<-50  0 lag_idx [27]
+block 27 mean    24.59 median   28.03 min    -33.3 n<-10  1 n<-50  0 lag_idx [27]
+block 28 mean    25.65 median   28.45 min    -29.9 n<-10  1 n<-50  0 lag_idx [27]
+block 29 mean    26.49 median   28.16 min    -25.0 n<-10  1 n<-50  0 lag_idx [27]
+block 30 mean    27.24 median   29.43 min    -26.0 n<-10  1 n<-50  0 lag_idx [27]
+block 31 mean    28.24 median   29.91 min    -21.7 n<-10  1 n<-50  0 lag_idx [27]
+last block: equilibrated chains (log|psi|>-10): 31 mean over them 29.85
 
-w90_base_cont blocks 10 - 16 split R-hat log|psi| all chains: 11.3258
-  excluding chains with last log|psi| <= -10: 30 chains, R-hat 6.4333 excluded [20, 27]
+w90_base_cont blocks 20 - 31 split R-hat log|psi| all chains: 6.5649
+  excluding chains with last log|psi| <= -10: 31 chains, R-hat 4.9463 excluded [27]
+w90_base_cont blocks 25 - 31 split R-hat log|psi| all chains: 9.8843
+  excluding chains with last log|psi| <= -10: 31 chains, R-hat 7.6317 excluded [27]
 
 reference old baseline walk block 26: [19.395, 37.748, 0.0, 0.0, 3.25, 0.96] lp -5.4
-block min_nn median_nn n_elec_nn<5 n_elec_nn<10 npairs<25 periodic_spread | mean log|psi| stack | baseline
-1 [19.15, 37.543, 0.0, 0.0, 2.844, 0.961] -3.9 -3.9
-4 [19.588, 38.193, 0.0, 0.0, 2.938, 0.964] 0.5 0.5
-7 [19.753, 38.392, 0.0, 0.0, 2.562, 0.966] 5.0 5.0
-10 [18.879, 38.585, 0.0, 0.0, 2.844, 0.968] 8.5 8.5
-13 [19.339, 38.514, 0.0, 0.0, 2.75, 0.97] 11.9 11.9
-16 [19.383, 38.686, 0.0, 0.0, 2.656, 0.972] 15.7 15.7
+== w90_base_cont blocks 31
+3 [20.074, 37.916, 0.0, 0.0, 2.688, 0.037] mean log|psi| -0.93
+6 [19.19, 38.226, 0.0, 0.0, 2.438, 0.035] mean log|psi| 3.75
+9 [18.433, 38.512, 0.0, 0.0, 2.938, 0.032] mean log|psi| 7.46
+12 [18.94, 38.68, 0.0, 0.0, 2.969, 0.03] mean log|psi| 10.58
+15 [19.628, 38.633, 0.0, 0.0, 2.562, 0.029] mean log|psi| 14.85
+18 [20.246, 38.845, 0.0, 0.0, 2.188, 0.028] mean log|psi| 17.25
+21 [20.192, 38.954, 0.0, 0.062, 1.688, 0.026] mean log|psi| 20.08
+24 [21.518, 39.293, 0.0, 0.0, 1.906, 0.024] mean log|psi| 22.57
+27 [20.227, 39.615, 0.0, 0.0, 2.125, 0.023] mean log|psi| 24.59
+30 [20.774, 39.638, 0.0, 0.062, 1.844, 0.021] mean log|psi| 27.24
+31 [21.513, 39.624, 0.0, 0.0, 1.844, 0.02] mean log|psi| 28.24
+== w90_stack_cont blocks 1
+1 [19.323, 37.786, 0.0, 0.0, 3.031, 0.039] mean log|psi| 3.30
+
+== w90_stack_cont blocks 1 chains 32
+block  1 mean     3.30 median    7.59 min   -122.5 n<-10  6 n<-50  2 lag_idx [3, 5, 13, 20, 23, 27]
+last block: equilibrated chains (log|psi|>-10): 26 mean over them 14.22
