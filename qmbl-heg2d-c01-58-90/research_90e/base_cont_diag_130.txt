@@ -1,0 +1,93 @@
+Thu Dec 24 02:45:18 EST 2026
+snap snap_c01_130
+block 124 mean    43.65 median   42.86 min     37.8 n<-10  0 n<-50  0 lag_idx []
+block 125 mean    43.92 median   43.37 min     37.8 n<-10  0 n<-50  0 lag_idx []
+block 126 mean    43.98 median   43.69 min     38.0 n<-10  0 n<-50  0 lag_idx []
+block 127 mean    43.33 median   43.54 min     34.8 n<-10  0 n<-50  0 lag_idx []
+block 128 mean    43.45 median   44.00 min     33.7 n<-10  0 n<-50  0 lag_idx []
+block 129 mean    43.11 median   43.46 min     34.9 n<-10  0 n<-50  0 lag_idx []
+block 130 mean    43.20 median   43.34 min     35.5 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 43.20
+snap_c01_130 blocks 130
+block 115 mean   42.586 median   42.280 min    34.33 max   51.31
+block 116 mean   42.839 median   42.528 min    34.68 max   50.95
+block 117 mean   42.929 median   42.732 min    32.95 max   51.43
+block 118 mean   43.213 median   43.475 min    34.59 max   52.33
+block 119 mean   43.179 median   43.357 min    35.22 max   51.10
+block 120 mean   43.262 median   43.832 min    36.19 max   51.33
+block 121 mean   43.151 median   43.563 min    36.23 max   51.45
+block 122 mean   43.135 median   43.218 min    36.13 max   50.82
+block 123 mean   43.494 median   43.482 min    37.19 max   50.90
+block 124 mean   43.653 median   42.860 min    37.81 max   50.76
+block 125 mean   43.917 median   43.366 min    37.79 max   50.03
+block 126 mean   43.981 median   43.686 min    37.99 max   50.25
+block 127 mean   43.333 median   43.543 min    34.81 max   49.84
+block 128 mean   43.449 median   43.996 min    33.66 max   49.85
+block 129 mean   43.107 median   43.459 min    34.92 max   51.09
+block 130 mean   43.200 median   43.344 min    35.51 max   51.09
+fit blocks 111-130 mean slope 0.0663 +- 0.0128
+fit blocks 111-130 median slope 0.0924 +- 0.0162
+fit blocks 111-130 min slope 0.1533 +- 0.0538
+fit blocks 121-130 mean slope -0.0053 +- 0.0374
+fit blocks 121-130 median slope 0.0282 +- 0.0333
+fit blocks 121-130 min slope -0.2503 +- 0.1487
+fit blocks 126-130 mean slope -0.1788 +- 0.0706
+fit blocks 126-130 median slope -0.0767 +- 0.0803
+fit blocks 126-130 min slope -0.4860 +- 0.5154
+Spearman chain order blocks 125 vs 130: 0.846
+Spearman chain order blocks 120 vs 130: 0.655
+snap_c01_130 blocks 75 - 130 split R-hat log|psi| all chains: 2.0461
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.0461 excluded []
+snap_c01_130 blocks 85 - 130 split R-hat log|psi| all chains: 2.1237
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.1237 excluded []
+snap_c01_130 blocks 90 - 130 split R-hat log|psi| all chains: 2.2303
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.2303 excluded []
+snap_c01_130 blocks 95 - 130 split R-hat log|psi| all chains: 2.2884
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.2884 excluded []
+snap_c01_130 blocks 100 - 130 split R-hat log|psi| all chains: 2.4792
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.4792 excluded []
+snap_c01_130 blocks 110 - 130 split R-hat log|psi| all chains: 2.6819
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.6819 excluded []
+snap_c01_130 blocks 120 - 130 split R-hat log|psi| all chains: 3.3418
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.3418 excluded []
+120 [23.7, 40.961, 0.0, 0.0, 0.812, 0.011] mean log|psi| 43.26
+123 [23.735, 41.167, 0.0, 0.0, 0.75, 0.011] mean log|psi| 43.49
+126 [23.779, 41.106, 0.0, 0.0, 0.906, 0.011] mean log|psi| 43.98
+129 [22.235, 41.079, 0.0, 0.0, 1.219, 0.011] mean log|psi| 43.11
+130 [22.771, 41.061, 0.0, 0.0, 1.031, 0.011] mean log|psi| 43.20
+113 mean 41.99 bottom8 36.54 top24 43.81
+114 mean 42.46 bottom8 36.87 top24 44.32
+115 mean 42.59 bottom8 36.54 top24 44.60
+116 mean 42.84 bottom8 37.18 top24 44.73
+117 mean 42.93 bottom8 37.44 top24 44.76
+118 mean 43.21 bottom8 37.86 top24 45.00
+119 mean 43.18 bottom8 37.57 top24 45.05
+120 mean 43.26 bottom8 37.94 top24 45.04
+121 mean 43.15 bottom8 38.17 top24 44.81
+122 mean 43.14 bottom8 38.31 top24 44.74
+123 mean 43.49 bottom8 38.55 top24 45.14
+124 mean 43.65 bottom8 38.95 top24 45.22
+125 mean 43.92 bottom8 39.16 top24 45.50
+126 mean 43.98 bottom8 39.66 top24 45.42
+127 mean 43.33 bottom8 38.41 top24 44.97
+128 mean 43.45 bottom8 37.46 top24 45.45
+129 mean 43.11 bottom8 37.09 top24 45.11
+130 mean 43.20 bottom8 37.04 top24 45.25
+bottom8 fit 111 - 130 slope 0.0778 +- 0.0302
+top24 fit 111 - 130 slope 0.0625 +- 0.0095
+bottom8 fit 116 - 130 slope 0.0219 +- 0.0488
+top24 fit 116 - 130 slope 0.0384 +- 0.0118
+bottom8 fit 121 - 130 slope -0.1529 +- 0.0864
+top24 fit 121 - 130 slope 0.0439 +- 0.0262
+bottom8 fit 126 - 130 slope -0.6553 +- 0.1464
+top24 fit 126 - 130 slope -0.0200 +- 0.0728
+window 71-80: chain-mean sd 5.19 bottom8 33.89 top24 42.73 gap 8.84 ens mean 40.52
+window 81-90: chain-mean sd 5.31 bottom8 35.41 top24 43.61 gap 8.20 ens mean 41.56
+window 91-100: chain-mean sd 4.05 bottom8 36.52 top24 43.81 gap 7.29 ens mean 41.99
+window 101-110: chain-mean sd 4.00 bottom8 36.86 top24 44.05 gap 7.19 ens mean 42.25
+window 111-120: chain-mean sd 4.06 bottom8 37.43 top24 44.52 gap 7.09 ens mean 42.74
+window 121-130: chain-mean sd 3.75 bottom8 38.52 top24 45.08 gap 6.56 ens mean 43.44
+spearman chain means last 10 vs previous:  0.842
+spearman chain means last 20 vs previous:  0.784
+spearman chain means last 30 vs previous:  0.636
+last sorted [35.51, 35.75, 36.74, 37.02, 37.04, 37.36, 37.95, 38.98, 39.59, 40.35, 42.26, 42.28, 42.43, 42.72, 42.89, 42.9, 43.79, 43.83, 44.52, 45.13, 45.6, 46.09, 46.3, 46.42, 46.75, 46.77, 46.8, 48.2, 49.57, 49.64, 50.12, 51.09]
