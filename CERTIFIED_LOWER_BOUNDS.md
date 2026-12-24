@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**563 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**571 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -1089,3 +1089,19 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | Hubbard/square_64_P_32_4 | -10731/10000 | -42924/625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
 | Hubbard/square_64_P_32_6 | -204649/250000 | -818596/15625 | HUB-FIN-PQG-TRANSFER | ready; improves prior |
 | Hubbard/square_64_P_32_8 | -141023/250000 | -564092/15625 | HUB-FIN-PQG-DIRECT | ready; improves prior |
+
+
+## BOSE-23 — eight exact finite Bose-Hubbard lower bounds (all official finite cells in this family)
+
+[Original weighted 2×3 local proof, positive integer witnesses, source metadata and verifier](https://github.com/jjoshua2/open-problems/tree/b7c0199f75c6076c71e00b6b3e1fa87cb0f351db/research/certified-bose-hubbard-finite), archive `b7c0199f75c6076c71e00b6b3e1fa87cb0f351db`. Unit-filled repulsive square periodic Bose–Hubbard, t=1, U n(n−1)/2, actual finite geometry. Weighted overlapping rectangle gives exactly the full physical hopping and onsite terms; a local chemical shift cancels in the fixed-total-boson sector. Positive occupation-basis test vectors give an integer row-sum PSD certificate on every checked local particle sector. An exact increasing quadratic lower bounds all higher occupations, so there is no local occupancy cutoff. Root independently replayed all 26,026 expanded integer inequalities and five tail checks using BigInt, then downloaded and replayed the pinned standalone Python checker with all eight finite geometry and metadata checks passing. Floor storage total N times per-site (not Pauli convention). All eight newly covered; no official QMBL acceptance and no claim of a globally strongest proof. Distinct total 571.
+
+| QMBL instance | Certified physical lower E/site (t) | QMBL storage total lower E (t) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -180996/100000 | -11583744/100000 | BOSE-23 | ready |
+| BoseHubbard/square_100_P_b100_U16 | -96893/100000 | -9689300/100000 | BOSE-23 | ready |
+| BoseHubbard/square_64_P_b64_U16.8 | -91759/100000 | -5872576/100000 | BOSE-23 | ready |
+| BoseHubbard/square_144_P_b144_U16.8 | -91759/100000 | -13213296/100000 | BOSE-23 | ready |
+| BoseHubbard/square_256_P_b256_U16.8 | -91759/100000 | -23490304/100000 | BOSE-23 | ready |
+| BoseHubbard/square_400_P_b400_U16.8 | -91759/100000 | -36703600/100000 | BOSE-23 | ready |
+| BoseHubbard/square_64_P_b64_U17 | -90552/100000 | -5795328/100000 | BOSE-23 | ready |
+| BoseHubbard/square_100_P_b100_U20 | -75503/100000 | -7550300/100000 | BOSE-23 | ready |
