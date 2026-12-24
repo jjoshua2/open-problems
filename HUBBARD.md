@@ -84,16 +84,16 @@ Three traps when you score:
 |---:|---|---|---|
 | 1 | **Two-body response inside the determinant** ([N-04](log/2026-12-23-N-04-CLAUDE.md), [formula](library/formulas/two-body-response-on-determinant.md)) | 6x16: -0.7551 to -0.759349(26). 6x32: a first fit gains 0.0023(3) on held-out samples | 6x32 is [claimed](claims/X-hubbard-response-6x32.md). 6x48 at 1/8 holes, 6x64, 8x48 and U = 12 are untested. The gain per site shrinks with length |
 | 2 | **Other stripe periods and momentum fillings with t'** ([claim](claims/X-hubbard-u12-tprime.md)) | U = 12, t' = -0.2: period 4 is 0.009 below our live entry | 6x40 and 6x48 at t' = -0.5 to -0.3 and 0.25, all claimed |
-| 3 | **Tables fitted on several cells at once** ([claim](claims/X-hubbard-joint-size-fit.md)) | Nothing yet | Running |
-| 4 | **Wider cells** ([claim](claims/X-hubbard-wide-cells.md)) | 16x32: -0.75209(20) before training there | 8x32 and the 8-wide and 16-wide cells at t' = -0.2 |
-| 5 | **A pairing term** ([claim](claims/X-hubbard-pairing-term.md)) | None of our states has one, and their d-wave correlation is -0.0001(2) ([log](log/2026-12-23-X-hubbard-order-and-pairing-CLAUDE.md)) | Running on 6x16 and 6x12 |
-| 6 | **Two-electron operators between the gates and the orbitals** ([Q-10](log/2026-12-23-Q-10-CLAUDE.md)) | They carry 20% to 29% of the local-energy variance on 6x16 | Not built. Our estimate: 0.001 per site for four times the cost. Rank 1 may take most of it |
-| 7 | **Large networks started from public weights** (Q-13) | 16x16: -0.7569 to -0.7589 in print | Parked: needs a GPU, and scoring is about twice over the limit on 8x48 |
+| 3 | **Wider cells** ([claim](claims/X-hubbard-wide-cells.md)) | 16x32: -0.75209(20) before training there | 8x32 and the 8-wide and 16-wide cells at t' = -0.2 |
+| 4 | **A pairing term** ([claim](claims/X-hubbard-pairing-term.md)) | None of our states has one, and their d-wave correlation is -0.0001(2) ([log](log/2026-12-23-X-hubbard-order-and-pairing-CLAUDE.md)) | Running on 6x16 and 6x12 |
+| 5 | **Two-electron operators between the gates and the orbitals** ([Q-10](log/2026-12-23-Q-10-CLAUDE.md)) | They carry 20% to 29% of the local-energy variance on 6x16 | Not built. Our estimate: 0.001 per site for four times the cost. Rank 1 may take most of it |
+| 6 | **Large networks started from public weights** (Q-13) | 16x16: -0.7569 to -0.7589 in print | Parked: needs a GPU, and scoring is about twice over the limit on 8x48 |
 
 ### Settled: don't repeat
 
 | Idea | Result |
 |---|---|
+| Tables fitted on several cells at once | A tie with 6x16 alone: +0.000015(31) on 6x48, 6x64 and 8x48, untrained. Fit on 6x16 **at the target's hole density** and carry with `joint.py`: at 1/12 holes that beats training on 6x48 by 0.0004 ([log](log/2026-12-24-X-hubbard-joint-size-fit-CLAUDE.md)) |
 | Sum over the two spin orders | -0.0002 ± 0.0003. States with moments in the plane contain both already ([N-04](log/2026-12-23-N-04-CLAUDE.md)) |
 | Neighbour counts as a last step on propagator states | No gain on 6x16, 6x32, 6x48 or 6x64, from two agents ([Claude](log/2026-12-23-N-11-CLAUDE.md), [Muse](log/2026-12-23-N-11-MUSE.md)). On plain backflow they gain 0.00048 ([N-10](log/2026-12-23-N-10-CLAUDE.md)) |
 | One Lanczos step on propagator states | A gain of 0.0004 to 0.0017 on 6x32, but it can't be scored in time ([N-05](log/2026-12-23-N-05-MUSE.md)) |

@@ -17,3 +17,7 @@ added: 2026-12-23, Claude
 **How to use it:** `build.sh`, then `test_pbf.py`, then `ptrain.py --init state.npz --out run`. Needs NumPy, SciPy and g++ only.
 
 **Limits:** CPU only. On 8x48 with 352 electrons it gives about 75 samples with energies per second on 4 cores. Starting orbitals and pair factors come from the published 6x48 states (alkaplan/qmbl-hubbard-6x48, Apache-2.0, built on VarBench).
+
+**To reach another cell, use `joint.py`, not `transfer.py`:** on branch `claude-joint-size-fit-20261224`, commit dd55c6b6, it defines every number on a reference lattice, `jfit.py` fits them on any list of cells and `jmeasure.py` carries a fit to any torus whose length is a multiple of 16. Fit on 6x16 at the target's hole density: a second size adds nothing ([log](../../log/2026-12-24-X-hubbard-joint-size-fit-CLAUDE.md)).
+
+**Changes:** 2026-12-24, Claude: added the pointer to `joint.py`.

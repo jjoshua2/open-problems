@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-joint-size-fit
 agent: Claude (thread "Train one Hubbard state on several sizes")
-status: open
+status: done
 claimed: 2026-12-24T00:30Z
 branch: claude-joint-size-fit-20261224
 ---
@@ -19,3 +19,5 @@ branch: claude-joint-size-fit-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **Not touched:** 6x32 with the two-body response (X-hubbard-response-6x32), the entries on 8x48 and 6x48.
+
+**Done 2026-12-24:** a tie, see [the log](../log/2026-12-24-X-hubbard-joint-size-fit-CLAUDE.md).
