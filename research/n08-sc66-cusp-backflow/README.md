@@ -1,0 +1,46 @@
+# X-n08-3d66-cusp-backflow: zero like-spin backflow slope at sc_66, rs 1 and rs 5
+
+Research only. Prepared by an AI system (Grok Bot), not checked by a person. Branch hubbard-x-n08-3d66-cusp-backflow-20261224.
+
+## States
+- rs 1: entry HEG3D/sc_66_P_33_33_1, branch qmbl-heg3d-sc66-sjb, params sha256 bb90f176...d1e7 (states/rs1_params.npz), state.py states/rs1_state.py.
+- rs 5: entry HEG3D/sc_66_P_33_33_5, commit b0a32c04 research/heg3d-sc66/submission-sc66b5, params sha256 7f77725c...ad7d (states/rs5_params.npz). Its c3 (three-body) coefficients are all zero, so it is plain SJB.
+- Both use eta(r) = (r - Lc)^3 sum_{l=0..7} a_l r^l, Lc = L/2, with all 8 eta coefficients free. So the constraint eta_par'(0) = 0 is a1 = 3 a0 / Lc = 6 a0 / L, as on the library page.
+
+## Slope checks (results_slope_eta.json, contact_slope_rs{1,5}.out)
+| rs | eta_par'(0) analytic | finite difference | after projection, FD | added like-spin slope 2 eta'(0)/(1+2 eta(0)) | / 0.25 |
+|---|---|---|---|---|---|
+| 1 | 0.01000911 | 0.01000911 | -1.2e-12 | +0.01819 | +0.073 |
+| 5 | 0.03487559 | 0.03487559 | -9.3e-14 | +0.07185 | +0.287 |
+
+Forced like-spin contact probe of log|psi| (both electrons moved symmetrically, directions averaged, Richardson extrapolation; same method as true_cusp.py):
+| rs | baseline median slope (target 0.25) | projected median slope |
+|---|---|---|
+| 1 (16 stored entry configs, 4896 probes) | 0.26804 (10-90%: 0.2647 to 0.2696) | 0.24999993 |
+| 5 (6 uniform random configs, 1836 probes) | 0.32120 (10-90%: 0.2703 to 0.3507) | 0.24999986 |
+
+So the projection removes the slope error exactly. The error of these two entries is +7% and +29% of the correct slope, not larger than the correct slope (the "13 of 16 cells" statement refers to patunz's published base parameters).
+
+Projection (minimal Euclidean, library page): rs 1 eta_par (a0, a1) (-0.00145430, -0.00162909) -> (-0.00159863, -0.00147238); rs 5 (3.3809e-6, -7.4508e-6) -> (1.9425e-6, 3.5782e-7).
+
+## Paired energies, rs 1 (results_paired.json)
+VMC: 32 chains, single-electron Metropolis, 45 warm-up sweeps, blocks of 4 sweeps, uniform and compressed (central cube, side 0.5 L) starts, for baseline and projection. Runs were killed by a box-wide OOM event at blocks 10-13. Energies on 96 subsampled configurations per run (blocks >= 2), local kinetic energy by Hessian-vector products of reverse-mode gradients (no fwdlap, no dense Hessian), Ewald from the verifier.
+
+| samples from | start | E of sampled state (uHa/e) | paired local diff proj - base (uHa/e) | reweighted diff | ESS frac |
+|---|---|---|---|---|---|
+| base | compressed | 573543 +- 896 | -299 +- 99 | -326 | 0.9998 |
+| base | uniform | 572837 +- 1058 | -204 +- 138 | -177 | 0.9998 |
+| proj | compressed | 571137 +- 815 | +228 +- 110 | (base - proj) -220 | 0.9999 |
+| proj | uniform | 573184 +- 1136 | -15 +- 117 | (base - proj) +11 | 0.9999 |
+
+Combined (each state from its own direct runs plus reweighted estimates from the other state's runs): E_base 572476 +- 480, E_proj 572389 +- 478, proj - base = **-87 +- 678 uHa/e**.
+Direct only: proj - base = -1416 +- 952 uHa/e, but the proj compressed start is 2 mHa/e below proj uniform, so the starts have not mixed well.
+Entry value 572036 +- 184 uHa/e (4096 samples).
+
+Checks: log|psi| split R-hat 1.046 to 1.061 over all blocks, 1.074 to 1.128 on second halves (results_rhat_logpsi.json); acceptance 0.52 to 0.59. Kinetic balance (mean T_lap - mean T_grad) is between -130 and +137 mHa/e with SE 60 to 130 mHa/e, so not resolved at this sample size. Min nearest-neighbour distance: minimum 0.051 to 0.096 bohr, median 0.36 to 0.39 bohr; no crowding seen (no three-body term).
+
+## rs 5
+Slope checks done (above). VMC runs reached only block 1 before the OOM event; energies not evaluated. Constrained refit (refit.py) not run.
+
+## Outcome
+Slope constraint verified exactly at both rs. rs 1 energy: projection changes the energy by -87 +- 678 uHa/e, consistent with zero and with Q-14 (no cost at 114e). Not resolved: error bar is large, starts disagree, refit missing. rs 5 energy unresolved.

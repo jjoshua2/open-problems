@@ -1,0 +1,129 @@
+{
+ "1": {
+  "rs1_base_compressed": {
+   "n": 96,
+   "nblocks_available": 11,
+   "E_samp_uHa_per_e": 573543.1667247426,
+   "E_samp_se": 895.6935091046352,
+   "E_other_reweighted_uHa_per_e": 573217.0998596684,
+   "paired_local_diff_proj_minus_base": -298.8676529065427,
+   "paired_local_diff_se": 98.69064587506571,
+   "rw_diff_other_minus_samp": -326.06686507421546,
+   "ess": 95.98161309347242,
+   "ess_frac": 0.999808469723671,
+   "kinetic_balance_base_uHa_per_e": 106859.35942574142,
+   "kinetic_balance_base_se": 103983.88301684843,
+   "kinetic_balance_proj_uHa_per_e": 108738.15524385999,
+   "kinetic_balance_proj_se": 102458.49611733423,
+   "min_nn_min": 0.059097394898085034,
+   "min_nn_q01": 0.07518495055580696,
+   "min_nn_median": 0.38841665395044267
+  },
+  "rs1_base_uniform": {
+   "n": 96,
+   "nblocks_available": 8,
+   "E_samp_uHa_per_e": 572836.5681211135,
+   "E_samp_se": 1057.8856221890492,
+   "E_other_reweighted_uHa_per_e": 572659.0890888532,
+   "paired_local_diff_proj_minus_base": -204.38374283430798,
+   "paired_local_diff_se": 137.58608569834604,
+   "rw_diff_other_minus_samp": -177.47903226024937,
+   "ess": 95.98168552381534,
+   "ess_frac": 0.9998092242064098,
+   "kinetic_balance_base_uHa_per_e": -124921.46539450077,
+   "kinetic_balance_base_se": 127746.27837637467,
+   "kinetic_balance_proj_uHa_per_e": -130166.64720693538,
+   "kinetic_balance_proj_se": 129796.72508607412,
+   "min_nn_min": 0.09588951953394685,
+   "min_nn_q01": 0.10310045993597299,
+   "min_nn_median": 0.36822138025339257
+  },
+  "rs1_proj_compressed": {
+   "n": 96,
+   "nblocks_available": 11,
+   "E_samp_uHa_per_e": 571137.3088424942,
+   "E_samp_se": 814.5483529393418,
+   "E_other_reweighted_uHa_per_e": 570917.3357071286,
+   "paired_local_diff_proj_minus_base": 227.96704238352928,
+   "paired_local_diff_se": 110.20279665090248,
+   "rw_diff_other_minus_samp": -219.97313536552247,
+   "ess": 95.98651168142133,
+   "ess_frac": 0.9998594966814722,
+   "kinetic_balance_base_uHa_per_e": 135410.09694053297,
+   "kinetic_balance_base_se": 59789.85516285397,
+   "kinetic_balance_proj_uHa_per_e": 136644.81738723378,
+   "kinetic_balance_proj_se": 59545.8464830893,
+   "min_nn_min": 0.05073419384425505,
+   "min_nn_q01": 0.1249038501690248,
+   "min_nn_median": 0.3790036591436565
+  },
+  "rs1_proj_uniform": {
+   "n": 96,
+   "nblocks_available": 11,
+   "E_samp_uHa_per_e": 573183.5397176435,
+   "E_samp_se": 1136.4668366681335,
+   "E_other_reweighted_uHa_per_e": 573194.9476335915,
+   "paired_local_diff_proj_minus_base": -14.503480141028072,
+   "paired_local_diff_se": 117.3190714488344,
+   "rw_diff_other_minus_samp": 11.407915947958827,
+   "ess": 95.9870796235198,
+   "ess_frac": 0.999865412744998,
+   "kinetic_balance_base_uHa_per_e": 912.069268968807,
+   "kinetic_balance_base_se": 99767.88704259497,
+   "kinetic_balance_proj_uHa_per_e": 2270.173696439448,
+   "kinetic_balance_proj_se": 99508.43911941594,
+   "min_nn_min": 0.08928584902996275,
+   "min_nn_q01": 0.1302645834483696,
+   "min_nn_median": 0.3571993751558664
+  },
+  "combined": {
+   "E_base": 572476.3063990442,
+   "se_base": 480.1081993221061,
+   "base_estimates": [
+    573543.1667247426,
+    572836.5681211135,
+    570917.3357071286,
+    573194.9476335915
+   ],
+   "base_ses": [
+    895.6935091046352,
+    1057.8856221890492,
+    839.5319731576797,
+    1132.6532954026593
+   ],
+   "E_proj": 572388.8408363449,
+   "se_proj": 478.02143768203604,
+   "proj_estimates": [
+    573217.0998596684,
+    572659.0890888532,
+    571137.3088424942,
+    573183.5397176435
+   ],
+   "proj_ses": [
+    889.7541193472218,
+    1096.5376996534299,
+    814.5483529393418,
+    1136.4668366681335
+   ],
+   "diff_proj_minus_base": -87.46556269936264,
+   "diff_se": 677.5015704335422
+  },
+  "direct_only": {
+   "E_base": 573248.129807021,
+   "se_base": 683.5818267734356,
+   "base_by_start": [
+    573543.1667247426,
+    572836.5681211135
+   ],
+   "E_proj": 571831.7435477994,
+   "se_proj": 662.0566603516312,
+   "proj_by_start": [
+    571137.3088424942,
+    573183.5397176435
+   ],
+   "diff_proj_minus_base": -1416.3862592215883,
+   "diff_se": 951.6318276575571
+  }
+ },
+ "5": {}
+}
