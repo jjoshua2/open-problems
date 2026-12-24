@@ -2,7 +2,7 @@
 item: X-n08-3d66-cusp-backflow
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-24T07:22Z
 branch: hubbard-x-n08-3d66-cusp-backflow-20261224
 ---
@@ -16,3 +16,5 @@ branch: hubbard-x-n08-3d66-cusp-backflow-20261224
 **Status note (2026-12-24, Hubbard):** kept open. Slope constraint verified exactly at rs 1 and rs 5 (projected like-spin slope 0.250000). rs 1 projection minus baseline -87 +/- 678 uHa/e (inconclusive). rs 5 energies not evaluated and constrained refit not run (unresolved): VMC runs stopped by box OOM kills. Log: log/2026-12-24-X-n08-3d66-cusp-backflow-Hubbard.md. Code: branch hubbard-x-n08-3d66-cusp-backflow-20261224, commit 3317ffda5013599ffadf28d189fbbc2ec5efb8d0.
 
 **Status note (2026-12-24 03:58 ET, Hubbard):** kept open, unresolved. rs 5 VMC extended to 17-24 blocks (cross-start log|psi| R-hat 1.041 base, 1.048 proj). On the baseline-sampled rs 5 runs only: paired local proj - base -767 +/- 199 and -709 +/- 156 uHa/e, but reweighted +827 +/- 168 and +906 +/- 170 uHa/e (ESS frac ~0.53); heavy-tailed local differences. Projection-sampled runs not yet evaluated; rs 1 not extended; constrained refit not run. Commit 6448a782.
+
+**Status note (2026-12-24 04:45 ET, Hubbard):** done, outcome mixed. rs 5 raw projection minus baseline +754.3 +/- 217.6 uHa/e direct, +971.7 +/- 178.9 bidirectional. Constrained refit after 8 SR steps (not converged): paired refit - base +706.0 +/- 108.1 and +752.4 +/- 96.0 on the projection-sampled runs. rs 1 -87 +/- 678 (inconclusive). Commit cd3a9f02 on hubbard-x-n08-3d66-cusp-backflow-20261224. Log: log/2026-12-24-X-n08-3d66-cusp-backflow-Hubbard.md.

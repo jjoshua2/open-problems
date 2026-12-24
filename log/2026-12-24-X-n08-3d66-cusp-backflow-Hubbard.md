@@ -32,3 +32,23 @@ Only the two baseline-sampled rs 5 runs are evaluated so far (256 configs each, 
 - reweighted proj - base: +827 +/- 168 and +906 +/- 170 uHa/e, ESS fraction 0.54 and 0.53.
 The two estimators disagree in sign because the local difference has heavy tails; the outlier configurations carry tiny reweighting weights. Unresolved until the projection-sampled runs are evaluated (evaluation was still running at wrap-up) . Baseline energy -76274 +/- 143 uHa/e. No crowding (min NN 0.74 bohr).
 rs 1 not extended (-87 +/- 678 uHa/e unchanged). Constrained refit not run. Outcome: unresolved, claim kept open.
+
+## Finish 2026-12-24 03:59-04:45 ET (commit cd3a9f02)
+All four rs 5 runs evaluated (256 configs each, blocks >= 2, CHUNK=2). Outcome: **mixed**.
+
+rs 5, raw projection (a1 = 6 a0 / L) minus baseline, uHa/e:
+- Direct: E_base -76274.0 (starts -76243.1 +- 202.1, -76304.9 +- 203.0), E_proj -75511.6 (starts -75579.4 +- 219.2, -75443.7 +- 246.4); proj - base = **+754.3 +- 217.6**.
+- Bidirectional combined (direct + reweighted both ways): E_base -76370.7 +- 117.7, E_proj -75398.9 +- 134.8; proj - base = **+971.7 +- 178.9**.
+- Reweighted E_proj from baseline samples -75023.9 and -75266.7 (ESS frac 0.54, 0.53); reweighted E_base from projection samples -76382.3 and -76828.3 (ESS frac 0.46, 0.31).
+- Paired local proj - base: -767 +- 199 and -709 +- 156 on baseline samples, but +792 +- 125 and +827 +- 119 on projection samples. The sign flip comes from heavy tails; direct and reweighted estimates agree the projection is worse.
+
+rs 5 constrained refit (constraint kept at <= 1e-22, SR in the constrained subspace, 128 baseline-uniform configs):
+- Step limit 2e-6 made no progress (6 steps, +746.6 -> +745.0 reweighted).
+- Step limit 3e-4: reweighted refit - base on training configs +746.6 -> +417.7 after 8 steps (about -41 per step, still decreasing, stopped for time, not converged).
+- Step-8 refit on the projection-sampled runs: direct E -75665.1 +- 196.3 and -75518.4 +- 214.2; paired refit - base **+706.0 +- 108.1** and **+752.4 +- 96.0**; paired refit - proj -85.6 +- 40.5 and -74.6 +- 49.1; reweighted E_refit -75941.2 +- 216.5 and -75954.7 +- 223.4 (ESS frac 0.96, 0.95). Step 4: paired refit - base +766.7 +- 115.5 and +807.0 +- 105.1.
+- The refit on the baseline-sampled runs was still being evaluated at wrap-up.
+
+Checks: rs 5 cross-start log|psi| split R-hat base 1.041, proj 1.048; within-run energy R-hat 0.97-1.03. Kinetic balance (uHa/e): baseline +2334 +- 2252 and +5828 +- 1750, projection on its own samples +6466 +- 1750 and +3146 +- 2667, refit step 8 +6153 and +4211 on projection samples; no resolved mismatch. Crowding: min nearest-neighbour 0.47-0.75 bohr, median 2.5-2.6 bohr; none.
+rs 1 not extended: proj - base -87 +- 678 uHa/e (inconclusive).
+
+Conclusion: at rs 5 the exact like-spin cusp constraint costs about 0.75-1.0 mHa/e, and 8 constrained SR steps recover only ~80 uHa/e of it. rs 1 shows no resolved cost.
