@@ -7,7 +7,7 @@ system: 2D gas, balanced squares, 18 to 74 electrons, rs 20 to 30 (baselines); t
 outcome: unresolved
 evidence: own sampling
 branch: hubbard-x-joint-2d-size-span-20261224
-commit: fb68cbc593047aac3459af7b6f496d879916dbd4
+commit: cf7a7c3fe498d7f5536b93ffa7f88275c327cd01
 pr:
 ---
 
@@ -24,3 +24,5 @@ Crowded starts of joint8, 16 chains per kind (uniform, squeezed to 0.3, 0.5, 0.7
 **Worth retrying under other conditions?** Continue: finish the 18e-extended training from its checkpoint, add 90e, evaluate.
 
 **Does it replace anything?** No.
+
+**Checkpoint (2026-12-24 04:55 ET), outcome still unresolved:** The 18e-extended training (18@10, 18@50 plus joint8's seven cells, SEQ=1) saved 3 rounds in `research/x-joint-2d-size-span/ckpt/span18.npz` and keeps running toward 5. Training-cell energies per round, µHa/e: round 0 18@10 -85958.0 ± 29.2, 18@50 -19796.6 ± 3.8; round 1 18@10 -85949.9 ± 23.2, 18@50 -19804.3 ± 3.4; round 2 18@10 -86008.6 ± 24.4, 18@50 -19813.7 ± 3.4. The 26-58 cells stayed within noise of joint8's final rounds (round 2: 26@10 -85519.5, 26@30 -31948.4, 26@50 -19801.2, 42@20 -46334.1, 42@50 -19785.6, 58@10 -85406.7, 58@30 -31903.3; joint8 -85511.7, -31952.0, -19798.3, -46335.2, -19787.6, -85386.7, -31905.8). Training R-hat 0.99-1.05, peak worker RSS 461 MB. These are training-sample energies, not held-out tests. The zero-shot test of the 3-round state on 18@30, 26@20, 42@30, 58@20, 74@20 started at 04:43 ET and had finished no cell by 04:55 ET. Refits, crowded checks of span18, and 90e/114e are not done. No leftover energy90.py was running. Commit cf7a7c3f.
