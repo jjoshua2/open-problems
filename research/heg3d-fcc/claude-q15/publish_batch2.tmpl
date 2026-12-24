@@ -52,16 +52,19 @@ def entries(src, n):
     if dry: assert P == [{k: e[k] for k in ("branch", "title", "body")} for e in E]; [pull(e) for e in P]
 def holds(e):
     """True if the branch holds the energy that the text gives."""
-    v = float(re.search(r"The state gives (-0\.\d+) ", e["body"])[1]); return abs(float(re.search(r"^energy_per_site: (\S+)$", file(e["branch"], e["meta"]), re.M)[1]) - v) < 6e-6
+    v = e["energy"] if "energy" in e else float(re.search(r"The state gives (-0\.\d+) ", e["body"])[1]); 
+    try: t = file(e["branch"], e["meta"])
+    except subprocess.CalledProcessError: return False      # the new folder is not on the branch yet
+    return abs(float(re.search(r"^energy_per_site: (\S+)", t, re.M)[1]) - v) < 6e-6
 def u12(): X = json.loads(file(MINE, DIR + "/u12.json")); assert len(X["new"]) == NU12 and len(X["updates"]) == NUPD; return X
 def hubbard12():
     """The new Hubbard entries at U = 12. Their branches are complete already."""
     bad = [e["branch"] for e in u12()["new"] if not (holds(e) and (pull(e) or True))]
     if bad: raise Stop("these branches do not hold the state that the text describes, so they were not opened: " + ", ".join(bad))
-def update():
-    """New titles and texts for the live pull requests at U = 12, each once its branch holds the new state."""
+def update(E):
+    """New titles and texts for live pull requests, each once its branch holds the new state."""
     bad = []
-    for e in u12()["updates"]:
+    for e in E():
         ok = holds(e)
         if dry: print(f"  would replace the title and text of #{e['pr']}: {e['title']}" + ("" if ok else "   (not yet: its branch still holds the old state)")); texts.append((f"#{e['pr']}: {e['title']}", e["body"].strip()))
         elif ok: print("  " + json.loads(gh("api", "-X", "PATCH", f"repos/{UP}/pulls/{e['pr']}", "--input", "-", input=json.dumps(dict(title=e["title"], body=e["body"]))))["html_url"], flush=True)
@@ -157,7 +160,7 @@ def there(url):
     except urllib.error.HTTPError as e:
         if e.code == 404: return False
         raise
-STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
+STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", (MINE, ""), f"{NU12} Hubbard entries, U = 12", hubbard12), ("update", (MINE, ""), "New titles and texts of #197 to #203", lambda: update(lambda: u12()["updates"])), ("update48", (MINE, ""), "New titles and texts of #221 and #222", lambda: update(lambda: json.loads(file(MINE, DIR + "/pages-221-222.json")))), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("hubbard48", (MINE, ""), "1 Hubbard entry, 6x48", hubbard48), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
     dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
