@@ -1,14 +1,16 @@
 #include "full.hpp"
 #include <chrono>
-// analytic derivatives against finite differences; timing. usage: test nup ndn rs seed dL KL [big]
+// analytic derivatives against finite differences; timing. usage: test lattice nup ndn rs seed dL [big]
 int main(int c, char** v) {
+  std::string lat = v[1];
+  v++;
+  c--;
   int nu = atoi(v[1]), nd = atoi(v[2]);
-  D rs = atof(v[3]);
-  bool big = c > 7;
+  D rs = atof(v[3]), dL = atof(v[5]);
+  bool big = c > 6;
   Gas g;
-  int dL = atoi(v[5]), KL = atoi(v[6]);
-  if (big) g.setup(nu, nd, rs, 24, 24, 6, 6, 3, dL, KL);
-  else g.setup(nu, nd, rs, 8, 6, 5, 5, 3, dL, KL);
+  if (big) g.setup(lat, nu, nd, rs, 24, 24, 6, 6, 3, dL);
+  else g.setup(lat, nu, nd, rs, 8, 6, 5, 5, 3, dL);
   WF w(g);
   std::mt19937_64 R(atoi(v[4]));
   std::normal_distribution<D> n;

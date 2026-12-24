@@ -306,12 +306,10 @@ struct WF {
       }
     }
     for (auto& q : pairs) {
-      D r2 = 0;
-      for (int c = 0; c < 3; c++) {
-        D d = r[3 * q[0] + c] - r[3 * q[1] + c];
-        d -= g.L * std::round(d / g.L);
-        r2 += d * d;
-      }
+      D d[3], r2 = 0;
+      for (int c = 0; c < 3; c++) d[c] = r[3 * q[0] + c] - r[3 * q[1] + c];
+      g.mic(d);
+      for (int c = 0; c < 3; c++) r2 += d[c] * d[c];
       D f, f1, f2;
       contact(std::sqrt(r2), q[2], f, f1, f2);
       U += f;

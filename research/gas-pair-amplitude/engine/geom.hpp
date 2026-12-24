@@ -1,5 +1,6 @@
 #pragma once
-// Homogeneous electron gas in a cubic cell at the Gamma point, closed shells. Lengths in units of rs, H = -lap/(2 rs^2) + V/rs (Hartree).
+// Homogeneous electron gas in a cell of cubic symmetry (sc, bcc, fcc) at the Gamma point, closed shells.
+// Lengths in units of rs, H = -lap/(2 rs^2) + V/rs (Hartree). a: edge of the cube that holds 1, 2 or 4 cells; wave vectors: 2 pi/a (h,k,l).
 #include <vector>
 #include <cmath>
 #include <cstdio>
@@ -11,14 +12,16 @@
 typedef double D;
 typedef std::vector<D> V;
 const D PI = 3.14159265358979323846;
+typedef std::array<int, 3> I3;
 struct Group {
   std::string name;
   int types, stars, off;
 };  // parameters: name, types (0 like, 1 unlike spins), stars
 struct Gas {
   int n[2], o[2], N;
-  D rs, L, kap, vself;
-  int gmax;
+  D rs, L, l0, kap, vself;
+  int gmax, cn = 1;
+  std::string lat;  // L: edge a of the cube, l0: cube root of the volume, cn: cells in the cube
   std::vector<int> gx, gy, gz, st, first;
   V Gx, Gy, Gz, G2;
   int nst;  // half of the reciprocal vectors, sorted into stars
@@ -31,65 +34,100 @@ struct Gas {
   };
   std::vector<Lift> lifts;
   std::vector<std::array<int, 6>> cls;
-  std::vector<std::array<int, 3>> occ, emp;  // lifts over the Fermi surface
+  std::vector<I3> occ, emp;  // lifts over the Fermi surface
   int sJ, sB, sS, sT, s3, nf;
   D F[2], Lc;
   std::vector<Group> gr;
   int np;
+  std::vector<std::array<D, 3>> cen;  // cen: centring translations in units of a
   int off(const std::string& s) const {
     for (auto& x : gr)
       if (x.name == s) return x.off;
     return -1;
   }
+  static int q2(const I3& v) { return v[0] * v[0] + v[1] * v[1] + v[2] * v[2]; }
+  bool allowed(int h, int k, int l) const {
+    if (cn == 2) return ((h + k + l) & 1) == 0;
+    if (cn == 4) return ((h ^ k) & 1) == 0 && ((h ^ l) & 1) == 0;
+    return true;
+  }
+  D unit() const { return std::pow((D)cn, 2.0 / 3); }  // ranges |G|^2 are given in units of (2 pi/l0)^2; this many units of (2 pi/a)^2
   int count(int q) const {
     int k = 0;
-    while (k < nst && G2[k] <= q * 4 * PI * PI / L / L * (1 + 1e-9)) k++;
+    while (k < nst && G2[k] <= q * 4 * PI * PI / l0 / l0 * (1 + 1e-9)) k++;
     return k;
   }
-  static int q2(const std::array<int, 3>& v) { return v[0] * v[0] + v[1] * v[1] + v[2] * v[2]; }
-  // Two unlike electrons lifted from k,l (occupied) to K,L (empty, |K|^2 <= KL), K+L=k+l, by at most dL = K^2+L^2-k^2-l^2.
-  // One number per class (k^2, l^2, K^2, L^2, |K-k|^2, |L-k|^2). Stored with K in the positive half; cL: L stands for minus an entry of that half.
-  void makelifts(int dL, int KL) {
-    if (n[0] != n[1] || dL <= 0) return;
-    std::vector<std::array<int, 4>> a;
-    for (int x = -5; x <= 5; x++)
-      for (int y = -5; y <= 5; y++)
-        for (int z = -5; z <= 5; z++) a.push_back({x * x + y * y + z * z, x, y, z});
-    std::sort(a.begin(), a.end());
-    auto pos = [](const std::array<int, 3>& v) { return v[0] > 0 || (v[0] == 0 && (v[1] > 0 || (v[1] == 0 && v[2] > 0))); };
-    int N1 = n[0];
-    for (size_t i = 0; i < a.size(); i++) {
-      std::array<int, 3> v{a[i][1], a[i][2], a[i][3]};
-      if ((int)i < N1) occ.push_back(v);
-      else if (a[i][0] <= KL && pos(v)) emp.push_back(v);
+  void mic(D* d) const {
+    for (int c = 0; c < 3; c++) d[c] -= L * std::round(d[c] / L);
+    if (cn == 1) return;
+    D b = d[0] * d[0] + d[1] * d[1] + d[2] * d[2], e[3];
+    for (int c = 0; c < 3; c++) e[c] = d[c] - (d[c] > 0 ? .5 : -.5) * L;
+    if (cn == 2) {
+      if (e[0] * e[0] + e[1] * e[1] + e[2] * e[2] < b)
+        for (int c = 0; c < 3; c++) d[c] = e[c];
+    } else {
+      int m = -1;
+      for (int s = 0; s < 3; s++) {
+        D w = 0;
+        for (int c = 0; c < 3; c++) w += c == s ? d[c] * d[c] : e[c] * e[c];
+        if (w < b) {
+          b = w;
+          m = s;
+        }
+      }
+      if (m >= 0)
+        for (int c = 0; c < 3; c++)
+          if (c != m) d[c] = e[c];
     }
-    auto fnd = [&](const std::array<int, 3>& v, int& c) {
-      std::array<int, 3> m{-v[0], -v[1], -v[2]};
+  }
+  std::vector<std::array<int, 4>> waves(int m) const {
+    std::vector<std::array<int, 4>> w;
+    for (int x = -m; x <= m; x++)
+      for (int y = -m; y <= m; y++)
+        for (int z = -m; z <= m; z++)
+          if (allowed(x, y, z)) w.push_back({x * x + y * y + z * z, x, y, z});
+    std::sort(w.begin(), w.end());
+    return w;
+  }
+  // Two unlike electrons lifted from k,l (occupied) to K,L (empty), K+L=k+l, by at most dL = K^2+L^2-k^2-l^2 (units of (2 pi/l0)^2).
+  // One number per class (k^2, l^2, K^2, L^2, |K-k|^2, |L-k|^2). Stored with K in the positive half; cL: L stands for minus an entry of that half.
+  void makelifts(D dL) {
+    if (n[0] != n[1] || dL <= 0) return;
+    dL = dL * unit() * (1 + 1e-9);
+    auto w0 = waves(9);
+    auto pos = [](const I3& v) { return v[0] > 0 || (v[0] == 0 && (v[1] > 0 || (v[1] == 0 && v[2] > 0))); };
+    int N1 = n[0], kf = w0[N1 - 1][0];
+    for (size_t i = 0; i < w0.size(); i++) {
+      I3 v{w0[i][1], w0[i][2], w0[i][3]};
+      if ((int)i < N1) occ.push_back(v);
+      else if (w0[i][0] < dL + kf && pos(v)) emp.push_back(v);
+    }
+    auto fnd = [&](const I3& v, int& c) {
+      I3 m{-v[0], -v[1], -v[2]};
       c = !pos(v);
+      const I3& t = c ? m : v;
       for (int j = 0; j < (int)emp.size(); j++)
-        if (emp[j] == (c ? m : v)) return j;
+        if (emp[j] == t) return j;
       return -1;
     };
-    std::vector<Lift> w;
     for (int k = 0; k < N1; k++)
       for (int l = 0; l < N1; l++)
         for (int K = 0; K < (int)emp.size(); K++) {
-          std::array<int, 3> v, q, x;
+          I3 v, q, x;
           for (int c = 0; c < 3; c++) {
             v[c] = occ[k][c] + occ[l][c] - emp[K][c];
             q[c] = emp[K][c] - occ[k][c];
             x[c] = v[c] - occ[k][c];
           }
-          int cL, L = fnd(v, cL);
-          if (L < 0) continue;
           int a1 = q2(occ[k]), a2 = q2(occ[l]), b1 = q2(emp[K]), b2 = q2(v);
           if (b1 + b2 - a1 - a2 > dL) continue;
+          int cL, L = fnd(v, cL);
+          if (L < 0) continue;
           if (a1 > a2 || (a1 == a2 && b1 > b2)) {
             std::swap(a1, a2);
             std::swap(b1, b2);
           }
           std::array<int, 6> key{a1, a2, b1, b2, q2(q), q2(x)};
-          if (a1 == a2 && b1 == b2) {}
           int c = -1;
           for (int j = 0; j < (int)cls.size(); j++)
             if (cls[j] == key) c = j;
@@ -112,7 +150,7 @@ struct Gas {
     }
     for (auto& f : lifts) f.c = r[f.c];
     std::vector<int> id(emp.size(), -1);
-    std::vector<std::array<int, 3>> e2;
+    std::vector<I3> e2;
     for (auto& f : lifts)
       for (int* x : {&f.K, &f.L})
         if (id[*x] < 0) {
@@ -125,18 +163,25 @@ struct Gas {
     }
     emp = e2;
   }  // only the empty orbitals in use
-  // qJ,qB,qS,qT,q3: largest |G|^2 (units of (2pi/L)^2) for pair function, backflow, higher orbital terms, pair motion, three-electron terms
-  void setup(int nu, int nd, D rs_, int qJ, int qB, int qS, int qT, int q3, int dL, int KL) {
+  // qJ,qB,qS,qT,q3: largest |G|^2 (units of (2pi/l0)^2) for pair function, backflow, higher orbital terms, pair motion, three-electron terms; dL: highest lift
+  void setup(const std::string& lat_, int nu, int nd, D rs_, int qJ, int qB, int qS, int qT, int q3, D dL) {
+    lat = lat_;
+    cn = lat == "bcc" ? 2 : lat == "fcc" ? 4 : 1;
+    if (cn == 2) cen = {{0, 0, 0}, {.5, .5, .5}};
+    else if (cn == 4) cen = {{0, 0, 0}, {0, .5, .5}, {.5, 0, .5}, {.5, .5, 0}};
+    else cen = {{0, 0, 0}};
     n[0] = nu;
     n[1] = nd;
     o[0] = 0;
     o[1] = nu;
     N = nu + nd;
     rs = rs_;
-    L = std::cbrt(4 * PI * N / 3);
-    Lc = L / 2;
+    l0 = std::cbrt(4 * PI * N / 3);
+    L = l0 * std::cbrt((D)cn);
+    Lc = L * (cn == 1 ? .5 : cn == 2 ? std::sqrt(3.0) / 4 : std::sqrt(2.0) / 4);
     int Q = std::max(std::max(qJ, qB), std::max(std::max(qS, qT), q3));
-    gmax = (int)std::sqrt((D)Q);
+    D Qa = Q * unit() * (1 + 1e-9);
+    gmax = (int)std::sqrt(Qa);
     struct T {
       int a, b, c, q, s;
     };
@@ -145,10 +190,10 @@ struct Gas {
       for (int b = -gmax; b <= gmax; b++)
         for (int c = -gmax; c <= gmax; c++) {
           int q = a * a + b * b + c * c;
-          if (q == 0 || q > Q || !(a > 0 || (a == 0 && (b > 0 || (b == 0 && c > 0))))) continue;
+          if (q == 0 || q > Qa || !allowed(a, b, c) || !(a > 0 || (a == 0 && (b > 0 || (b == 0 && c > 0))))) continue;
           int p[3] = {abs(a), abs(b), abs(c)};
           std::sort(p, p + 3);
-          v.push_back({a, b, c, q, p[2] * 100 + p[1] * 10 + p[0]});
+          v.push_back({a, b, c, q, p[2] * 10000 + p[1] * 100 + p[0]});
         }
     std::stable_sort(v.begin(), v.end(), [](const T& x, const T& y) { return x.q != y.q ? x.q < y.q : x.s < y.s; });
     nst = 0;
@@ -185,16 +230,16 @@ struct Gas {
     add("T", 2, sT);
     add("3v", 1, nf * (nf + 1) / 2);
     add("3a", 1, nf * (nf + 1) / 2);
-    makelifts(dL, KL);
+    makelifts(dL);
     add("L", 1, cls.size());
-    kap = 7.5 / L;
-    emax = 10;
-    D vol = L * L * L;
+    kap = 7.5 / l0;
+    D vol = l0 * l0 * l0;
+    emax = (int)std::ceil(10 * std::sqrt(unit()));
     for (int a = 0; a <= emax; a++)
       for (int b = -emax; b <= emax; b++)
         for (int c = -emax; c <= emax; c++) {
           int q = a * a + b * b + c * c;
-          if (q == 0 || q > 100 || !(a > 0 || b > 0 || (b == 0 && c > 0))) continue;
+          if (q == 0 || q > 100 * unit() * (1 + 1e-9) || !allowed(a, b, c) || !(a > 0 || b > 0 || (b == 0 && c > 0))) continue;
           D g = q * 4 * PI * PI / L / L;
           ex.push_back(a);
           ey.push_back(b);
@@ -206,18 +251,15 @@ struct Gas {
     vself = 0.5 * N * (s - 2 * kap / std::sqrt(PI)) - 0.5 * N * N * PI / vol / kap / kap;
     for (int a = -2; a <= 2; a++)
       for (int b = -2; b <= 2; b++)
-        for (int c = -2; c <= 2; c++) {
-          if (!a && !b && !c) continue;
-          D r = L * std::sqrt(a * a + b * b + c * c);
-          vself += 0.5 * N * std::erfc(kap * r) / r;
-        }
+        for (int c = -2; c <= 2; c++)
+          for (auto& e : cen) {
+            D x = a + e[0], y = b + e[1], z = c + e[2], r = L * std::sqrt(x * x + y * y + z * z);
+            if (r < 1e-9) continue;
+            vself += 0.5 * N * std::erfc(kap * r) / r;
+          }
     for (int k = 0; k < 2; k++) {
       if (!n[k]) continue;
-      std::vector<std::array<int, 4>> w;
-      for (int a = -4; a <= 4; a++)
-        for (int b = -4; b <= 4; b++)
-          for (int c = -4; c <= 4; c++) w.push_back({a * a + b * b + c * c, a, b, c});
-      std::sort(w.begin(), w.end());
+      auto w = waves(8);
       if (w[n[k]][0] == w[n[k] - 1][0]) {
         fprintf(stderr, "open shell\n");
         exit(1);
@@ -241,15 +283,22 @@ struct Gas {
           d[c] = r[3 * i + c] - r[3 * j + c];
           d[c] -= L * std::round(d[c] / L);
         }
-        for (int a = -1; a <= 1; a++)
-          for (int b = -1; b <= 1; b++)
-            for (int c = -1; c <= 1; c++) {
-              D x = d[0] + a * L, y = d[1] + b * L, z = d[2] + c * L, r2 = x * x + y * y + z * z, q = kap * kap * r2;
-              if (q < 30) {
-                D s = std::sqrt(r2);
-                e += std::erfc(kap * s) / s;
+        for (auto& t : cen)
+          for (int a = -1; a <= 1; a++) {
+            D x = d[0] + (a + t[0]) * L;
+            if (kap * kap * x * x > 30) continue;
+            for (int b = -1; b <= 1; b++) {
+              D y = d[1] + (b + t[1]) * L;
+              if (kap * kap * (x * x + y * y) > 30) continue;
+              for (int c = -1; c <= 1; c++) {
+                D z = d[2] + (c + t[2]) * L, r2 = x * x + y * y + z * z, q = kap * kap * r2;
+                if (q < 30) {
+                  D s = std::sqrt(r2);
+                  e += std::erfc(kap * s) / s;
+                }
               }
             }
+          }
       }
     int M = emax;
     static thread_local V C, S;
@@ -280,3 +329,9 @@ struct Gas {
     return e;
   }
 };
+inline D gap(const Gas& g) {  // smallest kinetic energy of an excitation, Ha
+  auto a = g.waves(8);
+  int n = g.n[0];
+  D b = 2 * PI / g.L;
+  return b * b * (a[n][0] - a[n - 1][0]) / g.rs / g.rs;
+}

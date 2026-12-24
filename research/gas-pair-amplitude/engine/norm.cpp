@@ -1,9 +1,9 @@
 // weight of the state without the factor (1+P) in the trained one: c0^2 = <1/(1+P)>^2 / <1/(1+P)^2>. A linear factor is not size-consistent:
-// what it loses is about (1 - c0^2) of its gain. usage: norm nu nd rs qJ qB qS qT q3 dL KL params samples [seed]
+// what it loses is about (1 - c0^2) of its gain. usage: norm lattice nu nd rs qJ qB qS qT q3 dL params samples [seed]
 #include "vmc.hpp"
 int main(int c, char** v) {
   Gas g;
-  g.setup(atoi(v[1]), atoi(v[2]), atof(v[3]), atoi(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atoi(v[10]));
+  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atof(v[10]));
   V p;
   if (!load(v[11], g, p)) return 1;
   VMC q(g, p, c > 13 ? atoi(v[13]) : 5);
