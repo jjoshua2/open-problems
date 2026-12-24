@@ -151,11 +151,11 @@ struct Wave {
 };
 struct Gas {
   double rs, L, k, rc, alpha, bg;
-  double f[2][2][9] = {}, p[4];  // [same/anti][u / eta][power]
+  double f[2][2][9] = {}, p[8] = {};  // [same/anti][u / eta][power]
   double field[41], c[64];
   int kind, nw13;
   bool soft;
-  double pu[2][7], ph_[2][7], ps[4];  // smooth pair functions (c[40] = 1), see jstate.py
+  double pu[2][7], ph_[2][7], ps[8] = {};  // smooth pair functions (c[40] = 1), see jstate.py
   vector<Wave> w;
   Gas(double r, const double *base, const double *fld, const double *node, int nc, int kd) : rs(r), kind(kd) {
     L = std::sqrt(N * pi);
@@ -177,6 +177,8 @@ struct Gas {
           ph_[s][q] = base[50 + 2 * q + s];
         }
       std::copy(base + 64, base + 68, ps);
+      std::copy(base + 68, base + 72, p + 4);  // shells 5 to 8, zero in states fitted to one cell
+      std::copy(base + 72, base + 76, ps + 4);
     }
     std::copy(base + 32, base + 36, p);
     std::copy(fld, fld + 41, field);
@@ -425,7 +427,7 @@ struct Gas {
       T h = C * C;
       fma_(h, S, S);
       h = h + T(-double(N));
-      if (idx < 4) J += p[idx] * h;
+      J += p[idx] * h;
       a += field[32 + idx] * h;
     }
     if (soft) {
@@ -435,7 +437,7 @@ struct Gas {
           pr = q.m;
           id++;
         }
-        if (id > 3) break;
+        if (id > 7) break;
         T C(0.), S(0.);
         swave(C, S, x, q);
         T h = C * C;

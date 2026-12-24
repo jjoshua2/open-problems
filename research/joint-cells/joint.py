@@ -1,0 +1,208 @@
+"""Fit shared numbers to several cells at once (law.py), or refit one cell by itself, by Newton steps with the kinetic curvature.
+
+    python joint.py fit    start.npz out.npz rounds N@rs N@rs ...      start: a shared file, or a state fitted to one cell given as file:N@rs
+    python joint.py refit  start.npz out.npz rounds N@rs               one cell, all its own parameters free
+    python joint.py test   start.npz out.json 0 N@rs ...               energies of the states a shared file gives for these cells
+
+env: CHAINS, DRAWS, BASIS (full or one), CORES, BURN, SEED
+
+For log psi -> log psi + d.O a cell's energy is E + d.f + d.G.d with f = 2 cov(E_L, O), G = K <grad O grad O^T> (research/fixed-node-26/newton.py).
+Cells are weighted by (rs / 30)^1.5, the size of the energies of the zero-point motion, so a relative loss counts the same at every density."""
+
+import json
+import multiprocessing as mp
+import os
+import sys
+import threading
+import time
+
+import numpy as np
+
+import cellworker
+import law
+
+env = lambda k, d: type(d)(os.environ.get(k, d))
+CHAINS, DRAWS, BASIS, CORES, BURN, SEED = env("CHAINS", 128), env("DRAWS", 24), env("BASIS", "full"), env("CORES", 4), env("BURN", 3000), env("SEED", 1)
+MU, EFF = 0.37, 0.8
+F0 = law.START["f0"]
+
+
+class Pool:
+    """one process per cell, CORES of them busy at a time, the slowest first"""
+
+    def __init__(s, cells):
+        ctx = mp.get_context("spawn")
+        s.cells, s.pipes = cells, []
+        for i, (N, rs) in enumerate(cells):
+            a, b = ctx.Pipe()
+            ctx.Process(target=cellworker.serve, args=(b, N, rs, CHAINS, SEED * 1000 + i), daemon=True).start()
+            s.pipes.append(a)
+
+    def run(s, jobs):
+        out, gate = [None] * len(jobs), threading.Semaphore(CORES)
+
+        def one(i):
+            with gate:
+                s.pipes[i].send(jobs[i])
+                out[i] = s.pipes[i].recv()
+
+        ts = []
+        for i in sorted(range(len(jobs)), key=lambda i: -s.cells[i][0]):
+            ts.append(threading.Thread(target=one, args=(i,)))
+            ts[-1].start()
+            time.sleep(0.01)
+        for t in ts:
+            t.join()
+        return out
+
+
+def show(cell, r):
+    return "%d@%g E %.1f +- %.1f sd %.0f flux %.0f +- %.0f arg %.2f/%.2f rhat %.2f" % (*cell, r["E"], r["se"], r["sd"], *r["flux"], *r["arg"], r["rhat"])
+
+
+def thin(N, rs):
+    return int(round(30 * (N / 26) ** 0.5))
+
+
+class Problem:
+    """parameters Q = (shared numbers, one f0 per cell) for a joint fit, or a cell's own parameters"""
+
+    def __init__(s, cells, shared):
+        s.cells, s.shared = cells, shared
+        if shared:
+            M = [law.matrix(N, rs, BASIS) for N, rs in cells]
+            s.m = M[0].shape[1]
+            s.A, s.b = [], [law.offset(rs) for _, rs in cells]
+            for i, a in enumerate(M):
+                e = np.zeros((law.n, len(cells)))
+                e[F0, i] = 1
+                s.A.append(np.c_[a, e])
+        else:
+            s.A, s.b = [np.eye(law.n)], [np.zeros(law.n)]
+        s.w = np.array([(rs / 30) ** 1.5 for _, rs in cells])
+        s.w /= s.w.sum()
+
+
+def newton(pr, pool, q, rounds, out, saver, x0=None):
+    m = len(q)
+    G = S = 0
+    nz = 0
+    hist, x, t0 = [], x0, time.time()
+    for it in range(rounds):
+        jobs = []
+        for i, ((N, rs), A, b) in enumerate(zip(pr.cells, pr.A, pr.b)):
+            first = it == 0
+            j = dict(theta=A @ q + b, burn=(BURN if x0 is None else 600) if first else 20 * thin(N, rs), draws=DRAWS, thin=thin(N, rs), curve=1 if it < 3 else 4)
+            if first and x0 is None:
+                j["centre"] = 0.0
+            if first and x0 is not None:
+                j["x"] = x0[i]
+            jobs.append(j)
+        rs_ = pool.run(jobs)
+        if it == 0 and x0 is None:  # f0 was set by the workers
+            for i, r in enumerate(rs_):
+                q[pr.m + i if pr.shared else F0] = r["theta"][F0]
+        f = sum(w * A.T @ r["f"] for w, A, r in zip(pr.w, pr.A, rs_))
+        g = sum(w * A.T @ r["G"] @ A for w, A, r in zip(pr.w, pr.A, rs_))
+        damp = sum(w * MU * 5e5 / N / rs**2 * A.T @ r["S"] @ A for w, A, r, (N, rs) in zip(pr.w, pr.A, rs_, pr.cells))
+        W = sum(w * w * r["sdc"] ** 2 * A.T @ r["S"] @ A / (EFF * r["n"]) for w, A, r in zip(pr.w, pr.A, rs_))  # covariance of f / 2
+        k_ = rs_[0]["m"]
+        G = (nz * G + k_ * g) / (nz + k_) if nz else g
+        nz += k_
+        S = (it * S + damp) / (it + 1)
+        hist.append((q.copy(), f, W, sum(w * r["E"] for w, r in zip(pr.w, rs_)), [r["E"] for r in rs_], [r["se"] for r in rs_]))
+        d = np.sqrt(np.diag(G)) + 1e-12
+        M = (G + S) / d[:, None] / d + 2 * law.n / nz * np.eye(m)
+        l, V = np.linalg.eigh(M)
+        U = V / np.sqrt(np.maximum(l, 1e-9)) / d[:, None]
+        k = max(0, min(it, int(0.4 * (it + 1))))
+        late = hist[k:]
+        back = M * d[:, None] * d
+        a = np.mean([U.T @ (back @ (h[0] - q)) - 0.5 * U.T @ h[1] for h in late], 0)
+        noise = np.einsum("ik,ij,jk->k", U, np.mean([h[2] for h in late], 0) / len(late), U)
+        keep = np.clip(1 - 1.5 * noise / np.maximum(a * a, 1e-30), 0, 1)
+        dq = U @ (keep * a)
+        lim = 1.0
+        for (N, rs), A, r in zip(pr.cells, pr.A, rs_):  # no cell may change too much in a round
+            v = A @ dq
+            lim = min(lim, 0.35 / max(np.sqrt(v @ r["S"] @ v), 1e-9), np.sqrt(5e5 / N / rs**2 / max(v @ r["G"] @ v, 1e-9)))
+        gain = -((keep * (2 - keep)) * a * a).sum()
+        print("round %d  weighted E %.1f  modes %d/%d  model gain %.1f  step %.2f  [%.0f s]" % (it, hist[-1][3], (keep > 0).sum(), m, gain, lim, time.time() - t0))
+        for c, r in zip(pr.cells, rs_):
+            print("   " + show(c, r) + "  [%.0f + %.0f s]" % r["t"])
+        sys.stdout.flush()
+        q = q + lim * dq
+        x = [r["x"] for r in rs_]
+        saver(out, q, x, hist, rs_)
+    return q
+
+
+def parse(c):
+    N, rs = c.split("@")
+    return int(N), float(rs)
+
+
+def state(f, cell):
+    """parameters of a cell and the target for its field's median, from a shared file or from `file:N@rs`, a state fitted to one cell"""
+    if ":" in f:
+        f, c = f.split(":")
+        z = np.load(f)
+        th = law.flat({k: z[k] for k in law.ORDER})
+        return (th if parse(c) == cell else law.cell(law.lift(th, *parse(c), "one"), *cell, "one")), 0.0, z["x"] if parse(c) == cell and "x" in z.files else None
+    z = np.load(f)
+    if "theta" in z.files:
+        assert tuple(z["cell"]) == cell
+        return z["theta"], 0.0, z["x"]
+    return law.cell(z["Q"], *cell, str(z["basis"])), float(z["centre"]), None
+
+
+def main(mode, start, out, rounds, *cells):
+    cells = [parse(c) for c in cells]
+    subprocess_build(cells)
+    pool = Pool(cells)
+    if mode == "test":
+        jobs = [dict(theta=t, burn=BURN, draws=DRAWS, thin=thin(*c), curve=0, centre=m) for c, (t, m, _) in ((c, state(start, c)) for c in cells)]
+        res = pool.run(jobs)
+        for c, r in zip(cells, res):
+            print(show(c, r) + "  [%.0f s]" % r["t"][0], flush=True)
+        json.dump({"%d@%g" % c: {k: np.asarray(r[k]).tolist() for k in ("E", "se", "sd", "flux", "arg", "rhat", "half", "n")} for c, r in zip(cells, res)}, open(out, "w"), indent=1)
+        return
+    pr = Problem(cells, mode == "fit")
+    if mode == "fit":
+        if ":" in start:
+            f, c = start.split(":")
+            z = np.load(f)
+            Q = law.lift(law.flat({k: z[k] for k in law.ORDER}), *parse(c), BASIS)
+        else:
+            Q = np.load(start)["Q"]
+        q = np.r_[Q, np.zeros(len(cells))]
+
+        def saver(out, q, x, hist, r):
+            np.savez(out, Q=q[: pr.m], f0=q[pr.m :], basis=BASIS, centre=np.median([v["arg"][0] for v in r]), cells=np.array(cells), args=np.array([v["arg"] for v in r]),
+                     E=np.array([h[4] for h in hist]), se=np.array([h[5] for h in hist]))
+
+        x0 = None
+    else:
+        q, centre, x = state(start, cells[0])
+        q = q.copy()
+        x0 = None if x is None else [x[np.random.default_rng(SEED).choice(len(x), CHAINS, replace=len(x) < CHAINS)]]
+
+        def saver(out, q, x, hist, r):
+            np.savez(out, theta=q, cell=np.array(cells[0]), x=x[0], E=np.array([h[4] for h in hist]), se=np.array([h[5] for h in hist]))
+
+    newton(pr, pool, q, rounds, out, saver, x0)
+
+
+def subprocess_build(cells):
+    """compile the engines before the workers need them"""
+    import subprocess
+
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../fixed-node-26")
+    src = max(os.path.getmtime(os.path.join(here, f)) for f in ("engine.cpp", "exchange.h", "clock.h", "cheap.h", "fast.h", "fields.h", "mover.h"))
+    todo = [N for N in {N for N, _ in cells} if not os.path.exists(f"{here}/engine{N}.so") or os.path.getmtime(f"{here}/engine{N}.so") < src]
+    for p in [subprocess.Popen(["bash", here + "/build.sh", str(N)]) for N in todo]:
+        assert p.wait() == 0
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), *sys.argv[5:])

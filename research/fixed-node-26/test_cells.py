@@ -29,7 +29,7 @@ def laplacian(f, y):
 if __name__ == "__main__":
     N, C = nw.N, nw.C
     rng = np.random.default_rng(3)
-    P = {k: rng.normal(size=np.shape(v)) * SIZE[k] for k, v in js.init().items()}
+    P = {k: rng.normal(size=np.shape(v)) * SIZE[k] for k, v in {**js.init(), "p": np.zeros(8), "ps": np.zeros(8)}.items()}
     F = {k: rng.normal(size=np.shape(js.init()[k])) * SIZE[k] for k in nw.OWN}
     s = smooth.engine(P, nw.RS)
     x = s.vmc(fn.start(12, 1), 1, 300, 1, 1, nw.STEP)[0][:, 0]

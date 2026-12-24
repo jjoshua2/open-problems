@@ -231,8 +231,7 @@ def local(C, P, x):
         shv.append(a * a + b * b - N)
         shg.append(2 * sg[:, None] * (b * co - a * si))
         shl.append(2 * q2 * (N - a * a - b * b))
-    pc = jnp.concatenate([P["p"], jnp.zeros(4)])[C.shi]
-    ps = jnp.concatenate([P["ps"], jnp.zeros(4)])[C.shi]
+    pc, ps = (jnp.concatenate([P[a], jnp.zeros(8 - len(P[a]))])[C.shi] for a in ("p", "ps"))
     for c, i in ((pc, 0), (ps, 1)):
         val += shv[i] @ c
         gr += k * (shg[i] * c) @ C.sh
