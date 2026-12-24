@@ -1575,3 +1575,12 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG2D/square_113_P_113_0_5 | -10569/62500 | -1194297/62500 | HEG2D-COMPACT-SQUARE-RESCUE | ready; exact independent 700-digit replay |
 | HEG2D/square_113_P_113_0_75 | -117/8000 | -13221/8000 | HEG2D-COMPACT-SQUARE-RESCUE | ready; exact independent 700-digit replay |
 | HEG2D/square_57_P_57_0_75 | -14617/1000000 | -833169/1000000 | HEG2D-COMPACT-SQUARE-RESCUE | ready; exact independent 700-digit replay |
+
+### Dec 24: doped periodic 10×10 Hubbard 40+40
+
+[Proof, source, selected full witnesses and independent exact replays](https://github.com/jjoshua2/open-problems/tree/93c3fe2120b81765e2fe91dbe59d2f557c76236f/research/certified-hubbard-pqg-L10-doped). Actual U4 sector 40+40, exact official source blob ee254d136d4715ecbf8b99d0f8d973320ffa7cbd. Minimal PQG −1.183559/site improves preceding −1.338263; added local ext12 moments tighten to −1.159653/site, +0.178610 total and 79.15% of old gap to listed variational −1.11260534702. Both exact raw Fractions independently reproduced byte-for-byte; minimal and ext12 selected full witnesses retained, no upper-score or exact ground-state claim. Same instance, no new distinct count.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_100_P_40_4 | -1183559/1000000 | -1183559/10000 | HUB-PQG-L10-DOPED-MINIMAL | superseded by ext12 |
+| Hubbard/square_100_P_40_4 | -1159653/1000000 | -1159653/10000 | HUB-PQG-L10-DOPED-EXT12 | ready; exact radical certificate |
