@@ -50,4 +50,10 @@ The rule stops working between 1.8 and 1.6 bohr. The published metal-insulator c
 - The spread stops growing with length only at long bonds (15% from 10 to 30 atoms at 3.6 bohr), as an insulator's should. Below about 2 bohr it still doubles, so 30 atoms are too few to place the metal-insulator change; we don't claim a value.
 - For comparison, free electrons on a 30-site open lattice have c1 = -0.414 (ours at 1.2 bohr: -0.400) and a spread/R^2 of 2.75 that grows in proportion to length (ours at 1.2 bohr: 2.09, growing more slowly). Neighbour spins at short bonds are those of free electrons; charge fluctuations are smaller.
 
-**Still open:** 1.0 bohr (training), the 50-atom rows (the same state should carry over), the rule with a larger basis for H4.
+**50 atoms without training there.** The 30-atom state run unchanged on 50 atoms is 2.0, 2.5, 3.4 and 3.9 mHa per atom below the listed values at 2.4, 2.8, 3.2 and 3.6 bohr (4,096 samples each, error 0.1). It can't be entered yet: the verifier's README says correct states from 50 atoms up fail its R-hat gate. 200 moves per sample instead of 50 would cure it (1.020 against 1.07 to 1.11, one state, 64 chains). A report for QMBL is drafted.
+
+**1.0 bohr, a second band.** A 30-atom chain at 1.0 bohr has 1.7 electrons more than 4 bohr from the axis; 10 atoms have 0.14, and 30 atoms at 1.2 bohr have 0.12. Hartree-Fock puts the 15th pair in an orbital 5.4 bohr wide. This is the known move of electrons to an outer band at short bonds. The onset depends on length, so 10-atom chains can't show it.
+
+**Failed.** About ten training variants for 30 atoms at 1.0 bohr stop near -0.419 per atom (listed -0.4216): two-band start, long single-electron moves, more samples, more damping, per-array step scaling, more moves between steps. A reading of -0.426 was an artefact of samples lagging behind the state. Adding long-range electron-electron terms would gain nothing at 1.2 bohr. Total spin is zero within 0.03 and long spin waves would gain at most 0.02 mHa, so the wrong-spin problem of the 2D gas does not occur in these chains.
+
+**Still open:** 1.0 bohr, the 50-atom rows at 1.0 to 2.0 bohr, the rule with a larger basis for H4.
