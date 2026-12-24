@@ -1,5 +1,7 @@
 # Direct triangular scan
 
+The [later capped-fluid confirmation](findings.md) changes the 128/30 ranking. This table preserves the earlier frozen-node scan.
+
 Entries are µHa per electron with one chain jackknife SE. P is fully polarized, S is the projected collinear stripe in the crystal or a doubly occupied spin singlet in the fluid, H is the half-polarized fluid, W is the normalized winding singlet. All labels use the final twist. A mean gives equal weight to 10 and 11. Column prefixes c and g denote the crystal and gas.
 
 Use the first 32 test of the third crystal step for the scan. The [independent repeat](data/comparison3.json) and [pooled estimates](data/final32.json) are separate. At 64 the crystal uses two updates. The fluid received one update with the smaller density mesh. These budgets differ. At 30, 31 and 33 the nodes are transferred and the scalar density response is fitted separately on shared 32 samples. All displayed absolute energies use fresh direct chains at their own density. Winding costs share their parent chains.

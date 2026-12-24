@@ -45,13 +45,14 @@ nice -n 12 bash day/ceiling.sh
 nice -n 12 bash day/capfresh.sh
 source day/env.sh
 research_cpu day/capfinal.py
+research_cpu day/capblocks.py
 ```
 
 The restart scripts intentionally require two different mobility groups. They are tied to the archived failure. If the fourth fit does not exhibit this split, inspect the per-chain movements before designing a corresponding test on another host. Prior and ceiling each use 16 chains per twist. Budget 8–20 minutes for either pair at the observed CPU load.
 
 ## Next experiments
 
-1. Give the capped gas an independent cold-start and warm-start confirmation at 128/30, retaining both twists. Monitor the second gate, spatial mobility, per-chain local energies, the density structure factors and both kinetic forms. Vary the ceiling using training chains only. A failed mixture of histories cannot be fixed by deleting whichever chains have higher energies.
+1. Repeat the capped gas with longer independent chains at 128/30 and train a cap at 64 without using the 128 test data. Monitor the second gate, spatial mobility, per-chain local energies, the density structure factors and both kinetic forms. Vary the ceiling using training chains only. A failed mixture of histories cannot be fixed by deleting whichever chains have higher energies.
 2. Run a matched 128/30 crystal step and retune both spatial orders at 31. Include a common 108-cell comparison and more twists before fitting a size dependence. The collinear singlet integral cannot be used directly on a 120-degree parent.
 3. For the lowest moving-node crystal singlet, independently repeat period four with the third stripe parameters, then optimize on period-four data. Give the same budget to the stripe. Verify both translation cosets, the complete raising sum, and the imposed-mode omission. Check competing scalar spin correlations with genuinely rotation-invariant two-bond estimators.
 4. On BCC54 keep the recommended full-energy evaluator and the .85 cusp variant separate. Fit new local response around the repaired cusp with all other parameters initialized identically, then use two-support signed comparisons and a fresh absolute run. Preserve the old trial gap and quote the new variational comparison separately.

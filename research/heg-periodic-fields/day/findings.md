@@ -2,6 +2,19 @@
 
 These are research estimates from our own sampling. Energies are µHa/e. Uncertainties are one standard error across independent chains, conditional on the chosen trial and fits. The controlled 3D estimate uses its own calibration sample. For 2D the first and repeat stages use separate random streams with the parameters frozen. Selection and finite-size errors require separate tests.
 
+## A fluid beats the tested polarized crystal at 128/30
+
+**The capped polarized gas wins in this cell.** The [independent confirmation](data/capFinal.json) used dispersed starts and a separate generator from the diagnostic restarts. Its equal-twist energy was −31909.474 ± .248 against −31906.786 ± .120 for the polarized crystal. That is a saving of **2.689 ± .276 µHa/e** by chains. [Time blocks](data/capBlocks.json) with nominal sizes from 64 to 512 give standard errors of .302–.336 for the same gain. Both trials received four main updates. Their training paths, densities and selected families differ. These results supersede the earlier gas comparison below for choosing a trial at 128/30.
+
+| Final twist | Capped polarized gas | Polarized crystal | Saving |
+|---|---:|---:|---:|
+| 10 | −31909.481 ± .302 | −31906.873 ± .159 | 2.608 ± .341 |
+| 11 | −31909.468 ± .394 | −31906.698 ± .180 | 2.770 ± .433 |
+
+There are 16 independent chains per twist with 1350 warmup and 1792 saved HMC trajectories each. The minimum movement frequency is .765. The raw kinetic residual at 10 is +11.04 ± 5.51, with lag SE 6.66, and at 11 it is +6.23 ± 5.83. Regularized residuals are +1.39 ± 2.97 and −1.80 ± 3.09. Start and time differences stay below 1.4 SE. The energy autocorrelation factors are 1.95 and 1.89, influence variances 2374 and 2377, effective draws per second 72 and 82. Direct gas weights are unity. Runs took 203 and 185 seconds on this host, peak RSS under 270,000 KiB. The fresh result is .742 ± .433 higher than the earlier selected restart estimate. The two estimates have not been pooled.
+
+A normalized winding singlet on this gas gives −31903.085 ± .252, **3.701 ± .279 above** the polarized crystal. Against the winding crystal its difference is −.374 ± .279. The new polarized gas has charge Bragg intensity .01157 ± .00009, far below .07235 ± .00036 in the crystal. This supports distinct trial orders. There is no matching capped study at 64 or 31–33 yet. No thermodynamic melting density or intermediate phase follows.
+
 ## The answer differs in the two cells
 
 At BCC54, 27 up and 27 down, Gamma and zero momentum, $r_s=90$, the [independent CPU gradient calculation](data/oraclehold-repeat.json) gives **−8466.874 ± .304**. The original polarized-node singlet was −8450.9496 ± .5387. The original unrestricted two-sublattice state was −8462.9488 ± .2724. With independent historical errors the [three-way comparison](data/comparison.json) gives a gain of 15.925 ± .619, a remaining difference of −3.925 ± .408 and a fraction closed of 132.71 ± 4.20%. The joint error calculation reuses each reference in numerator and denominator. The fit improved the amplitude along with the nodes. Attributing the entire gain to removing zeros would confuse these effects. The [earlier controlled comparisons](../follow/README.md) include the cost of a shorter cusp correction, .0343 ± .0099, on another fit. The best energy trial retains a triplet cusp error.

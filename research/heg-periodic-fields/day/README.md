@@ -4,6 +4,8 @@
 
 [Methods and equations](method.md) · [CPU replay](replay.sh) · [Previous native result](../follow/README.md)
 
+The [fresh capped gas](data/capFinal.json) at 128/30 saves 2.689 ± .276 µHa/e relative to the tested polarized crystal, with a blocked SE up to .336. The [full analysis](findings.md) distinguishes this polarized result from the remaining singlet gap and records the rejected fourth-fit chains.
+
 ## BCC54 verification
 
 Frozen state from [fits1](../release/data/fits1.json) and [refine](../follow/data/refine.json), 27 + 27, $r_s=90$, Gamma, spin zero and total momentum zero. All numbers in µHa/e with one chain jackknife SE.
