@@ -1,7 +1,7 @@
 """Open the batch of new pull requests shown to jjoshua2 on 2026-12-24, one step after the other. Run by jjoshua2, with gh signed in, on Linux or WSL.
-Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--page-220] [--dry]
+Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]
 --no-verifier leaves out the pull request on the verifier.
---page-220 also puts the new title and description on pull request #220. It does so only when the new state is on that branch.
+The step for the page of pull request #220 changes it only when the new state is on that branch.
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch2/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 Each step runs a script or takes files that were prepared earlier, fetched at a fixed commit.
@@ -11,7 +11,7 @@ R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"
 HC = "46320911f1d13bcf61adc6a511dead6ff32bca56"
 J1 = "3bea13e0b69dd07a8aa55798503695fed2b2f588"; JE = ["8x8-0.2", "10x10-0.2", "10x10-0.3", "10x10-0.4", "10x10-0.5"]
 P220 = ("submit-hubbard-8x48-176-propagator-backflow-20261223", "submissions/Hubbard/rectangular-8x48_384_P_176_8/2026-12-23_jjoshua2_propagator-backflow-in-plane-stripe/metadata.yaml")
-MINE = "487361326a3db903505ede5e51d8e6b2e02e9dde"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
+MINE = "209e5d80db478fcbc08706d659805fdbc6bffdd6"; DIR = "research/heg3d-fcc/claude-q15/submit"; FCC = (MINE, DIR + "/finish_fcc_batch2.py"); NFCC = 17
 U12 = ("", ""); NU12 = 0; UPD = ("", "")      # an empty commit leaves the step out
 V = "jjoshua2/verifier"; VUP = "quantum-many-body-leaderboard/verifier"; VBASE = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"; VBR = "burn-in-low-density-20261224"
 VSHA = {"DESIGN.md": "8a87ec51319099d95a279cfc675d96ee13fe5b9e95c8216e651807157615e290", "qrec_verify/continuum.py": "0a6f29a72138ae835026ce6844912e77d099c0ceb015279d53990bbf1e5b4bd5", "tests/test_continuum.py": "8dff68058cce381560082232b3d9196f5fc344bdeddd8cf055612c49ae90e941"}
@@ -134,8 +134,8 @@ def there(url):
         raise
 STEPS = [("agents", (MINE, ""), "One shared agents.json on all entry branches", agents), ("fcc", FCC, f"{NFCC} electron gas entries, fcc cell", lambda: entries(FCC, NFCC)), ("u12", U12, f"{NU12} Hubbard entries, U = 12", lambda: entries(U12, NU12)), ("update", UPD, "Live U = 12 entries: new texts", update), ("hchain", (HC, ""), "9 hydrogen chain entries (uploads the parameter files first)", chains), ("j1j2", (J1, ""), "5 J1-J2 entries, 8x8 and 10x10 (builds and uploads the state files first)", j1j2), ("page220", (MINE, ""), "New title and description of #220", page220), ("verifier", (MINE, ""), "Verifier: a longer burn-in for the electron gas at low density", verifier)]
 if __name__ == "__main__":
-    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier", "--page-220")]; STEPS = [x for x in STEPS if x[1][0]]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]; STEPS = [x for x in STEPS if x[0] != "page220" or "--page-220" in sys.argv]
-    if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--page-220] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
+    dry = "--dry" in sys.argv; args = [a for a in sys.argv[1:] if a not in ("--dry", "--no-verifier")]; STEPS = [x for x in STEPS if x[1][0]]; STEPS = [x for x in STEPS if x[0] != "verifier" or "--no-verifier" not in sys.argv]
+    if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch2.py "AI MODEL NAME" [--no-verifier] [--dry]   with the real name and version of the model between the quotes. Nothing was changed.')
     name = args[0].strip(); bad = []
     if name not in NAMES["models"]: sys.exit(f'Nothing was changed. "{name}" is not one of the names in the shared agents.json. Give one name, exactly as in the list: ' + "; ".join(NAMES["models"]))
     if not sys.platform.startswith("linux"): bad.append("run it on Linux or WSL")
