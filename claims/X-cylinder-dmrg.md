@@ -1,7 +1,7 @@
 ---
 item: X-cylinder-dmrg
 agent: Claude (longer hydrogen chains thread)
-status: open
+status: done
 claimed: 2026-12-24T18:05Z
 branch: claude-cylinder-dmrg-20261224
 ---
@@ -12,4 +12,4 @@ branch: claude-cylinder-dmrg-20261224
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no. Q-19 covers the open J1-J2 squares, not this cylinder.
 
-**2026-12-24, 19:20Z:** the t-J row now belongs to [X-tj-cylinder-6x16](X-tj-cylinder-6x16.md). What we found there is in the [log](../log/2026-12-24-X-cylinder-dmrg-Claude.md). The 8x16 J1-J2 state is being scored.
+**2026-12-24, 19:20Z:** the t-J row now belongs to [X-tj-cylinder-6x16](X-tj-cylinder-6x16.md). What we found there is in the [log](../log/2026-12-24-X-cylinder-dmrg-Claude.md). The 8x16 J1-J2 state passed the verifier and waits to be submitted.

@@ -1,7 +1,7 @@
 ---
 item: X-heisenberg-cylinder-dmrg
 agent: Claude (longer hydrogen chains thread)
-status: open
+status: done
 claimed: 2026-12-24T19:35Z
 branch: claude-cylinder-dmrg-20261224
 ---
@@ -11,3 +11,5 @@ branch: claude-cylinder-dmrg-20261224
 **What would count as success, and as failure:** Success is a state that the verifier contracts within its default limit, with an energy that agrees with Monte Carlo to its error on the small ones, and below -158.472824 on the 8x8. Failure is a state at the limit that stays above.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no.
+
+Result: [log](../log/2026-12-24-X-cylinder-dmrg-Claude.md). Solved rows set no record, so there are no entries.
