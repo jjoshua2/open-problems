@@ -9,3 +9,6 @@ square_26_P_13_13_50 192/512 t=2490s
 resume from 192
 [supervise 20:37:06] rw.py square_26_P_13_13_50 nconf=512 bank=../banks/square_26_P_13_13_50_small.npz out=../out/rw_square_26_P_13_13_50.npz chunk=32
 resume from 192
+square_26_P_13_13_50 224/512 t=455s
+square_26_P_13_13_50 256/512 t=936s
+square_26_P_13_13_50 288/512 t=1421s

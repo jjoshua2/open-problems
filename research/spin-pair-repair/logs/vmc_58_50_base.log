@@ -39,3 +39,7 @@ resume kb 10 kept 1
 keep 2/24 E/e -19783.8 uHa  S2 5.279 acc 0.25 t=88s
 keep 3/24 E/e -19789.9 uHa  S2 5.675 acc 0.29 t=146s
 keep 4/24 E/e -19794.3 uHa  S2 5.388 acc 0.29 t=201s
+keep 5/24 E/e -19799.8 uHa  S2 5.195 acc 0.25 t=256s
+keep 6/24 E/e -19795.4 uHa  S2 4.904 acc 0.27 t=310s
+keep 7/24 E/e -19792.8 uHa  S2 4.845 acc 0.31 t=363s
+keep 8/24 E/e -19791.3 uHa  S2 4.607 acc 0.30 t=424s

@@ -36,3 +36,25 @@ burn 10/10 acc 0.31 step 0.0988 t=20s
 resume kb 10 kept 0
 keep 1/24 E/e -149416.0 uHa  S2 0.349 acc 0.38 t=154s
 [manual 20:41:59] paused vmc5Emin to avoid OOM
+[supervise 20:48:24] vmctheta.py square_58_P_29_29_5 which=Emin B=16 burn=200 keep=24 thin=10 seed=3
+burn 1/10 acc 0.32 step 0.1017 t=5s
+burn 2/10 acc 0.34 step 0.1047 t=10s
+burn 3/10 acc 0.30 step 0.1044 t=11s
+burn 4/10 acc 0.28 step 0.1032 t=13s
+burn 5/10 acc 0.28 step 0.1019 t=14s
+burn 6/10 acc 0.24 step 0.0979 t=15s
+burn 7/10 acc 0.30 step 0.0977 t=17s
+burn 8/10 acc 0.32 step 0.0989 t=18s
+burn 9/10 acc 0.29 step 0.0980 t=19s
+burn 10/10 acc 0.31 step 0.0988 t=20s
+keep 1/24 E/e -149416.0 uHa  S2 0.349 acc 0.38 t=155s
+keep 2/24 E/e -149304.3 uHa  S2 0.413 acc 0.23 t=235s
+keep 3/24 E/e -149246.1 uHa  S2 0.513 acc 0.39 t=318s
+keep 4/24 E/e -149015.1 uHa  S2 0.696 acc 0.32 t=398s
+keep 5/24 E/e -148965.3 uHa  S2 0.714 acc 0.33 t=483s
+keep 6/24 E/e -149050.1 uHa  S2 0.539 acc 0.30 t=566s
+keep 7/24 E/e -149092.4 uHa  S2 0.504 acc 0.18 t=650s
+keep 8/24 E/e -149151.0 uHa  S2 0.413 acc 0.29 t=735s
+keep 9/24 E/e -149175.0 uHa  S2 0.384 acc 0.35 t=820s
+keep 10/24 E/e -149163.1 uHa  S2 0.314 acc 0.37 t=909s
+keep 11/24 E/e -149239.9 uHa  S2 0.250 acc 0.34 t=993s
