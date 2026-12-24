@@ -1824,3 +1824,34 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_100_P_50_8 | -567239/1000000 | -567239/10000 | HUB-PQG-L10-U8-EXT12 | ready; exact radical certificate |
+
+### Dec 24: transfer of charge-weight optimizer to four larger sizes
+
+[Proofs and proposal profiles](https://github.com/jjoshua2/open-problems/tree/4652fcdfd1c2f77f480cf2d0b036e819390dae88/research/certified-heg3d-optimized-charge-weights-transfer). Same algorithm and radius basis, per-cell reoptimization of weights, b and strict CAR normalization on actual N38/54/66/114 cubic equal-spin cases. All 24 tested historical floors improved, independent exact selected replay and charge/geometry/norm audit passed. At rs2 gains .006236/.006727/.006604/.007402 Ha/e. N114 rs1 gain only 2 µHa/e. These are stronger verified finite lower scores, not new distinct cases, physical phase claims, or official records.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_114_P_57_57_0.5 | 3295427/1000000 | 187839339/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_114_P_57_57_1 | 515817/1000000 | 29401569/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_114_P_57_57_2 | -59897/1000000 | -3414129/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_114_P_57_57_5 | -54099/500000 | -3083643/250000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_114_P_57_57_10 | -69863/1000000 | -3982191/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_114_P_57_57_20 | -787/20000 | -44859/10000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_38_P_19_19_0.5 | 1522743/500000 | 28932117/250000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_38_P_19_19_1 | 454533/1000000 | 8636127/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_38_P_19_19_2 | -71341/1000000 | -1355479/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_0.5 | 3057677/1000000 | 82557279/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_1 | 459163/1000000 | 12397401/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_2 | -34993/500000 | -944811/250000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_3 | -119381/1000000 | -3223287/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_4 | -14783/125000 | -399141/62500 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_5 | -108973/1000000 | -2942271/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_7.5 | -17219/200000 | -464913/100000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_10 | -69943/1000000 | -1888461/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_15 | -1009/20000 | -27243/10000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_54_P_27_27_20 | -19687/500000 | -531549/250000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_66_P_33_33_1 | 242669/500000 | 8008077/250000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_66_P_33_33_2 | -64141/1000000 | -2116653/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_66_P_33_33_5 | -108373/1000000 | -3576309/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_66_P_33_33_10 | -69827/1000000 | -2304291/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
+| HEG3D/sc_66_P_33_33_20 | -39349/1000000 | -1298517/500000 | HEG3D-SC-OPT-CHARGE-TRANSFER | ready; exact optimized positive mixture |
