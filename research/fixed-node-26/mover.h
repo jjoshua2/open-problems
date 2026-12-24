@@ -289,4 +289,74 @@ void mover_energy(double rs, const double *b, const double *f, const double *c, 
     }
   }
 }
+// puts the electrons in `n` classes of equal size whose members are far apart: random at first, then swaps that lower
+// the sum of 1 / (r^2 + 0.3)^2 over the pairs of a class
+static void far_apart(const double *x, double L, int n, std::mt19937_64 &r, int *c) {
+  vector<double> w(N * N, 0.), M(N * n, 0.);
+  for (int i = 0; i < N; i++)
+    for (int j = 0; j < i; j++) {
+      double dx = x[2 * i] - x[2 * j], dy = x[2 * i + 1] - x[2 * j + 1];
+      dx -= L * std::round(dx / L);
+      dy -= L * std::round(dy / L);
+      w[i * N + j] = w[j * N + i] = 1 / sq(dx * dx + dy * dy + .3);
+    }
+  for (int i = 0; i < N; i++) c[i] = i % n;
+  std::shuffle(c, c + N, r);
+  for (int i = 0; i < N; i++)
+    for (int j = 0; j < N; j++) M[i * n + c[j]] += w[i * N + j];  // what electron i has to do with class c
+  bool moved = true;
+  for (int sweep = 0; sweep < 8 && moved; sweep++) {
+    moved = false;
+    for (int i = 0; i < N; i++)
+      for (int j = 0; j < i; j++) {
+        const int a = c[i], b = c[j];
+        if (a == b || M[i * n + b] + M[j * n + a] - 2 * w[i * N + j] > M[i * n + a] + M[j * n + b] - 1e-12) continue;
+        for (int l = 0; l < N; l++) {
+          const double d = w[l * N + j] - w[l * N + i];
+          M[l * n + a] += d;
+          M[l * n + b] -= d;
+        }
+        std::swap(c[i], c[j]);
+        moved = true;
+      }
+  }
+}
+// Per configuration: log psi_theta, sign, E_L of psi_theta, then for every form log|psi'| - log|psi_theta| and an
+// estimate of its Laplacian; g: gradient of log|psi_theta|.  Central second differences with step h along few probes:
+// random signs on one coordinate of all electrons of a class.  The electrons of a class are far apart, where the second
+// derivatives between two of them are small, so the estimate has no bias and little noise.
+void mover_probe(double rs, const double *b, const double *f, const double *c, int nc, int kind, const double *par,
+                 const double *a, int nf, int m, const double *x, int n, long seed, double h, double *out, double *g) {
+#pragma omp parallel
+  {
+    Gas G(rs, b, f, c, nc, kind);
+    Mover M(par, a, nf);
+#pragma omp for schedule(dynamic, 1)
+    for (int s = 0; s < m; s++) {
+      const double *X = x + (long)s * H;
+      double y[H], o[6], l0[64], l[64], S[64] = {}, *q = out + (long)s * (3 + 2 * nf);
+      int cl[N];
+      std::mt19937_64 r(seed + 7919L * s);
+      G.full(X, o, g + (long)s * H);
+      M(G, X, l0);
+      far_apart(X, G.L, n, r, cl);
+      double z[H];
+      for (int i = 0; i < H; i++) z[i] = r() >> 63 ? h : -h;
+      for (int p = 0; p < 2 * n; p++)
+        for (int e = -1; e < 2; e += 2) {
+          std::copy(X, X + H, y);
+          for (int i = 0; i < N; i++)
+            if (cl[i] == p / 2) y[2 * i + p % 2] += e * z[2 * i + p % 2];
+          M(G, y, l);
+          for (int k = 0; k < nf; k++) S[k] += l[k] - l0[k];
+        }
+      std::copy(o, o + 2, q);
+      q[2] = o[4];
+      for (int k = 0; k < nf; k++) {
+        q[3 + 2 * k] = l0[k];
+        q[4 + 2 * k] = S[k] / (h * h);
+      }
+    }
+  }
+}
 }

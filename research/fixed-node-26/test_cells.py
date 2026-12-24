@@ -66,9 +66,12 @@ if __name__ == "__main__":
         "engine: local energy of phi    %.1e" % largest(c[:, 0], q["E"]),
         "gradient %.1e" % largest(g, np.reshape(q["grad"], (-1, 2 * N))),
     )
-    D, T0 = nw.dressing(c[None, :, 0], np.full((1, 1), N / 5), c[None, :, 3])
+    D, T0 = nw.dressing(c[None, :, 0], np.full((1, 1), N / 5), c[None, :, 3], 0.0)
     D[4] = D[1] / 4
     v = jnp.asarray(nw.settings(D, T0))
     u = jax.lax.map(lambda y: nw.A(P, F, v, y), X)
     o = fn.mover_energy(s, par, D[2], [nw.form(D, T0)], x, 0)
     print("engine: log of the factor      %.1e" % largest(o[:, 3] - o[:, 0], -D[0] * u))
+    D[0] *= 1e-3 / np.abs(o[:, 3] - o[:, 0]).max()  # random parameters: a weak factor keeps the local energy tame
+    exact, probes = (nw.energy(P, F, D, T0, x, classes)[1] - o[:, 2] for classes in (0, N))
+    print("local energy from probes       %.1e of %.1e" % (largest(exact, probes), largest(exact, 0)))
