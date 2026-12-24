@@ -1,0 +1,107 @@
+Thu Dec 24 01:52:58 EST 2026
+snap snap_c01_110
+block 106 mean    42.40 median   41.99 min     33.4 n<-10  0 n<-50  0 lag_idx []
+block 107 mean    42.45 median   42.40 min     33.3 n<-10  0 n<-50  0 lag_idx []
+block 108 mean    42.38 median   42.03 min     33.5 n<-10  0 n<-50  0 lag_idx []
+block 109 mean    42.33 median   42.37 min     33.3 n<-10  0 n<-50  0 lag_idx []
+block 110 mean    42.42 median   42.32 min     33.2 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 42.42
+snap_c01_110 blocks 110
+block  95 mean   41.753 median   41.641 min    32.89 max   49.91
+block  96 mean   41.899 median   41.677 min    33.41 max   49.08
+block  97 mean   41.862 median   41.740 min    33.38 max   47.85
+block  98 mean   41.811 median   42.524 min    33.43 max   47.76
+block  99 mean   41.925 median   42.474 min    34.52 max   47.50
+block 100 mean   41.847 median   42.972 min    33.63 max   49.92
+block 101 mean   42.092 median   42.792 min    34.27 max   49.53
+block 102 mean   41.946 median   41.854 min    32.51 max   49.86
+block 103 mean   42.211 median   42.647 min    33.74 max   48.06
+block 104 mean   42.267 median   42.852 min    34.70 max   48.39
+block 105 mean   42.051 median   41.845 min    34.78 max   48.77
+block 106 mean   42.405 median   41.986 min    33.38 max   49.82
+block 107 mean   42.446 median   42.398 min    33.33 max   51.42
+block 108 mean   42.376 median   42.028 min    33.53 max   49.31
+block 109 mean   42.327 median   42.366 min    33.26 max   50.26
+block 110 mean   42.416 median   42.320 min    33.23 max   52.73
+fit blocks 91-110 mean slope 0.0187 +- 0.0081
+fit blocks 91-110 median slope 0.0156 +- 0.0155
+fit blocks 91-110 min slope -0.0015 +- 0.0228
+fit blocks 101-110 mean slope 0.0442 +- 0.0128
+fit blocks 101-110 median slope -0.0302 +- 0.0423
+fit blocks 101-110 min slope -0.0651 +- 0.0802
+fit blocks 106-110 mean slope -0.0096 +- 0.0155
+fit blocks 106-110 median slope 0.0636 +- 0.0617
+fit blocks 106-110 min slope -0.0364 +- 0.0373
+Spearman chain order blocks 105 vs 110: 0.860
+Spearman chain order blocks 100 vs 110: 0.728
+Traceback (most recent call last):
+  File "/workspace/c01_58_90/rhat90.py", line 4, in <module>
+    d = sys.argv[1]; b0 = int(sys.argv[2]) - 1; b1 = int(sys.argv[3]) if len(sys.argv) > 3 else None
+                                                     ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-'
+Traceback (most recent call last):
+  File "/workspace/c01_58_90/rhat90.py", line 4, in <module>
+    d = sys.argv[1]; b0 = int(sys.argv[2]) - 1; b1 = int(sys.argv[3]) if len(sys.argv) > 3 else None
+                                                     ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-'
+Traceback (most recent call last):
+  File "/workspace/c01_58_90/rhat90.py", line 4, in <module>
+    d = sys.argv[1]; b0 = int(sys.argv[2]) - 1; b1 = int(sys.argv[3]) if len(sys.argv) > 3 else None
+                                                     ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-'
+Traceback (most recent call last):
+  File "/workspace/c01_58_90/rhat90.py", line 4, in <module>
+    d = sys.argv[1]; b0 = int(sys.argv[2]) - 1; b1 = int(sys.argv[3]) if len(sys.argv) > 3 else None
+                                                     ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-'
+Traceback (most recent call last):
+  File "/workspace/c01_58_90/rhat90.py", line 4, in <module>
+    d = sys.argv[1]; b0 = int(sys.argv[2]) - 1; b1 = int(sys.argv[3]) if len(sys.argv) > 3 else None
+                                                     ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '-'
+99 [24.245, 40.662, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.93
+102 [23.424, 40.974, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.95
+105 [23.218, 40.665, 0.0, 0.062, 1.094, 0.01] mean log|psi| 42.05
+108 [23.791, 40.775, 0.0, 0.0, 1.0, 0.01] mean log|psi| 42.38
+110 [22.762, 40.77, 0.0, 0.0, 0.906, 0.01] mean log|psi| 42.42
+93 mean 42.22 bottom8 36.37 top24 44.17
+94 mean 42.03 bottom8 36.38 top24 43.91
+95 mean 41.75 bottom8 35.98 top24 43.68
+96 mean 41.90 bottom8 35.98 top24 43.87
+97 mean 41.86 bottom8 36.44 top24 43.67
+98 mean 41.81 bottom8 36.47 top24 43.59
+99 mean 41.93 bottom8 36.54 top24 43.72
+100 mean 41.85 bottom8 36.28 top24 43.70
+101 mean 42.09 bottom8 36.20 top24 44.06
+102 mean 41.95 bottom8 36.19 top24 43.87
+103 mean 42.21 bottom8 37.00 top24 43.95
+104 mean 42.27 bottom8 36.40 top24 44.22
+105 mean 42.05 bottom8 36.35 top24 43.95
+106 mean 42.40 bottom8 36.52 top24 44.37
+107 mean 42.45 bottom8 36.92 top24 44.29
+108 mean 42.38 bottom8 36.53 top24 44.32
+109 mean 42.33 bottom8 36.50 top24 44.27
+110 mean 42.42 bottom8 36.50 top24 44.39
+bottom8 fit 91 - 110 slope 0.0218 +- 0.0087
+top24 fit 91 - 110 slope 0.0177 +- 0.0103
+bottom8 fit 96 - 110 slope 0.0253 +- 0.0145
+top24 fit 96 - 110 slope 0.0546 +- 0.0082
+bottom8 fit 101 - 110 slope 0.0257 +- 0.0299
+top24 fit 101 - 110 slope 0.0504 +- 0.0140
+bottom8 fit 106 - 110 slope -0.0469 +- 0.0613
+top24 fit 106 - 110 slope 0.0029 +- 0.0186
+window 51-60: chain-mean sd 7.52 bottom8 26.94 top24 40.03 gap 13.10 ens mean 36.76
+window 61-70: chain-mean sd 6.36 bottom8 30.71 top24 41.65 gap 10.94 ens mean 38.91
+window 71-80: chain-mean sd 5.19 bottom8 33.89 top24 42.73 gap 8.84 ens mean 40.52
+window 81-90: chain-mean sd 5.31 bottom8 35.41 top24 43.61 gap 8.20 ens mean 41.56
+window 91-100: chain-mean sd 4.05 bottom8 36.52 top24 43.81 gap 7.29 ens mean 41.99
+window 101-110: chain-mean sd 4.00 bottom8 36.86 top24 44.05 gap 7.19 ens mean 42.25
+spearman chain means last 10 vs previous:  0.784
+spearman chain means last 20 vs previous:  0.703
+spearman chain means last 30 vs previous:  0.697
+last sorted [33.23, 35.56, 36.41, 36.42, 36.77, 37.36, 38.04, 38.19, 38.87, 39.6, 40.68, 41.41, 41.51, 42.04, 42.17, 42.29, 42.35, 43.09, 44.02, 44.25, 44.88, 44.94, 45.19, 45.6, 45.62, 45.97, 45.99, 46.86, 46.88, 47.85, 50.57, 52.73]
+snap_c01_110 blocks 75 - 110 split R-hat log|psi| all chains: 2.4123
+snap_c01_110 blocks 85 - 110 split R-hat log|psi| all chains: 2.6060
+snap_c01_110 blocks 90 - 110 split R-hat log|psi| all chains: 2.8602
+snap_c01_110 blocks 95 - 110 split R-hat log|psi| all chains: 3.0723
+snap_c01_110 blocks 100 - 110 split R-hat log|psi| all chains: 3.6653

@@ -1,0 +1,77 @@
+Thu Dec 24 01:37:32 EST 2026
+snap blocks
+block 101 mean    42.09 median   42.79 min     34.3 n<-10  0 n<-50  0 lag_idx []
+block 102 mean    41.95 median   41.85 min     32.5 n<-10  0 n<-50  0 lag_idx []
+block 103 mean    42.21 median   42.65 min     33.7 n<-10  0 n<-50  0 lag_idx []
+block 104 mean    42.27 median   42.85 min     34.7 n<-10  0 n<-50  0 lag_idx []
+block 105 mean    42.05 median   41.85 min     34.8 n<-10  0 n<-50  0 lag_idx []
+last block: equilibrated chains (log|psi|>-10): 32 mean over them 42.05
+snap_c01_105 blocks 105
+block  90 mean   42.171 median   41.825 min    32.57 max   55.56
+block  91 mean   42.434 median   42.245 min    33.52 max   55.15
+block  92 mean   42.106 median   41.911 min    33.88 max   54.78
+block  93 mean   42.217 median   42.326 min    33.65 max   55.44
+block  94 mean   42.030 median   42.057 min    33.87 max   51.96
+block  95 mean   41.753 median   41.641 min    32.89 max   49.91
+block  96 mean   41.899 median   41.677 min    33.41 max   49.08
+block  97 mean   41.862 median   41.740 min    33.38 max   47.85
+block  98 mean   41.811 median   42.524 min    33.43 max   47.76
+block  99 mean   41.925 median   42.474 min    34.52 max   47.50
+block 100 mean   41.847 median   42.972 min    33.63 max   49.92
+block 101 mean   42.092 median   42.792 min    34.27 max   49.53
+block 102 mean   41.946 median   41.854 min    32.51 max   49.86
+block 103 mean   42.211 median   42.647 min    33.74 max   48.06
+block 104 mean   42.267 median   42.852 min    34.70 max   48.39
+block 105 mean   42.051 median   41.845 min    34.78 max   48.77
+fit blocks 86-105 mean slope 0.0116 +- 0.0080
+fit blocks 86-105 median slope 0.0832 +- 0.0204
+fit blocks 86-105 min slope 0.2032 +- 0.0414
+fit blocks 96-105 mean slope 0.0395 +- 0.0119
+fit blocks 96-105 median slope 0.0477 +- 0.0565
+fit blocks 96-105 min slope 0.1078 +- 0.0748
+fit blocks 101-105 mean slope 0.0238 +- 0.0445
+fit blocks 101-105 median slope -0.0897 +- 0.1774
+fit blocks 101-105 min slope 0.3221 +- 0.2839
+Spearman chain order blocks 100 vs 105: 0.842
+Spearman chain order blocks 95 vs 105: 0.629
+snap_c01_105 blocks 75 - 105 split R-hat log|psi| all chains: 2.6223
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.6223 excluded []
+snap_c01_105 blocks 85 - 105 split R-hat log|psi| all chains: 2.8927
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 2.8927 excluded []
+snap_c01_105 blocks 90 - 105 split R-hat log|psi| all chains: 3.0625
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.0625 excluded []
+snap_c01_105 blocks 95 - 105 split R-hat log|psi| all chains: 3.6049
+  excluding chains with last log|psi| <= -10: 32 chains, R-hat 3.6049 excluded []
+90 [22.663, 40.866, 0.0, 0.0, 1.344, 0.011] mean log|psi| 42.17
+93 [22.901, 41.03, 0.0, 0.0, 0.906, 0.011] mean log|psi| 42.22
+96 [23.63, 40.841, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.90
+99 [24.245, 40.662, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.93
+102 [23.424, 40.974, 0.0, 0.0, 0.906, 0.011] mean log|psi| 41.95
+105 [23.218, 40.665, 0.0, 0.062, 1.094, 0.01] mean log|psi| 42.05
+89 bottom8 36.02 top24 43.77
+90 bottom8 35.92 top24 44.26
+91 bottom8 36.19 top24 44.51
+92 bottom8 36.32 top24 44.03
+93 bottom8 36.37 top24 44.17
+94 bottom8 36.38 top24 43.91
+95 bottom8 35.98 top24 43.68
+96 bottom8 35.98 top24 43.87
+97 bottom8 36.44 top24 43.67
+98 bottom8 36.47 top24 43.59
+99 bottom8 36.54 top24 43.72
+100 bottom8 36.28 top24 43.70
+101 bottom8 36.20 top24 44.06
+102 bottom8 36.19 top24 43.87
+103 bottom8 37.00 top24 43.95
+104 bottom8 36.40 top24 44.22
+105 bottom8 36.35 top24 43.95
+bottom8 fit 87 - 105 slope 0.0436 +- 0.0111
+top24 fit 87 - 105 slope -0.0021 +- 0.0104
+bottom8 fit 92 - 105 slope 0.0188 +- 0.0164
+top24 fit 92 - 105 slope 0.0050 +- 0.0133
+bottom8 fit 97 - 105 slope 0.0043 +- 0.0337
+top24 fit 97 - 105 slope 0.0607 +- 0.0167
+bottom8 fit 101 - 105 slope 0.0504 +- 0.1178
+top24 fit 101 - 105 slope 0.0150 +- 0.0494
+last sorted [34.78, 35.53, 35.62, 35.8, 36.67, 37.09, 37.26, 38.04, 39.43, 40.19, 40.36, 40.56, 41.19, 41.29, 41.51, 41.66, 42.03, 42.45, 42.52, 43.35, 43.63, 43.96, 44.4, 45.2, 46.27, 46.56, 47.26, 47.85, 47.86, 48.26, 48.29, 48.77]
+['X', 'lp_s', 'lp_b']
