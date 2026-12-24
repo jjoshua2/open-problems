@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**275 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**292 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -589,3 +589,27 @@ The [finite folded square SOS audit](https://github.com/jjoshua2/open-problems/t
 | Hubbard/square_64_P_28_8 | -169673/200000 = -0.848365 t | -169673/3125 | HUB-PQG-EXT346726 | attributed verified |
 | Heisenberg/square_144_P | -35678994258411/52732537054262 = -0.6766030282536409 S·S | -10275550346422368/26366268527131 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
 | Heisenberg/square_256_P | -35663913337461/52769343753914 = -0.6758453071498685 S·S | -18259923628780032/26384671876957 (Pauli) | SQ-FOLD-EXT277352 | attributed verified |
+
+## Original spin-polarized finite HEG transfer (HEG3D-CAR-POL)
+
+[Full proof, code, witness and exact tables](https://github.com/jjoshua2/open-problems/tree/fcfd8ca02ae49192dc012a063bd98a66e2e985c4/research/certified-heg3d-polarized-overlap). Adapts the preceding CAR proof to one occupied spin channel, separate exact Pauli filling, and density-dependent radial stretch and Coulomb Gaussian split, with actual total particle count in all finite Ewald constants. Independently replayed every winning parameter tuple and all 17 exact rational floors, total units and strict improvement over the finite elementary baseline. 22 fully polarized official SC Gamma rows identified in pinned metadata; 17 useful, 5 screened but inferior to elementary bound. All three sizes improve at r_s=1,2,5,10, with some positive margins to r_s=50. No partial-polarized official SC Gamma entries found. Numerical interval proof and rational witness; no statistical energy claim, no official QMBL lower admission. Original witness base theorem credited to detochenko #350635 and overlap strengthening #352629.
+
+| QMBL instance | Certified physical lower E/electron | QMBL total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_1 | 103707/100000 = 1.03707 Ha | 725949/100000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_2 | 1767/25000 = 0.07068 Ha | 12369/25000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_5 | -4467/50000 = -0.08934 Ha | -31269/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_10 | -1643/25000 = -0.06572 Ha | -11501/25000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_20 | -3881/100000 = -0.03881 Ha | -27167/100000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_7_P_7_0_50 | -43/2500 = -0.01720 Ha | -301/2500 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_1 | 47387/50000 = 0.94774 Ha | 900353/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_2 | 123/3125 = 0.03936 Ha | 2337/3125 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_5 | -1203/12500 = -0.09624 Ha | -22857/12500 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_10 | -1361/20000 = -0.06805 Ha | -25859/20000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_19_P_19_0_20 | -1983/50000 = -0.03966 Ha | -37677/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_1 | 3801/4000 = 0.95025 Ha | 102627/4000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_2 | 159/4000 = 0.03975 Ha | 4293/4000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_5 | -953/10000 = -0.09530 Ha | -25731/10000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_10 | -6751/100000 = -0.06751 Ha | -182277/100000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_30 | -1377/50000 = -0.02754 Ha | -37179/50000 | HEG3D-CAR-POL | ready |
+| HEG3D/sc_27_P_27_0_50 | -863/50000 = -0.01726 Ha | -23301/50000 | HEG3D-CAR-POL | ready |
