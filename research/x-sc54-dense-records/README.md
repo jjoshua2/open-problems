@@ -48,3 +48,28 @@ rs 1 stage 1 (u h p) from ckpt/start54_1_from38.npz, ckpt/r54_1_a: 530280(104), 
 A box-wide OOM kill at about 07:33 EST stopped the rs 2 stage 1 run and the first rs 0.5 check; both were restarted from checkpoints.
 Still running at 08:04 EST: stage 2 (damped) of rs 0.5 (PID 1951716), rs 2 (PID 1951717), rs 1 (PID 1954974), 4 rounds each, saved every round; copies at 08:04 in snap/wrapup_0804/. Resume: bash train_slow.sh <rs> <start> ckpt/<out>.npz <more rounds> "u h p fg fv ft fs".
 Not done: finishing stage 2, independent VMC and crowding for rs 2 and rs 1 and for stage-2 states, packaging, logpsi-check, verifier scores.
+
+## Checkpoint 2026-12-24 08:50 EST (Hubbard)
+Energies in uHa/e, training-sample energies unless noted. Listed: rs 0.5 3221226(2), rs 1 529730(100), rs 2 -14046(8).
+
+Box-wide OOM kills at about 08:17-08:21 EST (other agents' bursts of 1.6-1.9 GB jobs) killed the rs 1 stage-2 run, the first stage-2 checks and the first extra-term runs. Everything was relaunched at 08:21 under checks/guard.sh, which waits for 2.5 GB free memory and restarts a job killed by OOM. Combined RSS of our jobs stayed below 1.2 GB.
+
+Stage 2 (damped, u h p fg fv ft fs), 4 rounds:
+- rs 0.5 ckpt/r54_0.5_c: 3221262(169), 3221126(166), 3221022(180), 3221020(168). Snapshot snap/r54_0.5_c_r4.npz.
+- rs 2 ckpt/r54_2_b: -13903(41), -13874(41), -13952(44), -13887(44). Snapshot snap/r54_2_b_r4.npz.
+- rs 1 ckpt/r54_1_b: 529912(80), 529976(85), 530147(83), 530004(94) (round 4 resumed after the OOM). Snapshot snap/r54_1_b_r4.npz, not yet evaluated independently.
+
+Independent VMC of the stage-2 states (tau 0.05, seed 101, 256 chains x 120 draws = 30,720 samples, uniform start):
+| rs | state | energy | vs listed | split R-hat E / log|psi| |
+|---|---|---:|---:|---|
+| 0.5 | snap/r54_0.5_c_r4.npz | 3221141(113) | -85 (0.8 SE) | 1.0016 / 1.0097 |
+| 2 | snap/r54_2_b_r4.npz | -13806(25) | +240 above listed | 1.0009 / 1.0102 |
+Stage 2 did not improve on stage 1 (rs 0.5 stage 1 round 7: 3221092(107)). Crowded-start checks (0.3, then 0.15) of both states were running at wrap-up (checks/eval_*_r4_crowd_*).
+
+Extra terms (dress-3d keys ps = spin shells, orb = orbital weights / pairing, flow; the X-sc14-very-dense phase-b terms besides f0, which gives NaN steps here): damped refit "u h p ps fg fv ft fs orb flow", from the stage-2 round-4 states, ckpt/r54_0.5_d and ckpt/r54_2_c, running at wrap-up, 3 of 4 rounds done:
+- rs 0.5: 3221223(174), 3220833(175), 3221041(176)
+- rs 2: -13824(43), -13869(41), -13835(39)
+No gain visible in training samples so far. Copies at 08:50 in snap/wrapup_0850/. Resume: bash checks/guard.sh td05 ; bash checks/guard.sh td2 (or train_slow.sh).
+
+Claude's theory states (steering at 08:28): fork/claude/project-thread-lvyxf2 at 74829a0a, research/gas-pair-amplitude/states/theory/sc54_rs{0.5,1,2}.txt, copied read-only to theory/ with packed npz for qmbl-heg3d-pair-amplitude/state.py (theory/sc54_rs*.npz). The state uses 74 stars for U and Y, 12 for S and T, 12 three-electron shells and 24 lift classes. Engine ranges must be at least "59 59 12 12 7 4": with the 14-electron ranges "24 24 6 6 3 4" the engine silently drops stars and log psi changes by up to 4-10 (theory/rangecheck.sh, theory/v_*.txt); "59..." and "74 74 12 12 7 4" agree exactly, and larger ranges agree to 1e-12. The JAX state.py agrees with the engine at ranges 74 74 12 12 7 4 (median 4e-14). A 2,000-sample run with the truncated ranges gave rs 1 0.5299097(2044) Ha/e, which is not the full state. Full-state energies (engine ranges 74 74 12 12 7 4, 20,000 samples, seed 21, theory/run_theory.sh, logs in /workspace/x_sc54_dense/theory_eval) were still running at wrap-up, slowed by box load ~26.
+Nothing packaged, no logpsi-check, no verifier run: no cell is more than 4-5 SE below listed.

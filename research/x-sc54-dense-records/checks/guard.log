@@ -1,0 +1,20 @@
+08:20:50 eval checks/eval_b2_r4_uniform_101.json launch
+08:20:50 eval checks/eval_c05_r4_uniform_101.json launch
+08:20:51 train ckpt/r54_2_c.npz rounds 0/4 launch 4
+08:20:51 train ckpt/r54_0.5_d.npz rounds 0/4 launch 4
+08:20:51 train ckpt/r54_1_b.npz rounds 3/4 launch 1
+08:21:11 eval checks/eval_b2_r4_uniform_101.json launch
+08:21:11 eval checks/eval_c05_r4_uniform_101.json launch
+08:21:11 train ckpt/r54_0.5_d.npz rounds 0/4 launch 4
+08:21:11 train ckpt/r54_2_c.npz rounds 0/4 launch 4
+08:21:11 train ckpt/r54_1_b.npz rounds 3/4 launch 1
+TRAINED ckpt/r54_1_b.npz Thu Dec 24 08:26:26 EST 2026
+08:26:30 train ckpt/r54_1_b.npz done rounds 4
+EVALDONE b2_r4 uniform 101 Thu Dec 24 08:39:00 EST 2026
+08:39:03 eval checks/eval_b2_r4_uniform_101.json done
+08:39:03 eval checks/eval_b2_r4_crowd_0.3_102.json launch
+EVALDONE c05_r4 uniform 101 Thu Dec 24 08:39:11 EST 2026
+08:39:14 eval checks/eval_c05_r4_uniform_101.json done
+08:39:14 eval checks/eval_c05_r4_crowd_0.3_102.json launch
+TRAINED ckpt/r54_0.5_d.npz Thu Dec 24 08:49:46 EST 2026
+08:49:49 train ckpt/r54_0.5_d.npz done rounds 4
