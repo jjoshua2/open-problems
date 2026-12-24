@@ -1661,3 +1661,31 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/sc_162_P_81_81_20 | -4997/125000 | -404757/62500 | HEG3D-SC-UNIFORM | ready; exact selected replay |
 | HEG3D/sc_246_P_123_123_20 | -39931/1000000 | -4911513/500000 | HEG3D-SC-UNIFORM | ready; exact selected replay |
 | Hubbard/square_100_P_50_4 | -452383/500000 | -452383/5000 | HUB-PQG-L10-U4-EXT12 | ready; exact radical certificate |
+
+### Dec 24: 21 further primitive FCC lower certificates
+
+[Proof, exact metadata, independent geometry and root replay](https://github.com/jjoshua2/open-problems/tree/897b8892cfc02a29cd54159cc0e191b2d4f79df8/research/certified-heg3d-fcc-low-density-more). N181 and N229 fully polarized and N226 equal-spin, rs30–100. All 21 newly covered, uniform ball beats independently audited elementary kinetic−0.9/rs floor. Root replay matches every exact floor and selected scale. No global literature or leaderboard acceptance claim. Distinct finite coverage grows by 21.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/fcc_181_P_181_0_100 | -217/25000 | -39277/25000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_181_P_181_0_30 | -6781/250000 | -1227361/250000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_181_P_181_0_40 | -20791/1000000 | -3763171/1000000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_181_P_181_0_50 | -843/50000 | -152583/50000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_181_P_181_0_60 | -7091/500000 | -1283471/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_181_P_181_0_70 | -12239/1000000 | -2215259/1000000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_181_P_181_0_80 | -5383/500000 | -974323/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_100 | -8729/1000000 | -986377/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_30 | -27539/1000000 | -3111907/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_40 | -21039/1000000 | -2377407/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_50 | -8513/500000 | -961969/250000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_60 | -7151/500000 | -808063/250000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_70 | -3083/250000 | -348379/125000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_226_P_113_113_80 | -271/25000 | -30623/12500 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_100 | -4341/500000 | -994089/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_30 | -27131/1000000 | -6212999/1000000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_40 | -10397/500000 | -2380913/500000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_50 | -16867/1000000 | -3862543/1000000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_60 | -14189/1000000 | -3249281/1000000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_70 | -2449/200000 | -560821/200000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
+| HEG3D/fcc_229_P_229_0_80 | -1077/100000 | -246633/100000 | HEG3D-FCC-LOW-DENSITY-MORE | ready; exact primitive uniform-ball proof |
