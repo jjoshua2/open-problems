@@ -1,6 +1,6 @@
 # Best result per system
 
-Brought up to date on 2026-12-23 (evening, US Eastern) from the logs and from the files of every open pull request.
+Brought up to date on 2026-12-24 (new entries read up to #225) from the logs and from the files of every open pull request.
 
 Four kinds of number are kept apart here. Don't mix them in a comparison.
 
@@ -19,16 +19,16 @@ Four kinds of number are kept apart here. Don't mix them in a comparison.
 
 ## Official results from this account
 
-**None of our pull requests has been officially measured yet.** 115 entries are open.
+**None of our pull requests has been officially measured yet.** 117 entries are open.
 
 What the official data does contain from this account is exact rows, submitted through the main QMBL repository and accepted: 17 Holstein chains, 5 small spin systems, 2 small Hubbard clusters, the 6x6 J1-J2 cell at J2 = 0.35, and further small chains (including the 8-site Ising chains).
 
-## Evidence behind the 115 open entries
+## Evidence behind the 117 open entries
 
 | Evidence | Open PRs |
 |---|---:|
-| two full verifier runs by us, both passed | 20 |
-| deterministic (tensor network or exact), no sampling error | 10 |
+| two full verifier runs by us, both passed | 21 |
+| deterministic (tensor network or exact), no sampling error | 11 |
 | one longer verifier run by us, qualified with warnings | 1 |
 | six full-budget seeds by us; the first pair disagrees, so it does not pass yet | 1 |
 | our own sampling pooled with a reduced-budget verifier run that qualified | 7 |
@@ -143,7 +143,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 
 | System | To beat | Live entry | PR | Margin | Evidence | Better states, rivals, warnings |
 |---|---:|---:|---|---:|---|---|
-| rectangular-8x48_384_P_176_8 | no value listed | -0.678749 ± 0.000045 | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | first state | our own sampling, no verifier run | [Q-10](log/2026-12-23-Q-10-CLAUDE.md). Replaces our [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138), still open at -0.643146 ± 0.000066 ([Q-08](log/2026-12-23-Q-08-CLAUDE.md)); [#85](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85) closed |
+| rectangular-6x16_96_P_42_8 | -0.757810 ± 0.000028 | -0.759349 ± 0.000026 | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | 40.3 | two full verifier runs by us, both passed | the runs differ by 2.04 standard errors and used the warm-up fix; the listed record is scidis [#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118) |
 | rectangular-6x32_192_P_84_8 | -0.7483 | -0.754454 ± 0.000050 | [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) | 123.1 | our own sampling, no verifier run | a further fit gains 0.0023(3) on held-out samples ([N-04](log/2026-12-23-N-04-CLAUDE.md)) |
 | rectangular-6x48_288_P_120_8 | -0.821889 ± 0.000033 | -0.826060 ± 0.000065 | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | 57.1 | our own sampling, no verifier run |  |
 | rectangular-6x48_288_P_126_8 | -0.749102 ± 0.000038 | -0.754349 ± 0.000087 | [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) | 55.3 | our own sampling, no verifier run |  |
@@ -156,6 +156,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | rectangular-6x48_288_P_126_12_t12_0.2 | -0.6562 | -0.65769 ± 0.00012 | [#201](https://github.com/quantum-many-body-leaderboard/open-problems/pull/201) | 12.1 | our own sampling, no verifier run | a period-12 stripe looks lower on 6x24 ([claim](claims/X-hubbard-u12-tprime.md)) |
 | rectangular-6x48_288_P_132_8 | -0.673028 ± 0.000037 | -0.680006 ± 0.000055 | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | 105.2 | our own sampling, no verifier run |  |
 | rectangular-6x64_384_P_168_8 | -0.7482 | -0.754192 ± 0.000073 | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | 82.1 | our own sampling, no verifier run |  |
+| rectangular-8x48_384_P_176_8 | no value listed | -0.678749 ± 0.000045 | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | first state | our own sampling, no verifier run | [Q-10](log/2026-12-23-Q-10-CLAUDE.md). Replaces our [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138), still open at -0.643146 ± 0.000066 ([Q-08](log/2026-12-23-Q-08-CLAUDE.md)); [#85](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85) closed |
 
 ### tJ
 
@@ -180,6 +181,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | square_121_O_2.8 | -2.99099 | -2.9910639695 | [#164](https://github.com/quantum-many-body-leaderboard/open-problems/pull/164) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
 | square_121_O_2.9 | -3.08073 | -3.0807524687 | [#163](https://github.com/quantum-many-body-leaderboard/open-problems/pull/163) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
 | square_121_O_3 | -3.1721 | -3.1721106743 | [#162](https://github.com/quantum-many-body-leaderboard/open-problems/pull/162) | below, no error bar | deterministic (tensor network or exact), no sampling error |  |
+| square_121_O_3.2 | -3.35785 | -3.3578531688 | [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) | below, no error bar | deterministic (tensor network or exact), no sampling error | bond dimension 640; the [Q-19 log](log/2026-12-23-Q-19-ising-11x11-Claude.md) has -3.3578535410 at 768, not entered |
 
 ### Impurity
 
@@ -227,13 +229,11 @@ Improved states for cells that already have an entry are in the last column abov
 | Heisenberg/shuriken_384_P | -0.43713 ± 0.00010 | -0.438580 ± 0.000060 | our own sampling, no verifier run | [log](log/2026-12-23-X-lattice-energy-factor-Claude.md) |
 | Heisenberg/shuriken_96_P | -0.438260 ± 0.000012 | -0.439240 ± 0.000040 | our own sampling, no verifier run | `claude/project-thread-2b4jyv`, `research/lattice-energy-factor/README.md` |
 | Hubbard/rectangular-16x32_512_P_224_8 | -0.7507 | -0.75209 ± 0.00020 | our own sampling, no verifier run | [claim](claims/X-hubbard-wide-cells.md) |
-| Hubbard/rectangular-6x16_96_P_42_8 | -0.757810 ± 0.000028 | -0.759349 ± 0.000026 | two full verifier runs by us, both passed | [log](log/2026-12-23-N-04-CLAUDE.md) |
 | J1J2/square_100_O_0.7 | -0.4746284271 | -0.4750030883 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-J1J2-10x10-Claude.md) |
 | J1J2/square_64_O_0.5 | -0.4837460579 | -0.4838372814 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-J1J2-8x8-Claude.md) |
 | J1J2/square_64_O_0.8 | -0.5048166836 | -0.5054614099 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-J1J2-8x8-Claude.md) |
 | TFIsing/square_121_O_2 | -2.40076 | -2.4007601033 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
 | TFIsing/square_121_O_2.5 | -2.74243 | -2.7424363534 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
 | TFIsing/square_121_O_3.1 | -3.26457 | -3.2645742447 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
-| TFIsing/square_121_O_3.2 | -3.35785 | -3.357853541 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
 | TFIsing/square_121_O_3.5 | -3.64116 | -3.6411613406 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |
 | TFIsing/square_121_O_4 | -4.12071 | -4.1207113632 | tensor network, contracted by the verifier | [log](log/2026-12-23-Q-19-ising-11x11-Claude.md) |

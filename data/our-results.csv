@@ -163,7 +163,7 @@ Hsheet/square_4_O_R1_none,started,,,,,claims/X-hchain-free-space.md
 Hsheet/square_4_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
 Hsheet/square_4_O_R4_none,started,,,,,claims/X-hchain-free-space.md
 Hubbard/rectangular-16x32_512_P_224_8,not submitted,-0.752095,0.000202,sampling,,claims/X-hubbard-wide-cells.md
-Hubbard/rectangular-6x16_96_P_42_8,not submitted,-0.759349,2.6e-05,passed,,log/2026-12-23-N-04-CLAUDE.md
+Hubbard/rectangular-6x16_96_P_42_8,entered,-0.759349,2.6e-05,passed,225,log/2026-12-23-N-04-CLAUDE.md
 Hubbard/rectangular-6x32_192_P_84_8,entered,-0.754454,5e-05,sampling,178,log/2026-12-23-Q-12-CLAUDE.md
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,started,,,,,claims/X-hubbard-u12-tprime.md
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,started,,,,,claims/X-hubbard-u12-tprime.md
@@ -208,7 +208,7 @@ TFIsing/square_121_O_2.8,entered,-2.991064,,deterministic,164,RESULTS.md
 TFIsing/square_121_O_2.9,entered,-3.0807525,,deterministic,163,RESULTS.md
 TFIsing/square_121_O_3,entered,-3.1721107,,deterministic,162,RESULTS.md
 TFIsing/square_121_O_3.1,not submitted,-3.2645742447,,deterministic,,log/2026-12-23-Q-19-ising-11x11-Claude.md
-TFIsing/square_121_O_3.2,not submitted,-3.3578535410,,deterministic,,log/2026-12-23-Q-19-ising-11x11-Claude.md
+TFIsing/square_121_O_3.2,entered,-3.3578531688,,deterministic,224,RESULTS.md
 TFIsing/square_121_O_3.5,not submitted,-3.6411613406,,deterministic,,log/2026-12-23-Q-19-ising-11x11-Claude.md
 TFIsing/square_121_O_4,not submitted,-4.1207113632,,deterministic,,log/2026-12-23-Q-19-ising-11x11-Claude.md
 TFIsing/square_400_O_3,started,,,,,claims/Q-19-ising.md

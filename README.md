@@ -15,14 +15,14 @@ Snapshot of 2026-12-23. Newer results are in [log/](log/), and live claims are i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **121** and have started **103** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **123** and have started **101** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 121 have an entry from us, 103 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 123 have an entry from us, 101 are started.">
 </picture>
 
-- **87 of the 121 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **87 of the 123 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
 - **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Our own sampling and short runs count as weaker evidence.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
@@ -47,12 +47,12 @@ A large gain can mean an old or weak listed value as much as a good state of our
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 |  | 62 | 19 |  | 18 | 0.33% | 356 |
 | 3D gas | 249 | 249 | 18 | 25 | 6 |  | 27 | 0.5% | 98 |
-| Hubbard | 119 | 118 | 16 | 13 |  |  | 12 | 0.76% | 23 |
+| Hubbard | 119 | 118 | 15 | 14 | 1 |  | 12 | 0.76% | 23 |
 | J1-J2 | 97 | 91 | 7 |  |  |  | 18 | 0.079% | 5 |
 | Heisenberg | 45 | 44 | 13 | 1 | 1 |  | 3 | 0.46% | 4 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 1 |
-| Transverse-field Ising | 24 | 24 | 16 | 5 | 5 |  |  | 0.00023% | 5 |
+| Transverse-field Ising | 24 | 24 | 15 | 6 | 6 |  |  | 0.00023% | 5 |
 | t-J | 10 | 10 |  | 1 |  |  | 3 | 0.33% | 3 |
 | Shastry-Sutherland | 9 | 9 |  |  |  |  | 1 |  |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |

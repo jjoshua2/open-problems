@@ -108,7 +108,7 @@
 <text x="16" y="404" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Hubbard</text>
 <text x="176" y="404" font-size="13" fill="#666666" text-anchor="end" font-weight="400">14</text>
 <circle cx="701.856" cy="400" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="705.59" cy="416" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="705.59" cy="416" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="710.283" cy="408" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="744.24" cy="400" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="748.152" cy="416" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
@@ -126,8 +126,8 @@
 <circle cx="251.564" cy="460" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="337.617" cy="460" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="342.131" cy="468" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="386.526" cy="460" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="395.362" cy="468" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="381.841" cy="460" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="395.362" cy="460" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="419.73" cy="460" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="435.581" cy="460" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="453.152" cy="460" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
