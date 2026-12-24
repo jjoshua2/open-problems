@@ -1,0 +1,108 @@
+{
+ "rs": 5,
+ "rs5_base_compressed": {
+  "file": "multi_rs5_base_compressed_d2_n256_base-proj.npz",
+  "n": 256,
+  "blocks_used": 15,
+  "first_block": 2,
+  "min_nn_min": 0.7487555839229445,
+  "min_nn_q01": 0.946687567984497,
+  "min_nn_median": 2.5887963821481326,
+  "base": {
+   "E_uHa_per_e": -76243.06274202756,
+   "se": 202.1071247657932,
+   "rhat_E": 1.031853387497323,
+   "rhat_lp": 0.9771320302592924,
+   "kinetic_balance_uHa_per_e": 2333.5378800300177,
+   "kinetic_balance_se": 2252.229798563636
+  },
+  "proj": {
+   "E_uHa_per_e": -77010.54130957782,
+   "se": 311.44186220806995,
+   "rhat_E": 1.010141698237491,
+   "rhat_lp": 0.9759833731709951,
+   "kinetic_balance_uHa_per_e": -75895.70909858546,
+   "kinetic_balance_se": 64722.802032564534
+  },
+  "paired_local_proj_minus_base": {
+   "mean": -767.4785675502538,
+   "se": 199.30722140131647,
+   "rhat": 0.9992000755044739
+  },
+  "rw_base_to_proj": {
+   "diff_other_minus_samp": 827.1749861032491,
+   "boot_se": 167.774423977374,
+   "ess": 138.76973230711164,
+   "ess_frac": 0.5420692668246548
+  }
+ },
+ "rs5_base_uniform": {
+  "file": "multi_rs5_base_uniform_d2_n256_base-proj.npz",
+  "n": 256,
+  "blocks_used": 15,
+  "first_block": 2,
+  "min_nn_min": 0.734855743591247,
+  "min_nn_q01": 0.9389433825961498,
+  "min_nn_median": 2.514093330317254,
+  "base": {
+   "E_uHa_per_e": -76304.86604827316,
+   "se": 203.01545154774175,
+   "rhat_E": 0.9952997562259991,
+   "rhat_lp": 0.9690658263643133,
+   "kinetic_balance_uHa_per_e": 5827.945173911123,
+   "kinetic_balance_se": 1750.0516603541582
+  },
+  "proj": {
+   "E_uHa_per_e": -77013.86681454984,
+   "se": 269.96027619033384,
+   "rhat_E": 0.9672783771774706,
+   "rhat_lp": 0.9722637891856122,
+   "kinetic_balance_uHa_per_e": -3748.3326538614997,
+   "kinetic_balance_se": 2947.8232513268135
+  },
+  "paired_local_proj_minus_base": {
+   "mean": -709.0007662766845,
+   "se": 155.59756659398428,
+   "rhat": 0.9812931021638568
+  },
+  "rw_base_to_proj": {
+   "diff_other_minus_samp": 905.9028706157937,
+   "boot_se": 170.23482286873656,
+   "ess": 134.58607973144476,
+   "ess_frac": 0.5257268739509561
+  }
+ },
+ "combined": {
+  "proj_minus_base": {
+   "combined_diff": 1127.7769157056318,
+   "combined_se": 277.0997735528328,
+   "E_base": -76273.82582643226,
+   "se_base": 143.2313804142086,
+   "base_estimates": [
+    -76243.1,
+    -76304.9
+   ],
+   "base_ses": [
+    202.1,
+    203.0
+   ],
+   "E_state": -75146.04891072663,
+   "se_state": 237.21099503958806,
+   "state_estimates": [
+    -75023.9,
+    -75266.7
+   ],
+   "state_ses": [
+    336.5,
+    334.4
+   ],
+   "direct_diff": NaN,
+   "direct_se": Infinity,
+   "direct_base_by_start": [
+    -76243.1,
+    -76304.9
+   ],
+   "direct_state_by_start": []
+  }
+ }
+}

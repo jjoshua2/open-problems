@@ -1,0 +1,30 @@
+warm 50 acc 0.526 step 2.5 lp 21.29
+warm 60 acc 0.512 step 2.5 lp 20.59
+block 1 acc 0.521 lp 20.67 03:20:48
+done
+block 2 acc 0.524 lp 20.81 03:25:33
+block 3 acc 0.522 lp 21.27 03:25:52
+block 4 acc 0.508 lp 22.01 03:26:10
+block 5 acc 0.51 lp 21.02 03:26:37
+block 6 acc 0.516 lp 21.22 03:27:08
+done
+block 7 acc 0.514 lp 21.62 03:32:40
+block 8 acc 0.519 lp 21.44 03:32:58
+block 9 acc 0.516 lp 21.55 03:33:15
+block 10 acc 0.516 lp 21.13 03:33:34
+block 11 acc 0.511 lp 21.22 03:33:54
+done
+block 12 acc 0.513 lp 21.39 03:41:00
+block 13 acc 0.52 lp 20.94 03:41:19
+block 14 acc 0.507 lp 21.46 03:41:38
+block 15 acc 0.521 lp 21.72 03:41:56
+block 16 acc 0.52 lp 20.83 03:42:16
+block 17 acc 0.512 lp 21.71 03:42:36
+done
+block 18 acc 0.516 lp 21.6 03:42:57
+block 19 acc 0.522 lp 21.56 03:43:16
+block 20 acc 0.508 lp 21.02 03:43:35
+block 21 acc 0.507 lp 20.84 03:43:54
+block 22 acc 0.514 lp 21.32 03:44:14
+block 23 acc 0.521 lp 21.6 03:44:34
+done

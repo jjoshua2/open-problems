@@ -44,3 +44,17 @@ Slope checks done (above). VMC runs reached only block 1 before the OOM event; e
 
 ## Outcome
 Slope constraint verified exactly at both rs. rs 1 energy: projection changes the energy by -87 +- 678 uHa/e, consistent with zero and with Q-14 (no cost at 114e). Not resolved: error bar is large, starts disagree, refit missing. rs 5 energy unresolved.
+
+## Continuation 2026-12-24 03:14-03:58 ET (sequential, one sc_66 process at a time)
+VMC resumed from runs/*/ckpt.pkl with seq_vmc.sh (round robin, one process at a time, nice 19, single thread). rs 5 now has 17 blocks (base uniform, base compressed, proj uniform) and 24 blocks (proj compressed).
+log|psi| cross-start split R-hat (uniform + compressed chains together, rhat_cross.py): rs 5 base 1.041 (all blocks), 1.052 dropping blocks < 4; rs 5 proj 1.048 (all), 1.077 dropping blocks < 4. Mean radius from the centre cross-start R-hat 1.048 and 1.041.
+
+rs 5 energies so far: only the two BASELINE-sampled runs evaluated (quick_multi.py, 256 configs per run, blocks >= 2, chunk 2 to keep memory near 2 GB; chunk 16 reached 12 GB RSS and was killed by hand).
+| run | paired local proj - base (uHa/e) | reweighted proj - base (uHa/e) | ESS frac |
+|---|---|---|---|
+| base compressed | -767 +- 199 (median -554) | +827 +- 168 | 0.542 |
+| base uniform | -709 +- 155 (median -433) | +906 +- 170 | 0.526 |
+Baseline energy -76274 +- 143 uHa/e. The paired local difference and the reweighted difference have opposite signs: the local difference has heavy tails (outliers to -16 mHa/e, one projected |T_lap - T_grad| of 1.6e7 uHa/e), and the outliers carry tiny reweighting weights, so they sit where the projection is small. The projected-sampled runs are needed to decide; quick_multi.py 5 was still evaluating them at wrap-up.
+Kinetic balance (uHa/e): base +2334 +- 2252 and +5828 +- 1750; proj on base samples is dominated by outliers.
+Crowding: min nearest-neighbour distance 0.735 to 0.749 bohr, median 2.5 to 2.6 bohr; none.
+rs 1 not extended; constrained refit (refit.py) not run.
