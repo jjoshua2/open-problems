@@ -50,3 +50,7 @@ Independent VMC of the round-14 finals, uniform start: sc_38 rs 0.5 3.208265(140
 logpsi-check (verifier v1.14.3, 64 packaged configurations) passes for all three sc_38 states: max |d log|psi|| 7.1e-14 (rs 0.5), 2.0e-13 (rs 1), 2.6e-13 (rs 2); max |d phase| 0.
 
 Verifier v1.14.3 score of sc_38 rs 0.5 (seed 1, 65,536 samples) started 05:30 EST and was still running at 06:03 EST (PID 1834422, RSS about 1.05 GB), slowed by box load (load average about 19 on 8 cores). Not yet run: verifier scores of sc_38 rs 1 and 2, second verifier seed on sc_14 rs 0.8 and 0.9.
+
+## Checkpoint 2026-12-24 06:10 EST (Hubbard)
+
+Verifier v1.14.3 score of sc_38 rs 0.5 (seed 1, 65,536 samples, PID 1834422, still running, RSS about 1.05 GB): progress file `verify/score_38_0.5_seed1.progress` read `4096 65536 1920.9` at 06:02:58 EST, i.e. burn-in and compilation took about 32 min and the first 4,096 samples took 1,921 s. No score JSON yet. The box load average is about 37 on 8 cores, with six other verifier runs (sc_14 rs 0.1-0.7, other work) started 05:45-05:48 EST. At this rate the sc_38 rs 0.5 score needs several more hours. Still to run: verifier scores of sc_38 rs 1 and 2, second verifier seed on sc_14 rs 0.8 and 0.9.
