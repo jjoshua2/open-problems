@@ -1,0 +1,9 @@
+{
+ "parity_max_abs_dlogabs": 2.3092638912203256e-14,
+ "parity_signs_match": true,
+ "periodicity_max_dlogabs": 2.1316282072803006e-14,
+ "translation_max_dlogabs": 2.1316282072803006e-14,
+ "translation_signs_match": true,
+ "exchange_max_dlogabs": 7.105427357601002e-15,
+ "exchange_sign_flips": true
+}
