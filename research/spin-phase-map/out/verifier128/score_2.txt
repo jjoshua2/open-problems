@@ -1,0 +1,20 @@
+[score] Heisenberg/pyrochlore-2x2x2_128_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering; budget 65536 samples; cap 8.0 h; seed 2
+[score] burn-in 256/4096 sweeps per chain, 0.4 min
+[score] burn-in 512/4096 sweeps per chain, 0.9 min
+[score] burn-in 768/4096 sweeps per chain, 1.3 min
+[score] burn-in 1024/4096 sweeps per chain, 1.8 min
+[score] burn-in 1280/4096 sweeps per chain, 2.2 min
+[score] burn-in 1536/4096 sweeps per chain, 2.7 min
+[score] burn-in 1792/4096 sweeps per chain, 3.1 min
+[score] burn-in 2048/4096 sweeps per chain, 3.5 min
+[score] burn-in 2304/4096 sweeps per chain, 3.9 min
+[score] burn-in 2560/4096 sweeps per chain, 4.3 min
+[score] burn-in 2816/4096 sweeps per chain, 4.7 min
+[score] burn-in 3072/4096 sweeps per chain, 5.1 min
+[score] burn-in 3328/4096 sweeps per chain, 5.5 min
+[score] burn-in 3584/4096 sweeps per chain, 5.8 min
+[score] burn-in 3840/4096 sweeps per chain, 6.3 min
+[score] burn-in 4096/4096 sweeps per chain, 6.6 min
+[score] local-energy check (block 0): max |dE| 5.24e-08, pass True
+[score] 65536 samples, 70.9 min, E_total -252.240368, sigma_total 0.0174
+[score] E/site -0.49265697 +- 3.4e-05, status warn, qualified True, 65536 samples, 1.18 h
