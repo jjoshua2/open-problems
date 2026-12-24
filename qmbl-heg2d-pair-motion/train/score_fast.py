@@ -1,7 +1,7 @@
 """The verifier's own evaluate() for the electron gas (its sampler, gates and statistics, unmodified files), with two
 changes: (1) inside collect() the local energy comes from our hand-written forward Laplacian instead of the generic one, in
-double precision and compiled (engine.py; without it model.py's), checked against the verifier's own on 64 of the
-recorded samples, (2) finished energy blocks and sampler states are saved so a killed run resumes. score_fast.py STATE_PARAMS.npz SEED OUT.json [second] [min_samples]
+double precision and compiled (engine.py; without it model.py's), checked against the verifier's own on 8 to 64 of
+the recorded samples, (2) finished energy blocks and sampler states are saved so a killed run resumes. score_fast.py STATE_PARAMS.npz SEED OUT.json [second] [min_samples]
 """
 
 import os, sys
@@ -197,7 +197,8 @@ card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms
 # the generic path of the verifier on recorded samples
 cell = CT.cell_from_instance(inst)
 el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f1(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
-k = kept[:: max(1, len(kept) // 64)]
+some = max(8, 4 * round(16 * min(1, 26 / c.n) ** 2))  # 64 at 26 electrons; the generic one takes seconds per sample and grows like the cube of the size
+k = kept[:: max(1, len(kept) // some)]
 x = np.concatenate([a for a, _ in k])
 e = np.concatenate([b for _, b in k])
 d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
