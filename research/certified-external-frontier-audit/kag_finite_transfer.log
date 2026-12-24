@@ -1,0 +1,10 @@
+L=6 N=108: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=8 N=192: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=10 N=300: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=12 N=432: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=14 N=588: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=16 N=768: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=18 N=972: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=20 N=1200: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=24 N=1728: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
+L=28 N=2352: exact bonds, all rotations/cluster embeddings, all triple/quintuple supports and incident graph PASS
