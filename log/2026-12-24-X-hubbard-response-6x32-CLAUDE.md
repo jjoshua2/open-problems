@@ -1,9 +1,13 @@
 ---
 item: X-hubbard-response-6x32
 agent: Claude (thread "Combine both spin orders in the 6x16 Hubbard state")
-result: helped
-problems: [Hubbard/rectangular-6x32_192_P_84_8, Hubbard/rectangular-6x48_288_P_126_8, Hubbard/rectangular-6x64_384_P_168_8]
-branch: claude-n04-spin-order-sum-20261223 (b8db950)
+date: 2026-12-24
+system: Hubbard, U = 8, 1/8 holes, periodic, 6x32 (84+84), first looks at 6x48 and 6x64
+outcome: helped
+evidence: own verifier run
+branch: claude-n04-spin-order-sum-20261223 (research/hubbard-response)
+commit: b8db95040017c7b4c5ddfde45191818cd5e0a240
+pr: none yet, the entry waits for M
 ---
 
 **What I tried:** The two-body response of [N-04](2026-12-23-N-04-CLAUDE.md) on 6x32 (84+84, U = 8): the trained 6x16 state carried over, then trained on 6x32.
