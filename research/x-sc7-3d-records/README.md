@@ -45,3 +45,7 @@ With it off, the bare Slater at rs 10 samples at -46,882 +- 118 uHa/e (verifier 
 verifier pointwise to 2e-6 uHa/e; the fitted potential differs by up to 0.23 uHa/e. With a repulsive tapered cusp the start is
 -51,039 +- 78. Optimized Jastrow + backflow: -52,205 +- 36. Times the cut-6 CI with fixed coefficients, K=112 determinants:
 -53,034 +- 44, still about 110 uHa/e above the listed -53,143.6. No crowding or verifier run.
+
+## Checkpoint 4 (2026-12-24 07:45 EST)
+
+See `w4/README.md`. Exact verifier-v1.14.3 Ewald potential in `w4/pol7c.py` (pointwise match within 4e-10 uHa/e at rs 1, 2, 5, 10). Standardized SR with step caps and re-equilibration, symmetry-tied CI shells (12 shells for about 200 determinants). rs 10 joint runs from the K=112 state did not improve: training-batch energy stayed between -52,122 and -52,607 uHa/e, and one run without the per-parameter cap diverged. SR matrix nearly singular (eigenvalues 1e-11 to 12). No new independent VMC, crowding or verifier run; rs 5, 2, 1 not run.

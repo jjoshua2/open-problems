@@ -1,0 +1,5 @@
+potential difference (fitted label is historical: pol7c uses exact verifier Ewald), max |pol7c - verifier v1.14.3| in uHa/e, 512 configs incl. crowded:
+rs 1: 2.54e-10
+rs 2: 6.34e-11
+rs 5: 3.82e-10
+rs 10: 2.32e-10
