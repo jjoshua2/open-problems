@@ -231,6 +231,12 @@ void setspeed(const double*s){memcpy(S.sb,s,12*8);}
 double cell(){return S.L;}
 // exact log psi'(T(x)), log|J|, y
 double logpsi(const double*x,double*y,double*lj){Work w(S.np);Det D;bool ok;double c=core(x,nullptr,w,D,0,nullptr,ok);if(!forward(x,y,*lj,w,true)){*lj=BAD;}return c-Usum(x)+Usum(y);}
+void maps(int m,int rep,const double*X,double*Y){ // Y = T applied rep times, no Jacobian
+#pragma omp parallel for
+ for(int i=0;i<m;i++){Work w(S.np);double lj;V a(X+(size_t)i*S.d2,X+(size_t)(i+1)*S.d2),b(S.d2);for(int r=0;r<rep;r++){forward(a.data(),b.data(),lj,w,false);a=b;}memcpy(Y+(size_t)i*S.d2,a.data(),8*S.d2);}}
+void logpsis(int m,const double*X,double*o){ // log psi of the layer state at pre-image X, as logpsi, without the Jacobian
+#pragma omp parallel for
+ for(int i=0;i<m;i++){Work w(S.np);Det D;bool ok;const double*x=X+(size_t)i*S.d2;V y(S.d2);double lj;double c=core(x,nullptr,w,D,0,nullptr,ok);forward(x,y.data(),lj,w,false);o[i]=c-Usum(x)+Usum(y.data());}}
 double coregrad(const double*x,double*g,double jac){Work w(S.np);Det D;bool ok;return core(x,g,w,D,jac,nullptr,ok);}
 // HMC in x with the surrogate force and an exact accept step. W walkers. lp holds 2 log psi' + log J.
 void hmc(int W,double*X,double*lp,int ntraj,int nleap,double eps,uint64_t seed,double*stat){
