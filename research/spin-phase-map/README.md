@@ -178,6 +178,26 @@ What did not help:
 
 No expectation was written down before these fits. The band condition is the usual mean-field constraint. We did not search the literature for its use as a way to copy states between boxes.
 
+## Result 8: adding up the versions of one state lowers the energy by about 0.0009 per site
+
+At 128 sites the single pair state has a floor: fits that start from the 256-site state, from the 432-site state and from the old 128-site state all end at -0.4847. Random kicks, more starts and a 32-site repeat don't go lower.
+
+The fitted state keeps the hexagon bond order but breaks the order's own symmetry a little. Eight operations keep the pattern (mirrors and rotations, cubic translations left out), and the eight versions of the state overlap by 0.98 (three of them) and 0.82 (four). Their sum has the full symmetry of the pattern and a lower energy. Summing versions is standard practice (symmetry projection, used in the published mVMC work). Here the local-energy factor is built from the *sum's* own local energy.
+
+Direct sampling, factor at t = 0.2, listed values as in result 7:
+
+| Sites | One version | Eight versions | Gain | Listed |
+|---|---:|---:|---:|---:|
+| 128 | -0.49028(5) | -0.49118(4) | 0.0009(1) | -0.49229 |
+| 256 | -0.48917(4) | -0.49004(7) | 0.0009(1) | -0.48558 |
+
+Without the factor the gain at 128 sites is larger, 0.0022(1), so half of it overlaps with what the factor does. The cost per sample is about eight times higher.
+
+- **Different bond orders don't add up.** Copies of the state under other lattice symmetries, which move or turn the pattern, overlap by 0.02 or less at 128 sites (380 random operations out of 1536). A first check of this used the determinant without the sign of the spin amplitude, which is right for the eight operations but not for all others. The number here has the sign.
+- **Fitting the state for the sum** (`mixfit.py`) lowers the sum to about -0.488, but with the factor it gives -0.49119(22), no better than the sum of the old state.
+- **Drift:** the 256-site run moves from -0.4903 to -0.4899 over its four quarters, about two standard errors. Repeat it with a longer warm-up before relying on the last digit.
+- **Check:** `runmix.py test` compares amplitudes, local energies and sampled energies with plain sums over all 252 configurations of a 10-site ring, with and without the factor.
+
 ## What failed
 
 - **Triangular J1-J2 with pair states (36 sites):** the fitted state is about 9% too high in energy and gives the wrong phase at J2 = 0. The method can't rescue a poor state.
@@ -190,6 +210,6 @@ Known: the bound `w` (Feynman's single-mode approximation), using bound crossing
 
 ## Files
 
-`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `symfit.py`, `signsearch.py`, `signs_all.py`, `pattern_symmetry.py` (fits at 128 sites), `carry.py`, `bandcarry.py`, `nearfit.py` (copy and refine), `compact.py`, `bandfit.py`: result 7, with states `c128_12`, `f256_12` and `n432_12`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
+`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `symfit.py`, `signsearch.py`, `signs_all.py`, `pattern_symmetry.py` (fits at 128 sites), `carry.py`, `bandcarry.py`, `nearfit.py` (copy and refine), `compact.py`, `bandfit.py`: result 7, with states `c128_12`, `f256_12` and `n432_12`. `mixed.cpp`, `runmix.py`, `mixfit.py`, `mix.py`: result 8, with state `e128_1`; the eight operations are stored as `versions` in `e128_1`, `f256_12` and `n432_12`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
 
-Build: `g++ -O3 -march=native -fopenmp -shared -fPIC -o libed.so ed.cpp`, and `g++ -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o libsoft.so soft.cpp`.
+Build: `g++ -O3 -march=native -fopenmp -shared -fPIC -o libed.so ed.cpp`, and `g++ -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o libsoft.so soft.cpp`. Result 8 needs `pair.cpp` of `research/lattice-energy-factor`; the build line is at the top of `mixfit.py`.
