@@ -1,0 +1,174 @@
+26@4.5-55 ready at rs 4.8 [13 s]
+42@4.5-55 ready at rs 29.5 [45 s]
+58@4.5-55 ready at rs 14.4 [111 s]
+90@4.5-55 ready at rs 8.7 [300 s]
+first force and curvature [557 s]
+   curvature lifted
+   curvature lifted
+0 lr 0.300 still 561.33  26@4.6 -160413.4(64.5) calm 48 way 0.14  42@29.5 -32472.1(0.9) calm 37 way 0.05  58@13.7 -65060.4(2.9) calm 38 way 0.08  90@8.9 -94553.2(9.1) calm 52 way 0.28  [590 s: 31, 2]
+   curvature lifted
+   curvature lifted
+1 lr 0.300 still 233.78  26@5.5 -139077.4(27.8) calm 46 way 0.06  42@36.1 -26938.9(0.7) calm 40 way 0.16  58@12.8 -69164.5(3.3) calm 38 way 0.13  90@10.5 -81685.4(6.1) calm 50 way 0.23  [626 s: 32, 3]
+   curvature lifted
+   curvature lifted
+2 lr 0.300 still 104.84  26@5.7 -135088.2(23.2) calm 44 way 0.05  42@42.1 -23288.1(0.6) calm 39 way 0.12  58@11.7 -74759.9(3.9) calm 40 way 0.10  90@13.2 -67135.8(3.9) calm 48 way 0.14  [660 s: 32, 3]
+   curvature lifted
+   curvature lifted
+3 lr 0.300 still 67.23  26@6.6 -121347.4(15.7) calm 46 way 0.05  42@47.5 -20808.9(0.5) calm 37 way 0.38  58@9.8 -86938.1(5.5) calm 39 way 0.08  90@13.6 -65451.7(3.6) calm 47 way 0.09  [694 s: 31, 3]
+   curvature lifted
+   curvature lifted
+4 lr 0.283 still 59.17  26@7.8 -105617.9(11.7) calm 55 way 0.03  42@50.0 -19818.5(0.5) calm 34 way 0.53  58@8.8 -95131.3(6.8) calm 40 way 0.11  90@15.3 -59025.1(2.5) calm 39 way 0.08  [729 s: 32, 3]
+   curvature lifted
+   curvature lifted
+5 lr 0.300 still 44.73  26@8.8 -95156.9(9.3) calm 60 way 0.03  42@49.4 -20038.7(0.5) calm 32 way 0.23  58@7.5 -108767.4(9.4) calm 37 way 0.10  90@19.5 -47463.8(1.6) calm 37 way 0.10  [763 s: 32, 3]
+   curvature lifted
+   curvature lifted
+6 lr 0.300 still 42.81  26@10.4 -82721.0(6.5) calm 57 way 0.03  42@41.7 -23537.0(0.6) calm 38 way 0.09  58@6.2 -126160.4(14.8) calm 35 way 0.21  90@20.3 -45703.2(1.4) calm 35 way 0.12  [796 s: 30, 3]
+   curvature lifted
+   curvature lifted
+7 lr 0.300 still 43.44  26@11.3 -77211.4(5.8) calm 59 way 0.03  42@36.9 -26354.2(0.6) calm 32 way 0.10  58@5.9 -132150.0(16.2) calm 31 way 0.10  90@26.4 -35994.4(0.9) calm 34 way 0.20  [832 s: 33, 3]
+   curvature lifted
+   curvature lifted
+8 lr 0.300 still 85.01  26@12.9 -68971.4(4.8) calm 62 way 0.05  42@32.0 -30112.1(0.8) calm 37 way 0.05  58@4.9 -151033.9(30.2) calm 29 way 0.31  90@28.5 -33516.7(0.8) calm 31 way 0.16  [870 s: 35, 3]
+   curvature lifted
+   curvature lifted
+9 lr 0.300 still 86.00  26@15.6 -58000.6(3.5) calm 59 way 0.06  42@27.9 -34179.2(1.0) calm 38 way 0.04  58@4.8 -153725.2(29.9) calm 26 way 0.23  90@32.8 -29412.0(0.7) calm 33 way 0.15  [905 s: 32, 3]
+   curvature lifted
+   curvature lifted
+10 lr 0.300 still 57.08  26@18.9 -48867.9(2.6) calm 64 way 0.11  42@24.2 -39006.0(1.2) calm 38 way 0.09  58@5.3 -143586.7(20.7) calm 27 way 0.11  90@38.0 -25641.4(0.5) calm 30 way 0.17  [941 s: 34, 3]
+   curvature lifted
+   curvature lifted
+11 lr 0.300 still 41.00  26@20.2 -45980.1(2.3) calm 58 way 0.11  42@21.1 -44208.9(1.5) calm 40 way 0.09  58@6.6 -121465.0(11.2) calm 30 way 0.07  90@42.2 -23232.2(0.4) calm 27 way 0.28  [978 s: 34, 3]
+   curvature lifted
+12 lr 0.300 still 46.48  26@24.8 -38153.8(1.8) calm 60 way 0.20  42@17.5 -52413.3(2.2) calm 44 way 0.07  58@7.5 -108842.1(8.4) calm 34 way 0.07  90@52.0 -19106.1(0.4) calm 26 way 0.38  [1013 s: 33, 2]
+   curvature lifted
+   curvature lifted
+13 lr 0.300 still 36.17  26@25.6 -37057.7(1.6) calm 56 way 0.08  42@17.3 -52923.5(2.2) calm 43 way 0.06  58@8.5 -98218.9(6.3) calm 34 way 0.08  90@52.6 -18874.3(0.3) calm 22 way 0.48  [1047 s: 31, 3]
+   curvature lifted
+14 lr 0.300 still 26.26  26@31.2 -30845.4(1.2) calm 54 way 0.05  42@13.4 -66618.6(3.4) calm 44 way 0.05  58@9.6 -88798.9(5.3) calm 37 way 0.05  90@47.2 -20918.4(0.3) calm 23 way 0.21  [1080 s: 32, 2]
+   curvature lifted
+15 lr 0.300 still 21.24  26@37.5 -25993.9(0.9) calm 52 way 0.21  42@12.2 -72371.5(3.6) calm 40 way 0.04  58@10.7 -80741.0(4.4) calm 38 way 0.05  90@38.1 -25576.2(0.4) calm 23 way 0.17  [1113 s: 31, 2]
+   curvature lifted
+   curvature lifted
+16 lr 0.300 still 13.74  26@39.4 -24807.4(0.8) calm 46 way 0.07  42@11.1 -78136.0(4.5) calm 41 way 0.03  58@13.2 -67100.5(3.1) calm 40 way 0.05  90@32.6 -29572.9(0.5) calm 25 way 0.04  [1148 s: 32, 3]
+   curvature lifted
+   curvature lifted
+17 lr 0.300 still 17.26  26@45.3 -21783.9(0.7) calm 44 way 0.39  42@9.4 -90227.7(5.6) calm 38 way 0.02  58@14.1 -63629.3(2.7) calm 38 way 0.07  90@29.4 -32618.7(0.6) calm 26 way 0.10  [1184 s: 33, 3]
+   curvature lifted
+   curvature lifted
+18 lr 0.264 still 16.74  26@53.4 -18634.5(0.5) calm 41 way 0.57  42@8.4 -99192.8(6.7) calm 36 way 0.03  58@16.4 -55461.2(2.3) calm 42 way 0.06  90@28.1 -33982.4(0.7) calm 27 way 0.06  [1220 s: 34, 3]
+   curvature lifted
+   curvature lifted
+19 lr 0.300 still 12.85  26@51.2 -19399.1(0.5) calm 38 way 0.19  42@7.5 -108769.7(7.9) calm 33 way 0.04  58@19.8 -46813.5(1.5) calm 36 way 0.06  90@21.6 -43194.9(1.1) calm 29 way 0.07  [1254 s: 31, 3]
+   curvature lifted
+   curvature lifted
+20 lr 0.300 still 14.19  26@41.6 -23591.9(0.7) calm 45 way 0.08  42@6.2 -128378.2(13.2) calm 29 way 0.06  58@22.0 -42458.8(1.4) calm 39 way 0.03  90@19.7 -46944.5(1.3) calm 31 way 0.04  [1288 s: 32, 3]
+   curvature lifted
+   curvature lifted
+21 lr 0.300 still 24.21  26@34.9 -27845.1(0.9) calm 49 way 0.05  42@5.1 -149595.3(22.7) calm 24 way 0.10  58@24.6 -38440.9(1.2) calm 38 way 0.07  90@18.4 -49983.0(1.6) calm 33 way 0.09  [1321 s: 30, 3]
+   curvature lifted
+   curvature lifted
+22 lr 0.300 still 32.17  26@31.4 -30700.4(1.2) calm 54 way 0.06  42@4.9 -154037.5(22.7) calm 21 way 0.17  58@29.0 -32975.1(0.8) calm 33 way 0.05  90@14.3 -62784.6(2.4) calm 34 way 0.08  [1356 s: 33, 3]
+   curvature lifted
+   curvature lifted
+23 lr 0.300 still 33.97  26@26.5 -35879.4(1.5) calm 57 way 0.05  42@5.0 -150951.4(22.2) calm 24 way 0.08  58@32.3 -29868.3(0.7) calm 32 way 0.11  90@14.0 -64042.9(2.6) calm 35 way 0.18  [1389 s: 30, 3]
+   curvature lifted
+   curvature lifted
+24 lr 0.300 still 35.97  26@22.7 -41456.0(1.8) calm 54 way 0.02  42@5.9 -132996.4(14.5) calm 27 way 0.04  58@41.3 -23718.2(0.5) calm 30 way 0.29  90@11.2 -77666.9(4.1) calm 38 way 0.18  [1422 s: 30, 3]
+   curvature lifted
+   curvature lifted
+25 lr 0.300 still 39.57  26@21.5 -43583.4(2.0) calm 54 way 0.12  42@6.5 -122329.0(10.0) calm 26 way 0.04  58@46.3 -21299.2(0.4) calm 30 way 0.28  90@9.8 -87020.9(5.3) calm 38 way 0.21  [1455 s: 30, 2]
+   curvature lifted
+   curvature lifted
+26 lr 0.153 still 53.59  26@17.4 -52753.0(2.9) calm 58 way 0.06  42@7.5 -109245.3(7.8) calm 31 way 0.09  58@51.0 -19465.0(0.4) calm 27 way 0.98  90@8.9 -94580.0(6.1) calm 36 way 0.18  [1486 s: 29, 2]
+   curvature lifted
+   curvature lifted
+27 lr 0.238 still 74.30  26@14.9 -60493.2(3.8) calm 61 way 0.19  42@9.1 -93056.1(6.2) calm 39 way 0.15  58@52.0 -19106.5(0.3) calm 25 way 0.63  90@7.8 -105669.1(8.9) calm 38 way 0.41  [1518 s: 29, 3]
+   curvature lifted
+28 lr 0.300 still 122.74  26@13.3 -67064.4(4.5) calm 61 way 0.18  42@10.0 -85756.6(5.0) calm 38 way 0.11  58@46.2 -21362.0(0.4) calm 27 way 0.41  90@6.5 -122355.6(14.1) calm 36 way 0.49  [1554 s: 34, 2]
+   curvature lifted
+29 lr 0.300 still 141.65  26@12.7 -69701.7(4.8) calm 58 way 0.06  42@12.3 -71800.2(3.6) calm 40 way 0.06  58@36.5 -26650.1(0.6) calm 31 way 0.21  90@5.9 -131992.4(17.5) calm 33 way 0.49  [1587 s: 31, 2]
+   curvature lifted
+30 lr 0.154 still 342.41  26@10.9 -79843.8(6.2) calm 56 way 0.16  42@13.4 -66418.3(3.3) calm 42 way 0.08  58@32.0 -30116.7(0.6) calm 30 way 0.18  90@4.9 -151281.0(28.0) calm 26 way 0.97  [1619 s: 30, 2]
+31 back by 5 steps (90@4.5-55), steps now at most 0.105
+   curvature lifted
+32 lr 0.154 still 315.30  26@8.1 -102615.7(11.0) calm 57 way 0.30  42@17.0 -53755.7(2.3) calm 46 way 0.11  58@25.8 -36725.2(0.9) calm 32 way 0.10  90@5.2 -145735.3(25.5) calm 29 way 0.68  [1830 s: 29, 2]
+   curvature lifted
+33 lr 0.159 still 357.01  26@6.9 -116106.1(16.5) calm 57 way 0.20  42@20.2 -46027.1(1.7) calm 40 way 0.05  58@21.4 -43671.5(1.3) calm 34 way 0.08  90@6.3 -125146.4(15.1) calm 35 way 0.66  [1924 s: 63, 31]
+   curvature lifted
+34 lr 0.161 still 343.17  26@5.9 -132722.6(18.5) calm 37 way 0.11  42@22.7 -41370.8(1.4) calm 41 way 0.10  58@18.4 -49912.3(1.7) calm 38 way 0.08  90@7.0 -114335.4(12.5) calm 41 way 0.65  [2012 s: 85, 3]
+   curvature lifted
+35 lr 0.183 still 302.04  26@5.4 -141516.4(22.3) calm 33 way 0.11  42@25.6 -37014.1(1.1) calm 39 way 0.08  58@17.1 -53488.8(2.0) calm 39 way 0.17  90@8.0 -102697.0(10.4) calm 48 way 0.57  [2048 s: 34, 3]
+   curvature lifted
+36 lr 0.210 still 234.17  26@4.7 -158143.3(37.5) calm 32 way 0.20  42@30.7 -31339.9(0.8) calm 36 way 0.07  58@14.4 -62292.6(2.7) calm 39 way 0.13  90@9.3 -91088.3(7.9) calm 50 way 0.33  [2086 s: 36, 2]
+   curvature lifted
+37 lr 0.210 still 132.69  26@5.5 -139524.5(21.0) calm 35 way 0.08  42@33.8 -28663.2(0.7) calm 37 way 0.10  58@12.2 -72254.4(3.8) calm 40 way 0.14  90@11.1 -78236.3(4.8) calm 43 way 0.22  [2123 s: 34, 2]
+   curvature lifted
+38 lr 0.210 still 71.75  26@6.2 -127842.5(16.6) calm 40 way 0.05  42@42.1 -23329.2(0.6) calm 36 way 0.21  58@11.2 -77558.2(4.4) calm 41 way 0.11  90@11.8 -74089.3(4.1) calm 42 way 0.14  [2159 s: 34, 2]
+   curvature lifted
+39 lr 0.210 still 58.57  26@6.8 -117707.6(13.8) calm 45 way 0.05  42@43.5 -22606.5(0.6) calm 35 way 0.24  58@9.2 -91471.9(6.9) calm 44 way 0.13  90@14.0 -63884.6(2.6) calm 35 way 0.13  [2193 s: 32, 2]
+   curvature lifted
+40 lr 0.210 still 51.90  26@7.4 -110919.5(12.0) calm 48 way 0.04  42@50.4 -19672.4(0.5) calm 33 way 0.22  58@8.5 -98325.6(7.7) calm 41 way 0.15  90@15.9 -56907.7(2.2) calm 37 way 0.15  [2230 s: 35, 2]
+   curvature lifted
+41 lr 0.210 still 47.99  26@8.6 -97661.5(9.1) calm 54 way 0.04  42@46.3 -21323.7(0.4) calm 29 way 0.16  58@7.7 -106148.1(8.9) calm 38 way 0.18  90@19.8 -46796.8(1.5) calm 34 way 0.12  [2269 s: 36, 2]
+   curvature lifted
+42 lr 0.210 still 62.60  26@9.9 -86393.7(7.6) calm 60 way 0.08  42@43.4 -22647.2(0.5) calm 31 way 0.11  58@6.2 -127705.2(13.9) calm 31 way 0.33  90@22.5 -41619.5(1.1) calm 33 way 0.12  [2306 s: 35, 2]
+   curvature lifted
+43 lr 0.210 still 58.24  26@12.3 -71749.1(5.4) calm 62 way 0.05  42@36.0 -26965.4(0.6) calm 34 way 0.06  58@5.4 -142266.0(17.4) calm 24 way 0.20  90@23.7 -39777.0(1.0) calm 31 way 0.11  [2340 s: 32, 2]
+   curvature lifted
+44 lr 0.210 still 57.91  26@13.7 -65363.9(4.3) calm 60 way 0.03  42@31.4 -30706.1(0.9) calm 42 way 0.06  58@5.1 -147656.7(19.8) calm 22 way 0.20  90@29.9 -32071.4(0.7) calm 32 way 0.09  [2373 s: 31, 2]
+   curvature lifted
+45 lr 0.210 still 54.15  26@15.8 -57502.2(3.4) calm 61 way 0.06  42@29.1 -32929.2(0.9) calm 39 way 0.05  58@4.9 -151646.8(21.2) calm 20 way 0.16  90@33.8 -28611.3(0.6) calm 29 way 0.11  [2407 s: 32, 2]
+   curvature lifted
+46 lr 0.210 still 46.41  26@17.1 -53641.3(2.9) calm 58 way 0.05  42@23.6 -39859.9(1.2) calm 37 way 0.05  58@5.2 -145306.1(18.3) calm 23 way 0.20  90@39.6 -24654.4(0.4) calm 26 way 0.22  [2443 s: 33, 2]
+   curvature lifted
+47 lr 0.210 still 35.18  26@21.0 -44479.9(2.2) calm 58 way 0.04  42@22.7 -41381.1(1.4) calm 40 way 0.05  58@6.7 -119283.7(10.2) calm 30 way 0.12  90@40.3 -24289.9(0.4) calm 26 way 0.33  [2476 s: 31, 2]
+   curvature lifted
+48 lr 0.210 still 36.15  26@24.3 -38934.3(1.8) calm 61 way 0.09  42@18.7 -49237.7(1.8) calm 39 way 0.06  58@7.8 -105036.5(7.8) calm 36 way 0.06  90@51.4 -19312.1(0.3) calm 23 way 0.47  [2510 s: 31, 2]
+   curvature lifted
+49 lr 0.210 still 32.36  26@26.1 -36461.5(1.5) calm 54 way 0.04  42@16.0 -56792.6(2.5) calm 45 way 0.05  58@8.6 -96885.0(6.4) calm 36 way 0.06  90@54.6 -18215.6(0.3) calm 22 way 0.44  [2546 s: 34, 3]
+   curvature lifted
+50 lr 0.210 still 22.72  26@30.8 -31205.5(1.1) calm 50 way 0.12  42@15.0 -60207.0(2.6) calm 39 way 0.04  58@9.1 -92579.1(5.8) calm 36 way 0.04  90@48.9 -20220.9(0.3) calm 20 way 0.29  [2583 s: 34, 2]
+   curvature lifted
+51 lr 0.210 still 17.68  26@38.5 -25360.4(0.9) calm 52 way 0.13  42@13.0 -68399.0(3.2) calm 40 way 0.02  58@11.7 -74460.6(3.8) calm 39 way 0.04  90@40.5 -24147.3(0.4) calm 23 way 0.15  [2617 s: 33, 2]
+   curvature lifted
+52 lr 0.210 still 17.90  26@39.2 -24947.7(0.8) calm 47 way 0.25  42@10.8 -80112.2(4.2) calm 37 way 0.03  58@13.3 -66793.5(2.9) calm 39 way 0.04  90@35.6 -27274.1(0.5) calm 25 way 0.19  [2654 s: 34, 2]
+   curvature lifted
+53 lr 0.210 still 15.77  26@48.8 -20290.0(0.6) calm 40 way 0.39  42@9.7 -88178.7(5.3) calm 38 way 0.02  58@14.4 -62411.3(2.5) calm 36 way 0.05  90@30.1 -31862.1(0.6) calm 25 way 0.14  [2691 s: 35, 3]
+   curvature lifted
+54 lr 0.202 still 16.60  26@52.9 -18802.3(0.5) calm 37 way 0.52  42@7.6 -107767.4(7.8) calm 34 way 0.03  58@16.4 -55407.8(2.2) calm 40 way 0.07  90@25.0 -37893.2(0.8) calm 28 way 0.14  [2729 s: 35, 3]
+   curvature lifted
+55 lr 0.210 still 11.70  26@47.1 -20979.5(0.6) calm 38 way 0.10  42@6.8 -117808.5(9.5) calm 29 way 0.08  58@19.4 -47576.1(1.5) calm 36 way 0.06  90@22.6 -41537.3(1.1) calm 31 way 0.08  [2764 s: 33, 2]
+   curvature lifted
+56 lr 0.210 still 12.89  26@40.9 -23954.5(0.7) calm 40 way 0.15  42@6.1 -128857.0(12.2) calm 28 way 0.10  58@21.8 -42879.5(1.3) calm 36 way 0.06  90@21.4 -43623.9(1.1) calm 30 way 0.08  [2800 s: 33, 2]
+   curvature lifted
+57 lr 0.210 still 19.67  26@35.0 -27753.4(0.9) calm 48 way 0.22  42@5.4 -142832.3(14.6) calm 20 way 0.08  58@23.9 -39410.3(1.1) calm 35 way 0.11  90@17.7 -51834.8(1.6) calm 31 way 0.10  [2835 s: 33, 2]
+   curvature lifted
+58 lr 0.210 still 23.64  26@31.8 -30312.0(1.0) calm 46 way 0.14  42@4.5 -162031.1(24.1) calm 17 way 0.08  58@30.6 -31418.6(0.8) calm 35 way 0.14  90@15.4 -58529.7(2.0) calm 32 way 0.08  [2872 s: 35, 2]
+   curvature lifted
+59 lr 0.210 still 23.89  26@28.4 -33686.0(1.3) calm 52 way 0.06  42@4.9 -153449.0(16.8) calm 16 way 0.08  58@33.0 -29282.3(0.7) calm 35 way 0.07  90@14.1 -63427.4(2.3) calm 31 way 0.09  [2908 s: 33, 2]
+   curvature lifted
+60 lr 0.210 still 26.03  26@23.7 -39814.3(1.8) calm 59 way 0.12  42@5.4 -143030.8(14.8) calm 20 way 0.04  58@38.0 -25640.7(0.6) calm 32 way 0.16  90@12.3 -71528.5(2.9) calm 32 way 0.11  [2946 s: 36, 2]
+   curvature lifted
+61 lr 0.210 still 36.09  26@19.9 -46682.7(2.4) calm 60 way 0.21  42@6.5 -122868.1(10.2) calm 28 way 0.05  58@44.7 -22023.5(0.5) calm 30 way 0.18  90@10.6 -81447.7(4.2) calm 34 way 0.12  [2984 s: 35, 2]
+   curvature lifted
+62 lr 0.210 still 42.65  26@17.8 -51685.8(2.6) calm 56 way 0.13  42@7.6 -108291.2(6.8) calm 27 way 0.04  58@50.9 -19478.7(0.4) calm 25 way 0.28  90@8.8 -95287.0(6.1) calm 35 way 0.20  [3020 s: 34, 2]
+   curvature lifted
+63 lr 0.210 still 50.07  26@16.4 -55612.9(3.0) calm 58 way 0.03  42@8.5 -98832.3(6.3) calm 33 way 0.05  58@52.7 -18859.2(0.3) calm 23 way 0.41  90@7.3 -111412.8(9.6) calm 35 way 0.23  [3059 s: 36, 3]
+   curvature lifted
+64 lr 0.210 still 81.10  26@13.7 -65379.2(4.5) calm 62 way 0.06  42@10.6 -81463.8(4.5) calm 39 way 0.05  58@45.9 -21479.3(0.4) calm 26 way 0.19  90@6.7 -119556.1(11.7) calm 33 way 0.39  [3094 s: 33, 2]
+   curvature lifted
+65 lr 0.189 still 134.59  26@11.3 -77286.2(5.8) calm 57 way 0.05  42@11.1 -78134.8(4.3) calm 40 way 0.05  58@41.1 -23839.4(0.4) calm 27 way 0.19  90@5.8 -133740.2(16.5) calm 29 way 0.56  [3131 s: 34, 2]
+   curvature lifted
+66 lr 0.169 still 211.11  26@10.5 -82210.0(6.8) calm 60 way 0.09  42@13.1 -67638.9(3.4) calm 44 way 0.08  58@35.8 -27144.8(0.6) calm 29 way 0.11  90@4.8 -153037.7(23.9) calm 21 way 0.62  [3167 s: 34, 2]
+   curvature lifted
+67 lr 0.210 still 215.73  26@9.4 -90645.5(8.0) calm 56 way 0.05  42@15.5 -58399.2(2.5) calm 41 way 0.07  58@28.0 -34070.7(0.8) calm 31 way 0.38  90@4.8 -154876.9(23.5) calm 19 way 0.32  [3204 s: 34, 2]
+   curvature lifted
+   curvature lifted
+68 lr 0.210 still 185.13  26@8.0 -103530.0(10.0) calm 48 way 0.08  42@16.7 -54555.7(2.3) calm 43 way 0.13  58@24.0 -39258.9(1.0) calm 32 way 0.30  90@5.5 -138574.8(18.1) calm 27 way 0.35  [3243 s: 36, 3]
+   curvature lifted
+69 lr 0.198 still 246.31  26@7.0 -115109.1(13.5) calm 47 way 0.18  42@18.8 -49125.7(1.8) calm 39 way 0.13  58@22.7 -41385.6(1.2) calm 34 way 0.22  90@5.8 -133448.2(17.0) calm 30 way 0.53  [3281 s: 36, 2]
+   curvature lifted
+70 lr 0.150 still 272.26  26@5.7 -136094.5(19.7) calm 35 way 0.09  42@24.2 -38950.6(1.3) calm 41 way 0.12  58@18.9 -48826.8(1.6) calm 36 way 0.16  90@7.0 -115591.5(13.5) calm 43 way 0.70  [3319 s: 36, 3]
+   curvature lifted
+71 lr 0.210 still 215.41  26@4.9 -152851.5(27.9) calm 27 way 0.18  42@27.3 -34867.0(1.0) calm 38 way 0.21  58@17.2 -53146.8(2.0) calm 38 way 0.07  90@8.3 -99924.2(9.2) calm 46 way 0.29  [3358 s: 36, 2]

@@ -175,7 +175,7 @@ if __name__ == "__main__":
     print("first force and curvature [%.0f s]" % (time.time() - T0), flush=True)
     hist = z["hist"].tolist() if more else []
     past, clip, share = [], CLIP, SHARE
-    calm = lambda s: s.sd / s.N * (s.rs / 30) ** 1.6  # noqa: E731  spread of the energy, about the same at every density
+    calm = lambda s: s.sd / s.N * (s.rs / 30) ** 1.6 / (1 + (5.7 / s.rs) ** 4 + (s.rs / 62) ** 3)  # noqa: E731  spread of the energy, about the same at every density from rs 4.5 to 55
 
     def save_(it):
         np.savez(out + ".tmp.npz", Q=avg, last=Q, avg=avg, navg=navg, it=it, bracket=law.bracket, hist=np.array(hist), cells=np.array([s.name for s in cells]), **{n + str(i): getattr(s, n) for i, s in enumerate(cells) for n in ("x", "mc", "rs")})

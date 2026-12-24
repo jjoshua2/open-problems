@@ -5,7 +5,8 @@ A cell's numbers are linear in the shared ones: theta(N, rs) = B_c (sum_b phi_b(
 - what enters the exponent goes like sqrt(rs), the contact term is exact;
 - waves are functions of |k| rs, given at knots.  Waves carry what the shorter cut takes from the radial functions, in the pair function and in the backflow;
 - lifts are the 12 numbers of state.law, the same at every size;
-- the sum over pairs is counted from its mean, so that its weights mean the same at every size (`Law.bracket`).
+- the sum over pairs is counted from its mean, so that its weights mean the same at every size (`Law.bracket`).  An error of this mean is multiplied by N and can turn the sign of the factor, so energy.py
+  measures it in the cell at hand.
 What is not known is phi: 1, s, s^2 with s = log(rs / 30) for the pair functions, waves and all outputs of the networks, and 1, s for the inner weights of the networks.
 Law(bracket, sizes=True) adds v = 42 / N - 1 to the first group.  It fits the trained sizes and spoils larger ones, so it is off."""
 
@@ -101,13 +102,14 @@ class Law:
         t = np.log(rs / RS0)
         return np.array([1, t, t * t, N0 / N - 1])[s.phi]
 
-    def cell(s, N, rs):
+    def cell(s, N, rs, bracket=None):
+        """bracket: the mean of this cell where it was measured (energy.py: centred)"""
         c, c1 = make_cfg(**config(N, rs)), s.ref
         g = np.sqrt(rs / RS0)
         B1, B2 = basis(c1), basis(c)
         inside = np.where(R < c.L / 2, 1.0, 0.0) * np.sqrt(R) * np.clip(R / 0.8, 0, 1)
         fit = {0: Fit(B1, B2, inside, 2e-3), 1: Fit(B1, B2, inside * R, 2e-3), 2: Fit(B1, B2, inside * R**2, 2e-3), "u": Fit(B1, B2, inside, 1e-4)}
-        kap = 1 / (1 - s.bracket * N)
+        kap = 1 / (1 - (s.bracket if bracket is None else bracket) * N)
         k2 = shell(c)
         FT = transform(k2)
         rows, const = {}, {}  # cell parameter -> list of (shared parameter, matrix)
@@ -141,7 +143,9 @@ class Law:
             const[k] = (contact[0] + sign * contact[1]) / 2 / np.pi
         for k, sign in (("pwb", 1), ("swb", -1)):
             rows[k] = [(k, hats(k2, 1.0)), ("eta0", -np.c_[lost_b, sign * lost_b] / np.pi)]
-        return Cell(s, c, rows, const)
+        o = Cell(s, c, rows, const)
+        o.kap = kap
+        return o
 
 
 class Cell:
