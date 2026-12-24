@@ -7,7 +7,7 @@ system: 3D simple cubic, 14 electrons, rs 30
 outcome: inconclusive
 evidence: own sampling
 branch: hubbard-x-q02-direct-3d14-rs30-20261224
-commit: ccf6a09acaa95227030f2df6daa50985519bd8f3
+commit: 0105ad89ed546530c9e518a85ce587aa24278e87
 pr: none
 ---
 
@@ -54,3 +54,27 @@ pr: none
 **Outcome:** inconclusive, status stays open. The reweighted gain is positive and consistent with the earlier +2.83 to +4.10, and the direct difference agrees within its large error, but it is below 2 SE, the start halves of the reweighted gain differ by about 1.5 SE, and the star kinetic gap is about 2 SE from zero.
 
 **Retry:** yes. Finish cross_local.py on all blocks (about 16 s per block), and extend star14_30 further to see whether the late start-gap reversal persists.
+
+## Checkpoint 3 (2026-12-24, commit 0105ad89)
+
+**What I tried:** Cross-scored the other state's local energy (finite-difference Laplacian, no compiled Hessians) on all 250 star14_30 blocks (was 62 of 165) and on 307 of 400 PR 52 blocks (was 74; spread over the run by bit-reversed order, so an unbiased subsample). Extended the star14_30 direct chains from block 165 to block 250. A box-wide out-of-memory kill stopped the cross-scoring workers at 307 PR 52 blocks; completed per-block files are intact.
+
+**Direct energies (uHa/e):**
+- star14_30: -22980.08 ± 5.60 (250 blocks). Split R-hat E 1.005, rank log|psi| R-hat 1.011.
+- PR 52: -22978.73 ± 4.71 (400 blocks). Split R-hat E 1.003, rank log|psi| R-hat 1.022.
+- Direct gain of star14_30 over PR 52: +1.35 ± 7.32 (all blocks), +2.85 ± 7.16 (>= 20), +2.26 ± 7.37 (>= 40), +1.48 ± 8.22 (>= 80). By start: uniform +0.10 ± 11.11, compressed +2.60 ± 10.16.
+
+**Bidirectional reweighting, gain of star14_30 over PR 52 (uHa/e, chain jackknife):**
+- All covered blocks: star bank +3.89 ± 2.35, PR 52 bank +2.48 ± 1.48, combination **+2.88 ± 1.25** (2.3 SE above zero). ESS fractions 0.980 / 0.983; max weight / mean 4.64 / 2.26; direction difference +1.41 ± 2.77.
+- Blocks >= 20: +4.15 ± 2.24 and +2.02 ± 1.35; combined +2.60 ± 1.16.
+- Blocks >= 40: +4.92 ± 2.52 and +2.24 ± 1.46; combined +2.91 ± 1.27.
+- Blocks >= 60: +5.21 ± 2.65 and +1.23 ± 1.56; combined +2.25 ± 1.35.
+- By start (all blocks): star bank uniform +3.73 ± 3.97, compressed +4.02 ± 2.79; PR 52 bank uniform +3.02 ± 1.60, compressed +1.92 ± 2.62. The earlier start-half disagreement is gone.
+
+**Checks:**
+- Start gap (uniform minus compressed), star: +5.7 ± 11.5 (all), -21.8 ± 12.6 (blocks >= 80; was -41.4 ± 11.9), -2.3 ± 23.6 over new blocks 165-249. The late reversal shrank but the tail is still negative. PR 52: +3.2 ± 9.7 (all).
+- Kinetic balance (eloc minus gradient estimator): star -178.7 ± 70.7 over all 250 blocks (about 2.5 SE below zero; was -127 ± 61), PR 52 +13.1 ± 60.3. On the reweighted data: star bank -178.7 (sampled) / -179.2 (PR 52 reweighted); PR 52 bank +7.2 / +4.0.
+
+**Outcome:** inconclusive, status stays open. The reweighted gain is now 2.3 SE above zero and consistent across directions and starts, but the success gate also needs a passed kinetic-balance check, and the star kinetic gap is about 2.5 SE below zero; the tail start gap is still negative and the blocks >= 60 reweighted gain is 1.7 SE.
+
+**Retry:** yes. Understand the negative star kinetic gap (possible heavy-tailed local energies), finish cross-scoring the remaining 93 PR 52 blocks, and extend star chains further to settle the tail start gap.
