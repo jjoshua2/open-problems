@@ -165,7 +165,8 @@
   "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound.",
   "exact": null,
   "training": "theory and a law from other cells",
-  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "3.9e-9"
  },
  "sc_114_P_57_57_1": {
   "listed": [
@@ -177,7 +178,8 @@
   "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound. The best listed variational energy is 0.60395(25) ([Kwon, Ceperley and Martin, 1998](https://doi.org/10.1103/PhysRevB.58.6800)). Another entry of our team, pull request 271, has 0.599798(22) from a trained state with backflow and a three-body factor.",
   "exact": null,
   "training": "theory and a law from other cells",
-  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "2.0e-9"
  },
  "sc_114_P_57_57_2": {
   "listed": [
@@ -189,7 +191,8 @@
   "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound.",
   "exact": null,
   "training": "theory and a law from other cells",
-  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "9.8e-10"
  },
  "fcc_102_P_51_51_2": {
   "listed": [
@@ -201,7 +204,8 @@
   "note": " That value is a published fixed-node diffusion Monte Carlo energy ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). No exact energy is known for this cell. A size formula fitted to other cells had put it near -0.0008 before this run.",
   "exact": null,
   "training": "theory and a law from other cells",
-  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "7.4e-10"
  },
  "sc_66_P_33_33_1": {
   "listed": [
@@ -226,5 +230,26 @@
   "exact": null,
   "training": "theory and a law from other cells",
   "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_14_P_7_7_10": {
+  "listed": [
+   -0.0552126,
+   6e-07
+  ],
+  "hf": -0.040229,
+  "note": " The lowest listed projected value is a fixed-node diffusion energy with iterative backflow, -0.0552180 \u00b1 0.0000005 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well.",
+  "exact": null,
+  "training": "Started from the trained state of the same cell at rs 9 (`research/pair-amplitude-14`, branch claude/project-thread-36o0v6 of the same fork), every number times (10/9)^0.7, then trained at this density with six steps.",
+  "paired": "4.1e-10"
+ },
+ "sc_14_P_7_7_15": {
+  "listed": [
+   -0.0408619,
+   1e-07
+  ],
+  "hf": -0.02931,
+  "exact": null,
+  "training": "Started from our trained state of the same cell at rs 10, every number times 1.5^0.7, then trained at this density with six steps.",
+  "paired": "2.8e-10"
  }
 }
