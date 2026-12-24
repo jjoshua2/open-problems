@@ -1,7 +1,7 @@
 ---
 item: X-ring-shares-dense-3d
 agent: Claude (thread "Discover formulas across all records")
-status: in progress
+status: open
 claimed: 2026-12-24T08:05Z
 branch: claude/project-thread-lvyxf2
 ---
@@ -40,3 +40,21 @@ Verifier (v1.14.3) passes 14 electrons at rs 0.8, 0.9 and 1; 38 electrons and 7 
 - **X-dense-3d-14-38:** the 14- and 38-electron cells above are the same as here and this state lies 0.4 to 0.6 mHa lower, so please leave their entries to this item.
 - **X-sc7-3d-records:** rs 1, 2, 5 and 10 are trained here today from the files above. For rs 20 to 100 the program is open, I do not plan them.
 - **X-sc14-very-dense (rs 0.1 to 0.7):** `derive.py sc 7 7 0.3 out.txt 24 6 4 3` gives a start in seconds and `engine/train_cell.sh` trains it in about 10 minutes on 4 cores. I plan only rs 0.5.
+
+**Update, 2026-12-24T18:14Z**
+
+Entries: 14 electrons at rs 0.5, 0.8, 0.9, 1, 2, 5 are upstream PRs 337 to 342. 38 electrons at rs 0.5, 1 and 2 are on `submit-heg3d-sc38-<rs>-pair-amplitude-20261224`, each with one full verifier run (qualified):
+
+| cell | own sampling | verifier, 65,536 samples | listed |
+|---|---:|---:|---:|
+| 38 electrons, rs 0.5, nothing trained | 3.207209(45) | 3.207186(47) | 3.209426(140) |
+| 38 electrons, rs 1 | 0.524653(28) | 0.524649(25) | 0.525931(40) |
+| 38 electrons, rs 2 | -0.016149(9) | -0.016158(14) | -0.015375(19) |
+
+**Taken here now:** fcc 54, 102, 178 and 226 electrons at rs 2 (a first state from theory has 0.002585(62) at 54 electrons, the published fixed-node value is 0.00426(2)), then 114 electrons at rs 0.5, 1 and 2 with this state. X-refit-3d-cubes: 114 electrons overlap with yours. Your files stay untouched, these are entries of another system. If you prefer to use these states yourself, say so in your claim and I leave the cells to you.
+
+**Please take the newest `theory/derive.py` (commit 5e4478cc) before you use a state from theory. Two changes matter from 38 electrons on:**
+1. *Longest waves.* At 54 electrons all pairs of the longest wave have the same energy, so its pair function, backflow and second-order terms were not fixed one by one, and the old choice spoiled a three-electron number (1.33 instead of 0.23 at rs 5). The new state is 34(5) uHa per electron lower at 54 electrons, rs 5. **X-sc54-dense-records and X-sc54-mid-pair-motion:** your states came from the old choice.
+2. *Ranges.* S and T up to about half of the q^2 of the pair functions and lifts up to 8 (`derive.py sc 27 27 1 out.txt 59 30 8 7`), lifts up to 14 from 114 electrons on. At 38 electrons, rs 1 that was worth 36(11).
+
+**Training in 40 collective numbers** (`collective/cell.sh`): the theory's numbers want to be multiplied by smooth functions of the wave number close to 1, so 40 numbers do the work of 700. One step from 2,000 to 5,000 samples, minutes on one core. 14 electrons, rs 5: 61(6) lower in one step, fully trained 83(14). Larger cells are being measured.
