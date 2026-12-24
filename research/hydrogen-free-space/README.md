@@ -16,7 +16,7 @@ Research code and states for the basis-free (`basis: none`) hydrogen instances. 
 | `states/h30A_v1.npz` | from h10, 30 atoms at 2.4, 2.8, 3.2, 3.6 | 240 |
 | `states/h30B_v1.npz` | from h10, 14 atoms (150), 20 atoms (125), 30 atoms at 1.2 to 2.0 (about 250) | |
 
-A jump from 10 to 30 atoms without retraining works at 2.8 bohr (-0.53834(29) per atom, 24 samples per chain) and fails at 1.8 and 1.4. Growing the chain in steps fixes the short spacings.
+A jump from 10 to 30 atoms without retraining works at 2.8 bohr (-0.53834(29) per atom, 768 samples) and fails at 1.8 and 1.4. Growing the chain in steps fixes the short spacings.
 
 ## 30 atoms, hartree per atom
 
