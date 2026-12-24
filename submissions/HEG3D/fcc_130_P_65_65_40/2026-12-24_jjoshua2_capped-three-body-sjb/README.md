@@ -18,7 +18,9 @@ The Slater-Jastrow-backflow form follows patunz/qmbl-heg2d (`state3d.py`, Apache
 
 ## Measurement
 
-The verifier's `evaluate()` (v1.14.3) with its own statistics and gates. **Its inner loops ran in our C++ code**: the same Metropolis moves, and the local energy, because the JAX path is too slow on our CPU. The state gates used the JAX state in this entry.
+The verifier's `evaluate()` (v1.14.3) with its own statistics and gates. **Its inner loops ran in our C++ code**: the same Metropolis moves, and the local energy, because the JAX path is too slow on our CPU. The state gates used the JAX state in this entry. The `kinetic_paths` gate compared 32 samples, where the verifier takes 256.
+
+The seeds were fixed beforehand, and these are the only two complete runs of this state.
 
 | run | moves | samples | energy per electron | status | warnings |
 |---|---|---:|---|---|---|
