@@ -14,7 +14,22 @@ Put these files over `research/hubbard-backflow` (branch `claude/project-thread-
 
 `verifier-tilted-hubbard.patch` lets verifier v1.14.3 (83528b6) build the cell, which it refuses although QMBL lists it as supported; `verifier-issue.md` is the text for the maintainers, filed on 2026-12-24 as [verifier issue 9](https://github.com/quantum-many-body-leaderboard/verifier/issues/9).
 
-`entry/` holds the verifier files of the three states: `host_state.py` with `host.cpp`, `prf.cpp` and `cbf.cpp`, and per cell `instance.json`, `state.npz`, `configs.npz` (for `logpsi-check`). They run with the patched verifier:
+`entry/` holds the verifier files of the three states without stripes, and of the striped state at U = 6 (`_6_stripes`, higher by about 0.0004, measured with our own code only): `host_state.py` with `host.cpp`, `prf.cpp` and `cbf.cpp`, and per cell `instance.json`, `state.npz`, `configs.npz` (for `logpsi-check`). They run with the patched verifier:
 
     git apply verifier-tilted-hubbard.patch      # in a clone of the verifier at 83528b6
     python op_verify.py score --instance-file instance.json --state python:host_state.py:build --params state.npz --seed 1 --min-samples 8192 --chunk-size 32768 --host-chunk 65536
+
+## Order at 1/6 holes
+
+12x12 with 60+60 electrons, both states trained on the same cell, with the two-body response; energies per site. The state without stripes has weak d-wave pairs (field `d:0.02:0.1`) and no moments.
+
+| U | without stripes | stripes, period 6 | difference |
+|---|---|---|---|
+| 2 | -1.29670(5) | -1.29573(6) | -0.0010(1) |
+| 4 | -1.0777(1) | -1.0763(1) | -0.0014(1) |
+| 6, first response fit | -0.92942(17) | -0.9286(2) | -0.0008(3) |
+| 10, without the response | -0.7599 | -0.7620 | +0.002 |
+
+U = 2, 4 and the stripe at U = 6 are from `research/hubbard-paired-response` (branch `claude/project-thread-zi246i`). At U = 10 the training without stripes was stopped after about 50 steps and has no response fit, so that row is not an equal comparison. On the 288 sites at U = 6: -0.9290(3) expected without stripes, -0.92859(12) sampled with them.
+
+Stripes are the lower state of our family only above U = 6. Without the response the stripe leads at U = 6 already (-0.9260(2) against -0.9255(2)): the response lowers the state without stripes by 0.0037 and the stripe by 0.0026.
