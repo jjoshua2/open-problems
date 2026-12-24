@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**80 distinct finite QMBL instances are now listed**, including 74 potential lower-bound submissions and six deterministic ED calibrations. These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. All proofs are computational exact-arithmetic certificates with derivations, not Lean formalizations; proof checkers ran independently of candidate optimization. For each instance, the largest valid lower bound is the preferred submission. The commits below are deliberately pinned rather than linking mutable branch heads.
+**80 distinct finite QMBL instances are now listed**, including 74 potential lower-bound submissions and six deterministic ED calibrations. These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. All proofs are computational exact-arithmetic certificates with derivations, not Lean formalizations; proof checkers ran independently of candidate optimization. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -60,12 +60,12 @@ Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the
 | Hubbard/square_196_PA_98_8 | -227677/300000 = -0.7589233333333333 t | -11156173/75000 | HUB33 | ready |
 | Hubbard/square_256_PA_128_8 | -227677/300000 = -0.7589233333333333 t | -1821416/9375 | HUB33 | ready |
 | Hubbard/square_256_PA_107_8 | -39626339/38400000 = -1.0319359114583333 t | -39626339/150000 | HUB33 | ready |
-| Heisenberg/pyrochlore-2x2x3_48_P | −4283/7488 = −0.571981837607 S·S | −4283/39 = −109.820512821 (Pauli) | PY25A | ready |
-| Heisenberg/pyrochlore-2x2x4_64_P | −4283/7488 = −0.571981837607 S·S | −17132/117 = −146.427350427 (Pauli) | PY25A | ready |
-| Heisenberg/pyrochlore-2x2x6_96_P | −4283/7488 = −0.571981837607 S·S | −8566/39 = −219.641025641 (Pauli) | PY25A | ready |
-| Heisenberg/pyrochlore-3x3x3_108_P | −5185/9226 = −0.561998699328 S·S | −1119960/4613 = −242.783438110 (Pauli) | PY25A | ready |
-| Heisenberg/pyrochlore-2x4x6_192_P | −4283/7488 = −0.571981837607 S·S | −17132/39 = −439.282051282 (Pauli) | PY25A | ready |
-| Heisenberg/pyrochlore-4x4x4_256_P | −5185/9226 = −0.561998699328 S·S | −2654720/4613 = −575.486668112 (Pauli) | PY25A | ready |
+| Heisenberg/pyrochlore-2x2x3_48_P | −5303575149/10000000000 = −0.5303575149 S·S | −15910725447/156250000 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-2x2x4_64_P | −5303575149/10000000000 = −0.5303575149 S·S | −5303575149/39062500 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-2x2x6_96_P | −5303575149/10000000000 = −0.5303575149 S·S | −15910725447/78125000 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-3x3x3_108_P | −5303575149/10000000000 = −0.5303575149 S·S | −143196529023/625000000 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-2x4x6_192_P | −5303575149/10000000000 = −0.5303575149 S·S | −15910725447/39062500 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-4x4x4_256_P | −5303575149/10000000000 = −0.5303575149 S·S | −5303575149/9765625 (Pauli) | PY-EXT333166 | attributed; reproduced |
 
 For the Hubbard/t-J table, t-J chemical-density means holes and Hubbard means total electron density. The Heisenberg certificate uses physical spin operators S=σ/2 with J=1. For the QMBL Pauli convention multiply by four, then by site count for the stored total. Only the six verified primitive FCC-cell identifiers above are covered; the larger conventional cells with similar-looking identifiers are not assumed equivalent.
 
@@ -101,7 +101,10 @@ Rigorous −476/625 = −0.7616 t/site at U/t=8 and density 1, improving the ear
 - Same benchmark. Exact lower −199011/250000 = −0.796044 t/site, total −50.946816.
 - [Pinned code and proof](https://github.com/jjoshua2/open-problems/tree/37b5729c128f3d7b56ddce2715a85dd9fdd7a004/research/certified-lattice-bounds), commit `37b5729c128f3d7b56ddce2715a85dd9fdd7a004`. Run `OPENBLAS_NUM_THREADS=1 python tj_lower.py`, expected `-199011/250000`. Integer Gram residual verifies every local hole sector; full lattice count each bond ten times, each site sixteen times. Independent replay passed. Superseded; keep history.
 
-### PY25A — anisotropic two-core pyrochlore weights
+### PY-EXT333166 — strongest attributed pyrochlore candidate reproduced and transferred
+- [Original external lower witness](https://github.com/lefttosolve2/open-math-agents/pull/333166) (nobody519 building on #300513, #296447, #294666, #287021, #220834; PR open and not independently accepted by its organizer). Exact lower replay passed all 20 PSD sectors. [Our pinned finite-volume geometry proof, replay log, and attribution](https://github.com/jjoshua2/open-problems/tree/0a880aec8709a4c341da64aa6244a6393de4d519/research/certified-external-frontier-audit) verifies actual labeled path multisets, cancellation and commutator cover for all six QMBL finite cells. Lower E0/site ≥ −5303575149/10000000000 S·S/site. This is an independent reproduction/finite transfer of another contributor's bound, not an original energy record. Our original PY25A remains below for provenance.
+
+### PY25A — anisotropic two-core pyrochlore weights (our original prior bound)
 - [Pinned proof code and derivation](https://github.com/jjoshua2/open-problems/tree/fee483fb326423dc3dd2710e2377674adb223dcc/research/certified-pyrochlore-double-star), `ANISOTROPIC.md`. `python generate_anisotropic.py; python verify_anisotropic.py` generates and checks independent integer-only Gram certificates. Four narrow periodic tori: −4283/7488 S·S/site; 108 and 256 sites: −5185/9226 S·S/site. Geometry exact cover checked separately for each weight mode, and all high-spin arm sectors bounded by low-spin sector. Supersedes PY25. No Lean formalization.
 
 ### PY25 — weighted two-core pyrochlore (historical; 25 physical spins, 13 effective)
