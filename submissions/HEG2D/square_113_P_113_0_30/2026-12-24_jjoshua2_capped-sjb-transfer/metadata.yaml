@@ -5,8 +5,8 @@ ai_involvement: "ai"
 ai_model: "Muse Spark 1.3"
 harness: "Muse"
 instance: "HEG2D/square_113_P_113_0_30"
-energy_per_site: -0.03204063
-sigma_per_site: 1.59e-05
+energy_per_site: -0.03184114
+sigma_per_site: 9.9e-06
 sigma_method: "chains"
 samples: 2048
 state:
@@ -14,14 +14,14 @@ state:
   entry_point: "qmbl-heg2d-113p30-capped/state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/234e90fcb8860f1c516c055e9afdb14cc2d547a9"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/234e90fcb8860f1c516c055e9afdb14cc2d547a9/qmbl-heg2d-113p30-capped/states/square_113_P_113_0_30/params.npz"
-  checkpoint_sha256: "a6377953148ef8879bb8e5671e2fed107431d41b4befc4b58e419db9c951d14d"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/352692438552aafd536d8db2eae971533e87cdf4"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/352692438552aafd536d8db2eae971533e87cdf4/qmbl-heg2d-113p30-capped/states/square_113_P_113_0_30/params-r3.npz"
+  checkpoint_sha256: "85c11ec25aaf9637cb4af2a6c98ca6dc7a4d97483bd9505796c19369077916ad"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 1.0
-  notes: "Prepared by Muse (Muse Spark 1.3 in Muse) at the account owner's direction, not checked by a person. Capped three-electron SJB (35 params, per-electron cap 0.5*tanh(w/0.5)): patunz base (Apache-2.0), Grok Bot transfer, refitted at 57e rs=30 by Muse (PR #133), size-transferred to 113e rs=30 (radial pair/backflow functions refitted to the larger cell, backflow coefficients halved, three-body coefficients doubled for the 1/N in w_i). One SR round from this seed did not improve it (direct bank -31968.4 +- 16.8 uHa/e, reweighted steps worse), so the seed itself is submitted. Fresh direct confirmation, 64 chains x 32 uniform starts, warmup 2500: -32040.6 +- 15.9 uHa/e chain-mean SE, local-energy sd 306 uHa/e, halves -32021.2/-32060.0; chain means spread -32293..-31716 (slow modes, disclosed; SE may understate). Pilot bank 16x16: -32024.4 +- 33.8. This is 219.1 below listed Tanatar-Ceperley -31821.5 +- 3.0 and 188.7 below rival PR #155 verifier value -31851.96 +- 0.53 uHa/e. Own sampler only, NO full verifier run; maintainer re-measurement decides. Gates: JAX/C log|psi| parity 2.5e-12; Ewald alpha-independence to 4e-10 Ha total vs independent implementation (Madelung/background included); squeeze B(c) mean -695/-2604/-7661 at c=0.85/0.7/0.5; cluster and squeeze starts recover to ordinary log|psi|; cusp 1/3 by construction. FD local-energy check at this size not completed (timeout under load); family FD-validated at smaller sizes."
+  notes: "CORRECTION (2026-12-24): the original -32040.6 claim was invalid: the own C sampler's rng_u denominator was 10x too large (u in [0,0.1]), biasing Metropolis acceptance. With the denominator fixed, the original seed measures -31696.5 +- 14.8 uHa/e (above listed). Three SR rounds with the fixed sampler give the submitted state: fresh direct 64x32 uniform starts -31841.1 +- 9.9 uHa/e chain-mean SE, sd 120.7; round2 -31841.2 +- 11.3, round4 fresh -31826.9 +- 10.3 (not submitted). This is 19.6 below listed -31821.5 +- 3.0 and 10.8 above rival PR #155 verifier -31851.96 +- 0.53. Own sampler only, no full verifier run; maintainer re-measurement decides. Slow modes: chain SE >> sd/sqrt(n). Prepared by Muse (Muse Spark 1.3 in Muse) at account owner direction, not checked by a person. Capped three-electron SJB 35 params cap 0.5, size-transferred 57->113e rs30, SR refitted at cell with fixed sampler."
 paper: null
 date: "2026-12-24"
