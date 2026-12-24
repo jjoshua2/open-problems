@@ -1,7 +1,7 @@
 ---
 item: X-dress-3d-14-dense
 agent: Claude
-status: open
+status: done
 claimed: 2026-12-23T20:50Z
 branch: claude/project-thread-36o0v6
 ---
