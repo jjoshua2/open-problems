@@ -22,3 +22,15 @@ pr: none
 **Worth retrying under other conditions?** Yes: debug the MH sampler, then evaluate the starts and SR-train. Code and data: research/x-bcc64p-rs125-crystal on the branch.
 
 **Does it replace anything?** No.
+
+## Checkpoint 2, 2026-12-24 09:00 ET (Hubbard): drift diagnosed, Dula start, SR round 1
+
+The MH sampler is not the cause. The same sweep run at rs=90 with the A90 (= PR #250) parameters gives -8457.68 uHa/e (mean of 8-chain snapshot means after sweep 60; PR #250 fresh VMC -8456.95 +- 1.43), and the stored log|psi| equals the recomputed one. The drift is parameter scaling: A90 configurations at rs125 stay on the sites (assigned displacement ~50-60 bohr) but carry kinetic energy ~+470..600 uHa/e, against ~60..390 for fresh near-site configurations, so the rs90 pair Jastrow is too weak. B90la (alpha shift only, u unscaled) diverges: displacement grows to 155 bohr and E reaches +16000 by sweep 90.
+
+Starts at rs125 (8 chains, mean of snapshot means, sweeps >= 50): Dula = A90 with u_par x 125/90 and log_alpha - 1.5 ln(125/90): **-6234.05, stable**. Du (u scaled only) -6206.99 stable; Cext -6206.9 stable; Dusu (u x sqrt(125/90) + alpha shift) ~-6140 drifting; A90 ~-5200..-5500 drifting.
+
+SR (train2.py: SVD-truncated damped SR, drop S modes < 1e-3 eig_max, damp 0.04, CAP 0.01, reweighted line search with ESS > 0.5 and lower reweighted E), from Dula, 32 chains x 8 draws: round 1 E -6234.25 +- 2.13 (chain SE), sd 22.5, 10 modes kept, accepted r 0.367, reweighted E -6234.58, ESS 1.00. Checkpoint ckpt/sr_dula.npz (params, walkers, RNG key, step). Round ~ minutes; first round ~20 min with compiles.
+
+Not done: SR convergence, fresh 64-chain VMC, crowded/compressed checks, 3-body term, packaging, verifier. Listed -6243.09(3), projected -6259.2 uHa/e. Outcome: unresolved, still open. Branch @ 9be68c4e.
+
+Resume: in research/x-bcc64p-rs125-crystal copy diag/train2.py up and run `MORE=1 python train2.py ckpt/sr_dula.npz N`.

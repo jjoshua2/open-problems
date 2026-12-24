@@ -14,3 +14,5 @@ branch: hubbard-x-bcc64p-rs125-crystal-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **State at 2026-12-24 08:15 ET (Hubbard): unresolved, still open.** Ansatz and Hamiltonian check done (log psi 2.3e-13 vs PR #250 state, local energy 5.6e-17 Ha vs verifier). The start VMC is not usable: A90 gave -5557.77 +- 56.23 uHa/e, R-hat 2.18, but near-site configurations give about -6210..-6350 and chains drift upward, so the MH sampler is suspect. No SR training yet. Branch hubbard-x-bcc64p-rs125-crystal-20261224 @ 0417cdd0. See log/2026-12-24-X-bcc64p-rs125-crystal-Hubbard.md.
+
+**State at 2026-12-24 09:00 ET (Hubbard): unresolved, still open.** The A90 drift was parameter scaling, not the sampler: the same MH sweep at rs90 with A90 gives -8457.68 uHa/e (PR #250: -8456.95 +- 1.43). Density-scaled start Dula (u_par x 125/90, log_alpha - 1.5 ln(125/90)) is stable at about -6234. SR round 1 from Dula: -6234.25 +- 2.13 uHa/e (chain SE), checkpoint ckpt/sr_dula.npz. No converged state, no fresh VMC/crowding checks, no verifier. Branch hubbard-x-bcc64p-rs125-crystal-20261224 @ 9be68c4e.
