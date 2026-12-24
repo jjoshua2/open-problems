@@ -139,7 +139,44 @@ Cautions:
 - The chain pattern was compared at 128 sites only.
 - With t = 0.25 at 192 sites the running energy drifts upward (-0.4955 to -0.4948 over the run), so walkers may be sticking. Use t = 0.2 or check the drift.
 - The 192-site fit was still falling by about 0.0005 per round when it stopped. The 256-site fit was nearly flat.
-- 432 sites cannot hold the doubled pattern (odd number of cubic cells across). 1024 can, but was not tried.
+- An earlier version of this page said 432 sites cannot hold the pattern. That was wrong: it repeats every cubic cell. See result 7.
+
+## Result 7: copy a pair state to any box as a filled band
+
+The published pair state for 128 sites is lower than ours was (-0.48602 against -0.4839, [Pohle et al.](https://arxiv.org/abs/2311.11561)), with the same bond order: the hexagon pattern repeats every 16-site cubic cell. So the shortfall was the fit, not the order. Building in that repeat halves the numbers to fit, and one of twelve starts reaches -0.4848.
+
+Copying that state to a larger box by its amplitudes f failed: -0.4147 at 256 sites. The reason is that f is not unique. With one spin on every site,
+
+    f_ij  ->  g_i (f_ij + D_i delta_ij) g_j      and      f  ->  inv(f)
+
+leave the state unchanged for any site factors g and any diagonal D (the second by Jacobi's identity for complementary minors; checked to 1e-12 on sampled configurations). Many of these forms reach far, and cutting them ruins the state.
+
+`bandcarry.py` picks one form: g and D such that the filled band has one spin per site on average and no on-site pairing. It copies the band's projector instead of f, shares pairs at the box edge between equally near images, and refills the band in the new box. No fitting:
+
+| Copied to | f copied | band copied |
+|---|---:|---:|
+| 256 sites | -0.4147(11) | -0.4815(2) |
+| 432 sites | -0.4014(13) | -0.4822(2) |
+
+Refined there, with the local-energy factor at t = 0.2 (own sampling):
+
+| Sites | Pair state | With factor | Listed | Difference |
+|---|---:|---:|---:|---|
+| 128 | -0.4845(3) | -0.49021(7) | -0.49229 | 0.0021 **higher** |
+| 256 | -0.4849(1) | -0.48917(4) | -0.48558 | 0.0036 lower |
+| 432 | -0.4837(2) | -0.48769(12) | -0.48851 | 0.0008 **higher** |
+
+The 256 row is two runs from random spin arrangements, -0.48916(7) and -0.48918(6). It replaces -0.48782 in result 6. The listed values at 128 and 432 contain more than a pair state: a Lanczos step, and at 128 also a neural factor. Their plain pair states are -0.48602 and -0.48530.
+
+What did not help:
+
+- **Signs of the weak amplitudes:** they move short-range states from -0.38 to -0.43, but don't predict the final quality, because f is not unique.
+- **Imposing the pattern's full symmetry** (176 numbers): stops near -0.41.
+- **Making f short-ranged directly** (`compact.py`): exact, but useless for copying. The information sits in tiny tails.
+- **Fitting the band Hamiltonian itself** (`bandfit.py`): with short ranges the band gap closes and the fit fails. With the longer range it is stable but slow.
+- **Updating all 3,463 amplitudes at 432 sites** with 2,400 samples: noise wins and the energy rises. `nearfit.py` changes only the near pairs.
+
+No expectation was written down before these fits. The band condition is the usual mean-field constraint. We did not search the literature for its use as a way to copy states between boxes.
 
 ## What failed
 
@@ -153,6 +190,6 @@ Known: the bound `w` (Feynman's single-mode approximation), using bound crossing
 
 ## Files
 
-`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
+`ed.cpp`, `softmode.py`: exact cells. `lattices.py`, `scan.py`: the cells, with results in `out/`. `soft.cpp`, `vmc_soft.py`, `big.py`, `vmcgap.py`: pair states (`pair_state.hpp` is copied from `research/lattice-energy-factor`). `fam.py`: fits pair states, saved in `pairs/`. `wrongphase.py`, `order.py`, `hexagon_start.py`, `hex_order.py`: results 4 and 5. `wide.py` (fit), `growwide.py` (copy to a larger cell), `wide_e.py`, `wide_factor.py`, `wide_fresh.py` (energies), `wide_order.py` (bonds): result 6, with states in `pairs/w*.npz` and runs in `out/wide*`. `symfit.py`, `signsearch.py`, `signs_all.py`, `pattern_symmetry.py` (fits at 128 sites), `carry.py`, `bandcarry.py`, `nearfit.py` (copy and refine), `compact.py`, `bandfit.py`: result 7, with states `c128_12`, `f256_12` and `n432_12`. `held_check.py`, `compare_gap.py`: the tables. `test_soft.py`: estimators against exact enumeration.
 
 Build: `g++ -O3 -march=native -fopenmp -shared -fPIC -o libed.so ed.cpp`, and `g++ -O3 -march=native -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o libsoft.so soft.cpp`.
