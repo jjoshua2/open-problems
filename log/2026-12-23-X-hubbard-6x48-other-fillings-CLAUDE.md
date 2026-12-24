@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude-q10-hubbard-backflow-20261223
 commit: 282a96aa89e122cce2a597660115cedb102ae51f
-pr: not opened yet
+pr: upstream #221 (132+132) and #222 (120+120)
 ---
 
 **What I tried:** The in-plane propagator state of Q-10, carried from 6x16 (42+42) to both fillings and trained there for 45 steps of 2,048 samples.
@@ -28,3 +28,5 @@ The 120+120 state lies below the published fixed-node energy, by 0.0003 or 4.5 e
 **Worth retrying under other conditions?** Both curves were still falling slowly when training stopped, by about 0.0001 in five steps.
 
 **Does it replace anything?** The two verified entries, once measured.
+
+**Update 2026-12-24:** live as upstream #221 (132+132) and #222 (120+120). Extreme starts (all electrons packed as pairs, all holes in one block, up and down spins apart) come back to the same energy and log psi as random starts within about 30 sweeps, so no hidden cluster. Test: `crowded.py` on the branch.
