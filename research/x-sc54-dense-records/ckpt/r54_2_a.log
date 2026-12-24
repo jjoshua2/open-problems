@@ -1,0 +1,5 @@
+round   1 E     -13816.4 +-    47.2 sd     4151 step 0.050 forecast -79.1 acc 0.39 [213s]
+round   2 E     -13837.6 +-    40.3 sd     3969 step 0.020 forecast -15.6 acc 0.40 [439s]
+round   3 E     -13942.8 +-    42.4 sd     3810 step 0.022 forecast -21.5 acc 0.39 [606s]
+round   4 E     -13928.3 +-    39.7 sd     3776 step 0.006 forecast -4.6 acc 0.39 [801s]
+round   5 E     -13918.9 +-    38.0 sd     3710 step 0.005 forecast -3.8 acc 0.40 [999s]

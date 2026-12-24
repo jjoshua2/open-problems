@@ -1,0 +1,6 @@
+/workspace/x_sc54_dense/repo/research/x-sc54-dense-records/../dress-3d/opt3.py:14: RuntimeWarning: invalid value encountered in divide
+  A = G + damp * K * S; d = np.sqrt(np.diag(A)) + 1e-12; l, Q = np.linalg.eigh(A / d[:, None] / d); y = Q.T @ (f / d); sy = (F / d @ Q).std(0) / np.sqrt(chains); dt = -Q @ (y / np.maximum(l, 1e-7) * np.maximum(0, 1 - (sy / y)**2)) / d; return dt, max(np.sqrt(dt @ S @ dt), np.quantile(np.abs(Oc @ dt), .999) / 4), f @ dt, e
+round   1 E    3221261.5 +-   169.3 sd    16466 step nan forecast nan acc 0.40 [225s]
+/workspace/x_sc54_dense/repo/research/x-sc54-dense-records/../dress-3d/opt3.py:13: RuntimeWarning: invalid value encountered in divide
+  md = np.median(e); s = 1.4826 * np.median(np.abs(e - md)); ec = np.clip(e, md - 10 * s, md + 10 * s); Oc = O - O.mean(0); F = Oc * (ec - ec.mean())[:, None] + K * R; f = F.mean(0); F = F.reshape(chains, -1, F.shape[1]).mean(1); S = Oc.T @ Oc / n; r = (dO * dO).sum(1) / (dO * dO).mean(0).sum(); keep = r < np.quantile(r, .999); dO = dO[keep]; G = K * g.H * dO.T @ dO / len(dO)
+round   2 E          nan +-     nan sd      nan step nan forecast nan acc 0.00 [448s]

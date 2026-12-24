@@ -27,3 +27,24 @@ Training-sample energies (uHa/e): round 1 3221504(227), round 2 3221131(184), ro
 Snapshot of round 4: snap/r54_0.5_a_r4.npz. Resume: bash train.sh 0.5 ckpt/start54_0.5_from38.npz ckpt/r54_0.5_a.npz <more rounds> "u h p".
 
 Not done: finishing rs 0.5 training, phase b (three-electron terms), rs 2 and rs 1, independent VMC, crowded-start checks, packaging, logpsi-check, verifier scores.
+
+## Checkpoint 2026-12-24 08:04 EST (Hubbard)
+Energies in uHa/e, training-sample energies unless noted.
+
+rs 0.5 stage 1 (u h p), ckpt/r54_0.5_a: round 5 3221089(174), round 6 3220923(170), round 7 3221059(166). Stopped after round 7 (snap/r54_0.5_a_r7.npz, = ckpt/r54_0.5_b_start.npz).
+Independent checks of snap/r54_0.5_a_r7.npz (tau 0.05), listed 3221226(2):
+| start | samples | energy | vs listed | split R-hat E / log|psi| |
+|---|---:|---:|---:|---|
+| uniform, seed 101 | 30,720 | 3221092(107) | -134 (1.3 SE) | 1.0015 / 1.0118 |
+| crowd 0.3, seed 102 | 15,360 | 3220870(146) | -356 | 1.0047 / 1.0211 |
+| crowd 0.15, seed 103 | 15,360 | 3221314(150) | +88 | 1.0036 / 1.0218 |
+Crowded starts agree with uniform within 1.2 combined SE. Not 3-5 SE below listed, so not packaged and no verifier run.
+
+rs 0.5 stage 2: including f0 makes the Newton step NaN (d log|psi| / d f0 is identically 0), see ckpt/r54_0.5_b_nan_f0.*. Stage 2 terms are therefore "u h p fg fv ft fs". With default steps (ckpt/r54_0.5_b) rounds 1-2 gave 3221262(169), 3221214(164), then round 3 blew up to 3297801(1779); quick own VMC of the saved state: 3293663(4704). Restarted with damped steps RATE=0.3 CAP=0.05 (train_slow.sh) as ckpt/r54_0.5_c: round 1 3221262(169), round 2 3221126(166).
+
+rs 2 stage 1 (u h p) from ckpt/start54_2_from38.npz, ckpt/r54_2_a: -13816(47), -13838(40), -13943(42), -13928(40), -13919(38); listed -14046(8). Snapshot snap/r54_2_a_r5.npz. Stage 2 (damped) ckpt/r54_2_b: round 1 -13903(41), round 2 -13874(41).
+rs 1 stage 1 (u h p) from ckpt/start54_1_from38.npz, ckpt/r54_1_a: 530280(104), 530058(82), 529999(80), 529973(75), 530062(81); listed 529730(100). Snapshot snap/r54_1_a_r5.npz. Stage 2 (damped) ckpt/r54_1_b: round 1 529912(80).
+
+A box-wide OOM kill at about 07:33 EST stopped the rs 2 stage 1 run and the first rs 0.5 check; both were restarted from checkpoints.
+Still running at 08:04 EST: stage 2 (damped) of rs 0.5 (PID 1951716), rs 2 (PID 1951717), rs 1 (PID 1954974), 4 rounds each, saved every round; copies at 08:04 in snap/wrapup_0804/. Resume: bash train_slow.sh <rs> <start> ckpt/<out>.npz <more rounds> "u h p fg fv ft fs".
+Not done: finishing stage 2, independent VMC and crowding for rs 2 and rs 1 and for stage-2 states, packaging, logpsi-check, verifier scores.
