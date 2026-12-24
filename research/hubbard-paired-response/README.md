@@ -54,15 +54,16 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 | cell | value to beat | psi0 trained | first fit | later fits, sampled or expected |
 |---|---|---|---|---|
 | 12x12, 60+60, U = 6 | -0.92516 | -0.9260(2) | -0.9286(2) | -0.929155(63), official verifier |
+| 12x12, 60+60, U = 6, no stripes (`12x12_60_6_uniform`) | -0.929155(63), our striped state | -0.9255(2) | -0.9294(2) | -0.9299 expected |
 | 12x12, 60+60, U = 4 | -1.0751 | -1.0741(1) | -1.0763(1) | -1.0765 expected |
-| 12x12, 60+60, U = 4, no stripes (`12x12_60_4_uniform`) | -1.0751 | -1.0752(1) | -1.0777(1) | -1.0778 expected |
+| 12x12, 60+60, U = 4, no stripes (`12x12_60_4_uniform`) | -1.0751 | -1.0752(1) | -1.0777(1) | -1.077833(48), official verifier |
 | 12x12, 60+60, U = 2 | -1.2950 | -1.2937(1), -1.2946(1) after 90 steps | -1.29573(6) | -1.2960 expected |
 | 12x12, 60+60, U = 2, no stripes (`12x12_60_2_uniform`) | -1.2950 | -1.2958(1) | -1.29670(5) | -1.2968 expected |
-| 4x24, 40+40, U = 4 | -1.07872 | -1.0811(1) | -1.0828(1) | -1.0830 expected |
+| 4x24, 40+40, U = 4 | -1.07872 | -1.0811(1) | -1.0828(1) | -1.083196(60), official verifier |
 | 12x12, 63+63, U = 8 | -0.757472 | -0.7543(2) | -0.7572(2) | -0.7578(2) sampled, -0.7580 expected after a third fit |
-| 8x8, 28+28, U = 8 | -0.7534 | -0.7511(1) | -0.7556(2) | -0.7561 expected |
-| 8x8, 28+28, U = 4 | -1.0147 | -1.0126(1) | -1.0152(1) | -1.0156 expected |
-| 8x8, 25+25, U = 8 | -0.9159 | -0.9115(1) | -0.9150(2) | -0.9164(2) sampled, -0.9167 expected after a third fit |
+| 8x8, 28+28, U = 8 | -0.7534 | -0.7511(1) | -0.7556(2) | -0.755992(82), official verifier |
+| 8x8, 28+28, U = 4 | -1.0147 | -1.0126(1) | -1.0152(1) | -1.015872(50), official verifier |
+| 8x8, 25+25, U = 8 | -0.9159 | -0.9115(1) | -0.9150(2) | -0.916452(77), official verifier |
 | 8x8, 25+25, U = 4 | -1.1315 | -1.1287(1) | -1.1308(1) | -1.1311(1) sampled, not enough |
 
 12x12: stripes 6 apart without pairs, tables on a straight line in U through trained states. 8x8 with 28+28: checkerboard moments with a weak d-wave field, `mkap.py ... d:0.05:0.1` (the last number is an on-site part; without it the pair amplitude of some levels is infinite).
@@ -71,3 +72,4 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 12x12 with 63+63 (1/8 holes): stripes 6 apart with a weak d-wave field (`6,1,.4,.08,0 d:0.05:0.1`).
 12x12 at 1/6 holes, U = 4: the state without stripes (`6,0,0,0,0 d:0.02:0.1`) is 0.0013 lower than the striped one in `12x12_60_4`, which was not measured officially.
 The same at U = 2 (`6,0,0,0,0 d:0.01:0.1`): 0.0010 lower than the striped state in `12x12_60_2`.
+U = 6 without stripes was trained and fitted by thread "Lower 288-site Hubbard energies" (`6,0,0,0,0 d:0.02:0.1` on the tables of the striped state, 20 steps, two fits of 5,120 samples). With the response, the state without stripes wins at U = 2, 4 and 6 at 1/6 holes.
