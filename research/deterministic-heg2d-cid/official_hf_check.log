@@ -1,0 +1,9 @@
+18 0.1 {'E_HF_per_electron': np.float64(40.26352107503121), 'kinetic_per_electron': np.float64(46.54211338651544), 'exchange_per_electron': np.float64(-3.685291342558744), 'xi': -5.186601937850971, 'open_shell': False}
+18 0.5 {'E_HF_per_electron': np.float64(0.6059660731637724), 'kinetic_per_electron': np.float64(1.8616845354606184), 'exchange_per_electron': np.float64(-0.7370582685117488), 'xi': -1.0373203875701944, 'open_shell': False}
+18 1 {'E_HF_per_electron': np.float64(-0.16243809728326855), 'kinetic_per_electron': np.float64(0.4654211338651546), 'exchange_per_electron': np.float64(-0.3685291342558745), 'xi': -0.5186601937850973, 'open_shell': False}
+18 2 {'E_HF_per_electron': np.float64(-0.19757433210792288), 'kinetic_per_electron': np.float64(0.11635528346628865), 'exchange_per_electron': np.float64(-0.18426456712793723), 'xi': -0.2593300968925486, 'open_shell': False}
+26 0.1 {'E_HF_per_electron': np.float64(45.98105780707078), 'kinetic_per_electron': np.float64(52.050055799120805), 'exchange_per_electron': np.float64(-3.9112411575489494), 'xi': -4.315513669002131, 'open_shell': False}
+26 0.5 {'E_HF_per_electron': np.float64(0.8682026335548301), 'kinetic_per_electron': np.float64(2.0820022319648332), 'exchange_per_electron': np.float64(-0.7822482315097901), 'xi': -0.8631027338004265, 'open_shell': False}
+42 0.1 {'E_HF_per_electron': np.float64(42.310759333012506), 'kinetic_per_electron': np.float64(48.44179148392422), 'exchange_per_electron': np.float64(-4.433318152354095), 'xi': -3.395427997115246, 'open_shell': False}
+42 0.5 {'E_HF_per_electron': np.float64(0.7114652291746262), 'kinetic_per_electron': np.float64(1.9376716593569698), 'exchange_per_electron': np.float64(-0.886663630470819), 'xi': -0.6790855994230492, 'open_shell': False}
+83528b6fd8fe40032b6ff8f5d33c30b8a3db42be
