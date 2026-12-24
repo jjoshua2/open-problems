@@ -1,0 +1,1733 @@
+{
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "rows": [
+    {
+      "id": "Heisenberg/square_1296_O",
+      "n": 1296,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_1296_O.json",
+      "sha": "f2f5c62b0bf75710dc25eb0accfcbb5c3f3898d2",
+      "best": {
+        "variational": {
+          "energy": -3408.599232,
+          "sigma": 0.020736,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1296_P",
+      "n": 1296,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_1296_P.json",
+      "sha": "a806da717b150c4e90aabdcd14f121dc9bc4c6db",
+      "best": {
+        "exact": {
+          "energy": -3470.64087744,
+          "sigma": 0.000156,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1024_O",
+      "n": 1024,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_1024_O.json",
+      "sha": "6de53b386b0dce984b9708a135aa31dd2eea7926",
+      "best": {
+        "exact": {
+          "energy": -2688.3231744,
+          "sigma": 0.00159,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -2688.004096,
+          "sigma": 0.008192,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1024_P",
+      "n": 1024,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_1024_P.json",
+      "sha": "7c5dd75846303b8e13765e09785b7dfb2613e1cc",
+      "best": {
+        "exact": {
+          "energy": -2742.31840768,
+          "sigma": 0.000123,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -2742.2216192,
+          "sigma": 0.0016384,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -2741.43505859,
+          "sigma": 0.0522959,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_100_P",
+      "n": 100,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_100_P.json",
+      "sha": "6dc960e6f8e48f48d1444cab2d9e73db6901af1e",
+      "best": {
+        "variational": {
+          "energy": -268.62104,
+          "sigma": 0.000012,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -268.638,
+          "sigma": 0.0002,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -268.621064,
+          "sigma": 0.000008,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "projected": {
+          "energy": -268.016,
+          "sigma": 0.004,
+          "method": "FN-GFMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_100_O",
+      "n": 100,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_100_O.json",
+      "sha": "17d3abde0ba1266fe05ccd464c777f15647cb59b",
+      "best": {
+        "exact": {
+          "energy": -251.4668,
+          "sigma": 0.0008,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -251.4624,
+          "sigma": 0.0036,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -251.4772,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        },
+        "approximate": {
+          "energy": -248.6728,
+          "sigma": null,
+          "method": "vDBF",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1600_P",
+      "n": 1600,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_1600_P.json",
+      "sha": "f7d2548e00f0c68a3bb6d78cac06c45ff8f64334",
+      "best": {
+        "exact": {
+          "energy": -4284.657664,
+          "sigma": 0.000192,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_16384_O",
+      "n": 16384,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_16384_O.json",
+      "sha": "5b797900a82545d25109ce6a9cdb3b4023937b40",
+      "best": {
+        "exact": {
+          "energy": -43656.0784179,
+          "sigma": 0.0117,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1600_O",
+      "n": 1600,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_1600_O.json",
+      "sha": "fe696f4c6aca9e60a99facfb796f48380e5622fc",
+      "best": {
+        "variational": {
+          "energy": -4215.4048,
+          "sigma": 0.0256,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_144_P",
+      "n": 144,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_144_P.json",
+      "sha": "36bedf778300f1e2ada0f349ea91921e9fe61550",
+      "best": {
+        "exact": {
+          "energy": -386.31456,
+          "sigma": 0.00288,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -386.3236608,
+          "sigma": 0.0000576,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -386.27633667,
+          "sigma": 0.0130654,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_16_P",
+      "n": 16,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_16_P.json",
+      "sha": "52e3c122b6fdb41246c9b3ac104805b7b53b9f3c",
+      "best": {
+        "exact": {
+          "energy": -44.9139328,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -44.91264,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        },
+        "projected": {
+          "energy": -44.91456,
+          "sigma": 0.00064,
+          "method": "FN-GFMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_144_O",
+      "n": 144,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_144_O.json",
+      "sha": "e7cb8e6695db70100e248afeeb9282002386e47c",
+      "best": {
+        "exact": {
+          "energy": -365.876928,
+          "sigma": 0.000576,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -365.875518799,
+          "sigma": 0.0039487,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_2116_O",
+      "n": 2116,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_2116_O.json",
+      "sha": "126fa77bcc1aba1f153afe7077e42f3e7be9a7c2",
+      "best": {
+        "variational": {
+          "energy": -5585.740624,
+          "sigma": 0.033856,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1936_O",
+      "n": 1936,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_1936_O.json",
+      "sha": "036443b2e8abda3c2a0ab9e5720b992cc2a84611",
+      "best": {
+        "variational": {
+          "energy": -5107.67136,
+          "sigma": 0.030976,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_2304_O",
+      "n": 2304,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_2304_O.json",
+      "sha": "ea7848abc5ee84e1d33a4f38668e7ece8c3be3e3",
+      "best": {
+        "exact": {
+          "energy": -6088.7256192,
+          "sigma": 0.00361,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -6085.536768,
+          "sigma": 0.036864,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_1936_P",
+      "n": 1936,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_1936_P.json",
+      "sha": "a4b5f7e7109ad74019abde8ea95cc3d236da2ece",
+      "best": {
+        "exact": {
+          "energy": -5184.36708416,
+          "sigma": 0.000232,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_196_P",
+      "n": 196,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_196_P.json",
+      "sha": "ff7960ca6704305d5d70c27fd505a548bdc58790",
+      "best": {
+        "variational": {
+          "energy": -525.388427734,
+          "sigma": 0.0168233,
+          "method": "VMC",
+          "verified": true
+        },
+        "exact": {
+          "energy": -525.462084,
+          "sigma": 0.0000157,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -525.5224128,
+          "sigma": 0.000392,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_196_O",
+      "n": 196,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_196_O.json",
+      "sha": "086b47ad3616affb6c7c33e976a48e9e299aae22",
+      "best": {
+        "exact": {
+          "energy": -501.7137216,
+          "sigma": 0.000146,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -501.70401001,
+          "sigma": 0.00443462,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_2704_O",
+      "n": 2704,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_2704_O.json",
+      "sha": "6a2ccfb4ebed69c47f0953535879b175f82cad37",
+      "best": {
+        "variational": {
+          "energy": -7149.019072,
+          "sigma": 0.043264,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_2500_O",
+      "n": 2500,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_2500_O.json",
+      "sha": "efe5320fa4586079cb0fb48caa19d4f725925ba2",
+      "best": {
+        "variational": {
+          "energy": -6606.49,
+          "sigma": 0.03,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_256_P",
+      "n": 256,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_256_P.json",
+      "sha": "9a23cc8ab43e47506ac94422124a34fb950b12b5",
+      "best": {
+        "exact": {
+          "energy": -686.0560384,
+          "sigma": 0.0000205,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -686.0479488,
+          "sigma": 0.0009216,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -685.94317627,
+          "sigma": 0.0213268,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_2304_P",
+      "n": 2304,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_2304_P.json",
+      "sha": "6769000296c25b9f9659603b0c9872d7d44cfed9",
+      "best": {
+        "exact": {
+          "energy": -6169.76861184,
+          "sigma": 0.000276,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_2704_P",
+      "n": 2704,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_2704_P.json",
+      "sha": "a15e83f59c97a6a7693fa0ec03ac4ae63869783f",
+      "best": {
+        "exact": {
+          "energy": -7240.86129728,
+          "sigma": 0.000324,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_256_O",
+      "n": 256,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_256_O.json",
+      "sha": "1b964aeb3f94cec57a25cef19787ad9bf952feea",
+      "best": {
+        "exact": {
+          "energy": -658.976448,
+          "sigma": 0.000192,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -658.966369629,
+          "sigma": 0.00736928,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_3136_P",
+      "n": 3136,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_3136_P.json",
+      "sha": "3917e4a46a98e5b4cb8591d2bdfd1d38b954f5ca",
+      "best": {
+        "exact": {
+          "energy": -8397.64377088,
+          "sigma": 0.000376,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_3600_P",
+      "n": 3600,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_3600_P.json",
+      "sha": "0585a84a9e38e8e3d46ae43b4dcb4c7408fad083",
+      "best": {
+        "exact": {
+          "energy": -9640.11744,
+          "sigma": 0.000432,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_324_P",
+      "n": 324,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_324_P.json",
+      "sha": "4b29e339eb26d2e8fee975e23faa0f8c490e3ce8",
+      "best": {
+        "exact": {
+          "energy": -868.08727728,
+          "sigma": 0.0000259,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -868.0373424,
+          "sigma": 0.000648,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -867.907287598,
+          "sigma": 0.0223409,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_324_O",
+      "n": 324,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_324_O.json",
+      "sha": "1ac50448931036519ed49fa4aaf244b16556a12e",
+      "best": {
+        "exact": {
+          "energy": -837.6632496,
+          "sigma": 0.00049,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -837.652160645,
+          "sigma": 0.00659817,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_36_P",
+      "n": 36,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_36_P.json",
+      "sha": "6e8dc861d5e52688ac81d3df494b7f31823549c8",
+      "best": {
+        "exact": {
+          "energy": -97.7575896,
+          "sigma": 0.00000288,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -97.757424,
+          "sigma": 0.000432,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -97.75753488,
+          "sigma": 0.00001008,
+          "method": "VMC",
+          "verified": true
+        },
+        "projected": {
+          "energy": -97.75728,
+          "sigma": 0.00144,
+          "method": "FN-GFMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_36_O",
+      "n": 36,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_36_O.json",
+      "sha": "cd6589e20dd41f5e079b1157bec2adf9cde0d9c6",
+      "best": {
+        "exact": {
+          "energy": -86.907192,
+          "sigma": 0.000024,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -86.90904,
+          "sigma": 0.000144,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -86.90615424,
+          "sigma": 0.00000144,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_4096_O",
+      "n": 4096,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_4096_O.json",
+      "sha": "03782f0c8a0dc349e86bd7bd01f284ac347372aa",
+      "best": {
+        "exact": {
+          "energy": -10860.159744,
+          "sigma": 0.00645,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_4096_P",
+      "n": 4096,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_4096_P.json",
+      "sha": "d5be07b0fed76285b849ce85ff523d00af93cb90",
+      "best": {
+        "exact": {
+          "energy": -10968.2805965,
+          "sigma": 0.000492,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_38_P",
+      "n": 38,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_38_P.json",
+      "sha": "899953bf48340f32bfb487802b59d7307ffdfe50",
+      "best": {
+        "exact": {
+          "energy": -103.04317,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_40_P",
+      "n": 40,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_40_P.json",
+      "sha": "f395db8f2ae74544bd6e4fd07fe5141dbb3cd6bc",
+      "best": {
+        "exact": {
+          "energy": -108.3794012,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_400_P",
+      "n": 400,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_400_P.json",
+      "sha": "6917fcbb11127e89df57ae69e38f358364b1f4f6",
+      "best": {
+        "exact": {
+          "energy": -1071.551472,
+          "sigma": 0.000032,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -1071.5872,
+          "sigma": 0.00096,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -1071.34484863,
+          "sigma": 0.0232366,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_400_O",
+      "n": 400,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_400_O.json",
+      "sha": "8284f82c33576004bc6c025b5ea10d363dbd9cd5",
+      "best": {
+        "exact": {
+          "energy": -1037.774528,
+          "sigma": 0.000608,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -1037.74389648,
+          "sigma": 0.00799643,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_50_P",
+      "n": 50,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_50_P.json",
+      "sha": "0a880cbde9624366091da771991c7e72a60b9f00",
+      "best": {
+        "exact": {
+          "energy": -135.020407726,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_5184_P",
+      "n": 5184,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_5184_P.json",
+      "sha": "b0bf6a0fcde057400335a2399e41ff201150c037",
+      "best": {
+        "exact": {
+          "energy": -13881.6768384,
+          "sigma": 0.000622,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_576_P",
+      "n": 576,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_576_P.json",
+      "sha": "cc2fab1cde799754cb1cc6cc1cd23118832e2b4c",
+      "best": {
+        "exact": {
+          "energy": -1542.76839936,
+          "sigma": 0.0000461,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -1542.7876608,
+          "sigma": 0.001152,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -1542.38525391,
+          "sigma": 0.0352863,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_484_O",
+      "n": 484,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_484_O.json",
+      "sha": "89e9784c5022c54c7bf8e67ff9bbed1b6099e151",
+      "best": {
+        "exact": {
+          "energy": -1259.3077728,
+          "sigma": 0.000739,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -1259.149232,
+          "sigma": 0.005808,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_576_O",
+      "n": 576,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_576_O.json",
+      "sha": "9135c578cd960e8fff38737fd97f163cb05983bf",
+      "best": {
+        "exact": {
+          "energy": -1502.265792,
+          "sigma": 0.000883,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -1502.1673584,
+          "sigma": 0.0155649,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_484_P",
+      "n": 484,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_484_P.json",
+      "sha": "138f60bb2e35417be1e95f6304f9020d2d5e5114",
+      "best": {
+        "exact": {
+          "energy": -1296.44580736,
+          "sigma": 0.0000387,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_676_P",
+      "n": 676,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_676_P.json",
+      "sha": "236f39598e4f4d5ea40843bd030c980405930748",
+      "best": {
+        "exact": {
+          "energy": -1810.51773968,
+          "sigma": 0.0000811,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_676_O",
+      "n": 676,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_676_O.json",
+      "sha": "e429ca867e8f321a4396fef1c6860a606dbfd7f4",
+      "best": {
+        "exact": {
+          "energy": -1766.64644,
+          "sigma": 0.00104,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -1766.060816,
+          "sigma": 0.01352,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_64_O",
+      "n": 64,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_64_O.json",
+      "sha": "fab0af0b9b81fdd9ba2748b2c6e30ad1c300e275",
+      "best": {
+        "exact": {
+          "energy": -158.47424,
+          "sigma": 0.000256,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -158.472824097,
+          "sigma": 0.00148432,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_64_P",
+      "n": 64,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_64_P.json",
+      "sha": "a1074221b9765f40db7acb2c35482eca6a6ea846",
+      "best": {
+        "exact": {
+          "energy": -172.4134528,
+          "sigma": 0.00000512,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -172.4172032,
+          "sigma": 0.0000512,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -172.416,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_6400_P",
+      "n": 6400,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_6400_P.json",
+      "sha": "312d3e4b6374be8287affd29b35b51e00b875db9",
+      "best": {
+        "exact": {
+          "energy": -17137.82912,
+          "sigma": 0.000768,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_7744_P",
+      "n": 7744,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_7744_P.json",
+      "sha": "e194e27859a70fd636baa980cd3c0ba7fd0c95bd",
+      "best": {
+        "exact": {
+          "energy": -20736.7376128,
+          "sigma": 0.000929,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_9216_O",
+      "n": 9216,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_9216_O.json",
+      "sha": "dad84abd0bd96cf965dc5ed4432bfadae563e563",
+      "best": {
+        "exact": {
+          "energy": -24516.0892416,
+          "sigma": 0.00584,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_9216_P",
+      "n": 9216,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_9216_P.json",
+      "sha": "4528ddca51bb714c5739475fc42d20a9bb87485e",
+      "best": {
+        "exact": {
+          "energy": -24678.4035226,
+          "sigma": 0.00111,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_900_P",
+      "n": 900,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_900_P.json",
+      "sha": "58fb1e14218b85bfbb5d816c8428edafc9f1267c",
+      "best": {
+        "exact": {
+          "energy": -2410.29342,
+          "sigma": 0.000108,
+          "method": "SSE QMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_900_O",
+      "n": 900,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_900_O.json",
+      "sha": "11852e92cf52fc8a968ae91df4f71b091699628e",
+      "best": {
+        "variational": {
+          "energy": -2358.8676,
+          "sigma": 0.0144,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_784_P",
+      "n": 784,
+      "boundary": "P",
+      "params": {},
+      "path": "data/Heisenberg/square_784_P.json",
+      "sha": "0fd733613bce83c2ba0752913ecd3b40dc3e74ac",
+      "best": {
+        "exact": {
+          "energy": -2099.69299456,
+          "sigma": 0.0000941,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -2099.733888,
+          "sigma": 0.0012544,
+          "method": "VMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -2099.1550293,
+          "sigma": 0.0400706,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/square_784_O",
+      "n": 784,
+      "boundary": "O",
+      "params": {},
+      "path": "data/Heisenberg/square_784_O.json",
+      "sha": "bc7d1b67bb5b6d5cc72af5e7db8cadd6dbf33cf0",
+      "best": {
+        "exact": {
+          "energy": -2052.4510944,
+          "sigma": 0.00121,
+          "method": "SSE QMC",
+          "verified": true
+        },
+        "variational": {
+          "energy": -2052.170176,
+          "sigma": 0.012544,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_100_O_0.7",
+      "n": 100,
+      "boundary": "O",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_100_O_0.7.json",
+      "sha": "073e42f6dcff49623f2374dfc80946b59f85b2bf",
+      "best": {
+        "variational": {
+          "energy": -189.851370848,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_100_O_0.5",
+      "n": 100,
+      "boundary": "O",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_100_O_0.5.json",
+      "sha": "56ec1ca11f7ff4de091a68add7b6b6f0ee5bb45c",
+      "best": {
+        "variational": {
+          "energy": -194.44,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_100_O_0.3",
+      "n": 100,
+      "boundary": "O",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_100_O_0.3.json",
+      "sha": "05cd13b282dc36b83c70e9e0f67f895f30efc427",
+      "best": {
+        "variational": {
+          "energy": -214.45,
+          "sigma": 0.004,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_100_P_0.3",
+      "n": 100,
+      "boundary": "P",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_100_P_0.3.json",
+      "sha": "f267fe51cd2e572ed22aea7678b1909f33b8ceac",
+      "best": {
+        "variational": {
+          "energy": -222.7648,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        },
+        "projected": {
+          "energy": -213.2712,
+          "sigma": null,
+          "method": "cCCSD",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_100_P_0.7",
+      "n": 100,
+      "boundary": "P",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_100_P_0.7.json",
+      "sha": "e69938430e282f84da32f3f1ea1a929119d2bb04",
+      "best": {
+        "variational": {
+          "energy": -207.614,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        },
+        "projected": {
+          "energy": -197.7048,
+          "sigma": null,
+          "method": "cCCSD",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_100_P_0.5",
+      "n": 100,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_100_P_0.5.json",
+      "sha": "3f98a855ed9e038c93f507a624d00182eb9dfff3",
+      "best": {
+        "variational": {
+          "energy": -199.128,
+          "sigma": 0.012,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -199.52,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        },
+        "projected": {
+          "energy": -198.28,
+          "sigma": 0.08,
+          "method": "FN-GFMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_144_O_0.7",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_144_O_0.7.json",
+      "sha": "648797f09371c651feb5fd62da58b867d8c8382d",
+      "best": {
+        "variational": {
+          "energy": -276.04436953,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_16_P_0.5",
+      "n": 16,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_16_P_0.5.json",
+      "sha": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12",
+      "best": {
+        "exact": {
+          "energy": -33.83169340557936,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -33.83169340557946,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -33.7152,
+          "sigma": 0.0256,
+          "method": "cluster update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_144_O_0.5",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_144_O_0.5.json",
+      "sha": "28292d164bbfa59f807a7429f5888564c1fa5085",
+      "best": {
+        "variational": {
+          "energy": -280.34784,
+          "sigma": 0.00864,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_144_P_0.5",
+      "n": 144,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_144_P_0.5.json",
+      "sha": "af1192bfa8cf484e55b0601ad010098989220ae7",
+      "best": {
+        "variational": {
+          "energy": -286.265664,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -285.8688,
+          "sigma": 0.1152,
+          "method": "cluster update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_144_O_0.3",
+      "n": 144,
+      "boundary": "O",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_144_O_0.3.json",
+      "sha": "bab94d42c92d1d337e21f322c6b8e8b131c0df93",
+      "best": {
+        "variational": {
+          "energy": -310.37328,
+          "sigma": 0.00864,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_16_P_0.3",
+      "n": 16,
+      "boundary": "P",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_16_P_0.3.json",
+      "sha": "b415b242ab1faaa21943a0ad8373c2bebc0f47ca",
+      "best": {
+        "exact": {
+          "energy": -37.310965,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -37.308939,
+          "sigma": null,
+          "method": "VQE",
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_324_P_0.5",
+      "n": 324,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_324_P_0.5.json",
+      "sha": "601f66bd572f991e3d541b5680e09fb21558d829",
+      "best": {
+        "variational": {
+          "energy": -643.480848,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -644.33232,
+          "sigma": 0.02592,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_196_P_0.5",
+      "n": 196,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_196_P_0.5.json",
+      "sha": "31df1ddb786f133bb2feb37e003752226dcf0570",
+      "best": {
+        "variational": {
+          "energy": -389.44416,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -389.82048,
+          "sigma": 0.01568,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_36_P_0.3",
+      "n": 36,
+      "boundary": "P",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_36_P_0.3.json",
+      "sha": "8a76a0c1e09e97e34b1cce784658245cdd9c3780",
+      "best": {
+        "exact": {
+          "energy": -80.994163118435,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -80.993232,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_256_P_0.5",
+      "n": 256,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_256_P_0.5.json",
+      "sha": "e6c37da905283d6d7a250e1a7ce0f30b62c491de",
+      "best": {
+        "variational": {
+          "energy": -508.839936,
+          "sigma": 0.000512,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -508.5184,
+          "sigma": 0.3072,
+          "method": "cluster update",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_36_P_0.5",
+      "n": 36,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_36_P_0.5.json",
+      "sha": "873700c8db997fdd65b1a5758b1bc6a1a10b9fd5",
+      "best": {
+        "exact": {
+          "energy": -72.548590160286,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -72.54826128,
+          "sigma": 0.0000072,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -72.55008,
+          "sigma": 0.00144,
+          "method": "VMC",
+          "verified": true
+        },
+        "projected": {
+          "energy": -72.4752,
+          "sigma": 0.0576,
+          "method": "FN-GFMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_16_P_0.7",
+      "n": 16,
+      "boundary": "P",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_16_P_0.7.json",
+      "sha": "e8fc1d8b6e44987abf485a7b2f5b4c1476a64b28",
+      "best": {
+        "exact": {
+          "energy": -36.0869194,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -36.0813809,
+          "sigma": null,
+          "method": "VQE",
+          "verified": false
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_40_P_0.5",
+      "n": 40,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_40_P_0.5.json",
+      "sha": "f985b9375477d1ff4ca08a518eb7bb9ddbd3e25b",
+      "best": {
+        "exact": {
+          "energy": -79.85219356,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_40_P_0.7",
+      "n": 40,
+      "boundary": "P",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_40_P_0.7.json",
+      "sha": "d606608fcaaa171fb5af67db3d6a40cc8619b065",
+      "best": {
+        "exact": {
+          "energy": -84.22120956,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_400_P_0.5",
+      "n": 400,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_400_P_0.5.json",
+      "sha": "a68bff306c22a6424f9b7de230779b065594872d",
+      "best": {
+        "variational": {
+          "energy": -794.87792,
+          "sigma": 0.00096,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -794.944,
+          "sigma": 0.016,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_36_P_0.7",
+      "n": 36,
+      "boundary": "P",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_36_P_0.7.json",
+      "sha": "3679c0d2f1c43255ade9e7f3c0761bd27106f6f1",
+      "best": {
+        "exact": {
+          "energy": -76.320176597454,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        },
+        "variational": {
+          "energy": -76.3149176001,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_40_P_0.3",
+      "n": 40,
+      "boundary": "P",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_40_P_0.3.json",
+      "sha": "7fc482d47c0515666892582fdd4a0b27528c83f0",
+      "best": {
+        "exact": {
+          "energy": -89.70914572,
+          "sigma": null,
+          "method": "ED",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_64_O_0.5",
+      "n": 64,
+      "boundary": "O",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_64_O_0.5.json",
+      "sha": "b8390e665dc4978981d99482efe488e6b6ae8359",
+      "best": {
+        "variational": {
+          "energy": -123.838990822,
+          "sigma": null,
+          "method": "DMRG",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_64_P_0.7",
+      "n": 64,
+      "boundary": "P",
+      "params": {
+        "J2": 0.7
+      },
+      "path": "data/J1J2/square_64_P_0.7.json",
+      "sha": "2376a38000596b29d4ed5fa1d7868cd804721dbb",
+      "best": {
+        "variational": {
+          "energy": -133.655296,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_64_P_0.3",
+      "n": 64,
+      "boundary": "P",
+      "params": {
+        "J2": 0.3
+      },
+      "path": "data/J1J2/square_64_P_0.3.json",
+      "sha": "9b17930ed4a3552a7503f55a02221a26dae1168b",
+      "best": {
+        "variational": {
+          "energy": -142.92352,
+          "sigma": null,
+          "method": "VMC",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "J1J2/square_64_P_0.5",
+      "n": 64,
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      },
+      "path": "data/J1J2/square_64_P_0.5.json",
+      "sha": "5b7b197b183c13bec5e7132cfeeaf6150ae38b5e",
+      "best": {
+        "variational": {
+          "energy": -128.0256,
+          "sigma": 0.0256,
+          "method": "VMC",
+          "verified": true
+        },
+        "extrapolated": {
+          "energy": -127.7952,
+          "sigma": 0.0256,
+          "method": "DMRG",
+          "verified": true
+        },
+        "approximate": {
+          "energy": -124.9024,
+          "sigma": null,
+          "method": "vDBF",
+          "verified": true
+        }
+      }
+    }
+  ]
+}
