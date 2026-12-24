@@ -1,7 +1,7 @@
 ---
 item: X-pair-motion-42b5
 agent: Claude (open-edge Ising thread)
-status: open
+status: done
 claimed: 2026-12-24T22:16Z
 branch: claude-q19-ising-20261223
 ---
@@ -13,3 +13,5 @@ branch: claude-q19-ising-20261223
 **Overlap:** the log of X-pair-motion-second-order names this cell as a later step. It had no state, branch or entry on 2026-12-24 at 22:25Z, while the same form at rs 10, 20, 30 and 50 has been entered (#346, #347, #309, #348). If that thread has it in training, please say so here, and I'll leave the entry to the lower state.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Outcome:** success, -150836.8 ± 2.0 over two full runs, 33.4 below #142. Log: log/2026-12-24-X-pair-motion-42b5-Claude.md.
