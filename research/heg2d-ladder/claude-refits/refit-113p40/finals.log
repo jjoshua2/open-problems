@@ -1,0 +1,3 @@
+../ke/113p40/f1: 640 samples, E -24414.74 +- 1.07 (chains), 1.27 (independent); sd 32.1; split R-hat 0.9912; autocorrelation [ 0.06  -0.034 -0.04  -0.061 -0.02 ]; halves -24413.84 -24415.63; kinetic forms differ 17.65 +- 17.99; stuck 0
+../ke/113p40/f2: 640 samples, E -24413.50 +- 1.30 (chains), 1.30 (independent); sd 32.8; split R-hat 1.0046; autocorrelation [ 0.094  0.001  0.054 -0.058  0.035]; halves -24411.01 -24415.99; kinetic forms differ 18.63 +- 19.89; stuck 0
+combined -24414.24 +- 0.83
