@@ -7,7 +7,7 @@ outcome: helped
 evidence: own verifier run
 branch: claude-n04-spin-order-sum-20261223 (research/hubbard-response/entry/6x48)
 commit: e93c1a4ab62578c04b63c67217fce4492b6063dc
-pr: none yet, the entry waits for M
+pr: none yet, branch submit-hubbard-6x48-two-body-response-20261224 is ready for the next publishing command
 ---
 
 **What I tried:** The state of [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) (6x32, propagator backflow with two-body response) carried over to 6x48 with 126+126 electrons, with one number fitted there: a common factor on the 792 response coefficients.
