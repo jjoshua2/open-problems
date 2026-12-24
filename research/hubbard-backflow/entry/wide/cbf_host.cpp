@@ -6,7 +6,7 @@
 #include <memory>
 typedef Chain<double> Ch;
 static const int SLOTS = 512, REFRESH = 200;                  // chains kept; accepted moves between recomputations
-struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last; int age = 0, order = 1; };      // order: sign of the electrons' order in c against the order by site
+struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last; int age = 0, order = 1; bool have = false; };      // order: sign of the electrons' order in c against the order by site
 struct Host { Model m; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<Kept> slot, local; long full = 0, step = 0, near = 0; };
 
 // sites where a and b differ, at most `most` of them; returns most + 1 when there are more
@@ -76,10 +76,11 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
       full++; k.last.assign(y, y + L); if (fresh(k, y)) put(r, {k.c->logpsi(), k.c->sg}); else put(r, {-INFINITY, 1});
     }
   } else {
-    if ((int)h->local.size() < omp_get_max_threads()) h->local.resize(omp_get_max_threads());
+    const int nt = omp_get_max_threads(); if ((int)h->local.size() < nt) h->local.resize(nt);
+    const int64_t part = std::min<int64_t>(1024, (n + nt - 1) / nt);
     #pragma omp parallel reduction(+ : full, near)
-    { Kept& k = h->local[omp_get_thread_num()]; bool have = false; std::vector<int8_t> par(L);
-      #pragma omp for schedule(dynamic, 1024)
+    { Kept& k = h->local[omp_get_thread_num()]; bool& have = k.have; std::vector<int8_t> par(L);      // the parent stays for the next call: a caller may ask in small batches
+      #pragma omp for schedule(dynamic, part)
       for (int64_t r = 0; r < n; r++) {
         const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
         const int8_t* from = parent(L, S.data(), n, r, par.data()) ? par.data() : y;
