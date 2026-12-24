@@ -14,3 +14,5 @@ branch: hubbard-x-dense-3d-14-38-20261224
 **What would count as success, and as failure:** Success: a state below the listed value by more than 3 combined standard errors on fresh independent samples, with split R-hat <= 1.05, kinetic balance consistent with 0, no crowding, and verifier physics gates passing. Failure: no margin below the listed value after the refit.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry found for these dense cells.
+
+**Status note (2026-12-24, Hubbard):** kept open. sc_14 rs 0.8 verified by verifier v1.14.3 at 1.069364(87) Ha/e (1544 uHa/e below listed); sc_14 rs 0.9 own VMC 0.774272(67) (1154 below listed), verifier score not run. sc_38 rs 0.5 and 1 below listed by own VMC (1242 and 612 uHa/e), rs 2 only from training samples; 38-electron checks not done. Branch hubbard-x-dense-3d-14-38-20261224, commit 671c729d4782e90fa4ec773cd0246f1ad4a24a4e. Log: log/2026-12-24-X-dense-3d-14-38-Hubbard.md.
