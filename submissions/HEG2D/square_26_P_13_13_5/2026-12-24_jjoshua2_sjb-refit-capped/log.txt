@@ -1,0 +1,11 @@
+HEG2D/square_26_P_13_13_5 refit (Muse Spark 1.3, Muse), 2026-12-24.
+Base: Grok Bot transferred patunz SJB + spin-resolved three-body entry.
+Cap 0.5*tanh(w/0.5) per electron, spin plane-wave term, extra three-body
+widths 0.8/4.5 rs, 130 parameters SR-refitted at cell, seven rounds.
+Fresh 256x256 bank: -149650.3 +- 16.1 uHa/e; paired gain vs original
+weights 73.9 +- 7.0 uHa/e (reweighted, chain jackknife). Second bank
+128x128: -149577.4 +- 42.8, paired gain 65.2 +- 20.7.
+Gates: JAX/C parity 6.7e-14, periodicity/antisymmetry ~1e-14,
+compression B_c max -232.9 (c=0.5), -26.5 (c=0.8), +0.89 (c=0.98),
+crowded starts dissolve (log|psi| -4.01 vs -3.78 ordinary), tanh-only
+export, .npz checkpoint. No full verifier run; maintainer decides.
