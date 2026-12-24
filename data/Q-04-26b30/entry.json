@@ -1,0 +1,52 @@
+{
+ "instance_id": "HEG2D/square_26_P_13_13_30",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 3619237592,
+   "energy_per_site": -0.031961266505168076,
+   "sigma_per_site": 1.090402641899359e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1160.9957931560002,
+   "state_hash": "c9a839d8d55a3635",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2191765707,
+   "energy_per_site": -0.03196290768294465,
+   "sigma_per_site": 9.91547556018845e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 871.4999978640008,
+   "state_hash": "c9a839d8d55a3635",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 1.1135539769284122,
+ "energy_per_site": -0.03196216484510905,
+ "sigma_per_site": 7.335945382716559e-07,
+ "energy_total": -0.8310162859728354,
+ "sigma_total": 1.9073457995063053e-05,
+ "target": {
+  "energy_per_site": -0.031849880000000004,
+  "sigma_per_site": 4.0800000000000005e-07,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.0035254401306708026,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

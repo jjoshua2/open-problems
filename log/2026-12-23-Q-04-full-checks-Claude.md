@@ -12,7 +12,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 **What I tried:** Two runs of the official verifier (v1.14.3) at the full 65,536-sample budget on each entry's own unchanged code and weights, with two random seeds drawn before the runs, then `combine`. CPU only. A C++ kernel replaces the two slow inner loops, log|psi| in the moves and the kinetic energy ([library page](../library/code/heg-fast-verifier-kernels.md)). It gives the unmodified verifier's result to every printed digit on the three runs where both exist. Random numbers, Coulomb energy, statistics and gates are the verifier's.
 
-**Result:** 16 entries have both runs, and 16 of them pass. Energies in µHa per electron.
+**Result:** 18 entries have both runs, and 18 of them pass. Energies in µHa per electron.
 
 | Entry | System | Stated in the entry | Evidence before | Two full runs, combined | Shift (sigma) | Seeds differ by (sigma) | Largest R-hat | Below the listed value by | Passes | Crowded starts |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -23,10 +23,12 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 | [#130](https://github.com/quantum-many-body-leaderboard/open-problems/pull/130) | 2D 26, rs 5 | -149662.40 ± 50.18 | two full verifier runs by us, both passed: **-149601.8 ± 9.2** | **-149601.83 ± 9.16** | +1.2 | 0.7 | 1.0091 | 115.5 ± 9.6 | yes | clear |
 | [#45](https://github.com/quantum-many-body-leaderboard/open-problems/pull/45) | 2D 26, rs 10 | -85510.68 ± 18.44 | two full verifier runs by us, both passed: **-85481.6 ± 3.5** | **-85481.60 ± 3.55** | +1.5 | 1.2 | 1.0115 | 145.4 ± 3.8 | yes | clear |
 | [#41](https://github.com/quantum-many-body-leaderboard/open-problems/pull/41) | 2D 26, rs 20 | -46346.02 ± 9.02 | our own sampling, no verifier run | **-46340.98 ± 1.40** | +0.6 | 0.0 | 1.0133 | 106.7 ± 1.5 | yes | clear |
+| [#42](https://github.com/quantum-many-body-leaderboard/open-problems/pull/42) | 2D 26, rs 30 | -31962.07 ± 1.39 | one longer verifier run by us, qualified with warnings | **-31962.16 ± 0.73** | -0.1 | 1.1 | 1.0199 | 112.3 ± 0.8 | yes | clear |
 | [#131](https://github.com/quantum-many-body-leaderboard/open-problems/pull/131) | 2D 37 polarized, rs 5 | -144666.07 ± 15.79 | two full verifier runs by us, both passed: **-144649.0 ± 2.9** | **-144649.05 ± 2.86** | +1.1 | 0.4 | 1.0065 | 919.1 ± 40.1 | yes | clear |
 | [#53](https://github.com/quantum-many-body-leaderboard/open-problems/pull/53) | 2D 37 polarized, rs 10 | -84896.31 ± 1.06 | two full verifier runs by us, both passed: **-84897.1 ± 1.4** | **-84897.12 ± 1.41** | -0.5 | 0.5 | 1.0078 | 255.9 ± 2.2 | yes | clear |
 | [#47](https://github.com/quantum-many-body-leaderboard/open-problems/pull/47) | 2D 37 polarized, rs 20 | -46324.00 ± 3.74 | six full-budget seeds by us; the first pair disagrees, so it does not pass yet: **-46322.5 ± 0.4** | **-46322.90 ± 0.63** | +0.3 | 3.7 | 1.0093 | 40.3 ± 0.8 | NO | clear |
 | [#40](https://github.com/quantum-many-body-leaderboard/open-problems/pull/40) | 2D 37 polarized, rs 30 | -31957.43 ± 3.34 | two full verifier runs by us, both passed: **-31955.5 ± 0.5** | **-31955.48 ± 0.52** | +0.6 | 0.6 | 1.0112 | 46.0 ± 0.6 | yes | some stay, negligible weight |
+| [#142](https://github.com/quantum-many-body-leaderboard/open-problems/pull/142) | 2D 42, rs 5 | -150164.36 ± 45.41 | one short verifier run by us, convergence check failed | **-150199.82 ± 8.39** | -0.8 | 1.2 | 1.0094 | 564.8 ± 9.3 | yes | clear |
 | [#93](https://github.com/quantum-many-body-leaderboard/open-problems/pull/93) | 2D 42, rs 10 | -85609.20 ± 2.48 | our own sampling, no verifier run | **-85608.94 ± 2.99** | +0.1 | 0.7 | 1.0112 | 166.4 ± 3.1 | yes | clear |
 | [#48](https://github.com/quantum-many-body-leaderboard/open-problems/pull/48) | 2D 42, rs 20 | -46314.99 ± 8.50 | our own sampling, no verifier run | **-46310.82 ± 1.21** | +0.5 | 0.6 | 1.0196 | 75.5 ± 1.3 | yes | clear |
 | [#110](https://github.com/quantum-many-body-leaderboard/open-problems/pull/110) | 2D 57 polarized, rs 5 | -143668.46 ± 4.48 | our own sampling, no verifier run | **-143667.84 ± 3.61** | +0.1 | 0.6 | 1.0068 | 1417.8 ± 50.1 | yes | some stay, negligible weight |
@@ -37,12 +39,12 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 - **Shift** is the full-budget energy minus the stated one, over their combined error. Positive means the entry states an energy lower than what the state gives.
 - **Entries that don't hold up:** 
   - #47: shift +0.3 sigma, failed gates [], the two measurements differ by 3.7 sigma (limit 2.5). Seeds: -46325.23, -46320.59, -46323.22, -46321.82, -46321.94, -46322.31 (each ± 0.89); all 6 together -46322.55 ± 0.37, chi squared 15.5 for 5 degrees of freedom. The first pair fails the agreement rule. The four later seeds, drawn before they ran, agree with each other and either pair of them passes, so a re-measurement will most likely pass: about 1 pair in 4,000 should differ this much, and we have not found a slow mode (R-hat 1.009, the chain means spread as expected).
-- **Short runs that failed only because they were short:** none. The same state and weights pass at the full budget.
+- **Short runs that failed only because they were short:** #142. The same state and weights pass at the full budget.
 - **Below a published estimate:** #110 (second sampler not run yet); #54 (second sampler not run yet); #52 (second sampler run: -22977.43 ± 2.38, 0.7 sigma from the first, claim_ready is true). The verifier flags these because the energy is also below an extrapolated or otherwise non-variational value in the table, and it asks for a run with its second sampler before a claim.
-- **Crowded starts, entries not in the table yet:** no hidden weight in #112, #100, #129, #121, #140, #15, #17, #19, #21, #42, #43, #56, #63, #66, #74, #75, #76, #77, #79, #92, #95, #96, #98, #99, #114, #115, #120, #124, #125, #126, #127, #128, #133, #134, #136, #137, #139, #141, #142, #145, #148, #149, #151, #156, #159, #177, #181, #158, #94, #97, #111, #113, #132, #152, #18, #20, #22, #26, #57, #78, #116. Hidden weight in: none.
+- **Crowded starts, entries not in the table yet:** no hidden weight in #112, #100, #129, #121, #140, #15, #17, #19, #21, #43, #56, #63, #66, #74, #75, #76, #77, #79, #92, #95, #96, #98, #99, #114, #115, #120, #124, #125, #126, #127, #128, #133, #134, #136, #137, #139, #141, #145, #148, #149, #151, #156, #159, #177, #181, #158, #94, #97, #111, #113, #132, #152, #18, #20, #22, #26, #57, #78, #116. Hidden weight in: none.
 - Scorecards are in `data/Q-04-<cell>/`.
 
-**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #16 (rhat); #130 (tails); #45 (rhat, tails); #41 (rhat, tails); #53 (tails); #40 (modes, rhat); #93 (rhat, tails); #48 (modes, rhat, tails); #54 (tails); #55 (rhat, tails); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
+**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #16 (rhat); #130 (tails); #45 (rhat, tails); #41 (rhat, tails); #42 (rhat, tails); #53 (tails); #40 (modes, rhat); #93 (rhat, tails); #48 (modes, rhat, tails); #54 (tails); #55 (rhat, tails); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
 
 **Why it worked or failed, if known:** With 4,096 samples each of the 128 chains holds 32 samples, too few for the convergence check at these densities.
 
