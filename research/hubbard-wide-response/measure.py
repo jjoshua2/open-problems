@@ -1,0 +1,4 @@
+import sys,time,numpy as np,pbf,fast,hubbf as H
+"""energy of a state with its response: rmeas.py state chains samples thin burn seed; starts from random configurations warmed by the propagator state alone"""
+f=sys.argv[1]; nc,ns,thin,burn,seed=map(int,sys.argv[2:7]); st,d=pbf.load(f); L=st.geo.L; R=fast.Resp(st,(.4,),1); r=H.seeds(nc,seed); x=H.random_conf(st.geo.lat,nc,*st.N,seed); t=time.time(); st.run(x,r,seeded=False,burn=100,single=True,eloc=False); R.run(d['coef'],float(d['c0']),x,r,burn=burn,eloc=False)
+o=R.run(d['coef'],float(d['c0']),x,r,ns=ns,thin=thin); e=o[1]/L; h=np.concatenate([e[:ns//2],e[ns//2:2*(ns//2)]],1); W=h.var(0,ddof=1).mean(); Rh=np.sqrt((ns//2-1)/(ns//2)+h.mean(0).var(ddof=1)/W); print(f,f'{e.mean():.6f} +- {e.mean(0).std(ddof=1)/np.sqrt(nc):.6f} var/L {e.var()*L:.4f} Rhat {Rh:.4f} n {e.size} {time.time()-t:.0f}s',flush=True)
