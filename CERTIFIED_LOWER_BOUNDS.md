@@ -1740,3 +1740,22 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG3D/sc_19_P_19_0_5 | -88971/1000000 | -1690449/1000000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
 | HEG3D/sc_19_P_19_0_10 | -1621/25000 | -30799/25000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
 | HEG3D/sc_27_P_27_0_5 | -88599/1000000 | -2392173/1000000 | HEG3D-SC-TWO-BALL | ready; certified two-ball refinement |
+
+### Dec 24: held-out adaptive two-ball shape transfer
+
+[Transfer proof](https://github.com/jjoshua2/open-problems/tree/80fb16fe6cd3fcd761c0494ee3dd48c9a4e07060/research/certified-heg3d-adaptive-two-ball-transfer): 12/12 strict improvements at previously held-out sizes N54,66,114 (rs4–20), using only fixed shape family learned from small N7/14/19/27 with per-instance b and CAR norm. At rs5 all three sizes prefer r=1/3, mass=1/4, outer=9/10, gains .002351/.002243/.002543 Ha/e. At rs20 all prefer r=2/5, mass=1/10, outer=39/40. Selected exact replays, separate charge integral and strict mode/geometry audits passed. No new distinct instances and no acceptance or physical-phase claim.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_54_P_27_27_4 | -59899/500000 | -1617273/250000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_54_P_27_27_5 | -109587/1000000 | -2958849/500000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_54_P_27_27_7.5 | -86409/1000000 | -2333043/500000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_54_P_27_27_10 | -70157/1000000 | -1894239/500000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_54_P_27_27_15 | -25291/500000 | -682857/250000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_54_P_27_27_20 | -19731/500000 | -532737/250000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_66_P_33_33_5 | -3403/31250 | -112299/15625 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_66_P_33_33_10 | -70041/1000000 | -2311353/500000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_66_P_33_33_20 | -39429/1000000 | -1301157/500000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_114_P_57_57_5 | -21739/200000 | -1239123/100000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_114_P_57_57_10 | -35053/500000 | -1998021/250000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
+| HEG3D/sc_114_P_57_57_20 | -19723/500000 | -1124211/250000 | HEG3D-SC-TWO-BALL-TRANSFER | ready; certified held-out size transfer |
