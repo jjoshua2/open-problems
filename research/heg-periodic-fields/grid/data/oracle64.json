@@ -1,0 +1,199 @@
+{
+ "n": 64,
+ "rs": 30,
+ "spin": "gasP",
+ "model": {
+  "10": "gridG64r30A",
+  "11": "gridG64r30A"
+ },
+ "native": true,
+ "modelSHA256": {
+  "10": "d2fba46bf4a54b4733e599635a9719e0470b31b7c95ec047bac7af82943eca11",
+  "11": "d2fba46bf4a54b4733e599635a9719e0470b31b7c95ec047bac7af82943eca11"
+ },
+ "torch": "2.11.0+cu128",
+ "K": 8.680555555555555,
+ "cases": [
+  {
+   "twist": "10",
+   "case": "fresh",
+   "bank": "gridG64r30A10",
+   "index": [
+    3,
+    768
+   ],
+   "coordinatesSHA256": "54ea077ff7cedb0b0c7c077c2af046ab370e39e5bdd564d6ad5f08d7694c51a3",
+   "oracle": {
+    "sign": -1,
+    "log": -558.8969939743195,
+    "gate": -4.8009626632813545,
+    "gradMax": 3.6899172276162315,
+    "logTrace": -549.3155091147602,
+    "kinetic": 2798.388553258533,
+    "potential": -34714.14621286144,
+    "energy": -31915.757659602903,
+    "balance": 828.4133121181064
+   },
+   "absError": {
+    "ewaldSplit": 7.275957614183426e-12,
+    "sign": 0.0,
+    "log": 4.547473508864641e-13,
+    "gradient": 3.802513859341161e-14,
+    "scaledLogTrace": 3.947459643111668e-12,
+    "kinetic": 5.4569682106375694e-12,
+    "potential": 5.165929906070232e-10,
+    "energy": 5.129550117999315e-10,
+    "sourcePotential": 5.165929906070232e-10,
+    "sourceEnergy": 5.129550117999315e-10,
+    "sourceKinetic": 5.4569682106375694e-12,
+    "sourceBalance": 7.048583938740194e-12
+   },
+   "failures": [],
+   "seconds": 1.7058313480229117
+  },
+  {
+   "twist": "10",
+   "case": "transition",
+   "bank": "gridG64r30A10",
+   "index": {
+    "start": [
+     7,
+     1344
+    ],
+    "initialGate": -4.2029423615443955,
+    "method": "score",
+    "steps": 1
+   },
+   "coordinatesSHA256": "86e3c79979c085757dcdd118739d3b6ecc1182be2e6cbdf3dc158afea2807d2d",
+   "oracle": {
+    "sign": -1,
+    "log": -556.6322525696572,
+    "gate": -3.7499999999999933,
+    "gradMax": 3.4929118181059193,
+    "logTrace": -572.4481625033876,
+    "kinetic": 2676.536826225884,
+    "potential": -34441.052038143076,
+    "energy": -31764.51521191719,
+    "balance": 383.9055751654173
+   },
+   "absError": {
+    "ewaldSplit": 4.3655745685100555e-11,
+    "sign": 0.0,
+    "log": 1.4779288903810084e-12,
+    "gradient": 3.220340660803345e-14,
+    "scaledLogTrace": 1.6776703483224586e-11,
+    "kinetic": 1.6370904631912708e-11,
+    "potential": 7.785274647176266e-10,
+    "energy": 7.967173587530851e-10
+   },
+   "failures": [],
+   "seconds": 1.9908532469999045
+  },
+  {
+   "twist": "11",
+   "case": "fresh",
+   "bank": "gridG64r30A11",
+   "index": [
+    3,
+    768
+   ],
+   "coordinatesSHA256": "9bdce2477b3695dbc03361f68f01efe33896e34de22d74a8fa8927b0a2c787ba",
+   "oracle": {
+    "sign": 1,
+    "log": -566.0971694317103,
+    "gate": -4.808137230290069,
+    "gradMax": 4.653358307413939,
+    "logTrace": -553.7891616529125,
+    "kinetic": 1785.603295531693,
+    "potential": -33716.32868446661,
+    "energy": -31930.725388934916,
+    "balance": -1235.9909927292572
+   },
+   "absError": {
+    "ewaldSplit": 2.1827872842550278e-11,
+    "sign": 0.0,
+    "log": 5.684341886080801e-13,
+    "gradient": 4.39648317751562e-14,
+    "scaledLogTrace": 2.9605947323337505e-12,
+    "kinetic": 4.547473508864641e-13,
+    "potential": 8.949427865445614e-10,
+    "energy": 8.949427865445614e-10,
+    "sourcePotential": 8.949427865445614e-10,
+    "sourceEnergy": 8.949427865445614e-10,
+    "sourceKinetic": 4.547473508864641e-13,
+    "sourceBalance": 1.8189894035458565e-12
+   },
+   "failures": [],
+   "seconds": 1.815626958035864
+  },
+  {
+   "twist": "11",
+   "case": "transition",
+   "bank": "gridG64r30A11",
+   "index": {
+    "start": [
+     10,
+     384
+    ],
+    "initialGate": -4.22614097556973,
+    "method": "score",
+    "steps": 1
+   },
+   "coordinatesSHA256": "51fd56d87fa1cc71d2e109faf1118a90d0421008740ce26c45d92b883f5f3949",
+   "oracle": {
+    "sign": 1,
+    "log": -559.3705689854593,
+    "gate": -3.75,
+    "gradMax": 4.0585178361146275,
+    "logTrace": -568.1694269254558,
+    "kinetic": 2473.5329611756365,
+    "potential": -34142.46874555732,
+    "energy": -31668.935784381687,
+    "balance": 15.039646956691286
+   },
+   "absError": {
+    "ewaldSplit": 4.3655745685100555e-11,
+    "sign": 0.0,
+    "log": 1.1368683772161603e-13,
+    "gradient": 3.574918139293004e-14,
+    "scaledLogTrace": 8.881784197001252e-12,
+    "kinetic": 9.549694368615746e-12,
+    "potential": 2.473825588822365e-10,
+    "energy": 2.546585164964199e-10
+   },
+   "failures": [],
+   "seconds": 1.8511159640038386
+  }
+ ],
+ "limits": {
+  "sign": 0.0,
+  "log": 1e-07,
+  "gradient": 1e-07,
+  "scaledLogTrace": 1e-05,
+  "kinetic": 1e-05,
+  "potential": 1e-05,
+  "energy": 2e-05,
+  "ewaldSplit": 1e-06,
+  "sourcePotential": 1e-05,
+  "sourceEnergy": 2e-05,
+  "sourceKinetic": 1e-05,
+  "sourceBalance": 2e-05
+ },
+ "maxAbsError": {
+  "ewaldSplit": 4.3655745685100555e-11,
+  "sign": 0,
+  "log": 1.4779288903810084e-12,
+  "gradient": 4.39648317751562e-14,
+  "scaledLogTrace": 1.6776703483224586e-11,
+  "kinetic": 1.6370904631912708e-11,
+  "potential": 8.949427865445614e-10,
+  "energy": 8.949427865445614e-10,
+  "sourcePotential": 8.949427865445614e-10,
+  "sourceEnergy": 8.949427865445614e-10,
+  "sourceKinetic": 5.4569682106375694e-12,
+  "sourceBalance": 7.048583938740194e-12
+ },
+ "passed": true,
+ "seconds": 8.15537818899611,
+ "peakKiB": 644304
+}
