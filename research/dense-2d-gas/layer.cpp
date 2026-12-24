@@ -254,3 +254,9 @@ void hmc(int W,double*X,double*lp,int ntraj,int nleap,double eps,uint64_t seed,d
 }
 #include "measure.inc"
 #include "screen.inc"
+// The verifier's all-electron or one-electron Metropolis moves: disp (k,nc,2n) unit displacements, logu (k,nc), square cell, positions wrapped as the verifier does
+extern "C" void mrun(double*x,double*la,double step,const double*disp,const double*logu,int k,int nc,unsigned char*acc){const int N=S.d2;const double L=S.L,iL=1/L;
+  #pragma omp parallel for schedule(dynamic,1)
+  for(int c=0;c<nc;c++){ftz();Work w(S.np);Det D;V y(N);double*X=x+(size_t)c*N;for(int t=0;t<k;t++){const double*d=disp+((size_t)t*nc+c)*N;
+    for(int i=0;i<N;i++){double f=(X[i]+step*d[i])*iL;f-=std::floor(f);y[i]=f*L;}
+    bool ok;double l=core(y.data(),nullptr,w,D,0,nullptr,ok);if(!ok||!fin(l))l=BAD;bool a=logu[(size_t)t*nc+c]<2*(l-la[c]);acc[(size_t)t*nc+c]=a;if(a){memcpy(X,y.data(),8*N);la[c]=l;}}}}

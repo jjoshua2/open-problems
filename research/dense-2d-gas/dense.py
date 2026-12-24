@@ -16,9 +16,11 @@ def use(g,s): eg.setcoef(g,s['c'],s['eta'],ZERO,s['bf'])
 def warm(g,s,W,seed,eps,nl):
     use(g,s); X=eg.start(g,W,seed)
     if seed%2: X=np.random.default_rng(seed).uniform(0,g.L,X.shape)
-    for k in range(8):
+    old=np.full(W,np.nan); K=8 if g.n<60 else 12
+    for k in range(K):   # a start next to a node can freeze: replace frozen or very unlikely walkers by copies of others, during warm-up only
         lp,st=g.hmc(X,10,nl,eps*(.3 if k<2 else 1),seed*1000+k)
-        if 2<=k<=4: bad=lp<np.median(lp)-40; ok=np.flatnonzero(~bad); X[bad]=X[np.random.default_rng(seed+k).choice(ok,bad.sum())]
+        if 2<=k<K-2: bad=(lp<np.median(lp)-60)|(lp==old); ok=np.flatnonzero(~bad); X[bad]=X[np.random.default_rng(seed+k).choice(ok,bad.sum())]
+        old=lp
     return X
 def sample(g,s,X,blocks,seed,eps,nl,nt,deriv=True):
     use(g,s); c=s['c']; A={k:[] for k in 'EVKOD'}; acc=0; u=1e6/g.n; A['X']=[]; A['G']=[]
@@ -27,7 +29,9 @@ def sample(g,s,X,blocks,seed,eps,nl,nt,deriv=True):
         m=g.measure(X,c if deriv else None,(np.arange(eg.NB)<NBF).astype(np.int32)); Gc=np.einsum('wij,j->wi',m['G'],c); lap=m['l']@c; gg=Gc@c
         A['E'].append(u*(m['V']-.5*(lap+gg))); A['V'].append(u*m['V']); A['K'].append(u*np.stack([-.5*(lap+gg),.5*gg],1)); A['X'].append(X.copy())
         if deriv: A['O'].append(np.c_[m['h'][:,FREE],m['oe'][:,:NBF]]); A['D'].append(np.c_[-.5*u*(m['l'][:,FREE]+2*Gc[:,FREE]),m['dEe'][:,:NBF]])
-    return {k:np.array(v) for k,v in A.items() if len(v)},acc
+    A={k:np.array(v) for k,v in A.items() if len(v)}; fr=(A['X'][1:]==A['X'][:-1]).all(-1).mean(0)>.9   # walkers that never moved carry no information
+    if fr.any(): print('   dropped frozen walkers',fr.sum(),flush=True)
+    return {k:v[:,~fr] for k,v in A.items()},acc
 def solve(E,O,D,shifts,ridge):
     O=O@TB; D=D@TB; n=O.shape[1]; o=O-O.mean(0); sc=o.std(0)+1e-300; o=o/sc; D=D/sc; e=E-E.mean(); N=len(E); S=np.eye(n+1); S[1:,1:]=o.T@o/N
     H=np.zeros((n+1,n+1)); f=o.T@e/N; H[1:,0]=f; H[0,1:]=f+D.mean(0); H[1:,1:]=(o*e[:,None]).T@o/N+o.T@D/N; r=[]
@@ -63,7 +67,7 @@ if __name__=='__main__':
     for r in range(R):
         t=time.time(); X=warm(g,s,W,r+int(os.environ.get('SEED','10')),eps,nl); A,acc=sample(g,s,X,B,r+1,eps,nl,nt); E=A['E']; m=stat(E); a=E-E.mean(); ac=(a[1:]*a[:-1]).mean()/(a*a).mean()
         print(f'{cell} round {r} E {m[0]:.1f} +- {m[1]:.1f} sd {m[2]:.0f} acc {acc:.2f} ac {ac:.2f} {time.time()-t:.0f}s',flush=True)
-        n=O=None; O=A['O']; D=A['D']; ev=np.arange(W)%2==0; fl=lambda q:q.reshape(-1,*q.shape[2:]); sh=[m[2]*z for z in (3.,.3,.03,.003)]
+        W=E.shape[1]; O=A['O']; D=A['D']; ev=np.arange(W)%2==0; fl=lambda q:q.reshape(-1,*q.shape[2:]); sh=[m[2]*z for z in (3.,.3,.03,.003)]
         te=A['X'][::max(1,B*W//2//4000)][:,~ev]; best=None
         for z,dp in zip(sh,solve(fl(E[:,ev]),fl(O[:,ev]),fl(D[:,ev]),sh,1e-7)):
             if dp is None or not np.isfinite(dp).all(): continue
