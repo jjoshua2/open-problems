@@ -61,7 +61,11 @@ if __name__ == '__main__':
     def numbers(x):
         """derivatives of log|psi| over the numbers, and the weight that undoes the guide"""
         o = E.run(p, x, 2)
-        return o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
+        O, w = o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
+        off = ~(np.isfinite(O).all(1) & np.isfinite(w))  # an overflow (a tight cluster, or right on a zero) counts nothing
+        if off.any():
+            O[off], w[off] = 0, 0
+        return O, w
 
     def move(n, guide):
         global x
@@ -79,15 +83,20 @@ if __name__ == '__main__':
         l, sg = E.run(p, y.reshape(-1, 2 * c.n), 0)[:2]
         return nd - c.nup * w @ (np.exp(l.reshape(N, nd) - l0[:, None]) * sg.reshape(N, nd) * s0[:, None]).sum(1) / w.sum()
 
+    stuck = [np.zeros(N, bool)]  # walkers far off at their last use
+
     def batch():
         """force, overlaps and curvatures from fresh samples; the walkers end one move further"""
         global x
         ac = move(a.nst, guide)
-        e = E.energy(p, x)[0]
+        e = np.nan_to_num(E.energy(p, x)[0], nan=1e9, posinf=1e9, neginf=1e9)
         O, w = numbers(x)
         med = np.median(e)
         ok, top = abs(e - med) < bad_(c), 5 * np.mean(np.clip(abs(e - med), 0, 0.3 * esc(c)))
-        ec = np.where(ok, np.clip(e, med - top, med + top), med + top)  # a walker in a spurious pocket is pushed out of it, however low its energy
+        # A walker far off twice in a row sits in a spurious pocket and is pushed out of it, however low its energy. One that is far off only now is at a close pair or
+        # near a zero, where the state is poor: its energy keeps its sign, or the force would point the wrong way (57 electrons carried from rs 20 to 10 got worse).
+        ec = np.where(ok | ~stuck[0], np.clip(e, med - top, med + top), med + top)
+        stuck[0] = ~ok
         x0, O0 = x, O
         O = O0 - (w @ O0 / w.sum()).astype(np.float32)
         g = -(w * (ec - w @ ec / w.sum())).astype(np.float32) @ O / w.sum()
@@ -179,7 +188,7 @@ if __name__ == '__main__':
         for tr in range(8):  # a step must change log|psi| as the linear model says
             pn = unflat(v + lr * q, p, keys)
             l = E.value(pn, x0) - l0
-            l -= np.median(l)
+            l = np.where(np.isfinite(l), l - np.median(l[np.isfinite(l)]), 0)
             pr, top = lr * np.sqrt(w @ u**2 / w.sum()), 8 * np.median(abs(l))
             act = np.sqrt(w @ np.clip(l, -top, top) ** 2 / w.sum())
             if act < 1.5 * pr and np.percentile(abs(l), 98) < 6 * pr:

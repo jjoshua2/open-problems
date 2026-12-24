@@ -96,7 +96,7 @@ for l in range(c1.layers):
     if l == 0:  # Y' = eta r, Y(k) = radial - (pi/2) pwb
         Y = lambda f: -np.cumsum((f * r)[::-1])[::-1] * dr
         q['pwb'] = between(waves('pwb', 'swb'), 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
-        if 'sw' in q:
+        if 0 < U2 < N2:
             q['swb'] = between(p.get('swb', np.zeros(c1.npw)), 1.0) - (FT(Y(odd(e)), k2) - FT(Y(odd([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
 own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl', 'cq') if k in p and not one]  # terms of opposite spins
 if one:

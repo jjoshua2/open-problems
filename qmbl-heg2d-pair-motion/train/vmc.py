@@ -306,6 +306,7 @@ if __name__ == '__main__':
     lam = a.lam0
     pool = Pool(R, a.pool, a.seed + 99) if a.pool else None
     xb = x[:0]
+    stuck = None  # walkers far off at the last step
     for it in range(it0, a.iters):
         key, k = jax.random.split(key)
         x, ac = R.sample(p, x, k, mc, a.nst)
@@ -320,7 +321,11 @@ if __name__ == '__main__':
         ok = abs(e - med) < bad_(c)
         eok = e[ok]
         ec = np.clip(e, med - w, med + w)
-        ec = np.where(ok, ec, med + (a.push * esc(c)) if pool is not None else med + w)
+        if pool is not None:
+            ec = np.where(ok, ec, med + (a.push * esc(c)))
+        else:  # far off twice in a row: a spurious pocket, to be left. Far off only now: a close pair or a zero, where the energy must keep its sign
+            ec = np.where(ok | ~stuck, ec, med + w) if stuck is not None else ec
+            stuck = ~ok
         N = len(e)
         if pool is not None:
             xb = pool.step(p, mc, med)
