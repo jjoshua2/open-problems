@@ -8,7 +8,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 2e-13 Ha or better)
 branch: claude-n09-heg2d-58-rs5-20261223
 commit: 3798af5224f0dc6ac4afe02b40467461cd643e24
-pr: "#134 is live (head 3dad026); #76 and #75 now hold refits by Muse, our updates of them are ready"
+pr: "#134, #76 and #75, all live since 2026-12-24 (heads 3dad026, 21482fe, 26562d3)"
 ---
 
 **What I tried:** The state of N-09 (three stages of backflow with a small three-electron layer) carried from rs 5 to rs 10, from there to rs 20, and from rs 5 to rs 1. Then, for rs 1 only, extra terms.
