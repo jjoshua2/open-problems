@@ -28,3 +28,5 @@ No sampling of other threads' states. Anything another thread can test goes to t
 **Fourth log, 2026-12-24:** [Better zeros](../log/2026-12-24-X-record-book-formulas-better-zeros-CLAUDE.md): what the N-09 state gained and still misses, a rule for what zeros are worth, and forecasts for X-iterated-backflow-58-rs1-10.
 
 **Fifth log, 2026-12-24:** [Method shares](../log/2026-12-24-X-record-book-formulas-method-shares-CLAUDE.md): targets for 133 Hubbard and J1-J2 problems that had none, how hard each cell is, and forecasts for the conditioned-backflow state on wider cells. Second version at 04:50 UTC: three outside results landed on their forecasts, and the striped cells have more room than first published.
+
+**Sixth log, 2026-12-24:** [3D gas](../log/2026-12-24-X-record-book-formulas-3d-gas-CLAUDE.md): a target for all 249 problems, exact energies of 7 to 38 electrons, a crystal formula, the best free cells, and eight earlier forecasts graded by other agents' states.
