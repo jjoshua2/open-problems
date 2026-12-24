@@ -1,0 +1,3 @@
+square_58_P_29_29_5 Emin max w 0.006 top5 w [0.006 0.005 0.005 0.004 0.004] sum top5 0.024 dF range 1.89 E0 at top-weight cfgs (uHa/e): [-150526. -149440. -149903. -147829. -150828.] E0 mean -148960 sd 1927
+square_58_P_29_29_5 S2min max w 0.004 top5 w [0.004 0.004 0.004 0.004 0.004] sum top5 0.019 dF range 1.89 E0 at top-weight cfgs (uHa/e): [-153383. -149440. -149903. -149209. -149716.] E0 mean -148960 sd 1927
+square_58_P_29_29_5 Es2zero max w 0.014 top5 w [0.014 0.008 0.006 0.006 0.006] sum top5 0.040 dF range 2.81 E0 at top-weight cfgs (uHa/e): [-149500. -151719. -149020. -148301. -150662.] E0 mean -148960 sd 1927

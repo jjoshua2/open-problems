@@ -1,0 +1,4 @@
+square_58_P_29_29_5 base ESS 1.00 mean min-nn/rs 0.532 mean median-nn/rs 1.212 mean max-count(1.5rs) 4.13 max max-count 6 weighted P(maxcount>=5) 0.174
+square_58_P_29_29_5 Emin ESS 0.70 mean min-nn/rs 0.531 mean median-nn/rs 1.213 mean max-count(1.5rs) 4.11 max max-count 6 weighted P(maxcount>=5) 0.163
+square_58_P_29_29_5 S2min ESS 0.71 mean min-nn/rs 0.525 mean median-nn/rs 1.207 mean max-count(1.5rs) 4.13 max max-count 6 weighted P(maxcount>=5) 0.176
+square_58_P_29_29_5 Es2zero ESS 0.51 mean min-nn/rs 0.533 mean median-nn/rs 1.193 mean max-count(1.5rs) 4.21 max max-count 6 weighted P(maxcount>=5) 0.231

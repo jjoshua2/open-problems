@@ -1,0 +1,67 @@
+[resume_loop 19:13:05 try 1] /workspace/hubbard/venv/bin/python -u bank.py square_26_P_13_13_50 B=32 burn=400 keep=16 thin=25 seed=7 tag=_small
+[resume_loop 19:19:40 try 1] /workspace/hubbard/venv/bin/python -u bankck.py square_26_P_13_13_50 B=32 burn=400 keep=16 thin=25 seed=7 tag=_small
+Traceback (most recent call last):
+  File "/workspace/spin_pair_repair/code/bankck.py", line 46, in <module>
+    kb += 1; save(); print(f'burn block {kb}/{nb} t={time.time() - t0:.0f}s', flush=True)
+             ~~~~^^
+  File "/workspace/spin_pair_repair/code/bankck.py", line 39, in save
+    np.savez(ck + '.tmp.npz', x=np.asarray(x), l=np.asarray(l), key=np.asarray(key), step=np.asarray(step), kb=kb, kept=kept, X=Xs, Ls=Lss)
+                                                                    ~~~~~~~~~~^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/prng.py", line 308, in __array__
+    raise TypeError("JAX array with PRNGKey dtype cannot be converted to a NumPy array."
+                    " Use jax.random.key_data(arr) if you wish to extract the underlying"
+                    " integer array.")
+TypeError: JAX array with PRNGKey dtype cannot be converted to a NumPy array. Use jax.random.key_data(arr) if you wish to extract the underlying integer array.
+[resume_loop 19:21:28 try 2] /workspace/hubbard/venv/bin/python -u bankck.py square_26_P_13_13_50 B=32 burn=400 keep=16 thin=25 seed=7 tag=_small
+[resume_loop 19:21:53 try 1] /workspace/hubbard/venv/bin/python -u bankck.py square_26_P_13_13_50 B=32 burn=400 keep=16 thin=25 seed=7 tag=_small
+burn block 1/30 t=32s
+burn block 2/30 t=67s
+burn block 3/30 t=102s
+burn block 4/30 t=137s
+[resume_loop 19:24:57 try 1] /workspace/hubbard/venv/bin/python -u bankck.py square_26_P_13_13_50 B=32 burn=400 keep=16 thin=25 seed=7 tag=_small
+resume kb 4 kept 0
+burn block 5/30 t=28s
+burn block 6/30 t=62s
+burn block 7/30 t=95s
+burn block 8/30 t=136s
+burn block 9/30 t=176s
+[resume_loop 19:28:16 try 1] /workspace/hubbard/venv/bin/python -u bankck.py square_26_P_13_13_50 B=32 burn=400 keep=16 thin=25 seed=7 tag=_small
+resume kb 9 kept 0
+burn block 10/30 t=15s
+burn block 11/30 t=36s
+burn block 12/30 t=65s
+burn block 13/30 t=90s
+burn block 14/30 t=112s
+burn block 15/30 t=138s
+burn block 16/30 t=157s
+burn block 17/30 t=181s
+burn block 18/30 t=206s
+burn block 19/30 t=232s
+burn block 20/30 t=255s
+burn block 21/30 t=281s
+burn block 22/30 t=305s
+burn block 23/30 t=328s
+burn block 24/30 t=355s
+burn block 25/30 t=378s
+burn block 26/30 t=403s
+burn block 27/30 t=430s
+burn block 28/30 t=454s
+burn block 29/30 t=478s
+burn block 30/30 t=502s
+keep 1/16 t=548s
+keep 2/16 t=594s
+keep 3/16 t=638s
+keep 4/16 t=681s
+keep 5/16 t=730s
+keep 6/16 t=773s
+keep 7/16 t=817s
+keep 8/16 t=863s
+keep 9/16 t=916s
+keep 10/16 t=968s
+keep 11/16 t=1007s
+keep 12/16 t=1051s
+keep 13/16 t=1092s
+keep 14/16 t=1132s
+keep 15/16 t=1172s
+keep 16/16 t=1213s
+saved (32, 16, 26, 2)

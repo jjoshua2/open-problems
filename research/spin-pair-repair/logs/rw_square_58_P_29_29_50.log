@@ -1,0 +1,46 @@
+square_58_P_29_29_50 32/1024 t=143s
+square_58_P_29_29_50 64/1024 t=275s
+square_58_P_29_29_50 96/1024 t=377s
+square_58_P_29_29_50 128/1024 t=488s
+square_58_P_29_29_50 160/1024 t=633s
+square_58_P_29_29_50 192/1024 t=774s
+square_58_P_29_29_50 224/1024 t=913s
+square_58_P_29_29_50 256/1024 t=1057s
+square_58_P_29_29_50 288/1024 t=1217s
+square_58_P_29_29_50 320/1024 t=1380s
+square_58_P_29_29_50 352/1024 t=1529s
+square_58_P_29_29_50 384/1024 t=1684s
+resume from 384
+[resume_loop 18:50:04 try 1] /workspace/hubbard/venv/bin/python -u rw.py square_58_P_29_29_50 nconf=1024 out=../out/rw_square_58_P_29_29_50.npz chunk=32
+resume from 384
+square_58_P_29_29_50 416/1024 t=132s
+square_58_P_29_29_50 448/1024 t=259s
+square_58_P_29_29_50 480/1024 t=381s
+square_58_P_29_29_50 512/1024 t=528s
+square_58_P_29_29_50 544/1024 t=673s
+square_58_P_29_29_50 576/1024 t=832s
+square_58_P_29_29_50 608/1024 t=980s
+square_58_P_29_29_50 640/1024 t=1109s
+square_58_P_29_29_50 672/1024 t=1260s
+[resume_loop 19:13:05 try 1] /workspace/hubbard/venv/bin/python -u rw.py square_58_P_29_29_50 nconf=1024 out=../out/rw_square_58_P_29_29_50.npz chunk=32
+resume from 672
+square_58_P_29_29_50 704/1024 t=106s
+square_58_P_29_29_50 736/1024 t=249s
+[resume_loop 19:19:40 try 1] /workspace/hubbard/venv/bin/python -u rw.py square_58_P_29_29_50 nconf=1024 out=../out/rw_square_58_P_29_29_50.npz chunk=32
+resume from 736
+[resume_loop 19:21:53 try 1] /workspace/hubbard/venv/bin/python -u rw.py square_58_P_29_29_50 nconf=1024 out=../out/rw_square_58_P_29_29_50.npz chunk=32
+resume from 736
+square_58_P_29_29_50 768/1024 t=165s
+[resume_loop 19:24:57 try 1] /workspace/hubbard/venv/bin/python -u rw.py square_58_P_29_29_50 nconf=1024 out=../out/rw_square_58_P_29_29_50.npz chunk=32
+resume from 768
+square_58_P_29_29_50 800/1024 t=177s
+[resume_loop 19:28:16 try 1] /workspace/hubbard/venv/bin/python -u rw.py square_58_P_29_29_50 nconf=1024 out=../out/rw_square_58_P_29_29_50.npz chunk=32
+resume from 800
+square_58_P_29_29_50 832/1024 t=126s
+square_58_P_29_29_50 864/1024 t=260s
+square_58_P_29_29_50 896/1024 t=398s
+square_58_P_29_29_50 928/1024 t=539s
+square_58_P_29_29_50 960/1024 t=677s
+square_58_P_29_29_50 992/1024 t=814s
+square_58_P_29_29_50 1024/1024 t=962s
+done

@@ -1,0 +1,5 @@
+square_58_P_29_29_5 0 448 4
+[resume_loop 18:50:10 try 1] /workspace/hubbard/venv/bin/python -u swapfix.py square_58_P_29_29_5 ../out/rw_square_58_P_29_29_5_snap.npz
+square_58_P_29_29_5 0 448 4
+square_58_P_29_29_5 256 448 510
+fixed ../out/rw_square_58_P_29_29_5_snap.npz

@@ -1,0 +1,24 @@
+[resume_loop 20:30:21 try 1] /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_50 which=S2min B=16 burn=200 keep=24 thin=10 seed=3
+Traceback (most recent call last):
+  File "/workspace/spin_pair_repair/code/vmctheta.py", line 75, in <module>
+    print(f'burn {kb}/{nb} acc {float(a.mean()):.2f} step {float(step):.4f} t={time.time() - t0:.0f}s', flush=True)
+                                                           ~~~~~^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/array.py", line 299, in __float__
+    core.check_scalar_conversion(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/core.py", line 869, in check_scalar_conversion
+    raise TypeError("Only scalar arrays can be converted to Python scalars; "
+                    f"got {arr.ndim=}")
+TypeError: Only scalar arrays can be converted to Python scalars; got arr.ndim=1
+[resume_loop 20:30:50 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_50 which=S2min B=16 burn=200 keep=24 thin=10 seed=3
+burn 1/10 acc 0.09 step 0.0862 t=8s
+burn 2/10 acc 0.17 step 0.0785 t=13s
+burn 3/10 acc 0.19 step 0.0726 t=15s
+burn 4/10 acc 0.23 step 0.0689 t=16s
+burn 5/10 acc 0.27 step 0.0676 t=17s
+burn 6/10 acc 0.23 step 0.0645 t=19s
+burn 7/10 acc 0.32 step 0.0653 t=20s
+burn 8/10 acc 0.23 step 0.0621 t=21s
+burn 9/10 acc 0.28 step 0.0612 t=23s
+burn 10/10 acc 0.32 step 0.0619 t=25s
+keep 1/24 E/e -19782.1 uHa  S2 -7.645 acc 0.31 t=108s

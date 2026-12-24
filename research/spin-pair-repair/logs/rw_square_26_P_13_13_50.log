@@ -1,0 +1,11 @@
+[resume_loop 19:50:18 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u rw.py square_26_P_13_13_50 nconf=512 bank=../banks/square_26_P_13_13_50_small.npz out=../out/rw_square_26_P_13_13_50.npz chunk=32
+square_26_P_13_13_50 32/512 t=454s
+square_26_P_13_13_50 64/512 t=888s
+square_26_P_13_13_50 96/512 t=1307s
+square_26_P_13_13_50 128/512 t=1707s
+square_26_P_13_13_50 160/512 t=2104s
+square_26_P_13_13_50 192/512 t=2490s
+[resume_loop 20:34:20 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u rw.py square_26_P_13_13_50 nconf=512 bank=../banks/square_26_P_13_13_50_small.npz out=../out/rw_square_26_P_13_13_50.npz chunk=32
+resume from 192
+[supervise 20:37:06] rw.py square_26_P_13_13_50 nconf=512 bank=../banks/square_26_P_13_13_50_small.npz out=../out/rw_square_26_P_13_13_50.npz chunk=32
+resume from 192

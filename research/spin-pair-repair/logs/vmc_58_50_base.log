@@ -1,0 +1,41 @@
+[resume_loop 20:30:21 try 1] /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_50 which=base B=16 burn=200 keep=24 thin=10 seed=3
+Traceback (most recent call last):
+  File "/workspace/spin_pair_repair/code/vmctheta.py", line 75, in <module>
+    print(f'burn {kb}/{nb} acc {float(a.mean()):.2f} step {float(step):.4f} t={time.time() - t0:.0f}s', flush=True)
+                                                           ~~~~~^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/array.py", line 299, in __float__
+    core.check_scalar_conversion(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/core.py", line 869, in check_scalar_conversion
+    raise TypeError("Only scalar arrays can be converted to Python scalars; "
+                    f"got {arr.ndim=}")
+TypeError: Only scalar arrays can be converted to Python scalars; got arr.ndim=1
+[resume_loop 20:30:50 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_50 which=base B=16 burn=200 keep=24 thin=10 seed=3
+burn 1/10 acc 0.09 step 0.0862 t=8s
+burn 2/10 acc 0.14 step 0.0770 t=15s
+burn 3/10 acc 0.18 step 0.0707 t=16s
+burn 4/10 acc 0.24 step 0.0678 t=18s
+burn 5/10 acc 0.24 step 0.0652 t=19s
+burn 6/10 acc 0.26 step 0.0636 t=20s
+burn 7/10 acc 0.27 step 0.0624 t=22s
+burn 8/10 acc 0.29 step 0.0620 t=23s
+burn 9/10 acc 0.26 step 0.0603 t=24s
+burn 10/10 acc 0.30 step 0.0604 t=25s
+keep 1/24 E/e -19785.9 uHa  S2 -6.209 acc 0.32 t=106s
+[resume_loop 20:34:20 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_50 which=base B=16 burn=200 keep=24 thin=10 seed=3
+burn 1/10 acc 0.09 step 0.0862 t=6s
+burn 2/10 acc 0.14 step 0.0770 t=11s
+burn 3/10 acc 0.18 step 0.0707 t=12s
+burn 4/10 acc 0.24 step 0.0678 t=13s
+burn 5/10 acc 0.24 step 0.0652 t=14s
+burn 6/10 acc 0.26 step 0.0636 t=15s
+burn 7/10 acc 0.27 step 0.0624 t=16s
+burn 8/10 acc 0.29 step 0.0620 t=17s
+burn 9/10 acc 0.26 step 0.0603 t=18s
+burn 10/10 acc 0.30 step 0.0604 t=19s
+keep 1/24 E/e -19785.9 uHa  S2 5.003 acc 0.32 t=81s
+[supervise 20:40:06] vmctheta.py square_58_P_29_29_50 which=base B=16 burn=200 keep=24 thin=10 seed=3
+resume kb 10 kept 1
+keep 2/24 E/e -19783.8 uHa  S2 5.279 acc 0.25 t=88s
+keep 3/24 E/e -19789.9 uHa  S2 5.675 acc 0.29 t=146s
+keep 4/24 E/e -19794.3 uHa  S2 5.388 acc 0.29 t=201s

@@ -1,0 +1,38 @@
+[resume_loop 20:30:21 try 1] /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_5 which=Emin B=16 burn=200 keep=24 thin=10 seed=3
+Traceback (most recent call last):
+  File "/workspace/spin_pair_repair/code/vmctheta.py", line 75, in <module>
+    print(f'burn {kb}/{nb} acc {float(a.mean()):.2f} step {float(step):.4f} t={time.time() - t0:.0f}s', flush=True)
+                                                           ~~~~~^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/array.py", line 299, in __float__
+    core.check_scalar_conversion(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/workspace/hubbard/venv/lib/python3.13/site-packages/jax/_src/core.py", line 869, in check_scalar_conversion
+    raise TypeError("Only scalar arrays can be converted to Python scalars; "
+                    f"got {arr.ndim=}")
+TypeError: Only scalar arrays can be converted to Python scalars; got arr.ndim=1
+[resume_loop 20:30:50 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_5 which=Emin B=16 burn=200 keep=24 thin=10 seed=3
+burn 1/10 acc 0.32 step 0.1017 t=7s
+burn 2/10 acc 0.34 step 0.1047 t=15s
+burn 3/10 acc 0.30 step 0.1044 t=17s
+burn 4/10 acc 0.28 step 0.1032 t=18s
+burn 5/10 acc 0.28 step 0.1019 t=19s
+burn 6/10 acc 0.24 step 0.0979 t=21s
+burn 7/10 acc 0.30 step 0.0977 t=22s
+burn 8/10 acc 0.32 step 0.0989 t=24s
+burn 9/10 acc 0.29 step 0.0980 t=25s
+burn 10/10 acc 0.31 step 0.0988 t=26s
+[resume_loop 20:34:20 try 1] nice -n 19 /workspace/hubbard/venv/bin/python -u vmctheta.py square_58_P_29_29_5 which=Emin B=16 burn=200 keep=24 thin=10 seed=3
+burn 1/10 acc 0.32 step 0.1017 t=6s
+burn 2/10 acc 0.34 step 0.1047 t=12s
+burn 3/10 acc 0.30 step 0.1044 t=13s
+burn 4/10 acc 0.28 step 0.1032 t=14s
+burn 5/10 acc 0.28 step 0.1019 t=15s
+burn 6/10 acc 0.24 step 0.0979 t=16s
+burn 7/10 acc 0.30 step 0.0977 t=17s
+burn 8/10 acc 0.32 step 0.0989 t=18s
+burn 9/10 acc 0.29 step 0.0980 t=19s
+burn 10/10 acc 0.31 step 0.0988 t=20s
+[supervise 20:39:21] vmctheta.py square_58_P_29_29_5 which=Emin B=16 burn=200 keep=24 thin=10 seed=3
+resume kb 10 kept 0
+keep 1/24 E/e -149416.0 uHa  S2 0.349 acc 0.38 t=154s
+[manual 20:41:59] paused vmc5Emin to avoid OOM

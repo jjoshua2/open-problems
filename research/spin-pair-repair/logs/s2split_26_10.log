@@ -1,0 +1,7 @@
+square_26_P_13_13_10 orig full S2 +0.227 +- 0.124  median +0.276  trim99 +0.229
+square_26_P_13_13_10 orig base_sjb S2 +0.227 +- 0.124  median +0.276  trim99 +0.229
+square_26_P_13_13_10 orig det S2 -235032845.435 +- 365659080.875  median -210.952  trim99 -87622286.609
+square_26_P_13_13_10 orig jas S2 -32015590146.973 +- 14570158042.457  median -646985116.813  trim99 -25004946561.585
+square_26_P_13_13_10 bfsym full S2 +0.227 +- 0.124  median +0.276  trim99 +0.229
+square_26_P_13_13_10 bfsym base_sjb S2 -1.272 +- 0.474  median -0.981  trim99 -1.261
+square_26_P_13_13_10 bfsym det S2 -149888063.638 +- 233350645.165  median -66.564  trim99 -55814240.327
