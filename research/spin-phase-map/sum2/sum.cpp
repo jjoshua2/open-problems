@@ -9,21 +9,25 @@
 #undef qmbl_init
 #undef logpsi
 static int ng; static vector<int> G, Gi;      // G[g][i] = g(i): site i of version g reads spin g(i);  Gi: its inverse
-static void versions(int n, const int *g) { ng = n; G.assign(g, g + size_t(n) * N); Gi.resize(G.size()); for (int v = 0; v < n; v++) for (int i = 0; i < N; i++) Gi[size_t(v) * N + G[size_t(v) * N + i]] = i; }
+static void versions(int n, const int *g) { if (n > 64) std::abort(); ng = n; G.assign(g, g + size_t(n) * N); Gi.resize(G.size()); for (int v = 0; v < n; v++) for (int i = 0; i < N; i++) Gi[size_t(v) * N + G[size_t(v) * N + i]] = i; }
 static inline int at(int v, int s) { return Gi[size_t(v) * N + s]; }
 struct Sum { double lg; int sg; Obs2 o; };      // log|Psi|, sign, local values
 struct Many {
-  vector<State> S; vector<int> X; vector<double> l; vector<Obs2> o; Many() : S(ng, State(L)), X(N), l(ng), o(ng) {}
-  void one(int v, const int *x) { vector<int> y(N); int odd = 0; for (int s = 0; s < N; s++) { y[at(v, s)] = x[s]; if (x[s] > 0) odd ^= at(v, s) & 1; } S[v].set(y.data()); if (odd) S[v].sg = -S[v].sg; }
+  vector<State> S; vector<int> X; vector<Obs2> o; Many(int k = ng) : S(k, State(L)), X(N), o(k) {}
+  static void rebuild(State &T, int v, const int *x) { vector<int> y(N); int odd = 0; for (int s = 0; s < N; s++) { y[at(v, s)] = x[s]; if (x[s] > 0) odd ^= at(v, s) & 1; } T.set(y.data()); if (odd) T.sg = -T.sg; }
+  void one(int v, const int *x) { rebuild(S[v], v, x); }
   void set(const int *x) { X.assign(x, x + N); for (int v = 0; v < ng; v++) one(v, x); }
   double top() const { double m = -INFINITY; for (auto &s : S) m = std::max(m, s.lg); return m; }
-  static Sum join(const vector<State> &S, const vector<Obs2> &o) { double m = -INFINITY; for (auto &s : S) m = std::max(m, s.lg); double z = 0, u = 0, w = 0, e = 0, r = 0, h = 0; for (int v = 0; v < ng; v++) { double a = S[v].sg * std::exp(S[v].lg - m); z += a; u += std::fabs(a); w += a * a; e += a * o[v].E; r += a * a * o[v].R; h += a * (o[v].W + o[v].E * o[v].E); }
+  static Sum join(const vector<State> &S, const vector<Obs2> &o) { double l[64], g[64]; for (int v = 0; v < ng; v++) { l[v] = S[v].lg; g[v] = S[v].sg; } return join(l, g, o.data()); }
+  static Sum join(const double *l, const double *g, const Obs2 *o) { double m = *std::max_element(l, l + ng), z = 0, u = 0, w = 0, e = 0, r = 0, h = 0; for (int v = 0; v < ng; v++) { double a = g[v] * std::exp(l[v] - m); z += a; u += std::fabs(a); w += a * a; e += a * o[v].E; r += a * a * o[v].R; h += a * (o[v].W + o[v].E * o[v].E); }
     e /= z; h /= z; return Sum{m + std::log(std::fabs(z)), z < 0 ? -1 : 1, Obs2{e, r / w * (u / z) * (u / z), h - e * e}}; }
   Sum see() { for (int v = 0; v < ng; v++) o[v] = observe(S[v]); return join(S, o); }
   // Psi(exchanged) / Psi, and optionally the first-order local values there
   double ratio(int i, int j, Obs *first = nullptr) const { double m = top(), z = 0, zz = 0, u = 0, w = 0, e = 0, r = 0; for (int v = 0; v < ng; v++) { int p = at(v, i), q = at(v, j); double a = S[v].sg * std::exp(S[v].lg - m), b = a * S[v].ratio(p, q); z += a; zz += b; if (first) { Obs f = S[v].elx(p, q); u += std::fabs(b); w += b * b; e += b * f.E; r += b * b * f.R; } } if (first) *first = Obs{e / zz, r / w * (u / zz) * (u / zz)}; return zz / z; }
   // the exchanged configuration in a scratch copy
   Sum near(Many &A, int i, int j) const { for (int v = 0; v < ng; v++) { int p = at(v, i), q = at(v, j); if (std::fabs(S[v].ratio(p, q)) > 1e-6) exchanged(A.S[v], S[v], p, q); else { vector<int> y(X); y[i] = -1; y[j] = 1; A.one(v, y.data()); } A.o[v] = observe(A.S[v]); } return join(A.S, A.o); }
+  // the same without keeping the matrices: one scratch state that stays in the cache
+  Sum peek(int i, int j) const { static thread_local std::unique_ptr<Many> A; if (!A || A->S[0].N != N) A.reset(new Many(1)); State &T = A->S[0]; double l[64], g[64]; Obs2 q[64]; for (int v = 0; v < ng; v++) { int a = at(v, i), b = at(v, j); if (std::fabs(S[v].ratio(a, b)) > 1e-6) exchanged(T, S[v], a, b); else { vector<int> y(X); y[i] = -1; y[j] = 1; rebuild(T, v, y.data()); } l[v] = T.lg; g[v] = T.sg; q[v] = observe(T); } return join(l, g, q); }
   bool safe(int i, int j) const { for (int v = 0; v < ng; v++) if (!(std::fabs(S[v].ratio(at(v, i), at(v, j))) > 1e-3)) return false; return true; }
   void swap(int i, int j) { X[i] = -1; X[j] = 1; if (safe(i, j)) for (int v = 0; v < ng; v++) S[v].swap(at(v, i), at(v, j)); else set(X.data()); }
 };
@@ -36,7 +40,7 @@ struct Memory {      // Slot of fast.cpp for the sum
   bool eval(const int8_t *y, Val &v) {
     int u[4], d[4], k = Slot::diff(y, x.data(), u, d); if (k < 0) return false; if (k == 0) { v = base; return true; } if (std::equal(y, y + N, last.data())) { v = vlast; return true; }
     if (k > 1) { int a[4], b[4]; if (Slot::diff(y, last.data(), a, b) == 1 && Slot::diff(last.data(), x.data(), u, d) == 1) { if (!move(u[0], d[0])) return false; base = vlast; } else { while (k > 1) { if (!move(u[k - 1], d[k - 1])) return false; k--; } base = value(S.see()); } if (Slot::diff(y, x.data(), u, d) != 1) return false; }
-    v = value(S.near(scratch(), u[0], d[0])); std::copy(y, y + N, last.begin()); vlast = v; return true; }
+    v = value(S.peek(u[0], d[0])); std::copy(y, y + N, last.begin()); vlast = v; return true; }
   Val get(const int8_t *y) { Val v; if (!eval(y, v)) { load(y); v = base; } return v; }
 };
 static vector<std::unique_ptr<Memory>> memory;
