@@ -111,3 +111,9 @@ Written on 2026-12-24 before any direct sampling of the multiplied state. Host: 
 ## F10. The two-body response on the 12x12 states
 
 Written on 2026-12-24 before any sampling of the corrected states. A linear fit of 198 coefficients (N-04, code of the wide-cells thread) on 8,192 samples of each stripe state, regulator 0.3, gains 0.0025(1) at U = 10 and 0.0026(4) at U = 15 on held-out chains; the states themselves have -0.76243(16) and -0.66630(21) on those samples. **Forecast for direct sampling: -0.7649(3) at U = 10 and -0.6689(5) at U = 15.** Both held-out gains are below the 0.003 that the claim set as the limit for success, so the response alone is not expected to beat the states with the local-energy factor.
+
+**Outcome of F10: passed.** 5,120 direct samples each: -0.76465(16) at U = 10 and -0.66879(25) at U = 15. As expected, that ties with the local-energy factor.
+
+## F11. A second fit of the response
+
+Written on 2026-12-24 before sampling the refitted states. A second linear fit on those samples (326 coefficients, the two hop directions separate, regulator 0.3) gains 0.0005(1) at U = 10 and 0.0001(1) at U = 15 on held-out chains. **Forecast: -0.7651(2) at U = 10 and -0.6689(3) at U = 15.**
