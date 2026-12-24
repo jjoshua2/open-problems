@@ -63,6 +63,10 @@ States and parameters: `hubbard-u12-tprime/` in jjoshua2/qmbl-artifacts at c4f36
 
 **Checks that failed or were skipped:** `logpsi-check` passes and local energies match the verifier on every state. The verifier's full `score` has not finished on any of them yet.
 
+**Extreme starts:** chains from all electrons packed as pairs, all holes in one block, and up and down spins apart come back to the energy and log psi of random starts within 30 sweeps, on 6x40 at t' = -0.5 and -0.1 and 6x48 at -0.5 and 0.25 (`crowded.py`). On the way from spins apart, the single-precision engine once reported a huge log psi (1.8, and 1035 at 0.25). For the first, double precision gives -363 for the same configuration, so it is rounding. The verifier works in double precision.
+
+**Useful to anyone who runs `score` on a CPU host state:** the verifier rounds every configuration with `np.rint` before it calls the state. On int8 input NumPy does that in half precision, about 25 ns per number, so 0.9 ms per sampler step here and nearly a minute per block of local energies. Skipping it for integers changes nothing in the result. `entry/score_ck.py` on this branch does so, puts back the skipped burn-in, and writes a restart file, tested to give the same energy to all digits after a kill.
+
 **Worth retrying under other conditions?** The two-body response of N-04 has not been tried at U = 12. On 6x32 at U = 8 it gave 0.0023 per site.
 
 **Does it replace anything?** The earlier states of our own #201, #202 and #203, once updated.
