@@ -13,7 +13,7 @@ Item `X-hubbard-pairing-tprime-12x12`, 2026-12-24. Hubbard model, 12x12 periodic
 
 Settings: t = 0.06, q = 469, m = -0.7620 at U = 10; t = 0.05, q = 399, m = -0.6663 at U = 15. 6,144 direct samples at U = 10 and 2,304 at U = 15. 
 
-Official verifier (v1.14.3, `score`, seed 1): **U = 10: -0.764632(72)** from 16,384 samples, qualified, with warnings for tails and modes. That is on the forecast and 2.2 combined standard errors above our own sampling. U = 15: running.
+Official verifier (v1.14.3, `score`, seed 1): **U = 10: -0.764632(72)** from 16,384 samples, qualified, with warnings for tails and modes. That is on the forecast and 2.2 combined standard errors above our own sampling. **U = 15: -0.66863(12)** from 8,192 samples, qualified, with warnings for R-hat (1.022), sample size and tails; 0.0017 below the listed value and on the forecast.
 
 1. **The factor works on doped electrons, not only on spins,** and the gain can be forecast from samples of the parent. The gain on 6x16 at U = 8 and 1/8 holes, reweighted from 256 samples, is 0.0026(9).
 2. **It leaves the order alone.** At U = 10, parent against multiplied state (4,096 and 5,632 samples):
