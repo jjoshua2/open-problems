@@ -1565,3 +1565,13 @@ Tightens 41 existing rows; no new instances. The gaps to the best known energies
 | HEG2D/square_69_P_69_0_40 | -13457/500000 | -928533/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
 | HEG2D/square_69_P_69_0_5 | -84701/500000 | -5844369/500000 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
 | HEG2D/square_69_P_69_0_75 | -457/31250 | -31533/31250 | HEG2D-COMPACT-POLARIZED-REMAINING | ready; original one-spin projected compact kernel |
+
+### Dec 24: all three final 2D square misses rescued
+
+[Proof, code, original 700-digit independent replay and scaled Horner checks](https://github.com/jjoshua2/open-problems/tree/c0b8c295c132df50b237612ae0d8f078951a2194/research/certified-heg2d-compact-square-rescue). N113 rs5 and rs75, N57 rs75 all beat historical floor and matched Gaussian controls. All three root replays with original unscaled checker identical; actual paired CAR normalization independently strictly below one (margin ~2e−9). Finer orbital stretch and rational norm plus scaled argument fixed-point Hankel evaluation; no unsupported timing ratio because b-grid also changed. All **69/69 actual square rows** and **4/4 triangular rows** tightened against historical proofs. Older negative controls remain archived; no accepted lower category.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_113_P_113_0_5 | -10569/62500 | -1194297/62500 | HEG2D-COMPACT-SQUARE-RESCUE | ready; exact independent 700-digit replay |
+| HEG2D/square_113_P_113_0_75 | -117/8000 | -13221/8000 | HEG2D-COMPACT-SQUARE-RESCUE | ready; exact independent 700-digit replay |
+| HEG2D/square_57_P_57_0_75 | -14617/1000000 | -833169/1000000 | HEG2D-COMPACT-SQUARE-RESCUE | ready; exact independent 700-digit replay |
