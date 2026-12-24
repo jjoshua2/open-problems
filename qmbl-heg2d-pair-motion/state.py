@@ -9,6 +9,8 @@ plane-wave backflow are added at the first stage. The contact slopes (1 for unli
 one fixed pair term on the bare coordinates; every other function is even in r, so they are exact.
 Lengths are in units of rs. build(instance) -> f(params, x) -> (sign, log|psi|)."""
 
+import functools
+
 import numpy as np, jax, jax.numpy as jnp
 
 jax.config.update('jax_enable_x64', True)
@@ -17,8 +19,8 @@ PAIR_CORE = 0.5  # rs
 X_CAP = 0.9  # rs: one stage moves no electron further than this; ordinary moves are 0.1 to 0.6
 
 
-def _grid():
-    m = np.stack(np.meshgrid(np.arange(-9, 10), np.arange(-9, 10), indexing='ij'), -1).reshape(-1, 2)
+def _grid(w=9):
+    m = np.stack(np.meshgrid(np.arange(-w, w + 1), np.arange(-w, w + 1), indexing='ij'), -1).reshape(-1, 2)
     return m, (m**2).sum(1)
 
 
@@ -39,6 +41,40 @@ def _occupied(ns, L):
     m, m2 = m[o][:ns], m2[o]
     assert m2[ns] > m2[ns - 1], 'closed shells only'
     return 2 * np.pi / L * np.array([g for g in m if _half(g)], float)
+
+
+@functools.lru_cache
+def lift_table(nu, nd, count):
+    """Pairs of electrons with opposite spins lifted from occupied waves k, l to empty waves K, L = k + l - K, in classes by lift energy
+    D = K^2 + L^2 - k^2 - l^2, transfer (K - k)^2 and the shells k^2, K^2, l^2, L^2 (integers: units of 2 pi / L); for equal numbers of both spins
+    the two electrons are interchangeable. The first `count` classes in this order, one member of each pair related by inversion:
+    lab: classes; K: the empty waves of both spins; a, k and b, l: positions of K, k and L, l among them and among the occupied waves; c: class."""
+    m, _ = _grid(12)
+    m = m[np.argsort((m**2).sum(1), kind='stable')]
+    m2 = (m**2).sum(1)
+    sq = lambda v: (v**2).sum(-1)
+
+    def occupied(n):  # in the order of 1, cos, sin
+        h = np.array([g for g in m[:n] if _half(g)])
+        return np.concatenate([m[:1], h, -h])
+
+    k, l, top = occupied(nu), occupied(nd), (m2[nu - 1], m2[nd - 1])
+    K = np.array([g for g in m[(m2 > top[0]) & (m2 <= top[0] + 40)] if _half(g)])
+    L = k[:, None, None] + l[None, :, None] - K[None, None]
+    e = sq(K) + sq(L) - sq(k)[:, None, None] - sq(l)[None, :, None]
+    i, j, a = np.nonzero((sq(L) > top[1]) & (e <= 40))
+    L = L[i, j, a]
+    p, q = np.stack([sq(k[i]), sq(K[a])], 1), np.stack([sq(l[j]), sq(L)], 1)
+    if nu == nd:
+        swap = (q[:, 0] < p[:, 0]) | ((q[:, 0] == p[:, 0]) & (q[:, 1] < p[:, 1]))
+        p, q = np.where(swap[:, None], q, p), np.where(swap[:, None], p, q)
+    lab, c = np.unique(np.concatenate([e[i, j, a][:, None], sq(K[a] - k[i])[:, None], p, q], 1), axis=0, return_inverse=True)
+    assert len(lab) >= count
+    use = c.ravel() < count
+    i, j, a, L, c = i[use], j[use], a[use], L[use], c.ravel()[use]
+    Ku, a = np.unique(K[a], axis=0, return_inverse=True)
+    Kd, b = np.unique(L, axis=0, return_inverse=True)
+    return dict(lab=lab[:count], K=(Ku.astype(float), Kd.astype(float)), a=a.ravel(), k=i, b=b.ravel(), l=j, c=c)
 
 
 def build(instance):
@@ -121,7 +157,7 @@ def build(instance):
             s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
             sign, logabs = sign * s, logabs + la
         if 'f0' in p:
-            q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X)
+            q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0)
             sign, logabs = sign * jnp.sign(q), logabs + jnp.log(jnp.abs(q))
         return sign, logabs
 
@@ -164,6 +200,19 @@ def build(instance):
         if 'ex' in p:
             out = out - jnp.sum((B @ p['ex']) * (M[1] @ A[0]).T * (M[0] @ A[1]))
         return out
+
+    def lifts(p, Y):
+        # pairs of electrons with opposite spins lifted from occupied waves k, l to empty waves K, L of the same total momentum: the two
+        # determinants with these waves replaced, over the determinants, times one number cl for each class of lift_table
+        def ratio(y, k, K):
+            ph = y @ k.T
+            inv = jnp.linalg.inv(jnp.concatenate([jnp.ones((y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
+            c, s = jnp.split(inv[1:] / 2, 2)
+            return jnp.exp(1j * (K * 2 * jnp.pi / L) @ y.T) @ jnp.concatenate([inv[:1] + 0j, c - 1j * s, c + 1j * s]).T
+
+        t = lift_table(nup, n - nup, p['cl'].size)
+        up, dn = ratio(Y[:nup], ks[0], t['K'][0]), ratio(Y[nup:], ks[1], t['K'][1])
+        return 2 * jnp.sum(p['cl'][t['c']] * jnp.real(up[t['a'], t['k']] * dn[t['b'], t['l']]))  # 2: the inverted lift gives the complex conjugate
 
     def apply_fn(params, x):
         params = {k: jnp.asarray(v) for k, v in params.items()}

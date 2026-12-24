@@ -6,7 +6,7 @@
 #include <cstring>
 #include <algorithm>
 extern "C" {
-struct Par{int n,nup,K,As,Av,At,Mv,Mt,Mx,H,nl,nG,nk,pair;double rs,L;const double*u,*ws,*wv,*wt,*P,*Q,*Pt,*Qt,*X1,*X2,*X3,*W,*b,*uh,*eta,*cv,*ct,*G,*pw,*pwb,*k,*f0,*f2,*e0,*e2;};
+struct Par{int n,nup,K,As,Av,At,Mv,Mt,Mx,H,nl,nG,nk,pair;double rs,L;const double*u,*ws,*wv,*wt,*P,*Q,*Pt,*Qt,*X1,*X2,*X3,*W,*b,*uh,*eta,*cv,*ct,*G,*pw,*pwb,*k,*f0,*f2,*e0,*e2;int nK,nm;const double*Ks,*T;const int*mem;};
 }
 static const int M=128;
 static double logdet(double*A,int n,double&sg){double l=0;for(int c=0;c<n;c++){int p=c;double m=std::fabs(A[c*n+c]);for(int r=c+1;r<n;r++){double v=std::fabs(A[r*n+c]);if(v>m){m=v;p=r;}}
@@ -50,16 +50,22 @@ static void one(const Par&q,const double*x,double&la,double&sg){
    if(l==0){ex+=pwx[2*i];ey+=pwx[2*i+1];}
    double s=(ex*ex+ey*ey)/.81,f=1/std::sqrt(std::sqrt(1+s*s));Y[2*i]=X[2*i]+ex*f;Y[2*i+1]=X[2*i+1]+ey*f;}
   std::memcpy(X,Y,sizeof(double)*2*n);std::memcpy(hp,h,sizeof(double)*n*q.H);}
- sg=1;la=U;double A[64*64];alignas(64) double F[M][5];
+ sg=1;la=U;double A[64*64];alignas(64) double F[M][5];static thread_local std::vector<double> PP;if(q.nm)PP.assign(2*q.nK*64*2,0.);
  for(int sp=0;sp<2;sp++){int lo=sp?nup:0,m=sp?n-nup:nup,nk=q.nk;double cs[64][32],sn[64][32];for(int i=0;i<m;i++){double*a=A+i*m;a[0]=1;for(int k=0;k<nk;k++){double t=X[2*(lo+i)]*q.k[2*k]+X[2*(lo+i)+1]*q.k[2*k+1];cs[i][k]=a[1+k]=std::cos(t);sn[i][k]=a[1+nk+k]=std::sin(t);}}
   if(!q.pair){la+=logdet(A,m,sg);continue;}
   la+=inverse(A,m,sg);
-  for(int i=0;i<m;i++){double f[5]={};for(int k=0;k<nk;k++){double x_=q.k[2*k],y_=q.k[2*k+1],c1=A[(1+k)*m+i],s1=A[(1+nk+k)*m+i],g=cs[i][k]*s1-sn[i][k]*c1,h_=-(cs[i][k]*c1+sn[i][k]*s1);f[0]+=x_*g;f[1]+=y_*g;f[2]+=x_*x_*h_;f[3]+=x_*y_*h_;f[4]+=y_*y_*h_;}for(int t=0;t<5;t++)F[lo+i][t]=f[t];}}
+  for(int i=0;i<m;i++){double f[5]={};for(int k=0;k<nk;k++){double x_=q.k[2*k],y_=q.k[2*k+1],c1=A[(1+k)*m+i],s1=A[(1+nk+k)*m+i],g=cs[i][k]*s1-sn[i][k]*c1,h_=-(cs[i][k]*c1+sn[i][k]*s1);f[0]+=x_*g;f[1]+=y_*g;f[2]+=x_*x_*h_;f[3]+=x_*y_*h_;f[4]+=y_*y_*h_;}for(int t=0;t<5;t++)F[lo+i][t]=f[t];}
+  // amplitudes of the determinant with an occupied wave (columns: 0, +k, -k) replaced by an empty wave K
+  if(q.nm)for(int g=0;g<q.nK;g++){double*re=&PP[(sp*q.nK+g)*128],*im=re+64,c[64],d[64];for(int i=0;i<m;i++){double t=X[2*(lo+i)]*q.Ks[2*g]+X[2*(lo+i)+1]*q.Ks[2*g+1];c[i]=std::cos(t);d[i]=std::sin(t);}
+   {double u=0,v=0;for(int i=0;i<m;i++){u+=c[i]*A[i];v+=d[i]*A[i];}re[0]=u;im[0]=v;}
+   for(int k=0;k<nk;k++){double cr=0,ci=0,sr=0,si=0;const double*p=A+(1+k)*m,*r=A+(1+nk+k)*m;for(int i=0;i<m;i++){cr+=c[i]*p[i];ci+=d[i]*p[i];sr+=c[i]*r[i];si+=d[i]*r[i];}
+    re[1+k]=.5*(cr+si);im[1+k]=.5*(ci-sr);re[1+nk+k]=.5*(cr-si);im[1+nk+k]=.5*(ci+sr);}}}
  if(q.pair){double O=0,ck[32];for(int k=0;k<K;k++)ck[k]=std::exp(-(.7*k)*(.7*k)/.72);
   for(int i=0;i<nup;i++)for(int j=nup;j<n;j++){double dx=(x[2*i]-x[2*j])/q.rs,dy=(x[2*i+1]-x[2*j+1])/q.rs;dx-=L*std::nearbyint(dx*iL);dy-=L*std::nearbyint(dy*iL);double r2=dx*dx+dy*dy,c=1-r2/(Lc*Lc);if(c<=0)continue;
    double env=c*c*c*std::exp(-r2/.72),e=std::exp(std::sqrt(r2)*(.7/.36)),ei=1/e,a=1,b=1,w[4]={};for(int k=0;k<K;k++){double B=env*(a+b)*ck[k];w[0]+=B*q.f0[k];w[1]+=B*q.f2[k];w[2]+=B*q.e0[k];w[3]+=B*q.e2[k];a*=e;b*=ei;}
    double h_=-std::expm1(-r2/.25)/r2,*u=F[i],*v=F[j],dot=u[0]*v[0]+u[1]*v[1],al=(dx*u[0]+dy*u[1])*(dx*v[0]+dy*v[1]),xx=u[2]+v[2],xy=u[3]+v[3],yy=u[4]+v[4];
    O+=w[0]*dot+w[1]*h_*(al-.5*r2*dot)+w[2]*(xx+yy)+w[3]*h_*(dx*dx*xx+2*dx*dy*xy+dy*dy*yy-.5*r2*(xx+yy));}
+  for(int m=0;m<q.nm;m++){const int*e=q.mem+6*m;const double*a=&PP[(e[0]*q.nK+e[1])*128],*b=&PP[(e[3]*q.nK+e[4])*128];int k=e[2],l=e[5];double v=a[k]*b[l]-a[64+k]*b[64+l];O+=q.T[m]*v;}
   O+=1;if(O<0)sg=-sg;la+=std::log(std::fabs(O));}
 }
 extern "C" void psi(const Par*q,const double*x,long N,double*la,double*sg,int nt){std::atomic<long> c(0);auto w=[&]{for(;;){long i=c.fetch_add(4);if(i>=N)break;for(long j=i;j<std::min(N,i+4);j++)one(*q,x+j*2*q->n,la[j],sg[j]);}};std::vector<std::thread> t;for(int i=1;i<nt;i++)t.emplace_back(w);w();for(auto&a:t)a.join();}

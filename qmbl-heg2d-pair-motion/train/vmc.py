@@ -189,6 +189,8 @@ if __name__ == '__main__':
     ap.add_argument('--tmax', type=float, default=540)
     ap.add_argument('--decay', type=float, default=1e9)
     ap.add_argument('--pair', default='')
+    ap.add_argument('--lifts', type=int, default=0, help='classes of opposite-spin pair lifts (state.lift_table)')
+    ap.add_argument('--newton', type=float, default=0.3, help='damping of the Newton step of the lifts')
     a = ap.parse_args()
     a.shrink = 1.0
     T0 = time.time()
@@ -198,7 +200,7 @@ if __name__ == '__main__':
     if st is not None:
         kw = json.loads(str(st['cfg']))
     c = make_cfg(**kw)
-    p = init_params(c, a.seed, pair=a.pair)
+    p = init_params(c, a.seed, pair=a.pair, lifts=a.lifts)
     if st is not None:
         p = {k[2:]: v for k, v in st.items() if k.startswith('p_')}
     elif a.init:
@@ -212,6 +214,12 @@ if __name__ == '__main__':
                     p[k] = p[k] * a.newscale
     keys = classic_keys(c) if a.keys == 'classic' else sorted(p)
     R = Runner(c, keys)
+    # A lift of low energy relaxes over 1 / (time step x energy) steps of stochastic reconfiguration, far too slowly. It takes a damped Newton step instead,
+    # with the free electrons' lift energy as the curvature
+    curv = np.zeros(flat(p, keys).size)
+    if 'cl' in p:
+        o = sum(np.size(p[k]) for k in keys[: keys.index('cl')])
+        curv[o : o + p['cl'].size] = lift_table(c.nup, c.n - c.nup, p['cl'].size)['lab'][:, 0] * (2 * np.pi / c.L) ** 2 / (2 * c.rs**2)
     it0 = 0
     key = jax.random.PRNGKey(a.seed + 1)
     prev = np.zeros(flat(p, keys).size)
@@ -311,6 +319,7 @@ if __name__ == '__main__':
             M[np.diag_indices(len(M))] += lam
             d = O.T @ sl.solve(M, ep - O @ y, assume_a='pos') + y
             lr = a.shrink * (a.dtau / esc(c)) / (1 + it / a.decay)
+            d = d * np.maximum(1, np.where(curv > 0, a.newton / (lr * np.maximum(curv, 1e-30)), 0))
             nm = lr * np.linalg.norm((O @ d)[:N])
             lr *= min(1, a.clip / nm)
             q = unflat(v + lr * d / sc, p, keys)

@@ -7,6 +7,7 @@ starts  uniform random starts and tight clusters: does any electron stay trapped
 score   the verifier's own sampler, gates and statistics at full length, twice, then combined"""
 
 import argparse, os, subprocess, sys, time
+import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
@@ -15,6 +16,7 @@ for a, t in (('n', int), ('nup', int), ('rs', float), ('source', str), ('folder'
 ap.add_argument('--iters', type=int, default=60)
 ap.add_argument('--until', default='score')
 ap.add_argument('--pair', default='f0,f2,e0,e2', help='radial functions of the pair-motion term; none leaves a state of iterated backflow alone')
+ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to add if the source has none')
 ap.add_argument('--seeds', default='101,202')
 a = ap.parse_args()
 os.makedirs(a.folder, exist_ok=True)
@@ -44,6 +46,9 @@ walk = 2.2 * (26 / a.n) ** 0.89
 burn = '400' if 'jittered' in open(F('carry.log')).read() else '100'
 sr = '--useavg 0 --nw 2048 --floor .2 --tmax 1e9 --dtau .7 --decay 30 --mu 0 --lam 2e-2 --lam0 .1 --clip .2'.split()
 pair = [] if a.pair == 'none' else ['--pair', a.pair]
+s = np.load(F('start.npz'))
+if pair and ('p_cl' in s or a.lifts):  # the lifts of the source, or new ones
+    pair += ['--lifts', str(s['p_cl'].size if 'p_cl' in s else a.lifts)]
 step(
     'train',
     'train.done',

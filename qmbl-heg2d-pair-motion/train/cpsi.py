@@ -1,5 +1,5 @@
 import ctypes as C, numpy as np, os
-from model import shells, closed_shell
+from model import shells, closed_shell, lift_table
 
 D = C.POINTER(C.c_double)
 
@@ -9,6 +9,7 @@ class Par(C.Structure):
         [(k, C.c_int) for k in 'n nup K As Av At Mv Mt Mx H nl nG nk pair'.split()]
         + [('rs', C.c_double), ('L', C.c_double)]
         + [(k, D) for k in 'u ws wv wt P Q Pt Qt X1 X2 X3 W b uh eta cv ct G pw pwb k f0 f2 e0 e2'.split()]
+        + [('nK', C.c_int), ('nm', C.c_int), ('Ks', D), ('T', D), ('mem', C.POINTER(C.c_int))]
     )
 
 
@@ -41,6 +42,23 @@ class Psi:
             a = np.ascontiguousarray(a, dtype=float)
             s.keep.append(a)
             setattr(q, key, a.ctypes.data_as(D))
+        # lifts of two electrons as a list: spin, empty wave, occupied wave, twice
+        rows, T, K = [], [], {}
+        at = lambda v: K.setdefault(tuple(v), len(K))
+        if 'cl' in p:
+            t = lift_table(c.nup, c.n - c.nup, len(p['cl']))
+            for a, k_, b, l, z in zip(t['a'], t['k'], t['b'], t['l'], t['c']):
+                rows.append((0, at(t['K'][0][a]), k_, 1, at(t['K'][1][b]), l))
+                T.append(2 * p['cl'][z])
+        q.nK, q.nm = len(K), len(rows)
+        if rows:
+            for key, a in (('Ks', np.array(list(K)) * 2 * np.pi / c.L), ('T', np.array(T))):
+                a = np.ascontiguousarray(a, dtype=float)
+                s.keep.append(a)
+                setattr(q, key, a.ctypes.data_as(D))
+            a = np.ascontiguousarray(rows, dtype=np.int32)
+            s.keep.append(a)
+            q.mem = a.ctypes.data_as(C.POINTER(C.c_int))
         s.q = q
 
     def __call__(s, x):

@@ -90,9 +90,45 @@ for l in range(c1.layers):
     if l == 0:  # Y' = eta r, Y(k) = radial - (pi/2) pwb
         Y = lambda f: -np.cumsum((f * r)[::-1])[::-1] * dr
         q['pwb'] = between(p['pwb'], 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
-own_pair = [k for k in ('f0', 'f2', 'e0', 'e2') if k in p]
+own_pair = [k for k in ('f0', 'f2', 'e0', 'e2', 'cl') if k in p]
+
 for k in own_pair:
-    q[k] = fit(B1 @ p[k], inside, p[k])  # the pair terms next to the determinants keep their size
+    if k != 'cl':
+        q[k] = fit(B1 @ p[k], inside, p[k])  # the pair terms next to the determinants keep their size
+
+
+def lift_law(lab, cl, c):
+    """the lifts of a trained state as a smooth function of lift energy and transfer (units of rs), times the area; hardly any of it depends on the density"""
+    u = (2 * np.pi / c.L) ** 2
+    basis = lambda D, q2: np.stack([np.exp(-b * D) * f for b in (0.3, 0.6, 1.2) for f in (np.ones_like(q2), np.exp(-q2))], 1)
+    t = lift_table(c.nup, c.n - c.nup, len(cl))
+    D, q2 = lab[:, 0] * u, lab[:, 1] * u
+    w = np.sqrt(np.bincount(t['c'], minlength=len(cl)) * D)[:, None]
+    A = basis(D, q2) * w
+    H = A.T @ A
+    a = np.linalg.solve(H + 1e-3 * np.trace(H) / len(H) * np.eye(len(H)), A.T @ (cl[:, None] * w * np.pi * c.n))[:, 0]
+    return lambda D, q2: basis(D, q2) @ a
+
+
+COUNT = int(os.environ.get('LIFTS', 0))  # classes of lifts here; 0: up to lift energy 7.8 (hbar^2/2m)/rs^2, at most 200
+if 'cl' in p:
+    lab1 = lift_table(c1.nup, c1.n - c1.nup, len(p['cl']))['lab']
+    if (c1.n, c1.nup) == (c2.n, c2.nup) and COUNT in (0, len(p['cl'])):
+        q['cl'] = p['cl'].copy()
+    else:
+        u2 = (2 * np.pi / c2.L) ** 2
+        if not COUNT:
+            COUNT = 200
+            while True:
+                try:
+                    lab2 = lift_table(c2.nup, c2.n - c2.nup, COUNT)['lab']
+                    break
+                except AssertionError:
+                    COUNT -= 10
+            COUNT = int((lab2[:, 0] * u2 <= 7.8).sum())
+        lab2 = lift_table(c2.nup, c2.n - c2.nup, COUNT)['lab']
+        q['cl'] = lift_law(lab1, p['cl'], c1)(lab2[:, 0] * u2, lab2[:, 1] * u2) / (np.pi * c2.n)
+        print('lifts: %d classes up to energy %.2f, from %d in the source' % (COUNT, lab2[-1, 0] * u2, len(p['cl'])))
 if own_pair:
     # The state is 1 + sum over pairs. Only the sum's changes relative to 1 + its mean matter, and the mean grows with the number of pairs,
     # so the weights are scaled to keep these relative changes per pair as they were.

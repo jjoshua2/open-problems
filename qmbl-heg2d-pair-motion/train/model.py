@@ -3,9 +3,12 @@ psi(): log|psi| and sign, plain JAX (what the verifier sees).
 eloc(): the same state with a hand-written forward Laplacian (Gram-matrix form), for training.
 Lengths inside are in units of rs."""
 
-import os
+import os, sys
 import numpy as np, jax, jax.numpy as jnp
 from collections import namedtuple
+
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from state import lift_table
 
 jax.config.update('jax_enable_x64', True)
 Cfg = namedtuple('Cfg', 'n nup L rs K As Av At Mv Mt Mx H layers npw')
@@ -40,7 +43,7 @@ def closed_shell(ns, L):
     return 2 * np.pi / L * k
 
 
-def init_params(c, seed=0, scale=0.02, pair=''):
+def init_params(c, seed=0, scale=0.02, pair='', lifts=0):
     r = np.random.default_rng(seed)
     p = {}
     p['u'] = np.zeros((2, c.K))
@@ -72,6 +75,8 @@ def init_params(c, seed=0, scale=0.02, pair=''):
             p[f'{k}{l}'] = v
     for k in pair.split(',') if pair else []:
         p[k] = np.zeros(c.K)
+    if lifts:
+        p['cl'] = np.zeros(lifts)
     return p
 
 
@@ -227,9 +232,77 @@ class Model:
             la = la + b
         if 'f0' in p:
             O = s.extra(p, x, X)
+            if 'cl' in p:
+                O = O + s.lifts(p, X)
             sg = sg * jnp.sign(1 + O)
             la = la + jnp.log(jnp.abs(1 + O))
         return sg, la
+
+    def table(s, count):
+        if getattr(s, 'tab', None) is None or s.tab['n'] != count:
+            t = lift_table(s.c.nup, s.c.n - s.c.nup, count)
+            g = 2 * np.pi / s.c.L
+            s.tab = {**t, 'n': count, 'K': tuple(v * g for v in t['K'])}
+        return s.tab
+
+    def lifted(s, p, Y):
+        """pieces shared by the value and the derivatives of the lifts: waves, their expansion in the occupied ones"""
+        t = s.table(p['cl'].size)
+        u = s.c.nup
+        out = []
+        for y, k, K in ((Y[:u], s.k[0], t['K'][0]), (Y[u:], s.k[1], t['K'][1])):
+            ph = y @ k.T
+            C, S = jnp.cos(ph), jnp.sin(ph)
+            m = jnp.concatenate([jnp.ones((y.shape[0], 1), y.dtype), C, S], 1)
+            iv = jnp.linalg.inv(m)
+            h = k.shape[0]
+            c_, s_ = iv[1 : 1 + h] / 2, iv[1 + h :] / 2
+            E = jax.lax.complex(
+                jnp.concatenate([iv[:1], c_, c_]), jnp.concatenate([0 * iv[:1], -s_, s_])
+            )  # inverse of the matrix of exp(i k y): wave, electron
+            K = jnp.asarray(K, y.dtype)
+            pk = K @ y.T
+            f = jax.lax.complex(jnp.cos(pk), jnp.sin(pk))
+            out.append((f, E, f @ E.T, C, S, iv, K))
+        return t, 2 * p['cl'][t['c']], out
+
+    def lifts(s, p, Y):
+        t, T, (a, b) = s.lifted(p, Y)
+        return jnp.sum(T * jnp.real(a[2][t['a'], t['k']] * b[2][t['b'], t['l']]))
+
+    def lifts_lap(s, p, Y, G):
+        """lifts() with its gradient over the moved coordinates and its second derivatives contracted with G"""
+        t, T, q = s.lifted(p, Y)
+        u = s.c.nup
+        n = s.c.n
+        idx = ((t['a'], t['k']), (t['b'], t['l']))
+        P = [q[0][2][idx[0]], q[1][2][idx[1]]]
+        O = jnp.sum(T * jnp.real(P[0] * P[1]))
+        gr = []
+        sec = 0.0
+        B = []
+        for z, (lo, hi, k) in enumerate(((0, u, s.k[0]), (u, n, s.k[1]))):
+            f, E, _, C, S, iv, K = q[z]
+            m = hi - lo
+            ii = jnp.arange(m)
+            zz = jnp.zeros((m, 1))
+            row = lambda a, b: jnp.concatenate([zz, a, b], 1) @ iv
+            W = jnp.stack([row(-S * k[:, a], C * k[:, a]) for a in (0, 1)])
+            R = jnp.stack([1j * K[:, a, None] * f - f @ W[a].T for a in (0, 1)])  # a, K, i
+            V = jnp.zeros((f.shape[0], m), f.dtype).at[idx[z]].add(T * P[1 - z]) @ E
+            S1 = jnp.real(jnp.einsum('aKi,Kj->aij', R, V))
+            gr.append(jnp.stack([S1[a][ii, ii] for a in (0, 1)], 1))
+            g = G[lo:hi, :, lo:hi, :]
+            sec = sec - 2 * jnp.einsum('iajb,aij,bji->', g, S1, W)
+            for a, b, w in ((0, 0, 1.0), (1, 1, 1.0), (0, 1, 2.0)):
+                R2 = -K[:, a, None] * K[:, b, None] * f - f @ row(-C * k[:, a] * k[:, b], -S * k[:, a] * k[:, b]).T
+                sec = sec + w * jnp.sum(g[ii, a, ii, b] * jnp.sum(jnp.real(R2 * V), 0))
+            B.append(jnp.stack([R[a][idx[z][0]] * E[idx[z][1]] for a in (0, 1)], 2).reshape(len(t['c']), 2 * m))  # lift, electron and direction
+        M = G[:u, :, u:, :].reshape(2 * u, 2 * (n - u))
+        re, im = jnp.real, jnp.imag
+        X = B[1] * T[:, None]
+        sec = sec + 2 * jnp.sum(M * (re(B[0]).T @ re(X) - im(B[0]).T @ im(X)))
+        return O, jnp.concatenate(gr), sec
 
     def extra(s, p, x, Y):
         """second order in the motion of a pair with opposite spins: sum of radial functions of the bare distance times second derivatives of the
@@ -602,6 +675,9 @@ class Model:
         g = gU + dy.reshape(D) @ Jm
         if 'f0' in p:
             O, gO, lO = s.extra_lap(p, x, X, J, LX, Gm)
+            if 'cl' in p:
+                o_, g_, l_ = s.lifts_lap(p, X, Gm)
+                O, gO, lO = O + o_, gO + g_.reshape(D) @ Jm, lO + l_ + jnp.sum(g_ * LX)
             q = 1 + O
             la = la + jnp.log(jnp.abs(q))
             lp = lp + lO / q - jnp.sum(gO * gO) / q**2
