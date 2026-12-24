@@ -1,0 +1,1 @@
+Root exact independent replay exit 0, raw JSON byte-identical, 193.19 s, peak RSS 1,123,772 KiB. All selected witness chunk Git hashes verified. Reassemble selected witness by cat ext12_U8_1000.npz.part* > ext12_U8_1000.npz; selected proof/source complete. Historical numerical optimizer checkpoints excluded from Git archive, hashes recorded in manifest.
