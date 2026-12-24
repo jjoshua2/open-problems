@@ -1,0 +1,117 @@
+op_verify.py combine:
+{
+ "instance_id": "Hchain/chain_22_O_R1_sto6g",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 11,
+   "energy_per_site": -0.357508019947148,
+   "sigma_per_site": 3.813561263079278e-08,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4371.679677563,
+   "state_hash": "8f0db6a8358f90de",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 12,
+   "energy_per_site": -0.3575080128239948,
+   "sigma_per_site": 4.37458540885107e-08,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 3549.972439862,
+   "state_hash": "8f0db6a8358f90de",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.12273958476109406,
+ "energy_per_site": -0.3575080168713453,
+ "sigma_per_site": 2.8746170267108597e-08,
+ "energy_total": -7.865176371169597,
+ "sigma_total": 6.324157458763891e-07,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+
+the two measurements (full scorecards: https://github.com/jjoshua2/qmbl-artifacts/tree/98498f32d58b12f2031f5d364ffbf5c7ada34817/hchain22-mps/scores):
+{
+ "seed": 11,
+ "variant": "first",
+ "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
+ "local_energy": "submitted kernel, cross-checked",
+ "energy_per_site": -0.357508019947148,
+ "sigma_per_site": 3.813561263079278e-08,
+ "variance_total": 8.915822933050836e-08,
+ "n_samples": 131072,
+ "n_burn": 256,
+ "status": "warn",
+ "qualified": true,
+ "netket": "3.22.4",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_hash": "8f0db6a8358f90de",
+ "wall_s": 4371.679677563,
+ "gates": {
+  "chains": "pass",
+  "rhat": "pass",
+  "ess": "pass",
+  "sigma_agreement": "pass",
+  "thermalisation": "pass",
+  "tails": "warn",
+  "acceptance": "pass",
+  "modes": "pass"
+ },
+ "kernel_max_abs_diff": 3.447725394067902e-08
+}
+{
+ "seed": 12,
+ "variant": "first",
+ "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
+ "local_energy": "submitted kernel, cross-checked",
+ "energy_per_site": -0.3575080128239948,
+ "sigma_per_site": 4.37458540885107e-08,
+ "variance_total": 1.064994346899751e-07,
+ "n_samples": 131072,
+ "n_burn": 256,
+ "status": "warn",
+ "qualified": true,
+ "netket": "3.22.4",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_hash": "8f0db6a8358f90de",
+ "wall_s": 3549.972439862,
+ "gates": {
+  "chains": "pass",
+  "rhat": "pass",
+  "ess": "pass",
+  "sigma_agreement": "pass",
+  "thermalisation": "pass",
+  "tails": "warn",
+  "acceptance": "pass",
+  "modes": "pass"
+ },
+ "kernel_max_abs_diff": 1.6209618713958207e-07
+}
+
+op_verify.py logpsi-check:
+{
+ "n": 64,
+ "max_abs_dlog_abs": 7.105427357601002e-15,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "flax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

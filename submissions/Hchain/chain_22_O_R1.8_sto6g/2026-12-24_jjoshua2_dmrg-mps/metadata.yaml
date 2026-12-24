@@ -1,0 +1,27 @@
+system: "DMRG matrix product state (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "Hchain/chain_22_O_R1.8_sto6g"
+energy_per_site: -0.541207146196
+sigma_per_site: 0.000000005325
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "hchain_mps.py:build_model"
+  build: null
+  kernel: "hchain_mps.py:build_kernel"
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/98498f32d58b12f2031f5d364ffbf5c7ada34817/hchain22-mps"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/raw/98498f32d58b12f2031f5d364ffbf5c7ada34817/hchain22-mps/params/chain_22_O_R1.8_sto6g.msgpack"
+  checkpoint_sha256: "803f8304a816ea37a91f24f7e29f319a0623e998d7549f9b9c3c7f4278a62692"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core x86 cloud machine, 16 GB, no GPU"
+  gpu_hours: null
+  cpu_core_hours: 0.2
+  notes: "DMRG and parameter files only, without the verifier runs."
+paper: null
+date: "2026-12-24"
