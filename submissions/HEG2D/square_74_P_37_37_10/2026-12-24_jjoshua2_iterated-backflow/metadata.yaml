@@ -1,0 +1,27 @@
+system: "Iterated backflow with three-electron terms"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_74_P_37_37_10"
+energy_per_site: -0.08556670
+sigma_per_site: 0.00000097
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/801405225d794c9005807622fb56a032d015411b/research/heg2d-ladder/claude-iterated-backflow/square_74_P_37_37_10"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/801405225d794c9005807622fb56a032d015411b/research/heg2d-ladder/claude-iterated-backflow/square_74_P_37_37_10/params.npz"
+  checkpoint_sha256: "b4cedfb7b5e5dd3f0c3146c8288361f9bcf81e8c015b8fdf13e6eded21b2a26c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 8
+  notes: "Training and both full measurements. Training of the 58-electron state is not counted."
+paper: null
+date: "2026-12-24"
