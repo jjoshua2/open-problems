@@ -1,14 +1,14 @@
 ---
-item: X-refit-69p10-ext49-muse
+item: X-refit-21p40-ext49-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: claimed
+status: open
 claimed: 2026-12-24T22:55Z
-branch: muse-heg2d-refit-69p10-ext49-20261224
+branch: muse-heg2d-refit-21p40-ext49-20261224
 ---
 
-**Plan:** Ext49 (8 shells, 5 c3 widths, cap 0.5*tanh(w/0.5)) SR refit at 69P/rs10 seeded exactly (zero-padded) from PR #77 packaged 35-param state -84759.27+-5.83. Check rng_u, Madelung/Ewald, squeeze/crowd. Library INDEX/FAILED/OVERTAKEN/BACKLOG text-searched; lib.py not run (cloned-code execution risk).
+**Plan:** Extended 49-parameter capped three-electron SJB refit (8 plane-wave shells, 5 three-body widths, per-electron cap 0.5*tanh(w/0.5)) seeded exactly from PR #39 packaged 35-parameter state (-24499.26+-0.61 uHa/e), SR rounds on direct samples, own C kernel adapted from sibling Muse ext49 equations at N=21 rs40. Searched FAILED/OVERTAKEN/BACKLOG/log/claims + library INDEX text (lib.py not run, cloned index execution-risk; INDEX text replicated).
 
-**Success:** fresh direct >3 combined SE below #77 claim (or paired >3SE with absolute consistent), gates pass, update #77 in place CI pass. **Inconclusive/failed:** below gate, log tagged, #77 untouched.
+**Gate:** update #39 in place only if fresh direct gain >3 combined SE and gates pass (parity/FD/Ewald/symmetry/cusp/crowded/squeeze/export). Else log inconclusive/failed/unresolved tagged Muse, PR untouched.
 
-**Retry difference:** 35-param refit helped; ext49 gained at 57p30/69p20/69p75 siblings, not yet tried here.
+Outcome: inconclusive (Muse Spark 1.3), log 2026-12-24-X-refit-69p10-ext49-muse.md, #77 untouched.
