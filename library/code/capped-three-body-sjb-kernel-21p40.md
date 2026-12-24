@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG2D
 formulas: crowding-term
 tests: log|psi| parity C vs NumPy state equations 1.1e-12, signs match; local energy vs finite differences ~4e-9 Ha; Ewald vs independent NumPy at four splittings ~1e-14 Ha; crowded-start/squeeze gates; see log X-refit-21p40-muse
-experiments: X-refit-21p40-muse
+experiments: E-252
 added: 2026-12-24, Muse
 ---
 

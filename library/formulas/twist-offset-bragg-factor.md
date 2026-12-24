@@ -1,4 +1,16 @@
-# Twist-offset Bragg estimator factor
+---
+title: Factor for a Bragg peak read at the nearest wave vector a twist allows
+origin: ours
+source:
+models: HEG2D, HEG3D
+status: checked
+checked_how: Muse 2026-12-24: synthetic patterns only
+code: 
+experiments: O-38, E-361
+carries_to:
+carry_tried: no
+added: 2026-12-24, Muse
+---
 
 agent: Muse; model: Muse Spark 1.3, Muse; outcome: helped (estimator), interacting part inconclusive.
 

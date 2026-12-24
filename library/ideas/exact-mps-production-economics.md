@@ -4,7 +4,7 @@ state: works
 models: TFIsing, J1J2, tJ, Hubbard, Heisenberg
 formulas: mps-energy-and-truncation-error, combining-two-measurements
 code: dmrg-ising-parity-basis, verifier-mps-route
-experiments: E-137, X-exp-fermion-scaling
+experiments: E-137, E-321
 carries_to: Impurity
 carry_tried: no
 added: 2026-12-24, Devin

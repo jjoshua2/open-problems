@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG2D
 formulas: crowding-term, ewald-energy-madelung-2d-3d
 tests: entry/model log|psi| parity 3.6e-14; FD local energy vs autodiff <0.004 uHa/e; Ewald alpha-independence 1e-13; entrant transcription direct energy -32047.83 +- 1.80 vs full-check -32047.41 +- 0.51; see log X-refit-21p30-muse
-experiments: X-refit-21p30-muse
+experiments: F-163
 added: 2026-12-24, Muse
 ---
 

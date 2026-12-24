@@ -8,7 +8,7 @@ licence: none found (Q-19 pattern); our adaptation unrestricted
 models: tJ
 formulas:
 tests: verifier contraction of exported 4x4 h2 J0.4 state = -9.029819 vs block2 internal -9.029848 (diff 1.8 uHa/site, the benign converge-lag scale, no sign error)
-experiments: X-mps-krylov-compression
+experiments: E-240, E-241, F-191
 added: 2026-12-23, Devin
 ---
 

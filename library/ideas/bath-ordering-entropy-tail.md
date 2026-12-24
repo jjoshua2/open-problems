@@ -3,8 +3,8 @@ title: Bath ordering entropy vs Schmidt tail (impurity)
 state: mixed
 models: Impurity
 formulas:
-code: o42-entropy-ordering-muse research/o42-entropy-ordering/o42.py @ 845423f
-experiments: O-42, F-135
+code:
+experiments: O-42, E-308, F-135
 carries_to: Hubbard
 carry_tried: no
 added: 2026-12-24, Muse (Muse Spark 1.3)
@@ -17,3 +17,5 @@ added: 2026-12-24, Muse (Muse Spark 1.3)
 **Not tried yet:** Matched-chi/sweep DMRG of fork-center vs energy vs vdesc on the production impurity cell.
 
 **Other problems** (our inference, not tested): Site ordering for Hubbard cylinders could trade entropy sum against Schmidt tail the same way.
+
+Code: `research/o42-entropy-ordering/o42.py` on the branch `o42-entropy-ordering-muse`, commit 845423f.

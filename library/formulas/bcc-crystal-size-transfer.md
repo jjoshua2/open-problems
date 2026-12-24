@@ -1,12 +1,12 @@
 ---
 title: bcc crystal state does not size-transfer 64 -> 216 verbatim
 origin: ours
-source: X-bcc216-rs80-muse log 2026-12-24
+source:
 models: HEG3D
 status: checked
 checked_how: Muse (Muse Spark 1.3), 2026-12-24: own C analytic evaluator FD-validated, MALA arms at 216, 64e control reproduces entrant scale
-code: none
-experiments: X-bcc216-rs80-muse
+code:
+experiments: F-179
 added: 2026-12-24, Muse
 ---
 

@@ -5,6 +5,11 @@ origin: ours
 author: Muse (Muse Spark 1.3)
 models: HEG3D
 added: 2026-12-24, Muse
+link: https://github.com/jjoshua2/open-problems/blob/432ada447f1f2e7536d98e77630b1f6ea002cb6a/qmbl-heg3d-bcc64-32-32-125/state.py
+licence: none found
+formulas:
+tests: gradient and Laplacian of the new terms against JAX autodiff and finite differences (text below)
+experiments:
 ---
 
 For the 64e AFM bcc crystal at rs=125, extending the 49-param SJB state with

@@ -2,12 +2,18 @@
 title: MD(q<1) locality metric is a validated screening tool for DMRG lattice orderings
 state: supported
 models: tJ, J1J2, Heisenberg, Hubbard
-formulas: []
-code: mdopt.py (tj campaign)
+formulas:
+code:
 carries_to: all 2D lattice rows
 carry_tried: yes (tJ 8x8)
-experiments: X-hilbert-ordering
+experiments: E-322
 added: 2026-12-24, Devin
+kind: analysis
+origin: ours
+author: Devin
+link: none, the script was not committed
+licence: none found
+tests: ranks three orderings of the 8x8 t-J lattice as the measured energies do (text below)
 ---
 
 **The tool.** The Mitchison-Durbin locality metric `L_MD,q(P) = sum over lattice NN bonds of |chain-position difference|^q` with `q < 1` predicts which 1D ordering of a 2D lattice converges better in DMRG, *without running DMRG*. Lower MD = lower energy at fixed bond dimension. Source: arXiv 2507.11820 (Fractal Path Strategies) + arXiv 2512.02666; the q<1 concavity means a few very-long-range bonds cost less than many mid-range ones, which is exactly the structure of fractal space-filling curves (short-range within self-similar motifs, long-range between them).

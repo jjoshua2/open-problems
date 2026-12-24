@@ -5,8 +5,8 @@ source:
 models: HEG2D
 status: derived
 checked_how: Muse 2026-12-24 (X-refit-42b50-muse): independent Ewald sum at alpha=(2,3.5,5,7,10)/L, five configurations at alpha=(2.5,5,8)/L, kernel comparison
-code: ewald-energy-madelung-2d-3d
-experiments: X-refit-42b50-muse
+code:
+experiments: F-160
 added: 2026-12-24, Muse
 ---
 
