@@ -38,6 +38,7 @@ void net_law(Net *N, int nb, int ns, int nq, const int *nr, const int *e, const 
   N->lq.assign(lq, lq + ns * nq);
   N->layout();
 }
+void net_crowding(Net *N, double strength, double range) { N->gd[0] = strength, N->gd[1] = range; }
 void net_free(Net *N) { delete N; }
 int net_size(const Net *N) { return N->np; }
 

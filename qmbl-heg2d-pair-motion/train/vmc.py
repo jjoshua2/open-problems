@@ -248,7 +248,7 @@ if __name__ == '__main__':
                 print('new', k, end=' ')
                 if k[:2] in ('uh', 'cv'):
                     p[k] = p[k] * a.newscale
-    keys = classic_keys(c) if a.keys == 'classic' else sorted(p)
+    keys = classic_keys(c) if a.keys == 'classic' else sorted(k for k in p if k != 'gd')
     R = Runner(c, keys, Engine(c, p) if a.engine and Engine else None)
     # A lift of low energy relaxes over 1 / (time step x energy) steps of stochastic reconfiguration, far too slowly. It takes a damped Newton step instead,
     # with the free electrons' lift energy as the curvature
