@@ -10,6 +10,7 @@
 # 00:35 ET: w90_base_cont extended to 95 blocks (median flat ~40.5 since block 75 but mean still rising ~0.15/block over blocks 76-85; split R-hat 3.4-5.0).
 # 01:10 ET: w90_base_cont extended to 105 blocks (mean levelled near 41.8-42.4 over blocks 90-95 but bottom 8 still rising ~0.09/block over 86-95 and split R-hat 3.2-4.5).
 # 01:40 ET: w90_base_cont extended to 120 blocks (mean plateaued ~42.0 since block 90, but chain-mean spread still shrinking 4.65 -> 3.88 over 86-95 -> 96-105 and gap bottom8-top24 7.75 -> 7.03).
+# 02:18 ET: w90_base_cont extended to 135 blocks (at block 120 still rising: mean 43.26, slope +0.142 +- 0.017 over blocks 114-120; bottom 8 37.94, top 24 45.04; split R-hat 2.3-3.1).
 # and launches a walk only when MemAvailable >= MINMEM MB (default 3500). Each walk stops itself at its MAXBLOCKS
 # (dir/STOP is touched), then the next queued walk starts. Walks resume from ckpt.pkl after kills.
 # Stop everything with: touch /workspace/c01_58_90/w90_STOP
@@ -18,7 +19,7 @@ echo 1000 > /proc/self/oom_score_adj
 MINMEM=${MINMEM:-3500}
 # tag outdir start nchains seed maxblocks   (priority order)
 Q="stack w90_stack_compr compressed 16 104 25
-base w90_base_cont cont 32 101 120
+base w90_base_cont cont 32 101 135
 stack w90_stack_cont cont 32 102 25
 base w90_base_compr compressed 16 105 25
 frozen_half w90_fh_cont cont 32 103 0"
