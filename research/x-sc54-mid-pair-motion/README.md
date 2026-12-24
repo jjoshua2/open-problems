@@ -109,3 +109,25 @@ rs 5: the less-damped step lowered the trainer energy to -79087.5(22.6), within 
 Crowded starts (0.3, 0.15 L, 8 chains) of rs 5 continuation step 0 are clean (`runs/crowd_cont0_rs5.log`).
 Independent 20,000-sample evaluation of rs 5 continuation step 0 (seed 61) started 14:54. `eval/queue_cont.sh` then runs, at most 2 engine processes at a time:
 crowded checks and 20,000-sample evaluations of rs 20 and rs 10 continuation step 2, rs 5 continuation step 1, and a second seed (62) for rs 5 continuation step 0.
+
+## Checkpoint 2026-12-24 15:47 EST
+Independent engine evaluations, 20,000 samples, uHa/e:
+
+| rs | state | result | listed | vs listed |
+|---|---|---:|---:|---:|
+| 5 | continuation step 0, seed 61 | -79059.7(8.7) | -79090 | 30.3 above, 3.4 SE |
+| 5 | continuation step 0, seed 62 | running | -79090 | |
+| 5 | continuation step 1, seed 61 | running | -79090 | |
+| 10 | continuation step 2, seed 61 | -54376.4(6.3) | -54448 | 71.6 above, 11 SE |
+| 20 | continuation step 2, seed 61 | -31950.4(3.4) | -32052.4 | 102 above, 30 SE |
+
+rs 5 continuation training final line (continuation step 1, 24,000 trainer samples): -79076.1(9.1).
+The trainer-sample value -79087.5(22.6) for rs 5 continuation step 0 was lower than the independent result.
+
+Crowded starts:
+- rs 5 continuation step 0 and step 1: clean at 0.3 and 0.15 L.
+- rs 20 continuation step 2: clean.
+- rs 10 continuation step 2: clean at 0.3 L, but at 0.15 L all 8 chains were still near ln psi^2 = -540 after 3,000 moves
+  (typical value about 140, mean distance 2.70 L). With 12,000 moves (`runs/crowdl_cont2_rs10.log`) every chain leaves that region
+  between 2,000 and 4,000 moves and ends near 140. So the 0.15 L starts relax slowly for this state; the trapped region has low weight
+  (ln psi^2 about -540), not hidden high weight.
