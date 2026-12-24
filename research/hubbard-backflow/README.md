@@ -76,4 +76,22 @@ The same line drawn in 1/U is worse at all three. The terms must move together: 
 | 15 | -0.6352(15) | -0.66382(17) | -0.66690 |
 
 The listed values are from a paired neural state (HFPS). Ours has no pairing term. The start is much worse than on 6x16, so the change of width and the tables at 1/6 holes need training even where the rule in U holds.
+**16x16 at U = 8 with a diagonal hop, 1/8 holes** (claim X-hubbard-16x16-tprime). Own sampling, energies per site:
+
+| state | t' = -0.1 | t' = -0.3 |
+|---|---:|---:|
+| listed | -0.73700 | -0.73752 |
+| untrained: stripes 8 apart, one hole per site | -0.7407(8) | -0.7274(9) |
+| untrained: stripes 4 apart, half a hole per site | -0.7371(9) | -0.7346(8) |
+| untrained: no stripes | -0.7305(8) | -0.7346(7) |
+| best order, trained | -0.74136(19) | -0.73701(26) |
+| with d-wave pairs (`pstart.py`, `pairtrain.py`) | no gain | -0.74005 |
+| with the two-body response | -0.7442(4) | -0.7441(10) |
+
+So the best order changes from filled stripes without pairs to half-filled stripes with d-wave pairs, and pairs gain about 0.004 there. Without stripes they gain nothing.
+`screen.py` compares the untrained orders. The packages with the response are in `../hubbard-wide-response/16x16_t12_-0.1` and `../hubbard-paired-response/16x16_t12_-0.3`.
+On 16x16 some occupied levels sit on the nodes of the d-wave field, where the pair amplitude is infinite: `pstart.py` caps it, and `ppf.cpp` recomputes in the basis of the pairs so that no digits are lost.
+
+Later training by another thread took the 12x12 state at U = 10 to the listed value, see the correction in `log/2026-12-24-X-hubbard-12x12-sixth-holes-CLAUDE.md` on `research-index`.
+
 Charge and spin order, pairing and short formulas for the tables: [ORDER.md](ORDER.md), with forecasts in [FORECASTS.md](FORECASTS.md). [PAIRING.md](PAIRING.md): the same states with a d-wave pairing term.
