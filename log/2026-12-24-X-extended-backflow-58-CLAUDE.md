@@ -8,7 +8,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our faster formula, equal to 1e-12 Ha or better)
 branch: claude-n09-heg2d-58-rs5-20261223
 commit: 2c52ee85445f4da53c391af0c3e9b7576b5409d2
-pr: "#135, #76 and #75 (updates written, not yet published)"
+pr: "#135, #76 and #75, all live since 2026-12-24 (heads 0d7961d, 6732e23, c6bc05b)"
 ---
 
 **What I tried:** The two additions that worked at rs 1, orbitals whose amplitude and phase depend on the shell of k, and up-down pair excitations into the next four shells, on the trained rs 5 state of N-09. 50 averaged Gauss-Newton steps with 2,048 samples (`EXT=4,16 newt.py --dt 4 --lam .1`), 70 minutes on 4 cores.
