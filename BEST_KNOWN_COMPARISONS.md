@@ -1,0 +1,32 @@
+# External lower-bound frontier audit (2026-12-24)
+
+Companion to [CERTIFIED_LOWER_BOUNDS.md](CERTIFIED_LOWER_BOUNDS.md). Aim: match and, where feasible, beat the strongest *applicable* external lower bound, not just our previous number. This is a living, non-exhaustive literature audit. A numerical relaxation result, a rigorous roundoff-controlled witness, a fully exact witness and a variational/Monte Carlo upper bound are distinct. Do not replace a reproduced rigorous bound with an unverified target simply because the latter is higher. Compare identical Hamiltonians, particle/spin sectors, units, boundaries and finite sizes. An infinite-lattice result only transfers with a finite covering proof.
+
+| Family / instance | Original registry lower (physical S·S/site or t/site) | External target | State / next step |
+|---|---:|---:|---|
+| Pyrochlore, six primitive periodic cells | −0.5719818376 or −0.5619986993 | −0.5303575149 | [LTS #333166](https://github.com/lefttosolve2/open-math-agents/pull/333166): exact lower replay and finite transfer passed; attributed replacement in registry. Scalar coefficient rescaling screen showed no meaningful gain. [Kránitz/Penc paper](https://arxiv.org/abs/2601.07800) gives a weaker −0.549832 in thermodynamic convention. |
+| Triangular, seven periodic nearest-neighbor cells | −0.57664 | −0.5713995412 | [LTS #334943](https://github.com/lefttosolve2/open-math-agents/pull/334943) provisional external witness. Exact finite covering/overlap cancellation passed on all seven cells; full lower checker running. No independent proof of stronger endpoint yet. |
+| Kagome, ten periodic cells | −0.452916 | −0.454976 | Our exact certificate is stronger than the 24-site-cluster thermodynamic lower value reported by [Misguich & Bernu, note 29](https://arxiv.org/pdf/cond-mat/0407277) after dividing their H=2ΣS·S convention by two. No claim this is globally best. |
+| Shuriken | −0.458504 | not established | Literature comparison pending: do not confuse extrapolated energy estimate with rigorous floor. |
+| Triangular J1–J2=0.125 | −0.53498 | not established | Triangular J2=0 witness does not automatically apply at 0.125. |
+| 8×8 Hubbard U/t=8, N↑=N↓=28 | −0.9669329167 | −1.58211 starter; no stronger applicable proved target found | [LTS challenge](https://lefttosolve.com/physics/p/ground-state-energy-of-the-8x8-hubbard-model-at-u-t-8-with-2-p-0122). User's stronger certificate submitted on #348697; independently reproduced locally; pending external review. Existing numerical variational −0.7532 is an upper energy, not a lower floor. |
+| t-J 64 sites, h=8, J=.4 | −0.745801153846 | not established | Search applicable rigorous finite bounds and optimize weighted cluster dual, not numerical VMC. |
+| 100-site J1-J2 chain, five couplings | registry CG / exact MAG | not established | [Wang et al.](https://arxiv.org/html/2604.01555v1) table 4 studies N=40, not N=100; don't import numbers. Compare coarse-graining witnesses and finite contract. |
+| Shastry–Sutherland, Holstein, quantum dots, STO-3G atoms and remaining Hubbard densities | see registry | not established | Source comparison still pending; quantum dots and atom entries already near their corresponding upper values, as recorded by original contributors. Holstein and CG estimates use floating point with error allowances, not all-integer verification. |
+
+## Direct same-size J1–J2 frontiers (10×10 periodic, J1=1)
+
+[Wang, Jansen, Frérot, Renou, Magron, Acín, arXiv:2604.01555v1, Eq. 17 / Table 10](https://arxiv.org/html/2604.01555v1) reports stronger numerical SDP lower values for eight matching size/coupling combinations. Their code is [QMBCertify](https://github.com/wangjie212/QMBCertify). Their run used 32 cores, 1 TB RAM, and MOSEK. These are targets to reproduce with conservative roundoff/dual feasibility checking, not presently imported exact proof values. No transfer to different L without verifying that relaxation or a valid local identity.
+
+| J2 | Our exact cluster | External numerical SDP | Gain needed |
+|---:|---:|---:|---:|
+| .2 | −.620065 | −.599399 | .020666 |
+| .4 | −.551301 | −.534018 | .017283 |
+| .45 | −.540116 | −.521091 | .019025 |
+| .5 | −.528931 | −.510813 | .018118 |
+| .55 | −.523978 | −.504854 | .019124 |
+| .6 | −.526311 | −.505984 | .020327 |
+| .8 | −.627654 | −.593420 | .034234 |
+| 1 | −.768701 | −.717637 | .051064 |
+
+Suggested cheap route toward these targets: exploit translation-invariant small-range Pauli-monomial moment matrices, solve a reduced dual on CPU and export an explicitly feasible rational or outward-rounded PSD witness. Validate against known exact small spin systems, then expand basis and test the largest gap case (J2=1) first. Reuse across larger cells only where every term of the identity is verified on their actual periodic geometry. The corresponding Eq. 16/Table 8 square nearest-neighbor model has additional useful finite-size targets, not J1–J2 rows with nonzero J2.
