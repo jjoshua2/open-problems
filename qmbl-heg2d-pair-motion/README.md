@@ -36,9 +36,18 @@ Ordinary training misses these lifts. A mode of energy `D` relaxes over `1 / (ti
 
 What screening theory says about both sums is worked out in `research/gas-pair-amplitude` (branch `claude/project-thread-lvyxf2`, commit 3da4a4ef, another thread of this project). Its ring amplitude `-V(q) / (d + d')`, with `d` and `d'` the energies of the two electrons' lifts, gives the pair factor, backflow and the first sum as its orders 0, 1 and 2, and the strongest class of lifts above as what these orders leave out: -2.66 with no fitted number, against about -3 here.
 
-## Training: wrong total spins, and Newton steps
+## Training: soft spin waves, and Newton steps
 
-The ground state of these cells has total spin zero. The trained states did not: `<S^2>` was 9.1 at 42 electrons, rs 30, and 6.9, 4.7 and 1.1 at 26 electrons, rs 30, 20 and 10 (`train/spin.py`). The pair functions differ between equal and opposite spins, so the state is free to mix in other spins, and turning spins costs very little energy at low density: the soft changes of the 42-electron state have excitation energies of 1e-4 Ha per cell, below the lowest wave of a free electron. A change of energy `D` relaxes over `1 / (time step x D)` steps of stochastic reconfiguration, so ordinary training leaves these admixtures in, and they add up to 9 (26 electrons) and 17 (42 electrons) per electron at rs 30.
+At low density these states have very soft motions, and ordinary training hardly moves them. A change with excitation energy `D` relaxes over `1 / (time step x D)` steps of stochastic reconfiguration. At rs 30 the softest changes cost 0.8 (42 electrons) to 1.0 (26 electrons) of the lowest kinetic energy of a single wave, about 1.3e-4 and 2.7e-4 Ha per cell, so they need hundreds of steps. `train/what.py` shows what they are: at 42 electrons the longest waves of the spin density explain 96% of the softest change, the next shell of spin waves 92% of the second.
+
+After 120 steps the spin structure was still wrong, although the energy looked converged (42 electrons, rs 30, `train/waves.py`):
+
+| `(k L / 2 pi)^2` | 1 | 2 | 4 | 5 | 8 | 9 | 10 | 13 | 16 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| spin structure factor, ordinary training | 1.22 | 1.59 | 1.06 | 0.97 | 0.83 | 0.87 | 0.86 | 0.89 | 0.94 |
+| the same, Newton steps | 0.34 | 0.51 | 0.79 | 0.87 | 1.14 | 1.26 | 1.08 | 1.20 | 1.15 |
+
+The first state has long ferromagnetic fluctuations, the second suppresses them and has a broad peak near `k = 1.6 / rs`, which is short-ranged antiferromagnetic order. The density structure factor is the same in both within 2%. So spin correlations read off a state say little unless these directions have converged. `<S^2>`, zero in the exact state, shows the same thing (`train/spin.py`): 9.1 before and 0.2 after at 42 electrons. At 26 electrons it goes from 6.9 to 2.6 at rs 30, from 4.7 to 1.7 at rs 20 and from 1.1 to 0.5 at rs 10. Wrong total spin by itself costs only about 0.7 per electron for each unit of `<S^2>` (`train/project.py`, 26 electrons, rs 30), a third of what the new steps gain there.
 
 `train/newton.py` scales the step in every direction by the curvature of the energy. For a change `log|psi| -> log|psi| + sum c_i O_i` the energy is `E - 2 F.c + c.D.c`, with the force `F = -<(O - <O>) E_L>` and `D = <O (H - E) O>`. `D` comes almost free from one more move of every walker: a walk of time `t` that keeps `|psi|^2` forgets a change as `exp(-energy x t)`, so `D = <dO dO'> / (2 t)` for slow changes, and never more than `2 <O O'> / t`. Three things keep it stable:
 
@@ -46,10 +55,12 @@ The ground state of these cells has total spin zero. The trained states did not:
 - `O` and the local energy diverge at the zeros of the state. The walkers sample `|psi|^2 (1 + b |grad ln|psi||^2)`, which does not vanish there, and are weighted back, so no single walker rules a step.
 - Overlaps, curvatures and forces are averaged over past steps, the force moved along by `D` after each step. When the spread of the energy jumps, training goes back five steps and goes on with smaller ones.
 
-| cell, rs 30 | reconfiguration, 120 steps | Newton, 80 more | `<S^2>` before, after |
+| cell | ordinary training | Newton steps | `<S^2>` before, after |
 | --- | --- | --- | --- |
-| 26 electrons | -32006.4 ± 0.3 | -32015.1 ± 0.2 | 6.9, 2.6 |
-| 42 electrons | -31976.9 ± 0.3 | -31993.8 ± 0.3 | 9.1, 0.2 |
+| 42 electrons, rs 30 | -31976.9 ± 0.3 | -31993.8 ± 0.3 | 9.1, 0.2 |
+| 26 electrons, rs 30 | -32006.4 ± 0.3 | -32015.1 ± 0.2 | 6.9, 2.6 |
+| 26 electrons, rs 20 | -46445.4 ± 0.6 | -46455.2 ± 0.3 | 4.7, 1.7 |
+| 26 electrons, rs 10 | -85728.8 ± 1.5 | -85735.7 ± 0.8 | 1.1, 0.5 |
 
 `train/remain.py` measures how far a state is from the minimum over its own numbers, `train/modes.py` which numbers make its soft changes, `train/direct.py` the energies of several training files.
 
