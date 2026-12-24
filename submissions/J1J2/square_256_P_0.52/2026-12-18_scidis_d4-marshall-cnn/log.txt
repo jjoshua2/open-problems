@@ -1,0 +1,542 @@
+=== combined.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.52",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.4857940780331482,
+      "sigma_per_site": 4.1687590329916687e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 523.4900831970008,
+      "state_hash": "4eb36a0977270d5c",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.48583478196294416,
+      "sigma_per_site": 3.654500022106842e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 183.14918880999903,
+      "state_hash": "4eb36a0977270d5c",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 0.7342219201389881,
+  "energy_per_site": -0.4858170941437794,
+  "sigma_per_site": 2.748057190912447e-05,
+  "energy_total": -497.4767044032301,
+  "sigma_total": 0.028140105634943458,
+  "target": null,
+  "gap": null,
+  "new_record": null,
+  "first_state_candidate": true,
+  "below_estimates": [],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== check.json ===
+{
+  "n": 64,
+  "max_abs_dlog_abs": 0.0,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
+
+=== score_1.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.52",
+  "state": "<colab-workspace>",
+  "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+  "energy_total": -497.4531359059438,
+  "sigma_total": 0.04268809249783469,
+  "energy_per_site": -0.4857940780331482,
+  "sigma_per_site": 4.1687590329916687e-05,
+  "variance_total": 113.03698623421869,
+  "v_score": 0.11693814203973533,
+  "einf": 0.0,
+  "dof": 256,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 256"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0103"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 65081, tail 64558, IAT 0.98"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -1.08, halves z +0.42, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.55 (sqrt-n 3.69, 0.1% 2.55)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "warn",
+      "detail": "high-log|psi| chains 0.039 at +1.21, weight 0.44"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0009494191749027,
+    "e_rhat_bulk": 1.0000908887488353,
+    "e_rhat_folded": 1.0009494191749027,
+    "logabs_rhat": 1.0102837433575234,
+    "logabs_rhat_bulk": 1.0102837433575234,
+    "logabs_rhat_folded": 1.0019599909977022,
+    "ess_bulk": 65081.275918324536,
+    "ess_tail": 64557.813209347514,
+    "ess_raw": 66542.62856368914,
+    "iat": 0.9848724256102135,
+    "tau_netket": -0.007563787194893257,
+    "sigma": 0.04268809249783469,
+    "sigma_iat": 0.04121547494573478,
+    "sigma_blocking": 0.041613199158342426,
+    "sigma_chain_means": 0.04268809249783469,
+    "sigma_ratio_max_min": 1.0357297241882761,
+    "blocking_out_of_levels": false,
+    "geweke_z": -1.0825699872094554,
+    "halves_z": 0.41683717382213875,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.5497323415333675,
+    "alpha_sqrt_n": 3.694273656510912,
+    "alpha_0p1pct": 2.5497323415333675,
+    "trim_1e-4_shift_iid_sigma": 1.1009372030586817,
+    "acceptance_mean": 0.99609375,
+    "acceptance_chain_min": 0.99609375,
+    "acceptance_last_over_first": 1.0158730158730158,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0390625,
+    "high_chain_delta_logabs": 1.2109473699258047,
+    "mode_weight": 0.440124511405631,
+    "logabs_chain_median_spread": 2.769224090260934
+  },
+  "n_chains": 256,
+  "n_steps": 256,
+  "n_samples": 65536,
+  "imag_max": 2.5440817273068106e-13,
+  "wall_s": 523.4900831970008,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "<redacted>",
+  "seed": 1,
+  "n_burn": 4096,
+  "qmbl_record": {
+    "energy_per_site": -0.492,
+    "bound_type": "extrapolated",
+    "method": "cluster update"
+  },
+  "state_hash": "4eb36a0977270d5c",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 2.2737367544323206e-13,
+      "max_rel": 4.580286986169661e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.216003711459126e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.2737367544323206e-13,
+      "max_rel": 4.551725160628471e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 1.1708385369240903e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 1.1683477535436788e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 1.1510091632696462e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 1.14999699780889e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.7053025658242404e-13,
+      "max_rel": 3.4207439313110534e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 1.1489066511910795e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.7053025658242404e-13,
+      "max_rel": 3.4726632350958753e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.272363097899018e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.684341886080802e-14,
+      "max_rel": 1.1503953436246266e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.294658296165916e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.2152292661251e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.2926048686302397e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.261559253556049e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    }
+  ],
+  "repeat_check": {
+    "n": 736,
+    "max_diff": 0.0,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "netket generic, cross-checked",
+  "variant": "first",
+  "budget_samples": 65536,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.4857940780331482,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:<colab-workspace>",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.52",
+  "state": "<colab-workspace>",
+  "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+  "energy_total": -497.4948167300548,
+  "sigma_total": 0.03742208022637406,
+  "energy_per_site": -0.48583478196294416,
+  "sigma_per_site": 3.654500022106842e-05,
+  "variance_total": 84.83919944660104,
+  "v_score": 0.08775248150924797,
+  "einf": 0.0,
+  "dof": 256,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 1024"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0202"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 67673, tail 68017, IAT 0.96"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.60, halves z -1.65, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.50 (sqrt-n 3.36, 0.1% 2.50)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "warn",
+      "detail": "high-log|psi| chains 0.110 at +1.32, weight 1.54"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0008550064724069,
+    "e_rhat_bulk": 1.0008550064724069,
+    "e_rhat_folded": 1.000626739868274,
+    "logabs_rhat": 1.0201903727392474,
+    "logabs_rhat_bulk": 1.0201903727392474,
+    "logabs_rhat_folded": 1.0039783876496597,
+    "ess_bulk": 67673.03181471609,
+    "ess_tail": 68017.42128806935,
+    "ess_raw": 67924.43827347523,
+    "iat": 0.9648368343679343,
+    "tau_netket": -0.017581582816032837,
+    "sigma": 0.03742208022637406,
+    "sigma_iat": 0.03534152236232163,
+    "sigma_blocking": 0.03662715108961207,
+    "sigma_chain_means": 0.03742208022637406,
+    "sigma_ratio_max_min": 1.0588700691136768,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.604076533105106,
+    "halves_z": -1.6544439830105788,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.4963461767150896,
+    "alpha_sqrt_n": 3.3641822827439034,
+    "alpha_0p1pct": 2.4963461767150896,
+    "trim_1e-4_shift_iid_sigma": 0.12099792122429075,
+    "acceptance_mean": 0.984375,
+    "acceptance_chain_min": 0.984375,
+    "acceptance_last_over_first": 1.0666666666666667,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.1103515625,
+    "high_chain_delta_logabs": 1.3168527690984888,
+    "mode_weight": 1.5366758605238415,
+    "logabs_chain_median_spread": 4.869726653331043
+  },
+  "n_chains": 1024,
+  "n_steps": 64,
+  "n_samples": 65536,
+  "imag_max": 1.1464877031816328e-13,
+  "wall_s": 183.14918880999903,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "<redacted>",
+  "seed": 2,
+  "n_burn": 4096,
+  "qmbl_record": {
+    "energy_per_site": -0.492,
+    "bound_type": "extrapolated",
+    "method": "cluster update"
+  },
+  "state_hash": "4eb36a0977270d5c",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 1.3102408047416247e-10,
+      "max_rel": 2.6874046007206833e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.5160139810177498e-10,
+      "max_rel": 3.0305772914765073e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.5404566511278972e-10,
+      "max_rel": 3.0981697554967884e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.2494183465605602e-10,
+      "max_rel": 2.4884132164841434e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    }
+  ],
+  "repeat_check": {
+    "n": 48,
+    "max_diff": 0.0,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+  "variant": "second",
+  "budget_samples": 65536,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.48583478196294416,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:<colab-workspace>",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== info.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.52",
+  "model": "J1J2",
+  "params": {
+    "J2": 0.52
+  },
+  "boundary": "P",
+  "n_sites": 256,
+  "per_site_divisor": 1024.0,
+  "dof": 256,
+  "einf": 0.0,
+  "target": null,
+  "qmbl_record": {
+    "energy_per_site": -0.492,
+    "method": "cluster update",
+    "bound_type": "extrapolated"
+  },
+  "budget_samples": 65536,
+  "sampler": {
+    "n_chains": 256,
+    "n_replicas": 16,
+    "n_burn": 4096,
+    "min_samples": 65536,
+    "block": 16
+  },
+  "known_state": {
+    "instance_id": "J1J2/square_256_P_0.52",
+    "energy_total": -245.76000000000874,
+    "e_loc": [
+      -245.76000000000874,
+      -245.76000000000874
+    ],
+    "expected_total": -245.76,
+    "energy_per_site": -0.24000000000000854,
+    "expected_per_site": -0.24,
+    "pass": true
+  }
+}
+
+=== export.log ===
+J1J2/square_256_P_0.52 chains [256, 1024] sha256 d4592e4e8975244f29c0f6e408cc301f4795c78a3bdcc134f7a3a021d340570e
+export 7 0.0
+export 64 0.0
+flip 0.0
+tx 3.410605131648481e-13
+ty 0.0
+rotation 5.684341886080801e-13
+reflection 4.547473508864641e-13
+warm us/config 1024 2.045590822064014
+warm us/config 4096 1.515044678157551
+warm us/config 8192 1.425201172189361

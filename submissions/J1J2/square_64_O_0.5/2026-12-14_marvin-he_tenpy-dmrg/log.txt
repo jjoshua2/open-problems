@@ -1,0 +1,101 @@
+DMRG, one line per finished bond dimension (TeNPy, energies per site in S.S units)
+chi   256  E/site -0.481601606621  max truncation error 3.12e-04  sweeps 31  4607 s  4 threads  peak memory 0.79 GB
+chi   512  E/site -0.483053919314  max truncation error 1.76e-04  sweeps 31  602 s  4 threads  peak memory 1.38 GB
+chi  1024  E/site -0.483569619972  max truncation error 6.69e-05  sweeps 31  2570 s  4 threads  peak memory 4.54 GB
+
+DMRG, every sweep at bond dimension 1024 that was followed by another sweep
+sweep   1  E/site -0.483530250328  max truncation error 8.46e-05
+sweep   2  E/site -0.483563997064  max truncation error 1.25e-04
+sweep   3  E/site -0.483567180645  max truncation error 5.11e-05
+sweep   4  E/site -0.483568247603  max truncation error 6.61e-05
+sweep   5  E/site -0.483568603637  max truncation error 6.55e-05
+sweep   6  E/site -0.483568914446  max truncation error 6.56e-05
+sweep   7  E/site -0.483569023848  max truncation error 6.58e-05
+sweep   8  E/site -0.483569093922  max truncation error 6.59e-05
+sweep   9  E/site -0.483569144984  max truncation error 6.60e-05
+sweep  10  E/site -0.483569196773  max truncation error 6.61e-05
+sweep  11  E/site -0.483569238532  max truncation error 6.62e-05
+sweep  12  E/site -0.483569299135  max truncation error 6.63e-05
+sweep  13  E/site -0.483569345131  max truncation error 6.64e-05
+sweep  14  E/site -0.483569388196  max truncation error 6.65e-05
+sweep  15  E/site -0.483569422022  max truncation error 6.65e-05
+sweep  16  E/site -0.483569447585  max truncation error 6.66e-05
+sweep  17  E/site -0.483569465644  max truncation error 6.66e-05
+sweep  18  E/site -0.483569484633  max truncation error 6.66e-05
+sweep  19  E/site -0.483569492610  max truncation error 6.66e-05
+sweep  20  E/site -0.483569499964  max truncation error 6.66e-05
+sweep  21  E/site -0.483569508781  max truncation error 6.66e-05
+sweep  22  E/site -0.483569523487  max truncation error 6.67e-05
+sweep  23  E/site -0.483569538569  max truncation error 6.67e-05
+sweep  24  E/site -0.483569551768  max truncation error 6.67e-05
+sweep  25  E/site -0.483569564073  max truncation error 6.68e-05
+sweep  26  E/site -0.483569573279  max truncation error 6.68e-05
+sweep  27  E/site -0.483569585127  max truncation error 6.68e-05
+sweep  28  E/site -0.483569589840  max truncation error 6.68e-05
+sweep  29  E/site -0.483569595679  max truncation error 6.68e-05
+sweep  30  E/site -0.483569607821  max truncation error 6.69e-05
+
+op_verify.py mps-score on the submitted file (local paths, bond dimension list and site order left out)
+{
+ "instance_id": "J1J2/square_64_O_0.5",
+ "kind": "mps",
+ "deterministic": true,
+ "seed": 1,
+ "chi_max": 1024,
+ "dtype": "float64",
+ "local_basis": "spin-half",
+ "producer": "qmbl-dmrg, TeNPy 1.1.1",
+ "cost": {
+  "tflop_energy": 22.4007183832,
+  "tflop_variance": 651.716457186416,
+  "gb_energy": 4.50331648,
+  "gb_variance": 18.126415872,
+  "gb_mps": 0.760567104,
+  "chi_max": 1024,
+  "mpo_D_max": 29,
+  "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)"
+ },
+ "sector_deviation": 1.1102257452042082e-16,
+ "stated_energy_total": -123.79382271295196,
+ "gates": [
+  {
+   "name": "format",
+   "status": "pass",
+   "detail": "64 sites, spin-half, chi_max 1024, float64"
+  },
+  {
+   "name": "size",
+   "status": "pass",
+   "detail": "4.5 GB, 22.4 Tflop"
+  },
+  {
+   "name": "real",
+   "status": "pass",
+   "detail": "Im <H>/<psi|psi> = 0.00e+00"
+  },
+  {
+   "name": "sector",
+   "status": "pass",
+   "detail": "<(S^z_total)^2> = 1.11e-16 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
+  },
+  {
+   "name": "stated energy",
+   "status": "pass",
+   "detail": "verifier -123.793822712951, file -123.793822712952, relative difference 7.00e-15 (limit 1e-08); "
+  },
+  {
+   "name": "sampling",
+   "status": "pass",
+   "detail": "512 perfect samples, NetKet local energies: -123.80735007 +- 0.041 vs exact -123.79382271, z -0.33 (limit 4.0)"
+  }
+ ],
+ "status": "pass",
+ "qualified": true,
+ "energy_total": -123.7938227129511,
+ "energy_per_site": -0.4835696199724652,
+ "sigma_per_site": 0.0,
+ "method": "exact MPS contraction",
+ "wall_s": 95.81893525000487,
+ "n_samples": 512,
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)"
+}
