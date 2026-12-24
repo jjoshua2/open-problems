@@ -31,3 +31,22 @@ Files: `refit.py`, `evaluate.py`, `package.py`, `state.py` + `jstate3.py` (verif
 - sc_38 states packaged from the round-14 finals (`snap/r38_*_final.npz`, identical to `ckpt/r38_*_a.npz`) into `states/sc_38_P_19_19_{0.5,1,2}/`.
 - sc_38 rs 0.5: independent VMC (tau 0.05, seed 101, 256 chains x 120 draws = 30,720 samples, uniform start): 3.208265(140) Ha/e, 1161 uHa/e below listed 3.20942588, 1135 above target 3.20713(10). Split R-hat 1.0012 (energy), 1.0066 (log|psi|). Kinetic balance -14811 +- 118862 (heavy tails).
 - Still running in background: `checks/run38.sh` (PID 1823298), sequential crowded-start and uniform checks of the three sc_38 states (tau 0.05; crowded 0.3 and 0.15 use 15,360 samples each). Not yet done: logpsi-check and verifier runs on the sc_38 states, second verifier seed on sc_14.
+
+## Checkpoint 2026-12-24 06:03 EST (Hubbard)
+
+Crowding checks of the three sc_38 states (`checks/run38.sh`, finished 05:51 EST; tau 0.05; uniform: seed 101, 256 chains x 120 draws = 30,720 samples; crowded 0.3 and 0.15 of the box: seeds 102 and 103, 256 x 60 = 15,360 samples). Energies in uHa/e.
+
+| State | Uniform | Crowd 0.3 | Crowd 0.15 | Crowd 0.3 - uniform | Crowd 0.15 - uniform | Split R-hat energy (uniform / 0.3 / 0.15) |
+|---|---:|---:|---:|---:|---:|---|
+| sc_38 rs 0.5 | 3208264.6(139.8) | 3208085.2(184.3) | 3208468.2(188.8) | -179.5 (-0.78 SE) | +203.5 (+0.87 SE) | 1.0012 / 1.0030 / 1.0016 |
+| sc_38 rs 1 | 525318.5(61.7) | 525446.1(90.8) | 525300.4(86.3) | +127.6 (+1.16 SE) | -18.1 (-0.17 SE) | 1.0018 / 1.0019 / 1.0030 |
+| sc_38 rs 2 | -15684.3(26.4) | -15726.1(37.4) | -15761.2(38.0) | -41.8 (-0.91 SE) | -76.9 (-1.66 SE) | 1.0014 / 1.0012 / 1.0014 |
+
+All crowded starts agree with the uniform start within 1.7 combined SE; no crowding seen. Split R-hat of log|psi| is 1.0057-1.0139. Acceptance 0.499-0.508.
+Kinetic balance (uHa/e): rs 0.5 uniform -14811 +- 118862, crowd 0.3 -86439 +- 113674, crowd 0.15 -19652 +- 66313; rs 1 uniform +24654 +- 31909, crowd 0.3 -18852 +- 15660, crowd 0.15 +41447 +- 57512; rs 2 uniform -2622 +- 3641, crowd 0.3 -3342 +- 6032, crowd 0.15 +5881 +- 6753. All consistent with 0 within 1.6 SE.
+
+Independent VMC of the round-14 finals, uniform start: sc_38 rs 0.5 3.208265(140), rs 1 0.525319(62), rs 2 -0.015684(26) Ha/e; below listed by 1161, 612 and 309 uHa/e.
+
+logpsi-check (verifier v1.14.3, 64 packaged configurations) passes for all three sc_38 states: max |d log|psi|| 7.1e-14 (rs 0.5), 2.0e-13 (rs 1), 2.6e-13 (rs 2); max |d phase| 0.
+
+Verifier v1.14.3 score of sc_38 rs 0.5 (seed 1, 65,536 samples) started 05:30 EST and was still running at 06:03 EST (PID 1834422, RSS about 1.05 GB), slowed by box load (load average about 19 on 8 cores). Not yet run: verifier scores of sc_38 rs 1 and 2, second verifier seed on sc_14 rs 0.8 and 0.9.
