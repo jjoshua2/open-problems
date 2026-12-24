@@ -12,11 +12,11 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/98 (upda
 
 **What I tried:** The N-07 refit, with its kernels extended to any closed-shell square cell, polarized or not: pair, shell, layer and backflow coefficients at this size and density, plus the bounded three-electron term with a limit per electron (c tanh(w/c), c = 0.5), by the linear method on direct samples.
 
-**Result, µHa per electron:** **-46295.5 ± 0.7** from two fresh runs. That is 22.5 ± 5.0 below the packaged state (-46273.0 ± 5.0, our direct samples; the entry prints -46294.6 ± 16.7) and 451 below the listed -45845.0 ± 5.0.
+**Result, µHa per electron:** **-46295.5 ± 0.7** from two fresh runs. That is 22.5 ± 5.0 below the packaged state (-46273.0 ± 5.0, by reweighting; the entry prints -46294.6 ± 16.7) and 451 below the listed -45845.0 ± 5.0.
 
 | state | energy | spread of the local energy |
 |---|---|---|
-| as packaged | -46251.78 ± 2.48 | 209.1 |
+| single-layer start | -46251.78 ± 2.48 | 209.1 |
 | after round 1 | -46278.95 ± 2.10 | 177.6 |
 | after round 2 | -46284.71 ± 1.72 | 183.7 |
 | after round 3 | -46296.24 ± 1.67 | 199.2 |
