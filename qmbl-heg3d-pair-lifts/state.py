@@ -73,107 +73,56 @@ def cap(a, c):
     return a * (1 + (a / c) ** 6) ** (-1 / 6)
 
 
-def make_field(C):
-    """field(P, x) -> (pair part of U, backflow positions y, three-electron sums A, their two-electron part), x of shape (N, 3) in units of rs.
-
-    Everything here is a sum over pairs of a function of the separation, so the derivative rule needs three derivatives per pair instead of the 3 N of automatic
-    differentiation.  It gives the exact gradient and the exact sum of the second derivatives (Laplacian), which is all that a kinetic energy uses; single second derivatives and
-    derivatives with respect to the parameters are not followed.  (The device is that of qmbl-heg3d-pair-amplitude/state.py.)  check.py compares it with plain differentiation."""
-    N, k = C.N, C.k
-    I, J = np.triu_indices(N, 1)
-    channel = (C.anti[I, J] > 0) * 1
-    cusp = C.cusp[I, J]
-    r3 = np.sqrt(3.0)
-
-    def pair(P, c, cusp, d):
-        """37 numbers of one pair: even ones first (U, two-electron part of the three-electron field, 4 x 5 quadrupoles), then odd ones (backflow, 4 x 3 vectors)"""
-        sn, v = jnp.sin(k * d), 1 - jnp.cos(k * d)
-        s = sn * (1 + v / 3 + 2 * v * v / 15) / k  # periodic separation vector, d near contact
-        tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum() / k**2  # r^2 / 2 near contact
-        g, f = jnp.exp(-tau / PAIR_WIDTHS**2), jnp.exp(-tau / FIELD_WIDTHS**2)
-        R = jnp.sqrt(2 * tau)
-        X, Y, Z = s
-        r2 = s @ s
-        quadrupole = jnp.stack([r3 * X * Y, r3 * Y * Z, r3 * X * Z, r3 / 2 * (X * X - Y * Y), Z * Z - (X * X + Y * Y) / 2])
-        u = g @ P["u"][:, c] + cusp * R * jnp.exp(-R * R)
-        two = 2 * (f * f) @ (r2 * P["fv"][:, c] + r2 * r2 * P["ft"][:, c])
-        move = (g @ P["h"][:, c]) * s + k * (P["flow"][0] * jnp.where(c == 0, 1.0, -1.0) + P["flow"][1]) * sn
-        return jnp.concatenate([jnp.stack([u, two]), jnp.outer(f, quadrupole).ravel(), move, jnp.outer(f, s).ravel()])
-
-    # which pairs belong to an electron and a channel; matrix products are much faster than scattered sums on a CPU
-    first, last = np.zeros((2 * N, len(I))), np.zeros((2 * N, len(I)))
-    first[2 * I + channel, np.arange(len(I))] = 1
-    last[2 * J + channel, np.arange(len(I))] = 1
-    even, odd = first + last, first - last
-    apart = (odd[::2] + odd[1::2]).T  # positions to separations
-
-    def gather(z):
-        """sums over the partners of each electron, by channel: (N, 2, 37)"""
-        return jnp.concatenate([even @ z[:, :22], odd @ z[:, 22:]], 1).reshape(N, 2, 37)
-
-    def split(t, x):
-        return t[:, :, 0].sum() / 2, x + t[:, :, 22:25].sum(1), t[:, :, 25:].reshape(N, 2, 4, 3), t[:, :, 2:22].reshape(N, 2, 4, 5), t[:, :, 1].sum() / 2
-
-    pairs = jax.vmap(pair, (None, 0, 0, 0))
-
-    @jax.custom_jvp
-    def field(P, x):
-        return split(gather(pairs(P, channel, cusp, apart @ x)), x)
-
-    @field.defjvp
-    def rule(primals, tangents):
-        (P, x), dx = primals, tangents[1]
-        P0, x0 = jax.lax.stop_gradient((P, x))
-        second = ((x - x0) * dx).sum() / (3 * N)  # zero, with a slope that puts the Laplacian into the second derivatives
-        d = apart @ x0
-        one = jax.vmap(jax.jacfwd(pair, 3), (None, 0, 0, 0))(P0, channel, cusp, d)
-        curve = jax.vmap(lambda c, q, d: sum(jax.jvp(lambda z: jax.jvp(lambda t: pair(P0, c, q, t), (z,), (e,))[1], (d,), (e,))[1] for e in jnp.eye(3)))(channel, cusp, d)
-        t = gather(jnp.einsum("pma,pa->pm", one, apart @ dx)) + second * gather(2 * curve)
-        return field(P, x), split(t, dx)
-
-    return field
-
-
-@jax.custom_jvp
 def inverse(F):
     """Gauss-Jordan elimination with row pivoting; jnp.linalg.inv takes 30 ms in a batch on our CPU at 27 x 27, this takes well under 1 ms"""
     n = len(F)
 
-    def step(c, M):
-        column = jnp.where(jnp.arange(n) >= c, jnp.abs(M[:, c]), -1.0)
-        p = jnp.argmax(column)
+    def step(M, c):
+        p = jnp.argmax(jnp.where(jnp.arange(n) >= c, jnp.abs(M[:, c]), -1.0))
         top = M[p] / M[p, c]
         M = M.at[p].set(M[c])
         M = M - M[:, c][:, None] * top
-        return M.at[c].set(top)
+        return M.at[c].set(top), None
 
-    M = jax.lax.fori_loop(0, n, step, jnp.concatenate([F, jnp.eye(n, dtype=F.dtype)], 1))
-    return M[:, n:]
-
-
-@inverse.defjvp
-def inverse_rule(primals, tangents):
-    G = inverse(*primals)
-    return G, -G @ tangents[0] @ G
+    return jax.lax.scan(step, jnp.concatenate([F, jnp.eye(n, dtype=F.dtype)], 1), jnp.arange(n))[0][:, n:]
 
 
-@jax.custom_jvp
-def determinant(F):
-    """sign (phase) and log|det F|; only the logarithm is differentiated, with `inverse`, because the rule of jnp.linalg.slogdet solves a linear system"""
-    return tuple(jnp.linalg.slogdet(F))
+def quadrupole(s):
+    X, Y, Z = s[..., 0], s[..., 1], s[..., 2]
+    r3 = np.sqrt(3.0)
+    return jnp.stack([r3 * X * Y, r3 * Y * Z, r3 * X * Z, r3 / 2 * (X * X - Y * Y), Z * Z - (X * X + Y * Y) / 2], -1)
 
 
-@determinant.defjvp
-def determinant_rule(primals, tangents):
-    sign, value = determinant(*primals)
-    return (sign, value), (jnp.zeros_like(sign), (inverse(*primals) * tangents[0].T).sum().real)
+def fields(C, P, x):
+    """x of shape (N, 3) in units of rs -> pair part of U, backflow positions, vectors and quadrupoles summed over the partners of each electron (electron, channel, width, component),
+    and the two-electron part of the three-electron field"""
+    n, N, k, off = C.n, C.N, C.k, 1 - np.eye(C.N)
+    c, s = jnp.cos(k * x), jnp.sin(k * x)
+    sn = s[:, None] * c - c[:, None] * s  # sin, cos of k (x_i - x_j)
+    v = 1 - (c[:, None] * c + s[:, None] * s)
+    s = sn * (1 + v / 3 + 2 * v * v / 15) / k  # periodic separation vector, d near contact
+    tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum(-1) / k**2  # r^2 / 2 near contact
+    g, f = jnp.exp(-tau / PAIR_WIDTHS[:, None, None] ** 2), jnp.exp(-tau / FIELD_WIDTHS[:, None, None] ** 2)
+    R = jnp.sqrt(2 * tau + np.eye(N))  # the diagonal is not used
+    r2 = (s * s).sum(-1)
+    U, two, eta = (off * C.cusp * R * jnp.exp(-R * R)).sum() / 2, 0.0, 0.0
+    for q, mask in enumerate((C.same, C.anti)):
+        U += P["u"][:, q] @ (g * mask).sum((1, 2)) / 2
+        two += ((f * f * mask) * (P["fv"][:, q][:, None, None] * r2 + P["ft"][:, q][:, None, None] * r2 * r2)).sum()
+        eta += mask * jnp.tensordot(P["h"][:, q], g, 1)
+    wave = k * (P["flow"][0] * (C.same - C.anti) + P["flow"][1] * off)
+    y = x + (eta[..., None] * s + wave[..., None] * sn).sum(1)
+    sums = []
+    for z in (s, quadrupole(s)):
+        up, down = (jnp.einsum("wij,ijm->iwm", f[:, :, b], z[:, b]) for b in (slice(0, n), slice(n, N)))
+        sums.append(jnp.stack([jnp.concatenate([up[:n], down[n:]]), jnp.concatenate([down[:n], up[n:]])], 1))
+    return U, y, *sums, two
 
 
-def log_psi(C, field, table, empty, P, x):
+def log_psi(C, table, empty, P, x):
     """sign and log|psi| of one configuration, x of shape (N, 3) in units of rs"""
     n, N, k = C.n, C.N, C.k
-    mine = {key: P[key] + 0 * x[0, 0] for key in ("u", "h", "flow", "fv", "ft")}  # the verifier's forward Laplacian wants every argument to depend on x
-    U, y, vectors, quadrupoles, two = field(mine, x)
+    U, y, vectors, quadrupoles, two = fields(C, P, x)
 
     phase = k * x @ C.shell.T
     for weight, coefficient in ((np.ones(N), P["p"]), (C.spin, P["ps"])):
@@ -188,7 +137,7 @@ def log_psi(C, field, table, empty, P, x):
     sign, value, ratio = 1.0, U, []
     for z in (y[:n], y[n:]):
         F = jnp.exp(1j * k * z @ C.occupied.T)
-        phase_, log_ = determinant(F)
+        phase_, log_ = jnp.linalg.slogdet(F)
         ratio.append(inverse(F) @ jnp.exp(1j * k * z @ empty.T))
         sign, value = sign * phase_, value + log_
     a, A, b, B, q = table.T
@@ -197,9 +146,127 @@ def log_psi(C, field, table, empty, P, x):
     return jnp.sign(sign.real) * jnp.sign(S), value + jnp.log(jnp.abs(S))
 
 
+def slopes(C, table, empty, P, x):
+    """gradient (N, 3) and Laplacian of log|psi| in closed form"""
+    n, N, k = C.n, C.N, C.k
+    first, last = np.triu_indices(N, 1)
+    kind = np.concatenate([(C.anti[first, last] > 0) * 1] * 2)
+
+    # 1. The sums over pairs.  H[i, j]: slopes of what electron i collects from j with respect to x_i;  Q: the sums of the second derivatives, for x_i alone.
+    def pair(c, cusp, d):
+        """37 numbers of one pair: U, two-electron part of the three-electron field, 4 x 5 quadrupoles, backflow, 4 x 3 vectors"""
+        sn, v = jnp.sin(k * d), 1 - jnp.cos(k * d)
+        s = sn * (1 + v / 3 + 2 * v * v / 15) / k
+        tau = (v * (1 + v / 6 + 2 * v * v / 45)).sum() / k**2
+        g, f = jnp.exp(-tau / PAIR_WIDTHS**2), jnp.exp(-tau / FIELD_WIDTHS**2)
+        R, r2 = jnp.sqrt(2 * tau), s @ s
+        u = g @ P["u"][:, c] + cusp * R * jnp.exp(-R * R)
+        two = 2 * (f * f) @ (r2 * P["fv"][:, c] + r2 * r2 * P["ft"][:, c])
+        move = (g @ P["h"][:, c]) * s + k * (P["flow"][0] * jnp.where(c == 0, 1.0, -1.0) + P["flow"][1]) * sn
+        return jnp.concatenate([jnp.stack([u, two]), jnp.outer(f, quadrupole(s)).ravel(), move, jnp.outer(f, s).ravel()])
+
+    def both(c, cusp, d):
+        along = lambda e: jax.jvp(lambda z: jax.jvp(lambda t: pair(c, cusp, t), (z,), (e,)), (d,), (e,))
+        (value, slope), (_, curve) = jax.vmap(along)(jnp.eye(3))
+        return value[0], slope.T, curve.sum(0)
+
+    value, slope, curve = jax.vmap(both)(kind[: len(first)], C.cusp[first, last], x[first] - x[last])
+    parity = np.where(np.arange(37) < 22, 1.0, -1.0)  # of the 37 numbers when the two electrons change places
+    where = np.full((N, N), 2 * len(first))
+    where[first, last], where[last, first] = np.arange(len(first)), np.arange(len(first)) + len(first)
+    H = jnp.concatenate([slope, -parity[:, None] * slope, jnp.zeros((1, 37, 3))])[where]
+    value, Q = (jnp.concatenate([z, parity * z, jnp.zeros((1, 37))])[where] for z in (value, curve))
+    masks = np.stack([C.same, C.anti])
+    T, own, Q = jnp.einsum("cij,ijm->icm", masks, value), jnp.einsum("cij,ijma->icma", masks, H), 2 * jnp.einsum("cij,ijm->icm", masks, Q)
+    grad, lap = own[:, :, 0].sum(1), Q[:, :, 0].sum() / 2
+
+    # 2. Density and spin shells
+    phase = k * x @ C.shell.T
+    co, si, G = jnp.cos(phase), jnp.sin(phase), k * C.shell
+    for weight, coefficient in ((np.ones(N), P["p"]), (C.spin, P["ps"])):
+        c, X, Y = coefficient[C.shell_of], weight @ co, weight @ si
+        grad += 2 * weight[:, None] * ((Y * co - X * si) * c) @ G
+        lap += 2 * (c * (G**2).sum(1)) @ (N - X * X - Y * Y)
+
+    # 3. The three-electron field: a quadratic form of the summed vectors and quadrupoles
+    form = jnp.concatenate([jnp.repeat(P["ft"], 5, 0), jnp.repeat(P["fv"], 3, 0)])  # (32, 3)
+    pick = np.r_[2:22, 25:37]
+    A, E, D, L = T[:, :, pick], own[:, :, pick], H[:, :, pick], Q[:, :, pick]
+    W = 2 * jnp.stack([form[:, 0] * A[:, 0] + form[:, 2] * A[:, 1], form[:, 1] * A[:, 1] + form[:, 2] * A[:, 0]], 1)  # derivative with respect to A
+    inner = jnp.einsum("ijma,ijm->ija", D, W[np.arange(N)[:, None], (C.anti > 0) * 1])
+    g3 = inner.sum(1) - inner.sum(0) - own[:, :, 1].sum(1)
+    three = (W * A).sum() / 2 - T[:, :, 1].sum() / 2
+    l3 = (W * L).sum() - Q[:, :, 1].sum() / 2 + 2 * sum((form[:, q] * ((D * D).sum(-1) * masks[q][..., None]).sum((0, 1))).sum() for q in (0, 1))
+    l3 += 2 * (form[:, 0] * (E[:, 0] ** 2).sum((0, 2)) + form[:, 1] * (E[:, 1] ** 2).sum((0, 2)) + 2 * form[:, 2] * (E[:, 0] * E[:, 1]).sum((0, 2))).sum()
+    top = 1.5 * N / 14
+    c1, c2 = jax.grad(cap)(three, top), jax.grad(jax.grad(cap))(three, top)
+    grad, lap = grad + c1 * g3, lap + c1 * l3 + c2 * (g3 * g3).sum()
+
+    # 4. The determinants and the lifts, first as functions of the backflow positions y.  With F the occupied waves at y, G = F^-1 and R = G F_empty, moving electron i along x changes R
+    # by g_i e_ix, where g_i is column i of G and e_ix = d_x F_empty(i) - d_x F(i) R.
+    y = x + T[:, :, 22:25].sum(1)
+    Jy = (-H[:, :, 22:25] + jnp.eye(N)[:, :, None, None] * (jnp.eye(3) + own[:, :, 22:25].sum(1)[:, None])).transpose(0, 2, 1, 3).reshape(3 * N, 3 * N)
+    metric = (Jy @ Jy.T).reshape(2, 3 * n, 2, 3 * n)
+    occ, emp = k * C.occupied, k * empty
+    part = []
+    for z in (y[:n], y[n:]):
+        F, V = jnp.exp(1j * z @ occ.T), jnp.exp(1j * z @ emp.T)
+        g = inverse(F)
+        R = g @ V
+        dF = (1j * F[:, None] * occ.T).reshape(3 * n, -1)  # rows (electron, axis)
+        part.append((F, V, g, R, dF, (1j * V[:, None] * emp.T).reshape(3 * n, -1) - dF @ R))
+    a, A, b, B, q = table.T
+    c = P["lift"][q]
+    S = 1 + (c * (part[0][3][a, A] * part[1][3][b, B]).real).sum()
+    gy, ly = [], 0.0
+    block = np.kron(np.eye(n), np.ones((3, 3)))
+    for t, (F, V, g, R, dF, e) in enumerate(part):
+        mine, partner = ((a, A), (b, B)) if t == 0 else ((b, B), (a, A))
+        Y = jnp.zeros_like(R).at[mine].add(c * part[1 - t][3][partner])  # derivative of S with respect to R
+        M = metric[t, :, t]
+        K = dF @ g  # (3 n, n): d_ix F(i) g_j
+        Z = (g.T @ Y) @ e.T  # (n, 3 n): g_j Y e_ix
+        at = np.repeat(np.arange(n), 3)
+        d1, s1 = K[np.arange(3 * n), at], Z[at, np.arange(3 * n)]  # derivatives of log det and of S
+        # second derivatives, summed with the metric of the backflow; the ones of the waves themselves only join two axes of the same electron
+        near = (M * block).reshape(n, 3, n, 3)[np.arange(n), :, np.arange(n)]  # (n, 3, 3)
+        occ2, emp2 = -jnp.einsum("iab,qa,qb->iq", near, occ, occ) * F, -jnp.einsum("iab,qa,qb->iq", near, emp, emp) * V
+        ly += ((occ2 * g.T).sum() - (M * K[:, at] * K[:, at].T).sum()).real
+        ly += (((g.T @ Y) * (emp2 - occ2 @ R)).sum() - 2 * (M * K[:, at] * Z[at]).sum()).real / S
+        gy.append((d1.real, s1.real / S))
+    # both spins at once
+    (_, _, g, _, _, e), (_, _, h, _, _, f) = part
+    X = jnp.einsum("pjy,jyB->pjB", metric[0, :, 1].reshape(3 * n, n, 3), f.reshape(n, 3, -1))
+    X = jnp.einsum("bj,pjB->pbB", h, X)
+    ly += 2 * (c * (g[a][:, np.repeat(np.arange(n), 3)].T * e[:, A] * X[:, b, B]).sum(0).real).sum() / S
+    dS = jnp.concatenate([gy[0][1], gy[1][1]])
+    dy = jnp.concatenate([gy[0][0], gy[1][0]]) + dS
+    ly -= dS @ (Jy @ (Jy.T @ dS))
+    return grad + (dy @ Jy).reshape(N, 3), lap + ly + dy @ Q[:, :, 22:25].sum(1).reshape(-1)
+
+
+def with_rule(C, table, empty):
+    """log_psi with its derivatives from `slopes`.  The rule gives the exact gradient and the exact sum of the second derivatives (Laplacian), which is all that a kinetic energy uses; single
+    second derivatives and derivatives with respect to the parameters are not followed.  (The device is that of qmbl-heg3d-pair-amplitude/state.py.)  check.py compares with plain differentiation."""
+
+    @jax.custom_jvp
+    def f(P, x):
+        return log_psi(C, table, empty, P, x)
+
+    @f.defjvp
+    def rule(primals, tangents):
+        (P, x), dx = primals, tangents[1]
+        P0, x0 = jax.lax.stop_gradient((P, x))
+        grad, lap = slopes(C, table, empty, P0, x0)
+        sign, value = f(P, x)
+        second = ((x - x0) * dx).sum() / (3 * C.N)  # zero, with a slope that puts the Laplacian into the second derivatives
+        return (sign, value), (jnp.zeros_like(sign), (grad * dx).sum() + second * lap)
+
+    return f
+
+
 def build(instance, rule=True):  # rule=False: plain automatic differentiation, for tests
     C = Cell(instance)
-    field = make_field(C) if rule else make_field(C).fun
     tables = {}
 
     def apply_fn(params, x):
@@ -214,6 +281,12 @@ def build(instance, rule=True):  # rule=False: plain automatic differentiation, 
                 raise ValueError(f"no set of lifts has {count} classes")
         table, empty = tables[count]
         P = {key: jnp.asarray(value) for key, value in params.items()}
-        return jax.vmap(lambda z: log_psi(C, field, table, empty, P, z.reshape(C.N, 3) / C.rs))(x)
+        f = with_rule(C, table, empty) if rule else lambda P, x: log_psi(C, table, empty, P, x)
+
+        def single(z):
+            z = z.reshape(C.N, 3) / C.rs
+            return f({key: value + 0 * z[0, 0] for key, value in P.items()}, z)  # the verifier's forward Laplacian wants every argument to depend on x
+
+        return jax.vmap(single)(x)
 
     return apply_fn
