@@ -44,3 +44,20 @@ Plain CI up to 123 plane waves stays above the listed WAP-net values at every rs
 **Why it failed:** The bare cusp term is a large positive bump at rs 10 (about 1 per pair, peak near 0.66 rs), so the start is a poor state; the optimizer steps were far too large (step measure q about 95-180), and the pair coefficients grew to order 10. Acceptance alternated between about 0.5 and 0.
 
 **Next:** Start from a Jastrow whose Gaussian part cancels the long-range bump of the cusp term, use much smaller steps (CAP about 0.02, larger damping), then add backflow, three-electron terms and CI coefficients. Commit 70ad37584a835382d3d0df9891453aed1a56c2fd on hubbard-x-sc7-3d-records-20261224.
+
+## Checkpoint 3 (2026-12-24 06:57 ET, Hubbard)
+
+**What I tried:** Checked the bare Slater against the verifier, replaced the cusp term by a repulsive tapered exponential, optimized the Jastrow and like-spin backflow at rs 10 with capped SR (CAP 0.02, damping 0.01), and multiplied the result by the cut-6 CI with fixed coefficients (K = 13 to 202 determinants, cut at symmetry shells).
+
+**Result (rs 10, uHa/e, independent VMC, split R-hat; listed -53,143.6(2.5)):**
+- The checkpoint-2 start was not a bare Slater: `pol7.py` always adds (rs/4) R exp(-R^2). With it off, the bare Slater samples at -46,882 +- 118 (R-hat 1.001); the verifier HF energy is -47,014.25. Pointwise, its kinetic energy matches the verifier's own Slater to 2e-6 uHa/e, but the fitted Ewald potential differs by up to 0.23 uHa/e (mean about 0.01); a denser fit did not fix this.
+- Slater + repulsive cusp -(rs/4B) exp(-B R) with taper, B=1: -51,039 +- 78; B=2: -49,436 +- 82.
+- Jastrow + backflow after 44 rounds: -52,205 +- 36 (R-hat 1.006).
+- Times CI: K=13 -52,438 +- 59; K=37 -52,795 +- 46; K=61 -52,986 +- 39; K=112 -53,034 +- 44 (R-hat 1.000, logpsi 1.012); K=202 -52,918 +- 48 (R-hat 1.019).
+- Nothing below the listed value. No crowding check, logpsi-check or verifier score. Stage 2 (rs 5, 2, 1) not started.
+
+**Why it failed:** The SR steps stayed noisy: acceptance often fell to 0 or rose to 0.9 after updates, and the Jastrow energy stalled near -52,200. Freeing the three-electron terms made the step blow up (parameters about 1e12). Joint optimization of CI coefficients and Jastrow did not beat fixed CI coefficients. Larger CI helps slowly and not monotonically.
+
+**Next:** Fix the potential fit to 1e-10, stabilize the optimizer (smaller rate, more samples, re-equilibrate after each step), optimize CI coefficients together with the Jastrow by linear method on symmetry-tied coefficients, and add three-electron terms with scaled parameters.
+
+Commit 3ce7da58 on hubbard-x-sc7-3d-records-20261224.
