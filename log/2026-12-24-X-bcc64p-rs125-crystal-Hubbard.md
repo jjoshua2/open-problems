@@ -58,3 +58,9 @@ Stopped the plateaued 2-body SR at round 6 (checkpoint ckpt/sr_dula.npz).
 Capped 3-body SR from the round-4 2-body state: round 1 -6238.64 +- 1.95, round 2 -6236.87 +- 2.18 uHa/e (chain SE). Round 2 took a step of 5e-11, i.e. none. Cause: f0 is a global constant in log psi, so its log-derivative variance is ~0; column normalization divided by it, and the per-parameter cap then shrank the whole step to ~0. Fixed by freezing parameters with std < 1e-8 of the maximum std in the column normalization. Relaunched from the round-2 checkpoint (PID 2091063); no post-fix round finished yet.
 
 No fresh VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 86c53055.
+
+## Checkpoint 6, 2026-12-24 12:06 ET (Hubbard): post-fix capped 3-body SR rounds 3-7
+
+Post-fix rounds with inert f0 frozen, in-sample chain SE: r3 -6235.59 +- 2.53, r4 -6239.12 +- 2.21, r5 -6240.20 +- 2.48, r6 -6235.74 +- 1.65, r7 -6237.57 +- 1.96 uHa/e. Steps are healthy (a 3-body parameter moves by the 0.05 cap each round). Mean of rounds 3-7 is -6237.64, with no net downward trend after round 5; every round is above listed -6243.09(3). Not declared a plateau yet.
+
+Independent 64-chain VMC of the best state (parameters entering round 5, ckpt/sr3b_r004.npz) launched with vmc3.py, seed 501; not finished at wrap-up. SR PID 2091063 still running. No packaging or verifier. Outcome: unresolved, still open. Branch @ a2d996e7.
