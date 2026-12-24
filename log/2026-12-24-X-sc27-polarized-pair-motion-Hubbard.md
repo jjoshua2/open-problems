@@ -7,7 +7,7 @@ system: HEG3D/sc_27_P_27_0 (27 electrons, all spins alike) at rs 1, 2, 5, 10
 outcome: unresolved
 evidence: own sampling
 branch: hubbard-x-sc27-polarized-pair-motion-20261224
-commit: 255ab79b8a4e18209fe22bb24d95108645110b0a
+commit: 26769d5c692cb5833a155d3f5959716a3eaaee16
 pr: none (research only)
 ---
 
@@ -35,3 +35,24 @@ pr: none (research only)
 | 10 | -0.0524364(111) | -0.0526015(2) | +165.1 above (14.9 SE) |
 
 No theory state is below its listed value. rs 1 and rs 2 are within about 1 SE, so training from theory started there (3 steps, 36,000 samples); rs 5 and rs 10 are clearly above. The 200,000-sample rs 1 and rs 2 runs are still going (about 25 of ~80 CPU-min). logpsi-check of the four packaged theory states was not run: another op_verify run (sc19 theory rs 1 score) held the verifier from 09:28 on, and verifier runs go one at a time.
+
+**Checkpoint 3 (2026-12-24 11:30 EST, commit 26769d5c):** own engine VMC, Ha/e.
+
+| rs 1 state (listed 1.051771(4)) | energy | difference, uHa/e | combined SE |
+|---|---|---|---|
+| theory, 200k, seed 21 | 1.0517068(99) | -64.2 | 6.0 |
+| theory, 100k, seed 77 | 1.0517300(140) | -41.0 | 2.8 |
+| theory, pooled | 1.0517145(81) | -56.5 | 6.3 |
+| trained, after step 1, 100k, seed 77 | 1.0517007(103), spread 0.835 | -70.3 | 6.4 |
+| trained, after step 2, 100k, seed 77 | 1.0517153(67), spread 0.085 | -55.7 | 7.1 |
+| trained, after step 2, 20k, seed 99 | 1.0517381(171) | -32.9 | 1.9 |
+
+| rs 2 state (listed 0.09846(2)) | energy | difference, uHa/e | combined SE |
+|---|---|---|---|
+| theory, 200k, seed 21 | 0.0984807(81) | +20.7 | 0.96 |
+| trained, after step 1, 100k, seed 77 | 0.0984247(46) | -35.3 | 1.7 |
+| trained, after step 2, 20k, seed 99 | 0.0984475(126) | -12.5 | 0.5 |
+
+Training (3 steps, 36,000 samples, 328 parameters) finished at 11:04. Its own step energies stayed near listed; the final line uses only 100 samples. Snapshots after step 1 and step 2 are saved as `states/trained/rs{1,2}_after_step{1,2}.txt`. Training barely changes rs 1: the gain is already in the theory state. Crowded starts at 0.3 and 0.15 L return to the ordinary level for the trained rs 1 states after step 1 and step 2, and for trained rs 2 after step 1. Packaged with configs from the JAX state: `states/packaged/theory_rs1`, `trained_rs1_after1`, `trained_rs1_after2` (JAX against engine median 2.6e-14).
+
+rs 1 meets the > 3 SE and crowded-start conditions on our own sampling. logpsi-check and the v1.14.3 score are still pending because another op_verify run has held the verifier slot. rs 2 is below listed only within errors. rs 5 training not started.
