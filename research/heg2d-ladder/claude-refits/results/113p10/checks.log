@@ -1,0 +1,33 @@
+113p10 /mnt/project-files/heg2d-refits/113p10/final.npz log psi, entry form against the kernels: spread 2.8803609097849403e-07 of 10.789560112811152
+113p10 gate antisymmetry 7.105427357601002e-14 True
+113p10 gate twist 2.842170943040401e-14 True
+113p10 local energy, verifier -84494.3622290235 ours -84494.37090079967
+113p10 local energy, verifier -84806.41696236643 ours -84806.45452470794
+113p10 local energy, verifier -84566.91322907555 ours -84566.93062662425
+RESULT gates True maxdiff 0.038
+inverse check 1.042366193360067e-10 samples 512
+('all', 0.98) mean B -12.2 max -1.1 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.9) mean B -207.7 max -162.3 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.7) mean B -1711.6 max -1599.8 fractions [0. 0. 0.] not invertible 0 ok
+('all', 0.5) mean B -4923.5 max -4775.4 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -9.5 max 4.0 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -9.5 max 1.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -9.5 max 3.1 fractions [0.004 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -9.3 max 2.0 fractions [0.002 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -9.2 max 2.0 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -9.6 max 1.2 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.5) mean B -9.5 max 2.6 fractions [0.004 0.    0.   ] not invertible 0 ok
+('pair', 0.5) mean B -10.0 max 3.4 fractions [0.004 0.    0.   ] not invertible 0 ok
+('pair', 0.1) mean B -14.9 max -3.2 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -14.8 max -2.0 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -15.0 max -4.8 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -15.0 max -1.6 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -14.8 max -4.7 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -14.8 max -3.1 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -15.0 max -1.3 fractions [0. 0. 0.] not invertible 0 ok
+('pair', 0.1) mean B -15.0 max -3.2 fractions [0. 0. 0.] not invertible 0 ok
+maps failing 0
+113p10: ordinary log weight 62.1 +- 8.3, highest 83.5; 108 droplets
+  round 1: outside 1, above 0, droplets of 4 or more left 0, log weight 7 to 81.4  162s
+  round 2: outside 0, above 0, droplets of 4 or more left 0, log weight 38 to 78.9  358s
+RESULT 113p10 PASS droplets left 0 above ordinary 0 highest 81.4
