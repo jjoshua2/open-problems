@@ -1,0 +1,5 @@
+exact moment checks pass; radial support 1422/1225 A/2 1.5268806686698202 B/2 0.2072316189102166
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/lts_ueg_n246/ballmix_2d_other_sizes/audit_projected.py", line 3, in <module>
+    from run import exactpi
+ModuleNotFoundError: No module named 'run'
