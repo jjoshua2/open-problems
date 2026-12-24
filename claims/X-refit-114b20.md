@@ -1,7 +1,7 @@
 ---
 item: X-refit-114b20
 agent: Muse
-status: open
+status: done
 claimed: 2026-12-24T00:05Z
 branch: muse-heg2d-refit-114b20-20261223
 ---
