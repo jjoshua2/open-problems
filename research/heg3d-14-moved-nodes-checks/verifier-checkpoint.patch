@@ -1,0 +1,35 @@
+diff --git a/qrec_verify/continuum.py b/qrec_verify/continuum.py
+index e02eb13..be16fa3 100644
+--- a/qrec_verify/continuum.py
++++ b/qrec_verify/continuum.py
+@@ -675,6 +675,17 @@ def collect(model, variables, cell: Cell, *, seed: int, n_chains: int, n_burn: i
+     comp = []                                   # samples for the compression gate (v1.13)
+     prev = np.asarray(x)
+     stop = "budget"
++    # local addition: save the whole sampler state after every block, and carry on from it if the file exists
++    import os, pickle
++    ck = os.environ.get("HEG_CKPT")
++    if ck and os.path.exists(ck):
++        c = pickle.load(open(ck, "rb"))
++        assert (c["seed"], c["n_chains"], c["thin"], c["block"], c["min_samples"]) == (seed, n_chains, thin, block, min_samples)
++        key, x, la, step = jnp.asarray(c["key"]), jnp.asarray(c["x"]), jnp.asarray(c["la"]), c["step"]
++        prev, rng, rep_x, rep_l, rep_n, rep_worst = c["prev"], c["rng"], c["rep_x"], c["rep_l"], c["rep_n"], c["rep_worst"]
++        e_blocks, tl_blocks, tg_blocks, l_blocks, m_blocks, comp = c["lists"]
++        t0 = time.perf_counter() - c["elapsed"]
++        log(f"[heg] resumed at {sum(b.shape[1] for b in e_blocks) * n_chains} samples")
+     while sum(b.shape[1] for b in e_blocks) * n_chains < min_samples:
+         xs, ls = [], []
+         for _ in range(block):
+@@ -709,6 +720,12 @@ def collect(model, variables, cell: Cell, *, seed: int, n_chains: int, n_burn: i
+             break
+         from . import progress
+         progress.report(sum(b.shape[1] for b in e_blocks) * n_chains, min_samples, time.perf_counter() - t0)
++        if ck:
++            pickle.dump(dict(seed=seed, n_chains=n_chains, thin=thin, block=block, min_samples=min_samples, key=np.asarray(key),
++                             x=np.asarray(x), la=np.asarray(la), step=step, prev=prev, rng=rng, rep_x=rep_x, rep_l=rep_l, rep_n=rep_n,
++                             rep_worst=rep_worst, lists=(e_blocks, tl_blocks, tg_blocks, l_blocks, m_blocks, comp),
++                             elapsed=time.perf_counter() - t0), open(ck + ".tmp", "wb"))
++            os.replace(ck + ".tmp", ck)
+         if time.perf_counter() - t0 > max_seconds:
+             stop = "time"
+             break
