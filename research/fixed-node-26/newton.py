@@ -218,6 +218,26 @@ def curvature(O, O1, O2, l, sign, eps, W, V, moves, blocks=16):
     return out
 
 
+def pair_prior(share=0.01):
+    """curvature of the pair function (u, ur) as if every distance were visited with at least this share of the ideal gas's density.
+    Without it a refit can change the function where no sample is, and the next state goes there"""
+    r = (np.arange(400) + 0.5) / 400 * C.L / 2
+    tau = jnp.asarray(r * r / 2)
+    powers = lambda t: (2 * t / js.RW**2) ** jnp.arange(js.RN + 1)
+    shapes = lambda t: jnp.concatenate([jnp.exp(-t / js.PW**2), js.LAGUERRE.T @ powers(t) * jnp.exp(-t / js.RW**2)])
+    slope = np.asarray(jax.vmap(jax.jacfwd(shapes))(tau)) * r[:, None]  # derivatives with respect to r
+    ideal = 2 * K * share * 2 * np.pi * r * (r[1] - r[0]) / (np.pi * N)
+    P = (slope * ideal[:, None]).T @ slope
+    n = len(js.PW)
+    out = {k: np.zeros((np.size(v),) * 2) for k, v in js.init().items()}
+    cross = np.zeros((2 * n, 2 * js.RN))
+    for s, pairs in enumerate((C.same.sum() / 2, C.anti.sum() / 2)):
+        out["u"][s::2, s::2] = pairs * P[:n, :n]
+        out["ur"][s::2, s::2] = pairs * P[n:, n:]
+        cross[s::2, s::2] = pairs * P[:n, n:]
+    return out, cross
+
+
 def with_error(G, floor, blocks):
     """curvature G + floor in units d of its diagonal, plus the size of its own error (a matrix, from the scatter of the blocks), so that no direction counts as
     soft for lack of samples"""
@@ -236,10 +256,11 @@ def with_error(G, floor, blocks):
     return T @ (B * np.maximum(l2, 0.5)) @ B.T @ T.T, d
 
 
-def step(q, G, S, floor, blocks, rounds):
-    """change of the parameters, its size, the damping used, the number of modes that move and the gain the model expects.  rounds: (point, gradient, its covariance)"""
+def step(q, G, S, floor, blocks, rounds, least=0.0):
+    """change of the parameters, its size, the damping used (at least `least`), the number of modes that move and the gain the model expects.
+    rounds: (point, gradient, its covariance)"""
     M, d = with_error(G, floor, blocks)
-    for damp in np.r_[0, 0.1 * K * 2.0 ** np.arange(24)]:
+    for damp in [least, *(max(least, 0.1 * K) * 2.0 ** np.arange(1, 24))]:
         # modes of the curvature, U'MU = 1.  Step along a mode only as far as it stands out of the noise of its estimate.
         l, B = np.linalg.eigh(M + damp * S / d[:, None] / d)
         l = np.sqrt(np.maximum(l, 1e-9))
@@ -304,11 +325,24 @@ def main(start, out, rounds, draws, mode):
         a, B = factor(jnp.asarray(np.r_[q[:n], q[n + 1 :]]), Y)
         return np.c_[O - q[n] * B[:, :n], -a, -q[n] * B[:, n:]]
 
+    at = {}  # where each parameter sits in q: front, then phi
+    for prefix, first, names in (("", 0, KEYS), ("phi_", n + 1, OWN)):
+        for k in sorted(names) if prefix == "" or not alone else ():
+            at[prefix + k] = np.arange(first, first + np.size(Pt[k]))
+            first += np.size(Pt[k])
+    prior = np.zeros((m, m))
+    own, cross = pair_prior()
+    for prefix in ("",) if alone else ("", "phi_"):
+        a, b = at[prefix + "u"], at[prefix + "ur"]
+        prior[np.ix_(a, a)], prior[np.ix_(b, b)] = own["u"], own["ur"]
+        prior[np.ix_(a, b)], prior[np.ix_(b, a)] = cross, cross.T
+    prior[hold], prior[:, hold] = 0, 0
     moves = np.asarray(ravel_pytree({k: np.full(np.shape(v), float(k in NODAL)) for k, v in Pt.items()})[0]) > 0
     moves = np.r_[moves, np.zeros(m - n, bool)]  # parameters that move the zeros
     least = np.sqrt(np.where(moves, 6 * K, MU))  # modes with less curvature than this times <O^2> are damped
     S = 0
     hist, blocks, energies = [], [], []
+    backs = 0
     t0 = time.time()
     rng = np.random.default_rng(int(time.time()))
     eps = 1e-3
@@ -324,14 +358,19 @@ def main(start, out, rounds, draws, mode):
         te = time.time() - t0
         Y = xs.reshape(-1, N, 2)
         mean, se = fn.weighted(e.reshape(ch, -1), W.reshape(ch, -1))
+        if hist and mean > last[0] + 6 * np.hypot(se, last[1]) and backs < 6:
+            print(f"round {it:2d} E {mean:9.1f} +- {se:.1f}: worse, halving the last step", flush=True)
+            q, x, backs = (q + hist[-1][0]) / 2, before, backs + 1
+            continue
+        last, before, backs = (mean, se), x, 0
         O = slopes(q, Y)
         centre = W @ O / len(e)
         O = O - centre
         F = 2 * (W * (e - mean))[:, None] * O
         f, noise = F.mean(0), F.T @ F / len(e) ** 2  # gradient of the energy and the covariance of its error
-        S = S + ((O * W[:, None]).T @ O / len(e) - S) / (it + 1)
+        S = S + ((O * W[:, None]).T @ O / len(e) - S) / (len(hist) + 1)
 
-        every = 1 if it < 3 else 4  # the curvature needs many samples early, few later
+        every = 1 if len(hist) < 3 else 4  # the curvature needs many samples early, few later
         j = np.arange(it % every, len(Y), every)
         z = rng.normal(size=(len(j), N, 2))
         around = [Y[j], Y[j] + eps * z, Y[j] - eps * z]
@@ -350,8 +389,18 @@ def main(start, out, rounds, draws, mode):
         G = sum(c * g for c, g in blocks) / sum(c for c, _ in blocks)
         hist.append((q.copy(), f, noise))
         energies.append((mean, np.sqrt((W * (e - mean) ** 2).mean())))
-        k = max(0, min(it, int(0.4 * (it + 1))))
-        dq, size, damp, moved, gain = step(q, G, S, S * least[:, None] * least, blocks, hist[k:])
+        k = int(0.4 * len(hist))
+        damp = 0.0
+        here = value(*P, xs.reshape(len(e), -1))[0]
+        while True:
+            # the samples must also stand for the next state: a rare position whose weight explodes is caught here
+            dq, size, damp, moved, gain = step(q, G, S, S * least[:, None] * least + prior, blocks, hist[k:], damp)
+            change = value(*split(q + dq), xs.reshape(len(e), -1))[0] - here
+            w = W * np.exp(2 * (change - np.median(change)))
+            share = w.sum() ** 2 / (w**2).sum() * (W**2).sum() / W.sum() ** 2
+            if share > 0.8 or damp > 1e4 * K:
+                break
+            damp = max(2 * damp, 0.1 * K)
         E = np.array(energies)[k:, 0]
         if alone:  # total flux, zero for a state without steps
             extra = "flux %.0f +- %.0f" % fn.weighted(K * (-o[..., 2] - 2 * o[..., 3]), W.reshape(ch, -1))
@@ -359,7 +408,7 @@ def main(start, out, rounds, draws, mode):
             extra = f"T {1e3 * P[2][0]:.2f} T0 {1e3 * P[3]:.2f} w {P[2][1]:.0f} c {P[2][3]:.0f} h {P[2][4]:.0f}"
         print(
             f"round {it:2d} E {mean:9.1f} +- {se:.1f} sd {energies[-1][1]:.0f} {1.4826 * np.median(np.abs(e - np.median(e))):.0f}"
-            f"  mean from round {k} {E.mean():9.1f} +- {se / np.sqrt(len(E)):.1f}  move {size:.3f} damp {damp / K:.1f} modes {moved}/{m} model gain {gain:.1f} {extra}"
+            f"  mean from round {k} {E.mean():9.1f} +- {se / np.sqrt(len(E)):.1f}  move {size:.3f} damp {damp / K:.1f} share {share:.2f} modes {moved}/{m} model gain {gain:.1f} {extra}"
             f" acc {' '.join('%.2f' % v for v in acc)} [{ts:.0f}/{te:.0f}/{time.time() - t0:.0f}s]",
             flush=True,
         )
