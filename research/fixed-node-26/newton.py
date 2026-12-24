@@ -131,6 +131,9 @@ def A(Pt, Pr, v, y):
     return u / (1 + (u / w) ** 2)
 
 
+SLOPE = pmap(jax.grad(lambda p, y: A(*p, y), argnums=1))  # gradient of A with respect to the positions
+
+
 # ---------------------------------------------------------------- sampling
 def guide(D):
     """1 / b of the guided samples: b is about twice the median of |grad log|D||^2"""
@@ -175,14 +178,22 @@ def weights(Pt, Pr, D, T0, xs):
     return 1 / (1 + guide(D) * fn.cheap_pass(smooth.engine(Pt, RS), cheap.pack(C, Pt, Pr), xs, False)[0][..., 2])
 
 
-def energy(Pt, Pr, D, T0, xs):
-    """log|psi'|, exact local energy of psi'"""
+def energy(Pt, Pr, D, T0, xs, classes=8):
+    """log|psi'|, local energy of psi'.  The Laplacian of the factor comes from second differences along 2 x classes probes, which adds noise of about 20 per
+    sample but no bias; its gradient is exact.  classes = 0: exact, along all coordinates, several times the cost"""
     s = smooth.engine(Pt, RS)
     if D is None or not D[0]:
         o = s.ev(xs)[0].reshape(*xs.shape[:-1], -1)
         return o[..., 0], o[..., 4]
-    o = fn.mover_energy(s, cheap.pack(C, Pt, Pr), D[2], [form(D, T0)], xs)
-    return o[..., 3], o[..., 5]
+    par = cheap.pack(C, Pt, Pr)
+    if not classes:
+        o = fn.mover_energy(s, par, D[2], [form(D, T0)], xs)
+        return o[..., 3], o[..., 5]
+    o, g = fn.mover_probe(s, par, D[2], [form(D, T0)], xs, classes, int(time.time() * 1e3) % 10**9)
+    f = -D[0] * SLOPE((Pt, Pr, settings(D, T0)), xs.reshape(-1, N, 2)).reshape(
+        xs.shape
+    )  # gradient of log|psi'| - log|psi_theta|
+    return o[..., 0] + o[..., 3], o[..., 2] - K * (o[..., 4] + (f * (2 * g + f)).sum(-1))
 
 
 def value(Pt, Pr, D, T0, x):

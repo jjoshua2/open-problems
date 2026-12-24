@@ -52,6 +52,8 @@ lib.mover_energy.argtypes = [D, P, P, P, I, I, P, P, I, I, P, I, D, P]
 lib.mover_energy.restype = None
 lib.mover_paths.argtypes = [D, P, P, P, I, I, P, P, I, I, P, D, P]
 lib.mover_paths.restype = None
+lib.mover_probe.argtypes = [D, P, P, P, I, I, P, P, I, I, P, I, ct.c_long, D, P, P]
+lib.mover_probe.restype = None
 lib.mover_walk.argtypes = [D, P, P, P, I, I, P, P, I, ct.c_long, I, D, P, P, P]
 lib.mover_walk.restype = None
 L = np.sqrt(N * np.pi)
@@ -466,6 +468,35 @@ def mover_energy(s, par, m, forms, x, h=3e-4, nd=0):
         o.ctypes.data,
     )
     return o.reshape(*sh, 3 + 3 * n)
+
+
+def mover_probe(s, par, m, forms, x, classes, seed, h=3e-4):
+    """log psi_theta, sign, E_L of psi_theta, then log|psi'| - log|psi_theta| and its Laplacian per form, estimated from 2 x classes probes; grad log|psi_theta|"""
+    x = f8(x)
+    sh = x.shape[:-1]
+    x = x.reshape(-1, H)
+    n = len(forms)
+    o, g = np.empty((len(x), 3 + 2 * n)), np.empty((len(x), H))
+    par, q = f8(par), rows(m, forms)
+    lib.mover_probe(
+        s.rs,
+        s.b.ctypes.data,
+        s.f.ctypes.data,
+        s.c.ctypes.data,
+        64,
+        s.kind,
+        par.ctypes.data,
+        q.ctypes.data,
+        n,
+        len(x),
+        x.ctypes.data,
+        classes,
+        seed,
+        h,
+        o.ctypes.data,
+        g.ctypes.data,
+    )
+    return o.reshape(*sh, 3 + 2 * n), g.reshape(*sh, H)
 
 
 def mover_paths(s, par, m, forms, x, h):
