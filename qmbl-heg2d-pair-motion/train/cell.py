@@ -1,0 +1,91 @@
+"""One cell from a trained state of another cell, all steps in order; a step that is done is skipped, so a stopped run resumes.
+python cell.py N N_UP RS SOURCE.npz FOLDER INSTANCE.json [--iters 60] [--until train|starts|score]
+
+carry   SOURCE (a training file or params.npz of any size and density) becomes a start for this cell
+train   stochastic reconfiguration (vmc.py), 2,048 walkers
+starts  uniform random starts and tight clusters: does any electron stay trapped?
+score   the verifier's own sampler, gates and statistics at full length, twice, then combined"""
+
+import argparse, os, subprocess, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ap = argparse.ArgumentParser()
+for a, t in (('n', int), ('nup', int), ('rs', float), ('source', str), ('folder', str), ('instance', str)):
+    ap.add_argument(a, type=t)
+ap.add_argument('--iters', type=int, default=60)
+ap.add_argument('--until', default='score')
+ap.add_argument('--seeds', default='101,202')
+a = ap.parse_args()
+os.makedirs(a.folder, exist_ok=True)
+F = lambda name: os.path.join(os.path.abspath(a.folder), name)
+env = {**os.environ, 'INST': os.path.abspath(a.instance)}
+
+
+def step(name, done, *cmd, **extra):
+    if os.path.exists(F(done)):
+        return
+    t = time.time()
+    with open(F(name + '.log'), 'a') as log:
+        code = subprocess.run([sys.executable, '-u', *cmd], cwd=HERE, env={**env, **extra}, stdout=log, stderr=subprocess.STDOUT).returncode
+    if code:
+        sys.exit(f'{name} failed, see {F(name + ".log")}')
+    open(F(name + '.done'), 'w').write(f'{time.time() - t:.0f} s\n')
+    print(name, 'done in %.0f s' % (time.time() - t), flush=True)
+
+
+lib, src = os.path.join(HERE, 'libpsi.so'), os.path.join(HERE, 'psi.cpp')
+if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):  # compiled log|psi| for the sampler of the full runs
+    subprocess.run(['g++', '-O3', '-march=native', '-ffast-math', '-shared', '-fPIC', '-pthread', src, '-o', lib], check=True)
+rs = f'{a.rs:g}'
+cfg = '{"layers":3,"K":10,"npw":6,"rs":%s,"nup":%d,"ndn":%d}' % (rs, a.nup, a.n - a.nup)
+step('carry', 'carry.done', 'carry.py', os.path.abspath(a.source), F('start.npz'), str(a.n), str(a.nup), rs, NDEV='1')
+walk = 2.2 * (26 / a.n) ** 0.89
+step(
+    'train',
+    'train.done',
+    'vmc.py',
+    F('train'),
+    '--cfg',
+    cfg,
+    '--init',
+    F('start.npz'),
+    '--useavg',
+    '0',
+    '--pair',
+    'f0,f2,e0,e2',
+    '--nw',
+    '2048',
+    '--iters',
+    str(a.iters),
+    '--burn',
+    '400',
+    '--floor',
+    '.2',
+    '--tmax',
+    '1e9',
+    '--dtau',
+    '.7',
+    '--decay',
+    '30',
+    '--mc',
+    '%.3f' % walk,
+    '--mu',
+    '0',
+    '--lam',
+    '2e-2',
+    '--lam0',
+    '.1',
+    '--clip',
+    '.2',
+)
+step('export', 'export.done', 'export.py', F('train.npz'), F('params.npz'), 'average', NDEV='1')
+if a.until == 'train':
+    sys.exit()
+step('pocket', 'pocket.done', 'pocket.py', F('train.npz'))
+step('crowd', 'crowd.done', 'crowd.py', F('train.npz'), '150')
+if a.until == 'starts':
+    sys.exit()
+for i, seed in enumerate(a.seeds.split(','), 1):
+    step(f'score{i}', f'score{i}.done', 'score_fast.py', F('params.npz'), seed, F(f'score{i}.json'), *(['second'] if i == 2 else []))
+step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'))
+print(open(F('combine.log')).read())

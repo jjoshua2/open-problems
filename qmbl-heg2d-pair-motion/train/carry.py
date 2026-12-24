@@ -1,0 +1,105 @@
+"""carry.py SRC.npz OUT.npz N2 NUP2 RS2 : a trained state of one cell as the start for another.  SRC: params.npz of an entry (58 electrons; give RS1 in env) or a training file.
+Radial functions keep their shape in units of rs (their cut at half the cell moves, so their weights are fitted again); plane-wave terms carry the total pair function and
+total backflow at every wavelength; what enters the exponent grows like sqrt(rs), the contact term is exact."""
+
+import os, sys
+from vmc import *
+
+src, out, N2, U2, rs2 = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), float(sys.argv[5])
+s = dict(np.load(src, allow_pickle=True))
+own = 'cfg' in s
+kw = (
+    json.loads(str(s['cfg']))
+    if own
+    else dict(layers=3, K=10, npw=6, rs=float(os.environ['RS1']), nup=int(os.environ.get('NUP1', 29)), ndn=int(os.environ.get('NDN1', 29)))
+)
+p = (
+    (
+        {k[2:]: np.asarray(v) for k, v in s.items() if k.startswith('p_')}
+        if 'keys' not in s or os.environ.get('LAST')
+        else unflat(s['avg'], {k[2:]: np.asarray(v) for k, v in s.items() if k.startswith('p_')}, [str(k) for k in s['keys']])
+    )
+    if own
+    else {k: np.asarray(v) for k, v in s.items()}
+)
+c1 = make_cfg(**kw)
+kw2 = {**kw, 'rs': rs2, 'nup': U2, 'ndn': N2 - U2}
+c2 = make_cfg(**kw2)
+g = np.sqrt(rs2 / c1.rs)
+r = np.linspace(0.01, max(c1.L, c2.L) / 2 - 1e-3, 1200)
+dr = r[1] - r[0]
+
+
+def basis(c):
+    ok = r < c.L / 2
+    B = np.zeros((len(r), c.K))
+    B[ok] = np.asarray(radial0(jnp.asarray(r[ok] ** 2), c.L / 2, c.K))
+    return B
+
+
+B1, B2 = basis(c1), basis(c2)
+cut = lambda c: np.maximum(1 - (r / (c.L / 2)) ** 2, 0) ** 3
+cusp = lambda c, sp, ga: -ga * c.rs * cuspF(c.rs)[sp] * np.exp(-r / cuspF(c.rs)[sp]) * cut(c)
+
+
+def fit(t, w, first, ridge=2e-3):
+    Bw = B2 * w[:, None]
+    M = Bw.T @ Bw
+    return first + np.linalg.solve(M + ridge * np.trace(M) / c2.K * np.eye(c2.K), Bw.T @ (t * w - Bw @ first))  # near the weights of the source
+
+
+inside = np.where(r < c2.L / 2, 1.0, 0.0) * np.sqrt(r) * np.clip(r / 0.8, 0, 1)  # where electrons are
+q = {k: v.copy() for k, v in p.items()}
+from scipy.special import j0
+
+shell = lambda c: np.sort(np.unique(np.round(np.linalg.norm(shells(c.L, c.npw)[0], axis=1), 9)))
+k1, k2 = shell(c1), shell(c2)
+FT = lambda f, k: 2 * np.pi * (j0(np.outer(k, r)) * f * r).sum(1) * dr
+old = [g * (cusp(c1, sp, ga) + B1 @ p['u'][sp]) for sp, ga in ((0, 1 / 3), (1, 1.0))]
+for sp, ga in ((0, 1 / 3), (1, 1.0)):
+    t = old[sp] - cusp(c2, sp, ga)
+    q['u'][sp] = fit(t, inside, g * p['u'][sp], 1e-4)
+    print(
+        'pair function, rms error of the fit',
+        np.sqrt(np.mean(((B2 @ q['u'][sp] - t) * (r > 0.8) * (r < 0.8 * c2.L / 2)) ** 2)).round(4),
+        abs(q['u'][sp]).max().round(2),
+    )
+one = U2 == N2
+mean = lambda f: f[0] if one else (f[0] + f[1]) / 2
+# U: total pair function = radial + (2/n) sum_half pw cos -> its transform at a wave is radial(k) + pi pw(k)
+new = [cusp(c2, sp, ga) + B2 @ q['u'][sp] for sp, ga in ((0, 1 / 3), (1, 1.0))]
+between = lambda f, power: np.interp(k2, k1, f * k1**power) / k2**power * np.where(k2 > k1[-1] * 1.05, 0, 1)
+if len(p['pw']):
+    q['pw'] = g * between(p['pw'], 1.5) + (FT(mean(old), k2) - FT(mean(new), k2)) / np.pi
+for l in range(c1.layers):
+    if l:
+        q[f'u{l}'] = np.stack([fit(g * (B1 @ p[f'u{l}'][sp]), inside, g * p[f'u{l}'][sp]) for sp in (0, 1)])
+    q[f'uh{l}'] = g * p[f'uh{l}']
+    for w in ('ws', 'wv', 'wt'):
+        q[f'{w}{l}'] = np.stack(
+            [
+                np.stack(
+                    [fit(B1 @ p[f'{w}{l}'][sp, :, a], inside * r ** (dict(ws=0, wv=1, wt=2)[w]), p[f'{w}{l}'][sp, :, a]) for a in range(p[f'{w}{l}'].shape[2])],
+                    1,
+                )
+                for sp in (0, 1)
+            ]
+        )
+    e = [B1 @ p[f'eta{l}'][sp] for sp in (0, 1)]
+    q[f'eta{l}'] = np.stack([fit(v, inside * r, p[f'eta{l}'][sp]) for sp, v in enumerate(e)])
+    if l == 0:  # Y' = eta r, Y(k) = radial - (pi/2) pwb
+        Y = lambda f: -np.cumsum((f * r)[::-1])[::-1] * dr
+        q['pwb'] = between(p['pwb'], 1.0) - (FT(Y(mean(e)), k2) - FT(Y(mean([B2 @ q['eta0'][sp] for sp in (0, 1)])), k2)) * 2 / np.pi
+for k in ('f0', 'f2', 'e0', 'e2', 'ex'):
+    if k in p:
+        q[k] = fit(B1 @ p[k], inside, p[k])  # the pair terms next to the determinants keep their size
+print('pw', p['pw'].round(2), '->', q['pw'].round(2))
+print('pwb', p['pwb'].round(3), '->', q['pwb'].round(3))
+print(
+    'largest weights',
+    {k: float(abs(q[k]).max().round(1)) for k in q if abs(q[k]).max() > 4},
+    'before',
+    {k: float(abs(p[k]).max().round(1)) for k in q if abs(p[k]).max() > 4},
+)
+x = start_walkers(c2, 4096, 1)
+np.savez(out, cfg=json.dumps(kw2), x=x, **{'p_' + k: v for k, v in q.items()})
