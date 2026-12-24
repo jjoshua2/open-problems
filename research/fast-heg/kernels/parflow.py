@@ -3,7 +3,7 @@ import numpy as np, ctypes as C, json, os, re, importlib.util, sys
 from par import build,fill,Kern,ushape,half,HERE,d,i
 class Par(C.Structure):
     _fields_=[('L',d),('Lc',d),('rs',d),('rate',d),('layers',i),('h',d),('u',d*16*2),('eta',d*16*2),('nu',i),('neta',i),('capw',d),('nk',i),('k',d*2*128),
-     ('nm',i),('m',d*2*2400),('cm',d*2400),('nms',i),('ms',d*2*64),('cms',d*64),('nW',i),('sW',d*12),('cW',d*12),('three',i),('S3',d*12*12),('gr',d*2),('ar',d),('pP',d),('alpha',d),('eta0',d),('kD',d)]
+     ('nm',i),('m',d*2*2400),('cm',d*2400),('nms',i),('ms',d*2*64),('cms',d*64),('nW',i),('sW',d*12),('cW',d*12),('three',i),('S3',d*12*12),('gr',d*2),('ar',d),('pP',d),('alpha',d),('eta0',d),('kD',d),('tcap',d)]
 def closure(f): return dict(zip(f.__code__.co_freevars,(c.cell_contents for c in f.__closure__ or ())))
 def find(f,name,seen=None):
     """the function or value called name in the closures reachable from f"""
@@ -27,6 +27,7 @@ def flow(info,inst,p):
     if 'wmix' in p:      # refitted states: the strengths of the amplitude layer are parameters, with a bounded three-electron term
         ly=p['layer'];WP=np.asarray(c['WP'],float);w=-p['wmix']*WP*t;P.pP=-ly[0]*t/L;P.kD=L**2/(2*t)*ly[1];P.nW=len(WP)+1;fill(P.sW,np.r_[w,-w.sum()]);fill(P.cW,np.r_[1/(4*np.sqrt(WP*t)),1/(4*np.sqrt(t))]);assert P.nW<=12
         add(c['v'],ly[2]*(np.asarray(c['wgt'])-((1-float(p['prof']))*np.asarray(c['cut']) if 'prof' in p else 0.)));add(a['modes'],P.pP*np.asarray(a['weights']))
+        P.tcap=float(p['tcap']) if 'tcap' in p and float(p['tcap'])<1e6 else 0.;assert set(p)<={'u_par','u_anti','eta_par','eta_anti','p','ps','cutoff','layer','wmix','tri','tcap','prof','cell','w'},set(p)
         P.three=1;S=np.zeros((12,12));S[np.triu_indices(12)]=p['tri'];o=[2*b+s for s in range(2) for b in range(6)];fill(P.S3,((S+S.T)/2)[np.ix_(o,o)])
     else:
         # amplitude: pc*P - L^2/(2t)/pc |D|^2, checked against the source text

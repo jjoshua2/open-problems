@@ -68,9 +68,13 @@ src = ins(src, "    run = jax.jit(run, static_argnums=4)\n", "    run = _runner(
 CT.__dict__.update(_save=_save_block, _load=_load, EVERY=EVERY, _runner=_runner, _host=_host)
 exec(compile(src, 'collect+resume+kernel', 'exec'), CT.__dict__)
 _col = CT.collect
+ENTRY = []
+def _hostlp(x):
+    sg, la = K.logpsi(np.asarray(x)); return la + 1j * np.pi * (sg < 0)
 def collect(model, variables, *a, **k):
     r = _col(model, variables, *a, **k)
-    if KG: r['logpsi'] = jax.jit(_gatelp(model, variables))
+    if KG:       # a plain host function: jitted callbacks of this size can hang on one core
+        ENTRY.append(jax.jit(CT.logpsi_fn(model, variables))); r['logpsi'] = _hostlp
     return r
 CT.collect = collect
 from qrec_verify import molecule as MO
@@ -115,12 +119,12 @@ import time
 _cg, CG = CT.compression_gate, dict(n=0, checked=0, max_diff=0., sent_back=0)
 def compression_gate(lp, x, n, dim, **kw):
     def h(z):
-        z = np.asarray(z); a = K.logpsi(z)[1]; i = np.arange(0, len(z), 16); b = np.real(np.asarray(lp(z[i])))
+        z = np.asarray(z); a = K.logpsi(z)[1]; i = np.arange(0, len(z), 16); b = np.concatenate([np.real(np.asarray((ENTRY[0] if KG else lp)(z[i[q:q + 16]]))) for q in range(0, len(i), 16)])
         with np.errstate(invalid='ignore'): d = np.where(a[i] == b, 0., np.abs(a[i] - b))
         CG['n'] += len(z); CG['checked'] += len(i)
         if not np.all(d < 1e-7): CG['sent_back'] += len(z); return lp(z)
         CG['max_diff'] = max(CG['max_diff'], float(d.max())); return a
-    return _cg(lp if KG else h, x, n, dim, **kw)
+    return _cg(h, x, n, dim, **kw)
 CT.compression_gate = compression_gate
 for _n in ('hamiltonian_gate', 'continuity_gates', 'compression_gate', 'state_gates', 'collect'): _timed(CT, _n)
 _timed(MO, 'kinetic_paths')
@@ -133,7 +137,7 @@ ev = CT.evaluate
 def evaluate(inst, model, variables, **k):
     c = k.get('chunk', 64)
     card = ev(inst, model, variables, **k)
-    if not KG: card['compression_kernel'] = CG
+    card['compression_kernel'] = CG
     if KEPT and KG:
         x, t = KEPT[-1]; nc = len(x); h = 1.5e-3 * inst['params']['rs']; f = jax.jit(CT.logpsi_fn(model, variables)); B = 8
         X = np.concatenate([x[None]] + [x[None] + s * h * np.eye(nc) for s in (-2, -1, 1, 2)]); X = np.concatenate([X, np.repeat(X[:1], -len(X) % B, 0)])

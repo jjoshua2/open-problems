@@ -17,6 +17,7 @@ struct Par{
   int three; double S3[12][12]; //                                                     // sW*(erf(cW1 d)-erf(cW2 d))/d, d in bohr
   double gr[2],ar;                                                        // radial factor gamma d exp(-(ar d)^2)
   double pP,alpha,eta0; double kD;                                        // pP*(real-space Ewald) ; -kD*|D|^2
+  double tcap;                                                            // limit of the three-electron exponent of each electron (0: none)
 } par;
 static double kvf[256];
 static const double BETA[6]={.65,1.,1.6,2.5,4.,6.5},SP[6]={0.5575843751195566,1.1811846438141482,1.6684659968201365,1.5747183074902131,0.15245053304233658,-2.512054280256325};
@@ -128,6 +129,8 @@ template<class Q> static void scalars(const double q[2][NP],const Pos*z,bool lev
     put(o,i,j0,f,Kxx,Kxy,Kyy);}
 }
 // bounded three-electron term: sum_i sum_cd S3[c][d] U_ic.U_id, U = V/sqrt(1+|V|^2/4), V_ic = (L/rs) sum_j (gradient-like Gaussian vector), c = 6*spin + width
+// with a limit the exponent w of each electron enters as tcap tanh(w/tcap)
+IN double lim(double w,double&f1,double&f2){const double c=par.tcap;f1=1;f2=0;if(!(c>0))return w;double t=tanh(w/c);f1=1-t*t;f2=-2*t*f1/c;return c*t;}
 static void three(const double q[2][NP],const Pos*z,Out&o){const Par&p=par;const double c=4*M_PI*M_PI*p.rate,sc=p.L/p.rs;const bool jet=z;
   static thread_local AL double Vv[N][24];if(!jet)memset(Vv,0,sizeof Vv);static thread_local AL double G[24][2][NP],GW[24][2][NP];
   for(int i=0;i<N;i++){double tV[24]={};if(jet){memset(G,0,sizeof G);memset(Vv[i],0,sizeof Vv[i]);}
@@ -142,17 +145,19 @@ static void three(const double q[2][NP],const Pos*z,Out&o){const Par&p=par;const
             vstore(G[m][0]+j0,vload(G[m][0]+j0)-gx);vstore(G[m][1]+j0,vload(G[m][1]+j0)-gy);G[m][0][i]+=hsum(gx);G[m][1][i]+=hsum(gy);}}}}
     if(!jet)continue;
     const double*v=Vv[i];double U[24],sq[12],P[24],J2[12][2][2];for(int k=0;k<12;k++){double r=1/sqrt(1+(v[2*k]*v[2*k]+v[2*k+1]*v[2*k+1])/4);sq[k]=r;for(int a=0;a<2;a++){U[2*k+a]=r*v[2*k+a];for(int b=0;b<2;b++)J2[k][a][b]=(a==b)*r-v[2*k+a]*v[2*k+b]*r*r*r/4;}}
-    for(int k=0;k<12;k++)for(int a=0;a<2;a++){double t=0;for(int d=0;d<12;d++)t+=2*p.S3[k][d]*U[2*d+a];P[2*k+a]=t;o.v+=.5*t*U[2*k+a];}
+    double wi=0,f1,f2;for(int k=0;k<12;k++)for(int a=0;a<2;a++){double t=0;for(int d=0;d<12;d++)t+=2*p.S3[k][d]*U[2*d+a];P[2*k+a]=t;wi+=.5*t*U[2*k+a];}
+    o.v+=lim(wi,f1,f2);
     static thread_local double M[24][24];
     // rows of G times W: only electrons within reach matter, but the matrix is small
     for(int m=0;m<24;m++)for(int b=0;b<2;b++){double*w=GW[m][b];memset(w,0,sizeof(double)*NP);for(int a=0;a<2;a++){const double*g=G[m][a];int j=0;for(;j+4<=N;j+=4){vd g0=V(g[j]),g1=V(g[j+1]),g2=V(g[j+2]),g3=V(g[j+3]);for(int k=0;k<N;k+=8)vstore(w+k,vload(w+k)+g0*vload(z->W[a][b][j]+k)+g1*vload(z->W[a][b][j+1]+k)+g2*vload(z->W[a][b][j+2]+k)+g3*vload(z->W[a][b][j+3]+k));}
         for(;j<N;j++){vd g0=V(g[j]);for(int k=0;k<N;k+=8)vstore(w+k,vload(w+k)+g0*vload(z->W[a][b][j]+k));}}}
     for(int m=0;m<24;m++)for(int n=0;n<=m;n++){vd t=V(0);for(int b=0;b<2;b++)for(int k=0;k<N;k+=8)t+=vload(GW[m][b]+k)*vload(G[n][b]+k);M[m][n]=M[n][m]=hsum(t);}
-    double tr=0;for(int k=0;k<12;k++){double g[2];for(int b=0;b<2;b++){g[b]=P[2*k]*J2[k][0][b]+P[2*k+1]*J2[k][1][b];tr+=g[b]*tV[2*k+b];int m=2*k+b;for(int a=0;a<2;a++)for(int j=0;j<N;j++)o.gq[a][j]+=g[b]*G[m][a][j];}
+    double tr=0,gm[24];for(int k=0;k<12;k++){double g[2];for(int b=0;b<2;b++){g[b]=gm[2*k+b]=P[2*k]*J2[k][0][b]+P[2*k+1]*J2[k][1][b];tr+=g[b]*tV[2*k+b];int m=2*k+b;for(int a=0;a<2;a++)for(int j=0;j<N;j++)o.gq[a][j]+=f1*g[b]*G[m][a][j];}
       double r=sq[k],r3=r*r*r/4,r5=.1875*r*r*r*r*r;for(int a=0;a<2;a++)for(int b=0;b<2;b++)for(int e=0;e<2;e++)tr+=P[2*k+a]*M[2*k+b][2*k+e]*(-r3*((a==b)*v[2*k+e]+(a==e)*v[2*k+b]+(b==e)*v[2*k+a])+r5*v[2*k+a]*v[2*k+b]*v[2*k+e]);
       for(int d=0;d<12;d++){double w=2*p.S3[k][d];if(w==0)continue;for(int a=0;a<2;a++)for(int b=0;b<2;b++)for(int e=0;e<2;e++)tr+=w*J2[k][a][b]*M[2*k+b][2*d+e]*J2[d][a][e];}}
+    tr*=f1;if(f2!=0)for(int m=0;m<24;m++)for(int n=0;n<24;n++)tr+=f2*gm[m]*M[m][n]*gm[n];
     o.tr+=tr;}
-  if(!jet){double t=0;for(int i=0;i<N;i++){double U[2][12];for(int k=0;k<12;k++){double x=Vv[i][2*k],y=Vv[i][2*k+1],r=1/sqrt(1+(x*x+y*y)/4);U[0][k]=r*x;U[1][k]=r*y;}for(int k=0;k<12;k++)for(int d=0;d<12;d++)t+=p.S3[k][d]*(U[0][k]*U[0][d]+U[1][k]*U[1][d]);}o.v+=t;}}
+  if(!jet){double t=0;for(int i=0;i<N;i++){double U[2][12];for(int k=0;k<12;k++){double x=Vv[i][2*k],y=Vv[i][2*k+1],r=1/sqrt(1+(x*x+y*y)/4);U[0][k]=r*x;U[1][k]=r*y;}double w=0,f1,f2;for(int k=0;k<12;k++)for(int d=0;d<12;d++)w+=p.S3[k][d]*(U[0][k]*U[0][d]+U[1][k]*U[1][d]);t+=lim(w,f1,f2);}o.v+=t;}}
 template<class S> static void slater(const double q[2][NP],const Pos*z,S&out,double&sign){ // backflow, cap and determinants, in bohr
   constexpr bool jet=std::is_same_v<S,J>;const Par&p=par;const double L=p.L;static thread_local S y[N][DIM];static thread_local AL double E[2][N2+8][D];
   for(int i=0;i<N;i++){double F[2]={0,0},lp[2]={0,0};AL double row[2][2][NP];if(jet)memset(row,0,sizeof row);

@@ -8,7 +8,7 @@ constexpr int MM=(NUP+7)/8*8;
 struct Par{double L,rs,rc;double u[2][16],eta[2][16];int nu,neta;int nk;double k[128][2];
   int nm;double m[64][2],cm[64];int nw;double wv[800][2],cw[800];       // base charge modes, structure-factor modes of the outer block (half sets)
   double t30[4][30],off[4],scale[4];int kind[4];                          // blocks: patch, residual (gate), inner, outer (asinh)
-  double ig,fz[3][3],a1,a2,a3;} par;
+  double ig,fz[3][3],a1,a2,a3,rnode;} par;                               // rnode: extra displacement of the Slater coordinates along the second field
 static double kvf[256];
 template<class Q> IN Q polyc(const Q&r,const Q&cut3,const double*c,int n){Q v;cst(v,c[n-1]);for(int i=n-2;i>=0;i--)v=v*r+V(1)*c[i];return cut3*v;}
 IN P operator+(P a,vd s){a.v+=s;return a;}
@@ -43,6 +43,7 @@ template<class Q,class S> void eval(const double*x,S&out,double&sign){const Par&
         Q c=Exp(t*(-2/2.25));z=z+c*p.a1+c*c*(p.a2-2*p.a3);pb[3]=pb[3]+sel(off,z,zz);acc(cs,i,jv,sel(off,c,zz));}
       if constexpr(!jet){s0+=.5*hsum(pr);for(int b=0;b<4;b++)B[b]+=.5*hsum(pb[b]);}
       else{auto put=[&](J&s,const P&f){s.v+=.5*hsum(f.v);s.l+=hsum(f.l);for(int a=0;a<2;a++)s.g[a*NP+i]+=hsum(f.g[a]);};put(s0,pr);for(int b=0;b<4;b++)put(B[b],pb[b]);}}
+    if(p.rnode!=0)for(int d=0;d<2;d++)axpy(y[i][d],p.rnode,U[1][d]);
     static thread_local S C[4][4];for(int h=0;h<2;h++)for(int c=0;c<4;c++){C[h][c]=A[h*8+c];C[2+h][c]=A[h*8+c];axpy(C[h][c],1,A[h*8+4+c]);axpy(C[2+h][c],-1,A[h*8+4+c]);}
     int q=10;for(int l=0;l<2;l++)for(int k=0;k<4;k++)for(int m=0;m<=k;m++,q++){S t;zero(t);if(!l){addmul(t,1,C[k][0],C[m][0]);addmul(t,1,C[k][1],C[m][1]);}else{addmul(t,.5,C[k][2],C[m][2]);addmul(t,2,C[k][3],C[m][3]);}for(int b=0;b<4;b++)if(p.t30[b][q]!=0)axpy(B[b],p.t30[b][q],t);}
     for(int d=0;d<2;d++){addmul(B[2],p.ig,U[0][d],U[0][d]);for(int a=0;a<3;a++)for(int b=0;b<=a;b++)addmul(B[3],a==b?p.fz[a][a]:p.fz[a][b]+p.fz[b][a],U[a][d],U[b][d]);}addmul(B[3],p.a3,cs,cs);}
