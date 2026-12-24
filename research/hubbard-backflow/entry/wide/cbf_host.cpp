@@ -32,6 +32,18 @@ static bool near_value(Ch& c, const int8_t* y, int order, Value& o) {
   const double r = c.prepare(a, b, ya, yb);
   o = {r == 0 ? -INFINITY : c.logpsi() + c.dj + log(fabs(c.det)), c.sg * order * (r < 0 ? -1 : 1) * (jumped & 1 ? -1 : 1)}; return true;
 }
+// Common parent of row r and its neighbours, site by site the state most of WINDOW rows have. One electron gives up to 8 rows in a row that share a changed
+// site (16 with diagonal hops), so the window is wider than twice that. False if r is not one move away from the result.
+static const int WINDOW = 40;
+static bool parent(int L, const int8_t* S, int64_t n, int64_t r, int8_t* par) {
+  const int8_t* y = S + r * L; int nu = 0, nd = 0, at[2]; for (int i = 0; i < L; i++) { nu += y[i] & 1; nd += y[i] >> 1; }
+  for (int64_t lo : {r, r - WINDOW + 1}) {
+    if (lo < 0 || lo + WINDOW > n) continue;
+    int mu = 0, md = 0; for (int i = 0; i < L; i++) { int c[4] = {0, 0, 0, 0}; for (int64_t q = lo; q < lo + WINDOW; q++) c[S[q * L + i]]++; par[i] = (int8_t)(std::max_element(c, c + 4) - c); mu += par[i] & 1; md += par[i] >> 1; }
+    if (mu == nu && md == nd && differ(L, par, y, at, 2) <= 2) return true;
+  }
+  return false;
+}
 extern "C" {
 Host* host_new(const Pars* p) {                               // copies the arrays
   Host* h = new Host; *(Pars*)&h->m = *p; Pars& q = h->m; const size_t L = p->L;
@@ -67,16 +79,10 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
     if ((int)h->local.size() < omp_get_max_threads()) h->local.resize(omp_get_max_threads());
     #pragma omp parallel reduction(+ : full, near)
     { Kept& k = h->local[omp_get_thread_num()]; bool have = false; std::vector<int8_t> par(L);
-      #pragma omp for schedule(dynamic, 512)
+      #pragma omp for schedule(dynamic, 1024)
       for (int64_t r = 0; r < n; r++) {
         const int8_t* y = &S[r * L]; Value v; if (have && near_value(*k.c, y, 1, v)) { near++; put(r, v); continue; }
-        const int8_t* from = y;                               // majority of three neighbouring rows: their parent, if it has the right electron numbers
-        if (r + 2 < n) {
-          const int8_t *a = y, *b = y + L, *d = y + 2 * L; int nu = 0, nd = 0, e[2];
-          for (int i = 0; i < L; i++) { par[i] = a[i] == b[i] || a[i] == d[i] ? a[i] : b[i]; nu += par[i] & 1; nd += par[i] >> 1; }
-          int mu = 0, md = 0; for (int i = 0; i < L; i++) { mu += y[i] & 1; md += y[i] >> 1; }
-          if (nu == mu && nd == md && differ(L, par.data(), a, e, 2) <= 2 && differ(L, par.data(), b, e, 2) <= 2 && differ(L, par.data(), d, e, 2) <= 2) from = par.data();
-        }
+        const int8_t* from = parent(L, S.data(), n, r, par.data()) ? par.data() : y;
         full++; have = fresh(k, from); if (have) k.c->cache();
         if (have && near_value(*k.c, y, 1, v)) { put(r, v); continue; }
         full++; have = fresh(k, y); if (!have) { put(r, {-INFINITY, 1}); continue; }
