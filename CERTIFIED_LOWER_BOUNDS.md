@@ -487,3 +487,60 @@ Extends the earlier 16-spin D4 certificate with arbitrary disjoint two-pair shap
 | Heisenberg/square_900_P | -1123447/1600000 S·S | -10111023/4000 (Pauli) | SQ16-4S-v2 | ready |
 | Heisenberg/square_9216_O | -1123447/1600000 S·S | -80888184/3125 (Pauli) | SQ16-4S-v2 | ready |
 | Heisenberg/square_9216_P | -1123447/1600000 S·S | -80888184/3125 (Pauli) | SQ16-4S-v2 | ready |
+
+## HUB33-GAUGE-v4 — original improved Hubbard finite lower certificates (Dec 24)
+
+Complete [fixed and joint weighted 3×3 gauge proofs, combined standalone v4, exact transfer and negative screens](https://github.com/jjoshua2/open-problems/tree/5ae3cd298cc6b08b7ebcc814c0596cb1c4c3a181/research/certified-hubbard-gauge-v4). Independent combined NumPy replay returned exact interval [−2300621/2400000,−160913/250000] for the LTS 8×8 U/t=8 28+28 benchmark. The lower side improves our prior −2320639/2400000 by 10009/1200000; the upper stays unchanged. Eleven D4-balanced spin-scalar pair operators (density, spin exchange, hopping, pair hopping) cancel exactly over translations including signed antiperiodic seams; positivity across all 125 blocks verified. Independent transfer replay checked 51 exact instance geometries; 50 exceed our HUB33 line, 47 choose joint and 3 fixed. Half filling floor −55207/75000 (+0.02283/site). Stronger provisional external #346726 lower and #349888 upper still need independent comparison and are not represented as achieved here. Historical rows preserved; use maximum applicable proof.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_5_8 | -662321/480000 = -1.379835416667 t | -662321/30000 | HUB33-GF | ED calibration |
+| Hubbard/square_16_P_7_8 | -2300621/2400000 = -0.958592083333 t | -2300621/150000 | HUB33-GJ | ED calibration |
+| Hubbard/square_16_P_8_8 | -55207/75000 = -0.736093333333 t | -110414/9375 | HUB33-GJ | ED calibration |
+| Hubbard/square_36_P_18_8 | -55207/75000 = -0.736093333333 t | -165621/6250 | HUB33-GJ | ready |
+| Hubbard/square_64_P_25_8 | -716687/640000 = -1.119823437500 t | -716687/10000 | HUB33-GF | ready |
+| Hubbard/square_64_P_28_8 | -2300621/2400000 = -0.958592083333 t | -2300621/37500 | HUB33-GJ | ready |
+| Hubbard/square_64_P_32_8 | -55207/75000 = -0.736093333333 t | -441656/9375 | HUB33-GJ | ready |
+| Hubbard/square_100_P_50_8 | -55207/75000 = -0.736093333333 t | -55207/750 | HUB33-GJ | ready |
+| Hubbard/square_144_P_63_8 | -2300621/2400000 = -0.958592083333 t | -6901863/50000 | HUB33-GJ | ready |
+| Hubbard/square_144_P_72_8 | -55207/75000 = -0.736093333333 t | -331242/3125 | HUB33-GJ | ready |
+| Hubbard/square_196_P_98_8 | -55207/75000 = -0.736093333333 t | -2705143/18750 | HUB33-GJ | ready |
+| Hubbard/square_256_P_106_8 | -6667647/6400000 = -1.041819843750 t | -6667647/25000 | HUB33-GF | ready |
+| Hubbard/square_256_P_108_8 | -9736481/9600000 = -1.014216770833 t | -9736481/37500 | HUB33-GJ | ready |
+| Hubbard/square_256_P_109_8 | -38411927/38400000 = -1.000310598958 t | -38411927/150000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_110_8 | -3787793/3840000 = -0.986404427083 t | -3787793/15000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_111_8 | -37343933/38400000 = -0.972498255208 t | -37343933/150000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_112_8 | -2300621/2400000 = -0.958592083333 t | -2300621/9375 | HUB33-GJ | ready |
+| Hubbard/square_256_P_113_8 | -36275939/38400000 = -0.944685911458 t | -36275939/150000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_114_8 | -17870971/19200000 = -0.930779739583 t | -17870971/75000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_115_8 | -7041589/7680000 = -0.916873567708 t | -7041589/30000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_116_8 | -8668487/9600000 = -0.902967395833 t | -8668487/37500 | HUB33-GJ | ready |
+| Hubbard/square_256_P_117_8 | -34139951/38400000 = -0.889061223958 t | -34139951/150000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_118_8 | -16802977/19200000 = -0.875155052083 t | -16802977/75000 | HUB33-GJ | ready |
+| Hubbard/square_256_P_120_8 | -813449/960000 = -0.847342708333 t | -813449/3750 | HUB33-GJ | ready |
+| Hubbard/square_256_P_128_8 | -55207/75000 = -0.736093333333 t | -1766624/9375 | HUB33-GJ | ready |
+| Hubbard/square_1024_P_448_8 | -2300621/2400000 = -0.958592083333 t | -9202484/9375 | HUB33-GJ | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -2300621/2400000 = -0.958592083333 t | -2300621/12500 | HUB33-GJ | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -2300621/2400000 = -0.958592083333 t | -16104347/75000 | HUB33-GJ | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -2300621/2400000 = -0.958592083333 t | -4601242/9375 | HUB33-GJ | ready |
+| Hubbard/rectangular-4x12_48_P_21_8 | -2300621/2400000 = -0.958592083333 t | -2300621/50000 | HUB33-GJ | ready |
+| Hubbard/rectangular-4x16_64_P_28_8 | -2300621/2400000 = -0.958592083333 t | -2300621/37500 | HUB33-GJ | ready |
+| Hubbard/rectangular-4x8_32_P_14_8 | -2300621/2400000 = -0.958592083333 t | -2300621/75000 | HUB33-GJ | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -2300621/2400000 = -0.958592083333 t | -2300621/25000 | HUB33-GJ | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -2300621/2400000 = -0.958592083333 t | -2300621/12500 | HUB33-GJ | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -123931/120000 = -1.032758333333 t | -371793/1250 | HUB33-GJ | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -2300621/2400000 = -0.958592083333 t | -6901863/25000 | HUB33-GJ | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -1061311/1200000 = -0.884425833333 t | -3183933/12500 | HUB33-GJ | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -2300621/2400000 = -0.958592083333 t | -2300621/6250 | HUB33-GJ | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -2300621/2400000 = -0.958592083333 t | -2300621/18750 | HUB33-GJ | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -2300621/2400000 = -0.958592083333 t | -2300621/12500 | HUB33-GJ | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -2300621/2400000 = -0.958592083333 t | -2300621/9375 | HUB33-GJ | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -1061311/1200000 = -0.884425833333 t | -1061311/3125 | HUB33-GJ | ready |
+| Hubbard/square_16_PA_8_8 | -55207/75000 = -0.736093333333 t | -110414/9375 | HUB33-GJ | ready |
+| Hubbard/square_36_PA_18_8 | -55207/75000 = -0.736093333333 t | -165621/6250 | HUB33-GJ | ready |
+| Hubbard/square_64_PA_32_8 | -55207/75000 = -0.736093333333 t | -441656/9375 | HUB33-GJ | ready |
+| Hubbard/square_100_PA_50_8 | -55207/75000 = -0.736093333333 t | -55207/750 | HUB33-GJ | ready |
+| Hubbard/square_144_PA_72_8 | -55207/75000 = -0.736093333333 t | -331242/3125 | HUB33-GJ | ready |
+| Hubbard/square_196_PA_98_8 | -55207/75000 = -0.736093333333 t | -2705143/18750 | HUB33-GJ | ready |
+| Hubbard/square_256_PA_128_8 | -55207/75000 = -0.736093333333 t | -1766624/9375 | HUB33-GJ | ready |
+| Hubbard/square_256_PA_107_8 | -39479921/38400000 = -1.028122942708 t | -39479921/150000 | HUB33-GJ | ready |
