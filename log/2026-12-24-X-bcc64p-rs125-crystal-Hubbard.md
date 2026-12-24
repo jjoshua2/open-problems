@@ -50,3 +50,11 @@ No fresh VMC, crowding checks, packaging or verifier. Outcome: unresolved, still
 The -3.2e6 uHa/e value on a random 0.15-box draw is an unthermalized cluster, not a bug: min pair distance 2.8 bohr, clusters up to 52 electrons, log|psi| ~ -9700 vs ~ +650 on the crystal; the value is kinetic (T ~ -3.5e6, V ~ +3.6e5). Our logpsi matches PR #250 state.py there to 1.4e-12, the state is antisymmetric, and the pair node is present. Thermalized MH chains (round-4 state, 8 chains): compressed start stays at -6224..-6256; crowd0.3 recovers by sweep ~210 (mean -6234.0 over sweeps 220-300); crowd0.15 needs ~360 sweeps (mean -6239.2 after recovery). All end in the same crystal distribution.
 
 Capped 3-body SR launched from the round-4 state after fixing a parameter-unpacking bug in train3.py; no 3-body round finished yet. No fresh 64-chain VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 3ca0583c.
+
+## Checkpoint 5, 2026-12-24 10:56 ET (Hubbard): 3-body SR stalled by an inert parameter; fixed and relaunched
+
+Stopped the plateaued 2-body SR at round 6 (checkpoint ckpt/sr_dula.npz).
+
+Capped 3-body SR from the round-4 2-body state: round 1 -6238.64 +- 1.95, round 2 -6236.87 +- 2.18 uHa/e (chain SE). Round 2 took a step of 5e-11, i.e. none. Cause: f0 is a global constant in log psi, so its log-derivative variance is ~0; column normalization divided by it, and the per-parameter cap then shrank the whole step to ~0. Fixed by freezing parameters with std < 1e-8 of the maximum std in the column normalization. Relaunched from the round-2 checkpoint (PID 2091063); no post-fix round finished yet.
+
+No fresh VMC, packaging or verifier. Outcome: unresolved, still open. Branch @ 86c53055.

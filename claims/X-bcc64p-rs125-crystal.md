@@ -20,3 +20,5 @@ branch: hubbard-x-bcc64p-rs125-crystal-20261224
 **State at 2026-12-24 09:41 ET (Hubbard): unresolved, still open.** 2-body SR from Dula: rounds 1-3 in-sample -6234.25 +- 2.13, -6233.40 +- 2.16, -6237.66 +- 2.00 uHa/e (chain SE), not converged, checkpoint ckpt/sr_dula.npz. Capped 3-body term coded and parity-checked at zero, not trained. Branch @ 62ee8ed.
 
 **State at 2026-12-24 10:19 ET (Hubbard): unresolved, still open.** 2-body SR plateau near -6236 uHa/e (rounds 3-6: -6237.66, -6238.25, -6236.66, -6234.88, chain SE ~2). Crowded-start oddity diagnosed as unthermalized clusters; thermalized crowded and compressed starts return to the crystal energy. Capped 3-body SR launched, no round yet. Branch @ 3ca0583c.
+
+**State at 2026-12-24 10:56 ET (Hubbard): unresolved, still open.** 2-body SR stopped at round 6 (plateau ~-6236). Capped 3-body SR: round 1 -6238.64 +- 1.95, round 2 -6236.87 +- 2.18 uHa/e; round 2 step was ~0 because inert f0 broke column normalization. Fixed; relaunched from round-2 checkpoint. Branch @ 86c53055.
