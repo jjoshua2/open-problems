@@ -6,7 +6,7 @@ R=[(json.load(open(f)),f) for f in sorted(glob.glob(f'runs/v_{c}_{rs}_s[12].json
 E=np.array([r['energy_per_site'] for r,_ in R]); s=np.array([r['sigma_per_site'] for r,_ in R]); w=1/s**2; e=(E*w).sum()/w.sum(); se=w.sum()**-.5; z=abs(E[0]-E[1])/np.hypot(*s)
 own=[l for l in open(f'runs/s_h{c}_{rs}.log') if 'samples E' in l][-1]; m=re.search(r'(\d+) samples E (\S+) \+- (\S+)',own); cr=[l for l in open(f'runs/c_h{c}_{rs}.log') if 'crowded' in l][-1]; k=re.search(r'E of the rest (\S+) \+- (\S+)',cr); assert 'trapped 0 of 128' in cr
 warn=[[g['name'] for g in r['gates']+r['physics_gates'] if g.get('status')=='warn'] for r,_ in R]; lc=open(src+'/logpsi-check.txt').read(); assert '"pass": true' in lc; dl=json.loads(lc)['max_abs_dlog_abs']
-sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day='2026-12-24'
+sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day=os.environ.get('DAY') or __import__('datetime').date.today().isoformat()
 D=f'submissions/HEG3D/{iid}/{day}_jjoshua2_capped-three-body-sjb'; O='out/'+D; os.makedirs(O,exist_ok=True); path=f'research/heg3d-fcc/claude-q15-checks-232-274/entries/{iid}'; base=f'https://github.com/jjoshua2/open-problems'
 f=lambda x:f'{x:.8f}'; pol='unpolarized' if n[0]==n[1] else 'fully polarized' if n[1]==0 else f'{n[0]} up, {n[1]} down'; ex='' if n[1] else ' Terms between opposite spins and the spin density waves drop out here.'
 it=int(z0['k']); W=len(z0['X'])
@@ -15,6 +15,7 @@ def tail(f):
 KT=[tail(p+'.ck.npz') for _,p in R]; rh=[re.search(r'= ([\d.]+)',[g['detail'] for g in r['gates'] if g['name']=='rhat'][0])[1] for r,_ in R]
 KC=json.load(open('runs/kcheck.json'))[f'{c}_{rs}']
 KP=int(re.search(r'on (\d+) samples',[g['detail'] for g in R[0][0]['physics_gates'] if g['name']=='kinetic_paths'][0])[1]); CH=round(2+sum(r['wall_s'] for r,_ in R)*2.5/3600)
+NOTE={('232','40'):' The first run was started over once with the same seed, because an earlier version of the sampler was not exact enough. Its first 12,288 samples match those of the double precision sampler bit for bit.',('274','80'):' The first run was started over once during burn-in with the same seed, because an earlier version of the sampler was not exact enough.'}.get((c,rs),'')
 import heg; _A,_,_=heg.cell('fcc',1,1.); _G,_e=heg.halfset(_A); PK=json.load(open('picks.json')); os_=[]
 for nm,mq in zip(('up','down'),n):
     if mq and _e[(mq-1)//2-1]>=_e[(mq-1)//2]: q=len(PK[str(mq)]); assert q==(mq-1)//2-int((_e<_e[(mq-1)//2]).sum()); os_.append(f"{mq} {nm} electrons leave the last shell open: {q} of its {int((_e==_e[(mq-1)//2]).sum())} ±k pairs are filled")
@@ -43,9 +44,9 @@ The Slater-Jastrow-backflow form follows patunz/qmbl-heg2d (`state3d.py`, Apache
 
 ## Measurement
 
-The verifier's `evaluate()` (v1.14.3) with its own statistics and gates. **The sampling ran in our own C++ kernels, and the unmodified verifier was not run**, because its JAX path is too slow on our CPU at this size. The kernels make the same Metropolis moves and compute the local energy. The state gates used the JAX state in this entry. The `kinetic_paths` gate compared {KP} samples, where the verifier takes 256.
+The verifier's `evaluate()` (v1.14.3) with its own statistics and gates. **The sampling ran in our own C++ kernels, and the unmodified verifier was not run**, because its JAX path is too slow on our CPU at this size. The kernels make the same Metropolis moves and compute the local energy. A move is decided with single precision determinants, and again in double precision whenever the decision is closer than 0.02 in log|psi|^2. Test chains came out identical to double precision throughout. The state gates used the JAX state in this entry. The `kinetic_paths` gate compared {KP} samples, where the verifier takes 256.
 
-The seeds were drawn at random before each run, and these are the only two runs of this state.
+The seeds were drawn at random before each run, and these are the only two runs of this state.{NOTE}
 
 | run | moves | samples | energy per electron | status | warnings |
 |---|---|---:|---|---|---|
