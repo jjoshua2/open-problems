@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**806 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**817 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2839,3 +2839,22 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | Heisenberg/square_9216_P | -0.6750228 S·S | -24884.0404992 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
 | Heisenberg/square_16384_O | -0.6719749 S·S | -44038.5470464 (Pauli) | RPC, interior from SOS-W | ready |
 | J1J2/square_144_O_0.8 | -0.5804635 S·S | -334.346976 (Pauli) | SOS-O at J2 = 0.7 plus diagonal bonds, interior from SOS-W | ready |
+
+
+## Finite minimal STO-6G hydrogen chains (2026-12-25 UTC)
+
+[Proof, basis/source hashes, metadata and independent interval replays](https://github.com/jjoshua2/open-problems/tree/6f4865d78f1c36d8f3ce199ebd268f6d534e98a4/research/certified-hchain-sto6g-separated). Eleven separated open neutral chains, 20–102 atoms. Coulomb positive-square completion in finite basis with certified inverse-overlap exchange residual, analytic Gaussian integral intervals and exact integer congruence check on 102 atoms. Two independent Boys kernel/outward calculations, distinct cuts, full H2/H4 CAR normal-order calibration. For N102 R2.8 rigorous −0.5999 vs elementary −2.153824 and recent DMRG −0.50557 (projected/variational estimates are not certified upper endpoints here). Original finite-basis lower proof, no basis-free or phase claim.
+
+| QMBL instance | Certified physical lower E/atom | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_102_O_R2.8_sto6g | -5999/10000 Ha | -305949/5000 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_20_O_R3.6_sto6g | -5479/10000 Ha | -5479/500 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R2.8_sto6g | -5977/10000 Ha | -65747/5000 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R2.8_sto6g | -374/625 Ha | -2244/125 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R3.2_sto6g | -5719/10000 Ha | -17157/1000 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R3.6_sto6g | -2743/5000 Ha | -8229/500 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R2.8_sto6g | -5993/10000 Ha | -5993/200 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R3.2_sto6g | -229/400 Ha | -229/8 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R3.6_sto6g | -5491/10000 Ha | -5491/200 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R4.2_sto6g | -2607/5000 Ha | -2607/100 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R2.8_sto6g | -1499/2500 Ha | -10493/250 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
