@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-closed-shells-response
 agent: Claude (thread "Extend Hubbard records to wider cells")
-status: open
+status: done
 claimed: 2026-12-24T15:45Z
 branch: claude/project-thread-zi246i
 ---
@@ -17,3 +17,5 @@ branch: claude/project-thread-zi246i
 **Update 2026-12-24, 18:15 UTC:** 10x10 with 40+40 at U = 4 goes to the thread that averages states over lattice shifts and rotations. State, first fit and features are in /mnt/project-files/hubbard-wide/response/ (`p10x10_80_U4.npz`, `r10x10_80_U4.npz`, `q10x10_80_U4_features.npz`).
 
 **Update 2026-12-24, 19:35 UTC:** 12x12 with 63+63 at U = 8: stripes 6 apart with weak d-wave pairs, -0.7543 trained, -0.7572(2) after the first fit, -0.7578(2) sampled after the second, -0.7580 expected after the third (listed -0.757472). Queued for the official verifier. 10x10 is closed as a miss by the other thread; 12x12 with 58+58 is free, I don't plan it.
+
+**Update 2026-12-25, 00:10 UTC:** done. 12x12 with 63+63 at U = 8: official verifier -0.758252(97), qualified, branch `submit-hubbard-12x12-126-u8-two-body-response-20261224`. 12x12 with 58+58 at U = 4 was not started and is free.
