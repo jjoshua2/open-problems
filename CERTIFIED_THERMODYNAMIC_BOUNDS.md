@@ -156,7 +156,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -510783873/1000000000 = -0.510783873 | [-2.18,-2.043135492] | -0.513442 |
-| Heisenberg/checkerboard_inf_S1 | -3279/2000 = -1.6395 | -1525839301/1000000000 = -1.525839301 | [-3279/500,-6.103357204] | -1.5339 |
+| Heisenberg/checkerboard_inf_S1 | -3279/2000 = -1.6395 | -305319811/200000000 = -1.526599055 | [-3279/500,-6.10639622] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -4043/2500 = -1.6172 | -11641813/7812500 = -1.490152064 | [-4043/625,-5.960608256] | -1.49 |
 
@@ -397,3 +397,6 @@ Eight substantive active lower endpoints above strengthened. Direct U8 at n=.5/.
 ### 25 Dec: exact 144-spin Shastry–Sutherland charge-block MPS upper refinement
 
 Actual g=.8,Jd=1 physical U=−107992383/250000000=−.431969532/site, raw ×4=−107992383/62500000=−1.727878128. Gain .001233383 over prior rigorous −.430736149, approximately 6.97% of its remaining gap to nominal −.44844 (not a rigorous comparator or numerical record). Three by three 4×4 139-column unnormalized magnetization-resolved blocks; exact integer tensors and inversion-even zero-magnetization state, repeated compatible 12×12 tile, all physical boundary exchange zero; independently verified 324 internal/36 allocated crossing bonds. Alternate physical bit-gather local operator matrices and exact reverse U(1) contraction all four norm/H self/flip integers identical. Existing lower −.4584783 remains. [Witness, exact author and independent audit, prior local basis credit and nonwins](research/certified-shastry-144-spin-charge-mps). Physical entanglement/ground-state constraints registered separately; no new phase claim.
+
+### Spin-1 checkerboard: optimize actual inversion-even projected Rayleigh
+Actual TDL same 240-spin 10×2 layout, χ40, 139 raw local columns with all 66 scalar pair responses. Exact U **−305319811/200000000 = −1.526599055** physical/site, raw −6.10639622. Same-shape previous exact −1.525839301 improved by .000759754/site. Actual geometry 656 internal/64 crossing, exact Mz=0 and even inversion mean zero local spins, repeated tile product crossing zero. Alternate little-endian exact local matrices and reverse charge contraction all four exact integers byte-identical. Nominal −1.5339 still lower; no claim surpassing it. Lower −1.6395 unchanged. [Witness, independent audit and matched numerical controls](research/certified-checkerboard-s1-even-mps).

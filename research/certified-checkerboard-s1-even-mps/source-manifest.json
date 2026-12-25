@@ -1,0 +1,110 @@
+{
+  "archive": "qmbl_checkerboard_s1_even_frozen.tar.gz",
+  "bytes": 2917533,
+  "sha256": "5bd592250196aa7776577e078dbf8e8c50fc56d49967d328ffa0b63b2acdc175",
+  "reconstruct": "Decode each armor individually in listed order, concatenate decoded parts",
+  "parts": [
+    {
+      "file": "part-00.b64",
+      "sha256": "96db53bb232fbe863e72c8c730bca3627375ccff0f33fc7970ff0e47894d21c2",
+      "armor": "83790e347a999d687075bee2de47ea9ca43e5449",
+      "length": 233336
+    },
+    {
+      "file": "part-01.b64",
+      "sha256": "00dc50787df3ae6e469e0679ef7cca35e51510900594fd164159c1a2ff6ad349",
+      "armor": "8240133282d69a0564d36f7d28f4ebc187ab3e58",
+      "length": 233336
+    },
+    {
+      "file": "part-02.b64",
+      "sha256": "cedfe2d416ebed2506c554e94259cf5799bca21b3f5c1049f200d00cf688fcd9",
+      "armor": "550ce6a5460f2a4c4617a6c8842ab9c6cf6aeb74",
+      "length": 233336
+    },
+    {
+      "file": "part-03.b64",
+      "sha256": "34b944a9ce425f706db86987e2a25ac70e36ed4ed91a20ca60754a7540745aee",
+      "armor": "34b22c2b65026db11ad81d18bcce004c73c53e02",
+      "length": 233336
+    },
+    {
+      "file": "part-04.b64",
+      "sha256": "d1d4ec6f8b7e334643d048ef8962fb61132b559d054fcb29ff83f9b18b68ae53",
+      "armor": "9a3db5b5e3034f4959917bccdc7dfc5e62865036",
+      "length": 233336
+    },
+    {
+      "file": "part-05.b64",
+      "sha256": "557aa2ca2b69d3a7cf4651de223a63a44aec50ba6b8902e86e59083997c8da47",
+      "armor": "7f193b346cc1b3d859162ed52b1ec66ca80c57e5",
+      "length": 233336
+    },
+    {
+      "file": "part-06.b64",
+      "sha256": "98f40ec745fd4aa88d806bb7b74ec1d2d9701144ded6af0f7870a721058eeb4e",
+      "armor": "1e441d8b44f6d61bd0a5d823ac9c53b879ac6f5a",
+      "length": 233336
+    },
+    {
+      "file": "part-07.b64",
+      "sha256": "6ea1943d652b95cb8b5b46fc8fe2f761766a543c8137ef5210bfbf1988f85b20",
+      "armor": "3d4506ce34b64c6e1898b1268ba68516888471ac",
+      "length": 233336
+    },
+    {
+      "file": "part-08.b64",
+      "sha256": "49a82d83c76ef61af0e8fbec5e317dde7f174e488899c381308e58ac4e2cb008",
+      "armor": "77a50a93dd157f46f9fc6148308ed2654f489df7",
+      "length": 233336
+    },
+    {
+      "file": "part-09.b64",
+      "sha256": "18df3e0d2685ac587d31f00b9c5bf6450140f2c5b28a23c77a0a3b5b97a7385c",
+      "armor": "28b66d2a6763bbbcc2facc2298ec53a204dccb2b",
+      "length": 233336
+    },
+    {
+      "file": "part-10.b64",
+      "sha256": "024ad9facf0fdb0ce2191d9400ebd7c2586bf679f2046f650769863d700c457b",
+      "armor": "fba3b17141edfc6a2bf1abec75515218f909e043",
+      "length": 233336
+    },
+    {
+      "file": "part-11.b64",
+      "sha256": "52d6e1b024ea0a5fbf98d9217b033b864803f9aa87b2b0ad4a975ff86137f478",
+      "armor": "4752dce941c29ed572d10b58c1aa5d7793ae6f13",
+      "length": 233336
+    },
+    {
+      "file": "part-12.b64",
+      "sha256": "d8b4c632cdf0c9f33f47c7775060a5726841fb42a9301fbf5b6d0d2a5fe87f4f",
+      "armor": "65dc28a9f6109866468fae4c6e9cdc25c8196dec",
+      "length": 233336
+    },
+    {
+      "file": "part-13.b64",
+      "sha256": "3278a03eb484cde9e95438429836de0fad518b51d0356f1e83a4b8a64c3b97ae",
+      "armor": "5d4c07dc9ec1b9c4d19200309d8096a81e52427c",
+      "length": 233336
+    },
+    {
+      "file": "part-14.b64",
+      "sha256": "661f880c51b0ba73ca3416a8e6d74c2e96363669d00dadb601c50be38869190c",
+      "armor": "93cb7c2c2f7a351e756a9beeedcaf9e6d89e07c8",
+      "length": 233336
+    },
+    {
+      "file": "part-15.b64",
+      "sha256": "652b1bc2fe549f6c82c359992d624489a065104a2df84a24defdeaf9002c1259",
+      "armor": "6f33d49fc7c98063078b558c48c914e2fd1d8d18",
+      "length": 233336
+    },
+    {
+      "file": "part-16.b64",
+      "sha256": "978c8b5f975b01cd99ed61fa4d827afcc175fd9d81ad88209e80028ff478dfc2",
+      "armor": "c992bb23a6a098a0088315a8cc5e25c27f2dfee0",
+      "length": 156712
+    }
+  ]
+}
