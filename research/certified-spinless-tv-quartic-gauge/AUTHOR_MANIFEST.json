@@ -1,0 +1,47 @@
+{
+  "type": "finite rigorous weighted 4x4 spinless CAR quartic translation-null lower",
+  "prior_registry": "45c8043c1b384d3465ca356ef92365fb34806ab0",
+  "actual_ids": [
+    "tV/square_64_P_32_1",
+    "tV/square_64_P_32_2",
+    "tV/square_64_P_32_4"
+  ],
+  "new_lower": {
+    "V1": "-51507572943109/100000000000000",
+    "V2": "-91807/300000",
+    "V4": "-849311/4800000"
+  },
+  "selected": [
+    "V1-fixed.json",
+    "V2-fixed.json",
+    "V4-fixed.json"
+  ],
+  "history": [
+    "V2-intermediate.json"
+  ],
+  "files": {
+    "verify.py": "e272eebe086eee02d0302593546ef51c4a8c5d24",
+    "V1-fixed.json": "8f422018c3658dcfcc9985567c3cce64ec7e43c0",
+    "V2-intermediate.json": "88f099093cc0d27cae83a1aba35951e55bb6d2f0",
+    "V2-fixed.json": "d2daba68dbd6ac7fba3485423eec03b03606988c",
+    "V4-initial.json": "8e92190fbc2eb1fa5ced978ab3ab00e1b79c713c",
+    "exact-results.json": "0c20cd484818c70730ccd6bf0c66c7c1e3a46ba1",
+    "screen-initial.py": "20a177685b4be05a479ac9b18f9ad71d7faaf224",
+    "screen-refined.py": "b5ac1cfccff4b9daa5d025fcdc04534ab588956a",
+    "screen-fresh-check.py": "23dc0d0dbaf0e718cefb93b0fc2d328c76c1253f",
+    "screen-fresh.log": "b32a5bfd5c2a8a7775c6e94e7a1260378b203b2a",
+    "slater-threshold.py": "d641c2327ad3f22e2ca3097aa4ffbb1af8b7bec6",
+    "slater-alt.py": "5f1323e2a9a4a0139fcb990c132ccaafb29823e9",
+    "slater-trials.json": "755a4c309e1fc147fe98e7e3e2ed4519f5c904c0",
+    "slater-alt.log": "c231a44cbed6c79133b5aec57c2ec3ca49d0cafc",
+    "slater-numerical.log": "5bc35e15c14146cb857a85f9ee91aa32443418a2",
+    "transfer.py": "ba0eafe72687daf8d93312dd945b89c744c39da0",
+    "transfer.log": "77fd90016258396e7250b2e00c4a67af5db4d2b5",
+    "V4-fixed.json": "8e92190fbc2eb1fa5ced978ab3ab00e1b79c713c",
+    "README.md": "b7da4262228cb0c66b73b874507c0a080a2a53c6",
+    "screen-summary.log": "b9b0a25caac0878a5a771b82174c0cbb211a1ea6",
+    "fixed-replay.log": "3b834fcb202eaf75e713b5178ef5d0d8e69a36dc"
+  },
+  "scope": "finite only; off-catalog finite same geometry V>=2.55 ground positive M2 via exact Slater and new V2 anchor; V4 finite canonical T<=.155; no TDL",
+  "replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B verify.py < V1-fixed.json (likewise V2/V4)"
+}

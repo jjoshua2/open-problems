@@ -1,0 +1,36 @@
+source {'Nf': 32, 'V': 4}
+independent exact global support coefficients 7360 sum zero all 4-mode gauges
+sector 0 (1, 1) 1 strict residual 80530520975
+sector 1 (-1, -1) 4 strict residual 80491225905
+sector 1 (-1, 1) 4 strict residual 80490594310
+sector 1 (1, -1) 4 strict residual 80497736376
+sector 1 (1, 1) 4 strict residual 80497736376
+sector 2 (-1, -1) 32 strict residual 19988600919
+sector 2 (-1, 1) 32 strict residual 19995657536
+sector 2 (1, -1) 32 strict residual 20002592803
+sector 2 (1, 1) 24 strict residual 20015659190
+sector 3 (-1, -1) 140 strict residual 19448219644
+sector 3 (-1, 1) 140 strict residual 19388435723
+sector 3 (1, -1) 140 strict residual 19465435840
+sector 3 (1, 1) 140 strict residual 19431188561
+sector 4 (-1, -1) 448 strict residual 17915326000
+sector 4 (-1, 1) 448 strict residual 17858252661
+sector 4 (1, -1) 448 strict residual 17871782997
+sector 4 (1, 1) 476 strict residual 17788346421
+sector 5 (-1, -1) 1092 strict residual 14193407430
+sector 5 (-1, 1) 1092 strict residual 14134141879
+sector 5 (1, -1) 1092 strict residual 14156102847
+sector 5 (1, 1) 1092 strict residual 14140532577
+sector 6 (-1, -1) 2016 strict residual 9463912778
+sector 6 (-1, 1) 2016 strict residual 9300569456
+sector 6 (1, -1) 2016 strict residual 9192574989
+sector 6 (1, 1) 1960 strict residual 9675301251
+sector 7 (-1, -1) 2860 strict residual 4912555108
+sector 7 (-1, 1) 2860 strict residual 4876377707
+sector 7 (1, -1) 2860 strict residual 4853889624
+sector 7 (1, 1) 2860 strict residual 4850922933
+sector 8 (-1, -1) 3200 strict residual 2823437771
+sector 8 (-1, 1) 3200 strict residual 2818309565
+sector 8 (1, -1) 3200 strict residual 3076894534
+sector 8 (1, 1) 3270 strict residual 2662689186
+PASS 4 V4-fixed.json 33 sectors -849311/4800000 time 25.545425444997818

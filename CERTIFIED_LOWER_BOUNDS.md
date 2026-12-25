@@ -7097,3 +7097,14 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2 | -1792109/3840000 t/site | -1792109/120000 | TJ-TILT32-SIGNED | ready; strict improved exact lower, independently verified |
 | tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2 | -10840933/19200000 t/site | -10840933/600000 | TJ-TILT32-SIGNED | ready; strict improved exact lower, independently verified |
 | tJ/square_32_P_h4_J0.3_tp0.3_tpp-0.2 | -7266533/9600000 t/site | -7266533/300000 | TJ-TILT32-SIGNED | ready; strict improved exact lower, independently verified |
+
+## Exact finite spinless t–V translation-null four-mode lower improvements
+
+[Author rigorous_screening proof and independent audit](research/certified-spinless-tv-quartic-gauge/INDEPENDENT_AUDIT.md). Actual fixed 32 spinless fermions, 8×8 periodic square t=1, unshifted nearest-neighbor density coupling V=1/2/4. Independent Jordan-Wigner CAR interval sign, signed PH/reflections, all translated quartic zero-sum support coefficients and 99 exact PSD parity checks; historical V2 intermediate separately checked all33 blocks. All three strict active improvements, unchanged instance count. Previous pair/kinetic gauges and attribution retained. New physical finite ground and canonical/GC constraints separately recorded; no phase or official acceptance claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_1 | -51507572943109/100000000000000 t/site | -51507572943109/1562500000000 | TV-QUARTIC-NULL-4X4 | ready; strict improved exact lower, independently verified |
+| tV/square_64_P_32_2 | -247741/800000 t/site | -247741/12500 | TV-QUARTIC-NULL-4X4 | ready; independently verified strict intermediate, superseded below |
+| tV/square_64_P_32_2 | -91807/300000 t/site | -183614/9375 | TV-QUARTIC-NULL-4X4 | ready; strict improved exact lower, independently verified |
+| tV/square_64_P_32_4 | -849311/4800000 t/site | -849311/75000 | TV-QUARTIC-NULL-4X4 | ready; strict improved exact lower, independently verified |
