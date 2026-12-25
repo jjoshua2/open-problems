@@ -167,8 +167,8 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
-| J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.423022120 | [-1.8239274,-1.69208848] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
-| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.413004791 | [-1.8092,-1.652019164] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
+| J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.426719952 | [-1.8239274,-1.706879808] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
+| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.416295983 | [-1.8092,-1.665183932] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
 
 Weighted hex-star operator gauge, exact 924-dimensional Sz0 decomposition, four PSD blocks; explicit periodic product of 18-spin three-hexagon blocks with exact rational coefficients, zero site magnetization and all 21 NN and 30 NNN internal bonds. Crossblock energies exactly zero. Full independent exact operator/tiling/energy replay and root all four endpoints; published extrapolated estimates lie within intervals, upper candidates are 3.38% and 2.94% higher, not new numerical bests. No phase inference. [Proof and independent audit](research/certified-honeycomb-j1j2-tdl).
 
@@ -360,3 +360,6 @@ Both spins exact independently verified, 313 rank-one terms over twelve 12-spin 
 
 ### 25 Dec 11:43 ET: affine Fermi-projector momentum prices
 Four stronger TDL lower bounds independently verified: U4/U8 n=.3 -.934011917/-.933728410, U4/U8 n=.5 -1.284844294/-1.281508431. 25 exact sector PSDs, directed integration, independent 300 finite residual identities; all earlier proofs and nonwins preserved. [Proof and exact alternate audit](research/certified-hubbard-affine-projector-price). Crossed-ruby spin½ 36-spin compact seam Krylov certificate -.492655827 independently verified, lower than prior24 but dominated by now verified144, [intermediate and nonwins](research/certified-crossedruby-36-spin-response-intermediate). No phase claims.
+
+### 25 Dec 11:44 ET: 72-spin honeycomb J1J2 upper refinement
+At J2=.25/.3, exact uppers -.426719952/-.416295983, independent alternate integer CRT and geometry agree. Existing lower floors retained. Improved margins over sharp arbitrary ≤3-producible class optimum -.375, establishes depth≥4, not a particular phase. [Proof and independent audit](research/certified-honeycomb-j1j2-72spin-and-trimer-exclusion). QMBL #72 144-spin update readback verified open 11:42 ET, raw -1.974160964; prior 24-spin preserved, pending scoring.
