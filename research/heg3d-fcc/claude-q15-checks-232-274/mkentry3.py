@@ -26,6 +26,9 @@ if os.path.exists(f'runs/x_h{c}_{rs}.log'):
 for r,_ in R:
     for g in r['gates']:
         if g['name']=='thermalisation' and g.get('status')=='warn': q=re.search(r'Geweke z (\S+), halves z (\S+), MSER cut (\S+)% \(z (\S+)\)',g['detail']); XT+=f"- The thermalisation warning of seed {r['seed']}: the verifier's test would drop the first {q[3]}% of the run. The mean energy of that part differs from the rest by {abs(float(q[4]))} standard errors, so nothing was dropped. The first and second halves differ by {q[2].lstrip('+-')} standard errors.\n"
+for r,_ in R:
+    for g in r['gates']:
+        if g['name']=='tails' and g.get('status')=='warn': o=[re.search(r'tail index ([\d.]+)',h['detail'])[1] for x,_ in R if x is not r for h in x['gates'] if h['name']=='tails'][0]; XT+=f"- The tails warning of seed {r['seed']}: the local energy has a Hill tail index of {re.search(r'tail index ([0-9.]+)',g['detail'])[1]}. The verifier warns below 3, and the error bar would be unreliable below 2. The other run has {o}.\n"
 wtxt='; '.join(f"seed {r['seed']}: {', '.join(x) if x else 'none'}" for (r,_),x in zip(R,warn))
 open(O+'/README.md','w').write(f'''# Capped three-body Slater-Jastrow-backflow state on HEG3D/{iid}
 
