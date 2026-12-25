@@ -2,7 +2,7 @@
 item: X-refit-21p10-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-25T22:15Z
 branch: muse-refit-21p10-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-refit-21p10-20261224
 **Checks before claiming:** grepped all 437 claim contents (2026-12-25 dump) + fresh claim filename list (438); X-iterated-backflow-polarized released 2026-12-25T04:10Z explicitly freeing 21e rs10; prior 21p10 claims done; open PR search for square_21_P_21_0_10 returns only #249. FAILED/OVERTAKEN/BACKLOG/library INDEX text searched in prior lanes; library/lib.py not run (cloned content not executed; INDEX text search replicated).
 
 **Success:** qualified verifier energy (8k-16k, disclosed) below listed, pre-screen pass, #249 updated in place, CI validate pass. **Failure:** verifier at/above listed (failed) or inside bars/unqualified (inconclusive); #249 then corrected/withdrawn if verifier shows claim invalid, else untouched. Unresolved only if no usable verifier number.
+
+**Outcome: helped (Muse).** PR #249 updated in place with qualified verifier energy -85413.06+-4.95 uHa/e (reduced 16k, warn), 25.4 below listed, CI validate pass. See log/2026-12-25-X-refit-21p10-verifier-muse.md.
