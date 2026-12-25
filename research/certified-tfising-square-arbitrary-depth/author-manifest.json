@@ -1,0 +1,39 @@
+{
+  "kind": "candidate exact square TFIsing depth5",
+  "status": "author checked; independent audit pending",
+  "official_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "93bb663d5b43d8441eba2ed2144d3f7db262097e",
+    "certify.py": "261db980f4cd1601c8f0176d0519cfeba6235bac",
+    "data.json": "ded5dbb7883cc33820ca9f9b14b08adb37b0b218",
+    "verify.py": "a4e8668a96e4d5b14f59c4fec0dc8dc58dbf2ebd",
+    "verify.log": "7639b356a019a27b8aafe8c702fc6462b1ea9c6d",
+    "sources.json": "7686b3d9e5714da848d0926a654aa9986fc61445",
+    "registry-comparators.txt": "ca7bc6f53f90d9c6342e2bbc3e538f72b9fbac34"
+  },
+  "claims": [
+    {
+      "id": "TFIsing/square_64_P_3.05",
+      "L": "-613/192",
+      "U": "-1421755065710807171312313/444444529888892995562500",
+      "Tmax": "1/125",
+      "depth": 5
+    },
+    {
+      "id": "TFIsing/square_256_P_3.05",
+      "L": "-613/192",
+      "U": "-1421755065710807171312313/444444529888892995562500",
+      "Tmax": "1/125",
+      "depth": 5
+    },
+    {
+      "id": "TFIsing/square_inf_3.04438",
+      "L": "-1912387/600000",
+      "U": "-79859879179643034819487716919/25000023644355590552869225000",
+      "Tmax": "1/100",
+      "depth": 5,
+      "scope": "compatible periodic torus sequence and depth class energy-density closure"
+    }
+  ],
+  "limitations": "state-class only, no new numerical ground-energy record, no critical/phase/TDL order or true entanglement transition claim"
+}
