@@ -12,7 +12,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 
 **What I tried:** Two runs of the official verifier (v1.14.3) at the full 65,536-sample budget on each entry's own unchanged code and weights, with two random seeds drawn before the runs, then `combine`. CPU only. A C++ kernel replaces the two slow inner loops, log|psi| in the moves and the kinetic energy ([library page](../library/code/heg-fast-verifier-kernels.md)). It gives the unmodified verifier's result to every printed digit on the three runs where both exist. Random numbers, Coulomb energy, statistics and gates are the verifier's.
 
-**Result:** 38 entries have both runs, and 36 of them pass. Energies in µHa per electron.
+**Result:** 39 entries have both runs, and 37 of them pass. Energies in µHa per electron.
 
 | Entry | System | Stated in the entry | Evidence before | Two full runs, combined | Shift (sigma) | Seeds differ by (sigma) | Largest R-hat | Below the listed value by | Passes | Crowded starts |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -47,6 +47,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 | [#98](https://github.com/quantum-many-body-leaderboard/open-problems/pull/98) | 2D 74, rs 20 | -46295.52 ± 0.67 | two full verifier runs by us that disagree: **-46294.0 ± 0.8** | **-46293.70 ± 0.79** | +1.8 | 3.1 | 1.0226 | 448.7 ± 5.1 | NO | to do |
 | [#95](https://github.com/quantum-many-body-leaderboard/open-problems/pull/95) | 2D 74, rs 30 | -31907.45 ± 0.23 | not listed | **-31907.46 ± 0.49** | -0.0 | 0.3 | 1.0281 | 245.5 ± 4.0 | yes | some stay, negligible weight |
 | [#21](https://github.com/quantum-many-body-leaderboard/open-problems/pull/21) | 2D 74, rs 50 | -19751.44 ± 1.74 | two full verifier runs by us, both passed: **-19756.5 ± 0.4** | **-19756.50 ± 0.38** | -2.8 | 0.1 | 1.0350 | 106.0 ± 2.5 | yes | some stay, negligible weight |
+| [#63](https://github.com/quantum-many-body-leaderboard/open-problems/pull/63) | 2D 113 polarized, rs 10 | -84579.29 ± 1.77 | our own sampling, no verifier run | **-84577.81 ± 0.96** | +0.7 | 0.8 | 1.0074 | 612.8 ± 20.0 | yes | to do |
 | [#141](https://github.com/quantum-many-body-leaderboard/open-problems/pull/141) | 2D 114, rs 30 | -31893.81 ± 0.43 | two full verifier runs by us, both passed: **-31894.8 ± 0.4** | **-31894.84 ± 0.41** | -1.8 | 1.9 | 1.0336 | 248.3 ± 4.0 | yes | some stay, negligible weight |
 | [#148](https://github.com/quantum-many-body-leaderboard/open-problems/pull/148) | 3D bcc 64, rs 80 | -9421.65 ± 1.42 | two full verifier runs by us, both passed: **-9422.1 ± 0.2** | **-9422.07 ± 0.21** | -0.3 | 0.8 | 1.0380 | 22.8 ± 0.4 | yes | clear |
 | [#149](https://github.com/quantum-many-body-leaderboard/open-problems/pull/149) | 3D bcc 64, rs 90 | -8462.01 ± 0.93 | two full verifier runs by us, both passed: **-8461.7 ± 0.1** | **-8461.66 ± 0.15** | +0.4 | 1.1 | 1.0304 | 12.9 ± 0.2 | yes | some stay, negligible weight |
@@ -68,7 +69,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/17
 - **Crowded starts, entries not in the table yet:** no hidden weight in #121, #127, #128, #158, #94, #97, #111, #113, #132, #18, #20, #22, #26, #57, #78, #114, #152, #137, #181, #177. Hidden weight in: none.
 - Scorecards are in `data/Q-04-<cell>/`.
 
-**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #39 (rhat); #16 (rhat); #45 (tails); #41 (rhat, tails); #42 (rhat, tails); #15 (modes, rhat); #53 (tails); #40 (rhat); #17 (rhat); #48 (modes, rhat, tails); #43 (modes, rhat, tails); #54 (tails); #133 (modes, rhat); #115 (modes, rhat, tails); #74 (modes, rhat, tails); #19 (modes, rhat); #116 (rhat); #151 (modes, rhat); #98 (modes, rhat, tails); #95 (modes, rhat, tails); #21 (modes, rhat); #141 (modes, rhat); #148 (modes, rhat); #149 (modes, rhat); #156 (modes, rhat); #159 (modes, rhat); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
+**Checks that failed or were skipped:** Gates that warned: #38 (rhat); #39 (rhat); #16 (rhat); #45 (tails); #41 (rhat, tails); #42 (rhat, tails); #15 (modes, rhat); #53 (tails); #40 (rhat); #17 (rhat); #48 (modes, rhat, tails); #43 (modes, rhat, tails); #54 (tails); #133 (modes, rhat); #115 (modes, rhat, tails); #74 (modes, rhat, tails); #19 (modes, rhat); #116 (rhat); #151 (modes, rhat); #98 (modes, rhat, tails); #95 (modes, rhat, tails); #21 (modes, rhat); #63 (modes); #141 (modes, rhat); #148 (modes, rhat); #149 (modes, rhat); #156 (modes, rhat); #159 (modes, rhat); #52 (rhat). R-hat warns above 1.01 and fails above 1.05. The optional second sampler was not run. These are our own runs, not the official measurement.
 
 **Why it worked or failed, if known:** With 4,096 samples each of the 128 chains holds 32 samples, too few for the convergence check at these densities.
 
