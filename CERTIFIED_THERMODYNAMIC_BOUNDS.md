@@ -195,16 +195,16 @@ For fixed-nucleus neutral H2, D(R)=−1−E_ground(R) in Hartree total, prior au
 For fixed-nucleus neutral continuum H2, (D(R)=-1-E_0(R)), a degree-10 symmetric hydrogenic polynomial dipole response with 36 rational coefficients yields (L=2\langle p,q\rangle-\langle q,Aq\rangle) and exact squared residual (\|p-Aq\|^2\approx1.689642485\times10^{-8}). Using the previous verified asymptotic second-level gap at least 3/8, the actual symmetric molecular trial, controlled Coulomb tails and exchange, and Temple gives the outward rigorous bracket **6.499026704474 ≤ liminf R^6 D(R) ≤ limsup R^6 D(R) ≤ 6.499026749533**. Independent exact all-eleven-degree replays, gradient/Dirichlet and radial recurrence, operator domains, molecular minmax, tails, exchange, normalization and Temple passed. Width about 4.51×10^-8; contains known numerical H–H coefficient 6.49902670540583931313 (Yan et al., Phys. Rev. A 54, 2824 (1996), Table VI, DOI 10.1103/PhysRevA.54.2824). The prior numerical value has much more precision; no new discovery of inverse-sixth law, exact C6, proof of limit existence, or finite-R numerical claim. [Proof and independent audit](research/certified-h2-dipole-asymptotic). No new QMBL instance counted.
 
 
-## Square Holstein thermodynamic coherent-state variational upper certificates
+## Square Holstein thermodynamic all-phonon ground-energy intervals
 
 Actual spinful square lattice with t=ω=1 and U=0, unshifted density coupling, fixed density; energy in t/site (no extra raw factor). Explicit fixed-number Slater orbitals (rational Pythagorean spinors including staggered orbital mixing) and configuration-normalized coherent phonon displacements depending linearly on surrounding density. Exact Wick covariance, occupation-cell rational trig integrals, directed exponential and hopping overlap; independently replayed both upper bounds by distinct 76-bit directed integer interval arithmetic. These are genuine variational upper bounds, not extrapolated comparisons or a proof of phase order.
 
-| Actual QMBL TDL instance | Certified upper/site | Listed extrapolated estimate | Official source blob |
-|---|---:|---:|---|
-| Holstein/square_inf_e0.5_w1_g1 | -206418309/125000000 = -1.651346472 | -1.652 ± .001 | d2d9137ecdf9e813839c8e07e1b8183c47cb1217 |
-| Holstein/square_inf_e1_w1_g0.7 | -2177463579/1000000000 = -2.177463579 | -2.1725 ± .0001 | 923e294327d820f3c95c7bc5436d0ca5ef5432bf |
+| Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Listed extrapolated estimate | Official source blob |
+|---|---:|---:|---:|---|
+| Holstein/square_inf_e0.5_w1_g1 | -512508983/250000000 = -2.050035932 | -206418309/125000000 = -1.651346472 | -1.652 ± .001 | d2d9137ecdf9e813839c8e07e1b8183c47cb1217 |
+| Holstein/square_inf_e1_w1_g0.7 | -1544425419/625000000 = -2.4710806704 | -2177463579/1000000000 = -2.177463579 | -2.1725 ± .0001 | 923e294327d820f3c95c7bc5436d0ca5ef5432bf |
 
-Half-filled upper is 0.004963579/site below the listed VMC extrapolated central estimate, not a comparison to the unknown ground state; quarter upper is 0.000653528 above the extrapolated central estimate. [Exact source, proof and independent check](research/certified-square-holstein-tdl-upper). Lower certificates separately under review. The candidate staggered density amplitude is not proof of actual CDW order.
+Half-filled upper is 0.004963579/site below the listed VMC extrapolated central estimate, not a comparison to the unknown ground state; quarter upper is 0.000653528 above the extrapolated central estimate. [Exact source, proof and independent check](research/certified-square-holstein-tdl-upper). Upper candidates submitted in [QMBL #70](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/70). Lower proof passes exact independent audit and retains the infinite oscillator space. Quarter: 2×2 positive-vector Robin continuation including all mixed boundary/tail cases, 66,875 exact rows over eight sectors plus reserved free kinetic bound; half: displacement/completing-square and independently replayed universal centered U=2 Hubbard local operator for all 19 local particle-count sectors, 125 exact PSD blocks, partial particle-hole shift at original fixed density, convex interpolation and free kinetic floor. [Full lower source, audit and exact replay](research/certified-square-holstein-tdl-lower). Lower registry-only pending #43. The candidate staggered density amplitude is not proof of actual CDW order.
 
 
 ## Credited square Heisenberg thermodynamic interval
