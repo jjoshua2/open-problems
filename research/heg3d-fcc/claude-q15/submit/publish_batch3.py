@@ -6,7 +6,7 @@ All texts come from one file, batch3.json, fetched at a fixed commit. An entry o
 Needs git, gh, Python 3.11 or later with venv, and 4.5 GB of free disk for the state files."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch3")
-SRC = "bffd58a937e63484f7194730e6545a1d9fc0343d"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch3.json
+SRC = "a8b43c2e2815dffe37f3fcd1efa7e34beaf5f1b3"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch3.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
