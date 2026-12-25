@@ -1,0 +1,19 @@
+d2_K2 source exact Laguerre, Sturm all roots, alternate Bernstein+CF positive: 2 0.0004604585676006224
+d2_K8 source exact Laguerre, Sturm all roots, alternate Bernstein+CF positive: 8 4.5606660353602675e-05
+d2_K10 source exact Laguerre, Sturm all roots, alternate Bernstein+CF positive: 10 2.5668593108656015e-05
+interval 0 1/10 certified frozen threshold, cells 1
+interval 0 1/4 certified frozen threshold, cells 1
+interval 0 2/5 certified frozen threshold, cells 1
+interval 0 1/2 certified frozen threshold, cells 1
+interval 0 3/5 certified frozen threshold, cells 1
+interval 0 3/4 certified frozen threshold, cells 1
+interval 0 1 certified frozen threshold, cells 9
+interval 0 9523128069/10000000000 certified frozen threshold, cells 9
+interval 0 14284692103/10000000000 certified frozen threshold, cells 19
+interval 0 4285407631/2500000000 certified frozen threshold, cells 37
+interval 0 18093943331/10000000000 certified frozen threshold, cells 63
+interval 21903194557/10000000000 29521697013/10000000000 certified frozen threshold, cells 7
+finite 350 ordered and reciprocal sum cap endpoints, strict local gains 59
+tdl 126 ordered and reciprocal sum cap endpoints, strict local gains 54
+all asymptotic close/core/intershell caps exact independently
+all73 actual finite source direct/coupling floors valid and nonwins on latest exact anchors
