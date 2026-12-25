@@ -1,0 +1,102 @@
+{
+  "id": "Holstein/chain_inf_f0.5_w1_g1.5",
+  "floor": "-7387209/5000000",
+  "floor_float": -1.4774418,
+  "prior_floor": "-1502491/1000000",
+  "gain": 0.0250492,
+  "sectors": [
+    {
+      "g": "3/2",
+      "n": 1,
+      "M": 24,
+      "a": "1",
+      "x": "9/50",
+      "y": "7/25",
+      "c": "41/25",
+      "lambda": "-2958611/10000000",
+      "D0_min": "38567101237047/10000000000000",
+      "D1": "-99948849281073/410000000000000",
+      "dimension": 81900,
+      "top_rows": 11700,
+      "connected_Q_rows": 11700,
+      "min_row_margin": "624996662924812472069/625000000000000",
+      "min_row_margin_float": 999994.6606797,
+      "vector_sha": "49f9f41ba6c012748c5ec383e731ea3421098c9c2ff26b0ca5556143f854f0c0"
+    },
+    {
+      "g": "3/2",
+      "n": 2,
+      "M": 24,
+      "a": "1",
+      "x": "9/50",
+      "y": "7/25",
+      "c": "87/50",
+      "lambda": "-1762209/5000000",
+      "D0_min": "17787101237047/5000000000000",
+      "D1": "-43074064125637/145000000000000",
+      "dimension": 122850,
+      "top_rows": 17550,
+      "connected_Q_rows": 19500,
+      "min_row_margin": "624996092833962930243/625000000000000",
+      "min_row_margin_float": 999993.7485343406,
+      "vector_sha": "ff5d3f9a36e3bcffdb892f7b2b71452819f98ab15d055572c402f0a09ea92f78"
+    }
+  ]
+}
+sec 1.876664007009822
+{
+  "id": "Holstein/chain_inf_f0.5_w1_g2",
+  "floor": "-5460143/2500000",
+  "floor_float": -2.1840572,
+  "prior_floor": "-2198783/1000000",
+  "gain": 0.0147258,
+  "sectors": [
+    {
+      "g": "2",
+      "n": 1,
+      "M": 32,
+      "a": "1",
+      "x": "9/50",
+      "y": "7/25",
+      "c": "223/100",
+      "lambda": "-15237/100000",
+      "D0_min": "52167101237047/10000000000000",
+      "D1": "-205336424138519/2230000000000000",
+      "dimension": 235620,
+      "top_rows": 26180,
+      "connected_Q_rows": 26180,
+      "min_row_margin": "39062195967145360543/39062500000000",
+      "min_row_margin_float": 999992.2167589213,
+      "vector_sha": "f7d637881576047c5f56ce425f82042f4b22dffe5a1017f4e5c9bc07a55b35c9"
+    },
+    {
+      "g": "2",
+      "n": 2,
+      "M": 32,
+      "a": "1",
+      "x": "9/50",
+      "y": "7/25",
+      "c": "5/2",
+      "lambda": "-460143/2500000",
+      "D0_min": "22939101237047/5000000000000",
+      "D1": "-640898762953/5000000000000",
+      "dimension": 353430,
+      "top_rows": 39270,
+      "connected_Q_rows": 42636,
+      "min_row_margin": "78124319333051888723/78125000000000",
+      "min_row_margin_float": 999991.2874630642,
+      "vector_sha": "b2dacd594cfa41be769e56313a0e54ce51a81c19df64aa4bae352196be996aa1"
+    }
+  ]
+}
+sec 5.085334542003693
+independent exact 3/2 1 81900 edges 61425 70200 connected Q 11700 margin 999994.6606797015
+independent exact 3/2 2 122850 edges 122850 210600 connected Q 19500 margin 999993.7485343451
+exact weighted cover and PH 3/2 9/50 7/25
+exact floor independent -1.4774418 sec 2.016846345999511
+independent exact 2 1 235620 edges 176715 209440 connected Q 26180 margin 999992.2167589237
+independent exact 2 2 353430 edges 353430 628320 connected Q 42636 margin 999991.2874630739
+exact weighted cover and PH 2 9/50 7/25
+exact floor independent -2.1840572 sec 5.067426802997943
+{'id': 'Holstein/chain_51_O_f25_w1_g1.5', 'sha': '5308af412ce57553604e935e14050183869bfd18', 'tdl_floor': '-7387209/5000000', 'finite_total': '-371122659/5000000', 'lower_float': -74.2245318, 'previous_transfer': '-75.502041', 'prior_registry': '-81.94223', 'gain_over_transfer': 1.2775092, 'gain_over_prior_registry': 7.7176982, 'variational_comparator': '-708626288747/10000000000'}
+{'id': 'Holstein/chain_51_O_f25_w1_g2', 'sha': '1a3ec33d343cc93770887b72cd28075f1bfe17a4', 'tdl_floor': '-5460143/2500000', 'finite_total': '-273467293/2500000', 'lower_float': -109.3869172, 'previous_transfer': '-110.137933', 'prior_registry': '-116.5407', 'gain_over_transfer': 0.7510158, 'gain_over_prior_registry': 7.1537828, 'variational_comparator': '-10732209423/100000000'}

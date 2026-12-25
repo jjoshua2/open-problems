@@ -1,0 +1,3 @@
+# Stronger weighted Holstein thermodynamic lower and two finite transfers
+
+Concatenate `weighted_lower.tar.gz.part00`, `part01`, `part02` in order. Complete proof SHA256 768575e93d7f554cfdef560d3292f8f79fce1081a835680d18057b785bdf6ff5; independent audit SHA256 f8a7875a3ddfbe8e0c0618d558b4d9fb105c4c7614a589c7e3f832998b9a27ed. Both original and independently verified sparse Schur/M-matrix row checks and clean root replays passed. All oscillator levels bounded including first-Q state-dependent Schur correction; balanced PH/coverage and exact finite geometry audited. TDL floors g1.5 −1.4774418 and g2 −2.1840572; 51-site total floors −74.2245318 and −109.3869172. Prior proof preserved. Not a variational upper or exact ground solution, no QMBL lower category yet.
