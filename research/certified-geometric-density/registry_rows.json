@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Molecule/O2-R2.28241_q0_s2_none",
+    "source_sha": "4a10acd3a11b1a3df04a0f5b3d1afab53e6377d0",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 16,
+    "spins": [
+      9,
+      7
+    ],
+    "Za": 8,
+    "Zb": 8,
+    "R": "1141205525966549/500000000000000",
+    "basis": "none",
+    "qs": [
+      "257/20",
+      "53/20"
+    ],
+    "Umax": "247/20",
+    "lower_total": "-216710694497079/1000000000000",
+    "lower_per_electron": "-216710694497079/16000000000000",
+    "old_lower_total": "-28769266944393/125000000000",
+    "gain_total": "2688688211613/200000000000",
+    "rank_steps": [
+      {
+        "scaled_threshold": "-108/25",
+        "physical_threshold": "-768/25",
+        "count": 0,
+        "scaled_increment": "0"
+      },
+      {
+        "scaled_threshold": "-213/200",
+        "physical_threshold": "-568/75",
+        "count": 2,
+        "scaled_increment": "1953/50"
+      },
+      {
+        "scaled_threshold": "-39/40",
+        "physical_threshold": "-104/15",
+        "count": 3,
+        "scaled_increment": "9/10"
+      },
+      {
+        "scaled_threshold": "-121/125",
+        "physical_threshold": "-7744/1125",
+        "count": 5,
+        "scaled_increment": "21/500"
+      },
+      {
+        "scaled_threshold": "-1933/2000",
+        "physical_threshold": "-7732/1125",
+        "count": 7,
+        "scaled_increment": "3/1000"
+      }
+    ],
+    "parent_density_archive_sha256": "7cf24510cad13665e215c42e35a7ab1078a3c41874526c1045aa8816c732429b"
+  },
+  {
+    "id": "Molecule/C2-R2.34804_q0_s0_none",
+    "source_sha": "467ff3336e329f5b708aaf97d3dbbb732815fd8c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 12,
+    "spins": [
+      6,
+      6
+    ],
+    "Za": 6,
+    "Zb": 6,
+    "R": "1174020700777913/500000000000000",
+    "basis": "none",
+    "qs": [
+      "97/10",
+      "19/10"
+    ],
+    "Umax": "46/5",
+    "lower_total": "-53040323131161/500000000000",
+    "lower_per_electron": "-17680107710387/2000000000000",
+    "old_lower_total": "-28134113131337/250000000000",
+    "gain_total": "3227903131513/500000000000",
+    "rank_steps": [
+      {
+        "scaled_threshold": "-107/25",
+        "physical_threshold": "-428/25",
+        "count": 0,
+        "scaled_increment": "0"
+      },
+      {
+        "scaled_threshold": "-229/200",
+        "physical_threshold": "-229/50",
+        "count": 2,
+        "scaled_increment": "627/25"
+      },
+      {
+        "scaled_threshold": "-121/125",
+        "physical_threshold": "-484/125",
+        "count": 3,
+        "scaled_increment": "531/500"
+      },
+      {
+        "scaled_threshold": "-187/200",
+        "physical_threshold": "-187/50",
+        "count": 5,
+        "scaled_increment": "33/500"
+      }
+    ],
+    "parent_density_archive_sha256": "7cf24510cad13665e215c42e35a7ab1078a3c41874526c1045aa8816c732429b"
+  },
+  {
+    "id": "Molecule/N2-R2.07927_q0_s0_none",
+    "source_sha": "98eaf6a845ea17e0e21dcdbdb7db927bf36dc3b6",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "Za": 7,
+    "Zb": 7,
+    "R": "2079265507939081/1000000000000000",
+    "basis": "none",
+    "qs": [
+      "221/20",
+      "12/5"
+    ],
+    "Umax": "211/20",
+    "lower_total": "-155128354681011/1000000000000",
+    "lower_per_electron": "-155128354681011/14000000000000",
+    "old_lower_total": "-83110358419159/500000000000",
+    "gain_total": "11092362157307/1000000000000",
+    "rank_steps": [
+      {
+        "scaled_threshold": "-43/10",
+        "physical_threshold": "-2107/90",
+        "count": 0,
+        "scaled_increment": "0"
+      },
+      {
+        "scaled_threshold": "-859/200",
+        "physical_threshold": "-42091/1800",
+        "count": 1,
+        "scaled_increment": "3/50"
+      },
+      {
+        "scaled_threshold": "-229/200",
+        "physical_threshold": "-11221/1800",
+        "count": 2,
+        "scaled_increment": "63/2"
+      },
+      {
+        "scaled_threshold": "-49/50",
+        "physical_threshold": "-2401/450",
+        "count": 3,
+        "scaled_increment": "33/25"
+      },
+      {
+        "scaled_threshold": "-189/200",
+        "physical_threshold": "-1029/200",
+        "count": 5,
+        "scaled_increment": "7/50"
+      },
+      {
+        "scaled_threshold": "-471/500",
+        "physical_threshold": "-7693/1500",
+        "count": 6,
+        "scaled_increment": "3/500"
+      }
+    ],
+    "parent_density_archive_sha256": "7cf24510cad13665e215c42e35a7ab1078a3c41874526c1045aa8816c732429b"
+  }
+]
