@@ -1,0 +1,33 @@
+{
+ "E": -19818.98,
+ "se": 0.79,
+ "sd": 107.0,
+ "robust_sd": 58.8,
+ "samples": 16384,
+ "chains": 256,
+ "seed": 903,
+ "start": "stored",
+ "form": "exact",
+ "rhat_energy": 1.0008,
+ "rhat_log": 1.1514,
+ "halves": [
+  -19819.3,
+  -19818.6
+ ],
+ "largest": 260844,
+ "acceptance": [
+  0.3,
+  0.69,
+  0.34
+ ],
+ "seconds": 183,
+ "exact_minus_gradient_form": [
+  -3.5,
+  4.4
+ ],
+ "gate": {
+  "largest": 6.2e-06,
+  "mean": -2.1e-08,
+  "samples": 1024
+ }
+}

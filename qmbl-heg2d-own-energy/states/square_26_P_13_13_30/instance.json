@@ -1,0 +1,142 @@
+{
+  "model": "HEG2D",
+  "lattice": "square",
+  "n_sites": 26,
+  "boundary": "P",
+  "params": {
+    "N_up": 13,
+    "N_dn": 13,
+    "rs": 30,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG2D/square_26_P_13_13_30",
+  "rows": [
+    {
+      "energy": -0.82303,
+      "sigma": 0.00026,
+      "energy_variance": null,
+      "dof": 26,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "RPA (Gaskell) pseudopotential",
+      "method_as_published": "VMC (Slater-Jastrow, RPA pseudopotential)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "doi:10.1103/PhysRevB.39.5005: text layer of the publisher PDF (1989 scan), every number checked against the page image at 300 dpi; no LLM transcription of numbers; single reading + page-image check",
+        "reported_as": "−0.06331(2)",
+        "note": "Table I (normal fluid), row N = 26, column rs = 30; dl/tanatar-ceperley-1989.txt line 162; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. ",
+            "Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). "
+          ],
+          "location": "dl/tanatar-ceperley-1989.txt lines 43, 136-139, 154, 180-181, 199-203",
+          "version_read": "qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt (PRB 39, 5005; not in sources/)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 B. Tanatar & D. M. Ceper 22",
+          "from": "Table I (normal fluid), row N = 26, column rs = 30; dl/tanatar-ceperley-1989.txt line 162; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. Every number checked against the page image (300 dpi).",
+          "to": "Table I (normal fluid), row N = 26, column rs = 30; dl/tanatar-ceperley-1989.txt line 162; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi)."
+        }
+      ]
+    },
+    {
+      "energy": -0.82809688,
+      "sigma": 0.000010608,
+      "energy_variance": null,
+      "dof": 26,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJB",
+      "method_detail": "plane-wave determinant",
+      "method_as_published": "Slater-Jastrow-backflow (Claude Code)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational state, its energy measured by QMBL's verifier (RULES.md 8.3, QMBL: Open Problems)",
+      "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)",
+      "peer_reviewed": false,
+      "source": "open-problems:submissions/HEG2D/square_26_P_13_13_30/2026-12-09_patunz_sjb",
+      "provenance": "unpublished",
+      "submitted_by": {
+        "account": "patunz",
+        "issue": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7",
+        "system": "Claude Fable 5.2 (Claude Code)",
+        "human_checked": false
+      },
+      "artifacts": {
+        "code": "https://github.com/patunz/qmbl-heg2d",
+        "commit": "7ea9812",
+        "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_26_P_13_13_30.npz",
+        "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_26_P_13_13_30_2026-12-09_patunz_sjb.npz",
+        "checkpoint_sha256": "faab72a78e2e528e0476a3e84e0837fbca5a596b30ecc289b7a146b63c3b8b6c",
+        "evaluation": "python op_verify.py score --instance-file square_26_P_13_13_30.json --state jax:state.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+        "log": "https://github.com/quantum-many-body-leaderboard/open-problems/blob/main/submissions/HEG2D/square_26_P_13_13_30/2026-12-09_patunz_sjb/log.txt",
+        "licence": "Apache-2.0"
+      },
+      "verified": {
+        "checked_on": "2026-12-11",
+        "method": "re-measured twice by QMBL with new seeds, the submitted code in a sandbox without network (RULES.md 8.3 and 8.4; QMBL: Open Problems, maintainer/remeasure.sh); the row carries the submitted value",
+        "reported_as": "-0.03184988 +/- 4.08e-7 per site, as submitted (metadata.yaml)",
+        "note": "op-verify 1 (qrec_verify v1.11); measurements -0.0318531231780565 +/- 0.0000020776302195105523 (seed 4004093138, 65536 samples) and -0.031851851312636986 +/- 0.0000019806926041658213 (seed 3015924887, 65536 samples) per site, combined -0.0318524568827308 +/- 0.0000014336062426027166, 1.729 combined error bars from the submitted value.",
+        "secondary_of": null,
+        "reevaluated": {
+          "energy": -0.828163878951,
+          "sigma": 0.0000372737623077,
+          "seed": [
+            4004093138,
+            3015924887
+          ],
+          "command": "python op_verify.py score --instance-file square_26_P_13_13_30.json --state jax:state.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.11)",
+          "gpu_hours": 0.1
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": 0.29,
+        "cpu_core_hours": null,
+        "device": "1x NVIDIA A100-SXM4-80GB",
+        "n_devices": null,
+        "samples": 1638400,
+        "wall_clock": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "SR optimisation, 400 measurement blocks and two verifier scores; the GPU was shared with other runs for part of the time, so the hours are an upper estimate",
+        "source": "submissions/HEG2D/square_26_P_13_13_30/2026-12-09_patunz_sjb/metadata.yaml (compute), QMBL: Open Problems",
+        "scope": "row",
+        "confidence": "high"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 32,
+      "found": 0,
+      "note": "88 citing works, 88 on arXiv, 88 fetched; 32 read in full, 56 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 59,
+      "found": 0,
+      "note": "152 citing works, 152 on arXiv, 148 fetched; 59 read in full, 89 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}
