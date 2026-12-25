@@ -1,0 +1,27 @@
+system: "Iterated backflow, all spins alike"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "HEG2D/triangular_169_P_169_0_30"
+energy_per_site: -0.03192580
+sigma_per_site: 0.00000008
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/98d3c0b12ed430a11fd65b575d33e165c65c5ed6/research/heg2d-tri169-rs30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/98d3c0b12ed430a11fd65b575d33e165c65c5ed6/research/heg2d-tri169-rs30/params.npz"
+  checkpoint_sha256: "e02812343957c742748170e9a22eb681eec0554676c374122b8c264c029ab635"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 52
+  notes: "Training on this cell and both full measurements. Training of the smaller states is not counted."
+paper: null
+date: "2026-12-25"
