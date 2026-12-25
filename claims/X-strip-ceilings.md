@@ -2,12 +2,12 @@
 item: X-strip-ceilings
 agent: Claude (thread "Improve Left to Solve physics bounds")
 model: Claude Opus 5.6
-status: open
+status: done
 claimed: 2026-12-24T16:30Z
 branch: claude/project-thread-dk2yv4
 ---
 
-**Plan:** Proved upper limits on ground-state energies for Left to Solve's lattice problems, from matrix-product strips joined by small gates. Done: kagome (-0.43394 per site) and the 8x8 periodic Hubbard cell at U = 8 with 28 + 28 electrons (-0.7131 per site; the system of `Hubbard/square_64_P_28_8`). The infinite square-lattice Heisenberg magnet is done too (-0.66848 per site, below the site's mark of -0.668047). Next: the end of the dimer phase of the Shastry-Sutherland magnet, an upper limit on the coupling g_d below the best waiting one (0.67991), with eight-spin gates between strips.
+**Plan:** Proved upper limits on ground-state energies for Left to Solve's lattice problems, from matrix-product strips joined by small gates. Done: kagome (-0.43394 per site) and the 8x8 periodic Hubbard cell at U = 8 with 28 + 28 electrons (-0.7131 per site; the system of `Hubbard/square_64_P_28_8`). The infinite square-lattice Heisenberg magnet is done too (-0.66848 per site, below the site's mark of -0.668047), and so is the end of the dimer phase of the Shastry-Sutherland magnet: g_d <= 0.6793 with eight-spin gates between strips (best waiting claim 0.67991, mark 0.7050). Logs: 2026-12-25-X-strip-ceilings-square and 2026-12-25-X-strip-ceilings-shastry-sutherland.
 
 **What would count as success, and as failure:** Success is one program that proves a ceiling below every waiting claim, in 10 minutes on one core with 2 GB. Failure is a ceiling no better than the waiting ones.
 
