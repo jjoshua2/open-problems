@@ -1,0 +1,31 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement, microhartree per electron ==
+{"energy": -17625.841287879342, "error": 0.46533830234761264, "spread": 36.53803737753979, "samples": 8192, "walkers": 512, "burn": 100, "moves": 10, "seed": 41, "first_half": -17625.918237879392, "second_half": -17625.76433787929, "lowest": -18011.294964887897, "highest": -17238.364647096754, "seconds": 2014.0724942684174}
+512 samples -17626.59 +- 1.50, spread 33.9, acceptance 0.60, t 435
+1024 samples -17625.50 +- 1.14, spread 34.5, acceptance 0.60, t 528
+1536 samples -17625.86 +- 0.94, spread 35.0, acceptance 0.60, t 634
+2048 samples -17625.89 +- 0.81, spread 35.1, acceptance 0.59, t 739
+2560 samples -17626.04 +- 0.72, spread 34.8, acceptance 0.59, t 863
+3072 samples -17625.83 +- 0.66, spread 34.6, acceptance 0.60, t 970
+3584 samples -17625.89 +- 0.62, spread 34.3, acceptance 0.59, t 1071
+4096 samples -17625.92 +- 0.58, spread 35.0, acceptance 0.59, t 1178
+4608 samples -17625.86 +- 0.55, spread 35.5, acceptance 0.61, t 1282
+5120 samples -17625.76 +- 0.54, spread 36.0, acceptance 0.60, t 1378
+5632 samples -17625.52 +- 0.54, spread 36.4, acceptance 0.59, t 1478
+6144 samples -17625.67 +- 0.52, spread 36.6, acceptance 0.59, t 1592
+6656 samples -17625.69 +- 0.50, spread 36.8, acceptance 0.59, t 1696
+7168 samples -17625.81 +- 0.49, spread 36.6, acceptance 0.60, t 1813
+7680 samples -17625.82 +- 0.48, spread 36.7, acceptance 0.60, t 1917
+8192 samples -17625.84 +- 0.47, spread 36.5, acceptance 0.60, t 2014
+E -17625.84 +- 0.47 uHa per electron, 8192 samples; halves -17625.92 and -17625.76; lowest and highest -18011 -17238
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 5.6843418860808015e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
