@@ -19,3 +19,11 @@ xi=-0.04600581 vs -2.837297/L, analytic finite-size HF -27956 uHa/e
 disclosed in PR; maintainer re-measurement decides. Pin 9d54e71e,
 checkpoint sha256 4da60aa4. Library: no new formula/paper; INDEX
 regeneration owed (lib.py not run, cloned-content execution-risk check).
+
+Float64 recheck (2026-12-24, Muse Spark 1.3): original run was float32
+(x64 not enabled before JAX import). Archived 25600 configs re-evaluated
+float64: -33949.33+-11.67, per-config diff mean -0.003 max 0.33 uHa/e;
+export parity 4.1e-13. Fresh float64 Metropolis uniform seeds 1001/1002
+(102400 configs): pooled -33936.82+-6.29; crowd0.3 -33932.50+-8.64.
+Pooled archived+fresh 512 chain means -33943.07+-6.63. Claim stands,
+no correction; PR #400 comment 8052080009.
