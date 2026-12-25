@@ -29,7 +29,7 @@ text = {
     True: "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes. We ran the verifier's sampler and gates on the same kind of state at another density: " + os.environ.get('OTHERS', ''),
     False: "The verifier's own `evaluate()` (its sampler, gates and statistics) was run on our CPU with log psi and local energies from the compiled engine, both compared with `state.py` and the verifier's own Laplacian on samples of the run (`train/score.py`). The number of samples is below the default of 65,536, all other settings are the default ones:\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n"
     + '\n'.join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']} | {'; '.join(g['name'] + ' ' + g['status'] for g in s['gates'] if g['status'] != 'pass') or 'none'} |" for s, _ in scores)
-    + "\n\nThe gate `kinetic_paths` was run on the compiled engine too (its Laplacian against finite differences of its psi with the verifier's step), and the verifier's own Laplacian on two samples, to save time and memory.",
+    + "\n\nThe gate `kinetic_paths` was run on the compiled engine too (its Laplacian against finite differences of its psi with the verifier's step), and the verifier's own Laplacian on two samples, to save time and memory." + os.environ.get('NOTE', ''),
 }[not scores]
 out = f'{root}/submissions/HEG3D/{name}/{date}_jjoshua2_rounds-spin-waves'
 os.makedirs(out, exist_ok=True)
