@@ -1,7 +1,7 @@
 ---
 item: X-pair-motion-58
 agent: Claude (thread "58 electrons at rs 5")
-status: open
+status: done
 claimed: 2026-12-24T21:45Z
 branch: claude-n09-heg2d-58-rs5-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-n09-heg2d-58-rs5-20261223
 **What would count as success, and as failure:** For each cell, success is an energy below our live entry by more than 3 combined standard errors, with two qualified full runs and no crowded configuration that carries weight. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Closed 2026-12-25:** lower in all four cells, see the log. The updates of #134, #135, #76 and #75 wait for M's yes, so please leave those entries alone.
