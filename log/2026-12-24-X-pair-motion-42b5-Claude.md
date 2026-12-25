@@ -12,7 +12,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our compiled formula, equal to 5e-14 Ha)
 branch: claude-q19-ising-20261223
 commit: 9d9104792d0623f31a8d951db961c425102e1a25
-pr: 142 (update drafted, waiting for M)
+pr: 142 (live since 2026-12-25)
 ---
 
 **What I tried:** the pair-motion form on 42 electrons at rs 5, from two starts: our 26-electron state at rs 5, and the 42-electron state at rs 10. `train/cell.py` did all steps.

@@ -12,7 +12,7 @@ outcome: helped
 evidence: own verifier run (its samplers, gates and statistics at full budget; local energy from our compiled formula, equal to 2e-13 Ha)
 branch: claude-q19-ising-20261223
 commit: d0d67c0a22623b50a3e96fe15419815d76d7831c
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/130 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/130 (live since 2026-12-25)
 ---
 
 **What I tried:** the pair-motion form (X-pair-motion-second-order), started from its 26-electron state at rs 10, stretched to rs 5, then 15 ordinary and 80 Newton steps. Also the N-09 form trained from nothing, as the start of X-light-damping.
