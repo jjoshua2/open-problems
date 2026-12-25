@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1097 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1176 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3510,3 +3510,248 @@ Proof, pinned sources, replay and diagnostic: [HC-GAUSSIAN-RANGE](https://github
 | Hchain/chain_10_O_R2.8_ccpvdz | -338443/500000 Ha | -338443/50000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
 | Hchain/chain_10_O_R2_ccpvdz | -150023/200000 Ha | -150023/20000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
 | Hchain/chain_10_O_R3.2_ccpvdz | -645979/1000000 Ha | -645979/100000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+
+## ZPF — zero-point motion of the electron crystal in the floors of the dilute 3D gas, 173 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+79 of the 173 instances had no row before. Gaps to the best known energies: 5.0 to 24.3%, before 12 to 25% where there was a row. Energies in Ha per electron. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/91f50ec17ea2315b3e6af7961b5e834ef0c06a39/research/proved-bounds/dilute-gas), commit `91f50ec17ea2315b3e6af7961b5e834ef0c06a39`. Older rows stay valid.
+
+- **ZPF:** at low density the floors so far stayed close to the energy of resting point charges. Here a part of the kinetic energy is kept: for any smooth fields A_i of all positions, sum p_i^2 >= sum (div A_i - |A_i|^2). A_i is the electric field of the smeared electrons at electron i, averaged over its neighbourhood and made weaker where other electrons are close. Its divergence comes from the uniform background and gives a constant, up to half of the plasma frequency per electron; its square is paid by the energy of the field (a Schur test, for every configuration); all costs of close pairs are paid by the repulsion of the unsmeared charges at short distance.
+- **Range:** E0/N >= [cl + eps (1 - 1/N) G]/rs + (1 - x) T_F/N with x = eps^2 rs <= 1 for every number of electrons, shape of the cell and spin polarisation; cl and G are two numbers of the certificate, T_F is the kinetic energy of the filled Fermi sea of the cell. One certificate per density; the key names it.
+- **Limit of the method:** the field carries only the longitudinal waves of the crystal, at most 0.866/rs^1.5 of the zero-point energy 1.325/rs^1.5. At rs 15 and below the older floors are better.
+- **Prior art:** the smeared charges go back to Onsager (1939) and to Lieb and Narnhofer (J. Stat. Phys. 12, 291, 1975), whose bound -0.9/rs is the classical part; the inequality for the kinetic energy is of the type of Barta (1937). We do not know of a published floor that contains zero-point motion, but searched only briefly.
+- **Replay:** `cd dilute-gas && python3 check/replay.py`, 15 seconds.
+- **Kind of proof:** a proof on paper plus one inequality in the distance r (in 2D a second one in the momentum q) per density, checked for all values by a program: double precision with a bound for rounding and tails, interval arithmetic for the constants. Not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. The bound stayed below the local energy on crystals, random, paired and clustered positions, also after minimising over the positions, and below plane-wave energies of two electrons. A separate agent attacked the proof (`dilute-gas/breaker/REPORT.md`): it derived the theorem again, computed every floor from the decimal numbers of the certificates alone with its own program, proved the inequality again for all distances with its own error bounds, checked the convention of the energy against the code of the benchmark, and saw the inequality fail when a number was spoilt on purpose. Verdict: sound.
+
+| QMBL instance | Certified lower E per electron | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HEG3D/bcc_27_P_27_0_30 | -0.02645213 Ha | -0.71420751 | ZPF `rs70` | ready |
+| HEG3D/bcc_27_P_27_0_50 | -0.01637542 Ha | -0.44213634 | ZPF `rs70` | ready |
+| HEG3D/bcc_27_P_27_0_70 | -0.01185106 Ha | -0.31997862 | ZPF `rs70` | ready |
+| HEG3D/bcc_27_P_27_0_90 | -0.00929056 Ha | -0.25084512 | ZPF `rs90` | ready |
+| HEG3D/bcc_64_P_32_32_80 | -0.01039425 Ha | -0.665232 | ZPF `rs80` | ready |
+| HEG3D/bcc_64_P_32_32_90 | -0.00927385 Ha | -0.5935264 | ZPF `rs90` | ready |
+| HEG3D/bcc_64_P_32_32_100 | -0.00837347 Ha | -0.53590208 | ZPF `rs100` | ready |
+| HEG3D/bcc_64_P_32_32_125 | -0.00674201 Ha | -0.43148864 | ZPF `rs125` | ready |
+| HEG3D/bcc_64_P_64_0_80 | -0.01039425 Ha | -0.665232 | ZPF `rs80` | ready |
+| HEG3D/bcc_64_P_64_0_90 | -0.00927385 Ha | -0.5935264 | ZPF `rs90` | ready |
+| HEG3D/bcc_64_P_64_0_100 | -0.00837347 Ha | -0.53590208 | ZPF `rs100` | ready |
+| HEG3D/bcc_64_P_64_0_125 | -0.00674201 Ha | -0.43148864 | ZPF `rs125` | ready |
+| HEG3D/bcc_216_P_108_108_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | ready |
+| HEG3D/bcc_216_P_108_108_90 | -0.00926527 Ha | -2.00129832 | ZPF `rs90` | ready |
+| HEG3D/bcc_216_P_108_108_100 | -0.00836609 Ha | -1.80707544 | ZPF `rs100` | ready |
+| HEG3D/bcc_216_P_108_108_125 | -0.00673664 Ha | -1.45511424 | ZPF `rs125` | ready |
+| HEG3D/bcc_216_P_216_0_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | ready |
+| HEG3D/bcc_216_P_216_0_90 | -0.00926527 Ha | -2.00129832 | ZPF `rs90` | ready |
+| HEG3D/bcc_216_P_216_0_100 | -0.00836609 Ha | -1.80707544 | ZPF `rs100` | ready |
+| HEG3D/bcc_216_P_216_0_125 | -0.00673664 Ha | -1.45511424 | ZPF `rs125` | ready |
+| HEG3D/bcc_512_P_256_256_80 | -0.01038164 Ha | -5.31539968 | ZPF `rs80` | ready |
+| HEG3D/bcc_512_P_256_256_90 | -0.00926319 Ha | -4.74275328 | ZPF `rs90` | ready |
+| HEG3D/bcc_512_P_256_256_100 | -0.00836429 Ha | -4.28251648 | ZPF `rs100` | ready |
+| HEG3D/bcc_512_P_256_256_125 | -0.00673533 Ha | -3.44848896 | ZPF `rs125` | ready |
+| HEG3D/bcc_512_P_512_0_80 | -0.01038164 Ha | -5.31539968 | ZPF `rs80` | ready |
+| HEG3D/bcc_512_P_512_0_90 | -0.00926319 Ha | -4.74275328 | ZPF `rs90` | ready |
+| HEG3D/bcc_512_P_512_0_100 | -0.00836429 Ha | -4.28251648 | ZPF `rs100` | ready |
+| HEG3D/bcc_512_P_512_0_125 | -0.00673533 Ha | -3.44848896 | ZPF `rs125` | ready |
+| HEG3D/fcc_130_P_65_65_30 | -0.02671769 Ha | -3.4732997 | ZPF `rs30` | ready |
+| HEG3D/fcc_130_P_65_65_40 | -0.02026624 Ha | -2.6346112 | ZPF `rs40` | ready |
+| HEG3D/fcc_130_P_65_65_50 | -0.01635015 Ha | -2.1255195 | ZPF `rs50` | ready |
+| HEG3D/fcc_130_P_65_65_60 | -0.01371506 Ha | -1.7829578 | ZPF `rs60` | ready |
+| HEG3D/fcc_130_P_65_65_70 | -0.01181834 Ha | -1.5363842 | ZPF `rs70` | ready |
+| HEG3D/fcc_130_P_65_65_80 | -0.01038694 Ha | -1.3503022 | ZPF `rs80` | ready |
+| HEG3D/fcc_130_P_65_65_100 | -0.00836815 Ha | -1.0878595 | ZPF `rs100` | ready |
+| HEG3D/fcc_136_P_85_51_30 | -0.02669737 Ha | -3.63084232 | ZPF `rs40` | ready |
+| HEG3D/fcc_136_P_85_51_40 | -0.02026541 Ha | -2.75609576 | ZPF `rs40` | ready |
+| HEG3D/fcc_136_P_85_51_50 | -0.01634955 Ha | -2.2235388 | ZPF `rs50` | ready |
+| HEG3D/fcc_136_P_85_51_60 | -0.01371459 Ha | -1.86518424 | ZPF `rs60` | ready |
+| HEG3D/fcc_136_P_85_51_70 | -0.01181796 Ha | -1.60724256 | ZPF `rs70` | ready |
+| HEG3D/fcc_136_P_85_51_80 | -0.01038662 Ha | -1.41258032 | ZPF `rs80` | ready |
+| HEG3D/fcc_137_P_137_0_30 | -0.0264575 Ha | -3.6246775 | ZPF `rs60` | ready |
+| HEG3D/fcc_137_P_137_0_40 | -0.02020744 Ha | -2.76841928 | ZPF `rs60` | ready |
+| HEG3D/fcc_137_P_137_0_50 | -0.01634083 Ha | -2.23869371 | ZPF `rs60` | ready |
+| HEG3D/fcc_137_P_137_0_60 | -0.01371451 Ha | -1.87888787 | ZPF `rs60` | ready |
+| HEG3D/fcc_137_P_137_0_70 | -0.0118179 Ha | -1.6190523 | ZPF `rs70` | ready |
+| HEG3D/fcc_137_P_137_0_80 | -0.01038657 Ha | -1.42296009 | ZPF `rs80` | ready |
+| HEG3D/fcc_137_P_137_0_100 | -0.00836788 Ha | -1.14639956 | ZPF `rs100` | ready |
+| HEG3D/fcc_140_P_105_35_30 | -0.02666312 Ha | -3.7328368 | ZPF `rs40` | ready |
+| HEG3D/fcc_140_P_105_35_40 | -0.02026489 Ha | -2.8370846 | ZPF `rs40` | ready |
+| HEG3D/fcc_140_P_105_35_50 | -0.01634917 Ha | -2.2888838 | ZPF `rs50` | ready |
+| HEG3D/fcc_140_P_105_35_60 | -0.0137143 Ha | -1.920002 | ZPF `rs60` | ready |
+| HEG3D/fcc_140_P_105_35_70 | -0.01181773 Ha | -1.6544822 | ZPF `rs70` | ready |
+| HEG3D/fcc_140_P_105_35_80 | -0.01038643 Ha | -1.4541002 | ZPF `rs80` | ready |
+| HEG3D/fcc_140_P_105_35_100 | -0.00836778 Ha | -1.1714892 | ZPF `rs100` | ready |
+| HEG3D/fcc_152_P_133_19_30 | -0.02659824 Ha | -4.04293248 | ZPF `rs50` | ready |
+| HEG3D/fcc_152_P_133_19_40 | -0.02025275 Ha | -3.078418 | ZPF `rs50` | ready |
+| HEG3D/fcc_152_P_133_19_50 | -0.01634816 Ha | -2.48492032 | ZPF `rs50` | ready |
+| HEG3D/fcc_152_P_133_19_60 | -0.01371352 Ha | -2.08445504 | ZPF `rs60` | ready |
+| HEG3D/fcc_152_P_133_19_70 | -0.0118171 Ha | -1.7961992 | ZPF `rs70` | ready |
+| HEG3D/fcc_152_P_133_19_80 | -0.01038591 Ha | -1.57865832 | ZPF `rs80` | ready |
+| HEG3D/fcc_169_P_169_0_30 | -0.02646036 Ha | -4.47180084 | ZPF `rs60` | ready |
+| HEG3D/fcc_169_P_169_0_40 | -0.02020708 Ha | -3.41499652 | ZPF `rs60` | ready |
+| HEG3D/fcc_169_P_169_0_50 | -0.01633933 Ha | -2.76134677 | ZPF `rs60` | ready |
+| HEG3D/fcc_169_P_169_0_60 | -0.0137126 Ha | -2.3174294 | ZPF `rs60` | ready |
+| HEG3D/fcc_169_P_169_0_70 | -0.01181636 Ha | -1.99696484 | ZPF `rs70` | ready |
+| HEG3D/fcc_169_P_169_0_80 | -0.0103853 Ha | -1.7551157 | ZPF `rs80` | ready |
+| HEG3D/fcc_178_P_89_89_30 | -0.02670089 Ha | -4.75275842 | ZPF `rs40` | ready |
+| HEG3D/fcc_178_P_89_89_40 | -0.02026117 Ha | -3.60648826 | ZPF `rs40` | ready |
+| HEG3D/fcc_178_P_89_89_50 | -0.01634644 Ha | -2.90966632 | ZPF `rs50` | ready |
+| HEG3D/fcc_178_P_89_89_60 | -0.01371218 Ha | -2.44076804 | ZPF `rs60` | ready |
+| HEG3D/fcc_178_P_89_89_70 | -0.01181603 Ha | -2.10325334 | ZPF `rs70` | ready |
+| HEG3D/fcc_178_P_89_89_80 | -0.01038502 Ha | -1.84853356 | ZPF `rs80` | ready |
+| HEG3D/fcc_178_P_89_89_100 | -0.00836675 Ha | -1.4892815 | ZPF `rs100` | ready |
+| HEG3D/fcc_181_P_181_0_30 | -0.02645247 Ha | -4.78789707 | ZPF `rs60` | ready |
+| HEG3D/fcc_181_P_181_0_40 | -0.02020371 Ha | -3.65687151 | ZPF `rs60` | ready |
+| HEG3D/fcc_181_P_181_0_50 | -0.01633787 Ha | -2.95715447 | ZPF `rs60` | ready |
+| HEG3D/fcc_181_P_181_0_60 | -0.01371205 Ha | -2.48188105 | ZPF `rs60` | ready |
+| HEG3D/fcc_181_P_181_0_70 | -0.01181593 Ha | -2.13868333 | ZPF `rs70` | ready |
+| HEG3D/fcc_181_P_181_0_80 | -0.01038494 Ha | -1.87967414 | ZPF `rs80` | ready |
+| HEG3D/fcc_181_P_181_0_100 | -0.00836669 Ha | -1.51437089 | ZPF `rs100` | ready |
+| HEG3D/fcc_184_P_115_69_30 | -0.02669635 Ha | -4.9121284 | ZPF `rs40` | ready |
+| HEG3D/fcc_184_P_115_69_40 | -0.02026073 Ha | -3.72797432 | ZPF `rs40` | ready |
+| HEG3D/fcc_184_P_115_69_50 | -0.01634611 Ha | -3.00768424 | ZPF `rs50` | ready |
+| HEG3D/fcc_184_P_115_69_60 | -0.01371193 Ha | -2.52299512 | ZPF `rs60` | ready |
+| HEG3D/fcc_184_P_115_69_70 | -0.01181583 Ha | -2.17411272 | ZPF `rs70` | ready |
+| HEG3D/fcc_184_P_115_69_80 | -0.01038485 Ha | -1.9108124 | ZPF `rs80` | ready |
+| HEG3D/fcc_184_P_161_23_30 | -0.02659706 Ha | -4.89385904 | ZPF `rs50` | ready |
+| HEG3D/fcc_184_P_161_23_40 | -0.02025082 Ha | -3.72615088 | ZPF `rs50` | ready |
+| HEG3D/fcc_184_P_161_23_50 | -0.01634611 Ha | -3.00768424 | ZPF `rs50` | ready |
+| HEG3D/fcc_184_P_161_23_60 | -0.01371193 Ha | -2.52299512 | ZPF `rs60` | ready |
+| HEG3D/fcc_184_P_161_23_70 | -0.01181583 Ha | -2.17411272 | ZPF `rs70` | ready |
+| HEG3D/fcc_184_P_161_23_80 | -0.01038485 Ha | -1.9108124 | ZPF `rs80` | ready |
+| HEG3D/fcc_188_P_141_47_30 | -0.02666319 Ha | -5.01267972 | ZPF `rs40` | ready |
+| HEG3D/fcc_188_P_141_47_40 | -0.02026044 Ha | -3.80896272 | ZPF `rs40` | ready |
+| HEG3D/fcc_188_P_141_47_50 | -0.0163459 Ha | -3.0730292 | ZPF `rs50` | ready |
+| HEG3D/fcc_188_P_141_47_60 | -0.01371177 Ha | -2.57781276 | ZPF `rs60` | ready |
+| HEG3D/fcc_188_P_141_47_70 | -0.0118157 Ha | -2.2213516 | ZPF `rs70` | ready |
+| HEG3D/fcc_188_P_141_47_80 | -0.01038475 Ha | -1.952333 | ZPF `rs80` | ready |
+| HEG3D/fcc_188_P_141_47_100 | -0.00836655 Ha | -1.5729114 | ZPF `rs100` | ready |
+| HEG3D/fcc_216_P_189_27_30 | -0.02658911 Ha | -5.74324776 | ZPF `rs50` | ready |
+| HEG3D/fcc_216_P_189_27_40 | -0.02024746 Ha | -4.37345136 | ZPF `rs50` | ready |
+| HEG3D/fcc_216_P_189_27_50 | -0.01634467 Ha | -3.53044872 | ZPF `rs50` | ready |
+| HEG3D/fcc_216_P_189_27_60 | -0.01371081 Ha | -2.96153496 | ZPF `rs60` | ready |
+| HEG3D/fcc_216_P_189_27_70 | -0.01181493 Ha | -2.55202488 | ZPF `rs70` | ready |
+| HEG3D/fcc_216_P_189_27_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | ready |
+| HEG3D/fcc_226_P_113_113_30 | -0.02670421 Ha | -6.03515146 | ZPF `rs40` | ready |
+| HEG3D/fcc_226_P_113_113_40 | -0.02025826 Ha | -4.57836676 | ZPF `rs40` | ready |
+| HEG3D/fcc_226_P_113_113_50 | -0.0163443 Ha | -3.6938118 | ZPF `rs50` | ready |
+| HEG3D/fcc_226_P_113_113_60 | -0.01371053 Ha | -3.09857978 | ZPF `rs60` | ready |
+| HEG3D/fcc_226_P_113_113_70 | -0.0118147 Ha | -2.6701222 | ZPF `rs70` | ready |
+| HEG3D/fcc_226_P_113_113_80 | -0.01038392 Ha | -2.34676592 | ZPF `rs80` | ready |
+| HEG3D/fcc_226_P_113_113_100 | -0.00836595 Ha | -1.8907047 | ZPF `rs100` | ready |
+| HEG3D/fcc_229_P_229_0_30 | -0.02643613 Ha | -6.05387377 | ZPF `rs60` | ready |
+| HEG3D/fcc_229_P_229_0_40 | -0.02019638 Ha | -4.62497102 | ZPF `rs60` | ready |
+| HEG3D/fcc_229_P_229_0_50 | -0.01633436 Ha | -3.74056844 | ZPF `rs60` | ready |
+| HEG3D/fcc_229_P_229_0_60 | -0.01371045 Ha | -3.13969305 | ZPF `rs60` | ready |
+| HEG3D/fcc_229_P_229_0_70 | -0.01181463 Ha | -2.70555027 | ZPF `rs70` | ready |
+| HEG3D/fcc_229_P_229_0_80 | -0.01038387 Ha | -2.37790623 | ZPF `rs80` | ready |
+| HEG3D/fcc_229_P_229_0_100 | -0.00836591 Ha | -1.91579339 | ZPF `rs100` | ready |
+| HEG3D/fcc_232_P_145_87_30 | -0.02669076 Ha | -6.19225632 | ZPF `rs40` | ready |
+| HEG3D/fcc_232_P_145_87_40 | -0.02025798 Ha | -4.69985136 | ZPF `rs40` | ready |
+| HEG3D/fcc_232_P_145_87_50 | -0.01634409 Ha | -3.79182888 | ZPF `rs50` | ready |
+| HEG3D/fcc_232_P_145_87_60 | -0.01371037 Ha | -3.18080584 | ZPF `rs60` | ready |
+| HEG3D/fcc_232_P_145_87_70 | -0.01181457 Ha | -2.74098024 | ZPF `rs70` | ready |
+| HEG3D/fcc_232_P_145_87_80 | -0.01038382 Ha | -2.40904624 | ZPF `rs80` | ready |
+| HEG3D/fcc_244_P_183_61_30 | -0.02666136 Ha | -6.50537184 | ZPF `rs40` | ready |
+| HEG3D/fcc_244_P_183_61_40 | -0.02025746 Ha | -4.94282024 | ZPF `rs40` | ready |
+| HEG3D/fcc_244_P_183_61_50 | -0.01634371 Ha | -3.98786524 | ZPF `rs50` | ready |
+| HEG3D/fcc_244_P_183_61_60 | -0.01371008 Ha | -3.34525952 | ZPF `rs60` | ready |
+| HEG3D/fcc_244_P_183_61_70 | -0.01181434 Ha | -2.88269896 | ZPF `rs70` | ready |
+| HEG3D/fcc_244_P_183_61_80 | -0.01038362 Ha | -2.53360328 | ZPF `rs80` | ready |
+| HEG3D/fcc_244_P_183_61_100 | -0.00836573 Ha | -2.04123812 | ZPF `rs100` | ready |
+| HEG3D/fcc_274_P_137_137_30 | -0.02670247 Ha | -7.31647678 | ZPF `rs40` | ready |
+| HEG3D/fcc_274_P_137_137_40 | -0.02025637 Ha | -5.55024538 | ZPF `rs40` | ready |
+| HEG3D/fcc_274_P_137_137_50 | -0.01634291 Ha | -4.47795734 | ZPF `rs50` | ready |
+| HEG3D/fcc_274_P_137_137_60 | -0.01370946 Ha | -3.75639204 | ZPF `rs60` | ready |
+| HEG3D/fcc_274_P_137_137_70 | -0.01181383 Ha | -3.23698942 | ZPF `rs70` | ready |
+| HEG3D/fcc_274_P_137_137_80 | -0.01038321 Ha | -2.84499954 | ZPF `rs80` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_30 | -0.02679068 Ha | -0.96446448 | ZPF `rs30` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_50 | -0.01638614 Ha | -0.58990104 | ZPF `rs50` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_80 | -0.01040546 Ha | -0.37459656 | ZPF `rs80` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.6 | -0.00963639 Ha | -0.34691004 | ZPF `rs86.6` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.7 | -0.00963668 Ha | -0.34692048 | ZPF `rs90` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.8 | -0.00962558 Ha | -0.34652088 | ZPF `rs90` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.9 | -0.0096145 Ha | -0.346122 | ZPF `rs90` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_87 | -0.00960345 Ha | -0.3457242 | ZPF `rs90` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_87.1 | -0.00959242 Ha | -0.34532712 | ZPF `rs90` | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_100 | -0.00838163 Ha | -0.30173868 | ZPF `rs100` | ready |
+| HEG3D/sc_7_P_7_0_50 | -0.0165516 Ha | -0.1158612 | ZPF `rs80` | ready |
+| HEG3D/sc_7_P_7_0_100 | -0.00845888 Ha | -0.05921216 | ZPF `rs100` | ready |
+| HEG3D/sc_14_P_7_7_30 | -0.02691772 Ha | -0.37684808 | ZPF `rs40` | ready |
+| HEG3D/sc_14_P_7_7_40 | -0.02042182 Ha | -0.28590548 | ZPF `rs40` | ready |
+| HEG3D/sc_14_P_7_7_50 | -0.01646436 Ha | -0.23050104 | ZPF `rs50` | ready |
+| HEG3D/sc_14_P_7_7_60 | -0.01380341 Ha | -0.19324774 | ZPF `rs60` | ready |
+| HEG3D/sc_14_P_7_7_70 | -0.01188941 Ha | -0.16645174 | ZPF `rs70` | ready |
+| HEG3D/sc_14_P_7_7_80 | -0.01044571 Ha | -0.14623994 | ZPF `rs80` | ready |
+| HEG3D/sc_14_P_7_7_90 | -0.00931739 Ha | -0.13044346 | ZPF `rs90` | ready |
+| HEG3D/sc_14_P_7_7_100 | -0.00841093 Ha | -0.11775302 | ZPF `rs100` | ready |
+| HEG3D/sc_19_P_19_0_50 | -0.01642052 Ha | -0.31198988 | ZPF `rs60` | ready |
+| HEG3D/sc_19_P_19_0_100 | -0.00839831 Ha | -0.15956789 | ZPF `rs100` | ready |
+| HEG3D/sc_27_P_27_0_50 | -0.01639434 Ha | -0.44264718 | ZPF `rs60` | ready |
+| HEG3D/sc_27_P_27_0_70 | -0.01185106 Ha | -0.31997862 | ZPF `rs70` | ready |
+| HEG3D/sc_27_P_27_0_90 | -0.00929056 Ha | -0.25084512 | ZPF `rs90` | ready |
+| HEG3D/sc_54_P_27_27_20 | -0.03924936 Ha | -2.11946544 | ZPF `rs30` | ready |
+| HEG3D/sc_54_P_27_27_50 | -0.01636955 Ha | -0.8839557 | ZPF `rs50` | ready |
+| HEG3D/sc_54_P_27_27_100 | -0.00837541 Ha | -0.45227214 | ZPF `rs100` | ready |
+| HEG3D/sc_66_P_33_33_20 | -0.03919462 Ha | -2.58684492 | ZPF `rs40` | ready |
+| HEG3D/sc_114_P_57_57_20 | -0.0391348 Ha | -4.4613672 | ZPF `rs40` | ready |
+| HEG3D/sc_128_P_64_64_110 | -0.00762897 Ha | -0.97650816 | ZPF `rs110` | ready |
+| HEG3D/sc_128_P_64_64_200 | -0.00426321 Ha | -0.54569088 | ZPF `rs200` | ready |
+| HEG3D/sc_162_P_81_81_20 | -0.03916885 Ha | -6.3453537 | ZPF `rs30` | ready |
+| HEG3D/sc_246_P_123_123_20 | -0.03912259 Ha | -9.62415714 | ZPF `rs40` | ready |
+
+## ZPF-2D — the same for the dilute 2D gas, 45 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%. Energies in Ha per electron. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/91f50ec17ea2315b3e6af7961b5e834ef0c06a39/research/proved-bounds/dilute-gas) (section 1b of the report), commit `91f50ec17ea2315b3e6af7961b5e834ef0c06a39`. Older rows stay valid.
+
+- **ZPF-2D:** as in section ZPF. In the plane the plasma frequency goes to zero for long waves, so the constant of the 3D bound is lost; it comes back through a second positive function T of the distance that is of positive type. The floor is [cl + (eps/2)(n T^(0) - T_per(0))]/rs + (1 - x) T_F/N, with T summed over the periods of the cell.
+- **Replay:** `cd dilute-gas && python3 check/replay2d.py`, 25 seconds.
+- **Kind of proof:** a proof on paper plus one inequality in the distance r (in 2D a second one in the momentum q) per density, checked for all values by a program: double precision with a bound for rounding and tails, interval arithmetic for the constants. Not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy; the same tests as in 3D. A separate agent attacked the proof (`dilute-gas/breaker/REPORT.md`): it derived the theorem again, computed every floor from the decimal numbers of the certificates alone with its own program, proved the inequality again for all distances with its own error bounds, checked the convention of the energy against the code of the benchmark, and saw the inequality fail when a number was spoilt on purpose. Verdict: sound.
+
+| QMBL instance | Certified lower E per electron | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_21_P_21_0_20 | -0.0510537 Ha | -1.0721277 | ZPF-2D `rs50` | ready |
+| HEG2D/square_21_P_21_0_30 | -0.0345741 Ha | -0.7260561 | ZPF-2D `rs50` | ready |
+| HEG2D/square_21_P_21_0_40 | -0.0261324 Ha | -0.5487804 | ZPF-2D `rs50` | ready |
+| HEG2D/square_21_P_21_0_75 | -0.0141263 Ha | -0.2966523 | ZPF-2D `rs75` | ready |
+| HEG2D/square_26_P_13_13_10 | -0.1001733 Ha | -2.6045058 | ZPF-2D `rs20` | ready |
+| HEG2D/square_26_P_13_13_20 | -0.0513879 Ha | -1.3360854 | ZPF-2D `rs20` | ready |
+| HEG2D/square_26_P_13_13_30 | -0.0346134 Ha | -0.8999484 | ZPF-2D `rs30` | ready |
+| HEG2D/square_26_P_13_13_50 | -0.0210028 Ha | -0.5460728 | ZPF-2D `rs50` | ready |
+| HEG2D/square_37_P_37_0_20 | -0.0510199 Ha | -1.8877363 | ZPF-2D `rs50` | ready |
+| HEG2D/square_37_P_37_0_30 | -0.0345641 Ha | -1.2788717 | ZPF-2D `rs50` | ready |
+| HEG2D/square_37_P_37_0_40 | -0.0261296 Ha | -0.9667952 | ZPF-2D `rs50` | ready |
+| HEG2D/square_37_P_37_0_75 | -0.0141263 Ha | -0.5226731 | ZPF-2D `rs75` | ready |
+| HEG2D/square_42_P_21_21_10 | -0.1003537 Ha | -4.2148554 | ZPF-2D `rs20` | ready |
+| HEG2D/square_42_P_21_21_20 | -0.0513879 Ha | -2.1582918 | ZPF-2D `rs20` | ready |
+| HEG2D/square_42_P_21_21_30 | -0.0346134 Ha | -1.4537628 | ZPF-2D `rs30` | ready |
+| HEG2D/square_42_P_21_21_50 | -0.0210028 Ha | -0.8821176 | ZPF-2D `rs50` | ready |
+| HEG2D/square_57_P_57_0_20 | -0.0509986 Ha | -2.9069202 | ZPF-2D `rs50` | ready |
+| HEG2D/square_57_P_57_0_30 | -0.0345577 Ha | -1.9697889 | ZPF-2D `rs50` | ready |
+| HEG2D/square_57_P_57_0_40 | -0.0261278 Ha | -1.4892846 | ZPF-2D `rs50` | ready |
+| HEG2D/square_57_P_57_0_75 | -0.0141263 Ha | -0.8051991 | ZPF-2D `rs75` | ready |
+| HEG2D/square_58_P_29_29_10 | -0.1002357 Ha | -5.8136706 | ZPF-2D `rs20` | ready |
+| HEG2D/square_58_P_29_29_20 | -0.0513879 Ha | -2.9804982 | ZPF-2D `rs20` | ready |
+| HEG2D/square_58_P_29_29_30 | -0.0346134 Ha | -2.0075772 | ZPF-2D `rs30` | ready |
+| HEG2D/square_58_P_29_29_50 | -0.0210028 Ha | -1.2181624 | ZPF-2D `rs50` | ready |
+| HEG2D/square_69_P_69_0_20 | -0.0510183 Ha | -3.5202627 | ZPF-2D `rs50` | ready |
+| HEG2D/square_69_P_69_0_30 | -0.0345636 Ha | -2.3848884 | ZPF-2D `rs50` | ready |
+| HEG2D/square_69_P_69_0_40 | -0.0261295 Ha | -1.8029355 | ZPF-2D `rs50` | ready |
+| HEG2D/square_69_P_69_0_75 | -0.0141263 Ha | -0.9747147 | ZPF-2D `rs75` | ready |
+| HEG2D/square_74_P_37_37_10 | -0.1002974 Ha | -7.4220076 | ZPF-2D `rs20` | ready |
+| HEG2D/square_74_P_37_37_20 | -0.0513879 Ha | -3.8027046 | ZPF-2D `rs20` | ready |
+| HEG2D/square_74_P_37_37_30 | -0.0346134 Ha | -2.5613916 | ZPF-2D `rs30` | ready |
+| HEG2D/square_74_P_37_37_50 | -0.0210028 Ha | -1.5542072 | ZPF-2D `rs50` | ready |
+| HEG2D/square_90_P_45_45_30 | -0.0346134 Ha | -3.115206 | ZPF-2D `rs30` | ready |
+| HEG2D/square_113_P_113_0_20 | -0.0510042 Ha | -5.7634746 | ZPF-2D `rs50` | ready |
+| HEG2D/square_113_P_113_0_30 | -0.0345594 Ha | -3.9052122 | ZPF-2D `rs50` | ready |
+| HEG2D/square_113_P_113_0_40 | -0.0261283 Ha | -2.9524979 | ZPF-2D `rs50` | ready |
+| HEG2D/square_113_P_113_0_75 | -0.0141263 Ha | -1.5962719 | ZPF-2D `rs75` | ready |
+| HEG2D/square_114_P_57_57_10 | -0.1002618 Ha | -11.4298452 | ZPF-2D `rs20` | ready |
+| HEG2D/square_114_P_57_57_20 | -0.0513879 Ha | -5.8582206 | ZPF-2D `rs20` | ready |
+| HEG2D/square_114_P_57_57_30 | -0.0346134 Ha | -3.9459276 | ZPF-2D `rs30` | ready |
+| HEG2D/square_114_P_57_57_50 | -0.0210028 Ha | -2.3943192 | ZPF-2D `rs50` | ready |
+| HEG2D/triangular_16_P_16_0_30 | -0.0346175 Ha | -0.55388 | ZPF-2D `rs30` | ready |
+| HEG2D/triangular_91_P_91_0_30 | -0.0346134 Ha | -3.1498194 | ZPF-2D `rs30` | ready |
+| HEG2D/triangular_91_P_91_0_40 | -0.026179 Ha | -2.382289 | ZPF-2D `rs40` | ready |
+| HEG2D/triangular_169_P_169_0_30 | -0.0346134 Ha | -5.8496646 | ZPF-2D `rs30` | ready |
