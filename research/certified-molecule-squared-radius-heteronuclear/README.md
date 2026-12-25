@@ -1,0 +1,3 @@
+# Heteronuclear extension of squared-radius tangent continuum lower
+
+Proof SHA256 75e08d0185a747f96dac61cd812977399082ff50dd8f3c7fcede5c1dc52bea84; independent audit SHA256 b22ae2ea0676aa72ab5adc6d526c9c4cea3cbc2267bc6177ee9a01bc168c5dd5. All ten selected exact spectral ranks, actual nuclear dilation and angular linear term/full associated-Legendre matrix with tail Schur; official CO and BeO geometry/source independently rechecked, fresh full root replay. Lower totals −156.222028060038 and −128.593271622506 Ha, +118.2153833591 and +72.8397373133 relative to previous registered continuum floors. FH and ClH nonwins recorded. Not an exact ground-state claim.
