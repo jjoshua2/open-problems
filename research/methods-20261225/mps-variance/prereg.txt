@@ -1,0 +1,7 @@
+Fri Dec 25 16:39:48 EST 2026
+t-J 4x8: states 470,750  E -18.92842  linear -18.96514  p=1.18 -18.95795
+t-J 4x8: states 750,1226  E -18.94359  linear -18.95793  p=1.18 -18.95488
+t-J 6x6, 4 holes: states 519,815  E -20.73831  linear -20.96195  p=1.18 -20.92287
+t-J 6x6, 4 holes: states 815,1286  E -20.80246  linear -21.15541  p=1.18 -21.09697
+Hubbard 3x4 U=8 5+5: states 105,160  E -7.95426  linear -8.09569  p=1.18 -8.06925
+Hubbard 3x4 U=8 5+5: states 160,240  E -7.99964  linear -8.03703  p=1.18 -8.02884
