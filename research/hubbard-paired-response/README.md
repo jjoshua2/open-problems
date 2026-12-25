@@ -54,13 +54,13 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 | cell | value to beat | psi0 trained | first fit | later fits, sampled or expected |
 |---|---|---|---|---|
 | 12x12, 60+60, U = 6 | -0.92516 | -0.9260(2) | -0.9286(2) | -0.929155(63), official verifier |
-| 12x12, 60+60, U = 6, no stripes (`12x12_60_6_uniform`) | -0.929155(63), our striped state | -0.9255(2) | -0.9294(2) | -0.9299 expected |
+| 12x12, 60+60, U = 6, no stripes (`12x12_60_6_uniform`) | -0.929155(63), our striped state | -0.9255(2) | -0.9294(2) | -0.929887(74), official verifier |
 | 12x12, 60+60, U = 4 | -1.0751 | -1.0741(1) | -1.0763(1) | -1.0765 expected |
 | 12x12, 60+60, U = 4, no stripes (`12x12_60_4_uniform`) | -1.0751 | -1.0752(1) | -1.0777(1) | -1.077833(48), official verifier |
 | 12x12, 60+60, U = 2 | -1.2950 | -1.2937(1), -1.2946(1) after 90 steps | -1.29573(6) | -1.2960 expected |
-| 12x12, 60+60, U = 2, no stripes (`12x12_60_2_uniform`) | -1.2950 | -1.2958(1) | -1.29670(5) | -1.2968 expected |
+| 12x12, 60+60, U = 2, no stripes (`12x12_60_2_uniform`) | -1.2950 | -1.2958(1) | -1.29670(5) | -1.296682(19), official verifier |
 | 4x24, 40+40, U = 4 | -1.07872 | -1.0811(1) | -1.0828(1) | -1.083196(60), official verifier |
-| 12x12, 63+63, U = 8 | -0.757472 | -0.7543(2) | -0.7572(2) | -0.7578(2) sampled, -0.7580 expected after a third fit |
+| 12x12, 63+63, U = 8 | -0.757472 | -0.7543(2) | -0.7572(2) | -0.758252(97), official verifier |
 | 8x8, 28+28, U = 8 | -0.7534 | -0.7511(1) | -0.7556(2) | -0.755992(82), official verifier |
 | 8x8, 28+28, U = 4 | -1.0147 | -1.0126(1) | -1.0152(1) | -1.015872(50), official verifier |
 | 8x8, 25+25, U = 8 | -0.9159 | -0.9115(1) | -0.9150(2) | -0.916452(77), official verifier |
