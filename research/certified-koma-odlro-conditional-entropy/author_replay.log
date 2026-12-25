@@ -1,0 +1,20 @@
+exact local hard-core exchange traces PASS, m=0..3, k=1..8
+finite cubic rooted-star incidence PASS
+conditional 2 sites t,k,b,q 19/50 1/40 83/50 38/25 A upper 808754068791/500000000000 pair RDM/N > 23027059/25000000000 0.00092108236
+conditional 2 sites t,k,b,q 29/100 1/20 83/50 38/25 A upper 808754068791/500000000000 pair RDM/N > 111931247/250000000000 0.000447724988
+conditional 3 sites t,k,b,q 49/125 1/40 24/25 167/100 A upper 335116254659/200000000000 pair RDM/N > 389074733/1000000000000 0.000389074733
+conditional 3 sites t,k,b,q 149/500 1/20 97/100 169/100 A upper 841344187087/500000000000 pair RDM/N > 413460627/1000000000000 0.000413460627
+conditional 4 sites t,k,b,q 21/50 1/40 79/100 37/20 A upper 870512511669/500000000000 pair RDM/N > 315998639/500000000000 0.000631997278
+conditional 4 sites t,k,b,q 8/25 1/20 83/100 99/50 A upper 892535240539/500000000000 pair RDM/N > 750497721/1000000000000 0.000750497721
+global same-constants seven-star nonwin at t,k 49/125 1/40 10719999/500000000
+global same-constants two-site nonwin at t,k 49/125 1/40 12800689/500000000
+global same-constants seven-star nonwin at t,k 149/500 1/20 14937073/1000000000
+global same-constants two-site nonwin at t,k 149/500 1/20 12790243/500000000
+global same-constants seven-star nonwin at t,k 21/50 1/40 113203721/1000000000
+global same-constants two-site nonwin at t,k 21/50 1/40 119768031/1000000000
+global same-constants seven-star nonwin at t,k 8/25 1/20 109028499/1000000000
+global same-constants two-site nonwin at t,k 8/25 1/20 121565383/1000000000
+global optimized two-site nonwin at seven-star screen t,k 77/200 1/40 362187/1000000000
+global optimized two-site nonwin at seven-star screen t,k 587/2000 1/20 2424927/500000000
+seven-star exact calibration t,k 77/200 1/40 pair RDM/N > 19667761/100000000000
+seven-star exact calibration t,k 587/2000 1/20 pair RDM/N > 95583683/1000000000000
