@@ -3820,3 +3820,5 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_10_O_R1_ccpvdz | -751927/1000000 Ha | -751927/100000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
 | Hchain/chain_30_O_R1.8_ccpvtz | -774331/1000000 Ha | -2322993/100000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
 | Hchain/chain_50_O_R1.8_ccpvdz | -771877/1000000 Ha | -771877/20000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
+
+| Hchain/chain_30_O_R1.2_ccpvdz | -78491/100000 Ha | -235473/10000 | HC-GAUSSIAN-ROWWISE | ready, directed interval and independent numeric check ([dense30](research/certified-hchain-gaussian-range/dense30_registered.json)) |

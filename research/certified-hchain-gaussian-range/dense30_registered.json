@@ -1,0 +1,43 @@
+[
+  {
+    "id": "Hchain/chain_30_O_R1.2_ccpvdz",
+    "source_sha": "eb9a4d6211ca15e5e40dd06971fe7a26cf5c675f",
+    "prior": "-299217/200000",
+    "lower_per_atom": "-78491/100000",
+    "lower_total": "-235473/10000",
+    "primary": {
+      "N": 30,
+      "R": "6/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.784909029126712,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.6027811724697507,
+          "eb": 2.7345078410260064,
+          "low_es": 0.0002868483903079522,
+          "low_eb": 0.001291476609855872,
+          "lowest": -0.9219035273548968,
+          "dim": 90
+        },
+        {
+          "m": 1,
+          "es": 1.115778625281675e-09,
+          "eb": 7.558139172891439e-09,
+          "low_es": 1.9537341299144638e-10,
+          "low_eb": 1.276808281533593e-09,
+          "lowest": 0.5694814229765969,
+          "dim": 30
+        }
+      ],
+      "constant": -0.15385603774979897
+    },
+    "independent_numeric": -0.7843252822557019
+  }
+]
