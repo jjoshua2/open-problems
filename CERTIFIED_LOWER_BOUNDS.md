@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**884 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**917 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3044,3 +3044,46 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 | tJ/square_64_O_h8_J0.4 | -0.696775 t | -44.5936 | FENT `tj04`, open cell | ready |
 | tJ/square_64_P_h8_J0.4 | -0.708794 t | -45.362816 | FENT `tj04` | ready |
 | tJ/square_144_O_h18_J0.4 | -0.703205 t | -101.26152 | FENT `tj04`, open cell | ready |
+
+
+## All-electron continuum atoms and ions (2026-12-25 UTC)
+
+[Proof, 33 source metadata blobs, code, exact rational primary and independent determinant checks](https://github.com/jjoshua2/open-problems/tree/21f1ca185f631f03ba897679a5faa4ff527fecf6/research/certified-atom-continuum). No finite-basis or ECP substitution. Pointwise exponential and angular Coulomb inequalities, fixed-spin Pauli shell filling and exact low-hydrogenic subspace Schur complement control the full continuum. All 33 improve repulsion-dropped Pauli energies; 31 beat the explicitly reproducible recent analytic Hofacker bound. For He/Li the latter is stronger and included with attribution. Earlier Seco (1989) and few-electron Pollak–Martinazzo results often give much stronger bounds; those numbers are not asserted as independently reproduced. These are registered lower certificates, not global best or official QMBL accepted scores.
+
+| QMBL instance | Certified physical lower total E | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Atom/Al_q0_s1_none | -75833080658849/270000000000 Ha, total | -75833080658849/270000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Ar_q0_s0_none | -831327774937/1350000000 Ha, total | -831327774937/1350000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/B_q0_s1_none | -13978813/500000 Ha, total | -13978813/500000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Be_q0_s0_none | -166250073/10000000 Ha, total | -166250073/10000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/C_q0_s0_none | -543704309911/12656250000 Ha, total | -543704309911/12656250000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/C_q0_s2_none | -543704542871/12656250000 Ha, total | -543704542871/12656250000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/C_q1_s1_none | -829830059/20000000 Ha, total | -829830059/20000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Cl_q0_s1_none | -16307797637993/30375000000 Ha, total | -16307797637993/30375000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Co_q0_s3_none | -14624803027849/9000000000 Ha, total | -14624803027849/9000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Co_q1_s2_none | -8051990568597/5000000000 Ha, total | -8051990568597/5000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/F_q0_s1_none | -114262916319/1000000000 Ha, total | -114262916319/1000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Fe_q0_s4_none | -400748520541249/270000000000 Ha, total | -400748520541249/270000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Fe_q1_s5_none | -893470770582001/607500000000 Ha, total | -893470770582001/607500000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/He_q0_s0_none | -341513/100000 Ha, total | -341513/100000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/K_q0_s1_none | -56040857679/80000000 Ha, total | -56040857679/80000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/K_q1_s0_none | -11092650693/16000000 Ha, total | -11092650693/16000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Li_q0_s1_none | -68410193/8000000 Ha, total | -68410193/8000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Mg_q0_s0_none | -1876049035661/8100000000 Ha, total | -1876049035661/8100000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/N_q0_s1_none | -50209118789633/810000000000 Ha, total | -50209118789633/810000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/N_q0_s3_none | -50209118789633/810000000000 Ha, total | -50209118789633/810000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Na_q0_s1_none | -454964032220743/2430000000000 Ha, total | -454964032220743/2430000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Ne_q0_s0_none | -7201828977161/48600000000 Ha, total | -7201828977161/48600000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Ni_q0_s2_none | -26930868077573/15187500000 Ha, total | -26930868077573/15187500000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Ni_q1_s1_none | -711799813302857/405000000000 Ha, total | -711799813302857/405000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/O_q0_s0_none | -1083048041083/12656250000 Ha, total | -1083048041083/12656250000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/O_q0_s2_none | -20056447457/234375000 Ha, total | -20056447457/234375000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/P_q0_s3_none | -16056407356897/40500000000 Ha, total | -16056407356897/40500000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/S_q0_s2_none | -1044679357919/2250000000 Ha, total | -1044679357919/2250000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Si_q0_s2_none | -6373474592419/18984375000 Ha, total | -6373474592419/18984375000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/V_q0_s3_none | -8845662363/8000000 Ha, total | -8845662363/8000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/V_q1_s4_none | -21902725677/20000000 Ha, total | -21902725677/20000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Zn_q0_s0_none | -37697002091933/18000000000 Ha, total | -37697002091933/18000000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/Zn_q1_s1_none | -84081627062933/40500000000 Ha, total | -84081627062933/40500000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
+| Atom/He_q0_s0_none | -3097137/1000000 Ha, total | -3097137/1000000 | ATOM-HOFACKER | ready, attributed Hofacker Theorem 2.1 |
+| Atom/Li_q0_s1_none | -8301249/1000000 Ha, total | -8301249/1000000 | ATOM-HOFACKER | ready, attributed Hofacker Theorem 2.1 |
