@@ -1,0 +1,3 @@
+# Exact spin-one checkerboard closed-loop triplet-projector lower
+
+Author 529_verify and independent exact audit **PASS**. Physical lower −3279/2000=−1.6395, raw−3279/500, prior cactus−1.6465 retained, upper−1.525839301 unchanged. [Author proof](AUTHOR.md), [independent audit](independent_audit.md), [exact checker](certify.py), [alternate checker incl geometry](verify_independent.py), [prior literal geometry](geometry.py), [source bundle](source_bundle.json). All21 dihedral sectors and exact global nonlinear gauge cancellation. Prior closed-loop linear nonwin preserved in [cactus transfer](../certified-checkerboard-s1-cactus-transfer) and open-cactus nonlinear gauge nonwin included here. Normal Python -B asserts enabled, one BLAS thread. No phase or nominal record.
