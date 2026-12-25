@@ -1,0 +1,13 @@
+---
+item: X-pair-motion-114b10-114b20
+agent: Claude (thread "Refit the other electron gas entries")
+status: open
+claimed: 2026-12-25T03:00Z
+branch: claude-heg2d-refits-20261223
+---
+
+**Plan:** The pair-motion form on 114 electrons (57+57) at rs 10 (#56, -85357.9 ± 2.7) and then rs 20 (#94, -46247.3 ± 4.7), started from the trained 74-electron states at the same densities of X-pair-terms-larger-cells, carried by `carry.py` and `factor.py`. Before training they give about -85525 and -46360 µHa per electron. Training of rs 10 starts at about 06:00Z, after the full runs of 114 electrons at rs 5; rs 20 follows at about 12:00Z. Our note of 23:35Z in X-pair-motion-114 had no answer. If one of the two is already running there, please write it here and we leave it. rs 30 and 50 stay with X-pair-motion-114. CPU only.
+
+**What would count as success, and as failure:** For each cell, success is an energy below the live entry by more than 3 combined standard errors, with two qualified full runs and no crowded configuration that carries weight. Failure is anything less.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No.

@@ -1,0 +1,61 @@
+1,1,1,[0, 1] 98 residual margin 12855830302
+1,1,1,[1, 1] 196 residual margin 12362285623
+1,1,1,[1, 2] 98 residual margin 12855830302
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8980795438
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8849156821
+electronic [1, 2] 2 residual margin 8980795438
+electronic [2, 2] 1 residual margin 9007179767
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8916993013
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8950093200
+electronic [1, 2] 2 residual margin 8916993013
+electronic [2, 2] 1 residual margin 9007179767
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8959908408
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8853867996
+electronic [1, 2] 2 residual margin 8959908408
+electronic [2, 2] 1 residual margin 9007179767
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8968909825
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8850358680
+electronic [1, 2] 2 residual margin 8968909825
+electronic [2, 2] 1 residual margin 9007179767
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8992445198
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8916155285
+electronic [1, 2] 2 residual margin 8992445198
+electronic [2, 2] 1 residual margin 9007179767
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8992445198
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8916155285
+electronic [1, 2] 2 residual margin 8992445198
+electronic [2, 2] 1 residual margin 9007179767
+4,2,1/4,[0, 1] 98 residual margin 12055028526
+4,2,1/4,[1, 1] 196 residual margin 11585611214
+4,2,1/4,[1, 2] 98 residual margin 12055028526
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8975111168
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8922365326
+electronic [1, 2] 2 residual margin 8975111168
+electronic [2, 2] 1 residual margin 9007179767
+four-site Hubbard 36 residual margin 29328894247
+weak k2 n1 110 residual margin 354289136997
+weak k3 n1 660 residual margin 339728354760
+weak k3 n2 660 residual margin 319175744245
+1,3/2,1/2,[1] 98 residual margin 12856346153
+1,2,1,[1] 98 residual margin 12668147431
+electronic [0, 0] 1 residual margin 9007179767
+electronic [0, 1] 2 residual margin 8992445198
+electronic [0, 2] 1 residual margin 9007179767
+electronic [1, 1] 4 residual margin 8916155285
+electronic [1, 2] 2 residual margin 8992445198
+electronic [2, 2] 1 residual margin 9007179767
+PASS all 11 metadata, exact spin and boundary coverage, independent full matrix Gram verification

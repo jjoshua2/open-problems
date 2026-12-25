@@ -244,3 +244,23 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Quantum dots (Dec 25 UTC)
 
 [73 newly covered finite quantum-dot systems](https://github.com/jjoshua2/open-problems/tree/60c85a887de7d801588601253ba98855420e7d5e/research/certified-qdot2d-oblate) (80 screened; seven previous N2 exact references retained). All independent arithmetic checks passed. Original application of standard elliptic charge theorem (Di Fratta arXiv:1505.04970) to the finite harmonic trap with free Pauli splitting; 65 choose oblate, eight Hall–Post radial pairs. N90 ω=1: lower 1875.437266 total Ha vs elementary 1503.702368, listed variational estimate 1946.27. No matching stronger explicit finite literature floor identified in bounded scan; Lieb–Solovej–Yngvason (arXiv:cond-mat/9502024) establish general rigorous quantum-dot electrostatic inequalities, not a directly compared numeric finite bound. No claim of worldwide novelty or official acceptance. Ledger ce4089279a452669a0f4ce20eaaead27db2503ee: 795 unique, 1949 historical rows.
+
+
+## Multi-electron Holstein (Dec 25 UTC)
+
+[11 newly covered](https://github.com/jjoshua2/open-problems/tree/2973f01741544549e94f4b0ed2c769c428e404e4/research/certified-holstein-infinite-phonon), all beat elementary completion square. Full-phonon local Schur cluster proof adds verified lower bounds rather than variational truncation. No stronger matching explicit numerical lower identified in source metadata (published DMRG/projected energies are not lower bounds). Four-site full electronic −10.828429, 51-site g2 −116.540700, L60 e4 −12.548038 total. All 11 independently checked; now 806 distinct/2023 history, ledger 6abedc1faf4faa2e9d39dc2a541e38c6d4bfbdac.
+
+
+## Hubbard–Holstein full-phonon extension (Dec 25 UTC)
+
+[Five stricter floors](https://github.com/jjoshua2/open-problems/tree/0b2cfd758a914e55c3ad3498654ca6426196255f/research/certified-hubbard-holstein-infinite-phonon) on 43 screened; exact transfer of all-phonon Schur lower with onsite repulsion and local AP gauge. Gains .003710–.043449/site, including 504 site +.007694. 38 nonwinners preserved; retain former stronger Lieb–Wu/k7 floors. Source metadata and independent rational/Gram checks passed. Ledger 3c6f90165de9d0978c103e14cdc18f79f0c7fad1: 806 distinct, 2028 rows.
+
+
+## Finite STO-6G hydrogen chains (Dec 25 UTC)
+
+[11 new separated-chain floors](https://github.com/jjoshua2/open-problems/tree/6f4865d78f1c36d8f3ce199ebd268f6d534e98a4/research/certified-hchain-sto6g-separated), sizes 20–102. Positive Coulomb squares and rigorous Gaussian integral arithmetic (explicit rounding bounds, not fully exact symbolic proof); alternate kernel/cuts and independent exact rational generalized spectrum check on 102. N102 R2.8 −0.5999 vs one-body floor −2.153824, DMRG estimate −0.50557. No identified matching published rigorous finite numerical comparator in bounded check, no basis-free transfer/global novelty/accepted record. Ledger d9666ab752b11b762681d27424321d292d9dba44: 817 unique, 2088 history. Dense 23 running.
+
+
+## Dense finite STO-6G hydrogen chains (Dec 25 UTC)
+
+[All 23 further finite-basis certificates](https://github.com/jjoshua2/open-problems/tree/0f753822e575f66957d122f5c4ca84b1a447d88b/research/certified-hchain-sto6g-dense) independently verified, distinct from 11 separated cases. All improve elementary repulsion-dropped floors; N102 R1 −0.4829 vs elementary −4.3548 and listed projected −0.340875 Ha/atom. No identified stronger matching explicit rigorous lower comparator in bounded source check; no general continuum or exact ground-state claim. Registry 554e90972d2ec8018a82a3986bc4d978b37d8c1c: 848 distinct, 2119 histories.

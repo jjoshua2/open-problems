@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 164 formulas, 118 pieces of code, 67 ideas.
+163 papers and other teams' entries, 165 formulas, 119 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -156,6 +156,7 @@ How to add an entry: [README.md](README.md).
 | [Energy of a total-spin singlet built on a polarized state](formulas/singlet-projection-energy.md) | ours | derived | HEG2D, HEG3D | V-001, E-148, E-147, E-146, E-006, V-072 … |
 | [The 36-parameter Slater-Jastrow-backflow base state, term by term](formulas/sjb-base-state.md) | standard | checked | HEG2D, HEG3D | V-023, V-067, V-071, E-114, F-034, F-095 |
 | [Soft upper limit on a logarithmic amplitude gate](formulas/smooth-ceiling-on-scalar-gate.md) | ours | derived | HEG2D | Q-06 |
+| [Smooth periodic pair distance for Jastrow/backflow terms, and the MIC kink trap](formulas/smooth-periodic-pair-distance.md) | ours | derived | HEG3D, HEG2D | X-refit-sc19-rs50-muse |
 | [Null models for a suspected transition: cube rule, covariance transfer and cumulants](formulas/smooth-response-null-models.md) | ours | derived | HEG2D | V-008, V-005, V-006, E-011, V-003, E-004 … |
 | [Three-electron angular features in 3D from solid harmonics](formulas/solid-harmonic-three-body-3d.md) | ours | checked | HEG3D | E-112, F-130 |
 | [Interpolation weight between P+Q and spectral outer amplitudes](formulas/spectral-interpolation-weight.md) | ours | derived | HEG2D | O-16, V-052, F-060, E-051 |
@@ -570,6 +571,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Paired energies for any amplitude coefficients from one pass over the draws](code/response-polynomials.md) | analysis | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Standalone 74- and 114-electron square states at rs = 30](code/rs30-packaged-square-states.md) | wavefunction | ChatGPT Codex layers, packaged by Grok Bot and Muse Spark | Apache-2.0 | HEG2D |
 | [sc14 rs-transfer + fresh-bank SR (own C sampler, dimensionally scaled base)](code/sc14-transfer-sr-muse.md) | optimizer | Muse Spark 1.3, Muse | Apache-2.0 (checkpoint); own scripts unlicensed local | HEG3D |
+| [sc7 polarized SJB capped crowding state (rs20/rs100)](code/sc7-polarized-sjb-capped-crowding.md) | wavefunction | Muse Spark 1.3, Muse | Apache-2.0 | HEG3D |
 | [scidis-discoveries: Lanczos-step states for t-J and Hubbard](code/scidis-discoveries.md) | wavefunction | O. Spjeldnas (scidis) | MIT (stated in the pull requests; the repository page could not be opened) | tJ, Hubbard, J1J2, Hchain, Heisenberg |
 | [Two-stratum comparisons of signed crystal energies and paired winding costs](code/signed-crystal-comparisons.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Total-spin-zero projection by angular quadrature, with checks](code/singlet-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |

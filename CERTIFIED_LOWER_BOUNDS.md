@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**795 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**848 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2678,6 +2678,7 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 - **Replay:** `cd squares-wide && python3 replay.py`, 1 minute per 8 x 8 file and 3 to 4 per 10 x 10 file on one core, up to 2.5 GB; `python3 table.py`, one second.
 - **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
 - **Checks:** replayed from a clean copy. A separate agent attacked the 8 x 8 certificates at J2 = 0, 1/2 and 13/20 with its own Pauli algebra, explicit states on the real cell and short runs on exactly solved cells (`square-range/breaker/REPORT.md`, part 2): sound, its values agree to 2e-13. The operator algebra agrees with the exact ground state of 16 sites (`check_exact.py`).
+- **10 x 10 check:** the same agent's program, run on `square10_1-2`, gives -0.505904560 before the allowance for rounding errors, and the proof -0.505904604 with it.
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
@@ -2744,3 +2745,167 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | J1J2/square_324_P_0.46 | -0.51496869 S·S | -667.39942224 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
 | J1J2/square_324_P_0.48 | -0.51043665 S·S | -661.5258984 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
 | J1J2/square_400_P_0.5 | -0.50590461 S·S | -809.447376 (Pauli) | RPC, SOS-W `square10_1-2` | ready |
+
+
+## Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC)
+
+[Proof, metadata, saved witnesses, independent integer Gram audit](https://github.com/jjoshua2/open-problems/tree/2973f01741544549e94f4b0ed2c769c428e404e4/research/certified-holstein-infinite-phonon). Covers all 11 previously missing Holstein instances. All improve completion-square/free-kinetic baseline. Ten selected bounds retain the full infinite oscillator space via Schur complement and a proved discarded-sector floor (nine dimer and one weak-coupling triple); four-site selected completed-square full electronic certificate. Independent complete finite matrix PSD, exact rational rounding and overlap coverage verification passed. All values total t, matching earlier Holstein convention. Standard Hamiltonian sources credited; no new variational upper or official acceptance.
+
+| QMBL instance | Certified physical lower E total | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_12_O_e4_w1_g1 | -6273779/500000 t, total | -6273779/500000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_12_P_e4_w1_g1 | -784223/62500 t, total | -784223/62500 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_16_O_e4_w1_g1 | -6273799/500000 t, total | -6273799/500000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_16_P_e4_w1_g1 | -1568451/125000 t, total | -1568451/125000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_24_O_e4_w1_g1 | -6273839/500000 t, total | -6273839/500000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_24_P_e4_w1_g1 | -1568461/125000 t, total | -1568461/125000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_4_P_e4_w4_g2 | -10828429/1000000 t, total | -10828429/1000000 | HOL-FULL-ELEC | ready, original finite certificate |
+| Holstein/chain_51_O_f25_w1_g0.5 | -38055889/1000000 t, total | -38055889/1000000 | HOL-PHONON3 | ready, original finite certificate |
+| Holstein/chain_51_O_f25_w1_g1.5 | -8194223/100000 t, total | -8194223/100000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_51_O_f25_w1_g2 | -1165407/10000 t, total | -1165407/10000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_60_O_e4_w1_g1 | -6274019/500000 t, total | -6274019/500000 | HOL-PHONON2 | ready, original finite certificate |
+
+
+## Hubbard–Holstein full-phonon dimer transfer (2026-12-25 UTC)
+
+[Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/0b2cfd758a914e55c3ad3498654ca6426196255f/research/certified-hubbard-holstein-infinite-phonon). Extends the Holstein Schur-tail certificate with local U/2 doubly occupied term and exact AP residual free kinetic. 43 screened; five strict verified improvements, 38 nonwinners retained. All nine nontrivial local blocks independently reconstructed and Gram-certified; source coupling lambda verified, conservative larger g² justified by evenness/concavity. Per-site t and storage totals as usual; not a phase or upper bound.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -980423/500000 t | -980423/15625 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -2355159/1000000 t | -2355159/31250 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -2125771/1000000 t | -2125771/31250 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -420519/200000 t | -420519/6250 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -10621/5000 t | -669123/625 | HH-PHONON2 | ready, original stronger certificate |
+
+## SOS-W at J2 = 0 — the plain 10 x 10 square improved, and what follows for larger and open plain squares, 49 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+[Pinned code, proof and certificate](https://github.com/jjoshua2/open-problems/tree/264429dc9148654e3e8554f2b5483a6c8693cf05/research/proved-bounds/squares-wide), commit `264429dc9148654e3e8554f2b5483a6c8693cf05`. Older rows stay valid.
+
+- **SOS-W `square10_0-1`:** method and code of the section SOS-W above, after more steps of the search. It proves -0.67502280 per site for the periodic 10 x 10 cell.
+- **RPC:** by the mirror argument (section RPC above) the same number holds on every larger even periodic square and on the infinite lattice. That is above the -0.6757537 of Left to Solve #277352 (mrcoven94), whose one certificate covers all sizes, so it also replaces the interior of the open squares. Corners and edges are the same as before. `squares-wide/table.py` makes all rows with exact fractions.
+- **Replay:** `cd squares-wide && python3 replay.py square10_0-1`, 4 minutes on one core, 2.5 GB; `python3 table.py`, one second.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. The agent that attacked the 8 x 8 certificates wrote its own program (`square-range/breaker`); run on this file it gives -0.675021311 before the allowance for rounding errors, and the proof -0.675021429 with it.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_36_O | -0.608617 S·S | -87.640848 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_64_O | -0.6254906 S·S | -160.1255936 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_100_O | -0.6355276 S·S | -254.21104 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_100_P | -0.6750228 S·S | -270.00912 (Pauli) | SOS-W `square10_0-1` | ready |
+| Heisenberg/square_144_O | -0.6421827 S·S | -369.8972352 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_144_P | -0.6750228 S·S | -388.8131328 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_196_O | -0.6469186 S·S | -507.1841824 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_196_P | -0.6750228 S·S | -529.2178752 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_256_O | -0.6504608 S·S | -666.0718592 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_256_P | -0.6750228 S·S | -691.2233472 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_324_O | -0.6532101 S·S | -846.5602896 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_324_P | -0.6750228 S·S | -874.8295488 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_400_O | -0.6554059 S·S | -1048.64944 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_400_P | -0.6750228 S·S | -1080.03648 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_484_O | -0.6572 S·S | -1272.3392 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_484_P | -0.6750228 S·S | -1306.8441408 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_576_O | -0.6586935 S·S | -1517.629824 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_576_P | -0.6750228 S·S | -1555.2525312 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_676_O | -0.659956 S·S | -1784.521024 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_676_P | -0.6750228 S·S | -1825.2616512 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_784_O | -0.6610374 S·S | -2073.0132864 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_784_P | -0.6750228 S·S | -2116.8715008 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_900_O | -0.6619739 S·S | -2383.10604 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_900_P | -0.6750228 S·S | -2430.08208 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1024_O | -0.6627928 S·S | -2714.7993088 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1024_P | -0.6750228 S·S | -2764.8933888 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1296_O | -0.6641568 S·S | -3442.9888512 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1296_P | -0.6750228 S·S | -3499.3181952 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1600_O | -0.665247 S·S | -4257.5808 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1600_P | -0.6750228 S·S | -4320.14592 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1936_O | -0.6661384 S·S | -5158.5757696 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1936_P | -0.6750228 S·S | -5227.3765632 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_2116_O | -0.6665258 S·S | -5641.4743712 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2304_O | -0.6668808 S·S | -6145.9734528 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2304_P | -0.6750228 S·S | -6221.0101248 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_2500_O | -0.6672074 S·S | -6672.074 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2704_O | -0.6675088 S·S | -7219.7751808 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2704_P | -0.6750228 S·S | -7301.0466048 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_3136_P | -0.6750228 S·S | -8467.4860032 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_3600_P | -0.6750228 S·S | -9720.32832 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_4096_O | -0.6689206 S·S | -10959.5951104 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_4096_P | -0.6750228 S·S | -11059.5735552 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_5184_P | -0.6750228 S·S | -13997.2727808 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_6400_P | -0.6750228 S·S | -17280.58368 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_7744_P | -0.6750228 S·S | -20909.5062528 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_9216_O | -0.6709575 S·S | -24734.17728 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_9216_P | -0.6750228 S·S | -24884.0404992 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_16384_O | -0.6719749 S·S | -44038.5470464 (Pauli) | RPC, interior from SOS-W | ready |
+| J1J2/square_144_O_0.8 | -0.5804635 S·S | -334.346976 (Pauli) | SOS-O at J2 = 0.7 plus diagonal bonds, interior from SOS-W | ready |
+
+
+## Finite minimal STO-6G hydrogen chains (2026-12-25 UTC)
+
+[Proof, basis/source hashes, metadata and independent interval replays](https://github.com/jjoshua2/open-problems/tree/6f4865d78f1c36d8f3ce199ebd268f6d534e98a4/research/certified-hchain-sto6g-separated). Eleven separated open neutral chains, 20–102 atoms. Coulomb positive-square completion in finite basis with certified inverse-overlap exchange residual, analytic Gaussian integral intervals and exact integer congruence check on 102 atoms. Two independent Boys kernel/outward calculations, distinct cuts, full H2/H4 CAR normal-order calibration. For N102 R2.8 rigorous −0.5999 vs elementary −2.153824 and recent DMRG −0.50557 (projected/variational estimates are not certified upper endpoints here). Original finite-basis lower proof, no basis-free or phase claim.
+
+| QMBL instance | Certified physical lower E/atom | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_102_O_R2.8_sto6g | -5999/10000 Ha | -305949/5000 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_20_O_R3.6_sto6g | -5479/10000 Ha | -5479/500 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R2.8_sto6g | -5977/10000 Ha | -65747/5000 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R2.8_sto6g | -374/625 Ha | -2244/125 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R3.2_sto6g | -5719/10000 Ha | -17157/1000 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R3.6_sto6g | -2743/5000 Ha | -8229/500 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R2.8_sto6g | -5993/10000 Ha | -5993/200 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R3.2_sto6g | -229/400 Ha | -229/8 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R3.6_sto6g | -5491/10000 Ha | -5491/200 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R4.2_sto6g | -2607/5000 Ha | -2607/100 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R2.8_sto6g | -1499/2500 Ha | -10493/250 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+
+## ENT16 and TRI19 for 8 more triangular cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. The certificates are those of the thread "Improve triangular magnet ground-state energy" (sections ENT16 and TRI19 above: code at commits `309e4a4be4c5d113e2bc0c498e56fa310512209d` and `91b6f7c4d8ee7199dd8274feff2df04c66176f32`); only the cells are new. [Check of the cells](https://github.com/jjoshua2/open-problems/tree/89854da2065c2c13b3ed0d29a05b42a1c96697c2/research/proved-bounds/entropy/triangular_cells.py), commit `89854da2065c2c13b3ed0d29a05b42a1c96697c2`.
+
+- **Periodic cells** (3 m^2 sites, m = 16, 20, 24): the 31 sites that the argument uses stay apart in all twelve orientations.
+- **Open rhombi:** 2 x 2 copies tile a torus that ENT16 covers. With the spins of each copy turned by a rotation of its own, bonds between copies have mean zero, so the open cell inherits the floor.
+- **XC6 x 24 cylinder:** ENT16 does not fit around the circumference, the 19 sites of TRI19 do; the exact average of its weights was checked on the torus made of two and three copies of the cylinder. E0 is concave in J2, so the line between the floors at J2 = 0 and 1/8 is a floor at 0.12.
+- **Replay:** `cd entropy && python3 triangular_cells.py LOWER`, seconds, integers only; LOWER is the folder `research/triangular-bounds/lower` of the branch `claude/project-thread-qqz0nh`.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_100_O | -0.56848 S·S | -227.392 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_144_O | -0.56848 S·S | -327.44448 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_196_O | -0.56848 S·S | -445.68832 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_256_O | -0.56848 S·S | -582.12352 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_768_P | -0.56848 S·S | -1746.37056 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_1200_P | -0.56848 S·S | -2728.704 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_1728_P | -0.56848 S·S | -3929.33376 (Pauli) | ENT16 | ready |
+| J1J2/triangular-XC6x24_144_PO_0.12 | -0.5366464 S·S | -309.1083264 (Pauli) | TRI19, line in J2 from 0 to 1/8, open cylinder | ready |
+
+
+## Dense finite STO-6G hydrogen chains (2026-12-25 UTC)
+
+[23 additional proof packages, metadata and independent interval replays](https://github.com/jjoshua2/open-problems/tree/0f753822e575f66957d122f5c4ca84b1a447d88b/research/certified-hchain-sto6g-dense). Same projected finite-basis Coulomb-square operator inequality as the separated batch; dense inverse and real-space cuts are independently replayed with alternate Boys kernel. Every conservative decimal endpoint beats the elementary repulsion-dropped one-body floor and is below listed energies (comparison only, not certified upper). Sizes 22–102, R=1–2.4 Bohr. For N102 R1: −0.4829 against elementary −4.3548 and projected −0.340875 Ha/atom. Finite STO-6G only, no basis-free claim.
+
+| QMBL instance | Certified physical lower E/atom | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_102_O_R1.4_sto6g | -0.6354 Ha | -64.8108 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_102_O_R1.8_sto6g | -0.6566 Ha | -66.9732 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_102_O_R1_sto6g | -0.4829 Ha | -49.2558 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R1.4_sto6g | -0.6355 Ha | -13.9810 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R1.8_sto6g | -0.6543 Ha | -14.3946 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R1_sto6g | -0.4935 Ha | -10.8570 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.2_sto6g | -0.5900 Ha | -17.7000 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.4_sto6g | -0.6354 Ha | -19.0620 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.6_sto6g | -0.6528 Ha | -19.5840 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.8_sto6g | -0.6551 Ha | -19.6530 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1_sto6g | -0.4898 Ha | -14.6940 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R2.4_sto6g | -0.6260 Ha | -18.7800 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R2_sto6g | -0.6491 Ha | -19.4730 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.2_sto6g | -0.5887 Ha | -29.4350 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.4_sto6g | -0.6354 Ha | -31.7700 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.6_sto6g | -0.6533 Ha | -32.6650 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.8_sto6g | -0.6559 Ha | -32.7950 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1_sto6g | -0.4857 Ha | -24.2850 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R2.4_sto6g | -0.6270 Ha | -31.3500 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R2_sto6g | -0.6501 Ha | -32.5050 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R1.4_sto6g | -0.6354 Ha | -44.4780 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R1.8_sto6g | -0.6563 Ha | -45.9410 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R1_sto6g | -0.4841 Ha | -33.8870 | HC-STO6G-DENSE | ready, interval-certified finite basis only |

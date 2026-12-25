@@ -7,7 +7,7 @@ outcome: helped
 evidence: two full runs with the verifier's samplers, gates and statistics (own Laplacian, 8 samples of each run compared with the verifier's); the unmodified scorer was not run
 branch: claude-heg2d-refits-20261223, folder research/heg2d-ladder/claude-pair-motion
 commit: c43c0cf5
-pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/92 (update drafted, waiting for M)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/92 (update not used: #437 holds the same form at the same energy)
 ---
 
 **What I tried:** The pair-motion form of X-pair-motion-second-order on 74 electrons at rs 5, from two starts. Energies in µHa per electron.

@@ -11,3 +11,5 @@ branch: claude-hubbard-strips-sampled-20261224
 **What would count as success, and as failure:** Success is two full-budget verifier runs below the listed value by more than 3 standard errors. Failure is a state that needs more than the maintainers' 4 GPU-hours per measurement, or DMRG that doesn't get below the listed value on 4 CPU cores.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no. It overlaps with X-hubbard-strips-dmrg on the rows and differs in the scoring; see the note in [README.md](README.md).
+
+**Update 2026-12-25:** done with U = 8 at 26 and U = 2 at 28 per spin (both below the listed values, see the log). U = 2 at 30 per spin is being scored. Dropped: U = 8 at 30 and U = 2 at 26 per spin. **Added: U = 2 at half filling (32 per spin),** which X-hubbard-strips-dmrg and N-06 left open.
