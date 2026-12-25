@@ -1,0 +1,6 @@
+independent primitive Ewald upper bcc -1.819616724743768
+independent primitive Ewald upper fcc -2.292431037018642
+independent primitive Ewald upper rect-3x3x2 -0.5103673076598338
+independent primitive Ewald upper sc -1.418648739737606
+all249 primitive reciprocal / Pauli direct and chord, all190 HF/c secants PASS, five strict active gains ['HEG3D/rect-3x3x2_36_P_18_18_86.7', 'HEG3D/rect-3x3x2_36_P_18_18_86.8', 'HEG3D/rect-3x3x2_36_P_18_18_86.9', 'HEG3D/rect-3x3x2_36_P_18_18_87', 'HEG3D/rect-3x3x2_36_P_18_18_87.1']
+all exact previous cap dependencies, finite190 and TDL11 total local improvements 218/22, reciprocal new, PASS

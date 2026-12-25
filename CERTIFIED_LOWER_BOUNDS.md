@@ -7124,3 +7124,15 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | tJ/square_26_P_h4_J0.6 | -444107311/468000000 t/site | -444107311/18000000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
 | tJ/square_26_P_h4_J0.8 | -263056129/234000000 t/site | -263056129/9000000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
 | tJ/square_26_P_h4_J1 | -40541147/31200000 t/site | -40541147/1200000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved direct exact lower, independently verified |
+
+## Credited Luo–Wei direct Coulomb dual and finite rectangular density chords (five strict active gains)
+
+[Author transfer and independent exact dual/geometry audit](research/certified-heg3d-luo-wei-eriksson-direct-duals/INDEPENDENT_AUDIT.md). Original Luo–Wei spline from arXiv:2612.23538v1; separate Eriksson AIRR Laguerre dual also independently verified, credited, and retained for local constraints. All249 actual 3D Gamma source files and prior exact anchors matched; five strict finite rectangular 3:3:2 N36 balanced same-sector density chords from r_s=86.6 anchor using classical cost <.898334805074170, 244 nonwins retained. No new active instance count, no literature originality/phase claim. Units Ha/electron, raw QMBL total ×36.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/rect-3x3x2_36_P_18_18_86.7 | -4813057227/500000000000 Ha/e | -43317515043/125000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
+| HEG3D/rect-3x3x2_36_P_18_18_86.8 | -4807935303/500000000000 Ha/e | -43271417727/125000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
+| HEG3D/rect-3x3x2_36_P_18_18_86.9 | -960564839/100000000000 Ha/e | -8645083551/25000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
+| HEG3D/rect-3x3x2_36_P_18_18_87 | -9595447737/1000000000000 Ha/e | -86359029633/250000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
+| HEG3D/rect-3x3x2_36_P_18_18_87.1 | -9585268579/1000000000000 Ha/e | -86267417211/250000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |

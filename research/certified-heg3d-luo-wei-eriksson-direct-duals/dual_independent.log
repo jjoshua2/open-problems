@@ -1,0 +1,5 @@
+Luo–Wei independent Chebyshev solve and Q>0 PASS
+23 independent shifted spline pieces nonnegative; g0,m2,C 0.9654035308834259 0.15364975671320966 0.8983348050741694
+all seven direct and four reciprocal exact Luo–Wei lower kernel minima PASS
+d3_M6 exact source Laguerre polynomial, all gamma critical 4 and cost 0.8989453603932066 PASS
+d3_M16 exact source Laguerre polynomial, all gamma critical 6 and cost 0.8983471711628265 PASS
