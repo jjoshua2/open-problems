@@ -1,0 +1,208 @@
+{
+ "162_10": {
+  "pr": 129,
+  "e": -53505.7,
+  "s": 21.0,
+  "var": [
+   -53210,
+   5,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null
+ },
+ "162_20": {
+  "pr": 121,
+  "e": -31514.1,
+  "s": 17.8,
+  "var": [
+   -31350,
+   5,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null
+ },
+ "114_20": {
+  "pr": 100,
+  "e": -31525.8,
+  "s": 14.1,
+  "var": [
+   -31390,
+   5,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null
+ },
+ "114_2": {
+  "pr": 124,
+  "e": 4976.9,
+  "s": 227.9,
+  "var": null,
+  "proj": [
+   4870,
+   60,
+   "projected auxiliary-field Monte Carlo in a finite basis, Lee, Malone and Morales, 2019"
+  ]
+ },
+ "114_0.5": {
+  "pr": 125,
+  "e": 3486682.3,
+  "s": 821.2,
+  "var": null,
+  "proj": [
+   3484530,
+   80,
+   "projected auxiliary-field Monte Carlo in a finite basis, Lee, Malone and Morales, 2019"
+  ]
+ },
+ "66_10": {
+  "pr": 140,
+  "e": -53772.6,
+  "s": 14.8,
+  "var": [
+   -53185,
+   10,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": [
+   -53728,
+   3.5,
+   "fixed-node diffusion with Slater-Jastrow nodes, Fantoni, 2013"
+  ]
+ },
+ "66_20": {
+  "pr": 112,
+  "e": -31656.5,
+  "s": 22.7,
+  "var": [
+   -31515,
+   5,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null
+ },
+ "66_5": {
+  "pr": 99,
+  "e": -76487.4,
+  "s": 98.4,
+  "var": [
+   -75830,
+   20,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": [
+   -76676,
+   2,
+   "fixed-node diffusion with Slater-Jastrow nodes, Fantoni, 2013"
+  ]
+ },
+ "66_2": {
+  "pr": 120,
+  "e": -2615.8,
+  "s": 305.8,
+  "var": null,
+  "proj": [
+   -2080,
+   40,
+   "fixed-node diffusion with Slater-Jastrow nodes, Fantoni, 2013"
+  ]
+ },
+ "66_1": {
+  "pr": 145,
+  "e": 572036.3,
+  "s": 184.1,
+  "var": [
+   574800,
+   250,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": [
+   572895,
+   35,
+   "fixed-node diffusion with Slater-Jastrow nodes, Fantoni, 2013"
+  ]
+ },
+ "114_10": {
+  "pr": 269,
+  "e": -53564.8,
+  "s": 1.1,
+  "var": [
+   -52760,
+   10,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ },
+ "114_5": {
+  "pr": 270,
+  "e": -75802.8,
+  "s": 2.7,
+  "var": [
+   -74335,
+   15,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ },
+ "114_1": {
+  "pr": 271,
+  "e": 599798.2,
+  "s": 21.6,
+  "var": [
+   603950,
+   250,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ },
+ "162_5": {
+  "pr": 272,
+  "e": -77455.1,
+  "s": 1.9,
+  "var": [
+   -76190,
+   15,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ },
+ "162_1": {
+  "pr": 273,
+  "e": 555085.4,
+  "s": 14.0,
+  "var": [
+   558100,
+   200,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ },
+ "246_5": {
+  "pr": 276,
+  "e": -75839.9,
+  "s": 1.7,
+  "var": [
+   -74430,
+   15,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ },
+ "246_1": {
+  "pr": 277,
+  "e": 593257.4,
+  "s": 11.7,
+  "var": [
+   596900,
+   150,
+   "Kwon, Ceperley and Martin, 1998, Slater-Jastrow"
+  ],
+  "proj": null,
+  "ours": true
+ }
+}
