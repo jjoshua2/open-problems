@@ -15,7 +15,7 @@ state:
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/87a6027faf4d1379e6ff2145c688c955166e50d0/cylinder-dmrg"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f8f44401fae50cbd1e439a377777be74c6d5e837/cylinder-dmrg"
   checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-cylinder-dmrg/J1J2-square_100_O_0.8-sized.h5"
   checkpoint_sha256: "3f2c420869210f23c1d1cb53f50b449f2d7f33a813d758587c3d62c53bd422f8"
   licence: "Apache-2.0"

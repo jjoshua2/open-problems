@@ -1,0 +1,28 @@
+system: "Spin-symmetric DMRG (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "J1J2/square_100_O_0.2"
+energy_per_site: -0.5653784881
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f8f44401fae50cbd1e439a377777be74c6d5e837/cylinder-dmrg"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-cylinder-dmrg/J1J2-square_100_O_0.2-sized.h5"
+  checkpoint_sha256: "ba4e29564cfa3b8eb37edc883249ff58c72bdb8d686c4da83b694829f368e4f0"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon 2.1 GHz virtual machine, 16 GB memory, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4
+  notes: "DMRG only. Our own mps-score took another 1.2 hours on 4 threads."
+paper: null
+date: "2026-12-24"
