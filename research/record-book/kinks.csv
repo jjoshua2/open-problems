@@ -66,9 +66,7 @@ HEG3D/sc_14_P_7_7_3,2026-12-23_jjoshua2_energy-factor,qmbl-heg3d-energy-factor/s
 HEG3D/sc_14_P_7_7_3,2026-12-24_jjoshua2_pair-amplitude,qmbl-heg3d-pair-amplitude/state.py:build,77d1a756c5,6,8.5e-11,9.5e+00,-0.0,smooth
 HEG3D/sc_14_P_7_7_5,2026-12-25_jjoshua2_pair-amplitude,qmbl-heg3d-pair-amplitude/state.py:build,0cff7aa89b,3,1.2e-11,3.5e+00,-0.0,smooth
 HEG3D/sc_14_P_7_7_20,2026-12-24_jjoshua2_sjb-beyond-modes-rs20,qmbl-heg3d-beyond-modes/state.py:build,f138c2bae3,6,6.1e-12,1.1e+00,-0.0,smooth
-HEG3D/sc_14_P_7_7_50,2026-12-23_jjoshua2_sjb-beyond-modes-rs50,qmbl-heg3d-beyond-modes/state.py:build,b6619b4e63,6,1.3e-12,4.2e-01,-0.0,smooth
 HEG3D/sc_162_P_81_81_20,2026-12-20_jjoshua2_sjb,research/heg3d-sc162/submission-sc162b20/state.py:build,deb6172a86,1,6.0e-11,1.2e+00,-0.0,smooth
-HEG3D/sc_19_P_19_0_5,2026-12-25_jjoshua2_pair-amplitude,qmbl-heg3d-pair-amplitude/state.py:build,217bc95e65,3,2.0e-11,5.4e+00,-0.0,smooth
-HEG3D/sc_38_P_19_19_0.5,2026-12-24_jjoshua2_pair-amplitude,qmbl-heg3d-pair-amplitude/state.py:build,c322f1b2de,4,,,,not reached
+HEG3D/sc_38_P_19_19_2,2026-12-24_jjoshua2_pair-amplitude,qmbl-heg3d-pair-amplitude/state.py:build,c322f1b2de,4,7.2e-12,6.0e+00,-0.0,smooth
 HEG3D/sc_54_P_27_27_15,2026-12-24_jjoshua2_pair-lifts,qmbl-heg3d-pair-lifts/state.py:build,a37e86fc05,4,1.6e-11,1.2e+00,-0.0,smooth
 HEG3D/sc_66_P_33_33_1,2026-12-24_jjoshua2_sjb-long-range-backflow,research/heg3d-cubes/claude-q14/longrange/entries/sc_66_P_33_33_1/state.py:build,569560e66e,10,2.1e-13,4.6e+00,-0.0,smooth

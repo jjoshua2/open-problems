@@ -141,6 +141,7 @@ electrons and 25 for 54.
 | 14 electrons, rs 5 | -0.079849(14) | -0.079932(3) | -0.079863 | -0.080025(21) |
 | 54 electrons, rs 1 | **0.529511(41)** | | 0.52973(10) | about 0.52934(17) |
 | 54 electrons, rs 5 | -0.079013(15), with the spin rule, the law and three-electron motion (below) **-0.0791400(64)**, verifier | | -0.079090(2) | about -0.07919(2) |
+| 114 electrons, rs 5, with the spin rule, the law and three-electron motion (below) | -0.07599(4) | | -0.074335(15), open entry -0.0758346(25) | about -0.07600(4) |
 | 114 electrons, rs 1, without lifts and three-electron terms | **0.599091(84)** | | 0.60395(25) | about 0.59877(6) |
 
 "About" marks our estimates (`../record-book/targets.csv`). At 54 electrons and rs 1 two methods that give no upper bound end above our variational energy: 0.529670(20) from auxiliary fields and
@@ -428,6 +429,10 @@ the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with 
 **54 electrons at rs 5 from shared numbers only** (`states/sc54_rs5_motion.txt`, engine ranges `59 59 30 30 12 8`). Theory, spin rule, `law_spin.txt` and the formula give -0.0791400(64) Ha per electron in two runs of the verifier (-0.07915(2) in our own sampling). The listed neural
 network has -0.079090(2), the listed fixed-node energy is -0.079036(3). No number was fitted to this cell alone. The law was learned from 17 cells, and this one is among them, but that doesn't matter: a law from the cells of other sizes only is forecast to gain -53(13) µHa per electron
 here, and the best numbers for this cell also -53. The formula took 800 samples of this cell for overlaps, no energies.
+
+**114 electrons at rs 5, a size that the law has never seen** (`states/sc114_rs5_motion.txt`, engine ranges `97 97 40 40 20 14`). On the same 592 samples the formula lowers the state from theory, spin rule and law by 44(13) µHa per
+electron. The energy with it is about -0.07599(4) Ha per electron, from 1,232 samples of our own. The best open entry has -0.0758346(25), the listed value is -0.074335(15), and our estimate of the exact energy is -0.07600(4). There is
+no verifier run yet: 16,384 samples take about 18 hours on one core.
 
 **What is left after it.** 14 electrons at rs 5 and 10, trained again with the formula (`states/sc14_rs5_motion.txt`, `states/sc14_rs10_motion.txt`), end 35 and 24 µHa per electron below the states before. The variance of the
 local energy fell by about 40% at both densities. What further terms could still give there, in µHa per electron, read off from forces and free of the noise bias:
