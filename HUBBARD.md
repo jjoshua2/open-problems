@@ -34,9 +34,9 @@ Two older entries of ours are still open on these cells, both higher: [#178](htt
 
 | Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|---|
-| 6x48 | 132+132 (1/12) | -0.673028(37) | **-0.682908(24)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | one full run, second under way | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
+| 6x48 | 132+132 (1/12) | -0.673028(37) | **-0.682917(17)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
 | 8x48 | 176+176 (1/12) | none listed | **-0.681048(21)** | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | one full run, second under way | [log](log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md) |
-| 6x48 | 120+120 (1/6) | -0.821889(33) | **-0.829884(25)** | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | one full run, second under way | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
+| 6x48 | 120+120 (1/6) | -0.821889(33) | **-0.829878(18)** | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
 | 12x12, U = 6 | 60+60 (1/6) | -0.925160(50) | **-0.929155(63)** | [#353](https://github.com/quantum-many-body-leaderboard/open-problems/pull/353) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
 | 12x12, U = 10 | 60+60 (1/6) | -0.761790(50) | **-0.765174(79)** | [#253](https://github.com/quantum-many-body-leaderboard/open-problems/pull/253) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-response-CLAUDE.md) |
 | 12x12, U = 15 | 60+60 (1/6) | -0.666900(50) | **-0.66863(12)** | [#254](https://github.com/quantum-many-body-leaderboard/open-problems/pull/254) | one short run | [log](log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md) |
@@ -114,7 +114,7 @@ All by our own sampling ([log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md))
 | 6x48 | -0.67303 ± 0.00004 | The same with every orbital freed | yes | [#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) |
 | 6x48 | -0.67820 ± 0.00003 | Fixed-node projection of the period-8 state | not as an entry | VarBench |
 | 6x48 | -0.680006 ± 0.000055 | Our propagator backflow | yes | [log](log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md) |
-| 6x48 | **-0.682908 ± 0.000024** | The same with a two-body response, mostly fitted on 6x16 | yes | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) |
+| 6x48 | **-0.682917 ± 0.000017** | The same with a two-body response, mostly fitted on 6x16 | yes | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) |
 | 6x48 | -0.6862 ± 0.0002 | Constrained-path AFQMC, charge period 8 | no | Xu et al. |
 
 Our live states are within 0.0033 (6x48) and 0.0044 (8x48) of AFQMC at period 8, which is not an upper bound. 8x48 stays 0.0019 above 6x48 at the same filling, while AFQMC sees 0.0008. Period 8 is nearly an open shell on the wider cell, which may be the reason.

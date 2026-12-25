@@ -37,9 +37,9 @@ One pull request can hold several cells: 284 pull requests cover 267 cells.
 | Evidence | Entries |
 |---|---:|
 | tensor network or exact, no sampling error | 28 |
-| two full verifier runs by us, both passed | 76 |
+| two full verifier runs by us, both passed | 78 |
 | two full-budget runs, both passed, with our own fast code for the state | 76 |
-| one full verifier run by us | 25 |
+| one full verifier run by us | 23 |
 | one full-budget run with our own fast code for the state | 4 |
 | two full verifier runs by us that disagree | 2 |
 | two full verifier runs by us, a gate fails | 1 |
@@ -231,7 +231,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | rectangular-6x40_240_P_105_12_t12_-0.3 | -0.619 | -0.63355 ± 0.00021 | [#381](https://github.com/quantum-many-body-leaderboard/open-problems/pull/381) | 70.6 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x40_240_P_105_12_t12_-0.2 | -0.6187 | -0.63056 ± 0.00019 | [#382](https://github.com/quantum-many-body-leaderboard/open-problems/pull/382) | 61.1 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x40_240_P_105_12_t12_-0.1 | -0.6206 | -0.63017 ± 0.00016 | [#383](https://github.com/quantum-many-body-leaderboard/open-problems/pull/383) | 58.7 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
-| rectangular-6x48_288_P_120_8 | -0.821889 ± 0.000033 | -0.829884 ± 0.000025 | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | 191.6 | one full verifier run by us | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md); the second full run is still going |
+| rectangular-6x48_288_P_120_8 | -0.821889 ± 0.000033 | -0.829878 ± 0.000018 | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | 210.6 | two full verifier runs by us, both passed | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
 | rectangular-6x48_288_P_126_8 | -0.749102 ± 0.000038 | -0.758245 ± 0.000018 | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | 217.4 | two full verifier runs by us, both passed | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md); the runs used the warm-up fix; [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) also open, at -0.754349 ± 0.000087 |
 | rectangular-6x48_288_P_126_12 | -0.626684 ± 0.000046 | -0.63446 ± 0.00013 | [#197](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197) | 58.4 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x48_288_P_126_12_t12_-0.5 | -0.6261 | -0.64666 ± 0.00024 | [#384](https://github.com/quantum-many-body-leaderboard/open-problems/pull/384) | 84.9 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
@@ -246,7 +246,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | rectangular-6x48_288_P_126_12_t12_0.15 | -0.6464 | -0.65299 ± 0.00012 | [#200](https://github.com/quantum-many-body-leaderboard/open-problems/pull/200) | 54.9 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x48_288_P_126_12_t12_0.2 | -0.6562 | -0.66262 ± 0.00014 | [#201](https://github.com/quantum-many-body-leaderboard/open-problems/pull/201) | 45.9 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
 | rectangular-6x48_288_P_126_12_t12_0.25 | -0.6669 | -0.67340 ± 0.00011 | [#389](https://github.com/quantum-many-body-leaderboard/open-problems/pull/389) | 59.6 | our own sampling, no verifier run | [log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md) |
-| rectangular-6x48_288_P_132_8 | -0.673028 ± 0.000037 | -0.682908 ± 0.000024 | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | 223.5 | one full verifier run by us | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md); the second full run is still going |
+| rectangular-6x48_288_P_132_8 | -0.673028 ± 0.000037 | -0.682917 ± 0.000017 | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | 242.2 | two full verifier runs by us, both passed | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
 | rectangular-6x64_384_P_168_8 | -0.7482 | -0.754192 ± 0.000073 | [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) | 82.1 | our own sampling, no verifier run | [log](log/2026-12-23-Q-12-CLAUDE.md) |
 | rectangular-8x16_128_P_56_8 | -0.7568 | -0.759058 ± 0.000037 | [#313](https://github.com/quantum-many-body-leaderboard/open-problems/pull/313) | 61.0 | one full verifier run by us | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | rectangular-8x16_128_P_56_8_t12_-0.2 | -0.7419 | -0.743581 ± 0.000087 | [#316](https://github.com/quantum-many-body-leaderboard/open-problems/pull/316) | 19.3 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md) |

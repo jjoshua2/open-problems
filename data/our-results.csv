@@ -374,7 +374,7 @@ Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,entered,-0.635717,0.000246,sampl
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,entered,-0.638865,0.00026,sampling,379,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,entered,-0.641912,0.000218,sampling,378,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,entered,-0.645734,0.00031,sampling,377,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
-Hubbard/rectangular-6x48_288_P_120_8,entered,-0.829884,2.5e-05,short run,222,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_120_8,entered,-0.829878,1.8e-05,short run,222,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12,entered,-0.634464,0.000125,sampling,197,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,entered,-0.626553,0.000163,sampling,202,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,entered,-0.627429,0.000167,sampling,203,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
@@ -389,7 +389,7 @@ Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,entered,-0.652986,0.00012,samplin
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,entered,-0.662622,0.00014,sampling,201,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,entered,-0.6734,0.000109,sampling,389,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x48_288_P_126_8,entered,-0.758245,1.8e-05,passed,399,log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md
-Hubbard/rectangular-6x48_288_P_132_8,entered,-0.682908,2.4e-05,short run,221,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_132_8,entered,-0.682917,1.7e-05,short run,221,log/2026-12-23-X-hubbard-6x48-other-fillings-CLAUDE.md
 Hubbard/rectangular-6x64_384_P_168_8,entered,-0.754192,7.3e-05,sampling,180,log/2026-12-23-Q-12-CLAUDE.md
 Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,started,,,,,claims/X-hubbard-tprime-0.2-cells.md
 Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,started,,,,,claims/X-hubbard-tprime-0.2-cells.md
