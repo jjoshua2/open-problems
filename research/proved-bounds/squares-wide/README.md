@@ -8,8 +8,8 @@ gained little. All floors are per site for H = sum S.S on edges (J1 = 1) + J2 su
 
 | J2, 8 x 8 | `../squares` | here | best energy | gap before | gap now |
 |---|---:|---:|---:|---:|---:|
-| 0.4 | -0.53266304 | -0.53116260 | -0.525653 | 1.33% | 1.05% |
-| 0.5 | -0.50884047 | -0.50656539 | -0.4989634 | 1.98% | 1.52% |
+| 0.4 | -0.53266304 | -0.53095525 | -0.525653 | 1.33% | 1.01% |
+| 0.5 | -0.50884047 | -0.50636741 | -0.4989635 | 1.98% | 1.48% |
 | 0.55 | -0.50123513 | -0.49901844 | -0.488820 | 2.54% | 2.09% |
 | 0.7 | -0.53427563 | -0.53386144 | -0.522091 | 2.33% | 2.25% |
 
@@ -17,11 +17,12 @@ From J2 = 0.8 on the older set is the better one on 8 x 8.
 
 | J2, 10 x 10 | `../squares` | here | best energy | gap before | gap now |
 |---|---:|---:|---:|---:|---:|
-| 0.4 | -0.53223553 | -0.53096666 | -0.524361 | 1.50% | 1.26% |
-| 0.45 | -0.51900776 | -0.51723470 | -0.510010 | 1.76% | 1.42% |
+| 0.4 | -0.53223553 | -0.53066439 | -0.524361 | 1.50% | 1.20% |
+| 0.45 | -0.51900776 | -0.51712747 | -0.510010 | 1.76% | 1.40% |
 | 0.5 | -0.50820160 | -0.50590461 | -0.497694 | 2.11% | 1.65% |
 | 0.55 | -0.50043598 | -0.49846736 | -0.486930 | 2.77% | 2.37% |
 | 0.6 | -0.49871562 | -0.49698546 | -0.478390 | 4.25% | 3.89% |
+| 0.7 | -0.53230434 | -0.53206644 | -0.519035 | 2.56% | 2.51% |
 
 At J2 = 0 the 10 x 10 certificate proves -0.67502280. By the mirror argument (below) this is also a floor of the infinite plain lattice and of every larger even
 square; the best one there was -0.6757537 (Left to Solve #277352, one certificate for all sizes).
@@ -42,8 +43,8 @@ square; the best one there was -0.6757537 (Left to Solve #277352, one certificat
 4. `proof.py` allows four spins per operator when it bounds the size of a commutator.
 
 More steps with `polish` help wherever the first run stopped with a large leftover: 550 steps moved 10 x 10 at J2 = 0 from -0.67608486 to -0.67502280
-(`logs/polish10_0.log`). The other certificates still have leftovers of 1e-5 to 3e-4 (`mismatch` in the replay). At 10 x 10 and J2 = 0.7 the first run
-ended at -0.53636, below the older -0.53230, and is not stored.
+(`logs/polish10_0.log`). 200 to 800 more steps for 8 x 8 at J2 = 0.4, 0.45, 0.5 and 0.65 and for 10 x 10 at 0.4 and 0.45 gained 1e-4 to 3e-4 each and left a `mismatch` of about 1e-5 in the replay (`logs/polish_more.log`).
+At 10 x 10 and J2 = 0.7 the first run ended at -0.53636, below the older -0.53230; more steps brought it just above. The other certificates still have leftovers of up to 3e-4.
 
 The 10 x 10 files for J2 = 1/2 and 3/5 lost one number each when they were first written (it did not fit into 32 bits). It was put back, both
 certificates were improved further, and the file format now uses 64 bits. A wrong number in a file can only spoil a floor, never raise it.
