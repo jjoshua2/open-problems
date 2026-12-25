@@ -1,0 +1,3 @@
+# Actual QMBL thermodynamic catalogue coverage audit
+
+Pinned official catalogue 8f93cdc52874c5da118c520485f6ce9b5d2eda16; registry snapshot 5e59717bbb83a19d34d06a259ec0a9aa243ae5b0. All 50 official instance IDs and source hashes checked. Registry contained 32 both-endpoint intervals, 15 lower-only cases and 3 absent (kagome spin½, pyrochlore spin½ and spin1), 47 total. Eleven Hubbard and four checkerboard/crossed-ruby lower-only rows are priorities for upper proofs. Numerical estimates, provisional unverified experiments and research-only cases are not counted as certified coverage. This is a dated census, not a live dashboard or accepted QMBL record count. Later updates belong in the live thermodynamic registry.

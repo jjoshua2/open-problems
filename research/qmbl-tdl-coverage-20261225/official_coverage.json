@@ -1,0 +1,413 @@
+{
+  "catalogue_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "registry_commit": "5e59717",
+  "registry_blob": "833657a35179927aae5ed776e3fff3ce13c5bf71",
+  "counts": {
+    "both": 32,
+    "lower_only": 15,
+    "absent": 3
+  },
+  "notes": "TFIsing is recorded in prose, not a table. Research-only Hubbard n=.75 U4 upper not counted until reproduced. Pyrochlore both spins assigned elsewhere. Kagome strong corrected archived full lower at LTS prior d976b0a... and upper #355117 awaiting fresh independent replay; no acceptance claims.",
+  "instances": [
+    {
+      "id": "Heisenberg/checkerboard_inf",
+      "path": "tdl/Heisenberg/checkerboard_inf.json",
+      "source_blob_sha": "f06a5a0abb417d3fa19867a9ad3346738c36f3d1",
+      "status": "lower_only",
+      "registry_line": "| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -109/50 | -0.513442 |",
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "path": "tdl/Heisenberg/checkerboard_inf_S1.json",
+      "source_blob_sha": "b619bb83ff09dbea46552ccc28da0336684da25c",
+      "status": "lower_only",
+      "registry_line": "| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -333/50 | -1.5339 |",
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf",
+      "path": "tdl/Heisenberg/crossedruby_inf.json",
+      "source_blob_sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "status": "lower_only",
+      "registry_line": "| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -541/250 | -0.48946 |",
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "path": "tdl/Heisenberg/crossedruby_inf_S1.json",
+      "source_blob_sha": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+      "status": "lower_only",
+      "registry_line": "| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -162/25 | -1.49 |",
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/kagome_inf",
+      "path": "tdl/Heisenberg/kagome_inf.json",
+      "source_blob_sha": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "status": "absent",
+      "registry_line": null,
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf",
+      "path": "tdl/Heisenberg/pyrochlore_inf.json",
+      "source_blob_sha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+      "status": "absent",
+      "registry_line": null,
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "path": "tdl/Heisenberg/pyrochlore_inf_S1.json",
+      "source_blob_sha": "01d13f6993f650371be90c57fb622f8605c7de65",
+      "status": "absent",
+      "registry_line": null,
+      "registry_blob_match": null
+    },
+    {
+      "id": "Heisenberg/square_inf",
+      "path": "tdl/Heisenberg/square_inf.json",
+      "source_blob_sha": "d31841b820161cac9451f19746c48d0dd1d27df3",
+      "status": "both",
+      "registry_line": "| Heisenberg/square_inf | -673596411/1000000000 = -0.673596411 | -16712069/25000000 = -0.668482760 | [-2.694385644,-2.673931040] | d31841b820161cac9451f19746c48d0dd1d27df3 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Holstein/chain_inf_f0.5_w1_g0.5",
+      "path": "tdl/Holstein/chain_inf_f0.5_w1_g0.5.json",
+      "source_blob_sha": "babdaff406b59dc07ca50b1ea4516b3afba03e68",
+      "status": "both",
+      "registry_line": "| Holstein/chain_inf_f0.5_w1_g0.5 | −1496887727/2000000000 = −0.7484438635 | −7174376099/10000000000 = −0.7174376099 | 0.0310062536 | −0.71863 | babdaff406b59dc07ca50b1ea4516b3afba03e68 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Holstein/chain_inf_f0.5_w1_g1.5",
+      "path": "tdl/Holstein/chain_inf_f0.5_w1_g1.5.json",
+      "source_blob_sha": "94c59267441136b637d87568c746ee5f707d4f2d",
+      "status": "both",
+      "registry_line": "| Holstein/chain_inf_f0.5_w1_g1.5 | −733/500 = −1.466 | −347510773/250000000 = −1.390043092 | 0.075956908 | −1.41606 | 94c59267441136b637d87568c746ee5f707d4f2d |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Holstein/chain_inf_f0.5_w1_g2",
+      "path": "tdl/Holstein/chain_inf_f0.5_w1_g2.json",
+      "source_blob_sha": "938fe870ad874f95548662c6b39d46d4c9b716e9",
+      "status": "both",
+      "registry_line": "| Holstein/chain_inf_f0.5_w1_g2 | −5460143/2500000 = −2.1840572 | −267621891/125000000 = −2.140975128 | 0.043082072 | −2.146283452 | 938fe870ad874f95548662c6b39d46d4c9b716e9 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "path": "tdl/Holstein/square_inf_e0.5_w1_g1.json",
+      "source_blob_sha": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+      "status": "both",
+      "registry_line": "| Holstein/square_inf_e0.5_w1_g1 | -512508983/250000000 = -2.050035932 | -206418309/125000000 = -1.651346472 | -1.652 ± .001 | d2d9137ecdf9e813839c8e07e1b8183c47cb1217 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "path": "tdl/Holstein/square_inf_e1_w1_g0.7.json",
+      "source_blob_sha": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+      "status": "both",
+      "registry_line": "| Holstein/square_inf_e1_w1_g0.7 | -1544425419/625000000 = -2.4710806704 | -2177463579/1000000000 = -2.177463579 | -2.1725 ± .0001 | 923e294327d820f3c95c7bc5436d0ca5ef5432bf |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "path": "tdl/Hubbard/square_inf_0.3_4.json",
+      "source_blob_sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_0.3_4 | -93884351/100000000 = -0.9388435100 | -86609/100000 = -0.8660900000 | 0.0727535100 | -0.8793 | cfd832d89c66ba7d3f77b66a27d2bd8922009f1d |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_8",
+      "path": "tdl/Hubbard/square_inf_0.3_8.json",
+      "source_blob_sha": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_0.3_8 | -93884351/100000000 = -0.9388435100 | -81877/100000 = -0.8187700000 | 0.1200735100 | -0.8534 | 0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.5_4",
+      "path": "tdl/Hubbard/square_inf_0.5_4.json",
+      "source_blob_sha": "491ac34355ba301523396fa3514533a01f7185ed",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_0.5_4 | -129145767/100000000 = -1.2914576700 | -2761/2500 = -1.1044000000 | 0.1870576700 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.5_8",
+      "path": "tdl/Hubbard/square_inf_0.5_8.json",
+      "source_blob_sha": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.5_8 | -129145767/100000000 = -1.29145767 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 | monotone from U=4: prior independently checked doped floor |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "path": "tdl/Hubbard/square_inf_0.6_4.json",
+      "source_blob_sha": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_0.6_4 | -138597697/100000000 = -1.3859769700 | -56567/50000 = -1.1313400000 | 0.2546369700 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "path": "tdl/Hubbard/square_inf_0.6_8.json",
+      "source_blob_sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.6_8 | -130757207/100000000 = -1.30757207 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 | new shared local spectrum |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.75_4",
+      "path": "tdl/Hubbard/square_inf_0.75_4.json",
+      "source_blob_sha": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.75_4 | -34147421/25000000 = -1.36589684 | -1.1491 | e3ca36d9f87a49e2493ceccbd6783b397a72a161 | concavity from U=0 [free kinetic] and U=6 [new shared local spectrum] |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.75_8",
+      "path": "tdl/Hubbard/square_inf_0.75_8.json",
+      "source_blob_sha": "842bc260abd366c5b61f3f45048a05e2c941c725",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.75_8 | -29527271/25000000 = -1.18109084 | -0.9666 | 842bc260abd366c5b61f3f45048a05e2c941c725 | prior exact U8 weighted gauge transfer |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_12",
+      "path": "tdl/Hubbard/square_inf_0.875_12.json",
+      "source_blob_sha": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 | new shared local spectrum |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_2",
+      "path": "tdl/Hubbard/square_inf_0.875_2.json",
+      "source_blob_sha": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_0.875_2 | -5802753/4000000 = -1.4506882500 | -62221/50000 = -1.2444200000 | 0.2062682500 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_4",
+      "path": "tdl/Hubbard/square_inf_0.875_4.json",
+      "source_blob_sha": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.875_4 | -126159793/100000000 = -1.26159793 | -1.032 | 332c4f19df08bfc6a866985df1bf4f0dc6e5518f | new shared local spectrum |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "path": "tdl/Hubbard/square_inf_0.875_6.json",
+      "source_blob_sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.875_6 | -109071563/100000000 = -1.09071563 | -0.87667 | 4520b4df9ded87f89567c4f0548aca5e21b92f45 | new shared local spectrum |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_8",
+      "path": "tdl/Hubbard/square_inf_0.875_8.json",
+      "source_blob_sha": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -0.773 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 | prior exact U8 weighted gauge transfer |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.8_2",
+      "path": "tdl/Hubbard/square_inf_0.8_2.json",
+      "source_blob_sha": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_0.8_2 | -14820031/10000000 = -1.4820031000 | -128151/100000 = -1.2815100000 | 0.2004931000 | -1.306 | dff72b8cdc46f0d79761afb51e162e84a450fcfa |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.8_4",
+      "path": "tdl/Hubbard/square_inf_0.8_4.json",
+      "source_blob_sha": "faa41160a30145919989238cec8f9f2e5945dc1e",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.8_4 | -132743339/100000000 = -1.32743339 | -1.11 | faa41160a30145919989238cec8f9f2e5945dc1e | concavity from U=0 [free kinetic] and U=6 [new shared local spectrum] |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.8_6",
+      "path": "tdl/Hubbard/square_inf_0.8_6.json",
+      "source_blob_sha": "235bd4e6aca33eacdd6d8435d2181cf01a770e3e",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.8_6 | -119961/100000 = -1.19961000 | -0.977 | 235bd4e6aca33eacdd6d8435d2181cf01a770e3e | new shared local spectrum |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.8_8",
+      "path": "tdl/Hubbard/square_inf_0.8_8.json",
+      "source_blob_sha": "b86aa15be6f356d302c54b883ec87c081c963379",
+      "status": "lower_only",
+      "registry_line": "| Hubbard/square_inf_0.8_8 | -54604567/50000000 = -1.09209134 | -0.88 | b86aa15be6f356d302c54b883ec87c081c963379 | prior exact U8 weighted gauge transfer |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "path": "tdl/Hubbard/square_inf_1_12.json",
+      "source_blob_sha": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_1_12 | −49138667/100000000 = −0.49138667 | −1707/5000 = −0.34140 | 0.14998667 | −0.3693 | f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "path": "tdl/Hubbard/square_inf_1_2.json",
+      "source_blob_sha": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_1_2 | −13557139/10000000 = −1.3557139 | −5741611/5000000 = −1.1483222 | 0.2073917 | −1.1763 | 1cf1ce3a4d8174fe10c549cde92286fb0928ca7c |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "path": "tdl/Hubbard/square_inf_1_4.json",
+      "source_blob_sha": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_1_4 | −108778831/100000000 = −1.08778831 | −8086979/10000000 = −0.8086979 | 0.27909041 | −0.8605 | d2142e63d89eb2fde7f3e6916fcae1dba0c23629 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_1_6",
+      "path": "tdl/Hubbard/square_inf_1_6.json",
+      "source_blob_sha": "357e92948bc374a63f0d37600657305fe96ba268",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_1_6 | −21348521/25000000 = −0.85394084 | −61343/100000 = −0.61343 | 0.24051084 | −0.6568 | 357e92948bc374a63f0d37600657305fe96ba268 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "path": "tdl/Hubbard/square_inf_1_8.json",
+      "source_blob_sha": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+      "status": "both",
+      "registry_line": "| Hubbard/square_inf_1_8 | −34457917/50000000 = −0.68915834 | −12189/25000 = −0.48756 | 0.20159834 | −0.5247 | eba7ebaa7dc1544d81c780345468d80ea5e79543 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1.json",
+      "source_blob_sha": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1 | -320756023/250000000 = -1.283024092 | -253123813/200000000 = -1.265619065 | 0.017405027 | -1.264 | 3dd6eb4774895bd29df0fd5bf330c3fde195405c |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1.json",
+      "source_blob_sha": "50e964788318ca50a5eb443e4607841b457c525b",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1 | -309156697/1000000000 = -0.309156697 | -307200293/1000000000 = -0.307200293 | 0.001956404 | -0.307 | 50e964788318ca50a5eb443e4607841b457c525b |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1.json",
+      "source_blob_sha": "1edec22e864d219845fe7466b662f0839c090f5e",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1 | -548696913/500000000 = -1.097393826 | -67608249/62500000 = -1.081731984 | 0.015661842 | -1.08 | 1edec22e864d219845fe7466b662f0839c090f5e |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1.json",
+      "source_blob_sha": "4528b024d58a487f591e3c508972028e9506c1b3",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1 | -179689979/200000000 = -0.898449895 | -221333943/250000000 = -0.885335772 | 0.013114123 | -0.884 | 4528b024d58a487f591e3c508972028e9506c1b3 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1.json",
+      "source_blob_sha": "161ad57010ebadf77a67ef42d3af527995928152",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1 | -370440273/500000000 = -0.740880546 | -4566617/6250000 = -0.730658720 | 0.010221826 | -0.726 | 161ad57010ebadf77a67ef42d3af527995928152 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1.json",
+      "source_blob_sha": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1 | -621842481/1000000000 = -0.621842481 | -153530459/250000000 = -0.614121836 | 0.007720645 | -0.607 | 29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1.json",
+      "source_blob_sha": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1 | -53260001/100000000 = -0.532600010 | -105346451/200000000 = -0.526732255 | 0.005867755 | -0.519 | 7c9a0e2119927f53e8c04d71551181fcbf435854 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1.json",
+      "source_blob_sha": "058de1cba6f8053563c0601098bda81661223238",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1 | -464770383/1000000000 = -0.464770383 | -11505947/25000000 = -0.460237880 | 0.004532503 | -0.454 | 058de1cba6f8053563c0601098bda81661223238 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1.json",
+      "source_blob_sha": "994320142304c06f5a964ce248a98c256e0630b1",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1 | -206080381/500000000 = -0.412160762 | -204293147/500000000 = -0.408586294 | 0.003574468 | -0.404 | 994320142304c06f5a964ce248a98c256e0630b1 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1.json",
+      "source_blob_sha": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1 | -46310931/125000000 = -0.370487448 | -45951739/125000000 = -0.367613912 | 0.002873536 | -0.364 | fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1",
+      "path": "tdl/HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1.json",
+      "source_blob_sha": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+      "status": "both",
+      "registry_line": "| HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1 | -336826897/1000000000 = -0.336826897 | -33447323/100000000 = -0.334473230 | 0.002353667 | -0.333 | caa69fe34b42d64d5cf539146df50a3032b7f9f2 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "J1J2/honeycomb_inf_0.25",
+      "path": "tdl/J1J2/honeycomb_inf_0.25.json",
+      "source_blob_sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "status": "both",
+      "registry_line": "| J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.423022120 | [-1.8239274,-1.69208848] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "J1J2/honeycomb_inf_0.3",
+      "path": "tdl/J1J2/honeycomb_inf_0.3.json",
+      "source_blob_sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "status": "both",
+      "registry_line": "| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.413004791 | [-1.8092,-1.652019164] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "ShastrySutherland/square_inf_J0.8_Jd1",
+      "path": "tdl/ShastrySutherland/square_inf_J0.8_Jd1.json",
+      "source_blob_sha": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+      "status": "both",
+      "registry_line": "| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.428216320 | [-1.8339132,-1.71286528] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |",
+      "registry_blob_match": true
+    },
+    {
+      "id": "TFIsing/square_inf_3.04438",
+      "path": "tdl/TFIsing/square_inf_3.04438.json",
+      "source_blob_sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+      "status": "both",
+      "registry_line": null,
+      "registry_blob_match": null
+    }
+  ]
+}
