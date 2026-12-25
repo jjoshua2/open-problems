@@ -15,7 +15,8 @@ The entry takes about 6.5 minutes on one core and 1.5 GB of memory.
 
 `proof/` is the Left to Solve entry (`proof/README.md` holds the proof). `parts/` are its pieces, joined by `parts/build.py` with the stored numbers. `tests/` compares
 the program with explicit state vectors and with older code: `test_seams.py run.py 3 0` (fitted gates) and `test_seams.py run.py 3 1` (random gates) apply all gates to 24-spin vectors and take under a minute each;
-`memtest.py` measures time and memory of a twelve-spin density for a random strip with real block sizes. `fit/` are the working scripts that found the numbers (with paths of the machine they ran on, and the strip engine `../search/su2.py`).
+`memtest.py` measures time and memory of a twelve-spin density for a random strip with real block sizes. `separate/` is an attempt to break the proof with separate code (ordinary spin states, own geometry): `densities.py`, `seams.py`,
+`whole.py`, `allowances.py`; each says on top how to run it. All of them agree with the proof program, to 14 digits where the energy is compared. `fit/` are the working scripts that found the numbers (with paths of the machine they ran on, and the strip engine `../search/su2.py`).
 
 ## The state
 
