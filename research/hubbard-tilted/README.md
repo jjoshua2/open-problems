@@ -31,6 +31,16 @@ Put these files over `research/hubbard-backflow` (branch `claude/project-thread-
 | 6, second fit, official verifier | -0.929887(74) | -0.929155(63) | -0.0007(1) |
 | 10, without the response | -0.7599 | -0.7620 | +0.002 |
 
-U = 2, 4 and the stripe at U = 6 are from `research/hubbard-paired-response` (branch `claude/project-thread-zi246i`). At U = 10 the training without stripes was stopped after about 50 steps and has no response fit, so that row is not an equal comparison. On the 288 sites at U = 6: -0.9290(3) expected without stripes, -0.92859(12) sampled with them.
+U = 2, 4 and the stripe at U = 6 are from `research/hubbard-paired-response` (branch `claude/project-thread-zi246i`). At U = 10 the training without stripes was stopped after about 50 steps and has no response fit, so that row is not an equal comparison. On the 288 sites at U = 6: -0.928890(100) without stripes (verifier with the patch), -0.92859(12) sampled with them.
 
 Stripes are the lower state of our family only above U = 6. Without the response the stripe leads at U = 6 already (-0.9260(2) against -0.9255(2)): the response lowers the state without stripes by 0.0037 and the stripe by 0.0026.
+
+## Energies on the 288 sites
+
+Verifier v1.14.3 with the patch, 8,192 samples, seed 1, qualified:
+
+| U | energy per site | listed (Roth et al. 2025) |
+|---|---|---|
+| 6 | -0.928890(100) | -0.91859(6) |
+| 4 | -1.077835(70) | -1.07256(5) |
+| 2 | -1.297741(29) | -1.29563(3) |
