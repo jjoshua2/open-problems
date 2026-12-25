@@ -278,3 +278,14 @@ Actual `Holstein/square_inf_e1_w1_g0.7`: certified physical lower improves from 
 ### First certified crossed-ruby upper endpoints (25 Dec)
 
 Actual `Heisenberg/crossedruby_inf` and `Heisenberg/crossedruby_inf_S1`, official blobs c1c0c980b64033ddc8a6827650b743076d248ec4 and 4b4cfb33df5f4ef9412ed21ffb994160689e5162. 24-spin four-ring cluster normalized nonorthogonal integer contraction and fixed Mz/spin inversion, cross-tile expectations zero exactly; independent 864-spin torus 2592-bond geometry and arbitrary-precision exact replay agree with independently reconstructed 230-bit CRT and directed FP enclosures. Existing exact lower retained. Six-ring all-spin Marshall floor −.467129273/−1.436237197 means every true ground-energy sequence has summed inter-ring exchange per site ≤−.009041480/−.019149064 respectively; excludes independent zero-local-moment ring products, not other phases. Nominal linked-cluster estimates are lower but not rigorous closures. [Proof, source witness, independent audit and negative screens](research/certified-crossedruby-tdl-upper). Research-only no competitive numerical submission. Coverage 50/50 actual TDL, 41 two-sided, 9 lower-only, not official score count.
+
+
+## Three actual high-density U8 square Hubbard upper endpoints
+
+| Actual QMBL TDL instance | Existing rigorous lower/site | Direct rigorous upper | Strongest rigorous upper/site | Official raw blob |
+|---|---:|---:|---:|---|
+| Hubbard/square_inf_0.75_8 | -29527271/25000000 = -1.18109084 | -198703/250000 = -0.794812 | -198703/250000 | 842bc260abd366c5b61f3f45048a05e2c941c725 |
+| Hubbard/square_inf_0.8_8 | -54604567/50000000 = -1.09209134 | -705113/1000000 = -0.705113 | -458351/625000 = -0.7333616 | b86aa15be6f356d302c54b883ec87c081c963379 |
+| Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -580227/1000000 = -0.580227 | -320593/500000 = -0.641186 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 |
+
+These three historical lower-only rows now have strict upper endpoints. Exact fixed-number tile ED-proposed integer state, charge Cayley gates at matched interblock seams, independent full CAR and trace signs, exact norm and all dressed cone terms, same exact Rayleigh rationals. Stronger upper at n=.8 and .875 uses separated macroscopic fixed-density regions of n=.75 and half-filled n=1 certified state −.48756 with precise spin balance and O(L) boundary cost. This is a trial-state upper **not** evidence that physical ground state phase-separates. Nominal numerical estimates are stronger but not rigorous comparisons here. [Proof, independent audit, credited archive dependency, geometry and nonwins](research/certified-hubbard-U8-high-density-upper). Research-only. Actual TDL coverage now 44/50 two-sided, 6 lower-only.

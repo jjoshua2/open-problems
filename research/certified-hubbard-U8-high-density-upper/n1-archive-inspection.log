@@ -1,0 +1,89 @@
+8a6a5299f2db46eb7a9aef7fdfebadab1b9dae06fdfe18ea1a2704b814492696 52431
+qmbl_hubbard_tdl_square_layers/exact_layers6_primary.log 1791
+qmbl_hubbard_tdl_square_layers/strong_lower_verify.log 232
+qmbl_hubbard_tdl_square_layers/strong_lower_screen.log 647
+qmbl_hubbard_tdl_square_layers/README.md 9419
+qmbl_hubbard_tdl_square_layers/only_spin.log 804
+qmbl_hubbard_tdl_square_layers/exact_layers8_primary.log 1804
+qmbl_hubbard_tdl_square_layers/exact_layers.py 6935
+qmbl_hubbard_tdl_square_layers/bond_spin_screen.py 1564
+qmbl_hubbard_tdl_square_layers/exact_layers8.log 1732
+qmbl_hubbard_tdl_square_layers/source_bundle.json 35126
+qmbl_hubbard_tdl_square_layers/layers8.log 1387
+qmbl_hubbard_tdl_square_layers/independent.py 3067
+qmbl_hubbard_tdl_square_layers/registered.json 799
+qmbl_hubbard_tdl_square_layers/verify_upper.py 7314
+qmbl_hubbard_tdl_square_layers/two_layer_U6_full.json 1644
+qmbl_hubbard_tdl_square_layers/independent_results.json 241
+qmbl_hubbard_tdl_square_layers/only_spin.py 221
+qmbl_hubbard_tdl_square_layers/layers_screen.py 4626
+qmbl_hubbard_tdl_square_layers/two_layer_U8.json 1053
+qmbl_hubbard_tdl_square_layers/corrected_independent.log 467
+qmbl_hubbard_tdl_square_layers/opt_layers8.log 3141
+qmbl_hubbard_tdl_square_layers/strong_lower_registered.json 369
+qmbl_hubbard_tdl_square_layers/exact_layers12_full.log 2945
+qmbl_hubbard_tdl_square_layers/ATTRIBUTION.md 757
+qmbl_hubbard_tdl_square_layers/cluster.py 8069
+qmbl_hubbard_tdl_square_layers/mass_screen.log 1207
+qmbl_hubbard_tdl_square_layers/check_package.log 181
+qmbl_hubbard_tdl_square_layers/internal.log 892
+qmbl_hubbard_tdl_square_layers/strong_lower_screen_failed.log 536
+qmbl_hubbard_tdl_square_layers/SHA256SUMS 5259
+qmbl_hubbard_tdl_square_layers/parity.py 784
+qmbl_hubbard_tdl_square_layers/verify_strong_lower.py 2783
+qmbl_hubbard_tdl_square_layers/official/U12.json 9845
+qmbl_hubbard_tdl_square_layers/official/U6.json 11755
+qmbl_hubbard_tdl_square_layers/official/U8.json 11758
+qmbl_hubbard_tdl_square_layers/layers8_pruned.log 2284
+qmbl_hubbard_tdl_square_layers/corrected_upper.log 482
+qmbl_hubbard_tdl_square_layers/bond_screen.py 2597
+qmbl_hubbard_tdl_square_layers/two_layer_U8_primary.json 1054
+qmbl_hubbard_tdl_square_layers/strong_lower_verify_failed2.log 699
+qmbl_hubbard_tdl_square_layers/parity.log 759
+qmbl_hubbard_tdl_square_layers/strong_lower_witness.json 561
+qmbl_hubbard_tdl_square_layers/two_layer_U6_primary.json 971
+qmbl_hubbard_tdl_square_layers/withdrawn_upper_results.json 1005
+qmbl_hubbard_tdl_square_layers/exact_layers6_full.log 2959
+qmbl_hubbard_tdl_square_layers/exact_layers8_full.log 2977
+qmbl_hubbard_tdl_square_layers/two_layer_U12_primary.json 1059
+qmbl_hubbard_tdl_square_layers/layers_pruned.py 4703
+qmbl_hubbard_tdl_square_layers/strong_lower_screen.py 1182
+qmbl_hubbard_tdl_square_layers/check_package.py 1013
+qmbl_hubbard_tdl_square_layers/layers_fast.py 4710
+qmbl_hubbard_tdl_square_layers/upper_results.json 1003
+qmbl_hubbard_tdl_square_layers/exact_layers12_primary.log 1809
+qmbl_hubbard_tdl_square_layers/screen.py 352
+qmbl_hubbard_tdl_square_layers/two_layer_U12_full.json 1829
+qmbl_hubbard_tdl_square_layers/check_internal.py 1773
+qmbl_hubbard_tdl_square_layers/mass_screen.py 243
+qmbl_hubbard_tdl_square_layers/strong_lower_verify_failed.log 699
+qmbl_hubbard_tdl_square_layers/two_layer_U8_full.json 1799
+qmbl_hubbard_tdl_square_layers/opt_layers.py 386
+qmbl_hubbard_tdl_square_layers/QMBL-LICENSE 11345
+# Two orthogonal spin-correlation layers for square Hubbard thermodynamic half filling
+
+Actual QMBL square Hubbard TDL U/t=6,8,12, t=1, n=1, no further hopping, fixed equal up and down electron populations. Raw official source JSONs at upstream pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 also re-fetched current main; Git hashes in source_bundle. QMBL all comparator entries are extrapolated or approximate. No matching qualifying deterministic variational claim found. New correlated trials are rigorous first-upper coverage (not exact ground states, not best numerical extrapolation, not proof of phase). Numeric HF baseline approximately -.59270, -.46588, -.32247; two-layer strict upper -.61343, -.48756, -.34140, improvement about .02, and ~.009–.011 over optimized correct one-dimer-layer *numerical* trial. Listed extrapolated -.6568, -.5247, -.3693 remain lower (6.6–7.6% gap). New upper's compact trial state is fixed normalized AF Slater plus two finite-depth exactly unitary local rotation layers and rigorous momentum integrals.
+
+**Prior U2/U4 upper parity issue:** the previous package's original upper claims had row parity defect, explicitly withdrawn and corrected in separate qmbl_hubbard_tdl_square_parity_correction archive. This package computes all 2x2 cell terms independently in full replay; no such omission. Lower U2/U4 unaffected. All intermediate negative screens preserved. Strong-U q=0 only: local doublon-hopping A unnecessary; pure exchange B gives better rigorous tractability and nearly the same numeric gain as general q,p. Unpruned arbitrary-q two-layer Majorana expansion too expensive and interrupted after one-layer check; approximate coarse pruning results not proofs. Exact pruning has explicit norm budget. Additional mass +/-20% screen retains D near optimum (proposal only).
+
+## Trial construction and geometry
+On every even LxL periodic square, fill lower band of spin-dependent staggered single-particle operator K - sigma D*(-1)^(x+y). Exactly Nup=Ndn=L²/2; normalization by orthonormal occupied orbitals. Momentum correlations from projector as in prior package; D>0. Hamiltonian H = -sum undirected nearest-neighbor bonds and spins (c_i† c_j + h.c.) + U sum n_up n_down. Apply disjoint horizontal dimers (anchor x even) then disjoint vertical dimers (anchor y even). For each anchor (x,y), choose B real skew rotating two singly occupied antiparallel spin configurations with phase supplied by exact two-hop CAR. Gate W=(I-pB)^(-1)(I+pB), parameter p multiplied by (-1)^(x+y). It preserves each local total occupation, each local doublon, and global spin populations, and exactly W^T W=I. Local orbital order up_i, up_j, down_i, down_j. Exact `check_reflection` verifies signed site-swap and spin-swap each map W(p) to W(-p), and onsite charge/doublon commute. Reflection x→1−x with spin swap reverses horizontal dimer ordering, changes parity of vertical anchors; likewise y reflection. Thus combined reflect+spin flip leaves trial invariant, and primary 4 hopping representatives cover the physical cell. Full replay does not rely on reduction: all eight outgoing hops for four sites summed /4. Onsite term unchanged by both layers; each staggered Slater site has doublon (1−m²)/4, m=average D/sqrt(D²+epsilon²), independent of sublattice. All observables finite light cone four or eight spatial sites; exact limit follows convergence of gapped Gaussian Riemann sums, polynomial local expectation in covariance; no extrapolation fit. No total-spin restriction required by benchmark; trial fixed equal spin populations, not a spin eigenstate.
+
+## Exact momentum covariance
+Copied corrected prior exact uniform midpoint periodic trapezoid method: midpoints over [0,pi], reflection to full 2N grid, Machin pi rational atan series and outward integer cosine Taylor/Chebyshev, sqrt and arithmetic enclosures. Analytic strip eta=min(D/8,1/8), 2 sinh eta < D/2 assures principal gapped sqrt analytic, M=max(4,20/D) bounds integrands including cos rx cos ty with distance ≤3. Two-axis Fourier alias tail <=4M/(exp(2N eta)-1), exact lower positive exp series. Primary N256, full N320. See earlier packet's detailed derivation. Covariance convention real symmetric spin blocks; diagonal 1/2 plus signed staggered projector, opposite sublattice -epsilon/E Fourier contribution. Every element exact interval.
+
+## Majorana projection and exact pruning
+Canonical local modes sorted spatial sites within spin, up before down. gamma_even=c+c†, gamma_odd=−i(c−c†). Ordered Hermitian unitary monomials M_k = i^(r(r−1)/2) Gamma_k, r popcount. All 256 local monomial matrices reconstructed independent of float using exact ±1,±i permutation phases (apply CAR rightmost first). For local exact rational Cayley V, common denominator d and integer W=dV, check W^T W=d² I. Exact transport coefficient numerator Tr(M_j^† W^T M_k W), denominator 16d². All 256 operator images reconstructed exactly in the full 16x16 matrix (not trusting rank or floating tolerance), HS isometry checked, identity fixed, parity preserved. Global operator adjoint of even local gate: split Majorana bitmask into active and rest, multiply CAR reordering sign from inversion counts, Hermitian phase i^(phase(K)−phase(active)+phase(new)−phase(K')) (even exponent), then restore canonical order. All transformed sums arbitrary length integer numerator with common exact denominator per layer. Exact multiplication by rational maps, final coefficients rational. This evaluates H transformed backwards: second-layer touching supports then first-layer touching newly expanded support. H initial hopping coefficients exactly ±1/2 in Hermitian Majorana form. Numerical helper only supplies integer cone geometry and exact binary representable +/-0.5 coefficients; no screen estimate or pruning threshold approximation used in proof.
+
+At intermediate steps discard tiny coefficients |c|<=cut, track exact sum of their absolute values. Each monomial is unitary and Hermitian, hence discarded operator norm <=sum |c|, and subsequent unitary adjoint does not increase norm. Final terms with unequal even/odd Majoranas per spin have exactly zero Gaussian Wick result, so vanish with no error. No other final pruning. Primary cut1e-7, full cut1e-8. Exact cumulative error added both ways. This is a rigorous controllable approximation of expectation, not a truncated physical Hilbert space.
+
+## Exact Wick and independent checks
+For real spin Gaussian, distinct even/even or odd/odd two-point correlations zero; even/odd i(I−2C). Wick Pfaffian reduces to determinant if balanced even/odd per spin, sign from moving even indices before odd and (-1)^(m(m−1)/2). Two disjoint spin blocks multiply, global Hermitian phase restored. Each determinant central rational matrix from integer interval midpoint; integer Bareiss with divisibility assertions. True I−2C spin covariance compression is a contraction (0≤C≤I); any selected square submatrix has column norms≤1. If per-entry center error δ, each column error≤mδ, determinant telescoping plus Hadamard gives rigorous bound m²δ(1+mδ)^(m−1). Clamp actual real determinant to [−1,1]. Exact fixed-point outward determinant/expectation intervals, arbitrary integer weighted sums and exact norm pruning. Primary and full intervals nested for all 3. Independent `check_internal.py`: direct 4-site Fock reduced spin RDM from Wick minors (different matrix representation), explicit signed CAR unitary embedding, direct W^T H W rational contraction, both internal bonds of each U agree. External cross-bond full cone 8-site proof handled exact Majorana, full cell replay separately evaluates all eight terms with different grid/cut. No claim fully independent cross-bond implementation; parent audit requested.
+
+## Lower
+Extension of prior exact weighted 3x3 cluster proof (all 125 signed symmetry blocks per U). Here alpha=1, no kinetic remainder. Screen three rational spatial weights (original, split-derived, uniform) and verify all 19 local particle counts plus SU(2) symmetry minimal-|Sz| reduction. Onsite coefficients sum 6U, hopping sum12, local chemical shifts U_i/2; translate every cluster around torus, divide by6 and restore U/2 at half filling. Exact signed CAR reflection subspaces complete, all projected matrices strict PSD by guarded integer Gram residual. Failed first U12 Gram margin fixed by lowering cut only, stored failed log. First honest floors not a claim close to ground state. Source and proof from prior local checker attributed.
+
+Replay: OPENBLAS_NUM_THREADS=1 python exact_layers.py 6 1/10000000 primary (also 8,12); OPENBLAS_NUM_THREADS=1 python exact_layers.py 6 1/100000000 full (also 8,12); OPENBLAS_NUM_THREADS=1 python check_internal.py; OPENBLAS_NUM_THREADS=1 python verify_strong_lower.py. Source and final endpoints checks via check_package.py. No public writes.
+
+Final strict lower endpoints U6 -0.85394084, U8 -0.68915834, U12 -0.49138667; all 375 local symmetry blocks passed. U12 second PSD proposal needed larger subtraction buffer (3000 integer units) in addition to cutoff cushion; both negative logs retained, no unverified bound recorded. Final upper from full exact replay rounded upward, nested in coarser primary. Source exact-ID issue/PR searches no matches on current main. The ordinary approximate comparator remains a good empirical target, not a certified competitor.
+

@@ -1,0 +1,306 @@
+{
+  "title": "Independent audit U=8 square Hubbard high-density direct and separated-domain TDL variational upper bounds",
+  "status": "PASS all three direct fractions exactly, two chord inequalities exact. No actual phase separation or numerical record claim.",
+  "source": {
+    "standalone": "67d9c58a2ca9dd3501ee780ec5e6e0c3b3a41dd5",
+    "sha256": "eb8c3b5c1e70887c4a17cfa1642a1c656693778372c219ff85f52ef054025f05",
+    "sha_verified": true,
+    "bytes": 9886,
+    "receipt": "2ed83b33865d85f90c4d1a3ab877fd2076b24e34",
+    "repo": "jjoshua2/open-problems"
+  },
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "raw": [
+      {
+        "path": "tdl/Hubbard/square_inf_0.75_8.json",
+        "pin": "842bc260abd366c5b61f3f45048a05e2c941c725",
+        "live": "842bc260abd366c5b61f3f45048a05e2c941c725",
+        "params": {
+          "U": 8,
+          "n": 0.75
+        },
+        "rows": [
+          {
+            "energy": -0.9666,
+            "type": "extrapolated",
+            "reported": "−0.9666(4)",
+            "method": "CP-AFQMC"
+          }
+        ]
+      },
+      {
+        "path": "tdl/Hubbard/square_inf_0.8_8.json",
+        "pin": "b86aa15be6f356d302c54b883ec87c081c963379",
+        "live": "b86aa15be6f356d302c54b883ec87c081c963379",
+        "params": {
+          "U": 8,
+          "n": 0.8
+        },
+        "rows": [
+          {
+            "energy": -0.88,
+            "type": "approximate",
+            "reported": "-0.88 0.03  [table gives value and uncertainty in separate columns]",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.877,
+            "type": "extrapolated",
+            "reported": "-0.877 0.001  [table gives value and uncertainty in separate columns]",
+            "method": "FN-DMC"
+          }
+        ]
+      },
+      {
+        "path": "tdl/Hubbard/square_inf_0.875_8.json",
+        "pin": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+        "live": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+        "params": {
+          "U": 8,
+          "n": 0.875
+        },
+        "rows": [
+          {
+            "energy": -0.766,
+            "type": "extrapolated",
+            "reported": "-0.766 0.001  [table gives value and uncertainty in separate columns]",
+            "method": "CP-AFQMC"
+          },
+          {
+            "energy": -0.759,
+            "type": "extrapolated",
+            "reported": "-0.759 0.004  [table gives value and uncertainty in separate columns]",
+            "method": "DMRG"
+          },
+          {
+            "energy": -0.749,
+            "type": "extrapolated",
+            "reported": "-0.749 0.002  [table gives value and uncertainty in separate columns]",
+            "method": "FN-DMC"
+          },
+          {
+            "energy": -0.766,
+            "type": "extrapolated",
+            "reported": "−0.766(1)",
+            "method": "CP-AFQMC"
+          },
+          {
+            "energy": -0.773,
+            "type": "extrapolated",
+            "reported": "−0.773(1)",
+            "method": "CP-AFQMC"
+          },
+          {
+            "energy": -0.766,
+            "type": "extrapolated",
+            "reported": "−0.766 ± 0.001",
+            "method": "CP-AFQMC"
+          },
+          {
+            "energy": -0.77063,
+            "type": "approximate",
+            "reported": "−0.77063 ± 0.00001",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7673,
+            "type": "extrapolated",
+            "reported": "−0.7673 ± 0.002",
+            "method": "iPEPS"
+          },
+          {
+            "energy": -0.756,
+            "type": "extrapolated",
+            "reported": "−0.7560 (error 0.0025); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "iPEPS"
+          },
+          {
+            "energy": -0.7632,
+            "type": "extrapolated",
+            "reported": "−0.7632 (error 0.0018); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "iPEPS"
+          },
+          {
+            "energy": -0.7629,
+            "type": "extrapolated",
+            "reported": "−0.7629 (error 0.0026); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "iPEPS"
+          },
+          {
+            "energy": -0.7581,
+            "type": "extrapolated",
+            "reported": "−0.7581 (error 0.0014); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "iPEPS"
+          },
+          {
+            "energy": -0.758,
+            "type": "approximate",
+            "reported": "−0.7580 (error 0.0005); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7437,
+            "type": "approximate",
+            "reported": "−0.7437 (error 0.0009); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7614,
+            "type": "approximate",
+            "reported": "−0.7614 (error 0.00005); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7691,
+            "type": "approximate",
+            "reported": "−0.7691 (error 0.001); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7706,
+            "type": "approximate",
+            "reported": "−0.7706 (error 0.00007); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7704,
+            "type": "approximate",
+            "reported": "−0.7704 (error 0.0003); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7706,
+            "type": "approximate",
+            "reported": "−0.7706 (error 0.00001); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7658,
+            "type": "approximate",
+            "reported": "−0.7658 (error 0.0008); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.762,
+            "type": "approximate",
+            "reported": "−0.7620 (error 0.00001); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.7689,
+            "type": "approximate",
+            "reported": "−0.7689 (error 0.0008); table columns 'Energy (t)' and 'Error (t)'",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.755,
+            "type": "approximate",
+            "reported": "E/t=-0.755 (+/- 0.007)",
+            "method": "DMET"
+          }
+        ]
+      },
+      {
+        "path": "tdl/Hubbard/square_inf_1_8.json",
+        "pin": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+        "live": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+        "params": {
+          "U": 8,
+          "n": 1
+        },
+        "rows": [
+          {
+            "energy": -0.5247,
+            "type": "extrapolated",
+            "reported": "-0.5247 0.0002  [table gives value and uncertainty in separate columns]",
+            "method": "AFQMC"
+          },
+          {
+            "energy": -0.5234,
+            "type": "approximate",
+            "reported": "-0.5234 0.0010  [table gives value and uncertainty in separate columns]",
+            "method": "DMET"
+          },
+          {
+            "energy": -0.5241,
+            "type": "extrapolated",
+            "reported": "-0.5241 0.0001  [table gives value and uncertainty in separate columns]",
+            "method": "DMRG"
+          },
+          {
+            "energy": -0.52315,
+            "type": "extrapolated",
+            "reported": "-0.52315 0.00005  [table gives value and uncertainty in separate columns]",
+            "method": "FN-DMC"
+          },
+          {
+            "energy": -0.5255,
+            "type": "approximate",
+            "reported": "-0.5255 –  [table gives value and uncertainty in separate columns]",
+            "method": "UCCSDTQ*"
+          },
+          {
+            "energy": -0.5243,
+            "type": "extrapolated",
+            "reported": "−0.5243(2)",
+            "method": "AFQMC"
+          }
+        ]
+      }
+    ],
+    "convention": "t=1, physical energy/site, Hubbard H=−Σ nearest both spin hopping +8 Σ n_up n_down, n total electrons per site, exact spin-balanced populations. No chemical potential shift, no t prime. Metadata official comparator rows all extrapolated/approximate, no strict upper from these."
+  },
+  "credited_n1": {
+    "path": "research/certified-hubbard-square-tdl-layers/proof.tar.gz",
+    "git_blob": "d8cbc36cd9802790d99c2ff90b329f58b2cbc351",
+    "sha256": "8a6a5299f2db46eb7a9aef7fdfebadab1b9dae06fdfe18ea1a2704b814492696",
+    "sha_verified": true,
+    "prior_independent_audit_sha256": "d8574706425c2273a2b0e3c6189a3c7390d2b08aea323098e2cb8b56ae843388",
+    "frozen_upper": "-12189/25000",
+    "raw_full_hi": "-4474424920086166131331082956347249911052924541/9177029181964982483485088006503202500000000000",
+    "scope": "Imported earlier independently verified gapped AF Slater/two orthogonal spin exchange layers proof; archive SHA checked and exact full interval upward endpoint rechecked. Full Wick/covariance proof not independently rerun in this audit."
+  },
+  "blobs": {
+    "fresh_original_replay_log": "2cf497ec1754014c9142de52c76815be4cdcd94c",
+    "independent_full_CAR_code": "d4412827fb9c7b3d92f58495db2ae20990a6a7b3",
+    "independent_full_CAR_log": "fa71aac5b90588a0e52aee098e9ea177906c59d2",
+    "chord_count_code": "bfbef75911c6a89d184533bc8c04198a6abae9b8",
+    "chord_count_log": "111810d2692eec7b121be01997f349face401c4b",
+    "n1_archive_inspection": "6e03c38c7b86c996d7b02ee9eb68f26e184e8bb7",
+    "n1_frozen_endpoint_excerpt": "13e2e0b8f2f9f0dcacd3e609fb4fa8d8b4bd0c2a",
+    "n1_exact_rounding_check_code": "44324dffef9172133aa0cdb4d140e73ecf4a0935",
+    "n1_exact_rounding_check_log": "da355d08b1b8ba1b08fbaa64d7ee3542975941eb"
+  },
+  "review": [
+    "Fresh original source runs all3 exact Rayleigh replays, same q hashes as initial receipt. Lanczos only integer trial proposal; alternate independently computes Python exact norm before trusting int64 sum (actual norm ~2^48 for each). Within spin sector explicit annihilate occupied i and create unoccupied j with sign from successive lower occupied mode counts, multiply −1 for kinetic. This equals source strictly-between bit parity (up and down spin-major sectors: parity of preceding up modes cancels twice for down hops). Independent alternate hopping matrices and exact block Hamiltonian q expectation agree all three. onsite U=8 double counts q diagonal shared up/down site, no shift. Actual integer q magnitude and row sum ≤12N bound guard; exact Python norm Q<2^49, integer block absolute contribution ≤12NQ<2^62 via absolute row sum and Cauchy.",
+    "Block (X,Y,e)=(3,4,9),(2,5,8),(2,4,7), open NN edges. Fixed separate Nup=floor(e/2), Ndn=ceil(e/2); odd e alternate q transpose in x-block parity, each 2X×Y repeat cell has exact equal spin counts. Global spin swap reorders species blocks with constant phase (−1)^(Nup Ndn), cancels density. Bare product fixed numbers means cross-block hopping means zero. Pattern gate partner pairs across x boundary; axis2 adds y boundary partners only at interior x, thus no site in two gates. Independent all unordered pairs on compatible finite torus 3×4 and4×3 repeated cells verify exactly 2 sites' worth of bonds (2N) and disjoint reciprocal gate pair coverage and exact spin counts. Each local onsite/hopping support touches ≤2 disjoint gates, union ≤4 sites. Only gates touching operator matter since all even, disjoint supports commute; conjugation backwards finite causal cone.",
+    "Dimer local generator A=[K,D] (D local doublon sum), K physical hopping − with direct CAR. A_yx=(D(x)−D(y))K_yx skew real. Cayley W=(I−A/25)^−1(I+A/25) exact orthogonal, each spin number preserved. A skew guarantees invertibility, because x^T(25I−A)x=25||x||². Source embeds local gate by signed old/new occupied-mode permutation, independent alternate computes selected/rest rearrangement parity from occupied-pair inversions and verifies full exact integer column identity (25I−A_global) W_embed_int = denom*(25I+A_global) for every n≤4 local cone pair encountered, A_global built by direct full CAR. This independently confirms all embedding signs and parity behavior, no hidden Jordan-Wigner error.",
+    "RDM direct independent alternate packs every full-block occupation bit pair x (including distinct spin-swapped orientation) into selected modes and complement, signs via vectorized selected occupied mode crossings with lower complement plus within selected permutation inversion. Checks (row,col) injection all x, exact integer QQ^T and trace equals Python exact qnorm; every dot absolute partial sum ≤Q by Cauchy. Source factorized formula sign up/down individual reorder × moving selected down before complementary up matches algebra. For product across blocks local reduced densities factor in block-major selected mode order: bringing all selected S_b ahead of complementary R_b yields extra sign (−1)^{Σ_{i<j} N_Ri N_Sj}. In any nonzero block trace summand, complement bra=ket and fixed block spin populations imply selected counts equal bra/ket, so extra signs square to1. Then signed permutation from block-major to spin-major cone yields correct physical density. Alternate verifies all RDMs not only representative, exact Kronecker, parity conjugation and trace. Applies integer W denominator on both matrix axes to obtain U R U^T, checks trace multiplication and symmetry, contracts onsite and explicit CAR hop on dressed density for each of 48/30/72 terms, without difference-from-bare shortcut. Every exact final ratio equals original. No approximate state normalization accepted.",
+    "TDL direct upper: repeat normalized fixed-number block product plus disjoint even gates on larger compatible tori, exact term expectations determined by finite cell causal cone. Fixed n spin populations exactly by compatible sizes. For arbitrary growing boxes, omission of wrap bonds/gates affects O(perimeter) bounded local terms, can tile interior and fill O(perimeter) remainder at fixed density with bounded-energy number state. Short-range thermodynamic variational bound no extrapolation. At n=.75 direct U is –.794812 upward; .8 direct –.705113, .875 direct –.580227. Round rational ceil(1e6 E)/1e6 exact verified all. Numerical comparator energies are substantially lower but uncontrolled; no new best nominal record.",
+    "Separated-domain chord: choose total L×L square L=120k. For n=.8, left region width 4L/5, right region L/5. For n=.875, equal widths L/2. Region A (.75) dimensions compatible with 6×4 cell; B (1) even rectangular compatible 2×2 two-layer Slater state. Both widths and height grow, fixed exact per-spin counts A*3/8+B*1/2; sum exactly nL²/2 each. Verified L120,240,360. Credited n=1 state is finite rectangular even torus filled gapped band, separate equal Nup,Ndn; both dimensions →∞ assures momentum Riemann sums converge to same covariance and finite-depth local energy. Finite regional torus state can be restricted as a vector on rectangular open region without changing normalization or particle sectors; removing summed wrap bonds and accounting true spatial interface alters energy by O(L) bounded hopping terms, onsite terms unchanged. Gates wrapping within regional trial need not be removed (trial states can be arbitrary); energy Hamiltonian difference only boundary edges. Fermionic product of two fixed-Nup,Ndn regions has cross-interface hopping identically zero by particle-number change, or same boundary norm estimate. Thus macroscopic fixed-density trial upper U(.8)≤4/5 U(.75)+1/5 U(1), .875≤1/2 each, exact area fractions. Not proof of actual phase separation, coexistence, convex hull optimality or stability of uniform ground state; just energies of valid separated trials."
+  ],
+  "results": [
+    {
+      "n": "3/4",
+      "direct_exact": "-876587876246045562610001569237827512020518042621/1102886189975306539863921757767325551407015699392",
+      "direct_upper": "-198703/250000",
+      "best_this_packet": "-198703/250000"
+    },
+    {
+      "n": "4/5",
+      "direct_exact": "-1944149786929649468165894915352528321484810848009/2757215881198093890252514254406695857679751761860",
+      "direct_upper": "-705113/1000000",
+      "chord_upper": "-458351/625000",
+      "best_this_packet": "-458351/625000"
+    },
+    {
+      "n": "7/8",
+      "direct_exact": "-63992477378401158364988461164764461833367850577/110288609088286228778053200807253870093195100000",
+      "direct_upper": "-580227/1000000",
+      "chord_upper": "-320593/500000",
+      "best_this_packet": "-320593/500000"
+    }
+  ]
+}

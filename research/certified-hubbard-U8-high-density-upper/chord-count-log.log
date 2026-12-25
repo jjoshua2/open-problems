@@ -1,0 +1,7 @@
+REGION counts 120 96 24 density 4/5 N_up=N_down 5760 boundary 240
+REGION counts 120 60 60 density 7/8 N_up=N_down 6300 boundary 240
+REGION counts 240 192 48 density 4/5 N_up=N_down 23040 boundary 480
+REGION counts 240 120 120 density 7/8 N_up=N_down 25200 boundary 480
+REGION counts 360 288 72 density 4/5 N_up=N_down 51840 boundary 720
+REGION counts 360 180 180 density 7/8 N_up=N_down 56700 boundary 720
+CHORDS -458351/625000 -0.7333616 -320593/500000 -0.641186

@@ -1,0 +1,64 @@
+# U=8 square Hubbard high-density TDL — rigorous trial-state upper enclosures
+Source standalone checker (no hidden inputs) Git blob 67d9c58a2ca9dd3501ee780ec5e6e0c3b3a41dd5 in jjoshua2/open-problems, SHA256 eb8c3b5c1e70887c4a17cfa1642a1c656693778372c219ff85f52ef054025f05, 9886 bytes. Actual official source quantum-many-body-leaderboard/quantum-many-body-leaderboard ref 8f93cdc52874c5da118c520485f6ce9b5d2eda16 and current main exact matching blob:
+- tdl/Hubbard/square_inf_0.75_8.json 842bc260abd366c5b61f3f45048a05e2c941c725; lower -29527271/25000000; direct upper -198703/250000 = -.794812; CP-AFQMC extrapolated -.9666.
+- tdl/Hubbard/square_inf_0.8_8.json b86aa15be6f356d302c54b883ec87c081c963379; lower -54604567/50000000; direct upper -705113/1000000; stronger convex trial upper -458351/625000 = -.7333616; DMET approximate -.88.
+- tdl/Hubbard/square_inf_0.875_8.json 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4; lower -95859209/100000000; direct upper -580227/1000000; stronger convex trial upper -320593/500000 = -.641186; listed approximate/extrapolated -.773 or -.766.
+No exact-ID QMBL upstream PR search hits. These are first explicit rigorous upper bounds for these registered IDs, NOT superior to listed uncontrolled references or exact phases.
+
+## State and proof
+H=-sum nearest (c†_iσ c_jσ+h.c.)+8 sum n_iup n_idown, t/site units and separate fixed spin populations, zero t', no chemical shift. Tile by open XxY blocks (3x4 nine electrons, 2x5 eight electrons, or 2x4 seven electrons). Numerical Lanczos (SciPy, seeded sin vector, fixed cap) solely proposes q; round q*2^24 to signed integers, normalize by exact norm D=sum q². The upper computation needs no spectral lower bound or convergence assumption, only successful exact Rayleigh inequality of q. For odd e, alternate spin-swapped q.T in x direction, cell 2X*Y. Separate spin sectors then exact equality each large compatible torus. q.T spin swap differs by fixed global Fock phase (−1)^(Nup*Ndown) and this cancels in density. Each block fixed Nup,Ndown, so interblock hopping expectation initially zero. All bare local terms from independent CAR density contraction sum exactly to block numerator/(D*N). 
+Dressing one disjoint layer of interblock dimer gates W(qg)=(I−qg A)^−1(I+qg A), qg=1/25, A=[K,Docc] exact skew following previous user-owned charge-Cayley method. Horizontal seams every boundary x; for 3x4 case also vertical seams on interior x only; partner involution and periodicity verified. Rational Gauss-Jordan inverse and exact W^T W=I, each spin count preserved. Disjoint gates act as even fermionic operators, so normalized fixed-density global trial. Every local Hamiltonian term receives at most two gates on its backwards causal cone, at most four sites. Onsite and hopping matrix signs independently generated via explicit CAR annihilation/creation, compared with parity formula. 
+For reduced density, gather selected occupation amplitudes by complement and apply fermionic permutation sign (selected modes first); direct matrix product integer R=QQ^T with norm bound by Cauchy-Schwarz. Verify first representative for each subset-size and spin orientation by independent full-bit extraction, exactly matching optimized factorized extraction. For block product cone, tensor product of selected RDM numerators in block-major order then fermionic permutation to global spin-major cone; extracting all selected modes before all complementary modes introduces extra crossings of rest from earlier blocks with selected later blocks. These signs cancel bra/ket because each block has fixed total particle number and RDM entries nonzero only at equal selected count (each species separately), hence graded tensor product reduced density factorization valid. Conjugate Hamiltonian by exact rational even W via signed embedded columns and evaluate exact trace. Add differences from bare term values to exact block energy. Direct no-gate test equals block Rayleigh, full cell counts N_cell onsite and 2*N_cell undirected positive-direction nearest bonds; independent large torus modulo seam counts and gate disjointness checked. On compatible tori all local cones agree with repeating cell; arbitrary growing square/open boxes omit seam gates at boundary and fill residual sites with bounded-energy configuration at fixed total density, discrepancy O(perimeter)/volume. Rational density denominator allows infinite exact spin-balanced compatible subsequence; standard existence of TDL and same limit by finite-range boundary norm. No finite fit or estimated energies used. Integer dot sums: norm D<2^49; each coordinate product and absolute partial sum in RDM <=D; block local H norm <=(8+4)N by term count triangle, so sum of absolute contributions q_i H_ij q_j <=12ND<2^62 (apply to entrywise absolute H using same row bound). int64 accumulation safe. All further products Python exact integer/Fraction. Outward upward 1e-6 endpoints tested in checker.
+
+## Convex separate-domain upper
+Use previously independently audited U8 n=1 upper -12189/25000 = -.48756 from research/certified-hubbard-square-tdl-layers/README.md blob 964d0f9d7d9cb53743083eb7b2ee59f0c151431b, proof.tar.gz blob d8cbc36cd9802790d99c2ff90b329f58b2cbc351 SHA256 8a6a5299f2db46eb7a9aef7fdfebadab1b9dae06fdfe18ea1a2704b814492696, independent audit SHA256 d8574706425c2273a2b0e3c6189a3c7390d2b08aea323098e2cb8b56ae843388; n=1 official metadata blob eba7ebaa7dc1544d81c780345468d80ea5e79543. Construct macroscopic rectangular subregions of densities .75 and 1, each spin balanced and with its respective certified trial; take exact area fractions 4/5 and 1/5 for .8, 1/2 and 1/2 for .875, along compatible periodic/cell dimensions multiples denominators. Fermionic product of fixed-number states yields exact combined Nup/Ndown; across interface kinetic expectation vanishes by separate fixed particle counts (alternatively absolute boundary norm O(L)); all local interface corrections vanish per area. Thus .8 <= (4/5)(-.794812)+(1/5)(-.48756)=-.7333616 and .875 <= ((-.794812)+(-.48756))/2=-.641186. These are trial energy inequalities and do not show coexistence or actual phase separation. Prior rigorously certified n=.6 -.92522784 and n=.5 -.97428409 give weaker chords to 1; no claims of complete convex hull optimum.
+
+## Failures and alternatives
+Uniform Slater two collinear charge-Cayley numerical screens n=.75 -.694701, n=.8 -.576580, n=.875 -.362557 (retained cutoff discard ~.087–.090, not certified). Bare open-block trials 2x6 nine -.736469, 2x4 six -.718758 inferior .75; .8 bare 2x5 -.682856, .875 bare 2x4 -.550795. Negative q=-.03,-.06,-.09,-.12 all worsen .75; .8 -.6400,-.5777,-.5002,-.4125. Positive q .03/.04/.05/.06, opposite checker spin in x vs y and mixed seam coverage tested and selected. .75 x-only/alternating y q=.05 -.78767993; x/y mixed alternating y q=.04 -.79193729; x/y mixed alternating x q=.04 -.79481263. .875 alternating y q=.05 -.57754740, alternating x q=.04 -.58022744. Half-filled direct 3x4 e12 mixed seam q=.04 -.44168396, inferior prior -.48756. No additional speculative many-layer run; no unverified claim.
+
+## Cold receipts
+One allowed CPU (taskset), 2GiB virtual cap, OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=1, timeout 590 each. All three exact replays passed. Code supports python checker.py 3 4 9 2; 2 5 8 0; 2 4 7 0. Prior initial timing attempt failed because /usr/bin/time missing; rerun with bash time and resource module. No public ref edits.
+q sha256 e982e110f48418b5f3d1abe7fc6b85f48b0b7899209b803f7be7dfa45ba374d5
+block 3 4 9 state norm 281474980844216 numerator -2621119313720660 bare upper -0.776007191906023
+direct CAR partial trace passes 1 True
+direct CAR partial trace passes 1 False
+direct CAR partial trace passes 2 False
+direct CAR partial trace passes 2 True
+terms 66 cell (6, 4) axis 2
+axis 2 q 0 upper -0.776007191906023 
+axis 2 q 1/25 upper -0.7948126327211262 -876587876246045562610001569237827512020518042621/1102886189975306539863921757767325551407015699392
+RESOURCE 23.34387309199974 265032
+{"U": 8, "n": "3/4", "direct_upper": "-198703/250000", "computed": "-876587876246045562610001569237827512020518042621/1102886189975306539863921757767325551407015699392", "rounding": "-198703/250000", "scope": "TDL variational upper"}
+
+real	0m23.711s
+user	0m22.308s
+sys	0m1.252s
+q sha256 1630e3e7bfad9b828585257d23575ef3d7c6cc3d952ea2675d799dd0f3be9ded
+block 2 5 8 state norm 281474994668788 numerator -1922070164167574 bare upper -0.6828564528189357
+direct CAR partial trace passes 1 False
+direct CAR partial trace passes 2 False
+terms 30 cell (2, 5) axis 0
+axis 0 q 0 upper -0.6828564528189357 
+axis 0 q 1/25 upper -0.7051133718571422 -1944149786929649468165894915352528321484810848009/2757215881198093890252514254406695857679751761860
+RESOURCE 2.0745299190002697 72812
+{"U": 8, "n": "4/5", "direct_upper": "-705113/1000000", "computed": "-1944149786929649468165894915352528321484810848009/2757215881198093890252514254406695857679751761860", "rounding": "-705113/1000000", "scope": "TDL variational upper"}
+
+real	0m2.434s
+user	0m2.258s
+sys	0m0.150s
+q sha256 1c1b22264f971e03914bb75395e68ec93204c6739c04ef667e156960ccb6edcb
+block 2 4 7 state norm 281474972414200 numerator -1240278999398836 bare upper -0.550794529244026
+direct CAR partial trace passes 1 True
+direct CAR partial trace passes 1 False
+direct CAR partial trace passes 2 False
+direct CAR partial trace passes 2 True
+terms 48 cell (4, 4) axis 0
+axis 0 q 0 upper -0.550794529244026 
+axis 0 q 1/25 upper -0.5802274405979231 -63992477378401158364988461164764461833367850577/110288609088286228778053200807253870093195100000
+RESOURCE 1.2210538700001052 63240
+{"U": 8, "n": "7/8", "direct_upper": "-580227/1000000", "computed": "-63992477378401158364988461164764461833367850577/110288609088286228778053200807253870093195100000", "rounding": "-580227/1000000", "scope": "TDL variational upper"}
+
+real	0m1.542s
+user	0m1.428s
+sys	0m0.053s
+
