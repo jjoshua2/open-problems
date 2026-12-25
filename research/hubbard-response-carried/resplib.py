@@ -1,10 +1,14 @@
 import numpy as np, ctypes, fast, lfit, fit, hubbf as H, pbf, cells as J, os
-_l = lambda k: ctypes.CDLL(os.path.join(os.path.dirname(os.path.abspath(__file__)), k)); F32, F64, FT = _l("libf2float.so"), _l("libf2double.so"), _l("libfast.so")
+_l = lambda k: ctypes.CDLL(os.path.join(os.path.dirname(os.path.abspath(__file__)), k)); F32, F64, FT = _l("libf2float.so"), _l("libf2double.so"), _l("libfast.so"); FF = _l("libq2float.so")
 class Resp(fast.Resp):
     """response of N-04 with the float ratios for sampling and double for everything that is measured"""
     def __init__(s, st, single=True): super().__init__(st, (.4,), 1); s.lib_ = FT
     def run(s, *a, **k): fast.lib = s.lib_; return super().run(*a, **k)
     def feat(s, c): fast.lib = FT; return super().feat(c)
+def run32(R, co, c0, x, r, ns, thin):
+    """chains in double, local energies in single precision with a double check of those that stand out (Q-10's run32)"""
+    oc, _, ol, i = R.run(co, c0, x, r, ns=ns, thin=thin, eloc=False); X = oc.reshape(-1, oc.shape[2]); lib = R.lib_; g = lambda l, y: (setattr(R, "lib_", l), R.run(co, c0, np.ascontiguousarray(y, np.int8).copy(), H.seeds(len(y), 1), ns=1, thin=0)[1][0])[1]
+    e = g(FF, X); m = np.median(e); z = 1.4826 * np.median(abs(e - m)); q = np.flatnonzero(~(abs(e - m) < 4 * z)); e[q] = g(lib, X[q]) if len(q) else e[q]; R.lib_ = lib; return oc, e.reshape(oc.shape[:2]), ol, i
 def labels(ncl): lab, n = lfit.groups(1, ncl, ch=lfit.NM, pos=True); return lab.reshape(ncl, 6, 128)[:, :3].ravel(), n
 def sample(st, chunks, seed, x=None, nc=128, burn=200, say=print):
     """features of the response on samples of the anchor"""

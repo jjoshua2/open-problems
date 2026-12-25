@@ -19,3 +19,5 @@ Copy `pbf.*`, `hubbf.*`, `mf.py` and `start.py` from `../hubbard-backflow` next 
 The `fast_host.cpp` inside the two packages is put together from the engine files at commit e2b049a of N-04's branch, a faster version with the same amplitudes.
 
 On a machine with a GPU the packages run `jax_host.py`, written for the 8x48 state (branch `claude-q10-hubbard-backflow-20261223`, commit da59803c) and used here unchanged; otherwise the C++. `entry/gpu-tests/` compares the two on a CPU, since we have no GPU: run its scripts from inside a package folder.
+
+**8x48, 176+176 electrons (1/12 holes)**, `entry/8x48/`: the 6x16 state (44+44) carried whole, then 24 + 10 training steps there (`q7.sh` to `q9.sh`). The mean-field start is an open shell at this filling, so `cells.py` fills a closed four-fold level at kx = +-pi/4 instead (`FILL`); `shell.py`, `shell2.py` and `shtest.py` compare it with other fillings. The training uses `fast2.cpp` of branch `claude-q10-hubbard-backflow-20261223` (commit 251dd0d) in single precision for energies (`libq2float.so`).

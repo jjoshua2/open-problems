@@ -4,6 +4,7 @@ import os, numpy as np, hubbf as H, pbf, mf
 LAM, RH, RB, ORBR, PBAR, JX, JY = 8, 1, 3, 6, 0.2, 5, 17      # PBAR: reference density of doubled-or-empty sites in the pair factor of that kind; JX, JY: pair distances 0..4, 0..16
 MF0 = [0, 0, 0, -0.05, 0, -0.5, 0, 0, 0, 0]; TAU, U0 = 0.4, 1.3
 KW = dict(gate=True, tieB="uniform", tieH="stripe", tieT="stripe", tieJ="uniform")
+FILL = {(8, 48, 176): ((0, 348), (372, 376))}      # open shell at the Fermi level: fill the next closed four-fold level at kx = +-pi/4 instead
 TAB = ("B", "h0", "h", "e0", "e", "t0", "t")
 _h = os.path.dirname(os.path.abspath(__file__)); 
 
@@ -40,7 +41,7 @@ class Cell:
             for b in range(2): O[a, :, b] = np.where(near, lb["O"][a, ri[:, None], b, rj], -1)
         s.lab["O"] = O; s.wO = np.where(2 * np.abs(dx) == lx, 2.0, 1.0); so = np.ones((2, L, 2, L)); so[0, :, 1] = so[1, :, 0] = g.stag[:, None]; s.sO = so * s.wO[None, :, None]; s.stag = g.stag
         jd = np.minimum(np.abs(dx), JX - 1) * JY + np.minimum(np.abs(dy), JY - 1); s.lab["J"] = np.stack([jd + k * JX * JY for k in range(3)]); s.jseen = np.unique(s.lab["J"])
-        A = mf.hmf(l, mfp, LAM, -0.5); X = pbf.expA(pbf.hop(l), TAU / 2); hu, hd = A[:L, :L], -A[L:, L:]; hm = np.diag(np.diag(hu - hd) / 2); e, v = np.linalg.eigh(np.block([[(hu + hd) / 2, hm], [hm, (hu + hd) / 2]])); s.gap = e[2 * nup] - e[2 * nup - 1]; s.Phi0 = np.linalg.qr(np.kron(np.eye(2), X) @ v[:, :2 * nup])[0]
+        A = mf.hmf(l, mfp, LAM, -0.5); X = pbf.expA(pbf.hop(l), TAU / 2); hu, hd = A[:L, :L], -A[L:, L:]; hm = np.diag(np.diag(hu - hd) / 2); e, v = np.linalg.eigh(np.block([[(hu + hd) / 2, hm], [hm, (hu + hd) / 2]])); occ = np.r_[0:2 * nup] if (lx, ly, nup) not in FILL else np.r_[tuple(slice(*z) for z in FILL[lx, ly, nup])]; assert len(occ) == 2 * nup; emp = np.setdiff1d(np.arange(2 * L), occ); s.gap = min(abs(e[occ][:, None] - e[emp][None]).min(1).min(), 9); s.Phi0 = np.linalg.qr(np.kron(np.eye(2), X) @ v[:, occ])[0]
         # class maps for the derivative engine: one offset per block, weights in the scale
         c = dict(n=ref.P, sO=(np.sign(s.sO)).astype(np.float32), sE=np.stack([s.stag, s.stag]).astype(np.float32), cn=np.full(375, -1, np.int32))
         for q in TAB + ("O", "J"): c[q] = np.ascontiguousarray(np.where(s.lab[q] >= 0, s.lab[q] + ref.off[q], -1).astype(np.int32))
