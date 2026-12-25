@@ -1,0 +1,150 @@
+[
+ {
+  "twist": "10",
+  "case": "fresh",
+  "bank": "gridG128r30T10",
+  "index": [
+   3,
+   1792
+  ],
+  "coordinatesSHA256": "5bf961dd8dfb458c5d57b451e9f4070238db2d4b303a27e0e0d10c5ab7d3d4cd",
+  "oracle": {
+   "sign": -1,
+   "log": -1076.8296987531207,
+   "gate": -9.835789821960685,
+   "gradMax": 6.09240799897629,
+   "logTrace": -1180.0550774385592,
+   "kinetic": 2494.5133340960533,
+   "potential": -34369.11236064813,
+   "energy": -31874.599026552074,
+   "balance": -132.74016096830655
+  },
+  "absError": {
+   "ewaldSplit": 2.1827872842550278e-11,
+   "sign": 0.0,
+   "log": 2.2737367544323206e-12,
+   "gradient": 8.859579736508749e-14,
+   "scaledLogTrace": 1.875043330478042e-11,
+   "kinetic": 1.4551915228366852e-11,
+   "potential": 5.8353180065751076e-09,
+   "energy": 5.8498699218034744e-09,
+   "sourcePotential": 5.8353180065751076e-09,
+   "sourceEnergy": 5.8498699218034744e-09,
+   "sourceKinetic": 1.4551915228366852e-11,
+   "sourceBalance": 1.0459189070388675e-11
+  },
+  "failures": [],
+  "seconds": 4.43553235498257
+ },
+ {
+  "twist": "11",
+  "case": "fresh",
+  "bank": "gridG128r30T11",
+  "index": [
+   3,
+   1792
+  ],
+  "coordinatesSHA256": "d05b9267997519d7d546d0bb7660b324f44c80f4c80f36eee42fe2e4fc9b3d13",
+  "oracle": {
+   "sign": -1,
+   "log": -1067.757530197867,
+   "gate": -9.685939159099492,
+   "gradMax": 4.1063185234123605,
+   "logTrace": -1102.3275372288954,
+   "kinetic": 2756.7317667622324,
+   "potential": -34705.6920889287,
+   "energy": -31948.960322166466,
+   "balance": 729.0558198573847
+  },
+  "absError": {
+   "ewaldSplit": 1.4551915228366852e-11,
+   "sign": 0.0,
+   "log": 0.0,
+   "gradient": 7.66053886991358e-14,
+   "scaledLogTrace": 2.9605947323337505e-12,
+   "kinetic": 4.547473508864641e-13,
+   "potential": 5.602487362921238e-09,
+   "energy": 5.602487362921238e-09,
+   "sourcePotential": 5.602487362921238e-09,
+   "sourceEnergy": 5.602487362921238e-09,
+   "sourceKinetic": 4.547473508864641e-13,
+   "sourceBalance": 1.8189894035458565e-12
+  },
+  "failures": [],
+  "seconds": 4.182121068006381
+ },
+ {
+  "twist": "10",
+  "case": "fresh",
+  "bank": "gridG128r30F10",
+  "index": [
+   3,
+   1792
+  ],
+  "coordinatesSHA256": "b124329ca86019b9ece746bc1b104a44af6cb54f466734c63617d7caf1a74781",
+  "oracle": {
+   "sign": 1,
+   "log": -1077.3192968175913,
+   "gate": -9.497176189632178,
+   "gradMax": 4.338994729809399,
+   "logTrace": -1135.5193026103084,
+   "kinetic": 2180.9398776565527,
+   "potential": -34167.22053757404,
+   "energy": -31986.280659917484,
+   "balance": -566.5894400441357
+  },
+  "absError": {
+   "ewaldSplit": 0.0,
+   "sign": 0.0,
+   "log": 9.094947017729282e-13,
+   "gradient": 7.016609515630989e-14,
+   "scaledLogTrace": 2.960594732333751e-11,
+   "kinetic": 2.4556356947869062e-11,
+   "potential": 6.497430149465799e-09,
+   "energy": 6.522896001115441e-09,
+   "sourcePotential": 6.497430149465799e-09,
+   "sourceEnergy": 6.522896001115441e-09,
+   "sourceKinetic": 2.4556356947869062e-11,
+   "sourceBalance": 1.9554136088117957e-11
+  },
+  "failures": [],
+  "seconds": 4.648249890014995
+ },
+ {
+  "twist": "11",
+  "case": "fresh",
+  "bank": "gridG128r30F11",
+  "index": [
+   3,
+   1792
+  ],
+  "coordinatesSHA256": "3087830464388f2fb527f527deaf979a0227f59f4f7ea6a2938a6d8285744769",
+  "oracle": {
+   "sign": -1,
+   "log": -1068.8829752833665,
+   "gate": -9.458053756816396,
+   "gradMax": 3.907685752145913,
+   "logTrace": -1096.276711843291,
+   "kinetic": 2675.159224763493,
+   "potential": -34601.5212124835,
+   "energy": -31926.361987720007,
+   "balance": 592.1729988182578
+  },
+  "absError": {
+   "ewaldSplit": 1.4551915228366852e-11,
+   "sign": 0.0,
+   "log": 2.2737367544323206e-13,
+   "gradient": 7.72715225139109e-14,
+   "scaledLogTrace": 6.908054375445418e-12,
+   "kinetic": 3.637978807091713e-12,
+   "potential": 6.526533979922533e-09,
+   "energy": 6.522896001115441e-09,
+   "sourcePotential": 6.526533979922533e-09,
+   "sourceEnergy": 6.522896001115441e-09,
+   "sourceKinetic": 3.637978807091713e-12,
+   "sourceBalance": 4.547473508864641e-13
+  },
+  "failures": [],
+  "seconds": 4.705081670021173
+ }
+]

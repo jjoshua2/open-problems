@@ -62,3 +62,7 @@ The script verifies shape, dtype, occupation, seed, twist, parameters and fit me
 3. A synthetic point at the cap midpoint, found by bisection along a periodic displacement between the two extrema. This tests curvature even if both sampled populations saturate the gate.
 
 All four points compare the capped oracle against the capped native evaluator by default. The original recovery rows were measured with [last128](../day/data/last128.json), so their archived kinetic and energy columns are checked against the uncapped native parent separately. Only coordinates and potentials are common across those states. The fresh rows are compared directly with the independent oracle. The synthetic point has no saved energy. The checks save failures before returning a nonzero exit code for threshold violations. No energies from these selected examples are averaged.
+
+## Final fluid fits at 30
+
+After T, the direct Smooth stage and integrity, run `nice -n 4 bash grid/replay.sh checkrefits`. This uses the T banks of the D fit and the F banks of the Smooth fit. [The 128 checks](data/refitChecks.json) take chain 3 at the middle saved time on both twists of both models. They check model hashes against the integrity report. [The 64 checks](data/refit64.json) use the D fit and also include the two synthetic cap transitions. The original cap128 comparison retains its separate equality check against the uncapped parent. These are extra local checks on the archived samples. They give no extra statistical weight to the energy estimates.

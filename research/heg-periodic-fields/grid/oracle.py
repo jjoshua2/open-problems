@@ -153,7 +153,10 @@ class Cap:
         self.K = 1.0e6 / (2 * n * RS**2)
         self.inner, self.ceiling, self.width = (2, -7.5, 2) if n == 128 else (1, -3.75, 4)
         assert (m["ceiling"], m["inverseWidth"]) == (self.ceiling, self.width)
-        if n == 128:
+        if name in ("gridG128r30D","gridG128r30Smooth"):
+            assert n == 128 and m["parent"] == ("gridG128r30C" if name.endswith("D") else "gridG128r30D")
+            assert all(m[k] == read("cap128")[k] for k in ("basis","names"))
+        elif n == 128:
             assert name == "cap128" and m["parent"] == "last128"
             parent = read("last128")
             assert all(m[k] == parent[k] for k in ["params", "names", "basis", "w"])
