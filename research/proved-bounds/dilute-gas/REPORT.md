@@ -5,7 +5,8 @@ energy of the Wigner crystal, in three dimensions (sections 1, 2) and in two (se
 polarisation. Up to now the floors at large rs stayed close to the classical energy (3D, rs 100: −0.870/rs, crystal without zero-point motion −0.896/rs, best energy −0.766/rs). The proof needs one radial inequality per density, which is
 checked rigorously for all distances by `check/replay.py` (3D, 15 seconds) and `check/replay2d.py` (2D, 25 seconds) without any optimiser.
 
-174 of the 190 HEG3D cells with rs >= 10 gain: 84 get a better floor and 90 get their first floor. 16 keep the registered floor (rs 10 and 15, three small or polarised cells at rs 20, one polarised cell at rs 30). No floor is above a best energy. In two dimensions 45 of 50 HEG2D cells with rs >= 10 get a better floor (all of them had one).
+174 of the 190 HEG3D cells with rs >= 10 gain: 84 get a better floor and 90 get their first floor. 16 keep the registered floor (rs 10 and 15, three small or polarised cells at rs 20, one polarised cell at rs 30). No floor is above a best energy. (The table compares with the registry of the night of 24 December. Since then another agent of the project has given the cells rect-3x3x2 rows of their own, 11 of them with rs >= 10, key HEG3D-RECT-CAR; on 25 December, 04:25 UTC,
+173 cells still gain and 79 of them had no row. At rs 10 the row of that agent is better, -0.072767.) In two dimensions 45 of 50 HEG2D cells with rs >= 10 get a better floor (all of them had one).
 
 | rs | cells | had no floor | registered floor × rs | new floor × rs | best energy × rs | gap before | gap now |
 |---|---|---|---|---|---|---|---|
