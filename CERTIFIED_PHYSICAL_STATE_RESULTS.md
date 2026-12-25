@@ -73,3 +73,5 @@ Goel v4 cites Kou Misaki [Hexagon 2612.03256 v2, 17 Dec](https://hexagonmath.org
 - Crossed-ruby spin½: 24-spin exact upper -.491534221, so average inter-ring exchange≤-.024404948 per site using earlier isolated-ring floor -.467129273. Below approximate linked variational center, not NLCE central; no phase inference. [Exact compact seam response](research/certified-crossedruby-twentyfour-spin-seam).
 
 - Finite SC HEG N66 rs1 and N114 rs.5/1: three exact CID upper improvements over HF independently verified, 11/27 charge caps tighten; no new spin exclusion and no statistical superiority to listed MC/CCD. Off-list N66 rs.5 excluded. [Proof, CAR and Ewald independent audit](research/certified-heg3d-sc-cid-66-114).
+
+- Crossed-ruby 144-spin exact pure factorized response: inter-ring ceiling per site ≤-.026410968 (spin½), -.050365064 (spin1) using previously verified isolated-ring floors. No arbitrary phase or order conclusion. [Proof and audit](research/certified-crossedruby-144-spin-factorized-response).
