@@ -1,0 +1,62 @@
+START verify_class.py
+classes 2 3 1
+independent copy-symmetric flip dimensions [3, 1]
+exact SPD 2 (1,) 0 -91/200 11 976731
+exact SPD 2 (1,) 1 -91/200 9 62495
+exact SPD 2 (1,) 0 -481/1000 11 365778
+exact SPD 2 (1,) 1 -481/1000 9 58236
+classes 3 11 2
+independent copy-symmetric flip dimensions [7, 3]
+exact SPD 3 (0, 1, 1) 0 -91/200 13 10390356
+exact SPD 3 (0, 1, 1) 1 -91/200 9 46350
+exact SPD 3 (0, 1, 1) 0 -481/1000 11 80434
+exact SPD 3 (0, 1, 1) 1 -481/1000 11 825650
+exact SPD 3 (1, 1, 1) 0 -91/200 13 10311596
+exact SPD 3 (1, 1, 1) 1 -91/200 9 22425
+exact SPD 3 (1, 1, 1) 0 -481/1000 13 12071492
+exact SPD 3 (1, 1, 1) 1 -481/1000 9 4869
+classes 4 44 4
+independent copy-symmetric flip dimensions [23, 15]
+exact SPD 4 (0, 0, 1, 0, 1, 1) 0 -481/1000 15 186901765
+exact SPD 4 (0, 0, 1, 0, 1, 1) 1 -481/1000 13 358209
+exact SPD 4 (0, 0, 1, 1, 0, 1) 0 -481/1000 15 168792376
+exact SPD 4 (0, 0, 1, 1, 0, 1) 1 -481/1000 13 1103713
+exact SPD 4 (0, 0, 1, 1, 1, 1) 0 -481/1000 15 178732359
+exact SPD 4 (0, 0, 1, 1, 1, 1) 1 -481/1000 13 5861560
+classes 5 186 8
+independent copy-symmetric flip dimensions [71, 55]
+exact SPD 5 (0, 0, 0, 1, 0, 0, 1, 1, 0, 1) 0 -481/1000 17 3244444361
+exact SPD 5 (0, 0, 0, 1, 0, 0, 1, 1, 0, 1) 1 -481/1000 15 59874106
+exact SPD 5 (0, 0, 0, 1, 0, 1, 0, 1, 1, 0) 0 -481/1000 17 3115117513
+exact SPD 5 (0, 0, 0, 1, 0, 1, 0, 1, 1, 0) 1 -481/1000 15 81028152
+exact SPD 5 (0, 0, 0, 1, 0, 1, 0, 1, 1, 1) 0 -481/1000 17 3150192656
+exact SPD 5 (0, 0, 0, 1, 0, 1, 0, 1, 1, 1) 1 -481/1000 15 57496432
+exact SPD 5 (0, 0, 0, 1, 0, 1, 1, 1, 1, 1) 0 -481/1000 17 3083907293
+exact SPD 5 (0, 0, 0, 1, 0, 1, 1, 1, 1, 1) 1 -481/1000 15 54964580
+exact SPD 5 (0, 0, 0, 1, 1, 1, 0, 1, 1, 1) 0 -481/1000 17 3202127745
+exact SPD 5 (0, 0, 0, 1, 1, 1, 0, 1, 1, 1) 1 -481/1000 15 61323948
+exact SPD 5 (0, 0, 1, 0, 1, 0, 1, 0, 1, 1) 0 -481/1000 17 3152989593
+exact SPD 5 (0, 0, 1, 0, 1, 0, 1, 0, 1, 1) 1 -481/1000 15 68778128
+exact SPD 5 (0, 0, 1, 1, 1, 0, 1, 0, 1, 1) 0 -481/1000 15 18924477
+exact SPD 5 (0, 0, 1, 1, 1, 0, 1, 0, 1, 1) 1 -481/1000 15 40882866
+exact SPD 5 (0, 0, 1, 1, 1, 0, 1, 1, 1, 1) 0 -481/1000 17 3140402640
+exact SPD 5 (0, 0, 1, 1, 1, 0, 1, 1, 1, 1) 1 -481/1000 15 60516740
+frozen result equality class_rows.json
+START threecopy.py
+dims [89, 89]
+screen 0 -0.47955910942426816
+strict PASS {'par': 0, 'alpha': '-481/1000', 'margin': 680659531, 'bits': 17}
+screen 1 -0.47957965850405326
+strict PASS {'par': 1, 'alpha': '-481/1000', 'margin': 809782659, 'bits': 17}
+frozen result equality threecopy_rows.json
+START trial.py
+{"m": 4, "n": 4, "norm": 38779431128, "Hraw": -1195902295880, "site": "-149487786985/310235449024", "edges": 33}
+{"m": 4, "n": 5, "norm": 101935357370, "Hraw": -3970299751602, "site": "-1985149875801/4077414294800", "edges": 43}
+frozen result equality trial_rows.json
+START geometry.py
+Heisenberg/triangular_144_P tiles {4: 9} U -0.4818526943174554 gap 0.0008526943174554347 Tcut 0.001218 conditional nonclass weight 0.009751697923566796
+Heisenberg/triangular_576_P tiles {4: 6, 5: 24} U -0.4860295268485475 gap 0.005029526848547488 Tcut 0.007185 conditional nonclass weight 0.05751935426503806
+Heisenberg/triangular_768_P tiles {4: 48} U -0.4818526943174554 gap 0.0008526943174554347 Tcut 0.001218 conditional nonclass weight 0.009751697923566796
+Heisenberg/triangular_1200_P tiles {5: 60} U -0.4868648933547659 gap 0.005864893354765898 Tcut 0.008378 conditional nonclass weight 0.06707288553333232
+Heisenberg/triangular_1728_P tiles {5: 72, 4: 18} U -0.4860295268485475 gap 0.005029526848547488 Tcut 0.007185 conditional nonclass weight 0.05751935426503806
+frozen result equality geometry_rows.json
