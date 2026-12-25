@@ -69,6 +69,7 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`; 14 e
 | 14 electrons, rs 5 | -0.079932(3) | -0.080025(21) | 0.42(10) | 0.74 |
 | 14 electrons, rs 5, trained again with three-electron motion (`states/sc14_rs5_motion.txt`) | -0.0799665(43) | -0.080025(21) | 0.27(10) | 0.74 |
 | 14 electrons, rs 10 | -0.0552549(18) | about -0.05535 (size formula) | about 0.6 | 0.9 |
+| 14 electrons, rs 10, trained again with three-electron motion (`states/sc14_rs10_motion.txt`) | -0.0552785(32) | about -0.05535 (size formula) | about 0.5 | 0.9 |
 | 14 electrons, rs 15 | -0.0409278(15) | about -0.04100 (size formula) | about 0.7 | 1.2 |
 | 38 electrons, rs 0.5 (from theory, nothing trained) | 3.207209(45) | 3.20713(10) | 0.2(2) | 4.7 |
 | 38 electrons, rs 1 | 0.524653(28) | 0.52448(21) | 0.4(5) | 3.4 |
@@ -423,6 +424,22 @@ two in all numbers, gives **-0.0799665(43)**, 35 µHa per electron below the old
 
 Free training finds the same thing. At 19 electrons with all spins alike and rs 5, 49 numbers `3r` that started from zero took the shape of the formula (correlation 0.98), and two damped steps with them and with
 the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with the new terms, trained in two half steps, gave -14.0(0.8).
+
+**What is left after it.** 14 electrons at rs 10, trained again with the formula (`states/sc14_rs10_motion.txt`, -0.0552785(32), 24 µHa per electron below the state before). The variance of the local energy fell by about 40%
+at rs 5 and at rs 10. What further terms could still give there, in µHa per electron, read off from forces, free of the noise bias:
+
+| further terms | gain |
+|---|---:|
+| every other function of three positions, all classes of waves G + H + K = 0 up to 6 stars (`theory/three_left.py`) | less than 0.5 |
+| sideways motion of pairs: second-order terms with the part of the momentum across q | less than 0.5 |
+| more waves in the second-order terms (`S`, `T`) | 0.5 |
+| more waves in the three-electron terms, up to 12 stars (`theory/wider.py`) | 1.6 |
+| lifts of unlike spins to higher energies (`L` from 4 to 8) | 5.4 |
+| lifts of like spins to higher energies (`M` from 4 to 8) | 0.6 |
+| all of it together | 8.1 |
+
+A line through the old and the new state in the variance points to -0.055314(8) at rs 10 and -0.080008(10) at rs 5, where [Luo and Alavi](https://arxiv.org/abs/1712.07524) have -0.080025(21). So the new states are about 35 and 45 above,
+and these terms explain less than a third of it at rs 10. The rest should be motion of four and more electrons. Not tested.
 
 **Lifts of two like spins** (`M`) are the second new term. In a gas with all spins alike, pairs of electrons lifted over the Fermi surface together take about as much as the three-electron motion: 25(3) and 20(3) at
 19 electrons and rs 5, forecast from forces. We have no rule for their size yet: what theory leaves for them is too small and has the wrong sign for some of the lowest pairs.

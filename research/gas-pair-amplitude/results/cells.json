@@ -240,10 +240,12 @@
    6e-07
   ],
   "hf": -0.040229,
-  "note": " The lowest listed projected value is a fixed-node diffusion energy with iterative backflow, -0.0552180 ± 0.0000005 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well.",
+  "note": " The lowest listed projected value is a fixed-node diffusion energy with iterative backflow, -0.0552180 ± 0.0000005 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well. Our earlier entry, -0.0552549 ± 0.0000018, was trained without the motion of three electrons.",
   "exact": null,
-  "training": "Started from the trained state of the same cell at rs 9 (`research/pair-amplitude-14`, branch claude/project-thread-36o0v6 of the same fork), every number times (10/9)^0.7, then trained at this density with six steps.",
-  "paired": "4.1e-10"
+  "training": "Started from the state of our earlier entry for this cell (branch submit-heg3d-sc14-10-pair-amplitude-20261224) plus the three-electron terms from the formula in `theory/motion.py`, with no fitted number. Then one step in 79 smooth changes (32,000 samples) and two in all numbers together (40,000 samples each).",
+  "paired": "3.8e-10",
+  "motion": "`theory/motion.py`; its numbers started from that formula and were trained on.",
+  "date": "2026-12-25"
  },
  "sc_14_P_7_7_15": {
   "listed": [
