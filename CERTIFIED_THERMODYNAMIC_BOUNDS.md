@@ -143,3 +143,21 @@ New Shastry occupation-gauge proposal provided no supported phase-boundary advan
 ### Larger exact split-pair MG gap certificate
 
 Extending the credited Foundation-0/point-charges merged #36 split-pair class with independently checked new masks at n=10 and n=12, exact separation-sum q_d=1, global nonnegative translated far disjoint pairs, and exact integer PSD on lifted local dimer kernel. Physical gap lower 3486381/33554432=.103902250528 for all even N≥16, then **228807/2097152=.109103679657 for all even N≥20**, about 39.9% above the reproduced .078 comparator. Already-certified singlet/triplet limsup 1/4 retained, hence all-even TDL interval [0.109103679657,0.25]. [Exact proof, independent audit and fresh two-mask root replay](research/lts-mg-larger-split-gap); credited method class, new coefficients, no global best-known or first gap existence claim, no official QMBL .5 instance or sector ordering.
+
+
+### Improved quantitative Majumdar–Ghosh dressed-spinon upper (research only)
+
+Explicit local spin-doublet valence-bond dressed domain walls: exact finite-support translated geometric overlap tails and spinor-factorized two-wall wavepackets, with correct separated-wall and packet limits. Five independent exact directed trial replays, 3,612 w9 tail recurrences, direct single/two-wall and root exact replay. Both singlet and triplet limsup **928990584739554343499/3972024976267634477907=.233883369387**, 6.45% below earlier .25. With previous split-pair lower gap, the rigorous all-even TDL interval is **[.109103679657,.233883369387]** (physical J1=1,J2=.5). [Proof and independent audit](research/lts-mg-dressed-spinon-upper). Known spinon basis framework credited; no proof of actual singlet/triplet ordering, no broad world-best/novelty claim or official .5 QMBL benchmark.
+
+## Checkerboard and crossed-ruby Heisenberg actual TDL cases (lower only)
+
+Exact line graphs of square and kagome tetra-center graphs; independent verified current sources, local translation-zero gauge cancellations, 191 selected exact PSD blocks and alternate normalized matrix reconstruction. Coupling J=1, physical S·S/site, QMBL raw 4× per §14.2 including spin1. Numerical published comparators are not proven upper endpoints, and pair-state upper screens dominated, so none submitted.
+
+| Actual QMBL TDL instance | Physical certified lower S·S/site | Exact raw QMBL lower | Listed variational nominal physical |
+|---|---:|---:|---:|
+| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -109/50 | -0.513442 |
+| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -333/50 | -1.5339 |
+| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -541/250 | -0.48946 |
+| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -162/25 | -1.49 |
+
+[Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance.

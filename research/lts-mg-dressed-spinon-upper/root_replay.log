@@ -1,0 +1,10 @@
+w 1 tail recurrence direct checks 4
+w 1 dim 1 two-wall upper 0.25 exact 1/4 elapsed 0.002219676971435547
+w 3 tail recurrence direct checks 12
+w 3 dim 2 two-wall upper 0.25 exact 1/4 elapsed 0.003458261489868164
+w 5 tail recurrence direct checks 60
+w 5 dim 5 two-wall upper 0.23443556292536258 exact 4699596955677400516/20046433642721750645 elapsed 0.018470048904418945
+w 7 tail recurrence direct checks 420
+w 7 dim 14 two-wall upper 0.2339343083839927 exact 2093651221887086884241/8949739934898527477194 elapsed 0.1753067970275879
+w 9 tail recurrence direct checks 3612
+w 9 dim 42 two-wall upper 0.23388336938719165 exact 928990584739554343499/3972024976267634477907 elapsed 2.2851920127868652

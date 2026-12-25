@@ -1,0 +1,6 @@
+[
+ {"instance_id":"Heisenberg/checkerboard_inf","source_blob":"f06a5a0abb417d3fa19867a9ad3346738c36f3d1","s":"1/2","lower_site":"-109/200","raw_qmbl_lower_site":"-109/50","listed_variational_site":-0.513442,"proof":"rect6 weighted cancellation gauge"},
+ {"instance_id":"Heisenberg/checkerboard_inf_S1","source_blob":"b619bb83ff09dbea46552ccc28da0336684da25c","s":"1","lower_site":"-333/200","raw_qmbl_lower_site":"-333/50","listed_variational_site":-1.5339,"proof":"loop4 weighted composite multiplets"},
+ {"instance_id":"Heisenberg/crossedruby_inf","source_blob":"c1c0c980b64033ddc8a6827650b743076d248ec4","s":"1/2","lower_site":"-541/1000","raw_qmbl_lower_site":"-541/250","listed_variational_site":-0.48946,"proof":"bowtie5 weighted cancellation gauge"},
+ {"instance_id":"Heisenberg/crossedruby_inf_S1","source_blob":"4b4cfb33df5f4ef9412ed21ffb994160689e5162","s":"1","lower_site":"-81/50","raw_qmbl_lower_site":"-162/25","listed_variational_site":-1.49,"proof":"tri3 weighted composite multiplets"}
+]
