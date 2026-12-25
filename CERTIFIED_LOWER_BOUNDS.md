@@ -2138,3 +2138,75 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -4965483/1000000 | -312825429/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
 | HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -1818077/1000000 | -114538851/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -742197/500000 | -742197/62500 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+
+### Dec 24: stronger six- and seven-site electronic Hubbard–Holstein patches
+
+[Proof and negative controls](https://github.com/jjoshua2/open-problems/tree/746f9db1f524c0623fe3b325e3070d31a1a900d2/research/certified-hubbard-holstein-seven-site). Six-site 22/43 improved; seven-site 43/43 improved over the five-site floor and dominates all selected six-site witnesses. Independent generic signed CAR construction and exact bounded Gram arithmetic verified 490 representative six-site and 828 seven-site sector residuals, matching exact raw/site/total fractions. All overflow/row-sum bounds and deliberate rounding slack verified, negative attempts archived. Seven-site gains .011597–.037011 t/site over five-site. Full untruncated phonon space, no new distinct case or accepted lower record.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -367459/250000 | -367459/31250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 | -1691209/1000000 | -1691209/31250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404 | -87951/40000 | -87951/1250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -247977/125000 | -991908/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -272977/125000 | -1091908/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -6468419/1000000 | -6468419/31250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553 | -104217/62500 | -833736/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -135953/62500 | -1087624/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -7839/4000 | -7839/125 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372 | -2384153/1000000 | -2384153/31250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -8639/4000 | -8639/125 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553 | -1334153/1000000 | -1334153/31250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | -1299659/500000 | -1299659/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -2149561/500000 | -2149561/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -806691/125000 | -3226764/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641 | -4626691/1000000 | -4626691/31250 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607 | -56223/31250 | -899568/15625 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -844737/500000 | -53218431/62500 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -2197551/1000000 | -138445713/125000 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 | -991143/500000 | -62442009/62500 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -1091143/500000 | -68742009/62500 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -6468419/1000000 | -407510397/125000 | HH-COMPLETE-SQUARE-6 | historical exact; superseded |
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -145363/100000 | -145363/12500 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 | -840687/500000 | -840687/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404 | -435711/200000 | -435711/6250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372 | -2509799/1000000 | -2509799/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -1972681/1000000 | -1972681/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -2386667/1000000 | -2386667/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -2172681/1000000 | -2172681/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553 | -1336667/1000000 | -1336667/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | -1301927/500000 | -1301927/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -1070263/250000 | -2140526/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -6437517/1000000 | -6437517/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228 | -1966109/500000 | -1966109/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -4608559/1000000 | -4608559/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298 | -2466109/500000 | -2466109/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607 | -890533/500000 | -890533/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553 | -1658269/1000000 | -1658269/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -1078423/500000 | -1078423/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.612372 | -2489059/1000000 | -2489059/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -389967/200000 | -389967/6250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372 | -2365033/1000000 | -2365033/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -429967/200000 | -429967/6250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553 | -1315033/1000000 | -1315033/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | -1290989/500000 | -1290989/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -266533/62500 | -2132264/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -6426083/1000000 | -6426083/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228 | -156513/40000 | -156513/1250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641 | -4591489/1000000 | -4591489/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298 | -196513/40000 | -196513/1250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607 | -882271/500000 | -882271/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -1679843/1000000 | -105830109/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -2177739/1000000 | -137197557/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372 | -2509391/1000000 | -158091633/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 | -394271/200000 | -24839073/25000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372 | -2385851/1000000 | -150308613/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -434271/200000 | -27359073/25000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553 | -1335851/1000000 | -84158613/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607 | -325367/125000 | -20498121/15625 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -1070263/250000 | -67426569/31250 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -6437517/1000000 | -405563571/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228 | -1966109/500000 | -123864867/62500 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -4608559/1000000 | -290339217/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -2466109/500000 | -155364867/62500 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+| HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -890533/500000 | -56103579/62500 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
