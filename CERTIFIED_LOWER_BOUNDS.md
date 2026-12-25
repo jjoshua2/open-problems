@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**714 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**721 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2284,3 +2284,282 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -605863/125000 | -38169369/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
 | HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -1692573/1000000 | -106632099/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1420141/1000000 | -1420141/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+
+## FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+Tightens 131 rows. Gaps to the best known energies: 1.8 to 34.3%, before 5 to 120%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/f597a26863d9c95bd7a5e8769c91d8abbd2cd48b/research/proved-bounds/fermions), commit `f597a26863d9c95bd7a5e8769c91d8abbd2cd48b`. Older rows stay valid.
+
+- **FSOS:** twelve certificates, each for one (U, t2) and any density. Gram matrices of products of up to four fermion operators on a few sites (all operators on a bond included) are positive for the ground state averaged over translations and spin rotations. A positive combination, plus the density with a chemical potential, plus <[H, X]> = 0 adds up to H minus the floor. All operators are local (boxes of 5 by 5 or 4 by 4 sites), so one certificate holds on every P or PA cell with sides at least that long. This is a real-space form of the two-body and partial three-body conditions of reduced-density-matrix theory.
+- **Between certificates:** at fixed particle numbers E0 is concave in (U, t2) and does not decrease with U; lines and triangles use these facts and the exact energy at U = 0 (key `free`). Negative U by the particle-hole map.
+- **Replay:** `cd fermions && python3 replay.py`, about 3 minutes, 1 core; writes `floors.csv`.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. A separate agent attacked the proof (`fermions/breaker/REPORT.md`): it expanded all twelve operator identities again with its own program, tested them on Slater determinants and exact interacting states at real cell sizes, proved positivity on every cell again, recomputed all floors and settled the sign of t2 from the benchmark's own code. Verdict: sound; one inexact sentence of the written proof (symmetry of the identity row, at most 5e-8) changes no floor.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/rectangular-4x8_32_P_14_8 | -0.908293 t | -29.065376 | FSOS `box4_U8_n0875` | ready |
+| Hubbard/rectangular-4x12_48_P_21_8 | -0.908293 t | -43.598064 | FSOS `box4_U8_n0875` | ready |
+| Hubbard/rectangular-4x16_64_P_28_8 | -0.908293 t | -58.130752 | FSOS `box4_U8_n0875` | ready |
+| Hubbard/rectangular-4x24_96_P_40_4 | -1.296707 t | -124.483872 | FSOS `box4_U8_n0875` + `free` | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -0.890577 t | -85.495392 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -0.890577 t | -170.990784 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.784948 t | -188.38752 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.798608 t | -191.66592 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.812268 t | -194.94432 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.825927 t | -198.22248 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -0.839587 t | -201.50088 | FSOS `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.819098 t | -196.58352 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.832757 t | -199.86168 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -0.966849 t | -278.452512 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -0.890577 t | -256.486176 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12 | -0.771288 t | -222.130944 | FSOS `U12_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.784948 t | -226.065024 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.798608 t | -229.999104 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.812268 t | -233.933184 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.825927 t | -237.866976 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -0.839587 t | -241.801056 | FSOS `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.819098 t | -235.900224 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.832757 t | -239.834016 | FSOS `U12_n0875` + `U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.788425 t | -227.0664 | FSOS `U12_n0875` + `U12_tp025_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.805561 t | -232.001568 | FSOS `U12_n0875` + `U12_tp025_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.779857 t | -224.598816 | FSOS `U12_n0875` + `U12_tp025_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.796993 t | -229.533984 | FSOS `U12_n0875` + `U12_tp025_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.81413 t | -234.46944 | FSOS `U12_tp025_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -0.814304 t | -234.519552 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -0.890577 t | -341.981568 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.884772 t | -70.78176 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.884772 t | -84.938112 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.890577 t | -113.993856 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.884772 t | -113.250816 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.884772 t | -127.407168 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.884772 t | -141.56352 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.890577 t | -170.990784 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.884772 t | -169.876224 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.890577 t | -227.987712 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.884772 t | -226.501632 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.814304 t | -312.692736 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.884772 t | -141.56352 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.890577 t | -170.990784 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.884772 t | -169.876224 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.890577 t | -199.489248 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.890577 t | -455.975424 | FSOS `U8_n0875` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.884772 t | -453.003264 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/square_16_PA_8_2 | -1.430735 t | -22.89176 | FSOS `box4_U8_n1` + `free` | ready |
+| Hubbard/square_16_PA_8_4 | -1.154363 t | -18.469808 | FSOS `box4_U8_n1` + `free` | ready |
+| Hubbard/square_16_PA_8_6 | -0.877992 t | -14.047872 | FSOS `box4_U8_n1` + `free` | ready |
+| Hubbard/square_16_PA_8_8 | -0.60162 t | -9.62592 | FSOS `box4_U8_n1` | ready |
+| Hubbard/square_16_P_5_8 | -1.369868 t | -21.917888 | FSOS `box4_U8_n0875` | ready |
+| Hubbard/square_16_P_8_6 | -0.826215 t | -13.21944 | FSOS `box4_U8_n1` + `free` | ready |
+| Hubbard/square_16_P_8_8 | -0.60162 t | -9.62592 | FSOS `box4_U8_n1` | ready |
+| Hubbard/square_36_PA_18_2 | -1.287903 t | -46.364508 | FSOS `U2_n1` | ready |
+| Hubbard/square_36_PA_18_4 | -0.965754 t | -34.767144 | FSOS `U4_n1` | ready |
+| Hubbard/square_36_PA_18_6 | -0.734237 t | -26.432532 | FSOS `U6_n1` | ready |
+| Hubbard/square_36_PA_18_8 | -0.586802 t | -21.124872 | FSOS `U8_n1` | ready |
+| Hubbard/square_64_PA_32_2 | -1.287903 t | -82.425792 | FSOS `U2_n1` | ready |
+| Hubbard/square_64_PA_32_4 | -0.965754 t | -61.808256 | FSOS `U4_n1` | ready |
+| Hubbard/square_64_PA_32_6 | -0.734237 t | -46.991168 | FSOS `U6_n1` | ready |
+| Hubbard/square_64_PA_32_8 | -0.586802 t | -37.555328 | FSOS `U8_n1` | ready |
+| Hubbard/square_64_P_14_4 | -1.199525 t | -76.7696 | FSOS `free` | ready |
+| Hubbard/square_64_P_22_4 | -1.369775 t | -87.6656 | FSOS `U4_n0875` | ready |
+| Hubbard/square_64_P_25_4 | -1.265264 t | -80.976896 | FSOS `U4_n0875` | ready |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -0.884772 t | -56.625408 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/square_100_PA_50_2 | -1.287903 t | -128.7903 | FSOS `U2_n1` | ready |
+| Hubbard/square_100_PA_50_4 | -0.965754 t | -96.5754 | FSOS `U4_n1` | ready |
+| Hubbard/square_100_PA_50_6 | -0.734237 t | -73.4237 | FSOS `U6_n1` | ready |
+| Hubbard/square_100_PA_50_8 | -0.586802 t | -58.6802 | FSOS `U8_n1` | ready |
+| Hubbard/square_144_PA_72_2 | -1.287903 t | -185.458032 | FSOS `U2_n1` | ready |
+| Hubbard/square_144_PA_72_4 | -0.965754 t | -139.068576 | FSOS `U4_n1` | ready |
+| Hubbard/square_144_PA_72_6 | -0.734237 t | -105.730128 | FSOS `U6_n1` | ready |
+| Hubbard/square_144_PA_72_8 | -0.586802 t | -84.499488 | FSOS `U8_n1` | ready |
+| Hubbard/square_144_P_58_4 | -1.238169 t | -178.296336 | FSOS `U4_n0875` | ready |
+| Hubbard/square_144_P_60_2 | -1.403308 t | -202.076352 | FSOS `U4_n0875` + `free` | ready |
+| Hubbard/square_144_P_60_4 | -1.207203 t | -173.837232 | FSOS `U4_n0875` | ready |
+| Hubbard/square_144_P_60_6 | -1.087026 t | -156.531744 | FSOS `U4_n0875` + `U8_n0875` | ready |
+| Hubbard/square_144_P_60_10 | -0.91471 t | -131.71824 | FSOS `U12_n0875` + `U8_n0875` | ready |
+| Hubbard/square_144_P_60_15 | -0.862572 t | -124.210368 | FSOS `U12_n0875` | ready |
+| Hubbard/square_144_P_63_-2 | -2.159444 t | -310.959936 | FSOS `particle-hole U4_n1` + `free` | ready |
+| Hubbard/square_144_P_63_-8 | -4.086802 t | -588.499488 | FSOS `particle-hole U8_n1` | ready |
+| Hubbard/square_144_P_63_8 | -0.890577 t | -128.243088 | FSOS `U8_n0875` | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.884772 t | -127.407168 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/square_144_P_72_4 | -0.965754 t | -139.068576 | FSOS `U4_n1` | ready |
+| Hubbard/square_144_P_72_8 | -0.586802 t | -84.499488 | FSOS `U8_n1` | ready |
+| Hubbard/square_196_PA_98_2 | -1.296857 t | -254.183972 | FSOS `U4_n1` + `free` | ready |
+| Hubbard/square_196_PA_98_4 | -0.965754 t | -189.287784 | FSOS `U4_n1` | ready |
+| Hubbard/square_196_PA_98_6 | -0.734237 t | -143.910452 | FSOS `U6_n1` | ready |
+| Hubbard/square_196_PA_98_8 | -0.586802 t | -115.013192 | FSOS `U8_n1` | ready |
+| Hubbard/square_196_P_98_2 | -1.286782 t | -252.209272 | FSOS `U4_n1` + `free` | ready |
+| Hubbard/square_196_P_98_4 | -0.965754 t | -189.287784 | FSOS `U4_n1` | ready |
+| Hubbard/square_196_P_98_6 | -0.734237 t | -143.910452 | FSOS `U6_n1` | ready |
+| Hubbard/square_196_P_98_8 | -0.586802 t | -115.013192 | FSOS `U8_n1` | ready |
+| Hubbard/square_256_PA_107_8 | -0.962082 t | -246.292992 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_PA_128_2 | -1.287903 t | -329.703168 | FSOS `U2_n1` | ready |
+| Hubbard/square_256_PA_128_4 | -0.965754 t | -247.233024 | FSOS `U4_n1` | ready |
+| Hubbard/square_256_PA_128_6 | -0.734237 t | -187.964672 | FSOS `U6_n1` | ready |
+| Hubbard/square_256_PA_128_8 | -0.586802 t | -150.221312 | FSOS `U8_n1` | ready |
+| Hubbard/square_256_P_106_8 | -0.976383 t | -249.954048 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_108_8 | -0.947781 t | -242.631936 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_109_8 | -0.93348 t | -238.97088 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_110_8 | -0.919179 t | -235.309824 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_111_8 | -0.904878 t | -231.648768 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_112_-4 | -2.715754 t | -695.233024 | FSOS `particle-hole U4_n1` | ready |
+| Hubbard/square_256_P_112_-8 | -4.086802 t | -1046.221312 | FSOS `particle-hole U8_n1` | ready |
+| Hubbard/square_256_P_112_4 | -1.160754 t | -297.153024 | FSOS `U4_n0875` | ready |
+| Hubbard/square_256_P_112_6 | -1.025665 t | -262.57024 | FSOS `U4_n0875` + `U8_n0875` | ready |
+| Hubbard/square_256_P_112_8 | -0.890577 t | -227.987712 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.887674 t | -227.244544 | FSOS `U8_n0875` + `U8_tm02_n0875` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.884772 t | -226.501632 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -0.951925 t | -243.6928 | FSOS `U12_tm05_n0875` + `U8_tm02_n0875` + `free` | ready |
+| Hubbard/square_256_P_113_8 | -0.876276 t | -224.326656 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_114_4 | -1.143336 t | -292.694016 | FSOS `U4_n0875` | ready |
+| Hubbard/square_256_P_114_6 | -1.002655 t | -256.67968 | FSOS `U4_n0875` + `U8_n0875` | ready |
+| Hubbard/square_256_P_114_8 | -0.861974 t | -220.665344 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_115_8 | -0.847673 t | -217.004288 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_116_8 | -0.833372 t | -213.343232 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_117_8 | -0.819071 t | -209.682176 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_118_8 | -0.80477 t | -206.02112 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_120_8 | -0.776168 t | -198.699008 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_128_-4 | -2.965754 t | -759.233024 | FSOS `particle-hole U4_n1` | ready |
+| Hubbard/square_256_P_128_-8 | -4.586802 t | -1174.221312 | FSOS `particle-hole U8_n1` | ready |
+| Hubbard/square_256_P_128_2 | -1.288319 t | -329.809664 | FSOS `U4_n1` + `free` | ready |
+| Hubbard/square_256_P_128_4 | -0.965754 t | -247.233024 | FSOS `U4_n1` | ready |
+| Hubbard/square_256_P_128_6 | -0.734237 t | -187.964672 | FSOS `U6_n1` | ready |
+| Hubbard/square_256_P_128_8 | -0.586802 t | -150.221312 | FSOS `U8_n1` | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.884772 t | -353.9088 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.884772 t | -509.628672 | FSOS `U8_tm02_n0875` | ready |
+| Hubbard/square_1024_P_448_8 | -0.890577 t | -911.950848 | FSOS `U8_n0875` | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.884772 t | -906.006528 | FSOS `U8_tm02_n0875` | ready |
+
+## BSOS — sums of squares for all 8 Bose-Hubbard cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+Gaps to the best known energies: 0.5 to 4.5%, before 10 to 52%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/f597a26863d9c95bd7a5e8769c91d8abbd2cd48b/research/proved-bounds/bose-hubbard), commit `f597a26863d9c95bd7a5e8769c91d8abbd2cd48b`. Older rows stay valid.
+
+- **BSOS:** one certificate per cell. Operators |a><b| for up to three bosons on a site are kept exactly, higher occupations through 1(n>3), n 1(n>3) and b 1(n>3), and U n(n-1)/2 pays for them, so no occupation is cut off. Gram matrices in momentum space for charge 0, 1 and 2; means of products are positive because the ground state has positive amplitudes.
+- **Replay:** `cd bose-hubbard && python3 replay.py`, 1 minute.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. A separate agent attacked the proof (`bose-hubbard/breaker/REPORT.md`): its own implementation reproduces all eight floors and the identity on explicit states at real cell sizes with up to 7 bosons per site; exact 3 by 3 energies lie above the floors. Verdict: sound.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U8.5 | -1.562108 | -99.974912 | BSOS `L8_U8.5` | ready |
+| BoseHubbard/square_64_P_b64_U16.8 | -0.559217 | -35.789888 | BSOS `L8_U16.8` | ready |
+| BoseHubbard/square_64_P_b64_U17 | -0.548319 | -35.092416 | BSOS `L8_U17` | ready |
+| BoseHubbard/square_100_P_b100_U16 | -0.607178 | -60.7178 | BSOS `L10_U16` | ready |
+| BoseHubbard/square_100_P_b100_U20 | -0.435383 | -43.5383 | BSOS `L10_U20` | ready |
+| BoseHubbard/square_144_P_b144_U16.8 | -0.557237 | -80.242128 | BSOS `L12_U16.8` | ready |
+| BoseHubbard/square_256_P_b256_U16.8 | -0.566026 | -144.902656 | BSOS `L16_U16.8` | ready |
+| BoseHubbard/square_400_P_b400_U16.8 | -0.563174 | -225.2696 | BSOS `L20_U16.8` | ready |
+
+## ENT — entropy condition on 13 to 15 sites for 16 frustrated magnets (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+6 of the 16 instances had no row before. Gaps to the best known energies: 1.3 to 11.3%, before 4 to 8% where there was a row. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/f597a26863d9c95bd7a5e8769c91d8abbd2cd48b/research/proved-bounds/entropy), commit `f597a26863d9c95bd7a5e8769c91d8abbd2cd48b`. Older rows stay valid.
+
+- **ENT:** the marginals of a ground state averaged over the space group on one cluster are consistent under all lattice symmetries, and S(c|A) >= 0 when a symmetry that keeps the part c of the cluster moves the rest A off itself (weak monotonicity). The certificate combines both through the Gibbs variational principle and Lieb's concavity theorem; any stored numbers give a valid floor. The bound holds for the infinite lattice and for each listed cell, whose geometry is checked in every orientation.
+- **Open cell:** copies of the open patch tile the lattice; the product of their ground states is a trial state in which the bonds between copies have mean zero, so an open cell inherits the floor of the infinite lattice.
+- **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024). It came to these lattices from the thread on the triangular magnet (key ENT16).
+- **Replay:** `cd entropy && python3 check.py certificates/NAME.npz`, seconds each.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. A separate agent attacked the proof (`entropy/breaker/REPORT.md`): its own program in the full spin space gives slightly higher values for every certificate, 308 random certificates on exactly solved cells gave no violation, and with the condition on A deliberately broken the "floor" rose above the exact energy, as it should. Verdict: sound.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/honeycomb-7x7_98_P | -0.553936 S·S | -217.142912 (Pauli) | ENT `honeycomb14b` | ready |
+| Heisenberg/pyrochlore-2x2x2_128_P | -0.5429413 S·S | -277.9859456 (Pauli) | ENT `pyrochlore13` | ready |
+| Heisenberg/pyrochlore-3x3x3_432_P | -0.5429413 S·S | -938.2025664 (Pauli) | ENT `pyrochlore13` | ready |
+| Heisenberg/pyrochlore-4x4x4_1024_P | -0.5429413 S·S | -2223.8875648 (Pauli) | ENT `pyrochlore13` | ready |
+| Heisenberg/shuriken_96_P | -0.4493778 S·S | -172.5610752 (Pauli) | ENT `shuriken14` | ready |
+| Heisenberg/shuriken_216_P | -0.4493778 S·S | -388.2624192 (Pauli) | ENT `shuriken14` | ready |
+| Heisenberg/shuriken_384_P | -0.4493778 S·S | -690.2443008 (Pauli) | ENT `shuriken14` | ready |
+| J1J2/honeycomb-7x7_98_P_0.2 | -0.4596626 S·S | -180.1877392 (Pauli) | ENT `honeycomb14_J2` | ready |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -0.4584777 S·S | -183.39108 (Pauli) | ENT `shastry8_15` | ready |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -0.3995658 S·S | -230.1499008 (Pauli) | ENT `shastry7_15` | ready |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -0.4584777 S·S | -264.0831552 (Pauli) | ENT `shastry8_15` | ready |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -0.4584777 S·S | -359.4465168 (Pauli) | ENT `shastry8_15` | ready |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -0.3995658 S·S | -409.1553792 (Pauli) | ENT `shastry7_15` | ready |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -0.4584777 S·S | -469.4811648 (Pauli) | ENT `shastry8_15` | ready |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -0.4584777 S·S | -594.1870992 (Pauli) | ENT `shastry8_15` | ready |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -0.4584777 S·S | -733.56432 (Pauli) | ENT `shastry8_15`, open cell | ready |
+
+## RPC, SOS-O, SOS-R — open, cylindrical and large square lattices, 71 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+Gaps to the best known energies: 1.1 to 10.9%, before 2 to 24%. Pinned code, proofs and certificates: [open-squares](https://github.com/jjoshua2/open-problems/tree/f597a26863d9c95bd7a5e8769c91d8abbd2cd48b/research/proved-bounds/open-squares) and [square-range](https://github.com/jjoshua2/open-problems/tree/f597a26863d9c95bd7a5e8769c91d8abbd2cd48b/research/proved-bounds/square-range), commit `f597a26863d9c95bd7a5e8769c91d8abbd2cd48b`. Older rows stay valid.
+
+- **RPC (J2 <= J1/2):** reflection positivity makes the energy of L x M sites concave in the number of columns. So E(L x L open) >= E(4 x 4) + 2(L-4) s + (L-4)^2 e with the exact 4 x 4 cell, a floor s for the infinite strip of width 4 and a floor e for the infinite lattice; and the energy per site of even tori does not decrease with their size, so a floor proved for a small periodic square holds for all larger even ones (they come from `squares/`, key SOS). After Dyson, Lieb and Simon (1978) and Kennedy, Lieb and Shastry (1988). At J2 = 0 the interior uses the certificate of mrcoven94 ([LTS #277352](https://github.com/lefttosolve2/open-math-agents/pull/277352)).
+- **SOS-O:** sums of squares for the whole open cell, for J2 > J1/2 where the mirror argument fails.
+- **SOS-R:** sums of squares with operators of limited range; one certificate per coupling holds on every periodic cell with sides of 14 or more on whose momenta it is positive.
+- **Replay:** `cd open-squares && python3 replay.py` (6 minutes), `cd square-range && python3 replay.py` (3 minutes).
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. Two separate agents attacked the proofs (`open-squares/breaker/REPORT.md`, `square-range/breaker/REPORT.md`): the inequality held in 468 random systems and failed in controls without positivity; all certificates were evaluated again in an independent spin algebra on explicit states of the real cells; the external plain-lattice floor was proved again. Verdicts: sound.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_36_O | -0.6086982 S·S | -87.6525408 (Pauli) | RPC | ready |
+| Heisenberg/square_64_O | -0.6256733 S·S | -160.1723648 (Pauli) | RPC | ready |
+| Heisenberg/square_100_O | -0.6357907 S·S | -254.31628 (Pauli) | RPC | ready |
+| Heisenberg/square_144_O | -0.6425076 S·S | -370.0843776 (Pauli) | RPC | ready |
+| Heisenberg/square_196_O | -0.6472915 S·S | -507.476536 (Pauli) | RPC | ready |
+| Heisenberg/square_256_O | -0.6508719 S·S | -666.4928256 (Pauli) | RPC | ready |
+| Heisenberg/square_324_O | -0.6536522 S·S | -847.1332512 (Pauli) | RPC | ready |
+| Heisenberg/square_400_O | -0.6558736 S·S | -1049.39776 (Pauli) | RPC | ready |
+| Heisenberg/square_484_O | -0.6576893 S·S | -1273.2864848 (Pauli) | RPC | ready |
+| Heisenberg/square_576_O | -0.6592011 S·S | -1518.7993344 (Pauli) | RPC | ready |
+| Heisenberg/square_676_O | -0.6604793 S·S | -1785.9360272 (Pauli) | RPC | ready |
+| Heisenberg/square_784_O | -0.6615744 S·S | -2074.6973184 (Pauli) | RPC | ready |
+| Heisenberg/square_900_O | -0.6625229 S·S | -2385.08244 (Pauli) | RPC | ready |
+| Heisenberg/square_1024_O | -0.6633524 S·S | -2717.0914304 (Pauli) | RPC | ready |
+| Heisenberg/square_1296_O | -0.6647343 S·S | -3445.9826112 (Pauli) | RPC | ready |
+| Heisenberg/square_1600_O | -0.665839 S·S | -4261.3696 (Pauli) | RPC | ready |
+| Heisenberg/square_1936_O | -0.6667425 S·S | -5163.25392 (Pauli) | RPC | ready |
+| Heisenberg/square_2116_O | -0.6671351 S·S | -5646.6314864 (Pauli) | RPC | ready |
+| Heisenberg/square_2304_O | -0.667495 S·S | -6151.63392 (Pauli) | RPC | ready |
+| Heisenberg/square_2500_O | -0.667826 S·S | -6678.26 (Pauli) | RPC | ready |
+| Heisenberg/square_2704_O | -0.6681315 S·S | -7226.510304 (Pauli) | RPC | ready |
+| Heisenberg/square_4096_O | -0.669563 S·S | -10970.120192 (Pauli) | RPC | ready |
+| Heisenberg/square_9216_O | -0.6716288 S·S | -24758.9240832 (Pauli) | RPC | ready |
+| Heisenberg/square_16384_O | -0.6726608 S·S | -44083.4981888 (Pauli) | RPC | ready |
+| J1J2/rectangular-8x16_128_PO_0.5 | -0.5053402 S·S | -258.7341824 (Pauli) | RPC | ready |
+| J1J2/square_64_O_0.2 | -0.565451 S·S | -144.755456 (Pauli) | RPC | ready |
+| J1J2/square_64_O_0.5 | -0.4916876 S·S | -125.8720256 (Pauli) | RPC | ready |
+| J1J2/square_64_O_0.8 | -0.5276432 S·S | -135.0766592 (Pauli) | SOS-O | ready |
+| J1J2/square_100_O_0.2 | -0.5722387 S·S | -228.89548 (Pauli) | RPC | ready |
+| J1J2/square_100_O_0.3 | -0.5440241 S·S | -217.60964 (Pauli) | RPC | ready |
+| J1J2/square_100_O_0.4 | -0.5171337 S·S | -206.85348 (Pauli) | RPC | ready |
+| J1J2/square_100_O_0.5 | -0.4954492 S·S | -198.17968 (Pauli) | RPC | ready |
+| J1J2/square_100_O_0.6 | -0.4980601 S·S | -199.22404 (Pauli) | SOS-O line in J2 | ready |
+| J1J2/square_100_O_0.7 | -0.5006711 S·S | -200.26844 (Pauli) | SOS-O | ready |
+| J1J2/square_100_O_0.8 | -0.5434463 S·S | -217.37852 (Pauli) | SOS-O | ready |
+| J1J2/square_144_O_0.2 | -0.5766882 S·S | -332.1724032 (Pauli) | RPC | ready |
+| J1J2/square_144_O_0.3 | -0.5475175 S·S | -315.37008 (Pauli) | RPC | ready |
+| J1J2/square_144_O_0.4 | -0.5198918 S·S | -299.4576768 (Pauli) | RPC | ready |
+| J1J2/square_144_O_0.5 | -0.4978168 S·S | -286.7424768 (Pauli) | RPC | ready |
+| J1J2/square_144_O_0.6 | -0.505389 S·S | -291.104064 (Pauli) | SOS-O line in J2 | ready |
+| J1J2/square_144_O_0.7 | -0.5129612 S·S | -295.4656512 (Pauli) | SOS-O | ready |
+| J1J2/square_144_O_0.8 | -0.5805366 S·S | -334.3890816 (Pauli) | SOS-O at J2 = 0.7 plus diagonal bonds | ready |
+| J1J2/square_144_P_0.44 | -0.5214771 S·S | -300.3708096 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_144_P_0.45 | -0.5190078 S·S | -298.9484928 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_144_P_0.46 | -0.5166213 S·S | -297.5738688 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_144_P_0.48 | -0.5121627 S·S | -295.0057152 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.4 | -0.5322356 S·S | -417.2727104 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.5 | -0.5079742 S·S | -398.2517728 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.6 | -0.5091575 S·S | -399.17948 (Pauli) | SOS-R `J2_3-5` | ready |
+| J1J2/square_196_P_0.44 | -0.5214771 S·S | -408.8380464 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.45 | -0.5190078 S·S | -406.9021152 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.46 | -0.5166213 S·S | -405.0310992 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.48 | -0.5121627 S·S | -401.5355568 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_196_P_0.55 | -0.5039504 S·S | -395.0971136 (Pauli) | SOS-R `J2_11-20` | ready |
+| J1J2/square_256_P_0.5 | -0.5079742 S·S | -520.1655808 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_256_P_0.6 | -0.5091575 S·S | -521.37728 (Pauli) | SOS-R `J2_3-5` | ready |
+| J1J2/square_256_P_0.44 | -0.5214771 S·S | -533.9925504 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_256_P_0.45 | -0.5190078 S·S | -531.4639872 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_256_P_0.46 | -0.5166213 S·S | -529.0202112 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_256_P_0.48 | -0.5121627 S·S | -524.4546048 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_256_P_0.52 | -0.5076505 S·S | -519.834112 (Pauli) | SOS-R line, J2 1/2 and 11/20 | ready |
+| J1J2/square_256_P_0.55 | -0.5039504 S·S | -516.0452096 (Pauli) | SOS-R `J2_11-20` | ready |
+| J1J2/square_324_P_0.4 | -0.5322356 S·S | -689.7773376 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_324_P_0.5 | -0.5079742 S·S | -658.3345632 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_324_P_0.6 | -0.5091575 S·S | -659.86812 (Pauli) | SOS-R `J2_3-5` | ready |
+| J1J2/square_324_P_0.44 | -0.5214771 S·S | -675.8343216 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_324_P_0.45 | -0.5190078 S·S | -672.6341088 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_324_P_0.46 | -0.5166213 S·S | -669.5412048 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_324_P_0.48 | -0.5121627 S·S | -663.7628592 (Pauli) | RPC, smaller periodic square | ready |
+| J1J2/square_324_P_0.55 | -0.5039504 S·S | -653.1197184 (Pauli) | SOS-R `J2_11-20` | ready |
+| J1J2/square_400_P_0.5 | -0.5079742 S·S | -812.75872 (Pauli) | RPC, smaller periodic square | ready |
