@@ -5925,3 +5925,19 @@ Original exact rational proof, actual pinned QMBL geometries and fixed opposite-
 | Molecule/HHe-R1.4632_q1_s0_none | -3369107317073/2000000000000 Ha/e | -3369107317073/1000000000000 | MOLECULE-TWO-CENTER-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
 | Hchain/chain_2_O_R1.4_none | -1435569536961/2000000000000 Ha/e | -1435569536961/1000000000000 | MOLECULE-TWO-CENTER-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
 | Hchain/chain_2_O_R10_none | -1017452070053/2000000000000 Ha/e | -1017452070053/1000000000000 | MOLECULE-TWO-CENTER-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
+
+## Four-electron LiH continuum core occupation (2026-12-25)
+
+Original Pauli exclusion core projector with positive bounded electron pair compression; source actual geometry R=3.0141131686812734 Bohr, not rounded instance ID. [Proof, code, exact inputs, independent audit](https://github.com/jjoshua2/open-problems/tree/35be67a97087bb153b70b401beea965a745717f9/research/certified-four-electron-projector). Archive SHA-256 dbe0b8b8ea9717b85709e494fff7b9902f2033565a07bd4c6441f9d325905eb8; independent clean audit 2597dde913b80735d458a4920b1c15551416f5e16c08d4fd54db38f3cf15e122. All exact source, spectral/Legendre, trial, pair moments and Schur replay passed. Wedge occupancy proof retains opposite-spin repulsion and uses no unknown valence wavefunction. Strictly raises prior total -15.629689661907 by 3.849134074157 Ha. No literature-best or finite-basis equality claim.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HLi-R3.01411_q0_s0_none | -47122222351/16000000000 Ha/e | -47122222351/4000000000 | MOLECULE-PAULI-CORE-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
+
+## Six-electron quantum dot closed-shell hyperangular lower certificate (2026-12-25)
+
+[Proof, code and exact witness](https://github.com/jjoshua2/open-problems/tree/fc004ead1c3e07deecf3a01e6cc955576ade590c/research/certified-qdot6-hyperangular-lower). Source archive SHA-256 454d36f9eb3b394234f4f6969cee78269c3e4415bf2f42295abe873fc18fcba3; independent final clean audit SHA-256 2ba5fe9f0028a008b74a8645d457c0769c2b0e42bff6b964a39f18d8160186f5. Exact closed-shell angular beta marginals and squared-distance identity remove common linear correlation term before angular variance bound, plus 256 rigorous Bernstein checks and positive tail. Exact total floor 1100 improves 1093.657838667 by 6.342161333 Ha; no Monte Carlo. Other frequency screens did not improve current ledger.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_6_O_3_3_w100 | 1100 Ha | 1100 | QD-CLOSED-SHELL-HYPERANGULAR | ready, original stronger continuum floor; independent exact replay |
