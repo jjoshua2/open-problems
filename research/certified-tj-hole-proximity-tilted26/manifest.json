@@ -1,0 +1,74 @@
+{
+  "archive": "qmbl_tj_pair_proximity.tar.gz",
+  "bytes": 825107,
+  "sha256": "c4141789d6b2d24a80df81a787a9ba949eeaca27b51d8f3dabe8e2c7b16d3a75",
+  "reconstruct": "Concatenate raw parts in listed order; for text-only retrieval decode each armor individually.",
+  "parts": [
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part00",
+      "sha256": "619af232ed7d07080a46350ff6d3ec043be08ac96d811785abb8af2d4b83c5e5",
+      "raw": "ca167f31c577dd428cd771de18998086011ec4d7",
+      "armor": "9988d42dfbd271646302ecbd66b8b954a20dbd44"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part01",
+      "sha256": "2e8b69254712b1a2f64fcd6724c1964b38942ce8e3b9a88796e0126592d6fc59",
+      "raw": "1dcf21623e0b2cc00be538fc80dd75ab5a50323c",
+      "armor": "2a6d8dc0b8f8e0b74865d7b3888ec2fd6077ca80"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part02",
+      "sha256": "bb24d3598d835d618f13dabb2935f4b462fc06ded6cb418f9df5a7f0cbaf1d0d",
+      "raw": "ef6ac01c44d77b8e6dcc65cb4a2fd8c72cd2112d",
+      "armor": "f9ff9148c87819242c4870ef2c08145a1b46db8c"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part03",
+      "sha256": "c97e96b835827c94a58a63941722d1137dd3147ed56d3e2d71e03f3255d3d7a4",
+      "raw": "cb1d615a534cf0ab7e13e50197f3f9972baf3944",
+      "armor": "ce874922b240964e54eb33a69881990291659896"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part04",
+      "sha256": "90e5e0bbdf59cf5b2f42b34bf5cdef99b54b6c571871ece8038b647148420ee6",
+      "raw": "707bfa95d2d89269a2c5c7382ea6656ebc396679",
+      "armor": "349e61a5321195aefdc8f9c6fa56487eb4c6e25c"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part05",
+      "sha256": "771940c7f2cc9aec837c4d1a1e8aa2bd3eeb4efdc655f378c43d9566a97ba867",
+      "raw": "da97f7bca7d6954fffcfc41f35cc165077272e88",
+      "armor": "297b60be05aab2a8d95d4498024dface247d38f2"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part06",
+      "sha256": "bbb3d5a562a1343ddfa44e9f0bc0e51bb1a7034b875100bfa9faa13ebd990b73",
+      "raw": "8fc938c454a037669d82d087d33532c90065d313",
+      "armor": "cbd48b18bc2f9a4b75ef1797e990022e829cdc30"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part07",
+      "sha256": "3b4d002fd414ed94285e3f38666a9bd926e88cdec3cd8b819e0e49d454b50a37",
+      "raw": "d0c35f125f8608fd24014f3aba3b5bb4a47e0d1b",
+      "armor": "639fedacb834ce5eb1658441ae806e342884a264"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part08",
+      "sha256": "f9626fb6fbc12c6ba075ae0d029c041a3f7339f4939964552937ef48e0992f8f",
+      "raw": "50888255951edadc04e55b87f7c0e4776a6b06d6",
+      "armor": "f8d6d61ac7415af4ede584100eec9360805ce888"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part09",
+      "sha256": "8e2fa8d244101f532eb0668eb783f47b0c3e071df80754bbc1c0787649eb06f4",
+      "raw": "2960bf60120fcd9f2356aa6843d6c6a4537ba631",
+      "armor": "35385d5dcfd67dc285f9e4251f6283fa3cd3d7d8"
+    },
+    {
+      "file": "qmbl_tj_pair_proximity.tar.gz.part10",
+      "sha256": "94b62ad6be102b144979b60914bedd2aec0add48f44a5b60881374dacabb0f90",
+      "raw": "152469104ab95d6177032c466343d42fa6062350",
+      "armor": "513b492fb394ace1930bc9539445b7f7411c916a"
+    }
+  ]
+}
