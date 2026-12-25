@@ -167,7 +167,24 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
-| J1J2/honeycomb_inf_0.25 | -0.4588 | -0.423022120 | [-1.8352,-1.69208848] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
+| J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.423022120 | [-1.8239274,-1.69208848] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
 | J1J2/honeycomb_inf_0.3 | -0.4523 | -0.413004791 | [-1.8092,-1.652019164] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
 
 Weighted hex-star operator gauge, exact 924-dimensional Sz0 decomposition, four PSD blocks; explicit periodic product of 18-spin three-hexagon blocks with exact rational coefficients, zero site magnetization and all 21 NN and 30 NNN internal bonds. Crossblock energies exactly zero. Full independent exact operator/tiling/energy replay and root all four endpoints; published extrapolated estimates lie within intervals, upper candidates are 3.38% and 2.94% higher, not new numerical bests. No phase inference. [Proof and independent audit](research/certified-honeycomb-j1j2-tdl).
+
+
+### Continuous honeycomb coupling proof and correlation-sign constraints (research-only beyond the official points)
+
+Exact rational lower-envelope LP over local operator witnesses and independent rational upper planes tighten the actual .25 lower to −0.45598185/site (prior −0.4588); .3 remains unchanged. Strict aggregate NNN correlation is positive for 0≤J2<0.07694295 and negative for J2>0.82717630. This is not a phase-boundary proof. Fresh independent eliminated-LP check over all 212 entries and exact graph/no-wrap replay passed. [Proof and restored independent audit](research/certified-honeycomb-continuous-envelope). Prior external witness credits preserved.
+
+## Actual Shastry–Sutherland thermodynamic ground energy at J=.8, Jd=1
+
+| Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
+|---|---:|---:|---:|---:|---|
+| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.428216320 | [-1.8339132,-1.71286528] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
+
+[Exact proof and restored independent audit](research/certified-shastry-tdl-g08). Independent fresh exact replay passed corrected entropy lower, eight affine symmetries, 28 disjoint paired sites and all 40 bond expectation contractions. The original entropy lower is credited; new deterministic upper is above extrapolated center and is not a numerical record. No phase conclusion.
+
+## Research-only continuum H2 dispersion, sharper finite-distance theorem
+
+For fixed-nucleus neutral H2, D(R)=−1−E_ground(R) in Hartree total, prior audited trial ensures D≥5.9951/R^6 for all R≥10; sharpened proof gives D≤339/R^6 for R≥40, ≤127/R^6 for R≥50, ≤57/R^6 for R≥75, ≤42/R^6 for R≥100. Rigorous asymptotic bracket 6≤liminf R^6 D(R)≤limsup R^6 D(R)≤16, not an exact C6 determination and no claim of novelty of inverse-sixth law. Actual finite Hchain R15 separate, with total energy lower −1.000051702270 and prior upper −1.000000526696717. [Recovered proof and independent audit](research/certified-h2-dispersion-sharp). These continuous distance results do not increase official TDL or finite instance counts.
