@@ -159,7 +159,14 @@ if __name__ == '__main__':
         M /= sc.astype(np.float32)[:, None]
         M /= sc.astype(np.float32)
         M[np.diag_indices(P)] += np.float32(a.damp * np.median(np.diag(M)))
-        q = sl.cho_solve(sl.cho_factor(M, lower=True, overwrite_a=True, check_finite=False), (F / sc).astype(np.float32)) / sc
+        for shift in (0, 1e-6, 1e-5, 1e-4, 1e-3):  # single precision can miss positivity by rounding
+            try:
+                Ms = M.copy()
+                Ms[np.diag_indices(len(Ms))] *= 1 + np.float32(shift)
+                q = sl.cho_solve(sl.cho_factor(Ms, lower=True, overwrite_a=True, check_finite=False), (F / sc).astype(np.float32)) / sc
+                break
+            except sl.LinAlgError:
+                print('matrix not positive with shift', shift, flush=True)
         gain = float(F @ q)
         size = np.sqrt(max(0, q @ (S @ q.astype(np.float32)) / W[0]))
         lr = min(a.share, a.clip / size)
