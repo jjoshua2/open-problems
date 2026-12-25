@@ -1,0 +1,39 @@
+# Independent audit: Hubbard thermodynamic defect-set / doublon constraints
+
+PASS, no invalid certificate found. Frozen archive qmbl_hubbard_doublon_transfer.tar.gz SHA256 8b53ceed00b1489abec630295fd8cd1a013351ce0cfff41b7acd3acf7c54af66, 997055 bytes. Three ordered parts Git SHA ffe19fa841aba40bd82b518c619eae512b126ee6 (450000), e7eb99211efca65205a1ab817dc57f24bce02bda (450000), b59f59b6bdba2a3ead99b0b3a8c6501cac34d26b (97055); independently recomputed Git SHA and exact concatenation, archive files byte-identical to local replay, SHA256SUMS all passed.
+
+Independent arbitrary-precision HCB matrix replay 03f5110903c06da708b1e6881eeeb8730960f22f; construct coordinate-weighted unordered edges and complete sectors independently, signed Python integer arithmetic for all residuals, no float eigen solver. Independent exact derived check 020997d18441736d8fdc2ce4bb1976147145fbbc; 158 distinct affine sector-envelope lines, all 19 selected excluded intervals and secants/monotonicity/observables passed. Raw official pinned and live 22 input hashes all exact match, receipt 3e7c8b54b8bb977709a607cb1647dbf48330051e. Current registry d37e14f7a6ea3000205fd0b83f78141ee6528b98 versus snapshot ce755bd168bf96a818250c61f9ac24f0bc755b0b: all 30 Hubbard lines byte-identical. No U4-high upper incorporated because not present yet; those three audited lower-only anchors valid for secants. Previous independently audited lower/upper energy sources are credited, not rerun wholesale here. Six direct kinetic quadrature replays fresh PASS, and original direct fiber check fresh PASS.
+ 
+Independent HCB replay log:
+PASS G4_1,1,1,1 17 sectors 65534 residuals z12
+PASS independent arbitrary-precision HCB G4_1,2,2,3.json sector count 17 rows 65534 z 22
+PASS independent arbitrary-precision HCB H4_1,1,1,1.json sector count 17 rows 65534 z 12
+PASS independent arbitrary-precision HCB H4_1,2,2,3.json sector count 17 rows 65534 z 22
+PASS independent arbitrary-precision HCB L4_1,1,1,1.json sector count 9 rows 39202 z 12
+PASS independent arbitrary-precision HCB L4_1,2,2,3.json sector count 9 rows 39202 z 22
+PASS all exact projected exclusions, line selection, strict positive D thresholds and secants 19 distinct lines 158
+PASS all monotone transfers/local observables 19 strict D 13
+
+Original fiber check:
+PASS exact defect mapping and improved transition counts 2 False 256
+PASS exact defect mapping and improved transition counts 3 True 262144
+PASS patch 7 (1,1,1,1) 12
+PASS patch 7 (1,2,2,3) 22
+PASS patch 9 (1,1,1,1) 12
+PASS patch 9 (1,2,2,3) 22
+Original free kinetic quadrature replay:
+PASS 4/5 -791540083/500000000
+PASS 7/8 -401942889/250000000
+PASS 3/10 -93884351/100000000
+PASS 1/2 -41025823/31250000
+PASS 3/5 -1437416399/1000000000
+PASS 3/4 -1558258007/1000000000
+
+Mathematical audit:
+* Define S defects = empties or doublons. With N_e and D fixed, |S|=V-N_e+2D, regardless of spin. Every defect-single adjacent pair permits unique T0 swap. Empty receives single's electron; doubly occupied site sends opposite-spin electron to single, leaving the single's original spin behind. The reverse is unique, maps whole fibers bijectively at fixed N_up,N_down. No other D-preserving hop. CAR signs magnitude1, no assumption about their sign or physical hard-core particle statistics. Summing |psi_x psi_y| ≤ ||fiber_S|| ||fiber_S'|| yields lower T0 expectation by negative HCB adjacency. Applies to all fixed D sectors; affine envelope valid after averaging sectors/mixed states.
+* 4×4 open weighted patch z horizontal=vertical weight sum, translational cover exact each bond z. Onsite gauge alpha(deg_i−4z/16) cancels because total degree=4z; scales 1,16,32 are integer. HCB full occupancy and vacuum exactly 0. Particle-hole swaps HCB bits, preserving adjacency and reversing zero-sum gauge, so reflected sectors admissible. Positive q similarity gives real spectrum and row lower by Gershgorin, independent all rows exact. Any affine minorant of all sectors a+b k/16 translates to lower k0≥a+b(1−n+2d), no invalid nonlinear Jensen extrapolation.
+* Creation edge outgoing degree ≤2 singles-singles bonds ≤4(N_e−2D)−B, B defect-single edges. Annihilation outgoing ≤8D; T0 adjacency magnitude signs imply −<T0>≤<B> by AM-GM. Directed creation edge absolute sum Cauchy gives |<T+>| ≤ V sqrt[8d(4(n−2d)+k0)]. For mixed states density-matrix entry PSD bound gives same. Thus e≥k0+Ud−sqrt[32d(4n−8d+k0)]. The derivative in k0 is ≥0 if bracket ≥8d, guaranteed uniformly for d≤d0 by 4n+L0+min(2b−8,0)d0≥8d0. Signed min/max slopes in uniform RHS and radicand conservative; all final selected strict squared inequalities exact, no reliance on search monotonicity (binary search proposes candidate, explicit inequality certifies). Strict margin persists in canonical thermodynamic ground-energy sequences by continuity, hence positive asymptotic doublon lower. Earlier coarse count is valid fallback. 
+* Coupling secants same n only: e(v)≤e(U)+(v−U)d for every ground-state limit (no differentiability); derive signs for v greater/less correctly. Monotonicity of any selected derivative/limit ground doublon at distinct U follows comparing both variational inequalities. Free band lower by grand canonical min over each momentum state, fixed density term mu*n; midpoint correction via coordinate Hessian |2cos|≤2, error pure h²/6, crossing <=2h; exact interval π/cos and signs used. Independent original six exact replays passed. Half -16/π² follows integration and Machin positivity. Uniform spin balanced plane-wave Slater attains free kinetic and has independent spin occupancy d=n²/4; compare noninteracting kinetic universal lower to its extended trial energy, valid even if interacting ground not balanced. The finite canonical rounding disappears.
+* Charge n_i²=n_i+2D_i, so local variance about global density n is n(1-n)+2d; singlet occupancy probability n−2d, hole 1−n+d; normalized charge Fourier squared bound by vector Cauchy and onsite pair Fourier squared <=d similarly. No lower bound for any finite-q or long-range order, not correlation length or a phase. Excludes fully projected no-double occupancy limit class in 13/19 cases, two previously not excluded by bare degree: U4 n=.6 HCB floor -1.11050938264 > upper -1.13134; U8 n=.8 -0.71455145649 > upper -.7333616. U6 n=.8 d>0.000112806453, n=.875 >.000551677698, U12 n=.875 >.000027954483 etc; stronger weak-coupling secant bounds. 19 upper D constraints, six inclusion/exclusion unresolved. No exact ground energy claim, no statement that Hubbard dressed projected t-J model invalid, no prediction of superconductivity or charge order. For pairing amplitude, bound applies onsite mode only. 
+
+No public ref edits. Audit scoped to 19 rows in frozen input, not unseen later updates.
