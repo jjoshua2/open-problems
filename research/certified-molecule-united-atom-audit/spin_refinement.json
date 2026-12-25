@@ -1,0 +1,802 @@
+[
+  {
+    "id": "Molecule/B2-R3.00504_q0_s2_none",
+    "N": 10,
+    "Z": 10,
+    "spin": 2,
+    "source_sha": "4145926717cf07edc42450bcc449f443bbefda76",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "8319349939/1000000000",
+    "old_atomic_floor": "-7201828977161/48600000000",
+    "refined_atomic_floor": "-7176993891161/48600000000",
+    "old_lower_total": "-8496885712657/60750000000",
+    "lower_total": "-8465841855157/60750000000",
+    "lower_per_electron": "-8465841855157/607500000000",
+    "gain_total": "51101/100000",
+    "gain_per_electron": "51101/1000000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "225757008158445784479125152075249/25000000000000000000000000000000",
+        332773997560
+      ]
+    ],
+    "atomic_witness_key": "10,10,2"
+  },
+  {
+    "id": "Molecule/BeO-R3.515_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "641a5cdf75411460182df2a9b90e03eb9182d6ce",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "284495021337/31250000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1126442453831531/5062500000000",
+    "lower_total": "-1124041259456531/5062500000000",
+    "lower_per_electron": "-1124041259456531/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "494209/40000",
+        284495021337
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R4.015_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "9a2496700619ce576e626afc0ece254c1d49e288",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "24906600249/3125000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-226436390976949/1012500000000",
+    "lower_total": "-225956152101949/1012500000000",
+    "lower_per_electron": "-225956152101949/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "644809/40000",
+        249066002490
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R4.515_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "cef20574b016285d111a7ca777d2fd2dd5610820",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "110741971207/15625000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1136650248617057/5062500000000",
+    "lower_total": "-1134249054242057/5062500000000",
+    "lower_per_electron": "-1134249054242057/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "815409/40000",
+        221483942414
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R5.015_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "338d3aac1497b4d5035361d5540d5bef682e4290",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "24925224327/3906250000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1140227556560333/5062500000000",
+    "lower_total": "-1137826362185333/5062500000000",
+    "lower_per_electron": "-1137826362185333/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "1006009/40000",
+        199401794616
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R5.515_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "bdb73a25bdcb0fd909f39b785a5bb87cd9663f5a",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "181323662737/31250000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1143156213924731/5062500000000",
+    "lower_total": "-1140755019549731/5062500000000",
+    "lower_per_electron": "-1140755019549731/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "1216609/40000",
+        181323662737
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R6.015_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "4436e21e145e76aac644e096ea973d14beb308c9",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "41562759767/7812500000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1145597978959109/5062500000000",
+    "lower_total": "-1143196784584109/5062500000000",
+    "lower_per_electron": "-1143196784584109/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "1447209/40000",
+        166251039068
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R6.515_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "89458b98b0239aecbef64b82f30990596d91d607",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "153491941673/31250000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1147664952737099/5062500000000",
+    "lower_total": "-1145263758362099/5062500000000",
+    "lower_per_electron": "-1145263758362099/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "1697809/40000",
+        153491941673
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R7.015_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "04db5a8295d51cbf0113cbaeeb6adb3750458d4b",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "71275837491/15625000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1149437275941041/5062500000000",
+    "lower_total": "-1147036081566041/5062500000000",
+    "lower_per_electron": "-1147036081566041/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "1968409/40000",
+        142551674982
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R7.515_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "e124059630c468ecf86a65160492e46c9849473a",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "26613439787/6250000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-230194752212131/1012500000000",
+    "lower_total": "-229714513337131/1012500000000",
+    "lower_per_electron": "-229714513337131/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "2259009/40000",
+        133067198935
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R8.015_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "1349908e69259651eb2f7e92b299794f14fb819b",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "12476606363/3125000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-230463708996013/1012500000000",
+    "lower_total": "-229983470121013/1012500000000",
+    "lower_per_electron": "-229983470121013/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "2569609/40000",
+        124766063630
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R8.515_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "e39ded00343490c2851196adffaeee8d63fe2407",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "917498532/244140625",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1153505397728573/5062500000000",
+    "lower_total": "-1151104203353573/5062500000000",
+    "lower_per_electron": "-1151104203353573/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "2900209/40000",
+        117439812096
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/BeO-R9.015_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "e13fe233a43f03d8383e53d7fce5fa2807e8005c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "55463117027/15625000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1154560597371377/5062500000000",
+    "lower_total": "-1152159402996377/5062500000000",
+    "lower_per_electron": "-1152159402996377/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "3250809/40000",
+        110926234054
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R1.88066_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "06c595f185ddf579fd49b8993eb85a0f31a56b1b",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "239278280661/12500000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-53781147181021/253125000000",
+    "lower_total": "-53661087462271/253125000000",
+    "lower_per_electron": "-53661087462271/3037500000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "14147459523475935814520799821401/4000000000000000000000000000000",
+        531729512580
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.11574_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "836ca00f1668e6b78ea67fc8620eb080ed2822aa",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "4253836100643/250000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-4345561865000417/20250000000000",
+    "lower_total": "-4335957087500417/20250000000000",
+    "lower_per_electron": "-4335957087500417/243000000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "4476344614849807022911708419849/1000000000000000000000000000000",
+        472648455627
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.11725_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "da221fbeeaafc434b262f4a96c6eff2f4cc6e100",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "4250798731053/250000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-4345807891937207/20250000000000",
+    "lower_total": "-4336203114437207/20250000000000",
+    "lower_per_electron": "-4336203114437207/243000000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "448274396301775581126938164064209/100000000000000000000000000000000",
+        472310970117
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.23328_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "2ebc5ea1cf977ec9939f17c817dc945484e85084",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "12593593719/781250000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-218184831997801/1012500000000",
+    "lower_total": "-217704593122801/1012500000000",
+    "lower_per_electron": "-217704593122801/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "49875321171629030137814407801/10000000000000000000000000000",
+        447772221120
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.23422_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "108589b3913f9b14e375d10ae2794cb6113c7cba",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "4028245706061/250000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-4363834686961559/20250000000000",
+    "lower_total": "-4354229909461559/20250000000000",
+    "lower_per_electron": "-4354229909461559/243000000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "31198458089626966253531840278761/6250000000000000000000000000000",
+        447582856229
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.34912_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "49db002de553a77c96efb4baa2ee39936dce9fb0",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "957806069157/62500000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-136868544460801/632812500000",
+    "lower_total": "-68284197581963/316406250000",
+    "lower_per_electron": "-68284197581963/3796875000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "34489737128513892418406322619041/6250000000000000000000000000000",
+        425691586292
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.35082_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "ec9d7ae5e93d70b5ee79c8995f9f87b942c84540",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "239278280661/15625000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1095004484353961/5062500000000",
+    "lower_total": "-1092603289978961/5062500000000",
+    "lower_per_electron": "-1092603289978961/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "552635137635778660476043279460689/100000000000000000000000000000000",
+        425383610064
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.46836_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "a2637359a577a28801b4e86cb93153ecde73ff9a",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "11394203841/781250000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-219739241279689/1012500000000",
+    "lower_total": "-219259002404689/1012500000000",
+    "lower_per_electron": "-219259002404689/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "380800149527153876707713911841/62500000000000000000000000000",
+        405127247680
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.46874_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "2ce2dc138c91490f067f478518de6bb2723f1653",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "14582348127/1000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-17579320158323/81000000000",
+    "lower_total": "-17540901048323/81000000000",
+    "lower_per_electron": "-17540901048323/972000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "6094668345227272260480516449209/1000000000000000000000000000000",
+        405065225750
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.5859_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "01aafcd74cd91202154b4a3430bab4c4c53272b9",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "696082271013/50000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-881641853878447/4050000000000",
+    "lower_total": "-879720898378447/4050000000000",
+    "lower_per_electron": "-879720898378447/48600000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "6686885165392925049995672038561/1000000000000000000000000000000",
+        386712372785
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.58609_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "90e17cb290e6ad89017d08b72c61cd07e063c700",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "696031406397/50000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-881645973912343/4050000000000",
+    "lower_total": "-879725018412343/4050000000000",
+    "lower_per_electron": "-879725018412343/48600000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "668786253012511461638185202074129/100000000000000000000000000000000",
+        386684114665
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.82098_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "25ea737a085291106ca4985b7eed628da5beb58c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "79759426887/6250000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-221585102301931/1012500000000",
+    "lower_total": "-221104863426931/1012500000000",
+    "lower_per_electron": "-221104863426931/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "497371623872200780323523157761/62500000000000000000000000000",
+        354486341720
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R2.82193_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "552a2a367bc21da6706ca3a600f99380d6492723",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "3189308845023/250000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-4431788572705637/20250000000000",
+    "lower_total": "-4422183795205637/20250000000000",
+    "lower_per_electron": "-4422183795205637/243000000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "7963277760293470910799274382049/1000000000000000000000000000000",
+        354367649447
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R3.05474_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "fae202441aeff1acfb2f0c6dc97092ab6b07057b",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "1473119362287/125000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-2225738626231003/10125000000000",
+    "lower_total": "-2220936237481003/10125000000000",
+    "lower_per_electron": "-2220936237481003/121500000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "3645097812271673438846612680321/390625000000000000000000000000",
+        327359858286
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R3.05607_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "e4d3a79b56e93a35c2b612d1e6799639ed932848",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "2944963454283/250000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-4451580549355577/20250000000000",
+    "lower_total": "-4441975771855577/20250000000000",
+    "lower_per_electron": "-4441975771855577/243000000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "2334883456511165283640720709481/250000000000000000000000000000",
+        327218161587
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R3.29115_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "82cd2107a24f00f9c515c5e1b0f4cafc66091d88",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "34182611523/3125000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-223430963324173/1012500000000",
+    "lower_total": "-222950724449173/1012500000000",
+    "lower_per_electron": "-222950724449173/12150000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "67697804360382894958969602725841/6250000000000000000000000000000",
+        303845435760
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R3.29379_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "b92627eb8fad296c603b3ff7a946835aaeac3463",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "2732412448809/250000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-4468797180798971/20250000000000",
+    "lower_total": "-4459192403298971/20250000000000",
+    "lower_per_electron": "-4459192403298971/243000000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "10849069923150351705832476311409/1000000000000000000000000000000",
+        303601383201
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R3.52453_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "ed101592b1f2f6e51b7b07bc3143d52d66351170",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "1276766634033/125000000000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-2241643197219577/10125000000000",
+    "lower_total": "-2236840808469577/10125000000000",
+    "lower_per_electron": "-2236840808469577/121500000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "12422298996830421421893262132209/1000000000000000000000000000000",
+        283725918674
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  },
+  {
+    "id": "Molecule/C2-R3.52623_q0_s2_none",
+    "N": 12,
+    "Z": 12,
+    "spin": 2,
+    "source_sha": "a48d73582a2d4b5d31933a9b274be15206189658",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "nuclear_lower_exact": "79759426887/7812500000",
+    "old_atomic_floor": "-1876049035661/8100000000",
+    "refined_atomic_floor": "-1872207124661/8100000000",
+    "old_lower_total": "-1120846538665349/5062500000000",
+    "lower_total": "-1118445344290349/5062500000000",
+    "lower_per_electron": "-1118445344290349/60750000000000",
+    "gain_total": "47431/100000",
+    "gain_per_electron": "47431/1200000",
+    "nuclear_pair_certificates": [
+      [
+        1,
+        0,
+        "1243429059680502444480860675779249/100000000000000000000000000000000",
+        283589073376
+      ]
+    ],
+    "atomic_witness_key": "12,12,2"
+  }
+]

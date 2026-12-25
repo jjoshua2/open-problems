@@ -1,0 +1,7 @@
+PASS official pinned inputs: 217 full Git blob hashes, exact parameter literals and metadata
+PASS atomic witnesses: 15 sectors, 147 exact determinant checks
+PASS independent binary-search nuclear replay: 213 rows, 1149 pairs; exact registry normalization
+PASS spin-specific refinements: 32 rows
+   10 10 2 1 gain total 51101/100000 gain per electron 51101/1000000
+   12 12 2 31 gain total 47431/100000 gain per electron 47431/1200000
+PASS complete audit
