@@ -1,0 +1,4 @@
+PASS Z=10 N=10 spins [6, 4]: direct floor -147.674771, borrowed floor -148.185781, 1 molecules
+PASS Z=12 N=12 spins [7, 5]: direct floor -231.136682, borrowed floor -231.610992, 31 molecules
+PASS Z=18 N=18 spins [10, 8]: direct floor -615.798352, borrowed floor -615.798352, 1 molecules
+molecules covered: 33

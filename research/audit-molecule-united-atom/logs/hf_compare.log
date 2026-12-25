@@ -1,0 +1,11 @@
+molecules 213  converged 212
+floor above Hartree-Fock: []
+(HF - listed)/|listed|: lowest -0.0002 Molecule/H2O-ge8915f_q0_s0_6311g; highest 0.0185 Molecule/HHe-R1.4632_q1_s0_none
+nuclear repulsion, PySCF minus certified floor: min 0.0e+00 max 9.3e-11
+(HF - floor)/|HF|: min 0.323 max 6.314
+   -0.0002341666217112429 Molecule/H2O-ge8915f_q0_s0_6311g -76.02679877074965 -76.009
+   0.0005311254949616853 Molecule/H2O-ge8915f_q0_s0_roosaugdzano -76.02679877074965 -76.0672
+   0.0015663351092024141 Molecule/ClH-R2.40864_q0_s0_none -460.0894451917363 -460.81123
+   0.011321994884815974 Molecule/N2-R6.2452_q0_s0_none -107.94267818486965 -109.1788
+   0.01142499276445291 Molecule/N2-R6.4_q0_s0_none -107.93121551346675 -109.17858
+   0.018493503773831462 Molecule/HHe-R1.4632_q1_s0_none -2.9236213505115076 -2.9787081
