@@ -9,7 +9,7 @@ import numpy as np
 from scipy.special import erfc
 
 from model import _occupied, _shells, box, lift_table
-from state import LAW_B, LAW_S, law_table
+from state import LAW_B, LAW_S, OPEN, SECTOR, _open, law_table
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = [os.path.join(HERE, f) for f in ('engine.cpp', 'wave.hpp', 'energy.hpp', 'bracket.hpp')]
@@ -72,9 +72,18 @@ class Engine:
                 mem[:, 0], mem[:, 2] = old[0][mem[:, 0]], old[1][mem[:, 2]]
         dims = np.array([c.n, c.nup, c.K, c.As, c.Av, c.At, c.Mv, c.Mt, c.Mx, c.H, c.layers, c.npw, nc, s.spin, len(G), c.lattice == 'triangular'], np.int32)
         occ = [whole(_occupied(m, box(c), c.lattice)) if m else np.zeros((0, 2), np.int32) for m in (c.nup, c.n - c.nup)]
+        if c.nup == c.n and 2 * len(occ[0]) + 1 < c.n:
+            closed, occ = 2 * len(occ[0]) + 1, [np.ascontiguousarray(np.concatenate([occ[0], np.zeros((c.n, 2), np.int32)])), occ[1]]
+        else:
+            closed = c.nup
         s.keep = [dims, np.ascontiguousarray(G, float), np.ascontiguousarray(gi, np.int32), *occ, *K, mem, first]
         k = [ptr(a) for a in s.keep]
         s.net = C.c_void_p(s.lib.net_new(k[0], C.c_double(L), C.c_double(c.rs), k[1], k[2], k[3], k[4], len(K[0]), k[5], len(K[1]), k[6], len(mem), k[7], k[8]))
+        ko = _open(c.nup, box(c), c.lattice) if c.nup == c.n else None
+        if ko is not None:
+            t = np.array(OPEN[SECTOR], np.int32)
+            sign = np.array([1, 1, 1, -1] if SECTOR == 'odd' else [1, -1, -1, -1], np.int32)
+            s.lib.net_open(s.net, ptr(np.ascontiguousarray(whole(ko))), ptr(t), ptr(sign), closed)
         if 'cq' in p:
             u = 4 * np.pi / c.n
             e = np.ascontiguousarray(np.concatenate([np.stack([a, w['k'], w['q'], w['s']], 1) for a, w in zip(new, law)]), np.int32)

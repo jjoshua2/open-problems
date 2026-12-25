@@ -5,6 +5,7 @@ from vmc import *
 s = dict(np.load(sys.argv[1], allow_pickle=True))
 c = make_cfg(**json.loads(str(s['cfg'])))
 p = {k[2:]: np.asarray(v) for k, v in s.items() if k.startswith('p_')}
+p = unflat(s['avg'], p, [str(k) for k in s['keys']])  # the averaged numbers, which export.py writes
 R = Runner(c, sorted(p), Engine(c, p, 'double') if Engine else None)
 r = np.random.default_rng(8)
 sizes = sorted({min(k, c.n) for k in (4, 6, 9, 13, 17, 23, 32, 45, c.n)})

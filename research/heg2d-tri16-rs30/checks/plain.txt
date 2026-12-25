@@ -1,0 +1,6 @@
+300 far off: uniform 0 clusters 7 logpsi median 9.7 max 15.4 of those far off [-118.  -116.5  -80.3] median step 0.090 rs t 18
+1000 far off: uniform 0 clusters 7 logpsi median 10.1 max 15.3 of those far off [-117.7 -106.5  -76.1] median step 0.090 rs t 56
+2000 far off: uniform 0 clusters 7 logpsi median 10.1 max 15.1 of those far off [-117.3 -110.3  -73.5] median step 0.078 rs t 114
+3000 far off: uniform 0 clusters 7 logpsi median 10.1 max 15.0 of those far off [-115.6 -100.1  -67.6] median step 0.078 rs t 167
+4500 far off: uniform 0 clusters 7 logpsi median 10.1 max 14.8 of those far off [-107.6  -94.3  -61.4] median step 0.078 rs t 248
+6000 far off: uniform 0 clusters 7 logpsi median 10.1 max 15.9 of those far off [-100.9  -91.6  -52.3] median step 0.078 rs t 331

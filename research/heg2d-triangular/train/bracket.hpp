@@ -80,11 +80,71 @@
   }
   vector<int> piv;
 
+  // the same with a half-filled shell: a sum of four determinants
+  void open_determinants() {
+    const int m = n, nk = N.kx[0].size(), c0 = N.closed;
+    Ds Q[4], F4[4];
+    double l[4], s[4], top = -1e300, S4[4], sum = 0, lp = lU;
+    for (int t = 0; t < 4; t++) {
+      Ds M(m * m, 0.), d[2] = {M, M}, h[3] = {M, M, M};
+      for (int i = 0; i < m; i++) {
+        M[i * m] = 1;
+        auto put = [&](int col, double kx, double ky, bool sine) {
+          double f = X[2 * i] * kx + X[2 * i + 1] * ky, c = std::cos(f), z = std::sin(f), v = sine ? z : c, u = sine ? c : -z;
+          int e = i * m + col;
+          M[e] = v, d[0][e] = kx * u, d[1][e] = ky * u, h[0][e] = -kx * kx * v, h[1][e] = -kx * ky * v, h[2][e] = -ky * ky * v;
+        };
+        for (int k = 0; k < nk; k++) {
+          double kx = N.Bx(N.kx[0][k], N.ky[0][k]), ky = N.By(N.kx[0][k], N.ky[0][k]);
+          put(1 + k, kx, ky, false), put(1 + nk + k, kx, ky, true);
+        }
+        for (int a = 0; a < 3; a++) put(c0 + a, N.ox[a], N.oy[a], N.ot[t][a]);
+      }
+      s[t] = N.os[t], l[t] = inverse(M.data(), m, s[t], piv), top = std::max(top, l[t]);
+      auto times = [&](const Ds &a) {
+        Ds o(m * m, 0.);
+        for (int i = 0; i < m; i++)
+          for (int k = 0; k < m; k++)
+            for (int j = 0; j < m; j++) o[i * m + j] += a[i * m + k] * M[k * m + j];
+        return o;
+      };
+      Ds w[2] = {times(d[0]), times(d[1])}, x2[3] = {times(h[0]), times(h[1]), times(h[2])};
+      F4[t].resize(D);
+      double r = 0;
+      for (int i = 0; i < m; i++) {
+        const int e = i * m + i;
+        const R *Gx = &G[2 * i * DS], *Gy = Gx + DS;
+        F4[t][2 * i] = w[0][e], F4[t][2 * i + 1] = w[1][e];
+        r += x2[0][e] * Gx[2 * i] + 2 * x2[1][e] * Gx[2 * i + 1] + x2[2][e] * Gy[2 * i + 1];
+        for (int j = 0; j < m; j++)
+          for (int a = 0; a < 2; a++)
+            for (int b = 0; b < 2; b++) r += (w[a][e] * w[b][j * m + j] - w[a][i * m + j] * w[b][j * m + i]) * G[(2 * i + a) * DS + 2 * j + b];
+      }
+      S4[t] = r;
+    }
+    std::fill(F.begin(), F.end(), 0.);
+    double second = 0;
+    for (int t = 0; t < 4; t++) {
+      double w = s[t] * std::exp(l[t] - top);
+      sum += w, second += w * S4[t];
+      for (int k = 0; k < D; k++) F[k] += w * F4[t][k];
+    }
+    for (double &f : F) f /= sum;
+    logpsi = U + top + std::log(std::fabs(sum)), sign = sum < 0 ? -1 : 1, lp += second / sum;
+    Rs own(DS, R(0)), total(gU);
+    for (int k = 0; k < D; k++) lp += F[k] * LX[k], axpy(DS, R(F[k]), &J[k * DS], own.data());
+    double g2 = 0;
+    for (int k = 0; k < D; k++) lp -= double(own[k]) * own[k], g2 += double(total[k] + own[k]) * (total[k] + own[k]);
+    const double e = -.5 / (N.rs * N.rs);
+    kinetic_l = e * lp, kinetic_g = e * g2;
+  }
+
   // sets log|psi|, sign and the two parts of the kinetic energy
   void determinants(const double *x) {
     const double g_ = 2 * M_PI / N.L;
     const bool pair = N.ncl >= 0;
     if (pair && !ready) prepare();
+    if (N.open) return open_determinants();
     logpsi = U, sign = 1;
     double lp = lU;
     for (int s = 0; s < 2; s++) {

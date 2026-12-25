@@ -3,6 +3,7 @@ from vmc import *
 s = dict(np.load(sys.argv[1], allow_pickle=True))
 c = make_cfg(**json.loads(str(s['cfg'])))
 p = {k[2:]: np.asarray(v) for k, v in s.items() if k.startswith('p_')}
+p = unflat(s['avg'], p, [str(k) for k in s['keys']])  # the averaged numbers, which export.py writes
 R = Runner(c, sorted(p), Engine(c, p) if Engine else None)
 r = np.random.default_rng(31)
 x = spread(c, r.uniform(size=(2048, c.n, 2))).reshape(2048, -1)

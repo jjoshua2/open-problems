@@ -1,0 +1,68 @@
+{
+ "instance_id": "HEG2D/triangular_16_P_16_0_30",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 101,
+   "energy_per_site": -0.032021987699123455,
+   "sigma_per_site": 4.578832360084927e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 196.7353048324585,
+   "state_hash": "089d4508b8bf7be0",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 202,
+   "energy_per_site": -0.03202176407032724,
+   "sigma_per_site": 4.322073980594412e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 374.45363426208496,
+   "state_hash": "089d4508b8bf7be0",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.3551631321651038,
+ "energy_per_site": -0.03202186943922123,
+ "sigma_per_site": 3.143019613639442e-07,
+ "energy_total": -0.5123499110275397,
+ "sigma_total": 5.028831381823107e-06,
+ "target": {
+  "energy_per_site": -0.031990687,
+  "sigma_per_site": 3e-09,
+  "method": "VMC",
+  "reference": "Li, Poldmaa et al., Scaling universal Fermi network toward ground states, arXiv:2607.25872"
+ },
+ "gap": -0.0009747349039810689,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.03191139,
+   "bound_type": "projected",
+   "method": "FP-DMC"
+  },
+  {
+   "energy_per_site": -0.03197786,
+   "bound_type": "projected",
+   "method": "FP-DMC"
+  },
+  {
+   "energy_per_site": -0.03199636,
+   "bound_type": "projected",
+   "method": "FP-DMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

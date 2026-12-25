@@ -24,12 +24,20 @@ Net *net_new(const int *d, double L, double rs, const double *G, const int *gi, 
   auto split = [](int k, const int *q, vector<int> &x, vector<int> &y) {
     for (int i = 0; i < k; i++) x.push_back(q[2 * i]), y.push_back(q[2 * i + 1]);
   };
-  split((N->nup - 1) / 2, occ_u, N->kx[0], N->ky[0]);
+  split((N->nup - 1) / 2, occ_u, N->kx[0], N->ky[0]); // for an open shell net_open cuts the list
   if (N->n > N->nup) split((N->n - N->nup - 1) / 2, occ_d, N->kx[1], N->ky[1]);
   split(nKu, Ku, N->Kx[0], N->Ky[0]), split(nKd, Kd, N->Kx[1], N->Ky[1]);
   N->mem.assign(mem, mem + 4 * nm), N->first.assign(first, first + std::max(0, N->ncl) + 1);
   N->layout();
   return N;
+}
+// one spin with a half-filled shell of six: three waves (pairs of integers), the four products of their cosines (0) and sines (1), their signs, and the
+// number of columns of the closed shells
+void net_open(Net *N, const int *k, const int *t, const int *sign, int closed) {
+  N->open = true, N->closed = closed;
+  N->kx[0].resize((closed - 1) / 2), N->ky[0].resize((closed - 1) / 2);
+  for (int a = 0; a < 3; a++) N->ox[a] = N->Bx(k[2 * a], k[2 * a + 1]), N->oy[a] = N->By(k[2 * a], k[2 * a + 1]);
+  std::copy(t, t + 12, &N->ot[0][0]), std::copy(sign, sign + 4, N->os);
 }
 // the law of all lifts: nr[s] lifts of one electron (4 integers each, both spins one after the other), weights (nb each), shapes (ns x nq)
 void net_law(Net *N, int nb, int ns, int nq, const int *nr, const int *e, const double *w, const double *lq) {

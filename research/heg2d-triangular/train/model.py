@@ -8,7 +8,7 @@ import numpy as np, jax, jax.numpy as jnp
 from collections import namedtuple
 
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from state import LAW_B, LAW_S, _occupied, _shells, cell, law, lift_table, nearest
+from state import LAW_B, LAW_S, OPEN, SECTOR, _occupied, _open, open_det, _shells, cell, law, lift_table, nearest
 
 jax.config.update('jax_enable_x64', True)
 Cfg = namedtuple('Cfg', 'n nup L rs K As Av At Mv Mt Mx H layers npw lattice')
@@ -164,6 +164,7 @@ class Model:
         s.off = jnp.asarray(~np.eye(n, dtype=bool))
         s.sz = jnp.asarray(1 - 2 * sp[:, None], dt)
         s.k = [jnp.asarray(_occupied(m, box(c), c.lattice), dt) for m in (c.nup, n - c.nup) if m]  # one determinant if all spins are alike
+        s.ko = _open(c.nup, box(c), c.lattice) if c.nup == n else None
         G, gi = _shells(box(c), c.npw, c.lattice)
         s.G = jnp.asarray(G, dt)
         s.gi = jnp.asarray(gi)
@@ -239,7 +240,8 @@ class Model:
         sg, la = 1.0, U
         for Y, k in zip((X[: c.nup], X[c.nup :]), s.k):
             ph = Y @ k.T
-            a, b = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1), s.dt), jnp.cos(ph), jnp.sin(ph)], 1))
+            M = jnp.concatenate([jnp.ones((Y.shape[0], 1), s.dt), jnp.cos(ph), jnp.sin(ph)], 1)
+            a, b = jnp.linalg.slogdet(M) if s.ko is None else open_det(M, Y @ s.ko.T, SECTOR)
             sg = sg * a
             la = la + b
         if 'f0' in p:
@@ -499,6 +501,10 @@ class Model:
 
     # ---------- value, gradient and Laplacian ----------
     def lap(s, p, x):
+        if s.ko is not None:  # small cells only: plain second derivatives
+            f = lambda y: s.logpsi(p, y * s.c.rs)[1]
+            y = x / s.c.rs
+            return f(y), jax.grad(f)(y), jnp.trace(jax.hessian(f)(y))
         assert 'cq' not in p, 'the law of all lifts has no Laplacian here: use the compiled engine'
         """returns log|psi|, grad (2n,) and laplacian of log|psi| in units of 1/rs"""
         c = s.c

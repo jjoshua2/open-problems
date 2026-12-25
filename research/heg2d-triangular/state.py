@@ -1,5 +1,5 @@
 # Apache-2.0. Prepared by an AI system, not checked by a person.
-"""Iterated backflow with three-electron features, two-dimensional electron gas, square cell, no twist.
+"""Iterated backflow with three-electron features, two-dimensional electron gas, square or triangular cell, no twist.
 
 psi = exp(U) det_up[phi_k(X)] det_dn[phi_k(X)],  X = x + xi^0(x) + xi^1(x + xi^0) + ...
 Each stage builds, from the current coordinates, scalar, vector and quadrupole sums over the other electrons with
@@ -16,6 +16,7 @@ import numpy as np, jax, jax.numpy as jnp
 jax.config.update('jax_enable_x64', True)
 H_KNOT, W_KNOT = 0.7, 0.6
 PAIR_CORE = 0.5  # rs
+SECTOR = 'even'  # of a half-filled shell: the real part
 X_CAP = 0.9  # rs: one stage moves no electron further than this; ordinary moves are 0.1 to 0.6
 
 
@@ -59,8 +60,42 @@ def _occupied(ns, A, lattice='square'):
     m, m2 = _grid(9, lattice)
     o = np.argsort(m2, kind='stable')
     m, m2 = m[o][:ns], m2[o]
-    assert m2[ns] > m2[ns - 1], 'closed shells only'
+    if m2[ns] == m2[ns - 1]:  # the closed shells below; _open has the rest
+        m = m[: np.searchsorted(m2, m2[ns])]
     return np.array([g for g in m if _half(g)], float) @ _waves(A)
+
+
+def _open(ns, A, lattice='square'):
+    """half of an open shell of six waves in a triangular cell: three waves at 120 degrees, whose sum is zero. None for closed shells"""
+    m, m2 = _grid(9, lattice)
+    o = np.argsort(m2, kind='stable')
+    m, m2 = m[o], m2[o]
+    if m2[ns] > m2[ns - 1]:
+        return None
+    a = np.searchsorted(m2, m2[ns])
+    s = m[m2 == m2[ns]]
+    assert lattice == 'triangular' and len(s) == 6 and ns - a == 3, 'closed shells, or half of a shell of six'
+    first = s[0]
+    second = next(g for g in s if (s == -(first + g)).all(1).any())
+    return np.array([first, second, -(first + second)], float) @ _waves(A)
+
+
+# products of cosines and sines of the three waves that make up the real part and the imaginary part of exp(i (a + b + c))
+OPEN = {'even': ((0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)), 'odd': ((1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 1))}
+
+
+def open_det(M, ph, sector):
+    """sign and log of the sum of four determinants: closed shells M, and the real or imaginary part of the product of the three open waves"""
+    C, S = jnp.cos(ph), jnp.sin(ph)
+    s, l = [], []
+    for i, t in enumerate(OPEN[sector]):
+        a, b = jnp.linalg.slogdet(jnp.concatenate([M] + [(S if q else C)[:, j : j + 1] for j, q in enumerate(t)], 1))
+        last = i == 3 if sector == 'odd' else i > 0
+        s.append(-a if last else a), l.append(b)
+    s, l = jnp.stack(s), jnp.stack(l)
+    top = jax.lax.stop_gradient(l.max())
+    q = jnp.sum(s * jnp.exp(l - top))
+    return jnp.sign(q), top + jnp.log(jnp.abs(q))
 
 
 @functools.lru_cache
@@ -163,6 +198,7 @@ def build(instance):
     ms, mo = jnp.asarray((same & ~np.eye(n, dtype=bool)).astype(float)), jnp.asarray((~same).astype(float))
     ks = [jnp.asarray(_occupied(m, A, lattice)) for m in (nup, n - nup) if m]  # one determinant if all spins are alike
 
+    ko = _open(nup, A, lattice) if n == nup else None
     offd = off.astype(float)
     up = jnp.asarray(sp == 0)[:, None]
 
@@ -233,7 +269,8 @@ def build(instance):
         sign, logabs = 1.0, U
         for Y, k in zip((X[:nup], X[nup:]), ks):
             ph = Y @ k.T
-            s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
+            M = jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1)
+            s, la = jnp.linalg.slogdet(M) if ko is None else open_det(M, Y @ ko.T, SECTOR)
             sign, logabs = sign * s, logabs + la
         if 'f0' in p:
             q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0) + (law(p['cq'], X, nup, ks) if 'cq' in p else 0.0)

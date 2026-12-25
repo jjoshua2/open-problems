@@ -1,0 +1,1 @@
+train.npz@avg              E -32021.37 +- 0.25   spread 59.5, outside 561 of 65536 (without cutting them -32673.50 +- 682.06), acceptance 0.60, random starts

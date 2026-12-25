@@ -75,6 +75,9 @@ struct Net {
     x -= a * l;
   }
   vector<Re> p;
+  bool open = false; // a half-filled shell: four determinants
+  int closed = 0, ot[4][3], os[4];
+  double ox[3], oy[3];
   int pw, pwb, sw, swb, f0, cl; // f0, f2, e0, e2 follow each other
   vector<Layer> la;
   vector<Re> G; // waves of the density and their shells
@@ -315,10 +318,62 @@ struct Wave {
     c = ac * bc - as * bs, s = as * bc + ac * bs;
   }
 
+  // four determinants: closed shells, and products of cosines and sines of three open waves
+  void open_determinants(bool grad) {
+    const int q = n, nk = N.kx[0].size(), c0 = N.closed;
+    sg = set(1);
+    powers();
+    const V *Y = &X[N.nl * 2 * n];
+    Vs base(q * q), oc(3 * q), osn(3 * q), Ft(4 * 2 * n);
+    for (int i = 0; i < q; i++) {
+      base[i * q] = set(1);
+      for (int k = 0; k < nk; k++) wave(i, N.kx[0][k], N.ky[0][k], base[i * q + 1 + k], base[i * q + 1 + nk + k]);
+      for (int a = 0; a < 3; a++) {
+        V f = Y[2 * i] * (Re)N.ox[a] + Y[2 * i + 1] * (Re)N.oy[a];
+        oc[3 * i + a] = Cos(f), osn[3 * i + a] = Sin(f);
+      }
+    }
+    V u = la, l[4], s[4];
+    for (int t = 0; t < 4; t++) {
+      M[0] = base;
+      for (int i = 0; i < q; i++)
+        for (int a = 0; a < 3; a++) M[0][i * q + c0 + a] = N.ot[t][a] ? osn[3 * i + a] : oc[3 * i + a];
+      la = V{}, sg = set((Re)N.os[t]);
+      invert(0);
+      l[t] = la, s[t] = sg;
+      if (!grad) continue;
+      const V *A0 = A[0].data();
+      for (int i = 0; i < q; i++) {
+        V fx{}, fy{};
+        for (int k = 0; k < nk; k++) {
+          Re kx = N.Bx(N.kx[0][k], N.ky[0][k]), ky = N.By(N.kx[0][k], N.ky[0][k]);
+          V v = base[i * q + 1 + k] * A0[(1 + nk + k) * q + i] - base[i * q + 1 + nk + k] * A0[(1 + k) * q + i];
+          fx += kx * v, fy += ky * v;
+        }
+        for (int a = 0; a < 3; a++) {
+          V v = (N.ot[t][a] ? oc[3 * i + a] : -osn[3 * i + a]) * A0[(c0 + a) * q + i];
+          fx += (Re)N.ox[a] * v, fy += (Re)N.oy[a] * v;
+        }
+        Ft[(t * n + i) * 2] = fx, Ft[(t * n + i) * 2 + 1] = fy;
+      }
+    }
+    V top = Max(Max(l[0], l[1]), Max(l[2], l[3])), sum{}, w[4];
+    for (int t = 0; t < 4; t++) w[t] = s[t] * Exp(l[t] - top), sum += w[t];
+    la = u + top + Log(Max(sum, -sum)), sg = sum < 0 ? set(-1) : set(1);
+    if (!grad) return;
+    V iq = 1 / sum;
+    for (int k = 0; k < 2 * n; k++) {
+      V f{};
+      for (int t = 0; t < 4; t++) f += w[t] * Ft[t * 2 * n + k];
+      F[k] = bX[k] = f * iq;
+    }
+  }
+
   // determinants, and with grad the derivatives of log|psi| over the moved coordinates (bX), the bare ones (gx) and the numbers of the bracket (gp)
   void determinants(bool grad) {
     const Re g_ = 2 * M_PI / N.L;
     const bool pair = N.ncl >= 0;
+    if (N.open) return open_determinants(grad);
     sg = set(1);
     powers();
     for (int s = 0; s < 2; s++) {
