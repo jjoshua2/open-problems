@@ -1,0 +1,402 @@
+[
+  {
+    "id": "HEG3D/sc_114_P_57_57_0.5",
+    "sha": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+    "actual": [
+      "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+      "fefc731ab5505bcd1aa9a99d0190f701ea45f564"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_1",
+    "sha": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+    "actual": [
+      "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+      "58f9a9ebcf95cad018f08f8714c6eb452812a334"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_10",
+    "sha": "28afe067409f92e36db8c76e9706d2e1ab040ba3",
+    "actual": [
+      "28afe067409f92e36db8c76e9706d2e1ab040ba3",
+      "28afe067409f92e36db8c76e9706d2e1ab040ba3"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_2",
+    "sha": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+    "actual": [
+      "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+      "89d97ae82f70ac64a3549e15a856dbcd5498ffb4"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_20",
+    "sha": "44baacdb65c7a59f3b9f36fb3a2bd98efb6850fd",
+    "actual": [
+      "44baacdb65c7a59f3b9f36fb3a2bd98efb6850fd",
+      "44baacdb65c7a59f3b9f36fb3a2bd98efb6850fd"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_5",
+    "sha": "54c9e385671896e5c76e92bc3b5ead582ec3a1e5",
+    "actual": [
+      "54c9e385671896e5c76e92bc3b5ead582ec3a1e5",
+      "54c9e385671896e5c76e92bc3b5ead582ec3a1e5"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_162_P_81_81_1",
+    "sha": "abf615a04bdeadd347c8d77eae043728814db454",
+    "actual": [
+      "abf615a04bdeadd347c8d77eae043728814db454",
+      "abf615a04bdeadd347c8d77eae043728814db454"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_162_P_81_81_10",
+    "sha": "428cbbff0fb7d5f01c95e46ec96b374945a2f0bc",
+    "actual": [
+      "428cbbff0fb7d5f01c95e46ec96b374945a2f0bc",
+      "428cbbff0fb7d5f01c95e46ec96b374945a2f0bc"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_162_P_81_81_20",
+    "sha": "7fc925c041d1c555249462dcc0d13b4b7d7a36f7",
+    "actual": [
+      "7fc925c041d1c555249462dcc0d13b4b7d7a36f7",
+      "7fc925c041d1c555249462dcc0d13b4b7d7a36f7"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_162_P_81_81_5",
+    "sha": "690554c16b3e807a76bcb8fbcea899656df77d2e",
+    "actual": [
+      "690554c16b3e807a76bcb8fbcea899656df77d2e",
+      "690554c16b3e807a76bcb8fbcea899656df77d2e"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_246_P_123_123_1",
+    "sha": "770e6ebfd169076d9f676854e8aaca32411522fa",
+    "actual": [
+      "770e6ebfd169076d9f676854e8aaca32411522fa",
+      "770e6ebfd169076d9f676854e8aaca32411522fa"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_246_P_123_123_10",
+    "sha": "3051cc436e5599ab2db1e5f04ba4f3771a3a5b6a",
+    "actual": [
+      "3051cc436e5599ab2db1e5f04ba4f3771a3a5b6a",
+      "3051cc436e5599ab2db1e5f04ba4f3771a3a5b6a"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_246_P_123_123_20",
+    "sha": "ad6c26c8288e05b28926c04f6ca75af0c4e036a1",
+    "actual": [
+      "ad6c26c8288e05b28926c04f6ca75af0c4e036a1",
+      "ad6c26c8288e05b28926c04f6ca75af0c4e036a1"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_246_P_123_123_5",
+    "sha": "3c8a3fd000e0d40071013a16ddc74b72e94d7bf5",
+    "actual": [
+      "3c8a3fd000e0d40071013a16ddc74b72e94d7bf5",
+      "3c8a3fd000e0d40071013a16ddc74b72e94d7bf5"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_0.5",
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "actual": [
+      "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+      "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_1",
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "actual": [
+      "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+      "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_2",
+    "sha": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+    "actual": [
+      "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+      "33e12f5e1a4764732a2f37246bb1ec2c089e02ff"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_0.5",
+    "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "actual": [
+      "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+      "cb30c75bcb38f5a0353596738b0e998b9c04738a"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_1",
+    "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "actual": [
+      "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+      "43bea6682384b769de8256c0a2d05d6f93fb3bda"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_10",
+    "sha": "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+    "actual": [
+      "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+      "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_100",
+    "sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    "actual": [
+      "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+      "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_15",
+    "sha": "d0443565cf817146532d801ca8e8131312f93fa3",
+    "actual": [
+      "d0443565cf817146532d801ca8e8131312f93fa3",
+      "d0443565cf817146532d801ca8e8131312f93fa3"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_2",
+    "sha": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "actual": [
+      "da39069267431ea6f9abeef229d2b5f685d7f64f",
+      "da39069267431ea6f9abeef229d2b5f685d7f64f"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_20",
+    "sha": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+    "actual": [
+      "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+      "2e9c903caa665f7f4bb619f631d2c4269fb56cb4"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_3",
+    "sha": "e8ac303453f552a938ea640d9ac2e155db4220ff",
+    "actual": [
+      "e8ac303453f552a938ea640d9ac2e155db4220ff",
+      "e8ac303453f552a938ea640d9ac2e155db4220ff"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_4",
+    "sha": "9b99950b43b7483a1bb3588c46c244b623fb3554",
+    "actual": [
+      "9b99950b43b7483a1bb3588c46c244b623fb3554",
+      "9b99950b43b7483a1bb3588c46c244b623fb3554"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_5",
+    "sha": "9a72ee90c60c0fe8c90dbdb2fe47eeea31ed2c77",
+    "actual": [
+      "9a72ee90c60c0fe8c90dbdb2fe47eeea31ed2c77",
+      "9a72ee90c60c0fe8c90dbdb2fe47eeea31ed2c77"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_50",
+    "sha": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+    "actual": [
+      "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+      "797495d4dcf365c0dd389dd0117c96f339b5d15e"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_7.5",
+    "sha": "c1392421875b0f71e545f852a315c6566b8f4377",
+    "actual": [
+      "c1392421875b0f71e545f852a315c6566b8f4377",
+      "c1392421875b0f71e545f852a315c6566b8f4377"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_1",
+    "sha": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+    "actual": [
+      "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+      "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_10",
+    "sha": "8dcd005a412e5c9bf300f409f41ec4680e125460",
+    "actual": [
+      "8dcd005a412e5c9bf300f409f41ec4680e125460",
+      "8dcd005a412e5c9bf300f409f41ec4680e125460"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_2",
+    "sha": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+    "actual": [
+      "6bc5692d5ef10e509a64ae91a681121b953beaab",
+      "6bc5692d5ef10e509a64ae91a681121b953beaab"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_20",
+    "sha": "31fc108f6bd86faba05f0a726fb29a1dc1430f20",
+    "actual": [
+      "31fc108f6bd86faba05f0a726fb29a1dc1430f20",
+      "31fc108f6bd86faba05f0a726fb29a1dc1430f20"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_5",
+    "sha": "1e2e2530915dbd547c0b9f3360b91d9fc89b5c8f",
+    "actual": [
+      "1e2e2530915dbd547c0b9f3360b91d9fc89b5c8f",
+      "1e2e2530915dbd547c0b9f3360b91d9fc89b5c8f"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "actual": [
+      "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "b0954f254e7a557ed473c7134f29aceeba9357fe"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "actual": [
+      "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "a1e20431c0b182167d0ab16d0c2ceeae0ed43979"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "actual": [
+      "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "3b9f96d7bfb15d0ae89cacbdab8ee874536213da"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "actual": [
+      "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "9ac604a4d7cb4289ec2d7ffe29528913beb2092d"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "actual": [
+      "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "actual": [
+      "08a58723325adeec67d3bf44093a9ee07e471318",
+      "08a58723325adeec67d3bf44093a9ee07e471318"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "actual": [
+      "57fdbe5da52df5508d9decec020197ff61e79925",
+      "57fdbe5da52df5508d9decec020197ff61e79925"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "sha": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "actual": [
+      "b108c038badc5661a325b017167ead65e4dec4cf",
+      "b108c038badc5661a325b017167ead65e4dec4cf"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "sha": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "actual": [
+      "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+      "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "actual": [
+      "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "f573cf8dcb51e77e695b67a794271d3669b7008b"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "actual": [
+      "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "52b1cd27e4ae0f99410365b7831873328eb585d9"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "sha": "a234ecb1727f8e84e82092ea29baaf3f1a754d62",
+    "actual": [
+      "a234ecb1727f8e84e82092ea29baaf3f1a754d62",
+      "a234ecb1727f8e84e82092ea29baaf3f1a754d62"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "sha": "a4aded0a49d8e04a2787f31d9e249aa6d8e5a704",
+    "actual": [
+      "a4aded0a49d8e04a2787f31d9e249aa6d8e5a704",
+      "a4aded0a49d8e04a2787f31d9e249aa6d8e5a704"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "sha": "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5",
+    "actual": [
+      "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5",
+      "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "sha": "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1",
+    "actual": [
+      "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1",
+      "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "sha": "a545e9611590d6f168dd75080fc6ed093246303c",
+    "actual": [
+      "a545e9611590d6f168dd75080fc6ed093246303c",
+      "a545e9611590d6f168dd75080fc6ed093246303c"
+    ]
+  }
+]
