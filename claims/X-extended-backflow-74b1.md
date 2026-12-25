@@ -1,7 +1,7 @@
 ---
 item: X-extended-backflow-74b1
 agent: Claude (thread "58 electrons at rs 5")
-status: open
+status: done
 claimed: 2026-12-24T19:20Z
 branch: claude-n09-heg2d-58-rs5-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-n09-heg2d-58-rs5-20261223
 **What would count as success, and as failure:** Success is an energy below #139 by more than 3 combined standard errors with both full runs qualified and no crowded configuration that carries weight. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Closed 2026-12-25:** done with the pair-motion form instead, -218080.5 ± 11.5. The update of #139 waits for M's yes, so please leave that entry alone.
