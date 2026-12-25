@@ -1,0 +1,193 @@
+{
+ "instance_id": "HEG2D/triangular_169_P_169_0_30",
+ "state": "956eec977d0d975e",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 169 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -5.395452461729314,
+ "sigma_total": 1.7191404307882873e-05,
+ "energy_per_site": -0.03192575421141606,
+ "sigma_per_site": 1.017242858454608e-07,
+ "variance_total": 1.0840427841466502e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 169,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0133"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 34296, tail 51430, IAT 1.62"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.58, halves z -1.25, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.63 (sqrt-n 2.63, 0.1% 3.43)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.047 at +1.12, weight 0.445"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.002399580980395,
+  "e_rhat_bulk": 1.002399580980395,
+  "e_rhat_folded": 1.0008798038280216,
+  "logabs_rhat": 1.0133242203606865,
+  "logabs_rhat_bulk": 1.0133242203606865,
+  "logabs_rhat_folded": 1.0031335430132569,
+  "ess_bulk": 34296.02859154907,
+  "ess_tail": 51430.15178945939,
+  "ess_raw": 40549.34069103072,
+  "iat": 1.6162038366876872,
+  "tau_netket": 0.3081019183438436,
+  "sigma": 1.7191404307882873e-05,
+  "sigma_iat": 1.6350510348933013e-05,
+  "sigma_blocking": 1.69250676302433e-05,
+  "sigma_chain_means": 1.7191404307882873e-05,
+  "sigma_ratio_max_min": 1.0514292178656512,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.5761469784404494,
+  "halves_z": -1.248209502338865,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.6263022299893,
+  "alpha_sqrt_n": 2.6263022299893,
+  "alpha_0p1pct": 3.4345809321076013,
+  "trim_1e-4_shift_iid_sigma": 0.07096954102697353,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.046875,
+  "high_chain_delta_logabs": 1.1248866078285573,
+  "mode_weight": 0.44463676923681983,
+  "logabs_chain_median_spread": 3.432461650366349
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 27177.489351034164,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 202,
+ "n_burn": 571220,
+ "record": {
+  "energy_total": -5.39461013,
+  "sigma_total": 5.07e-06,
+  "energy_per_site": -0.03192077,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Gaggioli, Azadi & Fu, Accurate Self-Attention Wavefunctions at Large Scale, arXiv:2607.08616"
+ },
+ "margin_per_site": 4.9842114160580205e-06,
+ "z_vs_record": 46.99612792524882,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "below_references": [
+  {
+   "energy_per_site": -0.031919699999999995,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "956eec977d0d975e",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 1.734723475976807e-18,
+   "pass": true,
+   "detail": "xi -0.0056723209575138 (kappa 0.00621806) vs hf.mjs formula -0.0056723209575138"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.174642904722134e-05,
+   "pass": true,
+   "mean_gap": 4.924684553486713e-07,
+   "mean_limit": 2.7191404307882872e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.17e-05); mean 0.40923303 vs 0.40923253, gap 4.92e-07 (limit 2.72e-06: 0.1 of the error bar 1.72e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.08061804752348217,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.40907422 vs mean 1/2 |grad log psi|^2 0.40917497 (difference -1.01e-04 +- 1.25e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 6.475897595947799e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.5667731672756866,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 53.17 bohr, times 53.17 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 5.180334592994203,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.18 (electron 82 to 100 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 1.1059603979647308e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 9.094947017729282e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (172 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 9.094947017729282e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 11.987206340293081,
+ "local_energy": "verifier Ewald (kappa 0.00621806) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.03192575421141606,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 1.77e-13 Ha on 8 samples"
+}

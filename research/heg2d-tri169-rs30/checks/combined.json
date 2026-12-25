@@ -1,0 +1,58 @@
+{
+ "instance_id": "HEG2D/triangular_169_P_169_0_30",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 101,
+   "energy_per_site": -0.03192585223137804,
+   "sigma_per_site": 1.1765441755924998e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3447.0439302921295,
+   "state_hash": "956eec977d0d975e",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 202,
+   "energy_per_site": -0.03192575421141606,
+   "sigma_per_site": 1.017242858454608e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 27177.489351034164,
+   "state_hash": "956eec977d0d975e",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.6302212952999381,
+ "energy_per_site": -0.03192579614103518,
+ "sigma_per_site": 7.695049751560865e-08,
+ "energy_total": -5.395459547834946,
+ "sigma_total": 1.3004634080137862e-05,
+ "target": {
+  "energy_per_site": -0.03192077,
+  "sigma_per_site": 3e-08,
+  "method": "VMC",
+  "reference": "Gaggioli, Azadi & Fu, Accurate Self-Attention Wavefunctions at Large Scale, arXiv:2607.08616"
+ },
+ "gap": -0.00015745676044725068,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.031919699999999995,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

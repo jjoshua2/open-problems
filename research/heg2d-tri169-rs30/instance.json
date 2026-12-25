@@ -1,0 +1,179 @@
+{
+  "model": "HEG2D",
+  "lattice": "triangular",
+  "n_sites": 169,
+  "boundary": "P",
+  "params": {
+    "N_up": 169,
+    "N_dn": 0,
+    "rs": 30,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG2D/triangular_169_P_169_0_30",
+  "rows": [
+    {
+      "energy": -5.3834612,
+      "sigma": 0.0000338,
+      "energy_variance": null,
+      "dof": 169,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJB",
+      "method_detail": "",
+      "method_as_published": "SJB-VMC (Slater-Jastrow-backflow)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Gaggioli, Azadi & Fu, Accurate Self-Attention Wavefunctions at Large Scale, arXiv:2607.08616",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2607.08616 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0318548(2)",
+        "note": "Table I (main text), N_e=169 rs=30, row SJB-VMC, column E; sources/2607.08616.txt line 70; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2607.08616 text with Supplemental Material (sources/2607.08616.txt); no journal version",
+          "location": "Table I (txt lines 62-72), N_e = 169, rs = 30, row SJB-VMC, column E[Ha/el]",
+          "reported_as": "−0.0318548(2)",
+          "conversion": "-0.0318548 x 169 = -5.3834612 (stored -5.3834612); sigma 2e-7 x 169 = 0.0000338 (stored 0.0000338)",
+          "note": "Spin-polarized 2D gas, Γ point ('we did not apply twist-averaged boundary conditions', txt line 362), DMC extrapolated to zero time step. Convention check: E - E_corr printed in the same row gives E_HF = -0.0272118, reproduced by hf.mjs 2 triangular 169 0 30 (-0.0272117908).",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#64"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "The paper's E minus its E_corr gives HF = -0.0273098 Ha per electron at N = 91, rs = 30, which QMBL's HF energy reproduces to all seven digits (Madelung term included).",
+            "Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details."
+          ],
+          "location": "sources/2607.08616.txt lines 85-90, 154, 178-179, 357-364 (no Madelung statement)",
+          "version_read": "sources/2607.08616.txt",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention; no printed passage states it, so the convention is held. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2607.08616 1",
+          "from": "Table I (main text), N_e=169 rs=30, row SJB-VMC, column E; sources/2607.08616.txt line 70; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). The paper's E minus its E_corr gives HF = -0.0273098 Ha per electron at N = 91, rs = 30, which QMBL's HF energy reproduces to all seven digits (Madelung term included).",
+          "to": "Table I (main text), N_e=169 rs=30, row SJB-VMC, column E; sources/2607.08616.txt line 70; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details."
+        }
+      ]
+    },
+    {
+      "energy": -5.3944293,
+      "sigma": 0.0000169,
+      "energy_variance": null,
+      "dof": 169,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": "SJB",
+      "method_detail": "extrapolated: Δτ → 0",
+      "method_as_published": "SJB-DMC (fixed-node DMC on the SJB nodes)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Gaggioli, Azadi & Fu, Accurate Self-Attention Wavefunctions at Large Scale, arXiv:2607.08616",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2607.08616 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.0319197(1)",
+        "note": "Table I (main text), N_e=169 rs=30, row SJB-DMC, column E; sources/2607.08616.txt line 71; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2607.08616 text with Supplemental Material (sources/2607.08616.txt); no journal version",
+          "location": "Table I (txt lines 62-72), N_e = 169, rs = 30, row SJB-DMC, column E[Ha/el]",
+          "reported_as": "−0.0319197(1)",
+          "conversion": "-0.0319197 x 169 = -5.3944293 (stored -5.3944293); sigma 1e-7 x 169 = 0.0000169 (stored 0.0000169)",
+          "note": "Spin-polarized 2D gas, Γ point ('we did not apply twist-averaged boundary conditions', txt line 362), DMC extrapolated to zero time step. Convention check: E - E_corr printed in the same row gives E_HF = -0.0272118, reproduced by hf.mjs 2 triangular 169 0 30 (-0.0272117908).",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#65"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "The paper's E minus its E_corr gives HF = -0.0273098 Ha per electron at N = 91, rs = 30, which QMBL's HF energy reproduces to all seven digits (Madelung term included).",
+            "Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details."
+          ],
+          "location": "sources/2607.08616.txt lines 85-90, 154, 178-179, 357-364 (no Madelung statement)",
+          "version_read": "sources/2607.08616.txt",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention; no printed passage states it, so the convention is held. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2607.08616 2",
+          "from": "Table I (main text), N_e=169 rs=30, row SJB-DMC, column E; sources/2607.08616.txt line 71; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). The paper's E minus its E_corr gives HF = -0.0273098 Ha per electron at N = 91, rs = 30, which QMBL's HF energy reproduces to all seven digits (Madelung term included).",
+          "to": "Table I (main text), N_e=169 rs=30, row SJB-DMC, column E; sources/2607.08616.txt line 71; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details."
+        }
+      ]
+    },
+    {
+      "energy": -5.39461013,
+      "sigma": 0.00000507,
+      "energy_variance": null,
+      "dof": 169,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "self-attention",
+      "method_detail": "spatially weighted particle attention",
+      "method_as_published": "NN-VMC (self-attention wave function)",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Gaggioli, Azadi & Fu, Accurate Self-Attention Wavefunctions at Large Scale, arXiv:2607.08616",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2607.08616 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.03192077(3)",
+        "note": "Table I (main text), N_e=169 rs=30, row NN-VMC, column E; sources/2607.08616.txt line 72; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2607.08616 text with Supplemental Material (sources/2607.08616.txt); no journal version",
+          "location": "Table I (txt lines 62-72), N_e = 169, rs = 30, row NN-VMC, column E[Ha/el]",
+          "reported_as": "−0.03192077(3)",
+          "conversion": "-0.03192077 x 169 = -5.39461013 (stored -5.39461013); sigma 3e-8 x 169 = 0.00000507 (stored 0.00000507)",
+          "note": "Spin-polarized 2D gas, Γ point ('we did not apply twist-averaged boundary conditions', txt line 362), DMC extrapolated to zero time step. Convention check: E - E_corr printed in the same row gives E_HF = -0.0272118, reproduced by hf.mjs 2 triangular 169 0 30 (-0.0272117908).",
+          "source_entry": "SP8-heg3d-hubbard-heg2d-heisenberg#66"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "The paper's E minus its E_corr gives HF = -0.0273098 Ha per electron at N = 91, rs = 30, which QMBL's HF energy reproduces to all seven digits (Madelung term included).",
+            "Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details."
+          ],
+          "location": "sources/2607.08616.txt lines 85-90, 154, 178-179, 357-364 (no Madelung statement)",
+          "version_read": "sources/2607.08616.txt",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention; no printed passage states it, so the convention is held. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2607.08616 3",
+          "from": "Table I (main text), N_e=169 rs=30, row NN-VMC, column E; sources/2607.08616.txt line 72; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). The paper's E minus its E_corr gives HF = -0.0273098 Ha per electron at N = 91, rs = 30, which QMBL's HF energy reproduces to all seven digits (Madelung term included).",
+          "to": "Table I (main text), N_e=169 rs=30, row NN-VMC, column E; sources/2607.08616.txt line 72; printed in Ha per electron; version read: arXiv text with its Supplemental Material; no journal version (Crossref) | Ha per electron, triangular cell, Gamma point ('we did not apply twist averaging'). Held: the Madelung term included is not printed (only QMBL's own Hartree-Fock comparison supported it). The paper prints Ewald summation (line 154) and a Hamiltonian (1) without a background term, and refers to Ref. [27] for the details."
+        }
+      ]
+    }
+  ],
+  "not_printed": {
+    "kind": "convention",
+    "fact": "that the Madelung term is included",
+    "note": "Gaggioli, Azadi & Fu (arXiv:2607.08616) print a Hamiltonian without a background term and 'Ewald summation', and defer the DMC details to their Ref. [27]; no passage states the Madelung convention (read 2026-12-01)."
+  }
+}

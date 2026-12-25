@@ -1,0 +1,6 @@
+pair function, rms error of the fit 0.0002 1.23
+pair function, rms error of the fit 0.0004 1.53
+pw [-1.601e+01 -3.030e+00 -1.550e+00 -2.700e-01 -7.000e-02 -1.000e-02] -> [-25.47  -8.82  -5.73  -1.83  -1.04  -0.42]
+pwb [5.821e+00 9.670e-01 4.400e-01 5.900e-02 1.000e-02 1.000e-03] -> [7.938 3.372 2.16  0.541 0.296 0.107]
+largest weights {'pw': 25.5, 'pwb': 7.9, 'P0': 4.3, 'W2': 4.4} before {'pw': 16.0, 'pwb': 5.8, 'P0': 4.3, 'W2': 4.4}
+walkers on a jittered grid
