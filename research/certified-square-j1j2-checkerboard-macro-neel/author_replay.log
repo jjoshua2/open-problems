@@ -1,0 +1,18 @@
+archive aa289edfa46224cd0a1ddfe27101e5e6eafd5f6b75ee552d2b1703aa12f018b8
+square J1J2 4 NN opposite parity degree4; diagonal same parity degree 4 A+zI incidence PSD
+square J1J2 6 NN opposite parity degree4; diagonal same parity degree 4 A+zI incidence PSD
+square J1J2 8 NN opposite parity degree4; diagonal same parity degree 4 A+zI incidence PSD
+square J1J2 12 NN opposite parity degree4; diagonal same parity degree 4 A+zI incidence PSD
+square J1J2 24 NN opposite parity degree4; diagonal same parity degree 4 A+zI incidence PSD
+PASS all18 parity magnetization sector identities for 4
+checkerboard 4 NN opposite parity degree4; diagonal same parity degree 2 A+zI incidence PSD
+checkerboard 6 NN opposite parity degree4; diagonal same parity degree 2 A+zI incidence PSD
+checkerboard 8 NN opposite parity degree4; diagonal same parity degree 2 A+zI incidence PSD
+checkerboard 12 NN opposite parity degree4; diagonal same parity degree 2 A+zI incidence PSD
+checkerboard 24 NN opposite parity degree4; diagonal same parity degree 2 A+zI incidence PSD
+PASS all18 parity magnetization sector identities for 2
+finite J 2/5 t mean 0.482094185338185 t RMS 0.486921041 vector structure squared cap 0.25215754346034197 universal 0.265625 improvement 0.050701012855183206
+finite J 9/10 t mean 0.36223250552407293 t RMS 0.371699028 vector structure squared cap 0.14947993321377206 universal 0.265625 improvement 0.43725201613638753
+finite J 1 t mean 0.32988190132000167 t RMS 0.341121605 vector structure squared cap 0.12667275881402607 universal 0.265625 improvement 0.5231143197589606
+checkerboard TDL 0.20830668238250036 universal .25 reduction 0.16677327046999857
+PASS exact finite geometry, spin-defect, source and rational endpoint checks
