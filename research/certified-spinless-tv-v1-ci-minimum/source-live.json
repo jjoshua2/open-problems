@@ -1,0 +1,104 @@
+[
+  {
+    "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "rows": [
+      [
+        "CT-QMC",
+        -29.48192676807227,
+        0.0230126,
+        "exact",
+        "value"
+      ],
+      [
+        "DMRG",
+        -29.38006427648373,
+        null,
+        "variational",
+        "config"
+      ],
+      [
+        "HF",
+        -29.19393408,
+        null,
+        "variational",
+        null
+      ],
+      [
+        "VMC",
+        -28.78,
+        0.02,
+        "variational",
+        null
+      ]
+    ],
+    "path": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tV/square_64_P_32_1.json"
+  },
+  {
+    "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "rows": [
+      [
+        "CT-QMC",
+        -18.71359791545498,
+        0.0932,
+        "exact",
+        "config"
+      ],
+      [
+        "DMRG",
+        -18.633949712984474,
+        null,
+        "variational",
+        "config"
+      ],
+      [
+        "HF",
+        -18.50632768,
+        null,
+        "variational",
+        null
+      ],
+      [
+        "VMC",
+        -17.56,
+        0.04,
+        "variational",
+        null
+      ]
+    ],
+    "path": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tV/square_64_P_32_2.json"
+  },
+  {
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "rows": [
+      [
+        "CT-QMC",
+        -9.7906046108775,
+        0.166,
+        "exact",
+        null
+      ],
+      [
+        "DMRG",
+        -10.248601642408376,
+        null,
+        "variational",
+        "config"
+      ],
+      [
+        "HF",
+        -10.2211008,
+        null,
+        "variational",
+        null
+      ],
+      [
+        "VMC",
+        -9.28,
+        0.04,
+        "variational",
+        null
+      ]
+    ],
+    "path": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tV/square_64_P_32_4.json"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "type": "strict finite deterministic correlated Slater CI upper",
+  "scope": "8x8 P half fixed 32; V1 eligible comparator gain, V2/V4 nominal near-miss; no MC/phase claim",
+  "actual_source": "quantum-many-body-leaderboard/quantum-many-body-leaderboard/main",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "U": {
+    "V1": "-46031047701/100000000000",
+    "V2": "-145573223/500000000",
+    "V4": "-4003314469/25000000000"
+  },
+  "total": {
+    "V1": "-29.45987052864",
+    "V2": "-18.633372544",
+    "V4": "-10.24848504064"
+  },
+  "files": {
+    "verify.py": "d2388ac178631bdcd0b23e28ea33065499d816ba",
+    "realspace-check.py": "e8412476336edee22d72c5d00a0ea2c1ac5726d0",
+    "transfer.py": "894d872ba7270a941180a0d2cd64c69447bcded3",
+    "transfer.log": "2f39f6dbf97762323a6e5118f3c4172e61e5bd15",
+    "exact-rows.json": "18639f2eb60ef6817ba5082627acf25f5be2bb48",
+    "earlier-exact-2049.json": "7f1a1de33d3504956a2890d5fadc7d9ae70e32f2",
+    "source-live.json": "261819e14739d22f16ff29c3dbb3eed6e774ac03",
+    "screen-2048.py": "b5291ad14256aa9f9881275503ee9b2c80953b72",
+    "screen-full.py": "50e4d642fac6324e69be2216bc334fb1c35797df",
+    "screen-fullsym.py": "9770a320452ecd8748bc8c02cb39949f0fcec84f",
+    "screen-extra.py": "d1388f5ced72174a70d228c905ba6f88d10edb18",
+    "screen-orbital.py": "54c1107686155b967c73a3bfe02b9f100dff3cf3",
+    "screen-extra.log": "67deb05d5623765b35115872c39d0f1d53607499",
+    "screen-orbital.log": "ea412d628429467841a931a67737ba468ba306ce",
+    "screen-summary.txt": "07188f637c0d0d61d0456cb06378e5460cedb4cd",
+    "V1-witness.json": "5b7b38fcd21f6cc6528dcbb064e50d3539ba363d",
+    "V2-witness.json": "75653a57888591913f34db0db237ac8fc2e0540f",
+    "V4-witness.json": "bb58ce1d40f65e0fd7ab3e087c6f40025d20264b",
+    "V1-2049-witness.json": "6c3892f35bcb9d26846108843140044c28b74383",
+    "V2-2049-witness.json": "a2d534038eb18d9a4f95858f99076c9dc5e61777",
+    "V4-fullsym-numerical.json": "93923fa1ce6fd5c495fa0909d83853a3a7630265",
+    "README.md": "d030e37ab211e7e85a10cf51d236fe99a86dac02"
+  },
+  "replay": [
+    "python -B verify.py < V1-witness.json",
+    "python -B verify.py < V2-witness.json",
+    "python -B verify.py < V4-witness.json",
+    "python -B realspace-check.py < V1-witness.json",
+    "python -B transfer.py"
+  ]
+}
