@@ -1,0 +1,3 @@
+# Kagome arbitrary seven-producible state exclusion
+
+Exact proof archives below. All 24 independent residual matrix SHAs matched, 20,592 dimensions and minimum alternate diagonal-dominance margin 1,384,740. Independent rooted-torus census and incidence quota. Lower class energy −.429/site; audited unrestricted upper −.4339677, margin .0049677. Entanglement depth at least eight, conditional outside-class fraction ≥29.22864%. Same canonical Gibbs argument yields strictly positive temperature guarantee through 49677/7000000 kBT/J (dimensionless), not actual transition temperature. Prior depth seven guarantee remains stronger at higher temperatures.
