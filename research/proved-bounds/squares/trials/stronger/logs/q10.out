@@ -1,0 +1,20 @@
+s_loc dict(spec=base(5)+E0()) moments 34549 32804 eqs 47 blocks [142, 63, 37, 8] setup 9s
+   250      26s energy -0.5009691 dual -0.4782412 floor -1.4277381 step 4.31e-02 primal 5.0e-04 dual 3.1e-02 rho 3.0e-02 rejected 0
+   400      38s energy -0.5114329 dual -0.5108055 floor -0.5470647 step 5.22e-03 primal 4.9e-05 dual 6.3e-04 rho 1.0e-02 rejected 0
+   600      52s energy -0.5113957 dual -0.5112257 floor -0.5129693 step 2.22e-03 primal 2.1e-05 dual 4.0e-05 rho 3.0e-03 rejected 0
+  1000      92s energy -0.5113445 dual -0.5112357 floor -0.5114776 step 1.50e-03 primal 1.4e-05 dual 4.1e-06 rho 1.0e-03 rejected 0
+s_loc	J2=1/2 L=6	dict(spec=base(5)+E0())	moments 34549>32804	eqs 47	blocks [142, 63, 37, 8]	floor -0.511307	dual -0.511236	primal -0.511345	0.093 s/step	setup 9s	total 232s	0.39 GB
+f_q01c mk(5,q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4)) moments 91528 59139 eqs 67 blocks [238, 75, 19, 23] setup 50s
+   200      48s energy -0.4552028 dual -0.3959031 floor -3.3161961 step 8.01e-02 primal 7.4e-04 dual 1.0e-01 rho 3.0e-02 rejected 0
+   300      74s energy -0.5056471 dual -0.4955322 floor -1.2379626 step 3.38e-02 primal 2.1e-04 dual 1.3e-02 rho 1.0e-02 rejected 0
+   500     125s energy -0.5088889 dual -0.5085079 floor -0.5359745 step 4.17e-03 primal 2.3e-05 dual 2.0e-04 rho 3.0e-03 rejected 0
+   400     110s energy -0.5088836 dual -0.5086138 floor -0.5148249 step 3.25e-03 primal 1.8e-05 dual 4.1e-05 rho 1.0e-03 rejected 0
+proof {'value': np.float64(-0.5086837157010765), 'mismatch': np.float64(8.706572993002248e-05), 'positivity': np.float64(1.1108302176126355e-09), 'rounding': np.float64(2.0591163257327653e-09)}
+Traceback (most recent call last):
+  File "/home/user/open-problems/research/proved-bounds/squares/trials/stronger/trial.py", line 34, in <module>
+    main(sys.argv[1],sys.argv[2],int(sys.argv[3]),eval(sys.argv[4]),text=sys.argv[4],**kw)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/open-problems/research/proved-bounds/squares/trials/stronger/trial.py", line 30, in main
+    line="%s\tJ2=%s L=%d\t%s\tmoments %d>%d\teqs %d\tblocks %s\tfloor %.6f\tproved %.6f\tdual %.6f\tprimal %.6f\t%.3f s/step\tsetup %.0fs\ttotal %.0fs\t%.2f GB"%(name,J2,L,shown,full,len(P.keys),P.B.shape[0],[b.n for b in P.blocks],low,proved,ub,P.c@y,(t2-t1)/n,t1-t0,time.time()-t0,resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1e6)
+                                                                                                                                                                                                                                                      ~~~^~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 59139 is different from 91528)

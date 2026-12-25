@@ -1,0 +1,38 @@
+1/2 setup 19 s
+    20      46s energy -0.5101363 dual -0.5079324 floor -0.5238885 step 1.18e-01 primal 5.6e-04 least -2.2e-05 rho 4.0e-04 rejected 0
+    40      93s energy -0.5098341 dual -0.5080494 floor -0.5185314 step 6.50e-02 primal 3.1e-04 least -9.0e-06 rho 4.0e-04 rejected 0
+    15      32s energy -0.5095527 dual -0.5080429 floor -0.5164836 step 1.27e-01 primal 6.1e-04 least -8.7e-06 rho 1.0e-04 rejected 0
+    30      70s energy -0.5099857 dual -0.5080532 floor -0.5150720 step 1.04e-01 primal 5.0e-04 least -6.8e-06 rho 1.0e-04 rejected 0
+1/2 before the finish (np.float64(-0.5150719787297712), array([-5.04739101e-06, -6.83686971e-06, -1.25714513e-06, -3.27817435e-06])) value -0.5080532 183 s
+1/2 finished, estimate -0.5101193 value -0.5100972 [-1.90835268e-08 -9.88090046e-11 -8.36803228e-09 -1.05271674e-08] 229 s
+1/2 EXACT -0.5101505 {14: True, 16: True, 18: True, 20: True} 231 s total 231 s
+11/20 setup 22 s
+    15      51s energy -0.5009482 dual -0.5145429 floor -0.8001518 step 2.51e-01 primal 1.2e-03 least -8.4e-04 rho 2.0e-03 rejected 0
+    30      92s energy -0.5012229 dual -0.5067957 floor -0.7527771 step 1.55e-01 primal 7.5e-04 least -7.8e-04 rho 2.0e-03 rejected 0
+    20      53s energy -0.4979605 dual -0.5030814 floor -0.6285734 step 2.96e-01 primal 1.5e-03 least -3.0e-04 rho 5.0e-04 rejected 0
+    40     102s energy -0.5026663 dual -0.5015796 floor -0.5465097 step 1.67e-01 primal 8.4e-04 least -8.4e-05 rho 5.0e-04 rejected 0
+    15      36s energy -0.5034880 dual -0.5017956 floor -0.5214025 step 3.19e-01 primal 1.6e-03 least -2.5e-05 rho 1.0e-04 rejected 0
+    30      73s energy -0.5021848 dual -0.5016747 floor -0.5143626 step 2.33e-01 primal 1.2e-03 least -1.2e-05 rho 1.0e-04 rejected 0
+11/20 before the finish (np.float64(-0.5143626118189452), array([-9.09528826e-06, -6.66045158e-06, -1.41014312e-06, -1.16200868e-05])) value -0.5016747 291 s
+11/20 finished, estimate -0.5039608 value -0.5039500 [-9.08812856e-09 -9.91380187e-11 -3.50017917e-09 -6.54857248e-09] 338 s
+11/20 EXACT -0.5039819 {14: True, 16: True, 18: True, 20: True} 341 s total 572 s
+3/5 setup 17 s
+    15      60s energy -0.5027549 dual -0.5129396 floor -0.8904798 step 2.81e-01 primal 1.4e-03 least -1.0e-03 rho 2.0e-03 rejected 0
+    30     278s energy -0.5018024 dual -0.5066537 floor -0.8588456 step 1.90e-01 primal 9.7e-04 least -9.5e-04 rho 2.0e-03 rejected 0
+    20      53s energy -0.5007288 dual -0.5038146 floor -0.7315588 step 3.86e-01 primal 2.0e-03 least -3.6e-04 rho 5.0e-04 rejected 0
+    40     101s energy -0.5047170 dual -0.5028931 floor -0.6251976 step 2.36e-01 primal 1.2e-03 least -1.5e-04 rho 5.0e-04 rejected 0
+    15     149s energy -0.5044713 dual -0.5028963 floor -0.5702360 step 5.37e-01 primal 2.9e-03 least -8.5e-05 rho 1.0e-04 rejected 0
+    30     183s energy -0.5043086 dual -0.5027537 floor -0.5294702 step 3.69e-01 primal 2.0e-03 least -3.1e-05 rho 1.0e-04 rejected 0
+3/5 before the finish (np.float64(-0.5294701548511551), array([-1.91393341e-05, -3.07950542e-05, -4.54758473e-06, -7.60308059e-06])) value -0.5027537 582 s
+3/5 finished, estimate -0.5091608 value -0.5091397 [-1.71967386e-08 -9.22637700e-11 -7.64728394e-09 -1.48967952e-08] 673 s
+3/5 EXACT -0.5092116 {14: True, 16: True, 18: True, 20: True} 675 s total 1248 s
+2/5 setup 17 s
+    15      50s energy -0.5286293 dual -0.5088723 floor -1.5454722 step 3.98e-01 primal 1.9e-03 least -2.1e-03 rho 2.0e-03 rejected 0
+    30      86s energy -0.5335889 dual -0.5218872 floor -1.3028918 step 2.36e-01 primal 1.1e-03 least -2.4e-03 rho 2.0e-03 rejected 0
+    20      40s energy -0.5403661 dual -0.5300863 floor -0.8847539 step 4.18e-01 primal 1.9e-03 least -9.6e-04 rho 5.0e-04 rejected 0
+    40      81s energy -0.5342347 dual -0.5301665 floor -0.7790375 step 2.45e-01 primal 1.1e-03 least -5.2e-04 rho 5.0e-04 rejected 0
+    15      30s energy -0.5376110 dual -0.5314432 floor -0.7300178 step 6.07e-01 primal 2.7e-03 least -3.2e-04 rho 1.0e-04 rejected 0
+    30      61s energy -0.5357661 dual -0.5319538 floor -0.7076834 step 4.50e-01 primal 2.0e-03 least -1.6e-04 rho 1.0e-04 rejected 0
+2/5 before the finish (np.float64(-0.7076834248106018), array([-1.41257468e-04, -1.62951673e-04, -1.62225859e-05, -8.83212935e-06])) value -0.5319538 247 s
+2/5 finished, estimate -0.5754862 value -0.5749694 [-3.95609746e-07 -3.31178486e-07 -2.07450025e-07 -2.19823438e-07] 290 s
+2/5 EXACT -0.5760421 {14: True, 16: True, 18: True, 20: True} 292 s total 1539 s

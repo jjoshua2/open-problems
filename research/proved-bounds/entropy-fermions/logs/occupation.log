@@ -1,0 +1,14 @@
+certificates/tj04_box8.npz: occupation basis -2.271497994, 2 symmetries, 25 sectors, 2 s
+certificates/tj04_box8.npz: check.py (stored by replay.py) -2.2714982
+certificates/chain_U8.npz: occupation basis -1.626751260, 2 symmetries, 36 sectors, 7 s
+certificates/chain_U8.npz: check.py (stored by replay.py) -1.6267540
+certificates/tj035.npz: occupation basis -2.458073303, 2 symmetries, 25 sectors, 2 s
+certificates/tj035.npz: check.py (stored by replay.py) -2.4580736
+certificates/U15_7.npz: occupation basis -2.667309866, 2 symmetries, 36 sectors, 2 s
+certificates/U15_7.npz: check.py (stored by replay.py) -2.6673100
+certificates/U12_tp025_7.npz: occupation basis -3.306044756, 2 symmetries, 36 sectors, 2 s
+certificates/U12_tp025_7.npz: check.py (stored by replay.py) -3.3060449
+certificates/U12_tm03.npz: occupation basis -2.572572229, 2 symmetries, 45 sectors, 79 s
+certificates/U12_tm03.npz: check.py (stored by replay.py) -2.5725731
+certificates/U8.npz: occupation basis -2.607406550, 2 symmetries, 45 sectors, 68 s
+certificates/U8.npz: check.py (stored by replay.py) -2.6074073

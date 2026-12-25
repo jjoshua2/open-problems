@@ -1,0 +1,18 @@
+block kind 0: 182 operators, parts [182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182, 182], least eigenvalue -2.76e-08
+block kind 0: 111 operators, parts [111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111], least eigenvalue -2.70e-08
+block kind 0: 91 operators, parts [91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91], least eigenvalue -7.19e-09
+block kind 1: 17 operators, parts [17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17], least eigenvalue -5.41e-09
+block kind 1: 8 operators, parts [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], least eigenvalue -2.63e-09
+block kind 1: 4 operators, parts [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], least eigenvalue -3.17e-09
+one lift per part: constant 9.377e-07, 11313 word classes 2.708e-05, payment 2.801e-05
+one lift per block: constant 8.645e-06, 8897 word classes 2.079e-05, payment 2.944e-05
+torus 12x12 J2 = 1/2: N = 144, value -0.507943501; own floor -0.507971516; claimed -0.507974189; own - claimed +2.7e-06
+block 0: largest |imaginary coefficient| 1.6e-01, largest real 2.2e-01
+block 1: largest |imaginary coefficient| 8.1e-03, largest real 1.2e-02
+block 2: largest |imaginary coefficient| 8.0e-05, largest real 1.3e-04
+block 3: largest |imaginary coefficient| 2.5e-08, largest real 4.0e-08
+block 4: largest |imaginary coefficient| 1.3e-03, largest real 1.3e-03
+block 5: largest |imaginary coefficient| 6.7e-11, largest real 9.4e-11
+state 0: near clusters of 4: E/N -0.135001, squares ['+0.28807', '+0.07957', '+0.00051', '+0.00000', '+0.00479', '-0.00000'], equalities -0.00000, E/N - r0 - rest = -4.44e-16
+   largest multiplier 9.4e-11, largest <[H,A]> 4.1e+00; control: one coefficient of 2.5% off moves it by +5.5e-03; one multiplier 1% off by 1.4e-12; energy with J2 bonds 1% off by 5.2e-04 | final matrices: r0 -0.5079521, E/N - r0 - rest -7.02e-07 (allowance -2.20e-05)
+done in 190 s

@@ -1,0 +1,6 @@
+8x8pp 3 [187, 232, 18, 51] 316027 moments, 268700 variables, set up 24s
+    90      90s energy -3.2033679 dual -3.2001981 floor -3.8682030 step 1.73e-01 primal 1.1e-03 dual 8.6e-04 rho 3.0e-04 rejected 0
+    80      85s energy -3.2030761 dual -3.2018928 floor -3.2319543 step 1.26e-01 primal 7.9e-04 dual 8.1e-05 rho 1.0e-04 rejected 0
+polished -3.2036086928440226 271s
+8x8pp h 3 proved -3.20230498 mismatch 3.52e-04 positivity 4.64e-09 rounding 2.25e-09
+time 295s

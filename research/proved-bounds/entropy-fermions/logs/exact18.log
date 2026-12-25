@@ -1,0 +1,2 @@
+certificates/tj04_box8.npz: tj ['2/5']: E0/V >= -2.2714982 + 1.7701000 n  PROVED  (at n = 0.875: -0.722661)   8 sites, error of the exponent 3.8e-10, of its exponential 1.4e-11  (3 s)
+certificates/tj04_box8.npz: 18 sites, 2 holes, 1969110 states: E/V = -0.659043111 (residual 4.5e-09), floor -0.698076, fits True, 84 s

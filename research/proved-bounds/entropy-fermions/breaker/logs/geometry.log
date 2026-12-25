@@ -1,0 +1,14 @@
+tj04: |A| = 9, A, c, i(A): 19 sites; every L1 x L2 torus with sides >= 7; tilted: (3, 3) NO, (5, 1) NO, (1, 5) NO, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+tj04_box8: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+tj033: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+tj035: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U12: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U12_tm03: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U8: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U8_tm02: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U8_n1: |A| = 7, A, c, i(A): 15 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U15_7: |A| = 6, A, c, i(A): 13 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U8_tm03_7: |A| = 6, A, c, i(A): 13 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+U12_tp025_7: |A| = 6, A, c, i(A): 13 sites; every L1 x L2 torus with sides >= 5; tilted: (3, 3) yes, (5, 1) yes, (1, 5) yes, (5, 5) yes, (7, 1) yes, (1, 7) yes, (4, 2) NO, (3, 1) NO
+chain_U8: chain, weights 1 and 1, half turn keeps A off itself
+167 rows, misfits: 0

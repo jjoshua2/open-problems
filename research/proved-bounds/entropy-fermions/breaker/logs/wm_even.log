@@ -1,0 +1,2 @@
+120 random even states on 5 sites; least value of the sum (t-J?, number of pure states mixed): {(False, 1): -0.0, (True, 2): 0.0002178215, (False, 3): 0.0475522927, (True, 1): -0.0, (False, 2): 0.0195300058, (True, 3): 0.0505410578}
+with B overlapping A: least value -0.722

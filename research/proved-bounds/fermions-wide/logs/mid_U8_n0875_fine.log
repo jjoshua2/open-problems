@@ -1,0 +1,20 @@
+h: 212 operators, 143197 entries, 167118 moments
+h+: 212 operators, 143197 entries, 167385 moments
+q: 30 operators, 3166 entries, 167385 moments
+q+: 30 operators, 3166 entries, 167385 moments
+P: 27 operators, 1496 entries, 169088 moments
+P+: 27 operators, 1496 entries, 169088 moments
+T: 22 operators, 1012 entries, 169088 moments
+T+: 22 operators, 1012 entries, 169088 moments
+n0: 68 operators, 11967 entries, 177254 moments
+n1: 61 operators, 9772 entries, 177254 moments
+n2: 4 operators, 48 entries, 177254 moments
+stationarity: 31415 products, 831 closed conditions
+177254 moments, 786 equalities
+solver ready: 177253 moments, 786 equalities, 816 matrices
+    40      89s energy -0.856220 floor -2.612230 step 8.4e-01 gap 3.9e-03 rho 3.0e-03 rejected 0
+    60     137s energy -0.856163 floor -1.820079 step 6.2e-01 gap 2.7e-03 rho 3.0e-03 rejected 0
+    40      87s energy -0.856795 floor -1.323620 step 5.5e-01 gap 2.4e-03 rho 1.0e-03 rejected 0
+    60     129s energy -0.856766 floor -1.209389 step 4.2e-01 gap 1.8e-03 rho 1.0e-03 rejected 0
+    40      85s energy -0.857395 floor -1.044953 step 3.8e-01 gap 1.7e-03 rho 3.0e-04 rejected 0
+mid_U8_n0875 {'U': 8.0, 'tp': 0.0, 'density': 0.875, 'grid': 20, 'odd': [5, 5, 5, 5, 5], 'even': [5, 5, 4, 4, 3], 'cubic': 3, 'quartic': 2, 'pairs': 8, 'bond': 1, 'wide': {'screen': 5, 'triple': 6, 'five': 2, 'full': 2, 'triangle': [[1, 1, 2], [1, 2, 1], [1, 1, 4], [1, 4, 1]]}, 'still': 3} value -0.862556 mu 1.8002 floors 8x8: -0.862557 12x12: -0.862557 6x48: -0.862557 32x32: -0.862557 time 486s

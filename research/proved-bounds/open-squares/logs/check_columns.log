@@ -1,0 +1,8 @@
+width 2, J2 = 0.0: smallest gap 0.000146 in open 3+4 of 9 inequalities
+width 2, J2 = 0.2: smallest gap 0.000297 in open 3+4 of 9 inequalities
+width 2, J2 = 0.5: smallest gap 0.001108 in open 2+4 of 9 inequalities
+width 2, J2 = 0.8: smallest gap 0.033494 in open 2+4 of 9 inequalities
+width 4, J2 = 0.0: smallest gap 0.049457 in open 1+2 of 2 inequalities
+width 4, J2 = 0.2: smallest gap 0.048374 in open 1+2 of 2 inequalities
+width 4, J2 = 0.5: smallest gap 0.039190 in open 1+2 of 2 inequalities
+width 4, J2 = 0.8: smallest gap 0.127268 in open 1+2 of 2 inequalities

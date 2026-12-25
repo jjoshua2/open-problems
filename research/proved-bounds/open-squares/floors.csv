@@ -1,0 +1,65 @@
+cell,floor per site,method
+Heisenberg/square_36_O,-0.6086982,columns
+Heisenberg/square_64_O,-0.6256733,columns
+Heisenberg/square_100_O,-0.6357907,columns
+Heisenberg/square_144_O,-0.6425076,columns
+Heisenberg/square_196_O,-0.6472915,columns
+Heisenberg/square_256_O,-0.6508719,columns
+Heisenberg/square_324_O,-0.6536522,columns
+Heisenberg/square_400_O,-0.6558736,columns
+Heisenberg/square_484_O,-0.6576893,columns
+Heisenberg/square_576_O,-0.6592011,columns
+Heisenberg/square_676_O,-0.6604793,columns
+Heisenberg/square_784_O,-0.6615744,columns
+Heisenberg/square_900_O,-0.6625229,columns
+Heisenberg/square_1024_O,-0.6633524,columns
+Heisenberg/square_1296_O,-0.6647343,columns
+Heisenberg/square_1600_O,-0.6658390,columns
+Heisenberg/square_1936_O,-0.6667425,columns
+Heisenberg/square_2116_O,-0.6671351,columns
+Heisenberg/square_2304_O,-0.6674950,columns
+Heisenberg/square_2500_O,-0.6678260,columns
+Heisenberg/square_2704_O,-0.6681315,columns
+Heisenberg/square_4096_O,-0.6695630,columns
+Heisenberg/square_9216_O,-0.6716288,columns
+Heisenberg/square_16384_O,-0.6726608,columns
+J1J2/square_64_O_0.2,-0.5654510,columns
+J1J2/square_64_O_0.5,-0.4916876,columns
+J1J2/square_64_O_0.8,-0.5276432,sums of squares
+J1J2/square_100_O_0.2,-0.5722387,columns
+J1J2/square_100_O_0.3,-0.5440241,columns
+J1J2/square_100_O_0.4,-0.5171337,columns
+J1J2/square_100_O_0.5,-0.4954492,columns
+J1J2/square_100_O_0.6,-0.4980601,line in J2
+J1J2/square_100_O_0.7,-0.5006711,sums of squares
+J1J2/square_100_O_0.8,-0.5434463,sums of squares
+J1J2/square_144_O_0.2,-0.5766882,columns
+J1J2/square_144_O_0.3,-0.5475175,columns
+J1J2/square_144_O_0.4,-0.5198918,columns
+J1J2/square_144_O_0.5,-0.4978168,columns
+J1J2/square_144_O_0.6,-0.5053890,line in J2
+J1J2/square_144_O_0.7,-0.5129612,sums of squares
+J1J2/square_144_O_0.8,-0.5805366,smaller J2 plus diagonal bonds
+J1J2/rectangular-8x16_128_PO_0.5,-0.5053402,columns
+J1J2/square_144_P_0.44,-0.5214771,smaller periodic square
+J1J2/square_144_P_0.45,-0.5190078,smaller periodic square
+J1J2/square_144_P_0.46,-0.5166213,smaller periodic square
+J1J2/square_144_P_0.48,-0.5121627,smaller periodic square
+J1J2/square_196_P_0.4,-0.5322356,smaller periodic square
+J1J2/square_196_P_0.44,-0.5214771,smaller periodic square
+J1J2/square_196_P_0.45,-0.5190078,smaller periodic square
+J1J2/square_196_P_0.46,-0.5166213,smaller periodic square
+J1J2/square_196_P_0.48,-0.5121627,smaller periodic square
+J1J2/square_196_P_0.5,-0.5079742,smaller periodic square
+J1J2/square_256_P_0.44,-0.5214771,smaller periodic square
+J1J2/square_256_P_0.45,-0.5190078,smaller periodic square
+J1J2/square_256_P_0.46,-0.5166213,smaller periodic square
+J1J2/square_256_P_0.48,-0.5121627,smaller periodic square
+J1J2/square_256_P_0.5,-0.5079742,smaller periodic square
+J1J2/square_324_P_0.4,-0.5322356,smaller periodic square
+J1J2/square_324_P_0.44,-0.5214771,smaller periodic square
+J1J2/square_324_P_0.45,-0.5190078,smaller periodic square
+J1J2/square_324_P_0.46,-0.5166213,smaller periodic square
+J1J2/square_324_P_0.48,-0.5121627,smaller periodic square
+J1J2/square_324_P_0.5,-0.5079742,smaller periodic square
+J1J2/square_400_P_0.5,-0.5079742,smaller periodic square

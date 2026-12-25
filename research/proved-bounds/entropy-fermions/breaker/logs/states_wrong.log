@@ -1,0 +1,2 @@
+small/tj5 two sites of Q exchanged fits N=4+3 random state 0: E/V -0.1136585221  tr K rho - E/V -6.0e-04 (X terms -6.0e-04)  tr rho 1.000000000  least single sum inf  S(c|A) 0.99670, spin averaged 1.04423  tr K rho - mu n - T S = -1.613823 >= nan: ok   floor nan   (0 s)
+small/tj5 signs of the reordering left out fits N=4+3 random state 0: E/V -0.1136585221  tr K rho - E/V -2.9e-04 (X terms -2.9e-04)  tr rho 1.000000000  least single sum inf  S(c|A) 0.99670, spin averaged 1.04423  tr K rho - mu n - T S = -1.613514 >= nan: ok   floor nan   (0 s)

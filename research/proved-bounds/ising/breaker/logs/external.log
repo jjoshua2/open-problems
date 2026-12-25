@@ -1,0 +1,9 @@
+open 4x4, benchmark exact - mine: {'2': -7.1e-15, '3': 1.4e-14, '3.5': -1.1e-13}
+h = 3: torus 4x4 -3.2155081 <= 6x6 (benchmark, exact) -3.2009085; floor of the 8x8 certificate -3.20233672 below the 6x6 value by 0.0014282
+chain h 0.5: E(P)/P grows with P = 4..40: True  P=4 -1.067890 P=40 -1.063544 infinite -1.063544
+chain h 1.0: E(P)/P grows with P = 4..40: True  P=4 -1.306563 P=40 -1.273567 infinite -1.273240
+chain h 2.0: E(P)/P grows with P = 4..40: True  P=4 -2.135779 P=40 -2.127089 infinite -2.127089
+open 12x12 h 2.5: formula -2.755951  best energy (VMC) -2.747655  gap 0.302% ok
+open 12x12 h 3: formula -3.178184  best energy (VMC) -3.173902  gap 0.135% ok
+open 12x12 h 3.5: formula -3.645014  best energy (VMC) -3.642480  gap 0.070% ok
+open 12x12 h 4: formula -4.123042  best energy (VMC) -4.121798  gap 0.030% ok

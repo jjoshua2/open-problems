@@ -1,0 +1,21 @@
+tj04_box8 ['tj', '2/5'] T 0.06705 mu 1.7701 sites 8
+  set up: 2 symmetries, 25 multiplets, largest 280, asymmetry 3.3e-16 (0 s)
+tj04_box8: with L from /tmp/ef_ref/L/tj04_box8_L.npz: -2.2714979938   floor at n0: -0.7226604938
+tj035 ['tj', '7/20'] T 0.06152 mu 2.0278 sites 8
+  set up: 2 symmetries, 25 multiplets, largest 280, asymmetry 3.3e-16 (0 s)
+tj035: with L from /tmp/ef_ref/L/tj035_L.npz: -2.4580733027   floor at n0: -0.5992566360
+tj033 ['tj', '1/3'] T 0.0672 mu 2.23 sites 8
+  set up: 2 symmetries, 25 multiplets, largest 280, asymmetry 3.3e-16 (0 s)
+tj033: with L from /tmp/ef_ref/L/tj033_L.npz: -2.6332523988   floor at n0: -0.4380961488
+chain_U8 ['chain', '8'] T 0.05502 mu 1.2485 sites 7
+  set up: 2 symmetries, 36 multiplets, largest 784, asymmetry 5.7e-16 (1 s)
+chain_U8: with L from /tmp/ef_ref/L/chain_U8_L.npz: -1.6267512597   floor at n0: -0.5863345930
+U15_7 ['hubbard', '15', '0'] T 0.06989 mu 2.2612 sites 7
+  set up: 2 symmetries, 36 multiplets, largest 784, asymmetry 1.4e-15 (1 s)
+U15_7: with L from /tmp/ef_ref/L/U15_7_L.npz: -2.6673098665   floor at n0: -0.7829765331
+U8_tm03_7 ['hubbard', '8', '-3/10'] T 0.1022 mu 1.5574 sites 7
+  set up: 2 symmetries, 36 multiplets, largest 784, asymmetry 6.7e-16 (1 s)
+U8_tm03_7: with L from /tmp/ef_ref/L/U8_tm03_7_L.npz: -2.2626568768   floor at n0: -0.8999318768
+U12_tp025_7 ['hubbard', '12', '1/4'] T 0.1098 mu 2.8596 sites 7
+  set up: 2 symmetries, 36 multiplets, largest 784, asymmetry 1.1e-15 (1 s)
+U12_tp025_7: with L from /tmp/ef_ref/L/U12_tp025_7_L.npz: -3.3060447563   floor at n0: -0.8038947563

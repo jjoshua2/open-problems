@@ -1,0 +1,24 @@
+cell 4x4 P 1+1 state: level 0 of H(U=3.3, t'=0.17), E/V -0.575538885, degeneracy 1, spins [0.0], components 1
+   box4_U8_n0875    energy -0.4811936673 certificate side -0.4811936673 difference +4.44e-16  (sum of block terms 1.8115, smallest +0.0e+00, stationarity +3.2e-04, floor -2.2930)
+   box4_U8_n1       energy -0.4811936673 certificate side -0.4811936673 difference +5.55e-15  (sum of block terms 3.2222, smallest +0.0e+00, stationarity +4.1e-04, floor -3.7038)
+   time 2s
+cell 4x4 P 2+1 state: level 0 of H(U=3.3, t'=0.17), E/V -0.691397060, degeneracy 4, spins [0.5], components 8
+   box4_U8_n0875    energy -0.5883340377 certificate side -0.5883340377 difference -1.11e-15  (sum of block terms 1.5886, smallest +1.6e-07, stationarity +6.5e-04, floor -2.1776)
+   box4_U8_n1       energy -0.5883340377 certificate side -0.5883340377 difference +2.44e-15  (sum of block terms 2.8932, smallest +1.4e-07, stationarity +7.5e-04, floor -3.4823)
+   time 31s
+cell 4x4 PA 2+1 state: level 0 of H(U=3.3, t'=0.17), E/V -0.711803041, degeneracy 2, spins [0.5], components 4
+   box4_U8_n0875    energy -0.6038195880 certificate side -0.6038195880 difference -5.88e-15  (sum of block terms 1.5732, smallest +1.6e-07, stationarity +6.4e-04, floor -2.1776)
+   box4_U8_n1       energy -0.6038195880 certificate side -0.6038195880 difference -1.80e-11  (sum of block terms 2.8777, smallest +1.4e-07, stationarity +7.5e-04, floor -3.4823)
+   time 12s
+cell 4x4 P 2+2 state: level 0 of H(U=8.0, t'=0.0), E/V -0.707593571, degeneracy 3, spins [0.0], components 3
+   box4_U8_n0875    energy -0.7075935708 certificate side -0.7075935708 difference -1.52e-14  (sum of block terms 1.3546, smallest +3.1e-07, stationarity -1.5e-20, floor -2.0622)
+   box4_U8_n1       energy -0.7075935708 certificate side -0.7075935708 difference -1.48e-14  (sum of block terms 2.5531, smallest +2.7e-07, stationarity +2.1e-19, floor -3.2607)
+   time 36s
+cell 4x4 PA 2+2 state: level 0 of H(U=8.0, t'=0.0), E/V -0.794343583, degeneracy 1, spins [0.0], components 1
+   box4_U8_n0875    energy -0.7943435833 certificate side -0.7943435833 difference +7.66e-15  (sum of block terms 1.2679, smallest +3.3e-07, stationarity +4.9e-19, floor -2.0622)
+   box4_U8_n1       energy -0.7943435833 certificate side -0.7943435832 difference -2.74e-11  (sum of block terms 2.4663, smallest +2.9e-07, stationarity +7.3e-19, floor -3.2607)
+   time 14s
+cell 4x5 PA 2+1 state: level 0 of H(U=5.0, t'=-0.3), E/V -0.386541770, degeneracy 2, spins [0.5], components 4
+   box4_U8_n0875    energy -0.5233795749 certificate side -0.5233795749 difference -4.88e-15  (sum of block terms 1.7236, smallest +8.0e-08, stationarity -8.8e-05, floor -2.2469)
+   box4_U8_n1       energy -0.5233795749 certificate side -0.5233795748 difference -9.98e-12  (sum of block terms 3.0920, smallest +6.9e-08, stationarity -1.9e-04, floor -3.6152)
+   time 26s

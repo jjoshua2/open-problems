@@ -1,0 +1,160 @@
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2              printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-12x16_192_P_84_8                       printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2              printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-14x16_224_P_98_8                       printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-16x32_512_P_224_8                      printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2             printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-4x12_48_P_21_8                         printed -0.908293 mine -0.90829285 slack 1.5e-07 author: box4_U8_n0875 | mine: 1.000 box4_U8_n0875
+Hubbard/rectangular-4x16_64_P_28_8                         printed -0.908293 mine -0.90829285 slack 1.5e-07 author: box4_U8_n0875 | mine: 1.000 box4_U8_n0875
+Hubbard/rectangular-4x24_96_P_40_4                         printed -1.296707 mine -1.29670660 slack 4.0e-07 author: box4_U8_n0875 + free | mine: 0.500 box4_U8_n0875 + 0.500 free
+Hubbard/rectangular-4x8_32_P_14_8                          printed -0.908293 mine -0.90829285 slack 1.5e-07 author: box4_U8_n0875 | mine: 1.000 box4_U8_n0875
+Hubbard/rectangular-6x16_96_P_42_8                         printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-6x32_192_P_84_8                        printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1             printed -0.784948 mine -0.78494754 slack 4.6e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.800 U12_n0875 + 0.200 U12_tm05_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2             printed -0.798608 mine -0.79860734 slack 6.6e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.600 U12_n0875 + 0.400 U12_tm05_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3             printed -0.812268 mine -0.81226715 slack 8.5e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.400 U12_n0875 + 0.600 U12_tm05_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35            printed -0.819098 mine -0.81909705 slack 9.5e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.300 U12_n0875 + 0.700 U12_tm05_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4             printed -0.825927 mine -0.82592695 slack 4.9e-08 author: U12_n0875 + U12_tm05_n0875 | mine: 0.200 U12_n0875 + 0.800 U12_tm05_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45            printed -0.832757 mine -0.83275685 slack 1.5e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.100 U12_n0875 + 0.900 U12_tm05_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5             printed -0.839587 mine -0.83958675 slack 2.5e-07 author: U12_tm05_n0875 | mine: 1.000 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_120_8                       printed -0.966849 mine -0.96684869 slack 3.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-6x48_288_P_126_12                      printed -0.771288 mine -0.77128774 slack 2.6e-07 author: U12_n0875 | mine: 1.000 U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1             printed -0.784948 mine -0.78494754 slack 4.6e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.800 U12_n0875 + 0.200 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2             printed -0.798608 mine -0.79860734 slack 6.6e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.600 U12_n0875 + 0.400 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3             printed -0.812268 mine -0.81226715 slack 8.5e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.400 U12_n0875 + 0.600 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35            printed -0.819098 mine -0.81909705 slack 9.5e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.300 U12_n0875 + 0.700 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4             printed -0.825927 mine -0.82592695 slack 4.9e-08 author: U12_n0875 + U12_tm05_n0875 | mine: 0.200 U12_n0875 + 0.800 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45            printed -0.832757 mine -0.83275685 slack 1.5e-07 author: U12_n0875 + U12_tm05_n0875 | mine: 0.100 U12_n0875 + 0.900 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5             printed -0.839587 mine -0.83958675 slack 2.5e-07 author: U12_tm05_n0875 | mine: 1.000 U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05             printed -0.779857 mine -0.77985599 slack 1.0e-06 author: U12_n0875 + U12_tp025_n0875 | mine: 0.800 U12_n0875 + 0.200 U12_tp025_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1              printed -0.788425 mine -0.78842423 slack 7.7e-07 author: U12_n0875 + U12_tp025_n0875 | mine: 0.600 U12_n0875 + 0.400 U12_tp025_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15             printed -0.796993 mine -0.79699248 slack 5.2e-07 author: U12_n0875 + U12_tp025_n0875 | mine: 0.400 U12_n0875 + 0.600 U12_tp025_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2              printed -0.805561 mine -0.80556073 slack 2.7e-07 author: U12_n0875 + U12_tp025_n0875 | mine: 0.200 U12_n0875 + 0.800 U12_tp025_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25             printed -0.814130 mine -0.81412898 slack 1.0e-06 author: U12_tp025_n0875 | mine: 1.000 U12_tp025_n0875
+Hubbard/rectangular-6x48_288_P_126_8                       printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-6x48_288_P_132_8                       printed -0.814304 mine -0.81430349 slack 5.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-6x64_384_P_168_8                       printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2                printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2                printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x16_128_P_56_8                        printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2               printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2               printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2               printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x24_192_P_84_8                        printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2               printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x32_256_P_112_8                       printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2              printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/rectangular-8x48_384_P_176_8                       printed -0.814304 mine -0.81430349 slack 5.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_100_PA_50_2                                 printed -1.287903 mine -1.28790226 slack 7.4e-07 author: U2_n1 | mine: 1.000 U2_n1
+Hubbard/square_100_PA_50_4                                 printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_100_PA_50_6                                 printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_100_PA_50_8                                 printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_100_P_40_4                                  printed -1.244362 mine -1.24436186 slack 1.4e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_100_P_50_2                                  printed -1.280648 mine -1.28064764 slack 3.6e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_100_P_50_4                                  printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_100_P_50_6                                  printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_100_P_50_8                                  printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_1024_P_448_8                                printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_1024_P_448_8_t12_-0.2                       printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/square_144_PA_72_2                                 printed -1.287903 mine -1.28790226 slack 7.4e-07 author: U2_n1 | mine: 1.000 U2_n1
+Hubbard/square_144_PA_72_4                                 printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_144_PA_72_6                                 printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_144_PA_72_8                                 printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_144_P_58_4                                  printed -1.238169 mine -1.23816866 slack 3.4e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_144_P_60_10                                 printed -0.914710 mine -0.91470985 slack 1.5e-07 author: U12_n0875 + U8_n0875 | mine: 0.500 U8_n0875 + 0.500 U12_n0875
+Hubbard/square_144_P_60_15                                 printed -0.862572 mine -0.86257101 slack 9.9e-07 author: U12_n0875 | mine: 1.000 U12_n0875
+Hubbard/square_144_P_60_2                                  printed -1.403308 mine -1.40330743 slack 5.7e-07 author: U4_n0875 + free | mine: 0.500 U4_n0875 + 0.500 free
+Hubbard/square_144_P_60_4                                  printed -1.207203 mine -1.20720268 slack 3.2e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_144_P_60_6                                  printed -1.087026 mine -1.08702569 slack 3.1e-07 author: U4_n0875 + U8_n0875 | mine: 0.500 U8_n0875 + 0.500 U4_n0875
+Hubbard/square_144_P_63_-2                                 printed -2.159444 mine -2.15944361 slack 3.9e-07 author: particle-hole U4_n1 + free | mine: particle-hole: 0.500 U4_n1 + 0.500 free
+Hubbard/square_144_P_63_-8                                 printed -4.086802 mine -4.08680125 slack 7.5e-07 author: particle-hole U8_n1 | mine: particle-hole: 1.000 U8_n1
+Hubbard/square_144_P_63_8                                  printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_144_P_63_8_t12_-0.2                         printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/square_144_P_72_2                                  printed -1.284444 mine -1.28444361 slack 3.9e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_144_P_72_4                                  printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_144_P_72_6                                  printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_144_P_72_8                                  printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_16_PA_8_2                                   printed -1.430735 mine -1.43073485 slack 1.5e-07 author: box4_U8_n1 + free | mine: 0.250 box4_U8_n1 + 0.750 free
+Hubbard/square_16_PA_8_4                                   printed -1.154363 mine -1.15436292 slack 7.7e-08 author: box4_U8_n1 + free | mine: 0.500 box4_U8_n1 + 0.500 free
+Hubbard/square_16_PA_8_6                                   printed -0.877992 mine -0.87799099 slack 1.0e-06 author: box4_U8_n1 + free | mine: 0.750 box4_U8_n1 + 0.250 free
+Hubbard/square_16_PA_8_8                                   printed -0.601620 mine -0.60161906 slack 9.4e-07 author: box4_U8_n1 | mine: 1.000 box4_U8_n1
+Hubbard/square_16_P_5_8                                    printed -1.369868 mine -1.36986702 slack 9.8e-07 author: box4_U8_n0875 | mine: 1.000 box4_U8_n0875
+Hubbard/square_16_P_7_8                                    printed -0.908293 mine -0.90829285 slack 1.5e-07 author: box4_U8_n0875 | mine: 1.000 box4_U8_n0875
+Hubbard/square_16_P_8_2                                    printed -1.275405 mine -1.27540477 slack 2.3e-07 author: box4_U8_n1 + free | mine: 0.250 box4_U8_n1 + 0.750 free
+Hubbard/square_16_P_8_4                                    printed -1.050810 mine -1.05080953 slack 4.7e-07 author: box4_U8_n1 + free | mine: 0.500 box4_U8_n1 + 0.500 free
+Hubbard/square_16_P_8_6                                    printed -0.826215 mine -0.82621430 slack 7.0e-07 author: box4_U8_n1 + free | mine: 0.750 box4_U8_n1 + 0.250 free
+Hubbard/square_16_P_8_8                                    printed -0.601620 mine -0.60161906 slack 9.4e-07 author: box4_U8_n1 | mine: 1.000 box4_U8_n1
+Hubbard/square_196_PA_98_2                                 printed -1.296857 mine -1.29685618 slack 8.2e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_196_PA_98_4                                 printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_196_PA_98_6                                 printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_196_PA_98_8                                 printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_196_P_98_2                                  printed -1.286782 mine -1.28678164 slack 3.6e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_196_P_98_4                                  printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_196_P_98_6                                  printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_196_P_98_8                                  printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_256_PA_107_8                                printed -0.962082 mine -0.96208165 slack 3.5e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_PA_128_2                                printed -1.287903 mine -1.28790226 slack 7.4e-07 author: U2_n1 | mine: 1.000 U2_n1
+Hubbard/square_256_PA_128_4                                printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_256_PA_128_6                                printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_256_PA_128_8                                printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_256_P_106_8                                 printed -0.976383 mine -0.97638277 slack 2.3e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_108_8                                 printed -0.947781 mine -0.94778054 slack 4.6e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_109_8                                 printed -0.933480 mine -0.93347943 slack 5.7e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_110_8                                 printed -0.919179 mine -0.91917832 slack 6.8e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_111_8                                 printed -0.904878 mine -0.90487720 slack 8.0e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_112_-4                                printed -2.715754 mine -2.71575353 slack 4.7e-07 author: particle-hole U4_n1 | mine: particle-hole: 1.000 U4_n1
+Hubbard/square_256_P_112_-8                                printed -4.086802 mine -4.08680125 slack 7.5e-07 author: particle-hole U8_n1 | mine: particle-hole: 1.000 U8_n1
+Hubbard/square_256_P_112_4                                 printed -1.160754 mine -1.16075371 slack 2.9e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_256_P_112_6                                 printed -1.025665 mine -1.02566490 slack 1.0e-07 author: U4_n0875 + U8_n0875 | mine: 0.500 U8_n0875 + 0.500 U4_n0875
+Hubbard/square_256_P_112_8                                 printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_112_8_t12_-0.1                        printed -0.887674 mine -0.88767359 slack 4.1e-07 author: U8_n0875 + U8_tm02_n0875 | mine: 0.500 U8_n0875 + 0.500 U8_tm02_n0875
+Hubbard/square_256_P_112_8_t12_-0.2                        printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/square_256_P_112_8_t12_-0.3                        printed -0.951925 mine -0.95192469 slack 3.1e-07 author: U12_tm05_n0875 + U8_tm02_n0875 + free | mine: 0.667 U8_tm02_n0875 + 0.222 U12_tm05_n0875 + 0.111 free
+Hubbard/square_256_P_113_8                                 printed -0.876276 mine -0.87627498 slack 1.0e-06 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_114_4                                 printed -1.143336 mine -1.14333534 slack 6.6e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_256_P_114_6                                 printed -1.002655 mine -1.00265460 slack 4.0e-07 author: U4_n0875 + U8_n0875 | mine: 0.500 U8_n0875 + 0.500 U4_n0875
+Hubbard/square_256_P_114_8                                 printed -0.861974 mine -0.86197386 slack 1.4e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_115_8                                 printed -0.847673 mine -0.84767275 slack 2.5e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_116_8                                 printed -0.833372 mine -0.83337164 slack 3.6e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_117_8                                 printed -0.819071 mine -0.81907052 slack 4.8e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_118_8                                 printed -0.804770 mine -0.80476941 slack 5.9e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_120_8                                 printed -0.776168 mine -0.77616719 slack 8.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_256_P_128_-4                                printed -2.965754 mine -2.96575353 slack 4.7e-07 author: particle-hole U4_n1 | mine: particle-hole: 1.000 U4_n1
+Hubbard/square_256_P_128_-8                                printed -4.586802 mine -4.58680125 slack 7.5e-07 author: particle-hole U8_n1 | mine: particle-hole: 1.000 U8_n1
+Hubbard/square_256_P_128_2                                 printed -1.288319 mine -1.28831872 slack 2.8e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_256_P_128_4                                 printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_256_P_128_6                                 printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_256_P_128_8                                 printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_36_PA_18_2                                  printed -1.287903 mine -1.28790226 slack 7.4e-07 author: U2_n1 | mine: 1.000 U2_n1
+Hubbard/square_36_PA_18_4                                  printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_36_PA_18_6                                  printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_36_PA_18_8                                  printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_36_P_18_2                                   printed -1.260655 mine -1.26065454 slack 4.6e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_36_P_18_4                                   printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_36_P_18_6                                   printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_36_P_18_8                                   printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_400_P_175_8_t12_-0.2                        printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/square_576_P_252_8_t12_-0.2                        printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/square_64_PA_32_2                                  printed -1.287903 mine -1.28790226 slack 7.4e-07 author: U2_n1 | mine: 1.000 U2_n1
+Hubbard/square_64_PA_32_4                                  printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_64_PA_32_6                                  printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_64_PA_32_8                                  printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+Hubbard/square_64_P_14_4                                   printed -1.199525 mine -1.19952426 slack 7.4e-07 author: free | mine: 0.556 free + 0.444 free
+Hubbard/square_64_P_22_4                                   printed -1.369775 mine -1.36977409 slack 9.1e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_64_P_25_-4                                  printed -2.528254 mine -2.52825353 slack 4.7e-07 author: particle-hole U4_n1 | mine: particle-hole: 1.000 U4_n1
+Hubbard/square_64_P_25_-8                                  printed -3.711802 mine -3.71180125 slack 7.5e-07 author: particle-hole U8_n1 | mine: particle-hole: 1.000 U8_n1
+Hubbard/square_64_P_25_4                                   printed -1.265264 mine -1.26526390 slack 1.0e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_64_P_25_8                                   printed -1.062190 mine -1.06218945 slack 5.5e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_64_P_28_-2                                  printed -2.148931 mine -2.14893016 slack 8.4e-07 author: particle-hole U4_n1 + free | mine: particle-hole: 0.500 U4_n1 + 0.500 free
+Hubbard/square_64_P_28_-4                                  printed -2.715754 mine -2.71575353 slack 4.7e-07 author: particle-hole U4_n1 | mine: particle-hole: 1.000 U4_n1
+Hubbard/square_64_P_28_-8                                  printed -4.086802 mine -4.08680125 slack 7.5e-07 author: particle-hole U8_n1 | mine: particle-hole: 1.000 U8_n1
+Hubbard/square_64_P_28_4                                   printed -1.160754 mine -1.16075371 slack 2.9e-07 author: U4_n0875 | mine: 1.000 U4_n0875
+Hubbard/square_64_P_28_8                                   printed -0.890577 mine -0.89057609 slack 9.1e-07 author: U8_n0875 | mine: 1.000 U8_n0875
+Hubbard/square_64_P_28_8_t12_-0.2                          printed -0.884772 mine -0.88477109 slack 9.1e-07 author: U8_tm02_n0875 | mine: 1.000 U8_tm02_n0875
+Hubbard/square_64_P_32_-4                                  printed -2.965754 mine -2.96575353 slack 4.7e-07 author: particle-hole U4_n1 | mine: particle-hole: 1.000 U4_n1
+Hubbard/square_64_P_32_-8                                  printed -4.586802 mine -4.58680125 slack 7.5e-07 author: particle-hole U8_n1 | mine: particle-hole: 1.000 U8_n1
+Hubbard/square_64_P_32_2                                   printed -1.273931 mine -1.27393016 slack 8.4e-07 author: U4_n1 + free | mine: 0.500 U4_n1 + 0.500 free
+Hubbard/square_64_P_32_4                                   printed -0.965754 mine -0.96575353 slack 4.7e-07 author: U4_n1 | mine: 1.000 U4_n1
+Hubbard/square_64_P_32_6                                   printed -0.734237 mine -0.73423628 slack 7.2e-07 author: U6_n1 | mine: 1.000 U6_n1
+Hubbard/square_64_P_32_8                                   printed -0.586802 mine -0.58680125 slack 7.5e-07 author: U8_n1 | mine: 1.000 U8_n1
+159 rows, 145 marked better, 0 with a flag; slack between 4.853856727660144e-08 and 1.0234133963615832e-06

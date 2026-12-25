@@ -1,0 +1,9 @@
+block kind 0: 209 operators, 153437 classes, 2405447 terms
+block kind 0: 47 operators, 18310 classes, 60898 terms
+block kind 0: 40 operators, 16356 classes, 32156 terms
+block kind 1: 44 operators, 17393 classes, 249624 terms
+J2_1-2 J2 = 1/2 cell 16 x 16: floor -0.5101171 (1 s)
+
+real	0m29.295s
+user	0m22.998s
+sys	0m0.801s

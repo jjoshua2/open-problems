@@ -1,0 +1,18 @@
+Fri Dec 25 02:26:23 UTC 2026
+stored matrices: largest entry 3.87
+square10 J2 = 0: author's floor -0.675021429 (np.float64(-0.6750214285165472)) {'value': np.float64(-0.6749228400179801), 'mismatch': np.float64(9.847142471285798e-05), 'positivity': np.float64(3.307236046254019e-09), 'rounding': np.float64(1.5276599645022385e-08)}
+block 0 kind 0 operators 220 {0: 1, 1: 51, 2: 66, 10: 102} momenta 21 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 2.8e-17
+block 1 kind 0 operators 59 {9: 3, 3: 1, 4: 51, 5: 4} momenta 21 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 8.7e-19
+block 2 kind 0 operators 51 {6: 51} momenta 21 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 1.7e-20
+block 3 kind 1 operators 55 {4: 51, 5: 4} momenta 21 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 3.3e-19
+written 62 equalities
+Fri Dec 25 02:29:51 UTC 2026
+cell 10 x 10 block 0 kind 0: 220 operators, 2431000 entries, strings so far 41902000
+cell 10 x 10 block 1 kind 0: 59 operators, 176600 entries, strings so far 44043200
+cell 10 x 10 block 2 kind 0: 51 operators, 132600 entries, strings so far 44573600
+cell 10 x 10 block 3 kind 1: 55 operators, 154000 entries, strings so far 96989600
+cell 10 x 10: 375556 moments (156765 of four pairs), strings 97021496
+-R_0 -0.67492284001797956929  sum|R|(<=3 pairs) 9.84714246036e-05  sum|R|(4 pairs) 2.10977054041e-14  largest |R| 4.91193e-05  largest partial mass 2^2.44
+floor(in units of escale: multiply by 1) -0.67502131144317386734
+FLOOR -0.675021311443174   FLOOR without the remainder -0.674922840017980
+Fri Dec 25 02:30:42 UTC 2026

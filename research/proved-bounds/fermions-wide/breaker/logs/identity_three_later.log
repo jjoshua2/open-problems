@@ -1,0 +1,24 @@
+changed entry ('h', 171, 136, [1, -1], 0.0027088292288340735) operators in blocks [('h', 212), ('h+', 212), ('q', 30), ('q+', 30), ('P', 27), ('P+', 27), ('T', 22), ('T+', 22), ('n0', 68), ('n1', 61), ('n2', 4)]
+largest box of a stationarity operator and one bond: 5
+786 stationarity operators, 2125 linear terms, written after 4s
+block 0: 1847870 entries so far, 13659754 words, 23326 classes
+block 1: 3695740 entries so far, 28139438 words, 23391 classes
+block 2: 3742102 entries so far, 28186658 words, 23391 classes
+block 3: 3788464 entries so far, 28236462 words, 23391 classes
+block 4: 3809421 entries so far, 28303189 words, 24407 classes
+block 5: 3830378 entries so far, 28377419 words, 24407 classes
+block 6: 3844264 entries so far, 28391229 words, 24407 classes
+block 7: 3858150 entries so far, 28406949 words, 24407 classes
+block 8: 4038504 entries so far, 30030481 words, 28449 classes
+block 9: 4185003 entries so far, 30281455 words, 28449 classes
+block 10: 4185485 entries so far, 30282005 words, 28449 classes
+entries 4185485 words 30307202 classes 28450 moments 140779 largest box 5 most unpaired spins 10 classes by pairs 206 4145 11371 8390 3945 393
+certificate 0 constant -225149333549996444614521536 left 203818624614400 largest 1086707466240 nonzero 15818   (units of 2^-88: constant -0.727496732975750 left 6.585735e-13 largest 3.511e-15)
+certificate 1 constant -266061671288758354188457152 left 213987566813184 largest 4419129180160 nonzero 15893   (units of 2^-88: constant -0.859691625912177 left 6.914311e-13 largest 1.428e-14)
+certificate 2 constant -244355084827611746463558080 left 217554873221120 largest 2040820400128 nonzero 17059   (units of 2^-88: constant -0.789553862297465 left 7.029577e-13 largest 6.594e-15)
+certificate 3 constant -225149333549996444614521536 left 15928701426045812736 largest 3353368135943061504 nonzero 15818   (units of 2^-88: constant -0.727496732975750 left 5.146841e-08 largest 1.084e-08)
+mid_U6_n1              constant -0.727496732976 left 6.586e-13 author's value -0.727496733106  constant - left - tolerance - author's value = +1.30e-10
+mid_U8_tm03_n0875      constant -0.859691625912 left 6.914e-13 author's value -0.859691626040  constant - left - tolerance - author's value = +1.27e-10
+mid_U10_n0875          constant -0.789553862297 left 7.030e-13 author's value -0.789553862430  constant - left - tolerance - author's value = +1.31e-10
+changed                constant -0.727496732976 left 5.147e-08 author's value -0.727496733106  constant - left - tolerance - author's value = -5.13e-08
+time 36s

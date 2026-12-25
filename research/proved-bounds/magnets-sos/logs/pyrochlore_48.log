@@ -1,0 +1,10 @@
+511330 moments reduced to 62191, 17 equalities
+pyrochlore_48 blocks [248, 133, 100, 132] momenta 6 set up in 94 s
+   100      43s energy -0.2204129 dual -0.0638950 step 1.99e-01 primal 2.2e-03 dual 8.3e-01 rho 3.0e-02 rejected 0
+   200      85s energy -0.3146126 dual -0.1508873 step 1.41e-01 primal 1.1e-03 dual 6.0e-01 rho 3.0e-02 rejected 0
+   100      45s energy -0.4635709 dual -0.2834261 step 2.84e-01 primal 1.4e-03 dual 3.3e-01 rho 1.0e-02 rejected 0
+   150      66s energy -0.5007979 dual -0.3403970 step 2.31e-01 primal 1.0e-03 dual 2.6e-01 rho 1.0e-02 rejected 0
+   100      47s energy -0.5322772 dual -0.5325731 step 1.73e-01 primal 6.7e-04 dual 1.6e-02 rho 3.0e-03 rejected 0
+   100      57s energy -0.5322466 dual -0.5289010 step 1.20e-01 primal 4.6e-04 dual 2.3e-03 rho 1.0e-03 rejected 0
+   150      88s energy -0.5345865 dual -0.5303800 step 8.74e-02 primal 3.3e-04 dual 2.1e-03 rho 1.0e-03 rejected 0
+polished on the search momenta: value -0.5321261826269337 floor -0.5321261853349244 411 s

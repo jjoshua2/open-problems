@@ -1,0 +1,8 @@
+8x8pp 3.05 [187, 232, 18, 51] 316027 moments, 268700 variables, set up in 48 s
+    40      33s energy -3.2492320 dual -3.2375108 floor -9.7941617 step 4.61e-01 primal 5.4e-03 dual 9.4e-03 rho 1.0e-03 rejected 0
+    80      65s energy -3.2480434 dual -3.2408284 floor -6.1131313 step 2.25e-01 primal 2.1e-03 dual 4.1e-03 rho 1.0e-03 rejected 0
+   100      73s energy -3.2477362 dual -3.2461620 floor -3.3140147 step 1.39e-01 primal 1.0e-03 dual 2.2e-04 rho 3.0e-04 rejected 0
+   200     214s energy -3.2471146 dual -3.2455397 floor -3.2908653 step 9.93e-02 primal 7.6e-04 dual 1.4e-04 rho 3.0e-04 rejected 0
+search took 328 s
+polish 50 floor -3.2509414961042027 361 s
+polish 100 floor -3.248183054912075 440 s

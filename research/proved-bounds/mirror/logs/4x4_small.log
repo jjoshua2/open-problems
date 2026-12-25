@@ -1,0 +1,34 @@
+   rho 0.03 energy -0.530115 dual -0.516819 17 s
+   rho 0.01 energy -0.534189 dual -0.533924 33 s
+   rho 0.003 energy -0.534232 dual -0.534094 49 s
+   rho 0.001 energy -0.534229 dual -0.534099 65 s
+4 1/2 none -0.528620209462
+  source 0 kind 0 spins [0, 2] n 14 least -0.0187 largest 3.579 below -1e-3: 2 weighted negative sum -0.0109
+  source 0 kind 0 spins [1, 10] n 14 least -0.1135 largest 4.683 below -1e-3: 3 weighted negative sum -0.0862
+  source 1 kind 0 spins [5] n 4 least 0.1443 largest 1.974 below -1e-3: 0 weighted negative sum 0.0000
+  source 1 kind 0 spins [3, 4, 9] n 12 least -0.7028 largest 22.071 below -1e-3: 4 weighted negative sum -0.3092
+  source 2 kind 0 spins [6] n 8 least -0.0000 largest 1.159 below -1e-3: 0 weighted negative sum -0.0000
+  source 3 kind 1 spins [5] n 4 least 2.2410 largest 11.439 below -1e-3: 0 weighted negative sum 0.0000
+  source 3 kind 1 spins [4] n 8 least 0.0000 largest 8.458 below -1e-3: 0 weighted negative sum 0.0000
+   rho 0.03 energy -0.530479 dual -0.517385 90 s
+   rho 0.01 energy -0.534110 dual -0.533578 118 s
+   rho 0.003 energy -0.534211 dual -0.534084 147 s
+   rho 0.001 energy -0.534217 dual -0.534093 176 s
+4 1/2 all -0.528620209462 176 s
+   rho 0.03 energy -0.705978 dual -0.676703 18 s
+   rho 0.01 energy -0.704939 dual -0.702990 37 s
+   rho 0.003 energy -0.704686 dual -0.703680 55 s
+   rho 0.001 energy -0.704662 dual -0.703758 76 s
+4 0 none -0.701780200527
+  source 0 kind 0 spins [0, 2] n 14 least -0.0345 largest 10.771 below -1e-3: 4 weighted negative sum -0.0236
+  source 0 kind 0 spins [1, 10] n 14 least -0.0183 largest 4.287 below -1e-3: 3 weighted negative sum -0.0146
+  source 1 kind 0 spins [5] n 4 least 0.0312 largest 0.540 below -1e-3: 0 weighted negative sum 0.0000
+  source 1 kind 0 spins [3, 4, 9] n 12 least -0.2354 largest 21.914 below -1e-3: 4 weighted negative sum -0.1404
+  source 2 kind 0 spins [6] n 8 least -0.0000 largest 3.017 below -1e-3: 0 weighted negative sum -0.0000
+  source 3 kind 1 spins [5] n 4 least 1.1264 largest 6.208 below -1e-3: 0 weighted negative sum 0.0000
+  source 3 kind 1 spins [4] n 8 least -0.0000 largest 7.196 below -1e-3: 0 weighted negative sum -0.0000
+   rho 0.03 energy -0.705083 dual -0.639113 113 s
+   rho 0.01 energy -0.704864 dual -0.703618 145 s
+   rho 0.003 energy -0.704799 dual -0.703627 183 s
+   rho 0.001 energy -0.704719 dual -0.703761 219 s
+4 0 all -0.701780200527 219 s

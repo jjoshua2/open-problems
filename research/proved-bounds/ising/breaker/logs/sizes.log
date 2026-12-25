@@ -1,0 +1,4 @@
+means 24000 above the bound 0  largest ratio {'n only': np.float64(1.0), 'only + or only -': np.float64(0.946), 'both + and -': np.float64(0.767), 'flip and n': np.float64(0.978)}
+h 2.5: <n> in the 4x4 torus 0.14679 (exact)  <=  bound 0.30595 (the same two energies as in the certificate)
+h 3.0: <n> in the 4x4 torus 0.06738 (exact)  <=  bound 0.17732 (the same two energies as in the certificate)
+h 3.05: <n> in the 4x4 torus 0.06245 (exact)  <=  bound 0.16597 (the same two energies as in the certificate)

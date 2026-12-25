@@ -1,0 +1,16 @@
+[188, 27, 19, 23] 36177 88
+none rho 0.03 energy -0.443780 dual -0.362855 290 s
+none rho 0.01 energy -0.506312 dual -0.496717 684 s
+none rho 0.003 energy -0.509770 dual -0.508682 1133 s
+none rho 0.001 energy -0.509631 dual -0.509133 1581 s
+   before source 0 kind 0 odd 1.7320508075688772 n 111 least -0.5618 largest 15.56 negative 105 sum -1.4553
+   before source 0 kind 0 odd 2.449489742783178 n 183 least -0.9044 largest 6.64 negative 254 sum -8.8906
+   before source 1 kind 0 odd 2.449489742783178 n 8 least -0.0782 largest 0.64 negative 7 sum -0.0720
+   before source 1 kind 0 odd 3.0 n 34 least -0.9971 largest 44.79 negative 42 sum -2.4545
+   before source 2 kind 0 odd 1.4142135623730951 n 27 least -0.2566 largest 1.88 negative 27 sum -0.4667
+   before source 3 kind 1 odd 2.449489742783178 n 8 least 0.2599 largest 1.56 negative 0 sum 0.0000
+   before source 3 kind 1 odd 1.7320508075688772 n 27 least -0.1003 largest 6.06 negative 1 sum -0.0167
+with rho 0.003 energy -0.509374 dual -0.508877 2077 s
+with rho 0.001 energy -0.509313 dual -0.508886 2589 s
+none, continued: rho 0.003 energy -0.509518 dual -0.509097 239 s
+none, continued: rho 0.001 energy -0.509474 dual -0.509090 454 s

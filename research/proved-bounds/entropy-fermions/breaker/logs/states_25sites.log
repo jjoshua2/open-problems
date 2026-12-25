@@ -1,0 +1,2 @@
+tj04 25 sites fits N=22+1 ground state (3-fold here), mixture: E/V -0.3245724509  tr K rho - E/V +0.0e+00 (X terms +2.4e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.12398, spin averaged 0.21327  tr K rho - mu n - T S = -1.930513 >= -2.228114: ok   floor -0.631178   (53 s)
+tj04 25 sites fits N=22+1 one ground state: E/V -0.3245724509  tr K rho - E/V -5.6e-17 (X terms -4.8e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.12398, spin averaged 0.21327  tr K rho - mu n - T S = -1.930513 >= -2.228114: ok   floor -0.631178   (100 s)

@@ -1,0 +1,10 @@
+h 3 state 0 (3x3 patch, 28 configurations): E/N -2.625513  forms 0.23909 0.31727 -0.000186 -0.009546  stationarity +2.98e-02  rest -3.201952  MISS 1.8e-14   9s
+  control, block 0, entry (O_1, O_1) of X + 1e-4: -6.2e-06
+  control, block 1, entry (O_1, O_1) of X + 1e-4: -6.2e-06
+  control, block 2, entry (O_1, O_1) of X + 1e-4: 7.5e-05
+  control, block 3, entry (O_1, O_1) of X + 1e-4: -2.8e-07
+  control, multiplier 19 x 1.01: -2.8e-05
+  control, field + 0.001: -8.7e-04
+h 3 state 1 (2x5 patch, 27 configurations): E/N -2.524718  forms 0.27310 0.39054 -0.000237 -0.014299  stationarity +2.81e-02  rest -3.201952  MISS 3.9e-14   8s
+h 3 state 2 (9 random sites, 25 configurations): E/N -2.595633  forms 0.27222 0.30367 -0.000145 -0.003865  stationarity +3.44e-02  rest -3.201952  MISS 1.1e-13   7s
+h 3 state 3 (4x4 patch, 36 configurations): E/N -2.216923  forms 0.37835 0.61202 -0.000405 -0.030283  stationarity +2.53e-02  rest -3.201951  MISS 3.1e-13   12s

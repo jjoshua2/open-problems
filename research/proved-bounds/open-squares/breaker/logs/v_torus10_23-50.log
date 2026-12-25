@@ -1,0 +1,18 @@
+block kind 0: 160 operators, parts [160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160], least eigenvalue -1.53e-08
+block kind 0: 89 operators, parts [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89], least eigenvalue -1.52e-08
+block kind 0: 69 operators, parts [69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69], least eigenvalue -5.31e-09
+block kind 1: 17 operators, parts [17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17], least eigenvalue -5.01e-09
+block kind 1: 8 operators, parts [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], least eigenvalue -2.11e-09
+block kind 1: 4 operators, parts [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], least eigenvalue -1.27e-09
+one lift per part: constant 6.449e-07, 7388 word classes 1.478e-05, payment 1.543e-05
+one lift per block: constant 4.156e-06, 5208 word classes 1.212e-05, payment 1.627e-05
+torus 10x10 J2 = 23/50: N = 100, value -0.516603891; own floor -0.516619316; claimed -0.516621220; own - claimed +1.9e-06
+block 0: largest |imaginary coefficient| 1.7e-01, largest real 2.4e-01
+block 1: largest |imaginary coefficient| 7.0e-03, largest real 1.0e-02
+block 2: largest |imaginary coefficient| 1.1e-04, largest real 1.8e-04
+block 3: largest |imaginary coefficient| 5.5e-10, largest real 8.6e-10
+block 4: largest |imaginary coefficient| 3.7e-05, largest real 4.3e-05
+block 5: largest |imaginary coefficient| 2.1e-12, largest real 2.6e-12
+state 0: near clusters of 4: E/N -0.130801, squares ['+0.30236', '+0.07899', '+0.00056', '+0.00000', '+0.00389', '-0.00000'], equalities -0.00000, E/N - r0 - rest = -2.22e-16
+   largest multiplier 1.9e-12, largest <[H,A]> 1.0e+02; control: one coefficient of 2.5% off moves it by +5.9e-03; one multiplier 1% off by 1.7e-12; energy with J2 bonds 1% off by 4.8e-04 | final matrices: r0 -0.5166080, E/N - r0 - rest -4.42e-07 (allowance -1.32e-05)
+done in 56 s

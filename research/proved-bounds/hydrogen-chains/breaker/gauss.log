@@ -1,0 +1,4 @@
+chain_16_O_R1.5117808996520496_sto3g: closed formulas - pyscf, orthogonalised; with pyscf's constants h 6.8e-14 (pq|rs) 4.8e-14; with 10-digit constants h 4.3e-09 (pq|rs) 3.8e-09   (0 s)
+chain_22_O_R1.8_sto6g: closed formulas - pyscf, orthogonalised; with pyscf's constants h 4.8e-14 (pq|rs) 1.1e-14; with 10-digit constants h 4.0e-11 (pq|rs) 1.8e-11   (3 s)
+chain_30_O_R1_sto6g: closed formulas - pyscf, orthogonalised; with pyscf's constants h 1.7e-13 (pq|rs) 7.4e-13   (14 s)
+chain_30_O_R3.6_sto6g: closed formulas - pyscf, orthogonalised; with pyscf's constants h 1.1e-14 (pq|rs) 7.0e-15   (2 s)

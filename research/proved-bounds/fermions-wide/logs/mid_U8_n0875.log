@@ -1,0 +1,34 @@
+h: 212 operators, 143197 entries, 167118 moments
+h+: 212 operators, 143197 entries, 167385 moments
+q: 30 operators, 3166 entries, 167385 moments
+q+: 30 operators, 3166 entries, 167385 moments
+P: 27 operators, 1496 entries, 169088 moments
+P+: 27 operators, 1496 entries, 169088 moments
+T: 22 operators, 1012 entries, 169088 moments
+T+: 22 operators, 1012 entries, 169088 moments
+n0: 68 operators, 11967 entries, 177254 moments
+n1: 61 operators, 9772 entries, 177254 moments
+n2: 4 operators, 48 entries, 177254 moments
+stationarity: 31415 products, 831 closed conditions
+177254 moments, 786 equalities
+solver ready: 177253 moments, 786 equalities, 192 matrices
+    40      17s energy -0.543622 floor -34.652257 step 3.4e+00 gap 3.9e-03 rho 3.0e-02 rejected 0
+    60      25s energy -0.551286 floor -10.705864 step 1.1e+00 gap 1.1e-03 rho 3.0e-02 rejected 0
+solver ready: 177253 moments, 786 equalities, 192 matrices
+    40      18s energy -1.103788 floor -133.337587 step 1.5e+00 gap 4.8e-03 rho 2.0e-02 rejected 0
+    80      37s energy -1.134601 floor -21.791239 step 3.4e-01 gap 1.4e-03 rho 2.0e-02 rejected 0
+    40      19s energy -1.138162 floor -4.175021 step 1.6e-01 gap 6.9e-04 rho 7.0e-03 rejected 0
+    80      38s energy -1.137179 floor -2.570076 step 1.1e-01 gap 4.8e-04 rho 7.0e-03 rejected 0
+   120      58s energy -1.135417 floor -2.023981 step 8.1e-02 gap 3.6e-04 rho 7.0e-03 rejected 0
+solver ready: 177253 moments, 786 equalities, 192 matrices
+    40      15s energy -0.839733 floor -6.753745 step 1.6e+00 gap 1.5e-02 rho 1.0e-02 rejected 0
+    80      36s energy -0.854143 floor -2.272725 step 2.6e-01 gap 2.4e-03 rho 1.0e-02 rejected 0
+   100      46s energy -0.855113 floor -1.776705 step 1.8e-01 gap 1.7e-03 rho 1.0e-02 rejected 0
+    40      19s energy -0.856184 floor -1.049805 step 1.5e-01 gap 1.4e-03 rho 3.0e-03 rejected 0
+    80      41s energy -0.855445 floor -0.946572 step 1.2e-01 gap 1.0e-03 rho 3.0e-03 rejected 0
+   100      51s energy -0.855144 floor -0.918288 step 1.1e-01 gap 9.5e-04 rho 3.0e-03 rejected 0
+    40      22s energy -0.855239 floor -0.891711 step 1.1e-01 gap 9.6e-04 rho 1.0e-03 rejected 0
+    80      44s energy -0.855076 floor -0.868979 step 1.0e-01 gap 8.7e-04 rho 1.0e-03 rejected 0
+    40      20s energy -0.855074 floor -0.859929 step 1.1e-01 gap 9.0e-04 rho 3.0e-04 rejected 0
+    80      39s energy -0.855008 floor -0.855230 step 9.9e-02 gap 8.4e-04 rho 3.0e-04 rejected 0
+mid_U8_n0875 {'U': 8.0, 'tp': 0.0, 'density': 0.875, 'grid': 20, 'odd': [5, 5, 5, 5, 5], 'even': [5, 5, 4, 4, 3], 'cubic': 3, 'quartic': 2, 'pairs': 8, 'bond': 1, 'wide': {'screen': 5, 'triple': 6, 'five': 2, 'full': 2, 'triangle': [[1, 1, 2], [1, 2, 1], [1, 1, 4], [1, 4, 1]]}, 'still': 3} value -0.879318 mu 1.7641 floors 8x8: -0.910196 12x12: -0.892925 6x48: -0.946518 32x32: -0.947829 time 439s

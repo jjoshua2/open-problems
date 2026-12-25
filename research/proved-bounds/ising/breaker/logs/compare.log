@@ -1,0 +1,20 @@
+4x6 open 0 0 h 3.05 his E -78.035960869  my E -78.035960868  his floor -78.035961609  my floor -78.035961043  bonds 48  ok
+4x6 open 1 0 h 3    his E -75.949779699  my E -75.949779697  his floor -75.949780996  my floor -75.949779847  bonds 42  ok
+6x4 open 1 0 h 3: not recomputed
+4x6 open 1 1 h 3    his E -75.492773702  my E -75.492773698  his floor -75.492774945  my floor -75.492773865  bonds 38  ok
+4x6 open 1 0 h 2.5  his E -65.269526970  my E -65.269526970  his floor -65.269528431  my floor -65.269527033  bonds 42  ok
+4x6 open 1 0 h 2.8  his E -71.558491013  my E -71.558491013  his floor -71.558492394  my floor -71.558491197  bonds 42  ok
+4x6 open 1 0 h 2.9  his E -73.740696624  my E -73.740696625  his floor -73.740698818  my floor -73.740696713  bonds 42  ok
+4x6 open 1 0 h 3.1  his E -78.180107039  my E -78.180107041  his floor -78.180109217  my floor -78.180107140  bonds 42  ok
+4x6 open 1 0 h 3.2  his E -80.427624224  my E -80.427624224  his floor -80.427625741  my floor -80.427624312  bonds 42  ok
+4x6 open 1 0 h 2    his E -56.480236685  my E -56.480236684  his floor -56.480238135  my floor -56.480236951  bonds 42  ok
+4x6 open 1 0 h 3.5  his E -87.246880317  my E -87.246880318  his floor -87.246881969  my floor -87.246880340  bonds 42  ok
+4x6 open 1 0 h 4    his E -98.779109564  my E -98.779109566  his floor -98.779110808  my floor -98.779109655  bonds 42  ok
+4x6 open 1 0 h 3.05: not recomputed
+4x6 open 0 0 h 2.5  his E -67.515102840  my E -67.515102840  his floor -67.515104664  my floor -67.515102969  bonds 48  ok
+4x6 open 0 0 h 2.8  his E -72.933435394  my E -72.933435397  his floor -72.933436602  my floor -72.933435531  bonds 48  ok
+4x6 open 0 0 h 2    his E -60.273330038  my E -60.273330039  his floor -60.273331339  my floor -60.273330137  bonds 48  ok
+4x6 open 0 0 h 3.5  his E -87.899746850  my E -87.899746851  his floor -87.899748364  my floor -87.899746899  bonds 48  ok
+4x6 open 0 0 h 4    his E -99.276078111  my E -99.276078110  his floor -99.276079513  my floor -99.276078179  bonds 48  ok
+4x6 open 0 0 h 3.2: not recomputed
+lines compared 64 ; largest difference of an energy 3.5e-09 ; floors of his above mine 0
