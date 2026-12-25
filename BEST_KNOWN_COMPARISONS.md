@@ -244,3 +244,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Quantum dots (Dec 25 UTC)
 
 [73 newly covered finite quantum-dot systems](https://github.com/jjoshua2/open-problems/tree/60c85a887de7d801588601253ba98855420e7d5e/research/certified-qdot2d-oblate) (80 screened; seven previous N2 exact references retained). All independent arithmetic checks passed. Original application of standard elliptic charge theorem (Di Fratta arXiv:1505.04970) to the finite harmonic trap with free Pauli splitting; 65 choose oblate, eight Hall–Post radial pairs. N90 ω=1: lower 1875.437266 total Ha vs elementary 1503.702368, listed variational estimate 1946.27. No matching stronger explicit finite literature floor identified in bounded scan; Lieb–Solovej–Yngvason (arXiv:cond-mat/9502024) establish general rigorous quantum-dot electrostatic inequalities, not a directly compared numeric finite bound. No claim of worldwide novelty or official acceptance. Ledger ce4089279a452669a0f4ce20eaaead27db2503ee: 795 unique, 1949 historical rows.
+
+
+## Multi-electron Holstein (Dec 25 UTC)
+
+[11 newly covered](https://github.com/jjoshua2/open-problems/tree/2973f01741544549e94f4b0ed2c769c428e404e4/research/certified-holstein-infinite-phonon), all beat elementary completion square. Full-phonon local Schur cluster proof adds verified lower bounds rather than variational truncation. No stronger matching explicit numerical lower identified in source metadata (published DMRG/projected energies are not lower bounds). Four-site full electronic −10.828429, 51-site g2 −116.540700, L60 e4 −12.548038 total. All 11 independently checked; now 806 distinct/2023 history, ledger 6abedc1faf4faa2e9d39dc2a541e38c6d4bfbdac.
