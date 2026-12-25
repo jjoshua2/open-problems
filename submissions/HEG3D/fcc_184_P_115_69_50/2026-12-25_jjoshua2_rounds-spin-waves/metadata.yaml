@@ -1,0 +1,28 @@
+system: "Electrons moving in rounds with spin-density waves (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "HEG3D/fcc_184_P_115_69_50"
+energy_per_site: -0.01446447
+sigma_per_site: 0.00000028
+sigma_method: "chains"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "qmbl-gas-rounds-spin/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/e4f5b7fef7c593e13eee181d62c7bc1b970030bf/research/heg3d-fcc/claude-q15-rounds/states/fcc_184_P_115_69_50/params.npz"
+  checkpoint_sha256: "dcab14ac423065398f3d1f5f7ee75e4852f777a4f42f47096f741450a499cc2c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 3
+  notes: "Rough estimate of carrying the state to this cell and our own measurement. The training at 136 electrons and of the plain state is not counted."
+paper: null
+date: "2026-12-25"
