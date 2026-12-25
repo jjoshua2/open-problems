@@ -1,11 +1,11 @@
 """state.py against the C++ engine and against plain automatic differentiation, at random positions.
-usage: check.py lattice N_up N_dn rs params.npz params.txt 24,24,6,6,3,4 (the ranges of the engine)"""
+usage: check.py lattice N_up N_dn rs params.npz params.txt 24,24,6,6,3,4 (the ranges of the engine, 4,4 at the end: with lifts of like spins)"""
 import os, pathlib, subprocess, sys
 import jax, jax.numpy as jnp, numpy as np
 jax.config.update("jax_enable_x64", True)
 import state
 
-lattice, nu, nd, rs, npz, txt, ranges = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6], sys.argv[7].split(",")
+lattice, nu, nd, rs, npz, txt, ranges = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6], sys.argv[7].split(",", 5)
 N = nu + nd; L = (4 * np.pi * N * dict(sc=1, bcc=2, fcc=4)[lattice] / 3)**(1 / 3); q = dict(np.load(npz)); x = np.random.default_rng(1).random((32, 3 * N)) * L * 1.7
 instance = dict(model="HEG3D", lattice=lattice, params=dict(N=N, N_up=nu, N_dn=nd, rs=rs)); f = state.build(instance); s, l = map(np.array, f(q, x * rs))
 engine = os.environ.get("ENGINE") or pathlib.Path(__file__).resolve().parent.parent / "research/gas-pair-amplitude/engine/value"

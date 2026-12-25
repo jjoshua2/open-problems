@@ -10,9 +10,12 @@
 #             With a cap c this three-electron sum W enters as c N tanh(W / (c N)): in a crowd it would grow faster than the repulsion of the pairs.
 #   orbital k of electron i:  exp(i alpha - beta) (cos and sin parts),
 #     alpha = k.r_i + sum_j sum_G y (k.g) sin G.r_ij / N,   beta = sum_j sum_G s (k.g)^2 cos G.r_ij / N
+#     motion of three electrons, with H_ij^f = sum_G g g cos G.r_ij / N:
+#     alpha + k.[sum_ff' r_ff' sum_j H_ij^f (V_i^f' - V_j^f') + sum_ff' d_ff' V_i^f A_i^f'],   beta + sum_ff' z_ff' (k.V_i^f)(k.V_i^f')
 #   P     = sum_pairs sum_G t cos G.r_ij (g.d_i)(g.d_j) / N acting on the determinants (derivative with respect to alpha's position)
 #           + sum_{(k,l) -> (K,L)} l_c R_up(K <- k) R_dn(L <- l) / N,   R: ratio of the determinants with orbital k replaced by the empty orbital K,
 #           K + L = k + l;  one number l_c per class c = (k^2, l^2, K^2, L^2, |K-k|^2, |L-k|^2) of lifts over the Fermi surface
+#           + sum over spins and pairs {k,l} -> {K,L} of m_c [R(K <- k) R(L <- l) - R(L <- k) R(K <- l)] / N:  lifts of two like spins
 # Like and unlike spins have their own numbers everywhere.  In the random-phase theory of the gas, u, y, s and t are the first terms of the
 # exact pair amplitude in powers of the two particle-hole energies: constant, d + d', d^2 + d'^2 and d d'.
 import functools
@@ -55,6 +58,16 @@ def lifts(lattice, n, dmax=20):
     return occ * 1., emp * 1., np.concatenate([out[:, :4], np.argsort(order)[at.ravel()][:, None]], 1), [tuple(map(int, c)) for c in cls[order]]
 
 
+def like_lifts(lattice, n, dmax=20):
+    """the same lifts for two like spins.  Their amplitude changes sign when K and L change places: the class names the order with the smallest numbers, a sixth column holds the sign of
+    the lift, and a lift that is its own mirror image is left out"""
+    occ, emp, out, cls = lifts(lattice, n, dmax); sq = lambda a: (a * a).sum(-1).astype(int); k, l, K, L = occ[out[:, 0]], occ[out[:, 1]], emp[out[:, 2]], emp[out[:, 3]]
+    a1, a2, b1, b2, d, e = map(sq, (k, l, K, L, K - k, L - k)); code = lambda *f: sum(x * 512**(5 - i) for i, x in enumerate(f))
+    plus, minus = np.minimum(code(a1, a2, d, e, b1, b2), code(a2, a1, d, e, b2, b1)), np.minimum(code(a1, a2, e, d, b2, b1), code(a2, a1, e, d, b1, b2)); on = plus != minus
+    u, at = np.unique(np.minimum(plus, minus)[on], return_inverse=True); part = lambda i: (u // 512**(5 - i)) % 512; cls = np.stack([part(i) for i in (0, 1, 4, 5, 2, 3)], 1); order = np.argsort(cls[:, 2] + cls[:, 3] - cls[:, 0] - cls[:, 1], kind="stable")
+    return occ, emp, np.concatenate([out[on, :4], np.argsort(order)[at.ravel()][:, None], np.where(plus < minus, 1, -1)[on, None]], 1), [tuple(map(int, c)) for c in cls[order]]
+
+
 def keep(*f):
     """the arrays f, unchanged.  The product with the unit matrix makes the XLA compiler store them; without it, it computes them again for every use (14 times the cosines below)"""
     return tuple(jnp.tensordot(np.eye(len(f)), jnp.stack(f), 1))
@@ -91,20 +104,23 @@ def build(instance, rule=True):                                                 
         k2 = (all_waves**2).sum(1); o = np.argsort(k2, kind="stable")[:(m - 1) // 2]
         if m % 2 == 0 or (m > 1 and (k2 <= k2[o[-1]]).sum() != len(o)): raise ValueError("not a closed shell")
         occ.append(b * all_waves[o])
-    if n[0] == n[1]:
-        full, emp, lift, _ = lifts(lat, n[0]); h = len(occ[0]); real = np.zeros((4, n[0])); real[3] = 1.                  # every occupied plane wave k from the orbitals 1, cos, sin: place of cos, place of sin, sign, factor
+    if n[0] == n[1] or n[1] == 0:
+        full, emp, lift, _ = lifts(lat, n[0]); h = len(occ[0]); alike = functools.lru_cache(lambda: like_lifts(lat, n[0])[2]); real = np.zeros((4, n[0])); real[3] = 1.                  # every occupied plane wave k from the orbitals 1, cos, sin: place of cos, place of sin, sign, factor
         for a, k in enumerate(full):
             if k.any(): m, sg = next((m, sg) for m in range(h) for sg in (1, -1) if np.allclose(occ[0][m], sg * b * k)); real[:, a] = 1 + m, 1 + h + m, sg, .5
 
         @functools.lru_cache
-        def transfers(classes):
+        def transfers(classes, like=False):
             """the lifts sorted by transfer q = K - k = l - L: for every q (one of each pair +-q) the orbitals k and their empty waves k + q, up to the class number classes, and the class of k with
-            the partner l = -k' in the same list (classes: no such lift).  R(-K <- -k) is the complex conjugate of R(K <- k), so both spins use the same list"""
-            i, j, K, Q, c = lift[lift[:, 4] < classes].T; o, e = full.astype(int), emp.astype(int); minus = np.array([np.where((o == -a).all(1))[0][0] for a in o]); back = np.array([np.where((e == -a).all(1))[0][0] for a in e]); q = e[K] - o[i]
+            the partner l = -k' in the same list (classes: no such lift).  R(-K <- -k) is the complex conjugate of R(K <- k), so both spins use the same list.
+            like: lifts of two like spins, with c + classes for a class with negative sign and 2 classes for no such lift"""
+            if like: i, j, K, Q, c, sg = alike()[alike()[:, 4] < classes].T; c = c + classes * (sg < 0)
+            else: i, j, K, Q, c = lift[lift[:, 4] < classes].T
+            none = classes * (1 + like); o, e = full.astype(int), emp.astype(int); minus = np.array([np.where((o == -a).all(1))[0][0] for a in o]); back = np.array([np.where((e == -a).all(1))[0][0] for a in e]); q = e[K] - o[i]
             first = q[np.arange(len(q)), (q != 0).argmax(1)] > 0; i, K, j, Q = np.where(first, i, minus[i]), np.where(first, K, back[K]), np.where(first, minus[j], j), np.where(first, back[Q], Q); q = np.where(first[:, None], q, -q)          # l = -k' goes to -(k' + q)
             _, q = np.unique(q, axis=0, return_inverse=True); q = q.ravel(); F = len(e); legs = np.unique(np.concatenate([q * n[0] * F + i * F + K, q * n[0] * F + j * F + Q])); s, a = legs // (n[0] * F), legs % (n[0] * F)
             place = np.arange(len(legs)) - np.searchsorted(s, s); m = place.max() + 1; orb, wav, on = np.zeros((s[-1] + 1, m), int), np.zeros((s[-1] + 1, m), int), np.zeros((s[-1] + 1, m)); orb[s, place], wav[s, place], on[s, place] = a // F, a % F, 1.
-            at = lambda i, K: place[np.searchsorted(legs, q * n[0] * F + i * F + K)]; table = np.full((s[-1] + 1, m, m), classes); table[q, at(i, K), at(j, Q)] = c; table[q, at(j, Q), at(i, K)] = c; used, wav = np.unique(wav, return_inverse=True)
+            at = lambda i, K: place[np.searchsorted(legs, q * n[0] * F + i * F + K)]; table = np.full((s[-1] + 1, m, m), none); table[q, at(i, K), at(j, Q)] = c; table[q, at(j, Q), at(i, K)] = c; used, wav = np.unique(wav, return_inverse=True)
             c, s, sg, factor = real[:, orb]; return (c.astype(int), s.astype(int), sg, factor * on, wav.reshape(orb.shape)), table, emp[used]
     turn = cossin if rule else lambda f: (jnp.cos(f), jnp.sin(f))
 
@@ -161,9 +177,9 @@ def build(instance, rule=True):                                                 
         return total
 
     @functools.lru_cache
-    def lift_stars(classes):
+    def lift_stars(classes, like=False):
         """the lifts of transfers by stars of the transfer q: legs (place of cos and of sin, sign, factor and wave of every leg k -> k + q) in the same order for every q of a star, and one table of classes for each star"""
-        (c, s, sg, on, wav), table, used = transfers(classes); full_, F = full.astype(int), len(used); occ_at = {tuple(k): i for i, k in enumerate(full_)}; emp_at = {tuple(k): i for i, k in enumerate(used.astype(int))}
+        (c, s, sg, on, wav), table, used = transfers(classes, like); full_, F = full.astype(int), len(used); occ_at = {tuple(k): i for i, k in enumerate(full_)}; emp_at = {tuple(k): i for i, k in enumerate(used.astype(int))}
         turns = [np.eye(3, dtype=int)[list(o)] * np.array(e)[:, None] for o in itertools.permutations(range(3)) for e in itertools.product((1, -1), repeat=3)]; orb = {tuple(real[:3, a]): a for a in range(n[0])}; lists, q = [], []
         for t in range(len(c)): m = int((on[t] != 0).sum()); legs = [(full_[orb[(c[t, a], s[t, a], sg[t, a])]], used[wav[t, a]].astype(int)) for a in range(m)]; lists.append(legs); q.append(legs[0][1] - legs[0][0])
         done, legs, tables = {}, [], []
@@ -192,6 +208,11 @@ def build(instance, rule=True):                                                 
             c, s = keep(*turn(r @ G[:low].T)); tc, ts = rho.real[:, :low], rho.imag[:, :low]; C, S = (tc[spin] - c, tc[1 - spin]), (ts[spin] - s, ts[1 - spin])
             A = jnp.concatenate([2 / N * (c * f + s * o) @ one.T for f, o in zip(C, S)], 1); V = jnp.concatenate([ein("ig,fga->ifa", 2 / N * (s * f - c * o), one[:, :, None] * g[:low]) for f, o in zip(C, S)], 1)
             three = ein("ifa,fh,iha->", V, v, V) + ein("if,fh,ih->", A, a, A); U = U + (three if w["cap"] is None else w["cap"] * jnp.tanh(three / w["cap"]))
+            if w["three"] is not None:                                                                                    # motion of three electrons
+                nr, nd, nz = w["three"]; m3 = len(one); W, Q = ein("fh,iha->ifa", nr, V), ein("fh,iha->ifa", nz, V); X = X + ein("ifa,if->ia", V, A @ nd.T); Z = Z + ein("ifa,ifb->iab", V, Q)[:, sym[0], sym[1]]
+                for ty in (0, 1):
+                    x = ein("iga,ga->ig", W[:, ty * m3 + st[:low]], g[:low]); xc, xs = (jnp.stack([(x * f)[I].sum(0) for I in mine]) for f in (c, s)); source = abs(spin - ty)
+                    X = X + 2 / N * (x * (c * tc[source] + s * ts[source]) - c * xc[source] - s * xs[source]) @ g[:low]
         U = U + sum(contact(jnp.sqrt((nearest(r[i] - r[j], L, cn)**2).sum(1)), ty).sum() for ty, (i, j) in enumerate(pairs)); axis = keep(*turn(r.T[:, None] * (b * np.arange(np.abs(all_waves[:len(w["like"])]).max() + 1))[:, None]))
 
         def unlike(e0, e1):
@@ -236,6 +257,20 @@ def build(instance, rule=True):                                                 
             D2, D1 = jnp.concatenate(D2, 1), jnp.concatenate(D1, 1); lU = lU + quad(D2, v, 6).sum((0, 2)) @ twice + quad(D1, a, 3).sum()
             if w["cap"] is not None: h = jnp.tanh(((vV * V).sum() + (aA * A).sum()) / 2 / w["cap"]); dU, lU = (1 - h**2) * dU, (1 - h**2) * (lU - 2 * h / w["cap"] * (dU**2).sum())
             dU, lU = d0 + dU, l0 + lU
+        if w["three"] is not None:                                                                                        # motion of three electrons; f: type and star, e: coordinate
+            nf = A.shape[1]; nr, nd, nz = (x[:nf, :nf] for x in w["three"]); ks = np.sqrt(k2); cp, sp = keep(2 / N * (c[:, None, :low] * c[:, :low] + s[:, None, :low] * s[:, :low]), 2 / N * (s[:, None, :low] * c[:, :low] - c[:, None, :low] * s[:, :low]))
+            star = lambda f: (one[:, :, None] * f[:low]).transpose(1, 0, 2).reshape(low, -1); same = spin[:, None] == spin; kind = np.stack([same & ~np.eye(N, dtype=bool), ~same][:nf // m3], -1)[:, :, :, None, None] * 1.
+            pair = lambda x, f: ((x @ star(f)).reshape(N, N, 1, m3, -1) * kind).reshape(N, N, nf, -1); H = pair(cp, g2)[..., at6]; H1 = pair(sp, g); H3 = pair(sp, g3 / size)[..., at10]      # slopes of V and A: -k H, k H1; slope of H: -k H3
+            grow = lambda x: jnp.eye(N).reshape((N, N) + (1,) * (x.ndim - 2)) * x.sum(1)[:, None] - x                                    # f(r_i - r_j) summed over j: slopes along r_i and r_j, from those of a pair
+            dV = jnp.moveaxis(grow(H * ks[:, None, None]), 1, 3); dA = -jnp.moveaxis(grow(H1[..., None, :] * ks[:, None, None]), 1, 3)[:, :, 0]                                              # electron, f, (component,) electron, coordinate
+            lV, lA = -2 * k2[:, None] * V, -2 * k2 * A; W, Q = ein("fh,iha->ifa", nr, V), ein("fh,iha->ifa", nz, V); Y = A @ nd.T; lW, lQ, lY = ein("fh,iha->ifa", nr, lV), ein("fh,iha->ifa", nz, lV), lA @ nd.T
+            e3 = dV.reshape(N, nf, 3, E); dW, dQ = (jnp.moveaxis(jnp.tensordot(x, e3, (1, 1)), 0, 1) for x in (nr, nz)); dA = dA.reshape(N, nf, E); dY = jnp.moveaxis(jnp.tensordot(nd, dA, (1, 1)), 0, 1)
+            JX = JX + ein("if,ifae->iae", Y, e3) + ein("ifa,ife->iae", V, dY); LX = LX + ein("ifa,if->ia", lV, Y) + ein("ifa,if->ia", V, lY) + 2 * ein("ifae,ife->ia", e3, dY); p, q = sym
+            JZ = JZ + ein("ifue,ifu->iue", e3[:, :, p], Q[:, :, q]) + ein("ifue,ifu->iue", e3[:, :, q], Q[:, :, p]); LZ = LZ + (lV[:, :, p] * Q[:, :, q] + V[:, :, p] * lQ[:, :, q]).sum(1) + 2 * ein("ifue,ifue->iu", e3[:, :, p], dQ[:, :, q])
+            D = W[:, None] - W; lD = lW[:, None] - lW; R = ein("ijfabc,ijfb->ijac", H3 * ks[:, None, None, None], D)       # sum_j H_ij (W_i - W_j)
+            JX = JX + (jnp.moveaxis(-grow(R), 1, 2)).reshape(N, 3, E) + ein("ifab,ifbe->iae", H.sum(1), dW) - (H.transpose(0, 3, 1, 2, 4).reshape(3 * N, -1) @ dW.reshape(-1, E)).reshape(N, 3, E)
+            at = dW.reshape(N, nf, 3, N, 3); i = np.arange(N); own_ = at[i, :, :, i]; far = at.transpose(0, 3, 1, 2, 4); slope = own_[:, None] + own_ - far - far.transpose(1, 0, 2, 3, 4)          # of W_i - W_j along r_i - r_j
+            LX = LX + ein("ijfab,ijfb->ia", H, lD - 2 * k2[:, None] * D) - 2 * ein("ijfabc,ijfbc->ia", H3 * ks[:, None, None, None], slope)
         return dU.reshape(-1), lU, JX, JZ, LX, LZ, T
 
     def orbitals(t, X, Z, empty):
@@ -248,24 +283,31 @@ def build(instance, rule=True):                                                 
         M = M + z * hit.T; sg, ld = jnp.linalg.slogdet(M); B = jnp.linalg.inv(M); col = z * B @ hit.sum(0); return k, k6, h, a, o, sg, ld, jnp.concatenate([B, col[:, None]], 1), hit.sum(1) @ B, 1 - hit.sum(1) @ col
 
     def lifted(q):
-        """the legs of the lifts (see lift_stars) with a function that multiplies by their numbers 2 l / N, and the empty waves they use"""
-        if "l" not in q: return None, np.zeros((0, 3))
-        legs, tables, used = lift_stars(q["l"].shape[0]); l = jnp.append(2 / N * q["l"], 0.); ends = np.cumsum([0] + [len(t) * m for t, m in tables])
-        couple = lambda R: jnp.concatenate([(l[t] @ R[a:b].reshape(len(t), -1)).reshape((b - a,) + R.shape[1:]) for (t, _), a, b in zip(tables, ends, ends[1:])]); return (legs, couple), b * used
+        """for the lifts of unlike and of like spins: the legs (see lift_stars) with a function that multiplies by their numbers 2 l / N or +-m / N; and the empty waves they use"""
+        found = [lift_stars(q[k].shape[0], k == "m") if k in q else None for k in "lm"]; used = [x[2] for x in found if x is not None]; out = []
+        if not used: return None, None, np.zeros((0, 3))
+        used, at = np.unique(np.concatenate(used), axis=0, return_inverse=True); at = at.ravel()
+        for k, x in zip("lm", found):
+            if x is None: out.append(None); continue
+            (*legs, wav), tables, own = x; here, at = at[:len(own)], at[len(own):]; f = q[k] * (2 / N if k == "l" else 1 / N); f = jnp.concatenate([f, -f, jnp.zeros(1)] if k == "m" else [f, jnp.zeros(1)]); ends = np.cumsum([0] + [len(t) * m for t, m in tables])
+            couple = lambda R, f=f, tables=tables, ends=ends: jnp.concatenate([(f[t] @ R[a:b].reshape(len(t), -1)).reshape((b - a,) + R.shape[1:]) for (t, _), a, b in zip(tables, ends, ends[1:])]); out.append(((*legs, here[wav.astype(int)]), couple))
+        return *out, b * used
 
     def ratios(D, legs):
         """R(K <- k) of every leg from the ratios D for the real orbitals (1, cos, sin) x (cos, sin): leg, then real and imaginary part (for every other axis of D)"""
         c, s, sg, factor, wav = legs; c, s, F = c.astype(int), s.astype(int), D.shape[1] // 2; sg, factor = (f.reshape(f.shape + (1,) * (D.ndim - 2)) for f in (sg, factor)); return jnp.stack([factor * (D[c, wav] + sg * D[s, F + wav]), factor * (D[c, F + wav] - sg * D[s, wav])], 1)
 
     def value(q, w, r):
-        U, X, Z, axis, unlike = sums(w, q["v"], q["a"], r); sign, ln, one, R = 1., U, [], []; lift, empty = lifted(q)
+        U, X, Z, axis, unlike = sums(w, q["v"], q["a"], r); sign, ln, one, R = 1., U, [], []; lift, lift2, empty = lifted(q)
         for t in (0, 1):
             m = n[t]
             if m == 0: continue
             k, _, h, a, o, sg, ld, B, row, v = orbitals(t, X, Z, empty); sign, ln = sign * sg, ln + ld; x = np.arange(m); kc = np.concatenate([np.zeros((1, 3)), k[:h], k[:h]])
             G = (jnp.concatenate([jnp.zeros((m, 1)), -o[:, :h], a[:, :h]], 1) @ (kc[:, :, None] * B[:, None]).reshape(m, -1)).reshape(m, 3, m + 1); g, na, G = G[x, :, x], G[:, :, m], G[:, :, :m]       # d_a of row i times the inverse
             c = na * row[:, None]; one.append((v * g + c, v, like_pairs(w["like"], *(f[..., mine[t]] for f in axis), g.T, (v * g + 2 * c).T, G, v * G + 2 * na[..., None] * row)))          # correlated motion: d_a^i d_b^j acts on the determinants
-            if lift: f = jnp.concatenate([a[:, h:], o[:, h:]], 1); R.append(ratios(v * B[:, :m] @ f + jnp.outer(B[:, m], row @ f), lift[0]))
+            if len(empty): f = jnp.concatenate([a[:, h:], o[:, h:]], 1); bf, af = B[:, :m] @ f, jnp.outer(B[:, m], row @ f)
+            if lift: R.append(ratios(v * bf + af, lift[0]))
+            if lift2: x, y = ratios(bf, lift2[0]), ratios(af, lift2[0]); one[-1] = (*one[-1][:2], one[-1][2] + jnp.vdot(v * x + 2 * y, lift2[1](x)))      # the terms with 1 / v cancel between K, L and L, K
         if len(one) == 1: P = one[0][1] + one[0][2]
         else: (e0, v0, l0), (e1, v1, l1) = one; P = v0 * v1 + l0 * v1 + l1 * v0 + unlike(e0, e1)
         if lift: P = P + jnp.vdot(R[0], lift[1](R[1]))
@@ -275,7 +317,9 @@ def build(instance, rule=True):                                                 
         """gradient and Laplacian of ln|psi|.  Names d. and l. are gradients (the 3 N coordinates are the last axis) and Laplacians.
         The orbitals depend on the coordinates only through the 9 numbers (X, Z) of their electron: index u or v, J their slopes.  Sums over the coordinates go through the products of the slopes, gram;
         only two terms need every coordinate by itself (loop), and they take a few electrons at a time."""
-        _, X, Z, *_ = sums(w, q["v"], q["a"], r); grad, lap, JX, JZ, LX, LZ, tensors = slopes(w, q["v"], q["a"], r); lift, empty = lifted(q); J = jnp.concatenate([JX, JZ], 1); S, loop, R = [], [], []
+        _, X, Z, *_ = sums(w, q["v"], q["a"], r); grad, lap, JX, JZ, LX, LZ, tensors = slopes(w, q["v"], q["a"], r); lift, lift2, empty = lifted(q); J = jnp.concatenate([JX, JZ], 1); S, loop, R = [], [], []
+        size = max(1, int(BLOCK / (3 * max(n) * max(3 * max(n), 2 * len(empty))))); size = -(-N // -(-N // size)); who = np.append(np.arange(N), np.full(-N % size, N)).reshape(-1, size); Jn = jnp.concatenate([J.reshape(N, 9, N, 3), jnp.zeros((N, 9, 1, 3))], 2)      # electron N: no slopes
+        part_of = lambda f, who: jnp.concatenate([f.reshape(f.shape[:-1] + (N, 3)), jnp.zeros(f.shape[:-1] + (1, 3))], -2)[..., who, :].reshape(f.shape[:-1] + (-1,)); vec_ = lambda f, d: f.reshape(-1) @ d.reshape(f.size, -1)
         for t in (0, 1):
             m, I = n[t], mine[t]
             if m == 0: continue
@@ -313,10 +357,19 @@ def build(instance, rule=True):                                                 
             Dp, Dg, Dq, Dh = ein("ijabc,jb->ijac", DT, p), ein("ijabc,ia->ijbc", DT, g), ein("ijabc,jbi->ijac", DT, q_), ein("ijabc,iaj->ijbc", DT, G)
             ll = ll + (Dp.sum(1) * bg[x, :, x]).sum() - (Dp * bg[i, :, j]).sum() + (Dg * bp[j, :, i]).sum() - (Dg.sum(0) * bp[x, :, x]).sum() - (Dq * (Gi - Gj)).sum() - (Dh * (qi - qj)).sum(); S.append((v, dv, lv, e, de, le, l, dl, ll))
             keep_ = [Qm.transpose(0, 2, 1), Gm, T, dv]
-            if lift:
+            if len(empty):
                 f = jnp.concatenate([a[:, h:], o[:, h:]], 1); F = f.shape[1]; k, k6 = (np.concatenate([f[h:], f[h:]]).T for f in (k, k6)); fu = jnp.concatenate([jnp.concatenate([-o[:, h:], a[:, h:]], 1)[:, None] * k, -f[:, None] * k6], 1)      # slopes of the empty orbitals
                 A, ga = B[:, :m], B[:, m]; Phi = fu - (flat(Qm.transpose(0, 1, 2)) @ f).reshape(m, 9, F); bf, rf = A @ f, row @ f; La = jnp.concatenate([lA[:, h:], lO[:, h:]], 1) - 2 * WJ @ flat(fu) + H[:, :m] @ f; dga = -A @ dl_; rP = flat(row[:, None, None] * Phi).T @ Jf
-                R.append((ratios(v * bf + jnp.outer(ga, rf), lift[0]), ratios(lv * bf + v * A @ La + 2 * A @ ein("iuf,iu->if", Phi, jv) + jnp.outer(A @ H[:, m], rf) + jnp.outer(ga, row @ La) + 2 * dga @ rP.T, lift[0]))); keep_ += [Phi.transpose(0, 2, 1), A, bf, rf, ga, v, dga, rP]
+                af, laf = jnp.outer(ga, rf), jnp.outer(A @ H[:, m], rf) + jnp.outer(ga, row @ La) + 2 * dga @ rP.T; Phi = Phi.transpose(0, 2, 1); keep_ += [Phi, A, bf, rf, ga, v, dga, rP]
+                if lift: R.append((ratios(v * bf + af, lift[0]), ratios(lv * bf + v * A @ La + 2 * A @ ein("ifu,iu->if", Phi, jv) + laf, lift[0])))
+                if lift2:                                                                                                 # l = v x C x + 2 y C x, x and y: ratios from B and from (column a)(row o)
+                    leg, couple = lift2; x_, y_, lx, ly = (ratios(f, leg) for f in (bf, af, A @ La, laf)); Cx, Cy = couple(x_), couple(y_); xx = jnp.vdot(x_, Cx)
+
+                    def like_part(who):
+                        dx, dy = ratios((A @ (Phi @ Jn[I][:, :, who].reshape(m, 9, -1)).reshape(m, -1)).reshape(m, F, -1), leg), ratios(part_of(dga, who)[:, None] * rf[:, None] + ga[:, None, None] * part_of(rP, who), leg)
+                        return jnp.vdot(dx, couple(2 * v * dx + 4 * dy)), 2 * vec_(Cx, dx), 2 * (vec_(Cy, dx) + vec_(Cx, dy))
+                    cross, dxx, rest = jax.lax.map(like_part, who); dxx, rest = dxx.reshape(-1)[:E], rest.reshape(-1)[:E]; l = l + v * xx + 2 * jnp.vdot(y_, Cx); dl = dl + dv * xx + v * dxx + rest
+                    ll = ll + lv * xx + 2 * dv @ dxx + 2 * jnp.vdot(v * Cx + Cy, lx) + 2 * jnp.vdot(Cx, ly) + cross.sum(); S[-1] = (*S[-1][:6], l, dl, ll)
             loop.append(keep_)
         if len(S) == 1: v, dv, lv, _, _, _, l, dl, ll = S[0]; P, dP, lP = v + l, dv + dl, lv + ll
         else:
@@ -327,16 +380,14 @@ def build(instance, rule=True):                                                 
             lP = lP + 2 * (de0.reshape(-1, E) * (T.transpose(0, 2, 1, 3).reshape(3 * n[0], -1) @ de1.reshape(-1, E))).sum() + ein("ijab,ia,jb->", LT, e0, e1) + 2 * ((K0.sum(1) * d0[x, :, x]).sum() - (K0 * d0[i, :, n[0] + j]).sum() + (K1 * d1[j, :, i]).sum() - (K1.sum(0) * d1[y, :, n[0] + y]).sum())
         if lift:
             (f, lf), (g, lg) = R; Cf, Cg = lift[1](f), lift[1](g); P = P + (Cg * f).sum(); lP = lP + (Cg * lf).sum() + (Cf * lg).sum()
-        size = max(1, int(BLOCK / (3 * max(n) * max(3 * max(n), 2 * len(empty))))); size = -(-N // -(-N // size)); who = np.append(np.arange(N), np.full(-N % size, N)).reshape(-1, size); J = jnp.concatenate([J.reshape(N, 9, N, 3), jnp.zeros((N, 9, 1, 3))], 2)      # electron N: no slopes
-
         def part(who):
-            at = lambda f: jnp.concatenate([f.reshape(f.shape[:-1] + (N, 3)), jnp.zeros(f.shape[:-1] + (1, 3))], -2)[..., who, :].reshape(f.shape[:-1] + (-1,)); Jb = J[:, :, who].reshape(N, 9, -1); twice_, dR = [], []
+            at = lambda f: part_of(f, who); Jb = Jn[:, :, who].reshape(N, 9, -1); twice_, dR = [], []
             for I, (Q, Gm, T, dv, *more) in zip([I for I, m in zip(mine, n) if m], loop):
                 m = len(Q); K = (Gm @ (Q @ Jb[I]).reshape(m, -1)).reshape(m, 3, m, -1); twice_.append((sum(T[:, :, a, :, None] * K[:, a, :, None] for a in range(3)) * K.transpose(2, 0, 1, 3)).sum())
                 if lift: Phi, A, bf, rf, ga, v, dga, rP = more; dR.append(ratios(at(dv) * bf[..., None] + v * (A @ (Phi @ Jb[I]).reshape(m, -1)).reshape(bf.shape + (-1,)) + at(dga)[:, None] * rf[:, None] + ga[:, None, None] * at(rP), lift[0]))
             if not lift: return jnp.stack(twice_), 0., 0.
             f, g = dR; return jnp.stack(twice_), 2 * jnp.vdot(f, lift[1](g)), vec_(Cg, f) + vec_(Cf, g)
-        vec_ = lambda f, d: f.reshape(-1) @ d.reshape(f.size, -1); WW, cross, dL = jax.lax.map(part, who); WW = WW.sum(0)
+        WW, cross, dL = jax.lax.map(part, who); WW = WW.sum(0)
         if len(S) == 1: lP = lP - v * WW[0]
         else: lP = lP - v0 * v1 * (WW[0] + WW[1])
         if lift: lP, dP = lP + cross.sum(), dP + dL.reshape(-1)[:E]
@@ -355,7 +406,7 @@ def build(instance, rule=True):                                                 
     def apply_fn(params, x):
         q = {k: jnp.asarray(v) for k, v in params.items()}; st = stars[stars < max(q["u"].shape[1], q["y"].shape[1])]                    # numbers of every wave from those of the stars
         w = {k: jnp.concatenate([q[k], jnp.zeros((2, max(0, st[-1] + 1 - q[k].shape[1])))], 1)[:, st if k in "uy" else st[st < q[k].shape[1]]] for k in "uyst"}
-        like = q.get("like", q["t"][0]); w["like"] = like[st[st < len(like)]]; w["cap"] = N * q["cap"] if "cap" in q else None; q = {k: q[k] for k in q if k in "val"}                       # like: t of like spins, when it ends earlier than that of unlike spins
+        like = q.get("like", q["t"][0]); w["like"] = like[st[st < len(like)]]; w["cap"] = N * q["cap"] if "cap" in q else None; w["three"] = tuple(q[k] for k in "rdz") if "r" in q else None; q = {k: q[k] for k in q if k in ("v", "a", "l", "m")}                       # like: t of like spins, when it ends earlier than that of unlike spins
 
         def single(y): r = y.reshape(N, 3) / rs; return (psi if rule else value)(*jax.tree.map(lambda f: f + 0 * r[0, 0], (q, w)), r)          # the verifier's forward Laplacian wants every argument to depend on x
         one_by_one = isinstance(x.shape[0], int) and x.shape[0] > 1 and jax.default_backend() == "cpu"                                  # keeps a configuration in the processor cache, up to twice as fast
