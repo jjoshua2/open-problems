@@ -425,3 +425,14 @@ New actual unrestricted physical TDL lower **−4089/2500=−1.6356** (raw −40
 | Hubbard/square_inf_0.6_4 | -537546592272133/400000000000000 = -1.3438664806803325 | -56567/50000 = -1.13134 | 85010592272133/400000000000000 = .2125264806803325 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
 
 [Author proof, exact independent audit, cold replay and failed screens](research/certified-hubbard-U8-two-spectator-gauge/INDEPENDENT_AUDIT.md). Nine hopping-times-two-spectator and three four-charge compact D4 orbit contrast scalar gauges; all literal translated sums vanish, full SU2 local number sectors (125 exact reflection blocks) and exact kinetic reserve. All 7 official pinned/current raw sources verified; independent full direct and old-only ablation PSD replays both PASS, strict gains .009225959639335 at U8 and .0044028283196675 at U4 via same-density interior U0/U8 midpoint. Matched bounded old-only retune exact −1.2538253977217117, new gauge gain .0035088353610467 (not global optimizer claim). Five other density nonwins retained. No new upper, phase claim, finite count, public issue, or extrapolation.
+
+
+### Hubbard square TDL: lower coupling direct continuation of spectator scalar gauge
+
+| Actual QMBL TDL instance | Certified lower/site (latest) | Certified upper/site (unchanged) | Width/site | Listed extrapolated central | Official raw source blob |
+|---|---:|---:|---:|---:|---|
+| Hubbard/square_inf_0.5_4 | -9892595145449/7812500000000 = -1.266252178617472 | -2761/2500 = -1.1044 | 1264470145449/7812500000000 = .161852178617472 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |
+| Hubbard/square_inf_0.6_4 | -805908163326797/600000000000000 = -1.3431802722113284 | -56567/50000 = -1.13134 | 127104163326797/600000000000000 = .2118402722113284 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
+| Hubbard/square_inf_0.875_2 | -356678689609851/250000000000000 = -1.426714758439404 | -62221/50000 = -1.24442 | 45573689609851/250000000000000 = .182294758439404 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
+
+[Author proof and independent cold exact audit](research/certified-hubbard-lower-U-spectator-gauge/INDEPENDENT_AUDIT.md). Same compact 42-term spin scalar translated cluster proof at finer exact q=10^6, all375 PSD blocks independently replayed, actual 8 direct pin/live sources, affine hull support all local counts. Strict gains .00411489338 (U4 .5), .000686208469 (U4 .6 vs already registered U0/U8 chord, not double-counted), .00434080089 (U2 .875). Eleven actual direct nonwins and four noncatalog controls retained. No new upper or finite count, no phase/record or public issue.

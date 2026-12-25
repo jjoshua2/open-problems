@@ -1,0 +1,55 @@
+{
+  "type": "Lower coupling direct square Hubbard spectator gauge",
+  "parent_manifest": "f4be09a8caf7e00f280b576cfe518693a175faeb",
+  "verify_code": "ae97c83c7bd5f4b8005069c829181445217ae4ca",
+  "alternate_code": "679cbddae875c4b7d6df2b8989daa29000d5b0c9",
+  "prior_archive": "43184db6f5df6a99a88f01a9a1faa1fdeec764b0",
+  "registry": "383caf1a1fca9444afddba09e32dfe50627c757f",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "6bc9e6cbf9d5c7e96e28db2862168928c2c186ca",
+    "U4-n05.json": "b36c3cf243ab95d75ea8749c2a4f66d8bdf37d75",
+    "U4-n06.json": "3bc26d85ce9b44ac2e7c199992bb21b605a0eddf",
+    "U2-n0875.json": "38615b50f0128edb341a0ce8d9bed6065b1e55c1",
+    "screen-U4.py": "2336b96a2df61e10860852f2bc1348a088c06ee2",
+    "screen-U2.py": "82baa41ff8b16876299fac297a08eb6dacbc19d3",
+    "screen-final.log": "b7b7efeccd1268a0c20e84498838daa35f6393a8",
+    "compare.py": "3c2950cf4cc3c1222d326ab243984811413504ab",
+    "compare-input.json": "e7590a46bcbb5e4f4fd88a96962402b929445aeb",
+    "compare.log": "7a183cfd0ee2ae5c3c808dc33200942f5065c189",
+    "observable.py": "690ef77071b28ef764d13a12125e7794b2a3a120",
+    "observable-input.json": "efa9a4c92b9ca46a41c37eab8b8201f22cda1d29",
+    "observable.log": "4357c6e7383164f8ed3eb5b644df6aead835d9a8",
+    "fixed-replay.log": "c22df6230bdf8a6d0875aed976020bdbacadb3b0"
+  },
+  "strict": [
+    {
+      "id": "Hubbard/square_inf_0.5_4",
+      "lower": "-9892595145449/7812500000000",
+      "active_prior": "-39698971/31250000",
+      "gain": "32147604551/7812500000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "lower": "-805908163326797/600000000000000",
+      "active_prior": "-1348269309/1000000000",
+      "also_beats_pending_chord": "-537546592272133/400000000000000",
+      "incremental_gain": "164690032561/240000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_2",
+      "lower": "-356678689609851/250000000000000",
+      "active_prior": "-2146583339/1500000000",
+      "gain": "3255600670447/750000000000000"
+    }
+  ],
+  "physical_addendum": {
+    "id": "Hubbard/square_inf_0.875_12",
+    "D_upper": "222378216359851/2500000000000000",
+    "prior_recombined": "1070569663/12000000000",
+    "variance_about_total_density_upper": "359096966359851/1250000000000000",
+    "single_lower": "871371783640149/1250000000000000",
+    "scope": "small exact U-dependent upper secant only after U2 new proof audited; no phase inference"
+  },
+  "scope": "All375 direct PSD fresh replay exact, 11 actual direct nonwins and four noncatalog internal controls. Existing proof class, q increased to 10^6. No duplicate count."
+}
