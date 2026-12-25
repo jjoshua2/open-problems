@@ -1,0 +1,34 @@
+{
+  "instance_id": "Hchain/chain_10_O_R10_none",
+  "official_blob": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+  "upper_total_exact": "-125001289137/25000000000",
+  "upper_total": -5.00005156548,
+  "trial_interval_lower": -5.000051565972988,
+  "trial_interval_width": 4.854128346111765e-10,
+  "official_variational": -4.9998,
+  "official_sigma": 2e-05,
+  "pending_pr": 170,
+  "pending_total": -4.9999779,
+  "pending_sigma": 2.14e-05,
+  "pending_gain": 7.366548e-05,
+  "pending_gain_sigma": 3.4423121495327105,
+  "pending_central_beaten": true,
+  "contractions": [
+    {
+      "mode": "primary",
+      "lower_fixed_trial": -5.000051565972988,
+      "upper_fixed_trial": -5.000051565487574,
+      "interval_width": 4.854128346111765e-10,
+      "gram_norm_lower": 1.0000568814349027,
+      "gram_norm_upper": 1.0000568814575619
+    },
+    {
+      "mode": "alt",
+      "lower_fixed_trial": -5.000051565953153,
+      "upper_fixed_trial": -5.0000515655074205,
+      "interval_width": 4.4573256314555575e-10,
+      "gram_norm_lower": 1.000056881434885,
+      "gram_norm_upper": 1.0000568814575952
+    }
+  ]
+}

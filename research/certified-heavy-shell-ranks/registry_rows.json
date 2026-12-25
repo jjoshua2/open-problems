@@ -1,0 +1,125 @@
+[
+  {
+    "id": "Molecule/C2-R2.34804_q0_s0_none",
+    "source_sha": "467ff3336e329f5b708aaf97d3dbbb732815fd8c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 12,
+    "spins": [
+      6,
+      6
+    ],
+    "Za": 6,
+    "Zb": 6,
+    "R": "1174020700777913/500000000000000",
+    "basis": "none",
+    "lower_total": "-125979968505047/1000000000000",
+    "lower_per_electron": "-125979968505047/12000000000000",
+    "old_lower_total": "-133659968505047/1000000000000",
+    "gain_total": "192/25",
+    "rank_steps": [
+      {
+        "scaled_threshold": "-9/5",
+        "physical_threshold": "-36/5",
+        "count": 3,
+        "increment_total": "36/5"
+      },
+      {
+        "scaled_threshold": "-87/50",
+        "physical_threshold": "-174/25",
+        "count": 5,
+        "increment_total": "12/25"
+      }
+    ],
+    "parent_archive_sha256": "81760ae640caf6e7641b9bfa1651fbd84db62206ac31db1a035658384915ed49"
+  },
+  {
+    "id": "Molecule/N2-R2.07927_q0_s0_none",
+    "source_sha": "98eaf6a845ea17e0e21dcdbdb7db927bf36dc3b6",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "Za": 7,
+    "Zb": 7,
+    "R": "2079265507939081/1000000000000000",
+    "basis": "none",
+    "lower_total": "-186769892186579/1000000000000",
+    "lower_per_electron": "-186769892186579/14000000000000",
+    "old_lower_total": "-40359311770649/200000000000",
+    "gain_total": "7513333333333/500000000000",
+    "rank_steps": [
+      {
+        "scaled_threshold": "-89/50",
+        "physical_threshold": "-4361/450",
+        "count": 3,
+        "increment_total": "3136/225"
+      },
+      {
+        "scaled_threshold": "-87/50",
+        "physical_threshold": "-1421/150",
+        "count": 5,
+        "increment_total": "196/225"
+      },
+      {
+        "scaled_threshold": "-43/25",
+        "physical_threshold": "-2107/225",
+        "count": 6,
+        "increment_total": "49/225"
+      }
+    ],
+    "parent_archive_sha256": "81760ae640caf6e7641b9bfa1651fbd84db62206ac31db1a035658384915ed49"
+  },
+  {
+    "id": "Molecule/O2-R2.28241_q0_s2_none",
+    "source_sha": "4a10acd3a11b1a3df04a0f5b3d1afab53e6377d0",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 16,
+    "spins": [
+      9,
+      7
+    ],
+    "Za": 8,
+    "Zb": 8,
+    "R": "1141205525966549/500000000000000",
+    "basis": "none",
+    "lower_total": "-3191820088241/12500000000",
+    "lower_per_electron": "-3191820088241/200000000000",
+    "old_lower_total": "-275683384837057/1000000000000",
+    "gain_total": "20337777777777/1000000000000",
+    "rank_steps": [
+      {
+        "scaled_threshold": "-89/50",
+        "physical_threshold": "-2848/225",
+        "count": 2,
+        "increment_total": "256/25"
+      },
+      {
+        "scaled_threshold": "-42/25",
+        "physical_threshold": "-896/75",
+        "count": 3,
+        "increment_total": "64/9"
+      },
+      {
+        "scaled_threshold": "-41/25",
+        "physical_threshold": "-2624/225",
+        "count": 4,
+        "increment_total": "512/225"
+      },
+      {
+        "scaled_threshold": "-81/50",
+        "physical_threshold": "-288/25",
+        "count": 6,
+        "increment_total": "128/225"
+      },
+      {
+        "scaled_threshold": "-8/5",
+        "physical_threshold": "-512/45",
+        "count": 8,
+        "increment_total": "32/225"
+      }
+    ],
+    "parent_archive_sha256": "81760ae640caf6e7641b9bfa1651fbd84db62206ac31db1a035658384915ed49"
+  }
+]
