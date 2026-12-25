@@ -136,6 +136,8 @@ Written on 2026-12-24 before any sampling of the corrected state. The start is t
 
 Written on 2026-12-24 before any sampling of the corrected state. Start: the 12x12 state without stripes of the wide-cells thread, carried over, -1.29693(7) on 3,072 samples. Its response coefficients times 0.92 gain 0.00086(5). **Forecast for the verifier: -1.2978(1) per site.** Listed value: -1.29563.
 
+**Outcome of F14: passed.** -1.297741(29) per site from the verifier with the patch, 8,192 samples, qualified.
+
 ## F15. Stripes or none at U = 6, equally trained on 12x12
 
 Written on 2026-12-24 with the start of the state without stripes known (-0.9270(8) on 256 samples, tables of the striped state and a weak d-wave field) and before its training. On 12x12 with 60+60 electrons the state without stripes lies 0.0010(1) below the striped one at U = 2 and 0.0014(1) below at U = 4, both with the response. Exchange, which pays for stripes, grows with U. **Forecast: at U = 6 the two states, trained and corrected alike, differ by less than 0.001 per site; the stripes set in between U = 5 and 8.** The striped state with its first response fit has -0.9286(2).
