@@ -11,7 +11,7 @@ system: 3D electron gas, HEG3D: 14, 26, 54 and 66 electrons, rs 1 to 20, balance
 outcome: helped
 evidence: own sampling, both states on the same samples; own verifier run for entries
 branch: claude/project-thread-lvyxf2, folders research/gas-pair-amplitude and qmbl-heg3d-pair-amplitude
-commit: 0cff7aa8
+commit: a41ad913 and later
 pr: https://github.com/jjoshua2/open-problems/pull/21 (fork, draft)
 ---
 
@@ -48,7 +48,11 @@ At 19 electrons and rs 5, 49 numbers of the new motion trained freely from zero 
 
 At 66 electrons the two-electron numbers come from theory and a law and are not at their best. A correction of them that was fitted to the forces of 26 and 54 electrons only, together with the formula, gives -26.3(9.2) there (`collective/shared.py`). The forecast was -103(24).
 
-**A trap:** training can move the two-electron numbers far along directions that hardly change the energy. Then they no longer say what the pair amplitude is, and the formula reads nonsense. Our old 14-electron state at rs 5 has drifted like that (+17.7(8.7) with the formula), and so has the rs 5 state of X-sc54-mid-pair-motion. A new training from theory, law and formula gave -0.0799665(43) at 14 electrons and rs 5, 35 below our entry.
+**A state with nothing trained, below the listed neural network:** 54 electrons at rs 5 from theory, the law from other sizes and the formula has -0.0791462(198) Ha per electron (own sampling, 4,000 samples), the listed value is -0.079090(2). Crowd test clean, verifier and engine agree to 5e-10. Two verifier runs of 16,384 samples are on.
+
+**What is left after it** (14 electrons, forces free of the noise bias, µHa per electron at rs 5 and 10): every other function of three positions 1 and less than 0.5, more waves in the three-electron terms 5.5 and 1.6, lifts to higher energies 4 and 5, all together 10 and 8. The variance fell by 40%. Extrapolated in the variance the new states are 45 and 35 above the exact energy, so at rs 10 more than half of it is in none of these terms.
+
+**A trap:** training can move the two-electron numbers far along directions that hardly change the energy. Then they no longer say what the pair amplitude is, and the formula reads nonsense. Our old 14-electron state at rs 5 has drifted like that (+17.7(8.7) with the formula), and so has the rs 5 state of X-sc54-mid-pair-motion. A new training from theory, law and formula gave -0.0799665(43) at 14 electrons and rs 5, 35 below our entry (full verifier run -0.0799566(58), pass), and -0.0552785(32) at rs 10, 24 below our entry.
 
 **Checks that failed or were skipped:** I had asked for a gain of more than five standard errors at all four sizes. 14 and 26 electrons pass, 54 does at rs 5 (at rs 10 it has only a forecast), 66 electrons at rs 10 do not (5.9(9.9)). 7 electrons at rs 10 end level with the listed value, so no entry. rs 5 of 7 electrons was not trained.
 
@@ -58,6 +62,6 @@ At 66 electrons the two-electron numbers come from theory and a law and are not 
 
 **Does it replace anything?** No. It is an addition to the pair-amplitude states of X-ring-shares-dense-3d, and old state files keep their meaning.
 
-**Known before:** iterated backflow for two-dimensional helium-3 (arXiv:1501.02199), analytic backflow and three-body functions for the electron gas (arXiv:cond-mat/0304165), message-passing neural networks (arXiv:2305.07240). I found no source for the closed form with the state's own pair amplitudes, nor for the need to use constant part and motion together.
+**Known before:** the amplitude itself is the lowest-order triple excitation of coupled cluster theory, written as a correction to the product of two pair amplitudes: t3 = t t' - t t' G.H / D3 (algebra in the README). Also iterated backflow for two-dimensional helium-3 (arXiv:1501.02199), analytic backflow and three-body functions for the electron gas (arXiv:cond-mat/0304165), message-passing neural networks (arXiv:2305.07240). I found no source for the closed form with the state's own pair amplitudes, nor for the need to use constant part and motion together.
 
 **Reproduce:** README section "Three electrons" of `research/gas-pair-amplitude`; `theory/motion.py`; forces and states in `/mnt/project-files/record-book/gas-forces/three-electron/` of the project.
