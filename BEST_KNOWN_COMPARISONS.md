@@ -249,3 +249,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Multi-electron Holstein (Dec 25 UTC)
 
 [11 newly covered](https://github.com/jjoshua2/open-problems/tree/2973f01741544549e94f4b0ed2c769c428e404e4/research/certified-holstein-infinite-phonon), all beat elementary completion square. Full-phonon local Schur cluster proof adds verified lower bounds rather than variational truncation. No stronger matching explicit numerical lower identified in source metadata (published DMRG/projected energies are not lower bounds). Four-site full electronic −10.828429, 51-site g2 −116.540700, L60 e4 −12.548038 total. All 11 independently checked; now 806 distinct/2023 history, ledger 6abedc1faf4faa2e9d39dc2a541e38c6d4bfbdac.
+
+
+## Hubbard–Holstein full-phonon extension (Dec 25 UTC)
+
+[Five stricter floors](https://github.com/jjoshua2/open-problems/tree/0b2cfd758a914e55c3ad3498654ca6426196255f/research/certified-hubbard-holstein-infinite-phonon) on 43 screened; exact transfer of all-phonon Schur lower with onsite repulsion and local AP gauge. Gains .003710–.043449/site, including 504 site +.007694. 38 nonwinners preserved; retain former stronger Lieb–Wu/k7 floors. Source metadata and independent rational/Gram checks passed. Ledger 3c6f90165de9d0978c103e14cdc18f79f0c7fad1: 806 distinct, 2028 rows.
