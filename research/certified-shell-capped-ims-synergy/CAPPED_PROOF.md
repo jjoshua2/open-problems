@@ -1,0 +1,15 @@
+# Capped-radius extension of certified continuum shell screening
+
+This extends the already independently replayed variable-radius shell screening method and its exact FEM Schur spectral proof. It uses no new numerical approximation. For every electron use spherical surface smearing radius a(r)=max(alpha*r,delta_phys), with delta_phys>=0. In scaled x=Zeff*r, Zeff=Z+1/(2 alpha), the same Coulomb positivity and Newton proof applies pointwise, with self cost 1/(2 max(alpha*r,delta_phys)). Relative to the same Zeff Coulomb singularity, the one-body repulsive correction is now
+
+V(x)=[sum_j q_j f(x,b_j,a(x)) + 1/(2 alpha*x)-1/(2 max(alpha*x,delta))]/Zeff,
+
+where delta=Zeff*delta_phys, a(x)=max(alpha*x,delta), and f is the spherical-shell average of 1/max(b_j,s). The last two terms form a nonnegative decreasing function on x<delta/alpha and vanish continuously outside. At x=0 this correction diverges positively; the first singular FEM cell discards all V>=0, so no singular endpoint evaluation is used.
+
+We need f monotone over all x, not just sample points. On x>=delta/alpha, electron radius proportional to x and monotonicity follows exactly as prior proof (s=x|e+alpha omega|). On x<=delta/alpha electron sphere radius is fixed delta. Newton's shell theorem and the angular integral explicitly give: constant 1/max(delta,b) for x<=|delta-b|; 1/x for x>=delta+b; and between these extremes,
+f=[2x(delta+b)-x²-(delta-b)²]/(4 delta b x).
+Derivative =[-1+(delta-b)²/x²]/(4 delta b)<=0 on overlap interval. Values agree at transitions. At x=delta/alpha the two descriptions use the same shell and agree. Thus the entire V is positive monotonically decreasing; the old exact right-endpoint cell lower potential remains valid. The tail cutoff is additionally required to be beyond delta/alpha, after which old tail formula applies exactly. All other kinetic, angular, Pauli, first-cell, and Schur arguments are unchanged; see parent screening README.
+
+This method eliminates the artificial extra near-nuclear attraction when the self-smearing radius would become very small. Numerical screening suggests shell weights and delta; all accepted spectral endpoints independently checked in exact arithmetic. Of 46 tested continuum sectors, 42 strictly beat their strongest prior floors (standard shell and prior registry), 4 numerical failures retained. All 42 certificates independently passed unrounded interval-LDL: 588 exact radial-index pivot replays. 30 of 33 official atom states improve (8 light atoms newly rescued; He, Li, Be not rescued). Exact winning totals with source blobs in atomic_results.json. No claim of exact ground states or global literature records. Official source pinned 8f93cdc52874c5da118c520485f6ce9b5d2eda16 as in prior shell archive.
+
+Run from this directory: python verify_shell.py (Python standard library, no floating arithmetic) to independently replay every certificate. It reads source_hashes.json and official Atom files one level above, where the earlier screening packet files are retained. Candidate optimizer uses SciPy only in shell_screen.py and capped_batch.py, not verification.
