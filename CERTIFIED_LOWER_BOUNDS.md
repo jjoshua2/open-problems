@@ -5846,3 +5846,12 @@ Credited Claude original theorem/source db8a27c4658cf26813f2f16c402e7fd11260246d
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -74953/100000 t/site | -674577/3125 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -760371/1000000 t/site | -6843339/31250 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -192803/250000 t/site | -3470454/15625 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+
+
+### Helium angular-tail refinement and positive Laplace spectral gap (2026-12-25 UTC)
+
+Angular Laurent and diffuse-tail logarithmic Hylleraas correction, exact residual variance 1.83258663106e−7 and independently proven positive Laplace quadrature one-body compression excited-state floor −2.31157332575905. Gain 8.252989846e−8 Ha, 22% of prior remaining gap to reported 1990 lower, which is still stronger by 2.97266066e−7. Central improvement is an exact separable positive exponential threshold with analytic moments; all 114 atomic inventory entries checked (only He eligible), unsuccessful cusp-enforcement tests retained. [Proof and independent clean replay](https://github.com/jjoshua2/open-problems/tree/2cfcb29cea8bb5637bf1a1d583729f258cfe5108/research/certified-helium-angular-laplace).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Atom/He_q0_s0_none | -72593116857504900905025819/25000000000000000000000000 Ha total | -72593116857504900905025819/25000000000000000000000000 | ATOM-HE-ANGULAR-LAPLACE-TEMPLE | ready, exact independent replay; historical stronger bound not reproduced |
