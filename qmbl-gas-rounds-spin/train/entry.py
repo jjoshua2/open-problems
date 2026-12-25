@@ -1,4 +1,4 @@
-"""python entry.py INSTANCE FOLDER COMMIT OUT_ROOT CORE_HOURS: the leaderboard entry of one liquid, from FOLDER (own*.json, logpsi.log, random.log, score*.json/.log if there are any).
+"""python entry.py INSTANCE FOLDER COMMIT OUT_ROOT CORE_HOURS: the leaderboard entry of one liquid, from FOLDER (own*.json, logpsi.log, score*.json/.log if there are any).
 The weights must be at qmbl-gas-rounds-spin/states/INSTANCE/params.npz in COMMIT. Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 
 import glob
@@ -25,9 +25,8 @@ S = np.sqrt(((w * [r['error'] for r in runs]) ** 2).sum()) / w.sum()
 n = int(w.sum())
 scores = [(json.load(open(f)), open(f[:-5] + '.log').read()) for f in sorted(glob.glob(f'{folder}/score*.json'))]
 check = open(f'{folder}/logpsi.log').read().strip()
-start = open(f'{folder}/random.log').read().strip().split('\n')[-1]
 text = {
-    True: "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes.",
+    True: "**The verifier's `score` has not been run on this state**, because we only have a 4-core CPU. `logpsi-check` passes. We ran the verifier's sampler and gates on the same kind of state at other densities (" + os.environ.get('OTHERS', '') + ').',
     False: "The verifier's own `evaluate()` (its sampler, gates and statistics) was run on our CPU with log psi and local energies from the compiled engine, both compared with `state.py` and the verifier's own Laplacian on samples of the run (`train/score.py`):\n\n| seed | samples | energy | status | gates that did not pass outright |\n|---|---|---|---|---|\n"
     + '\n'.join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site'] * 1e6:.1f} ± {s['sigma_per_site'] * 1e6:.1f} | {s['status']} | {'; '.join(g['name'] + ' ' + g['status'] for g in s['gates'] if g['status'] != 'pass') or 'none'} |" for s, _ in scores),
 }[not scores]
@@ -46,7 +45,7 @@ Energy {E:.1f} ± {S:.1f}, from our own sampling. The listed variational value i
 - Waves of the charge density and of the spin density over the whole cell, in U and in the first move, with a weight for charge times charge, charge times spin and spin times spin. With {up} up and {down} down electrons the two densities are coupled.
 - Pairs of electrons of opposite spin are lifted from occupied to empty waves, with one law of 12 numbers for the amplitude.
 
-**Where it comes from.** The first weights are those of the Slater-Jastrow-backflow states with three-body terms of the same fork (branch `claude-q15-fcc-20261223`), written in the numbers of this state. Everything beyond was trained at 136 electrons, rs 80, and carried from cell to cell.
+**Where it comes from.** The first weights are those of the Slater-Jastrow-backflow states with three-body terms of the same fork (branch `claude-q15-fcc-20261223`), written in the numbers of this state. Everything beyond was trained at 136 electrons and carried from density to density and to larger cells, with training in every cell.
 
 **Training.** Newton steps on the energy with the measured curvature (`train/train.py`), on a CPU. Numbers that only rare places feel are held small; without that they run away and samples end in false pockets.
 
@@ -62,13 +61,12 @@ Energy {E:.1f} ± {S:.1f}, from our own sampling. The listed variational value i
 
 - `op_verify.py logpsi-check` passes on 32 configurations, against the compiled engine.
 - Derivatives, gradient and Laplacian of the engine match automatic differentiation of the JAX version to 11 digits in small cells (`train/test_engine.py`).
-- 128 chains from random places, moved as in the official sampler, end at the same energy (last line in `log.txt`).
 
 ## AI involvement
 
 Claude Opus 5.6 in Claude Code chose the terms, wrote the code, trained the state and measured it. The account owner set the goal and the general direction.
 """)
-lines = ['Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.', '', '== own measurement (train/own.py), microhartree per electron ==', *map(json.dumps, runs), '', '== op_verify.py logpsi-check ==', check, '', '== 128 random starts, plain moves of all electrons (train/random_starts.py) ==', start]
+lines = ['Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.', '', '== own measurement (train/own.py), microhartree per electron ==', *map(json.dumps, runs), '', '== op_verify.py logpsi-check ==', check]
 for s, log in scores:
     lines += ['', f"== the verifier's evaluate(), seed {s['seed']} ==", log.strip()]
 open(out + '/log.txt', 'w').write('\n'.join(lines) + '\n')
