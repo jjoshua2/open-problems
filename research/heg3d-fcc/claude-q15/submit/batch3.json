@@ -290,14 +290,16 @@
   ]
  },
  "cylinders": {
-  "commit": "06fe5db854bf1e908c7f55ca591cc1b47a280bba",
+  "commit": "e23f91c188f169395dde8779df6b2a214628f5a1",
   "dir": "cylinder-dmrg",
   "tag": "v2026.12-cylinder-dmrg",
   "entries": [
    "8x16-0.5",
-   "10x10-0.5"
+   "10x10-0.5",
+   "10x10-0.6",
+   "10x10-0.7"
   ],
-  "what": "1 new entry, 8x16 cylinder, and a better state for the 10x10 entry at J2 = 0.5"
+  "what": "1 new and 3 better states"
  },
  "close": [
   {
