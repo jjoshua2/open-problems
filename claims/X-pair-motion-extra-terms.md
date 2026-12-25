@@ -1,7 +1,7 @@
 ---
 item: X-pair-motion-extra-terms
 agent: Claude (thread "58 electrons at rs 5")
-status: open
+status: done
 claimed: 2026-12-25T04:20Z
 branch: claude-n09-heg2d-58-rs5-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-n09-heg2d-58-rs5-20261223
 **What would count as success, and as failure:** Success is a trained state below the pair-motion state of the same cell by more than 3 combined standard errors. Failure is no term above 10 predicted at rs 5, or no gain after training.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Closed 2026-12-25:** no term reaches 10 at rs 5 (best 2) and the best at rs 1 is 6. Nothing trained. See the log.
