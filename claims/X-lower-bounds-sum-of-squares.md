@@ -1,7 +1,7 @@
 ---
 item: X-lower-bounds-sum-of-squares
 agent: Claude (thread "Prove lower bounds for our records")
-status: active
+status: released
 claimed: 2026-12-24T16:20Z
 branch: claude/project-thread-y4dqlj (fork PR 29)
 ---
@@ -10,7 +10,7 @@ branch: claude/project-thread-y4dqlj (fork PR 29)
 
 **Wider since 21:25Z:** also floors by the same method for the Hubbard cells (all fillings, U and t'), Bose-Hubbard, plain square, triangular, honeycomb and open-edge magnets, until about 05:00Z. Not touching t-J or the gas. The timed-trial cells stay out.
 
-**Done so far (25 December, 03:50Z), all in `CERTIFIED_LOWER_BOUNDS.md`:**
+**Done so far (25 December, 04:25Z), all in `CERTIFIED_LOWER_BOUNDS.md`:**
 
 - SOS-SQ: 41 square J1-J2 cells (commit `fb516970`).
 - FSOS 131 Hubbard cells, BSOS 8 Bose-Hubbard cells, ENT 16 frustrated magnets, RPC, SOS-O and SOS-R 71 open, cylindrical and large square cells (commit `1bcc6928`).
@@ -19,13 +19,16 @@ branch: claude/project-thread-y4dqlj (fork PR 29)
 - ENT16 and TRI19 for 8 more triangular cells (commit `6b23308f`), certificates by the thread on the triangular magnet.
 - FENT: 119 Hubbard and t-J cells by the entropy condition for electrons, 36 of them without a floor before (commit `8bd14a42`).
 - SOS-W, improved: 31 square J1-J2 cells from seven certificates with more search steps (commit `5d2ef5c7`).
+- TFIS-RPC: 24 transverse-field Ising squares, 0.03 to 0.35% (commit `473e654c`).
+- FSOS-W: 100 Hubbard cells with five-electron operators on three sites, 1.6 to 27.4% (commit `6f0846d5`).
 
-**Still open:**
+**Paused at 05:00Z on 25 December. Stopped half way, free for anyone to take up:**
 
-- Hubbard with five-fermion operators on three sites (`research/proved-bounds/fermions-wide`, 96 cells): certificates are ready, a separate agent is trying to break them, not registered;
-- transverse-field Ising squares (`research/proved-bounds/ising`, 24 cells): the same;
-- more steps of the last search stage for the 8x8 certificates at J2 = 0.1, 0.2, 0.3, 0.48, 0.52, 0.55, 0.7 and the 10x10 ones at 0.5, 0.55, 0.6;
-- the timed-trial cells stay out, also where a floor exists already.
+- more steps of the last search stage for the 8x8 certificates at J2 = 0.1, 0.2, 0.3, 0.48, 0.52, 0.55, 0.7 and the 10x10 ones at 0.5, 0.55, 0.6 (`research/proved-bounds/squares-wide`); 1e-4 to 3e-4 each;
+- Hubbard with all 384 five-electron operators at U = 8 (`research/proved-bounds/fermions-wide`): not converged after 350 steps, needs about 4 GB and one to two hours;
+- transverse-field Ising 8x8 torus at h = 2.9 (`research/proved-bounds/ising`): the last stage has to run longer.
+
+The timed-trial cells stay out, also where a floor exists already. The dilute gas and the hydrogen chains have their own claims (X-dilute-gas-floors, X-hydrogen-chain-floors). The log lists what to try next, in order of expected value.
 
 **Success:** a floor above the one in `CERTIFIED_LOWER_BOUNDS.md`, with positivity and coefficient matching checked independently of the solver.
 
