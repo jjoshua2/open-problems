@@ -1,6 +1,6 @@
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-== op_verify.py score (verifier v1.14.3 with the burn-in fix of verifier pull request #4), run in parts from saved sampler states ==
+== op_verify.py score (verifier v1.14.3 with the burn-in fix of verifier pull request #4), continued once from a saved sampler state ==
 [burn-in fix applied to MCState.sample]
 [score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 7130481
 [score] burn-in 256/256 sweeps per chain, 11.3 min
@@ -25,6 +25,71 @@ Prepared by an AI system (Claude in Claude Code), not checked by a person.
 [score] 122880 samples, 286.9 min, E_total -196.677965, sigma_total 0.00978
 [score] 131072 samples, 305.2 min, E_total -196.677611, sigma_total 0.00687
 [score] E/site -0.68290837 +- 2.4e-05, status pass, qualified True, 131072 samples, 5.09 h
+
+== op_verify.py score --second (verifier v1.14.3 with the burn-in fix of verifier pull request #4) ==
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 2847193
+[score] burn-in 256/256 sweeps per chain, 38.5 min
+[score] local-energy check (block 0): max |dE| 2.09e-11, pass True
+[score] 16384 samples, 80.1 min, E_total -196.655748, sigma_total 0.0177
+[score] 32768 samples, 116.2 min, E_total -196.660760, sigma_total 0.0134
+[score] 49152 samples, 151.7 min, E_total -196.670793, sigma_total 0.0132
+[score] 65536 samples, 189.5 min, E_total -196.676726, sigma_total 0.00956
+[score] 81920 samples, 227.7 min, E_total -196.678492, sigma_total 0.00939
+[score] 98304 samples, 263.6 min, E_total -196.677045, sigma_total 0.0101
+[score] 114688 samples, 300.8 min, E_total -196.682248, sigma_total 0.01
+[score] 131072 samples, 337.6 min, E_total -196.682742, sigma_total 0.00689
+[score] E/site -0.68292619 +- 2.4e-05, status warn, qualified True, 131072 samples, 5.63 h
+
+== op_verify.py combine ==
+{
+ "instance_id": "Hubbard/rectangular-6x48_288_P_132_8",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 7130481,
+   "energy_per_site": -0.6829083715092441,
+   "sigma_per_site": 2.3845544203149866e-05,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 18312.711350421996,
+   "state_hash": "d525895abb83644d",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2847193,
+   "energy_per_site": -0.6829261858177085,
+   "sigma_per_site": 2.3909362401852076e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 20254.119833142002,
+   "state_hash": "d525895abb83644d",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.527552369580189,
+ "energy_per_site": -0.682917254857021,
+ "sigma_per_site": 1.688386391867282e-05,
+ "energy_total": -196.68016939882204,
+ "sigma_total": 0.0048625528085777725,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
 
 == own measurement (own C++ sampler) ==
 E/site -0.682918 +- 0.000052   128 chains from random configurations, double precision, 224 samples per chain three sweeps apart, n 28672, seed 4132
