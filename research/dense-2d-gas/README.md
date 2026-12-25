@@ -41,8 +41,9 @@ Our states with equal numbers of up and down electrons are not exact singlets, b
 | 18 | 39 ± 2 | 23 ± 2 | 15 ± 1 | 13 ± 1 |
 | 26 | 197 ± 13 | 115 ± 12 | 75 ± 6 | |
 | 42 | 63 ± 14 | 27 ± 3 | 25 ± 3 | |
+| 114 | | | 94 ± 28 (only 256 samples) | |
 
-`<S^2>` is only 0.011 or less in all of these. Again 26 electrons stand out. At rs 0.5 and 1 there the gain is 2 to 2.5 error bars of our entries, elsewhere at most 1.6. Such a state costs 1 + (N/2)^2 values of psi for each move, 170 at 26 electrons, so a full run on 4 CPU cores would take many hours. We made no entries from it.
+`<S^2>` is only 0.011 or less up to 42 electrons, and 0.08 ± 0.03 at 114. Again 26 electrons stand out. At rs 0.5 and 1 there the gain is 2 to 2.5 error bars of our entries, up to 1.6 at 18 and 42. At 114 the number is too rough to rely on. Such a state costs 1 + (N/2)^2 values of psi for each move, 170 at 26 electrons, so a full run on 4 CPU cores would take many hours. We made no entries from it.
 
 ## Energies of the first generation (hartree per electron)
 
