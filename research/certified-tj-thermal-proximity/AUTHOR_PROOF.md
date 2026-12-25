@@ -1,0 +1,55 @@
+# Rigorous finite-temperature canonical t-J hole-proximity probabilities
+Research candidate pending independent audit. Transfer from independently audited exact finite-ground-state t-J proximity proof: archive manifest Git 430e57a1c7148f23b280472e2f433f47f8f73223, whole SHA c4141789d6b2d24a80df81a787a9ba949eeaca27b51d8f3dabe8e2c7b16d3a75; exact claims Git 3c232f0e5a070e76af134baf47be027e703c78e7. Independent AUDIT.md from prior replay included. Six exact two-block projected trial uppers (independently literal CAR replayed) and calibrated 4×4 exact prior trial from that archive; no nominal ED/VMC inputs. Existing certified energy lower comparators latest CSV blob 0488ac594897cef6ca6d949fd0543af2109aaa0b, exact actual source pin/current all seven raw SHA matches, source receipts included. Thermal energy scale kBT/t, t=1, energies TOTAL (not per site), entropy dimensionless in nats (S/k_B). Fixed Nu,Nd canonical projected t-J, no grand-canonical replacement or phase claim. Full finite Gibbs density matrix and event projection may not commute.
+
+## Exact model/event rank and results
+A=number unordered nearest-neighbor hole-hole bonds. For two holes, event A=1 is adjacency. For four holes on actual tilted26 bipartite graph, C=1[A≥3] exactly all four holes forming one connected NN cluster. Graph periods (5,1),(-1,5), quotient r=x−5y mod26, shifts ±1,±5, 52 edges; no triangles. Disconnected induced graph on four vertices has at most two edges (3+1 without triangle, or 2+2), connected has at least3; actual max4. Independent graph traversal checks every actual global mask. Actual 4×4 O 24 edges, 120 masks, adjacency24. Tilted26 h2 325 masks, adjacency52. Tilted26 h4 14950 masks, connected494. Spin dimension per hole mask fixed = binom(N−h,Nu). Exact canonical dimension D, event rank dE, complement dC:
+- 4×4 O h2 7+7: D=411840, dE=82368, p0=dE/D=1/5.
+- tilted26 P h2 12+12: D=878850700, dE=140616112, p0=4/25.
+- tilted26 P h4 11+11: D=10546208400, dE=348483408, p0=494/14950.
+
+Across 7 actual fixed sectors and 21 positive temperatures each (147 rows), 114 strict upper probabilities, vs 53 nontrivial using simple S≤ln D cap even with best free-energy trial and all λ. Additional 27 exact positive tilt row certificates (same prior local spin witnesses, from prior frozen approximate λ scan) improve 42 thermal upper endpoints and extend 13 previously trivial temperature points. All 22 strictly positive lower bounds occur only at very high T≥50 (entropy-induced canonical counting constraints near p0, not evidence of attraction/pair binding); at T≤1 all positive lower attempts fail. Mid-temperature gaps where no nontrivial upper are explicitly retained; no interpolation of certified T points. Conditional diagonal entropy reference q=ones gave no stronger final endpoints on this grid, retained as check.
+
+Examples displayed as exact 1e-6 outward grid upper probabilities (no assumption monotonic p(T)):
+
+| event/geometry | J | T=0 prior upper | T=.05 | T=.1 | T=.2 |
+|---|---:|---:|---:|---:|---:|
+| 4×4 O h2 adjacency | .4 | .716860716 | .801559 | .870086 | .954727 |
+| tilted26 h2 adjacency | .3 | .861848318 | .930600 | .975259 | 1 |
+| tilted26 h2 adjacency | .4 | .908923912 | .961820 | .991776 | 1 |
+| tilted26 h2 adjacency | .5 | .944918774 | .982868 | .999381 | 1 |
+| tilted26 h4 all connected | .3 | .699806376 | .786918 | .870569 | .978784 |
+| tilted26 h4 all connected | .4 | .759905461 | .845821 | .915434 | .997137 |
+| tilted26 h4 all connected | .5 | .810713363 | .891499 | .952927 | 1 |
+
+At T=.1 naive best-λ entropy cap for h4 J=.3/.4/.5 is .887211/.933150/.969873 (old single ground tilt naive .892132/.952231/1). Event entropy + additional tilts yields .870569/.915434/.952927. Calibration T=.2 prior thermal cap trivial, strengthened ≤.954727. At T=.1 h2 J=.3/.4 old single-tilt cap trivial; strengthened ≤.975259/.991776. At T=20 all naive bounds trivial, event bounds e.g. h4 J=.3 ≤.420455; at T=1000 entropy constraints force h2 J=.3 adjacency in [.108469,.216499] around p0=.16, h4 J=.5 connected probability in [.005637,.071887] around p0=.03304. These high-T positives reflect counting in finite canonical Hilbert space, not binding or superconductivity. Gibbs full rank already implies any nonempty event nonzero at finite T; here lower endpoints quantitative when >0. A bound 1 or0 means trivial, not measured event probability. All exact endpoints and methods in finiteT_results.json, original no-extra-tilt finiteT baseline in base_finiteT_results.json, all 27 additional exact λ certificates and vectors in extra_tilt_certified.json/extra_tilt_witness.json.gz.
+
+## 1. Exact entropy cap on noncommuting event
+Let ρ any density operator in canonical projected finite sector, p=TrρΠ_E. Pinch ρ by Π_E and I−Π_E. This completely positive map equals average of conjugation by identity and U=(Π_E−Π_C), hence entropy cannot decrease by concavity/unitary invariance. The block-diagonal state has entropy h(p)+p S(ρ_E)+(1−p)S(ρ_C) ≤ h(p)+p ln dE+(1−p) ln dC. Thus for all states, S(ρ)≤ln D−KL_Bernoulli(p||p0); no [H,Π_E]=0 requirement. Formula continuous at p=0,1, with 0 ln0=0.
+
+For actual canonical Gibbs ρ_T, F_T=Trρ_T H−T S(ρ_T), Gibbs variational principle gives F_T≤F_U(T) for any admissible trial. Already exact finite operator bound H−λΠ_E≥−Z_λ I from audited tilted HCB + occupied-spin pointwise majorant. Hence for Gibbs λp ≤ F_T+T S+Z_λ and so
+    λ p + T KL(p||p0) ≤ B(T)+Z_λ,  B(T)=F_U(T)+T ln D.
+For λ=0 use exact current registered total energy lower L0, Z_0=−L0. λ<0 yields lower probability constraint; do not reverse incorrectly. At T=0 recovers ground constraint (U+Z)/λ. Additional 27 positive λ values chosen from prior numeric grid as proposal only; extra_tilt.py recomputes exact same 1166 audited local masks q, exact hard-core hole adjacency and pointwise P(w), frozen new positive q and row quotient bound; no numerical eigenvalue accepted. At T>0 each affine+convex KL constraint restricts p; intersect all valid constraints. No thermal assumption about state purity.
+
+## 2. Four admissible free-energy upper trials (no nominal energy)
+Pure explicit trial state with exact total energy U from prior independently audited 13+13 block trial or exact 4×4 calibration: F≤U, B≤U+T ln D.
+Uniform canonical state I/D: energy E_uni exactly -J |E| Nu Nd/[N(N−1)], because exchange diagonal P=1/2 on opposite occupied spins, hopping diagonal zero. S=ln D, so B≤E_uni.
+Mixture of exact pure state projector |ψ><ψ| and uniform density on its orthogonal complement (dimension D−1). They commute as density projectors even though ψ may not be H eigenstate. Complement mean energy E_perp=(D E_uni−U)/(D−1), exact trace arithmetic. Optimize classical mixture probabilities; B≤−T ln[(exp(−U/T)+(D−1)exp(−E_perp/T))/D]. Valid by Gibbs variational principle, no orthogonal translates or eigenstate claim.
+Diagonal state uniform over spin configurations for each hole mask w, with arbitrary classical mask probabilities. Exact conditional energy E_diag(w)=−J E_occ(w) Nu Nd/[(N−h)(N−h−1)], hopping zero. Entropy H(mask distribution)+ln spin_dim. Optimize distribution to get B≤−T ln[(1/M)Σ_w exp(−E_diag(w)/T)], M=#hole masks. Histograms exact via occupied edge counts. All four B candidates valid simultaneous upper; use smallest outward upper.
+
+## 3. Pointwise diagonal conditional entropy reference (nonwinning but valid)
+For fixed hole-fiber norms v_w of any pure state, projected hopping bound K≥−v^T A_HCB v. Apply 2v_i v_j≤v_i²+v_j² (positive guide q=ones), and exchange bound P(w)≤certified pointwise spin projector upper, to get operator form H≥−Σ_w r(w) Π_w with r(w)=absolute HCB row sum + J Pmax(w). On mixture extends by linearity; no commutation needed. Round each r(w) upward to .01 total t. Dephase by all hole masks; conditional spin rank fixed ⇒ S≤H(p_w)+ln spin_dim. At fixed event probability p, classical Gibbs entropy inequality separately in event and complement yields
+F_T≥−T ln D + T KL_Bernoulli(p||p0)−p L_E−(1−p)L_C,
+L_E=T ln mean_{w∈E} exp(r(w)/T), likewise L_C. Directed upper L_E,L_C from exact rounded hist counts. Hence (L_C−L_E)p+T KL≤B+L_C. Correct even if reference slope negative. This additional inequality was valid but never stronger than other selected endpoints, retained as useful obstruction/control. No claim exact thermal HCB representation.
+
+## 4. Exact directed logarithm/exponential and convex root exclusion
+Use copied typed thermal certificate v2 algebra (own prior independently audited refactor archive raw44a455ba3399f5e61178e9e9d692a0cb4ba3b64a SHA0297a65dd69c90eaa4979892dd9452c6a9562afca42dafdf9120c54df4463182). All values Fraction; finiteT.py invokes ln with binary reduction to [1,2] and positive atanh series, q=(x−1)/(x+1), partial sum 2Σ q^(2k+1)/(2k+1), tail bounded 2q^(2N+1)/((2N+1)(1−q²)); outward grid lower/upper. Exponential positive Taylor with range reduction v≤1/2, tail geometric ratio bound, directed squaring; reciprocal for negatives. For x<−100 use [0,2^-100] from e>2; stable log-mean-exp subtracts max exponent before summing and preserves positive lower from max term. No floating logarithms or exponential acceptance. Inputs exact model J and dimension/temperature, probabilities dimensionless.
+For each inequality a p + T KL(p||p0) ≤ C, define convex left side g. On rational 1e-6 grid, certify g(p)>C with outward **lower** KL and C upper, plus derivative lower≥0 for upper-tail exclusion (or derivative upper≤0 lower-tail exclusion). Convex derivative monotone, so all larger/smaller p excluded respectively; endpoints 0/1 treated by one-sided derivative limits. Bisection of exact monotone exclusion predicate returns outward rational bound, not approximate optimization. Intersect and clamp to [0,1]. Naive entropy cap comparator omits KL, otherwise same F_U and all λ; also prior single-tilt baseline fully re-evaluated and exactly matches. This is a finite canonical equilibrium theorem, not all-state finite-temperature bound; entropy cap itself all-state. Original trial and tilted operator bounds apply to all relevant states in fixed sector.
+
+## Replay and sources
+Normal Python3 + NumPy/SciPy, no network or GPU. 
+    export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+    python -B histograms.py --verify
+    python -B extra_tilt.py --verify
+    python -B finiteT.py --verify
+    sha256sum -c SHA256SUMS
+Exact source and geometry checks, all old local positive q reverified, exact additional positive-vector tilt certificates fixed, entropy root checks and both baseline/final results replay. Full prior trial/ground tilted archive externally pinned as above and independently audited, not duplicated in full here. Included exact trial and ground tilted result tables and prior independent AUDIT.md. No public edits. Independent reviewer should check entropy/conditional Gibbs variational math, lower/upper tilt signs, canonical degeneracy and Ediag traces, additional fixed q equality, exact log intervals and tail monotonic exclusion. No binding, superconductivity, ODLRO, attraction, phase, or extrapolated transition claim.

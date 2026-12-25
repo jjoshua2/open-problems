@@ -1,0 +1,32 @@
+{
+  "archive": "qmbl_tj_thermal_proximity.tar.gz",
+  "bytes": 231621,
+  "sha256": "d1dff0a99be17959af5126e1b313a287365b2731a552630e8e8fba1d28b43556",
+  "reconstruct": "Concatenate raw parts in listed order; for text-only retrieval base64-decode each armor separately.",
+  "parts": [
+    {
+      "file": "qmbl_tj_thermal_proximity.tar.gz.part00",
+      "sha256": "d4161da766a05a8cbc31ca78ddc5149348b6b830ea3e06e5bfc6454431c35ef8",
+      "raw": "59966a5e8f91c8000070f9a72b1fbe9876bfeeb1",
+      "armor": "1ed0b0e161f86f17df0e6b5819091cc1d9482a4f"
+    },
+    {
+      "file": "qmbl_tj_thermal_proximity.tar.gz.part01",
+      "sha256": "4f3f3d9c735c4299565cd600f763d8efa355e851f082dfb20e9e3fb918b8d960",
+      "raw": "7d7d7e910a54d970e96f79b9a32ef1c121095538",
+      "armor": "e0a40db7f658a01d0d24a5ea05dabab951f7c73d"
+    },
+    {
+      "file": "qmbl_tj_thermal_proximity.tar.gz.part02",
+      "sha256": "fa9cf5064dd8c48210b797d1c04a0881110d9e9376a1dc0f5237267185087728",
+      "raw": "94553691e7c61af78bec4d536bf761d70f137dd9",
+      "armor": "12ddfb2b1eda341f345c7de04018b55cd158d83e"
+    },
+    {
+      "file": "qmbl_tj_thermal_proximity.tar.gz.part03",
+      "sha256": "a7c59141c3f9898ecdca393435f449e91c151e8123da6233f4583c5655f54d63",
+      "raw": "cdb39cd9be817e464afe87fa504ab300806014b7",
+      "armor": "e466fcce4ed98723808d92dc87cfe5754ac84a47"
+    }
+  ]
+}

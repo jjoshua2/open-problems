@@ -1,0 +1,37 @@
+[
+  {
+    "file": "square_16_O_h2_J0.4.json",
+    "pin": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "current": "d78b7184f03b8068222ccfb2b53df470ba17c26e"
+  },
+  {
+    "file": "square_26_P_h2_J0.3.json",
+    "pin": "3f863dc29b27a0f8b4285b13a9b0d4185c622705",
+    "current": "3f863dc29b27a0f8b4285b13a9b0d4185c622705"
+  },
+  {
+    "file": "square_26_P_h2_J0.4.json",
+    "pin": "0725a0da04906029c0dc0305377a6f0d4de9df2b",
+    "current": "0725a0da04906029c0dc0305377a6f0d4de9df2b"
+  },
+  {
+    "file": "square_26_P_h2_J0.5.json",
+    "pin": "21968e03c2bddce252d99da47e50b78e7646e6d3",
+    "current": "21968e03c2bddce252d99da47e50b78e7646e6d3"
+  },
+  {
+    "file": "square_26_P_h4_J0.3.json",
+    "pin": "526a82a94508d138813ff1e92e222403de6a7558",
+    "current": "526a82a94508d138813ff1e92e222403de6a7558"
+  },
+  {
+    "file": "square_26_P_h4_J0.4.json",
+    "pin": "4bbb389013553082732539e92bc3a527a45425c2",
+    "current": "4bbb389013553082732539e92bc3a527a45425c2"
+  },
+  {
+    "file": "square_26_P_h4_J0.5.json",
+    "pin": "74bf0355e382fc01cafa25e2da96ca9da4361a6e",
+    "current": "74bf0355e382fc01cafa25e2da96ca9da4361a6e"
+  }
+]
