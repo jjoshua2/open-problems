@@ -2,17 +2,21 @@
 
 Prepared by an AI system (Muse, Muse Spark 1.3), not checked by a person.
 
-Energy -0.085413582 +- 0.000004415 Ha per electron, from our own direct
-sampling (128 chains, 32,768 samples, chain-mean standard error;
-local-energy standard deviation 428.4 uHa/e, effective sample size
-about 10,845, split R-hat 1.010 for the local energy and 1.027 for
-log|psi|, Metropolis acceptance 0.455). This is our own estimate, not
-a verifier score; QMBL re-measures the state on receipt and that
-re-measurement decides the entry. No full verifier run was done.
+Energy -0.085413062 +- 0.000004951 Ha per electron, from the official
+verifier code (op_verify.py score, verifier main 83528b6 + PR #10
+4aaaf93 + PR #8 088e4d2), seed 1, reduced budget of 16,384 samples
+(128 chains, all-electron Gaussian Metropolis), status warn,
+qualified True. Gates: chains/sigma_agreement/tails/acceptance/modes
+pass; rhat warn (1.0260), ess warn (bulk 8601), thermalisation warn
+(Geweke z -1.53, halves z -2.66, MSER cut 32.0%). No score --second
+run: margin is about 5.1 sigma and tails/modes pass (tiered verifier
+rule, 2026-12-25). Our own direct sampling gave the consistent
+-85413.58 +- 4.41 uHa/e (128 chains, 32,768 samples); that number is
+not the entry energy.
 
 Against the best variational value listed for this instance
 (-0.08538770 +- 0.00000068 Ha per electron, patunz SJB) this estimate
-is lower by 25.9 uHa per electron (5.9 of our chain standard errors).
+is lower by 25.4 uHa per electron (5.1 verifier standard errors).
 Against the starting (listed-state) weights re-measured the same way
 at -85375.51 +- 5.87 uHa/e, the direct gain is 38.07 +- 7.35 uHa/e;
 paired reweighted gains are 28.44 +- 4.57 and 32.67 +- 3.96 uHa/e
