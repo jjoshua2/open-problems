@@ -2,7 +2,7 @@
 item: X-heg-cap-grid
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-24T20:17Z
 branch: codex/heg-cap-grid
 ---
@@ -18,3 +18,5 @@ Check both twists, derivatives, energies, crowded starts, kinetic identities, ch
 **Related work**
 
 Q-06 measured a capped fluid only at 128/30. This extends the optimization and tests against a matched crystal. F-018 and V-001 concern different order and winding questions. Q-15 motivates checking crowded configurations.
+
+**Completed** [Results and reproducibility](../log/2026-12-25-X-heg-cap-grid-Codex.md) on 2026-12-25.
