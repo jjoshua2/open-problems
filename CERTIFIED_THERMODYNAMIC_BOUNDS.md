@@ -158,7 +158,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
 | Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1518322247/1000000000 = -1.518322247 | [-6.66,-6.073288988] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |
-| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -1486602261/1000000000 = -1.486602261 | [-6.48,-5.946409044] | -1.49 |
+| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -148828613/100000000 = -1.488286130 | [-6.48,-5.953144520] | -1.49 |
 
 [Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance. New checkerboard spin-half 4×4 and spin-one 2×6 exact normalized rational product-block upper proofs (official blobs f06a5a0abb417d3fa19867a9ad3346738c36f3d1, b619bb83ff09dbea46552ccc28da0336684da25c) give the table's first certified upper endpoints. Independent global tiling/geometry, integer Rayleigh and spin-flip cancellation of crossblock bonds passed. Both above the listed variational nominal energies (whose truncated linked-cluster contractions are not strict numerical enclosures). [Spin½ proof](research/certified-checkerboard-half-tdl-upper) and [spin1 proof](research/certified-checkerboard-spin1-tdl-upper). Both crossed-ruby intervals now have rigorous upper endpoints, above the linked-cluster nominal estimates; see new proof below. Checkerboard upper certificates submitted together with kagome as strict comparison endpoints in [QMBL #71](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/71).
 
@@ -366,3 +366,6 @@ At J2=.25/.3, exact uppers -.426719952/-.416295983, independent alternate intege
 
 ### 25 Dec 11:49 ET: finite and remaining TDL affine transfer
 Three finite floors tightened in separate finite ledger, and actual Hubbard n=.6 U4 TDL floor −1.385448044/site, strict gain .000528926. Independent exact momentum/CAR/PSD and directed TDL replay passed. [Proof and audit evidence](research/certified-hubbard-affine-finite-transfer). Other fourteen TDL screens were nonwins.
+
+### 25 Dec 11:54 ET: spin1 288-spin integer MPS refinement
+Exact symmetrized integer MPS upper −1.488286130/site raw−5.953144520, independently reverse-right FLINT contraction and geometry pass; gain .001683869 over 144 spin, still above nominal -1.49/-1.489 approximate centers. [Proof and audit](research/certified-crossedruby-288-spin1-mps). Existing half endpoint unchanged. No phase or nominal priority claim.
