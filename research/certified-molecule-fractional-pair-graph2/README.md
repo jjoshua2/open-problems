@@ -1,0 +1,3 @@
+# Fractional balanced nuclear pair graph (two rigorous continuum improvements)
+
+Proof SHA256 6637d18f1e710d754170449e982e66c3c9f9a7557b5de21be535b7e8e78d4880; independent audit SHA256 f6ea9c49a233678a9f06f0306fe064458feb9d3455bcd025a1593d93405e3d13. Actual source identity, neutral spin, edge incidence, odd-cycle charge coverage, signed dilation and all original nuclear pairs independently audited. Full 44 exact selected spectra independently replayed by root. CH3NO +41.169802604614 and water dimer +1.152347577019 Ha total relative to prior exact floors. Previous partition and numerical nonwins preserved; no new geometric coverage or exact ground-energy claim.
