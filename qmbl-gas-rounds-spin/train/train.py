@@ -71,17 +71,22 @@ if __name__ == '__main__':
     kind = np.array([k for k, w in E.where.items() for _ in range(w.start, w.stop)])[free]
     power = np.array([0.0 if k in ('c', 'cs', 'cq') or k.rstrip('0123456789') in ('u', 'H', 'V', 'W', 'J', 'N', 'O') else 0.5 for k in kind])  # derivatives by moves grow like sqrt(rs)
     center = np.where(kind == 'u0', E.flat(p)[free], 0.0)
+    fresh = []
     if a.stat:
-        z = np.load(a.stat)
-        same = {k for k in set(kind) if (z['kind'] == k).sum() == (kind == k).sum()}
-        i, j = np.isin(kind, list(same)), np.isin(z['kind'], list(same))
-        assert (kind[i] == z['kind'][j]).all()
-        g = (rs / float(z['rs'])) ** power[i]
+        z = np.load(a.stat)  # the same number has the same kind and place in it; of pair functions, which are longer in larger cells, the same place in the function of the same kind of pair
+        place = lambda kind, ch: np.concatenate([(lambda m: [(k, l // (m // ch), l % (m // ch)) if k[0] == 'u' else (k, 0, l) for l in range(m)])(int((kind == k).sum())) for k in dict.fromkeys(kind.tolist())]).tolist()
+        old = {tuple(v): l for l, v in enumerate(place(z['kind'], len(p['u0'])))}
+        now = [old.get(tuple(v), -1) for v in place(kind, len(p['u0']))]
+        i = np.array([l for l, v in enumerate(now) if v >= 0])
+        j = np.array([v for v in now if v >= 0])
+        grow = np.array([0.0 if k in ('c', 'cs', 'b', 'bs') else 0.5 for k in kind])  # sums over all electrons
+        g = (rs / float(z['rs'])) ** power[i] * (n / float(z['n'] if 'n' in z else n)) ** grow[i]
         w0 = min(float(z['W']), 7.0)
-        for M, old, f in ((S, z['S'], 1), (D, z['D'], (float(z['rs']) / rs) ** 2)):
-            M[np.ix_(i, i)] = old[np.ix_(j, j)] * g * g[:, None] * f * w0 / float(z['W'])
-        W = w0 if i.all() else 0.0
-        print('curvature of an earlier run for %d of %d numbers' % (i.sum(), P), flush=True)
+        for M, was, f in ((S, z['S'], 1), (D, z['D'], (float(z['rs']) / rs) ** 2)):
+            M[np.ix_(i, i)] = was[np.ix_(j, j)] * g * g[:, None] * f * w0 / float(z['W'])
+        W = w0
+        fresh = np.setdiff1d(np.arange(P), i)
+        print('curvature of an earlier run for %d of %d numbers' % (len(i), P), flush=True)
     avg, navg, log, seen = 0.0, 0, [], []
 
     def tame(a):  # rows far larger than the others belong to walkers next to a zero of psi; as they are, a single one can turn the whole step
@@ -92,13 +97,14 @@ if __name__ == '__main__':
         t1 = time.time()
         ac = move(a.moves)
         t2 = time.time()
-        e = E.energy(p, x)[0]
+        e, _, _, l2, g2 = E.energy(p, x)
         t3 = time.time()
         O = E.run(p, x, 2)[3][:, free]
         med = np.median(e)
         w = 10 * np.median(abs(e - med))
         ok = abs(e - med) < w
-        ec = np.where(e < med - w, med + a.push * w, np.clip(e, med - w, med + w))  # energies far too low belong to false pockets, where |psi| has a sharp peak: pushed out, not rewarded
+        trap = (e < med - w) & (l2 + g2 > 0.1 * g2)  # a false pocket: |psi| itself is curved upwards along steep slopes. Next to a true zero, where the energy is far off as well, it is nearly linear and the sum small
+        ec = np.where(trap, med + a.push * w, np.clip(e, med - w, med + w))  # pushed out, not rewarded
         O0 = O - O.mean(0)
         seen = [*seen[-5:], O0]
         O0 = tame(O0)
@@ -106,6 +112,9 @@ if __name__ == '__main__':
         y, _, _ = E.sample(p, x, tau, 1, rng.integers(2**62))
         dO = tame(E.run(p, y, 2)[3][:, free] - O)
         dd = (y - x) ** 2
+        if len(fresh):  # numbers without earlier curvature start with the present one
+            S[np.ix_(fresh, fresh)], D[np.ix_(fresh, fresh)] = W * O0[:, fresh].T @ O0[:, fresh] / N, W * dO[:, fresh].T @ dO[:, fresh] / N / (2 * dd.mean())
+            fresh = []
         W = a.memory * W + 1
         S, D, F = a.memory * S + O0.T @ O0 / N, a.memory * D + dO.T @ dO / N / (2 * dd.mean()), a.memory * F + g
         x = y
@@ -140,7 +149,7 @@ if __name__ == '__main__':
         log.append((e[ok].mean() / n * 1e6, e[ok].std() / np.sqrt(ok.sum()) / n * 1e6))
         t4 = time.time()
         print(
-            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} low {(e < med - w).sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
+            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} trap {trap.sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
             f' mix {" ".join("%.2f" % v for v in p["t"])} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
             flush=True,
         )
@@ -148,4 +157,4 @@ if __name__ == '__main__':
         if it % 10 == 9 or it == a.iters - 1:
             np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
             os.replace(a.out + '.tmp.npz', a.out)
-            np.savez(a.out + '.stat.npz', S=S.astype(np.float32), D=D.astype(np.float32), W=W, kind=kind, rs=rs)
+            np.savez(a.out + '.stat.npz', S=S.astype(np.float32), D=D.astype(np.float32), W=W, kind=kind, rs=rs, n=n)
