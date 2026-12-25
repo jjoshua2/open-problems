@@ -1,0 +1,20 @@
+{
+  "archive": "qmbl_tj_highT_canonical.tar.gz",
+  "bytes": 103625,
+  "sha256": "8e52960262cba72007a9a8ed61230a4357de637f00722cdac6b84ed3b3328609",
+  "reconstruct": "Concatenate raw parts in order; if text retrieval decode each armor separately.",
+  "parts": [
+    {
+      "file": "qmbl_tj_highT_canonical.tar.gz.part00",
+      "sha256": "c38ca0dc9c590c0a3598bc5a1e43a58e5e28dc3113048052ccbc795e76dbf2b6",
+      "raw": "58d4391af8c90dc7989850f662e62eef066f747f",
+      "armor": "c9758444cdcefb9a9795910b1fd24af51e1dbc48"
+    },
+    {
+      "file": "qmbl_tj_highT_canonical.tar.gz.part01",
+      "sha256": "47cb9fb37c25f0d7f5414af7cb76749154f76e0e6852c5fcddc70b8142338e0e",
+      "raw": "c49e695e2e31c3f0c1794e49e5a0ecb390cc47b4",
+      "armor": "ed770a0457701495af1cb5d0de227a46db1e2e35"
+    }
+  ]
+}

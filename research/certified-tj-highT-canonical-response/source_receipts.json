@@ -1,0 +1,167 @@
+[
+  {
+    "file": "honeycomb-flake24_24_O_h1_J0.333333.json",
+    "pin": "e0ab528b35edd6caf49decaf62eb3e2c5b7a6dac",
+    "current": "e0ab528b35edd6caf49decaf62eb3e2c5b7a6dac"
+  },
+  {
+    "file": "honeycomb-flake24_24_O_h2_J0.333333.json",
+    "pin": "0703203927f0f0364daa460548a6c4db992abda2",
+    "current": "0703203927f0f0364daa460548a6c4db992abda2"
+  },
+  {
+    "file": "ladder-2x11_22_P_h2_J0.5.json",
+    "pin": "fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b",
+    "current": "fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b"
+  },
+  {
+    "file": "ladder-2x13_26_P_h2_J0.5.json",
+    "pin": "ac9a0e9d997f441f8df0038753324bf527efe1a4",
+    "current": "ac9a0e9d997f441f8df0038753324bf527efe1a4"
+  },
+  {
+    "file": "ladder-3x6_18_A_h1_J0.5.json",
+    "pin": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098",
+    "current": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098"
+  },
+  {
+    "file": "ladder-3x6_18_A_h2_J0.5.json",
+    "pin": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+    "current": "f4577febed74d0841b9dcf6b06b3437c5a661393"
+  },
+  {
+    "file": "rectangular-4x8_32_O_h4_J0.4.json",
+    "pin": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    "current": "ae94aef35cea5ea6073dae0d6f97be22cacf374f"
+  },
+  {
+    "file": "rectangular-6x16_96_PO_h8_J0.35.json",
+    "pin": "041e89bca61d08e36c3a7e2d736837989eaf692f",
+    "current": "041e89bca61d08e36c3a7e2d736837989eaf692f"
+  },
+  {
+    "file": "rectangular-6x8_48_O_h6_J0.4.json",
+    "pin": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    "current": "a73d11c8d86cf7678191040996d612aa8b7ee6ea"
+  },
+  {
+    "file": "rectangular-8x10_80_O_h10_J0.4.json",
+    "pin": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    "current": "628583b90193c331c95b0d82ce64fd29a915c2c5"
+  },
+  {
+    "file": "rectangular-8x12_96_O_h12_J0.4.json",
+    "pin": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    "current": "7d30a1ccfef4b232ffa972316b95568eda5012ef"
+  },
+  {
+    "file": "square_144_O_h18_J0.4.json",
+    "pin": "012850d35edc20d10a1d48986894589abfe70a51",
+    "current": "012850d35edc20d10a1d48986894589abfe70a51"
+  },
+  {
+    "file": "square_16_O_h2_J0.4.json",
+    "pin": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "current": "d78b7184f03b8068222ccfb2b53df470ba17c26e"
+  },
+  {
+    "file": "square_18_P_h2_J0.4.json",
+    "pin": "cc58a1dbffce2c7043861c76b64671eee173afac",
+    "current": "cc58a1dbffce2c7043861c76b64671eee173afac"
+  },
+  {
+    "file": "square_26_P_h2_J0.3.json",
+    "pin": "3f863dc29b27a0f8b4285b13a9b0d4185c622705",
+    "current": "3f863dc29b27a0f8b4285b13a9b0d4185c622705"
+  },
+  {
+    "file": "square_26_P_h2_J0.4.json",
+    "pin": "0725a0da04906029c0dc0305377a6f0d4de9df2b",
+    "current": "0725a0da04906029c0dc0305377a6f0d4de9df2b"
+  },
+  {
+    "file": "square_26_P_h2_J0.5.json",
+    "pin": "21968e03c2bddce252d99da47e50b78e7646e6d3",
+    "current": "21968e03c2bddce252d99da47e50b78e7646e6d3"
+  },
+  {
+    "file": "square_26_P_h2_J0.6.json",
+    "pin": "37f3eb4d4989d04f5ef0144dca145a9d34d28090",
+    "current": "37f3eb4d4989d04f5ef0144dca145a9d34d28090"
+  },
+  {
+    "file": "square_26_P_h2_J0.8.json",
+    "pin": "cb61cb1bb70294ce77ad64c65e1b4c10f85ad948",
+    "current": "cb61cb1bb70294ce77ad64c65e1b4c10f85ad948"
+  },
+  {
+    "file": "square_26_P_h2_J1.json",
+    "pin": "47009dc19a1587cbaa9b1735ab0c13c7b8e9f7e7",
+    "current": "47009dc19a1587cbaa9b1735ab0c13c7b8e9f7e7"
+  },
+  {
+    "file": "square_26_P_h4_J0.3.json",
+    "pin": "526a82a94508d138813ff1e92e222403de6a7558",
+    "current": "526a82a94508d138813ff1e92e222403de6a7558"
+  },
+  {
+    "file": "square_26_P_h4_J0.4.json",
+    "pin": "4bbb389013553082732539e92bc3a527a45425c2",
+    "current": "4bbb389013553082732539e92bc3a527a45425c2"
+  },
+  {
+    "file": "square_26_P_h4_J0.5.json",
+    "pin": "74bf0355e382fc01cafa25e2da96ca9da4361a6e",
+    "current": "74bf0355e382fc01cafa25e2da96ca9da4361a6e"
+  },
+  {
+    "file": "square_26_P_h4_J0.6.json",
+    "pin": "a2884ebe51afc661acc7ebc51a442f993b5047f5",
+    "current": "a2884ebe51afc661acc7ebc51a442f993b5047f5"
+  },
+  {
+    "file": "square_26_P_h4_J0.8.json",
+    "pin": "0f1632ef79979d87efb62bf314f9d05ae3ab91cb",
+    "current": "0f1632ef79979d87efb62bf314f9d05ae3ab91cb"
+  },
+  {
+    "file": "square_26_P_h4_J1.json",
+    "pin": "1bb245a90bb9697a627fb92f36f9eb095d42703c",
+    "current": "1bb245a90bb9697a627fb92f36f9eb095d42703c"
+  },
+  {
+    "file": "square_32_P_h1_J0.3_tp0.3_tpp-0.2.json",
+    "pin": "7e75ec25c2648e34dfb42ecf819e078289e16b58",
+    "current": "7e75ec25c2648e34dfb42ecf819e078289e16b58"
+  },
+  {
+    "file": "square_32_P_h2_J0.3_tp0.3_tpp-0.2.json",
+    "pin": "b21695c00eb434c0501a6f218f01a42662bd12a6",
+    "current": "b21695c00eb434c0501a6f218f01a42662bd12a6"
+  },
+  {
+    "file": "square_32_P_h4_J0.3_tp0.3_tpp-0.2.json",
+    "pin": "90444fc3c7696bf66c1fdfd4c0d2ab784d2f04a7",
+    "current": "90444fc3c7696bf66c1fdfd4c0d2ab784d2f04a7"
+  },
+  {
+    "file": "square_64_O_h1_J0.333333.json",
+    "pin": "23ed02959bc6af7e10c7b6979a5f9f10cf639799",
+    "current": "23ed02959bc6af7e10c7b6979a5f9f10cf639799"
+  },
+  {
+    "file": "square_64_O_h8_J0.4.json",
+    "pin": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    "current": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1"
+  },
+  {
+    "file": "square_64_P_h14_J0.2.json",
+    "pin": "95378a47fb04ba2b9fdc5c0275c9a2b2f5c24c08",
+    "current": "95378a47fb04ba2b9fdc5c0275c9a2b2f5c24c08"
+  },
+  {
+    "file": "square_64_P_h8_J0.4.json",
+    "pin": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489",
+    "current": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489"
+  }
+]

@@ -1,0 +1,52 @@
+PASS projected literal CAR directed spin-summed norm1; exchange projector norm1, local charge-neutral, global species neutral; noncontiguous spectator checks
+PASS removed-hop zero atomic compression and negative exchange projectors, all nonempty 3-site support choices
+PASS tilted period integer winding lower length 3 3 1 6
+PASS tilted period integer winding lower length 5 1 1 6
+PASS tilted period integer winding lower length 4 4 2 4
+canonical ring AP exact winding coefficients even 0 sectors 10
+canonical ring AP exact winding coefficients even 1 sectors 10
+canonical ring AP exact winding coefficients even 2 sectors 10
+canonical ring AP exact winding coefficients even 3 sectors 10
+canonical ring AP exact winding coefficients even 4 sectors 10
+PASS balanced connected colored multisets 150 first winding pure hop m=L {1: 1, -1: 1}
+PASS marked colored multiset injection 63 disconnected 15 exchange-containing 38
+PASS marked colored multiset injection 21 disconnected 9 exchange-containing 7
+actual tJ/honeycomb-flake24_24_O_h1_J0.333333 T 8 Q 0.987375 minimum winding None
+actual tJ/honeycomb-flake24_24_O_h2_J0.333333 T 8 Q 0.987375 minimum winding None
+actual tJ/ladder-2x11_22_P_h2_J0.5 T 10 Q 0.970821 minimum winding 11
+actual tJ/ladder-2x13_26_P_h2_J0.5 T 10 Q 0.970821 minimum winding 13
+actual tJ/ladder-3x6_18_A_h1_J0.5 T 15 Q 0.9969666666666667 minimum winding 6
+actual tJ/ladder-3x6_18_A_h2_J0.5 T 15 Q 0.9969666666666667 minimum winding 6
+actual tJ/rectangular-4x8_32_O_h4_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/rectangular-6x16_96_PO_h8_J0.35 T 13 Q 0.9640243076923077 minimum winding 6
+actual tJ/rectangular-6x8_48_O_h6_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/rectangular-8x10_80_O_h10_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/rectangular-8x12_96_O_h12_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/square_144_O_h18_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/square_16_O_h2_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/square_18_P_h2_J0.4 T 14 Q 0.9618382857142858 minimum winding 6
+actual tJ/square_26_P_h2_J0.3 T 12 Q 0.9657893333333334 minimum winding 6
+actual tJ/square_26_P_h2_J0.4 T 14 Q 0.9618382857142858 minimum winding 6
+actual tJ/square_26_P_h2_J0.5 T 15 Q 0.9969666666666667 minimum winding 6
+actual tJ/square_26_P_h2_J0.6 T 17 Q 0.9867661176470588 minimum winding 6
+actual tJ/square_26_P_h2_J0.8 T 21 Q 0.9712001904761904 minimum winding 6
+actual tJ/square_26_P_h2_J1 T 24 Q 0.9831666666666666 minimum winding 6
+actual tJ/square_26_P_h4_J0.3 T 12 Q 0.9657893333333334 minimum winding 6
+actual tJ/square_26_P_h4_J0.4 T 14 Q 0.9618382857142858 minimum winding 6
+actual tJ/square_26_P_h4_J0.5 T 15 Q 0.9969666666666667 minimum winding 6
+actual tJ/square_26_P_h4_J0.6 T 17 Q 0.9867661176470588 minimum winding 6
+actual tJ/square_26_P_h4_J0.8 T 21 Q 0.9712001904761904 minimum winding 6
+actual tJ/square_26_P_h4_J1 T 24 Q 0.9831666666666666 minimum winding 6
+actual tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2 T 15 Q 0.965688 minimum winding 4
+actual tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2 T 15 Q 0.965688 minimum winding 4
+actual tJ/square_32_P_h4_J0.3_tp0.3_tpp-0.2 T 15 Q 0.965688 minimum winding 4
+actual tJ/square_64_O_h1_J0.333333 T 13 Q 0.9482083076923077 minimum winding None
+actual tJ/square_64_O_h8_J0.4 T 14 Q 0.9618382857142858 minimum winding None
+actual tJ/square_64_P_h14_J0.2 T 10 Q 0.965688 minimum winding 8
+actual tJ/square_64_P_h8_J0.4 T 14 Q 0.9618382857142858 minimum winding 8
+generic square sufficient 1/5 10 120711/125000 0.965688
+generic square sufficient 3/10 12 362171/375000 0.9657893333333334
+generic square sufficient 2/5 14 1683217/1750000 0.9618382857142858
+generic square sufficient 1/2 16 239277/250000 0.957108
+generic square sufficient 1 24 5899/6000 0.9831666666666666
+PASS all33 actual source/geometry threshold checks and exact tail identities, negative T=13 J=.4
