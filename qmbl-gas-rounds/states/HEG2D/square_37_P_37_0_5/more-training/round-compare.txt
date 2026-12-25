@@ -1,0 +1,1 @@
+65536 samples: A -144714.18 +- 2.41, B -144715.10 +- 2.34, B - A -0.92 +- 1.10; own samples only -144715.83 -144713.48, spread 493.9 506.7; rms change of log|psi| 0.007; t 151
