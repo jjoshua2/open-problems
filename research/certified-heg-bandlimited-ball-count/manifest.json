@@ -1,0 +1,28 @@
+{
+  "format": "HEG signed bandlimited count minorant v1",
+  "proof": "0922db7d428d0185b93dd2c1820a5c222ff0f7c7",
+  "checker": {
+    "fourier_py": "7aaedd78e6fdf44da9e9a23892028d07d113527e",
+    "endpoints_py": "3ab69b8bf3c9b0731bb8ae01f6bc598689b50929",
+    "anchors": "f2bf33d4b0c1c347a4962363ff546bed62d26576",
+    "fourier_rows": "caf0d6956c2d21cca77ccf64342a7ec674281a88",
+    "finite_results": "6b3c7c434c6fcdb1104f52c6f444eb81a3d9360f",
+    "tdl_results": "3063d58a74b14c85818825baf801e7c6e1d914b7"
+  },
+  "log": "9b3e2317f908e08bde0d57f2cf0a1864a8346dd1",
+  "prior": {
+    "planar_core_audit": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+    "planar_anchor_armor": "46efa0f0beee5fc1e75d8d0df1517bdf402ae955",
+    "planar_anchor_audit": "1f8841df102042f339207c6863a10035ab5b6b11",
+    "spatial_dual_audit": "74103f2a683043e5b49ef10f7b268f23d8346f27",
+    "spatial_anchors": "4dce24e7239565df546364ab18cb59bd9a812168"
+  },
+  "scope": {
+    "finite_input": 50,
+    "finite_eligible_ids": 49,
+    "finite_eligible_radii": 134,
+    "finite_radius_nontransfers": 366,
+    "tdl": 240,
+    "dilute": 16
+  }
+}
