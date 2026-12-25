@@ -5,7 +5,12 @@
 //                                                     Z_i =       sum_j sum_G (2/N) s_s g g cos G.r_ij    second order in k: electron i moves with its hole
 //   P = sum_{i<j} tau_ab(r_ij) d_a^i d_b^j, tau_ab = sum_G (2/N) t_s g_a g_b cos G.r_ij                    correlated motion of two electrons
 //     + sum over classes L_c/N sum_{(k,l)->(K,L) in c} R_up(K<-k) R_dn(L<-l)                               lifts over the Fermi surface
+//     + sum over spins and classes M_c/N sum_{pairs {k,l}->{K,L} in c} R(K<-k) R(L<-l) - R(L<-k) R(K<-l)   lifts of two like spins
 //   (derivatives and lifts act on the determinants, R(K<-k): ratio of the determinants with orbital k replaced by the empty K)
+//   Motion of three electrons, f: type and star, V_i^f = sum_j sum_G (2/N) g sin G.r_ij, A_i^f the same with cos and without g, H_ij^f = sum_G (2/N) g g cos G.r_ij:
+//     X_i += sum_ff' r_ff' sum_j H_ij^f (V_i^f' - V_j^f')      electron i follows neighbours that are themselves displaced (second round of the backflow)
+//          + sum_ff' d_ff' V_i^f A_i^f'                         displacement in a denser or thinner neighbourhood
+//     Z_i += sum_ff' z_ff' V_i^f V_i^f'
 //   U: contact term, waves u_s, three-electron terms U3 = sum_i v_ff' V_i^f.V_i^f' + a_ff' A_i^f A_i^f'
 //   U3 grows with the cube of the number of electrons in a crowd, faster than their repulsion in U. With a cap c it enters as c N tanh(U3 / (c N)); U3 / N is about .01 in normal positions
 struct Out {
@@ -22,7 +27,7 @@ inline int S10(int a, int b, int c) {
 static const int I6[6][2] = {{0, 0}, {0, 1}, {0, 2}, {1, 1}, {1, 2}, {2, 2}};
 struct WF {
   const Gas& g;
-  int N, N3, ng, h[2], hE, oU, oY, oS, oT, o3, o0, oL, oC;
+  int N, N3, ng, h[2], hE, oU, oY, oS, oT, o3, o0, oC, or3, od3, oz3;
   V u1, u2, cg, sg;
   std::vector<std::array<int, 3>> pairs;
   int np2;
@@ -44,8 +49,10 @@ struct WF {
     oT = g.off("T");
     o3 = g.off("3v");
     o0 = g.off("3a");
-    oL = g.off("L");
     oC = g.s3 ? g.off("3c") : -1;
+    or3 = g.off("3r");
+    od3 = g.off("3d");
+    oz3 = g.off("3z");
     u1.resize(3 * ng);
     u2.resize(6 * ng);
     for (int k = 0; k < ng; k++) {
@@ -105,6 +112,67 @@ struct WF {
     gg.resize(N3);
   }
   void setp(const D* q) { p = q; }
+  bool move3() const {  // any number for the motion of three electrons?
+    if (!g.s3) return false;
+    for (int k = or3; k < oz3 + g.nf * (g.nf + 1) / 2; k++)
+      if (p[k] != 0) return true;
+    return false;
+  }
+  V W3, D3, Q3;  // sum_f' r_ff' V_i^f', sum_f' d_ff' A_i^f', sum_f' z_ff' V_i^f' (symmetric)
+  void motion3() {
+    const int nf = g.nf, S = g.s3;
+    const D iN = 1.0 / N;
+    W3.assign((size_t)N * nf * 3, 0.0);
+    Q3 = W3;
+    D3.assign((size_t)N * nf, 0.0);
+    for (int i = 0; i < N; i++) {
+      int m = 0;
+      for (int f = 0; f < nf; f++)
+        for (int q = f; q < nf; q++, m++) {
+          D z = .5 * p[oz3 + m];
+          for (int c = 0; c < 3; c++) {
+            Q3[(i * nf + f) * 3 + c] += z * F3[(i * nf + q) * 3 + c];
+            Q3[(i * nf + q) * 3 + c] += z * F3[(i * nf + f) * 3 + c];
+          }
+        }
+      for (int f = 0; f < nf; f++)
+        for (int q = 0; q < nf; q++) {
+          D3[i * nf + f] += p[od3 + f * nf + q] * A3[i * nf + q];
+          for (int c = 0; c < 3; c++) W3[(i * nf + f) * 3 + c] += p[or3 + f * nf + q] * F3[(i * nf + q) * 3 + c];
+        }
+      for (int f = 0; f < nf; f++) {
+        const D *v = &F3[(i * nf + f) * 3], *q = &Q3[(i * nf + f) * 3];
+        for (int c = 0; c < 3; c++) X[3 * i + c] += D3[i * nf + f] * v[c];
+        for (int c = 0; c < 6; c++) Zt[6 * i + c] += .5 * (v[I6[c][0]] * q[I6[c][1]] + v[I6[c][1]] * q[I6[c][0]]);
+      }
+    }
+    const int M = g.first[S];
+    V C(M), Z(M);
+    for (int ty = 0; ty < 2; ty++)
+      for (int t = 0; t < 2; t++) {  // sources j of spin t, moved electrons i of spin t (like) or 1 - t (unlike)
+        std::fill(C.begin(), C.end(), 0.0);
+        std::fill(Z.begin(), Z.end(), 0.0);
+        for (int j = g.o[t]; j < g.o[t] + g.n[t]; j++)
+          for (int s = 0; s < S; s++) {
+            const D* w = &W3[(j * nf + ty * S + s) * 3];
+            for (int k = g.first[s]; k < g.first[s + 1]; k++) {
+              D x = w[0] * u1[k] + w[1] * u1[ng + k] + w[2] * u1[2 * ng + k];
+              C[k] += x * cg[j * ng + k];
+              Z[k] += x * sg[j * ng + k];
+            }
+          }
+        int u = ty ? 1 - t : t;
+        for (int i = g.o[u]; i < g.o[u] + g.n[u]; i++)
+          for (int s = 0; s < S; s++) {
+            const D* w = &W3[(i * nf + ty * S + s) * 3];
+            for (int k = g.first[s]; k < g.first[s + 1]; k++) {
+              D x = w[0] * u1[k] + w[1] * u1[ng + k] + w[2] * u1[2 * ng + k], c = cg[i * ng + k], z = sg[i * ng + k];
+              D y = 2 * iN * (x * (c * a[t][k] + z * b[t][k]) - c * C[k] - z * Z[k]);
+              for (int e = 0; e < 3; e++) X[3 * i + e] += y * u1[e * ng + k];
+            }
+          }
+      }
+  }
   D cap() const { return oC < 0 ? 0 : N * p[oC]; }  // of the whole cell; 0: none
   void phases(const D* r) {
     int M = g.gmax;
@@ -272,14 +340,14 @@ struct WF {
     }
     // -k is the partner of k: R(-L<-l) = conj R(L<- -l). Entries with K in the positive half count twice.
     for (auto& f : g.lifts) {
-      D c = 2 * p[oL + f.c] / N;
+      D c = 2 * f.w * p[f.c] / N;
       if (c == 0) continue;
       int l = f.cL ? neg(f.l) : f.l, x = f.k * hE + f.K, y = l * hE + f.L;
-      D s = f.cL ? -1 : 1, ur = Rr[0][x], ui = Ri[0][x], vr = Rr[1][y], vi = Ri[1][y];
-      Vr[0][x] += c * vr;
-      Vi[0][x] += c * s * vi;
-      Vr[1][y] += c * ur;
-      Vi[1][y] += c * s * ui;
+      D s = f.cL ? -1 : 1, ur = Rr[f.t1][x], ui = Ri[f.t1][x], vr = Rr[f.t2][y], vi = Ri[f.t2][y];
+      Vr[f.t1][x] += c * vr;
+      Vi[f.t1][x] += c * s * vi;
+      Vr[f.t2][y] += c * ur;
+      Vi[f.t2][y] += c * s * ui;
       PL += c * (ur * vr - s * ui * vi);
     }
   }
@@ -375,6 +443,7 @@ struct WF {
       for (int c = 0; c < 3; c++) X[3 * i + c] = r[3 * i + c] + x3[c];
       for (int c = 0; c < 6; c++) Zt[6 * i + c] = z6[c];
     }
+    if (move3()) motion3();
     U3 = 0;
     int z = 0;
     for (int s = 0; s < nf; s++)

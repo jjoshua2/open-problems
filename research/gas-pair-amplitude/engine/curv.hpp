@@ -78,48 +78,96 @@ struct Curv {
     return M;
   }
 };
-// eigenvalues and vectors (rows of U) of a symmetric matrix, cyclic Jacobi
 // ridge on the parameters: combinations that hardly change psi must not run away
 inline void ridge(int n, V& K, const V& S, D mu) {
   for (int i = 0; i < n; i++) K[(size_t)i * n + i] += mu * S[(size_t)i * n + i];
 }
-inline void jacobi(int n, V& A, V& U) {
+// Eigenvalues (on the diagonal of A) and eigenvectors (rows of U) of a symmetric matrix: reduction to three diagonals with reflections, then implicit QL steps.
+inline void eigen(int n, V& A, V& U) {
   U.assign((size_t)n * n, 0.0);
   for (int i = 0; i < n; i++) U[(size_t)i * n + i] = 1;
-  for (int sw = 0; sw < 30; sw++) {
-    D off = 0, di = 0;
-    for (int i = 0; i < n; i++) {
-      di += A[(size_t)i * n + i] * A[(size_t)i * n + i];
-      for (int j = 0; j < i; j++) off += A[(size_t)i * n + j] * A[(size_t)i * n + j];
+  V d(n), e(n, 0.0), v(n), w(n), beta(n, 0.0), R((size_t)n * n, 0.0);  // R: the reflections
+  auto dot = [](const D* x, const D* y, int m) {
+    D z = 0;
+#pragma omp simd reduction(+ : z)
+    for (int k = 0; k < m; k++) z += x[k] * y[k];
+    return z;
+  };
+  for (int k = 0; k + 1 < n; k++) {
+    int m = n - k - 1;
+    const D* x = &A[(size_t)k * n + k + 1];
+    D s = std::sqrt(dot(x, x, m)), al = x[0] > 0 ? -s : s;
+    e[k] = al;
+    for (int i = 0; i < m; i++) v[i] = x[i];
+    v[0] -= al;
+    D z = dot(&v[0], &v[0], m);
+    if (m == 1 || z < 1e-300) {
+      e[k] = x[0];
+      continue;
     }
-    if (off < 1e-20 * di) break;
-    for (int p = 0; p < n; p++)
-      for (int q = p + 1; q < n; q++) {
-        D x = A[(size_t)p * n + q];
-        if (std::fabs(x) < 1e-300) continue;
-        D th = (A[(size_t)q * n + q] - A[(size_t)p * n + p]) / 2 / x, t = (th >= 0 ? 1 : -1) / (std::fabs(th) + std::sqrt(th * th + 1)),
-          c = 1 / std::sqrt(t * t + 1), s = t * c;
-        D *P = &A[(size_t)p * n], *Q = &A[(size_t)q * n], *P2 = &U[(size_t)p * n], *Q2 = &U[(size_t)q * n];
+    D b = beta[k] = 2 / z;
+    std::copy(v.begin(), v.begin() + m, &R[(size_t)k * n]);
+    for (int i = 0; i < m; i++) w[i] = b * dot(&A[(size_t)(k + 1 + i) * n + k + 1], &v[0], m);
+    D c = b / 2 * dot(&w[0], &v[0], m);
+    for (int i = 0; i < m; i++) w[i] -= c * v[i];
+    for (int i = 0; i < m; i++) {
+      D *y = &A[(size_t)(k + 1 + i) * n + k + 1], p = v[i], q = w[i];
+#pragma omp simd
+      for (int j = 0; j < m; j++) y[j] -= p * w[j] + q * v[j];
+    }
+  }
+  for (int i = 0; i < n; i++) d[i] = A[(size_t)i * n + i];
+  // rows of U: the basis of the three-diagonal matrix, U = H_last .. H_0 (acting from the right on rows)
+  for (int k = n - 2; k >= 0; k--) {
+    if (beta[k] == 0) continue;
+    int m = n - k - 1;
+    const D* r = &R[(size_t)k * n];
+    for (int i = k + 1; i < n; i++) {
+      D *y = &U[(size_t)i * n + k + 1], z = beta[k] * dot(y, r, m);
+#pragma omp simd
+      for (int j = 0; j < m; j++) y[j] -= z * r[j];
+    }
+  }
+  for (int l = 0; l < n; l++)
+    for (int it = 0; it < 80; it++) {
+      int m = l;
+      while (m + 1 < n && std::fabs(e[m]) > 1e-16 * (std::fabs(d[m]) + std::fabs(d[m + 1]))) m++;
+      if (m == l) break;
+      D g = (d[l + 1] - d[l]) / (2 * e[l]), r = std::hypot(g, 1.0);
+      g = d[m] - d[l] + e[l] / (g + (g >= 0 ? r : -r));
+      D s = 1, c = 1, p = 0;
+      int i = m - 1;
+      for (; i >= l; i--) {
+        D f = s * e[i], b = c * e[i];
+        r = std::hypot(f, g);
+        e[i + 1] = r;
+        if (r == 0) {
+          d[i + 1] -= p;
+          e[m] = 0;
+          break;
+        }
+        s = f / r;
+        c = g / r;
+        g = d[i + 1] - p;
+        r = (d[i] - g) * s + 2 * c * b;
+        p = s * r;
+        d[i + 1] = g + p;
+        g = c * r - b;
+        D *y = &U[(size_t)(i + 1) * n], *x = &U[(size_t)i * n];
 #pragma omp simd
         for (int k = 0; k < n; k++) {
-          D u = P[k], v = Q[k];
-          P[k] = c * u - s * v;
-          Q[k] = s * u + c * v;
-        }
-        for (int k = 0; k < n; k++) {
-          D &u = A[(size_t)k * n + p], &v = A[(size_t)k * n + q];
-          D uu = u, vv = v;
-          u = c * uu - s * vv;
-          v = s * uu + c * vv;
-        }
-#pragma omp simd
-        for (int k = 0; k < n; k++) {
-          D u = P2[k], v = Q2[k];
-          P2[k] = c * u - s * v;
-          Q2[k] = s * u + c * v;
+          D a = y[k], h = x[k];
+          y[k] = s * h + c * a;
+          x[k] = c * h - s * a;
         }
       }
-  }
+      if (r == 0 && i >= l) continue;
+      d[l] -= p;
+      e[l] = g;
+      e[m] = 0;
+    }
+  std::fill(A.begin(), A.end(), 0.0);
+  for (int i = 0; i < n; i++) A[(size_t)i * n + i] = d[i];
 }
 // modes of K in the metric S: x = sum_m v_m (v_m.b)/lambda_m, lambda never below the smallest excitation energy
 struct Modes {
@@ -131,7 +179,7 @@ struct Modes {
     for (int i = 0; i < n; i++) d[i] = S[(size_t)i * n + i] > 0 ? 1 / std::sqrt(S[(size_t)i * n + i]) : 0;
     for (int i = 0; i < n; i++)
       for (int j = 0; j < n; j++) A[(size_t)i * n + j] = S[(size_t)i * n + j] * d[i] * d[j] + (i == j ? (d[i] > 0 ? 1e-6 : 1) : 0);
-    jacobi(n, A, U);
+    eigen(n, A, U);
     V W((size_t)n * n);  // W=S^-1/2 rows
     for (int m = 0; m < n; m++) {
       D z = 1 / std::sqrt(std::max(A[(size_t)m * n + m], 1e-7));
@@ -155,7 +203,7 @@ struct Modes {
         D x = .5 * (B[(size_t)m * n + l] + B[(size_t)l * n + m]);
         B[(size_t)m * n + l] = B[(size_t)l * n + m] = x;
       }
-    jacobi(n, B, U);
+    eigen(n, B, U);
     T.assign((size_t)n * n, 0.0);
     lam.resize(n);
     for (int m = 0; m < n; m++) {

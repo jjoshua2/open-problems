@@ -54,12 +54,15 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
   co.resize(ng);
   si.resize(ng);
   const int nm = g.first[sH];
+  const bool m3 = move3();
+  static thread_local V T3;
+  if (m3) T3.assign((size_t)np2 * S * 10, 0.0);
   static thread_local V u3;
   if ((int)u3.size() != 10 * ng) { u3.resize(10 * ng); }
   for (int a_ = 0; a_ < 3; a_++)
     for (int b_ = a_; b_ < 3; b_++)
       for (int c = b_; c < 3; c++)
-        for (int k = 0; k < g.first[sQ]; k++) u3[S10(a_, b_, c) * ng + k] = u1[a_ * ng + k] * u1[b_ * ng + k] * u1[c * ng + k];
+        for (int k = 0; k < g.first[std::max(sQ, S)]; k++) u3[S10(a_, b_, c) * ng + k] = u1[a_ * ng + k] * u1[b_ * ng + k] * u1[c * ng + k];
   HH.assign((size_t)np2 * sH * 6, 0.0);
   VV.assign((size_t)np2 * std::max(1, S) * 3, 0.0);
   tau.assign(np2 * 6, 0.0);
@@ -95,6 +98,14 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
           D x = 0;
           for (int k = k0; k < k1; k++) x += si[k] * w[k];
           VV[((size_t)z * S + s) * 3 + c] = x;
+        }
+      if (m3 && s < S)
+        for (int m = 0; m < 10; m++) {
+          const D* w = &u3[m * ng];
+          D x = 0;
+#pragma omp simd reduction(+ : x)
+          for (int k = k0; k < k1; k++) x += si[k] * w[k];
+          T3[((size_t)z * S + s) * 10 + m] = x;
         }
       if (s < g.sB) {
         D y = p[oY + ty * g.sB + s] * kk[s];
@@ -158,6 +169,132 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
           }
       }
     }
+  // ---- motion of three electrons: slopes and Laplacians of X and Z
+  if (m3) {
+    static thread_local V dV, dA, dW, dU, dQ;
+    const size_t fe = (size_t)nf * N3;
+    dV.assign(N * fe * 3, 0.0);  // [i][f][c][e]
+    dA.assign(N * fe, 0.0);
+    for (int z = 0; z < np2; z++) {
+      int i = pairs[z][0], j = pairs[z][1], ty = pairs[z][2];
+      for (int s = 0; s < S; s++) {
+        const int f = ty * S + s;
+        const D *H = &HH[((size_t)z * sH + s) * 6], *v = &VV[((size_t)z * S + s) * 3];
+        D *x = &dV[(i * nf + f) * 3 * (size_t)N3], *y = &dV[(j * nf + f) * 3 * (size_t)N3], *u = &dA[(i * nf + f) * (size_t)N3], *w = &dA[(j * nf + f) * (size_t)N3];
+        for (int c = 0; c < 3; c++) {
+          for (int a_ = 0; a_ < 3; a_++) {
+            D h = kk[s] * H[S6[a_][c]];
+            x[a_ * N3 + 3 * i + c] += h;
+            x[a_ * N3 + 3 * j + c] = -h;
+            y[a_ * N3 + 3 * j + c] += h;
+            y[a_ * N3 + 3 * i + c] = -h;
+          }
+          D h = kk[s] * v[c];
+          u[3 * i + c] -= h;
+          u[3 * j + c] = h;
+          w[3 * j + c] += h;
+          w[3 * i + c] = -h;
+        }
+      }
+    }
+    // the sums over f' with their slopes: W (r), U (d), Q (z, symmetric)
+    V CC(nf * nf), cd(nf * nf), cz(nf * nf), g2(nf);
+    int m = 0;
+    for (int f = 0; f < nf; f++) {
+      g2[f] = -2 * g.G2[f % S];
+      for (int q = 0; q < nf; q++) {
+        CC[f * nf + q] = p[or3 + f * nf + q];
+        cd[f * nf + q] = p[od3 + f * nf + q];
+      }
+      for (int q = f; q < nf; q++, m++) {
+        cz[f * nf + q] += .5 * p[oz3 + m];
+        cz[q * nf + f] += .5 * p[oz3 + m];
+      }
+    }
+    dW.assign(N * fe * 3, 0.0);
+    dQ.assign(N * fe * 3, 0.0);
+    dU.assign(N * fe, 0.0);
+    V lW((size_t)N * nf * 3, 0.0), lQ = lW, lU((size_t)N * nf, 0.0);
+    for (int i = 0; i < N; i++) {
+      axpys(nf, nf, 3 * (size_t)N3, &CC[0], nf, &dV[i * fe * 3], 3 * N3, &dW[i * fe * 3], 3 * N3, 1);
+      axpys(nf, nf, 3 * (size_t)N3, &cz[0], nf, &dV[i * fe * 3], 3 * N3, &dQ[i * fe * 3], 3 * N3, 1);
+      axpys(nf, nf, N3, &cd[0], nf, &dA[i * fe], N3, &dU[i * fe], N3, 1);
+      for (int f = 0; f < nf; f++)
+        for (int q = 0; q < nf; q++) {
+          lU[i * nf + f] += cd[f * nf + q] * g2[q] * A3[i * nf + q];
+          for (int c = 0; c < 3; c++) {
+            lW[(i * nf + f) * 3 + c] += CC[f * nf + q] * g2[q] * F3[(i * nf + q) * 3 + c];
+            lQ[(i * nf + f) * 3 + c] += cz[f * nf + q] * g2[q] * F3[(i * nf + q) * 3 + c];
+          }
+        }
+    }
+    auto sum = [&](const D* x, const D* y) {
+      D z = 0;
+#pragma omp simd reduction(+ : z)
+      for (int e = 0; e < N3; e++) z += x[e] * y[e];
+      return z;
+    };
+    auto ad = [&](D* to, D x, const D* u) {
+#pragma omp simd
+      for (int e = 0; e < N3; e++) to[e] += x * u[e];
+    };
+    for (int i = 0; i < N; i++)
+      for (int f = 0; f < nf; f++) {
+        const D *v = &F3[(i * nf + f) * 3], *qv = &Q3[(i * nf + f) * 3], *lq = &lQ[(i * nf + f) * 3], *dv = &dV[(i * fe + f * (size_t)N3) * 3], *dq = &dQ[(i * fe + f * (size_t)N3) * 3];
+        const D u = D3[i * nf + f], *du = &dU[i * fe + f * (size_t)N3];
+        for (int c = 0; c < 3; c++) {
+          D* to = &dX[(size_t)(3 * i + c) * N3];
+          ad(to, u, dv + c * N3);
+          ad(to, v[c], du);
+          LX[3 * i + c] += g2[f] * v[c] * u + v[c] * lU[i * nf + f] + 2 * sum(dv + c * N3, du);
+        }
+        for (int m = 0; m < 6; m++) {
+          int a_ = I6[m][0], b_ = I6[m][1];
+          D* to = &dZ[(size_t)(6 * i + m) * N3];
+          ad(to, qv[b_], dv + a_ * N3);
+          ad(to, qv[a_], dv + b_ * N3);
+          LZ[6 * i + m] += g2[f] * v[a_] * qv[b_] + v[a_] * lq[b_] + 2 * sum(dv + a_ * N3, dq + b_ * N3);
+        }
+      }
+    // second round: M_ij = sum_s H_ij^s (W_i^s - W_j^s)
+    static thread_local V dD, dM;
+    dD.resize(3 * N3);
+    dM.resize(3 * N3);
+    for (int z = 0; z < np2; z++) {
+      int i = pairs[z][0], j = pairs[z][1], ty = pairs[z][2];
+      D lM[3] = {0, 0, 0};
+      std::fill(dM.begin(), dM.end(), 0.0);
+      for (int s = 0; s < S; s++) {
+        const int f = ty * S + s;
+        const D *H = &HH[((size_t)z * sH + s) * 6], *t3 = &T3[((size_t)z * S + s) * 10], *wi = &dW[(i * fe + f * (size_t)N3) * 3], *wj = &dW[(j * fe + f * (size_t)N3) * 3];
+        D dd[3], ld[3];
+        for (int c = 0; c < 3; c++) {
+          dd[c] = W3[(i * nf + f) * 3 + c] - W3[(j * nf + f) * 3 + c];
+          ld[c] = lW[(i * nf + f) * 3 + c] - lW[(j * nf + f) * 3 + c];
+        }
+#pragma omp simd
+        for (int e = 0; e < 3 * N3; e++) dD[e] = wi[e] - wj[e];
+        for (int a_ = 0; a_ < 3; a_++)
+          for (int b_ = 0; b_ < 3; b_++) {
+            D h = H[S6[a_][b_]];
+            ad(&dM[a_ * N3], h, &dD[b_ * N3]);
+            lM[a_] += h * (-2 * g.G2[s] * dd[b_] + ld[b_]);
+            for (int c = 0; c < 3; c++) {
+              D t = -kk[s] * t3[S10(a_, b_, c)];
+              dM[a_ * N3 + 3 * i + c] += t * dd[b_];
+              dM[a_ * N3 + 3 * j + c] -= t * dd[b_];
+              lM[a_] += 2 * t * (dD[b_ * N3 + 3 * i + c] - dD[b_ * N3 + 3 * j + c]);
+            }
+          }
+      }
+      for (int a_ = 0; a_ < 3; a_++) {
+        ad(&dX[(size_t)(3 * i + a_) * N3], 1, &dM[a_ * N3]);
+        ad(&dX[(size_t)(3 * j + a_) * N3], -1, &dM[a_ * N3]);
+        LX[3 * i + a_] += lM[a_];
+        LX[3 * j + a_] -= lM[a_];
+      }
+    }
+  }
   // ---- three-electron terms
   if (S) {
     const D top = cap(), th = top > 0 ? std::tanh(U3 / top) : 0, dth = 1 - th * th;  // slope of the cap
@@ -283,7 +420,7 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
   if (H2 && wantO)
     for (auto& w : g.lifts) {
       int l = w.cL ? neg(w.l) : w.l, x = w.k * hE + w.K, y = l * hE + w.L;
-      O.O[oL + w.c] += 2 * iN / q * (Rr[0][x] * Rr[1][y] + (w.cL ? 1 : -1) * Ri[0][x] * Ri[1][y]);
+      O.O[w.c] += 2 * w.w * iN / q * (Rr[w.t1][x] * Rr[w.t2][y] + (w.cL ? 1 : -1) * Ri[w.t1][x] * Ri[w.t2][y]);
     }
   for (int t = 0; t < 2; t++) {
     int n = g.n[t], o = g.o[t];
@@ -402,6 +539,36 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
         }
       }
     }
+  if (wantO && S) {  // motion of three electrons
+    V W(N3), WZ(6 * N);
+    for (int e = 0; e < N3; e++) W[e] = dXD[e] + pX[e] / q;
+    for (int e = 0; e < 6 * N; e++) WZ[e] = dZD[e] + pZ[e] / q;
+    for (int i = 0; i < N; i++) {
+      int m = 0;
+      for (int f = 0; f < nf; f++) {
+        const D* v = &F3[(i * nf + f) * 3];
+        D x = W[3 * i] * v[0] + W[3 * i + 1] * v[1] + W[3 * i + 2] * v[2];
+        for (int f2 = 0; f2 < nf; f2++) O.O[od3 + f * nf + f2] += x * A3[i * nf + f2];
+        for (int f2 = f; f2 < nf; f2++, m++) {
+          const D* w = &F3[(i * nf + f2) * 3];
+          for (int c = 0; c < 6; c++) O.O[oz3 + m] += WZ[6 * i + c] * .5 * (v[I6[c][0]] * w[I6[c][1]] + v[I6[c][1]] * w[I6[c][0]]);
+        }
+      }
+    }
+    for (int z = 0; z < np2; z++) {
+      int i = pairs[z][0], j = pairs[z][1], ty = pairs[z][2];
+      for (int s = 0; s < S; s++) {
+        const D* H = &HH[((size_t)z * sH + s) * 6];
+        D y[3] = {0, 0, 0};
+        for (int a_ = 0; a_ < 3; a_++)
+          for (int b_ = 0; b_ < 3; b_++) y[a_] += H[S6[a_][b_]] * (W[3 * i + b_] - W[3 * j + b_]);
+        for (int f2 = 0; f2 < nf; f2++) {
+          const D *v = &F3[(i * nf + f2) * 3], *w = &F3[(j * nf + f2) * 3];
+          O.O[or3 + (ty * S + s) * nf + f2] += y[0] * (v[0] - w[0]) + y[1] * (v[1] - w[1]) + y[2] * (v[2] - w[2]);
+        }
+      }
+    }
+  }
   if (wantL) {
     static thread_local V da, db, ea, eb, K, Mx, R, R0, LG, Gx2[2], LG2[2], cr, ci_, dRr[2], dRi[2];
     D dl = 0;
@@ -585,11 +752,11 @@ void WF::raw(const D* r, Out& O, bool wantO, bool wantL) {
     lap += dl;
     if (H2)
       for (auto& w : g.lifts) {
-        D c = 2 * p[oL + w.c] * iN;
+        D c = 2 * w.w * p[w.c] * iN;
         if (c == 0) continue;
         int l = w.cL ? neg(w.l) : w.l;
         size_t x = ((size_t)w.k * hE + w.K) * N3, y = ((size_t)l * hE + w.L) * N3;
-        lapP += 2 * c * (dot(&dRr[0][x], &dRr[1][y]) + (w.cL ? 1 : -1) * dot(&dRi[0][x], &dRi[1][y]));
+        lapP += 2 * c * (dot(&dRr[w.t1][x], &dRr[w.t2][y]) + (w.cL ? 1 : -1) * dot(&dRi[w.t1][x], &dRi[w.t2][y]));
       }
     if (T) {
       for (int e = 0; e < N3; e++) lapP += f[e] * LGd[e];

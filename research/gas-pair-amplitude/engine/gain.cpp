@@ -3,7 +3,7 @@
 #include "vmc.hpp"
 int main(int c, char** v) {
   Gas g;
-  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atof(v[10]));
+  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), v[10]);
   v += 2;
   c -= 2;
   V p;
@@ -77,18 +77,21 @@ int main(int c, char** v) {
     D e, x = gain(u, e);
     printf("%-14s %3d: gain %.2f +- %.2f\n", nm[z].c_str(), (int)(u.size() - b0.size()), (x - g0) * 1e5, e * 1e5);
   }
-  int o = g.off("L"), nL = g.cls.size();
   std::vector<std::pair<D, std::string>> L;
-  for (int z = 0; z < na; z++)
-    if (gi[z] >= 0 && act[z] >= o && act[z] < o + nL) {
-      std::vector<int> u = b0;
-      u.push_back(z);
-      D e, x = gain(u, e);
-      auto& k = g.cls[act[z] - o];
-      char s[120];
-      snprintf(s, 120, "   lift (%d,%d)->(%d,%d) q2 %d/%d: %.2f +- %.2f", k[0], k[1], k[2], k[3], k[4], k[5], (x - g0) * 1e5, e * 1e5);
-      L.push_back({-x, s});
-    }
+  for (const char* n : {"L", "M"}) {
+    auto& C = n[0] == 'L' ? g.cls : g.clm;
+    int o = g.off(n), nL = C.size();
+    for (int z = 0; z < na; z++)
+      if (gi[z] >= 0 && act[z] >= o && act[z] < o + nL) {
+        std::vector<int> u = b0;
+        u.push_back(z);
+        D e, x = gain(u, e);
+        auto& k = C[act[z] - o];
+        char s[120];
+        snprintf(s, 120, "   lift %s (%d,%d)->(%d,%d) q2 %d/%d: %.2f +- %.2f", n, k[0], k[1], k[2], k[3], k[4], k[5], (x - g0) * 1e5, e * 1e5);
+        L.push_back({-x, s});
+      }
+  }
   std::sort(L.begin(), L.end());
   for (int i = 0; i < (int)L.size() && i < 14; i++) printf("%s\n", L[i].second.c_str());
   D e, x = gain(all, e);

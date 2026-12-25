@@ -4,7 +4,7 @@
 #include "vmc.hpp"
 int main(int c, char** v) {
   Gas g;
-  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), atof(v[10]));
+  g.setup(v[1], atoi(v[2]), atoi(v[3]), atof(v[4]), atoi(v[5]), atoi(v[6]), atoi(v[7]), atoi(v[8]), atoi(v[9]), v[10]);
   V p[2];
   if (!load(v[11], g, p[0]) || !load(v[12], g, p[1])) return 1;
   long M = atol(v[13]);

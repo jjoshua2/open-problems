@@ -1,12 +1,13 @@
 #include "full.hpp"
 #include <chrono>
-// analytic derivatives against finite differences; timing. usage: test lattice nup ndn rs seed dL [big] [nocap]
+// analytic derivatives against finite differences; timing. usage: test lattice nup ndn rs seed lifts [big] [nocap], lifts: "4" or "4,3" (unlike and like spins)
 int main(int c, char** v) {
   std::string lat = v[1];
   v++;
   c--;
   int nu = atoi(v[1]), nd = atoi(v[2]);
-  D rs = atof(v[3]), dL = atof(v[5]);
+  D rs = atof(v[3]);
+  const char* dL = v[5];
   bool big = c > 6;
   Gas g;
   if (big) g.setup(lat, nu, nd, rs, 24, 24, 6, 6, 3, dL);
@@ -19,6 +20,7 @@ int main(int c, char** v) {
   for (D& x : p) x = 0.05 * n(R);
   for (int i = g.off("3v"); i < g.off("L"); i++) p[i] *= 0.3;
   for (int i = g.off("L"); i < g.np; i++) p[i] *= .5;
+  for (int i = g.off("3r"); i < g.np; i++) p[i] *= .3;
   p[g.off("3c")] = c > 7 ? 0 : .02;  // eighth argument: no cap on the three-electron terms
   w.setp(&p[0]);
   V r(3 * g.N);

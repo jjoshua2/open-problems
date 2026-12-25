@@ -5,6 +5,7 @@
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
+#include <cstring>
 #include <algorithm>
 #include <array>
 #include <random>
@@ -30,10 +31,11 @@ struct Gas {
   int emax;
   std::vector<int> okx[2], oky[2], okz[2];  // Ewald; orbitals (half set without k=0)
   struct Lift {
-    int K, k, L, l, cL, c;
-  };
+    int K, k, L, l, cL, c, t1, t2;
+    D w;
+  };  // k -> K in determinant t1, l -> L in determinant t2; c: place of its number; w: weight
   std::vector<Lift> lifts;
-  std::vector<std::array<int, 6>> cls;
+  std::vector<std::array<int, 6>> cls, clm;  // classes for unlike and for like spins
   std::vector<I3> occ, emp;  // lifts over the Fermi surface
   int sJ, sB, sS, sT, s3, nf;
   D F[2], Lc;
@@ -89,18 +91,22 @@ struct Gas {
     std::sort(w.begin(), w.end());
     return w;
   }
-  // Two unlike electrons lifted from k,l (occupied) to K,L (empty), K+L=k+l, by at most dL = K^2+L^2-k^2-l^2 (units of (2 pi/l0)^2).
+  // Two electrons lifted from k,l (occupied) to K,L (empty), K+L=k+l, by at most dL (unlike spins) or dM (like spins) = K^2+L^2-k^2-l^2 (units of (2 pi/l0)^2).
   // One number per class (k^2, l^2, K^2, L^2, |K-k|^2, |L-k|^2). Stored with K in the positive half; cL: L stands for minus an entry of that half.
-  void makelifts(D dL) {
-    if (n[0] != n[1] || dL <= 0) return;
+  // Like spins: the amplitude changes sign when K and L change places. The class then names the order with the smallest numbers, the other one has weight -1/2, and
+  // a lift that is its own mirror image is left out.
+  void makelifts(D dL, D dM) {
+    if ((n[0] != n[1] && n[1]) || (dL <= 0 && dM <= 0)) return;
+    if (!n[1]) dL = 0;
     dL = dL * unit() * (1 + 1e-9);
+    dM = dM * unit() * (1 + 1e-9);
     auto w0 = waves(9);
     auto pos = [](const I3& v) { return v[0] > 0 || (v[0] == 0 && (v[1] > 0 || (v[1] == 0 && v[2] > 0))); };
     int N1 = n[0], kf = w0[N1 - 1][0];
     for (size_t i = 0; i < w0.size(); i++) {
       I3 v{w0[i][1], w0[i][2], w0[i][3]};
       if ((int)i < N1) occ.push_back(v);
-      else if (w0[i][0] < dL + kf && pos(v)) emp.push_back(v);
+      else if (w0[i][0] < std::max(dL, dM) + kf && pos(v)) emp.push_back(v);
     }
     auto fnd = [&](const I3& v, int& c) {
       I3 m{-v[0], -v[1], -v[2]};
@@ -110,45 +116,57 @@ struct Gas {
         if (emp[j] == t) return j;
       return -1;
     };
-    for (int k = 0; k < N1; k++)
-      for (int l = 0; l < N1; l++)
-        for (int K = 0; K < (int)emp.size(); K++) {
-          I3 v, q, x;
-          for (int c = 0; c < 3; c++) {
-            v[c] = occ[k][c] + occ[l][c] - emp[K][c];
-            q[c] = emp[K][c] - occ[k][c];
-            x[c] = v[c] - occ[k][c];
+    typedef std::array<int, 6> A6;
+    auto place = [](std::vector<A6>& C, const A6& key) {
+      for (int j = 0; j < (int)C.size(); j++)
+        if (C[j] == key) return j;
+      C.push_back(key);
+      return (int)C.size() - 1;
+    };
+    for (int like = 0; like < 2; like++) {
+      const D top = like ? dM : dL;
+      std::vector<A6>& C = like ? clm : cls;
+      const size_t from = lifts.size();
+      for (int k = 0; k < N1; k++)
+        for (int l = 0; l < N1; l++)
+          for (int K = 0; K < (int)emp.size(); K++) {
+            I3 v, q, x;
+            for (int c = 0; c < 3; c++) {
+              v[c] = occ[k][c] + occ[l][c] - emp[K][c];
+              q[c] = emp[K][c] - occ[k][c];
+              x[c] = v[c] - occ[k][c];
+            }
+            int a1 = q2(occ[k]), a2 = q2(occ[l]), b1 = q2(emp[K]), b2 = q2(v), d = q2(q), e = q2(x);
+            if (b1 + b2 - a1 - a2 > top) continue;
+            int cL, L = fnd(v, cL);
+            if (L < 0) continue;
+            if (!like) {
+              if (a1 > a2 || (a1 == a2 && b1 > b2)) {
+                std::swap(a1, a2);
+                std::swap(b1, b2);
+              }
+              lifts.push_back({K, k, L, l, cL, place(C, {a1, a2, b1, b2, d, e}), 0, 1, 1.0});
+            } else {
+              A6 u = std::min(A6{a1, a2, d, e, b1, b2}, A6{a2, a1, d, e, b2, b1}), m = std::min(A6{a1, a2, e, d, b2, b1}, A6{a2, a1, e, d, b1, b2});
+              if (u == m) continue;
+              const A6& z = std::min(u, m);
+              int c = place(C, {z[0], z[1], z[4], z[5], z[2], z[3]});
+              for (int t = 0; t < (n[1] ? 2 : 1); t++) lifts.push_back({K, k, L, l, cL, c, t, t, u < m ? .5 : -.5});
+            }
           }
-          int a1 = q2(occ[k]), a2 = q2(occ[l]), b1 = q2(emp[K]), b2 = q2(v);
-          if (b1 + b2 - a1 - a2 > dL) continue;
-          int cL, L = fnd(v, cL);
-          if (L < 0) continue;
-          if (a1 > a2 || (a1 == a2 && b1 > b2)) {
-            std::swap(a1, a2);
-            std::swap(b1, b2);
-          }
-          std::array<int, 6> key{a1, a2, b1, b2, q2(q), q2(x)};
-          int c = -1;
-          for (int j = 0; j < (int)cls.size(); j++)
-            if (cls[j] == key) c = j;
-          if (c < 0) {
-            c = cls.size();
-            cls.push_back(key);
-          }
-          lifts.push_back({K, k, L, l, cL, c});
-        }
-    std::vector<int> o(cls.size()), r(cls.size());
-    for (size_t i = 0; i < o.size(); i++) o[i] = i;
-    std::sort(o.begin(), o.end(), [&](int x, int y) {
-      auto d = [&](int i) { return cls[i][2] + cls[i][3] - cls[i][0] - cls[i][1]; };
-      return d(x) != d(y) ? d(x) < d(y) : cls[x] < cls[y];
-    });
-    auto c2 = cls;
-    for (size_t i = 0; i < o.size(); i++) {
-      cls[i] = c2[o[i]];
-      r[o[i]] = i;
+      std::vector<int> o(C.size()), r(C.size());
+      for (size_t i = 0; i < o.size(); i++) o[i] = i;
+      std::sort(o.begin(), o.end(), [&](int x, int y) {
+        auto d = [&](int i) { return C[i][2] + C[i][3] - C[i][0] - C[i][1]; };
+        return d(x) != d(y) ? d(x) < d(y) : C[x] < C[y];
+      });
+      auto c2 = C;
+      for (size_t i = 0; i < o.size(); i++) {
+        C[i] = c2[o[i]];
+        r[o[i]] = i;
+      }
+      for (size_t i = from; i < lifts.size(); i++) lifts[i].c = r[lifts[i].c];
     }
-    for (auto& f : lifts) f.c = r[f.c];
     std::vector<int> id(emp.size(), -1);
     std::vector<I3> e2;
     for (auto& f : lifts)
@@ -163,8 +181,9 @@ struct Gas {
     }
     emp = e2;
   }  // only the empty orbitals in use
-  // qJ,qB,qS,qT,q3: largest |G|^2 (units of (2pi/l0)^2) for pair function, backflow, higher orbital terms, pair motion, three-electron terms; dL: highest lift
-  void setup(const std::string& lat_, int nu, int nd, D rs_, int qJ, int qB, int qS, int qT, int q3, D dL) {
+  // qJ,qB,qS,qT,q3: largest |G|^2 (units of (2pi/l0)^2) for pair function, backflow, higher orbital terms, pair motion, three-electron terms;
+  // top: highest lift of two unlike spins, and after a comma that of two like spins (none: 0)
+  void setup(const std::string& lat_, int nu, int nd, D rs_, int qJ, int qB, int qS, int qT, int q3, const char* top) {
     lat = lat_;
     cn = lat == "bcc" ? 2 : lat == "fcc" ? 4 : 1;
     if (cn == 2) cen = {{0, 0, 0}, {.5, .5, .5}};
@@ -230,9 +249,15 @@ struct Gas {
     add("T", 2, sT);
     add("3v", 1, nf * (nf + 1) / 2);
     add("3a", 1, nf * (nf + 1) / 2);
-    makelifts(dL);
+    const char* comma = strchr(top, ',');
+    makelifts(atof(top), comma ? atof(comma + 1) : 0);
     add("L", 1, cls.size());
     add("3c", 1, s3 ? 1 : 0);
+    add("M", 1, clm.size());
+    add("3r", 1, nf * nf);
+    add("3d", 1, nf * nf);
+    add("3z", 1, nf * (nf + 1) / 2);
+    for (auto& f : lifts) f.c += off(f.t1 == f.t2 ? "M" : "L");
     kap = 7.5 / l0;
     D vol = l0 * l0 * l0;
     emax = (int)std::ceil(10 * std::sqrt(unit()));
