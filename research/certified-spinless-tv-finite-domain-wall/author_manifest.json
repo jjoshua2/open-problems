@@ -1,0 +1,33 @@
+{
+  "type": "finite observable only",
+  "actual_id": "tV/square_64_P_32_4",
+  "upstream_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "prior_proof": "c5230d1552ee9e4ba95d27718a79b0cbdd1a6316/research/certified-spinless-tv-weighted-4x4",
+  "ledger_pin": "116d580e76973de200307867f4bc0faa7560f574",
+  "M2_lower": {
+    "V4_T0": "2271785071/7500000000",
+    "V4_T11over100": "100385071/7500000000",
+    "V3_05_T0": "0.008549988825 (screen rounded downward; exact in logs)"
+  },
+  "scope": "Actual finite canonical, no TDL or superiority over nominal DMRG. Monotonic finite extension V>=3.05 at T=0 and V>=4 for T<=.11.",
+  "files": {
+    "README.md": "1be6a9e10587eb8c9258e6849a43288d0ca64804",
+    "exact.py": "6da1ae1e3448b38cffc0859c3c5a99918fccfa06",
+    "exact.log": "c1544fe365187b12d00f0a0c67638b933eddcb56",
+    "trial.json": "99c87b30b422d45e827a2f06f78f4a87702d8d45",
+    "threshold.py": "11bf20c9730190b42e2db25bda5650f04867200d",
+    "threshold.log": "0414d74379321a09c122ed8201f3bdb2abfbb6e8",
+    "threshold_trial.json": "552108e55c384131b0049572c7f5c3d31fe1a5d7",
+    "alternate.py": "7ba0fb640bd19444ef01208e88b387c785647ce0",
+    "alternate.log": "8ed43699a1eace922d728a998f9297b8425727e8",
+    "screen.py": "b69c7baa889e5742846215405f65106505f62c95",
+    "sources.json": "bd18071b7657c3ec311cb5255184327b71e55254",
+    "prior-ledger.txt": "e6c439d93c2406a794376e2bc1492369988b18bd"
+  },
+  "replay": [
+    "python -B exact.py",
+    "python -B threshold.py",
+    "python -B alternate.py < trial.json",
+    "python -B alternate.py < threshold_trial.json"
+  ]
+}

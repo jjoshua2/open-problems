@@ -1,0 +1,7 @@
+direct exact Fourier projector 1 128 trace32 norm32 and energy match
+direct exact Fourier projector 2 128 trace32 norm32 and energy match
+direct exact Fourier projector 4 128 trace32 norm32 and energy match
+all65536 4x4 boundary inequalities PASS
+direct exact Fourier projector 61/20 128 trace32 norm32 and energy match
+direct exact Fourier projector 3 128 trace32 norm32 and energy match
+all65536 4x4 boundary inequalities PASS

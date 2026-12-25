@@ -1,0 +1,65 @@
+[
+  {
+    "path": "data/tV/square_64_P_32_1.json",
+    "pin": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "live": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "keys": [
+      "model",
+      "lattice",
+      "n_sites",
+      "boundary",
+      "params",
+      "instance_id",
+      "rows",
+      "coverage"
+    ],
+    "metadata": {
+      "instance_id": "tV/square_64_P_32_1",
+      "n_sites": 64,
+      "boundary": "P"
+    },
+    "text": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 1\n  },\n  \"instance_id\": \"tV/square_64_P_32_1\",\n  \"rows\": [\n    {\n      \"energy\": -29.48192676807227,\n      \"sigma\": 0.0230126,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 31.49206349206349,\n      \"v_score\": null,\n      \"method\": \"CT-QMC\",\n      \"ansatz\": null,\n      \"method_detail\": \"ground-state projector, Θ = 40, free-fermion trial state; LCT-INT of PRB 91, 235151\",\n      \"method_as_published\": \"QMC (continuous-time expansion)\",\n      \"family\": \"other\",\n      \"bound_type\": \"exact\",\n      \"bound_type_reason\": \"corrected: Sign-problem-free ground-state projector QMC (RULES.md 4): the average sign is exactly 1, the projection time 40 leaves 18 on each side of every measurement, and the energy is unbiased within its error bar, so exact (stochastic) with the sigma below. The 2026-09-16 objection that the rows sit above ED and DMRG is their statistical scatte"
+  },
+  {
+    "path": "data/tV/square_64_P_32_2.json",
+    "pin": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "live": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "keys": [
+      "model",
+      "lattice",
+      "n_sites",
+      "boundary",
+      "params",
+      "instance_id",
+      "rows",
+      "coverage"
+    ],
+    "metadata": {
+      "instance_id": "tV/square_64_P_32_2",
+      "n_sites": 64,
+      "boundary": "P"
+    },
+    "text": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 2\n  },\n  \"instance_id\": \"tV/square_64_P_32_2\",\n  \"rows\": [\n    {\n      \"energy\": -18.71359791545498,\n      \"sigma\": 0.0932,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 62.98412698412698,\n      \"v_score\": null,\n      \"method\": \"CT-QMC\",\n      \"ansatz\": null,\n      \"method_detail\": \"ground-state projector, Θ = 40, free-fermion trial state; LCT-INT of PRB 91, 235151\",\n      \"method_as_published\": \"QMC (continuous-time expansion)\",\n      \"family\": \"other\",\n      \"bound_type\": \"exact\",\n      \"bound_type_reason\": \"corrected: Sign-problem-free ground-state projector QMC (RULES.md 4): the average sign is exactly 1, the projection time 40 leaves 18 on each side of every measurement, and the energy is unbiased within its error bar, so exact (stochastic) with the sigma below. The 2026-09-16 objection that the rows sit above ED and DMRG is their statistical scatter: "
+  },
+  {
+    "path": "data/tV/square_64_P_32_4.json",
+    "pin": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "live": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "keys": [
+      "model",
+      "lattice",
+      "n_sites",
+      "boundary",
+      "params",
+      "instance_id",
+      "rows",
+      "coverage"
+    ],
+    "metadata": {
+      "instance_id": "tV/square_64_P_32_4",
+      "n_sites": 64,
+      "boundary": "P"
+    },
+    "text": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 4\n  },\n  \"instance_id\": \"tV/square_64_P_32_4\",\n  \"rows\": [\n    {\n      \"energy\": -9.7906046108775,\n      \"sigma\": 0.166,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 125.968253968254,\n      \"v_score\": null,\n      \"method\": \"CT-QMC\",\n      \"ansatz\": null,\n      \"method_detail\": \"ground-state projector, Θ = 40, free-fermion trial state; LCT-INT of PRB 91, 235151\",\n      \"method_as_published\": \"QMC (continuous-time expansion)\",\n      \"family\": \"other\",\n      \"bound_type\": \"exact\",\n      \"bound_type_reason\": \"corrected: Sign-problem-free ground-state projector QMC (RULES.md 4): the average sign is exactly 1, the projection time 40 leaves 18 on each side of every measurement, and the energy is unbiased within its error bar, so exact (stochastic) with the sigma below. The 2026-09-16 objection that the rows sit above ED and DMRG is their statistical scatter: ever"
+  }
+]

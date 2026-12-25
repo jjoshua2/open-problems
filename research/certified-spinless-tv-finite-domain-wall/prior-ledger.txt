@@ -1,0 +1,12 @@
+### Dec 24: weighted 4×3 and 4×4 spinless t–V plaquette improvements
+
+[Verified proofs and exact replay](https://github.com/jjoshua2/open-problems/tree/c5230d1552ee9e4ba95d27718a79b0cbdd1a6316/research/certified-spinless-tv-weighted-4x4). Weighted centered local CAR patch, exact periodic 8×8 bond and particle identity, projected signed reflection blocks and particle-hole symmetry, exact Gram PSD with integer margin. First 4×3 certificates superseded by 4×4 (16 sites, projected block max 3270); root full independent replay reproduced all three exact thresholds and selected total bounds, closing 57.93%, 74.89%, 83.35% of original gap to verified listed variational energies for V/t=1,2,4. V4 uses verified DMRG comparator. All historical mid-patch results, excluded numeric failures and test evidence archived. No new distinct cases or accepted lower record.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_1 | -10395654637/17408000000 | -10395654637/272000000 | TV-WEIGHTED-4X3 | historical exact certificate; superseded |
+| tV/square_64_P_32_2 | -1236747/3400000 | -1236747/53125 | TV-WEIGHTED-4X3 | historical exact certificate; superseded |
+| tV/square_64_P_32_4 | -164567/850000 | -658268/53125 | TV-WEIGHTED-4X3 | historical exact certificate; superseded |
+| tV/square_64_P_32_1 | -2541499086547/4800000000000 | -2541499086547/75000000000 | TV-WEIGHTED-4X4 | ready; independently replayed exact Gram certificate |
+| tV/square_64_P_32_2 | -1603097/4800000 | -1603097/75000 | TV-WEIGHTED-4X4 | ready; independently replayed exact Gram certificate |
+| tV/square_64_P_32_4 | -71337/400000 | -71337/6250 | TV-WEIGHTED-4X4 | ready; independently replayed exact Gram certificate |
