@@ -23,6 +23,9 @@ From J2 = 0.8 on the older set is the better one on 8 x 8.
 | 0.55 | -0.50043598 | -0.49846736 | -0.486930 | 2.77% | 2.37% |
 | 0.6 | -0.49871562 | -0.49698546 | -0.478390 | 4.25% | 3.89% |
 
+At J2 = 0 the 10 x 10 certificate proves -0.67502280. By the mirror argument (below) this is also a floor of the infinite plain lattice and of every larger even
+square; the best one there was -0.6757537 (Left to Solve #277352, one certificate for all sizes).
+
 ## What is different from `../squares`
 
 1. **Operators** (`wide` in relax.py; numbers are squared distances).

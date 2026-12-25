@@ -1,0 +1,14 @@
+set up 204 s
+start -0.6963314400606506
+round 0 312 s floor -0.6748744180551848
+square10_0-1 proved -0.675529295 mismatch 5.16e-04 positivity 3.30e-09 rounding 1.53e-08
+square10_0-1 set up 210 s
+start -0.6755287602298871
+round 0 271 s floor -0.675317382324294 without lift -0.6748842274241078
+saved
+round 1 342 s floor -0.6751766667498577 without lift -0.6748906177179113
+saved
+round 2 408 s floor -0.6750838407425909 without lift -0.6748948018008653
+saved
+round 3 483 s floor -0.6750225360538703 without lift -0.6748975507463332
+saved
