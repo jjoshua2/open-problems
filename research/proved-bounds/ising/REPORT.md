@@ -121,8 +121,19 @@ Search again: `python3 certify.py 8x8pp from=3 3.1`.
 - A separate Lanczos program gives the same energies for two 24-site cells (-75.9497797 and -67.5151028).
 - Every floor is below the best known energy of its cell (`table.py` asserts it).
 
+- Clean copy: all 49 exact cells, both certificates and the table came out as stored (`logs/replay.log`, 13 minutes on a busy core).
+
+## Referee
+
+A separate agent tried to break the proof and the table (`breaker/REPORT.md`). Verdict: sound, all 24 rows. It derived the mirror argument again and tested it on random systems and on exact cells, multiplied both certificates of the
+8 x 8 torus out with its own program (its floors are -3.2023363 and -3.2462669, 4e-7 and 6e-7 above ours), computed every exact cell again and recomputed the table in exact fractions. Its conditions for other uses:
+
+- corners and strips need even sides (the length L may be odd), rings and tori even sides of at least 4, and floors go only from smaller to larger tori;
+- a line in h joins floors of the same quantity only, never a corner at one field with a strip at another.
+
+Its hint for a better interior: the benchmark lists the exact energy of the 6 x 6 torus at h = 3, -3.2009085 per site. A proved floor close to it would beat the 8 x 8 certificate (-3.2023367) for all larger cells; it needs a positive vector for 36 sites.
+
 ## Not checked
 
-- No clean-copy replay and no independent attack yet.
-- The floors of the 24-site cells (the last loop of `exact.cpp`) were computed once.
+- The floors of the 24-site cells come from double precision with bounds on all rounding errors, not from exact arithmetic.
 - The best energies in the gap column are the benchmark's (variational or Monte Carlo), as listed in `cells.csv`.

@@ -2,15 +2,15 @@ instance,best_energy,registered,entropy,floor,gap,better,certificates
 Hubbard/rectangular-10x16_160_O_70_8,-0.71626,,-0.873897,-0.862557,20.4%,yes,mid_U8_n0875
 Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,-0.7434000000000001,-0.884772,-0.866808,-0.852141,14.6%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-12x16_192_O_84_8,-0.72212,,-0.873897,-0.862557,19.4%,yes,mid_U8_n0875
-Hubbard/rectangular-12x16_192_P_84_8,-0.7562000000000001,-0.890577,-0.873897,-0.862557,14.1%,yes,mid_U8_n0875
+Hubbard/rectangular-12x16_192_P_84_8,-0.75767,-0.890577,-0.873897,-0.862557,13.8%,yes,mid_U8_n0875
 Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,-0.7440000000000001,-0.884772,-0.866808,-0.852141,14.5%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-14x16_224_P_98_8,-0.7582990000000001,-0.890577,-0.873897,-0.862557,13.7%,yes,mid_U8_n0875
-Hubbard/rectangular-16x32_512_P_224_8,-0.752095,-0.890577,-0.873897,-0.862557,14.7%,yes,mid_U8_n0875
-Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.7371,-0.884772,-0.866808,-0.852228,15.6%,yes,mid_U8_tm02_n0875
+Hubbard/rectangular-16x32_512_P_224_8,-0.754273,-0.890577,-0.873897,-0.862557,14.4%,yes,mid_U8_n0875
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.739288,-0.884772,-0.866808,-0.852228,15.3%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-4x12_48_P_21_8,-0.7662,-0.908293,,-0.908293,18.5%,no,fermions/box4_U8_n0875
 Hubbard/rectangular-4x16_64_O_28_8,-0.6853698,,-0.873897,-0.862557,25.9%,yes,mid_U8_n0875
 Hubbard/rectangular-4x16_64_PO_26_2,-1.285265625,,-1.455766,-1.455766,13.3%,no,fermions/box4_U8_n0875 + free
-Hubbard/rectangular-4x16_64_PO_26_8,-0.853,,-1.023687,-1.023687,20.0%,no,fermions/box4_U8_n0875
+Hubbard/rectangular-4x16_64_PO_26_8,-0.853368,,-1.023687,-1.023687,20.0%,no,fermions/box4_U8_n0875
 Hubbard/rectangular-4x16_64_PO_28_2,-1.2611875,,-1.444585,-1.444585,14.5%,no,fermions/box4_U8_n0875 + free
 Hubbard/rectangular-4x16_64_PO_28_8,-0.7508328125,,-0.908293,-0.908293,21.0%,no,fermions/box4_U8_n0875
 Hubbard/rectangular-4x16_64_PO_30_2,-1.21990625,,-1.423705,-1.423705,16.7%,no,fermions/box4_U8_n0875 + free
@@ -18,48 +18,48 @@ Hubbard/rectangular-4x16_64_PO_30_8,-0.637875,,-0.792900,-0.792900,24.3%,no,ferm
 Hubbard/rectangular-4x16_64_PO_32_2,-1.171078125,,-1.376335,-1.376335,17.5%,no,fermions/box4_U8_n1 + free
 Hubbard/rectangular-4x16_64_PO_32_8,-0.514421875,,-0.601620,-0.601620,17.0%,no,fermions/box4_U8_n1
 Hubbard/rectangular-4x16_64_P_28_8,-0.766455,-0.908293,,-0.908293,18.5%,no,fermions/box4_U8_n0875
-Hubbard/rectangular-4x24_96_P_40_4,-1.07872,-1.296707,,-1.296707,20.2%,no,fermions/box4_U8_n0875 + free
+Hubbard/rectangular-4x24_96_P_40_4,-1.083196,-1.296707,,-1.296707,19.7%,no,fermions/box4_U8_n0875 + free
 Hubbard/rectangular-4x8_32_PO_14_8,-0.736390625,,-0.908293,-0.908293,23.3%,no,fermions/box4_U8_n0875
 Hubbard/rectangular-4x8_32_P_14_8,-0.768337,-0.908293,,-0.908293,18.2%,no,fermions/box4_U8_n0875
 Hubbard/rectangular-6x16_96_P_42_8,-0.759349,-0.890577,-0.873897,-0.862557,13.6%,yes,mid_U8_n0875
-Hubbard/rectangular-6x32_192_P_84_8,-0.754454,-0.890577,-0.873897,-0.862557,14.3%,yes,mid_U8_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.6205999999999999,-0.784948,-0.737798,-0.777701,25.3%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.6187,-0.798608,-0.747813,-0.784115,26.7%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.619,-0.812268,-0.757827,-0.790528,27.7%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.6202000000000001,-0.819098,-0.778267,-0.793734,28.0%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.622,-0.825927,-0.798707,-0.796941,28.1%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.624,-0.832757,-0.819147,-0.800148,28.2%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.626,-0.839587,,-0.803354,28.3%,yes,mid_U12_tm05_n0875
-Hubbard/rectangular-6x48_288_P_120_8,-0.82606,-0.966849,-0.956439,-0.937567,13.5%,yes,mid_U8_n0875
-Hubbard/rectangular-6x48_288_P_126_12,-0.63156,-0.771288,-0.727784,-0.771288,22.1%,no,fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.622028,-0.784948,-0.737798,-0.777314,25.0%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.615782,-0.798608,-0.747813,-0.783339,27.2%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.6118,-0.812268,-0.757827,-0.789365,29.0%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.6134999999999999,-0.819098,-0.778267,-0.792378,29.2%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.6162,-0.825927,-0.798707,-0.795390,29.1%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.6202000000000001,-0.832757,-0.819147,-0.798403,28.7%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.6261,-0.839587,,-0.801416,28.0%,yes,mid_U12_tm05_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.636951,-0.779857,-0.743006,-0.773441,21.4%,no,mid_U12_tp025_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.643207,-0.788425,-0.758228,-0.775594,20.6%,no,mid_U12_tp025_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.649999,-0.796993,-0.773451,-0.777746,19.7%,no,mid_U12_tp025_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.657689,-0.805561,-0.788673,-0.779899,18.6%,yes,mid_U12_tp025_n0875 + fermions/U12_n0875
-Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.6669,-0.81413,-0.803895,-0.782052,17.3%,yes,mid_U12_tp025_n0875
-Hubbard/rectangular-6x48_288_P_126_8,-0.754349,-0.890577,-0.873897,-0.862557,14.3%,yes,mid_U8_n0875
-Hubbard/rectangular-6x48_288_P_132_8,-0.680006,-0.814304,-0.791356,-0.787547,15.8%,yes,mid_U8_n0875
+Hubbard/rectangular-6x32_192_P_84_8,-0.758635,-0.890577,-0.873897,-0.862557,13.7%,yes,mid_U8_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.630167,-0.784948,-0.737798,-0.777701,23.4%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.630562,-0.798608,-0.747813,-0.784115,24.4%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.633551,-0.812268,-0.757827,-0.790528,24.8%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.635717,-0.819098,-0.778267,-0.793734,24.9%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.638865,-0.825927,-0.798707,-0.796941,24.7%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.641912,-0.832757,-0.819147,-0.800148,24.7%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.645734,-0.839587,,-0.803354,24.4%,yes,mid_U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_120_8,-0.829884,-0.966849,-0.956439,-0.937567,13.0%,yes,mid_U8_n0875
+Hubbard/rectangular-6x48_288_P_126_12,-0.634464,-0.771288,-0.727784,-0.771288,21.6%,no,fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.626553,-0.784948,-0.737798,-0.777314,24.1%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.627429,-0.798608,-0.747813,-0.783339,24.8%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.630879,-0.812268,-0.757827,-0.789365,25.1%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.634579,-0.819098,-0.778267,-0.792378,24.9%,no,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.6381,-0.825927,-0.798707,-0.795390,24.6%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.642604,-0.832757,-0.819147,-0.798403,24.2%,yes,mid_U12_tm05_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.646656,-0.839587,,-0.801416,23.9%,yes,mid_U12_tm05_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.639967,-0.779857,-0.743006,-0.773441,20.9%,no,mid_U12_tp025_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.646221,-0.788425,-0.758228,-0.775594,20.0%,no,mid_U12_tp025_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.652986,-0.796993,-0.773451,-0.777746,19.1%,no,mid_U12_tp025_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.662622,-0.805561,-0.788673,-0.779899,17.7%,yes,mid_U12_tp025_n0875 + fermions/U12_n0875
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.6734,-0.81413,-0.803895,-0.782052,16.1%,yes,mid_U12_tp025_n0875
+Hubbard/rectangular-6x48_288_P_126_8,-0.758245,-0.890577,-0.873897,-0.862557,13.8%,yes,mid_U8_n0875
+Hubbard/rectangular-6x48_288_P_132_8,-0.682908,-0.814304,-0.791356,-0.787547,15.3%,yes,mid_U8_n0875
 Hubbard/rectangular-6x64_384_P_168_8,-0.754192,-0.890577,-0.873897,-0.862557,14.4%,yes,mid_U8_n0875
 Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,-0.7426999999999999,-0.884772,-0.866808,-0.852141,14.7%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,-0.7456,-0.884772,-0.866808,-0.852141,14.3%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-8x16_128_O_56_8,-0.71309,,-0.873897,-0.862557,21.0%,yes,mid_U8_n0875
 Hubbard/rectangular-8x16_128_O_60_8,-0.60188,,-0.750085,-0.750042,24.6%,yes,mid_U8_n0875
-Hubbard/rectangular-8x16_128_P_56_8,-0.7568,-0.890577,-0.873897,-0.862557,14.0%,yes,mid_U8_n0875
-Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,-0.7419,-0.884772,-0.866808,-0.852141,14.9%,yes,mid_U8_tm02_n0875
+Hubbard/rectangular-8x16_128_P_56_8,-0.759058,-0.890577,-0.873897,-0.862557,13.6%,yes,mid_U8_n0875
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,-0.743581,-0.884772,-0.866808,-0.852141,14.6%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,-0.7421,-0.884772,-0.866808,-0.853749,15.0%,yes,mid_U8_tm02_n0875
 Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,-0.7433,-0.884772,-0.866808,-0.852141,14.6%,yes,mid_U8_tm02_n0875
-Hubbard/rectangular-8x24_192_P_84_8,-0.7545999999999999,-0.890577,-0.873897,-0.862557,14.3%,yes,mid_U8_n0875
-Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.7423000000000001,-0.884772,-0.866808,-0.852141,14.8%,yes,mid_U8_tm02_n0875
-Hubbard/rectangular-8x32_256_P_112_8,-0.7547,-0.890577,-0.873897,-0.862557,14.3%,yes,mid_U8_n0875
+Hubbard/rectangular-8x24_192_P_84_8,-0.757417,-0.890577,-0.873897,-0.862557,13.9%,yes,mid_U8_n0875
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.74322,-0.884772,-0.866808,-0.852141,14.7%,yes,mid_U8_tm02_n0875
+Hubbard/rectangular-8x32_256_P_112_8,-0.757675,-0.890577,-0.873897,-0.862557,13.8%,yes,mid_U8_n0875
 Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,-0.742,-0.884772,-0.866808,-0.852228,14.9%,yes,mid_U8_tm02_n0875
-Hubbard/rectangular-8x48_384_P_176_8,-0.678749,-0.814304,-0.791356,-0.787547,16.0%,yes,mid_U8_n0875
+Hubbard/rectangular-8x48_384_P_176_8,-0.681048,-0.814304,-0.791356,-0.787547,15.6%,yes,mid_U8_n0875
 Hubbard/square_100_PA_50_2,,-1.287903,-1.370780,-1.287903,,no,fermions/U2_n1
 Hubbard/square_100_PA_50_4,,-0.965754,-1.051770,-0.965754,,no,fermions/U4_n1
 Hubbard/square_100_PA_50_6,,-0.734237,-0.772629,-0.727498,,yes,mid_U6_n1
@@ -76,11 +76,11 @@ Hubbard/square_144_PA_72_4,,-0.965754,-1.051770,-0.965754,,no,fermions/U4_n1
 Hubbard/square_144_PA_72_6,,-0.734237,-0.772629,-0.727498,,yes,mid_U6_n1
 Hubbard/square_144_PA_72_8,,-0.586802,-0.579503,-0.579604,,no,mid_U8_n1
 Hubbard/square_144_P_58_4,-1.1076481523680557,-1.238169,-1.301718,-1.235626,11.6%,yes,mid_U4_n0875
-Hubbard/square_144_P_60_10,-0.76179,-0.91471,-0.889786,-0.873128,14.6%,yes,mid_U10_n0875
-Hubbard/square_144_P_60_15,-0.6669,-0.862572,-0.782977,-0.862572,29.3%,no,fermions/U12_n0875
-Hubbard/square_144_P_60_2,-1.295,-1.403308,-1.438669,-1.402486,8.3%,yes,mid_U4_n0875 + free
-Hubbard/square_144_P_60_4,-1.0751,-1.207203,-1.254352,-1.205559,12.1%,yes,mid_U4_n0875
-Hubbard/square_144_P_60_6,-0.92516,-1.087026,-1.081821,-1.071563,15.8%,yes,mid_U4_n0875 + mid_U8_n0875
+Hubbard/square_144_P_60_10,-0.765174,-0.91471,-0.889786,-0.873128,14.1%,yes,mid_U10_n0875
+Hubbard/square_144_P_60_15,-0.668632,-0.862572,-0.782977,-0.862572,29.0%,no,fermions/U12_n0875
+Hubbard/square_144_P_60_2,-1.296682,-1.403308,-1.438669,-1.402486,8.2%,yes,mid_U4_n0875 + free
+Hubbard/square_144_P_60_4,-1.077833,-1.207203,-1.254352,-1.205559,11.9%,yes,mid_U4_n0875
+Hubbard/square_144_P_60_6,-0.929155,-1.087026,-1.081821,-1.071563,15.3%,yes,mid_U4_n0875 + mid_U8_n0875
 Hubbard/square_144_P_63_-2,,-2.159444,,-2.159444,,no,particle-hole fermions/U4_n1 + free
 Hubbard/square_144_P_63_-8,-4.015899999999999,-4.086802,,-4.079604,1.6%,yes,particle-hole mid_U8_n1
 Hubbard/square_144_P_63_8,-0.7574718002430556,-0.890577,-0.873897,-0.862557,13.9%,yes,mid_U8_n0875
@@ -126,9 +126,9 @@ Hubbard/square_256_P_112_-8,,-4.086802,,-4.082792,,yes,particle-hole mid_U8_n1
 Hubbard/square_256_P_112_4,-1.029162,-1.160754,-1.241796,-1.160459,12.8%,yes,mid_U4_n0875
 Hubbard/square_256_P_112_6,-0.865923,-1.025665,-1.017326,-1.011508,16.8%,yes,mid_U4_n0875 + mid_U8_n0875
 Hubbard/square_256_P_112_8,-0.760115,-0.890577,-0.873897,-0.862557,13.5%,yes,mid_U8_n0875
-Hubbard/square_256_P_112_8_t12_-0.1,-0.737,-0.887674,-0.870353,-0.857349,16.3%,yes,mid_U8_n0875 + mid_U8_tm02_n0875
+Hubbard/square_256_P_112_8_t12_-0.1,-0.744006,-0.887674,-0.870353,-0.857349,15.2%,yes,mid_U8_n0875 + mid_U8_tm02_n0875
 Hubbard/square_256_P_112_8_t12_-0.2,-0.7466,-0.884772,-0.866808,-0.852141,14.1%,yes,mid_U8_tm02_n0875
-Hubbard/square_256_P_112_8_t12_-0.3,-0.73752,-0.951925,-0.899933,-0.859693,16.6%,yes,mid_U8_tm03_n0875
+Hubbard/square_256_P_112_8_t12_-0.3,-0.743157,-0.951925,-0.899933,-0.859693,15.7%,yes,mid_U8_tm03_n0875
 Hubbard/square_256_P_113_8,-0.744552,-0.876276,-0.858421,-0.848493,14.0%,yes,mid_U8_n0875
 Hubbard/square_256_P_114_4,-1.008494,-1.143336,-1.226914,-1.143336,13.4%,no,fermions/U4_n0875
 Hubbard/square_256_P_114_6,-0.840579,-1.002655,-0.993140,-0.988882,17.6%,yes,mid_U8_n0875 + fermions/U4_n0875
@@ -166,13 +166,13 @@ Hubbard/square_64_P_14_4,-1.07147806,-1.199525,-1.327128,-1.199525,12.0%,no,free
 Hubbard/square_64_P_22_4,-1.18513552,-1.369775,-1.386262,-1.363411,15.0%,yes,mid_U4_n0875
 Hubbard/square_64_P_25_-4,,-2.45346,,-2.528254,,no,particle-hole fermions/U4_n1
 Hubbard/square_64_P_25_-8,,-3.689092,,-3.707792,,no,particle-hole mid_U8_n1
-Hubbard/square_64_P_25_4,-1.13048,-1.265264,-1.320862,-1.261935,11.6%,yes,mid_U4_n0875
-Hubbard/square_64_P_25_8,-0.914828125,-0.987278,-1.059616,-1.031329,12.7%,no,mid_U8_n0875
+Hubbard/square_64_P_25_4,-1.1311,-1.265264,-1.320862,-1.261935,11.6%,yes,mid_U4_n0875
+Hubbard/square_64_P_25_8,-0.916452,-0.987278,-1.059616,-1.031329,12.5%,no,mid_U8_n0875
 Hubbard/square_64_P_28_-2,,-2.054705,,-2.148931,,no,particle-hole fermions/U4_n1 + free
 Hubbard/square_64_P_28_-4,,-2.64096,,-2.715754,,no,particle-hole fermions/U4_n1
 Hubbard/square_64_P_28_-8,,-4.064092,,-4.082792,,no,particle-hole mid_U8_n1
-Hubbard/square_64_P_28_4,-1.01391,-1.073706,-1.228002,-1.160459,14.5%,no,mid_U4_n0875
-Hubbard/square_64_P_28_8,-0.7532,-0.803511,-0.873897,-0.862557,14.5%,no,mid_U8_n0875
+Hubbard/square_64_P_28_4,-1.015872,-1.073706,-1.228002,-1.160459,14.2%,no,mid_U4_n0875
+Hubbard/square_64_P_28_8,-0.755992,-0.803511,-0.873897,-0.862557,14.1%,no,mid_U8_n0875
 Hubbard/square_64_P_28_8_t12_-0.2,-0.75058,-0.884772,-0.866808,-0.852141,13.5%,yes,mid_U8_tm02_n0875
 Hubbard/square_64_P_32_-4,,-2.89096,,-2.965754,,no,particle-hole fermions/U4_n1
 Hubbard/square_64_P_32_-8,,-4.564092,,-4.582792,,no,particle-hole mid_U8_n1

@@ -1,0 +1,5 @@
+instance,best_energy,floor,gap,certificates
+Hubbard/square_288_P_120_2,-1.29563,-1.403176,8.3%,free + mid_U4_n0875
+Hubbard/square_288_P_120_4,-1.0725600000000002,-1.205559,12.4%,mid_U4_n0875
+Hubbard/square_288_P_120_6,-0.91859,-1.071563,16.7%,mid_U4_n0875 + mid_U8_n0875
+Hubbard/square_50_P_21_8,-0.823276,-0.925565,12.4%,mid_U8_n0875
