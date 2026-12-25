@@ -1,5 +1,6 @@
 // README.md's generated blocks, rewritten from QMBL's current data and results/ (
-// 2026-10-09: the README laid out as QMBL's): the badges, the leaderboard and the citation. The
+// 2026-10-09: the README laid out as QMBL's): the badges, the leaderboard and the citation; and,
+// from agents.json (2026-12-19), the AI models and harnesses an entry may name. The
 // leaderboard is what qmbl.org's Open Problems pages show: the systems and the entries once there
 // are any, and every open problem, one collapsed table per model. As in QMBL, where a stale
 // leaderboard in the README is the worst failure the repository has available, the blocks are
@@ -21,6 +22,7 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { loadQmbl } from "./targets.mjs";
 import { citationOf } from "./citation.mjs";
+import { loadAgents } from "./agents.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const README = path.join(ROOT, "README.md");
@@ -39,6 +41,12 @@ const badge = (label, message, colour) =>
 // The citation (title, authors, concept DOI, year) from a CITATION.cff: scripts/citation.mjs.
 export { citationOf };
 
+// The AGENTS block: the names in agents.json, which CI checks entries against (scripts/agents.mjs).
+export const agentsBlock = a => [
+  `- Models: ${Object.keys(a.models).join(", ")}.`,
+  `- Harnesses: ${Object.keys(a.harnesses).join(", ")}.`,
+];
+
 // Spliced by index, never by String.replace: a replacement containing $' or $& would paste the
 // file into itself.
 export function splice(text, name, lines) {
@@ -48,6 +56,9 @@ export function splice(text, name, lines) {
 }
 
 async function main() {
+  // Needs no QMBL checkout, so it is rewritten first.
+  const agents = loadAgents(ROOT);
+  if (agents) { const was = fs.readFileSync(README, "utf8"), now = splice(was, "AGENTS", agentsBlock(agents)); if (now !== was) fs.writeFileSync(README, now); }
   if (!fs.existsSync(path.join(QMBL, "scripts/open_problems.mjs"))) {
     console.log(`readme: ${QMBL} has no scripts/open_problems.mjs (QMBL's Open Problems pages are not on that branch yet), so README.md stays as it is`);
     return;

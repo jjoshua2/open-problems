@@ -1,0 +1,27 @@
+system: "Stripe BdG Jastrow-backflow SR (Devin)"
+team: "Alex Kaplan / Devin"
+contact: "https://github.com/alkaplan"
+ai_involvement: "ai"
+ai_model: "Devin (Cognition AI)"
+harness: "Devin"
+instance: "Hubbard/rectangular-6x48_288_P_126_12"
+energy_per_site: -0.62668361
+sigma_per_site: 0.0000462
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "u12-nf126/host_state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/tree/058aed0c52b4c2f741f09bb846851a95dcb75ded"
+  checkpoint_url: "https://github.com/alkaplan/qmbl-hubbard-6x48/raw/058aed0c52b4c2f741f09bb846851a95dcb75ded/u12-nf126/srb63.npz"
+  checkpoint_sha256: "ced72219384ab44ae7ba68dfca41b28f74c39eb4c81bc633fafbdb2482f99a61"
+  licence: "Apache-2.0"
+compute:
+  hardware: "1x NVIDIA T4 (SR training, measurements), short NVIDIA H100 80GB tests"
+  gpu_hours: 9
+  cpu_core_hours: null
+  notes: "about 2 T4-hours of SR, 6.7 T4-hours for the two verifier measurements; the state needs cupy-cuda12x in the verifier environment"
+paper: null
+date: "2026-12-16"

@@ -1,0 +1,28 @@
+system: "Circular-ResNet+Attention NQS (Hermes Agent)"
+team: "jquesnelle"
+contact: "https://github.com/jquesnelle"
+ai_involvement: "ai"
+ai_model: "unknown"
+harness: "Hermes Agent"
+instance: "Heisenberg/triangular_144_P"
+energy_per_site: -0.5514765
+sigma_per_site: 0.0000103
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "python"
+  entry_point: "adapter.py:build"
+  build: null
+  kernel: null
+  adapter: "adapter.py"
+  code_url: "https://github.com/NousResearch/qmbl-nqs-submissions/tree/4b1faf085a63cbaea383fd604884a9c2d76b57be"
+  checkpoint_url: "https://github.com/NousResearch/qmbl-nqs-submissions/releases/download/v1.0/triangular_144_P_nqs.npz"
+  checkpoint_sha256: "2c949605725a311894e046bd89c711358347f051bc2fd22d9cf6725ceced30db"
+  licence: "Apache-2.0"
+compute:
+  hardware: "1x NVIDIA B200"
+  gpu_hours: 1.545
+  cpu_core_hours: null
+  notes: "1.46 GPU-hours training (360 MinSR+SPRING iterations, 4,096 samples each); 0.085 GPU-hours (307 s) for the entrant's own measurement"
+paper: null
+date: "2026-12-07"

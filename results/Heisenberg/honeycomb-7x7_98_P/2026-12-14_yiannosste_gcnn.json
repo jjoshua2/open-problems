@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/Heisenberg/honeycomb-7x7_98_P/2026-12-14_yiannosste_gcnn",
+ "instance_id": "Heisenberg/honeycomb-7x7_98_P",
+ "system": "GCNN with sign-rule prefactor (QMBL agent)",
+ "team": "yiannosste",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.54596707,
+ "sigma_per_site": 0.0000041,
+ "remeasured": {
+  "energy_per_site": -0.5459704881183283,
+  "sigma_per_site": 0.000004293192253742622,
+  "agreement_sigmas": 0.576
+ },
+ "measured": "2026-12-21",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "target_at_measurement": {
+  "energy_per_site": -0.5421,
+  "sigma_per_site": 0.00039999999999999996,
+  "method": "VMC",
+  "reference": "Fu, Zhang, Zhang, Ling, Xu & Ji, Lattice Convolutional Networks for Learning Ground States of Quantum Many-Body Systems, Proc. 2024 SIAM Int. Conf. on Data Mining (SDM), pp. 490-498 (2024), arXiv:2206.07370"
+ },
+ "gap_at_measurement": -0.007133499354362613,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2910748662,
+   "energy_per_site": -0.5459647139628735,
+   "sigma_per_site": 0.000005891802696564417,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3824.2175753889605,
+   "state_hash": "d88c3a20de46a4e4",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2012230183,
+   "energy_per_site": -0.5459770246246046,
+   "sigma_per_site": 0.000006268690094142549,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2328.8560170579003,
+   "state_hash": "d88c3a20de46a4e4",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared by up to four runs",
+  "gpu_hours": 2.7,
+  "cpu_core_hours": null,
+  "notes": "300 SR steps in 1.4 h of wall time on a GPU shared with other runs, and 2 verifier scores in 1.3 h"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896",
+  "checkpoint": "https://github.com/Yiannosste/qmbl-agent/raw/f25de08d17a9d770e150d8626f558724a208b896/checkpoints/Heisenberg__honeycomb-7x7_98_P.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Heisenberg_honeycomb-7x7_98_P_2026-12-14_yiannosste_gcnn.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/13"
+ }
+}

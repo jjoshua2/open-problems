@@ -1,0 +1,28 @@
+system: "Three-position spin-corrected stripe"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, GPT-6.3 Astra"
+harness: "Codex CLI"
+instance: "Hubbard/square_144_P_63_8"
+energy_per_site: -0.7574718002450694
+sigma_per_site: 2.3364167465419003e-05
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/wave8_hub144_u8/model.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/c7f55c13caa347a473e766a4559cc2aecfba3025"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave8-hub144-u8-2026-12-22/u8_63_v2.msgpack"
+  checkpoint_sha256: "da54fc9f1b65757b0b6c27a372a30bb9e71a86ce69082415e3596b395bf60352"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100 on Google Colab"
+  gpu_hours: 6.648353148
+  cpu_core_hours: null
+  notes: "Sum of the two verifier score wall times. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-22"

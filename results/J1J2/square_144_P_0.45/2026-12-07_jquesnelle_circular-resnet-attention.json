@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/J1J2/square_144_P_0.45/2026-12-07_jquesnelle_circular-resnet-attention",
+ "instance_id": "J1J2/square_144_P_0.45",
+ "system": "Circular-ResNet+Attention NQS (Hermes Agent)",
+ "team": "jquesnelle",
+ "ai_involvement": "ai",
+ "ai_model": "unknown",
+ "harness": "Hermes Agent",
+ "energy_per_site": -0.5093189,
+ "sigma_per_site": 0.00001,
+ "remeasured": {
+  "energy_per_site": -0.5093477507787878,
+  "sigma_per_site": 0.000008806716263121668,
+  "agreement_sigmas": 2.165
+ },
+ "measured": "2026-12-20",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "target_at_measurement": {
+  "energy_per_site": -0.5089504699999999,
+  "sigma_per_site": 0.0000278,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-j1j2-square @ d6857bd, QMBL: Open Problems entry 2026-12-03_patunz_gcnn (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/5)"
+ },
+ "gap_at_measurement": -0.0007239014829873057,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 275662589,
+   "energy_per_site": -0.5093403147724648,
+   "sigma_per_site": 0.000012769592448466573,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 12521.648388157,
+   "state_hash": "7b5b0e2414354535",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2057785449,
+   "energy_per_site": -0.5093544957501207,
+   "sigma_per_site": 0.000012161782031293876,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 12798.899486330998,
+   "state_hash": "7b5b0e2414354535",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA B200",
+  "gpu_hours": 2.647,
+  "cpu_core_hours": null,
+  "notes": "2.53 GPU-hours training (240 iterations at J2 = 0.50, then 85 at J2 = 0.45, 4,096 samples each); 0.117 GPU-hours (420 s) for the entrant's own measurement"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/NousResearch/qmbl-nqs-submissions/tree/4b1faf085a63cbaea383fd604884a9c2d76b57be",
+  "checkpoint": "https://github.com/NousResearch/qmbl-nqs-submissions/releases/download/v1.0/square_144_P_0.45_nqs.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/J1J2_square_144_P_0.45_2026-12-07_jquesnelle_circular-resnet-attention.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/25"
+ },
+ "second_measurement": {
+  "seed": 1326230624,
+  "energy_per_site": -0.5093418535226047,
+  "sigma_per_site": 0.000014250371988865808,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 4723.624010535001,
+  "state_hash": "7b5b0e2414354535",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.12)",
+  "measured": "2026-12-17",
+  "paired_with_seed": 2057785449,
+  "agreement_sigmas": 0.675,
+  "claim_ready": true,
+  "problems": []
+ }
+}

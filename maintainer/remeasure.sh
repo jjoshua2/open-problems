@@ -22,10 +22,17 @@
 # VERIFIER_PY is the verifier environment's python (default: python on PATH). CHUNK_SIZE is passed as
 # --chunk-size: NetKet evaluates the local energies in chunks of that many samples, which bounds GPU memory
 # and leaves the energy unchanged (the 8 x 8 GCNN of 2026-12 needs about 1024 on a 40 GB card). SANDBOX=0 runs without
-# the jail (only for code the maintainers trust).
+# the jail (only for code the maintainers trust). XLA_PYTHON_CLIENT_PREALLOCATE and XLA_PYTHON_CLIENT_MEM_FRACTION
+# reach the jail when set: a `python` state runs JAX in a second process next to the verifier's, and with JAX's
+# default preallocation of 75 % of the card the two do not fit (2026-12-21).
 # SECOND_TO=<score json of an earlier measurement> runs one measurement with the verifier's second sampler and
 # local-energy code (op_verify.py score --second, v1.12) and combines it with that one: the second measurement
 # that an energy below a projected or extrapolated reference needs before any public claim.
+# Watchdog (2026-12-23): with a verifier that has `score --progress` (v1.14.3), each measurement writes how far it has
+# come; it is stopped when no sample is recorded after WATCHDOG_FIRST seconds (default 2 h), or when the samples so far
+# project more than WATCHDOG_MAX seconds (default 48 h) for the whole budget. The entry then could not be measured:
+# $work/could_not_measure.txt says why, no entry.json is written and the script exits 4. Not a failed check.
+# Exact MPS contractions (mps-score) record no samples and are not watched.
 set -euo pipefail
 entry=$1; inst=$2; work=$3; hours=${4:-4}
 here=$(cd "$(dirname "$0")/.." && pwd)
@@ -78,14 +85,19 @@ kernel=$(field state.kernel); code_url=$(field state.code_url); adapter=$(field 
 ckpt_url=$(field state.checkpoint_url); sha=$(field state.checkpoint_sha256)
 mkdir -p "$work"
 work=$(cd "$work" && pwd)
-# code_url is https://github.com/<owner>/<repo>/tree/<commit>
-if [[ $code_url =~ ^https://github\.com/([^/]+)/([^/]+)/tree/([0-9a-f]{7,40})$ ]]; then
+# code_url is https://github.com/<owner>/<repo>/tree/<commit>[/<folder>] (the folder, 2026-12-21: entry_point
+# and build are relative to it, and the measurements start there)
+if [[ $code_url =~ ^https://github\.com/([^/]+)/([^/]+)/tree/([0-9a-f]{7,40})(/(.+))?$ ]]; then
   repo="https://github.com/${BASH_REMATCH[1]}/${BASH_REMATCH[2]}.git"; commit=${BASH_REMATCH[3]}
+  sub=${BASH_REMATCH[5]%/}
+  [[ /$sub/ == */../* ]] && { echo "code_url folder must not contain ..: $code_url" >&2; exit 2; }
   [[ -d $work/code/.git ]] || git clone --quiet "$repo" "$work/code"
   git -C "$work/code" checkout --quiet "$commit"
-  [[ -n $adapter ]] && cp "$entry/$adapter" "$work/code/$adapter"
+  codedir=$work/code${sub:+/$sub}
+  [[ -d $codedir ]] || { echo "no folder $sub at $commit" >&2; exit 2; }
+  [[ -n $adapter ]] && cp "$entry/$adapter" "$codedir/$adapter"
 else
-  echo "code_url must be https://github.com/<owner>/<repo>/tree/<commit>: $code_url" >&2; exit 2
+  echo "code_url must be https://github.com/<owner>/<repo>/tree/<commit>[/<folder>]: $code_url" >&2; exit 2
 fi
 # The checkpoint keeps its file name: some loaders read the format from the extension (.npz, .msgpack).
 params=()
@@ -106,7 +118,7 @@ if [[ ${SANDBOX:-1} == 1 ]]; then
 else
   jail=()
 fi
-runit() { "${jail[@]}" bash -c 'cd "$1" && shift && "$@"' _ "$work/code" "$@"; }
+runit() { "${jail[@]}" bash -c 'cd "$1" && shift && "$@"' _ "$codedir" "$@"; }
 [[ -n $build ]] && runit bash -c "$build"
 for s in "${seeds[@]}"; do
   if [[ $framework == mps ]]; then
@@ -117,7 +129,37 @@ for s in "${seeds[@]}"; do
     [[ -n $kernel ]] && args+=(--kernel "$kernel")
     [[ -n ${CHUNK_SIZE:-} ]] && args+=(--chunk-size "$CHUNK_SIZE")
     [[ -n ${SECOND_TO:-} ]] && args+=(--second)
-    runit "$py" "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" || true
+    if grep -q -- '"--progress"' "$verifier/op_verify.py"; then
+      pf=$work/progress_$s.txt; rm -f "$pf"
+      # its own process group, so that a stop reaches the jail and everything in it
+      setsid "${jail[@]}" bash -c 'cd "$1" && shift && "$@"' _ "$codedir" \
+        "$py" "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" --progress "$pf" &
+      pid=$!; t0=$(date +%s); why=
+      while kill -0 "$pid" 2>/dev/null; do
+        sleep "${WATCHDOG_POLL:-60}"; kill -0 "$pid" 2>/dev/null || break
+        el=$(( $(date +%s) - t0 ))
+        if [[ ! -s $pf ]]; then
+          (( el > ${WATCHDOG_FIRST:-7200} )) && why="no sample after $(( el / 60 )) min"
+        else
+          done=; budget=; secs=; read -r done budget secs < "$pf" || true
+          # a line that is not three numbers is skipped (the verifier renames a full file into place, but be safe)
+          if [[ $done =~ ^[0-9]+$ && $budget =~ ^[0-9]+$ && $secs =~ ^[0-9]+(\.[0-9]*)?$ ]] && (( done > 0 )); then
+            # time to the first block, then the budget at the rate so far
+            est=$(( el - ${secs%.*} + budget * ${secs%.*} / done ))
+            (( est > ${WATCHDOG_MAX:-172800} )) && why="$done of $budget samples after $(( el / 60 )) min: about $(( est / 3600 )) h for the budget"
+          fi
+        fi
+        [[ -n $why ]] && { kill -TERM -- "-$pid" 2>/dev/null || true; sleep 10; kill -KILL -- "-$pid" 2>/dev/null || true; break; }
+      done
+      wait "$pid" 2>/dev/null || true
+      if [[ -n $why ]]; then
+        echo "seed $s: could not be measured: $why (watchdog, maintainer/remeasure.sh)" | tee -a "$work/could_not_measure.txt" >&2
+        rm -f "$work/score_$s.json"    # a stopped measurement leaves no score
+        exit 4
+      fi
+    else
+      runit "$py" "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" || true
+    fi
   fi
 done
 if [[ -n ${SECOND_TO:-} ]]; then pair=("$SECOND_TO" "$work/score_${seeds[0]}.json"); else pair=("$work/score_${seeds[0]}.json" "$work/score_${seeds[1]}.json"); fi

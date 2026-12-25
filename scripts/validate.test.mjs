@@ -7,6 +7,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseYaml, validate, qmblIds } from "./validate.mjs";
+import { loadAgents, listedName } from "./agents.mjs";
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEMPLATE = fs.readFileSync(path.join(REPO, "template/metadata.yaml"), "utf8");
@@ -170,15 +171,16 @@ test("results must belong to an entry", () => {
   assert.match(e.join("\n"), /no entry submissions\/J1J2\/square_100_P_0\.5\/2026-10-01_other_x/);
 });
 
-test("AI model and harness as README.md lists them, from 2026-12-20", () => {
-  const LIST = "# x\n\n### AI models and harnesses\n\nText.\n\n- Models: Claude Opus 5.5, Claude Fable 5.2,\n  Mistral Small 3.1.\n- Harnesses: Claude Code, own scripts.\n\n## In this repository\n";
+test("AI model and harness as agents.json names them, from 2026-12-20", () => {
+  const LIST = JSON.stringify({ models: { "Claude Opus 5.5": [], "Claude Fable 5.2": [], "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"] }, harnesses: { "Claude Code": [], "own scripts": [] } });
   const dated = TEMPLATE.replace('date: "2026-10-08"', 'date: "2026-12-20"');
   const dir = DIR.replace("2026-10-08", "2026-12-20");
   const named = (model, harness) => dated.replace(/^ai_model:.*$/m, `ai_model: "${model}"`).replace(/^harness:.*$/m, `harness: "${harness}"`);
-  const withList = meta => { const root = repo(); fs.writeFileSync(path.join(root, "README.md"), LIST); entry(root, dir, meta); return run(root).errors.join("\n"); };
+  const withList = meta => { const root = repo(); fs.writeFileSync(path.join(root, "agents.json"), LIST); entry(root, dir, meta); return run(root).errors.join("\n"); };
   assert.equal(withList(named("Claude Opus 5.5, Mistral Small 3.1", "Claude Code")), "");
-  assert.match(withList(named("unknown", "Claude Code")), /ai_model "unknown" is not listed/);
-  assert.match(withList(named("Claude Fable 5.2", "agent CLIs")), /harness "agent CLIs" is not listed .* add it to that list in this pull request/);
+  assert.match(withList(named("unknown", "Claude Code")), /ai_model "unknown" is not a name in agents\.json/);
+  assert.match(withList(named("Claude Fable 5.2", "agent CLIs")), /harness "agent CLIs" is not a name in agents\.json; .* add it to agents\.json in this pull request/);
+  assert.match(withList(named("Mistral Small 3.1 (mistral-small-2503)", "Claude Code")), /is not a name in agents\.json/, "another spelling is for older entries only");
   const root = repo(); entry(root, DIR, TEMPLATE);
   assert.deepEqual(run(root).errors, [], "an entry from before 2026-12-20 is not checked against the list");
 });
@@ -193,4 +195,16 @@ test("a licence is required from 2026-12-11", () => {
   assert.deepEqual(run(root3).errors, [], "an entry from before 2026-12-11 needs none");
   const root4 = repo(); entry(root4, dir, dated.replace('licence: "Apache-2.0"', 'licence: "free to use"'));
   assert.match(run(root4).errors.join("\n"), /licence: "free to use" does not match/);
+});
+
+test("agents.json: listed names, other spellings case aside, and its shape", () => {
+  const a = loadAgents(REPO);
+  assert.ok(a && Object.keys(a.models).length && Object.keys(a.harnesses).length);
+  const t = { models: { "Claude Code": [] }, harnesses: { Devin: ["Devin (Cognition AI)"] } };
+  assert.equal(listedName(t, "harness", " devin (cognition ai) "), "Devin");
+  assert.equal(listedName(t, "harness", "Codex"), null);
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "op-agents-"));
+  fs.writeFileSync(path.join(root, "agents.json"), JSON.stringify({ models: { x: "y" }, harnesses: {} }));
+  assert.throws(() => loadAgents(root), /must map each name to a list/);
+  fs.rmSync(root, { recursive: true, force: true });
 });

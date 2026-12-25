@@ -1,0 +1,104 @@
+# op_verify.py combine
+{
+ "instance_id": "Hubbard/rectangular-6x48_288_P_126_8",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.7491094313978941,
+   "sigma_per_site": 4.9902918027405516e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 5019.649536511,
+   "state_hash": "bc4a4961059d586a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 3,
+   "energy_per_site": -0.7490928508109366,
+   "sigma_per_site": 5.862816659435651e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 5851.788232028,
+   "state_hash": "bc4a4961059d586a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.21535839507583807,
+ "energy_per_site": -0.7491024655242223,
+ "sigma_per_site": 3.800092428812449e-05,
+ "energy_total": -215.74151007097603,
+ "sigma_total": 0.010944266194979853,
+ "target": {
+  "energy_per_site": -0.7483402777777778,
+  "sigma_per_site": 3.125e-05,
+  "method": "VMC",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_8/VMC-stripes/vmc_hubbard.sh)"
+ },
+ "gap": -0.0010185042407551352,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+# score seed 1 log
+[score] Hubbard/rectangular-6x48_288_P_126_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.3 min
+[score] local-energy check (block 0): max |dE| 1.87e-11, pass True
+[score] 8192 samples, 5.6 min, E_total -215.673672, sigma_total 0.0593
+[score] 16384 samples, 10.8 min, E_total -215.655049, sigma_total 0.0402
+[score] 24576 samples, 15.9 min, E_total -215.708452, sigma_total 0.0403
+[score] 32768 samples, 21.2 min, E_total -215.742931, sigma_total 0.0285
+[score] 40960 samples, 26.5 min, E_total -215.746507, sigma_total 0.0283
+[score] 49152 samples, 31.9 min, E_total -215.748656, sigma_total 0.029
+[score] 57344 samples, 37.3 min, E_total -215.746041, sigma_total 0.0278
+[score] 65536 samples, 42.5 min, E_total -215.749214, sigma_total 0.0201
+[score] 73728 samples, 47.8 min, E_total -215.750232, sigma_total 0.0203
+[score] 81920 samples, 53.2 min, E_total -215.745512, sigma_total 0.0204
+[score] 90112 samples, 58.6 min, E_total -215.748692, sigma_total 0.0206
+[score] 98304 samples, 63.7 min, E_total -215.744408, sigma_total 0.0205
+[score] 106496 samples, 68.7 min, E_total -215.736435, sigma_total 0.0203
+[score] 114688 samples, 73.7 min, E_total -215.742064, sigma_total 0.0203
+[score] 122880 samples, 78.6 min, E_total -215.742759, sigma_total 0.0204
+[score] 131072 samples, 83.7 min, E_total -215.743516, sigma_total 0.0144
+
+# score seed 3 log
+[score] Hubbard/rectangular-6x48_288_P_126_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 3
+[score] burn-in 256/256 sweeps per chain, 0.4 min
+[score] local-energy check (block 0): max |dE| 1.25e-11, pass True
+[score] 8192 samples, 6.8 min, E_total -215.686395, sigma_total 0.0593
+[score] 16384 samples, 12.8 min, E_total -215.741393, sigma_total 0.0441
+[score] 24576 samples, 18.8 min, E_total -215.725748, sigma_total 0.0407
+[score] 32768 samples, 24.9 min, E_total -215.713779, sigma_total 0.0323
+[score] 40960 samples, 30.9 min, E_total -215.724322, sigma_total 0.0294
+[score] 49152 samples, 36.9 min, E_total -215.734512, sigma_total 0.029
+[score] 57344 samples, 42.9 min, E_total -215.737126, sigma_total 0.0285
+[score] 65536 samples, 48.9 min, E_total -215.734589, sigma_total 0.0213
+[score] 73728 samples, 55.0 min, E_total -215.721653, sigma_total 0.0209
+[score] 81920 samples, 61.1 min, E_total -215.720331, sigma_total 0.0203
+[score] 90112 samples, 67.2 min, E_total -215.722288, sigma_total 0.0199
+[score] 98304 samples, 73.3 min, E_total -215.726051, sigma_total 0.0198
+[score] 106496 samples, 79.3 min, E_total -215.722972, sigma_total 0.0204
+[score] 114688 samples, 85.4 min, E_total -215.727777, sigma_total 0.0204
+[score] 122880 samples, 91.4 min, E_total -215.733462, sigma_total 0.0208
+[score] 131072 samples, 97.5 min, E_total -215.738741, sigma_total 0.0169
+
+=== op_verify.py logpsi-check --configs state/logpsi_configs.npz (verifier 922cbd9, run10_full.npz) ===
+{
+ "n": 96,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

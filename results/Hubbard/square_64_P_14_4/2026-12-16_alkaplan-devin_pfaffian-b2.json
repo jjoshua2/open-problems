@@ -1,0 +1,64 @@
+{
+ "entry": "submissions/Hubbard/square_64_P_14_4/2026-12-16_alkaplan-devin_pfaffian-b2",
+ "instance_id": "Hubbard/square_64_P_14_4",
+ "system": "NeuralHubbard Pfaffian backflow, C4v B2 projected (Devin)",
+ "team": "Alex Kaplan / Devin",
+ "ai_involvement": "ai",
+ "ai_model": "Devin (Cognition AI)",
+ "harness": "Devin",
+ "energy_per_site": -1.07147806,
+ "sigma_per_site": 0.0000102,
+ "remeasured": {
+  "energy_per_site": -1.0714731854997352,
+  "sigma_per_site": 0.000009982600041232337,
+  "agreement_sigmas": 0.342
+ },
+ "measured": "2026-12-23",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "verification": "spot check",
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3950614020,
+   "energy_per_site": -1.0714555222863642,
+   "sigma_per_site": 0.00001430544613963469,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 6307.30737256899,
+   "state_hash": "8933475c0538d836",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 1664702486,
+   "energy_per_site": -1.071489950157941,
+   "sigma_per_site": 0.000013936826730920574,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 6345.51191377599,
+   "state_hash": "8933475c0538d836",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal)",
+  "gpu_hours": 5,
+  "cpu_core_hours": null,
+  "notes": "about 1.2 H100-hours of SR training, 0.2 of evaluations and sector screens, 0.3 of verifier-path timing, 3.0 of the two verifier measurements (1.49 h each), rounded up; warm start from NeuralHubbard's released 16x16 state"
+ },
+ "licence": "Apache-2.0 AND MIT",
+ "links": {
+  "code": "https://github.com/alkaplan/qmbl-hubbard-8x8/tree/d07aeb900225955f741d4534a960e8e26b0b1f59",
+  "checkpoint": "https://github.com/alkaplan/qmbl-hubbard-8x8/raw/d07aeb900225955f741d4534a960e8e26b0b1f59/u4-nf28/state.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_64_P_14_4_2026-12-16_alkaplan-devin_pfaffian-b2.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/35"
+ }
+}
