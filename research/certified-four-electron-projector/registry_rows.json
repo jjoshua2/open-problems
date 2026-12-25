@@ -1,0 +1,23 @@
+[
+  {
+    "id": "Molecule/HLi-R3.01411_q0_s0_none",
+    "source_sha": "ba4e9b5f1d67fa39e9fc9085731db1ab1fa12e64",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "R": "15070565843406367/5000000000000000",
+    "N": 4,
+    "spins": [
+      2,
+      2
+    ],
+    "Za": 3,
+    "Zb": 1,
+    "basis": "none",
+    "lower_total": "-47122222351/4000000000",
+    "lower_per_electron": "-47122222351/16000000000",
+    "old_lower_total": "-15629689661907/1000000000000",
+    "gain_total": "3849134074157/1000000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/7cdf001e3307e03445d12e03de9bc962480821b6/CERTIFIED_LOWER_BOUNDS.md#L4046",
+    "one_body_floor": "-241607/50000",
+    "one_body_rank1_threshold": "-337/200"
+  }
+]
