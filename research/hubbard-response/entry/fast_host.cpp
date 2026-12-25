@@ -18,6 +18,8 @@ static bool near_value(Fast& c, const int8_t* y, Val& o) { int at[2]; int n = di
 static int ordersign(const Fast& c) { int s = 1; const std::vector<int>& q = c.at; int N = q.size(); std::vector<int> rank(N); std::vector<std::pair<int, int>> v(N); for (int i = 0; i < N; i++) v[i] = {q[i], i}; std::sort(v.begin(), v.end()); for (int i = 0; i < N; i++) rank[v[i].second] = i; std::vector<char> seen(N, 0); for (int i = 0; i < N; i++) if (!seen[i]) { int l = 0, j = i; while (!seen[j]) { seen[j] = 1; j = rank[j]; l++; } if (!(l & 1)) s = -s; } return s; }
 // parity of the electrons between the two sites of a move, for every spin that moved
 static int hopsign(const Fast& c, const int8_t* y) { int at[2]; if (differ(c.L, c.s.data(), y, at, 2) != 2) return 1; int k = 0; for (int t = 0; t < 2; t++) if (((c.s[at[0]] ^ y[at[0]]) >> t) & 1) for (int i = at[0] + 1; i < at[1]; i++) k += (y[i] >> t) & 1; return k & 1 ? -1 : 1; }
+// a configuration on (or within rounding of) a zero of the determinant has no usable inverse: its amplitude counts as zero and nothing is updated from it
+static bool sound(const Fast& c) { double m = 0; for (double v : c.Q) m = std::max(m, fabs(v)); return m < 1e9; }
 extern "C" {
 Host* host_new(const Par* p, const double* coef, double c0) { Host* h = new Host; h->p = *p; h->c0 = c0; h->coef.assign(coef, coef + rk(p)); tables(); return h; }      // the arrays stay with Python
 void host_stats(Host* h, long* o) { o[0] = h->full; o[1] = h->step; o[2] = h->near_; }
@@ -29,7 +31,7 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
   #pragma omp parallel for schedule(static)
   for (int64_t r = 0; r < n; r++) for (int i = 0; i < L; i++) S[r * L + i] = (int8_t)(x[r * 2 * L + L + i] + 2 * x[r * 2 * L + i]);
   auto put = [&](int64_t r, Val v, int extra) { out[2 * r] = v.l; out[2 * r + 1] = v.sg * extra < 0 ? M_PI : 0.0; };
-  auto fresh = [&](std::unique_ptr<Fast>& c, const int8_t* y) { if (!c) { c.reset(new Fast); c->cc = h->coef.data(); c->init(&h->p, h->coef.data(), h->c0); } memcpy(c->s.data(), y, L); return c->refresh(); };
+  auto fresh = [&](std::unique_ptr<Fast>& c, const int8_t* y) { if (!c) { c.reset(new Fast); c->cc = h->coef.data(); c->init(&h->p, h->coef.data(), h->c0); } memcpy(c->s.data(), y, L); return c->refresh() && sound(*c); };
   if (chains) {      // does the batch hold connected configurations of one parent instead?  rows 0..2 close to each other
     int at[4]; if (n > 2 && differ(L, &S[0], &S[L], at, 4) <= 4 && differ(L, &S[L], &S[2 * L], at, 4) <= 4) chains = false; }
   if (chains) {
@@ -38,7 +40,7 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
       if (c) { ok = near_value(*c, y, v); if (ok) h->ready[r] = memcmp(c->s.data(), y, L) != 0 && std::isfinite(v.l); if (ok) { nr++; if (memcmp(c->s.data(), y, L)) keep(y); }
         else for (int w = 0; w < 2 && !ok; w++) { auto& q = w ? lb : la;                       // the chain has moved to one of the last two configurations asked for
           if (q.empty() || differ(L, q.data(), y, w2, 2) > 2 || !memcmp(c->s.data(), q.data(), L) || !(h->ready[r] && !w || near_value(*c, q.data(), v))) continue;   // the last proposal is still in the work arrays
-          h->osg[r] *= hopsign(*c, q.data()); c->accept(); step++; h->ready[r] = 0; if (++h->age[r] >= h->refresh_every) { c->refresh(); h->age[r] = 0; h->osg[r] = ordersign(*c); }
+          h->osg[r] *= hopsign(*c, q.data()); const bool low = fabs(c->ratio) < 1e-5; c->accept(); step++; h->ready[r] = 0; if (++h->age[r] >= h->refresh_every || low) { const bool good = c->refresh() && sound(*c); h->age[r] = 0; h->osg[r] = ordersign(*c); if (!good) break; }
           la.clear(); lb.clear(); ok = near_value(*c, y, v); if (ok && memcmp(c->s.data(), y, L)) { keep(y); h->ready[r] = std::isfinite(v.l); } } }
       if (!ok) { full++; h->ready[r] = 0; bool good = fresh(c, y); h->age[r] = 0; la.clear(); lb.clear(); v = {good ? (c->lpsi0+log(fabs(c->c0+c->cs))) : -INFINITY, good ? csign(*c) : 1}; if (!good) { put(r, v, 1); c.reset(); la.clear(); continue; } h->osg[r] = ordersign(*c); }
       put(r, v, h->osg[r] * hopsign(*c, y)); } }

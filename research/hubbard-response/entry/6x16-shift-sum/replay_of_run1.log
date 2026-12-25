@@ -1,0 +1,5 @@
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x16_96_P_42_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 16.0 h; seed 4180733
+[score] burn-in 256/256 sweeps per chain, 11.4 min
+[score] local-energy check (block 0): max |dE| 5.04e-10, pass True
+[score] 8192 samples, 20.4 min, E_total -72.986672, sigma_total 0.0133

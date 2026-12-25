@@ -27,15 +27,15 @@ def build(params_path):
     L = int(d["L"]); p.L, p.N, p.K, p.KB, p.nf, p.nsh, p.U = L, int(d["N"]), d["nb"].shape[1], d["nbB"].shape[1], 1, int(d["nsh"]), float(d["U"]); p.ns, p.ncl = d["nbS"].shape[1], int(d["ncl"])
     for k in INTS + ("nbS", "shS", "ycl"): setattr(p, k, ptr(d[k], np.int32))
     for k in REALS: setattr(p, k, ptr(d[k], np.float64))
-    p.shell, p.gf, p.bPf = p.shS, p.g, p.bPhi; coef = ptr(d["coef"], np.float64); h = VP(lib.host_new(ctypes.byref(p), VP(coef), D(float(d["c0"]))))
-    def one(x, _keep=keep):
+    p.shell, p.gf, p.bPf = p.shS, p.g, p.bPhi; coef = ptr(d["coef"], np.float64); nb = int(d["stripe_period"]); hosts = [VP(lib.host_new(ctypes.byref(p), VP(coef), D(float(d["c0"])))) for _ in range(nb)]      # one per shift: a host follows its Markov chains
+    def one(h, x, _keep=keep):
         out = np.empty((len(x), 2)); lib.host_logpsi(h, ctypes.c_int64(len(x)), x.ctypes.data_as(VP), out.ctypes.data_as(VP)); return out[:, 0], np.where(np.cos(out[:, 1]) < 0, -1.0, 1.0)
-    lx, ly = map(int, d["lattice"]); nb = int(d["stripe_period"])
+    lx, ly = map(int, d["lattice"])
     def logpsi(x):                                      # site = column * ly + row; a shift moves the last b rows of every column to the front
         x = np.ascontiguousarray(x, np.int8).reshape(-1, 2 * L); q = x.reshape(-1, 2, lx, ly); l = np.empty((nb, len(x))); s = np.empty_like(l)
         for b in range(nb):
-            front, back = q[..., ly - b:], q[..., :ly - b]; l[b], s[b] = one(np.ascontiguousarray(np.concatenate([front, back], -1)).reshape(-1, 2 * L))
+            front, back = q[..., ly - b:], q[..., :ly - b]; l[b], s[b] = one(hosts[b], np.ascontiguousarray(np.concatenate([front, back], -1)).reshape(-1, 2 * L))
             s[b] *= 1 - 2.0 * ((front.sum(-1, dtype=int) * back.sum(-1, dtype=int)).sum((1, 2)) % 2)      # electrons put back in the order of their sites
-        m = l.max(0); a = (s * np.exp(l - m)).sum(0)
+        m = l.max(0); a = (s * np.exp(l - np.where(np.isfinite(m), m, 0.0))).sum(0)
         with np.errstate(divide="ignore"): return m + np.log(np.abs(a)) + 1j * np.where(a < 0, np.pi, 0.0)
     return logpsi

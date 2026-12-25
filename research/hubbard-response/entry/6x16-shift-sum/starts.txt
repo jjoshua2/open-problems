@@ -1,0 +1,9 @@
+random                       start log|psi| -78.0, then (mean, max) [(np.float64(-57.0), np.float64(-43.1)), (np.float64(-44.4), np.float64(-34.8)), (np.float64(-43.4), np.float64(-33.4))], E -0.76004(0.00049) worst chain -0.7558 log|psi| -43.60
+doublon_block                start log|psi| -293.9, then (mean, max) [(np.float64(-253.9), np.float64(-197.6)), (np.float64(-122.5), np.float64(-49.8)), (np.float64(-45.0), np.float64(-33.9))], E -0.76022(0.00045) worst chain -0.7543 log|psi| -43.60
+holes_together               start log|psi| -29.2, then (mean, max) [(np.float64(-33.6), np.float64(-27.0)), (np.float64(-42.1), np.float64(-26.4)), (np.float64(-43.7), np.float64(-33.8))], E -0.76058(0.00038) worst chain -0.7566 log|psi| -43.55
+spins_apart                  start log|psi| -152.5, then (mean, max) [(np.float64(-132.9), np.float64(-105.3)), (np.float64(-78.3), np.float64(-45.6)), (np.float64(-45.1), np.float64(-35.0))], E -0.76001(0.00035) worst chain -0.7558 log|psi| -43.67
+doublons_on_one_sublattice   start log|psi| -83.7, then (mean, max) [(np.float64(-37.3), np.float64(425.8)), (np.float64(-44.2), np.float64(-34.4)), (np.float64(-43.8), np.float64(-34.5))], E -0.75875(0.00038) worst chain -0.7547 log|psi| -43.56
+
+real	6m21.919s
+user	24m36.077s
+sys	0m0.247s

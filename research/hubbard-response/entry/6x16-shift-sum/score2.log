@@ -1,0 +1,13 @@
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x16_96_P_42_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 16.0 h; seed 7719204
+[score] burn-in 256/256 sweeps per chain, 21.6 min
+[score] local-energy check (block 0): max |dE| 5.59e-11, pass True
+[score] 16384 samples, 38.7 min, E_total -72.965816, sigma_total 0.00949
+[score] 32768 samples, 55.7 min, E_total -72.961493, sigma_total 0.00658
+[score] 49152 samples, 72.2 min, E_total -72.966486, sigma_total 0.00633
+[score] 65536 samples, 88.9 min, E_total -72.965861, sigma_total 0.00445
+[score] 81920 samples, 105.1 min, E_total -72.965403, sigma_total 0.0044
+[score] 98304 samples, 121.5 min, E_total -72.962172, sigma_total 0.00446
+[score] 114688 samples, 138.7 min, E_total -72.962291, sigma_total 0.00447
+[score] 131072 samples, 156.1 min, E_total -72.962046, sigma_total 0.00343
+[score] E/site -0.76002131 +- 3.6e-05, status warn, qualified True, 131072 samples, 2.60 h
