@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**848 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**884 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2909,3 +2909,138 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 | Hchain/chain_70_O_R1.4_sto6g | -0.6354 Ha | -44.4780 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
 | Hchain/chain_70_O_R1.8_sto6g | -0.6563 Ha | -45.9410 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
 | Hchain/chain_70_O_R1_sto6g | -0.4841 Ha | -33.8870 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+
+## FENT — entropy condition for electrons, 119 Hubbard and t-J cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+36 of the 119 instances had no row before. Gaps to the best known energies: 4.1 to 31.5%, before 12 to 30% where there was a row. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/db8a27c4658cf26813f2f16c402e7fd11260246d/research/proved-bounds/entropy-fermions), commit `db8a27c4658cf26813f2f16c402e7fd11260246d`. Older rows stay valid.
+
+- **FENT:** a ground state averaged over translations, turns, mirrors and spin rotations has the same marginals on all images of a set of sites, and S(c|A) >= 0 for a corner site c and the rest A of a cluster of 7 to 10 sites, if A, c and the image of A under the half turn about c stay apart (weak monotonicity; for electrons it holds because all operators concerned are even). Gibbs' principle and Lieb's concavity theorem turn stored numbers into a floor E0/V >= value + mu n for every density n, on every periodic or antiperiodic cell with sides of 5 sites or more (7 for the largest cluster). Any stored numbers give a valid floor.
+- **Open cells:** mirrored copies of the open patch, each with its spins turned by a rotation of its own, are a trial state for a torus. Hopping and S.S between copies then have mean zero, so the open cell inherits the floor of the torus; the density term of the t-J model on the seams is counted with its least value. The rows with key FSOS use the certificates of the section FSOS in the same way.
+- **Lines:** at fixed electron numbers E0 is concave in (U, t2) and does not decrease with U; `free` is the exact energy at U = 0.
+- **Slack:** the program finds the matrix L of a certificate again in every run, and on another processor the last digits move (up to 2e-6 seen). The numbers here are 1e-5 below the proved ones (`floors.csv`).
+- **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024); it came to this project from the thread on the triangular magnet (key ENT16).
+- **Replay:** `cd entropy-fermions && python3 replay.py`, 35 minutes on one busy core, 2 GB (`python3 open_cells.py` for the rows with key FSOS, 1 minute).
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. A separate agent attacked the proof (`entropy-fermions/breaker/REPORT.md`) with its own programs: it evaluated all thirteen certificates again (they lie 6e-8 to 2.7e-6 above ours; on its advice six of them now find L with 30 steps instead of 14 or 20, and these values, up to 5e-4 better, come from our program alone), found its own L from zero for two of them, tested the inequalities on exact and random states of real cells, checked the geometry of every listed cell, settled the Hamiltonians from the benchmark's own code, and recomputed every row. Verdict: sound.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_24_O_10_8 | -0.586348 t | -14.072352 | FENT `chain_U8` | ready |
+| Hubbard/rectangular-4x8_32_PO_14_8 | -0.908293 t | -29.065376 | FSOS `box4_U8_n0875`, open cell on the 4x16 torus | ready |
+| Hubbard/rectangular-4x16_64_O_28_8 | -0.873907 t | -55.930048 | FENT `U8`, open cell | ready |
+| Hubbard/rectangular-4x16_64_PO_26_2 | -1.455766 t | -93.169024 | FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_26_8 | -1.023687 t | -65.515968 | FSOS `box4_U8_n0875`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_28_2 | -1.444585 t | -92.45344 | FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_28_8 | -0.908293 t | -58.130752 | FSOS `box4_U8_n0875`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_30_2 | -1.423705 t | -91.11712 | FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_30_8 | -0.7929 t | -50.7456 | FSOS `box4_U8_n0875`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_32_2 | -1.376335 t | -88.08544 | FSOS `box4_U8_n1` + `free`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-4x16_64_PO_32_8 | -0.60162 t | -38.50368 | FSOS `box4_U8_n1`, open cell on the 4x32 torus | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -0.873907 t | -83.895072 | FENT `U8` | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.737808 t | -177.07392 | FENT `U12` + `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.747823 t | -179.47752 | FENT `U12` + `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.757837 t | -181.88088 | FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.798717 t | -191.69208 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.778277 t | -186.78648 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.819157 t | -196.59768 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -0.956449 t | -275.457312 | FENT `U8` | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -0.873907 t | -251.685216 | FENT `U8` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12 | -0.727794 t | -209.604672 | FENT `U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.737808 t | -212.488704 | FENT `U12` + `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.747823 t | -215.373024 | FENT `U12` + `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.757837 t | -218.257056 | FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.798717 t | -230.030496 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.778277 t | -224.143776 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.819157 t | -235.917216 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.758238 t | -218.372544 | FENT `U12` + `U12_tp025_7` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.788683 t | -227.140704 | FENT `U12` + `U12_tp025_7` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.743016 t | -213.988608 | FENT `U12` + `U12_tp025_7` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.773461 t | -222.756768 | FENT `U12` + `U12_tp025_7` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.803905 t | -231.52464 | FENT `U12_tp025_7` | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -0.791366 t | -227.913408 | FENT `U8` | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -0.873907 t | -335.580288 | FENT `U8` | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.866818 t | -69.34544 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.866818 t | -83.214528 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x16_128_O_56_8 | -0.873907 t | -111.860096 | FENT `U8`, open cell | ready |
+| Hubbard/rectangular-8x16_128_O_60_8 | -0.750095 t | -96.01216 | FENT `U8`, open cell | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.873907 t | -111.860096 | FENT `U8` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.866818 t | -110.952704 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.866818 t | -124.821792 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.866818 t | -138.69088 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.866818 t | -166.429056 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.791366 t | -303.884544 | FENT `U8` | ready |
+| Hubbard/rectangular-10x16_160_O_70_8 | -0.873907 t | -139.82512 | FENT `U8`, open cell | ready |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.866818 t | -138.69088 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-12x16_192_O_84_8 | -0.873907 t | -167.790144 | FENT `U8`, open cell | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.866818 t | -166.429056 | FENT `U8_tm02` | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.873907 t | -195.755168 | FENT `U8` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.873907 t | -447.440384 | FENT `U8` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.866818 t | -443.810816 | FENT `U8_tm02` | ready |
+| Hubbard/square_16_O_7_8 | -0.873907 t | -13.982512 | FENT `U8`, open cell | ready |
+| Hubbard/square_16_O_8_8 | -0.579513 t | -9.272208 | FENT `U8_n1`, open cell | ready |
+| Hubbard/square_36_O_16_8 | -0.846393 t | -30.470148 | FENT `U8`, open cell | ready |
+| Hubbard/square_36_O_17_8 | -0.736338 t | -26.508168 | FENT `U8`, open cell | ready |
+| Hubbard/square_36_PA_18_8 | -0.579513 t | -20.862468 | FENT `U8_n1` | ready |
+| Hubbard/square_50_P_21_8 | -0.943242 t | -47.1621 | FENT `U8` | ready |
+| Hubbard/square_64_O_31_8 | -0.688188 t | -44.044032 | FENT `U8`, open cell | ready |
+| Hubbard/square_64_PA_32_8 | -0.579513 t | -37.088832 | FENT `U8_n1` | ready |
+| Hubbard/square_64_PO_32_8 | -0.579513 t | -37.088832 | FENT `U8_n1`, open cell | ready |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -0.866818 t | -55.476352 | FENT `U8_tm02` | ready |
+| Hubbard/square_100_PA_50_8 | -0.579513 t | -57.9513 | FENT `U8_n1` | ready |
+| Hubbard/square_144_PA_72_8 | -0.579513 t | -83.449872 | FENT `U8_n1` | ready |
+| Hubbard/square_144_P_60_6 | -1.081831 t | -155.783664 | FENT `U8` + sums of squares (FSOS) | ready |
+| Hubbard/square_144_P_60_10 | -0.889796 t | -128.130624 | FENT `U12` + `U8` | ready |
+| Hubbard/square_144_P_60_15 | -0.782987 t | -112.750128 | FENT `U15_7` | ready |
+| Hubbard/square_144_P_63_8 | -0.873907 t | -125.842608 | FENT `U8` | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.866818 t | -124.821792 | FENT `U8_tm02` | ready |
+| Hubbard/square_144_P_72_8 | -0.579513 t | -83.449872 | FENT `U8_n1` | ready |
+| Hubbard/square_196_PA_98_8 | -0.579513 t | -113.584548 | FENT `U8_n1` | ready |
+| Hubbard/square_196_P_98_8 | -0.579513 t | -113.584548 | FENT `U8_n1` | ready |
+| Hubbard/square_256_O_112_8 | -0.873907 t | -223.720192 | FENT `U8`, open cell | ready |
+| Hubbard/square_256_O_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02`, open cell | ready |
+| Hubbard/square_256_PA_107_8 | -0.95129 t | -243.53024 | FENT `U8` | ready |
+| Hubbard/square_256_PA_128_8 | -0.579513 t | -148.355328 | FENT `U8_n1` | ready |
+| Hubbard/square_256_P_106_8 | -0.966767 t | -247.492352 | FENT `U8` | ready |
+| Hubbard/square_256_P_108_8 | -0.935813 t | -239.568128 | FENT `U8` | ready |
+| Hubbard/square_256_P_109_8 | -0.920337 t | -235.606272 | FENT `U8` | ready |
+| Hubbard/square_256_P_110_8 | -0.90486 t | -231.64416 | FENT `U8` | ready |
+| Hubbard/square_256_P_111_8 | -0.889384 t | -227.682304 | FENT `U8` | ready |
+| Hubbard/square_256_P_112_6 | -1.017336 t | -260.438016 | FENT `U8` + sums of squares (FSOS) | ready |
+| Hubbard/square_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.870363 t | -222.812928 | FENT `U8` + `U8_tm02` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -0.899943 t | -230.385408 | FENT `U8_tm03_7` | ready |
+| Hubbard/square_256_P_113_8 | -0.858431 t | -219.758336 | FENT `U8` | ready |
+| Hubbard/square_256_P_114_6 | -0.99315 t | -254.2464 | FENT `U8` + sums of squares (FSOS) | ready |
+| Hubbard/square_256_P_114_8 | -0.842954 t | -215.796224 | FENT `U8` | ready |
+| Hubbard/square_256_P_115_8 | -0.827478 t | -211.834368 | FENT `U8` | ready |
+| Hubbard/square_256_P_116_8 | -0.812001 t | -207.872256 | FENT `U8` | ready |
+| Hubbard/square_256_P_117_8 | -0.796524 t | -203.910144 | FENT `U8` | ready |
+| Hubbard/square_256_P_118_8 | -0.781048 t | -199.948288 | FENT `U8` | ready |
+| Hubbard/square_256_P_120_8 | -0.750095 t | -192.02432 | FENT `U8` | ready |
+| Hubbard/square_256_P_128_8 | -0.579513 t | -148.355328 | FENT `U8_n1` | ready |
+| Hubbard/square_288_P_120_2 | -1.439714 t | -414.637632 | FENT `U8` + `free` | ready |
+| Hubbard/square_288_P_120_4 | -1.278625 t | -368.244 | FENT `U8` + `free` | ready |
+| Hubbard/square_288_P_120_6 | -1.117537 t | -321.850656 | FENT `U8` + `free` | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.866818 t | -346.7272 | FENT `U8_tm02` | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.866818 t | -499.287168 | FENT `U8_tm02` | ready |
+| Hubbard/square_1024_P_448_8 | -0.873907 t | -894.880768 | FENT `U8` | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.866818 t | -887.621632 | FENT `U8_tm02` | ready |
+| tJ/rectangular-4x8_32_O_h4_J0.4 | -0.686572 t | -21.970304 | FENT `tj04`, open cell | ready |
+| tJ/rectangular-6x8_48_O_h6_J0.4 | -0.693453 t | -33.285744 | FENT `tj04`, open cell | ready |
+| tJ/rectangular-6x16_96_PO_h8_J0.35 | -0.59866 t | -57.47136 | FENT `tj035`, open cell | ready |
+| tJ/rectangular-8x10_80_O_h10_J0.4 | -0.698711 t | -55.89688 | FENT `tj04`, open cell | ready |
+| tJ/rectangular-8x12_96_O_h12_J0.4 | -0.699971 t | -67.197216 | FENT `tj04`, open cell | ready |
+| tJ/square_16_O_h2_J0.4 | -0.677544 t | -10.840704 | FENT `tj04`, open cell | ready |
+| tJ/square_18_P_h2_J0.4 | -0.698086 t | -12.565548 | FENT `tj04_box8` | ready |
+| tJ/square_26_P_h2_J0.4 | -0.63757 t | -16.57682 | FENT `tj04_box8` | ready |
+| tJ/square_26_P_h4_J0.4 | -0.773732 t | -20.117032 | FENT `tj04_box8` | ready |
+| tJ/square_64_O_h1_J0.333333 | -0.419552 t | -26.851328 | FENT `tj033`, open cell | ready |
+| tJ/square_64_O_h8_J0.4 | -0.696775 t | -44.5936 | FENT `tj04`, open cell | ready |
+| tJ/square_64_P_h8_J0.4 | -0.708794 t | -45.362816 | FENT `tj04` | ready |
+| tJ/square_144_O_h18_J0.4 | -0.703205 t | -101.26152 | FENT `tj04`, open cell | ready |
