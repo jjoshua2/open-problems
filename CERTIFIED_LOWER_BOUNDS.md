@@ -3870,3 +3870,15 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 |---|---:|---:|---|---|
 | Hsheet/square_4_O_R1_none | -1948999/1000000 Ha | -1948999/250000 | HC-RECT-PAIR | ready, two independent enclosures |
 | Hsheet/square_4_O_R4_none | -860787/1000000 Ha | -860787/250000 | HC-RECT-POLY | ready, two independent enclosures |
+
+### HC-RECT-POLY-TRANSFER and HC-RECT-PAULI
+
+[Proofs and matched replays](https://github.com/jjoshua2/open-problems/tree/596685e4e10bd01d406765085f26b292cd84df32/research/certified-h4-continuum). The square polynomial transfers without refit to all four rectangles; an independent weighted Neumann kinetic exclusion term tightens the dense square pair proof.
+
+| Instance | Certified lower/electron | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Molecule/H4-g1cc6f1_q0_s0_none | -564441/500000 Ha | -564441/125000 | HC-RECT-POLY-TRANSFER | ready, independently checked interval proof |
+| Molecule/H4-g4d1d07_q0_s0_none | -1088163/1000000 Ha | -1088163/250000 | HC-RECT-POLY-TRANSFER | ready, independently checked interval proof |
+| Molecule/H4-g83eb24_q0_s0_none | -1248087/1000000 Ha | -1248087/250000 | HC-RECT-POLY-TRANSFER | ready, independently checked interval proof |
+| Molecule/H4-gb0bf6c_q0_s0_none | -11363/8000 Ha | -11363/2000 | HC-RECT-POLY-TRANSFER | ready, independently checked interval proof |
+| Hsheet/square_4_O_R1_none | -485279/250000 Ha | -485279/62500 | HC-RECT-PAULI | ready, independently checked interval proof |
