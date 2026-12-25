@@ -2,7 +2,7 @@
 item: X-refit-sc7-rs30-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-25T01:05Z
 branch: muse-heg3d-sc7-rs30-20261224
 ---
