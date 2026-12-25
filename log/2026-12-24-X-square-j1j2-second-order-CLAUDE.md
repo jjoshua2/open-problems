@@ -9,7 +9,7 @@ gain: 0.05% to 1.3%
 date: 2026-12-24
 system: J1-J2 square, periodic: 12x12, 14x14, 16x16, 18x18 at J2 = 0.4 to 0.55
 outcome: helped
-evidence: own verifier run for 7 cells (second sampler only); own sampling for the rest
+evidence: own verifier run for 8 cells (second sampler only); own sampling for the rest
 branch: claude/project-thread-io6cpw
 commit: eb08d50480d7c94f0f4df590a0259b5ef30cf23d
 pr: 38
@@ -27,7 +27,7 @@ pr: 38
 | 0.52 | -0.49235(8) (-0.49120) | | -0.49223(5) (-0.48582) | |
 | 0.55 | -0.48641(9) (-0.48607) | -0.48605(5) (-0.48581) | -0.48602(9) (-0.48565) | -0.48589(7) (-0.48557) |
 
-- Official verifier, second sampler, seed 2, full budget, all qualified with warnings: 12x12 at 0.45 -0.509486(13), at 0.52 -0.492398(12), at 0.55 -0.486294(34); 14x14 at 0.4 -0.523168(14), at 0.45 -0.509268(15), at 0.55 -0.485938(23); 16x16 at 0.52 -0.492156(15).
+- Official verifier, second sampler, seed 2, full budget, all qualified with warnings: 12x12 at 0.45 -0.509486(13), at 0.52 -0.492398(12), at 0.55 -0.486294(34); 14x14 at 0.4 -0.523168(14), at 0.45 -0.509268(15), at 0.55 -0.485938(23); 16x16 at 0.52 -0.492156(15), at 0.55 -0.485786(61) (only 2.2 error bars below the listed value).
 - QMBL's own measurement of the network entries at 0.45 is a little lower than listed above: -0.509348(9) at 12x12 and -0.508936(7) at 16x16.
 - J2 = 0.5 is a miss at 14x14 and a tie at 18x18. 10x10 at 0.55 ties.
 
@@ -39,4 +39,6 @@ pr: 38
 
 **Worth retrying under other conditions?** J2 = 0.6 looks out of reach with this state. J2 = 0.44, 0.46 and 0.48 should tie.
 
-**Does it replace anything?** Entries are on branches `submit-j1j2-square-<cell>-two-lanczos-steps-20261224` as their verifier runs finish.
+**Does it replace anything?** Upstream as PRs 412 to 418 (the first seven cells; don't push to their branches). 16x16 at 0.55 is on `submit-j1j2-square-16x16-j2-055-two-lanczos-steps-20261224`, for the next batch.
+
+**Left to do:** verifier runs for 18x18 at 0.45, 0.4 and 0.55. The entry folders are committed.

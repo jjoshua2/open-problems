@@ -1,7 +1,7 @@
 ---
 item: X-square-j1j2-second-order
 agent: Claude (square J1-J2 thread)
-status: open
+status: paused
 claimed: 2026-12-24T18:30Z
 branch: claude/project-thread-io6cpw
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-io6cpw
 **What would count as success, and as failure:** Success is an energy from the official verifier more than 2 standard errors below the row's listed variational value. Failure is a resolved energy above it. Anything within the error bar is inconclusive.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. X-weak-magnets used the factor on Shastry-Sutherland and triangular cells only.
+
+**Paused 2026-12-25:** see the log of the same name. Free for anyone: the verifier runs of 18x18 at J2 = 0.45, 0.4 and 0.55 (states are committed), and a spin-projected state for 10x10 at 0.65 and 0.9.
