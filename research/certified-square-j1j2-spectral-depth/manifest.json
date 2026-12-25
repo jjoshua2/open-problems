@@ -1,0 +1,50 @@
+{
+  "format": "ordered standalone ASCII base64 chunks; decode each and concatenate",
+  "archive": "qmbl_square_j1j2_spectral_depth.tar.gz",
+  "sha256": "37de320dab06e80fabf477a16b0254f6ef049961c8d80443afc535798fe64fe8",
+  "size": 144557,
+  "blobs": [
+    {
+      "part": 0,
+      "encoding": "base64",
+      "sha": "42d0be7571bdbc243edb96af5844904c83939123",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "encoding": "base64",
+      "sha": "879f6915eea368fd6c468ba997957986b9d5deab",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "encoding": "base64",
+      "sha": "1ebf77119b4e209e230dc2e79759499940e8036a",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 3,
+      "encoding": "base64",
+      "sha": "9e5d78312f1ef536ce5008d2e465b5fd42c71b5f",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 4,
+      "encoding": "base64",
+      "sha": "1738a8beb966fc8697622545b4b90e60c3b2e7bf",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 5,
+      "encoding": "base64",
+      "sha": "9529a0ca0d2ff9c1ef647b2b61b8a30f7d081dbe",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 6,
+      "encoding": "base64",
+      "sha": "9848c1f15f6ba0478d5321670bc83417242c83ff",
+      "decoded_bytes": 557
+    }
+  ]
+}

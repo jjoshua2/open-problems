@@ -1,0 +1,25 @@
+classes 2 4 2
+independent copy-symmetric flip dimensions [3, 1]
+exact SPD 2 2/5 2 all 4 PASS
+exact SPD 2 1/2 2 all 4 PASS
+exact SPD 2 3/5 2 all 4 PASS
+classes 3 20 4
+independent copy-symmetric flip dimensions [7, 3]
+exact SPD 3 2/5 4 all 8 PASS
+exact SPD 3 1/2 4 all 8 PASS
+exact SPD 3 3/5 4 all 8 PASS
+classes 4 110 15
+independent copy-symmetric flip dimensions [23, 15]
+exact SPD 4 2/5 15 all 30 PASS
+exact SPD 4 1/2 15 all 30 PASS
+exact SPD 4 3/5 15 all 30 PASS
+classes 5 638 45
+independent copy-symmetric flip dimensions [71, 55]
+exact SPD 5 2/5 45 all 90 PASS
+exact SPD 5 1/2 45 all 90 PASS
+exact SPD 5 3/5 45 all 90 PASS
+classes 6 3832 186
+independent copy-symmetric flip dimensions [252, 220]
+exact SPD 6 2/5 186 all 372 PASS
+exact SPD 6 1/2 186 all 372 PASS
+exact SPD 6 3/5 186 all 372 PASS
