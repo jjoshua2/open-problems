@@ -46,3 +46,7 @@ Add independently verified new state constraints here. Separate true TDL order, 
 
 ### Honeycomb prior art scope (25 Dec)
 Goel v4 cites Kou Misaki [Hexagon 2612.03256 v2, 17 Dec](https://hexagonmath.org/2612.03256v2) reporting transverse staggered order for 0≤Δ≤1 (including isotropic), in its stated periodic-limit ground states; [pinned Lean source](https://github.com/takkyu2/honeycomb-neel-lean/tree/d649059d7d13df4dbef803b361a31be7d864ce89), author-reported kernel check, not independently rebuilt or peer-reviewed here. The two longitudinal easy-axis extensions are distinct. The gap between the cited results is 1<Δ<1.28, not a demonstrated disordered region or a literature-exhaustive novelty claim. Do not try to be first at Δ=1.
+
+### Independently reviewed additions (25 Dec, 11:16 ET)
+- Honeycomb XXZ: an independently reviewed analytic transfer (credited source theorems, not newly machine-checked) proves a nonquantified right-neighborhood of the isotropic point with longitudinal order, liminf bZ≥794441/616733370 and existence of epsilon>0 with bZ≥794441/1233466740 (periodic-limit scope). No explicit endpoint or closure of the full 1<Δ<1.28 interval. [Argument and audit](research/certified-honeycomb-nearisotropic-analytic-transfer).
+- SC HEG N38/N54: four exact CID variational upper refinements independently verified; rs=1 total-spin ceilings improve S≤13 and S≤17 respectively, plus 19 of 36 charge caps. No claim of beating MC or phase identification. [Proof and independent audit](research/certified-heg3d-sc-cid-38-54).

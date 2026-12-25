@@ -1,0 +1,42 @@
+[
+  {
+    "id": "HEG3D/sc_38_P_19_19_0.5",
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "current": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "file": "sc_38_P_19_19_0.5.json",
+    "actual": [
+      "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+      "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_1",
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "current": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "file": "sc_38_P_19_19_1.json",
+    "actual": [
+      "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+      "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_0.5",
+    "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "current": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "file": "sc_54_P_27_27_0.5.json",
+    "actual": [
+      "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+      "cb30c75bcb38f5a0353596738b0e998b9c04738a"
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_1",
+    "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "current": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "file": "sc_54_P_27_27_1.json",
+    "actual": [
+      "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+      "43bea6682384b769de8256c0a2d05d6f93fb3bda"
+    ]
+  }
+]
