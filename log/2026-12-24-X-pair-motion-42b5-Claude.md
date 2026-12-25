@@ -28,6 +28,6 @@ pr: 142 (update drafted, waiting for M)
 
 **At rs 5, start from the same size at a neighbouring density.** The start from 26 electrons at the same density was some 28 higher after the same ten minutes. At rs 50 it was the other way round, because trapped clusters decide there (X-pair-motion-26b50).
 
-**Checks:** both runs qualify; warnings for R-hat (1.010, run 1) and tail index. Our own sampler from random starts gives -150837.1 ± 2.4. No uniform start of 2,048 stays trapped; 8 of 252 tight clusters (all 42 electrons at a quarter of their distances or less) stay packed with log|psi| 673 below ordinary positions. The unmodified full score was not run.
+**Checks:** both runs qualify; warnings for R-hat (1.010, run 1) and tail index. Our own sampler from random starts gives -150837.1 ± 2.4. No uniform start of 2,048 stays trapped; 14 of 252 tight clusters (32 or 42 electrons at an eighth of their distances) stay packed with log|psi| 540 or more below ordinary positions. The unmodified full score was not run.
 
 **Worth retrying under other conditions?** The energy was nearly flat at the end of training. More Newton steps may give a few µHa.

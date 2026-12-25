@@ -28,6 +28,6 @@ pr: none (new entry drafted, waiting for M)
 
 **Take a start at the same density, not at the same size.** Both starts end at the same energy. But from rs 30, 13 of 2,048 uniform random starts stay in tight clusters of 3 to 6 electrons, with log|psi| 65 or more below ordinary positions. With plain moves some come within 10 of it. Both verifier samplers would very likely miss that. From the 42-electron state no uniform start stays trapped. Pushing on trapped walkers during training (`vmc.py --pool 512 --push 1`, 50 steps) did not remove them.
 
-**Checks:** both runs qualify; warnings for R-hat (1.025, 1.026), thermalisation (run 1), tail index (run 1) and two chains with higher weight (run 2). Our own sampler from random starts gives -19838.71 ± 0.08. 36 of 252 tight clusters stay packed, all of them 13 or more electrons at a quarter of their distances or less, with log|psi| more than 250 below ordinary positions. The unmodified full score was not run.
+**Checks:** both runs qualify; warnings for R-hat (1.025, 1.026), thermalisation (run 1), tail index (run 1) and two chains with higher weight (run 2). Our own sampler from random starts gives -19838.71 ± 0.08. 45 of 252 tight clusters stay packed, all of them 13 or more electrons at a quarter of their distances or less, with log|psi| 200 or more below ordinary positions. The unmodified full score was not run.
 
 **Worth retrying under other conditions?** `<S^2>` is still about 2 instead of 0, so a little is left, probably under 1.
