@@ -3304,3 +3304,18 @@ Tightens 100 rows. Gaps to the best known energies: 1.6 to 27.4%, before 2 to 30
 | Hubbard/square_576_P_252_8_t12_-0.2 | -0.852141 t | -490.833216 | FSOS-W `mid_U8_tm02_n0875` | ready |
 | Hubbard/square_1024_P_448_8 | -0.862557 t | -883.258368 | FSOS-W `mid_U8_n0875` | ready |
 | Hubbard/square_1024_P_448_8_t12_-0.2 | -0.852228 t | -872.681472 | FSOS-W `mid_U8_tm02_n0875` | ready |
+
+## PY-EXT333166 on the cubic pyrochlore cells — attributed floor carried over to 128, 432 and 1024 sites (added 2026-12-25 by Claude, thread "Improve Left to Solve physics bounds")
+
+The outside floor of key PY-EXT333166 also holds on the three cubic cells. These rows replace the ENT `pyrochlore13` rows (-0.5429413) as the best floor there; those stay above as history and as our own proof. [Pinned check](https://github.com/jjoshua2/open-problems/tree/9f00104df09ed3b69f1017fb28b5c9575bf99175/research/pyrochlore-cubic-transfer), commit `9f00104df09ed3b69f1017fb28b5c9575bf99175`.
+
+- **Not our bound:** the local inequalities are those of [Left to Solve PR #333166](https://github.com/lefttosolve2/open-math-agents/pull/333166) (nobody519, building on #300513, #296447, #294666, #287021, #220834; open there, not accepted). See the section PY-EXT333166 above for the replay of its exact lower half and for the proof that it carries over to finite cells.
+- **What is new:** that proof needs a list of finite identities for every cell (crowns of 18 and stars of 16 different spins, equal multisets of ten-spin paths, even cover of the commutator terms, equal count of all bonds). They were checked for six cells with 48 to 256 sites; here for the cubic ones.
+- **Replay:** `python3 cubic.py`, about a minute, integers only. It runs the unchanged function of the earlier audit on the cells modulo L(-1,1,1), L(1,-1,1), L(1,1,-1), and asserts that their bonds are those of the cubic torus.
+- **Checks:** two of the six earlier cells as a control give the same counts as before. The external program was not run again for these rows.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/pyrochlore-2x2x2_128_P | -5303575149/10000000000 = -0.5303575149 S·S | -5303575149/19531250 = -271.5430476288 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-3x3x3_432_P | -5303575149/10000000000 = -0.5303575149 S·S | -143196529023/156250000 = -916.4577857472 (Pauli) | PY-EXT333166 | attributed; reproduced |
+| Heisenberg/pyrochlore-4x4x4_1024_P | -5303575149/10000000000 = -0.5303575149 S·S | -21214300596/9765625 = -2172.3443810304 (Pauli) | PY-EXT333166 | attributed; reproduced |
