@@ -14,8 +14,8 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/98d3c0b12ed430a11fd65b575d33e165c65c5ed6/research/heg2d-tri169-rs30"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/98d3c0b12ed430a11fd65b575d33e165c65c5ed6/research/heg2d-tri169-rs30/params.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/8a580d302c59c40db58eb531ba90faefa20afb1e/research/heg2d-tri169-rs30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8a580d302c59c40db58eb531ba90faefa20afb1e/research/heg2d-tri169-rs30/params.npz"
   checkpoint_sha256: "e02812343957c742748170e9a22eb681eec0554676c374122b8c264c029ab635"
   licence: "Apache-2.0"
 compute:

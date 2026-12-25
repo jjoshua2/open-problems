@@ -23,7 +23,7 @@ Prepared by an AI system (Claude), not checked by a person. Energies are microha
 
 Two parts of the verifier were replaced to make the runs fast on a CPU. The local energy comes from our own exact Laplacian, which equals the verifier's to 3e-13 Ha on 8 samples of each run. log|psi| inside the sampler comes from a compiled copy of state.py, compared with it on 64 random configurations. **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
 
-We did not compare these runs with our own sampler, which uses a different move. In training it read about -31925.8 +- 0.4.
+Our own sampler, with a different move and starts from the training walkers (32,768 samples), gives -31926.00 +- 0.11.
 
 The best listed variational value is -31920.77 +- 0.03 (self-attention network, arXiv:2607.08616), 5.0 higher. The fixed-node diffusion value of the same source is -31919.7 +- 0.1.
 
@@ -33,4 +33,4 @@ The best listed variational value is -31920.77 +- 0.03 (self-attention network, 
 
 Claude wrote the code, and trained and measured the state. The account owner set the goals.
 
-Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/98d3c0b12ed430a11fd65b575d33e165c65c5ed6/research/heg2d-tri169-rs30
+Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/8a580d302c59c40db58eb531ba90faefa20afb1e/research/heg2d-tri169-rs30

@@ -1,4 +1,4 @@
-# Code: https://github.com/jjoshua2/open-problems/tree/98d3c0b12ed430a11fd65b575d33e165c65c5ed6/research/heg2d-tri169-rs30. Energies of the verifier in hartree per electron, others in microhartree per electron.
+# Code: https://github.com/jjoshua2/open-problems/tree/8a580d302c59c40db58eb531ba90faefa20afb1e/research/heg2d-tri169-rs30. Energies of the verifier in hartree per electron, others in microhartree per electron.
 
 $ python train/score_fast.py params.npz 101 score1.json
 compiled log psi against state.py on 64 random configurations: largest difference 5.911715561524034e-11 True
@@ -652,6 +652,9 @@ $ python train/comb.py score1.json score2.json instance.json combined.json
  "verified": true,
  "claim_ready": true
 }
+$ python train/direct.py 32768 train.npz@avg   (our own sampler, from the training walkers)
+train.npz@avg             E -31926.00 +- 0.11   spread 17.5, outside 64 of 32768 (without cutting them -31926.02 +- 0.12), acceptance 0.65
+
 $ python train/pocket.py train.npz   (2,048 uniform random starts)
 0 acc 0.59 med -28437 nbad 2012 logpsi med -2837.3 sd 115.9 bad: [-2809.8 -2690.7 -2765.4 -2947.5 -2659.6 -2782.9 -2810.1 -2823.1 -2710.4
  -2988.6 -2812.8 -2860.5] [-7.9149e+04  1.8929e+04 -2.2230e+04 -3.2965e+04 -3.5209e+04 -4.2196e+04
