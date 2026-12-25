@@ -1,12 +1,12 @@
 """Publish the batch shown to jjoshua2 on 2026-12-25, one step after the other. Run by jjoshua2, with gh signed in, on Linux or WSL.
-Usage: python3 publish_batch3.py "AI MODEL NAME" [--dry] [--skip STEP ...]        STEP is one of the names that --dry prints
+Usage: python3 publish_batch3.py "AI MODEL NAME" [--dry] [--skip STEP ...]        STEP is one of the names that --dry prints, or one J1-J2 file, such as 10x10-0.4
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch3/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 All texts come from one file, batch3.json, fetched at a fixed commit. An entry opens only if its branch holds the state and the energy that its text gives.
 Needs git, gh, Python 3.11 or later with venv, and 4.5 GB of free disk for the state files."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch3")
-SRC = "efe7e57d4999e420d87e23a9807a58bcfdc045d5"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch3.json
+SRC = "010c608ff0885d06fb5e7122d4ef0be2753433f6"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch3.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -123,25 +123,29 @@ def strips():
         if h.hexdigest() != f["sha256"]: raise Stop(f"{f['asset']} is not the scored file")
         upload(S["tag"], out); os.remove(out)
     entries("strips")
-def cylinders():
-    """J1-J2 states. Their own build.py makes each state file from its packed blocks and checks it, this script uploads it, and their finish.py fills in the name and opens or updates the page."""
-    C = M["cylinders"]; X = json.loads(file(C["commit"], C["dir"] + "/entries.json")); E = [X[k] for k in C["entries"]]; have = release(C["tag"], "Cylinder DMRG states", "Matrix product states for lattice cylinders, in the qmbl-mps format of the leaderboard verifier. Apache-2.0.")
-    if dry:
-        for e in E:
-            print(f"  {e['asset']} is uploaded already" if e["asset"] in have else f"  would build {e['asset']} and upload it to the release {C['tag']} of {A}")
-            if "files" in e: print(f"  would write the new files of the entry on {e['branches'][0]} and replace its title and text: {e['title']}"); texts.append((e["title"], e["body"]))
+def j1j2():
+    """J1-J2 states, one after the other. Their own build.py makes each state file from its packed blocks and checks it, this script uploads it, and their finish.py fills in the name and opens or updates the page."""
+    C = M["j1j2"]; X = json.loads(file(C["commit"], C["dir"] + "/entries.json")); have = release(C["tag"], "Cylinder DMRG states", "Matrix product states for lattice cylinders, in the qmbl-mps format of the leaderboard verifier. Apache-2.0."); py = W + "/venv/bin/python"; bad = []
+    for k in C["entries"]:
+        e = X[k]; f = f"{W}/{e['asset']}"; d = f"{W}/j1j2"
+        if k in skip: print(f"  {k}: left out"); continue
+        if dry:
+            print(f"  {k}: {e['asset']} is uploaded already" if e["asset"] in have else f"  {k}: would build {e['asset']} and upload it to the release {C['tag']} of {A}")
+            if "files" in e: print(f"  would write the new files of the entry on {' or '.join(e['branches'])} and replace its title and text: {e['title']}"); texts.append((e["title"], e["body"]))
             else: pull(e)
-        return
-    if [e for e in E if e["asset"] not in have]: space(4.5)
-    d = W + "/cyl"; sparse(d, C["commit"], *(f"/{C['dir']}/{f}" for f in ("finish.py", "build.py", "entries.json", "updates/")), *(f"/{C['dir']}/packed/{e['packed']}/" for e in E if e["asset"] not in have)); py = W + "/venv/bin/python"
-    if not os.path.exists(W + "/venv/bin/pip"): subprocess.run([sys.executable, "-m", "venv", W + "/venv"], check=True)
-    subprocess.run([W + "/venv/bin/pip", "install", "-q", "--disable-pip-version-check", "numpy", "h5py==3.16.0"], check=True)
-    for k, e in zip(C["entries"], E):
-        if e["asset"] not in have:
-            f = f"{W}/{e['asset']}"
-            if subprocess.run([py, f"{d}/{C['dir']}/build.py", f"{d}/{C['dir']}/packed/{e['packed']}", f, e["sha256"]], cwd=W).returncode: raise Stop(f"{e['asset']} is not the scored file")
-            upload(C["tag"], f); os.remove(f)
-        if subprocess.run([py, f"{d}/{C['dir']}/finish.py", name, k], cwd=W).returncode: raise Stop(f"finish.py ended with an error at {k} (see the lines above)")
+            continue
+        try:
+            shutil.rmtree(d, ignore_errors=True); up = e["asset"] in have
+            if not up: space(3.5)
+            sparse(d, C["commit"], *(f"/{C['dir']}/{x}" for x in ("finish.py", "build.py", "entries.json", "updates/")), *([] if up else [f"/{C['dir']}/packed/{e['packed']}/"]))
+            if not os.path.exists(W + "/venv/bin/pip"): subprocess.run([sys.executable, "-m", "venv", W + "/venv"], check=True)
+            subprocess.run([W + "/venv/bin/pip", "install", "-q", "--disable-pip-version-check", "numpy", "h5py==3.16.0"], check=True)
+            if not up:
+                if subprocess.run([py, f"{d}/{C['dir']}/build.py", f"{d}/{C['dir']}/packed/{e['packed']}", f, e["sha256"]], cwd=W).returncode: raise Stop(f"{e['asset']} is not the scored file")
+                upload(C["tag"], f); os.remove(f)
+            if subprocess.run([py, f"{d}/{C['dir']}/finish.py", name, k], cwd=W).returncode: raise Stop("finish.py ended with an error (see the lines above)")
+        except (Stop, subprocess.CalledProcessError) as x: bad.append(f"{k} ({x if isinstance(x, Stop) else 'a call failed: ' + ' '.join(map(str, x.cmd))[:150]})"); print(f"  {bad[-1]}\n  Going on with the next one.", flush=True)
+    if bad: raise Stop("; ".join(bad))
 def pages():
     """New titles and texts for live pull requests, each only if its branch holds the state that the text describes."""
     left = []
@@ -155,8 +159,8 @@ def pages():
             try: return field(file(e["branch"], p), "energy_per_site") == e["energy"]
             except subprocess.CalledProcessError: return False
         ok = any(holds(p) for p in m)
-        if dry: print(f"  would replace the title and text of #{e['pr']}: {e['title']}" + ("" if ok else "   (not now: its branch does not hold the new state, so it would be skipped)")); texts.append((f"#{e['pr']}: {e['title']}", e["body"].strip()))
-        elif ok: print("  " + api(f"repos/{UP}/pulls/{e['pr']}", "PATCH", title=e["title"], body=e["body"])["html_url"], flush=True)
+        if dry: print(f"  would replace the {'title and text' if e['title'] else 'text'} of #{e['pr']}" + (f": {e['title']}" if e["title"] else ", and leave its title") + ("" if ok else "   (not now: its branch does not hold the new state, so it would be skipped)")); texts.append((f"#{e['pr']}: {e['title'] or '(same title)'}", e["body"].strip()))
+        elif ok: print("  " + api(f"repos/{UP}/pulls/{e['pr']}", "PATCH", body=e["body"], **({"title": e["title"]} if e["title"] else {}))["html_url"], flush=True)
         else: left.append(f"#{e['pr']}")
     if left: print("  skipped, because their branches do not hold the new states: " + ", ".join(left), flush=True)
     return left
@@ -180,11 +184,11 @@ if __name__ == "__main__":
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     M = json.loads(file(SRC, DIR + "/batch3.json"))
-    STEPS = [("agents", "One shared agents.json on all new entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("gas2d", f"{count('gas2d')} electron gas entries, two dimensions", lambda: entries("gas2d")),
+    STEPS = [("agents", "One shared agents.json on all new entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), *([("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds"))] if count("rounds") else []), ("gas2d", f"{count('gas2d')} electron gas entries, two dimensions", lambda: entries("gas2d")),
              ("hubbard64", "1 Hubbard entry, 6x64", lambda: entries("hubbard64")), ("pages", f"New titles and texts of {len(M['pages'])} updated entries", pages), ("close", f"Close {len(M['close'])} entries that were opened twice", close),
-             ("strips", f"{count('strips')} Hubbard entries, 4x16 cylinders (uploads the state files first)", strips), ("cylinders", f"J1-J2: {M['cylinders']['what']} (builds and uploads the state files first)", cylinders)]
-    unknown = [s for s in skip if s not in [x[0] for x in STEPS]]
-    if unknown: sys.exit(f"Nothing was changed. No step is called {', '.join(unknown)}. The steps: " + ", ".join(x[0] for x in STEPS))
+             ("strips", f"{count('strips')} Hubbard entries, 4x16 cylinders (uploads the state files first)", strips), ("j1j2", f"J1-J2: {M['j1j2']['what']} (builds and uploads the state files, about 2 GB each)", j1j2)]
+    unknown = [s for s in skip if s not in [x[0] for x in STEPS] + M["j1j2"]["entries"]]
+    if unknown: sys.exit(f"Nothing was changed. No step is called {', '.join(unknown)}. The steps: " + ", ".join(x[0] for x in STEPS) + "; within j1j2: " + ", ".join(M["j1j2"]["entries"]))
     os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []; left = []
     for i, (key, what, do) in enumerate(STEPS, 1):
         print(f"\n{i}/{len(STEPS)} {what}" + (f"   [{key}]" if dry else ""), end="", flush=True); mark = f"{key}@{SRC}"      # a finished step counts only for the same commit of the texts
