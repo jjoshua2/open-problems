@@ -1,0 +1,12 @@
+/home/user/vv/lib/python3.13/site-packages/jax/_src/lax/lax.py:5464: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+/home/user/vv/lib/python3.13/site-packages/jax/_src/lax/lax.py:5464: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+{
+ "n": 32,
+ "max_abs_dlog_abs": 5.002220859751105e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
