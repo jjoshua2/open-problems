@@ -1,0 +1,107 @@
+{
+  "type": "projected tJ tilted26 scalar two-spectator gauges and interior coupling chords",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "registry_comparator": "45c8043c1b384d3465ca356ef92365fb34806ab0",
+  "prior_credited": "research/certified-tj-clipped-scalar-gauge-lower + certified-tj-tilted26-coupling-envelope",
+  "selected": [
+    {
+      "id": "tJ/square_26_P_h2_J0.5",
+      "prior": "-155354581053/208000000000",
+      "direct": null,
+      "best": "-773369/1040000",
+      "total": "-773369/40000",
+      "mode": "concavity 2/5 to 1",
+      "gain": "680781053/208000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h2_J0.6",
+      "prior": "-89048237053/104000000000",
+      "direct": "-8950261/10400000",
+      "best": "-2761483/3250000",
+      "total": "-2761483/125000",
+      "mode": "concavity 2/5 to 1",
+      "gain": "680781053/104000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h2_J0.8",
+      "prior": "-55895065053/52000000000",
+      "direct": "-16600421/15600000",
+      "best": "-13803571/13000000",
+      "total": "-13803571/500000",
+      "mode": "concavity 2/5 to 1",
+      "gain": "680781053/52000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h2_J1",
+      "prior": "-134532023159/104000000000",
+      "direct": "-1656121/1300000",
+      "best": "-1656121/1300000",
+      "total": "-1656121/50000",
+      "mode": "direct",
+      "gain": "2042343159/104000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h4_J0.5",
+      "prior": "-209189900231/240000000000",
+      "direct": null,
+      "best": "-32248387/37440000",
+      "total": "-32248387/1440000",
+      "mode": "concavity 2/5 to 1",
+      "gain": "96309359009/9360000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h4_J0.6",
+      "prior": "-116343140231/120000000000",
+      "direct": "-30066983/31200000",
+      "best": "-444107311/468000000",
+      "total": "-444107311/18000000",
+      "mode": "concavity 2/5 to 1",
+      "gain": "96309359009/4680000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h4_J0.8",
+      "prior": "-69919760231/60000000000",
+      "direct": "-110069/97500",
+      "best": "-263056129/234000000",
+      "total": "-263056129/9000000",
+      "mode": "concavity 2/5 to 1",
+      "gain": "96309359009/2340000000000"
+    },
+    {
+      "id": "tJ/square_26_P_h4_J1",
+      "prior": "-54445300231/40000000000",
+      "direct": "-40541147/31200000",
+      "best": "-40541147/31200000",
+      "total": "-40541147/1200000",
+      "mode": "direct",
+      "gain": "96309359009/1560000000000"
+    }
+  ],
+  "scope": "all actual 26 fixed h and balanced spins, no finite-to-TDL, all chosen transfer strict interior J.4–1",
+  "files": {
+    "verify.py": "3b68aedf0afb32e166f547175be207791dbac3c4",
+    "screen.py": "c1acb77689ed2df677068d075aeb9c3767908afa",
+    "ablation-screen.py": "a2d2fa67cfdee3d8524220ab63a103ec9cb46ad2",
+    "direct.json": "09aa37f732c7788d0b0bbb5595540d05b136986a",
+    "transfer.py": "729cbe84defecf8c6cbafafaea2dfe4eae23167b",
+    "transfer.json": "7f6fe0d79b532a388504fe0c28c2a97775804d61",
+    "source-receipts.json": "f51f520adf7a02c7d7a711ee6404e7f9d8d24545",
+    "prior.csv": "53696cd931bf75ab81837acd19ca09fd0e1e61ab",
+    "screen-summary.log": "6b3fe559d89f0693c09908a845dfb2d2ec4c9c71",
+    "ablation-summary.log": "1c55bc154ada1344667074f82ca0f0db4841bd5d",
+    "ablation-results.json": "3a8ec39d2fca104e81558cd504834b8478f72aea",
+    "J1-h2.json": "32c7561cad05eee738f6dd5798451cfbe641d6b2",
+    "J1-h4.json": "2a7e702e384f555628da8a3679cd153d9f04f1cb",
+    "J0.8-h2.json": "13c843860cbb096bef1a8a8f27e7d281492d0bf1",
+    "J0.8-h4.json": "9b38991d89c0a02d34fc37d7fe2ece9a92aaf468",
+    "J0.6-h2.json": "b0ae1f16720667995abdc041fd577933681178cb",
+    "J0.6-h4.json": "4621ce810cb7451746582571c69bdcd7224245c3",
+    "ablation-J1-h4.json": "94ac66409c634d1f78b96806af5a320e1f072cc4",
+    "ablation-J0.8-h4.json": "716a6070e39e7004f875f1226f4bf0f79dd37900",
+    "README.md": "8d065f20e6d3b88b46190cb5cb8eac838d91f7ab",
+    "fixed-replay.log": "4ad2a962207d8867f24714fff39aaf4a767222ae",
+    "observable-nonwins.py": "e32401ab505058c84883c1388ab027290efbdb02",
+    "observable-nonwins.log": "9f2d8b753f1cee697a941bbc7e5b4e8de781e32a"
+  },
+  "replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B verify.py < J1-h2.json (each six and both ablation); python -B transfer.py"
+}

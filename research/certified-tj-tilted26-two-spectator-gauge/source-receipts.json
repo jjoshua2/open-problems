@@ -1,0 +1,746 @@
+[
+  {
+    "path": "data/tJ/square_26_P_h2_J0.3.json",
+    "sha": "3f863dc29b27a0f8b4285b13a9b0d4185c622705",
+    "params": {
+      "t": 1,
+      "J": 0.3,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h2_J0.3",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -12.56684,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -12.80656,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -12.60376,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -12.8245,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -12.8557,
+        "sigma": 0.00052,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -13.02522,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h2_J0.4.json",
+    "sha": "0725a0da04906029c0dc0305377a6f0d4de9df2b",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h2_J0.4",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -14.99264,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -15.2425,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -15.07428,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -15.2802,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -15.30906,
+        "sigma": 0.00052,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -15.45752,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h2_J0.5.json",
+    "sha": "21968e03c2bddce252d99da47e50b78e7646e6d3",
+    "params": {
+      "t": 1,
+      "J": 0.5,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h2_J0.5",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -17.4317,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -17.70366,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -17.56768,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -17.76502,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -17.79284,
+        "sigma": 0.00078,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -17.9257,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h2_J0.6.json",
+    "sha": "37f3eb4d4989d04f5ef0144dca145a9d34d28090",
+    "params": {
+      "t": 1,
+      "J": 0.6,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h2_J0.6",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -19.88038,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.1877,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -20.07928,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.2696,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.29612,
+        "sigma": 0.00078,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -20.41962,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h2_J0.8.json",
+    "sha": "cb61cb1bb70294ce77ad64c65e1b4c10f85ad948",
+    "params": {
+      "t": 1,
+      "J": 0.8,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h2_J0.8",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -24.8066,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -25.1992,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -25.14356,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -25.32764,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -25.3513,
+        "sigma": 0.00078,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -25.4631,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h2_J1.json",
+    "sha": "47009dc19a1587cbaa9b1735ab0c13c7b8e9f7e7",
+    "params": {
+      "t": 1,
+      "J": 1,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h2_J1",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -29.76558,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.2601,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -30.25152,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.43352,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.45536,
+        "sigma": 0.00052,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -30.55988,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h4_J0.3.json",
+    "sha": "526a82a94508d138813ff1e92e222403de6a7558",
+    "params": {
+      "t": 1,
+      "J": 0.3,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h4_J0.3",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "ED",
+        "energy": -16.70812,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -15.95672,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -16.31552,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -15.98428,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -16.31604,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -16.36908,
+        "sigma": 0.00078,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -15.9588,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -16.4632,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -16.3202,
+        "sigma": 0.0026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -16.5906,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -16.5646,
+        "sigma": 0.0026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -16.6062,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h4_J0.4.json",
+    "sha": "4bbb389013553082732539e92bc3a527a45425c2",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h4_J0.4",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -17.91244,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -18.22626,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -17.92596,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -18.22756,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -18.27592,
+        "sigma": 0.00052,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -18.57362,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h4_J0.5.json",
+    "sha": "74bf0355e382fc01cafa25e2da96ca9da4361a6e",
+    "params": {
+      "t": 1,
+      "J": 0.5,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h4_J0.5",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "ED",
+        "energy": -20.49112,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -19.87986,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.16846,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -19.89312,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.1747,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.2202,
+        "sigma": 0.00104,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -19.8822,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -20.3112,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.1734,
+        "sigma": 0.0026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -20.4152,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -20.3866,
+        "sigma": 0.0026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -20.423,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h4_J0.6.json",
+    "sha": "a2884ebe51afc661acc7ebc51a442f993b5047f5",
+    "params": {
+      "t": 1,
+      "J": 0.6,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h4_J0.6",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -21.8569,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -22.13432,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -21.8842,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -22.14914,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -22.19048,
+        "sigma": 0.00078,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -22.44762,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h4_J0.8.json",
+    "sha": "0f1632ef79979d87efb62bf314f9d05ae3ab91cb",
+    "params": {
+      "t": 1,
+      "J": 0.8,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h4_J0.8",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": -25.83386,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -26.12376,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -25.92434,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -26.17134,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -26.20956,
+        "sigma": 0.00052,
+        "bound_type": "projected"
+      },
+      {
+        "method": "ED",
+        "energy": -26.45058,
+        "sigma": null,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "path": "data/tJ/square_26_P_h4_J1.json",
+    "sha": "1bb245a90bb9697a627fb92f36f9eb095d42703c",
+    "params": {
+      "t": 1,
+      "J": 1,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "instance_id": "tJ/square_26_P_h4_J1",
+    "n_sites": 26,
+    "boundary": "P",
+    "nominal": [
+      {
+        "method": "ED",
+        "energy": -30.54818,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -29.8376,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.17872,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -30.02454,
+        "sigma": 0.00026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.26972,
+        "sigma": 0.00026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.30716,
+        "sigma": 0.00078,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -29.8376,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -30.3472,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.1808,
+        "sigma": 0.0026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -30.4694,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-GFMC",
+        "energy": -30.4356,
+        "sigma": 0.0026,
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": -30.4824,
+        "sigma": 0.0026,
+        "bound_type": "variational"
+      }
+    ]
+  }
+]

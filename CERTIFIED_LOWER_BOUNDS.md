@@ -7108,3 +7108,19 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | tV/square_64_P_32_2 | -247741/800000 t/site | -247741/12500 | TV-QUARTIC-NULL-4X4 | ready; independently verified strict intermediate, superseded below |
 | tV/square_64_P_32_2 | -91807/300000 t/site | -183614/9375 | TV-QUARTIC-NULL-4X4 | ready; strict improved exact lower, independently verified |
 | tV/square_64_P_32_4 | -849311/4800000 t/site | -849311/75000 | TV-QUARTIC-NULL-4X4 | ready; strict improved exact lower, independently verified |
+
+
+## Exact tilted 26-site projected t-J two-spectator gauges and interior coupling refinement
+
+[Author proof and independent full projected CAR/Gram audit](research/certified-tj-tilted26-two-spectator-gauge/INDEPENDENT_AUDIT.md). Actual tilted periodic T1=(5,1),T2=(-1,5), 26 sites, t=1, fixed h2 (12+12) or h4 (11+11), unshifted occupied-singlet exchange. Six direct integer local tests plus two matched ablations: all 80 sector PSD certificates verified independently in spin-separated CAR basis and blocked exact Gram residual, all marked quotient support cancellations exact. 2 strict new active J=1 anchors, 6 dependent strictly interior J=.4–1 concavity chords; credited previously independently corrected FENT J=.4 same-sector endpoints retained unchanged, no extrapolation. Eight strict active improvements, no new instance coverage. Three strict but chord-dominated direct gains and one direct nonwin retained in proof; no physical secant gains over prior operator cap. No phase/TDL/nominal ED record or public submission.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tJ/square_26_P_h2_J0.5 | -773369/1040000 t/site | -773369/40000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
+| tJ/square_26_P_h2_J0.6 | -2761483/3250000 t/site | -2761483/125000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
+| tJ/square_26_P_h2_J0.8 | -13803571/13000000 t/site | -13803571/500000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
+| tJ/square_26_P_h2_J1 | -1656121/1300000 t/site | -1656121/50000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved direct exact lower, independently verified |
+| tJ/square_26_P_h4_J0.5 | -32248387/37440000 t/site | -32248387/1440000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
+| tJ/square_26_P_h4_J0.6 | -444107311/468000000 t/site | -444107311/18000000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
+| tJ/square_26_P_h4_J0.8 | -263056129/234000000 t/site | -263056129/9000000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved exact interior chord, independently verified; credited FENT anchor |
+| tJ/square_26_P_h4_J1 | -40541147/31200000 t/site | -40541147/1200000 | TJ-TILT26-TWO-SPECTATOR | ready; strict improved direct exact lower, independently verified |
