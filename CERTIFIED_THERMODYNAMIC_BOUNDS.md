@@ -59,7 +59,7 @@ Actual QMBL TDL square Hubbard, t=1, n=1, repulsive U, spin-balanced explicit st
 
 | Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Width/site | Listed extrapolated center | Official raw source blob |
 |---|---:|---:|---:|---:|---|
-| Hubbard/square_inf_1_2 | −13557139/10000000 = −1.3557139 | −5741611/5000000 = −1.1483222 | 0.2073917 | −1.1763 | 1cf1ce3a4d8174fe10c549cde92286fb0928ca7c |
+| Hubbard/square_inf_1_2 | −10835709/8000000 = −1.354463625 | −5741611/5000000 = −1.1483222 | 0.206141425 | −1.1763 | 1cf1ce3a4d8174fe10c549cde92286fb0928ca7c |
 | Hubbard/square_inf_1_4 | −108778831/100000000 = −1.08778831 | −8086979/10000000 = −0.8086979 | 0.27909041 | −0.8605 | d2142e63d89eb2fde7f3e6916fcae1dba0c23629 |
 
 [Exact positive local-cluster lower and parity-corrected correlated antiferromagnetic Slater/Cayley variational upper proof, official sources and independent audits](research/certified-hubbard-square-tdl-corrected). Initial uniform-p upper was withdrawn before publication owing to a translation parity mismatch; corrected p alternating by dimer anchor, explicitly opposite vertical gate and independently verified CAR contraction. Lower proof unaffected. Corrected upper candidates submitted in [QMBL #67](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/67), pending independent upstream review. No phase, exact ground state, or claimed literature record.
@@ -93,10 +93,10 @@ Spin-balanced fixed-density t=1 open-block product of explicitly normalized AP m
 
 | Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Width/site | Listed extrapolated center | Official raw source blob |
 |---|---:|---:|---:|---:|---:|---|
-| Hubbard/square_inf_0.8_2 | -14820031/10000000 = -1.4820031000 | -128151/100000 = -1.2815100000 | 0.2004931000 | -1.306 | dff72b8cdc46f0d79761afb51e162e84a450fcfa |
-| Hubbard/square_inf_0.875_2 | -5802753/4000000 = -1.4506882500 | -62221/50000 = -1.2444200000 | 0.2062682500 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
+| Hubbard/square_inf_0.8_2 | -116096937/80000000 = -1.4512117125 | -128151/100000 = -1.2815100000 | 0.1697017125 | -1.306 | dff72b8cdc46f0d79761afb51e162e84a450fcfa |
+| Hubbard/square_inf_0.875_2 | -2146583339/1500000000 = -1.431055559333… | -62221/50000 = -1.2444200000 | 279953339/1500000000 = 0.186635559333… | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
 | Hubbard/square_inf_0.3_4 | -934011917/1000000000 = -0.9340119170 | -86609/100000 = -0.8660900000 | 0.0679219170 | -0.8793 | cfd832d89c66ba7d3f77b66a27d2bd8922009f1d |
-| Hubbard/square_inf_0.5_4 | -639293973/500000000 = -1.2785879460 | -2761/2500 = -1.1044000000 | 0.1741879460 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |
+| Hubbard/square_inf_0.5_4 | -39698971/31250000 = -1.2703670720 | -2761/2500 = -1.1044000000 | 0.1659670720 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |
 | Hubbard/square_inf_0.6_4 | -1348269309/1000000000 = -1.3482693090 | -56567/50000 = -1.1313400000 | 0.2169293090 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
 | Hubbard/square_inf_0.3_8 | -93372841/100000000 = -0.9337284100 | -81877/100000 = -0.8187700000 | 0.1149584100 | -0.8534 | 0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7 |
 
@@ -239,8 +239,8 @@ Original Claude full-size entropy lower from [LTS #359114](https://github.com/le
 
 | Actual QMBL TDL instance | Certified lower/site (latest) | Certified upper/site | Width/site | Listed extrapolated central | Official source blob |
 |---|---:|---:|---:|---:|---|
-| Hubbard/square_inf_0.5_8 | -639293973/500000000 = -1.278587946 | -97428409/100000000 = -0.97428409 | .304303856 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 |
-| Hubbard/square_inf_0.6_8 | -130757207/100000000 = -1.30757207 | -2891337/3125000 = -0.92522784 | .38234423 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 |
+| Hubbard/square_inf_0.5_8 | -38372119/31250000 = -1.227907808 | -97428409/100000000 = -0.97428409 | .253623718 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 |
+| Hubbard/square_inf_0.6_8 | -629771261/500000000 = -1.259542522 | -2891337/3125000 = -0.92522784 | .334314682 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 |
 
 Two collinear even/odd horizontal matching charge-Cayley layers improve prior orthogonal circuit trials by .01567831/.01859349. Exact fixed-density continuum momentum-cell Slater state, normalized charge gates and causal cones ≤8 sites. Independent all 12-term covariance, exact CAR gate maps, directed determinant and norm pruning replay pass for both. [Proof, independent audit and failed architecture screens](research/certified-hubbard-U8-dilute-collinear-upper). Both rigorous first upper candidates significantly above extrapolated numerical centers, no claim of numerical record or phase classification; research-only, do not submit as a competitive record. No additional TDL IDs (fills two missing upper endpoints).
 
@@ -284,8 +284,8 @@ Actual `Heisenberg/crossedruby_inf` and `Heisenberg/crossedruby_inf_S1`, officia
 
 | Actual QMBL TDL instance | Existing rigorous lower/site | Direct rigorous upper | Strongest rigorous upper/site | Official raw blob |
 |---|---:|---:|---:|---|
-| Hubbard/square_inf_0.75_8 | -29527271/25000000 = -1.18109084 | -81334611/100000000 = -0.813346110 | -81334611/100000000 | 842bc260abd366c5b61f3f45048a05e2c941c725 |
-| Hubbard/square_inf_0.8_8 | -54604567/50000000 = -1.09209134 | -705113/1000000 = -0.705113 | -93523611/125000000 = -0.748188888 | b86aa15be6f356d302c54b883ec87c081c963379 |
+| Hubbard/square_inf_0.75_8 | -1863803/1600000 = -1.164876875 | -81334611/100000000 = -0.813346110 | -81334611/100000000 | 842bc260abd366c5b61f3f45048a05e2c941c725 |
+| Hubbard/square_inf_0.8_8 | -1091373667/1000000000 = -1.091373667 | -705113/1000000 = -0.705113 | -93523611/125000000 = -0.748188888 | b86aa15be6f356d302c54b883ec87c081c963379 |
 | Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -580227/1000000 = -0.580227 | -130090611/200000000 = -0.650453055 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 |
 
 These three historical lower-only rows now have strict upper endpoints. Exact fixed-number tile ED-proposed integer state, charge Cayley gates at matched interblock seams, independent full CAR and trace signs, exact norm and all dressed cone terms, same exact Rayleigh rationals. Stronger upper at n=.8 and .875 uses separated macroscopic fixed-density regions of n=.75 and half-filled n=1 certified state −.48756 with precise spin balance and O(L) boundary cost. This is a trial-state upper **not** evidence that physical ground state phase-separates. Nominal numerical estimates are stronger but not rigorous comparisons here. [Proof, independent audit, credited archive dependency, geometry and nonwins](research/certified-hubbard-U8-high-density-upper). Research-only. Actual TDL coverage now 44/50 two-sided, 6 lower-only.
@@ -385,3 +385,7 @@ Active two-sided rows above now use the five stronger exact floors: U6 n=.8/.875
 ### 25 Dec: direct U4 four-site opposite-edge scalar gauge lower and U8 monotonic transfer
 
 Active two-sided rows now use two stronger direct U4 floors: n=.5 −1.278587946 (old −1.284844294, gain .006256348), n=.6 −1.348269309 (old −1.385448044, gain .037178735; closes 14.6% of old certified interval width). At U8, n=.5, exact monotonicity H8−H4=4D≥0 transfers −1.278587946, gain .002920485 over −1.281508431, no separate U8 local optimization. The translated 3×3 certificate adds two genuine four-site SU(2) scalar zero-average gauge operators coupling active-edge hopping to charge or doublon density on the disjoint opposite plaquette edge; independent full literal 18-mode CAR agrees in all19 sectors, exact 125 PSD block and six kinetic/hull checks pass. All seven exact raw source pins/current match. Four direct nonwins at U4 n=.3,.75,.8,.875 retained; the latter three keep stronger independently audited [U6→U4 concavity transfer](research/certified-hubbard-U6-U4-gauge-lower). Earlier floor provenance and all uppers retained. No new upper, ground-energy or phase claim. [Frozen proof, exact data, monotonic transfer and independent audit](research/certified-hubbard-U4-opposite-edge-gauge-lower).
+
+### 25 Dec: U8 two-level exact PSD local gauge refinement and four coupling transfers
+
+Eight substantive active lower endpoints above strengthened. Direct U8 at n=.5/.6/.75/.8: −1.227907808/−1.259542522/−1.164876875/−1.091373667 (gains .050680138/.048029548/.016213965/.000717673); choose best of two direct witnesses, not double-counting a weaker winning .6. Same opposite-edge scalar operator class, two exact 125-block PSD checks; independently reconstructed all 38 complete weighted literal CAR sectors and all 24 originally non-diagonally-dominant residual blocks via exact signed split Gram. Second positive residual factorization certifies original cut without assuming first-level diagonal dominance. Same-density concavity transfers U4 n=.5 −1.270367072 (gain .008220874, U0/U8), U2 n=.8 −1.4512117125 (gain .0307913875, U0/U4), U2 n=.875 −2146583339/1500000000 (gain .019632690666… U0/U6 slightly stronger than U0/U4 because prior display rounding), U2 n=1 −1.354463625 (gain .001250275, U0/U4 with exact free −16/π² outward anchor). All 19 official sources pin/current and 22 exact coupling comparisons independently verified. Tiny U4 .875 re-chord gain 1/3000000000 recorded as sub-grid rounding-only, not active change or ninth substantive gain; existing stronger high-density proof retained. U8 .3/.875 and U12 screens lost; no extrapolation beyond coupling bracket. All prior proof links and upper endpoints preserved. No new upper, exact ground state or phase claim. [Frozen author witnesses, all outcomes and independent audit](research/certified-hubbard-U8-two-level-gauge-and-coupling).

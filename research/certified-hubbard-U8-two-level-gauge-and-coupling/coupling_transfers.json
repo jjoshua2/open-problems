@@ -1,0 +1,279 @@
+{
+  "direct": [
+    {
+      "n": "1/2",
+      "U": 8,
+      "lower": "-38372119/31250000",
+      "prior": "-639293973/500000000",
+      "gain": "25340069/500000000",
+      "method": "new U8 direct low"
+    },
+    {
+      "n": "3/5",
+      "U": 8,
+      "lower": "-629771261/500000000",
+      "prior": "-130757207/100000000",
+      "gain": "12007387/250000000",
+      "method": "new U8 direct low"
+    },
+    {
+      "n": "3/4",
+      "U": 8,
+      "lower": "-1863803/1600000",
+      "prior": "-29527271/25000000",
+      "gain": "3242793/200000000",
+      "method": "new U8 direct u8seed"
+    },
+    {
+      "n": "4/5",
+      "U": 8,
+      "lower": "-1091373667/1000000000",
+      "prior": "-54604567/50000000",
+      "gain": "717673/1000000000",
+      "method": "new U8 direct u8seed"
+    }
+  ],
+  "selected": [
+    {
+      "n": "1/2",
+      "U": 4,
+      "prior": "-639293973/500000000",
+      "lower": "-39698971/31250000",
+      "gain": "4110437/500000000",
+      "method": "concavity U0 (1/2) [exact free band] + U8 (1/2) [new U8 direct low]"
+    },
+    {
+      "n": "1/2",
+      "U": 8,
+      "prior": "-639293973/500000000",
+      "lower": "-38372119/31250000",
+      "gain": "25340069/500000000",
+      "method": "new U8 direct low"
+    },
+    {
+      "n": "3/5",
+      "U": 8,
+      "prior": "-130757207/100000000",
+      "lower": "-629771261/500000000",
+      "gain": "12007387/250000000",
+      "method": "new U8 direct low"
+    },
+    {
+      "n": "3/4",
+      "U": 8,
+      "prior": "-29527271/25000000",
+      "lower": "-1863803/1600000",
+      "gain": "3242793/200000000",
+      "method": "new U8 direct u8seed"
+    },
+    {
+      "n": "4/5",
+      "U": 2,
+      "prior": "-14820031/10000000",
+      "lower": "-116096937/80000000",
+      "gain": "2463311/80000000",
+      "method": "concavity U0 (1/2) [exact free band] + U4 (1/2) [active audited registry]"
+    },
+    {
+      "n": "4/5",
+      "U": 8,
+      "prior": "-54604567/50000000",
+      "lower": "-1091373667/1000000000",
+      "gain": "717673/1000000000",
+      "method": "new U8 direct u8seed"
+    },
+    {
+      "n": "7/8",
+      "U": 2,
+      "prior": "-5802753/4000000",
+      "lower": "-2146583339/1500000000",
+      "gain": "7362259/375000000",
+      "method": "concavity U0 (2/3) [exact free band] + U6 (1/3) [active audited registry]"
+    },
+    {
+      "n": "7/8",
+      "U": 4,
+      "prior": "-1254339563/1000000000",
+      "lower": "-58797167/46875000",
+      "gain": "1/3000000000",
+      "method": "concavity U0 (1/3) [exact free band] + U6 (2/3) [active audited registry]"
+    },
+    {
+      "n": "1",
+      "U": 2,
+      "prior": "-13557139/10000000",
+      "lower": "-10835709/8000000",
+      "gain": "50011/40000000",
+      "method": "concavity U0 (1/2) [exact free band] + U4 (1/2) [active audited registry]"
+    }
+  ],
+  "register_candidates": [
+    {
+      "n": "1/2",
+      "U": 4,
+      "prior": "-639293973/500000000",
+      "lower": "-39698971/31250000",
+      "gain": "4110437/500000000",
+      "method": "concavity U0 (1/2) [exact free band] + U8 (1/2) [new U8 direct low]"
+    },
+    {
+      "n": "1/2",
+      "U": 8,
+      "prior": "-639293973/500000000",
+      "lower": "-38372119/31250000",
+      "gain": "25340069/500000000",
+      "method": "new U8 direct low"
+    },
+    {
+      "n": "3/5",
+      "U": 8,
+      "prior": "-130757207/100000000",
+      "lower": "-629771261/500000000",
+      "gain": "12007387/250000000",
+      "method": "new U8 direct low"
+    },
+    {
+      "n": "3/4",
+      "U": 8,
+      "prior": "-29527271/25000000",
+      "lower": "-1863803/1600000",
+      "gain": "3242793/200000000",
+      "method": "new U8 direct u8seed"
+    },
+    {
+      "n": "4/5",
+      "U": 2,
+      "prior": "-14820031/10000000",
+      "lower": "-116096937/80000000",
+      "gain": "2463311/80000000",
+      "method": "concavity U0 (1/2) [exact free band] + U4 (1/2) [active audited registry]"
+    },
+    {
+      "n": "4/5",
+      "U": 8,
+      "prior": "-54604567/50000000",
+      "lower": "-1091373667/1000000000",
+      "gain": "717673/1000000000",
+      "method": "new U8 direct u8seed"
+    },
+    {
+      "n": "7/8",
+      "U": 2,
+      "prior": "-5802753/4000000",
+      "lower": "-2146583339/1500000000",
+      "gain": "7362259/375000000",
+      "method": "concavity U0 (2/3) [exact free band] + U6 (1/3) [active audited registry]"
+    },
+    {
+      "n": "1",
+      "U": 2,
+      "prior": "-13557139/10000000",
+      "lower": "-10835709/8000000",
+      "gain": "50011/40000000",
+      "method": "concavity U0 (1/2) [exact free band] + U4 (1/2) [active audited registry]"
+    }
+  ],
+  "rounding_only": [
+    {
+      "n": "7/8",
+      "U": 4,
+      "prior": "-1254339563/1000000000",
+      "lower": "-58797167/46875000",
+      "gain": "1/3000000000",
+      "method": "concavity U0 (1/3) [exact free band] + U6 (2/3) [active audited registry]"
+    }
+  ],
+  "nonwins": [
+    {
+      "n": "3/10",
+      "U": 4,
+      "prior": "-934011917/1000000000",
+      "best": "-934011917/1000000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "3/10",
+      "U": 8,
+      "prior": "-93372841/100000000",
+      "best": "-93372841/100000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "3/5",
+      "U": 4,
+      "prior": "-1348269309/1000000000",
+      "best": "-1348269309/1000000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "3/4",
+      "U": 4,
+      "prior": "-135989197/100000000",
+      "best": "-135989197/100000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "4/5",
+      "U": 4,
+      "prior": "-1319343259/1000000000",
+      "best": "-1319343259/1000000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "4/5",
+      "U": 6,
+      "prior": "-593737403/500000000",
+      "best": "-593737403/500000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "7/8",
+      "U": 6,
+      "prior": "-538811783/500000000",
+      "best": "-538811783/500000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "7/8",
+      "U": 8,
+      "prior": "-95859209/100000000",
+      "best": "-95859209/100000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "7/8",
+      "U": 12,
+      "prior": "-41400723/50000000",
+      "best": "-41400723/50000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "1",
+      "U": 4,
+      "prior": "-108778831/100000000",
+      "best": "-108778831/100000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "1",
+      "U": 6,
+      "prior": "-21348521/25000000",
+      "best": "-21348521/25000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "1",
+      "U": 8,
+      "prior": "-34457917/50000000",
+      "best": "-34457917/50000000",
+      "method": "active audited registry"
+    },
+    {
+      "n": "1",
+      "U": 12,
+      "prior": "-49138667/100000000",
+      "best": "-49138667/100000000",
+      "method": "active audited registry"
+    }
+  ]
+}
