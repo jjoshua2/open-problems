@@ -1,0 +1,504 @@
+# Code: https://github.com/jjoshua2/open-problems/tree/9d9104792d0623f31a8d951db961c425102e1a25/research/heg2d-42-rs5. Energies of the verifier in hartree per electron, others in microhartree per electron.
+
+$ python train/score_fast.py params.npz 101 score1.json
+compiled log psi against state.py on 64 random configurations: largest difference 1.0516032489249483e-12 True
+[heg] HEG2D/square_42_P_21_21_5: all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 50 h; seed 101
+burn 40/40 t 8
+[heg] burn-in 2000 moves, step 0.3952 bohr, 7.5 s
+local energy, ours against the verifier on 24 samples: largest difference 4.263256414560601e-14
+{
+ "instance_id": "HEG2D/square_42_P_21_21_5",
+ "state": "c8bba518002640c4",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -6.335139610565811,
+ "sigma_total": 0.0001173597199000832,
+ "energy_per_site": -0.15083665739442406,
+ "sigma_per_site": 2.7942790452400764e-06,
+ "variance_total": 0.0007475841983634367,
+ "v_score": null,
+ "einf": null,
+ "dof": 42,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0104"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 49056, tail 56377, IAT 1.20"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.00"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.76, halves z -0.79, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.68 (sqrt-n 2.68, 0.1% 3.31)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.00103805544881,
+  "e_rhat_bulk": 1.0003679410330377,
+  "e_rhat_folded": 1.00103805544881,
+  "logabs_rhat": 1.0103934897705051,
+  "logabs_rhat_bulk": 1.0103934897705051,
+  "logabs_rhat_folded": 1.0016750439795363,
+  "ess_bulk": 49055.90415822416,
+  "ess_tail": 56377.14779243449,
+  "ess_raw": 54626.60034251526,
+  "iat": 1.1997085593663437,
+  "tau_netket": 0.09985427968317184,
+  "sigma": 0.0001173597199000832,
+  "sigma_iat": 0.00011698440484493324,
+  "sigma_blocking": 0.0001173597199000832,
+  "sigma_chain_means": 0.00011714686490618124,
+  "sigma_ratio_max_min": 1.0032082486178175,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.7572612098808132,
+  "halves_z": -0.7921599138586266,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.6781994612426643,
+  "alpha_sqrt_n": 2.6781994612426643,
+  "alpha_0p1pct": 3.3116629110717595,
+  "trim_1e-4_shift_iid_sigma": -0.44900340692333107,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.5509420543309318
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 259.6617443561554,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 101,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -6.28466958,
+  "sigma_total": 0.0001652574,
+  "energy_per_site": -0.14963499,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "margin_per_site": 0.0012016673944240715,
+ "z_vs_record": 249.00085784959992,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "c8bba518002640c4",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 0.0,
+   "pass": true,
+   "detail": "xi -0.0679085599423049 (kappa 0.0696451) vs hf.mjs formula -0.0679085599423049"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 3.0663566600660384e-06,
+   "pass": true,
+   "mean_gap": 8.127517259204353e-08,
+   "mean_limit": 1.3287571283670562e-05,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 3.07e-06); mean 1.55159937 vs 1.55159929, gap 8.13e-08 (limit 1.33e-05: 0.1 of the error bar 1.17e-04)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.0192014381146903,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 1.53067467 vs mean 1/2 |grad log psi|^2 1.52159361 (difference +9.08e-03 +- 8.91e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.3131385695762674e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.7613560624983418,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 8.862 bohr, times 8.862 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 5.442059825307812,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.44 (electron 18 to 20 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 1.122160225955947e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 7.105427357601002e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (48 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 3.552713678800501e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.39517757338936954,
+ "local_energy": "verifier Ewald (kappa 0.0696451) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "first",
+ "moves": "all",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.15083665739442406,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 4.26e-14 Ha on 24 samples"
+}
+
+$ python train/score_fast.py params.npz 202 score2.json second
+compiled log psi against state.py on 64 random configurations: largest difference 1.0516032489249483e-12 True
+[heg] HEG2D/square_42_P_21_21_5: one-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 50 h; seed 202
+burn 60/1680 t 13
+burn 120/1680 t 25
+burn 180/1680 t 39
+burn 240/1680 t 52
+burn 300/1680 t 64
+burn 360/1680 t 78
+burn 420/1680 t 90
+burn 480/1680 t 102
+burn 540/1680 t 113
+burn 600/1680 t 124
+burn 660/1680 t 135
+burn 720/1680 t 146
+burn 780/1680 t 158
+burn 840/1680 t 170
+burn 900/1680 t 184
+burn 960/1680 t 196
+burn 1020/1680 t 211
+burn 1080/1680 t 223
+burn 1140/1680 t 236
+burn 1200/1680 t 249
+burn 1260/1680 t 263
+burn 1320/1680 t 275
+burn 1380/1680 t 288
+burn 1440/1680 t 302
+burn 1500/1680 t 315
+burn 1560/1680 t 326
+burn 1620/1680 t 337
+burn 1680/1680 t 349
+[heg] burn-in 84000 moves, step 3.32 bohr, 348.0 s
+local energy, ours against the verifier on 24 samples: largest difference 4.085620730620576e-14
+{
+ "instance_id": "HEG2D/square_42_P_21_21_5",
+ "state": "c8bba518002640c4",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 42 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -6.335155304251259,
+ "sigma_total": 0.00012644934069871536,
+ "energy_per_site": -0.1508370310536014,
+ "sigma_per_site": 3.0106985880646513e-06,
+ "variance_total": 0.0007846137048106765,
+ "v_score": null,
+ "einf": null,
+ "dof": 42,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0088"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 44200, tail 51553, IAT 1.31"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.13"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.28, halves z -0.93, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.74 (sqrt-n 2.74, 0.1% 2.96)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0013808370765465,
+  "e_rhat_bulk": 1.0006729212038,
+  "e_rhat_folded": 1.0013808370765465,
+  "logabs_rhat": 1.0087888820620536,
+  "logabs_rhat_bulk": 1.0087888820620536,
+  "logabs_rhat_folded": 1.0024261814894435,
+  "ess_bulk": 44199.793140091824,
+  "ess_tail": 51553.158710341966,
+  "ess_raw": 50077.213648150864,
+  "iat": 1.3086990114998134,
+  "tau_netket": 0.1543495057499067,
+  "sigma": 0.00012644934069871536,
+  "sigma_iat": 0.00012517219462205797,
+  "sigma_blocking": 0.00012644934069871536,
+  "sigma_chain_means": 0.0001117734081420443,
+  "sigma_ratio_max_min": 1.131300752125412,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.27576444253439397,
+  "halves_z": -0.9252428332603801,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.744121889248594,
+  "alpha_sqrt_n": 2.744121889248594,
+  "alpha_0p1pct": 2.9648239390785647,
+  "trim_1e-4_shift_iid_sigma": 0.03138990535365353,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.378671439125597
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 589.3213963508606,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 202,
+ "n_burn": 84000,
+ "record": {
+  "energy_total": -6.28466958,
+  "sigma_total": 0.0001652574,
+  "energy_per_site": -0.14963499,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "margin_per_site": 0.0012020410536014066,
+ "z_vs_record": 242.62046510918367,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "c8bba518002640c4",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 0.0,
+   "pass": true,
+   "detail": "xi -0.0679085599423049 (kappa 0.0696451) vs hf.mjs formula -0.0679085599423049"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 4.985460300477307e-06,
+   "pass": true,
+   "mean_gap": 1.1110991682272697e-08,
+   "mean_limit": 1.4152714178647122e-05,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 4.99e-06); mean 1.50778012 vs 1.50778011, gap 1.11e-08 (limit 1.42e-05: 0.1 of the error bar 1.26e-04)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 2.06696114437939,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 1.52763637 vs mean 1/2 |grad log psi|^2 1.51400222 (difference +1.36e-02 +- 6.60e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.4881651466680523e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 1.7535611951203312,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 8.862 bohr, times 8.862 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 9.356521787546715,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 9.36 (electron 39 to 38 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 6.939968563714576e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 5.684341886080802e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (48 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 2.842170943040401e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 3.3203637724023425,
+ "local_energy": "verifier Ewald (kappa 0.0696451) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.1508370310536014,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 4.09e-14 Ha on 24 samples"
+}
+
+$ python train/comb.py score1.json score2.json instance.json combined.json
+{
+ "instance_id": "HEG2D/square_42_P_21_21_5",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 101,
+   "energy_per_site": -0.15083665739442406,
+   "sigma_per_site": 2.7942790452400764e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 259.6617443561554,
+   "state_hash": "c8bba518002640c4",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 202,
+   "energy_per_site": -0.1508370310536014,
+   "sigma_per_site": 3.0106985880646513e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 589.3213963508606,
+   "state_hash": "c8bba518002640c4",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.09096796747918193,
+ "energy_per_site": -0.15083683031269213,
+ "sigma_per_site": 2.0480940258099233e-06,
+ "energy_total": -6.33514687313307,
+ "sigma_total": 8.601994908401678e-05,
+ "target": {
+  "energy_per_site": -0.14963499,
+  "sigma_per_site": 3.9347e-06,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.008031813365925521,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+$ python train/direct.py 65536 train.npz@avg   (our own sampler, random starts)
+train.npz@avg                E -150837.05 +- 2.36   spread 593.3, outside 280 of 65536 (without cutting them -150850.50 +- 11.12), acceptance 0.63, random starts
+
+$ python train/pocket.py train.npz   (2,048 uniform random starts)
+0 acc 0.92 med -153928 nbad 51 logpsi med -99.5 sd 10.8 bad: [-130.1 -147.4 -111.6 -134.1 -147.5 -111.9 -109.4 -133.4  -99.1 -147.8
+ -131.2 -125.5] [-177335. -176889. -213097. -177285. -197406. -177123. -185034. -175309.] t 6
+1 acc 0.93 med -151017 nbad 0 logpsi med -77.3 sd 5.2 bad: [] [] t 12
+2 acc 0.85 med -150832 nbad 0 logpsi med -67.3 sd 2.6 bad: [] [] t 18
+3 acc 0.63 med -150829 nbad 0 logpsi med -66.2 sd 2.4 bad: [] [] t 25
+4 acc 0.63 med -150826 nbad 0 logpsi med -66.0 sd 2.4 bad: [] [] t 34
+5 acc 0.63 med -150850 nbad 0 logpsi med -65.9 sd 2.4 bad: [] [] t 43
+6 acc 0.63 med -150833 nbad 0 logpsi med -66.0 sd 2.4 bad: [] [] t 51
+good mean [0.58 0.83 3.06 0.   0.06 0.08 0.13 0.12 0.21 0.19] max [0.96 1.38 5.   0.   0.36 0.61 0.78 0.67 1.06 0.9 ]
+
+$ python train/crowd.py train.npz   (tight clusters)
+ordinary log psi -66.3 +- 2.4, max -59.8
+squeeze 0.6 [(4, -65), (6, -67), (9, -71), (13, -77), (17, -86), (23, -116), (32, -165), (42, -243), (4, -65)]
+squeeze 0.4 [(4, -66), (6, -73), (9, -83), (13, -103), (17, -137), (23, -214), (32, -376), (42, -595), (4, -66)]
+squeeze 0.25 [(4, -67), (6, -76), (9, -102), (13, -155), (17, -220), (23, -360), (32, -663), (42, -1082), (4, -67)]
+squeeze 0.12 [(4, -74), (6, -89), (9, -131), (13, -215), (17, -322), (23, -557), (32, -1070), (42, -1804), (4, -74)]
+720 moves: log psi min -1800 med -68 max -62 most neighbors within 1.5 rs: max 41 chains above 8: 60 steps [0.0008 0.35  ] t 10
+1440 moves: log psi min -1797 med -67 max -60 most neighbors within 1.5 rs: max 41 chains above 8: 37 steps [0.0005 0.35  ] t 20
+2880 moves: log psi min -1794 med -67 max -61 most neighbors within 1.5 rs: max 41 chains above 8: 29 steps [0.0006 0.35  ] t 42
+5760 moves: log psi min -1784 med -66 max -61 most neighbors within 1.5 rs: max 41 chains above 8: 15 steps [0.0006 0.35  ] t 80
+9300 moves in all
+highest log psi seen in any chain -56.6
+final energies: median -150852, further than .87 Ha: 14
+still packed: 14 chains [(32, 0.12), (42, 0.12)] their log psi at most -618, ordinary at least -75 highest gain over their own start 451
+
+$ python op_verify.py logpsi-check
+{
+ "n": 16,
+ "max_abs_dlog_abs": 4.831690603168681e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
