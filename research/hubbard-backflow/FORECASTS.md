@@ -130,6 +130,8 @@ Written on 2026-12-24 before any sampling of the corrected state. The cell is th
 
 Written on 2026-12-24 before any sampling of the corrected state. The start is the 12x12 state without stripes of the wide-cells thread (weak d-wave pairs), carried to the 288 sites with its pair function: -1.07553 on 3,072 samples. Its 12x12 response coefficients times 0.90 gain 0.0025(3) there. **Forecast for the verifier: -1.0780(3) per site.** Listed value: -1.07256.
 
+**Outcome of F13: passed.** -1.077835(70) per site from the verifier with the patch for this cell, 8,192 samples, qualified.
+
 ## F14. The same at U = 2
 
 Written on 2026-12-24 before any sampling of the corrected state. Start: the 12x12 state without stripes of the wide-cells thread, carried over, -1.29693(7) on 3,072 samples. Its response coefficients times 0.92 gain 0.00086(5). **Forecast for the verifier: -1.2978(1) per site.** Listed value: -1.29563.
