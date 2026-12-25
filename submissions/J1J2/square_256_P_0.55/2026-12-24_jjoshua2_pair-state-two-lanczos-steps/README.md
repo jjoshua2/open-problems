@@ -21,7 +21,7 @@ The verifier (v1.14.3) on our own machine, **one run of the two**, at full budge
 |---|---:|---|
 | seed 2, second sampler | -0.485786 ± 0.000061 | warn, qualified: True |
 
-The listed variational value is -0.48565 (Liang and others, a network). **This run is only 2.2 of its own error bars lower, and rare large samples make that error bar unreliable.** Our own independent samples point the same way (-0.48602(9)).
+The listed variational value is -0.48565 (Liang and others, a network). **This run is only 2.2 of its own error bars lower, and rare large samples make that error bar unreliable.** Our own sampler gave -0.48602(9), but on the samples that chose t and s, so it is not an independent check.
 
 - **Not run:** the first sampler, with parallel tempering, which needs many hours on our 4 cores.
 - **Gates that did not pass cleanly:** rhat: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0220; tails: Hill tail index 1.60 (sqrt-n 1.60, 0.1% 2.04); below 2: variance infinite, sigma unreliable; modes: high-log|psi| chains 0.161 at +1.34, weight 2.34.
