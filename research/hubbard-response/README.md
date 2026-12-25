@@ -9,6 +9,7 @@ annihilation side are smoothed by a short imaginary time (0.4). Coefficients dep
 - `fast.cpp`, `fast.py`: low-rank ratios, exact, about 10 times faster.
 - `feats_loc.py`, `lfit.py`, `lmake.py`: linear fit judged on held-out chains. `joint.cpp`, `jtrain.py`: both parts trained together.
 - `lfull.py`: energy of the full state from random starts. `entry/`: stand-alone package for the official verifier.
-- Tests: `tloc.py`, `tfast.py`, `tjoint.py`, `tresp.py`, `entry/test_entry.py`, `pr118/test_jax.py`, `pr118/tgrad.py`.
+- `sym.cpp`, `sym.py`: the state summed over the shifts of its stripes (rows by one Fast per shift, build as in `b.sh`), `evs.py` its energy, `jsym.py` training through the sum, `proj.py` the same energy from samples of the single state, `entry/host_state_sum.py` the verifier package. On 6x16 the sum gains 0.0008, training through it nothing more.
+- Tests: `tsym.py`, `entry/test_sum.py`, `tloc.py`, `tfast.py`, `tjoint.py`, `tresp.py`, `entry/test_entry.py`, `pr118/test_jax.py`, `pr118/tgrad.py`.
 
 `b.sh` builds everything; it expects `pbf.*`, `hubbf.*`, `mf.py`, `start.py` from `../hubbard-backflow` in the same folder and a venv with NumPy.
