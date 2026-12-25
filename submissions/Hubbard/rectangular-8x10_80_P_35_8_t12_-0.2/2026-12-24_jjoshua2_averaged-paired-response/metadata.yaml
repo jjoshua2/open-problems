@@ -1,0 +1,28 @@
+system: "Translation-averaged paired backflow with two-body response (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2"
+energy_per_site: -0.743659
+sigma_per_site: 0.000144
+sigma_method: "chains"
+samples: 16384
+state:
+  framework: "python"
+  entry_point: "research/hubbard-averaged-response/8x10_t12_-0.2/host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c74d0ecacf2a893e6e069e0713f6f5789e7f18a6"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c74d0ecacf2a893e6e069e0713f6f5789e7f18a6/research/hubbard-averaged-response/8x10_t12_-0.2/state.npz"
+  checkpoint_sha256: "d07aa8e1a07df4ebbc4942375aab093c1dc74a241f1fc44d7c831ea19f6a988a"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 12
+  notes: "Rough estimate of the training on this cell, the two fits and the measurement. The tables it starts from, tests and discarded runs are not counted."
+paper: null
+date: "2026-12-24"

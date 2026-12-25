@@ -1,0 +1,37 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== op_verify.py score --seed 2 --min-samples 16384 --chunk-size 32768 --host-chunk 65536 (verifier v1.14.3 with the burn-in fix) ==
+[score] Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2: hop 0.75 + site exchange 0.25, 64 chains; budget 16384 samples; cap 8.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 24.9 min
+[score] local-energy check (block 0): max |dE| 5.04e-11, pass True
+[score] 8192 samples, 61.0 min, E_total -59.488578, sigma_total 0.0168
+[score] 16384 samples, 96.5 min, E_total -59.492720, sigma_total 0.0115
+[score] E/site -0.74365900 +- 0.00014, status warn, qualified True, 16384 samples, 1.61 h
+
+== the first run, --seed 1 --min-samples 8192 ==
+[score] Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2: hop 0.75 + site exchange 0.25, 64 chains; budget 8192 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 26.1 min
+[score] local-energy check (block 0): max |dE| 1.07e-09, pass True
+[score] 8192 samples, 63.8 min, E_total -59.477056, sigma_total 0.0212
+[score] E/site -0.74346320 +- 0.00026, status warn, qualified True, 8192 samples, 1.06 h
+
+== op_verify.py logpsi-check ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.674305221717077e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== first fit of the averaged state, samples of phi without response (projfit.py fit; none = not averaged, all = averaged) ==
+none   n 5120 norm 1.000 E -0.73850(0.00020) with response 0.03: -0.74086(0.00028) gain 0.00235(0.00018)  0.1: -0.74089(0.00023) gain 0.00239(0.00015)  0.3: -0.74075(0.00020) gain 0.00224(0.00012)  1: -0.74026(0.00018) gain 0.00176(0.00011)  3: -0.73968(0.00018) gain 0.00118(0.00008)
+all    n 5120 norm 0.343 E -0.73998(0.00027) with response 0.03: -0.74293(0.00031) gain 0.00295(0.00020)  0.1: -0.74280(0.00030) gain 0.00282(0.00022)  0.3: -0.74254(0.00027) gain 0.00256(0.00022)  1: -0.74202(0.00022) gain 0.00204(0.00019)  3: -0.74141(0.00020) gain 0.00143(0.00013)
+
+== second fit, samples of the full phi, range 1 used (projfit.py fit2) ==
+none  range 1 n 6144 norm 1.000 E -0.74226(0.00037) refit 0.03: gain 0.00010(0.00035)  0.1: gain 0.00024(0.00020)  0.3: gain 0.00024(0.00012)  1: gain 0.00017(0.00008)  3: gain 0.00010(0.00006)
+none  range 2 n 6144 norm 1.000 E -0.74226(0.00037) refit 0.03: gain 0.00029(0.00030)  0.1: gain -0.00003(0.00060)  0.3: gain -0.00042(0.00094)  1: gain -0.00046(0.00087)  3: gain -0.00027(0.00055)
+all   range 1 n 6144 norm 0.361 E -0.74331(0.00037) refit 0.03: gain 0.00031(0.00009)  0.1: gain 0.00031(0.00008)  0.3: gain 0.00028(0.00007)  1: gain 0.00023(0.00004)  3: gain 0.00018(0.00002)
+all   range 2 n 6144 norm 0.361 E -0.74331(0.00037) refit 0.03: gain 0.00016(0.00015)  0.1: gain 0.00018(0.00011)  0.3: gain 0.00020(0.00009)  1: gain 0.00023(0.00008)  3: gain 0.00021(0.00006)
+
