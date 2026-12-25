@@ -1,0 +1,6 @@
+dimer affine map 1 1 (1, 0) (0, 1)
+dimer affine map 1 -1 (1, 0) (0, 1)
+dimer affine map 0 0 (-1, 0) (0, 1)
+dimer affine map 0 0 (1, 0) (0, -1)
+dimer affine map 1 0 (0, 1) (1, 0)
+max overlap each translation coset 3 average single coverage 9/2 global pair fraction bound 2/3
