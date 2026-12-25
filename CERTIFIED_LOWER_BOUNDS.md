@@ -7136,3 +7136,11 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | HEG3D/rect-3x3x2_36_P_18_18_86.9 | -960564839/100000000000 Ha/e | -8645083551/25000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
 | HEG3D/rect-3x3x2_36_P_18_18_87 | -9595447737/1000000000000 Ha/e | -86359029633/250000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
 | HEG3D/rect-3x3x2_36_P_18_18_87.1 | -9585268579/1000000000000 Ha/e | -86267417211/250000000000 | HEG3D-LUOWEI-DIRECT-CHORD | ready; strict gain, original credited dual independently reconstructed |
+
+## Finite Kitaev cylinder exact XOR reserve refinement (25 Dec 2026)
+
+[Proof and independent alternate exact audit](research/certified-kitaev-xor-reserve-refinement). Of three actual previously covered finite geometries, only cylinder raw unconditional floor strictly improves, by .010503353 raw = .0000364699756944 physical/site. 98 and 242 open lower endpoints unchanged; new smaller local vortex-count caps for all three separately in physical-state registry. Exact XOR budget, positive reserve/demand accounting, independent BFS/meet-in-middle Walsh, Hermite and trial proof, no energy exactness, no new distinct instance or phase claim.
+
+| Instance | Physical lower/site | QMBL raw total lower | Method | Status |
+|---|---:|---:|---|---|
+| Kitaev/honeycomb-6x6_72_PO_K1 | -55012960243/288000000000 | -55012960243/1000000000 | KITAEV-OPEN-FLUX-XOR | ready; exact-solution calibration, strict independently verified improvement; credited prior physical projection and Hermite trace |
