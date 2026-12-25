@@ -11,3 +11,5 @@ branch: claude-q19-ising-20261223
 **What would count as success, and as failure:** Success for a cell is an energy below the listed one by more than 3 combined standard errors in two qualified full runs, with no trapped electrons. Failure is a trained energy that stays above. At rs 40 a crystal may be the lower state.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**State, 2026-12-25T01:00Z:** 16 electrons done, -32021.87 ± 0.31, 31 below the best listed value (log/2026-12-25-X-triangular-gas-2d-16-Claude.md). 91 at rs 30 ends 3.4 above the best listed value. 169 at rs 30 is in training, about 6 below the listed value. 91 at rs 40 is not started.

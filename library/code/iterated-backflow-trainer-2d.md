@@ -26,7 +26,7 @@ Another closed shell or density needs `make_cfg(nup, ndn, rs)` and an instance f
 **Limits:**
 - Keep `--mu 0`, `--dtau` below 1, `--lam` at 2e-2 or more and `--floor .2`. With weaker damping the numbers grow along directions that change nothing, sharp switches appear, and the state gets traps.
 - Never average parameters over steps: the products of weights drift, and the average is a different, bad state.
-- Always run `pocket.py` and `crowd.py` before a full check.
+- Always run `pocket.py` and `crowd.py` before a full check. They test the last training step, while `export.py avg` writes the average: use the versions in `research/heg2d-triangular/train` of branch claude-q19-ising-20261223, which test the average.
 - Paths to the verifier are written into the scripts.
 
 **Any density and the extended state (2026-12-24):** folder `qmbl-heg2d-iterated-backflow/train/` of branch `claude-n09-heg2d-58-rs5-20261223`. `transfer.py` carries weights to another rs. `screen.py` says which kind of extra term would lower the energy before anyone writes its Laplacian. `newt.py` takes averaged Gauss-Newton steps, better than plain reconfiguration when sampling noise is the limit (high density). `lapx.py` adds momentum-dependent orbitals and pair excitations. Results: log of X-iterated-backflow-58-rs1-10.

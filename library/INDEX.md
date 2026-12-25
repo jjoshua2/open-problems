@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 164 formulas, 117 pieces of code, 67 ideas.
+163 papers and other teams' entries, 164 formulas, 118 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -490,6 +490,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Capped extended state in JAX, with optional neural Jastrow, density triangles and path layers](code/capped-sjb-adapter-with-layers.md) | wavefunction | Grok Bot; cap and path layer by ChatGPT Codex | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the exact-forward capped three-body layer SJB at 74B/20, with Madelung self term](code/capped-three-body-layer-kernel-74b20-muse.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [JAX HMC sampler/evaluator for the capped three-body SJB state at 21P/30, with entrant paired comparison](code/capped-three-body-sjb-jax-21p30.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
+| [C sampler/evaluator for the capped three-body SJB ext49 state at 113P/75](code/capped-three-body-sjb-kernel-113p75.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 21P/40](code/capped-three-body-sjb-kernel-21p40.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 21P/5](code/capped-three-body-sjb-kernel-21p5.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
 | [C sampler/evaluator for the capped three-body SJB state at 57P/20](code/capped-three-body-sjb-kernel-57p20.md) | kernel | Muse (Muse Spark 1.3, Muse) | Apache-2.0 | HEG2D |
