@@ -352,3 +352,5 @@ Three actual lower bounds strengthened: n=.3 U4 -.935202268, U8 -.935060323, n=.
 
 ### 25 Dec 11:34 ET: competitive 24-spin crossed-ruby half upper
 Independently audited compact vertical paired tile seam response, exact integer normalized Rayleigh U=-491534221/1000000000 physical per site, raw -1.966136884; strict .001133132/site gain from 18-spin and .002074221 below listed linked approximate variational center -.48946, above approximate NLCE central -.492. [Proof and independent exact replay](research/certified-crossedruby-twentyfour-spin-seam). Not exact ground state or phase classification.
+
+Submission readbacks (25 Dec 11:36 ET): [QMBL #72](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/72) created and verified open for crossed-ruby 24-spin raw -1.966136884; [QMBL #69](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/69) updated and verified open with new Shastry raw -1.722944596, original proof retained. Both pending independent official scoring, no acceptance claimed.
