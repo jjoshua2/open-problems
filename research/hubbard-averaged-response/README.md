@@ -19,6 +19,8 @@ Half-filled stripes 4 apart with d-wave pairs, along the long side of the cell. 
 * Averaging gains 0.0010 per site on both cells, with and without the response. Without it 8x12 only ties with the listed value.
 * A response that reaches second neighbours (`collect2 ... 2`) gives no more than one that stops at first neighbours: 0.0002(1) against 0.0003(1) on both cells.
 
+Own runs of the official verifier (v1.14.3 with the burn-in fix of its PR 4), all qualified with warnings: 8x12 -0.747142(180), 8,192 samples; 8x10 -0.743659(144), 16,384 samples, and -0.743463(265), 8,192 samples.
+
 ## Files
 
 Run with `../hubbard-paired-response` and `../hubbard-backflow` on the Python path and their engines built (`build.sh`).
