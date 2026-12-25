@@ -1,0 +1,3 @@
+# Uniform stretched neutral hydrogen chain compact-response bounds
+
+Full exact proof and independent audit pass. Every even N, R≥26 neutral binding guarantee with explicit positive inter-dimer quadrupole cost and uniform higher-order response liminf lower ≥3.249513352237 per atom; global energy floor weaker order, no ground binding upper of order R^-6 or infinite-limit existence proof. All actual tested R10/R15 compact spans noncompetitive, no official finite-score rows. `proof.tar.gz` SHA256 cd7c2793ed6e9cd5d6b62ef284bf38c2e3ceb90f478fab6cd47122b3f2821541, `independent-audit.tar.gz` SHA256 b6d0a836dcb8686519ace592dadfb5da5da634c31a05a6a7739db76bc727a914. Original molecular response and sources credited; use the exact derivations in archives.
