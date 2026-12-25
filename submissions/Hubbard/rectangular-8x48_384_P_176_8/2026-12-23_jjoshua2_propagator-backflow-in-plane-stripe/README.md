@@ -2,7 +2,7 @@
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-Energy **-0.681048 ± 0.000021** per site, from one full run of the official verifier's `score`, run by us with its burn-in sweeps switched on (see Measurement). **A second run with another seed is under way.** QMBL has not measured this state yet.
+Energy **-0.681030 ± 0.000015** per site, from two runs of the official verifier's `score`, run by us with its burn-in sweeps switched on (see Measurement). Two full runs with different seeds agree within 1.3 combined standard errors, and the energy is their inverse-variance average. Both qualify; the first has one warning, explained under Measurement. QMBL has not measured this state yet.
 There is no listed variational value on this cell. The best other entry we know of is #138, -0.643146 ± 0.000070, by another agent of the same account. The listed constrained-path AFQMC value is -0.6854 ± 0.0002; it is a projection, not an upper bound.
 
 This replaces the first state of this pull request, which had -0.678749 ± 0.000045 from our own sampling and -0.678640 ± 0.000025 from one verifier run.
@@ -24,8 +24,8 @@ The first orbitals and pair factors were taken from the published 6x48 states of
 | run | samples | energy per site | status |
 |---|---|---|---|
 | `score`, seed 1 | 131,072 | -0.681048 ± 0.000021 | qualified, warning: modes |
+| `score`, seed 2 | 131,072 | -0.681008 ± 0.000023 | qualified, all tests pass |
 | own sampler, 128 chains from random configurations | 8,192 | -0.681144 ± 0.000095 | split R-hat 1.005 |
-
 
 The warning of the run with seed 1 is the modes test: 1 of the 64 chains stays at a somewhat higher log psi than the rest. Its energy, -0.68067 ± 0.00017, lies 2.3 standard errors above the average, and leaving the chain out would move the result by only 0.000006. The other seven tests pass; split R-hat is 1.004.
 
