@@ -1,0 +1,35 @@
+{
+  "format": "finite projected tJ flat singlet pair channels certificate v1",
+  "repo": "jjoshua2/open-problems",
+  "files": {
+    "checker": {
+      "sha": "7916584948b456816be4e6c49c271e87b3459b3b",
+      "length": 16056
+    },
+    "ground": {
+      "sha": "2c0995a3f89009f1d6f053e99bf0932460c862b2",
+      "length": 9414
+    },
+    "thermal": {
+      "sha": "221f88536fed9856a420d6ae8cc9528d0e54bc99",
+      "length": 113192
+    },
+    "source": {
+      "sha": "aa5bc8a0e097af6512a12d9ddb5d900d9ac49d52",
+      "length": 9826
+    },
+    "readme": {
+      "sha": "d44ecc58dbc04c068da09c2f01b475ed7fe1c3e0",
+      "length": 8603
+    },
+    "log": {
+      "sha": "02f27608ce4b0b114b257ee977108448fec753c8",
+      "length": 373
+    }
+  },
+  "prior_ground_claims": "3c232f0e5a070e76af134baf47be027e703c78e7",
+  "prior_ground_archive": "430e57a1c7148f23b280472e2f433f47f8f73223",
+  "prior_thermal_sha256": "d1dff0a99be17959af5126e1b313a287365b2731a552630e8e8fba1d28b43556",
+  "prior_thermal_results_sha256": "b0e1353ca05e051d6e8a586dbe2205a05968b04aa3533d726ff727d273523454",
+  "scope": "7 fixed-species finite actual ground rows; 147 finite canonical Gibbs points, 114 strict; k=1/2/4 arbitrary orthogonal flat sign/phase channels; ground and thermal scopes separate, no phase or TDL claim; independent review pending"
+}

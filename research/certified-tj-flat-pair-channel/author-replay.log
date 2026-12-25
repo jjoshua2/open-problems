@@ -1,0 +1,1 @@
+Cold replay from fetched immutable checker SHA 7916584948b456816be4e6c49c271e87b3459b3b: exit=0, wall=0.632985117s, all integer CAR/star/geometry/LP assertions PASS. Ground and thermal exact readback byte-equivalent compact JSON (ground=true, thermal=true), 7 ground models, 147 thermal points. All source receipt pin/current hashes exact. Parent archive hashes confirmed.
