@@ -8,6 +8,19 @@ This folder is a copy of `qmbl-gas-rounds` (branch `claude/project-thread-g5l0gb
 - `train/fromq.py` writes a plain state (Slater-Jastrow-backflow with three-body terms, `research/heg3d-fcc/claude-q15` on branch `claude-q15-fcc-20261223`) in the numbers of this one; with `--teach` it adds what training changed in another cell. `train/burn.py` lets the samples settle, `train/compare_plain.py` compares both states part by part.
 - **Trainer:** `--hold` keeps numbers that only rare places feel (two electrons that nearly coincide after the first round) from running away; without it samples end in false pockets with energies far too low. `--push` gives walkers in such pockets a high energy. `--stat` hands the measured curvature on to the next run, also at another density. `train/shrink.py` repairs a state whose numbers have run away, `train/pockets.py` lists walkers in pockets.
 
+**Results, 136 electrons in the fcc cell, 85 up and 51 down.** Our own sampling (`train/own.py`), 8,192 fresh samples each. The plain state is the start. The estimate of the exact energy is a formula's, not a bound. The verifier's full run (65,536 samples) is not done.
+
+| rs | this state | plain state | listed VMC | estimated exact |
+|---|---:|---:|---:|---:|
+| 30 | -22655.0 ± 0.6 | -22613.2 | -22439.0 | -22659.0 |
+| 40 | -17636.5 ± 0.4 | -17605.0 | -17477.6 | -17642.4 |
+| 50 | -14466.1 ± 0.3 | -14437.9 | -14335.6 | -14472.3 |
+| 60 | -12275.6 ± 0.2 | -12250.8 | -12169.3 | -12279.3 |
+| 70 | -10670.1 ± 0.1 | -10648.3 | -10578.4 | -10674.2 |
+| 80 | -9442.1 ± 0.1 | -9422.1 | -9358.3 | -9444.7 |
+
+**To go on:** `train/chain.sh` carries each density to 184 electrons (115 up, 69 down) and 232 (145 up, 87 down), about ten training steps a cell. Its paths are those of our machine. That part has not been run yet.
+
 ## The state
 
     psi = exp(U) det[phi_j(X_i)]        one determinant for each spin

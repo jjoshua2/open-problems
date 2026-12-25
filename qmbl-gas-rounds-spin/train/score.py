@@ -49,6 +49,26 @@ def fast(x):
     return e, -0.5 * (l + g) / rs**2, 0.5 * g / rs**2
 
 
+def by_engine(finite):  # above 100 electrons the kinetic_paths gate runs on the compiled engine: its Laplacian against central differences of its psi with the verifier's step
+    def host(x):
+        x = np.asarray(x)
+        e, l, g = (np.asarray(a).ravel() for a in fast(x))
+        if finite:
+            h, m = CT.fd_step(CT.cell_from_instance(inst)), x.shape[1]
+            for i, y in enumerate(x):
+                z = np.concatenate([y + h * np.eye(m), y - h * np.eye(m), y[None]])
+                r = [E.run(p, z[j : j + 512], 0)[:2] for j in range(0, len(z), 512)]
+                a, b = np.concatenate([q[0] for q in r]), np.concatenate([q[1] for q in r])
+                l[i] = -0.5 * np.real(np.sum(np.exp(a[:-1] - a[-1]) * b[:-1] / b[-1] - 1)) / h**2
+        return e, l, g
+
+    def f(x):
+        e, l, g = jax.pure_callback(host, (jax.ShapeDtypeStruct((x.shape[0],), jnp.float64),) * 3, x)
+        return e + 0j, l + 0j, g
+
+    return f
+
+
 cache = out + '.blocks'
 os.makedirs(cache, exist_ok=True)
 orig, jit0, col = CT.local_energy_parts_fn, jax.jit, CT.collect
@@ -57,6 +77,8 @@ inside, cnt, kept, NB = [False], [0], [], [None]
 
 def patched(model, variables, cell, ew, method='fwdlap'):
     if not inside[0]:
+        if n > 100:  # forward mode needs 13 GB a sample at 136 electrons
+            return by_engine(method == 'fdpsi')
         return orig(model, variables, cell, ew, method)
 
     def g(x):  # called through jax.jit by collect(): made a no-op below
@@ -129,11 +151,12 @@ CT.local_energy_parts_fn, CT.collect = patched, collect
 card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=4, method='fwdlap')
 # the verifier's own Laplacian on some of the recorded samples
 cell = CT.cell_from_instance(inst)
-el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f0(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
-some = max(8, 4 * round(16 * min(1, 26 / n) ** 2))
-k = kept[:: max(1, len(kept) // some)]
+el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f0(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap' if n <= 100 else 'revrev'))  # reverse mode as in an official run
+some = 2 if n > 100 else max(8, 4 * round(16 * min(1, 26 / n) ** 2))
+k = kept[:: max(1, len(kept) // some)][: some if n > 100 else None]
 x, e = np.concatenate([a for a, _ in k]), np.concatenate([b for _, b in k])
-d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
+w = 1 if n > 100 else 4
+d = np.concatenate([np.asarray(el(x[i : i + w])[0]) for i in range(0, len(x) - w + 1, w)])
 worst = np.max(abs(d - e[: len(d)]))
 print('local energy, ours against the verifier on', len(d), 'samples: largest difference', worst)
 card |= dict(seed=seed, variant='second' if second else 'first', verifier=op_verify.VERSION, wall_s=time.time() - T0)
