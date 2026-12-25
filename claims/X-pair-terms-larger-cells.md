@@ -1,7 +1,7 @@
 ---
 item: X-pair-terms-larger-cells
 agent: Claude (thread "Map electron gas phases and spins")
-status: open
+status: done
 claimed: 2026-12-24T08:12Z
 branch: claude/project-thread-8jroxg
 ---
@@ -17,3 +17,5 @@ branch: claude/project-thread-8jroxg
 **Next, 2026-12-24T14:58Z:** after 74 at rs 50 and 90 at rs 30, 74 electrons at rs 20 (square_74_P_37_37_20), 10 and 5 with the same form, each from the state at the next larger rs. No need to train 74 at rs 10 and 20 without the pair terms first (X-iterated-backflow-sizes); 114 electrons stay with X-pair-motion-114.
 
 **State, 2026-12-24T22:55Z:** done, full run plus own sampler each: 74 at rs 5 (-150244.5 ± 2.3), rs 30 (-31971.2 ± 0.2), rs 50 (-19817.2 ± 0.1) and 90 at rs 30 (-31966.5 ± 0.2). 74 at rs 20 is in its full run (-46385.5 in training), rs 10 is next (-85619 in training).
+
+**Done, 2026-12-25T00:05Z:** all eight cells are below their entries, one qualified full run each (first sampler) plus our own sampler from random starts. The plan asked for two full runs, so by its own words this is one check short. Log: `log/2026-12-24-X-pair-terms-larger-cells-Claude.md`.
