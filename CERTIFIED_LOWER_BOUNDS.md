@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1610 distinct finite QMBL instances are historically listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. As of 10:47 UTC all 1610 have at least one active unconditional proof, including 79 newly independently verified conservative fallbacks. 247 ZPF or dependent density-concavity histories are explicitly conditional, not asserted numerically false; 154 affected instances retain a previously verified unconditional fallback. Sixteen PQGT histories are also conditional on an unverified exact orthogonalized integral tolerance: 15 prior finite-basis fallback certificates have been reconciled with pinned official sources, and one conservative H16 continuum fallback has been independently proved. The strict directed-rounding rs60 reconstruction restores 32 strong dilute-gas bounds with independent clean replay; old conditional histories remain labeled. The active index excludes CONDITIONAL and WITHDRAWN rows. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1610 distinct finite QMBL instances are historically listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. As of 10:57 UTC all 1610 have at least one active unconditional proof, including 79 newly independently verified conservative fallbacks. 247 ZPF or dependent density-concavity histories are explicitly conditional, not asserted numerically false; 154 affected instances retain a previously verified unconditional fallback. Sixteen PQGT histories are also conditional on an unverified exact orthogonalized integral tolerance: 15 prior finite-basis fallback certificates have been reconciled with pinned official sources, and one conservative H16 continuum fallback has been independently proved. Strict directed-rounding reconstruction restores all 173 historical direct 3D dilute-gas bounds with independent clean replay; exact AO and operator-norm compensation independently restore the H16 PQGT bound; old conditional histories remain labeled. The active index excludes CONDITIONAL and WITHDRAWN rows. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -6190,3 +6190,159 @@ Original Claude ZPF theorem and rs60 witness are unchanged (source pin 91f50ec17
 | HEG3D/sc_14_P_7_7_60 | -69017/5000000 Ha/e | -483119/2500000 | HEG3D-ZPF-STRICT-RS60 | ready, original Claude witness; independently strict re-certified |
 | HEG3D/sc_19_P_19_0_50 | -410513/25000000 Ha/e | -7799747/25000000 | HEG3D-ZPF-STRICT-RS60 | ready, original Claude witness; independently strict re-certified |
 | HEG3D/sc_27_P_27_0_50 | -819717/50000000 Ha/e | -22132359/50000000 | HEG3D-ZPF-STRICT-RS60 | ready, original Claude witness; independently strict re-certified |
+
+### HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses
+
+Same original Claude proof as HEG3D-ZPF-STRICT-RS60, source pin 91f50ec17ea2315b3e6af7961b5e834ef0c06a39. All eleven witness input blobs pinned and exact checker logs independently regenerated byte-identically. The hardened checker adds runtime FTZ/DAZ and gradual-underflow probes. Independent reciprocal primitive enumeration checks SC/BCC/FCC and rectangular 3:3:2 metric (4h²+4k²+9l² with L³=12V), actual spin sectors, exact finite kinetic arithmetic and historical/fallback comparisons. All 141 strict floors beat active fallback and match or exceed historical conditional endpoints. Together with rs60, all 173 direct 3D ZPF histories now have restored rigorous certificates; dependent chords remain separate. [Proof packet](research/certified-heg3d-zpf-strict-transfer141/qmbl_zpf_strict3d_transfer141.tar.gz) SHA256 fde7ce94ae43eb1c459deae22fafae24872d96951cdf10f8454fb475fc3be8b8; [independent audit](research/certified-heg3d-zpf-strict-transfer141/qmbl_zpf_strict3d_transfer141_audit.tar.gz) SHA256 508415dfa4bc9f2cf7bb1906362e7ce7990bdadb719bbeb6a250267ccff706f6. Rigor restoration, not new physical records.
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HEG3D/bcc_216_P_108_108_100 | -836609/100000000 Ha/e | -22588443/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_108_108_125 | -5263/781250 Ha/e | -568404/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_108_108_80 | -1038411/100000000 Ha/e | -28037097/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_108_108_90 | -926527/100000000 Ha/e | -25016229/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_216_0_100 | -836609/100000000 Ha/e | -22588443/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_216_0_125 | -5263/781250 Ha/e | -568404/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_216_0_80 | -1038411/100000000 Ha/e | -28037097/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_216_P_216_0_90 | -926527/100000000 Ha/e | -25016229/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_27_P_27_0_30 | -2645213/100000000 Ha/e | -71420751/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_27_P_27_0_50 | -818771/50000000 Ha/e | -22106817/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_27_P_27_0_70 | -592553/50000000 Ha/e | -15998931/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_27_P_27_0_90 | -185811/20000000 Ha/e | -5016897/20000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_256_256_100 | -836429/100000000 Ha/e | -1672858/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_256_256_125 | -673533/100000000 Ha/e | -1347066/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_256_256_80 | -259541/25000000 Ha/e | -2076328/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_256_256_90 | -926319/100000000 Ha/e | -1852638/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_512_0_100 | -836429/100000000 Ha/e | -1672858/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_512_0_125 | -673533/100000000 Ha/e | -1347066/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_512_0_80 | -259541/25000000 Ha/e | -2076328/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_512_P_512_0_90 | -926319/100000000 Ha/e | -1852638/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_32_32_100 | -837347/100000000 Ha/e | -837347/1562500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_32_32_125 | -674201/100000000 Ha/e | -674201/1562500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_32_32_80 | -41577/4000000 Ha/e | -41577/62500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_32_32_90 | -185477/20000000 Ha/e | -185477/312500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_64_0_100 | -837347/100000000 Ha/e | -837347/1562500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_64_0_125 | -674201/100000000 Ha/e | -674201/1562500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_64_0_80 | -41577/4000000 Ha/e | -41577/62500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/bcc_64_P_64_0_90 | -185477/20000000 Ha/e | -185477/312500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_130_P_65_65_100 | -167363/20000000 Ha/e | -2175719/2000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_130_P_65_65_30 | -2671769/100000000 Ha/e | -34732997/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_130_P_65_65_40 | -2026623/100000000 Ha/e | -26346099/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_130_P_65_65_50 | -327003/20000000 Ha/e | -4251039/2000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_130_P_65_65_70 | -590917/50000000 Ha/e | -7681921/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_130_P_65_65_80 | -1038693/100000000 Ha/e | -13503009/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_136_P_85_51_30 | -2669737/100000000 Ha/e | -45385529/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_136_P_85_51_40 | -101327/5000000 Ha/e | -1722559/625000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_136_P_85_51_50 | -817477/50000000 Ha/e | -13897109/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_136_P_85_51_70 | -295449/25000000 Ha/e | -5022633/3125000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_136_P_85_51_80 | -519331/50000000 Ha/e | -8828627/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_137_P_137_0_100 | -209197/25000000 Ha/e | -28659989/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_137_P_137_0_70 | -118179/10000000 Ha/e | -16190523/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_137_P_137_0_80 | -1038657/100000000 Ha/e | -142296009/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_140_P_105_35_100 | -418389/50000000 Ha/e | -2928723/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_140_P_105_35_30 | -333289/12500000 Ha/e | -2333023/625000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_140_P_105_35_40 | -2026489/100000000 Ha/e | -14185423/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_140_P_105_35_50 | -1634917/100000000 Ha/e | -11444419/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_140_P_105_35_70 | -1181773/100000000 Ha/e | -8272411/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_140_P_105_35_80 | -1038643/100000000 Ha/e | -7270501/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_152_P_133_19_30 | -166239/6250000 Ha/e | -3158541/781250 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_152_P_133_19_40 | -81011/4000000 Ha/e | -1539209/500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_152_P_133_19_50 | -6386/390625 Ha/e | -970672/390625 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_152_P_133_19_70 | -118171/10000000 Ha/e | -2245249/1250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_152_P_133_19_80 | -1038591/100000000 Ha/e | -19733229/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_169_P_169_0_70 | -295409/25000000 Ha/e | -49924121/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_169_P_169_0_80 | -103853/10000000 Ha/e | -17551157/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_178_P_89_89_100 | -33467/4000000 Ha/e | -2978563/2000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_178_P_89_89_30 | -2670089/100000000 Ha/e | -237637921/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_178_P_89_89_40 | -506529/25000000 Ha/e | -45081081/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_178_P_89_89_50 | -408661/25000000 Ha/e | -36370829/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_178_P_89_89_70 | -1181603/100000000 Ha/e | -105162667/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_178_P_89_89_80 | -519251/50000000 Ha/e | -46213339/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_181_P_181_0_100 | -836669/100000000 Ha/e | -151437089/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_181_P_181_0_70 | -147699/12500000 Ha/e | -26733519/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_181_P_181_0_80 | -1038493/100000000 Ha/e | -187967233/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_115_69_30 | -533927/20000000 Ha/e | -12280321/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_115_69_40 | -253259/12500000 Ha/e | -5824957/1562500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_115_69_50 | -1634611/100000000 Ha/e | -37596053/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_115_69_70 | -590791/50000000 Ha/e | -13588193/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_115_69_80 | -207697/20000000 Ha/e | -4777031/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_161_23_30 | -1329853/50000000 Ha/e | -30586619/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_161_23_40 | -1012541/50000000 Ha/e | -23288443/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_161_23_50 | -1634611/100000000 Ha/e | -37596053/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_161_23_70 | -590791/50000000 Ha/e | -13588193/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_184_P_161_23_80 | -207697/20000000 Ha/e | -4777031/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_188_P_141_47_100 | -167331/20000000 Ha/e | -7864557/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_188_P_141_47_30 | -2666319/100000000 Ha/e | -125316993/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_188_P_141_47_40 | -2026043/100000000 Ha/e | -95224021/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_188_P_141_47_50 | -163459/10000000 Ha/e | -7682573/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_188_P_141_47_70 | -1181569/100000000 Ha/e | -55533743/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_188_P_141_47_80 | -41539/4000000 Ha/e | -1952333/1000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_216_P_189_27_30 | -2658911/100000000 Ha/e | -71790597/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_216_P_189_27_40 | -1012373/50000000 Ha/e | -27334071/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_216_P_189_27_50 | -817233/50000000 Ha/e | -22065291/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_216_P_189_27_70 | -295373/25000000 Ha/e | -7975071/3125000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_216_P_189_27_80 | -1038411/100000000 Ha/e | -28037097/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_226_P_113_113_100 | -167319/20000000 Ha/e | -18907047/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_226_P_113_113_30 | -2670421/100000000 Ha/e | -301757573/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_226_P_113_113_40 | -81033/4000000 Ha/e | -9156729/2000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_226_P_113_113_50 | -163443/10000000 Ha/e | -18469059/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_226_P_113_113_70 | -118147/10000000 Ha/e | -13350611/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_226_P_113_113_80 | -129799/12500000 Ha/e | -14667287/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_229_P_229_0_100 | -836591/100000000 Ha/e | -191579339/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_229_P_229_0_70 | -1181463/100000000 Ha/e | -270555027/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_229_P_229_0_80 | -1038387/100000000 Ha/e | -237790623/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_232_P_145_87_30 | -667269/25000000 Ha/e | -19350801/3125000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_232_P_145_87_40 | -2025797/100000000 Ha/e | -58748113/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_232_P_145_87_50 | -1634409/100000000 Ha/e | -47397861/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_232_P_145_87_70 | -1181457/100000000 Ha/e | -34262253/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_232_P_145_87_80 | -519191/50000000 Ha/e | -15056539/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_244_P_183_61_100 | -836573/100000000 Ha/e | -51030953/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_244_P_183_61_30 | -333267/12500000 Ha/e | -20329287/3125000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_244_P_183_61_40 | -405149/20000000 Ha/e | -24714089/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_244_P_183_61_50 | -1634371/100000000 Ha/e | -99696631/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_244_P_183_61_70 | -1181433/100000000 Ha/e | -72067413/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_244_P_183_61_80 | -519181/50000000 Ha/e | -31670041/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_274_P_137_137_30 | -2670247/100000000 Ha/e | -365823839/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_274_P_137_137_40 | -506409/25000000 Ha/e | -69378033/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_274_P_137_137_50 | -1634291/100000000 Ha/e | -223897867/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_274_P_137_137_70 | -1181383/100000000 Ha/e | -161849471/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/fcc_274_P_137_137_80 | -1038321/100000000 Ha/e | -142249977/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_100 | -838163/100000000 Ha/e | -7543467/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_30 | -2679067/100000000 Ha/e | -24111603/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_50 | -819307/50000000 Ha/e | -7373763/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_80 | -208109/20000000 Ha/e | -1872981/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_86.6 | -481819/50000000 Ha/e | -4336371/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_86.7 | -481551/50000000 Ha/e | -4333959/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_86.8 | -96201/10000000 Ha/e | -865809/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_86.9 | -960921/100000000 Ha/e | -8648289/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_87 | -479917/50000000 Ha/e | -4319253/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/rect-3x3x2_36_P_18_18_87.1 | -767/80000 Ha/e | -6903/20000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_114_P_57_57_20 | -97837/2500000 Ha/e | -5576709/1250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_128_P_64_64_110 | -762897/100000000 Ha/e | -762897/781250 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_128_P_64_64_200 | -426321/100000000 Ha/e | -426321/781250 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_100 | -841093/100000000 Ha/e | -5887651/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_30 | -672943/25000000 Ha/e | -4710601/12500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_40 | -2042181/100000000 Ha/e | -14295267/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_50 | -329287/20000000 Ha/e | -2305009/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_70 | -1188941/100000000 Ha/e | -8322587/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_80 | -104457/10000000 Ha/e | -731199/5000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_14_P_7_7_90 | -931739/100000000 Ha/e | -6522173/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_162_P_81_81_20 | -783377/20000000 Ha/e | -63453537/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_19_P_19_0_100 | -839831/100000000 Ha/e | -15956789/100000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_246_P_123_123_20 | -3912259/100000000 Ha/e | -481207857/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_27_P_27_0_70 | -592553/50000000 Ha/e | -15998931/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_27_P_27_0_90 | -29033/3125000 Ha/e | -783891/3125000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_54_P_27_27_100 | -837541/100000000 Ha/e | -22613607/50000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_54_P_27_27_20 | -490617/12500000 Ha/e | -13246659/6250000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_54_P_27_27_50 | -327391/20000000 Ha/e | -8839557/10000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_66_P_33_33_20 | -1959731/50000000 Ha/e | -64671123/25000000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_7_P_7_0_100 | -13217/1562500 Ha/e | -92519/1562500 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+| HEG3D/sc_7_P_7_0_50 | -41379/2500000 Ha/e | -289653/2500000 | HEG3D-ZPF-STRICT-TRANSFER141 | ready, original Claude witness; independently strict re-certified |
+
+### H16-PQGT-STRICT: actual finite STO-3G Hamiltonian and corrected operator norm
+
+Actual source blob 809776025869cd101f875d083e673fd3bc0b524e at exact R=1.5117808996520496 Bohr, 8+8 electrons, 16 sites, open. Original PQGT source/witness credited (proof 91f50ec17ea2315b3e6af7961b5e834ef0c06a39). Full Gaussian AO intervals, dyadic orbital transform with strict metric congruence and total Hamiltonian norm allowance 1.9112029837487376e-7 Ha replace conditional unverified per-integral tolerance; exact dyadic PSD weights and integer CAR contraction verify the stronger floor. Independent full clean AO/transform/PSD replay matched; independent direct bitmask CAR evaluation on three diagonal and three off-diagonal closed-shell states gives exact zero identity residual. Original historical conditional floor −8.4309264 Ha total; new floor stronger by 7.95 µHa total. [Four-part proof archive and independent replay](research/certified-h16-pqgt-strict), reconstructed SHA256 bdc7c5b9aaba37f868b774ad56c7366946d1f0cb8cf21080e03df6979c683279. Finite STO-3G only; not continuum.
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_16_O_R1.51178_sto3g | -168618369/320000000 Ha/atom | -168618369/20000000 | H16-PQGT-STRICT | ready, original PQGT witness strictly reconstructed; independent full replay and CAR check |
