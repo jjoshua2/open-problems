@@ -26,14 +26,14 @@ The orbitals and pair factors of psi0 go back to the published 6x48 stripe state
 
 Our own Metropolis sampler with hops 0.7 and exchanges 0.3, 300 burn-in sweeps, one sweep between samples, no samples removed. The errors come from the scatter of the chain means. Combined by inverse variance, the runs differ by 0.47 combined standard errors. The local energy has heavy tails (Hill index 2.8 and 2.7 on the largest 1 %).
 
-We did not run the verifier's `score` here. On 4 CPU cores we expect about 9 hours a run, from 3.6 and 3.8 hours for the same state on 6x48, and nearly all of it is the state's own C++ code, which uses all cores it finds. On 6x32 and 6x48 the verifier gave -0.758635 ± 0.000020 and -0.758245 ± 0.000018 for the same family of states, where our sampler gave -0.75868 ± 0.00010 and -0.75841 ± 0.00011.
+We started the verifier's `score` (seed 2650391) and stopped it for lack of machine time after 114,688 of its 131,072 samples, 5.9 hours on 4 CPU cores. Up to there it gave -0.757970 ± 0.000029, 1.1 combined standard errors from the number above. It is not a finished measurement, so the entry doesn't use it. A full run takes about 6.7 hours, nearly all of it in the state's own C++ code, which uses all cores it finds. On 6x32 and 6x48 the verifier gave -0.758635 ± 0.000020 and -0.758245 ± 0.000018 for the same family of states, where our sampler gave -0.75868 ± 0.00010 and -0.75841 ± 0.00011.
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 48 configurations (largest difference 9e-13, output in `log.txt`).
 - The fast amplitude ratios match a from-scratch evaluation to 1e-12 on 6x16 to 6x48 and the package gives no sign error on 6x64.
 - Chains started from all pairs in one block, all holes together, up and down spins apart, or all pairs on one sublattice found no region with more weight than the random starts. After 165 sweeps the first and third were still far from it, at far lower weight.
-- Not run: the verifier's `score` and `ed-gate`. We haven't timed the state on a GPU host: it runs on the CPU.
+- Not finished: the verifier's `score`. Not run: `ed-gate`. We haven't timed the state on a GPU host: it runs on the CPU.
 
 ## AI involvement
 
