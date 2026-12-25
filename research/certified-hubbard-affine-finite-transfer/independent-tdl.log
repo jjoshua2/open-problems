@@ -1,0 +1,6 @@
+independent endpoint-sine grid 262144 max enclosure width 1.54301218e-20
+INDEPENDENT AFFINE PROJECTOR PASS 3/5 4 -346362011/250000000 reserve 7.517788435170659e-10 PSD blocks 25 min pivot positive 1.3434642131494106e-07
+
+real	0m8.396s
+user	0m7.638s
+sys	0m0.712s

@@ -7004,3 +7004,13 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | Heisenberg/square_2304_P | -673599901/1000000000 S.S/site | -12124798218/1953125 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
 | Heisenberg/square_5184_P | -673599901/1000000000 S.S/site | -54561591981/3906250 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
 | Heisenberg/square_9216_P | -168399677/250000000 S.S/site | -48499106976/1953125 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
+
+## Finite periodic Hubbard affine-projector transfer (25 Dec 2026 UTC)
+
+Independent exact finite momentum sums and local CAR PSD audit passed three existing finite IDs; 4×4 ED row is calibration, not a new exact ground state. All 62 actual regular square P positive-U screens and 15 additional TDL screens preserved; 57 finite inherited parameter screens, 5 optimized, 3 verified wins, one additional exact TDL n=.6 U4 gain tracked separately. [Proof, source and independent replay artifacts](research/certified-hubbard-affine-finite-transfer). Existing stronger upper data and earlier lower histories retained.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_5_8 | -79969207/62500000 = -1.279507312 t | -79969207/3906250 | HUB-AFFINE-FINITE-P | ED calibration; independently audited |
+| Hubbard/square_36_P_12_4 | -865821/625000 = -1.385313600 t | -7792389/156250 | HUB-AFFINE-FINITE-P | ready; independently audited |
+| Hubbard/square_64_P_14_4 | -1173440713/1000000000 = -1.173440713 t | -1173440713/15625000 | HUB-AFFINE-FINITE-P | ready; independently audited |

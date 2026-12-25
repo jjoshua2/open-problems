@@ -1,0 +1,23 @@
+{
+  "index": {
+    "sha": "10c8562ca6ed8adc51b95404045d278d480afc88",
+    "rows": [
+      "Hubbard/square_16_P_5_8,-342467/250000,-342467/15625,-1.369868,-21.917888,16,FSOS `box4_U8_n0875`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2351,3,d779df020964e45899bbc16d1502553ca0c6064b,https://github.com/jjoshua2/open-problems/blob/fcb5c763f0340560aa1efe303bce43eb4db411e6/CERTIFIED_LOWER_BOUNDS.md#L2351",
+      "Hubbard/square_36_P_12_4,-5621/4000,-50589/1000,-1.40525,-50.589,36,HUB-COUPLING-TRANSFER (HUB33-GF),ready,HUB-COUPLING-TRANSFER — 110 newly covered Hubbard cases from existing U=8 local certificates,1036,1,d779df020964e45899bbc16d1502553ca0c6064b,https://github.com/jjoshua2/open-problems/blob/fcb5c763f0340560aa1efe303bce43eb4db411e6/CERTIFIED_LOWER_BOUNDS.md#L1036",
+      "Hubbard/square_64_P_14_4,-47981/40000,-47981/625,-1.199525,-76.7696,64,FSOS `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2362,1,d779df020964e45899bbc16d1502553ca0c6064b,https://github.com/jjoshua2/open-problems/blob/fcb5c763f0340560aa1efe303bce43eb4db411e6/CERTIFIED_LOWER_BOUNDS.md#L2362"
+    ]
+  },
+  "ledger": {
+    "sha": "d779df020964e45899bbc16d1502553ca0c6064b",
+    "rows": [
+      "| Hubbard/square_16_P_5_8 | -663817/480000 = -1.3829520833333333 t | -663817/30000 | HUB33 | ED calibration |",
+      "| Hubbard/square_16_P_5_8 | -662321/480000 = -1.379835416667 t | -662321/30000 | HUB33-GF | ED calibration |",
+      "| Hubbard/square_36_P_12_4 | -5621/4000 | -50589/1000 | HUB-COUPLING-TRANSFER (HUB33-GF) | ready |",
+      "| Hubbard/square_16_P_5_8 | -1.369868 t | -21.917888 | FSOS `box4_U8_n0875` | ready |",
+      "| Hubbard/square_64_P_14_4 | -1.199525 t | -76.7696 | FSOS `free` | ready |"
+    ]
+  },
+  "tdl": [
+    "| Hubbard/square_inf_0.6_4 | -138597697/100000000 = -1.3859769700 | -56567/50000 = -1.1313400000 | 0.2546369700 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |"
+  ]
+}

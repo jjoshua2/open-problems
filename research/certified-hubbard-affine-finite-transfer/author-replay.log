@@ -1,0 +1,16 @@
+FINITE EXACT Hubbard/square_36_P_12_4 lower -1.3853136 total -49.8712896 prior -1.40525 gain 0.0199364 perturb 1.782033160442703e-09 pivot 6.511782645298815e-06
+FINITE EXACT Hubbard/square_64_P_14_4 lower -1.173440713 total -75.100205632 prior -1.199525 gain 0.026084287 perturb 1.6746575204210194e-09 pivot 1.9832506888647988e-05
+
+real	0m1.917s
+user	0m1.752s
+sys	0m0.163s
+PASS exact regular P graph, unique shape, 2V bonds, characteristic polynomial, Nf/U/source & old comparator Hubbard/square_16_P_5_8
+PASS exact regular P graph, unique shape, 2V bonds, characteristic polynomial, Nf/U/source & old comparator Hubbard/square_36_P_12_4
+PASS exact regular P graph, unique shape, 2V bonds, characteristic polynomial, Nf/U/source & old comparator Hubbard/square_64_P_14_4
+PASS 213 independent rational finite-band residual identity cases including equality cutoffs
+PASS horizontal/vertical averaged bond price factor
+AFFINE EXACT 3/5 4 lower -1.385448044 prior -1.38597697 gain 0.000528926 perturb 8.052147818093537e-05 piv 7.691785930055729e-06
+
+real	0m9.612s
+user	0m8.852s
+sys	0m0.733s

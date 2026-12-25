@@ -97,7 +97,7 @@ Spin-balanced fixed-density t=1 open-block product of explicitly normalized AP m
 | Hubbard/square_inf_0.875_2 | -5802753/4000000 = -1.4506882500 | -62221/50000 = -1.2444200000 | 0.2062682500 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
 | Hubbard/square_inf_0.3_4 | -934011917/1000000000 = -0.9340119170 | -86609/100000 = -0.8660900000 | 0.0679219170 | -0.8793 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
 | Hubbard/square_inf_0.5_4 | -642422147/500000000 = -1.2848442940 | -2761/2500 = -1.1044000000 | 0.1804442940 | -1.141 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
-| Hubbard/square_inf_0.6_4 | -138597697/100000000 = -1.3859769700 | -56567/50000 = -1.1313400000 | 0.2546369700 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
+| Hubbard/square_inf_0.6_4 | -346362011/250000000 = -1.3854480440 | -56567/50000 = -1.1313400000 | 0.2541080440 | -1.1845 | f5b7ff31bd55c12394e5987ee4bd2e2eecb82260 |
 | Hubbard/square_inf_0.3_8 | -93372841/100000000 = -0.9337284100 | -81877/100000 = -0.8187700000 | 0.1149584100 | -0.8534 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
 
 [Exact source, state, operator proof, independent CAR and sector hull audit, and clean representative root replay](research/certified-hubbard-square-tdl-doped). These six new deterministic variational upper candidates are 1.5–4.5% above extrapolated comparison centers; no claim of outperforming the numerical references or establishing a phase. Lower registry-only.
@@ -363,3 +363,6 @@ Four stronger TDL lower bounds independently verified: U4/U8 n=.3 -.934011917/-.
 
 ### 25 Dec 11:44 ET: 72-spin honeycomb J1J2 upper refinement
 At J2=.25/.3, exact uppers -.426719952/-.416295983, independent alternate integer CRT and geometry agree. Existing lower floors retained. Improved margins over sharp arbitrary ≤3-producible class optimum -.375, establishes depth≥4, not a particular phase. [Proof and independent audit](research/certified-honeycomb-j1j2-72spin-and-trimer-exclusion). QMBL #72 144-spin update readback verified open 11:42 ET, raw -1.974160964; prior 24-spin preserved, pending scoring.
+
+### 25 Dec 11:49 ET: finite and remaining TDL affine transfer
+Three finite floors tightened in separate finite ledger, and actual Hubbard n=.6 U4 TDL floor −1.385448044/site, strict gain .000528926. Independent exact momentum/CAR/PSD and directed TDL replay passed. [Proof and audit evidence](research/certified-hubbard-affine-finite-transfer). Other fourteen TDL screens were nonwins.
