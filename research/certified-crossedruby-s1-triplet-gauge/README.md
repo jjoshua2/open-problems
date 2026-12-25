@@ -1,0 +1,3 @@
+# Exact nonlinear triplet-projector gauge on spin-one crossed-ruby
+
+Author 529_verify and independent audit **PASS**. Physical lower −4043/2500=−1.6172, raw−4043/625, previous −1.62 retained. Upper −1.490152064 unchanged. [Author proof](AUTHOR.md), [independent audit](independent_audit.md), [exact checker](certify.py), [alternate full Python-int Gram checker](verify_independent.py), [geometry](geometry.py), [source bundle](source_bundle.json). Exact zero-sum gauge on identical pair roles verified; all10 sectors and separate source geometry. Numeric screens and failed initial factor proposal logs retained. No new exact ground state or phase claim. Normal Python -B (asserts on), one BLAS thread.
