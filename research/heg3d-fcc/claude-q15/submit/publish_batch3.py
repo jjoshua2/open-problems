@@ -6,7 +6,7 @@ All texts come from one file, batch3.json, fetched at a fixed commit. An entry o
 Needs git, gh, Python 3.11 or later with venv, and 4.5 GB of free disk for the state files."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch3")
-SRC = "4284f78e382fc5b611b7b6d1824361c0dc9397b4"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch3.json
+SRC = "efe7e57d4999e420d87e23a9807a58bcfdc045d5"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch3.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -88,6 +88,21 @@ def release(tag, title, notes):
     for a in got:
         if a["state"] != "uploaded" and not dry: gh("api", "-X", "DELETE", f"repos/{A}/releases/assets/{a['id']}"); print(f"  removed the unfinished upload of {a['name']}", flush=True)
     return [a["name"] for a in got if a["state"] == "uploaded"]
+def upload(tag, path, tries=3):
+    """Upload one file with a line of progress every minute. An upload that stands still for ten minutes is stopped, cleared and started again."""
+    size, asset = os.path.getsize(path), os.path.basename(path)
+    for k in range(tries):
+        print(f"  uploading {asset}, {size / 1e6:.0f} MB" + (f", try {k + 1}" if k else ""), flush=True); p = subprocess.Popen(["gh", "release", "upload", tag, path, "-R", A], stdout=subprocess.DEVNULL); t0 = moved = said = time.time(); was = 0
+        while p.poll() is None:
+            time.sleep(1); now = time.time()
+            try: sent = int(re.search(r"rchar: (\d+)", open(f"/proc/{p.pid}/io").read())[1])      # what gh has read, nearly all of it the file
+            except (OSError, TypeError): sent = was
+            if sent - was > 1e5: was, moved = sent, now
+            if now - said > 60: said = now; print(f"    {min(100, 100 * sent // size)}% read, {(now - t0) / 60:.0f} min", flush=True)
+            if now - moved > 600: print("    no progress for 10 minutes, stopping this upload", flush=True); p.kill(); p.wait()
+        time.sleep(5)
+        if asset in release(tag, "", ""): return      # looks at GitHub, and removes the file if only a part arrived
+    raise Stop(f"{asset} did not arrive after {tries} tries")
 def space(gb):
     if shutil.disk_usage(W).free < gb * 1e9: raise Stop(f"this step needs {gb} GB of free disk, and {shutil.disk_usage(W).free / 1e9:.1f} GB are free here")
 def sparse(d, sha, *paths):
@@ -106,10 +121,10 @@ def strips():
             for p in sorted(os.listdir(f"{d}/{S['dir']}/{f['asset']}")): b = open(f"{d}/{S['dir']}/{f['asset']}/{p}", "rb").read(); o.write(b); h.update(b)
         shutil.rmtree(d)
         if h.hexdigest() != f["sha256"]: raise Stop(f"{f['asset']} is not the scored file")
-        print(f"  uploading {f['asset']}, {f['size'] / 1e6:.0f} MB", flush=True); gh("release", "upload", S["tag"], out, "-R", A); os.remove(out)
+        upload(S["tag"], out); os.remove(out)
     entries("strips")
 def cylinders():
-    """J1-J2 states with their own script: it builds each state file from its packed blocks, checks and uploads it, fills in the name, and opens or updates the page."""
+    """J1-J2 states. Their own build.py makes each state file from its packed blocks and checks it, this script uploads it, and their finish.py fills in the name and opens or updates the page."""
     C = M["cylinders"]; X = json.loads(file(C["commit"], C["dir"] + "/entries.json")); E = [X[k] for k in C["entries"]]; have = release(C["tag"], "Cylinder DMRG states", "Matrix product states for lattice cylinders, in the qmbl-mps format of the leaderboard verifier. Apache-2.0.")
     if dry:
         for e in E:
@@ -121,7 +136,11 @@ def cylinders():
     d = W + "/cyl"; sparse(d, C["commit"], *(f"/{C['dir']}/{f}" for f in ("finish.py", "build.py", "entries.json", "updates/")), *(f"/{C['dir']}/packed/{e['packed']}/" for e in E if e["asset"] not in have)); py = W + "/venv/bin/python"
     if not os.path.exists(W + "/venv/bin/pip"): subprocess.run([sys.executable, "-m", "venv", W + "/venv"], check=True)
     subprocess.run([W + "/venv/bin/pip", "install", "-q", "--disable-pip-version-check", "numpy", "h5py==3.16.0"], check=True)
-    for k in C["entries"]:
+    for k, e in zip(C["entries"], E):
+        if e["asset"] not in have:
+            f = f"{W}/{e['asset']}"
+            if subprocess.run([py, f"{d}/{C['dir']}/build.py", f"{d}/{C['dir']}/packed/{e['packed']}", f, e["sha256"]], cwd=W).returncode: raise Stop(f"{e['asset']} is not the scored file")
+            upload(C["tag"], f); os.remove(f)
         if subprocess.run([py, f"{d}/{C['dir']}/finish.py", name, k], cwd=W).returncode: raise Stop(f"finish.py ended with an error at {k} (see the lines above)")
 def pages():
     """New titles and texts for live pull requests, each only if its branch holds the state that the text describes."""
