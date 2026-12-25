@@ -1,0 +1,2 @@
+export JAX_PLATFORMS=cpu OMP_NUM_THREADS=2 OMP_WAIT_POLICY=passive; cd /home/claude/rounds/qmbl-gas-rounds-spin/train
+for d in 30 80 50; do f=/home/claude/rounds/w/f184a_$d.npz; while [ ! -f $f ]; do sleep 60; done; [ -s /home/claude/rounds/w/cr184a_$d.log ] && grep -q done /home/claude/rounds/w/cr184a_$d.log || { nice -n 3 /home/claude/vver/bin/python starts.py $f 72 1800 > /home/claude/rounds/w/cr184a_$d.log 2>&1; echo "done" >> /home/claude/rounds/w/cr184a_$d.log; }; done
