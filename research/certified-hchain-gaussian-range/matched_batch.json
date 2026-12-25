@@ -1,0 +1,506 @@
+[
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvdz",
+    "source_sha": "3f691a8895cbf0c202602c26e8350fd3cad69f85",
+    "prior": "-587639/500000",
+    "lower_per_atom": "-769957/1000000",
+    "lower_total": "-769957/100000",
+    "primary": {
+      "N": 10,
+      "R": "9/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7699563960141022,
+      "checks": [
+        {
+          "m": 0,
+          "es": 3.586833346083854e-05,
+          "eb": 0.0009441813101349039,
+          "lowest": -0.45166085291004165,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 9.42256417626916e-09,
+          "eb": 3.284937838963929e-07,
+          "lowest": 0.8766014046032461,
+          "dim": 10
+        }
+      ],
+      "constant": -0.45037285181591435
+    },
+    "alternate": {
+      "N": 10,
+      "R": "9/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7690014800930938,
+      "checks": [
+        {
+          "m": 0,
+          "es": 2.0129256285356196e-07,
+          "eb": 6.664085236119416e-07,
+          "lowest": -0.4516608526784183,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 5.028487867225833e-11,
+          "eb": 2.503487783988303e-10,
+          "lowest": 0.8766014048173338,
+          "dim": 10
+        }
+      ],
+      "constant": -0.4503728499519388
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvdz",
+    "source_sha": "698e5bc52e66fac8e11b9e21fcfaa6fab46af2dd",
+    "prior": "-1154393/1000000",
+    "lower_per_atom": "-150023/200000",
+    "lower_total": "-150023/20000",
+    "primary": {
+      "N": 10,
+      "R": "2",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/2",
+      "lambda_attraction": "2/5",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7501140851688414,
+      "checks": [
+        {
+          "m": 0,
+          "es": 8.632712507487595e-06,
+          "eb": 0.0002126309277213505,
+          "lowest": -0.5490729254041925,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 7.203050813539769e-09,
+          "eb": 2.2832077359498738e-07,
+          "lowest": 0.7666518786862317,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3153232831331022
+    },
+    "alternate": {
+      "N": 10,
+      "R": "2",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/2",
+      "lambda_attraction": "2/5",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7498978744482224,
+      "checks": [
+        {
+          "m": 0,
+          "es": 4.838059846933789e-08,
+          "eb": 1.5446915977533807e-07,
+          "lowest": -0.5490729252777214,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 3.800613315033687e-11,
+          "eb": 1.738511799035818e-10,
+          "lowest": 0.7666518788288326,
+          "dim": 10
+        }
+      ],
+      "constant": -0.31532328151764594
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.6_ccpvdz",
+    "source_sha": "8a092d8c9345bc6acfd57161f53225cfd36696c7",
+    "prior": "-1261117/1000000",
+    "lower_per_atom": "-3931/5000",
+    "lower_total": "-3931/500",
+    "primary": {
+      "N": 10,
+      "R": "8/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7861997890217076,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.0001930226908286184,
+          "eb": 0.005404718719384379,
+          "lowest": -0.5570350173190425,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 1.3721030873979784e-08,
+          "eb": 5.17950953329296e-07,
+          "lowest": 0.8057086733803959,
+          "dim": 10
+        }
+      ],
+      "constant": -0.39415410391637823
+    },
+    "alternate": {
+      "N": 10,
+      "R": "8/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7807236384039167,
+      "checks": [
+        {
+          "m": 0,
+          "es": 1.0842174946026102e-06,
+          "eb": 3.82499472715551e-06,
+          "lowest": -0.5570350171472374,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 7.345520316312064e-11,
+          "eb": 3.8903628418769657e-10,
+          "lowest": 0.8057086735433437,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3941541018970778
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_ccpvdz",
+    "source_sha": "2948d93a325b78745810e3443d0590ea101f7001",
+    "prior": "-1072917/1000000",
+    "lower_per_atom": "-142433/200000",
+    "lower_total": "-142433/20000",
+    "primary": {
+      "N": 10,
+      "R": "12/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/2",
+      "lambda_attraction": "2/5",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7121643716804228,
+      "checks": [
+        {
+          "m": 0,
+          "es": 1.4276412975032984e-06,
+          "eb": 3.2219121971534236e-05,
+          "lowest": -0.40865357674839636,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 5.0924491271110094e-09,
+          "eb": 1.443565870027017e-07,
+          "lowest": 0.9127362952195088,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3806148236352549
+    },
+    "alternate": {
+      "N": 10,
+      "R": "12/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/2",
+      "lambda_attraction": "2/5",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.712131703065922,
+      "checks": [
+        {
+          "m": 0,
+          "es": 7.925435265151658e-09,
+          "eb": 2.298658263557964e-08,
+          "lowest": -0.4086535765152941,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 2.661995459192538e-11,
+          "eb": 1.1021232181597687e-10,
+          "lowest": 0.9127362954998294,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3806148222105449
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.2_ccpvdz",
+    "source_sha": "6ed6e8b564e3052fe9e6535e4c7fb8c312dd203a",
+    "prior": "-1508579/1000000",
+    "lower_per_atom": "-1289781/1000000",
+    "lower_total": "-1289781/100000",
+    "primary": {
+      "N": 10,
+      "R": "6/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/2",
+      "lambda_attraction": "2/5",
+      "q": "9/10",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -1.2897802912371856,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.0129102643549013,
+          "eb": 0.38953571556496336,
+          "lowest": -1.5234317819756356,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 5.42661716952751e-08,
+          "eb": 2.3244175485323296e-06,
+          "lowest": 0.0341555634784107,
+          "dim": 10
+        }
+      ],
+      "constant": 0.28806424992517166
+    },
+    "alternate": {
+      "N": 10,
+      "R": "6/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/2",
+      "lambda_attraction": "2/5",
+      "q": "9/10",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.8802729354530754,
+      "checks": [
+        {
+          "m": 0,
+          "es": 7.319180778183369e-05,
+          "eb": 0.0003132389755809463,
+          "lowest": -1.5234317819753345,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 2.958769965511702e-10,
+          "eb": 1.7908925462756315e-09,
+          "lowest": 0.03415556347849473,
+          "dim": 10
+        }
+      ],
+      "constant": 0.288064251691749
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.2_ccpvdz",
+    "source_sha": "b558b93823052c43264f08bbc8cf8a953abc2db2",
+    "prior": "-472563/500000",
+    "lower_per_atom": "-645979/1000000",
+    "lower_total": "-645979/100000",
+    "primary": {
+      "N": 10,
+      "R": "16/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/3",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "1",
+      "primitive_relaxation": true,
+      "lower": -0.6459781837228872,
+      "checks": [
+        {
+          "m": 0,
+          "es": 3.3448470608391665e-07,
+          "eb": 6.383842912974101e-06,
+          "lowest": -0.34956124921468446,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 3.90494121725684e-09,
+          "eb": 9.489605216166182e-08,
+          "lowest": 1.0728555950412397,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3388426956608347
+    },
+    "alternate": {
+      "N": 10,
+      "R": "16/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/3",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "1",
+      "primitive_relaxation": true,
+      "lower": -0.6459717007748406,
+      "checks": [
+        {
+          "m": 0,
+          "es": 1.8221678598978144e-09,
+          "eb": 4.52636268096475e-09,
+          "lowest": -0.3495612489807428,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 2.003369004896997e-11,
+          "eb": 7.876700936066122e-11,
+          "lowest": 1.0728555952709475,
+          "dim": 10
+        }
+      ],
+      "constant": -0.33884269452261573
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.8_ccpvdz",
+    "source_sha": "d178c928fbde1c684cd91e3d6414acdfb5f82d41",
+    "prior": "-992899/1000000",
+    "lower_per_atom": "-338443/500000",
+    "lower_total": "-338443/50000",
+    "primary": {
+      "N": 10,
+      "R": "14/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/12",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.6768852822128082,
+      "checks": [
+        {
+          "m": 0,
+          "es": 5.332382310315074e-07,
+          "eb": 1.1001454962932827e-05,
+          "lowest": -0.4247253731019153,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 4.261018176166906e-09,
+          "eb": 1.0961691146723134e-07,
+          "lowest": 0.943781867423918,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3100801293066705
+    },
+    "alternate": {
+      "N": 10,
+      "R": "14/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/12",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.6768740926841027,
+      "checks": [
+        {
+          "m": 0,
+          "es": 2.9442099833301994e-09,
+          "eb": 7.957144994292169e-09,
+          "lowest": -0.4247253728993029,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 2.201909840139598e-11,
+          "eb": 8.804698217922817e-11,
+          "lowest": 0.9437818676669802,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3100801280953708
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.4_ccpvdz",
+    "source_sha": "f0c5d71ced5d6eb62172e4f2add44d299f514d02",
+    "prior": "-1377043/1000000",
+    "lower_per_atom": "-832637/1000000",
+    "lower_total": "-832637/100000",
+    "primary": {
+      "N": 10,
+      "R": "7/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.8326368759129005,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.0013846866052402134,
+          "eb": 0.04136927782130845,
+          "lowest": -0.7035092847222623,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 2.3588864449823024e-08,
+          "eb": 9.769472018730698e-07,
+          "lowest": 0.7167175842020383,
+          "dim": 10
+        }
+      ],
+      "constant": -0.31249784968223443
+    },
+    "alternate": {
+      "N": 10,
+      "R": "7/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7905807609701361,
+      "checks": [
+        {
+          "m": 0,
+          "es": 7.827557400778216e-06,
+          "eb": 2.9652590440895205e-05,
+          "lowest": -0.7035092846215325,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 1.275349623232014e-10,
+          "eb": 7.377648767256755e-10,
+          "lowest": 0.7167175842779328,
+          "dim": 10
+        }
+      ],
+      "constant": -0.31249784748188475
+    }
+  }
+]

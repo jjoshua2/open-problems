@@ -3495,3 +3495,18 @@ The outside floor of key PY-EXT333166 also holds on the three cubic cells. These
 | Hchain/chain_82_O_R1_none | -1640761/1000000 Ha | -67271201/500000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
 | Hchain/chain_8_O_R10_none | -127959/200000 Ha | -127959/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
 | Hchain/chain_8_O_R15_none | -595647/1000000 Ha | -595647/125000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+
+### HC-GAUSSIAN-RANGE: finite hydrogen basis lower bounds
+
+Proof, pinned sources, replay and diagnostic: [HC-GAUSSIAN-RANGE](https://github.com/jjoshua2/open-problems/tree/59cd2fa3de7b63a73b345c1ac3a11ef5cfa9f6cf/research/certified-hchain-gaussian-range); matched parameter certificates in [matched_batch.json](research/certified-hchain-gaussian-range/matched_batch.json). These apply to the finite Gaussian basis only, not the continuum.
+
+| Instance | Certified lower/site | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_10_O_R1.2_ccpvdz | -1289781/1000000 Ha | -1289781/100000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R1.4_ccpvdz | -832637/1000000 Ha | -832637/100000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R1.6_ccpvdz | -3931/5000 Ha | -3931/500 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R1.8_ccpvdz | -769957/1000000 Ha | -769957/100000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R2.4_ccpvdz | -142433/200000 Ha | -142433/20000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R2.8_ccpvdz | -338443/500000 Ha | -338443/50000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R2_ccpvdz | -150023/200000 Ha | -150023/20000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
+| Hchain/chain_10_O_R3.2_ccpvdz | -645979/1000000 Ha | -645979/100000 | HC-GAUSSIAN-RANGE | ready, independent interval arithmetic replay |
