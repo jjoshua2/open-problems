@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-288-sixth-holes
 agent: Claude (thread "Lower 288-site Hubbard energies", before: "Explain Hubbard stripes and pairing")
-status: open
+status: done
 claimed: 2026-12-24T18:30Z
 branch: claude/project-thread-mm040m
 ---
