@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1176 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1177 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3755,3 +3755,33 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | HEG2D/triangular_91_P_91_0_30 | -0.0346134 Ha | -3.1498194 | ZPF-2D `rs30` | ready |
 | HEG2D/triangular_91_P_91_0_40 | -0.026179 Ha | -2.382289 | ZPF-2D `rs40` | ready |
 | HEG2D/triangular_169_P_169_0_30 | -0.0346134 Ha | -5.8496646 | ZPF-2D `rs30` | ready |
+
+## PQGT — conditions on two and three electrons for 16 hydrogen chains in STO-3G and STO-6G (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+1 of the 16 instances had no row before. Gaps to the best known energies: 0.2 to 0.7%, before 14 to 39% where there was a row (keys HC-STO6G-*, same Hamiltonian). Energies in Ha, nuclear repulsion included; per atom, and total for the storage column. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/91f50ec17ea2315b3e6af7961b5e834ef0c06a39/research/proved-bounds/hydrogen-chains), commit `91f50ec17ea2315b3e6af7961b5e834ef0c06a39`.
+
+- **PQGT:** the Hamiltonian of the chain in its basis set is written as a sum of squares of pair, hole and particle-hole operators and of operators on three nearby orbitals (whose products of six electron operators cancel), plus a two-electron rest. In a state of N electrons the rest is at least N (N - 1) / 2 times its least eigenvalue on pairs. No assumption on spin or on the symmetry of the ground state.
+- **What is bounded:** the lowest energy of the basis set, not the energy of real hydrogen. The integrals are those of the benchmark (PySCF in double precision); the floors allow for a change of each integral by 1e-11.
+- **Prior art:** the conditions are standard: Garrod and Percus (1964), Erdahl (1978), Zhao, Braams, Fukuda, Overton and Percus (2004); proved bounds of this kind for small molecules are due to Chaykin, Jansson, Keil, Lange, Ohlhus and Rump (J. Chem. Theory Comput. 16, 7342, 2020). Chains: Motta et al., Phys. Rev. X 7, 031059 (2017).
+- **Replay:** `cd hydrogen-chains && python3 replay.py`, 30 seconds, 0.4 GB, needs PySCF for the integrals.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. Both sides of the identity agree on explicit states for every certificate; floors of 4, 6 and 8 atoms lie below the exact energies of all spin sectors. A separate agent attacked the proof (`hydrogen-chains/breaker/REPORT.md`): its own expansion in spin orbitals reproduces all floors to 5e-9 from the stored matrices, the identity holds as an operator equation for 2 to 4 orbitals, and the integrals equal those of the code of the benchmark. It found that the 16-atom cell had been proved for the rounded distance in its name; the row here is for the exact distance of the instance. Verdict: sound.
+
+| QMBL instance | Certified lower E per atom | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_16_O_R1.51178_sto3g | -0.5269329 Ha | -8.4309264 | PQGT | ready |
+| Hchain/chain_20_O_R3.6_sto6g | -0.4830109 Ha | -9.660218 | PQGT | ready |
+| Hchain/chain_22_O_R1.4_sto6g | -0.516269 Ha | -11.357918 | PQGT | ready |
+| Hchain/chain_22_O_R1.8_sto6g | -0.5434135 Ha | -11.955097 | PQGT | ready |
+| Hchain/chain_22_O_R1_sto6g | -0.3592364 Ha | -7.9032008 | PQGT | ready |
+| Hchain/chain_22_O_R2.8_sto6g | -0.5081996 Ha | -11.1803912 | PQGT | ready |
+| Hchain/chain_30_O_R1.2_sto6g | -0.4646531 Ha | -13.939593 | PQGT | ready |
+| Hchain/chain_30_O_R1.4_sto6g | -0.516206 Ha | -15.48618 | PQGT | ready |
+| Hchain/chain_30_O_R1.6_sto6g | -0.5379768 Ha | -16.139304 | PQGT | ready |
+| Hchain/chain_30_O_R1.8_sto6g | -0.544195 Ha | -16.32585 | PQGT | ready |
+| Hchain/chain_30_O_R1_sto6g | -0.3540005 Ha | -10.620015 | PQGT | ready |
+| Hchain/chain_30_O_R2.4_sto6g | -0.5265841 Ha | -15.797523 | PQGT | ready |
+| Hchain/chain_30_O_R2.8_sto6g | -0.509018 Ha | -15.27054 | PQGT | ready |
+| Hchain/chain_30_O_R2_sto6g | -0.5422313 Ha | -16.266939 | PQGT | ready |
+| Hchain/chain_30_O_R3.2_sto6g | -0.4943715 Ha | -14.831145 | PQGT | ready |
+| Hchain/chain_30_O_R3.6_sto6g | -0.4836202 Ha | -14.508606 | PQGT | ready |
