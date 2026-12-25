@@ -1,0 +1,31 @@
+# Frozen independent audit archive
+
+Concatenate binary parts 0–4 (30000B each except last 3040B) in order. Total 123040B, SHA256 9f6964b4539bb615418ba53a0a1d0ac386f349a6f7c47baf2edf339af6a0ec13.
+
+Geometry-result.json raw 529564B SHA256 1e527a51316246b3e14dbb890b194d9076d0af3a8b7912252c0490cb04291de0; gzip 71852B SHA256 a2410a54337936655db9d250dbe4bab3fb244c7b1d06ef679a214c805a1f56d8.
+
+INDEPENDENT_AUDIT.md: 9def9be5bbf7774163ad03e2e9b5a82854eec06e
+alternate.py: 9f8bbe13cf03596a2df8f5cb8e634431a1196e71
+alternate.log: fa498f7a88006c422f372d55f475ceeeee208592
+geometry_transfer.py: a47c471a3f21bea5fb0da5cbaaa4cb8c2ee69d10
+geometry_original_angle.py: 047a890715855ca35607f18c6d1d489583368ddc
+geometry-transfer.log: 0eb8d12e1786706c8a2218791585ad279b205c17
+geometry-original-angle.log: 0eb8d12e1786706c8a2218791585ad279b205c17
+current-comparators.csv: ffac62b4abd14e300f443ee113d2648225e1fc4d
+audit.tar.gz.part0: 4c396948c94c8256dc70fd554f44bcb349c64f26
+audit.tar.gz.part1: 9f435e23b276e736cd2f059994f2df97b601b49f
+audit.tar.gz.part2: 1aa9b694327bc214301512bfe48d10bb56a41e4e
+audit.tar.gz.part3: d0627404b73c0fc3043f7a7e419df192e882e099
+audit.tar.gz.part4: fe01dff65c25da9459297d09f7f192297e892832
+AUTHOR.md: 67af530100f8522dddeee0dd6f89d2288ad173b7
+author.py: e8dfba7eb19e150db7ca7ae8b96a852b578e8adb
+frozen.json: ab915c492baec2cb0ad67e8ed234c54c2eab83a1
+proposals.py: d20fb6bcde33bfc7f0a5e7e494c5e49682ecc695
+proposals.json: d200ba028a890e590a433fc61af9b8206795fb05
+finite.py: 7cb63bcb717fd7a89acdc6094f62e0aa455f84e4
+finite-frozen.json: 08647de4554aa9c0c3d26b9921cde9cc32f4065e
+negative.json: c507afec8d7636bcd6e593a6e44dae1de2b354b2
+previous-failed-screen.py: 303f30703785bc11b4d24caa0a0d015af9191cab
+previous-failed-screen.json: 7fba745a0a24964874c08642034317ed32e11eb3
+negative-check.py: d64b7505b25d2ca695a0a81e11f0d9e3edecf1e3
+geometry-prior-independent.py: 65a94e77405ec436b10cb0d25dc7b992d91559f1
