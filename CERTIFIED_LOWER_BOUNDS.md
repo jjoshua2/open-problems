@@ -3809,3 +3809,14 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_10_O_R1.8_ccpvdz | -2386/3125 Ha | -4772/625 | HC-GAUSSIAN-FIT | ready, independent interval replay |
 | Hchain/chain_30_O_R2.8_ccpvdz | -67953/100000 Ha | -203859/10000 | HC-GAUSSIAN-FIT | ready, independent interval replay |
 | Hchain/chain_50_O_R1.8_ccpvdz | -2487/3125 Ha | -4974/125 | HC-GAUSSIAN-FIT | ready, independent interval replay |
+
+### HC-GAUSSIAN-ROWWISE: tighter spectral certification and five-zeta H10
+
+[Proof and verification](https://github.com/jjoshua2/open-problems/tree/de8a077f641a51bc136a44ef9ed36888c347a99c/research/certified-hchain-gaussian-range). Individual congruence row errors and generalized min-max preserve all directions while reducing the roundoff penalty. Finite spherical Gaussian orbital basis only.
+
+| Instance | Certified lower/site | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_10_O_R1.8_ccpv5z | -770893/1000000 Ha | -770893/100000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
+| Hchain/chain_10_O_R1_ccpvdz | -751927/1000000 Ha | -751927/100000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
+| Hchain/chain_30_O_R1.8_ccpvtz | -774331/1000000 Ha | -2322993/100000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
+| Hchain/chain_50_O_R1.8_ccpvdz | -771877/1000000 Ha | -771877/20000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
