@@ -73,7 +73,16 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 
 **Speed in the verifier:** a full run takes about 3.1 hours at 6x48, t' = 0, and 3.6 hours at t' = -0.5 on 4 cores (from the first blocks). What helped (about 15%): work space that belongs to a thread and not to a chain, adding matrix rows eight at a time, one parent matrix per run of connected configurations, and only the value for unrelated configurations. Huge pages and hand-written rank updates in place of the library's did not help. What is left is arithmetic: updating three matrices after an accepted move is about 40% of the sampling, and the verifier's own overhead another 25 to 30%.
 
-**Checks that failed or were skipped:** no official run has finished yet. The first ones, 6x48 at t' = -0.5 and 0, are running.
+**Official runs (131,072 samples each, 4 cores):**
+
+| Row | Seed 1 | Seed 2 | Our own number | Hours |
+|---|---|---|---|---|
+| 6x48, t' = 0 | -0.634371(27) | -0.634374(27) | -0.634464(125) | 2.8, 2.4 |
+| 6x48, t' = -0.5 | -0.647069(55) | running | -0.646656(242) | 3.7 |
+
+At t' = 0 the verifier's `combine` calls the pair verified. The average, -0.634373(19), is 0.0022 below the listed fixed-node value, -0.63217.
+
+**Checks that failed or were skipped:** the other 18 rows have no full official run. 6x40 at -0.5 and 6x48 at 0.25 are next.
 
 **Worth retrying under other conditions?** Yes: the same training on the 12x12 and 16x16 cells with t', and fixed-node runs on top.
 
