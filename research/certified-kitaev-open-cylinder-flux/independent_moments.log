@@ -1,0 +1,8 @@
+trial 7 7 False independent trace LB 71.94840240162146 author 71.94840252475522 difference -1.2313375963679378e-07
+exact MITM 7 7 False degree 7 moments [1, 1, 1, 37, 37, 122, 172, 496] poly terms 496 lower -72.92326185483044 cap 18 gap 0.02263460359370753 PASS
+exact MITM 7 7 False degree 9 moments [1, 1, 1, 37, 37, 122, 172, 496, 896, 2443] poly terms 2443 lower -72.74283094299764 cap 22 gap 0.016623071008635436 PASS
+trial 11 11 False independent trace LB 182.23409734653114 author 182.2340980807753 difference -7.34244174964507e-07
+exact MITM 11 11 False degree 7 moments [1, 1, 1, 101, 101, 362, 524, 1648] poly terms 1648 lower -184.19797747390623 cap 38 gap 0.0421862897203401 PASS
+exact MITM 11 11 False degree 9 moments [1, 1, 1, 101, 101, 362, 524, 1648, 3120, 9275] poly terms 9275 lower -183.75144864364367 cap 51 gap 0.011718343340433323 PASS
+trial 6 6 True independent trace LB 54.469847412190354 author 54.46984748609667 difference -7.3906313904471e-08
+exact MITM 6 6 True degree 7 moments [1, 1, 1, 31, 31, 109, 163, 643] poly terms 643 lower -55.02346359501714 cap 12 gap 0.012374448812414224 PASS

@@ -1,0 +1,6 @@
+open/cyl 5 5 False dangling Majoranas 20 global D sign -1 all bond/plaquette complete pairing PASS
+open/cyl 7 7 False dangling Majoranas 28 global D sign -1 all bond/plaquette complete pairing PASS
+open/cyl 11 11 False dangling Majoranas 44 global D sign -1 all bond/plaquette complete pairing PASS
+open/cyl 6 6 True dangling Majoranas 12 global D sign -1 all bond/plaquette complete pairing PASS
+2x2 open full spin spectrum -1 dangling pairs residual physical degeneracy 8 max err 2.4868995751603507e-14
+2x2 open full spin spectrum 1 dangling pairs residual physical degeneracy 8 max err 1.354472090042691e-14
