@@ -1,0 +1,3 @@
+# Strict planar compensation transfer (20 new material bounds)
+
+Exact source packet SHA256 `cbf72a23a4ada24c8ba25a82c501ff88e2b40aabb31655b5e62c4170fe352fdc`; independent audit SHA256 `da52315bdc36c9526558ecb0905087b54ee223b788d71a65847cacf54dded016`. Complete 4 new density radial and momentum check replays byte-identical, 124 exact finite candidates for 45 actual IDs, 20 material wins, 25 best nonwins and 79 dominated alternatives retained. Exact original old-theorem sufficient condition fails all four diagnostic points; new compensated bound passes. This is a new validated physical inequality, not just parameter retuning.
