@@ -29,9 +29,9 @@ It qualifies, with status `warn`. Gates that warn: modes: high-log|psi| chains 0
 
 Two parts of the verifier were replaced to make the runs fast on a CPU, and both are checked in the log: the local energy comes from our own exact Laplacian (compared with the verifier's own on recorded samples), and log|psi| inside the sampler from a compiled copy of `state.py` (compared on random configurations). **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` passes.
 
-The listed variational value is -13430.50 ± 0.50. Our other open entry for this instance, [#181](https://github.com/quantum-many-body-leaderboard/open-problems/pull/181) at -13459.10 ± 0.80, is a different state.
+The listed variational value is -13430.50 ± 0.50. Our other open entry for this instance, [#181](https://github.com/quantum-many-body-leaderboard/open-problems/pull/181) at -13464.2 ± 1.1, is a different state.
 
-**This cell is a crystal, not a liquid.** At the last coordinates the shortest waves of the triangular lattice have on average 72% of the strength they have in a perfect lattice (Q = 0.716, spread 0.109), and the state lies 32 below our open entry. **Settling:** the first tenth of the samples lies 1.4 standard errors from the last half (Geweke z, limit 3). **Our own sampler** gave -13491.22 ± 0.09 (32,768 samples from 512 walkers, moves along the drift) for the same state without the two terms that drive random starts towards order.
+**This cell is a crystal, not a liquid.** At the last coordinates the shortest waves of the triangular lattice have on average 72% of the strength they have in a perfect lattice (Q = 0.716, spread 0.109), and the state lies 27 below our open entry. **Settling:** the first tenth of the samples lies 1.4 standard errors from the last half (Geweke z, limit 3). **Our own sampler** gave -13491.22 ± 0.09 (32,768 samples from 512 walkers, moves along the drift) for the same state without the two terms that drive random starts towards order.
 
 **A known flaw:** one number of the pair function of the last round, its value at zero distance, ran away in training to -310. No two electrons of the crystal come that close, so the energy at rest does not feel it, but random starts with close pairs settle more slowly because of it.
 
