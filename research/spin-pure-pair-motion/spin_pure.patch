@@ -1,0 +1,870 @@
+diff -ruN a/qmbl-heg2d-pair-motion/state.py b/qmbl-heg2d-pair-motion/state.py
+--- a/qmbl-heg2d-pair-motion/state.py	2026-12-25 03:13:38.180221261 +0000
++++ b/qmbl-heg2d-pair-motion/state.py	2026-12-25 03:13:38.184192480 +0000
+@@ -7,6 +7,8 @@
+ bounded amplitude per electron and scales the vector sums into the displacement, whose length is capped smoothly. Pair Jastrow, plane-wave Jastrow and
+ plane-wave backflow are added at the first stage. The contact slopes (1 for unlike, 1/3 for like spins, per bohr) sit in
+ one fixed pair term on the bare coordinates; every other function is even in r, so they are exact.
++With `pure` (N_up = N_dn, closed shells) the state has total spin 0: all functions are the same for like and unlike partners, nothing depends on the spin density, and the
++bracket holds only lifts by one law for all pairs (`cq` for opposite, `ce` = `cq` for equal spins, with exchange) and the spin forces `tp`, which act on pairs of total spin 1.
+ Lengths are in units of rs. build(instance) -> f(params, x) -> (sign, log|psi|)."""
+ 
+ import functools
+@@ -79,13 +81,15 @@
+ 
+ 
+ LAW_B, LAW_S, LAW_TOP = (0.3, 0.6, 1.2), (0.0, 0.25, 1.0, 4.0), 8.0  # units of rs
++TOUCH = 1.5, 2.4  # contact functions of the spin forces: exp(-r sqrt(rs) / TOUCH)
+ 
+ 
+ @functools.lru_cache
+-def law_table(nu, nd):
++def law_table(nu, nd, whole=False):
+     """All lifts of one electron by at most LAW_TOP from occupied waves k to empty waves K, for the law of the lifts: K, one of each pair of waves
+     related by inversion; a, k: positions of K and k; q: position of K - k or k - K among the transfers Q (one of each pair too), s: +1 or -1; d: K^2 - k^2.
+-    One such table for each spin, and the transfers Q common to both (integers: units of 2 pi / L)."""
++    One such table for each spin, and the transfers Q common to both (integers: units of 2 pi / L). whole: from every k to every K, so that two electrons can also
++    exchange their empty waves."""
+     m, _ = _grid(14)
+     m = m[np.argsort((m**2).sum(1), kind='stable')]
+     top = int(LAW_TOP * (nu + nd) / (4 * np.pi))  # (2 pi / L)^2 = 4 pi / n
+@@ -95,7 +99,7 @@
+         k = np.concatenate([m[:1], h, -h])  # in the order of 1, cos, sin
+         K = np.array([g for g in m[n:] if _half(g)])
+         d = (K**2).sum(1)[:, None] - (k**2).sum(1)
+-        a, i = np.nonzero(d <= top)
++        a, i = np.nonzero((K**2).sum(1)[:, None] - (k**2).sum(1).max() * np.ones(len(k)) <= top if whole else d <= top)
+         q = K[a] - k[i]
+         s = np.where((q[:, 0] > 0) | ((q[:, 0] == 0) & (q[:, 1] > 0)), 1, -1)
+         use, b = np.unique(a, return_inverse=True)
+@@ -115,12 +119,12 @@
+     return jnp.exp(1j * (K * 2 * jnp.pi / L) @ y.T) @ jnp.concatenate([inv[:1] + 0j, c - 1j * s, c + 1j * s]).T
+ 
+ 
+-def law(cq, Y, nup, ks):
++def law(cq, Y, nup, ks, whole=False):
+     """All lifts at once, with amplitudes cq[i, j] exp(-LAW_B[i] D - LAW_S[j] q^2) / area, D the lift energy and q the transfer (units of rs). The first
+     factor is a product over the two electrons, so for each q the sum is a product of two "past densities", one of each spin."""
+     n = Y.shape[0]
+     u = 4 * np.pi / n
+-    t, Q = law_table(nup, n - nup)
++    t, Q = law_table(nup, n - nup, whole)
+     past = []
+     for w, y, k in zip(t, (Y[:nup], Y[nup:]), ks):
+         r = lifted(y, k, w['K'], np.sqrt(np.pi * n))[w['a'], w['k']]
+@@ -130,6 +134,43 @@
+     return sum(jnp.sum(f * jnp.real(a * jnp.conj(b))) for f, a, b in zip(F, *past))
+ 
+ 
++@functools.lru_cache
++def like_table(nu, nd):
++    """For lifts of two electrons of equal spin by the law: for each spin the rows of law_table sorted into groups of one transfer (at: groups x places, on: 1 where a
++    row is, 0 where none is), and for each two rows of a group the shapes LAW_S of the direct transfer minus those of the transfer if the two electrons are exchanged,
++    half the sum of all four waves."""
++    m, _ = _grid(14)
++    m = m[np.argsort((m**2).sum(1), kind='stable')]
++    u, (t, Q), out = 4 * np.pi / (nu + nd), law_table(nu, nd, True), []
++    for n, w in zip((nu, nd), t):
++        h = np.array([g for g in m[:n] if _half(g)])
++        k = np.concatenate([m[:1], h, -h])
++        size = np.bincount(w['q'], minlength=len(Q))
++        order, start = np.argsort(w['q'], kind='stable'), np.cumsum(size) - size
++        at = np.zeros((len(Q), max(size)), int)
++        on = np.arange(max(size))[None] < size[:, None]
++        at[on] = order
++        mid = w['s'][:, None] * (w['K'][w['a']] + k[w['k']]) / 2
++        far = ((mid[at][:, :, None] + mid[at][:, None]) ** 2).sum(-1)
++        shape = np.exp(-u * np.multiply.outer((Q**2).sum(1), LAW_S))[:, None, None] - np.exp(-u * np.multiply.outer(far, LAW_S))
++        out.append((at, on.astype(float), shape))
++    return out
++
++
++def like_law(ce, Y, nup, ks):
++    """All lifts of two electrons of equal spin by the law of the opposite spins (numbers ce as cq there), with exchange: with the determinant's row ratios r the pair
++    (k -> K, l -> L) has r_Kk r_Ll - r_Kl r_Lk, and in the second product the law's transfer is that of the exchanged electrons."""
++    n = Y.shape[0]
++    t, _ = law_table(nup, n - nup, True)
++    out = 0.0
++    for w, (at, on, shape), y, k in zip(t, like_table(nup, n - nup), (Y[:nup], Y[nup:]), ks):
++        r = lifted(y, k, w['K'], np.sqrt(np.pi * n))[w['a'], w['k']]
++        g = np.exp(-4 * np.pi / n * np.multiply.outer(w['d'][at], LAW_B)) * on[..., None]
++        M = jnp.einsum('bs,qib,qjb,qijs->qij', ce, g, g, shape) / (np.pi * n)
++        out = out + sum(jnp.einsum('qi,qij,qj->', v, M, v) for v in (jnp.real(r)[at], (w['s'] * jnp.imag(r))[at]))
++    return out
++
++
+ def moving(lattice):
+     """two reciprocal vectors of a crystal with lattice vectors p1, p2 (rows, units of rs), and p1, p2 over 2 pi"""
+     (a, b), (c, d) = lattice
+@@ -203,7 +244,8 @@
+             B = env[..., None] * (t + 1 / t) * jnp.exp(-(c**2) / (2 * W_KNOT**2))
+             xi = 0.0
+             if l == 0:
+-                U = U - 0.5 * jnp.sum(cut * (ms * rs / 3 * CUSP_F[0] * jnp.exp(-r / CUSP_F[0]) + mo * rs * CUSP_F[1] * jnp.exp(-r / CUSP_F[1])))
++                alike, other = (0.0, offd) if 'pure' in p else (ms, mo)  # a state blind to the spin: the contact of opposite spins for all pairs, `tp` corrects it for equal spins
++                U = U - 0.5 * jnp.sum(cut * (alike * rs / 3 * CUSP_F[0] * jnp.exp(-r / CUSP_F[0]) + other * rs * CUSP_F[1] * jnp.exp(-r / CUSP_F[1])))
+                 ph = X @ G.T
+                 C, S = jnp.cos(ph), jnp.sin(ph)
+                 rc, rd = C.sum(0), S.sum(0)
+@@ -251,7 +293,8 @@
+             s, la = jnp.linalg.slogdet(jnp.concatenate([jnp.ones((Y.shape[0], 1)), jnp.cos(ph), jnp.sin(ph)], 1))
+             sign, logabs = sign * s, logabs + la
+         if 'f0' in p:
+-            q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0) + (law(p['cq'], X, nup, ks) if 'cq' in p else 0.0)
++            q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0) + (law(p['cq'], X, nup, ks, 'ce' in p) if 'cq' in p else 0.0)
++            q = q + (like_law(p['ce'], X, nup, ks) if 'ce' in p else 0.0) + (triplets(p, x.reshape(n, 2) / rs, X) if 'tp' in p else 0.0)
+             sign, logabs = sign * jnp.sign(q), logabs + jnp.log(jnp.abs(q))
+         return sign, logabs
+ 
+@@ -302,6 +345,20 @@
+         up, dn = lifted(Y[:nup], ks[0], t['K'][0], L), lifted(Y[nup:], ks[1], t['K'][1], L)
+         return 2 * jnp.sum(p['cl'][t['c']] * jnp.real(up[t['a'], t['k']] * dn[t['b'], t['l']]))  # 2: the inverted lift gives the complex conjugate
+ 
++    def triplets(p, x, Y):
++        # spin forces: sum over pairs of B(r) (1 - P) / 2, r the bare distance, P the exchange of the two electrons' moved places in the determinants, over the
++        # determinants: -1 for equal spins, so only pairs of total spin 1 feel B, two contact terms and radial functions. For N_up = N_dn
++        d = x[:, None] - x[None]
++        d = d - L * jax.lax.stop_gradient(jnp.round(d / L))
++        r2 = jnp.where(off, jnp.sum(d * d, -1), 1.0)
++        r = jnp.sqrt(r2)[..., None]
++        c = jnp.arange(p['tp'].size - 2) * H_KNOT
++        near, far = jnp.exp(-r * np.sqrt(rs) / np.array(TOUCH)), jnp.exp(-((r - c) ** 2) / (2 * W_KNOT**2)) + jnp.exp(-((r + c) ** 2) / (2 * W_KNOT**2))
++        B = (jnp.concatenate([near, far], -1) @ p['tp']) * jnp.maximum(1 - r2 / Lc**2, 0.0) ** 3
++        up, dn = [jnp.concatenate([jnp.ones((len(y), 1)), jnp.cos(y @ k.T), jnp.sin(y @ k.T)], 1) for y, k in ((Y[:nup], ks[0]), (Y[nup:], ks[1]))]
++        P = (dn @ jnp.linalg.inv(up)).T * (up @ jnp.linalg.inv(dn))
++        return jnp.sum(B * ms) / 2 + jnp.sum(B[:nup, nup:] * (1 - P)) / 2
++
+     def spin_zero(p, x):
+         # psi0 = (1 - c S^2) psi, c = p['spin0'], for N_up = N_dn: S^2 psi = N_up psi - sum over up i, down j of psi with i and j exchanged. c = 1/6 takes the part with total
+         # spin 2 out of psi. The terms go one bunch after the other, and derivatives don't keep their inner steps: (N / 2)^2 + 1 networks at once would need too much memory
+diff -ruN a/qmbl-heg2d-pair-motion/train/bracket.hpp b/qmbl-heg2d-pair-motion/train/bracket.hpp
+--- a/qmbl-heg2d-pair-motion/train/bracket.hpp	2026-12-25 03:13:38.196211506 +0000
++++ b/qmbl-heg2d-pair-motion/train/bracket.hpp	2026-12-25 03:13:38.204056807 +0000
+@@ -14,6 +14,8 @@
+   // law of all lifts: strength for each time and transfer, past densities (real and imaginary part) of either spin and their gradients
+   Rs Fl, past[2], dAr[2], dAi[2], Lr, Li;
+   vector<double> gY, gx, aF, aH;
++  Rs Ml[2];    // strengths of the lifts of equal spins
++  Ds rows_[2]; // the matrices of the determinants, for the spin forces
+   bool ready = false;
+ 
+   void prepare() {
+@@ -43,8 +45,14 @@
+     gY.resize(D), gx.resize(D), aF.resize(D), aH.resize(3 * n);
+     if (N.nb) {
+       const int r = N.nb * N.nq;
+-      vector<double> d = N.strength(p + N.cq);
+-      Fl.assign(d.begin(), d.end());
++      if (N.cross) {
++        vector<double> d = N.strength(p + N.cq);
++        Fl.assign(d.begin(), d.end());
++      }
++      for (int s = 0; s < 2 && N.like; s++) {
++        vector<double> d = N.alike(s, p + N.ce);
++        Ml[s].assign(d.begin(), d.end());
++      }
+       for (int s = 0; s < 2; s++) past[s].resize(2 * r), dAr[s].resize(r * sp[s].s2), dAi[s].resize(r * sp[s].s2);
+       Lr.resize(r * sp[1].s2), Li.resize(r * sp[1].s2);
+     }
+@@ -165,6 +173,7 @@
+           M[i * m + 1 + k] = cs[i * nk + k] = std::cos(f), M[i * m + 1 + nk + k] = sn[i * nk + k] = std::sin(f);
+         }
+       }
++      if (N.ntp) rows_[s] = M;
+       logpsi += inverse(M.data(), m, sign, piv);
+       Z[s].swap(M);
+       const Ds &Zs = Z[s];
+@@ -349,12 +358,127 @@
+         }
+       }
+     }
++    if (N.ntp) O += triplets(x, lap);
+     if (N.lifted()) O += lifts(lap);
+     for (int k = 0; k < D; k++) lap += gY[k] * LX[k], gO[k] = gx[k];
+     for (int k = 0; k < D; k++) axpy(DS, R(gY[k]), &J[k * DS], gO.data());
+     return O;
+   }
+ 
++  // lifts of two electrons of equal spin (wave.hpp): value; adds the derivatives over the lifts to Tr, Ti and what two gradients give to lap
++  double like_lifts(double &lap) {
++    double O = 0;
++    for (int s = 0; s < 2; s++) {
++      Spin &q = sp[s];
++      const int m = q.m, lo = q.lo, w = q.s2, nr = N.law[s].size() / 4;
++      Rs br(nr * w, R(0)), bi(nr * w, R(0)), yr(nr * w), yi(nr * w), g(2 * m * w, R(0));
++      vector<double> re(nr), im(nr);
++      for (int k = 0; k < nr; k++) {
++        const int *e = &N.law[s][4 * N.at[s][k]], a = e[0] * q.s1;
++        const R *er = &q.Er[e[1] * q.s1], *ei = &q.Ei[e[1] * q.s1], *r0 = &q.Rr[0][a], *i0 = &q.Ri[0][a], *r1 = &q.Rr[1][a], *i1 = &q.Ri[1][a], z = e[3];
++        R *u = &br[k * w], *v = &bi[k * w];
++        re[k] = q.Pr[a + e[1]], im[k] = e[3] * q.Pi[a + e[1]];
++#pragma GCC ivdep
++        for (int j = 0; j < m; j++) u[j] = r0[j] * er[j] - i0[j] * ei[j], v[j] = z * (r0[j] * ei[j] + i0[j] * er[j]), u[m + j] = r1[j] * er[j] - i1[j] * ei[j], v[m + j] = z * (r1[j] * ei[j] + i1[j] * er[j]);
++      }
++      for (int i = 0; i < m; i++)
++        for (int a = 0; a < 2; a++)
++          for (int j = 0; j < m; j++)
++            for (int b = 0; b < 2; b++) g[(a * m + i) * w + b * m + j] = G[(2 * (lo + i) + a) * DS + 2 * (lo + j) + b];
++      gemm(nr, 2 * m, br.data(), w, g.data(), w, yr.data(), w, w), gemm(nr, 2 * m, bi.data(), w, g.data(), w, yi.data(), w, w);
++      const R *F = Ml[s].data();
++      double r = 0;
++      for (int t = 0; t < N.nq; t++)
++        for (int a = N.gr[s][t]; a < N.gr[s][t + 1]; a++) {
++          const int *e = &N.law[s][4 * N.at[s][a]], c = e[0] * q.s1 + e[1];
++          double x = 0, y = 0;
++          for (int b = N.gr[s][t]; b < N.gr[s][t + 1]; b++, F++) x += *F * re[b], y += *F * im[b], r += *F * (dot(w, &yr[a * w], &br[b * w]) + dot(w, &yi[a * w], &bi[b * w]));
++          O += x * re[a] + y * im[a];
++          q.Tr[c] += 2 * x, q.Ti[c] -= 2 * e[3] * y;
++        }
++      lap += 2 * r;
++    }
++    return O;
++  }
++
++  // C += w A B, all m x m
++  static void add_product(int m, double w, const double *A, const double *B, double *C) {
++    for (int i = 0; i < m; i++)
++      for (int k = 0; k < m; k++) {
++        const double a = w * A[i * m + k], *b = B + k * m;
++        double *c = C + i * m;
++#pragma GCC ivdep
++        for (int j = 0; j < m; j++) c[j] += a * b[j];
++      }
++  }
++
++  // spin forces (wave.hpp): value; adds the radial gradient to gx, the one over the moved coordinates to gY, second derivatives to lap. Along each bare coordinate, with
++  // a, b the changes of the rows of either determinant over it: R' = a R - R b, Q' = b Q - Q a, and beyond the terms with second changes R'' = -2 R' b, Q'' = -2 Q' a
++  double triplets(const double *x, double &lap) {
++    const int m = N.nup, mm = m * m, nt = N.ntp - 2;
++    const double L = N.L, Lc = L / 2, *t = p + N.tp, kap[2] = {std::sqrt(N.rs) / 1.5, std::sqrt(N.rs) / 2.4};
++    Ds Rm(mm, 0.), Qm(mm, 0.), Ph(mm, 0.), dP(2 * mm, 0.), T(mm);
++    add_product(m, 1, rows_[0].data(), Z[1].data(), Rm.data()), add_product(m, 1, rows_[1].data(), Z[0].data(), Qm.data());
++    double O = 0;
++    for (int i = 0; i < n; i++)
++      for (int j = i + 1; j < n; j++) {
++        double d[2] = {(x[2 * i] - x[2 * j]) / N.rs, (x[2 * i + 1] - x[2 * j + 1]) / N.rs};
++        d[0] -= L * std::nearbyint(d[0] / L), d[1] -= L * std::nearbyint(d[1] / L);
++        double s = d[0] * d[0] + d[1] * d[1], r = std::sqrt(s), cu = 1 - s / (Lc * Lc), v = 0, v1 = 0, v2 = 0; // over s = r^2
++        if (cu <= 0) continue;
++        double c0 = cu * cu * cu, c1 = -3 * cu * cu / (Lc * Lc), c2 = 6 * cu / (Lc * Lc * Lc * Lc);
++        auto add = [&](double w, double g0, double g1, double g2) { v += w * g0 * c0, v1 += w * (g1 * c0 + g0 * c1), v2 += w * (g2 * c0 + 2 * g1 * c1 + g0 * c2); };
++        for (int a = 0; a < 2; a++) { double e = std::exp(-kap[a] * r); add(t[a], e, -kap[a] * e / (2 * r), kap[a] * e * (kap[a] + 1 / r) / (4 * s)); }
++        for (int k = 0; k < nt; k++) {
++          double u = r - .7 * k, w = r + .7 * k, a = std::exp(-.5 / .36 * u * u), b = std::exp(-.5 / .36 * w * w), g1 = (-u * a - w * b) / .36, g2 = ((u * u / .36 - 1) * a + (w * w / .36 - 1) * b) / .36;
++          add(t[2 + k], a + b, g1 / (2 * r), (g2 - g1 / r) / (4 * s));
++        }
++        double h = 1;
++        if (i < m && j >= m) {
++          const int e = i * m + j - m;
++          h = .5 * (1 - Qm[(j - m) * m + i] * Rm[e]), Ph[e] = -.5 * v, dP[e] = -v1 * d[0], dP[mm + e] = -v1 * d[1];
++        }
++        O += v * h, lap += 2 * h * (4 * s * v2 + 4 * v1);
++        for (int c = 0; c < 2; c++) gx[2 * i + c] += 2 * v1 * d[c] * h, gx[2 * j + c] -= 2 * v1 * d[c] * h;
++      }
++    for (int s = 0; s < 2; s++) {
++      const double *w0 = W[s].data(), *w1 = w0 + mm, *xx = X2[s].data(), *xy = xx + mm, *yy = xy + mm;
++      for (int l = 0; l < m; l++) {
++        const int e = 2 * (s * m + l);
++        const double gxx = G[e * DS + e], gxy = G[e * DS + e + 1], gyy = G[(e + 1) * DS + e + 1];
++        for (int k = 0; k < m; k++) {
++          double th = 0;
++          for (int j = 0; j < m; j++)
++            th += s ? (Ph[j * m + l] - Ph[j * m + k]) * Rm[j * m + l] * Qm[k * m + j] : (Ph[l * m + j] - Ph[k * m + j]) * Qm[j * m + l] * Rm[k * m + j];
++          const int o = l * m + k;
++          gY[e] += th * w0[o], gY[e + 1] += th * w1[o], lap += th * (gxx * xx[o] + 2 * gxy * xy[o] + gyy * yy[o]);
++        }
++      }
++    }
++    Ds a[2] = {Ds(mm), Ds(mm)}, R1(mm), Q1(mm), Rb(mm), Qa(mm);
++    for (int k = 0; k < D; k++) {
++      for (int s = 0; s < 2; s++)
++        for (int i = 0; i < m; i++) {
++          const double u = J[2 * (s * m + i) * DS + k], v = J[(2 * (s * m + i) + 1) * DS + k], *w0 = &W[s][i * m], *w1 = w0 + mm;
++          for (int j = 0; j < m; j++) a[s][i * m + j] = u * w0[j] + v * w1[j];
++        }
++      for (Ds *z : {&R1, &Q1, &Rb, &Qa}) std::fill(z->begin(), z->end(), 0.);
++      add_product(m, 1, a[0].data(), Rm.data(), R1.data()), add_product(m, -1, Rm.data(), a[1].data(), R1.data());
++      add_product(m, 1, a[1].data(), Qm.data(), Q1.data()), add_product(m, -1, Qm.data(), a[0].data(), Q1.data());
++      add_product(m, 1, R1.data(), a[1].data(), Rb.data()), add_product(m, 1, Q1.data(), a[0].data(), Qa.data());
++      double r = 0;
++      for (int i = 0; i < m; i++)
++        for (int j = 0; j < m; j++) r += Ph[i * m + j] * (Q1[j * m + i] * R1[i * m + j] - Qm[j * m + i] * Rb[i * m + j] - Rm[i * m + j] * Qa[j * m + i]);
++      const int e = k / 2, c = k % 2;
++      for (int j = 0; j < m; j++) { // the radial part changes as well
++        const int i = e < m ? e : j, l = e < m ? j : e - m;
++        r += (e < m ? 1 : -1) * dP[c * mm + i * m + l] * (Q1[l * m + i] * Rm[i * m + l] + Qm[l * m + i] * R1[i * m + l]);
++      }
++      lap += 2 * r;
++    }
++    return O;
++  }
++
+   // lifts of two electrons: value; adds the gradient over the moved coordinates to gY and second derivatives contracted with G to lap
+   double lifts(double &lap) {
+     const double g_ = 2 * M_PI / N.L;
+@@ -425,7 +549,8 @@
+       }
+       O += t * sum;
+     }
+-    if (N.nb) { // all lifts by the law: products of two past densities
++    if (N.like) O += like_lifts(lap);
++    if (N.cross) { // all lifts by the law: products of two past densities
+       const int nb = N.nb, nq = N.nq;
+       for (int s = 0; s < 2; s++) {
+         Spin &q = sp[s];
+@@ -503,7 +628,7 @@
+     gemm(np_, 2 * nu, Qr.data(), u.s2, T1.data(), d.s2, Yr.data(), d.s2, d.s2), gemm(np_, 2 * nu, Qi.data(), u.s2, T1.data(), d.s2, Yi.data(), d.s2, d.s2);
+     double r = 0;
+     for (int e = 0; e < np_; e++) r += dot(d.s2, &Yr[e * d.s2], &d.Br[e * d.s2]) - dot(d.s2, &Yi[e * d.s2], &d.Bi[e * d.s2]);
+-    if (N.nb) {
++    if (N.cross) {
+       const int no = N.nb * N.nq;
+       gemm(no, 2 * nu, dAr[0].data(), u.s2, T1.data(), d.s2, Lr.data(), d.s2, d.s2), gemm(no, 2 * nu, dAi[0].data(), u.s2, T1.data(), d.s2, Li.data(), d.s2, d.s2);
+       for (int o = 0; o < no; o++) r += Fl[o] * (dot(d.s2, &Lr[o * d.s2], &dAr[1][o * d.s2]) + dot(d.s2, &Li[o * d.s2], &dAi[1][o * d.s2]));
+diff -ruN a/qmbl-heg2d-pair-motion/train/energy.hpp b/qmbl-heg2d-pair-motion/train/energy.hpp
+--- a/qmbl-heg2d-pair-motion/train/energy.hpp	2026-12-25 03:13:38.212127624 +0000
++++ b/qmbl-heg2d-pair-motion/train/energy.hpp	2026-12-25 03:13:38.213344647 +0000
+@@ -223,7 +223,8 @@
+               axpy(CS, w0[k], wk, b0), axpy(CS, w1[k], wk, b1), axpy(CS, w2[k], wk, b2);
+             }
+             if (l == 0) {
+-              R e = -ga[c] * Fc[c] * std::exp(-r / Fc[c]), e1 = -e / Fc[c], e2 = e / (Fc[c] * Fc[c]);
++              const int o = c ? 1 : N.blind;
++              R e = -ga[o] * Fc[o] * std::exp(-r / Fc[o]), e1 = -e / Fc[o], e2 = e / (Fc[o] * Fc[o]);
+               R q0 = e * c0 * R(.5), q1 = (e1 * c0 + e * c1) * ir * R(.5), q2 = (e2 * c0 + 2 * e1 * c1 + e * c2) * R(.5);
+               b0[As] += q0, b1[As] += q1, b2[As] += (q2 - q1) * ir2;
+             }
+diff -ruN a/qmbl-heg2d-pair-motion/train/engine.cpp b/qmbl-heg2d-pair-motion/train/engine.cpp
+--- a/qmbl-heg2d-pair-motion/train/engine.cpp	2026-12-25 03:13:38.220100037 +0000
++++ b/qmbl-heg2d-pair-motion/train/engine.cpp	2026-12-25 03:13:38.221315396 +0000
+@@ -32,12 +32,22 @@
+   return N;
+ }
+ // the law of all lifts: nr[s] lifts of one electron (4 integers each, both spins one after the other), weights (nb each), shapes (ns x nq)
+-void net_law(Net *N, int nb, int ns, int nq, const int *nr, const int *e, const double *w, const double *lq) {
+-  N->nb = nb, N->ns = ns, N->nq = nq;
++// cross: between opposite spins; at, gr, sh: between equal spins too (wave.hpp), or null
++void net_law(Net *N, int nb, int ns, int nq, const int *nr, const int *e, const double *w, const double *lq, int cross, const int *at, const int *gr, const double *sh) {
++  N->nb = nb, N->ns = ns, N->nq = nq, N->cross = cross, N->like = at;
++  for (int s = 0; s < 2 && at; at += nr[s], gr += nq + 1, s++) {
++    long size = 0;
++    for (int q = 0; q < nq; q++) size += long(gr[q + 1] - gr[q]) * (gr[q + 1] - gr[q]) * ns;
++    N->at[s].assign(at, at + nr[s]), N->gr[s].assign(gr, gr + nq + 1), N->sh[s].assign(sh, sh + size), sh += size;
++  }
+   for (int s = 0; s < 2; e += 4 * nr[s], w += nb * nr[s], s++) N->law[s].assign(e, e + 4 * nr[s]), N->lw[s].assign(w, w + nb * nr[s]);
+   N->lq.assign(lq, lq + ns * nq);
+   N->layout();
+ }
++// spin forces with so many numbers (two contact terms, then radial functions)
++void net_triplets(Net *N, int count) { N->ntp = count, N->layout(); }
++// one contact term for all pairs
++void net_pure(Net *N) { N->blind = 1; }
+ // a crystal: ns sites for either spin (per rs) one after the other, orbitals made from them (ns x no each; no = 0: one per site), ne waves for electrons more
+ // than sites (wave vector and phase), and for a lattice that moves with the electrons two reciprocal vectors, the lattice vectors dual to them over 2 pi, and
+ // the weights of the down spins in the density waves
+diff -ruN a/qmbl-heg2d-pair-motion/train/engine.py b/qmbl-heg2d-pair-motion/train/engine.py
+--- a/qmbl-heg2d-pair-motion/train/engine.py	2026-12-25 03:13:38.224420967 +0000
++++ b/qmbl-heg2d-pair-motion/train/engine.py	2026-12-25 03:13:38.228211505 +0000
+@@ -9,7 +9,7 @@
+ from scipy.special import erfc
+ 
+ from model import closed_shell, lift_table, shells
+-from state import LAW_B, LAW_S, law_table, moving
++from state import LAW_B, LAW_S, law_table, like_table, moving
+ 
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ SRC = [os.path.join(HERE, f) for f in ('engine.cpp', 'wave.hpp', 'energy.hpp', 'bracket.hpp')]
+@@ -58,6 +58,8 @@
+             + (['f0', 'f2', 'e0', 'e2'] if s.pair else [])
+             + (['cl'] if s.ncl else [])
+             + (['cq'] if 'cq' in p else [])
++            + (['ce'] if 'ce' in p else [])
++            + (['tp'] if 'tp' in p else [])
+             + (['gk'] if 'gk' in p else [])
+         )
+         for l in range(c.layers):
+@@ -69,8 +71,8 @@
+             K = [np.ascontiguousarray(v, np.int32) for v in t['K']]
+             mem = np.ascontiguousarray(np.stack([t[k][o] for k in 'akbl'], 1), np.int32)
+             first = np.ascontiguousarray(np.searchsorted(t['c'][o], np.arange(s.ncl + 1)), np.int32)
+-        if 'cq' in p:  # the law of all lifts brings more empty waves
+-            law, Q = law_table(c.nup, c.n - c.nup)
++        if 'cq' in p or 'ce' in p:  # the law of all lifts brings more empty waves
++            law, Q = law_table(c.nup, c.n - c.nup, 'ce' in p)
+             both = [np.unique(np.concatenate([a, w['K']]), axis=0, return_inverse=True) for a, w in zip(K, law)]
+             old = [i.ravel()[: len(a)] for a, (_, i) in zip(K, both)]
+             new = [i.ravel()[len(a) :][w['a']] for a, (_, i), w in zip(K, both, law)]
+@@ -82,13 +84,25 @@
+         s.keep = [dims, np.ascontiguousarray(G, float), np.ascontiguousarray(gi, np.int32), *occ, *K, mem, first]
+         k = [ptr(a) for a in s.keep]
+         s.net = C.c_void_p(s.lib.net_new(k[0], C.c_double(L), C.c_double(c.rs), k[1], k[2], k[3], k[4], len(K[0]), k[5], len(K[1]), k[6], len(mem), k[7], k[8]))
+-        if 'cq' in p:
++        if 'cq' in p or 'ce' in p:
+             u = 4 * np.pi / c.n
+             e = np.ascontiguousarray(np.concatenate([np.stack([a, w['k'], w['q'], w['s']], 1) for a, w in zip(new, law)]), np.int32)
+             w = np.ascontiguousarray(np.exp(-u * np.outer(np.concatenate([w['d'] for w in law]), LAW_B)))
+             lq = np.ascontiguousarray(np.exp(-u * np.outer(LAW_S, (Q**2).sum(1))) * 2 / (np.pi * c.n))
+             nr = np.array([len(a) for a in new], np.int32)
+-            s.lib.net_law(s.net, len(LAW_B), len(LAW_S), len(Q), ptr(nr), ptr(e), ptr(w), ptr(lq))
++            like = [None] * 3
++            if 'ce' in p:
++                t = like_table(c.nup, c.n - c.nup)
++                size = [on.astype(bool).sum(1) for _, on, _ in t]
++                like[0] = np.ascontiguousarray(np.concatenate([at[on > 0] for at, on, _ in t]), np.int32)
++                like[1] = np.ascontiguousarray(np.concatenate([np.concatenate([[0], np.cumsum(m)]) for m in size]), np.int32)
++                like[2] = np.concatenate([x[q, :m, :m].ravel() for (_, _, x), k in zip(t, size) for q, m in enumerate(k)]) / (np.pi * c.n)
++            s.lib.net_law(s.net, len(LAW_B), len(LAW_S), len(Q), ptr(nr), ptr(e), ptr(w), ptr(lq), 'cq' in p, *[a if a is None else ptr(a) for a in like])
++        if 'pure' in p:
++            s.lib.net_pure(s.net)
++        if 'tp' in p:
++            assert 2 * c.nup == c.n
++            s.lib.net_triplets(s.net, np.size(p['tp']))
+         if 'gk' in p:
+             z = np.asarray(p['site']).reshape(-1, np.shape(p['site'])[-2], 2)
+             move = (*moving(p['lattice']), p.get('wave_down', np.ones(2))) if 'lattice' in p else ()
+diff -ruN a/qmbl-heg2d-pair-motion/train/export.py b/qmbl-heg2d-pair-motion/train/export.py
+--- a/qmbl-heg2d-pair-motion/train/export.py	2026-12-25 03:13:38.235679376 +0000
++++ b/qmbl-heg2d-pair-motion/train/export.py	2026-12-25 03:13:38.240211504 +0000
+@@ -15,7 +15,7 @@
+ f = state.build(json.load(open(__import__('os').environ['INST'])))
+ x = jnp.asarray(s['x'][:16])
+ a = f(p, x)
+-if 'gk' in p:  # a crystal, which only the compiled engine knows
++if 'gk' in p or 'ce' in p or 'tp' in p:  # what only the compiled engine knows
+     b = Engine(c, p, 'double').run(p, x, 0)[1::-1]
+ else:
+     m = Model(c)
+diff -ruN a/qmbl-heg2d-pair-motion/train/newton.py b/qmbl-heg2d-pair-motion/train/newton.py
+--- a/qmbl-heg2d-pair-motion/train/newton.py	2026-12-25 03:13:38.248036721 +0000
++++ b/qmbl-heg2d-pair-motion/train/newton.py	2026-12-25 03:13:38.297069570 +0000
+@@ -24,7 +24,7 @@
+     ap.add_argument('--memory', type=float, default=0.95, help='memory of the overlaps and curvatures')
+     ap.add_argument('--warm', type=int, default=10, help='batches before the first step')
+     ap.add_argument('--soft', type=float, default=0.25, help='lowest excitation energy believed, in units of the lowest kinetic energy of a wave')
+-    ap.add_argument('--damp', type=float, default=1e-3, help='a step that must be cut again and again means that directions which hardly change psi get large numbers: start with 0.03 then')
++    ap.add_argument('--damp', type=float, default=1e-3)
+     ap.add_argument(
+         '--adapt', type=float, default=0.0, help='above 0: --damp is only the start. It doubles when a step had to be cut because log|psi| did not follow the linear model, and shrinks by this share otherwise, down to 1e-3'
+     )
+@@ -33,9 +33,7 @@
+         '--guide', type=float, default=1.0, help='samples |psi|^2 (1 + guide |grad ln|psi||^2 / its median) and weights back: O and E_L diverge at the zeros'
+     )
+     ap.add_argument('--fast', type=float, default=0.15, help='weight of the curvature from a move of a hundredth of the time, added to that of a full move')
+-    ap.add_argument(
+-        '--window', type=float, default=0.0, help='0: energies count up to 5 mean deviations from the median, and walkers far off get a high energy, so that they leave false pockets. Else energies count up to this many median deviations on both sides (50 for a start that is wrong where two electrons are close: the first rule hides that and makes it worse)'
+-    )
++    ap.add_argument('--window', type=float, default=0.0, help='0: energies count up to 5 mean deviations from the median, and walkers far off get a high energy, so that they leave false pockets. Else energies count up to this many median deviations, whatever the side: for states that are wrong where two electrons are close (50), which the first rule makes worse')
+     ap.add_argument('--tame', type=float, default=0.0, help='samples whose derivatives are together this many times larger than typical (4) are scaled down to it, 0: none')
+     ap.add_argument('--fromavg', type=int, default=1)
+     ap.add_argument('--burn', type=int, default=60)
+@@ -50,7 +48,36 @@
+     keys = [str(k) for k in s['keys']]
+     if a.fromavg and not go_on:
+         p = unflat(s['avg'], p, keys)
+-    E, P, N, box = Engine(c, p), flat(p, keys).size, a.nw, c.L * c.rs
++    E, N, box = Engine(c, p), a.nw, c.L * c.rs
++    if 'pure' in p:  # total spin 0: like and unlike partners share their numbers (first axis), so do the lifts of equal and opposite spins; no other terms know the spin
++        whole, twins = keys, lambda k: p[k].ndim > 1 and p[k].shape[0] == 2 and k[:2] in ('u', 'u1', 'u2', 'ws', 'wv', 'wt', 'et')
++        keys = [k for k in keys if k not in ('ce', 'f0', 'f2', 'e0', 'e2')]
++        flat = lambda p, keys: np.concatenate([np.ravel(p[k][1] if twins(k) else p[k]) for k in keys])
++
++        def unflat(v, p, keys):
++            q, o = dict(p), 0
++            for k in keys:
++                shape = p[k].shape[1:] if twins(k) else p[k].shape
++                m = int(np.prod(shape))
++                b = np.asarray(v[o : o + m]).reshape(shape)
++                q[k] = np.stack([b, b]) if twins(k) else b
++                o += m
++            return q | {'ce': q['cq']}
++
++        full = lambda v: np.concatenate([np.ravel(unflat(v, p, keys)[k]) for k in whole])
++        small = lambda v: flat({k: b for k, b in zip(whole, [np.reshape(b, np.shape(p[k])) for k, b in zip(whole, np.split(v, np.cumsum([np.size(p[k]) for k in whole])[:-1]))])}, keys)
++        order, twin = [], []
++        for k in keys:
++            i, j = E.where[k]
++            m = (j - i) // 2 if twins(k) else j - i
++            order.append(np.arange(j - m, j))
++            twin.append(np.arange(i, i + m) if twins(k) else np.arange(*E.where['ce']) if k == 'cq' else np.full(m, -1))
++        order, twin = np.concatenate(order), np.concatenate(twin)
++    else:
++        whole, full, small = keys, lambda v: v, lambda v: v
++        order = np.concatenate([np.arange(*E.where[k]) for k in keys])
++        twin = np.full(len(order), -1)
++    P = flat(p, keys).size
+     cap2, unit = 25 * (5 / c.rs) ** 1.55, (2 * np.pi / c.L) ** 2 / (2 * c.rs**2)
+     rng = np.random.default_rng([a.seed, int(s['it']) if go_on else 0])
+     x, mc = s['x'], float(s['mc'])
+@@ -60,14 +87,13 @@
+     S, D, F, W = np.zeros((P, P), np.float32), np.zeros((P, P), np.float32), np.zeros(P), [0.0, 0.0]
+     gain, it0, avg, navg = 0.0, 0, flat(p, keys), 0
+     if go_on:
+-        F, gain, it0, avg, navg = s['F'], float(s['gain']), int(s['it']), s['avg'], int(s['navg'])
+-
+-    order = np.concatenate([np.arange(*E.where[k]) for k in keys])
++        F, gain, it0, avg, navg = s['F'], float(s['gain']), int(s['it']), small(s['avg']), int(s['navg'])
+ 
+     def numbers(x):
+         """derivatives of log|psi| over the numbers, and the weight that undoes the guide. A walker where they overflow (a tight cluster, or right on a zero) counts nothing"""
+         o = E.run(p, x, 2)
+         O, w = o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
++        O[:, twin >= 0] += o[3][:, twin[twin >= 0]]
+         off = ~(np.isfinite(O).all(1) & np.isfinite(w))
+         if off.any():
+             O[off], w[off] = 0, 0
+@@ -89,11 +115,13 @@
+         l, sg = E.run(p, y.reshape(-1, 2 * c.n), 0)[:2]
+         return nd - c.nup * w @ (np.exp(l.reshape(N, nd) - l0[:, None]) * sg.reshape(N, nd) * s0[:, None]).sum(1) / w.sum()
+ 
+-    def tame(b):
+-        if not a.tame:
+-            return b
+-        r = np.sqrt((b**2 / ((b**2).mean(0) + 1e-30)).mean(1))
+-        return b * np.minimum(1, a.tame * np.median(r[r > 0]) / np.maximum(r, 1e-30))[:, None].astype(np.float32)
++    def tame(a):
++        if not a_tame:
++            return a
++        r = np.sqrt((a**2 / ((a**2).mean(0) + 1e-30)).mean(1))
++        return a * np.minimum(1, a_tame * np.median(r[r > 0]) / np.maximum(r, 1e-30))[:, None].astype(np.float32)
++
++    a_tame = a.tame
+ 
+     def batch():
+         """force, overlaps and curvatures from fresh samples; the walkers end one move further"""
+@@ -126,7 +154,7 @@
+         m = w * ok / (w * ok).sum()
+         E0 = m @ e
+         err = np.sqrt((m**2) @ (e - E0) ** 2)
+-        if a.window:  # the mean of all walkers, only cut at the window
++        if a.window:  # print the mean of all walkers, only cut at the window
+             E0 = w @ ec / w.sum()
+             err = np.sqrt((w**2) @ (ec - E0) ** 2) / w.sum()
+         return ac, E0, np.sqrt(m @ (e - m @ e) ** 2), err, ok, g.astype(float), O, x0, w
+@@ -141,8 +169,8 @@
+             key=np.asarray(jax.random.PRNGKey(it)),
+             prev=np.zeros(P),
+             mc=mc,
+-            avg=avg,
+-            keys=np.array(keys),
++            avg=full(avg),
++            keys=np.array(whole),
+             F=F,
+             gain=gain,
+             navg=navg,
+diff -ruN a/qmbl-heg2d-pair-motion/train/pure.py b/qmbl-heg2d-pair-motion/train/pure.py
+--- a/qmbl-heg2d-pair-motion/train/pure.py	1970-01-01 00:00:00.000000000 +0000
++++ b/qmbl-heg2d-pair-motion/train/pure.py	2026-12-25 03:13:38.252211504 +0000
+@@ -0,0 +1,43 @@
++"""python pure.py TRAINING.npz OUT.npz [law from another TRAINING.npz] : a liquid with N_up = N_dn as a start of total spin 0 (`pure` of ../state.py): the pair function of opposite spins for all pairs, the other
++functions the mean of like and unlike, one law for the lifts of all pairs, and spin forces that give back the difference of the two pair functions in pairs of total spin 1.
++Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
++
++import json
++import sys
++
++from vmc import *
++
++s = dict(np.load(sys.argv[1], allow_pickle=True))
++c = make_cfg(**json.loads(str(s['cfg'])))
++p = {k[2:]: np.asarray(v, float) for k, v in s.items() if k.startswith('p_')}
++p = unflat(s['avg'], p, [str(k) for k in s['keys']])
++law = p['cq'] if 'cq' in p else np.zeros((3, 4))
++if len(sys.argv) > 3:
++    t = dict(np.load(sys.argv[3], allow_pickle=True))
++    law = unflat(t['avg'], {k[2:]: np.asarray(v, float) for k, v in t.items() if k.startswith('p_')}, [str(k) for k in t['keys']])['cq']
++elif not law.any():
++    law[1, 0], law[1, 2] = -6.0, 6.6
++K, Lc, F = p['u'].shape[1], c.L / 2, (2.4 / c.rs**0.5, 1.5 / c.rs**0.5)
++r = np.linspace(0.05, Lc - 0.05, 400)
++B = np.exp(-((r[:, None] - 0.7 * np.arange(K)) ** 2) / 0.72) + np.exp(-((r[:, None] + 0.7 * np.arange(K)) ** 2) / 0.72)
++near = np.exp(-r[:, None] * c.rs**0.5 / np.array([1.5, 2.4]))
++cut = (1 - (r / Lc) ** 2) ** 3
++pair = [cut * (B @ p['u'][k] - (c.rs / 3, c.rs)[k] * F[k] * np.exp(-r / F[k])) for k in (0, 1)]
++q = {k: v for k, v in p.items() if k not in ('sw', 'swb', 'cl', 'cq')}
++for k, v in p.items():
++    if v.ndim > 1 and v.shape[0] == 2 and k[:2] in ('u', 'u1', 'u2', 'ws', 'wv', 'wt', 'et'):
++        m = v[1] if k[0] == 'u' and k != 'uh' else v.mean(0)
++        q[k] = np.stack([m, m])
++A, b = np.concatenate([near, B], 1) * cut[:, None], np.expm1(np.clip(pair[0] - pair[1], -3, 1.5))
++w = np.sqrt(r) * np.minimum(1, (r / 0.8) ** 2)
++w = np.concatenate([w[:, None] * A, 0.02 * np.eye(K + 2)]), np.concatenate([w * b, np.zeros(K + 2)])
++q |= {k: np.zeros(K) for k in ('f0', 'f2', 'e0', 'e2')} | {'cq': law, 'ce': law, 'tp': np.linalg.lstsq(*w, rcond=None)[0], 'pure': np.array(1.0)}
++E = Engine(c, q)
++keys = [k for k in E.names]
++rng, x, mc = np.random.default_rng(1), s['x'], float(s['mc'])
++for i in range(12):
++    x, ac = E.sample(q, x, mc, 20, 25 * (5 / c.rs) ** 1.55, rng.integers(2**62))
++    mc *= np.exp(1.5 * (ac - 0.65))
++e = E.energy(q, x)[0] / c.n * 1e6
++print('%d numbers; energy median %.1f, mean of the middle 99%% %.1f, spread %.1f, acceptance %.2f; spin forces' % (E.size, np.median(e), np.sort(e)[len(e) // 200 : -len(e) // 200].mean(), np.percentile(e, 84) - np.median(e), ac), np.round(q['tp'], 2))
++np.savez(sys.argv[2], cfg=s['cfg'], x=x, it=0, key=s['key'], prev=np.zeros(1), mc=mc, avg=flat(q, keys), keys=np.array(keys), **{'p_' + k: v for k, v in q.items()})
+diff -ruN a/qmbl-heg2d-pair-motion/train/test_terms.py b/qmbl-heg2d-pair-motion/train/test_terms.py
+--- a/qmbl-heg2d-pair-motion/train/test_terms.py	1970-01-01 00:00:00.000000000 +0000
++++ b/qmbl-heg2d-pair-motion/train/test_terms.py	2026-12-25 03:13:38.264215262 +0000
+@@ -0,0 +1,56 @@
++"""python test_terms.py TRAINING.npz : lifts of equal spins and spin forces (ce, tp) with random numbers: the compiled engine against automatic differentiation of ../state.py in double precision, and the total spin:
++with functions blind to the spin, lifts by one law for all pairs and any spin forces the state has total spin 0. Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
++
++import json
++import sys
++
++import jax
++import jax.numpy as jnp
++import numpy as np
++
++from engine import Engine
++from model import make_cfg
++import state
++
++s = dict(np.load(sys.argv[1], allow_pickle=True))
++c = make_cfg(**json.loads(str(s['cfg'])))
++p = {k[2:]: np.asarray(v, float) for k, v in s.items() if k.startswith('p_')}
++rng = np.random.default_rng(3)
++f = state.build(dict(params=dict(N_up=c.nup, N_dn=c.n - c.nup, rs=c.rs)))
++law = -6 / (np.pi) * np.array([[1.0, 0, -1.1, 0], [0.5, 0.1, 0, 0], [0, 0, 0.3, 0.2]]) * 0.3
++
++
++def check(name, p, x, laplacian):
++    jp = {k: jnp.asarray(v) for k, v in p.items()}
++    one = lambda q, y: f(q, y[None])[1][0]
++    la, sg = np.asarray(f(jp, x)[1]), np.asarray(f(jp, x)[0])
++    g = np.asarray(jax.vmap(lambda y: jax.grad(one, 1)(jp, y))(x))
++    o = jax.vmap(lambda y: jax.grad(one)(jp, y))(x)
++    for real in ('double', 'float'):
++        E = Engine(c, p, real)
++        l2, s2, g2, _ = E.run(p, x, 2)
++        bad = {k: abs(np.asarray(o[k]).reshape(len(x), -1) - E.numbers(p, x, [k])).max() / max(abs(np.asarray(o[k])).max(), 1e-12) for k in E.names}
++        worst = sorted(bad, key=bad.get)[-1]
++        print(name, real, 'value %.1e sign %s gradient %.1e' % (abs(l2 - la).max(), (sg == s2).all(), abs(g - g2).max() / abs(g).max()), 'numbers', {k: float('%.1e' % bad[k]) for k in dict.fromkeys([k for k in ('cl', 'cq', 'ce', 'tp') if k in bad] + [worst])}, end=' ')
++        if laplacian:
++            y = x[:laplacian]
++            H = np.asarray(jax.lax.map(lambda v: jnp.trace(jax.hessian(one, 1)(jp, v)), jnp.asarray(y)))
++            e = E.energy(p, y)
++            print('Laplacian %.1e of %.3f' % (abs(e[3] + H / 2).max(), abs(H / 2).max()), 'log|psi| %.1e' % abs(e[1] - la[:laplacian]).max(), end=' ')
++        print(flush=True)
++
++
++x = s['x'][:8]
++if 'pure' in p:
++    check('total spin 0', p, x, 2)
++    E, (i, j) = Engine(c, p, 'double'), [v.ravel() for v in np.meshgrid(np.arange(c.nup), np.arange(c.nup, c.n), indexing='ij')]
++    order = np.tile(np.arange(c.n), (1 + len(i), 1))
++    k = 1 + np.arange(len(i))
++    order[k, i], order[k, j] = j, i
++    l, sg = [v.reshape(len(x), -1) for v in E.run(p, x.reshape(-1, c.n, 2)[:, order].reshape(-1, 2 * c.n), 0)[:2]]
++    print('S^2 psi / psi', np.round(c.nup - (sg[:, 1:] * sg[:, :1] * np.exp(l[:, 1:] - l[:, :1])).sum(1), 13))
++else:
++    terms = dict(ce=law + 0.1 * rng.standard_normal((3, 4)), tp=0.05 * rng.standard_normal(12))
++    check('ce', p | {'ce': terms['ce']}, x, 2)
++    check('tp', p | {'tp': terms['tp']}, x, 2)
++    check('both, all spins by the law', p | terms | {'cq': law}, x, 2)
+diff -ruN a/qmbl-heg2d-pair-motion/train/wave.hpp b/qmbl-heg2d-pair-motion/train/wave.hpp
+--- a/qmbl-heg2d-pair-motion/train/wave.hpp	2026-12-25 03:13:38.189335540 +0000
++++ b/qmbl-heg2d-pair-motion/train/wave.hpp	2026-12-25 03:13:38.192135873 +0000
+@@ -65,6 +65,26 @@
+   // law of all lifts (state.py): for each spin the lifts of one electron (empty wave, occupied wave, transfer, sign) and their weights at nb times;
+   // lq: the ns shapes at the nq transfers
+   int nb = 0, ns = 0, nq = 0, cq = 0;
++  // the law for opposite spins (numbers cq) and for equal spins (ce): there the rows of either spin sorted by transfer (at, first ones gr) and for each two rows of a
++  // transfer the ns shapes minus those of the exchanged electrons, over the area (sh)
++  bool cross = false, like = false;
++  int blind = 0; // contact term of two equal spins: 0 their own, 1 that of opposite spins (state of total spin 0)
++  int ce = 0, tp = 0, ntp = 0; // tp: numbers of the spin forces, two contact terms and radial functions
++  vector<int> at[2], gr[2];
++  vector<double> sh[2];
++  vector<double> alike(int s, const double *c) const { // strength for each two rows of a transfer, one transfer after the other
++    vector<double> F;
++    const double *x = sh[s].data();
++    for (int q = 0; q < nq; q++)
++      for (int a = gr[s][q]; a < gr[s][q + 1]; a++)
++        for (int b = gr[s][q]; b < gr[s][q + 1]; b++, x += ns) {
++          double v = 0;
++          for (int t = 0; t < nb; t++)
++            for (int j = 0; j < ns; j++) v += c[t * ns + j] * lw[s][at[s][a] * nb + t] * lw[s][at[s][b] * nb + t] * x[j];
++          F.push_back(v);
++        }
++    return F;
++  }
+   vector<int> law[2];
+   vector<double> lw[2], lq;
+   // crystal (state.py): sites of either spin and three numbers gk for the shape of the orbitals around them. mix (sites x orbitals): orbitals made from
+@@ -86,7 +106,7 @@
+     auto take = [&](int m) { o += m; return o - m; };
+     int u0 = take(2 * K);
+     pw = take(npw), pwb = take(npw), sw = spin ? take(npw) : 0, swb = spin ? take(npw) : 0;
+-    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = nb ? take(nb * ns) : 0, gk = crystal() ? take(3) : 0;
++    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = cross ? take(nb * ns) : 0, ce = like ? take(nb * ns) : 0, tp = take(ntp), gk = crystal() ? take(3) : 0;
+     la.resize(nl);
+     for (int l = 0; l < nl; l++) {
+       Layer &q = la[l];
+@@ -137,8 +157,9 @@
+   int n, K, m[2];
+   Radial R;
+   Vs X, S, Vxy, T, z, h, y, g, t1, t2, e, C, Sn, bX, bh, bhp, bS, gx, gp, M[2], A[2], W[2], W2[2], F, Hs, bF, bH, P[2], bP[2], f[2], Rk[2], Qk[2], px, py;
+-  Vs past[2];
+-  vector<Re> Fl, lw[2];
++  Vs past[2], Th[2], Rx, Qx, Ph;
++  vector<Re> Fl, lw[2], Ml[2];
++  bool numbers = false;
+   V la, sg, rc[64], rs_[64], rz[64], rw[64], bracket;
+   explicit Wave(const Net &N) : N(N), n(N.n), K(N.K) {
+     m[0] = N.nup, m[1] = n - N.nup;
+@@ -157,8 +178,14 @@
+     }
+     px.resize(2 * 14 * n), py.resize(2 * 14 * n);
+     if (N.nb) {
+-      vector<double> d = N.strength(vector<double>(N.p.begin() + N.cq, N.p.begin() + N.cq + N.nb * N.ns).data());
+-      Fl.assign(d.begin(), d.end());
++      if (N.cross) {
++        vector<double> d = N.strength(vector<double>(N.p.begin() + N.cq, N.p.begin() + N.cq + N.nb * N.ns).data());
++        Fl.assign(d.begin(), d.end());
++      }
++      for (int s = 0; s < 2 && N.like; s++) {
++        vector<double> d = N.alike(s, vector<double>(N.p.begin() + N.ce, N.p.begin() + N.ce + N.nb * N.ns).data());
++        Ml[s].assign(d.begin(), d.end());
++      }
+       for (int s = 0; s < 2; s++) lw[s].assign(N.lw[s].begin(), N.lw[s].end()), past[s].resize(2 * N.nb * N.nq);
+     }
+   }
+@@ -200,7 +227,7 @@
+           dx -= L * Round(dx / L), dy -= L * Round(dy / L);
+           V r2 = dx * dx + dy * dy, r = Sqrt(r2), a = dx * dx - dy * dy, b = 2 * dx * dy;
+           R.at(r2, r, Lc), R.values(B);
+-          if (!l) U -= ga[c] * Fc[c] * R.c0 * Exp(-r / Fc[c]);
++          if (!l) { const int o = c ? 1 : N.blind; U -= ga[o] * Fc[o] * R.c0 * Exp(-r / Fc[o]); }
+           V *u = si + c * 5 * K, *v = sums(l, j) + c * 5 * K;
+           for (int k = 0; k < K; k++) {
+             V t = B[k], tx = t * dx, ty = t * dy, ta = t * a, tb = t * b;
+@@ -386,6 +413,69 @@
+     }
+   }
+ 
++  // lifts of two electrons of equal spin: a quadratic form of the lifts with one transfer. Adds to O, the gradient over the lifts to bP
++  void like_lifts(V &O, bool grad) {
++    const int nb = N.nb, ns = N.ns;
++    Vs re, im, u, v;
++    for (int s = 0; s < 2; s++) {
++      const int *e = N.law[s].data(), q = m[s];
++      const Re *F = Ml[s].data();
++      const double *shape = N.sh[s].data();
++      for (int g = 0; g < N.nq; g++) {
++        const int *r = N.at[s].data() + N.gr[s][g], k = N.gr[s][g + 1] - N.gr[s][g];
++        re.resize(k), im.resize(k), u.resize(k), v.resize(k);
++        for (int a = 0; a < k; a++) re[a] = P[s][2 * e[4 * r[a]] * q + e[4 * r[a] + 1]], im[a] = (Re)e[4 * r[a] + 3] * P[s][(2 * e[4 * r[a]] + 1) * q + e[4 * r[a] + 1]];
++        for (int a = 0; a < k; a++, F += k) {
++          V x{}, y{};
++          for (int b = 0; b < k; b++) x += F[b] * re[b], y += F[b] * im[b];
++          O += x * re[a] + y * im[a];
++          if (grad) bP[s][2 * e[4 * r[a]] * q + e[4 * r[a] + 1]] += 2 * x, bP[s][(2 * e[4 * r[a]] + 1) * q + e[4 * r[a] + 1]] += (Re)(2 * e[4 * r[a] + 3]) * y;
++        }
++        for (int t = 0; t < nb && numbers; t++) {
++          for (int a = 0; a < k; a++) u[a] = lw[s][r[a] * nb + t] * re[a], v[a] = lw[s][r[a] * nb + t] * im[a];
++          for (int a = 0; a < k; a++)
++            for (int b = 0; b <= a; b++) {
++              V z = (u[a] * u[b] + v[a] * v[b]) * (Re)(a == b ? 1 : 2);
++              for (int j = 0; j < ns; j++) gp[N.ce + t * ns + j] += (Re)shape[(a * k + b) * ns + j] * z;
++            }
++        }
++        shape += k * k * ns;
++      }
++    }
++  }
++
++  // spin forces: sum over pairs B(r) (1 - P) / 2, P = -1 for equal spins, else Q_ji R_ij with R = M_up / M_dn, Q = M_dn / M_up. Adds to O; radial part of the gradient to gx;
++  // Th: derivative over the changes w (as W) of the rows of either determinant
++  void triplets(V &O, bool grad) {
++    const int q = m[0], nt = N.ntp;
++    const Re L = N.L, Lc = L / 2, *t = N.p.data() + N.tp, kap[2] = {Re(std::sqrt(N.rs) / 1.5), Re(std::sqrt(N.rs) / 2.4)};
++    Rx.assign(q * q, V{}), Qx.assign(q * q, V{}), Ph.assign(q * q, V{}), Th[0].assign(q * q, V{}), Th[1].assign(q * q, V{});
++    for (int i = 0; i < q; i++)
++      for (int k = 0; k < q; k++)
++        for (int j = 0; j < q; j++) Rx[i * q + j] += M[0][i * q + k] * A[1][k * q + j], Qx[i * q + j] += M[1][i * q + k] * A[0][k * q + j];
++    for (int i = 0; i < n; i++)
++      for (int j = i + 1; j < n; j++) {
++        V dx = X[2 * i] - X[2 * j], dy = X[2 * i + 1] - X[2 * j + 1], B[34], D[34], w{}, w1{}, h = set(1);
++        dx -= L * Round(dx / L), dy -= L * Round(dy / L);
++        V r2 = dx * dx + dy * dy, r = Sqrt(r2), c = Max(1 - r2 / (Lc * Lc), V{});
++        R.at(r2, r, Lc), R.slopes(B + 2, D + 2);
++        for (int a = 0; a < 2; a++) { V x = Exp(-kap[a] * r); B[a] = R.c0 * x, D[a] = -x * (6 / (Lc * Lc) * c * c + kap[a] * R.c0 / r); }
++        for (int k = 0; k < nt; k++) w += t[k] * B[k], w1 += t[k] * D[k];
++        if (i < q && j >= q) h = .5f * (1 - Qx[(j - q) * q + i] * Rx[i * q + j - q]), Ph[i * q + j - q] = -.5f * w;
++        O += w * h;
++        if (!grad) continue;
++        w1 *= h;
++        gx[2 * i] += w1 * dx, gx[2 * i + 1] += w1 * dy, gx[2 * j] -= w1 * dx, gx[2 * j + 1] -= w1 * dy;
++        for (int k = 0; k < nt; k++) gp[N.tp + k] += B[k] * h;
++      }
++    for (int l = 0; l < q && grad; l++)
++      for (int k = 0; k < q; k++)
++        for (int j = 0; j < q; j++) {
++          Th[0][l * q + k] += (Ph[l * q + j] - Ph[k * q + j]) * Qx[j * q + l] * Rx[k * q + j];
++          Th[1][l * q + k] += (Ph[j * q + l] - Ph[j * q + k]) * Rx[j * q + l] * Qx[k * q + j];
++        }
++  }
++
+   // determinants, and with grad the derivatives of log|psi| over the moved coordinates (bX), the bare ones (gx) and the numbers of the bracket (gp)
+   void determinants(bool grad) {
+     const Re g_ = 2 * M_PI / N.L;
+@@ -454,6 +544,7 @@
+         V gx_ = rad * dx + q1 * (ux * dv + vx * du) + 2 * q3 * (dx * xx + dy * xy), gy_ = rad * dy + q1 * (uy * dv + vy * du) + 2 * q3 * (dx * xy + dy * yy);
+         gx[2 * i] += gx_, gx[2 * i + 1] += gy_, gx[2 * j] -= gx_, gx[2 * j + 1] -= gy_;
+       }
++    if (N.ntp) triplets(O, grad);
+     if (N.lifted()) { // lifts of two electrons
+       for (int s = 0; s < 2; s++) {
+         int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0, nK = N.Kx[s].size();
+@@ -491,7 +582,8 @@
+         O += t * sum;
+         if (grad) gp[N.cl + c] = 2 * sum;
+       }
+-      if (N.nb) { // all lifts by the law: products of two past densities
++      if (N.like) like_lifts(O, grad);
++      if (N.cross) { // all lifts by the law: products of two past densities
+         const int nq = N.nq, nb = N.nb;
+         for (int s = 0; s < 2; s++) {
+           std::fill(past[s].begin(), past[s].end(), V{});
+@@ -533,7 +625,11 @@
+     for (int i = 0; i < 2 * n; i++) gx[i] *= iq, bX[i] = F[i];
+     for (int k = 0; k < 4 * K; k++) gp[N.f0 + k] = gf[k] * iq;
+     for (int c = 0; c < N.ncl; c++) gp[N.cl + c] *= iq;
+-    for (int c = 0; c < N.nb * N.ns; c++) gp[N.cq + c] *= iq;
++    for (int c = 0; c < N.nb * N.ns; c++) {
++      if (N.cross) gp[N.cq + c] *= iq;
++      if (N.like) gp[N.ce + c] *= iq;
++    }
++    for (int c = 0; c < N.ntp; c++) gp[N.tp + c] *= iq;
+     for (int s = 0; s < 2; s++) {
+       int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0;
+       const V *a = A[s].data(), *Ms = M[s].data();
+@@ -566,6 +662,11 @@
+         }
+         bX[2 * (lo + j)] -= iq * sx, bX[2 * (lo + j) + 1] -= iq * sy;
+       }
++      for (int i = 0; i < q && N.ntp; i++) {
++        V x{}, y{};
++        for (int j = 0; j < q; j++) x += w[i * q + j] * Th[s][i * q + j], y += w[(q + i) * q + j] * Th[s][i * q + j];
++        bX[2 * (lo + i)] += iq * x, bX[2 * (lo + i) + 1] += iq * y;
++      }
+       if (N.lifted()) {
+         int nK = N.Kx[s].size();
+         for (int k = 0; k < nK; k++) {
+@@ -684,8 +785,9 @@
+             rad += D[k] * (u[k] + v[k] + dx * c1 + dy * c2 + a * c3 + b * c4), sx += B[k] * c1, sy += B[k] * c2, sa += B[k] * c3, sb += B[k] * c4;
+           }
+           if (!l) {
+-            V ee = ga[c] * Fc[c] * Exp(-r / Fc[c]), s_ = Max(1 - r2 / (Lc * Lc), V{});
+-            rad += ee * (R.c0 / (Fc[c] * r) + 6 / (Lc * Lc) * s_ * s_);
++            const int o = c ? 1 : N.blind;
++            V ee = ga[o] * Fc[o] * Exp(-r / Fc[o]), s_ = Max(1 - r2 / (Lc * Lc), V{});
++            rad += ee * (R.c0 / (Fc[o] * r) + 6 / (Lc * Lc) * s_ * s_);
+           }
+           V fx = rad * dx + sx + 2 * (dx * sa + dy * sb), fy = rad * dy + sy + 2 * (dx * sb - dy * sa);
+           bX[2 * i] += fx, bX[2 * i + 1] += fy, bX[2 * j] -= fx, bX[2 * j + 1] -= fy;
+@@ -723,6 +825,7 @@
+   void run(int level) {
+     if (level) std::fill(gx.begin(), gx.end(), V{});
+     if (level > 1) std::fill(gp.begin(), gp.end(), V{});
++    numbers = level > 1;
+     layers();
+     determinants(level > 0);
+     if (level) back(level > 1);

@@ -57,6 +57,8 @@ The first state has long ferromagnetic fluctuations, the second suppresses them 
 
 `train/newton.py` scales the step in every direction by the curvature of the energy. For a change `log|psi| -> log|psi| + sum c_i O_i` the energy is `E - 2 F.c + c.D.c`, with the force `F = -<(O - <O>) E_L>` and `D = <O (H - E) O>`. `D` comes almost free from one more move of every walker: a walk of time `t` that keeps `|psi|^2` forgets a change as `exp(-energy x t)`, so `D = <dO dO'> / (2 t)` for slow changes, and never more than `2 <O O'> / t`. Three things keep it stable:
 
+For a start that is wrong where two electrons are close use `--window 50 --tame 4 --damp 0.03 --adapt 0.1`: the default counts energies only up to 5 mean deviations and so hides such errors (see `research/spin-pure-pair-motion`).
+
 - A second move of a hundredth of the time shows the fast, short-ranged changes, which the long one cannot tell from `1 / t`. Without it the rule overshoots at rs 10.
 - `O` and the local energy diverge at the zeros of the state. The walkers sample `|psi|^2 (1 + b |grad ln|psi||^2)`, which does not vanish there, and are weighted back, so no single walker rules a step.
 - Overlaps, curvatures and forces are averaged over past steps, the force moved along by `D` after each step. When the spread of the energy jumps, training goes back five steps and goes on with smaller ones.
