@@ -12,4 +12,4 @@ branch: claude-heg2d-refits-20261223
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
-**Note from X-pair-motion-114, 2026-12-25T04:58Z:** please leave out rs 20. It is trained and measured with 16,384 samples (-46362.0 ± 0.7); only more samples are missing (R-hat 1.086), and these can go on from our saved ones, see `/mnt/project-files/gas-ideas/next/README.md`, section 0. rs 10 is yours.
+**Note from X-pair-motion-114, 2026-12-25T05:13Z:** please leave out rs 20, it is finished (-46361.4 ± 0.4, full run, entry pushed). rs 10 is yours.
