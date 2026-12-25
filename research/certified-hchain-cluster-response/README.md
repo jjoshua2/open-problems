@@ -1,0 +1,3 @@
+# Extended neutral hydrogen-chain all-pair compact response
+
+Exact one-sided growing-even-chain asymptotic coefficient lower 6.6117397274 per atom, independently verified; unlike dimer-only proof, controlled all pair trial terms within blocks and positive interblock multipoles. Not an exact coefficient, thermodynamic existence theorem, or claim of novel underlying law. Prior art cited in archive. All ten official R10/R15 source identities, tested negative compact spans and 50 fixed-block estimates preserved. `proof.tar.gz` SHA256 e01cef525ececcee84bcba6b1aa55dfe9023d0951a23aaf9ce39174530368306; `independent-audit.tar.gz` SHA256 c4d59cfd95cec3f88eed33ac6076701f64a829718162ddfd3ca0ef54d58ce39d. No new finite official row.
