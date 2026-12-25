@@ -1,0 +1,41 @@
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 4417093
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 20.6 min
+[score] local-energy check (block 0): max |dE| 3.01e-12, pass True
+[score] 8192 samples, 41.4 min, E_total -261.580368, sigma_total 0.0312
+[score] 16384 samples, 62.5 min, E_total -261.570568, sigma_total 0.0217
+[score] 24576 samples, 83.2 min, E_total -261.585687, sigma_total 0.0221
+[score] 32768 samples, 104.5 min, E_total -261.604134, sigma_total 0.0152
+[score] 40960 samples, 125.1 min, E_total -261.603493, sigma_total 0.0153
+[score] 49152 samples, 146.9 min, E_total -261.615552, sigma_total 0.0155
+[score] 57344 samples, 169.5 min, E_total -261.617866, sigma_total 0.0155
+exit 143
+Traceback (most recent call last):
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+    ~~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.BufferedWriter name=6>
+BrokenPipeError: [Errno 32] Broken pipe
