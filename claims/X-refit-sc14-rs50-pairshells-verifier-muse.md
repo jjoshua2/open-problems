@@ -2,7 +2,7 @@
 item: X-refit-sc14-rs50-pairshells-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-25
 branch: muse-heg3d-sc14-rs50-pairshells-verifier-20261225
 ---
