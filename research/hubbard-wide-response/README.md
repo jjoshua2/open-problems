@@ -15,7 +15,7 @@ Code: `research/hubbard-response` and `research/hubbard-backflow` at commit `0bc
 | 8x24, stripes 6 apart | -0.7542(6), then -0.7532 on 3,072 samples | -0.75741(45) | -0.7546 | -0.0041(3) |
 | 12x16 | -0.7541 | -0.758165(67), official verifier | -0.7562 | -0.0039(4) |
 | 8x32 | -0.7545 | -0.75797(24) | -0.7547 | -0.0031(5) |
-| 16x32 | -0.7539 | -0.75754(50), short run | -0.7507 | -0.0028(3) |
+| 16x32 | -0.7539 | -0.756778(97), official verifier, 8,192 samples | -0.7507 | -0.0028(3) |
 
 8x24 has room for four stripes 6 apart, three quarters filled, with 24, 20, 20, 20 and 24 electrons at momenta 0 to 4: `transfer.py ... 8 24 84 6 "[-.1,-.0184,-.4763,-.0549,.0086,-.55,.0001]"`, then `recl.py` stretches the response coefficients to the new period and `ginit.py` fits the one number.
 
