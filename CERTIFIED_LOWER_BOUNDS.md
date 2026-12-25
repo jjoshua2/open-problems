@@ -3152,3 +3152,41 @@ The floors rise by 4e-5 to 3e-4 per site; gaps to the best known energies are no
 | J1J2/square_324_P_0.45 | -0.51712747 S·S | -670.19720112 (Pauli) | RPC, SOS-W `square10_9-20` | ready |
 | J1J2/square_324_P_0.46 | -0.5148829 S·S | -667.2882384 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
 | J1J2/square_324_P_0.48 | -0.51039376 S·S | -661.47031296 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+
+## TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+Tightens 24 rows. Gaps to the best known energies: 0.03 to 0.35%, before 0.31 to 1.24%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/059321f8f417e0e5b71fcb0f34fca92dbfd7114c/research/proved-bounds/ising), commit `059321f8f417e0e5b71fcb0f34fca92dbfd7114c`. Older rows stay valid.
+
+- **Mirror argument:** cut a cell between two columns. The bonds across the cut are minus a sum of products of facing spins, so E(left | right) >= [E(left | its mirror image) + E(right | its mirror image)] / 2 (reflection positivity, as in section RPC above; here no spins have to be turned). So the energy of an open square is at least that of a corner, two strips closed to rings and an interior (with a 4 x 4 corner E(L x L) >= C + 2 (L - 4) s + (L - 4)^2 e, for even and odd L); and the energy per site of even tori does not decrease when they grow.
+- **Corners, strips, tori of 4 x 6:** exact cells of 16 and 24 sites. For any vector v with positive entries E0 >= min (H v)_i / v_i, because H has no positive entries off its diagonal; the program evaluates this quotient for every one of the 2^23 states.
+- **Interior near h = 3:** a sum of squares on the 8 x 8 torus, one certificate for h = 3 and one for h = 3.05, with ground-state conditions. Its operators are products of flips and projectors in the basis of X on up to four sites, and a few longer ones. The bounds on the sizes of its moments use exact 4 x 4 cells and the mirror argument too. At other fields the interior is the exact 4 x 6 torus or a line: E0 is concave in h.
+- **Replay:** `cd ising && python3 replay.py`, 13 minutes on one core, 2 GB, with g++.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. A separate agent attacked the proof (`ising/breaker/REPORT.md`): it derived the mirror argument again and tested it on random systems and exact cells, multiplied both certificates out with its own program (its floors lie 4e-7 and 6e-7 above ours), computed every exact cell again and recomputed the table. Verdict: sound.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| TFIsing/square_64_O_3 | -3.1668742 | -202.6799488 | TFIS-RPC, interior: 8 x 8 torus | ready |
+| TFIsing/square_64_P_3.05 | -3.2462676 | -207.7611264 | TFIS-RPC, sum of squares on 8 x 8 | ready |
+| TFIsing/square_100_O_3 | -3.1735987 | -317.35987 | TFIS-RPC, interior: 8 x 8 torus | ready |
+| TFIsing/square_121_O_2 | -2.4029135 | -290.7525335 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_121_O_2.5 | -2.7512691 | -332.9035611 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_121_O_2.8 | -3.0004728 | -363.0572088 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_121_O_2.9 | -3.0880263 | -373.6511823 | TFIS-RPC, interior: line in h | ready |
+| TFIsing/square_121_O_3 | -3.1760896 | -384.3068416 | TFIS-RPC, interior: 8 x 8 torus | ready |
+| TFIsing/square_121_O_3.1 | -3.2682262 | -395.4553702 | TFIS-RPC, interior: line in h | ready |
+| TFIsing/square_121_O_3.2 | -3.3616033 | -406.7539993 | TFIS-RPC, interior: line in h | ready |
+| TFIsing/square_121_O_3.5 | -3.6434911 | -440.8624231 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_121_O_4 | -4.1218528 | -498.7441888 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_144_O_2 | -2.4114592 | -347.2501248 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_256_P_3.05 | -3.2462676 | -831.0445056 | TFIS-RPC, from the 8 x 8 torus | ready |
+| TFIsing/square_400_O_3 | -3.1875998 | -1275.03992 | TFIS-RPC, interior: 8 x 8 torus | ready |
+| TFIsing/square_441_O_2 | -2.4529554 | -1081.7533314 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_441_O_2.5 | -2.779183 | -1225.619703 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_441_O_2.8 | -3.0179589 | -1330.9198749 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_441_O_2.9 | -3.1029504 | -1368.4011264 | TFIS-RPC, interior: line in h | ready |
+| TFIsing/square_441_O_3 | -3.1882848 | -1406.0335968 | TFIS-RPC, interior: 8 x 8 torus | ready |
+| TFIsing/square_441_O_3.1 | -3.2794994 | -1446.2592354 | TFIS-RPC, interior: line in h | ready |
+| TFIsing/square_441_O_3.2 | -3.3724446 | -1487.2480686 | TFIS-RPC, interior: line in h | ready |
+| TFIsing/square_441_O_3.5 | -3.6523421 | -1610.6828661 | TFIS-RPC, interior: 4 x 6 torus | ready |
+| TFIsing/square_441_O_4 | -4.1287272 | -1820.7686952 | TFIS-RPC, interior: 4 x 6 torus | ready |
