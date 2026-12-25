@@ -5960,3 +5960,13 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 |---|---:|---:|---|---|
 | Molecule/BeH-R2.50748_q0_s1_none | -5667835551667/1250000000000 Ha/e | -5667835551667/250000000000 | MOLECULE-HETERO-CORE | ready, original stronger continuum floor; independent exact replay |
 | Molecule/BH-R2.3109_q0_s0_none | -38210230029089/6000000000000 Ha/e | -38210230029089/1000000000000 | MOLECULE-HETERO-CORE | ready, original stronger continuum floor; independent exact replay |
+
+## Heavy symmetric diatomics: parity-resolved core occupation (2026-12-25)
+
+[Proof, code and independent audit](https://github.com/jjoshua2/open-problems/tree/2c419279b7ebb3c1b954f21080154f036a6e7fd6/research/certified-heavy-diatom-core). Archive SHA-256 81760ae640caf6e7641b9bfa1651fbd84db62206ac31db1a035658384915ed49; audit 26c7dec38415c08ffe07d74db48457d3f79b12ee2553ca7dea7569768f434717. Exact unitary Coulomb scaling with physical pair and nuclear terms retained, certified separate parity core floors and sharper tensor occupation norm distance. All-pair or opposite-only positive compression chosen by exact lower result; O2 actual nine/seven spin populations. Independent exact source/inertia, moment and Schur replay complete; original stronger continuum floor, no exact state or literature-best claim. Fourteen-electron N2 total improves by 72.9591410227 Ha.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/C2-R2.34804_q0_s0_none | -133659968505047/12000000000000 Ha/e | -133659968505047/1000000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; independent exact replay |
+| Molecule/N2-R2.07927_q0_s0_none | -40359311770649/2800000000000 Ha/e | -40359311770649/200000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; independent exact replay |
+| Molecule/O2-R2.28241_q0_s2_none | -275683384837057/16000000000000 Ha/e | -275683384837057/1000000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; independent exact replay |
