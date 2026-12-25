@@ -1,0 +1,19 @@
+# Thermal reference-patch selection: linked graph cumulants and spectral-free entropy baselines
+
+**Verified nonreplacing method candidate.** Full frozen source proof archive (base64) and independent skeptical audit are included here with exact SHA256 verification. This is a method-selection study, not a ground-energy result or a phase claim. Existing per-instance proof archives remain authoritative.
+
+- Source `source.tar.gz.b64` decodes to SHA256 `f2a99f8a7b94c7a4945a1fd4e083e49102d380bae7f8c695f9cba60c59135a87` (raw Git blob b1f6374eceadd5bf16b31992c4144b35d6243447).
+- Audit `independent-audit.tar.gz.b64` decodes to SHA256 `df87108d8b347dfed76df73be73e7110bc107fe1939f488a0df0dcff8d766a5d` (raw Git blob82abc61748066ff27dd42126d247f6433b4e3c9c).
+- [Exact graph-only cumulant kernel](graph_predictor.py), unchanged from author's frozen source. [Independent audit narrative](AUDIT.md). Decode files by `base64 -d source.tar.gz.b64 > source.tar.gz` and similarly for audit; then check digests and follow each archive's README/replay.
+
+## Decision rule supported by this study
+
+The cheap zero-mean infinite-temperature exchange variance score P0 is an effective weighted edge-density selector: original held-out ranks .943–1 and 3/4 original family best choices (including one training family). P3/P4 are exact algebraic linked third/fourth cumulant corrections evaluated at the Gaussian reference inverse temperature; **their use as low-temperature entropy predictions is heuristic**, with no truncation bound. P4 matched all original ranks post-observation and the fresh square rank (1.0 vs P0 .9493), and breaks path/T/star ties by adjacency motifs. In fresh square, however, P4 MAE .0320617–.0320983 is strictly **worse** than P0 .0193996–.0194362. Retain P0 baseline and evaluate both when they disagree. No fit to absolute entropy; no universal predictor.
+
+The two-/three-node left Gauss-Radau/Hermite formula with exact moments and independently checked local triangle/edge support gives an actual conservative partition-function upper, and all26 original strict thermal thresholds passed independent directed checking without spectral diagonalization. It improves dimension-only entropy bounds on the known class floors, but fails to reliably rank larger patches: a worst-case few-moment tail measure loses extensive entropy resolution. Use Radau as quick proof baseline, then verify promising P0/P4 spectral candidates using full directed spectrum/PSD proofs. Do not turn heuristic scores into proofs or count model families as new physics records. Square is a ranking reference, not an excluded class.
+
+## Evidence and chronology
+
+All36 exact full sparse bit-swap H²/H³/H⁴ traces and independent permutation-cycle motif coefficients match the author. Alternative M10 compatible geometry census, weighted edge-type multiplicities, all5 source pins/live metadata, exact isomorphism deduplication, disjoint certified truth ranks and all26 strict Radau temperatures passed. Clean full nine-script replay regenerated each frozen output byte-identically. The local archive's freeze hashes and timestamps are consistent with original predictions before full spectral outcomes, and with the fresh square test after original exploratory cumulant analysis. They are not externally timestamped proof of a blinded preregistration. Square prose listed nine shapes, while the frozen pre-benchmark prediction JSON included T5 as tenth; report this omission explicitly. All original P3/P4 comparisons are exploratory and fresh square sample only nine graph isomorphism classes. No actual new physical endpoint is registered here.
+
+For future adaptation, prove new weighted cover, geometry, moments and class floor first; retain failed comparisons; re-derive motif algebra for other spin or multi-body interactions.
