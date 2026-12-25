@@ -6001,3 +6001,16 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | QDot2D/harmonic_8_O_5_3_w0.28 | 569699969/50000000 Ha | 569699969/50000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
 | QDot2D/harmonic_9_O_6_3_w0.28 | 28130703/2000000 Ha | 28130703/2000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
 | QDot2D/harmonic_9_O_6_3_w3 | 4463745529/50000000 Ha | 4463745529/50000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
+
+## B2, Be2, F2 distinct continuum core and multirank transfer (2026-12-25)
+
+[Both exact proof archives, source, historical witnesses and combined independent audit](https://github.com/jjoshua2/open-problems/tree/78672ec612f518ac5ed9587afb3a5c004c63f05a/research/certified-other-diatom-core-shells). Core archive SHA-256 667e790d9fa27469a51d1712db333c23d6660a6b93940d076f745fd82f4c344e; shell cd8c3b24a5125f1734adcfd64f20ed686fc623905640f489c750dacf7762658f; combined audit 1ea178993c6504de754e7e4ad2e9b725c69db765d9dc30b295025b7f0c74039e. Three distinct actual continuum geometries, B2 6+4, Be2 4+4, F2 9+9. Exact Coulomb dilation, parity projectors, positive all-pair terms and separate higher spectral shell ranks. Automated certified count-jump bracketing and witness warm start improved over coarse grid; matched six attempt runtime 6.408s→4.970s, identical counted ranks, not global optimality proof. Both core and all nine later selected rank certificates independently replayed. Retain parent rows as historical proof; final shell rows are strongest. No duplicate finite-subspace transfers.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/B2-R3.00504_q0_s2_none | -16251752434243/2000000000000 Ha/e | -16251752434243/200000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; superseded by selected shell proof below |
+| Molecule/Be2-R4.64873_q0_s0_none | -44440713351447/8000000000000 Ha/e | -44440713351447/1000000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; superseded by selected shell proof below |
+| Molecule/F2-R2.66999_q0_s0_none | -123845261739187/6000000000000 Ha/e | -371535785217561/1000000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; superseded by selected shell proof below |
+| Molecule/B2-R3.00504_q0_s2_none | -9784081382513/1250000000000 Ha/e | -9784081382513/125000000000 | MOLECULE-AUTO-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
+| Molecule/Be2-R4.64873_q0_s0_none | -1752739645169/320000000000 Ha/e | -1752739645169/40000000000 | MOLECULE-AUTO-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
+| Molecule/F2-R2.66999_q0_s0_none | -111770261739187/6000000000000 Ha/e | -335310785217561/1000000000000 | MOLECULE-AUTO-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
