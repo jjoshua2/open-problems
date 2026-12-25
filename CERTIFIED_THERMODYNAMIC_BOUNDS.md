@@ -156,7 +156,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -510783873/1000000000 = -0.510783873 | [-2.18,-2.043135492] | -0.513442 |
-| Heisenberg/checkerboard_inf_S1 | -4089/2500 = -1.6356 | -305319811/200000000 = -1.526599055 | [-4089/625,-6.10639622] | -1.5339 |
+| Heisenberg/checkerboard_inf_S1 | -4089/2500 = -1.6356 | -95418463/62500000 = -1.526695408 | [-4089/625,-95418463/15625000] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -4043/2500 = -1.6172 | -11641813/7812500 = -1.490152064 | [-4043/625,-5.960608256] | -1.49 |
 
@@ -440,3 +440,8 @@ New actual unrestricted physical TDL lower **−4089/2500=−1.6356** (raw −40
 ## Shastry–Sutherland g=.8 exact 180° inversion projection on prior 144-spin even tile
 
 Actual physical exact Rayleigh upper rounded U=−432631487/10^9=−.432631487/site, raw ×4=−432631487/250000000=−1.730525948; strict gain116409/10^9 over prior−.432515078, lower−.4584783 unchanged. Same prior 144-spin integer state, no reoptimization; commute exact global flip and tile inversion. Rebuild literal rotated local ket columns (integer seed not exactly inversion invariant), independently reverse chain exact charge blocks and mixed Gram/H/P matrices; all four new overlap integers equal author. Positive projected norm, 324 internal/36 allocated zero-mean seams, compatible repeated12×12 tile. Exact odd spatial nonwin−.4075973 and expensive quarter-turn control retained. Prior nominal−.44844 still stronger, not nominal record or full ground. [Exact proof and independent audit](research/certified-shastry-144-spin-inversion-projected/INDEPENDENT_AUDIT.md). No phase or finite-size extrapolation.
+
+
+### Spin-one checkerboard: additional exact x-reflection projection of prior 240-spin inversion-even state
+
+Actual physical U **−95418463/62500000 = −1.526695408/site**, raw −95418463/15625000 = −6.106781632, strict gain96353/10^9 from previous −1.526599055. Current unrestricted lower −4089/2500 remains; active raw interval [−4089/625,−95418463/15625000]. Exact x-reflection maps actual 656 intra-tile bonds and reverses snake; local seed not exactly invariant, hence literal reflected columns. Same frozen 240-spin χ40 tensor, no reoptimization. Independent alternate 17-bit exact local matrices and reverse FLINT contractions match all four R and RF integer components; prior self/F exact results retained. Positive projected norm, Mz0 and F-even vanish one-spin means, 64 allocated crossing terms zero. Nominal approximate −1.5339 remains stronger, odd parity worse, half/pyrochlore/resource nonwins preserved. [Full exact proof and cold independent audit](research/certified-checkerboard-s1-240-spin-reflection/INDEPENDENT_AUDIT.md). No phase, TDL extrapolation, or finite lower count change.
