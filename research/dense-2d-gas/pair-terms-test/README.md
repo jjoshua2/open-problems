@@ -4,7 +4,39 @@ Made by an AI system (Claude), not checked by a person. Energies in hartree per 
 
 **Question.** The second-generation states have three rounds of iterated backflow and two sums over opposite-spin pairs (joint motion, lifts). Which part gives the gain?
 
-**Method.** `ablate.sh` takes the trained state of a cell, removes the lifts (`motion`), both sums (`none`) or nothing (`full`, a control), trains 300 more steps with the same settings and does the same two full verifier-protocol runs.
+**Method.** `ablate.sh` takes the trained state of a cell, removes the lifts (`motion`), both sums (`none`) or nothing (`full`, a control), trains 300 more steps with the same settings and does the same two full runs with the verifier's protocol.
+
+## Result, 2026-12-25 02:15 UTC
+
+| Electrons | Both pair terms | Joint motion only | No pair terms |
+|---|---|---|---|
+| 18 | -0.258658 ± 0.000016 | -0.258532 ± 0.000030 | -0.258226 ± 0.000044 |
+| 26 | -0.198485 ± 0.000019 | -0.197710 ± 0.000037 | -0.197227 ± 0.000046 |
+| 42 | -0.231650 ± 0.000016 | -0.231497 ± 0.000021 | -0.231221 ± 0.000027 |
+
+Gains in mHa per electron, in the order the terms are added:
+
+| Electrons | More backflow rounds, against our one-round states | + joint motion | + lifts | Both pair terms | Their part of the whole gain |
+|---|---|---|---|---|---|
+| 18 | 0.22 ± 0.07 | 0.31 ± 0.05 | 0.13 ± 0.03 | 0.43 ± 0.05 | 67% |
+| 26 | 0.56 ± 0.07 | 0.48 ± 0.06 | 0.77 ± 0.04 | 1.26 ± 0.05 | 69% |
+| 42 | 0.47 ± 0.04 | 0.28 ± 0.03 | 0.15 ± 0.03 | 0.43 ± 0.03 | 48% |
+
+- **The pair terms give half to two thirds of the gain** over our one-round states. More rounds of backflow give the rest.
+- **The lifts single out 26 electrons.** There they are worth five to six times as much as at 18 and 42. The next empty waves lie close above the filled ones in that cell, and the ring theory leaves most there too.
+- **Against ring theory.** Joint motion gives 0.42 ± 0.07, 0.38 ± 0.05 and 0.32 ± 0.04 of the theory's `JBTS` number, the lifts 0.7 ± 0.2, 1.12 ± 0.06 and 0.55 ± 0.09 of what the theory leaves after that. The theory gets the outlier at 26 electrons right. Its joint-motion numbers are 2.4 to 3.1 times too large here. A likely reason is that three rounds of backflow with three-electron features already do part of that work. We did not test this.
+- **Both forecasts missed.** At 26 electrons the loss was 1.26, not 0.78 mHa. At 42 it was 0.43 ± 0.03, not 0.53 or 0.6. The order 26 > 42 > 18 holds only for 26: the other two are equal within the errors.
+
+## Checks and limits
+
+- 16 full runs, two for each of the eight states. 15 qualify, all with a warning on tails.
+- The second run of 42 electrons with joint motion only failed `kinetic_estimators`: two forms of the kinetic energy differ by 5 of its error bars. The gradient form lives on rare samples near the zeros of psi, and this run met fewer of them. We ran a third seed, which passes. The table combines the two qualified runs. The failed run gave -0.231504 ± 0.000027, the same energy.
+- At 18 and 26 electrons the control (`full`, 300 more steps) agrees with the entry state: -0.258642 ± 0.000021 against -0.258678 ± 0.000023, and -0.198486 ± 0.000025 against -0.198484 ± 0.000030. The table averages the two. There was no control at 42 electrons.
+- The smaller states started from the full one, so they may sit in its neighbourhood. Their training energy was flat within noise from step 120 of 300 on.
+- The split between joint motion and lifts depends on the order. We did not train a state with lifts alone.
+- The one-round states were fitted with another method, so the backflow column also holds that difference.
+
+`params/` and `scorecards/` hold the eight states (18, 26 and 42 electrons) and their runs.
 
 ## Forecast, written on 2026-12-24 at 22:38 UTC, before the runs at 26 and 42 electrons
 
