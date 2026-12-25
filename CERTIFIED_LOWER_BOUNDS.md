@@ -1993,3 +1993,11 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HEG3D/fcc_140_P_105_35_80 | -2163/200000 | -15141/10000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
 | HEG3D/fcc_140_P_105_35_100 | -4357/500000 | -30499/25000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
 | HEG3D/fcc_54_P_27_27_2 | -7269/125000 | -196263/62500 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+
+### Dec 24: 12×12 Hubbard half-filled U2 warm minimal finite PQG
+
+[Exact packed witness and proof](https://github.com/jjoshua2/open-problems/tree/9e031649fef6297523388e751e85c00bad4c4c39/research/certified-hubbard-pqg-L12-U2-minimal). Safe lower −1.211631/site, raw −15551230542377827997314204568665/12834962327310822690154119954432. Improvement +0.174743/site, closing 81.46% of gap to listed stochastic AFQMC −168.749/144. Same-geometry warm start, 400-step checkpoint; 800-step attempt timed out and is not claimed. Root independent exact decoded packed replay byte-identical. All four couplings now covered; no new distinct case or accepted lower record.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_144_P_72_2 | -1211631/1000000 | -10904679/62500 | HUB-PQG-L12-U2-MIN | ready; exact twelfth-root certificate |
