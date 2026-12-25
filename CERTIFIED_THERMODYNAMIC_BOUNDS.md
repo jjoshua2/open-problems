@@ -205,3 +205,12 @@ Actual spinful square lattice with t=ω=1 and U=0, unshifted density coupling, f
 | Holstein/square_inf_e1_w1_g0.7 | -2177463579/1000000000 = -2.177463579 | -2.1725 ± .0001 | 923e294327d820f3c95c7bc5436d0ca5ef5432bf |
 
 Half-filled upper is 0.004963579/site below the listed VMC extrapolated central estimate, not a comparison to the unknown ground state; quarter upper is 0.000653528 above the extrapolated central estimate. [Exact source, proof and independent check](research/certified-square-holstein-tdl-upper). Lower certificates separately under review. The candidate staggered density amplitude is not proof of actual CDW order.
+
+
+## Credited square Heisenberg thermodynamic interval
+
+| Actual QMBL TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4) | Official source blob |
+|---|---:|---:|---:|---|
+| Heisenberg/square_inf | -673596411/1000000000 = -0.673596411 | -2089/3125 = -0.66848 | [-2.694385644,-2.67392] | d31841b820161cac9451f19746c48d0dd1d27df3 |
+
+Attributed to Francisco Perez's [LeftToSolve #344543](https://github.com/lefttosolve2/open-math-agents/pull/344543) lower (builds on TataSatyaPratheek and 7fff-zip) and the user's Claude Opus work [#360578](https://github.com/lefttosolve2/open-math-agents/pull/360578) upper. The full exact lower cold replay (304.8s) matches all three final integer totals, independent arbitrary integer arithmetic and 2430 Pauli/dimer expectations, and reflection, double commutator, period and limit-order analysis. It tightens previously reproduced -0.675753695533 physical lower by .002157285/site. Upper strict rational trig wrapper independently replayed; remaining original IEEE/BLAS/error assumptions retained and prior verified result excerpt preserved, full fresh replay pending. Both pending upstream, not merged or official records. Width .005116411. Take thermodynamic limit along compatible tori, no finite transfer, no new original lower claim nor claimed record over listed iPEPS estimates. [Exact sources, replay receipts and proof scope](research/certified-square-heisenberg-tdl-credited-frontier).
