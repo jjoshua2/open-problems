@@ -1,0 +1,19 @@
+{
+  "format": "spinless tV finite canonical matching partition entropy v1",
+  "files": {
+    "exact": "d0062af678f085578670ad97aaf0f5ca367c918b",
+    "literal_car": "b38b5f762d987a4499ef42dfe4850fb0bdda7cc4",
+    "rows": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "source": "4cdae6122fa6d3dd583c93e721cc4f9ce3fb4d5c",
+    "readme": "113901d9acaeaf6c829804451a8fe5b506b47b87",
+    "two_copy_rows": "cbb8840a3172c9daeaece065a547c9a4c1df16ab",
+    "counts": "6107d48026d2fbb4364e030d5d80e4eb7d2e08c6",
+    "log": "63b9b938281298a1a69b2398dc1febc6e42dc5f3"
+  },
+  "latest_lower_registry": "85e41c60c2d0993d9bc3403efaeeb5c4dd2713ec",
+  "latest_upper_registry": "6a9f2ce0a19fa00b7ff226c106d5eaad006082b5",
+  "prior_joint_manifest": "6dd4b38cc56ade416d045cfca3fbf44209122bbb",
+  "prior_2copy_manifest": "7f5a58024c7e716142216c1b70cdd395a312b7d3",
+  "cold_readback_equal": true,
+  "scope": "three actual finite 8x8 32P V1/2/4, 108 positive-T and 3 T0 checks; 56 strict local negativity, 13 strict finite staggered M²/strong-probability, 52/95 nonwins, no phase or actual TDL"
+}

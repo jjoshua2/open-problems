@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tV/chain_32_P_16_1",
+    "pin": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "live": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "params": {
+      "Nf": 16,
+      "V": 1
+    },
+    "nominal": [
+      {
+        "energy": -15.946847944277561,
+        "method": "ED",
+        "sigma": null
+      },
+      {
+        "energy": -15.94684764968563,
+        "method": "DMRG",
+        "sigma": null
+      }
+    ]
+  },
+  {
+    "id": "tV/chain_32_P_16_2",
+    "pin": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "live": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "params": {
+      "Nf": 16,
+      "V": 2
+    },
+    "nominal": [
+      {
+        "energy": -12.32869972364372,
+        "method": "ED",
+        "sigma": null
+      },
+      {
+        "energy": -12.32869928774351,
+        "method": "DMRG",
+        "sigma": null
+      }
+    ]
+  },
+  {
+    "id": "tV/chain_32_P_16_4",
+    "pin": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "live": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "params": {
+      "Nf": 16,
+      "V": 4
+    },
+    "nominal": [
+      {
+        "energy": -7.5021616707610725,
+        "method": "ED",
+        "sigma": null
+      },
+      {
+        "energy": -7.50216163113578,
+        "method": "DMRG",
+        "sigma": null
+      }
+    ]
+  }
+]

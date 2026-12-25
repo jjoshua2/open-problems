@@ -1,0 +1,17 @@
+{
+  "format": "spinless tV 32P chain explicit trial + canonical matching entropy",
+  "files": {
+    "exact": "ce8888fcc0b1fc20e160782408f3dd6480252200",
+    "rows": "90014b562afc68369457309c11a14dd45142b7e2",
+    "source": "f413a7233dd77597e6a0d7807a364b28688105d3",
+    "vectors": "194de1b9730474dddfba70b3a2dd6f46812dadd6",
+    "optimizer": "f720c15bb99c9fe26f6babfbeb2f333887f6dcda",
+    "readme": "aa04c8b873a788c4c1f4d59ec1c8d094607fc0e4",
+    "log": "f705e91b7c43b72baa8391b8aea48ad84e095915"
+  },
+  "parent_matching_manifest": "5de42b86afe98c0c97966a4c0524284868dc1b27",
+  "lower_registry": "85e41c60c2d0993d9bc3403efaeeb5c4dd2713ec",
+  "upper_registry": "6a9f2ce0a19fa00b7ff226c106d5eaad006082b5",
+  "cold_readback_equal": true,
+  "scope": "3 actual finite32P chain fixed16, 39 positive T +3 T0; 18 positivity/strict local negativity,33 strict NN incl19 positive, all global M² nonwins, no records nor phase"
+}

@@ -1,0 +1,12 @@
+literal CAR canonical trace all particle counts PASS: 5O chain with monomers, 6P cycle seam, triangle fractional matching
+8x8 exact covering all 128 edges and each matching covers each site exactly once
+
+positive-T 108
+Cmin strict vs joint exact 65 strict vs historical 65
+Cmax strict vs joint exact 102 strict vs historical 102
+neg strict vs joint exact 56 strict vs historical 56
+M2 strict vs joint exact 13 strict vs historical 13
+neg positive 56 rescued vs joint 12
+M2 positive 13 rescued vs joint 5
+
+All T0 exact anchor assertions PASS; 108 positive-T + 3 T0 rows, all monotonic exact comparators, actual pin/live hashes all3 exact.
