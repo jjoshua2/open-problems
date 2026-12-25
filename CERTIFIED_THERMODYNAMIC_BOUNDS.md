@@ -233,3 +233,13 @@ Independently audited normalized M-site compact response with distinct pair dipo
 | Heisenberg/kagome_inf | -111499/250000 = -0.445996 | -4339677/10000000 = -0.4339677 | [-1.783984,-1.7358708] | -0.43752 to -0.4386 | 4500aff3d2dfa85e739f27232a928a0bfcb6b78f |
 
 Original Claude full-size entropy lower from [LTS #359114](https://github.com/lefttosolve2/open-math-agents/pull/359114) former head d976b0..., fresh strict lower replay 303.565s; conservative −.445996 retained, stronger than compact public head. Attributed upper from [LTS #355117](https://github.com/lefttosolve2/open-math-agents/pull/355117) exact pinned source, fresh 416.9s optimizer reproduced, full exact-radical recertification of 1350 strip transfer weights and exact PSD trace residual of all five stationary pre-density blocks. Frozen state exact contraction E≈−.43396805977708053 with error ≤2.60025585×10^-7; conservative upward −.4339677, slightly tighter than original credited −.43394. Original theorem guarded contractions retained. Independent geometry confirms triangular 3-site basis, 6 bonds per cell, 24 weighted entropy bonds and B/B′ disjoint. [Proof, independent audits, frozen state in twenty lossless parts](research/certified-kagome-tdl-frontier). Exact upper above extrapolated numerical estimates; no ground-state/phase or globally best numerical claim. Mathematical upstream review pending.
+
+
+## Two additional doped U8 square Hubbard certified upper endpoints
+
+| Actual QMBL TDL instance | Certified lower/site (unchanged) | Certified upper/site | Width/site | Listed extrapolated central | Official source blob |
+|---|---:|---:|---:|---:|---|
+| Hubbard/square_inf_0.5_8 | -129145767/100000000 = -1.29145767 | -97428409/100000000 = -0.97428409 | .31717358 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 |
+| Hubbard/square_inf_0.6_8 | -130757207/100000000 = -1.30757207 | -2891337/3125000 = -0.92522784 | .38234423 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 |
+
+Two collinear even/odd horizontal matching charge-Cayley layers improve prior orthogonal circuit trials by .01567831/.01859349. Exact fixed-density continuum momentum-cell Slater state, normalized charge gates and causal cones ≤8 sites. Independent all 12-term covariance, exact CAR gate maps, directed determinant and norm pruning replay pass for both. [Proof, independent audit and failed architecture screens](research/certified-hubbard-U8-dilute-collinear-upper). Both rigorous first upper candidates significantly above extrapolated numerical centers, no claim of numerical record or phase classification; research-only, do not submit as a competitive record. No additional TDL IDs (fills two missing upper endpoints).
