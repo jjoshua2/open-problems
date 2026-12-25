@@ -1,0 +1,1634 @@
+{
+  "witnesses": [
+    {
+      "name": "step-defect_cap-10",
+      "R": "10",
+      "a": "7",
+      "rc": "7/4",
+      "lambda_lower": "-374949/1000000",
+      "gamma": "4617/71680",
+      "mu": "4617/71680",
+      "dual_support_radius": "5/4",
+      "dual_Dirichlet_norm": "120472576/625",
+      "defect_coeff_pair_only": "4617/71680",
+      "defect_coeff_charge_joint": "4617/71680",
+      "event_coeff_pair_only": "4617/71680",
+      "event_coeff_charge_joint": "4617/71680",
+      "defect_coeff_charge_only": "625/240945152",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "7/4",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "7/4",
+              "0"
+            ]
+          ]
+        },
+        {
+          "lo": "7/4",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "7/4",
+              "23/8",
+              "586110220664807496165468147233435627087/1092123902603953995776000000000000000000000"
+            ],
+            [
+              "23/8",
+              "4",
+              "2141200916523540582248424528610944819583502239/354810715148338654584451072000000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "5",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "9/2",
+              "316856563841452800436339359131860377629/92645678880227130312200000000000000000000"
+            ],
+            [
+              "9/2",
+              "5",
+              "110576556952473758500191116507205111/115965233008932457150000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [],
+      "outside_floor": "-214895711/1204725760"
+    },
+    {
+      "name": "step-any_cap_per_n-10",
+      "R": "10",
+      "a": "7",
+      "rc": "9/4",
+      "lambda_lower": "-368479/1000000",
+      "gamma": "397348729/10842531840",
+      "mu": "397348729/5421265920",
+      "dual_support_radius": "3/4",
+      "dual_Dirichlet_norm": "602362880/243",
+      "defect_coeff_pair_only": "397348729/10842531840",
+      "defect_coeff_charge_joint": "99337729/2710632960",
+      "event_coeff_pair_only": "397348729/5421265920",
+      "event_coeff_charge_joint": "397348729/5421265920",
+      "defect_coeff_charge_only": "243/1204725760",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "9/4",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "9/4",
+              "0"
+            ]
+          ]
+        },
+        {
+          "lo": "9/4",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "9/4",
+              "4",
+              "76580187272068692539646158317428928199/9390984792803056396800000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "5",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "5",
+              "1782124360075984712670300306307901/2789272748635286976562500000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [],
+      "outside_floor": "-1015188793/5421265920"
+    },
+    {
+      "name": "smooth-defect_cap-10",
+      "R": "10",
+      "a": "7",
+      "rc": "3",
+      "lambda_lower": "-46243/125000",
+      "gamma": "361/5000",
+      "mu": "361/5000",
+      "dual_support_radius": "0",
+      "dual_Dirichlet_norm": null,
+      "defect_coeff_pair_only": "361/5000",
+      "defect_coeff_charge_joint": "361/5000",
+      "event_coeff_pair_only": "361/5000",
+      "event_coeff_charge_joint": "361/5000",
+      "defect_coeff_charge_only": "0",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "3/2",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "3/8",
+              "0"
+            ],
+            [
+              "3/8",
+              "3/4",
+              "401384370107770776950187133542445692789/251675896466242954854400000000000000000000"
+            ],
+            [
+              "3/4",
+              "9/8",
+              "4522937514612638328315655596808544830127/1283547071977839069757440000000000000000000"
+            ],
+            [
+              "9/8",
+              "3/2",
+              "11321639310428155158050679035991202881/827881238375799193600000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "3/2",
+          "hi": "3",
+          "plus": true,
+          "cover": [
+            [
+              "3/2",
+              "15/8",
+              "68822855581831841498859724352491/3460205665701299486720000000000000"
+            ],
+            [
+              "15/8",
+              "9/4",
+              "17060212965006115787343982979954163903/2738233753552723348815872000000000000000"
+            ],
+            [
+              "9/4",
+              "21/8",
+              "39685712634390482289928858105091834107/473074993357599539200000000000000000000"
+            ],
+            [
+              "21/8",
+              "3",
+              "48499047791412371304007678511762583913/81475155936093300326400000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "3",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "3",
+              "4",
+              "46134526253234346601689/3361400000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "5",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "5",
+              "233046660289635103711744997/192756121600000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [
+        [
+          "0",
+          "3/2",
+          "201382439/2352980000"
+        ],
+        [
+          "3/2",
+          "15/8",
+          "24277186777/1927561216000"
+        ],
+        [
+          "15/8",
+          "33/16",
+          "67155864409/123363917824000"
+        ],
+        [
+          "33/16",
+          "135/64",
+          "53832156112491/631623259258880000"
+        ],
+        [
+          "135/64",
+          "69/32",
+          "48603166627369/505298607407104000"
+        ],
+        [
+          "69/32",
+          "9/4",
+          "26695521102053/39476453703680000"
+        ],
+        [
+          "9/4",
+          "3",
+          "741666197/150590720000"
+        ]
+      ],
+      "outside_floor": "-219022453/1176490000"
+    },
+    {
+      "name": "smooth-any_cap_per_n-10",
+      "R": "10",
+      "a": "7",
+      "rc": "3",
+      "lambda_lower": "-385243/1000000",
+      "gamma": "361/5000",
+      "mu": "361/2500",
+      "dual_support_radius": "0",
+      "dual_Dirichlet_norm": null,
+      "defect_coeff_pair_only": "361/5000",
+      "defect_coeff_charge_joint": "361/5000",
+      "event_coeff_pair_only": "361/2500",
+      "event_coeff_charge_joint": "361/2500",
+      "defect_coeff_charge_only": "0",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "3/2",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "3/8",
+              "0"
+            ],
+            [
+              "3/8",
+              "3/4",
+              "58316558600272691284891024655066361420139/48321772121518647332044800000000000000000000"
+            ],
+            [
+              "3/4",
+              "9/8",
+              "215340483535987751081015517729080274424373/58676437576129786046054400000000000000000000"
+            ],
+            [
+              "9/8",
+              "3/2",
+              "35368698467437481648966985522738736770321/3391001552387273496985600000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "3/2",
+          "hi": "3",
+          "plus": true,
+          "cover": [
+            [
+              "3/2",
+              "15/8",
+              "651011864756969310417609187859095179/22145316260488316715008000000000000000"
+            ],
+            [
+              "15/8",
+              "9/4",
+              "1959838143251608755390039992515338927880771/308051297274681376741785600000000000000000000"
+            ],
+            [
+              "9/4",
+              "21/8",
+              "34652810809471727389938773180649921077203/484428793198181928140800000000000000000000"
+            ],
+            [
+              "21/8",
+              "3",
+              "68874903916326684937655659833402207821/15276591738017493811200000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "3",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "3",
+              "4",
+              "46545096611153368094609/3361400000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "5",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "5",
+              "236350418401254865495399013/192756121600000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [
+        [
+          "0",
+          "3/2",
+          "201382439/2352980000"
+        ],
+        [
+          "3/2",
+          "15/8",
+          "24277186777/1927561216000"
+        ],
+        [
+          "15/8",
+          "33/16",
+          "67155864409/123363917824000"
+        ],
+        [
+          "33/16",
+          "135/64",
+          "53832156112491/631623259258880000"
+        ],
+        [
+          "135/64",
+          "69/32",
+          "48603166627369/505298607407104000"
+        ],
+        [
+          "69/32",
+          "9/4",
+          "26695521102053/39476453703680000"
+        ],
+        [
+          "9/4",
+          "3",
+          "741666197/150590720000"
+        ]
+      ],
+      "outside_floor": "-303965031/1176490000"
+    },
+    {
+      "name": "step-defect_cap-15",
+      "R": "15",
+      "a": "19/2",
+      "rc": "3",
+      "lambda_lower": "-189471/500000",
+      "gamma": "79656629/2822752860",
+      "mu": "79656629/2822752860",
+      "dual_support_radius": "5/2",
+      "dual_Dirichlet_norm": "47045881/1250",
+      "defect_coeff_pair_only": "79656629/2822752860",
+      "defect_coeff_charge_joint": "79656629/2822752860",
+      "event_coeff_pair_only": "79656629/2822752860",
+      "event_coeff_charge_joint": "79656629/2822752860",
+      "defect_coeff_charge_only": "625/47045881",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "3",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "3",
+              "0"
+            ]
+          ]
+        },
+        {
+          "lo": "3",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "3",
+              "4",
+              "1339624567351317230111414025139/64782178137000000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "15/2",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "39/8",
+              "29903634417171856339204785496003242781/13453235693722413320512500000000000000000"
+            ],
+            [
+              "39/8",
+              "23/4",
+              "39038286878643067582125370740082358284057933/30505023362935724913878630400000000000000000000"
+            ],
+            [
+              "23/4",
+              "53/8",
+              "261081036879283714198814457267341523677846101/14106740070780673269969715200000000000000000000"
+            ],
+            [
+              "53/8",
+              "113/16",
+              "325051966021012138175135429452401819708325288965029281/15146996814293929220845326423608524800000000000000000000"
+            ],
+            [
+              "113/16",
+              "233/32",
+              "3007231992349456647699303540027554151303995574642137062339/5545012593776721609167057097154608758784000000000000000000000"
+            ],
+            [
+              "233/32",
+              "15/2",
+              "3682717930627637515368255896706239843567433784760989769011/52245978064292997127227332236716225331200000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [],
+      "outside_floor": "-505273873/5645505720"
+    },
+    {
+      "name": "step-any_cap_per_n-15",
+      "R": "15",
+      "a": "19/2",
+      "rc": "7/2",
+      "lambda_lower": "-378299/1000000",
+      "gamma": "30761856/1646605835",
+      "mu": "61523712/1646605835",
+      "dual_support_radius": "2",
+      "dual_Dirichlet_norm": "235229405/2048",
+      "defect_coeff_pair_only": "30761856/1646605835",
+      "defect_coeff_charge_joint": "30769024/1646605835",
+      "event_coeff_pair_only": "61523712/1646605835",
+      "event_coeff_charge_joint": "61523712/1646605835",
+      "defect_coeff_charge_only": "1024/235229405",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "7/2",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "7/2",
+              "0"
+            ]
+          ]
+        },
+        {
+          "lo": "7/2",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "7/2",
+              "4",
+              "134360433056492208477034758277/3549735526400000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "15/2",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "23/4",
+              "38875975606040079754519918506141775400257563/379681455356522722326740992000000000000000000000"
+            ],
+            [
+              "23/4",
+              "53/8",
+              "64423329800795948035331561877279470162022923/3037451642852181778613927936000000000000000000"
+            ],
+            [
+              "53/8",
+              "113/16",
+              "295257091309513151715872182707616885271737115477590447/163071943365394911267424158690259763200000000000000000000"
+            ],
+            [
+              "113/16",
+              "15/2",
+              "50551474679656173753194653634116208343258175561649333/17165467722673148554465700914764185600000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [],
+      "outside_floor": "-1299431131/13172846680"
+    },
+    {
+      "name": "smooth-defect_cap-15",
+      "R": "15",
+      "a": "19/2",
+      "rc": "4",
+      "lambda_lower": "-378617/1000000",
+      "gamma": "3389/100000",
+      "mu": "3389/100000",
+      "dual_support_radius": "3/2",
+      "dual_Dirichlet_norm": "235229405/486",
+      "defect_coeff_pair_only": "3389/100000",
+      "defect_coeff_charge_joint": "3389/100000",
+      "event_coeff_pair_only": "3389/100000",
+      "event_coeff_charge_joint": "3389/100000",
+      "defect_coeff_charge_only": "243/235229405",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "9/4",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "9/4",
+              "0"
+            ]
+          ]
+        },
+        {
+          "lo": "9/4",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "9/4",
+              "25/8",
+              "3140439396880446287266843901359173253259013955617049/132787153883250142032045386362068664320000000000000000"
+            ],
+            [
+              "25/8",
+              "4",
+              "324115814889360926056989/7737809375000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "15/2",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "39/8",
+              "1620090086566578415857430399277/1719846862540800000000000000000000"
+            ],
+            [
+              "39/8",
+              "23/4",
+              "12038938410711377412784670421150099087/4526155654865774182400000000000000000000"
+            ],
+            [
+              "23/4",
+              "53/8",
+              "715957295014426904497261765084331939/394491593942158540800000000000000000000"
+            ],
+            [
+              "53/8",
+              "113/16",
+              "18556562147481827574649402647020346853788423/1186504547989133507271065600000000000000000000"
+            ],
+            [
+              "113/16",
+              "15/2",
+              "79244778716842364537128723426313697094127/168047107153856463844147200000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [
+        [
+          "0",
+          "9/4",
+          "400693847747/2352294050000"
+        ],
+        [
+          "9/4",
+          "25/8",
+          "6808239609/12043745536000"
+        ],
+        [
+          "25/8",
+          "207/64",
+          "12548657056103/289049892864000000"
+        ],
+        [
+          "207/64",
+          "107/32",
+          "4239216485132089/3157195629789184000"
+        ],
+        [
+          "107/32",
+          "57/16",
+          "10090487374353241/1233279542886400000"
+        ],
+        [
+          "57/16",
+          "4",
+          "16974121/409600000"
+        ]
+      ],
+      "outside_floor": "-447739003209/4704588100000"
+    },
+    {
+      "name": "smooth-any_cap_per_n-15",
+      "R": "15",
+      "a": "19/2",
+      "rc": "9/2",
+      "lambda_lower": "-380207/1000000",
+      "gamma": "1033/25000",
+      "mu": "1033/12500",
+      "dual_support_radius": "1",
+      "dual_Dirichlet_norm": "235229405/64",
+      "defect_coeff_pair_only": "1033/25000",
+      "defect_coeff_charge_joint": "48598555073/1176147025000",
+      "event_coeff_pair_only": "1033/12500",
+      "event_coeff_charge_joint": "1033/12500",
+      "defect_coeff_charge_only": "32/235229405",
+      "blocks": [
+        {
+          "lo": "0",
+          "hi": "9/4",
+          "plus": true,
+          "cover": [
+            [
+              "0",
+              "9/8",
+              "0"
+            ],
+            [
+              "9/8",
+              "9/4",
+              "1372784383298868719158795996376259144201/466648668621864383283200000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "9/4",
+          "hi": "4",
+          "plus": true,
+          "cover": [
+            [
+              "9/4",
+              "43/16",
+              "13199312149362998023985690587808588475173864460428995172203/201016400602367306447007160780765676961792000000000000000000"
+            ],
+            [
+              "43/16",
+              "25/8",
+              "483080095083514081708259416241184519902063127872834007686581/20290092935801449994494785291308535518330880000000000000000000"
+            ],
+            [
+              "25/8",
+              "4",
+              "502167916914289005160789636852578683/7001131342461936413969421386718750000"
+            ]
+          ]
+        },
+        {
+          "lo": "4",
+          "hi": "9/2",
+          "plus": false,
+          "cover": [
+            [
+              "4",
+              "9/2",
+              "96617325500238786205147142348921518387/67764446457268452281100000000000000000000"
+            ]
+          ]
+        },
+        {
+          "lo": "9/2",
+          "hi": "15/2",
+          "plus": false,
+          "cover": [
+            [
+              "9/2",
+              "6",
+              "136863861261002917239909739/75273409600000000000000000000"
+            ],
+            [
+              "6",
+              "27/4",
+              "13256316880699814716421259237/4817498214400000000000000000000"
+            ],
+            [
+              "27/4",
+              "15/2",
+              "8433588371567554724994244679250382237/3907345311427094118400000000000000000000"
+            ]
+          ]
+        }
+      ],
+      "pair_certificate": [
+        [
+          "0",
+          "9/4",
+          "486791889247/4704588100000"
+        ],
+        [
+          "9/4",
+          "45/16",
+          "84218051664821/3853998571520000"
+        ],
+        [
+          "45/16",
+          "99/32",
+          "917587900475957/246655908577280000"
+        ],
+        [
+          "99/32",
+          "207/64",
+          "28875197007258769/78929890744729600000"
+        ],
+        [
+          "207/64",
+          "27/8",
+          "66576753242309/6166397714432000000"
+        ],
+        [
+          "27/8",
+          "9/2",
+          "249318924481/301093638400000"
+        ]
+      ],
+      "outside_floor": "-169271918271/1176147025000"
+    }
+  ],
+  "rows": [
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "R": "10",
+      "N": 2,
+      "results": [
+        {
+          "witness": "step-defect_cap-10",
+          "radius": "7/4",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-64188774901/58824500000",
+          "budget": "191569800912017/2100887605250000",
+          "mean_single_lower": "73041118673/250000000000",
+          "mean_single_pair_only_lower": "73041118673/250000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "176958881327/500000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-10",
+          "radius": "9/4",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-63427585871/58824500000",
+          "budget": "82192157650041/1050443802625000",
+          "mean_single_lower": "0",
+          "mean_single_pair_only_lower": "0",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1/2"
+        },
+        {
+          "witness": "smooth-defect_cap-10",
+          "radius": "3",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-7949992707/7353062500",
+          "budget": "341079831966929/4201775210500000",
+          "mean_single_lower": "437845058457/1000000000000",
+          "mean_single_pair_only_lower": "437845058457/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "70269367693/250000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-10",
+          "radius": "3",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-65399853707/58824500000",
+          "budget": "29352859366113/262610950656250",
+          "mean_single_lower": "56486887883/250000000000",
+          "mean_single_pair_only_lower": "56486887883/250000000000",
+          "all_single_probability_lower": "56486887883/250000000000",
+          "all_single_pair_only_lower": "56486887883/250000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "193513112117/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-10",
+        "radius": "3",
+        "energy_upper": "-50000599757/50000300000",
+        "tilted_floor": "-7949992707/7353062500",
+        "budget": "341079831966929/4201775210500000",
+        "mean_single_lower": "437845058457/1000000000000",
+        "mean_single_pair_only_lower": "437845058457/1000000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "70269367693/250000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-10",
+        "radius": "3",
+        "energy_upper": "-50000599757/50000300000",
+        "tilted_floor": "-65399853707/58824500000",
+        "budget": "29352859366113/262610950656250",
+        "mean_single_lower": "56486887883/250000000000",
+        "mean_single_pair_only_lower": "56486887883/250000000000",
+        "all_single_probability_lower": "56486887883/250000000000",
+        "all_single_pair_only_lower": "56486887883/250000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "193513112117/500000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_4_O_R10_none",
+      "R": "10",
+      "N": 4,
+      "results": [
+        {
+          "witness": "step-defect_cap-10",
+          "radius": "7/4",
+          "energy_upper": "-200001949551/100000000000",
+          "tilted_floor": "-64142774901/29412250000",
+          "budget": "2127080597674401/11764900000000000",
+          "mean_single_lower": "298263870961/1000000000000",
+          "mean_single_pair_only_lower": "298263870961/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "8771701613/25000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-10",
+          "radius": "9/4",
+          "energy_upper": "-200001949551/100000000000",
+          "tilted_floor": "-63381585871/29412250000",
+          "budget": "1822604985674401/11764900000000000",
+          "mean_single_lower": "0",
+          "mean_single_pair_only_lower": "0",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1/2"
+        },
+        {
+          "witness": "smooth-defect_cap-10",
+          "radius": "3",
+          "energy_upper": "-200001949551/100000000000",
+          "tilted_floor": "-7944242707/3676531250",
+          "budget": "1891547299674401/11764900000000000",
+          "mean_single_lower": "27705404341/62500000000",
+          "mean_single_pair_only_lower": "27705404341/62500000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "34794595659/125000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-10",
+          "radius": "3",
+          "energy_upper": "-200001949551/100000000000",
+          "tilted_floor": "-65353853707/29412250000",
+          "budget": "2611512120074401/11764900000000000",
+          "mean_single_lower": "231388962531/1000000000000",
+          "mean_single_pair_only_lower": "231388962531/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "76861103747/200000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-10",
+        "radius": "3",
+        "energy_upper": "-200001949551/100000000000",
+        "tilted_floor": "-7944242707/3676531250",
+        "budget": "1891547299674401/11764900000000000",
+        "mean_single_lower": "27705404341/62500000000",
+        "mean_single_pair_only_lower": "27705404341/62500000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "34794595659/125000000000"
+      },
+      "best_all": {
+        "witness": "step-defect_cap-10",
+        "radius": "7/4",
+        "energy_upper": "-200001949551/100000000000",
+        "tilted_floor": "-64142774901/29412250000",
+        "budget": "2127080597674401/11764900000000000",
+        "mean_single_lower": "298263870961/1000000000000",
+        "mean_single_pair_only_lower": "298263870961/1000000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "8771701613/25000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_6_O_R10_none",
+      "R": "10",
+      "N": 6,
+      "results": [
+        {
+          "witness": "step-defect_cap-10",
+          "radius": "7/4",
+          "energy_upper": "-150001631349/50000000000",
+          "tilted_floor": "-192382324703/58824500000",
+          "budget": "1590690543721499/5882450000000000",
+          "mean_single_lower": "60059209683/200000000000",
+          "mean_single_pair_only_lower": "60059209683/200000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "349851975793/1000000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-10",
+          "radius": "9/4",
+          "energy_upper": "-150001631349/50000000000",
+          "tilted_floor": "-190098757613/58824500000",
+          "budget": "1362333834721499/5882450000000000",
+          "mean_single_lower": "0",
+          "mean_single_pair_only_lower": "0",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1/2"
+        },
+        {
+          "witness": "smooth-defect_cap-10",
+          "radius": "3",
+          "energy_upper": "-150001631349/50000000000",
+          "tilted_floor": "-23826978121/7353062500",
+          "budget": "1414040570221499/5882450000000000",
+          "mean_single_lower": "445099421469/1000000000000",
+          "mean_single_pair_only_lower": "445099421469/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "138725144633/500000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-10",
+          "radius": "3",
+          "energy_upper": "-150001631349/50000000000",
+          "tilted_floor": "-196015561121/58824500000",
+          "budget": "1954014185521499/5882450000000000",
+          "mean_single_lower": "14575119659/62500000000",
+          "mean_single_pair_only_lower": "14575119659/62500000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "47924880341/125000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-10",
+        "radius": "3",
+        "energy_upper": "-150001631349/50000000000",
+        "tilted_floor": "-23826978121/7353062500",
+        "budget": "1414040570221499/5882450000000000",
+        "mean_single_lower": "445099421469/1000000000000",
+        "mean_single_pair_only_lower": "445099421469/1000000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "138725144633/500000000000"
+      },
+      "best_all": {
+        "witness": "step-defect_cap-10",
+        "radius": "7/4",
+        "energy_upper": "-150001631349/50000000000",
+        "tilted_floor": "-192382324703/58824500000",
+        "budget": "1590690543721499/5882450000000000",
+        "mean_single_lower": "60059209683/200000000000",
+        "mean_single_pair_only_lower": "60059209683/200000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "349851975793/1000000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_8_O_R10_none",
+      "R": "10",
+      "N": 8,
+      "results": [
+        {
+          "witness": "step-defect_cap-10",
+          "radius": "7/4",
+          "energy_upper": "-100001002269/25000000000",
+          "tilted_floor": "-9159967843/2100875000",
+          "budget": "151276723464917/420175000000000",
+          "mean_single_lower": "75325284529/250000000000",
+          "mean_single_pair_only_lower": "75325284529/250000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "174674715471/500000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-10",
+          "radius": "9/4",
+          "energy_upper": "-100001002269/25000000000",
+          "tilted_floor": "-9051226553/2100875000",
+          "budget": "129528465464917/420175000000000",
+          "mean_single_lower": "0",
+          "mean_single_pair_only_lower": "0",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1/2"
+        },
+        {
+          "witness": "smooth-defect_cap-10",
+          "radius": "3",
+          "energy_upper": "-100001002269/25000000000",
+          "tilted_floor": "-1134481101/262609375",
+          "budget": "134452916464917/420175000000000",
+          "mean_single_lower": "445996084993/1000000000000",
+          "mean_single_pair_only_lower": "445996084993/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "2164077793/7812500000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-10",
+          "radius": "3",
+          "energy_upper": "-100001002269/25000000000",
+          "tilted_floor": "-9332979101/2100875000",
+          "budget": "185878975064917/420175000000000",
+          "mean_single_lower": "58524644517/250000000000",
+          "mean_single_pair_only_lower": "58524644517/250000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "191475355483/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-10",
+        "radius": "3",
+        "energy_upper": "-100001002269/25000000000",
+        "tilted_floor": "-1134481101/262609375",
+        "budget": "134452916464917/420175000000000",
+        "mean_single_lower": "445996084993/1000000000000",
+        "mean_single_pair_only_lower": "445996084993/1000000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "2164077793/7812500000"
+      },
+      "best_all": {
+        "witness": "step-defect_cap-10",
+        "radius": "7/4",
+        "energy_upper": "-100001002269/25000000000",
+        "tilted_floor": "-9159967843/2100875000",
+        "budget": "151276723464917/420175000000000",
+        "mean_single_lower": "75325284529/250000000000",
+        "mean_single_pair_only_lower": "75325284529/250000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "174674715471/500000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_10_O_R10_none",
+      "R": "10",
+      "N": 10,
+      "results": [
+        {
+          "witness": "step-defect_cap-10",
+          "radius": "7/4",
+          "energy_upper": "-125001289137/25000000000",
+          "tilted_floor": "-64115174901/11764900000",
+          "budget": "1322517059571087/2941225000000000",
+          "mean_single_lower": "150955209507/500000000000",
+          "mean_single_pair_only_lower": "150955209507/500000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "349044790493/1000000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-10",
+          "radius": "9/4",
+          "energy_upper": "-125001289137/25000000000",
+          "tilted_floor": "-63353985871/11764900000",
+          "budget": "1132219802071087/2941225000000000",
+          "mean_single_lower": "0",
+          "mean_single_pair_only_lower": "0",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1/2"
+        },
+        {
+          "witness": "smooth-defect_cap-10",
+          "radius": "3",
+          "energy_upper": "-125001289137/25000000000",
+          "tilted_floor": "-7940792707/1470612500",
+          "budget": "1175308748321087/2941225000000000",
+          "mean_single_lower": "223269819213/500000000000",
+          "mean_single_pair_only_lower": "223269819213/500000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "276730180787/1000000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-10",
+          "radius": "3",
+          "energy_upper": "-125001289137/25000000000",
+          "tilted_floor": "-65326253707/11764900000",
+          "budget": "1625286761071087/2941225000000000",
+          "mean_single_lower": "234642131501/1000000000000",
+          "mean_single_pair_only_lower": "234642131501/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1530715737/4000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-10",
+        "radius": "3",
+        "energy_upper": "-125001289137/25000000000",
+        "tilted_floor": "-7940792707/1470612500",
+        "budget": "1175308748321087/2941225000000000",
+        "mean_single_lower": "223269819213/500000000000",
+        "mean_single_pair_only_lower": "223269819213/500000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "276730180787/1000000000000"
+      },
+      "best_all": {
+        "witness": "step-defect_cap-10",
+        "radius": "7/4",
+        "energy_upper": "-125001289137/25000000000",
+        "tilted_floor": "-64115174901/11764900000",
+        "budget": "1322517059571087/2941225000000000",
+        "mean_single_lower": "150955209507/500000000000",
+        "mean_single_pair_only_lower": "150955209507/500000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "349044790493/1000000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "R": "15",
+      "N": 2,
+      "results": [
+        {
+          "witness": "step-defect_cap-15",
+          "radius": "3",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-35643837156853/35284410750000",
+          "budget": "1437631290678786781969/141137643000000000000000",
+          "mean_single_lower": "102440181239/125000000000",
+          "mean_single_pair_only_lower": "102440181239/125000000000",
+          "all_single_probability_lower": "39940181239/62500000000",
+          "all_single_pair_only_lower": "39940181239/62500000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "22559818761/250000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-15",
+          "radius": "7/2",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-71196922809257/70568821500000",
+          "budget": "1256128281780786781969/141137643000000000000000",
+          "mean_single_lower": "761857412927/1000000000000",
+          "mean_single_pair_only_lower": "76180192193/100000000000",
+          "all_single_probability_lower": "76180192193/100000000000",
+          "all_single_pair_only_lower": "76180192193/100000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "119071293537/1000000000000"
+        },
+        {
+          "witness": "smooth-defect_cap-15",
+          "radius": "4",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-71241804579731/70568821500000",
+          "budget": "1345891822728786781969/141137643000000000000000",
+          "mean_single_lower": "859309190151/1000000000000",
+          "mean_single_pair_only_lower": "859309190151/1000000000000",
+          "all_single_probability_lower": "718618380303/1000000000000",
+          "all_single_pair_only_lower": "718618380303/1000000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "2813816197/40000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-15",
+          "radius": "9/2",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-71466213432101/70568821500000",
+          "budget": "1794709527468786781969/141137643000000000000000",
+          "mean_single_lower": "211532002581/250000000000",
+          "mean_single_pair_only_lower": "211531875933/250000000000",
+          "all_single_probability_lower": "211531875933/250000000000",
+          "all_single_pair_only_lower": "211531875933/250000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "38467997419/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-15",
+        "radius": "4",
+        "energy_upper": "-1000000526696717/1000000000000000",
+        "tilted_floor": "-71241804579731/70568821500000",
+        "budget": "1345891822728786781969/141137643000000000000000",
+        "mean_single_lower": "859309190151/1000000000000",
+        "mean_single_pair_only_lower": "859309190151/1000000000000",
+        "all_single_probability_lower": "718618380303/1000000000000",
+        "all_single_pair_only_lower": "718618380303/1000000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "2813816197/40000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-15",
+        "radius": "9/2",
+        "energy_upper": "-1000000526696717/1000000000000000",
+        "tilted_floor": "-71466213432101/70568821500000",
+        "budget": "1794709527468786781969/141137643000000000000000",
+        "mean_single_lower": "211532002581/250000000000",
+        "mean_single_pair_only_lower": "211531875933/250000000000",
+        "all_single_probability_lower": "211531875933/250000000000",
+        "all_single_pair_only_lower": "211531875933/250000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "38467997419/500000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_4_O_R15_none",
+      "R": "15",
+      "N": 4,
+      "results": [
+        {
+          "witness": "step-defect_cap-15",
+          "radius": "3",
+          "energy_upper": "-200000123213/100000000000",
+          "tilted_floor": "-11879344118951/5880735125000",
+          "budget": "94293298496664347/4704588100000000000",
+          "mean_single_lower": "411218972281/500000000000",
+          "mean_single_pair_only_lower": "411218972281/500000000000",
+          "all_single_probability_lower": "36218972281/125000000000",
+          "all_single_pair_only_lower": "36218972281/125000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "88781027719/1000000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-15",
+          "radius": "7/2",
+          "energy_upper": "-200000123213/100000000000",
+          "tilted_floor": "-23728437736419/11761470250000",
+          "budget": "82193097903464347/4704588100000000000",
+          "mean_single_lower": "191565451779/250000000000",
+          "mean_single_pair_only_lower": "191551835603/250000000000",
+          "all_single_probability_lower": "21296587393/40000000000",
+          "all_single_pair_only_lower": "21296587393/40000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "58434548221/500000000000"
+        },
+        {
+          "witness": "smooth-defect_cap-15",
+          "radius": "4",
+          "energy_upper": "-200000123213/100000000000",
+          "tilted_floor": "-23743398326577/11761470250000",
+          "budget": "88177333966664347/4704588100000000000",
+          "mean_single_lower": "430868846683/500000000000",
+          "mean_single_pair_only_lower": "430868846683/500000000000",
+          "all_single_probability_lower": "55868846683/125000000000",
+          "all_single_pair_only_lower": "55868846683/125000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "69131153317/1000000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-15",
+          "radius": "9/2",
+          "energy_upper": "-200000123213/100000000000",
+          "tilted_floor": "-23818201277367/11761470250000",
+          "budget": "118098514282664347/4704588100000000000",
+          "mean_single_lower": "848119823077/1000000000000",
+          "mean_single_pair_only_lower": "848119323043/1000000000000",
+          "all_single_probability_lower": "696238646087/1000000000000",
+          "all_single_pair_only_lower": "696238646087/1000000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "37970044231/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-15",
+        "radius": "4",
+        "energy_upper": "-200000123213/100000000000",
+        "tilted_floor": "-23743398326577/11761470250000",
+        "budget": "88177333966664347/4704588100000000000",
+        "mean_single_lower": "430868846683/500000000000",
+        "mean_single_pair_only_lower": "430868846683/500000000000",
+        "all_single_probability_lower": "55868846683/125000000000",
+        "all_single_pair_only_lower": "55868846683/125000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "69131153317/1000000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-15",
+        "radius": "9/2",
+        "energy_upper": "-200000123213/100000000000",
+        "tilted_floor": "-23818201277367/11761470250000",
+        "budget": "118098514282664347/4704588100000000000",
+        "mean_single_lower": "848119823077/1000000000000",
+        "mean_single_pair_only_lower": "848119323043/1000000000000",
+        "all_single_probability_lower": "696238646087/1000000000000",
+        "all_single_pair_only_lower": "696238646087/1000000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "37970044231/500000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_6_O_R15_none",
+      "R": "15",
+      "N": 6,
+      "results": [
+        {
+          "witness": "step-defect_cap-15",
+          "radius": "3",
+          "energy_upper": "-300000210137/100000000000",
+          "tilted_floor": "-106908292270559/35284410750000",
+          "budget": "421994349982712909/14113764300000000000",
+          "mean_single_lower": "823411076901/1000000000000",
+          "mean_single_pair_only_lower": "823411076901/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1765889231/20000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-15",
+          "radius": "7/2",
+          "energy_upper": "-300000210137/100000000000",
+          "tilted_floor": "-213544330027771/70568821500000",
+          "budget": "367543447313312909/14113764300000000000",
+          "mean_single_lower": "767731399533/1000000000000",
+          "mean_single_pair_only_lower": "191919319317/250000000000",
+          "all_single_probability_lower": "75757957951/250000000000",
+          "all_single_pair_only_lower": "75757957951/250000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "58067150117/500000000000"
+        },
+        {
+          "witness": "smooth-defect_cap-15",
+          "radius": "4",
+          "energy_upper": "-300000210137/100000000000",
+          "tilted_floor": "-213678975339193/70568821500000",
+          "budget": "394472509597712909/14113764300000000000",
+          "mean_single_lower": "862548000017/1000000000000",
+          "mean_single_pair_only_lower": "862548000017/1000000000000",
+          "all_single_probability_lower": "87644000053/500000000000",
+          "all_single_pair_only_lower": "87644000053/500000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "8590749999/125000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-15",
+          "radius": "9/2",
+          "energy_upper": "-300000210137/100000000000",
+          "tilted_floor": "-214352201896303/70568821500000",
+          "budget": "529117821019712909/14113764300000000000",
+          "mean_single_lower": "848784421383/1000000000000",
+          "mean_single_pair_only_lower": "424391961769/500000000000",
+          "all_single_probability_lower": "273175885307/500000000000",
+          "all_single_pair_only_lower": "273175885307/500000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "75607789309/1000000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-15",
+        "radius": "4",
+        "energy_upper": "-300000210137/100000000000",
+        "tilted_floor": "-213678975339193/70568821500000",
+        "budget": "394472509597712909/14113764300000000000",
+        "mean_single_lower": "862548000017/1000000000000",
+        "mean_single_pair_only_lower": "862548000017/1000000000000",
+        "all_single_probability_lower": "87644000053/500000000000",
+        "all_single_pair_only_lower": "87644000053/500000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "8590749999/125000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-15",
+        "radius": "9/2",
+        "energy_upper": "-300000210137/100000000000",
+        "tilted_floor": "-214352201896303/70568821500000",
+        "budget": "529117821019712909/14113764300000000000",
+        "mean_single_lower": "848784421383/1000000000000",
+        "mean_single_pair_only_lower": "424391961769/500000000000",
+        "all_single_probability_lower": "273175885307/500000000000",
+        "all_single_pair_only_lower": "273175885307/500000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "75607789309/1000000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_8_O_R15_none",
+      "R": "15",
+      "N": 8,
+      "results": [
+        {
+          "witness": "step-defect_cap-15",
+          "radius": "3",
+          "energy_upper": "-80975553506922797482970548/20247593238359562225605787",
+          "tilted_floor": "-35635129956853/8821102687500",
+          "budget": "2410647900241447488333926900983119437/59535366376766787479871563007084187500",
+          "mean_single_lower": "410321217979/500000000000",
+          "mean_single_pair_only_lower": "410321217979/500000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "89678782021/1000000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-15",
+          "radius": "7/2",
+          "energy_upper": "-80975553506922797482970548/20247593238359562225605787",
+          "tilted_floor": "-71179508409257/17642205375000",
+          "budget": "4208795951198718267074935161749356753/119070732753533574959743126014168375000",
+          "mean_single_lower": "763550289143/1000000000000",
+          "mean_single_pair_only_lower": "763495192613/1000000000000",
+          "all_single_probability_lower": "10796154091/200000000000",
+          "all_single_pair_only_lower": "10796154091/200000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "118224855429/1000000000000"
+        },
+        {
+          "witness": "smooth-defect_cap-15",
+          "radius": "4",
+          "energy_upper": "-80975553506922797482970548/20247593238359562225605787",
+          "tilted_floor": "-71224390179731/17642205375000",
+          "budget": "4511711895323707681772521674329401099/119070732753533574959743126014168375000",
+          "mean_single_lower": "107530326431/125000000000",
+          "mean_single_pair_only_lower": "107530326431/125000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "17469673569/250000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-15",
+          "radius": "9/2",
+          "energy_upper": "-80975553506922797482970548/20247593238359562225605787",
+          "tilted_floor": "-71448799032101/17642205375000",
+          "budget": "6026291615948654755260454237229622829/119070732753533574959743126014168375000",
+          "mean_single_lower": "846893584951/1000000000000",
+          "mean_single_pair_only_lower": "10586163511/12500000000",
+          "all_single_probability_lower": "387572323521/1000000000000",
+          "all_single_pair_only_lower": "387572323521/1000000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "3062128301/40000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-15",
+        "radius": "4",
+        "energy_upper": "-80975553506922797482970548/20247593238359562225605787",
+        "tilted_floor": "-71224390179731/17642205375000",
+        "budget": "4511711895323707681772521674329401099/119070732753533574959743126014168375000",
+        "mean_single_lower": "107530326431/125000000000",
+        "mean_single_pair_only_lower": "107530326431/125000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "17469673569/250000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-15",
+        "radius": "9/2",
+        "energy_upper": "-80975553506922797482970548/20247593238359562225605787",
+        "tilted_floor": "-71448799032101/17642205375000",
+        "budget": "6026291615948654755260454237229622829/119070732753533574959743126014168375000",
+        "mean_single_lower": "846893584951/1000000000000",
+        "mean_single_pair_only_lower": "10586163511/12500000000",
+        "all_single_probability_lower": "387572323521/1000000000000",
+        "all_single_pair_only_lower": "387572323521/1000000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "3062128301/40000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_10_O_R15_none",
+      "R": "15",
+      "N": 10,
+      "results": [
+        {
+          "witness": "step-defect_cap-15",
+          "radius": "3",
+          "energy_upper": "-101219441883653496853713185/20247593238359562225605787",
+          "tilted_floor": "-11878183158951/2352294050000",
+          "budget": "2406730125933779835440353685237199437/47628293101413429983897250405667350000",
+          "mean_single_lower": "410466963539/500000000000",
+          "mean_single_pair_only_lower": "410466963539/500000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "89533036461/1000000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-15",
+          "radius": "7/2",
+          "energy_upper": "-101219441883653496853713185/20247593238359562225605787",
+          "tilted_floor": "-23726115816419/4704588100000",
+          "budget": "4200960402583382961287788730257516753/95256586202826859967794500811334700000",
+          "mean_single_lower": "152798097887/200000000000",
+          "mean_single_pair_only_lower": "381967747739/500000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "118004755283/1000000000000"
+        },
+        {
+          "witness": "smooth-defect_cap-15",
+          "radius": "4",
+          "energy_upper": "-101219441883653496853713185/20247593238359562225605787",
+          "tilted_floor": "-23741076406577/4704588100000",
+          "budget": "4503876346708372375985375242837561099/95256586202826859967794500811334700000",
+          "mean_single_lower": "430242664959/500000000000",
+          "mean_single_pair_only_lower": "430242664959/500000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "69757335041/1000000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-15",
+          "radius": "9/2",
+          "energy_upper": "-101219441883653496853713185/20247593238359562225605787",
+          "tilted_floor": "-23815879357367/4704588100000",
+          "budget": "6018456067333319449473307805737782829/95256586202826859967794500811334700000",
+          "mean_single_lower": "169418531617/200000000000",
+          "mean_single_pair_only_lower": "847092154669/1000000000000",
+          "all_single_probability_lower": "58865193337/250000000000",
+          "all_single_pair_only_lower": "58865193337/250000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "38226835479/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-15",
+        "radius": "4",
+        "energy_upper": "-101219441883653496853713185/20247593238359562225605787",
+        "tilted_floor": "-23741076406577/4704588100000",
+        "budget": "4503876346708372375985375242837561099/95256586202826859967794500811334700000",
+        "mean_single_lower": "430242664959/500000000000",
+        "mean_single_pair_only_lower": "430242664959/500000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "69757335041/1000000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-15",
+        "radius": "9/2",
+        "energy_upper": "-101219441883653496853713185/20247593238359562225605787",
+        "tilted_floor": "-23815879357367/4704588100000",
+        "budget": "6018456067333319449473307805737782829/95256586202826859967794500811334700000",
+        "mean_single_lower": "169418531617/200000000000",
+        "mean_single_pair_only_lower": "847092154669/1000000000000",
+        "all_single_probability_lower": "58865193337/250000000000",
+        "all_single_pair_only_lower": "58865193337/250000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "38226835479/500000000000"
+      }
+    }
+  ]
+}

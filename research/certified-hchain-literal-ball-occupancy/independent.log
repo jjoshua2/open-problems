@@ -1,0 +1,19 @@
+step-defect_cap-10 witness PASS
+step-any_cap_per_n-10 witness PASS
+smooth-defect_cap-10 witness PASS
+smooth-any_cap_per_n-10 witness PASS
+step-defect_cap-15 witness PASS
+step-any_cap_per_n-15 witness PASS
+smooth-defect_cap-15 witness PASS
+smooth-any_cap_per_n-15 witness PASS
+59 26 all exact covers
+Hchain/chain_2_O_R10_none all endpoint PASS
+Hchain/chain_4_O_R10_none all endpoint PASS
+Hchain/chain_6_O_R10_none all endpoint PASS
+Hchain/chain_8_O_R10_none all endpoint PASS
+Hchain/chain_10_O_R10_none all endpoint PASS
+Hchain/chain_2_O_R15_none all endpoint PASS
+Hchain/chain_4_O_R15_none all endpoint PASS
+Hchain/chain_6_O_R15_none all endpoint PASS
+Hchain/chain_8_O_R15_none all endpoint PASS
+Hchain/chain_10_O_R15_none all endpoint PASS
