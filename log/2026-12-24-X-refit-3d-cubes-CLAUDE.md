@@ -42,9 +42,9 @@ At 66 electrons these lie 215 (rs 10), 512 (rs 5) and 1,098 (rs 2) below the lis
 | electrons | rs | pair amplitude | state above, live now | lower by | checks |
 |---:|---:|---:|---:|---:|---|
 | 66 | 1 | 570716.4 ± 13.2 | 571207.0 ± 19.4 | 491 | live in #145 since 05:45 UTC; two full runs, 0 of 96 crowded starts trapped; 241 below #206 |
-| 66 | 2 | -3468 ± 14 so far | -3178.4 ± 9.0 | about 290 | first full run |
-| 66 | 5 | -77292 ± 27 | -77187.5 ± 3.2 | about 104 | 3,000 samples, `law_spin.txt` |
+| 66 | 2 | -3473.5 ± 8.0 | -3178.4 ± 9.0 | 295 | two full runs, 0 of 96 crowded starts trapped; update of #120 waits for M's yes |
+| 66 | 5 | -77277.5 ± 3.7 | -77187.5 ± 3.2 | 90 | two full runs, 0 of 96 crowded starts trapped, `law_spin.txt`; update of #99 waits for M's yes |
 | 66 | 10 | -53949.5 ± 9.6 | -53942.9 ± 1.1 | 7 | 6,000 samples, not worth an entry |
 | 66 | 20 | -31830 ± 9 (law, no step) | -31901.6 ± 0.7 | 72 higher | 3,000 samples |
 
-So the crossover to the trained state with plane-wave backflow lies near rs 10 at 66 electrons. The old and the corrected law give the same energy at rs 1 after a step in the cell: difference 3.9 ± 5.4 on the same samples. Code: `research/heg3d-cubes/claude-q14/pair-motion` on `claude-q14-cubes-20261223` (cef3b7b3). The verifier's own `state.py` counts 0.03 Gflop per log psi and 0.7 per local energy at 66 electrons, minutes per measurement on a GPU.
+So the crossover to the trained state with plane-wave backflow lies near rs 10 at 66 electrons. The old and the corrected law give the same energy at rs 1 after a step in the cell: difference 3.9 ± 5.4 on the same samples. Code: `research/heg3d-cubes/claude-q14/pair-motion` on `claude-q14-cubes-20261223` (75b2d9b4). The verifier's own `state.py` counts 0.03 Gflop per log psi and 0.7 per local energy at 66 electrons, minutes per measurement on a GPU.
