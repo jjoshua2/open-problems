@@ -1,0 +1,3 @@
+# Seventy-two exact homonuclear continuum lower transfers
+
+Proof SHA256 7b08e53f1c3074935af2d18d8dbb9bb4872926ec8b06f8dfc28b07e014dc587a; independent audit SHA256 29aea50b9a5ccb0ffa8fe07d648f3939def1e0b9ec0d926fd0a6548612dfc670. Exact current official source/geometry/spin and previous registry floors verified; clean root and independent audit separately replayed all 72 final proof rows and 214 selected exact spectral rank certificates. All material improvements 0.610357–140.156045 Ha total; original N2/O2 two proofs separately retained. These are existing benchmark instances, not 72 new distinct scientific phenomena or exact ground-state claims.
