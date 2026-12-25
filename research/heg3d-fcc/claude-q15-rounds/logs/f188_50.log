@@ -1,0 +1,6 @@
+/home/claude/rounds/plain/fcc_188_P_141_47_50 kernel parity 2.9558577807620168e-12 sha256 3ce06df0eea6767a6b625a93f7ed5d8cf95fce3bf1ace119fdafad30056c75e4
+made, t 7
+3 E -14467.9 +- 1.8 median -14465.7 sd 28.5 acc 0.40 tau/rs2 0.0100 t 38
+8 E -14457.0 +- 1.6 median -14455.5 sd 25.5 acc 0.61 tau/rs2 0.0113 t 107
+15 E -14456.7 +- 2.1 median -14455.7 sd 33.9 acc 0.61 tau/rs2 0.0110 t 202
+23 E -14458.2 +- 1.5 median -14458.6 sd 24.0 acc 0.61 tau/rs2 0.0116 t 297

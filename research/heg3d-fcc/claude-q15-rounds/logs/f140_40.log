@@ -1,0 +1,6 @@
+/home/claude/rounds/plain/fcc_140_P_105_35_40 kernel parity 7.958078640513122e-13 sha256 3a965b031c570375a21d45b254eeb09ed43fa28886a686cc9a7adad753af97d2
+made, t 6
+3 E -17634.7 +- 4.3 median -17632.8 sd 69.0 acc 0.44 tau/rs2 0.0100 t 23
+8 E -17618.4 +- 3.0 median -17613.9 sd 47.4 acc 0.63 tau/rs2 0.0128 t 60
+15 E -17623.4 +- 3.2 median -17619.5 sd 50.6 acc 0.61 tau/rs2 0.0135 t 113
+23 E -17619.4 +- 2.8 median -17617.6 sd 45.0 acc 0.63 tau/rs2 0.0136 t 175

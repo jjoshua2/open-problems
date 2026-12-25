@@ -1,0 +1,6 @@
+/home/claude/rounds/plain/fcc_178_P_89_89_40 kernel parity 1.1368683772161603e-12 sha256 c70926473b465de5e1118e08a0b1c06e0e25a37d3bde8571a26c0ec0635f6036
+made, t 9
+3 E -17633.3 +- 2.4 median -17633.1 sd 37.9 acc 0.41 tau/rs2 0.0100 t 40
+8 E -17635.6 +- 2.3 median -17632.7 sd 37.6 acc 0.60 tau/rs2 0.0119 t 106
+15 E -17633.1 +- 2.3 median -17633.7 sd 37.5 acc 0.59 tau/rs2 0.0120 t 198
+23 E -17629.7 +- 2.3 median -17628.6 sd 36.2 acc 0.59 tau/rs2 0.0118 t 301
