@@ -1,0 +1,73 @@
+{
+  "title": "Independent exact crossed-ruby TDL upper and inter-ring exchange audit, S=1/2 and S=1",
+  "status": "PASS. No claim of phase identification or better nominal literature energy.",
+  "immutable_input": {
+    "archive": "qmbl_crossedruby_upper.tar.gz",
+    "sha256": "4ea7896bff77d3cd6f8ebddebbd5dbcabb57eb33e8c565e095025aa35c8ee1d0",
+    "durable_blob": "7a8388940fb186fe890f494a0636103fd5c1e454",
+    "repo": "jjoshua2/open-problems",
+    "manifest_all_ok": true,
+    "witness_half_sha256": "77b2928e65c16e2a73034cf0260505add47bb08de07cca8e0ff8d0f25fa3adb6",
+    "witness_one_sha256": "4d0bbb2d72abb67802400e59b6cb91886ecb5215671e50db4b3532e5d5d7d4eb"
+  },
+  "source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "raw": {
+      "tdl/Heisenberg/crossedruby_inf.json": {
+        "pin": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+        "live": "c1c0c980b64033ddc8a6827650b743076d248ec4"
+      },
+      "tdl/Heisenberg/crossedruby_inf_S1.json": {
+        "pin": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+        "live": "4b4cfb33df5f4ef9412ed21ffb994160689e5162"
+      },
+      "LICENSE": {
+        "pin": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+        "live": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+      },
+      "DATA.md": {
+        "pin": "475927abffb00c79cf909fc5428046f9b63c905b",
+        "live": "475927abffb00c79cf909fc5428046f9b63c905b"
+      }
+    },
+    "primary": "Schäfer, Placke, Benton, Moessner, PRL 131 096702 (2023), arXiv:2210.07235v3, https://arxiv.org/pdf/2210.07235v3 Fig1(b,d) visually inspected, Table I, Table S3, Table S4",
+    "note": "QMBL actual crossedruby has non-overlapping hexagons in triangular ring arrangement, 4 equal exchange bonds at each facing ring edge; spin1/2 and spin1. Physical energies S·S per site J=1; raw TDL storage 4× confirmed explicit source rows from both models. Published nominal dressed-ring values −.48946(5) and −1.490(1) are stronger numerically but linked-cluster truncation not outward enclosed, no rigorous use or record claim."
+  },
+  "blobs": {
+    "independent_CRT_code": "9db6b180de0bdb945586c420351716448542391b",
+    "independent_CRT_log": "8f87189a24b4ef25e37d4c9099d17b2df4706488",
+    "directed_replay_compare_code": "28c60126b25f67001b8d02a367ad3c96b6fa6fc0",
+    "directed_replay_compare_log": "ce3ed7db9d199f20a0a3a3d50e36e01716c41954",
+    "original_exact_replay_log": "901c96a0b55b4b1a97eb56e683fdb80e7fada736"
+  },
+  "proof_review": [
+    "2×2 tile has four full disjoint rings, 24 spins. Six directions in axial triangular graph, neighbor's opposing edge index k+3. Independent geometry enumerated every unordered pair of 144 ring centers on L12 torus and identified direction via full six modular displacements; actual ring and crossing edges each unique, each of 864 physical spins degree6. Totals 2592 bonds, 720 inter-ring bonds strictly internal to one of 36 tiles. Every 24-spin tile has 24 ring bonds and 5 ring-ring links ×4 bonds =20 internal-cross; 44 exact intra-tile bonds, 28 cross-tile bonds per tile (72 total per tile weighting), all compatible L even and ≥4 by coordinate pattern, repeat indefinitely. Connected lattice (triangular centers with connected rings and four adjacent links). Boundary edge/volume vanishes for other van Hove boxes, so product energy is genuine TDL upper not finite extrapolation.",
+    "All wavefunction entries dyadic integers; tensor coefficient C defines actual state Σ C_abcd v_a⊗v_b⊗v_c⊗v_d. Norm is C^T G^⊗4 C, not C^T C; G=V^TV and full nonorthogonal local matrix elements included. Frozen V column support exact ring total magnetization, signed spin inversion via exact integer column pairing and coefficient relation, every nonzero C entry total Mz0. Hence exact local <Sx>=<Sy>=0 by fixed total magnetic weight and <Sz>=0 by complement eigenstate. Does not need claim exact SU2 singlet for trial. Independent exhaustive nonzero coefficient checks and physical basis inversion checks passed. Repeated product cross-tile bonds expectation zero exactly. S1 ladder P=S+/sqrt2 integer tridiagonal, physical H=ZZ+PP†+P†P (both transitions √2). S½ 4H=ZZ+2(PP†+P†P) with Z=2Sz, P=S+; physical factor4 applied after contraction, appropriate source storage factor4 independent of spin.",
+    "Fresh original arbitrary-integer contraction both spin witnesses exited0 and returned exact fractions identical frozen source. Independent alternate full CRT arithmetic reconstructs norm Q and numerator N via ten distinct checked primes below 2^23; all 4-axis local tensor matrix dot length <=32 on nonnegative integer residues <p have products and partial sums <=K(p−1)^2<2^53, binary64 exact; convert before reduction. Final scalar int64 chunk length1024 absolute bound <2^63. CRT product 230 bits exceeds 2× worst absolute contraction bound from C_1-norm squared times product local max abs entries and sum coefficients. Bounds bits S1 den207,num212; S½ den208,num214. Full signed N and positive Q uniquely recovered exact, not just modular spot check. Direct dense explicit physical ring spin operations independently generate V^T H V, V^T G V, V^T Z_i V, V^T P_i V. Int64 guard 729*24*2^40<2^63. Both exact CRT N/Q physical fraction match original and stored directed intervals.",
+    "Distinct directed binary64 replay also reproduced both interval JSON objects exactly. Input integer casts exact (<2^53) and scale dyadic. Norm/error propagation per contraction using exact outward sqrt of Frobenius norm squared and Schur row/column norm product; dot absolute forward bound gamma_K; previous error multiplied by operator norm, plus local arithmetic error. Final pairing gamma_(N+1) with C norm. Absolute underflow allowances conservative for fixed small dyadic operations; actual dyadic grid exponents far above subnormal even after four products. Width S1 1.74755e−10, S½ 7.06616e−10, exact ratios contained. S½ directed rounded upper −.476170752 is one decimal grid less sharp than exact −.476170753, no inconsistency.",
+    "Frozen positive q Marshall congruence proof independently reconstructed both six-ring H sector matrices using direct permutation of on-site digits and sign flip of every nearest-neighbor exchange (bipartite even ring). q positive; all offdiagonal after sign gauge nonpositive; exact ratio L=min_i (Aq)_i/q_i divided physical normalization6 or24, outward rounded down. diag(q)(A−6factor L I)diag(q) symmetric with nonnegative row sums and nonpositive offdiag, hence PSD. Six spin-halves or six integer spins total spin integer; each SU2 multiplet contains Mz0, and ring H invariant, so sector floor extends all states without singlet restriction. Exact ratios S½ −491575928495/1052333811976 (per site before rounding), S1 −168263540378/117155815719. Local integer summation overflow guard independently checked.",
+    "Ground correlation inference: H=H_rings+V_cross. H_rings≥N L_ring operator inequality in arbitrary global states, so for all ground-state energy density limits e<=U, V_cross/N<=U−L_ring. This is average physical exchange across all inter-ring bonds (2N count), not ordered phase, not claim each bond has negative expectation. For zero local moment states this is connected; without zero moments merely total correlation. Independent isolated ring singlet products have zero cross terms and are excluded. Symmetry-broken product states or mixed symmetry restorations not excluded by this argument; neither general VBC, quantum paramagnet, excitation gap nor TDL phase assignment follows. Prior stronger global floors −.541 and −1.62 cited existing proof only, not needed/revalidated in this audit."
+  ],
+  "exact_results": [
+    {
+      "S": "1/2",
+      "E": "-286939703961276951033611973659994694341971243363201787919841/602598337137090877824513689068119033720135697284983460062316",
+      "physical_upper": "-476170753/1000000000",
+      "raw_upper": "-476170753/250000000",
+      "ring_floor": "-467129273/1000000000",
+      "cross_per_site_upper": "-226037/25000000",
+      "cross_mean_per_bond_upper": "-226037/50000000"
+    },
+    {
+      "S": "1",
+      "E": "-28064699347980587545375306692338669651043386397451411247934799/19283333980024833409930324908636784323269615726811192351628200",
+      "physical_upper": "-1455386261/1000000000",
+      "raw_upper": "-1455386261/250000000",
+      "ring_floor": "-1436237197/1000000000",
+      "cross_per_site_upper": "-2393633/125000000",
+      "cross_mean_per_bond_upper": "-2393633/250000000"
+    }
+  ],
+  "repro": "Extract immutable archive into parent directory as qmbl_crossedruby_upper, then run independent_CRT_code with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -u script.py from parent; original source verify(file,True) imported directly to avoid writing frozen receipts."
+}
