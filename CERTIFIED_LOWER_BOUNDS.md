@@ -3799,3 +3799,13 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_30_O_R1.8_ccpvdz | -793137/1000000 Ha | -2379411/100000 | HC-GAUSSIAN-RANGE | ready, independent interval replay |
 
 | Hchain/chain_10_O_R1.8_ccpvqz | -770377/1000000 Ha | -770377/100000 | HC-GAUSSIAN-CONTRACT | ready, directed intervals and independent numerical check ([replay](research/certified-hchain-gaussian-range/qz_registered.json)) |
+
+### HC-GAUSSIAN-FIT: larger finite-basis systems and finer Gaussian reference search
+
+[Proof and matched interval replays](https://github.com/jjoshua2/open-problems/tree/fd2c2205f8fb6331f500052a22b4f628a38520f3/research/certified-hchain-gaussian-range). Two independent interval evaluations. For the optimized H10, a single Gaussian reference wins; tested mixtures are not superior.
+
+| Instance | Certified lower/site | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_10_O_R1.8_ccpvdz | -2386/3125 Ha | -4772/625 | HC-GAUSSIAN-FIT | ready, independent interval replay |
+| Hchain/chain_30_O_R2.8_ccpvdz | -67953/100000 Ha | -203859/10000 | HC-GAUSSIAN-FIT | ready, independent interval replay |
+| Hchain/chain_50_O_R1.8_ccpvdz | -2487/3125 Ha | -4974/125 | HC-GAUSSIAN-FIT | ready, independent interval replay |
