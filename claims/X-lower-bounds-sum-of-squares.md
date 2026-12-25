@@ -10,18 +10,19 @@ branch: claude/project-thread-y4dqlj (fork PR 29)
 
 **Wider since 21:25Z:** also floors by the same method for the Hubbard cells (all fillings, U and t'), Bose-Hubbard, plain square, triangular, honeycomb and open-edge magnets, until about 05:00Z. Not touching t-J or the gas. The timed-trial cells stay out.
 
-**Done so far (25 December, 02:00Z), all in `CERTIFIED_LOWER_BOUNDS.md`:**
+**Done so far (25 December, 02:32Z), all in `CERTIFIED_LOWER_BOUNDS.md`:**
 
 - SOS-SQ: 41 square J1-J2 cells (commit `fb516970`).
 - FSOS 131 Hubbard cells, BSOS 8 Bose-Hubbard cells, ENT 16 frustrated magnets, RPC, SOS-O and SOS-R 71 open, cylindrical and large square cells (commit `1bcc6928`).
 - ENT16K: 10 kagome cells, certificate by the thread on the triangular magnet (commit `01024342`).
-- SOS-W: 63 square cells with more four-spin operators (commit `0a36ea4`).
+- SOS-W: 63 square J1-J2 cells with more four-spin operators (commit `0a36ea40`), and 49 plain square cells, periodic and open, from a better 10x10 certificate (commit `920ef8f6`).
 
 **Still open:**
 
 - the entropy condition for t-J and Hubbard cells: certificates are in `research/proved-bounds/entropy-fermions`, a separate agent is trying to break them, not registered;
 - Hubbard with five-fermion operators on three sites: in work;
 - transverse-field Ising squares: in work;
+- more steps of the last search stage for the other 8x8 and 10x10 certificates;
 - the timed-trial cells stay out, also where a floor exists already.
 
 **Success:** a floor above the one in `CERTIFIED_LOWER_BOUNDS.md`, with positivity and coefficient matching checked independently of the solver.
