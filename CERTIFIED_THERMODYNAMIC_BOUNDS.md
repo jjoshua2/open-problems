@@ -183,7 +183,7 @@ Exact rational lower-envelope LP over local operator witnesses and independent r
 |---|---:|---:|---:|---:|---|
 | ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.428216320 | [-1.8339132,-1.71286528] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
 
-[Exact proof and restored independent audit](research/certified-shastry-tdl-g08). Independent fresh exact replay passed corrected entropy lower, eight affine symmetries, 28 disjoint paired sites and all 40 bond expectation contractions. The original entropy lower is credited; new deterministic upper is above extrapolated center and is not a numerical record. No phase conclusion.
+[Exact proof and restored independent audit](research/certified-shastry-tdl-g08). Independent fresh exact replay passed corrected entropy lower, eight affine symmetries, 28 disjoint paired sites and all 40 bond expectation contractions. The original entropy lower is credited; new deterministic upper is above extrapolated center and is not a numerical record. No phase conclusion. The upper candidate was submitted in [QMBL #69](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/69), pending review.
 
 ## Research-only continuum H2 dispersion, sharper finite-distance theorem
 
