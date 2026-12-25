@@ -1,0 +1,50 @@
+Triangular spin-1/2 Heisenberg checker #353517: compact deterministic candidate, verification receipt.
+Source PR head used: 06b2227a55713b9a546f9fc5ad68cc8cd9bf3b85 in jjoshua2/open-math-agents.
+Pinned run.py: Git blob 189da0926fd16f0ae0c4d43c1b94ecc98936fd3f; SHA256 aaa91b6e09fbf12c90dc07357e83cbaab25eeb812b07633d37a05286f69800f6; 267021 bytes.
+Candidate: Git blob 1099cd1030871e8e94951daf6b02011a47bb4af7; SHA256 681b22590031052082f912415da4ecdc34efbd65c8f6e340816d886962677106; 191087 ASCII bytes. Connector read-back matched all bytes; Python independently asserted Git object SHA, parsed AST, and printed SHA256 before execution.
+Execution: cloud scratch process, fresh Python with -I -B -u; taskset -c 8; timeout 590s; bash ulimit -v 2097152 (KiB RLIMIT_AS). Source supplied as base64 lines to a small Python wrapper, decoded in memory, validated hash, sys.argv=["run.py"], exec(compile(raw,"run.py","exec"),globals()). No source asset or network data used by checker at runtime. Original checker sets OPENBLAS_NUM_THREADS, OMP_NUM_THREADS and MKL_NUM_THREADS each to 1 before importing NumPy. No concurrent worker in this invocation. Exit code 0.
+Measured checker wall 521.339787787 seconds, max RSS 1567076 KiB (1.49448 GiB). Strict virtual-memory limit enforced. Exact rational output [-355281/625000,-1093719/2000000] = [-0.5684496,-0.5468595]. For requested [-284227/500000,-1367/2500] = [-0.568454,-0.5468], both endpoint inclusion inequalities hold (lower margin 0.0000044; upper margin 0.0000595). This is a local cold proof replay, not upstream mathematical acceptance.
+Combined stdout and stderr, chronological terminal output (CRLF normalized to LF):
+COLD_SHA256 681b22590031052082f912415da4ecdc34efbd65c8f6e340816d886962677106
+[  17.3 s] basis of 16 spins, corrected error 6.267209361914042e-11
+[  32.3 s] operator K
+[  45.3 s] round 1 value -2.877800
+[  53.1 s] round 2 value -0.567523 change 3.0e+00
+[  60.8 s] round 3 value -0.568123 change 1.4e+00
+[  68.4 s] round 4 value -0.568428 change 4.9e-01
+[  75.5 s] round 5 value -0.568370 change 2.2e-01
+[  82.6 s] round 6 value -0.568422 change 1.2e-01
+[  89.8 s] round 7 value -0.568411 change 6.7e-02
+[  97.1 s] round 8 value -0.568407 change 3.7e-02
+[ 104.3 s] round 9 value -0.568414 change 2.4e-02
+[ 112.5 s] round 10 value -0.568411 change 1.8e-02
+[ 120.7 s] round 11 value -0.568411 change 1.3e-02
+[ 129.0 s] round 12 value -0.568412 change 1.0e-02
+[ 137.2 s] round 13 value -0.568412 change 8.0e-03
+[ 145.6 s] round 14 value -0.568412 change 6.6e-03
+[ 153.8 s] round 15 value -0.568412 change 5.5e-03
+[ 162.1 s] round 16 value -0.568412 change 4.8e-03
+[ 170.2 s] round 17 value -0.568412 change 4.3e-03
+[ 180.2 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 191.8 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 203.3 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 215.2 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 238.8 s] corrected floor -0.5684495554048372 delta 1.016199357921641e-05 eps 4.628441722593758e-10
+[ 238.8 s] lower end proved: -0.5684496  peak memory 1.40 GB
+[ 240.1 s] strip of 8 rows, bond dimension 32 energy per column -4.299606
+[ 241.8 s] strip of 8 rows, bond dimension 64 energy per column -4.345184
+[ 246.7 s] strip of 8 rows, bond dimension 128 energy per column -4.366303
+[ 271.5 s] strip of 8 rows, bond dimension 256 energy per column -4.378054
+[ 377.5 s] strip of 8 rows, bond dimension 400 energy per column -4.383163
+[ 391.8 s] strip state: isometry error 8.4e-15, change of the bond density per column 3.1e-13 (trace norm), 28 steps
+[ 401.9 s]   edge A six spins: error 1.3e-09, 10.0 s
+[ 457.2 s]   ten spins: error 1.9e-09, 55.3 s
+[ 467.3 s]   edge B six spins: error 1.5e-09, 10.1 s
+[ 467.5 s]   pairs inside: -3.852597199, error 1.3e-05, 75.6 s
+[ 476.9 s]   weights of the ten-spin density of edge B: norm 0.936, 85.0 s
+[ 512.4 s]   ten spins, edge B: 221 combinations, cut off 9.4e-06, error 1.3e-07, 35.5 s
+[ 512.4 s]   seam: -5.067476335 for two columns, error 9.5e-05
+[ 521.3 s]   energy per site -0.546873797, arithmetic error 5.9e-06, finite blocks 8.3e-06
+[ 521.3 s] upper end proved: -0.5468595  peak memory 1.49 GB
+{"interval": ["-355281/625000", "-1093719/2000000"]}
+COLD_WALL_SECONDS 521.339787787 RSS_KiB 1567076

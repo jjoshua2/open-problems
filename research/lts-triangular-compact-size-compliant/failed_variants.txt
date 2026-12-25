@@ -1,0 +1,55 @@
+Triangular #353517 negative/recovery record.
+D source 190844 bytes SHA256 28f0e399234ab3a88771181eba37a5bb8987358705aae44099fe547f5d07fa3b: original upper gate restored, fixed five D400 sweeps, half-X overlap proposal re-certified, 17 single and four double lower updates. Root full D reached correct lower and exact gate, but failed at line709 Half.walk allocation of shape(221,400,400), 270MiB, strict 2GiB. Root own earlier logs establish this; child did not independently replay unpatched D end-to-end.
+Block-walk-only version 191016 bytes SHA256 ec0959f3d6e2817ede9df167c7753ebf1d96f9f2612c68d9a4147bf47a2436cb; Git blob 771907df53d915d98135c36bf3c8387628a6e0a7. Initial upper-only replay interrupted by executor reset (no result); recovered full replay using source hash, one CPU8, RLIMIT_AS=2097152KiB, timeout590s, fresh Python -I -B -u, failed earlier in gather's np.tensordot 270MiB temporary at 467s; exit status 1. Exact lower, gate, pairs-inside and ten-spin density recovered before failure. Combined stdout/stderr follows:
+COLD_SHA256 ec0959f3d6e2817ede9df167c7753ebf1d96f9f2612c68d9a4147bf47a2436cb
+[  17.8 s] basis of 16 spins, corrected error 6.267209361914042e-11
+[  33.4 s] operator K
+[  45.3 s] round 1 value -2.877800
+[  52.2 s] round 2 value -0.567523 change 3.0e+00
+[  59.2 s] round 3 value -0.568123 change 1.4e+00
+[  66.0 s] round 4 value -0.568428 change 4.9e-01
+[  73.1 s] round 5 value -0.568370 change 2.2e-01
+[  80.0 s] round 6 value -0.568422 change 1.2e-01
+[  86.8 s] round 7 value -0.568411 change 6.7e-02
+[  93.8 s] round 8 value -0.568407 change 3.7e-02
+[ 100.8 s] round 9 value -0.568414 change 2.4e-02
+[ 107.9 s] round 10 value -0.568411 change 1.8e-02
+[ 115.6 s] round 11 value -0.568411 change 1.3e-02
+[ 123.2 s] round 12 value -0.568412 change 1.0e-02
+[ 130.3 s] round 13 value -0.568412 change 8.0e-03
+[ 137.1 s] round 14 value -0.568412 change 6.6e-03
+[ 144.3 s] round 15 value -0.568412 change 5.5e-03
+[ 151.6 s] round 16 value -0.568412 change 4.8e-03
+[ 159.9 s] round 17 value -0.568412 change 4.3e-03
+[ 169.6 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 181.8 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 192.5 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 203.8 s] double round, value -0.568412 gap 0.00000 -> -0.568412
+[ 226.7 s] corrected floor -0.5684495554048372 delta 1.016199357921641e-05 eps 4.628441722593758e-10
+[ 226.8 s] lower end proved: -0.5684496  peak memory 1.40 GB
+[ 227.9 s] strip of 8 rows, bond dimension 32 energy per column -4.299606
+[ 229.2 s] strip of 8 rows, bond dimension 64 energy per column -4.345184
+[ 234.8 s] strip of 8 rows, bond dimension 128 energy per column -4.366303
+[ 259.2 s] strip of 8 rows, bond dimension 256 energy per column -4.378054
+[ 364.2 s] strip of 8 rows, bond dimension 400 energy per column -4.383163
+[ 379.8 s] strip state: isometry error 8.4e-15, change of the bond density per column 3.1e-13 (trace norm), 28 steps
+[ 391.3 s]   edge A six spins: error 1.3e-09, 11.3 s
+[ 446.5 s]   ten spins: error 1.9e-09, 55.2 s
+[ 457.2 s]   edge B six spins: error 1.5e-09, 10.7 s
+[ 457.4 s]   pairs inside: -3.852597199, error 1.3e-05, 77.5 s
+[ 467.2 s]   weights of the ten-spin density of edge B: norm 0.936, 87.2 s
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+  File "run.py", line 959, in <module>
+  File "run.py", line 788, in main
+  File "run.py", line 770, in certified_upper
+  File "run.py", line 761, in seam_energy
+  File "run.py", line 708, in value
+  File "run.py", line 706, in gather
+  File "[site-packages]/numpy/_core/numeric.py", line 1211, in tensordot
+    res = dot(at, bt)
+          ^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 270. MiB for an array with shape (221, 160000) and data type float64
+
+Final both-block version adds output-column blocks of 16 in gather plus the walk block fix; see successful receipt separately. No tolerance or cut-off loosened and no public refs touched.
+Additional discarded variants: zero-L proposal abandoned due slow convergence; half-X 14+2 certified -0.5684609, too loose by 0.0000069, then 17+4 re-certification gave -0.5684496. Coarsening GATE_G by nearest multiple of four did not preserve upper-state quality: fixed five-sweep upper proposal preserved D400 strip energy -4.383163 but pairs inside -3.746245720 versus -3.852597199, norm .710 versus .936 and 416 combinations; 508MiB temporary allocation failed. Original exact GATE_G restored in D; no assertion coarse gate was valid for requested upper.
