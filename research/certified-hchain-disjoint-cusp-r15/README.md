@@ -1,0 +1,25 @@
+# Disjoint cusp supersolution transfer to R=15 hydrogen chains
+
+All five actual open, basis-free neutral finite Hchain instances at R=15 Bohr are certified: N=2,4,6,8,10, fixed N_up=N_down=N/2. Their pinned official input revision is 8f93cdc52874c5da118c520485f6ce9b5d2eda16; current default raw source was independently fetched and matched byte for byte. SHA values in certificate.json. QMBL Apache license preserved. No claim of exact ground energies, no Monte Carlo. Full continuum fixed-nucleus Hamiltonian, no assumed localized electron occupancy. Energies in Hartree total, not per site.
+
+Same independently audited operator proof as the prior R=10 packet (full parent theory in PARENT_CUSP_PROOF.md and PARENT_SMEAR_PROOF.md). Only numerical witness changed. Uniform ball smear a=17/2, disjoint radial derivative support L=15/2, polynomial w rational with w(0)=1 and w(1)=0. Barta ground state transformation proves one-body residual floor λ >= -0.36166. Spectator pair convexity term U(R-r)+U(R+r) covers every actual geometry, including ends by overestimating absent neighbors. For this radius 2a=17, R+Lt crosses cutoff at t=4/15, second neighbors cannot contribute. Nuclear term exact sum over pairs, only first neighbors. Outside support use at most two axial nuclei at distances >=L and at most two in each interval [mR,(m+1)R) for m>=1. Independent exact replay verifies overlap density, residual kernel, h and derivative sign polynomials, every Bernstein box, all source metadata/hashes and finite nuclear pair counts. All energy endpoints rounded down to 1e-12 Ha.
+
+| N | certified lower total | previous total | new remaining deficit below -N/2 |
+|--:|--:|--:|--:|
+|2|-1.005638162751|-1.191294|.005638162751|
+|4|-2.011241547074|-2.382588|.011241547074|
+|6|-3.016844931398|-3.573882|.016844931398|
+|8|-4.022448315722|-4.765176|.022448315722|
+|10|-5.028051700045|-5.956470|.028051700045|
+
+These eliminate about 97% of the former deficit to separated neutral atoms, not 97% of unknown ground-state error. H4 has existing audited deterministic continuum upper -2.00000123213 total, explicitly linked on issue #62. Exact neutral-atom threshold -2 via four independent H 1s eigenenergies. Thus fixed-R neutral binding strictly positive at least 1.23213 microHa, at most 11241.547074 microHa. No claim about lowest charged fragment threshold, equilibrium atomization, or matching stochastic central estimate. binding_H4.json and upper_binding_receipt/ preserve reproducible pinned dependency and fresh exact matrix contraction output; prior full independent primary integral regeneration for R15 passed. Other four instances need separately audited upper below neutral atom threshold before nonzero binding claim.
+
+## Negative transfers and scope
+Numerical screening (not proof) for actual R3.2 and 3.6 continuum chains yields lower floors near -1.134/-1.017 Ha/e, dominated by current -0.944/-0.919. R4.2 only actual registry candidate STO6G N50 has existing -0.5214/e (screen -0.885/e; no transfer). R20 screen approaches -0.50117/e but no actual continuum R20 IDs in pinned Hchain inventory. R10 previous stronger exact endpoint for H2 and separately audited cusp gains on N4/6/8/10 not duplicated. Five R15 rows basis-free, no named-basis identical geometry in existing inventory. For genuine named-basis Hamiltonian restriction continuum lower transfers by variational subspace inclusion only when all coordinates, charges, sector, operator terms and nuclear constants match exactly; no such new stronger transfer claimed here.
+
+Heteronuclear scalar-smear method has analytic structural failure. In neutral molecule with nuclei charges Z_A and N=sum Z_A, positive Coulomb square gives residual by common normalized positive ball smear, scalar one-body residual floor λ, and total floor Nλ+sum_{A<B} Z_A Z_B U(R_AB) -(N+sum_A Z_A²)v(0)/2. Valid without occupancy assumptions. But λ cannot exceed either 0 (trial far away) or hydrogenic 1s Rayleigh near deepest nucleus Z: <= -Z²/2+Z v(0), since v(r)<=v(0) and other residual attractions nonpositive. Nuclear residual <= actual nuclear repulsion. For actual wide neutral BeO example R9.015, N12, Z4/8, this entire scalar proof ceiling is
+  12 min(0,-32+8v0) -46v0 +32/R <= -184+32/R ≈ -180.450 Ha,
+far weaker than already exact registry -119.102 Ha. Holds for any positive common smear radius and any one-body supersolution here. Diagnoses absent Pauli shell information; does not exclude future multi-rank or localization refinements. Source and comparator in hetero_negative.json.
+
+## Reproduction
+Python + SymPy; python replay.py is standalone, no external ledger needed. certify.py constructs witness with current external CSV (not required for replay); screen.py/refine.py use SciPy and NumPy only for exploratory optimization. Upper dependency separately reproduce by download exact archive and audit listed on pinned commit in binding_H4.json/issue62, verify SHA256, extract proof, python verify.py include-r15 (or regenerate per original README). All source JSON Git blob IDs recomputable.

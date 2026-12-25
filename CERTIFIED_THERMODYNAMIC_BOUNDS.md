@@ -106,3 +106,28 @@ Spin-balanced fixed-density t=1 open-block product of explicitly normalized AP m
 ## Rescaled shift and extended excitation Galerkin space (Shastry–Sutherland, research only)
 
 The exact γ=13/16 zero-sum shift rescaling, η=1/16, and β1=125/512, β2=171/1024 projector reserve pass all eight rational PSD blocks. Independent actual-patch pair coverage ≤2/3 gives effective D=2 reserve (β1+2β2)/3; no permanent pair occupancy assumption. Exact finite-support spin-projected translation-orbit Galerkin trials, including 14 final integer replays, improve previous triplet/singlet upper bounds. **Strict lowest excitation spin 1 throughout 0≤g≤0.470569**, up from .414364. At g=.47 the triplet upper .7198908836335 < competing lower .7213704778361. At g=.65 universal floor .005564393607 (+34%), competing floor .009020529067 (+17%); at the prior endpoint a=.65227935 triplet upper .3528360262 and singlet upper .2881722787, but upper-vs-upper is not an ordering proof. [Full proof, split archive, exact independent audit and clean band replay](research/lts-shastry-scaled-reserve-galerkin). Conditional on independently reproduced credited existing dimer plateau proof, not new phase boundary or demonstrated excitation crossing. Excitation energies, not ground energy/site.
+
+
+## Remaining higher-density square Hubbard: eleven actual TDL lower certificates
+
+Exact fixed-density local 3×3 sector spectra and free kinetic Legendre remainder, selected via rigorous fixed-density coupling concavity/monotonicity, including credited prior exact gauge transfers where stronger. All 500 new plus 125 prior local PSD blocks checked; independent source, supporting hull and CAR/gauge replay, fresh root selection. Upper-only research on one actual case at U=4,n=.75 establishes −1.06953/site from a three-layer exact-state trial with bounded Majorana discarded terms (about 6.9% above extrapolated estimate); not claimed competitive or submitted without independent full 16-site cone reproduction.
+
+| Actual QMBL TDL instance | Certified lower/site | Listed numeric estimate | Official raw source blob | Selected lower proof |
+|---|---:|---:|---|---|
+| Hubbard/square_inf_0.75_4 | -34147421/25000000 = -1.36589684 | -1.1491 | e3ca36d9f87a49e2493ceccbd6783b397a72a161 | concavity from U=0 [free kinetic] and U=6 [new shared local spectrum] |
+| Hubbard/square_inf_0.8_4 | -132743339/100000000 = -1.32743339 | -1.11 | faa41160a30145919989238cec8f9f2e5945dc1e | concavity from U=0 [free kinetic] and U=6 [new shared local spectrum] |
+| Hubbard/square_inf_0.875_4 | -126159793/100000000 = -1.26159793 | -1.032 | 332c4f19df08bfc6a866985df1bf4f0dc6e5518f | new shared local spectrum |
+| Hubbard/square_inf_0.8_6 | -119961/100000 = -1.19961000 | -0.977 | 235bd4e6aca33eacdd6d8435d2181cf01a770e3e | new shared local spectrum |
+| Hubbard/square_inf_0.875_6 | -109071563/100000000 = -1.09071563 | -0.87667 | 4520b4df9ded87f89567c4f0548aca5e21b92f45 | new shared local spectrum |
+| Hubbard/square_inf_0.5_8 | -129145767/100000000 = -1.29145767 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 | monotone from U=4: prior independently checked doped floor |
+| Hubbard/square_inf_0.6_8 | -130757207/100000000 = -1.30757207 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 | new shared local spectrum |
+| Hubbard/square_inf_0.75_8 | -29527271/25000000 = -1.18109084 | -0.9666 | 842bc260abd366c5b61f3f45048a05e2c941c725 | prior exact U8 weighted gauge transfer |
+| Hubbard/square_inf_0.8_8 | -54604567/50000000 = -1.09209134 | -0.88 | b86aa15be6f356d302c54b883ec87c081c963379 | prior exact U8 weighted gauge transfer |
+| Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -0.773 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 | prior exact U8 weighted gauge transfer |
+| Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 | new shared local spectrum |
+
+[Exact proof records, source, independent audit and clean root selection](research/certified-hubbard-square-tdl-highdoped). Lower-only coverage unless the above research upper is noted; no numerical center is assigned rigorous sign. No phase or exact ground-state claim.
+
+## Actual square TFIsing TDL benchmark at fixed h=3.04438
+
+Exact input source blob 6f0f8a5aefd1d48ae2565491f455cd3354c4127a, Pauli-normalized square ferromagnetic H=−ΣZZ−hΣX, J=1. **[−3.25604491,−3.22205744]** per site; independent exact lower −256065790471/78643200000 and explicit translational positive Jastrow upper −3.22205744396644 (direct integer transfer and GKS ferromagnetic wired-boundary hole inequality). All 65,536 exact local witness rows and independent integer transfer passed. Listed D3 −3.234260711 is a numerical variational contraction, and extrapolated −3.2342623 has no rigorous sign; our upper is about 0.38% higher, so this is a rigorous research enclosure, not a claimed record or submission. The exact decimal h is the benchmark input, not a proof that this value is precisely the transition. [Proof, independent replay and audit](research/certified-tfising-critical-tdl).

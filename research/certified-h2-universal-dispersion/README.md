@@ -1,0 +1,21 @@
+# Explicit universal variational neutral H2 binding for all R≥10 Bohr
+
+For the fixed-nucleus nonrelativistic two-electron hydrogen molecule with one electron in each spin population, put nuclei A,B distance R apart along z. Let u=x1-A, v=x2-B and normalized hydrogenic atomic ground orbital φ(x)=exp(-|x|)/sqrt(pi). Explicit continuum trial
+   Ψ=φ(u)φ(v)[1+c(u_x v_x+u_y v_y-2u_z v_z)], c=-R^-3.
+Opposite-spin spatial coordinates can be antisymmetrized with spin labels without changing Rayleigh quotient. No permanent localized occupancy assumption in the target Hilbert space: this single trial merely supplies an upper bound. No spin eigenstate beyond fixed populations asserted. Every basis function lies in Coulomb form domain; all full tails, nuclear repulsion 1/R, cross attraction and electron-electron interaction retained.
+
+Hydrogen moments ∫ρ=1, ∫x_i ρ=0, ∫x_i x_j ρ=δij yield norm N=1+6c². Integration by parts against the exact hydrogen 1s eigenfunction gives h_A+ h_B energy -1 in reference product and 0 diagonally on the three dipole product basis states (each single coordinate derivative adds 1/2), cross terms zero. Thus the remaining matrix entries are the Coulomb interactions. Atomic density Fourier transform is F(k)=16/(k²+4)²; moment transform i-dependent derivatives. Inverse Coulomb transform of 4π/[k²(k²+4)^n] gives G_n(R)=4^-n/R−Σ_{j=1}^n 4^{-(n-j+1)} Y_j(R,2), where Y1=e^-κR/R and Y_{j+1}=−∂κY_j/(2κj). Products of moment derivatives and derivatives in R along axes exactly integrate each nucleus-electron and electron-electron term. Details also in parent audited R10 trial proof.
+
+Two independently formulated symbolic programs agree on every rational matrix coefficient for symbolic positive R: symbolic.py direct Cartesian differentiations, independent.py radial Taylor + truncated multivariate Cartesian polynomial recurrence, independently differentiates the density via formal coefficient map. Exact shifted Rayleigh numerator:
+   N*(E_trial+1) = -6(R^5-81)/R^11 - exp(-2R)*P(R)/(6720 R^11),
+P = 1120 R^13 + 4144 R^12 − 9832 R^11 − 25856 R^10 − 44544 R^9 − 68256 R^8 − 75540 R^7 + 99162 R^6 + 735021 R^5 + 2136960 R^4 + 4354560 R^3 + 6531840 R^2 + 6531840 R + 3265920.
+All 14 integer coefficients of P(10+x) are strictly positive, independently verified; no numerical asymptotic or omitted sign uncertainty. Hence Rayleigh principle and exact separated-neutral-H energy -1 establish
+   D_neutral(R) = -1-E_ground(R)
+                ≥ 6(1−81/R^5)/(1+6/R^6) · R^-6
+                ≥ (2997570/500003) R^-6 > 5.9951 R^-6
+for every R≥10, with strict positivity. This is a lower guarantee on fixed-R neutral binding energy from an explicit trial; the leading coefficient 6 is a guaranteed asymptotic lower coefficient, NOT claimed exact van der Waals C6, and not an upper bound on the actual binding energy. No assertion about ion-fragment thresholds, equilibrium separation, proof novelty versus known physical theory, or all other molecular species.
+
+## Official R15 H2 benchmark
+Current/pinned actual Hchain/chain_2_O_R15_none source Git blob 77e250eba936ea906cee3f46def79357d632c21e at 8f93cdc52874c5da118c520485f6ce9b5d2eda16. Both byte-identical. Exact rational coefficient finite grid optimization returns c=-1/3375. Exponential exp(-30) independently enclosed by alternating 120th-order Taylor exp(-15/16), then five squarings with rational outward rounding. Explicit continuum upper -1.000000526696717 Hartree total. Official listed FermiNet -1.00000042 ± 0.0000001 Ha; 0.106696717 microHa below central (1.07 reported standard errors, not proof against exact competitor state). GitHub PR searches for exact ID and H2 R15 yielded no pending matching result; not claiming exhaustive future frontier. Earlier R15 cusp lower -1.005638162751, source in R15_lower_dependency.json, gives certified neutral binding interval [0.526696717,5638.162751] microHa, conditional on separately archived lower audit (upper proof standalone). R10 prior explicit same c symbolic point reproduces previous trial; not a new R10 record.
+
+Reproduce with Python/SymPy: python symbolic.py && python independent.py. No floating optimization required to prove universal inequality. point_certificate.json contains exact point witness and coefficients. QMBL license included. 

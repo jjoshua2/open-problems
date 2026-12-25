@@ -1,0 +1,7 @@
+Jastrow W 11 a/b 6/5 ZZ lower 0.19290257718093945 X lower 0.9316354363136549
+Lower exact -256065790471/78643200000 -3.25604490243276
+Upper exact rational length 1454 -3.2220574439664436
+Certified width 0.033987458466316005
+Comparator ipeps_D3 -3.234260711 upper gap 0.012203267033556401 relative 0.0037731240997523905
+Comparator extrapolated -3.2342623 upper gap 0.0122048560335564 relative 0.0037736135481517383
+PASS independently reconstructed exact integer lower and Jastrow upper proof.

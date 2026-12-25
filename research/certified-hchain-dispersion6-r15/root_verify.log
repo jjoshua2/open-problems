@@ -1,0 +1,37 @@
+{
+  "instance_id": "Hchain/chain_6_O_R15_none",
+  "official_blob": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+  "upper_total_exact": "-300000210137/100000000000",
+  "upper_total": -3.00000210137,
+  "trial_interval_lower": -3.0000021015355904,
+  "trial_interval_width": 1.6355132488554085e-10,
+  "official_variational": -2.99994,
+  "official_sigma": 6e-06,
+  "pending_pr": 175,
+  "pending_total": -3.00000288,
+  "pending_sigma": 3.684e-06,
+  "pending_gain": -7.7863e-07,
+  "pending_gain_sigma": -0.2113545059717698,
+  "pending_central_beaten": false,
+  "contractions": [
+    {
+      "mode": "primary",
+      "lower_fixed_trial": -3.0000021015355904,
+      "upper_fixed_trial": -3.000002101372039,
+      "interval_width": 1.6355132488554085e-10,
+      "gram_norm_lower": 1.0000027724716054,
+      "gram_norm_upper": 1.000002772485157
+    },
+    {
+      "mode": "alt",
+      "lower_fixed_trial": -3.0000021015235494,
+      "upper_fixed_trial": -3.000002101384086,
+      "interval_width": 1.3946353999483943e-10,
+      "gram_norm_lower": 1.0000027724715947,
+      "gram_norm_upper": 1.000002772485177
+    }
+  ],
+  "neutral_binding_lower_exact": "210137/100000000000",
+  "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "status": "research-only, pending lower central"
+}

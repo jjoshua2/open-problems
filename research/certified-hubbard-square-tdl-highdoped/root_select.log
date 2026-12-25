@@ -1,0 +1,11 @@
+4 3/4 -1.36589684 concavity from U=0 [free kinetic] and U=6 [new shared local spectrum]
+4 4/5 -1.32743339 concavity from U=0 [free kinetic] and U=6 [new shared local spectrum]
+4 7/8 -1.26159793 new shared local spectrum
+6 4/5 -1.19961 new shared local spectrum
+6 7/8 -1.09071563 new shared local spectrum
+8 1/2 -1.29145767 monotone from U=4: prior independently checked doped floor
+8 3/5 -1.30757207 new shared local spectrum
+8 3/4 -1.18109084 prior exact U8 weighted gauge transfer
+8 4/5 -1.09209134 prior exact U8 weighted gauge transfer
+8 7/8 -0.95859209 prior exact U8 weighted gauge transfer
+12 7/8 -0.82801446 new shared local spectrum

@@ -1,0 +1,101 @@
+[
+  {
+    "instance_id": "Hubbard/square_inf_0.75_4",
+    "U": 4,
+    "n": "3/4",
+    "source_blob": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+    "lower": "-34147421/25000000",
+    "method": "concavity from U=0 [free kinetic] and U=6 [new shared local spectrum]",
+    "listed_numerical": -1.1491
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.8_4",
+    "U": 4,
+    "n": "4/5",
+    "source_blob": "faa41160a30145919989238cec8f9f2e5945dc1e",
+    "lower": "-132743339/100000000",
+    "method": "concavity from U=0 [free kinetic] and U=6 [new shared local spectrum]",
+    "listed_numerical": -1.11
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.875_4",
+    "U": 4,
+    "n": "7/8",
+    "source_blob": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+    "lower": "-126159793/100000000",
+    "method": "new shared local spectrum",
+    "listed_numerical": -1.032
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.8_6",
+    "U": 6,
+    "n": "4/5",
+    "source_blob": "235bd4e6aca33eacdd6d8435d2181cf01a770e3e",
+    "lower": "-119961/100000",
+    "method": "new shared local spectrum",
+    "listed_numerical": -0.977
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.875_6",
+    "U": 6,
+    "n": "7/8",
+    "source_blob": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "lower": "-109071563/100000000",
+    "method": "new shared local spectrum",
+    "listed_numerical": -0.87667
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.5_8",
+    "U": 8,
+    "n": "1/2",
+    "source_blob": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+    "lower": "-129145767/100000000",
+    "method": "monotone from U=4: prior independently checked doped floor",
+    "listed_numerical": -1.066
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.6_8",
+    "U": 8,
+    "n": "3/5",
+    "source_blob": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "lower": "-130757207/100000000",
+    "method": "new shared local spectrum",
+    "listed_numerical": -1.0729
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.75_8",
+    "U": 8,
+    "n": "3/4",
+    "source_blob": "842bc260abd366c5b61f3f45048a05e2c941c725",
+    "lower": "-29527271/25000000",
+    "method": "prior exact U8 weighted gauge transfer",
+    "listed_numerical": -0.9666
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.8_8",
+    "U": 8,
+    "n": "4/5",
+    "source_blob": "b86aa15be6f356d302c54b883ec87c081c963379",
+    "lower": "-54604567/50000000",
+    "method": "prior exact U8 weighted gauge transfer",
+    "listed_numerical": -0.88
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.875_8",
+    "U": 8,
+    "n": "7/8",
+    "source_blob": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+    "lower": "-95859209/100000000",
+    "method": "prior exact U8 weighted gauge transfer",
+    "listed_numerical": -0.773
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.875_12",
+    "U": 12,
+    "n": "7/8",
+    "source_blob": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+    "lower": "-41400723/50000000",
+    "method": "new shared local spectrum",
+    "listed_numerical": -0.6531
+  }
+]

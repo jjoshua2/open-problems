@@ -1,0 +1,172 @@
+[
+  {
+    "id": "Hchain/chain_2_O_R15_none",
+    "source_sha": "77e250eba936ea906cee3f46def79357d632c21e",
+    "source_current_sha": "77e250eba936ea906cee3f46def79357d632c21e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 2,
+    "spins": [
+      1,
+      1
+    ],
+    "R": "15",
+    "basis": "none",
+    "lower_total": "-1005638162751/1000000000000",
+    "lower_per_electron": "-1005638162751/2000000000000",
+    "old_lower_total": "-595647/500000",
+    "gain_total": "185655837249/1000000000000",
+    "neutral_binding_upper": "5638162751/1000000000000",
+    "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3391",
+    "baseline": {
+      "instance": "Hchain/chain_2_O_R15_none",
+      "physical_lower_exact": "-595647/1000000",
+      "storage_total_lower_exact": "-595647/500000",
+      "physical_lower_decimal": "-0.595647",
+      "storage_total_lower_decimal": "-1.191294",
+      "storage_per_physical_factor": "2",
+      "proof_key": "HC-CONTINUUM-SMEAR",
+      "status_attribution": "ready, continuum lower and subspace transfer",
+      "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+      "registry_line": "3391",
+      "historical_row_count": "1",
+      "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+      "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3391"
+    }
+  },
+  {
+    "id": "Hchain/chain_4_O_R15_none",
+    "source_sha": "c7457618e1e209a39498844c531898d4677c9acb",
+    "source_current_sha": "c7457618e1e209a39498844c531898d4677c9acb",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 4,
+    "spins": [
+      2,
+      2
+    ],
+    "R": "15",
+    "basis": "none",
+    "lower_total": "-1005620773537/500000000000",
+    "lower_per_electron": "-1005620773537/2000000000000",
+    "old_lower_total": "-595647/250000",
+    "gain_total": "185673226463/500000000000",
+    "neutral_binding_upper": "5620773537/500000000000",
+    "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3443",
+    "baseline": {
+      "instance": "Hchain/chain_4_O_R15_none",
+      "physical_lower_exact": "-595647/1000000",
+      "storage_total_lower_exact": "-595647/250000",
+      "physical_lower_decimal": "-0.595647",
+      "storage_total_lower_decimal": "-2.382588",
+      "storage_per_physical_factor": "4",
+      "proof_key": "HC-CONTINUUM-SMEAR",
+      "status_attribution": "ready, continuum lower and subspace transfer",
+      "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+      "registry_line": "3443",
+      "historical_row_count": "1",
+      "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+      "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3443"
+    }
+  },
+  {
+    "id": "Hchain/chain_6_O_R15_none",
+    "source_sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+    "source_current_sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 6,
+    "spins": [
+      3,
+      3
+    ],
+    "R": "15",
+    "basis": "none",
+    "lower_total": "-1508422465699/500000000000",
+    "lower_per_electron": "-1508422465699/3000000000000",
+    "old_lower_total": "-1786941/500000",
+    "gain_total": "278518534301/500000000000",
+    "neutral_binding_upper": "8422465699/500000000000",
+    "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3495",
+    "baseline": {
+      "instance": "Hchain/chain_6_O_R15_none",
+      "physical_lower_exact": "-595647/1000000",
+      "storage_total_lower_exact": "-1786941/500000",
+      "physical_lower_decimal": "-0.595647",
+      "storage_total_lower_decimal": "-3.573882",
+      "storage_per_physical_factor": "6",
+      "proof_key": "HC-CONTINUUM-SMEAR",
+      "status_attribution": "ready, continuum lower and subspace transfer",
+      "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+      "registry_line": "3495",
+      "historical_row_count": "1",
+      "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+      "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3495"
+    }
+  },
+  {
+    "id": "Hchain/chain_8_O_R15_none",
+    "source_sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+    "source_current_sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 8,
+    "spins": [
+      4,
+      4
+    ],
+    "R": "15",
+    "basis": "none",
+    "lower_total": "-2011224157861/500000000000",
+    "lower_per_electron": "-2011224157861/4000000000000",
+    "old_lower_total": "-595647/125000",
+    "gain_total": "371363842139/500000000000",
+    "neutral_binding_upper": "11224157861/500000000000",
+    "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3499",
+    "baseline": {
+      "instance": "Hchain/chain_8_O_R15_none",
+      "physical_lower_exact": "-595647/1000000",
+      "storage_total_lower_exact": "-595647/125000",
+      "physical_lower_decimal": "-0.595647",
+      "storage_total_lower_decimal": "-4.765176",
+      "storage_per_physical_factor": "8",
+      "proof_key": "HC-CONTINUUM-SMEAR",
+      "status_attribution": "ready, continuum lower and subspace transfer",
+      "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+      "registry_line": "3499",
+      "historical_row_count": "1",
+      "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+      "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3499"
+    }
+  },
+  {
+    "id": "Hchain/chain_10_O_R15_none",
+    "source_sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+    "source_current_sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 10,
+    "spins": [
+      5,
+      5
+    ],
+    "R": "15",
+    "basis": "none",
+    "lower_total": "-1005610340009/200000000000",
+    "lower_per_electron": "-1005610340009/2000000000000",
+    "old_lower_total": "-595647/100000",
+    "gain_total": "185683659991/200000000000",
+    "neutral_binding_upper": "5610340009/200000000000",
+    "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3356",
+    "baseline": {
+      "instance": "Hchain/chain_10_O_R15_none",
+      "physical_lower_exact": "-595647/1000000",
+      "storage_total_lower_exact": "-595647/100000",
+      "physical_lower_decimal": "-0.595647",
+      "storage_total_lower_decimal": "-5.95647",
+      "storage_per_physical_factor": "10",
+      "proof_key": "HC-CONTINUUM-SMEAR",
+      "status_attribution": "ready, continuum lower and subspace transfer",
+      "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+      "registry_line": "3356",
+      "historical_row_count": "1",
+      "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+      "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3356"
+    }
+  }
+]
