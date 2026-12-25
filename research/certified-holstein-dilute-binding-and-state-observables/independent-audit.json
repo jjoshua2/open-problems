@@ -1,0 +1,152 @@
+{
+  "title": "Independent audit dilute square Holstein N1/N2 binding intervals and actual fixed-density electron-phonon/charge observables",
+  "status": "PASS. Full oscillator complement rigor, no strict binding/unbinding sign resolution, genuine covariance/observable constraints with phase caveats.",
+  "input": {
+    "archive": "qmbl_holstein_dilute_observables_verified.tar.gz",
+    "sha256": "8264fac0bf59bb2a66ea4c4ff42e0ef0598d16f5986dcbecfafe0ebf086769e8",
+    "parts": [
+      "a1b15d31f9a6e8a0fa749e0e7affb5f6024ebf54",
+      "3a311f09265172880aa001b36104dc297e51e531"
+    ],
+    "bytes": 935642,
+    "concat_sha_verified": true,
+    "all_file_SHA_manifest_verified": true
+  },
+  "source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "raw": [
+      {
+        "path": "tdl/Holstein/square_inf_e0.5_w1_g1.json",
+        "pin": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+        "live": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+        "params": {
+          "n": 0.5,
+          "w": 1,
+          "g": 1
+        },
+        "rows": [
+          [
+            -1.652,
+            "extrapolated",
+            "Karakuzu, Tocchio, Sorella & Becca, Superconductivity, charge-density waves, antiferromagnetism, and phase separation in the Hubbard-Holstein model, Phys. Rev. B 96, 205145 (2017), doi:10.1103/PhysRevB.96.205145, arXiv:1709.00278",
+            "−1.652(1)"
+          ]
+        ]
+      },
+      {
+        "path": "tdl/Holstein/square_inf_e1_w1_g0.7.json",
+        "pin": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+        "live": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+        "params": {
+          "n": 1,
+          "w": 1,
+          "g": 0.7
+        },
+        "rows": [
+          [
+            -2.1725,
+            "extrapolated",
+            "Karakuzu, Tocchio, Sorella & Becca, Superconductivity, charge-density waves, antiferromagnetism, and phase separation in the Hubbard-Holstein model, Phys. Rev. B 96, 205145 (2017), doi:10.1103/PhysRevB.96.205145, arXiv:1709.00278",
+            "−2.1725(1)"
+          ]
+        ]
+      }
+    ],
+    "primary": "Karakuzu, Tocchio, Sorella, Becca PRB96 205145 (2017), https://arxiv.org/pdf/1709.00278 Eq1 page1 visually checked, spinful nearest square hopping t=1, no U, w=1, +g n_i(b†+b), no shift and no zero-point. N1/N2 zero-density total energy on infinite square vacuum background, not these official finite-density problem IDs. n=.5 g1 and n=1 g.7 are official actual TDL per-site instances."
+  },
+  "credited_upper_dependencies": {
+    "quarter": {
+      "blob": "5e8d4bb4a4712970cea51157f1758dbe61f818d3",
+      "file": "qmbl_holstein_quarter_cayley.tar.gz",
+      "sha256": "fba18babe273d2388cb461b9794da85487fb0c1541b035a605fcddb2a43abc3f",
+      "sha_verified": true,
+      "raw_upper_interval_end": "-1905477301430828039/1152921504606846976",
+      "upper": "-1652738103/1000000000",
+      "independent_log": "qmbl_square_holstein_quarter_independent_audit/independent_R6.log"
+    },
+    "half": {
+      "blob": "a76fae355d429d5ca1bbd66be3526a6f3ac13a9b",
+      "file": "qmbl_square_holstein_tdl_independent_verified.tar.gz",
+      "sha256": "edb217266ba23bb17eb0c3058ff1102c3eaa2b5bc57c46e5d285e70addb06f36",
+      "sha_verified": true,
+      "raw_upper_interval_end": "-164524496372557158242993/75557863725914323419136",
+      "upper": "-2177463579/1000000000",
+      "independent_log": "qmbl_square_holstein_tdl/independent_receipt/independent.log"
+    },
+    "scope": "Previously independently audited exact normalized coherent-state and finite-depth electron dimer trial proofs; archive SHA, raw rational outward endpoints and actual source identity checked again. Full prior upper contractions not rerun in this audit. Nominal extrapolated data not used."
+  },
+  "blobs": {
+    "original_replay_runner": "f71d8beac5805c06385781f3911620e5b89ccbe0",
+    "original_replay_log": "b6ec281871537238b4547b34c8bcb1d9186021e7",
+    "independent_full_tail_cloud_code": "cbcc8dd060b7523c259cff4c20a974aa506bb17b",
+    "independent_full_tail_cloud_log": "9e741bdc00d1e17b54d4ed52171dcf5aeb7a1990",
+    "independent_free_observable_code": "8c3aaeee5e6f611a225fe0a886e1662692d1cf02",
+    "independent_free_observable_log": "e38b57f8c9cd53233e3daa20e0304edd7d4dfe43"
+  },
+  "review": [
+    "Weighted open patch: dimensions Lx,Ly≥2, hopping weights tx=Lx/(Lx−1),ty=Ly/(Ly−1). Each horizontal/vertical edge covered (Lx−1)Ly or Lx(Ly−1) times by all translations, total after weights exactly patch area, hence translated sum/area gives original hopping. Onsite diagonal correction deg_local−4 has coefficient sum zero since ∑deg_local=4×area; phonon number and n(b+b†) terms exactly counted per area. Independently generate all unordered coordinate neighbors and weighted degrees; 2×2 degree4. N1 local electron label gives exact physical one-particle kinetic, N2 distinguishable labeled orbital product with both particles hopping and local occupancy 0,1,2. Opposite spin Fock sector spin-major is exactly equivalent; same-spin sectors are antisymmetric spatial subspaces of labeled Hamiltonian (spin-independent coupling and kinetic), so unrestricted labeled lower valid for all physical local N2. No positive sign assumption on actual state. Local N0 energy floor0. On global fixed N1, each patch Nloc=0 or1 and sum translates Nloc/area=N1. On global fixed N2, each Nloc=0,1,2 and H_patch≥min(E1_patch,E2_patch/2)Nloc across these sectors, sum gives E2 lower min(2E1_patch,E2_patch). Max of valid N1 patch floors is valid. This is genuine dilute-sector infinite lattice decomposition, no finite-density convex extrapolation, no oscillator-cutoff lower.",
+    "Oscillator parity e^{iπN_b} reverses sign of coupling, so all offdiagonal entries nonpositive in labeled electronic/phonon basis (physical antisymmetric subspace restriction afterward). Positive supersolution v(e,k)=w(e,k)/sqrt(∏k_i!) from exact binary32 dyadic weights w, extended for coordinates k_i>M by clamp times c^{k_i−M}, c=2g independent of e. Row ratio H v/v diagonal phonon number+weighted electronic degree shift, minus weighted hop ratio, minus g n_i w(k+1)/w(k) and g n_i k_i w(k−1)/w(k). For tail k_i≥M+1, hopping ratios unchanged (extension factors cancel since e independent), phonon up ratio c, down1/c, giving row slope 1−n_i/2≥0; unoccupied axes slope1. Multi-axis tails additive; exact first-tail minimum per coordinate and all simultaneous subsets sufficient. Alternate checker enumerated all explicit phonon configurations [0,M+1]^sites rather than source min-at-core shortcut: 16384 rows per 2×2 N1, 279936 rows per 2×3 N1, 65536 rows per 2×2 N2 at each g, all positive exact residual minima. Independent hopping generation with labeled particle coordinates, fixed weighted onsite shifts. Frozen dyadic values recovered exactly by Fraction(float(np.float32)). Neither proposal eigensolve nor cutoff eigenvalue used. Supersolution need not itself normalized: finite-support state energy ≥row floor by weighted AM-GM on negative offdiagonal entries. Finite support dense form core: K bounded at fixed particle N, coupling |Σ〈n_i b_i〉|≤sqrt(2N〈N_b〉), infinitesimally form bounded versus total phonon number; finite-site finite-occupation approximation in form norm. Extend operator lower to infinite lattice all phonon Hilbert space.",
+    "Independent relative-cloud upper: frozen BFS order starts vacuum, hops ±x,±y recenter relative to one electron, creation then annihilation at origin. Independently regenerated 21456 depth9 phonon configurations per g. Unordered exact energy contraction counts each nonself inverse hopping pair twice, verifies 43912 directed hops and four vacuum self-hop terms, each creation↔annihilation edge exactly once then doubled (7029 links). With Fock coefficient w/sqrt(prod k!), hopping preserves factorial; creation matrix sqrt(k+1) cancels larger factorial and gives 1/f_small exact. Exact norm rational and numerator agree original replay both g fractions. Absolute relative support radius8, finite cloud states on torus side >2(radius+1) no wrap alias. Infinite-lattice trial can sum absolute electron anchors over large square with constant coeff/√area; electron positions orthogonal, each translated phonon cloud finite support, norm independent. Interior hopping contractions same, missing O(perimeter) boundary anchors yield vanishing energy error; phonon terms unchanged. No finite extrapolation. E2≤2E1 by approximate one-particle form-core minimizers translated far apart with disjoint full electron+phonon supports and opposite spin, fixed-particle product normalized, no cross hopping contribution, onsite terms additive, taking approximation error→0. E1 lower and E2 lower plus two separated E1 upper give binding B=2E1−E2∈[0,2U1−L2]. Both intervals contain zero, so no proof of strict binding or equality/unbound. Dominated N2 variational numerical screens not dependencies.",
+    "Independent free kinetic floor: grand-canonical Legendre inequality K(n)≥nμ+2∫min(ε(k)−μ,0) d²k/(2π)² for spinful occupations 0≤fσ≤1, no spin-balance assumption required. ε=−2(cos kx+cos ky). Exact alternate π=4(atan1/2+atan1/3) alternating 128-term rational enclosure, independent degree70/71 Taylor trig with Lagrange remainder plus Lipschitz argument uncertainty. 256 grid aligned cos monotone on both halves; cell endpoints rigorous extrema. If cell wholly occupied, exact mean cos=center cos×sinc, signed outward product; crossing cell uses conservative whole-cell minimum; unoccupied contributes0. Alternate upper-triangle sum with transpose multiplicity reproduces 16092 full/604 crossing/48840 empty, quarter K_lower=−65665911/50000000 with margin 9.3282461e−9. At spinful half, occupied diamond |kx|+|ky|≤π and ∫cos kx=8, so per-site K=−16/π², strict rational lower −81056947/50000000. Spin saturated sector at n=.5 same one-spin diamond, −8/π² lower −405284735/500000000; at n=1 one-spin full band kinetic0.",
+    "Actual finite density observable proof: m_i=〈n_i〉, a_i=〈b_i〉, B=mean(m_i−n)^2, P=mean〈(b−a)†(b−a)〉, C=mean Re〈(n−m)(b−a)〉. Since n,b commute, kinetic free floor and local completion of |a+gm|² gives e≥K0−g²(n²+B)+P+2g C. With true ground sequence upper e≤U (imported independently verified priors), δ=K0−g²n²−U>0 implies g²B−P−2g C≥δ. For B=0, C≤−(δ+P)/(2g)≤−δ/(2g), strict negative. Cauchy over state and sites |C|≤√(P V), V=mean Var(n_i)≤2n−n²−B since n_i²≤2n_i. For B=0 obtain (δ+P)^2≤4g² n(2−n)P. Independently check exact P0 excluded by positive quadratic residual and negative derivative throughout [0,P0]; next 10^-7 grid residual≤0. If C=0, B≥δ/g² (P≥0). This excludes direct homogeneous electron⊗phonon products, including mixed factor states, by energy gap. Classical mixtures of spatially nonuniform products may restore homogeneous density yet have covariance, not excluded; do not infer entanglement of arbitrary separable mixed states, symmetry breaking, CDW, superconductivity, phase, gap or long-range structure factor. A selected CDW variational upper only bounds energy.",
+    "Arbitrary state full operator square completion H=K+Σ(b+g n)†(b+g n)−g²Σ n² yields e≥K0−g²(n+2D) with doublon D=mean n_up n_down; D≥max(0,(K0−g² n−U)/(2g²)). local moment (n_up−n_down)^2=n−2D exact identity. Independent rational values quarter D bound0 only, half D≥.0676782031 and local moment≤.8646435939. Bare phonon number N_b: |mean〈n b〉|≤√(2n N_b), hence e≥K0+N_b−2g√(2nN_b). Positive diff=K0−U permits square; exact rational root exclusion checked derivative and residual at proposed P0, next grid crosses. Saturated full spin lower Ksat−g²n > U, since D=0; maximal SU2 spin multiplet would have saturated weight member; excludes saturated total spin ground sector, not generic magnetic order. All inequalities on finite volume aside from free kinetic and certified upper TDL limits, use limiting energy density and liminf/sup where applicable; no assertion finite-density observables equal dilute-sector properties."
+  ],
+  "results": {
+    "dilute": [
+      {
+        "g": "7/10",
+        "E1": [
+          "-20844581/5000000",
+          "-4126379123/1000000000"
+        ],
+        "E2": [
+          "-17245597/2000000",
+          "-4126379123/500000000"
+        ],
+        "binding": [
+          "0",
+          "185020127/500000000"
+        ]
+      },
+      {
+        "g": "1",
+        "E1": [
+          "-1740037/400000",
+          "-426233409/100000000"
+        ],
+        "E2": [
+          "-2323137/250000",
+          "-426233409/50000000"
+        ],
+        "binding": [
+          "0",
+          "38393991/50000000"
+        ]
+      }
+    ],
+    "observables": [
+      {
+        "id": "Holstein/square_inf_e0.5_w1_g1",
+        "gap": "89419883/1000000000",
+        "B_if_zero_C": "89419883/1000000000",
+        "C_if_homogeneous_upper": "-89419883/2000000000",
+        "P_if_homogeneous_strict_lower": "28371/10000000",
+        "bare_phonon_strict_lower": "70117/2000000",
+        "doublon_floor": "0",
+        "saturated_spin_gap": "342168633/1000000000"
+      },
+      {
+        "id": "Holstein/square_inf_e1_w1_g0.7",
+        "gap": "66324639/1000000000",
+        "B_if_zero_C": "66324639/490000000",
+        "C_if_homogeneous_upper": "-66324639/1400000000",
+        "P_if_homogeneous_strict_lower": "3013/1250000",
+        "bare_phonon_strict_lower": "1149521/10000000",
+        "doublon_floor": "66324639/980000000",
+        "local_spin_moment_ceiling": "423675361/490000000",
+        "saturated_spin_gap": "1687463579/1000000000"
+      }
+    ]
+  }
+}

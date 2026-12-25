@@ -1,0 +1,10 @@
+ALT all explicit extended rows Q_2_2_6_1_1.json 1 16384 tail configurations 1695 floor -5480271/1250000 min residual 110222323/12122266250000
+ALT all explicit extended rows Q_2_2_6_7_10.json 1 16384 tail configurations 1695 floor -20932969/5000000 min residual 239929697/24147065000000
+ALT all explicit extended rows Q_2_3_4_1_1.json 1 279936 tail configurations 31031 floor -1740037/400000 min residual 5425947/704172400000
+ALT all explicit extended rows Q_2_3_4_7_10.json 1 279936 tail configurations 31031 floor -20844581/5000000 min residual 451080173/46445165000000
+ALT all explicit extended rows Q2_M6_1_1.json 2 65536 tail configurations 1695 floor -2323137/250000 min residual 16764207/2102027750000
+ALT all explicit extended rows Q2_M6_7_10.json 2 65536 tail configurations 1695 floor -17245597/2000000 min residual 731061/91826000000
+ALT unordered relative cloud cloud_N1_D9_1_1.json hops directed 43912 creation links 7029 radius 8 upper -426233409/100000000 exact -1701992365977301833381465845169929/399309939071891559724965175196956
+ALT dilute bounds exact 1 -1740037/400000 -426233409/100000000 -2323137/250000 -426233409/50000000 binding [0, 38393991/50000000 ]
+ALT unordered relative cloud cloud_N1_D9_7_10.json hops directed 43912 creation links 7029 radius 8 upper -4126379123/1000000000 exact -593173510682867355107700995506742268/143751578065880710408670302310157065
+ALT dilute bounds exact 7/10 -20844581/5000000 -4126379123/1000000000 -17245597/2000000 -4126379123/500000000 binding [0, 185020127/500000000 ]
