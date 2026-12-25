@@ -95,10 +95,10 @@ Spin-balanced fixed-density t=1 open-block product of explicitly normalized AP m
 |---|---:|---:|---:|---:|---:|---|
 | Hubbard/square_inf_0.8_2 | -14820031/10000000 = -1.4820031000 | -128151/100000 = -1.2815100000 | 0.2004931000 | -1.306 | dff72b8cdc46f0d79761afb51e162e84a450fcfa |
 | Hubbard/square_inf_0.875_2 | -5802753/4000000 = -1.4506882500 | -62221/50000 = -1.2444200000 | 0.2062682500 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
-| Hubbard/square_inf_0.3_4 | -934011917/1000000000 = -0.9340119170 | -86609/100000 = -0.8660900000 | 0.0679219170 | -0.8793 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
-| Hubbard/square_inf_0.5_4 | -642422147/500000000 = -1.2848442940 | -2761/2500 = -1.1044000000 | 0.1804442940 | -1.141 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
-| Hubbard/square_inf_0.6_4 | -346362011/250000000 = -1.3854480440 | -56567/50000 = -1.1313400000 | 0.2541080440 | -1.1845 | f5b7ff31bd55c12394e5987ee4bd2e2eecb82260 |
-| Hubbard/square_inf_0.3_8 | -93372841/100000000 = -0.9337284100 | -81877/100000 = -0.8187700000 | 0.1149584100 | -0.8534 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
+| Hubbard/square_inf_0.3_4 | -934011917/1000000000 = -0.9340119170 | -86609/100000 = -0.8660900000 | 0.0679219170 | -0.8793 | cfd832d89c66ba7d3f77b66a27d2bd8922009f1d |
+| Hubbard/square_inf_0.5_4 | -642422147/500000000 = -1.2848442940 | -2761/2500 = -1.1044000000 | 0.1804442940 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |
+| Hubbard/square_inf_0.6_4 | -346362011/250000000 = -1.3854480440 | -56567/50000 = -1.1313400000 | 0.2541080440 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
+| Hubbard/square_inf_0.3_8 | -93372841/100000000 = -0.9337284100 | -81877/100000 = -0.8187700000 | 0.1149584100 | -0.8534 | 0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7 |
 
 [Exact source, state, operator proof, independent CAR and sector hull audit, and clean representative root replay](research/certified-hubbard-square-tdl-doped). These six new deterministic variational upper candidates are 1.5–4.5% above extrapolated comparison centers; no claim of outperforming the numerical references or establishing a phase. Lower registry-only.
 
@@ -237,9 +237,9 @@ Original Claude full-size entropy lower from [LTS #359114](https://github.com/le
 
 ## Two additional doped U8 square Hubbard certified upper endpoints
 
-| Actual QMBL TDL instance | Certified lower/site (unchanged) | Certified upper/site | Width/site | Listed extrapolated central | Official source blob |
+| Actual QMBL TDL instance | Certified lower/site (latest) | Certified upper/site | Width/site | Listed extrapolated central | Official source blob |
 |---|---:|---:|---:|---:|---|
-| Hubbard/square_inf_0.5_8 | -1281508431/1000000000 = -1.281508431 | -97428409/100000000 = -0.97428409 | .307224341 | -1.066 | cc15bbc688ba23b20e1343efd19cdc7637281c15 |
+| Hubbard/square_inf_0.5_8 | -1281508431/1000000000 = -1.281508431 | -97428409/100000000 = -0.97428409 | .307224341 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 |
 | Hubbard/square_inf_0.6_8 | -130757207/100000000 = -1.30757207 | -2891337/3125000 = -0.92522784 | .38234423 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 |
 
 Two collinear even/odd horizontal matching charge-Cayley layers improve prior orthogonal circuit trials by .01567831/.01859349. Exact fixed-density continuum momentum-cell Slater state, normalized charge gates and causal cones ≤8 sites. Independent all 12-term covariance, exact CAR gate maps, directed determinant and norm pruning replay pass for both. [Proof, independent audit and failed architecture screens](research/certified-hubbard-U8-dilute-collinear-upper). Both rigorous first upper candidates significantly above extrapolated numerical centers, no claim of numerical record or phase classification; research-only, do not submit as a competitive record. No additional TDL IDs (fills two missing upper endpoints).
@@ -369,3 +369,5 @@ Three finite floors tightened in separate finite ledger, and actual Hubbard n=.6
 
 ### 25 Dec 11:54 ET: spin1 288-spin integer MPS refinement
 Exact symmetrized integer MPS upper −1.488286130/site raw−5.953144520, independently reverse-right FLINT contraction and geometry pass; gain .001683869 over 144 spin, still above nominal -1.49/-1.489 approximate centers. [Proof and audit](research/certified-crossedruby-288-spin1-mps). Existing half endpoint unchanged. No phase or nominal priority claim.
+
+Metadata clarification, 25 Dec 11:56 ET: official-source column for five updated Hubbard intervals restored to actual official raw JSON SHA (not proof archive SHA). Latest proof archive references are given in corresponding exact-proof sections above. Numerical bounds, widths, proof and source pins unchanged.
