@@ -1,0 +1,3 @@
+symbolic 16x16 literal full-Fock MGF exact, four matchings all sites once and all NN edges once
+
+Exact 22x7 (T0 comparator +132 positive T), 2048 bins and all monotone assertions PASS, 69 strict mixed 118 strict pair P, 80 D-upper matching refinements vs charge-only. All source IDs pin/live checked via parent. Earlier unoptimized brute rational replay voluntarily stopped, optimized cached full rerun PASS; no mathematical failure.

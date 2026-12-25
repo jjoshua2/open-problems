@@ -1,0 +1,33 @@
+{
+  "format": "square Hubbard positive-T full-Fock mixed pair Gram with matching entropy v1",
+  "files": {
+    "exact": "b963ef4bde5f4d7b52c95524ff787640d617b308",
+    "mgf_car": "83b9c7f5cbfa74db303646df3dab80db71b41426",
+    "readme": "d38c78608fbaf88f6593ff8cdc6251af4aecf680",
+    "source": "9ca1dea706b588a8ce68a16f83257b7c12493480",
+    "log": "af87704357c78630c5f7d919031d5847d9648f18",
+    "rows_0": "3f31aaa6411899a4dbf1deaef84022e0b2c47516",
+    "rows_1-100": "9c89633f9f8e3c5ed9c8cac52846df8f70563752",
+    "rows_1-40": "464dfac22a48e15954ccd003f7a94fb79c6d7541",
+    "rows_1-20": "e075d2aa700d0317a171929361879593ed85ac20",
+    "rows_1-10": "c4b2e729f854d81c27b0b19aeb8b52e7bebd7596",
+    "rows_1-5": "ce70bcd5fac56d523595b7734d4fc30e44269eb6",
+    "rows_1-2": "009ef06ffb096eca527a860e4506dbc0beae516a"
+  },
+  "source_parent": "1f91c782781dc9faf00c0aef2f1247695d280f78",
+  "scope": "22 actual compatible square TDL models, 132 fixed positive T parameter points, 22 T0 consistency only; no actual finite transfer or phase. 69 positive mixed and 118 P lower strict vs same matching D-only; separate 118 strict P vs charge-only entropy; 80 D upper matching refinements. 63/14 nonwins retained.",
+  "readback": {
+    "exact": true,
+    "mgf_car": true,
+    "readme": true,
+    "source": true,
+    "log": true,
+    "rows_0": true,
+    "rows_1-100": true,
+    "rows_1-40": true,
+    "rows_1-20": true,
+    "rows_1-10": true,
+    "rows_1-5": true,
+    "rows_1-2": true
+  }
+}

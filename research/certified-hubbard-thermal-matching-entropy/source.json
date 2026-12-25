@@ -1,0 +1,156 @@
+[
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "prior": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "pin": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "live": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "prior": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+    "pin": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+    "live": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_1_6",
+    "prior": "357e92948bc374a63f0d37600657305fe96ba268",
+    "pin": "357e92948bc374a63f0d37600657305fe96ba268",
+    "live": "357e92948bc374a63f0d37600657305fe96ba268",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "prior": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+    "pin": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+    "live": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "prior": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+    "pin": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+    "live": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.8_2",
+    "prior": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+    "pin": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+    "live": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_2",
+    "prior": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+    "pin": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+    "live": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "prior": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "pin": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "live": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.5_4",
+    "prior": "491ac34355ba301523396fa3514533a01f7185ed",
+    "pin": "491ac34355ba301523396fa3514533a01f7185ed",
+    "live": "491ac34355ba301523396fa3514533a01f7185ed",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_4",
+    "prior": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+    "pin": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+    "live": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.3_8",
+    "prior": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+    "pin": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+    "live": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.75_4",
+    "prior": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+    "pin": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+    "live": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.8_4",
+    "prior": "faa41160a30145919989238cec8f9f2e5945dc1e",
+    "pin": "faa41160a30145919989238cec8f9f2e5945dc1e",
+    "live": "faa41160a30145919989238cec8f9f2e5945dc1e",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_4",
+    "prior": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+    "pin": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+    "live": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.8_6",
+    "prior": "235bd4e6aca33eacdd6d8435d2181cf01a770e3e",
+    "pin": "235bd4e6aca33eacdd6d8435d2181cf01a770e3e",
+    "live": "235bd4e6aca33eacdd6d8435d2181cf01a770e3e",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "prior": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "pin": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "live": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.5_8",
+    "prior": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+    "pin": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+    "live": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "prior": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "pin": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "live": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.75_8",
+    "prior": "842bc260abd366c5b61f3f45048a05e2c941c725",
+    "pin": "842bc260abd366c5b61f3f45048a05e2c941c725",
+    "live": "842bc260abd366c5b61f3f45048a05e2c941c725",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.8_8",
+    "prior": "b86aa15be6f356d302c54b883ec87c081c963379",
+    "pin": "b86aa15be6f356d302c54b883ec87c081c963379",
+    "live": "b86aa15be6f356d302c54b883ec87c081c963379",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_8",
+    "prior": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+    "pin": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+    "live": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+    "match": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_12",
+    "prior": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+    "pin": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+    "live": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+    "match": true
+  }
+]
