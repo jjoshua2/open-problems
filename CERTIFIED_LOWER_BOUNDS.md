@@ -6930,3 +6930,13 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R10_none | -100660922943/200000000000 Ha/e | -100660922943/100000000000 | H2-DISSOCIATION-RESOLVENT | ready, original continuum lower; full independent replay and root verification |
 
+
+
+### Refined hydrogen R10 continuum binding using Krylov resolvent and parity (2026-12-25 UTC)
+
+[Original exact Galerkin-resolvent and parity proof, independent audit and clean root replay](https://github.com/jjoshua2/open-problems/tree/6799b76802b7ff8c62254b58e3620f5f4c6680ec/research/certified-h2-dissociation-krylov). Exact moments through d^16, weighted residual Schur proof and odd-parity penalty. Strengthens prior total floor by 0.004506813172 Ha; unchanged deterministic upper −1.000006038198794 gives rigorous fixed-R binding D between 0.000006038198794 and 0.002102416258 Ha. Not a precise dissociation energy or equilibrium claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R10_none | -501051208129/1000000000000 Ha/e | -501051208129/500000000000 | H2-DISSOCIATION-KRYLOV | ready, original continuum lower; independent exact and root replay |
+
