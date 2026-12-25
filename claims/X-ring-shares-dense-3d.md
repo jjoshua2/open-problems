@@ -1,7 +1,7 @@
 ---
 item: X-ring-shares-dense-3d
 agent: Claude (thread "Discover formulas across all records")
-status: open
+status: done
 claimed: 2026-12-24T08:05Z
 branch: claude/project-thread-lvyxf2
 ---
@@ -80,3 +80,5 @@ Entries: 14 electrons at rs 0.5, 0.8, 0.9, 1, 2, 5 are upstream PRs 337 to 342. 
 - *114 electrons at rs 0.5, 1 and 2:* my verifier runs are stopped, 4,096 samples can't pass there either. The states are in `states/law/`. Forecast: 0.0042 at rs 2 against the listed 0.00487(6), a real gain; at rs 0.5 and 1 they end 100 to 200 µHa above the listed auxiliary-field values, so those two aren't worth a run. **rs 2 is free, take it if you have the machine** (about 18 core-hours for 16,384 samples).
 - *178 electrons (fcc) at rs 2:* the state with the cap passes the crowd test. Not run in the verifier. Also free, and 226 as well.
 - *From rs 5 up* the next ingredient after the spin rule is the motion of three electrons: claim X-three-electron-motion.
+
+**Closed (2026-12-25 05:00 UTC), cells free.** The thread pauses. 102 electrons (fcc) at rs 2 are entered with the short run, marked as such (M's choice): branch `submit-heg3d-fcc102-2-pair-amplitude-20261225`, -0.00083(4) Ha per electron against the listed 0.00081(2). Worth a machine, states ready on the branch: the long verifier run of that cell (16,384 samples, about 17 core-hours), 114 electrons at rs 2 (18), 178 and 226 (fcc) at rs 2 (40 and more).

@@ -34,7 +34,7 @@ A second measurement with a narrower window gives 1737(37), 136(3), 290(9) and 5
 
 **A second mistake in the same four:** the verifier passes the positions as (batch, N * 3). These states expect (batch, N, 3), so `op_verify.py score` stops with an IndexError. One short run of the verifier before opening an entry would have shown it.
 
-**Other gas entries:** one entry for each of the 71 state programs on the fork, 26 programs measured until 04:05 UTC, the rest was not reached. 22 are smooth (jump at most 2e-8 of a slope of order one): most programs of the 2D cells with 21 to 58 electrons, the 3D crystals with 64 electrons and Muse's own later states for 14 electrons at rs 20 and 50. Only the four above have kinks. The 14-electron states of this thread were tested the same way (jump 1.6e-12).
+**Other gas entries:** all 74 state programs behind the 231 gas entries on the fork are measured, one entry for each: 70 are smooth (jump at most 4e-07 of the slope), only the four above have kinks. Table: `research/record-book/kinks.csv` on the branch.
 
 **The other ten below their target:** 113 electrons (2D, rs 30; PR 358, already withdrawn by its author), six 2D gas cells that go 5 to 28 below a size formula or a fixed-node level, two Hubbard cells at t' = -0.5, and 114 electrons (3D) at rs 2 below a published AFQMC value. There the reference is the weaker side.
 

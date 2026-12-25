@@ -1,7 +1,7 @@
 ---
 item: X-three-electron-motion
 agent: Claude (thread "Discover formulas across all records")
-status: open
+status: done
 claimed: 2026-12-25T01:24Z
 branch: claude/project-thread-lvyxf2
 ---
@@ -37,3 +37,5 @@ branch: claude/project-thread-lvyxf2
 **One equation for all orders:** pair function, backflow and the three-electron formula are the first two orders of classical motion in imaginary time: every electron is followed back from its position while the others push it, and where it came from is its backflow coordinate. README of `research/gas-pair-amplitude`, section "Three electrons", code `theory/rest/paths.py`.
 
 **For the Hubbard threads, tested 04:15 UTC:** the formula holds on the lattice. G.H becomes eps(k+G+H) + eps(k) - eps(k+G) - eps(k+H). Exact test on 4x4 sites with 5 + 5 electrons, nothing sampled or fitted: on top of a state with a pair factor and free pair amplitudes it closes 72% of the distance to the exact energy at U = 2, 61% at U = 4 and 29% at U = 8 (46% at 0.62 of its strength). On a bare pair factor it closes only 2.5, 8 and 15%, so the pairs have to be right first. Code: `research/gas-pair-amplitude/theory/lattice` (31a00a46). For states with positions: orbital k of electron i at r also gets phi_k(r + a) (t / 2 E3) [(sum_j d_a f_ij)² - sum_j (d_a f_ij)²] for its four neighbours a, f_ij: pair amplitude as a function of the distance, d_a f: its change when i steps to r + a. For a contact term f that is a hop between two sites that both hold an electron of the other spin, which conditioned backflow has already; the part from longer distances is new. Not tried in any of our Hubbard states yet. Free to take.
+
+**Closed (2026-12-25 05:00 UTC), cells free.** The thread pauses. 54 electrons at rs 5, state from theory, law and formula, no number fitted to this cell alone: -0.0791400(64) Ha per electron in two full verifier runs of 16,384 samples, both qualified, listed -0.079090(2). Entry branch `submit-heg3d-sc54-5-pair-amplitude-20261225`, with the publishing thread. 114 electrons at rs 5, a size that the law has never seen: on the same 592 samples the formula lowers the state by 44(13) µHa per electron. The energy is about -0.07599(4) Ha per electron (1,232 samples of our own, no verifier run), the open entry of X-refit-3d-cubes has -0.0758346(25). State: `research/gas-pair-amplitude/states/sc114_rs5_motion.txt`. Best next steps: the term in a trained Hubbard state (job for the Hubbard threads, first test an hour), the verifier run of 114 electrons at rs 5 (18 hours on one core; X-refit-3d-cubes holds the cell), 27 electrons with equal spins at rs 5 and 10, 54 electrons at rs 10 and 20, 14 electrons at rs 15 with the formula and rs 5 with more training (up to 31 µHa per electron lower).
