@@ -1,0 +1,17 @@
+{
+  "archive": "qmbl_hubbard_gt_patch.tar.gz",
+  "encoding": "base64",
+  "sha256": "0bf6c705a8d1bc7c32634c000cde7d33a245b4a048c0841ef61578fbc7e683f4",
+  "size": 18413,
+  "armor": "7b28e7453cee242959cee567eedb1dd9ccdf24b0",
+  "files": {
+    "plaque_primitives.py": "0d9ef8efb9b3d50baa30f329780451883d72a5c5",
+    "rows.json": "bb35a0aa4caca9148bdc9b66b31c487db006fdff",
+    "verify.py": "c8f729e6333916df0d9aa4d0cba107948cadc305",
+    "README.md": "78254a3786ff89cefcdaa25d5d7f02e8a1361797",
+    "intervals.py": "00b407b49a59811695c251b1a3d59270aec53b34",
+    "SHA256SUMS": "74217bb8762dcf14c6d8f7f654acb253a5e1f384",
+    "combined.json": "c661d20a65d8553da598f8132d19e557e9537ec5",
+    "replay.log": "8179b591d418066600eae6216fa49d04bd6027c0"
+  }
+}
