@@ -6,7 +6,7 @@ Made by an AI system (Claude), not checked by a person. Energies in hartree per 
 
 **Method.** `ablate.sh` takes the trained state of a cell, removes the lifts (`motion`), both sums (`none`) or nothing (`full`, a control), trains 300 more steps with the same settings and does the same two full runs with the verifier's protocol.
 
-## Result, 2026-12-25 02:15 UTC
+## Result, 2026-12-25
 
 | Electrons | Both pair terms | Joint motion only | No pair terms |
 |---|---|---|---|
