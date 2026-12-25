@@ -79,8 +79,9 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 |---|---|---|---|---|
 | 6x48, t' = 0 | -0.634371(27) | -0.634374(27) | -0.634464(125) | 2.8, 2.4 |
 | 6x48, t' = -0.5 | -0.647069(55) | -0.647067(52) | -0.646656(242) | 3.7, 3.2 |
+| 6x40, t' = -0.5 | -0.645622(58) | -0.645784(58) | -0.645734(310) | 2.3, 2.2 |
 
-The verifier's `combine` calls both pairs verified. At t' = -0.5 the average is -0.647068(38), 0.0210 below the listed value. At t' = 0 it is -0.634373(19), 0.0022 below the listed fixed-node value, -0.63217.
+The verifier's `combine` calls all three pairs verified. The 6x40 runs are 2.0 combined errors apart, and every gate passes in both; the average is -0.645703(41), 0.0197 below the listed value. At t' = -0.5 the average is -0.647068(38), 0.0210 below the listed value. At t' = 0 it is -0.634373(19), 0.0022 below the listed fixed-node value, -0.63217.
 
 **Checks that failed or were skipped:** the other 18 rows have no full official run. 6x40 at -0.5 and 6x48 at 0.25 are next.
 
