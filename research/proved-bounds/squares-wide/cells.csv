@@ -1,0 +1,112 @@
+cell,floor per site,method
+Heisenberg/square_64_P,-0.67649014,squares-wide/square8_0-1
+J1J2/square_64_P_0.1,-0.63594796,squares-wide/square8_1-10
+J1J2/square_64_P_0.2,-0.59796854,squares-wide/square8_1-5
+J1J2/square_64_P_0.3,-0.56259276,squares-wide/square8_3-10
+J1J2/square_64_P_0.4,-0.53116260,squares-wide/square8_2-5
+J1J2/square_64_P_0.45,-0.51774053,squares-wide/square8_9-20
+J1J2/square_64_P_0.48,-0.51059136,squares-wide/square8_12-25
+J1J2/square_64_P_0.5,-0.50656539,squares-wide/square8_1-2
+J1J2/square_64_P_0.52,-0.50291907,squares-wide/square8_13-25
+J1J2/square_64_P_0.55,-0.49901844,squares-wide/square8_11-20
+J1J2/square_64_P_0.65,-0.51145026,squares-wide/square8_13-20
+J1J2/square_64_P_0.7,-0.53386144,squares-wide/square8_7-10
+J1J2/square_64_P_0.8,-0.58993710,squares/square8_4-5
+J1J2/square_64_P_0.9,-0.65127141,squares/square8_9-10
+J1J2/square_64_P_1,-0.71509667,squares/square8_1-1
+Heisenberg/square_100_P,-0.67608486,squares-wide/square10_0-1
+J1J2/square_100_P_0.1,-0.63586240,squares/square10_1-10
+J1J2/square_100_P_0.2,-0.59796854,"squares-wide/square8_1-5, smaller square 8x8"
+J1J2/square_100_P_0.3,-0.56259276,"squares-wide/square8_3-10, smaller square 8x8"
+J1J2/square_100_P_0.4,-0.53096666,squares-wide/square10_2-5
+J1J2/square_100_P_0.44,-0.51998110,line in J2 from squares-wide/square10_2-5 to squares-wide/square10_9-20
+J1J2/square_100_P_0.45,-0.51723470,squares-wide/square10_9-20
+J1J2/square_100_P_0.46,-0.51496864,line in J2 from squares-wide/square10_9-20 to squares-wide/square10_1-2
+J1J2/square_100_P_0.48,-0.51043652,line in J2 from squares-wide/square10_9-20 to squares-wide/square10_1-2
+J1J2/square_100_P_0.5,-0.50590439,squares-wide/square10_1-2
+J1J2/square_100_P_0.55,-0.50043598,squares/square10_11-20
+J1J2/square_100_P_0.6,-0.49696496,squares-wide/square10_3-5
+J1J2/square_100_P_0.65,-0.51018052,squares/square10_13-20
+J1J2/square_100_P_0.7,-0.53230434,squares/square10_7-10
+J1J2/square_100_P_0.8,-0.58744463,squares/square10_4-5
+J1J2/square_100_P_0.9,-0.64824948,squares/square10_9-10
+J1J2/square_100_P_1,-0.71157021,squares/square10_1-1
+J1J2/square_100_P_1.2,-0.84202849,squares/square10_6-5
+J1J2/square_100_P_1.5,-1.04200221,squares/square10_3-2
+Heisenberg/square_144_P,-0.67608486,"squares-wide/square10_0-1, smaller square 10x10"
+J1J2/square_144_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_144_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_144_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_144_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_144_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_144_P_0.52,-0.50354627,"line in J2 from squares-wide/square10_1-2, smaller square 10x10 to squares/square12_11-20"
+J1J2/square_144_P_0.55,-0.50000907,squares/square12_11-20
+J1J2/square_144_P_0.6,-0.49805990,squares/square12_3-5
+Heisenberg/square_196_P,-0.67608486,"squares-wide/square10_0-1, smaller square 10x10"
+J1J2/square_196_P_0.4,-0.53096666,"squares-wide/square10_2-5, smaller square 10x10"
+J1J2/square_196_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_196_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_196_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_196_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_196_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_196_P_0.55,-0.50395040,square-range/J2_11-20
+J1J2/square_196_P_0.6,-0.50915750,square-range/J2_3-5
+J1J2/square_256_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_256_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_256_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_256_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_256_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_256_P_0.52,-0.50512280,"line in J2 from squares-wide/square10_1-2, smaller square 10x10 to square-range/J2_11-20"
+J1J2/square_256_P_0.55,-0.50395040,square-range/J2_11-20
+J1J2/square_256_P_0.6,-0.50915750,square-range/J2_3-5
+J1J2/square_324_P_0.4,-0.53096666,"squares-wide/square10_2-5, smaller square 10x10"
+J1J2/square_324_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_324_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
+J1J2/square_324_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_324_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_324_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_324_P_0.55,-0.50395040,square-range/J2_11-20
+J1J2/square_324_P_0.6,-0.50915750,square-range/J2_3-5
+J1J2/square_400_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+Heisenberg/square_36_O,-0.6086982,columns
+Heisenberg/square_64_O,-0.6256733,columns
+Heisenberg/square_100_O,-0.6357907,columns
+Heisenberg/square_144_O,-0.6425076,columns
+Heisenberg/square_196_O,-0.6472915,columns
+Heisenberg/square_256_O,-0.6508719,columns
+Heisenberg/square_324_O,-0.6536522,columns
+Heisenberg/square_400_O,-0.6558736,columns
+Heisenberg/square_484_O,-0.6576893,columns
+Heisenberg/square_576_O,-0.6592011,columns
+Heisenberg/square_676_O,-0.6604793,columns
+Heisenberg/square_784_O,-0.6615744,columns
+Heisenberg/square_900_O,-0.6625229,columns
+Heisenberg/square_1024_O,-0.6633524,columns
+Heisenberg/square_1296_O,-0.6647343,columns
+Heisenberg/square_1600_O,-0.6658390,columns
+Heisenberg/square_1936_O,-0.6667425,columns
+Heisenberg/square_2116_O,-0.6671351,columns
+Heisenberg/square_2304_O,-0.6674950,columns
+Heisenberg/square_2500_O,-0.6678260,columns
+Heisenberg/square_2704_O,-0.6681315,columns
+Heisenberg/square_4096_O,-0.6695630,columns
+Heisenberg/square_9216_O,-0.6716288,columns
+Heisenberg/square_16384_O,-0.6726608,columns
+J1J2/square_64_O_0.2,-0.5654363,columns
+J1J2/square_64_O_0.5,-0.4911701,columns
+J1J2/square_64_O_0.8,-0.5276432,sums of squares
+J1J2/square_100_O_0.2,-0.5722176,columns
+J1J2/square_100_O_0.3,-0.5436891,columns
+J1J2/square_100_O_0.4,-0.5166770,columns
+J1J2/square_100_O_0.5,-0.4947041,columns
+J1J2/square_100_O_0.6,-0.4976876,line in J2
+J1J2/square_100_O_0.7,-0.5006711,sums of squares
+J1J2/square_100_O_0.8,-0.5434463,sums of squares
+J1J2/square_144_O_0.2,-0.5766622,columns
+J1J2/square_144_O_0.3,-0.5471040,columns
+J1J2/square_144_O_0.4,-0.5193279,columns
+J1J2/square_144_O_0.5,-0.4968969,columns
+J1J2/square_144_O_0.6,-0.5049291,line in J2
+J1J2/square_144_O_0.7,-0.5129612,sums of squares
+J1J2/square_144_O_0.8,-0.5805366,smaller J2 plus diagonal bonds
+J1J2/rectangular-8x16_128_PO_0.5,-0.5036339,columns

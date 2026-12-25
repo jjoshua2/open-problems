@@ -1,0 +1,59 @@
+# Floors for square cells with more operators
+
+Same method, same statements and same kind of proof as `../squares` (read that README first: moments of matchings, Gram blocks,
+ground-state blocks, stationarity, what a leftover costs). This folder uses more four-spin operators, and fewer of the kinds that
+gained little. All floors are per site for H = sum S.S on edges (J1 = 1) + J2 sum S.S on diagonals.
+
+`floors.csv` lists what each certificate proves, `cells.csv` the best floor of every square cell from this folder and the older ones together.
+
+| J2, 8 x 8 | `../squares` | here | best energy | gap before | gap now |
+|---|---:|---:|---:|---:|---:|
+| 0.4 | -0.53266304 | -0.53116260 | -0.525653 | 1.33% | 1.05% |
+| 0.5 | -0.50884047 | -0.50656539 | -0.4989634 | 1.98% | 1.52% |
+| 0.55 | -0.50123513 | -0.49901844 | -0.488820 | 2.54% | 2.09% |
+| 0.7 | -0.53427563 | -0.53386144 | -0.522091 | 2.33% | 2.25% |
+
+From J2 = 0.8 on the older set is the better one.
+
+## What is different from `../squares`
+
+1. **Operators** (`wide` in relax.py; numbers are squared distances).
+   - spin 1: single spins; S_a x S_b for all pairs; S_a (S_b.S_c) for triples with a nearest pair and no distance above 5;
+     (S_a x S_b)(S_c.S_d) in all six ways on every connected group of four sites that has the shape of a square, L, T or Z;
+   - spin 0: 1; S_a.S_b for all pairs; S_a.(S_b x S_c) for triangles within one square; (S_a.S_b)(S_c.S_d) on squares;
+   - spin 2: pairs;
+   - ground-state block <O' [H, O]> - <[H, O'] O>: spin 0 only, all pairs and the triangles.
+   - stationarity <[H, A]> = 0 for three spins (up to 9) and five spins (up to 5), as before.
+2. **Tables for all couplings at once.** Commutators are kept separately for J1 and J2, so one set-up serves every J2 of a lattice.
+3. **Fewer variables for the solver** (`reduce.py`): moments that occur only in fixed combinations are replaced by these combinations
+   (8 x 8: 217999 moments, 102273 variables; 10 x 10: 504077 and 224244). Nothing in it has to be trusted: `restore` puts the original
+   problem back, and `proof.py` works on the original one.
+4. `proof.py` allows four spins per operator when it bounds the size of a commutator.
+
+The 10 x 10 files for J2 = 1/2 and 3/5 lost one number each when they were first written (it did not fit into 32 bits). It was put back, both
+certificates were improved further, and the file format now uses 64 bits. A wrong number in a file can only spoil a floor, never raise it.
+
+## Larger cells
+
+For J2 <= 1/2 the floor of a periodic square also holds on every larger even square and on the infinite lattice (mirror argument, `../open-squares/REPORT.md`,
+method 1), and the lowest energy of a cell is concave in J2, so straight lines between floors are floors. `table.py` combines these rules
+with the certificates of `../squares`, `../square-range` and `../open-squares`, and computes the open squares again with the better interiors.
+
+## Replay
+
+    python3 replay.py              # every certificate, compared with floors.csv: 17 files, 25 minutes on one core, up to 2.5 GB
+    python3 replay.py square8_1-2  # one of them, 1 minute
+    python3 check_exact.py square 1/2 ; python3 check_exact.py square 3/5
+    python3 table.py               # cells.csv, one second
+
+numpy, scipy and g++ are needed. Search again: `python3 certify.py square 8 1/2 12/25` (10 to 30 minutes per coupling on 8 x 8, 15 to 60 on 10 x 10).
+
+## Checks
+
+- `check_exact.py`: energy, stationarity, every block and the size of every moment against the exact ground state of 16 sites; the short problem of `reduce.py` gives the same matrices.
+- A separate agent attacked the 8 x 8 certificates at J2 = 0, 1/2, 3/5 and 13/20 with its own Pauli algebra and explicit states on the real cell
+  (`../square-range/breaker/REPORT.md`, part 2). Verdict: sound; its values agree to 2e-13.
+- A replay solves a least-squares problem again, so the ninth digit may differ on another machine. The listed floors are therefore cut to eight digits after subtracting 1e-9.
+- Double precision with every rounding error bounded, not exact arithmetic.
+
+One 8 x 8 certificate (J2 = 3/5) is not in this folder: that cell is part of a running trial of the project.

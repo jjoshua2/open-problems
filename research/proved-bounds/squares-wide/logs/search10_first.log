@@ -1,0 +1,16 @@
+square10_1-2 504077 moments, 224244 variables, set up in 140 s
+   250     174s energy -0.4265338 dual -0.2786364 floor -4.6035966 step 1.30e-01 primal 1.0e-03 dual 2.6e-01 rho 3.0e-02 rejected 0
+   400     254s energy -0.5029663 dual -0.4885295 floor -1.4486146 step 4.00e-02 primal 2.1e-04 dual 1.4e-02 rho 1.0e-02 rejected 0
+   500     660s energy -0.5064895 dual -0.5051927 floor -0.6322051 step 1.14e-02 primal 5.4e-05 dual 5.1e-04 rho 3.0e-03 rejected 0
+   600    1459s energy -0.5064670 dual -0.5056913 floor -0.5219009 step 7.96e-03 primal 3.7e-05 dual 6.4e-05 rho 1.0e-03 rejected 0
+/tmp/newsq2/certify.py:35: RuntimeWarning: invalid value encountered in cast
+  rows = [np.rint((z + z.T)[np.tril_indices(len(z))] / (2 * GRID)).astype(np.int32) for Zb in Z for z in Zb]
+square10_1-2 proved -423.086351959 mismatch 3.02e+02 positivity 1.41e-08 rounding 2.40e-07
+time 3442 s
+square10_3-5 504077 moments, 224244 variables, set up in 58 s
+   200     520s energy -0.4940576 dual -0.5068582 floor -0.8616507 step 3.92e-02 primal 2.0e-04 dual 1.3e-02 rho 1.0e-02 rejected 0
+   400     957s energy -0.4987344 dual -0.4975125 floor -0.5909298 step 1.89e-02 primal 1.0e-04 dual 1.1e-03 rho 3.0e-03 rejected 0
+   600    1550s energy -0.4985779 dual -0.4968643 floor -0.5037782 step 1.14e-02 primal 6.3e-05 dual 4.7e-05 rho 1.0e-03 rejected 0
+square10_3-5 proved -423.646361479 mismatch 3.03e+02 positivity 1.44e-08 rounding 2.41e-07
+time 3542 s
+square10_0-1 504077 moments, 223992 variables, set up in 25 s
