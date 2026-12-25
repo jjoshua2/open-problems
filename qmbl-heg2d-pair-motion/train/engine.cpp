@@ -38,6 +38,19 @@ void net_law(Net *N, int nb, int ns, int nq, const int *nr, const int *e, const 
   N->lq.assign(lq, lq + ns * nq);
   N->layout();
 }
+// a crystal: ns sites for either spin (per rs) one after the other, orbitals made from them (ns x no each; no = 0: one per site), ne waves for electrons more
+// than sites (wave vector and phase), and for a lattice that moves with the electrons two reciprocal vectors, the lattice vectors dual to them over 2 pi, and
+// the weights of the down spins in the density waves
+void net_crystal(Net *N, int spins, int ns, const double *site, int no, const double *mix, int ne, const double *extra, const double *Gs, const double *Ps,
+                 const double *zs) {
+  for (int s = 0; s < spins; s++) {
+    N->site[s].assign(site + 2 * ns * s, site + 2 * ns * (s + 1));
+    if (no) N->mix[s].assign(mix + ns * no * s, mix + ns * no * (s + 1));
+    if (ne) N->extra[s].assign(extra + 3 * ne * s, extra + 3 * ne * (s + 1));
+  }
+  if (Gs) N->Gs.assign(Gs, Gs + 4), N->Ps.assign(Ps, Ps + 4), N->zs.assign(zs, zs + 2);
+  N->layout();
+}
 void net_free(Net *N) { delete N; }
 int net_size(const Net *N) { return N->np; }
 

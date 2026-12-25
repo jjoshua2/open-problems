@@ -80,16 +80,82 @@
   }
   vector<int> piv;
 
+  // F, H and the Laplacian of log|det| from the rows of derivatives times the inverse (W, X2)
+  void trace(int s, double &lp) {
+    const int m = s ? n - N.nup : N.nup, lo = s ? N.nup : 0;
+    const double *W0 = W[s].data(), *W1 = W0 + m * m, *xx = X2[s].data(), *xy = xx + m * m, *yy = xy + m * m;
+    for (int i = 0; i < m; i++) {
+      int a = 2 * (lo + i), e = i * m + i;
+      const R *Gx = &G[a * DS + 2 * lo], *Gy = &G[(a + 1) * DS + 2 * lo];
+      F[a] = W0[e], F[a + 1] = W1[e], H[3 * (lo + i)] = xx[e], H[3 * (lo + i) + 1] = xy[e], H[3 * (lo + i) + 2] = yy[e];
+      lp += F[a] * LX[a] + F[a + 1] * LX[a + 1] + xx[e] * Gx[2 * i] + 2 * xy[e] * Gx[2 * i + 1] + yy[e] * Gy[2 * i + 1];
+      for (int j = 0; j < m; j++) {
+        double wx = W0[i * m + j], wy = W1[i * m + j], vx = W0[j * m + i], vy = W1[j * m + i];
+        lp -= wx * (vx * Gx[2 * j] + vy * Gx[2 * j + 1]) + wy * (vx * Gy[2 * j] + vy * Gy[2 * j + 1]);
+      }
+    }
+  }
+
+  // orbitals around lattice sites (wave.hpp): matrix, inverse, and first and second derivatives times the inverse
+  void crystal(int s, double &sign) {
+    const double g_ = 2 * M_PI / N.L, k0 = p[N.gk], k1 = p[N.gk + 1], k2 = p[N.gk + 2];
+    const int m = s ? n - N.nup : N.nup, lo = s ? N.nup : 0, ns = N.site[s].size() / 2, no = N.mix[s].size() / ns;
+    const double *mix = N.mix[s].data();
+    Ds M(m * m), T(5 * m * ns), near(no ? m * ns : 0), B(no ? ns * m : 0);
+    for (int i = 0; i < m; i++)
+      for (int j = 0; j < ns; j++) {
+        double a = g_ * (X[2 * (lo + i)] - N.site[s][2 * j]), b = g_ * (X[2 * (lo + i) + 1] - N.site[s][2 * j + 1]), c = std::cos(a), sa = std::sin(a), d = std::cos(b), t = std::sin(b);
+        double f = std::exp(k0 * (c - 1) + k1 * (d - 1) + k2 * sa * t), ex = g_ * (k2 * c * t - k0 * sa), ey = g_ * (k2 * sa * d - k1 * t), *o = &T[5 * (i * ns + j)];
+        (no ? near[i * ns + j] : M[i * m + j]) = f, o[0] = f * ex, o[1] = f * ey;
+        o[2] = f * (ex * ex - g_ * g_ * (k0 * c + k2 * sa * t)), o[3] = f * (ex * ey + g_ * g_ * k2 * c * d), o[4] = f * (ey * ey - g_ * g_ * (k1 * d + k2 * sa * t));
+      }
+    auto wave = [&](int i, int j) {
+      const double *e = &N.extra[s][3 * (j - no)];
+      return e[0] * X[2 * (lo + i)] + e[1] * X[2 * (lo + i) + 1] + e[2];
+    };
+    if (no)
+      for (int i = 0; i < m; i++) {
+        for (int j = no; j < m; j++) M[i * m + j] = std::cos(wave(i, j));
+        for (int k = 0; k < ns; k++)
+          for (int j = 0; j < no; j++) M[i * m + j] += near[i * ns + k] * mix[k * no + j];
+      }
+    logpsi += inverse(M.data(), m, sign, piv);
+    for (int k = 0; k < (no ? ns : 0); k++)
+      for (int j = 0; j < no; j++)
+        for (int i = 0; i < m; i++) B[k * m + i] += mix[k * no + j] * M[j * m + i];
+    Z[s].swap(M), W[s].assign(2 * m * m, 0.), X2[s].assign(3 * m * m, 0.);
+    const Ds &back = no ? B : Z[s];
+    auto add = [&](int i, const double *o, const double *z) {
+      for (int d = 0; d < 5; d++) {
+        double w = o[d], *q = d < 2 ? &W[s][(d * m + i) * m] : &X2[s][((d - 2) * m + i) * m];
+#pragma GCC ivdep
+        for (int j = 0; j < m; j++) q[j] += w * z[j];
+      }
+    };
+    for (int i = 0; i < m; i++) {
+      for (int k = 0; k < ns; k++) add(i, &T[5 * (i * ns + k)], &back[k * m]);
+      for (int j = no; no && j < m; j++) {
+        const double *e = &N.extra[s][3 * (j - no)], c = std::cos(wave(i, j)), t = std::sin(wave(i, j));
+        const double o[5] = {-e[0] * t, -e[1] * t, -e[0] * e[0] * c, -e[0] * e[1] * c, -e[1] * e[1] * c};
+        add(i, o, &Z[s][j * m]);
+      }
+    }
+  }
+
   // sets log|psi|, sign and the two parts of the kinetic energy
   void determinants(const double *x) {
     const double g_ = 2 * M_PI / N.L;
-    const bool pair = N.ncl >= 0;
+    const bool pair = N.ncl >= 0 && !N.crystal();
     if (pair && !ready) prepare();
     logpsi = U, sign = 1;
     double lp = lU;
     for (int s = 0; s < 2; s++) {
       const int m = s ? n - N.nup : N.nup, lo = s ? N.nup : 0, nk = N.kx[s].size();
       if (!m) continue;
+      if (N.crystal()) {
+        crystal(s, sign), trace(s, lp);
+        continue;
+      }
       Ds M(m * m), u(m), v(m);
       vector<double> cs(m * nk), sn(m * nk);
       for (int i = 0; i < m; i++) {
@@ -120,17 +186,7 @@
           add(X3[s], 0, -kx * kx * kx, u), add(X3[s], 1, -kx * kx * ky, u), add(X3[s], 2, -kx * ky * ky, u), add(X3[s], 3, -ky * ky * ky, u);
           add(X4[s], 0, -kx * kx * kx * kx, v), add(X4[s], 1, -kx * kx * kx * ky, v), add(X4[s], 2, -kx * kx * ky * ky, v), add(X4[s], 3, -kx * ky * ky * ky, v), add(X4[s], 4, -ky * ky * ky * ky, v);
         }
-      const double *W0 = W[s].data(), *W1 = W0 + m * m, *xx = X2[s].data(), *xy = xx + m * m, *yy = xy + m * m;
-      for (int i = 0; i < m; i++) {
-        int a = 2 * (lo + i), e = i * m + i;
-        const R *Gx = &G[a * DS + 2 * lo], *Gy = &G[(a + 1) * DS + 2 * lo];
-        F[a] = W0[e], F[a + 1] = W1[e], H[3 * (lo + i)] = xx[e], H[3 * (lo + i) + 1] = xy[e], H[3 * (lo + i) + 2] = yy[e];
-        lp += F[a] * LX[a] + F[a + 1] * LX[a + 1] + xx[e] * Gx[2 * i] + 2 * xy[e] * Gx[2 * i + 1] + yy[e] * Gy[2 * i + 1];
-        for (int j = 0; j < m; j++) {
-          double wx = W0[i * m + j], wy = W1[i * m + j], vx = W0[j * m + i], vy = W1[j * m + i];
-          lp -= wx * (vx * Gx[2 * j] + vy * Gx[2 * j + 1]) + wy * (vx * Gy[2 * j] + vy * Gy[2 * j + 1]);
-        }
-      }
+      trace(s, lp);
     }
     Rs total(DS);
     std::copy(gU.begin(), gU.end(), total.begin());

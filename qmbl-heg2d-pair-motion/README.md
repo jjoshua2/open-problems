@@ -57,6 +57,8 @@ The first state has long ferromagnetic fluctuations, the second suppresses them 
 
 `train/newton.py` scales the step in every direction by the curvature of the energy. For a change `log|psi| -> log|psi| + sum c_i O_i` the energy is `E - 2 F.c + c.D.c`, with the force `F = -<(O - <O>) E_L>` and `D = <O (H - E) O>`. `D` comes almost free from one more move of every walker: a walk of time `t` that keeps `|psi|^2` forgets a change as `exp(-energy x t)`, so `D = <dO dO'> / (2 t)` for slow changes, and never more than `2 <O O'> / t`. Three things keep it stable:
 
+For a start that is wrong where two electrons are close use `--window 50 --tame 4 --damp 0.03 --adapt 0.1`: the default counts energies only up to 5 mean deviations and so hides such errors (see `research/spin-pure-pair-motion`).
+
 - A second move of a hundredth of the time shows the fast, short-ranged changes, which the long one cannot tell from `1 / t`. Without it the rule overshoots at rs 10.
 - `O` and the local energy diverge at the zeros of the state. The walkers sample `|psi|^2 (1 + b |grad ln|psi||^2)`, which does not vanish there, and are weighted back, so no single walker rules a step.
 - Overlaps, curvatures and forces are averaged over past steps, the force moved along by `D` after each step. When the spread of the energy jumps, training goes back five steps and goes on with smaller ones.
@@ -75,6 +77,22 @@ The first state has long ferromagnetic fluctuations, the second suppresses them 
 Both sums belong to opposite spins and are left out. What remains is N-09's form with one determinant.
 
 A warning about our own checks: they move the electrons along a drift, and with such moves 1 random start in 500 (21 electrons, rs 20) stays in a tight cluster of three electrons, where the drift changes too fast. With plain moves of all electrons, as in the official sampler, none of 8,192 stays. A term against such clusters was tried and is not needed.
+
+## Crystals
+
+At low density the cells with a fitting number of electrons are crystals, and a determinant of plane waves is a poor start for them. The same state holds a crystal when the plane waves of the determinant become orbitals around lattice sites `R_j`:
+
+    phi_j(y) = exp( k0 (cos a - 1) + k1 (cos b - 1) + k2 sin a sin b ),    (a, b) = 2 pi / L (y - R_j)
+
+Three trained numbers `gk` give their width and direction. For small `k` the orbitals span the longest plane waves, which is the liquid again, so one family holds both phases. `U`, the moved coordinates and the three-electron features stay as they are.
+
+**The lattice moves with the electrons.** A pinned lattice costs the kinetic energy of the common motion, `alpha / (N rs^2)` per electron for orbitals `exp(-alpha d^2)`: 1.3 at 69 electrons, rs 75. Here `y = X - s(x)`, and the shift `s` is read from the phases of two of the crystal's own density waves, `rho_G = sum_i exp(i G.x_i)`: `s = sum_G arg(rho_G) p_G / (2 pi)`, with `p_G` the lattice vectors dual to the two `G`. Shifting all electrons shifts the lattice, so the total momentum is zero without averaging over shifts. The phases know the place of the lattice to 0.03 rs per component at 69 electrons, rs 75.
+
+**A trap: the sign.** A phase is only known up to 2 pi, and when it wraps the lattice jumps by a lattice vector. That exchanges sites. With an odd number of sites per determinant the exchange is always even. With an even number it is odd for some lattice vectors, and the state would jump in sign, an energy that no local measurement shows. `momentum()` in `train/crystal.py` finds the half reciprocal vector `K` that belongs to such a crystal.
+
+**Extra electrons.** 57 electrons fit 56 sites and one more electron. That one gets the wave `sin K.(y - R)`, with `K` from the rule above: it changes sign together with the determinant, so the state is smooth, and it vanishes on the rows of sites, so the electron moves between them. It is also what the closed shell of 57 plane waves leaves over when 56 of them become sites. A constant orbital instead, which breaks the rule, gave 29 more per electron before training (rs 75).
+
+**Which lattice.** `python train/crystal.py` prints, for each cell, the best lattices that fit a square with periodic edges, by their Ewald energy plus the zero-point energy of their vibrations in that cell. Lattices with an unstable vibration are left out. With both spins up and down sit in alternating rows, and the density waves that fix the shift count the down spins with the sign that fits (`stripes()`).
 
 ## Results so far
 
@@ -138,7 +156,9 @@ A step takes about 2 s at 26 electrons on 4 cores with the compiled engine, 15 s
 
 - `train/model.py`: the state and its Laplacian. `train/vmc.py`: stochastic reconfiguration, resumes from its output file.
 - `train/engine.py`, `train/engine.cpp`: the state compiled, in single precision for training and in double for the full runs. `wave.hpp` moves 16 (or 8) walkers at a time and gives log|psi|, its gradient and its derivatives over all numbers. `energy.hpp` and `bracket.hpp` give the local energy, in double precision within 1e-14 Ha of the verifier's. A full run repeated with it had the same positions to the last bit in all blocks. The loops up to the determinants in `energy.hpp` follow `ibf.cpp` of the thread that wrote `research/record-book` (branch `claude/project-thread-lvyxf2`).
+- `train/crystal.py`: the lattices that fit a cell, and the start of a crystal (`train/cell.py ... --crystal SITES`).
 - `train/carry.py`: from one size and density to another. `train/compare.py`: several states on shared samples.
+- **Part of total spin 0** (`spin0`, for N_up = N_dn): with this number c the state is (1 - c S^2) psi, with S^2 psi = N/2 psi minus the sum over all exchanges of an up and a down electron. c = 1/7 takes the parts of total spin 2 (and most of 1) out of a trained state. At 26 electrons, rs 10, 10% of our state has spin 2 (<S^2> = 0.593 ± 0.037 on 65,536 samples), and without it the energy is 14.8 ± 1.3 lower, no training needed; at 42 electrons 8 to 12 at rs 10 and 5, at rs 20 and 30 nothing. It costs (N/2)^2 + 1 states for each value. `train/score_fast.py` runs it with the compiled engine: single precision for the moves, double precision for energies (single precision is wrong by up to 700 per walker at exchanged places).
 - `train/pocket.py`, `train/crowd.py`: random starts and tight clusters. `train/score_fast.py`, `train/comb.py`: the full runs and their combination. `train/psi.cpp`, `train/cpsi.py`: compiled log|psi| for processors without AVX-512.
 - `state.py`: what the verifier loads.
 

@@ -22,6 +22,10 @@ VECTOR_FUNCTION(Sin, sin)
 VECTOR_FUNCTION(Cos, cos)
 VECTOR_FUNCTION(Tanh, tanh)
 VECTOR_FUNCTION(Log, log)
+extern "C" V16 _ZGVeN16vv_atan2f(V16, V16);
+extern "C" V8 _ZGVeN8vv_atan2(V8, V8);
+static inline V16 Atan2(V16 y, V16 x) { return _ZGVeN16vv_atan2f(y, x); }
+static inline V8 Atan2(V8 y, V8 x) { return _ZGVeN8vv_atan2(y, x); }
 static inline V set(Re a) { return V{} + a; }
 static inline V16 Sqrt(V16 x) { return (V16)_mm512_sqrt_ps((__m512)x); }
 static inline V8 Sqrt(V8 x) { return (V8)_mm512_sqrt_pd((__m512d)x); }
@@ -63,6 +67,12 @@ struct Net {
   int nb = 0, ns = 0, nq = 0, cq = 0;
   vector<int> law[2];
   vector<double> lw[2], lq;
+  // crystal (state.py): sites of either spin and three numbers gk for the shape of the orbitals around them. mix (sites x orbitals): orbitals made from
+  // them, empty if every site has its own; extra: waves cos(k y + phase) for electrons more than sites. If the lattice moves with the electrons: Gs, two of its
+  // reciprocal vectors, Ps, the lattice vectors dual to them (over 2 pi), and zs, the weights of the down spins in these density waves
+  vector<double> site[2], mix[2], extra[2], Gs, Ps, zs;
+  int gk = 0;
+  bool crystal() const { return site[0].size(); }
   vector<double> strength(const double *c) const { // amplitude for each time and transfer; c: the numbers cq
     vector<double> F(nb * nq, 0.);
     for (int t = 0; t < nb; t++)
@@ -76,7 +86,7 @@ struct Net {
     auto take = [&](int m) { o += m; return o - m; };
     int u0 = take(2 * K);
     pw = take(npw), pwb = take(npw), sw = spin ? take(npw) : 0, swb = spin ? take(npw) : 0;
-    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = nb ? take(nb * ns) : 0;
+    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = nb ? take(nb * ns) : 0, gk = crystal() ? take(3) : 0;
     la.resize(nl);
     for (int l = 0; l < nl; l++) {
       Layer &q = la[l];
@@ -290,11 +300,104 @@ struct Wave {
     c = ac * bc - as * bs, s = as * bc + ac * bs;
   }
 
+  // Orbitals around lattice sites: exp(k0 (cos a - 1) + k1 (cos b - 1) + k2 sin a sin b), (a, b) = 2 pi / L times the distance from the site. Fills
+  // M (inverse in A) and with grad F and the derivatives over the three numbers
+  V move[2], ph[4]; // common shift of the lattice; phases of the two density waves that fix it: sums of cos and sin
+  Vs near, back_;   // the functions around the sites, and the inverse carried back to them
+  void crystal(int s, bool grad) {
+    const Re g_ = 2 * M_PI / N.L, k0 = N.p[N.gk], k1 = N.p[N.gk + 1], k2 = N.p[N.gk + 2];
+    const int q = m[s], lo = s ? m[0] : 0, ns = N.site[s].size() / 2, no = N.mix[s].size() / ns; // electrons, sites, mixed orbitals
+    const V *Y = &X[N.nl * 2 * n];
+    V *Ms = M[s].data();
+    if (no) near.resize(q * ns), back_.resize(ns * q);
+    V *near_ = no ? near.data() : Ms;
+    Re c0[256], s0[256], c1[256], s1[256];
+    for (int j = 0; j < ns; j++) {
+      double a = 2 * M_PI / N.L * N.site[s][2 * j], b = 2 * M_PI / N.L * N.site[s][2 * j + 1];
+      c0[j] = std::cos(a), s0[j] = std::sin(a), c1[j] = std::cos(b), s1[j] = std::sin(b);
+    }
+    auto orbital = [&](int i, auto f) {
+      V a = (Y[2 * (lo + i)] - move[0]) * g_, b = (Y[2 * (lo + i) + 1] - move[1]) * g_, ca = Cos(a), sa = Sin(a), cb = Cos(b), sb = Sin(b);
+      for (int j = 0; j < ns; j++) f(j, ca * c0[j] + sa * s0[j], sa * c0[j] - ca * s0[j], cb * c1[j] + sb * s1[j], sb * c1[j] - cb * s1[j]);
+    };
+    for (int i = 0; i < q; i++) orbital(i, [&](int j, V c, V s, V d, V t) { near_[i * ns + j] = Exp(k0 * (c - 1) + k1 * (d - 1) + k2 * s * t); });
+    auto wave = [&](int i, int k) {
+      const double *e = &N.extra[s][3 * (k - no)];
+      return (Y[2 * (lo + i)] - move[0]) * (Re)e[0] + (Y[2 * (lo + i) + 1] - move[1]) * (Re)e[1] + (Re)e[2];
+    };
+    if (no)
+      for (int i = 0; i < q; i++) {
+        V *o = Ms + i * q;
+        std::fill(o, o + no, V{});
+        for (int k = no; k < q; k++) o[k] = Cos(wave(i, k));
+        for (int k = 0; k < ns; k++)
+          for (int j = 0; j < no; j++) o[j] += near_[i * ns + k] * (Re)N.mix[s][k * no + j];
+      }
+    invert(s);
+    if (!grad) return;
+    const V *A_ = A[s].data();
+    if (no) {
+      std::fill(back_.begin(), back_.end(), V{}), A_ = back_.data();
+      for (int k = 0; k < ns; k++)
+        for (int j = 0; j < no; j++) {
+          const Re w = N.mix[s][k * no + j];
+          for (int i = 0; i < q; i++) back_[k * q + i] += w * A[s][j * q + i];
+        }
+    }
+    V d0{}, d1{}, d2{};
+    for (int i = 0; i < q; i++) {
+      V fx{}, fy{};
+      orbital(i, [&](int j, V c, V s, V d, V t) {
+        V w = near_[i * ns + j] * A_[j * q + i];
+        fx += w * (k2 * c * t - k0 * s), fy += w * (k2 * s * d - k1 * t), d0 += w * (c - 1), d1 += w * (d - 1), d2 += w * s * t;
+      });
+      F[2 * (lo + i)] = fx * g_, F[2 * (lo + i) + 1] = fy * g_;
+      for (int k = no; no && k < q; k++) {
+        V w = Sin(wave(i, k)) * A[s][k * q + i];
+        F[2 * (lo + i)] -= w * (Re)N.extra[s][3 * (k - no)], F[2 * (lo + i) + 1] -= w * (Re)N.extra[s][3 * (k - no) + 1];
+      }
+    }
+    gp[N.gk] += d0, gp[N.gk + 1] += d1, gp[N.gk + 2] += d2;
+  }
+  void find_shift() {
+    move[0] = move[1] = V{};
+    if (N.Gs.empty()) return;
+    for (int k = 0; k < 2; k++) {
+      Re gx_ = N.Gs[2 * k], gy_ = N.Gs[2 * k + 1];
+      V c{}, s{};
+      for (int i = 0; i < n; i++) { V a = X[2 * i] * gx_ + X[2 * i + 1] * gy_; Re z = i < m[0] ? 1 : N.zs[k]; c += z * Cos(a), s += z * Sin(a); }
+      ph[2 * k] = c, ph[2 * k + 1] = s;
+      V t = Atan2(s, c);
+      move[0] += t * (Re)N.Ps[2 * k], move[1] += t * (Re)N.Ps[2 * k + 1];
+    }
+  }
+  // the shift follows all electrons: its part of the gradient, from the sum of F
+  void shift_gradient() {
+    if (N.Gs.empty()) return;
+    V fx{}, fy{};
+    for (int i = 0; i < n; i++) fx += F[2 * i], fy += F[2 * i + 1];
+    for (int k = 0; k < 2; k++) {
+      Re gx_ = N.Gs[2 * k], gy_ = N.Gs[2 * k + 1];
+      V c = ph[2 * k], s = ph[2 * k + 1], w = -(fx * (Re)N.Ps[2 * k] + fy * (Re)N.Ps[2 * k + 1]) / (c * c + s * s);
+      for (int i = 0; i < n; i++) {
+        V a = X[2 * i] * gx_ + X[2 * i + 1] * gy_, t = w * (i < m[0] ? 1 : (Re)N.zs[k]) * (c * Cos(a) + s * Sin(a));
+        gx[2 * i] += t * gx_, gx[2 * i + 1] += t * gy_;
+      }
+    }
+  }
+
   // determinants, and with grad the derivatives of log|psi| over the moved coordinates (bX), the bare ones (gx) and the numbers of the bracket (gp)
   void determinants(bool grad) {
     const Re g_ = 2 * M_PI / N.L;
     const bool pair = N.ncl >= 0;
     sg = set(1);
+    if (N.crystal()) {
+      find_shift();
+      for (int s = 0; s < 2; s++)
+        if (m[s]) crystal(s, grad);
+      if (grad) shift_gradient(), std::copy(F.begin(), F.end(), bX.begin());
+      return;
+    }
     powers();
     for (int s = 0; s < 2; s++) {
       int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0;

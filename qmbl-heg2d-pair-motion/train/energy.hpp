@@ -355,7 +355,31 @@ struct Local {
       }
       X.swap(nX), J.swap(nJ), LX.swap(nL), std::swap(hp, hn);
     }
+    if (!N.Gs.empty()) follow(x);
     gram();
+  }
+
+  // a crystal that moves with the electrons (wave.hpp): its shift, with gradient and Laplacian, is taken off the moved coordinates
+  void follow(const double *x) {
+    for (int k = 0; k < 2; k++) {
+      const double *g = &N.Gs[2 * k], *q = &N.Ps[2 * k], g2 = g[0] * g[0] + g[1] * g[1];
+      vector<double> co(n), si(n);
+      double c = 0, s = 0, c2 = 0, s2 = 0;
+      for (int i = 0; i < n; i++) {
+        double a = (g[0] * x[2 * i] + g[1] * x[2 * i + 1]) / N.rs, z = i < N.nup ? 1 : N.zs[k];
+        co[i] = z * std::cos(a), si[i] = z * std::sin(a), c += co[i], s += si[i], c2 += z * z * std::cos(2 * a), s2 += z * z * std::sin(2 * a);
+      }
+      double r2 = c * c + s * s, t = std::atan2(s, c), lap = g2 * (s2 * (c * c - s * s) - c2 * 2 * c * s) / (r2 * r2); // of the phase t
+      for (int i = 0; i < n; i++)
+        for (int d = 0; d < 2; d++) {
+          int a = 2 * i + d;
+          X[a] -= t * q[d], LX[a] -= lap * q[d];
+          for (int j = 0; j < n; j++) {
+            R w = (c * co[j] + s * si[j]) / r2 * q[d];
+            J[a * DS + 2 * j] -= w * g[0], J[a * DS + 2 * j + 1] -= w * g[1];
+          }
+        }
+    }
   }
 #include "bracket.hpp"
 

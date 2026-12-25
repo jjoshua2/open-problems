@@ -24,12 +24,19 @@ if __name__ == '__main__':
     ap.add_argument('--memory', type=float, default=0.95, help='memory of the overlaps and curvatures')
     ap.add_argument('--warm', type=int, default=10, help='batches before the first step')
     ap.add_argument('--soft', type=float, default=0.25, help='lowest excitation energy believed, in units of the lowest kinetic energy of a wave')
-    ap.add_argument('--damp', type=float, default=1e-3)
+    ap.add_argument('--damp', type=float, default=1e-3, help='a step that must be cut again and again means that directions which hardly change psi get large numbers: start with 0.03 then')
+    ap.add_argument(
+        '--adapt', type=float, default=0.0, help='above 0: --damp is only the start. It doubles when a step had to be cut because log|psi| did not follow the linear model, and shrinks by this share otherwise, down to 1e-3'
+    )
     ap.add_argument('--floor', type=float, default=0.2, help='numbers whose derivative varies less than this move less')
     ap.add_argument(
         '--guide', type=float, default=1.0, help='samples |psi|^2 (1 + guide |grad ln|psi||^2 / its median) and weights back: O and E_L diverge at the zeros'
     )
     ap.add_argument('--fast', type=float, default=0.15, help='weight of the curvature from a move of a hundredth of the time, added to that of a full move')
+    ap.add_argument(
+        '--window', type=float, default=0.0, help='0: energies count up to 5 mean deviations from the median, and walkers far off get a high energy, so that they leave false pockets. Else energies count up to this many median deviations on both sides (50 for a start that is wrong where two electrons are close: the first rule hides that and makes it worse)'
+    )
+    ap.add_argument('--tame', type=float, default=0.0, help='samples whose derivatives are together this many times larger than typical (4) are scaled down to it, 0: none')
     ap.add_argument('--fromavg', type=int, default=1)
     ap.add_argument('--guard', type=float, default=3.0, help='go back when the mean energy of six steps is this many standard errors above the best; 0: never')
     ap.add_argument('--burn', type=int, default=60)
@@ -59,7 +66,7 @@ if __name__ == '__main__':
     order = np.concatenate([np.arange(*E.where[k]) for k in keys])
 
     def numbers(x):
-        """derivatives of log|psi| over the numbers, and the weight that undoes the guide"""
+        """derivatives of log|psi| over the numbers, and the weight that undoes the guide. A walker where they overflow (a tight cluster, or right on a zero) counts nothing"""
         o = E.run(p, x, 2)
         O, w = o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
         off = ~(np.isfinite(O).all(1) & np.isfinite(w))  # an overflow (a tight cluster, or right on a zero) counts nothing
@@ -84,6 +91,11 @@ if __name__ == '__main__':
         return nd - c.nup * w @ (np.exp(l.reshape(N, nd) - l0[:, None]) * sg.reshape(N, nd) * s0[:, None]).sum(1) / w.sum()
 
     stuck = [np.zeros(N, bool)]  # walkers far off at their last use
+    def tame(b):
+        if not a.tame:
+            return b
+        r = np.sqrt((b**2 / ((b**2).mean(0) + 1e-30)).mean(1))
+        return b * np.minimum(1, a.tame * np.median(r[r > 0]) / np.maximum(r, 1e-30))[:, None].astype(np.float32)
 
     def batch():
         """force, overlaps and curvatures from fresh samples; the walkers end one move further"""
@@ -97,10 +109,13 @@ if __name__ == '__main__':
         # near a zero, where the state is poor: its energy keeps its sign, or the force would point the wrong way (57 electrons carried from rs 20 to 10 got worse).
         ec = np.where(ok | ~stuck[0], np.clip(e, med - top, med + top), med + top)
         stuck[0] = ~ok
+        if a.window:
+            top = a.window * np.median(abs(e - med))
+            ec = np.clip(e, med - top, med + top)
         x0, O0 = x, O
         O = O0 - (w @ O0 / w.sum()).astype(np.float32)
-        g = -(w * (ec - w @ ec / w.sum())).astype(np.float32) @ O / w.sum()
-        Ow = O * np.sqrt(w)[:, None].astype(np.float32)
+        Ow = tame(O * np.sqrt(w)[:, None].astype(np.float32))
+        g = -(np.sqrt(w) * (ec - w @ ec / w.sum())).astype(np.float32) @ Ow / w.sum()
         for A in (S, D):
             A *= np.float32(a.memory)
         S[:] += (Ow.T @ Ow) * np.float32((1 - a.memory) / w.sum())
@@ -110,12 +125,16 @@ if __name__ == '__main__':
             d -= box * np.round(d / box)
             Oz, v = numbers(x)
             v = np.sqrt(v * w)
-            Oz = (Oz - O0) * np.sqrt(v)[:, None].astype(np.float32)
+            Oz = tame((Oz - O0) * np.sqrt(v)[:, None].astype(np.float32))
             D[:] += (Oz.T @ Oz) * np.float32((1 - a.memory) * part / (2 * v @ (d * d).mean(1)))
         W[0] = a.memory * W[0] + 1 - a.memory
         m = w * ok / (w * ok).sum()
         E0 = m @ e
-        return ac, E0, np.sqrt(m @ (e - E0) ** 2), np.sqrt((m**2) @ (e - E0) ** 2), ok, g.astype(float), O, x0, w
+        err = np.sqrt((m**2) @ (e - E0) ** 2)
+        if a.window:  # the mean of all walkers, only cut at the window
+            E0 = w @ ec / w.sum()
+            err = np.sqrt((w**2) @ (ec - E0) ** 2) / w.sum()
+        return ac, E0, np.sqrt(m @ (e - m @ e) ** 2), err, ok, g.astype(float), O, x0, w
 
     def save_(it):
         y, _ = E.sample(p, x, mc, 20, cap2, rng.integers(2**62))  # back to |psi|^2
@@ -179,11 +198,13 @@ if __name__ == '__main__':
         M = (D + np.float32(a.soft * unit + max(gain, 0)) * S) / np.float32(W[0])
         M /= sc.astype(np.float32)[:, None]
         M /= sc.astype(np.float32)
+        if P < 4000:
+            M = M.astype(float)
         dg = np.diag(M).copy()
         for own in (1e-5, 1e-4, 1e-3, 1e-2):  # numbers that nearly do the same thing leave the matrix singular in single precision, more so at high density
-            M[np.diag_indices(P)] = dg * np.float32(1 + own) + np.float32(a.damp * np.median(dg))
+            M[np.diag_indices(P)] = dg * M.dtype.type(1 + own) + M.dtype.type(a.damp * np.median(dg))
             try:
-                q = sl.cho_solve(sl.cho_factor(M, lower=True, check_finite=False), (F / sc).astype(np.float32)) / sc
+                q = sl.cho_solve(sl.cho_factor(M, lower=True, check_finite=False), (F / sc).astype(M.dtype)) / sc
                 break
             except np.linalg.LinAlgError:
                 print(f'{it} matrix singular with a damping of {own:g} of the diagonal', flush=True)
@@ -202,6 +223,8 @@ if __name__ == '__main__':
             if act < 1.5 * pr and np.percentile(abs(l), 98) < 6 * pr:
                 break
             lr *= 0.5
+        if a.adapt:
+            a.damp = min(0.1, 2 * a.damp) if tr else max(1e-3, a.damp * (1 - a.adapt))
         p = pn
         F = F - lr * (D @ q.astype(np.float32)) / W[0]
         v = flat(p, keys)
@@ -212,6 +235,7 @@ if __name__ == '__main__':
             avg = v
         print(
             f'{it} E {E0/c.n*1e6:.1f} +- {err/c.n*1e6:.1f} bad {(~ok).sum()} sd {sd:.4f} acc {ac:.2f} mc {mc:.3f} way {size:.2f} step {pr:.3f}/{act:.3f} still {gain/c.n*1e6:.2f}'
+            + (f' damp {a.damp:.4f}' if a.adapt else '')
             + (f' S2 {spin(x0, w):.2f}' if c.nup * 2 == c.n and it % 5 == 4 else '')
             + f' t {time.time()-T0:.0f} ({t1-t0:.1f},{time.time()-t1:.1f})',
             flush=True,
