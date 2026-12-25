@@ -1,0 +1,3 @@
+# Independent strict re-certification of the 38 open-boundary SOS-W derived cases
+
+Archive SHA256 c1cbed09dbc42d2767be86e9501af3306dc6db29845e20f8ee2fed492df54c6e. All five actual 4×4 corner witnesses, all four actual width4×8 strip witnesses, and both direct open10/12 .7 witnesses re-certified using exact integer input/rigorous Rump or strict free-join arithmetic as applicable. Exact recombination uses only newly strict source premises, independent current/pinned official geometry and total normalization. All 38 registered rows strictly stronger by 2.66e−7–1.43e−6/site. Primary achievement improved rigor, not a novel optimized physical witness. Original Claude credit retained. Two unrelated inherited periodic endpoint rows remain under audit.
