@@ -12,6 +12,18 @@ the Hubbard model with t = 1.
 
 The last run of the kagome program gave -0.433971 with an error allowance of 3e-7 (437 s, 0.85 GB).
 
+**Attempts to break the proofs.** For each of the four, a second program was written from the text of the entry: ordinary spin or occupation states instead of total spin, its own list of the bonds, its own order of the gates
+and electrons. It shares only the numbers (tensors of a small random strip, couplings, gates) and computes every term of the energy by itself. All four proof programs passed.
+
+| proof | separate program | energy of random strips agrees to |
+|---|---|---|
+| kagome | `search/whole.py` | 11 digits (five strips) |
+| Hubbard 8x8 | `hubbard-search/tests/whole.py` | 14 digits (two strips, all 96 terms of a strip and a seam, explicit electron signs) |
+| square | `square-long-range/proof/test_whole.py` | 13 digits (two strips) |
+| Shastry-Sutherland | `shastry-sutherland/tests/separate/` | 14 digits (three strips), seams and densities separately to 1e-15 |
+
+They do not test the claimed numbers with the full strips, only the formulas and programs that produce them.
+
 For comparison (24 December 2026, Left to Solve): kagome mark -0.4332, best waiting claim we found -0.433871 (#296279). Square mark -0.668047, best
 waiting claims about -0.66682. The first square states (`square/`, about -0.6670) would beat those claims but not the mark, so they were not turned into a proof; `square-long-range/` passes the mark.
 Shastry-Sutherland: mark 0.7050, best waiting claim 0.6799099 (#324850).
