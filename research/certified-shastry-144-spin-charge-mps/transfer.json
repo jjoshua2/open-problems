@@ -1,0 +1,30 @@
+{
+  "physical_upper": "-107992383/250000000",
+  "raw_upper": "-107992383/62500000",
+  "prior_upper": "-430736149/1000000000",
+  "gain": "1233383/1000000000",
+  "gap_closure_fraction": "1233383/17703851",
+  "thermal_depth_min": 7,
+  "strict_T": "11881/781250",
+  "strict_margin": "24741724570271506596881/75000000000000000000000000000000",
+  "prior_T": "1251641/100000000",
+  "finite_compatible_M_sufficient": 366919692,
+  "conditional_weight_outside_class_zero_T": "1742383/8369575",
+  "conditional_weight_outside_class_half_T": "261357462370862285135753298440500000/2485581407260782074916242410065680773",
+  "dimer_secants": [
+    {
+      "g": "1/2",
+      "CNN_upper": "-4747461/25000000",
+      "Cdimer_lower": "-76639887/250000000",
+      "avg_dimer_singlet_prob_upper": "107889887/125000000",
+      "scope": "unconditional exact .5 plateau"
+    },
+    {
+      "g": "13045587/20000000",
+      "CNN_upper": "-28484766/73860325",
+      "Cdimer_lower": "-4430217377379/29544130000000",
+      "avg_dimer_singlet_prob_upper": "8123233627379/14772065000000",
+      "scope": "conditional credited independently reproduced plateau at .65227935"
+    }
+  ]
+}
