@@ -19,7 +19,7 @@ pr: "#139 (update written, not yet published)"
 |---|---:|---:|---|
 | Extended repeated backflow | -217143 ± 295 | -217660 ± 41 | training samples |
 | Pair motion | -218070 ± 40 | **-218080.5 ± 11.5** | two full runs, -218080.6 ± 16.1 and -218080.4 ± 16.3 |
-| #139 today (Muse's refit) | | -217007 ± 159 | its own sampling |
+| #139 today (Muse's refit) | | -216882 ± 27 | two full verifier runs (Q-04 log); its own sampling gave -217007 ± 159 |
 | Listed, Slater-Jastrow | | -207800 ± 400 | Tanatar and Ceperley 1989 |
 
 **Pair motion wins by about 420 at the same cell**, and its energy spread is 0.26 Ha against 0.45. It was lower before any training than the extended state after it.
