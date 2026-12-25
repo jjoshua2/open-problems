@@ -1,0 +1,3 @@
+# Sixteen-site exact spin-singlet Holstein upper
+
+Fixed momentum-zero 608836 translated-orbit integer coefficients; exact spin projection, non-overwriting witness check, full coherent tail and independent exact orbit/physical contractions agree. Common outward upper -1081782563/100000000 = -10.81782563 total. Reassemble `cat holstein16.tar.gz.part-* > qmbl_holstein16_upper.tar.gz`, SHA256 `63e8c305047bf75c04184391137defd3d7fab4f95b7675e91a01b9e506f3fc73`. Run `python verify.py` as documented. Original QMBL Apache source license and independent audit included. Permission granted to QMBL maintainers to copy, execute and retain original code and fixed state for verification and recordkeeping; third-party licenses unchanged.
