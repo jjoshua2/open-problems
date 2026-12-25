@@ -1,0 +1,35 @@
+independent exact global support coefficients 7360
+sector 0 (1, 1) 1 strict residual 80530520975 levels 1
+sector 1 (-1, -1) 4 strict residual 20101592448 levels 1
+sector 1 (-1, 1) 4 strict residual 20098949646 levels 1
+sector 1 (1, -1) 4 strict residual 20101592448 levels 1
+sector 1 (1, 1) 4 strict residual 20097611963 levels 1
+sector 2 (-1, -1) 32 strict residual 4900539431 levels 1
+sector 2 (-1, 1) 32 strict residual 4897272477 levels 1
+sector 2 (1, -1) 32 strict residual 4908994277 levels 1
+sector 2 (1, 1) 24 strict residual 4912610900 levels 1
+sector 3 (-1, -1) 140 strict residual 4315854955 levels 1
+sector 3 (-1, 1) 140 strict residual 4319329221 levels 1
+sector 3 (1, -1) 140 strict residual 4373506922 levels 1
+sector 3 (1, 1) 140 strict residual 4382667584 levels 1
+sector 4 (-1, -1) 448 strict residual 2892474027 levels 1
+sector 4 (-1, 1) 448 strict residual 2863258545 levels 1
+sector 4 (1, -1) 448 strict residual 2946702266 levels 1
+sector 4 (1, 1) 476 strict residual 2847851010 levels 1
+sector 5 (-1, -1) 1092 strict residual 109248187969473 levels 2
+sector 5 (-1, 1) 1092 strict residual 109248133088214 levels 2
+sector 5 (1, -1) 1092 strict residual 109248250730914 levels 2
+sector 5 (1, 1) 1092 strict residual 109248177285673 levels 2
+sector 6 (-1, -1) 2016 strict residual 109180148199984 levels 2
+sector 6 (-1, 1) 2016 strict residual 109180149886284 levels 2
+sector 6 (1, -1) 2016 strict residual 109180227056982 levels 2
+sector 6 (1, 1) 1960 strict residual 109180435661317 levels 2
+sector 7 (-1, -1) 2860 strict residual 109071252962968 levels 2
+sector 7 (-1, 1) 2860 strict residual 109115863244748 levels 2
+sector 7 (1, -1) 2860 strict residual 109116178220336 levels 2
+sector 7 (1, 1) 2860 strict residual 109116218100615 levels 2
+sector 8 (-1, -1) 3200 strict residual 109147674407902 levels 2
+sector 8 (-1, 1) 3200 strict residual 109147932982177 levels 2
+sector 8 (1, -1) 3200 strict residual 109147977240768 levels 2
+sector 8 (1, 1) 3270 strict residual 109147534531313 levels 2
+PASS 8 V8.json 33 sectors -326717/2880000 time 41.179908609999984

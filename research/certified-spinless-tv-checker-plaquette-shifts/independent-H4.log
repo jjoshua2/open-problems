@@ -1,0 +1,35 @@
+independent exact global support coefficients 7360
+sector 0 (1, 1) 1 strict residual 80530520975 levels 1
+sector 1 (-1, -1) 4 strict residual 20113767136 levels 1
+sector 1 (-1, 1) 4 strict residual 20113605937 levels 1
+sector 1 (1, -1) 4 strict residual 20104212552 levels 1
+sector 1 (1, 1) 4 strict residual 20104212552 levels 1
+sector 2 (-1, -1) 32 strict residual 19880386519 levels 1
+sector 2 (-1, 1) 32 strict residual 19889635351 levels 1
+sector 2 (1, -1) 32 strict residual 19844907041 levels 1
+sector 2 (1, 1) 24 strict residual 19922522037 levels 1
+sector 3 (-1, -1) 140 strict residual 4381655490 levels 1
+sector 3 (-1, 1) 140 strict residual 4342184877 levels 1
+sector 3 (1, -1) 140 strict residual 4397678819 levels 1
+sector 3 (1, 1) 140 strict residual 4340263773 levels 1
+sector 4 (-1, -1) 448 strict residual 3017857053 levels 1
+sector 4 (-1, 1) 448 strict residual 3023903119 levels 1
+sector 4 (1, -1) 448 strict residual 3063905329 levels 1
+sector 4 (1, 1) 476 strict residual 2873294463 levels 1
+sector 5 (-1, -1) 1092 strict residual 109341786936265 levels 2
+sector 5 (-1, 1) 1092 strict residual 109341974148177 levels 2
+sector 5 (1, -1) 1092 strict residual 109281733784302 levels 2
+sector 5 (1, 1) 1092 strict residual 109047764417515 levels 2
+sector 6 (-1, -1) 2016 strict residual 109290241384669 levels 2
+sector 6 (-1, 1) 2016 strict residual 109290330318303 levels 2
+sector 6 (1, -1) 2016 strict residual 109252336339605 levels 2
+sector 6 (1, 1) 1960 strict residual 109252670069924 levels 2
+sector 7 (-1, -1) 2860 strict residual 109279415512921 levels 2
+sector 7 (-1, 1) 2860 strict residual 109226876370329 levels 2
+sector 7 (1, -1) 2860 strict residual 109251787642779 levels 2
+sector 7 (1, 1) 2860 strict residual 109279379844021 levels 2
+sector 8 (-1, -1) 3200 strict residual 109241893964304 levels 2
+sector 8 (-1, 1) 3200 strict residual 109222610186441 levels 2
+sector 8 (1, -1) 3200 strict residual 109241720106676 levels 2
+sector 8 (1, 1) 3270 strict residual 109222202065207 levels 2
+PASS 4 H4-minus-checker.json 33 sectors -4078499/3600000 time 47.06990888099972

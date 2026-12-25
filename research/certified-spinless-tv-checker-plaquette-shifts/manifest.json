@@ -1,0 +1,130 @@
+{
+  "type": "Finite spinless tV NN charge and local checker plaquette pattern joint polygon",
+  "prior_gauge_manifest": "e4739bc98f8944a23d27329c583e46bd79e4e727",
+  "prior_exact_V4": "8e92190fbc2eb1fa5ced978ab3ab00e1b79c713c",
+  "lower_registry": "77d0b06ed27bced425f41ae5f33d9d7628de6959",
+  "upper_registry": "6a9f2ce0a19fa00b7ff226c106d5eaad006082b5",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "93d6ff6e9e8dfd10267925bc11b5b0169d1f22e6",
+    "verify.py": "f4501e2f10e9391b9140a3f0ac140fac67ee342e",
+    "V8.json": "d5f4b13a93452b8f8ba64b95928b4566bc7daf9a",
+    "H4-minus-checker.json": "6d69d7ffdbb849f38bca75e6587a9f0f284f9a57",
+    "transfer.py": "bb53250de2a7d471f0b6f9d98c11025b13647fd2",
+    "transfer-input.json": "a1460779f9eb8463cb03a8b61209f9f9ac6fcf00",
+    "transfer.log": "dafdc77e8705d1c199b37144a18a6bfe46d2e8a7",
+    "rows.json": "8e5eac8f2c177d8b96d49043e47eddf0cecebc4d",
+    "algebra.py": "dfd9db5746fafb0ef8d98df790a3685d24e9acba",
+    "algebra.log": "d41bf3d83b73f7cfa5c24a0755ab6ee43b0ed1ac",
+    "literal-diagonal.py": "7ce82ab8b5224bd442b0a59ba82a14df8eb58269",
+    "literal-input.json": "41feecdcf09a4c1bf7b83b37514895a27799cf5f",
+    "literal.log": "4b782f1d225ffbe1a274e1b7fcec14b7d08a2f6e",
+    "screen-diagonal.py": "a80b4d949b4142c6418448029279e11ca20764ae",
+    "screen-checker.py": "6a6010b606e171e326852f5b11d3257bab98310b",
+    "screen.log": "6dc008fb8e911051f13d7f4f0bd18789e52ac8a0",
+    "retune.py": "26d9147ebd913793990ae48ffd15faca2dd4f9b4",
+    "retune-stopped.log": "3d419a817db88e5dc856657860c482e6bd7095ce",
+    "single-DD-failed.log": "8c0453a000511702436400968bbf72bc8ff177fb",
+    "fixed-replay.log": "be5eaccbc5476cfefb60074e5aa66c08fad03f7a"
+  },
+  "off_catalog_shift_floors": [
+    {
+      "V": "8",
+      "W": "0",
+      "lower": "-326717/2880000"
+    },
+    {
+      "V": "4",
+      "W": "-1",
+      "lower": "-4078499/3600000"
+    }
+  ],
+  "actual_rows": [
+    {
+      "V": 1,
+      "baseline": {
+        "Clo": "46286143103/300000000000",
+        "Chi": "33074291399/100000000000",
+        "checker_lo": "16925708601/50000000000",
+        "checker_hi": "253713856897/300000000000",
+        "nonchecker_lo": "46286143103/300000000000",
+        "uniform_lo": "0",
+        "uniform_hi": "33074291399/100000000000",
+        "negativity_lo": "6478378151/200000000000",
+        "kinetic_magnitude_lo": "92189643103/150000000000"
+      },
+      "new": {
+        "Clo": "46286143103/300000000000",
+        "Chi": "33074291399/100000000000",
+        "checker_lo": "16925708601/50000000000",
+        "checker_hi": "253713856897/300000000000",
+        "nonchecker_lo": "46286143103/300000000000",
+        "uniform_lo": "0",
+        "uniform_hi": "33074291399/100000000000",
+        "negativity_lo": "6478378151/200000000000",
+        "kinetic_magnitude_lo": "92189643103/150000000000"
+      },
+      "gains": []
+    },
+    {
+      "V": 2,
+      "baseline": {
+        "Clo": "342619963/6000000000",
+        "Chi": "22392928343109/100000000000000",
+        "checker_lo": "27607071656891/50000000000000",
+        "checker_hi": "5657380037/6000000000",
+        "nonchecker_lo": "342619963/6000000000",
+        "uniform_lo": "0",
+        "uniform_hi": "22392928343109/100000000000000",
+        "negativity_lo": "145573223/2000000000",
+        "kinetic_magnitude_lo": "1216059301/3000000000"
+      },
+      "new": {
+        "Clo": "342619963/6000000000",
+        "Chi": "22392928343109/100000000000000",
+        "checker_lo": "27607071656891/50000000000000",
+        "checker_hi": "5657380037/6000000000",
+        "nonchecker_lo": "342619963/6000000000",
+        "uniform_lo": "0",
+        "uniform_hi": "22392928343109/100000000000000",
+        "negativity_lo": "145573223/2000000000",
+        "kinetic_magnitude_lo": "1216059301/3000000000"
+      },
+      "gains": []
+    },
+    {
+      "V": 4,
+      "baseline": {
+        "Clo": "245650398667/70368744177664",
+        "Chi": "10941806593/150000000000",
+        "checker_lo": "64058193407/75000000000",
+        "checker_hi": "34938721690165/35184372088832",
+        "nonchecker_lo": "245650398667/35184372088832",
+        "uniform_lo": "0",
+        "uniform_hi": "10941806593/150000000000",
+        "negativity_lo": "287100323891749802559/6871947673600000000000",
+        "kinetic_magnitude_lo": "149547486132080955967/858993459200000000000"
+      },
+      "new": {
+        "Clo": "6123642721/450000000000",
+        "Chi": "10941806593/150000000000",
+        "checker_lo": "64058193407/75000000000",
+        "checker_hi": "218876357279/225000000000",
+        "nonchecker_lo": "6123642721/225000000000",
+        "uniform_lo": "0",
+        "uniform_hi": "10941806593/150000000000",
+        "negativity_lo": "21076736471/450000000000",
+        "kinetic_magnitude_lo": "48277115663/225000000000"
+      },
+      "gains": [
+        "Clo",
+        "checker_hi",
+        "nonchecker_lo",
+        "negativity_lo",
+        "kinetic_magnitude_lo"
+      ]
+    }
+  ],
+  "scope": "Actual 8x8 P fixed32, no phase/TDL/energy change. V4 five strict physical gains (C lower, checker upper, nonchecker probability lower, ordinary mode negativity lower, kinetic magnitude lower), V1/V2 exact nonwins. Strong prior analytic comparator including local kinetic and parity. All66 exact PSD cold replay; failed one-level DD retained. Off-list shifts only probes. Optional retune stopped no final result.",
+  "replay": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B verify.py < V8.json, H4-minus-checker.json; python -B transfer.py < transfer-input.json; python -B algebra.py; python -B literal-diagonal.py < literal-input.json"
+}

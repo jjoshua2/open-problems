@@ -1,0 +1,11 @@
+coverage exact 7360 128 bonds pass
+sector 0 b 57598000 blocks 1 minmargin 134217209500
+sector 1 b 30133922 blocks 4 minmargin 8360877432
+sector 2 b 1656239 blocks 4 minmargin 7996377542
+sector 3 b -12925085 blocks 4 minmargin 6924422231
+sector 4 b -26737563 blocks 4 minmargin 3640909137
+sector 5 b -38203485 blocks 4 minmargin 270459944440173
+sector 6 b -49709252 blocks 4 minmargin 270276476853948
+sector 7 b -54470656 blocks 4 minmargin 270221059884775
+sector 8 b -59233585 blocks 4 minmargin 270076278589275
+CERTIFIED {"V": "8", "W": "0", "B": [57598000, 30133922, 1656239, -12925085, -26737563, -38203485, -49709252, -54470656, -59233585], "minimum_margin": 3640909137, "site_lower": "-326717/2880000", "float": -0.11344340277777777, "seconds": 45.17957115599711, "rss": 672932}

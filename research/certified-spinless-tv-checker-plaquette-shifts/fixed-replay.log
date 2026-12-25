@@ -1,0 +1,17 @@
+Both frozen shifts exact cuts, positive minimum margins and floors reproduced.
+sector 5 b -38203485 blocks 4 minmargin 270459944440173
+sector 6 b -49709252 blocks 4 minmargin 270276476853948
+sector 7 b -54470656 blocks 4 minmargin 270221059884775
+sector 8 b -59233585 blocks 4 minmargin 270076278589275
+CERTIFIED {"V": "8", "W": "0", "B": [57598000, 30133922, 1656239, -12925085, -26737563, -38203485, -49709252, -54470656, -59233585], "minimum_margin": 3640909137, "site_lower": "-326717/2880000", "float": -0.11344340277777777, "seconds": 46.80797901999904, "rss": 743568}
+coverage exact 7360 128 bonds pass
+sector 0 b 30598000 blocks 1 minmargin 134217209500
+sector 1 b 12619736 blocks 4 minmargin 33497423347
+sector 2 b -7912117 blocks 4 minmargin 8091663066
+sector 3 b -17006112 blocks 4 minmargin 6881865710
+sector 4 b -25222855 blocks 4 minmargin 3701431069
+sector 5 b -32649169 blocks 4 minmargin 272773673777775
+sector 6 b -40143715 blocks 4 minmargin 272861331254736
+sector 7 b -41727962 blocks 4 minmargin 272761574948912
+sector 8 b -43313996 blocks 4 minmargin 272678854898679
+CERTIFIED {"V": "4", "W": "-1", "B": [30598000, 12619736, -7912117, -17006112, -25222855, -32649169, -40143715, -41727962, -43313996], "minimum_margin": 3701431069, "site_lower": "-4078499/3600000", "float": -1.132916388888889, "seconds": 46.47894266599906, "rss": 701356}

@@ -1,0 +1,25 @@
+sector 5 b -38203485 blocks 4 minmargin 555385792
+Traceback (most recent call last):
+  File "<string>", line 122, in <module>
+  File "<string>", line 111, in exact_psd
+AssertionError: (2016, -44056378, -4474510317)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 124, in <module>
+  File "<string>", line 111, in exact_psd
+AssertionError: (2016, -44061378, -4466478982)
+
+sector 5 b -32649169 blocks 4 minmargin 2507873662
+Traceback (most recent call last):
+  File "<string>", line 122, in <module>
+  File "<string>", line 111, in exact_psd
+AssertionError: (2016, -35513860, -4614123615)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 124, in <module>
+  File "<string>", line 111, in exact_psd
+AssertionError: (2016, -35518860, -4688015825)

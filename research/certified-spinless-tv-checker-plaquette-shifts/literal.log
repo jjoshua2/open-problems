@@ -1,0 +1,2 @@
+literal all65536 local configurations: diagonal V/W field shift equality 8 0 PASS
+literal all65536 local configurations: diagonal V/W field shift equality 4 -1 PASS

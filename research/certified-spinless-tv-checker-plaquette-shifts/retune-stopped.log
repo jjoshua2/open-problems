@@ -1,0 +1,6 @@
+<string>:58: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+matrices done
+V 4.0 base [(np.float64(-33.45142916304081), np.float64(-0.9126190969200674)), (np.float64(-34.771634450963205), np.float64(-1.022636204246934)), (np.float64(-36.09332930247955), np.float64(-1.132777441873296))]
+selected 39 quartic grad [1.93479537 0.93279961 0.93265326 0.930824  ]
+
+Stopped optional 20-iteration proposal after selection, no final proposal.
