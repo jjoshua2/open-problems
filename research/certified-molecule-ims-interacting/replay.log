@@ -1,0 +1,2 @@
+PASS 92 exact interacting radial spectral tables 910 determinant checks
+PASS 194 exact lower bounds {10: 6, 6: 38, 4: 3, 3: 14, 8: 20, 7: 5, 2: 108} full Git blob inputs 254
