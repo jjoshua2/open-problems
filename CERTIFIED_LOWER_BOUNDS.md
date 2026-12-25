@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1610 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1610 distinct finite QMBL instances are historically listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. As of 10:34 UTC all 1610 have at least one active unconditional proof, including 79 newly independently verified conservative fallbacks. 247 ZPF or dependent density-concavity histories are explicitly conditional, not asserted numerically false; 154 affected instances retain a previously verified unconditional fallback. The active index excludes CONDITIONAL and WITHDRAWN rows. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3527,179 +3527,179 @@ Proof, pinned sources, replay and diagnostic: [HC-GAUSSIAN-RANGE](https://github
 
 | QMBL instance | Certified lower E per electron | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| HEG3D/bcc_27_P_27_0_30 | -0.02645213 Ha | -0.71420751 | ZPF `rs70` | ready |
-| HEG3D/bcc_27_P_27_0_50 | -0.01637542 Ha | -0.44213634 | ZPF `rs70` | ready |
-| HEG3D/bcc_27_P_27_0_70 | -0.01185106 Ha | -0.31997862 | ZPF `rs70` | ready |
-| HEG3D/bcc_27_P_27_0_90 | -0.00929056 Ha | -0.25084512 | ZPF `rs90` | ready |
-| HEG3D/bcc_64_P_32_32_80 | -0.01039425 Ha | -0.665232 | ZPF `rs80` | ready |
-| HEG3D/bcc_64_P_32_32_90 | -0.00927385 Ha | -0.5935264 | ZPF `rs90` | ready |
-| HEG3D/bcc_64_P_32_32_100 | -0.00837347 Ha | -0.53590208 | ZPF `rs100` | ready |
-| HEG3D/bcc_64_P_32_32_125 | -0.00674201 Ha | -0.43148864 | ZPF `rs125` | ready |
-| HEG3D/bcc_64_P_64_0_80 | -0.01039425 Ha | -0.665232 | ZPF `rs80` | ready |
-| HEG3D/bcc_64_P_64_0_90 | -0.00927385 Ha | -0.5935264 | ZPF `rs90` | ready |
-| HEG3D/bcc_64_P_64_0_100 | -0.00837347 Ha | -0.53590208 | ZPF `rs100` | ready |
-| HEG3D/bcc_64_P_64_0_125 | -0.00674201 Ha | -0.43148864 | ZPF `rs125` | ready |
-| HEG3D/bcc_216_P_108_108_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | ready |
-| HEG3D/bcc_216_P_108_108_90 | -0.00926527 Ha | -2.00129832 | ZPF `rs90` | ready |
-| HEG3D/bcc_216_P_108_108_100 | -0.00836609 Ha | -1.80707544 | ZPF `rs100` | ready |
-| HEG3D/bcc_216_P_108_108_125 | -0.00673664 Ha | -1.45511424 | ZPF `rs125` | ready |
-| HEG3D/bcc_216_P_216_0_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | ready |
-| HEG3D/bcc_216_P_216_0_90 | -0.00926527 Ha | -2.00129832 | ZPF `rs90` | ready |
-| HEG3D/bcc_216_P_216_0_100 | -0.00836609 Ha | -1.80707544 | ZPF `rs100` | ready |
-| HEG3D/bcc_216_P_216_0_125 | -0.00673664 Ha | -1.45511424 | ZPF `rs125` | ready |
-| HEG3D/bcc_512_P_256_256_80 | -0.01038164 Ha | -5.31539968 | ZPF `rs80` | ready |
-| HEG3D/bcc_512_P_256_256_90 | -0.00926319 Ha | -4.74275328 | ZPF `rs90` | ready |
-| HEG3D/bcc_512_P_256_256_100 | -0.00836429 Ha | -4.28251648 | ZPF `rs100` | ready |
-| HEG3D/bcc_512_P_256_256_125 | -0.00673533 Ha | -3.44848896 | ZPF `rs125` | ready |
-| HEG3D/bcc_512_P_512_0_80 | -0.01038164 Ha | -5.31539968 | ZPF `rs80` | ready |
-| HEG3D/bcc_512_P_512_0_90 | -0.00926319 Ha | -4.74275328 | ZPF `rs90` | ready |
-| HEG3D/bcc_512_P_512_0_100 | -0.00836429 Ha | -4.28251648 | ZPF `rs100` | ready |
-| HEG3D/bcc_512_P_512_0_125 | -0.00673533 Ha | -3.44848896 | ZPF `rs125` | ready |
-| HEG3D/fcc_130_P_65_65_30 | -0.02671769 Ha | -3.4732997 | ZPF `rs30` | ready |
-| HEG3D/fcc_130_P_65_65_40 | -0.02026624 Ha | -2.6346112 | ZPF `rs40` | ready |
-| HEG3D/fcc_130_P_65_65_50 | -0.01635015 Ha | -2.1255195 | ZPF `rs50` | ready |
-| HEG3D/fcc_130_P_65_65_60 | -0.01371506 Ha | -1.7829578 | ZPF `rs60` | ready |
-| HEG3D/fcc_130_P_65_65_70 | -0.01181834 Ha | -1.5363842 | ZPF `rs70` | ready |
-| HEG3D/fcc_130_P_65_65_80 | -0.01038694 Ha | -1.3503022 | ZPF `rs80` | ready |
-| HEG3D/fcc_130_P_65_65_100 | -0.00836815 Ha | -1.0878595 | ZPF `rs100` | ready |
-| HEG3D/fcc_136_P_85_51_30 | -0.02669737 Ha | -3.63084232 | ZPF `rs40` | ready |
-| HEG3D/fcc_136_P_85_51_40 | -0.02026541 Ha | -2.75609576 | ZPF `rs40` | ready |
-| HEG3D/fcc_136_P_85_51_50 | -0.01634955 Ha | -2.2235388 | ZPF `rs50` | ready |
-| HEG3D/fcc_136_P_85_51_60 | -0.01371459 Ha | -1.86518424 | ZPF `rs60` | ready |
-| HEG3D/fcc_136_P_85_51_70 | -0.01181796 Ha | -1.60724256 | ZPF `rs70` | ready |
-| HEG3D/fcc_136_P_85_51_80 | -0.01038662 Ha | -1.41258032 | ZPF `rs80` | ready |
-| HEG3D/fcc_137_P_137_0_30 | -0.0264575 Ha | -3.6246775 | ZPF `rs60` | ready |
-| HEG3D/fcc_137_P_137_0_40 | -0.02020744 Ha | -2.76841928 | ZPF `rs60` | ready |
-| HEG3D/fcc_137_P_137_0_50 | -0.01634083 Ha | -2.23869371 | ZPF `rs60` | ready |
-| HEG3D/fcc_137_P_137_0_60 | -0.01371451 Ha | -1.87888787 | ZPF `rs60` | ready |
-| HEG3D/fcc_137_P_137_0_70 | -0.0118179 Ha | -1.6190523 | ZPF `rs70` | ready |
-| HEG3D/fcc_137_P_137_0_80 | -0.01038657 Ha | -1.42296009 | ZPF `rs80` | ready |
-| HEG3D/fcc_137_P_137_0_100 | -0.00836788 Ha | -1.14639956 | ZPF `rs100` | ready |
-| HEG3D/fcc_140_P_105_35_30 | -0.02666312 Ha | -3.7328368 | ZPF `rs40` | ready |
-| HEG3D/fcc_140_P_105_35_40 | -0.02026489 Ha | -2.8370846 | ZPF `rs40` | ready |
-| HEG3D/fcc_140_P_105_35_50 | -0.01634917 Ha | -2.2888838 | ZPF `rs50` | ready |
-| HEG3D/fcc_140_P_105_35_60 | -0.0137143 Ha | -1.920002 | ZPF `rs60` | ready |
-| HEG3D/fcc_140_P_105_35_70 | -0.01181773 Ha | -1.6544822 | ZPF `rs70` | ready |
-| HEG3D/fcc_140_P_105_35_80 | -0.01038643 Ha | -1.4541002 | ZPF `rs80` | ready |
-| HEG3D/fcc_140_P_105_35_100 | -0.00836778 Ha | -1.1714892 | ZPF `rs100` | ready |
-| HEG3D/fcc_152_P_133_19_30 | -0.02659824 Ha | -4.04293248 | ZPF `rs50` | ready |
-| HEG3D/fcc_152_P_133_19_40 | -0.02025275 Ha | -3.078418 | ZPF `rs50` | ready |
-| HEG3D/fcc_152_P_133_19_50 | -0.01634816 Ha | -2.48492032 | ZPF `rs50` | ready |
-| HEG3D/fcc_152_P_133_19_60 | -0.01371352 Ha | -2.08445504 | ZPF `rs60` | ready |
-| HEG3D/fcc_152_P_133_19_70 | -0.0118171 Ha | -1.7961992 | ZPF `rs70` | ready |
-| HEG3D/fcc_152_P_133_19_80 | -0.01038591 Ha | -1.57865832 | ZPF `rs80` | ready |
-| HEG3D/fcc_169_P_169_0_30 | -0.02646036 Ha | -4.47180084 | ZPF `rs60` | ready |
-| HEG3D/fcc_169_P_169_0_40 | -0.02020708 Ha | -3.41499652 | ZPF `rs60` | ready |
-| HEG3D/fcc_169_P_169_0_50 | -0.01633933 Ha | -2.76134677 | ZPF `rs60` | ready |
-| HEG3D/fcc_169_P_169_0_60 | -0.0137126 Ha | -2.3174294 | ZPF `rs60` | ready |
-| HEG3D/fcc_169_P_169_0_70 | -0.01181636 Ha | -1.99696484 | ZPF `rs70` | ready |
-| HEG3D/fcc_169_P_169_0_80 | -0.0103853 Ha | -1.7551157 | ZPF `rs80` | ready |
-| HEG3D/fcc_178_P_89_89_30 | -0.02670089 Ha | -4.75275842 | ZPF `rs40` | ready |
-| HEG3D/fcc_178_P_89_89_40 | -0.02026117 Ha | -3.60648826 | ZPF `rs40` | ready |
-| HEG3D/fcc_178_P_89_89_50 | -0.01634644 Ha | -2.90966632 | ZPF `rs50` | ready |
-| HEG3D/fcc_178_P_89_89_60 | -0.01371218 Ha | -2.44076804 | ZPF `rs60` | ready |
-| HEG3D/fcc_178_P_89_89_70 | -0.01181603 Ha | -2.10325334 | ZPF `rs70` | ready |
-| HEG3D/fcc_178_P_89_89_80 | -0.01038502 Ha | -1.84853356 | ZPF `rs80` | ready |
-| HEG3D/fcc_178_P_89_89_100 | -0.00836675 Ha | -1.4892815 | ZPF `rs100` | ready |
-| HEG3D/fcc_181_P_181_0_30 | -0.02645247 Ha | -4.78789707 | ZPF `rs60` | ready |
-| HEG3D/fcc_181_P_181_0_40 | -0.02020371 Ha | -3.65687151 | ZPF `rs60` | ready |
-| HEG3D/fcc_181_P_181_0_50 | -0.01633787 Ha | -2.95715447 | ZPF `rs60` | ready |
-| HEG3D/fcc_181_P_181_0_60 | -0.01371205 Ha | -2.48188105 | ZPF `rs60` | ready |
-| HEG3D/fcc_181_P_181_0_70 | -0.01181593 Ha | -2.13868333 | ZPF `rs70` | ready |
-| HEG3D/fcc_181_P_181_0_80 | -0.01038494 Ha | -1.87967414 | ZPF `rs80` | ready |
-| HEG3D/fcc_181_P_181_0_100 | -0.00836669 Ha | -1.51437089 | ZPF `rs100` | ready |
-| HEG3D/fcc_184_P_115_69_30 | -0.02669635 Ha | -4.9121284 | ZPF `rs40` | ready |
-| HEG3D/fcc_184_P_115_69_40 | -0.02026073 Ha | -3.72797432 | ZPF `rs40` | ready |
-| HEG3D/fcc_184_P_115_69_50 | -0.01634611 Ha | -3.00768424 | ZPF `rs50` | ready |
-| HEG3D/fcc_184_P_115_69_60 | -0.01371193 Ha | -2.52299512 | ZPF `rs60` | ready |
-| HEG3D/fcc_184_P_115_69_70 | -0.01181583 Ha | -2.17411272 | ZPF `rs70` | ready |
-| HEG3D/fcc_184_P_115_69_80 | -0.01038485 Ha | -1.9108124 | ZPF `rs80` | ready |
-| HEG3D/fcc_184_P_161_23_30 | -0.02659706 Ha | -4.89385904 | ZPF `rs50` | ready |
-| HEG3D/fcc_184_P_161_23_40 | -0.02025082 Ha | -3.72615088 | ZPF `rs50` | ready |
-| HEG3D/fcc_184_P_161_23_50 | -0.01634611 Ha | -3.00768424 | ZPF `rs50` | ready |
-| HEG3D/fcc_184_P_161_23_60 | -0.01371193 Ha | -2.52299512 | ZPF `rs60` | ready |
-| HEG3D/fcc_184_P_161_23_70 | -0.01181583 Ha | -2.17411272 | ZPF `rs70` | ready |
-| HEG3D/fcc_184_P_161_23_80 | -0.01038485 Ha | -1.9108124 | ZPF `rs80` | ready |
-| HEG3D/fcc_188_P_141_47_30 | -0.02666319 Ha | -5.01267972 | ZPF `rs40` | ready |
-| HEG3D/fcc_188_P_141_47_40 | -0.02026044 Ha | -3.80896272 | ZPF `rs40` | ready |
-| HEG3D/fcc_188_P_141_47_50 | -0.0163459 Ha | -3.0730292 | ZPF `rs50` | ready |
-| HEG3D/fcc_188_P_141_47_60 | -0.01371177 Ha | -2.57781276 | ZPF `rs60` | ready |
-| HEG3D/fcc_188_P_141_47_70 | -0.0118157 Ha | -2.2213516 | ZPF `rs70` | ready |
-| HEG3D/fcc_188_P_141_47_80 | -0.01038475 Ha | -1.952333 | ZPF `rs80` | ready |
-| HEG3D/fcc_188_P_141_47_100 | -0.00836655 Ha | -1.5729114 | ZPF `rs100` | ready |
-| HEG3D/fcc_216_P_189_27_30 | -0.02658911 Ha | -5.74324776 | ZPF `rs50` | ready |
-| HEG3D/fcc_216_P_189_27_40 | -0.02024746 Ha | -4.37345136 | ZPF `rs50` | ready |
-| HEG3D/fcc_216_P_189_27_50 | -0.01634467 Ha | -3.53044872 | ZPF `rs50` | ready |
-| HEG3D/fcc_216_P_189_27_60 | -0.01371081 Ha | -2.96153496 | ZPF `rs60` | ready |
-| HEG3D/fcc_216_P_189_27_70 | -0.01181493 Ha | -2.55202488 | ZPF `rs70` | ready |
-| HEG3D/fcc_216_P_189_27_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | ready |
-| HEG3D/fcc_226_P_113_113_30 | -0.02670421 Ha | -6.03515146 | ZPF `rs40` | ready |
-| HEG3D/fcc_226_P_113_113_40 | -0.02025826 Ha | -4.57836676 | ZPF `rs40` | ready |
-| HEG3D/fcc_226_P_113_113_50 | -0.0163443 Ha | -3.6938118 | ZPF `rs50` | ready |
-| HEG3D/fcc_226_P_113_113_60 | -0.01371053 Ha | -3.09857978 | ZPF `rs60` | ready |
-| HEG3D/fcc_226_P_113_113_70 | -0.0118147 Ha | -2.6701222 | ZPF `rs70` | ready |
-| HEG3D/fcc_226_P_113_113_80 | -0.01038392 Ha | -2.34676592 | ZPF `rs80` | ready |
-| HEG3D/fcc_226_P_113_113_100 | -0.00836595 Ha | -1.8907047 | ZPF `rs100` | ready |
-| HEG3D/fcc_229_P_229_0_30 | -0.02643613 Ha | -6.05387377 | ZPF `rs60` | ready |
-| HEG3D/fcc_229_P_229_0_40 | -0.02019638 Ha | -4.62497102 | ZPF `rs60` | ready |
-| HEG3D/fcc_229_P_229_0_50 | -0.01633436 Ha | -3.74056844 | ZPF `rs60` | ready |
-| HEG3D/fcc_229_P_229_0_60 | -0.01371045 Ha | -3.13969305 | ZPF `rs60` | ready |
-| HEG3D/fcc_229_P_229_0_70 | -0.01181463 Ha | -2.70555027 | ZPF `rs70` | ready |
-| HEG3D/fcc_229_P_229_0_80 | -0.01038387 Ha | -2.37790623 | ZPF `rs80` | ready |
-| HEG3D/fcc_229_P_229_0_100 | -0.00836591 Ha | -1.91579339 | ZPF `rs100` | ready |
-| HEG3D/fcc_232_P_145_87_30 | -0.02669076 Ha | -6.19225632 | ZPF `rs40` | ready |
-| HEG3D/fcc_232_P_145_87_40 | -0.02025798 Ha | -4.69985136 | ZPF `rs40` | ready |
-| HEG3D/fcc_232_P_145_87_50 | -0.01634409 Ha | -3.79182888 | ZPF `rs50` | ready |
-| HEG3D/fcc_232_P_145_87_60 | -0.01371037 Ha | -3.18080584 | ZPF `rs60` | ready |
-| HEG3D/fcc_232_P_145_87_70 | -0.01181457 Ha | -2.74098024 | ZPF `rs70` | ready |
-| HEG3D/fcc_232_P_145_87_80 | -0.01038382 Ha | -2.40904624 | ZPF `rs80` | ready |
-| HEG3D/fcc_244_P_183_61_30 | -0.02666136 Ha | -6.50537184 | ZPF `rs40` | ready |
-| HEG3D/fcc_244_P_183_61_40 | -0.02025746 Ha | -4.94282024 | ZPF `rs40` | ready |
-| HEG3D/fcc_244_P_183_61_50 | -0.01634371 Ha | -3.98786524 | ZPF `rs50` | ready |
-| HEG3D/fcc_244_P_183_61_60 | -0.01371008 Ha | -3.34525952 | ZPF `rs60` | ready |
-| HEG3D/fcc_244_P_183_61_70 | -0.01181434 Ha | -2.88269896 | ZPF `rs70` | ready |
-| HEG3D/fcc_244_P_183_61_80 | -0.01038362 Ha | -2.53360328 | ZPF `rs80` | ready |
-| HEG3D/fcc_244_P_183_61_100 | -0.00836573 Ha | -2.04123812 | ZPF `rs100` | ready |
-| HEG3D/fcc_274_P_137_137_30 | -0.02670247 Ha | -7.31647678 | ZPF `rs40` | ready |
-| HEG3D/fcc_274_P_137_137_40 | -0.02025637 Ha | -5.55024538 | ZPF `rs40` | ready |
-| HEG3D/fcc_274_P_137_137_50 | -0.01634291 Ha | -4.47795734 | ZPF `rs50` | ready |
-| HEG3D/fcc_274_P_137_137_60 | -0.01370946 Ha | -3.75639204 | ZPF `rs60` | ready |
-| HEG3D/fcc_274_P_137_137_70 | -0.01181383 Ha | -3.23698942 | ZPF `rs70` | ready |
-| HEG3D/fcc_274_P_137_137_80 | -0.01038321 Ha | -2.84499954 | ZPF `rs80` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_30 | -0.02679068 Ha | -0.96446448 | ZPF `rs30` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_50 | -0.01638614 Ha | -0.58990104 | ZPF `rs50` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_80 | -0.01040546 Ha | -0.37459656 | ZPF `rs80` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_86.6 | -0.00963639 Ha | -0.34691004 | ZPF `rs86.6` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_86.7 | -0.00963668 Ha | -0.34692048 | ZPF `rs90` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_86.8 | -0.00962558 Ha | -0.34652088 | ZPF `rs90` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_86.9 | -0.0096145 Ha | -0.346122 | ZPF `rs90` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_87 | -0.00960345 Ha | -0.3457242 | ZPF `rs90` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_87.1 | -0.00959242 Ha | -0.34532712 | ZPF `rs90` | ready |
-| HEG3D/rect-3x3x2_36_P_18_18_100 | -0.00838163 Ha | -0.30173868 | ZPF `rs100` | ready |
-| HEG3D/sc_7_P_7_0_50 | -0.0165516 Ha | -0.1158612 | ZPF `rs80` | ready |
-| HEG3D/sc_7_P_7_0_100 | -0.00845888 Ha | -0.05921216 | ZPF `rs100` | ready |
-| HEG3D/sc_14_P_7_7_30 | -0.02691772 Ha | -0.37684808 | ZPF `rs40` | ready |
-| HEG3D/sc_14_P_7_7_40 | -0.02042182 Ha | -0.28590548 | ZPF `rs40` | ready |
-| HEG3D/sc_14_P_7_7_50 | -0.01646436 Ha | -0.23050104 | ZPF `rs50` | ready |
-| HEG3D/sc_14_P_7_7_60 | -0.01380341 Ha | -0.19324774 | ZPF `rs60` | ready |
-| HEG3D/sc_14_P_7_7_70 | -0.01188941 Ha | -0.16645174 | ZPF `rs70` | ready |
-| HEG3D/sc_14_P_7_7_80 | -0.01044571 Ha | -0.14623994 | ZPF `rs80` | ready |
-| HEG3D/sc_14_P_7_7_90 | -0.00931739 Ha | -0.13044346 | ZPF `rs90` | ready |
-| HEG3D/sc_14_P_7_7_100 | -0.00841093 Ha | -0.11775302 | ZPF `rs100` | ready |
-| HEG3D/sc_19_P_19_0_50 | -0.01642052 Ha | -0.31198988 | ZPF `rs60` | ready |
-| HEG3D/sc_19_P_19_0_100 | -0.00839831 Ha | -0.15956789 | ZPF `rs100` | ready |
-| HEG3D/sc_27_P_27_0_50 | -0.01639434 Ha | -0.44264718 | ZPF `rs60` | ready |
-| HEG3D/sc_27_P_27_0_70 | -0.01185106 Ha | -0.31997862 | ZPF `rs70` | ready |
-| HEG3D/sc_27_P_27_0_90 | -0.00929056 Ha | -0.25084512 | ZPF `rs90` | ready |
-| HEG3D/sc_54_P_27_27_20 | -0.03924936 Ha | -2.11946544 | ZPF `rs30` | ready |
-| HEG3D/sc_54_P_27_27_50 | -0.01636955 Ha | -0.8839557 | ZPF `rs50` | ready |
-| HEG3D/sc_54_P_27_27_100 | -0.00837541 Ha | -0.45227214 | ZPF `rs100` | ready |
-| HEG3D/sc_66_P_33_33_20 | -0.03919462 Ha | -2.58684492 | ZPF `rs40` | ready |
-| HEG3D/sc_114_P_57_57_20 | -0.0391348 Ha | -4.4613672 | ZPF `rs40` | ready |
-| HEG3D/sc_128_P_64_64_110 | -0.00762897 Ha | -0.97650816 | ZPF `rs110` | ready |
-| HEG3D/sc_128_P_64_64_200 | -0.00426321 Ha | -0.54569088 | ZPF `rs200` | ready |
-| HEG3D/sc_162_P_81_81_20 | -0.03916885 Ha | -6.3453537 | ZPF `rs30` | ready |
-| HEG3D/sc_246_P_123_123_20 | -0.03912259 Ha | -9.62415714 | ZPF `rs40` | ready |
+| HEG3D/bcc_27_P_27_0_30 | -0.02645213 Ha | -0.71420751 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_27_P_27_0_50 | -0.01637542 Ha | -0.44213634 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_27_P_27_0_70 | -0.01185106 Ha | -0.31997862 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_27_P_27_0_90 | -0.00929056 Ha | -0.25084512 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_32_32_80 | -0.01039425 Ha | -0.665232 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_32_32_90 | -0.00927385 Ha | -0.5935264 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_32_32_100 | -0.00837347 Ha | -0.53590208 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_32_32_125 | -0.00674201 Ha | -0.43148864 | ZPF `rs125` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_64_0_80 | -0.01039425 Ha | -0.665232 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_64_0_90 | -0.00927385 Ha | -0.5935264 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_64_0_100 | -0.00837347 Ha | -0.53590208 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_64_P_64_0_125 | -0.00674201 Ha | -0.43148864 | ZPF `rs125` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_108_108_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_108_108_90 | -0.00926527 Ha | -2.00129832 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_108_108_100 | -0.00836609 Ha | -1.80707544 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_108_108_125 | -0.00673664 Ha | -1.45511424 | ZPF `rs125` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_216_0_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_216_0_90 | -0.00926527 Ha | -2.00129832 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_216_0_100 | -0.00836609 Ha | -1.80707544 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_216_P_216_0_125 | -0.00673664 Ha | -1.45511424 | ZPF `rs125` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_256_256_80 | -0.01038164 Ha | -5.31539968 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_256_256_90 | -0.00926319 Ha | -4.74275328 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_256_256_100 | -0.00836429 Ha | -4.28251648 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_256_256_125 | -0.00673533 Ha | -3.44848896 | ZPF `rs125` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_512_0_80 | -0.01038164 Ha | -5.31539968 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_512_0_90 | -0.00926319 Ha | -4.74275328 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_512_0_100 | -0.00836429 Ha | -4.28251648 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/bcc_512_P_512_0_125 | -0.00673533 Ha | -3.44848896 | ZPF `rs125` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_30 | -0.02671769 Ha | -3.4732997 | ZPF `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_40 | -0.02026624 Ha | -2.6346112 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_50 | -0.01635015 Ha | -2.1255195 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_60 | -0.01371506 Ha | -1.7829578 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_70 | -0.01181834 Ha | -1.5363842 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_80 | -0.01038694 Ha | -1.3503022 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_130_P_65_65_100 | -0.00836815 Ha | -1.0878595 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_136_P_85_51_30 | -0.02669737 Ha | -3.63084232 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_136_P_85_51_40 | -0.02026541 Ha | -2.75609576 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_136_P_85_51_50 | -0.01634955 Ha | -2.2235388 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_136_P_85_51_60 | -0.01371459 Ha | -1.86518424 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_136_P_85_51_70 | -0.01181796 Ha | -1.60724256 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_136_P_85_51_80 | -0.01038662 Ha | -1.41258032 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_30 | -0.0264575 Ha | -3.6246775 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_40 | -0.02020744 Ha | -2.76841928 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_50 | -0.01634083 Ha | -2.23869371 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_60 | -0.01371451 Ha | -1.87888787 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_70 | -0.0118179 Ha | -1.6190523 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_80 | -0.01038657 Ha | -1.42296009 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_137_P_137_0_100 | -0.00836788 Ha | -1.14639956 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_30 | -0.02666312 Ha | -3.7328368 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_40 | -0.02026489 Ha | -2.8370846 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_50 | -0.01634917 Ha | -2.2888838 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_60 | -0.0137143 Ha | -1.920002 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_70 | -0.01181773 Ha | -1.6544822 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_80 | -0.01038643 Ha | -1.4541002 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_140_P_105_35_100 | -0.00836778 Ha | -1.1714892 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_152_P_133_19_30 | -0.02659824 Ha | -4.04293248 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_152_P_133_19_40 | -0.02025275 Ha | -3.078418 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_152_P_133_19_50 | -0.01634816 Ha | -2.48492032 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_152_P_133_19_60 | -0.01371352 Ha | -2.08445504 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_152_P_133_19_70 | -0.0118171 Ha | -1.7961992 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_152_P_133_19_80 | -0.01038591 Ha | -1.57865832 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_169_P_169_0_30 | -0.02646036 Ha | -4.47180084 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_169_P_169_0_40 | -0.02020708 Ha | -3.41499652 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_169_P_169_0_50 | -0.01633933 Ha | -2.76134677 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_169_P_169_0_60 | -0.0137126 Ha | -2.3174294 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_169_P_169_0_70 | -0.01181636 Ha | -1.99696484 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_169_P_169_0_80 | -0.0103853 Ha | -1.7551157 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_30 | -0.02670089 Ha | -4.75275842 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_40 | -0.02026117 Ha | -3.60648826 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_50 | -0.01634644 Ha | -2.90966632 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_60 | -0.01371218 Ha | -2.44076804 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_70 | -0.01181603 Ha | -2.10325334 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_80 | -0.01038502 Ha | -1.84853356 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_178_P_89_89_100 | -0.00836675 Ha | -1.4892815 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_30 | -0.02645247 Ha | -4.78789707 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_40 | -0.02020371 Ha | -3.65687151 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_50 | -0.01633787 Ha | -2.95715447 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_60 | -0.01371205 Ha | -2.48188105 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_70 | -0.01181593 Ha | -2.13868333 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_80 | -0.01038494 Ha | -1.87967414 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_181_P_181_0_100 | -0.00836669 Ha | -1.51437089 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_115_69_30 | -0.02669635 Ha | -4.9121284 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_115_69_40 | -0.02026073 Ha | -3.72797432 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_115_69_50 | -0.01634611 Ha | -3.00768424 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_115_69_60 | -0.01371193 Ha | -2.52299512 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_115_69_70 | -0.01181583 Ha | -2.17411272 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_115_69_80 | -0.01038485 Ha | -1.9108124 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_161_23_30 | -0.02659706 Ha | -4.89385904 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_161_23_40 | -0.02025082 Ha | -3.72615088 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_161_23_50 | -0.01634611 Ha | -3.00768424 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_161_23_60 | -0.01371193 Ha | -2.52299512 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_161_23_70 | -0.01181583 Ha | -2.17411272 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_184_P_161_23_80 | -0.01038485 Ha | -1.9108124 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_30 | -0.02666319 Ha | -5.01267972 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_40 | -0.02026044 Ha | -3.80896272 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_50 | -0.0163459 Ha | -3.0730292 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_60 | -0.01371177 Ha | -2.57781276 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_70 | -0.0118157 Ha | -2.2213516 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_80 | -0.01038475 Ha | -1.952333 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_188_P_141_47_100 | -0.00836655 Ha | -1.5729114 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_216_P_189_27_30 | -0.02658911 Ha | -5.74324776 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_216_P_189_27_40 | -0.02024746 Ha | -4.37345136 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_216_P_189_27_50 | -0.01634467 Ha | -3.53044872 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_216_P_189_27_60 | -0.01371081 Ha | -2.96153496 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_216_P_189_27_70 | -0.01181493 Ha | -2.55202488 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_216_P_189_27_80 | -0.01038411 Ha | -2.24296776 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_30 | -0.02670421 Ha | -6.03515146 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_40 | -0.02025826 Ha | -4.57836676 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_50 | -0.0163443 Ha | -3.6938118 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_60 | -0.01371053 Ha | -3.09857978 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_70 | -0.0118147 Ha | -2.6701222 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_80 | -0.01038392 Ha | -2.34676592 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_226_P_113_113_100 | -0.00836595 Ha | -1.8907047 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_30 | -0.02643613 Ha | -6.05387377 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_40 | -0.02019638 Ha | -4.62497102 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_50 | -0.01633436 Ha | -3.74056844 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_60 | -0.01371045 Ha | -3.13969305 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_70 | -0.01181463 Ha | -2.70555027 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_80 | -0.01038387 Ha | -2.37790623 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_229_P_229_0_100 | -0.00836591 Ha | -1.91579339 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_232_P_145_87_30 | -0.02669076 Ha | -6.19225632 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_232_P_145_87_40 | -0.02025798 Ha | -4.69985136 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_232_P_145_87_50 | -0.01634409 Ha | -3.79182888 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_232_P_145_87_60 | -0.01371037 Ha | -3.18080584 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_232_P_145_87_70 | -0.01181457 Ha | -2.74098024 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_232_P_145_87_80 | -0.01038382 Ha | -2.40904624 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_30 | -0.02666136 Ha | -6.50537184 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_40 | -0.02025746 Ha | -4.94282024 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_50 | -0.01634371 Ha | -3.98786524 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_60 | -0.01371008 Ha | -3.34525952 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_70 | -0.01181434 Ha | -2.88269896 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_80 | -0.01038362 Ha | -2.53360328 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_244_P_183_61_100 | -0.00836573 Ha | -2.04123812 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_274_P_137_137_30 | -0.02670247 Ha | -7.31647678 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_274_P_137_137_40 | -0.02025637 Ha | -5.55024538 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_274_P_137_137_50 | -0.01634291 Ha | -4.47795734 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_274_P_137_137_60 | -0.01370946 Ha | -3.75639204 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_274_P_137_137_70 | -0.01181383 Ha | -3.23698942 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/fcc_274_P_137_137_80 | -0.01038321 Ha | -2.84499954 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_30 | -0.02679068 Ha | -0.96446448 | ZPF `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_50 | -0.01638614 Ha | -0.58990104 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_80 | -0.01040546 Ha | -0.37459656 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.6 | -0.00963639 Ha | -0.34691004 | ZPF `rs86.6` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.7 | -0.00963668 Ha | -0.34692048 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.8 | -0.00962558 Ha | -0.34652088 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.9 | -0.0096145 Ha | -0.346122 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_87 | -0.00960345 Ha | -0.3457242 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_87.1 | -0.00959242 Ha | -0.34532712 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/rect-3x3x2_36_P_18_18_100 | -0.00838163 Ha | -0.30173868 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_7_P_7_0_50 | -0.0165516 Ha | -0.1158612 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_7_P_7_0_100 | -0.00845888 Ha | -0.05921216 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_30 | -0.02691772 Ha | -0.37684808 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_40 | -0.02042182 Ha | -0.28590548 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_50 | -0.01646436 Ha | -0.23050104 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_60 | -0.01380341 Ha | -0.19324774 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_70 | -0.01188941 Ha | -0.16645174 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_80 | -0.01044571 Ha | -0.14623994 | ZPF `rs80` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_90 | -0.00931739 Ha | -0.13044346 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_14_P_7_7_100 | -0.00841093 Ha | -0.11775302 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_19_P_19_0_50 | -0.01642052 Ha | -0.31198988 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_19_P_19_0_100 | -0.00839831 Ha | -0.15956789 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_27_P_27_0_50 | -0.01639434 Ha | -0.44264718 | ZPF `rs60` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_27_P_27_0_70 | -0.01185106 Ha | -0.31997862 | ZPF `rs70` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_27_P_27_0_90 | -0.00929056 Ha | -0.25084512 | ZPF `rs90` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_54_P_27_27_20 | -0.03924936 Ha | -2.11946544 | ZPF `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_54_P_27_27_50 | -0.01636955 Ha | -0.8839557 | ZPF `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_54_P_27_27_100 | -0.00837541 Ha | -0.45227214 | ZPF `rs100` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_66_P_33_33_20 | -0.03919462 Ha | -2.58684492 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_114_P_57_57_20 | -0.0391348 Ha | -4.4613672 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_128_P_64_64_110 | -0.00762897 Ha | -0.97650816 | ZPF `rs110` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_128_P_64_64_200 | -0.00426321 Ha | -0.54569088 | ZPF `rs200` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_162_P_81_81_20 | -0.03916885 Ha | -6.3453537 | ZPF `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG3D/sc_246_P_123_123_20 | -0.03912259 Ha | -9.62415714 | ZPF `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
 
 ## ZPF-2D — the same for the dilute 2D gas, 45 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
 
@@ -3712,51 +3712,51 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 
 | QMBL instance | Certified lower E per electron | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| HEG2D/square_21_P_21_0_20 | -0.0510537 Ha | -1.0721277 | ZPF-2D `rs50` | ready |
-| HEG2D/square_21_P_21_0_30 | -0.0345741 Ha | -0.7260561 | ZPF-2D `rs50` | ready |
-| HEG2D/square_21_P_21_0_40 | -0.0261324 Ha | -0.5487804 | ZPF-2D `rs50` | ready |
-| HEG2D/square_21_P_21_0_75 | -0.0141263 Ha | -0.2966523 | ZPF-2D `rs75` | ready |
-| HEG2D/square_26_P_13_13_10 | -0.1001733 Ha | -2.6045058 | ZPF-2D `rs20` | ready |
-| HEG2D/square_26_P_13_13_20 | -0.0513879 Ha | -1.3360854 | ZPF-2D `rs20` | ready |
-| HEG2D/square_26_P_13_13_30 | -0.0346134 Ha | -0.8999484 | ZPF-2D `rs30` | ready |
-| HEG2D/square_26_P_13_13_50 | -0.0210028 Ha | -0.5460728 | ZPF-2D `rs50` | ready |
-| HEG2D/square_37_P_37_0_20 | -0.0510199 Ha | -1.8877363 | ZPF-2D `rs50` | ready |
-| HEG2D/square_37_P_37_0_30 | -0.0345641 Ha | -1.2788717 | ZPF-2D `rs50` | ready |
-| HEG2D/square_37_P_37_0_40 | -0.0261296 Ha | -0.9667952 | ZPF-2D `rs50` | ready |
-| HEG2D/square_37_P_37_0_75 | -0.0141263 Ha | -0.5226731 | ZPF-2D `rs75` | ready |
-| HEG2D/square_42_P_21_21_10 | -0.1003537 Ha | -4.2148554 | ZPF-2D `rs20` | ready |
-| HEG2D/square_42_P_21_21_20 | -0.0513879 Ha | -2.1582918 | ZPF-2D `rs20` | ready |
-| HEG2D/square_42_P_21_21_30 | -0.0346134 Ha | -1.4537628 | ZPF-2D `rs30` | ready |
-| HEG2D/square_42_P_21_21_50 | -0.0210028 Ha | -0.8821176 | ZPF-2D `rs50` | ready |
-| HEG2D/square_57_P_57_0_20 | -0.0509986 Ha | -2.9069202 | ZPF-2D `rs50` | ready |
-| HEG2D/square_57_P_57_0_30 | -0.0345577 Ha | -1.9697889 | ZPF-2D `rs50` | ready |
-| HEG2D/square_57_P_57_0_40 | -0.0261278 Ha | -1.4892846 | ZPF-2D `rs50` | ready |
-| HEG2D/square_57_P_57_0_75 | -0.0141263 Ha | -0.8051991 | ZPF-2D `rs75` | ready |
-| HEG2D/square_58_P_29_29_10 | -0.1002357 Ha | -5.8136706 | ZPF-2D `rs20` | ready |
-| HEG2D/square_58_P_29_29_20 | -0.0513879 Ha | -2.9804982 | ZPF-2D `rs20` | ready |
-| HEG2D/square_58_P_29_29_30 | -0.0346134 Ha | -2.0075772 | ZPF-2D `rs30` | ready |
-| HEG2D/square_58_P_29_29_50 | -0.0210028 Ha | -1.2181624 | ZPF-2D `rs50` | ready |
-| HEG2D/square_69_P_69_0_20 | -0.0510183 Ha | -3.5202627 | ZPF-2D `rs50` | ready |
-| HEG2D/square_69_P_69_0_30 | -0.0345636 Ha | -2.3848884 | ZPF-2D `rs50` | ready |
-| HEG2D/square_69_P_69_0_40 | -0.0261295 Ha | -1.8029355 | ZPF-2D `rs50` | ready |
-| HEG2D/square_69_P_69_0_75 | -0.0141263 Ha | -0.9747147 | ZPF-2D `rs75` | ready |
-| HEG2D/square_74_P_37_37_10 | -0.1002974 Ha | -7.4220076 | ZPF-2D `rs20` | ready |
-| HEG2D/square_74_P_37_37_20 | -0.0513879 Ha | -3.8027046 | ZPF-2D `rs20` | ready |
-| HEG2D/square_74_P_37_37_30 | -0.0346134 Ha | -2.5613916 | ZPF-2D `rs30` | ready |
-| HEG2D/square_74_P_37_37_50 | -0.0210028 Ha | -1.5542072 | ZPF-2D `rs50` | ready |
-| HEG2D/square_90_P_45_45_30 | -0.0346134 Ha | -3.115206 | ZPF-2D `rs30` | ready |
-| HEG2D/square_113_P_113_0_20 | -0.0510042 Ha | -5.7634746 | ZPF-2D `rs50` | ready |
-| HEG2D/square_113_P_113_0_30 | -0.0345594 Ha | -3.9052122 | ZPF-2D `rs50` | ready |
-| HEG2D/square_113_P_113_0_40 | -0.0261283 Ha | -2.9524979 | ZPF-2D `rs50` | ready |
-| HEG2D/square_113_P_113_0_75 | -0.0141263 Ha | -1.5962719 | ZPF-2D `rs75` | ready |
-| HEG2D/square_114_P_57_57_10 | -0.1002618 Ha | -11.4298452 | ZPF-2D `rs20` | ready |
-| HEG2D/square_114_P_57_57_20 | -0.0513879 Ha | -5.8582206 | ZPF-2D `rs20` | ready |
-| HEG2D/square_114_P_57_57_30 | -0.0346134 Ha | -3.9459276 | ZPF-2D `rs30` | ready |
-| HEG2D/square_114_P_57_57_50 | -0.0210028 Ha | -2.3943192 | ZPF-2D `rs50` | ready |
-| HEG2D/triangular_16_P_16_0_30 | -0.0346175 Ha | -0.55388 | ZPF-2D `rs30` | ready |
-| HEG2D/triangular_91_P_91_0_30 | -0.0346134 Ha | -3.1498194 | ZPF-2D `rs30` | ready |
-| HEG2D/triangular_91_P_91_0_40 | -0.026179 Ha | -2.382289 | ZPF-2D `rs40` | ready |
-| HEG2D/triangular_169_P_169_0_30 | -0.0346134 Ha | -5.8496646 | ZPF-2D `rs30` | ready |
+| HEG2D/square_21_P_21_0_20 | -0.0510537 Ha | -1.0721277 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_21_P_21_0_30 | -0.0345741 Ha | -0.7260561 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_21_P_21_0_40 | -0.0261324 Ha | -0.5487804 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_21_P_21_0_75 | -0.0141263 Ha | -0.2966523 | ZPF-2D `rs75` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_26_P_13_13_10 | -0.1001733 Ha | -2.6045058 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_26_P_13_13_20 | -0.0513879 Ha | -1.3360854 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_26_P_13_13_30 | -0.0346134 Ha | -0.8999484 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_26_P_13_13_50 | -0.0210028 Ha | -0.5460728 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_37_P_37_0_20 | -0.0510199 Ha | -1.8877363 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_37_P_37_0_30 | -0.0345641 Ha | -1.2788717 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_37_P_37_0_40 | -0.0261296 Ha | -0.9667952 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_37_P_37_0_75 | -0.0141263 Ha | -0.5226731 | ZPF-2D `rs75` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_42_P_21_21_10 | -0.1003537 Ha | -4.2148554 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_42_P_21_21_20 | -0.0513879 Ha | -2.1582918 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_42_P_21_21_30 | -0.0346134 Ha | -1.4537628 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_42_P_21_21_50 | -0.0210028 Ha | -0.8821176 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_57_P_57_0_20 | -0.0509986 Ha | -2.9069202 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_57_P_57_0_30 | -0.0345577 Ha | -1.9697889 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_57_P_57_0_40 | -0.0261278 Ha | -1.4892846 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_57_P_57_0_75 | -0.0141263 Ha | -0.8051991 | ZPF-2D `rs75` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_58_P_29_29_10 | -0.1002357 Ha | -5.8136706 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_58_P_29_29_20 | -0.0513879 Ha | -2.9804982 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_58_P_29_29_30 | -0.0346134 Ha | -2.0075772 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_58_P_29_29_50 | -0.0210028 Ha | -1.2181624 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_69_P_69_0_20 | -0.0510183 Ha | -3.5202627 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_69_P_69_0_30 | -0.0345636 Ha | -2.3848884 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_69_P_69_0_40 | -0.0261295 Ha | -1.8029355 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_69_P_69_0_75 | -0.0141263 Ha | -0.9747147 | ZPF-2D `rs75` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_74_P_37_37_10 | -0.1002974 Ha | -7.4220076 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_74_P_37_37_20 | -0.0513879 Ha | -3.8027046 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_74_P_37_37_30 | -0.0346134 Ha | -2.5613916 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_74_P_37_37_50 | -0.0210028 Ha | -1.5542072 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_90_P_45_45_30 | -0.0346134 Ha | -3.115206 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_113_P_113_0_20 | -0.0510042 Ha | -5.7634746 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_113_P_113_0_30 | -0.0345594 Ha | -3.9052122 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_113_P_113_0_40 | -0.0261283 Ha | -2.9524979 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_113_P_113_0_75 | -0.0141263 Ha | -1.5962719 | ZPF-2D `rs75` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_114_P_57_57_10 | -0.1002618 Ha | -11.4298452 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_114_P_57_57_20 | -0.0513879 Ha | -5.8582206 | ZPF-2D `rs20` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_114_P_57_57_30 | -0.0346134 Ha | -3.9459276 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/square_114_P_57_57_50 | -0.0210028 Ha | -2.3943192 | ZPF-2D `rs50` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/triangular_16_P_16_0_30 | -0.0346175 Ha | -0.55388 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/triangular_91_P_91_0_30 | -0.0346134 Ha | -3.1498194 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/triangular_91_P_91_0_40 | -0.026179 Ha | -2.382289 | ZPF-2D `rs40` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
+| HEG2D/triangular_169_P_169_0_30 | -0.0346134 Ha | -5.8496646 | ZPF-2D `rs30` | CONDITIONAL: relative-only rounding reserve underflows; strict directed replay pending; original status: ready |
 
 ## PQGT — conditions on two and three electrons for 16 hydrogen chains in STO-3G and STO-6G (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
 
@@ -5644,35 +5644,35 @@ On identical dimensionless finite-cell geometry, spin and twist, dilation gives 
 
 | QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
-| HEG3D/rect-3x3x2_36_P_18_18_10 | -1278511/18000000 Ha/e | -1278511/500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_114_P_57_57_5 | -177303/950000 Ha/e | -531909/25000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_74_P_37_37_5 | -17743227/95000000 Ha/e | -656499399/47500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_58_P_29_29_5 | -17716743/95000000 Ha/e | -513785547/47500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_42_P_21_21_10 | -4734019/47500000 Ha/e | -99414399/23750000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_26_P_13_13_10 | -2885541/29000000 Ha/e | -37512033/14500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_74_P_37_37_10 | -18932677/190000000 Ha/e | -700509049/95000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_114_P_57_57_10 | -1183023/11875000 Ha/e | -3549069/312500 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_58_P_29_29_10 | -18923849/190000000 Ha/e | -548791621/95000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_54_P_27_27_15 | -1016381/20400000 Ha/e | -9147429/3400000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_54_P_27_27_20 | -525467/13600000 Ha/e | -14187609/6800000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_14_P_7_7_20 | -50262007/1300000000 Ha/e | -351834049/650000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_42_P_21_21_5 | -1109589/5937500 Ha/e | -23301369/2968750 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_27_P_27_0_30 | -7868503/300000000 Ha/e | -70816527/100000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_14_P_7_7_15 | -16158787/325000000 Ha/e | -113111509/162500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_54_P_27_27_10 | -37891/544000 Ha/e | -1023057/272000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_21_P_21_0_20 | -3553673/70000000 Ha/e | -10661019/10000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_19_P_19_0_20 | -1354727/36000000 Ha/e | -25739813/36000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_37_P_37_0_20 | -1777001/35000000 Ha/e | -65749037/35000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_69_P_69_0_20 | -1421689/28000000 Ha/e | -98096541/28000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_57_P_57_0_20 | -7106217/140000000 Ha/e | -405054369/140000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_113_P_113_0_20 | -7107687/140000000 Ha/e | -803168631/140000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_14_P_7_7_30 | -52047653/1950000000 Ha/e | -364333571/975000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/bcc_27_P_27_0_30 | -2622951/100000000 Ha/e | -70819677/100000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_113_P_113_0_10 | -6691213/70000000 Ha/e | -756107069/70000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_69_P_69_0_10 | -1338563/14000000 Ha/e | -92360847/14000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_26_P_13_13_5 | -13484019/72500000 Ha/e | -175292247/36250000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG2D/square_57_P_57_0_10 | -6687083/70000000 Ha/e | -381163731/70000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
-| HEG3D/sc_7_P_7_0_50 | -3698677/225000000 Ha/e | -25890739/225000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/rect-3x3x2_36_P_18_18_10 | -1278511/18000000 Ha/e | -1278511/500000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_114_P_57_57_5 | -177303/950000 Ha/e | -531909/25000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_74_P_37_37_5 | -17743227/95000000 Ha/e | -656499399/47500000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_58_P_29_29_5 | -17716743/95000000 Ha/e | -513785547/47500000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_42_P_21_21_10 | -4734019/47500000 Ha/e | -99414399/23750000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_26_P_13_13_10 | -2885541/29000000 Ha/e | -37512033/14500000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_74_P_37_37_10 | -18932677/190000000 Ha/e | -700509049/95000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_114_P_57_57_10 | -1183023/11875000 Ha/e | -3549069/312500 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_58_P_29_29_10 | -18923849/190000000 Ha/e | -548791621/95000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_15 | -1016381/20400000 Ha/e | -9147429/3400000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_20 | -525467/13600000 Ha/e | -14187609/6800000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_14_P_7_7_20 | -50262007/1300000000 Ha/e | -351834049/650000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_42_P_21_21_5 | -1109589/5937500 Ha/e | -23301369/2968750 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_27_P_27_0_30 | -7868503/300000000 Ha/e | -70816527/100000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_14_P_7_7_15 | -16158787/325000000 Ha/e | -113111509/162500000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_10 | -37891/544000 Ha/e | -1023057/272000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_21_P_21_0_20 | -3553673/70000000 Ha/e | -10661019/10000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_19_P_19_0_20 | -1354727/36000000 Ha/e | -25739813/36000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_37_P_37_0_20 | -1777001/35000000 Ha/e | -65749037/35000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_69_P_69_0_20 | -1421689/28000000 Ha/e | -98096541/28000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_57_P_57_0_20 | -7106217/140000000 Ha/e | -405054369/140000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_113_P_113_0_20 | -7107687/140000000 Ha/e | -803168631/140000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_14_P_7_7_30 | -52047653/1950000000 Ha/e | -364333571/975000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/bcc_27_P_27_0_30 | -2622951/100000000 Ha/e | -70819677/100000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_113_P_113_0_10 | -6691213/70000000 Ha/e | -756107069/70000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_69_P_69_0_10 | -1338563/14000000 Ha/e | -92360847/14000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_26_P_13_13_5 | -13484019/72500000 Ha/e | -175292247/36250000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG2D/square_57_P_57_0_10 | -6687083/70000000 Ha/e | -381163731/70000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
+| HEG3D/sc_7_P_7_0_50 | -3698677/225000000 Ha/e | -25890739/225000000 | HEG-DENSITY-CONCAVITY | CONDITIONAL: inherited ZPF endpoint enclosure not unconditionally certified; original status: ready, exact independent replay |
 
 
 ### Larger finite HEG signed radial charge and zero-mode bounds (2026-12-25 UTC)
@@ -6053,3 +6053,93 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Instance | Physical lower | QMBL total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none | -2003099422961/250000000000 Ha | -2003099422961/250000000000 | ATOM-SPIN-PAIR-TEMPLE | ready, original stronger continuum floor; independent exact replay |
+
+## Dilute-gas ZPF conditional arithmetic audit (2026-12-25 UTC)
+
+The 218 direct ZPF histories and 29 density-concavity chords dependent on their endpoint are retained with original values and credit, but excluded from unconditional best-bound selection. [Exact affected rows, dependency map and fallback inventory](research/zpf-conditional-audit/qmbl_zpf_conditional_inventory_core.tar.gz) (SHA-256 936174bc91ca5fcd538e76f3348014231b3655f2c59684906f8a31fb31ca7abb). [Pinned 3D replay](https://github.com/jjoshua2/open-problems/blob/91f50ec17ea2315b3e6af7961b5e834ef0c06a39/research/proved-bounds/dilute-gas/check/replay.py) and [2D replay](https://github.com/jjoshua2/open-problems/blob/91f50ec17ea2315b3e6af7961b5e834ef0c06a39/research/proved-bounds/dilute-gas/check/replay2d.py) assume relative rounding bounds for transcendental results without a complete directed enclosure. A specific positive exponential term at R=10 underflows to zero, so multiplying it by relative padding cannot produce the asserted upper term enclosure. This invalidates that intermediate arithmetic guarantee, not a demonstrated violation of the final numerical energy floor. Exact chord arithmetic remains valid conditional on endpoints. All original proof sources are preserved. 154 affected distinct instances have earlier audited strict fallbacks; 79 lacked an older unconditional registered lower; all 79 now have independent conservative finite-cell proofs in the next section. A strict re-verification may restore the stronger conditional results later.
+
+## Verified conservative fallback coverage for the 79 affected finite 3D HEG instances (2026-12-25 UTC)
+
+[Source, exact proof and complete replay](https://github.com/jjoshua2/open-problems/tree/b54094ffdb288316c9c7ad2229b2b6987895c92c/research/certified-heg3d-unconditional-fallback79), SHA-256 40bb75efe1222d5112a7468e493f7b947a597d7891a2f467cf84b93da774a389; independent clean audit SHA a56a7bf71ad2cfedba59757eebb3942c34ddb67075d8af98bd4359d31ece948d. Exact periodic Coulomb uniform-ball smearing −9/(10 rs) and rigorous Pauli kinetic minimum using actual SC/FCC/BCC primitive cells and both spin occupations; exact rational Machin/cube and shell enumeration independently checked. All 79 source raw current/pin and Gamma boundary confirmed. These are deliberately weaker conservative fallbacks, not new records or proof of a phase. The conditional higher ZPF/density chord rows remain historical only. Restores complete unconditional coverage across 1610 finite registered instances.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/bcc_216_P_108_108_100 | -22217529062481485759/2500000000000000000000 Ha/e | -599873284687000115493/312500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_108_108_125 | -27842529062481485759/3906250000000000000000 Ha/e | -751748284687000115493/488281250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_108_108_80 | -17717529062481485759/1600000000000000000000 Ha/e | -478373284687000115493/200000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_108_108_90 | -19967529062481485759/2025000000000000000000 Ha/e | -19967529062481485759/9375000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_216_0_100 | -15884297187479307613/1800000000000000000000 Ha/e | -47652891562437922839/25000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_216_0_125 | -19934297187479307613/2812500000000000000000 Ha/e | -59802891562437922839/39062500000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_216_0_80 | -12644297187479307613/1152000000000000000000 Ha/e | -37932891562437922839/16000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_216_P_216_0_90 | -14264297187479307613/1458000000000000000000 Ha/e | -14264297187479307613/6750000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_256_256_100 | -2844427354802355931079/320000000000000000000000 Ha/e | -2844427354802355931079/625000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_256_256_125 | -3564427354802355931079/500000000000000000000000 Ha/e | -3564427354802355931079/976562500000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_256_256_80 | -2268427354802355931079/204800000000000000000000 Ha/e | -2268427354802355931079/400000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_256_256_90 | -2556427354802355931079/259200000000000000000000 Ha/e | -2556427354802355931079/506250000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_512_0_100 | -5647412484484808078239/640000000000000000000000 Ha/e | -5647412484484808078239/1250000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_512_0_125 | -7087412484484808078239/1000000000000000000000000 Ha/e | -7087412484484808078239/1953125000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_512_0_80 | -4495412484484808078239/409600000000000000000000 Ha/e | -4495412484484808078239/800000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/bcc_512_P_512_0_90 | -5071412484484808078239/518400000000000000000000 Ha/e | -5071412484484808078239/1012500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_136_P_85_51_30 | -5490281541645230447/191250000000000000000 Ha/e | -5490281541645230447/1406250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_136_P_85_51_40 | -7402781541645230447/340000000000000000000 Ha/e | -7402781541645230447/2500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_136_P_85_51_50 | -9315281541645230447/531250000000000000000 Ha/e | -9315281541645230447/3906250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_136_P_85_51_60 | -11227781541645230447/765000000000000000000 Ha/e | -11227781541645230447/5625000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_136_P_85_51_70 | -13140281541645230447/1041250000000000000000 Ha/e | -13140281541645230447/7656250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_136_P_85_51_80 | -15052781541645230447/1360000000000000000000 Ha/e | -15052781541645230447/10000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_152_P_133_19_30 | -3369921818568850493/118750000000000000000 Ha/e | -3369921818568850493/781250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_152_P_133_19_40 | -41016796367119654437/1900000000000000000000 Ha/e | -41016796367119654437/12500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_152_P_133_19_50 | -51704296367119654437/2968750000000000000000 Ha/e | -51704296367119654437/19531250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_152_P_133_19_60 | -6932421818568850493/475000000000000000000 Ha/e | -6932421818568850493/3125000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_152_P_133_19_70 | -10439899481017093491/831250000000000000000 Ha/e | -10439899481017093491/5468750000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_152_P_133_19_80 | -83766796367119654437/7600000000000000000000 Ha/e | -83766796367119654437/50000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_169_P_169_0_30 | -44473974579592923217/1584375000000000000000 Ha/e | -44473974579592923217/9375000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_169_P_169_0_40 | -180953173738778769651/8450000000000000000000 Ha/e | -180953173738778769651/50000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_169_P_169_0_50 | -228484423738778769651/13203125000000000000000 Ha/e | -228484423738778769651/78125000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_169_P_169_0_60 | -92005224579592923217/6337500000000000000000 Ha/e | -92005224579592923217/37500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_169_P_169_0_70 | -323546923738778769651/25878125000000000000000 Ha/e | -323546923738778769651/153125000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_169_P_169_0_80 | -371078173738778769651/33800000000000000000000 Ha/e | -371078173738778769651/200000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_115_69_30 | -9514797868664272561/331200000000000000000 Ha/e | -9514797868664272561/1800000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_115_69_40 | -12826797868664272561/588800000000000000000 Ha/e | -12826797868664272561/3200000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_115_69_50 | -16138797868664272561/920000000000000000000 Ha/e | -16138797868664272561/5000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_115_69_60 | -19450797868664272561/1324800000000000000000 Ha/e | -19450797868664272561/7200000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_115_69_70 | -22762797868664272561/1803200000000000000000 Ha/e | -22762797868664272561/9800000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_115_69_80 | -26074797868664272561/2355200000000000000000 Ha/e | -26074797868664272561/12800000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_161_23_30 | -23501844556198883623/828000000000000000000 Ha/e | -23501844556198883623/4500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_161_23_40 | -31781844556198883623/1472000000000000000000 Ha/e | -31781844556198883623/8000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_161_23_50 | -40061844556198883623/2300000000000000000000 Ha/e | -40061844556198883623/12500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_161_23_60 | -48341844556198883623/3312000000000000000000 Ha/e | -48341844556198883623/18000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_161_23_70 | -56621844556198883623/4508000000000000000000 Ha/e | -56621844556198883623/24500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_184_P_161_23_80 | -64901844556198883623/5888000000000000000000 Ha/e | -64901844556198883623/32000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_216_P_189_27_30 | -2872464234394947383/101250000000000000000 Ha/e | -2872464234394947383/468750000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_216_P_189_27_40 | -3884964234394947383/180000000000000000000 Ha/e | -11654892703184842149/2500000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_216_P_189_27_50 | -4897464234394947383/281250000000000000000 Ha/e | -14692392703184842149/3906250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_216_P_189_27_60 | -5909964234394947383/405000000000000000000 Ha/e | -5909964234394947383/1875000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_216_P_189_27_70 | -6922464234394947383/551250000000000000000 Ha/e | -20767392703184842149/7656250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_216_P_189_27_80 | -7934964234394947383/720000000000000000000 Ha/e | -23804892703184842149/10000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_232_P_145_87_30 | -59968441917369497893/2088000000000000000000 Ha/e | -59968441917369497893/9000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_232_P_145_87_40 | -80848441917369497893/3712000000000000000000 Ha/e | -80848441917369497893/16000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_232_P_145_87_50 | -101728441917369497893/5800000000000000000000 Ha/e | -101728441917369497893/25000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_232_P_145_87_60 | -122608441917369497893/8352000000000000000000 Ha/e | -122608441917369497893/36000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_232_P_145_87_70 | -20498348845338499699/1624000000000000000000 Ha/e | -20498348845338499699/7000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_232_P_145_87_80 | -164368441917369497893/14848000000000000000000 Ha/e | -164368441917369497893/64000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_274_P_137_137_30 | -38499091411295929/1337890625000000000 Ha/e | -38499091411295929/4882812500000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_274_P_137_137_40 | -466901978951663361/21406250000000000000 Ha/e | -466901978951663361/78125000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_274_P_137_137_50 | -587312135201663361/33447265625000000000 Ha/e | -587312135201663361/122070312500000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_274_P_137_137_60 | -78635810161295929/5351562500000000000 Ha/e | -78635810161295929/19531250000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_274_P_137_137_70 | -828132447701663361/65556640625000000000 Ha/e | -828132447701663361/239257812500000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/fcc_274_P_137_137_80 | -948542603951663361/85625000000000000000 Ha/e | -948542603951663361/312500000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_128_P_64_64_110 | -39151369687470595029/4840000000000000000000 Ha/e | -39151369687470595029/37812500000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_128_P_64_64_200 | -71551369687470595029/16000000000000000000000 Ha/e | -71551369687470595029/125000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_14_P_7_7_100 | -8887908713224565391/1000000000000000000000 Ha/e | -62215360992571957737/500000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_14_P_7_7_50 | -4387908713224565391/250000000000000000000 Ha/e | -30715360992571957737/125000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_14_P_7_7_60 | -1762636237741521797/120000000000000000000 Ha/e | -12338453664190652579/60000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_14_P_7_7_70 | -6187908713224565391/490000000000000000000 Ha/e | -6187908713224565391/35000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_14_P_7_7_80 | -7087908713224565391/640000000000000000000 Ha/e | -49615360992571957737/320000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_14_P_7_7_90 | -2662636237741521797/270000000000000000000 Ha/e | -18638453664190652579/135000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_19_P_19_0_100 | -20974932871910800617/2375000000000000000000 Ha/e | -20974932871910800617/125000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_19_P_19_0_50 | -10287432871910800617/593750000000000000000 Ha/e | -10287432871910800617/31250000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_27_P_27_0_70 | -30655962986602667197/2450000000000000000000 Ha/e | -827711000638272014319/2450000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_27_P_27_0_90 | -39655962986602667197/4050000000000000000000 Ha/e | -39655962986602667197/150000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_54_P_27_27_100 | -1389634062498910927/156250000000000000000 Ha/e | -37520119687470595029/78125000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_54_P_27_27_50 | -686509062498910927/39062500000000000000 Ha/e | -18535744687470595029/19531250000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
+| HEG3D/sc_7_P_7_0_100 | -308772316070967209151/35000000000000000000000 Ha/e | -308772316070967209151/5000000000000000000000 | HEG3D-UNCONDITIONAL-FALLBACK79 | ready, conservative coverage restoration; independently exact audited |
