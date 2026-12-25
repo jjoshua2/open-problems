@@ -5,7 +5,7 @@ A,C,K=[json.load(open(f'sc/{c}_{x}.json')) for x in('1','2','comb')]; assert K['
 X='qmbl-heg2d-pair-motion/train/'
 for f in os.listdir(X):
     if f.endswith(('.py','.cpp','.hpp')): shutil.copy(X+f,T)
-for f in ('mix.py','run.sh','mkentry.py','finish.sh'): shutil.copy(f,T)
+for f in ('mix.py','factor.py','modes.py','run.sh','mkentry.py','finish.sh'): shutil.copy(f,T)
 shutil.copy('qmbl-heg2d-pair-motion/state.py',B+'/state.py');shutil.copy(f'sc/{c}.npz',B+'/params.npz');shutil.copy(f'inst{c}.json',B+'/instance.json')
 for k in '123'[:2+os.path.exists(f'sc/{c}_3.json')]: json.dump({q:v for q,v in json.load(open(f'sc/{c}_{k}.json')).items() if q!='host'},open(f'{B}/checks/run{k}.json','w'),indent=1)
 shutil.copy(f'sc/{c}_comb.json',B+'/checks/combined.json');shutil.copy(f'x{c}.pocket',B+'/checks/pocket.txt');shutil.copy(f'x{c}.crowd',B+'/checks/crowd.txt')
