@@ -1,7 +1,7 @@
 """Energies of cells from a shared file, without training:  python energy.py SHARED.npz OUT.json SAMPLES N@rs ...
 FROM=dir: also write a training file per cell there (start for train/newton.py)
-CENTRE=0: always take the mean of the sum over pairs from the shared file.  Otherwise it is measured in the cell where the shared one is off
-AIM=1.2: what the factor 1 + the sum over pairs is set to there"""
+CENTRE=0: always take the mean of the sum over pairs from the shared file.  Otherwise it is measured in the cell, and lowered where the factor
+1 + the sum over pairs would fall below AIM=2 (energy.py: mean_for)"""
 
 import sys
 import time
@@ -18,18 +18,23 @@ def start(c, E, p, seed=1, steps=600, walkers=4096):
     return x, mc
 
 
-def factor(cell, p, x):
-    """1 + the sum over pairs, counted from its assumed mean, in shared units.  1 on average if that mean is right"""
-    m = Model(cell.c)
-    p = {k: jnp.asarray(v) for k, v in p.items()}
+def factor(cell, E, p, x):
+    """1 + the sum over pairs, counted from its assumed mean, in shared units.  A change of that mean by d moves it by -N d and nothing else"""
     off = {**p, **{k: 0 * p[k] for k in PAIRS if k in p}}
-    (s1, a1), (s2, a2) = jax.jit(jax.vmap(lambda x: (m.logpsi(p, x), m.logpsi(off, x))))(jnp.asarray(x))
-    return np.asarray(s1 * s2 * jnp.exp(a1 - a2)) / cell.kap
+    a, b = E.energy(p, x), E.energy(off, x)
+    return a[2] * b[2] * np.exp(a[1] - b[1]) / cell.kap
 
 
-def centred(law, Q, N, rs, low=0.8, aim=1.2, seed=1, rounds=3, walkers=512, steps=300):
-    """the cell with the mean of its own sum over pairs, from a few samples, if the factor is below `low`.  Then it is set to `aim`.
-    Cells of the training have 1 to 1.8 and get slightly worse when they are set to 1, so they stay as they are"""
+AIM = float(os.environ.get("AIM", 2.0))
+
+
+def mean_for(law, cell, b, f):
+    """the mean of the sum over pairs for a cell where the factor is f at the mean b: the shared one, or less if the factor would fall below AIM"""
+    return min(law.bracket, b + (np.median(f) - AIM) / cell.c.n)
+
+
+def centred(law, Q, N, rs, seed=1, rounds=5, walkers=512, steps=300):
+    """the cell with a mean of its sum over pairs that keeps the factor from changing sign"""
     b, x = law.bracket, None
     for i in range(rounds + 1):
         cell = law.cell(N, rs, b)
@@ -39,11 +44,12 @@ def centred(law, Q, N, rs, low=0.8, aim=1.2, seed=1, rounds=3, walkers=512, step
             x, mc = start(cell.c, E, p, seed, 600, walkers)
         else:
             x, _ = E.sample(p, x, mc, steps, 25 * (5 / rs) ** 1.55, 900 + i)
-        f = factor(cell, p, x)
+        f = factor(cell, E, p, x)
         print("  %d@%g mean %.4f: factor %.2f, other sign %.3f" % (N, rs, b, np.median(f), (f < 0).mean()), flush=True)
-        if i == rounds or np.median(f) > (low if i == 0 else 1.0) and np.median(f) < (9 if i == 0 else 1.6):
+        new = mean_for(law, cell, b, f)
+        if i == rounds or abs(new - b) * N < 0.15:
             return cell, b
-        b += (np.median(f) - aim) / N
+        b = new
 
 
 def measure(c, E, p, x, mc, samples, unit=True):
@@ -67,14 +73,19 @@ def training_file(f, cell, v, x, mc):
 
 
 def shared_file(f):
-    """the law and its numbers; NU=0 drops the size dependence of a file that has it"""
+    """the law and its numbers; NU=0 drops the size dependence of a file that has it, WIDE=1 adds the terms of Law(wide=True) at zero"""
     z = np.load(f)
     law, Q = Law(z["bracket"]), z["Q"]
+    wide = Law(z["bracket"], wide=True)
+    if len(Q) == wide.size:
+        return wide, Q
     if len(Q) > law.size:
-        wide = Law(z["bracket"], sizes=True)
+        sizes = Law(z["bracket"], sizes=True)
         if os.environ.get("NU") != "0":
-            return wide, Q
-        Q = Q[wide.phi < 3]
+            return sizes, Q
+        Q = Q[sizes.phi < 3]
+    if os.environ.get("WIDE") == "1":
+        return wide, np.r_[Q, np.zeros(wide.size - law.size)]
     return law, Q
 
 
@@ -85,7 +96,7 @@ if __name__ == "__main__":
     for a in sys.argv[4:]:
         t0 = time.time()
         N, rs = a.split("@")
-        cell, b = centred(law, Q, int(N), float(rs), aim=float(os.environ.get("AIM", 1.2))) if os.environ.get("CENTRE", "1") == "1" else (law.cell(int(N), float(rs)), law.bracket)
+        cell, b = centred(law, Q, int(N), float(rs)) if os.environ.get("CENTRE", "1") == "1" else (law.cell(int(N), float(rs)), law.bracket)
         v = cell.theta(Q)
         p = cell.params(v)
         E = Engine(cell.c, p)

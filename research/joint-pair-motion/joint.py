@@ -23,10 +23,10 @@ PERIOD, SOFT, FLOOR, FAST, NST = env("PERIOD", 24), 0.25, 0.2, 0.15, 12
 class Place:
     """walkers of one size, at one density at a time"""
 
-    def __init__(s, law, N, lo, hi, Q, i, it, x=None, mc=None, rs=None):
+    def __init__(s, law, N, lo, hi, Q, i, it, x=None, mc=None, rs=None, mean=None):
         s.law, s.N, s.lo, s.hi, s.i = law, N, lo, hi, i
         s.name, s.rng = "%d@%g-%g" % (N, lo, hi) if hi > lo else "%d@%g" % (N, lo), np.random.default_rng([10 + it, N, i])
-        s.engines = {}
+        s.mean = law.bracket if mean is None else mean
         s.set(s.density(it) if rs is None else rs, Q)
         s.x, s.mc = (x, mc) if x is not None else start(s.c, s.E, s.p, walkers=NW, steps=400)
         s.aim()
@@ -41,7 +41,7 @@ class Place:
     def set(s, rs, Q):
         """the state at density rs; walkers are stretched with it"""
         old = getattr(s, "rs", rs)
-        s.rs, s.cell = rs, s.law.cell(s.N, rs)
+        s.rs, s.cell = rs, s.law.cell(s.N, rs, s.mean)
         s.c = s.cell.c
         s.new(Q)
         s.E = Engine(s.c, s.p)
@@ -52,6 +52,7 @@ class Place:
             s.x, s.mc, s.guide = s.x * (rs / old), s.mc * (rs / old) ** 1.6, s.guide * (rs / old) ** 2
 
     def new(s, Q):
+        s.Q = Q
         s.v = s.cell.theta(Q)
         s.p = s.cell.params(s.v)
 
@@ -61,6 +62,17 @@ class Place:
     def move(s, n):
         s.x, s.acc = s.E.sample(s.p, s.x, s.mc, n, s.cap2, s.rng.integers(2**62), s.guide)
 
+    def centre(s):
+        """the mean of the sum over pairs at this size and density (energy.py: mean_for), so that the factor keeps its sign"""
+        for _ in range(4):
+            s.factor = factor(s.cell, s.E, s.p, s.x[:512])
+            new = mean_for(s.law, s.cell, s.mean, s.factor)
+            if abs(new - s.mean) * s.N < 0.15:
+                return
+            s.mean = new
+            s.set(s.rs, s.Q)
+            s.move(2 * NST)
+
     def numbers(s, x):
         o = s.E.run(s.p, x, 2)
         return o[3][:, s.order], 1 / (1 + s.guide * (o[2] ** 2).sum(1))
@@ -68,6 +80,7 @@ class Place:
     def batch(s):
         """newton.py: batch.  Force, overlaps and curvature over the numbers of the large cell"""
         s.move(NST)
+        s.centre()
         e = s.E.energy(s.p, s.x)[0]
         O0, w = s.numbers(s.x)
         med = np.median(e)
@@ -165,7 +178,7 @@ if __name__ == "__main__":
         N, r = a.split("@")
         lo, hi = (float(v) for v in (r.split("-") * 2)[:2])
         k = str(i)
-        cells.append(Place(law, int(N), lo, hi, Q, i, it0, *((z["x" + k], float(z["mc" + k]), float(z["rs" + k])) if "x" + k in z.files else ())))
+        cells.append(Place(law, int(N), lo, hi, Q, i, it0, *((z["x" + k], float(z["mc" + k]), float(z["rs" + k]), float(z["mean" + k])) if "x" + k in z.files else ())))
         print("%s ready at rs %.1f [%.0f s]" % (a, cells[-1].rs, time.time() - T0), flush=True)
     m = Model_(law)
     for i in range(8):
@@ -178,7 +191,7 @@ if __name__ == "__main__":
     calm = lambda s: s.sd / s.N * (s.rs / 30) ** 1.6 / (1 + (5.7 / s.rs) ** 4 + (s.rs / 62) ** 3)  # noqa: E731  spread of the energy, about the same at every density from rs 4.5 to 55
 
     def save_(it):
-        np.savez(out + ".tmp.npz", Q=avg, last=Q, avg=avg, navg=navg, it=it, bracket=law.bracket, hist=np.array(hist), cells=np.array([s.name for s in cells]), **{n + str(i): getattr(s, n) for i, s in enumerate(cells) for n in ("x", "mc", "rs")})
+        np.savez(out + ".tmp.npz", Q=avg, last=Q, avg=avg, navg=navg, it=it, bracket=law.bracket, hist=np.array(hist), cells=np.array([s.name for s in cells]), **{n + str(i): getattr(s, n) for i, s in enumerate(cells) for n in ("x", "mc", "rs", "mean")})
         os.replace(out + ".tmp.npz", out)
 
     for it in range(it0, steps):
@@ -220,6 +233,6 @@ if __name__ == "__main__":
         else:
             avg = Q
         hist.append([v for s in cells for v in (s.rs, s.e0 / s.N * 1e6, s.err / s.N * 1e6)])
-        print("%d lr %.3f still %.2f  " % (it, lr, gain * 1e6) + "  ".join("%d@%.1f %.1f(%.1f) calm %.0f way %.2f" % (s.N, *hist[-1][3 * i : 3 * i + 3], calm(s) * 1e6, s.way) for i, s in enumerate(cells)) + "  [%.0f s: %.0f, %.0f]" % (time.time() - T0, t1 - t0, time.time() - t1), flush=True)
+        print("%d lr %.3f still %.2f  " % (it, lr, gain * 1e6) + "  ".join("%d@%.1f %.1f(%.1f) calm %.0f way %.2f factor %.2f" % (s.N, *hist[-1][3 * i : 3 * i + 3], calm(s) * 1e6, s.way, np.median(s.factor)) for i, s in enumerate(cells)) + "  [%.0f s: %.0f, %.0f]" % (time.time() - T0, t1 - t0, time.time() - t1), flush=True)
         save_(it + 1)
     save_(steps)

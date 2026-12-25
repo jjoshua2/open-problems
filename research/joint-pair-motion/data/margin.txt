@@ -1,0 +1,15 @@
+74@5 aim 1.2 mean 0.0528 factor 1.22 sd of factor 0.75 other sign 0.119  E -149944.4 +- 15.3 sd 906
+74@5 aim 2.0 mean 0.0389 factor 1.99 sd of factor 0.58 other sign 0.006  E -150224.6 +- 9.4 sd 597
+74@5 aim 3.0 mean 0.0224 factor 3.09 sd of factor 0.50 other sign 0.002  E -150204.3 +- 9.2 sd 572
+74@5 aim 5.0 mean -0.0054 factor 5.04 sd of factor 0.58 other sign 0.000  E -150170.6 +- 9.6 sd 600
+42@5 aim 1.2 mean 0.0619 factor 1.25 sd of factor 0.41 other sign 0.021  E -150799.4 +- 8.1 sd 728
+42@5 aim 2.0 mean 0.0438 factor 1.93 sd of factor 0.37 other sign 0.008  E -150823.2 +- 6.7 sd 593
+26@5 aim 1.2 mean 0.0829 factor 1.27 sd of factor 0.63 other sign 0.031  E -150011.1 +- 14.2 sd 1273
+26@5 aim 2.0 mean 0.0519 factor 1.90 sd of factor 0.43 other sign 0.006  E -150127.4 +- 10.5 sd 929
+58@5 aim 1.2 mean 0.0719 factor 1.18 sd of factor 1.00 other sign 0.156  E -149643.9 +- 13.8 sd 1101
+58@5 aim 2.0 mean 0.0554 factor 2.02 sd of factor 0.54 other sign 0.006  E -149944.6 +- 7.3 sd 655
+74@10 aim 1.2 mean 0.0555 factor 1.19 sd of factor 0.53 other sign 0.041  E -85611.0 +- 2.2 sd 201
+74@10 aim 2.0 mean 0.0416 factor 2.02 sd of factor 0.45 other sign 0.006  E -85612.3 +- 2.0 sd 178
+earlier numbers (joint_wide.npz):
+74@5 aim 1.2 mean 0.0419 factor 1.23 sd of factor 0.39 other sign 0.016  E -150160.9 +- 12.7 sd 802
+74@5 aim 2.0 mean 0.0320 factor 1.91 sd of factor 0.39 other sign 0.002  E -150178.0 +- 11.6 sd 738

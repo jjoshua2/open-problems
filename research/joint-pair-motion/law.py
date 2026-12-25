@@ -8,7 +8,7 @@ A cell's numbers are linear in the shared ones: theta(N, rs) = B_c (sum_b phi_b(
 - the sum over pairs is counted from its mean, so that its weights mean the same at every size (`Law.bracket`).  An error of this mean is multiplied by N and can turn the sign of the factor, so energy.py
   measures it in the cell at hand.
 What is not known is phi: 1, s, s^2 with s = log(rs / 30) for the pair functions, waves and all outputs of the networks, and 1, s for the inner weights of the networks.
-Law(bracket, sizes=True) adds v = 42 / N - 1 to the first group.  It fits the trained sizes and spoils larger ones, so it is off."""
+Law(bracket, wide=True) adds s^3 to the first group and s^2 to the second, for rs 4.5 to 55.  Law(bracket, sizes=True) adds v = 42 / N - 1 to the first group.  It fits the trained sizes and spoils larger ones, so it is off."""
 
 import os
 import sys
@@ -74,8 +74,8 @@ class Fit:
 
 
 class Law:
-    def __init__(s, bracket, sizes=False):
-        """bracket: mean of the sum over pairs per electron in physical weights (the sum over 1 + its mean).  sizes: with v"""
+    def __init__(s, bracket, sizes=False, wide=False):
+        """bracket: mean of the sum over pairs per electron in physical weights (the sum over 1 + its mean).  sizes: with v.  wide: with s^3, and s^2 inside the networks"""
         s.bracket = float(bracket)
         s.ref = make_cfg(**config(REF, RS0))
         p = init_params(s.ref, pair="f0,f2,e0,e2", law_=True, spinwaves=True)
@@ -92,15 +92,15 @@ class Law:
         inner = np.zeros(o, bool)
         for k in s.keys:
             inner[s.where[k]] = k.rstrip("012") in INNER and k not in ("u1", "u2", "f0", "e0", "f2", "e2")
-        s.own, s.phi = np.concatenate([np.arange(o), np.arange(o), np.where(~inner)[0], np.where(~inner)[0]]), np.repeat([0, 1, 2, 3], [o, o, (~inner).sum(), (~inner).sum()])
-        if not sizes:
-            s.own, s.phi = s.own[s.phi < 3], s.phi[s.phi < 3]
+        every, outer = np.arange(o), np.where(~inner)[0]
+        terms = [(0, every), (1, every), (2, outer)] + ([(3, outer)] if sizes else []) + ([(4, outer), (2, np.where(inner)[0])] if wide else [])
+        s.own, s.phi = np.concatenate([a for _, a in terms]), np.repeat([i for i, _ in terms], [len(a) for _, a in terms])
         s.size = len(s.own)
 
     def functions(s, N, rs):
         """phi of every shared number"""
         t = np.log(rs / RS0)
-        return np.array([1, t, t * t, N0 / N - 1])[s.phi]
+        return np.array([1, t, t * t, N0 / N - 1, t**3])[s.phi]
 
     def cell(s, N, rs, bracket=None):
         """bracket: the mean of this cell where it was measured (energy.py: centred)"""
