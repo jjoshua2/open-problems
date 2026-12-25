@@ -20,3 +20,5 @@ Identical budgets cover new updates. Earlier parent training differed. The cryst
 [Implementation](https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/campaign.py#L14-L88) on `codex/heg-cap-grid`.
 
 [Experiment X-heg-cap-grid](../../log/2026-12-25-X-heg-cap-grid-Codex.md).
+
+For the updated 64 and 128 fits use [checkrefits.sh](https://github.com/jjoshua2/open-problems/blob/8802d3624878922c76f9a2683d6a86c9e8aa87ed/research/heg-periodic-fields/grid/checkrefits.sh) with the [point audit](https://github.com/jjoshua2/open-problems/blob/8802d3624878922c76f9a2683d6a86c9e8aa87ed/research/heg-periodic-fields/grid/verify_refits.py) after the integrity stage. The fitted states use a separate parent check from the frozen cap.
