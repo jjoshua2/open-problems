@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**795 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**806 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2744,3 +2744,22 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | J1J2/square_324_P_0.46 | -0.51496869 S·S | -667.39942224 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
 | J1J2/square_324_P_0.48 | -0.51043665 S·S | -661.5258984 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
 | J1J2/square_400_P_0.5 | -0.50590461 S·S | -809.447376 (Pauli) | RPC, SOS-W `square10_1-2` | ready |
+
+
+## Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC)
+
+[Proof, metadata, saved witnesses, independent integer Gram audit](https://github.com/jjoshua2/open-problems/tree/2973f01741544549e94f4b0ed2c769c428e404e4/research/certified-holstein-infinite-phonon). Covers all 11 previously missing Holstein instances. All improve completion-square/free-kinetic baseline. Ten selected bounds retain the full infinite oscillator space via Schur complement and a proved discarded-sector floor (nine dimer and one weak-coupling triple); four-site selected completed-square full electronic certificate. Independent complete finite matrix PSD, exact rational rounding and overlap coverage verification passed. All values total t, matching earlier Holstein convention. Standard Hamiltonian sources credited; no new variational upper or official acceptance.
+
+| QMBL instance | Certified physical lower E total | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_12_O_e4_w1_g1 | -6273779/500000 t, total | -6273779/500000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_12_P_e4_w1_g1 | -784223/62500 t, total | -784223/62500 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_16_O_e4_w1_g1 | -6273799/500000 t, total | -6273799/500000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_16_P_e4_w1_g1 | -1568451/125000 t, total | -1568451/125000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_24_O_e4_w1_g1 | -6273839/500000 t, total | -6273839/500000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_24_P_e4_w1_g1 | -1568461/125000 t, total | -1568461/125000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_4_P_e4_w4_g2 | -10828429/1000000 t, total | -10828429/1000000 | HOL-FULL-ELEC | ready, original finite certificate |
+| Holstein/chain_51_O_f25_w1_g0.5 | -38055889/1000000 t, total | -38055889/1000000 | HOL-PHONON3 | ready, original finite certificate |
+| Holstein/chain_51_O_f25_w1_g1.5 | -8194223/100000 t, total | -8194223/100000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_51_O_f25_w1_g2 | -1165407/10000 t, total | -1165407/10000 | HOL-PHONON2 | ready, original finite certificate |
+| Holstein/chain_60_O_e4_w1_g1 | -6274019/500000 t, total | -6274019/500000 | HOL-PHONON2 | ready, original finite certificate |
