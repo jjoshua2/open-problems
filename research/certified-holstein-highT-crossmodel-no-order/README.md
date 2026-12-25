@@ -24,3 +24,7 @@ Exact zero macroscopic squared order parameters, not actual transition temperatu
 ## Complementary grand-canonical winding stiffness theorem
 
 [Independent exact proof](../certified-holstein-highT-grand-charge-stiffness) establishes zero equilibrium charge twist stiffness at the same 3.25 spinless chain, 4.5 spinful chain, 8.5 square and generic12 cubic thresholds, **grand canonical only** with fixed µ, twist L≥40 even and other sides≥20 even. No canonical stiffness transfer, earlier T60/100 proof also grand canonical. Source and winding cap proof retained separately, no transport or Tc inference.
+
+## Lower square charge-only threshold via real Gibbs fields (independently audited)
+
+[New exact real-field derivative and biased-state proof](../certified-holstein-real-field-neutral-T6p4) reduces sufficient square charge/distortion macroscopic zero threshold to6.4 for actual two spinful rows, compatible balanced canonical or common-µ GC even periodic/AP sides≥200. Weighted derivative contraction A<1, count variance and exact-sector comparison, bounded qubit-isometry bias and free-energy field secant; no identification with equal-time measured MGF. Original8.5 recipe covers charge/spin and remains independently preserved. T6.25/T6 failure controls retained; no neutral pointwise, spin threshold, stiffness, actual Tc or phase conclusion.
