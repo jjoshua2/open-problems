@@ -6034,3 +6034,14 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Molecule/O2-R2.28241_q0_s2_none | -216710694497079/16000000000000 Ha/e | -216710694497079/1000000000000 | MOLECULE-GEOMETRIC-DENSITY | ready, original stronger continuum floor; independent exact replay |
 | Molecule/C2-R2.34804_q0_s0_none | -17680107710387/2000000000000 Ha/e | -53040323131161/500000000000 | MOLECULE-GEOMETRIC-DENSITY | ready, original stronger continuum floor; independent exact replay |
 | Molecule/N2-R2.07927_q0_s0_none | -155128354681011/14000000000000 Ha/e | -155128354681011/1000000000000 | MOLECULE-GEOMETRIC-DENSITY | ready, original stronger continuum floor; independent exact replay |
+
+## Distinct diatomic geometric density transfers (2026-12-25)
+
+[Exact proof, source, replay and independent audit](https://github.com/jjoshua2/open-problems/tree/eb7ac555c1d7f73e864e5f9dda58810652d04266/research/certified-geometric-density-transfer), SHA-256 49732c0ed8e1cf5a52a48de7d5ef7de0b740f4e6d446a4314efaeea0dd2b35c9; audit 38374566b6c6c71cc03d768f4fd5c75675ea5a2babbc2f5d0573da83e20149b1. Same positive f0,f1 geometric kernel and independently audited separable density theorem, q optimized for each actual molecule. B2/Be2/F2/Li2 continuum four distinct actual geometries, exact source and sector; Li2 R=5.051 only, not near duplicate R=5.05086. All 13 selected exact rank certificate replays PASS; gains 10.44847/4.36335/41.06473/2.05064 Ha. Standalone density floor, no combined prior corrections. Relative-angle and same-cone numerical/analytic screens preserved but not selected as proofs. No exact ground or literature-best claim.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/B2-R3.00504_q0_s2_none | -16956045089291/2500000000000 Ha/e | -16956045089291/250000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
+| Molecule/Be2-R4.64873_q0_s0_none | -1578205838523/320000000000 Ha/e | -1578205838523/40000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
+| Molecule/F2-R2.66999_q0_s0_none | -32694006150567/2000000000000 Ha/e | -294246055355103/1000000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
+| Molecule/Li2-R5.051_q0_s0_none | -270060724609/80000000000 Ha/e | -810182173827/40000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
