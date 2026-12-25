@@ -1,0 +1,2 @@
+seed 21 samples 200000 : c7.txt E -0.0690433 +- 0.0000023 var/N 0.00001 spread 2830.348
+seed 22 samples 400000 : open-problems/research/pair-amplitude-14/states/sc14_rs7.txt E -0.0690407 +- 0.0000021 var/N 0.00001 spread 18.157
