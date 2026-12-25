@@ -1,0 +1,6 @@
+cc-pvtz R 2.8 S -1.0686079 T -0.9624719 H4 -2.1403880 miss per triple -0.0009259 converged True 145s
+cc-pvtz R 2.0 S -1.1361717 T -0.8955799 H4 -2.2554559 miss per triple 0.0002650 converged True 126s
+cc-pvtz R 3.6 S -1.0262306 T -0.9872753 H4 -2.0553058 miss per triple -0.0006554 converged True 179s
+cc-pvtz R 2.4 S -1.1004048 T -0.9369176 H4 -2.1990531 miss per triple -0.0007427 converged True 142s
+cc-pvtz R 3.2 S -1.0437855 T -0.9780127 H4 -2.0913617 miss per triple -0.0008517 converged True 165s
+cc-pvtz R 1.6 S -1.1665575 T -0.8286456 H4 -2.2762731 miss per triple 0.0045860 converged True 119s
