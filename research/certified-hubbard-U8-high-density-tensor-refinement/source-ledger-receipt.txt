@@ -1,0 +1,52 @@
+{
+  "source": [
+    {
+      "d": "0.75",
+      "path": "tdl/Hubbard/square_inf_0.75_8.json",
+      "current": "842bc260abd366c5b61f3f45048a05e2c941c725",
+      "pin": "842bc260abd366c5b61f3f45048a05e2c941c725",
+      "live": "842bc260abd366c5b61f3f45048a05e2c941c725",
+      "pinned": "842bc260abd366c5b61f3f45048a05e2c941c725",
+      "pass": true
+    },
+    {
+      "d": "0.8",
+      "path": "tdl/Hubbard/square_inf_0.8_8.json",
+      "current": "b86aa15be6f356d302c54b883ec87c081c963379",
+      "pin": "b86aa15be6f356d302c54b883ec87c081c963379",
+      "live": "b86aa15be6f356d302c54b883ec87c081c963379",
+      "pinned": "b86aa15be6f356d302c54b883ec87c081c963379",
+      "pass": true
+    },
+    {
+      "d": "0.875",
+      "path": "tdl/Hubbard/square_inf_0.875_8.json",
+      "current": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+      "pin": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+      "live": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+      "pinned": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+      "pass": true
+    },
+    {
+      "d": "1",
+      "path": "tdl/Hubbard/square_inf_1_8.json",
+      "current": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+      "pin": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+      "live": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+      "pinned": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+      "pass": true
+    }
+  ],
+  "registry": {
+    "sha": "1461a2fb4b0fdcb43f7b606236712667ef0f55b8",
+    "rows": [
+      "| Hubbard/square_inf_1_8 | −34457917/50000000 = −0.68915834 | −12189/25000 = −0.48756 | 0.20159834 | −0.5247 | eba7ebaa7dc1544d81c780345468d80ea5e79543 |",
+      "| Hubbard/square_inf_0.75_8 | -29527271/25000000 = -1.18109084 | -0.9666 | 842bc260abd366c5b61f3f45048a05e2c941c725 | prior exact U8 weighted gauge transfer |",
+      "| Hubbard/square_inf_0.8_8 | -54604567/50000000 = -1.09209134 | -0.88 | b86aa15be6f356d302c54b883ec87c081c963379 | prior exact U8 weighted gauge transfer |",
+      "| Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -0.773 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 | prior exact U8 weighted gauge transfer |",
+      "| Hubbard/square_inf_0.75_8 | -29527271/25000000 = -1.18109084 | -198703/250000 = -0.794812 | -198703/250000 | 842bc260abd366c5b61f3f45048a05e2c941c725 |",
+      "| Hubbard/square_inf_0.8_8 | -54604567/50000000 = -1.09209134 | -705113/1000000 = -0.705113 | -458351/625000 = -0.7333616 | b86aa15be6f356d302c54b883ec87c081c963379 |",
+      "| Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -580227/1000000 = -0.580227 | -320593/500000 = -0.641186 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 |"
+    ]
+  }
+}
