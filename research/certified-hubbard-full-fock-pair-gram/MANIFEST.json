@@ -1,0 +1,16 @@
+{
+  "format": "square Hubbard full-Fock mixed onsite-bond pair Gram v1",
+  "repo": "jjoshua2/open-problems",
+  "files": {
+    "checker": "3e541efadf773ac125f2046768aff8e51e8c115f",
+    "car": "49c0b1413f6d6d2d2f7920b98dbc6cf2963d4eaa",
+    "rows": "0c1af39e480efa0149bb95e1a43b30ec1776cadd",
+    "source": "9ca1dea706b588a8ce68a16f83257b7c12493480",
+    "readme": "5c7addd6792450599feed1ab0941f190235cc020",
+    "log": "577be776b8543dbdc462294b31df56d950f013db"
+  },
+  "prior_exact_archive_sha256": "09211d0cf5bcd1523685009aa8cbe59d1e453c82cd4b52e47fa82cfc91bd074f",
+  "prior_independent_sha256": "b6a48913533a52d37c70c3aa0f60a6b7f9a93bdde735506bdcd0d794d503511d",
+  "current_TDL_blob": "2f3d4ce10fdf22b4adce46c853ddfce0f8dd0d38",
+  "scope": "22 actual TDL canonical near-ground densities/couplings, 16 positive mixed particle and hole channel lower, six uniform nonwins, 22 strict local pair-hop lower improvements vs current D-only baseline and companion pair difference norms, no phase nor new energy; independent review pending"
+}
