@@ -1,0 +1,30 @@
+{
+  "format": "HEG positive bandlimited ball-count upper and concentration v1",
+  "proof": "26a9dfd81b5ae129f1851f0729985cece1093f62",
+  "files": {
+    "majorant_py": "a216e3a400275ab132d23c87c2f02330480a45d6",
+    "endpoints_py": "72c37c4577953b3f000a221e5275fa7bf2815688",
+    "anchors": "a70f8033431d17aa09cc422c080f9330c92c2ac9",
+    "majorant_rows": "eb61ed2acb6a239e4e215c1070d1b2b44298a5f4",
+    "finite2_wins": "8ae62571bc86b114e09c9b789bdfecf01ddaefdc",
+    "finite3_wins": "124b2de7ff2e2220b9008f146284274100272b37",
+    "tdl2_wins": "3f9e42f3015f5add3654a1317b65c95d40ceb9d6",
+    "tdl3_wins": "a2e9bd149fae6a4209bccfb91cc9e4363b89482e",
+    "source3": "bcb0775340cee9843bcd42fde4eebd94c9820633",
+    "screen": "2f7c8be6c6d9cf07cda197d49cc9b5227a785fca"
+  },
+  "log": "1edaec2423bb31590204c48fc07ba90e328c044e",
+  "previous_minorant": "eced53ba800804603026f87be8ffa998375449f5",
+  "all_screen_sha256": "2c619577a1c510083f72fa59d901127dc49b8c66aa0adbf4054bebf614775958",
+  "scope": {
+    "finite2": 50,
+    "finite2_strict": 299,
+    "finite3_screen": 190,
+    "finite3_strict_ids": 57,
+    "finite3_strict": 107,
+    "tdl2_strict": 1026,
+    "tdl3_strict": 431,
+    "dilute2_strict": 64,
+    "dilute3_strict": 45
+  }
+}
