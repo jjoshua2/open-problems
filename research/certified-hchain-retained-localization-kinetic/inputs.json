@@ -1,0 +1,1329 @@
+{
+  "sources": [
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "live": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_2_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.0000046,\n      \"sigma\": 0.0000018,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.5000023(9) (energy per atom, N = 2)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1145 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 2,
+      "R": 10,
+      "Lbest": "-501051208129/500000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6941"
+    },
+    {
+      "id": "Hchain/chain_4_O_R10_none",
+      "sha": "30002804c8b9b53995407a6ba335e55d616aa67d",
+      "live": "30002804c8b9b53995407a6ba335e55d616aa67d",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 4,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_4_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.9999908,\n      \"sigma\": 0.0000024,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.4999977(6) (energy per atom, N = 4)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1146 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 4,
+      "R": 10,
+      "Lbest": "-517148894033/250000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6951"
+    },
+    {
+      "id": "Hchain/chain_6_O_R10_none",
+      "sha": "17d969960c2c1ba1b46b33ad2ebf593bf2e8839f",
+      "live": "17d969960c2c1ba1b46b33ad2ebf593bf2e8839f",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 6,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 3,\n    \"N_dn\": 3,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_6_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.999946,\n      \"sigma\": 0.000012,\n      \"energy_variance\": null,\n      \"dof\": 6,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499991(2) (energy per atom, N = 6)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1147 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 6,
+      "R": 10,
+      "Lbest": "-3102792626887/1000000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6952"
+    },
+    {
+      "id": "Hchain/chain_8_O_R10_none",
+      "sha": "7ffaede6bbfa1d8156358d31de863141ff68b5db",
+      "live": "7ffaede6bbfa1d8156358d31de863141ff68b5db",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 8,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 4,\n    \"N_dn\": 4,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_8_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -3.99988,\n      \"sigma\": 0.000024,\n      \"energy_variance\": null,\n      \"dof\": 8,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499985(3) (energy per atom, N = 8)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1148 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 8,
+      "R": 10,
+      "Lbest": "-4136989677641/1000000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6953"
+    },
+    {
+      "id": "Hchain/chain_10_O_R10_none",
+      "sha": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+      "live": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 10,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 5,\n    \"N_dn\": 5,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_10_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -4.9998,\n      \"sigma\": 0.00002,\n      \"energy_variance\": null,\n      \"dof\": 10,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499980(2) (energy per atom, N = 10)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1149 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 10,
+      "R": 10,
+      "Lbest": "-1292796682099/250000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6954"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "sha": "77e250eba936ea906cee3f46def79357d632c21e",
+      "live": "77e250eba936ea906cee3f46def79357d632c21e",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_2_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.00000042,\n      \"sigma\": 1e-7,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.50000021(5) (energy per atom, N = 2)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1145 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 2,
+      "R": 15,
+      "Lbest": "-200008300303/200000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6994"
+    },
+    {
+      "id": "Hchain/chain_4_O_R15_none",
+      "sha": "c7457618e1e209a39498844c531898d4677c9acb",
+      "live": "c7457618e1e209a39498844c531898d4677c9acb",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 4,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_4_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.9999964,\n      \"sigma\": 8e-7,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.4999991(2) (energy per atom, N = 4)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1146 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 4,
+      "R": 15,
+      "Lbest": "-1005620773537/500000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6964"
+    },
+    {
+      "id": "Hchain/chain_6_O_R15_none",
+      "sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+      "live": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 6,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 3,\n    \"N_dn\": 3,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_6_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.99994,\n      \"sigma\": 0.000006,\n      \"energy_variance\": null,\n      \"dof\": 6,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499990(1) (energy per atom, N = 6)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1147 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 6,
+      "R": 15,
+      "Lbest": "-1508422465699/500000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6965"
+    },
+    {
+      "id": "Hchain/chain_8_O_R15_none",
+      "sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+      "live": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 8,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 4,\n    \"N_dn\": 4,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_8_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -3.999944,\n      \"sigma\": 0.000016,\n      \"energy_variance\": null,\n      \"dof\": 8,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499993(2) (energy per atom, N = 8)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1148 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 8,
+      "R": 15,
+      "Lbest": "-2011224157861/500000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6966"
+    },
+    {
+      "id": "Hchain/chain_10_O_R15_none",
+      "sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+      "live": "5b539647056ae76104a077a0ef6a506b4a36d745",
+      "raw": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 10,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 5,\n    \"N_dn\": 5,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_10_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -4.99989,\n      \"sigma\": 0.00001,\n      \"energy_variance\": null,\n      \"dof\": 10,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499989(1) (energy per atom, N = 10)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1149 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "error": false,
+      "n": 10,
+      "R": 15,
+      "Lbest": "-1005610340009/200000000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/20f97c700d89c69dcb086bb00aa080599da7ae4d/CERTIFIED_LOWER_BOUNDS.md#L6967"
+    }
+  ],
+  "parents": {
+    "10": {
+      "certificate": {
+        "a": "6",
+        "L": "5",
+        "R": "10",
+        "coeff": [
+          "1",
+          "-533274651/10000000000",
+          "-2397257609/10000000000",
+          "13103462213/10000000000",
+          "-118608455947/10000000000",
+          "113559756479/2000000000",
+          "-1781556513183/10000000000",
+          "711697940177/2000000000",
+          "-902180684367/2000000000",
+          "68449716759/200000000",
+          "-1379202108411/10000000000",
+          "221323248193/10000000000"
+        ],
+        "lambda_lower": "-3173/10000",
+        "outside_lower": "-100543/1244160",
+        "parts": [
+          {
+            "lo": "0",
+            "hi": "2/5",
+            "plus_active": true,
+            "cover": [
+              [
+                "0",
+                "1/10"
+              ],
+              [
+                "1/10",
+                "1/5"
+              ],
+              [
+                "1/5",
+                "2/5"
+              ]
+            ]
+          },
+          {
+            "lo": "2/5",
+            "hi": "1",
+            "plus_active": false,
+            "cover": [
+              [
+                "2/5",
+                "11/20"
+              ],
+              [
+                "11/20",
+                "7/10"
+              ],
+              [
+                "7/10",
+                "17/20"
+              ],
+              [
+                "17/20",
+                "71/80"
+              ],
+              [
+                "71/80",
+                "37/40"
+              ],
+              [
+                "37/40",
+                "1"
+              ]
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "Hchain/chain_4_O_R10_none",
+            "source_sha": "30002804c8b9b53995407a6ba335e55d616aa67d",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 4,
+            "spins": [
+              2,
+              2
+            ],
+            "R": "10",
+            "basis": "none",
+            "lower_total": "-517148894033/250000000000",
+            "lower_per_electron": "-517148894033/1000000000000",
+            "old_lower_total": "-127959/50000",
+            "gain_total": "122646105967/250000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3442",
+            "baseline": {
+              "instance": "Hchain/chain_4_O_R10_none",
+              "physical_lower_exact": "-127959/200000",
+              "storage_total_lower_exact": "-127959/50000",
+              "physical_lower_decimal": "-0.639795",
+              "storage_total_lower_decimal": "-2.55918",
+              "storage_per_physical_factor": "4",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3442",
+              "historical_row_count": "1",
+              "registry_blob_sha": "da4ecc13725717b9d6e8e498c59edeb45f14250c",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3442"
+            }
+          },
+          {
+            "id": "Hchain/chain_6_O_R10_none",
+            "source_sha": "17d969960c2c1ba1b46b33ad2ebf593bf2e8839f",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 6,
+            "spins": [
+              3,
+              3
+            ],
+            "R": "10",
+            "basis": "none",
+            "lower_total": "-3102792626887/1000000000000",
+            "lower_per_electron": "-3102792626887/6000000000000",
+            "old_lower_total": "-383877/100000",
+            "gain_total": "735977373113/1000000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3494",
+            "baseline": {
+              "instance": "Hchain/chain_6_O_R10_none",
+              "physical_lower_exact": "-127959/200000",
+              "storage_total_lower_exact": "-383877/100000",
+              "physical_lower_decimal": "-0.639795",
+              "storage_total_lower_decimal": "-3.83877",
+              "storage_per_physical_factor": "6",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3494",
+              "historical_row_count": "1",
+              "registry_blob_sha": "da4ecc13725717b9d6e8e498c59edeb45f14250c",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3494"
+            }
+          },
+          {
+            "id": "Hchain/chain_8_O_R10_none",
+            "source_sha": "7ffaede6bbfa1d8156358d31de863141ff68b5db",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 8,
+            "spins": [
+              4,
+              4
+            ],
+            "R": "10",
+            "basis": "none",
+            "lower_total": "-4136989677641/1000000000000",
+            "lower_per_electron": "-4136989677641/8000000000000",
+            "old_lower_total": "-127959/25000",
+            "gain_total": "981370322359/1000000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3498",
+            "baseline": {
+              "instance": "Hchain/chain_8_O_R10_none",
+              "physical_lower_exact": "-127959/200000",
+              "storage_total_lower_exact": "-127959/25000",
+              "physical_lower_decimal": "-0.639795",
+              "storage_total_lower_decimal": "-5.11836",
+              "storage_per_physical_factor": "8",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3498",
+              "historical_row_count": "1",
+              "registry_blob_sha": "da4ecc13725717b9d6e8e498c59edeb45f14250c",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3498"
+            }
+          },
+          {
+            "id": "Hchain/chain_10_O_R10_none",
+            "source_sha": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 10,
+            "spins": [
+              5,
+              5
+            ],
+            "R": "10",
+            "basis": "none",
+            "lower_total": "-1292796682099/250000000000",
+            "lower_per_electron": "-1292796682099/2500000000000",
+            "old_lower_total": "-127959/20000",
+            "gain_total": "306690817901/250000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3355",
+            "baseline": {
+              "instance": "Hchain/chain_10_O_R10_none",
+              "physical_lower_exact": "-127959/200000",
+              "storage_total_lower_exact": "-127959/20000",
+              "physical_lower_decimal": "-0.639795",
+              "storage_total_lower_decimal": "-6.39795",
+              "storage_per_physical_factor": "10",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3355",
+              "historical_row_count": "1",
+              "registry_blob_sha": "da4ecc13725717b9d6e8e498c59edeb45f14250c",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/21ad36498ecf7682e50f1cebc4e97a430baa6fad/CERTIFIED_LOWER_BOUNDS.md#L3355"
+            }
+          }
+        ]
+      },
+      "archive_sha256": "c92a501612e7282ae35e5ede3b7b062e833bb8d68bdaf637e959c1e08ac1ecde"
+    },
+    "15": {
+      "certificate": {
+        "a": "17/2",
+        "L": "15/2",
+        "R": "15",
+        "coeff": [
+          "1",
+          "-137702929/10000000000",
+          "-524471737/10000000000",
+          "120054391/5000000000",
+          "-806975009/2000000000",
+          "6727036851/2000000000",
+          "-193677614989/10000000000",
+          "27636874563/400000000",
+          "-312809732129/2000000000",
+          "267924488779/1250000000",
+          "-325841608761/2000000000",
+          "256719150903/5000000000"
+        ],
+        "lambda_lower": "-18083/50000",
+        "outside_lower": "-44854141/965502760",
+        "parts": [
+          {
+            "lo": "0",
+            "hi": "4/15",
+            "plus_active": true,
+            "cover": [
+              [
+                "0",
+                "4/15"
+              ]
+            ]
+          },
+          {
+            "lo": "4/15",
+            "hi": "1",
+            "plus_active": false,
+            "cover": [
+              [
+                "4/15",
+                "19/30"
+              ],
+              [
+                "19/30",
+                "49/60"
+              ],
+              [
+                "49/60",
+                "109/120"
+              ],
+              [
+                "109/120",
+                "149/160"
+              ],
+              [
+                "149/160",
+                "181/192"
+              ],
+              [
+                "181/192",
+                "229/240"
+              ],
+              [
+                "229/240",
+                "1"
+              ]
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "Hchain/chain_2_O_R15_none",
+            "source_sha": "77e250eba936ea906cee3f46def79357d632c21e",
+            "source_current_sha": "77e250eba936ea906cee3f46def79357d632c21e",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 2,
+            "spins": [
+              1,
+              1
+            ],
+            "R": "15",
+            "basis": "none",
+            "lower_total": "-1005638162751/1000000000000",
+            "lower_per_electron": "-1005638162751/2000000000000",
+            "old_lower_total": "-595647/500000",
+            "gain_total": "185655837249/1000000000000",
+            "neutral_binding_upper": "5638162751/1000000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3391",
+            "baseline": {
+              "instance": "Hchain/chain_2_O_R15_none",
+              "physical_lower_exact": "-595647/1000000",
+              "storage_total_lower_exact": "-595647/500000",
+              "physical_lower_decimal": "-0.595647",
+              "storage_total_lower_decimal": "-1.191294",
+              "storage_per_physical_factor": "2",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3391",
+              "historical_row_count": "1",
+              "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3391"
+            }
+          },
+          {
+            "id": "Hchain/chain_4_O_R15_none",
+            "source_sha": "c7457618e1e209a39498844c531898d4677c9acb",
+            "source_current_sha": "c7457618e1e209a39498844c531898d4677c9acb",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 4,
+            "spins": [
+              2,
+              2
+            ],
+            "R": "15",
+            "basis": "none",
+            "lower_total": "-1005620773537/500000000000",
+            "lower_per_electron": "-1005620773537/2000000000000",
+            "old_lower_total": "-595647/250000",
+            "gain_total": "185673226463/500000000000",
+            "neutral_binding_upper": "5620773537/500000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3443",
+            "baseline": {
+              "instance": "Hchain/chain_4_O_R15_none",
+              "physical_lower_exact": "-595647/1000000",
+              "storage_total_lower_exact": "-595647/250000",
+              "physical_lower_decimal": "-0.595647",
+              "storage_total_lower_decimal": "-2.382588",
+              "storage_per_physical_factor": "4",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3443",
+              "historical_row_count": "1",
+              "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3443"
+            }
+          },
+          {
+            "id": "Hchain/chain_6_O_R15_none",
+            "source_sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+            "source_current_sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 6,
+            "spins": [
+              3,
+              3
+            ],
+            "R": "15",
+            "basis": "none",
+            "lower_total": "-1508422465699/500000000000",
+            "lower_per_electron": "-1508422465699/3000000000000",
+            "old_lower_total": "-1786941/500000",
+            "gain_total": "278518534301/500000000000",
+            "neutral_binding_upper": "8422465699/500000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3495",
+            "baseline": {
+              "instance": "Hchain/chain_6_O_R15_none",
+              "physical_lower_exact": "-595647/1000000",
+              "storage_total_lower_exact": "-1786941/500000",
+              "physical_lower_decimal": "-0.595647",
+              "storage_total_lower_decimal": "-3.573882",
+              "storage_per_physical_factor": "6",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3495",
+              "historical_row_count": "1",
+              "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3495"
+            }
+          },
+          {
+            "id": "Hchain/chain_8_O_R15_none",
+            "source_sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+            "source_current_sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 8,
+            "spins": [
+              4,
+              4
+            ],
+            "R": "15",
+            "basis": "none",
+            "lower_total": "-2011224157861/500000000000",
+            "lower_per_electron": "-2011224157861/4000000000000",
+            "old_lower_total": "-595647/125000",
+            "gain_total": "371363842139/500000000000",
+            "neutral_binding_upper": "11224157861/500000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3499",
+            "baseline": {
+              "instance": "Hchain/chain_8_O_R15_none",
+              "physical_lower_exact": "-595647/1000000",
+              "storage_total_lower_exact": "-595647/125000",
+              "physical_lower_decimal": "-0.595647",
+              "storage_total_lower_decimal": "-4.765176",
+              "storage_per_physical_factor": "8",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3499",
+              "historical_row_count": "1",
+              "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3499"
+            }
+          },
+          {
+            "id": "Hchain/chain_10_O_R15_none",
+            "source_sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+            "source_current_sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+            "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+            "N": 10,
+            "spins": [
+              5,
+              5
+            ],
+            "R": "15",
+            "basis": "none",
+            "lower_total": "-1005610340009/200000000000",
+            "lower_per_electron": "-1005610340009/2000000000000",
+            "old_lower_total": "-595647/100000",
+            "gain_total": "185683659991/200000000000",
+            "neutral_binding_upper": "5610340009/200000000000",
+            "prior_proof": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3356",
+            "baseline": {
+              "instance": "Hchain/chain_10_O_R15_none",
+              "physical_lower_exact": "-595647/1000000",
+              "storage_total_lower_exact": "-595647/100000",
+              "physical_lower_decimal": "-0.595647",
+              "storage_total_lower_decimal": "-5.95647",
+              "storage_per_physical_factor": "10",
+              "proof_key": "HC-CONTINUUM-SMEAR",
+              "status_attribution": "ready, continuum lower and subspace transfer",
+              "source_section": "Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)",
+              "registry_line": "3356",
+              "historical_row_count": "1",
+              "registry_blob_sha": "d42ed95c7f087e2929b85d0795783ac098b9ab37",
+              "source_url": "https://github.com/jjoshua2/open-problems/blob/5649086f0b6563c282e64eb76af36abb0aa439c9/CERTIFIED_LOWER_BOUNDS.md#L3356"
+            }
+          }
+        ]
+      },
+      "archive_sha256": "ee57fa73203b8f72641b74d1478183b5a315f46ae9f38c99149bab6e6447d46d"
+    }
+  },
+  "upper_total": {
+    "4,10": "-2.00001949551",
+    "6,10": "-3.00003262698",
+    "8,10": "-4.00004009076",
+    "10,10": "-5.00005156548",
+    "4,15": "-2.00000123213",
+    "6,15": "-3.00000210137",
+    "2,15": "-1.000000526696717"
+  },
+  "refs": {
+    "R10": "b16aee17bacf6ef9d309012a1986f6a58e6c7b80/research/certified-hchain-disjoint-cusp-r10",
+    "R15": "42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-hchain-disjoint-cusp-r15",
+    "H2universal": "42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-h2-universal-dispersion",
+    "H6R15": "42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-hchain-dispersion6-r15"
+  },
+  "auxiliary": [
+    {
+      "R": "8",
+      "L": "4",
+      "a": "4.8",
+      "coeff": [
+        "10000000000/10000000000",
+        "-1426368361/10000000000",
+        "-2917456350/10000000000",
+        "-1821770363/10000000000",
+        "-14676331467/10000000000",
+        "63163199567/10000000000",
+        "-254748509822/10000000000",
+        "629543359439/10000000000",
+        "-1004343935108/10000000000",
+        "993629359982/10000000000",
+        "-533535113969/10000000000",
+        "117133566452/10000000000"
+      ],
+      "lambda_lower": "-0.304098",
+      "parts": [
+        {
+          "lo": "0",
+          "hi": "2/5",
+          "plus_active": true,
+          "cover": [
+            [
+              "0",
+              "2/5"
+            ]
+          ]
+        },
+        {
+          "lo": "2/5",
+          "hi": "1",
+          "plus_active": false,
+          "cover": [
+            [
+              "2/5",
+              "7/10"
+            ],
+            [
+              "7/10",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "outside_lower": "-100543/995328",
+      "rows": []
+    },
+    {
+      "R": "12",
+      "L": "6",
+      "a": "6.96",
+      "coeff": [
+        "10000000000/10000000000",
+        "-265581462/10000000000",
+        "-530737001/10000000000",
+        "-7617063785/10000000000",
+        "84424271070/10000000000",
+        "-564216230364/10000000000",
+        "2257408079428/10000000000",
+        "-5737611263350/10000000000",
+        "9207272204337/10000000000",
+        "-9028499512719/10000000000",
+        "4884015705757/10000000000",
+        "-1104379871911/10000000000"
+      ],
+      "lambda_lower": "-0.334438",
+      "parts": [
+        {
+          "lo": "0",
+          "hi": "8/25",
+          "plus_active": true,
+          "cover": [
+            [
+              "0",
+              "8/25"
+            ]
+          ]
+        },
+        {
+          "lo": "8/25",
+          "hi": "1",
+          "plus_active": false,
+          "cover": [
+            [
+              "8/25",
+              "33/50"
+            ],
+            [
+              "33/50",
+              "83/100"
+            ],
+            [
+              "83/100",
+              "183/200"
+            ],
+            [
+              "183/200",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "outside_lower": "-3527847703/57103038816",
+      "rows": []
+    },
+    {
+      "R": "14",
+      "L": "7",
+      "a": "8.12",
+      "coeff": [
+        "10000000000/10000000000",
+        "-161956368/10000000000",
+        "-484158290/10000000000",
+        "-2476773760/10000000000",
+        "29784771954/10000000000",
+        "-209395138992/10000000000",
+        "862677622496/10000000000",
+        "-2210953606784/10000000000",
+        "3469126783433/10000000000",
+        "-3189028466851/10000000000",
+        "1503018184375/10000000000",
+        "-262107261213/10000000000"
+      ],
+      "lambda_lower": "-0.355876",
+      "parts": [
+        {
+          "lo": "0",
+          "hi": "8/25",
+          "plus_active": true,
+          "cover": [
+            [
+              "0",
+              "8/25"
+            ]
+          ]
+        },
+        {
+          "lo": "8/25",
+          "hi": "1",
+          "plus_active": false,
+          "cover": [
+            [
+              "8/25",
+              "33/50"
+            ],
+            [
+              "33/50",
+              "83/100"
+            ],
+            [
+              "83/100",
+              "183/200"
+            ],
+            [
+              "183/200",
+              "749/800"
+            ],
+            [
+              "749/800",
+              "383/400"
+            ],
+            [
+              "383/400",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "outside_lower": "-3527847703/66620211952",
+      "rows": []
+    },
+    {
+      "R": "16",
+      "L": "8",
+      "a": "9.28",
+      "coeff": [
+        "10000000000/10000000000",
+        "-113938385/10000000000",
+        "-566376499/10000000000",
+        "2190114943/10000000000",
+        "-25524027434/10000000000",
+        "180469430659/10000000000",
+        "-825073027387/10000000000",
+        "2442494677942/10000000000",
+        "-4660512724405/10000000000",
+        "5494531008271/10000000000",
+        "-3631162148936/10000000000",
+        "1013267011231/10000000000"
+      ],
+      "lambda_lower": "-0.373037",
+      "parts": [
+        {
+          "lo": "0",
+          "hi": "8/25",
+          "plus_active": true,
+          "cover": [
+            [
+              "0",
+              "8/25"
+            ]
+          ]
+        },
+        {
+          "lo": "8/25",
+          "hi": "1",
+          "plus_active": false,
+          "cover": [
+            [
+              "8/25",
+              "33/50"
+            ],
+            [
+              "33/50",
+              "83/100"
+            ],
+            [
+              "83/100",
+              "183/200"
+            ],
+            [
+              "183/200",
+              "749/800"
+            ],
+            [
+              "749/800",
+              "383/400"
+            ],
+            [
+              "383/400",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "outside_lower": "-3527847703/76137385088",
+      "rows": []
+    }
+  ],
+  "screen": [
+    {
+      "R": 8,
+      "a": 4.4,
+      "lam": -0.2821533229180262,
+      "raw": -0.5548805956452989,
+      "coeff": [
+        1,
+        -0.14610027228623138,
+        -0.2976258503645416,
+        -0.1936404918733714,
+        -1.3290379919204849,
+        5.548178122000607,
+        -22.798888123104767,
+        57.11136680062333,
+        -92.34330405662284,
+        92.55658142818568,
+        -50.21595896589898,
+        11.10842940126158
+      ],
+      "success": true
+    },
+    {
+      "R": 8,
+      "a": 4.64,
+      "lam": -0.29553067568014596,
+      "raw": -0.5541513653353184,
+      "coeff": [
+        1,
+        -0.14362955077408016,
+        -0.29300741417373954,
+        -0.19085910654918953,
+        -1.386951402155284,
+        5.915003273603119,
+        -24.23047077323909,
+        60.495698284518454,
+        -97.3004798596441,
+        96.88952467409197,
+        -52.26538516062583,
+        11.510557034947775
+      ],
+      "success": true
+    },
+    {
+      "R": 8,
+      "a": 4.8,
+      "lam": -0.3040479874897084,
+      "raw": -0.5540479874897084,
+      "coeff": [
+        1,
+        -0.142636836092281,
+        -0.29174563502878126,
+        -0.18217703629360965,
+        -1.4676331467013721,
+        6.316319956653235,
+        -25.47485098215087,
+        62.95433594388399,
+        -100.43439351076178,
+        99.36293599819399,
+        -53.35351139690527,
+        11.713356645202769
+      ],
+      "success": true
+    },
+    {
+      "R": 9,
+      "a": 4.95,
+      "lam": -0.2883654303864317,
+      "raw": -0.5307896728106741,
+      "coeff": [
+        1,
+        -0.0889471811934732,
+        -0.31310554396640167,
+        1.290518257119476,
+        -12.160466799033383,
+        57.50271602296526,
+        -182.3647512932617,
+        375.25193586080604,
+        -501.2323886591489,
+        414.30417170704743,
+        -189.65049499551733,
+        36.4608126241831
+      ],
+      "success": true
+    },
+    {
+      "R": 9,
+      "a": 5.22,
+      "lam": -0.3004122530356261,
+      "raw": -0.5302973105068904,
+      "coeff": [
+        1,
+        -0.08686877222811669,
+        -0.3112320465011702,
+        1.3246707027288007,
+        -12.445578150681236,
+        58.88817417685196,
+        -186.65120617257028,
+        383.752461646219,
+        -511.93248979231765,
+        422.4613554262083,
+        -193.05237214513633,
+        37.053085127426854
+      ],
+      "success": true
+    },
+    {
+      "R": 9,
+      "a": 5.3999999999999995,
+      "lam": -0.30804578402241595,
+      "raw": -0.5302680062446382,
+      "coeff": [
+        1,
+        -0.08601845598409075,
+        -0.31150300417348353,
+        1.3512951674066371,
+        -12.655027828126766,
+        59.85915247366363,
+        -189.48513450215063,
+        389.0679092330629,
+        -518.3161785068261,
+        427.1630301867146,
+        -194.9715463290332,
+        37.384021565446666
+      ],
+      "success": true
+    },
+    {
+      "R": 13,
+      "a": 7.15,
+      "lam": -0.337069041346137,
+      "raw": -0.5049012091783048,
+      "coeff": [
+        1,
+        -0.021111754629642963,
+        -0.04692326620403098,
+        -0.6292884977780071,
+        7.437558277926087,
+        -50.93507145090237,
+        208.2536926798757,
+        -535.9738340362467,
+        863.5344537843746,
+        -841.4448588950727,
+        446.7442909266593,
+        -97.91890776800193
+      ],
+      "success": true
+    },
+    {
+      "R": 13,
+      "a": 7.539999999999999,
+      "lam": -0.34565469563006246,
+      "raw": -0.5048058892640147,
+      "coeff": [
+        1,
+        -0.02017966337749362,
+        -0.04391118267088978,
+        -0.6311531427968005,
+        7.429403488799501,
+        -50.84880996315181,
+        207.84261745344702,
+        -534.8601426972737,
+        861.6529220476674,
+        -839.4065447605574,
+        445.4410639237645,
+        -97.55526550385039
+      ],
+      "success": true
+    },
+    {
+      "R": 13,
+      "a": 7.8,
+      "lam": -0.3510365824391514,
+      "raw": -0.5048827362853052,
+      "coeff": [
+        1,
+        -0.019815359750923453,
+        -0.04267752676862113,
+        -0.6338666612841877,
+        7.448345241707116,
+        -50.96709136286137,
+        208.31808055438717,
+        -536.0237875233506,
+        863.3468408040198,
+        -840.7962863016648,
+        446.00442543126655,
+        -97.6341672957
+      ],
+      "success": true
+    },
+    {
+      "R": 14,
+      "a": 7.700000000000001,
+      "lam": -0.34782730108159965,
+      "raw": -0.5036714569257554,
+      "coeff": [
+        1,
+        -0.017006647177216953,
+        -0.05084967136948193,
+        -0.2571348788200223,
+        3.1275814792318606,
+        -21.99589077918683,
+        90.70867960203515,
+        -232.6648846660621,
+        365.7652504439351,
+        -337.5896104352054,
+        160.58475707673915,
+        -28.6108915241201
+      ],
+      "success": true
+    },
+    {
+      "R": 14,
+      "a": 8.12,
+      "lam": -0.3558256402388499,
+      "raw": -0.503608891470377,
+      "coeff": [
+        1,
+        -0.016195636762019933,
+        -0.04841582902573982,
+        -0.24767737602883422,
+        2.978477195423487,
+        -20.93951389916652,
+        86.26776224960173,
+        -221.0953606783665,
+        346.9126783433375,
+        -318.90284668513374,
+        150.30181843748068,
+        -26.210726121360032
+      ],
+      "success": true
+    },
+    {
+      "R": 14,
+      "a": 8.4,
+      "lam": -0.36083322002568013,
+      "raw": -0.503690362882823,
+      "coeff": [
+        1,
+        -0.01587852930134952,
+        -0.047468490035362576,
+        -0.24432399568651386,
+        2.923627368070483,
+        -20.56618056743948,
+        84.77893003385886,
+        -217.3830636260525,
+        341.05143077005914,
+        -313.2049971308681,
+        147.19356446969778,
+        -25.485640302303054
+      ],
+      "success": true
+    },
+    {
+      "R": 11,
+      "a": 6.050000000000001,
+      "lam": -0.3122854360776838,
+      "raw": -0.5106325435157003,
+      "coeff": [
+        1,
+        -0.03885917441458909,
+        -0.1026776812693665,
+        -0.20113561219767062,
+        1.5675531663621847,
+        -13.072146949568946,
+        57.76304496566456,
+        -165.4232055835795,
+        296.549598956336,
+        -325.407411879079,
+        196.21970450313546,
+        -48.85446471138908
+      ],
+      "success": true
+    },
+    {
+      "R": 11,
+      "a": 6.38,
+      "lam": -0.32232964856064633,
+      "raw": -0.5104174228553172,
+      "coeff": [
+        1,
+        -0.037551360369764045,
+        -0.09889224991770562,
+        -0.20913547504628682,
+        1.637316142803769,
+        -13.522374981627252,
+        59.599271525470385,
+        -170.23769205345548,
+        304.5591920488765,
+        -333.4659119823949,
+        200.62652203670493,
+        -49.85074365104437
+      ],
+      "success": true
+    },
+    {
+      "R": 11,
+      "a": 6.6,
+      "lam": -0.32864989837553155,
+      "raw": -0.5104680801937134,
+      "coeff": [
+        1,
+        -0.03703979655846915,
+        -0.09735405928338758,
+        -0.21437363837507406,
+        1.689471260726208,
+        -13.87432437854298,
+        61.068375203978405,
+        -174.03418806500707,
+        310.62224192011195,
+        -339.26413866398514,
+        203.64870770020178,
+        -50.50737748326635
+      ],
+      "success": true
+    },
+    {
+      "R": 12,
+      "a": 6.6000000000000005,
+      "lam": -0.325125699024469,
+      "raw": -0.5069438808426507,
+      "coeff": [
+        1,
+        -0.027648704894273363,
+        -0.056605329432895646,
+        -0.7523695461993234,
+        8.363843535587264,
+        -55.94838897884827,
+        223.94548512936126,
+        -569.3691835744686,
+        913.8916251254245,
+        -896.4257207062944,
+        485.13485858819405,
+        -109.75589553842956
+      ],
+      "success": true
+    },
+    {
+      "R": 12,
+      "a": 6.959999999999999,
+      "lam": -0.33438720763310736,
+      "raw": -0.5068010007365557,
+      "coeff": [
+        1,
+        -0.02655814617983739,
+        -0.05307370013130974,
+        -0.7617063785340359,
+        8.442427106951186,
+        -56.421623036367265,
+        225.74080794275437,
+        -573.7611263349868,
+        920.7272204336927,
+        -902.8499512718962,
+        488.4015705757283,
+        -110.4379871910311
+      ],
+      "success": true
+    },
+    {
+      "R": 12,
+      "a": 7.199999999999999,
+      "lam": -0.34020207761293775,
+      "raw": -0.5068687442796045,
+      "coeff": [
+        1,
+        -0.026131812966611302,
+        -0.0516712936558843,
+        -0.7664225362111337,
+        8.484939739307272,
+        -56.6947096634355,
+        226.84448076177694,
+        -576.5446100846443,
+        925.0724484540274,
+        -906.8952711610848,
+        490.4389882468462,
+        -110.86204064995944
+      ],
+      "success": true
+    },
+    {
+      "R": 16,
+      "a": 8.8,
+      "lam": -0.36595541675037024,
+      "raw": -0.5023190531140066,
+      "coeff": [
+        1,
+        -0.012045500957434544,
+        -0.05842081646176678,
+        0.20640535788136294,
+        -2.396491434077575,
+        17.043907135875685,
+        -78.50570347129201,
+        234.11172597888185,
+        -449.7242950071204,
+        533.2877321484486,
+        -354.1840860435462,
+        99.23127165236748
+      ],
+      "success": true
+    },
+    {
+      "R": 16,
+      "a": 9.28,
+      "lam": -0.37298696264348186,
+      "raw": -0.502297307471068,
+      "coeff": [
+        1,
+        -0.011393838472912964,
+        -0.056637649945895596,
+        0.21901149431619427,
+        -2.552402743446706,
+        18.04694306592893,
+        -82.50730273870124,
+        244.24946779421884,
+        -466.05127244047185,
+        549.4531008270909,
+        -363.1162148936491,
+        101.32670112313274
+      ],
+      "success": true
+    },
+    {
+      "R": 16,
+      "a": 9.6,
+      "lam": -0.37738137978337216,
+      "raw": -0.5023813797833722,
+      "coeff": [
+        1,
+        -0.01114560041744265,
+        -0.05561176897528841,
+        0.2172719277625652,
+        -2.545902047240851,
+        18.020028731681407,
+        -82.44645114862749,
+        244.26946207951664,
+        -466.47753423208246,
+        550.3481575517283,
+        -363.88857231314364,
+        101.57029681979822
+      ],
+      "success": true
+    },
+    {
+      "R": 17,
+      "a": 9.350000000000001,
+      "lam": -0.37357418682456967,
+      "raw": -0.5019164328138744,
+      "coeff": [
+        1,
+        -0.010425519191917264,
+        -0.06027443980675662,
+        0.31485403486310126,
+        -3.5995056403275214,
+        25.327615391384768,
+        -114.37444802703601,
+        334.07324813904256,
+        -626.4647385565374,
+        723.4314196722679,
+        -466.06946881922215,
+        126.43172376456378
+      ],
+      "success": true
+    },
+    {
+      "R": 17,
+      "a": 9.86,
+      "lam": -0.3802037754091194,
+      "raw": -0.5019076293644946,
+      "coeff": [
+        1,
+        -0.009850463129106804,
+        -0.05814115739332715,
+        0.3184444492351357,
+        -3.6605192189522526,
+        25.735730498252394,
+        -116.01689911005087,
+        338.1789236369748,
+        -632.9246950285683,
+        729.6647832390125,
+        -469.42318381559005,
+        127.19540697020848
+      ],
+      "success": true
+    },
+    {
+      "R": 17,
+      "a": 10.2,
+      "lam": -0.3843442040014904,
+      "raw": -0.5019912628250198,
+      "coeff": [
+        1,
+        -0.009629122442035088,
+        -0.05709724616790279,
+        0.31540929143685137,
+        -3.6387166143152143,
+        25.60168971925765,
+        -115.48223293942988,
+        336.8490065270412,
+        -630.8974151980053,
+        727.8306552378434,
+        -468.5172690219622,
+        127.00559936674318
+      ],
+      "success": true
+    }
+  ]
+}

@@ -1,0 +1,1104 @@
+{
+  "parent": {
+    "10": {
+      "R": "10",
+      "L": "5",
+      "a": "6",
+      "lam": "-3173/10000",
+      "outside": "-100543/1244160",
+      "exterior_gap": "36778621/155520000",
+      "W": "1",
+      "checks": 9,
+      "bernstein_min": "11546080527627309696516273941362632803330329017071/1708081385472000000000000000000000000000000000000000000"
+    },
+    "15": {
+      "R": "15",
+      "L": "15/2",
+      "a": "17/2",
+      "lam": "-18083/50000",
+      "outside": "-44854141/965502760",
+      "exterior_gap": "380411983977/1206878450000",
+      "W": "1",
+      "checks": 8,
+      "bernstein_min": "107091823166136276728243574276976693028728362525506178536610535264513902455551/2695043508320029281414359625042474397983320309760000000000000000000000000000000000"
+    }
+  },
+  "auxiliary": [
+    {
+      "R": "8",
+      "L": "4",
+      "a": "24/5",
+      "lam": "-152049/500000",
+      "outside": "-100543/995328",
+      "exterior_gap": "3158347721/15552000000",
+      "W": "1",
+      "checks": 3,
+      "bernstein_min": "19884938071183009184111/230546250000000000000000000"
+    },
+    {
+      "R": "12",
+      "L": "6",
+      "a": "174/25",
+      "lam": "-167219/500000",
+      "outside": "-3527847703/57103038816",
+      "exterior_gap": "121637331191761/446117490750000",
+      "W": "1",
+      "checks": 5,
+      "bernstein_min": "43427211576068106241940599559024809859345858018274388443430217237203/196757519679445401600000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "R": "14",
+      "L": "7",
+      "a": "203/25",
+      "lam": "-88969/250000",
+      "outside": "-3527847703/66620211952",
+      "exterior_gap": "39415403995371/130117601468750",
+      "W": "1",
+      "checks": 7,
+      "bernstein_min": "46887512170526813676434454282838292614217488132995660739711880270165397583702322380502560147811/155459139001876025302417720475648000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "R": "16",
+      "L": "8",
+      "a": "232/25",
+      "lam": "-373037/1000000",
+      "outside": "-3527847703/76137385088",
+      "exterior_gap": "388659594032379/1189646642000000",
+      "W": "1",
+      "checks": 7,
+      "bernstein_min": "155870658394267328556122484861006315176628805800071966901949011482970295983497483167352898603/852237378672393870953861349376000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "rows": [
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "R": "10",
+      "N": 2,
+      "cusp_floor": "-30163061/29160000",
+      "active_energy_floor": "-501051208129/500000000000",
+      "upper": "-50000599757/50000300000",
+      "compact_product_U": "-9803539784336715046167/9913385504621629140701",
+      "compact_b": "4",
+      "compact_norm_lower": "9913385504621629140701/40000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "17196265137/1000000000000",
+      "outside_fraction": "2272348617/31250000000",
+      "inside_fraction": "28977651383/31250000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "21437175771/1000000000000",
+          "per_unordered_pair": "42874351541/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "21437175771/1000000000000",
+          "prob_any_ball_ge2": "42874351541/1000000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "55812796259/1000000000000",
+          "per_unordered_pair": "111625592517/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "55812796259/1000000000000",
+          "prob_any_ball_ge2": "111625592517/1000000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "114418294347/1000000000000",
+          "per_unordered_pair": "228836588693/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "114418294347/1000000000000",
+          "prob_any_ball_ge2": "228836588693/1000000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "220705585997/1000000000000",
+          "per_unordered_pair": "441411171993/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "220705585997/1000000000000",
+          "prob_any_ball_ge2": "441411171993/1000000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "106929972007/250000000000",
+          "per_unordered_pair": "171087955211/200000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "106929972007/250000000000",
+          "prob_any_ball_ge2": "171087955211/200000000000"
+        },
+        {
+          "distance": 6,
+          "per_electron": "1/2",
+          "per_unordered_pair": "1",
+          "fraction_nuclear_balls_radius_half_with_ge2": "1/2",
+          "prob_any_ball_ge2": "1"
+        }
+      ],
+      "uniform_gram_floor": "34757/583200",
+      "finite_gram_floor": "501007373/5000000000",
+      "coarse_charge_variance_per_nucleus": "17161688693/50000000000",
+      "coarse_charge_variance_uniform": "115416886701/200000000000",
+      "charge_modes_squared": {
+        "uniform": "4588752427/40000000000",
+        "alternating": "171616886891/500000000000",
+        "left_minus_right": "171616886891/500000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "854569688513/1000000000000",
+        "4": "558588828007/1000000000000"
+      },
+      "kinetic_prior": [
+        "17197143647/1000000000000",
+        "17566212423/25000000000"
+      ],
+      "kinetic_per_electron": [
+        "227301339453/1000000000000",
+        "40564018093/62500000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_2_O_R15_none",
+          "3/2",
+          "300035554503608181/200001200000000000",
+          "upper"
+        ],
+        [
+          "auxiliary R=8",
+          "4/5",
+          "207129588347167/455627733750000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "6/5",
+          "482571374514424769517/371766806212453750000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_4_O_R10_none",
+      "R": "10",
+      "N": 4,
+      "cusp_floor": "-20106749/9720000",
+      "active_energy_floor": "-517148894033/250000000000",
+      "upper": "-200001949551/100000000000",
+      "compact_product_U": "-19607079568673430092334/9913385504621629140701",
+      "compact_b": "4",
+      "compact_norm_lower": "9913385504621629140701/40000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "4286005039/250000000000",
+      "outside_fraction": "72494235567/1000000000000",
+      "inside_fraction": "927505764433/1000000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "2137204623/100000000000",
+          "per_unordered_pair": "712401541/50000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "2137204623/100000000000",
+          "prob_any_ball_ge2": "85488184919/1000000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "55643228131/1000000000000",
+          "per_unordered_pair": "37095485421/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "55643228131/1000000000000",
+          "prob_any_ball_ge2": "222572912521/1000000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "114070673419/1000000000000",
+          "per_unordered_pair": "76047115613/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "114070673419/1000000000000",
+          "prob_any_ball_ge2": "114070673419/250000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "110017523709/500000000000",
+          "per_unordered_pair": "36672507903/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "110017523709/500000000000",
+          "prob_any_ball_ge2": "88014018967/100000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "213210203581/500000000000",
+          "per_unordered_pair": "142140135721/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "213210203581/500000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 6,
+          "per_electron": "433112088137/500000000000",
+          "per_unordered_pair": "577482784183/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "433112088137/500000000000",
+          "prob_any_ball_ge2": "1"
+        }
+      ],
+      "uniform_gram_floor": "34757/583200",
+      "finite_gram_floor": "183912647/2500000000",
+      "coarse_charge_variance_per_nucleus": "466091387273/1000000000000",
+      "coarse_charge_variance_uniform": "575331159459/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "84265201161/1000000000000",
+        "alternating": "17672379293/40000000000",
+        "left_minus_right": "40332318333/200000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "142004611547/200000000000",
+        "4": "11985981033/100000000000"
+      },
+      "kinetic_prior": [
+        "17205338861/1000000000000",
+        "70231432099/100000000000"
+      ],
+      "kinetic_per_electron": [
+        "113755159689/500000000000",
+        "648867713763/1000000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_4_O_R15_none",
+          "3/2",
+          "3050528475303/1000000000000",
+          "upper"
+        ],
+        [
+          "auxiliary R=8",
+          "4/5",
+          "5528500760893/6075000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "6/5",
+          "77192329677980283387/29741166050000000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_6_O_R10_none",
+      "R": "10",
+      "N": 6,
+      "cusp_floor": "-90477433/29160000",
+      "active_energy_floor": "-3102792626887/1000000000000",
+      "upper": "-150001631349/50000000000",
+      "compact_product_U": "-29410619353010145138501/9913385504621629140701",
+      "compact_b": "4",
+      "compact_norm_lower": "9913385504621629140701/40000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "4281666663/250000000000",
+      "outside_fraction": "36210427759/500000000000",
+      "inside_fraction": "463789572241/500000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "21350413037/1000000000000",
+          "per_unordered_pair": "1708033043/200000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "21350413037/1000000000000",
+          "prob_any_ball_ge2": "6405123911/50000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "55586904993/1000000000000",
+          "per_unordered_pair": "11117380999/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "55586904993/1000000000000",
+          "prob_any_ball_ge2": "333521429957/1000000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "113955208907/1000000000000",
+          "per_unordered_pair": "45582083563/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "113955208907/1000000000000",
+          "prob_any_ball_ge2": "683731253437/1000000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "219812323743/1000000000000",
+          "per_unordered_pair": "43962464749/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "219812323743/1000000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 5,
+          "per_electron": "13312149259/31250000000",
+          "per_unordered_pair": "34079102103/200000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "13312149259/31250000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 6,
+          "per_electron": "865347367631/1000000000000",
+          "per_unordered_pair": "346138947053/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "865347367631/1000000000000",
+          "prob_any_ball_ge2": "1"
+        }
+      ],
+      "uniform_gram_floor": "34757/583200",
+      "finite_gram_floor": "674480999/10000000000",
+      "coarse_charge_variance_per_nucleus": "101569453707/200000000000",
+      "coarse_charge_variance_uniform": "574748798279/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "71855812351/1000000000000",
+        "alternating": "11962776553/25000000000",
+        "left_minus_right": "81126243621/500000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "35342179181/62500000000",
+        "4": "0"
+      },
+      "kinetic_prior": [
+        "3441612277/200000000000",
+        "702203227303/1000000000000"
+      ],
+      "kinetic_per_electron": [
+        "45515946679/200000000000",
+        "648815890791/1000000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_6_O_R15_none",
+          "3/2",
+          "4575704310351/1000000000000",
+          "upper"
+        ],
+        [
+          "auxiliary R=8",
+          "4/5",
+          "12442921923421/9112500000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "6/5",
+          "57889623431596169913/14870583025000000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_8_O_R10_none",
+      "R": "10",
+      "N": 8,
+      "cusp_floor": "-120634619/29160000",
+      "active_energy_floor": "-4136989677641/1000000000000",
+      "upper": "-100001002269/25000000000",
+      "compact_product_U": "-39214159137346860184668/9913385504621629140701",
+      "compact_b": "4",
+      "compact_norm_lower": "9913385504621629140701/40000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "17118698361/1000000000000",
+      "outside_fraction": "72387161253/1000000000000",
+      "inside_fraction": "927612838747/1000000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "21340479621/1000000000000",
+          "per_unordered_pair": "1524319973/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "21340479621/1000000000000",
+          "prob_any_ball_ge2": "85361918483/500000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "55561042831/1000000000000",
+          "per_unordered_pair": "7937291833/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "55561042831/1000000000000",
+          "prob_any_ball_ge2": "111122085661/250000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "56951095259/500000000000",
+          "per_unordered_pair": "16271741503/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "56951095259/500000000000",
+          "prob_any_ball_ge2": "56951095259/62500000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "219710054657/1000000000000",
+          "per_unordered_pair": "62774301331/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "219710054657/1000000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 5,
+          "per_electron": "425790582291/1000000000000",
+          "per_unordered_pair": "30413613021/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "425790582291/1000000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 6,
+          "per_electron": "432472379623/500000000000",
+          "per_unordered_pair": "247127074071/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "432472379623/500000000000",
+          "prob_any_ball_ge2": "1"
+        }
+      ],
+      "uniform_gram_floor": "34757/583200",
+      "finite_gram_floor": "130206651/2000000000",
+      "coarse_charge_variance_per_nucleus": "525893208331/1000000000000",
+      "coarse_charge_variance_uniform": "574481392733/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "1012217421/15625000000",
+        "alternating": "497110599513/1000000000000",
+        "left_minus_right": "138607301937/1000000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "210451354991/500000000000",
+        "4": "0"
+      },
+      "kinetic_prior": [
+        "4302327893/250000000000",
+        "702152199977/1000000000000"
+      ],
+      "kinetic_per_electron": [
+        "227611606559/1000000000000",
+        "81099278759/125000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_8_O_R15_none",
+          "3/2",
+          "6100897148469/1000000000000",
+          "upper"
+        ],
+        [
+          "auxiliary R=8",
+          "4/5",
+          "8296443059101/4556250000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "6/5",
+          "38591793857665213953/7435291512500000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_10_O_R10_none",
+      "R": "10",
+      "N": 10,
+      "cusp_floor": "-3350929/648000",
+      "active_energy_floor": "-1292796682099/250000000000",
+      "upper": "-125001289137/25000000000",
+      "compact_product_U": "-49017698921683575230835/9913385504621629140701",
+      "compact_b": "4",
+      "compact_norm_lower": "9913385504621629140701/40000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "4278379073/250000000000",
+      "outside_fraction": "1447304973/20000000000",
+      "inside_fraction": "18552695027/20000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "21334019561/1000000000000",
+          "per_unordered_pair": "1185223309/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "21334019561/1000000000000",
+          "prob_any_ball_ge2": "106670097801/500000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "55544223729/1000000000000",
+          "per_unordered_pair": "12343160829/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "55544223729/1000000000000",
+          "prob_any_ball_ge2": "111088447457/200000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "56933855369/500000000000",
+          "per_unordered_pair": "632598393/25000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "56933855369/500000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 4,
+          "per_electron": "109821772681/500000000000",
+          "per_unordered_pair": "48809676747/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "109821772681/500000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 5,
+          "per_electron": "106415422387/250000000000",
+          "per_unordered_pair": "94591486567/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "106415422387/250000000000",
+          "prob_any_ball_ge2": "1"
+        },
+        {
+          "distance": 6,
+          "per_electron": "864682928413/1000000000000",
+          "per_unordered_pair": "19215176187/100000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "864682928413/1000000000000",
+          "prob_any_ball_ge2": "1"
+        }
+      ],
+      "uniform_gram_floor": "34757/583200",
+      "finite_gram_floor": "639612527/10000000000",
+      "coarse_charge_variance_per_nucleus": "133780340199/250000000000",
+      "coarse_charge_variance_uniform": "574307489209/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "60073133421/1000000000000",
+        "alternating": "127076631717/250000000000",
+        "left_minus_right": "24717922433/200000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "276347513503/1000000000000",
+        "4": "0"
+      },
+      "kinetic_prior": [
+        "8605062319/500000000000",
+        "702119009679/1000000000000"
+      ],
+      "kinetic_per_electron": [
+        "227632334833/1000000000000",
+        "648778827077/1000000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_10_O_R15_none",
+          "3/2",
+          "610086236301/80000000000",
+          "upper"
+        ],
+        [
+          "auxiliary R=8",
+          "4/5",
+          "1152388695097/506250000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "6/5",
+          "48238597064483508069/7435291512500000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "R": "15",
+      "N": 2,
+      "cusp_floor": "-1820524540681/1810317675000",
+      "active_energy_floor": "-200008300303/200000000000",
+      "upper": "-1000000526696717/1000000000000000",
+      "compact_product_U": "-20243888376730699370742637/20247593238359562225605787",
+      "compact_b": "33/5",
+      "compact_norm_lower": "2249732582039951358400643/9000000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "2818818027/1000000000000",
+      "outside_fraction": "8942858991/1000000000000",
+      "inside_fraction": "991057141009/1000000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "1639606879/500000000000",
+          "per_unordered_pair": "1311685503/200000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "1639606879/500000000000",
+          "prob_any_ball_ge2": "1311685503/200000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "1947809329/250000000000",
+          "per_unordered_pair": "15582474631/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "1947809329/250000000000",
+          "prob_any_ball_ge2": "15582474631/1000000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "7099633037/500000000000",
+          "per_unordered_pair": "7099633037/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "7099633037/500000000000",
+          "prob_any_ball_ge2": "7099633037/250000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "5893738329/250000000000",
+          "per_unordered_pair": "47149906631/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "5893738329/250000000000",
+          "prob_any_ball_ge2": "47149906631/1000000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "9428798189/250000000000",
+          "per_unordered_pair": "9428798189/125000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "9428798189/250000000000",
+          "prob_any_ball_ge2": "9428798189/125000000000"
+        },
+        {
+          "distance": 6,
+          "per_electron": "59758039879/1000000000000",
+          "per_unordered_pair": "59758039879/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "59758039879/1000000000000",
+          "prob_any_ball_ge2": "59758039879/500000000000"
+        }
+      ],
+      "uniform_gram_floor": "86485357/1810317675",
+      "finite_gram_floor": "745445823/10000000000",
+      "coarse_charge_variance_per_nucleus": "15125542003/200000000000",
+      "coarse_charge_variance_uniform": "118007400867/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "13564507427/500000000000",
+        "alternating": "75627709967/1000000000000",
+        "left_minus_right": "75627709967/1000000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "982114282019/1000000000000",
+        "4": "952850093369/1000000000000"
+      },
+      "kinetic_prior": [
+        "331932249191/1000000000000",
+        "577903011127/1000000000000"
+      ],
+      "kinetic_per_electron": [
+        "104827059297/250000000000",
+        "572873786071/1000000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_2_O_R10_none",
+          "2/3",
+          "995796747574151/1500000000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "4/5",
+          "337447273297200697211471/446117490750000000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=14",
+          "14/15",
+          "249414318166938160160099/297411660500000000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=16",
+          "16/15",
+          "42594835993047234262843/37176457562500000000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_4_O_R15_none",
+      "R": "15",
+      "N": 4,
+      "cusp_floor": "-606831020227/301719612500",
+      "active_energy_floor": "-1005620773537/500000000000",
+      "upper": "-200000123213/100000000000",
+      "compact_product_U": "-40487776753461398741485274/20247593238359562225605787",
+      "compact_b": "33/5",
+      "compact_norm_lower": "2249732582039951358400643/9000000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "175629921/62500000000",
+      "outside_fraction": "4457566549/500000000000",
+      "inside_fraction": "495542433451/500000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "817261771/250000000000",
+          "per_unordered_pair": "2179364723/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "817261771/250000000000",
+          "prob_any_ball_ge2": "817261771/62500000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "7767081841/1000000000000",
+          "per_unordered_pair": "5178054561/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "7767081841/1000000000000",
+          "prob_any_ball_ge2": "15534163681/500000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "14155243539/1000000000000",
+          "per_unordered_pair": "4718414513/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "14155243539/1000000000000",
+          "prob_any_ball_ge2": "14155243539/250000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "940074519/40000000000",
+          "per_unordered_pair": "313358173/20000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "940074519/40000000000",
+          "prob_any_ball_ge2": "94007451897/1000000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "37598262883/1000000000000",
+          "per_unordered_pair": "25065508589/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "37598262883/1000000000000",
+          "prob_any_ball_ge2": "15039305153/100000000000"
+        },
+        {
+          "distance": 6,
+          "per_electron": "59572769713/1000000000000",
+          "per_unordered_pair": "39715179809/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "59572769713/1000000000000",
+          "prob_any_ball_ge2": "4765821577/20000000000"
+        }
+      ],
+      "uniform_gram_floor": "86485357/1810317675",
+      "finite_gram_floor": "283631587/5000000000",
+      "coarse_charge_variance_per_nucleus": "4953747863/50000000000",
+      "coarse_charge_variance_uniform": "117641537951/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "20085524313/1000000000000",
+        "alternating": "5887740517/62500000000",
+        "left_minus_right": "45962387713/1000000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "120542433451/125000000000",
+        "4": "905992548103/1000000000000"
+      },
+      "kinetic_prior": [
+        "155234378677/500000000000",
+        "288888894133/500000000000"
+      ],
+      "kinetic_per_electron": [
+        "209767456317/500000000000",
+        "286307364209/500000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_4_O_R10_none",
+          "2/3",
+          "931406272063/750000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "4/5",
+          "22500337224814490373/14870583025000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=14",
+          "14/15",
+          "149729490005186217833/89223498150000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=16",
+          "16/15",
+          "25545344580825008881/11152937268750000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_6_O_R15_none",
+      "R": "15",
+      "N": 6,
+      "cusp_floor": "-5461447702043/1810317675000",
+      "active_energy_floor": "-1508422465699/500000000000",
+      "upper": "-300000210137/100000000000",
+      "compact_product_U": "-20243888376730699370742637/6749197746119854075201929",
+      "compact_b": "33/5",
+      "compact_norm_lower": "2249732582039951358400643/9000000000000000000000000",
+      "upper_kind": "prior_exact",
+      "reserve_per_electron": "1403569169/500000000000",
+      "outside_fraction": "222645113/25000000000",
+      "inside_fraction": "24777354887/25000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "3265626433/1000000000000",
+          "per_unordered_pair": "653125287/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "3265626433/1000000000000",
+          "prob_any_ball_ge2": "4898439649/250000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "1551790911/200000000000",
+          "per_unordered_pair": "1551790911/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "1551790911/200000000000",
+          "prob_any_ball_ge2": "4655372733/100000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "14140431837/1000000000000",
+          "per_unordered_pair": "1131234547/200000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "14140431837/1000000000000",
+          "prob_any_ball_ge2": "84842591019/1000000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "23477271197/1000000000000",
+          "per_unordered_pair": "9390908479/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "23477271197/1000000000000",
+          "prob_any_ball_ge2": "140863627179/1000000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "1502356839/40000000000",
+          "per_unordered_pair": "1502356839/100000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "1502356839/40000000000",
+          "prob_any_ball_ge2": "225353525849/1000000000000"
+        },
+        {
+          "distance": 6,
+          "per_electron": "7438804277/125000000000",
+          "per_unordered_pair": "23804173687/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "7438804277/125000000000",
+          "prob_any_ball_ge2": "89265651323/250000000000"
+        }
+      ],
+      "uniform_gram_floor": "86485357/1810317675",
+      "finite_gram_floor": "52629601/1000000000",
+      "coarse_charge_variance_per_nucleus": "26668816451/250000000000",
+      "coarse_charge_variance_uniform": "117518440707/1000000000000",
+      "charge_modes_squared": {
+        "uniform": "8599140779/500000000000",
+        "alternating": "100960882559/1000000000000",
+        "left_minus_right": "18585332893/500000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "473282586441/500000000000",
+        "4": "859136372821/1000000000000"
+      },
+      "kinetic_prior": [
+        "62098245563/200000000000",
+        "577735615407/1000000000000"
+      ],
+      "kinetic_per_electron": [
+        "104902713333/250000000000",
+        "572527939049/1000000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_6_O_R10_none",
+          "2/3",
+          "87325657823/46875000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "4/5",
+          "101257325249983494931/44611749075000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=14",
+          "14/15",
+          "224634889176007344517/89223498150000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=16",
+          "16/15",
+          "38312209132919225069/11152937268750000000",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_8_O_R15_none",
+      "R": "15",
+      "N": 8,
+      "cusp_floor": "-1820477320681/452579418750",
+      "active_energy_floor": "-2011224157861/500000000000",
+      "upper": "-80975553506922797482970548/20247593238359562225605787",
+      "compact_product_U": "-80975553506922797482970548/20247593238359562225605787",
+      "compact_b": "33/5",
+      "compact_norm_lower": "2249732582039951358400643/9000000000000000000000000",
+      "upper_kind": "new_compact_product",
+      "reserve_per_electron": "724382101/250000000000",
+      "outside_fraction": "143633939/15625000000",
+      "inside_fraction": "15481366061/15625000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "67415597/20000000000",
+          "per_unordered_pair": "481539979/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "67415597/20000000000",
+          "prob_any_ball_ge2": "26966238797/1000000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "2002198369/250000000000",
+          "per_unordered_pair": "572056677/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "2002198369/250000000000",
+          "prob_any_ball_ge2": "32035173903/500000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "14595754807/1000000000000",
+          "per_unordered_pair": "4170215659/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "14595754807/1000000000000",
+          "prob_any_ball_ge2": "2335320769/20000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "24233241097/1000000000000",
+          "per_unordered_pair": "6923783171/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "24233241097/1000000000000",
+          "prob_any_ball_ge2": "193865928773/1000000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "19384160529/500000000000",
+          "per_unordered_pair": "276916579/25000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "19384160529/500000000000",
+          "prob_any_ball_ge2": "19384160529/62500000000"
+        },
+        {
+          "distance": 6,
+          "per_electron": "30713337339/500000000000",
+          "per_unordered_pair": "219380981/12500000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "30713337339/500000000000",
+          "prob_any_ball_ge2": "24570669871/50000000000"
+        }
+      ],
+      "uniform_gram_floor": "86485357/1810317675",
+      "finite_gram_floor": "127646273/2500000000",
+      "coarse_charge_variance_per_nucleus": "113498355089/1000000000000",
+      "coarse_charge_variance_uniform": "60651271673/500000000000",
+      "charge_modes_squared": {
+        "uniform": "2006551637/125000000000",
+        "alternating": "107795412667/1000000000000",
+        "left_minus_right": "1321483963/40000000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "185291884647/200000000000",
+        "4": "806134071227/1000000000000"
+      },
+      "kinetic_prior": [
+        "62063748503/200000000000",
+        "36188924931/62500000000"
+      ],
+      "kinetic_per_electron": [
+        "418362779973/1000000000000",
+        "573954308603/1000000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_8_O_R10_none",
+          "2/3",
+          "12566415345405659872365685574308630511/5061898309589890556401446750000000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "4/5",
+          "2844839605912034916651748364679202456748/940917238460795265245389489074892734375",
+          "lower"
+        ],
+        [
+          "auxiliary R=14",
+          "14/15",
+          "3149158012857532247007166587090397279942/940917238460795265245389489074892734375",
+          "lower"
+        ],
+        [
+          "auxiliary R=16",
+          "16/15",
+          "4320348024419935603911269171766342895456/940917238460795265245389489074892734375",
+          "upper"
+        ]
+      ]
+    },
+    {
+      "id": "Hchain/chain_10_O_R15_none",
+      "R": "15",
+      "N": 10,
+      "cusp_floor": "-606824724227/120687845000",
+      "active_energy_floor": "-1005610340009/200000000000",
+      "upper": "-101219441883653496853713185/20247593238359562225605787",
+      "compact_product_U": "-101219441883653496853713185/20247593238359562225605787",
+      "compact_b": "33/5",
+      "compact_norm_lower": "2249732582039951358400643/9000000000000000000000000",
+      "upper_kind": "new_compact_product",
+      "reserve_per_electron": "5657537/1953125000",
+      "outside_fraction": "9189813683/1000000000000",
+      "inside_fraction": "990810186317/1000000000000",
+      "pair": [
+        {
+          "distance": 1,
+          "per_electron": "3369768381/1000000000000",
+          "per_unordered_pair": "374418709/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "3369768381/1000000000000",
+          "prob_any_ball_ge2": "6739536761/200000000000"
+        },
+        {
+          "distance": 2,
+          "per_electron": "8006390279/1000000000000",
+          "per_unordered_pair": "22239973/12500000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "8006390279/1000000000000",
+          "prob_any_ball_ge2": "8006390279/100000000000"
+        },
+        {
+          "distance": 3,
+          "per_electron": "7295687531/500000000000",
+          "per_unordered_pair": "202657987/62500000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "7295687531/500000000000",
+          "prob_any_ball_ge2": "29182750123/200000000000"
+        },
+        {
+          "distance": 4,
+          "per_electron": "12112984717/500000000000",
+          "per_unordered_pair": "1345887191/250000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "12112984717/500000000000",
+          "prob_any_ball_ge2": "242259694337/1000000000000"
+        },
+        {
+          "distance": 5,
+          "per_electron": "38756687857/1000000000000",
+          "per_unordered_pair": "4306298651/500000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "38756687857/1000000000000",
+          "prob_any_ball_ge2": "38756687857/100000000000"
+        },
+        {
+          "distance": 6,
+          "per_electron": "6140824239/100000000000",
+          "per_unordered_pair": "13646276087/1000000000000",
+          "fraction_nuclear_balls_radius_half_with_ge2": "6140824239/100000000000",
+          "prob_any_ball_ge2": "307041211949/500000000000"
+        }
+      ],
+      "uniform_gram_floor": "86485357/1810317675",
+      "finite_gram_floor": "502930917/10000000000",
+      "coarse_charge_variance_per_nucleus": "57595563231/500000000000",
+      "coarse_charge_variance_uniform": "3031653603/25000000000",
+      "charge_modes_squared": {
+        "uniform": "7455767141/500000000000",
+        "alternating": "5496220437/50000000000",
+        "left_minus_right": "462392223/15625000000"
+      },
+      "joint_all_inside_and_no_close_pair": {
+        "2": "908101863173/1000000000000",
+        "4": "757740305663/1000000000000"
+      },
+      "kinetic_prior": [
+        "9697670573/31250000000",
+        "289505253567/500000000000"
+      ],
+      "kinetic_per_electron": [
+        "163431791/390625000",
+        "143482118583/250000000000"
+      ],
+      "dilation_transfer": [
+        [
+          "Hchain/chain_10_O_R10_none",
+          "2/3",
+          "3927089782442890807103050280355431029/1265474577397472639100361687500000000",
+          "lower"
+        ],
+        [
+          "auxiliary R=12",
+          "4/5",
+          "711222055433309941796155714803543814187/188183447692159053049077897814978546875",
+          "lower"
+        ],
+        [
+          "auxiliary R=14",
+          "14/15",
+          "1574664084115874611936113658981401039971/376366895384318106098155795629957093750",
+          "lower"
+        ],
+        [
+          "auxiliary R=16",
+          "16/15",
+          "1080038390283779050444942798406612923864/188183447692159053049077897814978546875",
+          "upper"
+        ]
+      ]
+    }
+  ]
+}
