@@ -1,0 +1,14 @@
+{
+  "type": "local two-mode occupation-basis PPT witness only",
+  "actual_scope": "8x8 P half tV V=1,2,4; off-catalog uniform compatible periodic tori V4",
+  "prior_manifest": "44d6d55a836c44ded8a134683773cb0da1532cd2",
+  "corrected_prior_alternate": "5f1323e2a9a4a0139fcb990c132ccaafb29823e9",
+  "files": {
+    "README.md": "c22893a2e32100c2a515cd6e6e47c454d487c399",
+    "verify.py": "e9df279a101e34f1232db2cb2ca75942072d6f49",
+    "verify.log": "53b110c54ccdf00c98b39ffeb37d0b1aa05fff80"
+  },
+  "replay": "python -B verify.py",
+  "uniform_V4": "4x4 tile U=−7703879210328034664500/70411527414867764906641, avg negativity >.001328 for T≤.15",
+  "limitations": "No CDW/ODLRO/actual phase/Tc or novel prior literature claim; operational fermionic superselection entanglement not claimed."
+}
