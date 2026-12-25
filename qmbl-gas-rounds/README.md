@@ -47,9 +47,10 @@ Each state was trained for a few minutes on four CPU cores; energies are means o
 | pure, without `tp`, same training | 556 | -85629 ± 12 | 0 |
 | pure with `tp`, window 50 | 567 | -85690 ± 9 | 0 |
 | two kinds, window 50 | 1,924 | -85688 ± 8 | 0.58 ± 0.24 |
-| two kinds with `equal` and `tp`, window 50 | 1,935 | -85714 ± 10 | 0.27 ± 0.06 |
+| the state above with `equal` and `tp`, 36 steps more | 1,935 | -85714 ± 10 | 0.27 ± 0.06 |
 
 - **Trap.** `train.py` limits local energies to a window around the median. With a narrow window the training does not see what it does to pairs closer than about 0.35 rs, and it spoiled them: at 0.2 rs the local energy went from 2,100 to 22,800 below the median, while the printed energy improved. `--window 50 --push -1` cures it, `train/contact.py` tests for it. States trained with `newton.py` of the pair-motion folder are sound down to 0.2 rs.
+- **The last row is no gain of the two terms:** that state was trained longer, and we ran no control without them. Built into the best state of this cell (`qmbl-heg2d-pair-motion`, 3,262 numbers, all free to follow), equal-spin lifts, spin forces and the plain exchange term are forecast to gain 0.0 ± 0.1 each on 98,304 samples. Exchange is right only if the *whole* state is blind to the spin: use `pure`, not `equal` or `tp` alone.
 - Not worth it: spin forces that also move the electrons, that act on two electrons jointly or change with the density around the pair (linear forecast 2 each); a fit of the pure form to the logarithm of the projected best state (signs agree at 99.7% of the samples, but the energy is worse than after a few steps of training); functions closer than 0.7 rs in all neighbour sums (`train/finer.py`, 1,026 numbers): no gain in nine steps.
 
 ## Files
