@@ -12,3 +12,6 @@ n2: 4 operators, 48 entries, 305489 moments
 stationarity: 34622 products, 877 closed conditions
 305489 moments, 830 equalities
 solver ready: 305488 moments, 830 equalities, 816 matrices
+    40     149s energy -0.850526 floor -1.352903 step 5.5e-01 gap 2.1e-03 rho 3.0e-04 rejected 0
+    70     269s energy -0.850097 floor -1.232463 step 3.2e-01 gap 1.2e-03 rho 3.0e-04 rejected 0
+    40     139s energy -0.850048 floor -1.138699 step 3.9e-01 gap 1.5e-03 rho 1.0e-04 rejected 0

@@ -1,0 +1,28 @@
+h: 212 operators, 118302 entries, 130620 moments
+h+: 212 operators, 118302 entries, 130873 moments
+q: 30 operators, 3128 entries, 130873 moments
+q+: 30 operators, 3128 entries, 130873 moments
+P: 27 operators, 1496 entries, 132576 moments
+P+: 27 operators, 1496 entries, 132576 moments
+T: 22 operators, 1012 entries, 132576 moments
+T+: 22 operators, 1012 entries, 132576 moments
+n0: 68 operators, 11967 entries, 140742 moments
+n1: 61 operators, 9772 entries, 140742 moments
+n2: 4 operators, 48 entries, 140742 moments
+stationarity: 31415 products, 420 closed conditions
+140742 moments, 413 equalities
+solver ready: 140741 moments, 413 equalities, 192 matrices
+    40      12s energy -0.847017 floor -1.551302 step 1.4e-01 gap 1.3e-03 rho 1.0e-02 rejected 0
+    60      18s energy -0.846653 floor -1.121526 step 1.1e-01 gap 9.4e-04 rho 1.0e-02 rejected 0
+    40      12s energy -0.846705 floor -0.932759 step 9.6e-02 gap 8.5e-04 rho 3.0e-03 rejected 0
+    60      20s energy -0.846639 floor -0.905156 step 8.8e-02 gap 7.9e-04 rho 3.0e-03 rejected 0
+    40      14s energy -0.846574 floor -0.875049 step 8.9e-02 gap 8.0e-04 rho 1.0e-03 rejected 0
+    60      19s energy -0.846523 floor -0.866101 step 8.5e-02 gap 7.6e-04 rho 1.0e-03 rejected 0
+    40      14s energy -0.846521 floor -0.855238 step 8.9e-02 gap 8.0e-04 rho 3.0e-04 rejected 0
+solver ready: 140741 moments, 413 equalities, 459 matrices
+    40      25s energy -0.848077 floor -1.748003 step 4.3e-01 gap 3.2e-03 rho 3.0e-03 rejected 0
+    40      24s energy -0.848480 floor -1.116098 step 3.0e-01 gap 2.1e-03 rho 1.0e-03 rejected 0
+    50      30s energy -0.848539 floor -1.094624 step 2.6e-01 gap 1.8e-03 rho 1.0e-03 rejected 0
+    40      21s energy -0.848754 floor -0.968396 step 2.6e-01 gap 1.8e-03 rho 3.0e-04 rejected 0
+    50      27s energy -0.848666 floor -0.952884 step 2.3e-01 gap 1.6e-03 rho 3.0e-04 rejected 0
+mid_U8_tm03_n0875 {'U': 8.0, 'tp': -0.3, 'density': 0.875, 'grid': 20, 'odd': [5, 5, 5, 5, 4], 'even': [5, 5, 4, 4, 3], 'cubic': 3, 'quartic': 2, 'pairs': 8, 'bond': 1, 'wide': {'screen': 5, 'triple': 6, 'five': 2, 'full': 2, 'triangle': [(1, 1, 2), (1, 2, 1), (1, 1, 4), (1, 4, 1)]}, 'still': 3} value -0.859692 (before -inf) mu 1.5117 floors 8x8: -0.859692 12x12: -0.859692 6x48: -0.859692 32x32: -0.859692 time 239s
