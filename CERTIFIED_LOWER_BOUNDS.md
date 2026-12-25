@@ -1966,3 +1966,30 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | tV/square_64_P_32_1 | -2541499086547/4800000000000 | -2541499086547/75000000000 | TV-WEIGHTED-4X4 | ready; independently replayed exact Gram certificate |
 | tV/square_64_P_32_2 | -1603097/4800000 | -1603097/75000 | TV-WEIGHTED-4X4 | ready; independently replayed exact Gram certificate |
 | tV/square_64_P_32_4 | -71337/400000 | -71337/6250 | TV-WEIGHTED-4X4 | ready; independently replayed exact Gram certificate |
+
+### Dec 24: optimized positive charge weights on BCC and FCC cells
+
+[Proof and replay package](https://github.com/jjoshua2/open-problems/tree/2bbe0624b2e33cf07e3c101f7950eb2f69e9391e/research/certified-heg3d-optimized-charge-weights-noncubic). All 20 selected finite bounds improve the live registry floors. Two exact selected replays match; independently audited positive charge integrals, normalization, geometry and mode tails. BCC27 polarized rs=.2 improves .211413 Ha/e, rs1 improves .042283; FCC54 and FCC102 rs2 improve .009512 and .007553; all seven partially polarized FCC140 densities improve. No new distinct cases or accepted lower record.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/bcc_27_P_27_0_0.2 | 43267821/1000000 | 1168231167/1000000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_0.5 | 2981991/500000 | 80513757/500000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_1 | 545733/500000 | 14734791/500000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_2 | 36551/500000 | 986877/500000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_3 | -11259/200000 | -303993/200000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_5 | -85669/1000000 | -2313063/1000000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_10 | -63909/1000000 | -1725543/1000000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_30 | -26569/1000000 | -717363/1000000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_50 | -16681/1000000 | -450387/1000000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_70 | -3039/250000 | -82053/250000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/bcc_27_P_27_0_90 | -2391/250000 | -64557/250000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_102_P_51_51_2 | -1649/25000 | -84099/12500 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_30 | -6831/250000 | -47817/12500 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_40 | -5231/250000 | -36617/12500 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_50 | -16957/1000000 | -118699/50000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_60 | -891/62500 | -6237/3125 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_70 | -12299/1000000 | -86093/50000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_80 | -2163/200000 | -15141/10000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_140_P_105_35_100 | -4357/500000 | -30499/25000 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
+| HEG3D/fcc_54_P_27_27_2 | -7269/125000 | -196263/62500 | HEG3D-NONCUBIC-OPT-CHARGE | ready; independently replayed exact positive mixture |
