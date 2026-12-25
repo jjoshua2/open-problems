@@ -1,0 +1,323 @@
+[
+  {
+    "id": "Molecule/H4-g1cc6f1_q0_s0_none",
+    "source_sha": "c745f613755e328b3916d42210b9e6f9544f85dd",
+    "rx": "2.646",
+    "ry": "2.4",
+    "rows": [
+      {
+        "energy": -2.12477,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.12182,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.1257,
+        "dof": 4,
+        "bound_type": "projected",
+        "sigma": 0.0001
+      },
+      {
+        "energy": -2.12558,
+        "dof": 4,
+        "bound_type": "projected",
+        "sigma": 0.00003
+      }
+    ],
+    "best_variational_total": -2.12477
+  },
+  {
+    "id": "Molecule/H4-g4d1d07_q0_s0_none",
+    "source_sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+    "rx": "3",
+    "ry": "2.4",
+    "rows": [
+      {
+        "energy": -2.15327,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.15093,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.1491,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0003
+      },
+      {
+        "energy": -2.1504,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0003
+      },
+      {
+        "energy": -2.1435,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0003
+      }
+    ],
+    "best_variational_total": -2.15327
+  },
+  {
+    "id": "Molecule/H4-g83eb24_q0_s0_none",
+    "source_sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53",
+    "rx": "2.188",
+    "ry": "2.4",
+    "rows": [
+      {
+        "energy": -2.12932,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.12685,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.1307,
+        "dof": 4,
+        "bound_type": "projected",
+        "sigma": 0.0001
+      },
+      {
+        "energy": -2.13033,
+        "dof": 4,
+        "bound_type": "projected",
+        "sigma": 0.0001
+      }
+    ],
+    "best_variational_total": -2.12932
+  },
+  {
+    "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+    "source_sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+    "rx": "1.8",
+    "ry": "2.4",
+    "rows": [
+      {
+        "energy": -2.1957,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0004
+      },
+      {
+        "energy": -2.1953,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0003
+      },
+      {
+        "energy": -2.1909,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0003
+      }
+    ],
+    "best_variational_total": -2.1957
+  },
+  {
+    "id": "Hsheet/square_4_O_R1_none",
+    "source_sha": "cd8be7e71d162fc5fa07e2af7a5a85214eaa4fef",
+    "rx": "1",
+    "ry": "1",
+    "rows": [
+      {
+        "energy": -1.439,
+        "dof": 4,
+        "bound_type": "extrapolated",
+        "sigma": null
+      },
+      {
+        "energy": -1.424518,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000007
+      },
+      {
+        "energy": -1.438799,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000004
+      },
+      {
+        "energy": -1.424429,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000007
+      },
+      {
+        "energy": -1.438796,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000005
+      },
+      {
+        "energy": -1.438796,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000005
+      },
+      {
+        "energy": -1.438804,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000005
+      },
+      {
+        "energy": -1.438805,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000004
+      },
+      {
+        "energy": -1.424531,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000006
+      },
+      {
+        "energy": -1.2863,
+        "dof": 4,
+        "bound_type": "extrapolated",
+        "sigma": null
+      },
+      {
+        "energy": -1.3358,
+        "dof": 4,
+        "bound_type": "extrapolated",
+        "sigma": null
+      }
+    ],
+    "best_variational_total": -1.438805
+  },
+  {
+    "id": "Hsheet/square_4_O_R2.4_none",
+    "source_sha": "4caa3ba8b385854f1efe68219cc0111599861301",
+    "rx": "2.4",
+    "ry": "2.4",
+    "rows": [
+      {
+        "energy": -2.0694,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0004
+      },
+      {
+        "energy": -2.1075,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0004
+      },
+      {
+        "energy": -2.1084,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.0003
+      },
+      {
+        "energy": -2.1125,
+        "dof": 4,
+        "bound_type": "projected",
+        "sigma": 0.0002
+      },
+      {
+        "energy": -2.11052,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.10815,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.00001
+      },
+      {
+        "energy": -2.11193,
+        "dof": 4,
+        "bound_type": "projected",
+        "sigma": 0.00005
+      }
+    ],
+    "best_variational_total": -2.11052
+  },
+  {
+    "id": "Hsheet/square_4_O_R4_none",
+    "source_sha": "88e949e146f9ff749fb43ca964c419f18f087985",
+    "rx": "4",
+    "ry": "4",
+    "rows": [
+      {
+        "energy": -2.0342,
+        "dof": 4,
+        "bound_type": "extrapolated",
+        "sigma": null
+      },
+      {
+        "energy": -2.029525,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000004
+      },
+      {
+        "energy": -2.034218,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000003
+      },
+      {
+        "energy": -2.034208,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000003
+      },
+      {
+        "energy": -2.034212,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000003
+      },
+      {
+        "energy": -2.034217,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000002
+      },
+      {
+        "energy": -2.029502,
+        "dof": 4,
+        "bound_type": "variational",
+        "sigma": 0.000004
+      },
+      {
+        "energy": -1.7492,
+        "dof": 4,
+        "bound_type": "extrapolated",
+        "sigma": null
+      },
+      {
+        "energy": -2.0092,
+        "dof": 4,
+        "bound_type": "extrapolated",
+        "sigma": null
+      }
+    ],
+    "best_variational_total": -2.034218
+  }
+]
