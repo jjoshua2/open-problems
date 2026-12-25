@@ -1,0 +1,16 @@
+{
+  "upper": "-417390351/1000000000",
+  "old_upper": "-416295983/1000000000",
+  "gain": "34199/31250000",
+  "class_floor": "-829/2000",
+  "gap": "2890351/1000000000",
+  "old_gap": "1795983/1000000000",
+  "outside_mixture_weight_zero_T": "2890351/37800000",
+  "old_outside_mixture_weight": "85523/1800000",
+  "thermal_depth_min": 7,
+  "strict_simple_entropy_T": "258067/62500000",
+  "strict_hex_entropy_T": "5763951/1000000000",
+  "hex_margin": "479197/1000000000000000",
+  "hex_dependency_SHA256": "2c786a46fa7f91278376e5287a09c671011417688c2b06fb9a7919ac9a584426",
+  "hex_dependency_status": "requires independent audit"
+}

@@ -172,7 +172,7 @@ New independently audited checkerboard spin-half 144-spin upper **−510783873/1
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
 | J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.426719952 | [-1.8239274,-1.706879808] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
-| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.416295983 | [-1.8092,-1.665183932] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
+| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.417390351 | [-1.8092,-1.669561404] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
 
 Weighted hex-star operator gauge, exact 924-dimensional Sz0 decomposition, four PSD blocks; explicit periodic product of 18-spin three-hexagon blocks with exact rational coefficients, zero site magnetization and all 21 NN and 30 NNN internal bonds. Crossblock energies exactly zero. Full independent exact operator/tiling/energy replay and root all four endpoints; published extrapolated estimates lie within intervals, upper candidates are 3.38% and 2.94% higher, not new numerical bests. No phase inference. [Proof and independent audit](research/certified-honeycomb-j1j2-tdl).
 
@@ -406,3 +406,7 @@ Actual TDL same 240-spin 10×2 layout, χ40, 139 raw local columns with all 66 s
 ### Direct even-projected optimization: Shastry–Sutherland 144-spin upper refinement
 
 Actual g=.8,Jd=1 physical U=−216257539/500000000=−.432515078/site, raw ×4=−216257539/125000000=−1.730060312. Gain .000545546 over previous independently certified −.431969532. Prior unrestricted lower −.4584783 unchanged; active raw interval [−1.8339132,−1.730060312]. Direct symmetry-projected variational optimizer uses same 144-site 139-column nonorthogonal local basis; exact integer witness after training with alternate destination-bit-gather local assembly and reverse charge-block exact contraction independently reproducing all four norm/H self/cross integers. Tile product boundary terms vanish from fixed Mz0 and global flip symmetry. Matched numerical control and nominal −.44844 not rigorous comparisons; previous proofs retained. [Complete proof, source, exact consequences, audit and negative controls](research/certified-shastry-144-spin-even-optimized). No phase inference.
+
+### Direct-even 108-spin honeycomb J1–J2=.30 upper refinement
+
+Actual rigorous physical U=−417390351/1000000000=−.417390351/site (raw −1.669561404) vs previous −.416295983, gain .001094368. Prior lower −.4523 unchanged, raw interval [−1.8092,−1.669561404]. Independently regenerated alternate raw160 exact local matrices and reverse six-block FLINT contraction all four giant integers match source. Six 18-spin motifs, exact 396 internal/90 crossing allocated, zero cross-tile spin means from fixed Mz0 and global spin flip even. Mathematical bound only; nominal −.4255 not beaten. Prior and numerical nonwins preserved. [Exact proof and independent audit](research/certified-honeycomb-j1j2-108spin-even-mps/README.md).

@@ -1,0 +1,50 @@
+{
+  "archive": "qmbl_honeycomb_j1j2_mps_frozen.tar.gz",
+  "bytes": 1223769,
+  "sha256": "305534a82fa7a2b1f2da037c2e45cca36bf10a41b9e0553afddfc7cb3c3dbcf4",
+  "reconstruct": "Decode each armor individually in listed order, concatenate decoded parts",
+  "parts": [
+    {
+      "file": "part-00.b64",
+      "sha256": "d0bf77628f9ff4f3ab8608451e912c567ccf050eae20f6bb428b64632236001e",
+      "armor": "cd4891fb0d6ea42ec3410ed6e51ad28b3702639e",
+      "length": 233336
+    },
+    {
+      "file": "part-01.b64",
+      "sha256": "2b4b47aed8cc2d13869fb7d7bd05e615d8b2b8d1993aa3dc2d6c98806a3417bc",
+      "armor": "1c15db76c6f328cbe3c5053019d832e1545f6357",
+      "length": 233336
+    },
+    {
+      "file": "part-02.b64",
+      "sha256": "080336e19342247c19dfa74b1f613ec1c42416cdcb78434059756740226d40e8",
+      "armor": "679af69869373af7be855994e1501632483d9fe7",
+      "length": 233336
+    },
+    {
+      "file": "part-03.b64",
+      "sha256": "32cc78c940ac6483bbb0ba4d130eff7f14e7911ac99115c87d446bb63b942783",
+      "armor": "1e34686a3d804d5a08eff1d6e92bc23c67333428",
+      "length": 233336
+    },
+    {
+      "file": "part-04.b64",
+      "sha256": "37ddcaf9f979e714b63946f8c6f559961e390adbfda4c2e6a1a386c093bde193",
+      "armor": "99bace0865479c8d27632a76aab35cbc7055beb9",
+      "length": 233336
+    },
+    {
+      "file": "part-05.b64",
+      "sha256": "fda2f8957c2c60cd112bb0e1aedb70a26dffb9840e052f87adde1ea03cbdbe87",
+      "armor": "927fd0dbcfdb4a420c1fdb9c2417e7a9cf552a6b",
+      "length": 233336
+    },
+    {
+      "file": "part-06.b64",
+      "sha256": "c42dfc9e1bc98f36e4bfb82f67b58d9b09bf5e6d03790567efe184563c9e5cd9",
+      "armor": "5917a16ebe10c1fa2d0490067f8051d064c55b39",
+      "length": 231692
+    }
+  ]
+}

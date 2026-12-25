@@ -1,0 +1,26 @@
+{
+  "archive": "qmbl_honeycomb_plaquette_constraints.tar.gz",
+  "bytes": 399356,
+  "sha256": "8e3472da7a94285879db54278fb04cf247dfc412b3b01d40c1376227deebce20",
+  "reconstruct": "Decode each armor individually in listed order, concatenate decoded parts",
+  "parts": [
+    {
+      "file": "part-00.b64",
+      "sha256": "d93b15508287da8fb37cc0211ecf097ff970b77375ef269d1a796eacec6e5d4c",
+      "armor": "61db2b202adb87714289f13093ba0b99f9ee7a19",
+      "length": 233336
+    },
+    {
+      "file": "part-01.b64",
+      "sha256": "01ffa4886e7d065344df20f8f4fe2bffad8002f86f67ae0afccb2d3be99f0a7b",
+      "armor": "129d6e98010e464895392bcb334cd71c35287501",
+      "length": 233336
+    },
+    {
+      "file": "part-02.b64",
+      "sha256": "0c96e697f50acdd13a404aa8a32fbde2b388af57275048ad1554b98467859a87",
+      "armor": "19b92c1b117837f35f546d642d2d9e38637088bf",
+      "length": 65808
+    }
+  ]
+}
