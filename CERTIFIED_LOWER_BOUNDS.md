@@ -1870,25 +1870,25 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 
 - **ENT16:** for a ground state averaged over the lattice symmetries, S(c|B) >= 0 when B has no site in common with its image under the half turn about c. This holds exactly on every listed cell (`fits` checks it in integers). With the Hamiltonian it gives a floor through the Gibbs principle and Lieb's concavity theorem, for any stored numbers; the argument is in the folder's README.
 - **Replay:** in `lower/entropy/`, `OPENBLAS_NUM_THREADS=4 python floor.py c16_J2_0.npz` or `... c16_J2_0.125.npz` (about 4 minutes, 3 GB, numpy only). The last line starts with `PROVED`. `--cells-only` lists the cells, in seconds.
-- **Kind of proof:** double precision with every rounding error bounded (about 1e-8 per site), positivity by Cholesky with Rump's bound. Not exact arithmetic. Values are rounded down.
+- **Kind of proof (original claim):** double precision with rounding-error bounds, not exact arithmetic. Later independent audit strengthened the exp/trace/matrix residual error proof, and the original 19 numerical rows are retained only as superseded history.
 - **Checks:** both files replayed from an exported copy. `check_full_space.py` repeats the certificate for 10 sites with plain 1024 x 1024 matrices, and `check_average.py` tests the operator on random periodic states. No other agent has replayed it yet.
 - **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and, in this form, Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024), for infinite lattices. The certificate that needs no converged optimum, and the use on finite cells, are ours as far as we know.
 - The same floors hold for the infinite lattice. J1J2/triangular_64_P_0.125 is left at TRI19 while another experiment uses that cell.
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Heisenberg/triangular_108_P | -3553/6250 = -0.56848 S·S | -767448/3125 = -245.58336 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_144_P | -3553/6250 = -0.56848 S·S | -1023264/3125 = -327.44448 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_300_P | -3553/6250 = -0.56848 S·S | -85272/125 = -682.176 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_324_P | -3553/6250 = -0.56848 S·S | -2302344/3125 = -736.75008 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_576_P | -3553/6250 = -0.56848 S·S | -4093056/3125 = -1309.77792 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_900_P | -3553/6250 = -0.56848 S·S | -255816/125 = -2046.528 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_1764_P | -3553/6250 = -0.56848 S·S | -12534984/3125 = -4011.19488 (Pauli) | ENT16 | ready |
-| J1J2/triangular_100_P_0.125 | -52843/100000 = -0.52843 S·S | -52843/250 = -211.372 (Pauli) | ENT16 | ready |
-| J1J2/triangular_108_P_0.125 | -52843/100000 = -0.52843 S·S | -1426761/6250 = -228.28176 (Pauli) | ENT16 | ready |
-| J1J2/triangular_144_P_0.125 | -52843/100000 = -0.52843 S·S | -951174/3125 = -304.37568 (Pauli) | ENT16 | ready |
-| J1J2/triangular_196_P_0.125 | -52843/100000 = -0.52843 S·S | -2589307/6250 = -414.28912 (Pauli) | ENT16 | ready |
-| J1J2/triangular_400_P_0.125 | -52843/100000 = -0.52843 S·S | -105686/125 = -845.488 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_108_P | -3553/6250 = -0.56848 S·S | -767448/3125 = -245.58336 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_144_P | -3553/6250 = -0.56848 S·S | -1023264/3125 = -327.44448 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_300_P | -3553/6250 = -0.56848 S·S | -85272/125 = -682.176 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_324_P | -3553/6250 = -0.56848 S·S | -2302344/3125 = -736.75008 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_576_P | -3553/6250 = -0.56848 S·S | -4093056/3125 = -1309.77792 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_900_P | -3553/6250 = -0.56848 S·S | -255816/125 = -2046.528 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_1764_P | -3553/6250 = -0.56848 S·S | -12534984/3125 = -4011.19488 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| J1J2/triangular_100_P_0.125 | -52843/100000 = -0.52843 S·S | -52843/250 = -211.372 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| J1J2/triangular_108_P_0.125 | -52843/100000 = -0.52843 S·S | -1426761/6250 = -228.28176 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| J1J2/triangular_144_P_0.125 | -52843/100000 = -0.52843 S·S | -951174/3125 = -304.37568 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| J1J2/triangular_196_P_0.125 | -52843/100000 = -0.52843 S·S | -2589307/6250 = -414.28912 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| J1J2/triangular_400_P_0.125 | -52843/100000 = -0.52843 S·S | -105686/125 = -845.488 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
 
 ### Dec 24: 12×12 Hubbard half-filled U4 minimal finite PQG
 
@@ -2872,13 +2872,13 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Heisenberg/triangular_100_O | -0.56848 S·S | -227.392 (Pauli) | ENT16, open cell | ready |
-| Heisenberg/triangular_144_O | -0.56848 S·S | -327.44448 (Pauli) | ENT16, open cell | ready |
-| Heisenberg/triangular_196_O | -0.56848 S·S | -445.68832 (Pauli) | ENT16, open cell | ready |
-| Heisenberg/triangular_256_O | -0.56848 S·S | -582.12352 (Pauli) | ENT16, open cell | ready |
-| Heisenberg/triangular_768_P | -0.56848 S·S | -1746.37056 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_1200_P | -0.56848 S·S | -2728.704 (Pauli) | ENT16 | ready |
-| Heisenberg/triangular_1728_P | -0.56848 S·S | -3929.33376 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_100_O | -0.56848 S·S | -227.392 (Pauli) | ENT16, open cell | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_144_O | -0.56848 S·S | -327.44448 (Pauli) | ENT16, open cell | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_196_O | -0.56848 S·S | -445.68832 (Pauli) | ENT16, open cell | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_256_O | -0.56848 S·S | -582.12352 (Pauli) | ENT16, open cell | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_768_P | -0.56848 S·S | -1746.37056 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_1200_P | -0.56848 S·S | -2728.704 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
+| Heisenberg/triangular_1728_P | -0.56848 S·S | -3929.33376 (Pauli) | ENT16 | WITHDRAWN: corrected arithmetic successor below |
 | J1J2/triangular-XC6x24_144_PO_0.12 | -0.5366464 S·S | -309.1083264 (Pauli) | TRI19, line in J2 from 0 to 1/8, open cylinder | ready |
 
 
@@ -5855,3 +5855,63 @@ Angular Laurent and diffuse-tail logarithmic Hylleraas correction, exact residua
 | QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Atom/He_q0_s0_none | -72593116857504900905025819/25000000000000000000000000 Ha total | -72593116857504900905025819/25000000000000000000000000 | ATOM-HE-ANGULAR-LAPLACE-TEMPLE | ready, exact independent replay; historical stronger bound not reproduced |
+
+
+### Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)
+
+Original Claude witness and theorem credited 309e4a4be4c5d113e2bc0c498e56fa310512209d. Independently reviewed corrected D3 symmetry, projected isometry, positive multiplicative exp enclosures and residual spectral proof; exact finite graph/quotient checks, including four open rhombi and tilted cells, rechecked. J2=0 14 floors improve 39.4µ S·S/site, J2=1/8 five gain 37.7µ; math re-certification, not new physical ansatz. [Corrected proofs and independent audit](https://github.com/jjoshua2/open-problems/tree/e25a5df5958fa46eb14e343efef6d8fb30df284b/research/certified-triangular-entropy-corrected19).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_100_O | -2842203/5000000 S·S/site | -2842203/12500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_108_P | -2842203/5000000 S·S/site | -76739481/312500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_1200_P | -2842203/5000000 S·S/site | -8526609/3125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_144_O | -2842203/5000000 S·S/site | -25579827/78125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_144_P | -2842203/5000000 S·S/site | -25579827/78125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_1728_P | -2842203/5000000 S·S/site | -306957924/78125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_1764_P | -2842203/5000000 S·S/site | -1253411523/312500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_196_O | -2842203/5000000 S·S/site | -139267947/312500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_256_O | -2842203/5000000 S·S/site | -45475248/78125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_300_P | -2842203/5000000 S·S/site | -8526609/12500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_324_P | -2842203/5000000 S·S/site | -230218443/312500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_576_P | -2842203/5000000 S·S/site | -102319308/78125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_768_P | -2842203/5000000 S·S/site | -136425744/78125 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| Heisenberg/triangular_900_P | -2842203/5000000 S·S/site | -25579827/12500 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| J1J2/triangular_100_P_0.125 | -5283923/10000000 S·S/site | -5283923/25000 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| J1J2/triangular_108_P_0.125 | -5283923/10000000 S·S/site | -142665921/625000 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| J1J2/triangular_144_P_0.125 | -5283923/10000000 S·S/site | -47555307/156250 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| J1J2/triangular_196_P_0.125 | -5283923/10000000 S·S/site | -258912227/625000 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+| J1J2/triangular_400_P_0.125 | -5283923/10000000 S·S/site | -5283923/6250 (Pauli) | ENT16-CORRECTED | ready, attributed corrected proof |
+
+
+### Final tightened FENT and mixed chord re-certification (2026-12-25 UTC)
+
+Original Claude source db8a27c4658cf26813f2f16c402e7fd11260246d. Completed tighter conservative arithmetic on all 10 witnesses; all 29 direct and 10 mixed exact same-cell transfers now strict above original withdrawn historical values by 8–18µ and 2–13µ/site, respectively. Of the 39 final values, 25 strengthen the interim corrected floor; 14 ties are corroborated, retained with full archive (not duplicated as registry rows). Independent exact transfer and clean manifest replay verified all 39; arithmetic proof reviewed separately, not a claim that auditor repeated the full optimizer. No pure FSOS change. [Final proof audit and all rows](https://github.com/jjoshua2/open-problems/tree/a6de816e744928ab8abc33ac87596ffaa0d9c2a4/research/certified-fermion-entropy-final39).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_24_O_10_8 | -29317/50000 t/site | -87951/6250 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -368897/500000 t/site | -1106691/6250 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -747811/1000000 t/site | -2243433/12500 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -189457/250000 t/site | -568371/3125 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12 | -727777/1000000 t/site | -6549993/31250 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -368897/500000 t/site | -3320073/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -747811/1000000 t/site | -6730299/31250 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -189457/250000 t/site | -3410226/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_144_PA_72_8 | -36219/62500 t/site | -1303884/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_144_P_72_8 | -36219/62500 t/site | -1303884/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_16_O_8_8 | -36219/62500 t/site | -144876/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_256_P_128_8 | -36219/62500 t/site | -2318016/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_36_O_17_8 | -2301/3125 t/site | -82836/3125 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_36_PA_18_8 | -36219/62500 t/site | -325971/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/square_64_PO_32_8 | -36219/62500 t/site | -579504/15625 | FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -76921/100000 t/site | -230763/1250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -780591/1000000 t/site | -2341773/12500 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -791973/1000000 t/site | -2375919/12500 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -30749/40000 t/site | -276741/1250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -389811/500000 t/site | -3508299/15625 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -790519/1000000 t/site | -7114671/31250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -92329/125000 t/site | -3323844/15625 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -749487/1000000 t/site | -6745383/31250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -380171/500000 t/site | -3421539/15625 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -771197/1000000 t/site | -6940773/31250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
