@@ -52,3 +52,14 @@ No official infinite Bose–Hubbard QMBL instance was found: the eight official 
 | 20 | −0.480969 | −0.378551843 |
 
 [Exact compact-window momentum SOS proof and number-projected finite-depth rational circuit trial, full independent audit and fresh representative root replay](research/certified-bose-hubbard-tdl-window-circuit). The window lower is not a finite-cell fit and covers the entire boson Hilbert space. Coupling concavity and fixed-state affine upper planes give a continuous rigorous envelope, but not a phase-transition or critical-coupling proof. None of the eight existing finite lower floors was beaten by this TDL transfer.
+
+## Square Hubbard, half-filled thermodynamic limit
+
+Actual QMBL TDL square Hubbard, t=1, n=1, repulsive U, spin-balanced explicit states. Both bound intervals are mathematical bounds on the thermodynamic energy density; the published extrapolated central values have unknown rigorous sign, not proof endpoints.
+
+| Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Width/site | Listed extrapolated center | Official raw source blob |
+|---|---:|---:|---:|---:|---|
+| Hubbard/square_inf_1_2 | −13557139/10000000 = −1.3557139 | −5741611/5000000 = −1.1483222 | 0.2073917 | −1.1763 | 1cf1ce3a4d8174fe10c549cde92286fb0928ca7c |
+| Hubbard/square_inf_1_4 | −108778831/100000000 = −1.08778831 | −8086979/10000000 = −0.8086979 | 0.27909041 | −0.8605 | d2142e63d89eb2fde7f3e6916fcae1dba0c23629 |
+
+[Exact positive local-cluster lower and parity-corrected correlated antiferromagnetic Slater/Cayley variational upper proof, official sources and independent audits](research/certified-hubbard-square-tdl-corrected). Initial uniform-p upper was withdrawn before publication owing to a translation parity mismatch; corrected p alternating by dimer anchor, explicitly opposite vertical gate and independently verified CAR contraction. Lower proof unaffected. No phase, exact ground state, or claimed literature record.
