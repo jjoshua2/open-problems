@@ -1,0 +1,1817 @@
+[
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1/100",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1/40",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1/20",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1/10",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1/5",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1/2",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "29989903/200000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "5903129/10000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "29989903/1600000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "0",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "107571103/200000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "11871109/10000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "107571103/1600000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "1/40",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "1/20",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "1/10",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "1/5",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "1/2",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "99530735329852523785427753829/755578637259143234191360000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "435553272496342878574382029669/755578637259143234191360000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "99530735329852523785427753829/6044629098073145873530880000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/100",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "392624222194497739187661445989/755578637259143234191360000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "886481092055325042453317294949/755578637259143234191360000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "392624222194497739187661445989/6044629098073145873530880000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "1/20",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "1/10",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "1/5",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "1/2",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "158045531614926034181038967033/1511157274518286468382720000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "839682912866235710599267518713/1511157274518286468382720000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "158045531614926034181038967033/12089258196146291747061760000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/40",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "744232505344216464985506351353/1511157274518286468382720000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "1741538551984200038357138049273/1511157274518286468382720000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "744232505344216464985506351353/12089258196146291747061760000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "1/10",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "1/5",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "1/2",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "45088773191129966620552366329/755578637259143234191360000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "393655096327742816508386642169/755578637259143234191360000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "45088773191129966620552366329/6044629098073145873530880000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/20",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "338182260055775182022786058489/755578637259143234191360000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "844582915886724980387321907449/755578637259143234191360000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "338182260055775182022786058489/6044629098073145873530880000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/10",
+    "hot": "1/5",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/10",
+    "hot": "1/2",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/10",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/10",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/10",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "170641188058496369462946203897/377789318629571617095680000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/10",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "135157137411554540541425912057/377789318629571617095680000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "396105097837987451402413836537/377789318629571617095680000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "135157137411554540541425912057/3022314549036572936765440000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/5",
+    "hot": "1/2",
+    "uses_high_pressure": false,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/5",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/5",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/5",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "59134233923873145940225984761/188894659314785808547840000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/5",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "increase",
+        "margin": "34290212132024054107305838841/188894659314785808547840000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "171866188813618686909959801081/188894659314785808547840000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "decrease",
+        "margin": "34290212132024054107305838841/1511157274518286468382720000000"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/2",
+    "hot": "1",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/2",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/2",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1/2",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "186614216994987141072436899037/377789318629571617095680000000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1",
+    "hot": "2",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "1",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "5743/25000"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "2",
+    "hot": "4",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "2",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "n": "1",
+    "U": "4",
+    "cold": "4",
+    "hot": "8",
+    "uses_high_pressure": true,
+    "result": {
+      "D": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "single_probability": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "charge_variance": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "mean_real_NN_hop": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  }
+]
