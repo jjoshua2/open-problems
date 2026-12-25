@@ -2678,6 +2678,7 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 - **Replay:** `cd squares-wide && python3 replay.py`, 1 minute per 8 x 8 file and 3 to 4 per 10 x 10 file on one core, up to 2.5 GB; `python3 table.py`, one second.
 - **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
 - **Checks:** replayed from a clean copy. A separate agent attacked the 8 x 8 certificates at J2 = 0, 1/2 and 13/20 with its own Pauli algebra, explicit states on the real cell and short runs on exactly solved cells (`square-range/breaker/REPORT.md`, part 2): sound, its values agree to 2e-13. The operator algebra agrees with the exact ground state of 16 sites (`check_exact.py`).
+- **10 x 10 check:** the same agent's program, run on `square10_1-2`, gives -0.505904560 before the allowance for rounding errors, and the proof -0.505904604 with it.
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
@@ -2776,3 +2777,65 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -2125771/1000000 t | -2125771/31250 | HH-PHONON2 | ready, original stronger certificate |
 | HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -420519/200000 t | -420519/6250 | HH-PHONON2 | ready, original stronger certificate |
 | HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -10621/5000 t | -669123/625 | HH-PHONON2 | ready, original stronger certificate |
+
+## SOS-W at J2 = 0 — the plain 10 x 10 square improved, and what follows for larger and open plain squares, 49 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+[Pinned code, proof and certificate](https://github.com/jjoshua2/open-problems/tree/264429dc9148654e3e8554f2b5483a6c8693cf05/research/proved-bounds/squares-wide), commit `264429dc9148654e3e8554f2b5483a6c8693cf05`. Older rows stay valid.
+
+- **SOS-W `square10_0-1`:** method and code of the section SOS-W above, after more steps of the search. It proves -0.67502280 per site for the periodic 10 x 10 cell.
+- **RPC:** by the mirror argument (section RPC above) the same number holds on every larger even periodic square and on the infinite lattice. That is above the -0.6757537 of Left to Solve #277352 (mrcoven94), whose one certificate covers all sizes, so it also replaces the interior of the open squares. Corners and edges are the same as before. `squares-wide/table.py` makes all rows with exact fractions.
+- **Replay:** `cd squares-wide && python3 replay.py square10_0-1`, 4 minutes on one core, 2.5 GB; `python3 table.py`, one second.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. The agent that attacked the 8 x 8 certificates wrote its own program (`square-range/breaker`); run on this file it gives -0.675021311 before the allowance for rounding errors, and the proof -0.675021429 with it.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_36_O | -0.608617 S·S | -87.640848 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_64_O | -0.6254906 S·S | -160.1255936 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_100_O | -0.6355276 S·S | -254.21104 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_100_P | -0.6750228 S·S | -270.00912 (Pauli) | SOS-W `square10_0-1` | ready |
+| Heisenberg/square_144_O | -0.6421827 S·S | -369.8972352 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_144_P | -0.6750228 S·S | -388.8131328 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_196_O | -0.6469186 S·S | -507.1841824 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_196_P | -0.6750228 S·S | -529.2178752 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_256_O | -0.6504608 S·S | -666.0718592 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_256_P | -0.6750228 S·S | -691.2233472 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_324_O | -0.6532101 S·S | -846.5602896 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_324_P | -0.6750228 S·S | -874.8295488 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_400_O | -0.6554059 S·S | -1048.64944 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_400_P | -0.6750228 S·S | -1080.03648 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_484_O | -0.6572 S·S | -1272.3392 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_484_P | -0.6750228 S·S | -1306.8441408 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_576_O | -0.6586935 S·S | -1517.629824 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_576_P | -0.6750228 S·S | -1555.2525312 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_676_O | -0.659956 S·S | -1784.521024 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_676_P | -0.6750228 S·S | -1825.2616512 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_784_O | -0.6610374 S·S | -2073.0132864 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_784_P | -0.6750228 S·S | -2116.8715008 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_900_O | -0.6619739 S·S | -2383.10604 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_900_P | -0.6750228 S·S | -2430.08208 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1024_O | -0.6627928 S·S | -2714.7993088 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1024_P | -0.6750228 S·S | -2764.8933888 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1296_O | -0.6641568 S·S | -3442.9888512 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1296_P | -0.6750228 S·S | -3499.3181952 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1600_O | -0.665247 S·S | -4257.5808 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1600_P | -0.6750228 S·S | -4320.14592 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_1936_O | -0.6661384 S·S | -5158.5757696 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_1936_P | -0.6750228 S·S | -5227.3765632 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_2116_O | -0.6665258 S·S | -5641.4743712 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2304_O | -0.6668808 S·S | -6145.9734528 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2304_P | -0.6750228 S·S | -6221.0101248 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_2500_O | -0.6672074 S·S | -6672.074 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2704_O | -0.6675088 S·S | -7219.7751808 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_2704_P | -0.6750228 S·S | -7301.0466048 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_3136_P | -0.6750228 S·S | -8467.4860032 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_3600_P | -0.6750228 S·S | -9720.32832 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_4096_O | -0.6689206 S·S | -10959.5951104 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_4096_P | -0.6750228 S·S | -11059.5735552 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_5184_P | -0.6750228 S·S | -13997.2727808 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_6400_P | -0.6750228 S·S | -17280.58368 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_7744_P | -0.6750228 S·S | -20909.5062528 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_9216_O | -0.6709575 S·S | -24734.17728 (Pauli) | RPC, interior from SOS-W | ready |
+| Heisenberg/square_9216_P | -0.6750228 S·S | -24884.0404992 (Pauli) | RPC, SOS-W `square10_0-1` | ready |
+| Heisenberg/square_16384_O | -0.6719749 S·S | -44038.5470464 (Pauli) | RPC, interior from SOS-W | ready |
+| J1J2/square_144_O_0.8 | -0.5804635 S·S | -334.346976 (Pauli) | SOS-O at J2 = 0.7 plus diagonal bonds, interior from SOS-W | ready |
