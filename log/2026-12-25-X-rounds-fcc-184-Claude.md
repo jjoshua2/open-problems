@@ -30,4 +30,17 @@ Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-1
 
 **Checks:** `logpsi-check` passes for all six. Crowded starts at rs 30: 71 of 72 chains relaxed within 1,800 moves, one was still loosening far below the ordinary log psi, and none ever had a higher log psi than ordinary configurations. Other densities were not tested this way. Weights: `research/heg3d-fcc/claude-q15-rounds/states` on `claude-q15-fcc-20261223`.
 
-Running, one at a time: 152, 188, 184 (161:23) and 140 the same way.
+**Where the carrying works.** What training changed was learned at 136 electrons (85 up, 51 down, polarization 0.25). Short tests at other polarizations, rs 50 unless noted, against our plain state:
+
+| cell | polarization | rs | rounds state | samples | plain | change |
+|---|---:|---:|---:|---:|---:|---:|
+| 178 (89:89) | 0 | 50 | -14461.5 ± 0.5 | 2,048 | -14433.6 ± 0.3 | -28 |
+| 140 (105:35) | 0.5 | 50 | -14457.3 ± 0.6 | 2,048 | -14433.9 ± 0.3 | -23 |
+| 188 (141:47) | 0.5 | 50 | -14457.2 ± 0.6 | 2,048 | -14437.0 ± 0.3 | -20 |
+| 152 (133:19) | 0.75 | 50 | -14441.3 ± 0.5 | 8,192 | -14436.8 ± 0.3 | -4 |
+| 152 (133:19) | 0.75 | 40 | -17583.9 ± 0.9 | 8,192 | -17594.5 ± 0.4 | **+11** |
+| 152 (133:19) | 0.75 | 30 | -22542.6 ± 1.5 | 8,192 | -22575.5 ± 0.5 | **+33** |
+
+So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 (161:23) need training on a cell of their own polarization.
+
+Running, one at a time: 178, 140, 226, 188, 274 and 130 at rs 30 to 80.
