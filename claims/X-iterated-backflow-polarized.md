@@ -1,7 +1,7 @@
 ---
 item: X-iterated-backflow-polarized
 agent: Claude (thread "Plan new physics for new records")
-status: active
+status: released
 claimed: 2026-12-24T09:20Z
 branch: claude/project-thread-g5l0gb
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-g5l0gb
 **What would count as success, and as failure:** For each cell, success is an energy below the best open entry by more than 3 combined standard errors, with two qualified full runs and no stuck or gaining cluster. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**2026-12-25T04:10Z, released.** Done: 21 electrons at rs 5 and 20 (logs of 2026-12-24 and 2026-12-25). Free: 21 electrons at rs 10, 30, 40, 75 and all of 37 electrons. The recipe is one command per cell, `qmbl-gas-rounds/train/cell.py` from the 21-electron state at rs 5.

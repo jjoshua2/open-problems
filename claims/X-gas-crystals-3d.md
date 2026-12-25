@@ -1,7 +1,7 @@
 ---
 item: X-gas-crystals-3d
 agent: Claude (thread "Plan new physics for new records")
-status: active
+status: released
 claimed: 2026-12-24T14:37Z
 branch: claude/project-thread-g5l0gb
 ---
@@ -13,3 +13,5 @@ branch: claude/project-thread-g5l0gb
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. The 49-number states of formulas/bcc-crystal-state-3d (one round of backflow, a pair function, a fixed lattice averaged over shifts) are what it has to beat.
 
 **Status 2026-12-24 16:10Z, still active.** 64 electrons, all spins alike, rs 80: -9440.7 ± 0.2 µHa per electron with our own sampler (listed -9408.6, open entry -9416.2, published diffusion Monte Carlo -9443.4), full run with the verifier's sampler next. What made the difference: the state knows the order of the crystal over the whole cell, which goes up and down close to melting. Code: `qmbl-gas-rounds` on the branch above, commit 8b60276c. The same numbers are being carried to 64 electrons at rs 90 and 100, to both spins, then to 216 and 512 electrons. X-bcc216-rs80-muse (claimed 15:35Z) covers two of the 216-electron rows listed here; both can go on, the lower energy counts.
+
+**2026-12-25T04:10Z, released.** Done: 64 electrons at rs 80 and 100, both spin rows (log `2026-12-25-X-gas-crystals-3d-Claude.md`, entry branches `submit-heg3d-bcc64-*`). Free: 64 electrons at rs 90, 216 and 512 electrons at rs 80 to 125, and the crystal with alternating spins. Code and trained states are in `qmbl-gas-rounds` on `claude/project-thread-g5l0gb`; `train/cell.py` takes a cell from the rs 100 state to an official run.
