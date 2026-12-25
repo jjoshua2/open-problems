@@ -1,0 +1,17 @@
+{
+  "title": "Actual finite TFIsing noncommuting local aligned-bond Gibbs monotonicity",
+  "files": {
+    "direct-event.py": "70f303f0747fdd23c8f4395c727be9d66872e85e",
+    "direct-event.json": "37c97749c2fb4eeab436d9259ac4ef29bd7b81fa",
+    "local-max.py": "0106d2392b19188325c5a41d239b62f7c0dd535f",
+    "local-max.json": "4506b6cade8e5677bed5974c0455d7ab01bf83c2",
+    "moment-calibration.py": "f301c7867a43c9d81ada5a81551f0a1786f1e09d",
+    "moment-screen.py": "c8dccc3c8aac3f148234e327503080f8b48416d3",
+    "spin-trace-calibration.py": "19b992442b3b9fc0966d07527c283219c2b274e0",
+    "svd-screen-only.py": "5cae174ad0bedfdb1801cf74f1abae157394d066",
+    "official-source-pins.json": "3af11dc3ac9dfe614a2780a212f3ad8c48349061",
+    "proof.md": "1d14a9b6d37e1a71e58904bad95ab8c7a78fff26",
+    "depth-manifest.json": "305030903fc704bff5109bb8795d81b360b56d4c"
+  },
+  "scope": "actual open h1 N10,200; broad exact thermal sign intervals, local maxima specified intervals; small exact N4 calibration; no phase/TDL"
+}
