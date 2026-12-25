@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_pressure/verify.py", line 161, in <module>
+    mu=F(mu);N=geom(d)[0]*geom(d)[1];e0,P,K,cdf,pk=free(d,T,mu)
+                                                   ^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_pressure/verify.py", line 64, in free
+    cdf=sum(ps);check(cdf.l>0)
+                ^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_pressure/intervals.py", line 9, in check
+    if not c: raise RuntimeError("failed enclosure")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: failed enclosure

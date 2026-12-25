@@ -1,0 +1,299 @@
+[
+  {
+    "d": 1,
+    "V": 1,
+    "T": "1",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "2078100979557435733014989/4488578634266500000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-955956320990810733014989/1122144658566625000000000",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5,2 / 0"
+    }
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "2",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1/2",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-1",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "5",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1/2",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-1",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "1",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "7659176263552307199044967/23465735902799500000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-1792742287852432199044967/5866433975699875000000000",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5,2 / 0"
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "2",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "6661643819489967430277767/13465735902799500000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-3295209843790092430277767/3366433975699875000000000",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5/2,2 / 0"
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "5",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1/2",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-1",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "1",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "9059314846512307199044967/43465735902799500000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "1807119129187567800955033/10866433975699875000000000",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5,2 / 0"
+    }
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "2",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "7361713110969967430277767/23465735902799500000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-1495279135270092430277767/5866433975699875000000000",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5/2,2 / 0"
+    }
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "5",
+    "source": "90014b562afc68369457309c11a14dd45142b7e2",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1/2",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "staggered_nn_lower": "-1",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "39450967544929589099269/46931471805599000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5/2,2 / 0"
+    }
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "2",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "5",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "15405842928443196366423/28977157268533000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5/2,2 / 0"
+    }
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "2",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "36219389885329589099269/46931471805599000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5/2,2 / 0"
+    }
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "5",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "1",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "fixed"
+    }
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "44377132508321143263791/149013877113318000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "2,1/3 / 0"
+    }
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "2",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "37494828595482089099269/84054651081081000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "5/2,3/2 / 0"
+    }
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "5",
+    "source": "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "matching": {
+      "Cmin": "0",
+      "Cmax": "31563133633134205763791/38931471805599000000000",
+      "neg": "0",
+      "M2": "0",
+      "strong_prob": "0",
+      "positive_bonds": 0,
+      "lower_witness": "fixed",
+      "upper_witness": "2,2 / 0"
+    }
+  }
+]

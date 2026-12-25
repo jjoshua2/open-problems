@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_pressure_physical/verify.py", line 115, in <module>
+    check(new[key][0]>=old[key][0]and new[key][1]<=old[key][1])
+  File "/workspace/scratch/11ceae138d77/qmbl_tv_pressure_physical/intervals.py", line 9, in check
+    if not c: raise RuntimeError("failed enclosure")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: failed enclosure

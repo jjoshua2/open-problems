@@ -1,0 +1,92 @@
+[
+  {
+    "id": "chain_32_P_16_1",
+    "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "pin": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "live": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "ok": true,
+    "attrs": [
+      32,
+      {
+        "Nf": 16,
+        "V": 1
+      },
+      "P"
+    ]
+  },
+  {
+    "id": "chain_32_P_16_2",
+    "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "pin": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "live": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "ok": true,
+    "attrs": [
+      32,
+      {
+        "Nf": 16,
+        "V": 2
+      },
+      "P"
+    ]
+  },
+  {
+    "id": "chain_32_P_16_4",
+    "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "pin": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "live": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "ok": true,
+    "attrs": [
+      32,
+      {
+        "Nf": 16,
+        "V": 4
+      },
+      "P"
+    ]
+  },
+  {
+    "id": "square_64_P_32_1",
+    "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "pin": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "live": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "ok": true,
+    "attrs": [
+      64,
+      {
+        "Nf": 32,
+        "V": 1
+      },
+      "P"
+    ]
+  },
+  {
+    "id": "square_64_P_32_2",
+    "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "pin": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "live": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "ok": true,
+    "attrs": [
+      64,
+      {
+        "Nf": 32,
+        "V": 2
+      },
+      "P"
+    ]
+  },
+  {
+    "id": "square_64_P_32_4",
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "pin": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "live": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "ok": true,
+    "attrs": [
+      64,
+      {
+        "Nf": 32,
+        "V": 4
+      },
+      "P"
+    ]
+  }
+]

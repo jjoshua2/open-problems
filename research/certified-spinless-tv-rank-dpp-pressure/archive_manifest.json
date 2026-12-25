@@ -1,0 +1,39 @@
+{
+  "archive": "qmbl_tv_pressure.tar.gz",
+  "encoding": "ordered standalone base64 chunks, decode each and concatenate",
+  "sha256": "a39fe385c54bd5bb4ddd8b8287ad20380200ea5ca0d825fcbc3df13eb8f84a94",
+  "size": 54266,
+  "parts": [
+    {
+      "part": 0,
+      "sha": "731c3d253dcf3c2d8606a41eea01e1317568dd91",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "sha": "9bd8b38a36b1858126cce94b93367c3268ab9f2b",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "sha": "e4eaab861a0517b9bdd677a8d456c4ef7e62842b",
+      "decoded_bytes": 6266
+    }
+  ],
+  "files": {
+    "supplement_rows.json": "e607a12f92020ec2ced5aa8fa3eef5ca7e7d1eb6",
+    "verify_initial_cdf_floor.py": "9ba613ea1797299d6d7c4668de6bf3acf8271af4",
+    "supplement.py": "ff478436345431ac8d9e5e7d5f707a3320c0039d",
+    "initial_cdf_floor_error.log": "30252af91bbb47984f5dd311ecaa9c42a87012c2",
+    "rows.json": "913bd529824e58ef81dc385b9169de9a4ceef299",
+    "README.md": "1c94fea11abc8ed471fa404c0469a8aa3f39be3d",
+    "plaque_primitives.py": "0d9ef8efb9b3d50baa30f329780451883d72a5c5",
+    "final_composite.json": "6bcf0ddb4f5069ef66262153e7b0ff2fe44e3f55",
+    "supplement.log": "68a9bb407104cbac7fc72fa308bd918641678e2a",
+    "intervals.py": "00b407b49a59811695c251b1a3d59270aec53b34",
+    "initial_cdf_floor.log": "b3bf0e10191467cc02f9410f7305708f26fe3f61",
+    "verify.py": "155ab5570cd5faffe78798f167b53ebe7ae624dd",
+    "SHA256SUMS": "daf2c401a4e22f7bdb4da744f05a8495ae7883d2",
+    "replay.log": "4196c47f957fc412dc1746bb11116d782177c7db"
+  }
+}
