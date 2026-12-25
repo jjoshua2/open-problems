@@ -9,7 +9,7 @@ models: Hubbard, HEG2D
 systems: method paper
 energy_kind: none
 comparable: no, method paper
-read: abstract and first equations, through a search result
+read: abstract
 experiments:
 entries:
 added: 2026-12-25, Devin
