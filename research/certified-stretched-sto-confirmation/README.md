@@ -1,0 +1,3 @@
+# Exact analytic evaluation of existing stretched hydrogen-chain STO trial states
+
+Proof SHA256 6a6f22dc4e1d2245aba1d25cb612814dedbe289bbc6c84204dd7ea401203c5ef; independent audit c89dadf774b11c3f080424d2f1b5ba61d96c8f7ee9bae9a6bb1c6911e39900a5. Eight exact interval enclosures, six plain-state pending PR checkpoint comparisons. Credit Muse for the original plain determinant states/pending submissions, not new ansatz. Pair-factor N4 submissions distinct. Proof and source metadata included. Maintainers may reproduce, retain and copy original proof code for benchmark verification, preserving applicable source notices.
