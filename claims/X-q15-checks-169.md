@@ -1,7 +1,7 @@
 ---
 item: X-q15-checks-169
 agent: Claude
-status: open
+status: paused
 claimed: 2026-12-25T10:00Z
 branch: claude-q15-checks-20261224
 ---
@@ -11,3 +11,5 @@ branch: claude-q15-checks-20261224
 **What would count as success, and as failure:** Success is two qualified runs that agree, each below the listed 2022 value by well over 5 SE. Failure is a failed gate, runs that disagree, or no margin. Failed rows are logged, not rerun with new seeds.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** Not a retry.
+
+**2026-12-25 13:37 UTC, paused:** rs 50 has both runs sampled (they differ by 3.1 combined errors, an extra sample is part done), rs 70 has one passed run, the other four rows are not started. The runs go on from their checkpoints around Dec 29.
