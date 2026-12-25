@@ -1,0 +1,186 @@
+{
+ "instance_id": "HEG2D/square_74_P_37_37_30",
+ "state": "ac524a1e8c0789fc",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 74 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -2.3658883644096615,
+ "sigma_total": 1.4559098145552016e-05,
+ "energy_per_site": -0.03197146438391434,
+ "sigma_per_site": 1.9674456953448671e-07,
+ "variance_total": 6.024998419647329e-06,
+ "v_score": null,
+ "einf": null,
+ "dof": 74,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0252"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 23438, tail 35383, IAT 2.27"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.23, halves z -0.94, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.45 (sqrt-n 2.93, 0.1% 2.45)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.062 at +1.47, weight 1.19"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0037311825736628,
+  "e_rhat_bulk": 1.0037311825736628,
+  "e_rhat_folded": 1.002692468570842,
+  "logabs_rhat": 1.025213500693103,
+  "logabs_rhat_bulk": 1.025213500693103,
+  "logabs_rhat_folded": 1.0051600080251384,
+  "ess_bulk": 23438.468748771607,
+  "ess_tail": 35382.99700395346,
+  "ess_raw": 28832.100856177633,
+  "iat": 2.273022015527464,
+  "tau_netket": 0.6365110077637319,
+  "sigma": 1.4559098145552016e-05,
+  "sigma_iat": 1.4455739866592254e-05,
+  "sigma_blocking": 1.4559098145552016e-05,
+  "sigma_chain_means": 1.3875695522945185e-05,
+  "sigma_ratio_max_min": 1.0492517741886698,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.232347009626465,
+  "halves_z": -0.9385050627935165,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.445053467366696,
+  "alpha_sqrt_n": 2.932547578638359,
+  "alpha_0p1pct": 2.445053467366696,
+  "trim_1e-4_shift_iid_sigma": 0.10047094567744651,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0625,
+  "high_chain_delta_logabs": 1.4723592112496817,
+  "mode_weight": 1.1878318853272574,
+  "logabs_chain_median_spread": 3.7423411195666176
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 2735.221905708313,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 260774,
+ "n_burn": 148000,
+ "record": {
+  "energy_total": -2.342988,
+  "sigma_total": 0.000296,
+  "energy_per_site": -0.031662,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "margin_per_site": 0.0003094643839143443,
+ "z_vs_record": 77.27268045004023,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "ac524a1e8c0789fc",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.00852672106138703 (kappa 0.00874476) vs hf.mjs formula -0.00852672106138704"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.304559641063241e-06,
+   "pass": true,
+   "mean_gap": 1.6869506930250466e-08,
+   "mean_limit": 2.4559098145552016e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.30e-06); mean 0.17451702 vs 0.17451703, gap 1.69e-08 (limit 2.46e-06: 0.1 of the error bar 1.46e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.013157885987726086,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.17280035 vs mean 1/2 |grad log psi|^2 0.17279359 (difference +6.76e-06 +- 5.13e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 3.3006486432896054e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.753476223742312,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 53.17 bohr, times 53.17 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 4.964429890424643,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.96 (electron 18 to 47 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 7.946035544378995e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 3.410605131648481e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (80 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 2.2737367544323206e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 12.149583565998261,
+ "local_energy": "verifier Ewald (kappa 0.00874476) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.03197146438391434,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 3.73e-14 Ha on 8 samples"
+}

@@ -1,0 +1,204 @@
+{
+ "instance_id": "HEG2D/square_90_P_45_45_30",
+ "state": "be8ceb832c176a92",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 90 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -2.8769939322083773,
+ "sigma_total": 1.8815214785714624e-05,
+ "energy_per_site": -0.03196659924675975,
+ "sigma_per_site": 2.090579420634958e-07,
+ "variance_total": 8.389711435752344e-06,
+ "v_score": null,
+ "einf": null,
+ "dof": 90,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0275"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 24235, tail 35427, IAT 2.22"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.12"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.84, halves z -0.01, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.39 (sqrt-n 2.63, 0.1% 2.39)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.094 at +1.26, weight 1.16"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0041188970705537,
+  "e_rhat_bulk": 1.0041188970705537,
+  "e_rhat_folded": 1.002282315173383,
+  "logabs_rhat": 1.0275401815687084,
+  "logabs_rhat_bulk": 1.0275401815687084,
+  "logabs_rhat_folded": 1.0056903352176687,
+  "ess_bulk": 24235.47375071008,
+  "ess_tail": 35427.04935027893,
+  "ess_raw": 29578.017083253773,
+  "iat": 2.215699579033126,
+  "tau_netket": 0.6078497895165631,
+  "sigma": 1.8815214785714624e-05,
+  "sigma_iat": 1.6841818549579924e-05,
+  "sigma_blocking": 1.7155897493541875e-05,
+  "sigma_chain_means": 1.8815214785714624e-05,
+  "sigma_ratio_max_min": 1.1171723962186921,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.8355286858403966,
+  "halves_z": -0.011765836948665386,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.392728423487215,
+  "alpha_sqrt_n": 2.625223531064546,
+  "alpha_0p1pct": 2.392728423487215,
+  "trim_1e-4_shift_iid_sigma": -0.43633096387899883,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.09375,
+  "high_chain_delta_logabs": 1.2591852358207234,
+  "mode_weight": 1.1632837879794025,
+  "logabs_chain_median_spread": 4.488966726868625
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 4736.777861356735,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 554607,
+ "n_burn": 180000,
+ "record": {
+  "energy_total": -2.856357,
+  "sigma_total": 1.8e-05,
+  "energy_per_site": -0.0317373,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Sam Azadi, N. D. Drummond, and Sam M. Vinko, Quantum Monte Carlo study of the phase diagram of the two-dimensional uniform electron liquid, Phys. Rev. B 110, 245145, arXiv:2405.00425, doi:10.1103/PhysRevB.110.245145"
+ },
+ "margin_per_site": 0.0002292992467597473,
+ "z_vs_record": 792.5494133737177,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.031919,
+  "bound_type": "projected",
+  "method": "FN-DMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.031919,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  },
+  {
+   "energy_per_site": -0.03151,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "be8ceb832c176a92",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 8.673617379884035e-19,
+   "pass": true,
+   "detail": "xi -0.00773172967017794 (kappa 0.00792944) vs hf.mjs formula -0.00773172967017794"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 2.1067094691240573e-06,
+   "pass": true,
+   "mean_gap": 1.1248035725053285e-07,
+   "mean_limit": 2.8815214785714623e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.11e-06); mean 0.21020096 vs 0.21020108, gap 1.12e-07 (limit 2.88e-06: 0.1 of the error bar 1.88e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.09077458288169167,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.21021413 vs mean 1/2 |grad log psi|^2 0.21016295 (difference +5.12e-05 +- 5.64e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 3.4605429632961204e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.600580573237581,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 53.17 bohr, times 53.17 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 6.739096581987159,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.74 (electron 73 to 4 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 7.448621799571012e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 5.684341886080801e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (96 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 3.410605131648481e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 12.198987214176015,
+ "local_energy": "verifier Ewald (kappa 0.00792944) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.03196659924675975,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 7.24e-14 Ha on 8 samples"
+}
