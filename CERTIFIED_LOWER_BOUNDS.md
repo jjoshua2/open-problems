@@ -5790,3 +5790,12 @@ Credited source Claude f597a26863d9c95bd7a5e8769c91d8abbd2cd48b. Verify using co
 | ShastrySutherland/square_256_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -36678264/78125 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
 | ShastrySutherland/square_324_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -371367423/625000 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
 | ShastrySutherland/square_400_O_J0.8_Jd1 | -4584783/10000000 S·S/site | -4584783/6250 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
+
+
+### Helium analytic logarithmic Hylleraas residual and stronger Temple spectral gap (2026-12-25 UTC)
+
+Exact radial and angular residual moments expressed using rational numbers, ln2 and pi² with rigorous enclosures, including gamma logarithmic moments and multiscale cusp-correct trial. Independent positive pair-potential inequality and hydrogen compression gap yield first excited lower −2.361955630679857. Exact residual variance 2.14345582827e−7; proved outward lower improves old box-integration proof by 3.0635620715e−6 Ha. Reported 1990 literature result −2.90372437703413 remains stronger by 3.79796e−7 Ha and is not independently reproduced; no literature-best claim. [Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/e60bb6d07a42ef45b7642ad1d1b6457bebf23e17/research/certified-helium-analytic-residual).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Atom/He_q0_s0_none | -145186237841504724808444213/50000000000000000000000000 Ha total | -145186237841504724808444213/50000000000000000000000000 | ATOM-HE-ANALYTIC-LOG-TEMPLE | ready, exact independent replay; historical stronger proof not reproduced |
