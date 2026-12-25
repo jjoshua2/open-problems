@@ -321,3 +321,7 @@ Exact nine-spin triangle projector/Casimir proof, independently verified all ten
 ## Crossed-ruby spin-half local triangle-sector constraints
 
 Triangle-center graph motifs support exact SU2 invariant Casimir/projector affine witnesses. Spin-half rederive coefficients rather than borrow spin-one or pair bounds; literal full Mz=1/2 direct swap basis plus exact integer Schur elimination independently checks all sectors. Stronger p1/p2 and exact p1=0 finite permutation-symmetric manifold, TDL energy implication only. Tetra entropy Shearer + unconstrained trace-zero Gibbs and zero seam pure product give rigorously bounded all-T and low-T local probabilities. Quintet-zero nonwin retained. [Audit and exact source](research/certified-crossedruby-half-triplet-quintet/AUDIT.md), no phase or energy record.
+
+## Finite Kitaev: signed Walsh XOR reserve allocation
+
+[Exact proof and independent replay](research/certified-kitaev-xor-reserve-refinement/INDEPENDENT_AUDIT.md). A negative parity coefficient S=A xor B can be paid by two positive supports through x_S≤x_A+x_B; exact cumulative reserve allocation plus remaining union bound gives strictly stronger ground sector caps (98:12/36,242:24/100,cylinder:9/30). Same Hermite majorants, exact all-source physical projection, independent BFS/moment/dual-norm trial arithmetic; negative winding allowance preserved. One cylinder unconditional lower gain .010503353 raw, no other lower/finite-T/TDL or phase claim. Higher-degree and targeted-prefix nonwins retained.

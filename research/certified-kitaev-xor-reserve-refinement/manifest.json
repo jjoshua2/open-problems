@@ -1,0 +1,36 @@
+{
+  "archive": "qmbl_kitaev_walsh_refine.tar.gz",
+  "sha256": "a2b85c2010d5be8e15a6bfb660432721f22fac2a11d05775ad731851a1168a55",
+  "parts": [
+    {
+      "part": 0,
+      "sha": "beeb14004dd0c10bb7f694a1cdf819f20b5adf77",
+      "size": 66668
+    },
+    {
+      "part": 1,
+      "sha": "95703f74eae320d9d8624c9b395875ab3e800c95",
+      "size": 66668
+    },
+    {
+      "part": 2,
+      "sha": "3c4c278e193d84fde2791d7d32797c729765fd54",
+      "size": 66668
+    },
+    {
+      "part": 3,
+      "sha": "274e3b4d5eee7632daadd61e656d4ea5ee3de14d",
+      "size": 66668
+    },
+    {
+      "part": 4,
+      "sha": "005c8287a6ee0df478e06edd6d10518309d287cc",
+      "size": 66668
+    },
+    {
+      "part": 5,
+      "sha": "c9faeaccd366b58c6e11fff03bf29d775935e829",
+      "size": 1212
+    }
+  ]
+}
