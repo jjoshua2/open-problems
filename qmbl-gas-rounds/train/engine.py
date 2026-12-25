@@ -22,7 +22,7 @@ i4 = lambda a: np.ascontiguousarray(a, np.int32)
 def library(dim, real='float'):
     src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{real[0]}.so')
     if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):
-        flags = '-O3 -march=native -ffast-math -fopenmp -shared -fPIC'.split()
+        flags = '-O3 -march=native -ffast-math -fopenmp -shared -fPIC -fno-gnu-unique'.split()  # the last one: else the 2D and the 3D library share static variables of different size in one process
         subprocess.run(['g++', *flags, f'-DDIM={dim}', f'-DREAL={real}', src, '-o', lib + f'.{os.getpid()}'], check=True)
         os.replace(lib + f'.{os.getpid()}', lib)
     l = C.CDLL(lib)
@@ -146,6 +146,8 @@ def complete(p):
         p = {**p, 'cq': np.zeros((0, len(LIFT_S)))}
     if 'D0' not in p:
         p = {**p, **switched(p, 0)}
+    if 'P2' not in p:
+        p = {**p, 'P2': np.zeros((0, 4, 3))}
     return p
 
 
@@ -170,7 +172,7 @@ class Engine:
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
         s.names = ['t', 'c', 'b', 'cs', 'bs', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]
-        s.names += [f'D{r}' for r in range(s.rounds)]  # the trained numbers, in this order
+        s.names += [f'D{r}' for r in range(s.rounds)] + ['P2']  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
@@ -204,6 +206,10 @@ class Engine:
         s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts, f8(p['mid'])]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
         s.lib.net_joint(s.net, int(joint))
+        if p['P2'].size:  # second-order terms; the first wave of an orbital is a filled one
+            assert p['P2'].shape == (2, 4, 3)
+            low = [np.asarray(w)[: s.n if joint else k, 0, : c.dim] for w, k in zip(p['wave'], (s.nup, s.n - s.nup)) if k]
+            s.lib.net_second(s.net, C.c_double(float(p.get('far', c.rc))), ptr(f8([q.T @ q / len(q) for q in (low[0], low[-1])])))
         s.size = s.lib.net_size(s.net)
         n = np.cumsum([0] + [np.size(p[k]) for k in s.names])
         s.where = {k: slice(n[i], n[i + 1]) for i, k in enumerate(s.names)}

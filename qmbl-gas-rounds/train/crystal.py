@@ -145,6 +145,28 @@ def lowest(N, rs, look=6):
     return min(out, key=lambda b: b[:2])[2:] if out else None
 
 
+def crowded(N, X, starts=6, seed=0):
+    """a lattice X (its points, stretched to the cell of N electrons) with the other N - len(X) electrons between its sites, all relaxed: M, Z, positions of the lowest one found"""
+    from scipy.optimize import minimize
+
+    c, rng, L, best = Cell(N), np.random.default_rng(seed), np.sqrt(np.pi * N), None
+
+    def f(x):
+        e, g = c.energy(x.reshape(-1, 2))
+        return e, g.ravel()
+
+    for _ in range(starts):
+        y = rng.random((2000, 2)) * L
+        d = y[:, None] - X
+        far = np.argsort(-((d - L * np.round(d / L)) ** 2).sum(-1).min(1))[:200]
+        x = np.concatenate([X + rng.normal(size=X.shape) * 0.05, y[rng.choice(far, N - len(X), replace=False)]])
+        r = minimize(f, x.ravel(), jac=True, method='L-BFGS-B', options=dict(maxiter=1000, ftol=1e-13, gtol=1e-6, maxcor=20))
+        if best is None or r.fun < best.fun:
+            best = r
+    x = best.x.reshape(-1, 2)
+    return best.fun / N, np.sqrt(c.modes(x).clip(0)).sum() / 2 / N, x
+
+
 if __name__ == '__main__':
     for N in map(int, sys.argv[1:] or (21, 26, 37, 42, 57, 58, 69, 74, 90, 113, 114)):
         for rs in (30, 40, 50, 75):

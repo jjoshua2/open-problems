@@ -11,6 +11,7 @@ from scipy.special import j0
 from train import *
 from start import *
 from parquet import Liquid
+from second import numbers, rule
 
 
 def refit(f, r, w, rc, K):
@@ -27,6 +28,15 @@ def transform(c, K, k):
     x = r[:, None] * k
     w = 4 * np.pi * r[:, None] ** 2 * np.sinc(x / np.pi) if c.dim == 3 else 2 * np.pi * r[:, None] * j0(x)
     return (w.T @ f) * c.rc / 6000 / (4 * np.pi / 3 if c.dim == 3 else np.pi)
+
+
+def no_cliff(u):
+    """radial functions u[kind] of a later round without a cliff at short distance. Electrons of a crystal never come closer than about 0.9 there, so the first number (the function around r = 0,
+    felt below 1) has no weight in training and can run away: -310 at 69 electrons, rs 75, -7,610 at 113. A walker with a pair closer than 0.8 then sits on a slope where the local energy is
+    1e4 to 1e6 too low and hardly gets away; random starts lose 500 moves there. A number that has run away is put on the straight line through the next two, all others stay"""
+    u = np.array(u, float)
+    u[:, 0] = np.where(abs(u[:, 0]) > 3 * abs(u[:, 1]) + 3, 2 * u[:, 1] - u[:, 2], u[:, 0])
+    return u
 
 
 def plasma(c, k):
@@ -164,6 +174,19 @@ def without_order(p):
     return {**p, **switched(p, 0)}
 
 
+def second_order(P, dim0, rs0, ups0, downs0, dim1, rs1, ups1, downs1):
+    """the second-order numbers for another density or spin: they follow the rule of second.py for the new system over that for the old one (at the wave number 1.5, where they matter most). Pairs that
+    the source doesn't have start from the rule, with S = -sum W"""
+    size = lambda *a: np.exp(-((1.5 * np.array([0.7, 1.1, 1.7])) ** 2) / 2) * np.array([0.7, 1.1, 1.7]) ** a[0] @ rule(*a)
+    out = P * size(dim1, rs1, ups1, downs1) / size(dim0, rs0, ups0, downs0)
+    new = rule(dim1, rs1, ups1, downs1)
+    if dim0 != dim1:
+        return numbers(new, new * (downs1 > 0))
+    if downs1 and not downs0:
+        out[1] = numbers(new, new)[1]
+    return out if downs1 else out * np.array([1.0, 0.0])[:, None, None]
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('source')
@@ -198,6 +221,8 @@ if __name__ == '__main__':
     w = np.where(r < 0.5, 1e-4, np.where(r < 1.2, 0.3, 1.0))
     rounds, kinds = len(p0['top']), len(p0['u0'])
     value = lambda u: np.asarray(radial(jnp.asarray(r), c0.rc, K0)) @ u
+    if crystal:
+        p0 = {**p0, **{f'u{q}': no_cliff(p0[f'u{q}']) for q in range(1, rounds)}}
     if liquid and crystal:
         p0 = without_order(p0)
     p = {k: v for k, v in p0.items() if k not in ('order', 'star', 'f', 'm', 'lattice', 'down', 'ramp')}
@@ -219,6 +244,11 @@ if __name__ == '__main__':
         for k in p:
             if k == 'b' or (k[-1].isdigit() and k != 'u0' and k[:-1] in ('u', 'e', 'E', 'B', 'C', 'A', 'L', 'H', 'V', 'W', 'h')):
                 p[k] = np.zeros_like(p[k])
+    if p0['P2'].size:  # the second-order terms: the numbers of a crystal say nothing about a liquid, and there is nothing to gain in a crystal
+        i = i0['params']
+        q = rule(c1.dim, rs1, ups, downs)
+        p['P2'] = second_order(p0['P2'], c0.dim, rs0, int(i['N_up']), int(i['N_dn']), c1.dim, rs1, ups, downs) if liquid != crystal and not a.fresh else numbers(q, q * (downs > 0))
+        p['far'] = np.minimum(p0.get('far', c0.rc), c1.rc)  # the end of the functions stays, so that the numbers keep their meaning
     rng = np.random.default_rng(0)
     if liquid:
         waves = [orbitals(c1, m) for m in (ups, downs) if m]
@@ -240,9 +270,7 @@ if __name__ == '__main__':
         p['cq'] = np.zeros((0, len(LIFT_S)))
         stars = (a.seen if a.seen >= 0 else min(p0['q0'].size // WINDOWS + max(more, 0), p['f'].shape[1])) if p0['q0'].size or a.seen > 0 else 0
         p |= restar(p, stars, a.wide or min(float(p0['wide']) if p0['q0'].size else float(p['reach']), c1.rc))
-        X = site.reshape(-1, c1.dim)
-        X = np.concatenate([X, rng.random((n1 - len(X), c1.dim)) * c1.box]) if len(X) < n1 else X
-        x = (X[None] + rng.normal(size=(a.walkers, n1, c1.dim)) * 0.8 / rs1**0.25).reshape(a.walkers, -1) * rs1
+        x = (places(c1, site.reshape(-1, c1.dim), n1, a.walkers, rng) + rng.normal(size=(a.walkers, n1, c1.dim)) * 0.8 / rs1**0.25).reshape(a.walkers, -1) * rs1
     eng, tau = Engine(i1, p), 0.05 * rs1**1.5 / n1 ** (1 / 3)
     for i in range(2 * n1 // 10 if liquid else 0):  # from random places: plain moves first, those along the drift can end in a trap right next to a zero of psi
         x, _, ac = eng.sample(p, x, tau / 6, 10, 1000 + i, drift=0)
@@ -260,6 +288,12 @@ if __name__ == '__main__':
     e = eng.energy(p, x)[0] / n1 * 1e6
     np.savez(a.out, instance=json.dumps(i1), **({} if liquid else {'site': site}), x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
     if not liquid:
-        D = np.linalg.eigvalsh(dynamical(P1, lattice_waves(c1, P1)))
-        print('harmonic crystal %.1f uHa per electron' % (1e6 * (madelung(P1) / rs1 + np.sqrt(np.clip(D, 0, None)).sum() / 2 / len(D) / rs1**1.5)))
+        if site.size // c1.dim < n1:
+            import crystal as cr
+
+            M, Z, _ = cr.crowded(n1, site[0])
+            print('harmonic crystal of %d sites with the other electrons between them %.1f uHa per electron (M %.6f, Z %.4f)' % (len(site[0]), 1e6 * (M / rs1 + Z / rs1**1.5), M, Z))
+        else:
+            D = np.linalg.eigvalsh(dynamical(P1, lattice_waves(c1, P1)))
+            print('harmonic crystal %.1f uHa per electron' % (1e6 * (madelung(P1) / rs1 + np.sqrt(np.clip(D, 0, None)).sum() / 2 / len(D) / rs1**1.5)))
     print('%d numbers; sampled %.1f +- %.1f, median %.1f, spread %.1f, acceptance %.2f; misfit of the pair function %.4f' % (eng.size, e.mean(), e.std() / len(e) ** 0.5, np.median(e), e.std(), ac, max(v[2] for v in u0)))

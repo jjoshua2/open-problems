@@ -57,7 +57,7 @@ def madelung(P):
 
 
 def lattice_waves(c, P):
-    """one wave of the cell for every vibration of the lattice P"""
+    """one wave of the cell for every vibration of the lattice P, as many as it has points in the cell (fewer than electrons if some sit between the sites)"""
     k = np.concatenate([np.zeros((1, c.dim)), np.stack([c.k, -c.k], 1).reshape(-1, c.dim)])
     f = k @ P.T / (2 * np.pi)  # a wave is known by its phases along the lattice vectors
     seen, out = set(), []
@@ -66,7 +66,8 @@ def lattice_waves(c, P):
         if t not in seen:
             seen.add(t)
             out.append(v)
-    assert len(out) == c.n, (len(out), c.n)
+    points = c.box.prod() / len(c.points) / abs(np.linalg.det(P))
+    assert abs(len(out) - points) < 1e-6 * points, (len(out), points)
     return np.array(out)
 
 
@@ -74,7 +75,7 @@ def start(c, P, K, shells, smooth=1e-3, backflow=0, width=None):
     """a, u, c (, eta) over sqrt(rs), and the zero-point energies of the state and of the lattice"""
     qs = lattice_waves(c, P)
     D = dynamical(P, qs)
-    exact = np.sqrt(np.clip(np.linalg.eigvalsh(D), 0, None)).sum() / 2 / c.n
+    exact = np.sqrt(np.clip(np.linalg.eigvalsh(D), 0, None)).sum() / 2 / len(qs)
     m = np.stack(np.meshgrid(*[np.arange(-9, 10)] * c.dim, indexing='ij'), -1).reshape(-1, c.dim)
     R = m @ P
     r = np.linalg.norm(R, axis=1)
@@ -89,7 +90,7 @@ def start(c, P, K, shells, smooth=1e-3, backflow=0, width=None):
     back = np.einsum('qr,rk,rab->kqab', cq, B1 * r[:, None], nn) + np.einsum('qr,rk,ab->kqab', cq, B0, one)
     phase = lambda v: tuple(u % 1 for u in np.round((v @ P.T / (2 * np.pi)) % 1, 6).tolist())
     at = {phase(q): i for i, q in enumerate(qs)}
-    wave = np.zeros((shells, c.n, c.dim, c.dim))
+    wave = np.zeros((shells, len(qs), c.dim, c.dim))
     for s, k2 in enumerate(c.shells[:shells]):
         for k in c.k[c.k2 == k2]:
             for v in (k, -k):
@@ -99,12 +100,12 @@ def start(c, P, K, shells, smooth=1e-3, backflow=0, width=None):
 
     def energy(v):
         a, t, e = jnp.exp(v[0]), v[1 : 1 + K + shells], v[1 + K + shells :]
-        M = jnp.eye(c.dim) + (jnp.einsum('k,kqab->qab', e, back) if backflow else jnp.zeros((c.n, 1, 1)))
+        M = jnp.eye(c.dim) + (jnp.einsum('k,kqab->qab', e, back) if backflow else jnp.zeros((len(qs), 1, 1)))
         w = 2 * a * jnp.einsum('qca,qcb->qab', M, M) + jnp.einsum('k,kqab->qab', t, J)
         w = w[1:]
         ev = jnp.linalg.eigvalsh(w)[:, 0]
         w = w + jnp.eye(c.dim) * jnp.where(ev < 0.02, 0.02 - ev, 0.0)[:, None, None]
-        E = jnp.sum(jnp.trace(w, axis1=1, axis2=2) + jnp.trace(Dj @ jnp.linalg.inv(w), axis1=1, axis2=2)) / 4 / c.n
+        E = jnp.sum(jnp.trace(w, axis1=1, axis2=2) + jnp.trace(Dj @ jnp.linalg.inv(w), axis1=1, axis2=2)) / 4 / len(qs)
         rough = smooth * (jnp.sum((d3 @ t[:K]) ** 2) + (100 * jnp.sum((d3 @ e) ** 2) if backflow else 0.0))
         return E + rough + 1e3 * jnp.sum(jnp.where(ev < 0.02, (0.02 - ev) ** 2, 0.0)), E
 

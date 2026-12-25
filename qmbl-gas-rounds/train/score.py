@@ -129,14 +129,15 @@ def collect(*a, **k):
 
 
 CT.local_energy_parts_fn, CT.collect = patched, collect
-card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=4, method='fwdlap')
+few = 4 if n < 80 else 1  # samples at once in the generic Laplacian, which needs more than 2 GB for each at 114 electrons
+card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=few, method='fwdlap')
 # the verifier's own Laplacian on some of the recorded samples
 cell = CT.cell_from_instance(inst)
 el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f0(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
 some = max(8, 4 * round(16 * min(1, 26 / n) ** 2))
 k = kept[:: max(1, len(kept) // some)]
 x, e = np.concatenate([a for a, _ in k]), np.concatenate([b for _, b in k])
-d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
+d = np.concatenate([np.asarray(el(x[i : i + few])[0]) for i in range(0, len(x) - few + 1, few)])
 worst = np.max(abs(d - e[: len(d)]))
 if off:
     print('took positions recorded before; log|psi| of every 16th step against the recorded one: largest difference', max(off))

@@ -48,6 +48,16 @@ def lattice_of(instance):
     return square(n, nup, float(q['rs']))
 
 
+def places(c, X, n, walkers, rng):
+    """positions of n electrons for every walker: the sites X, and for the electrons beyond their number places of their own in the widest gaps between the sites"""
+    out = np.tile(X, (walkers, 1, 1))
+    if len(X) < n:
+        y = rng.random((4000, c.dim)) * c.box
+        y = y[np.argsort(-c.nearest(y[:, None] - X, np)[1].min(1))[:400]]
+        out = np.concatenate([out, y[rng.integers(len(y), size=(walkers, n - len(X)))]], 1)
+    return out
+
+
 def empty(kinds, K, G, L, rounds):
     """numbers of all rounds, zero"""
     p = {'b': np.zeros(0)}
@@ -83,9 +93,7 @@ if __name__ == '__main__':
     wave = np.stack([orbitals(c, len(X) + (0 if extra is None else len(extra[i])), lattice, X[0], None if extra is None else extra[i]) for i, X in enumerate(site)])
     p |= dict(wave=wave, t=shares(lambda x: np.exp(-x / (4 * o['a'] * s))), c=o['c'] * s, b=np.zeros(a.shells), u0=np.tile(o['u'] * s, (kinds, 1)), lattice=lattice, down=down, first=np.array(a.first), top=np.tile(a.top, (a.rounds, 1)))
     rng = np.random.default_rng(0)
-    X = site.reshape(-1, c.dim)
-    X = np.concatenate([X, rng.random((n - len(X), c.dim)) * c.box]) if len(X) < n else X
-    x = (X[None] + rng.normal(size=(a.walkers, n, c.dim)) * 0.8 / rs**0.25).reshape(a.walkers, -1) * rs
+    x = (places(c, site.reshape(-1, c.dim), n, a.walkers, rng) + rng.normal(size=(a.walkers, n, c.dim)) * 0.8 / rs**0.25).reshape(a.walkers, -1) * rs
 
     eng, tau = Engine(inst, p), 0.05 * rs**1.5 / n ** (1 / 3)
     for i in range(12):

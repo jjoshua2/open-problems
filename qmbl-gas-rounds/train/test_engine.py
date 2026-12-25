@@ -41,6 +41,12 @@ def cases():
         ('bcc 9+7 crystal, one determinant', q('bcc', 9, 7, 80), 1, 0, dict(rounds=2, K=5, shells=2, gr=3, lr=2, first=1)),
         ('fcc 14 alike, one round, no sums', q('fcc', 14, 0, 30), 1, 0, dict(rounds=1, K=5, shells=2, gr=0, lr=0, first=1)),
         ('fcc 9+5, waves', q('fcc', 9, 5, 5), 2, 9, dict(rounds=2, K=5, shells=3, gr=2, lr=1, first=1)),
+        ('square 13 alike, second order', q('square', 13, 0, 5), 1, 13, dict(rounds=2, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('sc 7+7, waves, second order', q('sc', 7, 7, 5), 2, 7, dict(rounds=2, K=5, shells=1, gr=2, lr=1, first=0)),
+        ('square 9+5, waves, second order, short', q('square', 9, 5, 5), 2, 9, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('bcc 16 alike, crystal, second order', q('bcc', 16, 0, 80), 1, 0, dict(rounds=2, K=5, shells=2, gr=2, lr=2, first=1)),
+        ('triangular 7+5 crystal, second order', q('triangular', 7, 5, 40), 2, 1, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('bcc 9+7 crystal, one determinant, second order', q('bcc', 9, 7, 80), 1, 0, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
     ]:
         c = state.Cell(ins['lattice'], ins['params']['N_up'] + ins['params']['N_dn'])
         p = numbers(c, rng, ch=ch, **kw)
@@ -65,6 +71,9 @@ def cases():
         if 'waves' in name and spins == 2:
             p['cq'] = rng.standard_normal((3, 4))
             p |= {k: 0.2 * rng.standard_normal((2, len(p['c']))) for k in ('cs', 'bs')}
+        if 'second order' in name:
+            p['P2'] = 0.06 * rng.standard_normal((2, 4, 3))
+            p |= {'far': 0.8 * c.rc} if 'short' in name else {}
         yield name, ins, c, p
 
 

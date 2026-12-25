@@ -34,6 +34,7 @@ if __name__ == '__main__':
     ap.add_argument('--liquid', action='store_true')
     ap.add_argument('--walkers', type=int, default=512, help='of the start')
     ap.add_argument('--grow', default='', help="options of grow.py, for example '--order 2 --round'")
+    ap.add_argument('--train', default='', help="further options of train.py, for example '--wall 2 --quiet 2 --hold 1e-3' for a crystal with an electron between its sites")
     ap.add_argument('--burn', type=int, default=100)
     ap.add_argument('--settle', type=float, default=0.4)
     ap.add_argument('--own', type=int, default=32768, help='samples of our own sampler')
@@ -67,7 +68,7 @@ if __name__ == '__main__':
     step('carry', 'carry.py', a.source, a.instance, F('start.npz'), '--walkers', a.walkers, *(['--kinds', a.kinds] if a.kinds else []), *(['--liquid'] if a.liquid else []))
     if a.grow:
         step('grow', 'grow.py', F('start.npz'), F('grown.npz'), *a.grow.split())
-    step('train', 'train.py', F('grown.npz' if a.grow else 'start.npz'), F('train.npz'), '--iters', a.iters, '--nw', a.nw, '--clip', 0.2, '--burn', a.burn, '--settle', a.settle)
+    step('train', 'train.py', F('grown.npz' if a.grow else 'start.npz'), F('train.npz'), '--iters', a.iters, '--nw', a.nw, '--clip', 0.2, '--burn', a.burn, '--settle', a.settle, *a.train.split())
     T = F('train.npz')
     if crystal:
         if 'p_ramp' not in np.load(T).files:

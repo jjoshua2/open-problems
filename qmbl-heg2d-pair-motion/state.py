@@ -17,6 +17,7 @@ jax.config.update('jax_enable_x64', True)
 H_KNOT, W_KNOT = 0.7, 0.6
 PAIR_CORE = 0.5  # rs
 X_CAP = 0.9  # rs: one stage moves no electron further than this; ordinary moves are 0.1 to 0.6
+BUNCH = 17  # exchanges evaluated at once: 170 terms at 26 electrons are 10 bunches, 442 at 42 electrons 26
 
 
 def _grid(w=9):
@@ -301,8 +302,24 @@ def build(instance):
         up, dn = lifted(Y[:nup], ks[0], t['K'][0], L), lifted(Y[nup:], ks[1], t['K'][1], L)
         return 2 * jnp.sum(p['cl'][t['c']] * jnp.real(up[t['a'], t['k']] * dn[t['b'], t['l']]))  # 2: the inverted lift gives the complex conjugate
 
+    def spin_zero(p, x):
+        # psi0 = (1 - c S^2) psi, c = p['spin0'], for N_up = N_dn: S^2 psi = N_up psi - sum over up i, down j of psi with i and j exchanged. c = 1/6 takes the part with total
+        # spin 2 out of psi. The terms go one bunch after the other, and derivatives don't keep their inner steps: (N / 2)^2 + 1 networks at once would need too much memory
+        assert 2 * nup == n
+        i, j = [v.ravel() for v in np.meshgrid(np.arange(nup), np.arange(nup, n), indexing='ij')]
+        k = np.arange(len(i))
+        order = np.tile(np.arange(n), (1 + len(i), 1))
+        order[1 + k, i], order[1 + k, j] = j, i
+        y = x.reshape(n, 2)[jnp.asarray(order)].reshape(-1, BUNCH, 2 * n) if len(order) % BUNCH == 0 else x.reshape(n, 2)[jnp.asarray(order)].reshape(-1, 1, 2 * n)
+        s, l = jax.lax.map(jax.checkpoint(jax.vmap(lambda v: single(p, v))), y)
+        s, l = s.ravel(), l.ravel()
+        top = jax.lax.stop_gradient(l.max())
+        a = jnp.where(jnp.arange(len(order)) == 0, 1 - p['spin0'] * nup, p['spin0'])
+        v = jnp.sum(a * s * jnp.exp(l - top))
+        return jnp.sign(v), top + jnp.log(jnp.abs(v))
+
     def apply_fn(params, x):
         params = {k: jnp.asarray(v) for k, v in params.items()}
-        return jax.vmap(lambda y: single(params, y))(x)
+        return jax.vmap(lambda y: (spin_zero if 'spin0' in params else single)(params, y))(x)
 
     return apply_fn

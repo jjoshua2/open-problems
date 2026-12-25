@@ -137,3 +137,47 @@ class Engine:
         o = np.empty((len(x), 5))
         s.lib.net_energy(s.net, ptr(s.flat(p, float)), C.c_long(len(x)), ptr(x), ptr(a), len(w), ptr(g), ptr(w), ptr(o))
         return o.T
+
+
+class SpinZero:
+    """psi0 = (1 - c S^2) psi of a state with N_up = N_dn from the compiled engine of psi: sum_k a_k psi(P_k x), P_0 = 1, the others exchange an up with a down electron. H commutes with them, so with
+    p_k = a_k psi(P_k x) / psi0(x): E_L[psi0] = sum_k p_k E_L[psi](P_k x) and grad ln|psi0| = sum_k p_k (grad ln|psi|)(P_k x), places changed back"""
+
+    def __init__(s, E, c, bunch=64):
+        s.E, s.bunch, s.n, s.nup = E, bunch, E.c.n, E.c.nup
+        assert 2 * s.nup == s.n
+        i, j = [v.ravel() for v in np.meshgrid(np.arange(s.nup), np.arange(s.nup, s.n), indexing='ij')]
+        k = 1 + np.arange(len(i))
+        s.order = np.tile(np.arange(s.n), (1 + len(i), 1))
+        s.order[k, i], s.order[k, j] = j, i
+        s.a = np.where(np.arange(len(s.order)) == 0, 1 - c * s.nup, c)
+
+    def places(s, x):
+        return np.asarray(x).reshape(-1, s.n, 2)[:, s.order].reshape(-1, 2 * s.n)
+
+    def shares(s, l, sg):
+        l, sg = l.reshape(-1, len(s.a)), sg.reshape(-1, len(s.a))
+        top = l.max(1, keepdims=True)
+        q = s.a * sg * np.exp(l - top)
+        r = q.sum(1)
+        return top[:, 0] + np.log(abs(r)), np.sign(r), q / r[:, None]
+
+    def run(s, p, x, level=0):
+        o = [s.shares(*s.E.run(p, s.places(x[i : i + s.bunch]), 0)[:2])[:2] for i in range(0, len(x), s.bunch)]
+        return [np.concatenate(v) for v in zip(*o)]
+
+    def energy(s, p, x):
+        out = []
+        for i in range(0, len(x), s.bunch):
+            y = s.places(x[i : i + s.bunch])
+            m = len(y) // len(s.a)
+            l, sg, g = s.E.run(p, y, 1)[:3]
+            l, sg, q = s.shares(l, sg)
+            e = s.E.energy(p, y)
+            g = np.take_along_axis(g.reshape(m, len(s.a), s.n, 2), np.broadcast_to(s.order[None, :, :, None], (m, len(s.a), s.n, 2)), 2)  # an exchange is its own inverse
+            g = np.einsum('wk,wkia->wia', q, g)
+            e0 = (q * (v := e[0].reshape(m, -1))).sum(1)
+            pot = v[:, 0] - (e[3] + e[4]).reshape(m, -1)[:, 0]
+            g2 = -0.5 * (g**2).sum((1, 2))
+            out.append(np.stack([e0, l, sg, e0 - pot - g2, g2]))
+        return np.concatenate(out, 1)
