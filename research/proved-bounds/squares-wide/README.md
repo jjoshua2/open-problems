@@ -67,10 +67,12 @@ numpy, scipy and g++ are needed. Search again: `python3 certify.py square 8 1/2 
 ## Checks
 
 - `check_exact.py`: energy, stationarity, every block and the size of every moment against the exact ground state of 16 sites; the short problem of `reduce.py` gives the same matrices.
-- A separate agent attacked the 8 x 8 certificates at J2 = 0, 1/2, 3/5 and 13/20 with its own Pauli algebra and explicit states on the real cell
+- A separate agent attacked the first 8 x 8 certificates at J2 = 0, 1/2, 3/5 and 13/20 with its own Pauli algebra and explicit states on the real cell
   (`../square-range/breaker/REPORT.md`, part 2). Verdict: sound; its values agree to 2e-13.
   Its program, run afterwards on the 10 x 10 certificates at J2 = 1/2 and 0, gives -0.505904560 and -0.675021311 before the allowance for rounding errors;
   the proofs here give -0.505904604 and -0.675021429 with it (`logs/referee_10x10_*.log`, five minutes each).
+  The same program on two of the certificates improved later gives -0.506367385706 (8 x 8, J2 = 1/2) and -0.530664348138 (10 x 10, J2 = 2/5) before the allowance;
+  the proofs here give the same numbers to 1e-12 before it, and -0.506367404 and -0.530664385 with it (`logs/referee_8x8_1-2.log`, `logs/referee_10x10_2-5.log`).
 - A replay solves a least-squares problem again, so the ninth digit may differ on another machine. The listed floors are therefore cut to eight digits after subtracting 1e-9.
 - Double precision with every rounding error bounded, not exact arithmetic.
 
