@@ -1,0 +1,103 @@
+{
+  "N": 36,
+  "Nup": 18,
+  "Ndn": 18,
+  "shape": "rect-3x3x2",
+  "stretch": "1",
+  "grid": 17517,
+  "orbits": 1328,
+  "radius_shells": 483,
+  "reciprocal_cube_M": 36,
+  "active_q_radius_count": 1570,
+  "kinetic_integer_sum_all_spins": 314,
+  "kinetic_integer_sum_by_spin": [
+    157,
+    157
+  ],
+  "spin_channels": 2,
+  "elementary_baseline": {
+    "HEG3D/rect-3x3x2_36_P_18_18_5": {
+      "lower_rational": "-133623073/1000000000",
+      "upper_diagnostic": -0.1336230722191825
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_10": {
+      "lower_rational": "-78405769/1000000000",
+      "upper_diagnostic": -0.07840576805479563
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_30": {
+      "lower_rational": "-28711753/1000000000",
+      "upper_diagnostic": -0.028711752006088404
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_50": {
+      "lower_rational": "-17536231/1000000000",
+      "upper_diagnostic": -0.017536230722191824
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_80": {
+      "lower_rational": "-11068841/1000000000",
+      "upper_diagnostic": -0.011068840125856181
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_86.6": {
+      "lower_rational": "-10238011/1000000000",
+      "upper_diagnostic": -0.01023801087070169
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_86.7": {
+      "lower_rational": "-10226381/1000000000",
+      "upper_diagnostic": -0.010226380431997749
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_86.8": {
+      "lower_rational": "-10214777/1000000000",
+      "upper_diagnostic": -0.010214776381623039
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_86.9": {
+      "lower_rational": "-10203199/1000000000",
+      "upper_diagnostic": -0.01020319862989211
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_87": {
+      "lower_rational": "-318489/31250000",
+      "upper_diagnostic": -0.010191647087525376
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_87.1": {
+      "lower_rational": "-5090061/500000000",
+      "upper_diagnostic": -0.010180121665646804
+    },
+    "HEG3D/rect-3x3x2_36_P_18_18_100": {
+      "lower_rational": "-4442029/500000000",
+      "upper_diagnostic": -0.008884057680547956
+    }
+  },
+  "kinetic_Ha_per_e_lower": 1.1594231945204376,
+  "kinetic_Ha_per_e_upper": 1.1594231945204376,
+  "scale_audits": [
+    {
+      "scales": [
+        "4849951/5000000",
+        "99438003/100000000",
+        "105844871/100000000"
+      ],
+      "mode_norm_lower": [
+        0.999995983531315,
+        0.9999959897573578,
+        0.9999959923928983
+      ],
+      "mode_norm_upper": [
+        0.999995983531315,
+        0.9999959897573578,
+        0.9999959923928983
+      ]
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG3D/rect-3x3x2_36_P_18_18_5": "02b6cba69d7b475ec02c05703e1455c5f94cdc26",
+    "HEG3D/rect-3x3x2_36_P_18_18_10": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "HEG3D/rect-3x3x2_36_P_18_18_30": "7eeb5abb05eef6be9d2a35c31851fc9a98885247",
+    "HEG3D/rect-3x3x2_36_P_18_18_50": "7bbf7eb082c989bbe3faf1395779d528ce9e0bbd",
+    "HEG3D/rect-3x3x2_36_P_18_18_80": "92de696f5c1dbd5be40b1154e4521244e85fd666",
+    "HEG3D/rect-3x3x2_36_P_18_18_86.6": "3bfa896a829e784713b2730f08177b1e8b0a2f2d",
+    "HEG3D/rect-3x3x2_36_P_18_18_86.7": "3713f3cff837ec27a066ca3cfa249bc02689cee7",
+    "HEG3D/rect-3x3x2_36_P_18_18_86.8": "51c132fabfa56dd06dc28b971ae8495113ab92d6",
+    "HEG3D/rect-3x3x2_36_P_18_18_86.9": "bf7458b4e46668dfdcee726a2f412a3017edc1be",
+    "HEG3D/rect-3x3x2_36_P_18_18_87": "c4d647373106673859a70caa0c12d4cdfb5e1863",
+    "HEG3D/rect-3x3x2_36_P_18_18_87.1": "b9dd00bc7ae5fbcbc1cfdb954f6a3a86cb5dd76c",
+    "HEG3D/rect-3x3x2_36_P_18_18_100": "f9dd6f7cbd2e6380fe3dcc71eb52cb4664f4692e"
+  }
+}
