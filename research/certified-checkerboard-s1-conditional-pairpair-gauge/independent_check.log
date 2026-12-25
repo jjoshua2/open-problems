@@ -1,0 +1,28 @@
+literal translated checkerboard 6 108 72 cover/cancellation PASS
+literal translated checkerboard 8 192 128 cover/cancellation PASS
+literal translated checkerboard 10 300 200 cover/cancellation PASS
+literal translated checkerboard 12 432 288 cover/cancellation PASS
+literal translated checkerboard 16 768 512 cover/cancellation PASS
+pair Casimir exact, full81 conditional gauge antisymmetry PASS
+alternate (0, 0, 0, 0) 19 margin 102915426299/68719476736 row norm 1194901147792957
+alternate (0, 0, 0, 1) 51 margin 51316081309/34359738368 row norm 1372334855612863
+alternate (0, 0, 0, 2) 71 margin 12808458687/8589934592 row norm 1611478630512830
+alternate (0, 0, 1, 1) 141 margin 25484942527/17179869184 row norm 1568047908590845
+alternate (0, 0, 1, 2) 201 margin 12650790837/8589934592 row norm 1899756850713772
+alternate (0, 0, 2, 2) 301 margin 25046426881/17179869184 row norm 2249745102498804
+alternate (0, 1, 0, 1) 141 margin 12731740939/8589934592 row norm 1799495109926843
+alternate (0, 1, 0, 2) 201 margin 101174190527/68719476736 row norm 2024620135079359
+alternate (0, 1, 1, 1) 393 margin 49881040259/34359738368 row norm 1857013305197002
+alternate (0, 1, 1, 2) 573 margin 48904511057/34359738368 row norm 2335300874313088
+alternate (0, 1, 2, 1) 573 margin 97948092669/68719476736 row norm 2081382389347879
+alternate (0, 1, 2, 2) 865 margin 5901442339/4294967296 row norm 2530326714398849
+alternate (0, 2, 0, 2) 301 margin 100192689509/68719476736 row norm 2756070225017235
+alternate (0, 2, 1, 2) 865 margin 94626774957/68719476736 row norm 2813588400664040
+alternate (0, 2, 2, 2) 1329 margin 1398724783/1073741824 row norm 3008614310621172
+alternate (1, 1, 1, 1) 1107 margin 93547023379/68719476736 row norm 1941194693760243
+alternate (1, 1, 1, 2) 1639 margin 687630033/536870912 row norm 2392819076501552
+alternate (1, 1, 2, 2) 2495 margin 79285462187/68719476736 row norm 2622891892859399
+alternate (1, 2, 1, 2) 2495 margin 9911875869/8589934592 row norm 2871106657830150
+alternate (1, 2, 2, 2) 3855 margin 64018246323/68719476736 row norm 3066132522392540
+alternate (2, 2, 2, 2) 6021 margin 41759374133/68719476736 row norm 3304589113061263
+PASS alternate all81 sectors via21 reverse basis exact assembly and PSD proof -4089/2500

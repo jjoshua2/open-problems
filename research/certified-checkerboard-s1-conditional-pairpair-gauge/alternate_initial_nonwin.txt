@@ -1,0 +1,15 @@
+Independent alternate slack1.5 Q2^17 all20 smaller sectors PASS, largest residual−4906828968 / 2^34 failed strict margin; Q2^18 initial coarse n*max² guard rejected late sector, actual exact blocked row norm alternative passed. Initial fractional shift integrality assertion corrected to directed floor/ceil. No source proof error or adopted nonwin.
+Traceback (most recent call last):
+  File "<string>", line 128, in <module>
+  File "<string>", line 121, in cert
+AssertionError: ((2, 2, 2, 2), -4906828968)
+alternate (0, 2, 1, 2) 865 margin 94626774957/68719476736 row norm 2813588400664040
+alternate (0, 2, 2, 2) 1329 margin 1398724783/1073741824 row norm 3008614310621172
+alternate (1, 1, 1, 1) 1107 margin 93547023379/68719476736 row norm 1941194693760243
+alternate (1, 1, 1, 2) 1639 margin 687630033/536870912 row norm 2392819076501552
+alternate (1, 1, 2, 2) 2495 margin 79285462187/68719476736 row norm 2622891892859399
+alternate (1, 2, 1, 2) 2495 margin 9911875869/8589934592 row norm 2871106657830150
+Traceback (most recent call last):
+  File "<string>", line 128, in <module>
+  File "<string>", line 92, in cert
+AssertionError

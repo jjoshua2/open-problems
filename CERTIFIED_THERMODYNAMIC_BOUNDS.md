@@ -156,7 +156,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -510783873/1000000000 = -0.510783873 | [-2.18,-2.043135492] | -0.513442 |
-| Heisenberg/checkerboard_inf_S1 | -3279/2000 = -1.6395 | -305319811/200000000 = -1.526599055 | [-3279/500,-6.10639622] | -1.5339 |
+| Heisenberg/checkerboard_inf_S1 | -4089/2500 = -1.6356 | -305319811/200000000 = -1.526599055 | [-4089/625,-6.10639622] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -4043/2500 = -1.6172 | -11641813/7812500 = -1.490152064 | [-4043/625,-5.960608256] | -1.49 |
 
@@ -410,3 +410,8 @@ Actual g=.8,Jd=1 physical U=−216257539/500000000=−.432515078/site, raw ×4=�
 ### Direct-even 108-spin honeycomb J1–J2=.30 upper refinement
 
 Actual rigorous physical U=−417390351/1000000000=−.417390351/site (raw −1.669561404) vs previous −.416295983, gain .001094368. Prior lower −.4523 unchanged, raw interval [−1.8092,−1.669561404]. Independently regenerated alternate raw160 exact local matrices and reverse six-block FLINT contraction all four giant integers match source. Six 18-spin motifs, exact 396 internal/90 crossing allocated, zero cross-tile spin means from fixed Mz0 and global spin flip even. Mathematical bound only; nominal −.4255 not beaten. Prior and numerical nonwins preserved. [Exact proof and independent audit](research/certified-honeycomb-j1j2-108spin-even-mps/README.md).
+
+
+### Spin-one checkerboard: conditional four-spin pair-pair projector gauge
+
+New actual unrestricted physical TDL lower **−4089/2500=−1.6356** (raw −4089/625=−6.5424), strict improvement .0039 over prior closed-loop P1 gauge lower −1.6395. Existing exact upper −305319811/200000000 unchanged. Four-spin antisymmetric conditional P0/P1 function on disjoint opposite physical pair supports; term-by-term exact cancellation by role reversal, beyond marginal pair counts. Weighted ring/spoke/outer 2836/2000/1164, λ−632, ζ366. All81 outer irrep labels via21 D4 reps, source full exact positive residual and independent opposite-parity geometry, reverse-basis Casimir polynomial exact interval assembly and quantized Gram PSD proof all PASS. Largest6021 margin .6077 alternate. [Frozen exact witness, independent audit and numerical nonwins](research/certified-checkerboard-s1-conditional-pairpair-gauge/INDEPENDENT_AUDIT.md). No phase, nominal record, or upper change; prior cactus and P1 closed-loop proof retained.
