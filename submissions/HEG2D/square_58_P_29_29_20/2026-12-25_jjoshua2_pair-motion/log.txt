@@ -1,0 +1,550 @@
+=== op_verify.py logpsi-check (official program, state run in its child process) ===
+{
+ "n": 16,
+ "max_abs_dlog_abs": 2.2737367544323206e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+=== run 1: verifier v1.14.2 sampler and gates, own Laplacian ===
+compiled log psi against state.py on 64 random configurations: largest difference 3.637978807091713e-12 True
+[heg] HEG2D/square_58_P_29_29_20: all-electron Gaussian Metropolis, 128 chains, 58 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 50 h; seed 918273
+burn 40/40 t 17
+[heg] burn-in 2000 moves, step 0.9725 bohr, 16.4 s
+block 8 mean -0.046387 t 37
+block 16 mean -0.046390 t 57
+block 24 mean -0.046383 t 77
+block 32 mean -0.046385 t 97
+block 40 mean -0.046383 t 117
+block 48 mean -0.046382 t 137
+block 56 mean -0.046388 t 157
+block 64 mean -0.046382 t 177
+block 72 mean -0.046380 t 196
+block 80 mean -0.046377 t 216
+block 88 mean -0.046384 t 234
+block 96 mean -0.046379 t 252
+block 104 mean -0.046381 t 271
+block 112 mean -0.046379 t 293
+block 120 mean -0.046389 t 314
+block 128 mean -0.046384 t 338
+local energy, ours against the verifier on 12 samples: largest difference 3.197442310920451e-14
+{
+ "instance_id": "HEG2D/square_58_P_29_29_20",
+ "state": "51797d6c65c6543a",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 58 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -2.6902986436414156,
+ "sigma_total": 2.4332461566217755e-05,
+ "energy_per_site": -0.04638445937312786,
+ "sigma_per_site": 4.195251994175475e-07,
+ "variance_total": 2.1635435275046396e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 58,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0156"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 29655, tail 39665, IAT 1.67"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -2.99, halves z -1.95, MSER cut 1.0% (z -2.16)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.23 (sqrt-n 2.58, 0.1% 2.23)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.008 at +1.65, weight 0.213"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0030510488344302,
+  "e_rhat_bulk": 1.0030510488344302,
+  "e_rhat_folded": 1.002093718019206,
+  "logabs_rhat": 1.015554885825187,
+  "logabs_rhat_bulk": 1.015554885825187,
+  "logabs_rhat_folded": 1.003964017360945,
+  "ess_bulk": 29654.937181360216,
+  "ess_tail": 39664.64455008792,
+  "ess_raw": 39304.317447991954,
+  "iat": 1.667399518811596,
+  "tau_netket": 0.333699759405798,
+  "sigma": 2.4332461566217755e-05,
+  "sigma_iat": 2.3461873513684977e-05,
+  "sigma_blocking": 2.3576980706530283e-05,
+  "sigma_chain_means": 2.4332461566217755e-05,
+  "sigma_ratio_max_min": 1.0371065018326424,
+  "blocking_out_of_levels": false,
+  "geweke_z": -2.9863930973125226,
+  "halves_z": -1.9527224830648597,
+  "mser_cut_fraction": 0.00980392156862745,
+  "mser_cut_steps": 5,
+  "mser_cut_z": -2.155589038868105,
+  "alpha": 2.2310258227523523,
+  "alpha_sqrt_n": 2.5791335459311484,
+  "alpha_0p1pct": 2.2310258227523523,
+  "trim_1e-4_shift_iid_sigma": -0.6355722719731525,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0078125,
+  "high_chain_delta_logabs": 1.653340504685957,
+  "mode_weight": 0.21323738409005366,
+  "logabs_chain_median_spread": 3.002725788275768
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 688.8327887058258,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 918273,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -2.67525,
+  "sigma_total": 0.00058,
+  "energy_per_site": -0.046125,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037"
+ },
+ "margin_per_site": 0.0002594593731278526,
+ "z_vs_record": 25.92313480238471,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.046364999999999996,
+  "bound_type": "projected",
+  "method": "FN-GFMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.046364999999999996,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -0.046325000000000005,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -0.046239999999999996,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "51797d6c65c6543a",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.0144469170125848 (kappa 0.0148163) vs hf.mjs formula -0.0144469170125848"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.1033312400099415e-06,
+   "pass": true,
+   "mean_gap": 1.046126774095768e-08,
+   "mean_limit": 3.4332461566217753e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.10e-06); mean 0.25188553 vs 0.25188552, gap 1.05e-08 (limit 3.43e-06: 0.1 of the error bar 2.43e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.22388181947914068,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.24906055 vs mean 1/2 |grad log psi|^2 0.24925772 (difference -1.97e-04 +- 8.81e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.5325741503934296e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.449917993663921,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 35.45 bohr, times 35.45 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 9.579504341088754,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 9.58 (electron 48 to 12 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 8.377302216817616e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.7053025658242404e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (64 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.70530256
+
+=== run 2: verifier v1.14.2 sampler and gates, own Laplacian ===
+compiled log psi against state.py on 64 random configurations: largest difference 3.637978807091713e-12 True
+[heg] HEG2D/square_58_P_29_29_20: one-electron Gaussian Metropolis, 128 chains, 58 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 50 h; seed 645546
+burn 60/2320 t 31
+burn 120/2320 t 57
+burn 180/2320 t 84
+burn 240/2320 t 111
+burn 300/2320 t 137
+burn 360/2320 t 164
+burn 420/2320 t 191
+burn 480/2320 t 219
+burn 540/2320 t 246
+burn 600/2320 t 270
+burn 660/2320 t 294
+burn 720/2320 t 314
+burn 780/2320 t 335
+burn 840/2320 t 357
+burn 900/2320 t 379
+burn 960/2320 t 399
+burn 1020/2320 t 422
+burn 1080/2320 t 442
+burn 1140/2320 t 464
+burn 1200/2320 t 486
+burn 1260/2320 t 507
+burn 1320/2320 t 528
+burn 1380/2320 t 548
+burn 1440/2320 t 567
+burn 1500/2320 t 587
+burn 1560/2320 t 607
+burn 1620/2320 t 626
+burn 1680/2320 t 645
+burn 1740/2320 t 664
+burn 1800/2320 t 682
+burn 1860/2320 t 702
+burn 1920/2320 t 720
+burn 1980/2320 t 740
+burn 2040/2320 t 759
+burn 2100/2320 t 779
+burn 2160/2320 t 799
+burn 2220/2320 t 819
+burn 2280/2320 t 838
+burn 2320/2320 t 851
+[heg] burn-in 116000 moves, step 9.175 bohr, 849.9 s
+block 8 mean -0.046389 t 869
+block 16 mean -0.046381 t 888
+block 24 mean -0.046383 t 908
+block 32 mean -0.046391 t 928
+block 40 mean -0.046385 t 951
+block 48 mean -0.046374 t 973
+block 56 mean -0.046382 t 996
+block 64 mean -0.046381 t 1017
+block 72 mean -0.046381 t 1041
+block 80 mean -0.046391 t 1065
+block 88 mean -0.046378 t 1089
+block 96 mean -0.046376 t 1114
+block 104 mean -0.046392 t 1138
+block 112 mean -0.046388 t 1163
+block 120 mean -0.046381 t 1185
+block 128 mean -0.046398 t 1210
+local energy, ours against the verifier on 12 samples: largest difference 4.1744385725905886e-14
+{
+ "instance_id": "HEG2D/square_58_P_29_29_20",
+ "state": "51797d6c65c6543a",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 58 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -2.690293945376177,
+ "sigma_total": 2.341650865465804e-05,
+ "energy_per_site": -0.046384378368554774,
+ "sigma_per_site": 4.037329078389317e-07,
+ "variance_total": 1.7241770431977956e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 58,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0145"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 27477, tail 36910, IAT 2.04"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.07"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.47, halves z -0.47, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.72 (sqrt-n 2.78, 0.1% 2.72)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.008 at +1.32, weight 0.109"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0030884993362872,
+  "e_rhat_bulk": 1.0030884993362872,
+  "e_rhat_folded": 1.002167781266708,
+  "logabs_rhat": 1.0144815804628833,
+  "logabs_rhat_bulk": 1.0144815804628833,
+  "logabs_rhat_folded": 1.0042288033584763,
+  "ess_bulk": 27477.32971839627,
+  "ess_tail": 36909.51544364809,
+  "ess_raw": 32063.49363808253,
+  "iat": 2.0439444540803695,
+  "tau_netket": 0.5219722270401848,
+  "sigma": 2.341650865465804e-05,
+  "sigma_iat": 2.318918623738609e-05,
+  "sigma_blocking": 2.341650865465804e-05,
+  "sigma_chain_means": 2.180685833304192e-05,
+  "sigma_ratio_max_min": 1.0738139486684868,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.47044882861236315,
+  "halves_z": -0.47221648736450544,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.718040893829841,
+  "alpha_sqrt_n": 2.7793921382617626,
+  "alpha_0p1pct": 2.718040893829841,
+  "trim_1e-4_shift_iid_sigma": -0.14085304310515187,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0078125,
+  "high_chain_delta_logabs": 1.3165761342422684,
+  "mode_weight": 0.10873103713011768,
+  "logabs_chain_median_spread": 2.3894751260842213
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 1545.7965879440308,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 645546,
+ "n_burn": 116000,
+ "record": {
+  "energy_total": -2.67525,
+  "sigma_total": 0.00058,
+  "energy_per_site": -0.046125,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037"
+ },
+ "margin_per_site": 0.0002593783685547727,
+ "z_vs_record": 25.91672329247665,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.046364999999999996,
+  "bound_type": "projected",
+  "method": "FN-GFMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.046364999999999996,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -0.046325000000000005,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -0.046239999999999996,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "51797d6c65c6543a",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.0144469170125848 (kappa 0.0148163) vs hf.mjs formula -0.0144469170125848"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.8604100827934733e-06,
+   "pass": true,
+   "mean_gap": 7.197457629892767e-10,
+   "mean_limit": 3.3416508654658043e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.86e-06); mean 0.25206889 vs 0.25206889, gap 7.20e-10 (limit 3.34e-06: 0.1 of the error bar 2.34e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.4999923299835447,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.24943016 vs mean 1/2 |grad log psi|^2 0.24828313 (difference +1.15e-03 +- 7.65e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.610400784419653e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.5482096459562733,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 35.45 bohr, times 35.45 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 9.464995407239716,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 9.46 (electron 28 to 38 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 7.702068973822624e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.7053025658242404e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (64 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.1368683772161603e-13,
+   "pass": true
+
+=== combination of both runs ===
+{
+ "instance_id": "HEG2D/square_58_P_29_29_20",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 918273,
+   "energy_per_site": -0.04638445937312786,
+   "sigma_per_site": 4.195251994175475e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 688.8327887058258,
+   "state_hash": "51797d6c65c6543a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 645546,
+   "energy_per_site": -0.046384378368554774,
+   "sigma_per_site": 4.037329078389317e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1545.7965879440308,
+   "state_hash": "51797d6c65c6543a",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.13912610574991177,
+ "energy_per_site": -0.046384417317528605,
+ "sigma_per_site": 2.909050722949017e-07,
+ "energy_total": -2.690296204416659,
+ "sigma_total": 1.6872494193104296e-05,
+ "target": {
+  "energy_per_site": -0.046125,
+  "sigma_per_site": 1e-05,
+  "method": "VMC",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037"
+ },
+ "gap": -0.00562422368625703,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.046364999999999996,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -0.046239999999999996,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -0.046325000000000005,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
