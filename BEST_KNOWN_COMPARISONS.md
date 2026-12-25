@@ -269,3 +269,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## All-electron continuum atoms and ions (Dec 25 UTC)
 
 [33 rational continuum proofs](https://github.com/jjoshua2/open-problems/tree/21f1ca185f631f03ba897679a5faa4ff527fecf6/research/certified-atom-continuum), all improve bare Pauli floor, 31 improve Hofacker's repeatable Theorem 2.1 floor; two stronger Hofacker values credited. Seco 1989 and Pollak–Martinazzo are often tighter, so do not interpret these as global lower records. All exact determinant replays pass; no ECP/finite basis substitutions. Registry e9cba5949ab337e0305cf8e82e85db6ca3516efc: 917 distinct, 2273 history.
+
+
+## 3:3:2 rectangular finite HEG (Dec 25 UTC)
+
+[12 rigorous exact-witness lower bounds](https://github.com/jjoshua2/open-problems/tree/671787395bf5b31d6e9c5578bd9755f09cb58c33/research/certified-heg3d-rect36) all improve elementary finite floor, exact reciprocal geometry and swapped-axis replay agree. rs5 +0.018822 Ha/e and rs87 +0.00019365. No phase claim or stronger published matching rigorous lower identified in bounded check. Registry a2ab4a56c7b716070ce0368e6ad403166bfc8314, 929 distinct / 2285 history.
