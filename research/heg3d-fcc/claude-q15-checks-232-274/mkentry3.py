@@ -23,6 +23,9 @@ OS=('The '+', and the '.join(os_)+'. We took the pairs with the lowest exchange 
 XT=''; RE=[r['values']['e_rhat'] for r,_ in R]
 if os.path.exists(f'runs/x_h{c}_{rs}.log'):
     xl=re.findall(r'(\d+) samples E (\S+) \+- (\S+) .*?Klap-Kgrad (\S+) \+- (\S+)',open(f'runs/x_h{c}_{rs}.log').read())[-1]; XT=(f"- The first run settled slowly. Mean log|psi| rose by about 2 over its first quarter and then levelled off, while the energy stayed flat. The slow part is the spin density at the longest wavelength. The second run shows no such drift. {int(xl[0]):,} more samples, drawn with gradient-guided moves from random starts, level off at the same log|psi| and give {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n" if (c,rs)==('178','100') else None) or f"- One run's kinetic check warned, so {int(xl[0]):,} more samples were drawn with gradient-guided moves. There the two kinetic energies differ by {xl[3]} ± {xl[4]}, and the energy is {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n"
+for r,_ in R:
+    for g in r['gates']:
+        if g['name']=='thermalisation' and g.get('status')=='warn': q=re.search(r'Geweke z (\S+), halves z (\S+), MSER cut (\S+)% \(z (\S+)\)',g['detail']); XT+=f"- The thermalisation warning of seed {r['seed']}: the verifier's test would drop the first {q[3]}% of the run. The mean energy of that part differs from the rest by {abs(float(q[4]))} standard errors, so nothing was dropped. The first and second halves differ by {q[2].lstrip('+-')} standard errors.\n"
 wtxt='; '.join(f"seed {r['seed']}: {', '.join(x) if x else 'none'}" for (r,_),x in zip(R,warn))
 open(O+'/README.md','w').write(f'''# Capped three-body Slater-Jastrow-backflow state on HEG3D/{iid}
 
