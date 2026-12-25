@@ -1,0 +1,62 @@
+{
+  "source": {
+    "sha": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+    "raw": "{\n  \"model\": \"ShastrySutherland\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"J\": 0.8,\n    \"Jd\": 1\n  },\n  \"instance_id\": \"ShastrySutherland/square_inf_J0.8_Jd1\",\n  \"rows\": [\n    {\n      \"energy\": -1.79376,\n      \"sigma\": 0.00032,\n      \"method\": \"DMRG\",\n      \"method_detail\": \"DMRG and FAMPS (fully augmented MPS) on L x 2L cylinders, L = 8 to 16, periodic in y and open in x; each size extrapolated to zero truncation error, then linear in 1/L\",\n      \"method_as_published\": \"DMRG/FAMPS; 'linear extrapolation of the energy with 1/L'\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qian, Lv, Lee & Qin, From the Shastry-Sutherland model to the J1-J2 Heisenberg model, arXiv:2411.17452 (version dated 27 Nov 2024)\",\n      \"peer_reviewed\": false,\n      \"source\": \"tdl-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"arXiv:2411.17452: undefined; re-read 2026-11-26 and a filing check 2026-11-26\",\n        \"reported_as\": \"-0.44844(8)\",\n        \"note\": \"Appendix A.1 (line 412-416) and Fig. S1 caption (lines 421-424) of sources/2411.17452.txt: '-0.44844(8)'; cylinders L x 2L (lines 103-104), periodic in y, open in x (lines 125-126); version read: arXiv text dated 27 Nov 2024; no journal version looked up (arXiv-only, RULES.md 8) | Eq. (3), lines 100-110: H = J1 sum_<ij> S_i.S_j + J3 sum_<<ij>> in blue S_i.S_j + J3' sum in red S_i.S_j; J3' = 0 is the Shastry-Sutherland model (J1 on the square bonds, J3 on the blue orthogonal dimers); alpha := J1/J3 = 0.80 (line 412); energies per site in the S.S convention, J3 = 1. Check: the 6x6 periodic exact value printed at alpha = 0.80, -0.4517531 (line 420), equals the exact energy per site of ShastrySutherland/square_36_P_J0.8_Jd1 in data/ (-0.4517531), so J = 0.8, Jd = 1 and the unit is the same. Spin-1/2 (S operators). Stored per site x 4 (S.S to Pauli) by the loader. No error bar on the 6x6 value is needed. New instance: the loader's tdlId has no ShastrySutherland entry (id by RULES 2.1: J then Jd).\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+  },
+  "witness": {
+    "0": {
+      "sum": {
+        "g": "46791/500000",
+        "lam": "831/100",
+        "c": "-589839/500000"
+      },
+      "diff": {
+        "g": "20983/250000",
+        "lam": "323/100",
+        "c": "-595343/1000000"
+      },
+      "sum_stag": {
+        "g": "92957/1000000",
+        "lam": "61/10",
+        "c": "-973409/1000000"
+      },
+      "diff_stag": {
+        "g": "20983/250000",
+        "lam": "323/100",
+        "c": "-595343/1000000"
+      }
+    },
+    "1": {
+      "sum": {
+        "g": "46791/500000",
+        "lam": "831/100",
+        "c": "-589839/500000"
+      },
+      "diff": {
+        "g": "20983/250000",
+        "lam": "323/100",
+        "c": "-595343/1000000"
+      },
+      "sum_stag": {
+        "g": "92957/1000000",
+        "lam": "61/10",
+        "c": "-973409/1000000"
+      },
+      "diff_stag": {
+        "g": "20983/250000",
+        "lam": "323/100",
+        "c": "-595343/1000000"
+      }
+    }
+  },
+  "localw": {
+    "0": {
+      "cross_neg": "-220091/500000",
+      "local_square_hi": "-304501/100000"
+    },
+    "1": {
+      "cross_neg": "-220091/500000",
+      "local_square_hi": "-304501/100000"
+    }
+  }
+}
