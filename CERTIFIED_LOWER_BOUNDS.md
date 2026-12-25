@@ -5970,3 +5970,12 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Molecule/C2-R2.34804_q0_s0_none | -133659968505047/12000000000000 Ha/e | -133659968505047/1000000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; independent exact replay |
 | Molecule/N2-R2.07927_q0_s0_none | -40359311770649/2800000000000 Ha/e | -40359311770649/200000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; independent exact replay |
 | Molecule/O2-R2.28241_q0_s2_none | -275683384837057/16000000000000 Ha/e | -275683384837057/1000000000000 | MOLECULE-PARITY-CORE-DILATION | ready, original stronger continuum floor; independent exact replay |
+
+## Six-electron quantum-dot exact cross-pair covariance (2026-12-25)
+
+[Proof, code and independent audit](https://github.com/jjoshua2/open-problems/tree/18ca3fbed7fdbf3a2b95dacea5e371ad515c2786/research/certified-qdot6-exact-covariance), SHA-256 acc0f90829ea31da7a907ae39666207eed260968ff94ee7ab2e98998a7b79a7b; audit cceeb0d15f1763cfc98098bc6a5bb9fdbff1f10a6b410d4878e9d0048d248c9f. Exact six pair-pair generating-function classes and Gaussian/Wick covariance replace previous Cauchy variance bound; independent exact mixed moments, symbolic radial Bernstein 128+256 and positive tails pass. At K80 variance is 5.07835 versus old conservative 122.66686. Two stronger floors at omega4/100 and source rounding outward checked. Larger-shell negative screens preserved separately. No approximate eigenvalue or Monte Carlo in final bound.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_6_O_3_3_w4 | 235/4 Ha | 235/4 | QD-EXACT-PAIR-PAIR-COVARIANCE | ready, original stronger continuum floor; independent exact replay |
+| QDot2D/harmonic_6_O_3_3_w100 | 11129/10 Ha | 11129/10 | QD-EXACT-PAIR-PAIR-COVARIANCE | ready, original stronger continuum floor; independent exact replay |
