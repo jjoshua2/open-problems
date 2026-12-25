@@ -1,0 +1,27 @@
+{
+  "status": "author exact candidate; independent audit requested",
+  "title": "Square TFIsing ordered/disordered rigorous bracket",
+  "prior": "210e33236e6c32699353e092bd32b30beefd5f9c",
+  "prior_review": "b0a1c9bad47582a5882a41b1ecc3df12f294bdbb",
+  "sources": "cae7ac4ff506103c5003fd3c087ddb32b76b313e",
+  "claims": {
+    "ordered": "h/J<=12/5, positive longitudinal Bragg weight and spontaneous order",
+    "disordered": "h/J>=329/100, no spontaneous longitudinal magnetization and spatial exponential decay",
+    "q_upper_21": "992361/1000000",
+    "q_upper_25": "997225/1000000",
+    "I_upper": "2702505372550005813/4194304000000000000"
+  },
+  "files": {
+    "README.md": "ef9dad2745ea60ff7235cdcc9dbba40ffcdc3376",
+    "orbit.py": "1342b6dd3fa1f03980d52668322d4b048d4cdf15",
+    "orbit.jsonl": "f7a3feb3a1d2b830f628df643f251edafa965f20",
+    "burnside.py": "f4df7d9977f9e70b5fd0918a8649b889e553e38b",
+    "infrared.py": "42f5d6f021043ce0376c696303d16b15ee8f6197",
+    "infrared.log": "c5c9b7246fb57b06188e7ecf78d16a7243360152",
+    "screen.py": "502da0e7ee3f3e82484c846edb3fcaa464a661fa",
+    "screen.log": "ddb8f1fb187bd5ad4f2dc4a74680ec026f07b195",
+    "orbit_screen.py": "add69f61cae01f7279eaf4f241d6b6e3ce616bf3",
+    "orbit_screen.log": "9948f9a246dc1496845c09788fa40b8c4b0f1c44"
+  },
+  "limitations": "not exact critical field, no h3.05/3.04438 classification or gap, no energy record. Numerical eigensolve proposals regenerated, exact integer guards verify each; arrays not frozen due read-only workspace."
+}
