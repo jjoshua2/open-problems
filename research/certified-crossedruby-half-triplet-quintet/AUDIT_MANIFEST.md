@@ -1,0 +1,21 @@
+# Independent audit frozen proof
+
+All exact replays PASS. Deterministic gzip archive 25292 bytes, SHA256 b5d916289d0f097622bcfcd90809eb0bd6a0a95636afe6d41113f1335b0fc12c.
+
+AUDIT.md: d4a831225170d665d93c204818886450dea38570
+independent.py: a4a5b2840496a42837ff59c2bc648cd6c1d99ce9
+independent.log: e79f1b04259fe642299a3df9af044ada508c7389
+audit.tar.gz: 841d4ffc869433614faddcca36f3c65fa83a0481
+README.md: 49da3fc9fa1bf4e71e8189d25d36eea04ed85ad2
+certify.py: c432f04bb5a64c8323b21dbdb4aadcc5b471c8df
+results.json: 26df583761c52ef8032f88cd5451828eee734fbc
+certify.log: f0d624befcc762606a64560285fdd8df92267b22
+geometry.py: 9702ee905f0bcaf18207b818cc6ce86bc394a4f6
+geometry.log: a1448635cafff3b2a918232ea5fd54f025006577
+thermal.py: 0e4488c096787ed748961cb41741e2934b5ded83
+thermal-results.json: ee42740aee6e56295f7defc3f6457090a7b2d2dd
+thermal.log: 68236810a783be11c913d4dc7a0caee96fa2ff47
+screen.py: 645f7313648f178af6fcff3a1934434a6a3ae2e8
+pair-screen.py: afdeaa2c40da127b7eede2034540fb826bfd1f71
+official.json: c1c0c980b64033ddc8a6827650b743076d248ec4
+author-manifest.md: f34b59f1ed786ed93cbf0c37fa6a93bf1c6b465d
