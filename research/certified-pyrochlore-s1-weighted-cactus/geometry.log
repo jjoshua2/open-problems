@@ -1,0 +1,6 @@
+weighted cactus exact periodic cover 3 spins 108 groups 54 weight 2640 subset identity PASS
+weighted cactus exact periodic cover 4 spins 256 groups 128 weight 2640 subset identity PASS
+weighted cactus exact periodic cover 6 spins 864 groups 432 weight 2640 subset identity PASS
+all 64 ordered outer sectors covered by 20 permutation representatives
+all 256 ordered outer sectors covered by 35 permutation representatives
+Energy norm 5280 physical lower -3293/2000 raw -3293/500 strict gain 11/2000

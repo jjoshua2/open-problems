@@ -1,0 +1,56 @@
+exact (0, 0, 0) 19 lower -5894 residual 17162606303/17179869184 Cauchy 281268831536388 seconds 0.002
+exact (0, 0, 1) 51 lower -5943 residual 9895008137/17179869184 Cauchy 298408931712935 seconds 0.002
+exact (0, 0, 2) 71 lower -5889 residual 21604899419/34359738368 Cauchy 392482220482378 seconds 0.002
+exact (0, 0, 3) 79 lower -5671 residual 40627262755/68719476736 Cauchy 559335637426203 seconds 0.002
+exact (0, 1, 1) 141 lower -6301 residual 59456434629/68719476736 Cauchy 407034234589586 seconds 0.005
+exact (0, 1, 2) 201 lower -6266 residual 53888670615/68719476736 Cauchy 542623169393857 seconds 0.006
+exact (0, 1, 3) 231 lower -6054 residual 54724818983/68719476736 Cauchy 689888057242432 seconds 0.006
+exact (0, 2, 2) 301 lower -6352 residual 39955804485/68719476736 Cauchy 696637018596959 seconds 0.013
+exact (0, 2, 3) 363 lower -6151 residual 58005708901/68719476736 Cauchy 724037880834304 seconds 0.016
+exact (0, 3, 3) 463 lower -6016 residual 66979566769/68719476736 Cauchy 755983053561316 seconds 0.024
+exact (1, 1, 1) 393 lower -6545 residual 65396337557/68719476736 Cauchy 517940636508080 seconds 0.018
+exact (1, 1, 2) 573 lower -6533 residual 54658628805/68719476736 Cauchy 695315722945600 seconds 0.05
+exact (1, 1, 3) 673 lower -6332 residual 61193544991/68719476736 Cauchy 722727787658409 seconds 0.056
+exact (1, 2, 2) 865 lower -6548 residual 54356617741/68719476736 Cauchy 723833502455716 seconds 0.069
+exact (1, 2, 3) 1057 lower -6359 residual 18743728333/34359738368 Cauchy 752093206190434 seconds 0.128
+exact (1, 3, 3) 1351 lower -6186 residual 7905422507/8589934592 Cauchy 781409437690028 seconds 0.208
+exact (2, 2, 2) 1329 lower -6556 residual 57014654383/68719476736 Cauchy 751866507106976 seconds 0.189
+exact (2, 2, 3) 1661 lower -6362 residual 9829730197/17179869184 Cauchy 779782996347614 seconds 0.349
+exact (2, 3, 3) 2137 lower -6188 residual 14950184365/17179869184 Cauchy 809035210856308 seconds 0.776
+exact (3, 3, 3) 2781 lower -6003 residual 27552052287/68719476736 Cauchy 837583634606167 seconds 1.235
+subset exact (0, 0, 0, 0) -2947/1980
+subset exact (0, 0, 0, 1) -23723/15840
+subset exact (0, 0, 0, 2) -23561/15840
+subset exact (0, 0, 0, 3) -22907/15840
+subset exact (0, 0, 1, 1) -3061/1980
+subset exact (0, 0, 1, 2) -6091/3960
+subset exact (0, 0, 1, 3) -11861/7920
+subset exact (0, 0, 2, 2) -12241/7920
+subset exact (0, 0, 2, 3) -3977/2640
+subset exact (0, 0, 3, 3) -11687/7920
+subset exact (0, 1, 1, 1) -3181/1980
+subset exact (0, 1, 1, 2) -1153/720
+subset exact (0, 1, 1, 3) -2749/1760
+subset exact (0, 1, 2, 2) -289/180
+subset exact (0, 1, 2, 3) -2483/1584
+subset exact (0, 1, 3, 3) -221/144
+subset exact (0, 2, 2, 2) -6403/3960
+subset exact (0, 2, 2, 3) -3127/1980
+subset exact (0, 2, 3, 3) -12253/7920
+subset exact (0, 3, 3, 3) -8017/5280
+exact (1, 1, 1, 1) 1107 lower -217338/25 residual 109166809209/68719476736 Cauchy 929352967354681 seconds 0.122
+exact (1, 1, 1, 2) 1639 lower -217338/25 residual 799990182165/34359738368 Cauchy 955347779216258 seconds 0.334
+subset exact (1, 1, 1, 3) -25541/15840
+exact (1, 1, 2, 2) 2495 lower -217338/25 residual 573882665423/34359738368 Cauchy 983284310585265 seconds 0.977
+subset exact (1, 1, 2, 3) -25583/15840
+subset exact (1, 1, 3, 3) -569/360
+exact (1, 2, 2, 2) 3855 lower -217338/25 residual 1059405001145/34359738368 Cauchy 1009795142871076 seconds 3.196
+subset exact (1, 2, 2, 3) -6407/3960
+subset exact (1, 2, 3, 3) -697/440
+subset exact (1, 3, 3, 3) -2729/1760
+exact (2, 2, 2, 2) 6021 lower -217338/25 residual 69835890201/68719476736 Cauchy 1039322955862463 seconds 12.227
+subset exact (2, 2, 2, 3) -12821/7920
+subset exact (2, 2, 3, 3) -1255/792
+subset exact (2, 3, 3, 3) -8189/5280
+subset exact (3, 3, 3, 3) -667/440
+all sectors PASS target -3293/2000 raw -3293/500 subset 30 direct 5
