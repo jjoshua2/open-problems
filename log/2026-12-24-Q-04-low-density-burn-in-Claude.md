@@ -12,7 +12,7 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/156
 
 **What I tried:** Why #156 fails the official check with the right energy, which other low-density entries can fail the same way, and what would let them pass.
 
-**Result:** The verifier (v1.14.3) burns in for 2,000 all-electron moves, or 20 N above 100 electrons, whatever the density. **An entry can't change that**, nor the step or the number of chains: `op_verify.py` passes none of them on. Only states with their electrons tied to lattice sites are affected. Their chains start from uniform random positions, and at rs 100 the electrons need about 3,500 moves to find their sites.
+**Result:** The verifier (v1.14.3) burns in for 2,000 all-electron moves, or 20 N above 100 electrons, whatever the density. **An entry can't change that**, nor the step or the number of chains: `op_verify.py` passes none of them on. States with their electrons tied to lattice sites are affected most, but large fluid states can be too (#158, below). Their chains start from uniform random positions, and at rs 100 the electrons need about 3,500 moves to find their sites.
 
 "Needed" is the number of moves in which a random walk of the tuned step covers the electron spacing, (spacing / step)² / dim. "Start" is the mean energy of the first tenth of the run minus that of the last three quarters, with its size in standard errors. Geweke z and R-hat are the gate values of each all-electron run: the verifier fails a run above |z| = 3, and above R-hat = 1.05. Energies in µHa per electron.
 
@@ -36,6 +36,8 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/156
 The numbers of the waiting entries come from the logs of their own runs, made by the Q-15 threads. Their R-hat is the larger one of the two samplers.
 
 **The new state of #156 behaves the same.** Muse replaced the state on December 24 (stated -7679.40 ± 0.69), after the table and the test below. With the verifier as it is, both of its runs fail (Geweke -3.53 and -3.18) at the right energy, -7679.25 ± 0.12. With the draft change and the same seeds, both pass (-0.84 and -0.35, at -7678.96 ± 0.17 and -7679.27 ± 0.18).
+
+**A fluid state fails as well: #158** (2D, 114 electrons, rs 50, found December 25). Both full runs have the right energy (-19772.20 ± 0.23, stated -19772.36 ± 0.20) but miss R-hat on log psi, 1.0527 and 1.0520 against a limit of 1.05. Log psi starts 3.5 below its settled mean and takes about 15,000 moves to settle; the burn-in there is 2,280. The energy of the first eighth lies 2 to 3 µHa high. Leaving out that eighth gives 1.043 and 1.040, so the longer burn-in of the draft change (about 8,600 moves here) should let it pass. Two runs with it have started. #63 and #96 (113 electrons, rs 10 and 5) are at 1.008, so it is the low density that matters, not the size alone.
 
 **178 electrons at rs 100** sits close to the R-hat limit for another reason, slow spin motion. Its second run, with one-electron moves, had 178 times the burn-in and still gave 1.033. So a longer burn-in would not move it away from the limit.
 
