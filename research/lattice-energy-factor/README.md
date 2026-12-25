@@ -115,10 +115,10 @@ The thread on weak magnet records took the factor to second order in imaginary t
 | pyrochlore 108 | -0.49130(22) | -0.49095(14) | -0.4871(1) |
 | pyrochlore 192 | -0.49683(14) | -0.49668(10) | -0.4915(2) |
 | pyrochlore 256 | -0.49019(25) | -0.49045(14) | -0.485584(3) |
-| pyrochlore 432 | -0.48905(17) | | -0.48851(3) |
+| pyrochlore 432 | -0.48905(17) | -0.48908(11) | -0.48851(3) |
 | shuriken 96 | -0.43997(11) | -0.44003(4) | -0.43826(1) |
 | shuriken 216 | -0.43962(9) | -0.43960(7) | -0.4376(1) |
-| shuriken 384 | -0.43939(13) | | -0.4371(1) |
+| shuriken 384 | -0.43939(13) | -0.43913(4) | -0.4371(1) |
 
 Official verifier (v1.14.3), second-order factor. Runs are qualified, with warnings, unless a line says otherwise.
 
@@ -127,14 +127,21 @@ Official verifier (v1.14.3), second-order factor. Runs are qualified, with warni
 | pyrochlore 96 | -0.497191(35) | -0.497172(47) | -0.497184(28) | -0.4917(4) |
 | pyrochlore 108 | -0.490967(45) | -0.491000(41) | -0.490985(30) | -0.4871(1) |
 | pyrochlore 192 | -0.496672(33) | -0.496640(34) | -0.496657(24) | -0.4915(2) |
-| pyrochlore 256 | running | -0.490393(21) | | -0.485584(3) |
+| pyrochlore 256 | stopped halfway at -0.490393(28) | -0.490393(21) | | -0.485584(3) |
 | shuriken 96 | -0.440004(21) | -0.439952(25) | -0.439982(16) | -0.43826(1) |
 | shuriken 216 | -0.439490(19) | -0.439492(17) | -0.439491(13) | -0.4376(1) |
 | shuriken 384 | too slow here | -0.438992(33), failed | | -0.4371(1) |
 
 Shuriken 384 failed the thermalisation gate: the verifier skips most of its burn-in, and this cell settles too slowly for that. The tail warnings are stronger than at first order (tail index 1.5 to 2.1 against 2.3 to 2.6), so the error bars are less certain.
 
+The samples for 432 and 384 sites (`second/samples/`) come from runs that were stopped early: the 20 finished chains of 32, 16 from stored configurations and 4 from random ones.
+
 On pyrochlore 96 one chain from a random start read far too high for part of the run, which gives the large error.
+
+**Paused on 2026-12-25.** What is left:
+
+1. Pyrochlore 256: repeat the first sampler (seed 1), about 20 hours on 2 cores, then `combine` with `second/verifier/pyrochlore-4x4x4_256_2.json`. Both runs must use the same library file. The one used is saved with the project's files (`lattice-entries/paused-2026-12-25/libfast.so`, sha256 b0ed959a...). With a new build, repeat the 1.7-hour second run as well.
+2. Shuriken 384 and pyrochlore 432: both samplers on a larger machine. The second sampler needs a verifier whose burn-in works.
 
 ## The verifier's burn-in
 
