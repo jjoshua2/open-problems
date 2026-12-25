@@ -1,0 +1,78 @@
+[
+  {
+    "id": "tV/square_64_P_32_2",
+    "hash": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "model": "tV",
+    "lattice": "square",
+    "boundary": "P",
+    "N": 64,
+    "params": {
+      "Nf": 32,
+      "V": 2
+    },
+    "rows": [
+      {
+        "method": "CT-QMC",
+        "total": -18.71359791545498,
+        "sigma": 0.0932,
+        "bound_type": "exact"
+      },
+      {
+        "method": "DMRG",
+        "total": -18.633949712984474,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "HF",
+        "total": -18.50632768,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "total": -17.56,
+        "sigma": 0.04,
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "tV/square_64_P_32_4",
+    "hash": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "model": "tV",
+    "lattice": "square",
+    "boundary": "P",
+    "N": 64,
+    "params": {
+      "Nf": 32,
+      "V": 4
+    },
+    "rows": [
+      {
+        "method": "CT-QMC",
+        "total": -9.7906046108775,
+        "sigma": 0.166,
+        "bound_type": "exact"
+      },
+      {
+        "method": "DMRG",
+        "total": -10.248601642408376,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "HF",
+        "total": -10.2211008,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "total": -9.28,
+        "sigma": 0.04,
+        "bound_type": "variational"
+      }
+    ]
+  }
+]
