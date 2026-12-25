@@ -13,13 +13,56 @@ orbitals made from the large basis: the others stay empty, so the energy is an u
 and Martin 1999; Chan and Head-Gordon 2002), and active spaces of natural orbitals are standard. The contribution is a
 verifier that accepts them, written independently of the DMRG code whose states it checks.
 
-**Files.** `dmrg.py` makes a state with block2 (RHF, MP2 natural orbitals, each shell of N localised along the chain,
-SU(2) DMRG) and writes the qmbl-mps file. `bench.py N_ORB N_EL CHI run` times the contraction on random states.
-`states/` holds scored files and their scorecards.
+**Files.** `family.py` makes states for many rows, each started from the one before (block2: MP2 natural orbitals, each
+shell of N localised along the chain, SU(2) DMRG). `score_all.sh` scores them with the patched verifier and `table.py`
+prints the table below. `dmrg.py` is the one-row version, `bench.py N_ORB N_EL CHI run` times the contraction.
+`states/` holds the qmbl-mps files and their scorecards.
 
-**States.** Natural orbitals per atom: `s3x1y1` (10 atoms, 1.0 bohr, D 100 then 200, no `FLOOR`) and `s2` (30 atoms, 2.0 bohr, D 60
-then 120, `FLOOR=0.05`). They are small demonstration states, not the best the method gives: at 10 atoms, the listed CCSD value
-of the full basis is 1.2 mHa per atom lower.
+**States ready to enter once QMBL takes the change.** All score "qualified". The card says "warn" because the sampling
+cross-check was skipped (`--n-samples 0`; it passes at 10 atoms, 1.0 bohr, aug-cc-pVTZ, where it was run) and because
+files made with left-out integrals state no energy. The listed values are Hartree-Fock ones in the same basis.
+
+<!-- table -->
+| atoms | basis | R (bohr) | energy per atom | listed variational | lower by (mHa) |
+|---|---|---|---|---|---|
+| 10 | augccpvqz | 1 | -0.439827 | -0.415660 | 24.2 |
+| 10 | augccpvtz | 1 | -0.438899 | -0.414950 | 23.9 |
+| 10 | ccpv5z | 1 | -0.439684 | -0.415500 | 24.2 |
+| 10 | ccpv5z | 1.2 | -0.512203 | -0.488409 | 23.8 |
+| 10 | ccpv5z | 1.4 | -0.546679 | -0.522872 | 23.8 |
+| 10 | ccpv5z | 1.6 | -0.561001 | -0.536836 | 24.2 |
+| 10 | ccpv5z | 1.8 | -0.564481 | -0.540156 | 24.3 |
+| 10 | ccpv5z | 2 | -0.562243 | -0.538217 | 24.0 |
+| 10 | ccpv5z | 2.4 | -0.550340 | -0.528116 | 22.2 |
+| 10 | ccpv5z | 2.8 | -0.536327 | -0.517413 | 18.9 |
+| 10 | ccpv5z | 3.2 | -0.524110 | -0.509660 | 14.4 |
+| 10 | ccpv5z | 3.6 | -0.514928 | -0.505029 | 9.9 |
+| 10 | ccpvqz | 1 | -0.439220 | -0.415050 | 24.2 |
+| 10 | ccpvqz | 1.2 | -0.512052 | -0.488271 | 23.8 |
+| 30 | ccpvtz | 1 | -0.405208 | -0.389839 | 15.4 |
+| 30 | ccpvtz | 1.2 | -0.488853 | -0.473144 | 15.7 |
+| 30 | ccpvtz | 1.4 | -0.531520 | -0.515204 | 16.3 |
+| 30 | ccpvtz | 1.6 | -0.550250 | -0.533455 | 16.8 |
+| 30 | ccpvtz | 1.8 | -0.556279 | -0.539219 | 17.1 |
+| 30 | ccpvtz | 2 | -0.555541 | -0.538449 | 17.1 |
+| 30 | ccpvtz | 2.4 | -0.545350 | -0.529024 | 16.3 |
+| 30 | ccpvtz | 2.8 | -0.532400 | -0.518164 | 14.2 |
+| 30 | ccpvtz | 3.2 | -0.521075 | -0.510085 | 11.0 |
+| 30 | ccpvtz | 3.6 | -0.512692 | -0.505188 | 7.5 |
+<!-- end -->
+
+| atoms, basis | orbitals | GROUPS | bond dimensions | settings |
+|---|---|---|---|---|
+| 10, all | 50 | s3x1y1 | 100, 200 | |
+| 30, cc-pVTZ | 60 | s2 | 60, 100 | FLOOR=0.05 SCREEN=1e-6 |
+| 50 | 70 | s70 | 60, 100 | FLOOR=0.05 SCREEN=1e-5 FIT=1 STACK=3 |
+
+They are not the best the method gives: at 10 atoms, aug-cc-pVTZ and 1.0 bohr, the listed CCSD value of the full basis is
+1.2 mHa per atom lower. More orbitals would lower the 30- and 50-atom ones most, since they hold no orbitals odd in x or y.
+
+**Memory.** block2 needs memory for every integral, growing as orbitals^4: 2.6 GB at 50 orbitals, 5.4 GB at 60, and 100
+do not fit in 16 GB. Leaving out integrals below 1e-5 helps where the orbitals are local (6 percent are left at 50 atoms, 2 bohr,
+but 68 percent at 1.6 bohr). Density-fitted integrals cost 2e-5 mHa per atom on H4, exact score.
 
 **Trap.** Starting block2 from the true small occupations (floor 1e-3) loses symmetry sectors for good: the 10-atom state
 stuck at -0.4353 per atom instead of -0.4389, and H4 in its full basis 8 mHa above the exact energy, both with a tiny
