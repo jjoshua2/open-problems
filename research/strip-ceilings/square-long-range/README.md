@@ -2,7 +2,11 @@
 
 Search code for an upper bound on the ground-state energy per site of the infinite square-lattice Heisenberg antiferromagnet
 (Left to Solve problem `square-lattice-heisenberg-ground-state-energy`; the site asks for a proved ceiling below -0.668047, the exact value is
--0.669442 from Monte Carlo). Energies below are floating point, not proved.
+-0.669442 from Monte Carlo).
+
+**Proved: e_0 <= -0.66848 per site** (2026-12-25, `proof/run.py`, 4.5 minutes on one core, 0.95 GB; energy -0.668483426, error at most 7.2e-7).
+The best waiting ceiling of others was -0.66682. The entry is on branch `oma/physics-square-lattice-heisenberg-ground-state-energy-1` of M's fork of
+open-math-agents. Energies in the table below are floating point.
 
 **State.** The lattice is cut into infinite strips of H rows. Every strip carries the same matrix-product state (Neel order along z, conserved S^z,
 one column a period), alternate strips upside down, so that a seam joins two equal edges. Across each seam act
@@ -27,10 +31,23 @@ one-site rotations exp(i alpha_j Y_j) on the other strip. A density of n columns
 | 6 | 96 | 1, 2, 3 | 3, 4 | -0.668020 |
 | 6 | 128 | 1, 2, 3 | 3, 4 | -0.66815 |
 | 8 | 128 | 1 and rung gates | 2, 2 | -0.666206 |
+| 6 | 64 | 1, 2, 3 | 3, 4 | -0.667895 |
+| 6 | 64 | 1, 2, 3, couplings and gates fitted together | 6, 4 | -0.668032 |
+| 6 | 64 | the same, strip state updated | 6, 6 | -0.668167 |
+| 6 | 192 | 1, 2, 3 | 3, 4 | -0.668200 |
+| 6 | 192 | 1, 2, 3, all fitted | 6, 6 | -0.668483 |
 
 Older strips with two layers of small gates and no long-range layer stopped at -0.66700 (8 rows, 512 states).
 
-**Files.** `model/`: linear spin-wave model of the seam loss, which predicts the couplings (theta is half the spin-wave value).
+**What the last steps gave** (small state, 64 bond states): a range of 6 columns instead of 3 with a joint fit 0.00014, couplings through all six rows
+instead of four 0.00014 (then every strip is also turned by flips at the strip beyond it, a number per flip pattern), 192 bond states 0.0003. Judged and dropped:
+8 columns (0.000003), 8 rows (needs more than 500 bond states), strips that keep only the parity of the charge (0.00003 for three times the time).
+What is left, 0.00096, sits at the seams and needs a third layer of small gates, which this way of counting patterns cannot afford.
+
+**Trap.** Single precision makes the energies of the fit wrong by up to 0.00001. Only the proof program's number counts.
+
+**Files.** `proof/`: the program and its README, the parts it is built from (`build.py`), and its tests. `fit/`: `adj.py` fits couplings and gates together with exact derivatives, `update.py` finds
+the strip state for them, `grow.py` enlarges a state, `ta2.py` tests the derivatives. `model/`: linear spin-wave model of the seam loss, which predicts the couplings (theta is half the spin-wave value).
 `small/`: exact simulation of two four-column strips (16 spins), used to choose the layers and to find starting gates.
 `strips/`: `u1.py` finds the strip state for given edge couplings, `lr.py` and `imps.py` evaluate layer 1 with rung gates, `cone2.py` and `e2.py`
 all three layers, `heff.py` turns the derivative of the energy into edge couplings, `loop.py` and `loop2.py` iterate to self-consistency, `test*.py` compare

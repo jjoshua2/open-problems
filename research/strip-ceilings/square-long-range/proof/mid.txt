@@ -22,28 +22,37 @@ class Edge:
     """a strip seen from one of its edges: site (x,a) is in column x, a rows away from that edge"""
     def __init__(S,strip,couplings,name): S.st,S.cp=strip,couplings; S.row=(lambda a: a) if name=='b' else (lambda a: strip.H-1-a); S.done=0
     def walk(S,env,columns,opens,flips,pats,side):
-        """carry environments over columns. env = (E, which, k): pattern p uses E[which[p]], which depends on k flips only (the first ones on side 0, the last ones on side 1)"""
-        E,which,k=env; n=len(flips); rows=range(S.st.H)
+        """carry environments over columns. env = (E, which, k, spins): pattern p uses E[which[p]], which depends on k flips only (the first ones on side 0, the last ones on side 1).
+        spins = [(number of the open spins in base four, digits 2*ket+bra; ket = bra?), ...] of the second index of E, of two that differ by ket <-> bra only one (`full`)"""
+        E,which,k,spins=env; n=len(flips); rows=range(S.st.H)
         for x,y in ((x,y) for x in (reversed(columns) if side else columns) for y in (reversed(rows) if side else rows)):
             site=(x,S.row(y)); S.done+=E.shape[0]*E.shape[1]; use=[q for q,f in enumerate(flips) if S.cp.J(f,site)!=0.]
-            if site in opens: E=S.st.open(E,y,side); continue
+            if site in opens:
+                todo=[(j,u) for j,(_,equal) in enumerate(spins) for u in range(4) if not(equal and u==2)]; E=S.st.open(E,y,side,todo); spins=[(4*spins[j][0]+u,spins[j][1] and u%3==0) for j,u in todo]; continue
             if not use: E=S.st.step(E,y,side); continue
             k=max(k,n-min(use) if side else max(use)+1); _,first,new=np.unique(code(pats[:,n-k:] if side else pats[:,:k]),return_index=True,return_inverse=True)
             z=np.ones(len(first),complex)
             for q in use: w=S.cp.phase(flips[q],site,2); z*=np.array([w.conjugate(),1.,w])[pats[first,q]+1]
             E=S.st.step(E,y,side,which[first],[(float(v.real),float(v.imag)) for v in z]); which=new.reshape(-1)
-        return E,which,k
+        return E,which,k,spins
+    def full(S,E,spins,n):
+        """environments for all 4^n open spins, one row each. The strip state is real and does not change under the product of all Z, so ket <-> bra transposes, up to signs"""
+        out=np.empty((4**n,)+E.shape[1:]); z=S.st.sign
+        for e,(c,equal) in zip(E,spins):
+            out[c]=e
+            if not equal: d=[c>>2*i&3 for i in range(n)]; out[sum((0,2,1,3)[u]<<2*i for i,u in enumerate(d))]=(-1)**sum(u in (1,2) for u in d)*(z[:,None]*e.T*z)
+        return out.reshape(4**n,-1)
     def strings(S,opens,flips,pats,chunk=9):
         """F[p][s,s'] = Tr(rho |s'><s| x prod_j exp(-2i sum_k d_k J_kj Y_j)), d = pats[p], j over all sites that are not open, s and s' over the open sites in the given
         order (Z basis). Also a bound on the Frobenius norm of the error of every F[p]. The sites are contracted from both ends up to column m; most of the work is shared
         between patterns, which come in an order that keeps equal parts together"""
         st=S.st; R=S.cp.R; xs=[x for x,_ in flips]; xo=[x for x,_ in opens] or xs; lo=min([x-R for x in xs]+xo); hi=max([x+R for x in xs]+xo); a,b=min(xo),max(xo); m=(a+b+1)//2; P=len(pats); op=set(opens); n=len(opens)
-        zero=np.zeros(P,int); L0=S.walk((np.eye(st.D[-1])[None,None],zero,0),range(lo,min(a+1,m)),op,flips,pats,0); R0=S.walk((st.R[None,None],zero,0),range(max(b,m),hi+1),op,flips,pats,1)
+        zero=np.zeros(P,int); one=[(0,True)]; L0=S.walk((np.eye(st.D[-1],dtype=DT)[None,None],zero,0,one),range(lo,min(a,m)),op,flips,pats,0); R0=S.walk((st.R[None,None],zero,0,one),range(max(b+1,m),hi+1),op,flips,pats,1)
         order=sorted(opens,key=lambda q:(q[0],S.row(q[1]))); nl=sum(x<m for x,_ in opens); nr=n-nl; F=np.empty((P,4**nl,4**nr))
-        def part(env,q): u,i=np.unique(env[1][q],return_inverse=True); return env[0][u],i.reshape(-1),env[2]
+        def part(env,q): u,i=np.unique(env[1][q],return_inverse=True); return env[0][u],i.reshape(-1),*env[2:]
         for c in range(0,P,chunk):
-            q=np.arange(c,min(P,c+chunk)); L=S.walk(part(L0,q),range(min(a+1,m),m),op,flips,pats[q],0); Rr=S.walk(part(R0,q),range(m,max(b,m)),op,flips,pats[q],1)
-            for i,p in enumerate(q): F[p]=L[0][L[1][i]].reshape(4**nl,-1)@Rr[0][Rr[1][i]].reshape(4**nr,-1).T
+            q=np.arange(c,min(P,c+chunk)); L=S.walk(part(L0,q),range(min(a,m),m),op,flips,pats[q],0); Rr=S.walk(part(R0,q),range(m,max(b+1,m)),op,flips,pats[q],1)
+            for i,p in enumerate(q): F[p]=S.full(L[0][L[1][i]],L[3],nl)@S.full(Rr[0][Rr[1][i]],Rr[3],nr).T
         F=F.reshape([P]+[2,2]*n); pos=order[:nl]+order[nl:][::-1]; ax=[1+2*pos.index(o) for o in opens]
         err=1.01*(2**nl*(m-lo)*st.H*st.local+2**nr*((hi+1-m)*st.H*st.local+st.Rerr)+2**nl*st.dmax**2.5*U)
         return F.transpose([0]+ax+[q+1 for q in ax]).reshape(P,2**n,2**n),err
@@ -57,19 +66,19 @@ def kron(l):
     r=np.ones((1,1))
     for m in l: r=np.kron(r,m)
     return r
-def density(T1,T2,cp,C1,C2):
+def density(T1,T2,cp,C1,C2,far1,far2):
     """Density matrix, after the long-range layer, of the open sites C1 of the first strip and C2 of the second one, Z basis, index (s,t; s',t'). T1 = table of
-    strings on the first strip caused by flips on C2, T2 the reverse"""
-    (F1,e1),(F2,e2)=T1,T2; n1,n2=len(C1),len(C2); d1,d2=2**n1,2**n2; h=1/math.sqrt(2); Y=h*np.array([[1,1],[1j,-1j]]); B1,B2=kron([Y]*n1),kron([Y]*n2); f1=B1.conj().T@F1@B1; f2=B2.conj().T@F2@B2      # basis of eigenvectors of Y
+    strings on the first strip caused by flips on C2, T2 the reverse. far1, far2 = strings that flips on C1, C2 cause on the strip beyond the other edge"""
+    (F1,e1),(F2,e2),(G1,h1),(G2,h2)=T1,T2,far1,far2; n1,n2=len(C1),len(C2); d1,d2=2**n1,2**n2; h=1/math.sqrt(2); Y=h*np.array([[1,1],[1j,-1j]]); B1,B2=kron([Y]*n1),kron([Y]*n2); f1=B1.conj().T@F1@B1; f2=B2.conj().T@F2@B2      # basis of eigenvectors of Y
     a,b=[np.array(list(itertools.product((1,-1),repeat=n))) for n in (n1,n2)]; ph=np.ones((d1,d2),complex)
     for i,u in enumerate(C1):
         for j,v in enumerate(C2): w=cp.phase(u,v,1); ph*=np.where(a[:,None,i]*b[None,:,j]==1,w,w.conjugate())
     ca,cb=code((a[:,None]-a[None])//2),code((b[:,None]-b[None])//2)
-    M=f1[cb].transpose(2,3,0,1)*f2[ca]*ph[:,None,:,None]*ph.conj()[None,:,None,:]      # [a,a',b,b']
+    M=f1[cb].transpose(2,3,0,1)*f2[ca]; M*=ph[:,None,:,None]; M*=ph.conj()[None,:,None,:]; M*=G1[ca]; M*=G2[cb][:,:,0,0]      # [a,a',b,b']; G1[ca] has the shape [a,a',1,1]
     V1=kron([h*np.array([[1,1],[sgn(*u),-sgn(*u)]]) for u in C1])      # first strip: Y in the frame of the strip is sgn X in the frame of the lattice
     M=np.tensordot(V1,M,(1,0)); M=np.tensordot(V1.conj(),M,(1,1)).transpose(1,0,2,3); M=np.tensordot(M,B2,(2,1)); M=np.tensordot(M,B2.conj(),(2,1))      # [s,s',t,t']
-    say(f'  density of {n1}+{n2} spins: trace-1 {float(M.trace(axis1=0,axis2=1).trace().real)-1:.1e}, imaginary part {abs(M.imag).max():.1e}, error {e1+e2:.1e}')
-    return M.real.transpose(0,2,1,3).reshape(d1*d2,d1*d2),e1+e2+2*2**n1*e1*e2+2e-11
+    say(f'  density of {n1}+{n2} spins: trace-1 {float(M.trace(axis1=0,axis2=1).trace().real)-1:.1e}, imaginary part {abs(M.imag).max():.1e}, error {e1+e2+h1+h2:.1e}')
+    return M.real.transpose(0,2,1,3).reshape(d1*d2,d1*d2),1.01*(e1+e2+2*2**n1*e1*e2+h1+h2)+2e-11
 def gate(g,r,q,n):
     """g r g^T, g acting on the qubits q of n"""
     k=len(q); t=r.reshape([2]*(2*n)); g=g.reshape([2]*(2*k))
@@ -86,25 +95,25 @@ class Sum:
     """energy and error of a list of bonds"""
     def __init__(S): S.e=S.d=0.
     def bond(S,r,n,i,j,err,size,columns):
-        """adds the bond of the qubits i, j of n; err: error of the density of `size` spins it came from, which looks at `columns` columns of two strips"""
-        S.e+=float((keep(r,n,[i,j])*HB).sum()); S.d+=.8661*2.**(size/2-1)*err+2*columns*RESET
+        """adds the bond of the qubits i, j of n; err: error of the density of `size` spins it came from, which looks at `columns` columns of four strips"""
+        S.e+=float((keep(r,n,[i,j])*HB).sum()); S.d+=.8661*2.**(size/2-1)*err+4*columns*RESET
 def seam(st,cps,name,gates):
     """energy of the bonds touched by the gates of one seam, both strips, two columns: two bonds across, four along, four into the next row"""
-    cp=cps[name]; assert max(cps['t'].r,cps['b'].r)<=st.H-2; E=Edge(st,cp,name); (g0,d0),(g1,d1)=gates; dg=2.1*(3*d0+2*d1); S=Sum(); W=2*cp.R+6
+    cp=cps[name]; E=Edge(st,cp,name); O=Edge(st,cps['tb'[name=='t']],'tb'[name=='t']); (g0,d0),(g1,d1)=gates; dg=2.1*(3*d0+2*d1); S=Sum(); W=2*max(cp.R,O.cp.R)+6; beyond=lambda C: O.table([],[(x,st.H-1-a) for x,a in C])
     # the bond between columns 2 and 3: gates of layer 1 on columns 01, 23, 45, of layer 2 on 12, 34
-    c=[(x,0) for x in range(6)]; T=E.table(c,c); say(f'seam {name}: strings for six columns, {E.done} matrices so far'); r,err=density(T,T,cp,c,c); err+=dg; w=lambda x,n: [x,x+1,n+x,n+x+1]
+    c=[(x,0) for x in range(6)]; T=E.table(c,c); far=beyond(c); say(f'seam {name}: strings for six columns, {E.done+O.done} matrices so far'); r,err=density(T,T,cp,c,c,far,far); err+=dg; w=lambda x,n: [x,x+1,n+x,n+x+1]
     r=keep(gate(g0,r,w(0,6),12),12,[1,2,3,4,5,7,8,9,10,11]); r=keep(gate(g0,r,[3,4,8,9],10),10,[0,1,2,3,5,6,7,8]); r=gate(g1,gate(g1,gate(g0,r,w(1,4),8),w(0,4),8),w(2,4),8)
     S.bond(r,8,1,2,err,12,W); S.bond(r,8,5,6,err,12,W); del r,T
     # the bonds on columns 1 and 2: gates of layer 1 on 01, 23, of layer 2 on 12
     c=[(x,0) for x in range(4)]
     for x in (1,2):
-        c5=c+[(x,1)]; T5,T4=E.table(c5,c),E.table(c,c5)
+        c5=c+[(x,1)]; T5,T4=E.table(c5,c),E.table(c,c5); f5=beyond(c5); f4=(f5[0][1::3],f5[1])      # f4: no flip on the fifth site
         for first in (True,False):      # the vertical bond belongs to the first or to the second strip
-            r,err=density(T5,T4,cp,c5,c) if first else density(T4,T5,cp,c,c5); err+=dg; lo=[0,1,2,3]; up=[5,6,7,8] if first else [4,5,6,7]; q=lambda x: [lo[x],lo[x+1],up[x],up[x+1]]
+            r,err=density(T5,T4,cp,c5,c,f5,f4) if first else density(T4,T5,cp,c,c5,f4,f5); err+=dg; lo=[0,1,2,3]; up=[5,6,7,8] if first else [4,5,6,7]; q=lambda x: [lo[x],lo[x+1],up[x],up[x+1]]
             r=gate(g1,gate(g0,gate(g0,r,q(0),9),q(2),9),q(1),9); S.bond(r,9,(lo if first else up)[x],4 if first else 8,err,9,W)
             if x==1 and first:
                 for i,j in ((lo[1],up[1]),(lo[2],up[2]),(lo[1],lo[2]),(up[1],up[2])): S.bond(r,9,i,j,err,9,W)
-    say(f'seam {name}: energy {S.e:.9f}, error {S.d:.1e}, {E.done} matrices'); return S.e,S.d
+    say(f'seam {name}: energy {S.e:.9f}, error {S.d:.1e}, {E.done+O.done} matrices'); return S.e,S.d
 def inside(st,cps):
     """energy of the bonds that touch no edge row, one column. Only the long-range layers matter: XX + ZZ flips both spins and gets a factor from the strip beyond either edge"""
     H=st.H; e=d=0.; E={k:Edge(st,cps[k],k) for k in 'tb'}; X=np.array([[0.,1],[1,0]]); Z=np.diag([1.,-1]); K=np.array([[0.,1],[-1,0]]); flip=np.kron(X,X)+np.kron(Z,Z); stay=-np.kron(K,K)      # YY = -(iY)(iY)
@@ -114,7 +123,7 @@ def inside(st,cps):
             for k in 'tb':
                 w=[(x,H-1-b if k=='t' else b) for x,b in (i,j)]
                 if min(w[0][1],w[1][1])<cps[k].r: v,dv=E[k].strings([],w,np.array([[1,-1]])); f*=float(v[0,0,0]); df+=dv
-            e+=(float((r[0]*stay).sum())-f*float((r[0]*flip).sum()))/4; d+=2*err+1.01*df+1e-14+3*(2*cps['b'].R+2)*RESET
+            e+=(float((r[0]*stay).sum())-f*float((r[0]*flip).sum()))/4; d+=2*err+1.01*df+1e-14+3*(2*max(cps['b'].R,cps['t'].R)+2)*RESET
     return e,d
 
 # ============================================ PART 4: DATA AND SUM ============================================

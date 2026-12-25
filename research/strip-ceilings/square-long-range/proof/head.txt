@@ -14,7 +14,7 @@ from mpmath import mp,mpf
 mp.dps=40
 START=time.time()
 def say(*a): print(f'[{time.time()-START:6.1f} s]',*a,file=sys.stderr,flush=True)
-U=2.**-53; UL=float(np.finfo(np.longdouble).eps)      # unit roundoff; the same (at least) for the longer format, used once
+DT=np.float64; U=2.**-53; UL=float(np.finfo(np.longdouble).eps)      # unit roundoff; the same (at least) for the longer format, used once
 RESET=5e-9                      # probability of a reset per column (README, "Exactly stationary")
 sgn=lambda x,a: -1 if (x+a)%2 else 1
 fro=lambda m: float(np.linalg.norm(m))
@@ -43,13 +43,14 @@ class Strip:
                 for s in (0,1):
                     b=[(at[y-1][l],at[y][r],m) if side else (at[y][r],at[y-1][l],np.ascontiguousarray(m.T)) for (t,l,r),m in new.items() if t==s]
                     S.B[y,side].append(([(o,i,m,np.ascontiguousarray(m.T)) for o,i,m in b],sum(o.stop-o.start for o,_,_ in b)==S.D[y-1 if side else y]))
+        assert all(len({q%2 for q,_ in d})==1 for d in dims); q=np.array([q for q,k in dims[-1] for _ in range(k)]); S.sign=1.-2*(q//2%2); S.same=q[:,None]==q      # signs of the states between columns under the product of all Z; states of equal charge
         S.buf=[np.empty((D,D)) for _ in range(5)]; S.local=1.01*(2*D+70)*D*U+2.02*S.eta      # error of one site (README, "Rounding")
         S.stationary()
     def step(S,E,y,side,parent=None,turn=None):
         """one site for a stack E of shape (P,Q,D,D). Result p continues E[parent[p]] and has O = c + s [[0,1],[-1,0]] on the spin, (c,s) = turn[p]"""
         P,Q,n,_=E.shape; m=S.D[y-1] if side else S.D[y]; (B0,f0),(B1,f1)=S.B[y,side]; parent=range(P) if parent is None else parent; kids=[[] for _ in range(P)]; mul=np.matmul
         for p,q in enumerate(parent): kids[q].append(p)
-        out=np.empty((len(parent),Q,m,m)); X0,X1,W,V=[b[:n,:m] for b in S.buf[:4]]; T=S.buf[4][:m,:m]
+        out=np.empty((len(parent),Q,m,m),DT); X0,X1,W,V=[b[:n,:m] for b in S.buf[:4]]; T=S.buf[4][:m,:m]
         for q in range(P):
             for j in range(Q):
                 e=E[q,j]
@@ -65,17 +66,18 @@ class Strip:
                     if turn is not None: np.multiply(X1,c,out=W); np.multiply(X0,s,out=V); np.subtract(W,V,out=W); Z1=W
                     for o,i,b,_ in B1: mul(b,Z1[i],out=T[o]); np.add(Y[o],T[o],out=Y[o])
         return out
-    def open(S,E,y,side):
-        """one site whose spin stays open: (P,Q,D,D) -> (P,4Q,D,D), new index 2*ket+bra"""
-        P,Q,n,_=E.shape; m=S.D[y-1] if side else S.D[y]; out=np.zeros((P,Q,4,m,m)); X=np.empty((n,m))
+    def open(S,E,y,side,todo):
+        """one site whose spin stays open: (P,Q,D,D) -> (P,len(todo),D,D), todo = [(old index, 2*ket+bra), ...]"""
+        P,Q,n,_=E.shape; m=S.D[y-1] if side else S.D[y]; out=np.zeros((P,len(todo),m,m),DT); X=np.empty((n,m),DT)
         for p in range(P):
             for j in range(Q):
                 for s in (0,1):
                     X[:]=0
                     for o,i,_,t in S.B[y,side][s][0]: X[:,o]=E[p,j][:,i]@t
-                    for t in (0,1):
-                        for o,i,b,_ in S.B[y,side][t][0]: out[p,j,2*s+t][o]=b@X[i]
-        return out.reshape(P,4*Q,m,m)
+                    for k,(q,u) in enumerate(todo):
+                        if q==j and u//2==s:
+                            for o,i,b,_ in S.B[y,side][u%2][0]: out[p,k][o]=b@X[i]
+        return out
     def stationary(S):
         """density rho of the bond between columns with rho - (1-RESET) T(rho) positive, T the map of one column; error of rho in trace norm"""
         D=S.D[-1]; one=np.eye(D)/D; R=one
@@ -84,7 +86,7 @@ class Strip:
             for y in reversed(range(S.H)): E=S.step(E,y,1)
             return E[0,0]
         for k in range(400):
-            Q=(1-RESET)*T(R)+RESET*one; Q=(Q+Q.T)/2; Q/=np.trace(Q); d=np.abs(Q-R).max(); R=Q
+            Q=(1-RESET)*T(R)+RESET*one; Q=(Q+Q.T)/2*S.same; Q/=np.trace(Q); d=np.abs(Q-R).max(); R=Q
             if d<1e-15: break
         f=1.01*fro(R); local=1.01*(2*S.dmax+70)*math.sqrt(S.dmax)*U*f+2.02*S.eta*f
         bad=fro(R-(1-RESET)*T(R)-RESET*one)+local*sum(2**(j/2) for j in range(S.H))+4*U*f      # distance of rho - (1-RESET) T(rho) from RESET/D times one
