@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Molecule/Li2-R5.051_q0_s0_augccpcv5z",
+    "source_sha": "d9e289a31a531cff905354fdd7146cac0cfdc4a1",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 6,
+    "spins": [
+      3,
+      3
+    ],
+    "R": "5051/1000",
+    "basis": "aug-cc-pCV5Z",
+    "lower_total": "-22305194379797/1000000000000",
+    "lower_per_electron": "-22305194379797/6000000000000",
+    "old_lower_total": "-878056601179755371115853/30181406983000000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/e9d79d8cdbeca19c30b4b23d731311f6d718cc2c/CERTIFIED_LOWER_BOUNDS.md#L4501",
+    "gain_total": "102427225884088920596701/15090703491500000000000",
+    "derived_from": "Molecule/Li2-R5.051_q0_s0_none",
+    "continuum_archive_sha256": "6928d95fdf991dd06a238fe0eddc998053c7242ff28060fe44146189f8307715",
+    "status": "restricted-subspace derived transfer, not independent continuum proof"
+  }
+]

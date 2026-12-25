@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Molecule/Li2-R5.05086_q0_s0_none",
+    "source_sha": "108a863d5f11647f66ba6b621919f09a593fe793",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "R": "2525429992868749/500000000000000",
+    "N": 6,
+    "spins": [
+      3,
+      3
+    ],
+    "Za": 3,
+    "Zb": 3,
+    "basis": "none",
+    "lower_total": "-22296622299579/1000000000000",
+    "lower_per_electron": "-7432207433193/2000000000000",
+    "old_lower_total": "-1959865789613794752868037742889974537994365499/67365477103806086664006949964073062500000000",
+    "gain_total": "7325491049588694591044962199225373116199144133/1077847633660897386624111199425169000000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/7ab0780238491b20000467a3950afd24af276b7c/CERTIFIED_LOWER_BOUNDS.md#L4500",
+    "one_body_floor": "-3184/625",
+    "one_body_rank2_threshold": "-2"
+  },
+  {
+    "id": "Molecule/Li2-R5.051_q0_s0_none",
+    "source_sha": "54d86f9ac51ed6074babd044d1acd7236bd52fe7",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "R": "5051/1000",
+    "N": 6,
+    "spins": [
+      3,
+      3
+    ],
+    "Za": 3,
+    "Zb": 3,
+    "basis": "none",
+    "lower_total": "-22305194379797/1000000000000",
+    "lower_per_electron": "-22305194379797/6000000000000",
+    "old_lower_total": "-878056601179755371115853/30181406983000000000000",
+    "gain_total": "102427225884088920596701/15090703491500000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/7ab0780238491b20000467a3950afd24af276b7c/CERTIFIED_LOWER_BOUNDS.md#L4503",
+    "one_body_floor": "-3184/625",
+    "one_body_rank2_threshold": "-2"
+  }
+]
