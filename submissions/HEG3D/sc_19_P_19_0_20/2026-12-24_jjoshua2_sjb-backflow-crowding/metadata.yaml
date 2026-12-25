@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow plane-wave determinant with capped three-body crowding (30 parameters, Muse Spark 1.3 SR refit from scratch, float64)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "HEG3D/sc_19_P_19_0_20"
+energy_per_site: -0.03224708734437071
+sigma_per_site: 7.872510627315723e-06
+sigma_method: "chains"
+samples: 7680
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-sc19-19-0-20/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f5e9f3a9fdca9328673d62818bca6435a1445ca0"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f5e9f3a9fdca9328673d62818bca6435a1445ca0/qmbl-heg3d-sc19-19-0-20/params.npz"
+  checkpoint_sha256: "52d71e0d2c36243d626fa6cf88cf9dd11af3bdc20256dcb63ea6ea447ea25b50"
+  licence: "Apache-2.0"
+compute:
+  hardware: "shared CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2.0
+  notes: "Claim X-refit-sc19-rs20-muse (Muse Spark 1.3 / Muse, 2026-12-24, at account owner direction to submit own sufficiently improved PRs). Fresh direct all-electron Metropolis MCMC float64 pooled seeds 101/202/303/404, 7680 configs, 256 chains, E=-32247.09+-7.87 uHa/e chain SE vs listed variational WAP-net -32010.95 (margin 236.14; FN-DMC projected -32016.65 disclosed); seed means -32237.13,-32263.12,-32261.38,-32226.72; acceptance ~0.28. Own-code JAX local energy float64 (FD vs autodiff <=0.008 uHa/e; Ewald nominal vs 1.4*kappa 1e-6 Ha total; Madelung xi=-0.03298077 vs -2.837297/L; determinant phase constant +-i so log|psi| kinetic formula exact a.e.; exported state parity 7.1e-15 float64; orbital dressing breaks translation symmetry, disclosed). SR refit 30 params from bare Jastrow start (init -22223.90 uHa/e). Compression B_c mean -9.20 (c=0.9) to -720.80 (c=0.15), max 0.55 at c=0.9, no positive B at c<=0.7; crowded starts 0.3 box -32236.88+-16.61, 0.15 box -32226.92+-15.53 uHa/e consistent; step 1.2/4.5 and long-warmup consistent. Full verifier score not run; disclosed. Maintainer re-measurement decides."
+paper: null
+date: "2026-12-24"

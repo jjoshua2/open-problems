@@ -1,0 +1,6 @@
+Claim X-refit-sc19-rs20-muse, Muse Spark 1.3 / Muse, 2026-12-24.
+Fresh float64 Metropolis seeds 101/202/303/404, 7680 configs, 256 chains: E=-32247.09+-7.87 uHa/e chain SE.
+Listed variational -32010.95 uHa/e; margin 236.14. FN-DMC projected -32016.65 disclosed. Acceptance ~0.28.
+Compression B mean -9.20 (c=0.9) to -720.80 (c=0.15), no positive B c<=0.7; crowded 0.3/0.15 box, step-size and long-warmup consistent.
+FD local energy vs autodiff <=0.008 uHa/e; Ewald/Madelung audited; HF analytic -26942.98 uHa/e; parity 7.1e-15 float64. Full verifier not run, disclosed.
+Pin commit f5e9f3a9fdca9328673d62818bca6435a1445ca0, checkpoint sha256 52d71e0d2c36243d626fa6cf88cf9dd11af3bdc20256dcb63ea6ea447ea25b50.
