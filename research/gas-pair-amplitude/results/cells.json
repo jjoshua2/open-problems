@@ -251,5 +251,31 @@
   "exact": null,
   "training": "Started from our trained state of the same cell at rs 10, every number times 1.5^0.7, then trained at this density with six steps.",
   "paired": "2.8e-10"
+ },
+ "sc_19_P_19_0_5": {
+  "listed": [
+   -0.06725105,
+   2.5e-07
+  ],
+  "hf": null,
+  "note": " The lowest listed projected value is a fixed-node diffusion energy, -0.0672540 \u00b1 0.0000005 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well.",
+  "exact": null,
+  "training": "Started from random-phase theory for this cell and density (`theory/derive.py`). Two steps with 16,000 samples each in the numbers of the pair terms and the three-electron terms of the pair function, then two damped steps in all numbers together with the two new terms, the motion of three electrons and the lifts of equal spins, which started from zero.",
+  "motion": "`theory/motion.py`. Here its 49 numbers were trained from zero, and they take the shape that the formula asks for (correlation 0.98).",
+  "paired": "7.0e-10",
+  "date": "2026-12-25"
+ },
+ "sc_19_P_19_0_10": {
+  "listed": [
+   -0.0528624,
+   2e-06
+  ],
+  "hf": null,
+  "note": " The lowest listed projected value is a fixed-node diffusion energy, -0.0528652 \u00b1 0.0000003 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well.",
+  "exact": null,
+  "training": "Started from random-phase theory for this cell and density (`theory/derive.py`), plus what training had changed at rs 5, scaled with a power of rs, plus the three-electron terms from the formula in `theory/motion.py` with no fitted number. Two steps in all numbers together, then one in 68 smooth changes with 24,000 samples each.",
+  "motion": "`theory/motion.py`; its numbers started from that formula and were trained on.",
+  "paired": "3.6e-10",
+  "date": "2026-12-25"
  }
 }

@@ -73,6 +73,8 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`; 14 e
 | 38 electrons, rs 1 | 0.524653(28) | 0.52448(21) | 0.4(5) | 3.4 |
 | 38 electrons, rs 2 | -0.016149(9) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
+| 19 electrons, all spins alike, rs 5 (with three-electron motion) | -0.067287(5) | about -0.06734 (size formula) | about 0.5 | 0.9 |
+| 19 electrons, all spins alike, rs 10 (with three-electron motion) | -0.0528741(23) | about -0.05292 (size formula) | about 0.6 | 0.7 |
 
 Larger cells have no exact energy. 54 electrons in the fcc cell at rs 2 (theory and one step in 40 numbers): **0.002637(28)**, against a published fixed-node energy of 0.00426(2)
 ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). States of 102 electrons (fcc) at rs 2 and of 114 electrons at rs 0.5, 1 and 2, made from theory, the law below and the cap, without any
@@ -362,6 +364,75 @@ large cells at rs 10 this is not enough for new records: 66 electrons from theor
 **Known before:** the relation between the amplitudes of like and unlike spins in a singlet is standard in closed-shell coupled cluster theory, the brackets 1 - n - n are those of Bethe-Goldstone and Galitskii, and separate numbers for
 like and unlike spins are known to spoil the total spin a little ([Huang, Filippi and Umrigar 1998](https://cyrus.lassp.cornell.edu/node/427)). We found no source that uses the relation with the projected amplitude to write
 the like-spin part of a gas state, nor one that uses the projected energy wave by wave to find what a gas state lacks.
+
+## Three electrons: the next ingredient, and a formula for it
+
+**What is missing.** All terms above move two electrons at a time. At rs 10 the largest thing that our trained states still lack is a motion of three: an electron has to follow neighbours that are themselves being
+pushed aside. In the state this is a second round of the backflow,
+
+    X_i  gets  sum over f, f' of r_ff' sum over j of H_ij^f (V_i^f' - V_j^f')      V_i^f = sum over j and G in f of g sin(G.r_ij) / N,   H_ij^f = sum over G in f of g g cos(G.r_ij) / N
+
+(numbers `3r`; f, f': stars of waves, for like and unlike spins; g = G/|G|), a smaller term with the density of the neighbours (`3d`) and one of second order in the momentum (`3z`). They join the old three-electron terms
+in the pair function (`3v`, `3a`).
+
+**The formula, no fitted number.** Write the exact state as a sum over permutations of plane waves times exp(Phi). Let electron i get the momentum G from j and H from k. The pair terms of Phi alone leave
+(grad_i phi_ij).(grad_i phi_ik) in the wave equation, and what cancels it is
+
+    Phi3 = - F(k_i, k_j; G) F(k_i, k_k; H) G.H / E3
+
+F is the amplitude of a pair that the state already has, like spins with their own numbers. E3 is the kinetic energy that the three electrons gain, plus what its charge adds to the energy of each wave,
+sqrt(e^2 + 3 rs) - e with e = q^2/2S0. The same expression comes out when an orbital on the way is occupied, so the exchange needs no extra term. Its constant part gives `3v` and `3a`, its first order in the
+momenta has exactly the form of `3r` and `3d`, the second order that of `3z`. `theory/motion.py` fits the numbers to it over random triples of the cell; they hold 94 to 95% of it.
+
+**Two rules for its use.** The constant part and the motion belong together: either one alone changes the mean amplitude of the three electrons, and the motion alone looks nearly worthless. And a part of the new term
+only repeats what the two-electron numbers do; it is taken out by overlaps of the state, for which no energy is needed.
+
+**Checks.** Direct measurements on the same samples (`engine/pairdiff`), µHa per electron:
+
+| cell | state before | energy change with the formula | forecast from sampled forces | strength that the forces ask for (formula: 1) |
+|---|---|---:|---:|---:|
+| 14 electrons, rs 10 | trained | **-16.4(0.7)** | -19(3) | 0.94 |
+| 26 electrons (bcc), rs 10 | theory and law | **-31.8(1.8)** | -45(8) | 1.0 to 1.4 |
+| 54 electrons, rs 10 | theory and law | not measured | -27(7) | 0.75 to 0.85 |
+| 66 electrons, rs 10 | theory and law | -5.9(9.9) | -18 (-32 at strength 0.6) | 0.5 to 0.6, blurred |
+
+The first row is the clean one. There the two-electron numbers are trained, so taking out what they already hold costs nothing. The other states have two-electron numbers from theory and the law, which are not at their
+best: taking out the overlap moves them, and this step alone costs 56(6), 64(11) and 118(67) µHa per electron at 26, 54 and 66 electrons. That blurs strength and gain of the formula in large cells. So there the two-electron
+numbers have to move together with it, see the next paragraph.
+
+At 54 electrons the forces of 1,272 samples were also split. Waves shorter and longer than 0.85 kF ask for 0.8 to 1.0 of the formula, the constant part for 1.1(2), the motion for 0.70(7), and the second-order part `3z` for nothing (-0.1(3)).
+
+**One correction for all sizes.** `collective/shared.py` lets the two-electron numbers of all cells move together: each kind of number gets a function of q/kF with three nodes, 24 numbers in all, fitted to the forces of several
+cells at once, with the formula in place. Made from 26 and 54 electrons only and put into the 66-electron cell, which it had not seen, it lowers the energy there by **26.3(9.2)** µHa per electron with the formula, against 5.9(9.9) for
+the formula alone. The forecast was 103(24): the step is too long there, the measured curvature is twice the one in the model (0.6 of the step should give about 50). At 54 electrons the correction from 26 and 66 is forecast to give 54 to 62, at 26 electrons
+the one from 54 and 66 alone fails. So sizes help each other, but the few hundred samples of the two large cells are not enough to fix the law at rs 10.
+
+**A trap.** Trained states can drift along directions that hardly change the energy. In our 14-electron state at rs 5 the numbers U of the first wave went from -0.91 and -1.10 (theory) to -1.49 and -0.72, with `3v` and `3a` near 0.9 where
+theory has 0.02. The formula then reads wrong pair amplitudes and gains nothing: 17.7(8.7) higher. It needs numbers that still mean what theory says: a state from theory and law, or one trained from there with a few smooth changes. For trained
+states use `motion.py modes ... all=1`, which keeps their three-electron terms and only adds what they can't do.
+
+Free training finds the same thing. At 19 electrons with all spins alike and rs 5, 49 numbers `3r` that started from zero took the shape of the formula (correlation 0.98), and two damped steps with them and with
+the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with the new terms, trained in two half steps, gave -14.0(0.8).
+
+**Lifts of two like spins** (`M`) are the second new term. In a gas with all spins alike, pairs of electrons lifted over the Fermi surface together take about as much as the three-electron motion: 25(3) and 20(3) at
+19 electrons and rs 5, forecast from forces. We have no rule for their size yet: what theory leaves for them is too small and has the wrong sign for some of the lowest pairs.
+
+**What did not work.** The obvious guess for `3r`, the backflow of the backflow with the same strength (r = q y y'), gains only about 3 µHa per electron at 14 electrons and rs 10, and so does a version that puts the two
+kicks in the right order in time. Without the constant part the formula gains 7(1) there.
+
+**Other problems.** The derivation only uses that the kinetic energy of electron i is not additive in the two momenta that it takes up. For any band energy eps(k) the factor G.H becomes
+eps(k+G+H) + eps(k) - eps(k+G) - eps(k+H), on the square lattice with hopping t that is 8 t times the sum over both axes of cos(k_a + (G_a + H_a)/2) sin(G_a/2) sin(H_a/2). So the same formula can be written
+for Hubbard states and for the flat gas. Derived, not tested.
+
+**Known before.** A backflow of the backflow was used for two-dimensional helium-3 ([Taddei, Ruggeri, Moroni and Holzmann 2015](https://arxiv.org/abs/1501.02199)), and message-passing neural networks can learn such terms ([Pescia, Nys, Kim, Lovato and Carleo 2023](https://arxiv.org/abs/2305.07240)).
+Analytic backflow and three-body functions for the electron gas come from [Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165), trained ones from
+[Kwon, Ceperley and Martin 1998](https://arxiv.org/abs/cond-mat/9803092). We found no source for the closed form with the state's own pair amplitudes at finite momenta, for its measured strength of 1, or for the
+need to use constant part and motion together.
+
+    cd theory
+    python3 motion.py modes sc 7 7 10 state.txt 6 modes.txt                                   # smooth two-electron changes, old three-electron terms, formula
+    ../engine/matrices sc 7 7 10 24 24 6 6 6 4,4 state.txt dump 4000 @modes.txt 95 4          # overlaps and forces, 20 s
+    python3 motion.py build dump modes.txt state.txt new.txt                                  # new state and its forecast
 
 ## Training
 

@@ -12,7 +12,8 @@ over random triples of the cell with exchange, weight E3. Use constant part and 
 
 A part of the new term only repeats what the two-electron numbers do. It is taken out by overlaps of the state, no energy is used:
 
-    motion.py modes lattice N_up N_dn rs state.txt q3 modes.txt      q3: largest q^2 of the waves, about 4 kF^2, in units of (2 pi/L)^2
+    motion.py modes lattice N_up N_dn rs state.txt q3 modes.txt [all=1]   q3: largest q^2 of the waves, about 4 kF^2, in units of (2 pi/L)^2;
+                                                                          all=1 for a trained state: its three-electron terms stay as they are
     engine/matrices lattice N_up N_dn rs <ranges> state.txt dump 2000 @modes.txt 95 4       (q3 again as the fifth range)
     motion.py build dump modes.txt state.txt out.txt                 also prints the energy that the sampled forces forecast"""
 import sys
@@ -186,12 +187,18 @@ def smooth(p, state, step=.2):
 
 
 def modes(lattice, up, down, rs, state, q3, out, all_numbers=False, **w):
-    """file of collective changes for engine/matrices: two-electron numbers, the old three-electron terms (minus them) and the formula"""
+    """file of collective changes for engine/matrices: two-electron numbers, the old three-electron terms and the formula
+
+    State from theory: the formula takes the place of the old terms, which are one change (minus them). Trained state (all=1): the old terms
+    are at their best and stay, each of their numbers is a change of its own, and the formula only adds what they can't do."""
     p = Pairs(lattice, up, down, rs, state, q3)
     f, share = Motion(p, w.get('screen', 1.)).fit(w.get('count', 100000)).solve(w.get('use', 'vardz'))
     old = {k: -x for k, x in numbers(state).items() if k[0] == '3' and k[:2] != '3c'}
     part = lambda c: {k: x for k, x in f.items() if k[1] in c}
-    two = [(k.replace(' ', '_'), {k: 1.}) for k in numbers(state) if k[0] in KINDS + 'LM'] if all_numbers else smooth(p, state)
+    single = lambda kinds: [(k.replace(' ', '_'), {k: 1.}) for k in numbers(state) if k[0] in kinds and k[:2] != '3c']
+    two = single(KINDS + 'LM3') if all_numbers else smooth(p, state)
+    if all_numbers:
+        old = {}
     with open(out, 'w') as o:
         for name, d in two + [('old', old), ('constant', part('va')), ('motion', part('r')), ('density', part('d')), ('second', part('z'))]:
             d = {k: x for k, x in d.items() if x}
@@ -222,33 +229,36 @@ class Dump:
         s.cov = a[4 * m * m:].reshape(-1, m)
 
 
-NEW = ('old', 'constant', 'motion', 'density', 'second')
-
-
-def build(dump, file, state, out, ridge=1e-3):
-    """state with the formula, the share of the two-electron numbers taken out by overlaps"""
-    D, M = Dump(dump), read_modes(file)
-    assert [n for n, _ in M] == D.names, 'modes and dump differ'
-    x = np.array([float(n in NEW) for n in D.names])
+def formula(D, M, ridge=1e-3):
+    """the formula in the changes of a dump, the share that the state's own numbers can do taken out by overlaps, and the overlap that is left"""
+    x = np.array([float(n[0] != '3' and all(k[0] == '3' for k in d)) for n, d in M])
     two = np.nonzero(x == 0)[0]
     s = 1 / np.sqrt(np.maximum(np.diag(D.S)[two], 1e-300))
     A = D.S[np.ix_(two, two)] * np.outer(s, s) + ridge * np.eye(len(two))
     before = x @ D.S @ x
     x[two] = -s * np.linalg.solve(A, s * (D.S @ x)[two])
+    return x, x @ D.S @ x / before
+
+
+def build(dump, file, state, out, ridge=1e-3):
+    """state with the formula"""
+    D, M = Dump(dump), read_modes(file)
+    assert [n for n, _ in M] == D.names, 'modes and dump differ'
+    x, left = formula(D, M, ridge)
     P = numbers(state)
     for (_, d), a in zip(M, x):
         for k, v in d.items():
             P[k] = P.get(k, 0.) + a * v
-    P.setdefault('3c 0 0', .2)
     open(out, 'w').writelines('%s %.12g\n' % kv for kv in P.items())
     slope = 2 * D.cov @ x
-    return x @ D.S @ x / before, slope.mean(), slope.std(ddof=1) / len(slope) ** .5, x @ D.K @ x
+    return left, slope.mean(), slope.std(ddof=1) / len(slope) ** .5, x @ D.K @ x
 
 
 if __name__ == '__main__':
     a = sys.argv[2:]
     if sys.argv[1] == 'modes':
         w = {k: v if k == 'use' else float(v) for k, v in (x.split('=') for x in a[7:])}
+        w['all_numbers'] = w.pop('all', 0) > 0
         print('the numbers hold %.3f of the amplitude, %d stars' % modes(a[0], int(a[1]), int(a[2]), float(a[3]), a[4], float(a[5]), a[6], **w))
     else:
         left, slope, error, curvature = build(*a[:4], *map(float, a[4:5]))

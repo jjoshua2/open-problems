@@ -5,14 +5,14 @@ import hashlib, json, os, pathlib, sys
 import numpy as np
 
 cell, commit, root, hours, own, check, scores = sys.argv[1:7] + [sys.argv[7].split()]
-here = pathlib.Path(__file__).resolve().parent; top = here.parent.parent; fork = "https://github.com/jjoshua2/open-problems"; date = "2026-12-24"
+here = pathlib.Path(__file__).resolve().parent; top = here.parent.parent; fork = "https://github.com/jjoshua2/open-problems"
 lattice, N, _, up, down, rs = cell.split("_"); rel = f"qmbl-heg3d-pair-amplitude/weights/{cell}/params.npz"
 info = json.load(open(here / "results/cells.json"))[cell]                       # listed: best listed value and its error, exact: value, error and source, hf: energy of the plane-wave determinant
-score = [json.load(open(f)) for f in scores]; scored = own == "-"                 # large cells: the energy comes from our runs of the verifier alone
+date = info.get("date", "2026-12-24"); score = [json.load(open(f)) for f in scores]; scored = own == "-"                 # large cells: the energy comes from our runs of the verifier alone
 rows = [] if scored else [l.split() for l in open(own)]
 e, s, n = (np.array(x) for x in (([r["energy_per_site"] for r in score], [r["sigma_per_site"] for r in score], [r["n_samples"] for r in score]) if scored else
                                  ([float(r[2]) for r in rows], [float(r[4]) for r in rows], [int(r[r.index("samples") + 1]) for r in rows])))
-w = 1 / s**2; E = (w * e).sum() / w.sum(); S = w.sum()**-.5; W = np.load(top / rel); numbers = sum(np.count_nonzero(np.triu(W[k])) if k in "va" else np.count_nonzero(W[k]) for k in W.files)
+w = 1 / s**2; E = (w * e).sum() / w.sum(); S = w.sum()**-.5; W = np.load(top / rel); numbers = sum(np.count_nonzero(np.triu(W[k])) if k in "vaz" else np.count_nonzero(W[k]) for k in W.files); has = lambda k: k in W.files and np.count_nonzero(W[k]) > 0; three, like = has("r"), has("m")
 known = ""                          # what is known about the exact energy, if anything
 if info.get("exact"):
     exact, blur, source = info["exact"]; ec = info["hf"] - exact; miss = lambda x: 100 * (x - exact) / ec
@@ -36,23 +36,25 @@ else:
 measured = "`energy_per_site` comes from our runs of the verifier in this table, with the parameters fixed before." if scored else f"`energy_per_site` comes from {n.sum():,} samples of our own C++ sampler in {len(n)} run{'s' if len(n) > 1 else ''}, with the parameters fixed and fresh seeds. The error bar comes from the spread of the chain means. The chains sample psi² times a smooth factor that favours the zeros of the state, and the energy is reweighted."
 out = f"{root}/submissions/HEG3D/{cell}/{date}_jjoshua2_pair-amplitude"; os.makedirs(out, exist_ok=True)
 short = "" if min(s["n_samples"] for s in score) >= 65536 else "\nRuns with fewer than 65,536 samples are shorter than the official ones.\n"; polar = down == "0"; lifts = "" if polar else "\n- Lifts: two electrons of opposite spin go from k, l inside the Fermi sea to K, L outside, K + L = k + l. One number for each class of lifts, for the lowest excitation energies only. The polynomial of the other terms is worst there."
-open(out + "/README.md", "w").write(f"""# Pair amplitude to second order on HEG3D/{cell}
+if like: lifts += "\n- Lifts of two electrons of equal spin over the Fermi surface, k, l to K, L with K + L = k + l, one number for each class: sum over the pairs {k, l} of m_c [R(K <- k) R(L <- l) - R(L <- k) R(K <- l)] / N, R: ratio of the determinants with one orbital replaced."
+motion = "" if not three else "\n- Motion of three electrons: X_i also gets the sum over j of r_ff' H_ij^f (V_i^f' - V_j^f'), with H_ij^f = sum over G in star f of g g cos(G.r_ij) / N, V_i^f = sum over j and G in f of g sin(G.r_ij) / N, g = G/|G|. Electron i follows a neighbour j that is itself pushed aside by a third electron. The wave equation gives the size of this term without a fitted number, " + info.get("motion", "`theory/motion.py`.")
+open(out + "/README.md", "w").write(f"""# Pair amplitude to second order{" and a motion of three electrons" if three else ""} on HEG3D/{cell}
 
 Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person. Energies are hartree per electron, errors one standard error.
 
 Energy {E:.7f} ± {S:.7f}, from {'our run of the verifier' if scored else 'our own sampling'}. The best listed value is {info['listed'][0]:.7f} ± {info['listed'][1]:.7f}.{known}{info.get('note', '')}
 
-**Idea.** In ring (random-phase) theory the ground state is a sum over two particle-hole pairs with energies d and d'. A trial state keeps a polynomial in d and d'. Order 0 is the pair function, order 1 (d + d') is backflow, order 2 has two terms: d d' is the correlated motion of two electrons, d² + d'² is a second-order backflow. Ring theory also gives the share of the correlation energy that each term takes, with no fitted number, and says that the two second-order terms are what the usual states lack most in the dense gas.
+**Idea.** In ring (random-phase) theory the ground state is a sum over two particle-hole pairs with energies d and d'. A trial state keeps a polynomial in d and d'. Order 0 is the pair function, order 1 (d + d') is backflow, order 2 has two terms: d d' is the correlated motion of two electrons, d² + d'² is a second-order backflow. Ring theory also gives the share of the correlation energy that each term takes, with no fitted number, and says that the two second-order terms are what the usual states lack most in the dense gas.{" From rs 5 up the next ingredient is a motion of three electrons." if three else ""}
 
 **State.** {numbers} numbers in all:
 
-    psi = exp(U) det_up det_down (1 + P)
+    psi = exp(U) {'det' if polar else 'det_up det_down'} (1 + P{' + lifts' if like else ''})
 
 - U: contact terms with the slopes 1/2 and 1/4 per bohr, pair functions as sums of plane waves, and three-electron terms (squares of neighbour sums).{capped}
-- Orbital k of electron i: exp(i k.X_i - k.Z_i.k). X_i is the backflow coordinate, the tensor Z_i its second order.
+- Orbital k of electron i: exp(i k.X_i - k.Z_i.k). X_i is the backflow coordinate, the tensor Z_i its second order.{motion}
 - P: correlated motion of all pairs, sum over i < j of tau_ab(r_ij) d_a d_b acting on the determinants.{lifts}
 
-Like and unlike spins have their own numbers. The state stays finite where a determinant vanishes, so its zeros are not those of the determinants.
+{'' if polar else 'Like and unlike spins have their own numbers. '}The state stays finite where a determinant vanishes, so its zeros are not those of the determinants.
 
 {made}
 
@@ -84,7 +86,7 @@ for f, s in zip(scores, score):
     lines += ["", f"== op_verify.py score, seed {s['seed']} ==", open(f[:-5] + ".log").read().strip(), json.dumps({k: s[k] for k in ("energy_per_site", "sigma_per_site", "variance_total", "n_samples", "n_chains", "seed", "status", "qualified", "state_hash", "verifier")}),
               json.dumps([[g["name"], g["status"], g["detail"]] for g in s["gates"]]), json.dumps([{k: g[k] for k in ("name", "pass", "detail") if k in g} for g in s["physics_gates"]])]
 open(out + "/log.txt", "w").write("\n".join(lines) + "\n")
-open(out + "/metadata.yaml", "w").write(f"""system: "Pair amplitude to second order with lifted pairs (Claude Code)"
+open(out + "/metadata.yaml", "w").write(f"""system: "Pair amplitude to second order with lifted pairs{' and three-electron motion' if three else ''} (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
