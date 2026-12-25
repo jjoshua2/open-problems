@@ -2922,14 +2922,14 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 - **Slack:** the program finds the matrix L of a certificate again in every run, and on another processor the last digits move (up to 2e-6 seen). The numbers here are 1e-5 below the proved ones (`floors.csv`).
 - **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024); it came to this project from the thread on the triangular magnet (key ENT16).
 - **Replay:** `cd entropy-fermions && python3 replay.py`, 35 minutes on one busy core, 2 GB (`python3 open_cells.py` for the rows with key FSOS, 1 minute).
-- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Kind of proof (original claim):** double precision with rounding-error bounds. An independent audit found elementary-function error assumptions not guaranteed by IEEE arithmetic alone. The 110 FENT rows are historical only; 29 active maxima were conservatively re-certified below. Nine FSOS-only rows are unaffected. Ten mixed FSOS-W/FENT historical chords elsewhere also require corrected FENT endpoints.
 - **Checks:** replayed from a clean copy. A separate agent attacked the proof (`entropy-fermions/breaker/REPORT.md`) with its own programs: it evaluated all thirteen certificates again (they lie 6e-8 to 2.7e-6 above ours; on its advice six of them now find L with 30 steps instead of 14 or 20, and these values, up to 5e-4 better, come from our program alone), found its own L from zero for two of them, tested the inequalities on exact and random states of real cells, checked the geometry of every listed cell, settled the Hamiltonians from the benchmark's own code, and recomputed every row. Verdict: sound.
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Hubbard/chain_24_O_10_8 | -0.586348 t | -14.072352 | FENT `chain_U8` | ready |
+| Hubbard/chain_24_O_10_8 | -0.586348 t | -14.072352 | FENT `chain_U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 | Hubbard/rectangular-4x8_32_PO_14_8 | -0.908293 t | -29.065376 | FSOS `box4_U8_n0875`, open cell on the 4x16 torus | ready |
-| Hubbard/rectangular-4x16_64_O_28_8 | -0.873907 t | -55.930048 | FENT `U8`, open cell | ready |
+| Hubbard/rectangular-4x16_64_O_28_8 | -0.873907 t | -55.930048 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 | Hubbard/rectangular-4x16_64_PO_26_2 | -1.455766 t | -93.169024 | FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus | ready |
 | Hubbard/rectangular-4x16_64_PO_26_8 | -1.023687 t | -65.515968 | FSOS `box4_U8_n0875`, open cell on the 4x32 torus | ready |
 | Hubbard/rectangular-4x16_64_PO_28_2 | -1.444585 t | -92.45344 | FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus | ready |
@@ -2938,114 +2938,114 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 | Hubbard/rectangular-4x16_64_PO_30_8 | -0.7929 t | -50.7456 | FSOS `box4_U8_n0875`, open cell on the 4x32 torus | ready |
 | Hubbard/rectangular-4x16_64_PO_32_2 | -1.376335 t | -88.08544 | FSOS `box4_U8_n1` + `free`, open cell on the 4x32 torus | ready |
 | Hubbard/rectangular-4x16_64_PO_32_8 | -0.60162 t | -38.50368 | FSOS `box4_U8_n1`, open cell on the 4x32 torus | ready |
-| Hubbard/rectangular-6x16_96_P_42_8 | -0.873907 t | -83.895072 | FENT `U8` | ready |
-| Hubbard/rectangular-6x32_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.737808 t | -177.07392 | FENT `U12` + `U12_tm03` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.747823 t | -179.47752 | FENT `U12` + `U12_tm03` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.757837 t | -181.88088 | FENT `U12_tm03` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.798717 t | -191.69208 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.778277 t | -186.78648 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.819157 t | -196.59768 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
-| Hubbard/rectangular-6x48_288_P_120_8 | -0.956449 t | -275.457312 | FENT `U8` | ready |
-| Hubbard/rectangular-6x48_288_P_126_8 | -0.873907 t | -251.685216 | FENT `U8` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12 | -0.727794 t | -209.604672 | FENT `U12` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.737808 t | -212.488704 | FENT `U12` + `U12_tm03` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.747823 t | -215.373024 | FENT `U12` + `U12_tm03` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.757837 t | -218.257056 | FENT `U12_tm03` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.798717 t | -230.030496 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.778277 t | -224.143776 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.819157 t | -235.917216 | FENT `U12_tm03` + sums of squares (FSOS) | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.758238 t | -218.372544 | FENT `U12` + `U12_tp025_7` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.788683 t | -227.140704 | FENT `U12` + `U12_tp025_7` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.743016 t | -213.988608 | FENT `U12` + `U12_tp025_7` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.773461 t | -222.756768 | FENT `U12` + `U12_tp025_7` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.803905 t | -231.52464 | FENT `U12_tp025_7` | ready |
-| Hubbard/rectangular-6x48_288_P_132_8 | -0.791366 t | -227.913408 | FENT `U8` | ready |
-| Hubbard/rectangular-6x64_384_P_168_8 | -0.873907 t | -335.580288 | FENT `U8` | ready |
-| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.866818 t | -69.34544 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.866818 t | -83.214528 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x16_128_O_56_8 | -0.873907 t | -111.860096 | FENT `U8`, open cell | ready |
-| Hubbard/rectangular-8x16_128_O_60_8 | -0.750095 t | -96.01216 | FENT `U8`, open cell | ready |
-| Hubbard/rectangular-8x16_128_P_56_8 | -0.873907 t | -111.860096 | FENT `U8` | ready |
-| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.866818 t | -110.952704 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.866818 t | -124.821792 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.866818 t | -138.69088 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x24_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | ready |
-| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.866818 t | -166.429056 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x32_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | ready |
-| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-8x48_384_P_176_8 | -0.791366 t | -303.884544 | FENT `U8` | ready |
-| Hubbard/rectangular-10x16_160_O_70_8 | -0.873907 t | -139.82512 | FENT `U8`, open cell | ready |
-| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.866818 t | -138.69088 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-12x16_192_O_84_8 | -0.873907 t | -167.790144 | FENT `U8`, open cell | ready |
-| Hubbard/rectangular-12x16_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | ready |
-| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.866818 t | -166.429056 | FENT `U8_tm02` | ready |
-| Hubbard/rectangular-14x16_224_P_98_8 | -0.873907 t | -195.755168 | FENT `U8` | ready |
-| Hubbard/rectangular-16x32_512_P_224_8 | -0.873907 t | -447.440384 | FENT `U8` | ready |
-| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.866818 t | -443.810816 | FENT `U8_tm02` | ready |
-| Hubbard/square_16_O_7_8 | -0.873907 t | -13.982512 | FENT `U8`, open cell | ready |
-| Hubbard/square_16_O_8_8 | -0.579513 t | -9.272208 | FENT `U8_n1`, open cell | ready |
-| Hubbard/square_36_O_16_8 | -0.846393 t | -30.470148 | FENT `U8`, open cell | ready |
-| Hubbard/square_36_O_17_8 | -0.736338 t | -26.508168 | FENT `U8`, open cell | ready |
-| Hubbard/square_36_PA_18_8 | -0.579513 t | -20.862468 | FENT `U8_n1` | ready |
-| Hubbard/square_50_P_21_8 | -0.943242 t | -47.1621 | FENT `U8` | ready |
-| Hubbard/square_64_O_31_8 | -0.688188 t | -44.044032 | FENT `U8`, open cell | ready |
-| Hubbard/square_64_PA_32_8 | -0.579513 t | -37.088832 | FENT `U8_n1` | ready |
-| Hubbard/square_64_PO_32_8 | -0.579513 t | -37.088832 | FENT `U8_n1`, open cell | ready |
-| Hubbard/square_64_P_28_8_t12_-0.2 | -0.866818 t | -55.476352 | FENT `U8_tm02` | ready |
-| Hubbard/square_100_PA_50_8 | -0.579513 t | -57.9513 | FENT `U8_n1` | ready |
-| Hubbard/square_144_PA_72_8 | -0.579513 t | -83.449872 | FENT `U8_n1` | ready |
-| Hubbard/square_144_P_60_6 | -1.081831 t | -155.783664 | FENT `U8` + sums of squares (FSOS) | ready |
-| Hubbard/square_144_P_60_10 | -0.889796 t | -128.130624 | FENT `U12` + `U8` | ready |
-| Hubbard/square_144_P_60_15 | -0.782987 t | -112.750128 | FENT `U15_7` | ready |
-| Hubbard/square_144_P_63_8 | -0.873907 t | -125.842608 | FENT `U8` | ready |
-| Hubbard/square_144_P_63_8_t12_-0.2 | -0.866818 t | -124.821792 | FENT `U8_tm02` | ready |
-| Hubbard/square_144_P_72_8 | -0.579513 t | -83.449872 | FENT `U8_n1` | ready |
-| Hubbard/square_196_PA_98_8 | -0.579513 t | -113.584548 | FENT `U8_n1` | ready |
-| Hubbard/square_196_P_98_8 | -0.579513 t | -113.584548 | FENT `U8_n1` | ready |
-| Hubbard/square_256_O_112_8 | -0.873907 t | -223.720192 | FENT `U8`, open cell | ready |
-| Hubbard/square_256_O_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02`, open cell | ready |
-| Hubbard/square_256_PA_107_8 | -0.95129 t | -243.53024 | FENT `U8` | ready |
-| Hubbard/square_256_PA_128_8 | -0.579513 t | -148.355328 | FENT `U8_n1` | ready |
-| Hubbard/square_256_P_106_8 | -0.966767 t | -247.492352 | FENT `U8` | ready |
-| Hubbard/square_256_P_108_8 | -0.935813 t | -239.568128 | FENT `U8` | ready |
-| Hubbard/square_256_P_109_8 | -0.920337 t | -235.606272 | FENT `U8` | ready |
-| Hubbard/square_256_P_110_8 | -0.90486 t | -231.64416 | FENT `U8` | ready |
-| Hubbard/square_256_P_111_8 | -0.889384 t | -227.682304 | FENT `U8` | ready |
-| Hubbard/square_256_P_112_6 | -1.017336 t | -260.438016 | FENT `U8` + sums of squares (FSOS) | ready |
-| Hubbard/square_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | ready |
-| Hubbard/square_256_P_112_8_t12_-0.1 | -0.870363 t | -222.812928 | FENT `U8` + `U8_tm02` | ready |
-| Hubbard/square_256_P_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02` | ready |
-| Hubbard/square_256_P_112_8_t12_-0.3 | -0.899943 t | -230.385408 | FENT `U8_tm03_7` | ready |
-| Hubbard/square_256_P_113_8 | -0.858431 t | -219.758336 | FENT `U8` | ready |
-| Hubbard/square_256_P_114_6 | -0.99315 t | -254.2464 | FENT `U8` + sums of squares (FSOS) | ready |
-| Hubbard/square_256_P_114_8 | -0.842954 t | -215.796224 | FENT `U8` | ready |
-| Hubbard/square_256_P_115_8 | -0.827478 t | -211.834368 | FENT `U8` | ready |
-| Hubbard/square_256_P_116_8 | -0.812001 t | -207.872256 | FENT `U8` | ready |
-| Hubbard/square_256_P_117_8 | -0.796524 t | -203.910144 | FENT `U8` | ready |
-| Hubbard/square_256_P_118_8 | -0.781048 t | -199.948288 | FENT `U8` | ready |
-| Hubbard/square_256_P_120_8 | -0.750095 t | -192.02432 | FENT `U8` | ready |
-| Hubbard/square_256_P_128_8 | -0.579513 t | -148.355328 | FENT `U8_n1` | ready |
-| Hubbard/square_288_P_120_2 | -1.439714 t | -414.637632 | FENT `U8` + `free` | ready |
-| Hubbard/square_288_P_120_4 | -1.278625 t | -368.244 | FENT `U8` + `free` | ready |
-| Hubbard/square_288_P_120_6 | -1.117537 t | -321.850656 | FENT `U8` + `free` | ready |
-| Hubbard/square_400_P_175_8_t12_-0.2 | -0.866818 t | -346.7272 | FENT `U8_tm02` | ready |
-| Hubbard/square_576_P_252_8_t12_-0.2 | -0.866818 t | -499.287168 | FENT `U8_tm02` | ready |
-| Hubbard/square_1024_P_448_8 | -0.873907 t | -894.880768 | FENT `U8` | ready |
-| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.866818 t | -887.621632 | FENT `U8_tm02` | ready |
-| tJ/rectangular-4x8_32_O_h4_J0.4 | -0.686572 t | -21.970304 | FENT `tj04`, open cell | ready |
-| tJ/rectangular-6x8_48_O_h6_J0.4 | -0.693453 t | -33.285744 | FENT `tj04`, open cell | ready |
-| tJ/rectangular-6x16_96_PO_h8_J0.35 | -0.59866 t | -57.47136 | FENT `tj035`, open cell | ready |
-| tJ/rectangular-8x10_80_O_h10_J0.4 | -0.698711 t | -55.89688 | FENT `tj04`, open cell | ready |
-| tJ/rectangular-8x12_96_O_h12_J0.4 | -0.699971 t | -67.197216 | FENT `tj04`, open cell | ready |
-| tJ/square_16_O_h2_J0.4 | -0.677544 t | -10.840704 | FENT `tj04`, open cell | ready |
-| tJ/square_18_P_h2_J0.4 | -0.698086 t | -12.565548 | FENT `tj04_box8` | ready |
-| tJ/square_26_P_h2_J0.4 | -0.63757 t | -16.57682 | FENT `tj04_box8` | ready |
-| tJ/square_26_P_h4_J0.4 | -0.773732 t | -20.117032 | FENT `tj04_box8` | ready |
-| tJ/square_64_O_h1_J0.333333 | -0.419552 t | -26.851328 | FENT `tj033`, open cell | ready |
-| tJ/square_64_O_h8_J0.4 | -0.696775 t | -44.5936 | FENT `tj04`, open cell | ready |
-| tJ/square_64_P_h8_J0.4 | -0.708794 t | -45.362816 | FENT `tj04` | ready |
-| tJ/square_144_O_h18_J0.4 | -0.703205 t | -101.26152 | FENT `tj04`, open cell | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -0.873907 t | -83.895072 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x32_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.737808 t | -177.07392 | FENT `U12` + `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.747823 t | -179.47752 | FENT `U12` + `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.757837 t | -181.88088 | FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.798717 t | -191.69208 | FENT `U12_tm03` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.778277 t | -186.78648 | FENT `U12_tm03` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.819157 t | -196.59768 | FENT `U12_tm03` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_120_8 | -0.956449 t | -275.457312 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_8 | -0.873907 t | -251.685216 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12 | -0.727794 t | -209.604672 | FENT `U12` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.737808 t | -212.488704 | FENT `U12` + `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.747823 t | -215.373024 | FENT `U12` + `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.757837 t | -218.257056 | FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.798717 t | -230.030496 | FENT `U12_tm03` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.778277 t | -224.143776 | FENT `U12_tm03` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.819157 t | -235.917216 | FENT `U12_tm03` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.758238 t | -218.372544 | FENT `U12` + `U12_tp025_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.788683 t | -227.140704 | FENT `U12` + `U12_tp025_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.743016 t | -213.988608 | FENT `U12` + `U12_tp025_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.773461 t | -222.756768 | FENT `U12` + `U12_tp025_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.803905 t | -231.52464 | FENT `U12_tp025_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_132_8 | -0.791366 t | -227.913408 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x64_384_P_168_8 | -0.873907 t | -335.580288 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.866818 t | -69.34544 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.866818 t | -83.214528 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x16_128_O_56_8 | -0.873907 t | -111.860096 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x16_128_O_60_8 | -0.750095 t | -96.01216 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.873907 t | -111.860096 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.866818 t | -110.952704 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.866818 t | -124.821792 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.866818 t | -138.69088 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.866818 t | -166.429056 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.791366 t | -303.884544 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-10x16_160_O_70_8 | -0.873907 t | -139.82512 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.866818 t | -138.69088 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-12x16_192_O_84_8 | -0.873907 t | -167.790144 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.873907 t | -167.790144 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.866818 t | -166.429056 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.873907 t | -195.755168 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.873907 t | -447.440384 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.866818 t | -443.810816 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_16_O_7_8 | -0.873907 t | -13.982512 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_16_O_8_8 | -0.579513 t | -9.272208 | FENT `U8_n1`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_36_O_16_8 | -0.846393 t | -30.470148 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_36_O_17_8 | -0.736338 t | -26.508168 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_36_PA_18_8 | -0.579513 t | -20.862468 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_50_P_21_8 | -0.943242 t | -47.1621 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_64_O_31_8 | -0.688188 t | -44.044032 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_64_PA_32_8 | -0.579513 t | -37.088832 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_64_PO_32_8 | -0.579513 t | -37.088832 | FENT `U8_n1`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -0.866818 t | -55.476352 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_100_PA_50_8 | -0.579513 t | -57.9513 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_PA_72_8 | -0.579513 t | -83.449872 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_P_60_6 | -1.081831 t | -155.783664 | FENT `U8` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_P_60_10 | -0.889796 t | -128.130624 | FENT `U12` + `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_P_60_15 | -0.782987 t | -112.750128 | FENT `U15_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_P_63_8 | -0.873907 t | -125.842608 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.866818 t | -124.821792 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_144_P_72_8 | -0.579513 t | -83.449872 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_196_PA_98_8 | -0.579513 t | -113.584548 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_196_P_98_8 | -0.579513 t | -113.584548 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_O_112_8 | -0.873907 t | -223.720192 | FENT `U8`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_O_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_PA_107_8 | -0.95129 t | -243.53024 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_PA_128_8 | -0.579513 t | -148.355328 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_106_8 | -0.966767 t | -247.492352 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_108_8 | -0.935813 t | -239.568128 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_109_8 | -0.920337 t | -235.606272 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_110_8 | -0.90486 t | -231.64416 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_111_8 | -0.889384 t | -227.682304 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_112_6 | -1.017336 t | -260.438016 | FENT `U8` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.870363 t | -222.812928 | FENT `U8` + `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.866818 t | -221.905408 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -0.899943 t | -230.385408 | FENT `U8_tm03_7` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_113_8 | -0.858431 t | -219.758336 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_114_6 | -0.99315 t | -254.2464 | FENT `U8` + sums of squares (FSOS) | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_114_8 | -0.842954 t | -215.796224 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_115_8 | -0.827478 t | -211.834368 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_116_8 | -0.812001 t | -207.872256 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_117_8 | -0.796524 t | -203.910144 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_118_8 | -0.781048 t | -199.948288 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_120_8 | -0.750095 t | -192.02432 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_128_8 | -0.579513 t | -148.355328 | FENT `U8_n1` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_288_P_120_2 | -1.439714 t | -414.637632 | FENT `U8` + `free` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_288_P_120_4 | -1.278625 t | -368.244 | FENT `U8` + `free` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_288_P_120_6 | -1.117537 t | -321.850656 | FENT `U8` + `free` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.866818 t | -346.7272 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.866818 t | -499.287168 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_1024_P_448_8 | -0.873907 t | -894.880768 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.866818 t | -887.621632 | FENT `U8_tm02` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/rectangular-4x8_32_O_h4_J0.4 | -0.686572 t | -21.970304 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/rectangular-6x8_48_O_h6_J0.4 | -0.693453 t | -33.285744 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/rectangular-6x16_96_PO_h8_J0.35 | -0.59866 t | -57.47136 | FENT `tj035`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/rectangular-8x10_80_O_h10_J0.4 | -0.698711 t | -55.89688 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/rectangular-8x12_96_O_h12_J0.4 | -0.699971 t | -67.197216 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_16_O_h2_J0.4 | -0.677544 t | -10.840704 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_18_P_h2_J0.4 | -0.698086 t | -12.565548 | FENT `tj04_box8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_26_P_h2_J0.4 | -0.63757 t | -16.57682 | FENT `tj04_box8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_26_P_h4_J0.4 | -0.773732 t | -20.117032 | FENT `tj04_box8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_64_O_h1_J0.333333 | -0.419552 t | -26.851328 | FENT `tj033`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_64_O_h8_J0.4 | -0.696775 t | -44.5936 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_64_P_h8_J0.4 | -0.708794 t | -45.362816 | FENT `tj04` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| tJ/square_144_O_h18_J0.4 | -0.703205 t | -101.26152 | FENT `tj04`, open cell | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 
 
 ## All-electron continuum atoms and ions (2026-12-25 UTC)
@@ -3209,20 +3209,20 @@ Tightens 100 rows. Gaps to the best known energies: 1.6 to 27.4%, before 2 to 30
 | Hubbard/rectangular-4x16_64_O_28_8 | -0.862557 t | -55.203648 | FSOS-W `mid_U8_n0875`, open cell | ready |
 | Hubbard/rectangular-6x16_96_P_42_8 | -0.862557 t | -82.805472 | FSOS-W `mid_U8_n0875` | ready |
 | Hubbard/rectangular-6x32_192_P_84_8 | -0.862557 t | -165.610944 | FSOS-W `mid_U8_n0875` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.780596 t | -187.34304 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.780596 t | -187.34304 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 | Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -0.803354 t | -192.80496 | FSOS-W `mid_U12_tm05_n0875` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.769216 t | -184.61184 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
-| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.791975 t | -190.074 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.769216 t | -184.61184 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.791975 t | -190.074 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 | Hubbard/rectangular-6x48_288_P_120_8 | -0.937567 t | -270.019296 | FSOS-W `mid_U8_n0875` | ready |
 | Hubbard/rectangular-6x48_288_P_126_8 | -0.862557 t | -248.416416 | FSOS-W `mid_U8_n0875` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.779626 t | -224.532288 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.779626 t | -224.532288 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 | Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -0.801416 t | -230.807808 | FSOS-W `mid_U12_tm05_n0875` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.768732 t | -221.394816 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.790521 t | -227.670048 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.749497 t | -215.855136 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.7712 t | -222.1056 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.738645 t | -212.72976 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
-| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.760349 t | -218.980512 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.768732 t | -221.394816 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.790521 t | -227.670048 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.749497 t | -215.855136 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.7712 t | -222.1056 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.738645 t | -212.72976 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.760349 t | -218.980512 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.782052 t | -225.230976 | FSOS-W `mid_U12_tp025_n0875` | ready |
 | Hubbard/rectangular-6x48_288_P_132_8 | -0.787547 t | -226.813536 | FSOS-W `mid_U8_n0875` | ready |
 | Hubbard/rectangular-6x64_384_P_168_8 | -0.862557 t | -331.221888 | FSOS-W `mid_U8_n0875` | ready |
@@ -5799,3 +5799,50 @@ Exact radial and angular residual moments expressed using rational numbers, ln2 
 | QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Atom/He_q0_s0_none | -145186237841504724808444213/50000000000000000000000000 Ha total | -145186237841504724808444213/50000000000000000000000000 | ATOM-HE-ANALYTIC-LOG-TEMPLE | ready, exact independent replay; historical stronger proof not reproduced |
+
+
+### Fermionic entropy re-certification of 29 active winners plus 10 dependent chords (2026-12-25 UTC)
+
+Credited Claude original theorem/source db8a27c4658cf26813f2f16c402e7fd11260246d. Ten active witnesses with bounded elementary-function error, conservative multiplication/trace budgets and exact finite transfer, including exact rational open-cell seam water filling; independent mathematical/arithmetic review, 29 fresh official geometry/source hashes and exact selection replay. Twenty active values improve by 6–10µ/site, nine conservatively relaxed by 24–89µ/site; this is re-certification, not new physics. Ten additional FSOS-W + FENT dependent values recalculated by exact coupling concavity using corrected FENT and separately certified pure FSOS-W endpoints from 059321f8 (same U, density, geometry, boundaries); all 16 unique target/endpoint sources independently checked; 6–44µ/site conservatively weaker. Pure FSOS unchanged. Original 110 FENT and 10 dependent histories are retained but excluded from active best; other originally dominated FENT rows not replayed. [Corrected witness package](https://github.com/jjoshua2/open-problems/tree/e213af41ce06b8c44c3c898f74e3b1a3e972366b/research/certified-fermion-entropy-corrected29), [mixed chord addendum](https://github.com/jjoshua2/open-problems/tree/d3ff732deed98dc6f59da7c594282151329f758c/research/certified-fermion-entropy-corrected29), [independent audit](https://github.com/jjoshua2/open-problems/tree/c2f0ef9cf3ff3064f5e2e6dda4140fcad9eaafaf/research/certified-fermion-entropy-corrected29). Original full numerical optimizer not independently rerun by auditor, fixed transfer and proof arithmetic reviewed independently.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_24_O_10_8 | -586379/1000000 t/site | -1759137/125000 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -184463/250000 t/site | -553389/3125 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -46741/62500 t/site | -560892/3125 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -757861/1000000 t/site | -2273583/12500 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12 | -90981/125000 t/site | -3275316/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -184463/250000 t/site | -3320334/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -46741/62500 t/site | -3365352/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -757861/1000000 t/site | -6820749/31250 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_144_PA_72_8 | -579507/1000000 t/site | -5215563/62500 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_144_P_60_15 | -391489/500000 t/site | -3523401/31250 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_144_P_72_8 | -579507/1000000 t/site | -5215563/62500 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_16_O_8_8 | -579507/1000000 t/site | -579507/62500 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_256_P_128_8 | -579507/1000000 t/site | -2318028/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_36_O_17_8 | -736427/1000000 t/site | -6627843/250000 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_36_PA_18_8 | -579507/1000000 t/site | -5215563/250000 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/square_64_PO_32_8 | -579507/1000000 t/site | -579507/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/rectangular-4x8_32_O_h4_J0.4 | -343281/500000 t/site | -343281/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/rectangular-6x16_96_PO_h8_J0.35 | -11973/20000 t/site | -35919/625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/rectangular-6x8_48_O_h6_J0.4 | -173361/250000 t/site | -520083/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/rectangular-8x10_80_O_h10_J0.4 | -698701/1000000 t/site | -698701/12500 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/rectangular-8x12_96_O_h12_J0.4 | -699961/1000000 t/site | -2099883/31250 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_144_O_h18_J0.4 | -175799/250000 t/site | -1582191/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_16_O_h2_J0.4 | -135507/200000 t/site | -135507/12500 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_18_P_h2_J0.4 | -698077/1000000 t/site | -6282693/500000 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_26_P_h2_J0.4 | -637561/1000000 t/site | -8288293/500000 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_26_P_h4_J0.4 | -773723/1000000 t/site | -10058399/500000 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_64_O_h1_J0.333333 | -419543/1000000 t/site | -419543/15625 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_64_O_h8_J0.4 | -139353/200000 t/site | -139353/3125 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| tJ/square_64_P_h8_J0.4 | -141757/200000 t/site | -141757/3125 | FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -384617/500000 t/site | -1153851/6250 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -12197/15625 t/site | -585456/3125 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -791981/1000000 t/site | -2375943/12500 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -123/160 t/site | -1107/5 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -779639/1000000 t/site | -7016751/31250 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -12352/15625 t/site | -3557376/15625 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -738689/1000000 t/site | -6648201/31250 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -74953/100000 t/site | -674577/3125 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -760371/1000000 t/site | -6843339/31250 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -192803/250000 t/site | -3470454/15625 | FSOS-W-FENT-CORRECTED | ready, credited source and corrected certificate |
