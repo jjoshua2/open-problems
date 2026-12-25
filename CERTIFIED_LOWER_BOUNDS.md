@@ -2210,3 +2210,77 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -4608559/1000000 | -290339217/125000 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
 | HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -2466109/500000 | -155364867/62500 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
 | HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -890533/500000 | -56103579/62500 | HH-COMPLETE-SQUARE-7 | ready; independently replayed exact larger patch |
+
+### Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer
+
+[Full proof, independent replay, and attributed source](https://github.com/jjoshua2/open-problems/tree/1ac2aa04799a9043872d8e42582fd2939aea8052/research/certified-hubbard-holstein-lieb-wu-transfer). Exact half-filled repulsive 1D thermodynamic Hubbard energy (Lieb and Wu 1968/2003, Eq. 54 in reminiscence) enclosed by outward fixed-point Bessel/exponential series, composite Simpson derivative error and explicit tail. Variational fixed-number open-block tiling establishes finite O lower; for actual AP chain cut maximal signed hopping bond and use rigorous free kinetic lower divided by L². Completion-square and attractive particle-hole shifts remain exact, full oscillator space. Independent replay reproduced all 43 JSON rows byte-identically, independent direct series/shift checks and numerical diagnostics for 14 positive couplings. 42/43 improve the stronger seven-site floor (.003461–.088493 t/site); retain k7 for weak U0.025 32 AP case; 25 earlier coarse-seam strict history rows recorded (identical open values deduplicated). 8-site lower −11.361128 total, independent verified upper −10.43703214. Established infinite electronic theorem transferred with rigorous finite correction; not exact finite ground state or phonon/phase claim. No additional distinct instance or accepted lower record.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404 | -27179/12500 | -217432/3125 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372 | -2492291/1000000 | -2492291/31250 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -595379/250000 | -1190758/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553 | -332879/250000 | -665758/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | -260287/100000 | -260287/3125 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -2126273/500000 | -2126273/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -6420351/1000000 | -6420351/31250 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228 | -1953439/500000 | -1953439/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -114503/25000 | -458012/3125 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298 | -2453439/500000 | -2453439/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607 | -876273/500000 | -876273/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -824897/500000 | -51968511/62500 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -528947/250000 | -33323661/31250 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372 | -15211/6250 | -3833172/3125 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 | -241667/125000 | -15225021/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372 | -290373/125000 | -18293499/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -266667/125000 | -16800021/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553 | -159123/125000 | -10024749/15625 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607 | -2544339/1000000 | -160293357/125000 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -838803/200000 | -52844589/25000 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -6361819/1000000 | -400794597/125000 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228 | -1924173/500000 | -121222899/62500 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -1130397/250000 | -71215011/31250 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -2424173/500000 | -152722899/62500 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -338803/200000 | -21344589/25000 | HH-LIEB-WU-SEAM-NORM | historical exact; superseded |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404 | -2151673/1000000 | -2151673/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372 | -617411/250000 | -1234822/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -98461/50000 | -196922/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -2358869/1000000 | -2358869/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -108461/50000 | -216922/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553 | -1308869/1000000 | -1308869/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | -2580223/1000000 | -2580223/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -4229899/1000000 | -4229899/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -799713/125000 | -3198852/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228 | -388423/100000 | -388423/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -142421/31250 | -2278736/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298 | -488423/100000 | -488423/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607 | -1729899/1000000 | -1729899/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553 | -822913/500000 | -822913/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -105591/50000 | -211182/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.612372 | -2429791/1000000 | -2429791/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -1929367/1000000 | -1929367/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372 | -289877/125000 | -1159508/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -2129367/1000000 | -2129367/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553 | -158627/125000 | -634508/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | -254037/100000 | -254037/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -2095023/500000 | -2095023/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -6357851/1000000 | -6357851/31250 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228 | -1922189/500000 | -1922189/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641 | -225881/50000 | -451762/3125 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298 | -2422189/500000 | -2422189/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607 | -845023/500000 | -845023/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -51511/31250 | -12980772/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -2114347/1000000 | -133203861/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372 | -1216159/500000 | -76618017/62500 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 | -965947/500000 | -60854661/62500 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372 | -1160771/500000 | -73128573/62500 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -1065947/500000 | -67154661/62500 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553 | -635771/500000 | -40053573/62500 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607 | -2542897/1000000 | -160202511/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -4192573/1000000 | -264132099/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -6360377/1000000 | -400703751/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228 | -480863/125000 | -30294369/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -2260073/500000 | -142384599/62500 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -605863/125000 | -38169369/15625 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -1692573/1000000 | -106632099/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1420141/1000000 | -1420141/125000 | HH-LIEB-WU-SIGNED-CUT | ready; independent outward integral and finite tiling proof |
