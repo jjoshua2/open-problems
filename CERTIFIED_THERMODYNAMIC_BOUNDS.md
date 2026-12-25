@@ -289,3 +289,14 @@ Actual `Heisenberg/crossedruby_inf` and `Heisenberg/crossedruby_inf_S1`, officia
 | Hubbard/square_inf_0.875_8 | -95859209/100000000 = -0.95859209 | -580227/1000000 = -0.580227 | -320593/500000 = -0.641186 | 6cc7b9f2a651fd144eaf8dcbf30226c0214536f4 |
 
 These three historical lower-only rows now have strict upper endpoints. Exact fixed-number tile ED-proposed integer state, charge Cayley gates at matched interblock seams, independent full CAR and trace signs, exact norm and all dressed cone terms, same exact Rayleigh rationals. Stronger upper at n=.8 and .875 uses separated macroscopic fixed-density regions of n=.75 and half-filled n=1 certified state −.48756 with precise spin balance and O(L) boundary cost. This is a trial-state upper **not** evidence that physical ground state phase-separates. Nominal numerical estimates are stronger but not rigorous comparisons here. [Proof, independent audit, credited archive dependency, geometry and nonwins](research/certified-hubbard-U8-high-density-upper). Research-only. Actual TDL coverage now 44/50 two-sided, 6 lower-only.
+
+
+## Three high-density U6/U12 square Hubbard first rigorous upper endpoints
+
+| Actual QMBL TDL instance | Existing lower/site | New rigorous upper/site | Listed approximate center | Official source blob |
+|---|---:|---:|---:|---|
+| Hubbard/square_inf_0.8_6 | -119961/100000 = -1.19961 | -404874611/500000000 = -0.809749222 | -0.977 | 235bd4e6aca33eacdd6d8435d2181cf01a770e3e |
+| Hubbard/square_inf_0.875_6 | -109071563/100000000 = -1.09071563 | -711399319/1000000000 = -0.711399319 | -0.87667 | 4520b4df9ded87f89567c4f0548aca5e21b92f45 |
+| Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -132786909/250000000 = -0.531147636 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 |
+
+Four exact 6×4 correlated rank49 tiled pair trials (fixed spin-balanced thermodynamic unit cells, alternate spin reversal for odd local counts) independently replayed full fermionic CAR density, norm, energy and doublon numerators bit-for-bit. New first rigorous upper coverage, nominal approximate estimates still stronger numerically, no record submission. Each U is below the fully projected D=0 class lower −4(1−n). Exact universal operator counting e≥−4(1−n)+(U−8)d−sqrt(128nd) proves strictly positive doublon-density lower limits >229641/250000000000 at U6 n=.8; >392070203/10^12 at U6 n=.875; >1715131/200000000000 at U12 n=.875. Not a stripe, pairing or phase separation result, and does not exclude dressed effective t-J physics. [Proof code, archive and independent exact audit](research/certified-hubbard-U6-U12-high-density-upper). TDL 47/50 two-sided, 3 lower-only (U4 pending). Historical lower-only table preserved.
