@@ -1,0 +1,3 @@
+# Exact spin-one checkerboard cactus transfer
+
+Author 529_verify and independent geometry/source audit **PASS**. Strongest transferred physical lower −3293/2000 (raw −3293/500), intermediate −413/250, previous −333/200; upper unchanged. [Author receipt](AUTHOR.md), [independent audit](independent_audit.md), [alternate declared-matrix checker](verify_independent.py), [original checker](geometry.py), [source bundle](source_bundle.json), retained spin-half and loop nonwins. Prior independently audited exact spectral proofs: [three-hourglass](../certified-pyrochlore-s1-overlapping-hourglass) and [weighted cactus](../certified-pyrochlore-s1-weighted-cactus). Geometry and exact spectral isomorphism suffice, not a new eigensolver or phase claim.
