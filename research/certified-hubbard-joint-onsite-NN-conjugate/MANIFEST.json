@@ -1,0 +1,225 @@
+{
+  "type": "Joint onsite and NN conjugate field physical polytope",
+  "verify": "36825f4fbda2aa234b571e38670e3bdddd7a91f4",
+  "registered_prior": "47a871780bbb2edfe98153f2a0413344161c1bca",
+  "prior_manifest": "021a9636f829c616382e25f31be3bfd54851aec7",
+  "prior_independent_audit": "02764cb30c63889eb105ec69fb6a303c84c8fcbe",
+  "corrected_audit_rows": "1d62f626e18a682fa6573ed4a61fd813faa6be68",
+  "corrected_audit_code": "6eec9f46e49a166fb4fa2601f8fd4acd6a9f6c6b",
+  "registry": "2f3d4ce10fdf22b4adce46c853ddfce0f8dd0d38",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "fe2f9b0f8f8715b294eea292066efa7ebc7cf75e",
+    "U3-plus1.json": "8decfcc7b71241a83581636d06bb21022f479c3b",
+    "U3-minus1.json": "46ac0249d62f45da27d98fc462b413dd9d0e625a",
+    "corrected-polygon.py": "1c35702bb843750e5d7f2b00c336cf24136d1b19",
+    "polygon-input.json": "b395bdc5089db615806f87534fbe04f6ff44e79b",
+    "corrected-polygon-results.json": "7fbf2377027718dd5a8afe183ceebeeba62ba692",
+    "source-receipts.json": "4fd98dd9b2a7744f7ece82f4308987c8448b23b7",
+    "baseline-match.log": "924aa690eb01c0bde77f77cf37f7af58a226eb67",
+    "alternate-clipping.py": "2eb371602160bfda588a94dd3b68af95a509a295",
+    "alternate-clipping.log": "31915da02211bd05287d8d8aba504f3c9e1c48a5",
+    "screen-direction.py": "792718f3e16435e45179fe536a08943e3dc55281",
+    "screen-ratio.py": "2f69ddd804e16456af533a39cf348ee3e996e3cf",
+    "screen-input.json": "edfe88e5f99327eca5625ebc96895dd60ff22d81",
+    "screen.log": "5959da9d80588338a452e7692e81f0f1e6ab5115",
+    "opt.py": "9218fd27c07fcba81e276e18472e74127b46c94d",
+    "opt-final.log": "47ac087e4668f33b6083a388750dcefaccba830d",
+    "opt-inputs.json": "cb58381eed70c62ba699655c4fd19cd4713cda7d",
+    "fixed-replay.log": "89bd48a2f81eb334fccca2d84b771357666c9429"
+  },
+  "scope": "All6 U4 square canonical TDL actual densities. 250 fixed exact PSD blocks, improved low-q mass 6, checker3 corrected, nearπ2, C lower2, mismatch3. No energy improvements, actual phase, CDW absence, or public changes. Previous generic n² caps retained. Prior baseline exact equality all6 with independently corrected registered audit.",
+  "gains": [
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "strict": [
+        "lowq",
+        "mismatch"
+      ],
+      "prior": {
+        "Clo": "0",
+        "Chi": "19675438992059/75000000000000",
+        "Dlo": "0",
+        "Dhi": "7275351/400000000",
+        "staggered": "9/100",
+        "nearstaggered": "22425117/100000000",
+        "lowq": "43131952242059/225000000000000",
+        "nonlow_mass_lower": "9574561007941/225000000000000",
+        "gradient": "25324561007941/75000000000000",
+        "mismatch": "22596304382941/75000000000000"
+      },
+      "new": {
+        "Clo": "0",
+        "Chi": "19675438992059/75000000000000",
+        "Dlo": "0",
+        "Dhi": "7275351/400000000",
+        "staggered": "9/100",
+        "nearstaggered": "22425117/100000000",
+        "lowq": "2352142964587/12500000000000",
+        "nonlow_mass_lower": "9574561007941/225000000000000",
+        "gradient": "25324561007941/75000000000000",
+        "mismatch": "3898280543739/12500000000000"
+      }
+    },
+    {
+      "id": "Hubbard/square_inf_0.5_4",
+      "strict": [
+        "nearstaggered",
+        "lowq",
+        "mismatch"
+      ],
+      "prior": {
+        "Clo": "12961815245567/93750000000000",
+        "Chi": "56611528359553/93750000000000",
+        "Dlo": "0",
+        "Dhi": "6513323/125000000",
+        "staggered": "1/4",
+        "nearstaggered": "22138323/62500000",
+        "lowq": "76151497359553/281250000000000",
+        "nonlow_mass_lower": "13700971640447/281250000000000",
+        "gradient": "37138471640447/93750000000000",
+        "mismatch": "27368487140447/93750000000000"
+      },
+      "new": {
+        "Clo": "12961815245567/93750000000000",
+        "Chi": "56611528359553/93750000000000",
+        "Dlo": "0",
+        "Dhi": "6513323/125000000",
+        "staggered": "1/4",
+        "nearstaggered": "48665430998269/140625000000000",
+        "lowq": "16579839460141/62500000000000",
+        "nonlow_mass_lower": "13700971640447/281250000000000",
+        "gradient": "37138471640447/93750000000000",
+        "mismatch": "19273804619577/62500000000000"
+      }
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "strict": [
+        "staggered",
+        "nearstaggered",
+        "lowq",
+        "mismatch"
+      ],
+      "prior": {
+        "Clo": "988430266750171/3000000000000000",
+        "Chi": "643544731452191/750000000000000",
+        "Dlo": "2602623/250000000000",
+        "Dhi": "306076399/4000000000",
+        "staggered": "3529798930249829/12000000000000000",
+        "nearstaggered": "3529798930249829/9000000000000000",
+        "lowq": "693102030702191/2250000000000000",
+        "nonlow_mass_lower": "76470884285809/2250000000000000",
+        "gradient": "256486500023809/750000000000000",
+        "mismatch": "141676618922809/750000000000000"
+      },
+      "new": {
+        "Clo": "988430266750171/3000000000000000",
+        "Chi": "643544731452191/750000000000000",
+        "Dlo": "2602623/250000000000",
+        "Dhi": "306076399/4000000000",
+        "staggered": "1716709668877097/6000000000000000",
+        "nearstaggered": "1716709668877097/4500000000000000",
+        "lowq": "4649018023911/15625000000000",
+        "nonlow_mass_lower": "76470884285809/2250000000000000",
+        "gradient": "256486500023809/750000000000000",
+        "mismatch": "6888335590909/31250000000000"
+      }
+    },
+    {
+      "id": "Hubbard/square_inf_0.75_4",
+      "strict": [
+        "Clo",
+        "staggered",
+        "lowq"
+      ],
+      "prior": {
+        "Clo": "1680799089880003/3000000000000000",
+        "Chi": "992741482322363/750000000000000",
+        "Dlo": "78672569/100000000000",
+        "Dhi": "480226207/4000000000",
+        "staggered": "4259879531119997/12000000000000000",
+        "nearstaggered": "855226207/2000000000",
+        "lowq": "790411137572363/2250000000000000",
+        "nonlow_mass_lower": "0",
+        "gradient": "134618694747637/750000000000000",
+        "mismatch": "132258517677637/1500000000000000"
+      },
+      "new": {
+        "Clo": "1083345198616279/1875000000000000",
+        "Chi": "992741482322363/750000000000000",
+        "Dlo": "78672569/100000000000",
+        "Dhi": "480226207/4000000000",
+        "staggered": "2081909284258721/6000000000000000",
+        "nearstaggered": "855226207/2000000000",
+        "lowq": "123501757606877/375000000000000",
+        "nonlow_mass_lower": "0",
+        "gradient": "134618694747637/750000000000000",
+        "mismatch": "132258517677637/1500000000000000"
+      }
+    },
+    {
+      "id": "Hubbard/square_inf_0.8_4",
+      "strict": [
+        "Clo",
+        "staggered",
+        "lowq"
+      ],
+      "prior": {
+        "Clo": "323492657/500000000",
+        "Chi": "565064774858947/375000000000000",
+        "Dlo": "612797001/500000000000",
+        "Dhi": "276507343/2000000000",
+        "staggered": "376507343/1000000000",
+        "nearstaggered": "436507343/1000000000",
+        "lowq": "412445282108947/1125000000000000",
+        "nonlow_mass_lower": "0",
+        "gradient": "36773616144053/375000000000000",
+        "mismatch": "34935225141053/750000000000000"
+      },
+      "new": {
+        "Clo": "608884144350451/937500000000000",
+        "Chi": "565064774858947/375000000000000",
+        "Dlo": "612797001/500000000000",
+        "Dhi": "276507343/2000000000",
+        "staggered": "1127186616524549/3000000000000000",
+        "nearstaggered": "436507343/1000000000",
+        "lowq": "3975517964843/11718750000000",
+        "nonlow_mass_lower": "0",
+        "gradient": "36773616144053/375000000000000",
+        "mismatch": "34935225141053/750000000000000"
+      }
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_4",
+      "strict": [
+        "lowq"
+      ],
+      "prior": {
+        "Clo": "1678562163/2000000000",
+        "Chi": "223864524829609/125000000000000",
+        "Dlo": "47615271/3200000000",
+        "Dhi": "1321437837/8000000000",
+        "staggered": "1571437837/4000000000",
+        "nearstaggered": "1758937837/4000000000",
+        "lowq": "142391889642109/375000000000000",
+        "nonlow_mass_lower": "0",
+        "gradient": "648439449654979161/10240000000000000000",
+        "mismatch": "648439449654979161/40960000000000000000"
+      },
+      "new": {
+        "Clo": "1678562163/2000000000",
+        "Chi": "223864524829609/125000000000000",
+        "Dlo": "47615271/3200000000",
+        "Dhi": "1321437837/8000000000",
+        "staggered": "1571437837/4000000000",
+        "nearstaggered": "1758937837/4000000000",
+        "lowq": "774045460590721/2250000000000000",
+        "nonlow_mass_lower": "0",
+        "gradient": "648439449654979161/10240000000000000000",
+        "mismatch": "648439449654979161/40960000000000000000"
+      }
+    }
+  ],
+  "replay": "reuse exact registered density field verify.py; python -B verify.py < U3-plus1.json, U3-minus1.json; python -B corrected-polygon.py < polygon-input.json; python -B alternate-clipping.py"
+}

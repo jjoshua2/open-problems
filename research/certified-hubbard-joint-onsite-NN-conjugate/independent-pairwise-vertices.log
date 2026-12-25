@@ -1,0 +1,6 @@
+Hubbard/square_inf_0.5_4 exact pairwise vertices 4 6 all10 endpoints PASS
+Hubbard/square_inf_0.6_4 exact pairwise vertices 5 7 all10 endpoints PASS
+Hubbard/square_inf_0.75_4 exact pairwise vertices 5 6 all10 endpoints PASS
+Hubbard/square_inf_0.8_4 exact pairwise vertices 4 6 all10 endpoints PASS
+Hubbard/square_inf_0.875_4 exact pairwise vertices 10 11 all10 endpoints PASS
+all 12 polygon vertex sets and 120 endpoints independently match
