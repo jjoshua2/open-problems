@@ -1,0 +1,16 @@
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 2847193
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 38.5 min
+[score] local-energy check (block 0): max |dE| 2.09e-11, pass True
+[score] 16384 samples, 80.1 min, E_total -196.655748, sigma_total 0.0177
+[score] 32768 samples, 116.2 min, E_total -196.660760, sigma_total 0.0134
+[score] 49152 samples, 151.7 min, E_total -196.670793, sigma_total 0.0132
+[score] 65536 samples, 189.5 min, E_total -196.676726, sigma_total 0.00956
+[score] 81920 samples, 227.7 min, E_total -196.678492, sigma_total 0.00939
+[score] 98304 samples, 263.6 min, E_total -196.677045, sigma_total 0.0101
+[score] 114688 samples, 300.8 min, E_total -196.682248, sigma_total 0.01
+[score] 131072 samples, 337.6 min, E_total -196.682742, sigma_total 0.00689
+[score] E/site -0.68292619 +- 2.4e-05, status warn, qualified True, 131072 samples, 5.63 h
+exit 0
