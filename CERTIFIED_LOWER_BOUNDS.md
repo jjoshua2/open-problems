@@ -6045,3 +6045,11 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Molecule/Be2-R4.64873_q0_s0_none | -1578205838523/320000000000 Ha/e | -1578205838523/40000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
 | Molecule/F2-R2.66999_q0_s0_none | -32694006150567/2000000000000 Ha/e | -294246055355103/1000000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
 | Molecule/Li2-R5.051_q0_s0_none | -270060724609/80000000000 Ha/e | -810182173827/40000000000 | MOLECULE-GEOMETRIC-TRANSFER | ready, original stronger continuum floor; independent exact replay |
+
+## Spin-resolved continuum lithium pair-Temple certificate (2026-12-25)
+
+[Proof, source, code and independent audit](https://github.com/jjoshua2/open-problems/tree/e89fa2d584d5f009a0c98632145d4946603ab209/research/certified-atomic-li-pair-temple), archive SHA-256 f56e121f1ae524438e811b7c74b3f426d5fc2b42033258174bfcd44d7acdfa42; audit 50f82cca594ec05d92f28c6fd91ddd7b21892827d3706f84b4f0a71e3ed6ca94. Actual neutral Li 2+1 fixed spin continuum: asymmetric kinetic shares count one-body and all pair terms exactly once; same-spin Pauli and positive exponential kernel Schur floor, opposite-spin correlated Hylleraas exact residual and verified E1 lower gap allow Temple. Independent exact replay all nine one-body slots, perimetric moments, positive gap and final floor; +.288851308156 Ha to previous Hofacker −8.301249. No arbitrary finite basis or approximate eigenvalue in proof. Be weak numerical margin excluded; selected nonlocal projector penalty zero. Lowest listed VMC central −7.47807 (comparison, not lower proof).
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none | -2003099422961/250000000000 Ha | -2003099422961/250000000000 | ATOM-SPIN-PAIR-TEMPLE | ready, original stronger continuum floor; independent exact replay |
