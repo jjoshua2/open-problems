@@ -3107,3 +3107,48 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 | HEG3D/rect-3x3x2_36_P_18_18_86.9 | -1001/100000 Ha/e | -9009/25000 | HEG3D-RECT-CAR | ready |
 | HEG3D/rect-3x3x2_36_P_18_18_87 | -4999/500000 Ha/e | -44991/125000 | HEG3D-RECT-CAR | ready |
 | HEG3D/rect-3x3x2_36_P_18_18_87.1 | -9987/1000000 Ha/e | -89883/250000 | HEG3D-RECT-CAR | ready |
+
+## SOS-W, improved certificates — more steps of the search for square J1–J2 cells, 31 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+The floors rise by 4e-5 to 3e-4 per site; gaps to the best known energies are now 1.0 to 2.6%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/99c5aee29f4da5e283bac6d820aa76168b932307/research/proved-bounds/squares-wide), commit `99c5aee29f4da5e283bac6d820aa76168b932307`. Older rows stay valid.
+
+- **SOS-W:** the method of SOS-SQ on 8 x 8 and 10 x 10 with (S_a x S_b)(S_c.S_d) on every connected group of four sites with the shape of a square, L, T or Z, one certificate per cell and coupling.
+- **RPC:** for J2 <= J1/2 a floor of a periodic square also holds on every larger even square and the infinite lattice (mirror argument, section RPC above), and corners, edges and interior of an open square add up; the open rows here only have a better interior.
+- **Lines:** E0 of one cell is concave in J2, so straight lines between two of its floors are floors. `squares-wide/table.py` makes all rows with exact fractions.
+- **Replay:** `cd squares-wide && python3 replay.py`, 1 minute per 8 x 8 file and 3 to 4 per 10 x 10 file on one core, up to 2.5 GB; `python3 table.py`, one second.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy. The earlier, weaker certificates for 8 x 8 (J2 = 0, 1/2, 13/20) and 10 x 10 (J2 = 0, 1/2) were attacked by a separate agent or with its program (`square-range/breaker/REPORT.md`, part 2) and are sound; these files come from more steps of the same search and pass the same proof. The referee's program, run on two of the new files (8 x 8 at J2 = 1/2, 10 x 10 at J2 = 2/5), gives the same values to 1e-12 before the allowance for rounding errors.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| J1J2/rectangular-8x16_128_PO_0.5 | -0.5034854 S·S | -257.7845248 (Pauli) | RPC, interior from SOS-W | ready |
+| J1J2/square_64_P_0.4 | -0.53095525 S·S | -135.924544 (Pauli) | SOS-W `square8_2-5` | ready |
+| J1J2/square_64_P_0.5 | -0.50636741 S·S | -129.63005696 (Pauli) | SOS-W `square8_1-2` | ready |
+| J1J2/square_64_P_0.45 | -0.51745274 S·S | -132.46790144 (Pauli) | SOS-W `square8_9-20` | ready |
+| J1J2/square_64_P_0.65 | -0.51115999 S·S | -130.85695744 (Pauli) | SOS-W `square8_13-20` | ready |
+| J1J2/square_100_O_0.4 | -0.5165681 S·S | -206.62724 (Pauli) | RPC, interior from SOS-W | ready |
+| J1J2/square_100_P_0.4 | -0.53066439 S·S | -212.265756 (Pauli) | SOS-W `square10_2-5` | ready |
+| J1J2/square_100_P_0.7 | -0.53206644 S·S | -212.826576 (Pauli) | SOS-W `square10_7-10` | ready |
+| J1J2/square_100_P_0.44 | -0.51983486 S·S | -207.933944 (Pauli) | SOS-W line in J2, `square10_2-5` and `square10_9-20` | ready |
+| J1J2/square_100_P_0.45 | -0.51712747 S·S | -206.850988 (Pauli) | SOS-W `square10_9-20` | ready |
+| J1J2/square_100_P_0.46 | -0.5148829 S·S | -205.95316 (Pauli) | SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_100_P_0.48 | -0.51039376 S·S | -204.157504 (Pauli) | SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_144_O_0.4 | -0.5191935 S·S | -299.055456 (Pauli) | RPC, interior from SOS-W | ready |
+| J1J2/square_144_P_0.44 | -0.51983486 S·S | -299.42487936 (Pauli) | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` | ready |
+| J1J2/square_144_P_0.45 | -0.51712747 S·S | -297.86542272 (Pauli) | RPC, SOS-W `square10_9-20` | ready |
+| J1J2/square_144_P_0.46 | -0.5148829 S·S | -296.5725504 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_144_P_0.48 | -0.51039376 S·S | -293.98680576 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_196_P_0.4 | -0.53066439 S·S | -416.04088176 (Pauli) | RPC, SOS-W `square10_2-5` | ready |
+| J1J2/square_196_P_0.44 | -0.51983486 S·S | -407.55053024 (Pauli) | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` | ready |
+| J1J2/square_196_P_0.45 | -0.51712747 S·S | -405.42793648 (Pauli) | RPC, SOS-W `square10_9-20` | ready |
+| J1J2/square_196_P_0.46 | -0.5148829 S·S | -403.6681936 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_196_P_0.48 | -0.51039376 S·S | -400.14870784 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_256_P_0.44 | -0.51983486 S·S | -532.31089664 (Pauli) | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` | ready |
+| J1J2/square_256_P_0.45 | -0.51712747 S·S | -529.53852928 (Pauli) | RPC, SOS-W `square10_9-20` | ready |
+| J1J2/square_256_P_0.46 | -0.5148829 S·S | -527.2400896 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_256_P_0.48 | -0.51039376 S·S | -522.64321024 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_324_P_0.4 | -0.53066439 S·S | -687.74104944 (Pauli) | RPC, SOS-W `square10_2-5` | ready |
+| J1J2/square_324_P_0.44 | -0.51983486 S·S | -673.70597856 (Pauli) | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` | ready |
+| J1J2/square_324_P_0.45 | -0.51712747 S·S | -670.19720112 (Pauli) | RPC, SOS-W `square10_9-20` | ready |
+| J1J2/square_324_P_0.46 | -0.5148829 S·S | -667.2882384 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
+| J1J2/square_324_P_0.48 | -0.51039376 S·S | -661.47031296 (Pauli) | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` | ready |
