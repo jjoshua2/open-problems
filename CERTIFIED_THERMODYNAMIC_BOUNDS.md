@@ -157,8 +157,8 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
 | Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1518322247/1000000000 = -1.518322247 | [-6.66,-6.073288988] | -1.5339 |
-| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -24285113/50000000 = -0.485702260 | [-2.164,-1.942809040] | -0.48946 |
-| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -18324649/12500000 = -1.465971920 | [-6.48,-5.863887680] | -1.49 |
+| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -244578637/500000000 = -0.489157274 | [-2.164,-1.956629096] | -0.48946 |
+| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -1475091149/1000000000 = -1.475091149 | [-6.48,-5.900364596] | -1.49 |
 
 [Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance. New checkerboard spin-half 4×4 and spin-one 2×6 exact normalized rational product-block upper proofs (official blobs f06a5a0abb417d3fa19867a9ad3346738c36f3d1, b619bb83ff09dbea46552ccc28da0336684da25c) give the table's first certified upper endpoints. Independent global tiling/geometry, integer Rayleigh and spin-flip cancellation of crossblock bonds passed. Both above the listed variational nominal energies (whose truncated linked-cluster contractions are not strict numerical enclosures). [Spin½ proof](research/certified-checkerboard-half-tdl-upper) and [spin1 proof](research/certified-checkerboard-spin1-tdl-upper). Both crossed-ruby intervals now have rigorous upper endpoints, above the linked-cluster nominal estimates; see new proof below. Checkerboard upper certificates submitted together with kagome as strict comparison endpoints in [QMBL #71](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/71).
 
@@ -337,3 +337,6 @@ Both independently audited 48-spin pure trial upper endpoints tighten (spin½ .0
 
 ### 25 Dec 11:25 ET: six-spin translated-tile crossed-ruby improvement
 A failed arbitrary small-block exclusion inspired a better six-site translated tiling, partitioning every site by local label. Exact rational Rayleigh and independently rebuilt graph pass for spin½ and spin1, upper energies -.485702260 and -1.465971920; tighten by .007979654/.005922961 respectively over 8-ring witness. Nominal linked-cluster approximations still lower and no numerical SOTA or phase claim. [Exact proof, negative screen and independent audit](research/certified-crossedruby-six-spin-translated-tile).
+
+### 25 Dec 11:29 ET: 12-spin paired translated tile
+Exact upper improves to -.489157274 spin½ and -1.475091149 spin1 with independently rebuilt geometry and exact rational contractions. Spin½ within .000302726/site of noncertified linked approximate reference; no numerical SOTA claim. [Proof and audit](research/certified-crossedruby-twelve-spin-paired-tile).
