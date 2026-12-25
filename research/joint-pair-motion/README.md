@@ -31,7 +31,7 @@ A cell's numbers are linear in the shared ones, `theta(N, rs) = B sum_b phi_b Q_
 
 The claim's test (X-joint-pair-motion-rs5) asked for 26, 74 and 114 electrons at rs 5 to fall by more than 3 combined errors: only 74 did (59 ± 11). 26 did not, and 114 was not finished with these numbers when work stopped (with 50 more steps, below, it was -149840.3 ± 8.8, 27 ± 14 lower than before). So the claim's test is not met. Nothing at rs 10 to 50 got worse by more than 3 errors.
 
-**Margin for the sign.** With the rule of the claim, a median of the factor 1 + x of 1.2 or more, 74 electrons at rs 5 first came out 207 worse than before (-149958.9 ± 10.4), with the wrong sign in 11% of the samples. The factor scatters by 0.75 there, so 1.2 is no safe distance from zero. Same numbers, only the mean changed (`data/margin.txt`, `data/margin_rs10_20.txt`):
+**Margin for the sign.** With the rule set before the training, a median of the factor 1 + x of 1.2 or more, 74 electrons at rs 5 first came out 207 worse than before (-149958.9 ± 10.4), with the wrong sign in 11% of the samples. The factor scatters by 0.75 there, so 1.2 is no safe distance from zero. Same numbers, only the mean changed (`data/margin.txt`, `data/margin_rs10_20.txt`):
 
 | Electrons, rs | Median 1.2 | Wrong sign | Median 2 | Wrong sign |
 |---|---:|---:|---:|---:|
