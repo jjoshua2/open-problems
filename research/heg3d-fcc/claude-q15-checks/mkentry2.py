@@ -6,7 +6,7 @@ R=[(json.load(open(f)),f) for f in sorted(glob.glob(f'runs/v_{c}_{rs}_s[12].json
 E=np.array([r['energy_per_site'] for r,_ in R]); s=np.array([r['sigma_per_site'] for r,_ in R]); w=1/s**2; e=(E*w).sum()/w.sum(); se=w.sum()**-.5; z=abs(E[0]-E[1])/np.hypot(*s)
 own=[l for l in open(f'runs/s_h{c}_{rs}.log') if 'samples E' in l][-1]; m=re.search(r'(\d+) samples E (\S+) \+- (\S+)',own); cr=[l for l in open(f'runs/c_h{c}_{rs}.log') if 'crowded' in l][-1]; k=re.search(r'E of the rest (\S+) \+- (\S+)',cr); assert 'trapped 0 of 128' in cr
 warn=[[g['name'] for g in r['gates']+r['physics_gates'] if g.get('status')=='warn'] for r,_ in R]; lc=open(src+'/logpsi-check.txt').read(); assert '"pass": true' in lc; dl=json.loads(lc)['max_abs_dlog_abs']
-sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day='2026-12-24'
+sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day='2026-12-25' if c in ('226','169p') else '2026-12-24'
 D=f'submissions/HEG3D/{iid}/{day}_jjoshua2_capped-three-body-sjb'; O='out/'+D; os.makedirs(O,exist_ok=True); path=f'research/heg3d-fcc/claude-q15-checks/entries/{iid}'; base=f'https://github.com/jjoshua2/open-problems'
 f=lambda x:f'{x:.8f}'; pol='unpolarized' if n[0]==n[1] else 'fully polarized' if n[1]==0 else f'{n[0]} up, {n[1]} down'; ex='' if n[1] else ' Terms between opposite spins and the spin density waves drop out here.'
 it=int(z0['k']); W=len(z0['X'])
@@ -56,7 +56,7 @@ Combined by inverse variance. The runs differ by {z:.1f} combined standard error
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 16 configurations (largest difference {dl:.0e}).
-- On two random and two equilibrated configurations of this state, our log|psi| agrees with the verifier's to a relative {KC[0]}, and our local energy agrees with its {'reverse-mode Hessian trace' if c in ('181p','226') else 'forward Laplacian'} to {KC[1]} microhartree per electron.
+- On two random and two equilibrated configurations of this state, our log|psi| agrees with the verifier's to a relative {KC[0]}, and our local energy agrees with its {'reverse-mode Hessian trace' if c in ('181p','226','169p') else 'forward Laplacian'} to {KC[1]} microhartree per electron.
 - Crowded starts: 128 chains begun with all electrons squeezed to 35%, 55% or 75% of the cell, or half of them in a clump, all relax to {float(k[1])/1e6:.8f} ± {float(k[2])/1e6:.8f}.
 - Separate fresh samples with gradient-guided moves: {float(m[2])/1e6:.8f} ± {float(m[3])/1e6:.8f} ({int(m[1]):,} samples).
 - The two kinetic energies differ by {KT[0][2]:.1f} ± {KT[0][3]:.1f} and {KT[1][2]:.1f} ± {KT[1][3]:.1f} microhartree per electron. The gradient form has a long tail next to the nodes, which finite runs undercount. With that tail summed from its power law the differences are {KT[0][0]:.1f} ± {KT[0][1]:.1f} and {KT[1][0]:.1f} ± {KT[1][1]:.1f}. The energy uses the other form.
