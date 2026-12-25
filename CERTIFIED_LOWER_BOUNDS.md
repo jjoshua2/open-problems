@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**917 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**929 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3087,3 +3087,23 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 | Atom/Zn_q1_s1_none | -84081627062933/40500000000 Ha, total | -84081627062933/40500000000 | ATOM-CONT-RATIONAL | ready, original lower; not global best |
 | Atom/He_q0_s0_none | -3097137/1000000 Ha, total | -3097137/1000000 | ATOM-HOFACKER | ready, attributed Hofacker Theorem 2.1 |
 | Atom/Li_q0_s1_none | -8301249/1000000 Ha, total | -8301249/1000000 | ATOM-HOFACKER | ready, attributed Hofacker Theorem 2.1 |
+
+
+## Rectangular 3:3:2 36-electron 3D HEG (2026-12-25 UTC)
+
+[All 12 finite certificates, original and exchanged-axis replay, independent exact geometry/norm checks and source blobs](https://github.com/jjoshua2/open-problems/tree/671787395bf5b31d6e9c5578bd9755f09cb58c33/research/certified-heg3d-rect36). Source Liu et al. arXiv:2604.15888v1 confirms 3:3:2, Gamma 18+18 QMBL metadata. Transferred credited multimode CAR/positive ball-mixture inequality: reciprocal integer lattice (2nx,2ny,3nz), volume factor 12, no cubic Ewald substitution. Every result strictly beats elementary finite Kmin−0.9/rs; rs5 +0.018822 Ha/e, rs87 +0.00019365. No phase or official acceptance claim.
+
+| QMBL instance | Certified physical lower E/electron | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| HEG3D/rect-3x3x2_36_P_18_18_10 | -72767/1000000 Ha/e | -654903/250000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_100 | -2183/250000 Ha/e | -19647/62500 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_30 | -27561/1000000 Ha/e | -248049/250000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_5 | -114801/1000000 Ha/e | -1033209/250000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_50 | -17037/1000000 Ha/e | -153333/250000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_80 | -5423/500000 Ha/e | -48807/125000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.6 | -10043/1000000 Ha/e | -90387/250000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.7 | -627/62500 Ha/e | -5643/15625 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.8 | -10021/1000000 Ha/e | -90189/250000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_86.9 | -1001/100000 Ha/e | -9009/25000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_87 | -4999/500000 Ha/e | -44991/125000 | HEG3D-RECT-CAR | ready |
+| HEG3D/rect-3x3x2_36_P_18_18_87.1 | -9987/1000000 Ha/e | -89883/250000 | HEG3D-RECT-CAR | ready |
