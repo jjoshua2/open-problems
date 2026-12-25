@@ -1,0 +1,3 @@
+# Exact finite canonical thermal HEG spin-risk and high-density TDL bounds
+
+Author and independently reviewed thermal certificate across 15 actual SC high-density cells, 2,910 exact finite spin cuts, 90 endpoints; 42 TDL rows. Source pins and prior uniform sector floor retained. Highest-weight trace uses no 2S+1 factor in balanced canonical sector. Infinite free kinetic trace bounded via number-matched generating functions and rigorous Gaussian tail; no finite-dimensional entropy assumption. TDL DOS and interpolation inequalities give exponentially suppressed sufficiently polarized sectors. Not proof of actual total spin, phase, transition, or probability monotonicity beyond stated inequalities. See both archives for exact arithmetic and original source.
