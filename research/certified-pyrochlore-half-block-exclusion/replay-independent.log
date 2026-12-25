@@ -1,0 +1,22 @@
+n 1 shapes 1 new graph certificates 1 min integer row surplus 68716712048 seconds 0.00045579099969472736
+growth seconds 0.0015059050001582364
+n 2 shapes 1 new graph certificates 1 min integer row surplus 68713092856 seconds 0.00034687000061239814
+growth seconds 0.0022655130005659885
+n 3 shapes 3 new graph certificates 2 min integer row surplus 68713950225 seconds 0.0005083769992779708
+growth seconds 0.010395784999673197
+n 4 shapes 7 new graph certificates 3 min integer row surplus 68704032493 seconds 0.0009793709996301914
+growth seconds 0.03183189199990011
+n 5 shapes 24 new graph certificates 5 min integer row surplus 68691175793 seconds 0.0017350729995087022
+growth seconds 0.13966765500026668
+n 6 shapes 93 new graph certificates 14 min integer row surplus 68637329210 seconds 0.0056647339997653035
+growth seconds 0.705274609999833
+n 7 shapes 427 new graph certificates 26 min integer row surplus 68594753189 seconds 0.020151398000052723
+growth seconds 3.7038207959994907
+n 8 shapes 2043 new graph certificates 61 min integer row surplus 68445274497 seconds 0.09040119099972799
+growth seconds 22.3833409989993
+n 9 shapes 10412 new graph certificates 144 min integer row surplus 68204416173 seconds 0.6026865230005569
+growth seconds 113.16441902199949
+n 10 shapes 54072 new graph certificates 358 min integer row surplus 67514287727 seconds 5.295178209999904
+all cluster certificates 615 global residual row surplus 67514287727
+elapsed 146.16218935000052 RSS_KiB 111284
+{"cluster_size_max": 10, "cluster_energy_per_site_lower": "-117/250", "unrestricted_upper": "-4886423/10000000", "positive_restricted_gap_per_site": "206423/10000000"}

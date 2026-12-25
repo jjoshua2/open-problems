@@ -1,0 +1,77 @@
+{
+  "title": "Independent audit of spin-half pyrochlore TDL ≤10-spin zero-local-moment block-product exclusion",
+  "status": "PASS with stated scope; original and alternative complete exact local PSD replays, upper geometry and exact final receipt arithmetic independently checked. Full complex PEPS recursion not independently rerun here; compact independent paired-ring fallback verifies same qualitative conclusion without it.",
+  "original": {
+    "source": "0c69a1db483e13453d7396beb6df572759cd44e1",
+    "receipt": "d789bb429e1d84774715f30556eb048b1e8f705b",
+    "repo": "jjoshua2/open-problems"
+  },
+  "upper": {
+    "source": "1530fac1cd55f77e4f02a1ab67502e7264185581",
+    "receipt": "d3279a77cb6dd616275b32e964b708df22e8d852",
+    "repo": "jjoshua2/open-math-agents",
+    "credit": "nobody519 #333166 ring tensor lineage and 529_verify tight deletion/separation; no new PEPS state."
+  },
+  "official_source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "id": "Heisenberg/pyrochlore_inf",
+    "path": "tdl/Heisenberg/pyrochlore_inf.json",
+    "sha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+    "unit": "J S·S/site spin half, QMBL storage 4×, no fermion sector.",
+    "data_sha": "475927abffb00c79cf909fc5428046f9b63c905b"
+  },
+  "blobs": {
+    "original_replay_log": "a3e782c343443d9a9105d6c013439bf46130e465",
+    "alt_replay_code": "fc0f596cb421a3bde10183a44f8f4e40baf631ad",
+    "alt_replay_log": "d774ec51310284443a4c5c83908d1d16139cbc4e",
+    "geometry_code": "3e3037954a5e3e80df59eae27ad58103929b6132",
+    "geometry_log": "cfc6e993681ff2f18432fa5ae6ae435cd337436c",
+    "upper_recombination_code": "735938dc99a796c0d71ddad601f61c572adededc",
+    "upper_recombination_log": "814bcb6eeec8bebfdfb45f415272aad0b8766fb7",
+    "fallback_proposal": "41f78b99c9fee1ef9dd3f041a7c96a3369542c2e",
+    "fallback_proposal_log": "6fe684b7804e75707ba7e5f0a19e2564e20bb482",
+    "fallback_replay": "5aab2e02b41013aa9f1767421ad2683e9a75312d",
+    "fallback_replay_log": "977cd6d1a2a43a8472433097f5b1b0f6b878dd5a",
+    "tdl/Heisenberg/pyrochlore_inf.json": {
+      "live": "94098c095d1818765e1a2544a536fcebc9a6684d",
+      "mirror": "94098c095d1818765e1a2544a536fcebc9a6684d"
+    },
+    "DATA.md": {
+      "live": "475927abffb00c79cf909fc5428046f9b63c905b",
+      "mirror": "475927abffb00c79cf909fc5428046f9b63c905b"
+    }
+  },
+  "local_replays": {
+    "counts": [
+      1,
+      1,
+      3,
+      7,
+      24,
+      93,
+      427,
+      2043,
+      10412,
+      54072
+    ],
+    "graph_certificates": 615,
+    "min_exact_row_surplus": 67514287727,
+    "original_exit": 0,
+    "alt_exit": 0
+  },
+  "review": [
+    "Midpoint lattice is the line graph of diamond vertices A=sum0, B=sum2, both all-even in stored coordinates. A site v sum1 exactly one odd i joins A=v−e_i and B=v+e_i. Neighbors exactly other edges sharing either endpoint: v±(e_j−e_i). Independent direct construction matched source on BFS radius 4 (151 vertices) and all 48 affine permutations/inversions. Any permutation preserves sum/parity; inversion plus 2e0 preserves sum/parity and midpoint graph. Valid translations all-even sum0; source trans equals v−e_odd. The finite point ops close modulo such translations and normalized lex anchor is translation-equivariant. Therefore canon is exact representative under true automorphisms; no inequivalent induced graph identification. Every connected induced n-set has spanning tree leaf whose removal yields connected n−1, so exhaustive growth from one transitive vertex covers all. Source graph ordering only relabels explicit adjacency by colors; identical tuple certifies isomorphism, no reliance on WL completeness. Alternate full source changes neighbor construction and translation anchor to explicit diamond endpoint algebra, returns same counts. For periodic tori with shortest nonzero translation larger than n coordinate steps, any induced connected ≤10 set lifts via tree; a nontrivial wrap cycle/extra bond would require path of at most n steps generating period, impossible. L multiples12 in diamond coordinates have midpoint periods at least 24 coordinate increments. Disconnected blocks split into connected components and operator lower bounds add without assuming their reduced state product.",
+    "4H=Σ(2 Swap−I) on each bond. Independent alternate constructs permutation matrix directly instead of diagonal/flip formula. Total spin irreps all integer for even n, half-integer for odd n; each irrep contains Mz=0 or −1/2 respectively. SU2 invariance makes every energy eigenvalue appear in that weight sector, including mixed multiplicity spaces. Exactly n//2 occupied bits covers needed weight. A=250×4H+468nI>0 gives H>=−117n/250. Float Cholesky only proposes U. Source Gram dot integer absolute partial sum <= largest squared row norm <2^53 by Cauchy-Schwarz; exact in binary64, safe integer multiply/sum with m Umax²<2^63. Alternate Gram full int64 einsum and stricter (m+2)Rmax<2^63 plus Amax*scale²+norm<2^63 checks pass all615. Positive diagonal dominance R gives strict PSD and UU^T positive, no numerical eigenvalues used. Source m=1 row subtraction trivially safe; tighter guard independently validates all cases. Identical min residual 67514287727.",
+    "Upper geometry independent L12: explicit diamond tetrahedra and actual midpoint neighbor graph coincide, 6912 physical spins, 3456 tetra, 1152 disjoint rings. All 20736 bonds partition exactly 6912 within-ring plus 13824 inter-ring; 6912 ports/voltage adjacency match. Ring graph degree6, each tetra one marked ring edge. Source per marked tetra observable cross S_pair·S_pair + (H_ring A+H_ring B)/6 −2reference; sum counts each ring H once, each cross once, reference term N because N/2 tetra. Source averages 48 oriented ports then divides by2 (N/2 tetra per N), correct. All seven raw exact closure values in prior cold PEPS receipt recombined, multiplicity sum48, RATIO=1000866/10^6, outward −4886423/10^7; raw high −.48864230001236303. Source official model units agree. Prior complex contraction itself not rerun; see independent fallback.",
+    "Additional fallback: exact disjoint matching of ring types (0,1),(2,3),(4,7),(5,6) with verified reciprocal voltage translations, repeated in compatible tori. Tag identities modulo12 imply periodic extension all multiples12; L12 full direct check 576 matched pairs, every induced 12-site graph consists 2 independent length6 cycles plus all 4 links between chosen adjacent pairs at common tetra, no extra internal links. Exact integer rounded q in Mz0 and spin complement +1; fixed weight and complement imply every one-site Pauli expectation zero (Z checked direct). Hence all inter-cluster bond means vanish for product. Exact integer direct exchange contraction agrees sparse. U_fallback=−777160821919/1649266142736 =−.47121613776036936/site, proof no eigen solver on replay. Gap above stronger local floor .468 is 663033389819/206158267842000=.003216137760369377. Same qualitative result independently with compact state, not new energy record; attributed paired-hexagon ring geometry/physics.",
+    "For any partition into blocks <=10, all within-block H terms have operator expectation >=−.468N for EVERY state. Ground-energy sequence with e<=−.4886423 implies limsup interblock energy/site<=−.0206423; for <=3N interblock edges, limsup mean <=−.006880766666... on nonzero-cross sequences. Zero local spin moments make these connected correlations. A pure globally SU2-invariant state factorizing across any such partition has invariant rank-one marginals, hence each factor transforms by a one-dimensional SU2 character (necessarily trivial) and gives zero one-site means. Odd factors cannot individually be singlets; no assumptions needed for floor. More generally any product of factors, pure or mixed, with zero local moments has cross mean zero and energy density>=−.468; excludes such product ground sequences and pure singlet ground state entanglement depth <=10. A symmetric mixed convex combination of symmetry-broken product states can retain nonzero cross correlation despite zero aggregate spin means, not excluded; arbitrary symmetry-broken pure products similarly not excluded by within-block floor alone. No claim about all k-producible states, long-range entanglement, spin liquid, VBC order, inversion breaking or thermodynamic phase. Finite partition proof transfers on large tori and van Hove limit by local bounded boundary energy corrections, not finite-size extrapolation."
+  ],
+  "endpoints": {
+    "local_floor": "-117/250",
+    "upper": "-4886423/10000000",
+    "restricted_gap": "206423/10000000",
+    "cross_edge_mean_upper": "-206423/30000000",
+    "fallback_upper": "-777160821919/1649266142736",
+    "fallback_gap": "663033389819/206158267842000"
+  }
+}
