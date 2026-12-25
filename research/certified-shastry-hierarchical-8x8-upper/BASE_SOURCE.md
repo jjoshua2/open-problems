@@ -1,0 +1,1 @@
+Restore q.npy from prior registered source research/certified-shastry-tdl-g08, exact SHA256 08740b361090ec03c623c1a2969dba6a8fb878f2861cabc3f51c7db307ade699. The independently audited source receipt includes exact reconstruction and prior candidate tar; no new base file required.

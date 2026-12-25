@@ -157,7 +157,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
 | Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1518322247/1000000000 = -1.518322247 | [-6.66,-6.073288988] | -1.5339 |
-| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -244578637/500000000 = -0.489157274 | [-2.164,-1.956629096] | -0.48946 |
+| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -490401089/1000000000 = -0.490401089 | [-2.164,-1.961604356] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -1475091149/1000000000 = -1.475091149 | [-6.48,-5.900364596] | -1.49 |
 
 [Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance. New checkerboard spin-half 4×4 and spin-one 2×6 exact normalized rational product-block upper proofs (official blobs f06a5a0abb417d3fa19867a9ad3346738c36f3d1, b619bb83ff09dbea46552ccc28da0336684da25c) give the table's first certified upper endpoints. Independent global tiling/geometry, integer Rayleigh and spin-flip cancellation of crossblock bonds passed. Both above the listed variational nominal energies (whose truncated linked-cluster contractions are not strict numerical enclosures). [Spin½ proof](research/certified-checkerboard-half-tdl-upper) and [spin1 proof](research/certified-checkerboard-spin1-tdl-upper). Both crossed-ruby intervals now have rigorous upper endpoints, above the linked-cluster nominal estimates; see new proof below. Checkerboard upper certificates submitted together with kagome as strict comparison endpoints in [QMBL #71](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/71).
@@ -181,7 +181,7 @@ Exact rational lower-envelope LP over local operator witnesses and independent r
 
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
-| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.428216320 | [-1.8339132,-1.71286528] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
+| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.430736149 | [-1.8339132,-1.722944596] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
 
 [Exact proof and restored independent audit](research/certified-shastry-tdl-g08). Independent fresh exact replay passed corrected entropy lower, eight affine symmetries, 28 disjoint paired sites and all 40 bond expectation contractions. The original entropy lower is credited; new deterministic upper is above extrapolated center and is not a numerical record. No phase conclusion. The upper candidate was submitted in [QMBL #69](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/69), pending review.
 
@@ -343,3 +343,6 @@ Exact upper improves to -.489157274 spin½ and -1.475091149 spin1 with independe
 
 ### 25 Dec 11:30 ET: dilute Hubbard local Fermi-projector PSD refinement
 Two actual n=.3 TDL lower bounds improve U4 -.935358304 and U8 -.935200787; all 7 exact 4-mode directed PSD tests independently verified with alternate quadrature and Bareiss. Upper unchanged. [Proof and independent replay](research/certified-hubbard-fermi-projector-dilute). Two-site stronger candidate still under audit.
+
+### 25 Dec 11:32 ET: Shastry and crossed-ruby refinements
+Shastry–Sutherland g=.8 upper -.430736149, exact 8×8 hierarchical pure tile improved .002519829/site; stronger pair-class/correlation limits. [Proof and audit](research/certified-shastry-hierarchical-8x8-upper). Crossed-ruby spin½ 18-spin exact strip upper -.490401089, improves .001243815/site and below linked approximate variational center -.48946, above NLCE approximate -.492. [Proof and independent exact swap-check](research/certified-crossedruby-eighteen-spin-strip). A still stronger 24-spin candidate under audit; no public record/phase claim.
