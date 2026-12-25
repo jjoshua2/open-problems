@@ -10,7 +10,7 @@ The sharper δ rather than √δ dependence is justified because ρK is positive
 
 κ[(Trρ t²)^(3/2) − a Trρ t²] <= D + b²δ.
 
-A certified upper δ0 supplies a monotonic cubic root v in [a,b] with v²(v−a)>=(D+b²δ0)/κ, or use b directly when the inequality gives no strict root below b. Then Trρ t²<=v². Also Trρ t<=min(b,a+δ0/κ). Combine both with the observable's angular-momentum identity and retain the best valid result instead of forcing the new moment bound.
+A certified upper δ0 supplies a monotonic cubic root v in [max(a,0),b] (use b trivially if a>=b) with v²(v−a)>=(D+b²δ0)/κ, or use b directly when the inequality gives no strict root below b. Then Trρ t²<=v². Also Trρ t<=min(b,a+δ0/κ). Combine both with the observable's angular-momentum identity and retain the best valid result instead of forcing the new moment bound.
 
 For the full finite Gibbs state at T>0 and k_B=1, δ = (E−E0)/N <= T log d where d is onsite dimension, because F<=E0 by the variational principle and S<=N log d. This needs **no lower energy gap** or excitation-spectrum estimate. At T=0 use any density supported in the ground eigenspace. A restricted-sector Gibbs state is only covered by substituting a certified corresponding sector excess (or proving the unrestricted ground energy occurs in the sector); no automatic ensemble equivalence. This lemma supplies a whole temperature interval whenever the upper bound is monotone in δ0.
 
@@ -28,4 +28,4 @@ The standalone BigInt checker recomputes a from exact U/L sources, certifies the
 
 All 15 positive-temperature rows retained, 12 strict and 3 nonwins. For example .4 is still strict at .01 and .025; the mean-only bound overtakes the moment bound at .025, so the checker selects the best. At J=1 and T=.05 the exact cap .156819 is ~41% below the finite universal ceiling. This is a bound on magnitude of a **finite** spin observable; it does not show absence of weak order, stripe selection, true critical temperature or any finite-to-infinite phase inference. In 2D SU2 models known positive-temperature symmetry restrictions are stronger for the infinite-system spontaneous order question; this experiment deliberately concerns the actual finite cells. No change to any energy bound or public issue.
 
-Proof source and method calibration; independent alternate audit pending. Run `node verify.js` to regenerate `rows.json`. 
+Independent alternate Fraction checker passed all 18 rows and exact source anchors. An explicit nonstationary 2×2 counterexample confirms the δ simplification would fail without [ρ,K]=0. See [audit](INDEPENDENT_AUDIT.md) and [alternate checker](independent_verify.py). Run `node verify.js` to regenerate `rows.json`. 
