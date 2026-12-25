@@ -1,0 +1,63 @@
+{
+ "74b5": {
+  "pr": 92,
+  "branch": "submit-heg2d-74-5-transfer-flat-20261219",
+  "dir": "74b5m",
+  "cpu": 40,
+  "first": "This entry first carried a transferred Slater-Jastrow-backflow state at -0.14918147 +- 0.00010125 Ha per electron, then our repeated-backflow state at -0.15011164 +- 0.00000252. It now carries a new, lower state.",
+  "before": "The previous state of this entry was the start. The pair-motion terms came from our 26-electron state at rs 5, by scaling rules, and were added at one fifth of their size.",
+  "sr": 15,
+  "date": "2026-12-25"
+ },
+ "114b5": {
+  "pr": 97,
+  "branch": "submit-heg2d-114-5-transfer-flat-20261220",
+  "dir": "114b5",
+  "cpu": 60,
+  "sr": 15,
+  "date": "2026-12-25",
+  "first": "This entry first carried a transferred Slater-Jastrow-backflow state at -0.14846654 +- 0.00029806 Ha per electron, then a refit of it at -0.14945355 +- 0.00000971. It now carries a new state of another form, lower in energy.",
+  "before": "The start was our trained state of 74 electrons at the same density, which has the same form and energy as entry #437, carried to this cell by scaling rules. The size of the pair-motion terms was set so that the factor 1 + x has the same median in both cells.",
+  "check": " The group in the warnings is 3 of 128 chains in run 1 and 1 chain in run 2, whose median log|psi| is 1.2 to 1.4 above that of the others. It is slow mixing and not a separate state: the chain medians of the first and the second half of a run correlate by only 0.15 and 0.10, and the energy of these chains agrees with that of the rest within 1.6 standard errors."
+ },
+ "114b10": {
+  "pr": 56,
+  "branch": "submit-heg2d-114-10-transfer-flat-20261218",
+  "dir": "114b10",
+  "cpu": 60,
+  "sr": 15,
+  "date": "2026-12-25",
+  "first": "This entry first carried a transferred Slater-Jastrow-backflow state at -0.08527577 +- 0.00005838 Ha per electron, then a refit of it at -0.08535792 +- 0.00000268. It now carries a new state of another form, lower in energy.",
+  "before": "The start was our trained state of 74 electrons at the same density, entry #439, carried to this cell by scaling rules. The size of the pair-motion terms was set so that the factor 1 + x has the same median in both cells."
+ },
+ "114b20": {
+  "pr": 94,
+  "branch": "submit-heg2d-114-20-transfer-base-20261219",
+  "dir": "114b20",
+  "cpu": 60,
+  "sr": 15,
+  "date": "2026-12-25",
+  "first": "This entry carried a transferred Slater-Jastrow-backflow state, last in the refit by Muse at -0.04624734 +- 0.00000467 Ha per electron. It now carries a new state of another form, lower in energy.",
+  "before": "The start was our trained state of 74 electrons at the same density, entry #438, carried to this cell by scaling rules. The size of the pair-motion terms was set so that the factor 1 + x has the same median in both cells."
+ },
+ "114b30": {
+  "pr": 141,
+  "branch": "submit-heg2d-114-30-transfer-flat-20261221",
+  "dir": "114b30",
+  "cpu": 60,
+  "sr": 15,
+  "date": "2026-12-25",
+  "first": "This entry carried a Slater-Jastrow-backflow state with Gaussian crowding terms at -0.03189357 +- 0.00000042 Ha per electron. It now carries a new state of another form, lower in energy.",
+  "before": "The start was our trained state of 74 electrons at the same density, entry #349, carried to this cell by scaling rules. The size of the pair-motion terms was set so that the factor 1 + x has the same median in both cells."
+ },
+ "114b50": {
+  "pr": 158,
+  "branch": "submit-heg2d-114-50-transfer-flat-20261222",
+  "dir": "114b50",
+  "cpu": 60,
+  "sr": 15,
+  "date": "2026-12-25",
+  "first": "This entry carried a refitted Slater-Jastrow-backflow state at -0.01977236 +- 0.00000020 Ha per electron. The number it gave before that, -0.01977115 +- 0.00000023, was wrong, because that state gave tight clusters of electrons too much weight. It now carries a new state of another form, lower in energy.",
+  "before": "The start was our trained state of 74 electrons at the same density, entry #436, carried to this cell by scaling rules. The size of the pair-motion terms was set so that the factor 1 + x has the same median in both cells."
+ }
+}
