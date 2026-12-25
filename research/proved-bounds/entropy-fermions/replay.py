@@ -62,11 +62,19 @@ def seams(J, N, shape, edges):
     return float(J) / 8 * sum(x * min(1., low / x) ** 2 for x in m if x) * (1 - 1e-9)
 
 
-def free(shape, edges, n, t2):
-    """Energy per site without interaction, n electrons of each spin, rounded down."""
-    a, b = shape
-    x, y = np.meshgrid(2 * np.pi * np.arange(a) / a, 2 * np.pi * (np.arange(b) + (edges == "PA") / 2) / b)
-    return 2 * np.sort((-2 * (np.cos(x) + np.cos(y)) - 4 * t2 * np.cos(x) * np.cos(y)).ravel())[:n].sum() / (a * b) - 1e-12
+def free(shape, edges, V, n, t2):
+    """Energy per site without interaction, n electrons of each spin, rounded down.  Tilted tori: the least value over the tori with V sites."""
+    if shape:
+        a, b = shape
+        grids = [np.meshgrid(2 * np.pi * np.arange(a) / a, 2 * np.pi * (np.arange(b) + (edges == "PA") / 2) / b)]
+    else:                                                    # k with k.p and k.q in 2 pi Z for the translations p, q; one of each class modulo 2 pi
+        grids = []
+        for (px, py), (qx, qy) in TILTED[V]:
+            D = abs(px * qy - py * qx)
+            ks = sorted({((m * qy - k * py) % D, (k * px - m * qx) % D) for m in range(D) for k in range(D)})
+            assert D == V == len(ks)
+            grids.append(2 * np.pi * np.array(ks, float).T / D)
+    return min(2 * np.sort((-2 * (np.cos(x) + np.cos(y)) - 4 * t2 * np.cos(x) * np.cos(y)).ravel())[:n].sum() / V for x, y in grids) - 1e-12
 
 
 def table(certs, name, others):
@@ -79,7 +87,7 @@ def table(certs, name, others):
         return max(found, default=None)
     U, t2 = map(float, par)
     if U < 0: return None
-    if edges in ("P", "PA") and shape and N % 2 == 0: pts += [((0., s), free(shape, edges, N // 2, s), "free") for s in {t2} | {p[0][1] for p in pts}]
+    if edges in ("P", "PA") and (shape or V in TILTED and edges == "P") and N % 2 == 0: pts += [((0., s), free(shape, edges, V, N // 2, s), "free") for s in {t2} | {p[0][1] for p in pts}]
     pts += [(p, v, "sums of squares") for p, v in others.get((edges, shape, N), [])]
     found = [(v, k) for (u, s), v, k in pts if s == t2 and u <= U and k in certs]
     for (p, v, k), (q, w, l) in itertools.combinations(pts, 2):
