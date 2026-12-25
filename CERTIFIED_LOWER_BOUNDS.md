@@ -5625,3 +5625,73 @@ Three rigorous finite continuum molecular improvements (H2 R1.4 and R10, HeH+ R1
 | Hchain/chain_2_O_R1.4_none | -1399559839959505499/1568000000000000000 Ha/e | -1399559839959505499/784000000000000000 | MOLECULE-PROLATE-STURM-PAIR | ready, stronger continuum lower floor; independent exact replay |
 | Hchain/chain_2_O_R10_none | -119046737583790278961/200000000000000000000 Ha/e | -119046737583790278961/100000000000000000000 | MOLECULE-PROLATE-STURM-PAIR | ready, stronger continuum lower floor; independent exact replay |
 | Molecule/HHe-R1.4632_q1_s0_none | -15749259954468569752628789/7803778204800000000000000 Ha/e | -15749259954468569752628789/3901889102400000000000000 | MOLECULE-PROLATE-STURM-PAIR | ready, stronger continuum lower floor; independent exact replay |
+
+
+### Helium exact Hylleraas-Temple lower bound (2026-12-25 UTC)
+
+Fixed 1+1 all-electron two-electron sector, unique noninteracting 1s² lowest state, min-max excited floor −5Z²/8 = −2.5 from H≥H0. Residual-targeted degree-12 Hylleraas trial, exact rational energy and six ordered positive integration sectors, 55,296 rational variance cells independently replayed. Stronger reproducible registry floor, also improves reported 1959 −2.9037467; the 1990 reported −2.90372437703413 remains stronger and is not independently reproduced here. No literature-best claim. [Proof and separate audit](https://github.com/jjoshua2/open-problems/tree/d3286b274612948971432eb1202a271ead59efe0/research/certified-helium-temple).
+
+| QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Atom/He_q0_s0_none | -558710123129712770451330668798811905423627496287644595320426693/192411326986651104951727186516912285717387763078989229540119580 Ha | -558710123129712770451330668798811905423627496287644595320426693/192411326986651104951727186516912285717387763078989229540119580 | ATOM-HE-HYLLERAAS-TEMPLE | ready, stronger independent continuum lower; not literature best |
+
+
+### Finite HEG density interpolation by exact concavity (2026-12-25 UTC)
+
+On identical dimensionless finite-cell geometry, spin and twist, dilation gives r²E(r)=inf of affine expectation values in r. Exact chords of independently certified endpoint floors give lower bounds. 29 material improvements; 35 smaller strict gains retained in archive. All 87 referenced exact registry entries and 63 official sources independently rechecked. [Proof and audit](https://github.com/jjoshua2/open-problems/tree/da95f36c17c091296847af54af41a09c58407900/research/certified-heg-density-concavity).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/rect-3x3x2_36_P_18_18_10 | -1278511/18000000 Ha/e | -1278511/500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_114_P_57_57_5 | -177303/950000 Ha/e | -531909/25000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_74_P_37_37_5 | -17743227/95000000 Ha/e | -656499399/47500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_58_P_29_29_5 | -17716743/95000000 Ha/e | -513785547/47500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_42_P_21_21_10 | -4734019/47500000 Ha/e | -99414399/23750000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_26_P_13_13_10 | -2885541/29000000 Ha/e | -37512033/14500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_74_P_37_37_10 | -18932677/190000000 Ha/e | -700509049/95000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_114_P_57_57_10 | -1183023/11875000 Ha/e | -3549069/312500 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_58_P_29_29_10 | -18923849/190000000 Ha/e | -548791621/95000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_15 | -1016381/20400000 Ha/e | -9147429/3400000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_20 | -525467/13600000 Ha/e | -14187609/6800000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_14_P_7_7_20 | -50262007/1300000000 Ha/e | -351834049/650000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_42_P_21_21_5 | -1109589/5937500 Ha/e | -23301369/2968750 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_27_P_27_0_30 | -7868503/300000000 Ha/e | -70816527/100000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_14_P_7_7_15 | -16158787/325000000 Ha/e | -113111509/162500000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_10 | -37891/544000 Ha/e | -1023057/272000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_21_P_21_0_20 | -3553673/70000000 Ha/e | -10661019/10000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_19_P_19_0_20 | -1354727/36000000 Ha/e | -25739813/36000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_37_P_37_0_20 | -1777001/35000000 Ha/e | -65749037/35000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_69_P_69_0_20 | -1421689/28000000 Ha/e | -98096541/28000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_57_P_57_0_20 | -7106217/140000000 Ha/e | -405054369/140000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_113_P_113_0_20 | -7107687/140000000 Ha/e | -803168631/140000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_14_P_7_7_30 | -52047653/1950000000 Ha/e | -364333571/975000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/bcc_27_P_27_0_30 | -2622951/100000000 Ha/e | -70819677/100000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_113_P_113_0_10 | -6691213/70000000 Ha/e | -756107069/70000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_69_P_69_0_10 | -1338563/14000000 Ha/e | -92360847/14000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_26_P_13_13_5 | -13484019/72500000 Ha/e | -175292247/36250000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG2D/square_57_P_57_0_10 | -6687083/70000000 Ha/e | -381163731/70000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+| HEG3D/sc_7_P_7_0_50 | -3698677/225000000 Ha/e | -25890739/225000000 | HEG-DENSITY-CONCAVITY | ready, exact independent replay |
+
+
+### Larger finite HEG signed radial charge and zero-mode bounds (2026-12-25 UTC)
+
+16 material strict improvements, including SC, BCC and FCC, with exact outward Fourier geometry, nonnegative physical charge density, sign-changing radial mixture, finite q0 correction and frozen rational tangent witnesses. Every selected proof replayed independently; nonwinning screens retained. [Proof and audit](https://github.com/jjoshua2/open-problems/tree/da95f36c17c091296847af54af41a09c58407900/research/certified-heg-signed-q0-large16).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_114_P_57_57_0.5 | 1648751/500000 Ha/e | 93978807/250000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_114_P_57_57_1 | 257957/500000 Ha/e | 14703549/250000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_114_P_57_57_2 | -29793/500000 Ha/e | -1698201/250000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_38_P_19_19_0.5 | 761929/250000 Ha/e | 14476651/125000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_38_P_19_19_1 | 227367/500000 Ha/e | 4319973/250000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_0.5 | 3059621/1000000 Ha/e | 82609767/500000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_54_P_27_27_1 | 229691/500000 Ha/e | 6201657/250000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_66_P_33_33_1 | 486019/1000000 Ha/e | 16038627/500000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_66_P_33_33_2 | -63939/1000000 Ha/e | -2109987/500000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_19_P_19_0_1 | 197189/200000 Ha/e | 3746591/200000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/sc_246_P_123_123_1 | 101777/200000 Ha/e | 12518571/100000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/bcc_27_P_27_0_0.2 | 2705043/62500 Ha/e | 73036161/62500 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/bcc_27_P_27_0_0.5 | 746141/125000 Ha/e | 20145807/125000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/bcc_27_P_27_0_1 | 1094039/1000000 Ha/e | 29539053/1000000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/bcc_27_P_27_0_2 | 74339/1000000 Ha/e | 2007153/1000000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+| HEG3D/fcc_102_P_51_51_2 | -8159/125000 Ha/e | -416109/62500 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
