@@ -28,7 +28,7 @@ Last checked 2026-12-25 UTC. Thermodynamic ground-energy certificates are record
 | HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1 | -336826897/1000000000 = -0.336826897 | -33447323/100000000 = -0.334473230 | 0.002353667 | -0.333 | caa69fe34b42d64d5cf539146df50a3032b7f9f2 |
 | HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1 | -309156697/1000000000 = -0.309156697 | -307200293/1000000000 = -0.307200293 | 0.001956404 | -0.307 | 50e964788318ca50a5eb443e4607841b457c525b |
 
-[Reproducible analytic and weighted proof packages, exact root replay and source attribution](research/certified-hubbard-holstein-tdl). All 33 analytic integral enclosures and 24 weighted sectors passed independent exact checks and fresh replay; no claims of phase determination or official acceptance.
+[Reproducible analytic and weighted proof packages, exact root replay and source attribution](research/certified-hubbard-holstein-tdl). All 33 analytic integral enclosures and 24 weighted sectors passed independent exact checks and fresh replay. Upper candidates submitted in [QMBL #66](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/66), pending upstream review; lower bounds are registry-only. No claims of phase determination or official acceptance.
 
 
 ## Related LeftToSolve thermodynamic problem (separate benchmark)
