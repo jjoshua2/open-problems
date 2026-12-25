@@ -2573,21 +2573,21 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 - **Replay:** `python3 run.py`, 5 to 6 minutes, 1.7 GB. It proves -0.4459746. The program finds one of its matrices again in floating point, so the last digits may differ on another machine; the registered value is 1.4e-6 lower.
 - **Checks:** replayed from a clean copy; its own two tests pass. The 10 cells, the tilted one of 576 sites included, were tested with [other geometry code](https://github.com/jjoshua2/open-problems/tree/ab0bf250f9ba1f8c6de9ea020a8c824982641e60/research/proved-bounds/entropy/kagome_cells.py) on the infinite lattice and bond by bond on each finite cell.
 - **Kind of proof (original claim):** double precision with rounding-error bounds, not exact arithmetic. Original numerical claims rounded down.
-**Audit correction (2026-12-25 UTC):** the ten original ENT16K numeric floors below are withdrawn from active best-bound selection while the checker is repaired. The entropy inequality and geometry are unchanged; the floating exponent error budget used a maximum where additive terms needed a sum, and elementary-function bounds require explicit validation. Earlier independently certified SOS floors remain active. Historical inputs/values are preserved.
+**Audit correction (2026-12-25 UTC):** the ten original ENT16K numeric floors below are withdrawn from active best-bound selection and superseded by the corrected proof below. The entropy inequality and geometry are unchanged; the floating exponent error budget used a maximum where additive terms needed a sum, and elementary-function bounds require explicit validation. Earlier independently certified SOS floors remain active. Historical inputs/values are preserved.
 
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Heisenberg/kagome-2r3x2r3-4x4_576_P | -0.445976 S·S | -1027.528704 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-8x8_192_P | -0.445976 S·S | -342.509568 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-10x10_300_P | -0.445976 S·S | -535.1712 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-12x12_432_P | -0.445976 S·S | -770.646528 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-14x14_588_P | -0.445976 S·S | -1048.935552 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-16x16_768_P | -0.445976 S·S | -1370.038272 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-18x18_972_P | -0.445976 S·S | -1733.954688 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-20x20_1200_P | -0.445976 S·S | -2140.6848 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-24x24_1728_P | -0.445976 S·S | -3082.586112 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
-| Heisenberg/kagome-28x28_2352_P | -0.445976 S·S | -4195.742208 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-2r3x2r3-4x4_576_P | -0.445976 S·S | -1027.528704 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-8x8_192_P | -0.445976 S·S | -342.509568 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-10x10_300_P | -0.445976 S·S | -535.1712 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-12x12_432_P | -0.445976 S·S | -770.646528 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-14x14_588_P | -0.445976 S·S | -1048.935552 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-16x16_768_P | -0.445976 S·S | -1370.038272 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-18x18_972_P | -0.445976 S·S | -1733.954688 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-20x20_1200_P | -0.445976 S·S | -2140.6848 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-24x24_1728_P | -0.445976 S·S | -3082.586112 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
+| Heisenberg/kagome-28x28_2352_P | -0.445976 S·S | -4195.742208 (Pauli) | ENT16K | WITHDRAWN: rounding budget defect, see ENT16K-CORRECTED |
 
 
 ## Harmonic quantum dots: QD-HPOB (2026-12-25 UTC)
@@ -5726,3 +5726,46 @@ Exact COM/radial reduction and cusp-constrained polynomial, exact Rayleigh and r
 | QDot2D/harmonic_2_O_1_1_w0.166667 | 666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000 Ha total | 666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
 | QDot2D/harmonic_2_O_1_1_w0.25 | 93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000 Ha total | 93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
 | QDot2D/harmonic_2_O_1_1_w0.28 | 127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000 Ha total | 127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+
+
+### Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC)
+
+Exact separate same-up, same-down and opposite-spin pair coefficients; residual kinetic and trap forms decomposed into up/down internal and relative CM orthogonal PSD subspaces. Correct angular antisymmetry sector and free oscillator multipliers. 34 Barta and 32 Temple pair witnesses, 18,226 Bernstein cells, exact independent graph and source replay. Sixteen strict gains vs current finite registry including three improved QDot3 angular floors; larger N and uniform triple nonwins saved. [Proof and independent audit](https://github.com/jjoshua2/open-problems/tree/c2640511e3631ddcde57727b90913ffbc2bcadd4/research/certified-qdot-spin-cluster-lower).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 353625649/100000000 Ha total | 353625649/100000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_5_O_3_2_w0.28 | 2549223699/500000000 Ha total | 2549223699/500000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.0625 | 2296796879/1000000000 Ha total | 2296796879/1000000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.1 | 25809741/8000000 Ha total | 25809741/8000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.25 | 1584396053/250000000 Ha total | 1584396053/250000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.28 | 862408447/125000000 Ha total | 862408447/125000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.5 | 10716851311/1000000000 Ha total | 10716851311/1000000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w1 | 4605782561/250000000 Ha total | 4605782561/250000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w100 | 1093657838667/1000000000 Ha total | 1093657838667/1000000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w4 | 28903487049/500000000 Ha total | 28903487049/500000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w0.25 | 196385279/100000000 Ha total | 196385279/100000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w0.28 | 10748053/5000000 Ha total | 10748053/5000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w0.444445 | 1559755369/500000000 Ha total | 1559755369/500000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_7_O_4_3_w0.28 | 278891641/31250000 Ha total | 278891641/31250000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.015625 | 8592017/10000000 Ha total | 8592017/10000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+| QDot2D/harmonic_6_O_3_3_w0.0277778 | 1288208967/1000000000 Ha total | 1288208967/1000000000 | QD-SPIN-CLUSTER | ready, exact independent replay |
+
+
+### Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)
+
+Original theorem and source witness credited to Claude, pinned 9b8345221dedc155b8c21d57b4eb78d04e0bdaf5 and LeftToSolve #359114. Corrected conservative summed exponent rounding budget, bounded Taylor elementary functions and residual-certified PSD/trace/log enclosures independently reviewed. Corrected replay raw −0.4459952 S·S/site; registered safety floor −0.445996 relaxes the withdrawn ten numeric claims by 0.000020/site while retaining 0.003036224/site over independently reproduced SOS. Finite exact graph checks all 11 including 6×6 previously omitted and tilted 576. This restores all ten affected instances and adds a stronger floor to 6×6; not a new original theorem. [Proof, provenance, arithmetic correction and geometries](https://github.com/jjoshua2/open-problems/tree/f38e63983863e03ec6d44f689aa0a65bd00fd86b/research/certified-kagome-entropy-corrected11).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/kagome-6x6_108_P | -111499/250000 S·S/site | -3010473/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-8x8_192_P | -111499/250000 S·S/site | -5351952/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-10x10_300_P | -111499/250000 S·S/site | -334497/625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-12x12_432_P | -111499/250000 S·S/site | -12041892/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-14x14_588_P | -111499/250000 S·S/site | -16390353/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-16x16_768_P | -111499/250000 S·S/site | -21407808/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-18x18_972_P | -111499/250000 S·S/site | -27094257/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-20x20_1200_P | -111499/250000 S·S/site | -1337988/625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-24x24_1728_P | -111499/250000 S·S/site | -48167568/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-28x28_2352_P | -111499/250000 S·S/site | -65561412/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+| Heisenberg/kagome-2r3x2r3-4x4_576_P | -111499/250000 S·S/site | -16055856/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
