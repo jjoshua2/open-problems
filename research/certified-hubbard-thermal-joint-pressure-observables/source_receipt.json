@@ -1,0 +1,106 @@
+{
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "live_matches_pin": true,
+  "source_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "registry_blob": "994e9fbc042dcc250382168e9d463af7bcc9067e",
+  "sources": [
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+      "n": 0.3,
+      "u": 4,
+      "path": "tdl/Hubbard/square_inf_0.3_4.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_8",
+      "sha": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+      "n": 0.3,
+      "u": 8,
+      "path": "tdl/Hubbard/square_inf_0.3_8.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "sha": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+      "n": 0.6,
+      "u": 4,
+      "path": "tdl/Hubbard/square_inf_0.6_4.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+      "n": 0.6,
+      "u": 8,
+      "path": "tdl/Hubbard/square_inf_0.6_8.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_12",
+      "sha": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+      "n": 0.875,
+      "u": 12,
+      "path": "tdl/Hubbard/square_inf_0.875_12.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_2",
+      "sha": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+      "n": 0.875,
+      "u": 2,
+      "path": "tdl/Hubbard/square_inf_0.875_2.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_4",
+      "sha": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+      "n": 0.875,
+      "u": 4,
+      "path": "tdl/Hubbard/square_inf_0.875_4.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+      "n": 0.875,
+      "u": 6,
+      "path": "tdl/Hubbard/square_inf_0.875_6.json"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_8",
+      "sha": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+      "n": 0.875,
+      "u": 8,
+      "path": "tdl/Hubbard/square_inf_0.875_8.json"
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "sha": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+      "n": 1,
+      "u": 12,
+      "path": "tdl/Hubbard/square_inf_1_12.json"
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "sha": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+      "n": 1,
+      "u": 2,
+      "path": "tdl/Hubbard/square_inf_1_2.json"
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "sha": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+      "n": 1,
+      "u": 4,
+      "path": "tdl/Hubbard/square_inf_1_4.json"
+    },
+    {
+      "id": "Hubbard/square_inf_1_6",
+      "sha": "357e92948bc374a63f0d37600657305fe96ba268",
+      "n": 1,
+      "u": 6,
+      "path": "tdl/Hubbard/square_inf_1_6.json"
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "sha": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+      "n": 1,
+      "u": 8,
+      "path": "tdl/Hubbard/square_inf_1_8.json"
+    }
+  ]
+}

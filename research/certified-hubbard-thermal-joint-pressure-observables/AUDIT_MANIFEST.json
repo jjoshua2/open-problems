@@ -1,0 +1,37 @@
+{
+  "archive": "qmbl_hubbard_pressure_joint_audit.tar.gz",
+  "encoding": "ordered standalone base64 chunks, decode each and concatenate",
+  "sha256": "e0b2cfcdac429c6e52b66080bdf3f949cf97de4da8e4b8cf0c2f52b1f1bee559",
+  "size": 66814,
+  "parts": [
+    {
+      "part": 0,
+      "sha": "78f6d81d8844b1988b1f8ff396e752eb572a0827",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "sha": "02e1c8d918ff82675c51167ca3f6a1a6c806596d",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "sha": "8e3679ed0161f4263e7ded15c2f96db5646b91a3",
+      "decoded_bytes": 18814
+    }
+  ],
+  "files": {
+    "INDEPENDENT_AUDIT.md": "c51bc92b994fcb608c3905da0d449816baca9fca",
+    "SHA256SUMS": "b64f1d432a8b1e2f0316a9f5445864da53888222",
+    "check_certificates.py": "f87461c46660f0110fbd71336fa17fdd97920235",
+    "free_check.json": "e17729772a5975a34343e391d812bf33701314da",
+    "certificate-replay.log": "894901bab8e4bc42913d622b3eb1b4e12c26dd56",
+    "free_check.py": "59b5995bdd5b7821bcf45d6e8d854dd01de5342d",
+    "source_receipt.json": "edde87e92fa30bb434e8ea3c453f0c8521c30563",
+    "free_check.log": "4a30ba292516519ddf7e2ba48b2f59dc4cb90931",
+    "independent.py": "ad4f098f7f73c9950362f7122a5fd8523420d931",
+    "independent.log": "aee53a9cb7252cef6800af2af8234832687f5a3e"
+  },
+  "author_proof": "fce22be66c27efcdcef5c6fa6883883124995b4a",
+  "author_rows": "d32c39a2552a20b9820c58f74f9bce57101da315"
+}
