@@ -1,0 +1,28 @@
+system: "Electrons moving in rounds with spin-density waves (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG3D/fcc_136_P_85_51_60"
+energy_per_site: -0.01227557
+sigma_per_site: 0.00000019
+sigma_method: "chains"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "qmbl-gas-rounds-spin/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882/qmbl-gas-rounds-spin/states/fcc_136_P_85_51_60/params.npz"
+  checkpoint_sha256: "da807cfdfd764e373622787f3d13483df77535449078ac6e710bd38e961ff39c"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 10
+  notes: "Rough estimate of training and our own measurement. Verifier runs, tests and discarded runs are not counted."
+paper: null
+date: "2026-12-25"
