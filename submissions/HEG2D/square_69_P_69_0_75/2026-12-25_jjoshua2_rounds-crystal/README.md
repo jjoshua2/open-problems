@@ -31,7 +31,7 @@ Two parts of the verifier were replaced to make the runs fast on a CPU, and both
 
 The listed variational value is -13430.50 ± 0.50. Our other open entry for this instance, [#181](https://github.com/quantum-many-body-leaderboard/open-problems/pull/181) at -13459.10 ± 0.80, is a different state.
 
-**This cell is a crystal, not a liquid.** The triangular lattice shows in every sample: at the last coordinates its shortest waves have on average 72% of the strength they have in a perfect lattice (Q = 0.716, spread 0.109), and the state lies 32 below our open entry. **Settling:** the first tenth of the samples lies 1.4 standard errors from the last half (Geweke z, limit 3). **Our own sampler** gave -13491.22 ± 0.09 (32,768 samples from 512 walkers, moves along the drift) for the same state without the two terms that drive random starts towards order.
+**This cell is a crystal, not a liquid.** At the last coordinates the shortest waves of the triangular lattice have on average 72% of the strength they have in a perfect lattice (Q = 0.716, spread 0.109), and the state lies 32 below our open entry. **Settling:** the first tenth of the samples lies 1.4 standard errors from the last half (Geweke z, limit 3). **Our own sampler** gave -13491.22 ± 0.09 (32,768 samples from 512 walkers, moves along the drift) for the same state without the two terms that drive random starts towards order.
 
 **A known flaw:** one number of the pair function of the last round, its value at zero distance, ran away in training to -310. No two electrons of the crystal come that close, so the energy at rest does not feel it, but random starts with close pairs settle more slowly because of it.
 
