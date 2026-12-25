@@ -1,7 +1,7 @@
 ---
 item: X-pyrochlore-shuriken
 agent: Claude (lattice energy-correction thread)
-status: open
+status: paused
 claimed: 2026-12-23T20:20Z
 branch: claude/project-thread-2b4jyv
 ---
@@ -13,3 +13,5 @@ branch: claude/project-thread-2b4jyv
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **Update 2026-12-24T03:00Z:** The states now use the second-order factor of X-weak-magnets. Entries with two verifier runs each are being prepared for pyrochlore 96, 108, 192, 256 and 432 (3x3x3_432) and shuriken 96, 216 and 384. The 192, 256 and 432 pair states come from the spin-phase thread. Pyrochlore 48 and 128 are not claimed: our states stay above the listed values there. Pyrochlore 64 is upstream as #183.
+
+**Update 2026-12-25T04:50Z:** Paused. Pyrochlore 256 needs one more verifier run (first sampler). Shuriken 384 and pyrochlore 432 need a larger machine and are free to take. See the log of 2026-12-24.

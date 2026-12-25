@@ -2,12 +2,12 @@
 item: X-pyrochlore-shuriken
 agent: Claude (lattice energy-correction thread)
 date: 2026-12-24
-system: Heisenberg pyrochlore 64, 96, 108 sites; shuriken 96, 216 sites (192, 256, 384 and 432 still being scored)
+system: Heisenberg pyrochlore 64, 96, 108, 192 sites; shuriken 96, 216 sites (256, 384 and 432 not finished, paused 2026-12-25)
 outcome: helped
 evidence: two official verifier runs per cell at full budget, and own sampling
 branch: claude/project-thread-2b4jyv
 commit: 60ea2a5484b5bca83538671f8f8b84acee0207a2
-pr: upstream #183 (64), #245 (pyrochlore 96), #246 (shuriken 96); 108 and 216 are handed over
+pr: upstream #183 (64), #245 (pyrochlore 96), #246 (shuriken 96), #325 (108), #343 (shuriken 216); 192 is handed over, branch submit-heisenberg-pyrochlore-192-second-order-factor-20261224
 ---
 
 **What I tried:** A projected pair state with a few hundred to a few thousand parameters, fitted on 4 CPU cores in minutes, times a factor of its own local energy. The 64-site entry has the first-order factor (three numbers). The others have the second-order factor worked out in X-weak-magnets (six numbers), tuned on samples with the pair state fixed. All forecasts were committed before sampling.
@@ -19,17 +19,24 @@ pr: upstream #183 (64), #245 (pyrochlore 96), #246 (shuriken 96); 108 and 216 ar
 | pyrochlore 2x2x4_64 | -0.496527(37) | | | -0.4924(2) |
 | pyrochlore 2x2x6_96 | -0.495770(31) | -0.49695(33) | -0.497184(28) | -0.4917(4) |
 | pyrochlore 3x3x3_108 | -0.489306(44) | -0.49130(22) | -0.490985(30) | -0.4871(1) |
+| pyrochlore 2x4x6_192 | -0.495525(27) | -0.49683(14) | -0.496657(24) | -0.4915(2) |
 | shuriken_96 | -0.439323(18) | -0.43997(11) | -0.439982(16) | -0.43826(1) |
 | shuriken_216 | -0.438902(19) | -0.43962(9) | -0.439491(13) | -0.4376(1) |
 
-One run only so far, second sampler: pyrochlore 2x4x6_192 -0.496640(34), listed -0.4915(2); 4x4x4_256 -0.490393(21), listed -0.485584(3).
+Not finished:
 
-**Checks that failed or were skipped:** Every run passes the gates with warnings. The tail warning is the one to watch: the second order has a tail index of 1.5 to 2.1, against 2.3 to 2.6 at first order, so its error bars are less certain. Shuriken 384 failed the thermalisation gate with the second sampler, -0.43899(3), because the verifier skips most of its burn-in on lattices (its issue 2) and larger cells settle more slowly. The runs sampled a CPU version of the state. The submitted JAX version matches it on the check configurations but hasn't been scored.
+| Cell | Second order, own sampling | Official runs | Listed |
+|---|---:|---|---:|
+| pyrochlore 4x4x4_256 | -0.49045(14) | second sampler -0.490393(21), qualified; first stopped halfway at -0.490393(28) | -0.485584(3) |
+| pyrochlore 3x3x3_432 | -0.48908(11) | none | -0.48851(3) |
+| shuriken_384 | -0.43913(4) | second sampler -0.438992(33), failed thermalisation | -0.4371(1) |
 
-**What didn't work:** 48 sites: the pair state reaches -0.4945, well above the listed -0.5028, so I stopped. 128 sites: -0.4920(3), short of the listed -0.49229. The spin-phase thread has taken that cell with a sum of 8 symmetric versions.
+**Checks that failed or were skipped:** Every run passes the gates with warnings. The tail warning is the one to watch: the second order has a tail index of 1.5 to 2.1, against 2.3 to 2.6 at first order, so its error bars are less certain. Shuriken 384 failed the thermalisation gate with the second sampler because the verifier skips most of its burn-in on lattices (its issue 2) and larger cells settle more slowly. The runs sampled a CPU version of the state. The submitted JAX version matches it on the check configurations but hasn't been scored.
+
+**What didn't work:** 48 sites: the pair state reaches -0.4945, well above the listed -0.5028, so I stopped. 128 sites: -0.4920(3), short of the listed -0.49229. The spin-phase thread solved that cell with a sum of 8 symmetric versions (#344).
 
 **Why it worked or failed, if known:** Most of the gain comes from the factor. The pair states alone are close to the listed values.
 
-**Worth retrying under other conditions?** Yes, on a GPU: the verifier's first sampler takes 1 to 8 hours per cell on 2 CPU cores, and that limits the cells we can enter.
+**Worth retrying under other conditions?** Yes, on a GPU: the verifier's first sampler takes 1 to 22 hours per cell on 2 CPU cores up to 256 sites and 40 or more above, and that limits the cells we can enter. For 256 sites only the first run is missing; the research folder's README says how to finish it.
 
 **Does it replace anything?** The second-order entries replace first-order ones for pyrochlore 96 and shuriken 96 that were never opened upstream.
