@@ -7,6 +7,7 @@ Spin 1/2, S_i.S_j on neighbouring sites (J = 1), plus J2 on second neighbours wh
 | Infinite lattice, J2 = 0 | -0.56848 | -0.5455 | about -0.5515 |
 | QMBL periodic cells, J2 = 0: 108, 144, 300, 324, 576, 900, 1764 sites | -0.56848 | | -0.5514 to -0.5532 |
 | QMBL periodic cells, J2 = 1/8: 64, 100, 108, 144, 196, 400 sites | -0.52843 | | -0.507 to -0.513 |
+| Kagome lattice, infinite (`kagome/`) | -0.44597 | | about -0.4388 |
 
 Started from [this Left to Solve problem](https://lefttosolve.com/physics/p/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet).
 The best lower limit among the submissions waiting there on 24 December 2026 was -0.5713995 (their pull request 334943). It was replayed independently in
@@ -16,6 +17,7 @@ The best lower limit among the submissions waiting there on 24 December 2026 was
 
 - `lower/entropy/`: the best lower limits, from a condition on the entropy. Start here.
 - `infinite-lattice/`: the program that proves both limits for the infinite lattice in one run (6 to 8 minutes, one core, 1.4 GB), as entered on Left to Solve.
+- `kagome/`: the same method on the kagome lattice, as a program that proves -0.44597 in 6 minutes on one core (for the Left to Solve problem `kagome-heisenberg-ground-state-energy`).
 - `lower/`: the earlier 19-site limits, -0.57664 and -0.53498. `python prove.py hexagon19_J2_0.json` proves one from scratch in about 6 minutes with
   5 GB. `--cells-only` just checks which periodic cells it covers.
 - `checks/`: second programs for the earlier limits. They rebuild the cluster operator, the plain strip energy and the gate circuit (on a 24-spin state vector)
