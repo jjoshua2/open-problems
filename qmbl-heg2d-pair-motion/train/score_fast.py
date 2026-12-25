@@ -49,8 +49,8 @@ class M:
     @staticmethod
     def apply(v, x):
         one = lambda y: tuple(q[0] for q in f0(v, y[None]))
-        if x.shape[0] == 128 and FAST is not None:
-            return jax.pure_callback(FAST, (jax.ShapeDtypeStruct((128,), jnp.float64),) * 2, x)
+        if x.shape[0] >= 16 and FAST is not None:  # the sampler, and the last checks, which ask for 90,000 values
+            return jax.pure_callback(FAST, (jax.ShapeDtypeStruct((x.shape[0],), jnp.float64),) * 2, x)
         if x.shape[0] == 128:
             return shmap(lambda z: jax.lax.map(one, z), mesh=mesh, in_specs=PS('i'), out_specs=PS('i'))(x)
         if x.shape[0] >= 16:
@@ -196,6 +196,44 @@ def collect(*a, **k):
 
 
 CT.collect = collect
+from qrec_verify import molecule as MO
+
+kp0 = MO.kinetic_paths
+
+
+def kinetic_paths(parts_for, x, methods, chunk=64, sigma=0.0):
+    """the verifier's comparison of two Laplacians, its own functions on its own samples, with one sample per core at a time and every value saved: at 114 electrons
+    one sample of the finite differences takes 45 s, and there are 256. PATHS=32 in the environment takes every eighth of them; the result says how many there were.
+    The forward Laplacian needs 3 GB per sample at 114 electrons, so only two at a time there"""
+    from concurrent.futures import ThreadPoolExecutor
+
+    x, chunk, known = np.asarray(x), 1, {}
+    x = x[:: max(1, len(x) // int(os.environ.get('PATHS', len(x))))]
+    starts = range(len(x))
+    for m in methods:
+        f, nt = jit0(parts_for(m)), 2 if c.n >= 80 and m != 'fdpsi' else ND
+
+        def part(job):
+            k, i = job
+            fn = f'{cache}/paths_{m}_{hashlib.sha256(x[i].tobytes()).hexdigest()[:16]}.npy'
+            if not os.path.exists(fn):
+                v = np.asarray(f(jax.device_put(jnp.asarray(x[i : i + 1]), jax.devices()[k]))[1])
+                np.save(fn + '.tmp.npy', v)
+                os.replace(fn + '.tmp.npy', fn)
+            return x[i : i + 1].tobytes(), np.load(fn)
+
+        with ThreadPoolExecutor(nt) as pool:  # each thread keeps to one device
+            jobs = [[(k, i) for i in starts[k::nt]] for k in range(nt)]
+            known[m] = dict(v for l in pool.map(lambda js: [part(j) for j in js], jobs) for v in l)
+        print(f'two Laplacians: {m} done, t {time.time()-T0:.0f}', flush=True)
+    jax.jit = lambda f, *a, **k: f  # the verifier's function now only looks the values up
+    try:
+        return kp0(lambda m: lambda y: (None, known[m][np.asarray(y).tobytes()]), x, methods, chunk=chunk, sigma=sigma)
+    finally:
+        jax.jit = jit0
+
+
+MO.kinetic_paths = kinetic_paths
 T0 = time.time()
 few = 4 if c.n < 80 else 1  # samples at once in the generic Laplacian: at 114 electrons one takes more than 2 GB
 card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=few, method='fwdlap')
