@@ -1,0 +1,3 @@
+# Thermodynamic-to-finite spinless Holstein lower bounds
+
+Proof archive SHA256 207db6cddd2d6df3c9955db35ae6414a0b92bf6b6a7963f13dc1a0901aaf1193; independent audit SHA256 703cc26bd9f420b88ab6be39311f13bbfe5f75776f14936660f415c70f3a56bc. All seven clean root replays and separate source/algebra/endpoint audit passed. Three actual 51-site open lower bounds improved; four stochastic-GFMC reference calibrations get first rigorous finite lower floors, not a claim of new exact ground-state solves. Complementary fixed-number PH block pairing and signed-edge cut prove exact transfer from certified infinite lower energies; no finite extrapolation.
