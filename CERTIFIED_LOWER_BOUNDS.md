@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. [Thermodynamic-limit intervals](CERTIFIED_THERMODYNAMIC_BOUNDS.md) are tracked separately and never counted in the finite-instance total. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1614 distinct finite QMBL instances are historically listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. As of 12:02 UTC all 1614 have at least one active unconditional proof, including 79 newly independently verified conservative fallbacks. 247 ZPF or dependent density-concavity histories are explicitly conditional, not asserted numerically false; 154 affected instances retain a previously verified unconditional fallback. Sixteen original PQGT histories are conditional on an unverified exact orthogonalized integral tolerance; historical statuses kept, but all sixteen now have stricter and stronger new exact named-basis certificates, including H16 and fifteen STO-6G transfers. Prior fallback proofs remain preserved. Strict directed-rounding reconstruction restores all 173 historical direct 3D and 45 direct 2D dilute-gas bounds plus all 29 dependent density-concavity chords with independent clean replay; exact AO and operator-norm compensation independently restore and strengthen all sixteen PQGT historical bounds; old conditional histories remain labeled. The active index excludes CONDITIONAL and WITHDRAWN rows. A further 20 strict planar compensation transfers and 18 dependent density-concavity refinements raise the corresponding active floors; all 38 independently replayed. A further five square-root compensation direct improvements and ten additional dependent chord refinements have also passed strict independent replay. Two weighted Holstein infinite lower proofs further strengthen finite 51-site lower totals. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1614 distinct finite QMBL instances are historically listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. As of 12:11 UTC all 1614 have at least one active unconditional proof, including 79 newly independently verified conservative fallbacks. 247 ZPF or dependent density-concavity histories are explicitly conditional, not asserted numerically false; 154 affected instances retain a previously verified unconditional fallback. Sixteen original PQGT histories are conditional on an unverified exact orthogonalized integral tolerance; historical statuses kept, but all sixteen now have stricter and stronger new exact named-basis certificates, including H16 and fifteen STO-6G transfers. Prior fallback proofs remain preserved. Strict directed-rounding reconstruction restores all 173 historical direct 3D and 45 direct 2D dilute-gas bounds plus all 29 dependent density-concavity chords with independent clean replay; exact AO and operator-norm compensation independently restore and strengthen all sixteen PQGT historical bounds; old conditional histories remain labeled. The active index excludes CONDITIONAL and WITHDRAWN rows. A further 20 strict planar compensation transfers and 18 dependent density-concavity refinements raise the corresponding active floors; all 38 independently replayed. A further five square-root compensation direct improvements and ten additional dependent chord refinements have also passed strict independent replay. Two weighted Holstein infinite lower proofs further strengthen finite 51-site lower totals. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -6668,3 +6668,159 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | J1J2/square_64_P_0.55 | -499018278541/1000000000000 S·S/site | -499018278541/3906250000 (Pauli) | SOS-W-STRICT70 | ready, fully strict direct; Claude source witness credited, independently re-certified |
 | J1J2/square_64_P_0.65 | -102231992549/200000000000 S·S/site | -102231992549/781250000 (Pauli) | SOS-W-STRICT70 | ready, fully strict direct; Claude source witness credited, independently re-certified |
 | J1J2/square_64_P_0.7 | -106772222457/200000000000 S·S/site | -106772222457/781250000 (Pauli) | SOS-W-STRICT70 | ready, fully strict direct; Claude source witness credited, independently re-certified |
+
+### 72 stronger homonuclear continuum bounds (2026-12-25 UTC)
+
+[Exact source-specific spectral rank proofs, prior floor comparisons and independent audit](https://github.com/jjoshua2/open-problems/tree/0e5d637df2ec15e7767b0343f9fc02237f1daded/research/certified-molecule-squared-radius-homonuclear72). Strict all-electron continuum lower improvements only; existing IDs.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/B2-R3.00504_q0_s2_none | -2575698144433/400000000000 Ha/e | -2575698144433/40000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/Be2-R4.64873_q0_s0_none | -38186349178507/8000000000000 Ha/e | -38186349178507/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R1.88066_q0_s0_none | -24941457298529/3000000000000 Ha/e | -24941457298529/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R1.88066_q0_s2_none | -24919457298529/3000000000000 Ha/e | -24919457298529/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.11574_q0_s0_none | -3123384144281/375000000000 Ha/e | -3123384144281/31250000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.11574_q0_s2_none | -3121884144281/375000000000 Ha/e | -3121884144281/31250000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.11725_q0_s0_none | -8328231555247/1000000000000 Ha/e | -24984694665741/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.11725_q0_s2_none | -8324231555247/1000000000000 Ha/e | -24972694665741/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.23328_q0_s0_none | -99903014058203/12000000000000 Ha/e | -99903014058203/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.23328_q0_s2_none | -99807014058203/12000000000000 Ha/e | -99807014058203/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.23422_q0_s0_none | -99897675728651/12000000000000 Ha/e | -99897675728651/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.23422_q0_s2_none | -99801675728651/12000000000000 Ha/e | -99801675728651/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.34804_q0_s0_none | -3334868352313/400000000000 Ha/e | -10004605056939/100000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.34912_q0_s0_none | -100056545421917/12000000000000 Ha/e | -100056545421917/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.34912_q0_s2_none | -99984545421917/12000000000000 Ha/e | -99984545421917/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.35082_q0_s0_none | -33346621118431/4000000000000 Ha/e | -100039863355293/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.35082_q0_s2_none | -33322621118431/4000000000000 Ha/e | -99967863355293/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.46836_q0_s2_none | -1564575347549/187500000000 Ha/e | -1564575347549/15625000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.46874_q0_s2_none | -50065536900637/6000000000000 Ha/e | -50065536900637/500000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.5859_q0_s2_none | -33420564653119/4000000000000 Ha/e | -100261693959357/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.58609_q0_s2_none | -6684059822871/800000000000 Ha/e | -20052179468613/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.82098_q0_s2_none | -12554152432843/1500000000000 Ha/e | -12554152432843/125000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R2.82193_q0_s2_none | -2510746836101/300000000000 Ha/e | -2510746836101/25000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.05474_q0_s2_none | -1258256310037/150000000000 Ha/e | -1258256310037/12500000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.05607_q0_s2_none | -50328255136651/6000000000000 Ha/e | -50328255136651/500000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.29115_q0_s0_none | -6306851042647/750000000000 Ha/e | -6306851042647/62500000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.29115_q0_s2_none | -6306851042647/750000000000 Ha/e | -6306851042647/62500000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.29379_q0_s2_none | -100902736668953/12000000000000 Ha/e | -100902736668953/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.52453_q0_s2_none | -10119843333547/1200000000000 Ha/e | -10119843333547/100000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.52623_q0_s0_none | -6747905038013/800000000000 Ha/e | -20243715114039/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/C2-R3.52623_q0_s2_none | -6744705038013/800000000000 Ha/e | -20234115114039/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/F2-R2.66999_q0_s0_none | -280094265774947/18000000000000 Ha/e | -280094265774947/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/Li2-R5.05086_q0_s0_none | -19644251674559/6000000000000 Ha/e | -19644251674559/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/Li2-R5.051_q0_s0_none | -1637016444681/500000000000 Ha/e | -4911049334043/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R1.6_q0_s0_none | -72462282000859/7000000000000 Ha/e | -72462282000859/500000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R1.7548_q0_s0_none | -18158677841699/1750000000000 Ha/e | -18158677841699/125000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R1.9097_q0_s0_none | -29080417631519/2800000000000 Ha/e | -29080417631519/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.0645_q0_s0_none | -145898687101331/14000000000000 Ha/e | -145898687101331/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.068_q0_s0_none | -72955465979603/7000000000000 Ha/e | -72955465979603/500000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.2194_q0_s0_none | -5846364584649/560000000000 Ha/e | -5846364584649/40000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.3742_q0_s0_none | -146425341440771/14000000000000 Ha/e | -146425341440771/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.48_q0_s0_none | -29327920803089/2800000000000 Ha/e | -29327920803089/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.529_q0_s0_none | -146720746840089/14000000000000 Ha/e | -146720746840089/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.6839_q0_s0_none | -18414429315299/1750000000000 Ha/e | -18414429315299/125000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.8387_q0_s0_none | -2637124002759/250000000000 Ha/e | -18459868019313/125000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R2.9935_q0_s0_none | -74001673713103/7000000000000 Ha/e | -74001673713103/500000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.1484_q0_s0_none | -4631266242969/437500000000 Ha/e | -4631266242969/31250000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.3032_q0_s0_none | -37141419859583/3500000000000 Ha/e | -37141419859583/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.36_q0_s0_none | -4245970182941/400000000000 Ha/e | -29721791280587/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.4581_q0_s0_none | -9303888822189/875000000000 Ha/e | -9303888822189/62500000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.6129_q0_s0_none | -149181567232507/14000000000000 Ha/e | -149181567232507/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.7677_q0_s0_none | -149496443464961/14000000000000 Ha/e | -149496443464961/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R3.9226_q0_s0_none | -7491199952959/700000000000 Ha/e | -7491199952959/50000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.0774_q0_s0_none | -4290294529093/400000000000 Ha/e | -30032061703651/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.2323_q0_s0_none | -30085159717203/2800000000000 Ha/e | -30085159717203/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.24_q0_s0_none | -150420133166267/14000000000000 Ha/e | -150420133166267/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.3871_q0_s0_none | -18834004470013/1750000000000 Ha/e | -18834004470013/125000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.5419_q0_s0_none | -75475489492727/7000000000000 Ha/e | -75475489492727/500000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.6968_q0_s0_none | -21600860868041/2000000000000 Ha/e | -151206026076287/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R4.8516_q0_s0_none | -30300125616189/2800000000000 Ha/e | -30300125616189/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.0065_q0_s0_none | -4741722986701/437500000000 Ha/e | -4741722986701/31250000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.12_q0_s0_none | -151870051250537/14000000000000 Ha/e | -151870051250537/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.1613_q0_s0_none | -30381619412551/2800000000000 Ha/e | -30381619412551/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.3161_q0_s0_none | -152148896824681/14000000000000 Ha/e | -152148896824681/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.471_q0_s0_none | -38086877189853/3500000000000 Ha/e | -38086877189853/250000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.6258_q0_s0_none | -152535587519347/14000000000000 Ha/e | -152535587519347/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.7806_q0_s0_none | -30546801459619/2800000000000 Ha/e | -30546801459619/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R5.9355_q0_s0_none | -152887514354087/14000000000000 Ha/e | -152887514354087/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R6.0903_q0_s0_none | -30609965227209/2800000000000 Ha/e | -30609965227209/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R6.2452_q0_s0_none | -153198509969219/14000000000000 Ha/e | -153198509969219/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R6.4_q0_s0_none | -153376529889319/14000000000000 Ha/e | -153376529889319/1000000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+| Molecule/N2-R6_q0_s0_none | -30594089339351/2800000000000 Ha/e | -30594089339351/200000000000 | MOLECULE-SQUARED-RADIUS-HOMO72 | ready, original exact continuum proof; independently audited |
+
+### Two heteronuclear exact continuum transfers (2026-12-25 UTC)
+
+[Exact source-specific spectral rank proofs, prior floor comparisons and independent audit](https://github.com/jjoshua2/open-problems/tree/fad1e172f6ad9fbcbb23fb51a8752a3e6c46708d/research/certified-molecule-squared-radius-heteronuclear). Strict all-electron continuum lower improvements only; existing IDs.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/CO-R2.14209_q0_s0_none | -78111014030019/7000000000000 Ha/e | -78111014030019/500000000000 | MOLECULE-SQUARED-RADIUS-HETERO2 | ready, original exact continuum proof; independently audited |
+| Molecule/BeO-R2.315_q0_s0_none | -64296635811253/6000000000000 Ha/e | -64296635811253/500000000000 | MOLECULE-SQUARED-RADIUS-HETERO2 | ready, original exact continuum proof; independently audited |
+
+### Six-site adaptive Holstein finite lower transfer (2026-12-25 UTC)
+
+[Exact full infinite-phonon Schur proof and fixed-number PH transfer](https://github.com/jjoshua2/open-problems/tree/f71bd5437600f4d5942645ef0f7fafd6b96d960e/research/certified-holstein-tdl-adaptive-six-site). Strict improved total floor for current 51-site geometry.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_51_O_f25_w1_g1.5 | -73641/1000 t, total | -73641/1000 | HOLSTEIN-TDL-ADAPTIVE-PH | ready, strict independent full-tail proof and finite transfer |
+
+### Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC)
+
+[Eight exact pinned original Claude witnesses, independent strict replay and source audit](https://github.com/jjoshua2/open-problems/tree/4fa90b5136d67048804c83af2d3d932acc0ad7ae/research/certified-bose-finite-bsos-recertification). Six ties deliberately retain newer stricter verification, two tiny numerical improvements; no invalid earlier value found.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| BoseHubbard/square_64_P_b64_U17 | -548319/1000000 t/site | -548319/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |
+| BoseHubbard/square_64_P_b64_U8.5 | -390527/250000 t/site | -1562108/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |
+| BoseHubbard/square_100_P_b100_U20 | -435383/1000000 t/site | -435383/10000 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |
+| BoseHubbard/square_100_P_b100_U16 | -303589/500000 t/site | -303589/5000 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |
+| BoseHubbard/square_64_P_b64_U16.8 | -559217/1000000 t/site | -559217/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |
+| BoseHubbard/square_144_P_b144_U16.8 | -139309/250000 t/site | -1253781/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; stronger floor |
+| BoseHubbard/square_256_P_b256_U16.8 | -566017/1000000 t/site | -2264068/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; stronger floor |
+| BoseHubbard/square_400_P_b400_U16.8 | -281587/500000 t/site | -281587/1250 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |
+
+### 38 open spin-lattice RPC bounds with fully strict source premises (2026-12-25 UTC)
+
+[New strict corners, strips, direct-open and exact RPC recombination](https://github.com/jjoshua2/open-problems/tree/78fa6123319c431fe77ad7dce37db3aa292ceeec/research/sosw-rpc-open38-strict). Original Claude method credited; prior rounded numerical floors marginally strengthened through more rigorous error accounting. Remaining two periodic inherited dependencies reviewed separately.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_100_O | -158881758317/250000000000 S·S/site | -158881758317/625000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_1024_O | -82848956103/125000000000 S·S/site | -662791648824/244140625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_1296_O | -166038885431/250000000000 S·S/site | -13449149719911/3906250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_144_O | -642182010487/1000000000000 S·S/site | -5779638094383/15625000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_1600_O | -20788929643/31250000000 S·S/site | -41577859286/9765625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_16384_O | -335986733389/500000000000 S·S/site | -10751575468448/244140625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_1936_O | -33306856801/50000000000 S·S/site | -4030129672921/781250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_196_O | -32345889333/50000000000 S·S/site | -1584948577317/3125000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_2116_O | -666524527353/1000000000000 S·S/site | -352591474969737/62500000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_2304_O | -133375909281/200000000000 S·S/site | -1200383183529/195312500 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_2500_O | -333603044089/500000000000 S·S/site | -333603044089/50000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_256_O | -162614973977/250000000000 S·S/site | -162614973977/244140625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_2704_O | -667507446917/1000000000000 S·S/site | -112808758528973/15625000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_324_O | -32660455403/50000000000 S·S/site | -2645496887643/3125000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_36_O | -608616734323/1000000000000 S·S/site | -5477550608907/62500000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_400_O | -131080969581/200000000000 S·S/site | -131080969581/125000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_4096_O | -334459620717/500000000000 S·S/site | -2675676965736/244140625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_484_O | -328599481203/500000000000 S·S/site | -39760537225563/31250000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_576_O | -16467310197/25000000000 S·S/site | -148205791773/97656250 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_64_O | -312745059651/500000000000 S·S/site | -312745059651/1953125000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_676_O | -131990984191/200000000000 S·S/site | -22306476328279/12500000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_784_O | -33051811013/50000000000 S·S/site | -1619538739637/781250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_900_O | -82746588513/125000000000 S·S/site | -744719296617/312500000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| Heisenberg/square_9216_O | -41934756289/62500000000 S·S/site | -6038604905616/244140625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/rectangular-8x16_128_PO_0.5 | -31467817169/62500000000 S·S/site | -62935634338/244140625 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_100_O_0.2 | -572217201243/1000000000000 S·S/site | -572217201243/2500000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_100_O_0.3 | -271844363691/500000000000 S·S/site | -271844363691/1250000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_100_O_0.4 | -258283876043/500000000000 S·S/site | -258283876043/1250000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_100_O_0.5 | -494703525353/1000000000000 S·S/site | -494703525353/2500000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_100_O_0.6 | -497687231051/1000000000000 S·S/site | -497687231051/2500000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_144_O_0.2 | -144165436929/250000000000 S·S/site | -1297488932361/3906250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_144_O_0.3 | -109420717817/200000000000 S·S/site | -984786460353/3125000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_144_O_0.4 | -51919316803/100000000000 S·S/site | -467273851227/1562500000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_144_O_0.5 | -124224115417/250000000000 S·S/site | -1118017038753/3906250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_144_O_0.6 | -504928551403/1000000000000 S·S/site | -4544356962627/15625000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_144_O_0.8 | -116092554457/200000000000 S·S/site | -1044832990113/3125000000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_64_O_0.2 | -565435871751/1000000000000 S·S/site | -565435871751/3906250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
+| J1J2/square_64_O_0.5 | -491169547971/1000000000000 S·S/site | -491169547971/3906250000 (Pauli) | SOS-W-OPEN-STRICT38 | ready, all required independently strict inputs; Claude source credited |
