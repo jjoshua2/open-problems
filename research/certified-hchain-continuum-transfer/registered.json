@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "Hchain/chain_2_O_R1.4_none",
+    "source_sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+    "N": 2,
+    "R": "7/5",
+    "basis": "basis-free",
+    "spins": [
+      1,
+      1
+    ],
+    "lower_per_atom": "-241291/200000",
+    "lower_total": "-241291/100000",
+    "elementary_united_atom_pauli": "-23/14",
+    "listed_numeric_min_per_atom": -0.58723776,
+    "geometry_proof_key": "2:7/5",
+    "primary": "-241291/200000",
+    "independent": "-241291/200000"
+  },
+  {
+    "id": "Hchain/chain_2_O_R10_none",
+    "source_sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+    "N": 2,
+    "R": "10",
+    "basis": "basis-free",
+    "spins": [
+      1,
+      1
+    ],
+    "lower_per_atom": "-127959/200000",
+    "lower_total": "-127959/100000",
+    "elementary_united_atom_pauli": "-39/20",
+    "listed_numeric_min_per_atom": -0.5000023,
+    "geometry_proof_key": "2:10",
+    "primary": "-127959/200000",
+    "independent": "-127959/200000"
+  },
+  {
+    "id": "Hchain/chain_2_O_R15_none",
+    "source_sha": "77e250eba936ea906cee3f46def79357d632c21e",
+    "N": 2,
+    "R": "15",
+    "basis": "basis-free",
+    "spins": [
+      1,
+      1
+    ],
+    "lower_per_atom": "-595647/1000000",
+    "lower_total": "-595647/500000",
+    "elementary_united_atom_pauli": "-59/30",
+    "listed_numeric_min_per_atom": -0.50000021,
+    "geometry_proof_key": "2:15",
+    "primary": "-595647/1000000",
+    "independent": "-595647/1000000"
+  },
+  {
+    "id": "Hchain/chain_4_O_R10_none",
+    "source_sha": "30002804c8b9b53995407a6ba335e55d616aa67d",
+    "N": 4,
+    "R": "10",
+    "basis": "basis-free",
+    "spins": [
+      2,
+      2
+    ],
+    "lower_per_atom": "-127959/200000",
+    "lower_total": "-127959/50000",
+    "elementary_united_atom_pauli": "-587/120",
+    "listed_numeric_min_per_atom": -0.4999977,
+    "geometry_proof_key": "4:10",
+    "primary": "-127959/200000",
+    "independent": "-127959/200000"
+  },
+  {
+    "id": "Hchain/chain_4_O_R15_none",
+    "source_sha": "c7457618e1e209a39498844c531898d4677c9acb",
+    "N": 4,
+    "R": "15",
+    "basis": "basis-free",
+    "spins": [
+      2,
+      2
+    ],
+    "lower_per_atom": "-595647/1000000",
+    "lower_total": "-595647/250000",
+    "elementary_united_atom_pauli": "-887/180",
+    "listed_numeric_min_per_atom": -0.4999991,
+    "geometry_proof_key": "4:15",
+    "primary": "-595647/1000000",
+    "independent": "-595647/1000000"
+  },
+  {
+    "id": "Hchain/chain_6_O_R10_none",
+    "source_sha": "17d969960c2c1ba1b46b33ad2ebf593bf2e8839f",
+    "N": 6,
+    "R": "10",
+    "basis": "basis-free",
+    "spins": [
+      3,
+      3
+    ],
+    "lower_per_atom": "-127959/200000",
+    "lower_total": "-383877/100000",
+    "elementary_united_atom_pauli": "-1771/200",
+    "listed_numeric_min_per_atom": -0.499991,
+    "geometry_proof_key": "6:10",
+    "primary": "-127959/200000",
+    "independent": "-127959/200000"
+  },
+  {
+    "id": "Hchain/chain_6_O_R15_none",
+    "source_sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+    "N": 6,
+    "R": "15",
+    "basis": "basis-free",
+    "spins": [
+      3,
+      3
+    ],
+    "lower_per_atom": "-595647/1000000",
+    "lower_total": "-1786941/500000",
+    "elementary_united_atom_pauli": "-2671/300",
+    "listed_numeric_min_per_atom": -0.49999,
+    "geometry_proof_key": "6:15",
+    "primary": "-595647/1000000",
+    "independent": "-595647/1000000"
+  },
+  {
+    "id": "Hchain/chain_8_O_R10_none",
+    "source_sha": "7ffaede6bbfa1d8156358d31de863141ff68b5db",
+    "N": 8,
+    "R": "10",
+    "basis": "basis-free",
+    "spins": [
+      4,
+      4
+    ],
+    "lower_per_atom": "-127959/200000",
+    "lower_total": "-127959/25000",
+    "elementary_united_atom_pauli": "-38719/2800",
+    "listed_numeric_min_per_atom": -0.499985,
+    "geometry_proof_key": "8:10",
+    "primary": "-127959/200000",
+    "independent": "-127959/200000"
+  },
+  {
+    "id": "Hchain/chain_8_O_R15_none",
+    "source_sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+    "N": 8,
+    "R": "15",
+    "basis": "basis-free",
+    "spins": [
+      4,
+      4
+    ],
+    "lower_per_atom": "-595647/1000000",
+    "lower_total": "-595647/125000",
+    "elementary_united_atom_pauli": "-58319/4200",
+    "listed_numeric_min_per_atom": -0.499993,
+    "geometry_proof_key": "8:15",
+    "primary": "-595647/1000000",
+    "independent": "-595647/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_augccpvqz",
+    "source_sha": "f4b9d2d318dc38cf7df4bb17b2d0d5412711037f",
+    "N": 10,
+    "R": "1",
+    "basis": "aug-cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.43918,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_augccpvtz",
+    "source_sha": "489207c7113146b3a20672742fc93ff21c49ebd7",
+    "N": 10,
+    "R": "1",
+    "basis": "aug-cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.44012,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_ccpv5z",
+    "source_sha": "edea22b476a71394a9b7441a845cc20f14752c6d",
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.44236000000000003,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_ccpvdz",
+    "source_sha": "0d471d7596b5aa72ed2b27177caefb65738317fc",
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.4220847,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_ccpvqz",
+    "source_sha": "408f0d43aee4a6136ec988a83e357d77024bf292",
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.44160000000000005,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_ccpvtz",
+    "source_sha": "e5423403972d2d85e056270512d7ccfe87769d23",
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.43968999999999997,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_none",
+    "source_sha": "8d39ed5aa95e883b9f376fc1b945d7defa2ed68b",
+    "N": 10,
+    "R": "1",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-166157/100000",
+    "lower_total": "-166157/10000",
+    "elementary_united_atom_pauli": "-45539/2520",
+    "listed_numeric_min_per_atom": -0.44324,
+    "geometry_proof_key": "10:1",
+    "primary": "-166157/100000",
+    "independent": "-166157/100000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.2_ccpv5z",
+    "source_sha": "3c872a9c43dbb911fa3c8ca5e29e2d4db9a628af",
+    "N": 10,
+    "R": "6/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1508579/1000000",
+    "lower_total": "-1508579/100000",
+    "elementary_united_atom_pauli": "-55619/3024",
+    "listed_numeric_min_per_atom": -0.51451,
+    "geometry_proof_key": "10:6/5",
+    "primary": "-1508579/1000000",
+    "independent": "-1508579/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.2_ccpvdz",
+    "source_sha": "6ed6e8b564e3052fe9e6535e4c7fb8c312dd203a",
+    "N": 10,
+    "R": "6/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1508579/1000000",
+    "lower_total": "-1508579/100000",
+    "elementary_united_atom_pauli": "-55619/3024",
+    "listed_numeric_min_per_atom": -0.506634,
+    "geometry_proof_key": "10:6/5",
+    "primary": "-1508579/1000000",
+    "independent": "-1508579/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.2_ccpvqz",
+    "source_sha": "66f946ac252ed8c42295beef6429f157604a1299",
+    "N": 10,
+    "R": "6/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1508579/1000000",
+    "lower_total": "-1508579/100000",
+    "elementary_united_atom_pauli": "-55619/3024",
+    "listed_numeric_min_per_atom": -0.5141899999999999,
+    "geometry_proof_key": "10:6/5",
+    "primary": "-1508579/1000000",
+    "independent": "-1508579/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.2_ccpvtz",
+    "source_sha": "853a0fec211b2aaf7e0622f11dae3f52ce91b2a9",
+    "N": 10,
+    "R": "6/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1508579/1000000",
+    "lower_total": "-1508579/100000",
+    "elementary_united_atom_pauli": "-55619/3024",
+    "listed_numeric_min_per_atom": -0.51315,
+    "geometry_proof_key": "10:6/5",
+    "primary": "-1508579/1000000",
+    "independent": "-1508579/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.2_none",
+    "source_sha": "79164b5c38a3b0962bb9776ff559630f678659ee",
+    "N": 10,
+    "R": "6/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1508579/1000000",
+    "lower_total": "-1508579/100000",
+    "elementary_united_atom_pauli": "-55619/3024",
+    "listed_numeric_min_per_atom": -0.51529,
+    "geometry_proof_key": "10:6/5",
+    "primary": "-1508579/1000000",
+    "independent": "-1508579/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.4_ccpv5z",
+    "source_sha": "d75a90c6e4df29a7e156ec171eb4e73524c9a06b",
+    "N": 10,
+    "R": "7/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1377043/1000000",
+    "lower_total": "-1377043/100000",
+    "elementary_united_atom_pauli": "-65699/3528",
+    "listed_numeric_min_per_atom": -0.54871,
+    "geometry_proof_key": "10:7/5",
+    "primary": "-1377043/1000000",
+    "independent": "-1377043/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.4_ccpvdz",
+    "source_sha": "f0c5d71ced5d6eb62172e4f2add44d299f514d02",
+    "N": 10,
+    "R": "7/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1377043/1000000",
+    "lower_total": "-1377043/100000",
+    "elementary_united_atom_pauli": "-65699/3528",
+    "listed_numeric_min_per_atom": -0.5446500000000001,
+    "geometry_proof_key": "10:7/5",
+    "primary": "-1377043/1000000",
+    "independent": "-1377043/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.4_ccpvqz",
+    "source_sha": "82022c558a08416b4dbddb1d1b0bdc8e89572433",
+    "N": 10,
+    "R": "7/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1377043/1000000",
+    "lower_total": "-1377043/100000",
+    "elementary_united_atom_pauli": "-65699/3528",
+    "listed_numeric_min_per_atom": -0.54855,
+    "geometry_proof_key": "10:7/5",
+    "primary": "-1377043/1000000",
+    "independent": "-1377043/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.4_ccpvtz",
+    "source_sha": "4256e0c81a0909bedc16bff9e8c9a2697475305d",
+    "N": 10,
+    "R": "7/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1377043/1000000",
+    "lower_total": "-1377043/100000",
+    "elementary_united_atom_pauli": "-65699/3528",
+    "listed_numeric_min_per_atom": -0.547756425,
+    "geometry_proof_key": "10:7/5",
+    "primary": "-1377043/1000000",
+    "independent": "-1377043/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.4_none",
+    "source_sha": "7a773ca3d6eba36e9fb8577dfa9b171ed192d66d",
+    "N": 10,
+    "R": "7/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1377043/1000000",
+    "lower_total": "-1377043/100000",
+    "elementary_united_atom_pauli": "-65699/3528",
+    "listed_numeric_min_per_atom": -0.5492600000000001,
+    "geometry_proof_key": "10:7/5",
+    "primary": "-1377043/1000000",
+    "independent": "-1377043/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.6_ccpv5z",
+    "source_sha": "60fe3920bd461b380eaa21794658a732433dad4a",
+    "N": 10,
+    "R": "8/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1261117/1000000",
+    "lower_total": "-1261117/100000",
+    "elementary_united_atom_pauli": "-75779/4032",
+    "listed_numeric_min_per_atom": -0.56293221,
+    "geometry_proof_key": "10:8/5",
+    "primary": "-1261117/1000000",
+    "independent": "-1261117/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.6_ccpvdz",
+    "source_sha": "8a092d8c9345bc6acfd57161f53225cfd36696c7",
+    "N": 10,
+    "R": "8/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1261117/1000000",
+    "lower_total": "-1261117/100000",
+    "elementary_united_atom_pauli": "-75779/4032",
+    "listed_numeric_min_per_atom": -0.56045,
+    "geometry_proof_key": "10:8/5",
+    "primary": "-1261117/1000000",
+    "independent": "-1261117/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.6_ccpvqz",
+    "source_sha": "3874a6a0f58682fb22ee74c4702b615421ec5088",
+    "N": 10,
+    "R": "8/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1261117/1000000",
+    "lower_total": "-1261117/100000",
+    "elementary_united_atom_pauli": "-75779/4032",
+    "listed_numeric_min_per_atom": -0.562710438,
+    "geometry_proof_key": "10:8/5",
+    "primary": "-1261117/1000000",
+    "independent": "-1261117/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.6_ccpvtz",
+    "source_sha": "eeaa28d34a036f03e67d3ee2bf1a7eb5163eefb4",
+    "N": 10,
+    "R": "8/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1261117/1000000",
+    "lower_total": "-1261117/100000",
+    "elementary_united_atom_pauli": "-75779/4032",
+    "listed_numeric_min_per_atom": -0.56201,
+    "geometry_proof_key": "10:8/5",
+    "primary": "-1261117/1000000",
+    "independent": "-1261117/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.6_none",
+    "source_sha": "3f23403c05a4b3695708fb616de0800e812b43dd",
+    "N": 10,
+    "R": "8/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1261117/1000000",
+    "lower_total": "-1261117/100000",
+    "elementary_united_atom_pauli": "-75779/4032",
+    "listed_numeric_min_per_atom": -0.563246,
+    "geometry_proof_key": "10:8/5",
+    "primary": "-1261117/1000000",
+    "independent": "-1261117/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpv5z",
+    "source_sha": "ae256a73319a4ba7ce5b369846fa469620b19827",
+    "N": 10,
+    "R": "9/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-587639/500000",
+    "lower_total": "-587639/50000",
+    "elementary_united_atom_pauli": "-85859/4536",
+    "listed_numeric_min_per_atom": -0.566277045,
+    "geometry_proof_key": "10:9/5",
+    "primary": "-587639/500000",
+    "independent": "-587639/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvdz",
+    "source_sha": "3f691a8895cbf0c202602c26e8350fd3cad69f85",
+    "N": 10,
+    "R": "9/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-587639/500000",
+    "lower_total": "-587639/50000",
+    "elementary_united_atom_pauli": "-85859/4536",
+    "listed_numeric_min_per_atom": -0.564291,
+    "geometry_proof_key": "10:9/5",
+    "primary": "-587639/500000",
+    "independent": "-587639/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvqz",
+    "source_sha": "c9e16d25eece33fb2ff3447bc987db957825ac83",
+    "N": 10,
+    "R": "9/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-587639/500000",
+    "lower_total": "-587639/50000",
+    "elementary_united_atom_pauli": "-85859/4536",
+    "listed_numeric_min_per_atom": -0.56606809,
+    "geometry_proof_key": "10:9/5",
+    "primary": "-587639/500000",
+    "independent": "-587639/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvtz",
+    "source_sha": "e9fb236d6118ab0e07893b32d994074d26761b2d",
+    "N": 10,
+    "R": "9/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-587639/500000",
+    "lower_total": "-587639/50000",
+    "elementary_united_atom_pauli": "-85859/4536",
+    "listed_numeric_min_per_atom": -0.565330271,
+    "geometry_proof_key": "10:9/5",
+    "primary": "-587639/500000",
+    "independent": "-587639/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_none",
+    "source_sha": "0bc8667c79c168884221df1b41a0173301da4dd8",
+    "N": 10,
+    "R": "9/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-587639/500000",
+    "lower_total": "-587639/50000",
+    "elementary_united_atom_pauli": "-85859/4536",
+    "listed_numeric_min_per_atom": -0.566662,
+    "geometry_proof_key": "10:9/5",
+    "primary": "-587639/500000",
+    "independent": "-587639/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpv5z",
+    "source_sha": "b53f1d21dc81a5c054faf20749eae8d6996cb429",
+    "N": 10,
+    "R": "2",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1154393/1000000",
+    "lower_total": "-1154393/100000",
+    "elementary_united_atom_pauli": "-95939/5040",
+    "listed_numeric_min_per_atom": -0.5638526070000001,
+    "geometry_proof_key": "10:2",
+    "primary": "-1154393/1000000",
+    "independent": "-1154393/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvdz",
+    "source_sha": "698e5bc52e66fac8e11b9e21fcfaa6fab46af2dd",
+    "N": 10,
+    "R": "2",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1154393/1000000",
+    "lower_total": "-1154393/100000",
+    "elementary_united_atom_pauli": "-95939/5040",
+    "listed_numeric_min_per_atom": -0.561647,
+    "geometry_proof_key": "10:2",
+    "primary": "-1154393/1000000",
+    "independent": "-1154393/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvqz",
+    "source_sha": "a45c9a16c359d469fcdd2f33f62343638d7fce35",
+    "N": 10,
+    "R": "2",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1154393/1000000",
+    "lower_total": "-1154393/100000",
+    "elementary_united_atom_pauli": "-95939/5040",
+    "listed_numeric_min_per_atom": -0.563645637,
+    "geometry_proof_key": "10:2",
+    "primary": "-1154393/1000000",
+    "independent": "-1154393/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvtz",
+    "source_sha": "6b713fcb7097218c00bdb26abacfb99025429e74",
+    "N": 10,
+    "R": "2",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1154393/1000000",
+    "lower_total": "-1154393/100000",
+    "elementary_united_atom_pauli": "-95939/5040",
+    "listed_numeric_min_per_atom": -0.562892553,
+    "geometry_proof_key": "10:2",
+    "primary": "-1154393/1000000",
+    "independent": "-1154393/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_none",
+    "source_sha": "c51b3f2a195e5c536d5bf9b7ca56f6b3782e3444",
+    "N": 10,
+    "R": "2",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1154393/1000000",
+    "lower_total": "-1154393/100000",
+    "elementary_united_atom_pauli": "-95939/5040",
+    "listed_numeric_min_per_atom": -0.564288,
+    "geometry_proof_key": "10:2",
+    "primary": "-1154393/1000000",
+    "independent": "-1154393/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_ccpv5z",
+    "source_sha": "a0d3e13a99db4e3ac9151ece790ac8de16948ee6",
+    "N": 10,
+    "R": "12/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1072917/1000000",
+    "lower_total": "-1072917/100000",
+    "elementary_united_atom_pauli": "-116099/6048",
+    "listed_numeric_min_per_atom": -0.5516514210000001,
+    "geometry_proof_key": "10:12/5",
+    "primary": "-1072917/1000000",
+    "independent": "-1072917/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_ccpvdz",
+    "source_sha": "2948d93a325b78745810e3443d0590ea101f7001",
+    "N": 10,
+    "R": "12/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1072917/1000000",
+    "lower_total": "-1072917/100000",
+    "elementary_united_atom_pauli": "-116099/6048",
+    "listed_numeric_min_per_atom": -0.5480704000000001,
+    "geometry_proof_key": "10:12/5",
+    "primary": "-1072917/1000000",
+    "independent": "-1072917/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_ccpvqz",
+    "source_sha": "90f464e1be6383dbbc6dcbe14fab578a29af0e2f",
+    "N": 10,
+    "R": "12/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1072917/1000000",
+    "lower_total": "-1072917/100000",
+    "elementary_united_atom_pauli": "-116099/6048",
+    "listed_numeric_min_per_atom": -0.5514267740000001,
+    "geometry_proof_key": "10:12/5",
+    "primary": "-1072917/1000000",
+    "independent": "-1072917/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_ccpvtz",
+    "source_sha": "b98d005cb48e48206e63049cafa40c3e5ddbc9b9",
+    "N": 10,
+    "R": "12/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1072917/1000000",
+    "lower_total": "-1072917/100000",
+    "elementary_united_atom_pauli": "-116099/6048",
+    "listed_numeric_min_per_atom": -0.5506630720000001,
+    "geometry_proof_key": "10:12/5",
+    "primary": "-1072917/1000000",
+    "independent": "-1072917/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_none",
+    "source_sha": "38334a8f5571e614486983bd951e913fdf503d60",
+    "N": 10,
+    "R": "12/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-1072917/1000000",
+    "lower_total": "-1072917/100000",
+    "elementary_united_atom_pauli": "-116099/6048",
+    "listed_numeric_min_per_atom": -0.551968,
+    "geometry_proof_key": "10:12/5",
+    "primary": "-1072917/1000000",
+    "independent": "-1072917/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.8_ccpv5z",
+    "source_sha": "748c0076896df60771f6ccc2a808aaa7755b12ea",
+    "N": 10,
+    "R": "14/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-992899/1000000",
+    "lower_total": "-992899/100000",
+    "elementary_united_atom_pauli": "-136259/7056",
+    "listed_numeric_min_per_atom": -0.53749,
+    "geometry_proof_key": "10:14/5",
+    "primary": "-992899/1000000",
+    "independent": "-992899/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.8_ccpvdz",
+    "source_sha": "d178c928fbde1c684cd91e3d6414acdfb5f82d41",
+    "N": 10,
+    "R": "14/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-992899/1000000",
+    "lower_total": "-992899/100000",
+    "elementary_united_atom_pauli": "-136259/7056",
+    "listed_numeric_min_per_atom": -0.5347971980999999,
+    "geometry_proof_key": "10:14/5",
+    "primary": "-992899/1000000",
+    "independent": "-992899/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.8_ccpvqz",
+    "source_sha": "2ad61b06f5e17817c3fbc0257edcb1afb1f59e07",
+    "N": 10,
+    "R": "14/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-992899/1000000",
+    "lower_total": "-992899/100000",
+    "elementary_united_atom_pauli": "-136259/7056",
+    "listed_numeric_min_per_atom": -0.5370990929999999,
+    "geometry_proof_key": "10:14/5",
+    "primary": "-992899/1000000",
+    "independent": "-992899/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.8_ccpvtz",
+    "source_sha": "709297938539576d15c399a92981c38340c3eecc",
+    "N": 10,
+    "R": "14/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-992899/1000000",
+    "lower_total": "-992899/100000",
+    "elementary_united_atom_pauli": "-136259/7056",
+    "listed_numeric_min_per_atom": -0.53633,
+    "geometry_proof_key": "10:14/5",
+    "primary": "-992899/1000000",
+    "independent": "-992899/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.8_none",
+    "source_sha": "c4582db5baa9ad9ede643d19d9270b6c091b8c88",
+    "N": 10,
+    "R": "14/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-992899/1000000",
+    "lower_total": "-992899/100000",
+    "elementary_united_atom_pauli": "-136259/7056",
+    "listed_numeric_min_per_atom": -0.537651,
+    "geometry_proof_key": "10:14/5",
+    "primary": "-992899/1000000",
+    "independent": "-992899/1000000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.2_ccpv5z",
+    "source_sha": "074547f955673e8789a570aa37e9bf430e34e4eb",
+    "N": 10,
+    "R": "16/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-472563/500000",
+    "lower_total": "-472563/50000",
+    "elementary_united_atom_pauli": "-156419/8064",
+    "listed_numeric_min_per_atom": -0.52525,
+    "geometry_proof_key": "10:16/5",
+    "primary": "-472563/500000",
+    "independent": "-472563/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.2_ccpvdz",
+    "source_sha": "b558b93823052c43264f08bbc8cf8a953abc2db2",
+    "N": 10,
+    "R": "16/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-472563/500000",
+    "lower_total": "-472563/50000",
+    "elementary_united_atom_pauli": "-156419/8064",
+    "listed_numeric_min_per_atom": -0.523472637,
+    "geometry_proof_key": "10:16/5",
+    "primary": "-472563/500000",
+    "independent": "-472563/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.2_ccpvqz",
+    "source_sha": "13b5687d68b6166899d8dcd019ac1d0e61fcd28a",
+    "N": 10,
+    "R": "16/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-472563/500000",
+    "lower_total": "-472563/50000",
+    "elementary_united_atom_pauli": "-156419/8064",
+    "listed_numeric_min_per_atom": -0.5254869,
+    "geometry_proof_key": "10:16/5",
+    "primary": "-472563/500000",
+    "independent": "-472563/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.2_ccpvtz",
+    "source_sha": "42f73a5bf3bc6576a8857587c4ec077ce541a29b",
+    "N": 10,
+    "R": "16/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-472563/500000",
+    "lower_total": "-472563/50000",
+    "elementary_united_atom_pauli": "-156419/8064",
+    "listed_numeric_min_per_atom": -0.5248344,
+    "geometry_proof_key": "10:16/5",
+    "primary": "-472563/500000",
+    "independent": "-472563/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.2_none",
+    "source_sha": "a36c5a4e44a64a0664c1ae048a2ac0a7c1053460",
+    "N": 10,
+    "R": "16/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-472563/500000",
+    "lower_total": "-472563/50000",
+    "elementary_united_atom_pauli": "-156419/8064",
+    "listed_numeric_min_per_atom": -0.52574,
+    "geometry_proof_key": "10:16/5",
+    "primary": "-472563/500000",
+    "independent": "-472563/500000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.6_ccpv5z",
+    "source_sha": "00a649552b6a8b2cbdb83fb0d3efd587a20c4e0c",
+    "N": 10,
+    "R": "18/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-114947/125000",
+    "lower_total": "-114947/12500",
+    "elementary_united_atom_pauli": "-176579/9072",
+    "listed_numeric_min_per_atom": -0.5158400000000001,
+    "geometry_proof_key": "10:18/5",
+    "primary": "-114947/125000",
+    "independent": "-114947/125000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.6_ccpvdz",
+    "source_sha": "0476e32ffa14c14cd0c5cf3e327555120426d64a",
+    "N": 10,
+    "R": "18/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-114947/125000",
+    "lower_total": "-114947/12500",
+    "elementary_united_atom_pauli": "-176579/9072",
+    "listed_numeric_min_per_atom": -0.51287,
+    "geometry_proof_key": "10:18/5",
+    "primary": "-114947/125000",
+    "independent": "-114947/125000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.6_ccpvqz",
+    "source_sha": "1ce893a9d2f336e7212dfe83ac9e98010d524521",
+    "N": 10,
+    "R": "18/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-114947/125000",
+    "lower_total": "-114947/12500",
+    "elementary_united_atom_pauli": "-176579/9072",
+    "listed_numeric_min_per_atom": -0.5158,
+    "geometry_proof_key": "10:18/5",
+    "primary": "-114947/125000",
+    "independent": "-114947/125000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.6_ccpvtz",
+    "source_sha": "3739aa799e50cff383ef2130711afd97396338b5",
+    "N": 10,
+    "R": "18/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-114947/125000",
+    "lower_total": "-114947/12500",
+    "elementary_united_atom_pauli": "-176579/9072",
+    "listed_numeric_min_per_atom": -0.5150699999999999,
+    "geometry_proof_key": "10:18/5",
+    "primary": "-114947/125000",
+    "independent": "-114947/125000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R3.6_none",
+    "source_sha": "53aa770dc0e4ea7b8313fc24840772427cd1fc06",
+    "N": 10,
+    "R": "18/5",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-114947/125000",
+    "lower_total": "-114947/12500",
+    "elementary_united_atom_pauli": "-176579/9072",
+    "listed_numeric_min_per_atom": -0.51612,
+    "geometry_proof_key": "10:18/5",
+    "primary": "-114947/125000",
+    "independent": "-114947/125000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R10_none",
+    "source_sha": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+    "N": 10,
+    "R": "10",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-127959/200000",
+    "lower_total": "-127959/20000",
+    "elementary_united_atom_pauli": "-499139/25200",
+    "listed_numeric_min_per_atom": -0.49998,
+    "geometry_proof_key": "10:10",
+    "primary": "-127959/200000",
+    "independent": "-127959/200000"
+  },
+  {
+    "id": "Hchain/chain_10_O_R15_none",
+    "source_sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+    "N": 10,
+    "R": "15",
+    "basis": "basis-free",
+    "spins": [
+      5,
+      5
+    ],
+    "lower_per_atom": "-595647/1000000",
+    "lower_total": "-595647/100000",
+    "elementary_united_atom_pauli": "-751139/37800",
+    "listed_numeric_min_per_atom": -0.49998899999999996,
+    "geometry_proof_key": "10:15",
+    "primary": "-595647/1000000",
+    "independent": "-595647/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1_ccpv5z",
+    "source_sha": "ce5060b0ff22d8c1caf3d70db4cdf43c7133340d",
+    "N": 30,
+    "R": "1",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1646577/1000000",
+    "lower_total": "-4939731/100000",
+    "elementary_united_atom_pauli": "-207009510314903/2329089562800",
+    "listed_numeric_min_per_atom": -0.3969058,
+    "geometry_proof_key": "30:1",
+    "primary": "-1646577/1000000",
+    "independent": "-1646577/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1_ccpvdz",
+    "source_sha": "2e9d0782c2adfd393eb481f8a9703a2734927d73",
+    "N": 30,
+    "R": "1",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1646577/1000000",
+    "lower_total": "-4939731/100000",
+    "elementary_united_atom_pauli": "-207009510314903/2329089562800",
+    "listed_numeric_min_per_atom": -0.39379333333333333,
+    "geometry_proof_key": "30:1",
+    "primary": "-1646577/1000000",
+    "independent": "-1646577/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1_ccpvqz",
+    "source_sha": "0634e2a743a8d5f8f84fea7fdb6210c83ce1e849",
+    "N": 30,
+    "R": "1",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1646577/1000000",
+    "lower_total": "-4939731/100000",
+    "elementary_united_atom_pauli": "-207009510314903/2329089562800",
+    "listed_numeric_min_per_atom": -0.421883,
+    "geometry_proof_key": "30:1",
+    "primary": "-1646577/1000000",
+    "independent": "-1646577/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1_ccpvtz",
+    "source_sha": "43b6ad3a8be80f037ff6ccb5b738e252672532fc",
+    "N": 30,
+    "R": "1",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1646577/1000000",
+    "lower_total": "-4939731/100000",
+    "elementary_united_atom_pauli": "-207009510314903/2329089562800",
+    "listed_numeric_min_per_atom": -0.4176,
+    "geometry_proof_key": "30:1",
+    "primary": "-1646577/1000000",
+    "independent": "-1646577/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1_none",
+    "source_sha": "a95bf70df864b81319e225b179ae941c8e75a2fd",
+    "N": 30,
+    "R": "1",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1646577/1000000",
+    "lower_total": "-4939731/100000",
+    "elementary_united_atom_pauli": "-207009510314903/2329089562800",
+    "listed_numeric_min_per_atom": -0.42509954389,
+    "geometry_proof_key": "30:1",
+    "primary": "-1646577/1000000",
+    "independent": "-1646577/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_ccpv5z",
+    "source_sha": "cfb598afdf1836411a1eb75f09538bbbb2c79f60",
+    "N": 30,
+    "R": "6/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-299217/200000",
+    "lower_total": "-897651/20000",
+    "elementary_united_atom_pauli": "-249806531031353/2794907475360",
+    "listed_numeric_min_per_atom": -0.4739481666666666,
+    "geometry_proof_key": "30:6/5",
+    "primary": "-299217/200000",
+    "independent": "-299217/200000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_ccpvdz",
+    "source_sha": "eb9a4d6211ca15e5e40dd06971fe7a26cf5c675f",
+    "N": 30,
+    "R": "6/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-299217/200000",
+    "lower_total": "-897651/20000",
+    "elementary_united_atom_pauli": "-249806531031353/2794907475360",
+    "listed_numeric_min_per_atom": -0.4892666666666667,
+    "geometry_proof_key": "30:6/5",
+    "primary": "-299217/200000",
+    "independent": "-299217/200000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_ccpvqz",
+    "source_sha": "aac475c872fb19bdd34029ab02839ab988052838",
+    "N": 30,
+    "R": "6/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-299217/200000",
+    "lower_total": "-897651/20000",
+    "elementary_united_atom_pauli": "-249806531031353/2794907475360",
+    "listed_numeric_min_per_atom": -0.5014299999999999,
+    "geometry_proof_key": "30:6/5",
+    "primary": "-299217/200000",
+    "independent": "-299217/200000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_ccpvtz",
+    "source_sha": "46e469ac3dc4bf28280cb0b2db59972170dea16c",
+    "N": 30,
+    "R": "6/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-299217/200000",
+    "lower_total": "-897651/20000",
+    "elementary_united_atom_pauli": "-249806531031353/2794907475360",
+    "listed_numeric_min_per_atom": -0.5003,
+    "geometry_proof_key": "30:6/5",
+    "primary": "-299217/200000",
+    "independent": "-299217/200000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_none",
+    "source_sha": "0c16ee4b82cc4a142e117f95b4f59481a145d684",
+    "N": 30,
+    "R": "6/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-299217/200000",
+    "lower_total": "-897651/20000",
+    "elementary_united_atom_pauli": "-249806531031353/2794907475360",
+    "listed_numeric_min_per_atom": -0.5017664557233333,
+    "geometry_proof_key": "30:6/5",
+    "primary": "-299217/200000",
+    "independent": "-299217/200000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpv5z",
+    "source_sha": "696192ef22625e92489aa2a17eb3f3d7a15eb233",
+    "N": 30,
+    "R": "7/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-342847/250000",
+    "lower_total": "-1028541/25000",
+    "elementary_united_atom_pauli": "-292603551747803/3260725387920",
+    "listed_numeric_min_per_atom": -0.5155844,
+    "geometry_proof_key": "30:7/5",
+    "primary": "-342847/250000",
+    "independent": "-342847/250000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvdz",
+    "source_sha": "6c1a455e3ae175849f21a43693cae2b1efe12924",
+    "N": 30,
+    "R": "7/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-342847/250000",
+    "lower_total": "-1028541/25000",
+    "elementary_united_atom_pauli": "-292603551747803/3260725387920",
+    "listed_numeric_min_per_atom": -0.5354635333333333,
+    "geometry_proof_key": "30:7/5",
+    "primary": "-342847/250000",
+    "independent": "-342847/250000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvqz",
+    "source_sha": "f9c3eca5633ee30c070bf1284abe19e1c97b8325",
+    "N": 30,
+    "R": "7/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-342847/250000",
+    "lower_total": "-1028541/25000",
+    "elementary_united_atom_pauli": "-292603551747803/3260725387920",
+    "listed_numeric_min_per_atom": -0.5425266666666667,
+    "geometry_proof_key": "30:7/5",
+    "primary": "-342847/250000",
+    "independent": "-342847/250000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvtz",
+    "source_sha": "c3a280189a16c04647861a7f3016bfdfa3cd5770",
+    "N": 30,
+    "R": "7/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-342847/250000",
+    "lower_total": "-1028541/25000",
+    "elementary_united_atom_pauli": "-292603551747803/3260725387920",
+    "listed_numeric_min_per_atom": -0.5418566666666667,
+    "geometry_proof_key": "30:7/5",
+    "primary": "-342847/250000",
+    "independent": "-342847/250000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_none",
+    "source_sha": "8c23cdff0baf19966f2c9768e90be9f084b82a00",
+    "N": 30,
+    "R": "7/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-342847/250000",
+    "lower_total": "-1028541/25000",
+    "elementary_united_atom_pauli": "-292603551747803/3260725387920",
+    "listed_numeric_min_per_atom": -0.5427565545333334,
+    "geometry_proof_key": "30:7/5",
+    "primary": "-342847/250000",
+    "independent": "-342847/250000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_ccpv5z",
+    "source_sha": "0e2c1cffbf44b57fc1c1d5ad7629b8adf7b81e51",
+    "N": 30,
+    "R": "8/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1256169/1000000",
+    "lower_total": "-3768507/100000",
+    "elementary_united_atom_pauli": "-335400572464253/3726543300480",
+    "listed_numeric_min_per_atom": -0.5337485666666667,
+    "geometry_proof_key": "30:8/5",
+    "primary": "-1256169/1000000",
+    "independent": "-1256169/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_ccpvdz",
+    "source_sha": "1b25173de890d51bd625183e058a0b46b715404e",
+    "N": 30,
+    "R": "8/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1256169/1000000",
+    "lower_total": "-3768507/100000",
+    "elementary_united_atom_pauli": "-335400572464253/3726543300480",
+    "listed_numeric_min_per_atom": -0.5544,
+    "geometry_proof_key": "30:8/5",
+    "primary": "-1256169/1000000",
+    "independent": "-1256169/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_ccpvqz",
+    "source_sha": "4cfd487fcf21d1704f5705eb678ede29a4978d5b",
+    "N": 30,
+    "R": "8/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1256169/1000000",
+    "lower_total": "-3768507/100000",
+    "elementary_united_atom_pauli": "-335400572464253/3726543300480",
+    "listed_numeric_min_per_atom": -0.5599900000000001,
+    "geometry_proof_key": "30:8/5",
+    "primary": "-1256169/1000000",
+    "independent": "-1256169/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_ccpvtz",
+    "source_sha": "6a535d5f1e861861c774303e902ba8a13bba148c",
+    "N": 30,
+    "R": "8/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1256169/1000000",
+    "lower_total": "-3768507/100000",
+    "elementary_united_atom_pauli": "-335400572464253/3726543300480",
+    "listed_numeric_min_per_atom": -0.5594233333333333,
+    "geometry_proof_key": "30:8/5",
+    "primary": "-1256169/1000000",
+    "independent": "-1256169/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_none",
+    "source_sha": "f876db9272366262f84a2bf296091bf5c7c7541b",
+    "N": 30,
+    "R": "8/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-1256169/1000000",
+    "lower_total": "-3768507/100000",
+    "elementary_united_atom_pauli": "-335400572464253/3726543300480",
+    "listed_numeric_min_per_atom": -0.5603839340633333,
+    "geometry_proof_key": "30:8/5",
+    "primary": "-1256169/1000000",
+    "independent": "-1256169/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_ccpv5z",
+    "source_sha": "6c165e07713445630c17c3d88baa965081bf7944",
+    "N": 30,
+    "R": "9/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-3659/3125",
+    "lower_total": "-21954/625",
+    "elementary_united_atom_pauli": "-378197593180703/4192361213040",
+    "listed_numeric_min_per_atom": -0.5394784,
+    "geometry_proof_key": "30:9/5",
+    "primary": "-3659/3125",
+    "independent": "-3659/3125"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_ccpvdz",
+    "source_sha": "ebc7b51a74e6ac09c86bbabd7236a21c02a0fd10",
+    "N": 30,
+    "R": "9/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-3659/3125",
+    "lower_total": "-21954/625",
+    "elementary_united_atom_pauli": "-378197593180703/4192361213040",
+    "listed_numeric_min_per_atom": -0.5616303333333333,
+    "geometry_proof_key": "30:9/5",
+    "primary": "-3659/3125",
+    "independent": "-3659/3125"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_ccpvqz",
+    "source_sha": "1c7bb143083c60fce0e3d2b74cc021b9a6d4e22b",
+    "N": 30,
+    "R": "9/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-3659/3125",
+    "lower_total": "-21954/625",
+    "elementary_united_atom_pauli": "-378197593180703/4192361213040",
+    "listed_numeric_min_per_atom": -0.5652966666666667,
+    "geometry_proof_key": "30:9/5",
+    "primary": "-3659/3125",
+    "independent": "-3659/3125"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_ccpvtz",
+    "source_sha": "1be3fbe94fae9a14b40ffeca41c0d62009cf3394",
+    "N": 30,
+    "R": "9/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-3659/3125",
+    "lower_total": "-21954/625",
+    "elementary_united_atom_pauli": "-378197593180703/4192361213040",
+    "listed_numeric_min_per_atom": -0.5645133333333334,
+    "geometry_proof_key": "30:9/5",
+    "primary": "-3659/3125",
+    "independent": "-3659/3125"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_none",
+    "source_sha": "355441220e291fae7511166b689d6fe3e8e3d8d5",
+    "N": 30,
+    "R": "9/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-3659/3125",
+    "lower_total": "-21954/625",
+    "elementary_united_atom_pauli": "-378197593180703/4192361213040",
+    "listed_numeric_min_per_atom": -0.5654976976233334,
+    "geometry_proof_key": "30:9/5",
+    "primary": "-3659/3125",
+    "independent": "-3659/3125"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpv5z",
+    "source_sha": "705477cf4a044eeb4975162f6f1468b78350c3fb",
+    "N": 30,
+    "R": "2",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-575217/500000",
+    "lower_total": "-1725651/50000",
+    "elementary_united_atom_pauli": "-420994613897153/4658179125600",
+    "listed_numeric_min_per_atom": -0.5386818000000001,
+    "geometry_proof_key": "30:2",
+    "primary": "-575217/500000",
+    "independent": "-575217/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvdz",
+    "source_sha": "90fe59a307c12bcb7a104add3fa4aeffe4d6e34b",
+    "N": 30,
+    "R": "2",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-575217/500000",
+    "lower_total": "-1725651/50000",
+    "elementary_united_atom_pauli": "-420994613897153/4658179125600",
+    "listed_numeric_min_per_atom": -0.5596133333333333,
+    "geometry_proof_key": "30:2",
+    "primary": "-575217/500000",
+    "independent": "-575217/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvqz",
+    "source_sha": "752a24f20a6cfcacf36e5087d8f5e002b2ea08c9",
+    "N": 30,
+    "R": "2",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-575217/500000",
+    "lower_total": "-1725651/50000",
+    "elementary_united_atom_pauli": "-420994613897153/4658179125600",
+    "listed_numeric_min_per_atom": -0.5637899999999999,
+    "geometry_proof_key": "30:2",
+    "primary": "-575217/500000",
+    "independent": "-575217/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvtz",
+    "source_sha": "ae11c74b255132b2f5c08caa76abce113b3cd7f4",
+    "N": 30,
+    "R": "2",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-575217/500000",
+    "lower_total": "-1725651/50000",
+    "elementary_united_atom_pauli": "-420994613897153/4658179125600",
+    "listed_numeric_min_per_atom": -0.5629466666666667,
+    "geometry_proof_key": "30:2",
+    "primary": "-575217/500000",
+    "independent": "-575217/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_none",
+    "source_sha": "cf5845d1e598f9bce63d64fcfb62f38ceb00cca3",
+    "N": 30,
+    "R": "2",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-575217/500000",
+    "lower_total": "-1725651/50000",
+    "elementary_united_atom_pauli": "-420994613897153/4658179125600",
+    "listed_numeric_min_per_atom": -0.5640293421866667,
+    "geometry_proof_key": "30:2",
+    "primary": "-575217/500000",
+    "independent": "-575217/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_ccpv5z",
+    "source_sha": "a206dd5ca85edd0bb4ad8edc6a02e3c5d749358e",
+    "N": 30,
+    "R": "12/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-534809/500000",
+    "lower_total": "-1604427/50000",
+    "elementary_united_atom_pauli": "-506588655330053/5589814950720",
+    "listed_numeric_min_per_atom": -0.5292216,
+    "geometry_proof_key": "30:12/5",
+    "primary": "-534809/500000",
+    "independent": "-534809/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_ccpvdz",
+    "source_sha": "4a7448bf3f5b00af79688becf7b1d4bf450315b2",
+    "N": 30,
+    "R": "12/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-534809/500000",
+    "lower_total": "-1604427/50000",
+    "elementary_united_atom_pauli": "-506588655330053/5589814950720",
+    "listed_numeric_min_per_atom": -0.5493136666666667,
+    "geometry_proof_key": "30:12/5",
+    "primary": "-534809/500000",
+    "independent": "-534809/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_ccpvqz",
+    "source_sha": "7976fa31d30785a32b14fcdea82d0726946377c6",
+    "N": 30,
+    "R": "12/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-534809/500000",
+    "lower_total": "-1604427/50000",
+    "elementary_united_atom_pauli": "-506588655330053/5589814950720",
+    "listed_numeric_min_per_atom": -0.5521533333333333,
+    "geometry_proof_key": "30:12/5",
+    "primary": "-534809/500000",
+    "independent": "-534809/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_ccpvtz",
+    "source_sha": "2f7ac73942a3897c472062aab332286aed63da2c",
+    "N": 30,
+    "R": "12/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-534809/500000",
+    "lower_total": "-1604427/50000",
+    "elementary_united_atom_pauli": "-506588655330053/5589814950720",
+    "listed_numeric_min_per_atom": -0.5514233333333334,
+    "geometry_proof_key": "30:12/5",
+    "primary": "-534809/500000",
+    "independent": "-534809/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_none",
+    "source_sha": "ef755702e943feeb3594b402d49570a5e0ae0763",
+    "N": 30,
+    "R": "12/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-534809/500000",
+    "lower_total": "-1604427/50000",
+    "elementary_united_atom_pauli": "-506588655330053/5589814950720",
+    "listed_numeric_min_per_atom": -0.55247895622,
+    "geometry_proof_key": "30:12/5",
+    "primary": "-534809/500000",
+    "independent": "-534809/500000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.8_ccpv5z",
+    "source_sha": "8dfe9ffea0b10b1e15ed123ae261e284f36128a6",
+    "N": 30,
+    "R": "14/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-992239/1000000",
+    "lower_total": "-2976717/100000",
+    "elementary_united_atom_pauli": "-592182696762953/6521450775840",
+    "listed_numeric_min_per_atom": -0.5183555666666667,
+    "geometry_proof_key": "30:14/5",
+    "primary": "-992239/1000000",
+    "independent": "-992239/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.8_ccpvdz",
+    "source_sha": "2e755be8bb4d97e42e9bdf3e376324c8933fd1c3",
+    "N": 30,
+    "R": "14/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-992239/1000000",
+    "lower_total": "-2976717/100000",
+    "elementary_united_atom_pauli": "-592182696762953/6521450775840",
+    "listed_numeric_min_per_atom": -0.5347213666666666,
+    "geometry_proof_key": "30:14/5",
+    "primary": "-992239/1000000",
+    "independent": "-992239/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.8_ccpvqz",
+    "source_sha": "8ff13a3d06ec950b8aaed56112e530a2ca01f445",
+    "N": 30,
+    "R": "14/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-992239/1000000",
+    "lower_total": "-2976717/100000",
+    "elementary_united_atom_pauli": "-592182696762953/6521450775840",
+    "listed_numeric_min_per_atom": -0.5378766666666667,
+    "geometry_proof_key": "30:14/5",
+    "primary": "-992239/1000000",
+    "independent": "-992239/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.8_ccpvtz",
+    "source_sha": "bf1273a40c3848a679362e81a764f38aeb4a591e",
+    "N": 30,
+    "R": "14/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-992239/1000000",
+    "lower_total": "-2976717/100000",
+    "elementary_united_atom_pauli": "-592182696762953/6521450775840",
+    "listed_numeric_min_per_atom": -0.53718,
+    "geometry_proof_key": "30:14/5",
+    "primary": "-992239/1000000",
+    "independent": "-992239/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.8_none",
+    "source_sha": "feb1e21ba5be7a82c5fa69098e811b4c7aea3b53",
+    "N": 30,
+    "R": "14/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-992239/1000000",
+    "lower_total": "-2976717/100000",
+    "elementary_united_atom_pauli": "-592182696762953/6521450775840",
+    "listed_numeric_min_per_atom": -0.5382082500866667,
+    "geometry_proof_key": "30:14/5",
+    "primary": "-992239/1000000",
+    "independent": "-992239/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.2_ccpv5z",
+    "source_sha": "52059b69304b947ee223e563cfb48bdb3de1d868",
+    "N": 30,
+    "R": "16/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-944549/1000000",
+    "lower_total": "-2833647/100000",
+    "elementary_united_atom_pauli": "-677776738195853/7453086600960",
+    "listed_numeric_min_per_atom": -0.5102735333333334,
+    "geometry_proof_key": "30:16/5",
+    "primary": "-944549/1000000",
+    "independent": "-944549/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.2_ccpvdz",
+    "source_sha": "ab33eac1bbf93f28241a4be34d2e15e48960d969",
+    "N": 30,
+    "R": "16/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-944549/1000000",
+    "lower_total": "-2833647/100000",
+    "elementary_united_atom_pauli": "-677776738195853/7453086600960",
+    "listed_numeric_min_per_atom": -0.5240882036666666,
+    "geometry_proof_key": "30:16/5",
+    "primary": "-944549/1000000",
+    "independent": "-944549/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.2_ccpvqz",
+    "source_sha": "199a0b5235b9dff0c7af812c21a5e0a2fda5c543",
+    "N": 30,
+    "R": "16/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-944549/1000000",
+    "lower_total": "-2833647/100000",
+    "elementary_united_atom_pauli": "-677776738195853/7453086600960",
+    "listed_numeric_min_per_atom": -0.5251233333333334,
+    "geometry_proof_key": "30:16/5",
+    "primary": "-944549/1000000",
+    "independent": "-944549/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.2_ccpvtz",
+    "source_sha": "a46a801fc8830d139d023ccd0ca77d942cf5324e",
+    "N": 30,
+    "R": "16/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-944549/1000000",
+    "lower_total": "-2833647/100000",
+    "elementary_united_atom_pauli": "-677776738195853/7453086600960",
+    "listed_numeric_min_per_atom": -0.5244300000000001,
+    "geometry_proof_key": "30:16/5",
+    "primary": "-944549/1000000",
+    "independent": "-944549/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.2_none",
+    "source_sha": "bfa38118606e0c79e019ff10a8d4ff766faef235",
+    "N": 30,
+    "R": "16/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-944549/1000000",
+    "lower_total": "-2833647/100000",
+    "elementary_united_atom_pauli": "-677776738195853/7453086600960",
+    "listed_numeric_min_per_atom": -0.5255525986433333,
+    "geometry_proof_key": "30:16/5",
+    "primary": "-944549/1000000",
+    "independent": "-944549/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.6_ccpv5z",
+    "source_sha": "d33c76f6b73075aa4c63459547c06b3e2f178902",
+    "N": 30,
+    "R": "18/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-919063/1000000",
+    "lower_total": "-2757189/100000",
+    "elementary_united_atom_pauli": "-763370779628753/8384722426080",
+    "listed_numeric_min_per_atom": -0.5053753333333334,
+    "geometry_proof_key": "30:18/5",
+    "primary": "-919063/1000000",
+    "independent": "-919063/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.6_ccpvdz",
+    "source_sha": "1cfb8c7237bbae8dcd8de30149ea5d057c3a1b42",
+    "N": 30,
+    "R": "18/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-919063/1000000",
+    "lower_total": "-2757189/100000",
+    "elementary_united_atom_pauli": "-763370779628753/8384722426080",
+    "listed_numeric_min_per_atom": -0.5128861666666666,
+    "geometry_proof_key": "30:18/5",
+    "primary": "-919063/1000000",
+    "independent": "-919063/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.6_ccpvqz",
+    "source_sha": "fc7c5ecd5e927e9491ba8aa5dc19a09618a02ce6",
+    "N": 30,
+    "R": "18/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-919063/1000000",
+    "lower_total": "-2757189/100000",
+    "elementary_united_atom_pauli": "-763370779628753/8384722426080",
+    "listed_numeric_min_per_atom": -0.5162413333333333,
+    "geometry_proof_key": "30:18/5",
+    "primary": "-919063/1000000",
+    "independent": "-919063/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.6_ccpvtz",
+    "source_sha": "2e52c5f505e4cd23bfc9007726a5473812c09bf8",
+    "N": 30,
+    "R": "18/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-919063/1000000",
+    "lower_total": "-2757189/100000",
+    "elementary_united_atom_pauli": "-763370779628753/8384722426080",
+    "listed_numeric_min_per_atom": -0.5154642333333334,
+    "geometry_proof_key": "30:18/5",
+    "primary": "-919063/1000000",
+    "independent": "-919063/1000000"
+  },
+  {
+    "id": "Hchain/chain_30_O_R3.6_none",
+    "source_sha": "5ecb8b5bad5b5820455c0b6251a047e5c8ba284b",
+    "N": 30,
+    "R": "18/5",
+    "basis": "basis-free",
+    "spins": [
+      15,
+      15
+    ],
+    "lower_per_atom": "-919063/1000000",
+    "lower_total": "-2757189/100000",
+    "elementary_united_atom_pauli": "-763370779628753/8384722426080",
+    "listed_numeric_min_per_atom": -0.5160106704699999,
+    "geometry_proof_key": "30:18/5",
+    "primary": "-919063/1000000",
+    "independent": "-919063/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1_ccpv5z",
+    "source_sha": "8ec495aef6448e7bb70b29530a1aa80806100985",
+    "N": 50,
+    "R": "1",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1643409/1000000",
+    "lower_total": "-1643409/20000",
+    "elementary_united_atom_pauli": "-560542137397377584488141/3099044504245996706400",
+    "listed_numeric_min_per_atom": -0.3930718,
+    "geometry_proof_key": "50:1",
+    "primary": "-1643409/1000000",
+    "independent": "-1643409/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1_ccpvdz",
+    "source_sha": "834ec98a3c038790b7accb906f68c41e7dd7d8a2",
+    "N": 50,
+    "R": "1",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1643409/1000000",
+    "lower_total": "-1643409/20000",
+    "elementary_united_atom_pauli": "-560542137397377584488141/3099044504245996706400",
+    "listed_numeric_min_per_atom": -0.38825400000000004,
+    "geometry_proof_key": "50:1",
+    "primary": "-1643409/1000000",
+    "independent": "-1643409/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1_ccpvqz",
+    "source_sha": "ba999d6e9433d60bbe53d841673003c8c3672583",
+    "N": 50,
+    "R": "1",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1643409/1000000",
+    "lower_total": "-1643409/20000",
+    "elementary_united_atom_pauli": "-560542137397377584488141/3099044504245996706400",
+    "listed_numeric_min_per_atom": -0.418261,
+    "geometry_proof_key": "50:1",
+    "primary": "-1643409/1000000",
+    "independent": "-1643409/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1_ccpvtz",
+    "source_sha": "54cd1c26d859412d005dfde77caa58d9ae33bad8",
+    "N": 50,
+    "R": "1",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1643409/1000000",
+    "lower_total": "-1643409/20000",
+    "elementary_united_atom_pauli": "-560542137397377584488141/3099044504245996706400",
+    "listed_numeric_min_per_atom": -0.41351999999999994,
+    "geometry_proof_key": "50:1",
+    "primary": "-1643409/1000000",
+    "independent": "-1643409/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1_none",
+    "source_sha": "b723b01155abcbf307920076547a1356ca947014",
+    "N": 50,
+    "R": "1",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1643409/1000000",
+    "lower_total": "-1643409/20000",
+    "elementary_united_atom_pauli": "-560542137397377584488141/3099044504245996706400",
+    "listed_numeric_min_per_atom": -0.421974244934,
+    "geometry_proof_key": "50:1",
+    "primary": "-1643409/1000000",
+    "independent": "-1643409/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_ccpv5z",
+    "source_sha": "958fde1fecabaa6881b72b0da8c29dfc8f322c6a",
+    "N": 50,
+    "R": "6/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-746793/500000",
+    "lower_total": "-746793/10000",
+    "elementary_united_atom_pauli": "-674819403491448713036641/3718853405095196047680",
+    "listed_numeric_min_per_atom": -0.47245462000000005,
+    "geometry_proof_key": "50:6/5",
+    "primary": "-746793/500000",
+    "independent": "-746793/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_ccpvdz",
+    "source_sha": "26914c0d999f16fd4b3254b0e77a231cb1fba3d6",
+    "N": 50,
+    "R": "6/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-746793/500000",
+    "lower_total": "-746793/10000",
+    "elementary_united_atom_pauli": "-674819403491448713036641/3718853405095196047680",
+    "listed_numeric_min_per_atom": -0.48637,
+    "geometry_proof_key": "50:6/5",
+    "primary": "-746793/500000",
+    "independent": "-746793/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_ccpvqz",
+    "source_sha": "a7119f137f936a8f737a9a8d7e9c5cfe37efa69c",
+    "N": 50,
+    "R": "6/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-746793/500000",
+    "lower_total": "-746793/10000",
+    "elementary_united_atom_pauli": "-674819403491448713036641/3718853405095196047680",
+    "listed_numeric_min_per_atom": -0.498878,
+    "geometry_proof_key": "50:6/5",
+    "primary": "-746793/500000",
+    "independent": "-746793/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_ccpvtz",
+    "source_sha": "2c330f58f2b247476643f9f7ee6501b8acac0e5a",
+    "N": 50,
+    "R": "6/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-746793/500000",
+    "lower_total": "-746793/10000",
+    "elementary_united_atom_pauli": "-674819403491448713036641/3718853405095196047680",
+    "listed_numeric_min_per_atom": -0.497458,
+    "geometry_proof_key": "50:6/5",
+    "primary": "-746793/500000",
+    "independent": "-746793/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_none",
+    "source_sha": "1dccab5adc02a032eca9d972b4018a1707eb23e5",
+    "N": 50,
+    "R": "6/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-746793/500000",
+    "lower_total": "-746793/10000",
+    "elementary_united_atom_pauli": "-674819403491448713036641/3718853405095196047680",
+    "listed_numeric_min_per_atom": -0.49913157403600006,
+    "geometry_proof_key": "50:6/5",
+    "primary": "-746793/500000",
+    "independent": "-746793/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpv5z",
+    "source_sha": "5cb214bc7bf0801a8d9226cb456a7b9c2ec5f2d8",
+    "N": 50,
+    "R": "7/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1370257/1000000",
+    "lower_total": "-1370257/20000",
+    "elementary_united_atom_pauli": "-789096669585519841585141/4338662305944395388960",
+    "listed_numeric_min_per_atom": -0.51426326,
+    "geometry_proof_key": "50:7/5",
+    "primary": "-1370257/1000000",
+    "independent": "-1370257/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvdz",
+    "source_sha": "643eb5749c2b9c733945a5dee212c888f3729af7",
+    "N": 50,
+    "R": "7/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1370257/1000000",
+    "lower_total": "-1370257/20000",
+    "elementary_united_atom_pauli": "-789096669585519841585141/4338662305944395388960",
+    "listed_numeric_min_per_atom": -0.53429158,
+    "geometry_proof_key": "50:7/5",
+    "primary": "-1370257/1000000",
+    "independent": "-1370257/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvqz",
+    "source_sha": "6be6b973d0155f84de68e02b84ce6b73124abd45",
+    "N": 50,
+    "R": "7/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1370257/1000000",
+    "lower_total": "-1370257/20000",
+    "elementary_united_atom_pauli": "-789096669585519841585141/4338662305944395388960",
+    "listed_numeric_min_per_atom": -0.5411192,
+    "geometry_proof_key": "50:7/5",
+    "primary": "-1370257/1000000",
+    "independent": "-1370257/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvtz",
+    "source_sha": "7de6d2762433f829a33cceacdd4b53b2916c55dd",
+    "N": 50,
+    "R": "7/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1370257/1000000",
+    "lower_total": "-1370257/20000",
+    "elementary_united_atom_pauli": "-789096669585519841585141/4338662305944395388960",
+    "listed_numeric_min_per_atom": -0.5406340000000001,
+    "geometry_proof_key": "50:7/5",
+    "primary": "-1370257/1000000",
+    "independent": "-1370257/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_none",
+    "source_sha": "44a49a3118652df96415f672878f54ce02dd0f1c",
+    "N": 50,
+    "R": "7/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1370257/1000000",
+    "lower_total": "-1370257/20000",
+    "elementary_united_atom_pauli": "-789096669585519841585141/4338662305944395388960",
+    "listed_numeric_min_per_atom": -0.541526240288,
+    "geometry_proof_key": "50:7/5",
+    "primary": "-1370257/1000000",
+    "independent": "-1370257/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_ccpv5z",
+    "source_sha": "68ffa7af436ebd37ade37f06887f23021d958b35",
+    "N": 50,
+    "R": "8/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1255179/1000000",
+    "lower_total": "-1255179/20000",
+    "elementary_united_atom_pauli": "-903373935679590970133641/4958471206793594730240",
+    "listed_numeric_min_per_atom": -0.53324964,
+    "geometry_proof_key": "50:8/5",
+    "primary": "-1255179/1000000",
+    "independent": "-1255179/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_ccpvdz",
+    "source_sha": "fb66119f0d5283cea79ba1735a4f9cb6f79f200e",
+    "N": 50,
+    "R": "8/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1255179/1000000",
+    "lower_total": "-1255179/20000",
+    "elementary_united_atom_pauli": "-903373935679590970133641/4958471206793594730240",
+    "listed_numeric_min_per_atom": -0.5548843,
+    "geometry_proof_key": "50:8/5",
+    "primary": "-1255179/1000000",
+    "independent": "-1255179/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_ccpvqz",
+    "source_sha": "d74f9b7bef4162711ed290ef3e86b1738370b780",
+    "N": 50,
+    "R": "8/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1255179/1000000",
+    "lower_total": "-1255179/20000",
+    "elementary_united_atom_pauli": "-903373935679590970133641/4958471206793594730240",
+    "listed_numeric_min_per_atom": -0.5594386,
+    "geometry_proof_key": "50:8/5",
+    "primary": "-1255179/1000000",
+    "independent": "-1255179/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_ccpvtz",
+    "source_sha": "c9f17da130de6367dcbeb8e93c1e3da11f6dffae",
+    "N": 50,
+    "R": "8/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1255179/1000000",
+    "lower_total": "-1255179/20000",
+    "elementary_united_atom_pauli": "-903373935679590970133641/4958471206793594730240",
+    "listed_numeric_min_per_atom": -0.5589459999999999,
+    "geometry_proof_key": "50:8/5",
+    "primary": "-1255179/1000000",
+    "independent": "-1255179/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_none",
+    "source_sha": "94f0ea42e8c89a7c6122b01f780f5b1f77af8cf1",
+    "N": 50,
+    "R": "8/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1255179/1000000",
+    "lower_total": "-1255179/20000",
+    "elementary_united_atom_pauli": "-903373935679590970133641/4958471206793594730240",
+    "listed_numeric_min_per_atom": -0.55992188098,
+    "geometry_proof_key": "50:8/5",
+    "primary": "-1255179/1000000",
+    "independent": "-1255179/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_ccpv5z",
+    "source_sha": "afce411dfb5fe2c9538f8b220a089556c5f930c4",
+    "N": 50,
+    "R": "9/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1170001/1000000",
+    "lower_total": "-1170001/20000",
+    "elementary_united_atom_pauli": "-1017651201773662098682141/5578280107642794071520",
+    "listed_numeric_min_per_atom": -0.53937992,
+    "geometry_proof_key": "50:9/5",
+    "primary": "-1170001/1000000",
+    "independent": "-1170001/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_ccpvdz",
+    "source_sha": "6fadc811e407694a74cc8a514bbebe2d5c08d6cb",
+    "N": 50,
+    "R": "9/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1170001/1000000",
+    "lower_total": "-1170001/20000",
+    "elementary_united_atom_pauli": "-1017651201773662098682141/5578280107642794071520",
+    "listed_numeric_min_per_atom": -0.56156344,
+    "geometry_proof_key": "50:9/5",
+    "primary": "-1170001/1000000",
+    "independent": "-1170001/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_ccpvqz",
+    "source_sha": "5a5e13652233e4602c1bfb78e9aa60e779c48cf9",
+    "N": 50,
+    "R": "9/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1170001/1000000",
+    "lower_total": "-1170001/20000",
+    "elementary_united_atom_pauli": "-1017651201773662098682141/5578280107642794071520",
+    "listed_numeric_min_per_atom": -0.565154,
+    "geometry_proof_key": "50:9/5",
+    "primary": "-1170001/1000000",
+    "independent": "-1170001/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_ccpvtz",
+    "source_sha": "a1d1cf903dc8645380a8bf27e872da06d8c93c3a",
+    "N": 50,
+    "R": "9/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1170001/1000000",
+    "lower_total": "-1170001/20000",
+    "elementary_united_atom_pauli": "-1017651201773662098682141/5578280107642794071520",
+    "listed_numeric_min_per_atom": -0.564512,
+    "geometry_proof_key": "50:9/5",
+    "primary": "-1170001/1000000",
+    "independent": "-1170001/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_none",
+    "source_sha": "e3f5509e9df8fd903766fd26ee18d2fdceab736f",
+    "N": 50,
+    "R": "9/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1170001/1000000",
+    "lower_total": "-1170001/20000",
+    "elementary_united_atom_pauli": "-1017651201773662098682141/5578280107642794071520",
+    "listed_numeric_min_per_atom": -0.565429987386,
+    "geometry_proof_key": "50:9/5",
+    "primary": "-1170001/1000000",
+    "independent": "-1170001/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpv5z",
+    "source_sha": "5c172f5362c685bbc11aa7cedcc805fee12d336b",
+    "N": 50,
+    "R": "2",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1149643/1000000",
+    "lower_total": "-1149643/20000",
+    "elementary_united_atom_pauli": "-1131928467867733227230641/6198089008491993412800",
+    "listed_numeric_min_per_atom": -0.5387831,
+    "geometry_proof_key": "50:2",
+    "primary": "-1149643/1000000",
+    "independent": "-1149643/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvdz",
+    "source_sha": "84aec1cfad8fdbe2b1ca81a9656937f474e9d9e2",
+    "N": 50,
+    "R": "2",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1149643/1000000",
+    "lower_total": "-1149643/20000",
+    "elementary_united_atom_pauli": "-1131928467867733227230641/6198089008491993412800",
+    "listed_numeric_min_per_atom": -0.56078898,
+    "geometry_proof_key": "50:2",
+    "primary": "-1149643/1000000",
+    "independent": "-1149643/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvqz",
+    "source_sha": "55f82b6a04f870981b334e78e27b0a3df054c26b",
+    "N": 50,
+    "R": "2",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1149643/1000000",
+    "lower_total": "-1149643/20000",
+    "elementary_united_atom_pauli": "-1131928467867733227230641/6198089008491993412800",
+    "listed_numeric_min_per_atom": -0.563804,
+    "geometry_proof_key": "50:2",
+    "primary": "-1149643/1000000",
+    "independent": "-1149643/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvtz",
+    "source_sha": "d21e61dfe6d42ed5b07f45a42c6ff336a3cc5e49",
+    "N": 50,
+    "R": "2",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1149643/1000000",
+    "lower_total": "-1149643/20000",
+    "elementary_united_atom_pauli": "-1131928467867733227230641/6198089008491993412800",
+    "listed_numeric_min_per_atom": -0.563162,
+    "geometry_proof_key": "50:2",
+    "primary": "-1149643/1000000",
+    "independent": "-1149643/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_none",
+    "source_sha": "0b33a843d643b1e7a1ed4640806ededb7f2a257d",
+    "N": 50,
+    "R": "2",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-1149643/1000000",
+    "lower_total": "-1149643/20000",
+    "elementary_united_atom_pauli": "-1131928467867733227230641/6198089008491993412800",
+    "listed_numeric_min_per_atom": -0.5640932725,
+    "geometry_proof_key": "50:2",
+    "primary": "-1149643/1000000",
+    "independent": "-1149643/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_ccpv5z",
+    "source_sha": "5f52d1a2eaf2f00f9ccb7082c7f549ab73659fcb",
+    "N": 50,
+    "R": "12/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-534479/500000",
+    "lower_total": "-534479/10000",
+    "elementary_united_atom_pauli": "-1360483000055875484327641/7437706810190392095360",
+    "listed_numeric_min_per_atom": -0.52944288,
+    "geometry_proof_key": "50:12/5",
+    "primary": "-534479/500000",
+    "independent": "-534479/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_ccpvdz",
+    "source_sha": "0acfe5b97b627263ed65cef435626b57e4ce3b88",
+    "N": 50,
+    "R": "12/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-534479/500000",
+    "lower_total": "-534479/10000",
+    "elementary_united_atom_pauli": "-1360483000055875484327641/7437706810190392095360",
+    "listed_numeric_min_per_atom": -0.54956598,
+    "geometry_proof_key": "50:12/5",
+    "primary": "-534479/500000",
+    "independent": "-534479/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_ccpvqz",
+    "source_sha": "4d5c9d51c2e0cd46c6440b555a7bfd4e1207cd33",
+    "N": 50,
+    "R": "12/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-534479/500000",
+    "lower_total": "-534479/10000",
+    "elementary_united_atom_pauli": "-1360483000055875484327641/7437706810190392095360",
+    "listed_numeric_min_per_atom": -0.5518596,
+    "geometry_proof_key": "50:12/5",
+    "primary": "-534479/500000",
+    "independent": "-534479/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_ccpvtz",
+    "source_sha": "8c02ec7f0b9c7e9b9ab5483bc3ab592b03eb0dbf",
+    "N": 50,
+    "R": "12/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-534479/500000",
+    "lower_total": "-534479/10000",
+    "elementary_united_atom_pauli": "-1360483000055875484327641/7437706810190392095360",
+    "listed_numeric_min_per_atom": -0.551452,
+    "geometry_proof_key": "50:12/5",
+    "primary": "-534479/500000",
+    "independent": "-534479/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_none",
+    "source_sha": "2e4db35048da45809632e97397a2583f9b47d7d1",
+    "N": 50,
+    "R": "12/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-534479/500000",
+    "lower_total": "-534479/10000",
+    "elementary_united_atom_pauli": "-1360483000055875484327641/7437706810190392095360",
+    "listed_numeric_min_per_atom": -0.5526151499,
+    "geometry_proof_key": "50:12/5",
+    "primary": "-534479/500000",
+    "independent": "-534479/500000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_ccpv5z",
+    "source_sha": "dc552be3df8ab76b2373c3cb38bc08903a4c7d15",
+    "N": 50,
+    "R": "14/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-992107/1000000",
+    "lower_total": "-992107/20000",
+    "elementary_united_atom_pauli": "-1589037532244017741424641/8677324611888790777920",
+    "listed_numeric_min_per_atom": -0.51854404,
+    "geometry_proof_key": "50:14/5",
+    "primary": "-992107/1000000",
+    "independent": "-992107/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_ccpvdz",
+    "source_sha": "6c28d5d155a26046349b6a066988d3b442d85534",
+    "N": 50,
+    "R": "14/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-992107/1000000",
+    "lower_total": "-992107/20000",
+    "elementary_united_atom_pauli": "-1589037532244017741424641/8677324611888790777920",
+    "listed_numeric_min_per_atom": -0.53520794,
+    "geometry_proof_key": "50:14/5",
+    "primary": "-992107/1000000",
+    "independent": "-992107/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_ccpvqz",
+    "source_sha": "77b9a82657dc22d004c997bfdbacfc4ae16af33f",
+    "N": 50,
+    "R": "14/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-992107/1000000",
+    "lower_total": "-992107/20000",
+    "elementary_united_atom_pauli": "-1589037532244017741424641/8677324611888790777920",
+    "listed_numeric_min_per_atom": -0.5379780000000001,
+    "geometry_proof_key": "50:14/5",
+    "primary": "-992107/1000000",
+    "independent": "-992107/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_ccpvtz",
+    "source_sha": "2c6904ba6f2db9fbc801f556ce6dce6785f1eb6e",
+    "N": 50,
+    "R": "14/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-992107/1000000",
+    "lower_total": "-992107/20000",
+    "elementary_united_atom_pauli": "-1589037532244017741424641/8677324611888790777920",
+    "listed_numeric_min_per_atom": -0.53742,
+    "geometry_proof_key": "50:14/5",
+    "primary": "-992107/1000000",
+    "independent": "-992107/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_none",
+    "source_sha": "0f0bc31fde26471892c2834158cca7132bcef32f",
+    "N": 50,
+    "R": "14/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-992107/1000000",
+    "lower_total": "-992107/20000",
+    "elementary_united_atom_pauli": "-1589037532244017741424641/8677324611888790777920",
+    "listed_numeric_min_per_atom": -0.538339102262,
+    "geometry_proof_key": "50:14/5",
+    "primary": "-992107/1000000",
+    "independent": "-992107/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_ccpv5z",
+    "source_sha": "9f483004645aa589f515ec6d077dc123aa2c0383",
+    "N": 50,
+    "R": "16/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-944433/1000000",
+    "lower_total": "-944433/20000",
+    "elementary_united_atom_pauli": "-1817592064432159998521641/9916942413587189460480",
+    "listed_numeric_min_per_atom": -0.51039614,
+    "geometry_proof_key": "50:16/5",
+    "primary": "-944433/1000000",
+    "independent": "-944433/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_ccpvdz",
+    "source_sha": "fc1405079c174833ca4ce6a2edc4bc956be3f5c6",
+    "N": 50,
+    "R": "16/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-944433/1000000",
+    "lower_total": "-944433/20000",
+    "elementary_united_atom_pauli": "-1817592064432159998521641/9916942413587189460480",
+    "listed_numeric_min_per_atom": -0.5226823,
+    "geometry_proof_key": "50:16/5",
+    "primary": "-944433/1000000",
+    "independent": "-944433/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_ccpvqz",
+    "source_sha": "82f4350aa98538c1ceb1dd62215a7a656c5077a3",
+    "N": 50,
+    "R": "16/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-944433/1000000",
+    "lower_total": "-944433/20000",
+    "elementary_united_atom_pauli": "-1817592064432159998521641/9916942413587189460480",
+    "listed_numeric_min_per_atom": -0.51035146,
+    "geometry_proof_key": "50:16/5",
+    "primary": "-944433/1000000",
+    "independent": "-944433/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_ccpvtz",
+    "source_sha": "3cc57222e313eff53d4975e40719d24c4812cb7d",
+    "N": 50,
+    "R": "16/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-944433/1000000",
+    "lower_total": "-944433/20000",
+    "elementary_united_atom_pauli": "-1817592064432159998521641/9916942413587189460480",
+    "listed_numeric_min_per_atom": -0.524502,
+    "geometry_proof_key": "50:16/5",
+    "primary": "-944433/1000000",
+    "independent": "-944433/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_none",
+    "source_sha": "446f40c9b69704f09bc33bc3c4917a8a6897c6ec",
+    "N": 50,
+    "R": "16/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-944433/1000000",
+    "lower_total": "-944433/20000",
+    "elementary_united_atom_pauli": "-1817592064432159998521641/9916942413587189460480",
+    "listed_numeric_min_per_atom": -0.5257020477759999,
+    "geometry_proof_key": "50:16/5",
+    "primary": "-944433/1000000",
+    "independent": "-944433/1000000"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_ccpv5z",
+    "source_sha": "f9a43b7056aea2b24517e2822f5dd8da645a39dc",
+    "N": 50,
+    "R": "18/5",
+    "basis": "cc-pV5Z",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-11487/12500",
+    "lower_total": "-11487/250",
+    "elementary_united_atom_pauli": "-2046146596620302255618641/11156560215285588143040",
+    "listed_numeric_min_per_atom": -0.5054445599999999,
+    "geometry_proof_key": "50:18/5",
+    "primary": "-11487/12500",
+    "independent": "-11487/12500"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_ccpvdz",
+    "source_sha": "4bd102423c1054f33ff27a560e3901d0ac317035",
+    "N": 50,
+    "R": "18/5",
+    "basis": "cc-pVDZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-11487/12500",
+    "lower_total": "-11487/250",
+    "elementary_united_atom_pauli": "-2046146596620302255618641/11156560215285588143040",
+    "listed_numeric_min_per_atom": -0.51348328,
+    "geometry_proof_key": "50:18/5",
+    "primary": "-11487/12500",
+    "independent": "-11487/12500"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_ccpvqz",
+    "source_sha": "8273aa7179988d7bcbf372f6925dfa25d652a0f5",
+    "N": 50,
+    "R": "18/5",
+    "basis": "cc-pVQZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-11487/12500",
+    "lower_total": "-11487/250",
+    "elementary_united_atom_pauli": "-2046146596620302255618641/11156560215285588143040",
+    "listed_numeric_min_per_atom": -0.50539806,
+    "geometry_proof_key": "50:18/5",
+    "primary": "-11487/12500",
+    "independent": "-11487/12500"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_ccpvtz",
+    "source_sha": "03010cffe393288442eec9127c69655084662f1c",
+    "N": 50,
+    "R": "18/5",
+    "basis": "cc-pVTZ",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-11487/12500",
+    "lower_total": "-11487/250",
+    "elementary_united_atom_pauli": "-2046146596620302255618641/11156560215285588143040",
+    "listed_numeric_min_per_atom": -0.5156009,
+    "geometry_proof_key": "50:18/5",
+    "primary": "-11487/12500",
+    "independent": "-11487/12500"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_none",
+    "source_sha": "939f0973fa71f49d187e26549188f71f32ef82b3",
+    "N": 50,
+    "R": "18/5",
+    "basis": "basis-free",
+    "spins": [
+      25,
+      25
+    ],
+    "lower_per_atom": "-11487/12500",
+    "lower_total": "-11487/250",
+    "elementary_united_atom_pauli": "-2046146596620302255618641/11156560215285588143040",
+    "listed_numeric_min_per_atom": -0.5161642471119999,
+    "geometry_proof_key": "50:18/5",
+    "primary": "-11487/12500",
+    "independent": "-11487/12500"
+  },
+  {
+    "id": "Hchain/chain_82_O_R1_none",
+    "source_sha": "a1a829481bf8aa6ca5e6683118a8081dc8ec067f",
+    "N": 82,
+    "R": "1",
+    "basis": "basis-free",
+    "spins": [
+      41,
+      41
+    ],
+    "lower_per_atom": "-1640761/1000000",
+    "lower_total": "-67271201/500000",
+    "elementary_united_atom_pauli": "-3185211198488132809417560144998467163/8845597978580177157715301537899200",
+    "listed_numeric_min_per_atom": -0.4201754574743902,
+    "geometry_proof_key": "82:1",
+    "primary": "-1640761/1000000",
+    "independent": "-1640761/1000000"
+  },
+  {
+    "id": "Hchain/chain_82_O_R1.2_none",
+    "source_sha": "de5ac3f48f15666ee106096aeb7393250777e2e0",
+    "N": 82,
+    "R": "6/5",
+    "basis": "basis-free",
+    "spins": [
+      41,
+      41
+    ],
+    "lower_per_atom": "-1492123/1000000",
+    "lower_total": "-61177043/500000",
+    "elementary_united_atom_pauli": "-19146561304482134946668787708910676551/53073587871481062946291809227395200",
+    "listed_numeric_min_per_atom": -0.4989647235329268,
+    "geometry_proof_key": "82:6/5",
+    "primary": "-1492123/1000000",
+    "independent": "-1492123/1000000"
+  },
+  {
+    "id": "Hchain/chain_102_O_R1_none",
+    "source_sha": "d08bd101ab26bb734f6b87a3f83107e5d01cc760",
+    "N": 102,
+    "R": "1",
+    "basis": "basis-free",
+    "spins": [
+      51,
+      51
+    ],
+    "lower_per_atom": "-1639949/1000000",
+    "lower_total": "-83637399/500000",
+    "elementary_united_atom_pauli": "-3446749783258893164322248747612077386867534749/7041757898200960193617914702466542659236800",
+    "listed_numeric_min_per_atom": -0.41966760179901963,
+    "geometry_proof_key": "102:1",
+    "primary": "-1639949/1000000",
+    "independent": "-1639949/1000000"
+  },
+  {
+    "id": "Hchain/chain_102_O_R1.2_none",
+    "source_sha": "4e262a5cedd966e4f24bc3c8925d9a015f6a4a83",
+    "N": 102,
+    "R": "6/5",
+    "basis": "basis-free",
+    "spins": [
+      51,
+      51
+    ],
+    "lower_per_atom": "-59667/40000",
+    "lower_total": "-3043017/20000",
+    "elementary_united_atom_pauli": "-20710123955478315849996535868374069714349697169/42250547389205761161707488214799255955420800",
+    "listed_numeric_min_per_atom": -0.49843631405196076,
+    "geometry_proof_key": "102:6/5",
+    "primary": "-59667/40000",
+    "independent": "-59667/40000"
+  },
+  {
+    "id": "Hchain/chain_102_O_R1.8_none",
+    "source_sha": "17422993349fd72a141b0217d6d6b8b7c6d95eb0",
+    "N": 102,
+    "R": "9/5",
+    "basis": "basis-free",
+    "spins": [
+      51,
+      51
+    ],
+    "lower_per_atom": "-73083/62500",
+    "lower_total": "-3727233/31250",
+    "elementary_united_atom_pauli": "-31139249073029865935152412259315118054385767441/63375821083808641742561232322198883933131200",
+    "listed_numeric_min_per_atom": -0.5653771205637255,
+    "geometry_proof_key": "102:9/5",
+    "primary": "-73083/62500",
+    "independent": "-73083/62500"
+  }
+]
