@@ -1,0 +1,11 @@
+{
+ "t": 0.43,
+ "m": -62.5257,
+ "q": 57.0221,
+ "s": 0.034,
+ "w": 1.1869,
+ "k": 8.0925,
+ "forecast": -0.4928650988373233,
+ "forecast_se": 0.00013970971321486966,
+ "note": "t and s from the tables of 3,200 samples; q = 1.5 median R, m and w the mean E and median W of the plain sum, k = 4 median deviations of W"
+}
