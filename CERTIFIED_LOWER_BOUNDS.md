@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1177 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1184 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3822,3 +3822,30 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_50_O_R1.8_ccpvdz | -771877/1000000 Ha | -771877/20000 | HC-GAUSSIAN-ROWWISE | ready, interval certificate independently checked |
 
 | Hchain/chain_30_O_R1.2_ccpvdz | -78491/100000 Ha | -235473/10000 | HC-GAUSSIAN-ROWWISE | ready, directed interval and independent numeric check ([dense30](research/certified-hchain-gaussian-range/dense30_registered.json)) |
+
+### HC-RECT-CONTINUUM: H4 square and rectangular molecules
+
+[Proof and independent norm-bound replay](https://github.com/jjoshua2/open-problems/tree/f913303c29b46eb644f9411ceaaac257bbd1c51e/research/certified-h4-continuum). Three-dimensional continuum electrons, fixed all-electron four-proton geometries. Seven new finite instances; all improve elementary united-atom Pauli floor, not a best-known claim. Geometry and source SHA pinned.
+
+| Instance | Certified lower/electron | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hsheet/square_4_O_R1_none | -2977829/1000000 Ha | -2977829/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+| Hsheet/square_4_O_R2.4_none | -1413673/1000000 Ha | -1413673/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+| Hsheet/square_4_O_R4_none | -887979/1000000 Ha | -887979/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+| Molecule/H4-g1cc6f1_q0_s0_none | -1371877/1000000 Ha | -1371877/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+| Molecule/H4-g4d1d07_q0_s0_none | -1249339/1000000 Ha | -1249339/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+| Molecule/H4-g83eb24_q0_s0_none | -1458269/1000000 Ha | -1458269/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+| Molecule/H4-gb0bf6c_q0_s0_none | -1574013/1000000 Ha | -1574013/250000 | HC-RECT-CONTINUUM | ready, independent interval enclosure |
+
+### HC-GAUSSIAN-ROWWISE: six additional H30/H50 density transfers
+
+[Proof and interval pairs](https://github.com/jjoshua2/open-problems/blob/f913303c29b46eb644f9411ceaaac257bbd1c51e/research/certified-hchain-gaussian-range/transfer_batch.json). Finite spherical Gaussian basis only.
+
+| Instance | Certified lower/site | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_30_O_R1.6_ccpvdz | -781779/1000000 Ha | -2345337/100000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
+| Hchain/chain_30_O_R2.4_ccpvdz | -143071/200000 Ha | -429213/20000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
+| Hchain/chain_30_O_R3.6_ccpvdz | -310847/500000 Ha | -932541/50000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
+| Hchain/chain_50_O_R1.6_ccpvdz | -782683/1000000 Ha | -782683/20000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
+| Hchain/chain_50_O_R2.4_ccpvdz | -35801/50000 Ha | -35801/1000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
+| Hchain/chain_50_O_R3.6_ccpvdz | -62227/100000 Ha | -62227/2000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
