@@ -141,10 +141,11 @@ class Engine:
 
 class SpinZero:
     """psi0 = (1 - c S^2) psi of a state with N_up = N_dn from the compiled engine of psi: sum_k a_k psi(P_k x), P_0 = 1, the others exchange an up with a down electron. H commutes with them, so with
-    p_k = a_k psi(P_k x) / psi0(x): E_L[psi0] = sum_k p_k E_L[psi](P_k x) and grad ln|psi0| = sum_k p_k (grad ln|psi|)(P_k x), places changed back"""
+    p_k = a_k psi(P_k x) / psi0(x): E_L[psi0] = sum_k p_k E_L[psi](P_k x) and grad ln|psi0| = sum_k p_k (grad ln|psi|)(P_k x), places changed back.
+    exact: an engine in double precision for the energies, if E has single precision: an exchange can put two electrons of equal spin close together, where single precision fails"""
 
-    def __init__(s, E, c, bunch=64):
-        s.E, s.bunch, s.n, s.nup = E, bunch, E.c.n, E.c.nup
+    def __init__(s, E, c, bunch=64, exact=None):
+        s.E, s.exact, s.bunch, s.n, s.nup = E, exact or E, bunch, E.c.n, E.c.nup
         assert 2 * s.nup == s.n
         i, j = [v.ravel() for v in np.meshgrid(np.arange(s.nup), np.arange(s.nup, s.n), indexing='ij')]
         k = 1 + np.arange(len(i))
@@ -171,9 +172,9 @@ class SpinZero:
         for i in range(0, len(x), s.bunch):
             y = s.places(x[i : i + s.bunch])
             m = len(y) // len(s.a)
-            l, sg, g = s.E.run(p, y, 1)[:3]
+            l, sg, g = s.exact.run(p, y, 1)[:3]
             l, sg, q = s.shares(l, sg)
-            e = s.E.energy(p, y)
+            e = s.exact.energy(p, y)
             g = np.take_along_axis(g.reshape(m, len(s.a), s.n, 2), np.broadcast_to(s.order[None, :, :, None], (m, len(s.a), s.n, 2)), 2)  # an exchange is its own inverse
             g = np.einsum('wk,wkia->wia', q, g)
             e0 = (q * (v := e[0].reshape(m, -1))).sum(1)

@@ -19,6 +19,7 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 - **Waves of the spin density** (`cs`, `bs`): for every shell of waves a weight for charge times spin and one for spin times spin, next to the charge times charge weights `c` and `b`, in U and in the first move. Empty by default.
 - **Lifts.** Liquids with both spins: pairs of electrons of opposite spin are lifted from occupied to empty waves, with an amplitude that is one law of the lift energy and of the momentum they exchange (12 numbers, `cq`). The law holds in every cell shape. It is the 3D form of the term in `qmbl-heg2d-pair-motion`.
 - **Second order** (`P2`, `far`; for liquids, off unless a state has them): the backflow that exp(-tau H) makes is random, so on top of the mean shift of each electron there is the joint motion of two (`W`, a term with two derivatives of the determinant in the same bracket as the lifts) and one electron twice (`S`, a factor exp(-(q.S.q - mean)/2) on every wave q). 12 numbers for each kind of pair. `train/second.py` puts them into a trained state, with start numbers for its density.
+- **Pure total spin** (`pure`; for liquids with N_up = N_dn). The Hamiltonian commutes with the total spin, so the ground state of a closed shell has total spin 0. A state with one set of functions for equal and another for opposite spins is not of that kind: at 26 electrons in 2D, rs 10, our best trained state has <S^2> = 0.59, and its part of total spin 0 alone lies 15 lower. With `pure` the total spin is 0 to machine precision, at any size and for the price of the ordinary state: all functions are blind to the spin, electrons of equal spin get the same lifts as those of opposite spins, minus exchange, and `P2` acts on all pairs alike. Forces that depend on the spin are allowed if they contain the exchange of places: `tp`, the sum over pairs of B(r)(1 - P)/2, with P the exchange of the two electrons in the determinants, acts on pairs of total spin 1 only. Its first two functions are contact terms, so both cusps are right. `train/pure.py` makes such a state from an ordinary one, `equal` puts the lifts of equal spins alone (and `tp`) into a state with two kinds of partners. Both are off unless a state has them.
 - **Liquid.** Single plane waves. A crystal can also have waves for electrons beyond the number of its sites (57 electrons in the square cell: 56 sites and one wave).
 - **Ramp.** `ramp`: random starts have to become crystals within the 2,000 moves of the official burn-in. The exact state has a flat local energy also on the way from disorder to order, and there its logarithm climbs steeply with the order; a state trained at rest knows nothing about it, its local energy is 50 to 100 uHa per electron too high there and the drive towards order too weak. U gets -A n (1 - Q/b)^3 for Q < b, with Q the strength of the lattice's waves at the last coordinates and b near the 4% point of Q at rest. At 64 electrons, rs 80, A 0.31, b 0.55 the chains are about 700 moves ahead and the energy at rest changes by less than 0.03 uHa per electron.
 
@@ -36,6 +37,21 @@ The value in 2D is from our own sampler, not yet from a full run of the verifier
 
 Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --fresh`): the pair function for which the energy of exp(U) times free electrons is lowest in the hypernetted-chain sums, for any density, spin and dimension. At short distance it obeys the Schroedinger equation of two electrons in the field of the others, for equal spins that of their relative motion with l = 1; long waves have the zero-point motion of the plasma. 54 electrons in 3D at rs 15 start at -39916 ± 27 with no fitted number and no moves (random-phase approximation: -39779 ± 36, with twice the spread); five steps of training on 86 numbers bring -40262 ± 14 (listed: -40175.0). A liquid can also start from a crystal's numbers, with the short distances from theory, because electrons of a crystal never come closer than about 0.9. Near rs 80 that works (130 electrons: -9428 with no training), at rs 50 it is far worse than the theory start (54 electrons: median -14215 against -14341, with 14 times the spread).
 
+## Total spin and contact: trials at 26 electrons, 2D, rs 10
+
+Each state was trained for a few minutes on four CPU cores; energies are means of all samples with nothing cut off. For comparison: our best state of this cell, trained for hours with 3,262 numbers (`qmbl-heg2d-pair-motion`), has -85738, its part of total spin 0 -85753.
+
+| State | Numbers | Energy | <S^2> |
+|---|---:|---:|---:|
+| two kinds of partners, trained with a window of 10 median deviations | 1,924 | -85647 ± 13 | |
+| pure, without `tp`, same training | 556 | -85629 ± 12 | 0 |
+| pure with `tp`, window 50 | 567 | -85690 ± 9 | 0 |
+| two kinds, window 50 | 1,924 | -85688 ± 8 | 0.58 ± 0.24 |
+| two kinds with `equal` and `tp`, window 50 | 1,935 | -85714 ± 10 | 0.27 ± 0.06 |
+
+- **Trap.** `train.py` limits local energies to a window around the median. With a narrow window the training does not see what it does to pairs closer than about 0.35 rs, and it spoiled them: at 0.2 rs the local energy went from 2,100 to 22,800 below the median, while the printed energy improved. `--window 50 --push -1` cures it, `train/contact.py` tests for it. States trained with `newton.py` of the pair-motion folder are sound down to 0.2 rs.
+- Not worth it: spin forces that also move the electrons, that act on two electrons jointly or change with the density around the pair (linear forecast 2 each); a fit of the pure form to the logarithm of the projected best state (signs agree at 99.7% of the samples, but the energy is worse than after a few steps of training); functions closer than 0.7 rs in all neighbour sums (`train/finer.py`, 1,026 numbers): no gain in nine steps.
+
 ## Files
 
 | File | What it does |
@@ -43,10 +59,10 @@ Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --
 | `state.py` | the state for the verifier (JAX) |
 | `states/` | trained weights, one folder for each instance |
 | `train/engine.cpp`, `engine.py` | the same function compiled: many walkers at once, derivatives, moves, local energies |
-| `train/test_engine.py` | engine against automatic differentiation in seventeen cases |
+| `train/test_engine.py` | engine against automatic differentiation in twenty-one cases |
 | `train/start.py`, `theory.py`, `crystal.py` | start from the vibrations of the lattice |
 | `train/parquet.py` | the best pair function of a liquid from theory alone |
-| `train/train.py` | training: steps scaled by the measured curvature of the energy. `--hold` keeps numbers that only rare places feel from running away, `--push` gives walkers in false pockets (energies far too low) a high energy, `--stat` hands the measured curvature on to the next run |
+| `train/train.py` | training: steps scaled by the measured curvature of the energy. `--hold` keeps numbers that only rare places feel from running away, `--push` gives walkers in false pockets (energies far too low) a high energy, `--stat` hands the measured curvature on to the next run, `--window` sets how far from the median an energy counts, `--guide` samples more densely near the zeros of psi and weights back, `--fast` adds the curvature of a short move |
 | `train/shrink.py` | repairs a state whose numbers have run away |
 | `train/carry.py` | a trained state as the start for another size, density or spin, a liquid from a crystal too |
 | `train/both.py` | a crystal with spins alike as the state of the cell with both spins |
@@ -54,6 +70,9 @@ Liquids have a theory start too (`train/parquet.py`, `train/carry.py --liquid --
 | `train/local.py` | adds the order around each electron to a state |
 | `train/grow.py` | adds moves that depend on the order, or one more round, to a state without changing it |
 | `train/second.py` | puts the second-order terms into a trained state, with start numbers for its density and spins |
+| `train/pure.py` | a liquid with two kinds of partners as a start of total spin 0 |
+| `train/finer.py` | functions at short distance for all sums over neighbours, state unchanged |
+| `train/contact.py` | is a state right where two electrons are close? |
 | `train/test_second.py` | the second-order terms of `state.py` against brute force |
 | `train/compare.py` | energies of two states of one cell and their difference on common samples |
 | `train/cost.py` | milliseconds for a value, a move and a local energy, with and without the second-order terms |

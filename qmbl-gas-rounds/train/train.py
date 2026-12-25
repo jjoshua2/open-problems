@@ -59,6 +59,9 @@ if __name__ == '__main__':
     ap.add_argument('--fix', default='', help='numbers that stay as they are, for example H0,V0')
     ap.add_argument('--quiet', type=int, default=0, help='steps that only collect force and curvature before the numbers change')
     ap.add_argument('--stat', default='', help='OUT.npz.stat.npz of an earlier run, also at another density: its curvature is where this one starts')
+    ap.add_argument('--window', type=float, default=10.0, help='energies are cut at this many median deviations; what lies beyond is not trained, so a start that is wrong where two electrons are close needs more')
+    ap.add_argument('--guide', type=float, default=0.0, help='samples psi^2 (1 + guide |grad log psi|^2 / its median) and weights back: derivatives and energies diverge at the zeros (1: as in newton.py)')
+    ap.add_argument('--fast', type=float, default=0.0, help='weight of the curvature from a move of a hundredth of the time, for fast changes (0.15 in newton.py)')
     ap.add_argument('--push', type=float, default=1.0, help='energy that walkers far too low get, in units of the clipping width above the median')
     ap.add_argument('--hold', type=float, default=1e-4, help='pull towards zero on numbers of terms with two sums, on the common scale of their group: those that only rare places feel would else run away')
     ap.add_argument('--wall', type=float, default=0.0, help='crystals: what it costs (uHa per electron) when log psi of a walker with its closest pair pushed together, relative to the walker as it is, moves by 1 away from the start. No sample says anything about such places; without it a step can open a hole there that catches walkers')
@@ -76,17 +79,22 @@ if __name__ == '__main__':
 
     def move(m):
         global x, tau
-        x, l, ac = E.sample(p, x, tau, m, rng.integers(2**62))
-        x, _, _ = E.sample(p, x, tau / 8, a.plain, rng.integers(2**62), drift=0)  # moves along the drift stay next to a zero of psi (3% of the walkers in the end), 10 to 20 plain ones free nearly all
+        x, l, ac = E.sample(p, x, tau, m, rng.integers(2**62), guide=guide)
+        x, _, _ = E.sample(p, x, tau / 8, a.plain, rng.integers(2**62), drift=0, guide=guide)  # moves along the drift stay next to a zero of psi (3% of the walkers in the end), 10 to 20 plain ones free nearly all
         tau *= np.exp(1.5 * (ac - 0.6))
         return ac
 
+    guide = 0.0
     for _ in range(max(1, a.burn // 10)):
+        move(10)
+    if a.guide:
+        guide = a.guide / np.median((E.run(p, x, 1)[2] ** 2).sum(1))
+        move(10)
         move(10)
     print('%d numbers, %d free; burnt in, t %.0f' % (E.size, P, time.time() - T0), flush=True)
     S, D, F, W = np.zeros((P, P)), np.zeros((P, P)), np.zeros(P), 0.0
     kind = np.array([k for k, w in E.where.items() for _ in range(w.start, w.stop)])[free]
-    power = np.array([0.0 if k in ('c', 'cs', 'cq', 'P2') or k.rstrip('0123456789') in ('u', 'H', 'V', 'W', 'J', 'N', 'O') else 0.5 for k in kind])  # derivatives by moves grow like sqrt(rs)
+    power = np.array([0.0 if k in ('c', 'cs', 'cq', 'P2', 'tp') or k.rstrip('0123456789') in ('u', 'H', 'V', 'W', 'J', 'N', 'O') else 0.5 for k in kind])  # derivatives by moves grow like sqrt(rs)
     center = np.where(kind == 'u0', E.flat(p)[free], 0.0)
     fresh = []
     if a.stat:
@@ -115,20 +123,29 @@ if __name__ == '__main__':
         ac = move(a.moves)
         t2 = time.time()
         e, _, _, l2, g2 = E.energy(p, x)
+        weigh = lambda g2: 1 / (1 + guide * g2 / rs**2)
+        wt = weigh(g2)
+        wt /= wt.mean()  # weights that undo the guide
         t3 = time.time()
         O = E.run(p, x, 2)[3][:, free]
         med = np.median(e)
-        w = 10 * np.median(abs(e - med))
+        w = a.window * np.median(abs(e - med))
         ok = abs(e - med) < w
         trap = (e < med - w) & (l2 + g2 > 0.1 * g2)  # a false pocket: |psi| itself is curved upwards along steep slopes. Next to a true zero, where the energy is far off as well, it is nearly linear and the sum small
         ec = np.where(trap, med + a.push * w, np.clip(e, med - w, med + w))  # pushed out, not rewarded
-        O0 = O - O.mean(0)
+        O0 = O - wt @ O / N
         seen = [*seen[-5:], O0]
-        O0 = tame(O0)
-        g = -(ec - ec.mean()) @ O0 / N
-        y, _, _ = E.sample(p, x, tau, 1, rng.integers(2**62))
-        dO = tame(E.run(p, y, 2)[3][:, free] - O)
-        dd = (y - x) ** 2
+        O0 = tame(O0 * np.sqrt(wt)[:, None])
+        g = -(np.sqrt(wt) * (ec - wt @ ec / N)) @ O0 / N
+        moved = []
+        for t in (tau, tau / 100) if a.fast else (tau,):
+            y, _, _ = E.sample(p, x, t, 1, rng.integers(2**62), guide=guide)
+            _, _, gy, Oy = E.run(p, y, 2)
+            u = np.sqrt(wt * weigh((gy**2).sum(1) * rs**2) / weigh(g2).mean()) if guide else wt
+            moved.append((tame((Oy[:, free] - O) * np.sqrt(u)[:, None]), (y - x) ** 2, y))
+        dO, dd, y = moved[0]
+        if a.fast:  # changes of high energy, which a full move cannot tell from 1 / its time
+            dO = np.concatenate([dO, moved[1][0] * np.sqrt(a.fast * dd.mean() / moved[1][1].mean())])
         if len(fresh):  # numbers without earlier curvature start with the present one
             S[np.ix_(fresh, fresh)], D[np.ix_(fresh, fresh)] = W * O0[:, fresh].T @ O0[:, fresh] / N, W * dO[:, fresh].T @ dO[:, fresh] / N / (2 * dd.mean())
             fresh = []
@@ -173,16 +190,17 @@ if __name__ == '__main__':
         if it >= a.iters * a.settle:
             navg += 1
             avg = avg + (v - avg) / navg
-        log.append((e[ok].mean() / n * 1e6, e[ok].std() / np.sqrt(ok.sum()) / n * 1e6))
+        m = wt * ok / (wt * ok).sum()
+        log.append((m @ e / n * 1e6, np.sqrt(m**2 @ (e - m @ e) ** 2) / n * 1e6))
         t4 = time.time()
         print(
-            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} trap {trap.sum()} sd {e[ok].std() / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
+            f'{it} E {log[-1][0]:.2f} +- {log[-1][1]:.2f} off {(~ok).sum()} trap {trap.sum()} sd {np.sqrt(m @ (e - m @ e) ** 2) / n * 1e6:.1f} acc {ac:.2f} tau {tau:.2f} way {size:.2f} step {lr * size:.3f} most {d.max():.1f} held {len(many)} still {gain / n * 1e6:.2f}'
             + (f' wall {np.concatenate([u for _, u in wall]).mean():.2f} {np.abs(np.concatenate([u for _, u in wall])).max():.1f}' if wall else '')
             + f' mix {" ".join("%.2f" % v for v in p["t"])} t {time.time() - T0:.0f} (moves {t2 - t1:.1f} energy {t3 - t2:.1f} rest {t4 - t3:.1f})',
             flush=True,
         )
         last = E.unflat(avg, p) if navg else p
         if it % 10 == 9 or it == a.iters - 1:
-            np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
+            np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=E.sample(p, x, tau, 10, it)[0] if guide else x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
             os.replace(a.out + '.tmp.npz', a.out)
             np.savez(a.out + '.stat.npz', S=S.astype(np.float32), D=D.astype(np.float32), W=W, kind=kind, rs=rs, n=n)

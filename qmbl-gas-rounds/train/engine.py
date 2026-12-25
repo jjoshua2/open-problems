@@ -148,6 +148,8 @@ def complete(p):
         p = {**p, **switched(p, 0)}
     if 'P2' not in p:
         p = {**p, 'P2': np.zeros((0, 4, 3))}
+    if 'tp' not in p:
+        p = {**p, 'tp': np.zeros(0)}
     return p
 
 
@@ -172,7 +174,7 @@ class Engine:
         s.dim, s.lib, s.rounds = c.dim, library(c.dim, real), len(p['top'])
         p = complete(p)
         s.names = ['t', 'c', 'b', 'cs', 'bs', 'f', 'm', 'cq'] + [f'{k}{r}' for r in range(s.rounds) for k in ('u', 'H', 'V', 'W', 'e', 'E', 'B', 'C', 'A', 'L', 'J', 'N', 'O', 'x', 'X', 'Y')]
-        s.names += [f'D{r}' for r in range(s.rounds)] + ['P2']  # the trained numbers, in this order
+        s.names += [f'D{r}' for r in range(s.rounds)] + ['P2', 'tp']  # the trained numbers, in this order
         shells, ch, K = len(p['c']), *p['u0'].shape
         gr, lr = p['e0'].size // ch, p['B0'].shape[0] // ch
         use = c.k2 <= c.shells[shells - 1] if shells else np.zeros(len(c.k2), bool)
@@ -190,7 +192,7 @@ class Engine:
         ints = [s.n, s.nup, s.rounds, ch, K, int(p['first']), gr, lr, shells, len(c.points), len(kw), moves, len(gw), len(tab), len(order), len(orb[0][0]), len(orb[0][1]), len(orb[1][0]), len(orb[1][1]), p['q0'].size // WINDOWS]
         lifts = []
         if p['cq'].size:
-            t, Q = lift_table(instance['lattice'], s.nup, s.n - s.nup)
+            t, Q = lift_table(instance['lattice'], s.nup, s.n - s.nup, 'pure' in p or 'equal' in p)
             assert all(np.allclose(w, orbitals(c, len(w))) for w in (p['wave'][0][: s.nup], p['wave'][1][: s.n - s.nup])), 'lifts need plane waves'
             for w in t:
                 lifts += [f8(w['K']), i4(np.stack([w['a'], w['i'], w['q'], w['s']], 1)), f8(np.exp(-w['d'][:, None] * np.array(LIFT_B)))]
@@ -206,10 +208,19 @@ class Engine:
         s.keep += [f8(p['down']) if moves else np.ones(c.dim), f8(h0), f8(p['top']), f8(gw), i4(gi), i4(gmax), f8(tab), order, i4(p.get('star', np.zeros(0))), f8(np.concatenate([np.ravel(p[f'q{r}']) for r in range(s.rounds)])), *lifts, f8(p['mid'])]
         s.net = C.c_void_p(s.lib.net_new(*map(ptr, s.keep)))
         s.lib.net_joint(s.net, int(joint))
+        if 'pure' in p:  # one state of total spin 0
+            assert ch == 1 and not p['cs'].size, 'pure: one kind of partners, no waves of the spin density'
+        if 'pure' in p or 'equal' in p:  # also two lifts of equal spin, with exchange
+            assert p['cq'].size and not joint and s.n == 2 * s.nup, 'pure, equal: closed shells of both spins'
+            low = [np.concatenate([np.zeros((1, c.dim)), w['h'], -w['h']]) for w in t]
+            s.lib.net_pure(s.net, int('pure' in p), *(ptr(f8(v)) for v in [LIFT_S] + [w['s'][:, None] * (w['K'][w['a']] + k[w['i']]) / 2 for w, k in zip(t, low)]))
         if p['P2'].size:  # second-order terms; the first wave of an orbital is a filled one
             assert p['P2'].shape == (2, 4, 3)
             low = [np.asarray(w)[: s.n if joint else k, 0, : c.dim] for w, k in zip(p['wave'], (s.nup, s.n - s.nup)) if k]
             s.lib.net_second(s.net, C.c_double(float(p.get('far', c.rc))), ptr(f8([q.T @ q / len(q) for q in (low[0], low[-1])])))
+        if p['tp'].size:  # pairs of total spin 1
+            assert p['cq'].size and p['P2'].size and p['tp'].size > 2 and not joint and s.n == 2 * s.nup, 'tp: closed shells of both spins, with lifts and second-order terms'
+            s.lib.net_triplets(s.net, p['tp'].size)
         s.size = s.lib.net_size(s.net)
         n = np.cumsum([0] + [np.size(p[k]) for k in s.names])
         s.where = {k: slice(n[i], n[i + 1]) for i, k in enumerate(s.names)}
@@ -256,9 +267,9 @@ class Engine:
         s.lib.net_order(s.net, ptr(v), C.c_long(len(x)), ptr(x), ptr(o))
         return o[:, 0], np.sqrt(np.maximum(o[:, 1] - o[:, 0] ** 2, 0))
 
-    def sample(s, p, x, tau, moves, seed, drift=1, cap=None):
-        """moves of all electrons with spread sqrt(tau) bohr; new positions, log|psi|, acceptance"""
+    def sample(s, p, x, tau, moves, seed, drift=1, cap=None, guide=0.0):
+        """moves of all electrons with spread sqrt(tau) bohr, distribution psi^2 (1 + guide |grad log psi|^2); new positions, log|psi|, acceptance"""
         x, v = np.array(x, float, order='C'), s.flat(p)
         la = np.empty(len(x))
-        a = s.lib.net_sample(s.net, ptr(v), C.c_long(len(x)), ptr(x), ptr(la), moves, C.c_double(tau), drift, C.c_double(cap or 0.5 * s.rs), C.c_uint64(int(seed)))
+        a = s.lib.net_sample(s.net, ptr(v), C.c_long(len(x)), ptr(x), ptr(la), moves, C.c_double(tau), drift, C.c_double(cap or 0.5 * s.rs), C.c_uint64(int(seed)), C.c_double(guide))
         return x, la, a

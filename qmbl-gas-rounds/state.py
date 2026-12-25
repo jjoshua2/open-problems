@@ -22,6 +22,11 @@ form together (`span`: how far around, 0: the whole cell, where y is Q), less it
 
 Lifts (`cq`, liquids with both spins): psi is multiplied by 1 + sum over pairs of electrons of opposite spin that are lifted from occupied waves k, l to empty waves K, L = k + l - K,
 the amplitude a law of the lift energy D = K^2 + L^2 - k^2 - l^2 and the transfer q = K - k: sum_bs cq_bs exp(-LIFT_B[b] D - LIFT_S[s] q^2) over the volume.
+`pure` (closed shells, N_up = N_dn): a state of total spin 0. Pairs of equal spin are lifted by the same law, with exchange. Everything else must not know the spins: one kind of partners in the
+sums (`u0` with one row), no waves of the spin density, the contact term and the second-order terms of opposite spins for all pairs.
+What differs between equal and opposite spins then belongs to the total spin of a pair: with `tp` the 1 + ... of the lifts also gets sum over pairs B(r) (1 - P) / 2, r the first distance, P the exchange of
+the last places of the two electrons in the determinants, over the determinants (-1 for two electrons of equal spin). Only pairs of total spin 1 feel B, sum_l tp_l times two contact terms and radial functions.
+`equal`: only this of `pure`, for a state that keeps two kinds of partners: pairs of equal spin are lifted by the same law, with exchange. `tp` can be used there as well (closed shells, N_up = N_dn).
 
 Second order (`P2`: kind of pair (0 alike, 1 opposite spins), row, function): with R = X_i - X_j at the last coordinates and g_l = exp(-r^2 / 2 WIDTH[l]^2) (1 - (r / far)^6)^3, `far`: end of these
 functions, half the shortest period by default,
@@ -52,6 +57,7 @@ BOX = {
 STEP = 0.5  # distance between the radial functions
 LIFT_B, LIFT_S, LIFT_TOP = (0.3, 0.6, 1.2), (0.0, 0.25, 1.0, 4.0), 8.0  # law of the lifts; the largest lift energy of one electron
 WIDTH = (0.7, 1.1, 1.7)  # of the functions of the second-order terms
+TOUCH = (1.5, 2.4)  # ranges of the contact terms of `tp`, over sqrt(rs)
 WINDOWS = 3  # windows of the lattice sums: t^3 (1 - t)^m with t = 1 - (r / wide)^2
 
 
@@ -108,9 +114,10 @@ def filled(c, count):
 
 
 @functools.lru_cache
-def lift_table(lattice, nup, ndn):
+def lift_table(lattice, nup, ndn, whole=False):
     """All lifts of one electron from an occupied wave k (0, +h, -h in the order of `filled`) to an empty wave K by an energy K^2 - k^2 up to LIFT_TOP, for each spin: h, K (one of each pair
-    K, -K), then for each lift the positions a of K and i of k, the position q of K - k or k - K among the transfers Q (one of each pair too), s = +1 or -1, d the energy; and Q"""
+    K, -K), then for each lift the positions a of K and i of k, the position q of K - k or k - K among the transfers Q (one of each pair too), s = +1 or -1, d the energy; and Q.
+    whole: from every k to every K, so that two electrons can also exchange their empty waves"""
     c, out, Q = Cell(lattice, nup + ndn), [], []
     index = lambda k: np.round(k * c.box / (2 * np.pi)).astype(int)
     for m in (nup, ndn):
@@ -119,7 +126,7 @@ def lift_table(lattice, nup, ndn):
         K = c.k[c.k2 <= (h**2).sum(1).max(initial=0) + LIFT_TOP]
         K = K[[tuple(g) not in taken for g in index(K).tolist()]]
         d = (K**2).sum(1)[:, None] - (k**2).sum(1)
-        a, i = np.nonzero(d <= LIFT_TOP)
+        a, i = np.nonzero((d <= LIFT_TOP) | whole)
         q = index(K[a] - k[i])
         s = np.array([1 if tuple(g) > (0,) * c.dim else -1 for g in q.tolist()])
         out.append(dict(h=h, K=K, a=a, i=i, s=s, d=d[a, i]))
@@ -128,6 +135,15 @@ def lift_table(lattice, nup, ndn):
     for t, i in zip(out, np.split(j.ravel(), [len(Q[0])])):
         t['q'] = i
     return out, q * 2 * np.pi / c.box
+
+
+def groups(q, count):
+    """the lifts of each transfer: their positions (transfer, place), and 1 where there is one"""
+    size = np.bincount(q, minlength=count)
+    at = np.zeros((count, size.max()), int)
+    on = np.arange(size.max()) < size[:, None]
+    at[on] = np.argsort(q, kind='stable')
+    return at, on.astype(float)
 
 
 def bump(t):
@@ -200,8 +216,8 @@ def build(instance):
         dd = d[..., None] * d[..., None, :]
         return f[:, :, 0] * eye + f[:, :, 1] * dd, (f[:, :, 2] * eye + f[:, :, 3] * dd).sum(1)
 
-    def alike(p):  # pairs of equal spin; all pairs, if there is one determinant and one kind of partners
-        return same | ('joint' in p and len(p['u0']) == 1)
+    def alike(p):  # pairs of equal spin; all pairs, if there is one determinant and one kind of partners; none for a state of total spin 0
+        return same & ('pure' not in p) | ('joint' in p and len(p['u0']) == 1)
 
     def smear(S, q, low):  # factors (electron, *waves) of the waves q in the rows of electrons with the fields S; low: the filled waves
         return jnp.exp(-jnp.tensordot(S, q[..., None] * q[..., None, :] - low.T @ low / len(low), ((1, 2), (-2, -1))) / 2)
@@ -217,14 +233,30 @@ def build(instance):
         return up @ jnp.concatenate([inv[:1] + 0j, a - 1j * b, a + 1j * b]).T
 
     def lifts(p, z, S=None):  # exp(-b D) is a product over the two electrons, so the sum over the pairs is, for each transfer, a product of one sum of each spin
-        t, Q = lift_table(instance['lattice'], nup, n - nup)
-        sums = []
+        equal = 'pure' in p or 'equal' in p
+        t, Q = lift_table(instance['lattice'], nup, n - nup, equal)
+        sums, x = [], 0.0
         for w, y, T in zip(t, (z[:nup], z[nup:]), (None, None) if S is None else (S[:nup], S[nup:])):
             r = lifted(y, w['h'], w['K'], T)[w['a'], w['i']]
             r = jnp.real(r) + 1j * w['s'] * jnp.imag(r)  # the inverted lift is the complex conjugate
             sums.append([jax.ops.segment_sum(jnp.exp(-b * w['d']) * r, w['q'], len(Q)) for b in LIFT_B])
+            if equal:  # two lifts within one determinant, r_Kk r_Ll - r_Kl r_Lk: in the second product the transfer of the law is that of the exchanged electrons, half the sum of all four waves
+                at, on = groups(w['q'], len(Q))
+                mid = w['s'][:, None] * (w['K'][w['a']] + np.concatenate([np.zeros((1, c.dim)), w['h'], -w['h']])[w['i']]) / 2
+                X = np.exp(-np.multiply.outer((Q**2).sum(1), LIFT_S))[:, None, None] - np.exp(-np.multiply.outer(((mid[at][:, :, None] + mid[at][:, None]) ** 2).sum(-1), LIFT_S))
+                g = np.exp(-np.multiply.outer(w['d'][at], LIFT_B)) * on[..., None]
+                M = jnp.einsum('bs,qib,qjb,qijs->qij', p['cq'], g, g, X) * len(c.points) / c.box.prod()
+                x = x + sum(jnp.einsum('qi,qij,qj->', v, M, v) for v in (jnp.real(r)[at], jnp.imag(r)[at]))
         F = p['cq'] @ jnp.exp(-jnp.outer(jnp.array(LIFT_S), (Q**2).sum(1))) * 2 * len(c.points) / c.box.prod()
-        return sum(jnp.sum(f * jnp.real(a * jnp.conj(b))) for f, a, b in zip(F, *sums))
+        return x + sum(jnp.sum(f * jnp.real(a * jnp.conj(b))) for f, a, b in zip(F, *sums))
+
+    def triplets(p, x, up, down):  # pairs of total spin 1; up, down: rows of the two determinants, both with the same orbitals
+        r2 = c.nearest(x[:, None] - x[None])[1]
+        r = jnp.sqrt(jnp.where(off, r2, 1.0))
+        near = jnp.exp(-r[..., None] * np.sqrt(rs) / np.array(TOUCH)) * jnp.clip(1 - (r[..., None] / c.rc) ** 2, 0, None) ** 3
+        B = jnp.where(off, jnp.concatenate([near, radial(r, c.rc, p['tp'].size - len(TOUCH))], -1) @ p['tp'], 0.0)
+        P = (down @ jnp.linalg.inv(up)).T * (up @ jnp.linalg.inv(down))
+        return (B * same).sum() / 2 + (B[:nup, nup:] * (1 - P)).sum() / 2
 
     def single(p, x):
         x = x.reshape(n, c.dim) / rs
@@ -308,13 +340,15 @@ def build(instance):
         for M in rows:
             sg, la = jnp.linalg.slogdet(M)
             sign, val = sign * sg, val + la
-        x, more = 1.0, 'cq' in p and p['cq'].size
+        first, x, more = x, 1.0, 'cq' in p and p['cq'].size
         if S is not None:  # B[a, i, j] = sum_k (d_a phi_k)(i) inverse_kj, zero between the determinants; d_ia d_jb D / D = b_ia b_jb - B_a,ij B_b,ji
             B = jnp.concatenate([jnp.pad(D @ jnp.linalg.inv(M), ((0, 0), (0, 0), (lo, n - lo - len(M)))) for D, M, lo in zip(slopes, rows, (0, nup))], 1)
             b = jnp.einsum('aii->ai', B)
             x = x + (jnp.einsum('ijab,ai,bj->', W, b, b) - jnp.einsum('ijab,aij,bji->', W, B, B)) / 2
         if more:
             x = x + lifts(p, z, S)
+        if 'tp' in p and p['tp'].size:
+            x = x + triplets(p, first, *rows)
         if more or S is not None:
             sign, val = sign * jnp.sign(x), val + jnp.log(jnp.abs(x))
         return sign, val

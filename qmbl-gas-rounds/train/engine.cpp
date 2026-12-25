@@ -17,6 +17,7 @@ constexpr int NB = 3, NS = 4;                // LIFT_B, LIFT_S of state.py: time
 constexpr int NW = 3, MQ = NW * MS;          // WINDOWS of state.py, most sums over the lattice as an electron sees it
 constexpr int NT = 3;                        // numbers for the share of the higher waves of an orbital: factors of exp(-x / 6), exp(-x / 3), exp(-x / 1.5), less exp(-x / 0.75)
 constexpr double WID[3] = {0.7, 1.1, 1.7};   // WIDTH of state.py: functions of the second-order terms
+constexpr double TOUCH[2] = {1.5, 2.4};      // TOUCH of state.py: contact terms of the pairs of total spin 1
 constexpr int DP = D + D2, O2 = 1 + D, O3 = O2 + D2, O4 = O3 + D * (D + 1) * (D + 2) / 6; // numbers of a row of a determinant (place and field); where second and third derivatives begin, value and slopes before them
 #define IVDEP _Pragma("GCC ivdep")
 
@@ -49,8 +50,12 @@ struct Net {
   double span = 0; bool gated = false; vector<int> kl; // moves that depend on the order: how far around an electron (0: the whole cell), whether there are any; waves of the last star
   struct Lift { int nk; vector<double> K, w; vector<int> e; } lf[2]; // lifts of one electron, for each spin: empty waves; lifts: positions of the empty and the occupied wave and of the transfer, sign; weights exp(-b d)
   int nq = 0; vector<double> Fs, cq;  // transfers; for each width exp(-s q^2) 2 / volume; numbers of the law
+  // `pure`, `equal` (state.py): two electrons of equal spin are lifted too, with exchange, x += sum over transfers of r^+ M r: `by` the lifts in the order of their transfers, `at` where each transfer begins, `to` where its
+  // matrix begins, X the parts of M for each width but the first, without the weights and the numbers
+  bool blind = false, pure = false; struct Like { vector<int> by, at, pos; vector<size_t> to; vector<double> X, M; } lk[2];
   double kap, self; vector<double> gw; vector<int> gi; int gmax[D]; // Ewald
   vector<double> tab; double tabh;    // erfc(kap r)
+  vector<double> tp;                  // of the pairs of total spin 1: two contact terms, then radial functions
   bool two = false; double P2[24] = {}, far = 0, Af[2][D * D] = {}; // second-order terms: their numbers (kind of pair, row, function), the end of the functions, means of q_a q_b over the filled waves of each spin
   bool joint = false; // one determinant of all electrons, each spin with its own waves in every orbital
   int nsp(int s) const { return joint ? n : s ? n - nup : nup; } int dets() const { return joint ? 1 : 1 + (nup < n); }
@@ -59,7 +64,7 @@ struct Net {
   int before() const { return NT + 2 * ns + 4 * nx + 3 * nps * (2 * S + 1) + (nq ? NB * NS : 0); }
   int own() const { return G + G * G + L * G; } int moves_() const { return own() + 3 * G * G; } // numbers of the moves: of e, E, B, and all
   int extra(int s) const { int k = before() + S * round_size(); for (int r = 0; r < s; r++) k += R[r].pw * moves_(); return k; } // where dm of round s begins
-  int size() const { return extra(S) + 24 * two; }
+  int size() const { return extra(S) + 24 * two + (int)tp.size(); }
 };
 // polynomial of a sum of cubic B-splines on every interval of width H_, even at 0: value = c0 + c1 t + c2 t^2 + c3 t^3
 static vector<double> pieces(const double *w, int K, int m) {
@@ -179,7 +184,7 @@ struct Walk {
     x.resize(D * S), Y.resize(D * S), F.resize(D * S), lam.resize(D * S);
   }
   bool same(int i, int j) const { return (i < N.nup) == (j < N.nup); }
-  bool alike(int i, int j) const { return same(i, j) || (N.joint && N.C == 1); }  // one determinant and one kind of partners: the same contact term for all pairs
+  bool alike(int i, int j) const { return !N.blind && (same(i, j) || (N.joint && N.C == 1)); }  // one determinant and one kind of partners: the same contact term for all pairs
   double cusp(int i, int j) const { return N.rs * (alike(i, j) ? (D == 3 ? 1. / 4 : 1. / 3) : (D == 3 ? 1. / 2 : 1.)); }
   double csize(int i, int j) const { return (alike(i, j) ? 2.4 : 1.5) / std::sqrt(N.rs); }
   int kind(int i, int part) const { return N.C == 1 ? 0 : ((i >= N.nup) != part); } // of partners in block `part`
@@ -607,9 +612,26 @@ struct Walk {
 
   // Lifts of two electrons of opposite spin from occupied to empty waves (state.py): x = 1 + sum over times b and transfers q of F_b(q) Re[P_b(q) conj P'_b(q)], P and P' the sums over the lifts
   // of one electron, each r = sum_i exp(i K y_i) E_ki, E the inverse of the determinant's matrix for the waves exp(i k y). dr / dy_i = E_ki R_Ki, R the gradient of exp(i K y) less its share of occupied waves
-  struct Lifts { vector<double> E[2], Et[2], f[2], ft[2], r[2], T[2], V[2], Vt[2], Z, wt, it, past, g; } lw[2]; double lx; vector<double> Fl;
+  struct Lifts { vector<double> E[2], Et[2], f[2], ft[2], r[2], T[2], V[2], Vt[2], Z, wt, it, past, g, a[2], h[2]; } lw[2]; double lx; vector<double> Fl; // a: the r in the order of Like::by, h: 2 M a
   static void add(vector<double> &out, double c, const vector<double> &A, int m, const vector<double> &B, int q, int l, int Sl, int So) { // out += c A B^T, rows of length l
     static thread_local vector<double> t; t.resize(m * So); mulT(A.data(), Sl, m, B.data(), Sl, q, l, t.data(), So, false); for (int i = 0; i < m; i++) for (int j = 0; j < q; j++) out[i * So + j] += c * t[i * So + j]; }
+  // two lifts within one determinant: r_Kk r_Ll - r_Kl r_Lk, the same law as for opposite spins (in the second product the two transfers of the law are those of the exchanged electrons)
+  double alike_lifts(int s) {
+    Lifts &q = lw[s]; const Net::Lift &l = N.lf[s]; const Net::Like &y = N.lk[s]; const int Sm = (N.nsp(s) + 7) / 8 * 8, cnt = y.by.size(); double sum = 0; for (int c = 0; c < 2; c++) q.a[c].resize(cnt), q.h[c].resize(cnt);
+    for (int u = 0; u < cnt; u++) { const int *e = &l.e[4 * y.by[u]], c = e[0] * Sm + e[1]; q.a[0][u] = q.r[0][c], q.a[1][u] = e[3] * q.r[1][c]; }
+    for (int k = 0; k < N.nq; k++) { const int m = y.at[k + 1] - y.at[k]; const double *a = &q.a[0][y.at[k]], *b = &q.a[1][y.at[k]]; for (int i = 0; i < m; i++) { const double *p = &y.M[y.to[k] + (size_t)i * m]; double x = 0, z = 0; IVDEP for (int j = 0; j < m; j++) x += p[j] * a[j], z += p[j] * b[j]; q.h[0][y.at[k] + i] = 2 * x, q.h[1][y.at[k] + i] = 2 * z, sum += a[i] * x + b[i] * z; } }
+    return sum; }
+  double alike_number(int s, int b, int w) { // d x / d cq_bw, w > 0
+    const Lifts &q = lw[s]; const Net::Lift &l = N.lf[s]; const Net::Like &y = N.lk[s]; static thread_local vector<double> u, v; const int cnt = y.by.size(); u.resize(cnt), v.resize(cnt); double sum = 0; const double *X = &y.X[(w - 1) * y.to[N.nq]];
+    for (int k = 0; k < cnt; k++) { const double x = l.w[NB * y.by[k] + b]; u[k] = x * q.a[0][k], v[k] = x * q.a[1][k]; }
+    for (int k = 0; k < N.nq; k++) { const int m = y.at[k + 1] - y.at[k]; const double *a = u.data() + y.at[k], *c = v.data() + y.at[k]; for (int i = 0; i < m; i++) { const double *p = X + y.to[k] + (size_t)i * m; double x = 0, z = 0; IVDEP for (int j = 0; j < m; j++) x += p[j] * a[j], z += p[j] * c[j]; sum += a[i] * x + c[i] * z; } }
+    return sum; }
+  // both electrons of equal spin move: 2 sum M Re dr G conj dr'; B: slopes dr of the lifts in the order of Like::by, real parts, then imaginary parts, L numbers in rows of SL; G: products of these numbers
+  double alike_cross(int s, const vector<real> &B, const vector<real> &G, int L, int SL) {
+    const Net::Like &y = N.lk[s]; const int cnt = y.by.size(); static thread_local vector<real> H; static thread_local vector<const real *> rp; H.assign((size_t)2 * cnt * SL, 0), rp.resize(2 * cnt); for (int k = 0; k < 2 * cnt; k++) rp[k] = &B[(size_t)k * SL]; double sum = 0;
+    gemm(rp.data(), 2 * cnt, L, G.data(), SL, SL, H.data(), SL);
+    for (int c = 0; c < 2; c++) for (int k = 0; k < N.nq; k++) { const int m = y.at[k + 1] - y.at[k]; for (int i = 0; i < m; i++) { const real *a = &H[(size_t)(c * cnt + y.at[k] + i) * SL]; for (int j = i; j < m; j++) { const real *b = &B[(size_t)(c * cnt + y.at[k] + j) * SL]; real t = 0; IVDEP for (int x = 0; x < L; x++) t += a[x] * b[x]; sum += (i == j ? 2 : 4) * y.M[y.to[k] + (size_t)i * m + j] * t; } } }
+    return sum; }
   double lifts(int lv, double *o) {
     const int nq = N.nq; Fl.assign(NB * nq, 0.); for (int b = 0; b < NB; b++) for (int s = 0; s < NS; s++) for (int k = 0; k < nq; k++) Fl[b * nq + k] += N.cq[b * NS + s] * N.Fs[s * nq + k];
     for (int s = 0; s < 2; s++) { Lifts &q = lw[s]; const Net::Lift &l = N.lf[s]; const int m = N.nsp(s), H = (m - 1) / 2, Sm = (m + 7) / 8 * 8, lo = s ? N.nup : 0; const double *I = M[s].data();
@@ -621,10 +643,12 @@ struct Walk {
       const int *e = l.e.data(); const double *w = l.w.data(); for (size_t k = 0; k < l.e.size() / 4; k++, e += 4, w += NB) for (int b = 0; b < NB; b++) { double *p = &q.past[2 * (b * nq + e[2])]; p[0] += w[b] * q.r[0][e[0] * Sm + e[1]], p[1] += w[b] * e[3] * q.r[1][e[0] * Sm + e[1]]; }
     }
     lx = 1 + x2; const double *p0 = lw[0].past.data(), *p1 = lw[1].past.data(); for (int k = 0; k < NB * nq; k++) lx += Fl[k] * (p0[2 * k] * p1[2 * k] + p0[2 * k + 1] * p1[2 * k + 1]);
-    if (o) for (int b = 0; b < NB; b++) for (int s = 0; s < NS; s++) { double t = 0; for (int k = 0; k < nq; k++) { const int j = 2 * (b * nq + k); t += N.Fs[s * nq + k] * (p0[j] * p1[j] + p0[j + 1] * p1[j + 1]); } o[N.before() - NB * NS + b * NS + s] += t / lx; }
+    if (N.pure) for (int s = 0; s < 2; s++) lx += alike_lifts(s);
+    if (o) for (int b = 0; b < NB; b++) for (int s = 0; s < NS; s++) { double t = 0; for (int k = 0; k < nq; k++) { const int j = 2 * (b * nq + k); t += N.Fs[s * nq + k] * (p0[j] * p1[j] + p0[j + 1] * p1[j + 1]); } if (N.pure && s) t += alike_number(0, b, s) + alike_number(1, b, s); o[N.before() - NB * NS + b * NS + s] += t / lx; }
     for (int s = 0; s < 2 && lv; s++) { Lifts &q = lw[s]; const Net::Lift &l = N.lf[s]; const int m = N.nsp(s), Sm = (m + 7) / 8 * 8, Sk = (l.nk + 7) / 8 * 8, lo = s ? N.nup : 0; const double *op = lw[1 - s].past.data();
       for (int c = 0; c < 2; c++) q.T[c].assign(l.nk * Sm, 0.), q.V[c].assign(l.nk * Sm, 0.), q.Vt[c].assign(m * Sk, 0.), q.ft[c].assign(m * Sk, 0.); q.Z.assign(m * Sm, 0.), q.wt.assign(D * m * Sm, 0.), q.it.assign(m * Sm, 0.), q.g.assign(D * Sm, 0.);
       const int *e = l.e.data(); const double *w = l.w.data(); for (size_t k = 0; k < l.e.size() / 4; k++, e += 4, w += NB) for (int b = 0; b < NB; b++) { const int j = b * nq + e[2], c = e[0] * Sm + e[1]; q.T[0][c] += w[b] * Fl[j] * op[2 * j], q.T[1][c] -= w[b] * e[3] * Fl[j] * op[2 * j + 1]; } // x changes by Re sum T dr
+      if (N.pure) { const Net::Like &y = N.lk[s]; for (size_t u = 0; u < y.by.size(); u++) { const int *e = &l.e[4 * y.by[u]], c = e[0] * Sm + e[1]; q.T[0][c] += q.h[0][u], q.T[1][c] -= e[3] * q.h[1][u]; } }
       for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) q.it[i * Sm + j] = M[s][j * Sm + i], q.Et[0][i * Sm + j] = q.E[0][j * Sm + i], q.Et[1][i * Sm + j] = q.E[1][j * Sm + i];
       add(q.V[0], 1, q.T[0], l.nk, q.Et[0], m, m, Sm, Sm), add(q.V[0], -1, q.T[1], l.nk, q.Et[1], m, m, Sm, Sm), add(q.V[1], 1, q.T[0], l.nk, q.Et[1], m, m, Sm, Sm), add(q.V[1], 1, q.T[1], l.nk, q.Et[0], m, m, Sm, Sm); // V = T E
       for (int c = 0; c < 2; c++) for (int k = 0; k < l.nk; k++) for (int i = 0; i < m; i++) q.Vt[c][i * Sk + k] = q.V[c][k * Sm + i], q.ft[c][i * Sk + k] = q.f[c][k * Sm + i];
@@ -649,10 +673,12 @@ struct Walk {
       // gradients of the sums P over the electrons of this spin: real parts, then imaginary parts
       dP[s].assign((size_t)2 * NB * nq * SP, 0); const size_t half = (size_t)NB * nq * SP; for (int c = 0; c < 2; c++) R[c].assign(D * l.nk * Sm, 0.);
       for (int a = 0; a < D; a++) { t1.assign(&q.wt[a * m * Sm], &q.wt[a * m * Sm] + m * Sm); for (int c = 0; c < 2; c++) { static thread_local vector<double> t; t.assign(l.nk * Sm, 0.), add(t, -1, q.f[c], l.nk, t1, m, m, Sm, Sm); double *r = &R[c][a * l.nk * Sm]; for (int k = 0; k < l.nk; k++) for (int i = 0; i < m; i++) r[k * Sm + i] = t[k * Sm + i] + (c ? 1 : -1) * l.K[k * D + a] * q.f[1 - c][k * Sm + i]; } }
-      const int *e = l.e.data(); const double *w = l.w.data(); static thread_local vector<real> br, bi; br.resize(SP), bi.resize(SP);
+      const int *e = l.e.data(); const double *w = l.w.data(); static thread_local vector<real> br, bi, B, Gs; br.resize(SP), bi.resize(SP); const size_t cnt = l.e.size() / 4; if (N.pure) B.assign(2 * cnt * SP, 0);
       for (size_t k = 0; k < l.e.size() / 4; k++, e += 4, w += NB) { const double *er = &q.E[0][e[1] * Sm], *ei = &q.E[1][e[1] * Sm];
         for (int a = 0; a < D; a++) { const double *rr = &R[0][(a * l.nk + e[0]) * Sm], *ri = &R[1][(a * l.nk + e[0]) * Sm]; real *u = &br[a * m], *v = &bi[a * m]; IVDEP for (int i = 0; i < m; i++) u[i] = er[i] * rr[i] - ei[i] * ri[i], v[i] = er[i] * ri[i] + ei[i] * rr[i]; }
+        if (N.pure) { real *u = &B[(size_t)N.lk[s].pos[k] * SP], *v = u + cnt * SP; const real y = e[3]; IVDEP for (int i = 0; i < D * m; i++) u[i] = br[i], v[i] = y * bi[i]; }
         for (int b = 0; b < NB; b++) { real *u = &dP[s][(size_t)(b * nq + e[2]) * SP], *v = u + half; const real x = w[b], y = w[b] * e[3]; IVDEP for (int i = 0; i < D * m; i++) u[i] += x * br[i], v[i] += y * bi[i]; } }
+      if (N.pure) { Gs.assign((size_t)D * m * SP, 0); for (int a = 0; a < D; a++) for (int c = 0; c < D; c++) for (int i = 0; i < m; i++) { const real *g = &G[((a * D + c) * m + i) * Sr]; std::copy(g, g + m, &Gs[(size_t)(a * m + i) * SP + c * m]); } sum += alike_cross(s, B, Gs, D * m, SP); }
     }
     // one electron of each spin: 2 sum F_b(q) (dP G dP')
     const int S0 = pad<real>(D * m0), S1_ = pad<real>(D * m1); G.assign((size_t)D * m1 * S0, 0); static thread_local vector<real> Ju, Jd; Ju.resize((size_t)D * m0 * SD), Jd.resize((size_t)D * m1 * SD);
@@ -668,7 +694,7 @@ struct Walk {
   // the exponential of a linear function of them, so every derivative is a factor: i q_a for a place, kp = -(m / 2)(q_b q_c - A_bc) for a field, A the mean over the filled waves ----
   struct { vector<double> R, r2, t, S, G, wg, b, c, X[2], B[2], T[2], C[2], V[2], VT[2], Y[2], U[2], it[2], E[2], O[2]; } so; double x2 = 0; // x2: what they add to the bracket x
   bool rough = false; // rough: for moves; the drift leaves out the slopes of these terms (any drift is right, the value is exact)
-  int kind2(int i, int part) const { return N.joint && N.C == 1 ? 0 : (i >= N.nup) != part; }
+  int kind2(int i, int part) const { return N.blind ? 1 : N.joint && N.C == 1 ? 0 : (i >= N.nup) != part; }
   template <class T> static void times(const T *A, int la, int p, int L, const T *B, int lb, int q, T *C, int lc, bool clear = true) { // C = A B, or C += A B
     static thread_local vector<const T *> r; static thread_local vector<T *> c; r.resize(p), c.resize(p); for (int i = 0; i < p; i++) r[i] = A + (size_t)i * la, c[i] = C + (size_t)i * lc;
     if (clear) gemm<T, true>(r.data(), p, L, B, lb, q, c.data()); else gemm<T, false>(r.data(), p, L, B, lb, q, c.data()); }
@@ -723,9 +749,56 @@ struct Walk {
       for (int i = 0; i < m; i++) { const double *w0 = &so.t[(lo + i) * S + lo], *w1 = w0 + n * S, *e[D], *t[D], *b[D]; double *o[D]; for (int a = 0; a < D; a++) e[a] = &so.R[(a * n + lo + i) * S + lo], t[a] = &so.T[s][(i * D + a) * Sm], b[a] = &so.B[s][(i * D + a) * Sm], o[a] = &C[(i * D + a) * Sm];
         IVDEP for (int j = 0; j < m; j++) { double q = 0; for (int a = 0; a < D; a++) q += e[a][j] * t[a][j]; q *= w1[j]; for (int a = 0; a < D; a++) { const double y = -(w0[j] * t[a][j] + q * e[a][j]); o[a][j] = y, sum += y * b[a][j] / 2; } }
         for (int a = 0; a < D; a++) o[a][i] = so.c[a * S + lo + i]; } }
-    x2 = sum; if (N.nq) val += lifts(lv, o); else { lx = 1 + x2; if (lx < 0) sg = -sg; val += std::log(std::fabs(lx)); }
+    x2 = sum; if (N.tp.size()) x2 += triplets(lv); if (N.nq) val += lifts(lv, o); else { lx = 1 + x2; if (lx < 0) sg = -sg; val += std::log(std::fabs(lx)); }
     if (lv && rough) std::copy(so.b.begin(), so.b.end(), F.begin()); else if (lv) second_back(o);
+    if (o && N.tp.size()) triplet_numbers(o + N.extra(N.S) + 24);
     return val;
+  }
+  // ---- Pairs of total spin 1 (`tp` of state.py): the bracket gets sum over pairs f(r) w, r the first distance, w = (1 - P) / 2. P, the exchange of the last places of the two electrons in the determinants over the
+  // determinants, is -1 for equal spins and Q_ji R_ij for opposite ones (i up, j down): Q = (rows of the down electrons) (inverse of the up ones), R = 1 / Q. When the rows change by a = dA / A and b = dB / B,
+  // dQ = b Q - Q a and dR = a R - R b, so the bracket changes by tr(th_up a) + tr(th_down b), th_up = R G2 - G1 Q, th_down = Q G1 - G2 R, G1_ij = -f R_ij / 2, G2_ji = -f Q_ji / 2 ----
+  struct { vector<double> e, r, f, f1, f2, w, Q, R, G1, G2, th[2], g; vector<real> Ba[2]; } tr;
+  void touch(double r, int l, double &f, double &d1, double &d2) const { // contact term l: f, f' / r, f''
+    const double a = std::sqrt(N.rs) / TOUCH[l], i2 = 1 / (N.rc * N.rc), z = std::max(0., 1 - r * r * i2), e = std::exp(-a * r) * z; f = e * z * z, d1 = -e * z * (a * z / r + 6 * i2), d2 = e * (a * a * z * z + 12 * a * r * i2 * z - 6 * i2 * z + 24 * i2 * i2 * r * r); }
+  double triplets(int lv) {
+    const int m = N.nup, Sm = (m + 7) / 8 * 8, K = (int)N.tp.size() - 2; const size_t one = (size_t)m * Sm; const double i2 = 1 / (N.rc * N.rc); double sum = 0;
+    tr.e.resize(D * n * S), tr.r.resize(n * S); for (auto *v : {&tr.f, &tr.f1, &tr.f2, &tr.w}) v->assign(n * S, 0.);
+    for (auto *v : {&tr.Q, &tr.R, &tr.G1, &tr.G2}) v->assign(one, 0.); times(so.X[1].data(), Sm, m, m, M[0].data(), Sm, Sm, tr.Q.data(), Sm), times(so.X[0].data(), Sm, m, m, M[1].data(), Sm, Sm, tr.R.data(), Sm);
+    for (int i = 0; i < n; i++) { double *r2 = &tr.r[i * S], *e[D]; for (int c = 0; c < D; c++) e[c] = &tr.e[(c * n + i) * S];
+      IVDEP for (int j = 0; j < n; j++) r2[j] = 1e30;
+      for (int a = 0; a < N.np; a++) { const double *pt = &N.pts[a * D];
+        IVDEP for (int j = 0; j < n; j++) { double d[D], s = 0; for (int c = 0; c < D; c++) { double t = x[c * S + i] - x[c * S + j] - pt[c]; t -= N.box[c] * std::rint(t / N.box[c]); d[c] = t; s += t * t; }
+          const bool b = s < r2[j]; for (int c = 0; c < D; c++) e[c][j] = b ? d[c] : e[c][j]; r2[j] = b ? s : r2[j]; } }
+      for (int j = 0; j < i; j++) { const double r = std::sqrt(r2[j]); if (r >= N.rc) continue; double v[3] = {}, f, d1, d2; const int k = (int)(r / H_);
+        for (int l = 0; l < 2; l++) touch(r, l, f, d1, d2), v[0] += N.tp[l] * f, v[1] += N.tp[l] * d1, v[2] += N.tp[l] * d2;
+        for (int l = std::max(0, k - 1); l < std::min(K, k + 3); l++) shape2(r, l, i2, f, d1, d2), v[0] += N.tp[2 + l] * f, v[1] += N.tp[2 + l] * d1, v[2] += N.tp[2 + l] * d2;
+        const double w = same(i, j) ? 1. : 0.5 * (1 - tr.Q[(i - m) * Sm + j] * tr.R[j * Sm + i - m]);
+        for (int u : {i * S + j, j * S + i}) tr.f[u] = v[0], tr.f1[u] = v[1], tr.f2[u] = v[2], tr.w[u] = w; sum += w * v[0]; } }
+    if (!lv) return sum;
+    tr.g.assign(D * S, 0.); for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) { const double *e = &tr.e[(c * n + i) * S], *f = &tr.f1[i * S], *w = &tr.w[i * S]; double t = 0; IVDEP for (int j = 0; j < n; j++) t += w[j] * f[j] * e[j]; tr.g[c * S + i] = t; }
+    for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) { const double k = -0.5 * tr.f[i * S + m + j]; tr.G1[i * Sm + j] = k * tr.R[i * Sm + j], tr.G2[j * Sm + i] = k * tr.Q[j * Sm + i]; }
+    static thread_local vector<double> t; t.resize(one); for (int s = 0; s < 2; s++) { vector<double> &h = tr.th[s]; h.resize(one); const vector<double> &a = s ? tr.Q : tr.R, &b = s ? tr.G1 : tr.G2, &c = s ? tr.G2 : tr.G1, &d = s ? tr.R : tr.Q;
+      times(a.data(), Sm, m, m, b.data(), Sm, Sm, h.data(), Sm), times(c.data(), Sm, m, m, d.data(), Sm, Sm, t.data(), Sm); for (size_t k = 0; k < one; k++) h[k] -= t[k]; }
+    return sum;
+  }
+  void triplet_numbers(double *o) const { // d log|psi| / d tp
+    const double i2 = 1 / (N.rc * N.rc); const int K = (int)N.tp.size() - 2; for (int i = 0; i < n; i++) for (int j = 0; j < i; j++) { const double r = std::sqrt(tr.r[i * S + j]), w = tr.w[i * S + j] / lx; if (r >= N.rc) continue; double f, d1, d2; const int k = (int)(r / H_);
+      for (int l = 0; l < 2; l++) touch(r, l, f, d1, d2), o[l] += w * f; for (int l = std::max(0, k - 1); l < std::min(K, k + 3); l++) o[2 + l] += w * shape0(r, l, i2); } }
+  // second derivatives of the exchanges P along every direction, two rows at once, and those with the functions f; `Ba`: slopes of the orbitals times the inverse
+  double triplet_lap(const real *Jx, int SD) {
+    const int m = N.nup, Sm = (m + 7) / 8 * 8, nD = n * D; const size_t one = (size_t)m * Sm; double sum = 0; static thread_local vector<real> a, b, Q, R, G1, G2, dQ, dR, aG, bG, t; auto real_ = [&](vector<real> &u, const vector<double> &v) { u.resize(one); for (size_t k = 0; k < one; k++) u[k] = v[k]; };
+    real_(Q, tr.Q), real_(R, tr.R), real_(G1, tr.G1), real_(G2, tr.G2); for (auto *v : {&dQ, &dR, &aG, &bG, &t}) v->assign(one, 0);
+    for (int i = 0; i < n; i++) for (int j = 0; j < i; j++) sum += 2 * tr.w[i * S + j] * (tr.f2[i * S + j] + (D - 1) * tr.f1[i * S + j]);
+    for (int c = 0; c < nD; c++) { a.assign(one, 0), b.assign(one, 0); double s = 0;
+      for (int al = 0; al < DP; al++) for (int i = 0; i < m; i++) { const real y = Jx[(size_t)(al * n + i) * SD + c], z = Jx[(size_t)(al * n + m + i) * SD + c], *p = &tr.Ba[0][al * one + i * Sm], *q = &tr.Ba[1][al * one + i * Sm]; real *u = &a[i * Sm], *v = &b[i * Sm]; IVDEP for (int j = 0; j < m; j++) u[j] += y * p[j], v[j] += z * q[j]; }
+      times(b.data(), Sm, m, m, Q.data(), Sm, Sm, dQ.data(), Sm), times(Q.data(), Sm, m, m, a.data(), Sm, Sm, t.data(), Sm); IVDEP for (size_t k = 0; k < one; k++) dQ[k] -= t[k];
+      times(a.data(), Sm, m, m, R.data(), Sm, Sm, dR.data(), Sm), times(R.data(), Sm, m, m, b.data(), Sm, Sm, t.data(), Sm); IVDEP for (size_t k = 0; k < one; k++) dR[k] -= t[k];
+      times(a.data(), Sm, m, m, G1.data(), Sm, Sm, aG.data(), Sm), times(b.data(), Sm, m, m, G2.data(), Sm, Sm, bG.data(), Sm);
+      for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) { const double q = dQ[j * Sm + i], r = dR[i * Sm + j]; s -= tr.f[i * S + m + j] * q * r + 2 * (q * aG[i * Sm + j] + r * bG[j * Sm + i]); }
+      const int k = c % n; const double *f = &tr.f1[k * S], *e = &tr.e[c * S]; // the function moves with electron k
+      if (k < m) for (int j = 0; j < m; j++) s -= f[m + j] * e[m + j] * (dQ[j * Sm + k] * R[k * Sm + j] + Q[j * Sm + k] * dR[k * Sm + j]); else for (int i = 0; i < m; i++) s -= f[i] * e[i] * (dQ[(k - m) * Sm + i] * R[i * Sm + k - m] + Q[(k - m) * Sm + i] * dR[i * Sm + k - m]);
+      sum += s; }
+    return sum / lx;
   }
   // backwards: V = inverse C^T / x, Y = sum_a V^a B^a + inverse Z (lifts), U = inverse - Y / x: weights of the slopes and values of the orbitals; E, O: the same for each wave (times cos, sin and turned by a slope);
   // G: d log|psi| over the rows (places, fields); then the pairs. F: over the last coordinates, wg: the part of it that goes through W
@@ -737,7 +810,8 @@ struct Walk {
       for (int a = 0; a < D; a++) times(&so.C[s][a * Sm], D * Sm, m, m, it.data(), Sm, Sm, &VT[a * Sm], D * Sm); // [l][a][k]
       for (int a = 0; a < D; a++) times(&so.T[s][a * Sm], D * Sm, m, m, &VT[a * Sm], D * Sm, Sm, Yt.data(), Sm, a == 0);
       if (N.nq) { Zt.assign(one, 0.); for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) Zt[i * Sm + j] = lw[s].Z[j * Sm + i]; times(Zt.data(), Sm, m, m, it.data(), Sm, Sm, Yt.data(), Sm, false); }
-      for (int k = 0; k < m; k++) for (int i = 0; i < m; i++) { Y_[k * Sm + i] = Yt[i * Sm + k], U[k * Sm + i] = M[s][k * Sm + i] - il * Yt[i * Sm + k]; for (int a = 0; a < D; a++) V[(k * D + a) * Sm + i] = il * VT[(i * D + a) * Sm + k]; }
+      static thread_local vector<double> mt; if (N.tp.size()) mt.resize(one), times(M[s].data(), Sm, m, m, tr.th[s].data(), Sm, Sm, mt.data(), Sm);
+      for (int k = 0; k < m; k++) for (int i = 0; i < m; i++) { Y_[k * Sm + i] = Yt[i * Sm + k], U[k * Sm + i] = M[s][k * Sm + i] - il * Yt[i * Sm + k] + (N.tp.size() ? il * mt[k * Sm + i] : 0.); for (int a = 0; a < D; a++) V[(k * D + a) * Sm + i] = il * VT[(i * D + a) * Sm + k]; }
       auto slope = [&](const double *K, const double *kp, const double *E, const double *O, int i0, int i1) { for (int a = 0; a < D; a++) { double *g = G + a * S + lo; const double x = K[a]; IVDEP for (int i = i0; i < i1; i++) g[i] += x * O[i]; } for (int t = 0; t < D2; t++) { double *g = G + (D + t) * S + lo; const double x = kp[t]; IVDEP for (int i = i0; i < i1; i++) g[i] += x * E[i]; } };
       for (int h = s; h < (N.joint ? 2 : s + 1); h++) { const Net::Orb &q = N.orb[h]; const int i0 = N.joint && h ? N.nup : 0, i1 = N.joint && !h ? N.nup : m; so.E[h].resize(q.nq * Sm), so.O[h].resize(q.nq * Sm);
         for (int u = 0, e = 0; u < q.nq; u++) { const double *K = &q.q[u * D], *cs = &oc[h][u * Sm], *sn = &os[h][u * Sm]; double kp[D2], *xc = &tm[0], *xs = xc + S, *E = &so.E[h][u * Sm], *O = &so.O[h][u * Sm]; std::fill(xc, xc + 2 * S, 0.); kappa(K, h, kp);
@@ -818,6 +892,7 @@ struct Walk {
         for (int k = 0; k < l.nk; k++) { kappa(&l.K[k * D], s, kp); for (int a = 0; a < DP; a++) kq[a * Sk + k] = a < D ? l.K[k * D + a] : kp[a - D]; }
         for (int a = 0; a < DP; a++) { const double *x = &kq[a * Sk]; for (int i = 0; i < m; i++) { const double *u = &q.ft[0][i * Sk], *v = &q.ft[1][i * Sk]; double *y = &a0[i * Sk], *z = &a1[i * Sk]; if (a < D) { IVDEP for (int k = 0; k < l.nk; k++) y[k] = x[k] * v[k], z[k] = x[k] * u[k]; } else IVDEP for (int k = 0; k < l.nk; k++) y[k] = -x[k] * u[k], z[k] = x[k] * v[k]; }
           zt.assign(one, 0.), times(a0.data(), Sk, m, l.nk, q.V[0].data(), Sm, Sm, zt.data(), Sm, false), times(a1.data(), Sk, m, l.nk, q.V[1].data(), Sm, Sm, zt.data(), Sm, false); for (size_t i = 0; i < one; i++) Zb[a * one + i] += zt[i]; } } // less Re sum_K (slope of f_Ki) V_Kj
+      if (N.tp.size()) tr.Ba[s] = Ba;
       for (int a = 0; a < DP; a++) for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) Bt[a * one + i * Sm + j] = Ba[a * one + j * Sm + i], Tt[a * one + i * Sm + j] = 2 * il * Zb[a * one + j * Sm + i] - Ba[a * one + j * Sm + i];
       for (int a = 0; a < D; a++) for (int b = 0; b < DP; b++) times(&Cr[a * Sm], D * Sm, m, m, &Bt[b * one], Sm, Sm, &Yc[(a * DP + b) * one], Sm);
       for (int a = 0; a < DP; a++) for (int b = 0; b < DP; b++) for (int i = 0; i < m; i++) { const size_t r = i * Sm; const real *g = &Gm[(size_t)(a * n + lo + i) * SG + b * n + lo]; const real *p = &Ba[a * one + r], *q = &Tt[b * one + r], *u[D], *v[D], w = 2 * il; real t = 0; for (int c = 0; c < D; c++) u[c] = &Ab[(c * DP + a) * one + r], v[c] = &Yc[(c * DP + b) * one + r];
@@ -854,10 +929,12 @@ struct Walk {
       for (int a = 0; a < nD; a++) rp[a] = &G2[(size_t)a * nD]; gemm(rp.data(), nD, nD, J, SD, SD, G3.data(), SD);
       double sum = 0; for (int a = 0; a < nD; a++) { const real *p = &db[(size_t)a * SD], *q = &G3[(size_t)a * SD]; real t = 0; IVDEP for (int x = 0; x < nD; x++) t += p[x] * q[x]; sum += t; } lap += il * sum; }
     if (N.nq) lap += lifts_cross(Gm, SG);
+    if (N.tp.size()) lap += triplet_lap(Jx.data(), SD);
     // |gradient of x|^2 / x^2: all of the gradient less that of the determinants
     { static thread_local vector<double> g; g.assign(SD, 0.); double t = 0; for (int s = 0; s < N.dets(); s++) { const int m = N.nsp(s), lo = s ? N.nup : 0, Sm = (m + 7) / 8 * 8; e1.assign(DP * m, 0.);
         for (int i = 0; i < m; i++) { for (int a = 0; a < DP; a++) e1[a * m + i] = G[a * S + lo + i] + (a < D ? so.wg[a * S + lo + i] : 0.); }
         own_slopes(s, e1.data()); for (int a = 0; a < DP; a++) for (int i = 0; i < m; i++) { const double y = e1[a * m + i]; const real *r = &Jx[(size_t)(a * n + lo + i) * SD]; IVDEP for (int x = 0; x < nD; x++) g[x] += y * r[x]; } }
+      if (N.tp.size()) for (int a = 0; a < D; a++) for (int i = 0; i < n; i++) g[a * n + i] += il * tr.g[a * S + i];
       for (int x = 0; x < nD; x++) t += g[x] * g[x]; lap -= t; }
     return lap;
   }
@@ -877,10 +954,12 @@ struct Walk {
         for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) t1[a * one + j * Sm + i] = -f * (t2[i * Sm + j] + (i == j) * A); }
       for (int a = 0; a < DP; a++) { double *r = &Rr[(size_t)a * l.nk * Sm], *z = &Ri[(size_t)a * l.nk * Sm]; times(q.f[0].data(), Sm, l.nk, m, &t1[a * one], Sm, Sm, r, Sm), times(q.f[1].data(), Sm, l.nk, m, &t1[a * one], Sm, Sm, z, Sm);
         for (int k = 0; k < l.nk; k++) { double kp[D2]; kappa(&l.K[k * D], s, kp); const double *u = &q.f[0][k * Sm], *v = &q.f[1][k * Sm], x = a < D ? l.K[k * D + a] : kp[a - D]; for (int i = 0; i < m; i++) if (a < D) r[k * Sm + i] -= x * v[i], z[k * Sm + i] += x * u[i]; else r[k * Sm + i] += x * u[i], z[k * Sm + i] += x * v[i]; } }
-      const int *e = l.e.data(); const double *w = l.w.data(); static thread_local vector<real> br, bi; br.resize(SP), bi.resize(SP);
+      const int *e = l.e.data(); const double *w = l.w.data(); static thread_local vector<real> br, bi, B, Gs; br.resize(SP), bi.resize(SP); const size_t cnt = l.e.size() / 4; if (N.pure) B.assign(2 * cnt * SP, 0);
       for (size_t k = 0; k < l.e.size() / 4; k++, e += 4, w += NB) { const double *er = &q.E[0][e[1] * Sm], *ei = &q.E[1][e[1] * Sm];
         for (int a = 0; a < DP; a++) { const double *rr = &Rr[((size_t)a * l.nk + e[0]) * Sm], *ri = &Ri[((size_t)a * l.nk + e[0]) * Sm]; real *u = &br[a * m], *v = &bi[a * m]; IVDEP for (int i = 0; i < m; i++) u[i] = er[i] * rr[i] - ei[i] * ri[i], v[i] = er[i] * ri[i] + ei[i] * rr[i]; }
-        for (int b = 0; b < NB; b++) { real *u = &dP[s][(size_t)(b * nq + e[2]) * SP], *v = u + half; const real x = w[b], y = w[b] * e[3]; IVDEP for (int i = 0; i < DP * m; i++) u[i] += x * br[i], v[i] += y * bi[i]; } } }
+        if (N.pure) { real *u = &B[(size_t)N.lk[s].pos[k] * SP], *v = u + cnt * SP; const real y = e[3]; IVDEP for (int i = 0; i < DP * m; i++) u[i] = br[i], v[i] = y * bi[i]; }
+        for (int b = 0; b < NB; b++) { real *u = &dP[s][(size_t)(b * nq + e[2]) * SP], *v = u + half; const real x = w[b], y = w[b] * e[3]; IVDEP for (int i = 0; i < DP * m; i++) u[i] += x * br[i], v[i] += y * bi[i]; } }
+      if (N.pure) { const int lo = s ? N.nup : 0; Gs.assign((size_t)DP * m * SP, 0); for (int a = 0; a < DP; a++) for (int c = 0; c < DP; c++) for (int i = 0; i < m; i++) { const real *g = &Gm[(size_t)(a * n + lo + i) * SG + c * n + lo]; std::copy(g, g + m, &Gs[(size_t)(a * m + i) * SP + c * m]); } sum += alike_cross(s, B, Gs, DP * m, SP); } }
     const int S0 = pad<real>(DP * m0), S1 = pad<real>(DP * m1); Gx.assign((size_t)DP * m0 * S1, 0), H.assign((size_t)2 * NB * nq * S1, 0); // products of the rows of the two spins
     for (int a = 0; a < DP; a++) for (int i = 0; i < m0; i++) for (int b = 0; b < DP; b++) { const real *g = &Gm[(size_t)(a * n + i) * SG + b * n + m0]; std::copy(g, g + m1, &Gx[(size_t)(a * m0 + i) * S1 + b * m1]); }
     static thread_local vector<const real *> rp; rp.resize(2 * NB * nq); for (int k = 0; k < 2 * NB * nq; k++) rp[k] = &dP[0][(size_t)k * S0]; gemm(rp.data(), 2 * NB * nq, DP * m0, Gx.data(), S1, S1, H.data(), S1);
@@ -912,6 +991,7 @@ struct Walk {
     lam = F; for (int s = N.S - 1; s >= 0; s--) { if (!s) lamw = lam; backward(s, o); }
     double Ft[D] = {}; for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) Ft[c] += F[c * S + i];
     if (N.moves) for (int c = 0; c < D; c++) for (int b = 0; b < D; b++) for (int i = 0; i < n; i++) lam[c * S + i] -= Ft[b] * T[(b * D + c) * S + i];
+    if (N.tp.size()) for (int c = 0; c < D; c++) for (int i = 0; i < n; i++) lam[c * S + i] += tr.g[c * S + i] / lx;
     if (g) for (int i = 0; i < n; i++) for (int c = 0; c < D; c++) g[i * D + c] = lam[c * S + i];
     return val;
   }
@@ -1218,15 +1298,28 @@ Net *net_new(const int *I, const double *F, const double *box, const double *pts
 void net_free(Net *N) { delete N; }
 void net_joint(Net *N, int j) { N->joint = j; }
 void net_second(Net *N, double far, const double *A) { N->two = true, N->far = std::min(far, N->rc); for (int s = 0; s < 2; s++) std::copy(A + s * D * D, A + (s + 1) * D * D, N->Af[s]); } // switches the second-order terms on
+// two lifts of equal spin with exchange; widths of the law, and for each lift (both spins) half the sum of its waves, turned so that its transfer is the listed one
+void net_pure(Net *N, int blind, const double *width, const double *c0, const double *c1) { // blind: the contact terms and the second-order terms do not know the spins
+  N->pure = true, N->blind = blind; const double unit = N->nq ? N->Fs[0] * std::exp(0.) : 0;
+  for (int s = 0; s < 2; s++) { const Net::Lift &l = N->lf[s]; Net::Like &y = N->lk[s]; const int cnt = l.e.size() / 4; const double *c = s ? c1 : c0; y.at.assign(N->nq + 1, 0), y.to.assign(N->nq + 1, 0), y.by.resize(cnt), y.pos.resize(cnt);
+    for (int k = 0; k < cnt; k++) y.at[l.e[4 * k + 2] + 1]++; for (int k = 0; k < N->nq; k++) y.to[k + 1] = y.to[k] + (size_t)y.at[k + 1] * y.at[k + 1]; for (int k = 0; k < N->nq; k++) y.at[k + 1] += y.at[k];
+    vector<int> next(y.at.begin(), y.at.end() - 1); for (int k = 0; k < cnt; k++) y.pos[k] = next[l.e[4 * k + 2]]++, y.by[y.pos[k]] = k;
+    const size_t all = y.to[N->nq]; y.X.resize((NS - 1) * all), y.M.assign(all, 0.);
+    for (int w = 1; w < NS; w++) for (int k = 0; k < N->nq; k++) { const int m = y.at[k + 1] - y.at[k]; for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) { double q2 = 0; for (int d = 0; d < D; d++) { const double t = c[y.by[y.at[k] + i] * D + d] + c[y.by[y.at[k] + j] * D + d]; q2 += t * t; }
+      y.X[(w - 1) * all + y.to[k] + (size_t)i * m + j] = 0.5 * (N->Fs[w * N->nq + k] - unit * std::exp(-width[w] * q2)); } } } }
+void net_triplets(Net *N, int count) { N->tp.assign(count, 0.); } // switches the pairs of total spin 1 on (needs lifts and second-order terms)
 int net_size(const Net *N) { return N->size(); }
 static void set(Net *N, const double *p) {
   const int G = N->G, L = N->L; auto take = [&](vector<double> &v, int k) { v.assign(p, p + k), p += k; };
   take(N->t, NT);
   for (auto &o : N->orb) { o.w = o.w0; for (int e = 0; e < o.ne; e++) for (int j = 0; j < NT; j++) o.w[e] += N->t[j] * o.dw[e * NT + j]; }
   take(N->c, N->ns), take(N->b, N->ns), take(N->cs, 2 * N->nx), take(N->bs, 2 * N->nx), take(N->f, 3 * N->nps * (N->S + 1)), take(N->m, 3 * N->nps * N->S), take(N->cq, N->nq ? NB * NS : 0);
+  if (N->pure) for (int s = 0; s < 2; s++) { Net::Like &y = N->lk[s]; const size_t all = y.to[N->nq]; std::fill(y.M.begin(), y.M.end(), 0.);
+    for (int k = 0; k < N->nq; k++) { const int m = y.at[k + 1] - y.at[k]; for (int i = 0; i < m; i++) for (int j = 0; j < m; j++) { const size_t u = y.to[k] + (size_t)i * m + j; const double *a = &N->lf[s].w[NB * y.by[y.at[k] + i]], *b = &N->lf[s].w[NB * y.by[y.at[k] + j]]; for (int w = 1; w < NS; w++) { double t = 0; for (int e = 0; e < NB; e++) t += N->cq[e * NS + w] * a[e] * b[e]; y.M[u] += t * y.X[(w - 1) * all + u]; } } } }
   for (auto &r : N->R) take(r.u, N->C * N->K), take(r.H, G * (G + 1) / 2), take(r.V, G * (G + 1) / 2), take(r.W, L * (L + 1) / 2), take(r.mv, N->moves_()), take(r.J, N->wq), take(r.N, N->wq * (N->wq + 1) / 2), take(r.O, N->wq * G), take(r.x, N->wq), take(r.X, N->wq * (G + N->wq)), take(r.Y, G * N->wq);
   for (auto &r : N->R) { const int k = r.pw * N->moves_(); r.dm.assign(2 * N->moves_(), 0.), std::copy(p, p + k, r.dm.begin()), p += k; }
-  if (N->two) std::copy(p, p + 24, N->P2);
+  if (N->two) std::copy(p, p + 24, N->P2), p += 24;
+  take(N->tp, N->tp.size());
 }
 void net_run(Net *N, const double *p, long nw, const double *x, int lv, double *la, double *sg, double *g, double *o) {
   set(N, p); const int nd = N->n * D, P = N->size();
@@ -1262,21 +1355,23 @@ void net_order(Net *N, const double *p, long nw, const double *x, double *out) {
 #pragma omp critical
     for (int k = 0; k < m; k++) out[k] += t[k] / (double(nw) * N->n); }
 }
-// moves of all electrons. tau: time step in bohr^2 (spread sqrt(tau) per coordinate); drift: 1 along the gradient, kept below cap per electron, 0 plain. Positions in bohr
-double net_sample(Net *N, const double *p, long nw, double *x, double *la, int moves, double tau, int drift, double cap, uint64_t seed) {
-  set(N, p); const int nd = N->n * D; double acc = 0;
+// moves of all electrons. tau: time step in bohr^2 (spread sqrt(tau) per coordinate); drift: 1 along the gradient, kept below cap per electron, 0 plain. Positions in bohr. The walkers get the distribution
+// psi^2 (1 + guide |grad log psi|^2)
+double net_sample(Net *N, const double *p, long nw, double *x, double *la, int moves, double tau, int drift, double cap, uint64_t seed, double guide) {
+  set(N, p); const int nd = N->n * D, lv = drift || guide > 0; double acc = 0;
 #pragma omp parallel reduction(+ : acc)
-  { _mm_setcsr(_mm_getcsr() | 0x8040); Walk w(*N); vector<double> y(nd), g(nd), f(nd), v(nd), u(nd); w.rough = N->two;
+  { _mm_setcsr(_mm_getcsr() | 0x8040); Walk w(*N); vector<double> y(nd), g(nd), f(nd), v(nd), u(nd); w.rough = N->two && !(guide > 0);
+    auto extra = [&](vector<double> &g) { double s = 0; for (auto &q : g) q /= N->rs, s += q * q; return std::log1p(guide * s); };
     auto lim = [&](vector<double> &g, vector<double> &v) { for (int i = 0; i < N->n; i++) { double s = 0; for (int c = 0; c < D; c++) s += g[i * D + c] * g[i * D + c]; s = 1 / std::sqrt(1 + s * tau * tau / (cap * cap)); for (int c = 0; c < D; c++) v[i * D + c] = s * tau * g[i * D + c]; } };
 #pragma omp for schedule(dynamic)
     for (long i = 0; i < nw; i++) {
       std::mt19937_64 R(seed * 1000003ull + i); std::normal_distribution<double> Z; std::uniform_real_distribution<double> Un; double *X = x + i * nd;
-      double l = w.value(X, drift, drift ? g.data() : nullptr, nullptr); if (drift) { for (auto &q : g) q /= N->rs; lim(g, v); }
+      double l = w.value(X, lv, lv ? g.data() : nullptr, nullptr), a = lv ? extra(g) : 0; if (drift) lim(g, v);
       for (int m = 0; m < moves; m++) {
         double s = std::sqrt(tau), q = 0; for (int k = 0; k < nd; k++) { double z = Z(R); y[k] = X[k] + (drift ? v[k] : 0.) + s * z; q += z * z / 2; }
-        double t = w.value(y.data(), drift, drift ? f.data() : nullptr, nullptr);
-        if (drift) { for (auto &q : f) q /= N->rs; lim(f, u); for (int k = 0; k < nd; k++) { double z = (X[k] - y[k] - u[k]) / s; q -= z * z / 2; } } else q = 0;
-        if (std::isfinite(t) && std::log(Un(R)) < 2 * (t - l) + q) { std::copy(y.begin(), y.end(), X), l = t, acc += 1; if (drift) g.swap(f), v.swap(u); }
+        double t = w.value(y.data(), lv, lv ? f.data() : nullptr, nullptr), b = lv ? extra(f) : 0;
+        if (drift) { lim(f, u); for (int k = 0; k < nd; k++) { double z = (X[k] - y[k] - u[k]) / s; q -= z * z / 2; } } else q = 0;
+        if (std::isfinite(t) && std::log(Un(R)) < 2 * (t - l) + q + b - a) { std::copy(y.begin(), y.end(), X), l = t, a = b, acc += 1; if (drift) g.swap(f), v.swap(u); }
       }
       la[i] = l;
     } }

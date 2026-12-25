@@ -66,6 +66,10 @@ if not os.environ.get('SLOW'):
         from engine import Engine
 
         E = Engine(c, p, 'double')
+        if 'spin0' in p:  # the part of total spin 0, a sum over exchanges
+            from engine import SpinZero
+
+            E = SpinZero(Engine(c, p, 'float'), float(p['spin0']), exact=E)
         _q = lambda x: tuple(E.run(p, x, 0)[1::-1])
     except Exception as e:
         print('no compiled engine:', e)
@@ -198,7 +202,7 @@ card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms
 # the generic path of the verifier on recorded samples
 cell = CT.cell_from_instance(inst)
 el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f1(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
-some = max(8, 4 * round(16 * min(1, 26 / c.n) ** 2))  # 64 at 26 electrons; the generic one takes seconds per sample and grows like the cube of the size
+some = 8 if 'spin0' in p else max(8, 4 * round(16 * min(1, 26 / c.n) ** 2))  # 64 at 26 electrons; the generic one takes seconds per sample and grows like the cube of the size
 k = kept[:: max(1, len(kept) // some)]
 x = np.concatenate([a for a, _ in k])
 e = np.concatenate([b for _, b in k])

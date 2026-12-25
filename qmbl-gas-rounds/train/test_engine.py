@@ -47,6 +47,10 @@ def cases():
         ('bcc 16 alike, crystal, second order', q('bcc', 16, 0, 80), 1, 0, dict(rounds=2, K=5, shells=2, gr=2, lr=2, first=1)),
         ('triangular 7+5 crystal, second order', q('triangular', 7, 5, 40), 2, 1, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
         ('bcc 9+7 crystal, one determinant, second order', q('bcc', 9, 7, 80), 1, 0, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('square 5+5, total spin 0', q('square', 5, 5, 5), 1, 5, dict(rounds=2, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('sc 7+7, total spin 0, second order', q('sc', 7, 7, 5), 1, 7, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('square 5+5, two kinds, spin forces, second order', q('square', 5, 5, 5), 2, 5, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
+        ('square 9+9, total spin 0, second order', q('square', 9, 9, 5), 1, 9, dict(rounds=1, K=5, shells=2, gr=2, lr=1, first=1)),
     ]:
         c = state.Cell(ins['lattice'], ins['params']['N_up'] + ins['params']['N_dn'])
         p = numbers(c, rng, ch=ch, **kw)
@@ -71,6 +75,11 @@ def cases():
         if 'waves' in name and spins == 2:
             p['cq'] = rng.standard_normal((3, 4))
             p |= {k: 0.2 * rng.standard_normal((2, len(p['c']))) for k in ('cs', 'bs')}
+        if 'total spin 0' in name:
+            p |= {'pure': 1, 'cq': rng.standard_normal((3, 4))}
+            p |= {'tp': rng.standard_normal(9)} if 'second order' in name else {}  # with the pairs of total spin 1
+        if 'spin forces' in name:
+            p |= {'equal': 1, 'cq': rng.standard_normal((3, 4)), 'tp': rng.standard_normal(9)}
         if 'second order' in name:
             p['P2'] = 0.06 * rng.standard_normal((2, 4, 3))
             p |= {'far': 0.8 * c.rc} if 'short' in name else {}
