@@ -1,0 +1,58 @@
+{
+  "title": "Independent audit spin-1 checkerboard arbitrary uncrossed-plaquette separability and diagonal-chain ground exchange constraints",
+  "status": "PASS strongest floor −3001/2000. Exact alternate direct rational complex PSD, independent covering/geometry/chain, prior upper fresh replay. No phase or general arbitrary-partition claims.",
+  "input": {
+    "archive": "qmbl_checkerboard_s1_stateclass.tar.gz",
+    "sha256": "c0d1e7361f3d958daa3d05c7ab37c09cd0d073f0820d60d2254e0c33fb754c7c",
+    "parts": [
+      "bde050a32a9a94e019212f5a4b7ceae4d8a4a3f3",
+      "9f7989a0d47cf068cb419fedf788e6cf2469c935"
+    ],
+    "parts_concat_sha_verified": true,
+    "manifest_all_verified": true,
+    "prior_upper_archive": "qmbl_checkerboard_one_tdl_upper_verified.tar.gz",
+    "prior_upper_sha256": "494a4d2102072a0f2b8ca38674724f63735188febe0050e803342dc31f76c8c3",
+    "prior_upper_blob": "344af6b3d71fa3b61757e6c195f874e3f3bf6fd0",
+    "prior_lower": "https://github.com/jjoshua2/open-problems/tree/d72b7218fd7a0270471f0e0616c3c47448c26bb4/research/certified-checkerboard-crossedruby-tdl",
+    "prior_lower_scope": "registered.json exact same ID b619bb83... −333/200, weighted loop4 composite multiplets; previously verified proof imported, not rerun here."
+  },
+  "source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "tdl/Heisenberg/checkerboard_inf_S1.json",
+    "raw": {
+      "pinned": "b619bb83ff09dbea46552ccc28da0336684da25c",
+      "live": "b619bb83ff09dbea46552ccc28da0336684da25c"
+    },
+    "license": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+    "primary": "Schäfer, Placke, Benton, Moessner PRL131 096702 (2023), https://arxiv.org/pdf/2210.07235v3 Fig1(c,d) visually checked and Table I. Actual checkerboard planar pyrochlore spin1 physical S·S all J=1. QMBL raw 4× physical TDL, verified raw −6.1356 for published nominal −1.5339(5), not strict endpoint."
+  },
+  "blobs": {
+    "independent_direct_rational_field_code": "f1327ee2103e050af76c34c679f3017404cb1e60",
+    "independent_direct_rational_field_log": "3d82c2b973a7d2ee19853fbfe65d1b2b774186e4",
+    "independent_geometry_code": "fc343a2b66f2d65b55634509aab402aef8c12618",
+    "independent_geometry_log": "5d048850531e2aa2f27776be21122d997051456d",
+    "fresh_original_chain_log": "0490879d875bb2a6729c72312195d596df9ce970",
+    "independent_chain_code": "2627214c406921ba2801da70c3f29f0ef08a687b",
+    "independent_chain_log": "8d51a080a8e15fd6647242a72d051e51d70a4798",
+    "prior_upper_replay_log": "901fca0dff735ea27cb4e0007a32014df377e663"
+  },
+  "review": [
+    "Independent geometry all unordered torus spin pairs: every side NN (degree4) plus two diagonal neighbors along + slope odd parity / − slope even parity, degree6, 3N bonds, no duplicate. Crossed K4 anchored at odd parity squares; each corner belongs two tetra, every bond counted once. Partition into 2×2 *uncrossed* blocks with origins (even,even) or equivalent (odd,odd), not crossed-block or arbitrary partitions. Every crossed K4 consists two internal side edges on two distinct plaquette blocks and four K2,2 cross edges; each ring side occurs once, no omitted term. Explicit both tilings and chains on 6×8,12×12,12×24,16×18. Compatible large even tori and van Hove limits via bounded finite-range boundary correction.",
+    "For product of arbitrary block density matrices (allow mixed and magnetized), inter-block K2,2 expectation is (m_i+m_j)·(m_k+m_l) because product; ≥−(|m_i+m_j|²+|m_k+m_l|²)/2 by squared-norm nonnegativity, exact. Summing gives per block h=Trρ H_ring−1/2Σ_edge|m_i+m_j|². Exact independent coefficient-matrix identity Σedge squares=|Tmean|²+|Amean|²+|Bmean|² with T=Σm, A=m0−m2, B=m1−m3 cyclic. Completing square gives h+6=min_{t,a,b}[Trρ(H_ring+6I−t·T−a·A−b·B)+(|t|²+|a|²+|b|²)/2]. Minimizers exactly moments; each |mi|≤1 because spin1 maximum along any direction, so |t|≤4, |a|,|b|≤2. Full Hermitian smallest eigenvalue lower suffices for all density matrices, no assumption pure or singlet.",
+    "SU2 global rotation sends t to nonnegative z, if zero choose arbitrary z. Ring swap 0↔2 leaves H,T,B and flips A, so choose a_z≥0, then axial rotation choose a_y=0,a_x≥0 (also valid a perpendicular part zero). Swap1↔3 independently choose b_z≥0 without affecting T,A. Complex conjugation in standard Sz basis sends S_y→−S_y, other components real, leaves H unchanged, choose b_y≥0; b_x unrestricted signed. This maps every admissible field to checked six-variable box and norm ball; invariances are spectral (antiunitary okay), penalty rotation/swap invariant. No missing field directions when t or a vanishes. Independent covering reconstruction exact D=1024 factor, longest-width split first tied index, closed partition, strict discard criteria (zero inside signed intervals), all 1538 leaf boxes covered, 15725 unique tested vertices, no discards in actual input; min interpolation slack 6031/640000000. At any x in box use product barycentric weights α≥0 summing1 with x=Σαv. λ_min of affine Hermitian pencil concave, so f(x)≥Σα e(v)−(Σα|v|²−|x|²)/2≥min corner e−Σ width²/8 using each independent Bernoulli variance t(1−t)w²≤w²/4. No derivative/Hessian/floating assumptions; exact all leaf inequality ≥−1/500.",
+    "Independent direct physical spin matrix actions on 81 m-basis words: congruence by diag(1,√2,1)^⊗4 invertible; G untouched sites diag(1,2,1), Z=diag(1,0,−1), X adjacent +1, Y=i×real antisymmetric (row−column signs), ring H sum XX−Yreal Yreal+ZZ. Tz,Ax,Az,Bx,By,Bz constructed directly, not source Kronecker function. Common rational denominator C=2D²×10^7, exact R+iJ matrices in coefficients; values reduced by exact .001. Cholesky only proposal with .00025 reserve, quantized dyadic F=(U+iW)/2^25. Row squared norm exact Python int bound ≤signed64, verifies every real/imag Gram partial via complex Cauchy; summed or subtracted int64 Gram terms safe because total absolute products ≤row max, no assumption floating factors accurate. Original checker rounds M toward zero and subtracts 2*81=162 diag; each complex entry rounding L1 error<2, reserve dominates whole offdiag + diag, so lower matrix valid. Alternate bypasses this entirely by direct rational residual S²R−C(UU^T+WW^T), S²J−C(WU^T−UW^T) in arbitrary Python ints, exact Hermitian symmetry and row L1 diagonal dominance. All 15725 vertices pass independently, min direct residual numerator 5649692085535111706050560, divided C floor 269398311878, max row square 319617750466631216, no overflow. Thus f≥−.002 and h≥−6.002 per block, physical per-site ≥−3001/2000=−1.5005. Only strongest tight grid independently rerun; weaker floor follows immediately.",
+    "Linear extension to convex mixtures of states product over specified equivalent uncrossed tilings (including classical shared randomness); every component obeys lower, no reliance on mixture's local moment zero. This is stronger than preceding zero-local-moment independent-ring exclusions. Not claim arbitrary partition into four-site clusters, entanglement of every individual pair, or phase distinction among dressed VBC/magnetic/spin-liquid. Prior exact 2×6 block upper fresh independent integer checker passed 73789 states and 692120 unordered transitions; archive SHA verified; q integer fixed Mz and complement invariant ensures boundary means zero. Exact Uraw physical = −10990077262549558127521973246/7268926248882336030592859151 ≈−1.511925817687, upward U=−1.511925817 valid TDL. Energy gap Lsep−U=.011425817. For decomposition ρ=pσ_sep+(1−p)τ, e≥pLsep+(1−p)Lfree; if e≤U then 1−p≥(Lsep−U)/(Lsep−Lfree)=11425817/164500000 with previously strict −1.665 global lower. This bounds non-separable remainder weight in any such decomposition (energy witness/best separable weight), not entanglement entropy or all partition k-producibility.",
+    "Diagonal graph disjoint cycles along straight slope; independently walked and partitioned all vertices and each bond covered exactly 11 times by translated open 12-spin intervals on large compatible tori. Spin1 12-chain SU2 invariant, integer spin irreps all have Mz0, floor full Hilbert. Marshall gauge odd bipartite digit sum changes each allowed nearest spin-exchange by −1; physical ladder √2×√2/2=1, diagonal mi mj. Positive frozen binary64 vector decoded exact rational common denominator; alternate balanced positive/negative site sets sorted independent base3, explicit Python int row sums, matches original fresh chain replay 73789 states, 761332 exchanges, min q=1048035210536099. Exact min row ratio after /11 =−53808198482384239/37762523586084528, downward floor −1424910027/10^9. For nonpositive offdiag Marshall matrix, diagonal congruence by positive q of H−L I gives nonnegative row sums, symmetric diag dominant PSD, no use of optimizer accuracy. Summing translated intervals and dividing 11 yields H_diag≥N Ldiag, diagonal count N. Thus ground side total/site ≤U−Ldiag=−8701579/10^8; 2N side bonds mean ≤−8701579/2·10^8. Rules out zero-side-exchange states and nonmagnetic independent-chain products (side edges connect opposite parity chains). Connected only if moments vanish; not exclude arbitrary magnetized chain products, not spin phase or gap."
+  ],
+  "exact_results": {
+    "separable_floor": "-3001/2000",
+    "unrestricted_upper": "-1511925817/1000000000",
+    "separation": "11425817/1000000000",
+    "minimum_nonseparable_weight": "11425817/164500000",
+    "unrestricted_lower_dependency": "-333/200",
+    "diag_chain_floor": "-1424910027/1000000000",
+    "side_exchange_upper_per_site": "-8701579/100000000",
+    "side_mean_per_bond_upper": "-8701579/200000000"
+  }
+}

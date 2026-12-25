@@ -1,0 +1,6 @@
+ALT GEOM 6 8 48 144 96 48 two equivalent uncrossed tilings and chains [(24, 2)]
+ALT GEOM 12 12 144 432 288 144 two equivalent uncrossed tilings and chains [(12, 12)]
+ALT GEOM 12 24 288 864 576 288 two equivalent uncrossed tilings and chains [(24, 12)]
+ALT GEOM 16 18 288 864 576 288 two equivalent uncrossed tilings and chains [(144, 2)]
+SEP gap 11425817/1000000000 minimum nonseparable decomposition weight 11425817/164500000
+SIDE exchange total per site -8701579/100000000 mean per side bond -8701579/200000000
