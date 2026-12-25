@@ -2763,3 +2763,16 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | Holstein/chain_51_O_f25_w1_g1.5 | -8194223/100000 t, total | -8194223/100000 | HOL-PHONON2 | ready, original finite certificate |
 | Holstein/chain_51_O_f25_w1_g2 | -1165407/10000 t, total | -1165407/10000 | HOL-PHONON2 | ready, original finite certificate |
 | Holstein/chain_60_O_e4_w1_g1 | -6274019/500000 t, total | -6274019/500000 | HOL-PHONON2 | ready, original finite certificate |
+
+
+## Hubbard–Holstein full-phonon dimer transfer (2026-12-25 UTC)
+
+[Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/0b2cfd758a914e55c3ad3498654ca6426196255f/research/certified-hubbard-holstein-infinite-phonon). Extends the Holstein Schur-tail certificate with local U/2 doubly occupied term and exact AP residual free kinetic. 43 screened; five strict verified improvements, 38 nonwinners retained. All nine nontrivial local blocks independently reconstructed and Gram-certified; source coupling lambda verified, conservative larger g² justified by evenness/concavity. Per-site t and storage totals as usual; not a phase or upper bound.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -980423/500000 t | -980423/15625 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -2355159/1000000 t | -2355159/31250 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -2125771/1000000 t | -2125771/31250 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -420519/200000 t | -420519/6250 | HH-PHONON2 | ready, original stronger certificate |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -10621/5000 t | -669123/625 | HH-PHONON2 | ready, original stronger certificate |
