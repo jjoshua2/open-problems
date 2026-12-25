@@ -1,0 +1,2372 @@
+[
+  {
+    "id": "HEG3D/bcc_216_P_108_108_100",
+    "source_sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      108,
+      108
+    ],
+    "rs": "100",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-22588443/12500000",
+    "conditional_retired_line": "3544",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      918,
+      918
+    ],
+    "cube_M": 3,
+    "last_norms": [
+      14,
+      14
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-22217529062481485759/2500000000000000000000",
+    "lower_total": "-599873284687000115493/312500000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_125",
+    "source_sha": "3143dea20ecc832aa6d16845d0c942ab4881fd03",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      108,
+      108
+    ],
+    "rs": "125",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-568404/390625",
+    "conditional_retired_line": "3545",
+    "conditional_retired_key": "ZPF `rs125`",
+    "integer_sums": [
+      918,
+      918
+    ],
+    "cube_M": 3,
+    "last_norms": [
+      14,
+      14
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-27842529062481485759/3906250000000000000000",
+    "lower_total": "-751748284687000115493/488281250000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_80",
+    "source_sha": "816a244776a75886f62fc76f37dcf39c1b29985e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      108,
+      108
+    ],
+    "rs": "80",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-28037097/12500000",
+    "conditional_retired_line": "3542",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      918,
+      918
+    ],
+    "cube_M": 3,
+    "last_norms": [
+      14,
+      14
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-17717529062481485759/1600000000000000000000",
+    "lower_total": "-478373284687000115493/200000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_90",
+    "source_sha": "66bbb27578928b6efafc5f3209c1789c4080ceef",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      108,
+      108
+    ],
+    "rs": "90",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-25016229/12500000",
+    "conditional_retired_line": "3543",
+    "conditional_retired_key": "ZPF `rs90`",
+    "integer_sums": [
+      918,
+      918
+    ],
+    "cube_M": 3,
+    "last_norms": [
+      14,
+      14
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-19967529062481485759/2025000000000000000000",
+    "lower_total": "-19967529062481485759/9375000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_100",
+    "source_sha": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      216,
+      0
+    ],
+    "rs": "100",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-22588443/12500000",
+    "conditional_retired_line": "3548",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      2850,
+      0
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      22,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-15884297187479307613/1800000000000000000000",
+    "lower_total": "-47652891562437922839/25000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_125",
+    "source_sha": "67d67cf41dc7f1b93b6f3e10266d049bea9a6e13",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      216,
+      0
+    ],
+    "rs": "125",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-568404/390625",
+    "conditional_retired_line": "3549",
+    "conditional_retired_key": "ZPF `rs125`",
+    "integer_sums": [
+      2850,
+      0
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      22,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-19934297187479307613/2812500000000000000000",
+    "lower_total": "-59802891562437922839/39062500000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_80",
+    "source_sha": "23d0c44aa1f477090011a1acbbe044846d0aa144",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      216,
+      0
+    ],
+    "rs": "80",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-28037097/12500000",
+    "conditional_retired_line": "3546",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      2850,
+      0
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      22,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-12644297187479307613/1152000000000000000000",
+    "lower_total": "-37932891562437922839/16000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_90",
+    "source_sha": "e044a06fefc8c31400dc4ff997b35d65a0612393",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      216,
+      0
+    ],
+    "rs": "90",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-25016229/12500000",
+    "conditional_retired_line": "3547",
+    "conditional_retired_key": "ZPF `rs90`",
+    "integer_sums": [
+      2850,
+      0
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      22,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "16615937501089073/125000000000000000",
+    "lower_physical": "-14264297187479307613/1458000000000000000000",
+    "lower_total": "-14264297187479307613/6750000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_100",
+    "source_sha": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      256,
+      256
+    ],
+    "rs": "100",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-1672858/390625",
+    "conditional_retired_line": "3552",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      3806,
+      3806
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      26,
+      26
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-2844427354802355931079/320000000000000000000000",
+    "lower_total": "-2844427354802355931079/625000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_125",
+    "source_sha": "46491869fc1879b465c139357c3bdcbc39d81f77",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      256,
+      256
+    ],
+    "rs": "125",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-1347066/390625",
+    "conditional_retired_line": "3553",
+    "conditional_retired_key": "ZPF `rs125`",
+    "integer_sums": [
+      3806,
+      3806
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      26,
+      26
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-3564427354802355931079/500000000000000000000000",
+    "lower_total": "-3564427354802355931079/976562500000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_80",
+    "source_sha": "c1c00d33be09a792bf7db51222f1ebdf790d3bde",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      256,
+      256
+    ],
+    "rs": "80",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-2076328/390625",
+    "conditional_retired_line": "3550",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      3806,
+      3806
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      26,
+      26
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-2268427354802355931079/204800000000000000000000",
+    "lower_total": "-2268427354802355931079/400000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_90",
+    "source_sha": "7c70359a3a3085cc6257dfba2146cca60d6816af",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      256,
+      256
+    ],
+    "rs": "90",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-1852638/390625",
+    "conditional_retired_line": "3551",
+    "conditional_retired_key": "ZPF `rs90`",
+    "integer_sums": [
+      3806,
+      3806
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      26,
+      26
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-2556427354802355931079/259200000000000000000000",
+    "lower_total": "-2556427354802355931079/506250000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_100",
+    "source_sha": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      512,
+      0
+    ],
+    "rs": "100",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-1672858/390625",
+    "conditional_retired_line": "3556",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      12046,
+      0
+    ],
+    "cube_M": 6,
+    "last_norms": [
+      38,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-5647412484484808078239/640000000000000000000000",
+    "lower_total": "-5647412484484808078239/1250000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_125",
+    "source_sha": "e7e8309f3e80fd1c2c29e2ba5874e15cd1e7dadc",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      512,
+      0
+    ],
+    "rs": "125",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-1347066/390625",
+    "conditional_retired_line": "3557",
+    "conditional_retired_key": "ZPF `rs125`",
+    "integer_sums": [
+      12046,
+      0
+    ],
+    "cube_M": 6,
+    "last_norms": [
+      38,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-7087412484484808078239/1000000000000000000000000",
+    "lower_total": "-7087412484484808078239/1953125000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_80",
+    "source_sha": "5221e07188aeae102289a62999474f398d35c592",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      512,
+      0
+    ],
+    "rs": "80",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-2076328/390625",
+    "conditional_retired_line": "3554",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      12046,
+      0
+    ],
+    "cube_M": 6,
+    "last_norms": [
+      38,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-4495412484484808078239/409600000000000000000000",
+    "lower_total": "-4495412484484808078239/800000000000000000000"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_90",
+    "source_sha": "0fdd07b86d455d13ce4386d3149362a791f6f298",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 512,
+    "spins": [
+      512,
+      0
+    ],
+    "rs": "90",
+    "geometry": "bcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 512,
+    "conditional_retired_total": "-1852638/390625",
+    "conditional_retired_line": "3555",
+    "conditional_retired_key": "ZPF `rs90`",
+    "integer_sums": [
+      12046,
+      0
+    ],
+    "cube_M": 6,
+    "last_norms": [
+      38,
+      null
+    ],
+    "volume_multiple": 2,
+    "kinetic_coefficient_lower": "18692929688725207/250000000000000000",
+    "lower_physical": "-5071412484484808078239/518400000000000000000000",
+    "lower_total": "-5071412484484808078239/1012500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_136_P_85_51_30",
+    "source_sha": "0ff29e1f50ee2efad1119fcefdef43dc63beac9d",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 136,
+    "spins": [
+      85,
+      51
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 136,
+    "conditional_retired_total": "-45385529/12500000",
+    "conditional_retired_line": "3565",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      980,
+      408
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      19,
+      11
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "712445124941699/6250000000000000",
+    "lower_physical": "-5490281541645230447/191250000000000000000",
+    "lower_total": "-5490281541645230447/1406250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_136_P_85_51_40",
+    "source_sha": "fe32e773344a232fee188de61a08b822b8621c2f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 136,
+    "spins": [
+      85,
+      51
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 136,
+    "conditional_retired_total": "-34451197/12500000",
+    "conditional_retired_line": "3566",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      980,
+      408
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      19,
+      11
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "712445124941699/6250000000000000",
+    "lower_physical": "-7402781541645230447/340000000000000000000",
+    "lower_total": "-7402781541645230447/2500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_136_P_85_51_50",
+    "source_sha": "ed1a01756c1af8ed7fdd42f61c8ecbcf1ca20463",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 136,
+    "spins": [
+      85,
+      51
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 136,
+    "conditional_retired_total": "-5558847/2500000",
+    "conditional_retired_line": "3567",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      980,
+      408
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      19,
+      11
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "712445124941699/6250000000000000",
+    "lower_physical": "-9315281541645230447/531250000000000000000",
+    "lower_total": "-9315281541645230447/3906250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_136_P_85_51_60",
+    "source_sha": "7bc44a4e157b2eec0c98e76f6c6bb7e9ae29fe28",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 136,
+    "spins": [
+      85,
+      51
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 136,
+    "conditional_retired_total": "-23314803/12500000",
+    "conditional_retired_line": "3568",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      980,
+      408
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      19,
+      11
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "712445124941699/6250000000000000",
+    "lower_physical": "-11227781541645230447/765000000000000000000",
+    "lower_total": "-11227781541645230447/5625000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_136_P_85_51_70",
+    "source_sha": "e9523390ba30e871abdba935de30f4ee1b712d3c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 136,
+    "spins": [
+      85,
+      51
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 136,
+    "conditional_retired_total": "-5022633/3125000",
+    "conditional_retired_line": "3569",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      980,
+      408
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      19,
+      11
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "712445124941699/6250000000000000",
+    "lower_physical": "-13140281541645230447/1041250000000000000000",
+    "lower_total": "-13140281541645230447/7656250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_136_P_85_51_80",
+    "source_sha": "6d7f14cee8749e1fed11df0818b4e53005cc951e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 136,
+    "spins": [
+      85,
+      51
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 136,
+    "conditional_retired_total": "-8828627/6250000",
+    "conditional_retired_line": "3570",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      980,
+      408
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      19,
+      11
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "712445124941699/6250000000000000",
+    "lower_physical": "-15052781541645230447/1360000000000000000000",
+    "lower_total": "-15052781541645230447/10000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_152_P_133_19_30",
+    "source_sha": "8f555445d8fb80aba4267da4bb2fff97d6461d3b",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 152,
+    "spins": [
+      133,
+      19
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 152,
+    "conditional_retired_total": "-3158541/781250",
+    "conditional_retired_line": "3585",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2016,
+      80
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "13230562083056073/125000000000000000",
+    "lower_physical": "-3369921818568850493/118750000000000000000",
+    "lower_total": "-3369921818568850493/781250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_152_P_133_19_40",
+    "source_sha": "c618372b130278c63324b52a9df5d8f78d317458",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 152,
+    "spins": [
+      133,
+      19
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 152,
+    "conditional_retired_total": "-1539209/500000",
+    "conditional_retired_line": "3586",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2016,
+      80
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "13230562083056073/125000000000000000",
+    "lower_physical": "-41016796367119654437/1900000000000000000000",
+    "lower_total": "-41016796367119654437/12500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_152_P_133_19_50",
+    "source_sha": "b952215dff054b13f3d32270a21f56a42f20c258",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 152,
+    "spins": [
+      133,
+      19
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 152,
+    "conditional_retired_total": "-970672/390625",
+    "conditional_retired_line": "3587",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2016,
+      80
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "13230562083056073/125000000000000000",
+    "lower_physical": "-51704296367119654437/2968750000000000000000",
+    "lower_total": "-51704296367119654437/19531250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_152_P_133_19_60",
+    "source_sha": "395f9d8e9980167f974752cfe6fac9179cce749f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 152,
+    "spins": [
+      133,
+      19
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 152,
+    "conditional_retired_total": "-3256961/1562500",
+    "conditional_retired_line": "3588",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2016,
+      80
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "13230562083056073/125000000000000000",
+    "lower_physical": "-6932421818568850493/475000000000000000000",
+    "lower_total": "-6932421818568850493/3125000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_152_P_133_19_70",
+    "source_sha": "1e13d25f85da128e148a87aa9b54437f95aec707",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 152,
+    "spins": [
+      133,
+      19
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 152,
+    "conditional_retired_total": "-2245249/1250000",
+    "conditional_retired_line": "3589",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      2016,
+      80
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "13230562083056073/125000000000000000",
+    "lower_physical": "-10439899481017093491/831250000000000000000",
+    "lower_total": "-10439899481017093491/5468750000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_152_P_133_19_80",
+    "source_sha": "b023cbbf30c02b5fe58b23eb2e268727b4ffb9db",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 152,
+    "spins": [
+      133,
+      19
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 152,
+    "conditional_retired_total": "-19733229/12500000",
+    "conditional_retired_line": "3590",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      2016,
+      80
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "13230562083056073/125000000000000000",
+    "lower_physical": "-83766796367119654437/7600000000000000000000",
+    "lower_total": "-83766796367119654437/50000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_169_P_169_0_30",
+    "source_sha": "9356525cdcad50df78e7b86e908cf32476d73dc6",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 169,
+    "spins": [
+      169,
+      0
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 169,
+    "conditional_retired_total": "-111795021/25000000",
+    "conditional_retired_line": "3591",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2976,
+      0
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      null
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "98621787755066993/1000000000000000000",
+    "lower_physical": "-44473974579592923217/1584375000000000000000",
+    "lower_total": "-44473974579592923217/9375000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_169_P_169_0_40",
+    "source_sha": "89c8553d8e91536c8e69a48fc8b44a16e7208993",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 169,
+    "spins": [
+      169,
+      0
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 169,
+    "conditional_retired_total": "-85374913/25000000",
+    "conditional_retired_line": "3592",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2976,
+      0
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      null
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "98621787755066993/1000000000000000000",
+    "lower_physical": "-180953173738778769651/8450000000000000000000",
+    "lower_total": "-180953173738778769651/50000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_169_P_169_0_50",
+    "source_sha": "9d729053a25f32a15b6355d6aa5c3fa91925a463",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 169,
+    "spins": [
+      169,
+      0
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 169,
+    "conditional_retired_total": "-276134677/100000000",
+    "conditional_retired_line": "3593",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2976,
+      0
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      null
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "98621787755066993/1000000000000000000",
+    "lower_physical": "-228484423738778769651/13203125000000000000000",
+    "lower_total": "-228484423738778769651/78125000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_169_P_169_0_60",
+    "source_sha": "f9533cb455c819ad55a7bb19466215a63456f968",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 169,
+    "spins": [
+      169,
+      0
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 169,
+    "conditional_retired_total": "-11587147/5000000",
+    "conditional_retired_line": "3594",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2976,
+      0
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      null
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "98621787755066993/1000000000000000000",
+    "lower_physical": "-92005224579592923217/6337500000000000000000",
+    "lower_total": "-92005224579592923217/37500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_169_P_169_0_70",
+    "source_sha": "e69e0262ac332f0773a9b452398af8eda10df928",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 169,
+    "spins": [
+      169,
+      0
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 169,
+    "conditional_retired_total": "-49924121/25000000",
+    "conditional_retired_line": "3595",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      2976,
+      0
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      null
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "98621787755066993/1000000000000000000",
+    "lower_physical": "-323546923738778769651/25878125000000000000000",
+    "lower_total": "-323546923738778769651/153125000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_169_P_169_0_80",
+    "source_sha": "8b3cc4e32bf3606a7dfe4fd67685c226a42fe6f8",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 169,
+    "spins": [
+      169,
+      0
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 169,
+    "conditional_retired_total": "-17551157/10000000",
+    "conditional_retired_line": "3596",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      2976,
+      0
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      null
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "98621787755066993/1000000000000000000",
+    "lower_physical": "-371078173738778769651/33800000000000000000000",
+    "lower_total": "-371078173738778769651/200000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_115_69_30",
+    "source_sha": "168e17cbdaade189e44cefaa020cbe5f7857a58e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      115,
+      69
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-12280321/2500000",
+    "conditional_retired_line": "3611",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      1584,
+      676
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-9514797868664272561/331200000000000000000",
+    "lower_total": "-9514797868664272561/1800000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_115_69_40",
+    "source_sha": "6df2fb689854b9199c72408b3d560b82a81a7345",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      115,
+      69
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-46599679/12500000",
+    "conditional_retired_line": "3612",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      1584,
+      676
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-12826797868664272561/588800000000000000000",
+    "lower_total": "-12826797868664272561/3200000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_115_69_50",
+    "source_sha": "cff20c872ec07e77cf7e3cdafd7d66de81065adf",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      115,
+      69
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-37596053/12500000",
+    "conditional_retired_line": "3613",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      1584,
+      676
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-16138797868664272561/920000000000000000000",
+    "lower_total": "-16138797868664272561/5000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_115_69_60",
+    "source_sha": "5d649103198e7c223226d9a8a6e1d8ebef8095ed",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      115,
+      69
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-31537439/12500000",
+    "conditional_retired_line": "3614",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      1584,
+      676
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-19450797868664272561/1324800000000000000000",
+    "lower_total": "-19450797868664272561/7200000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_115_69_70",
+    "source_sha": "29d7a0bfa5354faf620155f140a900558ae7370f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      115,
+      69
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-27176409/12500000",
+    "conditional_retired_line": "3615",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      1584,
+      676
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-22762797868664272561/1803200000000000000000",
+    "lower_total": "-22762797868664272561/9800000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_115_69_80",
+    "source_sha": "1fb30a483ae21ec6583493e1005718c722f4362d",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      115,
+      69
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-4777031/2500000",
+    "conditional_retired_line": "3616",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      1584,
+      676
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-26074797868664272561/2355200000000000000000",
+    "lower_total": "-26074797868664272561/12800000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_161_23_30",
+    "source_sha": "7852492ea0f8b36b2fe6003406776957ee9fcc8f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      161,
+      23
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-30586619/6250000",
+    "conditional_retired_line": "3617",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2760,
+      112
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-23501844556198883623/828000000000000000000",
+    "lower_total": "-23501844556198883623/4500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_161_23_40",
+    "source_sha": "5f5ec734aaafd932433809138f8c34026ba5a1b6",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      161,
+      23
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-23288443/6250000",
+    "conditional_retired_line": "3618",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2760,
+      112
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-31781844556198883623/1472000000000000000000",
+    "lower_total": "-31781844556198883623/8000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_161_23_50",
+    "source_sha": "073842e6734e2ac31fe5de33d38c584bef1e8601",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      161,
+      23
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-37596053/12500000",
+    "conditional_retired_line": "3619",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2760,
+      112
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-40061844556198883623/2300000000000000000000",
+    "lower_total": "-40061844556198883623/12500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_161_23_60",
+    "source_sha": "87a484eb71860a39e2135f9e47a6dce22d53c700",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      161,
+      23
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-31537439/12500000",
+    "conditional_retired_line": "3620",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2760,
+      112
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-48341844556198883623/3312000000000000000000",
+    "lower_total": "-48341844556198883623/18000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_161_23_70",
+    "source_sha": "bad53cb80120c92b9dd8d475c9dd4d5a43ec1076",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      161,
+      23
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-27176409/12500000",
+    "conditional_retired_line": "3621",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      2760,
+      112
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-56621844556198883623/4508000000000000000000",
+    "lower_total": "-56621844556198883623/24500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_184_P_161_23_80",
+    "source_sha": "1fe475e75eb0dc5dfe577fed85d5eff83127e964",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 184,
+    "spins": [
+      161,
+      23
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 184,
+    "conditional_retired_total": "-4777031/2500000",
+    "conditional_retired_line": "3622",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      2760,
+      112
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "3727452489696703/40000000000000000",
+    "lower_physical": "-64901844556198883623/5888000000000000000000",
+    "lower_total": "-64901844556198883623/32000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_216_P_189_27_30",
+    "source_sha": "2cf5175f0cbbe323e9ca215ab090ea0084a7283e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      189,
+      27
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-71790597/12500000",
+    "conditional_retired_line": "3630",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      3640,
+      144
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      35,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1046738471067987/12500000000000000",
+    "lower_physical": "-2872464234394947383/101250000000000000000",
+    "lower_total": "-2872464234394947383/468750000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_216_P_189_27_40",
+    "source_sha": "867d350620ca86d10061cdb43c62bcb294d82594",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      189,
+      27
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-27334071/6250000",
+    "conditional_retired_line": "3631",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      3640,
+      144
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      35,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1046738471067987/12500000000000000",
+    "lower_physical": "-3884964234394947383/180000000000000000000",
+    "lower_total": "-11654892703184842149/2500000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_216_P_189_27_50",
+    "source_sha": "7f8a7fe4779d2e100d89d48b273ed2665d3ae53e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      189,
+      27
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-44130609/12500000",
+    "conditional_retired_line": "3632",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      3640,
+      144
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      35,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1046738471067987/12500000000000000",
+    "lower_physical": "-4897464234394947383/281250000000000000000",
+    "lower_total": "-14692392703184842149/3906250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_216_P_189_27_60",
+    "source_sha": "5983dec2eea3a975b2ea211839867a776c42716c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      189,
+      27
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-37019187/12500000",
+    "conditional_retired_line": "3633",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      3640,
+      144
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      35,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1046738471067987/12500000000000000",
+    "lower_physical": "-5909964234394947383/405000000000000000000",
+    "lower_total": "-5909964234394947383/1875000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_216_P_189_27_70",
+    "source_sha": "2f6b813e4db5d9aa937a6bb78ccd9f2705911543",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      189,
+      27
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-31900311/12500000",
+    "conditional_retired_line": "3634",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      3640,
+      144
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      35,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1046738471067987/12500000000000000",
+    "lower_physical": "-6922464234394947383/551250000000000000000",
+    "lower_total": "-20767392703184842149/7656250000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_216_P_189_27_80",
+    "source_sha": "12746f79c1a3ea28f6f795e63e982a0ac39d2aed",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 216,
+    "spins": [
+      189,
+      27
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 216,
+    "conditional_retired_total": "-28037097/12500000",
+    "conditional_retired_line": "3635",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      3640,
+      144
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      35,
+      8
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1046738471067987/12500000000000000",
+    "lower_physical": "-7934964234394947383/720000000000000000000",
+    "lower_total": "-23804892703184842149/10000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_232_P_145_87_30",
+    "source_sha": "7bc151f83c75e639b9b8f418e6555d236f939593",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 232,
+    "spins": [
+      145,
+      87
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 232,
+    "conditional_retired_total": "-19350801/3125000",
+    "conditional_retired_line": "3650",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      2328,
+      1018
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1596866755905859/20000000000000000",
+    "lower_physical": "-59968441917369497893/2088000000000000000000",
+    "lower_total": "-59968441917369497893/9000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_232_P_145_87_40",
+    "source_sha": "9865394ee6f7d9d0bd698f8610d366d460695462",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 232,
+    "spins": [
+      145,
+      87
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 232,
+    "conditional_retired_total": "-29374071/6250000",
+    "conditional_retired_line": "3651",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      2328,
+      1018
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1596866755905859/20000000000000000",
+    "lower_physical": "-80848441917369497893/3712000000000000000000",
+    "lower_total": "-80848441917369497893/16000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_232_P_145_87_50",
+    "source_sha": "721699931231697fa41822868912cf39258a0751",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 232,
+    "spins": [
+      145,
+      87
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 232,
+    "conditional_retired_total": "-47397861/12500000",
+    "conditional_retired_line": "3652",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2328,
+      1018
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1596866755905859/20000000000000000",
+    "lower_physical": "-101728441917369497893/5800000000000000000000",
+    "lower_total": "-101728441917369497893/25000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_232_P_145_87_60",
+    "source_sha": "7ade57233f769361f46972a931ab10f3f3609a08",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 232,
+    "spins": [
+      145,
+      87
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 232,
+    "conditional_retired_total": "-39760073/12500000",
+    "conditional_retired_line": "3653",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2328,
+      1018
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1596866755905859/20000000000000000",
+    "lower_physical": "-122608441917369497893/8352000000000000000000",
+    "lower_total": "-122608441917369497893/36000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_232_P_145_87_70",
+    "source_sha": "55174a78843c25fd5ab57b2790dee599ef2a41db",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 232,
+    "spins": [
+      145,
+      87
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 232,
+    "conditional_retired_total": "-34262253/12500000",
+    "conditional_retired_line": "3654",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      2328,
+      1018
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1596866755905859/20000000000000000",
+    "lower_physical": "-20498348845338499699/1624000000000000000000",
+    "lower_total": "-20498348845338499699/7000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_232_P_145_87_80",
+    "source_sha": "e2d13f05f47f329beecff289843dd3e4b831cd28",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 232,
+    "spins": [
+      145,
+      87
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 232,
+    "conditional_retired_total": "-15056539/6250000",
+    "conditional_retired_line": "3655",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      2328,
+      1018
+    ],
+    "cube_M": 5,
+    "last_norms": [
+      27,
+      19
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "1596866755905859/20000000000000000",
+    "lower_physical": "-164368441917369497893/14848000000000000000000",
+    "lower_total": "-164368441917369497893/64000000000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_274_P_137_137_30",
+    "source_sha": "a3b25610e77cc7f069707151533f4e3d1f75e712",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 274,
+    "spins": [
+      137,
+      137
+    ],
+    "rs": "30",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 274,
+    "conditional_retired_total": "-365823839/50000000",
+    "conditional_retired_line": "3663",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      2112,
+      2112
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      24
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "446625637828383/6250000000000000",
+    "lower_physical": "-38499091411295929/1337890625000000000",
+    "lower_total": "-38499091411295929/4882812500000000"
+  },
+  {
+    "id": "HEG3D/fcc_274_P_137_137_40",
+    "source_sha": "57258ca233b59a9f2ca28bdd4c24765193b3d84b",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 274,
+    "spins": [
+      137,
+      137
+    ],
+    "rs": "40",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 274,
+    "conditional_retired_total": "-277512269/50000000",
+    "conditional_retired_line": "3664",
+    "conditional_retired_key": "ZPF `rs40`",
+    "integer_sums": [
+      2112,
+      2112
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      24
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "446625637828383/6250000000000000",
+    "lower_physical": "-466901978951663361/21406250000000000000",
+    "lower_total": "-466901978951663361/78125000000000000"
+  },
+  {
+    "id": "HEG3D/fcc_274_P_137_137_50",
+    "source_sha": "692ed78cb5b0b891e5eece8024eea9e38fd4e77c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 274,
+    "spins": [
+      137,
+      137
+    ],
+    "rs": "50",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 274,
+    "conditional_retired_total": "-223897867/50000000",
+    "conditional_retired_line": "3665",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      2112,
+      2112
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      24
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "446625637828383/6250000000000000",
+    "lower_physical": "-587312135201663361/33447265625000000000",
+    "lower_total": "-587312135201663361/122070312500000000"
+  },
+  {
+    "id": "HEG3D/fcc_274_P_137_137_60",
+    "source_sha": "c316894f1940b16edafa214866194560db1afcfa",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 274,
+    "spins": [
+      137,
+      137
+    ],
+    "rs": "60",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 274,
+    "conditional_retired_total": "-93909801/25000000",
+    "conditional_retired_line": "3666",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      2112,
+      2112
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      24
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "446625637828383/6250000000000000",
+    "lower_physical": "-78635810161295929/5351562500000000000",
+    "lower_total": "-78635810161295929/19531250000000000"
+  },
+  {
+    "id": "HEG3D/fcc_274_P_137_137_70",
+    "source_sha": "da30b4cb859b20ccc3420054a50570f5bed0b4fc",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 274,
+    "spins": [
+      137,
+      137
+    ],
+    "rs": "70",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 274,
+    "conditional_retired_total": "-161849471/50000000",
+    "conditional_retired_line": "3667",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      2112,
+      2112
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      24
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "446625637828383/6250000000000000",
+    "lower_physical": "-828132447701663361/65556640625000000000",
+    "lower_total": "-828132447701663361/239257812500000000"
+  },
+  {
+    "id": "HEG3D/fcc_274_P_137_137_80",
+    "source_sha": "c1bf8112bc9ea7b33048fb7ae9d3807176c37f89",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 274,
+    "spins": [
+      137,
+      137
+    ],
+    "rs": "80",
+    "geometry": "fcc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 274,
+    "conditional_retired_total": "-142249977/50000000",
+    "conditional_retired_line": "3668",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      2112,
+      2112
+    ],
+    "cube_M": 4,
+    "last_norms": [
+      24,
+      24
+    ],
+    "volume_multiple": 4,
+    "kinetic_coefficient_lower": "446625637828383/6250000000000000",
+    "lower_physical": "-948542603951663361/85625000000000000000",
+    "lower_total": "-948542603951663361/312500000000000000"
+  },
+  {
+    "id": "HEG3D/sc_128_P_64_64_110",
+    "source_sha": "aa3b8da26c83b3be7c2b01493bb1ce6023bbf955",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 128,
+    "spins": [
+      64,
+      64
+    ],
+    "rs": "110",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 128,
+    "conditional_retired_total": "-762897/781250",
+    "conditional_retired_line": "3699",
+    "conditional_retired_key": "ZPF `rs110`",
+    "integer_sums": [
+      240,
+      240
+    ],
+    "cube_M": 2,
+    "last_norms": [
+      6,
+      6
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "149543437509801657/500000000000000000",
+    "lower_physical": "-39151369687470595029/4840000000000000000000",
+    "lower_total": "-39151369687470595029/37812500000000000000"
+  },
+  {
+    "id": "HEG3D/sc_128_P_64_64_200",
+    "source_sha": "383bd979285ca46b5154e7ff4e4aef1c4d01ceda",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 128,
+    "spins": [
+      64,
+      64
+    ],
+    "rs": "200",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 128,
+    "conditional_retired_total": "-426321/781250",
+    "conditional_retired_line": "3700",
+    "conditional_retired_key": "ZPF `rs200`",
+    "integer_sums": [
+      240,
+      240
+    ],
+    "cube_M": 2,
+    "last_norms": [
+      6,
+      6
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "149543437509801657/500000000000000000",
+    "lower_physical": "-71551369687470595029/16000000000000000000000",
+    "lower_total": "-71551369687470595029/125000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_100",
+    "source_sha": "f14d454ec9141662079478c7490b610568da005f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "rs": "100",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 14,
+    "conditional_retired_total": "-5887651/50000000",
+    "conditional_retired_line": "3688",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      6,
+      6
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      1
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "261546335809347421/200000000000000000",
+    "lower_physical": "-8887908713224565391/1000000000000000000000",
+    "lower_total": "-62215360992571957737/500000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "source_sha": "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "rs": "50",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 14,
+    "conditional_retired_total": "-2881263/12500000",
+    "conditional_retired_line": "3683",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      6,
+      6
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      1
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "261546335809347421/200000000000000000",
+    "lower_physical": "-4387908713224565391/250000000000000000000",
+    "lower_total": "-30715360992571957737/125000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "source_sha": "a545e9611590d6f168dd75080fc6ed093246303c",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "rs": "60",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 14,
+    "conditional_retired_total": "-9662387/50000000",
+    "conditional_retired_line": "3684",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      6,
+      6
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      1
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "261546335809347421/200000000000000000",
+    "lower_physical": "-1762636237741521797/120000000000000000000",
+    "lower_total": "-12338453664190652579/60000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_70",
+    "source_sha": "eaf93d1bf32cf5c004055c7ffeea67083f22bd52",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "rs": "70",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 14,
+    "conditional_retired_total": "-8322587/50000000",
+    "conditional_retired_line": "3685",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      6,
+      6
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      1
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "261546335809347421/200000000000000000",
+    "lower_physical": "-6187908713224565391/490000000000000000000",
+    "lower_total": "-6187908713224565391/35000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_80",
+    "source_sha": "17d1e1f5e0432e6c7f4398ebd0cd9593adef83e5",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "rs": "80",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 14,
+    "conditional_retired_total": "-7311997/50000000",
+    "conditional_retired_line": "3686",
+    "conditional_retired_key": "ZPF `rs80`",
+    "integer_sums": [
+      6,
+      6
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      1
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "261546335809347421/200000000000000000",
+    "lower_physical": "-7087908713224565391/640000000000000000000",
+    "lower_total": "-49615360992571957737/320000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_90",
+    "source_sha": "0fcfc2c7b1090281963411a49ba1d62c48429f90",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "rs": "90",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 14,
+    "conditional_retired_total": "-6522173/50000000",
+    "conditional_retired_line": "3687",
+    "conditional_retired_key": "ZPF `rs90`",
+    "integer_sums": [
+      6,
+      6
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      1
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "261546335809347421/200000000000000000",
+    "lower_physical": "-2662636237741521797/270000000000000000000",
+    "lower_total": "-18638453664190652579/135000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_19_P_19_0_100",
+    "source_sha": "43947a2f64ba67e9b1e8cfd82860c302c8b2bc9a",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 19,
+    "spins": [
+      19,
+      0
+    ],
+    "rs": "100",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 19,
+    "conditional_retired_total": "-15956789/100000000",
+    "conditional_retired_line": "3690",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      30,
+      0
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      2,
+      null
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "133355709363066461/125000000000000000",
+    "lower_physical": "-20974932871910800617/2375000000000000000000",
+    "lower_total": "-20974932871910800617/125000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_19_P_19_0_50",
+    "source_sha": "90cdf9c1d51fe7cb230a8984a3d37d2289051c09",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 19,
+    "spins": [
+      19,
+      0
+    ],
+    "rs": "50",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 19,
+    "conditional_retired_total": "-7799747/25000000",
+    "conditional_retired_line": "3689",
+    "conditional_retired_key": "ZPF `rs60`",
+    "integer_sums": [
+      30,
+      0
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      2,
+      null
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "133355709363066461/125000000000000000",
+    "lower_physical": "-10287432871910800617/593750000000000000000",
+    "lower_total": "-10287432871910800617/31250000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_27_P_27_0_70",
+    "source_sha": "d2c4d4ac7c6ce62802a4f7c40ec7fbeef8b03993",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 27,
+    "spins": [
+      27,
+      0
+    ],
+    "rs": "70",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 27,
+    "conditional_retired_total": "-15998931/50000000",
+    "conditional_retired_line": "3692",
+    "conditional_retired_key": "ZPF `rs70`",
+    "integer_sums": [
+      54,
+      0
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      3,
+      null
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "844037013397332803/1000000000000000000",
+    "lower_physical": "-30655962986602667197/2450000000000000000000",
+    "lower_total": "-827711000638272014319/2450000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_27_P_27_0_90",
+    "source_sha": "598eadaef5649f882819513a1e46e38da5023363",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 27,
+    "spins": [
+      27,
+      0
+    ],
+    "rs": "90",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 27,
+    "conditional_retired_total": "-783891/3125000",
+    "conditional_retired_line": "3693",
+    "conditional_retired_key": "ZPF `rs90`",
+    "integer_sums": [
+      54,
+      0
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      3,
+      null
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "844037013397332803/1000000000000000000",
+    "lower_physical": "-39655962986602667197/4050000000000000000000",
+    "lower_total": "-39655962986602667197/150000000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_100",
+    "source_sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 54,
+    "spins": [
+      27,
+      27
+    ],
+    "rs": "100",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 54,
+    "conditional_retired_total": "-22613607/50000000",
+    "conditional_retired_line": "3696",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      54,
+      54
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      3,
+      3
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "16615937501089073/31250000000000000",
+    "lower_physical": "-1389634062498910927/156250000000000000000",
+    "lower_total": "-37520119687470595029/78125000000000000000"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_50",
+    "source_sha": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 54,
+    "spins": [
+      27,
+      27
+    ],
+    "rs": "50",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 54,
+    "conditional_retired_total": "-8839557/10000000",
+    "conditional_retired_line": "3695",
+    "conditional_retired_key": "ZPF `rs50`",
+    "integer_sums": [
+      54,
+      54
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      3,
+      3
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "16615937501089073/31250000000000000",
+    "lower_physical": "-686509062498910927/39062500000000000000",
+    "lower_total": "-18535744687470595029/19531250000000000000"
+  },
+  {
+    "id": "HEG3D/sc_7_P_7_0_100",
+    "source_sha": "246e4c716feebe69a5b08edef585c42cc8855f79",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 7,
+    "spins": [
+      7,
+      0
+    ],
+    "rs": "100",
+    "geometry": "sc",
+    "twist": "Gamma",
+    "storage_per_physical_factor": 7,
+    "conditional_retired_total": "-92519/1562500",
+    "conditional_retired_line": "3680",
+    "conditional_retired_key": "ZPF `rs100`",
+    "integer_sums": [
+      6,
+      0
+    ],
+    "cube_M": 1,
+    "last_norms": [
+      1,
+      null
+    ],
+    "volume_multiple": 1,
+    "kinetic_coefficient_lower": "2075894643010930283/1000000000000000000",
+    "lower_physical": "-308772316070967209151/35000000000000000000000",
+    "lower_total": "-308772316070967209151/5000000000000000000000"
+  }
+]
