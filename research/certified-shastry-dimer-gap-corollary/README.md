@@ -1,0 +1,7 @@
+# Shastry–Sutherland dimer phase gap corollary (no new transition endpoint)
+
+Credited #324850 lower a=65227935/100000000 on compatible square tori, source 25d90632566f1b3fbb2215d49b5233fb29e8cfaf (independently replayed); upper-only exact crossing 33995491199/50000000000, replay archived at 9e62d643 research/lts-shastry-phase-credited-upper-replay.
+
+For spin 1/2, Jd=1, nearest J=g, let N even number of sites and Htilde(g)=H(g)+3N/8. At g=0, Htilde(0)=sum of mutually commuting disjoint-dimer triplet projectors, unique zero product state |D> and spectral gap exactly 1. The credited proof gives Htilde(a)>=0 on compatible tori, while |D> remains an exact zero eigenvector for all g (triangle decomposition). By affine dependence in g, for every 0<=g<a, Htilde(g)=(1-g/a)Htilde(0)+(g/a)Htilde(a)>=(1-g/a)(I-|D><D|). This proves uniqueness and a uniform gap >=1-g/a on these tori, giving a finite-size and thermodynamic gap claim along the compatible sequence. At g=.63 it is >=148529/4348529=0.03415614797555679. No claim is made at g=a, and no gap conclusion beyond a. Above the credited upper crossing the singlet product is not a global ground state, but no competing phase identified.
+
+Triage: source optimizes six-wide strip state with bond dimension 744, 3 layers and 8272 independent spin-adapted 10-spin rotation coordinates; numerical bracket floor 0.65227935 from nine-dimer shifted PSD. Simple exact product of 32-site clusters upper .705 is already inferior. No new bracket candidate or local optimization launched; not a frontier claim.
