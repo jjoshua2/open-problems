@@ -1,0 +1,3 @@
+# Conditional impurity evidence — not registered QMBL lower bounds
+
+Four exact archived VarBench star-Hamiltonian floors under both documented Kanamori spin-flip interpretations and one exact reference calibration. All five independent arithmetic checks passed; independent SB diagonalization matches official unshifted star energy to ~1e-14. Exact source HDF5 and QMBL metadata pinned. The hidden forkTPS implementation could not be inspected; precise TB implementation conventions are not established. No official QMBL certificate claim, no registry rows added. Preserve for eventual source confirmation. Applicable licenses and hashes included.
