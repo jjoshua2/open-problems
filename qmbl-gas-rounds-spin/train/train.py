@@ -154,7 +154,7 @@ if __name__ == '__main__':
             flush=True,
         )
         last = E.unflat(avg, p) if navg else p
-        if it % 10 == 9 or it == a.iters - 1:
+        if it % 3 == 2 or it == a.iters - 1:
             np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
             os.replace(a.out + '.tmp.npz', a.out)
             np.savez(a.out + '.stat.npz', S=S.astype(np.float32), D=D.astype(np.float32), W=W, kind=kind, rs=rs, n=n)
