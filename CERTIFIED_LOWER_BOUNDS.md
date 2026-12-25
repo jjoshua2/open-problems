@@ -3849,3 +3849,15 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_50_O_R1.6_ccpvdz | -782683/1000000 Ha | -782683/20000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
 | Hchain/chain_50_O_R2.4_ccpvdz | -35801/50000 Ha | -35801/1000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
 | Hchain/chain_50_O_R3.6_ccpvdz | -62227/100000 Ha | -62227/2000 | HC-GAUSSIAN-ROWWISE | ready, independent interval replay |
+
+### HC-RECT-POLY and HC-GAUSSIAN-WEIGHTED: optimized continuum supersolution and dense Gaussian spectra
+
+[Proof code](https://github.com/jjoshua2/open-problems/commit/15e43e8cb31d59f6197fe396bbdf0ade1676aa23): exact rational polynomial range checks, independent gradient bounds, and weighted interval min-max. Polynomial results are continuum; Gaussian results finite basis. The exact registered parameter/results files are in the two research directories.
+
+| Instance | Certified lower/electron | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hsheet/square_4_O_R1_none | -1086343/500000 Ha | -1086343/125000 | HC-RECT-POLY | ready, interval proof independently checked |
+| Hsheet/square_4_O_R2.4_none | -590621/500000 Ha | -590621/125000 | HC-RECT-POLY | ready, interval proof independently checked |
+| Hchain/chain_30_O_R1_ccpvdz | -6029/8000 Ha | -18087/800 | HC-GAUSSIAN-WEIGHTED | ready, interval proof independently checked |
+| Hchain/chain_30_O_R2.8_ccpvtz | -170419/250000 Ha | -511257/25000 | HC-GAUSSIAN-WEIGHTED | ready, interval proof independently checked |
+| Hchain/chain_50_O_R1.8_ccpvtz | -788217/1000000 Ha | -788217/20000 | HC-GAUSSIAN-WEIGHTED | ready, interval proof independently checked |
