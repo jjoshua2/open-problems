@@ -1,0 +1,92 @@
+"""Spin-1/2 kagome Heisenberg antiferromagnet, J = 1: rigorous upper bound on the ground-state energy per site.
+
+The trial state is a product of identical infinite strips of the lattice, four rows of unit cells wide, joined by two layers
+of five-spin rotation-invariant gates across every seam. Each strip is a matrix-product state with full spin symmetry. The
+state is not stored: this program finds it, as the ground state of a strip Hamiltonian with the 45 fitted couplings EDGE, and then
+bounds its energy with every rounding error accounted for. Nothing in the search is trusted. The proof is in README.md."""
+import os
+for v in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'): os.environ[v]='1'
+import numpy as np, math, time, sys, json, itertools
+import mpmath as mp
+from functools import lru_cache
+from fractions import Fraction
+START=time.time()
+def say(*a): print(f'[{time.time()-START:6.1f} s]',*a,file=sys.stderr,flush=True)
+UPPER='@UPPER@'          # the claim
+FULL_SIZE=@SIZE@            # multiplets kept on a bond at the end
+SEARCH_SECONDS=@SECONDS@       # no sweep starts that would end after this
+ROWS=4
+
+# ============================================ LATTICE AND CIRCUIT (trusted) ============================================
+# Site (x,y,l), l = 0, 1, 2 for A, B, C. Triangles: A(x,y), B(x-d,y), C(x,y-d) for d = 0 and 1.
+# Strip s holds A and B of rows 4s..4s+3 and C of rows 4s..4s+2; the C sites of row 4s+3 lie between two strips and belong to
+# strip s+1 for even x and to strip s for odd x. All strips are translates of each other. A strip is ordered by (x,y,l).
+class Lattice:
+    def __init__(S,H=ROWS):
+        S.H=H; S.loc=sorted([(0,-1,2)]+[(x,y,l) for x in (0,1) for y in range(H) for l in range(3) if not (l==2 and y==H-1 and x==0)])
+        S.loc=[(x,y,l) for x,y,l in S.loc]; S.idx={s:i for i,s in enumerate(S.loc)}; S.n=len(S.loc); assert S.n==6*H
+    def where(S,s):
+        """strip and position along the strip of a site"""
+        x,y,l=s; p,c=divmod(x,2); got=[(k,p*S.n+S.idx[c,y-k*S.H,l]) for k in (y//S.H,y//S.H+1) if (c,y-k*S.H,l) in S.idx]; assert len(got)==1; return got[0]
+    def bonds(S):
+        """the bonds of two columns and H rows of cells"""
+        out=[]
+        for x in (0,1):
+            for y in range(S.H):
+                for d in (0,1): A,B,C=(x,y,0),(x-d,y,1),(x,y-d,2); out+=[(A,B),(A,C),(B,C)]
+        return out
+def circuit(H=ROWS):
+    """two layers, first to last; every gate is repeated with period two in x and H in y"""
+    return [[[(x,H-1,2),(x,H-1,1),(x+1,H-1,0),(x,H,0),(x,H,1)] for x in (0,1)],[[(x,H-1,2),(x,H-1,0),(x,H-1,1),(x,H,0),(x-1,H,1)] for x in (0,1)]]
+def networks(lat,layers):
+    """Every bond of one period either lies inside a strip on sites no gate touches (plain), or gives a tensor network: the
+    bond operator, the gates in its past from the last layer to the first, traces over their unused outputs, and one reduced
+    density per strip. Each index appears twice."""
+    H=lat.H; res=lambda s:(s[0]%2,s[1],s[2]); on=[]; gid={}
+    for i,l in enumerate(layers):
+        m={}
+        for j,g in enumerate(l):
+            gid[i,j]=len(gid)
+            for s in g: assert res(s) not in m,'gates of one layer overlap'; m[res(s)]=(j,s[0]//2)
+        on.append(m)
+    touched={r for m in on for r in m}
+    # one seam: every site touched lies in rows H-1 and H, so that shifting by H rows never makes two seams meet
+    assert all(H-1<=y<=H for _,y,_ in touched) and not {(x,y+H,l) for x,y,l in touched}&touched
+    plain=[]; cones=[]
+    for a,b in lat.bonds():
+        near=[t for t in (-H,0,H) if any(res((x,y+t,l)) in touched for x,y,l in (a,b))]; assert len(near)<=1,'a bond reaches two seams'
+        if not near:
+            (k1,p1),(k2,p2)=lat.where(a),lat.where(b); assert k1==k2; m=min(p1,p2)//lat.n*lat.n; plain.append((min(p1,p2)-m,max(p1,p2)-m)); continue
+        q=[(x,y+near[0],l) for x,y,l in (a,b)]; lab=itertools.count(2); cur={q[0]:0,q[1]:1}; terms=[('SS',(0,1))]
+        for L in reversed(range(len(layers))):
+            for g,t in sorted({(on[L][res(s)][0],s[0]//2-on[L][res(s)][1]) for s in cur if res(s) in on[L]}):
+                leg=[(x+2*t,y,l) for x,y,l in layers[L][g]]; out=[]; inn=[]
+                for s in leg:
+                    if s in cur: out.append(cur.pop(s))
+                    else: o=next(lab); terms.append(('TR',(o,))); out.append(o)
+                for s in leg: cur[s]=next(lab); inn.append(cur[s])
+                terms.append((('G',gid[L,g]),tuple(out+inn)))
+        strips={}
+        for s,i in cur.items(): k,p=lat.where(s); strips.setdefault(k,[]).append((p,i))
+        for k,v in sorted(strips.items()): v.sort(); m=v[0][0]//lat.n*lat.n; terms.append((('R',tuple(p-m for p,_ in v)),tuple(i for _,i in v)))
+        cones.append(terms)
+    assert len(plain)+len(cones)==2*lat.n                                 # two bonds a site
+    deg={}
+    for a,b in lat.bonds():
+        for s in (a,b): k=lat.where(s)[1]%lat.n; deg[k]=deg.get(k,0)+1
+    assert sorted(deg)==list(range(lat.n)) and set(deg.values())=={4}      # every site of the period has its four bonds
+    return plain,cones
+def order(terms):
+    """a pairwise contraction order: always the pair with the smallest result (any order is valid)"""
+    T=[set(i) for _,i in terms]; path=[]
+    while len(T)>1:
+        best=None
+        for i in range(len(T)):
+            for j in range(i+1,len(T)):
+                if T[i]&T[j]:
+                    c=(len(T[i]^T[j])-max(len(T[i]),len(T[j])),len(T[i]|T[j]))
+                    if best is None or c<best[0]: best=(c,i,j)
+        _,i,j=best; path.append((i,j)); n=T[i]^T[j]; T=[t for k,t in enumerate(T) if k not in (i,j)]+[n]
+    return path
+
+# ============================================ SEARCH (not trusted) ============================================

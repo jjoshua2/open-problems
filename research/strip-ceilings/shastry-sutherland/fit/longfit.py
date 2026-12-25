@@ -1,0 +1,7 @@
+"""longfit.py dens.pt start.pt out.pt plain_1 plain_g n seconds threads [g] [tol] [floor] [rounds]: accurate fit of both gate layers on symmetric densities"""
+import sys,time; MY=sys.argv[1:]; sys.argv=['x','C6_80.pkl','gl1_p.pt','6','100','xx',MY[8] if len(MY)>8 else '.6793','1','1','1e-5',MY[7],'3e-3']; from qgloop import *
+D=torch.load(MY[0]); p=torch.stack(list(torch.load(MY[1])))@proj.T; d1,dg,nn=float(MY[3]),float(MY[4]),int(MY[5]); secs=float(MY[6]); tol=float(MY[9]) if len(MY)>9 else 1e-5; fl=float(MY[10]) if len(MY)>10 else 1e-3; NR=int(MY[11]) if len(MY)>11 else 3
+r4=lambda x: x.reshape([16]*(len(x.reshape(-1)).bit_length()//4)); L,U,(l0,l1),(u0,u1)=D; L,U,l0,l1,u0,u1=map(r4,(L,U,l0,l1,u0,u1)); L=(L+rev(U))/2; U=rev(L); l0=(l0+rev(u1))/2; u1=rev(l0); l1=(l1+rev(u0))/2; u0=rev(l1); D=(L,U,[l0,l1],[u0,u1]); tot=lambda x: (x+d1+g*dg)/nn; E=None
+for r in range(NR):
+    env=Edge.environments(*D,p,g,prev=E); E=Edge.balanced(env,tol,floor=fl); say('energy %.7f crossing %.6f'%(tot(env[1][4]),cross(tot(env[1][4]))),'ranks',[len(q) for z in E.q for q in z]); q,k=optimise(E,p,secs/NR,g,S_=proj,say=lambda *a:0,sym=True); p=q; torch.save(p,MY[2]); e=float(energy(E,p[0],p[1],g,sym=True,fast=True).detach()); say('   %d evaluations: energy %.7f crossing %.6f'%(k,tot(e),cross(tot(e))))
+env=Edge.environments(*D,p,g,prev=E); say('end: energy %.7f crossing %.6f'%(tot(env[1][4]),cross(tot(env[1][4]))))
