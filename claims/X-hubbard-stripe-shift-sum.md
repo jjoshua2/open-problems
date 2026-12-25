@@ -15,3 +15,5 @@ branch: claude-n04-spin-order-sum-20261223
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. N-04 summed the two spin orders and found nothing, this sums the positions of the stripes.
 
 **Update 2026-12-25, 01:45 UTC:** on fresh samples the untrained sum gives -0.76016(13), 0.0008 below #225. 40 training steps through the sum (4,096 samples each) gave -0.75987(14), so training adds nothing here. Two verifier runs of the untrained sum are under way.
+
+**Update 2026-12-25, 08:00 UTC:** 6x16 is done, -0.760047(24) from two verifier runs ([log](../log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md)). 6x32 is tested next.

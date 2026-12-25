@@ -20,6 +20,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 | Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|---|
 | 6x16 | 42+42 | -0.757810(28) | **-0.759349(26)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | two full runs | [log](log/2026-12-23-N-04-CLAUDE.md) |
+| 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | update of #225, not live yet | two full runs | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
 | 6x32 | 84+84 | -0.7483 | **-0.758635(20)** | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md) |
 | 6x48 | 126+126 | -0.749102(38) | **-0.758245(18)** | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md) |
 | 6x64 | 168+168 | -0.7482 | **-0.758007(18)** | not entered yet, our open one is [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) at -0.754192(73) | own sampling, two runs | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |
