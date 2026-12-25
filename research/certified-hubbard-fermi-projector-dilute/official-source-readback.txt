@@ -1,0 +1,42 @@
+[
+  {
+    "id": "0.3_4",
+    "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "actual": [
+      "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+      "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d"
+    ]
+  },
+  {
+    "id": "0.3_8",
+    "sha": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+    "actual": [
+      "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+      "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7"
+    ]
+  },
+  {
+    "id": "1_2",
+    "sha": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "actual": [
+      "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+      "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c"
+    ]
+  },
+  {
+    "id": "0.8_2",
+    "sha": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+    "actual": [
+      "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+      "dff72b8cdc46f0d79761afb51e162e84a450fcfa"
+    ]
+  },
+  {
+    "id": "0.875_2",
+    "sha": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+    "actual": [
+      "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+      "002e1a93a58bd5adcb1566e24288f3098915b6b7"
+    ]
+  }
+]

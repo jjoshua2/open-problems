@@ -1,0 +1,2 @@
+# Dilute Hubbard exact Fermi-projector lower and defect bounds
+Actual TDL U4/U8 n=.3 energy floors -.935358304/-.935200787, both strictly better than -.93884351. Independently reproduced five positive defect limits: U2 n1 .001478813, n.8 .000748580, n.875 .000758058; U4 n.3 .001007751; U8 n.3 .003305907. Exact source metadata and mandatory rounding correction passed; two separate certification paths. Archive SHA256 adb59b730e83bae59411f2969c16c2c01dc6985fc2b41da4cb55899c9b49c04e. No phase claim.

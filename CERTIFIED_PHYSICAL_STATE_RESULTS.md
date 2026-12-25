@@ -64,3 +64,5 @@ Goel v4 cites Kou Misaki [Hexagon 2612.03256 v2, 17 Dec](https://hexagonmath.org
 - Honeycomb constructive search: independently verified sharper leakage for 1≤Δ≤32/25, R_L=min(1/4,17/(20L),5/(12L)+16/L²), reducing first test side meeting R_L<B/2 from 37263 to 1979. Start hierarchy n≥4 or cap δ at 7/25. Still no numeric anisotropy width; no executed huge density-matrix search. [Proof and independent audit](research/certified-honeycomb-sharper-ir-leakage).
 
 - Crossed-ruby: independently audited 12-spin correlated translated tile tightens inter-ring energy per site ceilings to -.022028001 (spin½) and -.038853952 (spin1). No phase inference. [Rayleigh/geometry proof](research/certified-crossedruby-twelve-spin-paired-tile).
+
+- Square Hubbard: five nonzero lower bounds on total free-reference particle-hole defect density, including U8 n=.3 r≥.003305907, implying ≥.5509845% of particles outside unpolarized free occupation; U2 n1/.8/.875 and U4 n.3 also positive. Not proof of quasiparticle residue, metal or superconducting phase. [Exact CAR/PSD and independent quadrature](research/certified-hubbard-fermi-projector-dilute).

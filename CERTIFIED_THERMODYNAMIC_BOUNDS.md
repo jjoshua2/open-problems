@@ -95,10 +95,10 @@ Spin-balanced fixed-density t=1 open-block product of explicitly normalized AP m
 |---|---:|---:|---:|---:|---:|---|
 | Hubbard/square_inf_0.8_2 | -14820031/10000000 = -1.4820031000 | -128151/100000 = -1.2815100000 | 0.2004931000 | -1.306 | dff72b8cdc46f0d79761afb51e162e84a450fcfa |
 | Hubbard/square_inf_0.875_2 | -5802753/4000000 = -1.4506882500 | -62221/50000 = -1.2444200000 | 0.2062682500 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
-| Hubbard/square_inf_0.3_4 | -93884351/100000000 = -0.9388435100 | -86609/100000 = -0.8660900000 | 0.0727535100 | -0.8793 | cfd832d89c66ba7d3f77b66a27d2bd8922009f1d |
+| Hubbard/square_inf_0.3_4 | -29229947/31250000 = -0.9353583040 | -86609/100000 = -0.8660900000 | 0.0692683040 | -0.8793 | a5c2ec232228b2528fb047f2d5391771c6fc12bc |
 | Hubbard/square_inf_0.5_4 | -129145767/100000000 = -1.2914576700 | -2761/2500 = -1.1044000000 | 0.1870576700 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |
 | Hubbard/square_inf_0.6_4 | -138597697/100000000 = -1.3859769700 | -56567/50000 = -1.1313400000 | 0.2546369700 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
-| Hubbard/square_inf_0.3_8 | -93884351/100000000 = -0.9388435100 | -81877/100000 = -0.8187700000 | 0.1200735100 | -0.8534 | 0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7 |
+| Hubbard/square_inf_0.3_8 | -935200787/1000000000 = -0.9352007870 | -81877/100000 = -0.8187700000 | 0.1164307870 | -0.8534 | a5c2ec232228b2528fb047f2d5391771c6fc12bc |
 
 [Exact source, state, operator proof, independent CAR and sector hull audit, and clean representative root replay](research/certified-hubbard-square-tdl-doped). These six new deterministic variational upper candidates are 1.5–4.5% above extrapolated comparison centers; no claim of outperforming the numerical references or establishing a phase. Lower registry-only.
 
@@ -340,3 +340,6 @@ A failed arbitrary small-block exclusion inspired a better six-site translated t
 
 ### 25 Dec 11:29 ET: 12-spin paired translated tile
 Exact upper improves to -.489157274 spin½ and -1.475091149 spin1 with independently rebuilt geometry and exact rational contractions. Spin½ within .000302726/site of noncertified linked approximate reference; no numerical SOTA claim. [Proof and audit](research/certified-crossedruby-twelve-spin-paired-tile).
+
+### 25 Dec 11:30 ET: dilute Hubbard local Fermi-projector PSD refinement
+Two actual n=.3 TDL lower bounds improve U4 -.935358304 and U8 -.935200787; all 7 exact 4-mode directed PSD tests independently verified with alternate quadrature and Bareiss. Upper unchanged. [Proof and independent replay](research/certified-hubbard-fermi-projector-dilute). Two-site stronger candidate still under audit.
