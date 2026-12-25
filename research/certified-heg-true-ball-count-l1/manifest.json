@@ -1,0 +1,18 @@
+{
+  "proof": "e04262d27fe65918a0c960df630ab5e64302c9e2",
+  "files": {
+    "exact_py": "7ca312c07490c028eb2066ec7953c98541f5f695",
+    "compare_py": "b5137805f96ec1d97e770de9fc6b7c53f17407f8",
+    "anchors": "54b95874ec5ec909319b3d04678d56ffe36ae548",
+    "results": "aca442f19b45fa4857b03732aba345ef52175ab7",
+    "comparison": "17a56ee5a2e6244d6c4aca2de9d9cb4e190b5fcf"
+  },
+  "log": "684755cf424df18bc3a09fb065f53b1bc87aaff6",
+  "source": {
+    "planar": "1f8841df102042f339207c6863a10035ab5b6b11",
+    "tail_safe": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+    "spatial": "74103f2a683043e5b49ef10f7b268f23d8346f27",
+    "spatial_anchors": "4dce24e7239565df546364ab18cb59bd9a812168",
+    "comparison_only": "4dce837b5181900bcf3eb165a10b21e2d7899876"
+  }
+}
