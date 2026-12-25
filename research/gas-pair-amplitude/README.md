@@ -425,27 +425,34 @@ two in all numbers, gives **-0.0799665(43)**, 35 µHa per electron below the old
 Free training finds the same thing. At 19 electrons with all spins alike and rs 5, 49 numbers `3r` that started from zero took the shape of the formula (correlation 0.98), and two damped steps with them and with
 the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with the new terms, trained in two half steps, gave -14.0(0.8).
 
-**What is left after it.** 14 electrons at rs 10, trained again with the formula (`states/sc14_rs10_motion.txt`, -0.0552785(32), 24 µHa per electron below the state before). The variance of the local energy fell by about 40%
-at rs 5 and at rs 10. What further terms could still give there, in µHa per electron, read off from forces, free of the noise bias:
+**What is left after it.** 14 electrons at rs 5 and 10, trained again with the formula (`states/sc14_rs5_motion.txt`, `states/sc14_rs10_motion.txt`), end 35 and 24 µHa per electron below the states before. The variance of the
+local energy fell by about 40% at both densities. What further terms could still give there, in µHa per electron, read off from forces and free of the noise bias:
 
-| further terms | gain |
-|---|---:|
-| every other function of three positions, all classes of waves G + H + K = 0 up to 6 stars (`theory/three_left.py`) | less than 0.5 |
-| sideways motion of pairs: second-order terms with the part of the momentum across q | less than 0.5 |
-| more waves in the second-order terms (`S`, `T`) | 0.5 |
-| more waves in the three-electron terms, up to 12 stars (`theory/wider.py`) | 1.6 |
-| lifts of unlike spins to higher energies (`L` from 4 to 8) | 5.4 |
-| lifts of like spins to higher energies (`M` from 4 to 8) | 0.6 |
-| all of it together | 8.1 |
+| further terms | rs 5 | rs 10 |
+|---|---:|---:|
+| every other function of three positions, all classes of waves G + H + K = 0 up to 6 stars (`theory/three_left.py`) | 1 | less than 0.5 |
+| sideways motion of pairs: second-order terms with the part of the momentum across q | not measured | less than 0.5 |
+| more waves in the second-order terms (`S`, `T`; `theory/wider.py`) | 1 | 0.5 |
+| more waves in the three-electron terms, up to 12 stars | 5.5 | 1.6 |
+| lifts of unlike spins to higher energies (`L` from 4 to 8) | 4.1 | 5.4 |
+| lifts of like spins to higher energies (`M` from 4 to 8) | 0.1 | 0.6 |
+| all of these together | 10 | 8 |
+| more training of the numbers that the state has | 31 | 2 |
 
-A line through the old and the new state in the variance points to -0.055314(8) at rs 10 and -0.080008(10) at rs 5, where [Luo and Alavi](https://arxiv.org/abs/1712.07524) have -0.080025(21). So the new states are about 35 and 45 above,
-and these terms explain less than a third of it at rs 10. The rest should be motion of four and more electrons. Not tested.
+So at rs 5 the state isn't at its best yet, and most of what training could still give is in the lifts `L` together with the numbers of the pairs. A line through the old and the new state in the variance points to -0.080008(10) at rs 5,
+where [Luo and Alavi](https://arxiv.org/abs/1712.07524) have -0.080025(21), and to -0.055314(8) at rs 10. The new states are about 45 and 35 above that. At rs 10 these terms explain less than a third of it. The rest could be the motion
+of four and more electrons, which we have not tested.
 
 **Lifts of two like spins** (`M`) are the second new term. In a gas with all spins alike, pairs of electrons lifted over the Fermi surface together take about as much as the three-electron motion: 25(3) and 20(3) at
 19 electrons and rs 5, forecast from forces. We have no rule for their size yet: what theory leaves for them is too small and has the wrong sign for some of the lowest pairs.
 
 **What did not work.** The obvious guess for `3r`, the backflow of the backflow with the same strength (r = q y y'), gains only about 3 µHa per electron at 14 electrons and rs 10, and so does a version that puts the two
 kicks in the right order in time. Without the constant part the formula gains 7(1) there.
+
+**The same formula from coupled cluster theory.** In lowest order the amplitude for lifting three electrons is t3 = -[V(G) t(H) + V(H) t(G)] / D3, where t = -V/D2 is the pair amplitude and D2, D3 are the energies that two and three
+electrons gain. Electron i takes up both momenta, so D3 = D2(G) + D2(H) + G.H and therefore t3 = t(G) t(H) [D2(G) + D2(H)] / D3 = t(G) t(H) - t(G) t(H) G.H / D3. The first part is the product that exp(U) contains already,
+the second is the formula. So the amplitude itself is the known lowest-order triple excitation of quantum chemistry. New is its form as a second round of the backflow, with the pair amplitudes and the screened energies of the state itself.
+In a finite gas triples are known to matter: at 14 electrons and rs 5, coupled cluster without them misses 16% of the correlation energy and with them 2% ([Neufeld and Thom 2017](https://arxiv.org/abs/1706.09923)).
 
 **Other problems.** The derivation only uses that the kinetic energy of electron i is not additive in the two momenta that it takes up. For any band energy eps(k) the factor G.H becomes
 eps(k+G+H) + eps(k) - eps(k+G) - eps(k+H), on the square lattice with hopping t that is 8 t times the sum over both axes of cos(k_a + (G_a + H_a)/2) sin(G_a/2) sin(H_a/2). So the same formula can be written
