@@ -2,7 +2,7 @@
 item: X-refit-sc7-rs100-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-25T00:32Z
 branch: muse-heg3d-sc7-rs100-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-heg3d-sc7-rs100-20261224
 **Success:** fresh direct >3 combined SE below listed, gates pass, submit own PR CI pass. **Inconclusive:** measured inside bars/below gate. **Failed:** resolved above listed. **Unresolved:** blocked/no usable number.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-175 family only; different density, smooth periodic capped form, standardized SR.
+
+**Done:** PR #402, -7844.06+-2.85 uHa/e, margin 97.51, CI pass. Log log/2026-12-24-X-refit-sc7-rs100-muse.md
