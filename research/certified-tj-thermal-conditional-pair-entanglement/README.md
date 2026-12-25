@@ -1,0 +1,3 @@
+# Exact finite-temperature t-J conditional pair witness
+
+Fixed canonical particle and spin counts, projected spin singlet matching entropy with exact expansion of product(I+(r−1)P_b), Z=sum C(m,j)(r−1)^j canonical_dim(N−2j,nu−j,nd−j). Independent directed log/exp and exact sector multiplicities; highest-weight differences, no 2S+1 in fixed Mz. Endpoint margins .01528/.01667/.001974/.000936 establish at least 4/3/2/1 conditional NN entangled pairs up through dimensionless temperatures .001/.005/.01/.014 respectively. Not entanglement depths or thermal phases; finite actual canonical models only. Prior exact trial/kinetic anchors pinned in proof. Decode author.tar.gz.b64 using base64 -d; SHA256 ab71be231b37a3fcae74bcc1763c1b35b628dc4f1226f1b101e1d2fdb57f36ba.
