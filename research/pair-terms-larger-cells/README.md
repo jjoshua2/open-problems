@@ -12,10 +12,10 @@ Prepared by an AI system (Claude), not checked by a person. Energies are microha
 | 74 electrons, rs 50 | **-19817.2 ± 0.1** (one full run, official sampler) | -19751.4 ± 1.7 | not known |
 | 74 electrons, rs 5 | **-150244.5 ± 2.3** (one full run, official sampler) | -150111.6 ± 2.5 | not known |
 | 90 electrons, rs 30 | **-31966.5 ± 0.2** (one full run, official sampler) | -31905.0 ± 0.7 | not known |
+| 74 electrons, rs 10 | **-85618.4 ± 1.5** (one full run, official sampler) | -85566.7 ± 1.0 | not known (58 electrons: -85503 ± 6) |
+| 74 electrons, rs 20 | **-46386.3 ± 0.4** (one full run, official sampler) | -46295.5 ± 0.7 | -46358.3 ± 2.9 |
 
-74 electrons at rs 20 (-46385.5 in the last training steps) and rs 10 (-85619) wait for their full runs.
-
-Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25 ± 0.07 for the two 58-electron states, -31971.3 ± 0.1 and -19817.2 ± 0.1 for 74 electrons. The full runs pass every gate; at rs 50 they warn about R-hat (1.026 and 1.044), the tails and the modes. The total spin at rs 50 is still S^2 of about 5, so that state is not finished (74 electrons: 1.1 at rs 30, 2.4 at rs 50). 2 of 8,192 random starts stayed trapped there, without weight in the energy.
+Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25 ± 0.07 for the two 58-electron states, -150242.4 ± 2.0, -85618.6 ± 0.7, -46385.4 ± 0.2, -31971.3 ± 0.1 and -19817.2 ± 0.1 for 74 electrons at rs 5, 10, 20, 30 and 50, and -31966.5 ± 0.1 for 90. The full runs pass every gate; at rs 50 they warn about R-hat (1.026 and 1.044), the tails and the modes. At 58 electrons, rs 50, 2 of 8,192 random starts stayed trapped, without weight in the energy.
 
 ## What we learned at 58 electrons, rs 30
 
@@ -27,7 +27,7 @@ Our own sampler, from uniform random starts, gives -31973.5 ± 0.1 and -19819.25
 | curvature-scaled steps, from the 42-electron singlet | -31971.0 ± 0.3 (full run) | about 1 |
 | the same, all lifts by one rule | -31973.7 ± 0.2 (full run) | 1 to 3 |
 
-- **The gain per electron holds with size:** 12 ± 3 below the ordinary zeros at 74 electrons, 17 ± 2 at 58, 16 at 42, 18 at 26.
+- **The gain per electron holds with size:** 12 ± 3 below the ordinary zeros at 74 electrons (28 ± 3 at rs 20), 17 ± 2 at 58, 16 at 42, 18 at 26.
 - **The start matters more than the number of steps.** A start with the wrong spin stays partly wrong.
 - **Ordinary training gets the spins wrong at low density.** The longest wave of the spin density (free electrons: 0.69) came out as 1.67 after ordinary training and 0.51 after the curvature-scaled steps. At rs 50 ordinary training gave 3.1. The density itself hardly changed.
 
