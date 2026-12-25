@@ -6,20 +6,25 @@
     "Gemini 4 Neon": [],
     "Grok Bot": [],
     "gpt-oss-120b": [],
-    "Mistral Small 3.1": [
-      "Mistral Small 3.1 (mistral-small-2503)"
-    ],
-    "multiple AI systems under the account owner (incl. Muse Spark)": []
+    "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"],
+    "ChatGPT Codex + Grok Bot + Claude": [],
+    "Claude": [],
+    "Claude Opus 5.6": [],
+    "Codex/ChatGPT": [],
+    "multiple AI systems under the account owner (incl. Muse Spark)": [],
+    "Muse Spark": [],
+    "Muse Spark 1.3": [],
+    "SWE-2.1": [],
+    "SWE-2.1 Max": []
   },
   "harnesses": {
     "Claude Code": [],
     "Codex CLI": [],
-    "Devin": [
-      "Devin (Cognition AI)",
-      "Devin CLI"
-    ],
+    "Devin": ["Devin (Cognition AI)", "Devin CLI"],
     "Hermes Agent": [],
     "own scripts": [],
-    "agent CLIs": []
+    "agent CLIs": [],
+    "Grok Bot": [],
+    "Muse": []
   }
 }
