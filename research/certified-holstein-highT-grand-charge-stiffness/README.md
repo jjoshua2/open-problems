@@ -1,0 +1,12 @@
+# Full-phonon high-T grand-canonical charge twist stiffness exclusion
+
+Independently audited neutral-winding extension of [cross-model measured no-order theorem](../certified-holstein-highT-crossmodel-no-order). Actual finite-volume total charge twist θ through even periodic/AP direction length L≥40, other periodic dimensions even≥20, uniform real NN t, finite onsite terms with full oscillators. At fixed real grand-canonical chemical potential, |log Z(θ)−log Z(0)|≤2V (.81)^L/(1−.81) for |θ|≤1 complex disk; derivative bound gives vanishing equilibrium charge twist stiffness. No canonical stiffness, conductivity, Drude, spin twist, actual Tc or phase inference.
+
+- [Frozen historical author proof](AUTHOR.md), Git9286204da364a00bcbf1379cee33d81e8008faad.
+- [Exact checker](author_checker.py), Gitf1b802e76b673f2962f0ee27c954772f6c28830a.
+- [Independent audit](INDEPENDENT_AUDIT.md), alternate exact neutral count, winding integer and AP parity stress, analytic interpolation and complex deletion checks.
+- [Independent audit archive](independent-audit.tar.gz.b64), decoded SHA256 `7fd8d67b7ff0e9c9550f6bd5da38cfe43c80263f7be3cc02fb7d51e694577eb3` Git binary `26bd9a31057d08259afcdcf840b7b59f5957784e`. Decode base64 -d, verify SHA, extract, run documented scripts (Python+SymPy).
+
+**Scope correction to frozen author text:** Earlier separate T60 square/T100 cubic charged correlations and rigidity theorem is also GRAND CANONICAL only. Its historical mention of “canonical/rigidity” is a typo, not an established canonical theorem. Original author bytes are preserved; no canonical stiffness conclusion from either.
+
+Actual three spinless Holstein chain TDL kBT/t≥3.25, actual11 spinful Hubbard–Holstein chain TDL ≥4.5, actual two square Holstein rows ≥8.5, generic spinful cubic ≥12 (no identified official row). These are model parameter applications to grand-canonical sequences, at fixed µ in each derivative, not literal finite fixed-density canonical benchmark stiffness. All actual source pins in prior audit. Electronic twist normalization Υ=L²F''/V, bound |Υ|≤(400/19)T L²(.81)^L; pair phase 2θ convention gives 1/4 derivative normalization, not pairing proof. Winding integer by charge balance and periodic steps; nonzero winding requires m≥L, permits exact complex polymer interpolation deletion with strict reserve. Complementary canonical onsite-pair RDM eigenvalue exclusion remains separate. Prior Ueltschi onsite expansion credited, no first-ever high-T or 1D claim.

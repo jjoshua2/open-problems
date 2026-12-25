@@ -20,3 +20,7 @@ Exact zero macroscopic squared order parameters, not actual transition temperatu
 ## Charged onsite-pair extension (independently audited)
 
 [Exact open-walk pair theorem](../certified-holstein-highT-onsite-pair-exclusion) transfers the same neutral caps to grand onsite pair pointwise exponential decay and compatible balanced canonical largest onsite pair RDM eigenvalue/V→0 at 4.5 chain, 8.5 square, generic cubic12. Key additional ingredient charged source ±2 marks fixed by divergence and rooted walk-tree deletion cap; arbitrary weighted noncommuting measured pair projector plus subexponential count mass and eigenvector scaling, not a canonical pointwise argument. No spinless onsite pair, nonlocal pairing, stiffness or Tc inference. Original measured charge/spin theorem retained; prior charged pair rigidity scope distinct.
+
+## Complementary grand-canonical winding stiffness theorem
+
+[Independent exact proof](../certified-holstein-highT-grand-charge-stiffness) establishes zero equilibrium charge twist stiffness at the same 3.25 spinless chain, 4.5 spinful chain, 8.5 square and generic12 cubic thresholds, **grand canonical only** with fixed µ, twist L≥40 even and other sides≥20 even. No canonical stiffness transfer, earlier T60/100 proof also grand canonical. Source and winding cap proof retained separately, no transport or Tc inference.
