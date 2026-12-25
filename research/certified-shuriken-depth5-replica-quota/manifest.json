@@ -1,0 +1,26 @@
+{
+  "format": "ordered standalone ASCII base64 chunks; decode each and concatenate",
+  "archive": "qmbl_shuriken_depth4.tar.gz",
+  "sha256": "12945d7eb18bfb04d4c72bf620c25b86c206f4566677f238a3850316465c8381",
+  "size": 57484,
+  "blobs": [
+    {
+      "part": 0,
+      "encoding": "base64",
+      "sha": "99a5327db51a0c1de12f4ff447ac6949b5f8204a",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "encoding": "base64",
+      "sha": "c8477251f6c18c3855b11a042e1be994a5c1b346",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "encoding": "base64",
+      "sha": "3fe4d4e88993a0058bf34d72dd889a9c13163d20",
+      "decoded_bytes": 9484
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Heisenberg/shuriken_96_P",
+    "ref": null,
+    "sha": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+    "expected": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/shuriken_96_P",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+    "expected": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/shuriken_216_P",
+    "ref": null,
+    "sha": "acaa18306c491e38a86790a4f3342295f9948f89",
+    "expected": "acaa18306c491e38a86790a4f3342295f9948f89",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/shuriken_216_P",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "acaa18306c491e38a86790a4f3342295f9948f89",
+    "expected": "acaa18306c491e38a86790a4f3342295f9948f89",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/shuriken_384_P",
+    "ref": null,
+    "sha": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+    "expected": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/shuriken_384_P",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+    "expected": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+    "match": true
+  }
+]
