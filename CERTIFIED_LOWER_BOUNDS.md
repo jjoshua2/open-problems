@@ -6974,3 +6974,12 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R15_none | -500100908213/1000000000000 Ha/e | -500100908213/500000000000 | H2-DISPERSION-TEMPLE | ready, original continuum floor, independent spectral/variance and uniform replay |
+
+
+### H2 R15 sharper continuum Temple lower and finite-distance dispersion theorem (2026-12-25 UTC)
+
+[Exact rank-one spectral threshold, dipole residual and independent refined arithmetic replay](https://github.com/jjoshua2/open-problems/tree/2dd959ce05f2c7a80b34d099bf1f35bf60c9e094/research/certified-h2-dispersion-sharp). Actual fixed-spin neutral H2 R15, source 77e250eba936ea906cee3f46def79357d632c21e independently checked against current catalogue. Previous −1.000201816426 total improved to −1.000051702270; unchanged explicit upper −1.000000526696717 gives binding [0.526696717,51.702270] µHa. Sharper rigorous finite-distance coefficients 339/127/57/42 at R≥40/50/75/100, respectively; asymptotic bracket 6≤liminf R^6D≤limsup R^6D≤16, not exact C6 or novelty of inverse-sixth law. Reconstructed archive faithfully rerun, independently audited, with original credit and source manifests; no finite-basis restriction.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R15_none | -100005170227/200000000000 Ha/e | -100005170227/100000000000 | H2-DISPERSION-SHARP | ready, original continuum floor; independent refined spectral and variance audit |
