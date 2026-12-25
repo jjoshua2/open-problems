@@ -75,6 +75,7 @@ int main(int c, char **a) {
       for (size_t i = 0; i < H; i++) {
         if (!(v[i] > 0)) { good = false; break; }
         double t = h * f[i] / v[i], r = d[i] - t - (n + 8) * 0x1p-52 * (fabs(d[i]) + t);     // every rounding error is far below the last term
+        if (!(r == r)) { good = false; break; }                                              // not a number: the sweep does not count
         low = min(low, r);
       }
       if (good) best = max(best, low);

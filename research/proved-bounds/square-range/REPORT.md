@@ -21,7 +21,7 @@ Floors are rounded down; `logs/replay.log`, `logs/extend_1-2.log` and `logs/exte
 | 14 x 14 | 0.44 | -0.542353 | -0.5343243 | line from 0.4 (old floor) and 0.5 (old floor) | -0.512 | 0.0223242 |
 | 14 x 14 | 0.45 | -0.540116 | -0.5300801 | line from 0.4 (old floor) and 0.5 (old floor) | -0.5089899 | 0.0210901 |
 | 14 x 14 | 0.46 | -0.537879 | -0.5258359 | line from 0.4 (old floor) and 0.5 (old floor) | -0.5067499 | 0.0190859 |
-| 14 x 14 | 0.48 | -0.533405 | -0.5173475 | line from 0.4 (old floor) and 0.5 (old floor) | -0.50159 | 0.0157574 |
+| 14 x 14 | 0.48 | -0.533405 | -0.5173476 | line from 0.4 (old floor) and 0.5 (old floor) | -0.50159 | 0.0157575 |
 | 14 x 14 | 0.55 | -0.523978 | -0.5039504 | certificate | -0.48581 | 0.0181404 |
 | 14 x 14 | 0.6 | -0.526311 | -0.5091575 | certificate | -0.47678 | 0.0323775 |
 | 16 x 16 | 0.44 | -0.542353 | -0.5348275 | line from 0.4 (old floor) and 0.5 | -0.51188 | 0.0229474 |
@@ -55,7 +55,8 @@ Floors are rounded down; `logs/replay.log`, `logs/extend_1-2.log` and `logs/exte
 
 ## The proof
 
-1. **Moments.** Average the ground state over translations, point group, spin rotations and time reversal. Means of products of
+1. **Moments.** Average the ground state over translations, point group, spin rotations and time reversal. (On a rectangle, average its ground state
+   with the one of the rectangle turned by 90 degrees; both have the same energy, and the blocks have to be positive on the momenta of both.) Means of products of
    spins are then integer combinations of moments y_m of matchings, with |y_m| <= 1 (up to three pairs) or <= 28 (four pairs);
    see `squares/README.md`. `words.cpp` computes the combinations.
 2. **Gram matrices.** For local operators O_i let G_ij(r) = <O_i' T_r O_j>. On a periodic cell G(k) = sum_r e^(ikr) G(r) is positive for

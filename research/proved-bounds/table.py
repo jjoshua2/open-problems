@@ -18,12 +18,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MARK = "<!-- everything below is written by table.py -->"
 FOLDER = {"QD": "quantum-dot", "STO": "atoms-sto3g", "HOL": "holstein", "HOL-C": "holstein", "CG": "chains", "MAG": "magnets", "SOS": "squares",
           "SOS-line": "squares", "SOS-W": "squares-wide", "RPC": "open-squares", "SOS-O": "open-squares", "SOS-R": "square-range", "ENT": "entropy",
-          "ENT16K": "entropy", "FSOS": "fermions", "BSOS": "bose-hubbard", "FENT": "entropy-fermions", "FSOS-W": "fermions-wide", "TFIS-RPC": "ising"}
+          "ENT16K": "entropy", "FSOS": "fermions", "BSOS": "bose-hubbard", "FENT": "entropy-fermions", "FSOS-W": "fermions-wide", "TFIS-RPC": "ising",
+          "ZPF": "dilute-gas", "PQGT": "hydrogen-chains"}
 UNIT = {"QDot2D": "Ha, total", "Atom": "Ha, total", "Holstein": "t, total", "Hubbard": "t per site", "tJ": "t per site", "BoseHubbard": "J per site",
-        "TFIsing": "J per site"}
+        "TFIsing": "J per site", "HEG3D": "Ha per electron", "HEG2D": "Ha per electron", "Hchain": "Ha per atom"}
 TITLE = {"QDot2D": "Quantum dots", "Atom": "Atoms", "Holstein": "Holstein rings", "Heisenberg": "Heisenberg magnets", "J1J2": "J1-J2 magnets",
          "ShastrySutherland": "Shastry-Sutherland magnets", "Hubbard": "Hubbard model", "tJ": "t-J model", "BoseHubbard": "Bose-Hubbard model",
-         "TFIsing": "Transverse-field Ising model"}
+         "TFIsing": "Transverse-field Ising model", "HEG3D": "Electron gas in 3D", "HEG2D": "Electron gas in 2D", "Hchain": "Hydrogen chains"}
 
 
 BOTH = "QDot2D", "Atom", "Holstein"            # both sides are proved: the upper half of RESULTS.md has them

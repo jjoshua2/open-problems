@@ -42,7 +42,8 @@ The cell is finite and N is fixed, so all sums are finite and no occupation is c
 5. **Gram blocks.** For operators O_i and their translates, sum_r e^(ikr) <O_i' T_r O_j> is a positive matrix for every momentum k
    of the cell. Blocks: charge -1, charge +1, charge 0 with the constant operator, charge -2, charge +2.
 6. **Positive entries.** Gram entries that contain E_11 are sums of several moments. They are means of products of letters too, so they are >= 0 as well.
-7. **Equalities.** <n> = 1, and <[H, X]> = 0 for X = E_21(i) E_01(j) on neighbours, with the exact H.
+   The search scales these rows by 0.3 times the root of the size of their orbit; the files store the multipliers (`tau`) for the rows without this factor.
+7. **Equalities.** <n> = 1, and <[H, X]> = 0 for X = E_21(i) E_01(j) on neighbours, with the exact H. (The multiplier of the second one is about 0 in all stored certificates: it does not matter.)
 8. **The floor.** Given positive Z(k), multipliers for the equalities and nonnegative multipliers for step 6, the energy per site is
    sum_k tr(Z G)/N + equalities + step 6 + a combination of moments. Its constant term is the floor. A positive left-over coefficient
    costs nothing (step 4). A negative one is paid as follows.
@@ -120,6 +121,6 @@ lost 0.02 at L = 10. Charging it to spare interaction energy (step 9) reduced th
 
 ## Not checked
 
-- The checker shares the tables of `relax.py` with the search. They are tested as above, but there is no second implementation.
+- The checker shares the tables of `relax.py` with the search. They are tested as above. The referee's own implementation (`breaker/`) gives the same eight floors.
 - The proof is double precision with counted rounding errors, not exact arithmetic.
 - The best energies are taken from the registry.

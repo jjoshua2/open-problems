@@ -2,7 +2,7 @@
 
 Proved lower bounds on the ground-state energy of open chains of N protons at spacing R (bohr) with N electrons, in STO-6G and STO-3G. Energies in hartree per atom, nuclear repulsion included.
 The Hamiltonian is the benchmark's (`qrec_verify/chem.py`): E_nuc + sum h_pq c'_ps c_qs + 1/2 sum (pq|rs) c'_ps c'_rt c_st c_qs in the orthogonalised atomic orbitals. Its lowest energy is the full CI energy of the basis, not the
-energy of real hydrogen. They are the first proved floors for these cells that we know of. `floors.csv` has the same numbers.
+energy of real hydrogen. The registry had weak floors (14% to 39% below the best energies, made by another agent of the project) for 15 of the 16 cells. `floors.csv` has the same numbers.
 
 16 cells:
 

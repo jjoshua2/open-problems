@@ -17,16 +17,18 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | `entropy/` | kagome, shuriken, honeycomb, Shastry-Sutherland, pyrochlore; which triangular cells the triangular thread's certificates cover | lower side for the infinite lattice and every cell that holds the cluster, 1.3% to 11% | an entropy condition on one cluster of 13 to 16 sites |
 | `entropy-fermions/` | Hubbard and t-J squares, periodic and open, an open chain | lower side for every density (a line in the density), 4% to 31% | the entropy condition for electrons |
 | `fermions/` | Hubbard squares, any density, U and t' | lower side, 2% to 30% | sums of squares of fermion operators, any size |
-| `fermions-wide/` | the same cells again | lower side, about 14% at U = 8 and density 7/8 (15% to 17% before) | the same with five-electron operators on three sites; still with a separate agent for checking, not registered |
-| `ising/` | transverse-field Ising squares | lower side, 0.03% to 0.35% | mirror argument, exact small cells, sums of squares; still with a separate agent for checking, not registered |
+| `fermions-wide/` | the same cells again | lower side, 1.6% to 27%, about 14% at U = 8 and density 7/8 (15% to 17% before) | the same with five-electron operators on three sites |
+| `ising/` | transverse-field Ising squares | lower side, 0.03% to 0.35% | mirror argument, exact small cells, sums of squares |
 | `bose-hubbard/` | Bose-Hubbard squares | lower side, 0.5% to 4.5% | sums of squares, no cut in the occupation |
+| `dilute-gas/` | the electron gas at low density, 3D and 2D, closed cells and large ones | lower side, 5% to 24% | the zero-point motion of electrons that keep apart, found in the smeared electric field; a separate agent was still checking on the morning of 25 December (UTC) |
+| `hydrogen-chains/` | 16 to 30 hydrogen atoms in a row, STO-3G and STO-6G | lower side, 0.2% to 0.7% (14% to 39% before) | sums of squares of operators on two electrons and on three nearby orbitals; a separate agent was still checking on the morning of 25 December (UTC) |
 | `magnets-sos/`, `mirror/` | tries that gained little | see their REPORT.md | |
 
 `RESULTS.md` lists every number that is the best registered floor today, `bounds.csv` has the same rows for a program; `python3 table.py /path/to/research-index` writes both
 from the project's registry. Each folder's README or REPORT gives the proof, and a `breaker/` folder holds the work of a separate agent that tried to break it, with
 its own programs. `replay.sh` checks everything again; every folder also has its own replay command.
 
-## The two main methods
+## The main methods
 
 **Sums of squares.** In a ground state <O'O> >= 0 for every operator O, <O'(H - E0)O> >= 0, and <[H, A]> = 0. We look for a positive combination of such
 statements that adds up to H minus a number. That number is a floor. The search uses a solver whose result is not trusted; the proof multiplies everything out
@@ -37,6 +39,17 @@ and the plain-square certificate of mrcoven94 (Left to Solve #277352).
 that keeps c moves A off itself. Together with the consistency of the cluster's marginals this gives a floor from one eigenvalue. The condition is due to
 Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024). The project's thread on the triangular magnet found
 how well it works for lattice magnets.
+
+**Open edges and small exact cells** (`open-squares`, `ising`). Writing a Hamiltonian with a mirror as left + right + coupling, the ground-state energy is at least the mean of
+two others: the left half joined with its own mirror image, and the right half joined with its own (reflection positivity). Repeating this cuts a large open square into small cells
+that hold its corners, edges and interior. The small cells are solved exactly with a positive trial function (Ising) or get floors from sums of squares (magnets).
+
+**Zero-point motion from the electric field** (`dilute-gas`). For any real vector fields A_i, the kinetic energy sum p_i^2 is at least sum (div A_i - |A_i|^2). We take A_i proportional to the
+smeared electric field that the other electrons make at electron i, divided by the square root of a local count of neighbours. Its divergence gives a constant like the zero-point energy of a
+crystal, |A_i|^2 is paid with a part of the Coulomb energy, and what remains is one inequality for a function of the distance of two electrons.
+
+**Conditions on pairs and triples** (`hydrogen-chains`). In a finite basis the Hamiltonian is a sum of squares of operators on pairs, holes, particle-hole pairs and nearby triples plus a rest with two electrons.
+With N electrons the rest is at least N (N - 1) / 2 times its least eigenvalue on pairs.
 
 ## Rounding
 

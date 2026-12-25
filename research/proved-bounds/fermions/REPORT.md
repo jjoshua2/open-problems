@@ -5,7 +5,8 @@ Proved lower bounds on E0/V of the Hubbard model H = -t sum (c'c + h.c.) - t' su
 
 ## Results
 
-145 of 159 P and PA cells get a better floor than the registry had at 22:14 UTC; `floors.csv` lists every cell. **The 8 by 8 cell with 28+28 electrons at U = 8, the first
+145 of 159 P and PA cells got a better floor than the registry had at 22:14 UTC; `floors.csv` lists every cell. (By the time of the registration 131 of them were still better; many have been
+replaced since by `../entropy-fermions` and `../fermions-wide`.) **The 8 by 8 cell with 28+28 electrons at U = 8, the first
 target, is not among them** (see What failed). One line per coupling and density, with the largest improved cell that has a best energy:
 
 | U | t' | n | Improved cells | Example | Old floor | New floor | Best energy | Gap |
@@ -102,8 +103,9 @@ the translations of the cell, spin rotations, a fixed particle number, and it is
    larger operators). Such products obey the same algebra on every cell with sides >= 5. So the sum over k of tr Z(k) G(k) is the same combination of
    moments on all these cells. The identity operator enters only at k = 0; its row scales with the root of the volume, which does not change
    whether Z(0) is positive.
-5. **Symmetry.** Z has the eight symmetries of the square, and so has the energy written in averages over them. The combination is therefore an identity
-   for every translation-invariant state: means over the eight images of an operator may be used on rectangles and PA cells too.
+5. **Symmetry.** The certificates use means over the eight operations of the square, also on rectangles and PA cells. This needs no exact symmetry of Z (the row of the
+   identity operator has it only to 6e-10, as the referee found): write the inequality for the ground state turned by each of the eight operations, on the turned cell.
+   Z(k) is positive on the momenta of all of these cells, the energy per site is the same, and the mean of the eight inequalities is the claim.
 6. **Equalities.** Density: sum_s <c'_s c_s> = n, with multiplier mu. Stationarity: <[H, X]> = 0 for one- and two-electron operators X.
 7. **The floor.** Energy = sum tr Z G + equalities + r_0 + sum r_m y_m. Every leftover r_m costs at most its size. Where Z(k) is not positive on the momenta of
    a cell, a multiple of the identity is added; it costs that number times the mean of sum O_i' O_i. So floor(n) = value + mu (n - n0) - lifts.

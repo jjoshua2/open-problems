@@ -94,14 +94,17 @@ So corners, edges and interior are paid with three separate floors. All three en
    numbers, and f(M + 2) - f(M) decreases to its limit 2 s(L). Therefore f(M) >= f(m) + (M - m) s(L) for even M >= m.
 3. **Both directions.** The same for s: s(L) >= s(m) + (L - m) e. With E(L x m) = E(m x L) this gives the statement above.
 4. **Rings are below the infinite strip.** g(P): energy of the strip closed to a ring of P columns, P even. Then s >= g(P) / P for P >= 4.
-   Cut the ring at two opposite places: g(a + b) >= [g(2a) + g(2b)] / 2, so g is concave on even P >= 4 and G(P) = g(P) - s P does not decrease.
-   Take one bond out of the left half of a ring of 2n columns: f(2n) >= [f(n) + f(n) + g(2n)] / 2 for even n, so F(2n) >= F(n) + G(2n) / 2 with F(P) = f(P) - s P.
+   Cut the ring at two places: g(a + b) >= [g(2a) + g(2b)] / 2 for a, b >= 2 (each part needs two columns, so that no column touches both cuts),
+   so g is concave on even P >= 4 and G(P) = g(P) - s P does not decrease.
+   Cut the open strip of 2n columns (a ring with all bonds between its first and its last column removed) into its middle half and its two outer quarters:
+   the middle half and its mirror image form a ring, each outer quarter and its image an open strip. So f(2n) >= [f(n) + f(n) + g(2n)] / 2 for even n, and F(2n) >= F(n) + G(2n) / 2 with F(P) = f(P) - s P.
    F stays below the norm k of all bonds between two neighbouring columns: f(2n) >= 2 f(n) - k, so F(n) > k would make F grow in proportion to the length,
    against f(P) / P -> s. If G were positive somewhere, F would grow without limit under doubling. So G <= 0.
    The same for e: every torus P x P with even P >= 4 has at most the energy e per site.
 5. **Periodic squares.** G does not decrease and is not positive, so g(P) / P does not decrease either. Hence for J2 <= J1/2 the energy per site of the
    periodic P x P square does not decrease with even P >= 4: a floor proved for 10 x 10 holds for every larger even square, and for the infinite lattice.
-   This also holds on other lattices whose bonds across a cut join mirror images with a positive matrix K.
+   The same argument should work on other lattices whose bonds across a cut join mirror images with a positive matrix K; only the square lattice was worked out here,
+   and `../ising` for the transverse-field Ising model.
 
 **Between and beyond the proved couplings** (used by `table.py`, any J2):
 

@@ -37,6 +37,7 @@ The idea (weak monotonicity as a condition in a cluster bound) comes from the pr
 
 Replay: `python3 check.py certificates/NAME.npz` (numpy and g++; seconds up to 14 sites; kagome16 took 17 minutes and 2.4 GB on the loaded machine).
 kagome16 stores no L (8 MB); the checker computes it again, so its last two digits may differ on another machine. Any L gives a valid floor.
+The registry now has a better kagome floor, -0.445976, from the same 16 sites searched further by the thread on the triangular magnet (key ENT16K, `research/triangular-bounds/kagome` on branch `claude/project-thread-qqz0nh`); kagome16 stays as history.
 Search: `python3 run.py NAME SECONDS ITERATIONS`, then `python3 run.py NAME polish 60`. Shape ranking: `python3 shapes.py kagome 13 4 25 1,0`.
 
 ## Proof

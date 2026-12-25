@@ -39,7 +39,8 @@ def line(table, J2):
 
 
 def torus(J2, largest=99):
-    """Best floor among the periodic squares up to a size. For J2 <= 1/2 it holds for all larger even squares."""
+    """Best floor among the periodic squares up to a size. For 0 <= J2 <= 1/2 it holds for all larger even squares, and only there."""
+    assert 0 <= Fraction(J2) <= Fraction(1, 2)
     found = []
     for r in csv.DictReader(open(os.path.join(HERE, "../squares/floors.csv"))):
         P, x = r["certificate"].removeprefix("square").split("_")
@@ -50,8 +51,10 @@ def torus(J2, largest=99):
 
 def adds_up(L, J2, corners, strips):
     """Corner, edges and interior: 4x4 cell, strip of width 4, infinite lattice."""
+    if J2 not in corners or Fraction(J2) > Fraction(1, 2):
+        return None
     inside = torus(J2) if Fraction(J2) else PLAIN
-    if J2 not in corners or inside is None or Fraction(J2) > Fraction(1, 2):
+    if inside is None:
         return None
     edge = {Fraction(k.split("_")[1].replace("-", "/")): 4 * Fraction(v) for k, v in strips.items() if k.startswith("strip4x")}
     edge = line(edge, J2)
