@@ -1,0 +1,23 @@
+independent exact shifted Fermi-shell coefficient and tighter directed exponential: 178 spin screens 110 probability rows PASS
+shifted q=.5 cap finite prefixes and exact COM convolution controls PASS
+thermal row QDot2D/harmonic_3_O_2_1_w4 8 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_3_O_2_1_w4 16 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_3_O_2_1_w4 32 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_3_O_2_1_w4 64 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w100 8 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w100 16 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w100 32 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w100 64 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w0.01 16 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w0.01 32 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_6_O_3_3_w0.01 64 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_40_O_20_20_w1 8 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_40_O_20_20_w1 16 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_40_O_20_20_w1 32 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_40_O_20_20_w1 64 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_60_O_30_30_w1 8 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_60_O_30_30_w1 16 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_60_O_30_30_w1 32 directed secant and exact radius/dilation PASS
+thermal row QDot2D/harmonic_60_O_30_30_w1 64 directed secant and exact radius/dilation PASS
+thermal nonwins [('QDot2D/harmonic_6_O_3_3_w0.01', 8)]
+PASS all spin/angular probabilities, joint union, large-cloud comparisons and thermal rows
