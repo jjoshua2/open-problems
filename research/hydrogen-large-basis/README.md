@@ -53,16 +53,28 @@ files made with left-out integrals state no energy. The listed values are Hartre
 | 50 | ccpvdz | 2 | -0.551349 | -0.537652 | 13.7 |
 | 50 | ccpvdz | 2.8 | -0.529477 | -0.517770 | 11.7 |
 | 50 | ccpvdz | 3.6 | -0.510899 | -0.504679 | 6.2 |
+| 50 | ccpvtz | 1.4 | -0.526965 | -0.513887 | 13.1 |
+| 50 | ccpvtz | 1.6 | -0.546532 | -0.532957 | 13.6 |
+| 50 | ccpvtz | 1.8 | -0.552840 | -0.539121 | 13.7 |
+| 50 | ccpvtz | 2 | -0.552339 | -0.538550 | 13.8 |
+| 50 | ccpvtz | 2.4 | -0.542544 | -0.529245 | 13.3 |
+| 50 | ccpvtz | 2.8 | -0.530200 | -0.518353 | 11.8 |
+| 50 | ccpvtz | 3.2 | -0.519511 | -0.510207 | 9.3 |
 <!-- end -->
 
 | atoms, basis | orbitals | GROUPS | bond dimensions | settings |
 |---|---|---|---|---|
 | 10, all | 50 | s3x1y1 | 100, 200 | |
 | 30, cc-pVTZ | 60 | s2 | 60, 100 | FLOOR=0.05 SCREEN=1e-6 |
-| 50 | 70 | s70 | 60, 100 | FLOOR=0.05 SCREEN=1e-5 FIT=1 STACK=3 |
+| 50 | 70 | s70 | 60, 100 | FLOOR=0.05 SCREEN=1e-5 FIT=1 STACK=3; cc-pVTZ also RESUME=1, one process per row |
+
+`states/issue/` keeps the 30-atom, 2.0 bohr file that `qmbl-issue.md` quotes (-0.555513); the one in the table is newer and lower.
 
 They are not the best the method gives: at 10 atoms, aug-cc-pVTZ and 1.0 bohr, the listed CCSD value of the full basis is
 1.2 mHa per atom lower. More orbitals would lower the 30- and 50-atom ones most, since they hold no orbitals odd in x or y.
+
+**Time.** 50 atoms in cc-pVTZ (700 functions), on one core: orbitals and integrals 6 to 18 minutes, score 35 minutes, nearly all of it
+the exact integrals. The search takes 5 to 15 minutes on 4 cores once a neighbouring state exists.
 
 **Memory.** block2 needs memory for every integral, growing as orbitals^4: 2.6 GB at 50 orbitals, 5.4 GB at 60, and 100
 do not fit in 16 GB. Leaving out integrals below 1e-5 helps where the orbitals are local (6 percent are left at 50 atoms, 2 bohr,

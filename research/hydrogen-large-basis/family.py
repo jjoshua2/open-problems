@@ -8,6 +8,8 @@ OUTDIR/<row>.h5 and finished rows are skipped. Environment:
   SCREEN    integrals below this are left out of the search, which needs memory for each one (1e-5 at 50 atoms).
             The file then states no energy. The score always uses every integral.
   FIT=1     density-fitted integrals for the search (much faster at 700 functions); the score uses exact ones
+  RESUME=1  a new process goes on from the last state of the same OUTDIR and GROUPS. One process per row needs less
+            memory: at 50 atoms in cc-pVTZ a single process was killed at its second row (16 GB)
   STACK, MEM  memory in GB for block2 and in MB for the orbitals"""
 import sys, json, os, re, subprocess, time, shutil, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -123,11 +125,13 @@ elif __name__ == '__main__':
         h, g, n = I['h'], I['eri'], len(sym); s = sym[:, None] ^ sym[None]; h[s != 0] = 0; g[(s[:, :, None, None] ^ s[None, None]) != 0] = 0
         mpo = None
         if d is None:
-            shutil.rmtree(tmp, ignore_errors=True)
+            more = os.environ.get('RESUME') == '1' and os.path.exists(f'{tmp}/KET-mps_info.bin')
+            if not more: shutil.rmtree(tmp, ignore_errors=True)
             d = DMRGDriver(scratch=tmp, symm_type=SymmetryTypes.SU2, n_threads=4, stack_mem=int(float(os.environ.get('STACK', '4')) * 2**30))
             d.initialize_system(n_sites=n, n_elec=N, spin=0, orb_sym=[int(x) for x in sym])
         g[abs(g) < SCREEN] = 0; say(f'integrals kept {np.count_nonzero(g) / g.size:.3f}'); fd = d.write_fcidump(h, g, ecore=float(I['e_nuc'])); mpo = d.get_conventional_qc_mpo(fd, iprint=0)
         del g, I; say(f'mpo {time.time()-t0:.0f}s')
+        if ket is None and more: ket = d.load_mps('KET', nroots=1); say('goes on from the state in', tmp)
         fresh = ket is None
         if fresh:
             fl = os.environ.get('FLOOR'); ket = d.get_random_mps(tag='KET', bond_dim=40, nroots=1, occs=None if fl is None else np.maximum(occ, float(fl)))
