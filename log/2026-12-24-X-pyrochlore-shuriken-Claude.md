@@ -7,7 +7,7 @@ outcome: helped
 evidence: two official verifier runs per cell at full budget, and own sampling
 branch: claude/project-thread-2b4jyv
 commit: 60ea2a5484b5bca83538671f8f8b84acee0207a2
-pr: upstream #183 (64), #245 (pyrochlore 96), #246 (shuriken 96), #325 (108), #343 (shuriken 216); 192 is handed over, branch submit-heisenberg-pyrochlore-192-second-order-factor-20261224
+pr: upstream #183 (64), #245 (pyrochlore 96), #246 (shuriken 96), #325 (108), #343 (shuriken 216), #429 (192)
 ---
 
 **What I tried:** A projected pair state with a few hundred to a few thousand parameters, fitted on 4 CPU cores in minutes, times a factor of its own local energy. The 64-site entry has the first-order factor (three numbers). The others have the second-order factor worked out in X-weak-magnets (six numbers), tuned on samples with the pair state fixed. All forecasts were committed before sampling.
