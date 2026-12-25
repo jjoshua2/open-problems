@@ -1,0 +1,27 @@
+system: "Iterated backflow with correlated pair motion"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "HEG2D/square_26_P_13_13_50"
+energy_per_site: -0.01983866
+sigma_per_site: 0.00000013
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/4fac9a64f47f41c136c8b908cb4fab8a80fb5282/research/heg2d-26-rs50"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/4fac9a64f47f41c136c8b908cb4fab8a80fb5282/research/heg2d-26-rs50/params.npz"
+  checkpoint_sha256: "34887e2b9726298a822ee08531f033d8251faa5f8064673ed4244b9fc6be4a06"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1
+  notes: "Training from our 42-electron state and both full measurements. Training of the 42-electron state is not counted."
+paper: null
+date: "2026-12-24"
