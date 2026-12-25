@@ -1,0 +1,30 @@
+[
+  {
+    "instance": "QDot2D/harmonic_6_O_3_3_w4",
+    "physical_lower_exact": "235/4",
+    "storage_total_lower_exact": "235/4",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "28903487049/500000000",
+    "gain_exact": "471512951/500000000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+    "conservative_omega": "39999999999/10000000000",
+    "polynomial_degree": 40,
+    "proof": "exact closed-shell angular pair-pair Gaussian covariance generating function, Schur and rational Bernstein radial certificate",
+    "status": "ready, independent exact verification"
+  },
+  {
+    "instance": "QDot2D/harmonic_6_O_3_3_w100",
+    "physical_lower_exact": "11129/10",
+    "storage_total_lower_exact": "11129/10",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "1100",
+    "gain_exact": "129/10",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "conservative_omega": "999999999999/10000000000",
+    "polynomial_degree": 320,
+    "proof": "exact closed-shell angular pair-pair Gaussian covariance generating function, Schur and rational Bernstein radial certificate",
+    "status": "ready, independent exact verification"
+  }
+]
