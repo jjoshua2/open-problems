@@ -21,15 +21,15 @@ Interim log. Energies in uHa per electron.
 | 57, rs 5 | -143668.5 ± 4.5 (#110) | -143723.2 ± 2.1 | -143721.6 ± 1.5 |
 | 57, rs 10 | -84598.5 ± 2.1 (#54) | -84636.0 ± 0.9 | -84636.1 ± 0.6 |
 | 57, rs 20 | -46225.5 ± 3.0 (#66) | -46268.1 ± 0.4 | -46268.3 ± 0.4 |
-| 57, rs 30 | -31908.4 ± 2.3 (#133) | -31946.6 ± 0.2 | -31946.9 ± 0.1 |
+| 57, rs 30 | -31919.2 ± 2.5 (#133) | -31946.6 ± 0.2 | -31946.9 ± 0.1 |
 | 69, rs 5 | -144298.2 ± 16.4 (#136) | -144391.3 ± 1.4 | |
 | 69, rs 10 | -84759.3 ± 5.8 (#77) | -84802.7 ± 0.6 | -84802.3 ± 0.4 |
-| 69, rs 20 | -46266.5 ± 3.3 (#137) | -46301.1 ± 0.2 | |
+| 69, rs 20 | -46277.6 ± 3.4 (#137) | -46301.1 ± 0.2 | |
 | 69, rs 30 | -31941.2 ± 0.5 (#116) | -31956.5 ± 0.2 | |
 
 The other three cells of 69 electrons have one full run and our own sampler from random starts, which agrees: -144392.2 ± 1.2, -46301.0 ± 0.2, -31956.6 ± 0.1. At 69 electrons, rs 10 the first run's two kinetic energies differ by 3.8 standard errors; in the second run they agree (0.6).
 
-**Upstream #358 (Muse, 113 electrons, rs 30, -32040.6 ± 15.9) looks wrong:** 57 and 69 electrons lie at -31947 and -31957 there. It rests on 2,048 samples whose chain means spread over 580.
+**Upstream #358 (Muse, 113 electrons, rs 30):** its first value, -32040.6 ± 15.9, was a random-number bug. Since 2026-12-24 22:47 UTC it says -31841.1 ± 9.9, above the open #155 (-31852.0 ± 0.5).
 
 **What carries over:** the numbers of the state hardly depend on the size. 69 electrons with the numbers of 57 at the same density is within about 5 of its minimum before the second training stage. Going to lower density also works at once (rs 20 to 30). Going to higher density does not, see below.
 
