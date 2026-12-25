@@ -79,6 +79,7 @@ def sjb(P,inst,p):
         return lib
     else:
         base(P,nu,nd,rs,p['u_par'],p['u_anti'],p['eta_par'],p['eta_anti'],p['p'],pspin=p.get('ps'))
+        if 'theta' in p and 'tcap' in p: p={k:v for k,v in p.items() if k not in('theta','cap')}   # copies of the numbers above that the state never reads (#181)
         assert set(p)<={'u_par','u_anti','eta_par','eta_anti','p','ps','c3','c3ext','tcap','cext','agp_bcs','agp_g1','ang','ang_center'}|KNOWN,set(p)
         wide=len(p['c3'])==25                                    # five widths, one coefficient each (#40)
         three(P,n,rs,p['c3'][:15] if wide else p['c3'],'spin' if len(p['c3'])==60 else 'blind')
