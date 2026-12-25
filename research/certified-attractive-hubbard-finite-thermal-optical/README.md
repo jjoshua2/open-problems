@@ -1,0 +1,3 @@
+# Finite attractive-Hubbard thermal optical / stiffness upper bounds
+
+Actual 8×8 P balanced canonical U/t=−8; fillings25/32,7/8,1; T/t=.01,.05,.1,.2,.3,.5: all 18 exact improvements over .1977633477 free-band cap. Author both exact.py and pilot.py, independent six actual official source pin/current, all local 25 CAR matrices/charpolys at calibration couplings, particle-hole & SU2 spectral inclusion, exact residual canonical trace and entropy secants, outgoing phase twist conventions. U−4 nonwins preserved. Finite only; not positive stiffness or thermodynamic Tc. Optical theorem credited PRX9 031049. Decode author.tar.gz.b64; SHA256 d8f2af56906850783fdcd83162cd048ed333393438abe69155a2a424bb239a3c.
