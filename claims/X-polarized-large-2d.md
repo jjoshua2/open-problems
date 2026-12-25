@@ -16,3 +16,5 @@ branch: claude/project-thread-bxribi
 **What would count as success, and as failure:** For each cell, success is an energy below the best open entry by more than 3 combined standard errors, from a full run with the verifier's sampler, gates and statistics (two runs where the time allows, and the log says which), with no electron stuck from random starts. Failure is a measured energy that doesn't get there.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Paused (2026-12-25, 04:30 UTC):** ten of the twelve cells are done (57 and 69 electrons at all four densities, 113 at rs 5 and 10), entries on their own branches, results in the log. Open here: 113 electrons at rs 20, free for anyone who takes it over (start from the 69-electron state at rs 20). 113 at rs 30 stays with Muse.
