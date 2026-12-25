@@ -236,8 +236,8 @@ Floors are rounded down to 1e-7, table entries to 1e-6.
   | chain_U8 (7 Hubbard sites) | -1.6267540 | -1.626751260 |
   | U15_7 (7 Hubbard sites) | -2.6673100 | -2.667309866 |
   | U12_tp025_7 (7 Hubbard sites, t2 = 1/4) | -3.3060449 | -3.306044756 |
-  | U8 (8 Hubbard sites) | -2.6074073 | -2.607406550 |
-  | U12_tm03 (8 Hubbard sites, t2 = -3/10; L after 14 steps, now 20) | -2.5725731 | -2.572572229 |
+  | U8 (8 Hubbard sites; L after 20 steps, now 30) | -2.6074073 | -2.607406550 |
+  | U12_tm03 (8 Hubbard sites, t2 = -3/10; L after 14 steps, now 30) | -2.5725731 | -2.572572229 |
 
 - `exact18.py`: the ground state of the 18-site torus with two holes (t-J, J = 0.4, 1.97 million states) against the 8-site certificate, which fits this cell:
   E0/V = -0.659043 (N_up = N_down = 8, residual 5e-9), floor -0.698076, 5.9% below. The same code gives the energies of `exact.py` on 10 sites with 2 and 4 holes to 13 digits.
@@ -270,7 +270,7 @@ benchmark's own code, and recomputed every row of the table. It proposed the 30 
 
 ## Unchecked
 
-- The certificates do not store L (as large as X); the checker computes it again in a fixed number of steps (entry `steps_L` of a certificate, 14 if it is missing). Any L gives a valid floor, but on another processor the last digits of a floor differ:
+- The certificates do not store L (as large as X); the checker computes it again in a fixed number of steps (entry `steps_L` of a certificate; without it 14, or 25 for small clusters). Any L gives a valid floor, but on another processor the last digits of a floor differ:
   up to 2e-6 with the OpenBLAS kernels of older processors. **Registered numbers are 1e-5 lower than the ones in this folder.**
 - The six certificates with 30 steps (tj04, U12, U8, U8_n1, U8_tm02, U12_tm03) differ from those that the referee and `occupation.py` saw only in the number of steps. Their new values were proved by check.py alone.
 - The accuracy of the library functions exp, sinh and sqrt is assumed (relative error below 1e-14).

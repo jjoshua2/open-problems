@@ -1,0 +1,11 @@
+instance,best_energy,before,floor,gap,certificates
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.6202000000000001,-0.778267,-0.769216,24.0%,mid_U12_tm05_n0875 + entropy-fermions/U12_tm03
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.622,-0.796941,-0.780596,25.5%,mid_U12_tm05_n0875 + entropy-fermions/U12_tm03
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.624,-0.800148,-0.791975,26.9%,mid_U12_tm05_n0875 + entropy-fermions/U12_tm03
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.6134999999999999,-0.778267,-0.768732,25.3%,mid_U12_tm05_n0875 + entropy-fermions/U12_tm03
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.6162,-0.79539,-0.779626,26.5%,mid_U12_tm05_n0875 + entropy-fermions/U12_tm03
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.6202000000000001,-0.798403,-0.790521,27.5%,mid_U12_tm05_n0875 + entropy-fermions/U12_tm03
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.636951,-0.743006,-0.738645,16.0%,mid_U12_tp025_n0875 + entropy-fermions/U12
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.643207,-0.758228,-0.749497,16.5%,mid_U12_tp025_n0875 + entropy-fermions/U12
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.649999,-0.773451,-0.760349,17.0%,mid_U12_tp025_n0875 + entropy-fermions/U12
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.657689,-0.779899,-0.771200,17.3%,mid_U12_tp025_n0875 + entropy-fermions/U12
