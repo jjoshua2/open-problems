@@ -4942,3 +4942,23 @@ Use exact shell radial floors for every allowed local spin occupation and max wi
 | Molecule/CCl4-g7491a7_q0_s0_none | -477616828437893109583039/3675425095800000000000 Ha/e | -477616828437893109583039/49667906700000000000 | MOLECULE-IMS-LARGE | ready, original exact continuum lower certificate |
 | Molecule/CH3Cl2-bh76clch3clcomp_q-1_s0_none | -793376641928563602022409/19680148273500000000000 Ha/e | -793376641928563602022409/447276097125000000000 | MOLECULE-IMS-LARGE | ready, original exact continuum lower certificate |
 | Molecule/CH3Cl2-bh76clch3clts_q-1_s0_none | -30336850067337973529191/769076277200000000000 Ha/e | -30336850067337973529191/17479006300000000000 | MOLECULE-IMS-LARGE | ready, original exact continuum lower certificate |
+
+### Water finite-basis multiple density fluctuations (2026-12-25 UTC)
+
+Four Coulomb-metric jointly bounded factors with allocated Pauli excitation gap, exact rational PSD and two independent directed integral checks. [Proof](https://github.com/jjoshua2/open-problems/tree/12e3b22d49a048dca2c0172d976d0e73974caea6/research/certified-water-multivariance). Restricted to the named finite 6-311G space.
+
+| QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/H2O-ge8915f_q0_s0_6311g | -7984789/1000000 Ha/e | -7984789/100000 | MOLECULE-PG-MULTIVARIANCE | ready, finite named Gaussian basis only; independent exact PSD/spectral checks |
+
+### Axial finite-basis diatomic screened-density lower bounds (2026-12-25 UTC)
+
+Five independently audited Li2/N2/CO QZ and 5Z finite basis certificates, with signed multiscale G screening and retained variance where helpful. Exact BSE/source hashes, spherical angular harmonics and independent directed integral/spectral checks. Skeptical strict directed constants replay passed all five; HLi remains conditional and is NOT registered. [Proof](https://github.com/jjoshua2/open-problems/tree/12e3b22d49a048dca2c0172d976d0e73974caea6/research/certified-diatom-axial-g). No continuum claim.
+
+| QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/CO-R2.173_q0_s0_augccpcv5z | -25532751/2800000 Ha/e | -25532751/200000 | MOLECULE-AXIAL-MULTISMEAR-G | ready, finite named Gaussian basis only; independent exact PSD/spectral checks |
+| Molecule/CO-R2.173_q0_s0_augccpcvqz | -3647437/400000 Ha/e | -25532059/200000 | MOLECULE-AXIAL-MULTISMEAR-G-VARIANCE | ready, finite named Gaussian basis only; independent exact PSD/spectral checks |
+| Molecule/Li2-R5.051_q0_s0_augccpcvqz | -8895947/3000000 Ha/e | -8895947/500000 | MOLECULE-AXIAL-MULTISMEAR-G | ready, finite named Gaussian basis only; independent exact PSD/spectral checks |
+| Molecule/N2-R2.068_q0_s0_augccpcv5z | -123291201/14000000 Ha/e | -123291201/1000000 | MOLECULE-AXIAL-MULTISMEAR-G | ready, finite named Gaussian basis only; independent exact PSD/spectral checks |
+| Molecule/N2-R2.068_q0_s0_augccpcvqz | -123286423/14000000 Ha/e | -123286423/1000000 | MOLECULE-AXIAL-MULTISMEAR-G-VARIANCE | ready, finite named Gaussian basis only; independent exact PSD/spectral checks |
