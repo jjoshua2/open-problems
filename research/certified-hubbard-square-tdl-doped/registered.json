@@ -1,0 +1,74 @@
+[
+  {
+    "instance_id": "Hubbard/square_inf_0.8_2",
+    "n": "4/5",
+    "U": 2,
+    "source_blob": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+    "lower": "-14820031/10000000",
+    "upper": "-128151/100000",
+    "extrapolated_comparator": -1.306,
+    "q": "-21/1000",
+    "L": 2000,
+    "lower_method": "shared cluster sector convex hull plus kinetic"
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.875_2",
+    "n": "7/8",
+    "U": 2,
+    "source_blob": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+    "lower": "-5802753/4000000",
+    "upper": "-62221/50000",
+    "extrapolated_comparator": -1.27,
+    "q": "-21/1000",
+    "L": 2048,
+    "lower_method": "shared cluster sector convex hull plus kinetic"
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.3_4",
+    "n": "3/10",
+    "U": 4,
+    "source_blob": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "lower": "-93884351/100000000",
+    "upper": "-86609/100000",
+    "extrapolated_comparator": -0.8793,
+    "q": "-37/1000",
+    "L": 2000,
+    "lower_method": "free kinetic Legendre floor"
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.5_4",
+    "n": "1/2",
+    "U": 4,
+    "source_blob": "491ac34355ba301523396fa3514533a01f7185ed",
+    "lower": "-129145767/100000000",
+    "upper": "-2761/2500",
+    "extrapolated_comparator": -1.141,
+    "q": "-39/1000",
+    "L": 2000,
+    "lower_method": "shared cluster sector convex hull plus kinetic"
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.6_4",
+    "n": "3/5",
+    "U": 4,
+    "source_blob": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+    "lower": "-138597697/100000000",
+    "upper": "-56567/50000",
+    "extrapolated_comparator": -1.1845,
+    "q": "-39/1000",
+    "L": 2000,
+    "lower_method": "shared cluster sector convex hull plus kinetic"
+  },
+  {
+    "instance_id": "Hubbard/square_inf_0.3_8",
+    "n": "3/10",
+    "U": 8,
+    "source_blob": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+    "lower": "-93884351/100000000",
+    "upper": "-81877/100000",
+    "extrapolated_comparator": -0.8534,
+    "q": "-8/125",
+    "L": 2000,
+    "lower_method": "free kinetic Legendre floor"
+  }
+]
