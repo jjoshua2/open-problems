@@ -64,3 +64,15 @@ The [second guide](data/closeguide.json) used $c=3N$ and 12 chains of 6,144 meas
 [Bank integrity](data/integrity.json) checks 248 valid jobs at four saved positions in every chain. The replay reproduces the pinned local energies and kinetic residuals, with a maximum alternate reconstruction difference of $3.64\times 10^{-12}$ for the potential. Hashes identify the fitted JSON used during replay. Other checks can give isolated nominal three-SE flags, including the 128/31 V crystal start split. Consult each job and the pooled diagnostics. A guide test or a small energy error does not prove equilibrium.
 
 The [quality report](data/quality.json) records all signed averaging overlap checks. The smallest fraction of signed norm retained upon deleting a chain was .893. A low weight fraction in one 64-electron crystal gives another reason for caution about the tiny changes at that size.
+
+## Why the contrast is sensitive to density
+
+At 128/31 the fluid saves 65.88 ± .61 in kinetic energy and gives back 65.58 in interaction energy. Their difference is small. With fixed scaled-coordinate states and $D=E_g-E_c$, the [local slope](data/physics.json) is
+
+$$
+ D'(r_s)=-[D(r_s)+T_g(r_s)-T_c(r_s)]/r_s.
+$$
+
+This gives +2.14 ± .02 µHa/e per unit of $r_s$ at 128/31. The formula follows by differentiating the kinetic and Coulomb prefactors separately. After refitting, an additional parameter-response term can appear away from stationarity. Use the [portable reduction](chaincheck.py) to check the cancellation and its uncertainty with the covariance intact.
+
+The [pinned divergence controls](controls.py) trained on the 64/30 pilots gave [−.534 ± .180](data/cv128r31TU.json) for primary 128/31, close to the ordinary −.561 ± .182. The precision benefit is small and the block errors sometimes increase. Keep the original direct estimates.
