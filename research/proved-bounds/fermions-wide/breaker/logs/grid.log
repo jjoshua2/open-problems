@@ -1,0 +1,6 @@
+mid_U8_n0875: grid 50 x 50: positive everywhere (21 s)
+mid_U4_n0875: grid 50 x 50: positive everywhere (22 s)
+mid_U12_tp025_n0875: grid 50 x 50: positive everywhere (17 s)
+mid_U6_n1: grid 50 x 50: positive everywhere (12 s)
+mid_U8_tm03_n0875: grid 50 x 50: positive everywhere (10 s)
+mid_U10_n0875: grid 50 x 50: n0: 1 stars, least -5.1e-06 at (9, 9); lift 1.1e-03 per site (8 s)

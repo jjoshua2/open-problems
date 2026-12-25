@@ -1,0 +1,12 @@
+h 3 open 4x4: exact -50.1866239  formula -50.1866247  slack +0.0000009  per site 0.000000  ok  0s
+h 3 open 4x5: exact -62.8396052  formula -62.8449216  slack +0.0053164  per site 0.000266  ok  1s
+h 3 open 4x6: exact -75.4927737  formula -75.5032184  slack +0.0104447  per site 0.000435  ok  43s
+h 3 open 5x5: exact -78.6856769  formula -78.7055551  slack +0.0198783  per site 0.000795  ok  83s
+h 2 open 4x4: exact -35.9072576  formula -35.9072586  slack +0.0000010  per site 0.000000  ok  0s
+h 2 open 4x5: exact -45.2368047  formula -45.3206317  slack +0.0838270  per site 0.004191  ok  2s
+h 2 open 4x6: exact -54.6012171  formula -54.7340047  slack +0.1327876  per site 0.005533  ok  65s
+h 2 open 5x5: exact -57.0803962  formula -57.2453935  slack +0.1649973  per site 0.006600  ok  79s
+h 4 open 4x4: exact -65.5709279  formula -65.5709290  slack +0.0000012  per site 0.000000  ok  0s
+h 4 open 4x5: exact -82.0335864  formula -82.0341142  slack +0.0005278  per site 0.000026  ok  1s
+h 4 open 4x6: exact -98.4962481  formula -98.4972993  slack +0.0010512  per site 0.000044  ok  30s
+h 4 open 5x5: exact -102.6300756  formula -102.6338026  slack +0.0037270  per site 0.000149  ok  76s

@@ -1,0 +1,12 @@
+random orbitals 11+11, averaged over 25 translations: cell 5 x 5 PA, density 0.880000, 4968589 Gram numbers, 787 products X, 346 s
+   mid_U8_n0875         energy +1.553687400171 certificate +1.553687400171 difference -1.7e-15   (floor -0.853555, sum of blocks 2.407412, least block +2.1e-06, stationarity -1.7e-04)
+   mid_U8_n1            energy +1.553687400171 certificate +1.553687400171 difference +1.0e-15   (floor -0.941370, sum of blocks 2.494971, least block +2.1e-06, stationarity +8.6e-05)
+   mid_U8_tm02_n0875    energy +1.538758869391 certificate +1.538758869391 difference -6.1e-16   (floor -0.844312, sum of blocks 2.384349, least block +2.0e-06, stationarity -1.3e-03)
+   mid_U12_tm05_n0875   energy +2.347598672695 certificate +2.347598672695 difference +2.0e-15   (floor -0.789919, sum of blocks 3.140657, least block +2.0e-06, stationarity -3.1e-03)
+   mid_U4_n0875         energy +0.722454800697 certificate +0.722454800697 difference +2.2e-15   (floor -1.155046, sum of blocks 1.877682, least block +1.6e-05, stationarity -1.8e-04)
+   mid_U12_tp025_n0875  energy +2.403580663121 certificate +2.403580663121 difference -2.1e-15   (floor -0.769239, sum of blocks 3.170654, least block +2.1e-06, stationarity +2.2e-03)
+   mid_U6_n1            energy +1.138071100434 certificate +1.138071100434 difference +7.3e-17   (floor -1.033995, sum of blocks 2.171789, least block +4.1e-06, stationarity +2.8e-04)
+   mid_U8_tm03_n0875    energy +1.531294604001 certificate +1.531294604001 difference -7.3e-15   (floor -0.852133, sum of blocks 2.385057, least block +2.1e-06, stationarity -1.6e-03)
+   mid_U10_n0875        energy +1.969303699908 certificate +1.969303699908 difference -6.0e-15   (floor -0.779525, sum of blocks 2.747740, least block +2.0e-06, stationarity +1.1e-03)
+   changed              energy +1.553687400171 certificate +1.553687400187 difference -1.6e-11   (floor -0.853555, sum of blocks 2.407412, least block +2.1e-06, stationarity -1.7e-04)
+   time 348 s
