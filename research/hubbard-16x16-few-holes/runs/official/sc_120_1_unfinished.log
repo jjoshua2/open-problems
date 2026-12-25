@@ -1,0 +1,38 @@
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/square_256_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 19.1 min
+[score] local-energy check (block 0): max |dE| 6.79e-12, pass True
+[score] 8192 samples, 51.4 min, E_total -164.176337, sigma_total 0.0256
+[score] 16384 samples, 82.5 min, E_total -164.168944, sigma_total 0.0182
+[score] 24576 samples, 113.2 min, E_total -164.172227, sigma_total 0.0176
+[score] 32768 samples, 143.9 min, E_total -164.175059, sigma_total 0.013
+exit 143
+Traceback (most recent call last):
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+    ~~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.BufferedWriter name=6>
+BrokenPipeError: [Errno 32] Broken pipe
