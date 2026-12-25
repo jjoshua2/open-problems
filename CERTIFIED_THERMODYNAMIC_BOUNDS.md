@@ -69,3 +69,14 @@ Actual QMBL TDL square Hubbard, t=1, n=1, repulsive U, spin-balanced explicit st
 Using the independently checked, credited pending dimer plateau certificate at a=0.65227935 ([LeftToSolve #324850](https://github.com/lefttosolve2/open-math-agents/pull/324850)), strict nonvacuum projector reserve δ=2^−27 certifies a global excitation gap at least c(g)=1−g/a+gδ/6 for 0≤g≤a, on sufficiently large compatible periodic tori and uniformly in their thermodynamic limit. The positive endpoint floor is 4348529/5368709120000000 ≈8.10×10^−10 in dimer-coupling units. Exact spin-sector counting gives an orthogonal singlet/higher-spin lower of 2c(g); normalized localized and Bloch triplet trials prove **the lowest excitation is spin 1 throughout 0≤g≤0.384018**. At g=.38 the triplet upper .82681449 is below other-sector lower .83485504. Near a the upper singlet/triplet values (.4194591/.3938872) alone do not prove ordering.
 
 [Exact PSD reserve, all local and Bloch trial checks, independent audit and negative phase-boundary screen](research/lts-shastry-rigorous-spin-gap). This is a mathematical off-leaderboard excitation result conditional on the independently reproduced credited ground plateau proof, not a new phase-boundary bound or energy/site entry.
+
+
+### Higher-U square Hubbard: three additional actual TDL cases
+
+| Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Width/site | Listed extrapolated center | Official raw source blob |
+|---|---:|---:|---:|---:|---|
+| Hubbard/square_inf_1_6 | −21348521/25000000 = −0.85394084 | −61343/100000 = −0.61343 | 0.24051084 | −0.6568 | 357e92948bc374a63f0d37600657305fe96ba268 |
+| Hubbard/square_inf_1_8 | −34457917/50000000 = −0.68915834 | −12189/25000 = −0.48756 | 0.20159834 | −0.5247 | eba7ebaa7dc1544d81c780345468d80ea5e79543 |
+| Hubbard/square_inf_1_12 | −49138667/100000000 = −0.49138667 | −1707/5000 = −0.34140 | 0.14998667 | −0.3693 | f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d |
+
+[Two-layer orthogonal spin-exchange Cayley trial and local PSD lower, exact independent CAR audits and root full replay](research/certified-hubbard-square-tdl-layers). All 375 exact lower blocks passed. Upper endpoints are deterministic variational candidates, still above listed extrapolated centers; those centers are not rigorous bounds. No exact ground-state or phase claim. Lower registry-only.
