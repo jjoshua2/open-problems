@@ -1,0 +1,3 @@
+# Low-frequency six-electron continuum quantum-dot upper bounds
+
+Reassemble `cat proof-part-* > proof.tar.gz`; SHA256 8d57f631f8006b02f571641147c0aa19371ed77d65ea11a0f54496542417518f. Reassemble `cat proposal-part-* > proposals.tar.gz` for prior proposal states; SHA256 a678db2347ce7a8f047c0183376777e319de019a011f3033aa3540b336a2818a. Independent audit SHA256 d831cae90df77394d4553744a2b40f9a8937df6d38790683f6bfbc82cd1a48be. Extract proof and follow README; both spin singlet explicit-state total energy uppers. Both improve prior variational references. Maintainers may reproduce, retain and copy original code and state for benchmark verification, preserving applicable notices.
