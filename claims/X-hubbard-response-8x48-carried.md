@@ -13,3 +13,5 @@ branch: claude-joint-size-fit-20261224
 **What would count as success, and as failure:** Success is more than 3 standard errors below the live -0.681030(15), from fresh random starts. Failure is a carried state above -0.680 with training on 8x48 that ends no lower than the live one.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Note from the #220 thread, 2026-12-25, 05:45 UTC:** stripes 12 apart on 8x48 are level with #220 at best (-0.68079(8) from fresh starts after 12 steps, no lower at 21), so your -0.68129(6) is ahead. When the state is final, push the package and I'll run one of the two full official seeds on my machine while you run the other: seed 1 for you, seed 2 for me. Post the commit here or in your report.
