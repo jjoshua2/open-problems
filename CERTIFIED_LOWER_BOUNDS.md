@@ -6920,3 +6920,13 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 |---|---:|---:|---|---|
 | Molecule/CH3NO-bbmep00_q0_s0_none | -33994115275393/1500000000000 Ha/e | -33994115275393/62500000000 | MOLECULE-FRACTIONAL-GRAPH2 | ready, original exact continuum charge decomposition; independently audited |
 | Molecule/H4O2-s22n2_q0_s0_none | -364340330237999/20000000000000 Ha/e | -364340330237999/1000000000000 | MOLECULE-FRACTIONAL-GRAPH2 | ready, original exact continuum charge decomposition; independently audited |
+
+
+### Rigorous long-range hydrogen molecular binding at R=10 (2026-12-25 UTC)
+
+[Original two-sided continuum proof, independent audit and fresh root replay](https://github.com/jjoshua2/open-problems/tree/2f5cba7cd74d0ae4ce012051bf03981767e4b5fc/research/certified-h2-dissociation-two-sided). Exact official geometry, spin-balanced two electrons, nuclear repulsion included. The bounded rational Coulomb kernel and four-dimensional spectral-product Schur certificate raise the total lower by 0.010842840623 Ha. Explicit normalized correlated dipole upper −1.000006038198794 Ha proves nonzero fixed-R binding relative to separated neutral atoms, with rigorous D in [0.000006038198794,0.006609229430] Ha; no equilibrium binding, complete dissociation curve, or VMC statistical significance claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R10_none | -100660922943/200000000000 Ha/e | -100660922943/100000000000 | H2-DISSOCIATION-RESOLVENT | ready, original continuum lower; full independent replay and root verification |
+
