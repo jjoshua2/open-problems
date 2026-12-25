@@ -1,16 +1,22 @@
 """Lines between certificates of this folder and those of ../entropy-fermions.
 
-    python3 lines.py       writes lines.csv: cells that get a better floor from such a line than from either folder alone (1 minute)
+    python3 lines.py       writes lines.csv: cells that get a better floor from such a line than from either folder alone (2 minutes)
 
 At fixed electron numbers E0 is concave in (U, t'), so on a straight line (or in a triangle) between floors of the same cell the interpolated value is a floor
 (../fermions/REPORT.md).  replay.py uses this between the certificates here, those of ../fermions and the exact energy at U = 0.  Here the entropy
 certificates of ../entropy-fermions with 7 and 8 Hubbard sites are further end points.  They prove E0/V >= value + mu n for every density on every
-P or PA cell with sides of at least 5 sites, like the ones here.  Their last digits depend on the processor (up to 2e-6), so 1e-5 is taken off."""
+P or PA cell with sides of at least 5 sites, like the ones here.  Their last digits depend on the processor (up to 2e-6), so 1e-5 is taken off.
+Only the certificates here with U >= 10 are read: at smaller U they are better than the entropy floors at both ends of every line that is needed."""
 import csv
+import functools
+import glob
 import json
 import os
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")              # many small matrices: more threads are slower, much slower on a busy machine
 from fractions import Fraction
 import numpy as np
+import certify
+import proof
 import replay
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -37,7 +43,9 @@ def table(folder):
 
 
 if __name__ == "__main__":
-    points = replay.collection()
+    points = {os.path.basename(f)[:-4]: proof.Certificate(*certify.load(f)) for f in sorted(glob.glob(os.path.join(HERE, "certificates", "mid_U1*.npz")))}
+    for c in points.values():
+        c.floor = functools.lru_cache(None)(c.floor)           # the same few cells and densities again and again
     for name, value in json.load(open(os.path.join(ENTROPY, "certificates", "floors.json"))).items():
         if name.startswith("U"):
             points["entropy-fermions/" + name] = Entropy(name, value)
@@ -47,20 +55,16 @@ if __name__ == "__main__":
         if name in replay.HOLD or not replay.parse(name):
             continue
         cell, n, U, tp = replay.parse(name)
-        density = 2 * n / (cell[0] * cell[1])
-        # a first look without the lifts, which are expensive: is a line to an entropy certificate the best one?
-        look = U > 0 and replay.combine(cell, n, U, tp, [(c.q["U"], c.q["tp"], c.value + c.lam[0] * (density - c.q["density"]), k)
-                                                       for k, c in points.items() if replay.fits(c.q, cell, density)])
-        if not look or "entropy-fermions/" not in look[1] or " + " not in look[1]:
+        if U < 10:
             continue
         got = replay.best(cell, n, U, tp, points)
-        old = [float(x) for x in (r["registered"], here.get(name, {}).get("floor"), there.get(name, {}).get("floor")) if x]
+        old = [float(x) for x in (here.get(name, {}).get("floor"), there.get(name, {}).get("floor")) if x]
         new = replay.down(got[0])
-        if old and float(new) <= max(old):
+        if "entropy-fermions/" not in got[1] or "mid_" not in got[1] or float(new) <= max(old):
             continue
         assert not r["best_energy"] or float(new) <= float(r["best_energy"])
         gap = f"{100 * (float(r['best_energy']) - float(new)) / abs(float(r['best_energy'])):.1f}%" if r["best_energy"] else ""
-        rows.append(dict(instance=name, best_energy=r["best_energy"], before=max(old) if old else "", floor=new, gap=gap, certificates=got[1]))
+        rows.append(dict(instance=name, best_energy=r["best_energy"], before=max(old), floor=new, gap=gap, certificates=got[1]))
         print(*rows[-1].values(), flush=True)
     with open(os.path.join(HERE, "lines.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, ["instance", "best_energy", "before", "floor", "gap", "certificates"])
