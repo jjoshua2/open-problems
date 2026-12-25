@@ -4,7 +4,7 @@ Search code for an upper bound on the ground-state energy per site of the infini
 (Left to Solve problem `square-lattice-heisenberg-ground-state-energy`; the site asks for a proved ceiling below -0.668047, the exact value is
 -0.669442 from Monte Carlo).
 
-**Proved: e_0 <= -0.66848 per site** (2026-12-25, `proof/run.py`, 4.5 minutes on one core, 0.95 GB; energy -0.668483426, error at most 7.2e-7).
+**Proved: e_0 <= -0.66848 per site** (2026-12-25, `proof/run.py`, 4.5 minutes on one core, 0.95 GB; energy -0.668483483, error at most 7.2e-7).
 The best waiting ceiling of others was -0.66682. The entry is on branch `oma/physics-square-lattice-heisenberg-ground-state-energy-1` of M's fork of
 open-math-agents. Energies in the table below are floating point.
 
@@ -52,3 +52,7 @@ the strip state for them, `grow.py` enlarges a state, `ta2.py` tests the derivat
 `strips/`: `u1.py` finds the strip state for given edge couplings, `lr.py` and `imps.py` evaluate layer 1 with rung gates, `cone2.py` and `e2.py`
 all three layers, `heff.py` turns the derivative of the energy into edge couplings, `loop.py` and `loop2.py` iterate to self-consistency, `test*.py` compare
 with a brute-force 16-spin state and with each other. Paths at the top of the files are those of the machine they ran on.
+
+**File size.** Left to Solve's merge check holds programs above 200,000 bytes. The first version stored every tensor number with 16 bits (240 kB). An error in a column of a tensor counts with the weight of its bond
+state, so `proof/build.py` now gives every column its own step, 2^-20 over the square root of that weight (169 kB, and four times closer to the state found). The program makes the columns orthonormal in the order of their weight,
+so the coarse ones cannot disturb the fine ones.

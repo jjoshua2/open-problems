@@ -209,7 +209,7 @@ class Strip:
                     if r_!=r: continue
                     qm=None
                     for c in (a-1,a+1):
-                        if not cut(a,c) or not abs(c-d)<=h<=c+d: continue
+                        if not cut(a,c) or not abs(c-d)<=h<=c+d or (h,c,d) not in RM: continue
                         v=w(o,r,h,a,b,c,d)
                         if v==0: continue
                         if qm is None: qm=q@M

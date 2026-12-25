@@ -1,0 +1,21 @@
+"""Shastry-Sutherland model: rigorous upper bound on the coupling g_d where the exact dimer phase ends.
+
+H = sum over dimers of S_i.S_j + g sum over square bonds of S_i.S_j. The product of dimer singlets has energy -3/8 per site at every g.
+At g = UPPER this program finds a state of the infinite lattice with an energy below -3/8, so the dimer phase has ended there.
+
+The trial state is a product of identical infinite strips of the lattice, @ROWS@ rows wide, joined by two layers of eight-spin
+rotation-invariant gates across every seam. Each strip is a matrix-product state with full spin symmetry. It is not stored: the program
+finds it as the ground state of a strip in the field of its seams (FIELD, a matrix-product operator), and then bounds the energy with
+every rounding error accounted for. Nothing in the search is trusted. The proof is in README.md."""
+import os
+for v in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'): os.environ[v]='1'
+import numpy as np, math, time, sys, json
+import mpmath as mp
+from functools import lru_cache
+from fractions import Fraction
+START=time.time()
+def say(*a): print(f'[{time.time()-START:6.1f} s]',*a,file=sys.stderr,flush=True)
+UPPER='@UPPER@'          # the claim
+FULL_SIZE=@SIZE@          # multiplets kept on a bond at the end
+SEARCH_SECONDS=@SECONDS@     # no sweep starts that would end after this
+ROWS=@ROWS@

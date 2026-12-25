@@ -131,11 +131,15 @@ def orthogonal(g):
     """the gate made orthogonal to rounding, and its distance from the orthogonal factor of its polar decomposition, which defines the state"""
     u,_,v=np.linalg.svd(np.array(g,float)); g=u@v; return g,1.01*(fro(g.T@g-np.eye(16))+18*U*fro(g)**2)
 def read():
-    D=json.loads(DATA); raw=np.frombuffer(zlib.decompress(base64.b85decode(D['tensors'])),'<i2').astype(np.float64)/2.**15; i=0; A=[]; dims=D['dims']
+    """the stored state: whole numbers times 2^-(step of the column); the less weight a bond state has, the coarser its column (columns are put in order of their weight,
+    and Strip makes them orthonormal in this order). Any numbers here give a valid bound."""
+    D=json.loads(DATA); raw=zlib.decompress(base64.b85decode(D['tensors'])); z=np.frombuffer(raw,'u1').astype(int).reshape(3,-1); z=z[0]+256*z[1]+65536*z[2]; z=np.where(z&1,-(z+1)//2,z//2); i=0; A=[]; dims=D['dims']
     for y,keys in enumerate(D['blocks']):
-        left={q:k for q,k in dims[y-1]}; right={q:k for q,k in dims[y]}; A.append({})
-        for s,l,r in keys: n=left[l]*right[r]; A[-1][s,l,r]=raw[i:i+n].reshape(left[l],right[r]); i+=n
-    assert i==len(raw); return Strip(dims,A),{k:Couplings(D['couplings'][k]) for k in 'tb'},{k:[orthogonal(expm(v)) for v in D['gates'][k]] for k in 'tb'}
+        left={q:k for q,k in dims[y-1]}; j=0; A.append({})
+        for r,m in dims[y]:
+            ks=[k for k in sorted(map(tuple,keys)) if k[2]==r]; n=sum(left[l] for _,l,_ in ks); M=z[i:i+n*m].reshape(m,n).T/2.**np.array(D['steps'][y][j:j+m]); i+=n*m; j+=m
+            for k in ks: A[-1][k]=M[:left[k[1]]]; M=M[left[k[1]]:]
+    assert i==len(z); return Strip(dims,A),{k:Couplings(D['couplings'][k]) for k in 'tb'},{k:[orthogonal(expm(v)) for v in D['gates'][k]] for k in 'tb'}
 def expm(v):
     """a real gate: exp of a combination of products of I, X, J = iY, Z on four spins with an even number of X and J, an odd number of J"""
     m={'I':np.eye(2),'X':np.array([[0.,1],[1,0]]),'J':np.array([[0.,1],[-1,0]]),'Z':np.diag([1.,-1])}; names=[s for s in itertools.product('IXJZ',repeat=4) if s.count('J')%2==1 and (s.count('J')+s.count('X'))%2==0]

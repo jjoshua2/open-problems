@@ -7,12 +7,14 @@ the Hubbard model with t = 1.
 |---|---|---|
 | kagome | **e_0 <= -0.43394** | proved by `kagome/run.py` in about 7 minutes on one core (0.9 GB) |
 | Hubbard 8x8, periodic, U = 8, 28 + 28 electrons | **e_0 <= -0.7131** | proved by `hubbard-8x8/run.py` in about 4.5 minutes on one core (1.2 GB) |
-| square | about -0.6670 (8 rows, 512 states) | floating point only, not proved |
+| square | **e_0 <= -0.66848** | proved by `square-long-range/proof/run.py` in about 4.5 minutes on one core (0.95 GB) |
+| Shastry-Sutherland, end of the dimer phase | **g_d <= 0.6793** | proved by `shastry-sutherland/proof/run.py` in about 6.5 minutes on one core (1.5 GB) |
 
 The last run of the kagome program gave -0.433971 with an error allowance of 3e-7 (437 s, 0.85 GB).
 
 For comparison (24 December 2026, Left to Solve): kagome mark -0.4332, best waiting claim we found -0.433871 (#296279). Square mark -0.668047, best
-waiting claims about -0.66682. The square result would beat those claims but not the mark, so it was not turned into a proof.
+waiting claims about -0.66682. The first square states (`square/`, about -0.6670) would beat those claims but not the mark, so they were not turned into a proof; `square-long-range/` passes the mark.
+Shastry-Sutherland: mark 0.7050, best waiting claim 0.6799099 (#324850).
 
 8x8 Hubbard, same day: best waiting ceilings -0.69103 (#355714) and -0.6878 (#349888), best waiting floor -0.84157 (#348697). Simulations give about -0.767.
 The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error allowance 7.5e-7.
@@ -28,7 +30,9 @@ The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error al
 * `hubbard-search/`: `part1.py` to `part5.py` are the parts of `run.py`, joined by `build.py` with the stored numbers. `offline/` holds the PyTorch programs that
   found the gates and couplings (`offline/v2/` is the last loop). `tests/` holds the checks named in the entry's README. `sched.py` times a search plan.
   `row8.py` is an experiment with strips of eight rows.
-* `square/`: the square-lattice search (Sz-conserving), with its couplings `M8.pkl`.
+* `square/`: the first square-lattice search (Sz-conserving), with its couplings `M8.pkl`.
+* `square-long-range/`: square lattice with a commuting long-range layer between the strips; the submission and how it was found.
+* `shastry-sutherland/`: the submission for the end of the dimer phase, with eight-spin gates in two layers and strips in the exact field of their seams, and how it was found.
 
 ## What mattered
 
