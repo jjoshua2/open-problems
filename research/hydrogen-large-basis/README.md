@@ -49,6 +49,10 @@ files made with left-out integrals state no energy. The listed values are Hartre
 | 30 | ccpvtz | 2.8 | -0.532400 | -0.518164 | 14.2 |
 | 30 | ccpvtz | 3.2 | -0.521075 | -0.510085 | 11.0 |
 | 30 | ccpvtz | 3.6 | -0.512692 | -0.505188 | 7.5 |
+| 50 | ccpvdz | 1.6 | -0.543886 | -0.530741 | 13.1 |
+| 50 | ccpvdz | 2 | -0.551349 | -0.537652 | 13.7 |
+| 50 | ccpvdz | 2.8 | -0.529477 | -0.517770 | 11.7 |
+| 50 | ccpvdz | 3.6 | -0.510899 | -0.504679 | 6.2 |
 <!-- end -->
 
 | atoms, basis | orbitals | GROUPS | bond dimensions | settings |
