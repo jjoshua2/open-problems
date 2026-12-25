@@ -1,0 +1,56 @@
+[
+  {
+    "path": "tdl/Hubbard/square_inf_0.3_4.json",
+    "ref": null,
+    "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "params": {
+      "U": 4,
+      "n": 0.3
+    }
+  },
+  {
+    "path": "tdl/Hubbard/square_inf_0.3_4.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "params": {
+      "U": 4,
+      "n": 0.3
+    }
+  },
+  {
+    "path": "tdl/Hubbard/square_inf_0.6_8.json",
+    "ref": null,
+    "sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "params": {
+      "U": 8,
+      "n": 0.6
+    }
+  },
+  {
+    "path": "tdl/Hubbard/square_inf_0.6_8.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "params": {
+      "U": 8,
+      "n": 0.6
+    }
+  },
+  {
+    "path": "tdl/Hubbard/square_inf_0.875_6.json",
+    "ref": null,
+    "sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "params": {
+      "U": 6,
+      "n": 0.875
+    }
+  },
+  {
+    "path": "tdl/Hubbard/square_inf_0.875_6.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "params": {
+      "U": 6,
+      "n": 0.875
+    }
+  }
+]

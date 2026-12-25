@@ -1,0 +1,20 @@
+{
+  "archive": "qmbl_hubbard_gt_doped.tar.gz",
+  "encoding": "base64",
+  "sha256": "538acf52e164304c38d1e2a6b6d499b829ae28e408ee75f1d181bfb7a3332d63",
+  "size": 25090,
+  "armor": "b7479b1d40730e3d3afdbd1daeee9c810bc9beea",
+  "files": {
+    "rows.json": "1c17a713125569e63591871735273df083f01f1a",
+    "SHA256SUMS": "5e91e6087ab9b066638e2913f332248ed34544cc",
+    "verify.py": "af85c6b13329bb71df335ff87842611ecf580017",
+    "intervals.py": "00b407b49a59811695c251b1a3d59270aec53b34",
+    "kinetic_check.py": "12af65e7f89c5e82bd5034346b96c6308e042101",
+    "replay.log": "2353e9a2e6cc79faa5b7cec9d3f3f41bf2e6eb7c",
+    "README.md": "66da215a0bbdf25b8b2e95db629179f2e16a71e8",
+    "witness.json": "09f9d89de43dc75eced78b8b615ce4fdba2936db",
+    "plaque_primitives.py": "0d9ef8efb9b3d50baa30f329780451883d72a5c5",
+    "kinetic-check.log": "70ee51e0f788f95d696b24d10d66c2067daee3c9",
+    "combined.json": "54086d1a70d25c6cbfa3817c9b59952529c3afca"
+  }
+}
