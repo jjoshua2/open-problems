@@ -29,3 +29,9 @@ replicated.
 CI pass quoting verifier energy + reduced budget.
 **Inconclusive:** measured inside bars/below gate/unqualified.
 **Failed:** resolved above listed. **Unresolved:** blocked/no number.
+
+**Amendment 2026-12-25:** pair-shell extension screened first:
+zero-init parity exact, SR gradient predicted gain only 0.014 uHa/e
+(saturated, Newton step ~1e-4). Continuing instead with further
+joint SR rounds of base+extra+pairshell on fresh banks (prior joint
+round gained 2.7 screen / 2.9 verifier), same tiered verifier rule.
