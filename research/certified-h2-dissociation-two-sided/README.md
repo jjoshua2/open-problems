@@ -1,0 +1,43 @@
+# Rigorous two-sided H2 dissociation-energy bracket at R=10 Bohr
+
+Actual official continuum Hchain/chain_2_O_R10_none, two hydrogen nuclei at separation 10 Bohr, open, N_up=N_dn=1, total energy includes nuclear repulsion +1/10. Official source pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16, Git blob dafe8d464b069e7c3624cac6dd84a3ca989df737; unchanged raw file/license included. Parent independently verified prolate spectral packet SHA256 2e4306f47180229911d79c1f6f0dff22684add1c2ac41c1b0d41ae9df5f44a15, audit 8691fa1514204ba066d86129e919d6c2e6087c17bdf69f86485d74ebd9f6de91. Full mathematical domain/rank theorem copied PARENT_SPECTRAL_PROOF.md; used long spectral certificates and trial functions are bundled and replayed. Previous strongest registry lower total −1.017452070053, exact ledger blob 8013c54ddca406c1e6444b394cbb68b579132331 and source commit ee8098d87dbe58fccdcbf729ddcf5bcd7ede4b9a. New exact certificate lower −1.006609229430, improves +0.010842840623 Hartree. New deterministic explicit correlated trial upper −1.000006038198794. Atomic separated neutral hydrogen ground energies exactly −1/2 each (hydrogen Coulomb spectrum or positive 1s ground-state transform). Hence fixed-R interaction binding D=2E_H−E_H2=−1−E_H2:
+   0.000006038198794 ≤ D ≤ 0.006609229430 Hartree.
+Nonzero weak binding rigorously proved, but upper binding endpoint remains far larger than true microhartree interaction; lower improved ~62.1% of excess distance to dissociation −1. This is not a proof of equilibrium atomization energy, which would require optimizing R, nor a literature best claim. Official listed VMC total −1.0000046±0.0000018; our deterministic upper lower than that point estimate by 1.438198794 µHa, within 1-sigma, not a claim of statistical superiority. The source VMC is not used as rigorous upper. All lower and upper local replays independent mathematical formulations.
+
+## Lower: bounded rational kernel tight at dissociation distance, full matrix resolvent
+
+Let h be the fixed-nuclei one-electron H2+ Hamiltonian. Prior verified one-body continuum floor h0=−.60059, second (odd) parity floor −.59991, threshold h1=−.3 with rank at most two below it. One even and one odd trial below h1 give exact rank 2. Let Ptrue be their true one-electron low spectral projector, then h>=h0+G(I-Ptrue), G=h1-h0>0 (h0 valid globally). For two distinguishable opposite-spin spatial electrons, h1_e+h2_e>=2h0+GQtrue, Qtrue=I−Ptrue⊗Ptrue. Since both states m=0, each parity's trial fidelity from exact Rayleigh upper and lower ground/next-level floors gives defect eps=max((E_even-h0)/G, (E_odd-hodd)/(h1-hodd)), so product-projector distance ≤sqrt(D²), D²=2eps−eps². No assertion of full correlated-state residual or exact low orbital.
+
+New kernel A=|x1−x2|², a>0 rational, W=2a/(a²+A) bounded positive. AM-GM (r−a)²≥0 implies W≤1/r for r>0, equality at r=a. Choose a=23/2 near separation R=10. It is a physical interelectron potential lower, not an expansion requiring both electrons remain localized near atom centers. The old triangle-only scalar kernel lost much more of the near-separated pair repulsion.
+
+Let P be the orthogonal product projector onto the four approximate normalized trial products, Q=I−P. These unnormalized polynomial-exponential trials have exact finite coordinate moments through A². In orthonormalized P space put B=PAP, C=PAQAP=PA²P−B²≥0, K=B+a²I. Resolvent compression gives P(A+a²I)^−1P≥K^−1 by operator inverse convexity (equivalently positive Cauchy or variational resolvent inequality). More explicitly for φ∈P, <φ,K_inverse φ>=sup_{u∈P}(2Re<φ,u>−<u,(A+a²)u>) ≤ sup_full same. Bounded full resolvent norm ≤1/a², and exact identity
+ Q(A+a²)^−1 P = −Q(A+a²)^−1 Q A P K^−1
+(obtained from (A+a²)P=PK+QAP). This identity valid on finite trial span in domain of multiplication A; all A² moments finite. Hence
+ PWP≥2a K^−1,
+ PWQWP≤(4/a²) K^−1 C K^−1.
+No singular Coulomb integral needed and no unbounded negative tangent discarded.
+
+Improve fidelity penalty relative to former G||Ptrue−P|| loss: for any vector decompose into P and Q, weighted Cauchy
+ ||Qtrue ψ||² ≥ (1−η)||Qtrue Qψ||²−(1/η−1)||Qtrue Pψ||²
+ ≥ (1−η)(1−D²)||Qψ||²−(1/η−1)D²||Pψ||².
+Thus GQtrue≥gQ−δI with g=G(1−η)(1−D²), δ=G(1/η−1)D² and exact η=2/25. Since QWQ≥0, suffices for gQ+W≥t (t=.09483<g) to prove the Schur condition PWP−tI−PWQWP/(g−t)≥0. Congruence by K yields the sufficient exact matrix inequality
+  2a K−t K²−(4/a²)/(g−t) C ≥ 0.
+In unnormalized four trial-product basis with positive overlap S (diagonal by parity), use M=<A>, M2=<A²>, C_raw=M2−M S^−1 M, K_raw=M+a²S. Congruence transforms condition into
+  2a K_raw − t K_raw S^−1 K_raw − (4/a²)/(g−t) C_raw ≥0.
+Exact positive rational LDL pivots verified independently. Lower total ≥2h0+1/R+t−δ, rounded strictly outward to 1e−12 total.
+
+Coordinate moments: relative to midpoint, z=(R/2)ξη, radial square r²=(R²/4)(ξ²+η²−1), x² azimuth average = y² = (R²/8)(ξ²−1)(1−η²), x,y odd moments zero in m=0. Expand A=r1²+r2²−2 dot(x1,x2); A²=r1⁴+r2⁴+2r1²r2²−4(r1²+r2²)dot+4 dot². In product basis retain z*z for dot and z²*z²+2x²*x² for dot², all other azimuth terms vanish exactly. Prolate measure proportional ξ²−η²; original normalized trial conventions cancel common constant. Polynomial-exponential radial and angular moments exact factorial/monomial integrals. Generator computes via symbolic polynomial expansion and leading determinants; independent verifier computes explicit direct monomials, checks trial exact Rayleigh values, replays the spectral parent from source, exact LDL and final rounding. Matrix and pivot digests are only reproducibility checks; exact arithmetic positivity is always reconstructed. Numerical screens for various a,η and weaker scalar Schur preserved, never accepted as lower.
+
+## Upper: compact correlated orbital trial, exact Fourier-Coulomb integrals
+
+Set u=x1−A and v=x2−B local coordinates around each physical nucleus A,B with B−A=(0,0,R). Real normalized φ(r)=exp(−r)/sqrt(pi). Opposite-spin trial (equivalently antisymmetric Slater spin labeling)
+ ψ(u,v)=φ(u)φ(v)[1+c(u_x v_x+u_y v_y−2u_z v_z)], c=−1/1000.
+It lies in H^1, exponential decay, nuclear cusps integrable, valid Rayleigh upper to actual full continuum model. No finite basis truncation assumed. The four one-product monomial factors 1,u_x v_x,u_y v_y,u_z v_z form orthonormal product states: odd cross moments vanish, <u_i²>=1. Norm ψ²=1+6c². Exact atomic reference H_A⊗I+I⊗H_B diagonal in these four products, energies −1 for 00 and 0 for each paired dipole; follows hydrogen ground-state transform <pφ,(h+1/2)pφ>=1/2∫ρ|∇p|². Atomic cross matrix elements vanish as overlap of other orbital zero. Original nuclear repulsion constant 1/R. For basis pair i,j, set a=multiindex of product of local monomials; electron-electron interaction integral J_{a,a}; cross attractions −overlap_one_side*(V_a(+R)+V_a(−R)). All terms retained once.
+
+Fourier e^(−ik·u) convention, density ρ=e^(−2|u|)/π; spherical radial Fourier transform rho_hat=16/(k²+4)^2 (radial sin integral). Multiplying density by u^α transforms to i^|α| ∂_k^α rho_hat. For electron pair J_{α,β}, Fourier integrand 4π/k² times rho_hat_α(k)rho_hat_β(−k) exp(ik·R_vec), given Coulomb difference u−v−R. For nuclear cross V_α, only one density transform, sign reverse R factor (−1)^|α|. Coulomb Fourier integrals well-defined (near k=0 integrable, tails decay); derivative terms up to alpha degree 2, beta 2. All become rational coefficients times Cartesian derivatives on axis R of radial inverse Fourier transforms G_n=F^−1[4π/(k²(k²+4)^n)]. Inverse monomial k^γ factor i^−|γ| derivative, combined i powers are real signs. 
+
+Partial fractions exact:
+ 1/[s(s+4)^n]=4^(−n)/s−Σ_{j=1}^n4^(−n+j−1)/(s+4)^j.
+Known Yukawa inverse 4π/(k²+κ²) ↔exp(−κ r)/r (can derive radial transform or Green function); higher powers via Y_{j+1}=−∂κ Y_j/(2κj), set κ=2. Thus all matrix coefficients at R=10 are exact rational A+B exp(−20). Generator differentiates vector functions directly; independent verifier derives polynomial derivative recurrence of density transform and radial Taylor expansion about vector axis with exact degree-four sqrt Taylor coefficients, independent exponential interval (alternating Taylor exp(−5/8) repeated squaring 5 times). Full matrix and candidate Rayleigh coefficients match. Directed upper rounding at 1e−15. No statistical or approximate quadrature reliance. Numerical candidate c choices retained (all exact upper enclosures). 
+
+From clean extraction: SHA manifest, then python replay_lower.py and python replay_upper.py (Python standard library + SymPy). The lower proof includes independent spectral parent replay; both certificate endpoint computations exact. No registry edits made.

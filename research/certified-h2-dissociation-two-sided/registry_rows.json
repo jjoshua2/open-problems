@@ -1,0 +1,23 @@
+[
+  {
+    "id": "Hchain/chain_2_O_R10_none",
+    "source_sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 2,
+    "spins": [
+      1,
+      1
+    ],
+    "R": "10",
+    "basis": "none",
+    "lower_total": "-100660922943/100000000000",
+    "lower_per_electron": "-100660922943/200000000000",
+    "old_lower_total": "-1017452070053/1000000000000",
+    "gain_total": "10842840623/1000000000000",
+    "upper_total": "-500003019099397/500000000000000",
+    "upper_per_electron": "-500003019099397/1000000000000000",
+    "neutral_atomization_lower": "3019099397/500000000000000",
+    "neutral_atomization_upper": "660922943/100000000000",
+    "prior_proof": "https://github.com/jjoshua2/open-problems/blob/23339364e1738de601706f6963816d203c02ea6b/CERTIFIED_LOWER_BOUNDS.md#L5927"
+  }
+]
