@@ -1,0 +1,46 @@
+{
+  "archive": "qmbl_kitaev_xor_thermal.tar.gz",
+  "sha256": "124099d627298c4180389405e1027bf2559e0787f02f28147633acade1ca3b86",
+  "parts": [
+    {
+      "part": 0,
+      "sha": "a6966ede441a718313c47950516cf5522feeb533",
+      "size": 66668
+    },
+    {
+      "part": 1,
+      "sha": "d7cf71d136dabb75b76c953b284d62e519534f94",
+      "size": 66668
+    },
+    {
+      "part": 2,
+      "sha": "c33126abd32f25fddbe52bcdfa0c26af74d07ec5",
+      "size": 66668
+    },
+    {
+      "part": 3,
+      "sha": "f653dbc96d771fd26e6a100a9e83c921db7be9b4",
+      "size": 66668
+    },
+    {
+      "part": 4,
+      "sha": "04e0de010c5a9f88f778f02a8e80915fa6b6493f",
+      "size": 66668
+    },
+    {
+      "part": 5,
+      "sha": "5da9bbb708daa7f8f7594faa87ecf74dead065fa",
+      "size": 66668
+    },
+    {
+      "part": 6,
+      "sha": "c5702b2ce5e014bda2443298dad07b53cfd67d0e",
+      "size": 66668
+    },
+    {
+      "part": 7,
+      "sha": "5e77eea9ee7b1f15bba5119ffb6386b51f00cd68",
+      "size": 24988
+    }
+  ]
+}
