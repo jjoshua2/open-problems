@@ -1,0 +1,3 @@
+# Nine representative polyatomic bipartition/transport continuum bounds
+
+Proof archive SHA256 e8b889a4eb8dca6c1038351007a5c6a24c8ae09c18fba4d0e590fb3f4ac6e5cf; independent audit SHA256 73b524dea13fe92802d555aab02c48bf3c7d079bccad61c5a155362bd1ede196. Fresh root all61 selected spectral ranks, actual source/geometry/spin and exact charge transportation margins independently verified. All nine material gains 16.17–138.76 Ha; ethylene sparse 3-edge transportation gains +2.331639 over the same certified pair floors with product weights. No new distinct IDs or exact energies. Failed alternative partitions retained.
