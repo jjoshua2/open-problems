@@ -58,7 +58,7 @@ The runs differ by {abs(d):.1f} combined standard errors. {listed}
 
 AI systems found the terms, wrote the code, made and measured the state, and wrote this text. A person approved the submission.
 
-Code and weights: {U}/tree/{sha}/{P}/entries/{cell}. The theory, the law and the C++ engine are in `research/gas-pair-amplitude` on the branch `claude/project-thread-lvyxf2` of the same repository (commit bb15805b).
+Code and weights: {U}/tree/{sha}/{P}/entries/{cell}. The theory, the law and the C++ engine are in `research/gas-pair-amplitude` on the branch `claude/project-thread-lvyxf2` of the same repository (commit {'2bcc135f, with `law_spin.txt`' if rs=='5' else 'bb15805b'}).
 '''
 open(sub+'/README.md','w').write(md); log=md+'\n# Output of the two runs\n'
 for k in (1,2): log+=f"\n## Run {k}\n\n"+'\n'.join(l for l in open(f'{H}/out/v_{rs}_s{k}.log').read().split('\n') if not l.startswith('E1224'))
