@@ -1,0 +1,429 @@
+Verifier electron-gas code v1.14.2 with our own Laplacian and compiled log|psi|
+
+RUN 1
+{
+ "instance_id": "HEG2D/square_37_P_37_0_5",
+ "state": "b6f1eaa2ccf61f44",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -5.354396380823565,
+ "sigma_total": 7.827325905530707e-05,
+ "energy_per_site": -0.1447134156979342,
+ "sigma_per_site": 2.115493487981272e-06,
+ "variance_total": 0.0003472541423607003,
+ "v_score": null,
+ "einf": null,
+ "dof": 37,
+ "status": "pass",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0072"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 55765, tail 57819, IAT 1.16"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.29, halves z -0.23, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.17 (sqrt-n 3.17, 0.1% 3.23)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.000705306676736,
+  "e_rhat_bulk": 1.0002317985425069,
+  "e_rhat_folded": 1.000705306676736,
+  "logabs_rhat": 1.0072152782628012,
+  "logabs_rhat_bulk": 1.0072152782628012,
+  "logabs_rhat_folded": 1.0019334932153143,
+  "ess_bulk": 55765.44335652687,
+  "ess_tail": 57819.19617863757,
+  "ess_raw": 56678.794067293624,
+  "iat": 1.156270190261818,
+  "tau_netket": 0.078135095130909,
+  "sigma": 7.827325905530707e-05,
+  "sigma_iat": 7.827325905530707e-05,
+  "sigma_blocking": 7.76535531236463e-05,
+  "sigma_chain_means": 7.387182018390168e-05,
+  "sigma_ratio_max_min": 1.0595821093950053,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.2947577360224604,
+  "halves_z": -0.23220580759226675,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 3.1705795896293116,
+  "alpha_sqrt_n": 3.1705795896293116,
+  "alpha_0p1pct": 3.231399289669946,
+  "trim_1e-4_shift_iid_sigma": -0.2254927913996613,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.9264017332045
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 273.69596767425537,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 410277,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -5.31801,
+  "sigma_total": 0.00148,
+  "energy_per_site": -0.14373,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "H. Xie, L. Zhang & L. Wang, m* of two-dimensional electron gas: a neural canonical transformation study, SciPost Phys. 14, 154 (2023), arXiv:2201.03156, doi:10.21468/SciPostPhys.14.6.154"
+ },
+ "margin_per_site": 0.0009834156979341875,
+ "z_vs_record": 24.551080873331607,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "b6f1eaa2ccf61f44",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 1.3877787807814457e-17,
+   "pass": true,
+   "detail": "xi -0.0723516274055151 (kappa 0.0742018) vs hf.mjs formula -0.0723516274055152"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 5.549081227483073e-06,
+   "pass": true,
+   "mean_gap": 6.608130043161964e-08,
+   "mean_limit": 9.585104348561561e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 5.55e-06); mean 1.75777838 vs 1.75777844, gap 6.61e-08 (limit 9.59e-06: 0.1 of the error bar 7.83e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 2.4393940962306484,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 1.73492036 vs mean 1/2 |grad log psi|^2 1.70868956 (difference +2.62e-02 +- 1.08e-02)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.487759915264064e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 1.9031109836527675,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 8.862 bohr, times 8.862 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 4.829030719589557,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.83 (electron 32 to 7 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 3.454033652109331e-13,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 2.4868995751603507e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (40 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 2.3305801732931286e-12,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.3794451789230615,
+ "local_energy": "verifier Ewald (kappa 0.0742018) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "first",
+ "moves": "all",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.1447134156979342,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 6.77e-13 Ha on 32 samples"
+}
+
+RUN 2
+{
+ "instance_id": "HEG2D/square_37_P_37_0_5",
+ "state": "b6f1eaa2ccf61f44",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -5.354445530526246,
+ "sigma_total": 8.602557602087004e-05,
+ "energy_per_site": -0.14471474406827692,
+ "sigma_per_site": 2.325015568131623e-06,
+ "variance_total": 0.0003580975099102164,
+ "v_score": null,
+ "einf": null,
+ "dof": 37,
+ "status": "pass",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0071"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 46831, tail 54037, IAT 1.34"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.26, halves z -0.88, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.03 (sqrt-n 3.03, 0.1% 4.03)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0008964524670596,
+  "e_rhat_bulk": 1.0008964524670596,
+  "e_rhat_folded": 1.000779005162236,
+  "logabs_rhat": 1.0071436696307794,
+  "logabs_rhat_bulk": 1.0071436696307794,
+  "logabs_rhat_folded": 1.0025464063533072,
+  "ess_bulk": 46831.10745878341,
+  "ess_tail": 54036.70969541487,
+  "ess_raw": 48958.163132701964,
+  "iat": 1.3386123131777539,
+  "tau_netket": 0.16930615658887693,
+  "sigma": 8.602557602087004e-05,
+  "sigma_iat": 8.552401735903609e-05,
+  "sigma_blocking": 8.602557602087004e-05,
+  "sigma_chain_means": 8.432874665374585e-05,
+  "sigma_ratio_max_min": 1.020121600693194,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.2579481833998172,
+  "halves_z": -0.8842447255401069,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 3.030145932712768,
+  "alpha_sqrt_n": 3.030145932712768,
+  "alpha_0p1pct": 4.028810725623251,
+  "trim_1e-4_shift_iid_sigma": -0.06035154094481772,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.122422128161336
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 681.9737756252289,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 593318,
+ "n_burn": 74000,
+ "record": {
+  "energy_total": -5.31801,
+  "sigma_total": 0.00148,
+  "energy_per_site": -0.14373,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "H. Xie, L. Zhang & L. Wang, m* of two-dimensional electron gas: a neural canonical transformation study, SciPost Phys. 14, 154 (2023), arXiv:2201.03156, doi:10.21468/SciPostPhys.14.6.154"
+ },
+ "margin_per_site": 0.00098474406827692,
+ "z_vs_record": 24.577119068890717,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "b6f1eaa2ccf61f44",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 1.3877787807814457e-17,
+   "pass": true,
+   "detail": "xi -0.0723516274055151 (kappa 0.0742018) vs hf.mjs formula -0.0723516274055152"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 2.215930465850752e-06,
+   "pass": true,
+   "mean_gap": 3.748482368948203e-08,
+   "mean_limit": 1.0342951000047668e-05,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.22e-06); mean 1.74039336 vs 1.74039340, gap 3.75e-08 (limit 1.03e-05: 0.1 of the error bar 8.60e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 2.4610931881456573,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 1.72974405 vs mean 1/2 |grad log psi|^2 1.70730805 (difference +2.24e-02 +- 9.12e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.0777435327801186e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.653091802640571,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 8.862 bohr, times 8.862 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 5.510035748182805,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.51 (electron 2 to 30 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 9.900069203129507e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 3.197442310920451e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (40 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 3.5917935292673064e-12,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 2.99500648145627,
+ "local_energy": "verifier Ewald (kappa 0.0742018) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.14471474406827692,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 1.13e-12 Ha on 32 samples"
+}
+
+COMBINED
+{
+ "instance_id": "HEG2D/square_37_P_37_0_5",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 410277,
+   "energy_per_site": -0.1447134156979342,
+   "sigma_per_site": 2.115493487981272e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 273.69596767425537,
+   "state_hash": "b6f1eaa2ccf61f44",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 593318,
+   "energy_per_site": -0.14471474406827692,
+   "sigma_per_site": 2.325015568131623e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 681.9737756252289,
+   "state_hash": "b6f1eaa2ccf61f44",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.4225893030054394,
+ "energy_per_site": -0.14471401734418374,
+ "sigma_per_site": 1.5647209114551957e-06,
+ "energy_total": -5.3544186417347985,
+ "sigma_total": 5.789467372384224e-05,
+ "target": {
+  "energy_per_site": -0.14373,
+  "sigma_per_site": 3.9999999999999996e-05,
+  "method": "VMC",
+  "reference": "H. Xie, L. Zhang & L. Wang, m* of two-dimensional electron gas: a neural canonical transformation study, SciPost Phys. 14, 154 (2023), arXiv:2201.03156, doi:10.21468/SciPostPhys.14.6.154"
+ },
+ "gap": -0.00684629057387978,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
