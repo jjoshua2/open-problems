@@ -5570,3 +5570,58 @@ One strict C6H8O gain among three highly oversaturated molecules; conductor inte
 | QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Molecule/C6H8O-s22n17_q0_s0_none | -229182857748744568977531401632437718260310099416091806175725972482768903079422575422620227968486876067238221447335501292421158937674052794101003139995869036044050075869214944791202441457272693164293662088184020099873981508842250807406834893479380816641817013675034720224287569586999528178049628316570839677942376144294583772785751155472283396150550370729416307323080984435621362980886418704018047592796701700512697315227495841558893322046804533674540170540359377724113022118870378334745959526904409367104723850345357481018783623173853151425383811278612920058483349695060061270282326986787830364345188435333397348003787963721726946130336747032358678988580990479747485678230547737036299122700065730063724296832232722251665438245050236624104383026615338160358969703899708875853383/10174505623132391536917832001038201958065146208260465393391052239494880036072097318633808249735159688639926482415092629695838520163414242164577475335961190164102106059283372495765832669476566175313089770729935639880057376227957875688531186643544502628371417030042591492058355557348760949997402252226976537000824119261131784239488166688553484985052558545694115141065296235502056535662222126116089594875160948666642762624431720713580097406219165102552425543535075849835752250919238663055059588681425644977869188371617893103916364790027708422986134653399022724450113668257610629121409981961347900928881947824860629411833163662448421891043713370191981010664033357021734978735612909378267512015081905896759809987626478379535726821857018700425150887796556955809647145920000000000000 Ha/e | -229182857748744568977531401632437718260310099416091806175725972482768903079422575422620227968486876067238221447335501292421158937674052794101003139995869036044050075869214944791202441457272693164293662088184020099873981508842250807406834893479380816641817013675034720224287569586999528178049628316570839677942376144294583772785751155472283396150550370729416307323080984435621362980886418704018047592796701700512697315227495841558893322046804533674540170540359377724113022118870378334745959526904409367104723850345357481018783623173853151425383811278612920058483349695060061270282326986787830364345188435333397348003787963721726946130336747032358678988580990479747485678230547737036299122700065730063724296832232722251665438245050236624104383026615338160358969703899708875853383/195663569675622914171496769250734653039714350158855103719058696913363077616771102281419389417983840166152432354136396724919971541604120041626489910306945964694271270370834086457035243643780118756020957129421839228462641850537651455548676666222009665930219558270049836385737606872091556730719274081288010326938925370406380466144003205549105480481779972032579137328178773759654933378119656271463261439906941320512360819700610013722694180888830098126008183529520689419918312517677666597212684397719723941882099776377267175075314707500532854288194897180750437008656032081877127483104038114641305787093883612016550565612176224277854267135456026349845788666616026096571826514146402103428221384905421267245380961300509199606456285035711898085099055534549172227108598960000000000000 | MOLECULE-IMS-SPHERE-POLYNOMIAL | ready, stronger continuum floor; independent exact replay |
+
+### Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC)
+
+20 strict gains in N14 equal-spin and N7 polarized finite periodic gases over 29 tested. Signed radial smearing total mass one, exact compact defect W≥0 on every interval, Fourier positivity via squared transform. All exact finite source bindings, periodic images/self normalization and CAR spectral replay; independent W checker all 20×201 radial intervals. Nine nonwins retained. [Proof and audits](https://github.com/jjoshua2/open-problems/tree/6c3693f962853b33167d7239c5d8a1dd5e4f6988/research/certified-heg-signed-q0-finite).
+
+| QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 106037199/1000000 Ha/e | 742260393/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.2 | 12497889/500000 Ha/e | 87485223/250000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.3 | 5218279/500000 Ha/e | 36527953/250000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.4 | 5492183/1000000 Ha/e | 38445281/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.5 | 3272833/1000000 Ha/e | 22909831/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.6 | 263079/125000 Ha/e | 1841553/62500 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.7 | 1422707/1000000 Ha/e | 9958949/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_1 | 1586/3125 Ha/e | 22204/3125 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_10 | -69127/1000000 Ha/e | -483889/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_15 | -1563/31250 Ha/e | -10941/15625 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_3 | -56773/500000 Ha/e | -397411/250000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_4 | -28709/250000 Ha/e | -200963/125000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_5 | -21313/200000 Ha/e | -149191/100000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_6 | -48629/500000 Ha/e | -340403/250000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_7 | -44349/500000 Ha/e | -310443/250000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_8 | -16241/200000 Ha/e | -113687/100000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_9 | -74727/1000000 Ha/e | -523089/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_7_P_7_0_1 | 1073027/1000000 Ha/e | 7511189/1000000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_7_P_7_0_10 | -2521/40000 Ha/e | -17647/40000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+| HEG3D/sc_7_P_7_0_20 | -18761/500000 Ha/e | -131327/500000 | HEG3D-SIGNED-COMPACT-CAR | ready, original rigorous finite lower floor; independent replay |
+
+### Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC)
+
+Eleven further strict improvements on the preceding witnesses; nine exact ties. Retain excluded q=0 norm with exact rational tangent-square bound including volume, spin and density scaling; frozen parameters and all twenty exact comparisons independently checked. [Proof and audits](https://github.com/jjoshua2/open-problems/tree/6c3693f962853b33167d7239c5d8a1dd5e4f6988/research/certified-heg-signed-q0-finite).
+
+| QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 106037579/1000000 Ha/e | 742263053/500000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.2 | 24995967/1000000 Ha/e | 174971769/500000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.3 | 2609171/250000 Ha/e | 18264197/125000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.4 | 2746139/500000 Ha/e | 19222973/250000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.5 | 3272909/1000000 Ha/e | 22910363/500000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.6 | 420939/200000 Ha/e | 2946573/100000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_0.7 | 1422761/1000000 Ha/e | 9959327/500000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_1 | 507549/1000000 Ha/e | 3552843/500000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_14_P_7_7_3 | -113543/1000000 Ha/e | -794801/500000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_7_P_7_0_1 | 268551/250000 Ha/e | 1879857/250000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+| HEG3D/sc_7_P_7_0_20 | -37521/1000000 Ha/e | -262647/1000000 | HEG3D-SIGNED-Q0-CAR | ready, stronger rigorous finite lower floor; independent replay |
+
+### Two-center prolate Sturm and positive electron-pair lower bound (2026-12-25 UTC)
+
+Three rigorous finite continuum molecular improvements (H2 R1.4 and R10, HeH+ R1.4632). Independent exact Sturm/Bernstein, axis and infinity domain treatment and rational pair kernel checks; nuclear repulsion and source explicitly included. Conservative floors, no historical frontier claim. [Proof](https://github.com/jjoshua2/open-problems/tree/6c3693f962853b33167d7239c5d8a1dd5e4f6988/research/certified-h2-prolate).
+
+| QMBL instance | Certified physical lower energy | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R1.4_none | -1399559839959505499/1568000000000000000 Ha/e | -1399559839959505499/784000000000000000 | MOLECULE-PROLATE-STURM-PAIR | ready, stronger continuum lower floor; independent exact replay |
+| Hchain/chain_2_O_R10_none | -119046737583790278961/200000000000000000000 Ha/e | -119046737583790278961/100000000000000000000 | MOLECULE-PROLATE-STURM-PAIR | ready, stronger continuum lower floor; independent exact replay |
+| Molecule/HHe-R1.4632_q1_s0_none | -15749259954468569752628789/7803778204800000000000000 Ha/e | -15749259954468569752628789/3901889102400000000000000 | MOLECULE-PROLATE-STURM-PAIR | ready, stronger continuum lower floor; independent exact replay |
