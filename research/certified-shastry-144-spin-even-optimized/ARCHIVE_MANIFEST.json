@@ -1,0 +1,104 @@
+{
+  "archive": "qmbl_shastry_even_frozen.tar.gz",
+  "bytes": 2734277,
+  "sha256": "38a2cf5c2b9c6a65dc2496d1e7a8cfda95c365f875a542fa0f357cabd3cca341",
+  "reconstruct": "Decode each armor individually in listed order, concatenate decoded parts",
+  "parts": [
+    {
+      "file": "part-00.b64",
+      "sha256": "7420da6abccd36a9c7a92b09434f6aea92aef03c18f609f837f881b3645592c8",
+      "armor": "1ce1d4d3f5fedb17baeceb1a7065c3c07d6eafa4",
+      "length": 233336
+    },
+    {
+      "file": "part-01.b64",
+      "sha256": "ece4f1982601aee5029fe92fca4648d2f5207c2b1f1a060694d4e18abb9908ce",
+      "armor": "b4b2991ec9cb9aacd1bc589f47020812c6eaf934",
+      "length": 233336
+    },
+    {
+      "file": "part-02.b64",
+      "sha256": "3d8f7a5e5882f206171c1af6ca22f3ae727b3b10e5baee5ec32d03204e8aac47",
+      "armor": "d1ca77d1bd66698010e2b32eb3c06bd633beb9f7",
+      "length": 233336
+    },
+    {
+      "file": "part-03.b64",
+      "sha256": "6d9399031a74d68698c41f7e7e85cf8b6d7d75e9ea45c299fac95efd3dba508e",
+      "armor": "53bc9890f77341ba5da00d34fff4afbbf652b4d5",
+      "length": 233336
+    },
+    {
+      "file": "part-04.b64",
+      "sha256": "badc477952d3e5c560d0cb50ff5deb27c6831ffb2bd150d13854d60a1c6e543f",
+      "armor": "66f763215ce59853931bd22ccfacc0c5ca342ecd",
+      "length": 233336
+    },
+    {
+      "file": "part-05.b64",
+      "sha256": "0f292f9d0ab719cf24c086943acf12422d6390acb1c5b28be338fc70a9a40ed0",
+      "armor": "8895db0c91e852a0163f1fba8158cc712c3f19ef",
+      "length": 233336
+    },
+    {
+      "file": "part-06.b64",
+      "sha256": "3591b47a602d9848320e347654c4ba8d826fbe78b3167a4ad9ea711c206f4327",
+      "armor": "2019d5e576432ec77073fc2c164f857669ec3ada",
+      "length": 233336
+    },
+    {
+      "file": "part-07.b64",
+      "sha256": "11556d8ed6551cdae1f1b3ef82d3f5aa84717a01c3c81b37b83f4a58f4a32ff7",
+      "armor": "3fde350afb18764076b5394108429164c829abfc",
+      "length": 233336
+    },
+    {
+      "file": "part-08.b64",
+      "sha256": "231c10e903cd4b313b0262700e959657b3a8bbba77898e1e3962c7de56f26efe",
+      "armor": "e9763f6ed164cd12fb6f80e71adf30039b41663f",
+      "length": 233336
+    },
+    {
+      "file": "part-09.b64",
+      "sha256": "5d586057b6b94162854088149a573707246fe4a20579fa3411ec2ec93b30cfbf",
+      "armor": "c442beab796d7ca97b1b3517be5de2e427dff9f6",
+      "length": 233336
+    },
+    {
+      "file": "part-10.b64",
+      "sha256": "17d20db42b867eaa24664cafb3a2bf1e91e8b0ac31c83068c9a733f25dad6cfa",
+      "armor": "91d0232afafc361d71c3a0303548e590f5da0dcb",
+      "length": 233336
+    },
+    {
+      "file": "part-11.b64",
+      "sha256": "ff4ce664174a22c0dfc95bd494ccbe8d4ee6ee530436ab809ebbae1ad9cf9681",
+      "armor": "78a30f6ccd5321d81ceede7010fab813ee2b249d",
+      "length": 233336
+    },
+    {
+      "file": "part-12.b64",
+      "sha256": "b29c2739f9b96e4aa91565d97e1f2d989e2fd1ffc07a35faecb5b99bd91279aa",
+      "armor": "32c8b6380c0933b39a7fcbdbcffef0f3e654403b",
+      "length": 233336
+    },
+    {
+      "file": "part-13.b64",
+      "sha256": "d62a780e7f6ffb8839a160aa997498d1b19695e5507dc71cdec300e3bff7f9bd",
+      "armor": "0b5f30c79053401beeeaae70b44dce59659a1462",
+      "length": 233336
+    },
+    {
+      "file": "part-14.b64",
+      "sha256": "7473c5e59c3cfad06415d50fa86a77324d4ae00bc54c92194e128979642d1032",
+      "armor": "af41e7eebc30ed4a60669dc5a9537f1a7952a257",
+      "length": 233336
+    },
+    {
+      "file": "part-15.b64",
+      "sha256": "56f881ee196b579a51dd869d5ea57deb6608a05d95efc06dbdd38120c82aa3a2",
+      "armor": "53d51543bc3f55cc03e8c1cabcd10723bd7052e2",
+      "length": 145704
+    }
+  ]
+}

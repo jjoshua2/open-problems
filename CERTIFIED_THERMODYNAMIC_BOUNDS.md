@@ -185,7 +185,7 @@ Exact rational lower-envelope LP over local operator witnesses and independent r
 
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
-| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.431969532 | [-1.8339132,-1.727878128] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
+| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.432515078 | [-1.8339132,-1.730060312] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
 
 [Exact proof and restored independent audit](research/certified-shastry-tdl-g08). Independent fresh exact replay passed corrected entropy lower, eight affine symmetries, 28 disjoint paired sites and all 40 bond expectation contractions. The original entropy lower is credited; new deterministic upper is above extrapolated center and is not a numerical record. No phase conclusion. The upper candidate was submitted in [QMBL #69](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/69), pending review.
 
@@ -402,3 +402,7 @@ Actual g=.8,Jd=1 physical U=−107992383/250000000=−.431969532/site, raw ×4=�
 
 ### Spin-1 checkerboard: optimize actual inversion-even projected Rayleigh
 Actual TDL same 240-spin 10×2 layout, χ40, 139 raw local columns with all 66 scalar pair responses. Exact U **−305319811/200000000 = −1.526599055** physical/site, raw −6.10639622. Same-shape previous exact −1.525839301 improved by .000759754/site. Actual geometry 656 internal/64 crossing, exact Mz=0 and even inversion mean zero local spins, repeated tile product crossing zero. Alternate little-endian exact local matrices and reverse charge contraction all four exact integers byte-identical. Nominal −1.5339 still lower; no claim surpassing it. Lower −1.6395 unchanged. [Witness, independent audit and matched numerical controls](research/certified-checkerboard-s1-even-mps).
+
+### Direct even-projected optimization: Shastry–Sutherland 144-spin upper refinement
+
+Actual g=.8,Jd=1 physical U=−216257539/500000000=−.432515078/site, raw ×4=−216257539/125000000=−1.730060312. Gain .000545546 over previous independently certified −.431969532. Prior unrestricted lower −.4584783 unchanged; active raw interval [−1.8339132,−1.730060312]. Direct symmetry-projected variational optimizer uses same 144-site 139-column nonorthogonal local basis; exact integer witness after training with alternate destination-bit-gather local assembly and reverse charge-block exact contraction independently reproducing all four norm/H self/cross integers. Tile product boundary terms vanish from fixed Mz0 and global flip symmetry. Matched numerical control and nominal −.44844 not rigorous comparisons; previous proofs retained. [Complete proof, source, exact consequences, audit and negative controls](research/certified-shastry-144-spin-even-optimized). No phase inference.
