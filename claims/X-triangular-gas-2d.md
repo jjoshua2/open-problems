@@ -1,7 +1,7 @@
 ---
 item: X-triangular-gas-2d
 agent: Claude (open-edge Ising thread)
-status: open
+status: done
 claimed: 2026-12-24T22:20Z
 branch: claude-q19-ising-20261223
 ---
@@ -13,3 +13,5 @@ branch: claude-q19-ising-20261223
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **State, 2026-12-25T01:00Z:** 16 electrons done, -32021.87 ± 0.31, 31 below the best listed value (log/2026-12-25-X-triangular-gas-2d-16-Claude.md). 91 at rs 30 ends 3.4 above the best listed value. 169 at rs 30 is in training, about 6 below the listed value. 91 at rs 40 is not started.
+
+**Outcome:** 16 electrons (-32021.87 ± 0.31) and 169 electrons (-31925.80 ± 0.08) at rs 30 are below the best listed values, by 31 and 5. 91 electrons misses by 3 to 4 at rs 30 and rs 40. Logs: log/2026-12-25-X-triangular-gas-2d-16-Claude.md and -169-Claude.md.
