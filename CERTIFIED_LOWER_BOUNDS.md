@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**825 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**848 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2878,3 +2878,34 @@ None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. Th
 | Heisenberg/triangular_1200_P | -0.56848 S·S | -2728.704 (Pauli) | ENT16 | ready |
 | Heisenberg/triangular_1728_P | -0.56848 S·S | -3929.33376 (Pauli) | ENT16 | ready |
 | J1J2/triangular-XC6x24_144_PO_0.12 | -0.5366464 S·S | -309.1083264 (Pauli) | TRI19, line in J2 from 0 to 1/8, open cylinder | ready |
+
+
+## Dense finite STO-6G hydrogen chains (2026-12-25 UTC)
+
+[23 additional proof packages, metadata and independent interval replays](https://github.com/jjoshua2/open-problems/tree/0f753822e575f66957d122f5c4ca84b1a447d88b/research/certified-hchain-sto6g-dense). Same projected finite-basis Coulomb-square operator inequality as the separated batch; dense inverse and real-space cuts are independently replayed with alternate Boys kernel. Every conservative decimal endpoint beats the elementary repulsion-dropped one-body floor and is below listed energies (comparison only, not certified upper). Sizes 22–102, R=1–2.4 Bohr. For N102 R1: −0.4829 against elementary −4.3548 and projected −0.340875 Ha/atom. Finite STO-6G only, no basis-free claim.
+
+| QMBL instance | Certified physical lower E/atom | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_102_O_R1.4_sto6g | -0.6354 Ha | -64.8108 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_102_O_R1.8_sto6g | -0.6566 Ha | -66.9732 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_102_O_R1_sto6g | -0.4829 Ha | -49.2558 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R1.4_sto6g | -0.6355 Ha | -13.9810 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R1.8_sto6g | -0.6543 Ha | -14.3946 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_22_O_R1_sto6g | -0.4935 Ha | -10.8570 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.2_sto6g | -0.5900 Ha | -17.7000 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.4_sto6g | -0.6354 Ha | -19.0620 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.6_sto6g | -0.6528 Ha | -19.5840 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1.8_sto6g | -0.6551 Ha | -19.6530 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R1_sto6g | -0.4898 Ha | -14.6940 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R2.4_sto6g | -0.6260 Ha | -18.7800 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_30_O_R2_sto6g | -0.6491 Ha | -19.4730 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.2_sto6g | -0.5887 Ha | -29.4350 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.4_sto6g | -0.6354 Ha | -31.7700 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.6_sto6g | -0.6533 Ha | -32.6650 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1.8_sto6g | -0.6559 Ha | -32.7950 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R1_sto6g | -0.4857 Ha | -24.2850 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R2.4_sto6g | -0.6270 Ha | -31.3500 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_50_O_R2_sto6g | -0.6501 Ha | -32.5050 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R1.4_sto6g | -0.6354 Ha | -44.4780 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R1.8_sto6g | -0.6563 Ha | -45.9410 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
+| Hchain/chain_70_O_R1_sto6g | -0.4841 Ha | -33.8870 | HC-STO6G-DENSE | ready, interval-certified finite basis only |
