@@ -1,0 +1,5 @@
+certificates/small/U8_5.npz: hubbard ['8', '-1/5']: E0/V >= -2.3077519 + 1.5059000 n  PROVED  (at n = 0.875: -0.990089)   5 sites, error of the exponent 1.3e-10, of its exponential 4.9e-12  (0 s)
+  cell (3, 0) (0, 3) twist (1, 1) electrons 4+4: E/V -0.863349493  tr K rho -0.863349493  trace 1.000000000  S(c|A) -0.0000  floor -0.969174  fits  ok  (1 states, 2 s)
+  cell (3, 0) (0, 3) twist (-1, 1) electrons 4+4: E/V -0.726577759  tr K rho -0.726577759  trace 1.000000000  S(c|A) 0.4552  floor -0.969174  fits  ok  (2 states, 3 s)
+  cell (3, 0) (0, 3) twist (1, -1) electrons 3+4: E/V -0.864795772  tr K rho -0.864795772  trace 1.000000000  S(c|A) 0.4534  floor -1.136496  fits  ok  (3 states, 3 s)
+  cell (3, 1) (-1, 3) twist (1, 1) electrons 4+4: E/V -0.795933110  tr K rho -0.795933110  trace 1.000000000  S(c|A) 0.5946  floor -1.103032  fits  ok  (4 states, 19 s)

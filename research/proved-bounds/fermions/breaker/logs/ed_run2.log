@@ -1,0 +1,36 @@
+cell 5x5 P 1+1 state: level 0 of H(U=4.0, t'=-0.3), E/V -0.221182486, degeneracy 1, spins [0.0], components 1
+   U8_n0875         energy -0.3140925057 certificate side -0.3140925057 difference +2.94e-15  (sum of block terms 2.0318, smallest +0.0e+00, stationarity -8.8e-06, floor -2.3459)
+   U8_tm02_n0875    energy -0.2513447866 certificate side -0.2513447866 difference -1.05e-15  (sum of block terms 1.9096, smallest +0.0e+00, stationarity +9.6e-05, floor -2.1610)
+   U8_n1            energy -0.3140925057 certificate side -0.3140925057 difference +7.88e-15  (sum of block terms 3.5116, smallest +0.0e+00, stationarity -3.9e-05, floor -3.8256)
+   U12_n0875        energy -0.3128809464 certificate side -0.3128809464 difference -9.99e-16  (sum of block terms 2.2001, smallest +0.0e+00, stationarity +1.9e-05, floor -2.5130)
+   U12_tm05_n0875   energy -0.1560116486 certificate side -0.1560116486 difference -1.44e-15  (sum of block terms 2.4084, smallest +0.0e+00, stationarity +2.1e-04, floor -2.5646)
+   U12_tp025_n0875  energy -0.3913155953 certificate side -0.3913155953 difference +1.11e-15  (sum of block terms 2.5603, smallest +0.0e+00, stationarity -4.3e-05, floor -2.9516)
+   U4_n0875         energy -0.3153040651 certificate side -0.3153040651 difference +3.89e-15  (sum of block terms 1.7317, smallest +0.0e+00, stationarity -3.3e-05, floor -2.0470)
+   U4_n1            energy -0.3153040651 certificate side -0.3153040651 difference +7.38e-15  (sum of block terms 2.4424, smallest +0.0e+00, stationarity -2.0e-05, floor -2.7577)
+   U6_n1            energy -0.3146982854 certificate side -0.3146982854 difference -3.83e-15  (sum of block terms 3.0175, smallest +0.0e+00, stationarity -6.9e-05, floor -3.3321)
+   U2_n1            energy -0.3159098447 certificate side -0.3159098447 difference +3.50e-15  (sum of block terms 1.8967, smallest +0.0e+00, stationarity +2.0e-04, floor -2.2128)
+   time 4s
+cell 5x5 PA 2+1 state: level 0 of H(U=12.0, t'=0.25), E/V -0.515676615, degeneracy 2, spins [0.5], components 4
+   U8_n0875         energy -0.4228810799 certificate side -0.4228810800 difference +8.88e-11  (sum of block terms 1.8498, smallest +3.9e-08, stationarity -2.8e-05, floor -2.2726)
+   U8_tm02_n0875    energy -0.3470230972 certificate side -0.3470230972 difference +1.28e-12  (sum of block terms 1.7497, smallest +4.0e-08, stationarity +8.8e-05, floor -2.0968)
+   U8_n1            energy -0.4228810799 certificate side -0.4228810799 difference -3.71e-14  (sum of block terms 3.2619, smallest +4.5e-08, stationarity +4.8e-07, floor -3.6848)
+   U12_n0875        energy -0.4208541367 certificate side -0.4208541367 difference -3.85e-13  (sum of block terms 2.0044, smallest +4.1e-08, stationarity +8.0e-05, floor -2.4253)
+   U12_tm05_n0875   energy -0.2312091801 certificate side -0.2312091801 difference -1.17e-12  (sum of block terms 2.2463, smallest +4.0e-08, stationarity +3.2e-04, floor -2.4778)
+   U12_tp025_n0875  energy -0.5156766151 certificate side -0.5156766151 difference +9.54e-14  (sum of block terms 2.3283, smallest +3.9e-08, stationarity -9.5e-21, floor -2.8440)
+   U4_n0875         energy -0.4249080230 certificate side -0.4249080230 difference +3.07e-11  (sum of block terms 1.5776, smallest +5.4e-08, stationarity -1.1e-04, floor -2.0024)
+   U4_n1            energy -0.4249080230 certificate side -0.4249080230 difference +3.11e-15  (sum of block terms 2.2549, smallest +5.2e-08, stationarity -1.9e-05, floor -2.6798)
+   U6_n1            energy -0.4238945514 certificate side -0.4238945514 difference -1.01e-13  (sum of block terms 2.7954, smallest +4.1e-08, stationarity -8.5e-05, floor -3.2192)
+   U2_n1            energy -0.4259214946 certificate side -0.4259214946 difference +1.83e-13  (sum of block terms 1.7462, smallest +7.3e-08, stationarity +4.1e-04, floor -2.1725)
+   time 105s
+cell 5x6 PA 1+1 state: level 0 of H(U=12.0, t'=-0.5), E/V -0.133333333, degeneracy 30, spins [0.0, 1.0], components 60
+   U8_n0875         energy -0.1333333333 certificate side -0.1333333334 difference +9.56e-11  (sum of block terms 2.2370, smallest +1.5e-08, stationarity -5.4e-05, floor -2.3703)
+   U8_tm02_n0875    energy -0.1333333333 certificate side -0.1333333333 difference -1.12e-11  (sum of block terms 2.0492, smallest +1.6e-08, stationarity -5.1e-05, floor -2.1824)
+   U8_n1            energy -0.1333333333 certificate side -0.1333333333 difference -6.46e-14  (sum of block terms 3.7393, smallest +1.8e-08, stationarity -7.9e-05, floor -3.8726)
+   U12_n0875        energy -0.1333333333 certificate side -0.1333333333 difference -1.45e-13  (sum of block terms 2.4089, smallest +1.6e-08, stationarity -3.7e-05, floor -2.5422)
+   U12_tm05_n0875   energy -0.1333333333 certificate side -0.1333333333 difference -1.08e-13  (sum of block terms 2.4602, smallest +1.6e-08, stationarity -1.5e-21, floor -2.5936)
+   U12_tp025_n0875  energy -0.1333333333 certificate side -0.1333333333 difference -1.15e-13  (sum of block terms 2.8541, smallest +1.6e-08, stationarity +1.2e-05, floor -2.9874)
+   U4_n0875         energy -0.1333333333 certificate side -0.1333333334 difference +4.45e-11  (sum of block terms 1.9285, smallest +2.2e-08, stationarity -1.8e-05, floor -2.0619)
+   U4_n1            energy -0.1333333333 certificate side -0.1333333333 difference +4.58e-15  (sum of block terms 2.6503, smallest +2.1e-08, stationarity -1.4e-05, floor -2.7837)
+   U6_n1            energy -0.1333333333 certificate side -0.1333333333 difference -6.58e-14  (sum of block terms 3.2365, smallest +1.7e-08, stationarity -6.8e-05, floor -3.3698)
+   U2_n1            energy -0.1333333333 certificate side -0.1333333333 difference -5.26e-14  (sum of block terms 2.0928, smallest +2.9e-08, stationarity +7.3e-05, floor -2.2262)
+   time 376s

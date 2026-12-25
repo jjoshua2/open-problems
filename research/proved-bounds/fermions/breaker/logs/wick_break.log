@@ -1,0 +1,3 @@
+changing Z 1 1 [0 0] 1.4842962801133435 by one part in a million
+closed set of plane waves, 14+14: cell 6x6 P, density 0.777778, 827269 Gram numbers, 1s
+   U8_n0875         energy +1.2098765432  certificate side +1.2098767680  difference -2.25e-07, with beta averaged over the point operations -2.24e-07   (blocks 2.2790, smallest block +2.4e-06, stationarity -5.51e-04, floor -1.0685)

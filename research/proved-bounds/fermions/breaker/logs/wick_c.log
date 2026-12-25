@@ -1,0 +1,3 @@
+random orbitals 9+4, averaged over 16 translations and spin rotations: cell 4x4 PA, density 0.812500, 704493 Gram numbers, 68s
+   box4_U8_n0875    energy +1.1422194871  certificate side +1.1422194871  difference +1.45e-13, with beta averaged over the point operations -9.09e-16   (blocks 2.1661, smallest block +4.8e-06, stationarity -1.97e-04, floor -1.0237)
+   box4_U8_n1       energy +1.1422194871  certificate side +1.1422194871  difference +3.09e-11, with beta averaged over the point operations +1.47e-15   (blocks 2.4086, smallest block +4.0e-06, stationarity -4.81e-05, floor -1.2664)

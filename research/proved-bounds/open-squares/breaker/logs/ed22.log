@@ -1,0 +1,207 @@
+2x9 J2=0.0 col=open row=open -10.071534161  per site -0.5595297  (1 s)
+2x10 J2=0.0 col=open row=open -11.227625117  per site -0.5613813  (2 s)
+2x11 J2=0.0 col=open row=open -12.383708869  per site -0.5628959  (7 s)
+2x10 J2=0.0 col=open row=ring -11.577190050  per site -0.5788595  (1 s)
+3x6 J2=0.0 col=open row=open -10.283518224  per site -0.5713066  (0 s)
+3x7 J2=0.0 col=open row=open -12.007230887  per site -0.5717729  (3 s)
+3x6 J2=0.0 col=open row=ring -10.986440737  per site -0.6103578  (0 s)
+4x5 J2=0.0 col=open row=open -11.651570835  per site -0.5825785  (2 s)
+5x4 J2=0.0 col=open row=open -11.651570835  per site -0.5825785  (2 s)
+5x4 J2=0.0 col=open row=ring -12.995779896  per site -0.6497890  (2 s)
+6x3 J2=0.0 col=open row=open -10.283518224  per site -0.5713066  (0 s)
+4x5 J2=0.0 col=ring row=open -12.995779896  per site -0.6497890  (2 s)
+6x3 J2=0.0 col=ring row=open -10.986440737  per site -0.6103578  (0 s)
+J2=0.0  open open                    least slack +0.000013959 at L=2 4+5
+J2=0.0  rings open                   least slack +0.011969550 at L=2 3+5
+J2=0.0  open from ring open          least slack +0.019219576 at L=2 n=4
+J2=0.0  ring below open open         least slack +0.031927290 at L=2 P=10 M=11
+J2=0.0  ring energy grows open       least slack +0.002687056 at L=2 P=8
+J2=0.0  open ring                    least slack +0.012052329 at L=4 1+2
+J2=0.0  open from ring ring          least slack +0.170041358 at L=4 n=2
+J2=0.0  ring below open ring         least slack +0.207964823 at L=4 P=4 M=5
+2x1 J2=0.3 col=open row=open -0.750000000  per site -0.3750000  (0 s)
+2x2 J2=0.3 col=open row=open -1.850000000  per site -0.4625000  (0 s)
+2x3 J2=0.3 col=open row=open -2.856291483  per site -0.4760486  (0 s)
+2x4 J2=0.3 col=open row=open -3.897161403  per site -0.4871452  (0 s)
+2x5 J2=0.3 col=open row=open -4.924519112  per site -0.4924519  (0 s)
+2x6 J2=0.3 col=open row=open -5.957405650  per site -0.4964505  (0 s)
+2x7 J2=0.3 col=open row=open -6.988064017  per site -0.4991474  (0 s)
+2x8 J2=0.3 col=open row=open -8.019650689  per site -0.5012282  (0 s)
+2x9 J2=0.3 col=open row=open -9.050860451  per site -0.5028256  (0 s)
+2x10 J2=0.3 col=open row=open -10.082227922  per site -0.5041114  (2 s)
+2x11 J2=0.3 col=open row=open -11.113531231  per site -0.5051605  (7 s)
+2x4 J2=0.3 col=open row=ring -4.317713195  per site -0.5397141  (0 s)
+2x6 J2=0.3 col=open row=ring -6.250390307  per site -0.5208659  (0 s)
+2x8 J2=0.3 col=open row=ring -8.274779109  per site -0.5171737  (0 s)
+2x10 J2=0.3 col=open row=ring -10.323368778  per site -0.5161684  (2 s)
+3x1 J2=0.3 col=open row=open -1.000000000  per site -0.3333333  (0 s)
+3x2 J2=0.3 col=open row=open -2.856291483  per site -0.4760486  (0 s)
+3x3 J2=0.3 col=open row=open -4.255147202  per site -0.4727941  (0 s)
+3x4 J2=0.3 col=open row=open -5.967368668  per site -0.4972807  (0 s)
+3x5 J2=0.3 col=open row=open -7.430031849  per site -0.4953355  (0 s)
+3x6 J2=0.3 col=open row=open -9.096003550  per site -0.5053335  (1 s)
+3x7 J2=0.3 col=open row=open -10.586321983  per site -0.5041106  (4 s)
+3x4 J2=0.3 col=open row=ring -6.598094274  per site -0.5498412  (0 s)
+3x6 J2=0.3 col=open row=ring -9.567628812  per site -0.5315349  (0 s)
+4x1 J2=0.3 col=open row=open -1.616025404  per site -0.4040064  (0 s)
+4x2 J2=0.3 col=open row=open -3.897161403  per site -0.4871452  (0 s)
+4x3 J2=0.3 col=open row=open -5.967368668  per site -0.4972807  (0 s)
+4x4 J2=0.3 col=open row=open -8.131190666  per site -0.5081994  (0 s)
+4x5 J2=0.3 col=open row=open -10.249521415  per site -0.5124761  (2 s)
+4x4 J2=0.3 col=open row=ring -8.888556199  per site -0.5555348  (0 s)
+5x1 J2=0.3 col=open row=open -1.927886253  per site -0.3855773  (0 s)
+5x2 J2=0.3 col=open row=open -4.924519112  per site -0.4924519  (0 s)
+5x3 J2=0.3 col=open row=open -7.430031849  per site -0.4953355  (0 s)
+5x4 J2=0.3 col=open row=open -10.249521415  per site -0.5124761  (3 s)
+5x4 J2=0.3 col=open row=ring -11.176847178  per site -0.5588424  (4 s)
+6x1 J2=0.3 col=open row=open -2.493577134  per site -0.4155962  (0 s)
+6x2 J2=0.3 col=open row=open -5.957405650  per site -0.4964505  (0 s)
+6x3 J2=0.3 col=open row=open -9.096003550  per site -0.5053335  (1 s)
+4x1 J2=0.3 col=ring row=open -2.000000000  per site -0.5000000  (0 s)
+4x2 J2=0.3 col=ring row=open -4.317713195  per site -0.5397141  (0 s)
+4x3 J2=0.3 col=ring row=open -6.598094274  per site -0.5498412  (0 s)
+4x4 J2=0.3 col=ring row=open -8.888556199  per site -0.5555348  (0 s)
+4x5 J2=0.3 col=ring row=open -11.176847178  per site -0.5588424  (3 s)
+4x4 J2=0.3 col=ring row=ring -9.327741259  per site -0.5829838  (0 s)
+6x1 J2=0.3 col=ring row=open -2.802775638  per site -0.4671293  (0 s)
+6x2 J2=0.3 col=ring row=open -6.250390307  per site -0.5208659  (0 s)
+6x3 J2=0.3 col=ring row=open -9.567628812  per site -0.5315349  (1 s)
+J2=0.3  open open                    least slack +0.000078854 at L=2 4+5
+J2=0.3  rings open                   least slack +0.012100434 at L=2 3+5
+J2=0.3  open from ring open          least slack +0.014900269 at L=2 n=4
+J2=0.3  ring below open open         least slack +0.022015857 at L=2 P=10 M=11
+J2=0.3  ring energy grows open       least slack +0.002010511 at L=2 P=8
+J2=0.3  open ring                    least slack +0.005040423 at L=4 1+2
+J2=0.3  open from ring ring          least slack +0.093027625 at L=4 n=2
+J2=0.3  ring below open ring         least slack +0.096565879 at L=4 P=4 M=5
+2x9 J2=0.5 col=open row=open -8.398342406  per site -0.4665746  (0 s)
+2x10 J2=0.5 col=open row=open -9.351012868  per site -0.4675506  (2 s)
+2x11 J2=0.5 col=open row=open -10.303047552  per site -0.4683203  (9 s)
+2x10 J2=0.5 col=open row=ring -9.536260478  per site -0.4768130  (3 s)
+3x6 J2=0.5 col=open row=open -8.403766095  per site -0.4668759  (1 s)
+3x7 J2=0.5 col=open row=open -9.762967492  per site -0.4649032  (5 s)
+3x6 J2=0.5 col=open row=ring -8.810783196  per site -0.4894880  (1 s)
+4x5 J2=0.5 col=open row=open -9.430778776  per site -0.4715389  (4 s)
+5x4 J2=0.5 col=open row=open -9.430778776  per site -0.4715389  (5 s)
+5x4 J2=0.5 col=open row=ring -10.350574924  per site -0.5175287  (6 s)
+6x3 J2=0.5 col=open row=open -8.403766095  per site -0.4668759  (1 s)
+4x5 J2=0.5 col=ring row=open -10.350574924  per site -0.5175287  (5 s)
+6x3 J2=0.5 col=ring row=open -8.810783196  per site -0.4894880  (1 s)
+J2=0.5  open open                    least slack +0.000325632 at L=2 3+5
+J2=0.5  rings open                   least slack +0.019741209 at L=2 3+5
+J2=0.5  open from ring open          least slack +0.021543714 at L=2 n=4
+J2=0.5  ring below open open         least slack +0.016985361 at L=2 P=10 M=11
+J2=0.5  ring energy grows open       least slack +0.002997134 at L=2 P=8
+J2=0.5  open ring                    least slack +0.000565141 at L=4 1+2
+J2=0.5  open from ring ring          least slack +0.051684748 at L=4 n=2
+J2=0.5  ring below open ring         least slack +0.044365853 at L=4 P=4 M=5
+2x1 J2=0.6 col=open row=open -0.750000000  per site -0.3750000  (0 s)
+2x2 J2=0.6 col=open row=open -1.700000000  per site -0.4250000  (0 s)
+2x3 J2=0.6 col=open row=open -2.590022775  per site -0.4316705  (0 s)
+2x4 J2=0.6 col=open row=open -3.519100922  per site -0.4398876  (0 s)
+2x5 J2=0.6 col=open row=open -4.424197991  per site -0.4424198  (0 s)
+2x6 J2=0.6 col=open row=open -5.347460430  per site -0.4456217  (0 s)
+2x7 J2=0.6 col=open row=open -6.257840148  per site -0.4469886  (0 s)
+2x8 J2=0.6 col=open row=open -7.178524418  per site -0.4486578  (0 s)
+2x9 J2=0.6 col=open row=open -8.091393508  per site -0.4495219  (1 s)
+2x10 J2=0.6 col=open row=open -9.010698696  per site -0.4505349  (5 s)
+2x11 J2=0.6 col=open row=open -9.924928115  per site -0.4511331  (14 s)
+2x4 J2=0.6 col=open row=ring -4.086547294  per site -0.5108184  (0 s)
+2x6 J2=0.6 col=open row=ring -5.754476966  per site -0.4795397  (0 s)
+2x8 J2=0.6 col=open row=ring -7.513729555  per site -0.4696081  (0 s)
+2x10 J2=0.6 col=open row=ring -9.305072534  per site -0.4652536  (3 s)
+3x1 J2=0.6 col=open row=open -1.000000000  per site -0.3333333  (0 s)
+3x2 J2=0.6 col=open row=open -2.590022775  per site -0.4316705  (0 s)
+3x3 J2=0.6 col=open row=open -3.830605954  per site -0.4256229  (0 s)
+3x4 J2=0.6 col=open row=open -5.344972196  per site -0.4454143  (0 s)
+3x5 J2=0.6 col=open row=open -6.634367262  per site -0.4422912  (0 s)
+3x6 J2=0.6 col=open row=open -8.117434825  per site -0.4509686  (1 s)
+3x7 J2=0.6 col=open row=open -9.430122431  per site -0.4490534  (7 s)
+3x4 J2=0.6 col=open row=ring -6.174096895  per site -0.5145081  (0 s)
+3x6 J2=0.6 col=open row=ring -8.708370796  per site -0.4837984  (1 s)
+4x1 J2=0.6 col=open row=open -1.616025404  per site -0.4040064  (0 s)
+4x2 J2=0.6 col=open row=open -3.519100922  per site -0.4398876  (0 s)
+4x3 J2=0.6 col=open row=open -5.344972196  per site -0.4454143  (0 s)
+4x4 J2=0.6 col=open row=open -7.233413428  per site -0.4520883  (0 s)
+4x5 J2=0.6 col=open row=open -9.083918006  per site -0.4541959  (4 s)
+4x4 J2=0.6 col=open row=ring -8.262174173  per site -0.5163859  (0 s)
+5x1 J2=0.6 col=open row=open -1.927886253  per site -0.3855773  (0 s)
+5x2 J2=0.6 col=open row=open -4.424197991  per site -0.4424198  (0 s)
+5x3 J2=0.6 col=open row=open -6.634367262  per site -0.4422912  (0 s)
+5x4 J2=0.6 col=open row=open -9.083918006  per site -0.4541959  (7 s)
+5x4 J2=0.6 col=open row=ring -10.350295188  per site -0.5175148  (6 s)
+6x1 J2=0.6 col=open row=open -2.493577134  per site -0.4155962  (0 s)
+6x2 J2=0.6 col=open row=open -5.347460430  per site -0.4456217  (0 s)
+6x3 J2=0.6 col=open row=open -8.117434825  per site -0.4509686  (1 s)
+4x1 J2=0.6 col=ring row=open -2.000000000  per site -0.5000000  (0 s)
+4x2 J2=0.6 col=ring row=open -4.086547294  per site -0.5108184  (0 s)
+4x3 J2=0.6 col=ring row=open -6.174096895  per site -0.5145081  (0 s)
+4x4 J2=0.6 col=ring row=open -8.262174173  per site -0.5163859  (0 s)
+4x5 J2=0.6 col=ring row=open -10.350295188  per site -0.5175148  (5 s)
+4x4 J2=0.6 col=ring row=ring -8.414333152  per site -0.5258958  (0 s)
+6x1 J2=0.6 col=ring row=open -2.802775638  per site -0.4671293  (0 s)
+6x2 J2=0.6 col=ring row=open -5.754476966  per site -0.4795397  (0 s)
+6x3 J2=0.6 col=ring row=open -8.708370796  per site -0.4837984  (2 s)
+J2=0.6  open open                    least slack +0.000555144 at L=2 3+5
+J2=0.6  rings open                   least slack +0.016045196 at L=2 3+5
+J2=0.6  open from ring open          least slack +0.097441280 at L=2 n=4
+J2=0.6  ring below open open         least slack +0.028241061 at L=2 P=10 M=11
+J2=0.6  ring energy grows open       least slack +0.008708941 at L=2 P=8
+J2=0.6  open ring                    least slack +0.000263839 at L=4 1+2
+J2=0.6  open from ring ring          least slack +0.031539697 at L=4 n=2
+J2=0.6  ring below open ring         least slack +0.033524250 at L=4 P=4 M=5
+2x1 J2=1.0 col=open row=open -0.750000000  per site -0.3750000  (0 s)
+2x2 J2=1.0 col=open row=open -1.500000000  per site -0.3750000  (0 s)
+2x3 J2=1.0 col=open row=open -2.250000000  per site -0.3750000  (0 s)
+2x4 J2=1.0 col=open row=open -3.645751311  per site -0.4557189  (0 s)
+2x5 J2=1.0 col=open row=open -4.580212523  per site -0.4580213  (0 s)
+2x6 J2=1.0 col=open row=open -5.870274969  per site -0.4891896  (0 s)
+2x7 J2=1.0 col=open row=open -6.884531983  per site -0.4917523  (0 s)
+2x8 J2=1.0 col=open row=open -8.124637222  per site -0.5077898  (0 s)
+2x9 J2=1.0 col=open row=open -9.182931640  per site -0.5101629  (1 s)
+2x10 J2=1.0 col=open row=open -10.394560132  per site -0.5197280  (5 s)
+2x11 J2=1.0 col=open row=open -11.480358970  per site -0.5218345  (20 s)
+2x4 J2=1.0 col=open row=ring -5.000000000  per site -0.6250000  (0 s)
+2x6 J2=1.0 col=open row=ring -7.117423182  per site -0.5931186  (0 s)
+2x8 J2=1.0 col=open row=ring -9.336956078  per site -0.5835598  (0 s)
+2x10 J2=1.0 col=open row=ring -11.594129955  per site -0.5797065  (2 s)
+3x1 J2=1.0 col=open row=open -1.000000000  per site -0.3333333  (0 s)
+3x2 J2=1.0 col=open row=open -2.250000000  per site -0.3750000  (0 s)
+3x3 J2=1.0 col=open row=open -3.708980502  per site -0.4121089  (0 s)
+3x4 J2=1.0 col=open row=open -5.673742653  per site -0.4728119  (0 s)
+3x5 J2=1.0 col=open row=open -7.302553010  per site -0.4868369  (0 s)
+3x6 J2=1.0 col=open row=open -9.258513157  per site -0.5143618  (1 s)
+3x7 J2=1.0 col=open row=open -10.957285960  per site -0.5217755  (13 s)
+3x4 J2=1.0 col=open row=ring -7.829655269  per site -0.6524713  (0 s)
+3x6 J2=1.0 col=open row=ring -11.251650891  per site -0.6250917  (1 s)
+4x1 J2=1.0 col=open row=open -1.616025404  per site -0.4040064  (0 s)
+4x2 J2=1.0 col=open row=open -3.645751311  per site -0.4557189  (0 s)
+4x3 J2=1.0 col=open row=open -5.673742653  per site -0.4728119  (0 s)
+4x4 J2=1.0 col=open row=open -8.022640539  per site -0.5014150  (0 s)
+4x5 J2=1.0 col=open row=open -10.494884073  per site -0.5247442  (5 s)
+4x4 J2=1.0 col=open row=ring -10.737331823  per site -0.6710832  (0 s)
+5x1 J2=1.0 col=open row=open -1.927886253  per site -0.3855773  (0 s)
+5x2 J2=1.0 col=open row=open -4.580212523  per site -0.4580213  (0 s)
+5x3 J2=1.0 col=open row=open -7.302553010  per site -0.4868369  (0 s)
+5x4 J2=1.0 col=open row=open -10.494884073  per site -0.5247442  (6 s)
+5x4 J2=1.0 col=open row=ring -13.622439755  per site -0.6811220  (7 s)
+6x1 J2=1.0 col=open row=open -2.493577134  per site -0.4155962  (0 s)
+6x2 J2=1.0 col=open row=open -5.870274969  per site -0.4891896  (0 s)
+6x3 J2=1.0 col=open row=open -9.258513157  per site -0.5143618  (2 s)
+4x1 J2=1.0 col=ring row=open -2.000000000  per site -0.5000000  (0 s)
+4x2 J2=1.0 col=ring row=open -5.000000000  per site -0.6250000  (0 s)
+4x3 J2=1.0 col=ring row=open -7.829655269  per site -0.6524713  (0 s)
+4x4 J2=1.0 col=ring row=open -10.737331823  per site -0.6710832  (0 s)
+4x5 J2=1.0 col=ring row=open -13.622439755  per site -0.6811220  (5 s)
+4x4 J2=1.0 col=ring row=ring -12.295490216  per site -0.7684681  (0 s)
+6x1 J2=1.0 col=ring row=open -2.802775638  per site -0.4671293  (0 s)
+6x2 J2=1.0 col=ring row=open -7.117423182  per site -0.5931186  (0 s)
+6x3 J2=1.0 col=ring row=open -11.251650891  per site -0.6250917  (1 s)
+J2=1.0  open open                    least slack +0.007780328 at L=2 3+5
+J2=1.0  rings open                   least slack +0.018820490 at L=2 3+5
+J2=1.0  open from ring open          least slack +0.189592128 at L=2 n=4
+J2=1.0  ring below open open         least slack +0.115743998 at L=2 P=10 M=11
+J2=1.0  ring energy grows open       least slack +0.007706514 at L=2 P=8
+J2=1.0  open ring                    least slack +0.039010643 at L=4 1+2
+J2=1.0  open from ring ring          least slack +0.410413285 at L=4 n=2
+J2=1.0  ring below open ring         least slack +0.349384603 at L=4 P=4 M=5

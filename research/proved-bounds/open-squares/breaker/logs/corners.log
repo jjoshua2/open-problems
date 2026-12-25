@@ -1,0 +1,5 @@
+J2=0: c = -9.1892081469; even: positive; rounding at most 8.1e-08; even control: fails at 6430; odd: positive; rounding at most 8.1e-08 (6 s)
+J2=1/2: c = -7.5055580148; even: positive; rounding at most 6.4e-08; even control: fails at 6430; odd: positive; rounding at most 6.4e-08 (6 s)
+J2=1/5: c = -8.4714891975; even: positive; rounding at most 7.4e-08; even control: fails at 6430; odd: positive; rounding at most 7.4e-08 (6 s)
+J2=2/5: c = -7.8075413910; even: positive; rounding at most 6.7e-08; even control: fails at 6429; odd: positive; rounding at most 6.7e-08 (5 s)
+J2=3/10: c = -8.1311917367; even: positive; rounding at most 7.0e-08; even control: fails at 6429; odd: positive; rounding at most 7.0e-08 (5 s)

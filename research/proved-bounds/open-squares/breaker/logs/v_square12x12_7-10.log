@@ -1,0 +1,16 @@
+block kind 0: 922 operators, parts [470, 452, 922, 470, 452], least eigenvalue -1.96e-07
+block kind 0: 315 operators, parts [158, 157, 315, 158, 157], least eigenvalue -1.34e-07
+block kind 0: 133 operators, parts [72, 61, 133, 72, 61], least eigenvalue -1.14e-08
+block kind 1: 133 operators, parts [72, 61, 133, 72, 61], least eigenvalue -3.59e-08
+one lift per part: constant 1.149e-04, 10594 word classes 6.556e-04, payment 7.705e-04
+one lift per block: constant 2.245e-04, 3578 word classes 5.387e-04, payment 7.632e-04
+square 12x12 J2 = 7/10: N = 144, value -0.512197431; own floor -0.512960611; claimed -0.512961181; own - claimed +5.7e-07
+block 0: largest |imaginary coefficient| 0.0e+00, largest real 1.2e-02
+block 1: largest |imaginary coefficient| 0.0e+00, largest real 4.3e-03
+block 2: largest |imaginary coefficient| 0.0e+00, largest real 4.3e-08
+block 3: largest |imaginary coefficient| 0.0e+00, largest real 7.5e-06
+state 0: scattered clusters of 8: E/N -0.009884, squares ['+0.47720', '+0.02524', '+0.00001', '-0.00013'], equalities -0.00001, E/N - r0 - rest = +5.57e-16
+   largest multiplier 3.9e-06, largest <[H,A]> 2.1e+01; control: one coefficient of 2.5% off moves it by +3.1e-04; one multiplier 1% off by 4.3e-08; energy with J2 bonds 1% off by 6.0e-05 | final matrices: r0 -0.5124219, E/N - r0 - rest -1.90e-06 (allowance -5.39e-04)
+state 1: scattered clusters of 2: E/N -0.015625, squares ['+0.47192', '+0.02467', '+0.00001', '-0.00006'], equalities +0.00003, E/N - r0 - rest = +6.80e-16 | final matrices: r0 -0.5124219, E/N - r0 - rest -1.37e-06 (allowance -5.39e-04)
+state 2: compact clusters of 8: E/N -0.172684, squares ['+0.32206', '+0.01598', '+0.00001', '+0.00166'], equalities -0.00019, E/N - r0 - rest = +5.83e-16 | final matrices: r0 -0.5124219, E/N - r0 - rest -3.27e-05 (allowance -5.39e-04)
+done in 30 s

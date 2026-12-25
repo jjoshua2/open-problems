@@ -1,0 +1,18 @@
+block kind 0: 160 operators, parts [160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160, 160], least eigenvalue -3.47e-08
+block kind 0: 89 operators, parts [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89], least eigenvalue -4.30e-08
+block kind 0: 69 operators, parts [69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69], least eigenvalue -1.83e-08
+block kind 1: 17 operators, parts [17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17], least eigenvalue -7.20e-09
+block kind 1: 8 operators, parts [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], least eigenvalue -2.56e-09
+block kind 1: 4 operators, parts [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], least eigenvalue -3.68e-09
+one lift per part: constant 7.463e-07, 7388 word classes 3.482e-05, payment 3.556e-05
+one lift per block: constant 1.060e-05, 5208 word classes 2.542e-05, payment 3.602e-05
+torus 10x10 J2 = 9/20: N = 100, value -0.518969925; own floor -0.519005488; claimed -0.519007759; own - claimed +2.3e-06
+block 0: largest |imaginary coefficient| 1.7e-01, largest real 2.4e-01
+block 1: largest |imaginary coefficient| 6.9e-03, largest real 1.0e-02
+block 2: largest |imaginary coefficient| 1.1e-04, largest real 1.8e-04
+block 3: largest |imaginary coefficient| 1.5e-09, largest real 2.4e-09
+block 4: largest |imaginary coefficient| 9.3e-05, largest real 1.1e-04
+block 5: largest |imaginary coefficient| 7.2e-12, largest real 1.1e-11
+state 0: near clusters of 4: E/N -0.129751, squares ['+0.30567', '+0.07921', '+0.00056', '+0.00000', '+0.00378', '-0.00000'], equalities -0.00000, E/N - r0 - rest = +1.67e-16
+   largest multiplier 5.1e-12, largest <[H,A]> 4.1e+01; control: one coefficient of 2.5% off moves it by +6.0e-03; one multiplier 1% off by 1.9e-12; energy with J2 bonds 1% off by 4.7e-04 | final matrices: r0 -0.5189805, E/N - r0 - rest -9.30e-07 (allowance -2.72e-05)
+done in 60 s

@@ -1,0 +1,1 @@
+strip 4x8 0 claimed -0.6263068494357279 {'value': -0.6262990563517606, 'mismatch': 7.78501438369883e-06, 'positivity': 1.5636029521297108e-10, 'rounding': 1.279145804187551e-10} matched value -0.6262981698968962 largest coefficient left 1.6653345369377348e-16 to pay 6.014259620724968e-15 [0.0, 0.0, 0.0, 0.0] equalities 287 of 315 operators [260, 86, 64, 76] free [0, 0, 0, 0] 26 s

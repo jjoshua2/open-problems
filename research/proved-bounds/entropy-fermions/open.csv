@@ -1,0 +1,20 @@
+instance,torus,floor,certificates
+Hubbard/rectangular-10x16_160_O_70_8,20x32,-0.890577,U8_n0875
+Hubbard/rectangular-12x16_192_O_84_8,24x32,-0.890577,U8_n0875
+Hubbard/rectangular-4x16_64_O_28_8,8x32,-0.890577,U8_n0875
+Hubbard/rectangular-4x16_64_PO_26_2,4x32,-1.455766,box4_U8_n0875 + free
+Hubbard/rectangular-4x16_64_PO_26_8,4x32,-1.023687,box4_U8_n0875
+Hubbard/rectangular-4x16_64_PO_28_2,4x32,-1.444585,box4_U8_n0875 + free
+Hubbard/rectangular-4x16_64_PO_28_8,4x32,-0.908293,box4_U8_n0875
+Hubbard/rectangular-4x16_64_PO_30_2,4x32,-1.423705,box4_U8_n0875 + free
+Hubbard/rectangular-4x16_64_PO_30_8,4x32,-0.792900,box4_U8_n0875
+Hubbard/rectangular-4x16_64_PO_32_2,4x32,-1.376335,box4_U8_n1 + free
+Hubbard/rectangular-4x16_64_PO_32_8,4x32,-0.601620,box4_U8_n1
+Hubbard/rectangular-4x8_32_PO_14_8,4x16,-0.908293,box4_U8_n0875
+Hubbard/rectangular-8x16_128_O_56_8,16x32,-0.890577,U8_n0875
+Hubbard/rectangular-8x16_128_O_60_8,16x32,-0.776168,U8_n0875
+Hubbard/square_256_O_112_8,32x32,-0.890577,U8_n0875
+Hubbard/square_256_O_112_8_t12_-0.2,32x32,-0.884772,U8_tm02_n0875
+Hubbard/square_36_O_16_8,12x12,-0.865152,U8_n0875
+Hubbard/square_36_O_17_8,12x12,-0.763456,U8_n0875
+Hubbard/square_64_O_31_8,16x16,-0.696816,U8_n1
