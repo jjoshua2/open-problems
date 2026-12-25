@@ -1,0 +1,2 @@
+instance,L,N_up,N_down,U,boundary,lower_site,lower_total,raw_lower,previous_site,gain_site,improved,listed_site,listed_sigma_site,listed_method,source_blob_sha,witness,proof_json
+Hubbard/square_144_P_72_2,12,72,72,2,P,-1211631/1000000,-10904679/62500,-15551230542377827997314204568665/12834962327310822690154119954432,-693187/500000,0.174743,True,-1.1718680555555556,0.0000486111111111111,AFQMC,c3da307f6bf16ad21799599e6bad4c3919129f4c,L12_U2_packed_exact.npz,U2_exact.json
