@@ -5941,3 +5941,22 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Instance | Physical lower | QMBL total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | QDot2D/harmonic_6_O_3_3_w100 | 1100 Ha | 1100 | QD-CLOSED-SHELL-HYPERANGULAR | ready, original stronger continuum floor; independent exact replay |
+
+## Li2 rank-two occupied core and all-pair continuum certificate (2026-12-25)
+
+[Proof, code, exact geometry and audit](https://github.com/jjoshua2/open-problems/tree/1c02690bcbf0240623da4a4241b272e20d25a6e7/research/certified-six-electron-projector), SHA-256 6928d95fdf991dd06a238fe0eddc998053c7242ff28060fe44146189f8307715; independent audit 652adfad954233651731af5e9c0cac1b0b31388637c1020a81603f720dad18be. Pauli core rank2, exact one-body threshold/rank and parity-resolved trial projectors, all 15 positive pair terms retained including same-spin exchange exactly zero for parity-even kernel. Both independent clean replays pass. Separate restricted-subspace transfer addendum SHA fda176efdd0e0a1c2d64d07020b015c92be95d9bd2254e67b5d021e385554966, independent audit c8086c350e99560be760c8e8667167dc8d912c0ddb9e7b8637839b044fda815d. 5Z shares identical physical Hamiltonian/geometry so continuum floor applies; QZ direct stronger and not registered. Two actual continuum geometries, one derived finite-subspace row, no literature best claim.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/Li2-R5.05086_q0_s0_none | -7432207433193/2000000000000 Ha/e | -22296622299579/1000000000000 | MOLECULE-CORE-RANK2 | ready, original stronger continuum floor; independent exact replay |
+| Molecule/Li2-R5.051_q0_s0_none | -22305194379797/6000000000000 Ha/e | -22305194379797/1000000000000 | MOLECULE-CORE-RANK2 | ready, original stronger continuum floor; independent exact replay |
+| Molecule/Li2-R5.051_q0_s0_augccpcv5z | -22305194379797/6000000000000 Ha/e | -22305194379797/1000000000000 | MOLECULE-CORE-RANK2-TRANSFER | ready, derived restricted-subspace transfer; not independent geometry |
+
+## Heteronuclear core occupation in unequal spin sectors (2026-12-25)
+
+[Proof, code, sources and independent audits](https://github.com/jjoshua2/open-problems/tree/14f46767985ab25d81c70990c49209e464b07269/research/certified-heteronuclear-core). Archive SHA-256 c172112aeb4af997fc241088e1d991787d6e43d4eeb885eac6de2ac0fe83de89, independent audit 791bc32b3a3b12e2f01ca09ae7f0cb21ca2fe60dbe0a47e9c8f29402d997bdba. Rank-one Pauli core occupation for each spin, actual BeH 3+2, BH 3+3 spin sectors; prolate spectral thresholds and positive pair compression, no unknown valence assumptions. Independently reproduced exact source, rank/Legendre, quadrature and Schur checks. Strict improvement of previous floor, not literature record or exact energy.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/BeH-R2.50748_q0_s1_none | -5667835551667/1250000000000 Ha/e | -5667835551667/250000000000 | MOLECULE-HETERO-CORE | ready, original stronger continuum floor; independent exact replay |
+| Molecule/BH-R2.3109_q0_s0_none | -38210230029089/6000000000000 Ha/e | -38210230029089/1000000000000 | MOLECULE-HETERO-CORE | ready, original stronger continuum floor; independent exact replay |
