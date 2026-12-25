@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**817 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**825 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2858,3 +2858,23 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | Hchain/chain_50_O_R3.6_sto6g | -5491/10000 Ha | -5491/200 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
 | Hchain/chain_50_O_R4.2_sto6g | -2607/5000 Ha | -2607/100 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
 | Hchain/chain_70_O_R2.8_sto6g | -1499/2500 Ha | -10493/250 | HC-STO6G-COULOMB | ready, interval-certified finite basis only |
+
+## ENT16 and TRI19 for 8 more triangular cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+None of them had a row before. Gaps to the best known energies: 3.1 to 10.6%. The certificates are those of the thread "Improve triangular magnet ground-state energy" (sections ENT16 and TRI19 above: code at commits `309e4a4be4c5d113e2bc0c498e56fa310512209d` and `91b6f7c4d8ee7199dd8274feff2df04c66176f32`); only the cells are new. [Check of the cells](https://github.com/jjoshua2/open-problems/tree/89854da2065c2c13b3ed0d29a05b42a1c96697c2/research/proved-bounds/entropy/triangular_cells.py), commit `89854da2065c2c13b3ed0d29a05b42a1c96697c2`.
+
+- **Periodic cells** (3 m^2 sites, m = 16, 20, 24): the 31 sites that the argument uses stay apart in all twelve orientations.
+- **Open rhombi:** 2 x 2 copies tile a torus that ENT16 covers. With the spins of each copy turned by a rotation of its own, bonds between copies have mean zero, so the open cell inherits the floor.
+- **XC6 x 24 cylinder:** ENT16 does not fit around the circumference, the 19 sites of TRI19 do; the exact average of its weights was checked on the torus made of two and three copies of the cylinder. E0 is concave in J2, so the line between the floors at J2 = 0 and 1/8 is a floor at 0.12.
+- **Replay:** `cd entropy && python3 triangular_cells.py LOWER`, seconds, integers only; LOWER is the folder `research/triangular-bounds/lower` of the branch `claude/project-thread-qqz0nh`.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_100_O | -0.56848 S·S | -227.392 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_144_O | -0.56848 S·S | -327.44448 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_196_O | -0.56848 S·S | -445.68832 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_256_O | -0.56848 S·S | -582.12352 (Pauli) | ENT16, open cell | ready |
+| Heisenberg/triangular_768_P | -0.56848 S·S | -1746.37056 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_1200_P | -0.56848 S·S | -2728.704 (Pauli) | ENT16 | ready |
+| Heisenberg/triangular_1728_P | -0.56848 S·S | -3929.33376 (Pauli) | ENT16 | ready |
+| J1J2/triangular-XC6x24_144_PO_0.12 | -0.5366464 S·S | -309.1083264 (Pauli) | TRI19, line in J2 from 0 to 1/8, open cylinder | ready |
