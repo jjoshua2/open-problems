@@ -1,0 +1,3 @@
+square independent tighter exact Madelung upper -110024442047/100000000000 -1.10024442047 author -275061105111/250000000000
+triangular independent tighter exact Madelung upper -221220517343/200000000000 -1.106102586715 author -276525646677/250000000000
+PASS independent directed Ewald coefficient/tail and upper comparisons

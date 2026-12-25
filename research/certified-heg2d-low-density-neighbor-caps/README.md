@@ -1,0 +1,3 @@
+# Planar low-density HEG exact local crowding constraints
+
+[Author full mathematical proof](author_proof.md), [independent audit](INDEPENDENT_AUDIT.md). Source exact checker python -B verify.py prints RESULTGZIP SHA6fda7138d83c3a1b61cb8bab25b4531e226499754a3f64435467a3881751ea97; fresh hash replay PASS. Independent shell/cap and trial scripts take base64 output as argv[1] (cat results.json.gz.b64); trial script's argv[2] is JSON list of [instance,exact lower] from prior_anchors.csv first two columns. Independent Ewald script standalone. Exact finite and compatible TDL rows distinct; asymptotic TDL then dilution. No Wigner/phase/record claim.

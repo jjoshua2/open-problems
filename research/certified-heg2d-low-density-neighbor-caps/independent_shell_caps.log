@@ -1,0 +1,5 @@
+exact independent shell density and all 959 cap grid rows (including HF and asymptote) match
+50 finite rows 27 compatible, 25 HF upper wins, 175 cap improvements, all50 half-radius <1
+TDL rows 18 HF wins 17 cap gains 119
+asym .5 502726181/50000000000 asym 1 63144972301/1000000000000
+PASS exact independent compact radial recurrence and angular coefficients
