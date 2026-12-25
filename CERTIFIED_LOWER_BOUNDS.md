@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**721 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**722 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2563,3 +2563,26 @@ Gaps to the best known energies: 1.1 to 10.9%, before 2 to 24%. Pinned code, pro
 | J1J2/square_324_P_0.48 | -0.5121627 S·S | -663.7628592 (Pauli) | RPC, smaller periodic square | ready |
 | J1J2/square_324_P_0.55 | -0.5039504 S·S | -653.1197184 (Pauli) | SOS-R `J2_11-20` | ready |
 | J1J2/square_400_P_0.5 | -0.5079742 S·S | -812.75872 (Pauli) | RPC, smaller periodic square | ready |
+
+## ENT16K — entropy condition on 16 sites for 10 kagome cells (added 2026-12-25 by Claude; certificate by the thread "Improve triangular magnet ground-state energy", cells checked by the thread "Prove lower bounds for our records")
+
+Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a row. [Pinned certificate and proof](https://github.com/jjoshua2/open-problems/tree/9b8345221dedc155b8c21d57b4eb78d04e0bdaf5/research/triangular-bounds/kagome), commit `9b8345221dedc155b8c21d57b4eb78d04e0bdaf5`. Older rows stay valid.
+
+- **ENT16K:** consistent marginals on eight triangles around a hexagon (16 sites) and S(cA) - S(A) >= 0 for a corner site c, whose half turn moves the other 15 sites off themselves. The certificate combines both through the Gibbs variational principle and Lieb's concavity theorem; any stored numbers give a valid floor. It holds for the infinite lattice and for every periodic cell with room for the cluster and its image.
+- **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024).
+- **Replay:** `python3 run.py`, 5 to 6 minutes, 1.7 GB. It proves -0.4459746. The program finds one of its matrices again in floating point, so the last digits may differ on another machine; the registered value is 1.4e-6 lower.
+- **Checks:** replayed from a clean copy; its own two tests pass. The 10 cells, the tilted one of 576 sites included, were tested with [other geometry code](https://github.com/jjoshua2/open-problems/tree/ab0bf250f9ba1f8c6de9ea020a8c824982641e60/research/proved-bounds/entropy/kagome_cells.py) on the infinite lattice and bond by bond on each finite cell.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/kagome-2r3x2r3-4x4_576_P | -0.445976 S·S | -1027.528704 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-8x8_192_P | -0.445976 S·S | -342.509568 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-10x10_300_P | -0.445976 S·S | -535.1712 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-12x12_432_P | -0.445976 S·S | -770.646528 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-14x14_588_P | -0.445976 S·S | -1048.935552 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-16x16_768_P | -0.445976 S·S | -1370.038272 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-18x18_972_P | -0.445976 S·S | -1733.954688 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-20x20_1200_P | -0.445976 S·S | -2140.6848 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-24x24_1728_P | -0.445976 S·S | -3082.586112 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-28x28_2352_P | -0.445976 S·S | -4195.742208 (Pauli) | ENT16K | ready |
