@@ -7,7 +7,7 @@ system: Hubbard, U = 8, periodic, 8x48 with 176+176 electrons (1/12 holes); fit 
 outcome: helped
 evidence: own sampling
 branch: claude-joint-size-fit-20261224 (research/hubbard-response-carried, entry/8x48)
-commit: 849cd4ae985053335c70674e1f287b8d57d6571e
+commit: 5be6f1c4d81d37b904cdb3ef6cd2cec15212eec9
 pr: none; the state goes to the thread that keeps #220
 ---
 
@@ -41,6 +41,12 @@ A Hartree-Fock energy of these orbitals ranks the closed levels in the right ord
 
 **Checks that passed:** `op_verify.py logpsi-check` for the C++ (8.5e-14) and the JAX version (2.6e-12); the two agree on 1,202 connected configurations to 9e-12; split R-hat 1.0001.
 
-**Checks that failed or were skipped:** No official run yet. The crowded-start test finds no hidden weight: chains started with the holes together reach the usual energy, and the starts with all pairs in a block or the spins apart had not reached it when the test ended, but their log|psi| (-1980 and -820, usual -166) puts them far below the typical weight. Values above the usual one, early in such chains, are rounding errors of the running update; computed afresh they are below -196 (`hi.py`).
+**Checks that failed or were skipped:** No finished official run (see below). The crowded-start test finds no hidden weight: chains started with the holes together reach the usual energy, and the starts with all pairs in a block or the spins apart had not reached it when the test ended, but their log|psi| (-1980 and -820, usual -166) puts them far below the typical weight. Values above the usual one, early in such chains, are rounding errors of the running update; computed afresh they are below -196 (`hi.py`).
 
-**Worth retrying under other conditions?** The same recipe for stripe period 12 on 8x48, from the 6x24 cell that the 8x48 thread is training.
+**Unfinished: official run 1, paused on 2026-12-25.** `score`, seed 4417093, stands at 59,392 of 131,072 samples. The last printed value is -0.681297 ± 0.000040 at 57,344 samples. It isn't a result, and #220 is unchanged. About 3.5 hours are left on 4 CPU cores. Run 2 (`--second`, seed 9062231) hasn't started. Checkpoint, log and how to go on: `entry/8x48/score-run1-unfinished/` on the branch. A draft of the new #220 text exists.
+
+**A speed trap:** this branch's `fast_host.cpp` is about 4 times slower inside the verifier than #220's, with the same values. The verifier sends blocks of 8,192 configurations, and a block that starts in the middle of a parent's neighbours makes the code guess the parent wrongly and rebuild its matrices. The run uses #220's code for that reason. The entries #221 and #222 have the same C++, so their CPU runs are probably slower than needed; their GPU version is another code. Not fixed yet.
+
+**GPU version:** the JAX code of #220 loads the new state unchanged and agrees with the C++ to 3e-12 (tested on a CPU).
+
+**Worth retrying under other conditions?** Stripe period 12 on 8x48 has been tried meanwhile and ties with the live state (X-hubbard-stripes-12-8x48).

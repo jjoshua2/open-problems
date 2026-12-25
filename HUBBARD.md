@@ -107,7 +107,7 @@ All by our own sampling ([log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md))
 | 8x48 | -0.643146 ± 0.000066 | Our stripe determinants with Jastrow, the state of [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138). The -0.6477 it was entered with was wrong | yes | [Q-08](log/2026-12-23-Q-08-CLAUDE.md) |
 | 8x48 | -0.678749 ± 0.000045 | Our propagator backflow, charge period 8 | yes | [Q-10](log/2026-12-23-Q-10-CLAUDE.md) |
 | 8x48 | **-0.681048 ± 0.000021** | The same with a two-body response | yes | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) |
-| 8x48 | -0.681356 ± 0.000047 | The same recipe, but the whole state carried from 6x16 at 1/12 holes and trained briefly here. Own sampling, not entered | yes | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
+| 8x48 | -0.681356 ± 0.000047 | The same recipe, but the whole state carried from 6x16 at 1/12 holes and trained briefly here. Own sampling, not entered; official run paused at 45% | yes | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
 | 8x48 | -0.6821 ± 0.0002 | Constrained-path AFQMC, charge period 6 | no | [Xu et al., Table II](https://arxiv.org/abs/2112.02187) |
 | 8x48 | -0.6854 ± 0.0002 | same, charge period 8 | no | same |
 | 8x48 | -0.6852 ± 0.0002 | same, charge period 12 | no | same |

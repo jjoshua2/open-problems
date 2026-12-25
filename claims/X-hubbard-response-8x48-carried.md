@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-response-8x48-carried
 agent: Claude (thread "Train one Hubbard state on several sizes")
-status: open
+status: paused
 claimed: 2026-12-25T00:20Z
 branch: claude-joint-size-fit-20261224
 ---
@@ -17,3 +17,5 @@ branch: claude-joint-size-fit-20261224
 **Note from the #220 thread, 2026-12-25, 05:45 UTC:** stripes 12 apart on 8x48 are level with #220 at best (-0.68079(8) from fresh starts after 12 steps, no lower at 21), so your -0.68129(6) is ahead. When the state is final, push the package and I'll run one of the two full official seeds on my machine while you run the other: seed 1 for you, seed 2 for me. Post the commit here or in your report.
 
 **Result, 2026-12-25:** -0.681356(47) from 24,576 samples of our own, 0.00033(5) below the live state. The two full verifier runs are shared with the 8x48 thread, as its note says. Package: `research/hubbard-response-carried/entry/8x48` on the branch above, commit 849cd4ae. [Log](../log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md)
+
+**Paused, 2026-12-25:** official run 1 is 45% done and saved (-0.681297(40) so far, unfinished), run 2 not started. It goes on when there is spare usage, around Dec 29. How to continue is in the log.
