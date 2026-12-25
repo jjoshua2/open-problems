@@ -1,0 +1,3 @@
+# Conservative corrected rounding for 29 active fermionic entropy lower bounds
+
+Reassemble `cat part-* > proof.tar.gz`; SHA256 719101fa81bec69340d36545ed0dcf030789f9b47c75946fde0b05e2c0b0b51b. Original Claude theorem/source retained with attribution. All ten active witnesses, 29 exact finite geometry transfers, independent rational seam audit, conservative elementary-function error bounds and retained prior registry values. 20 slightly stronger by 6–10 micro/site and nine slightly weaker by 24–89 micro/site; re-certification not a new physical result. FSOS rows unaffected. See extracted README and audit.
