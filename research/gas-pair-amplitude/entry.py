@@ -25,7 +25,9 @@ table = "\n".join(f"| {s['seed']} | {s['n_samples']:,} | {s['energy_per_site']:.
 theory = info["training"] == "none"                                             # a state written from theory alone
 few, law = info.get("collective"), info.get("law")                              # samples, if one step in the collective numbers was all the training; cells of a law that made the state without samples of this cell
 random_phase = f"Random-phase theory for this cell and density gives every number of the state, with nothing fitted: `python3 theory/derive.py {info.get('command')}`, a few minutes on one CPU core."
-if theory:
+if info.get("made"):
+    made = info["made"]
+elif theory:
     made = f"**Nothing was trained.** Every number comes from random-phase theory for this cell and density: `python3 theory/derive.py {info['command']}` writes the state in seconds to minutes on one CPU core. No number was fitted, to this cell or to any other."
 elif law:
     made = f"**Theory and a law from smaller cells, nothing trained here.** {random_phase} What this theory misses is the same in cells of every size: all terms of one kind are multiplied by a smooth function of the wave number that is close to 1 and moves away from it like the square root of rs. These functions have about 80 numbers in all, learned from {law} (`research/gas-pair-amplitude/collective`, `law.txt`). No sample of this cell was used to make the state."

@@ -282,5 +282,21 @@
   "motion": "`theory/motion.py`; its numbers started from that formula and were trained on.",
   "paired": "3.6e-10",
   "date": "2026-12-25"
+ },
+ "sc_54_P_27_27_5": {
+  "listed": [
+   -0.07909,
+   2e-06
+  ],
+  "hf": -0.0562982,
+  "exact": null,
+  "note": " The listed fixed-node diffusion energy is -0.079036 ± 0.000003. A size formula fitted to other cells puts the exact energy at about -0.0792.",
+  "training": "theory, spin rule, law and formula",
+  "law": "17 cells with 14 to 54 electrons at rs 0.5 to 20",
+  "command": "sc 27 27 5 state.txt 59 30 8 3 spin=0,0 cut=1.5,2.2",
+  "made": "**Theory, a law learned from 17 cells, and a formula for three electrons. No number was fitted to this cell alone.** Random-phase theory for this cell and density gives the numbers of the pair terms (`collective/cell.sh sc 27 5 \"59 30 8 3\"`, minutes on one CPU core), with a rule for electrons of equal spin that has no fitted number. What this theory misses is the same in cells of every size: all terms of one kind are multiplied by a smooth function of the wave number that is close to 1 and moves away from it like the square root of rs (`collective/law_spin.txt`, about 80 numbers in all). They were learned from forces in 17 cells with 14 to 54 electrons at rs 0.5 to 20. This cell is one of the 17, but a law from the cells of other sizes only is forecast to lower the energy here by as much as the best numbers for this cell do, 53e-6 per electron. The numbers for the motion of three electrons come from the formula in `theory/motion.py`: the amplitude is minus the product of two pair amplitudes of the state itself, times G.H, over the energy that the three electrons gain. 800 samples of this cell were used for overlaps between the terms, no energies.",
+  "paired": "5.2e-10",
+  "motion": "`theory/motion.py`, and that formula sets all its numbers here.",
+  "date": "2026-12-25"
  }
 }

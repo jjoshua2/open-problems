@@ -427,7 +427,7 @@ the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with 
 
 **54 electrons at rs 5 from shared numbers only** (`states/sc54_rs5_motion.txt`, engine ranges `59 59 30 30 12 8`). Theory, spin rule, `law_spin.txt` and the formula give about -0.07915(2) Ha per electron in our own sampling. The listed neural
 network has -0.079090(2). No number was fitted to this cell alone. The law was learned from 17 cells, and this one is among them, but that doesn't matter: a law from the cells of other sizes only is forecast to gain -53(13) µHa per electron
-here, and the best numbers for this cell also -53. The formula took 1,280 samples of this cell for overlaps, no energies.
+here, and the best numbers for this cell also -53. The formula took 800 samples of this cell for overlaps, no energies.
 
 **What is left after it.** 14 electrons at rs 5 and 10, trained again with the formula (`states/sc14_rs5_motion.txt`, `states/sc14_rs10_motion.txt`), end 35 and 24 µHa per electron below the states before. The variance of the
 local energy fell by about 40% at both densities. What further terms could still give there, in µHa per electron, read off from forces and free of the noise bias:
