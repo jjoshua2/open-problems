@@ -1,0 +1,3 @@
+# Ten stronger planar density chords using audited square-root anchors
+
+Proof SHA256 7a90bdc93868f9a0bea9baf18e0b34c928455c43416a053cb87f7be0a135fc8e; independent audit SHA256 364f1bd95ed7e03827d02ab46f16f02019ee5d501a71d4f5737b06988808bc47. All 18 candidate targets considered: ten material exact gains, eight unmatched retained. Direct anchor prior audit and source geometry independently checked. Fresh root replay and comparator checks passed. No new benchmark IDs, no phase claims.
