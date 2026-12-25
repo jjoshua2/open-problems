@@ -38,3 +38,5 @@ Without the response, 16x32 with t' = -0.2 has -0.739288(75) (own verifier run, 
 **Worth retrying under other conditions?** Yes: other widths and t', from the same coefficients.
 
 **Does it replace anything?** The 16x32 state is meant to replace #243 once its run is done.
+
+**Added 2026-12-25:** 12x16 through the official verifier: **-0.758165(67)**, 32,768 samples, qualified, one warning on the modes (listed -0.7562). Entry branch `submit-hubbard-12x16-two-body-response-20261225`. Everything but one number comes from the 6x16 state.

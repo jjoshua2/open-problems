@@ -29,3 +29,5 @@ branch: claude/project-thread-zi246i
 **Update 2026-12-24, 18:20 UTC:** at t' = -0.2 the cells 8x10, 8x12, 8x18, 8x20, 10x16 and 12x16 go to thread "Test Hubbard state at other couplings". This claim keeps 8x16, 8x24, 8x32 and 16x32 at t' = -0.2 and the cells listed above at t' = 0.
 
 **Update 2026-12-24, 19:35 UTC:** at t' = -0.2 the paper arXiv 2612.27931 (Loehr and Clark, checked in its table 2, periodic, with symmetry projection) has 8x16 -0.74606(5), 8x24 -0.74607(5), 8x32 -0.74585(5) and 16x32 -0.74576(5). Our entries on these cells (PRs 316, 317, 318) are 0.0025 to 0.0065 above that and stop being records once QMBL lists the paper. No more work with t' = -0.2 under this claim without a better state. 12x16 and 16x32 at t' = 0 still wait for the official verifier.
+
+**Update 2026-12-25, 01:50 UTC:** 12x16 at t' = 0 is through the official verifier: -0.758165(67) at 32,768 samples, qualified (listed -0.7562), branch `submit-hubbard-12x16-two-body-response-20261225`. The new 16x32 state (to replace PR 243) is running with 8,192 samples.
