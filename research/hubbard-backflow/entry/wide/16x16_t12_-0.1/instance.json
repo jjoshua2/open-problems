@@ -1,0 +1,97 @@
+{
+ "model": "Hubbard",
+ "lattice": "square",
+ "n_sites": 256,
+ "boundary": "P",
+ "params": {
+  "Nf": 112,
+  "U": 8,
+  "t1": 1,
+  "t2": -0.1
+ },
+ "instance_id": "Hubbard/square_256_P_112_8_t12_-0.1",
+ "rows": [
+  {
+   "energy": -188.5952,
+   "sigma": 0.0256,
+   "energy_variance": 13.54496,
+   "dof": 224,
+   "einf": 392,
+   "v_score": 0.009000753398321727,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "filled stripe",
+   "method_as_published": "HFPS (filled stripe, Table V)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-10-16",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-10-16",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+    "reported_as": "-0.7367(1)",
+    "note": "Table V (App. D 'Supplementary data': 256-site 16x16 cluster, U=8, delta=1/8; columns Filled Stripe | Half-filled stripe + No SC | Half-filled stripe + SC); row t'=-0.1, column Filled Stripe; sources/2511.07566.txt line 1197; version read: arXiv v1 (sources/2511.07566.txt); no journal version (Crossref, arXiv abs page); qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#76: energy_variance null -> 13.54496 (Energy -0.7367(1) (Table V (txt lines 1193-1200; 'Energy per site of competing phases on a 256 site'), row t\u2032 = -0.1, column Filled Stripe) and sigma are right (-0.7367 x 256 = -188.5952 (stored -188.) | Eq. (1): H = U sum n_up n_dn - sum t_xx' c+c, t_xx' = t' on next-nearest bonds, periodic; Table V: 16x16, U = 8, doping 1/8, energy per site. The d-wave field Delta_0 enters only the mean-field Hamiltonian of the initial orbitals (Eq. 5, App. D).",
+    "secondary_of": null
+   },
+   "artifacts": {
+    "libraries": [
+     {
+      "name": "Quantax",
+      "version": null,
+      "url": "https://github.com/ChenAo-Phys/quantax"
+     }
+    ],
+    "libraries_read_from": {
+     "quote": "The NQS simulations are performed using Quantax [10], in which the scalable ANNs are implemented by JAX [6] and Equinox [26], and the LRU is implemented by lrux [9].",
+     "location": "arXiv:2511.07566 (sources/2511.07566.html and sources/2511.07566.txt), Acknowledgements",
+     "checked_on": "2026-10-22",
+     "pass": "passes/code/libraries-2026-10-22.json"
+    }
+   }
+  },
+  {
+   "energy": -188.672,
+   "sigma": 0.0256,
+   "energy_variance": 18.5472,
+   "dof": 224,
+   "einf": 392,
+   "v_score": 0.012321529005660381,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "half-filled stripe + d-wave superconductivity",
+   "method_as_published": "HFPS (half-filled stripe + SC, Table V)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-10-16",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-10-16",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+    "reported_as": "-0.7370(1)",
+    "note": "Table V (App. D 'Supplementary data': 256-site 16x16 cluster, U=8, delta=1/8; columns Filled Stripe | Half-filled stripe + No SC | Half-filled stripe + SC); row t'=-0.1, column Half-filled stripe + SC; sources/2511.07566.txt line 1197; version read: arXiv v1 (sources/2511.07566.txt); no journal version (Crossref, arXiv abs page); qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#77: energy_variance null -> 18.5472 (Energy -0.7370(1) (Table V (txt lines 1193-1200; 'Energy per site of competing phases on a 256 site'), row t\u2032 = -0.1, column Half-filled stripe + SC) and sigma are right (-0.737 x 256 = -188.672 (stor) | Eq. (1): H = U sum n_up n_dn - sum t_xx' c+c, t_xx' = t' on next-nearest bonds, periodic; Table V: 16x16, U = 8, doping 1/8, energy per site. The d-wave field Delta_0 enters only the mean-field Hamiltonian of the initial orbitals (Eq. 5, App. D).",
+    "secondary_of": null
+   },
+   "artifacts": {
+    "libraries": [
+     {
+      "name": "Quantax",
+      "version": null,
+      "url": "https://github.com/ChenAo-Phys/quantax"
+     }
+    ],
+    "libraries_read_from": {
+     "quote": "The NQS simulations are performed using Quantax [10], in which the scalable ANNs are implemented by JAX [6] and Equinox [26], and the LRU is implemented by lrux [9].",
+     "location": "arXiv:2511.07566 (sources/2511.07566.html and sources/2511.07566.txt), Acknowledgements",
+     "checked_on": "2026-10-22",
+     "pass": "passes/code/libraries-2026-10-22.json"
+    }
+   }
+  }
+ ]
+}

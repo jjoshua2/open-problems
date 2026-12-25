@@ -1,0 +1,12 @@
+"""order.png: charge wave against squared spin wave (landau.py), and energy against the size of the spin order (numbers printed by stiffness.py)."""
+import numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt, molecular as mo, published as pu, landau as la, sys
+B, O, T, S = "#257de0", "#f47230", "#191919", "#666666"; plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "text.color": T, "axes.labelcolor": S, "xtick.color": S, "ytick.color": S, "axes.edgecolor": "#cccccc", "axes.spines.top": False, "axes.spines.right": False})
+f, (a, b) = plt.subplots(1, 2, figsize=(10.4, 4.5), dpi=200, layout="constrained"); x = np.linspace(0, .16, 50); a.plot(x, .79 * x, color="#bbbbbb", lw=1.5, zorder=1); a.text(.102, .072, "charge = 0.79 × spin²", color=S, ha="left", va="top")
+P = {k: la.amp(*map(np.array, v), st) for D, st in ((pu.DATA, False), (pu.SITE, True)) for k, v in D.items()}; R = {n: la.amp(1 - q[0], q[2]) for n in ("a16_ext", "b32_all") for q in [mo.data(f"{sys.argv[1]}/{n}.npz")]}
+a.scatter([v[1] ** 2 for v in P.values()], [v[0] for v in P.values()], s=60, color=B, edgecolor="w", lw=1.5, zorder=3, label="Published (Zheng et al. 2017)"); a.scatter([v[1] ** 2 for v in R.values()], [v[0] for v in R.values()], s=60, color=O, marker="D", edgecolor="w", lw=1.5, zorder=3, label="Our states, 6×16 and 6×32")
+for k, v in P.items(): a.annotate(k, (v[1] ** 2, v[0]), (-8, 6), textcoords="offset points", ha="right", color=T)
+a.set(xlim=(0, .16), ylim=(0, .13), xlabel="Spin wave amplitude squared", ylabel="Charge wave amplitude (holes per site)"); a.set_title("Five methods disagree on size, but share one curve", loc="left", fontsize=11, color=T); a.legend(frameon=False, loc="upper left")
+m = np.array([.6863, .8375, 1.0097, 1.1141, 1.2250]); e = np.array([-.74937, -.75148, -.75490, -.75375, -.74384]); s = np.array([26, 22, 18, 22, 24]) * 1e-2; b.errorbar(m, (e - e[2]) * 1e3, yerr=s, color=B, marker="o", ms=8, lw=2, mec="w", mew=1.5, ecolor=B, clip_on=False); b.annotate("trained state", (m[2], 0), (0, -16), textcoords="offset points", ha="center", color=T)
+b.set(xlabel="Moment relative to the trained state", ylabel="Energy cost per site (thousandths of t)", ylim=(-1.4, 12), xlim=(.65, 1.27)); b.set_title("The energy picks the size of the stripe order", loc="left", fontsize=11, color=T)
+for q in (a, b): q.grid(color="#eeeeee", lw=.8); q.set_axisbelow(True)
+f.savefig("order.png")

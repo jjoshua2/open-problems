@@ -1,0 +1,175 @@
+{
+ "model": "Hubbard",
+ "lattice": "square",
+ "n_sites": 256,
+ "boundary": "P",
+ "params": {
+  "Nf": 112,
+  "U": 8,
+  "t1": 1,
+  "t2": -0.3
+ },
+ "instance_id": "Hubbard/square_256_P_112_8_t12_-0.3",
+ "rows": [
+  {
+   "energy": -185.472,
+   "sigma": 0.0768,
+   "energy_variance": 38.0672,
+   "dof": 224,
+   "einf": 392,
+   "v_score": 0.02557037454580128,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "half-filled stripe, no d-wave superconductivity",
+   "method_as_published": "HFPS (half-filled stripe, no SC, Table V)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-10-16",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-10-16",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+    "reported_as": "-0.7245(3)",
+    "note": "Table V (App. D 'Supplementary data': 256-site 16x16 cluster, U=8, delta=1/8; columns Filled Stripe | Half-filled stripe + No SC | Half-filled stripe + SC); row t'=-0.3, column Half-filled stripe + No SC; sources/2511.07566.txt line 1195; version read: arXiv v1 (sources/2511.07566.txt); no journal version (Crossref, arXiv abs page); qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#80: energy_variance null -> 38.0672 (Energy -0.7245(3) (Table V (txt lines 1193-1200; 'Energy per site of competing phases on a 256 site'), row t\u2032 = -0.3, column Half-filled stripe + No SC) and sigma are right (-0.7245 x 256 = -185.472 () | Eq. (1): H = U sum n_up n_dn - sum t_xx' c+c, t_xx' = t' on next-nearest bonds, periodic; Table V: 16x16, U = 8, doping 1/8, energy per site. The d-wave field Delta_0 enters only the mean-field Hamiltonian of the initial orbitals (Eq. 5, App. D).",
+    "secondary_of": null
+   },
+   "artifacts": {
+    "libraries": [
+     {
+      "name": "Quantax",
+      "version": null,
+      "url": "https://github.com/ChenAo-Phys/quantax"
+     }
+    ],
+    "libraries_read_from": {
+     "quote": "The NQS simulations are performed using Quantax [10], in which the scalable ANNs are implemented by JAX [6] and Equinox [26], and the LRU is implemented by lrux [9].",
+     "location": "arXiv:2511.07566 (sources/2511.07566.html and sources/2511.07566.txt), Acknowledgements",
+     "checked_on": "2026-10-22",
+     "pass": "passes/code/libraries-2026-10-22.json"
+    }
+   }
+  },
+  {
+   "energy": -188.8,
+   "sigma": 0.0256,
+   "energy_variance": 20.39808,
+   "dof": 224,
+   "einf": 392,
+   "v_score": 0.013545158572957223,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "half-filled stripe + d-wave superconductivity",
+   "method_as_published": "HFPS (half-filled stripe + SC, Table V)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-10-16",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-10-16",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+    "reported_as": "-0.7375(1)",
+    "note": "Table V (App. D 'Supplementary data': 256-site 16x16 cluster, U=8, delta=1/8; columns Filled Stripe | Half-filled stripe + No SC | Half-filled stripe + SC); row t'=-0.3, column Half-filled stripe + SC; sources/2511.07566.txt line 1195; version read: arXiv v1 (sources/2511.07566.txt); no journal version (Crossref, arXiv abs page); qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#81: energy_variance null -> 20.39808 (Energy -0.7375(1) (Table V (txt lines 1193-1200; 'Energy per site of competing phases on a 256 site'), row t\u2032 = -0.3, column Half-filled stripe + SC) and sigma are right (-0.7375 x 256 = -188.8 (store) | Eq. (1): H = U sum n_up n_dn - sum t_xx' c+c, t_xx' = t' on next-nearest bonds, periodic; Table V: 16x16, U = 8, doping 1/8, energy per site. The d-wave field Delta_0 enters only the mean-field Hamiltonian of the initial orbitals (Eq. 5, App. D).",
+    "secondary_of": null
+   },
+   "artifacts": {
+    "libraries": [
+     {
+      "name": "Quantax",
+      "version": null,
+      "url": "https://github.com/ChenAo-Phys/quantax"
+     }
+    ],
+    "libraries_read_from": {
+     "quote": "The NQS simulations are performed using Quantax [10], in which the scalable ANNs are implemented by JAX [6] and Equinox [26], and the LRU is implemented by lrux [9].",
+     "location": "arXiv:2511.07566 (sources/2511.07566.html and sources/2511.07566.txt), Acknowledgements",
+     "checked_on": "2026-10-22",
+     "pass": "passes/code/libraries-2026-10-22.json"
+    }
+   }
+  },
+  {
+   "energy": -185.47712,
+   "sigma": 0.0128,
+   "energy_variance": null,
+   "dof": 224,
+   "einf": 392,
+   "v_score": null,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "partially filled stripe, initial \u03940 = 0.0",
+   "method_as_published": "HFPS (partially-filled stripe, initialised with Delta_0 = 0.0, Table I)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-11-26",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-11-26",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+    "reported_as": "-0.72452(5)",
+    "note": "Table I (sources/2511.07566.txt line 305), column Delta_0 = 0.0, row E/N; cluster size from Fig. 2 caption (line 280), Sec. III (line 226) and Table V (line 1195); version read: arXiv text (sources/2511.07566.txt), no journal version, re-read 2026-11-26 | Eq. (1) (Sec. II A): square-lattice Hubbard model with an additional next-neighbour hopping, U sum n_up n_dn - sum t_xx' c+ c with t_xx' = t' on next-nearest bonds and t = 1 (as read for the existing rows of the instance from Table V), periodic clusters (Sec. II E 'clusters of N sites with periodic boundary conditions'). Table I: U = 8, delta = 1/8, t' = -0.3, partially-filled (half-filled) stripe. Energy per site, no conversion. Delta_0 is the d-wave pairing field of the mean-field Hamiltonian that initialises the orbitals (text: 'the strength of the d-wave pairing field Delta_0 used to initialize the orbitals'; the Table I caption calls it 'pinning fields'); it is not a term of the Hamiltonian. Implied, not stated (RULES.md 8): Table I names no cluster size. Evidence that it is the 16x16 (256-site) periodic cluster: (1) Fig. 2 caption: 'Simulations are done on a 16x16 lattice at U = 8 and delta = 1/8' and Sec. III ('First we study the Hubbard model at U = 8 with hole-doping delta = 1/8 ... Using a large 256 site simulation cluster'), the section Table I belongs to; (2) Table V ('Energy per site of competing phases on a 256 site', t' = -0.3) prints -0.7245(3) (half-filled stripe, no SC) and -0.7375(1) (half-filled stripe + SC), which are the Table I entries -0.72452(5) (Delta_0 = 0.0, pair correlation consistent with zero) and -0.73752(4) (Delta_0 = 0.5) rounded to Table V's digits; (3) the 128-site cluster appears only in the pair-correlation panel Fig. 2f and Table IV lists no other 1/8-doped size. Only the 256-site reading fits both Table V cells. ",
+    "secondary_of": null
+   }
+  },
+  {
+   "energy": -187.74528,
+   "sigma": 0.01024,
+   "energy_variance": null,
+   "dof": 224,
+   "einf": 392,
+   "v_score": null,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "partially filled stripe, initial \u03940 = 0.2",
+   "method_as_published": "HFPS (partially-filled stripe, initialised with Delta_0 = 0.2, Table I)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-11-26",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-11-26",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+    "reported_as": "-0.73338(4)",
+    "note": "Table I (sources/2511.07566.txt line 305), column Delta_0 = 0.2, row E/N; cluster size from Fig. 2 caption (line 280), Sec. III (line 226) and Table V (line 1195); version read: arXiv text (sources/2511.07566.txt), no journal version, re-read 2026-11-26 | Eq. (1) (Sec. II A): square-lattice Hubbard model with an additional next-neighbour hopping, U sum n_up n_dn - sum t_xx' c+ c with t_xx' = t' on next-nearest bonds and t = 1 (as read for the existing rows of the instance from Table V), periodic clusters (Sec. II E 'clusters of N sites with periodic boundary conditions'). Table I: U = 8, delta = 1/8, t' = -0.3, partially-filled (half-filled) stripe. Energy per site, no conversion. Delta_0 is the d-wave pairing field of the mean-field Hamiltonian that initialises the orbitals (text: 'the strength of the d-wave pairing field Delta_0 used to initialize the orbitals'; the Table I caption calls it 'pinning fields'); it is not a term of the Hamiltonian. Implied, not stated (RULES.md 8): Table I names no cluster size. Evidence that it is the 16x16 (256-site) periodic cluster: (1) Fig. 2 caption: 'Simulations are done on a 16x16 lattice at U = 8 and delta = 1/8' and Sec. III ('First we study the Hubbard model at U = 8 with hole-doping delta = 1/8 ... Using a large 256 site simulation cluster'), the section Table I belongs to; (2) Table V ('Energy per site of competing phases on a 256 site', t' = -0.3) prints -0.7245(3) (half-filled stripe, no SC) and -0.7375(1) (half-filled stripe + SC), which are the Table I entries -0.72452(5) (Delta_0 = 0.0, pair correlation consistent with zero) and -0.73752(4) (Delta_0 = 0.5) rounded to Table V's digits; (3) the 128-site cluster appears only in the pair-correlation panel Fig. 2f and Table IV lists no other 1/8-doped size. Only the 256-site reading fits both Table V cells. ",
+    "secondary_of": null
+   }
+  },
+  {
+   "energy": -188.80512,
+   "sigma": 0.01024,
+   "energy_variance": null,
+   "dof": 224,
+   "einf": 392,
+   "v_score": null,
+   "method": "VMC",
+   "ansatz": "HFPS",
+   "method_detail": "partially filled stripe, initial \u03940 = 0.5",
+   "method_as_published": "HFPS (partially-filled stripe, initialised with Delta_0 = 0.5, Table I)",
+   "family": "backflow / Pfaffian",
+   "bound_type": "variational",
+   "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+   "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566",
+   "peer_reviewed": false,
+   "source": "sweep-allresults-2026-11-26",
+   "provenance": "primary",
+   "verified": {
+    "checked_on": "2026-11-26",
+    "method": "source text of arXiv:2511.07566 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+    "reported_as": "-0.73752(4)",
+    "note": "Table I (sources/2511.07566.txt line 305), column Delta_0 = 0.5, row E/N; cluster size from Fig. 2 caption (line 280), Sec. III (line 226) and Table V (line 1195); version read: arXiv text (sources/2511.07566.txt), no journal version, re-read 2026-11-26 | Eq. (1) (Sec. II A): square-lattice Hubbard model with an additional next-neighbour hopping, U sum n_up n_dn - sum t_xx' c+ c with t_xx' = t' on next-nearest bonds and t = 1 (as read for the existing rows of the instance from Table V), periodic clusters (Sec. II E 'clusters of N sites with periodic boundary conditions'). Table I: U = 8, delta = 1/8, t' = -0.3, partially-filled (half-filled) stripe. Energy per site, no conversion. Delta_0 is the d-wave pairing field of the mean-field Hamiltonian that initialises the orbitals (text: 'the strength of the d-wave pairing field Delta_0 used to initialize the orbitals'; the Table I caption calls it 'pinning fields'); it is not a term of the Hamiltonian. Implied, not stated (RULES.md 8): Table I names no cluster size. Evidence that it is the 16x16 (256-site) periodic cluster: (1) Fig. 2 caption: 'Simulations are done on a 16x16 lattice at U = 8 and delta = 1/8' and Sec. III ('First we study the Hubbard model at U = 8 with hole-doping delta = 1/8 ... Using a large 256 site simulation cluster'), the section Table I belongs to; (2) Table V ('Energy per site of competing phases on a 256 site', t' = -0.3) prints -0.7245(3) (half-filled stripe, no SC) and -0.7375(1) (half-filled stripe + SC), which are the Table I entries -0.72452(5) (Delta_0 = 0.0, pair correlation consistent with zero) and -0.73752(4) (Delta_0 = 0.5) rounded to Table V's digits; (3) the 128-site cluster appears only in the pair-correlation panel Fig. 2f and Table IV lists no other 1/8-doped size. Only the 256-site reading fits both Table V cells. ",
+    "secondary_of": null
+   }
+  }
+ ]
+}
