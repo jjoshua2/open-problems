@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('qmbl_hubbard_dwave_bounds');c=p.parent/'qmbl_Hubbard_U6_stronger_affine_transfer_correction/registry_rows.json';s=(p/'transfer.py').read_text().replace("p=Path(__file__).resolve().parent","p=Path('qmbl_hubbard_dwave_bounds')").replace("# Exact affine hard-core certificates:", "for row in json.loads(Path('qmbl_Hubbard_U6_stronger_affine_transfer_correction/registry_rows.json').read_text()):\n key=(F(row['n']),F(row['U']));assert F(row['upper'])<energies[key]['upper'];energies[key]['upper']=F(row['upper'])\n# Exact affine hard-core certificates:").replace("(p/'derived.json').write_text(json.dumps(out,indent=2)+'\\n')","print('UPDATED_D',json.dumps(out))")
+exec(compile(s,'transfer.py','exec'))
