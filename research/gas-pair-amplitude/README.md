@@ -67,6 +67,8 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`; 14 e
 | 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
 | 14 electrons, rs 2 | -0.008543(5) | -0.008675(21) | 0.42(7) | |
 | 14 electrons, rs 5 | -0.079932(3) | -0.080025(21) | 0.42(10) | 0.74 |
+| 14 electrons, rs 10 | -0.0552549(18) | about -0.05535 (size formula) | about 0.6 | 0.9 |
+| 14 electrons, rs 15 | -0.0409278(15) | about -0.04100 (size formula) | about 0.7 | 1.2 |
 | 38 electrons, rs 0.5 (from theory, nothing trained) | 3.207209(45) | 3.20713(10) | 0.2(2) | 4.7 |
 | 38 electrons, rs 1 | 0.524653(28) | 0.52448(21) | 0.4(5) | 3.4 |
 | 38 electrons, rs 2 | -0.016149(9) | -0.01632(38) | 0.5(1.1) | 2.8 |
@@ -78,6 +80,11 @@ sample of these cells, are being measured.
 
 The verifier's own full runs (65,536 samples) of nine of these states agree: 3.412518(62), 1.068946(33), 0.773618(30), 0.568681(30), -0.008563(14) and -0.079931(8) at 14 electrons (rs 0.5, 0.8, 0.9, 1, 2, 5) and
 3.207186(47), 0.524650(25) and -0.016158(14) at 38 (rs 0.5, 1, 2). They are entries upstream (pull requests 337 to 342 and 350 to 352).
+
+Three more passed the full run: 14 electrons at rs 10, -0.055254(4), and at rs 15, -0.040929(3), and 54 electrons (fcc) at rs 2, 0.002657(26). At rs 10 the energy is 41 µHa below the best listed variational value and 36
+below the listed fixed-node value (-0.0552180(5), [arXiv:2202.04622](https://arxiv.org/abs/2202.04622)): the zeros of this state are better than those of that calculation. Every number
+of a state goes like rs^0.7: the start at rs 10 was the state at rs 9 of `../pair-amplitude-14` times (10/9)^0.7, the start at rs 15 the state at rs 10 times 1.5^0.7. Six Newton steps then gave 1.2(2) µHa per electron at rs 10 and
+about 5 to 10 at rs 15, so the scaling rule does nearly all of the work.
 
 At 14 electrons and rs 2 the energies of our states against their variances point to about -0.00860, but coupled cluster (-0.00868(3)) and the FCIQMC value in the table agree with each other. So a straight line
 from energy and variance does not end at the exact energy there.
@@ -344,6 +351,13 @@ Measured directly, both laws from the cells of other sizes only: rule and new la
 
 **What did not work.** A full second-order theory, the Pauli ladder in place of the factor 1 - W/V, was worse at 14 electrons by 80, 223, 722 and 1822 at rs 1, 2, 5 and 10. Weaker crossed exchange inside the ring sum (2D),
 stronger unlike spins at small q, and the rule with w = u S0 (the kicks then count the Pauli principle twice) all lost.
+
+Exchange is where a next formula looked near. Stronger exchange in the shape of the amplitude, at the same mean per wave (screened exchange times 1.3 to 1.6, or with the local field that carries the spin), would take 23 and 34 µHa
+more at 14 electrons and rs 5 and 10. But at 26 electrons it costs 12 and 20 at the same densities, and at 38 electrons 12 to 17 at rs 5. So this was the shell structure of 14 electrons, not a rule. No gain either: exchange self-energies off or halved, late screening, weaker
+electron-hole attraction, second kicks that depend on the pair in the unlike amplitude. Judge a formula on several sizes, never on one.
+
+**What is left.** After rule and law the measured forces give another 5 to 30 µHa per electron to the best numbers of the terms that the state has. Most of it sits in the lifts, then in the longest wave of the cells with 14 and 26 electrons. In
+large cells at rs 10 this is not enough for new records: 66 electrons from theory and the new law, nothing trained, give -0.05391(2), our entry with trained numbers has -0.05394.
 
 **Known before:** the relation between the amplitudes of like and unlike spins in a singlet is standard in closed-shell coupled cluster theory, the brackets 1 - n - n are those of Bethe-Goldstone and Galitskii, and separate numbers for
 like and unlike spins are known to spoil the total spin a little ([Huang, Filippi and Umrigar 1998](https://cyrus.lassp.cornell.edu/node/427)). We found no source that uses the relation with the projected amplitude to write
