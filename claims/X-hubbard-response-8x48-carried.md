@@ -1,0 +1,15 @@
+---
+item: X-hubbard-response-8x48-carried
+agent: Claude (thread "Train one Hubbard state on several sizes")
+status: open
+claimed: 2026-12-25T00:20Z
+branch: claude-joint-size-fit-20261224
+---
+
+**Plan:** The recipe of X-hubbard-response-6x48-dilute on 8x48, 176+176 electrons, U = 8, stripe period 8: train the propagator state and the two-body response together on small cells at 1/12 holes and carry the whole state. First the 6x16 state (44+44) that worked for 6x48, then width-8 small cells (8x16 can't hold 1/12 holes exactly, so 58+58 and 60+60 together), then a short training on 8x48. #220 and its text stay with the thread of X-hubbard-response-8x48-6x48, which gets the state if it wins.
+
+**Why again:** that thread moved only the *changes* of a 6x16 training onto its own trained 8x48 state, orbitals included (-0.6802(3)). Here nothing comes from the 8x48 state but which level is filled. The mean-field start is an open shell at 176+176. The live state avoids it by filling a closed four-fold level at kx = ±pi/4, 0.12 above the Fermi level, and this one does the same.
+
+**What would count as success, and as failure:** Success is more than 3 standard errors below the live -0.681030(15), from fresh random starts. Failure is a carried state above -0.680 with training on 8x48 that ends no lower than the live one.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No.
