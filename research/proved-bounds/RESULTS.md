@@ -49,7 +49,7 @@ Holstein rings, one electron, total energy in units of the hopping. The gap is t
 
 ## All floors proved here
 
-377 cells whose best registered floor comes from this folder (registry at commit `8bd14a4254` of `research-index`; 507 more cells have floors by others or by
+377 cells whose best registered floor comes from this folder (registry at commit `d71b29f5be` of `research-index`; 552 more cells have floors by others or by
 methods kept elsewhere). The gap is the distance from the floor to the best energy we know, listed or ours; that energy is an upper value from sampling or
 from a calculation, not proved here. `bounds.csv` has the same rows.
 
@@ -146,28 +146,28 @@ from a calculation, not proved here. `bounds.csv` has the same rows.
 | J1J2/chain_100_P_0.4 | -0.38089832 | -0.380388 | 0.13% | CG |
 | J1J2/chain_100_P_0.6 | -0.38092268 | -0.380804 | 0.031% | CG |
 | J1J2/honeycomb-7x7_98_P_0.2 | -0.45966260 | -0.453800 | 1.3% | ENT `honeycomb14_J2` |
-| J1J2/rectangular-8x16_128_PO_0.5 | -0.50363390 | -0.495544 | 1.6% | RPC, interior from SOS-W |
+| J1J2/rectangular-8x16_128_PO_0.5 | -0.50348540 | -0.495544 | 1.6% | RPC, interior from SOS-W |
 | J1J2/square_64_O_0.2 | -0.56543630 | -0.559387 | 1.1% | RPC, interior from SOS-W |
 | J1J2/square_64_O_0.5 | -0.49117020 | -0.483837 | 1.5% | RPC, interior from SOS-W |
 | J1J2/square_64_O_0.8 | -0.52764320 | -0.505461 | 4.4% | SOS-O |
 | J1J2/square_64_P_0.1 | -0.63594796 | -0.633093 | 0.45% | SOS-W `square8_1-10` |
 | J1J2/square_64_P_0.2 | -0.59796854 | -0.594508 | 0.58% | SOS-W `square8_1-5` |
 | J1J2/square_64_P_0.3 | -0.56259276 | -0.558295 | 0.77% | SOS-W `square8_3-10` |
-| J1J2/square_64_P_0.4 | -0.53116260 | -0.525653 | 1.0% | SOS-W `square8_2-5` |
-| J1J2/square_64_P_0.5 | -0.50656539 | -0.498963 | 1.5% | SOS-W `square8_1-2` |
+| J1J2/square_64_P_0.4 | -0.53095525 | -0.525653 | 1.0% | SOS-W `square8_2-5` |
+| J1J2/square_64_P_0.5 | -0.50636741 | -0.498963 | 1.5% | SOS-W `square8_1-2` |
 | J1J2/square_64_P_0.6 | -0.52631100 | -0.481606 | 9.3% | MAG `j3-5_4x4_r5` |
 | J1J2/square_64_P_0.7 | -0.53386144 | -0.522091 | 2.3% | SOS-W `square8_7-10` |
 | J1J2/square_64_P_0.8 | -0.58993710 | -0.577310 | 2.2% | SOS `square8_4-5` |
 | J1J2/square_64_P_0.9 | -0.65127141 | -0.637518 | 2.2% | SOS `square8_9-10` |
-| J1J2/square_64_P_0.45 | -0.51774053 | -0.511331 | 1.3% | SOS-W `square8_9-20` |
+| J1J2/square_64_P_0.45 | -0.51745274 | -0.511331 | 1.2% | SOS-W `square8_9-20` |
 | J1J2/square_64_P_0.48 | -0.51059136 | -0.503485 | 1.4% | SOS-W `square8_12-25` |
 | J1J2/square_64_P_0.52 | -0.50291907 | -0.494370 | 1.7% | SOS-W `square8_13-25` |
 | J1J2/square_64_P_0.55 | -0.49901844 | -0.488820 | 2.1% | SOS-W `square8_11-20` |
-| J1J2/square_64_P_0.65 | -0.51145026 | -0.498312 | 2.6% | SOS-W `square8_13-20` |
+| J1J2/square_64_P_0.65 | -0.51115999 | -0.498312 | 2.6% | SOS-W `square8_13-20` |
 | J1J2/square_64_P_1 | -0.71509667 | -0.700508 | 2.1% | SOS `square8_1-1` |
 | J1J2/square_100_O_0.2 | -0.57221760 | -0.565353 | 1.2% | RPC, interior from SOS-W |
 | J1J2/square_100_O_0.3 | -0.54368910 | -0.536188 | 1.4% | RPC, interior from SOS-W |
-| J1J2/square_100_O_0.4 | -0.51667700 | -0.509450 | 1.4% | RPC, interior from SOS-W |
+| J1J2/square_100_O_0.4 | -0.51656810 | -0.509450 | 1.4% | RPC, interior from SOS-W |
 | J1J2/square_100_O_0.5 | -0.49470410 | -0.486178 | 1.8% | RPC, interior from SOS-W |
 | J1J2/square_100_O_0.6 | -0.49768760 | -0.467855 | 6.4% | SOS-O line in J2, interior from SOS-W |
 | J1J2/square_100_O_0.7 | -0.50067110 | -0.475003 | 5.4% | SOS-O |
@@ -175,16 +175,16 @@ from a calculation, not proved here. `bounds.csv` has the same rows.
 | J1J2/square_100_P_0.1 | -0.63586240 | -0.631365 | 0.71% | SOS `square10_1-10` |
 | J1J2/square_100_P_0.2 | -0.59796854 | -0.592982 | 0.84% | RPC, SOS-W `square8_1-5` |
 | J1J2/square_100_P_0.3 | -0.56259276 | -0.556912 | 1.0% | RPC, SOS-W `square8_3-10` |
-| J1J2/square_100_P_0.4 | -0.53096666 | -0.524361 | 1.3% | SOS-W `square10_2-5` |
+| J1J2/square_100_P_0.4 | -0.53066439 | -0.524361 | 1.2% | SOS-W `square10_2-5` |
 | J1J2/square_100_P_0.5 | -0.50590461 | -0.497694 | 1.6% | SOS-W `square10_1-2` |
 | J1J2/square_100_P_0.6 | -0.49698546 | -0.478390 | 3.9% | SOS-W `square10_3-5` |
-| J1J2/square_100_P_0.7 | -0.53230434 | -0.519035 | 2.6% | SOS `square10_7-10` |
+| J1J2/square_100_P_0.7 | -0.53206644 | -0.519035 | 2.5% | SOS-W `square10_7-10` |
 | J1J2/square_100_P_0.8 | -0.58744463 | -0.574130 | 2.3% | SOS `square10_4-5` |
 | J1J2/square_100_P_0.9 | -0.64824948 | -0.634170 | 2.2% | SOS `square10_9-10` |
-| J1J2/square_100_P_0.44 | -0.51998110 | -0.512730 | 1.4% | SOS-W line in J2, `square10_2-5` and `square10_9-20` |
-| J1J2/square_100_P_0.45 | -0.51723470 | -0.510010 | 1.4% | SOS-W `square10_9-20` |
-| J1J2/square_100_P_0.46 | -0.51496869 | -0.507440 | 1.5% | SOS-W line in J2, `square10_9-20` and `square10_1-2` |
-| J1J2/square_100_P_0.48 | -0.51043665 | -0.502310 | 1.6% | SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_100_P_0.44 | -0.51983486 | -0.512730 | 1.4% | SOS-W line in J2, `square10_2-5` and `square10_9-20` |
+| J1J2/square_100_P_0.45 | -0.51712747 | -0.510010 | 1.4% | SOS-W `square10_9-20` |
+| J1J2/square_100_P_0.46 | -0.51488290 | -0.507440 | 1.5% | SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_100_P_0.48 | -0.51039376 | -0.502310 | 1.6% | SOS-W line in J2, `square10_9-20` and `square10_1-2` |
 | J1J2/square_100_P_0.55 | -0.49846736 | -0.486930 | 2.4% | SOS-W `square10_11-20` |
 | J1J2/square_100_P_0.65 | -0.51018052 | -0.494672 | 3.1% | SOS `square10_13-20` |
 | J1J2/square_100_P_1 | -0.71157021 | -0.696700 | 2.1% | SOS `square10_1-1` |
@@ -192,42 +192,42 @@ from a calculation, not proved here. `bounds.csv` has the same rows.
 | J1J2/square_100_P_1.5 | -1.04200221 | -1.023710 | 1.8% | SOS `square10_3-2` |
 | J1J2/square_144_O_0.2 | -0.57666220 | -0.568615 | 1.4% | RPC, interior from SOS-W |
 | J1J2/square_144_O_0.3 | -0.54710400 | -0.538843 | 1.5% | RPC, interior from SOS-W |
-| J1J2/square_144_O_0.4 | -0.51932790 | -0.511092 | 1.6% | RPC, interior from SOS-W |
+| J1J2/square_144_O_0.4 | -0.51919350 | -0.511092 | 1.6% | RPC, interior from SOS-W |
 | J1J2/square_144_O_0.5 | -0.49689700 | -0.486715 | 2.1% | RPC, interior from SOS-W |
 | J1J2/square_144_O_0.6 | -0.50492910 | -0.467958 | 7.9% | SOS-O line in J2, interior from SOS-W |
 | J1J2/square_144_O_0.7 | -0.51296120 | -0.479893 | 6.9% | SOS-O |
 | J1J2/square_144_O_0.8 | -0.58046350 | -0.523733 | 10.8% | SOS-O at J2 = 0.7 plus diagonal bonds, interior from SOS-W |
 | J1J2/square_144_P_0.5 | -0.50590461 | -0.496989 | 1.8% | RPC, SOS-W `square10_1-2` |
 | J1J2/square_144_P_0.6 | -0.49805990 | -0.477150 | 4.4% | SOS `square12_3-5` |
-| J1J2/square_144_P_0.44 | -0.51998110 | -0.512250 | 1.5% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
-| J1J2/square_144_P_0.45 | -0.51723470 | -0.509560 | 1.5% | RPC, SOS-W `square10_9-20` |
-| J1J2/square_144_P_0.46 | -0.51496869 | -0.506970 | 1.6% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
-| J1J2/square_144_P_0.48 | -0.51043665 | -0.501830 | 1.7% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_144_P_0.44 | -0.51983486 | -0.512250 | 1.5% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
+| J1J2/square_144_P_0.45 | -0.51712747 | -0.509560 | 1.5% | RPC, SOS-W `square10_9-20` |
+| J1J2/square_144_P_0.46 | -0.51488290 | -0.506970 | 1.6% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_144_P_0.48 | -0.51039376 | -0.501830 | 1.7% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
 | J1J2/square_144_P_0.52 | -0.50354640 | -0.492398 | 2.3% | RPC with SOS-W line in J2, `square10_1-2` and SOS `square12_11-20` |
 | J1J2/square_144_P_0.55 | -0.50000907 | -0.486410 | 2.8% | SOS `square12_11-20` |
-| J1J2/square_196_P_0.4 | -0.53096666 | -0.523180 | 1.5% | RPC, SOS-W `square10_2-5` |
+| J1J2/square_196_P_0.4 | -0.53066439 | -0.523180 | 1.4% | RPC, SOS-W `square10_2-5` |
 | J1J2/square_196_P_0.5 | -0.50590461 | -0.496740 | 1.8% | RPC, SOS-W `square10_1-2` |
 | J1J2/square_196_P_0.6 | -0.50915750 | -0.476780 | 6.8% | SOS-R `J2_3-5` |
-| J1J2/square_196_P_0.44 | -0.51998110 | -0.512000 | 1.6% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
-| J1J2/square_196_P_0.45 | -0.51723470 | -0.509300 | 1.6% | RPC, SOS-W `square10_9-20` |
-| J1J2/square_196_P_0.46 | -0.51496869 | -0.506750 | 1.6% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
-| J1J2/square_196_P_0.48 | -0.51043665 | -0.501590 | 1.8% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_196_P_0.44 | -0.51983486 | -0.512000 | 1.5% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
+| J1J2/square_196_P_0.45 | -0.51712747 | -0.509300 | 1.5% | RPC, SOS-W `square10_9-20` |
+| J1J2/square_196_P_0.46 | -0.51488290 | -0.506750 | 1.6% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_196_P_0.48 | -0.51039376 | -0.501590 | 1.8% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
 | J1J2/square_196_P_0.55 | -0.50395040 | -0.486050 | 3.7% | SOS-R `J2_11-20` |
 | J1J2/square_256_P_0.5 | -0.50590461 | -0.496914 | 1.8% | RPC, SOS-W `square10_1-2` |
 | J1J2/square_256_P_0.6 | -0.50915750 | -0.476560 | 6.8% | SOS-R `J2_3-5` |
-| J1J2/square_256_P_0.44 | -0.51998110 | -0.511880 | 1.6% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
-| J1J2/square_256_P_0.45 | -0.51723470 | -0.509230 | 1.6% | RPC, SOS-W `square10_9-20` |
-| J1J2/square_256_P_0.46 | -0.51496869 | -0.506620 | 1.6% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
-| J1J2/square_256_P_0.48 | -0.51043665 | -0.501470 | 1.8% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_256_P_0.44 | -0.51983486 | -0.511880 | 1.6% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
+| J1J2/square_256_P_0.45 | -0.51712747 | -0.509230 | 1.6% | RPC, SOS-W `square10_9-20` |
+| J1J2/square_256_P_0.46 | -0.51488290 | -0.506620 | 1.6% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_256_P_0.48 | -0.51039376 | -0.501470 | 1.8% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
 | J1J2/square_256_P_0.52 | -0.50512293 | -0.492230 | 2.6% | RPC with SOS-W line in J2, `square10_1-2` and SOS-R `J2_11-20` |
 | J1J2/square_256_P_0.55 | -0.50395040 | -0.486020 | 3.7% | SOS-R `J2_11-20` |
-| J1J2/square_324_P_0.4 | -0.53096666 | -0.522900 | 1.5% | RPC, SOS-W `square10_2-5` |
+| J1J2/square_324_P_0.4 | -0.53066439 | -0.522900 | 1.5% | RPC, SOS-W `square10_2-5` |
 | J1J2/square_324_P_0.5 | -0.50590461 | -0.496590 | 1.9% | RPC, SOS-W `square10_1-2` |
 | J1J2/square_324_P_0.6 | -0.50915750 | -0.476520 | 6.8% | SOS-R `J2_3-5` |
-| J1J2/square_324_P_0.44 | -0.51998110 | -0.511790 | 1.6% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
-| J1J2/square_324_P_0.45 | -0.51723470 | -0.509060 | 1.6% | RPC, SOS-W `square10_9-20` |
-| J1J2/square_324_P_0.46 | -0.51496869 | -0.506510 | 1.7% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
-| J1J2/square_324_P_0.48 | -0.51043665 | -0.501390 | 1.8% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_324_P_0.44 | -0.51983486 | -0.511790 | 1.6% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |
+| J1J2/square_324_P_0.45 | -0.51712747 | -0.509060 | 1.6% | RPC, SOS-W `square10_9-20` |
+| J1J2/square_324_P_0.46 | -0.51488290 | -0.506510 | 1.7% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
+| J1J2/square_324_P_0.48 | -0.51039376 | -0.501390 | 1.8% | RPC with SOS-W line in J2, `square10_9-20` and `square10_1-2` |
 | J1J2/square_324_P_0.55 | -0.50395040 | -0.485890 | 3.7% | SOS-R `J2_11-20` |
 | J1J2/square_400_P_0.5 | -0.50590461 | -0.496799 | 1.8% | RPC, SOS-W `square10_1-2` |
 

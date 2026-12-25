@@ -43,8 +43,8 @@ square; the best one there was -0.6757537 (Left to Solve #277352, one certificat
 4. `proof.py` allows four spins per operator when it bounds the size of a commutator.
 
 More steps with `polish` help wherever the first run stopped with a large leftover: 550 steps moved 10 x 10 at J2 = 0 from -0.67608486 to -0.67502280
-(`logs/polish10_0.log`). 200 to 800 more steps for 8 x 8 at J2 = 0.4, 0.45, 0.5 and 0.65 and for 10 x 10 at 0.4 and 0.45 gained 1e-4 to 3e-4 each and left a `mismatch` of about 1e-5 in the replay (`logs/polish_more.log`).
-At 10 x 10 and J2 = 0.7 the first run ended at -0.53636, below the older -0.53230; more steps brought it just above. The other certificates still have leftovers of up to 3e-4.
+(`logs/polish10_0.log`). 400 to 600 more steps for 8 x 8 at J2 = 0.4, 0.45, 0.5 and 0.65 and for 10 x 10 at 0.4 and 0.45 gained 1e-4 to 3e-4 each and left a `mismatch` of about 1e-5 in the replay (`logs/polish_more.log`).
+At 10 x 10 and J2 = 0.7 the first run ended at -0.53636, below the older -0.53230; 800 more steps brought it just above. The other certificates still have leftovers of up to 3e-4.
 
 The 10 x 10 files for J2 = 1/2 and 3/5 lost one number each when they were first written (it did not fit into 32 bits). It was put back, both
 certificates were improved further, and the file format now uses 64 bits. A wrong number in a file can only spoil a floor, never raise it.
