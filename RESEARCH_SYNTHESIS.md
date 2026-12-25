@@ -19,7 +19,7 @@ The pinned active exact index [BEST_CERTIFIED_LOWER_BOUNDS.csv](https://github.c
 | SOS-W-OPEN-STRICT38 | 38 |
 | HH-LIEB-WU-SIGNED-CUT | 37 |
 
-Reproduce with `python3 library/proof_census.py BEST_CERTIFIED_LOWER_BOUNDS.csv`. This first census makes consolidation priorities measurable; it does not yet group every key into true method families. Maintain separate evidence levels for numeric screen, stochastic estimate, exact certificate, attributed reproduction, independent verification and official acceptance.
+Reproduce with `python3 library/proof_census.py BEST_CERTIFIED_LOWER_BOUNDS.csv`. The standalone Python census was executed from scratch against the pinned GitHub blob on 25 December 18:03 UTC; all five headline counts matched the independent connector-side CSV aggregation exactly. This first census makes consolidation priorities measurable; it does not yet group every key into true method families. Maintain separate evidence levels for numeric screen, stochastic estimate, exact certificate, attributed reproduction, independent verification and official acceptance.
 
 ## 2. What actually transfers: a common certificate algebra
 
