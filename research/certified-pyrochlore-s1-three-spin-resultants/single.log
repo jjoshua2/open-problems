@@ -1,0 +1,8 @@
+q1 lower + energy {'zero': 6, 'min_positive': '8729/89645'}
+q1 conditional on tetra sectors {'zero': 12, 'min_positive': '28/485'}
+q0 upper {'zero': 3, 'min_positive': '1/3'}
+q2 upper {'zero': 5, 'min_positive': '21161/198468'}
+q3 upper {'zero': 5, 'min_positive': '8/165'}
+q1 kernel 4
+q2 zero local C=0 witness exists
+RESULT {"q1 lower + energy":{"zero":6,"min_positive":"8729/89645"},"q1 conditional on tetra sectors":{"zero":12,"min_positive":"28/485"},"q0 upper":{"zero":3,"min_positive":"1/3"},"q2 upper":{"zero":5,"min_positive":"21161/198468"},"q3 upper":{"zero":5,"min_positive":"8/165"},"q1_kernel_dimension":4}

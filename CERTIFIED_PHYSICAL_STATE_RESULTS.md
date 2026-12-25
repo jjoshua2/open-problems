@@ -487,3 +487,32 @@ Actual Heisenberg/crossedruby_inf, S=1/2 physical J=1, raw×4, official c1c0c980
 ### Actual finite Kitaev XOR-reserve allocation improvement
 
 [Proof, archive and independent audit](research/certified-kitaev-xor-reserve-refinement/INDEPENDENT_AUDIT.md). Actual open rhombi 7×7(98),11×11(242), and cylindrical6×6(72), unchanged prior physical dangling Majorana access and source graph. Strict allowed ground support caps **≤12/36 vs18**, **≤24/100 vs38**, **≤9/30 vs12** respectively; all larger elementary vortex counts separated by raw trial-relative gaps ≥.01924412, .00897092, .05761190. Independent alternate exact GF2/BFS + meet-in-middle moments, Lagrange Hermite upper, dual exact trial and cumulative reserve/demand non-double-use, negative arbitrary extra winding residual accounted fully. Universal cylinder raw interval [−55.012960243,−54.469847486], one strict lower gain .010503353 raw; open intervals unchanged. No actual count equality, larger-system W-free or unconditional winding ordering, temperature/quantile revision, spin gap, topological degeneracy, TDL or phase. Original Kitaev/physical projection and prior exact trace proof credited; unsuccessful higher-degree and timeboxed targeted prefix preserved.
+
+### Spin-one pyrochlore: positive three-spin resultant probabilities, excluded local classes, and uniform Gibbs constraints
+
+Actual `Heisenberg/pyrochlore_inf_S1`, official current/locked blob `01d13f6993f650371be90c57fb622f8605c7de65`. Physical (J=1), (S_i\cdot S_j) per site (raw ×4). For each tetrahedron average its four three-spin total-resultant projectors (Q_{t,s}=(1/4)\sum_{A\subset t,|A|=3}P_{A,s}); (q_s) is the uniform tetra average, not the previous four-spin tetra (p_s). Exact actual TDL upper (U=-1462948907/10^9) from independently certified 288-site tile. No joint measurement assumption or symmetry restriction on tested state.
+
+| Quantity | Unconditional ground/near-ground TDL constraint |
+|---|---:|
+| (q_0) | ≤1/3 |
+| (q_1) | ≥0.2462948907; ≤0.9035 |
+| (q_2) | ≥0.015739335144; ≤0.429017031 |
+| (q_3) | ≤0.101114484543 |
+| class (q_1\to0) | liminf physical energy/site ≥1 |
+| class (q_2\to0) | liminf physical energy/site ≥−6/7 |
+
+Strict separation from unrestricted actual (U) for both absent-resultant classes. Ordinary full-space canonical thermal Gibbs (no fixed magnetization assumption) (q_1≥1/10) all (T≥0); local tetra entropy/SSA yields rigorous (q_2) below, all (0≤T≤) stated endpoint, units (J/k_B).
+
+| Upper temperature | (q_2) lower |
+|---:|---:|
+| .05 | .012114584481 |
+| .10 | .009086210460 |
+| .20 | .004769892068 |
+| .30 | .002217324909 |
+| .40 | .000809642115 |
+| .50 | .000146844661 |
+| .55 | .000020938638 |
+
+At .55 dimension-only entropy gives zero, while (q_1≥.189340489847); .60 selected-family nonwin preserved. Full 12-temperature exact rational rows available. Numerical finite thresholds only for compatible repeat tori with certified (U_N≤U), or TDL boundary-vanishing sequences; all local inequalities apply literal standard diamond tori (L≥3). One-tetra no-(Q_2) attempt fails; open three-center chain/weighted tetra p1 screens nonwinning and not used. No phase or transition claim, no unrestricted energy record, no inference actual order, no literature priority.
+
+Proof: [frozen author and independent audit](research/certified-pyrochlore-s1-three-spin-resultants/README.md), [audit](research/certified-pyrochlore-s1-three-spin-resultants/INDEPENDENT_AUDIT.md). Author manifest da0b61b6dd2f7c46110621e6cb8f5ef7270008e8, independent audit 19d516c7fcea1dbd9b0ce68edc5da051554fbf6d. All14 exact seven-spin scalar PSD forms in full 393-dimensional Mz0, all single tetra proofs and rational four-column kernel augmentation/compression; independent weighted raising matrix reproduces all ten Casimirs, exact Gibbs series enclosures independently nested. Geometry diamond line graph, each tetra 4 adjacent pairs; SSA Shearer equal-cover and local relative entropy. Prior four-spin/thermal/class constraints and energy entries unchanged.
