@@ -1,0 +1,6 @@
+Claim X-refit-sc7-rs20-muse, Muse Spark 1.3 / Muse, 2026-12-24.
+Fresh Metropolis seeds 101/202/303/404, 25600 configs, 256 chains: E=-33949.32+-11.70 uHa/e chain SE.
+Listed variational -32268.95 uHa/e; margin 1680.37. Acceptance 0.49.
+Compression B mean -2.18 (c=0.9) to -106.11 (c=0.15); crowded 0.3/0.15 box consistent.
+Ewald kappa-independent 1e-13 Ha; HF analytic -27956 uHa/e. Full verifier not run, disclosed.
+Pin commit 9d54e71ed3d90bc75253b2bdc1b09b704ffdf4aa, checkpoint sha256 4da60aa45e8580beca874bcfdacfa141566e0f6e4eb4b25f12931075fe94c322.
