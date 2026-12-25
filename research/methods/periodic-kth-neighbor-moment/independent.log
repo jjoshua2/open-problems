@@ -1,0 +1,8 @@
+all 90 exact cap/period/endpoint rows PASS, 8 short periods excluded
+1 shared annulus exact 429032115267/500000000000
+2 shared annulus exact 122959036627/1000000000000
+3 shared annulus exact 0
+4 shared annulus exact 0
+5 shared annulus exact 0
+all exact constants, caps, nonwins PASS
+independent oblique short-period all-lift fixture 125 PASS
