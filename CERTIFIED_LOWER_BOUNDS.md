@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**1397 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1434 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -4150,3 +4150,47 @@ The independent audit reproduced all 213 original totals, 1,149 nuclear pairs an
 | Molecule/C2-R3.29379_q0_s2_none | -4459192403298971/243000000000000 Ha/e | -4459192403298971/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
 | Molecule/C2-R3.52453_q0_s2_none | -2236840808469577/121500000000000 Ha/e | -2236840808469577/10125000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
 | Molecule/C2-R3.52623_q0_s2_none | -1118445344290349/60750000000000 Ha/e | -1118445344290349/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+
+### Heavier interacting united-atom molecular transfer (2026-12-25 UTC)
+
+Exact target-spin orbital floors for seven atomic sectors, 37 molecules, 669 pairs. [Complete witnesses and independent replay](https://github.com/jjoshua2/open-problems/tree/05a37882e19bdc2eda4820c90af1da4adf0c9a3b/research/certified-molecule-united-atom-large). Physical units Ha/electron; storage totals Ha including nuclear repulsion.
+
+| QMBL instance | Certified physical lower E/electron | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/C2H2O2-quest_q0_s0_none | -513510013369729/7500000000000 Ha/e | -513510013369729/250000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/C2H7N-bh76rkt19_q0_s2_none | -90694258644253/1625000000000 Ha/e | -90694258644253/62500000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/C2H8-s22n8_q0_s0_none | -192495732689457/5000000000000 Ha/e | -192495732689457/250000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/C4H6-g7e886a_q0_s0_augccpcvqz | -1019716259561581/15000000000000 Ha/e | -1019716259561581/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/C4H6-g7e886a_q0_s0_none | -1019716259561581/15000000000000 Ha/e | -1019716259561581/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/C4H6-quest_q0_s0_none | -1026064527412871/15000000000000 Ha/e | -1026064527412871/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/C4H6-s22n16_q0_s0_none | -690275941482233/10000000000000 Ha/e | -2070827824446699/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3F2-bh76fch3fcomp_q-1_s0_none | -80890113963187/1400000000000 Ha/e | -80890113963187/50000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3F2-bh76fch3fts_q-1_s0_none | -1615798382698999/28000000000000 Ha/e | -1615798382698999/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep00_q0_s0_none | -592597666285951/12000000000000 Ha/e | -592597666285951/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep01_q0_s0_none | -1185237829929361/24000000000000 Ha/e | -1185237829929361/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep02_q0_s0_none | -592706106743293/12000000000000 Ha/e | -592706106743293/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep03_q0_s0_none | -197613758108687/4000000000000 Ha/e | -592841274326061/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep04_q0_s0_none | -11862367501867/240000000000 Ha/e | -11862367501867/10000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep05_q0_s0_none | -593767076762477/12000000000000 Ha/e | -593767076762477/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep06_q0_s0_none | -1186226729093041/24000000000000 Ha/e | -1186226729093041/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep07_q0_s0_none | -148315168323937/3000000000000 Ha/e | -148315168323937/125000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep08_q0_s0_none | -1187857201131859/24000000000000 Ha/e | -1187857201131859/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep09_q0_s0_none | -1188825623203129/24000000000000 Ha/e | -1188825623203129/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep10_q0_s0_none | -49533184054863/1000000000000 Ha/e | -148599552164589/125000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep11_q0_s0_none | -594111901418969/12000000000000 Ha/e | -594111901418969/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep12_q0_s0_none | -1188308145496051/24000000000000 Ha/e | -1188308145496051/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep13_q0_s0_none | -237732105369239/4800000000000 Ha/e | -237732105369239/200000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep14_q0_s0_none | -594489635280877/12000000000000 Ha/e | -594489635280877/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep15_q0_s0_none | -396430014183951/8000000000000 Ha/e | -1189290042551853/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep16_q0_s0_none | -1189815497690803/24000000000000 Ha/e | -1189815497690803/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep17_q0_s0_none | -1190018212377703/24000000000000 Ha/e | -1190018212377703/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep18_q0_s0_none | -595082137591271/12000000000000 Ha/e | -595082137591271/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-bbmep19_q0_s0_none | -297566420367691/6000000000000 Ha/e | -297566420367691/250000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/CH3NO-quest_q0_s0_none | -395210321830973/8000000000000 Ha/e | -1185630965492919/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/H4O2-s22n2_q0_s0_none | -774320622795429/20000000000000 Ha/e | -774320622795429/1000000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/HN2O-bh76n2ohts_q0_s1_none | -534423625690511/11500000000000 Ha/e | -534423625690511/500000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/HN3-w411_q0_s0_none | -239497144355101/5500000000000 Ha/e | -239497144355101/250000000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/O3-ga30829_q0_s0_augccpcv5z | -6190636775837/125000000000 Ha/e | -18571910327511/15625000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/O3-ga30829_q0_s0_augccpcvqz | -6190636775837/125000000000 Ha/e | -18571910327511/15625000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/O3-ga30829_q0_s0_none | -6190636775837/125000000000 Ha/e | -18571910327511/15625000000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
+| Molecule/O3-w411_q0_s0_none | -2318442861199/46875000000 Ha/e | -2318442861199/1953125000 | MOLECULE-UNITED-LARGE | ready, original exact spin-specific continuum transfer |
