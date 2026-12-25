@@ -1,0 +1,13 @@
+{
+  "format": "projected tJ flat pair channel conditional mask v1",
+  "prior_manifest": "c33759c5d237a02f4398f0576723911efe35d7f2",
+  "prior_independent": "8d9afd34a0aba91e38dc30cf0dc427308ee41c5a",
+  "results_sha256": "1a6f0dc002a31d0d4f6b95a3d7e84a3360997a2319b8d50b7329c7e44142d221",
+  "files": {
+    "readme": "b8c978d8bcf2690eaddf5b64c8098170eff9b191",
+    "checker": "31c8896808349e90ea6bdf133f660b56f42726aa",
+    "results": "9845d11f369d634f5f693434aba39e9f9457d5e3",
+    "small": "6128ce32b6e4dd9d18d05d69224c319a2569a98c",
+    "smalllog": "1223c00240c8364f5cb1f246cd79a80b00c658be"
+  }
+}
