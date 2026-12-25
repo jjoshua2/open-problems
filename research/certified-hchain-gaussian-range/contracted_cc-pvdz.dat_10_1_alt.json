@@ -1,0 +1,611 @@
+[
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "0",
+    "lambda_attraction": "0",
+    "q": "1",
+    "gaussian_ref_factor": "1",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -2.1595451197805087,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0007438902859580202,
+        "eb": 0.004200929922719677,
+        "lowest": -4.729963540562993,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.2141512561199795e-09,
+        "eb": 9.46891412374913e-09,
+        "lowest": -2.9903730660952252,
+        "dim": 10
+      }
+    ],
+    "constant": 1.9289682539682491
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1/2",
+    "lambda_attraction": "1/2",
+    "q": "4/5",
+    "gaussian_ref_factor": "1",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8631522000569628,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009832796552108009,
+        "eb": 0.004397410268446121,
+        "lowest": -1.882626330338824,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1373724017639315e-09,
+        "eb": 7.708597385778484e-09,
+        "lowest": -0.24019681681914293,
+        "dim": 10
+      }
+    ],
+    "constant": 0.5537914824078977
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "5/8",
+    "lambda_attraction": "1/2",
+    "q": "4/5",
+    "gaussian_ref_factor": "5/4",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8468438509335638,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009832796552108009,
+        "eb": 0.004397410268446121,
+        "lowest": -1.882626330338824,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1373724017639315e-09,
+        "eb": 7.708597385778484e-09,
+        "lowest": -0.24019681681914293,
+        "dim": 10
+      }
+    ],
+    "constant": 0.5700998315312964
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "3/4",
+    "lambda_attraction": "1/2",
+    "q": "4/5",
+    "gaussian_ref_factor": "3/2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8800571244842161,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009832796552108009,
+        "eb": 0.004397410268446121,
+        "lowest": -1.882626330338824,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1373724017639315e-09,
+        "eb": 7.708597385778484e-09,
+        "lowest": -0.24019681681914293,
+        "dim": 10
+      }
+    ],
+    "constant": 0.5368865579806441
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1",
+    "lambda_attraction": "1/2",
+    "q": "4/5",
+    "gaussian_ref_factor": "2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.9887374301863603,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009832796552108009,
+        "eb": 0.004397410268446121,
+        "lowest": -1.882626330338824,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1373724017639315e-09,
+        "eb": 7.708597385778484e-09,
+        "lowest": -0.24019681681914293,
+        "dim": 10
+      }
+    ],
+    "constant": 0.4282062522785
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1/2",
+    "lambda_attraction": "1/2",
+    "q": "9/10",
+    "gaussian_ref_factor": "1",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8246158776496008,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009933082964955916,
+        "eb": 0.00429630377638403,
+        "lowest": -1.5301024036063198,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1335743018579688e-09,
+        "eb": 7.746228248722424e-09,
+        "lowest": 0.1002133092621794,
+        "dim": 10
+      }
+    ],
+    "constant": 0.2634415815271155
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "5/8",
+    "lambda_attraction": "1/2",
+    "q": "9/10",
+    "gaussian_ref_factor": "5/4",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.7852427660240648,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009933082964955916,
+        "eb": 0.00429630377638403,
+        "lowest": -1.5301024036063198,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1335743018579688e-09,
+        "eb": 7.746228248722424e-09,
+        "lowest": 0.1002133092621794,
+        "dim": 10
+      }
+    ],
+    "constant": 0.3028146931526512
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "3/4",
+    "lambda_attraction": "1/2",
+    "q": "9/10",
+    "gaussian_ref_factor": "3/2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.808545458095375,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009933082964955916,
+        "eb": 0.00429630377638403,
+        "lowest": -1.5301024036063198,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1335743018579688e-09,
+        "eb": 7.746228248722424e-09,
+        "lowest": 0.1002133092621794,
+        "dim": 10
+      }
+    ],
+    "constant": 0.27951200108134117
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1",
+    "lambda_attraction": "1/2",
+    "q": "9/10",
+    "gaussian_ref_factor": "2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.9086282554671831,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009933082964955916,
+        "eb": 0.00429630377638403,
+        "lowest": -1.5301024036063198,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1335743018579688e-09,
+        "eb": 7.746228248722424e-09,
+        "lowest": 0.1002133092621794,
+        "dim": 10
+      }
+    ],
+    "constant": 0.17942920370953314
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1/2",
+    "lambda_attraction": "1/2",
+    "q": "1",
+    "gaussian_ref_factor": "1",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8220239349207812,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0010036031474477062,
+        "eb": 0.004193429017083771,
+        "lowest": -1.1789282221175466,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1310127950905742e-09,
+        "eb": 7.878632734504116e-09,
+        "lowest": 0.43919753308475246,
+        "dim": 10
+      }
+    ],
+    "constant": -0.06106713122199434
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "5/8",
+    "lambda_attraction": "1/2",
+    "q": "1",
+    "gaussian_ref_factor": "5/4",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.7568725593222686,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0010036031474477062,
+        "eb": 0.004193429017083771,
+        "lowest": -1.1789282221175466,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1310127950905742e-09,
+        "eb": 7.878632734504116e-09,
+        "lowest": 0.43919753308475246,
+        "dim": 10
+      }
+    ],
+    "constant": 0.004084244376518078
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "3/4",
+    "lambda_attraction": "1/2",
+    "q": "1",
+    "gaussian_ref_factor": "3/2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.7690987191519609,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0010036031474477062,
+        "eb": 0.004193429017083771,
+        "lowest": -1.1789282221175466,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1310127950905742e-09,
+        "eb": 7.878632734504116e-09,
+        "lowest": 0.43919753308475246,
+        "dim": 10
+      }
+    ],
+    "constant": -0.00814191545317435
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1",
+    "lambda_attraction": "1/2",
+    "q": "1",
+    "gaussian_ref_factor": "2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8595725366251584,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0010036031474477062,
+        "eb": 0.004193429017083771,
+        "lowest": -1.1789282221175466,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1310127950905742e-09,
+        "eb": 7.878632734504116e-09,
+        "lowest": 0.43919753308475246,
+        "dim": 10
+      }
+    ],
+    "constant": -0.09861573292637171
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1/2",
+    "lambda_attraction": "1/2",
+    "q": "11/10",
+    "gaussian_ref_factor": "1",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8565983001114469,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.000978532755118293,
+        "eb": 0.004684008387584975,
+        "lowest": -0.8294673471226037,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.129504572863074e-09,
+        "eb": 9.294970348621281e-09,
+        "lowest": 0.7763227344391881,
+        "dim": 10
+      }
+    ],
+    "constant": -0.41973465583943187
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "5/8",
+    "lambda_attraction": "1/2",
+    "q": "11/10",
+    "gaussian_ref_factor": "5/4",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.7629551590691179,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.000978532755118293,
+        "eb": 0.004684008387584975,
+        "lowest": -0.8294673471226037,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.129504572863074e-09,
+        "eb": 9.294970348621281e-09,
+        "lowest": 0.7763227344391881,
+        "dim": 10
+      }
+    ],
+    "constant": -0.32609151479710313
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "3/4",
+    "lambda_attraction": "1/2",
+    "q": "11/10",
+    "gaussian_ref_factor": "3/2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.7629388358949173,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.000978532755118293,
+        "eb": 0.004684008387584975,
+        "lowest": -0.8294673471226037,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.129504572863074e-09,
+        "eb": 9.294970348621281e-09,
+        "lowest": 0.7763227344391881,
+        "dim": 10
+      }
+    ],
+    "constant": -0.3260751916229025
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1",
+    "lambda_attraction": "1/2",
+    "q": "11/10",
+    "gaussian_ref_factor": "2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8427922019012286,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.000978532755118293,
+        "eb": 0.004684008387584975,
+        "lowest": -0.8294673471226037,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.129504572863074e-09,
+        "eb": 9.294970348621281e-09,
+        "lowest": 0.7763227344391881,
+        "dim": 10
+      }
+    ],
+    "constant": -0.40592855762921387
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1/2",
+    "lambda_attraction": "1/2",
+    "q": "6/5",
+    "gaussian_ref_factor": "1",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.9296395867251291,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009820022907155298,
+        "eb": 0.005393279629053713,
+        "lowest": -0.4822228522637706,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1266547418027333e-09,
+        "eb": 1.0740775509734928e-08,
+        "lowest": 1.1109832841202711,
+        "dim": 10
+      }
+    ],
+    "constant": -0.8125609923251966
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "5/8",
+    "lambda_attraction": "1/2",
+    "q": "6/5",
+    "gaussian_ref_factor": "5/4",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8047911787681448,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009820022907155298,
+        "eb": 0.005393279629053713,
+        "lowest": -0.4822228522637706,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1266547418027333e-09,
+        "eb": 1.0740775509734928e-08,
+        "lowest": 1.1109832841202711,
+        "dim": 10
+      }
+    ],
+    "constant": -0.6877125843682123
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "3/4",
+    "lambda_attraction": "1/2",
+    "q": "6/5",
+    "gaussian_ref_factor": "3/2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.791366421827775,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009820022907155298,
+        "eb": 0.005393279629053713,
+        "lowest": -0.4822228522637706,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1266547418027333e-09,
+        "eb": 1.0740775509734928e-08,
+        "lowest": 1.1109832841202711,
+        "dim": 10
+      }
+    ],
+    "constant": -0.6742878274278425
+  },
+  {
+    "N": 10,
+    "R": "1",
+    "basis": "cc-pvdz.dat",
+    "mu": "1",
+    "lambda_attraction": "1/2",
+    "q": "6/5",
+    "gaussian_ref_factor": "2",
+    "primitive_relaxation": false,
+    "contracted_spherical": true,
+    "lower": -0.8595878647989262,
+    "checks": [
+      {
+        "m": 0,
+        "es": 0.0009820022907155298,
+        "eb": 0.005393279629053713,
+        "lowest": -0.4822228522637706,
+        "dim": 30
+      },
+      {
+        "m": 1,
+        "es": 1.1266547418027333e-09,
+        "eb": 1.0740775509734928e-08,
+        "lowest": 1.1109832841202711,
+        "dim": 10
+      }
+    ],
+    "constant": -0.7425092703989937
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "Hchain/chain_10_O_R3.6_ccpvdz",
+    "source_sha": "0476e32ffa14c14cd0c5cf3e327555120426d64a",
+    "prior": "-114947/125000",
+    "lower_per_atom": "-123769/200000",
+    "lower_total": "-123769/20000",
+    "primary": {
+      "N": 10,
+      "R": "18/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/3",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "1",
+      "primitive_relaxation": true,
+      "lower": -0.6188445396596378,
+      "checks": [
+        {
+          "m": 0,
+          "es": 2.453403245745169e-07,
+          "eb": 4.334532760767846e-06,
+          "lowest": -0.29702334647610484,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 3.777555692671358e-09,
+          "eb": 8.539043989548576e-08,
+          "lowest": 1.1604825598700241,
+          "dim": 10
+        }
+      ],
+      "constant": -0.35362836001400055
+    },
+    "alternate": {
+      "N": 10,
+      "R": "18/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "1/3",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "1",
+      "primitive_relaxation": true,
+      "lower": -0.6188401421521634,
+      "checks": [
+        {
+          "m": 0,
+          "es": 1.3283479289468506e-09,
+          "eb": 3.17036823595627e-09,
+          "lowest": -0.2970233461441594,
+          "dim": 50
+        },
+        {
+          "m": 1,
+          "es": 1.9330252960183467e-11,
+          "eb": 7.392632417102751e-11,
+          "lowest": 1.1604825602587643,
+          "dim": 10
+        }
+      ],
+      "constant": -0.3536283589800656
+    },
+    "numerical_independent": null,
+    "method": "extended_cc-pvdz.dat_10_3.6"
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_ccpvdz",
+    "source_sha": "ebc7b51a74e6ac09c86bbabd7236a21c02a0fd10",
+    "prior": "-3659/3125",
+    "lower_per_atom": "-793137/1000000",
+    "lower_total": "-2379411/100000",
+    "primary": {
+      "N": 30,
+      "R": "9/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7931366341086942,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.000608460298274276,
+          "eb": 0.020817659126787083,
+          "lowest": -0.46409538678465856,
+          "dim": 150
+        },
+        {
+          "m": 1,
+          "es": 2.800573346276724e-08,
+          "eb": 1.2047887093711577e-06,
+          "lowest": 0.8636275117462039,
+          "dim": 30
+        }
+      ],
+      "constant": -0.4390686447726039
+    },
+    "alternate": {
+      "N": 30,
+      "R": "9/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7721177110854011,
+      "checks": [
+        {
+          "m": 0,
+          "es": 3.5593370467859283e-06,
+          "eb": 1.2992917597196863e-05,
+          "lowest": -0.4640953844208385,
+          "dim": 150
+        },
+        {
+          "m": 1,
+          "es": 1.511625881424498e-10,
+          "eb": 7.96180819563246e-10,
+          "lowest": 0.8636275139083617,
+          "dim": 30
+        }
+      ],
+      "constant": -0.4390686417246552
+    },
+    "numerical_independent": null,
+    "method": "extended_cc-pvdz.dat_30_1.8"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvtz",
+    "source_sha": "e9fb236d6118ab0e07893b32d994074d26761b2d",
+    "prior": "-587639/500000",
+    "lower_per_atom": "-781451/1000000",
+    "lower_total": "-781451/100000",
+    "primary": {
+      "N": 10,
+      "R": "9/5",
+      "basis": "cc-pvtz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7814502579372679,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.00038535234500662374,
+          "eb": 0.011178286280997209,
+          "lowest": -0.4530794137760009,
+          "dim": 90
+        },
+        {
+          "m": 1,
+          "es": 1.2079461810203256e-07,
+          "eb": 5.2601533800480775e-06,
+          "lowest": 0.42109231492529836,
+          "dim": 30
+        },
+        {
+          "m": 2,
+          "es": 6.038597410677626e-09,
+          "eb": 2.595702239876603e-07,
+          "lowest": 2.691151420691749,
+          "dim": 10
+        }
+      ],
+      "constant": -0.45037285181591435
+    },
+    "alternate": {
+      "N": 10,
+      "R": "9/5",
+      "basis": "cc-pvtz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": true,
+      "lower": -0.7701528091872037,
+      "checks": [
+        {
+          "m": 0,
+          "es": 2.2024491100508338e-06,
+          "eb": 7.717159423781015e-06,
+          "lowest": -0.45307941315791084,
+          "dim": 90
+        },
+        {
+          "m": 1,
+          "es": 6.603630777547002e-10,
+          "eb": 3.2738039474315227e-09,
+          "lowest": 0.42109231512803325,
+          "dim": 30
+        },
+        {
+          "m": 2,
+          "es": 3.1724418074782154e-11,
+          "eb": 2.3016734081872433e-10,
+          "lowest": 2.6911514209964422,
+          "dim": 10
+        }
+      ],
+      "constant": -0.4503728499519388
+    },
+    "numerical_independent": null,
+    "method": "extended_cc-pvtz.dat_10_1.8"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvdz",
+    "source_sha": "3f691a8895cbf0c202602c26e8350fd3cad69f85",
+    "prior": "-769957/1000000",
+    "lower_per_atom": "-153709/200000",
+    "lower_total": "-153709/20000",
+    "primary": {
+      "N": 10,
+      "R": "9/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.7685442070835317,
+      "checks": [
+        {
+          "m": 0,
+          "es": 1.9045165198813513e-05,
+          "eb": 0.0004978624925681925,
+          "lowest": -0.45021447833401196,
+          "dim": 30
+        },
+        {
+          "m": 1,
+          "es": 9.423658261976985e-09,
+          "eb": 3.284947926396924e-07,
+          "lowest": 0.8766014046032456,
+          "dim": 10
+        }
+      ],
+      "constant": -0.45037285181591435
+    },
+    "alternate": {
+      "N": 10,
+      "R": "9/5",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.7680406717238775,
+      "checks": [
+        {
+          "m": 0,
+          "es": 1.1487709985271972e-07,
+          "eb": 3.524910496845597e-07,
+          "lowest": -0.4502144781147934,
+          "dim": 30
+        },
+        {
+          "m": 1,
+          "es": 5.1371277942619367e-11,
+          "eb": 2.513513963446862e-10,
+          "lowest": 0.8766014048173331,
+          "dim": 10
+        }
+      ],
+      "constant": -0.4503728499519388
+    },
+    "numerical_independent": null,
+    "method": "contracted_cc-pvdz.dat_10_1.8"
+  },
+  {
+    "id": "Hchain/chain_10_O_R1_ccpvdz",
+    "source_sha": "0d471d7596b5aa72ed2b27177caefb65738317fc",
+    "prior": "-166157/100000",
+    "lower_per_atom": "-756873/1000000",
+    "lower_total": "-756873/100000",
+    "primary": null,
+    "alternate": {
+      "N": 10,
+      "R": "1",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.7568725593222686,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.0010036031474477062,
+          "eb": 0.004193429017083771,
+          "lowest": -1.1789282221175466,
+          "dim": 30
+        },
+        {
+          "m": 1,
+          "es": 1.1310127950905742e-09,
+          "eb": 7.878632734504116e-09,
+          "lowest": 0.43919753308475246,
+          "dim": 10
+        }
+      ],
+      "constant": 0.004084244376518078
+    },
+    "numerical_independent": -0.7519154316992397,
+    "method": "contracted_cc-pvdz.dat_10_1"
+  }
+]
