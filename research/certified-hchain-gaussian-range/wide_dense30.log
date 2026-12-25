@@ -1,0 +1,8 @@
+FAIL 0 1/2 4/5 (90, np.longdouble('1.106039593750024574'), np.longdouble('6.7465093284620796478'))
+FAIL 0 1/2 9/10 (90, np.longdouble('1.1238676799934589175'), np.longdouble('6.5123012761398483186'))
+FAIL 0 1/2 1 (90, np.longdouble('1.1524791055911477604'), np.longdouble('6.3456776348137903855'))
+FAIL 0 1/2 11/10 (90, np.longdouble('1.112353163037280152'), np.longdouble('6.9257372025098601622'))
+FAIL 0 1/2 6/5 (90, np.longdouble('1.174483055329036672'), np.longdouble('8.835374420236136594'))
+block 0 dim 150 kcache CacheInfo(hits=10585, misses=740, maxsize=None, currsize=740)
+block 1 dim 30 kcache CacheInfo(hits=11020, misses=770, maxsize=None, currsize=770)
+{'N': 30, 'R': '1', 'basis': 'cc-pvdz.dat', 'mu': '0', 'lambda_attraction': '0', 'q': '1', 'gaussian_ref_factor': '1', 'primitive_relaxation': False, 'contracted_spherical': True, 'lower': -8.107878858687675, 'checks': [{'m': 0, 'es': 0.8867829331449343, 'eb': 7.539559207485703, 'low_es': 2.1991725170304105e-05, 'low_eb': 0.00018680730761764066, 'lowest': -7.004198620289644, 'dim': 90}, {'m': 1, 'es': 2.8915165558231744e-12, 'eb': 2.8710010775858443e-11, 'low_es': 2.37411498093455e-13, 'low_eb': 2.3460070867325464e-12, 'lowest': -5.255596382567717, 'dim': 30}], 'constant': 2.994987130920391}

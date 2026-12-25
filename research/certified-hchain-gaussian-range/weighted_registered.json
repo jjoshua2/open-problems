@@ -1,0 +1,169 @@
+[
+  {
+    "id": "Hchain/chain_30_O_R1_ccpvdz",
+    "source_sha": "2e9d0782c2adfd393eb481f8a9703a2734927d73",
+    "lower_per_atom": "-6029/8000",
+    "lower_total": "-18087/800",
+    "primary": {
+      "N": 30,
+      "R": "1",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.7536242336377887,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.8155999683644487,
+          "eb": 6.138195461878249,
+          "low_es": 5.455883246633957e-06,
+          "low_eb": 5.1838765478894546e-05,
+          "lowest": -1.2251107211328671,
+          "dim": 90,
+          "weighted": true
+        },
+        {
+          "m": 1,
+          "es": 3.7188764786292944e-07,
+          "eb": 2.753702377522374e-06,
+          "low_es": 3.019651653004536e-14,
+          "low_eb": 2.1231567744587722e-13,
+          "lowest": 0.3935994542797671,
+          "dim": 30,
+          "weighted": true
+        }
+      ],
+      "constant": 0.061182543197588604
+    },
+    "earlier": {
+      "N": 30,
+      "R": "1",
+      "basis": "cc-pvdz.dat",
+      "mu": "5/8",
+      "lambda_attraction": "1/2",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.8410363518785648,
+      "checks": [
+        {
+          "m": 0,
+          "es": 0.5749288663648939,
+          "eb": 3.166514875960888,
+          "low_es": 0.01910847005321471,
+          "low_eb": 0.10511339650138869,
+          "lowest": -1.2251107211328671,
+          "dim": 90,
+          "weighted": true
+        },
+        {
+          "m": 1,
+          "es": 2.7338661136824746e-12,
+          "eb": 5.058612681952426e-11,
+          "low_es": 1.9576441347193847e-13,
+          "low_eb": 5.835781521244429e-13,
+          "lowest": 0.3935994542797671,
+          "dim": 30,
+          "weighted": true
+        }
+      ],
+      "constant": 0.061182543197588604
+    },
+    "independent_numeric": -0.753595486325192
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.8_ccpvtz",
+    "source_sha": "bf1273a40c3848a679362e81a764f38aeb4a591e",
+    "lower_per_atom": "-170419/250000",
+    "lower_total": "-511257/25000",
+    "primary": {
+      "N": 30,
+      "R": "14/5",
+      "basis": "cc-pvtz.dat",
+      "mu": "5/12",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.6816750689430804,
+      "checks": [
+        {
+          "m": 0,
+          "es": 8.414831714986141e-06,
+          "eb": 0.18025094503343356,
+          "low_es": 3.73671132511302e-07,
+          "low_eb": 0.0012767471201922023,
+          "lowest": -0.4310066850568631,
+          "dim": 180
+        },
+        {
+          "m": 1,
+          "es": 9.498637451635283e-08,
+          "eb": 4.977951523951529e-05,
+          "low_es": 4.331354709943248e-08,
+          "low_eb": 2.2413203411685265e-06,
+          "lowest": 0.3427590433119914,
+          "dim": 90
+        },
+        {
+          "m": 2,
+          "es": 1.1224051316870135e-08,
+          "eb": 4.4702361965480977e-07,
+          "low_es": 1.0513091676438118e-08,
+          "low_eb": 4.15281512899093e-07,
+          "lowest": 2.9305914430786153,
+          "dim": 30
+        }
+      ],
+      "constant": -0.3033660732409261
+    },
+    "alternate": {
+      "N": 30,
+      "R": "14/5",
+      "basis": "cc-pvtz.dat",
+      "mu": "5/12",
+      "lambda_attraction": "1/3",
+      "q": "1",
+      "gaussian_ref_factor": "5/4",
+      "primitive_relaxation": false,
+      "contracted_spherical": true,
+      "lower": -0.6806007370932665,
+      "checks": [
+        {
+          "m": 0,
+          "es": 6.918943513210964e-08,
+          "eb": 1.4390060017371223e-07,
+          "low_es": 3.1473648711611773e-09,
+          "low_eb": 6.8782100496926184e-09,
+          "lowest": -0.43100652489384117,
+          "dim": 180
+        },
+        {
+          "m": 1,
+          "es": 5.939059651671533e-10,
+          "eb": 2.256730793607557e-09,
+          "low_es": 2.7834225201062873e-10,
+          "low_eb": 8.334229703239305e-10,
+          "lowest": 0.3427590448577385,
+          "dim": 90
+        },
+        {
+          "m": 2,
+          "es": 6.203837509943336e-11,
+          "eb": 4.012704260804385e-10,
+          "low_es": 5.812298719520636e-11,
+          "low_eb": 3.7484749464809267e-10,
+          "lowest": 2.930591444694081,
+          "dim": 30
+        }
+      ],
+      "constant": -0.30336607126686366
+    }
+  }
+]

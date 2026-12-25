@@ -1,0 +1,25 @@
+{
+  "rx": "12/5",
+  "ry": "12/5",
+  "a": "3/2",
+  "beta": "1/2",
+  "kind": "ball",
+  "refine": 4,
+  "threshold_gap": 0.035,
+  "boxes": 181668,
+  "retained": 33,
+  "dummy_index": 32,
+  "Qmax": 0.5811567542185467,
+  "discrete_per_atom": -0.580685,
+  "unretained_floor": -1.3794660875518807,
+  "lower": -1.378995,
+  "lower_rational": "-275799/200000",
+  "integer_min": -2322740,
+  "witness": [
+    0,
+    3,
+    5,
+    6,
+    112
+  ]
+}
