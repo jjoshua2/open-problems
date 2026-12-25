@@ -1,0 +1,524 @@
+[
+  {
+    "id": "HEG3D/bcc_216_P_108_108_100",
+    "path": "data/HEG3D/bcc_216_P_108_108_100.json",
+    "pin": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "live": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "N": 216,
+    "params": {
+      "N_up": 108,
+      "N_dn": 108,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.6594848,
+    "geometry_note": "SM Table X, N = 216, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 320; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_125",
+    "path": "data/HEG3D/bcc_216_P_108_108_125.json",
+    "pin": "3143dea20ecc832aa6d16845d0c942ab4881fd03",
+    "live": "3143dea20ecc832aa6d16845d0c942ab4881fd03",
+    "N": 216,
+    "params": {
+      "N_up": 108,
+      "N_dn": 108,
+      "rs": 125,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.34990496,
+    "geometry_note": "SM Table X, N = 216, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 320; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_80",
+    "path": "data/HEG3D/bcc_216_P_108_108_80.json",
+    "pin": "816a244776a75886f62fc76f37dcf39c1b29985e",
+    "live": "816a244776a75886f62fc76f37dcf39c1b29985e",
+    "N": 216,
+    "params": {
+      "N_up": 108,
+      "N_dn": 108,
+      "rs": 80,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -2.0368584,
+    "geometry_note": "SM Table X, N = 216, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 320; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_90",
+    "path": "data/HEG3D/bcc_216_P_108_108_90.json",
+    "pin": "66bbb27578928b6efafc5f3209c1789c4080ceef",
+    "live": "66bbb27578928b6efafc5f3209c1789c4080ceef",
+    "N": 216,
+    "params": {
+      "N_up": 108,
+      "N_dn": 108,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.8286128,
+    "geometry_note": "SM Table X, N = 216, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 320; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_100",
+    "path": "data/HEG3D/bcc_216_P_216_0_100.json",
+    "pin": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "live": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "N": 216,
+    "params": {
+      "N_up": 216,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.6592256,
+    "geometry_note": "SM Table IX, N = 216, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 297; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_125",
+    "path": "data/HEG3D/bcc_216_P_216_0_125.json",
+    "pin": "67d67cf41dc7f1b93b6f3e10266d049bea9a6e13",
+    "live": "67d67cf41dc7f1b93b6f3e10266d049bea9a6e13",
+    "N": 216,
+    "params": {
+      "N_up": 216,
+      "N_dn": 0,
+      "rs": 125,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.34993088,
+    "geometry_note": "SM Table IX, N = 216, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 297; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_80",
+    "path": "data/HEG3D/bcc_216_P_216_0_80.json",
+    "pin": "23d0c44aa1f477090011a1acbbe044846d0aa144",
+    "live": "23d0c44aa1f477090011a1acbbe044846d0aa144",
+    "N": 216,
+    "params": {
+      "N_up": 216,
+      "N_dn": 0,
+      "rs": 80,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -2.0363832,
+    "geometry_note": "SM Table IX, N = 216, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 297; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_90",
+    "path": "data/HEG3D/bcc_216_P_216_0_90.json",
+    "pin": "e044a06fefc8c31400dc4ff997b35d65a0612393",
+    "live": "e044a06fefc8c31400dc4ff997b35d65a0612393",
+    "N": 216,
+    "params": {
+      "N_up": 216,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.8283536,
+    "geometry_note": "SM Table IX, N = 216, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 297; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_10",
+    "path": "data/HEG3D/bcc_27_P_27_0_10.json",
+    "pin": "457c21bf746286b50476399e64c1625df17103aa",
+    "live": "457c21bf746286b50476399e64c1625df17103aa",
+    "N": 27,
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -1.3590423,
+    "geometry_note": "Table IV (SI), rs=10.0, column 'FermiNet'; sources/2202.05183.txt line 710; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "path": "data/HEG3D/bcc_27_P_27_0_30.json",
+    "pin": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "live": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "N": 27,
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.609174,
+    "geometry_note": "Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_50",
+    "path": "data/HEG3D/bcc_27_P_27_0_50.json",
+    "pin": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    "live": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    "N": 27,
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.3912786,
+    "geometry_note": "Table IV (SI), rs=50.0, column 'FermiNet'; sources/2202.05183.txt line 712; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_70",
+    "path": "data/HEG3D/bcc_27_P_27_0_70.json",
+    "pin": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+    "live": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+    "N": 27,
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 70,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.2892186,
+    "geometry_note": "Table IV (SI), rs=70.0, column 'FermiNet'; sources/2202.05183.txt line 713; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_90",
+    "path": "data/HEG3D/bcc_27_P_27_0_90.json",
+    "pin": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "live": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "N": 27,
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.2298699,
+    "geometry_note": "Table IV (SI), rs=90.0, column 'FermiNet'; sources/2202.05183.txt line 714; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498)."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_100",
+    "path": "data/HEG3D/bcc_512_P_256_256_100.json",
+    "pin": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "live": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "N": 512,
+    "params": {
+      "N_up": 256,
+      "N_dn": 256,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -3.931648,
+    "geometry_note": "SM Table X, N = 512, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 326; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_125",
+    "path": "data/HEG3D/bcc_512_P_256_256_125.json",
+    "pin": "46491869fc1879b465c139357c3bdcbc39d81f77",
+    "live": "46491869fc1879b465c139357c3bdcbc39d81f77",
+    "N": 512,
+    "params": {
+      "N_up": 256,
+      "N_dn": 256,
+      "rs": 125,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -3.19821824,
+    "geometry_note": "SM Table X, N = 512, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 326; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_80",
+    "path": "data/HEG3D/bcc_512_P_256_256_80.json",
+    "pin": "c1c00d33be09a792bf7db51222f1ebdf790d3bde",
+    "live": "c1c00d33be09a792bf7db51222f1ebdf790d3bde",
+    "N": 512,
+    "params": {
+      "N_up": 256,
+      "N_dn": 256,
+      "rs": 80,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -4.8246784,
+    "geometry_note": "SM Table X, N = 512, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 326; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_90",
+    "path": "data/HEG3D/bcc_512_P_256_256_90.json",
+    "pin": "7c70359a3a3085cc6257dfba2146cca60d6816af",
+    "live": "7c70359a3a3085cc6257dfba2146cca60d6816af",
+    "N": 512,
+    "params": {
+      "N_up": 256,
+      "N_dn": 256,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -4.3320832,
+    "geometry_note": "SM Table X, N = 512, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 326; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_100",
+    "path": "data/HEG3D/bcc_512_P_512_0_100.json",
+    "pin": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "live": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "N": 512,
+    "params": {
+      "N_up": 512,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -3.931904,
+    "geometry_note": "SM Table IX, N = 512, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 303; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_125",
+    "path": "data/HEG3D/bcc_512_P_512_0_125.json",
+    "pin": "e7e8309f3e80fd1c2c29e2ba5874e15cd1e7dadc",
+    "live": "e7e8309f3e80fd1c2c29e2ba5874e15cd1e7dadc",
+    "N": 512,
+    "params": {
+      "N_up": 512,
+      "N_dn": 0,
+      "rs": 125,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -3.19828992,
+    "geometry_note": "SM Table IX, N = 512, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 303; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_80",
+    "path": "data/HEG3D/bcc_512_P_512_0_80.json",
+    "pin": "5221e07188aeae102289a62999474f398d35c592",
+    "live": "5221e07188aeae102289a62999474f398d35c592",
+    "N": 512,
+    "params": {
+      "N_up": 512,
+      "N_dn": 0,
+      "rs": 80,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -4.8243712,
+    "geometry_note": "SM Table IX, N = 512, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 303; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_90",
+    "path": "data/HEG3D/bcc_512_P_512_0_90.json",
+    "pin": "0fdd07b86d455d13ce4386d3149362a791f6f298",
+    "live": "0fdd07b86d455d13ce4386d3149362a791f6f298",
+    "N": 512,
+    "params": {
+      "N_up": 512,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -4.331776,
+    "geometry_note": "SM Table IX, N = 512, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 303; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_32_32_100",
+    "path": "data/HEG3D/bcc_64_P_32_32_100.json",
+    "pin": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "live": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "N": 64,
+    "params": {
+      "N_up": 32,
+      "N_dn": 32,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.4926336,
+    "geometry_note": "SM Table X, N = 64, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_32_32_125",
+    "path": "data/HEG3D/bcc_64_P_32_32_125.json",
+    "pin": "df9005bcfa4190f9905e96de996dfec082f84e60",
+    "live": "df9005bcfa4190f9905e96de996dfec082f84e60",
+    "N": 64,
+    "params": {
+      "N_up": 32,
+      "N_dn": 32,
+      "rs": 125,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.4006208,
+    "geometry_note": "SM Table X, N = 64, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_32_32_80",
+    "path": "data/HEG3D/bcc_64_P_32_32_80.json",
+    "pin": "5dc4906c02764106229853d5be1b2ea89fd1597c",
+    "live": "5dc4906c02764106229853d5be1b2ea89fd1597c",
+    "N": 64,
+    "params": {
+      "N_up": 32,
+      "N_dn": 32,
+      "rs": 80,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.6046976,
+    "geometry_note": "SM Table X, N = 64, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_32_32_90",
+    "path": "data/HEG3D/bcc_64_P_32_32_90.json",
+    "pin": "556712105e98eca9e5608a281f1103c2f00922a1",
+    "live": "556712105e98eca9e5608a281f1103c2f00922a1",
+    "N": 64,
+    "params": {
+      "N_up": 32,
+      "N_dn": 32,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.5428032,
+    "geometry_note": "SM Table X, N = 64, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_100",
+    "path": "data/HEG3D/bcc_64_P_64_0_100.json",
+    "pin": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "live": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "N": 64,
+    "params": {
+      "N_up": 64,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.49255616,
+    "geometry_note": "Table II, SJ, C=0.00011 [Eq. (7)], column VMC energy; sources/2201.08743.txt line 307; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | The text names the Ewald interaction ('the interaction ... is of Ewald form', txt line ~287, 'the use of the Ewald interaction rather than 1/r', line ~173) but never the Madelung term. The paper prints no Hartree-Fock energy, so no HF check is possible. Fig. 15 caption (txt line 711): 'The Madelung energy of the bcc lattice has been subtracted off' from the DMC energies, i.e. the energies as printed contain the Madelung term. Indirect check: ferromagnetic bcc crystal at rs=90, N=27 has E = -0.0084925 Ha/el. (Table I), close to the bcc Madelung lattice energy -0.89593/rs = -0.009955 plus the ze"
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_125",
+    "path": "data/HEG3D/bcc_64_P_64_0_125.json",
+    "pin": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+    "live": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+    "N": 64,
+    "params": {
+      "N_up": 64,
+      "N_dn": 0,
+      "rs": 125,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.4005888,
+    "geometry_note": "SM Table IX, N = 64, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_80",
+    "path": "data/HEG3D/bcc_64_P_64_0_80.json",
+    "pin": "7d17c7697575c590a1d972cfc8aa33e4e46ea913",
+    "live": "7d17c7697575c590a1d972cfc8aa33e4e46ea913",
+    "N": 64,
+    "params": {
+      "N_up": 64,
+      "N_dn": 0,
+      "rs": 80,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.6043776,
+    "geometry_note": "SM Table IX, N = 64, row E_VMC, column rs = 80; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_90",
+    "path": "data/HEG3D/bcc_64_P_64_0_90.json",
+    "pin": "3edec346ad85fdb437c9fe272f518644da3331b5",
+    "live": "3edec346ad85fdb437c9fe272f518644da3331b5",
+    "N": 64,
+    "params": {
+      "N_up": 64,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "bcc",
+    "boundary": "P",
+    "nominal": -0.54265536,
+    "geometry_note": "SM Table IX, N = 64, row E_VMC, column rs = 90; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N."
+  }
+]
