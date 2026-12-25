@@ -1,0 +1,27 @@
+system: "Pair amplitude to second order with lifted pairs (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG3D/sc_66_P_33_33_2"
+energy_per_site: -0.00347349
+sigma_per_site: 0.00000799
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/4e2ae9a3917157c4b53b8cf161c33a28665d1100/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_66_P_33_33_2"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/4e2ae9a3917157c4b53b8cf161c33a28665d1100/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_66_P_33_33_2/params.npz"
+  checkpoint_sha256: "f6150f81a3ed60382af0105336713bcd47c22af1090f4b8d075d61adb946dc89"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores"
+  gpu_hours: 0
+  cpu_core_hours: 1
+  notes: "Two runs of 65,536 samples each through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+paper: null
+date: "2026-12-25"
