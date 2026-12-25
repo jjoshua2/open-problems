@@ -32,9 +32,19 @@ def collect(model,variables,cell,*,seed,n_chains,n_burn,thin,block,min_samples,m
         if time.time()-ts>60: save(); ts=time.time()
     log(f'burn-in {n_burn} moves, step {step:.4g}, {time.time()-t0:.0f}s'); save()
     while nb*block*n_chains<min_samples:
-        prev=x.copy(); xs=[]; ls=[]
-        for j in range(block): la,_=mv(x,thin,step,seed*10**8+5*10**7+nb*block+j); xs.append(x.copy()); ls.append(la)
-        xs=np.stack(xs,1); ls=np.stack(ls,1); seq=np.concatenate([prev[:,None],xs],1); mo=np.any(seq[:,1:]!=seq[:,:-1],-1); qq=block//4; ser['m'].append(np.stack([mo[:,i:i+qq].mean(1) for i in range(0,block,qq)])); m=measure(xs.reshape(-1,N))
+        prev=x.copy(); xs=[]; ls=[]; E4=[]; pk=out+'.part.npz'; tp=time.time() # a block can take more than an hour in large cells: its walk and its energies are saved about every 5 minutes
+        if os.path.exists(pk):
+            z=np.load(pk)
+            if int(z['nb'])==nb: prev,xs,ls,E4=z['prev'],list(z['xs']),list(z['ls']),list(z['E4']); x=xs[-1].copy() if xs else prev.copy()
+        def part(): np.savez(out+'.tmp2.npz',nb=nb,prev=prev,xs=np.array(xs),ls=np.array(ls),E4=np.array(E4)); os.replace(out+'.tmp2.npz',pk)
+        for j in range(len(xs),block):
+            la,_=mv(x,thin,step,seed*10**8+5*10**7+nb*block+j); xs.append(x.copy()); ls.append(la)
+            if time.time()-tp>300: part(); tp=time.time()
+        xs=np.stack(xs,1); ls=np.stack(ls,1); seq=np.concatenate([prev[:,None],xs],1); mo=np.any(seq[:,1:]!=seq[:,:-1],-1); qq=block//4; ser['m'].append(np.stack([mo[:,i:i+qq].mean(1) for i in range(0,block,qq)])); Y=xs.reshape(-1,N); xl,ll=xs,ls; xs,ls=list(np.moveaxis(xl,1,0)),list(ll.T)
+        while len(E4)<len(Y):
+            E4+=list(measure(Y[len(E4):len(E4)+256]))
+            if time.time()-tp>300: part(); tp=time.time()
+        m=np.array(E4); xs,ls=xl,ll
         for k,v in (('e',m[:,0]),('tl',m[:,1]),('tg',m[:,2]),('l',ls)): ser[k].append(v.reshape(n_chains,block))
         ser['c'].append(xs[:,::max(1,block//4)]); r=np.random.default_rng([seed,nb]).choice(n_chains*block,64,replace=False); ser['q'].append(xs.reshape(-1,N)[r]); ser['ql'].append(ls.reshape(-1)[r]); nb+=1; save(); e=np.concatenate(ser['e'],1).mean(1)/n*1e6
         log(f'{nb*block*n_chains} E {e.mean():.1f} +- {e.std()/len(e)**.5:.1f}, last block {ser["e"][-1].mean()/n*1e6:.1f}, moved {mo.mean():.3f}, {time.time()-t0:.0f}s')
