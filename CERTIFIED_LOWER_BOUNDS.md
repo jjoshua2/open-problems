@@ -5989,3 +5989,15 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Molecule/C2-R2.34804_q0_s0_none | -125979968505047/12000000000000 Ha/e | -125979968505047/1000000000000 | MOLECULE-PROVEN-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
 | Molecule/N2-R2.07927_q0_s0_none | -186769892186579/14000000000000 Ha/e | -186769892186579/1000000000000 | MOLECULE-PROVEN-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
 | Molecule/O2-R2.28241_q0_s2_none | -3191820088241/200000000000 Ha/e | -3191820088241/12500000000 | MOLECULE-PROVEN-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
+
+## Retained electrostatic short-range defect and spin-colored pair floors (2026-12-25)
+
+[Proof, exact code, source, prior and audit](https://github.com/jjoshua2/open-problems/tree/2870f7e371bde0710ca9adb94c211685683f5555/research/certified-qdot-defect-hybrid). Archive SHA-256 3acee45b1d7d2d0df5f92a8f2e70fe33fefe90032b040821b073fdca8565423d, audit 08b62a42d01b2ea5bfc9b8a9f4599b9f6513eb056fddf18c70a89ed44cf7c257. Retain positive uniform-ball overlap defect dropped by original oblate comparison, reserve disjoint oscillator/kinetic fractions for exact spin-colored pair Barta floors. Explicit no double counting. All 15 radial sector certificates, 6400 piecewise exact Bernstein base cells plus tails independently replayed; five strict finite improvements, N9 omega3 gains .14589158 Ha. Smaller numerical gains and large-N failures excluded. No sampling or continuum truncation.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_7_O_4_3_w0.28 | 223862161/25000000 Ha | 223862161/25000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
+| QDot2D/harmonic_8_O_5_3_w0.25 | 1048117789/100000000 Ha | 1048117789/100000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
+| QDot2D/harmonic_8_O_5_3_w0.28 | 569699969/50000000 Ha | 569699969/50000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
+| QDot2D/harmonic_9_O_6_3_w0.28 | 28130703/2000000 Ha | 28130703/2000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
+| QDot2D/harmonic_9_O_6_3_w3 | 4463745529/50000000 Ha | 4463745529/50000000 | QD-RETAINED-DEFECT-HYBRID | ready, original stronger continuum floor; independent exact replay |
