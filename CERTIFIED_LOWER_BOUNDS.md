@@ -3190,3 +3190,117 @@ Tightens 24 rows. Gaps to the best known energies: 0.03 to 0.35%, before 0.31 to
 | TFIsing/square_441_O_3.2 | -3.3724446 | -1487.2480686 | TFIS-RPC, interior: line in h | ready |
 | TFIsing/square_441_O_3.5 | -3.6523421 | -1610.6828661 | TFIS-RPC, interior: 4 x 6 torus | ready |
 | TFIsing/square_441_O_4 | -4.1287272 | -1820.7686952 | TFIS-RPC, interior: 4 x 6 torus | ready |
+
+## FSOS-W — sums of squares with five-electron operators on three sites, 100 Hubbard cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
+
+Tightens 100 rows. Gaps to the best known energies: 1.6 to 27.4%, before 2 to 30%. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/059321f8f417e0e5b71fcb0f34fca92dbfd7114c/research/proved-bounds/fermions-wide), commit `059321f8f417e0e5b71fcb0f34fca92dbfd7114c`. Older rows stay valid.
+
+- **FSOS-W:** the method of the section FSOS (Gram matrices of local electron operators are positive for the ground state averaged over translations and spin rotations; a positive combination, plus the density with a chemical potential, plus <[H, X]> = 0 adds up to H minus the floor) with more operators: an electron leaves site h, dressed by electron-hole pairs at two other sites of a small triangle or line, with all five spin couplings. One certificate per (U, t2) holds for every density on every P or PA cell with sides of 5 sites or more.
+- **Credit:** the choice of these operators follows detochenko's certificate for the 8 x 8 cell (Left to Solve, contribution 346726, "Ground-state energy of the 8 x 8 Hubbard torus"). That certificate holds for one cell and one density; code, relaxation and certificates here are our own.
+- **Between certificates and open cells:** E0 at fixed electron numbers is concave in (U, t2) and does not decrease with U; negative U by the particle-hole map; ends of lines with the key FENT are entropy certificates of the section FENT, 1e-5 lowered (`lines.py`); an open cell inherits the floor of the torus with twice the open sides, because mirrored copies of its ground state with randomly turned spins are a trial state for it (as in section FENT).
+- **Replay:** `cd fermions-wide && python3 replay.py && python3 lines.py && python3 tilted.py`, 13 minutes on one core, 1.5 GB; they write `floors.csv`, `lines.csv` and `tilted.csv`.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean copy; the tables of products of electron operators agree with Wick's theorem in random states (3.6e-15). A separate agent attacked the proof (`fermions-wide/breaker/REPORT.md`): it multiplied all nine operator identities out in exact integers with its own program, proved positivity again at the momenta of every cell, compared both sides of the identity on determinants and on an exact interacting ground state, and recomputed the rows. Verdict: sound. Where Z(k) is slightly negative at a momentum of a cell, its floor pays for that; for cells that are not listed here this has to be evaluated first.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/rectangular-4x16_64_O_28_8 | -0.862557 t | -55.203648 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -0.862557 t | -82.805472 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -0.862557 t | -165.610944 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.780596 t | -187.34304 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -0.803354 t | -192.80496 | FSOS-W `mid_U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.769216 t | -184.61184 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.791975 t | -190.074 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -0.937567 t | -270.019296 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -0.862557 t | -248.416416 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.779626 t | -224.532288 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -0.801416 t | -230.807808 | FSOS-W `mid_U12_tm05_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.768732 t | -221.394816 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.790521 t | -227.670048 | FSOS-W `mid_U12_tm05_n0875` + FENT `U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.749497 t | -215.855136 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.7712 t | -222.1056 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.738645 t | -212.72976 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.760349 t | -218.980512 | FSOS-W `mid_U12_tp025_n0875` + FENT `U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.782052 t | -225.230976 | FSOS-W `mid_U12_tp025_n0875` | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -0.787547 t | -226.813536 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -0.862557 t | -331.221888 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.852141 t | -68.17128 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.852141 t | -81.805536 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x16_128_O_56_8 | -0.862557 t | -110.407296 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/rectangular-8x16_128_O_60_8 | -0.750042 t | -96.005376 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.862557 t | -110.407296 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.852141 t | -109.074048 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.853749 t | -122.939856 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.852141 t | -136.34256 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.862557 t | -165.610944 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.852141 t | -163.611072 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.862557 t | -220.814592 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.852228 t | -218.170368 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.787547 t | -302.418048 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-10x16_160_O_70_8 | -0.862557 t | -138.00912 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.852141 t | -136.34256 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-12x16_192_O_84_8 | -0.862557 t | -165.610944 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.862557 t | -165.610944 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.852141 t | -163.611072 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.862557 t | -193.212768 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.862557 t | -441.629184 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.852228 t | -436.340736 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_16_O_7_8 | -0.862557 t | -13.800912 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/square_36_O_16_8 | -0.837554 t | -30.151944 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/square_36_PA_18_6 | -0.727498 t | -26.189928 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_50_P_21_8 | -0.925565 t | -46.27825 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_64_O_31_8 | -0.677997 t | -43.391808 | FSOS-W `mid_U8_n1`, open cell | ready |
+| Hubbard/square_64_PA_32_6 | -0.727498 t | -46.559872 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_64_PA_32_8 | -0.575783 t | -36.850112 | FSOS-W `mid_U8_n1` | ready |
+| Hubbard/square_64_P_22_4 | -1.363411 t | -87.258304 | FSOS-W `mid_U4_n0875` | ready |
+| Hubbard/square_64_P_25_4 | -1.261935 t | -80.76384 | FSOS-W `mid_U4_n0875` | ready |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -0.852141 t | -54.537024 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_100_PA_50_6 | -0.727498 t | -72.7498 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_100_PA_50_8 | -0.575783 t | -57.5783 | FSOS-W `mid_U8_n1` | ready |
+| Hubbard/square_144_PA_72_6 | -0.727498 t | -104.759712 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_144_P_58_4 | -1.235626 t | -177.930144 | FSOS-W `mid_U4_n0875` | ready |
+| Hubbard/square_144_P_60_2 | -1.402486 t | -201.957984 | FSOS-W `mid_U4_n0875` + `free` | ready |
+| Hubbard/square_144_P_60_4 | -1.205559 t | -173.600496 | FSOS-W `mid_U4_n0875` | ready |
+| Hubbard/square_144_P_60_6 | -1.071563 t | -154.305072 | FSOS-W `mid_U4_n0875` + `mid_U8_n0875` | ready |
+| Hubbard/square_144_P_60_10 | -0.873128 t | -125.730432 | FSOS-W `mid_U10_n0875` | ready |
+| Hubbard/square_144_P_63_-8 | -4.079604 t | -587.462976 | FSOS-W `mid_U8_n1`, particle-hole map | ready |
+| Hubbard/square_144_P_63_8 | -0.862557 t | -124.208208 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.852141 t | -122.708304 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_196_PA_98_6 | -0.727498 t | -142.589608 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_196_PA_98_8 | -0.575783 t | -112.853468 | FSOS-W `mid_U8_n1` | ready |
+| Hubbard/square_196_P_98_6 | -0.727498 t | -142.589608 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_196_P_98_8 | -0.575783 t | -112.853468 | FSOS-W `mid_U8_n1` | ready |
+| Hubbard/square_256_O_112_8 | -0.862557 t | -220.814592 | FSOS-W `mid_U8_n0875`, open cell | ready |
+| Hubbard/square_256_O_112_8_t12_-0.2 | -0.852228 t | -218.170368 | FSOS-W `mid_U8_tm02_n0875`, open cell | ready |
+| Hubbard/square_256_PA_107_8 | -0.932879 t | -238.817024 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_PA_128_6 | -0.727498 t | -186.239488 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_256_PA_128_8 | -0.575783 t | -147.400448 | FSOS-W `mid_U8_n1` | ready |
+| Hubbard/square_256_P_106_8 | -0.946943 t | -242.417408 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_108_8 | -0.918815 t | -235.21664 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_109_8 | -0.90475 t | -231.616 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_110_8 | -0.890686 t | -228.015616 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_111_8 | -0.876622 t | -224.415232 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_112_-8 | -4.082792 t | -1045.194752 | FSOS-W `mid_U8_n1`, particle-hole map | ready |
+| Hubbard/square_256_P_112_4 | -1.160459 t | -297.077504 | FSOS-W `mid_U4_n0875` | ready |
+| Hubbard/square_256_P_112_6 | -1.011508 t | -258.946048 | FSOS-W `mid_U4_n0875` + `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_112_8 | -0.862557 t | -220.814592 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.857349 t | -219.481344 | FSOS-W `mid_U8_n0875` + `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.852141 t | -218.148096 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -0.859693 t | -220.081408 | FSOS-W `mid_U8_tm03_n0875` | ready |
+| Hubbard/square_256_P_113_8 | -0.848493 t | -217.214208 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_114_6 | -0.988882 t | -253.153792 | FSOS-W `mid_U8_n0875` + FSOS `U4_n0875` | ready |
+| Hubbard/square_256_P_114_8 | -0.834429 t | -213.613824 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_115_8 | -0.820364 t | -210.013184 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_116_8 | -0.8063 t | -206.4128 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_117_8 | -0.792235 t | -202.81216 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_118_8 | -0.778171 t | -199.211776 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_120_8 | -0.750042 t | -192.010752 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_128_-8 | -4.582792 t | -1173.194752 | FSOS-W `mid_U8_n1`, particle-hole map | ready |
+| Hubbard/square_256_P_128_6 | -0.727498 t | -186.239488 | FSOS-W `mid_U6_n1` | ready |
+| Hubbard/square_288_P_120_2 | -1.403176 t | -404.114688 | FSOS-W `mid_U4_n0875` + `free` | ready |
+| Hubbard/square_288_P_120_4 | -1.205559 t | -347.200992 | FSOS-W `mid_U4_n0875` | ready |
+| Hubbard/square_288_P_120_6 | -1.071563 t | -308.610144 | FSOS-W `mid_U4_n0875` + `mid_U8_n0875` | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.852141 t | -340.8564 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.852141 t | -490.833216 | FSOS-W `mid_U8_tm02_n0875` | ready |
+| Hubbard/square_1024_P_448_8 | -0.862557 t | -883.258368 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.852228 t | -872.681472 | FSOS-W `mid_U8_tm02_n0875` | ready |
