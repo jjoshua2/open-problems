@@ -71,5 +71,21 @@
   },
   "title": "J1J2/square_100_O_0.8: spin-symmetric DMRG, up to 920 multiplets",
   "body": "**Instance:** J1J2/square_100_O_0.8\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 920 spin multiplets per bond gives -0.5179382415 per site (S.S). The best listed value is -0.5171461910 (DMRG, Marvin He), so this is 7.92e-4 lower. Our own `mps-score` (v1.14.3, seed 1) contracts the file to the stated energy and qualifies it. The status is `warn` because the sampling cross-check is skipped at this size.\n\nIt replaces the state this entry opened with (-0.5178370805), 1.0e-4 higher.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n- [x] It replaces our own earlier state for this instance, on the same pull request.\n"
+ },
+ "10x10-0.4": {
+  "packed": "s10_0.4",
+  "asset": "J1J2-square_100_O_0.4-sized.h5",
+  "sha256": "494f7341142b1f865b68edbcc371d568b64bbb496c702d237701cbe6215b6db2",
+  "branches": [
+   "submit-j1j2-100-O-0.4-su2-dmrg"
+  ],
+  "metadata": "submissions/J1J2/square_100_O_0.4/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
+  "files": {
+   "submissions/J1J2/square_100_O_0.4/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml": "updates/10_0.4/metadata.yaml",
+   "submissions/J1J2/square_100_O_0.4/2026-12-24_jjoshua2_su2-dmrg/README.md": "updates/10_0.4/README.md",
+   "submissions/J1J2/square_100_O_0.4/2026-12-24_jjoshua2_su2-dmrg/log.txt": "updates/10_0.4/log.txt"
+  },
+  "title": "J1J2/square_100_O_0.4: spin-symmetric DMRG, up to 968 multiplets",
+  "body": "**Instance:** J1J2/square_100_O_0.4\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 968 spin multiplets per bond gives -0.5095049954 per site (S.S). The best listed value is -0.5093175000 (VMC, neural or tensor network, Chen et al. 2023), so this is 1.87e-4 lower. Our own `mps-score` (v1.14.3, seed 1) contracts the file to the stated energy and qualifies it. The status is `warn` because the sampling cross-check is skipped at this size.\n\nIt replaces the state this entry opened with (-0.5094504639), 5.5e-5 higher.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n- [x] It replaces our own earlier state for this instance, on the same pull request.\n"
  }
 }
