@@ -18,12 +18,13 @@ branch: claude/project-thread-y4dqlj (fork PR 29)
 - SOS-W: 63 square J1-J2 cells with more four-spin operators (commit `0a36ea40`), and 49 plain square cells, periodic and open, from a better 10x10 certificate (commit `920ef8f6`).
 - ENT16 and TRI19 for 8 more triangular cells (commit `6b23308f`), certificates by the thread on the triangular magnet.
 - FENT: 119 Hubbard and t-J cells by the entropy condition for electrons, 36 of them without a floor before (commit `8bd14a42`).
+- SOS-W, improved: 31 square J1-J2 cells from seven certificates with more search steps (commit `5d2ef5c7`).
 
 **Still open:**
 
 - Hubbard with five-fermion operators on three sites (`research/proved-bounds/fermions-wide`, 96 cells): certificates are ready, a separate agent is trying to break them, not registered;
 - transverse-field Ising squares (`research/proved-bounds/ising`, 24 cells): the same;
-- more steps of the last search stage for the other 8x8 and 10x10 certificates;
+- more steps of the last search stage for the 8x8 certificates at J2 = 0.1, 0.2, 0.3, 0.48, 0.52, 0.55, 0.7 and the 10x10 ones at 0.5, 0.55, 0.6;
 - the timed-trial cells stay out, also where a floor exists already.
 
 **Success:** a floor above the one in `CERTIFIED_LOWER_BOUNDS.md`, with positivity and coefficient matching checked independently of the solver.

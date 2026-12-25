@@ -11,13 +11,13 @@ system: square J1-J2 magnets (periodic 8x8 to 20x20, open 6x6 to 128x128), kagom
 outcome: helped
 evidence: research only
 branch: claude/project-thread-y4dqlj
-commit: 71c4e088ae9098a3279fbeccf7490218e21f327b
+commit: 99c5aee29f4da5e283bac6d820aa76168b932307
 pr: jjoshua2/open-problems#29
 ---
 
 **What I tried:** Proving ground-state energy floors that come close to the best energies, on CPUs and without sampling. Two methods carry most of it. (1) Sums of squares: <O'O> >= 0 and <O'(H - E0)O> >= 0 for many operators O, plus <[H, A]> = 0, added up to H minus a number. (2) An entropy condition on one cluster, S(cA) - S(A) >= 0, from the thread on the triangular magnet, here also for electrons (Hubbard and t-J, one certificate for all densities). New steps on top: four-spin operators on every connected group of four sites, a reduction of the solver's variables, operators of limited range (one certificate for all sizes and, for electrons, for all densities), a mirror argument that splits open squares into corners, edges and interior and carries floors of small periodic squares to larger ones (J2 <= J1/2), and boson operators without a cut in the occupation.
 
-**Result:** 516 rows registered (commits `fb516970`, `1bcc6928`, `01024342`, `0a36ea40`, `920ef8f6`, `6b23308f`, `8bd14a42`). The best registered floor of 327 cells now comes from these methods here, and of 30 more from the entropy certificates of the triangular thread. 44 of the cells of the last two batches had no floor before. Every number was proved again from a clean copy. Separate agents tried to break each kind of proof with their own programs before anything was registered: all sound, one row of a draft table was wrong in the ninth digit and was not used.
+**Result:** 547 rows registered (commits `fb516970`, `1bcc6928`, `01024342`, `0a36ea40`, `920ef8f6`, `6b23308f`, `8bd14a42`, `5d2ef5c7`). The best registered floor of 327 cells now comes from these methods here, and of 30 more from the entropy certificates of the triangular thread. 44 cells in `6b23308f` and `8bd14a42` had no floor before. Every number was proved again from a clean copy. Separate agents tried to break each kind of proof with their own programs before anything was registered: all sound, one row of a draft table was wrong in the ninth digit and was not used.
 
 | system | cells with a known energy | gap before | gap now | keys |
 |---|---:|---|---|---|
@@ -36,7 +36,7 @@ pr: jjoshua2/open-problems#29
 | triangular: 768 to 1728 sites, open rhombi, a cylinder at J2 = 0.12 | 8 | no floor | 3.1%, 10 to 10.6%, 5.6% | ENT16, TRI19 |
 | Bose-Hubbard | 8 | 13 to 61% | 0.5 to 4.5% | BSOS |
 
-"Before" is the registry on 24 December, 21:24 UTC; "now" is the registry after commit `8bd14a42`; cells without a floor before count only under "now". The best energies come from sampling or from other calculations and are not proved.
+"Before" is the registry on 24 December, 21:24 UTC; "now" is the registry after commit `5d2ef5c7`; cells without a floor before count only under "now". The best energies come from sampling or from other calculations and are not proved.
 
 For the plain square (J2 = 0) the 10x10 certificate proves -0.6750228 per site. The mirror argument makes this a floor for every larger even square and the infinite lattice, where the best one was -0.6757537 (Left to Solve #277352, one certificate for all sizes).
 
@@ -55,13 +55,13 @@ For the plain square (J2 = 0) the 10x10 certificate proves -0.6750228 per site. 
 
 - **Entropy condition for electrons at weak coupling:** at U = 4 six sites give -1.278 against -1.161 from sums of squares; at U = 8 it takes all eight sites to beat them (-0.874 against -0.891), six give -0.939. Large negative t' is worse for every cluster (U = 12, t' = -0.5: -0.908 with six sites against -0.840).
 - **Starting the entropy search from another coupling** needed as many steps as a cold start.
-- **10x10 at J2 = 0.7:** the search stopped with too large a leftover, -0.5364 against the registered -0.5323.
+- **10x10 at J2 = 0.7:** the first search stopped with too large a leftover, -0.5364 against the registered -0.5323; 800 more steps gave -0.53207, a gain of only 2e-4 over the older set of operators.
 
-**What mattered more than expected:** the last stage of the search, which switches between matching the energy exactly and making the matrices positive. 550 more steps of it (seven minutes) moved the plain 10x10 floor from -0.6760849 to -0.6750228.
+**What mattered more than expected:** the last stage of the search, which switches between matching the energy exactly and making the matrices positive. 550 more steps of it (seven minutes) moved the plain 10x10 floor from -0.6760849 to -0.6750228. For six other certificates 400 to 600 more steps gave 1e-4 to 3e-4 each (commit `5d2ef5c7`).
 
 **Prepared, not registered:** `ising/` (24 transverse-field Ising squares, 0.03 to 0.35% below the best energies, 0.31 to 1.24% before) and `fermions-wide/` (Hubbard with five-electron operators, 96 cells better than now, about 14% at U = 8, n = 7/8). Separate agents are trying to break both.
 
-**Checks that failed or were skipped:** The first list of floors for 10x10 at J2 = 1/2 and 3/5 was read off the search; the clean replay proved 2e-7 and 2e-5 less, and only replayed values are registered. No other check failed. The proofs use double precision with every rounding error bounded, not exact arithmetic. The search programs are not trusted and were not checked. The independent program checked the SOS-W certificates on 8x8 for J2 = 0, 1/2 and 13/20 and on 10x10 for J2 = 0 and 1/2, not all of them. The 16-site kagome certificate was evaluated with its author's program only; its cells were checked with separate geometry code. For the electrons, the referee evaluated all 13 certificates with an own program; the number of steps for the matrix L was raised afterwards for six of them, on its advice, and these new values (at most 5e-4 better) come from our program alone. L is not stored, so the last digits depend on the processor (2e-6 seen); the registered numbers are 1e-5 lower than the proved ones. That the triangular certificates cover the eight new triangular cells was checked with our own integer code only.
+**Checks that failed or were skipped:** The first list of floors for 10x10 at J2 = 1/2 and 3/5 was read off the search; the clean replay proved 2e-7 and 2e-5 less, and only replayed values are registered. No other check failed. The proofs use double precision with every rounding error bounded, not exact arithmetic. The search programs are not trusted and were not checked. The independent program checked SOS-W certificates on 8x8 for J2 = 0, 1/2 (also the improved one) and 13/20 (the first one) and on 10x10 for J2 = 0, 2/5 and 1/2, not all of them. The 16-site kagome certificate was evaluated with its author's program only; its cells were checked with separate geometry code. For the electrons, the referee evaluated all 13 certificates with an own program; the number of steps for the matrix L was raised afterwards for six of them, on its advice, and these new values (at most 5e-4 better) come from our program alone. L is not stored, so the last digits depend on the processor (2e-6 seen); the registered numbers are 1e-5 lower than the proved ones. That the triangular certificates cover the eight new triangular cells was checked with our own integer code only.
 
 **Why it worked or failed, if known:** What limits these methods is how many operators see several sites at once. Four-spin operators on connected groups closed a fifth to a quarter of the gap on the square magnet; everything that only repeats known moments (more equations, symmetry, total spin, mirrors) closed nothing. On lattices where a cluster of 16 sites already holds most of the correlations, one entropy condition beats thousands of squares.
 
