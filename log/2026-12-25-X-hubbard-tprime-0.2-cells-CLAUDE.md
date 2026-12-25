@@ -37,10 +37,10 @@ A longer verifier run of 8x12 with another seed stood at -0.747312(126) after 16
 - The gain follows from the overlap of the state with its moved copies: 0.24 for one site and 0.06 for two on 8x12. The overlap falls with the length of the stripes, so long cells should gain less.
 - A response that reaches second neighbours gives no more than one that stops at first neighbours.
 
-**What failed:** Nothing outright. 8x18, 8x20, 10x16 and 12x16 were not reached; carried starting states are saved (`/mnt/project-files/hubbard-coupling/tprime-0.2/`, `hubbard-wide/response/c8x18*`, `c8x20*`).
+**What failed:** 8x18 is not below the listed -0.7421 yet: trained -0.7389(1) after 40 steps, -0.7413(2) with the first fit of the response, about -0.7418(3) expected after the second (held-out gain 0.0005(2), not sampled). Averaging was not tried there. State `p18_f2.npz`. 8x20, 10x16 and 12x16 were not reached; carried starting states are saved (`/mnt/project-files/hubbard-coupling/tprime-0.2/`, `hubbard-wide/response/c8x18*`, `c8x20*`).
 
 **Traps:** Training steps are cheap here, the verifier is not: the averaged state costs four evaluations per amplitude, 1.5 hours for 8,192 samples on 8x12 and 1.6 hours for 16,384 on 8x10 with 4 cores. For 144 sites and more expect over 4 hours for 16,384 samples; use the plain state there if it is low enough.
 
-**Worth retrying under other conditions?** The averaged state on 8x18 and 8x20, where the plain state is expected near the listed value.
+**Worth retrying under other conditions?** Averaging `p18_f2.npz` over the four stripe positions and refitting (`ty:1:4`). If that adds half of the 0.0010 seen on 8x12, 8x18 lands at about -0.7423, a near tie that needs more training of the response and the backflow together.
 
 **Does it replace anything?** No.
