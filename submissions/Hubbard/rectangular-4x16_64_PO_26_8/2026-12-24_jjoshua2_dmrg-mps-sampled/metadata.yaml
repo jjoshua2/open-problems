@@ -1,0 +1,27 @@
+system: "DMRG matrix product state, sampled (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "Hubbard/rectangular-4x16_64_PO_26_8"
+energy_per_site: -0.8533682435
+sigma_per_site: 0.0000199819
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "hub_mps2.py:build_model"
+  build: null
+  kernel: "hub_mps2.py:make_kernel"
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/a39c3d9a69cea2c32d5089a21794486c8337b6b2/hubbard-cylinder-mps"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hubbard-cylinder-mps/h26_D2000_2.msgpack"
+  checkpoint_sha256: "45f784436727922713c55d9ded7502938491f4ac4691fefac2681be838b6c7a5"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core x86 cloud machine, 16 GB, no GPU"
+  gpu_hours: null
+  cpu_core_hours: 4
+  notes: "DMRG only, without the verifier runs."
+paper: null
+date: "2026-12-24"
