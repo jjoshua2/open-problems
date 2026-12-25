@@ -3785,3 +3785,15 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_30_O_R2_sto6g | -0.5422313 Ha | -16.266939 | PQGT | ready |
 | Hchain/chain_30_O_R3.2_sto6g | -0.4943715 Ha | -14.831145 | PQGT | ready |
 | Hchain/chain_30_O_R3.6_sto6g | -0.4836202 Ha | -14.508606 | PQGT | ready |
+
+### HC-GAUSSIAN-CONTRACT: additional finite Gaussian hydrogen bounds
+
+[Proof and matched results](https://github.com/jjoshua2/open-problems/tree/c1b1a47cc0246a97fd25bb7d6c9569c911b636aa/research/certified-hchain-gaussian-range). Contracted spherical relaxation is exact basis span. The dense H10 uses directed interval certificate plus independent numerical Gaussian-Hermite/Laplace diagnostic, because the conservative fast arithmetic failed. Other four have two interval certificates. These are not continuum upper bounds.
+
+| Instance | Certified lower/site | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_10_O_R1.8_ccpvdz | -153709/200000 Ha | -153709/20000 | HC-GAUSSIAN-CONTRACT | ready, independent interval replay |
+| Hchain/chain_10_O_R1.8_ccpvtz | -781451/1000000 Ha | -781451/100000 | HC-GAUSSIAN-RANGE | ready, independent interval replay |
+| Hchain/chain_10_O_R1_ccpvdz | -756873/1000000 Ha | -756873/100000 | HC-GAUSSIAN-CONTRACT | ready, directed interval with independent numerical diagnosis |
+| Hchain/chain_10_O_R3.6_ccpvdz | -123769/200000 Ha | -123769/20000 | HC-GAUSSIAN-RANGE | ready, independent interval replay |
+| Hchain/chain_30_O_R1.8_ccpvdz | -793137/1000000 Ha | -2379411/100000 | HC-GAUSSIAN-RANGE | ready, independent interval replay |
