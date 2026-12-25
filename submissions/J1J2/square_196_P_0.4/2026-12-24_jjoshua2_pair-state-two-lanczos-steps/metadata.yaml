@@ -1,0 +1,27 @@
+system: "Projected pair state with two exact Lanczos steps (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "J1J2/square_196_P_0.4"
+energy_per_site: -0.52316803
+sigma_per_site: 0.0000143
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/a268ec0dda7a1e8e6b9ae7efb37cd8d3b3cbdc4c/research/square-j1j2/entry"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/a268ec0dda7a1e8e6b9ae7efb37cd8d3b3cbdc4c/research/square-j1j2/entry/14x14_0.4/state.npz"
+  checkpoint_sha256: "281333c65600c8932f14df7f9fa4da9f33ed68d22b3cf06a2217f2701b850336"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores (Intel Xeon, 2.1 GHz)"
+  gpu_hours: 0
+  cpu_core_hours: null
+  notes: "Core-hours were not logged."
+paper: null
+date: "2026-12-24"
