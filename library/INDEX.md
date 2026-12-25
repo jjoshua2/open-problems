@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 171 formulas, 125 pieces of code, 67 ideas.
+164 papers and other teams' entries, 172 formulas, 126 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -195,6 +195,7 @@ How to add an entry: [README.md](README.md).
 | [One capped field with 57 numbers for the 14-electron cubic cell](formulas/unified-spin-charge-field-3d.md) | ours | checked | HEG3D | V-084, V-085, E-111, V-100 |
 | [V-score: variance over squared energy distance](formulas/v-score.md) | paper | checked | Hubbard, J1J2, Heisenberg, TFIsing |  |
 | [Reweight one sample to another density with a zero-integral kinetic correction](formulas/zero-integral-density-reweighting.md) | ours | derived | HEG2D | E-169 |
+| [Sums over the Hamiltonian that average to zero for every state](formulas/zero-mean-hermiticity.md) | standard | checked | J1J2, Heisenberg, tJ, Hubbard, TFIsing, HEG2D, HEG3D, Hchain | E-173, E-236 |
 
 ## Our ideas
 
@@ -604,6 +605,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Official verifier: lattice Hamiltonians, samplers and local energies](code/verifier-lattice-scorer.md) | verifier | QMBL (quantum-many-body-leaderboard) | Apache-2.0 | Hubbard, tJ, J1J2, Heisenberg, TFIsing, Impurity, Hchain |
 | [Official verifier: exact energy of a matrix product state file](code/verifier-mps-route.md) | verifier | QMBL (quantum-many-body-leaderboard) | Apache-2.0 | TFIsing, J1J2, Heisenberg, Hubbard, tJ |
 | [yiannosste/qmbl-agent: DMRG and network entries](code/yiannosste-qmbl-agent.md) | tensor network | yiannosste (GitHub account) | Apache-2.0 (stated in the accepted entries; the repository page could not be opened) | tJ, J1J2, Heisenberg, ShastrySutherland |
+| [Check that samples follow psi squared](code/zero-mean-sampler-check.md) | verifier | Devin | Apache-2.0 | J1J2, Heisenberg, tJ, Hubbard, TFIsing, HEG2D |
 
 ## Papers and other teams' entries
 
@@ -720,6 +722,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Beyond Variational Bias: Resolving Intertwined Orders in the Hubbard Model](papers/viteritti-2026.md) | 2026 | Hubbard | variational | partly (exact lattice sizes and boundary conditions should be checked per row when benchmarking) | part |
 | [Stripes and spin-density waves in the doped two-dimensional Hubbard model: Ground state phase diagram](papers/xu-2022.md) | 2022 | Hubbard | projected | partly: same cell and Hamiltonian as our 8x48 entry, but constrained-path energies are not upper bounds | part |
 | [Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions](papers/zhou-hierarchical-backflow-2026.md) | 2026 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Zero-Variance Principle for Monte Carlo Algorithms](papers/assaraf-1999.md) | 1999 | Hubbard, HEG2D | none | no, method paper | abstract and first equations, through a search result |
 | [Variational benchmarks for quantum many-body problems (VarBench)](papers/wu-2024.md) | 2024 | Hubbard, J1J2, Heisenberg, Impurity, TFIsing, tV | variational, projected, exact | yes for the impurity cells; the leaderboard took over these instances and their conventions | part |
 | [Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions](papers/gu-ace-scale-2026.md) | 2026 | Hubbard, tJ | variational, projected | Hubbard yes, except the rows marked GFMC, which are projected; t-J no | part |
 | [Fork tensor-product states: efficient multiorbital real-time DMFT solver](papers/bauernfeind-2017.md) | 2017 | Impurity | none | no: it lists no ground-state energy of an impurity instance | part |
