@@ -1,0 +1,3 @@
+# Checkerboard spin-half thermodynamic exact upper
+
+Actual Heisenberg/checkerboard_inf, source blob f06a5a0abb417d3fa19867a9ad3346738c36f3d1. 4×4 rational normalized Sz0 product block integer trial, 12870 components, exact 32 internal bonds per tile and crossblock magnetization zero by spin flip, validated on three global tori. Exact Rayleigh −408291177689909808188160993693/806276869848274413363942708128, outward physical −.506390785, raw −2.02556314. Independent exact replay passes. Above listed nominal −.513442. `proof.tar.gz` SHA256 f2eb0742f008a9c5e0e1bc67c9f279bbec0088a275df1fc91633d4fb11fb4eef. Archive includes source, license, exact integer state and independent verification, no phase or numerical record claim.

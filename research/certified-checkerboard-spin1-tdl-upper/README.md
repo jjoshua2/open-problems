@@ -1,0 +1,3 @@
+# Checkerboard spin-one thermodynamic exact upper
+
+Actual Heisenberg/checkerboard_inf_S1, source blob b619bb83ff09dbea46552ccc28da0336684da25c. Explicit 2×6 rational normalized spin-one block state, independent balanced spin basis 73,789 rows, 692,120 transitions; exact geometry, zero crossblock magnetization and integer Rayleigh pass. Physical outward −1.511925817, raw −6.047703268. Above listed variational nominal −1.5339; not a numerical record. `proof.tar.gz` SHA256 494a4d2102072a0f2b8ca38674724f63735188febe0050e803342dc31f76c8c3. Independent verifier/source/licence included. No phase claim.

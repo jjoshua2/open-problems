@@ -149,18 +149,18 @@ Extending the credited Foundation-0/point-charges merged #36 split-pair class wi
 
 Explicit local spin-doublet valence-bond dressed domain walls: exact finite-support translated geometric overlap tails and spinor-factorized two-wall wavepackets, with correct separated-wall and packet limits. Five independent exact directed trial replays, 3,612 w9 tail recurrences, direct single/two-wall and root exact replay. Both singlet and triplet limsup **928990584739554343499/3972024976267634477907=.233883369387**, 6.45% below earlier .25. With previous split-pair lower gap, the rigorous all-even TDL interval is **[.109103679657,.233883369387]** (physical J1=1,J2=.5). [Proof and independent audit](research/lts-mg-dressed-spinon-upper). Known spinon basis framework credited; no proof of actual singlet/triplet ordering, no broad world-best/novelty claim or official .5 QMBL benchmark.
 
-## Checkerboard and crossed-ruby Heisenberg actual TDL cases (lower only)
+## Checkerboard and crossed-ruby Heisenberg actual TDL cases
 
 Exact line graphs of square and kagome tetra-center graphs; independent verified current sources, local translation-zero gauge cancellations, 191 selected exact PSD blocks and alternate normalized matrix reconstruction. Coupling J=1, physical S·S/site, QMBL raw 4× per §14.2 including spin1. Numerical published comparators are not proven upper endpoints, and pair-state upper screens dominated, so none submitted.
 
-| Actual QMBL TDL instance | Physical certified lower S·S/site | Exact raw QMBL lower | Listed variational nominal physical |
-|---|---:|---:|---:|
-| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -109/50 | -0.513442 |
-| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -333/50 | -1.5339 |
-| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -541/250 | -0.48946 |
-| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -162/25 | -1.49 |
+| Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
+|---|---:|---:|---:|---:|
+| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
+| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1511925817/1000000000 = -1.511925817 | [-6.66,-6.047703268] | -1.5339 |
+| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | — | -541/250 lower | -0.48946 |
+| Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | — | -162/25 lower | -1.49 |
 
-[Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance.
+[Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance. New checkerboard spin-half 4×4 and spin-one 2×6 exact normalized rational product-block upper proofs (official blobs f06a5a0abb417d3fa19867a9ad3346738c36f3d1, b619bb83ff09dbea46552ccc28da0336684da25c) give the table's first certified upper endpoints. Independent global tiling/geometry, integer Rayleigh and spin-flip cancellation of crossblock bonds passed. Both above the listed variational nominal energies (whose truncated linked-cluster contractions are not strict numerical enclosures). [Spin½ proof](research/certified-checkerboard-half-tdl-upper) and [spin1 proof](research/certified-checkerboard-spin1-tdl-upper). Crossed-ruby remains lower-only.
 
 
 ## Actual honeycomb J1–J2 thermodynamic ground-energy intervals
