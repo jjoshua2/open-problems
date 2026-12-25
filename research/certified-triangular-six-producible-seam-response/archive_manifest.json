@@ -1,0 +1,56 @@
+{
+  "format": "ordered standalone ASCII base64 chunks; decode each and concatenate",
+  "archive": "qmbl_triangular_seam_response.tar.gz",
+  "sha256": "6e0fc8a506df480c35a5f2fbe290016d774f221394058f868f031b54daee7edb",
+  "size": 174158,
+  "blobs": [
+    {
+      "part": 0,
+      "encoding": "base64",
+      "sha": "eb704c25cef198ecb62f6a7a9e4b12cef240264a",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "encoding": "base64",
+      "sha": "1fd55da5da57cb20a8d5d57f2428b4fc060e1e5f",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "encoding": "base64",
+      "sha": "91dccbdfac6314248dde9e64eb8b04e552f24b9a",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 3,
+      "encoding": "base64",
+      "sha": "baf30bf0254829a80953a769ba8ef1eaf9829650",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 4,
+      "encoding": "base64",
+      "sha": "540d0d3014615aef79cb7508afb3bd7c3ff766fe",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 5,
+      "encoding": "base64",
+      "sha": "5e9deceba173f635f3acb2c81928b714af2ec10d",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 6,
+      "encoding": "base64",
+      "sha": "24cdd0af4bc232aa37530bf3d26553cfc816509c",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 7,
+      "encoding": "base64",
+      "sha": "120ca0ecbf1b5716a2fd294bd698a65d9072cce5",
+      "decoded_bytes": 6158
+    }
+  ]
+}

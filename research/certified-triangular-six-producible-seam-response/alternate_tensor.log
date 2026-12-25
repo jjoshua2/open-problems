@@ -1,0 +1,9 @@
+independent local Pauli word/commutator 24 Gram/H and72 insertion spot checks PASS
+full explicit tensor graph 4 10 terms [1, 21] all G,H done
+alternate entire pair matrices vertical PASS
+full explicit tensor graph 8 5 terms [1, 27] all G,H done
+alternate entire pair matrices horizontal PASS
+full explicit tensor graph 8 10 terms [1, 27, 27, 21, 21, 729] all G,H done
+alternate all Gram/H block PASS -174144934331833935891644153425223922023228827870665039/349365837274203891126459983249456390835923693135633120
+full explicit tensor graph 4 20 terms [1, 21, 21, 21, 441] all G,H done
+alternate all Gram/H chain PASS -6941486164146288770326038444416499352706249359474334897/14013415051468327404606041780261007384192374124064763840
