@@ -5695,3 +5695,32 @@ On identical dimensionless finite-cell geometry, spin and twist, dilation gives 
 | HEG3D/bcc_27_P_27_0_1 | 1094039/1000000 Ha/e | 29539053/1000000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
 | HEG3D/bcc_27_P_27_0_2 | 74339/1000000 Ha/e | 2007153/1000000 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
 | HEG3D/fcc_102_P_51_51_2 | -8159/125000 Ha/e | -416109/62500 | HEG3D-SIGNED-Q0-LARGE | ready, exact independent replay |
+
+
+### Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC)
+
+Exact shape-sphere moments, conservative odd Taylor bound for Coulomb, fermionic angular-sector gap and Schur correction, exact radial Barta with 64 cubic Bernstein cells and certified tails. All six source hashes, 384 cell signs and source/metadata conservative frequency choices independently replayed. These floors close 44–64% of the previous gap to the explicit doublet trial energies. [Proof and audit](https://github.com/jjoshua2/open-problems/tree/63b25d15a44649cdc3cc50984576bc2cf4cd7105/research/certified-qdot3-hyperangular-lower).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_3_O_2_1_w0.25 | 96868559/50000000 Ha total | 96868559/50000000 | QD3-HOPF-BARTA | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w0.28 | 212312891/100000000 Ha total | 212312891/100000000 | QD3-HOPF-BARTA | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w0.444445 | 154902889/50000000 Ha total | 154902889/50000000 | QD3-HOPF-BARTA | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w1 | 61186579/10000000 Ha total | 61186579/10000000 | QD3-HOPF-BARTA | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w1.77778 | 1005458841/100000000 Ha total | 1005458841/100000000 | QD3-HOPF-BARTA | ready, exact independent replay |
+| QDot2D/harmonic_3_O_2_1_w4 | 25785203/1250000 Ha total | 25785203/1250000 | QD3-HOPF-BARTA | ready, exact independent replay |
+
+
+### Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC)
+
+Exact COM/radial reduction and cusp-constrained polynomial, exact Rayleigh and residual norm plus certified next radial excited floor. Seven exact proofs and independent clean replay. Five outward interval widths 1e−45 effective Ha; two source/rounded-metadata frequency ambiguity intervals 7.94e−18, 2.18e−17. Exact source 1/6 energy 2/3 follows positive analytic wavefunction (Taut 1994); stored decimal differs. Prior numerical floors improved only 2–9.4e−15; significance is rigorous proof, not novel numerical physics. Prior #46/Taut attribution retained. [Proof and audit](https://github.com/jjoshua2/open-problems/tree/51647b10c88027088e21c5619af88ec6472c2f57/research/certified-qdot2-temple-lower).
+
+| QMBL instance | Certified physical lower E | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_2_O_1_1_w0.01 | 9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000 Ha total | 9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+| QDot2D/harmonic_2_O_1_1_w0.015625 | 51703349659929630327511393806519137933824859/500000000000000000000000000000000000000000000 Ha total | 51703349659929630327511393806519137933824859/500000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+| QDot2D/harmonic_2_O_1_1_w0.0277778 | 160673083492884522596629235140153318482043691/1000000000000000000000000000000000000000000000 Ha total | 160673083492884522596629235140153318482043691/1000000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+| QDot2D/harmonic_2_O_1_1_w0.1 | 440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000 Ha total | 440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+| QDot2D/harmonic_2_O_1_1_w0.166667 | 666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000 Ha total | 666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+| QDot2D/harmonic_2_O_1_1_w0.25 | 93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000 Ha total | 93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
+| QDot2D/harmonic_2_O_1_1_w0.28 | 127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000 Ha total | 127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000 | QD2-RADIAL-TEMPLE | ready, exact independent replay |
