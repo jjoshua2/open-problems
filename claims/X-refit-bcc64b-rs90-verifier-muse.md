@@ -2,7 +2,7 @@
 item: X-refit-bcc64b-rs90-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: active
+status: done
 claimed: 2026-12-25
 branch: muse-heg3d-refit-bcc64b-rs90-verifier-20261225
 ---
