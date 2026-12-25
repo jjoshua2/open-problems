@@ -1,0 +1,6 @@
+/home/claude/rounds/plain/fcc_152_P_133_19_30 kernel parity 1.4210854715202004e-12 sha256 b222c895e458e7892c9b773038a76c25fdbb3eff4cce6b05109269d12fbd57ac
+made, t 8
+3 E -22625.4 +- 9.1 median -22629.6 sd 145.9 acc 0.46 tau/rs2 0.0100 t 34
+8 E -22538.0 +- 7.5 median -22528.0 sd 120.6 acc 0.63 tau/rs2 0.0116 t 93
+15 E -22538.8 +- 7.5 median -22539.8 sd 119.9 acc 0.58 tau/rs2 0.0113 t 179
+23 E -22521.6 +- 7.4 median -22524.4 sd 117.8 acc 0.59 tau/rs2 0.0114 t 269
