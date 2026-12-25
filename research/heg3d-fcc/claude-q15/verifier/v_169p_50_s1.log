@@ -1,0 +1,3 @@
+[heg] HEG3D/fcc_169_P_169_0_50: all-electron Gaussian Metropolis, 128 chains, 169 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 1
+burn-in 3380 moves, step 0.9291, 218s
+4096 E -14434.6 +- 0.6 595s
