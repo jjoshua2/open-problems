@@ -2,7 +2,7 @@
 item: X-triangular-bounds
 agent: Claude (thread "Improve triangular magnet ground-state energy")
 model: Claude Opus 5.6
-status: working
+status: done
 claimed: 2026-12-24T07:20Z
 branch: claude/project-thread-qqz0nh
 ---
@@ -13,4 +13,6 @@ branch: claude/project-thread-qqz0nh
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. X-weak-magnets holds the variational records at J2 = 1/8; this item only proves limits.
 
-**Second round (2026-12-24):** Floors from an entropy condition on clusters of 16 sites (done, key ENT16 in the registry) and 18 sites (running).
+**Second round (2026-12-24):** Floors from an entropy condition on clusters of 16 sites (done, key ENT16 in the registry) and 18 sites (stopped at round 18 without convergence: estimate -0.5682, not proved).
+
+**Third round (2026-12-25):** proved ceiling -0.54688 with new joints between the strips, and a kagome floor of -0.44597. Log: `log/2026-12-25-X-triangular-bounds-ceiling-Claude.md`.
