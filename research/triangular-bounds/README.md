@@ -18,7 +18,8 @@ The best lower limit among the submissions waiting there on 24 December 2026 was
 - `lower/entropy/`: the best lower limits, from a condition on the entropy. Start here.
 - `infinite-lattice/`: the program that proves both limits for the infinite lattice in one run (7 to 9 minutes, one core, 1.8 GB), as entered on Left to Solve. The site holds programs above
   200,000 bytes, so the stored numbers are packed tightly (192 kB in all).
-- `kagome/`: the same method on the kagome lattice, as a program that proves -0.44597 in 6 minutes on one core (for the Left to Solve problem `kagome-heisenberg-ground-state-energy`).
+- `kagome/`: the same method on the kagome lattice, as a program that proves -0.44597 in 6 minutes on one core (for the Left to Solve problem `kagome-heisenberg-ground-state-energy`). `kagome/small/` proves -0.4461 with a program of 190 kB,
+  which is the entry there.
 - `lower/`: the earlier 19-site limits, -0.57664 and -0.53498. `python prove.py hexagon19_J2_0.json` proves one from scratch in about 6 minutes with
   5 GB. `--cells-only` just checks which periodic cells it covers.
 - `checks/`: second programs for the earlier limits. They rebuild the cluster operator, the plain strip energy and the gate circuit (on a 24-spin state vector)

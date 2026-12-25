@@ -1,5 +1,8 @@
 # Certified lower bound for the spin-1/2 kagome Heisenberg antiferromagnet
 
+(`small/` holds a second version with other operators X_j: a floor of -0.4461 from a program of 190 kB instead of 474 kB. Left to Solve holds programs above
+200,000 bytes, so `small/` is what is entered there.)
+
 `run.py` proves **e_0 >= -0.4460** per site (J = 1). The contribution is the lower end. On 24 December 2026 the best lower end we
 found among the open submissions was -0.449032 (#344906). The upper end is elementary: cover the lattice with
 nearest-neighbour dimers and put a singlet on each. Bonds between different singlets have energy zero, so e_0 <= -3/4 x 1/2 = -0.375. See #355117 and #296279
