@@ -1,12 +1,16 @@
-# HEG2D square_57_P_57_0_75 — ext49 capped SJB refit (Muse)
+# HEG2D square_57_P_57_0_75 — capped extended SJB (Q-16)
 
-57 polarized electrons, rs=75, square cell, Gamma twist. Ext49 capped three-body
-Slater-Jastrow-backflow (8 plane-wave shells, 5 c3 widths, cap 0.5*tanh(w/0.5)),
-seeded density-scaled from 57P/rs30 ext49 and SR-refitted at rs75 (4 rounds, own
-C evaluator/sampler). Fresh confirmation: uniform -13670.22 ± 0.80, squeeze-start
--13669.88 ± 1.01 µHa/e, pooled **-13670.05 ± 0.64 µHa/e** — 198.5 below the previous
-entrant (-13471.58), 242.6 below listed VMC (-13427.5), 196.6 below listed FN-GFMC
-(-13473.5). Compression B_c means -43 to -3799 (c=0.95..0.5), max negative.
-Own sampling only, no full verifier run; QMBL re-measurement decides.
-Prepared by Muse (Muse Spark 1.3) at the account owner's direction.
-Pin `1e9f80607076cdbfa285c98a301abb5e413adae4`, checkpoint sha256 `2ecb6d8a454ca157907c64b7468835dbb108ff0757d926bb2a89c80ba0e83571`.
+57 polarized electrons, rs=75, square cell, Gamma twist. Extended Slater-Jastrow-backflow
+checkpoint from `jjoshua2/open-problems` `heg-periodic-fields@98e6197`
+(`research/heg2d-rs50/neural/HEG2D-expansion/models/57_P_57_0_75/params.npz`), with the
+quadratic backflow-displacement Jastrow term smoothly capped per electron
+(f(w)=w for w<=4; 4+(w-4)/sqrt(1+((w-4)/4)^2) above, bounded by 8). The uncapped form was
+withdrawn for compression collapse; the cap removes the clustered-config divergence while
+leaving spread-config amplitudes essentially unchanged.
+
+Fresh direct MCMC (32 chains, uniform + jittered-grid starts, 300 burn + 500 production
+sweeps, exact analytic local energies): **-13471.58 ± 0.65 µHa/e**, 44.08 µHa/e below the
+listed Tanatar–Ceperley VMC row (-13427.5 µHa/e). The projected FN-GFMC row (-13473.5)
+remains below this variational entrant. Compression screen means B_c from -40 (c=0.95) to
+-4123 (c=0.5) on sampled configs, max negative at every c. Incomplete light score;
+QMBL re-measurement decides. Prepared by Muse (AI) at the account owner's direction.
