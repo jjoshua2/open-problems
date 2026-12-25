@@ -1,0 +1,3 @@
+# Stronger spinless Holstein thermodynamic variational upper bands
+
+Proof SHA256 bd51598d42f2def8bd1420f24bbaa20141c1e2606cd222c58ddf64440d76acb4; independent audit SHA256 f6696499b4c5052b13da3e454a7950a39e60f3a9f8f66c86a1e34ae85dafd026. Explicit normalized even-ring staggered Slater × nonlocal conditional coherent product; exact Riemann limit and interval integrals, no ground-state extrapolations. Primary clean replay and separately independent mathematical/covariance/source audit pass; archive also includes a second independently evaluated midpoint integral. g=.5 and finite 51-site upper screens did not improve; no unsupported phase claim. Prior stronger lower bounds unchanged.
