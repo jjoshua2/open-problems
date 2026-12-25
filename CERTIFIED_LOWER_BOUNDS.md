@@ -7087,3 +7087,13 @@ Independent exact finite momentum sums and local CAR PSD audit passed three exis
 | Kitaev/honeycomb-7x7_98_O_K-1 | -72742830943/392000000000 | -72742830943/1000000000 | KITAEV-OPEN-FLUX-MOMENTS | ready; exact-solution calibration; first current lower coverage, independently verified |
 | Kitaev/honeycomb-11x11_242_O_K-1 | -183751448644/968000000000 | -183751448644/1000000000 | KITAEV-OPEN-FLUX-MOMENTS | ready; exact-solution calibration; first current lower coverage, independently verified |
 | Kitaev/honeycomb-6x6_72_PO_K1 | -55023463596/288000000000 | -55023463596/1000000000 | KITAEV-OPEN-FLUX-MOMENTS | ready; exact-solution calibration; first current lower coverage, independently verified |
+
+## Exact signed further-hop tilted32 t-J lower floors (three active improvements)
+
+All three strict finite lower improvements, unchanged instance count. Exact signed projected CAR t1=1,t2=.3,t3=−.2,J=.3, 3×3 translated operators and zero-sum scalar gauges, exact PSD minimal-spin blocks and relaxed local-count histogram; actual tilted32 periodic geometry, full independent audit with alternate spin-separated CAR and exact Gram. [Proof and independent audit](research/certified-tj-tilted32-signed/README.md). Prior floors retained above. Nominal ED comparison only; no exact ground claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2 | -1792109/3840000 t/site | -1792109/120000 | TJ-TILT32-SIGNED | ready; strict improved exact lower, independently verified |
+| tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2 | -10840933/19200000 t/site | -10840933/600000 | TJ-TILT32-SIGNED | ready; strict improved exact lower, independently verified |
+| tJ/square_32_P_h4_J0.3_tp0.3_tpp-0.2 | -7266533/9600000 t/site | -7266533/300000 | TJ-TILT32-SIGNED | ready; strict improved exact lower, independently verified |
