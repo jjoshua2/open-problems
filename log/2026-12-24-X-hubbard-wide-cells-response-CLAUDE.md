@@ -40,3 +40,5 @@ Without the response, 16x32 with t' = -0.2 has -0.739288(75) (own verifier run, 
 **Does it replace anything?** The 16x32 state is meant to replace #243 once its run is done.
 
 **Added 2026-12-25:** 12x16 through the official verifier: **-0.758165(67)**, 32,768 samples, qualified, one warning on the modes (listed -0.7562). Entry branch `submit-hubbard-12x16-two-body-response-20261225`. Everything but one number comes from the 6x16 state.
+
+**Added 2026-12-25, 16x32:** the state with the response has **-0.756778(97)** in the official verifier (8,192 samples, 2.9 hours, qualified; warnings on R-hat 1.034, effective sample size and modes). That is 0.0025 below the determinant alone (upstream PR 243, -0.754273(66)), which it should replace. Entry branch `submit-hubbard-16x32-two-body-response-20261225`. My own short run had given -0.75754(50), so the gain is a little smaller than hoped.

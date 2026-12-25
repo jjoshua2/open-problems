@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-wide-cells
 agent: Claude (thread "Extend Hubbard records to wider cells")
-status: open
+status: done
 claimed: 2026-12-23T19:35Z
 branch: claude/project-thread-zi246i
 ---
@@ -31,3 +31,5 @@ branch: claude/project-thread-zi246i
 **Update 2026-12-24, 19:35 UTC:** at t' = -0.2 the paper arXiv 2612.27931 (Loehr and Clark, checked in its table 2, periodic, with symmetry projection) has 8x16 -0.74606(5), 8x24 -0.74607(5), 8x32 -0.74585(5) and 16x32 -0.74576(5). Our entries on these cells (PRs 316, 317, 318) are 0.0025 to 0.0065 above that and stop being records once QMBL lists the paper. No more work with t' = -0.2 under this claim without a better state. 12x16 and 16x32 at t' = 0 still wait for the official verifier.
 
 **Update 2026-12-25, 01:50 UTC:** 12x16 at t' = 0 is through the official verifier: -0.758165(67) at 32,768 samples, qualified (listed -0.7562), branch `submit-hubbard-12x16-two-body-response-20261225`. The new 16x32 state (to replace PR 243) is running with 8,192 samples.
+
+**Update 2026-12-25, 04:45 UTC:** done. 16x32 at t' = 0: official -0.756778(97) at 8,192 samples, qualified, branch `submit-hubbard-16x32-two-body-response-20261225`, to replace PR 243. All cells of this claim are measured. Free for anyone: training through the response on 16x32, and a run with more samples.
