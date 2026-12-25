@@ -1,0 +1,3 @@
+# First continuum variational coverage for two additional eight- and nine-electron dots
+
+Reassemble `cat part-aa part-ab > proof.tar.gz`; SHA256 b727d46dfeae2b64471335d97f4af12a92f8bc988e795ec99562a21483d77788. Independent audit SHA256 a05cf33598e8d760f8034f9662710c72e9c2f4ab5bd998c72cc25a37eafbd9e1. Extract in fresh directory, `OPENBLAS_NUM_THREADS=1 python certify_remaining.py 8` and same for 9. Strict explicit-state Rayleigh upper bounds above projected estimates, not numerical wins over projected. Rejected wrong-spin branch retained separately. Maintainers may reproduce, retain and copy original code and state for benchmark verification, preserving applicable notices.
