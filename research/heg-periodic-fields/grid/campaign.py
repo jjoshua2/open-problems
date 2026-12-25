@@ -46,6 +46,9 @@ def generate(cfg):
             gas.measure(SimpleNamespace(**cfg, legacy=False))
         else:
             sample2.run(SimpleNamespace(**cfg, original=False,slow=False,mala=False))
+    else:
+        from integrity import inspect
+        inspect(name)
     d = data(name)
     for k,v in cfg.items():
         assert d["chainCount" if k=="chains" else k]==v,(name,k,v)

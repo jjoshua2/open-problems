@@ -111,6 +111,8 @@ def run(n,r,t,rep=0,count=3456,fit=None):
     key=label("G",n,r,"D") if fit is None else fit
     name="umbrella"+key+"t1"+str(t)+"s"+str(rep)
     if Path("grid/data/"+name+".json").exists():
+        saved=json.loads(Path("grid/data/"+name+".json").read_text())
+        assert saved["motion"]["minFrequency"]>.3 and saved["count"]==count
         return
     seed=1600000+10000*rep+2000*(n==128)+200*(r-30)+100*t+int(fit is not None)*50000
     c=n*(6. if rep==0 else 3.)

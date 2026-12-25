@@ -47,6 +47,7 @@ def check(p,n,r):
         w=y[:,:,0]*np.exp(2*(step-step.max()))
         num=(w*(y[:,:,1]+cost)).sum(1)
         den=w.sum(1)
+        assert den.sum()>0 and np.min(den.sum()-den)>0
         loo=(num.sum()-num)/(den.sum()-den)
         stats.append([num.sum()/den.sum(),loo.std()*np.sqrt(len(w)-1)])
     e,err=np.array(stats).T

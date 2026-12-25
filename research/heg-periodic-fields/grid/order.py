@@ -130,7 +130,7 @@ def stats(v):
     return [float(v[0]), float(v[1:].std() * np.sqrt(len(v) - 2))]
 
 
-def measure(key, draws=128):
+def measure(key, draws=128, alternative=None):
     """Read one day sample bank from the research root. No executable evaluator needed."""
     d = json.loads(Path(f"day/data/{key}.json").read_text())
     n, tw = d["n"], d["tw"]
@@ -147,7 +147,7 @@ def measure(key, draws=128):
         assert full.shape == (c, t, n, 2) and full.dtype == np.float64
         x = np.ascontiguousarray(full[:, take]).reshape(-1, n, 2)
         del full
-        rows = bank["rows"]
+        rows = bank["rows"] if alternative is None else alternative
         assert rows.shape == (c, t, 8) and rows.dtype == np.float64
         w = rows[:, take, 0]
     if not np.isfinite(x).all() or not np.isfinite(w).all():

@@ -47,6 +47,7 @@ def objective(rows, a):
     def avg(w,x):
         top=(w*x).sum(1)
         bot=w.sum(1)
+        assert bot.sum()>0 and np.min(bot.sum()-bot)>0
         return np.r_[top.sum()/bot.sum(),(top.sum()-top)/(bot.sum()-bot)]
     return avg(w,e)-avg(wi,e+h)
 
@@ -59,6 +60,7 @@ def diagnostic(rows,a):
     gain=objective(rows,a)
     return dict(gain=[gain[0],gain[1:].std()*np.sqrt(len(w)-1)],
                 sd=f.std(),ESS=u.mean()**2/(u*u).mean(),max=u.max()/u.mean(),
+                minDeleteMass=1-(w*u).sum(1).max()/(w*u).sum(),
                 signed=(w*u).mean()**2/np.mean((w*u)**2),
                 tail=np.max(abs(w*u/(w*u).mean())))
 
