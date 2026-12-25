@@ -6014,3 +6014,13 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Molecule/B2-R3.00504_q0_s2_none | -9784081382513/1250000000000 Ha/e | -9784081382513/125000000000 | MOLECULE-AUTO-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
 | Molecule/Be2-R4.64873_q0_s0_none | -1752739645169/320000000000 Ha/e | -1752739645169/40000000000 | MOLECULE-AUTO-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
 | Molecule/F2-R2.66999_q0_s0_none | -111770261739187/6000000000000 Ha/e | -335310785217561/1000000000000 | MOLECULE-AUTO-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
+
+## All-valence repulsion via separable density screening and spectral counts (2026-12-25)
+
+[Proof, source, exact witnesses and independent audit](https://github.com/jjoshua2/open-problems/tree/9234743827aa4166a7b3701c12f7e723a8b18d67/research/certified-diatom-all-valence-density). Archive SHA-256 7cf24510cad13665e215c42e35a7ab1078a3c41874526c1045aa8816c732429b; audit fc5dec6f41b46c1b2c8693362eaa07c2e8c3eea7a9261419f6d87b20af9ab607. Pointwise positive all-pair square completion in prolate xi retains valence electron repulsion with separable radial and angular potentials; exact unitary scaling, nuclear constant, rank count, all spin occupancy. This is a standalone lower bound, NOT added to previous core-pair correction. All 13 selected Sturm/Bernstein/LDL ranks independently replayed with actual source/pin and prior floors. Earlier underintegrated numerical quadrature is explicitly rejected; only exact witnesses control results. C2, N2, O2 gains +13.443515979699/20.549175348261/25.191471504136 Ha against previous certified shell floor. No exact ground or literature-best claim.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/C2-R2.34804_q0_s0_none | -28134113131337/3000000000000 Ha/e | -28134113131337/250000000000 | MOLECULE-ALL-VALENCE-DENSITY | ready, original stronger continuum floor; independent exact replay |
+| Molecule/N2-R2.07927_q0_s0_none | -83110358419159/7000000000000 Ha/e | -83110358419159/500000000000 | MOLECULE-ALL-VALENCE-DENSITY | ready, original stronger continuum floor; independent exact replay |
+| Molecule/O2-R2.28241_q0_s2_none | -28769266944393/2000000000000 Ha/e | -28769266944393/125000000000 | MOLECULE-ALL-VALENCE-DENSITY | ready, original stronger continuum floor; independent exact replay |
