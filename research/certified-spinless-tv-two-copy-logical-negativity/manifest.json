@@ -1,0 +1,17 @@
+{
+  "format": "tV two-copy local-number-filtered logical negativity v1",
+  "files": {
+    "checker": "a4be37851248b7ae1961bc5b31ec7589c74e8d82",
+    "rows": "19135dca6ec3ab9519d206e489f57f35ad31d218",
+    "source": "3be73197005d36581d5a138f555f478bdc914bbe",
+    "readme": "fe7e21e8f0fd8eca103aff63144003e948ed2f23",
+    "log": "fcae999b4295420fae5f824e5a14a2f78d893ae5"
+  },
+  "cold_replay_equal": true,
+  "inputs": {
+    "V2V4_prior_rows": "454bc612bd2f973c378c2bdde51fda4bc372caec",
+    "V4_joint_manifest": "6dd4b38cc56ade416d045cfca3fbf44209122bbb",
+    "V1": "research/certified-spinless-tv-v1-ci-minimum"
+  },
+  "scope": "actual finite fixed32 8x8 P, three ground models plus five certified positive canonical thermal holdouts and three nonwins; independent identical-copy protocol at one chosen bond; readback cold PASS, independent reviewer pending"
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "V": 1,
+    "T": "0",
+    "nu_lower": "6478378151/200000000000",
+    "weighted_logical_neg_lower": "41969383467354178801/40000000000000000000000",
+    "success_lower": "41969383467354178801/20000000000000000000000",
+    "positive_bonds": 9,
+    "strict": true
+  },
+  {
+    "V": 1,
+    "T": "9/100",
+    "nu_lower": "556378151/200000000000",
+    "weighted_logical_neg_lower": "309556646910178801/40000000000000000000000",
+    "success_lower": "309556646910178801/20000000000000000000000",
+    "positive_bonds": 1,
+    "strict": true
+  },
+  {
+    "V": 1,
+    "T": "1/10",
+    "nu_lower": "0",
+    "weighted_logical_neg_lower": "0",
+    "success_lower": "0",
+    "positive_bonds": 0,
+    "strict": false
+  },
+  {
+    "V": 2,
+    "T": "0",
+    "nu_lower": "145573223/2000000000",
+    "weighted_logical_neg_lower": "21191563254607729/4000000000000000000",
+    "success_lower": "21191563254607729/2000000000000000000",
+    "positive_bonds": 19,
+    "strict": true
+  },
+  {
+    "V": 2,
+    "T": "2/5",
+    "nu_lower": "13973223/2000000000",
+    "weighted_logical_neg_lower": "195250961007729/4000000000000000000",
+    "success_lower": "195250961007729/2000000000000000000",
+    "positive_bonds": 2,
+    "strict": true
+  },
+  {
+    "V": 2,
+    "T": "11/25",
+    "nu_lower": "813223/2000000000",
+    "weighted_logical_neg_lower": "661331647729/4000000000000000000",
+    "success_lower": "661331647729/2000000000000000000",
+    "positive_bonds": 1,
+    "strict": true
+  },
+  {
+    "V": 2,
+    "T": "9/20",
+    "nu_lower": "0",
+    "weighted_logical_neg_lower": "0",
+    "success_lower": "0",
+    "positive_bonds": 0,
+    "strict": false
+  },
+  {
+    "V": 4,
+    "T": "0",
+    "nu_lower": "21076736471/450000000000",
+    "weighted_logical_neg_lower": "444228820267981533841/202500000000000000000000",
+    "success_lower": "444228820267981533841/101250000000000000000000",
+    "positive_bonds": 12,
+    "strict": true
+  },
+  {
+    "V": 4,
+    "T": "6/25",
+    "nu_lower": "55314469/100000000000",
+    "weighted_logical_neg_lower": "3059690480751961/10000000000000000000000",
+    "success_lower": "3059690480751961/5000000000000000000000",
+    "positive_bonds": 1,
+    "strict": true
+  },
+  {
+    "V": 4,
+    "T": "243/1000",
+    "nu_lower": "5964469/100000000000",
+    "weighted_logical_neg_lower": "35574890451961/10000000000000000000000",
+    "success_lower": "35574890451961/5000000000000000000000",
+    "positive_bonds": 1,
+    "strict": true
+  },
+  {
+    "V": 4,
+    "T": "61/250",
+    "nu_lower": "0",
+    "weighted_logical_neg_lower": "0",
+    "success_lower": "0",
+    "positive_bonds": 0,
+    "strict": false
+  }
+]

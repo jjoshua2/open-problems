@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tV/square_64_P_32_1",
+    "pin": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "live": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "meta": {
+      "Nf": 32,
+      "V": 1
+    }
+  },
+  {
+    "id": "tV/square_64_P_32_2",
+    "pin": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "live": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "meta": {
+      "Nf": 32,
+      "V": 2
+    }
+  },
+  {
+    "id": "tV/square_64_P_32_4",
+    "pin": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "live": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "meta": {
+      "Nf": 32,
+      "V": 4
+    }
+  }
+]
