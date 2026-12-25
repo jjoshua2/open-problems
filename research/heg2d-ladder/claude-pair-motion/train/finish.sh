@@ -1,7 +1,7 @@
 #!/bin/bash
 # finish.sh CELL : gather the files of r/<folder>, the verifier's combination, the unchanged program's log psi check, package on the research branch, entry text
 set -e; cd /home/claude/pm; c=$1; PY=/home/claude/vver/bin/python; V=/home/claude/ver/op_verify.py; export INST=inst$c.json; d=r/$($PY -c "import json;print(json.load(open('info.json'))['$c']['dir'])")
-cp $d/score1.json sc/${c}_1.json; cp $d/score2.json sc/${c}_2.json; cp $d/score1.log sc/${c}_1.log; cp $d/score2.log sc/${c}_2.log; cp $d/params.npz sc/$c.npz; cp $d/pocket.log x$c.pocket; cp $d/crowd.log x$c.crowd; cp $d/train.log x$c.log; cp qmbl-heg2d-pair-motion/state.py state_pm.py
+cp $d/score1.json sc/${c}_1.json; cp $d/score2.json sc/${c}_2.json; cp $d/score1.log sc/${c}_1.log; cp $d/score2.log sc/${c}_2.log; cp $d/params.npz sc/$c.npz; cp $d/pocket.log x$c.pocket; cp $([ -f $d/crowd_long.log ] && echo $d/crowd_long.log || echo $d/crowd.log) x$c.crowd; cp $d/train.log x$c.log; cp qmbl-heg2d-pair-motion/state.py state_pm.py
 $PY - $c $d <<'P'
 import sys,json;sys.path[:0]=['/home/claude/pm','/home/claude/ver'];import op_verify
 c,d=sys.argv[1:3];a,b=[json.load(open(f'sc/{c}_{k}.json')) for k in(1,2)];r=op_verify.combine(json.load(open(f'inst{c}.json')),a,b);json.dump(r,open(f'sc/{c}_comb.json','w'),indent=1);print({k:r[k] for k in('energy_per_site','sigma_per_site','agreement_sigmas','verified','problems')})

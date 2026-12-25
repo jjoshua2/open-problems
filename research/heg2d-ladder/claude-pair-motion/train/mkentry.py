@@ -27,10 +27,14 @@ def st(d):
 ld=max(float(re.search(r'most ([\d.e+-]+) Ha',d['local_energy_note'])[1]) for d in(A,C)); rows=[r for r in json.load(open(f'inst{c}.json'))['rows']]
 best=min((r for r in rows if r['bound_type']=='variational'),key=lambda r:r['energy']);ref=re.search(r'^(.*?), .*\((\d{4})\)',best['reference']) or ['',best['reference'].split(',')[0],'2026 entry on this leaderboard'];dg=8 if best['sigma']/n<1e-5 else 5
 pk=open(f'x{c}.pocket').read();nb=[int(x) for x in re.findall(r'nbad (\d+)',pk)];cr=open(f'x{c}.crowd').read();ordm=float(re.search(r'ordinary log psi .*max ([\d.-]+)',cr)[1]);hi=float(re.search(r'highest log psi seen in any chain ([\d.-]+)',cr)[1]);left=int(re.search(r'further than [\d.]+ Ha: (\d+)',cr)[1])
-last=int(re.findall(r'chains above 8: (\d+)',cr)[-1]);lk=re.search(r'their log psi at most (-?\d+), ordinary at least (-?\d+)',cr);lg=lambda p:[l for l in open(p) if ' E ' in l]
-s1=len(lg(f'x{c}.log'));Z=np.load(f'sc/{c}.npz');npar=sum(v.size for v in Z.values());ncl=int((Z['cl']!=0).sum());sq=re.search(r'still packed.*',cr);assert not sq or ', 0.25)' not in sq[0],'say which squeeze'
-zz=sorted({int(a) for a in re.findall(r'\((\d+), 0\.12\)',(re.search(r'still packed.*',cr) or [''])[0])});sz=' or '.join(map(str,zz)) if zz else ''
-crowd=('2,048 chains from uniform random positions '+('all reached ordinary configurations.' if nb[-1]==0 else f'were run; at each of the last checks at most {max(nb[-4:])} stood far from the usual energy.'))+f' In 252 more chains, a tight cluster of 4 to {n} electrons was the start. '+('All dissolved.' if last==0 else f'{252-last} dissolved. The other {last} started with {sz} electrons squeezed to an eighth of their spacing, and their log|psi| is at most {lk[1]}, against at least {lk[2]} in ordinary chains, so they carry no weight.')+f' The highest log|psi| in any of them was {hi:.1f}, against {ordm:.1f} in 1,024 ordinary configurations.'
+lg=lambda p:[l for l in open(p) if ' E ' in l]
+s1=len(lg(f'x{c}.log'));Z=np.load(f'sc/{c}.npz');npar=sum(v.size for v in Z.values());ncl=int((Z['cl']!=0).sum());sq=re.search(r'still packed: (\d+) chains (\[.*?\]) their log psi at most (-?\d+), ordinary at least (-?\d+)',cr)
+crowd=('2,048 chains from uniform random positions '+('all reached ordinary configurations.' if max(nb[-4:])==0 else f'were run; at each of the last four checks at most {max(nb[-4:])} stood far from the usual energy.'))+f' In 252 more chains, a tight cluster of 4 to {n} electrons was the start, squeezed to between 0.6 and 0.12 of its size. '
+if not sq: crowd+='All dissolved.'
+else:
+    left=int(sq[1]);z=eval(sq[2]);sm=min(a for a,_ in z);hi_=max(b for _,b in z)
+    crowd+=f'{252-left} dissolved. The other {left} started with '+(f'all {n} electrons' if sm==n else f'{sm} or more electrons')+f' squeezed to {hi_:g} or less, and their log|psi| is at most {sq[3]}, against at least {sq[4]} in ordinary chains, so they carry no weight.'
+crowd+=f' The highest log|psi| in any of the 252 chains was {hi:.1f}, against {ordm:.1f} in 1,024 ordinary configurations.'
 url=f'https://github.com/jjoshua2/open-problems/tree/{COM}/{REL}';e,s=f(K['energy_per_site']),f(K['sigma_per_site'])
 md=f"""# HEG2D/{inst}: iterated backflow with correlated pair motion
 

@@ -185,15 +185,19 @@ def collect(*a, **k):
     k['chunk'] = 512
     NB[0] = int(np.ceil(k['n_burn'] / 50))
     try:
-        return col(*a, **k)
+        ser = col(*a, **k)
+        lp = ser['logpsi']  # the same function in smaller batches: a batch of 4,096 at 114 electrons does not fit in 16 GB
+        ser['logpsi'] = lambda x: np.concatenate([np.asarray(lp(x[i : i + LPB])) for i in range(0, len(x), LPB)])
+        return ser
     finally:
         inside[0] = False
         jax.jit = jit0
 
 
 CT.collect = collect
+LPB, BAT = (4096, 4) if c.n < 90 else (256, 1)
 T0 = time.time()
-card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=4, method='fwdlap')
+card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=BAT, method='fwdlap')
 # the generic path of the verifier on recorded samples
 cell = CT.cell_from_instance(inst)
 el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f1(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
@@ -201,7 +205,7 @@ some = max(8, 4 * round(16 * min(1, 26 / c.n) ** 2))  # 64 at 26 electrons; the 
 k = kept[:: max(1, len(kept) // some)]
 x = np.concatenate([a for a, _ in k])
 e = np.concatenate([b for _, b in k])
-d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
+d = np.concatenate([np.asarray(el(x[i : i + BAT])[0]) for i in range(0, len(x) - BAT + 1, BAT)])
 print('local energy, ours against the verifier on', len(d), 'samples: largest difference', np.max(abs(d - e[: len(d)])))
 card['seed'] = seed
 card['variant'] = 'second' if second else 'first'
