@@ -1,0 +1,47 @@
+{
+  "title": "Kitaev open and cylinder exact gauge certificate",
+  "files": {
+    "open5-certify.py": "71f1f99d0289d72d25556fbbac8f5092697aad4f",
+    "open5-refine.py": "4bd5c6151c5fc0f11c9e9f548500a0216fb29310",
+    "open5-refine.log": "50fc6c6aeb2883ee1e77020b7a61ab53fb5c6eb3",
+    "moment-final.py": "9ba781e3acc6c70ae66fe9181367f0a04f88d0ab",
+    "moment-final.log": "b804c0c8c50ceb7761c985e74228abde374b483a",
+    "moment-screen.py": "aa5ce7d7d0039d7e6041fe263042a391d3310181",
+    "moment-optimize.py": "d25b23d78e4366ac986a33aab1e7401926fdc512",
+    "pinching-nonwin.py": "88e2dae81cf8d4d5a31a2bde1caf60617e3d8300",
+    "moment-certified.json": "a5444b4c134f7701716d584ac006bb59117dda3c",
+    "source-pins.json": "3a310f376111070c61a7194848b95f943580a2f7",
+    "proof.md": "fc381739e36391eec8fd06c3925e7bf92337e560",
+    "open5-certify.log": "cdc18f6223b72e8c07cb5997d66425e48f111c53"
+  },
+  "claims": [
+    {
+      "id": "Kitaev/honeycomb-5x5_50_O_K-1",
+      "raw_lower": "-35.701200408",
+      "raw_upper": "-35.701200404",
+      "vortex_gap": "0.0880793",
+      "vortices_max": 0
+    },
+    {
+      "id": "Kitaev/honeycomb-7x7_98_O_K-1",
+      "raw_lower": "-72.742830943",
+      "raw_upper": "-71.948402524",
+      "vortices_max": 18,
+      "plaquettes": 36
+    },
+    {
+      "id": "Kitaev/honeycomb-11x11_242_O_K-1",
+      "raw_lower": "-183.751448644",
+      "raw_upper": "-182.234098080",
+      "vortices_max": 38,
+      "plaquettes": 100
+    },
+    {
+      "id": "Kitaev/honeycomb-6x6_72_PO_K1",
+      "raw_lower": "-55.023463596",
+      "raw_upper": "-54.469847486",
+      "vortices_max": 12,
+      "plaquettes": 30
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Scalable finite open/cylinder Kitaev thermal Hermite and conditional Gibbs certificate",
+  "files": {
+    "certify.py": "5ff816e45d3d7c7eb6ca20fcdf32f7aa4d866ac6",
+    "certified.json": "3081e70b65a65a25898fa72bdd840eee0894ada8",
+    "partition-envelope-screen.py": "ce2d8dac2e4ade1420533c69ffdd750606af2a52",
+    "conditional-screen.py": "3489f3f236885f6afbf4dfe2cd967eaf88b0912f",
+    "radau-screen.py": "eae93623038f74da0f5269465545881fa1f6b946",
+    "open5-direct-calibration.py": "fce8f35eb4ab6e842dec8b2331e48d52b3473ed6",
+    "proof.md": "f25d88e73f0407f286fafdf5a3d2baaacbe02bfd",
+    "large-open-source-manifest.json": "acde3e412009b6564a8709d1b6506b57fee0b537",
+    "source-pins.json": "3a310f376111070c61a7194848b95f943580a2f7",
+    "calibration.log": "60955a380d28f06dac7cc2e8606a652eb2dfc5c5"
+  },
+  "scope": "3 exact official larger finite geometries, 30 fixed temperature rows, all tails, 5-point exact enumerated 50-spin calibration; no phase/TDL"
+}
