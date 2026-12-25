@@ -1,0 +1,67 @@
+[
+  {
+    "instance": "QDot2D/harmonic_7_O_4_3_w0.28",
+    "physical_lower_exact": "223862161/25000000",
+    "storage_total_lower_exact": "223862161/25000000",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "278891641/31250000",
+    "gain_exact": "3744241/125000000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "85fd3cd7567fb90426e5d897e2ed159e63c40dbd",
+    "conservative_omega": "2799999999/10000000000",
+    "proof": "uniform ball defect retained in oblate comparison + exact spin-colored Hall\u2013Post pair continuum Barta",
+    "status": "ready, exact independent replay"
+  },
+  {
+    "instance": "QDot2D/harmonic_8_O_5_3_w0.25",
+    "physical_lower_exact": "1048117789/100000000",
+    "storage_total_lower_exact": "1048117789/100000000",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "10446859/1000000",
+    "gain_exact": "3431889/100000000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "0d3137cecd515db0e5c28b1ace47f0c562bcc824",
+    "conservative_omega": "2499999999/10000000000",
+    "proof": "uniform ball defect retained in oblate comparison + exact spin-colored Hall\u2013Post pair continuum Barta",
+    "status": "ready, exact independent replay"
+  },
+  {
+    "instance": "QDot2D/harmonic_8_O_5_3_w0.28",
+    "physical_lower_exact": "569699969/50000000",
+    "storage_total_lower_exact": "569699969/50000000",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "11356729/1000000",
+    "gain_exact": "1863519/50000000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "8019f46d1d7e52391626b21e5a8b4e51828a1339",
+    "conservative_omega": "2799999999/10000000000",
+    "proof": "uniform ball defect retained in oblate comparison + exact spin-colored Hall\u2013Post pair continuum Barta",
+    "status": "ready, exact independent replay"
+  },
+  {
+    "instance": "QDot2D/harmonic_9_O_6_3_w0.28",
+    "physical_lower_exact": "28130703/2000000",
+    "storage_total_lower_exact": "28130703/2000000",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "3508561/250000",
+    "gain_exact": "12443/400000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "fa85e344fe04d478e7d47e14c638d55fa28892b2",
+    "conservative_omega": "2799999999/10000000000",
+    "proof": "uniform ball defect retained in oblate comparison + exact spin-colored Hall\u2013Post pair continuum Barta",
+    "status": "ready, exact independent replay"
+  },
+  {
+    "instance": "QDot2D/harmonic_9_O_6_3_w3",
+    "physical_lower_exact": "4463745529/50000000",
+    "storage_total_lower_exact": "4463745529/50000000",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "89129019/1000000",
+    "gain_exact": "7294579/50000000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "1e438ddf93f014aa886a42980becccf189d62d12",
+    "conservative_omega": "29999999999/10000000000",
+    "proof": "uniform ball defect retained in oblate comparison + exact spin-colored Hall\u2013Post pair continuum Barta",
+    "status": "ready, exact independent replay"
+  }
+]
