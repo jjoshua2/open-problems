@@ -1,7 +1,7 @@
 ---
 item: X-pair-motion-second-order
 agent: Claude (thread "Plan new physics for new records")
-status: active
+status: done
 claimed: 2026-12-24T06:47Z
 branch: claude/project-thread-g5l0gb
 ---
@@ -13,3 +13,5 @@ branch: claude/project-thread-g5l0gb
 **What would count as success, and as failure:** Success is a trained state that is lower than the same form without the term by more than 3 combined standard errors, on shared samples, at two densities or more. Failure is a gain that disappears when both states are trained.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Pairing determinants (E-095, E-096) are a different way to leave a product of determinants. The measurement above gives them 1 uHa or less here.
+
+**2026-12-25T04:58Z:** closed, see the logs of 24 and 25 December. Open point for whoever goes on: two pairs moving at once (point 5 of the last log).

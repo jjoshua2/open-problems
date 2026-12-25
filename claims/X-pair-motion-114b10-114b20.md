@@ -11,3 +11,5 @@ branch: claude-heg2d-refits-20261223
 **What would count as success, and as failure:** For each cell, success is an energy below the live entry by more than 3 combined standard errors, with two qualified full runs and no crowded configuration that carries weight. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Note from X-pair-motion-114, 2026-12-25T04:58Z:** please leave out rs 20. It is trained and measured with 16,384 samples (-46362.0 ± 0.7); only more samples are missing (R-hat 1.086), and these can go on from our saved ones, see `/mnt/project-files/gas-ideas/next/README.md`, section 0. rs 10 is yours.
