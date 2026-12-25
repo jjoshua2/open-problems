@@ -19,6 +19,7 @@ from fractions import Fraction
 HERE = os.path.dirname(os.path.abspath(__file__))
 HALF = Fraction(1, 2)
 SIDES = 8, 10, 12, 14, 16, 18, 20
+PLAIN = 16, 18, 20, 22, 24, 26, 28, 30, 32, 36, 40, 44, 48, 52, 56, 60, 64, 72, 80, 88, 96      # sides of the larger periodic cells at J2 = 0
 # ../square-range: one certificate per coupling, proved on each cell of these sides
 RANGE = [(L, Fraction(11, 20), "-0.5039504") for L in (14, 16, 18)] + [(L, Fraction(3, 5), "-0.5091575") for L in (14, 16, 18)]
 HELD = {(8, Fraction(3, 5))}                 # this cell is part of a trial of the project; its row waits until the trial ends
@@ -72,6 +73,7 @@ def open_cells(inside):
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     m.torus = lambda J2, largest=99: inside(Fraction(J2), largest)
+    m.PLAIN = max(m.PLAIN, inside(Fraction(0), 99))        # the plain infinite lattice: Left to Solve #277352, or our 10 x 10 cell
     for cell, floor, how in m.rows():
         if "_P_" not in cell:
             yield cell, floor, how
@@ -91,6 +93,9 @@ if __name__ == "__main__":
                 floor, how = best(K[L], J2)
                 cell = f"J1J2/square_{L * L}_P_{float(J2):g}" if J2 else f"Heisenberg/square_{L * L}_P"
                 out.writerow((cell, down(floor), how))
+        for L in PLAIN:
+            floor, how = best(K[SIDES[-1]], Fraction(0))
+            out.writerow((f"Heisenberg/square_{L * L}_P", down(floor), how))
         for row in open_cells(inside):
             out.writerow(row)
     for row in csv.reader(open(os.path.join(HERE, "cells.csv"))):
