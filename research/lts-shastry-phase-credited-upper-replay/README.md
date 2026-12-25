@@ -1,0 +1,3 @@
+# Credited earlier Shastry–Sutherland dimer transition upper replay
+
+Prior #324850 earlier source at 25d9063, exact credited upper-only reproduction; crossing outward .67990982398, strict gap between trial and exact dimer energy. Lower .65227935 independently reproduced separately. Not new original work, not competing phase identification, active upstream lower-only PR still pending. `credited-upper-replay.tar.gz` SHA256 84a63c11035c0820b39a5f21b306229e612874a9d52f9f2e2153f91518ccbf1c, original license and source/rounding assumptions and full replay included. No further optimization of this already established region absent a new phase question.
