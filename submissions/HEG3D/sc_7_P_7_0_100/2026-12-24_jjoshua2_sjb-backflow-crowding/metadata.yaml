@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow plane-wave determinant with capped three-body crowding (30 parameters, Muse Spark 1.3 SR refit)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "HEG3D/sc_7_P_7_0_100"
+energy_per_site: -0.00784406
+sigma_per_site: 2.85e-06
+sigma_method: "chains"
+samples: 12800
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-sc7-7-0-100/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/7b6bdea03d94df7d498eb49c3651731bc7b9a091"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/7b6bdea03d94df7d498eb49c3651731bc7b9a091/qmbl-heg3d-sc7-7-0-100/params.npz"
+  checkpoint_sha256: "a3b81f39b71c2826f6e215b39feff39f5dc0bc2e220654c01fe6e8d6efb100b1"
+  licence: "Apache-2.0"
+compute:
+  hardware: "shared CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2.0
+  notes: "Claim X-refit-sc7-rs100-muse (Muse Spark 1.3 / Muse, at account owner direction to submit own sufficiently improved PRs). Fresh direct all-electron Metropolis MCMC pooled seeds 101/202/303/404, 12800 configs, 128 chains, E=-7844.06+-2.85 uHa/e chain SE vs listed variational WAP-net -7746.55 (margin 97.51); FN-DMC projected row -7746.25. Seed means -7841.20,-7842.71,-7853.52,-7838.81; acceptance 0.675. Own-code JAX local energy; Madelung xi=-0.00920116 vs -2.837297/L; determinant real up to constant phase so log|psi| kinetic formula exact a.e.; FD local-energy diff -0.003 uHa/e; periodicity 1.6e-14; swap sign -1; exported parity 0. SR refit 30 params seeded by density scaling (u/eta x5) from sc7 rs20 state, rounds plateaued -7836..-7859 bank energies. Compression B_c mean -3.56 (c=0.9) to -236.45 (c=0.15), no positive B at c<=0.7; crowded starts 0.3 box -7849.81+-5.39, 0.15 box -7847.60+-5.93 uHa/e consistent. Full verifier score not run; disclosed. Maintainer re-measurement decides."
+paper: null
+date: "2026-12-24"
