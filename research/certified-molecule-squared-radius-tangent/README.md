@@ -1,0 +1,3 @@
+# Stronger continuum diatomic Coulomb lower proof
+
+Proof SHA256 61b38751d1c52b6f8a4fbe25f8942f4dbaa2bc5bd14d8e8b9b46ef1c39fc0812; independent audit SHA256 16b0e68b39e5e4c20740cb47a878f5db7aa5f26e7d4d0f9c2fe1c486b6cc9153. Exact squared-distance convex tangent, signed-angular Laplace positive kernel and separable radial feature lower plus Pauli Sturm/Legendre ranks. Both official source geometries and all ten rank proofs independently and freshly replayed. N2 +9.770010793462 Ha and O2 +12.763924647851 Ha relative to prior strongest registered lower bounds, not new exact energies or literature-best claims.
