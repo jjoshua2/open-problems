@@ -2044,3 +2044,47 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HEG2D/triangular_91_P_91_0_30 | -4373/125000 | -397943/125000 | HEG2D-OPT-CHARGE-TRI | ready; exact paired norm and independent replay |
 | HEG2D/triangular_169_P_169_0_30 | -4377/125000 | -739713/125000 | HEG2D-OPT-CHARGE-TRI | ready; exact paired norm and independent replay |
 | HEG2D/triangular_91_P_91_0_40 | -2657/100000 | -241787/100000 | HEG2D-OPT-CHARGE-TRI | ready; exact paired norm and independent replay |
+
+### Dec 24: completed optimized planar positive charge-mixture sweep
+
+[Remaining 37 square proofs and held-out shape transfer](https://github.com/jjoshua2/open-problems/tree/0893c0b6541bff3af2716f68e3ea9bb0e24a03e6/research/certified-heg2d-optimized-charge-weights-square-remaining). All 37 remaining selected square cases improve the live floor, twice independently replayed exact endpoints and verified rational paired norms/geometry. Together with prior section, 69/69 square and 4/4 triangular = 73/73 improved, no additional distinct cases. N114 equal-spin rs1 +.004644 Ha/e; N74 rs1 +.004575; N69 polarized rs5 +.001929. Held-out charge shape transfer chooses smallest cell at each density, refits only scalar b on each larger cell with its existing orbital stretch and norm: 54/58 numerical improvements, median 98.26% retained; seven selected positive exact transfers all improve prior; three exactly match fully refitted floors. High-density failures retained. These are auxiliary proof parameters, not physical electron density or phase conclusions. No accepted lower record.
+
+| QMBL instance | Certified physical lower E/e (Ha) | QMBL storage total lower E (Ha) | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_21_P_21_0_5 | -83557/500000 | -1754697/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_21_P_21_0_10 | -2389/25000 | -50169/25000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_21_P_21_0_20 | -51137/1000000 | -1073877/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_21_P_21_0_30 | -8733/250000 | -183393/250000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_21_P_21_0_40 | -13271/500000 | -278691/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_21_P_21_0_75 | -14433/1000000 | -303093/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_57_P_57_0_5 | -167109/1000000 | -9525213/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_57_P_57_0_10 | -95689/1000000 | -5454273/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_57_P_57_0_20 | -2051/40000 | -116907/40000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_57_P_57_0_30 | -34999/1000000 | -1994943/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_57_P_57_0_40 | -26563/1000000 | -1514091/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_57_P_57_0_75 | -577/40000 | -32889/40000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_69_P_69_0_5 | -167473/1000000 | -11555637/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_69_P_69_0_10 | -9581/100000 | -661089/100000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_69_P_69_0_20 | -25611/500000 | -1767159/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_69_P_69_0_30 | -3497/100000 | -241293/100000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_69_P_69_0_40 | -26557/1000000 | -1832433/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_69_P_69_0_75 | -14433/1000000 | -995877/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_74_P_37_37_5 | -37561/200000 | -1389757/100000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_74_P_37_37_20 | -52757/1000000 | -1952009/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_74_P_37_37_10 | -10129/100000 | -374773/50000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_74_P_37_37_30 | -8923/250000 | -330151/125000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_74_P_37_37_1 | -433033/1000000 | -16022221/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_74_P_37_37_50 | -21691/1000000 | -802567/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_90_P_45_45_30 | -3571/100000 | -32139/10000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_113_P_113_0_5 | -167379/1000000 | -18913827/1000000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_113_P_113_0_10 | -47899/500000 | -5412587/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_113_P_113_0_20 | -25641/500000 | -2897433/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_113_P_113_0_30 | -3501/100000 | -395613/100000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_113_P_113_0_40 | -13289/500000 | -1501657/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_114_P_57_57_5 | -187867/1000000 | -10708419/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_113_P_113_0_75 | -7217/500000 | -815521/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_114_P_57_57_10 | -101269/1000000 | -5772333/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_114_P_57_57_20 | -52743/1000000 | -3006351/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_114_P_57_57_30 | -35693/1000000 | -2034501/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_114_P_57_57_50 | -4339/200000 | -247323/100000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+| HEG2D/square_114_P_57_57_1 | -107181/250000 | -6109317/125000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
