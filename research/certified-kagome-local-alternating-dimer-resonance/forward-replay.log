@@ -1,0 +1,6 @@
+geometry/rotation/SU2/code compression, triangular overlap cap 2/3 PASS
+even upper 0.42500993265993264 residual strict 1.934612613536226e-06 seconds 1.1440644620015519
+odd upper 0.5222289760138715 residual strict 1.9272708964376264e-06 seconds 1.2008100550010568
+span upper 0.5254931013179571 residual strict 1.926760223830388e-06 seconds 1.2788202119991183
+simultaneous NN matching average upper 0.32761715699770183
+EXACT ROWS MATCH (fresh strict residual)

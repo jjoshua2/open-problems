@@ -1,0 +1,58 @@
+[
+  {
+    "instance": "Heisenberg/kagome_inf",
+    "kind": "even",
+    "upper": "2524559/5940000",
+    "geometric_cap": "2/3",
+    "outside_lower": "3415441/5940000",
+    "den": 1000000,
+    "scale": 4294967296,
+    "residual_margin": "278807060653696273/144115188075855872000000",
+    "witness": {
+      "kind": "even",
+      "a": "1907/5000",
+      "b": "3093/10000",
+      "lam": "297/500",
+      "c": "-1554359/1000000",
+      "uniform_screen": 0.44728283079427444
+    }
+  },
+  {
+    "instance": "Heisenberg/kagome_inf",
+    "kind": "odd",
+    "upper": "5421259/10381000",
+    "geometric_cap": "2/3",
+    "outside_lower": "4959741/10381000",
+    "den": 1000000,
+    "scale": 4294967296,
+    "residual_margin": "555498015426463801/288230376151711744000000",
+    "witness": {
+      "kind": "odd",
+      "a": "1137/5000",
+      "b": "3863/10000",
+      "lam": "10381/10000",
+      "c": "-1844029/1000000",
+      "uniform_screen": 0.7277372670288812
+    }
+  },
+  {
+    "instance": "Heisenberg/kagome_inf",
+    "kind": "span",
+    "upper": "5103589/9712000",
+    "geometric_cap": "2/3",
+    "outside_lower": "4608411/9712000",
+    "den": 1500000,
+    "scale": 4294967296,
+    "residual_margin": "555350824068789103/288230376151711744000000",
+    "witness": {
+      "kind": "span",
+      "a": "151/625",
+      "b": "237/625",
+      "lam": "607/625",
+      "c": "-906131/500000",
+      "uniform_screen": 0.7154864061313603
+    },
+    "avg_matching_upper": "264243607043/806562176000",
+    "avg_matching_geom_cap": "5/12"
+  }
+]
