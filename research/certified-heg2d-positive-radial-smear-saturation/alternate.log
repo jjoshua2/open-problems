@@ -1,0 +1,6 @@
+all five radial shell approximations exact via independent projected-CDF integration
+35 shell pool costs exact via cumulative integration; all defects exact via truncated relative-distance square
+finite 350 all endpoints independently directed, gains 208 shape 169 additional pool 39
+tdl 126 all endpoints independently directed, gains 84 shape 81 additional pool 3
+asymptotic all seven exact directed; .5,1 = ['4763537563/500000000000', '11993709123/200000000000']
+all 73 independent kinetic shell lower floors strict elementary gains, 0 active wins; ratio upper 0.00668239534377486
