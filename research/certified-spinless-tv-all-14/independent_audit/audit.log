@@ -1,0 +1,52 @@
+LOCAL CAR chain V100 100 a100 100 centered True directed offdiag sign counts 896 0
+COVERAGE chain 32 physical edges 32 each 7 site cover 8
+EXACT LOCAL FLOOR tV/chain_32_P_16_1 min residual 498749488622 per -9449/16800 total -9449/525
+MATCH tV/chain_32_P_16_1 -9449/525 -0.5624404761904762 deterministic ED calibration
+LOCAL CAR chain V100 200 a100 100 centered True directed offdiag sign counts 896 0
+COVERAGE chain 32 physical edges 32 each 7 site cover 8
+EXACT LOCAL FLOOR tV/chain_32_P_16_2 min residual 498586226301 per -7801/16800 total -7801/525
+MATCH tV/chain_32_P_16_2 -7801/525 -0.4643452380952381 deterministic ED calibration
+LOCAL CAR chain V100 400 a100 100 centered True directed offdiag sign counts 896 0
+COVERAGE chain 32 physical edges 32 each 7 site cover 8
+EXACT LOCAL FLOOR tV/chain_32_P_16_4 min residual 498507710684 per -667/2100 total -5336/525
+MATCH tV/chain_32_P_16_4 -5336/525 -0.31761904761904763 deterministic ED calibration
+INDEPENDENT PROJECTOR 4 5 spectral blocks [(-4, 1), (-2, 4), (0, 6), (2, 4), (4, 1)] den 384 rank 5 K -12 gap 2
+TEMPLE 4 5 1/100 mean 2 variance 11/8 lo -172513/14400
+MATCH tV/square_16_P_5_0.01 -172513/14400 -0.7487543402777778 deterministic ED calibration
+INDEPENDENT PROJECTOR 4 5 spectral blocks [(-4, 1), (-2, 4), (0, 6), (2, 4), (4, 1)] den 384 rank 5 K -12 gap 2
+TEMPLE 4 5 1/10 mean 2 variance 11/8 lo -17003/1440
+MATCH tV/square_16_P_5_0.1 -17003/1440 -0.7379774305555555 deterministic ED calibration
+INDEPENDENT PROJECTOR 4 5 spectral blocks [(-4, 1), (-2, 4), (0, 6), (2, 4), (4, 1)] den 384 rank 5 K -12 gap 2
+TEMPLE 4 5 12/25 mean 2 variance 11/8 lo -3687/325
+MATCH tV/square_16_P_5_1 -3687/325 -0.7090384615384615 deterministic ED calibration
+LOCAL CAR square V100 1000 a100 100 centered False directed offdiag sign counts 2304 768
+COVERAGE square 4 physical edges 32 each 6 site cover 9
+EXACT LOCAL FLOOR tV/square_16_P_5_10 min residual 495785768580 per -36773/57600 total -36773/3600
+MATCH tV/square_16_P_5_10 -36773/3600 -0.6384201388888889 deterministic ED calibration
+INDEPENDENT PROJECTOR 6 13 spectral blocks [(-4, 1), (-3, 4), (-2, 4), (-1, 4), (0, 10), (1, 4), (2, 4), (3, 4), (4, 1)] den 40320 rank 13 K -28 gap 1
+TEMPLE 6 13 1/100 mean 20/3 variance 125/36 lo -125143/4480
+MATCH tV/square_36_P_13_0.01 -125143/4480 -0.775936259920635 deterministic ED calibration
+INDEPENDENT PROJECTOR 6 13 spectral blocks [(-4, 1), (-3, 4), (-2, 4), (-1, 4), (0, 10), (1, 4), (2, 4), (3, 4), (4, 1)] den 40320 rank 13 K -28 gap 1
+TEMPLE 6 13 1/10 mean 20/3 variance 125/36 lo -439/16
+MATCH tV/square_36_P_13_0.1 -439/16 -0.7621527777777778 deterministic ED calibration
+LOCAL CAR square V100 100 a100 20 centered False directed offdiag sign counts 2304 768
+COVERAGE square 6 physical edges 72 each 6 site cover 9
+EXACT LOCAL FLOOR tV/square_36_P_13_1 min residual 498711908762 per -10811/14400 total -10811/400
+MATCH tV/square_36_P_13_1 -10811/400 -0.7507638888888889 deterministic ED calibration
+LOCAL CAR square V100 1000 a100 100 centered False directed offdiag sign counts 2304 768
+COVERAGE square 6 physical edges 72 each 6 site cover 9
+EXACT LOCAL FLOOR tV/square_36_P_13_10 min residual 495785768580 per -4151/7200 total -4151/200
+MATCH tV/square_36_P_13_10 -4151/200 -0.5765277777777778 deterministic ED calibration
+LOCAL CAR square V100 100 a100 50 centered True directed offdiag sign counts 2304 768
+COVERAGE square 8 physical edges 128 each 6 site cover 9
+EXACT LOCAL FLOOR tV/square_64_P_32_1 min residual 497182956682 per -360823507/576000000 total -360823507/9000000
+MATCH tV/square_64_P_32_1 -360823507/9000000 -0.6264296996527777 stochastic comparator, new deterministic floor
+LOCAL CAR square V100 200 a100 100 centered True directed offdiag sign counts 2304 768
+COVERAGE square 8 physical edges 128 each 6 site cover 9
+EXACT LOCAL FLOOR tV/square_64_P_32_2 min residual 495865625282 per -277/600 total -2216/75
+MATCH tV/square_64_P_32_2 -2216/75 -0.46166666666666667 stochastic comparator, new deterministic floor
+LOCAL CAR square V100 400 a100 100 centered True directed offdiag sign counts 2304 768
+COVERAGE square 8 physical edges 128 each 6 site cover 9
+EXACT LOCAL FLOOR tV/square_64_P_32_4 min residual 494912743995 per -3881/14400 total -3881/225
+MATCH tV/square_64_P_32_4 -3881/225 -0.2695138888888889 stochastic comparator, new deterministic floor
+PASS 14 ED calibration 11 new stochastic comparator floors 3

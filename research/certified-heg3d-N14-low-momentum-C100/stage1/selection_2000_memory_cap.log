@@ -1,0 +1,18 @@
+products parents 2500 candidates 2131999 selected 100000
+resid parent 0 candidates 0
+resid parent 200 candidates 2165184
+resid parent 400 candidates 4273474
+resid parent 600 candidates 6361857
+resid parent 800 candidates 8414056
+resid parent 1000 candidates 10363843
+resid parent 1200 candidates 12179213
+resid parent 1400 candidates 14001945
+resid parent 1600 candidates 15839335
+resid parent 1800 candidates 17610679
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+/bin/bash: line 100:    14 Aborted                 ./select_low 16 2000 100000 50000 2500 > selected.txt
+
+real	0m31.826s
+user	0m30.097s
+sys	0m1.715s

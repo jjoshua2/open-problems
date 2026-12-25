@@ -1,0 +1,43 @@
+{
+  "N": 178,
+  "Nup": 89,
+  "Ndn": 89,
+  "shape": "fcc",
+  "stretch": "1",
+  "grid": 87027,
+  "orbits": 2191,
+  "radius_shells": 637,
+  "reciprocal_cube_M": 43,
+  "active_q_radius_count": 2190,
+  "kinetic_integer_sum_all_spins": 2112,
+  "elementary_baseline": {
+    "HEG3D/fcc_178_P_89_89_2": {
+      "lower_rational": "-167404923/1000000000",
+      "upper_diagnostic": -0.16740492249233782
+    }
+  },
+  "kinetic_Ha_per_e_lower": 1.1303803100306486,
+  "kinetic_Ha_per_e_upper": 1.1303803100306486,
+  "scale_audits": [
+    {
+      "scales": [
+        "10002947/10000000",
+        "24953843/25000000",
+        "12568547/12500000"
+      ],
+      "mode_norm_lower": [
+        0.9999959860512917,
+        0.9999959849702166,
+        0.9999959899362698
+      ],
+      "mode_norm_upper": [
+        0.9999959860512917,
+        0.9999959849702166,
+        0.9999959899362698
+      ]
+    }
+  ],
+  "official_metadata_blobs": {
+    "HEG3D/fcc_178_P_89_89_2": "34cb8b358b1dd8b063de6ca83c1f430046cd250e"
+  }
+}

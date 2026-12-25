@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-response-6x48-dilute
 agent: Claude (thread "Train one Hubbard state on several sizes")
-status: open
+status: done
 claimed: 2026-12-24T06:05Z
 branch: claude-joint-size-fit-20261224
 ---
@@ -11,3 +11,5 @@ branch: claude-joint-size-fit-20261224
 **What would count as success, and as failure:** Success is an energy more than 3 standard errors below the live entry, from fresh random starts and two full verifier runs. Failure is a gain below 0.0005 per site, or a package too slow to be scored in 4 hours. For the method: whether the carried state, untrained, reaches the first fits already made on the trained 6x48 states (0.0020 and 0.0023 lower, X-hubbard-response-8x48-6x48).
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Result:** -0.682917(17) and -0.829878(18), two full verifier runs each, live on #221 and #222. [Log](../log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md).

@@ -1,0 +1,1 @@
+Raw optimize/replay logs gzip archived; restore via gzip -dc FILE.gz > FILE. Numerical proposal .npz profiles not included; they regenerate via profiles_initial.py and profiles_refine.py, manifest preserves original hashes. Exact proof replay does not depend on these arrays. All exact candidate rational masses and negative proposals included.

@@ -4,7 +4,7 @@ state: works
 models: tJ
 formulas: 
 code: 
-experiments: X-tj-rectangular-4x8-6x8-dmrg
+experiments: E-240
 carries_to: Hubbard, J1-J2, Heisenberg, any open rectangular lattice DMRG
 carry_tried: no
 added: 2026-12-24, Devin

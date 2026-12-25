@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: Hchain
 formulas: hydrogen-chain-gaussian-basis, mps-energy-and-truncation-error
 tests: full configuration interaction on 6 and 10 atoms; published DMRG on 30 atoms and FCIQMC on 20; kernel against the complete sum over connected configurations on samples of the 22-atom states (README and checks/ in the folder)
-experiments: O-43, X-hchain-mps-long
+experiments: O-43, E-302
 added: 2026-12-24, Claude
 ---
 

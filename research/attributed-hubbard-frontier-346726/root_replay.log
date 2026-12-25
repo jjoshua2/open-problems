@@ -1,0 +1,50 @@
+  33.2 s  lower bound: 458 operators, 724441 functions E_n, 1042 linear equalities
+  55.7 s  stored solution unpacked
+ 247.6 s  300 steps, energy of the approximate solution -0.803259
+ 281.4 s  dual value -0.80351080, loss from positivity 3.5e-08, residual 1.0e-11, rounding 8.5e-08
+ 281.9 s  E_0 / 64 >= -0.80351092
+ 281.9 s  upper bound: 36 determinants
+ 282.3 s  determinant 1 of 36
+ 283.4 s  determinant 2 of 36
+ 284.5 s  determinant 3 of 36
+ 286.4 s  determinant 4 of 36
+ 288.8 s  determinant 5 of 36
+ 291.7 s  determinant 6 of 36
+ 295.3 s  determinant 7 of 36
+ 298.6 s  determinant 8 of 36
+ 301.4 s  determinant 9 of 36
+ 304.5 s  determinant 10 of 36
+ 308.1 s  determinant 11 of 36
+ 312.2 s  determinant 12 of 36
+ 317.0 s  determinant 13 of 36
+ 322.5 s  determinant 14 of 36
+ 327.3 s  determinant 15 of 36
+ 333.1 s  determinant 16 of 36
+ 338.6 s  determinant 17 of 36
+ 345.2 s  determinant 18 of 36
+ 352.3 s  determinant 19 of 36
+ 359.7 s  determinant 20 of 36
+ 368.7 s  determinant 21 of 36
+ 377.7 s  determinant 22 of 36
+ 389.7 s  determinant 23 of 36
+ 400.6 s  determinant 24 of 36
+ 411.0 s  determinant 25 of 36
+ 421.7 s  determinant 26 of 36
+ 432.0 s  determinant 27 of 36
+ 442.8 s  determinant 28 of 36
+ 453.7 s  determinant 29 of 36
+ 465.8 s  determinant 30 of 36
+ 476.8 s  determinant 31 of 36
+ 488.9 s  determinant 32 of 36
+ 505.6 s  determinant 33 of 36
+ 521.9 s  determinant 34 of 36
+ 535.7 s  determinant 35 of 36
+ 548.8 s  determinant 36 of 36
+ 550.0 s  norm 1 error 5.36e-09, energy -43.5591 error 8.89e-06, spin leak 2.77e-07, |c| norm 161
+ 550.0 s  variational energy per site -0.68061050, errors: norm 5.4e-09, energy 8.9e-06, spin leak 2.8e-07
+ 550.0 s  E_0 / 64 <= -0.68060822
+{"interval": ["-0.803511", "-0.680608"]}
+
+real	9m10.236s
+user	9m5.088s
+sys	0m4.654s

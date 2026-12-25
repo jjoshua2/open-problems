@@ -1,0 +1,195 @@
+ublished": "DMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0062592(1)",
+            "note": "SM Table IX, N = 64, row E_DMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 293; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table IX, N = 64, row E_DMC, column rs = 125 (layout text line 293)",
+              "reported_as": "\u22120.0062592(1) Ha/el.",
+              "conversion": "-0.0062592 x 64 = -0.4005888; sigma 1E-7 x 64 = 0.0000064",
+              "note": "record row; ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#42 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "official_path": "data/HEG3D/bcc_64_P_64_0_125.json",
+      "listed": [
+        {
+          "energy": -0.39955776,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 1.92e-06
+        },
+        {
+          "energy": -0.4005888,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 6.4e-06
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "bcc",
+      "n_sites": 64,
+      "boundary": "P",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/bcc_64_P_32_32_125",
+      "rows": [
+        {
+          "energy": -0.3992192,
+          "sigma": 6.4e-06,
+          "energy_variance": 2.05e-06,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal",
+          "method_as_published": "VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0062378(1)",
+            "note": "SM Table X, N = 64, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 314; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_VMC, column rs = 125 (layout text line 314)",
+              "reported_as": "\u22120.0062378(1) Ha/el.",
+              "conversion": "-0.0062378 x 64 = -0.3992192; sigma 1E-7 x 64 = 0.0000064",
+              "note": "antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); VMC: variational; printed sigma_v^2 = 0.00000205(1) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#34 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        },
+        {
+          "energy": -0.4006208,
+          "sigma": 6.4e-06,
+          "energy_variance": null,
+          "dof": 64,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJ",
+          "method_detail": "antiferromagnetic bcc crystal; extrapolated: \u0394\u03c4 \u2192 0",
+          "method_as_published": "DMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-20",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-20",
+            "method": "source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+            "reported_as": "\u22120.0062597(1)",
+            "note": "SM Table X, N = 64, row E_DMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 316; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-10",
+              "scope": "value",
+              "method": "PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \"Dated: May 25, 2022\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)",
+              "location": "SM Table X, N = 64, row E_DMC, column rs = 125 (layout text line 316)",
+              "reported_as": "\u22120.0062597(1) Ha/el.",
+              "conversion": "-0.0062597 x 64 = -0.4006208; sigma 1E-7 x 64 = 0.0000064",
+              "note": "record row; antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \"5.086 in a bcc simulation cell (for crystal phases)\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\"Hence we do not twist average our crystal energies\"); DMC: SM caption silent on time step; main text says \"Our DMC energies were extrapolated linearly or quadratically to zero time step\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)",
+              "source_entry": "RP1a-azadi-bcc-fcc-I-II#35 (qmbl-verify 2026-11-10b)"
+            }
+          },
+          "artifacts": {
+            "libraries": [
+              {
+                "name": "CASINO",
+                "version": null,
+                "url": "https://vallico.net/casinoqmc/"
+              }
+            ],
+            "libraries_read_from": {
+              "quote": "The casino package was used for all our QMC calculations [35].",
+              "location": "arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)",
+              "checked_on": "2026-10-22",
+              "pass": "passes/code/libraries-2026-10-22.json"
+            }
+          }
+        }
+      ],
+      "sha": "df9005bcfa4190f9905e96de996dfec082f84e60",
+      "official_path": "data/HEG3D/bcc_64_P_32_32_125.json",
+      "listed": [
+        {
+          "energy": -0.3992192,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 6.4e-06
+        },
+        {
+          "energy": -0.4006208,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 6.4e-06
+        }
+      ]
+    }
+  ],
+  "verifier_basis_sha": "e02eb132b4e63d4aac9c431750c3520a491c13d3"
+}

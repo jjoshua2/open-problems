@@ -1,0 +1,1 @@
+Root independent selected replay finished exit 0, same 21 exact rational floors, selected scales and total energy. Independent norm/geometry audit and baseline exact comparison passed. Reconstruct split files with `cat FILE.part* > FILE` and run manifest SHA256 check.

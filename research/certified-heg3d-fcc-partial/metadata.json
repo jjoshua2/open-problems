@@ -1,0 +1,762 @@
+{
+  "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "verifier_basis_source": "quantum-many-body-leaderboard/verifier@83528b6fd8fe40032b6ff8f5d33c30b8a3db42be/qrec_verify/continuum.py",
+  "verifier_basis_sha": "e02eb132b4e63d4aac9c431750c3520a491c13d3",
+  "registry_checked_blob": "77ee1d061dc182908efc7cc71da63b8e718c3a96",
+  "instances": [
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_30",
+      "sha": "4015e0d2a016a0485c34151ca33c0eef111763eb",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_30.json",
+      "listed": [
+        {
+          "energy": -3.140676,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000084
+        },
+        {
+          "energy": -3.159016,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00007
+        },
+        {
+          "energy": -3.153094,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000084
+        },
+        {
+          "energy": -3.1672858,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000007
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_40",
+      "sha": "d8e53a77062a717bc667daea9ca842c7040e6ab3",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_40.json",
+      "listed": [
+        {
+          "energy": -2.447186,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.00007
+        },
+        {
+          "energy": -2.461368,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000042
+        },
+        {
+          "energy": -2.455348,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000056
+        },
+        {
+          "energy": -2.466695,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000056
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_50",
+      "sha": "21f91f061b54e697962c3222a1a42af004838368",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_50.json",
+      "listed": [
+        {
+          "energy": -2.00781,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000056
+        },
+        {
+          "energy": -2.019626,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000028
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 60,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_60",
+      "sha": "1fa1404cdb594c3527e9b682bbccda073f8dbb9d",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_60.json",
+      "listed": [
+        {
+          "energy": -1.704206,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000042
+        },
+        {
+          "energy": -1.714342,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000028
+        },
+        {
+          "energy": -1.708882,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000042
+        },
+        {
+          "energy": -1.7171924,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000056
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 70,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_70",
+      "sha": "1dd0f53ad0d5c16aa89d70f3c5d1d441e4c78701",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_70.json",
+      "listed": [
+        {
+          "energy": -1.481508,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000042
+        },
+        {
+          "energy": -1.490496,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000014
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_80",
+      "sha": "13a250a6e6a3a0e908b9c874a4c40dc43e9450c6",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_80.json",
+      "listed": [
+        {
+          "energy": -1.310946,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000028
+        },
+        {
+          "energy": -1.31915,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000014
+        },
+        {
+          "energy": -1.314096,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000042
+        },
+        {
+          "energy": -1.3209364,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.000007
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 140,
+      "boundary": "P",
+      "params": {
+        "N_up": 105,
+        "N_dn": 35,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_140_P_105_35_100",
+      "sha": "6f4555997f7df96e6544e9654e82fc40c265319d",
+      "official_path": "data/HEG3D/fcc_140_P_105_35_100.json",
+      "listed": [
+        {
+          "energy": -1.069628,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000028
+        },
+        {
+          "energy": -1.0751244,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000084
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_30",
+      "sha": "1a58741c7be00ffabb4dc411eb3a3cab262833df",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_30.json",
+      "listed": [
+        {
+          "energy": -4.2207128,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0001128
+        },
+        {
+          "energy": -4.240246,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000564
+        },
+        {
+          "energy": -4.2371628,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000094
+        },
+        {
+          "energy": -4.2513944,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000188
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_40",
+      "sha": "f36ccb6fe65b20076a5aa131ce03b03f605984bd",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_40.json",
+      "listed": [
+        {
+          "energy": -3.2886464,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000752
+        },
+        {
+          "energy": -3.304006,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000376
+        },
+        {
+          "energy": -3.2997384,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000094
+        },
+        {
+          "energy": -3.31140568,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00001128
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_50",
+      "sha": "15f26b775310589716f90019dc559e3239661872",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_50.json",
+      "listed": [
+        {
+          "energy": -2.6961832,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000564
+        },
+        {
+          "energy": -2.7110164,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000188
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 60,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_60",
+      "sha": "e765217beb492b0a6c72cac2a4a911ed31f535f6",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_60.json",
+      "listed": [
+        {
+          "energy": -2.2884112,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000564
+        },
+        {
+          "energy": -2.301308,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000188
+        },
+        {
+          "energy": -2.2946152,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000376
+        },
+        {
+          "energy": -2.30516952,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00001316
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 70,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_70",
+      "sha": "8bbddbf36231cd52558cd663b5293c2a80b7bda4",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_70.json",
+      "listed": [
+        {
+          "energy": -1.9887204,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000564
+        },
+        {
+          "energy": -2.0007524,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000188
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_80",
+      "sha": "8e69565450b0a813997110cd932b5faf623e4e43",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_80.json",
+      "listed": [
+        {
+          "energy": -1.759774,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000376
+        },
+        {
+          "energy": -1.7707908,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000188
+        },
+        {
+          "energy": -1.7639852,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000376
+        },
+        {
+          "energy": -1.77310508,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00001692
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 188,
+      "boundary": "P",
+      "params": {
+        "N_up": 141,
+        "N_dn": 47,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_188_P_141_47_100",
+      "sha": "cff7bc3350b0a2c07bec729899fdfc20dd5a186a",
+      "official_path": "data/HEG3D/fcc_188_P_141_47_100.json",
+      "listed": [
+        {
+          "energy": -1.436508,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000188
+        },
+        {
+          "energy": -1.44328352,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00001504
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_30",
+      "sha": "93741781bb171010d38aae3b09d3e333b4341b82",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_30.json",
+      "listed": [
+        {
+          "energy": -5.478288,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000122
+        },
+        {
+          "energy": -5.5014192,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        },
+        {
+          "energy": -5.4990036,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.000122
+        },
+        {
+          "energy": -5.5162788,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_40",
+      "sha": "c10fac759fdd78225bdfe66fcf5029f65f1f39c9",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_40.json",
+      "listed": [
+        {
+          "energy": -4.2645832,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000976
+        },
+        {
+          "energy": -4.2867872,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        },
+        {
+          "energy": -4.2789304,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0001464
+        },
+        {
+          "energy": -4.2965472,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_50",
+      "sha": "8ee940d3dc5b71cf8ec806beeeddac7a8f9c6038",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_50.json",
+      "listed": [
+        {
+          "energy": -3.4988136,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000732
+        },
+        {
+          "energy": -3.5176992,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 60,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_60",
+      "sha": "506b76e4e4ed101b27c8709c9592cb0c7e028093",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_60.json",
+      "listed": [
+        {
+          "energy": -2.96948,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000732
+        },
+        {
+          "energy": -2.98611836,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.00001952
+        },
+        {
+          "energy": -2.977288,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000976
+        },
+        {
+          "energy": -2.991074,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 70,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_70",
+      "sha": "40d26cad4c1aa82f812963f844c5b227909ec84b",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_70.json",
+      "listed": [
+        {
+          "energy": -2.5799096,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000732
+        },
+        {
+          "energy": -2.5961356,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_80",
+      "sha": "29a4eb5c0acf91cba6fa0161e404bbffd32e556f",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_80.json",
+      "listed": [
+        {
+          "energy": -2.283596,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000488
+        },
+        {
+          "energy": -2.2978212,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        },
+        {
+          "energy": -2.2890372,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000732
+        },
+        {
+          "energy": -2.3008712,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    },
+    {
+      "model": "HEG3D",
+      "lattice": "fcc",
+      "n_sites": 244,
+      "boundary": "P",
+      "params": {
+        "N_up": 183,
+        "N_dn": 61,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG3D/fcc_244_P_183_61_100",
+      "sha": "4e8945b8a2d8b1d01c0ccc9fb7e1914107871f8d",
+      "official_path": "data/HEG3D/fcc_244_P_183_61_100.json",
+      "listed": [
+        {
+          "energy": -1.86416,
+          "method": "VMC",
+          "bound_type": "variational",
+          "sigma": 0.0000244
+        },
+        {
+          "energy": -1.8727976,
+          "method": "FN-DMC",
+          "bound_type": "projected",
+          "sigma": 0.0000244
+        }
+      ]
+    }
+  ]
+}

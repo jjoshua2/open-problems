@@ -1,0 +1,13 @@
+products parents 1000 higher-parent 2500 candidates 1058575 selected 50000
+resid parent 0 candidates 7299
+resid parent 200 candidates 1411857
+resid parent 400 candidates 2800709
+resid parent 600 candidates 4032890
+resid parent 800 candidates 5370558
+residual selected 50000 all 6538207 combined 100000
+rank 5 selected 73412
+rank 6 selected 26588
+
+real	0m13.749s
+user	0m12.318s
+sys	0m1.428s

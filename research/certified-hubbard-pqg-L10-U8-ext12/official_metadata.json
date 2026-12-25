@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Hubbard/square_100_P_50_4",
+    "n": 100,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 50,
+      "U": 4
+    },
+    "listed_variational": {
+      "e": -85.85,
+      "b": "variational",
+      "s": null,
+      "method": "VMC",
+      "notes": "Table II, row '10 \u00d7 10', column 'U = 4, K = 1' | Same row's quoted QMC value (-0.8612(4)) matches instance exact_per_site -0.8612 exactly.",
+      "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+    },
+    "listed_exact": {
+      "e": -86.12,
+      "b": "exact",
+      "s": 0.04,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-86.12(4)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 100 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "listed_best": {
+      "e": -86.12,
+      "b": "exact",
+      "s": 0.04,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-86.12(4)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 100 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "sha": "7258a3016d997491efd921646cb9b6ef76c30684",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_100_P_50_4.json"
+  },
+  {
+    "id": "Hubbard/square_100_P_50_8",
+    "n": 100,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 50,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -52.492,
+      "b": "variational",
+      "s": null,
+      "method": "VMC",
+      "notes": "RECORD-flagged row. Half filling, PBC, U = 8. Journal and arXiv:2507.02644v2 print the same value. Instance, PBC, U = 8, t' = 0, filling and bound_type variational agree; no sigma printed anywhere in journal main text or SI (prior pass: also not in Code Ocean capsule). No duplicate on the instance. The instance also carries Qin et al.'s exact AFQMC -52.54(3); the NQS value sits 1.6 sigma(AFQMC) above it, so the is_record flag must mean best variational, not the instance record.",
+      "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6"
+    },
+    "listed_exact": {
+      "e": -52.54,
+      "b": "exact",
+      "s": 0.03,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-52.54(3)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 8. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 200 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "listed_best": {
+      "e": -52.54,
+      "b": "exact",
+      "s": 0.03,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-52.54(3)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 8. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 200 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "sha": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_100_P_50_8.json"
+  },
+  {
+    "id": "Hubbard/square_100_P_50_6",
+    "n": 100,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 50,
+      "U": 6
+    },
+    "listed_variational": {
+      "e": -65.5,
+      "b": "variational",
+      "s": null,
+      "method": "VMC",
+      "notes": "Table II, row '10 \u00d7 10', column 'U = 6, K = 1' | Same row's quoted QMC value (-0.6580(2)) matches instance exact_per_site -0.658 exactly.",
+      "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+    },
+    "listed_exact": {
+      "e": -65.8,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-65.80(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 6. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 150 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "listed_best": {
+      "e": -65.8,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-65.80(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 6. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 150 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "sha": "d9e5ce23b1d0379acae49acfad4c93f20772f2d6",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_100_P_50_6.json"
+  },
+  {
+    "id": "Hubbard/square_100_P_50_2",
+    "n": 100,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 50,
+      "U": 2
+    },
+    "listed_variational": {
+      "e": -116.77,
+      "b": "variational",
+      "s": null,
+      "method": "VMC",
+      "notes": "Table II, row '10 \u00d7 10', column 'U = 2, K = 1' | Same row's quoted QMC value (-1.1690(8)) matches instance exact_per_site -1.16908 to displayed precision.",
+      "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924"
+    },
+    "listed_exact": {
+      "e": -116.908,
+      "b": "exact",
+      "s": 0.004,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-116.908(4)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 2. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 50 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "listed_best": {
+      "e": -116.908,
+      "b": "exact",
+      "s": 0.004,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-116.908(4)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 10 x 10 square, N = 100, PBC, half filling N_up = N_dn = 50 (spin-balanced, n = 1), U = 2. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 100, einf 50 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "sha": "cd28fd28ece4d15842c5089a43e29beaeead2664",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_100_P_50_2.json"
+  }
+]

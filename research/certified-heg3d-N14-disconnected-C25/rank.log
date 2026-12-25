@@ -1,0 +1,11 @@
+Extra 3000
+parent 0 candidates 0
+parent 50 candidates 1332380
+parent 100 candidates 2631763
+parent 150 candidates 3830090
+residual top 10000 all 5008066
+product candidates 859875, selected total 20000
+
+real	0m12.955s
+user	0m11.266s
+sys	0m1.666s

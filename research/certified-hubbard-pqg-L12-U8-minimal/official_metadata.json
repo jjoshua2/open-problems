@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Hubbard/square_144_P_72_8",
+    "n": 144,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 72,
+      "U": 8
+    },
+    "listed_variational": {
+      "e": -75.5136,
+      "b": "variational",
+      "s": null,
+      "method": "VMC",
+      "notes": "RECORD-flagged row. Journal and arXiv:2507.02644v2 print the same value. Instance, PBC, U = 8, t' = 0, filling and bound_type variational agree; no sigma printed anywhere in journal main text or SI (prior pass: also not in Code Ocean capsule). No duplicate on the instance. Instance also carries AFQMC -75.54(2) exact (the SI quotes -0.5246(1)).",
+      "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6"
+    },
+    "listed_exact": {
+      "e": -75.54,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-75.54(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 12 x 12 square, N = 144, PBC, half filling N_up = N_dn = 72 (spin-balanced, n = 1), U = 8. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 144, einf 288 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "listed_best": {
+      "e": -75.54,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-75.54(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 12 x 12 square, N = 144, PBC, half filling N_up = N_dn = 72 (spin-balanced, n = 1), U = 8. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 144, einf 288 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "sha": "f54320ca2322bba162ada0303b7dea227e773e62",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_144_P_72_8.json"
+  }
+]

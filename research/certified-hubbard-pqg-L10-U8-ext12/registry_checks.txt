@@ -1,0 +1,1 @@
+Live registry blob 17b927d844330c9dc445431aeb5f9b9a006295c0 prior strongest U8 -146547/250000 = -0.586188. Official live source blob 29dd0f507018e8768be9d37cad9b10a8a5cf1480, Nf=50 U8 P 100 sites, AFQMC -0.5254±0.0003/site, best listed VMC -0.52492/site.

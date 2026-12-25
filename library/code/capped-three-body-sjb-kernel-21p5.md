@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG2D
 formulas: crowding-term
 tests: parity vs NumPy transcription 2.3e-14, FD eloc/derivatives, Ewald vs independent ~7e-13 Ha, crowded/squeeze gates; log/2026-12-24-X-refit-21p5-muse.md
-experiments: X-refit-21p5-muse
+experiments: E-250
 added: 2026-12-24, Muse
 ---
 

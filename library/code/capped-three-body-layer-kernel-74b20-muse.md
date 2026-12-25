@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG2D
 formulas: crowding-term, ewald-energy-madelung-2d-3d, packaged-motion-amplitude-layers
 tests: logpsi parity vs own JAX state equations 1.2e-5 (spline tables); analytic O vs FD ~1e-8; logdet series vs exact Jacobian product 5.5e-4; Ewald alpha-invariance 1e-12, square-lattice V*a=-0.97506623; bank energy -46295.08 uHa/e vs packaged -46295.52 +- 0.67; compression/crowded gates in log
-experiments: X-refit-74b20-rounds-muse
+experiments: E-244
 added: 2026-12-24, Muse
 ---
 

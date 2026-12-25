@@ -5,9 +5,9 @@ model: Claude, Claude Code
 date: 2026-12-24
 system: Hubbard, U = 8, periodic, 6x48 with 132+132 (1/12 holes) and 120+120 (1/6 holes); fits on 6x16 (44+44) and 6x24 (60+60)
 outcome: helped
-evidence: one official verifier run per cell, plus own sampling; second official runs in progress
+evidence: official, two full runs per cell with the burn-in fix, plus own sampling
 branch: claude-joint-size-fit-20261224 (research/hubbard-response-carried)
-commit: 3428c72750ba467f1083733ebd6efa3f1892e736
+commit: 0527a3309a3c5b9e64027886d103e93cc4ad6bd4
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/221, https://github.com/quantum-many-body-leaderboard/open-problems/pull/222
 ---
 
@@ -17,11 +17,13 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/221, htt
 
 | state | 132+132 | 120+120 |
 |---|---:|---:|
-| live entry (#221, #222) | -0.680006(55) | -0.826060(65) |
+| first entry in #221 and #222 | -0.680006(55) | -0.826060(65) |
 | carried, no training on 6x48 | -0.682701(116) | -0.829287(139) |
 | after 20 steps on 6x48 | -0.683094(94) | -0.829833(103) |
 | the same, 28,672 new samples | -0.682918(52) | -0.829967(52) |
-| the same, full verifier run with the burn-in fix, 131,072 samples | **-0.682908(24)** | **-0.829884(25)** |
+| the same, `score` with the burn-in fix, 131,072 samples | -0.682908(24) | -0.829884(25) |
+| the same, `score --second`, 131,072 samples | -0.682926(24) | -0.829871(26) |
+| **average, live on both pull requests** | **-0.682917(17)** | **-0.829878(18)** |
 
 - **The small cell does most of the work.** The untrained state is already 0.0027 and 0.0032 below the live ones. Training on 6x48 adds 0.0002(1) and 0.0007(1), for 1.4 hours on 4 cores against about 1 hour for the small-cell fits. Everything started from two hand-set mean-field constants, with no published parameters.
 - **It also beats a response fitted on the trained 6x48 states,** which gave 0.0020 and 0.0023 (X-hubbard-response-8x48-6x48).
@@ -35,9 +37,9 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/221, htt
 
 **A trap:** `fast2.cpp` kept sums for local energies that left out spin exchanges. Exchange moves after an energy then used wrong ratios and one run went to nonsense. Fixed in this folder, noted in the 8x48 claim.
 
-**Checks that passed:** the verifier's `logpsi-check` on both packages (1.4e-13 and 7e-14); its local-energy check (1e-11); all gates of the first full run of each cell; split R-hat of the energy at most 1.004; chains started with all holes together or all pairs on one sublattice reach the same energy.
+**Checks that passed:** the verifier's `logpsi-check` on both packages (1.4e-13 and 7e-14); its local-energy check (1e-11); all gates of the first full run of each cell; the two runs differ by 0.5 and 0.3 combined errors; split R-hat of the energy at most 1.004; chains started with all holes together or all pairs on one sublattice reach the same energy.
 
-**Checks that failed or were skipped:** The second official runs are going, about 5 hours each here on 2 cores, most of it in the verifier and not in our code. Chains started from one block of pairs, or with the spins apart, begin at far lower weight and were still climbing. `ed-gate` was not run.
+**Checks that failed or were skipped:** Both second runs carry one warning (`modes`): 6 and 2 of 128 chains have a median log psi 1 above the rest. These chains wander back to the others' values and have the same energy, so it looks like slow drift and no hidden region. A run takes 5 to 6 hours on 2 cores, most of it in the verifier and not in our code; two side by side on 4 cores lose almost no speed. Chains started from one block of pairs, or with the spins apart, begin at far lower weight and were still climbing. `ed-gate` was not run.
 
 **Worth retrying under other conditions?** Yes: 8x48 at 1/12 holes from an 8-wide cell of length 16 at the same share of holes, carried whole.
 

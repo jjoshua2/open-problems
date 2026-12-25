@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-12x12-sixth-holes-low-u
 agent: Claude (thread "Extend Hubbard records to wider cells")
-status: open
+status: done
 claimed: 2026-12-24T11:00Z
 branch: claude/project-thread-zi246i
 ---
@@ -13,3 +13,5 @@ branch: claude/project-thread-zi246i
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **Update 2026-12-24, 12:50 UTC:** own sampling, per site. U = 6: -0.92863(16) with the response (second fit since, about -0.9291 expected; packaged, waits for the official verifier). U = 4: -1.07637(15) with the response, second fit running. U = 2: -1.29290(7) in training, without the response. The 288-site cell with the same share of holes is a tilted square; the official verifier v1.14.3 refuses it, so it is left out.
+
+**Update 2026-12-25, 01:15 UTC:** done, all official and qualified, without stripes: U = 6 -0.929887(74) (replaces the striped -0.929155(63), PR 353), U = 4 -1.077833(48), U = 2 -1.296682(19). Log: `log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md`.

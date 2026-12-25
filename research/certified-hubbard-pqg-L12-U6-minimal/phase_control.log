@@ -1,0 +1,10 @@
+4 phase comparison 1.8369701987210297e-16 spectrum max error 1.7763568394002505e-15
+6 phase comparison 4.440892098500626e-16 spectrum max error 3.480864200680499e-15
+8 phase comparison 2.220446049250313e-16 spectrum max error 4.6629367034256575e-15
+10 phase comparison 2.220446049250313e-16 spectrum max error 6.758786365756121e-15
+12 phase comparison 4.440892098500626e-16 spectrum max error 1.1546319456101628e-14
+L10 symbolic all ten powers passed, primitive positive quadrant, interval widths [1, 2, 1]
+old L 4 all exact symbolic phase powers and root intervals passed
+old L 6 all exact symbolic phase powers and root intervals passed
+old L 8 all exact symbolic phase powers and root intervals passed
+old L 12 all exact symbolic phase powers and root intervals passed

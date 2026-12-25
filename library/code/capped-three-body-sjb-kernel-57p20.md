@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG2D
 formulas: crowding-term
 tests: log|psi| parity with exported JAX state 6.3e-13; local energy and parameter derivatives vs finite differences; Ewald vs independent NumPy at four splittings; see log X-refit-57p20-muse
-experiments: X-refit-57p20-muse
+experiments: E-257
 added: 2026-12-24, Muse
 ---
 

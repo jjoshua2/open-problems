@@ -4,7 +4,7 @@ state: works
 models: Hubbard, tJ, HEG2D, HEG3D
 formulas: hopping-exchange-krylov-basis, propagator-backflow, imaginary-time-displacement-amplitude, nearest-neighbour-backflow-hubbard
 code: 
-experiments: X-exp-fermion-scaling, X-spin-factor-ed, Q-11, E-134, N-04
+experiments: E-321, E-344, E-345, Q-11, E-134, N-04
 carries_to: J1J2, Heisenberg
 carry_tried: partly
 added: 2026-12-24, Devin

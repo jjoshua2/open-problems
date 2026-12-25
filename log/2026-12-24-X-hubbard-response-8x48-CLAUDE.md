@@ -52,3 +52,7 @@ QMBL measures on a GPU with at most 4 GPU-hours per run; our C++ states can't us
 - Traps: the sampler also exchanges two sites far apart, so a move changes up to 10 sites' fields, not 8. The verifier pads connected configurations with copies of the configuration itself (about half the rows): skip them. JAX inside the verifier's own process hangs in the callback (QMBL_ISOLATE=0); in its child process it works.
 
 To use it for another cell of this family (6x48, 6x64, 6x32 with response): the file reads all sizes from `state.npz` in the format of `entry/make.py`; coefficients of zero with c0 = 1 should give the state without response (not tried). Compare with the C++ by `test_jax.py`.
+
+## Second official run (Dec 25, 00:05 UTC)
+
+Seed 2: -0.681008(23), all tests pass, 131,072 samples, 7.5 h on 4 cores. With seed 1 (-0.681048(21), one warning) 1.28 combined standard errors apart; `op_verify.py combine`: **-0.681030(15)**, verified, claim_ready. #220 carries the average and the GPU version since 00:10 UTC.

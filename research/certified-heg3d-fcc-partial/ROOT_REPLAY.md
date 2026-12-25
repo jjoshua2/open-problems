@@ -1,0 +1,1 @@
+Root independent selected replay finished exit 0, exact 21 matching rational floors, selected scales and totals. All independent geometry/Pauli/norm and elementary comparisons passed. Reassemble split files by `cat FILE.part* > FILE` before SHA256 manifest verification.

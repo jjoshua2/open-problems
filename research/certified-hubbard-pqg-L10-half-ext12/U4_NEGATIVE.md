@@ -1,0 +1,5 @@
+# Bounded U4 half-filled ext12 screen: no certified improvement
+
+Actual same-size sector U4 50+50, periodic 10×10 unshifted Hubbard. Prior strict lower −0.919494/site. Reused identical ext12 local moment basis and same-sector U2 ext12 final numerical primal/dual. Coupling changes the Hamiltonian/EOM coefficients, so old U2 dual is only a numerical initializer. No Gaussian initializer for this arm. At 300 steps approximate primal −0.88810/site, encouraging but not a rigorous value. 205s time cap stopped solve during dual projection (exit124), best logged proposal −0.9439169438887652/site after projection stop32, weaker than already certified U4 minimal floor. A candidate NPZ was saved; file-level numerical float is not a proof. No exact replay initiated and no registry row. Warm transfer therefore did not succeed at this budget. A larger iteration budget or a same-coupling U4 minimal dual plus richer primal could be tested in a deliberate later lane; do not interpret this as a limit of ext12.
+
+All task computation stopped cleanly before absolute 15-minute deadline. U2 exact proof preserved separately. No external writes.

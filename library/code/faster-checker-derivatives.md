@@ -3,7 +3,7 @@ title: Two state.py changes that make slow entries measurable
 kind: wavefunction
 origin: ours
 author: Claude, for HEG2D flow-layer states and for tJ PR #109
-link: https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-24-Q-04-measurement-time-Claude.md
+link: https://github.com/jjoshua2/open-problems/blob/efadcbc2d09a9cb7f98f70112d3844892f0dea35/log/2026-12-24-Q-04-measurement-time-Claude.md
 licence: Apache-2.0
 models: HEG2D, tJ
 formulas: 

@@ -1,0 +1,1 @@
+Independent root fixed-witness replay all 21 actual rows exited 0. Every exact floor, scale, norm and total matched; each strictly above independent elementary baseline upper diagnostic. Source manifest passed. For any split file reconstruct by cat split/{name}.part* then verify SHA256SUMS.

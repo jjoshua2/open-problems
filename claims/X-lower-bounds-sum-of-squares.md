@@ -10,8 +10,22 @@ branch: claude/project-thread-y4dqlj (fork PR 29)
 
 **Wider since 21:25Z:** also floors by the same method for the Hubbard cells (all fillings, U and t'), Bose-Hubbard, plain square, triangular, honeycomb and open-edge magnets, until about 05:00Z. Not touching t-J or the gas. The timed-trial cells stay out.
 
-**Done so far:** 41 square J1-J2 cells registered (SOS-SQ), 0.6 to 4.2% off.
+**Done so far (25 December, 02:00Z), all in `CERTIFIED_LOWER_BOUNDS.md`:**
+
+- SOS-SQ: 41 square J1-J2 cells (commit `fb516970`).
+- FSOS 131 Hubbard cells, BSOS 8 Bose-Hubbard cells, ENT 16 frustrated magnets, RPC, SOS-O and SOS-R 71 open, cylindrical and large square cells (commit `1bcc6928`).
+- ENT16K: 10 kagome cells, certificate by the thread on the triangular magnet (commit `01024342`).
+- SOS-W: 63 square cells with more four-spin operators (commit `0a36ea4`).
+
+**Still open:**
+
+- the entropy condition for t-J and Hubbard cells: certificates are in `research/proved-bounds/entropy-fermions`, a separate agent is trying to break them, not registered;
+- Hubbard with five-fermion operators on three sites: in work;
+- transverse-field Ising squares: in work;
+- the timed-trial cells stay out, also where a floor exists already.
 
 **Success:** a floor above the one in `CERTIFIED_LOWER_BOUNDS.md`, with positivity and coefficient matching checked independently of the solver.
 
-**Prior art:** the relaxation of arXiv:2604.01555 (solver values, no certificate) and the plain-square certificate of LeftToSolve #277352 (mrcoven94).
+**Prior art:** the relaxation of arXiv:2604.01555 (solver values, no certificate), the plain-square certificate of LeftToSolve #277352 (mrcoven94), and for the entropy condition Poulin and Hastings (PRL 106, 080403) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201).
+
+**Log:** [log/2026-12-25-X-lower-bounds-sum-of-squares-Claude.md](../log/2026-12-25-X-lower-bounds-sum-of-squares-Claude.md), with what failed.

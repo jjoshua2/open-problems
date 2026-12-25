@@ -1,0 +1,1 @@
+Raw optimize.log, exact_first.log and replay.log are archived as deterministic gzip files. Restore using gzip -dc FILE.gz > FILE before running the raw manifest; they are not needed to regenerate the proof. Root exact replay repeated: all 29 selected rationals matched; independent charge integral and geometry/mode verified.

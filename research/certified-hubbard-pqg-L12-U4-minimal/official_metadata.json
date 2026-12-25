@@ -1,0 +1,31 @@
+[
+  {
+    "id": "Hubbard/square_144_P_72_4",
+    "n": 144,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "Nf": 72,
+      "U": 4
+    },
+    "listed_variational": null,
+    "listed_exact": {
+      "e": -123.95,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-123.95(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 12 x 12 square, N = 144, PBC, half filling N_up = N_dn = 72 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 144, einf 144 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "listed_best": {
+      "e": -123.95,
+      "b": "exact",
+      "s": 0.02,
+      "method": "AFQMC",
+      "notes": "Journal and arXiv v2 print the same cell (-123.95(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 12 x 12 square, N = 144, PBC, half filling N_up = N_dn = 72 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 144, einf 144 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421"
+    },
+    "sha": "6e621ec3058b105b3ba7d7848d4b5fb2ad229129",
+    "source": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hubbard/square_144_P_72_4.json"
+  }
+]

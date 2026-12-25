@@ -1,0 +1,1371 @@
+{
+  "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "rules_blob_sha": "205e4f47964f390648b219da118705504f92b896",
+  "instances": [
+    {
+      "id": "square_113_P_113_0_5",
+      "sha": "e652171ac5e58996c76e9c62cd25c2030bb41b1e",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 113,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_113_P_113_0_5",
+      "vmc": [
+        -16.06295
+      ]
+    },
+    {
+      "id": "square_113_P_113_0_10",
+      "sha": "95dcce128189f962678b6a1399c5bf5bd3506ded",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 113,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_113_P_113_0_10",
+      "vmc": [
+        -9.488045
+      ]
+    },
+    {
+      "id": "square_113_P_113_0_20",
+      "sha": "8c69eeb525b01e0999aa1a561067569f4588f519",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 113,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_113_P_113_0_20",
+      "vmc": [
+        -5.20139
+      ]
+    },
+    {
+      "id": "square_113_P_113_0_30",
+      "sha": "480cb38c8b3cb51d5fb96882e2de7b18bd924260",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 113,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_113_P_113_0_30",
+      "vmc": [
+        -3.5958295
+      ]
+    },
+    {
+      "id": "square_113_P_113_0_40",
+      "sha": "d0c16f229bc44dd437da0a885bf15fea3a22cf31",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 113,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_113_P_113_0_40",
+      "vmc": [
+        -2.7521715
+      ]
+    },
+    {
+      "id": "square_113_P_113_0_75",
+      "sha": "9be9f0a297620e530b201967f73dcdaa361c55e9",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 113,
+      "boundary": "P",
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_113_P_113_0_75",
+      "vmc": [
+        -1.5169685
+      ]
+    },
+    {
+      "id": "square_114_P_57_57_1",
+      "sha": "d597534278811afc506a04229bf1ce8409322694",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 114,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_114_P_57_57_1",
+      "vmc": [
+        -22.6005,
+        -22.6119
+      ]
+    },
+    {
+      "id": "square_114_P_57_57_5",
+      "sha": "6491a9c984bb1b1289a455a37892c9e66a4e66d4",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 114,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_114_P_57_57_5",
+      "vmc": [
+        -16.7409,
+        -16.7409
+      ]
+    },
+    {
+      "id": "square_114_P_57_57_10",
+      "sha": "e4d82a6a55872137d895db2418b21e60eb562515",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 114,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_114_P_57_57_10",
+      "vmc": [
+        -9.60222,
+        -9.59481
+      ]
+    },
+    {
+      "id": "square_114_P_57_57_20",
+      "sha": "c4e1fe7759a47166b4ca64881fda634a4584c2ba",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 114,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_114_P_57_57_20",
+      "vmc": [
+        -5.22405,
+        -5.22177
+      ]
+    },
+    {
+      "id": "square_114_P_57_57_30",
+      "sha": "436f7585a8218431b8ad57df8701e97033ba9af1",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 114,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_114_P_57_57_30",
+      "vmc": [
+        -3.607701
+      ]
+    },
+    {
+      "id": "square_114_P_57_57_50",
+      "sha": "421154452b11639bdceecc4fc3ce856ceab58aa0",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 114,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_114_P_57_57_50",
+      "vmc": [
+        -2.239872
+      ]
+    },
+    {
+      "id": "square_18_P_9_9_0.1",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_0.1",
+      "vmc": []
+    },
+    {
+      "id": "square_18_P_9_9_0.5",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_0.5",
+      "vmc": []
+    },
+    {
+      "id": "square_18_P_9_9_1",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_1",
+      "vmc": []
+    },
+    {
+      "id": "square_18_P_9_9_2",
+      "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_2",
+      "vmc": []
+    },
+    {
+      "id": "square_21_P_21_0_5",
+      "sha": "e0892e0c138568cdaad74f50bff69ce03410605a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 21,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_21_P_21_0_5",
+      "vmc": [
+        -3.04605,
+        -3.07356588
+      ]
+    },
+    {
+      "id": "square_21_P_21_0_10",
+      "sha": "c0b819bab186012f41db4544407cef416c7968a5",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 21,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_21_P_21_0_10",
+      "vmc": [
+        -1.78332,
+        -1.7931417
+      ]
+    },
+    {
+      "id": "square_21_P_21_0_20",
+      "sha": "3b04de197421622938517036805d27ec952b66fe",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 21,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_21_P_21_0_20",
+      "vmc": [
+        -0.973035,
+        -0.97558419
+      ]
+    },
+    {
+      "id": "square_21_P_21_0_30",
+      "sha": "e171f65ba8cbd8f3bcfd555db3f056b62b75e9cd",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 21,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_21_P_21_0_30",
+      "vmc": [
+        -0.671265,
+        -0.67235973
+      ]
+    },
+    {
+      "id": "square_21_P_21_0_40",
+      "sha": "923f0ebcdc0188711fab62cc87bbc4d47614cba6",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 21,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_21_P_21_0_40",
+      "vmc": [
+        -0.5131035,
+        -0.51371733
+      ]
+    },
+    {
+      "id": "square_21_P_21_0_75",
+      "sha": "2e73620774399928593a314d22090d876ea34ac2",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 21,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_21_P_21_0_75",
+      "vmc": [
+        -0.282597
+      ]
+    },
+    {
+      "id": "square_26_P_13_13_0.1",
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_0.1",
+      "vmc": []
+    },
+    {
+      "id": "square_26_P_13_13_0.5",
+      "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_0.5",
+      "vmc": []
+    },
+    {
+      "id": "square_26_P_13_13_1",
+      "sha": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_1",
+      "vmc": [
+        -4.81,
+        -4.8022,
+        -4.797,
+        -4.9959,
+        -5.044,
+        -5.083,
+        -5.09793492
+      ]
+    },
+    {
+      "id": "square_26_P_13_13_5",
+      "sha": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_5",
+      "vmc": [
+        -3.8181,
+        -3.8155,
+        -3.88664432
+      ]
+    },
+    {
+      "id": "square_26_P_13_13_10",
+      "sha": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_10",
+      "vmc": [
+        -2.19258,
+        -2.1905,
+        -2.2187425
+      ]
+    },
+    {
+      "id": "square_26_P_13_13_20",
+      "sha": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_20",
+      "vmc": [
+        -1.19249,
+        -1.19236,
+        -1.20209232
+      ]
+    },
+    {
+      "id": "square_26_P_13_13_30",
+      "sha": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_30",
+      "vmc": [
+        -0.82303,
+        -0.82809688
+      ]
+    },
+    {
+      "id": "square_26_P_13_13_50",
+      "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_50",
+      "vmc": [
+        -0.511134
+      ]
+    },
+    {
+      "id": "square_37_P_37_0_5",
+      "sha": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 37,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_37_P_37_0_5",
+      "vmc": [
+        -5.31801,
+        -5.29655
+      ]
+    },
+    {
+      "id": "square_37_P_37_0_10",
+      "sha": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 37,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_37_P_37_0_10",
+      "vmc": [
+        -3.122985,
+        -3.13172477
+      ]
+    },
+    {
+      "id": "square_37_P_37_0_20",
+      "sha": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 37,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_37_P_37_0_20",
+      "vmc": [
+        -1.707365,
+        -1.71245805
+      ]
+    },
+    {
+      "id": "square_37_P_37_0_30",
+      "sha": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 37,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_37_P_37_0_30",
+      "vmc": [
+        -1.179819,
+        -1.18064965
+      ]
+    },
+    {
+      "id": "square_37_P_37_0_40",
+      "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 37,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_37_P_37_0_40",
+      "vmc": [
+        -0.9020045
+      ]
+    },
+    {
+      "id": "square_37_P_37_0_75",
+      "sha": "0812406ecb020d5fc380fe3a221929808ce10027",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 37,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_37_P_37_0_75",
+      "vmc": [
+        -0.497206
+      ]
+    },
+    {
+      "id": "square_42_P_21_21_0.1",
+      "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_0.1",
+      "vmc": []
+    },
+    {
+      "id": "square_42_P_21_21_0.5",
+      "sha": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_0.5",
+      "vmc": []
+    },
+    {
+      "id": "square_42_P_21_21_1",
+      "sha": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_1",
+      "vmc": [
+        -9.3471,
+        -9.3009,
+        -9.68563764
+      ]
+    },
+    {
+      "id": "square_42_P_21_21_5",
+      "sha": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_5",
+      "vmc": [
+        -6.216,
+        -6.216,
+        -6.28466958
+      ]
+    },
+    {
+      "id": "square_42_P_21_21_10",
+      "sha": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_10",
+      "vmc": [
+        -3.54879,
+        -3.54879,
+        -3.5885871
+      ]
+    },
+    {
+      "id": "square_42_P_21_21_20",
+      "sha": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_20",
+      "vmc": [
+        -1.92696,
+        -1.92759,
+        -1.94188302
+      ]
+    },
+    {
+      "id": "square_42_P_21_21_30",
+      "sha": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_30",
+      "vmc": [
+        -1.33035,
+        -1.33731948
+      ]
+    },
+    {
+      "id": "square_42_P_21_21_50",
+      "sha": "7baedacd380dbd181494aa354459d123a2d30898",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_50",
+      "vmc": [
+        -0.825468
+      ]
+    },
+    {
+      "id": "square_57_P_57_0_5",
+      "sha": "2516d11a02f4a708310bb7fa6db8ea172d1b7b3a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 57,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_57_P_57_0_5",
+      "vmc": [
+        -8.10825
+      ]
+    },
+    {
+      "id": "square_57_P_57_0_10",
+      "sha": "6b968cb8a5992c980d4a6d31021d28017572ef41",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 57,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_57_P_57_0_10",
+      "vmc": [
+        -4.7823
+      ]
+    },
+    {
+      "id": "square_57_P_57_0_20",
+      "sha": "ca23db8c6deb296b13f8027c8d9708d45c1a7af8",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 57,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_57_P_57_0_20",
+      "vmc": [
+        -2.62599
+      ]
+    },
+    {
+      "id": "square_57_P_57_0_30",
+      "sha": "b5ec35b94edee82900359e027f3f07c4929e0f89",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 57,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_57_P_57_0_30",
+      "vmc": [
+        -1.814025
+      ]
+    },
+    {
+      "id": "square_57_P_57_0_40",
+      "sha": "e0bf1433f37077844068ee22ad67992d11e234af",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 57,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_57_P_57_0_40",
+      "vmc": [
+        -1.38852
+      ]
+    },
+    {
+      "id": "square_57_P_57_0_75",
+      "sha": "7d5fe1868fdccbcaa5e6d8823417a089b5caa123",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 57,
+      "boundary": "P",
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_57_P_57_0_75",
+      "vmc": [
+        -0.7653675
+      ]
+    },
+    {
+      "id": "square_58_P_29_29_1",
+      "sha": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 58,
+      "boundary": "P",
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_58_P_29_29_1",
+      "vmc": [
+        -11.3245,
+        -11.2491,
+        -11.2926,
+        -11.6696,
+        -11.6841
+      ]
+    },
+    {
+      "id": "square_58_P_29_29_5",
+      "sha": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 58,
+      "boundary": "P",
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_58_P_29_29_5",
+      "vmc": [
+        -8.526,
+        -8.5144,
+        -8.5463,
+        -8.6188,
+        -8.6304
+      ]
+    },
+    {
+      "id": "square_58_P_29_29_10",
+      "sha": "43ce19b0a875361a449203814ea4385307943c37",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 58,
+      "boundary": "P",
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_58_P_29_29_10",
+      "vmc": [
+        -4.88679,
+        -4.88273,
+        -4.89955,
+        -4.91898,
+        -4.93
+      ]
+    },
+    {
+      "id": "square_58_P_29_29_20",
+      "sha": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 58,
+      "boundary": "P",
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_58_P_29_29_20",
+      "vmc": [
+        -2.65785,
+        -2.65756,
+        -2.66655,
+        -2.66771,
+        -2.67525
+      ]
+    },
+    {
+      "id": "square_58_P_29_29_30",
+      "sha": "17474644dbe10fcc3afc21365514318495c91ce3",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 58,
+      "boundary": "P",
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_58_P_29_29_30",
+      "vmc": [
+        -1.835961
+      ]
+    },
+    {
+      "id": "square_58_P_29_29_50",
+      "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 58,
+      "boundary": "P",
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_58_P_29_29_50",
+      "vmc": [
+        -1.139729
+      ]
+    },
+    {
+      "id": "square_69_P_69_0_5",
+      "sha": "99e9ee3b600ada69b8403580706ac3f3d6270f4a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 69,
+      "boundary": "P",
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_69_P_69_0_5",
+      "vmc": [
+        -9.8739
+      ]
+    },
+    {
+      "id": "square_69_P_69_0_10",
+      "sha": "ec85f1435b2509357fce581cd7366b4d161daa1a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 69,
+      "boundary": "P",
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_69_P_69_0_10",
+      "vmc": [
+        -5.80428
+      ]
+    },
+    {
+      "id": "square_69_P_69_0_20",
+      "sha": "43d01268c0a1cb60cbb7ba38c7dae8f8f97d3dbc",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 69,
+      "boundary": "P",
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_69_P_69_0_20",
+      "vmc": [
+        -3.179865
+      ]
+    },
+    {
+      "id": "square_69_P_69_0_30",
+      "sha": "438cc305a88d3a13eb5ee4880f9d8ef60183b429",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 69,
+      "boundary": "P",
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_69_P_69_0_30",
+      "vmc": [
+        -2.1978225
+      ]
+    },
+    {
+      "id": "square_69_P_69_0_40",
+      "sha": "aca48ed25946564ad090fc6056291244d37f1a20",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 69,
+      "boundary": "P",
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_69_P_69_0_40",
+      "vmc": [
+        -1.6819095
+      ]
+    },
+    {
+      "id": "square_69_P_69_0_75",
+      "sha": "3715b2a29f564f25990e04e3099c97ce6fea2b9a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 69,
+      "boundary": "P",
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_69_P_69_0_75",
+      "vmc": [
+        -0.9267045
+      ]
+    },
+    {
+      "id": "square_74_P_37_37_1",
+      "sha": "cebe3a2786820a3826c005e5c50a41e151626313",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 74,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_74_P_37_37_1",
+      "vmc": [
+        -15.3772,
+        -15.318
+      ]
+    },
+    {
+      "id": "square_74_P_37_37_5",
+      "sha": "f4ba5217cd7f33de9b740b61f54e40c9311f3f72",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 74,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_74_P_37_37_5",
+      "vmc": [
+        -10.9039,
+        -10.8965
+      ]
+    },
+    {
+      "id": "square_74_P_37_37_10",
+      "sha": "3a32f8869c291e51d9ed26ac124baead52edca5f",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 74,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_74_P_37_37_10",
+      "vmc": [
+        -6.23746,
+        -6.23635
+      ]
+    },
+    {
+      "id": "square_74_P_37_37_20",
+      "sha": "2303bc30be118ecc7d0401022742a81d018b8b03",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 74,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_74_P_37_37_20",
+      "vmc": [
+        -3.39253,
+        -3.39216
+      ]
+    },
+    {
+      "id": "square_74_P_37_37_30",
+      "sha": "761e032e24a72f38a11309d52ded84e316c71bec",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 74,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_74_P_37_37_30",
+      "vmc": [
+        -2.342988
+      ]
+    },
+    {
+      "id": "square_74_P_37_37_50",
+      "sha": "daf12e14496dbd7f5569ba0bcb49687263fdad7e",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 74,
+      "boundary": "P",
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_74_P_37_37_50",
+      "vmc": [
+        -1.454137
+      ]
+    },
+    {
+      "id": "square_90_P_45_45_30",
+      "sha": "272658c2b3e5e2af0c4323484c81e1c9b337c55f",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 90,
+      "boundary": "P",
+      "params": {
+        "N_up": 45,
+        "N_dn": 45,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_90_P_45_45_30",
+      "vmc": [
+        -2.856357,
+        -2.262582,
+        -2.443554
+      ]
+    },
+    {
+      "id": "triangular_169_P_169_0_30",
+      "sha": "c4118a91289946c635eb0fa24bc31e53d1186821",
+      "model": "HEG2D",
+      "lattice": "triangular",
+      "n_sites": 169,
+      "boundary": "P",
+      "params": {
+        "N_up": 169,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/triangular_169_P_169_0_30",
+      "vmc": [
+        -5.3834612,
+        -5.39461013
+      ]
+    },
+    {
+      "id": "triangular_16_P_16_0_30",
+      "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+      "model": "HEG2D",
+      "lattice": "triangular",
+      "n_sites": 16,
+      "boundary": "P",
+      "params": {
+        "N_up": 16,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/triangular_16_P_16_0_30",
+      "vmc": [
+        -0.510321456,
+        -0.511450848,
+        -0.511850992,
+        -0.50944,
+        -0.51088
+      ]
+    },
+    {
+      "id": "triangular_91_P_91_0_30",
+      "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+      "model": "HEG2D",
+      "lattice": "triangular",
+      "n_sites": 91,
+      "boundary": "P",
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/triangular_91_P_91_0_30",
+      "vmc": [
+        -2.9010072,
+        -2.90632433,
+        -2.9068035178
+      ]
+    },
+    {
+      "id": "triangular_91_P_91_0_40",
+      "sha": "dc0f5f3fb0c870d4a85e34166b5c7e122248304d",
+      "model": "HEG2D",
+      "lattice": "triangular",
+      "n_sites": 91,
+      "boundary": "P",
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/triangular_91_P_91_0_40",
+      "vmc": [
+        -2.2188712,
+        -2.22387074,
+        -2.2242240657
+      ]
+    }
+  ]
+}

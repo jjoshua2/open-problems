@@ -1,0 +1,11 @@
+lower end: 31200 momentum cells, 17333 distance cells
+   -v1(0)/2 - n int v2/2         -0.498150
+   ideal gas                     -0.550810
+   first scale, determinant       0.146473
+   first scale, K family          0.004340
+   first scale, s family          0.041479
+   second scale, determinant      0.032796
+   second scale, s family         0.001808
+   sigma_s^2 in [0.8406, 1.1864] and [0.1351, 0.2746]
+   sum -0.8220634
+refined lower np.float64(-0.8220634213015763) seconds 133.6229944229126 maxrss 483080

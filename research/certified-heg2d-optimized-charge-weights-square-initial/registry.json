@@ -1,0 +1,3454 @@
+{
+  "count": 32,
+  "tested": 32,
+  "certificates": [
+    {
+      "id": "HEG2D/square_18_P_9_9_0.1",
+      "N": 18,
+      "Nup": 9,
+      "Ndn": 9,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "1/10",
+      "b": "28113/20000",
+      "scale": "5792799/6250000",
+      "lower_endpoint": 38.05464707504287,
+      "lower_rational": "38054647/1000000",
+      "kinetic_electrostatic_comparison_lower": 37.991136,
+      "kinetic_electrostatic_comparison_upper": 37.991136000000004,
+      "improvement_lower": 0.063511,
+      "prior_lower_rational": "1187223/31250",
+      "gain_over_prior_floor": 0.063511,
+      "kernel": "compact",
+      "numeric_proposal": 38.054647068547965,
+      "numeric_delta": 6.494907722753851e-09,
+      "density": [
+        [
+          "1/20",
+          "233/10000000"
+        ],
+        [
+          "1/10",
+          "3639/10000000"
+        ],
+        [
+          "3/20",
+          "2279/1250000"
+        ],
+        [
+          "1/5",
+          "2819/500000"
+        ],
+        [
+          "1/4",
+          "66781/5000000"
+        ],
+        [
+          "3/10",
+          "262589/10000000"
+        ],
+        [
+          "7/20",
+          "231901/5000000"
+        ],
+        [
+          "2/5",
+          "684341/10000000"
+        ],
+        [
+          "9/20",
+          "291707/2500000"
+        ],
+        [
+          "1/2",
+          "667991/10000000"
+        ],
+        [
+          "11/20",
+          "2360799/5000000"
+        ],
+        [
+          "3/5",
+          "364161/2000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.999995992405107,
+        "grid": 885,
+        "orbits": 125,
+        "radius_shells": 107,
+        "scale": "5792799/6250000",
+        "tail_upper": 0.0,
+        "self_upper": 1.1640567163616924,
+        "constant_lower": -1.429648237220989,
+        "CH_upper": 0.16178968602989044
+      },
+      "self_exact": "1391381161895788344695983/1195286400000000000000000",
+      "background_exact": "175998677965627613858479425517/662666780160000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "342491823/500000",
+      "official_metadata_blob_sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "independent_geometry_audit": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "4/5",
+        "grid": 885,
+        "orbits": 125,
+        "radius_shells": 107,
+        "active_q_radius_count": 549,
+        "kinetic_integer_sum_each_spin": 12,
+        "kinetic_Ha_per_e_lower": 0.46542113386515455,
+        "kinetic_Ha_per_e_upper": 0.46542113386515455,
+        "scale_audits": [
+          {
+            "scale": "5792799/6250000",
+            "norm_upper": 0.9999959924048121,
+            "norm_lower": 0.9999959924048121
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_18_P_9_9_0.1": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+          "HEG2D/square_18_P_9_9_0.5": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+          "HEG2D/square_18_P_9_9_1": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+          "HEG2D/square_18_P_9_9_2": "4515097b80019c6b5c919581b0c463dadee2099c"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_0.5",
+      "N": 18,
+      "Nup": 9,
+      "Ndn": 9,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "1/2",
+      "b": "28313/25000",
+      "scale": "5792799/6250000",
+      "lower_endpoint": 0.13848774823626672,
+      "lower_rational": "138487/1000000",
+      "kinetic_electrostatic_comparison_lower": 0.12883499999999998,
+      "kinetic_electrostatic_comparison_upper": 0.128835,
+      "improvement_lower": 0.009652,
+      "prior_lower_rational": "25767/200000",
+      "gain_over_prior_floor": 0.009652,
+      "kernel": "compact",
+      "numeric_proposal": 0.1387441568672525,
+      "numeric_delta": -0.00025640863098577715,
+      "density": [
+        [
+          "1/10",
+          "1203/5000000"
+        ],
+        [
+          "3/20",
+          "137/10000000"
+        ],
+        [
+          "1/5",
+          "7639/1250000"
+        ],
+        [
+          "1/4",
+          "7611/5000000"
+        ],
+        [
+          "3/10",
+          "268367/10000000"
+        ],
+        [
+          "7/20",
+          "12641/2000000"
+        ],
+        [
+          "2/5",
+          "268241/5000000"
+        ],
+        [
+          "9/20",
+          "200151/2000000"
+        ],
+        [
+          "1/2",
+          "563857/10000000"
+        ],
+        [
+          "11/20",
+          "114309/1000000"
+        ],
+        [
+          "3/5",
+          "2383863/10000000"
+        ],
+        [
+          "13/20",
+          "123797/312500"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.999995992405107,
+        "grid": 885,
+        "orbits": 125,
+        "radius_shells": 107,
+        "scale": "5792799/6250000",
+        "tail_upper": 0.0,
+        "self_upper": 1.0439298366838201,
+        "constant_lower": -1.3400871375332928,
+        "CH_upper": 0.16178968602989044
+      },
+      "self_exact": "538490447499760176841725619/515830114800000000000000000",
+      "background_exact": "2994230348122415212597066607531/10110270250080000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "1246383/500000",
+      "official_metadata_blob_sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "independent_geometry_audit": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "4/5",
+        "grid": 885,
+        "orbits": 125,
+        "radius_shells": 107,
+        "active_q_radius_count": 549,
+        "kinetic_integer_sum_each_spin": 12,
+        "kinetic_Ha_per_e_lower": 0.46542113386515455,
+        "kinetic_Ha_per_e_upper": 0.46542113386515455,
+        "scale_audits": [
+          {
+            "scale": "5792799/6250000",
+            "norm_upper": 0.9999959924048121,
+            "norm_lower": 0.9999959924048121
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_18_P_9_9_0.1": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+          "HEG2D/square_18_P_9_9_0.5": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+          "HEG2D/square_18_P_9_9_1": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+          "HEG2D/square_18_P_9_9_2": "4515097b80019c6b5c919581b0c463dadee2099c"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_1",
+      "N": 18,
+      "Nup": 9,
+      "Ndn": 9,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "1",
+      "b": "38507/50000",
+      "scale": "5792799/6250000",
+      "lower_endpoint": -0.44680780773265777,
+      "lower_rational": "-55851/125000",
+      "kinetic_electrostatic_comparison_lower": -0.45067500000000005,
+      "kinetic_electrostatic_comparison_upper": -0.450675,
+      "improvement_lower": 0.003867,
+      "prior_lower_rational": "-18027/40000",
+      "gain_over_prior_floor": 0.003867,
+      "kernel": "compact",
+      "numeric_proposal": -0.44680755900290126,
+      "numeric_delta": -2.4872975651346607e-07,
+      "density": [
+        [
+          "9/20",
+          "31969/2500000"
+        ],
+        [
+          "1/2",
+          "227289/5000000"
+        ],
+        [
+          "11/20",
+          "510153/10000000"
+        ],
+        [
+          "3/5",
+          "662811/10000000"
+        ],
+        [
+          "13/20",
+          "629917/5000000"
+        ],
+        [
+          "7/10",
+          "768627/5000000"
+        ],
+        [
+          "3/4",
+          "112013/312500"
+        ],
+        [
+          "4/5",
+          "931539/5000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.999995992405107,
+        "grid": 885,
+        "orbits": 125,
+        "radius_shells": 107,
+        "scale": "5792799/6250000",
+        "tail_upper": 0.0,
+        "self_upper": 0.8484626017465794,
+        "constant_lower": -1.2122589320321744,
+        "CH_upper": 0.16178968602989044
+      },
+      "self_exact": "19607282744557522707156087473/23109189143040000000000000000",
+      "background_exact": "47079413954236519116728335103801/129411459201024000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-502659/62500",
+      "official_metadata_blob_sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "independent_geometry_audit": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "4/5",
+        "grid": 885,
+        "orbits": 125,
+        "radius_shells": 107,
+        "active_q_radius_count": 549,
+        "kinetic_integer_sum_each_spin": 12,
+        "kinetic_Ha_per_e_lower": 0.46542113386515455,
+        "kinetic_Ha_per_e_upper": 0.46542113386515455,
+        "scale_audits": [
+          {
+            "scale": "5792799/6250000",
+            "norm_upper": 0.9999959924048121,
+            "norm_lower": 0.9999959924048121
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_18_P_9_9_0.1": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+          "HEG2D/square_18_P_9_9_0.5": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+          "HEG2D/square_18_P_9_9_1": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+          "HEG2D/square_18_P_9_9_2": "4515097b80019c6b5c919581b0c463dadee2099c"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_2",
+      "N": 18,
+      "Nup": 9,
+      "Ndn": 9,
+      "stretch": "33/40",
+      "split": "1",
+      "rs": "2",
+      "b": "25963/50000",
+      "scale": "88379043/100000000",
+      "lower_endpoint": -0.3676771914418339,
+      "lower_rational": "-183839/500000",
+      "kinetic_electrostatic_comparison_lower": -0.370773,
+      "kinetic_electrostatic_comparison_upper": -0.37077299999999996,
+      "improvement_lower": 0.003095,
+      "prior_lower_rational": "-370773/1000000",
+      "gain_over_prior_floor": 0.003095,
+      "kernel": "compact",
+      "numeric_proposal": -0.3676768315536927,
+      "numeric_delta": -3.598881412325561e-07,
+      "density": [
+        [
+          "7/10",
+          "456097/10000000"
+        ],
+        [
+          "3/4",
+          "1746599/10000000"
+        ],
+        [
+          "4/5",
+          "251983/10000000"
+        ],
+        [
+          "17/20",
+          "1774453/2500000"
+        ],
+        [
+          "9/10",
+          "447509/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "33/40",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.999995995441419,
+        "grid": 949,
+        "orbits": 134,
+        "radius_shells": 114,
+        "scale": "88379043/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.7247402913990474,
+        "constant_lower": -1.1503987315387751,
+        "CH_upper": 0.1690794005268662
+      },
+      "self_exact": "51683533114416013405036763/71313177600000000000000000",
+      "background_exact": "24284044750898692409197151489/57050542080000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-1654551/250000",
+      "official_metadata_blob_sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "independent_geometry_audit": {
+        "N": 18,
+        "Nup": 9,
+        "Ndn": 9,
+        "stretch": "33/40",
+        "grid": 949,
+        "orbits": 134,
+        "radius_shells": 114,
+        "active_q_radius_count": 584,
+        "kinetic_integer_sum_each_spin": 12,
+        "kinetic_Ha_per_e_lower": 0.46542113386515455,
+        "kinetic_Ha_per_e_upper": 0.46542113386515455,
+        "scale_audits": [
+          {
+            "scale": "88379043/100000000",
+            "norm_upper": 0.9999959954410353,
+            "norm_lower": 0.9999959954410353
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_18_P_9_9_0.1": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+          "HEG2D/square_18_P_9_9_0.5": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+          "HEG2D/square_18_P_9_9_1": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+          "HEG2D/square_18_P_9_9_2": "4515097b80019c6b5c919581b0c463dadee2099c"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.1",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "1/10",
+      "b": "142969/100000",
+      "scale": "92125423/100000000",
+      "lower_endpoint": 43.512303777133155,
+      "lower_rational": "43512303/1000000",
+      "kinetic_electrostatic_comparison_lower": 43.44466499999999,
+      "kinetic_electrostatic_comparison_upper": 43.444665,
+      "improvement_lower": 0.067638,
+      "prior_lower_rational": "8688933/200000",
+      "gain_over_prior_floor": 0.067638,
+      "kernel": "compact",
+      "numeric_proposal": 43.51230374980638,
+      "numeric_delta": 2.7326777285452408e-08,
+      "density": [
+        [
+          "1/20",
+          "41/2500000"
+        ],
+        [
+          "1/10",
+          "2559/10000000"
+        ],
+        [
+          "3/20",
+          "12849/10000000"
+        ],
+        [
+          "1/5",
+          "10003/2500000"
+        ],
+        [
+          "1/4",
+          "19041/2000000"
+        ],
+        [
+          "3/10",
+          "47717/2500000"
+        ],
+        [
+          "7/20",
+          "334161/10000000"
+        ],
+        [
+          "2/5",
+          "270711/5000000"
+        ],
+        [
+          "9/20",
+          "750323/10000000"
+        ],
+        [
+          "1/2",
+          "608449/5000000"
+        ],
+        [
+          "11/20",
+          "164817/2500000"
+        ],
+        [
+          "3/5",
+          "6156271/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959859906408,
+        "grid": 1129,
+        "orbits": 158,
+        "radius_shells": 133,
+        "scale": "92125423/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 1.0963828081332203,
+        "constant_lower": -1.3782148211083718,
+        "CH_upper": 0.1301514409369742
+      },
+      "self_exact": "64869327257894649632987221/59166676800000000000000000",
+      "background_exact": "10375595143569721715375213977/36814821120000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "565659939/500000",
+      "official_metadata_blob_sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "3/4",
+        "grid": 1129,
+        "orbits": 158,
+        "radius_shells": 133,
+        "active_q_radius_count": 698,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "92125423/100000000",
+            "norm_upper": 0.9999959859901579,
+            "norm_lower": 0.9999959859901579
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.5",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "1/2",
+      "b": "106231/100000",
+      "scale": "92125423/100000000",
+      "lower_endpoint": 0.3337606385834286,
+      "lower_rational": "1043/3125",
+      "kinetic_electrostatic_comparison_lower": 0.323327,
+      "kinetic_electrostatic_comparison_upper": 0.32332700000000003,
+      "improvement_lower": 0.010433,
+      "prior_lower_rational": "323327/1000000",
+      "gain_over_prior_floor": 0.010433,
+      "kernel": "compact",
+      "numeric_proposal": 0.3337606360170424,
+      "numeric_delta": 2.5663861591418424e-09,
+      "density": [
+        [
+          "3/20",
+          "399/625000"
+        ],
+        [
+          "1/5",
+          "2207/1250000"
+        ],
+        [
+          "1/4",
+          "23523/10000000"
+        ],
+        [
+          "3/10",
+          "13343/1000000"
+        ],
+        [
+          "7/20",
+          "18917/10000000"
+        ],
+        [
+          "2/5",
+          "234569/5000000"
+        ],
+        [
+          "9/20",
+          "24281/1000000"
+        ],
+        [
+          "1/2",
+          "186483/2500000"
+        ],
+        [
+          "11/20",
+          "27049/312500"
+        ],
+        [
+          "3/5",
+          "209203/2000000"
+        ],
+        [
+          "13/20",
+          "1748437/10000000"
+        ],
+        [
+          "7/10",
+          "468219/1000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959859906408,
+        "grid": 1129,
+        "orbits": 158,
+        "radius_shells": 133,
+        "scale": "92125423/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.9533328414585907,
+        "constant_lower": -1.277422858072266,
+        "CH_upper": 0.1301514409369742
+      },
+      "self_exact": "162486402326686803420458723/170440370100000000000000000",
+      "background_exact": "160853121162843118874510143871/496322357731200000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "27118/3125",
+      "official_metadata_blob_sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "3/4",
+        "grid": 1129,
+        "orbits": 158,
+        "radius_shells": 133,
+        "active_q_radius_count": 698,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "92125423/100000000",
+            "norm_upper": 0.9999959859901579,
+            "norm_lower": 0.9999959859901579
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_5",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "5",
+      "b": "30699/100000",
+      "scale": "41473263/50000000",
+      "lower_endpoint": -0.18617958504741808,
+      "lower_rational": "-9309/50000",
+      "kinetic_electrostatic_comparison_lower": -0.18823900000000002,
+      "kinetic_electrostatic_comparison_upper": -0.188239,
+      "improvement_lower": 0.002059,
+      "prior_lower_rational": "-188239/1000000",
+      "gain_over_prior_floor": 0.002059,
+      "kernel": "compact",
+      "numeric_proposal": -0.18617954677561713,
+      "numeric_delta": -3.8271800950617774e-08,
+      "density": [
+        [
+          "17/20",
+          "830701/10000000"
+        ],
+        [
+          "9/10",
+          "40537/1250000"
+        ],
+        [
+          "19/20",
+          "4622727/10000000"
+        ],
+        [
+          "1",
+          "1055569/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959872187736,
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "scale": "41473263/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.6236908047113124,
+        "constant_lower": -1.1183499230598095,
+        "CH_upper": 0.14773157343053342
+      },
+      "self_exact": "88359925965630084285679/141672645000000000000000",
+      "background_exact": "115425331691434654779498361/233343180000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-121017/25000",
+      "official_metadata_blob_sha": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "active_q_radius_count": 795,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "41473263/50000000",
+            "norm_upper": 0.9999959872183248,
+            "norm_lower": 0.9999959872183248
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "10",
+      "b": "20869/100000",
+      "scale": "41473263/50000000",
+      "lower_endpoint": -0.10084788724146262,
+      "lower_rational": "-6303/62500",
+      "kinetic_electrostatic_comparison_lower": -0.102035,
+      "kinetic_electrostatic_comparison_upper": -0.10203499999999999,
+      "improvement_lower": 0.001187,
+      "prior_lower_rational": "-20407/200000",
+      "gain_over_prior_floor": 0.001187,
+      "kernel": "compact",
+      "numeric_proposal": -0.10084783621099593,
+      "numeric_delta": -5.103046669951983e-08,
+      "density": [
+        [
+          "17/20",
+          "178461/5000000"
+        ],
+        [
+          "9/10",
+          "233421/5000000"
+        ],
+        [
+          "19/20",
+          "60307/625000"
+        ],
+        [
+          "1",
+          "2079449/5000000"
+        ],
+        [
+          "21/20",
+          "2026213/5000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959872187736,
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "scale": "41473263/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5961346009120614,
+        "constant_lower": -1.113643214509414,
+        "CH_upper": 0.14773157343053342
+      },
+      "self_exact": "340604306063730508666359/571354700000000000000000",
+      "background_exact": "292202378920280296266696257/564632880000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-81939/31250",
+      "official_metadata_blob_sha": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "active_q_radius_count": 795,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "41473263/50000000",
+            "norm_upper": 0.9999959872183248,
+            "norm_lower": 0.9999959872183248
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "20",
+      "b": "12913/100000",
+      "scale": "41473263/50000000",
+      "lower_endpoint": -0.05262378582467615,
+      "lower_rational": "-3289/62500",
+      "kinetic_electrostatic_comparison_lower": -0.053292000000000006,
+      "kinetic_electrostatic_comparison_upper": -0.053292,
+      "improvement_lower": 0.000668,
+      "prior_lower_rational": "-13323/250000",
+      "gain_over_prior_floor": 0.000668,
+      "kernel": "compact",
+      "numeric_proposal": -0.05262379039053958,
+      "numeric_delta": 4.565863430394668e-09,
+      "density": [
+        [
+          "13/20",
+          "13443/1250000"
+        ],
+        [
+          "17/20",
+          "15143/2000000"
+        ],
+        [
+          "19/20",
+          "255199/5000000"
+        ],
+        [
+          "1",
+          "2855933/10000000"
+        ],
+        [
+          "21/20",
+          "3611243/10000000"
+        ],
+        [
+          "11/10",
+          "2839167/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959872187736,
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "scale": "41473263/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5765955622170295,
+        "constant_lower": -1.1116154518070418,
+        "CH_upper": 0.14773157343053342
+      },
+      "self_exact": "415142208222992771202309642816163/719988559444954800000000000000000",
+      "background_exact": "165935839819211213152395674639372143/310148917914749760000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-42757/31250",
+      "official_metadata_blob_sha": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "active_q_radius_count": 795,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "41473263/50000000",
+            "norm_upper": 0.9999959872183248,
+            "norm_lower": 0.9999959872183248
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_30",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "30",
+      "b": "2447/25000",
+      "scale": "41473263/50000000",
+      "lower_endpoint": -0.03563981658406206,
+      "lower_rational": "-891/25000",
+      "kinetic_electrostatic_comparison_lower": -0.036092000000000006,
+      "kinetic_electrostatic_comparison_upper": -0.036092,
+      "improvement_lower": 0.000452,
+      "prior_lower_rational": "-9023/250000",
+      "gain_over_prior_floor": 0.000452,
+      "kernel": "compact",
+      "numeric_proposal": -0.03563981660544829,
+      "numeric_delta": 2.1386233062248294e-11,
+      "density": [
+        [
+          "1/20",
+          "3/5000000"
+        ],
+        [
+          "1/10",
+          "3/5000000"
+        ],
+        [
+          "3/20",
+          "21/5000000"
+        ],
+        [
+          "2/5",
+          "4477/5000000"
+        ],
+        [
+          "9/20",
+          "19/2500000"
+        ],
+        [
+          "1/2",
+          "49/2000000"
+        ],
+        [
+          "11/20",
+          "699/10000000"
+        ],
+        [
+          "3/5",
+          "11543/10000000"
+        ],
+        [
+          "3/4",
+          "290287/10000000"
+        ],
+        [
+          "4/5",
+          "6349/10000000"
+        ],
+        [
+          "17/20",
+          "1/200000"
+        ],
+        [
+          "19/20",
+          "3259/78125"
+        ],
+        [
+          "1",
+          "2318161/10000000"
+        ],
+        [
+          "21/20",
+          "280557/1000000"
+        ],
+        [
+          "11/10",
+          "250113/1000000"
+        ],
+        [
+          "23/20",
+          "163973/1000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959872187736,
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "scale": "41473263/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5683879932557331,
+        "constant_lower": -1.111124656069406,
+        "CH_upper": 0.14773157343053342
+      },
+      "self_exact": "19465943910525756435425298648112988707/34247633907649253414400000000000000000",
+      "background_exact": "1769524910255944492470897848958770801999789/3260374748008208925050880000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-11583/12500",
+      "official_metadata_blob_sha": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "active_q_radius_count": 795,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "41473263/50000000",
+            "norm_upper": 0.9999959872183248,
+            "norm_lower": 0.9999959872183248
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "4/5",
+      "split": "1",
+      "rs": "50",
+      "b": "6981/100000",
+      "scale": "41473263/50000000",
+      "lower_endpoint": -0.02167350306544971,
+      "lower_rational": "-10837/500000",
+      "kinetic_electrostatic_comparison_lower": -0.021948000000000002,
+      "kinetic_electrostatic_comparison_upper": -0.021948,
+      "improvement_lower": 0.000274,
+      "prior_lower_rational": "-5487/250000",
+      "gain_over_prior_floor": 0.000274,
+      "kernel": "compact",
+      "numeric_proposal": -0.021673503499285252,
+      "numeric_delta": 4.3383554387821377e-10,
+      "density": [
+        [
+          "3/10",
+          "237/10000000"
+        ],
+        [
+          "7/20",
+          "4097/5000000"
+        ],
+        [
+          "2/5",
+          "11/250000"
+        ],
+        [
+          "1/2",
+          "25699/10000000"
+        ],
+        [
+          "11/20",
+          "18649/10000000"
+        ],
+        [
+          "3/5",
+          "37/1000000"
+        ],
+        [
+          "13/20",
+          "13903/5000000"
+        ],
+        [
+          "7/10",
+          "69/1000000"
+        ],
+        [
+          "4/5",
+          "2841/156250"
+        ],
+        [
+          "19/20",
+          "821967/10000000"
+        ],
+        [
+          "1",
+          "338201/2000000"
+        ],
+        [
+          "21/20",
+          "2393543/10000000"
+        ],
+        [
+          "11/10",
+          "4201/16000"
+        ],
+        [
+          "23/20",
+          "504963/2500000"
+        ],
+        [
+          "6/5",
+          "184099/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959872187736,
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "scale": "41473263/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5641395581358019,
+        "constant_lower": -1.1109694955778884,
+        "CH_upper": 0.14773157343053342
+      },
+      "self_exact": "151106475417246662691011838471097603/267853004168999849600000000000000000",
+      "background_exact": "2460696697425273406269573827047666668173/4499930470039197473280000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-140881/250000",
+      "official_metadata_blob_sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "4/5",
+        "grid": 1305,
+        "orbits": 181,
+        "radius_shells": 151,
+        "active_q_radius_count": 795,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "41473263/50000000",
+            "norm_upper": 0.9999959872183248,
+            "norm_lower": 0.9999959872183248
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_5",
+      "N": 37,
+      "Nup": 37,
+      "Ndn": 0,
+      "stretch": "11/10",
+      "split": "1",
+      "rs": "5",
+      "b": "7379/20000",
+      "scale": "22380483/25000000",
+      "lower_endpoint": -0.1673796280074567,
+      "lower_rational": "-8369/50000",
+      "kinetic_electrostatic_comparison_lower": -0.169058,
+      "kinetic_electrostatic_comparison_upper": -0.16905799999999999,
+      "improvement_lower": 0.001678,
+      "prior_lower_rational": "-84529/500000",
+      "gain_over_prior_floor": 0.001678,
+      "kernel": "compact",
+      "numeric_proposal": -0.16737962358987485,
+      "numeric_delta": -4.417581855875596e-09,
+      "density": [
+        [
+          "17/20",
+          "3805301/5000000"
+        ],
+        [
+          "9/10",
+          "1194699/5000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959990518973,
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "scale": "22380483/25000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.6959288966524616,
+        "constant_lower": -1.1393048861458794,
+        "CH_upper": 0.29301011657323583
+      },
+      "self_exact": "95829409069043951/137700000000000000",
+      "background_exact": "2873076411917347597/6480000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-309653/50000",
+      "official_metadata_blob_sha": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+      "independent_geometry_audit": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "active_q_radius_count": 2138,
+        "kinetic_integer_sum_each_spin": 216,
+        "kinetic_Ha_per_e_lower": 0.9913572142810743,
+        "kinetic_Ha_per_e_upper": 0.9913572142810743,
+        "scale_audits": [
+          {
+            "scale": "22380483/25000000",
+            "norm_upper": 0.9999959990514693,
+            "norm_lower": 0.9999959990514693
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_37_P_37_0_5": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+          "HEG2D/square_37_P_37_0_10": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+          "HEG2D/square_37_P_37_0_20": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+          "HEG2D/square_37_P_37_0_30": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+          "HEG2D/square_37_P_37_0_40": "f0311199b45494020328152790bd3baf67fb2fec",
+          "HEG2D/square_37_P_37_0_75": "0812406ecb020d5fc380fe3a221929808ce10027"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_10",
+      "N": 37,
+      "Nup": 37,
+      "Ndn": 0,
+      "stretch": "11/10",
+      "split": "1",
+      "rs": "10",
+      "b": "24341/100000",
+      "scale": "22380483/25000000",
+      "lower_endpoint": -0.09561439517129192,
+      "lower_rational": "-19123/200000",
+      "kinetic_electrostatic_comparison_lower": -0.096863,
+      "kinetic_electrostatic_comparison_upper": -0.09686299999999999,
+      "improvement_lower": 0.001248,
+      "prior_lower_rational": "-96863/1000000",
+      "gain_over_prior_floor": 0.001248,
+      "kernel": "compact",
+      "numeric_proposal": -0.0956143746265567,
+      "numeric_delta": -2.0544735218619437e-08,
+      "density": [
+        [
+          "9/10",
+          "51359/2500000"
+        ],
+        [
+          "19/20",
+          "2467997/5000000"
+        ],
+        [
+          "1",
+          "485857/1000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959990518973,
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "scale": "22380483/25000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.6162743154874973,
+        "constant_lower": -1.116938900833817,
+        "CH_upper": 0.29301011657323583
+      },
+      "self_exact": "253621531795724649817/411540000000000000000",
+      "background_exact": "76922907955945095703671/153641600000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-707551/200000",
+      "official_metadata_blob_sha": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+      "independent_geometry_audit": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "active_q_radius_count": 2138,
+        "kinetic_integer_sum_each_spin": 216,
+        "kinetic_Ha_per_e_lower": 0.9913572142810743,
+        "kinetic_Ha_per_e_upper": 0.9913572142810743,
+        "scale_audits": [
+          {
+            "scale": "22380483/25000000",
+            "norm_upper": 0.9999959990514693,
+            "norm_lower": 0.9999959990514693
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_37_P_37_0_5": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+          "HEG2D/square_37_P_37_0_10": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+          "HEG2D/square_37_P_37_0_20": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+          "HEG2D/square_37_P_37_0_30": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+          "HEG2D/square_37_P_37_0_40": "f0311199b45494020328152790bd3baf67fb2fec",
+          "HEG2D/square_37_P_37_0_75": "0812406ecb020d5fc380fe3a221929808ce10027"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_20",
+      "N": 37,
+      "Nup": 37,
+      "Ndn": 0,
+      "stretch": "11/10",
+      "split": "1",
+      "rs": "20",
+      "b": "15601/100000",
+      "scale": "22380483/25000000",
+      "lower_endpoint": -0.05123120529619977,
+      "lower_rational": "-1601/31250",
+      "kinetic_electrostatic_comparison_lower": -0.05192,
+      "kinetic_electrostatic_comparison_upper": -0.051919999999999994,
+      "improvement_lower": 0.000688,
+      "prior_lower_rational": "-649/12500",
+      "gain_over_prior_floor": 0.000688,
+      "kernel": "compact",
+      "numeric_proposal": -0.05123121044217428,
+      "numeric_delta": 5.145974514564333e-09,
+      "density": [
+        [
+          "19/20",
+          "269573/10000000"
+        ],
+        [
+          "1",
+          "4763693/10000000"
+        ],
+        [
+          "21/20",
+          "2483367/5000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959990518973,
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "scale": "22380483/25000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5860441165731186,
+        "constant_lower": -1.1125356033383018,
+        "CH_upper": 0.29301011657323583
+      },
+      "self_exact": "4583099409248416528363/7820400000000000000000",
+      "background_exact": "1213541817334276497319297/2304960000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-59237/31250",
+      "official_metadata_blob_sha": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+      "independent_geometry_audit": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "active_q_radius_count": 2138,
+        "kinetic_integer_sum_each_spin": 216,
+        "kinetic_Ha_per_e_lower": 0.9913572142810743,
+        "kinetic_Ha_per_e_upper": 0.9913572142810743,
+        "scale_audits": [
+          {
+            "scale": "22380483/25000000",
+            "norm_upper": 0.9999959990514693,
+            "norm_lower": 0.9999959990514693
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_37_P_37_0_5": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+          "HEG2D/square_37_P_37_0_10": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+          "HEG2D/square_37_P_37_0_20": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+          "HEG2D/square_37_P_37_0_30": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+          "HEG2D/square_37_P_37_0_40": "f0311199b45494020328152790bd3baf67fb2fec",
+          "HEG2D/square_37_P_37_0_75": "0812406ecb020d5fc380fe3a221929808ce10027"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_30",
+      "N": 37,
+      "Nup": 37,
+      "Ndn": 0,
+      "stretch": "11/10",
+      "split": "1",
+      "rs": "30",
+      "b": "6353/50000",
+      "scale": "22380483/25000000",
+      "lower_endpoint": -0.03500248028925211,
+      "lower_rational": "-35003/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.035473000000000005,
+      "kinetic_electrostatic_comparison_upper": -0.035473,
+      "improvement_lower": 0.00047,
+      "prior_lower_rational": "-35473/1000000",
+      "gain_over_prior_floor": 0.00047,
+      "kernel": "compact",
+      "numeric_proposal": -0.035002480533796614,
+      "numeric_delta": 2.445445027032811e-10,
+      "density": [
+        [
+          "1",
+          "2882779/10000000"
+        ],
+        [
+          "21/20",
+          "7117221/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959990518973,
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "scale": "22380483/25000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5792530072935849,
+        "constant_lower": -1.1119258615735392,
+        "CH_upper": 0.29301011657323583
+      },
+      "self_exact": "298025672252549357/514500000000000000",
+      "background_exact": "153473702775140460383/288120000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-1295111/1000000",
+      "official_metadata_blob_sha": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+      "independent_geometry_audit": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "active_q_radius_count": 2138,
+        "kinetic_integer_sum_each_spin": 216,
+        "kinetic_Ha_per_e_lower": 0.9913572142810743,
+        "kinetic_Ha_per_e_upper": 0.9913572142810743,
+        "scale_audits": [
+          {
+            "scale": "22380483/25000000",
+            "norm_upper": 0.9999959990514693,
+            "norm_lower": 0.9999959990514693
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_37_P_37_0_5": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+          "HEG2D/square_37_P_37_0_10": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+          "HEG2D/square_37_P_37_0_20": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+          "HEG2D/square_37_P_37_0_30": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+          "HEG2D/square_37_P_37_0_40": "f0311199b45494020328152790bd3baf67fb2fec",
+          "HEG2D/square_37_P_37_0_75": "0812406ecb020d5fc380fe3a221929808ce10027"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_40",
+      "N": 37,
+      "Nup": 37,
+      "Ndn": 0,
+      "stretch": "11/10",
+      "split": "1",
+      "rs": "40",
+      "b": "11773/100000",
+      "scale": "22380483/25000000",
+      "lower_endpoint": -0.026578701410670463,
+      "lower_rational": "-26579/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.026938,
+      "kinetic_electrostatic_comparison_upper": -0.026937999999999997,
+      "improvement_lower": 0.000359,
+      "prior_lower_rational": "-13469/500000",
+      "gain_over_prior_floor": 0.000359,
+      "kernel": "compact",
+      "numeric_proposal": -0.026578701498281405,
+      "numeric_delta": 8.761094280607118e-11,
+      "density": [
+        [
+          "1",
+          "1919759/5000000"
+        ],
+        [
+          "21/20",
+          "2202389/5000000"
+        ],
+        [
+          "11/10",
+          "219463/1250000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959990518973,
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "scale": "22380483/25000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5768775952826911,
+        "constant_lower": -1.1117303995282337,
+        "CH_upper": 0.29301011657323583
+      },
+      "self_exact": "21163151186292278939/36685687500000000000",
+      "background_exact": "43952031950513447829041/82175940000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-983423/1000000",
+      "official_metadata_blob_sha": "f0311199b45494020328152790bd3baf67fb2fec",
+      "independent_geometry_audit": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "active_q_radius_count": 2138,
+        "kinetic_integer_sum_each_spin": 216,
+        "kinetic_Ha_per_e_lower": 0.9913572142810743,
+        "kinetic_Ha_per_e_upper": 0.9913572142810743,
+        "scale_audits": [
+          {
+            "scale": "22380483/25000000",
+            "norm_upper": 0.9999959990514693,
+            "norm_lower": 0.9999959990514693
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_37_P_37_0_5": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+          "HEG2D/square_37_P_37_0_10": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+          "HEG2D/square_37_P_37_0_20": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+          "HEG2D/square_37_P_37_0_30": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+          "HEG2D/square_37_P_37_0_40": "f0311199b45494020328152790bd3baf67fb2fec",
+          "HEG2D/square_37_P_37_0_75": "0812406ecb020d5fc380fe3a221929808ce10027"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_75",
+      "N": 37,
+      "Nup": 37,
+      "Ndn": 0,
+      "stretch": "11/10",
+      "split": "1",
+      "rs": "75",
+      "b": "7143/100000",
+      "scale": "22380483/25000000",
+      "lower_endpoint": -0.014439237812646576,
+      "lower_rational": "-361/25000",
+      "kinetic_electrostatic_comparison_lower": -0.014631000000000002,
+      "kinetic_electrostatic_comparison_upper": -0.014631,
+      "improvement_lower": 0.000191,
+      "prior_lower_rational": "-14631/1000000",
+      "gain_over_prior_floor": 0.000191,
+      "kernel": "compact",
+      "numeric_proposal": -0.014439241042177323,
+      "numeric_delta": 3.2295307469953904e-09,
+      "density": [
+        [
+          "1",
+          "1135991/5000000"
+        ],
+        [
+          "21/20",
+          "3767377/10000000"
+        ],
+        [
+          "11/10",
+          "3573153/10000000"
+        ],
+        [
+          "23/20",
+          "12109/312500"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959990518973,
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "scale": "22380483/25000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5654794865840899,
+        "constant_lower": -1.1110990188705818,
+        "CH_upper": 0.29301011657323583
+      },
+      "self_exact": "56538599132542741194357437/99983466198000000000000000",
+      "background_exact": "61099283910935229954295163917/111981482141760000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-13357/25000",
+      "official_metadata_blob_sha": "0812406ecb020d5fc380fe3a221929808ce10027",
+      "independent_geometry_audit": {
+        "N": 37,
+        "Nup": 37,
+        "Ndn": 0,
+        "stretch": "11/10",
+        "grid": 3489,
+        "orbits": 465,
+        "radius_shells": 363,
+        "active_q_radius_count": 2138,
+        "kinetic_integer_sum_each_spin": 216,
+        "kinetic_Ha_per_e_lower": 0.9913572142810743,
+        "kinetic_Ha_per_e_upper": 0.9913572142810743,
+        "scale_audits": [
+          {
+            "scale": "22380483/25000000",
+            "norm_upper": 0.9999959990514693,
+            "norm_lower": 0.9999959990514693
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_37_P_37_0_5": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+          "HEG2D/square_37_P_37_0_10": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+          "HEG2D/square_37_P_37_0_20": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+          "HEG2D/square_37_P_37_0_30": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+          "HEG2D/square_37_P_37_0_40": "f0311199b45494020328152790bd3baf67fb2fec",
+          "HEG2D/square_37_P_37_0_75": "0812406ecb020d5fc380fe3a221929808ce10027"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_5",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "5",
+      "b": "30343/100000",
+      "scale": "40786719/50000000",
+      "lower_endpoint": -0.1872732427841217,
+      "lower_rational": "-93637/500000",
+      "kinetic_electrostatic_comparison_lower": -0.189086,
+      "kinetic_electrostatic_comparison_upper": -0.18908599999999998,
+      "improvement_lower": 0.001812,
+      "prior_lower_rational": "-94543/500000",
+      "gain_over_prior_floor": 0.001812,
+      "kernel": "compact",
+      "numeric_proposal": -0.18727326097227567,
+      "numeric_delta": 1.818815398291207e-08,
+      "density": [
+        [
+          "9/10",
+          "1632531/10000000"
+        ],
+        [
+          "19/20",
+          "5441313/10000000"
+        ],
+        [
+          "1",
+          "731539/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959821808451,
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "scale": "40786719/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.626992282492126,
+        "constant_lower": -1.1190870969302023,
+        "CH_upper": 0.17296940227109664
+      },
+      "self_exact": "430054006561349222289/685900000000000000000",
+      "background_exact": "1890155866049228177956413/3841040000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-1966377/250000",
+      "official_metadata_blob_sha": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "active_q_radius_count": 1448,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "40786719/50000000",
+            "norm_upper": 0.9999959821803911,
+            "norm_lower": 0.9999959821803911
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "10",
+      "b": "21119/100000",
+      "scale": "40786719/50000000",
+      "lower_endpoint": -0.10114771771146536,
+      "lower_rational": "-25287/250000",
+      "kinetic_electrostatic_comparison_lower": -0.10234800000000001,
+      "kinetic_electrostatic_comparison_upper": -0.102348,
+      "improvement_lower": 0.0012,
+      "prior_lower_rational": "-25587/250000",
+      "gain_over_prior_floor": 0.0012,
+      "kernel": "compact",
+      "numeric_proposal": -0.10114771641873974,
+      "numeric_delta": -1.2927256209938065e-09,
+      "density": [
+        [
+          "9/10",
+          "68783/1250000"
+        ],
+        [
+          "19/20",
+          "9201/50000"
+        ],
+        [
+          "1",
+          "1029373/2500000"
+        ],
+        [
+          "21/20",
+          "873011/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959821808451,
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "scale": "40786719/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.597882360916521,
+        "constant_lower": -1.1139097502626367,
+        "CH_upper": 0.17296940227109664
+      },
+      "self_exact": "158242518443200642775641/264671662500000000000000",
+      "background_exact": "764835831389118747942275509/1482161310000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-531027/125000",
+      "official_metadata_blob_sha": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "active_q_radius_count": 1448,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "40786719/50000000",
+            "norm_upper": 0.9999959821803911,
+            "norm_lower": 0.9999959821803911
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "20",
+      "b": "12919/100000",
+      "scale": "40786719/50000000",
+      "lower_endpoint": -0.052712353221547555,
+      "lower_rational": "-52713/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.053377,
+      "kinetic_electrostatic_comparison_upper": -0.053376999999999994,
+      "improvement_lower": 0.000664,
+      "prior_lower_rational": "-53377/1000000",
+      "gain_over_prior_floor": 0.000664,
+      "kernel": "compact",
+      "numeric_proposal": -0.05271234108422037,
+      "numeric_delta": -1.213732718496896e-08,
+      "density": [
+        [
+          "4/5",
+          "26807/2000000"
+        ],
+        [
+          "17/20",
+          "8033/5000000"
+        ],
+        [
+          "9/10",
+          "113441/10000000"
+        ],
+        [
+          "19/20",
+          "785357/10000000"
+        ],
+        [
+          "1",
+          "2427977/10000000"
+        ],
+        [
+          "21/20",
+          "3601049/10000000"
+        ],
+        [
+          "11/10",
+          "116883/400000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959821808451,
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "scale": "40786719/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.576638882687363,
+        "constant_lower": -1.1116440902951488,
+        "CH_upper": 0.17296940227109664
+      },
+      "self_exact": "172456642439732493624448929752143/299072170846365840000000000000000",
+      "background_exact": "4480144727894391016804924060890171383/8374020783698243520000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-1106973/500000",
+      "official_metadata_blob_sha": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "active_q_radius_count": 1448,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "40786719/50000000",
+            "norm_upper": 0.9999959821803911,
+            "norm_lower": 0.9999959821803911
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_30",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "30",
+      "b": "4749/50000",
+      "scale": "40786719/50000000",
+      "lower_endpoint": -0.03568420253268177,
+      "lower_rational": "-7137/200000",
+      "kinetic_electrostatic_comparison_lower": -0.036140000000000005,
+      "kinetic_electrostatic_comparison_upper": -0.03614,
+      "improvement_lower": 0.000455,
+      "prior_lower_rational": "-1807/50000",
+      "gain_over_prior_floor": 0.000455,
+      "kernel": "compact",
+      "numeric_proposal": -0.03568420258490266,
+      "numeric_delta": 5.222088733658481e-11,
+      "density": [
+        [
+          "3/20",
+          "3/400000"
+        ],
+        [
+          "3/10",
+          "2347/10000000"
+        ],
+        [
+          "7/20",
+          "2439/10000000"
+        ],
+        [
+          "2/5",
+          "1307/5000000"
+        ],
+        [
+          "9/20",
+          "13841/10000000"
+        ],
+        [
+          "1/2",
+          "6937/10000000"
+        ],
+        [
+          "11/20",
+          "167/250000"
+        ],
+        [
+          "3/4",
+          "25907/5000000"
+        ],
+        [
+          "19/20",
+          "476129/10000000"
+        ],
+        [
+          "1",
+          "1062737/5000000"
+        ],
+        [
+          "21/20",
+          "3910647/10000000"
+        ],
+        [
+          "11/10",
+          "3401003/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959821808451,
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "scale": "40786719/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5716998882337507,
+        "constant_lower": -1.1113098737712777,
+        "CH_upper": 0.17296940227109664
+      },
+      "self_exact": "348014505692433439979189515349/608736354256800000000000000000",
+      "background_exact": "1839489205773400278024305588797871/3408923583838080000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-149877/100000",
+      "official_metadata_blob_sha": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "active_q_radius_count": 1448,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "40786719/50000000",
+            "norm_upper": 0.9999959821803911,
+            "norm_lower": 0.9999959821803911
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_50",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "50",
+      "b": "3757/50000",
+      "scale": "40786719/50000000",
+      "lower_endpoint": -0.021689691901989355,
+      "lower_rational": "-2169/100000",
+      "kinetic_electrostatic_comparison_lower": -0.021963000000000003,
+      "kinetic_electrostatic_comparison_upper": -0.021963,
+      "improvement_lower": 0.000273,
+      "prior_lower_rational": "-21963/1000000",
+      "gain_over_prior_floor": 0.000273,
+      "kernel": "compact",
+      "numeric_proposal": -0.021689692441482274,
+      "numeric_delta": 5.394929190882802e-10,
+      "density": [
+        [
+          "1/5",
+          "261/5000000"
+        ],
+        [
+          "3/10",
+          "967/10000000"
+        ],
+        [
+          "7/20",
+          "133/1000000"
+        ],
+        [
+          "2/5",
+          "3319/10000000"
+        ],
+        [
+          "1/2",
+          "4359/2000000"
+        ],
+        [
+          "11/20",
+          "6367/2000000"
+        ],
+        [
+          "3/5",
+          "2361/2000000"
+        ],
+        [
+          "13/20",
+          "15303/5000000"
+        ],
+        [
+          "19/20",
+          "177763/2500000"
+        ],
+        [
+          "1",
+          "381271/2000000"
+        ],
+        [
+          "21/20",
+          "1560399/5000000"
+        ],
+        [
+          "11/10",
+          "676747/2500000"
+        ],
+        [
+          "23/20",
+          "363157/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959821808451,
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "scale": "40786719/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5667305136077129,
+        "constant_lower": -1.1110626138288016,
+        "CH_upper": 0.17296940227109664
+      },
+      "self_exact": "1380004278400601019368760286516539/2435027310627271360000000000000000",
+      "background_exact": "3549937106674357948785870418022133801/6521638362375648512000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-45549/50000",
+      "official_metadata_blob_sha": "7baedacd380dbd181494aa354459d123a2d30898",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "17/20",
+        "grid": 2361,
+        "orbits": 319,
+        "radius_shells": 255,
+        "active_q_radius_count": 1448,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "40786719/50000000",
+            "norm_upper": 0.9999959821803911,
+            "norm_lower": 0.9999959821803911
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_5",
+      "N": 58,
+      "Nup": 29,
+      "Ndn": 29,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "5",
+      "b": "26599/100000",
+      "scale": "45842983/50000000",
+      "lower_endpoint": -0.1874123388778995,
+      "lower_rational": "-187413/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.189734,
+      "kinetic_electrostatic_comparison_upper": -0.18973399999999999,
+      "improvement_lower": 0.002321,
+      "prior_lower_rational": "-94867/500000",
+      "gain_over_prior_floor": 0.002321,
+      "kernel": "compact",
+      "numeric_proposal": -0.18741233887777992,
+      "numeric_delta": -1.1957101975212936e-13,
+      "density": [
+        [
+          "4/5",
+          "73933/5000000"
+        ],
+        [
+          "17/20",
+          "465911/10000000"
+        ],
+        [
+          "19/20",
+          "2868577/10000000"
+        ],
+        [
+          "1",
+          "2494951/5000000"
+        ],
+        [
+          "21/20",
+          "23871/156250"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959804303636,
+        "grid": 2537,
+        "orbits": 342,
+        "radius_shells": 273,
+        "scale": "45842983/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.6095023458297255,
+        "constant_lower": -1.1156668275302433,
+        "CH_upper": 0.1334273058433255
+      },
+      "self_exact": "15540300586556193341893421/25496703487500000000000000",
+      "background_exact": "144541887905208820060609757089/285563079060000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-5434977/500000",
+      "official_metadata_blob_sha": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+      "independent_geometry_audit": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "3/4",
+        "grid": 2537,
+        "orbits": 342,
+        "radius_shells": 273,
+        "active_q_radius_count": 1558,
+        "kinetic_integer_sum_each_spin": 136,
+        "kinetic_Ha_per_e_lower": 0.5080340081905016,
+        "kinetic_Ha_per_e_upper": 0.5080340081905016,
+        "scale_audits": [
+          {
+            "scale": "45842983/50000000",
+            "norm_upper": 0.9999959804299433,
+            "norm_lower": 0.9999959804299433
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_58_P_29_29_1": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+          "HEG2D/square_58_P_29_29_5": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+          "HEG2D/square_58_P_29_29_10": "43ce19b0a875361a449203814ea4385307943c37",
+          "HEG2D/square_58_P_29_29_20": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+          "HEG2D/square_58_P_29_29_30": "17474644dbe10fcc3afc21365514318495c91ce3",
+          "HEG2D/square_58_P_29_29_50": "a5f6e79b8c78685a424344d36093f058e02b7a28"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_10",
+      "N": 58,
+      "Nup": 29,
+      "Ndn": 29,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "10",
+      "b": "4251/20000",
+      "scale": "82591739/100000000",
+      "lower_endpoint": -0.10129866860779364,
+      "lower_rational": "-101299/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.102496,
+      "kinetic_electrostatic_comparison_upper": -0.10249599999999999,
+      "improvement_lower": 0.001197,
+      "prior_lower_rational": "-3203/31250",
+      "gain_over_prior_floor": 0.001197,
+      "kernel": "compact",
+      "numeric_proposal": -0.10129862456910797,
+      "numeric_delta": -4.403868567037783e-08,
+      "density": [
+        [
+          "9/10",
+          "38701/2000000"
+        ],
+        [
+          "19/20",
+          "61333/250000"
+        ],
+        [
+          "1",
+          "970813/2500000"
+        ],
+        [
+          "21/20",
+          "3469923/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959884685852,
+        "grid": 3249,
+        "orbits": 434,
+        "radius_shells": 341,
+        "scale": "82591739/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5977064513389962,
+        "constant_lower": -1.1138967655678442,
+        "CH_upper": 0.17511291815296326
+      },
+      "self_exact": "21092794688382330344917/35289555000000000000000",
+      "background_exact": "3400343610429959309004101/6587383600000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-2937671/500000",
+      "official_metadata_blob_sha": "43ce19b0a875361a449203814ea4385307943c37",
+      "independent_geometry_audit": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "17/20",
+        "grid": 3249,
+        "orbits": 434,
+        "radius_shells": 341,
+        "active_q_radius_count": 2001,
+        "kinetic_integer_sum_each_spin": 136,
+        "kinetic_Ha_per_e_lower": 0.5080340081905016,
+        "kinetic_Ha_per_e_upper": 0.5080340081905016,
+        "scale_audits": [
+          {
+            "scale": "82591739/100000000",
+            "norm_upper": 0.9999959884681502,
+            "norm_lower": 0.9999959884681502
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_58_P_29_29_1": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+          "HEG2D/square_58_P_29_29_5": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+          "HEG2D/square_58_P_29_29_10": "43ce19b0a875361a449203814ea4385307943c37",
+          "HEG2D/square_58_P_29_29_20": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+          "HEG2D/square_58_P_29_29_30": "17474644dbe10fcc3afc21365514318495c91ce3",
+          "HEG2D/square_58_P_29_29_50": "a5f6e79b8c78685a424344d36093f058e02b7a28"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_20",
+      "N": 58,
+      "Nup": 29,
+      "Ndn": 29,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "20",
+      "b": "13031/100000",
+      "scale": "82591739/100000000",
+      "lower_endpoint": -0.05275291487486162,
+      "lower_rational": "-52753/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.053417000000000006,
+      "kinetic_electrostatic_comparison_upper": -0.053417,
+      "improvement_lower": 0.000664,
+      "prior_lower_rational": "-53417/1000000",
+      "gain_over_prior_floor": 0.000664,
+      "kernel": "compact",
+      "numeric_proposal": -0.05275291207494521,
+      "numeric_delta": -2.7999164098346796e-09,
+      "density": [
+        [
+          "4/5",
+          "150701/10000000"
+        ],
+        [
+          "17/20",
+          "48803/10000000"
+        ],
+        [
+          "9/10",
+          "10149/625000"
+        ],
+        [
+          "19/20",
+          "195869/5000000"
+        ],
+        [
+          "1",
+          "2814479/10000000"
+        ],
+        [
+          "21/20",
+          "368601/1000000"
+        ],
+        [
+          "11/10",
+          "549177/2000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959884685852,
+        "grid": 3249,
+        "orbits": 434,
+        "radius_shells": 341,
+        "scale": "82591739/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5770138886239324,
+        "constant_lower": -1.1116687483159515,
+        "CH_upper": 0.17511291815296326
+      },
+      "self_exact": "287614660465437689845936493359681/498453618077276400000000000000000",
+      "background_exact": "1492403635722078281952935356317501673/2791340261232747840000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-1529837/500000",
+      "official_metadata_blob_sha": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+      "independent_geometry_audit": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "17/20",
+        "grid": 3249,
+        "orbits": 434,
+        "radius_shells": 341,
+        "active_q_radius_count": 2001,
+        "kinetic_integer_sum_each_spin": 136,
+        "kinetic_Ha_per_e_lower": 0.5080340081905016,
+        "kinetic_Ha_per_e_upper": 0.5080340081905016,
+        "scale_audits": [
+          {
+            "scale": "82591739/100000000",
+            "norm_upper": 0.9999959884681502,
+            "norm_lower": 0.9999959884681502
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_58_P_29_29_1": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+          "HEG2D/square_58_P_29_29_5": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+          "HEG2D/square_58_P_29_29_10": "43ce19b0a875361a449203814ea4385307943c37",
+          "HEG2D/square_58_P_29_29_20": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+          "HEG2D/square_58_P_29_29_30": "17474644dbe10fcc3afc21365514318495c91ce3",
+          "HEG2D/square_58_P_29_29_50": "a5f6e79b8c78685a424344d36093f058e02b7a28"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_30",
+      "N": 58,
+      "Nup": 29,
+      "Ndn": 29,
+      "stretch": "17/20",
+      "split": "1",
+      "rs": "30",
+      "b": "4939/50000",
+      "scale": "82591739/100000000",
+      "lower_endpoint": -0.03570034008243914,
+      "lower_rational": "-35701/1000000",
+      "kinetic_electrostatic_comparison_lower": -0.036157,
+      "kinetic_electrostatic_comparison_upper": -0.036156999999999995,
+      "improvement_lower": 0.000456,
+      "prior_lower_rational": "-36157/1000000",
+      "gain_over_prior_floor": 0.000456,
+      "kernel": "compact",
+      "numeric_proposal": -0.035700337271506954,
+      "numeric_delta": -2.8109321884017824e-09,
+      "density": [
+        [
+          "13/20",
+          "8599/2500000"
+        ],
+        [
+          "7/10",
+          "2397/2500000"
+        ],
+        [
+          "3/4",
+          "23347/10000000"
+        ],
+        [
+          "4/5",
+          "77339/10000000"
+        ],
+        [
+          "17/20",
+          "64709/10000000"
+        ],
+        [
+          "9/10",
+          "3257/10000000"
+        ],
+        [
+          "19/20",
+          "851441/10000000"
+        ],
+        [
+          "1",
+          "1989229/10000000"
+        ],
+        [
+          "21/20",
+          "3087727/10000000"
+        ],
+        [
+          "11/10",
+          "640781/2500000"
+        ],
+        [
+          "23/20",
+          "1295843/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "17/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959884685852,
+        "grid": 3249,
+        "orbits": 434,
+        "radius_shells": 341,
+        "scale": "82591739/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.5695470851867721,
+        "constant_lower": -1.1112125991980775,
+        "CH_upper": 0.17511291815296326
+      },
+      "self_exact": "374847517802487822621055293535175803181/658150182051346522137600000000000000000",
+      "background_exact": "153568049021682261162990987212654954152241/283510847652887732613120000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-1035329/500000",
+      "official_metadata_blob_sha": "17474644dbe10fcc3afc21365514318495c91ce3",
+      "independent_geometry_audit": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "17/20",
+        "grid": 3249,
+        "orbits": 434,
+        "radius_shells": 341,
+        "active_q_radius_count": 2001,
+        "kinetic_integer_sum_each_spin": 136,
+        "kinetic_Ha_per_e_lower": 0.5080340081905016,
+        "kinetic_Ha_per_e_upper": 0.5080340081905016,
+        "scale_audits": [
+          {
+            "scale": "82591739/100000000",
+            "norm_upper": 0.9999959884681502,
+            "norm_lower": 0.9999959884681502
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_58_P_29_29_1": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+          "HEG2D/square_58_P_29_29_5": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+          "HEG2D/square_58_P_29_29_10": "43ce19b0a875361a449203814ea4385307943c37",
+          "HEG2D/square_58_P_29_29_20": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+          "HEG2D/square_58_P_29_29_30": "17474644dbe10fcc3afc21365514318495c91ce3",
+          "HEG2D/square_58_P_29_29_50": "a5f6e79b8c78685a424344d36093f058e02b7a28"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_50",
+      "N": 58,
+      "Nup": 29,
+      "Ndn": 29,
+      "stretch": "19/20",
+      "split": "1",
+      "rs": "50",
+      "b": "2131/25000",
+      "scale": "577723/781250",
+      "lower_endpoint": -0.021689792031104445,
+      "lower_rational": "-2169/100000",
+      "kinetic_electrostatic_comparison_lower": -0.021967,
+      "kinetic_electrostatic_comparison_upper": -0.021966999999999997,
+      "improvement_lower": 0.000277,
+      "prior_lower_rational": "-21967/1000000",
+      "gain_over_prior_floor": 0.000277,
+      "kernel": "compact",
+      "numeric_proposal": -0.02168979203123278,
+      "numeric_delta": 1.283348427527642e-13,
+      "density": [
+        [
+          "1/20",
+          "9/10000000"
+        ],
+        [
+          "1/10",
+          "23/2000000"
+        ],
+        [
+          "3/20",
+          "21/2500000"
+        ],
+        [
+          "1/5",
+          "607/10000000"
+        ],
+        [
+          "1/4",
+          "993/10000000"
+        ],
+        [
+          "3/10",
+          "421/10000000"
+        ],
+        [
+          "7/20",
+          "47/2500000"
+        ],
+        [
+          "2/5",
+          "69/2000000"
+        ],
+        [
+          "9/20",
+          "633/10000000"
+        ],
+        [
+          "1/2",
+          "11/312500"
+        ],
+        [
+          "11/20",
+          "281/10000000"
+        ],
+        [
+          "3/5",
+          "857/5000000"
+        ],
+        [
+          "13/20",
+          "23271/10000000"
+        ],
+        [
+          "7/10",
+          "1223/10000000"
+        ],
+        [
+          "3/4",
+          "259/5000000"
+        ],
+        [
+          "19/20",
+          "181031/2000000"
+        ],
+        [
+          "1",
+          "2059229/10000000"
+        ],
+        [
+          "21/20",
+          "3139871/10000000"
+        ],
+        [
+          "11/10",
+          "2580619/10000000"
+        ],
+        [
+          "23/20",
+          "321093/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "19/20",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959852858715,
+        "grid": 4049,
+        "orbits": 537,
+        "radius_shells": 417,
+        "scale": "577723/781250",
+        "tail_upper": 0.0,
+        "self_upper": 0.5679047977818188,
+        "constant_lower": -1.1111633312725746,
+        "CH_upper": 0.2185988838527843
+      },
+      "self_exact": "6160657749797864386816129124853108913/10848046668844493908800000000000000000",
+      "background_exact": "33002445977512139702691245575221152593093/60749061345529165889280000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-62901/50000",
+      "official_metadata_blob_sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+      "independent_geometry_audit": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "19/20",
+        "grid": 4049,
+        "orbits": 537,
+        "radius_shells": 417,
+        "active_q_radius_count": 2499,
+        "kinetic_integer_sum_each_spin": 136,
+        "kinetic_Ha_per_e_lower": 0.5080340081905016,
+        "kinetic_Ha_per_e_upper": 0.5080340081905016,
+        "scale_audits": [
+          {
+            "scale": "577723/781250",
+            "norm_upper": 0.9999959852854187,
+            "norm_lower": 0.9999959852854187
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_58_P_29_29_1": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+          "HEG2D/square_58_P_29_29_5": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+          "HEG2D/square_58_P_29_29_10": "43ce19b0a875361a449203814ea4385307943c37",
+          "HEG2D/square_58_P_29_29_20": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+          "HEG2D/square_58_P_29_29_30": "17474644dbe10fcc3afc21365514318495c91ce3",
+          "HEG2D/square_58_P_29_29_50": "a5f6e79b8c78685a424344d36093f058e02b7a28"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.1",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "7/10",
+      "split": "1",
+      "rs": "1/10",
+      "b": "137401/100000",
+      "scale": "100473729/100000000",
+      "lower_endpoint": 40.009026985547145,
+      "lower_rational": "20004513/500000",
+      "kinetic_electrostatic_comparison_lower": 39.930817999999995,
+      "kinetic_electrostatic_comparison_upper": 39.930818,
+      "improvement_lower": 0.078208,
+      "prior_lower_rational": "19965409/500000",
+      "gain_over_prior_floor": 0.078208,
+      "kernel": "compact",
+      "numeric_proposal": 40.00902697650966,
+      "numeric_delta": 9.037485426688363e-09,
+      "density": [
+        [
+          "1/20",
+          "131/10000000"
+        ],
+        [
+          "1/10",
+          "513/2500000"
+        ],
+        [
+          "3/20",
+          "5143/5000000"
+        ],
+        [
+          "1/5",
+          "6393/2000000"
+        ],
+        [
+          "1/4",
+          "75993/10000000"
+        ],
+        [
+          "3/10",
+          "30513/2000000"
+        ],
+        [
+          "7/20",
+          "267523/10000000"
+        ],
+        [
+          "2/5",
+          "219467/5000000"
+        ],
+        [
+          "9/20",
+          "604051/10000000"
+        ],
+        [
+          "1/2",
+          "522957/5000000"
+        ],
+        [
+          "11/20",
+          "408661/10000000"
+        ],
+        [
+          "3/5",
+          "2350747/5000000"
+        ],
+        [
+          "13/20",
+          "2260431/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "7/10",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959920504116,
+        "grid": 1605,
+        "orbits": 220,
+        "radius_shells": 180,
+        "scale": "100473729/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 1.0530226227738269,
+        "constant_lower": -1.346445558916597,
+        "CH_upper": 0.11845833851357954
+      },
+      "self_exact": "7466266726848539414128645259/7090319396160000000000000000",
+      "background_exact": "58252945391516374051791452932243/198528943092480000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "420094773/250000",
+      "official_metadata_blob_sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "7/10",
+        "grid": 1605,
+        "orbits": 220,
+        "radius_shells": 180,
+        "active_q_radius_count": 983,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "100473729/100000000",
+            "norm_upper": 0.9999959920500319,
+            "norm_lower": 0.9999959920500319
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.5",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "1/2",
+      "b": "106199/100000",
+      "scale": "12005161/12500000",
+      "lower_endpoint": 0.2116651645059013,
+      "lower_rational": "42333/200000",
+      "kinetic_electrostatic_comparison_lower": 0.19901,
+      "kinetic_electrostatic_comparison_upper": 0.19901000000000002,
+      "improvement_lower": 0.012655,
+      "prior_lower_rational": "19901/100000",
+      "gain_over_prior_floor": 0.012655,
+      "kernel": "compact",
+      "numeric_proposal": 0.21166516492579923,
+      "numeric_delta": -4.198979219882659e-10,
+      "density": [
+        [
+          "1/20",
+          "7/10000000"
+        ],
+        [
+          "1/10",
+          "513/2500000"
+        ],
+        [
+          "3/20",
+          "3563/10000000"
+        ],
+        [
+          "1/5",
+          "3903/2500000"
+        ],
+        [
+          "1/4",
+          "12223/2500000"
+        ],
+        [
+          "3/10",
+          "110039/10000000"
+        ],
+        [
+          "7/20",
+          "42157/2500000"
+        ],
+        [
+          "2/5",
+          "8853/312500"
+        ],
+        [
+          "9/20",
+          "493309/10000000"
+        ],
+        [
+          "1/2",
+          "750279/10000000"
+        ],
+        [
+          "11/20",
+          "239589/2500000"
+        ],
+        [
+          "3/5",
+          "357111/5000000"
+        ],
+        [
+          "13/20",
+          "3733453/10000000"
+        ],
+        [
+          "7/10",
+          "679573/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.999995998288438,
+        "grid": 1837,
+        "orbits": 251,
+        "radius_shells": 204,
+        "scale": "12005161/12500000",
+        "tail_upper": 0.0,
+        "self_upper": 0.9752129376533842,
+        "constant_lower": -1.2920829826207234,
+        "CH_upper": 0.13948446494813402
+      },
+      "self_exact": "15845892349901997805631235443/16248648616200000000000000000",
+      "background_exact": "15509831145224966576008142761/48946978080000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "888993/100000",
+      "official_metadata_blob_sha": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "3/4",
+        "grid": 1837,
+        "orbits": 251,
+        "radius_shells": 204,
+        "active_q_radius_count": 1128,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "12005161/12500000",
+            "norm_upper": 0.9999959982880023,
+            "norm_lower": 0.9999959982880023
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_1",
+      "N": 42,
+      "Nup": 21,
+      "Ndn": 21,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "1",
+      "b": "70923/100000",
+      "scale": "12005161/12500000",
+      "lower_endpoint": -0.43643191766029704,
+      "lower_rational": "-27277/62500",
+      "kinetic_electrostatic_comparison_lower": -0.44098400000000004,
+      "kinetic_electrostatic_comparison_upper": -0.440984,
+      "improvement_lower": 0.004552,
+      "prior_lower_rational": "-55123/125000",
+      "gain_over_prior_floor": 0.004552,
+      "kernel": "compact",
+      "numeric_proposal": -0.4364319178087026,
+      "numeric_delta": 1.4840556561424023e-10,
+      "density": [
+        [
+          "1/2",
+          "251397/10000000"
+        ],
+        [
+          "11/20",
+          "17347/10000000"
+        ],
+        [
+          "3/5",
+          "1058961/10000000"
+        ],
+        [
+          "13/20",
+          "2263/50000"
+        ],
+        [
+          "7/10",
+          "27737/5000000"
+        ],
+        [
+          "3/4",
+          "1836971/5000000"
+        ],
+        [
+          "4/5",
+          "1396623/5000000"
+        ],
+        [
+          "17/20",
+          "1697033/10000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.999995998288438,
+        "grid": 1837,
+        "orbits": 251,
+        "radius_shells": 204,
+        "scale": "12005161/12500000",
+        "tail_upper": 0.0,
+        "self_upper": 0.7928087964090889,
+        "constant_lower": -1.182020425169641,
+        "CH_upper": 0.13948446494813402
+      },
+      "self_exact": "327316001814420186462903702157/412856168217292800000000000000",
+      "background_exact": "112481895172985113251068491728252629/288999317752104960000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-572817/31250",
+      "official_metadata_blob_sha": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+      "independent_geometry_audit": {
+        "N": 42,
+        "Nup": 21,
+        "Ndn": 21,
+        "stretch": "3/4",
+        "grid": 1837,
+        "orbits": 251,
+        "radius_shells": 204,
+        "active_q_radius_count": 1128,
+        "kinetic_integer_sum_each_spin": 68,
+        "kinetic_Ha_per_e_lower": 0.4844179148392425,
+        "kinetic_Ha_per_e_upper": 0.4844179148392425,
+        "scale_audits": [
+          {
+            "scale": "12005161/12500000",
+            "norm_upper": 0.9999959982880023,
+            "norm_lower": 0.9999959982880023
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_42_P_21_21_0.1": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+          "HEG2D/square_42_P_21_21_0.5": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+          "HEG2D/square_42_P_21_21_1": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+          "HEG2D/square_42_P_21_21_5": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+          "HEG2D/square_42_P_21_21_10": "780270566dbec89e4e863f4925f97b37a77ddedc",
+          "HEG2D/square_42_P_21_21_20": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+          "HEG2D/square_42_P_21_21_30": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+          "HEG2D/square_42_P_21_21_50": "7baedacd380dbd181494aa354459d123a2d30898"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_1",
+      "N": 58,
+      "Nup": 29,
+      "Ndn": 29,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "1",
+      "b": "73257/100000",
+      "scale": "45842983/50000000",
+      "lower_endpoint": -0.424204312200442,
+      "lower_rational": "-84841/200000",
+      "kinetic_electrostatic_comparison_lower": -0.428823,
+      "kinetic_electrostatic_comparison_upper": -0.42882299999999995,
+      "improvement_lower": 0.004618,
+      "prior_lower_rational": "-428823/1000000",
+      "gain_over_prior_floor": 0.004618,
+      "kernel": "compact",
+      "numeric_proposal": -0.42420431240617495,
+      "numeric_delta": 2.0573293069148235e-10,
+      "density": [
+        [
+          "1/2",
+          "22267/2500000"
+        ],
+        [
+          "11/20",
+          "209671/10000000"
+        ],
+        [
+          "3/5",
+          "656459/10000000"
+        ],
+        [
+          "13/20",
+          "324291/5000000"
+        ],
+        [
+          "7/10",
+          "178783/2500000"
+        ],
+        [
+          "3/4",
+          "154663/1250000"
+        ],
+        [
+          "4/5",
+          "1026043/2500000"
+        ],
+        [
+          "17/20",
+          "584903/2500000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959804303636,
+        "grid": 2537,
+        "orbits": 342,
+        "radius_shells": 273,
+        "scale": "45842983/50000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.7784849737065265,
+        "constant_lower": -1.1748260544288993,
+        "CH_upper": 0.1334273058433255
+      },
+      "self_exact": "2869663600528718197396086797267/3686215787654400000000000000000",
+      "background_exact": "57271150962948838017384289975125293/144499658876052480000000000000000000",
+      "improved": true,
+      "lower_total_Ha_rational": "-2460389/100000",
+      "official_metadata_blob_sha": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+      "independent_geometry_audit": {
+        "N": 58,
+        "Nup": 29,
+        "Ndn": 29,
+        "stretch": "3/4",
+        "grid": 2537,
+        "orbits": 342,
+        "radius_shells": 273,
+        "active_q_radius_count": 1558,
+        "kinetic_integer_sum_each_spin": 136,
+        "kinetic_Ha_per_e_lower": 0.5080340081905016,
+        "kinetic_Ha_per_e_upper": 0.5080340081905016,
+        "scale_audits": [
+          {
+            "scale": "45842983/50000000",
+            "norm_upper": 0.9999959804299433,
+            "norm_lower": 0.9999959804299433
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_58_P_29_29_1": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+          "HEG2D/square_58_P_29_29_5": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+          "HEG2D/square_58_P_29_29_10": "43ce19b0a875361a449203814ea4385307943c37",
+          "HEG2D/square_58_P_29_29_20": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+          "HEG2D/square_58_P_29_29_30": "17474644dbe10fcc3afc21365514318495c91ce3",
+          "HEG2D/square_58_P_29_29_50": "a5f6e79b8c78685a424344d36093f058e02b7a28"
+        }
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_1",
+      "N": 26,
+      "Nup": 13,
+      "Ndn": 13,
+      "stretch": "3/4",
+      "split": "1",
+      "rs": "1",
+      "b": "14669/20000",
+      "scale": "92125423/100000000",
+      "lower_endpoint": -0.40927725118255304,
+      "lower_rational": "-204639/500000",
+      "kinetic_electrostatic_comparison_lower": -0.413949,
+      "kinetic_electrostatic_comparison_upper": -0.41394899999999996,
+      "improvement_lower": 0.004671,
+      "prior_lower_rational": "-413949/1000000",
+      "gain_over_prior_floor": 0.004671,
+      "kernel": "compact",
+      "density": [
+        [
+          "14157/24500",
+          "462453/20000000"
+        ],
+        [
+          "3/5",
+          "874319/25000000"
+        ],
+        [
+          "60021/98000",
+          "84967/5000000"
+        ],
+        [
+          "13/20",
+          "4453083/100000000"
+        ],
+        [
+          "66807/98000",
+          "2085603/50000000"
+        ],
+        [
+          "7/10",
+          "397751/10000000"
+        ],
+        [
+          "351/490",
+          "2666983/100000000"
+        ],
+        [
+          "73593/98000",
+          "6335011/50000000"
+        ],
+        [
+          "5499/7000",
+          "1637/2500000"
+        ],
+        [
+          "80379/98000",
+          "4684657/10000000"
+        ],
+        [
+          "17/20",
+          "3528053/20000000"
+        ]
+      ],
+      "finite_norm_and_tail": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "3/4",
+        "split": "1",
+        "diagnostics": true,
+        "kernel": "compact",
+        "row_norm_upper": 0.9999959859906408,
+        "grid": 1129,
+        "orbits": 158,
+        "radius_shells": 133,
+        "scale": "92125423/100000000",
+        "tail_upper": 0.0,
+        "self_upper": 0.7675956852655803,
+        "constant_lower": -1.1695135542008668,
+        "CH_upper": 0.1301514409369742
+      },
+      "self_exact": "416285657208539276746703708156041924320628882846397412617852253876463/542324123492836892156936406076393652845028495596200000000000000000000",
+      "background_exact": "457506708618469086888949708988470654387693271398694615473782180721807553576171/1138308953096417733628559875171651923579274172512401600000000000000000000000000",
+      "numeric_proposal": -0.4092772506868563,
+      "numeric_delta": -4.956967614155872e-10,
+      "improved": true,
+      "lower_total_Ha_rational": "-2660307/250000",
+      "official_metadata_blob_sha": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "independent_geometry_audit": {
+        "N": 26,
+        "Nup": 13,
+        "Ndn": 13,
+        "stretch": "3/4",
+        "grid": 1129,
+        "orbits": 158,
+        "radius_shells": 133,
+        "active_q_radius_count": 698,
+        "kinetic_integer_sum_each_spin": 28,
+        "kinetic_Ha_per_e_lower": 0.5205005579912083,
+        "kinetic_Ha_per_e_upper": 0.5205005579912083,
+        "scale_audits": [
+          {
+            "scale": "92125423/100000000",
+            "norm_upper": 0.9999959859901579,
+            "norm_lower": 0.9999959859901579
+          }
+        ],
+        "official_metadata_blobs": {
+          "HEG2D/square_26_P_13_13_0.1": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+          "HEG2D/square_26_P_13_13_0.5": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+          "HEG2D/square_26_P_13_13_1": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+          "HEG2D/square_26_P_13_13_5": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+          "HEG2D/square_26_P_13_13_10": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+          "HEG2D/square_26_P_13_13_20": "731501e899288e1c099dce92fcd99dc29b94060e",
+          "HEG2D/square_26_P_13_13_30": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+          "HEG2D/square_26_P_13_13_50": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+        }
+      }
+    }
+  ]
+}

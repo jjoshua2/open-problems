@@ -13,3 +13,5 @@ branch: claude-n04-spin-order-sum-20261223
 **What would count as success, and as failure:** Success is an energy more than 3 standard errors below -0.75935 (#225) from two full verifier runs, with a run time the leaderboard can measure. Failure is a trained gain below 0.0005.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. N-04 summed the two spin orders and found nothing, this sums the positions of the stripes.
+
+**Update 2026-12-25, 01:45 UTC:** on fresh samples the untrained sum gives -0.76016(13), 0.0008 below #225. 40 training steps through the sum (4,096 samples each) gave -0.75987(14), so training adds nothing here. Two verifier runs of the untrained sum are under way.

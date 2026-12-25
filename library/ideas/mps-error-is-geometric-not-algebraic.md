@@ -1,12 +1,12 @@
 ---
 title: The error of a chi-limited MPS is geometric, not algebraic
-state: supported
+state: works
 models: J1J2
-formulas: krylov-residual-variance
-code: mps-krylov-compression-test
+formulas:
+code:
 carries_to: TFIsing, Heisenberg, tJ, Hubbard
 carry_tried: no
-experiments: X-mps-krylov-compression
+experiments: F-191
 added: 2026-12-24, Devin
 ---
 

@@ -1,0 +1,22 @@
+states 151973 groups 1699107
+iter 0 energy 1.070415 residual 0.00182547
+iter 1 energy 1.070414 residual 0.00029446
+iter 2 energy 1.070414 residual 0.000100582
+iter 3 energy 1.070414 residual 1.81466e-05
+iter 4 energy 1.070414 residual 6.14995e-06
+iter 5 energy 1.070414 residual 1.11655e-06
+iter 6 energy 1.070414 residual 3.60285e-07
+iter 7 energy 1.070414 residual 7.20572e-08
+iter 8 energy 1.070414 residual 2.14719e-08
+iter 9 energy 1.070414 residual 7.53606e-09
+iter 10 energy 1.070414 residual 2.14409e-08
+iter 11 energy 1.070414 residual 3.39849e-09
+iter 12 energy 1.070414 residual 3.39849e-09
+iter 13 energy 1.070414 residual 3.39849e-09
+iter 14 energy 1.070414 residual 3.39849e-09
+iter 15 energy 1.070414 residual 3.39849e-09
+iter 16 energy 1.070414 residual 3.39849e-09
+
+real	0m24.301s
+user	0m23.141s
+sys	0m1.151s

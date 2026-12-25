@@ -1,0 +1,52 @@
+xi enclosure -2.8372974794808763 -2.837297479478507
+orbit progress 7 0 153
+orbit traversal seconds 7 0.4358622130093863
+{"N": 7, "Nup": 7, "Ndn": 0, "stretch": "11/10", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959995537251, "mode_norm_uppers": [0.9999959865394518, 0.9999959995537251, 0.9999959993825314], "grid": 4553, "orbits": 153, "radius_shells": 90, "scales": ["26592831/25000000", "65126687/50000000", "998587/800000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.06390400795653417}
+{"prior_lower_rational": "-53/3125", "gain_over_prior_floor": 0.000175, "id": "HEG3D/sc_7_P_7_0_50", "N": 7, "Nup": 7, "Ndn": 0, "stretch": "11/10", "split": "19/20", "rs": "50", "b": "9/100", "scales": ["26592831/25000000", "65126687/50000000", "998587/800000"], "lower_endpoint": -0.016784608901125094, "lower_rational": "-3357/200000", "kinetic_electrostatic_comparison_lower": -0.01728826469382484, "kinetic_electrostatic_comparison_upper": -0.01728826469382481, "improvement_lower": 0.0005032646938248099}
+orbit progress 27 0 563
+orbit progress 27 500 563
+orbit traversal seconds 27 5.464510802994482
+{"N": 27, "Nup": 27, "Ndn": 0, "stretch": "23/20", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959909080788, "mode_norm_uppers": [0.9999959842831597, 0.9999959909080788, 0.999995989147952], "grid": 20005, "orbits": 563, "radius_shells": 239, "scales": ["116589723/100000000", "57549867/50000000", "30042143/25000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.11475667066966953}
+{"prior_lower_rational": "-16973/1000000", "gain_over_prior_floor": 0.000138, "id": "HEG3D/sc_27_P_27_0_50", "N": 27, "Nup": 27, "Ndn": 0, "stretch": "23/20", "split": "19/20", "rs": "50", "b": "19/200", "scales": ["116589723/100000000", "57549867/50000000", "30042143/25000000"], "lower_endpoint": -0.016834067030826676, "lower_rational": "-3367/200000", "kinetic_electrostatic_comparison_lower": -0.017324770389282148, "kinetic_electrostatic_comparison_upper": -0.01732477038928212, "improvement_lower": 0.0004897703892821209}
+orbit progress 14 0 218
+orbit traversal seconds 14 0.8142320359911537
+{"N": 14, "Nup": 7, "Ndn": 7, "stretch": "1", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.999995995814288, "mode_norm_uppers": [0.9999959933750735, 0.9999959933317857, 0.999995995814288], "grid": 6859, "orbits": 218, "radius_shells": 117, "scales": ["507161/500000", "96252073/100000000", "15669417/12500000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.06856357993701702}
+{"prior_lower_rational": "-1997/50000", "gain_over_prior_floor": 0.000194, "id": "HEG3D/sc_14_P_7_7_20", "N": 14, "Nup": 7, "Ndn": 7, "stretch": "1", "split": "19/20", "rs": "20", "b": "3/20", "scales": ["507161/500000", "96252073/100000000", "15669417/12500000"], "lower_endpoint": -0.039745365537907695, "lower_rational": "-19873/500000", "kinetic_electrostatic_comparison_lower": -0.04219771783061417, "kinetic_electrostatic_comparison_upper": -0.04219771783061411, "improvement_lower": 0.0024517178306141113}
+orbit progress 14 0 277
+orbit traversal seconds 14 1.2649995659885462
+{"N": 14, "Nup": 7, "Ndn": 7, "stretch": "11/10", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959980306944, "mode_norm_uppers": [0.9999959980306944, 0.9999959865408157, 0.9999959903813846], "grid": 9045, "orbits": 277, "radius_shells": 141, "scales": ["22376753/25000000", "41153657/50000000", "95080841/100000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.0916466317944397}
+{"prior_lower_rational": "-2783/100000", "gain_over_prior_floor": 0.000357, "id": "HEG3D/sc_14_P_7_7_30", "N": 14, "Nup": 7, "Ndn": 7, "stretch": "11/10", "split": "19/20", "rs": "30", "b": "27/200", "scales": ["22376753/25000000", "41153657/50000000", "95080841/100000000"], "lower_endpoint": -0.027472808696954617, "lower_rational": "-27473/1000000", "kinetic_electrostatic_comparison_lower": -0.028754541258050742, "kinetic_electrostatic_comparison_upper": -0.028754541258050707, "improvement_lower": 0.0012815412580507064}
+{"prior_lower_rational": "-1067/50000", "gain_over_prior_floor": 0.000358, "id": "HEG3D/sc_14_P_7_7_40", "N": 14, "Nup": 7, "Ndn": 7, "stretch": "11/10", "split": "19/20", "rs": "40", "b": "21/200", "scales": ["22376753/25000000", "41153657/50000000", "95080841/100000000"], "lower_endpoint": -0.020981342390357274, "lower_rational": "-10491/500000", "kinetic_electrostatic_comparison_lower": -0.02179942945765355, "kinetic_electrostatic_comparison_upper": -0.02179942945765352, "improvement_lower": 0.0008174294576535207}
+orbit progress 54 0 722
+orbit progress 54 500 722
+orbit traversal seconds 54 8.425605080992682
+{"N": 54, "Nup": 27, "Ndn": 27, "stretch": "1", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959940088401, "mode_norm_uppers": [0.9999959819956917, 0.9999959802651449, 0.9999959940088401], "grid": 26193, "orbits": 722, "radius_shells": 287, "scales": ["102711053/100000000", "9910603/10000000", "54106529/50000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.07549560069018314}
+{"prior_lower_rational": "-1999/50000", "gain_over_prior_floor": 8e-05, "id": "HEG3D/sc_54_P_27_27_20", "N": 54, "Nup": 27, "Ndn": 27, "stretch": "1", "split": "19/20", "rs": "20", "b": "4/25", "scales": ["102711053/100000000", "9910603/10000000", "54106529/50000000"], "lower_endpoint": -0.03989924410217967, "lower_rational": "-399/10000", "kinetic_electrostatic_comparison_lower": -0.04234144999982578, "kinetic_electrostatic_comparison_upper": -0.04234144999982572, "improvement_lower": 0.0024414499998257205}
+orbit progress 66 0 871
+orbit progress 66 500 871
+orbit traversal seconds 66 9.62267950399837
+{"N": 66, "Nup": 33, "Ndn": 33, "stretch": "1", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.999995999500223, "mode_norm_uppers": [0.999995999500223, 0.9999959801391769, 0.9999959831778914], "grid": 32231, "orbits": 871, "radius_shells": 327, "scales": ["104392053/100000000", "24435577/25000000", "49766959/50000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.07444178716287692}
+{"prior_lower_rational": "-9983/250000", "gain_over_prior_floor": 6.2e-05, "id": "HEG3D/sc_66_P_33_33_20", "N": 66, "Nup": 33, "Ndn": 33, "stretch": "1", "split": "19/20", "rs": "20", "b": "31/200", "scales": ["104392053/100000000", "24435577/25000000", "49766959/50000000"], "lower_endpoint": -0.03986970787974959, "lower_rational": "-3987/100000", "kinetic_electrostatic_comparison_lower": -0.042251502269841326, "kinetic_electrostatic_comparison_upper": -0.042251502269841264, "improvement_lower": 0.002381502269841261}
+orbit progress 114 0 1438
+orbit progress 114 500 1438
+orbit progress 114 1000 1438
+orbit traversal seconds 114 19.69463772099698
+{"N": 114, "Nup": 57, "Ndn": 57, "stretch": "1", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959969787457, "mode_norm_uppers": [0.9999959874374336, 0.9999959857184454, 0.9999959969787457], "grid": 55515, "orbits": 1438, "radius_shells": 469, "scales": ["24461/25000", "100965391/100000000", "24905199/25000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.06929234337337693}
+{"prior_lower_rational": "-19983/500000", "gain_over_prior_floor": 2.5e-05, "id": "HEG3D/sc_114_P_57_57_20", "N": 114, "Nup": 57, "Ndn": 57, "stretch": "1", "split": "19/20", "rs": "20", "b": "4/25", "scales": ["24461/25000", "100965391/100000000", "24905199/25000000"], "lower_endpoint": -0.03994051361165617, "lower_rational": "-39941/1000000", "kinetic_electrostatic_comparison_lower": -0.042194150039780005, "kinetic_electrostatic_comparison_upper": -0.04219415003977994, "improvement_lower": 0.0022531500397799456}
+orbit progress 162 0 2002
+orbit progress 162 500 2002
+orbit progress 162 1000 2002
+orbit progress 162 1500 2002
+orbit progress 162 2000 2002
+orbit traversal seconds 162 37.903433866013074
+{"N": 162, "Nup": 81, "Ndn": 81, "stretch": "1", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959978869722, "mode_norm_uppers": [0.9999959978869722, 0.9999959924056537, 0.9999959918366755], "grid": 78997, "orbits": 2002, "radius_shells": 593, "scales": ["50736251/50000000", "99629353/100000000", "100377103/100000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.07355624535407611}
+{"prior_lower_rational": "-40019/1000000", "gain_over_prior_floor": 4.3e-05, "id": "HEG3D/sc_162_P_81_81_20", "N": 162, "Nup": 81, "Ndn": 81, "stretch": "1", "split": "19/20", "rs": "20", "b": "3/20", "scales": ["50736251/50000000", "99629353/100000000", "100377103/100000000"], "lower_endpoint": -0.039975796766220394, "lower_rational": "-4997/125000", "kinetic_electrostatic_comparison_lower": -0.04230179409953894, "kinetic_electrostatic_comparison_upper": -0.04230179409953888, "improvement_lower": 0.002325794099538883}
+orbit progress 246 0 2963
+orbit progress 246 500 2963
+orbit progress 246 1000 2963
+orbit progress 246 1500 2963
+orbit progress 246 2000 2963
+orbit progress 246 2500 2963
+orbit traversal seconds 246 88.42715400000452
+{"N": 246, "Nup": 123, "Ndn": 123, "stretch": "1", "split": "19/20", "diagnostics": true, "row_norm_upper": 0.9999959978242453, "mode_norm_uppers": [0.9999959978242453, 0.9999959976420261, 0.9999959907927438], "grid": 119825, "orbits": 2963, "radius_shells": 782, "scales": ["99111499/100000000", "100330563/100000000", "101052449/100000000"], "self_exact": "12/19", "background_exact": "1083/4000", "constant_lower": -0.9023289473684211, "CH_upper": 0.0708398858710207}
+{"prior_lower_rational": "-39991/1000000", "gain_over_prior_floor": 6e-05, "id": "HEG3D/sc_246_P_123_123_20", "N": 246, "Nup": 123, "Ndn": 123, "stretch": "1", "split": "19/20", "rs": "20", "b": "4/25", "scales": ["99111499/100000000", "100330563/100000000", "101052449/100000000"], "lower_endpoint": -0.039930377100560355, "lower_rational": "-39931/1000000", "kinetic_electrostatic_comparison_lower": -0.04221570390448285, "kinetic_electrostatic_comparison_upper": -0.04221570390448278, "improvement_lower": 0.0022847039044827794}

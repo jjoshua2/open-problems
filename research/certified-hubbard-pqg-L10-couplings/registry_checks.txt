@@ -1,0 +1,2 @@
+Registry precheck blob b641922888c03a6adb7a0ec408395028f9a19fbb; U4 -582909/500000 U6 -237739/250000 U8 -55207/75000; no stronger matching rows.
+U8 future budget reduced to 800 iterations during U6 (same plan for all couplings), to ensure 12–15min cap; U4/U6 scripts unchanged in execution.

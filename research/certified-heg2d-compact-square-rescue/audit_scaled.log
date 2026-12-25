@@ -1,0 +1,5 @@
+exact moment checks pass; radial support 1422/1225 A/2 1.5268806686698202 B/2 0.2072316189102166
+exact moment checks pass; radial support 1422/1225 A/2 1.5268806686698202 B/2 0.2072316189102166
+xi enclosure -3.9002649200021136 -3.9002649200006596
+7 exact direct rational controls passed including q*lambda >100
+scaled fixed-point intervals intersect 700-digit frozen controls and agree numerically

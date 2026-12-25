@@ -4,25 +4,25 @@
  "measurements": [
   {
    "seed": 1570783322,
-   "energy_per_site": -0.03190981649674373,
-   "sigma_per_site": 6.774003479387509e-07,
+   "energy_per_site": -0.031917778655889406,
+   "sigma_per_site": 5.694005763286523e-07,
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 637.9987342150016,
-   "state_hash": "03d682368cf08da3",
+   "wall_s": 1042.277193264992,
+   "state_hash": "acb7f8e99f04d425",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.3)"
   },
   {
    "seed": 3608495133,
-   "energy_per_site": -0.03190955548871174,
-   "sigma_per_site": 6.984597887941332e-07,
+   "energy_per_site": -0.031918485530122706,
+   "sigma_per_site": 5.713081219519865e-07,
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 788.8888223450049,
-   "state_hash": "03d682368cf08da3",
+   "wall_s": 1050.4920792140038,
+   "state_hash": "acb7f8e99f04d425",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.3)"
   }
@@ -32,21 +32,27 @@
   "first"
  ],
  "second_sampler": false,
- "agreement_sigmas": 0.26825246014938614,
- "energy_per_site": -0.03190968998688061,
- "sigma_per_site": 4.862690910427164e-07,
- "energy_total": -1.8188523292521948,
- "sigma_total": 2.7717338189434836e-05,
+ "agreement_sigmas": 0.8763584703009504,
+ "energy_per_site": -0.031918130910941714,
+ "sigma_per_site": 4.0329973626678945e-07,
+ "energy_total": -1.8193334619236776,
+ "sigma_total": 2.2988084967206997e-05,
  "target": {
   "energy_per_site": -0.031825,
   "sigma_per_site": 4.9999999999999996e-06,
   "method": "VMC",
   "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
  },
- "gap": -0.0026611150630199798,
+ "gap": -0.002926344412936833,
  "new_record": true,
- "below_estimates": [],
+ "below_estimates": [
+  {
+   "energy_per_site": -0.031913,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
  "problems": [],
  "verified": true,
- "claim_ready": true
+ "claim_ready": false
 }

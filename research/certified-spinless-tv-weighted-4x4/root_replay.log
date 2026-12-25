@@ -1,0 +1,33 @@
+coverage 4 4 1 all physical NN pairs 128 weighted multiplier 24
+sector 0 dimension 1 b 2398000 blocks 1
+sector 1 dimension 16 b -737271 blocks 4
+sector 2 dimension 120 b -2226842 blocks 4
+sector 3 dimension 560 b -3363653 blocks 4
+sector 4 dimension 1820 b -3817318 blocks 4
+sector 5 dimension 4368 b -4194847 blocks 4
+sector 6 dimension 8008 b -4508194 blocks 4
+sector 7 dimension 11440 b -4603108 blocks 4
+sector 8 dimension 12870 b -4625356 blocks 4
+CERTIFIED tV/square_64_P_32_1 4 4 site -2541499086547/4800000000000 -0.5294789763639584 total -2541499086547/75000000000 prior -0.6264296996527777 relgap gain 0.579273031188192 margin 59158745017 maxblock 3270
+coverage 4 4 2 all physical NN pairs 128 weighted multiplier 24
+sector 0 dimension 1 b 4798000 blocks 1
+sector 1 dimension 16 b 905388 blocks 4
+sector 2 dimension 120 b -2106745 blocks 4
+sector 3 dimension 560 b -3847987 blocks 4
+sector 4 dimension 1820 b -4864591 blocks 4
+sector 5 dimension 4368 b -5608980 blocks 4
+sector 6 dimension 8008 b -6321614 blocks 4
+sector 7 dimension 11440 b -6371540 blocks 4
+sector 8 dimension 12870 b -6403097 blocks 4
+CERTIFIED tV/square_64_P_32_2 4 4 site -1603097/4800000 -0.3339785416666667 total -1603097/75000 prior -0.46166666666666667 relgap gain 0.7488547567654609 margin 29968251962 maxblock 3270
+coverage 4 4 4 all physical NN pairs 128 weighted multiplier 24
+sector 0 dimension 1 b 9598000 blocks 1
+sector 1 dimension 16 b 3599484 blocks 4
+sector 2 dimension 120 b -2754100 blocks 4
+sector 3 dimension 560 b -5322247 blocks 4
+sector 4 dimension 1820 b -7533202 blocks 4
+sector 5 dimension 4368 b -8967487 blocks 4
+sector 6 dimension 8008 b -10432033 blocks 4
+sector 7 dimension 11440 b -10444904 blocks 4
+sector 8 dimension 12870 b -10456044 blocks 4
+CERTIFIED tV/square_64_P_32_4 4 4 site -71337/400000 -0.1783425 total -71337/6250 prior -0.2695138888888889 relgap gain 0.8335327799330658 margin 8343332245 maxblock 3270

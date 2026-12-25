@@ -4,7 +4,7 @@ state: mixed
 models: tJ
 formulas: 
 code: 
-experiments: X-tj-rectangular-4x8-6x8-dmrg
+experiments: E-240
 carries_to: Hubbard, J1-J2, Heisenberg, Transverse-field Ising, impurity
 carry_tried: partly
 added: 2026-12-24, Devin

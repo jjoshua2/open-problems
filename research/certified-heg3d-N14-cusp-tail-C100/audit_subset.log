@@ -1,0 +1,4 @@
+states 360 keys 32760 bytes 1179360
+sorted
+terms 232 772 3378 maxgroup 37
+independent direct pairwise exact check passed 360 [232, 772, 3378]
