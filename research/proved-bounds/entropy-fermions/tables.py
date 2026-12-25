@@ -2,6 +2,7 @@
 import csv
 import glob
 import json
+import math
 import os
 from fractions import Fraction as Fr
 import check
@@ -20,7 +21,7 @@ if __name__ == "__main__":
         n0 = Fr(c["n0"]).limit_denominator(100)
         text = {"tj": "t-J, J = {}", "chain": "Hubbard chain, U = {}", "hubbard": "Hubbard U = {}, t2 = {}"}[kind].format(*par)
         sides = "open chain" if kind == "chain" else "7" if name == "tj04" else "5"
-        out.append(f"| {name} | {text} | {len(c['cluster'])} | {c['T']:.4g} | {c.get('steps_L', 14 if big else 25)} | {value:.7f} | {c['mu']} | {value + c['mu'] * float(n0):.6f} | {n0} | {sides} |")
+        out.append(f"| {name} | {text} | {len(c['cluster'])} | {c['T']:.4g} | {c.get('steps_L', 14 if big else 25)} | {value:.7f} | {c['mu']} | {math.floor((value + c['mu'] * float(n0)) * 1e6 + 1e-3) / 1e6:.6f} | {n0} | {sides} |")
     rows = list(csv.DictReader(open(os.path.join(HERE, "floors.csv"))))
     better = [r for r in rows if r["better"] == "yes"]
     held = sum(bool(r["note"]) for r in better)

@@ -14,9 +14,11 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | `squares-wide/` | 8x8 and 10x10 again, and what follows for larger and open squares | lower side, 0.4% to 4% | sums of squares with more operators |
 | `square-range/` | square J1-J2 magnets with sides of 14 or more | lower side, one certificate for all sizes | sums of squares, operators of limited range |
 | `open-squares/` | squares with open edges, cylinders, large periodic squares | lower side, about 1% to 2% for J2 <= J1/2 | mirror argument, corners + edges + interior; sums of squares |
-| `entropy/` | kagome, shuriken, honeycomb, Shastry-Sutherland, pyrochlore | lower side for the infinite lattice and every cell that holds the cluster, 1.3% to 11% | an entropy condition on one cluster of 13 to 16 sites |
-| `entropy-fermions/` | Hubbard and t-J squares, open chains | lower side as a line in the density | the entropy condition for electrons |
+| `entropy/` | kagome, shuriken, honeycomb, Shastry-Sutherland, pyrochlore; which triangular cells the triangular thread's certificates cover | lower side for the infinite lattice and every cell that holds the cluster, 1.3% to 11% | an entropy condition on one cluster of 13 to 16 sites |
+| `entropy-fermions/` | Hubbard and t-J squares, periodic and open, an open chain | lower side for every density (a line in the density), 4% to 31% | the entropy condition for electrons |
 | `fermions/` | Hubbard squares, any density, U and t' | lower side, 2% to 30% | sums of squares of fermion operators, any size |
+| `fermions-wide/` | the same cells again | lower side, about 14% at U = 8 and density 7/8 (15% to 17% before) | the same with five-electron operators on three sites; still with a separate agent for checking, not registered |
+| `ising/` | transverse-field Ising squares | lower side, 0.03% to 0.35% | mirror argument, exact small cells, sums of squares; still with a separate agent for checking, not registered |
 | `bose-hubbard/` | Bose-Hubbard squares | lower side, 0.5% to 4.5% | sums of squares, no cut in the occupation |
 | `magnets-sos/`, `mirror/` | tries that gained little | see their REPORT.md | |
 

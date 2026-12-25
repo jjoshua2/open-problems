@@ -13,8 +13,11 @@ Hubbard/rectangular-4x16_64_PO_32_8,4x32,-0.601620,box4_U8_n1
 Hubbard/rectangular-4x8_32_PO_14_8,4x16,-0.908293,box4_U8_n0875
 Hubbard/rectangular-8x16_128_O_56_8,16x32,-0.890577,U8_n0875
 Hubbard/rectangular-8x16_128_O_60_8,16x32,-0.776168,U8_n0875
+Hubbard/square_16_O_7_8,8x8,-0.890577,U8_n0875
+Hubbard/square_16_O_8_8,8x8,-0.586802,U8_n1
 Hubbard/square_256_O_112_8,32x32,-0.890577,U8_n0875
 Hubbard/square_256_O_112_8_t12_-0.2,32x32,-0.884772,U8_tm02_n0875
 Hubbard/square_36_O_16_8,12x12,-0.865152,U8_n0875
 Hubbard/square_36_O_17_8,12x12,-0.763456,U8_n0875
 Hubbard/square_64_O_31_8,16x16,-0.696816,U8_n1
+Hubbard/square_64_PO_32_8,8x16,-0.586802,U8_n1
