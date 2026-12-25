@@ -295,8 +295,8 @@ These three historical lower-only rows now have strict upper endpoints. Exact fi
 
 | Actual QMBL TDL instance | Existing lower/site | New rigorous upper/site | Listed approximate center | Official source blob |
 |---|---:|---:|---:|---|
-| Hubbard/square_inf_0.8_6 | -119961/100000 = -1.19961 | -1028218827/1250000000 = -0.8225750616 | -0.977 | 235bd4e6aca33eacdd6d8435d2181cf01a770e3e |
-| Hubbard/square_inf_0.875_6 | -109071563/100000000 = -1.09071563 | -1488291327/2000000000 = -0.7441456635 | -0.87667 | 4520b4df9ded87f89567c4f0548aca5e21b92f45 |
+| Hubbard/square_inf_0.8_6 | -593737403/500000000 = -1.187474806 | -1028218827/1250000000 = -0.8225750616 | -0.977 | 235bd4e6aca33eacdd6d8435d2181cf01a770e3e |
+| Hubbard/square_inf_0.875_6 | -538811783/500000000 = -1.077623566 | -1488291327/2000000000 = -0.7441456635 | -0.87667 | 4520b4df9ded87f89567c4f0548aca5e21b92f45 |
 | Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -537201893/1000000000 = -0.537201893 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 |
 
 Four exact 6×4 correlated rank49 tiled pair trials (fixed spin-balanced thermodynamic unit cells, alternate spin reversal for odd local counts) independently replayed full fermionic CAR density, norm, energy and doublon numerators bit-for-bit. New first rigorous upper coverage, nominal approximate estimates still stronger numerically, no record submission. Each U is below the fully projected D=0 class lower −4(1−n). Exact universal operator counting e≥−4(1−n)+(U−8)d−sqrt(128nd) proves strictly positive doublon-density lower limits >229641/250000000000 at U6 n=.8; >392070203/10^12 at U6 n=.875; >1715131/200000000000 at U12 n=.875. Not a stripe, pairing or phase separation result, and does not exclude dressed effective t-J physics. [Proof code, archive and independent exact audit](research/certified-hubbard-U6-U12-high-density-upper). TDL 47/50 two-sided, 3 lower-only (U4 pending). Historical lower-only table preserved.
@@ -311,9 +311,9 @@ Odd five-site translated Schur patch with variable centered Hubbard interaction 
 
 | Actual QMBL instance | Existing rigorous lower/site | Direct rigorous upper/site | Strongest rigorous upper/site | Official source blob |
 |---|---:|---:|---:|---|
-| Hubbard/square_inf_0.75_4 | -34147421/25000000 = -1.36589684 | -5390159/5000000 = -1.07803180 | -5390159/5000000 | e3ca36d9f87a49e2493ceccbd6783b397a72a161 |
-| Hubbard/square_inf_0.8_4 | -132743339/100000000 = -1.32743339 | -25751637/25000000 = -1.03006548 | -25751637/25000000 | faa41160a30145919989238cec8f9f2e5945dc1e |
-| Hubbard/square_inf_0.875_4 | -126159793/100000000 = -1.26159793 | -94206879/100000000 = -0.94206879 | -75764211/80000000 = -0.9470526375 | 332c4f19df08bfc6a866985df1bf4f0dc6e5518f |
+| Hubbard/square_inf_0.75_4 | -135989197/100000000 = -1.359891970 | -5390159/5000000 = -1.07803180 | -5390159/5000000 | e3ca36d9f87a49e2493ceccbd6783b397a72a161 |
+| Hubbard/square_inf_0.8_4 | -1319343259/1000000000 = -1.319343259 | -25751637/25000000 = -1.03006548 | -25751637/25000000 | faa41160a30145919989238cec8f9f2e5945dc1e |
+| Hubbard/square_inf_0.875_4 | -1254339563/1000000000 = -1.254339563 | -94206879/100000000 = -0.94206879 | -75764211/80000000 = -0.9470526375 | 332c4f19df08bfc6a866985df1bf4f0dc6e5518f |
 
 Three exact finite-depth U4 charge-Cayley circuits on normalized spin-balanced free/AF piecewise orbital states; independently rebuilt all 15 term intervals, five unique cones, maximum 967788 integer Hermitian monomials and explicit cumulative anticommuting pruning norm, covariance/AP cells and geometry checked. Stronger .875 upper from 5/8 of n=.8 and 3/8 of corrected audited n=1 upper −.8086979, exact macroscopic separated trial with vanishing boundary correction; not actual coexistence proof. All 3 upper endpoints below no-doublon class floor, exact strict d lower limits .00006238739,.00050273067,.001712329254 respectively. Nominal approximate results still lower numerically; no new competitive submission. [Proof code, all source pins, independent full CAR/covariance audit](research/certified-hubbard-U4-high-density-upper). **All 50 distinct actual official TDL cases now have independently verified two-sided energy intervals; no new score acceptance.** Previous lower-only historical rows remain for attribution.
 
@@ -377,3 +377,7 @@ Independent reverse contraction matched all four exact norms/H numerators, recon
 
 ### 25 Dec: independently exact 240-spin checkerboard spin1 expanded MPS
 U=−1525839301/10^9 physical/site, raw−6.103357204, strict .007517054 improvement over registered −1.518322247 (48.25% gap to listed nominal −1.5339, not stronger than nominal). All four integer norm/H self/flip components independently match exactly, source pin/live, 656 internal and64 crossing and64 face groups verified on compatible tori. Exact lower −1.665 unchanged. [Proof and independent reverse contraction](research/certified-checkerboard-spin1-240-spin-expanded-mps).
+
+### 25 Dec: independently verified U6 scalar-gauge lower and U4 coupling transfer
+
+Active two-sided rows above now use the five stronger exact floors: U6 n=.8/.875 −1.187474806/−1.077623566 (gains .012135194/.013092064); U4 n=.75/.8/.875 −1.359891970/−1.319343259/−1.254339563 (gains .006004870/.008090131/.007258367). Original lower-only historical rows and proof links are retained. Direct U6 translated 3×3 local proof introduces nine translation-zero SU(2) scalar density-assisted hopping, doublon-density and doublon-doublon terms; 19 full literal CAR sectors independently agree, all125 exact projected PSD cuts replay, explicit residual free kinetic and exact occupancy hull. U4 follows by fixed-density concavity between U0 and U6, not new direct local spectra. All five source pins/current files and earlier strongest active endpoints independently verified; upper endpoints unchanged. No new phase or exact ground state claim. [Frozen proof, exact data and independent audit](research/certified-hubbard-U6-U4-gauge-lower).
