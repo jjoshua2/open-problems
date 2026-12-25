@@ -185,7 +185,7 @@ Exact rational lower-envelope LP over local operator witnesses and independent r
 
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
-| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.432515078 | [-1.8339132,-1.730060312] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
+| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.432631487 | [-1.8339132,-1.730525948] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |
 
 [Exact proof and restored independent audit](research/certified-shastry-tdl-g08). Independent fresh exact replay passed corrected entropy lower, eight affine symmetries, 28 disjoint paired sites and all 40 bond expectation contractions. The original entropy lower is credited; new deterministic upper is above extrapolated center and is not a numerical record. No phase conclusion. The upper candidate was submitted in [QMBL #69](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/69), pending review.
 
@@ -436,3 +436,7 @@ New actual unrestricted physical TDL lower **−4089/2500=−1.6356** (raw −40
 | Hubbard/square_inf_0.875_2 | -356678689609851/250000000000000 = -1.426714758439404 | -62221/50000 = -1.24442 | 45573689609851/250000000000000 = .182294758439404 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
 
 [Author proof and independent cold exact audit](research/certified-hubbard-lower-U-spectator-gauge/INDEPENDENT_AUDIT.md). Same compact 42-term spin scalar translated cluster proof at finer exact q=10^6, all375 PSD blocks independently replayed, actual 8 direct pin/live sources, affine hull support all local counts. Strict gains .00411489338 (U4 .5), .000686208469 (U4 .6 vs already registered U0/U8 chord, not double-counted), .00434080089 (U2 .875). Eleven actual direct nonwins and four noncatalog controls retained. No new upper or finite count, no phase/record or public issue.
+
+## Shastry–Sutherland g=.8 exact 180° inversion projection on prior 144-spin even tile
+
+Actual physical exact Rayleigh upper rounded U=−432631487/10^9=−.432631487/site, raw ×4=−432631487/250000000=−1.730525948; strict gain116409/10^9 over prior−.432515078, lower−.4584783 unchanged. Same prior 144-spin integer state, no reoptimization; commute exact global flip and tile inversion. Rebuild literal rotated local ket columns (integer seed not exactly inversion invariant), independently reverse chain exact charge blocks and mixed Gram/H/P matrices; all four new overlap integers equal author. Positive projected norm, 324 internal/36 allocated zero-mean seams, compatible repeated12×12 tile. Exact odd spatial nonwin−.4075973 and expensive quarter-turn control retained. Prior nominal−.44844 still stronger, not nominal record or full ground. [Exact proof and independent audit](research/certified-shastry-144-spin-inversion-projected/INDEPENDENT_AUDIT.md). No phase or finite-size extrapolation.
