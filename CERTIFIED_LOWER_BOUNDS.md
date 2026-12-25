@@ -6940,3 +6940,15 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R10_none | -501051208129/1000000000000 Ha/e | -501051208129/500000000000 | H2-DISSOCIATION-KRYLOV | ready, original continuum lower; independent exact and root replay |
 
+
+
+### Exact disjoint cusp and compact-charge lower certificate for four stretched hydrogen chains (2026-12-25 UTC)
+
+[Original continuum lower, independent exact audit, fresh root replay and pinned previous deterministic upper dependencies](https://github.com/jjoshua2/open-problems/tree/b16aee17bacf6ef9d309012a1986f6a58e6c7b80/research/certified-hchain-disjoint-cusp-r10). Actual neutral open H4, H6, H8, H10 at R=10 Bohr. Without assigned electron-to-nucleus occupancy, global positive supersolution and separated compact charge kernels retain spectator attractions and tighten prior lower floors by 0.490584–1.226763 Ha total, closing ~88% of the excess-to-isolated-atom asymptote. Prior exact upper certificates replayed successfully, establish positive fixed-R neutral interaction binding (lower minima 19.49551,32.62698,40.09076,51.56548 microhartree); H6 refined independent audit scope is coefficient/matrix replay, not full independent integral regeneration. No new upper, exact interaction energy or equilibrium atomization claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_4_O_R10_none | -517148894033/1000000000000 Ha/e | -517148894033/250000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_6_O_R10_none | -3102792626887/6000000000000 Ha/e | -3102792626887/1000000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_8_O_R10_none | -4136989677641/8000000000000 Ha/e | -4136989677641/1000000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_10_O_R10_none | -1292796682099/2500000000000 Ha/e | -1292796682099/250000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
