@@ -3,7 +3,7 @@ import sys,os,json,re,hashlib,glob,numpy as np
 c,u,rs,commit=sys.argv[1:5]; n=tuple(int(v) for v in u.split(':')); N=sum(n); iid=f"fcc_{N}_P_{n[0]}_{n[1]}_{rs}"; src='entries/'+iid; b=json.load(open('bars.json')); bar=b[iid] if iid in b else b[iid[4:]]; 
 bf=[l for l in open('/home/claude/open-problems/README.md') if l.startswith('| fcc cell, N = %d, rs = %s,'%(N,rs)) and 'best variational' in l and (f'N↑ = {n[0]}' in l or 'N↑' not in l)]; kind='SJB' if '(SJB)' in bf[0] else 'SJ'
 R=[(json.load(open(f)),f) for f in sorted(glob.glob(f'runs/v_{c}_{rs}_s[12].json'))]; assert len(R)==2 and all(r['qualified'] for r,_ in R),'needs two qualified runs'
-E=np.array([r['energy_per_site'] for r,_ in R]); s=np.array([r['sigma_per_site'] for r,_ in R]); w=1/s**2; e=(E*w).sum()/w.sum(); se=w.sum()**-.5; z=abs(E[0]-E[1])/np.hypot(*s)
+E=np.array([r['energy_per_site'] for r,_ in R]); s=np.array([r['sigma_per_site'] for r,_ in R]); w=1/s**2; e=(E*w).sum()/w.sum(); se=w.sum()**-.5; z=abs(E[0]-E[1])/np.hypot(*s); wide=(c,rs)==('169p','50'); se0=se; se=se*z if wide else se   # rule fixed before the extra sample ran: widen to cover the spread
 own=[l for l in open(f'runs/s_h{c}_{rs}.log') if 'samples E' in l][-1]; m=re.search(r'(\d+) samples E (\S+) \+- (\S+)',own); cr=[l for l in open(f'runs/c_h{c}_{rs}.log') if 'crowded' in l][-1]; k=re.search(r'E of the rest (\S+) \+- (\S+)',cr); assert 'trapped 0 of 128' in cr
 warn=[[g['name'] for g in r['gates']+r['physics_gates'] if g.get('status')=='warn'] for r,_ in R]; lc=open(src+'/logpsi-check.txt').read(); assert '"pass": true' in lc; dl=json.loads(lc)['max_abs_dlog_abs']
 sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day='2026-12-25' if c in ('226','169p') else '2026-12-24'
@@ -14,7 +14,7 @@ def tail(f):
     z=np.load(f); q=1e6/N; Kl=np.concatenate(z['s_tl'],1)*q; Kg=np.concatenate(z['s_tg'],1)*q; off=np.median(Kg); k=Kg-off; tc=np.quantile(k,.99); m=k<tc; d=(Kl-off-np.where(m,k,0)-3*tc*(~m)).mean(1); r=(Kl-Kg).mean(1); return d.mean(),d.std(ddof=1)/len(d)**.5,r.mean(),r.std(ddof=1)/len(r)**.5
 KT=[tail(p+'.ck.npz') for _,p in R]; rh=[re.search(r'= ([\d.]+)',[g['detail'] for g in r['gates'] if g['name']=='rhat'][0])[1] for r,_ in R]
 KC=json.load(open('runs/kcheck.json'))[f'{c}_{rs}']
-KP=int(re.search(r'on (\d+) samples',[g['detail'] for g in R[0][0]['physics_gates'] if g['name']=='kinetic_paths'][0])[1]); CH=round(2+sum(r['wall_s'] for r,_ in R)*2.5/3600)
+KP=int(re.search(r'on (\d+) samples',[g['detail'] for g in R[0][0]['physics_gates'] if g['name']=='kinetic_paths'][0])[1]); CH=round(2+(sum(r['wall_s'] for r,_ in R)+(7554 if (c,rs)==('169p','50') else 0))*2.5/3600)
 import heg; _A,_,_=heg.cell('fcc',1,1.); _G,_e=heg.halfset(_A); PK=json.load(open('picks.json')); os_=[]
 for nm,mq in zip(('up','down'),n):
     if mq and _e[(mq-1)//2-1]>=_e[(mq-1)//2]: q=len(PK[str(mq)]); assert q==(mq-1)//2-int((_e<_e[(mq-1)//2]).sum()); os_.append(f"{mq} {nm} electrons leave the last shell open: {q} of its {int((_e==_e[(mq-1)//2]).sum())} ±k pairs are filled")
@@ -22,7 +22,8 @@ OS=('The '+', and the '.join(os_)+'. We took the pairs with the lowest exchange 
 XT=''; RE=[r['values']['e_rhat'] for r,_ in R]
 if os.path.exists(f'runs/x_h{c}_{rs}.log'):
     zq=[np.load(q) for q in sorted(glob.glob(f'runs/x_h{c}_{rs}/b*.npz'))]; Kl=np.concatenate([q['Kl'] for q in zq]); Kg=np.concatenate([q['Kg'] for q in zq]); of=np.median(Kg); kk=Kg-of; tc=np.quantile(kk,.99); mk=kk<tc; dd=(Kl-of-np.where(mk,kk,0)-3*tc*(~mk)).mean(0); TC=(dd.mean(),dd.std(ddof=1)/len(dd)**.5)
-    xl=re.findall(r'(\d+) samples E (\S+) \+- (\S+) .*?Klap-Kgrad (\S+) \+- (\S+)',open(f'runs/x_h{c}_{rs}.log').read())[-1]; XT=(f"- The first run settled slowly. Mean log|psi| rose by about 2 over its first quarter and then levelled off, while the energy stayed flat. The slow part is the spin density at the longest wavelength. The second run shows no such drift. {int(xl[0]):,} more samples, drawn with gradient-guided moves from random starts, level off at the same log|psi| and give {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n" if (c,rs)==('178','100') else None) or f"- One run's kinetic check warned, so {int(xl[0]):,} more samples were drawn with gradient-guided moves. There the two kinetic energies differ by {xl[3]} ± {xl[4]}, or {TC[0]:.1f} ± {TC[1]:.1f} with the tail summed, and the energy is {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n"
+    xl=re.findall(r'(\d+) samples E (\S+) \+- (\S+) .*?Klap-Kgrad (\S+) \+- (\S+)',open(f'runs/x_h{c}_{rs}.log').read())[-1]; XT=(f"- The runs differ by {z:.1f} combined standard errors, which chance gives about once in 450 pairs. None of our 27 pairs at 137, 140, 178 and 226 electrons shows such a gap. So we drew {int(xl[0]):,} more samples with gradient-guided moves from jittered lattice starts, with the size and the reading fixed beforehand. They give {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}, {abs(float(xl[1])/1e6-e)/np.hypot(se0,float(xl[2])/1e6):.1f} combined errors from the average of the two runs, so we take the gap as chance. These samples are not in the stated energy.\n" if wide else None) or (f"- The first run settled slowly. Mean log|psi| rose by about 2 over its first quarter and then levelled off, while the energy stayed flat. The slow part is the spin density at the longest wavelength. The second run shows no such drift. {int(xl[0]):,} more samples, drawn with gradient-guided moves from random starts, level off at the same log|psi| and give {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n" if (c,rs)==('178','100') else None) or f"- One run's kinetic check warned, so {int(xl[0]):,} more samples were drawn with gradient-guided moves. There the two kinetic energies differ by {xl[3]} ± {xl[4]}, or {TC[0]:.1f} ± {TC[1]:.1f} with the tail summed, and the energy is {float(xl[1])/1e6:.8f} ± {float(xl[2])/1e6:.8f}.\n"
+WD=f' That is more than their errors explain, so the stated error is the plain one, {f(se0)}, times {z:.1f}.' if wide else ''
 wtxt='; '.join(f"seed {r['seed']}: {', '.join(x) if x else 'none'}" for (r,_),x in zip(R,warn))
 open(O+'/README.md','w').write(f'''# Capped three-body Slater-Jastrow-backflow state on HEG3D/{iid}
 
@@ -51,7 +52,7 @@ The seeds were drawn at random before each run, and these are the only two runs 
 | run | moves | samples | energy per electron | status | warnings |
 |---|---|---:|---|---|---|
 '''+''.join(f"| seed {r['seed']} | {'all electrons' if r['moves']=='all' else 'one electron'} | {r['n_samples']:,} | {f(r['energy_per_site'])} ± {f(r['sigma_per_site'])} | {'qualified' if r['qualified'] else 'not qualified'} | {', '.join(x) if x else 'none'} |\n" for (r,_),x in zip(R,warn))+f'''
-Combined by inverse variance. The runs differ by {z:.1f} combined standard errors.
+Combined by inverse variance. The runs differ by {z:.1f} combined standard errors.{WD}
 
 ## Checks
 
