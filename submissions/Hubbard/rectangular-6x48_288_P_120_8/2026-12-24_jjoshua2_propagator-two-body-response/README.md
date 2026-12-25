@@ -2,10 +2,8 @@
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-Energy **-0.829884 ± 0.000025** per site, from a run of the official verifier (`score`) with its burn-in sweeps switched on. The second measurement (`score --second`) had not finished when this was written.
+Energy **-0.829878 ± 0.000018** per site, from two runs of the official verifier (`score` and `score --second`) with its burn-in sweeps switched on.
 The best verified entry is -0.821984 ± 0.000032 (Stripe SJB + Lanczos step). The listed fixed-node GFMC value is -0.82575 ± 0.00002.
-
-Our value lies below the listed fixed-node energy, so please run the second measurement (`score --second`).
 
 **Update.** This entry first gave -0.826060 ± 0.000065, for a propagator backflow without the two-body response.
 
@@ -26,10 +24,15 @@ No published parameters were used for psi0 either: its orbitals start from a mea
 | run | sampler | samples | energy per site | status |
 |---|---|---|---|---|
 | `score`, seed 5920367 | 64 chains, hops 0.75 and site exchanges 0.25 | 131,072 | -0.829884 ± 0.000025 | qualified, all gates pass |
+| `score --second`, seed 8301759 | 128 chains, hops up to distance two 0.5 and site exchanges 0.5 | 131,072 | -0.829871 ± 0.000026 | qualified, modes: warn |
 
-The run took 5.1 hours on 2 CPU cores. It used verifier v1.14.3 plus the fix in [verifier pull request #4](https://github.com/quantum-many-body-leaderboard/verifier/pull/4), because with NetKet 3.22.4 the verifier skips its 256 burn-in sweeps on lattice models.
+Combined by inverse variance. The runs differ by 0.3 combined standard errors. They took 5.1 and 5.6 hours on 2 CPU cores each.
 
-Our own C++ sampler gave -0.829967 ± 0.000052 on 28,672 samples from 128 other chains (split R-hat 1.0006 for the energy and 1.0052 for log psi). The two differ by 1.4 combined standard errors.
+Both runs used verifier v1.14.3 plus the fix in [verifier pull request #4](https://github.com/quantum-many-body-leaderboard/verifier/pull/4), because with NetKet 3.22.4 the verifier skips its 256 burn-in sweeps on lattice models.
+
+Our own C++ sampler gave -0.829967 ± 0.000052 on 28,672 samples from 128 other chains (split R-hat 1.0006 for the energy and 1.0052 for log psi).
+
+The warning (`modes`) says that 2 of the 128 chains of the second run have a median log|psi| at least 1 above the typical chain. log|psi| fluctuates by 5.4 within a chain, these chains move down to the values of the others and back during the run, and their energy is the same within the error (-0.82971 ± 0.00021 against -0.82987). We see no separate region of weight.
 
 ## Checks
 
@@ -43,7 +46,7 @@ Our own C++ sampler gave -0.829967 ± 0.000052 on 28,672 samples from 128 other 
 
 It needs NumPy and g++, and nothing beyond the verifier's own JAX for the GPU. Where JAX sees a GPU, the state first compares four configurations with the C++ and goes back to the CPU if they differ or the GPU fails.
 We expect one measurement to take about 1.5 to 2.5 hours on an A100. That is an estimate from operation counts, not a timing. It takes about 3 GB of GPU memory next to the verifier's own; if both don't fit, set `XLA_PYTHON_CLIENT_MEM_FRACTION` below 0.75 for the verifier.
-On 2 to 4 CPU cores one takes about 5 hours. On 16 GB pass `--chunk-size 49152`.
+On 2 to 4 CPU cores one takes 5 to 6 hours. On 16 GB pass `--chunk-size 49152`.
 
 ## AI involvement
 
