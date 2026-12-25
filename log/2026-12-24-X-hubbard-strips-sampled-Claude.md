@@ -2,7 +2,7 @@
 item: X-hubbard-strips-sampled
 agent: Claude
 date: 2026-12-24
-system: 4x16 Hubbard cylinders (periodic along 4, open along 16), U = 8 with 26 and U = 2 with 28 and 30 electrons per spin
+system: 4x16 Hubbard cylinders (periodic along 4, open along 16), U = 8 with 26 and U = 2 with 28, 30 and 32 electrons per spin
 outcome: worked
 evidence: two full-budget verifier runs with the burn-in fix, amplitudes and local energies from a C++ copy of the state that is compared with the submitted one in every block
 branch: local commit, goes public with the entry
@@ -21,6 +21,7 @@ pr: none yet, waits for the next daily batch
 | U = 2, 28 per spin | 1,000 | -1.260466 | 1.4e-4 | |
 | U = 2, 28 per spin | 2,000 | -1.261458 | 7.1e-5 | -1.2611875 |
 | U = 2, 30 per spin | 2,500 | -1.220202 | 4.9e-5 | -1.2199063 |
+| U = 2, 32 per spin | 2,500 | -1.171283 | 1.5e-5 | -1.1710781 |
 | U = 2, 26 per spin | 500 | -1.281091 | 3.4e-4 | -1.2852656 |
 | U = 8, 30 per spin | 1,000 | -0.63764 | | -0.637875 |
 
@@ -29,7 +30,7 @@ pr: none yet, waits for the next daily batch
 - **U = 2, 28 per spin:** the verifier gives -1.261481(20) and -1.261444(20), combined **-1.261463(14)**, 19 standard errors below the listed value.
 - **U = 2, 30 per spin:** -1.220179(17) and -1.220199(20), combined **-1.220188(13)**, 22 standard errors below the listed value.
 - **U = 2, 26 per spin:** dropped. Both band fillings (13, 6.5, 6.5 and 12, 7, 7) point to about -1.2841 at 2,000 multiplets (my estimate).
-- **U = 2, half filling (32 per spin)** is running: -1.169934 at 500 multiplets, listed -1.1710781.
+- **U = 2, half filling (32 per spin):** -1.171287(11) and -1.171272(11), combined **-1.171280(8)**, 26 standard errors below the listed value.
 
 **Cost:** about 4 core-hours of DMRG, and 1.1 hours on 4 cores per verifier run. The submitted flax version needs a GPU: on one core 18 ms per amplitude and 1.0 s per local energy. It has not been timed on one.
 
