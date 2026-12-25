@@ -1,0 +1,19 @@
+{
+  "title": "TFIsing exact finite thermal entanglement-depth and scalable spectral Hermite transfer",
+  "files": {
+    "class-floor.py": "e2232370b0bc18a23101d6c832b621cb504dbe64",
+    "class-floor.json": "011482ebbac05841096787c8f2cc4c17f742c1b5",
+    "hermite-screen.py": "accff104d80c2f66caca5485a9a4606cf42daab9",
+    "direct-thermal.py": "146621e284c0c4718da935a3fdaf09943e1b5eb7",
+    "depth-thermal.py": "85815cae3e2b8d53fbd808724da71c6152c79973",
+    "depth-thermal.json": "ccb04ac1595f8de34fdc7eb38eecc8e8ad890c48",
+    "free-energy.py": "9fcff58f5281d0b2431ffdd8c53a990f4599ee5b",
+    "jw-charpoly-calibration.py": "9d023c6e89801357374da3cc050762c2d095625c",
+    "moment-vs-direct-calibration.py": "24dec63212dd4fb71fb5e7d60b3e9cd399745ea4",
+    "class-screen-only.py": "c807a7edce7e2568195cfd0eae0e2fe1ff746edb",
+    "official-source-pins.json": "3af11dc3ac9dfe614a2780a212f3ad8c48349061",
+    "proof.md": "503cc428a9a770bb89af25fc0773fa6659afb84e"
+  },
+  "scope": "all7 actual finite TFIsing chains and 3 off-list 1D TDL research-only",
+  "prior": "no active ground lower changes"
+}
