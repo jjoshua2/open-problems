@@ -32,6 +32,18 @@ At 18, 26 and 42 electrons all 20 runs qualify. Of these, 14 carry a warning on 
 - **Training at 114 electrons** needed changes to the trainer (`pair-motion/trainer-114.patch`) and to its settings. `carry.py` gave a negative scale for the pair sums. The first training there also rose in energy. A restart with smaller steps, above all for the lifts, worked: `SR_EXTRA='--dtau .3 --mu 0 --lam 5e-2 --decay 40 --newton .02'`. We changed these together, so we can't say which one mattered. The verifier's forward Laplacian takes about 3 GB per configuration at this size.
 - `pair-motion/state.py` is a copy of the other thread's file at commit a1d23f18. `pair-motion/params/` and `pair-motion/verifier/` hold our checkpoints and scorecards.
 
+### What a clean total spin would add (measured 2026-12-25, no new states)
+
+Our states with equal numbers of up and down electrons are not exact singlets, because like and unlike pairs have different functions. Thread "Plan new physics for new records" found that the part with total spin 0 is lower, with nothing trained. Its tool (`total_spin.py`) gives for our trained states, by how much the spin-0 part lies lower (uHa per electron, own sampling, 16,384 samples, 4,096 at 42 electrons; local energies cut at 20 median deviations):
+
+| Electrons | rs 0.1 | rs 0.5 | rs 1 | rs 2 |
+|---|---|---|---|---|
+| 18 | 39 ± 2 | 23 ± 2 | 15 ± 1 | 13 ± 1 |
+| 26 | 197 ± 13 | 115 ± 12 | 75 ± 6 | |
+| 42 | 63 ± 14 | 27 ± 3 | 25 ± 3 | |
+
+`<S^2>` is only 0.011 or less in all of these. Again 26 electrons stand out. At rs 0.5 and 1 there the gain is 2 to 2.5 error bars of our entries, elsewhere at most 1.6. Such a state costs 1 + (N/2)^2 values of psi for each move, 170 at 26 electrons, so a full run on 4 CPU cores would take many hours. We made no entries from it.
+
 ## Energies of the first generation (hartree per electron)
 
 | Cell | Bare determinant or listed variational value | Ours | Evidence | Best other entry known to us |
