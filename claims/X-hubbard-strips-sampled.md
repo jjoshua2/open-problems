@@ -12,4 +12,4 @@ branch: claude-hubbard-strips-sampled-20261224
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** no. It overlaps with X-hubbard-strips-dmrg on the rows and differs in the scoring; see the note in [README.md](README.md).
 
-**Update 2026-12-25:** done with U = 8 at 26 and U = 2 at 28 per spin (both below the listed values, see the log). U = 2 at 30 per spin is being scored. Dropped: U = 8 at 30 and U = 2 at 26 per spin. **Added: U = 2 at half filling (32 per spin),** which X-hubbard-strips-dmrg and N-06 left open.
+**Update 2026-12-25:** done with U = 8 at 26 and U = 2 at 28 per spin (both below the listed values, see the log). U = 2 at 30 per spin is done too. Dropped: U = 8 at 30 and U = 2 at 26 per spin. **Added: U = 2 at half filling (32 per spin),** which X-hubbard-strips-dmrg and N-06 left open.
