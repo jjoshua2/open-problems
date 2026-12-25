@@ -12,7 +12,7 @@ pr: 99, 100, 112, 120, 124, 125, 129, 140, 145, 270, 271 (updated)
 
 **What I tried:** The Q-14 state (backflow, 8 charge and 8 spin shells, 36 capped three-body numbers) on our older cube entries, then the same state with [plane-wave backflow](../library/formulas/plane-wave-backflow-3d.md), 16 more numbers. 60 to 120 steps of stochastic reconfiguration from the state of a neighboring cell.
 
-**Result, µHa per electron.** Two full runs each, 65,536 fresh samples a run, through the verifier's own `evaluate()` with our CPU kernels. Not official runs. Live since 2026-12-24 21:25 UTC, except #121, which waits for the next batch. The column "open entry" shows what each pull request held before.
+**Result, µHa per electron.** Two full runs each, 65,536 fresh samples a run, through the verifier's own `evaluate()` with our CPU kernels. Not official runs. Live since 2026-12-24 21:25 UTC, #121 since 2026-12-25 05:45 UTC. The column "open entry" shows what each pull request held before.
 
 | electrons | rs | new | open entry | lower by | pull request |
 |---:|---:|---:|---:|---:|---|
@@ -41,7 +41,7 @@ At 66 electrons these lie 215 (rs 10), 512 (rs 5) and 1,098 (rs 2) below the lis
 
 | electrons | rs | pair amplitude | state above, live now | lower by | checks |
 |---:|---:|---:|---:|---:|---|
-| 66 | 1 | 570716.4 ± 13.2 | 571207.0 ± 19.4 | 491 | two full runs, 0 of 96 crowded starts trapped; 241 below #206 |
+| 66 | 1 | 570716.4 ± 13.2 | 571207.0 ± 19.4 | 491 | live in #145 since 05:45 UTC; two full runs, 0 of 96 crowded starts trapped; 241 below #206 |
 | 66 | 2 | -3468 ± 14 so far | -3178.4 ± 9.0 | about 290 | first full run |
 | 66 | 5 | -77292 ± 27 | -77187.5 ± 3.2 | about 104 | 3,000 samples, `law_spin.txt` |
 | 66 | 10 | -53949.5 ± 9.6 | -53942.9 ± 1.1 | 7 | 6,000 samples, not worth an entry |
