@@ -2,17 +2,20 @@
 
 Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-184.md). Code: `qmbl-gas-rounds-spin` at `c964ac0d` (from [X-rounds-fcc-liquids](../claims/X-rounds-fcc-liquids.md)), unchanged. Energies in microhartree per electron.
 
-**Result: carrying without any training gains 25 at rs 50 and 38 at rs 30 over the plain Q-15 state.** The state is the plain Q-15 state of 184 electrons written in the numbers of the rounds form, plus what training changed at 136 electrons and the same density (`fromq.py --teach`). Only the centres of the sums are set on the new cell. Starting from stored samples of the plain state, that takes about half a core-hour.
+**Result: carrying without any training gains 38, 29, 25, 22 and 20 at rs 30, 40, 50, 60 and 70 over the plain Q-15 state.** The state is the plain Q-15 state of 184 electrons written in the numbers of the rounds form, plus what training changed at 136 electrons and the same density (`fromq.py --teach`). Only the centres of the sums are set on the new cell. Starting from stored samples of the plain state, that takes about half a core-hour.
 
 | rs | rounds state, own sampler | samples | plain Q-15 state | listed VMC |
 |---|---:|---:|---:|---:|
 | 30 | -22661.0 ± 0.5 | 8,192 | -22623.5 | -22457.6 |
+| 40 | -17638.1 ± 0.5 | 8,192 | -17608.8 | -17481.8 |
 | 50 | -14464.5 ± 0.3 | 8,192 | -14439.3 | -14335.4 |
+| 60 | -12273.7 ± 0.2 | 8,192 | -12251.5 | -12166.3 |
+| 70 | -10668.8 ± 0.2 | 8,192 | -10648.5 | -10573.9 |
 
 **What didn't help:** twelve training steps of 512 walkers on this cell at rs 50 (4 core-hours): -14461.7 ± 0.6 after them, -14463.3 ± 0.6 before, 2,048 fresh samples each. The samples per step are too few for 1,785 numbers. A longer training might still gain.
 
 **Cost:** 0.28 core-seconds for one local energy, 0.03 for one move of all electrons (184 electrons, one Xeon core). 8,192 samples take about 2 core-hours. A full run of the verifier's protocol (65,536 samples) would take about 16 and has not been run.
 
-**Checks:** `logpsi-check` passes for both. Crowded starts are still to do.
+**Checks:** `logpsi-check` passes for all five. Crowded starts at rs 30: 71 of 72 chains relaxed within 1,800 moves, one was still loosening far below the ordinary log psi, and none ever had a higher log psi than ordinary configurations. Other densities were not tested this way. Weights: `research/heg3d-fcc/claude-q15-rounds/states` on `claude-q15-fcc-20261223`.
 
-Running: rs 40, 60, 70, 80, then 232 (145:87), 152, 188, 184 (161:23) and 140 the same way.
+Running, one at a time: rs 80, then 232 (145:87), 152, 188, 184 (161:23) and 140 the same way.
