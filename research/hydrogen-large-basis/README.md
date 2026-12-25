@@ -39,6 +39,8 @@ files made with left-out integrals state no energy. The listed values are Hartre
 | 10 | ccpv5z | 3.6 | -0.514928 | -0.505029 | 9.9 |
 | 10 | ccpvqz | 1 | -0.439220 | -0.415050 | 24.2 |
 | 10 | ccpvqz | 1.2 | -0.512052 | -0.488271 | 23.8 |
+| 30 | ccpvqz | 1.4 | -0.531859 | -0.515489 | 16.4 |
+| 30 | ccpvqz | 1.6 | -0.550533 | -0.533676 | 16.9 |
 | 30 | ccpvtz | 1 | -0.405208 | -0.389839 | 15.4 |
 | 30 | ccpvtz | 1.2 | -0.488853 | -0.473144 | 15.7 |
 | 30 | ccpvtz | 1.4 | -0.531520 | -0.515204 | 16.3 |
@@ -69,7 +71,12 @@ files made with left-out integrals state no energy. The listed values are Hartre
 |---|---|---|---|---|
 | 10, all | 50 | s3x1y1 | 100, 200 | |
 | 30, cc-pVTZ | 60 | s2 | 60, 100 | FLOOR=0.05 SCREEN=1e-6 |
+| 30, cc-pVQZ | 60 | s2 | 60, 100 | FLOOR=0.05 SCREEN=1e-6 FIT=1 STACK=2 RESUME=1 |
 | 50 | 70 | s70 | 60, 100 | FLOOR=0.05 SCREEN=1e-5 FIT=1 STACK=3; cc-pVTZ also RESUME=1, one process per row |
+
+`states/unscored/` holds finished 30-atom cc-pVQZ states that have no scorecard yet: run `score_all.sh` on them and move them up.
+Still to make for the 78 rows: 30 atoms in cc-pVQZ at 1.0, 1.2, 3.2 and 3.6 bohr, 30 atoms in cc-pV5Z (10 rows), 50 atoms in
+cc-pVQZ and cc-pV5Z (20 rows).
 
 `states/issue/` keeps the 30-atom, 2.0 bohr file that `qmbl-issue.md` quotes (-0.555513); the one in the table is newer and lower.
 
