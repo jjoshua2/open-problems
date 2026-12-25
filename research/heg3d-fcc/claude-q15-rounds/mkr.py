@@ -3,7 +3,7 @@ import sys,json,os,re,hashlib,subprocess,shutil
 sys.path.insert(0,'/home/claude/pub'); from mkb3 import branch,AI,BOX
 W='/home/claude/rounds/w/'; CODE='c964ac0d62cc8e77b5f4a3876a5a2a696ea68882'; F='https://github.com/jjoshua2/open-problems'; commit,cell=sys.argv[1:3]; C={'184a':(115,69),'232':(145,87),'152':(133,19),'188':(141,47),'184b':(161,23),'140':(105,35),'244':(183,61),'216':(189,27)}[cell]; u,d=C; n=u+d
 bars=json.load(open('/home/claude/q15/bars.json')); rows=[]
-for R in sys.argv[3:]:
+for R in [a for a in sys.argv[3:] if a!='push']:
     I=f'fcc_{n}_P_{u}_{d}_{R}'; o=json.load(open(f'{W}o{cell}_{R}.json')); D=f'/home/claude/rounds/out/{I}'; chk=open(D+'/logpsi.log').read(); assert '"pass": true' in chk; lp=json.loads(chk[chk.index('{'):])['max_abs_dlog_abs']; assert o['samples']>=8192
     E,S=o['energy'],o['error']; bar=(bars[I] if I in bars else bars[I[4:]])[0]*1e6; S=max(S,o['spread']/o['samples']**.5); pl=[l for l in open(f'/home/claude/q15/runs/s_h{cell}_{R}.log') if 'samples E' in l][-1]; m=re.search(r'samples E (\S+) \+- (\S+)',pl); V=[json.load(open(f)) for f in (f'/home/claude/q15/runs/v_{cell}_{R}_s{k}.json' for k in (1,2)) if os.path.exists(f)]
     if len(V)==2: w=[1/v['sigma_per_site']**2 for v in V]; pe,ps=sum(a*v['energy_per_site'] for a,v in zip(w,V))/sum(w)*1e6,sum(w)**-.5*1e6; pt='two full runs with the verifier\'s sampler, gates and statistics'
