@@ -69,7 +69,7 @@ if not os.environ.get('SLOW'):
         if 'spin0' in p:  # the part of total spin 0, a sum over exchanges
             from engine import SpinZero
 
-            E = SpinZero(Engine(c, p, 'float'), float(p['spin0']), exact=E)
+            E = SpinZero(E, float(p['spin0']))  # double precision in the sampler too: the verifier asks for log psi of old samples again, to 1e-8
         _q = lambda x: tuple(E.run(p, x, 0)[1::-1])
     except Exception as e:
         print('no compiled engine:', e)
