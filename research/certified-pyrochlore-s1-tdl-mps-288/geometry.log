@@ -1,0 +1,4 @@
+independent geometry quotient, exact 656 bonds, 208 boundary PASS
+upper -292519043/200000000 raw -292519043/50000000 mu 107480957/50000000 tetra {'p0_upper': '2/3', 'p1_lower': '2213939751/100000000000', 'p_ge2_upper': '21930754387/62500000000', 'p3_upper': '632291527/6000000000', 'p4_upper': '7185129/118750000'}
+author conditional tetra [{'name': 'p0_upper', 'lambda_': '0', 'c': '4/3', 'bound': '2/3'}, {'name': 'p1_lower', 'lambda_': '157/2000', 'c': '-381769/1000000', 'bound': '2213939751/100000000000'}, {'name': 'p_ge2_upper', 'lambda_': '241/1250', 'c': '-127109/1000000', 'bound': '21930754387/62500000000'}, {'name': 'p3_upper', 'lambda_': '11/120', 'c': '-183333/1000000', 'bound': '632291527/6000000000'}, {'name': 'p4_upper', 'lambda_': '1/19', 'c': '-105263/1000000', 'bound': '7185129/118750000'}]
+source SHA PASS Heisenberg/pyrochlore_inf_S1
