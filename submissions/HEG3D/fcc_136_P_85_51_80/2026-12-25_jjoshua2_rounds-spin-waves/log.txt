@@ -1,0 +1,14 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== own measurement (train/own.py), microhartree per electron ==
+{"energy": -9442.14113256615, "error": 0.10914039642156988, "spread": 9.347891375648732, "samples": 8192, "walkers": 512, "burn": 100, "moves": 10, "random": false, "first_half": -9442.15146895127, "second_half": -9442.130796181033, "lowest": -9524.664925313646, "highest": -9375.29174176939, "seconds": 750.7019948959351}
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 1.0504663805477321e-10,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
