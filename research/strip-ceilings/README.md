@@ -25,6 +25,7 @@ The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error al
 * `search/`: how its 45 couplings and 64 gate numbers were found. `su2.py` strip engine with full spin symmetry, `net.py` light cones
   of any gate circuit and the fit of the edge couplings, `loop3.py` the self-consistent loop, `cert.py` the proof code, `build.py`
   writes `run.py`, `full.py` growth from nothing, `indep.py` compares the proof code with the older Sz-only code (`u1.py`, `dens.py`).
+  `whole.py` computes all 48 bonds of a period of a random strip with separate code (own lattice, gates and spin states) and agrees with `run.py` to 11 digits for five strips, with the fitted gates and with random ones.
   `kagome_couplings.pkl` holds the fitted numbers. These are working scripts with paths of the machine they ran on.
 * `hubbard-8x8/`: the Left to Solve submission. `README.md` there holds the proof.
 * `hubbard-search/`: `part1.py` to `part5.py` are the parts of `run.py`, joined by `build.py` with the stored numbers. `offline/` holds the PyTorch programs that
