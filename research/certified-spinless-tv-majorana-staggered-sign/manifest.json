@@ -1,0 +1,18 @@
+{
+  "type": "finite staggered sign and second-moment constraints",
+  "actual_ids": [
+    "tV/square_64_P_32_1",
+    "tV/square_64_P_32_2",
+    "tV/square_64_P_32_4"
+  ],
+  "source": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "primary": "arXiv:1412.1578v2 Thm II and supplementary S.1–S.4",
+  "prior_author_manifest": "44d6d55a836c44ded8a134683773cb0da1532cd2",
+  "files": {
+    "README.md": "6bc36edc44ca6d09667b8e2620a7724d12ff672c",
+    "verify.py": "adf7f286e991e9290bf61736e0e6843b594ad9d5",
+    "verify.log": "5ec0ad4469b51d239329956138a00231c6aaf5dd"
+  },
+  "scope": "T=0 every canonical ground density; T>0 centered full-Fock GC Gibbs only, no TDL order or energy record",
+  "replay": "python -B verify.py"
+}
