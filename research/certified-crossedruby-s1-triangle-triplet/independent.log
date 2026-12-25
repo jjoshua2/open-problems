@@ -1,0 +1,29 @@
+[0, 0, 0] 7 independent Tminus Tplus reversed PSD margin 72407226780
+[0, 0, 1] 19 independent Tminus Tplus reversed PSD margin 14354111544
+[0, 0, 2] 25 independent Tminus Tplus reversed PSD margin 93931589541
+[0, 1, 1] 51 independent Tminus Tplus reversed PSD margin 5275061002
+[0, 1, 2] 71 independent Tminus Tplus reversed PSD margin 11014504027
+[0, 2, 2] 105 independent Tminus Tplus reversed PSD margin 69801804394
+[1, 1, 1] 141 independent Tminus Tplus reversed PSD margin 52840636195
+[1, 1, 2] 201 independent Tminus Tplus reversed PSD margin 35209799103
+[1, 2, 2] 301 independent Tminus Tplus reversed PSD margin 44538983736
+[2, 2, 2] 459 independent Tminus Tplus reversed PSD margin 160389966218
+4 4 independent center-link and face exact cover PASS
+6 8 independent center-link and face exact cover PASS
+10 6 independent center-link and face exact cover PASS
+16 12 independent center-link and face exact cover PASS
+24 18 independent center-link and face exact cover PASS
+16 18 independent center-link and face exact cover PASS
+0.0 thermal p1 0.156818730666
+0.025 thermal p1 0.135098076013
+0.05 thermal p1 0.11285744402
+0.075 thermal p1 0.090115770903
+0.1 thermal p1 0.066892823385
+0.125 thermal p1 0.043209007766
+0.15 thermal p1 0.019085212357
+0.16 thermal p1 0.009317242254
+0.165 thermal p1 0.004408488736
+0.168 thermal p1 0.001455523838
+0.169 thermal p1 0.000469904491
+0.1695 thermal p1 0.0
+0.17 thermal p1 0.0

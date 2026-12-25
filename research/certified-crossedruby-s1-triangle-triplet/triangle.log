@@ -1,0 +1,13 @@
+(0, 0, 0) 7 kernel True shift 1079 strict residual margin 18101812334
+(0, 0, 1) 19 kernel False shift 214 strict residual margin 3587410104
+(0, 0, 2) 25 kernel True shift 1400 strict residual margin 23477774373
+(0, 1, 1) 51 kernel False shift 79 strict residual margin 1312819480
+(0, 1, 2) 71 kernel False shift 165 strict residual margin 2734447299
+(0, 2, 2) 105 kernel False shift 1043 strict residual margin 17417738019
+(1, 1, 1) 141 kernel True shift 789 strict residual margin 13178974201
+(1, 1, 2) 201 kernel False shift 529 strict residual margin 8723774647
+(1, 2, 2) 301 kernel False shift 675 strict residual margin 10964710847
+(2, 2, 2) 459 kernel False shift 2421 strict residual margin 39571853325
+All-sector physical Mz0 census PASS
+RESULT [{"abc":[0,0,0],"n":7,"kernel":[-2,-2,-2,3,-2,-2,-2],"shift":1079,"D":4096,"maxsq":392603435580,"margin":18101812334},{"abc":[0,0,1],"n":19,"kernel":null,"shift":214,"D":4096,"maxsq":808157816126,"margin":3587410104},{"abc":[0,0,2],"n":25,"kernel":[0,3,6,-3,1,6,-2,3,0,0,-2,-3,3,-3,-2,0,0,3,-2,6,1,-3,6,3,0],"shift":1400,"D":4096,"maxsq":3093047787131,"margin":23477774373},{"abc":[0,1,1],"n":51,"kernel":null,"shift":79,"D":4096,"maxsq":2472574523117,"margin":1312819480},{"abc":[0,1,2],"n":71,"kernel":null,"shift":165,"D":4096,"maxsq":8346648415176,"margin":2734447299},{"abc":[0,2,2],"n":105,"kernel":null,"shift":1043,"D":4096,"maxsq":27813886993799,"margin":17417738019},{"abc":[1,1,1],"n":141,"kernel":[0,-2,1,1,0,1,1,0,-2,0,1,1,-2,1,0,0,-2,0,1,0,-1,-1,0,0,3,-1,0,-2,1,0,1,0,-1,0,3,0,-1,-1,0,0,1,0,-2,1,0,1,-2,1,1,0,0,1,0,-2,-1,0,0,0,-1,-1,3,-2,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,-2,3,-1,-1,0,0,0,-1,-2,0,1,0,0,1,1,-2,1,0,1,-2,0,1,0,0,-1,-1,0,3,0,-1,0,1,0,1,-2,0,-1,3,0,0,-1,-1,0,1,0,-2,0,0,1,-2,1,1,0,-2,0,1,1,0,1,1,-2,0],"shift":789,"D":4096,"maxsq":6635372324421,"margin":13178974201},{"abc":[1,1,2],"n":201,"kernel":null,"shift":529,"D":4096,"maxsq":21792381898531,"margin":8723774647},{"abc":[1,2,2],"n":301,"kernel":null,"shift":675,"D":4096,"maxsq":70958722379116,"margin":10964710847},{"abc":[2,2,2],"n":459,"kernel":null,"shift":2421,"D":4096,"maxsq":229568325313077,"margin":39571853325}]
+ALL TEN TRIANGLE SECTORS EXACT PSD PASS

@@ -1,0 +1,5 @@
+4 4 N 96 tetra 48 triangles 32 every site twice every tetra twice exact tile count n/a
+6 8 N 288 tetra 144 triangles 96 every site twice every tetra twice exact tile count n/a
+10 6 N 360 tetra 180 triangles 120 every site twice every tetra twice exact tile count n/a
+16 12 N 1152 tetra 576 triangles 384 every site twice every tetra twice exact tile count 4
+24 18 N 2592 tetra 1296 triangles 864 every site twice every tetra twice exact tile count 9
