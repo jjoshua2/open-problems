@@ -6992,3 +6992,15 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R15_none | -200008300303/400000000000 Ha/e | -200008300303/200000000000 | H2-DIPOLE-POINT | ready, original continuum floor; independent weighted singularity and spectral audit |
+
+
+### Four exact finite periodic square Heisenberg lower transfers of credited SOS/path proof (2026-12-25 UTC)
+
+[Exact proof, source, geometry and independent finite-path audit](https://github.com/jjoshua2/open-problems/tree/16900d37ca53eb082c7fb5baacc98c07bedeec0f/research/certified-square-heisenberg-finite-path). Builds on FMP-engineer [LeftToSolve #344543](https://github.com/lefttosolve2/open-math-agents/pull/344543), TataSatyaPratheek and 7fff-zip; original exact A/B/S re-reconstructed twice. On L=24,48,72,96 compatible periodic tori, every local reflection, stationarity and integer wave term is checked on actual finite geometry. Independent replay checks all 42,826 matching labels and proper finite Pauli-axis assignments. L24 conservative residual charge1 covers four unresolved antipodal labels; L48/72 explicit path2 gives √2/2, L96 path4 gives (1+√3)/4 with exact outward rational checks. No thermodynamic 2/π substitution; incompatible wave subset and unfinished weighted variant excluded. These four improve previous active −.67502131148 per physical site, raw total=4L²×physical. SSE QMC comparison values are statistical, not exact deterministic calibration. Explicit source credits and original records retained.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_576_P | -673614403/1000000000 S.S/site | -6062529627/3906250 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
+| Heisenberg/square_2304_P | -673599901/1000000000 S.S/site | -12124798218/1953125 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
+| Heisenberg/square_5184_P | -673599901/1000000000 S.S/site | -54561591981/3906250 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
+| Heisenberg/square_9216_P | -168399677/250000000 S.S/site | -48499106976/1953125 | HEIS-FINITE-PATH4 | ready, credited external SOS witness, original finite adaptation; independent finite audit |
