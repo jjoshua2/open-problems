@@ -1,0 +1,34 @@
+computed
+yYyYyYyY -272
+yYyYyB 200
+yYyYaA 97
+yYyAyA 200
+yYyAaY 97
+yYaYyA 126
+yYaD -16
+yYbB -10
+yAyD -7/2
+yAaB -33/2
+yAbA -18
+yAdY -16
+yByB -15/2
+yBaA -33/2
+yBbY -10
+dD 1
+difference
+yYyYyB 9
+yYyYaA -9
+yYyAyA 18
+yYyAaY -9
+yYaYyA -9
+yYaD -7/8
+yYbB 7/8
+yAyD -13/8
+yAaB -5
+yAbA 15/2
+yAdY -7/8
+yByB -13/8
+yBaA -5
+yBbY 7/8
+aAaA 23/4
+κ8 exact trace-word identity PASS, residual lies in trace commutator span 15 32 5
