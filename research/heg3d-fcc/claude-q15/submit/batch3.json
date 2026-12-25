@@ -45,6 +45,97 @@
   },
   {
    "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs30-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_30/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 30: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_30\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.02251024 ± 0.00000019 hartree per electron. The listed value is -0.0224736(4), VMC (SJB) of Azadi and Drummond (2022), so this is 36.6 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_30",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.02251024",
+   "sha256": "d144ee3e7ace42a0ed444ebb3b0f962cd6c770eafef3f8daeebaf0da99265da9",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_30"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs40-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_40/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 40: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_40\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01756905 ± 0.00000014 hartree per electron. The listed value is -0.0175354(4), VMC (SJB) of Azadi and Drummond (2022), so this is 33.7 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_40",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01756905",
+   "sha256": "89ff43d01ee6489210e8e18c94fd6a38ab0cf6560d34c3367a6e6061cffc580a",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_40"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs50-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_50/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 50: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_50\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01442540 ± 0.00000009 hartree per electron. The listed value is -0.0143712(4), VMC (SJ) of Azadi and Drummond (2022), so this is 54.2 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_50",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01442540",
+   "sha256": "4f3084319a622e5068d12b0efd1ecf22a73d291224e465370a90fb464e479596",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_50"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs60-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_60/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 60: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_60\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01224833 ± 0.00000011 hartree per electron. The listed value is -0.0122180(3), VMC (SJB) of Azadi and Drummond (2022), so this is 30.3 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_60",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01224833",
+   "sha256": "f32335a343fa90a5ddd328c5f31dfeadd64870060ade1f3e6529a07eacb2ca43",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_60/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_60"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs70-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_70/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 70: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_70\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01064968 ± 0.00000009 hartree per electron. The listed value is -0.0106097(3), VMC (SJ) of Azadi and Drummond (2022), so this is 40.0 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_70",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01064968",
+   "sha256": "b94fba37f6b767fd558598b1e41df01f603332cfdb5adbf05803a2310537addc",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_70/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_70"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs80-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_80/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 80: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_80\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00942554 ± 0.00000008 hartree per electron. The listed value is -0.0094012(2), VMC (SJB) of Azadi and Drummond (2022), so this is 24.3 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_80",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00942554",
+   "sha256": "8647b87f6ec6dfc06d1b221b442f63f52ee9b8f785c63ddafeeda7ca79ebcb6b",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_80"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-181-181-0-rs100-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_181_P_181_0_100/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 181 electrons, polarized, rs 100: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_181_P_181_0_100\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00767222 ± 0.00000006 hartree per electron. The listed value is -0.0076512(2), VMC (SJB) of Azadi and Drummond (2022), so this is 21.0 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_181_P_181_0_100",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00767222",
+   "sha256": "4097f2e9cc99717aaed820348f4444feefb1cbfc8efb169ec901ac14cfe86f39",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_100/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_181_P_181_0_100"
+  },
+  {
+   "group": "fcc",
    "branch": "submit-heg3d-fcc-184-115-69-rs30-capped-sjb-20261225",
    "meta": "submissions/HEG3D/fcc_184_P_115_69_30/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
    "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 30: capped three-body Slater-Jastrow-backflow",
@@ -53,8 +144,21 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.02262345",
    "sha256": "6082465af6f5997949f087b23053e1041785455ef58a863fbc726db35e5879d0",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_30/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_30"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_30"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-184-115-69-rs40-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_184_P_115_69_40/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 40: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_184_P_115_69_40\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01760881 ± 0.00000019 hartree per electron. The listed value is -0.0174818(5), VMC (SJ) of Azadi and Drummond (2022), so this is 127.0 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_184_P_115_69_40",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01760881",
+   "sha256": "bced93046b32081ed06b5471e5e1f7a917e0adad948e8f0f7ab6c5c76596ba20",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_40"
   },
   {
    "group": "fcc",
@@ -66,8 +170,21 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.01443929",
    "sha256": "b259b27c47c30237cb556a4fb1622df7a40c081897073c2680a4c40d7d6cbc33",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_50/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_50"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_50"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-184-115-69-rs60-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_184_P_115_69_60/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 60: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_184_P_115_69_60\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01225152 ± 0.00000013 hartree per electron. The listed value is -0.0121663(3), VMC (SJ) of Azadi and Drummond (2022), so this is 85.2 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_184_P_115_69_60",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01225152",
+   "sha256": "682e7874c9e13e9124f7f54c96a01990eb559438a5e78babea27fee92508779f",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_60/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_60"
   },
   {
    "group": "fcc",
@@ -79,8 +196,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.01064851",
    "sha256": "902293e682ce629433f5bc10c97c416de55d2f593763499d00a72991c0c064e1",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_70/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_70"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_70/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/1659324b76cc513420841bdab454e67087ec3e7d/research/heg3d-fcc/claude-q15/entries/fcc_184_P_115_69_70"
   },
   {
    "group": "fcc",
@@ -94,6 +211,227 @@
    "sha256": "e31ca62d890a0958800ccc6d3bfda2ba7c17a5f386a44fcecbd43c8f4b735254",
    "checkpoint": "https://github.com/jjoshua2/open-problems/raw/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_226_P_113_113_50/params.npz",
    "code": "https://github.com/jjoshua2/open-problems/tree/9af0913d9d1f8a3b2384022755c485929ce9f58d/research/heg3d-fcc/claude-q15/entries/fcc_226_P_113_113_50"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-226-113-113-rs30-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_30/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons, rs 30: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_30\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.02262650 ± 0.00000023 hartree per electron. The listed value is -0.0225531(4), VMC (SJB) of Azadi and Drummond (2022), so this is 73.4 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_30",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.02262650",
+   "sha256": "5964491511c206bec6b5f15bba0ba6b3231b9ae43b9b49b07c3f47ed781c6c8f",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_30"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-226-113-113-rs40-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_40/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons, rs 40: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_40\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01760851 ± 0.00000019 hartree per electron. The listed value is -0.0175548(6), VMC (SJB) of Azadi and Drummond (2022), so this is 53.7 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_40",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01760851",
+   "sha256": "54e16f52dbfc625824d83b128039d3d5f56b422cb9089eea4103dbd5e350bd8a",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_40"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-226-113-113-rs60-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_60/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons, rs 60: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_60\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01224976 ± 0.00000012 hartree per electron. The listed value is -0.0122056(4), VMC (SJB) of Azadi and Drummond (2022), so this is 44.2 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_60",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01224976",
+   "sha256": "721c855ed8f4207711abcce471cfa108199076868646961784ee9b2ab380d6b3",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_60/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_60"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-226-113-113-rs70-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_70/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons, rs 70: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_70\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01064628 ± 0.00000011 hartree per electron. The listed value is -0.0105783(3), VMC (SJ) of Azadi and Drummond (2022), so this is 68.0 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_70",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01064628",
+   "sha256": "4ecf7f59939a2928287c628d10980019c22067b4fd75067f732085408c6ec641",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_70/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_70"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-226-113-113-rs80-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_80/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons, rs 80: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_80\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00941978 ± 0.00000010 hartree per electron. The listed value is -0.0093862(2), VMC (SJB) of Azadi and Drummond (2022), so this is 33.6 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_80",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00941978",
+   "sha256": "c54c4746ad5f3a2850b564b67d4fd7af7e59bf461bcd8c4eb30ca377b472ea16",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_80"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-226-113-113-rs100-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_100/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons, rs 100: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_100\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00766518 ± 0.00000007 hartree per electron. The listed value is -0.0076375(1), VMC (SJB) of Azadi and Drummond (2022), so this is 27.7 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_100",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00766518",
+   "sha256": "fe698c07c463c81aa6235d0e2e6f84cc1f0989c6bbfda4fa20ae2c52f3ea3996",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_100/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_100"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-232-145-87-rs30-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_232_P_145_87_30/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 232 electrons (145 up, 87 down), rs 30: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_232_P_145_87_30\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.02261155 ± 0.00000022 hartree per electron. The listed value is -0.0224340(6), VMC (SJ) of Azadi and Drummond (2022), so this is 177.6 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_232_P_145_87_30",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.02261155",
+   "sha256": "d5d3b7237f656d852f8e2cb9b997482c22a4c1c55a3f0b2625525079fe3daf60",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/89f15ceed1b302b4aab3769dd6d4d52f12ce277b/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/89f15ceed1b302b4aab3769dd6d4d52f12ce277b/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_30"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-232-145-87-rs40-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_232_P_145_87_40/2026-12-24_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 232 electrons (145 up, 87 down), rs 40: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_232_P_145_87_40\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01760201 ± 0.00000017 hartree per electron. The listed value is -0.0174479(4), VMC (SJ) of Azadi and Drummond (2022), so this is 154.1 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_232_P_145_87_40",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01760201",
+   "sha256": "c5626a2b7207c3ffa4febb28dbbbca0a4e9c02f3e6b0e353ea7b3ac6c0809f0e",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/075bd6ef302f4e630c7c94a74a77a8fd9889b696/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/075bd6ef302f4e630c7c94a74a77a8fd9889b696/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_40"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-232-145-87-rs50-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_232_P_145_87_50/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 232 electrons (145 up, 87 down), rs 50: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_232_P_145_87_50\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01443477 ± 0.00000014 hartree per electron. The listed value is -0.0143387(4), VMC (SJ) of Azadi and Drummond (2022), so this is 96.1 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_232_P_145_87_50",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01443477",
+   "sha256": "ac7a1bc3ae59a4ef30f3c301bb653ccbd118090d8ea3474a7f94510aa6a2c33e",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/bb71e38583e4819162e68ed53f1ebbbdd550fa40/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/bb71e38583e4819162e68ed53f1ebbbdd550fa40/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_50"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-232-145-87-rs60-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_232_P_145_87_60/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 232 electrons (145 up, 87 down), rs 60: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_232_P_145_87_60\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01224785 ± 0.00000012 hartree per electron. The listed value is -0.0121571(4), VMC (SJ) of Azadi and Drummond (2022), so this is 90.8 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_232_P_145_87_60",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01224785",
+   "sha256": "b3ea4629fc34204b6da2c5d713e05d8d3882066bd9f3452b90012d3b2e0cb2d2",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/894cebaa57e642ba4edb5252935f8faf89e9d688/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_60/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/894cebaa57e642ba4edb5252935f8faf89e9d688/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_60"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-232-145-87-rs70-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_232_P_145_87_70/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 232 electrons (145 up, 87 down), rs 70: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_232_P_145_87_70\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01064523 ± 0.00000010 hartree per electron. The listed value is -0.0105717(3), VMC (SJ) of Azadi and Drummond (2022), so this is 73.5 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_232_P_145_87_70",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01064523",
+   "sha256": "40cd4d0af8f7fe9e5e92221a262f97c96975eaeb068b523244a26f4caaae4784",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/612c0fa115fbff909ea86e6b3963c9a3a06ad78b/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_70/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/612c0fa115fbff909ea86e6b3963c9a3a06ad78b/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_70"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-232-145-87-rs80-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_232_P_145_87_80/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 232 electrons (145 up, 87 down), rs 80: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_232_P_145_87_80\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00941895 ± 0.00000009 hartree per electron. The listed value is -0.0093482(3), VMC (SJ) of Azadi and Drummond (2022), so this is 70.8 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_232_P_145_87_80",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00941895",
+   "sha256": "868b22b1dde19dd1ef9d04176b82250eb5b51216e9e1c2f325f81414dfd25fe5",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/7366719e2af6dd3ae6fcc8d1f4518d36691cbdc7/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/7366719e2af6dd3ae6fcc8d1f4518d36691cbdc7/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_232_P_145_87_80"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-274-137-137-rs80-capped-sjb-20261225",
+   "meta": "submissions/HEG3D/fcc_274_P_137_137_80/2026-12-25_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 274 electrons, rs 80: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_274_P_137_137_80\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00941802 ± 0.00000008 hartree per electron. The listed value is -0.0093431(2), VMC (SJ) of Azadi and Drummond (2022), so this is 74.9 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_274_P_137_137_80",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00941802",
+   "sha256": "6589e2c644957d8134636edd215bcd40de9fd682ba4890d107c6e9a3cc3a861a",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/6e4deab0588e90f639ef6d7c9726d1cddb4c30ac/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/6e4deab0588e90f639ef6d7c9726d1cddb4c30ac/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_80"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-184-115-69-rs30-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_184_P_115_69_30/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 30: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_184_P_115_69_30\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -22661.0 ± 0.5 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -22457.7 (Azadi and Drummond 2022), so this is 203 lower. It is 38 below our plain Slater-Jastrow-backflow state on this cell, which is a separate entry.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_184_P_115_69_30",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.02266100",
+   "sha256": "561087366b47b4049399e1622c5511a892d607483419ee8893c7a367ecdd15d8",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/e4f5b7fef7c593e13eee181d62c7bc1b970030bf/research/heg3d-fcc/claude-q15-rounds/states/fcc_184_P_115_69_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-184-115-69-rs40-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_184_P_115_69_40/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 40: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_184_P_115_69_40\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -17638.1 ± 0.5 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -17481.8 (Azadi and Drummond 2022), so this is 156 lower. It is 29 below our plain Slater-Jastrow-backflow state on this cell, which is a separate entry.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_184_P_115_69_40",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01763813",
+   "sha256": "20f2c64e068efb6c4cf29d161dc305dc082de84aa691fda78266d9e24d91e62c",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/e4f5b7fef7c593e13eee181d62c7bc1b970030bf/research/heg3d-fcc/claude-q15-rounds/states/fcc_184_P_115_69_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-184-115-69-rs50-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_184_P_115_69_50/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 50: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_184_P_115_69_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -14464.5 ± 0.3 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -14335.4 (Azadi and Drummond 2022), so this is 129 lower. It is 25 below our plain Slater-Jastrow-backflow state on this cell, which is a separate entry.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_184_P_115_69_50",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01446447",
+   "sha256": "dcab14ac423065398f3d1f5f7ee75e4852f777a4f42f47096f741450a499cc2c",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/e4f5b7fef7c593e13eee181d62c7bc1b970030bf/research/heg3d-fcc/claude-q15-rounds/states/fcc_184_P_115_69_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-184-115-69-rs60-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_184_P_115_69_60/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 184 electrons (115 up, 69 down), rs 60: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_184_P_115_69_60\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -12273.7 ± 0.2 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -12166.3 (Azadi and Drummond 2022), so this is 107 lower. It is 22 below our plain Slater-Jastrow-backflow state on this cell, which is a separate entry.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_184_P_115_69_60",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01227369",
+   "sha256": "72364d2db89cc0d5485514fdb60b11072a8dcad7ab9a9347d2f8a6c959b33345",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/e4f5b7fef7c593e13eee181d62c7bc1b970030bf/research/heg3d-fcc/claude-q15-rounds/states/fcc_184_P_115_69_60/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
   },
   {
    "group": "gas2d",
@@ -175,6 +513,34 @@
    "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hubbard-cylinder-mps/h30_2_D2500.msgpack",
    "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/2f7650626c7e15de8a47a6bead04c838dc7a3637/hubbard-cylinder-mps",
    "asset": "h30_2_D2500.msgpack"
+  },
+  {
+   "group": "strips",
+   "branch": "submit-hubbard-4x16-32-u2-dmrg-sampled-20261225",
+   "meta": "submissions/Hubbard/rectangular-4x16_64_PO_32_2/2026-12-24_jjoshua2_dmrg-mps-sampled/metadata.yaml",
+   "title": "Add Hubbard/rectangular-4x16_64_PO_32_2 (DMRG matrix product state, sampled)",
+   "body": "**Instance:** Hubbard/rectangular-4x16_64_PO_32_2\n**System:** DMRG matrix product state, sampled (Claude Code)\n**AI involvement:** ai\n\nEnergy -1.171280 ± 0.000008 per site from two full-budget verifier runs, 26 standard errors below the listed DMRG value of -1.1710781. The state has 2,500 spin multiplets per bond, is sampled like a neural state, and comes with its own local-energy kernel. The runs used the verifier with its burn-in fix and a C++ version of the same state for speed; the README says how the two were compared.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "instance": "Hubbard/rectangular-4x16_64_PO_32_2",
+   "system": "DMRG matrix product state, sampled (Claude Code)",
+   "energy": "-1.1712795130",
+   "sha256": "c809e3c167f8b85304d1863c8f9267013d0931a89fe0230066b59a56f627a861",
+   "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hubbard-cylinder-mps/h32_2_D2500.msgpack",
+   "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/04eff7916e19813a1daec29931488f7ce1885de7/hubbard-cylinder-mps",
+   "asset": "h32_2_D2500.msgpack"
+  },
+  {
+   "group": "strips",
+   "branch": "submit-hubbard-4x16-30-u8-dmrg-sampled-20261225",
+   "meta": "submissions/Hubbard/rectangular-4x16_64_PO_30_8/2026-12-24_jjoshua2_dmrg-mps-sampled/metadata.yaml",
+   "title": "Add Hubbard/rectangular-4x16_64_PO_30_8 (DMRG matrix product state, sampled)",
+   "body": "**Instance:** Hubbard/rectangular-4x16_64_PO_30_8\n**System:** DMRG matrix product state, sampled (Claude Code)\n**AI involvement:** ai\n\nEnergy -0.638002 ± 0.000007 per site from two full-budget verifier runs, 17 standard errors below the listed DMRG value of -0.6378750. The state has 2,500 spin multiplets per bond, is sampled like a neural state, and comes with its own local-energy kernel. The runs used the verifier with its burn-in fix and a C++ version of the same state for speed; the README says how the two were compared.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "instance": "Hubbard/rectangular-4x16_64_PO_30_8",
+   "system": "DMRG matrix product state, sampled (Claude Code)",
+   "energy": "-0.6380015172",
+   "sha256": "a9b084a6d1c12f6d16cbb577c214384c23d225b9196cb965a10a92dcba201305",
+   "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-hubbard-cylinder-mps/h30_8_D2500.msgpack",
+   "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/6216124a289f2a749ccc79371089b270a1afb768/hubbard-cylinder-mps",
+   "asset": "h30_8_D2500.msgpack"
   }
  ],
  "pages": [
@@ -193,6 +559,22 @@
    "energy": "-0.08558323",
    "title": "HEG2D/square_58_P_29_29_10: iterated backflow with correlated pair motion",
    "body": "**Instance:** HEG2D/square_58_P_29_29_10\n**System:** Iterated backflow with correlated pair motion\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\n**Updated 2026-12-25.** The state gives -0.08558323 ± 0.00000065 hartree per electron, below the best listed variational value, -0.08500(1) (Kwon, Ceperley and Martin 1993). It replaces our repeated-backflow state with pair excitations, -0.08555198 ± 0.00000093.\n\nTwo determinants of plane waves at coordinates moved in three stages of backflow, times pair and three-electron terms. An operator acts on both determinants: two electrons of opposite spin move together, and pairs are lifted from filled to empty waves.\n\nThe energy combines two runs with the sampler, gates and statistics of the verifier and different seeds, 196,608 samples in all. Run 2 failed the warm-up gate with its first 65,536 samples and passed once the same chains were continued to 131,072. The local energy and the log psi inside the sampler came from our own faster code, which was compared with the verifier's. The unmodified `score` was not run.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces the earlier state of this entry.\n"
+  },
+  {
+   "pr": 97,
+   "branch": "submit-heg2d-114-5-transfer-flat-20261220",
+   "meta": "submissions/HEG2D/square_114_P_57_57_5",
+   "energy": "-0.14991214",
+   "title": "HEG2D/square_114_P_57_57_5: iterated backflow with correlated pair motion",
+   "body": "**Instance:** HEG2D/square_114_P_57_57_5\n**System:** Iterated backflow with correlated pair motion\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\n**Updated 2026-12-25.** The state gives -0.14991214 ± 0.00000138 hartree per electron, below the best listed variational value, -0.14685 ± 0.00005 (B. Tanatar and D. M. Ceperley, 1989). It replaces our earlier state here, -0.14945355 ± 0.00000971.\n\nTwo determinants of plane waves at coordinates moved in three stages of backflow, times pair and three-electron terms. An operator acts on both determinants: two electrons of opposite spin move together, and pairs are lifted from filled to empty waves.\n\nThe energy combines two runs with the sampler, gates and statistics of the verifier and different seeds, 131,072 samples in all. The local energy and the log psi inside the sampler came from our own faster code, which was compared with the verifier's. The unmodified `score` was not run.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces the earlier state of this entry.\n"
+  },
+  {
+   "pr": 99,
+   "branch": "submit-heg3d-sc66-5-sjb-20261220",
+   "meta": "submissions/HEG3D/sc_66_P_33_33_5",
+   "energy": "-0.07727749",
+   "title": "Electron gas, 3D cube, N = 66, rs = 5, unpolarized: pair amplitude to second order, with correlated pair motion",
+   "body": "**Instance:** HEG3D/sc_66_P_33_33_5\n**System:** Pair amplitude to second order with lifted pairs (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\n**Updated 2026-12-25.** The state gives -77277.5 ± 3.7 microhartree per electron. This entry first held a Slater-Jastrow-backflow state with -77187.5 +- 3.2 microhartree per electron. It now holds a new kind of state, with 90 microhartree per electron less.\n\nThe listed variational value is -75830.0 +- 20.0 (Kwon, Ceperley and Martin, 1998, Slater-Jastrow). This state is 1447 microhartree per electron lower. The listed projected value is -76676.0 +- 2.0 (fixed-node diffusion with Slater-Jastrow nodes, Fantoni, 2013). This state is 601 microhartree per electron lower. A projected value is no strict bound for this comparison: its nodes are those of a state without backflow, and backflow moves them.\n\nThe energy comes from two runs after the fit, 131,072 samples in all, with all-electron and one-electron moves. They went through the verifier's own `evaluate()`, with our CPU code for the inner loops. An official run has not been made. 96 chains started from crowded configurations all relaxed to the ordinary state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces the earlier state of this entry.\n"
   },
   {
    "pr": 120,
@@ -265,11 +647,35 @@
    "energy": "-0.634373",
    "title": "Hubbard 6x48, U = 12, t' = 0, 1/8 holes: propagator backflow with a two-body response",
    "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.63437 ± 0.00002 per site. The best verified entry is -0.62668 (pull request 31), so this is 0.0077 per site lower. The listed fixed-node GFMC energy is -0.63217; this is 0.0022 below it, with a variational state. It comes from two full runs of the verifier with different seeds.\n\nUpdated 2026-12-24: the first state here had -0.63156 ± 0.00011. The new one has the response and was trained on this cell.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] The earlier state of this entry is replaced in the same folder.\n"
+  },
+  {
+   "pr": 225,
+   "branch": "submit-hubbard-6x16-two-body-response-20261224",
+   "meta": "submissions/Hubbard/rectangular-6x16_96_P_42_8",
+   "energy": "-0.760047",
+   "title": null,
+   "body": "**Instance:** Hubbard/rectangular-6x16_96_P_42_8\n**System:** Propagator backflow with two-body response (Claude Code)\n**AI involvement:** ai\n\nEnergy -0.760047 ± 0.000024 per site from two official-verifier runs with its burn-in fix. The best other entry so far is #118, re-measured at -0.757770 ± 0.000027.\n\nUpdated on 2026-12-25: the state is now summed over all positions of its stripes, with the same parameters. The first version gave -0.759349 ± 0.000026.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] This updates our own entry on this instance.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n"
+  },
+  {
+   "pr": 377,
+   "branch": "submit-hubbard-6x40-u12-tpm0.5-two-body-response-20261224",
+   "meta": "submissions/Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "energy": "-0.645703",
+   "title": "Hubbard 6x40, U = 12, t' = -0.5, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64570 ± 0.00004 per site. The listed value is -0.6260 (Marino, Becca and Tocchio 2022), so this is 0.0197 lower. It comes from two full runs of the verifier with different seeds.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+  },
+  {
+   "pr": 384,
+   "branch": "submit-hubbard-6x48-u12-tpm0.5-two-body-response-20261224",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5/2026-12-24_jjoshua2_conditioned-propagator-backflow/metadata.yaml",
+   "energy": "-0.647068",
+   "title": "Hubbard 6x48, U = 12, t' = -0.5, 1/8 holes: propagator backflow with a two-body response",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5\n**System:** Conditioned propagator backflow with a two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.64707 ± 0.00004 per site. The listed value is -0.6261 (Marino, Becca and Tocchio 2022), so this is 0.0210 lower. It comes from two full runs of the verifier with different seeds.\n\nIt is one determinant for both spins, whose rows are hopped and mixed by gates that depend on the configuration, times a Jastrow factor (the ansatz of our U = 8 entries, pull requests 178 to 180, with t' added) and a linear response: a sum of smoothed two-electron operators on sites and bonds inside the determinant.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
   }
  ],
  "states": {
   "tag": "v2026.12-hubbard-cylinder-mps",
-  "commit": "d58b23a44e9798e095cb6ebb49703db62d5e6e7e",
+  "commit": "854d52b0c3658b22cec4822600c63a4b8f1713e2",
   "dir": "hubbard-cylinder-states",
   "files": [
    {
@@ -286,20 +692,33 @@
     "asset": "h30_2_D2500.msgpack",
     "size": 340071641,
     "sha256": "0df486b925d897c62cdb793f4c690c46b1b8b16307db7667179c50463bd7472c"
+   },
+   {
+    "asset": "h32_2_D2500.msgpack",
+    "size": 342101244,
+    "sha256": "c809e3c167f8b85304d1863c8f9267013d0931a89fe0230066b59a56f627a861"
+   },
+   {
+    "asset": "h30_8_D2500.msgpack",
+    "size": 362587602,
+    "sha256": "a9b084a6d1c12f6d16cbb577c214384c23d225b9196cb965a10a92dcba201305"
    }
   ]
  },
- "cylinders": {
-  "commit": "e23f91c188f169395dde8779df6b2a214628f5a1",
+ "j1j2": {
+  "commit": "7924f36e3cc0b790ed06463977e4cd808d890061",
   "dir": "cylinder-dmrg",
   "tag": "v2026.12-cylinder-dmrg",
   "entries": [
    "8x16-0.5",
    "10x10-0.5",
    "10x10-0.6",
-   "10x10-0.7"
+   "10x10-0.7",
+   "10x10-0.8",
+   "10x10-0.4",
+   "10x10-0.3"
   ],
-  "what": "1 new and 3 better states"
+  "what": "1 new and 6 better states"
  },
  "close": [
   {
