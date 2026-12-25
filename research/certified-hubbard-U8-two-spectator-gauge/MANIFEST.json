@@ -1,0 +1,45 @@
+{
+  "type": "Spinful Hubbard TDL compact two-spectator scalar gauge",
+  "prior_raw_archive": "43184db6f5df6a99a88f01a9a1faa1fdeec764b0",
+  "prior_ASCII_armor": "859f10ed380c013a6597b123e54253f3f0186c4e",
+  "prior_SHA256": "f593ff13473290424992388d96e5b42cb6dd21767a800193af3bfed5e4ff5eee",
+  "registry_blob": "383caf1a1fca9444afddba09e32dfe50627c757f",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "869ee5c7b965d26a74981fedfad7e3e3a9ae85f9",
+    "verify.py": "ae97c83c7bd5f4b8005069c829181445217ae4ca",
+    "direct.json": "f178120b23739f17bc0a3fe345ac9a9f6fd2bb27",
+    "ablation.json": "1103a91dbac50c44f9b9664b004eee4c0d9f9fd1",
+    "alternate.py": "679cbddae875c4b7d6df2b8989daa29000d5b0c9",
+    "alternate.log": "571853a21f7449e7a6b05c676e9e3c31ad2bad00",
+    "transfer.py": "cfde1bf9c930cc4f3758f3679930e4ddc6d9171a",
+    "transfer-input.json": "3e80b0bf17e17dfa6175b5ba94b9e3dfaa252143",
+    "transfer.log": "812b7e1b1ed5e5d18fe7ba0b9471025d17b438e6",
+    "screen-fixed-base.py": "41b414a9c6a794f8dcd619e36d0de279da77fc1a",
+    "screen-joint.py": "6bbdebc223a5ae8a55126afb2e4ccd0e4c56c6ad",
+    "screen-abl.py": "95e1f4e456b78304112c7497902a5bbe6d02a4d7",
+    "screen-summary.log": "38b02e0fca9f08dd161a0615c746518c557b5a89",
+    "first-cert.log": "f7318440190bec338208e26d1d3335dd3cf76bd8",
+    "gauge-list.json": "52e154e2008aee9f0e60d794e25634babc86c4d7",
+    "fixed-replay.log": "bc7a3c26c3b6b54aa85c876ec317d48dae3d99fb"
+  },
+  "strict": [
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "lower": "-250063312472133/200000000000000",
+      "prior": "-629771261/500000000",
+      "mode": "direct 125 exact PSD",
+      "gain": "1845191927867/200000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "lower": "-537546592272133/400000000000000",
+      "prior": "-1348269309/1000000000",
+      "mode": "interior U0/U8 concavity",
+      "gain": "1761131327867/400000000000000"
+    }
+  ],
+  "nonwins": "5 direct n=.3,.5,.75,.8,.875 retained",
+  "ablation": "same bounded density-specific 30-term retune exact -752295238633027/600000000000000, marginal new gain 526325304157/150000000000000",
+  "replay": "extract audited prior archive, add these files alongside; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B verify.py < direct.json, again < ablation.json; python -B alternate.py; python -B transfer.py < transfer-input.json"
+}

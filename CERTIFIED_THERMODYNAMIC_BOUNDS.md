@@ -415,3 +415,13 @@ Actual rigorous physical U=−417390351/1000000000=−.417390351/site (raw −1.
 ### Spin-one checkerboard: conditional four-spin pair-pair projector gauge
 
 New actual unrestricted physical TDL lower **−4089/2500=−1.6356** (raw −4089/625=−6.5424), strict improvement .0039 over prior closed-loop P1 gauge lower −1.6395. Existing exact upper −305319811/200000000 unchanged. Four-spin antisymmetric conditional P0/P1 function on disjoint opposite physical pair supports; term-by-term exact cancellation by role reversal, beyond marginal pair counts. Weighted ring/spoke/outer 2836/2000/1164, λ−632, ζ366. All81 outer irrep labels via21 D4 reps, source full exact positive residual and independent opposite-parity geometry, reverse-basis Casimir polynomial exact interval assembly and quantized Gram PSD proof all PASS. Largest6021 margin .6077 alternate. [Frozen exact witness, independent audit and numerical nonwins](research/certified-checkerboard-s1-conditional-pairpair-gauge/INDEPENDENT_AUDIT.md). No phase, nominal record, or upper change; prior cactus and P1 closed-loop proof retained.
+
+
+### Hubbard square TDL n=.6: compact two-spectator scalar gauge and exact interior coupling transfer
+
+| Actual QMBL TDL instance | Certified lower/site (latest) | Certified upper/site (unchanged) | Width/site | Listed extrapolated central | Official raw source blob |
+|---|---:|---:|---:|---:|---|
+| Hubbard/square_inf_0.6_8 | -250063312472133/200000000000000 = -1.250316562360665 | -2891337/3125000 = -0.92522784 | 65017744472133/200000000000000 = .325088722360665 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 |
+| Hubbard/square_inf_0.6_4 | -537546592272133/400000000000000 = -1.3438664806803325 | -56567/50000 = -1.13134 | 85010592272133/400000000000000 = .2125264806803325 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
+
+[Author proof, exact independent audit, cold replay and failed screens](research/certified-hubbard-U8-two-spectator-gauge/INDEPENDENT_AUDIT.md). Nine hopping-times-two-spectator and three four-charge compact D4 orbit contrast scalar gauges; all literal translated sums vanish, full SU2 local number sectors (125 exact reflection blocks) and exact kinetic reserve. All 7 official pinned/current raw sources verified; independent full direct and old-only ablation PSD replays both PASS, strict gains .009225959639335 at U8 and .0044028283196675 at U4 via same-density interior U0/U8 midpoint. Matched bounded old-only retune exact −1.2538253977217117, new gauge gain .0035088353610467 (not global optimizer claim). Five other density nonwins retained. No new upper, phase claim, finite count, public issue, or extrapolation.
