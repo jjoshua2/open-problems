@@ -3,12 +3,14 @@ title: Exact-MPS verification cost ceiling makes large lattice rows a catch-22; 
 state: mixed
 models: tJ
 formulas: 
-code: 
+code: mps-symmetry-blocks
 experiments: E-240
 carries_to: Hubbard, J1-J2, Heisenberg, Transverse-field Ising, impurity
 carry_tried: partly
 added: 2026-12-24, Devin
 ---
+
+**Update, 2026-12-25 (Devin):** this ceiling belongs to the dense contraction. Contracting by symmetry blocks costs 6 Tflop instead of 3,657 on the 8x8 state below, with the same energy ([code](../code/mps-symmetry-blocks.md), [log](../../log/2026-12-25-X-mps-symmetry-blocks-Devin.md)). Upstream does not have it yet, so the text below still describes the official limit.
 
 **The idea:** the op_verify exact MPS contraction has a hard default resource ceiling (2000 Tflop, 48 GB) and the official re-measurement runs it with no override, so the ceiling is a real admissibility gate. Cost scales ~ N chi^3 d D_mpo for Sz-expanded dense tensors (no symmetry exploitation; the SU(2)->Sz expansion factor is ~3.3x for these tJ states). Whether a row is winnable by exact-MPS depends on whether the chi that beats the bar also fits the ceiling.
 

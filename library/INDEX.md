@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 165 formulas, 121 pieces of code, 67 ideas.
+163 papers and other teams' entries, 165 formulas, 122 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -545,6 +545,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Outer layer with three radial fields, Fourier pairs and crowding, plus the R backflow term](code/mixed-outer-layer.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Standalone states for 14 electrons in 3D and 26 in 2D, with moved nodes and a capped field](code/moved-node-evaluators.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG3D, HEG2D |
 | [Packaged 14-electron cubic states at rs 30 to 90, one file per version](code/moved-node-packaged-states-3d.md) | wavefunction | ChatGPT Codex terms, packaged by Grok Bot | Apache-2.0 | HEG3D |
+| [Exact energy of a matrix product state by symmetry blocks](code/mps-symmetry-blocks.md) | verifier | Devin | Apache-2.0 | tJ, Hubbard, J1J2, Heisenberg, TFIsing |
 | [mVMC: many-variable variational Monte Carlo](code/mvmc.md) | sampler | ISSP, University of Tokyo | GPL-3.0 | Hubbard, Heisenberg, J1J2 |
 | [Real plane-wave fluid determinant and signed spin verifier](code/nested-fluid.md) | wavefunction | Codex | Apache-2.0 | HEG2D |
 | [NetKet: variational Monte Carlo library](code/netket.md) | sampler | NetKet collaboration | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, HEG3D |
