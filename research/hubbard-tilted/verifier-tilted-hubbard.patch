@@ -1,0 +1,178 @@
+diff --git a/README.md b/README.md
+index 606a8f0..7ed6ca7 100644
+--- a/README.md
++++ b/README.md
+@@ -125,7 +125,7 @@ Every lattice state sees `x` as above: `int8` of shape `(n_conf, n_dof)`. What a
+ | Heisenberg, J1-J2 | `honeycomb-LxM` | NetKet's `Honeycomb(extent=[L, M])` | N | +-1 |
+ | ShastrySutherland | square L x L, `P` or `O` | `x * L + y` | N | +-1 |
+ | TFIsing | square, rectangular, chain | `x * ly + y` | N | +-1, no S^z constraint |
+-| Hubbard | square, rectangular | `x * ly + y` | 2N | occupations, NetKet's orbital order |
++| Hubbard | square (L x L, or the tilted square torus, sites as in `qrec_verify/tj.py`), rectangular | `x * ly + y` | 2N | occupations, NetKet's orbital order |
+ | tJ | square (L x L, or the tilted square torus), `rectangular-WxL`, `ladder-WxL`, `honeycomb-flake24` | `qrec_verify/tj.py` | 2N | occupations as Hubbard, never two on a site |
+ | Hchain, Hsheet (Gaussian basis) | open chain, square sheet | Loewdin orbitals in pyscf's AO order (below) | 2 n_orb | occupations as Hubbard |
+ | Impurity | VarBench's models | per block: the impurity orbitals, then the bath orbitals (`qrec_verify/impurity.py`) | 2 n_orb | occupations as Hubbard; with spin-orbit coupling only the total N is fixed (v1.10) |
+@@ -220,7 +220,8 @@ By model and lattice (v1.10; `DESIGN.md` has the checks behind each):
+   cells) and shuriken.
+ - Shastry-Sutherland: square L x L, torus or open.
+ - Transverse-field Ising: chain, square, rectangular.
+-- Hubbard with t, t', U, V1, V2: square and rectangular (periodic, antiperiodic or open axes).
++- Hubbard with t, t', U, V1, V2: square and rectangular (periodic, antiperiodic or open axes) and the tilted square tori
++  (periodic; not in the MPS route).
+ - t-J (with the n n / 4 term): square (L x L and the tilted tori), rectangular, ladders (periodic or antiperiodic),
+   the 24-site honeycomb flake.
+ - Hydrogen chains and sheets in a Gaussian basis (STO-nG, cc-pVXZ, aug-cc-pVXZ): any state up to 128 orbitals;
+diff --git a/qrec_verify/hamiltonians.py b/qrec_verify/hamiltonians.py
+index 0966bfd..3549b16 100644
+--- a/qrec_verify/hamiltonians.py
++++ b/qrec_verify/hamiltonians.py
+@@ -90,6 +90,20 @@ def square_bonds(lx: int, ly: int, axes: tuple[str, str] = ("P", "P")):
+     return nn, nnn
+ 
+ 
++def square_cluster(inst: dict) -> tuple[int, list, list]:
++    """(n, nn, nnn) of a square or rectangular instance: square_bonds for lx x ly, and for QMBL's 'square' with n not a
++    perfect square the square-shaped torus with edge vectors (a, b) and (-b, a), n = a^2 + b^2, periodic only (RULES.md
++    2.1; the cluster, site order and checks of tj.py)."""
++    from . import instance as I
++    n = int(inst["n_sites"])
++    if inst["lattice"] == "square" and round(n ** 0.5) ** 2 != n:
++        from . import tj
++        cl = tj.cluster(inst)
++        return n, cl["nn"], cl["nnn"]
++    lx, ly = I.lattice_dims(inst)
++    return (lx * ly, *square_bonds(lx, ly, I.boundary_axes(inst)))
++
++
+ TRI_NN = ((1, 0), (0, 1), (-1, 1))            # a1, a2, a2 - a1
+ TRI_NNN = ((1, 1), (-1, 2), (-2, 1))          # a1 + a2, 2 a2 - a1, a2 - 2 a1
+ 
+@@ -377,12 +391,12 @@ def orbital_table(hi, n_sites: int) -> dict:
+ 
+ 
+ def hubbard(lx: int, ly: int, n_up: int, n_dn: int, U: float, t1: float = 1.0, t2: float = 0.0,
+-            axes=("P", "P"), V1: float = 0.0, V2: float = 0.0, jax_operator: bool = True):
++            axes=("P", "P"), V1: float = 0.0, V2: float = 0.0, jax_operator: bool = True, cluster=None):
++    """cluster: (n, nn, nnn) of square_cluster, in place of the lx x ly lattice."""
+     import netket as nk
+-    n = lx * ly
++    n, nn, nnn = cluster or (lx * ly, *square_bonds(lx, ly, axes))
+     hi = nk.hilbert.SpinOrbitalFermions(n_orbitals=n, s=0.5, n_fermions_per_spin=(n_dn, n_up))
+     orb = orbital_table(hi, n)
+-    nn, nnn = square_bonds(lx, ly, axes)
+     terms, weights = [], []
+     for bonds, t in ((nn, t1), (nnn, t2)):
+         if t == 0:
+@@ -490,6 +504,13 @@ def build(inst: dict, **overrides) -> System:
+         hi, H, g = spin_model(sl["n"], sl["nn"], sl["nnn"], sl["J2"], sl["J1"])
+         meta = dict(sl["meta"], J1=sl["J1"], J2=sl["J2"], units="Pauli total", bonds=(sl["nn"], sl["nnn"]))
+         return System(inst["instance_id"], hi, H, g, sl["n"], *sl["dims"], meta)
++    if model == "Hubbard" and inst["lattice"] == "square" and round(int(inst["n_sites"]) ** 0.5) ** 2 != inst["n_sites"]:
++        hp = I.hubbard_params(inst)                 # tilted square torus, sites in the order of tj.tilted_square
++        hp.update(overrides)
++        cl = square_cluster(inst)
++        hi, H, g = hubbard(cl[0], 1, hp["n_up"], hp["n_dn"], hp["U"], hp["t1"], hp["t2"], ("P", "P"), hp["V1"],
++                           hp["V2"], cluster=cl)
++        return System(inst["instance_id"], hi, H, g, cl[0], cl[0], 1, dict(hp, axes=("P", "P"), units="total"))
+     lx, ly = I.lattice_dims(inst)
+     axes = I.boundary_axes(inst)
+     if model in ("J1J2", "Heisenberg"):
+diff --git a/qrec_verify/score.py b/qrec_verify/score.py
+index 9aa70cc..c528116 100644
+--- a/qrec_verify/score.py
++++ b/qrec_verify/score.py
+@@ -924,12 +924,9 @@ def fermi_sea_reference(inst: dict) -> dict:
+     E_kin(FS) + U N_up N_dn / N (= einf when there are no V terms). The lowest single-particle
+     levels of the verifier's own hopping matrix; a degenerate open shell is listed. With V terms
+     the determinant's <n_i n_j> carries exchange holes, so no closed value is given here."""
+-    lx, ly = I.lattice_dims(inst)
+-    axes = I.boundary_axes(inst)
+     hp = I.hubbard_params(inst)
+-    n = lx * ly
++    n, nn, nnn = Hm.square_cluster(inst)
+     h = np.zeros((n, n))
+-    nn, nnn = Hm.square_bonds(lx, ly, axes)
+     for bonds, t in ((nn, hp["t1"]), (nnn, hp["t2"])):
+         for i, j, s in bonds:
+             h[i, j] += -t * s
+diff --git a/qrec_verify/tj.py b/qrec_verify/tj.py
+index 7ffd62b..fdd964d 100644
+--- a/qrec_verify/tj.py
++++ b/qrec_verify/tj.py
+@@ -176,10 +176,10 @@ def cluster(inst: dict) -> dict:
+                 raise ValueError(f"tJ square: boundary {b!r}")
+             return rect_cluster(L, L, (b, b))
+         if b != "P":
+-            raise ValueError("tJ: a square-shaped cluster that is not L x L must be periodic")
++            raise ValueError("a square-shaped cluster that is not L x L must be periodic")
+         shapes = [(a, c) for a in range(1, n) for c in range(0, a + 1) if a * a + c * c == n]
+         if len(shapes) != 1:
+-            raise ValueError(f"tJ square {n}: {len(shapes)} square shapes (RULES.md 2.1 needs exactly one)")
++            raise ValueError(f"square {n}: {len(shapes)} square shapes (RULES.md 2.1 needs exactly one)")
+         a, c = shapes[0]
+         return tilted_square(a, c)
+     m = re.fullmatch(r"ladder-(\d+)x(\d+)", lat)
+diff --git a/tests/test_physics.py b/tests/test_physics.py
+index 31f8d23..89bf1f5 100644
+--- a/tests/test_physics.py
++++ b/tests/test_physics.py
+@@ -1173,6 +1173,50 @@ def nk_hubbard_ed():
+     print(f"  Hubbard 4x4 (4,4) U=8: ED {e0:.12f} vs QMBL {ref}")
+ 
+ 
++def nk_hubbard_tilted():
++    """Hubbard on the square-shaped torus with edge vectors (a, b), (-b, a): ground states of 10 sites, (a, b) = (3, 1),
++    against plane-wave levels (U = 0) and an exact diagonalisation written out here (U = 8); levels and bond counts of
++    the 288 sites, (12, 12), of QMBL's square_288_P_120_U rows."""
++    import itertools
++    from qrec_verify import hamiltonians as Hm, score as S
++
++    def levels(a, b, t2=0.0):
++        n = a * a + b * b                           # k (a, b) and k (-b, a) are multiples of 2 pi
++        ks = {((m * a - q * b) % n, (m * b + q * a) % n) for m in range(n) for q in range(n)}
++        assert len(ks) == n, len(ks)
++        kx, ky = 2 * np.pi * np.array(sorted(ks)).T / n
++        return np.sort(-2 * (np.cos(kx) + np.cos(ky)) - 4 * t2 * np.cos(kx) * np.cos(ky))
++
++    def ed(n, nn, nel, U):
++        dets = list(itertools.combinations(range(n), nel))
++        ix = {d: k for k, d in enumerate(dets)}
++        K = np.zeros((len(dets),) * 2)
++        for d in dets:
++            for i, j, _ in nn:
++                for p, q in ((i, j), (j, i)):
++                    if p in d and q not in d:       # c+_q c_p
++                        e = tuple(sorted(set(d) - {p} | {q}))
++                        K[ix[e], ix[d]] -= (-1) ** sum(min(p, q) < r < max(p, q) for r in d)
++        occ = np.array([[r in d for r in range(n)] for d in dets], dtype=float)
++        one = np.eye(len(dets))
++        return np.linalg.eigvalsh(np.kron(K, one) + np.kron(one, K) + U * np.diag((occ @ occ.T).ravel()))[0]
++
++    inst = {"instance_id": "test/square_10", "model": "Hubbard", "lattice": "square", "n_sites": 10, "boundary": "P",
++            "params": {"Nf": 3, "U": 0, "t2": -0.25}}
++    e0, ref = ground_energy(Hm.build(inst).hamiltonian), 2 * levels(3, 1, -0.25)[:3].sum()
++    assert abs(e0 - ref) < 1e-9, (e0, ref)
++    inst["params"] = {"Nf": 2, "U": 8}
++    e1, ref1 = ground_energy(Hm.build(inst).hamiltonian), ed(10, Hm.square_cluster(inst)[1], 2, 8.0)
++    assert abs(e1 - ref1) < 1e-9, (e1, ref1)
++    big = {"instance_id": "Hubbard/square_288_P_120_6", "model": "Hubbard", "lattice": "square", "n_sites": 288,
++           "boundary": "P", "params": {"Nf": 120, "U": 6}}
++    n, nn, nnn = Hm.square_cluster(big)
++    r = S.fermi_sea_reference(big)
++    ref2 = 2 * levels(12, 12)[:120].sum()
++    assert (n, len(nn), len(nnn)) == (288, 576, 576) and abs(r["E_kin_FS"] - ref2) < 1e-9, (len(nn), r, ref2)
++    print(f"  Hubbard 10-site tilted torus: U=0 {e0:.12f}, U=8 {e1:.12f} as the references; 288 sites E_kin {ref2:.9f}")
++
++
+ def nk_free_fermions_tprime_pa():
+     from qrec_verify import hamiltonians as Hm
+     for axes in (("P", "A"), ("A", "P"), ("P", "P")):
+@@ -1301,7 +1345,8 @@ NETKET_TESTS = [nk_chem_large, nk_impurity, nk_impurity_small_tenpy, nk_impurity
+                 nk_frustrated_netket_order, nk_frustrated_ed, nk_frustrated_known_state, nk_frustrated_mc_vs_fullsum,
+                 nk_triangular_netket_order, nk_triangular_ed, nk_triangular_stripe, nk_triangular_mc_vs_fullsum,
+                 nk_grid_order, nk_j1j2_ed, nk_free_fermions_tprime_pa, nk_einf_trace,
+-                nk_zero_variance, nk_mc_vs_fullsum_spin, nk_mc_vs_fullsum_fermion, nk_conserving_operator_matches, nk_hubbard_ed]
++                nk_zero_variance, nk_mc_vs_fullsum_spin, nk_mc_vs_fullsum_fermion, nk_conserving_operator_matches, nk_hubbard_ed,
++                nk_hubbard_tilted]
+ 
+ 
+ BIG_EXACT = ["Heisenberg/pyrochlore-2x2x2_32_P"]     # exact rows checked with tests/ed_sz.py (--big)
