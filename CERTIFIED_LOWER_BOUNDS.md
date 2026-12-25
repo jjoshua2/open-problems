@@ -3861,3 +3861,12 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_30_O_R1_ccpvdz | -6029/8000 Ha | -18087/800 | HC-GAUSSIAN-WEIGHTED | ready, interval proof independently checked |
 | Hchain/chain_30_O_R2.8_ccpvtz | -170419/250000 Ha | -511257/25000 | HC-GAUSSIAN-WEIGHTED | ready, interval proof independently checked |
 | Hchain/chain_50_O_R1.8_ccpvtz | -788217/1000000 Ha | -788217/20000 | HC-GAUSSIAN-WEIGHTED | ready, interval proof independently checked |
+
+### HC-RECT-PAIR: retaining every residual electron-pair repulsion
+
+[Proof code and exact integer checker](research/certified-h4-continuum/PAIR_RETENTION.md). Dyadic position cover, all six pair terms, two independent integer minimizers and two gradient norm enclosures. R4 is a separate optimized radial proof.
+
+| Instance | Certified lower/electron | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hsheet/square_4_O_R1_none | -1948999/1000000 Ha | -1948999/250000 | HC-RECT-PAIR | ready, two independent enclosures |
+| Hsheet/square_4_O_R4_none | -860787/1000000 Ha | -860787/250000 | HC-RECT-POLY | ready, two independent enclosures |
