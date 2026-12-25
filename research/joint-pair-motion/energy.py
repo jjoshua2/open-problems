@@ -1,7 +1,7 @@
 """Energies of cells from a shared file, without training:  python energy.py SHARED.npz OUT.json SAMPLES N@rs ...
 FROM=dir: also write a training file per cell there (start for train/newton.py)
 CENTRE=0: always take the mean of the sum over pairs from the shared file.  Otherwise it is measured in the cell, and lowered where the factor
-1 + the sum over pairs would fall below AIM=2 (energy.py: mean_for)"""
+1 + the sum over pairs would come too close to a change of sign (`lowest`)"""
 
 import sys
 import time
@@ -25,12 +25,14 @@ def factor(cell, E, p, x):
     return a[2] * b[2] * np.exp(a[1] - b[1]) / cell.kap
 
 
-AIM = float(os.environ.get("AIM", 2.0))
+def lowest(rs):
+    """the least median of the factor: 1.2 from rs 10 on, 2 at rs 5, where it scatters more.  AIM sets it by hand"""
+    return float(os.environ.get("AIM", 1.2 + 0.8 * np.clip(np.log2(10 / rs), 0, 1)))
 
 
 def mean_for(law, cell, b, f):
-    """the mean of the sum over pairs for a cell where the factor is f at the mean b: the shared one, or less if the factor would fall below AIM"""
-    return min(law.bracket, b + (np.median(f) - AIM) / cell.c.n)
+    """the mean of the sum over pairs for a cell where the factor is f at the mean b: the shared one, or less if the factor would fall below `lowest`"""
+    return min(law.bracket, b + (np.median(f) - lowest(cell.c.rs)) / cell.c.n)
 
 
 def centred(law, Q, N, rs, seed=1, rounds=5, walkers=512, steps=300):

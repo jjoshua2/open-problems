@@ -1,0 +1,4 @@
+42@20 aim 1.2 mean 0.0428 factor 1.17 sd of factor 0.29 other sign 0.010  E -46432.7 +- 0.8 sd 68
+42@20 aim 2.0 mean 0.0234 factor 1.90 sd of factor 0.29 other sign 0.000  E -46426.1 +- 0.8 sd 69
+58@10 aim 1.2 mean 0.0601 factor 1.25 sd of factor 0.51 other sign 0.031  E -85579.9 +- 2.3 sd 207
+58@10 aim 2.0 mean 0.0469 factor 1.92 sd of factor 0.42 other sign 0.002  E -85571.8 +- 2.2 sd 198

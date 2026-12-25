@@ -2,15 +2,50 @@
 
 Prepared by an AI system (Claude), not checked by a person. Research only: own sampling, no official verifier run, no leaderboard entry. Energies are microhartree per electron, errors one standard error.
 
-The form is that of `../../qmbl-heg2d-pair-motion`: three stages of backflow with small networks, times correlated motion of opposite-spin pairs, about 3,300 numbers per cell. Here one shared set of 7,020 numbers gives the state of any balanced closed-shell square between rs 4.5 and 55. Use `data/joint_wide.npz`. `data/joint90.npz` (rs 9 to 34) and `data/joint.npz` (without a 90-electron cell) are the ones before.
+The form is that of `../../qmbl-heg2d-pair-motion`: three stages of backflow with small networks, times correlated motion of opposite-spin pairs, about 3,300 numbers per cell. Here one shared set of 10,196 numbers gives the state of any balanced closed-shell square between rs 4.5 and 55. Use `data/joint_rs5.npz`. `data/joint_wide.npz` (the same range, less good at rs 5), `data/joint90.npz` (rs 9 to 34) and `data/joint.npz` (without a 90-electron cell) are the ones before.
 
-**Answer.** Joint training works, for density and for size. With no training on the cell, one shared set comes within 2 of the states trained on single cells from rs 10 to 50, also at 74 electrons, which it never saw. At rs 5 it is 47 to 79 above them. At 114 electrons, larger than every trained size, it is below our open entries at rs 5, 20 and 50. Three things were needed: a density that sweeps during training, a large cell (90 electrons) in the training, and the mean of the sum over pairs measured where the shared value is off.
+**Answer.** Joint training works, for density and for size. With no training on the cell, one shared set comes within 2 of the states trained on single cells at rs 20 to 50, also at 74 electrons, which it never saw. At rs 5 it misses 20 to 45. At 114 electrons, larger than every trained size, the numbers before the last training are below our open entries of 2026-12-24 at rs 5, 20 and 50. Four things were needed: a density that sweeps during training, a large cell (90 electrons) in the training, the mean of the sum over pairs measured in each cell, and a safe distance of the pair factor from its change of sign.
 
 ## How
 
-A cell's numbers are linear in the shared ones, `theta(N, rs) = B sum_b phi_b Q_b + b` (`law.py`). B and b hold what is known: lengths in rs, exponent terms like sqrt(rs), the exact contact term, waves as functions of |k| rs, 12 numbers for all pair lifts at every size. Unknown is only how the rest depends on density, through 1, s, s^2 with s = ln(rs/30) (1, s inside the networks).
+A cell's numbers are linear in the shared ones, `theta(N, rs) = B sum_b phi_b Q_b + b` (`law.py`). B and b hold what is known: lengths in rs, exponent terms like sqrt(rs), the exact contact term, waves as functions of |k| rs, 12 numbers for all pair lifts at every size. Unknown is only how the rest depends on density, through 1, s, s^2, s^3 with s = ln(rs/30) (1, s, s^2 inside the networks; one power less in the trainings before the last).
 
 `joint.py` takes Newton steps with the measured curvature of the energy (`../../qmbl-heg2d-pair-motion/train/newton.py`), force and curvature averaged over the cells in the shared numbers, weights (rs/30)^1.5 / N. Training: 26 electrons twice, 42 twice and 58 once per step, each moving through its density range. 110 steps with size terms, then 60 without, about 1.3 hours on 4 cores.
+
+## Closing the gap at rs 5
+
+90 more steps from `data/joint_wide.npz` (`data/joint_rs5.npz`, 10,196 numbers). Three changes: the mean of the sum over pairs is measured in every training cell at every step (the 90-electron cell had been trained at rs 5 with the wrong sign of the factor in 78% of the samples), the law has s^3 for all outputs and s^2 inside the networks, and 26 and 58 electrons also sweep from rs 4.5 to 12. "Before" is `data/joint_wide.npz`. No training on the cell itself.
+
+| Electrons, rs | Before | Now | Change | Alone | Still missing |
+|---|---:|---:|---:|---:|---:|
+| 26, 5 | -150135.5 ± 12.3 | -150137.6 ± 10.4 | -2.1 ± 16.2 | -150182.7 ± 3.7 | 45.1 ± 11.1 |
+| 42, 5 | -150806.0 ± 8.1 | -150812.6 ± 6.8 | -6.7 ± 10.6 | -150836.8 ± 2.0 | 24.2 ± 7.1 |
+| 58, 5 | -149898.7 ± 9.8 | -149946.5 ± 7.4 | -47.8 ± 12.3 | none yet |  |
+| 74, 5 (size not trained) | -150165.7 ± 8.7 | -150224.3 ± 6.4 | -58.7 ± 10.8 | -150244.5 ± 2.3 | 20.2 ± 6.8 |
+| 58, 10 | -85573.5 ± 2.6 | -85582.4 ± 2.2 | -8.9 ± 3.4 | none yet |  |
+| 74, 10 (size not trained) | -85595.1 ± 2.8 | -85611.0 ± 2.2 | -15.9 ± 3.5 | none yet |  |
+| 42, 20 | -46432.8 ± 0.9 | -46432.5 ± 0.8 | 0.3 ± 1.2 | -46432.6 ± 0.3 | 0.1 ± 0.9 |
+| 74, 20 (size not trained) | -46383.2 ± 0.7 | -46383.4 ± 0.7 | -0.2 ± 1.0 | -46384.6 ± 0.7 | 1.2 ± 1.0 |
+| 74, 30 (size not trained) | -31970.9 ± 0.4 | -31970.2 ± 0.4 | 0.6 ± 0.5 | -31971.2 ± 0.2 | 1.0 ± 0.4 |
+| 58, 50 | -19818.6 ± 0.2 | -19818.8 ± 0.2 | -0.2 ± 0.3 | -19819.4 ± 0.1 | 0.6 ± 0.2 |
+
+The claim's test (X-joint-pair-motion-rs5) asked for 26, 74 and 114 electrons at rs 5 to fall by more than 3 combined errors: only 74 did (59 ± 11). 26 did not, and 114 was not finished with these numbers when work stopped (with 50 more steps, below, it was -149840.3 ± 8.8, 27 ± 14 lower than before). So the claim's test is not met. Nothing at rs 10 to 50 got worse by more than 3 errors.
+
+**Margin for the sign.** With the rule of the claim, a median of the factor 1 + x of 1.2 or more, 74 electrons at rs 5 first came out 207 worse than before (-149958.9 ± 10.4), with the wrong sign in 11% of the samples. The factor scatters by 0.75 there, so 1.2 is no safe distance from zero. Same numbers, only the mean changed (`data/margin.txt`, `data/margin_rs10_20.txt`):
+
+| Electrons, rs | Median 1.2 | Wrong sign | Median 2 | Wrong sign |
+|---|---:|---:|---:|---:|
+| 26, 5 | -150011.1 ± 14.2 | 3% | -150127.4 ± 10.5 | 0.6% |
+| 42, 5 | -150799.4 ± 8.1 | 2% | -150823.2 ± 6.7 | 0.8% |
+| 58, 5 | -149643.9 ± 13.8 | 16% | -149944.6 ± 7.3 | 0.6% |
+| 74, 5 | -149944.4 ± 15.3 | 12% | -150224.6 ± 9.4 | 0.6% |
+| 58, 10 | -85579.9 ± 2.3 | 3% | -85571.8 ± 2.2 | 0.2% |
+| 74, 10 | -85611.0 ± 2.2 | 4% | -85612.3 ± 2.0 | 0.6% |
+| 42, 20 | -46432.7 ± 0.8 | 1% | -46426.1 ± 0.8 | 0% |
+
+So the rule is 2 at rs 5, falling to 1.2 at rs 10 (`energy.py`: lowest). It was chosen on these cells; 114 electrons were not used. The numbers before this training gain only 17 ± 17 from the wider margin at 74 electrons, rs 5.
+
+**50 more steps with a median of 2 everywhere** were not kept: rs 5 gained nothing measurable, 42 electrons at rs 20 lost 5 (`data/sweep5b.log`, `data/after_50_more_test.json`).
 
 ## rs 5 to 50
 
@@ -40,7 +75,7 @@ At rs 10 to 50 the shared state is within 2 of the states trained alone. At rs 5
 
 **The claim's test** (X-joint-pair-motion-wide, written before the run): every rs 5 cell more than 3 combined errors below the earlier numbers, 42 and 58 electrons at rs 50 within 2 of the states trained alone, none of the five cells at rs 10 to 30 worse. All met. But 74 electrons at rs 5 were still 1,000 above the open entry, a comparison the claim had not named, and the repair below came after seeing that.
 
-**The mean of the sum over pairs.** The state has a factor 1 + x, x a sum over all pairs of opposite spin. The law counts x from its mean, one number per electron for all cells. An error of that number is multiplied by N. In all good cells the factor has a median of 0.8 to 1.8 in shared units. At 74 electrons, rs 5 it had -0.6, and the sign was the other one in 27% of the samples: wrong zeros. The energy was -149107 ± 14 with a spread that looked harmless. `energy.py` now measures the median in the cell and, where it is below 0.8, sets the mean so that it comes to about 1.2. No other number changes. 74 electrons at rs 5 went to -150165.7 ± 8.7. 114 electrons at rs 5 had the same fault. Setting it to 1 everywhere is worse: 58 electrons at rs 5 -149832.7 ± 11.0 instead of -149898.7 ± 9.8.
+**The mean of the sum over pairs.** The state has a factor 1 + x, x a sum over all pairs of opposite spin. The law counts x from its mean, one number per electron for all cells. An error of that number is multiplied by N. In all good cells the factor has a median of 0.8 to 1.8 in shared units. At 74 electrons, rs 5 it had -0.6, and the sign was the other one in 27% of the samples: wrong zeros. The energy was -149107 ± 14 with a spread that looked harmless. `energy.py` now measures the median in the cell and, where it is too low, lowers the mean. In this section "too low" was 0.8 and the aim 1.2; now it is 2 for both. No other number changes. 74 electrons at rs 5 went to -150165.7 ± 8.7. 114 electrons at rs 5 had the same fault. Setting it to 1 everywhere is worse: 58 electrons at rs 5 -149832.7 ± 11.0 instead of -149898.7 ± 9.8.
 
 **A false alarm in the training.** The trainer goes back five steps when the spread of a cell doubles. Near rs 5 the scaled spread is 2 to 3 times larger by nature, so it went back six times and cut its steps (`data/sweep4a.log`). The spread is now judged against its usual value at that density (`data/sweep4b.log`).
 
@@ -98,6 +133,6 @@ Sizes 74 and 114 were never trained on. 26, 42 and 58 were, at densities that mo
 
 ## Use
 
-    FROM=out python energy.py data/joint_wide.npz energies.json 8192 58@15
+    FROM=out python energy.py data/joint_rs5.npz energies.json 8192 58@15
 
 prints the energy and writes `out/58@15.npz`, which `train/newton.py` starts from. `data/carried.npz` is the start without joint training.
