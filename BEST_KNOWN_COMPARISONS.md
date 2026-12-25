@@ -264,3 +264,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Dense finite STO-6G hydrogen chains (Dec 25 UTC)
 
 [All 23 further finite-basis certificates](https://github.com/jjoshua2/open-problems/tree/0f753822e575f66957d122f5c4ca84b1a447d88b/research/certified-hchain-sto6g-dense) independently verified, distinct from 11 separated cases. All improve elementary repulsion-dropped floors; N102 R1 −0.4829 vs elementary −4.3548 and listed projected −0.340875 Ha/atom. No identified stronger matching explicit rigorous lower comparator in bounded source check; no general continuum or exact ground-state claim. Registry 554e90972d2ec8018a82a3986bc4d978b37d8c1c: 848 distinct, 2119 histories.
+
+
+## All-electron continuum atoms and ions (Dec 25 UTC)
+
+[33 rational continuum proofs](https://github.com/jjoshua2/open-problems/tree/21f1ca185f631f03ba897679a5faa4ff527fecf6/research/certified-atom-continuum), all improve bare Pauli floor, 31 improve Hofacker's repeatable Theorem 2.1 floor; two stronger Hofacker values credited. Seco 1989 and Pollak–Martinazzo are often tighter, so do not interpret these as global lower records. All exact determinant replays pass; no ECP/finite basis substitutions. Registry e9cba5949ab337e0305cf8e82e85db6ca3516efc: 917 distinct, 2273 history.
