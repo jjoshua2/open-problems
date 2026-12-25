@@ -95,10 +95,10 @@ Spin-balanced fixed-density t=1 open-block product of explicitly normalized AP m
 |---|---:|---:|---:|---:|---:|---|
 | Hubbard/square_inf_0.8_2 | -14820031/10000000 = -1.4820031000 | -128151/100000 = -1.2815100000 | 0.2004931000 | -1.306 | dff72b8cdc46f0d79761afb51e162e84a450fcfa |
 | Hubbard/square_inf_0.875_2 | -5802753/4000000 = -1.4506882500 | -62221/50000 = -1.2444200000 | 0.2062682500 | -1.27 | 002e1a93a58bd5adcb1566e24288f3098915b6b7 |
-| Hubbard/square_inf_0.3_4 | -29229947/31250000 = -0.9353583040 | -86609/100000 = -0.8660900000 | 0.0692683040 | -0.8793 | a5c2ec232228b2528fb047f2d5391771c6fc12bc |
+| Hubbard/square_inf_0.3_4 | -233800567/250000000 = -0.9352022680 | -86609/100000 = -0.8660900000 | 0.0691122680 | -0.8793 | c26b7acda6967767649c577c1401027df3183a3c |
 | Hubbard/square_inf_0.5_4 | -129145767/100000000 = -1.2914576700 | -2761/2500 = -1.1044000000 | 0.1870576700 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |
 | Hubbard/square_inf_0.6_4 | -138597697/100000000 = -1.3859769700 | -56567/50000 = -1.1313400000 | 0.2546369700 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |
-| Hubbard/square_inf_0.3_8 | -935200787/1000000000 = -0.9352007870 | -81877/100000 = -0.8187700000 | 0.1164307870 | -0.8534 | a5c2ec232228b2528fb047f2d5391771c6fc12bc |
+| Hubbard/square_inf_0.3_8 | -935060323/1000000000 = -0.9350603230 | -81877/100000 = -0.8187700000 | 0.1162903230 | -0.8534 | c26b7acda6967767649c577c1401027df3183a3c |
 
 [Exact source, state, operator proof, independent CAR and sector hull audit, and clean representative root replay](research/certified-hubbard-square-tdl-doped). These six new deterministic variational upper candidates are 1.5–4.5% above extrapolated comparison centers; no claim of outperforming the numerical references or establishing a phase. Lower registry-only.
 
@@ -239,7 +239,7 @@ Original Claude full-size entropy lower from [LTS #359114](https://github.com/le
 
 | Actual QMBL TDL instance | Certified lower/site (unchanged) | Certified upper/site | Width/site | Listed extrapolated central | Official source blob |
 |---|---:|---:|---:|---:|---|
-| Hubbard/square_inf_0.5_8 | -129145767/100000000 = -1.29145767 | -97428409/100000000 = -0.97428409 | .31717358 | -1.066 | b71e96d2afd7e5557c8a97c165188601cedd3c59 |
+| Hubbard/square_inf_0.5_8 | -322445923/250000000 = -1.289783692 | -97428409/100000000 = -0.97428409 | .315499602 | -1.066 | c26b7acda6967767649c577c1401027df3183a3c |
 | Hubbard/square_inf_0.6_8 | -130757207/100000000 = -1.30757207 | -2891337/3125000 = -0.92522784 | .38234423 | -1.0729 | 7104933c10ffc818b6db6c10143ea8e032b4e491 |
 
 Two collinear even/odd horizontal matching charge-Cayley layers improve prior orthogonal circuit trials by .01567831/.01859349. Exact fixed-density continuum momentum-cell Slater state, normalized charge gates and causal cones ≤8 sites. Independent all 12-term covariance, exact CAR gate maps, directed determinant and norm pruning replay pass for both. [Proof, independent audit and failed architecture screens](research/certified-hubbard-U8-dilute-collinear-upper). Both rigorous first upper candidates significantly above extrapolated numerical centers, no claim of numerical record or phase classification; research-only, do not submit as a competitive record. No additional TDL IDs (fills two missing upper endpoints).
@@ -346,3 +346,6 @@ Two actual n=.3 TDL lower bounds improve U4 -.935358304 and U8 -.935200787; all 
 
 ### 25 Dec 11:32 ET: Shastry and crossed-ruby refinements
 Shastry–Sutherland g=.8 upper -.430736149, exact 8×8 hierarchical pure tile improved .002519829/site; stronger pair-class/correlation limits. [Proof and audit](research/certified-shastry-hierarchical-8x8-upper). Crossed-ruby spin½ 18-spin exact strip upper -.490401089, improves .001243815/site and below linked approximate variational center -.48946, above NLCE approximate -.492. [Proof and independent exact swap-check](research/certified-crossedruby-eighteen-spin-strip). A still stronger 24-spin candidate under audit; no public record/phase claim.
+
+### 25 Dec 11:33 ET: exact neighboring-site Fermi-projector PSD refinement
+Three actual lower bounds strengthened: n=.3 U4 -.935202268, U8 -.935060323, n=.5 U8 -1.289783692. Independently verified all25 charge-block PSDs, directed p/q/I and rounding corrections, previous one-site retained. No new phase/defect claim. [Exact proof and independent checker](research/certified-hubbard-two-site-fermi-projector).

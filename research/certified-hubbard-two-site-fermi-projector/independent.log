@@ -1,0 +1,9 @@
+independent endpoint-sine grid 262144 max enclosure width 1.54301218e-20
+Traceback (most recent call last):
+  File "<stdin>", line 115, in <module>
+  File "<stdin>", line 43, in band
+TypeError: 'Fraction' object is not subscriptable
+
+real	0m9.624s
+user	0m8.632s
+sys	0m0.992s

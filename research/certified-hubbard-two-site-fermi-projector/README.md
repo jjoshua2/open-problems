@@ -1,0 +1,2 @@
+# Adjacent-site Fermi-projector lower bounds
+Three strict TDL improvements independently reproduced, including n=.5 U8 formerly dominated one-site. Exact 8 local modes, 25 charge blocks, directed quadrature and rational norm correction. New floors -.935202268 (n=.3 U4), -.935060323 (n=.3 U8), -1.289783692 (n=.5 U8). No new defect bound or phase claim. Archive SHA256 475683f3248ed9c508087320abb5e54bf478872801718c3cc080cc51943fb052.
