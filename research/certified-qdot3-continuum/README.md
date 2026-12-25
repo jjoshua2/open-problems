@@ -1,0 +1,3 @@
+# Three-electron continuum quantum dots
+
+Six deterministic variational upper bounds, exact spin doublet and Lz=+1. The proof archive SHA256 is 298dae40eaa9d24eeb9d231b1e0e0272d45d67fe4a7fb7fc6fc12fc2c81ba401; independent audit SHA256 9dfadf367d9bd2fcddfbe09eebad8a357088a75a5e17eaff1298ca4f3f562c95. Extract the proof archive in a fresh directory and run `OPENBLAS_NUM_THREADS=1 python certify.py 27`. See its README and SUBMISSION_DRAFT; no stochastic estimate or exact-ground claim. The archive retains upstream Apache license and attribution. The QMBL maintainers may reproduce, retain, and copy the original code and trial states in this research package for verification and inclusion in their benchmark, preserving applicable upstream notices.
