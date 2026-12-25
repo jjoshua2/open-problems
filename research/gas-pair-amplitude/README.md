@@ -67,18 +67,20 @@ coupled cluster and full configuration interaction (`../record-book/gas3d`; 14 e
 | 14 electrons, rs 1 | 0.568644(11) | 0.568600(15) | 0.12(5) | 0.66 |
 | 14 electrons, rs 2 | -0.008543(5) | -0.008675(21) | 0.42(7) | |
 | 14 electrons, rs 5 | -0.079932(3) | -0.080025(21) | 0.42(10) | 0.74 |
+| 14 electrons, rs 5, trained again with three-electron motion (`states/sc14_rs5_motion.txt`) | -0.0799665(43) | -0.080025(21) | 0.27(10) | 0.74 |
 | 14 electrons, rs 10 | -0.0552549(18) | about -0.05535 (size formula) | about 0.6 | 0.9 |
 | 14 electrons, rs 15 | -0.0409278(15) | about -0.04100 (size formula) | about 0.7 | 1.2 |
 | 38 electrons, rs 0.5 (from theory, nothing trained) | 3.207209(45) | 3.20713(10) | 0.2(2) | 4.7 |
 | 38 electrons, rs 1 | 0.524653(28) | 0.52448(21) | 0.4(5) | 3.4 |
 | 38 electrons, rs 2 | -0.016149(9) | -0.01632(38) | 0.5(1.1) | 2.8 |
 | 7 electrons, all spins alike, rs 1 | 1.1203491(19) | 1.1203461(5) | 0.03(2) | 0.10 |
-| 19 electrons, all spins alike, rs 5 (with three-electron motion) | -0.067287(5) | about -0.06734 (size formula) | about 0.5 | 0.9 |
-| 19 electrons, all spins alike, rs 10 (with three-electron motion) | -0.0528741(23) | about -0.05292 (size formula) | about 0.6 | 0.7 |
+| 19 electrons, all spins alike, rs 5 (with three-electron motion) | -0.0672770(29) | about -0.06734 (size formula) | about 0.6 | 0.9 |
+| 19 electrons, all spins alike, rs 10 (with three-electron motion) | -0.0528718(12) | about -0.05292 (size formula) | about 0.6 | 0.7 |
 
 Larger cells have no exact energy. 54 electrons in the fcc cell at rs 2 (theory and one step in 40 numbers): **0.002637(28)**, against a published fixed-node energy of 0.00426(2)
-([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). States of 102 electrons (fcc) at rs 2 and of 114 electrons at rs 0.5, 1 and 2, made from theory, the law below and the cap, without any
-sample of these cells, are being measured.
+([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). States of 102 electrons (fcc) at rs 2 and of 114 electrons at rs 0.5, 1 and 2 are made from theory, the law below and the cap, without any
+sample of these cells. In the verifier 102 electrons give -0.000827(44), against a published 0.00081(2). That run had only 4,096 samples and failed its convergence test (R-hat 1.10, at most 1.05 allowed). Two
+tests gave a warning for the same reason, the rest passed. A run of 16,384 samples passed at 54 electrons, so take at least that many. The 114-electron states have no verifier energy yet.
 
 The verifier's own full runs (65,536 samples) of nine of these states agree: 3.412518(62), 1.068946(33), 0.773618(30), 0.568681(30), -0.008563(14) and -0.079931(8) at 14 electrons (rs 0.5, 0.8, 0.9, 1, 2, 5) and
 3.207186(47), 0.524650(25) and -0.016158(14) at 38 (rs 0.5, 1, 2). They are entries upstream (pull requests 337 to 342 and 350 to 352).
@@ -392,11 +394,18 @@ only repeats what the two-electron numbers do; it is taken out by overlaps of th
 | cell | state before | energy change with the formula | forecast from sampled forces | strength that the forces ask for (formula: 1) |
 |---|---|---:|---:|---:|
 | 14 electrons, rs 10 | trained | **-16.4(0.7)** | -19(3) | 0.94 |
+| the same, its trained three-electron terms kept | trained | **-17.5(0.8)** | -13(4) | 0.8 |
+| 14 electrons, rs 15, trained terms kept | trained | **-13.4(0.7)** | -13(3) | 0.9 |
+| 26 electrons (bcc), rs 1 | theory and law | **-15.1(1.6)** | sampled curvature too noisy | |
+| 26 electrons (bcc), rs 2 | theory and law | **-36.4(2.7)** | sampled curvature too noisy | |
+| 26 electrons (bcc), rs 5 | theory and law | **-54.4(4.5)** | -43(11) | 0.8 |
 | 26 electrons (bcc), rs 10 | theory and law | **-31.8(1.8)** | -45(8) | 1.0 to 1.4 |
+| 26 electrons (bcc), rs 20 | theory and law | **-30.5(4.0)** | -34(5) | 1.0 |
+| 54 electrons, rs 5 | theory and law | **-52.9(8.3)** | -70(16) | 1.0 |
 | 54 electrons, rs 10 | theory and law | not measured | -27(7) | 0.75 to 0.85 |
 | 66 electrons, rs 10 | theory and law | -5.9(9.9) | -18 (-32 at strength 0.6) | 0.5 to 0.6, blurred |
 
-The first row is the clean one. There the two-electron numbers are trained, so taking out what they already hold costs nothing. The other states have two-electron numbers from theory and the law, which are not at their
+The rows at 14 electrons are the clean ones. There the two-electron numbers are trained, so taking out what they already hold costs nothing. The other states have two-electron numbers from theory and the law, which are not at their
 best: taking out the overlap moves them, and this step alone costs 56(6), 64(11) and 118(67) µHa per electron at 26, 54 and 66 electrons. That blurs strength and gain of the formula in large cells. So there the two-electron
 numbers have to move together with it, see the next paragraph.
 
@@ -409,7 +418,8 @@ the one from 54 and 66 alone fails. So sizes help each other, but the few hundre
 
 **A trap.** Trained states can drift along directions that hardly change the energy. In our 14-electron state at rs 5 the numbers U of the first wave went from -0.91 and -1.10 (theory) to -1.49 and -0.72, with `3v` and `3a` near 0.9 where
 theory has 0.02. The formula then reads wrong pair amplitudes and gains nothing: 17.7(8.7) higher. It needs numbers that still mean what theory says: a state from theory and law, or one trained from there with a few smooth changes. For trained
-states use `motion.py modes ... all=1`, which keeps their three-electron terms and only adds what they can't do.
+states use `motion.py modes ... all=1`, which keeps their three-electron terms and only adds what they can't do. Starting over at 14 electrons and rs 5 from theory, law and formula, with one step in smooth changes and
+two in all numbers, gives **-0.0799665(43)**, 35 µHa per electron below the old state (-0.079932(3)). It misses 0.27(10)% of the correlation energy, the old one 0.42(10)%.
 
 Free training finds the same thing. At 19 electrons with all spins alike and rs 5, 49 numbers `3r` that started from zero took the shape of the formula (correlation 0.98), and two damped steps with them and with
 the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with the new terms, trained in two half steps, gave -14.0(0.8).
