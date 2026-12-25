@@ -161,3 +161,13 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -162/25 | -1.49 |
 
 [Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance.
+
+
+## Actual honeycomb J1–J2 thermodynamic ground-energy intervals
+
+| Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
+|---|---:|---:|---:|---:|---|
+| J1J2/honeycomb_inf_0.25 | -0.4588 | -0.423022120 | [-1.8352,-1.69208848] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
+| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.413004791 | [-1.8092,-1.652019164] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
+
+Weighted hex-star operator gauge, exact 924-dimensional Sz0 decomposition, four PSD blocks; explicit periodic product of 18-spin three-hexagon blocks with exact rational coefficients, zero site magnetization and all 21 NN and 30 NNN internal bonds. Crossblock energies exactly zero. Full independent exact operator/tiling/energy replay and root all four endpoints; published extrapolated estimates lie within intervals, upper candidates are 3.38% and 2.94% higher, not new numerical bests. No phase inference. [Proof and independent audit](research/certified-honeycomb-j1j2-tdl).
