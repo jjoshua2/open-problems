@@ -1,6 +1,6 @@
 # Results
 
-Energies in the instance's own units. "Best energy" is the lowest upper value known to us, listed or ours; for the Holstein rings the listed value comes from a truncated matrix, so it is an upper bound too.
+Energies in the instance's own units. For the Holstein rings the listed value comes from a truncated matrix, so it is an upper bound too.
 
 ## Both sides proved
 
@@ -45,103 +45,315 @@ Holstein rings, one electron, total energy in units of the hopping. The gap is t
 | Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4808997573 | -5.4808903519 | -5.4808925 | 7.2e-06 |
 | Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.1170681750 | -6.1170635029 | -6.1170651 | 3.1e-06 |
 
-## Lower side proved: magnets
+<!-- everything below is written by table.py -->
 
-Energy per site, S.S units, couplings as in the instance. Chain floors come from `chains/` and the square cells of 64 to 196 sites with eight decimals from `squares/`; the older 16-site certificates in `magnets/` are weaker. QMBL's Pauli total is 4 N times this. The floors from `magnets/` and `chains/` also hold on the infinite lattice; those from `squares/` only on the cell they name. Square, kagome, shuriken and Shastry-Sutherland floors are exact arithmetic; chain floors are double precision with an allowance.
+## All floors proved here
 
-| instance | lower | best energy | gap | certificate |
+302 cells whose best registered floor comes from this folder (registry at commit `2080107cde` of `research-index`; 419 more cells have floors by others or by
+methods kept elsewhere). The gap is the distance from the floor to the best energy we know, listed or ours; that energy is an upper value from sampling or
+from a calculation, not proved here. `bounds.csv` has the same rows.
+
+| system | cells | smallest gap | middle | largest | folders |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Quantum dots | 7 | both sides proved, see above |  |  | `quantum-dot` |
+| Atoms | 8 | both sides proved, see above |  |  | `atoms-sto3g` |
+| Holstein rings | 18 | both sides proved, see above |  |  | `holstein` |
+| Heisenberg magnets | 31 | 1.1% | 1.5% | 11.3% | `entropy`, `open-squares` |
+| J1-J2 magnets | 90 | 0.031% | 2.0% | 10.8% | `chains`, `entropy`, `magnets`, `open-squares`, `square-range`, `squares` |
+| Shastry-Sutherland magnets | 9 | 2.0% | 2.1% | 4.2% | `entropy`, `magnets` |
+| Hubbard model | 131 | 1.8% | 18.8% | 30.0% | `fermions` |
+| Bose-Hubbard model | 8 | 0.48% | 2.6% | 4.5% | `bose-hubbard` |
+
+### Heisenberg magnets (S.S per site)
+
+| instance | floor | best energy | gap | proof |
 | --- | ---: | ---: | ---: | --- |
-| Heisenberg/kagome-10x10_300_P | -113229/250000 = -0.452916 | -0.435947 | 3.9% | k18_r7 |
-| Heisenberg/kagome-12x12_432_P | -113229/250000 = -0.452916 | -0.435813 | 3.9% | k18_r7 |
-| Heisenberg/kagome-14x14_588_P | -113229/250000 = -0.452916 | -0.435749 | 3.9% | k18_r7 |
-| Heisenberg/kagome-16x16_768_P | -113229/250000 = -0.452916 | -0.435210 | 4.1% | k18_r7 |
-| Heisenberg/kagome-18x18_972_P | -113229/250000 = -0.452916 | -0.432180 | 4.8% | k18_r7 |
-| Heisenberg/kagome-20x20_1200_P | -113229/250000 = -0.452916 | -0.428718 | 5.6% | k18_r7 |
-| Heisenberg/kagome-24x24_1728_P | -113229/250000 = -0.452916 | -0.428725 | 5.6% | k18_r7 |
-| Heisenberg/kagome-28x28_2352_P | -113229/250000 = -0.452916 | -0.428711 | 5.6% | k18_r7 |
-| Heisenberg/kagome-6x6_108_P | -113229/250000 = -0.452916 | -0.436788 | 3.7% | k18_r7 |
-| Heisenberg/kagome-8x8_192_P | -113229/250000 = -0.452916 | -0.436252 | 3.8% | k18_r7 |
-| Heisenberg/shuriken_216_P | -57313/125000 = -0.458504 | -0.439600 | 4.3% | s16_r18 |
-| Heisenberg/shuriken_384_P | -57313/125000 = -0.458504 | -0.438580 | 4.5% | s16_r18 |
-| Heisenberg/shuriken_96_P | -57313/125000 = -0.458504 | -0.439980 | 4.2% | s16_r18 |
-| J1J2/chain_100_P_0.1 | -0.426172894 | -0.425417 | 0.18% | chain j0.1 |
-| J1J2/chain_100_P_0.2 | -0.409128623 | -0.408573 | 0.14% | chain j0.2 |
-| J1J2/chain_100_P_0.3 | -0.393643116 | -0.393127 | 0.13% | chain j0.3 |
-| J1J2/chain_100_P_0.4 | -0.380898314 | -0.380388 | 0.13% | chain j0.4 |
-| J1J2/chain_100_P_0.6 | -0.380922678 | -0.380804 | 0.031% | chain j0.6 |
-| J1J2/square_100_P_0.1 | -0.63586240 | -0.631365 | 0.7% | square10_1-10 |
-| J1J2/square_100_P_0.2 | -0.59802711 | -0.592982 | 0.9% | square10_1-5 |
-| J1J2/square_100_P_0.3 | -0.56352330 | -0.556912 | 1.2% | square10_3-10 |
-| J1J2/square_100_P_0.4 | -0.53223553 | -0.524361 | 1.5% | square10_2-5 |
-| J1J2/square_100_P_0.44 | -0.52147710 | -0.512730 | 1.7% | square10_11-25 |
-| J1J2/square_100_P_0.45 | -0.51900776 | -0.510010 | 1.8% | square10_9-20 |
-| J1J2/square_100_P_0.46 | -0.51662123 | -0.507440 | 1.8% | square10_23-50 |
-| J1J2/square_100_P_0.48 | -0.51216263 | -0.502310 | 2.0% | square10_12-25 |
-| J1J2/square_100_P_0.5 | -0.50820160 | -0.497694 | 2.1% | square10_1-2 |
-| J1J2/square_100_P_0.55 | -0.50043598 | -0.486930 | 2.8% | square10_11-20 |
-| J1J2/square_100_P_0.6 | -0.49871562 | -0.478390 | 4.2% | square10_3-5 |
-| J1J2/square_100_P_0.65 | -0.51018052 | -0.494672 | 3.1% | square10_13-20 |
-| J1J2/square_100_P_0.7 | -0.53230434 | -0.519035 | 2.6% | square10_7-10 |
-| J1J2/square_100_P_0.8 | -0.58744463 | -0.574130 | 2.3% | square10_4-5 |
-| J1J2/square_100_P_0.9 | -0.64824948 | -0.634170 | 2.2% | square10_9-10 |
-| J1J2/square_100_P_1 | -0.71157021 | -0.696700 | 2.1% | square10_1-1 |
-| J1J2/square_100_P_1.2 | -0.84202849 | -0.825650 | 2.0% | square10_6-5 |
-| J1J2/square_100_P_1.5 | -1.04200221 | -1.023710 | 1.8% | square10_3-2 |
-| J1J2/square_144_P_0.44 | -0.52177593 | -0.512250 | 1.9% | square12_11-25 |
-| J1J2/square_144_P_0.45 | -0.51947564 | -0.509319 | 2.0% | line, J2 11/25 and 1/2 |
-| J1J2/square_144_P_0.46 | -0.51717535 | -0.506970 | 2.0% | line, J2 11/25 and 1/2 |
-| J1J2/square_144_P_0.48 | -0.51257477 | -0.501830 | 2.1% | line, J2 11/25 and 1/2 |
-| J1J2/square_144_P_0.5 | -0.50797419 | -0.496989 | 2.2% | square12_1-2 |
-| J1J2/square_144_P_0.52 | -0.50478815 | -0.491203 | 2.8% | line, J2 1/2 and 11/20 |
-| J1J2/square_144_P_0.55 | -0.50000907 | -0.486068 | 2.9% | square12_11-20 |
-| J1J2/square_144_P_0.6 | -0.49805990 | -0.477150 | 4.4% | square12_3-5 |
-| J1J2/square_196_P_0.4 | -551301/1000000 = -0.551301 | -0.522870 | 5.4% | j2-5_4x4_r5 |
-| J1J2/square_196_P_0.44 | -542353/1000000 = -0.542353 | -0.512000 | 5.9% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_196_P_0.45 | -135029/250000 = -0.540116 | -0.508990 | 6.1% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_196_P_0.46 | -537879/1000000 = -0.537879 | -0.506750 | 6.1% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_196_P_0.48 | -106681/200000 = -0.533405 | -0.501590 | 6.3% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_196_P_0.5 | -0.50885913 | -0.496740 | 2.4% | square14_1-2 |
-| J1J2/square_196_P_0.55 | -261989/500000 = -0.523978 | -0.485810 | 7.9% | j11-20_4x4_r5 |
-| J1J2/square_196_P_0.6 | -526311/1000000 = -0.526311 | -0.476780 | 10% | j3-5_4x4_r5 |
-| J1J2/square_256_P_0.44 | -542353/1000000 = -0.542353 | -0.511880 | 6% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_256_P_0.45 | -135029/250000 = -0.540116 | -0.508863 | 6.1% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_256_P_0.46 | -537879/1000000 = -0.537879 | -0.506620 | 6.2% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_256_P_0.48 | -106681/200000 = -0.533405 | -0.501470 | 6.4% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_256_P_0.5 | -528931/1000000 = -0.528931 | -0.496914 | 6.4% | j1-2_4x4_r5 |
-| J1J2/square_256_P_0.52 | -2634749/5000000 = -0.526950 | none listed |  | line between J2 = 1/2 and 11/20 |
-| J1J2/square_256_P_0.55 | -261989/500000 = -0.523978 | -0.485650 | 7.9% | j11-20_4x4_r5 |
-| J1J2/square_256_P_0.6 | -526311/1000000 = -0.526311 | -0.476560 | 10% | j3-5_4x4_r5 |
-| J1J2/square_324_P_0.4 | -551301/1000000 = -0.551301 | -0.522590 | 5.5% | j2-5_4x4_r5 |
-| J1J2/square_324_P_0.44 | -542353/1000000 = -0.542353 | -0.511790 | 6% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_324_P_0.45 | -135029/250000 = -0.540116 | -0.508740 | 6.2% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_324_P_0.46 | -537879/1000000 = -0.537879 | -0.506510 | 6.2% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_324_P_0.48 | -106681/200000 = -0.533405 | -0.501390 | 6.4% | line between J2 = 2/5 and 1/2 |
-| J1J2/square_324_P_0.5 | -528931/1000000 = -0.528931 | -0.496513 | 6.5% | j1-2_4x4_r5 |
-| J1J2/square_324_P_0.55 | -261989/500000 = -0.523978 | -0.485570 | 7.9% | j11-20_4x4_r5 |
-| J1J2/square_324_P_0.6 | -526311/1000000 = -0.526311 | -0.476520 | 10% | j3-5_4x4_r5 |
-| J1J2/square_400_P_0.5 | -528931/1000000 = -0.528931 | -0.496799 | 6.5% | j1-2_4x4_r5 |
-| J1J2/square_64_P_0.1 | -0.63680818 | -0.633093 | 0.6% | square8_1-10 |
-| J1J2/square_64_P_0.2 | -0.59880251 | -0.594508 | 0.7% | square8_1-5 |
-| J1J2/square_64_P_0.3 | -0.56361681 | -0.558295 | 1.0% | square8_3-10 |
-| J1J2/square_64_P_0.4 | -0.53266304 | -0.525653 | 1.3% | square8_2-5 |
-| J1J2/square_64_P_0.45 | -0.51955144 | -0.511331 | 1.6% | square8_9-20 |
-| J1J2/square_64_P_0.48 | -0.51275869 | -0.503485 | 1.8% | square8_12-25 |
-| J1J2/square_64_P_0.5 | -0.50884047 | -0.498963 | 2.0% | square8_1-2 |
-| J1J2/square_64_P_0.52 | -0.50525850 | -0.494370 | 2.2% | square8_13-25 |
-| J1J2/square_64_P_0.55 | -0.50123513 | -0.488820 | 2.5% | square8_11-20 |
-| J1J2/square_64_P_0.6 | -526311/1000000 = -0.526311 | -0.481606 | 9.3% | j3-5_4x4_r5 |
-| J1J2/square_64_P_0.65 | -0.51219746 | -0.498312 | 2.8% | square8_13-20 |
-| J1J2/square_64_P_0.7 | -0.53427563 | -0.522091 | 2.3% | square8_7-10 |
-| J1J2/square_64_P_0.8 | -0.58993710 | -0.577310 | 2.2% | square8_4-5 |
-| J1J2/square_64_P_0.9 | -0.65127141 | -0.637518 | 2.2% | square8_9-10 |
-| J1J2/square_64_P_1 | -0.71509667 | -0.700508 | 2.1% | square8_1-1 |
-| ShastrySutherland/square_100_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.449342 | 3.9% | ss8_4x4_00_r5 |
-| ShastrySutherland/square_144_P_J0.7_Jd1 | -81627/200000 = -0.408135 | -0.383594 | 6.4% | ss7_4x4_00_r5 |
-| ShastrySutherland/square_144_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.449078 | 3.9% | ss8_4x4_00_r5 |
-| ShastrySutherland/square_196_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.448929 | 4% | ss8_4x4_00_r5 |
-| ShastrySutherland/square_256_P_J0.7_Jd1 | -81627/200000 = -0.408135 | -0.386080 | 5.7% | ss7_4x4_00_r5 |
-| ShastrySutherland/square_256_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.448881 | 4% | ss8_4x4_00_r5 |
-| ShastrySutherland/square_324_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.448859 | 4% | ss8_4x4_00_r5 |
-| ShastrySutherland/square_64_P_J0.8_Jd1 | -233397/500000 = -0.466794 | -0.449829 | 3.8% | ss8_4x4_00_r5 |
+| Heisenberg/honeycomb-7x7_98_P | -0.55393600 | -0.545967 | 1.5% | ENT `honeycomb14b` |
+| Heisenberg/pyrochlore-2x2x2_128_P | -0.54294130 | -0.492643 | 10.2% | ENT `pyrochlore13` |
+| Heisenberg/pyrochlore-3x3x3_432_P | -0.54294130 | -0.488770 | 11.1% | ENT `pyrochlore13` |
+| Heisenberg/pyrochlore-4x4x4_1024_P | -0.54294130 | -0.488002 | 11.3% | ENT `pyrochlore13` |
+| Heisenberg/shuriken_96_P | -0.44937780 | -0.439982 | 2.1% | ENT `shuriken14` |
+| Heisenberg/shuriken_216_P | -0.44937780 | -0.439491 | 2.2% | ENT `shuriken14` |
+| Heisenberg/shuriken_384_P | -0.44937780 | -0.438990 | 2.4% | ENT `shuriken14` |
+| Heisenberg/square_36_O | -0.60869820 | none |  | RPC |
+| Heisenberg/square_64_O | -0.62567330 | none |  | RPC |
+| Heisenberg/square_100_O | -0.63579070 | none |  | RPC |
+| Heisenberg/square_144_O | -0.64250760 | none |  | RPC |
+| Heisenberg/square_196_O | -0.64729150 | none |  | RPC |
+| Heisenberg/square_256_O | -0.65087190 | none |  | RPC |
+| Heisenberg/square_324_O | -0.65365220 | none |  | RPC |
+| Heisenberg/square_400_O | -0.65587360 | none |  | RPC |
+| Heisenberg/square_484_O | -0.65768930 | none |  | RPC |
+| Heisenberg/square_576_O | -0.65920110 | none |  | RPC |
+| Heisenberg/square_676_O | -0.66047930 | none |  | RPC |
+| Heisenberg/square_784_O | -0.66157440 | none |  | RPC |
+| Heisenberg/square_900_O | -0.66252290 | -0.655241 | 1.1% | RPC |
+| Heisenberg/square_1024_O | -0.66335240 | none |  | RPC |
+| Heisenberg/square_1296_O | -0.66473430 | -0.657523 | 1.1% | RPC |
+| Heisenberg/square_1600_O | -0.66583900 | -0.658657 | 1.1% | RPC |
+| Heisenberg/square_1936_O | -0.66674250 | -0.659565 | 1.1% | RPC |
+| Heisenberg/square_2116_O | -0.66713510 | -0.659941 | 1.1% | RPC |
+| Heisenberg/square_2304_O | -0.66749500 | none |  | RPC |
+| Heisenberg/square_2500_O | -0.66782600 | -0.660649 | 1.1% | RPC |
+| Heisenberg/square_2704_O | -0.66813150 | -0.660967 | 1.1% | RPC |
+| Heisenberg/square_4096_O | -0.66956300 | none |  | RPC |
+| Heisenberg/square_9216_O | -0.67162880 | none |  | RPC |
+| Heisenberg/square_16384_O | -0.67266080 | none |  | RPC |
 
-Rows: 15 meeting, 18 Holstein, 92 magnets.
+### J1-J2 magnets (S.S per site)
+
+| instance | floor | best energy | gap | proof |
+| --- | ---: | ---: | ---: | --- |
+| J1J2/chain_100_P_0.1 | -0.42617290 | -0.425417 | 0.18% | CG |
+| J1J2/chain_100_P_0.2 | -0.40912863 | -0.408573 | 0.14% | CG |
+| J1J2/chain_100_P_0.3 | -0.39364312 | -0.393127 | 0.13% | CG |
+| J1J2/chain_100_P_0.4 | -0.38089832 | -0.380388 | 0.13% | CG |
+| J1J2/chain_100_P_0.6 | -0.38092268 | -0.380804 | 0.031% | CG |
+| J1J2/honeycomb-7x7_98_P_0.2 | -0.45966260 | -0.453800 | 1.3% | ENT `honeycomb14_J2` |
+| J1J2/rectangular-8x16_128_PO_0.5 | -0.50534020 | -0.495544 | 2.0% | RPC |
+| J1J2/square_64_O_0.2 | -0.56545100 | -0.559387 | 1.1% | RPC |
+| J1J2/square_64_O_0.5 | -0.49168760 | -0.483837 | 1.6% | RPC |
+| J1J2/square_64_O_0.8 | -0.52764320 | -0.505461 | 4.4% | SOS-O |
+| J1J2/square_64_P_0.1 | -0.63680818 | -0.633093 | 0.59% | SOS `square8_1-10` |
+| J1J2/square_64_P_0.2 | -0.59880251 | -0.594508 | 0.72% | SOS `square8_1-5` |
+| J1J2/square_64_P_0.3 | -0.56361681 | -0.558295 | 1.0% | SOS `square8_3-10` |
+| J1J2/square_64_P_0.4 | -0.53266304 | -0.525653 | 1.3% | SOS `square8_2-5` |
+| J1J2/square_64_P_0.5 | -0.50884047 | -0.498963 | 2.0% | SOS `square8_1-2` |
+| J1J2/square_64_P_0.6 | -0.52631100 | -0.481606 | 9.3% | MAG `j3-5_4x4_r5` |
+| J1J2/square_64_P_0.7 | -0.53427563 | -0.522091 | 2.3% | SOS `square8_7-10` |
+| J1J2/square_64_P_0.8 | -0.58993710 | -0.577310 | 2.2% | SOS `square8_4-5` |
+| J1J2/square_64_P_0.9 | -0.65127141 | -0.637518 | 2.2% | SOS `square8_9-10` |
+| J1J2/square_64_P_0.45 | -0.51955144 | -0.511331 | 1.6% | SOS `square8_9-20` |
+| J1J2/square_64_P_0.48 | -0.51275869 | -0.503485 | 1.8% | SOS `square8_12-25` |
+| J1J2/square_64_P_0.52 | -0.50525850 | -0.494370 | 2.2% | SOS `square8_13-25` |
+| J1J2/square_64_P_0.55 | -0.50123513 | -0.488820 | 2.5% | SOS `square8_11-20` |
+| J1J2/square_64_P_0.65 | -0.51219746 | -0.498312 | 2.8% | SOS `square8_13-20` |
+| J1J2/square_64_P_1 | -0.71509667 | -0.700508 | 2.1% | SOS `square8_1-1` |
+| J1J2/square_100_O_0.2 | -0.57223870 | -0.565353 | 1.2% | RPC |
+| J1J2/square_100_O_0.3 | -0.54402410 | -0.536188 | 1.5% | RPC |
+| J1J2/square_100_O_0.4 | -0.51713370 | -0.509450 | 1.5% | RPC |
+| J1J2/square_100_O_0.5 | -0.49544920 | -0.486178 | 1.9% | RPC |
+| J1J2/square_100_O_0.6 | -0.49806010 | -0.467855 | 6.5% | SOS-O line in J2 |
+| J1J2/square_100_O_0.7 | -0.50067110 | -0.475003 | 5.4% | SOS-O |
+| J1J2/square_100_O_0.8 | -0.54344630 | -0.517837 | 4.9% | SOS-O |
+| J1J2/square_100_P_0.1 | -0.63586240 | -0.631365 | 0.71% | SOS `square10_1-10` |
+| J1J2/square_100_P_0.2 | -0.59802711 | -0.592982 | 0.85% | SOS `square10_1-5` |
+| J1J2/square_100_P_0.3 | -0.56352330 | -0.556912 | 1.2% | SOS `square10_3-10` |
+| J1J2/square_100_P_0.4 | -0.53223553 | -0.524361 | 1.5% | SOS `square10_2-5` |
+| J1J2/square_100_P_0.5 | -0.50820160 | -0.497694 | 2.1% | SOS `square10_1-2` |
+| J1J2/square_100_P_0.6 | -0.49871562 | -0.478390 | 4.2% | SOS `square10_3-5` |
+| J1J2/square_100_P_0.7 | -0.53230434 | -0.519035 | 2.6% | SOS `square10_7-10` |
+| J1J2/square_100_P_0.8 | -0.58744463 | -0.574130 | 2.3% | SOS `square10_4-5` |
+| J1J2/square_100_P_0.9 | -0.64824948 | -0.634170 | 2.2% | SOS `square10_9-10` |
+| J1J2/square_100_P_0.44 | -0.52147710 | -0.512730 | 1.7% | SOS `square10_11-25` |
+| J1J2/square_100_P_0.45 | -0.51900776 | -0.510010 | 1.8% | SOS `square10_9-20` |
+| J1J2/square_100_P_0.46 | -0.51662123 | -0.507440 | 1.8% | SOS `square10_23-50` |
+| J1J2/square_100_P_0.48 | -0.51216263 | -0.502310 | 2.0% | SOS `square10_12-25` |
+| J1J2/square_100_P_0.55 | -0.50043598 | -0.486930 | 2.8% | SOS `square10_11-20` |
+| J1J2/square_100_P_0.65 | -0.51018052 | -0.494672 | 3.1% | SOS `square10_13-20` |
+| J1J2/square_100_P_1 | -0.71157021 | -0.696700 | 2.1% | SOS `square10_1-1` |
+| J1J2/square_100_P_1.2 | -0.84202849 | -0.825650 | 2.0% | SOS `square10_6-5` |
+| J1J2/square_100_P_1.5 | -1.04200221 | -1.023710 | 1.8% | SOS `square10_3-2` |
+| J1J2/square_144_O_0.2 | -0.57668820 | -0.568615 | 1.4% | RPC |
+| J1J2/square_144_O_0.3 | -0.54751750 | -0.538843 | 1.6% | RPC |
+| J1J2/square_144_O_0.4 | -0.51989180 | -0.511092 | 1.7% | RPC |
+| J1J2/square_144_O_0.5 | -0.49781680 | -0.486715 | 2.3% | RPC |
+| J1J2/square_144_O_0.6 | -0.50538900 | -0.467958 | 8.0% | SOS-O line in J2 |
+| J1J2/square_144_O_0.7 | -0.51296120 | -0.479893 | 6.9% | SOS-O |
+| J1J2/square_144_O_0.8 | -0.58053660 | -0.523733 | 10.8% | SOS-O at J2 = 0.7 plus diagonal bonds |
+| J1J2/square_144_P_0.5 | -0.50797419 | -0.496989 | 2.2% | SOS `square12_1-2` |
+| J1J2/square_144_P_0.6 | -0.49805990 | -0.477150 | 4.4% | SOS `square12_3-5` |
+| J1J2/square_144_P_0.44 | -0.52147710 | -0.512250 | 1.8% | RPC, smaller periodic square |
+| J1J2/square_144_P_0.45 | -0.51900780 | -0.509560 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_144_P_0.46 | -0.51662130 | -0.506970 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_144_P_0.48 | -0.51216270 | -0.501830 | 2.1% | RPC, smaller periodic square |
+| J1J2/square_144_P_0.52 | -0.50478815 | -0.492398 | 2.5% | SOS-line, J2 1/2 and 11/20 |
+| J1J2/square_144_P_0.55 | -0.50000907 | -0.486410 | 2.8% | SOS `square12_11-20` |
+| J1J2/square_196_P_0.4 | -0.53223560 | -0.523180 | 1.7% | RPC, smaller periodic square |
+| J1J2/square_196_P_0.5 | -0.50797420 | -0.496740 | 2.3% | RPC, smaller periodic square |
+| J1J2/square_196_P_0.6 | -0.50915750 | -0.476780 | 6.8% | SOS-R `J2_3-5` |
+| J1J2/square_196_P_0.44 | -0.52147710 | -0.512000 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_196_P_0.45 | -0.51900780 | -0.509300 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_196_P_0.46 | -0.51662130 | -0.506750 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_196_P_0.48 | -0.51216270 | -0.501590 | 2.1% | RPC, smaller periodic square |
+| J1J2/square_196_P_0.55 | -0.50395040 | -0.486050 | 3.7% | SOS-R `J2_11-20` |
+| J1J2/square_256_P_0.5 | -0.50797420 | -0.496914 | 2.2% | RPC, smaller periodic square |
+| J1J2/square_256_P_0.6 | -0.50915750 | -0.476560 | 6.8% | SOS-R `J2_3-5` |
+| J1J2/square_256_P_0.44 | -0.52147710 | -0.511880 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_256_P_0.45 | -0.51900780 | -0.509230 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_256_P_0.46 | -0.51662130 | -0.506620 | 2.0% | RPC, smaller periodic square |
+| J1J2/square_256_P_0.48 | -0.51216270 | -0.501470 | 2.1% | RPC, smaller periodic square |
+| J1J2/square_256_P_0.52 | -0.50765050 | -0.492230 | 3.1% | SOS-R line, J2 1/2 and 11/20 |
+| J1J2/square_256_P_0.55 | -0.50395040 | -0.486020 | 3.7% | SOS-R `J2_11-20` |
+| J1J2/square_324_P_0.4 | -0.53223560 | -0.522900 | 1.8% | RPC, smaller periodic square |
+| J1J2/square_324_P_0.5 | -0.50797420 | -0.496590 | 2.3% | RPC, smaller periodic square |
+| J1J2/square_324_P_0.6 | -0.50915750 | -0.476520 | 6.8% | SOS-R `J2_3-5` |
+| J1J2/square_324_P_0.44 | -0.52147710 | -0.511790 | 1.9% | RPC, smaller periodic square |
+| J1J2/square_324_P_0.45 | -0.51900780 | -0.509060 | 2.0% | RPC, smaller periodic square |
+| J1J2/square_324_P_0.46 | -0.51662130 | -0.506510 | 2.0% | RPC, smaller periodic square |
+| J1J2/square_324_P_0.48 | -0.51216270 | -0.501390 | 2.1% | RPC, smaller periodic square |
+| J1J2/square_324_P_0.55 | -0.50395040 | -0.485890 | 3.7% | SOS-R `J2_11-20` |
+| J1J2/square_400_P_0.5 | -0.50797420 | -0.496799 | 2.2% | RPC, smaller periodic square |
+
+### Shastry-Sutherland magnets (S.S per site)
+
+| instance | floor | best energy | gap | proof |
+| --- | ---: | ---: | ---: | --- |
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -0.46679400 | -0.449829 | 3.8% | MAG `ss8_4x4_00_r5` |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -0.45847770 | -0.449342 | 2.0% | ENT `shastry8_15` |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -0.39956580 | -0.383594 | 4.2% | ENT `shastry7_15` |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -0.45847770 | -0.449078 | 2.1% | ENT `shastry8_15` |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -0.45847770 | -0.448929 | 2.1% | ENT `shastry8_15` |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -0.39956580 | -0.386080 | 3.5% | ENT `shastry7_15` |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -0.45847770 | -0.448881 | 2.1% | ENT `shastry8_15` |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -0.45847770 | -0.448859 | 2.1% | ENT `shastry8_15` |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -0.45847770 | -0.442928 | 3.5% | ENT `shastry8_15`, open cell |
+
+### Hubbard model (t per site)
+
+| instance | floor | best energy | gap | proof |
+| --- | ---: | ---: | ---: | --- |
+| Hubbard/rectangular-4x8_32_P_14_8 | -0.90829300 | -0.768337 | 18.2% | FSOS `box4_U8_n0875` |
+| Hubbard/rectangular-4x12_48_P_21_8 | -0.90829300 | -0.766200 | 18.5% | FSOS `box4_U8_n0875` |
+| Hubbard/rectangular-4x16_64_P_28_8 | -0.90829300 | -0.766455 | 18.5% | FSOS `box4_U8_n0875` |
+| Hubbard/rectangular-4x24_96_P_40_4 | -1.29670700 | -1.083196 | 19.7% | FSOS `box4_U8_n0875` + `free` |
+| Hubbard/rectangular-6x16_96_P_42_8 | -0.89057700 | -0.759349 | 17.3% | FSOS `U8_n0875` |
+| Hubbard/rectangular-6x32_192_P_84_8 | -0.89057700 | -0.758635 | 17.4% | FSOS `U8_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.78494800 | -0.630167 | 24.6% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.79860800 | -0.630562 | 26.7% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.81226800 | -0.633551 | 28.2% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.82592700 | -0.638865 | 29.3% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -0.83958700 | -0.645734 | 30.0% | FSOS `U12_tm05_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.81909800 | -0.635717 | 28.8% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.83275700 | -0.641912 | 29.7% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_120_8 | -0.96684900 | -0.829884 | 16.5% | FSOS `U8_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_8 | -0.89057700 | -0.758245 | 17.5% | FSOS `U8_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12 | -0.77128800 | -0.634464 | 21.6% | FSOS `U12_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.78494800 | -0.626553 | 25.3% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.79860800 | -0.627429 | 27.3% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.81226800 | -0.630879 | 28.8% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.82592700 | -0.638100 | 29.4% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -0.83958700 | -0.646656 | 29.8% | FSOS `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.81909800 | -0.634579 | 29.1% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.83275700 | -0.642604 | 29.6% | FSOS `U12_n0875` + `U12_tm05_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.78842500 | -0.646221 | 22.0% | FSOS `U12_n0875` + `U12_tp025_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.80556100 | -0.662622 | 21.6% | FSOS `U12_n0875` + `U12_tp025_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.77985700 | -0.639967 | 21.9% | FSOS `U12_n0875` + `U12_tp025_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.79699300 | -0.652986 | 22.1% | FSOS `U12_n0875` + `U12_tp025_n0875` |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.81413000 | -0.673400 | 20.9% | FSOS `U12_tp025_n0875` |
+| Hubbard/rectangular-6x48_288_P_132_8 | -0.81430400 | -0.682908 | 19.2% | FSOS `U8_n0875` |
+| Hubbard/rectangular-6x64_384_P_168_8 | -0.89057700 | -0.754192 | 18.1% | FSOS `U8_n0875` |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.88477200 | -0.742700 | 19.1% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.88477200 | -0.745600 | 18.7% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.89057700 | -0.759058 | 17.3% | FSOS `U8_n0875` |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.88477200 | -0.743581 | 19.0% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.88477200 | -0.742100 | 19.2% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.88477200 | -0.743300 | 19.0% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.89057700 | -0.757417 | 17.6% | FSOS `U8_n0875` |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.88477200 | -0.743220 | 19.0% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.89057700 | -0.757675 | 17.5% | FSOS `U8_n0875` |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.88477200 | -0.742000 | 19.2% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.81430400 | -0.681048 | 19.6% | FSOS `U8_n0875` |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.88477200 | -0.743400 | 19.0% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.89057700 | -0.757670 | 17.5% | FSOS `U8_n0875` |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.88477200 | -0.744000 | 18.9% | FSOS `U8_tm02_n0875` |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.89057700 | -0.758299 | 17.4% | FSOS `U8_n0875` |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.89057700 | -0.754273 | 18.1% | FSOS `U8_n0875` |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.88477200 | -0.739288 | 19.7% | FSOS `U8_tm02_n0875` |
+| Hubbard/square_16_PA_8_2 | -1.43073500 | none |  | FSOS `box4_U8_n1` + `free` |
+| Hubbard/square_16_PA_8_4 | -1.15436300 | none |  | FSOS `box4_U8_n1` + `free` |
+| Hubbard/square_16_PA_8_6 | -0.87799200 | none |  | FSOS `box4_U8_n1` + `free` |
+| Hubbard/square_16_PA_8_8 | -0.60162000 | none |  | FSOS `box4_U8_n1` |
+| Hubbard/square_16_P_5_8 | -1.36986800 | none |  | FSOS `box4_U8_n0875` |
+| Hubbard/square_16_P_8_6 | -0.82621500 | none |  | FSOS `box4_U8_n1` + `free` |
+| Hubbard/square_16_P_8_8 | -0.60162000 | none |  | FSOS `box4_U8_n1` |
+| Hubbard/square_36_PA_18_2 | -1.28790300 | none |  | FSOS `U2_n1` |
+| Hubbard/square_36_PA_18_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_36_PA_18_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_36_PA_18_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_64_PA_32_2 | -1.28790300 | none |  | FSOS `U2_n1` |
+| Hubbard/square_64_PA_32_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_64_PA_32_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_64_PA_32_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_64_P_14_4 | -1.19952500 | -1.071478 | 12.0% | FSOS `free` |
+| Hubbard/square_64_P_22_4 | -1.36977500 | -1.185136 | 15.6% | FSOS `U4_n0875` |
+| Hubbard/square_64_P_25_4 | -1.26526400 | -1.131100 | 11.9% | FSOS `U4_n0875` |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -0.88477200 | -0.750580 | 17.9% | FSOS `U8_tm02_n0875` |
+| Hubbard/square_100_PA_50_2 | -1.28790300 | none |  | FSOS `U2_n1` |
+| Hubbard/square_100_PA_50_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_100_PA_50_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_100_PA_50_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_144_PA_72_2 | -1.28790300 | none |  | FSOS `U2_n1` |
+| Hubbard/square_144_PA_72_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_144_PA_72_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_144_PA_72_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_144_P_58_4 | -1.23816900 | -1.107648 | 11.8% | FSOS `U4_n0875` |
+| Hubbard/square_144_P_60_2 | -1.40330800 | -1.296682 | 8.2% | FSOS `U4_n0875` + `free` |
+| Hubbard/square_144_P_60_4 | -1.20720300 | -1.077833 | 12.0% | FSOS `U4_n0875` |
+| Hubbard/square_144_P_60_6 | -1.08702600 | -0.929155 | 17.0% | FSOS `U4_n0875` + `U8_n0875` |
+| Hubbard/square_144_P_60_10 | -0.91471000 | -0.765174 | 19.5% | FSOS `U12_n0875` + `U8_n0875` |
+| Hubbard/square_144_P_60_15 | -0.86257200 | -0.668632 | 29.0% | FSOS `U12_n0875` |
+| Hubbard/square_144_P_63_-2 | -2.15944400 | none |  | FSOS `particle-hole U4_n1` + `free` |
+| Hubbard/square_144_P_63_-8 | -4.08680200 | -4.015900 | 1.8% | FSOS `particle-hole U8_n1` |
+| Hubbard/square_144_P_63_8 | -0.89057700 | -0.757472 | 17.6% | FSOS `U8_n0875` |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.88477200 | -0.744250 | 18.9% | FSOS `U8_tm02_n0875` |
+| Hubbard/square_144_P_72_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_144_P_72_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_196_PA_98_2 | -1.29685700 | none |  | FSOS `U4_n1` + `free` |
+| Hubbard/square_196_PA_98_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_196_PA_98_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_196_PA_98_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_196_P_98_2 | -1.28678200 | none |  | FSOS `U4_n1` + `free` |
+| Hubbard/square_196_P_98_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_196_P_98_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_196_P_98_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_256_PA_107_8 | -0.96208200 | -0.823329 | 16.9% | FSOS `U8_n0875` |
+| Hubbard/square_256_PA_128_2 | -1.28790300 | none |  | FSOS `U2_n1` |
+| Hubbard/square_256_PA_128_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_256_PA_128_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_256_PA_128_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_256_P_106_8 | -0.97638300 | -0.837877 | 16.5% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_108_8 | -0.94778100 | -0.811984 | 16.7% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_109_8 | -0.93348000 | -0.798962 | 16.8% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_110_8 | -0.91917900 | -0.785301 | 17.0% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_111_8 | -0.90487800 | -0.771957 | 17.2% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_112_-4 | -2.71575400 | none |  | FSOS `particle-hole U4_n1` |
+| Hubbard/square_256_P_112_-8 | -4.08680200 | none |  | FSOS `particle-hole U8_n1` |
+| Hubbard/square_256_P_112_4 | -1.16075400 | -1.029162 | 12.8% | FSOS `U4_n0875` |
+| Hubbard/square_256_P_112_6 | -1.02566500 | -0.865923 | 18.4% | FSOS `U4_n0875` + `U8_n0875` |
+| Hubbard/square_256_P_112_8 | -0.89057700 | -0.760115 | 17.2% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.88767400 | -0.744006 | 19.3% | FSOS `U8_n0875` + `U8_tm02_n0875` |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.88477200 | -0.746600 | 18.5% | FSOS `U8_tm02_n0875` |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -0.95192500 | -0.743157 | 28.1% | FSOS `U12_tm05_n0875` + `U8_tm02_n0875` + `free` |
+| Hubbard/square_256_P_113_8 | -0.87627600 | -0.744552 | 17.7% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_114_4 | -1.14333600 | -1.008494 | 13.4% | FSOS `U4_n0875` |
+| Hubbard/square_256_P_114_6 | -1.00265500 | -0.840579 | 19.3% | FSOS `U4_n0875` + `U8_n0875` |
+| Hubbard/square_256_P_114_8 | -0.86197400 | -0.730384 | 18.0% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_115_8 | -0.84767300 | -0.715837 | 18.4% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_116_8 | -0.83337200 | -0.701353 | 18.8% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_117_8 | -0.81907100 | -0.686780 | 19.3% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_118_8 | -0.80477000 | -0.672148 | 19.7% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_120_8 | -0.77616800 | -0.640529 | 21.2% | FSOS `U8_n0875` |
+| Hubbard/square_256_P_128_-4 | -2.96575400 | none |  | FSOS `particle-hole U4_n1` |
+| Hubbard/square_256_P_128_-8 | -4.58680200 | none |  | FSOS `particle-hole U8_n1` |
+| Hubbard/square_256_P_128_2 | -1.28831900 | none |  | FSOS `U4_n1` + `free` |
+| Hubbard/square_256_P_128_4 | -0.96575400 | none |  | FSOS `U4_n1` |
+| Hubbard/square_256_P_128_6 | -0.73423700 | none |  | FSOS `U6_n1` |
+| Hubbard/square_256_P_128_8 | -0.58680200 | none |  | FSOS `U8_n1` |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.88477200 | -0.743820 | 18.9% | FSOS `U8_tm02_n0875` |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.88477200 | -0.745850 | 18.6% | FSOS `U8_tm02_n0875` |
+| Hubbard/square_1024_P_448_8 | -0.89057700 | -0.758727 | 17.4% | FSOS `U8_n0875` |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.88477200 | -0.747600 | 18.3% | FSOS `U8_tm02_n0875` |
+
+### Bose-Hubbard model (J per site)
+
+| instance | floor | best energy | gap | proof |
+| --- | ---: | ---: | ---: | --- |
+| BoseHubbard/square_64_P_b64_U8.5 | -1.56210800 | -1.544668 | 1.1% | BSOS `L8_U8.5` |
+| BoseHubbard/square_64_P_b64_U16.8 | -0.55921700 | -0.547830 | 2.1% | BSOS `L8_U16.8` |
+| BoseHubbard/square_64_P_b64_U17 | -0.54831900 | -0.538040 | 1.9% | BSOS `L8_U17` |
+| BoseHubbard/square_100_P_b100_U16 | -0.60717800 | -0.589720 | 3.0% | BSOS `L10_U16` |
+| BoseHubbard/square_100_P_b100_U20 | -0.43538300 | -0.433290 | 0.48% | BSOS `L10_U20` |
+| BoseHubbard/square_144_P_b144_U16.8 | -0.55723700 | -0.543200 | 2.6% | BSOS `L12_U16.8` |
+| BoseHubbard/square_256_P_b256_U16.8 | -0.56602600 | -0.541910 | 4.5% | BSOS `L16_U16.8` |
+| BoseHubbard/square_400_P_b400_U16.8 | -0.56317400 | -0.541820 | 3.9% | BSOS `L20_U16.8` |

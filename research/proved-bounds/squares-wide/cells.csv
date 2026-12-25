@@ -21,11 +21,11 @@ J1J2/square_100_P_0.3,-0.56259276,"squares-wide/square8_3-10, smaller square 8x8
 J1J2/square_100_P_0.4,-0.53096666,squares-wide/square10_2-5
 J1J2/square_100_P_0.44,-0.51998110,line in J2 from squares-wide/square10_2-5 to squares-wide/square10_9-20
 J1J2/square_100_P_0.45,-0.51723470,squares-wide/square10_9-20
-J1J2/square_100_P_0.46,-0.51496864,line in J2 from squares-wide/square10_9-20 to squares-wide/square10_1-2
-J1J2/square_100_P_0.48,-0.51043652,line in J2 from squares-wide/square10_9-20 to squares-wide/square10_1-2
-J1J2/square_100_P_0.5,-0.50590439,squares-wide/square10_1-2
-J1J2/square_100_P_0.55,-0.50043598,squares/square10_11-20
-J1J2/square_100_P_0.6,-0.49696496,squares-wide/square10_3-5
+J1J2/square_100_P_0.46,-0.51496869,line in J2 from squares-wide/square10_9-20 to squares-wide/square10_1-2
+J1J2/square_100_P_0.48,-0.51043665,line in J2 from squares-wide/square10_9-20 to squares-wide/square10_1-2
+J1J2/square_100_P_0.5,-0.50590461,squares-wide/square10_1-2
+J1J2/square_100_P_0.55,-0.49846736,squares-wide/square10_11-20
+J1J2/square_100_P_0.6,-0.49698546,squares-wide/square10_3-5
 J1J2/square_100_P_0.65,-0.51018052,squares/square10_13-20
 J1J2/square_100_P_0.7,-0.53230434,squares/square10_7-10
 J1J2/square_100_P_0.8,-0.58744463,squares/square10_4-5
@@ -36,38 +36,38 @@ J1J2/square_100_P_1.5,-1.04200221,squares/square10_3-2
 Heisenberg/square_144_P,-0.67608486,"squares-wide/square10_0-1, smaller square 10x10"
 J1J2/square_144_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
 J1J2/square_144_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
-J1J2/square_144_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_144_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_144_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_144_P_0.52,-0.50354627,"line in J2 from squares-wide/square10_1-2, smaller square 10x10 to squares/square12_11-20"
+J1J2/square_144_P_0.46,-0.51496869,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_144_P_0.48,-0.51043665,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_144_P_0.5,-0.50590461,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_144_P_0.52,-0.50354640,"line in J2 from squares-wide/square10_1-2, smaller square 10x10 to squares/square12_11-20"
 J1J2/square_144_P_0.55,-0.50000907,squares/square12_11-20
 J1J2/square_144_P_0.6,-0.49805990,squares/square12_3-5
 Heisenberg/square_196_P,-0.67608486,"squares-wide/square10_0-1, smaller square 10x10"
 J1J2/square_196_P_0.4,-0.53096666,"squares-wide/square10_2-5, smaller square 10x10"
 J1J2/square_196_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
 J1J2/square_196_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
-J1J2/square_196_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_196_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_196_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_196_P_0.46,-0.51496869,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_196_P_0.48,-0.51043665,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_196_P_0.5,-0.50590461,"squares-wide/square10_1-2, smaller square 10x10"
 J1J2/square_196_P_0.55,-0.50395040,square-range/J2_11-20
 J1J2/square_196_P_0.6,-0.50915750,square-range/J2_3-5
 J1J2/square_256_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
 J1J2/square_256_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
-J1J2/square_256_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_256_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_256_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_256_P_0.52,-0.50512280,"line in J2 from squares-wide/square10_1-2, smaller square 10x10 to square-range/J2_11-20"
+J1J2/square_256_P_0.46,-0.51496869,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_256_P_0.48,-0.51043665,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_256_P_0.5,-0.50590461,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_256_P_0.52,-0.50512293,"line in J2 from squares-wide/square10_1-2, smaller square 10x10 to square-range/J2_11-20"
 J1J2/square_256_P_0.55,-0.50395040,square-range/J2_11-20
 J1J2/square_256_P_0.6,-0.50915750,square-range/J2_3-5
 J1J2/square_324_P_0.4,-0.53096666,"squares-wide/square10_2-5, smaller square 10x10"
 J1J2/square_324_P_0.44,-0.51998110,"line in J2 from squares-wide/square10_2-5, smaller square 10x10 to squares-wide/square10_9-20, smaller square 10x10"
 J1J2/square_324_P_0.45,-0.51723470,"squares-wide/square10_9-20, smaller square 10x10"
-J1J2/square_324_P_0.46,-0.51496864,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_324_P_0.48,-0.51043652,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
-J1J2/square_324_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_324_P_0.46,-0.51496869,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_324_P_0.48,-0.51043665,"line in J2 from squares-wide/square10_9-20, smaller square 10x10 to squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_324_P_0.5,-0.50590461,"squares-wide/square10_1-2, smaller square 10x10"
 J1J2/square_324_P_0.55,-0.50395040,square-range/J2_11-20
 J1J2/square_324_P_0.6,-0.50915750,square-range/J2_3-5
-J1J2/square_400_P_0.5,-0.50590439,"squares-wide/square10_1-2, smaller square 10x10"
+J1J2/square_400_P_0.5,-0.50590461,"squares-wide/square10_1-2, smaller square 10x10"
 Heisenberg/square_36_O,-0.6086982,columns
 Heisenberg/square_64_O,-0.6256733,columns
 Heisenberg/square_100_O,-0.6357907,columns
@@ -93,7 +93,7 @@ Heisenberg/square_4096_O,-0.6695630,columns
 Heisenberg/square_9216_O,-0.6716288,columns
 Heisenberg/square_16384_O,-0.6726608,columns
 J1J2/square_64_O_0.2,-0.5654363,columns
-J1J2/square_64_O_0.5,-0.4911701,columns
+J1J2/square_64_O_0.5,-0.4911702,columns
 J1J2/square_64_O_0.8,-0.5276432,sums of squares
 J1J2/square_100_O_0.2,-0.5722176,columns
 J1J2/square_100_O_0.3,-0.5436891,columns
@@ -105,7 +105,7 @@ J1J2/square_100_O_0.8,-0.5434463,sums of squares
 J1J2/square_144_O_0.2,-0.5766622,columns
 J1J2/square_144_O_0.3,-0.5471040,columns
 J1J2/square_144_O_0.4,-0.5193279,columns
-J1J2/square_144_O_0.5,-0.4968969,columns
+J1J2/square_144_O_0.5,-0.4968970,columns
 J1J2/square_144_O_0.6,-0.5049291,line in J2
 J1J2/square_144_O_0.7,-0.5129612,sums of squares
 J1J2/square_144_O_0.8,-0.5805366,smaller J2 plus diagonal bonds

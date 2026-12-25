@@ -1,126 +1,303 @@
-instance_id,lower_bound,unit,proof
-QDot2D/harmonic_2_O_1_1_w0.01,0.07383504077636,Ha total,quantum-dot
-QDot2D/harmonic_2_O_1_1_w0.015625,0.10340669931985,Ha total,quantum-dot
-QDot2D/harmonic_2_O_1_1_w0.0277778,0.16067308349288,Ha total,quantum-dot
-QDot2D/harmonic_2_O_1_1_w0.1,0.44079188801407,Ha total,quantum-dot
-QDot2D/harmonic_2_O_1_1_w0.166667,0.66666666666666,Ha total,quantum-dot
-QDot2D/harmonic_2_O_1_1_w0.25,0.93014057982889,Ha total,quantum-dot
-QDot2D/harmonic_2_O_1_1_w0.28,1.02164401360051,Ha total,quantum-dot
-Atom/Be_q0_s0_sto3g,-14.40365510806967,Ha total,atoms-sto3g
-Atom/B_q0_s1_sto3g,-24.18926491710237,Ha total,atoms-sto3g
-Atom/C_q0_s2_sto3g,-37.21873355063845,Ha total,atoms-sto3g
-Atom/C_q1_s1_sto3g,-36.91165385874331,Ha total,atoms-sto3g
-Atom/N_q0_s3_sto3g,-53.71901016259595,Ha total,atoms-sto3g
-Atom/O_q0_s2_sto3g,-73.80415023325788,Ha total,atoms-sto3g
-Atom/F_q0_s1_sto3g,-97.98650495873794,Ha total,atoms-sto3g
-Atom/Ne_q0_s0_sto3g,-126.6045249968068,Ha total,atoms-sto3g
-Holstein/chain_4_P_f1_w0.5_g0.707107,-2.3921588152,t total,holstein
-Holstein/chain_4_P_f1_w0.5_g1,-2.8343490236,t total,holstein
-Holstein/chain_4_P_f1_w0.5_g1.09545,-3.0431017534,t total,holstein
-Holstein/chain_6_P_f1_w1_g1,-2.4714776643,t total,holstein
-Holstein/chain_6_P_f1_w1_g1.41421,-3.0007562311,t total,holstein
-Holstein/chain_16_P_f1_w1_g1,-2.4696847781,t total,holstein
-Holstein/chain_32_P_f1_w1_g1,-2.4696847745,t total,holstein
-Holstein/chain_16_P_f1_w1_g1.41421,-2.9988287616,t total,holstein
-Holstein/chain_32_P_f1_w1_g1.41421,-2.9988321803,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g0.574456,-2.2294695215,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g0.812404,-2.4833384218,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g0.994987,-2.7772746528,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.14891,-3.1518020995,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.28452,-3.6542661498,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.40712,-4.2381788301,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.51987,-4.8526306518,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.62481,-5.4808997573,t total,holstein
-Holstein/chain_30_P_f1_w0.5_g1.72337,-6.1170681750,t total,holstein
-Heisenberg/kagome-10x10_300_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-12x12_432_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-14x14_588_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-16x16_768_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-18x18_972_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-20x20_1200_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-24x24_1728_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-28x28_2352_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-6x6_108_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/kagome-8x8_192_P,-113229/250000,S.S per site,magnets/k18_r7.json
-Heisenberg/shuriken_216_P,-57313/125000,S.S per site,magnets/s16_r18.json
-Heisenberg/shuriken_384_P,-57313/125000,S.S per site,magnets/s16_r18.json
-Heisenberg/shuriken_96_P,-57313/125000,S.S per site,magnets/s16_r18.json
-J1J2/chain_100_P_0.1,-0.426172894,S.S per site,chains/j0.1
-J1J2/chain_100_P_0.2,-0.409128623,S.S per site,chains/j0.2
-J1J2/chain_100_P_0.3,-0.393643116,S.S per site,chains/j0.3
-J1J2/chain_100_P_0.4,-0.380898314,S.S per site,chains/j0.4
-J1J2/chain_100_P_0.6,-0.380922678,S.S per site,chains/j0.6
-J1J2/square_100_P_0.1,-0.63586240,S.S per site,squares/square10_1-10.npz
-J1J2/square_100_P_0.2,-0.59802711,S.S per site,squares/square10_1-5.npz
-J1J2/square_100_P_0.3,-0.56352330,S.S per site,squares/square10_3-10.npz
-J1J2/square_100_P_0.4,-0.53223553,S.S per site,squares/square10_2-5.npz
-J1J2/square_100_P_0.44,-0.52147710,S.S per site,squares/square10_11-25.npz
-J1J2/square_100_P_0.45,-0.51900776,S.S per site,squares/square10_9-20.npz
-J1J2/square_100_P_0.46,-0.51662123,S.S per site,squares/square10_23-50.npz
-J1J2/square_100_P_0.48,-0.51216263,S.S per site,squares/square10_12-25.npz
-J1J2/square_100_P_0.5,-0.50820160,S.S per site,squares/square10_1-2.npz
-J1J2/square_100_P_0.55,-0.50043598,S.S per site,squares/square10_11-20.npz
-J1J2/square_100_P_0.6,-0.49871562,S.S per site,squares/square10_3-5.npz
-J1J2/square_100_P_0.65,-0.51018052,S.S per site,squares/square10_13-20.npz
-J1J2/square_100_P_0.7,-0.53230434,S.S per site,squares/square10_7-10.npz
-J1J2/square_100_P_0.8,-0.58744463,S.S per site,squares/square10_4-5.npz
-J1J2/square_100_P_0.9,-0.64824948,S.S per site,squares/square10_9-10.npz
-J1J2/square_100_P_1,-0.71157021,S.S per site,squares/square10_1-1.npz
-J1J2/square_100_P_1.2,-0.84202849,S.S per site,squares/square10_6-5.npz
-J1J2/square_100_P_1.5,-1.04200221,S.S per site,squares/square10_3-2.npz
-J1J2/square_144_P_0.44,-0.52177593,S.S per site,squares/square12_11-25.npz
-J1J2/square_144_P_0.45,-0.51947564,S.S per site,"squares/line, J2 11/25 and 1/2"
-J1J2/square_144_P_0.46,-0.51717535,S.S per site,"squares/line, J2 11/25 and 1/2"
-J1J2/square_144_P_0.48,-0.51257477,S.S per site,"squares/line, J2 11/25 and 1/2"
-J1J2/square_144_P_0.5,-0.50797419,S.S per site,squares/square12_1-2.npz
-J1J2/square_144_P_0.52,-0.50478815,S.S per site,"squares/line, J2 1/2 and 11/20"
-J1J2/square_144_P_0.55,-0.50000907,S.S per site,squares/square12_11-20.npz
-J1J2/square_144_P_0.6,-0.49805990,S.S per site,squares/square12_3-5.npz
-J1J2/square_196_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
-J1J2/square_196_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_196_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_196_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_196_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_196_P_0.5,-0.50885913,S.S per site,squares/square14_1-2.npz
-J1J2/square_196_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
-J1J2/square_196_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
-J1J2/square_256_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_256_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_256_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_256_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_256_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_256_P_0.52,-2634749/5000000,S.S per site,magnets/line between J2 = 1/2 and 11/20
-J1J2/square_256_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
-J1J2/square_256_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
-J1J2/square_324_P_0.4,-551301/1000000,S.S per site,magnets/j2-5_4x4_r5.json
-J1J2/square_324_P_0.44,-542353/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_324_P_0.45,-135029/250000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_324_P_0.46,-537879/1000000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_324_P_0.48,-106681/200000,S.S per site,magnets/line between J2 = 2/5 and 1/2
-J1J2/square_324_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_324_P_0.55,-261989/500000,S.S per site,magnets/j11-20_4x4_r5.json
-J1J2/square_324_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
-J1J2/square_400_P_0.5,-528931/1000000,S.S per site,magnets/j1-2_4x4_r5.json
-J1J2/square_64_P_0.1,-0.63680818,S.S per site,squares/square8_1-10.npz
-J1J2/square_64_P_0.2,-0.59880251,S.S per site,squares/square8_1-5.npz
-J1J2/square_64_P_0.3,-0.56361681,S.S per site,squares/square8_3-10.npz
-J1J2/square_64_P_0.4,-0.53266304,S.S per site,squares/square8_2-5.npz
-J1J2/square_64_P_0.45,-0.51955144,S.S per site,squares/square8_9-20.npz
-J1J2/square_64_P_0.48,-0.51275869,S.S per site,squares/square8_12-25.npz
-J1J2/square_64_P_0.5,-0.50884047,S.S per site,squares/square8_1-2.npz
-J1J2/square_64_P_0.52,-0.50525850,S.S per site,squares/square8_13-25.npz
-J1J2/square_64_P_0.55,-0.50123513,S.S per site,squares/square8_11-20.npz
-J1J2/square_64_P_0.6,-526311/1000000,S.S per site,magnets/j3-5_4x4_r5.json
-J1J2/square_64_P_0.65,-0.51219746,S.S per site,squares/square8_13-20.npz
-J1J2/square_64_P_0.7,-0.53427563,S.S per site,squares/square8_7-10.npz
-J1J2/square_64_P_0.8,-0.58993710,S.S per site,squares/square8_4-5.npz
-J1J2/square_64_P_0.9,-0.65127141,S.S per site,squares/square8_9-10.npz
-J1J2/square_64_P_1,-0.71509667,S.S per site,squares/square8_1-1.npz
-ShastrySutherland/square_100_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
-ShastrySutherland/square_144_P_J0.7_Jd1,-81627/200000,S.S per site,magnets/ss7_4x4_00_r5.json
-ShastrySutherland/square_144_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
-ShastrySutherland/square_196_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
-ShastrySutherland/square_256_P_J0.7_Jd1,-81627/200000,S.S per site,magnets/ss7_4x4_00_r5.json
-ShastrySutherland/square_256_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
-ShastrySutherland/square_324_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
-ShastrySutherland/square_64_P_J0.8_Jd1,-233397/500000,S.S per site,magnets/ss8_4x4_00_r5.json
+instance_id,lower_bound,unit,folder,proof,best_energy,gap_percent
+QDot2D/harmonic_2_O_1_1_w0.01,0.07383504077636,"Ha, total",quantum-dot,QD,,
+QDot2D/harmonic_2_O_1_1_w0.1,0.44079188801407,"Ha, total",quantum-dot,QD,,
+QDot2D/harmonic_2_O_1_1_w0.25,0.93014057982889,"Ha, total",quantum-dot,QD,,
+QDot2D/harmonic_2_O_1_1_w0.28,1.02164401360051,"Ha, total",quantum-dot,QD,,
+QDot2D/harmonic_2_O_1_1_w0.015625,0.10340669931985,"Ha, total",quantum-dot,QD,,
+QDot2D/harmonic_2_O_1_1_w0.0277778,0.16067308349288,"Ha, total",quantum-dot,QD,,
+QDot2D/harmonic_2_O_1_1_w0.166667,0.66666666666666,"Ha, total",quantum-dot,QD,,
+Atom/B_q0_s1_sto3g,-24.18926491710237,"Ha, total",atoms-sto3g,STO,,
+Atom/Be_q0_s0_sto3g,-14.40365510806967,"Ha, total",atoms-sto3g,STO,,
+Atom/C_q0_s2_sto3g,-37.21873355063845,"Ha, total",atoms-sto3g,STO,,
+Atom/C_q1_s1_sto3g,-36.91165385874331,"Ha, total",atoms-sto3g,STO,,
+Atom/F_q0_s1_sto3g,-97.98650495873794,"Ha, total",atoms-sto3g,STO,,
+Atom/N_q0_s3_sto3g,-53.71901016259595,"Ha, total",atoms-sto3g,STO,,
+Atom/Ne_q0_s0_sto3g,-126.60452499680680,"Ha, total",atoms-sto3g,STO,,
+Atom/O_q0_s2_sto3g,-73.80415023325788,"Ha, total",atoms-sto3g,STO,,
+Holstein/chain_4_P_f1_w0.5_g0.707107,-2.39215881520000,"t, total",holstein,HOL,,
+Holstein/chain_4_P_f1_w0.5_g1,-2.83434902360000,"t, total",holstein,HOL,,
+Holstein/chain_4_P_f1_w0.5_g1.09545,-3.04310175340000,"t, total",holstein,HOL,,
+Holstein/chain_6_P_f1_w1_g1,-2.47147766430000,"t, total",holstein,HOL,,
+Holstein/chain_6_P_f1_w1_g1.41421,-3.00075623110000,"t, total",holstein,HOL,,
+Holstein/chain_16_P_f1_w1_g1,-2.46968477810000,"t, total",holstein,HOL,,
+Holstein/chain_16_P_f1_w1_g1.41421,-2.99882876160000,"t, total",holstein,HOL,,
+Holstein/chain_30_P_f1_w0.5_g0.574456,-2.22946952150000,"t, total",holstein,HOL,,
+Holstein/chain_30_P_f1_w0.5_g0.812404,-2.48333842180000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g0.994987,-2.77727465280000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.14891,-3.15180209950000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.28452,-3.65426614980000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.40712,-4.23817883010000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.51987,-4.85263065180000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.62481,-5.48089975730000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.72337,-6.11706817500000,"t, total",holstein,HOL-C,,
+Holstein/chain_32_P_f1_w1_g1,-2.46968477450000,"t, total",holstein,HOL,,
+Holstein/chain_32_P_f1_w1_g1.41421,-2.99883218030000,"t, total",holstein,HOL,,
+Heisenberg/honeycomb-7x7_98_P,-0.55393600,S.S per site,entropy,ENT `honeycomb14b`,-0.54596707,1.46
+Heisenberg/pyrochlore-2x2x2_128_P,-0.54294130,S.S per site,entropy,ENT `pyrochlore13`,-0.4926432,10.2
+Heisenberg/pyrochlore-3x3x3_432_P,-0.54294130,S.S per site,entropy,ENT `pyrochlore13`,-0.48877,11.1
+Heisenberg/pyrochlore-4x4x4_1024_P,-0.54294130,S.S per site,entropy,ENT `pyrochlore13`,-0.488002197265625,11.3
+Heisenberg/shuriken_96_P,-0.44937780,S.S per site,entropy,ENT `shuriken14`,-0.43998185,2.14
+Heisenberg/shuriken_216_P,-0.44937780,S.S per site,entropy,ENT `shuriken14`,-0.43949113,2.25
+Heisenberg/shuriken_384_P,-0.44937780,S.S per site,entropy,ENT `shuriken14`,-0.43899,2.37
+Heisenberg/square_36_O,-0.60869820,S.S per site,open-squares,RPC,,
+Heisenberg/square_64_O,-0.62567330,S.S per site,open-squares,RPC,,
+Heisenberg/square_100_O,-0.63579070,S.S per site,open-squares,RPC,,
+Heisenberg/square_144_O,-0.64250760,S.S per site,open-squares,RPC,,
+Heisenberg/square_196_O,-0.64729150,S.S per site,open-squares,RPC,,
+Heisenberg/square_256_O,-0.65087190,S.S per site,open-squares,RPC,,
+Heisenberg/square_324_O,-0.65365220,S.S per site,open-squares,RPC,,
+Heisenberg/square_400_O,-0.65587360,S.S per site,open-squares,RPC,,
+Heisenberg/square_484_O,-0.65768930,S.S per site,open-squares,RPC,,
+Heisenberg/square_576_O,-0.65920110,S.S per site,open-squares,RPC,,
+Heisenberg/square_676_O,-0.66047930,S.S per site,open-squares,RPC,,
+Heisenberg/square_784_O,-0.66157440,S.S per site,open-squares,RPC,,
+Heisenberg/square_900_O,-0.66252290,S.S per site,open-squares,RPC,-0.655241,1.11
+Heisenberg/square_1024_O,-0.66335240,S.S per site,open-squares,RPC,,
+Heisenberg/square_1296_O,-0.66473430,S.S per site,open-squares,RPC,-0.657523,1.1
+Heisenberg/square_1600_O,-0.66583900,S.S per site,open-squares,RPC,-0.658657,1.09
+Heisenberg/square_1936_O,-0.66674250,S.S per site,open-squares,RPC,-0.6595650000000001,1.09
+Heisenberg/square_2116_O,-0.66713510,S.S per site,open-squares,RPC,-0.659941,1.09
+Heisenberg/square_2304_O,-0.66749500,S.S per site,open-squares,RPC,,
+Heisenberg/square_2500_O,-0.66782600,S.S per site,open-squares,RPC,-0.6606489999999999,1.09
+Heisenberg/square_2704_O,-0.66813150,S.S per site,open-squares,RPC,-0.660967,1.08
+Heisenberg/square_4096_O,-0.66956300,S.S per site,open-squares,RPC,,
+Heisenberg/square_9216_O,-0.67162880,S.S per site,open-squares,RPC,,
+Heisenberg/square_16384_O,-0.67266080,S.S per site,open-squares,RPC,,
+J1J2/chain_100_P_0.1,-0.42617290,S.S per site,chains,CG,-0.42541739999999995,0.178
+J1J2/chain_100_P_0.2,-0.40912863,S.S per site,chains,CG,-0.408572967,0.136
+J1J2/chain_100_P_0.3,-0.39364312,S.S per site,chains,CG,-0.393126745,0.131
+J1J2/chain_100_P_0.4,-0.38089832,S.S per site,chains,CG,-0.3803882,0.134
+J1J2/chain_100_P_0.6,-0.38092268,S.S per site,chains,CG,-0.380804138,0.0311
+J1J2/honeycomb-7x7_98_P_0.2,-0.45966260,S.S per site,entropy,ENT `honeycomb14_J2`,-0.4538,1.29
+J1J2/rectangular-8x16_128_PO_0.5,-0.50534020,S.S per site,open-squares,RPC,-0.495544443,1.98
+J1J2/square_64_O_0.2,-0.56545100,S.S per site,open-squares,RPC,-0.5593873133,1.08
+J1J2/square_64_O_0.5,-0.49168760,S.S per site,open-squares,RPC,-0.4838372814,1.62
+J1J2/square_64_O_0.8,-0.52764320,S.S per site,open-squares,SOS-O,-0.5054614099,4.39
+J1J2/square_64_P_0.1,-0.63680818,S.S per site,squares,SOS `square8_1-10`,-0.633093,0.587
+J1J2/square_64_P_0.2,-0.59880251,S.S per site,squares,SOS `square8_1-5`,-0.594508,0.722
+J1J2/square_64_P_0.3,-0.56361681,S.S per site,squares,SOS `square8_3-10`,-0.558295,0.953
+J1J2/square_64_P_0.4,-0.53266304,S.S per site,squares,SOS `square8_2-5`,-0.525653,1.33
+J1J2/square_64_P_0.5,-0.50884047,S.S per site,squares,SOS `square8_1-2`,-0.4989634765625,1.98
+J1J2/square_64_P_0.6,-0.52631100,S.S per site,magnets,MAG `j3-5_4x4_r5`,-0.481606,9.28
+J1J2/square_64_P_0.7,-0.53427563,S.S per site,squares,SOS `square8_7-10`,-0.522091,2.33
+J1J2/square_64_P_0.8,-0.58993710,S.S per site,squares,SOS `square8_4-5`,-0.57731,2.19
+J1J2/square_64_P_0.9,-0.65127141,S.S per site,squares,SOS `square8_9-10`,-0.637518,2.16
+J1J2/square_64_P_0.45,-0.51955144,S.S per site,squares,SOS `square8_9-20`,-0.511331,1.61
+J1J2/square_64_P_0.48,-0.51275869,S.S per site,squares,SOS `square8_12-25`,-0.50348481,1.84
+J1J2/square_64_P_0.52,-0.50525850,S.S per site,squares,SOS `square8_13-25`,-0.49436991,2.2
+J1J2/square_64_P_0.55,-0.50123513,S.S per site,squares,SOS `square8_11-20`,-0.48882,2.54
+J1J2/square_64_P_0.65,-0.51219746,S.S per site,squares,SOS `square8_13-20`,-0.498312,2.79
+J1J2/square_64_P_1,-0.71509667,S.S per site,squares,SOS `square8_1-1`,-0.700508,2.08
+J1J2/square_100_O_0.2,-0.57223870,S.S per site,open-squares,RPC,-0.5653534217,1.22
+J1J2/square_100_O_0.3,-0.54402410,S.S per site,open-squares,RPC,-0.5361884125,1.46
+J1J2/square_100_O_0.4,-0.51713370,S.S per site,open-squares,RPC,-0.5094504639,1.51
+J1J2/square_100_O_0.5,-0.49544920,S.S per site,open-squares,RPC,-0.4861775115,1.91
+J1J2/square_100_O_0.6,-0.49806010,S.S per site,open-squares,SOS-O line in J2,-0.4678552109,6.46
+J1J2/square_100_O_0.7,-0.50067110,S.S per site,open-squares,SOS-O,-0.4750030883,5.4
+J1J2/square_100_O_0.8,-0.54344630,S.S per site,open-squares,SOS-O,-0.5178370805,4.95
+J1J2/square_100_P_0.1,-0.63586240,S.S per site,squares,SOS `square10_1-10`,-0.631365,0.712
+J1J2/square_100_P_0.2,-0.59802711,S.S per site,squares,SOS `square10_1-5`,-0.592982,0.851
+J1J2/square_100_P_0.3,-0.56352330,S.S per site,squares,SOS `square10_3-10`,-0.5569120000000001,1.19
+J1J2/square_100_P_0.4,-0.53223553,S.S per site,squares,SOS `square10_2-5`,-0.5243610000000001,1.5
+J1J2/square_100_P_0.5,-0.50820160,S.S per site,squares,SOS `square10_1-2`,-0.4976939,2.11
+J1J2/square_100_P_0.6,-0.49871562,S.S per site,squares,SOS `square10_3-5`,-0.47839,4.25
+J1J2/square_100_P_0.7,-0.53230434,S.S per site,squares,SOS `square10_7-10`,-0.519035,2.56
+J1J2/square_100_P_0.8,-0.58744463,S.S per site,squares,SOS `square10_4-5`,-0.5741299999999999,2.32
+J1J2/square_100_P_0.9,-0.64824948,S.S per site,squares,SOS `square10_9-10`,-0.63417,2.22
+J1J2/square_100_P_0.44,-0.52147710,S.S per site,squares,SOS `square10_11-25`,-0.51273,1.71
+J1J2/square_100_P_0.45,-0.51900776,S.S per site,squares,SOS `square10_9-20`,-0.51001,1.76
+J1J2/square_100_P_0.46,-0.51662123,S.S per site,squares,SOS `square10_23-50`,-0.50744,1.81
+J1J2/square_100_P_0.48,-0.51216263,S.S per site,squares,SOS `square10_12-25`,-0.50231,1.96
+J1J2/square_100_P_0.55,-0.50043598,S.S per site,squares,SOS `square10_11-20`,-0.48693,2.77
+J1J2/square_100_P_0.65,-0.51018052,S.S per site,squares,SOS `square10_13-20`,-0.494672,3.14
+J1J2/square_100_P_1,-0.71157021,S.S per site,squares,SOS `square10_1-1`,-0.6967,2.13
+J1J2/square_100_P_1.2,-0.84202849,S.S per site,squares,SOS `square10_6-5`,-0.82565,1.98
+J1J2/square_100_P_1.5,-1.04200221,S.S per site,squares,SOS `square10_3-2`,-1.02371,1.79
+J1J2/square_144_O_0.2,-0.57668820,S.S per site,open-squares,RPC,-0.568615,1.42
+J1J2/square_144_O_0.3,-0.54751750,S.S per site,open-squares,RPC,-0.5388425,1.61
+J1J2/square_144_O_0.4,-0.51989180,S.S per site,open-squares,RPC,-0.5110925,1.72
+J1J2/square_144_O_0.5,-0.49781680,S.S per site,open-squares,RPC,-0.486715,2.28
+J1J2/square_144_O_0.6,-0.50538900,S.S per site,open-squares,SOS-O line in J2,-0.4679577355,8
+J1J2/square_144_O_0.7,-0.51296120,S.S per site,open-squares,SOS-O,-0.4798929943,6.89
+J1J2/square_144_O_0.8,-0.58053660,S.S per site,open-squares,SOS-O at J2 = 0.7 plus diagonal bonds,-0.5237327357,10.8
+J1J2/square_144_P_0.5,-0.50797419,S.S per site,squares,SOS `square12_1-2`,-0.496989,2.21
+J1J2/square_144_P_0.6,-0.49805990,S.S per site,squares,SOS `square12_3-5`,-0.47714999999999996,4.38
+J1J2/square_144_P_0.44,-0.52147710,S.S per site,open-squares,"RPC, smaller periodic square",-0.51225,1.8
+J1J2/square_144_P_0.45,-0.51900780,S.S per site,open-squares,"RPC, smaller periodic square",-0.50956,1.85
+J1J2/square_144_P_0.46,-0.51662130,S.S per site,open-squares,"RPC, smaller periodic square",-0.50697,1.9
+J1J2/square_144_P_0.48,-0.51216270,S.S per site,open-squares,"RPC, smaller periodic square",-0.50183,2.06
+J1J2/square_144_P_0.52,-0.50478815,S.S per site,squares,"SOS-line, J2 1/2 and 11/20",-0.492398,2.52
+J1J2/square_144_P_0.55,-0.50000907,S.S per site,squares,SOS `square12_11-20`,-0.48641,2.8
+J1J2/square_196_P_0.4,-0.53223560,S.S per site,open-squares,"RPC, smaller periodic square",-0.52318,1.73
+J1J2/square_196_P_0.5,-0.50797420,S.S per site,open-squares,"RPC, smaller periodic square",-0.49674,2.26
+J1J2/square_196_P_0.6,-0.50915750,S.S per site,square-range,SOS-R `J2_3-5`,-0.47678000000000004,6.79
+J1J2/square_196_P_0.44,-0.52147710,S.S per site,open-squares,"RPC, smaller periodic square",-0.512,1.85
+J1J2/square_196_P_0.45,-0.51900780,S.S per site,open-squares,"RPC, smaller periodic square",-0.5093,1.91
+J1J2/square_196_P_0.46,-0.51662130,S.S per site,open-squares,"RPC, smaller periodic square",-0.5067499999999999,1.95
+J1J2/square_196_P_0.48,-0.51216270,S.S per site,open-squares,"RPC, smaller periodic square",-0.50159,2.11
+J1J2/square_196_P_0.55,-0.50395040,S.S per site,square-range,SOS-R `J2_11-20`,-0.48605,3.68
+J1J2/square_256_P_0.5,-0.50797420,S.S per site,open-squares,"RPC, smaller periodic square",-0.496914,2.23
+J1J2/square_256_P_0.6,-0.50915750,S.S per site,square-range,SOS-R `J2_3-5`,-0.47656,6.84
+J1J2/square_256_P_0.44,-0.52147710,S.S per site,open-squares,"RPC, smaller periodic square",-0.51188,1.87
+J1J2/square_256_P_0.45,-0.51900780,S.S per site,open-squares,"RPC, smaller periodic square",-0.50923,1.92
+J1J2/square_256_P_0.46,-0.51662130,S.S per site,open-squares,"RPC, smaller periodic square",-0.50662,1.97
+J1J2/square_256_P_0.48,-0.51216270,S.S per site,open-squares,"RPC, smaller periodic square",-0.50147,2.13
+J1J2/square_256_P_0.52,-0.50765050,S.S per site,square-range,"SOS-R line, J2 1/2 and 11/20",-0.49223,3.13
+J1J2/square_256_P_0.55,-0.50395040,S.S per site,square-range,SOS-R `J2_11-20`,-0.48602,3.69
+J1J2/square_324_P_0.4,-0.53223560,S.S per site,open-squares,"RPC, smaller periodic square",-0.5229,1.79
+J1J2/square_324_P_0.5,-0.50797420,S.S per site,open-squares,"RPC, smaller periodic square",-0.49659,2.29
+J1J2/square_324_P_0.6,-0.50915750,S.S per site,square-range,SOS-R `J2_3-5`,-0.47652,6.85
+J1J2/square_324_P_0.44,-0.52147710,S.S per site,open-squares,"RPC, smaller periodic square",-0.5117900000000001,1.89
+J1J2/square_324_P_0.45,-0.51900780,S.S per site,open-squares,"RPC, smaller periodic square",-0.50906,1.95
+J1J2/square_324_P_0.46,-0.51662130,S.S per site,open-squares,"RPC, smaller periodic square",-0.50651,2
+J1J2/square_324_P_0.48,-0.51216270,S.S per site,open-squares,"RPC, smaller periodic square",-0.50139,2.15
+J1J2/square_324_P_0.55,-0.50395040,S.S per site,square-range,SOS-R `J2_11-20`,-0.48589,3.72
+J1J2/square_400_P_0.5,-0.50797420,S.S per site,open-squares,"RPC, smaller periodic square",-0.49679870000000004,2.25
+ShastrySutherland/square_64_P_J0.8_Jd1,-0.46679400,S.S per site,magnets,MAG `ss8_4x4_00_r5`,-0.449829,3.77
+ShastrySutherland/square_100_P_J0.8_Jd1,-0.45847770,S.S per site,entropy,ENT `shastry8_15`,-0.44934199999999996,2.03
+ShastrySutherland/square_144_P_J0.7_Jd1,-0.39956580,S.S per site,entropy,ENT `shastry7_15`,-0.38359354,4.16
+ShastrySutherland/square_144_P_J0.8_Jd1,-0.45847770,S.S per site,entropy,ENT `shastry8_15`,-0.449078,2.09
+ShastrySutherland/square_196_P_J0.8_Jd1,-0.45847770,S.S per site,entropy,ENT `shastry8_15`,-0.44892899999999997,2.13
+ShastrySutherland/square_256_P_J0.7_Jd1,-0.39956580,S.S per site,entropy,ENT `shastry7_15`,-0.38607988,3.49
+ShastrySutherland/square_256_P_J0.8_Jd1,-0.45847770,S.S per site,entropy,ENT `shastry8_15`,-0.448881,2.14
+ShastrySutherland/square_324_P_J0.8_Jd1,-0.45847770,S.S per site,entropy,ENT `shastry8_15`,-0.448859,2.14
+ShastrySutherland/square_400_O_J0.8_Jd1,-0.45847770,S.S per site,entropy,"ENT `shastry8_15`, open cell",-0.442928,3.51
+Hubbard/rectangular-4x8_32_P_14_8,-0.90829300,t per site,fermions,FSOS `box4_U8_n0875`,-0.768337,18.2
+Hubbard/rectangular-4x12_48_P_21_8,-0.90829300,t per site,fermions,FSOS `box4_U8_n0875`,-0.7662,18.5
+Hubbard/rectangular-4x16_64_P_28_8,-0.90829300,t per site,fermions,FSOS `box4_U8_n0875`,-0.766455,18.5
+Hubbard/rectangular-4x24_96_P_40_4,-1.29670700,t per site,fermions,FSOS `box4_U8_n0875` + `free`,-1.083196,19.7
+Hubbard/rectangular-6x16_96_P_42_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.759349,17.3
+Hubbard/rectangular-6x32_192_P_84_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.758635,17.4
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.78494800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.630167,24.6
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.79860800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.630562,26.7
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.81226800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.633551,28.2
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.82592700,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.638865,29.3
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.83958700,t per site,fermions,FSOS `U12_tm05_n0875`,-0.645734,30
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.81909800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.635717,28.8
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.83275700,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.641912,29.7
+Hubbard/rectangular-6x48_288_P_120_8,-0.96684900,t per site,fermions,FSOS `U8_n0875`,-0.829884,16.5
+Hubbard/rectangular-6x48_288_P_126_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.758245,17.5
+Hubbard/rectangular-6x48_288_P_126_12,-0.77128800,t per site,fermions,FSOS `U12_n0875`,-0.634464,21.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.78494800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.626553,25.3
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.79860800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.627429,27.3
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.81226800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.630879,28.8
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.82592700,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6381,29.4
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.83958700,t per site,fermions,FSOS `U12_tm05_n0875`,-0.646656,29.8
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.81909800,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.634579,29.1
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.83275700,t per site,fermions,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.642604,29.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.78842500,t per site,fermions,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.646221,22
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.80556100,t per site,fermions,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.662622,21.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.77985700,t per site,fermions,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.639967,21.9
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.79699300,t per site,fermions,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.652986,22.1
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.81413000,t per site,fermions,FSOS `U12_tp025_n0875`,-0.6734,20.9
+Hubbard/rectangular-6x48_288_P_132_8,-0.81430400,t per site,fermions,FSOS `U8_n0875`,-0.682908,19.2
+Hubbard/rectangular-6x64_384_P_168_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.754192,18.1
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7426999999999999,19.1
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7456,18.7
+Hubbard/rectangular-8x16_128_P_56_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.759058,17.3
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.743581,19
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7421,19.2
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7433,19
+Hubbard/rectangular-8x24_192_P_84_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.757417,17.6
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.74322,19
+Hubbard/rectangular-8x32_256_P_112_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.757675,17.5
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.742,19.2
+Hubbard/rectangular-8x48_384_P_176_8,-0.81430400,t per site,fermions,FSOS `U8_n0875`,-0.681048,19.6
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7434000000000001,19
+Hubbard/rectangular-12x16_192_P_84_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.75767,17.5
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7440000000000001,18.9
+Hubbard/rectangular-14x16_224_P_98_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.7582990000000001,17.4
+Hubbard/rectangular-16x32_512_P_224_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.754273,18.1
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.739288,19.7
+Hubbard/square_16_PA_8_2,-1.43073500,t per site,fermions,FSOS `box4_U8_n1` + `free`,,
+Hubbard/square_16_PA_8_4,-1.15436300,t per site,fermions,FSOS `box4_U8_n1` + `free`,,
+Hubbard/square_16_PA_8_6,-0.87799200,t per site,fermions,FSOS `box4_U8_n1` + `free`,,
+Hubbard/square_16_PA_8_8,-0.60162000,t per site,fermions,FSOS `box4_U8_n1`,,
+Hubbard/square_16_P_5_8,-1.36986800,t per site,fermions,FSOS `box4_U8_n0875`,,
+Hubbard/square_16_P_8_6,-0.82621500,t per site,fermions,FSOS `box4_U8_n1` + `free`,,
+Hubbard/square_16_P_8_8,-0.60162000,t per site,fermions,FSOS `box4_U8_n1`,,
+Hubbard/square_36_PA_18_2,-1.28790300,t per site,fermions,FSOS `U2_n1`,,
+Hubbard/square_36_PA_18_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_36_PA_18_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_36_PA_18_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_64_PA_32_2,-1.28790300,t per site,fermions,FSOS `U2_n1`,,
+Hubbard/square_64_PA_32_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_64_PA_32_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_64_PA_32_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_64_P_14_4,-1.19952500,t per site,fermions,FSOS `free`,-1.07147806,12
+Hubbard/square_64_P_22_4,-1.36977500,t per site,fermions,FSOS `U4_n0875`,-1.18513552,15.6
+Hubbard/square_64_P_25_4,-1.26526400,t per site,fermions,FSOS `U4_n0875`,-1.1311,11.9
+Hubbard/square_64_P_28_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.75058,17.9
+Hubbard/square_100_PA_50_2,-1.28790300,t per site,fermions,FSOS `U2_n1`,,
+Hubbard/square_100_PA_50_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_100_PA_50_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_100_PA_50_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_144_PA_72_2,-1.28790300,t per site,fermions,FSOS `U2_n1`,,
+Hubbard/square_144_PA_72_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_144_PA_72_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_144_PA_72_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_144_P_58_4,-1.23816900,t per site,fermions,FSOS `U4_n0875`,-1.1076481523680557,11.8
+Hubbard/square_144_P_60_2,-1.40330800,t per site,fermions,FSOS `U4_n0875` + `free`,-1.296682,8.22
+Hubbard/square_144_P_60_4,-1.20720300,t per site,fermions,FSOS `U4_n0875`,-1.077833,12
+Hubbard/square_144_P_60_6,-1.08702600,t per site,fermions,FSOS `U4_n0875` + `U8_n0875`,-0.929155,17
+Hubbard/square_144_P_60_10,-0.91471000,t per site,fermions,FSOS `U12_n0875` + `U8_n0875`,-0.765174,19.5
+Hubbard/square_144_P_60_15,-0.86257200,t per site,fermions,FSOS `U12_n0875`,-0.668632,29
+Hubbard/square_144_P_63_-2,-2.15944400,t per site,fermions,FSOS `particle-hole U4_n1` + `free`,,
+Hubbard/square_144_P_63_-8,-4.08680200,t per site,fermions,FSOS `particle-hole U8_n1`,-4.015899999999999,1.77
+Hubbard/square_144_P_63_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.7574718002430556,17.6
+Hubbard/square_144_P_63_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.74425,18.9
+Hubbard/square_144_P_72_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_144_P_72_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_196_PA_98_2,-1.29685700,t per site,fermions,FSOS `U4_n1` + `free`,,
+Hubbard/square_196_PA_98_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_196_PA_98_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_196_PA_98_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_196_P_98_2,-1.28678200,t per site,fermions,FSOS `U4_n1` + `free`,,
+Hubbard/square_196_P_98_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_196_P_98_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_196_P_98_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_256_PA_107_8,-0.96208200,t per site,fermions,FSOS `U8_n0875`,-0.823329,16.9
+Hubbard/square_256_PA_128_2,-1.28790300,t per site,fermions,FSOS `U2_n1`,,
+Hubbard/square_256_PA_128_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_256_PA_128_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_256_PA_128_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_256_P_106_8,-0.97638300,t per site,fermions,FSOS `U8_n0875`,-0.837877,16.5
+Hubbard/square_256_P_108_8,-0.94778100,t per site,fermions,FSOS `U8_n0875`,-0.811984,16.7
+Hubbard/square_256_P_109_8,-0.93348000,t per site,fermions,FSOS `U8_n0875`,-0.798962,16.8
+Hubbard/square_256_P_110_8,-0.91917900,t per site,fermions,FSOS `U8_n0875`,-0.785301,17
+Hubbard/square_256_P_111_8,-0.90487800,t per site,fermions,FSOS `U8_n0875`,-0.771957,17.2
+Hubbard/square_256_P_112_-4,-2.71575400,t per site,fermions,FSOS `particle-hole U4_n1`,,
+Hubbard/square_256_P_112_-8,-4.08680200,t per site,fermions,FSOS `particle-hole U8_n1`,,
+Hubbard/square_256_P_112_4,-1.16075400,t per site,fermions,FSOS `U4_n0875`,-1.029162,12.8
+Hubbard/square_256_P_112_6,-1.02566500,t per site,fermions,FSOS `U4_n0875` + `U8_n0875`,-0.865923,18.4
+Hubbard/square_256_P_112_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.760115,17.2
+Hubbard/square_256_P_112_8_t12_-0.1,-0.88767400,t per site,fermions,FSOS `U8_n0875` + `U8_tm02_n0875`,-0.744006,19.3
+Hubbard/square_256_P_112_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7466,18.5
+Hubbard/square_256_P_112_8_t12_-0.3,-0.95192500,t per site,fermions,FSOS `U12_tm05_n0875` + `U8_tm02_n0875` + `free`,-0.743157,28.1
+Hubbard/square_256_P_113_8,-0.87627600,t per site,fermions,FSOS `U8_n0875`,-0.744552,17.7
+Hubbard/square_256_P_114_4,-1.14333600,t per site,fermions,FSOS `U4_n0875`,-1.008494,13.4
+Hubbard/square_256_P_114_6,-1.00265500,t per site,fermions,FSOS `U4_n0875` + `U8_n0875`,-0.840579,19.3
+Hubbard/square_256_P_114_8,-0.86197400,t per site,fermions,FSOS `U8_n0875`,-0.730384,18
+Hubbard/square_256_P_115_8,-0.84767300,t per site,fermions,FSOS `U8_n0875`,-0.715837,18.4
+Hubbard/square_256_P_116_8,-0.83337200,t per site,fermions,FSOS `U8_n0875`,-0.701353,18.8
+Hubbard/square_256_P_117_8,-0.81907100,t per site,fermions,FSOS `U8_n0875`,-0.68678,19.3
+Hubbard/square_256_P_118_8,-0.80477000,t per site,fermions,FSOS `U8_n0875`,-0.672148,19.7
+Hubbard/square_256_P_120_8,-0.77616800,t per site,fermions,FSOS `U8_n0875`,-0.640529,21.2
+Hubbard/square_256_P_128_-4,-2.96575400,t per site,fermions,FSOS `particle-hole U4_n1`,,
+Hubbard/square_256_P_128_-8,-4.58680200,t per site,fermions,FSOS `particle-hole U8_n1`,,
+Hubbard/square_256_P_128_2,-1.28831900,t per site,fermions,FSOS `U4_n1` + `free`,,
+Hubbard/square_256_P_128_4,-0.96575400,t per site,fermions,FSOS `U4_n1`,,
+Hubbard/square_256_P_128_6,-0.73423700,t per site,fermions,FSOS `U6_n1`,,
+Hubbard/square_256_P_128_8,-0.58680200,t per site,fermions,FSOS `U8_n1`,,
+Hubbard/square_400_P_175_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.74382,18.9
+Hubbard/square_576_P_252_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.74585,18.6
+Hubbard/square_1024_P_448_8,-0.89057700,t per site,fermions,FSOS `U8_n0875`,-0.758727,17.4
+Hubbard/square_1024_P_448_8_t12_-0.2,-0.88477200,t per site,fermions,FSOS `U8_tm02_n0875`,-0.7476,18.3
+BoseHubbard/square_64_P_b64_U8.5,-1.56210800,J per site,bose-hubbard,BSOS `L8_U8.5`,-1.544668,1.13
+BoseHubbard/square_64_P_b64_U16.8,-0.55921700,J per site,bose-hubbard,BSOS `L8_U16.8`,-0.54783,2.08
+BoseHubbard/square_64_P_b64_U17,-0.54831900,J per site,bose-hubbard,BSOS `L8_U17`,-0.53804,1.91
+BoseHubbard/square_100_P_b100_U16,-0.60717800,J per site,bose-hubbard,BSOS `L10_U16`,-0.58972,2.96
+BoseHubbard/square_100_P_b100_U20,-0.43538300,J per site,bose-hubbard,BSOS `L10_U20`,-0.43329,0.483
+BoseHubbard/square_144_P_b144_U16.8,-0.55723700,J per site,bose-hubbard,BSOS `L12_U16.8`,-0.5432,2.58
+BoseHubbard/square_256_P_b256_U16.8,-0.56602600,J per site,bose-hubbard,BSOS `L16_U16.8`,-0.54191,4.45
+BoseHubbard/square_400_P_b400_U16.8,-0.56317400,J per site,bose-hubbard,BSOS `L20_U16.8`,-0.54182,3.94

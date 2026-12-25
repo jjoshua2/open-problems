@@ -3,25 +3,49 @@
 Rigorous lower bounds on ground-state energies, and matching upper bounds where a small calculation can
 give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 
-| folder | systems | what is proved |
-| --- | --- | --- |
-| `quantum-dot/` | two electrons in a 2D harmonic trap, seven traps | both sides, 14 digits |
-| `atoms-sto3g/` | eight atoms in the STO-3G basis | both sides, 2e-12 Ha apart |
-| `holstein/` | one electron on Holstein rings | both sides, gap from 6e-11 to 8e-6 of the hopping |
-| `chains/` | J1-J2 chains with 24 to 38 or more sites | lower side, 0.03% to 0.18% below the best energies |
-| `magnets/` | kagome, shuriken, Shastry-Sutherland, square J1-J2 | lower side for every periodic cell that holds the cluster |
-| `squares/` | square J1-J2 magnets of 64 to 196 sites | lower side for each cell and coupling, 0.6% to 4% below the best energies |
+| folder | systems | what is proved | how |
+| --- | --- | --- | --- |
+| `quantum-dot/` | two electrons in a 2D harmonic trap, seven traps | both sides, 14 digits | power series in interval arithmetic, positive function |
+| `atoms-sto3g/` | eight atoms in the STO-3G basis | both sides, 2e-12 Ha apart | the full matrix in interval arithmetic |
+| `holstein/` | one electron on Holstein rings | both sides, gap from 6e-11 to 8e-6 of the hopping | positive trial functions |
+| `chains/` | J1-J2 chains with 24 or more sites | lower side, 0.03% to 0.18% below the best energies | marginals of a compressed cluster |
+| `magnets/` | kagome, shuriken, Shastry-Sutherland, square J1-J2 | lower side for every periodic cell that holds the cluster | cluster marginals, exact fractions |
+| `squares/` | square J1-J2 magnets of 64 to 196 sites | lower side for each cell and coupling, 0.6% to 4% | sums of squares |
+| `squares-wide/` | 8x8 and 10x10 again, and what follows for larger and open squares | lower side, 0.4% to 4% | sums of squares with more operators |
+| `square-range/` | square J1-J2 magnets with sides of 14 or more | lower side, one certificate for all sizes | sums of squares, operators of limited range |
+| `open-squares/` | squares with open edges, cylinders, large periodic squares | lower side, about 1% to 2% for J2 <= J1/2 | mirror argument, corners + edges + interior; sums of squares |
+| `entropy/` | kagome, shuriken, honeycomb, Shastry-Sutherland, pyrochlore | lower side for the infinite lattice and every cell that holds the cluster, 1.3% to 11% | an entropy condition on one cluster of 13 to 16 sites |
+| `entropy-fermions/` | Hubbard and t-J squares, open chains | lower side as a line in the density | the entropy condition for electrons |
+| `fermions/` | Hubbard squares, any density, U and t' | lower side, 2% to 30% | sums of squares of fermion operators, any size |
+| `bose-hubbard/` | Bose-Hubbard squares | lower side, 0.5% to 4.5% | sums of squares, no cut in the occupation |
+| `magnets-sos/`, `mirror/` | tries that gained little | see their REPORT.md | |
 
-`RESULTS.md` lists every number, `bounds.csv` the lower bounds alone, `holstein/runs.txt` the Holstein commands. Each folder's README gives the proof. `replay.sh` checks everything again.
+`RESULTS.md` lists every number that is the best registered floor today, `bounds.csv` has the same rows for a program; `python3 table.py /path/to/research-index` writes both
+from the project's registry. Each folder's README or REPORT gives the proof, and a `breaker/` folder holds the work of a separate agent that tried to break it, with
+its own programs. `replay.sh` checks everything again; every folder also has its own replay command.
+
+## The two main methods
+
+**Sums of squares.** In a ground state <O'O> >= 0 for every operator O, <O'(H - E0)O> >= 0, and <[H, A]> = 0. We look for a positive combination of such
+statements that adds up to H minus a number. That number is a floor. The search uses a solver whose result is not trusted; the proof multiplies everything out
+again, shows that the stored matrices are positive, and pays for every leftover term with the largest size it can have. After J. Wang et al. (arXiv:2604.01555)
+and the plain-square certificate of mrcoven94 (Left to Solve #277352).
+
+**Entropy of one site given its neighbours.** Average a ground state over all lattice symmetries. On a cluster made of c and A, S(cA) - S(A) >= 0 if a symmetry
+that keeps c moves A off itself. Together with the consistency of the cluster's marginals this gives a floor from one eigenvalue. The condition is due to
+Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024). The project's thread on the triangular magnet found
+how well it works for lattice magnets.
 
 ## Rounding
 
-Three standards are used, and each result says which:
+Three standards are used:
 
 - **exact**: integers and fractions only, or intervals with outward rounding (`quantum-dot`, `atoms-sto3g`, `magnets/proof.py`).
-- **double with allowance** (`holstein`; `chains` and `squares`, see their READMEs): each final check is a short sum of positive terms, evaluated in
+- **double with allowance** (`holstein`, `chains`): each final check is a short sum of positive terms, evaluated in
   double precision, with 1e-12 of the sum of all magnitudes subtracted. That is over 100 times the error
   such a sum can make. The iteration that found the trial function needs no accuracy at all.
+- **double with every rounding error bounded** (all other folders): the number of operations behind each coefficient is counted, positivity is shown with a
+  Cholesky factor whose own error is bounded, and the sum of all possible errors is subtracted. Floors are then rounded down.
 
 ## Two facts used throughout
 

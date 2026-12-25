@@ -13,7 +13,15 @@ gained little. All floors are per site for H = sum S.S on edges (J1 = 1) + J2 su
 | 0.55 | -0.50123513 | -0.49901844 | -0.488820 | 2.54% | 2.09% |
 | 0.7 | -0.53427563 | -0.53386144 | -0.522091 | 2.33% | 2.25% |
 
-From J2 = 0.8 on the older set is the better one.
+From J2 = 0.8 on the older set is the better one on 8 x 8.
+
+| J2, 10 x 10 | `../squares` | here | best energy | gap before | gap now |
+|---|---:|---:|---:|---:|---:|
+| 0.4 | -0.53223553 | -0.53096666 | -0.524361 | 1.50% | 1.26% |
+| 0.45 | -0.51900776 | -0.51723470 | -0.510010 | 1.76% | 1.42% |
+| 0.5 | -0.50820160 | -0.50590461 | -0.497694 | 2.11% | 1.65% |
+| 0.55 | -0.50043598 | -0.49846736 | -0.486930 | 2.77% | 2.37% |
+| 0.6 | -0.49871562 | -0.49698546 | -0.478390 | 4.25% | 3.89% |
 
 ## What is different from `../squares`
 
@@ -41,7 +49,7 @@ with the certificates of `../squares`, `../square-range` and `../open-squares`, 
 
 ## Replay
 
-    python3 replay.py              # every certificate, compared with floors.csv: 17 files, 25 minutes on one core, up to 2.5 GB
+    python3 replay.py              # every certificate, compared with floors.csv: 1 minute per 8 x 8 file, 3 to 4 per 10 x 10 file on one core, up to 2.5 GB
     python3 replay.py square8_1-2  # one of them, 1 minute
     python3 check_exact.py square 1/2 ; python3 check_exact.py square 3/5
     python3 table.py               # cells.csv, one second
