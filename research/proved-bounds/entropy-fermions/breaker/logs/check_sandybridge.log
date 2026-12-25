@@ -1,0 +1,6 @@
+kernel Sandybridge
+certificates/tj04.npz: tj ['2/5']: E0/V >= -2.2281140 + 1.7358000 n  PROVED  (at n = 0.875: -0.709289)   10 sites, error of the exponent 1.0e-08, of its exponential 1.2e-10  (190 s)
+certificates/tj035.npz: tj ['7/20']: E0/V >= -2.4580736 + 2.0278000 n  PROVED  (at n = 0.9166666666666666: -0.599257)   8 sites, error of the exponent 3.8e-10, of its exponential 1.4e-11  (4 s)
+certificates/tj033.npz: tj ['1/3']: E0/V >= -2.6332525 + 2.2300000 n  PROVED  (at n = 0.984375: -0.438096)   8 sites, error of the exponent 3.3e-10, of its exponential 1.4e-11  (3 s)
+certificates/U8_tm03_7.npz: hubbard ['8', '-3/10']: E0/V >= -2.2626571 + 1.5574000 n  PROVED  (at n = 0.875: -0.899932)   7 sites, error of the exponent 3.2e-09, of its exponential 5.7e-11  (18 s)
+certificates/U12.npz: hubbard ['12', '0']: E0/V >= -2.7306301 + 2.2884000 n  PROVED  (at n = 0.875: -0.728280)   8 sites, error of the exponent 3.7e-08, of its exponential 2.2e-10  (328 s)

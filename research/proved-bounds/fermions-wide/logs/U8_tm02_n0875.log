@@ -1,0 +1,14 @@
+h: 384 operators, 403257 entries, 473188 moments
+h+: 384 operators, 403257 entries, 473910 moments
+q: 30 operators, 3166 entries, 473910 moments
+q+: 30 operators, 3166 entries, 473910 moments
+P: 27 operators, 1496 entries, 475565 moments
+P+: 27 operators, 1496 entries, 475565 moments
+T: 22 operators, 1012 entries, 475565 moments
+T+: 22 operators, 1012 entries, 475565 moments
+n0: 68 operators, 11967 entries, 482659 moments
+n1: 61 operators, 9772 entries, 482659 moments
+n2: 4 operators, 48 entries, 482659 moments
+stationarity: 34622 products, 444 closed conditions
+482659 moments, 435 equalities
+solver ready: 482658 moments, 435 equalities, 192 matrices

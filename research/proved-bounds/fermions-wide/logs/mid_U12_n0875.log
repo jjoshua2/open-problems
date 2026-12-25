@@ -1,0 +1,22 @@
+h: 212 operators, 118302 entries, 130620 moments
+h+: 212 operators, 118302 entries, 130873 moments
+q: 30 operators, 3128 entries, 130873 moments
+q+: 30 operators, 3128 entries, 130873 moments
+P: 27 operators, 1496 entries, 132576 moments
+P+: 27 operators, 1496 entries, 132576 moments
+T: 22 operators, 1012 entries, 132576 moments
+T+: 22 operators, 1012 entries, 132576 moments
+n0: 68 operators, 11967 entries, 140742 moments
+n1: 61 operators, 9772 entries, 140742 moments
+n2: 4 operators, 48 entries, 140742 moments
+stationarity: 31415 products, 831 closed conditions
+140742 moments, 786 equalities
+solver ready: 140741 moments, 786 equalities, 192 matrices
+    40     134s energy -0.798424 floor -1.823930 step 2.9e-01 gap 2.6e-03 rho 1.0e-02 rejected 0
+    60     143s energy -0.774745 floor -1.034378 step 1.8e-01 gap 1.6e-03 rho 1.0e-02 rejected 0
+    40      18s energy -0.769373 floor -0.820378 step 1.5e-01 gap 1.3e-03 rho 3.0e-03 rejected 0
+    60     411s energy -0.766902 floor -0.794978 step 1.3e-01 gap 1.1e-03 rho 3.0e-03 rejected 0
+    40      17s energy -0.765716 floor -0.768811 step 1.3e-01 gap 1.1e-03 rho 1.0e-03 rejected 0
+    60      27s energy -0.765105 floor -0.759045 step 1.2e-01 gap 1.0e-03 rho 1.0e-03 rejected 0
+    40      17s energy -0.764703 floor -0.744004 step 1.3e-01 gap 1.1e-03 rho 3.0e-04 rejected 0
+solver ready: 140741 moments, 786 equalities, 459 matrices

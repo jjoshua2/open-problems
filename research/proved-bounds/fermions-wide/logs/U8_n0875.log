@@ -1,0 +1,31 @@
+h: 384 operators, 403257 entries, 473188 moments
+h+: 384 operators, 403257 entries, 473910 moments
+q: 30 operators, 3166 entries, 473910 moments
+q+: 30 operators, 3166 entries, 473910 moments
+P: 27 operators, 1496 entries, 475565 moments
+P+: 27 operators, 1496 entries, 475565 moments
+T: 22 operators, 1012 entries, 475565 moments
+T+: 22 operators, 1012 entries, 475565 moments
+n0: 68 operators, 11967 entries, 482659 moments
+n1: 61 operators, 9772 entries, 482659 moments
+n2: 4 operators, 48 entries, 482659 moments
+stationarity: 34622 products, 877 closed conditions
+482659 moments, 830 equalities
+solver ready: 482658 moments, 830 equalities, 192 matrices
+    40      74s energy -0.262986 floor -301.882909 step 1.2e+00 gap 2.7e-03 rho 1.0e-01 rejected 0
+    80     155s energy -0.417143 floor -242.561708 step 8.4e-01 gap 1.9e-03 rho 1.0e-01 rejected 0
+   100     197s energy -0.448841 floor -236.717115 step 8.0e-01 gap 1.8e-03 rho 1.0e-01 rejected 0
+    40      75s energy -0.859568 floor -189.487859 step 2.2e+00 gap 5.2e-03 rho 3.0e-02 rejected 0
+    80     139s energy -0.977313 floor -158.939839 step 1.5e+00 gap 3.7e-03 rho 3.0e-02 rejected 0
+   100     174s energy -1.032951 floor -129.494787 step 1.3e+00 gap 3.2e-03 rho 3.0e-02 rejected 0
+solver ready: 482658 moments, 830 equalities, 192 matrices
+    40      59s energy -0.636868 floor -78.697134 step 2.1e+00 gap 8.5e-03 rho 3.0e-02 rejected 0
+    80     125s energy -0.740530 floor -25.768506 step 1.1e+00 gap 4.9e-03 rho 3.0e-02 rejected 0
+   100     159s energy -0.789725 floor -20.115657 step 9.1e-01 gap 5.1e-03 rho 3.0e-02 rejected 0
+    40      62s energy -0.830580 floor -8.475936 step 4.7e-01 gap 2.7e-03 rho 1.0e-02 rejected 0
+    80     133s energy -0.841670 floor -3.407524 step 1.9e-01 gap 1.0e-03 rho 1.0e-02 rejected 0
+   100     169s energy -0.843103 floor -2.670449 step 1.5e-01 gap 7.9e-04 rho 1.0e-02 rejected 0
+    40      68s energy -0.844678 floor -1.723771 step 1.7e-01 gap 8.9e-04 rho 3.0e-03 rejected 0
+    80     140s energy -0.845044 floor -1.206797 step 1.2e-01 gap 6.4e-04 rho 3.0e-03 rejected 0
+    40      70s energy -0.844875 floor -1.044864 step 1.4e-01 gap 7.1e-04 rho 1.0e-03 rejected 0
+    80     153s energy -0.845093 floor -0.957000 step 1.2e-01 gap 6.1e-04 rho 1.0e-03 rejected 0

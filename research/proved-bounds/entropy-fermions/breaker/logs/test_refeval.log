@@ -1,0 +1,8 @@
+3 sites, 4 states: basis 4.4e-16, bond and site terms 0.0e+00, carried operators 8.9e-16
+4 sites, 4 states: basis 4.4e-16, bond and site terms 0.0e+00, carried operators 8.9e-16
+4 sites, 3 states: basis 4.4e-16, bond and site terms 0.0e+00, carried operators 8.9e-16
+5 sites, 3 states: basis 8.9e-16, bond and site terms 0.0e+00, carried operators 1.8e-15
+small/tj5: explicit matrices -2.982773437387   refeval -2.982773437387   (1 symmetries)
+small/U8_5: explicit matrices -5.339373852967   refeval -5.339373852967   (1 symmetries)
+small/tj_star: explicit matrices -3.301571467851   refeval -3.301571467851   (8 symmetries)
+small/U8_star: explicit matrices -6.199870925781   refeval -6.199870925781   (8 symmetries)

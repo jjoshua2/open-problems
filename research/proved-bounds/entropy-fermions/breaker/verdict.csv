@@ -1,0 +1,168 @@
+instance,printed_floor,referee_value,floor_to_register,registered_now,registered_method,best_energy,certificates,verdict
+Hubbard/chain_24_O_10_8,-0.586338,-0.58633733,-0.586348,,,-0.56309964,chain_U8,register
+Hubbard/rectangular-10x16_160_O_70_8,-0.874033,-0.87403230,-0.874043,,,-0.71626,1.000 U8,register
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7434000000000001,1.000 U8_tm02,register
+Hubbard/rectangular-12x16_192_O_84_8,-0.874033,-0.87403230,-0.874043,,,-0.72212,1.000 U8,register
+Hubbard/rectangular-12x16_192_P_84_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.7562000000000001,1.000 U8,register
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7440000000000001,1.000 U8_tm02,register
+Hubbard/rectangular-14x16_224_P_98_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.7582990000000001,1.000 U8,register
+Hubbard/rectangular-16x32_512_P_224_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.752095,1.000 U8,register
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7371,1.000 U8_tm02,register
+Hubbard/rectangular-4x16_64_O_28_8,-0.874033,-0.87403230,-0.874043,,,-0.6853698,1.000 U8,register
+Hubbard/rectangular-4x16_64_PO_26_2,-1.455766,-1.45576547,-1.455766,,,-1.285265625,0.250 box4_U8_n0875 + 0.750 free,register
+Hubbard/rectangular-4x16_64_PO_26_8,-1.023687,-1.02368639,-1.023687,,,-0.853,1.000 box4_U8_n0875,register
+Hubbard/rectangular-4x16_64_PO_28_2,-1.444585,-1.44458431,-1.444585,,,-1.2611875,0.250 box4_U8_n0875 + 0.750 free,register
+Hubbard/rectangular-4x16_64_PO_28_8,-0.908293,-0.90829285,-0.908293,,,-0.7508328125,1.000 box4_U8_n0875,register
+Hubbard/rectangular-4x16_64_PO_30_2,-1.423705,-1.42370434,-1.423705,,,-1.21990625,0.250 box4_U8_n0875 + 0.750 free,register
+Hubbard/rectangular-4x16_64_PO_30_8,-0.792900,-0.79289931,-0.792900,,,-0.637875,1.000 box4_U8_n0875,register
+Hubbard/rectangular-4x16_64_PO_32_2,-1.376335,-1.37633463,-1.376335,,,-1.171078125,0.250 box4_U8_n1 + 0.750 free,register
+Hubbard/rectangular-4x16_64_PO_32_8,-0.601620,-0.60161906,-0.601620,,,-0.514421875,1.000 box4_U8_n1,register
+Hubbard/rectangular-4x8_32_PO_14_8,-0.908293,-0.90829285,-0.908293,,,-0.736390625,1.000 box4_U8_n0875,register
+Hubbard/rectangular-6x16_96_O_42_8,-0.874033,-0.87403230,,,,-0.70307,1.000 U8,do not register (trial cell; floor with slack -0.874043)
+Hubbard/rectangular-6x16_96_P_42_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.759349,1.000 U8,register
+Hubbard/rectangular-6x32_192_P_84_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.754454,1.000 U8,register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.738225,-0.73822460,-0.738235,-0.7849480,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6205999999999999,0.667 U12 + 0.333 U12_tm03,register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.748169,-0.74816890,-0.748179,-0.7986080,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6187,0.333 U12 + 0.667 U12_tm03,register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.758114,-0.75811320,-0.758124,-0.8122680,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.619,1.000 U12_tm03,register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.778482,-0.77848165,-0.778490,-0.8190980,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6202000000000001,0.750 U12_tm03 + 0.250 ../fermions at U=12 t2=-1/2,register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.798851,-0.79885010,-0.798856,-0.8259270,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.622,0.500 U12_tm03 + 0.500 ../fermions at U=12 t2=-1/2,register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.819219,-0.81921855,-0.819222,-0.8327570,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.624,0.250 U12_tm03 + 0.750 ../fermions at U=12 t2=-1/2,register
+Hubbard/rectangular-6x48_288_P_120_8,-0.956574,-0.95657397,-0.956584,-0.9668490,FSOS `U8_n0875`,-0.82606,1.000 U8,register
+Hubbard/rectangular-6x48_288_P_126_12,-0.728281,-0.72828030,-0.728291,-0.7712880,FSOS `U12_n0875`,-0.63156,1.000 U12,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.738225,-0.73822460,-0.738235,-0.7849480,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.622028,0.667 U12 + 0.333 U12_tm03,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.748169,-0.74816890,-0.748179,-0.7986080,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.615782,0.333 U12 + 0.667 U12_tm03,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.758114,-0.75811320,-0.758124,-0.8122680,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6118,1.000 U12_tm03,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.778482,-0.77848165,-0.778490,-0.8190980,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6134999999999999,0.750 U12_tm03 + 0.250 ../fermions at U=12 t2=-1/2,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.798851,-0.79885010,-0.798856,-0.8259270,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6162,0.500 U12_tm03 + 0.500 ../fermions at U=12 t2=-1/2,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.819219,-0.81921855,-0.819222,-0.8327570,FSOS `U12_n0875` + `U12_tm05_n0875`,-0.6202000000000001,0.250 U12_tm03 + 0.750 ../fermions at U=12 t2=-1/2,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.743404,-0.74340322,-0.743414,-0.7798570,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.636951,0.800 U12 + 0.200 U12_tp025_7,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.758527,-0.75852614,-0.758537,-0.7884250,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.643207,0.600 U12 + 0.400 U12_tp025_7,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.773650,-0.77364906,-0.773660,-0.7969930,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.649999,0.400 U12 + 0.600 U12_tp025_7,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.788772,-0.78877198,-0.788782,-0.8055610,FSOS `U12_n0875` + `U12_tp025_n0875`,-0.657689,0.200 U12 + 0.800 U12_tp025_7,register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.803895,-0.80389490,-0.803905,-0.8141300,FSOS `U12_tp025_n0875`,-0.6669,1.000 U12_tp025_7,register
+Hubbard/rectangular-6x48_288_P_126_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.754349,1.000 U8,register
+Hubbard/rectangular-6x48_288_P_132_8,-0.791491,-0.79149063,-0.791501,-0.8143040,FSOS `U8_n0875`,-0.680006,1.000 U8,register
+Hubbard/rectangular-6x64_384_P_168_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.754192,1.000 U8,register
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7426999999999999,1.000 U8_tm02,register
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7456,1.000 U8_tm02,register
+Hubbard/rectangular-8x16_128_O_56_8,-0.874033,-0.87403230,-0.874043,,,-0.71309,1.000 U8,register
+Hubbard/rectangular-8x16_128_O_60_8,-0.750220,-0.75021980,-0.750230,,,-0.60188,1.000 U8,register
+Hubbard/rectangular-8x16_128_P_56_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.7568,1.000 U8,register
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7419,1.000 U8_tm02,register
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7421,1.000 U8_tm02,register
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7433,1.000 U8_tm02,register
+Hubbard/rectangular-8x24_192_P_84_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.7545999999999999,1.000 U8,register
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7423000000000001,1.000 U8_tm02,register
+Hubbard/rectangular-8x32_256_P_112_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.7547,1.000 U8,register
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.742,1.000 U8_tm02,register
+Hubbard/rectangular-8x48_384_P_176_8,-0.791491,-0.79149063,-0.791501,-0.8143040,FSOS `U8_n0875`,-0.678749,1.000 U8,register
+Hubbard/square_100_PA_50_2,-1.370831,-1.28790300,,-1.2879030,FSOS `U2_n1`,,1.000 ../fermions at U=2 t2=0,do not register (registry has -1.2879030)
+Hubbard/square_100_PA_50_4,-1.051838,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_100_PA_50_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_100_PA_50_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_100_P_40_4,-1.305255,-1.24436200,,-1.1596530,HUB-PQG-L10-DOPED-EXT12,-1.11260534702,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.1596530)
+Hubbard/square_100_P_50_2,-1.341583,-1.28064788,,-1.1931170,HUB-PQG-L10-HALF-EXT12,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.1931170)
+Hubbard/square_100_P_50_4,-1.047001,-0.96575400,,-0.9047660,HUB-PQG-L10-U4-EXT12,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9047660)
+Hubbard/square_100_P_50_6,-0.772731,-0.73423700,,-0.7013270,HUB-PQG-L10-U6-EXT12,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7013270)
+Hubbard/square_100_P_50_8,-0.579707,-0.57970610,,-0.5672390,HUB-PQG-L10-U8-EXT12,,1.000 U8_n1,do not register (registry has -0.5672390)
+Hubbard/square_1024_P_448_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.758727,1.000 U8,register
+Hubbard/square_1024_P_448_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7476,1.000 U8_tm02,register
+Hubbard/square_144_PA_72_2,-1.367750,-1.28790300,,-1.2879030,FSOS `U2_n1`,,1.000 ../fermions at U=2 t2=0,do not register (registry has -1.2879030)
+Hubbard/square_144_PA_72_4,-1.051838,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_144_PA_72_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_144_PA_72_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_144_P_58_4,-1.301786,-1.23816900,,-1.2381690,FSOS `U4_n0875`,-1.1076481523680557,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.2381690)
+Hubbard/square_144_P_60_10,-0.890103,-0.89010213,-0.890113,-0.9147100,FSOS `U12_n0875` + `U8_n0875`,-0.76179,0.500 U12 + 0.500 U8,register
+Hubbard/square_144_P_60_15,-0.782977,-0.78297667,-0.782987,-0.8625720,FSOS `U12_n0875`,-0.6669,1.000 U15_7,register
+Hubbard/square_144_P_60_2,-1.438703,-1.40330759,,-1.4033080,FSOS `U4_n0875` + `free`,-1.295,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.4033080)
+Hubbard/square_144_P_60_4,-1.254397,-1.20720300,,-1.2072030,FSOS `U4_n0875`,-1.0751,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.2072030)
+Hubbard/square_144_P_60_6,-1.081889,-1.08188848,-1.081894,-1.0870260,FSOS `U4_n0875` + `U8_n0875`,-0.92516,0.500 U8 + 0.500 ../fermions at U=4 t2=0,register
+Hubbard/square_144_P_63_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.7574718002430556,1.000 U8,register
+Hubbard/square_144_P_63_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.74425,1.000 U8_tm02,register
+Hubbard/square_144_P_72_2,-1.347277,-1.28444385,,-1.2116310,HUB-PQG-L12-U2-MIN,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.2116310)
+Hubbard/square_144_P_72_4,-1.049532,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_144_P_72_6,-0.772731,-0.73423700,,-0.7258270,HUB-PQG-L12-U6-MIN,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7258270)
+Hubbard/square_144_P_72_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_196_PA_98_2,-1.365896,-1.29685641,,-1.2968570,FSOS `U4_n1` + `free`,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.2968570)
+Hubbard/square_196_PA_98_4,-1.057807,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_196_PA_98_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_196_PA_98_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_196_P_98_2,-1.350784,-1.28678187,,-1.2867820,FSOS `U4_n1` + `free`,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.2867820)
+Hubbard/square_196_P_98_4,-1.051091,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_196_P_98_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_196_P_98_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_256_O_112_8,-0.874033,-0.87403230,-0.874043,,,-0.728,1.000 U8,register
+Hubbard/square_256_O_112_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,,,-0.7097,1.000 U8_tm02,register
+Hubbard/square_256_PA_107_8,-0.951416,-0.95141511,-0.951426,-0.9620820,FSOS `U8_n0875`,-0.823329,1.000 U8,register
+Hubbard/square_256_PA_128_2,-1.364695,-1.28790300,,-1.2879030,FSOS `U2_n1`,,1.000 ../fermions at U=2 t2=0,do not register (registry has -1.2879030)
+Hubbard/square_256_PA_128_4,-1.051838,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_256_PA_128_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_256_PA_128_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_256_P_106_8,-0.966892,-0.96689168,-0.966902,-0.9763830,FSOS `U8_n0875`,-0.837877,1.000 U8,register
+Hubbard/square_256_P_108_8,-0.935939,-0.93593855,-0.935949,-0.9477810,FSOS `U8_n0875`,-0.811984,1.000 U8,register
+Hubbard/square_256_P_109_8,-0.920462,-0.92046199,-0.920472,-0.9334800,FSOS `U8_n0875`,-0.798962,1.000 U8,register
+Hubbard/square_256_P_110_8,-0.904986,-0.90498543,-0.904996,-0.9191790,FSOS `U8_n0875`,-0.785301,1.000 U8,register
+Hubbard/square_256_P_111_8,-0.889509,-0.88950886,-0.889519,-0.9048780,FSOS `U8_n0875`,-0.771957,1.000 U8,register
+Hubbard/square_256_P_112_4,-1.241864,-1.16075400,,-1.1607540,FSOS `U4_n0875`,-1.029162,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.1607540)
+Hubbard/square_256_P_112_6,-1.017394,-1.01739315,-1.017399,-1.0256650,FSOS `U4_n0875` + `U8_n0875`,-0.865923,0.500 U8 + 0.500 ../fermions at U=4 t2=0,register
+Hubbard/square_256_P_112_8,-0.874033,-0.87403230,-0.874043,-0.8905770,FSOS `U8_n0875`,-0.760115,1.000 U8,register
+Hubbard/square_256_P_112_8_t12_-0.1,-0.870546,-0.87054595,-0.870556,-0.8876740,FSOS `U8_n0875` + `U8_tm02_n0875`,-0.737,0.500 U8 + 0.500 U8_tm02,register
+Hubbard/square_256_P_112_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.7466,1.000 U8_tm02,register
+Hubbard/square_256_P_112_8_t12_-0.3,-0.899933,-0.89993200,-0.899942,-0.9519250,FSOS `U12_tm05_n0875` + `U8_tm02_n0875` + `free`,-0.73752,1.000 U8_tm03_7,register
+Hubbard/square_256_P_113_8,-0.858556,-0.85855574,-0.858566,-0.8762760,FSOS `U8_n0875`,-0.744552,1.000 U8,register
+Hubbard/square_256_P_114_4,-1.226982,-1.14333600,,-1.1433360,FSOS `U4_n0875`,-1.008494,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.1433360)
+Hubbard/square_256_P_114_6,-0.993208,-0.99320759,-0.993213,-1.0026550,FSOS `U4_n0875` + `U8_n0875`,-0.840579,0.500 U8 + 0.500 ../fermions at U=4 t2=0,register
+Hubbard/square_256_P_114_8,-0.843080,-0.84307918,-0.843090,-0.8619740,FSOS `U8_n0875`,-0.730384,1.000 U8,register
+Hubbard/square_256_P_115_8,-0.827603,-0.82760261,-0.827613,-0.8476730,FSOS `U8_n0875`,-0.715837,1.000 U8,register
+Hubbard/square_256_P_116_8,-0.812127,-0.81212605,-0.812137,-0.8333720,FSOS `U8_n0875`,-0.701353,1.000 U8,register
+Hubbard/square_256_P_117_8,-0.796650,-0.79664949,-0.796660,-0.8190710,FSOS `U8_n0875`,-0.68678,1.000 U8,register
+Hubbard/square_256_P_118_8,-0.781173,-0.78117293,-0.781183,-0.8047700,FSOS `U8_n0875`,-0.672148,1.000 U8,register
+Hubbard/square_256_P_120_8,-0.750220,-0.75021980,-0.750230,-0.7761680,FSOS `U8_n0875`,-0.640529,1.000 U8,register
+Hubbard/square_256_P_128_2,-1.353090,-1.28831895,,-1.2883190,FSOS `U4_n1` + `free`,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.2883190)
+Hubbard/square_256_P_128_4,-1.052115,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_256_P_128_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_256_P_128_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_36_O_16_8,-0.846519,-0.84651841,-0.846529,,,-0.6573063,1.000 U8,register
+Hubbard/square_36_O_17_8,-0.736463,-0.73646286,-0.736473,,,-0.5599001,1.000 U8,register
+Hubbard/square_36_PA_18_2,-1.388944,-1.28790300,,-1.2879030,FSOS `U2_n1`,,1.000 ../fermions at U=2 t2=0,do not register (registry has -1.2879030)
+Hubbard/square_36_PA_18_4,-1.051838,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_36_PA_18_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_36_PA_18_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_36_P_12_4,-1.393371,-1.39337032,,-1.4052500,HUB-COUPLING-TRANSFER (HUB33-GF),-1.1840991917305557,0.500 U8 + 0.278 free + 0.222 free,do not register (trial cell; floor with slack -1.393376)
+Hubbard/square_36_P_18_2,-1.311594,-1.26065478,,-1.1630100,HUB-FIN-PQG-DIRECT,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.1630100)
+Hubbard/square_36_P_18_4,-1.033673,-0.96575400,,-0.8844020,HUB-FIN-PQG-DIRECT,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.8844020)
+Hubbard/square_36_P_18_6,-0.772731,-0.73423700,,-0.6912170,HUB-EXT36-SMALL,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.6912170)
+Hubbard/square_36_P_18_8,-0.579707,-0.57970610,,-0.5594940,HUB-EXT36-SMALL,,1.000 U8_n1,do not register (registry has -0.5594940)
+Hubbard/square_36_P_24_4,-0.373187,-0.37318638,,-0.4641340,HUB-COUPLING-TRANSFER (weighted_2x4_half),0.14925612484305556,0.500 U8_n1 + 0.278 free + 0.222 free,do not register (trial cell; floor with slack -0.373192)
+Hubbard/square_400_P_175_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.74382,1.000 U8_tm02,register
+Hubbard/square_50_P_21_8,-0.943368,-0.94336730,-0.943378,,,-0.823276,1.000 U8,register
+Hubbard/square_576_P_252_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.74585,1.000 U8_tm02,register
+Hubbard/square_64_O_28_8,-0.874033,-0.87403230,,,,-0.69952,1.000 U8,do not register (trial cell; floor with slack -0.874043)
+Hubbard/square_64_O_31_8,-0.688314,-0.68831355,-0.688324,,,-0.53226028,1.000 U8,register
+Hubbard/square_64_PA_32_2,-1.376527,-1.28790300,,-1.2879030,FSOS `U2_n1`,,1.000 ../fermions at U=2 t2=0,do not register (registry has -1.2879030)
+Hubbard/square_64_PA_32_4,-1.051838,-0.96575400,,-0.9657540,FSOS `U4_n1`,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.9657540)
+Hubbard/square_64_PA_32_6,-0.772731,-0.73423700,,-0.7342370,FSOS `U6_n1`,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.7342370)
+Hubbard/square_64_PA_32_8,-0.579707,-0.57970610,-0.579717,-0.5868020,FSOS `U8_n1`,,1.000 U8_n1,register
+Hubbard/square_64_P_14_4,-1.327128,-1.19952426,,-1.1995250,FSOS `free`,-1.07147806,0.556 free + 0.444 free,do not register (registry has -1.1995250)
+Hubbard/square_64_P_22_4,-1.386330,-1.36977500,,-1.3697750,FSOS `U4_n0875`,-1.18513552,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.3697750)
+Hubbard/square_64_P_25_4,-1.320929,-1.26526400,,-1.2652640,FSOS `U4_n0875`,-1.13048,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.2652640)
+Hubbard/square_64_P_25_8,-1.059752,-1.05975105,,-0.9872780,HUB-FIN-PQG-DIRECT,-0.914828125,1.000 U8,do not register (registry has -0.9872780)
+Hubbard/square_64_P_28_4,-1.228070,-1.16075400,,-1.0737060,HUB-FIN-PQG-DIRECT,-1.01391,1.000 ../fermions at U=4 t2=0,do not register (registry has -1.0737060)
+Hubbard/square_64_P_28_8,-0.874033,-0.87403230,,-0.8035110,HUB-PQG-458-ATTRIB,-0.7532,1.000 U8,do not register (registry has -0.8035110)
+Hubbard/square_64_P_28_8_t12_-0.2,-0.867060,-0.86705960,-0.867070,-0.8847720,FSOS `U8_tm02_n0875`,-0.75058,1.000 U8_tm02,register
+Hubbard/square_64_P_32_2,-1.331507,-1.27393039,,-1.1797050,HUB-EXT36-HALF,,0.500 free + 0.500 ../fermions at U=4 t2=0,do not register (registry has -1.1797050)
+Hubbard/square_64_P_32_4,-1.042523,-0.96575400,,-0.8909600,HUB-EXT36-HALF,,1.000 ../fermions at U=4 t2=0,do not register (registry has -0.8909600)
+Hubbard/square_64_P_32_6,-0.772731,-0.73423700,,-0.6959310,HUB-EXT36-HALF,,1.000 ../fermions at U=6 t2=0,do not register (registry has -0.6959310)
+Hubbard/square_64_P_32_8,-0.579707,-0.57970610,,-0.5640920,HUB-FIN-PQG-DIRECT,,1.000 U8_n1,do not register (registry has -0.5640920)
+tJ/rectangular-4x8_32_O_h4_J0.4,-0.687067,-0.68706658,-0.687077,,,-0.5921438541,tj04,register
+tJ/rectangular-6x16_96_PO_h8_J0.35,-0.598650,-0.59864929,-0.598660,,,-0.5470833333333334,tj035,register
+tJ/rectangular-6x8_48_O_h6_J0.4,-0.693948,-0.69394789,-0.693958,,,-0.6062777596,tj04,register
+tJ/rectangular-8x10_80_O_h10_J0.4,-0.699206,-0.69920547,-0.699216,,,-0.6178,tj04,register
+tJ/rectangular-8x12_96_O_h12_J0.4,-0.700466,-0.70046527,-0.700476,,,-0.62188,tj04,register
+tJ/square_144_O_h18_J0.4,-0.703701,-0.70370018,-0.703711,,,-0.63032,tj04,register
+tJ/square_18_P_h2_J0.4,-0.698076,-0.69807598,-0.698086,-0.7201908,TJ10,,tj04_box8,register
+tJ/square_26_P_h2_J0.4,-0.637560,-0.63755974,-0.637570,-0.6571498,TJ10,,tj04_box8,register
+tJ/square_26_P_h4_J0.4,-0.773722,-0.77372128,-0.773732,-0.7989920,TJ10,,tj04_box8,register
+tJ/square_64_O_h1_J0.333333,-0.419542,-0.41954156,-0.419552,,,-0.3800989583328125,tj033,register
+tJ/square_64_O_h8_J0.4,-0.697270,-0.69726957,-0.697280,,,-0.61212,tj04,register
+tJ/square_64_P_h8_J0.4,-0.709289,-0.70928880,-0.709299,-0.7458012,TJ10,-0.66554215612,tj04,register

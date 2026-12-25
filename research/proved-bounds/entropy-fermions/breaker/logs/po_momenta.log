@@ -1,0 +1,4 @@
+box4_U8_n0875 on 4 x 32: least eigenvalue at 256 momenta 6.030e-06; value -0.908292851 (author), -0.908292851 (referee of ../fermions), slope 1.8462967, density 0.875
+box4_U8_n0875 on 4 x 16: least eigenvalue at 128 momenta 6.030e-06; value -0.908292851 (author), -0.908292851 (referee of ../fermions), slope 1.8462967, density 0.875
+box4_U8_n1 on 4 x 32: least eigenvalue at 256 momenta 8.477e-06; value -0.601619064 (author), -0.601619064 (referee of ../fermions), slope 3.5454029, density 1.0
+box4_U8_n1 on 4 x 16: least eigenvalue at 128 momenta 8.477e-06; value -0.601619064 (author), -0.601619064 (referee of ../fermions), slope 3.5454029, density 1.0

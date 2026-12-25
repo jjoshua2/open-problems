@@ -1,0 +1,7 @@
+Hubbard/square_64_PO_32_8 | -0.579717 | -0.500453125 | None | 1.000 U8_n1
+Hubbard/square_16_O_7_8 | -0.874043 | -0.6326183559746346 | None | 1.000 U8
+Hubbard/square_16_O_8_8 | -0.579717 | -0.4255259041526237 | None | 1.000 U8_n1
+tJ/square_16_O_h2_J0.4 | -0.678049 | -0.56436 | None | tj04
+Hubbard/square_288_P_120_2 | -1.439740 | -1.29563 | None | line from the exact energy at U = 0 (-1.600791) to U8 (-0.956584)
+Hubbard/square_288_P_120_4 | -1.278688 | -1.0725600000000002 | None | line from the exact energy at U = 0 (-1.600791) to U8 (-0.956584)
+Hubbard/square_288_P_120_6 | -1.117636 | -0.91859 | None | line from the exact energy at U = 0 (-1.600791) to U8 (-0.956584)

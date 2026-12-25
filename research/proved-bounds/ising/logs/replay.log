@@ -1,0 +1,6 @@
+8x8pp h 3.05 proved -3.27263048 mismatch 2.63e-02 positivity 4.39e-09 rounding 4.93e-10
+8x8pp 3.05: below the stored floor -3.24600176
+
+real	0m51.572s
+user	0m39.296s
+sys	0m1.832s

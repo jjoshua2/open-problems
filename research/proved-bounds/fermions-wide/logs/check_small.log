@@ -1,0 +1,11 @@
+U=8.0 t'=0.0 3x4 4+4: floor -1.271608 exact -1.053338
+U=8.0 t'=0.0 3x4 antiperiodic 4+4: floor -1.270036 exact -0.976592
+U=8.0 t'=0.0 4x3 antiperiodic 4+4: floor -1.279551 exact -1.015507
+U=8.0 t'=0.0 3x4 antiperiodic 3+3: floor -1.404692 exact -1.012752
+U=8.0 t'=0.0 4x4 3+3: floor -1.507256 exact -0.920221
+U=8.0 t'=0.0 4x4 antiperiodic 3+3: floor -1.505685 exact -0.914170
+U=8.0 t'=0.0 3x3 3+3: floor -1.347613 exact -1.038067
+
+real	1m55.025s
+user	1m25.698s
+sys	0m1.459s
