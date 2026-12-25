@@ -3797,3 +3797,5 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Hchain/chain_10_O_R1_ccpvdz | -756873/1000000 Ha | -756873/100000 | HC-GAUSSIAN-CONTRACT | ready, directed interval with independent numerical diagnosis |
 | Hchain/chain_10_O_R3.6_ccpvdz | -123769/200000 Ha | -123769/20000 | HC-GAUSSIAN-RANGE | ready, independent interval replay |
 | Hchain/chain_30_O_R1.8_ccpvdz | -793137/1000000 Ha | -2379411/100000 | HC-GAUSSIAN-RANGE | ready, independent interval replay |
+
+| Hchain/chain_10_O_R1.8_ccpvqz | -770377/1000000 Ha | -770377/100000 | HC-GAUSSIAN-CONTRACT | ready, directed intervals and independent numerical check ([replay](research/certified-hchain-gaussian-range/qz_registered.json)) |
