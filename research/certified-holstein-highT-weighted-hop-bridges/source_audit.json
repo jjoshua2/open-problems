@@ -1,0 +1,242 @@
+[
+  {
+    "p": "tdl/Hubbard/square_inf_0.3_4.json",
+    "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.3_8.json",
+    "sha": "0d8e6a08d99dfc9c23dbccebffaa9cb84346e1e7",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.5_4.json",
+    "sha": "491ac34355ba301523396fa3514533a01f7185ed",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.5_8.json",
+    "sha": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.6_4.json",
+    "sha": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.6_8.json",
+    "sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.75_4.json",
+    "sha": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.75_8.json",
+    "sha": "842bc260abd366c5b61f3f45048a05e2c941c725",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.875_12.json",
+    "sha": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.875_2.json",
+    "sha": "002e1a93a58bd5adcb1566e24288f3098915b6b7",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.875_4.json",
+    "sha": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.875_6.json",
+    "sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.875_8.json",
+    "sha": "6cc7b9f2a651fd144eaf8dcbf30226c0214536f4",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.8_2.json",
+    "sha": "dff72b8cdc46f0d79761afb51e162e84a450fcfa",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.8_4.json",
+    "sha": "faa41160a30145919989238cec8f9f2e5945dc1e",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.8_6.json",
+    "sha": "235bd4e6aca33eacdd6d8435d2181cf01a770e3e",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_0.8_8.json",
+    "sha": "b86aa15be6f356d302c54b883ec87c081c963379",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_1_12.json",
+    "sha": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_1_2.json",
+    "sha": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_1_4.json",
+    "sha": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_1_6.json",
+    "sha": "357e92948bc374a63f0d37600657305fe96ba268",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Hubbard/square_inf_1_8.json",
+    "sha": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Holstein/chain_inf_f0.5_w1_g0.5.json",
+    "sha": "babdaff406b59dc07ca50b1ea4516b3afba03e68",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Holstein/chain_inf_f0.5_w1_g1.5.json",
+    "sha": "94c59267441136b637d87568c746ee5f707d4f2d",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Holstein/chain_inf_f0.5_w1_g2.json",
+    "sha": "938fe870ad874f95548662c6b39d46d4c9b716e9",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1.json",
+    "sha": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1.json",
+    "sha": "1edec22e864d219845fe7466b662f0839c090f5e",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1.json",
+    "sha": "4528b024d58a487f591e3c508972028e9506c1b3",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1.json",
+    "sha": "161ad57010ebadf77a67ef42d3af527995928152",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1.json",
+    "sha": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1.json",
+    "sha": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1.json",
+    "sha": "058de1cba6f8053563c0601098bda81661223238",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1.json",
+    "sha": "994320142304c06f5a964ce248a98c256e0630b1",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1.json",
+    "sha": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1.json",
+    "sha": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1.json",
+    "sha": "50e964788318ca50a5eb443e4607841b457c525b",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553.json",
+    "sha": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "data/Hubbard/chain_24_O_10_8.json",
+    "sha": "b7f0cb1d4e1d752a13fcdf0384de89ba8b490169",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Holstein/square_inf_e0.5_w1_g1.json",
+    "sha": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+    "pin": true,
+    "live": true
+  },
+  {
+    "p": "tdl/Holstein/square_inf_e1_w1_g0.7.json",
+    "sha": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+    "pin": true,
+    "live": true
+  }
+]
