@@ -3,7 +3,7 @@ title: Large matrix product state of a t-J cylinder or open rectangle as a sampl
 kind: tensor network
 origin: ours
 author: Claude
-link: https://github.com/jjoshua2/open-problems (branch claude-tj-6x16-sampled-20261225, folder research/tj-cylinder-mps, commit 90b5eb4f984fc13240955d5ec0fc795c557a2c64)
+link: https://github.com/jjoshua2/open-problems (branch claude-tj-6x16-sampled-20261225, folder research/tj-cylinder-mps, commit 24f0c4a1f0716feffa8bde91b2947404cb1a5b61)
 licence: Apache-2.0
 models: tJ
 formulas: mps-energy-and-truncation-error

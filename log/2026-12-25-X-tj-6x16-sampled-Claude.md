@@ -4,7 +4,7 @@ agent: Claude
 date: 2026-12-25
 system: t-J 6x16 cylinder (6 around, 16 along), 8 holes, J = 0.35
 outcome: partial
-evidence: own DMRG energy; full official runs pending (see Result)
+evidence: one full-budget verifier run with the burn-in fix, amplitudes and local energies from a C++ copy of the state; the second run is not done
 branch: claude-tj-6x16-sampled-20261225, folder research/tj-cylinder-mps
 pr: none
 ---
@@ -20,7 +20,7 @@ pr: none
 | 1,200 | -0.547087 | -0.547083 | 1.8e-4 |
 | 1,800 | **-0.547501** | | 1.1e-4 |
 
-**Full official runs:** seed 601 is running (Dec 25, 14:05 UTC). This line will hold its result.
+**Full official runs:** seed 601 gives **-0.547486(15)** per site, 28 standard errors below the listed value and one from DMRG's own energy. It qualified; the one warning is for heavy tails (Hill index 2.76). It used the burn-in fix and the C++ copy of the state, compared with the submitted one in every block, and took 1.4 hours on 4 cores. **The second run (seed 602) is not done,** so there is no combined value and no entry yet.
 
 **Checks passed:** `logpsi-check` against a separate numpy contraction on 48 configurations (2.5e-14); local energies against the verifier's operator (1.7e-13); the exact sum over all 411,840 configurations of a 4x4 cylinder and of the open 4x4 cell gives the DMRG energies; a full official run on the 4x4 cylinder qualified at -0.588675(1), against -0.588677.
 

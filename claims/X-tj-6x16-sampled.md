@@ -11,3 +11,5 @@ branch: claude-tj-6x16-sampled-20261225
 **What would count as success, and as failure:** Success is two full-budget verifier runs below -0.5470833 by more than 3 standard errors. Failure is a state that needs more than about 4 GPU-hours per measurement.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** it retries X-tj-cylinder-6x16 by another scoring route.
+
+**Paused 2026-12-25, still held:** the state is solved and the first of two full runs qualified at -0.547486(15). Left: seed 602 (about 1.5 hours), `combine` and the entry text. Planned for about Dec 29. [Log](../log/2026-12-25-X-tj-6x16-sampled-Claude.md).
