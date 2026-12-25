@@ -1,0 +1,17 @@
+{"n": 1, "P": 7676, "Q": 10176, "Bnnz": 10678, "minimum_scaled_margin": "3999993377973085170704000000000000000000000", "denominator": "4000000000000000000000000000000000000", "min_margin_float": 999998.3444932713, "lambda": "-341/1000", "vector_sha256": "b0b08ad2e4e75a9edd2b09ccf0d73c52a76c2802ee3a7f4f45defc6e2d83034a"} sec 0.16541484300978482
+{"n": 2, "P": 168805, "Q": 304611, "Bnnz": 355976, "minimum_scaled_margin": "3999988370421876714300000000000000000000000", "denominator": "4000000000000000000000000000000000000", "min_margin_float": 999997.0926054692, "lambda": "-341/1000", "vector_sha256": "aadb4a316ba2f9143acbca31660cdafe19757cd9abf092467d3878aa18deb01f"} sec 6.029657717997907
+{"n": 3, "P": 366546, "Q": 764100, "Bnnz": 950938, "minimum_scaled_margin": "3999985975872149200776800000000000000000000", "denominator": "4000000000000000000000000000000000000", "min_margin_float": 999996.4939680373, "lambda": "-341/1000", "vector_sha256": "7c0980b633df083c447aa4b1bb9d053e85c6ea7fc57393ad8653c8be254a6f3c"} sec 13.596500989995548
+{'id': 'Holstein/chain_inf_f0.5_w1_g1.5', 'floor': '-733/500', 'floor_float': -1.466, 'prior_floor': '-1.4774418', 'gain': 0.0114418, 'sectors': [{'n': 1, 'P': 7676, 'Q': 10176, 'Bnnz': 10678, 'minimum_scaled_margin': '3999993377973085170704000000000000000000000', 'denominator': '4000000000000000000000000000000000000', 'min_margin_float': 999998.3444932713, 'lambda': '-341/1000', 'vector_sha256': 'b0b08ad2e4e75a9edd2b09ccf0d73c52a76c2802ee3a7f4f45defc6e2d83034a'}, {'n': 2, 'P': 168805, 'Q': 304611, 'Bnnz': 355976, 'minimum_scaled_margin': '3999988370421876714300000000000000000000000', 'denominator': '4000000000000000000000000000000000000', 'min_margin_float': 999997.0926054692, 'lambda': '-341/1000', 'vector_sha256': 'aadb4a316ba2f9143acbca31660cdafe19757cd9abf092467d3878aa18deb01f'}, {'n': 3, 'P': 366546, 'Q': 764100, 'Bnnz': 950938, 'minimum_scaled_margin': '3999985975872149200776800000000000000000000', 'denominator': '4000000000000000000000000000000000000', 'min_margin_float': 999996.4939680373, 'lambda': '-341/1000', 'vector_sha256': '7c0980b633df083c447aa4b1bb9d053e85c6ea7fc57393ad8653c8be254a6f3c'}]}
+independent P completeness/Q-side row 1 7676 10176 edges 8413 cross 10678 margin 999998.344515913
+sec 0.1463369849952869
+independent P completeness/Q-side row 2 168805 304611 edges 368072 cross 355976 margin 999997.0926553753
+sec 4.008618343999842
+independent P completeness/Q-side row 3 366546 764100 edges 1107652 cross 950938 margin 999996.4940640514
+sec 11.488219769002171
+independent exact floor -733/500
+cover 7 exact
+cover 8 exact
+cover 15 exact
+cover 64 exact
+shifted PH exact all 64 electron states
+{'id': 'Holstein/chain_51_O_f25_w1_g1.5', 'sha': '5308af412ce57553604e935e14050183869bfd18', 'tdl_floor': '-733/500', 'finite_total': '-73641/1000', 'lower_float': -73.641, 'prior_weighted_total': '-74.2245318', 'gain': 0.5835318, 'stated_variational': '-708626288747/10000000000'}

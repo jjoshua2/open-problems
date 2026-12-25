@@ -1,0 +1,3 @@
+# Energy-shaped adaptive six-site Holstein all-phonon lower
+
+Join three numbered archive parts in order. Complete proof SHA256 42486f2825cae1a38f1984d2d12b2e7eb9705b6851b45c3f35458a8feb2a3d0e; independent audit SHA256 0125f8ebe56b11fa95acd75af443f9d5a544efdd604b020b14fb76afb485f449. State-dependent finite P completeness, piecewise geometric/coherent high occupation weight, all infinite Q, exact Schur positive rows including all electron and phonon P/Q edges. Complete independent integer row checks and fresh root replay pass all three sectors, exact PH and translated coverage and finite transfer. g=1.5 TDL −733/500, finite 51-site total −73641/1000. Previous four-site proof and earlier negative λ−.340 retained; no claim of exact ground state or upstream lower acceptance.
