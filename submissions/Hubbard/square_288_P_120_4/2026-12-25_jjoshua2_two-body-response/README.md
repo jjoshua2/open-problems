@@ -15,7 +15,8 @@ Energy -1.077835 ± 0.000070 per site, from the verifier's `score` with a reduce
 
 **Nothing but one number was trained on this cell.** psi and the coefficients c_k are those of our 12x12 state at the same coupling and filling. The pair function was rebuilt for the 288 sites, and the coefficients were multiplied by 0.9, fitted on 3,072 samples.
 
-**Training.** On 12x12, by stochastic reconfiguration on a CPU, then linear fits of the coefficients. No other entry's checkpoint was used.
+**Training.** On 12x12 (60+60 electrons, U = 4), by stochastic reconfiguration on a CPU, then linear fits of the coefficients on samples.
+The tables start from our 12x12 states at other couplings. The first of that line come from our 6x16 entry (#225), whose orbitals and pair factors started from the published 6x48 stripe states of alkaplan/qmbl-hubbard-6x48 (Apache-2.0), which are built on VarBench. The response follows entry #118 (scidis, MIT licence), whose state has a linear two-body response of this kind; no parameter of #118 is used.
 
 **Code.** `research/hubbard-tilted/entry/` at the commit in `metadata.yaml`; the README one folder up lists the steps. `host_state.py` is the log Psi for the verifier: a `python:` state that compiles `host.cpp` with g++ on first use, in double precision. It evaluates a configuration by update formulas from a nearby one.
 Code and checkpoint are Apache-2.0.
