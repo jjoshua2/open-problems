@@ -38,3 +38,17 @@ Free energy of unpolarized 3D uniform electron gas at r_s=2, T=T_F: **[−0.8215
 ### Research-only extension: density and reduced temperature
 
 At \(T=T_F\), new exact outward intervals (Ha/e): \(r_s=1\) **[−2.633437, −2.395479]** and \(r_s=4\) **[−0.297648, −0.221367]**. The bounds derive from exact dilation to the same fixed-sector reference model; joint concavity and fixed variational free-energy planes extend to \(0<r_s\le4\), \(0\le T/T_F\le1\). Off-leaderboard, mathematical validity conditional on the independently verified thermodynamic anchor (not upstream acceptance). No phase or entropy conclusion. [Full proof, directed replays, credits and failed screens](research/lts-thermal-density-temperature-surface).
+
+## Research-only infinite square Bose–Hubbard, unit filling
+
+No official infinite Bose–Hubbard QMBL instance was found: the eight official instances are finite periodic squares. These are separately recorded mathematical liminf/limsup energy per site bounds at hopping t=1, not counted as QMBL finite or actual TDL instances.
+
+| U/t | Rigorous lower/site | Rigorous upper/site |
+|---:|---:|---:|
+| 8.5 | −1.635004 | −1.2874764335 |
+| 16 | −0.712443 | −0.502918059 |
+| 16.8 | −0.629916 | −0.4624648882 |
+| 17 | −0.6206068125 | −0.453721511 |
+| 20 | −0.480969 | −0.378551843 |
+
+[Exact compact-window momentum SOS proof and number-projected finite-depth rational circuit trial, full independent audit and fresh representative root replay](research/certified-bose-hubbard-tdl-window-circuit). The window lower is not a finite-cell fit and covers the entire boson Hilbert space. Coupling concavity and fixed-state affine upper planes give a continuous rigorous envelope, but not a phase-transition or critical-coupling proof. None of the eight existing finite lower floors was beaten by this TDL transfer.

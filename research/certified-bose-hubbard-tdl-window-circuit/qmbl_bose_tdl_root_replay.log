@@ -1,0 +1,47 @@
+all Gram rows/entries 36 3964 55056
+all Gram rows/entries 36 3964 55056
+all Gram rows/entries 28 2462 33328
+all Gram rows/entries 10 352 4260
+all Gram rows/entries 10 352 4260
+PSD 36 202 lift exact 859/8589934592 worst exact 30388275098244301/604462909807314587353088
+PSD 36 202 lift exact 859/8589934592 worst exact 15142601857835181/302231454903657293676544
+PSD 28 202 lift exact 859/8589934592 worst exact 60515959454228505/1208925819614629174706176
+PSD 10 202 lift exact 859/8589934592 worst exact 60499879777149297/1208925819614629174706176
+PSD 10 202 lift exact 859/8589934592 worst exact 60448340803628175/1208925819614629174706176
+exact floor, value, payment -157479/250000 -0.6299154906058766 -0.6299142922998954 1.1983059812521609e-06 seconds 40.00579905509949
+{"floor": "-157479/250000", "U": "84/5", "Lgrid": 20, "opts": {"top": 2, "dressed": 1, "two": 1, "pairs": 1, "density": 1, "double": 1, "wrap": false, "reach": 3.0}}
+L 14 n 36 orbits 3964 entries 55056 window 11 rmax 3 D4/noalias/correlation PASS
+L 14 n 36 orbits 3964 entries 55056 window 11 rmax 3 D4/noalias/correlation PASS
+L 14 n 28 orbits 2450 entries 33328 window 11 rmax 3 D4/noalias/correlation PASS
+L 14 n 10 orbits 352 entries 4260 window 11 rmax 3 D4/noalias/correlation PASS
+L 14 n 10 orbits 352 entries 4260 window 11 rmax 3 D4/noalias/correlation PASS
+L 20 n 36 orbits 3964 entries 55056 window 17 rmax 3 D4/noalias/correlation PASS
+L 20 n 36 orbits 3964 entries 55056 window 17 rmax 3 D4/noalias/correlation PASS
+L 20 n 28 orbits 2450 entries 33328 window 17 rmax 3 D4/noalias/correlation PASS
+L 20 n 10 orbits 352 entries 4260 window 17 rmax 3 D4/noalias/correlation PASS
+L 20 n 10 orbits 352 entries 4260 window 17 rmax 3 D4/noalias/correlation PASS
+TDL 17/2 lower -408751/250000 upper -2574952867/2000000000 projected_8.5 prior transferable patch gain 16249/250000
+TDL 16 lower -712443/1000000 upper -502918059/1000000000 projected_16 prior transferable patch gain 137557/1000000
+TDL 84/5 lower -157479/250000 upper -2312324441/5000000000 projected_16.8 prior transferable patch gain 43021/250000
+TDL 17 lower -9929709/16000000 upper -453721511/1000000000 projected_17 prior transferable patch gain 2710291/16000000
+TDL 20 lower -480969/1000000 upper -378551843/1000000000 mott_20 prior transferable patch gain 179031/1000000
+finite nonwin BoseHubbard/square_64_P_b64_U17 exact transferable lower -9929709/16000000 existing stronger finite -548319/1000000
+finite nonwin BoseHubbard/square_64_P_b64_U8.5 exact transferable lower -408751/250000 existing stronger finite -390527/250000
+finite nonwin BoseHubbard/square_100_P_b100_U20 exact transferable lower -480969/1000000 existing stronger finite -435383/1000000
+finite nonwin BoseHubbard/square_100_P_b100_U16 exact transferable lower -712443/1000000 existing stronger finite -303589/500000
+finite nonwin BoseHubbard/square_64_P_b64_U16.8 exact transferable lower -157479/250000 existing stronger finite -559217/1000000
+finite nonwin BoseHubbard/square_144_P_b144_U16.8 exact transferable lower -157479/250000 existing stronger finite -557237/1000000
+finite nonwin BoseHubbard/square_256_P_b256_U16.8 exact transferable lower -157479/250000 existing stronger finite -283013/500000
+finite nonwin BoseHubbard/square_400_P_b400_U16.8 exact transferable lower -157479/250000 existing stronger finite -281587/500000
+4001 exact ordering samples passed; continuous proof from operator concavity/monotonicity, not sampling
+{"U": "0", "lower": "-4", "upper": "-4", "upper_source": "condensate", "decimal": [-4.0, -4.0]}
+{"U": "1", "lower": "-7908751/2125000", "upper": "-7/2", "upper_source": "condensate", "decimal": [-3.7217651764705884, -3.5]}
+{"U": "4", "lower": "-1533751/531250", "upper": "-2", "upper_source": "condensate", "decimal": [-2.887060705882353, -2.0]}
+{"U": "17/2", "lower": "-408751/250000", "upper": "-2574952867/2000000000", "upper_source": "projected_8.5", "decimal": [-1.635004, -1.2874764335]}
+{"U": "12", "lower": "-18067133/15000000", "upper": "-189547579/250000000", "upper_source": "projected_8.5", "decimal": [-1.2044755333333332, -0.758190316]}
+{"U": "16", "lower": "-712443/1000000", "upper": "-502918059/1000000000", "upper_source": "projected_16", "decimal": [-0.712443, -0.502918059]}
+{"U": "84/5", "lower": "-157479/250000", "upper": "-2312324441/5000000000", "upper_source": "projected_16.8", "decimal": [-0.629916, -0.4624648882]}
+{"U": "17", "lower": "-9929709/16000000", "upper": "-453721511/1000000000", "upper_source": "projected_17", "decimal": [-0.6206068125, -0.453721511]}
+{"U": "20", "lower": "-480969/1000000", "upper": "-378551843/1000000000", "upper_source": "mott_20", "decimal": [-0.480969, -0.378551843]}
+{"U": "24", "lower": "-480969/1000000", "upper": "-62164071/200000000", "upper_source": "mott_20", "decimal": [-0.480969, -0.310820355]}
+{"U": "40", "lower": "-480969/1000000", "upper": "-39894403/1000000000", "upper_source": "mott_20", "decimal": [-0.480969, -0.039894403]}

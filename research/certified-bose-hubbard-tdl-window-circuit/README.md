@@ -1,0 +1,3 @@
+# Infinite square Bose–Hubbard research-only rigorous envelope
+
+Proof archive SHA256 992d551786496224a06b6e8ff6820164969fb3fc112266d47789ced4ac290d72; independent audit SHA256 ecff237c579333242ee4fe9cd09708cee4803a3b0ef824b94d5e8902de65eeee. Independent window/no alias/neutral-factor proof and exact rational trig audit, projected variational state local CLT and causal contraction review; root clean U16.8 main exact lower and geometry replay, all ten affine trial coefficients reproduced byte-identically. Five rigorous TDL anchors, four-layer number-conserving projected trial and exact concavity/monotonicity envelope. Official eight source entries are finite only; no claimed QMBL infinite ID or finite improvement. No phase or critical-coupling claim.
