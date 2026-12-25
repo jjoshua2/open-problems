@@ -1,0 +1,13 @@
+{
+  "format": "Weighted reserve local replica reusable method v1",
+  "mapped_files": {
+    "README.md": "704a9f4cc352b7ba24a4ba932ca36a14dd0bb866",
+    "verify.py": "953811a26df33b87e5702b7ea9b3e677f30e9771",
+    "verify.log": "b580cc9c7a50f622224ca0177fcca45acc737ab6",
+    "shuriken_anisotropic_screen.log": "b1205198d1d5e0865bd23923abb26d4b9da20de8",
+    "SHA256SUMS": "22fe0aa9408478c770463574ec895de9ef44e725"
+  },
+  "armor": "8b63ef5816b527d30994caf3f1e672efb6c51476",
+  "tar_sha256": "758c56d26c908eda8663f5d0d4809c914a251ee5730e737e76de8b85a9019903",
+  "scope": "Method only; synthetic Lieb 1-producible calibration, actual shuriken diagonal optimality, existing triangular-square-shuriken class rows unchanged; no publication before independent audit."
+}

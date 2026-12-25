@@ -1,0 +1,54 @@
+{
+  "lieb_offlist": {
+    "N": 48,
+    "edges": 64,
+    "D": [
+      4,
+      2,
+      2
+    ],
+    "mean_D": "8/3",
+    "uniform_D_squared": 8,
+    "dual": 128,
+    "spin_half_product_floor": "-1/3"
+  },
+  "shuriken_actual": [
+    {
+      "N": 96,
+      "edges": 192,
+      "triangles": 64,
+      "uniform_D": 2,
+      "dual": 192
+    },
+    {
+      "N": 216,
+      "edges": 432,
+      "triangles": 144,
+      "uniform_D": 2,
+      "dual": 432
+    },
+    {
+      "N": 384,
+      "edges": 768,
+      "triangles": 256,
+      "uniform_D": 2,
+      "dual": 768
+    }
+  ],
+  "replica_identity": [
+    {
+      "copies": 2,
+      "local_F": "-389/2940",
+      "average_H": "1/28",
+      "moment_reserve": "101/588",
+      "edge_moment": "-11/2940"
+    },
+    {
+      "copies": 3,
+      "local_F": "-389/2940",
+      "average_H": "1/28",
+      "moment_reserve": "101/588",
+      "edge_moment": "-11/2940"
+    }
+  ]
+}

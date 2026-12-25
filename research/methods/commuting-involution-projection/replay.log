@@ -1,0 +1,11 @@
+held-out rational rotated operators, zero/redundant and near-null norm, negative controls 18 PASS
+sh certified baseline -0.4325150782525409 even -0.4326314871860698 odd -0.4075973024695746 odd probability 0.004649998985277092 normalized covariance -0.00023173526421231062 outward -432631487/1000000000
+cb certified baseline -1.5265990550132829 even -1.5266954084128939 odd -1.4802144092607112 odd probability 0.0020729631756749673 normalized covariance -0.00019230732512361866 outward -95418463/62500000
+pyrochlore path reversal rejected 40 of 68 link multiplicities; endpoint degrees 2,4
+Shastry C4 dense overlap RESOURCE ONLY {'peak_entries': 2621440000, 'min_scalar_products': 10915676211200} bytes 20971520000 reversal {'peak_entries': 2560000, 'min_scalar_products': 16077824}
+actual16P J1J2 .5 0 baseline -3/8 characters ['-63/152', '-3/8', '-7/20', '-7/20'] best 0
+actual16P J1J2 .5 1 baseline -3189/7840 characters ['-71061/157840', '-16089/39248', '-883/2356', '-883/2356'] best 0
+actual16P J1J2 .5 2 baseline -3451083/8015672 characters ['-40765809/85781200', '-325531/747056', '-3608403/9184064', '-3608403/9184064'] best 0
+actual16P J1J2 .5 3 baseline -7584389781/16910128928 characters ['-47356853169/96190869152', '-3248662687/7146439520', '-1864809131/4585551584', '-1864809131/4585551584'] best 0
+Actual16P exact ED nominal was stronger; method demonstration only, not record.
+ALL PROJECTION REFRACTOR TESTS PASS
