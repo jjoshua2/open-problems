@@ -71,7 +71,7 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 
 **Checks:** energies, operators and gradients agree with a full enumeration of 4x4. All 20 packages pass the verifier's `logpsi-check`, and their local energies match its Hamiltonian to 1e-12. On 6x48 at -0.5, chains from three extreme starts reach the same energy: -0.6469(11), -0.6480(10), -0.6483(9).
 
-**Speed in the verifier:** a full run takes about 3.1 hours at 6x48, t' = 0, and 3.6 hours at t' = -0.5 on 4 cores (from the first blocks). What helped (about 15%): work space that belongs to a thread and not to a chain, adding matrix rows eight at a time, one parent matrix per run of connected configurations, and only the value for unrelated configurations. Huge pages and hand-written rank updates in place of the library's did not help. What is left is arithmetic: updating three matrices after an accepted move is about 40% of the sampling, and the verifier's own overhead another 25 to 30%.
+**Speed in the verifier:** full runs took 2.4 to 3.7 hours at 6x48 and 2.2 to 2.3 hours at 6x40 on 4 cores. What helped (about 15%): work space that belongs to a thread and not to a chain, adding matrix rows eight at a time, one parent matrix per run of connected configurations, and only the value for unrelated configurations. Huge pages and hand-written rank updates in place of the library's did not help. What is left is arithmetic: updating three matrices after an accepted move is about 40% of the sampling, and the verifier's own overhead another 25 to 30%.
 
 **Official runs (131,072 samples each, 4 cores):**
 
@@ -80,10 +80,15 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 | 6x48, t' = 0 | -0.634371(27) | -0.634374(27) | -0.634464(125) | 2.8, 2.4 |
 | 6x48, t' = -0.5 | -0.647069(55) | -0.647067(52) | -0.646656(242) | 3.7, 3.2 |
 | 6x40, t' = -0.5 | -0.645622(58) | -0.645784(58) | -0.645734(310) | 2.3, 2.2 |
+| 6x48, t' = 0.25 | paused at 16,384 samples | not started | see the table of all rows | |
 
 The verifier's `combine` calls all three pairs verified. The 6x40 runs are 2.0 combined errors apart, and every gate passes in both; the average is -0.645703(41), 0.0197 below the listed value. At t' = -0.5 the average is -0.647068(38), 0.0210 below the listed value. At t' = 0 it is -0.634373(19), 0.0022 below the listed fixed-node value, -0.63217.
 
-**Checks that failed or were skipped:** the other 18 rows have no full official run. 6x40 at -0.5 and 6x48 at 0.25 are next.
+**Checks that failed or were skipped:** 17 of the 20 rows have no full official run; their entries say so.
+
+**Paused on 2026-12-25, 13:38 UTC,** to save usage. The official run of 6x48 at t' = 0.25 stopped at 16,384 of 131,072 samples (seed 250404); that part is no result. Chains from the three extreme starts and from random ones agree there (-0.6732(6), -0.6726(6), -0.6749(6) and -0.6735(6)), and also for 6x40 at -0.5. To resume: the verifier's `score` with seeds 250404 and 258181 on the entry's state, at least 8192 per chunk, with the burn-in fix of verifier pull request 4. The restart file is with our thread; without it, start seed 250404 again, about 3.5 hours.
+
+**Entries with these numbers:** #197 (6x48, t' = 0) is updated. The updates for 6x48 and 6x40 at t' = -0.5 (#384, #377) are prepared on the branches `submit-hubbard-6x48-u12-tpm0.5-two-body-response-20261224-official` and `submit-hubbard-6x40-u12-tpm0.5-two-body-response-20261224-official`, and were not live when this was written.
 
 **Worth retrying under other conditions?** Yes: the same training on the 12x12 and 16x16 cells with t', and fixed-node runs on top.
 
