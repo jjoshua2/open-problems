@@ -6024,3 +6024,13 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 | Molecule/C2-R2.34804_q0_s0_none | -28134113131337/3000000000000 Ha/e | -28134113131337/250000000000 | MOLECULE-ALL-VALENCE-DENSITY | ready, original stronger continuum floor; independent exact replay |
 | Molecule/N2-R2.07927_q0_s0_none | -83110358419159/7000000000000 Ha/e | -83110358419159/500000000000 | MOLECULE-ALL-VALENCE-DENSITY | ready, original stronger continuum floor; independent exact replay |
 | Molecule/O2-R2.28241_q0_s2_none | -28769266944393/2000000000000 Ha/e | -28769266944393/125000000000 | MOLECULE-ALL-VALENCE-DENSITY | ready, original stronger continuum floor; independent exact replay |
+
+## Positive geometric pair features for all-electron density screening (2026-12-25)
+
+[Proof, source, 15 exact rank witnesses and independent audit](https://github.com/jjoshua2/open-problems/tree/a3f5d3ebb3ede89617c5cd39c4f1673516f1a45c/research/certified-geometric-density), SHA-256 d0b961a9972ca074c0dc572672f574ab33c5b0227d4cd66f409940a25c25e918; audit 4befd3c84a0bf7dbb265485002103622b3795bd17a9802aff9b6d581be6b927e. Exact positive geometric decomposition midpoint pair kernel in t=(xi−1)/(xi+1); retain f0,f1, square-complete, prove Umax by positive polynomial, lower-bound separated potential with bounded difference near prolate endpoint. Physical dilation and nuclear constants retained, O2 9+7 spin sector. All 15 rank counts independently replayed, source and prior exact comparisons match. Replaces preceding density argument, never combines old pair corrections. Strict gains C2 6.455806263026, N2 11.092362157307, O2 13.443441058065 Ha. Further f2/f3 numerical gains <.04 excluded; frozen pilot O2 identical and not counted separately.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/O2-R2.28241_q0_s2_none | -216710694497079/16000000000000 Ha/e | -216710694497079/1000000000000 | MOLECULE-GEOMETRIC-DENSITY | ready, original stronger continuum floor; independent exact replay |
+| Molecule/C2-R2.34804_q0_s0_none | -17680107710387/2000000000000 Ha/e | -53040323131161/500000000000 | MOLECULE-GEOMETRIC-DENSITY | ready, original stronger continuum floor; independent exact replay |
+| Molecule/N2-R2.07927_q0_s0_none | -155128354681011/14000000000000 Ha/e | -155128354681011/1000000000000 | MOLECULE-GEOMETRIC-DENSITY | ready, original stronger continuum floor; independent exact replay |
