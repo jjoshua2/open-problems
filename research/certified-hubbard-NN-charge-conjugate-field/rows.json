@@ -1,0 +1,383 @@
+[
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "U": 4,
+    "n": "3/10",
+    "Dmin": "0",
+    "Dmax": "7275351/400000000",
+    "E_upper": "-86609/100000",
+    "baseline": [
+      "0",
+      "100139442719/160000000000"
+    ],
+    "C_interval": [
+      "0",
+      "19675438992059/75000000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "1",
+        "L": "-363620449978421/300000000000000",
+        "C_endpoint": "-103793449978421/300000000000000",
+        "strict": false
+      },
+      {
+        "v": "-1",
+        "L": "-84632188992059/75000000000000",
+        "C_endpoint": "19675438992059/75000000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-9/100",
+      "6175438992059/150000000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "67275351/400000000",
+      "near_staggered_mass_upper": "22425117/100000000",
+      "low_q_w_ge_1_mass_upper": "49275351/200000000",
+      "gradient2_mean_per_bond_lower": "7501118881/160000000000",
+      "unequal_density_neighbor_probability_lower": "7501118881/640000000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "67275351/400000000",
+      "near_staggered_mass_upper": "22425117/100000000",
+      "low_q_w_ge_1_mass_upper": "43131952242059/225000000000000",
+      "gradient2_mean_per_bond_lower": "25324561007941/75000000000000",
+      "unequal_density_neighbor_probability_lower": "22596304382941/75000000000000"
+    },
+    "strict_derived": [
+      "low_q_w_ge_1_mass_upper",
+      "gradient2_mean_per_bond_lower",
+      "unequal_density_neighbor_probability_lower"
+    ],
+    "strict_lower": false,
+    "strict_upper": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.5_4",
+    "U": 4,
+    "n": "1/2",
+    "Dmin": "0",
+    "Dmax": "6513323/125000000",
+    "E_upper": "-2761/2500",
+    "baseline": [
+      "0",
+      "566097563/500000000"
+    ],
+    "C_interval": [
+      "12961815245567/93750000000000",
+      "56611528359553/93750000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "1",
+        "L": "-90575684754433/93750000000000",
+        "C_endpoint": "12961815245567/93750000000000",
+        "strict": true
+      },
+      {
+        "v": "-1",
+        "L": "-160149028359553/93750000000000",
+        "C_endpoint": "56611528359553/93750000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-33913184754433/187500000000000",
+      "9736528359553/187500000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "37763323/125000000",
+      "near_staggered_mass_upper": "22138323/62500000",
+      "low_q_w_ge_1_mass_upper": "22138323/62500000",
+      "gradient2_mean_per_bond_lower": "7623121/100000000",
+      "unequal_density_neighbor_probability_lower": "7623121/400000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "100328153754433/375000000000000",
+      "near_staggered_mass_upper": "22138323/62500000",
+      "low_q_w_ge_1_mass_upper": "76151497359553/281250000000000",
+      "gradient2_mean_per_bond_lower": "37138471640447/93750000000000",
+      "unequal_density_neighbor_probability_lower": "27368487140447/93750000000000"
+    },
+    "strict_derived": [
+      "staggered_M2_upper",
+      "low_q_w_ge_1_mass_upper",
+      "gradient2_mean_per_bond_lower",
+      "unequal_density_neighbor_probability_lower"
+    ],
+    "strict_lower": true,
+    "strict_upper": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_4",
+    "U": 4,
+    "n": "3/5",
+    "Dmin": "2602623/250000000000",
+    "Dmax": "306076399/4000000000",
+    "E_upper": "-56567/50000",
+    "baseline": [
+      "93923601/1000000000",
+      "89129679547725751019871/62500000000000000000000"
+    ],
+    "C_interval": [
+      "988430266750171/3000000000000000",
+      "643544731452191/750000000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "1",
+        "L": "-2405589733249829/3000000000000000",
+        "C_endpoint": "988430266750171/3000000000000000",
+        "strict": true
+      },
+      {
+        "v": "-1",
+        "L": "-1492049731452191/750000000000000",
+        "C_endpoint": "643544731452191/750000000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-1171569733249829/6000000000000000",
+      "103544731452191/1500000000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "706076399/2000000000",
+      "near_staggered_mass_upper": "786076399/2000000000",
+      "low_q_w_ge_1_mass_upper": "786076399/2000000000",
+      "gradient2_mean_per_bond_lower": "5000095389774248980129/62500000000000000000000",
+      "unequal_density_neighbor_probability_lower": "5000095389774248980129/250000000000000000000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "3529798930249829/12000000000000000",
+      "near_staggered_mass_upper": "3529798930249829/9000000000000000",
+      "low_q_w_ge_1_mass_upper": "693102030702191/2250000000000000",
+      "gradient2_mean_per_bond_lower": "256486500023809/750000000000000",
+      "unequal_density_neighbor_probability_lower": "141676618922809/750000000000000"
+    },
+    "strict_derived": [
+      "staggered_M2_upper",
+      "near_staggered_mass_upper",
+      "low_q_w_ge_1_mass_upper",
+      "gradient2_mean_per_bond_lower",
+      "unequal_density_neighbor_probability_lower"
+    ],
+    "strict_lower": true,
+    "strict_upper": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.75_4",
+    "U": 4,
+    "n": "3/4",
+    "Dmin": "78672569/100000000000",
+    "Dmax": "480226207/4000000000",
+    "E_upper": "-5390159/5000000",
+    "baseline": [
+      "519773793/1000000000",
+      "19071669952936377230239/10000000000000000000000"
+    ],
+    "C_interval": [
+      "1680799089880003/3000000000000000",
+      "992741482322363/750000000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "1",
+        "L": "-1553296310119997/3000000000000000",
+        "C_endpoint": "1680799089880003/3000000000000000",
+        "strict": true
+      },
+      {
+        "v": "-1",
+        "L": "-1801265332322363/750000000000000",
+        "C_endpoint": "992741482322363/750000000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-1694200910119997/6000000000000000",
+      "148991482322363/1500000000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "730226207/2000000000",
+      "near_staggered_mass_upper": "855226207/2000000000",
+      "low_q_w_ge_1_mass_upper": "855226207/2000000000",
+      "gradient2_mean_per_bond_lower": "730592117063622769761/10000000000000000000000",
+      "unequal_density_neighbor_probability_lower": "730592117063622769761/40000000000000000000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "4259879531119997/12000000000000000",
+      "near_staggered_mass_upper": "855226207/2000000000",
+      "low_q_w_ge_1_mass_upper": "790411137572363/2250000000000000",
+      "gradient2_mean_per_bond_lower": "134618694747637/750000000000000",
+      "unequal_density_neighbor_probability_lower": "134618694747637/3000000000000000"
+    },
+    "strict_derived": [
+      "staggered_M2_upper",
+      "low_q_w_ge_1_mass_upper",
+      "gradient2_mean_per_bond_lower",
+      "unequal_density_neighbor_probability_lower"
+    ],
+    "strict_lower": true,
+    "strict_upper": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.8_4",
+    "U": 4,
+    "n": "4/5",
+    "Dmin": "612797001/500000000000",
+    "Dmax": "276507343/2000000000",
+    "E_upper": "-25751637/25000000",
+    "baseline": [
+      "323492657/500000000",
+      "521516820516096934035999/250000000000000000000000"
+    ],
+    "C_interval": [
+      "323492657/500000000",
+      "565064774858947/375000000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "1",
+        "L": "-613002271849393/1500000000000000",
+        "C_endpoint": "932095948150607/1500000000000000",
+        "strict": false
+      },
+      {
+        "v": "-1",
+        "L": "-951339329858947/375000000000000",
+        "C_endpoint": "565064774858947/375000000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-316507343/1000000000",
+      "85064774858947/750000000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "376507343/1000000000",
+      "near_staggered_mass_upper": "436507343/1000000000",
+      "low_q_w_ge_1_mass_upper": "436507343/1000000000",
+      "gradient2_mean_per_bond_lower": "16736850983903065964001/250000000000000000000000",
+      "unequal_density_neighbor_probability_lower": "16736850983903065964001/1000000000000000000000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "376507343/1000000000",
+      "near_staggered_mass_upper": "436507343/1000000000",
+      "low_q_w_ge_1_mass_upper": "412445282108947/1125000000000000",
+      "gradient2_mean_per_bond_lower": "36773616144053/375000000000000",
+      "unequal_density_neighbor_probability_lower": "36773616144053/1500000000000000"
+    },
+    "strict_derived": [
+      "low_q_w_ge_1_mass_upper",
+      "gradient2_mean_per_bond_lower",
+      "unequal_density_neighbor_probability_lower"
+    ],
+    "strict_lower": false,
+    "strict_upper": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_4",
+    "U": 4,
+    "n": "7/8",
+    "Dmin": "47615271/3200000000",
+    "Dmax": "1321437837/8000000000",
+    "E_upper": "-75764211/80000000",
+    "baseline": [
+      "1678562163/2000000000",
+      "24037322275785020839/10240000000000000000"
+    ],
+    "C_interval": [
+      "1678562163/2000000000",
+      "223864524829609/125000000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "1",
+        "L": "-171250231485619/750000000000000",
+        "C_endpoint": "539039246639381/750000000000000",
+        "strict": false
+      },
+      {
+        "v": "-1",
+        "L": "-342246104517109/125000000000000",
+        "C_endpoint": "223864524829609/125000000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-1383937837/4000000000",
+      "32458274829609/250000000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "1571437837/4000000000",
+      "near_staggered_mass_upper": "1758937837/4000000000",
+      "low_q_w_ge_1_mass_upper": "1758937837/4000000000",
+      "gradient2_mean_per_bond_lower": "648439449654979161/10240000000000000000",
+      "unequal_density_neighbor_probability_lower": "648439449654979161/40960000000000000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "1571437837/4000000000",
+      "near_staggered_mass_upper": "1758937837/4000000000",
+      "low_q_w_ge_1_mass_upper": "142391889642109/375000000000000",
+      "gradient2_mean_per_bond_lower": "648439449654979161/10240000000000000000",
+      "unequal_density_neighbor_probability_lower": "648439449654979161/40960000000000000000"
+    },
+    "strict_derived": [
+      "low_q_w_ge_1_mass_upper"
+    ],
+    "strict_lower": false,
+    "strict_upper": true
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_12",
+    "U": 12,
+    "n": "7/8",
+    "Dmin": "27954483/1000000000000",
+    "Dmax": "1070569663/12000000000",
+    "E_upper": "-537201893/1000000000",
+    "baseline": [
+      "3429430337/3000000000",
+      "6266392213149909405350197/3000000000000000000000000"
+    ],
+    "C_interval": [
+      "3429430337/3000000000",
+      "245016218011/144000000000"
+    ],
+    "candidate_fields": [
+      {
+        "v": "-3",
+        "L": "-2166415271/384000000",
+        "C_endpoint": "245016218011/144000000000",
+        "strict": true
+      }
+    ],
+    "covariance_about_n_bond": [
+      "-1164319663/6000000000",
+      "24516218011/288000000000"
+    ],
+    "baseline_derived": {
+      "staggered_M2_upper": "1445569663/6000000000",
+      "near_staggered_mass_upper": "1726819663/6000000000",
+      "low_q_w_ge_1_mass_upper": "1726819663/6000000000",
+      "gradient2_mean_per_bond_lower": "18059149950030198216601/1000000000000000000000000",
+      "unequal_density_neighbor_probability_lower": "18059149950030198216601/4000000000000000000000000"
+    },
+    "derived": {
+      "staggered_M2_upper": "1445569663/6000000000",
+      "near_staggered_mass_upper": "1726819663/6000000000",
+      "low_q_w_ge_1_mass_upper": "21480712367/86400000000",
+      "gradient2_mean_per_bond_lower": "874985471401/18000000000000",
+      "unequal_density_neighbor_probability_lower": "874985471401/72000000000000"
+    },
+    "strict_derived": [
+      "low_q_w_ge_1_mass_upper",
+      "gradient2_mean_per_bond_lower",
+      "unequal_density_neighbor_probability_lower"
+    ],
+    "strict_lower": false,
+    "strict_upper": true
+  }
+]

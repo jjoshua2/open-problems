@@ -1,0 +1,137 @@
+{
+  "type": "Hubbard NN charge conjugate-field intervals and Fourier caps",
+  "prior_gauge_manifest": "f4be09a8caf7e00f280b576cfe518693a175faeb",
+  "prior_raw_archive": "43184db6f5df6a99a88f01a9a1faa1fdeec764b0",
+  "registry": "7b3bc067acfc49866bf16cb98a50af788e23be1c",
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "61ff22113d0227c39c39e06e8bc054e3d59a44b8",
+    "verify.py": "36825f4fbda2aa234b571e38670e3bdddd7a91f4",
+    "U4-plus1.json": "3ae80823f27a660254700bc470397c71dc4e6eaa",
+    "U4-minus1.json": "306bd9e6019f35f80d481c7e8e8d5f8ca955b61a",
+    "U12-minus3.json": "5094464da540240b47ea53650d6354f01927605e",
+    "compare.py": "0fc5f8321021bdf7b9e931f814760f1241b3c7f1",
+    "compare-input.json": "36cf7526726715fc215d1d64193f9cc05172dbd1",
+    "compare.log": "72b099f0673f617842bd62d8d11fb87670628647",
+    "rows.json": "86c4c2a5fadb0631be97a8cee3a0ce48fb3b2477",
+    "algebra.py": "5e92b3eb2ba86f832492abf79720b0c3a9f29eab",
+    "algebra.log": "9d5c85b6b161217d867be1c32f23ed7b43369147",
+    "screen.py": "7f9468c246b1b98008ee8f2d8fcf7ed0cb2fe705",
+    "screen-U12-input.json": "0a042a0a0d4be65198c371f841f9d46491de76d5",
+    "screen.log": "3d8257bf595540212401ef5732f69f4abf919ccc",
+    "opt-positive.py": "5b41410189c7c77bb3419dbc3f4ee1c67f0a51ff",
+    "opt-negative.py": "167820792851bdabe3c933a3afb99d20848baba9",
+    "opt-summary.log": "9bc668e9ca81abd000615ac4319b1268d83da748",
+    "fixed-replay.log": "7d51a6c9ec3997dbee47ba9fa146e8b46c9615f7"
+  },
+  "scope": "7 actual canonical square Hubbard TDL ground-energy sequences, C per-site unordered NN charge product; 2 bonds/site. Seven C upper and low-q mass cap improvements, three C lower and checker M2 cap improvements, six charge-gradient lower improvements, no actual energy/phase claims. 375 exact fixed replay. Off-list shifted Hamiltonians only field probes.",
+  "key": [
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "U": 4,
+      "n": "3/5",
+      "Dmin": "2602623/250000000000",
+      "Dmax": "306076399/4000000000",
+      "E_upper": "-56567/50000",
+      "baseline": [
+        "93923601/1000000000",
+        "89129679547725751019871/62500000000000000000000"
+      ],
+      "C_interval": [
+        "988430266750171/3000000000000000",
+        "643544731452191/750000000000000"
+      ],
+      "candidate_fields": [
+        {
+          "v": "1",
+          "L": "-2405589733249829/3000000000000000",
+          "C_endpoint": "988430266750171/3000000000000000",
+          "strict": true
+        },
+        {
+          "v": "-1",
+          "L": "-1492049731452191/750000000000000",
+          "C_endpoint": "643544731452191/750000000000000",
+          "strict": true
+        }
+      ],
+      "covariance_about_n_bond": [
+        "-1171569733249829/6000000000000000",
+        "103544731452191/1500000000000000"
+      ],
+      "baseline_derived": {
+        "staggered_M2_upper": "706076399/2000000000",
+        "near_staggered_mass_upper": "786076399/2000000000",
+        "low_q_w_ge_1_mass_upper": "786076399/2000000000",
+        "gradient2_mean_per_bond_lower": "5000095389774248980129/62500000000000000000000",
+        "unequal_density_neighbor_probability_lower": "5000095389774248980129/250000000000000000000000"
+      },
+      "derived": {
+        "staggered_M2_upper": "3529798930249829/12000000000000000",
+        "near_staggered_mass_upper": "3529798930249829/9000000000000000",
+        "low_q_w_ge_1_mass_upper": "693102030702191/2250000000000000",
+        "gradient2_mean_per_bond_lower": "256486500023809/750000000000000",
+        "unequal_density_neighbor_probability_lower": "141676618922809/750000000000000"
+      },
+      "strict_derived": [
+        "staggered_M2_upper",
+        "near_staggered_mass_upper",
+        "low_q_w_ge_1_mass_upper",
+        "gradient2_mean_per_bond_lower",
+        "unequal_density_neighbor_probability_lower"
+      ],
+      "strict_lower": true,
+      "strict_upper": true
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_12",
+      "U": 12,
+      "n": "7/8",
+      "Dmin": "27954483/1000000000000",
+      "Dmax": "1070569663/12000000000",
+      "E_upper": "-537201893/1000000000",
+      "baseline": [
+        "3429430337/3000000000",
+        "6266392213149909405350197/3000000000000000000000000"
+      ],
+      "C_interval": [
+        "3429430337/3000000000",
+        "245016218011/144000000000"
+      ],
+      "candidate_fields": [
+        {
+          "v": "-3",
+          "L": "-2166415271/384000000",
+          "C_endpoint": "245016218011/144000000000",
+          "strict": true
+        }
+      ],
+      "covariance_about_n_bond": [
+        "-1164319663/6000000000",
+        "24516218011/288000000000"
+      ],
+      "baseline_derived": {
+        "staggered_M2_upper": "1445569663/6000000000",
+        "near_staggered_mass_upper": "1726819663/6000000000",
+        "low_q_w_ge_1_mass_upper": "1726819663/6000000000",
+        "gradient2_mean_per_bond_lower": "18059149950030198216601/1000000000000000000000000",
+        "unequal_density_neighbor_probability_lower": "18059149950030198216601/4000000000000000000000000"
+      },
+      "derived": {
+        "staggered_M2_upper": "1445569663/6000000000",
+        "near_staggered_mass_upper": "1726819663/6000000000",
+        "low_q_w_ge_1_mass_upper": "21480712367/86400000000",
+        "gradient2_mean_per_bond_lower": "874985471401/18000000000000",
+        "unequal_density_neighbor_probability_lower": "874985471401/72000000000000"
+      },
+      "strict_derived": [
+        "low_q_w_ge_1_mass_upper",
+        "gradient2_mean_per_bond_lower",
+        "unequal_density_neighbor_probability_lower"
+      ],
+      "strict_lower": false,
+      "strict_upper": true
+    }
+  ],
+  "replay": "extract prior archive then use verify.py, fixed JSONs and compare inputs, algebra test. Assertions on."
+}

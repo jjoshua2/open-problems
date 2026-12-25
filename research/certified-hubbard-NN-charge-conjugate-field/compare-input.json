@@ -1,0 +1,581 @@
+{
+  "results": [
+    {
+      "U": 4,
+      "v": "1",
+      "p": [
+        922417,
+        481506,
+        1469425,
+        2617156,
+        7653676,
+        -190482,
+        -36083,
+        226565,
+        219239,
+        -11660,
+        33914,
+        63767,
+        -39418,
+        8769,
+        253702,
+        -105456,
+        74510,
+        139405,
+        -10149,
+        -153998,
+        -66080,
+        -97752,
+        36819,
+        -80258,
+        175877,
+        27722,
+        19848,
+        -86508,
+        854,
+        212323,
+        -35916,
+        -22429,
+        34033,
+        167129,
+        75663,
+        -107572,
+        -65904,
+        225645,
+        -58588,
+        77545,
+        249174,
+        -8179
+      ],
+      "q": 1000000,
+      "cuts": [
+        -2500,
+        -4602699,
+        -5898586,
+        -4527944,
+        -3261726,
+        -1799314,
+        -298922,
+        1268650,
+        3028687,
+        5194053,
+        7526156,
+        11172110,
+        15149508,
+        19687959,
+        24817311,
+        30337677,
+        35985249,
+        51980079,
+        73356890
+      ],
+      "alpha": "1885429/3000000",
+      "mu": "-45313/400000",
+      "rows": [
+        {
+          "n": "3/10",
+          "lower": "-363620449978421/300000000000000",
+          "hull": [
+            2,
+            4
+          ],
+          "decimal": -1.2120681665947366
+        },
+        {
+          "n": "1/2",
+          "lower": "-90575684754433/93750000000000",
+          "hull": [
+            4,
+            5
+          ],
+          "decimal": -0.9661406373806186
+        },
+        {
+          "n": "3/5",
+          "lower": "-2405589733249829/3000000000000000",
+          "hull": [
+            5,
+            6
+          ],
+          "decimal": -0.8018632444166097
+        },
+        {
+          "n": "3/4",
+          "lower": "-1553296310119997/3000000000000000",
+          "hull": [
+            6,
+            7
+          ],
+          "decimal": -0.5177654367066656
+        },
+        {
+          "n": "4/5",
+          "lower": "-613002271849393/1500000000000000",
+          "hull": [
+            7,
+            8
+          ],
+          "decimal": -0.40866818123292864
+        },
+        {
+          "n": "7/8",
+          "lower": "-171250231485619/750000000000000",
+          "hull": [
+            7,
+            8
+          ],
+          "decimal": -0.22833364198082534
+        }
+      ],
+      "margins": 125,
+      "minmargin": 765394000,
+      "seconds": 41.82096248800008,
+      "rss": 1096868
+    },
+    {
+      "U": 4,
+      "v": "-1",
+      "p": [
+        1264626,
+        656869,
+        1445497,
+        2650328,
+        7616700,
+        -14341,
+        -147523,
+        161864,
+        84574,
+        99908,
+        -168997,
+        31148,
+        -50589,
+        35310,
+        167572,
+        -155715,
+        -17718,
+        104614,
+        -19547,
+        -54498,
+        51850,
+        -70906,
+        -236278,
+        -161942,
+        88572,
+        25185,
+        8354,
+        -85544,
+        -150869,
+        231644,
+        -98977,
+        -86386,
+        73016,
+        -345427,
+        -34355,
+        98535,
+        -8167,
+        -67600,
+        72230,
+        -222335,
+        -111373,
+        38987
+      ],
+      "q": 1000000,
+      "cuts": [
+        -2500,
+        -2250896,
+        -4640679,
+        -6342119,
+        -8039457,
+        -9742715,
+        -11455068,
+        -13151327,
+        -14854790,
+        -16539499,
+        -18264803,
+        -19250717,
+        -19964367,
+        -20867409,
+        -22023330,
+        -23012892,
+        -23816023,
+        -23614566,
+        -23031316
+      ],
+      "alpha": "644591/750000",
+      "mu": "-20233/250000",
+      "rows": [
+        {
+          "n": "3/10",
+          "lower": "-84632188992059/75000000000000",
+          "hull": [
+            2,
+            6
+          ],
+          "decimal": -1.1284291865607867
+        },
+        {
+          "n": "1/2",
+          "lower": "-160149028359553/93750000000000",
+          "hull": [
+            2,
+            6
+          ],
+          "decimal": -1.7082563025018986
+        },
+        {
+          "n": "3/5",
+          "lower": "-1492049731452191/750000000000000",
+          "hull": [
+            2,
+            6
+          ],
+          "decimal": -1.9893996419362547
+        },
+        {
+          "n": "3/4",
+          "lower": "-1801265332322363/750000000000000",
+          "hull": [
+            6,
+            10
+          ],
+          "decimal": -2.4016871097631505
+        },
+        {
+          "n": "4/5",
+          "lower": "-951339329858947/375000000000000",
+          "hull": [
+            6,
+            10
+          ],
+          "decimal": -2.5369048796238585
+        },
+        {
+          "n": "7/8",
+          "lower": "-342246104517109/125000000000000",
+          "hull": [
+            6,
+            10
+          ],
+          "decimal": -2.737968836136872
+        }
+      ],
+      "margins": 125,
+      "minmargin": 2633826029,
+      "seconds": 42.17711187000168,
+      "rss": 1097052
+    },
+    {
+      "U": 12,
+      "v": "-3",
+      "p": [
+        1521720,
+        739140,
+        3801495,
+        8475300,
+        22892820,
+        -1045110,
+        -666850,
+        1711960,
+        208510,
+        131290,
+        16520,
+        54480,
+        24170,
+        4900,
+        132930,
+        2800,
+        -170930,
+        55370,
+        -52900,
+        -3690,
+        158940,
+        -7020,
+        -489440,
+        -61920,
+        72280,
+        280,
+        -550,
+        -15000,
+        -27360,
+        384910,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": 1000000,
+      "cuts": [
+        -2500,
+        -4132559,
+        -7599767,
+        -9706828,
+        -13511619,
+        -16573215,
+        -20749256,
+        -24163286,
+        -28610095,
+        -33483872,
+        -35311467,
+        -37875270,
+        -40622449,
+        -43927618,
+        -47499052,
+        -50941885,
+        -54386547,
+        -57951650,
+        -61730740
+      ],
+      "alpha": "1",
+      "mu": "-42799/50000",
+      "rows": [
+        {
+          "n": "3/10",
+          "lower": "-952838161/480000000",
+          "hull": [
+            1,
+            9
+          ],
+          "decimal": -1.9850795020833334
+        },
+        {
+          "n": "1/2",
+          "lower": "-12506687/3840000",
+          "hull": [
+            1,
+            9
+          ],
+          "decimal": -3.2569497395833333
+        },
+        {
+          "n": "3/5",
+          "lower": "-467146183/120000000",
+          "hull": [
+            1,
+            9
+          ],
+          "decimal": -3.8928848583333333
+        },
+        {
+          "n": "3/4",
+          "lower": "-930583207/192000000",
+          "hull": [
+            1,
+            9
+          ],
+          "decimal": -4.846787536458334
+        },
+        {
+          "n": "4/5",
+          "lower": "-1239541223/240000000",
+          "hull": [
+            1,
+            9
+          ],
+          "decimal": -5.164755095833334
+        },
+        {
+          "n": "7/8",
+          "lower": "-2166415271/384000000",
+          "hull": [
+            1,
+            9
+          ],
+          "decimal": -5.641706434895833
+        }
+      ],
+      "margins": 125,
+      "minmargin": 75552741,
+      "seconds": 40.65723211400109,
+      "rss": 1096516
+    }
+  ],
+  "metadata": [
+    {
+      "id": "0.3_4",
+      "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 4,\n    \"n\": 0.3\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.3_4\",\n  \"rows\": [\n    {\n      \"energy\": -0.8793,\n      \"sigma\": 0.0002,\n      \"method\": \"CP-AFQMC\",\n      \"method_detail\": \"Table III\",\n      \"method_as_published\": \"constrained-path AFQMC (CPMC), twist-averaged boundary conditions, single-determinant trial wave functions (free-electron at low and intermediate densities, Sec. V), fit of Eq. (15)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qin et al., Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1605.09421: journal version: Phys. Rev. B 94, 085103 (2016), PDF from journals.aps.org over the ETH network (journal/qin-prb.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1605.09421v2 (the task listed 1605.08794, which is a different (math.PR) paper))); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"−0.8793(2)\",\n        \"note\": \"Table III (column n = 0.3, row e0, U = 4); line; line 877 of qin.plain.txt (sources/qin.plain.txt) | per site; units t; Eq. (1): H = K + V = -sum_{i,j,s} t_ij (c^dag_{i,s} c_{j,s} + H.c.) + U sum_i n_{i up} n_{i down}; only nearest-neighbour uniform hopping t_ij = t (t' = 0), t is the energy unit (Sec. II.A, lines after Eq. 1) | Table III caption: 'Ground state energy and kinetic energy per site ... for low to intermediate densities at U = 4 and U = 8'. Away from half filling the constrained-path approximation is not exact. For n = 0.3 and 0.6 integer fillings are not possible in some finite systems; the values are interpolated from the nearest two integer fillings (text before Table III).\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "0.5_4",
+      "sha": "491ac34355ba301523396fa3514533a01f7185ed",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 4,\n    \"n\": 0.5\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.5_4\",\n  \"rows\": [\n    {\n      \"energy\": -1.141,\n      \"sigma\": 0.002,\n      \"method\": \"CP-AFQMC\",\n      \"method_detail\": \"Table III\",\n      \"method_as_published\": \"constrained-path AFQMC (CPMC), twist-averaged boundary conditions, single-determinant trial wave functions (free-electron at low and intermediate densities, Sec. V), fit of Eq. (15)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qin et al., Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1605.09421: journal version: Phys. Rev. B 94, 085103 (2016), PDF from journals.aps.org over the ETH network (journal/qin-prb.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1605.09421v2 (the task listed 1605.08794, which is a different (math.PR) paper))); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"−1.141(2)\",\n        \"note\": \"Table III (column n = 0.5, row e0, U = 4); line; line 877 of qin.plain.txt (sources/qin.plain.txt) | per site; units t; Eq. (1): H = K + V = -sum_{i,j,s} t_ij (c^dag_{i,s} c_{j,s} + H.c.) + U sum_i n_{i up} n_{i down}; only nearest-neighbour uniform hopping t_ij = t (t' = 0), t is the energy unit (Sec. II.A, lines after Eq. 1) | Table III caption: 'Ground state energy and kinetic energy per site ... for low to intermediate densities at U = 4 and U = 8'. Away from half filling the constrained-path approximation is not exact.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "0.6_4",
+      "sha": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 4,\n    \"n\": 0.6\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.6_4\",\n  \"rows\": [\n    {\n      \"energy\": -1.1845,\n      \"sigma\": 0.0005,\n      \"method\": \"CP-AFQMC\",\n      \"method_detail\": \"Table III\",\n      \"method_as_published\": \"constrained-path AFQMC (CPMC), twist-averaged boundary conditions, single-determinant trial wave functions (free-electron at low and intermediate densities, Sec. V), fit of Eq. (15)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qin et al., Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1605.09421: journal version: Phys. Rev. B 94, 085103 (2016), PDF from journals.aps.org over the ETH network (journal/qin-prb.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1605.09421v2 (the task listed 1605.08794, which is a different (math.PR) paper))); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"−1.1845(5)\",\n        \"note\": \"Table III (column n = 0.6, row e0, U = 4); line; line 877 of qin.plain.txt (sources/qin.plain.txt) | per site; units t; Eq. (1): H = K + V = -sum_{i,j,s} t_ij (c^dag_{i,s} c_{j,s} + H.c.) + U sum_i n_{i up} n_{i down}; only nearest-neighbour uniform hopping t_ij = t (t' = 0), t is the energy unit (Sec. II.A, lines after Eq. 1) | Table III caption: 'Ground state energy and kinetic energy per site ... for low to intermediate densities at U = 4 and U = 8'. Away from half filling the constrained-path approximation is not exact. For n = 0.3 and 0.6 integer fillings are not possible in some finite systems; the values are interpolated from the nearest two integer fillings (text before Table III).\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "0.75_4",
+      "sha": "e3ca36d9f87a49e2493ceccbd6783b397a72a161",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 4,\n    \"n\": 0.75\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.75_4\",\n  \"rows\": [\n    {\n      \"energy\": -1.1491,\n      \"sigma\": 0.0002,\n      \"method\": \"CP-AFQMC\",\n      \"method_detail\": \"Table III\",\n      \"method_as_published\": \"constrained-path AFQMC (CPMC), twist-averaged boundary conditions, single-determinant trial wave functions (free-electron at low and intermediate densities, Sec. V), fit of Eq. (15)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qin et al., Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1605.09421: journal version: Phys. Rev. B 94, 085103 (2016), PDF from journals.aps.org over the ETH network (journal/qin-prb.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1605.09421v2 (the task listed 1605.08794, which is a different (math.PR) paper))); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"−1.1491(2)\",\n        \"note\": \"Table III (column n = 0.75, row e0, U = 4); line; line 877 of qin.plain.txt (sources/qin.plain.txt) | per site; units t; Eq. (1): H = K + V = -sum_{i,j,s} t_ij (c^dag_{i,s} c_{j,s} + H.c.) + U sum_i n_{i up} n_{i down}; only nearest-neighbour uniform hopping t_ij = t (t' = 0), t is the energy unit (Sec. II.A, lines after Eq. 1) | Table III caption: 'Ground state energy and kinetic energy per site ... for low to intermediate densities at U = 4 and U = 8'. Away from half filling the constrained-path approximation is not exact.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "0.8_4",
+      "sha": "faa41160a30145919989238cec8f9f2e5945dc1e",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 4,\n    \"n\": 0.8\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.8_4\",\n  \"rows\": [\n    {\n      \"energy\": -1.11,\n      \"sigma\": 0.003,\n      \"method\": \"CP-AFQMC\",\n      \"method_as_published\": \"AFQMC (Sec. IX: Table II lists TL energies from AFQMC, DMRG, DMET and FN)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.110 0.003  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table IV, row AFQMC, column U = 4; line 2779 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX). n = 0.8 AFQMC is constrained path (caption).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.108,\n      \"sigma\": 0.002,\n      \"method\": \"DMET\",\n      \"method_as_published\": \"DMET\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.108 0.002  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table IV, row DMET, column U = 4; line 2780 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.104,\n      \"sigma\": 0.0014,\n      \"method\": \"DMRG\",\n      \"method_as_published\": \"DMRG\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.104 0.0014  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table IV, row DMRG, column U = 4; line 2781 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.1032,\n      \"sigma\": 0.0007,\n      \"method\": \"FN-DMC\",\n      \"method_as_published\": \"FN (fixed-node diffusion Monte Carlo with VMC nodes)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.1032 0.0007  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table IV, row FN, column U = 4; line 2782 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX).\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "0.875_4",
+      "sha": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 4,\n    \"n\": 0.875\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.875_4\",\n  \"rows\": [\n    {\n      \"energy\": -1.026,\n      \"sigma\": 0.001,\n      \"method\": \"CP-AFQMC\",\n      \"method_as_published\": \"AFQMC (Sec. IX: Table II lists TL energies from AFQMC, DMRG, DMET and FN)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.026 0.001  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table V, row AFQMC, column U = 4; line 2791 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX). n = 0.875 AFQMC is constrained path (caption); main text: rectangular supercells (mostly 8x32).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.031,\n      \"sigma\": 0.003,\n      \"method\": \"DMET\",\n      \"method_as_published\": \"DMET\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.031 0.003  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table V, row DMET, column U = 4; line 2792 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.0225,\n      \"sigma\": 0.0015,\n      \"method\": \"FN-DMC\",\n      \"method_as_published\": \"FN (fixed-node diffusion Monte Carlo with VMC nodes)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"LeBlanc et al., Solutions of the Two Dimensional Hubbard Model: Benchmarks and Results from a Wide Range of Numerical Algorithms, Phys. Rev. X 5, 041041 (2015), arXiv:1505.02290\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1505.02290: journal version: Phys. Rev. X 5, 041041 (2015), open-access PDF from journals.aps.org (journal/leblanc-prx.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1505.02290v2)); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"-1.0225 0.0015  [table gives value and uncertainty in separate columns]\",\n        \"note\": \"Table V, row FN, column U = 4; line 2794 of sources/leblanc.plain.txt (sources/leblanc.plain.txt) | per site (E/t; text: 'we systematically compute the energy per site'); units t; Eq. (1): H = -sum_{i,j,sigma} t_ij (c^dag_{i sigma} c_{j sigma} + H.c.) + U sum_i n_{i up} n_{i down}; t_ij = t nearest neighbour, t' second neighbour; t sets the energy scale; repulsive U > 0 (Sec. II, lines before Table I). Sum convention over (i,j) not spelled out beyond 'sum_{i,j,sigma}'. No chemical-potential term; energies at fixed density n. | Value and uncertainty are separate columns in the table (second number = one-sigma-type uncertainty 'best available within each algorithm', no systematic error: Sec. IX).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.026,\n      \"sigma\": 0.001,\n      \"method\": \"CP-AFQMC\",\n      \"method_detail\": \"supercells 4x16 ... 8x48; U = 8 energies per site −0.7674(7), −0.7658(3), −0.7657(2), −0.7657(4), −0.7660(3) respectively\",\n      \"method_as_published\": \"constrained-path AFQMC, TABC, supercells 4x16, 8x16, 16x16, 8x32, 8x48 (commensurate with SDW), GHF-type single-determinant trial wave function\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qin et al., Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1605.09421: journal version: Phys. Rev. B 94, 085103 (2016), PDF from journals.aps.org over the ETH network (journal/qin-prb.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1605.09421v2 (the task listed 1605.08794, which is a different (math.PR) paper))); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"−1.026(1)\",\n        \"note\": \"Sec. V.D n = 0.875, text; line 924 of sources/qin.plain.txt (sentence spans lines 923-924) (sources/qin.plain.txt) | per site; units t; Eq. (1): H = K + V = -sum_{i,j,s} t_ij (c^dag_{i,s} c_{j,s} + H.c.) + U sum_i n_{i up} n_{i down}; only nearest-neighbour uniform hopping t_ij = t (t' = 0), t is the energy unit (Sec. II.A, lines after Eq. 1) | Sentence: 'A conservative estimate the ground state energy in the TDL is −0.766(1). Similarly, the TDL value for U = 4 is estimated to be −1.026(1).' Constrained-path (not exact).\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.032,\n      \"sigma\": 0.001,\n      \"method\": \"CP-AFQMC\",\n      \"method_detail\": \"supercells up to 16x16 at half filling (finite-size data in Appendix Table IV); see notes\",\n      \"method_as_published\": \"constrained-path AFQMC, TABC, free-electron trial wave function\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Qin et al., Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1605.09421: journal version: Phys. Rev. B 94, 085103 (2016), PDF from journals.aps.org over the ETH network (journal/qin-prb.pdf), pypdf layout and plain, value found; arXiv text compared (arXiv text (pypdf layout and plain, read locally; version: 1605.09421v2 (the task listed 1605.08794, which is a different (math.PR) paper))); single reading, journal check, second reading 2026-10-25\",\n        \"reported_as\": \"−1.032(1)\",\n        \"note\": \"Sec. V.D n = 0.875, bracketed sentence; line 926 of sources/qin.plain.txt (sources/qin.plain.txt) | per site; units t; Eq. (1): H = K + V = -sum_{i,j,s} t_ij (c^dag_{i,s} c_{j,s} + H.c.) + U sum_i n_{i up} n_{i down}; only nearest-neighbour uniform hopping t_ij = t (t' = 0), t is the energy unit (Sec. II.A, lines after Eq. 1) | Bracketed sentence: 'The corresponding energy results using free-electron trial wave-functions are −0.773(1) and −1.032(1), respectively ... expected to be less accurate than the GHF results.' Listed for completeness; the authors prefer −0.766(1) and −1.026(1).\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "0.875_12",
+      "sha": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9",
+      "raw": "{\n  \"model\": \"Hubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"U\": 12,\n    \"n\": 0.875\n  },\n  \"instance_id\": \"Hubbard/square_inf_0.875_12\",\n  \"rows\": [\n    {\n      \"energy\": -0.6394,\n      \"sigma\": 0.00001,\n      \"method\": \"DMET\",\n      \"method_detail\": \"2 × 2\",\n      \"method_as_published\": \"DMET, size 2 × 2, stripe wavelength d-wave\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358, 1155-1160 (2017), arXiv:1701.00054\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1701.00054: arXiv text and the journal's Supplementary Materials (pypdf layout and plain, read locally; version: 1701.00054v3 (main text); Supplementary Materials = Science SM file aan7127_Zheng_SM.pdf from CaltechAUTHORS record 73807 (the arXiv v3 PDF does not contain the SM; arXiv v1/v2 contain an older SM with Tables 1-7, different from Science Tables S1-S10)); journal version not read (publisher returned 403 to scripted access); single reading\",\n        \"reported_as\": \"−0.63940 (error 0.00001); table columns 'Energy (t)' and 'Error (t)'\",\n        \"note\": \"Table S4 (U/t = 12), row 'DMET 2 × 2'; line 212 of sources/zheng_science_SM.plain.txt (layout txt has the same digits) (sources/zheng_science_SM.plain.txt) | per site; units t; Main text Eq. (1) (sources/zheng.plain.txt, p. 2): H = -sum_{<ij>, sigma in {up,down}} t a^dag_{i sigma} a_{j sigma} + U sum_i n_{i up} n_{i down}; t, U are 'the kinetic and repulsion energies'; the Hermitian-conjugate term is not printed, bond counting not stated | The minus sign of the Science SM energies is extracted as a NUL byte (not as a minus character); it is present in the rendered PDF page (checked visually on pages 6-9: all energies are negative) and in the arXiv v2 SM text for rows that exist there. Value digits as in extracted text. Doping 1/8 is from main text (Fig. 6 caption); the SM table caption does not state the doping.\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -0.6505,\n      \"sigma\": 0.0001,\n      \"method\": \"DMET\",\n      \"method_detail\": \"4 × 2 (SF)\",\n      \"method_as_published\": \"DMET, size 4 × 2 (SF), stripe wavelength 4\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358, 1155-1160 (2017), arXiv:1701.00054\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1701.00054: arXiv text and the journal's Supplementary Materials (pypdf layout and plain, read locally; version: 1701.00054v3 (main text); Supplementary Materials = Science SM file aan7127_Zheng_SM.pdf from CaltechAUTHORS record 73807 (the arXiv v3 PDF does not contain the SM; arXiv v1/v2 contain an older SM with Tables 1-7, different from Science Tables S1-S10)); journal version not read (publisher returned 403 to scripted access); single reading\",\n        \"reported_as\": \"−0.6505 (error 0.0001); table columns 'Energy (t)' and 'Error (t)'\",\n        \"note\": \"Table S4 (U/t = 12), row 'DMET 4 × 2 (SF)'; line 213 of sources/zheng_science_SM.plain.txt (layout txt has the same digits) (sources/zheng_science_SM.plain.txt) | per site; units t; Main text Eq. (1) (sources/zheng.plain.txt, p. 2): H = -sum_{<ij>, sigma in {up,down}} t a^dag_{i sigma} a_{j sigma} + U sum_i n_{i up} n_{i down}; t, U are 'the kinetic and repulsion energies'; the Hermitian-conjugate term is not printed, bond counting not stated | The minus sign of the Science SM energies is extracted as a NUL byte (not as a minus character); it is present in the rendered PDF page (checked visually on pages 6-9: all energies are negative) and in the arXiv v2 SM text for rows that exist there. Value digits as in extracted text. Doping 1/8 is from main text (Fig. 6 caption); the SM table caption does not state the doping.\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -0.6531,\n      \"sigma\": 0.0001,\n      \"method\": \"DMET\",\n      \"method_detail\": \"5 × 2\",\n      \"method_as_published\": \"DMET, size 5 × 2, stripe wavelength 5\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358, 1155-1160 (2017), arXiv:1701.00054\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1701.00054: arXiv text and the journal's Supplementary Materials (pypdf layout and plain, read locally; version: 1701.00054v3 (main text); Supplementary Materials = Science SM file aan7127_Zheng_SM.pdf from CaltechAUTHORS record 73807 (the arXiv v3 PDF does not contain the SM; arXiv v1/v2 contain an older SM with Tables 1-7, different from Science Tables S1-S10)); journal version not read (publisher returned 403 to scripted access); single reading\",\n        \"reported_as\": \"−0.6531 (error 0.0001); table columns 'Energy (t)' and 'Error (t)'\",\n        \"note\": \"Table S4 (U/t = 12), row 'DMET 5 × 2'; line 214 of sources/zheng_science_SM.plain.txt (layout txt has the same digits) (sources/zheng_science_SM.plain.txt) | per site; units t; Main text Eq. (1) (sources/zheng.plain.txt, p. 2): H = -sum_{<ij>, sigma in {up,down}} t a^dag_{i sigma} a_{j sigma} + U sum_i n_{i up} n_{i down}; t, U are 'the kinetic and repulsion energies'; the Hermitian-conjugate term is not printed, bond counting not stated | The minus sign of the Science SM energies is extracted as a NUL byte (not as a minus character); it is present in the rendered PDF page (checked visually on pages 6-9: all energies are negative) and in the arXiv v2 SM text for rows that exist there. Value digits as in extracted text. Doping 1/8 is from main text (Fig. 6 caption); the SM table caption does not state the doping.\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -0.6526,\n      \"sigma\": 0.0002,\n      \"method\": \"DMET\",\n      \"method_detail\": \"6 × 2 (SF)\",\n      \"method_as_published\": \"DMET, size 6 × 2 (SF), stripe wavelength 6\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358, 1155-1160 (2017), arXiv:1701.00054\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1701.00054: arXiv text and the journal's Supplementary Materials (pypdf layout and plain, read locally; version: 1701.00054v3 (main text); Supplementary Materials = Science SM file aan7127_Zheng_SM.pdf from CaltechAUTHORS record 73807 (the arXiv v3 PDF does not contain the SM; arXiv v1/v2 contain an older SM with Tables 1-7, different from Science Tables S1-S10)); journal version not read (publisher returned 403 to scripted access); single reading\",\n        \"reported_as\": \"−0.6526 (error 0.0002); table columns 'Energy (t)' and 'Error (t)'\",\n        \"note\": \"Table S4 (U/t = 12), row 'DMET 6 × 2 (SF)'; line 215 of sources/zheng_science_SM.plain.txt (layout txt has the same digits) (sources/zheng_science_SM.plain.txt) | per site; units t; Main text Eq. (1) (sources/zheng.plain.txt, p. 2): H = -sum_{<ij>, sigma in {up,down}} t a^dag_{i sigma} a_{j sigma} + U sum_i n_{i up} n_{i down}; t, U are 'the kinetic and repulsion energies'; the Hermitian-conjugate term is not printed, bond counting not stated | The minus sign of the Science SM energies is extracted as a NUL byte (not as a minus character); it is present in the rendered PDF page (checked visually on pages 6-9: all energies are negative) and in the arXiv v2 SM text for rows that exist there. Value digits as in extracted text. Doping 1/8 is from main text (Fig. 6 caption); the SM table caption does not state the doping.\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -0.6514,\n      \"sigma\": 0.0001,\n      \"method\": \"DMET\",\n      \"method_detail\": \"8 × 2 (SF)\",\n      \"method_as_published\": \"DMET, size 8 × 2 (SF), stripe wavelength 8\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"series expansion, spin-wave theory or another fixed approximation; error of unknown sign (RULES.md 14.4)\",\n      \"how_tdl\": \"series or approximate theory\",\n      \"reference\": \"Zheng et al., Stripe order in the underdoped region of the two-dimensional Hubbard model, Science 358, 1155-1160 (2017), arXiv:1701.00054\",\n      \"peer_reviewed\": true,\n      \"source\": \"tdl-2026-10-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-25\",\n        \"method\": \"arXiv:1701.00054: arXiv text and the journal's Supplementary Materials (pypdf layout and plain, read locally; version: 1701.00054v3 (main text); Supplementary Materials = Science SM file aan7127_Zheng_SM.pdf from CaltechAUTHORS record 73807 (the arXiv v3 PDF does not contain the SM; arXiv v1/v2 contain an older SM with Tables 1-7, different from Science Tables S1-S10)); journal version not read (publisher returned 403 to scripted access); single reading\",\n        \"reported_as\": \"−0.6514 (error 0.0001); table columns 'Energy (t)' and 'Error (t)'\",\n        \"note\": \"Table S4 (U/t = 12), row 'DMET 8 × 2 (SF)'; line 216 of sources/zheng_science_SM.plain.txt (layout txt has the same digits) (sources/zheng_science_SM.plain.txt) | per site; units t; Main text Eq. (1) (sources/zheng.plain.txt, p. 2): H = -sum_{<ij>, sigma in {up,down}} t a^dag_{i sigma} a_{j sigma} + U sum_i n_{i up} n_{i down}; t, U are 'the kinetic and repulsion energies'; the Hermitian-conjugate term is not printed, bond counting not stated | The minus sign of the Science SM energies is extracted as a NUL byte (not as a minus character); it is present in the rendered PDF page (checked visually on pages 6-9: all energies are negative) and in the arXiv v2 SM text for rows that exist there. Value digits as in extracted text. Doping 1/8 is from main text (Fig. 6 caption); the SM table caption does not state the doping.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    }
+  ],
+  "prior": [
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": "4",
+      "upper": "-86609/100000",
+      "lower": "-934011917/1000000000",
+      "D_lower": "0",
+      "D_upper": "7275351/400000000",
+      "singlet_lower": "0",
+      "singlet_upper": "3/16",
+      "simple_lower": "0",
+      "mixing_kinetic_abs_lower": "0",
+      "coherent_DH_projector_per_site_lower": "0",
+      "spin_bond_upper": "3/40",
+      "d_grid": 4096,
+      "source_blob": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d"
+    },
+    {
+      "id": "Hubbard/square_inf_0.5_4",
+      "n": "1/2",
+      "U": "4",
+      "upper": "-2761/2500",
+      "lower": "-642422147/500000000",
+      "D_lower": "0",
+      "D_upper": "6513323/125000000",
+      "singlet_lower": "0",
+      "singlet_upper": "5/16",
+      "simple_lower": "0",
+      "mixing_kinetic_abs_lower": "0",
+      "coherent_DH_projector_per_site_lower": "0",
+      "spin_bond_upper": "1/8",
+      "d_grid": 4096,
+      "source_blob": "491ac34355ba301523396fa3514533a01f7185ed"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_4",
+      "n": "3/5",
+      "U": "4",
+      "upper": "-56567/50000",
+      "lower": "-346362011/250000000",
+      "D_lower": "2602623/250000000000",
+      "D_upper": "306076399/4000000000",
+      "singlet_lower": "196283/125000000",
+      "singlet_upper": "74997397377/200000000000",
+      "simple_lower": "0",
+      "mixing_kinetic_abs_lower": "20845657/1000000000",
+      "coherent_DH_projector_per_site_lower": "36213/1000000000",
+      "spin_bond_upper": "74212265377/500000000000",
+      "d_grid": 4096,
+      "source_blob": "5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c"
+    },
+    {
+      "id": "Hubbard/square_inf_0.75_4",
+      "n": "3/4",
+      "U": "4",
+      "upper": "-5390159/5000000",
+      "lower": "-34147421/25000000",
+      "D_lower": "78672569/100000000000",
+      "D_upper": "480226207/4000000000",
+      "singlet_lower": "1826339/200000000",
+      "singlet_upper": "37421327431/80000000000",
+      "simple_lower": "0",
+      "mixing_kinetic_abs_lower": "4584951/20000000",
+      "coherent_DH_projector_per_site_lower": "228943/62500000",
+      "spin_bond_upper": "35594988431/200000000000",
+      "d_grid": 4096,
+      "source_blob": "e3ca36d9f87a49e2493ceccbd6783b397a72a161"
+    },
+    {
+      "id": "Hubbard/square_inf_0.8_4",
+      "n": "4/5",
+      "U": "4",
+      "upper": "-25751637/25000000",
+      "lower": "-132743339/100000000",
+      "D_lower": "612797001/500000000000",
+      "D_upper": "276507343/2000000000",
+      "singlet_lower": "811823/62500000",
+      "singlet_upper": "199387202999/400000000000",
+      "simple_lower": "0",
+      "mixing_kinetic_abs_lower": "28128123/100000000",
+      "coherent_DH_projector_per_site_lower": "2732551/500000000",
+      "spin_bond_upper": "186398034999/1000000000000",
+      "d_grid": 4096,
+      "source_blob": "faa41160a30145919989238cec8f9f2e5945dc1e"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_4",
+      "n": "7/8",
+      "U": "4",
+      "upper": "-75764211/80000000",
+      "lower": "-126159793/100000000",
+      "D_lower": "47615271/3200000000",
+      "D_upper": "1321437837/8000000000",
+      "singlet_lower": "18952921/1000000000",
+      "singlet_upper": "1352384729/2560000000",
+      "simple_lower": "0",
+      "mixing_kinetic_abs_lower": "87067097/250000000",
+      "coherent_DH_projector_per_site_lower": "1664263/200000000",
+      "spin_bond_upper": "6155430173/32000000000",
+      "d_grid": 4096,
+      "source_blob": "332c4f19df08bfc6a866985df1bf4f0dc6e5518f"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_12",
+      "n": "7/8",
+      "U": "12",
+      "upper": "-537201893/1000000000",
+      "lower": "-41400723/50000000",
+      "D_lower": "27954483/1000000000000",
+      "D_upper": "1070569663/12000000000",
+      "singlet_lower": "13918899/1000000000",
+      "singlet_upper": "437472045517/800000000000",
+      "simple_lower": "9328427733/1000000000000",
+      "mixing_kinetic_abs_lower": "29224839/500000000",
+      "coherent_DH_projector_per_site_lower": "195233/1000000000",
+      "spin_bond_upper": "409634247517/2000000000000",
+      "d_grid": 4096,
+      "source_blob": "b51d9dba805be9eaa09153fdc9e3a598b9ecdba9"
+    }
+  ],
+  "registry_blob": "7b3bc067acfc49866bf16cb98a50af788e23be1c",
+  "registry_rows": [
+    "| Hubbard/square_inf_0.3_4 | -934011917/1000000000 = -0.9340119170 | -86609/100000 = -0.8660900000 | 0.0679219170 | -0.8793 | cfd832d89c66ba7d3f77b66a27d2bd8922009f1d |",
+    "| Hubbard/square_inf_0.5_4 | -39698971/31250000 = -1.2703670720 | -2761/2500 = -1.1044000000 | 0.1659670720 | -1.141 | 491ac34355ba301523396fa3514533a01f7185ed |",
+    "| Hubbard/square_inf_0.6_4 | -1348269309/1000000000 = -1.3482693090 | -56567/50000 = -1.1313400000 | 0.2169293090 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |",
+    "| Hubbard/square_inf_0.75_4 | -34147421/25000000 = -1.36589684 | -1.1491 | e3ca36d9f87a49e2493ceccbd6783b397a72a161 | concavity from U=0 [free kinetic] and U=6 [new shared local spectrum] |",
+    "| Hubbard/square_inf_0.8_4 | -132743339/100000000 = -1.32743339 | -1.11 | faa41160a30145919989238cec8f9f2e5945dc1e | concavity from U=0 [free kinetic] and U=6 [new shared local spectrum] |",
+    "| Hubbard/square_inf_0.875_4 | -126159793/100000000 = -1.26159793 | -1.032 | 332c4f19df08bfc6a866985df1bf4f0dc6e5518f | new shared local spectrum |",
+    "| Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 | new shared local spectrum |",
+    "| Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -537201893/1000000000 = -0.537201893 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 |",
+    "| Hubbard/square_inf_0.75_4 | -135989197/100000000 = -1.359891970 | -5390159/5000000 = -1.07803180 | -5390159/5000000 | e3ca36d9f87a49e2493ceccbd6783b397a72a161 |",
+    "| Hubbard/square_inf_0.8_4 | -1319343259/1000000000 = -1.319343259 | -25751637/25000000 = -1.03006548 | -25751637/25000000 | faa41160a30145919989238cec8f9f2e5945dc1e |",
+    "| Hubbard/square_inf_0.875_4 | -1254339563/1000000000 = -1.254339563 | -94206879/100000000 = -0.94206879 | -75764211/80000000 = -0.9470526375 | 332c4f19df08bfc6a866985df1bf4f0dc6e5518f |",
+    "| Hubbard/square_inf_0.6_4 | -537546592272133/400000000000000 = -1.3438664806803325 | -56567/50000 = -1.13134 | 85010592272133/400000000000000 = .2125264806803325 | -1.1845 | 5e52bd3a72ba9b2023f6beb6f12c849c5f8d058c |"
+  ],
+  "kinetic": {
+    "3/10": "-93884351/100000000",
+    "1/2": "-41025823/31250000",
+    "3/5": "-1437416399/1000000000",
+    "3/4": "-1558258007/1000000000",
+    "4/5": "-791540083/500000000",
+    "7/8": "-401942889/250000000"
+  }
+}
