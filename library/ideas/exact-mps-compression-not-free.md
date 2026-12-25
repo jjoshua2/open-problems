@@ -1,32 +1,30 @@
 ---
-title: Exact-MPS compression to a lower bond dimension is not free — it retraces the chi-scaling curve
+title: Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)
 state: failed
 models: tJ
-formulas: 
-code: 
-experiments: E-240, E-241
-carries_to: Hubbard, J1-J2, Heisenberg, any exact-MPS verification-cost planning
+formulas: mps-bond-sizes-under-a-cost-limit
+code: block2-su2-tj-dmrg-pipeline
+experiments: E-241
+carries_to: Hubbard, J1J2, Heisenberg
 carry_tried: no
-added: 2026-12-24, Devin
+added: 2026-12-24, Devin (corrected 2026-12-25, Devin)
 ---
 
-**The idea (a negative result):** one might hope to converge DMRG to a high bond dimension chi, then variationally compress down to a cheaper chi' for exact verification, keeping most of the high-chi energy. This does not work. Compressing a converged chi600 state to chi500 and re-converging lands exactly on the forward-converged chi500 floor, costing the full chi-scaling energy difference.
+**The idea:** converge at a high bond dimension, then compress to one the verifier can afford, and keep most of the energy.
 
-**Where it stands — DECISIVE at both low and high chi (2026-12-24, Devin, tJ 6x8 ysnake):** the experiment the fleet flagged is now run at the exact high-chi mild-compression regime the "nearly free" claim rested on. Forward chi-scaling (thorough yiannosste protocol, c68hi) is steep even at high chi: chi700 -0.606705, chi800 **-0.607027**, chi900 -0.607309, chi1000 **-0.607527** (verified expectation) — increments ~0.24-0.32 mHa per 100 multiplets, not flattening. Compressing the converged chi1000 state down to chi800 and re-converging with clean sweeps:
+**Where it stands:** it did not help on t-J 6x8 (short-axis snake, clean sweeps at the smaller size). All sizes are SU(2) multiplets, energies per site:
 
-| sweep | energy/site | note |
-|---|---|---|
-| 1 (compression) | -0.607528 | **the "nearly free" illusion — reads as the chi1000 energy, cost ~0** |
-| 2 | -0.607034 | collapses to the forward chi800 floor |
-| 3 | -0.607043 | |
-| 4+ (plateau) | -0.607046 | = forward chi800 floor -0.607027 within 0.02 mHa |
+| from -> to | kept | first sweep reads | last sweep reads | measured expectation | direct run, last sweep |
+|---|---:|---:|---:|---:|---:|
+| 1000 -> 800 | 80% | -0.6075276 | -0.6070472 | -0.6070173 | -0.6070269 |
+| 600 -> 500 | 83% | -0.6062898 | -0.6058370 | -0.6057966 | -0.6058295 |
 
-Compression chi1000->800 costs **0.48 mHa**, i.e. essentially the FULL forward scaling gap chi1000-chi800 (0.50 mHa). Identical behaviour at low chi (comp_test): compressing chi600->500 reads -0.606290 on the first sweep (looks free) then collapses to the forward chi500 floor -0.605836, final measured expectation -0.605797. So compression retraces the chi-scaling curve at every ratio tested (50% and 80% retention); there is no regime where it is free.
+The cost against the 1000-multiplet expectation (-0.6075266) is 0.51 mHa. The compressed state ends 0.02 mHa (800) and 0.008 mHa (500) **below** the direct run, sweep against sweep, after more clean sweeps. The expectation of the direct runs at 800 and 500 was not measured.
 
-**Why the first sweep lies (the airtight argument):** forward convergence establishes O800 = -0.607027 as the variational minimum over chi800 states, so no chi800 state can have a true expectation below it. The compressed first sweep reads -0.607528, which is BELOW that floor — variationally impossible for a converged chi800 state. Hence the first-sweep number is not the true expectation of any chi800 state: it is a transient restart diagnostic (the reported sweep energy right after loading the converged high-chi checkpoint still reflects the high-chi wavefunction before the chi' constraint has been enforced consistently across all bonds). The proof that it is an artifact and not a real state: the measured energy then RISES during clean re-convergence, which a true variational energy of the optimum cannot do. Any cost read off the first one or two sweeps after compression is worthless — only the fully re-converged expectation counts.
+**Read the expectation, not the sweep.** The first sweep after a restart reads as the old, larger state. The two-site sweep energy also stays 0.03 to 0.04 mHa below the expectation of the final one-site state.
 
-**Consequence for production workflow:** "converge high, then compress into the verification ceiling" does NOT preserve the high-chi energy. The compressed state re-converges to the same optimum direct forward convergence reaches at the target chi (within ~0.02 mHa — no meaningful basin/trapping benefit either). So you must verify at the chi you converge to, or converge directly at the ceiling-compatible chi. Compression buys nothing over direct convergence and costs extra sweeps. The one correct use of the ceiling is to pick, up front, the chi that both beats the bar with margin and fits the cost ceiling, then converge there thoroughly.
+**Correction, 2026-12-25:** the first version of this page called the result "airtight" because no compressed state could lie below the direct run. That was wrong. A DMRG run is not a proven minimum at its bond dimension, and both compressed states did end lower. It also gave the retention of 600 -> 500 as 50%. Why the first sweep reads low (one environment still belongs to the large state) is our explanation, not a measurement.
 
-**Not tried yet:** whether a Krylov-corrected compression (span{psi, H psi} recompressed) does any better — related to X-mps-krylov-compression.
+**Not shown:** other systems, orderings or larger compressions. The 8x8 run at 1000 -> 780 was never compared with a direct run at 780, so its cost is unknown. Choosing the size bond by bond ([formula](../formulas/mps-bond-sizes-under-a-cost-limit.md)) was not tested here either.
 
-**Other problems** (our inference, not tested): any plan to fit an exact-MPS state under a contraction-cost ceiling by compression. The correct framing is to pick the chi that both beats the bar and fits the ceiling directly.
+**Not tried yet:** the same comparison on a second system, with expectations on both sides.

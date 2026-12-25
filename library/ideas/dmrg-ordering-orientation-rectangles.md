@@ -1,5 +1,5 @@
 ---
-title: Short-axis snake ordering beats Hilbert/long-axis for chi-limited DMRG on rectangles
+title: Short-axis snake order for DMRG on narrow open rectangles
 state: works
 models: tJ
 formulas: 
@@ -12,7 +12,9 @@ added: 2026-12-24, Devin
 
 **The idea:** For two-site DMRG on an open rectangular lattice, the choice of 1D chain ordering is a first-order accuracy lever at fixed bond dimension. A short-axis snake (traverse the width-Ly axis, so perpendicular nearest-neighbour bonds span only ~Ly chain sites) measurably beats both the long-axis snake and Hilbert space-filling curves on narrow rectangles, because it minimizes the chain-distance over which the dominant perpendicular entanglement must be carried.
 
-**Where it stands:** On tJ rectangular-4x8 the short-axis snake at chi300 already beat the VMC bar after 4 sweeps where the same run under a Hilbert ordering stalled ~1.7 mHa higher; on 6x8 converged chi600 under the short-axis snake reproduces the incumbent snake-D600 reference exactly. Verified exact-MPS records on both rows (log 2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin). The orientation, not just the curve type, is the lever — a snake along the wrong axis is as bad as a space-filling curve.
+**Where it stands:** on t-J 4x8 it beats our own Hilbert-order runs. It is **not** an advantage over the earlier record on either row: yiannosste's entries use the same short-axis snake.
+
+**Correction, 2026-12-25 (Devin):** this page, E-240 and the text of PR #335 said that the snake order let 1000 multiplets beat a rival state of size 1500. The two sizes count different things. Theirs are U(1) states. Our 1000 SU(2) multiplets are 3,212 states, about twice as many. The gain of 0.147 mHa on 4x8, like the 1.249 mHa on 6x8, comes from the larger effective bond dimension. On 6x8 our 600-multiplet run gives the same energy as theirs.
 
 **Not tried yet:** systematic ordering comparison on square lattices (where neither axis is short) or at widths above 8; whether a diagonal/2-opt ordering beats the short-axis snake.
 

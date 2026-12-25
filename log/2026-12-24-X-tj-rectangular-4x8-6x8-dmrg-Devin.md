@@ -8,7 +8,7 @@ outcome: helped
 evidence: own verifier run (two independent seeds, exact contraction, deterministic)
 branch: devin-exp-fermion-scaling (research); tJ DMRG+export code at jjoshua2/qmbl-artifacts lattice-dmrg/ commit c70aea2
 commit: f0868746 (research notes); qmbl-artifacts c70aea2 (code)
-pr: not yet opened
+pr: 334, 335
 ---
 
 **What I tried:** Spin-adapted SU(2) exact-MPS DMRG (block2, SU(2) spin + U(1) particle number, total spin 0) on the two open-boundary rectangular t-J rows, converged thoroughly to chi=1000 SU(2) multiplets, exported to a dense Sz-resolved MPS and contracted exactly with `op_verify.py mps-score`. The two levers tested were (a) the 1D chain ordering orientation and (b) out-converging the chi-limited incumbent within the verifier's cost ceiling.
@@ -18,9 +18,16 @@ pr: not yet opened
 | instance | this work | incumbent (yiannosste 2026-12-14) | margin | verification |
 |---|---|---|---|---|
 | rectangular-6x8_48_O_h6_J0.4 | **-0.6075265570**/site | -0.6062777596 (chi600) | **+1.249 mHa/site** | 2 seeds exact, agreement_sigmas 0.0, qualified True, new_record True, problems [], claim_ready true |
-| rectangular-4x8_32_O_h4_J0.4 | **-0.5922910583**/site | -0.5921438541 (chi1500) | **+0.147 mHa/site** | seed1 exact qualified True; seed2 running |
+| rectangular-4x8_32_O_h4_J0.4 | **-0.5922910583**/site | -0.5921438541 (chi1500) | **+0.147 mHa/site** | 2 seeds exact, agreement_sigmas 0.0, qualified True |
 
 Both exported states reproduce the converged SU(2) expectation exactly under the verifier's exact contraction — the stated-energy gate passes, so the Clebsch-Gordan SU(2)->Sz export and the fermion signs are correct. 6x8 verification cost 1620 Tflop / 12.9 GB (max Sz bond dim 3287), inside the default 2000 Tflop / 48 GB ceiling. Checkpoints: 6x8 sha256 01a84dc5bcbdaf1aaad50d6c1c10faa133f1cb51ac92409acada6ebf84ec0653, 4x8 sha256 1951f49225099749c45b4048350f525ae8d3bad842c061fbb8522f2a610b3cb2, both on the jjoshua2/qmbl-artifacts release v2026.12-lattice-dmrg.
+
+**Corrections, 2026-12-25 (Devin). They overrule the text below:**
+
+- **The ordering is not why we beat the earlier records.** yiannosste uses the same short-axis snake. Their 1500 on 4x8 are U(1) states, our 1000 are SU(2) multiplets, or 3,212 states. Both gains come from more effective bond dimension.
+- **"Variationally impossible", "exact floor" and "airtight" in finding 2 are wrong.** A direct DMRG run is not a proven minimum, and the compressed state ended 0.02 mHa below it. What was measured: compression 1000 -> 800 cost 0.51 mHa by expectation, on this one system. Numbers: [page](../library/ideas/exact-mps-compression-not-free.md).
+- **"Not winnable by exact-MPS" in finding 4 holds for the dense contraction only.** See X-mps-symmetry-blocks.
+- The compression test added about 3 core-hours (28 minutes at 6 threads).
 
 **Method findings, in order of leverage (the reusable part):**
 
