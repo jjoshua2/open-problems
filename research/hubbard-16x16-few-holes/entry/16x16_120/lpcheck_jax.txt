@@ -1,0 +1,9 @@
+state backend: JAX
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.9895196601282805e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

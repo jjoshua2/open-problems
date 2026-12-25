@@ -1,0 +1,13 @@
+state backend: C++
+state backend: C++
+state backend: C++
+diff 3.7118752516107634e-11 jax-scratch -1.0032863428932615e-11 C++-scratch 2.708588908717502e-11 log ratio to chain -8.210390088250975
+state backend: C++
+diff 6.394884621840902e-12 jax-scratch -8.270717444247566e-12 C++-scratch -1.8758328224066645e-12 log ratio to chain -7.1666645326719305
+99 [3.71187525e-11 0.00000000e+00] 0.43166666666666664 {'fresh': 6, 'chain': 600, 'near': 0, 'redo': 1}
+state backend: C++
+diff 1.050182163453428e-11 jax-scratch 5.030642569181509e-12 C++-scratch -5.4711790653527714e-12 log ratio to chain -5.410364128503943
+199 [3.71187525e-11 0.00000000e+00] 0.43333333333333335 {'fresh': 6, 'chain': 1200, 'near': 0, 'redo': 2}
+s/step 0.04456989052369423
+state backend: C++
+state drift vs scratch (np.float64(9.947598300641403e-14), np.float64(0.0))
