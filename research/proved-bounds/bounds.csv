@@ -49,34 +49,55 @@ Heisenberg/pyrochlore-4x4x4_1024_P,-0.54294130,S.S per site,entropy,ENT `pyrochl
 Heisenberg/shuriken_96_P,-0.44937780,S.S per site,entropy,ENT `shuriken14`,-0.43998185,2.14
 Heisenberg/shuriken_216_P,-0.44937780,S.S per site,entropy,ENT `shuriken14`,-0.43949113,2.25
 Heisenberg/shuriken_384_P,-0.44937780,S.S per site,entropy,ENT `shuriken14`,-0.43899,2.37
-Heisenberg/square_36_O,-0.60869820,S.S per site,open-squares,RPC,,
-Heisenberg/square_64_O,-0.62567330,S.S per site,open-squares,RPC,,
+Heisenberg/square_36_O,-0.60861700,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_64_O,-0.62549060,S.S per site,open-squares,"RPC, interior from SOS-W",,
 Heisenberg/square_64_P,-0.67649014,S.S per site,squares-wide,SOS-W `square8_0-1`,,
-Heisenberg/square_100_O,-0.63579070,S.S per site,open-squares,RPC,,
-Heisenberg/square_100_P,-0.67608486,S.S per site,squares-wide,SOS-W `square10_0-1`,,
-Heisenberg/square_144_O,-0.64250760,S.S per site,open-squares,RPC,,
-Heisenberg/square_144_P,-0.67608486,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
-Heisenberg/square_196_O,-0.64729150,S.S per site,open-squares,RPC,,
-Heisenberg/square_196_P,-0.67608486,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
-Heisenberg/square_256_O,-0.65087190,S.S per site,open-squares,RPC,,
-Heisenberg/square_324_O,-0.65365220,S.S per site,open-squares,RPC,,
-Heisenberg/square_400_O,-0.65587360,S.S per site,open-squares,RPC,,
-Heisenberg/square_484_O,-0.65768930,S.S per site,open-squares,RPC,,
-Heisenberg/square_576_O,-0.65920110,S.S per site,open-squares,RPC,,
-Heisenberg/square_676_O,-0.66047930,S.S per site,open-squares,RPC,,
-Heisenberg/square_784_O,-0.66157440,S.S per site,open-squares,RPC,,
-Heisenberg/square_900_O,-0.66252290,S.S per site,open-squares,RPC,-0.655241,1.11
-Heisenberg/square_1024_O,-0.66335240,S.S per site,open-squares,RPC,,
-Heisenberg/square_1296_O,-0.66473430,S.S per site,open-squares,RPC,-0.657523,1.1
-Heisenberg/square_1600_O,-0.66583900,S.S per site,open-squares,RPC,-0.658657,1.09
-Heisenberg/square_1936_O,-0.66674250,S.S per site,open-squares,RPC,-0.6595650000000001,1.09
-Heisenberg/square_2116_O,-0.66713510,S.S per site,open-squares,RPC,-0.659941,1.09
-Heisenberg/square_2304_O,-0.66749500,S.S per site,open-squares,RPC,,
-Heisenberg/square_2500_O,-0.66782600,S.S per site,open-squares,RPC,-0.6606489999999999,1.09
-Heisenberg/square_2704_O,-0.66813150,S.S per site,open-squares,RPC,-0.660967,1.08
-Heisenberg/square_4096_O,-0.66956300,S.S per site,open-squares,RPC,,
-Heisenberg/square_9216_O,-0.67162880,S.S per site,open-squares,RPC,,
-Heisenberg/square_16384_O,-0.67266080,S.S per site,open-squares,RPC,,
+Heisenberg/square_100_O,-0.63552760,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_100_P,-0.67502280,S.S per site,squares-wide,SOS-W `square10_0-1`,,
+Heisenberg/square_144_O,-0.64218270,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_144_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_196_O,-0.64691860,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_196_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_256_O,-0.65046080,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_256_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_324_O,-0.65321010,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_324_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_400_O,-0.65540590,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_400_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_484_O,-0.65720000,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_484_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_576_O,-0.65869350,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_576_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_676_O,-0.65995600,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_676_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_784_O,-0.66103740,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_784_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_900_O,-0.66197390,S.S per site,open-squares,"RPC, interior from SOS-W",-0.655241,1.03
+Heisenberg/square_900_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_1024_O,-0.66279280,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_1024_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_1296_O,-0.66415680,S.S per site,open-squares,"RPC, interior from SOS-W",-0.657523,1.01
+Heisenberg/square_1296_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_1600_O,-0.66524700,S.S per site,open-squares,"RPC, interior from SOS-W",-0.658657,1
+Heisenberg/square_1600_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_1936_O,-0.66613840,S.S per site,open-squares,"RPC, interior from SOS-W",-0.6595650000000001,0.997
+Heisenberg/square_1936_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_2116_O,-0.66652580,S.S per site,open-squares,"RPC, interior from SOS-W",-0.659941,0.998
+Heisenberg/square_2304_O,-0.66688080,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_2304_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_2500_O,-0.66720740,S.S per site,open-squares,"RPC, interior from SOS-W",-0.6606489999999999,0.993
+Heisenberg/square_2704_O,-0.66750880,S.S per site,open-squares,"RPC, interior from SOS-W",-0.660967,0.99
+Heisenberg/square_2704_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_3136_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_3600_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_4096_O,-0.66892060,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_4096_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_5184_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_6400_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_7744_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_9216_O,-0.67095750,S.S per site,open-squares,"RPC, interior from SOS-W",,
+Heisenberg/square_9216_P,-0.67502280,S.S per site,open-squares,"RPC, SOS-W `square10_0-1`",,
+Heisenberg/square_16384_O,-0.67197490,S.S per site,open-squares,"RPC, interior from SOS-W",,
 J1J2/chain_100_P_0.1,-0.42617290,S.S per site,chains,CG,-0.42541739999999995,0.178
 J1J2/chain_100_P_0.2,-0.40912863,S.S per site,chains,CG,-0.408572967,0.136
 J1J2/chain_100_P_0.3,-0.39364312,S.S per site,chains,CG,-0.393126745,0.131
@@ -133,7 +154,7 @@ J1J2/square_144_O_0.4,-0.51932790,S.S per site,open-squares,"RPC, interior from 
 J1J2/square_144_O_0.5,-0.49689700,S.S per site,open-squares,"RPC, interior from SOS-W",-0.486715,2.09
 J1J2/square_144_O_0.6,-0.50492910,S.S per site,open-squares,"SOS-O line in J2, interior from SOS-W",-0.4679577355,7.9
 J1J2/square_144_O_0.7,-0.51296120,S.S per site,open-squares,SOS-O,-0.4798929943,6.89
-J1J2/square_144_O_0.8,-0.58053660,S.S per site,open-squares,SOS-O at J2 = 0.7 plus diagonal bonds,-0.5237327357,10.8
+J1J2/square_144_O_0.8,-0.58046350,S.S per site,open-squares,"SOS-O at J2 = 0.7 plus diagonal bonds, interior from SOS-W",-0.5237327357,10.8
 J1J2/square_144_P_0.5,-0.50590461,S.S per site,open-squares,"RPC, SOS-W `square10_1-2`",-0.496989,1.79
 J1J2/square_144_P_0.6,-0.49805990,S.S per site,squares,SOS `square12_3-5`,-0.47714999999999996,4.38
 J1J2/square_144_P_0.44,-0.51998110,S.S per site,open-squares,"RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20`",-0.51225,1.51

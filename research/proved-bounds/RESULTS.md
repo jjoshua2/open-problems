@@ -49,7 +49,7 @@ Holstein rings, one electron, total energy in units of the hopping. The gap is t
 
 ## All floors proved here
 
-316 cells whose best registered floor comes from this folder (registry at commit `0a36ea404c` of `research-index`; 479 more cells have floors by others or by
+337 cells whose best registered floor comes from this folder (registry at commit `920ef8f6b8` of `research-index`; 469 more cells have floors by others or by
 methods kept elsewhere). The gap is the distance from the floor to the best energy we know, listed or ours; that energy is an upper value from sampling or
 from a calculation, not proved here. `bounds.csv` has the same rows.
 
@@ -58,7 +58,7 @@ from a calculation, not proved here. `bounds.csv` has the same rows.
 | Quantum dots | 7 | both sides proved, see above |  |  | `quantum-dot` |
 | Atoms | 8 | both sides proved, see above |  |  | `atoms-sto3g` |
 | Holstein rings | 18 | both sides proved, see above |  |  | `holstein` |
-| Heisenberg magnets | 45 | 1.1% | 2.3% | 11.3% | `entropy`, `open-squares`, `squares-wide` |
+| Heisenberg magnets | 66 | 1.0% | 2.3% | 11.3% | `entropy`, `open-squares`, `squares-wide` |
 | J1-J2 magnets | 90 | 0.031% | 1.7% | 10.8% | `chains`, `entropy`, `magnets`, `open-squares`, `square-range`, `squares-wide`, `squares` |
 | Shastry-Sutherland magnets | 9 | 2.0% | 2.1% | 4.2% | `entropy`, `magnets` |
 | Hubbard model | 131 | 1.8% | 18.8% | 30.0% | `fermions` |
@@ -85,34 +85,55 @@ from a calculation, not proved here. `bounds.csv` has the same rows.
 | Heisenberg/shuriken_96_P | -0.44937780 | -0.439982 | 2.1% | ENT `shuriken14` |
 | Heisenberg/shuriken_216_P | -0.44937780 | -0.439491 | 2.2% | ENT `shuriken14` |
 | Heisenberg/shuriken_384_P | -0.44937780 | -0.438990 | 2.4% | ENT `shuriken14` |
-| Heisenberg/square_36_O | -0.60869820 | none |  | RPC |
-| Heisenberg/square_64_O | -0.62567330 | none |  | RPC |
+| Heisenberg/square_36_O | -0.60861700 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_64_O | -0.62549060 | none |  | RPC, interior from SOS-W |
 | Heisenberg/square_64_P | -0.67649014 | none |  | SOS-W `square8_0-1` |
-| Heisenberg/square_100_O | -0.63579070 | none |  | RPC |
-| Heisenberg/square_100_P | -0.67608486 | none |  | SOS-W `square10_0-1` |
-| Heisenberg/square_144_O | -0.64250760 | none |  | RPC |
-| Heisenberg/square_144_P | -0.67608486 | none |  | RPC, SOS-W `square10_0-1` |
-| Heisenberg/square_196_O | -0.64729150 | none |  | RPC |
-| Heisenberg/square_196_P | -0.67608486 | none |  | RPC, SOS-W `square10_0-1` |
-| Heisenberg/square_256_O | -0.65087190 | none |  | RPC |
-| Heisenberg/square_324_O | -0.65365220 | none |  | RPC |
-| Heisenberg/square_400_O | -0.65587360 | none |  | RPC |
-| Heisenberg/square_484_O | -0.65768930 | none |  | RPC |
-| Heisenberg/square_576_O | -0.65920110 | none |  | RPC |
-| Heisenberg/square_676_O | -0.66047930 | none |  | RPC |
-| Heisenberg/square_784_O | -0.66157440 | none |  | RPC |
-| Heisenberg/square_900_O | -0.66252290 | -0.655241 | 1.1% | RPC |
-| Heisenberg/square_1024_O | -0.66335240 | none |  | RPC |
-| Heisenberg/square_1296_O | -0.66473430 | -0.657523 | 1.1% | RPC |
-| Heisenberg/square_1600_O | -0.66583900 | -0.658657 | 1.1% | RPC |
-| Heisenberg/square_1936_O | -0.66674250 | -0.659565 | 1.1% | RPC |
-| Heisenberg/square_2116_O | -0.66713510 | -0.659941 | 1.1% | RPC |
-| Heisenberg/square_2304_O | -0.66749500 | none |  | RPC |
-| Heisenberg/square_2500_O | -0.66782600 | -0.660649 | 1.1% | RPC |
-| Heisenberg/square_2704_O | -0.66813150 | -0.660967 | 1.1% | RPC |
-| Heisenberg/square_4096_O | -0.66956300 | none |  | RPC |
-| Heisenberg/square_9216_O | -0.67162880 | none |  | RPC |
-| Heisenberg/square_16384_O | -0.67266080 | none |  | RPC |
+| Heisenberg/square_100_O | -0.63552760 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_100_P | -0.67502280 | none |  | SOS-W `square10_0-1` |
+| Heisenberg/square_144_O | -0.64218270 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_144_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_196_O | -0.64691860 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_196_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_256_O | -0.65046080 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_256_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_324_O | -0.65321010 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_324_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_400_O | -0.65540590 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_400_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_484_O | -0.65720000 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_484_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_576_O | -0.65869350 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_576_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_676_O | -0.65995600 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_676_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_784_O | -0.66103740 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_784_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_900_O | -0.66197390 | -0.655241 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_900_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_1024_O | -0.66279280 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_1024_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_1296_O | -0.66415680 | -0.657523 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_1296_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_1600_O | -0.66524700 | -0.658657 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_1600_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_1936_O | -0.66613840 | -0.659565 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_1936_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_2116_O | -0.66652580 | -0.659941 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_2304_O | -0.66688080 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_2304_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_2500_O | -0.66720740 | -0.660649 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_2704_O | -0.66750880 | -0.660967 | 1.0% | RPC, interior from SOS-W |
+| Heisenberg/square_2704_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_3136_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_3600_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_4096_O | -0.66892060 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_4096_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_5184_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_6400_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_7744_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_9216_O | -0.67095750 | none |  | RPC, interior from SOS-W |
+| Heisenberg/square_9216_P | -0.67502280 | none |  | RPC, SOS-W `square10_0-1` |
+| Heisenberg/square_16384_O | -0.67197490 | none |  | RPC, interior from SOS-W |
 
 ### J1-J2 magnets (S.S per site)
 
@@ -174,7 +195,7 @@ from a calculation, not proved here. `bounds.csv` has the same rows.
 | J1J2/square_144_O_0.5 | -0.49689700 | -0.486715 | 2.1% | RPC, interior from SOS-W |
 | J1J2/square_144_O_0.6 | -0.50492910 | -0.467958 | 7.9% | SOS-O line in J2, interior from SOS-W |
 | J1J2/square_144_O_0.7 | -0.51296120 | -0.479893 | 6.9% | SOS-O |
-| J1J2/square_144_O_0.8 | -0.58053660 | -0.523733 | 10.8% | SOS-O at J2 = 0.7 plus diagonal bonds |
+| J1J2/square_144_O_0.8 | -0.58046350 | -0.523733 | 10.8% | SOS-O at J2 = 0.7 plus diagonal bonds, interior from SOS-W |
 | J1J2/square_144_P_0.5 | -0.50590461 | -0.496989 | 1.8% | RPC, SOS-W `square10_1-2` |
 | J1J2/square_144_P_0.6 | -0.49805990 | -0.477150 | 4.4% | SOS `square12_3-5` |
 | J1J2/square_144_P_0.44 | -0.51998110 | -0.512250 | 1.5% | RPC with SOS-W line in J2, `square10_2-5` and `square10_9-20` |

@@ -41,6 +41,10 @@ square; the best one there was -0.6757537 (Left to Solve #277352, one certificat
    problem back, and `proof.py` works on the original one.
 4. `proof.py` allows four spins per operator when it bounds the size of a commutator.
 
+More steps with `polish` help wherever the first run stopped with a large leftover: 550 steps moved 10 x 10 at J2 = 0 from -0.67608486 to -0.67502280
+(`logs/polish10_0.log`). The other certificates still have leftovers of 1e-5 to 3e-4 (`mismatch` in the replay). At 10 x 10 and J2 = 0.7 the first run
+ended at -0.53636, below the older -0.53230, and is not stored.
+
 The 10 x 10 files for J2 = 1/2 and 3/5 lost one number each when they were first written (it did not fit into 32 bits). It was put back, both
 certificates were improved further, and the file format now uses 64 bits. A wrong number in a file can only spoil a floor, never raise it.
 
@@ -64,8 +68,8 @@ numpy, scipy and g++ are needed. Search again: `python3 certify.py square 8 1/2 
 - `check_exact.py`: energy, stationarity, every block and the size of every moment against the exact ground state of 16 sites; the short problem of `reduce.py` gives the same matrices.
 - A separate agent attacked the 8 x 8 certificates at J2 = 0, 1/2, 3/5 and 13/20 with its own Pauli algebra and explicit states on the real cell
   (`../square-range/breaker/REPORT.md`, part 2). Verdict: sound; its values agree to 2e-13.
-  Its program, run afterwards on the 10 x 10 certificate at J2 = 1/2, gives -0.505904559903 before the allowance for rounding errors; the proof here
-  gives -0.505904604 with it (`logs/referee_10x10_1-2.log`, five minutes).
+  Its program, run afterwards on the 10 x 10 certificates at J2 = 1/2 and 0, gives -0.505904560 and -0.675021311 before the allowance for rounding errors;
+  the proofs here give -0.505904604 and -0.675021429 with it (`logs/referee_10x10_*.log`, five minutes each).
 - A replay solves a least-squares problem again, so the ninth digit may differ on another machine. The listed floors are therefore cut to eight digits after subtracting 1e-9.
 - Double precision with every rounding error bounded, not exact arithmetic.
 
