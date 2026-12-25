@@ -1,0 +1,28 @@
+system: "Pair amplitude to second order with lifted pairs and three-electron motion (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG3D/sc_19_P_19_0_10"
+energy_per_site: -0.05287176
+sigma_per_site: 0.00000120
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-pair-amplitude/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/217bc95e65d64241d3769ca39d6f872824f2e634"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/217bc95e65d64241d3769ca39d6f872824f2e634/qmbl-heg3d-pair-amplitude/weights/sc_19_P_19_0_10/params.npz"
+  checkpoint_sha256: "fb42a81e695e4c8a8db204b3d933c489bbd8727b9a39c9b1d35dcb260c50b11d"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 3
+  notes: "Rough estimate of training. Verifier runs, tests and discarded runs are not counted."
+paper: null
+date: "2026-12-25"
