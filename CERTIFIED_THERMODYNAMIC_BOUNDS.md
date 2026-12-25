@@ -156,7 +156,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
-| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1511925817/1000000000 = -1.511925817 | [-6.66,-6.047703268] | -1.5339 |
+| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1518322247/1000000000 = -1.518322247 | [-6.66,-6.073288988] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -476170753/1000000000 = -0.476170753 | [-2.164,-1.904683012] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -1455386261/1000000000 = -1.455386261 | [-6.48,-5.821545044] | -1.49 |
 
@@ -326,3 +326,8 @@ Actual U8 n=.75 direct tile upper improves −.794812 → −.813346110 (gain .0
 ### Further exact U6/U12 high-density energy improvements, strongest-available comparison
 
 U6 at n=.8 −.8225750616, n=.875 −.7441456635, U12 at n=.875 −.537201893. Audited 4 new exact integer rank/Krylov tensor trial contractions; U6 tensor direct and density mixture witnesses retained but **dominated** by independently discovered stronger affine-coupling transfer of previously audited U4 n=.75 trial (onsite U4 D upper .40634095003801357, at U6 energy≤−.874861327), separated with audited same-U n1 upper −.61343. All eligible U2/U4 corrected half, three U4 same-density, lower/higher-U direct and density chords screened independently. New U12 upper is direct tensor. Stronger than old registered and earlier available chords; still above nominal literature values, no score submission. Spin sector thresholds p≥3539/4000,697/800,763/800 excluded respectively by independently directed free-band/Pauli lower; literal no-double-occupancy exclusion retained, prior stronger HCB doublon floors not weakened by coarse updates. [Both proof archives and independent strongest-transfer, all-sector CAR/Gram and spin audit](research/certified-hubbard-U6-U12-tensor-affine-refinement). Fixed-density macroscopic trial does not prove actual coexistence.
+
+
+### Checkerboard spin-1 stronger pure tile upper (25 Dec)
+
+Exact 4×6 pure fixed Mz=0 flip-even correlated tile upper -1518322247/10^9 = -1.518322247/site, raw ×4, improving prior -1.511925817 by .006396430/site (about 29% of gap to nominal extrapolated -1.5339, not a rigorous comparator). Two 2×6 blocks with all12 seam bonds and boundary response factors, exact positive norm/core/seam Gram and 52 internal +20 external bonds per tile. Global pure parity projection zeroes every local spin mean and cross-tile expectation exactly. Independent fresh direct integer replay and pure sector / spin flip checks pass. Prior rigorous lower -1.665 unchanged. New class gap to previous fixed uncrossed plaquette separable floor -1.5005 is .017822247/site, minimum nonseparable remainder fraction 17822247/164500000≈10.8342% (conditional on decomposition), side exchange mean bound −.04670611 per bond. No phase or arbitrary partition claim. [Proof and independent validation](research/certified-checkerboard-spin1-correlated-upper-refinement). Prior submitted #71 strict endpoint superseded in registry; approximate nominal value still lower, no exact record claim.
