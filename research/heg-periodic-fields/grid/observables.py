@@ -1,4 +1,5 @@
 """Evaluate held-out charge and bond order, averaging independent estimates."""
+import os
 from pathlib import Path
 import time, resource
 import numpy as np
@@ -23,7 +24,7 @@ def main():
         for r in range(30,34):
             group=f"{n}r{r}"
             name="orders"+group
-            if not Path("grid/data/"+name+".json").exists():
+            if os.environ.get("HEG_REPLAY")=="1" or not Path("grid/data/"+name+".json").exists():
                 samples=[[measure(key,draws=192) for key in arm] for arm in jobs(n,r,"TU")]
                 save(name,samples)
             samples=read(name)

@@ -1,0 +1,2730 @@
+{
+ "gridC128r30A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1001800,
+  "fit": "gridC128r30A",
+  "modelSHA256": "2d9f47b2b9df240f7309c1eeee7a9c4ca0e71ed5661383bf2c23a2f2ab6b918a"
+ },
+ "gridC128r30A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1001900,
+  "fit": "gridC128r30A",
+  "modelSHA256": "2d9f47b2b9df240f7309c1eeee7a9c4ca0e71ed5661383bf2c23a2f2ab6b918a"
+ },
+ "gridC128r30B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1005000,
+  "fit": "gridC128r30B",
+  "modelSHA256": "8490417cd66311208c267b0cfe0010e24a2941644c70fad8a9682161e9a37ce2"
+ },
+ "gridC128r30B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1005100,
+  "fit": "gridC128r30B",
+  "modelSHA256": "8490417cd66311208c267b0cfe0010e24a2941644c70fad8a9682161e9a37ce2"
+ },
+ "gridC128r30C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008200,
+  "fit": "gridC128r30C",
+  "modelSHA256": "7f04df7a2750e8634d8e2956565690b3da1eeec51ea64a44d2a9a4365b5530be"
+ },
+ "gridC128r30C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008300,
+  "fit": "gridC128r30C",
+  "modelSHA256": "7f04df7a2750e8634d8e2956565690b3da1eeec51ea64a44d2a9a4365b5530be"
+ },
+ "gridC128r30F10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1811400,
+  "fit": "gridC128r30Smooth",
+  "modelSHA256": "0e6f3349c56b2519ce3b4382f32323224dc1ab91f387cf2c3c4f9a54c3fa414c"
+ },
+ "gridC128r30F11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1811500,
+  "fit": "gridC128r30Smooth",
+  "modelSHA256": "0e6f3349c56b2519ce3b4382f32323224dc1ab91f387cf2c3c4f9a54c3fa414c"
+ },
+ "gridC128r30T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011400,
+  "fit": "gridC128r30D",
+  "modelSHA256": "91fb7105b7c68f0502c7330ec1435bd79a21361b06ab64130c2371b1bb4caeeb"
+ },
+ "gridC128r30T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011500,
+  "fit": "gridC128r30D",
+  "modelSHA256": "91fb7105b7c68f0502c7330ec1435bd79a21361b06ab64130c2371b1bb4caeeb"
+ },
+ "gridC128r30U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1014600,
+  "fit": "gridC128r30D",
+  "modelSHA256": "91fb7105b7c68f0502c7330ec1435bd79a21361b06ab64130c2371b1bb4caeeb"
+ },
+ "gridC128r30U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1014700,
+  "fit": "gridC128r30D",
+  "modelSHA256": "91fb7105b7c68f0502c7330ec1435bd79a21361b06ab64130c2371b1bb4caeeb"
+ },
+ "gridC128r30V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211400,
+  "fit": "gridC128r30D",
+  "modelSHA256": "91fb7105b7c68f0502c7330ec1435bd79a21361b06ab64130c2371b1bb4caeeb"
+ },
+ "gridC128r30V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211500,
+  "fit": "gridC128r30D",
+  "modelSHA256": "91fb7105b7c68f0502c7330ec1435bd79a21361b06ab64130c2371b1bb4caeeb"
+ },
+ "gridC128r31A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1002200,
+  "fit": "gridC128r31A",
+  "modelSHA256": "5d27a4a54d70b6d5a749d69986ba89348920173c28c2a8a2eef2b229ca159310"
+ },
+ "gridC128r31A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1002300,
+  "fit": "gridC128r31A",
+  "modelSHA256": "5d27a4a54d70b6d5a749d69986ba89348920173c28c2a8a2eef2b229ca159310"
+ },
+ "gridC128r31B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1005400,
+  "fit": "gridC128r31B",
+  "modelSHA256": "3b1f390dc4dcf36f503e500ef89c9a100fbb26b7107a035db0a62d8275b0e69b"
+ },
+ "gridC128r31B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1005500,
+  "fit": "gridC128r31B",
+  "modelSHA256": "3b1f390dc4dcf36f503e500ef89c9a100fbb26b7107a035db0a62d8275b0e69b"
+ },
+ "gridC128r31C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008600,
+  "fit": "gridC128r31C",
+  "modelSHA256": "656a0933cb43b29a1b09301977740f1987c3cda6b4801120d2ac20936260247a"
+ },
+ "gridC128r31C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008700,
+  "fit": "gridC128r31C",
+  "modelSHA256": "656a0933cb43b29a1b09301977740f1987c3cda6b4801120d2ac20936260247a"
+ },
+ "gridC128r31T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011800,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1011900,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1015000,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1015100,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211800,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211900,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31W10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1221800,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31W11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1221900,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31X10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1231800,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31X11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1231900,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31Y10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1241800,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31Y11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1241900,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31Z10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1251800,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r31Z11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1251900,
+  "fit": "gridC128r31D",
+  "modelSHA256": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417"
+ },
+ "gridC128r32A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1002600,
+  "fit": "gridC128r32A",
+  "modelSHA256": "8cb3e877cbe89eb48445323867f9477c30a9da915c500c207ccc74b8031f14ae"
+ },
+ "gridC128r32A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1002700,
+  "fit": "gridC128r32A",
+  "modelSHA256": "8cb3e877cbe89eb48445323867f9477c30a9da915c500c207ccc74b8031f14ae"
+ },
+ "gridC128r32B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1005800,
+  "fit": "gridC128r32B",
+  "modelSHA256": "770a9a1f91dc83c8302d48e6f5abf5b038b27e68f6c6d080f183f4626571617f"
+ },
+ "gridC128r32B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1005900,
+  "fit": "gridC128r32B",
+  "modelSHA256": "770a9a1f91dc83c8302d48e6f5abf5b038b27e68f6c6d080f183f4626571617f"
+ },
+ "gridC128r32C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1009000,
+  "fit": "gridC128r32C",
+  "modelSHA256": "83599a33e9f56836eaeb00316d05b6d1547ed90e851f53b4edadf03cde58a59e"
+ },
+ "gridC128r32C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1009100,
+  "fit": "gridC128r32C",
+  "modelSHA256": "83599a33e9f56836eaeb00316d05b6d1547ed90e851f53b4edadf03cde58a59e"
+ },
+ "gridC128r32T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012200,
+  "fit": "gridC128r32D",
+  "modelSHA256": "a408a2c125e828f9506881aafddf99b5cb06461109c42bdf092400244dabce9f"
+ },
+ "gridC128r32T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012300,
+  "fit": "gridC128r32D",
+  "modelSHA256": "a408a2c125e828f9506881aafddf99b5cb06461109c42bdf092400244dabce9f"
+ },
+ "gridC128r32U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1015400,
+  "fit": "gridC128r32D",
+  "modelSHA256": "a408a2c125e828f9506881aafddf99b5cb06461109c42bdf092400244dabce9f"
+ },
+ "gridC128r32U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1015500,
+  "fit": "gridC128r32D",
+  "modelSHA256": "a408a2c125e828f9506881aafddf99b5cb06461109c42bdf092400244dabce9f"
+ },
+ "gridC128r32V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212200,
+  "fit": "gridC128r32D",
+  "modelSHA256": "a408a2c125e828f9506881aafddf99b5cb06461109c42bdf092400244dabce9f"
+ },
+ "gridC128r32V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212300,
+  "fit": "gridC128r32D",
+  "modelSHA256": "a408a2c125e828f9506881aafddf99b5cb06461109c42bdf092400244dabce9f"
+ },
+ "gridC128r33A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1003000,
+  "fit": "gridC128r33A",
+  "modelSHA256": "d1275aac0319c11458e9ef8f9d7e98255b637d8430439827e23ea11cc625e595"
+ },
+ "gridC128r33A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1003100,
+  "fit": "gridC128r33A",
+  "modelSHA256": "d1275aac0319c11458e9ef8f9d7e98255b637d8430439827e23ea11cc625e595"
+ },
+ "gridC128r33B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1006200,
+  "fit": "gridC128r33B",
+  "modelSHA256": "2340f3461164f2f23de1acb47e801ba739e871959a062b87a084ce24b19bc40f"
+ },
+ "gridC128r33B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1006300,
+  "fit": "gridC128r33B",
+  "modelSHA256": "2340f3461164f2f23de1acb47e801ba739e871959a062b87a084ce24b19bc40f"
+ },
+ "gridC128r33C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1009400,
+  "fit": "gridC128r33C",
+  "modelSHA256": "75868f3f835fecb5b419dc2d6a0c48080926f824d7ed22ffd00dfd71b0055d47"
+ },
+ "gridC128r33C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1009500,
+  "fit": "gridC128r33C",
+  "modelSHA256": "75868f3f835fecb5b419dc2d6a0c48080926f824d7ed22ffd00dfd71b0055d47"
+ },
+ "gridC128r33T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012600,
+  "fit": "gridC128r33D",
+  "modelSHA256": "ef28af45f3703b39ba39e004d9c9dcb42c1ecaf8da5f02287383a77daed8fb4c"
+ },
+ "gridC128r33T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012700,
+  "fit": "gridC128r33D",
+  "modelSHA256": "ef28af45f3703b39ba39e004d9c9dcb42c1ecaf8da5f02287383a77daed8fb4c"
+ },
+ "gridC128r33U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1015800,
+  "fit": "gridC128r33D",
+  "modelSHA256": "ef28af45f3703b39ba39e004d9c9dcb42c1ecaf8da5f02287383a77daed8fb4c"
+ },
+ "gridC128r33U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1015900,
+  "fit": "gridC128r33D",
+  "modelSHA256": "ef28af45f3703b39ba39e004d9c9dcb42c1ecaf8da5f02287383a77daed8fb4c"
+ },
+ "gridC128r33V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212600,
+  "fit": "gridC128r33D",
+  "modelSHA256": "ef28af45f3703b39ba39e004d9c9dcb42c1ecaf8da5f02287383a77daed8fb4c"
+ },
+ "gridC128r33V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212700,
+  "fit": "gridC128r33D",
+  "modelSHA256": "ef28af45f3703b39ba39e004d9c9dcb42c1ecaf8da5f02287383a77daed8fb4c"
+ },
+ "gridC64r30A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000200,
+  "fit": "gridC64r30A",
+  "modelSHA256": "79996d725b8f464ca9cb653c14f856e6b5b0800eecb8a88ccc67b26cce719ecb"
+ },
+ "gridC64r30A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000300,
+  "fit": "gridC64r30A",
+  "modelSHA256": "79996d725b8f464ca9cb653c14f856e6b5b0800eecb8a88ccc67b26cce719ecb"
+ },
+ "gridC64r30B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003400,
+  "fit": "gridC64r30B",
+  "modelSHA256": "d9f2c4a3ec13ea195becdeedfd8fd1a8c1aa9779b137bd32931770ae8c2e1f42"
+ },
+ "gridC64r30B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003500,
+  "fit": "gridC64r30B",
+  "modelSHA256": "d9f2c4a3ec13ea195becdeedfd8fd1a8c1aa9779b137bd32931770ae8c2e1f42"
+ },
+ "gridC64r30C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1006600,
+  "fit": "gridC64r30C",
+  "modelSHA256": "f566a186a155e038a1fcffa4ea6086499ceb1a03e42c6b013417ff2b74567540"
+ },
+ "gridC64r30C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1006700,
+  "fit": "gridC64r30C",
+  "modelSHA256": "f566a186a155e038a1fcffa4ea6086499ceb1a03e42c6b013417ff2b74567540"
+ },
+ "gridC64r30T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1009800,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1009900,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1013000,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1013100,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1209800,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1209900,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30W10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1219800,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30W11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1219900,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30X10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1229800,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30X11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1229900,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30Y10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1239800,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30Y11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1239900,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30Z10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1249800,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r30Z11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1249900,
+  "fit": "gridC64r30D",
+  "modelSHA256": "0fe06964162fc05e8fb23dd5e1d56a862a05fe821c5f20127df4ba36b5ad0e8f"
+ },
+ "gridC64r31A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000600,
+  "fit": "gridC64r31A",
+  "modelSHA256": "b2fdfd14700680da6acd543831a320738f141e11b8a7236eb64a4b6e3e742cd2"
+ },
+ "gridC64r31A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000700,
+  "fit": "gridC64r31A",
+  "modelSHA256": "b2fdfd14700680da6acd543831a320738f141e11b8a7236eb64a4b6e3e742cd2"
+ },
+ "gridC64r31B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003800,
+  "fit": "gridC64r31B",
+  "modelSHA256": "bb7aa0472599976f11dc66abcaa6c131e9012a49bb80b5c8776e6a11bd3061e8"
+ },
+ "gridC64r31B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003900,
+  "fit": "gridC64r31B",
+  "modelSHA256": "bb7aa0472599976f11dc66abcaa6c131e9012a49bb80b5c8776e6a11bd3061e8"
+ },
+ "gridC64r31C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1007000,
+  "fit": "gridC64r31C",
+  "modelSHA256": "202db2999e884a661a80a781dd60ab5b622511af953aef0e1360df39533bf034"
+ },
+ "gridC64r31C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007100,
+  "fit": "gridC64r31C",
+  "modelSHA256": "202db2999e884a661a80a781dd60ab5b622511af953aef0e1360df39533bf034"
+ },
+ "gridC64r31T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1010200,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1010300,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1013400,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1013500,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1210200,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1210300,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31W10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1220200,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31W11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1220300,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31X10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1230200,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31X11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1230300,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31Y10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1240200,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31Y11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1240300,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31Z10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1250200,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r31Z11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1250300,
+  "fit": "gridC64r31D",
+  "modelSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8"
+ },
+ "gridC64r32A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1001000,
+  "fit": "gridC64r32A",
+  "modelSHA256": "5ddc31e5cacae72c36d015cf04cdbce01bafbe03a1820afc4b560361ccea40e8"
+ },
+ "gridC64r32A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1001100,
+  "fit": "gridC64r32A",
+  "modelSHA256": "5ddc31e5cacae72c36d015cf04cdbce01bafbe03a1820afc4b560361ccea40e8"
+ },
+ "gridC64r32B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004200,
+  "fit": "gridC64r32B",
+  "modelSHA256": "774ee556d6cb1c618e11eacb8592bfd342610c36fca7f2680bf8ddfdb9f6a92f"
+ },
+ "gridC64r32B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004300,
+  "fit": "gridC64r32B",
+  "modelSHA256": "774ee556d6cb1c618e11eacb8592bfd342610c36fca7f2680bf8ddfdb9f6a92f"
+ },
+ "gridC64r32C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007400,
+  "fit": "gridC64r32C",
+  "modelSHA256": "278904bf8fbc30175381a4968220451cff13894d387016a3d376bf581a75cb21"
+ },
+ "gridC64r32C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007500,
+  "fit": "gridC64r32C",
+  "modelSHA256": "278904bf8fbc30175381a4968220451cff13894d387016a3d376bf581a75cb21"
+ },
+ "gridC64r32T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1010600,
+  "fit": "gridC64r32D",
+  "modelSHA256": "107e464a7db6f809e4b0e6ff17016f7b087f908a3d7bb26e20583baf4f701b8c"
+ },
+ "gridC64r32T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1010700,
+  "fit": "gridC64r32D",
+  "modelSHA256": "107e464a7db6f809e4b0e6ff17016f7b087f908a3d7bb26e20583baf4f701b8c"
+ },
+ "gridC64r32U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1013800,
+  "fit": "gridC64r32D",
+  "modelSHA256": "107e464a7db6f809e4b0e6ff17016f7b087f908a3d7bb26e20583baf4f701b8c"
+ },
+ "gridC64r32U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1013900,
+  "fit": "gridC64r32D",
+  "modelSHA256": "107e464a7db6f809e4b0e6ff17016f7b087f908a3d7bb26e20583baf4f701b8c"
+ },
+ "gridC64r32V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210600,
+  "fit": "gridC64r32D",
+  "modelSHA256": "107e464a7db6f809e4b0e6ff17016f7b087f908a3d7bb26e20583baf4f701b8c"
+ },
+ "gridC64r32V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210700,
+  "fit": "gridC64r32D",
+  "modelSHA256": "107e464a7db6f809e4b0e6ff17016f7b087f908a3d7bb26e20583baf4f701b8c"
+ },
+ "gridC64r33A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1001400,
+  "fit": "gridC64r33A",
+  "modelSHA256": "1325d89d0bbae253fc956b5e420220e13306e6056bbd1fb9bb60ad5fdc76d496"
+ },
+ "gridC64r33A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1001500,
+  "fit": "gridC64r33A",
+  "modelSHA256": "1325d89d0bbae253fc956b5e420220e13306e6056bbd1fb9bb60ad5fdc76d496"
+ },
+ "gridC64r33B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004600,
+  "fit": "gridC64r33B",
+  "modelSHA256": "1e73b46af314a7088436c7f044502d2ea1c08847729ea42dfe5b0d87d1180a5f"
+ },
+ "gridC64r33B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004700,
+  "fit": "gridC64r33B",
+  "modelSHA256": "1e73b46af314a7088436c7f044502d2ea1c08847729ea42dfe5b0d87d1180a5f"
+ },
+ "gridC64r33C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007800,
+  "fit": "gridC64r33C",
+  "modelSHA256": "7fe45b3fb68f5cc1673318033e8f1446dc71e77db0d2f41a31bdf8ebdc6695a0"
+ },
+ "gridC64r33C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007900,
+  "fit": "gridC64r33C",
+  "modelSHA256": "7fe45b3fb68f5cc1673318033e8f1446dc71e77db0d2f41a31bdf8ebdc6695a0"
+ },
+ "gridC64r33T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1011000,
+  "fit": "gridC64r33D",
+  "modelSHA256": "d0427755ad88e1b98206fab204e60cc4956d29a8092e272949f197303b012b59"
+ },
+ "gridC64r33T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1011100,
+  "fit": "gridC64r33D",
+  "modelSHA256": "d0427755ad88e1b98206fab204e60cc4956d29a8092e272949f197303b012b59"
+ },
+ "gridC64r33U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1014200,
+  "fit": "gridC64r33D",
+  "modelSHA256": "d0427755ad88e1b98206fab204e60cc4956d29a8092e272949f197303b012b59"
+ },
+ "gridC64r33U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1014300,
+  "fit": "gridC64r33D",
+  "modelSHA256": "d0427755ad88e1b98206fab204e60cc4956d29a8092e272949f197303b012b59"
+ },
+ "gridC64r33V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1211000,
+  "fit": "gridC64r33D",
+  "modelSHA256": "d0427755ad88e1b98206fab204e60cc4956d29a8092e272949f197303b012b59"
+ },
+ "gridC64r33V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1211100,
+  "fit": "gridC64r33D",
+  "modelSHA256": "d0427755ad88e1b98206fab204e60cc4956d29a8092e272949f197303b012b59"
+ },
+ "gridFrozen10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 911000,
+  "fit": "cap128",
+  "modelSHA256": "efb0f575993a5207c26f209dae9c5283ecce1b03a4af4c8aeb92e11a543c144d"
+ },
+ "gridFrozen11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 911100,
+  "fit": "cap128",
+  "modelSHA256": "efb0f575993a5207c26f209dae9c5283ecce1b03a4af4c8aeb92e11a543c144d"
+ },
+ "gridG128r30A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1001600,
+  "fit": "gridG128r30A",
+  "modelSHA256": "55fe857948fc1807e1284abaf686e6b68df4f25186f8dcc0c0a8e624ff075d93"
+ },
+ "gridG128r30A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1001700,
+  "fit": "gridG128r30A",
+  "modelSHA256": "55fe857948fc1807e1284abaf686e6b68df4f25186f8dcc0c0a8e624ff075d93"
+ },
+ "gridG128r30B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1004800,
+  "fit": "gridG128r30B",
+  "modelSHA256": "24deba7577c23a5ea00233b0cc9ed0d386488a08394596644a19ea5ca6983036"
+ },
+ "gridG128r30B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1004900,
+  "fit": "gridG128r30B",
+  "modelSHA256": "24deba7577c23a5ea00233b0cc9ed0d386488a08394596644a19ea5ca6983036"
+ },
+ "gridG128r30C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008000,
+  "fit": "gridG128r30C",
+  "modelSHA256": "e1f487d350bffffdda04f44006d46aa87e6fced20167da7dce37a533224a21b4"
+ },
+ "gridG128r30C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008100,
+  "fit": "gridG128r30C",
+  "modelSHA256": "e1f487d350bffffdda04f44006d46aa87e6fced20167da7dce37a533224a21b4"
+ },
+ "gridG128r30F10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1811200,
+  "fit": "gridG128r30Smooth",
+  "modelSHA256": "e645c1a4aa6637345bec2fad8282b0e89fd8757083e48d48e8bd5d17e7dd0b90"
+ },
+ "gridG128r30F11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1811300,
+  "fit": "gridG128r30Smooth",
+  "modelSHA256": "e645c1a4aa6637345bec2fad8282b0e89fd8757083e48d48e8bd5d17e7dd0b90"
+ },
+ "gridG128r30T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011200,
+  "fit": "gridG128r30D",
+  "modelSHA256": "82fde80deb2dfc27736f2723dd687d43afe292afe2a371753636e233d30a237f"
+ },
+ "gridG128r30T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011300,
+  "fit": "gridG128r30D",
+  "modelSHA256": "82fde80deb2dfc27736f2723dd687d43afe292afe2a371753636e233d30a237f"
+ },
+ "gridG128r30U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1014400,
+  "fit": "gridG128r30D",
+  "modelSHA256": "82fde80deb2dfc27736f2723dd687d43afe292afe2a371753636e233d30a237f"
+ },
+ "gridG128r30U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1014500,
+  "fit": "gridG128r30D",
+  "modelSHA256": "82fde80deb2dfc27736f2723dd687d43afe292afe2a371753636e233d30a237f"
+ },
+ "gridG128r30V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211200,
+  "fit": "gridG128r30D",
+  "modelSHA256": "82fde80deb2dfc27736f2723dd687d43afe292afe2a371753636e233d30a237f"
+ },
+ "gridG128r30V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211300,
+  "fit": "gridG128r30D",
+  "modelSHA256": "82fde80deb2dfc27736f2723dd687d43afe292afe2a371753636e233d30a237f"
+ },
+ "gridG128r31A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1002000,
+  "fit": "gridG128r31A",
+  "modelSHA256": "d878cbf93596b46d5d4d10a101042d5e4aa4fc1ad828bc69bae87acf1f247e38"
+ },
+ "gridG128r31A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1002100,
+  "fit": "gridG128r31A",
+  "modelSHA256": "d878cbf93596b46d5d4d10a101042d5e4aa4fc1ad828bc69bae87acf1f247e38"
+ },
+ "gridG128r31B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1005200,
+  "fit": "gridG128r31B",
+  "modelSHA256": "5e87dee9392a0432bc3de94b83af2494fe34f37f804385861da6fdeda0c5e952"
+ },
+ "gridG128r31B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1005300,
+  "fit": "gridG128r31B",
+  "modelSHA256": "5e87dee9392a0432bc3de94b83af2494fe34f37f804385861da6fdeda0c5e952"
+ },
+ "gridG128r31C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008400,
+  "fit": "gridG128r31C",
+  "modelSHA256": "a375cf1548f4c2bec661e4f59522117c8d2002dd602a1d3a0e304d15f81a4f4a"
+ },
+ "gridG128r31C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008500,
+  "fit": "gridG128r31C",
+  "modelSHA256": "a375cf1548f4c2bec661e4f59522117c8d2002dd602a1d3a0e304d15f81a4f4a"
+ },
+ "gridG128r31T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011600,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1011700,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1014800,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1014900,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211600,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1211700,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31W10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1221600,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31W11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1221700,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31X10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1231600,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31X11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1231700,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31Y10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1241600,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31Y11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1241700,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31Z10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1251600,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r31Z11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1251700,
+  "fit": "gridG128r31D",
+  "modelSHA256": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603"
+ },
+ "gridG128r32A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1002400,
+  "fit": "gridG128r32A",
+  "modelSHA256": "9e1292088dbb2b9ebfa8b03a541841c911d0dcce59520e197ccc28bb197b3540"
+ },
+ "gridG128r32A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1002500,
+  "fit": "gridG128r32A",
+  "modelSHA256": "9e1292088dbb2b9ebfa8b03a541841c911d0dcce59520e197ccc28bb197b3540"
+ },
+ "gridG128r32B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1005600,
+  "fit": "gridG128r32B",
+  "modelSHA256": "0d31e728bd994c2b7162fe6c5bf85b06e73dca0e06e55b02afbe79a60c2fcf9f"
+ },
+ "gridG128r32B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1005700,
+  "fit": "gridG128r32B",
+  "modelSHA256": "0d31e728bd994c2b7162fe6c5bf85b06e73dca0e06e55b02afbe79a60c2fcf9f"
+ },
+ "gridG128r32C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1008800,
+  "fit": "gridG128r32C",
+  "modelSHA256": "74f59cc676f59891de90b3183470b93ee4d657bf9f8771e671f59e3fb84499eb"
+ },
+ "gridG128r32C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1008900,
+  "fit": "gridG128r32C",
+  "modelSHA256": "74f59cc676f59891de90b3183470b93ee4d657bf9f8771e671f59e3fb84499eb"
+ },
+ "gridG128r32T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012000,
+  "fit": "gridG128r32D",
+  "modelSHA256": "f0c10639d7b37c7aaa3b588e0ecfc4828c1aa40d058ca09a64ca506c6335c7fb"
+ },
+ "gridG128r32T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012100,
+  "fit": "gridG128r32D",
+  "modelSHA256": "f0c10639d7b37c7aaa3b588e0ecfc4828c1aa40d058ca09a64ca506c6335c7fb"
+ },
+ "gridG128r32U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1015200,
+  "fit": "gridG128r32D",
+  "modelSHA256": "f0c10639d7b37c7aaa3b588e0ecfc4828c1aa40d058ca09a64ca506c6335c7fb"
+ },
+ "gridG128r32U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1015300,
+  "fit": "gridG128r32D",
+  "modelSHA256": "f0c10639d7b37c7aaa3b588e0ecfc4828c1aa40d058ca09a64ca506c6335c7fb"
+ },
+ "gridG128r32V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212000,
+  "fit": "gridG128r32D",
+  "modelSHA256": "f0c10639d7b37c7aaa3b588e0ecfc4828c1aa40d058ca09a64ca506c6335c7fb"
+ },
+ "gridG128r32V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212100,
+  "fit": "gridG128r32D",
+  "modelSHA256": "f0c10639d7b37c7aaa3b588e0ecfc4828c1aa40d058ca09a64ca506c6335c7fb"
+ },
+ "gridG128r33A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1002800,
+  "fit": "gridG128r33A",
+  "modelSHA256": "6629d04ca900aec467f90880a423145f2a6ad79f91d4cde0a63db30b7fbde601"
+ },
+ "gridG128r33A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1002900,
+  "fit": "gridG128r33A",
+  "modelSHA256": "6629d04ca900aec467f90880a423145f2a6ad79f91d4cde0a63db30b7fbde601"
+ },
+ "gridG128r33B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1006000,
+  "fit": "gridG128r33B",
+  "modelSHA256": "4c31ab7284ca7c4513694cb26456dd5ac554d193d29bb4047d8a14d9c2834958"
+ },
+ "gridG128r33B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1006100,
+  "fit": "gridG128r33B",
+  "modelSHA256": "4c31ab7284ca7c4513694cb26456dd5ac554d193d29bb4047d8a14d9c2834958"
+ },
+ "gridG128r33C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1009200,
+  "fit": "gridG128r33C",
+  "modelSHA256": "80387378057aeb73f07ff38369374799dbf32a38b85c0edc69aa9207c0cab09d"
+ },
+ "gridG128r33C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1009300,
+  "fit": "gridG128r33C",
+  "modelSHA256": "80387378057aeb73f07ff38369374799dbf32a38b85c0edc69aa9207c0cab09d"
+ },
+ "gridG128r33T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012400,
+  "fit": "gridG128r33D",
+  "modelSHA256": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "gridG128r33T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1012500,
+  "fit": "gridG128r33D",
+  "modelSHA256": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "gridG128r33U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1015600,
+  "fit": "gridG128r33D",
+  "modelSHA256": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "gridG128r33U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1015700,
+  "fit": "gridG128r33D",
+  "modelSHA256": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "gridG128r33V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212400,
+  "fit": "gridG128r33D",
+  "modelSHA256": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "gridG128r33V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1212500,
+  "fit": "gridG128r33D",
+  "modelSHA256": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "gridG64r30A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000000,
+  "fit": "gridG64r30A",
+  "modelSHA256": "d2fba46bf4a54b4733e599635a9719e0470b31b7c95ec047bac7af82943eca11"
+ },
+ "gridG64r30A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000100,
+  "fit": "gridG64r30A",
+  "modelSHA256": "d2fba46bf4a54b4733e599635a9719e0470b31b7c95ec047bac7af82943eca11"
+ },
+ "gridG64r30B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003200,
+  "fit": "gridG64r30B",
+  "modelSHA256": "1571ab08fc628246f16577f1e1e3ff5615c116f5179bd4ff0b9b3a8791518af3"
+ },
+ "gridG64r30B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003300,
+  "fit": "gridG64r30B",
+  "modelSHA256": "1571ab08fc628246f16577f1e1e3ff5615c116f5179bd4ff0b9b3a8791518af3"
+ },
+ "gridG64r30C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1006400,
+  "fit": "gridG64r30C",
+  "modelSHA256": "d2401c081e7daa5b492ae27e42a2de353b1a13254356c021e425c226bf64195e"
+ },
+ "gridG64r30C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1006500,
+  "fit": "gridG64r30C",
+  "modelSHA256": "d2401c081e7daa5b492ae27e42a2de353b1a13254356c021e425c226bf64195e"
+ },
+ "gridG64r30T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1009600,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1009700,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1012800,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1012900,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1209600,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1209700,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30W10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1219600,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30W11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1219700,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30X10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1229600,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30X11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1229700,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30Y10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1239600,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30Y11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1239700,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30Z10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1249600,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r30Z11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1249700,
+  "fit": "gridG64r30D",
+  "modelSHA256": "fdeaca81b38f36d5ca0570128f37365e3461a05f8f9a153f44bfc8333971b119"
+ },
+ "gridG64r31A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000400,
+  "fit": "gridG64r31A",
+  "modelSHA256": "48c40c7d1daf28c2b55eed4d1a6f7e4b3f453b4dc3ce167ab2bce9b4ba2a75b5"
+ },
+ "gridG64r31A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1000500,
+  "fit": "gridG64r31A",
+  "modelSHA256": "48c40c7d1daf28c2b55eed4d1a6f7e4b3f453b4dc3ce167ab2bce9b4ba2a75b5"
+ },
+ "gridG64r31B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003600,
+  "fit": "gridG64r31B",
+  "modelSHA256": "255369efbc1e03c8d8170b23d7ae800fc0aa9eb8e85e30ad66c282a92e415c61"
+ },
+ "gridG64r31B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1003700,
+  "fit": "gridG64r31B",
+  "modelSHA256": "255369efbc1e03c8d8170b23d7ae800fc0aa9eb8e85e30ad66c282a92e415c61"
+ },
+ "gridG64r31C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1006800,
+  "fit": "gridG64r31C",
+  "modelSHA256": "f3a8c33b84653a9d8f61b5258693173443ffec639d4004df7d46ca331aba1b9c"
+ },
+ "gridG64r31C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1006900,
+  "fit": "gridG64r31C",
+  "modelSHA256": "f3a8c33b84653a9d8f61b5258693173443ffec639d4004df7d46ca331aba1b9c"
+ },
+ "gridG64r31T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1010000,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1010100,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1013200,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1013300,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210000,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1210100,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31W10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1220000,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31W11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1220100,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31X10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1230000,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31X11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1230100,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31Y10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1240000,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31Y11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1240100,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31Z10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1250000,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r31Z11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1250100,
+  "fit": "gridG64r31D",
+  "modelSHA256": "4da5f430d0535986fda7382c432806da1aadab315c208284a830785e553ce774"
+ },
+ "gridG64r32A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1000800,
+  "fit": "gridG64r32A",
+  "modelSHA256": "62a8a320c5f58ea88635caf1df8aa6b4c99d79109efdf867f6dc5ab75a270cd3"
+ },
+ "gridG64r32A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1000900,
+  "fit": "gridG64r32A",
+  "modelSHA256": "62a8a320c5f58ea88635caf1df8aa6b4c99d79109efdf867f6dc5ab75a270cd3"
+ },
+ "gridG64r32B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1004000,
+  "fit": "gridG64r32B",
+  "modelSHA256": "40e2d8f70da0cdbeccfc4980f5081799b83676246f15ed5c47aa5da88b894530"
+ },
+ "gridG64r32B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004100,
+  "fit": "gridG64r32B",
+  "modelSHA256": "40e2d8f70da0cdbeccfc4980f5081799b83676246f15ed5c47aa5da88b894530"
+ },
+ "gridG64r32C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007200,
+  "fit": "gridG64r32C",
+  "modelSHA256": "926a891420a4c7905b71c799cb16bae1e2d55bc62bfcdf74703906a4956fa1b3"
+ },
+ "gridG64r32C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007300,
+  "fit": "gridG64r32C",
+  "modelSHA256": "926a891420a4c7905b71c799cb16bae1e2d55bc62bfcdf74703906a4956fa1b3"
+ },
+ "gridG64r32T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1010400,
+  "fit": "gridG64r32D",
+  "modelSHA256": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "gridG64r32T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 1010500,
+  "fit": "gridG64r32D",
+  "modelSHA256": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "gridG64r32U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1013600,
+  "fit": "gridG64r32D",
+  "modelSHA256": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "gridG64r32U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1013700,
+  "fit": "gridG64r32D",
+  "modelSHA256": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "gridG64r32V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210400,
+  "fit": "gridG64r32D",
+  "modelSHA256": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "gridG64r32V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210500,
+  "fit": "gridG64r32D",
+  "modelSHA256": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "gridG64r33A10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1001200,
+  "fit": "gridG64r33A",
+  "modelSHA256": "ac14837935bfcacc4f7212e6dc38f2e0a50f87c87548fd5a0a5dd17e482f9efc"
+ },
+ "gridG64r33A11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1001300,
+  "fit": "gridG64r33A",
+  "modelSHA256": "ac14837935bfcacc4f7212e6dc38f2e0a50f87c87548fd5a0a5dd17e482f9efc"
+ },
+ "gridG64r33B10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004400,
+  "fit": "gridG64r33B",
+  "modelSHA256": "3d7bf7046e22dfa1a58555b4aeaac85d72b07fe9137fa24a47aa0d3ba520fc51"
+ },
+ "gridG64r33B11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1004500,
+  "fit": "gridG64r33B",
+  "modelSHA256": "3d7bf7046e22dfa1a58555b4aeaac85d72b07fe9137fa24a47aa0d3ba520fc51"
+ },
+ "gridG64r33C10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007600,
+  "fit": "gridG64r33C",
+  "modelSHA256": "d31ba6dfba71e7894e107c256f6d59e6a7c0e863556fec9d37da63b454c0c181"
+ },
+ "gridG64r33C11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1007700,
+  "fit": "gridG64r33C",
+  "modelSHA256": "d31ba6dfba71e7894e107c256f6d59e6a7c0e863556fec9d37da63b454c0c181"
+ },
+ "gridG64r33T10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1010800,
+  "fit": "gridG64r33D",
+  "modelSHA256": "ec786e6e2717c98a1fa8b771aa27da8a9a229f02937d32708890859b28463243"
+ },
+ "gridG64r33T11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1010900,
+  "fit": "gridG64r33D",
+  "modelSHA256": "ec786e6e2717c98a1fa8b771aa27da8a9a229f02937d32708890859b28463243"
+ },
+ "gridG64r33U10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1014000,
+  "fit": "gridG64r33D",
+  "modelSHA256": "ec786e6e2717c98a1fa8b771aa27da8a9a229f02937d32708890859b28463243"
+ },
+ "gridG64r33U11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1014100,
+  "fit": "gridG64r33D",
+  "modelSHA256": "ec786e6e2717c98a1fa8b771aa27da8a9a229f02937d32708890859b28463243"
+ },
+ "gridG64r33V10": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210800,
+  "fit": "gridG64r33D",
+  "modelSHA256": "ec786e6e2717c98a1fa8b771aa27da8a9a229f02937d32708890859b28463243"
+ },
+ "gridG64r33V11": {
+  "maxError": [
+   0.0,
+   0.0,
+   3.637978807091713e-12
+  ],
+  "draws": 48,
+  "seed": 1210900,
+  "fit": "gridG64r33D",
+  "modelSHA256": "ec786e6e2717c98a1fa8b771aa27da8a9a229f02937d32708890859b28463243"
+ },
+ "gridMala10": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 912000,
+  "fit": "cap128",
+  "modelSHA256": "efb0f575993a5207c26f209dae9c5283ecce1b03a4af4c8aeb92e11a543c144d"
+ },
+ "gridMala11": {
+  "maxError": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "draws": 48,
+  "seed": 912100,
+  "fit": "cap128",
+  "modelSHA256": "efb0f575993a5207c26f209dae9c5283ecce1b03a4af4c8aeb92e11a543c144d"
+ }
+}

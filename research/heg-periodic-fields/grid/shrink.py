@@ -1,6 +1,7 @@
 """Test density-coefficient averaging at fixed D nodes by signed integration by parts."""
 import numpy as np
 import sys, time, resource
+import os
 from pathlib import Path
 from scipy.optimize import minimize
 from plane import data, out, bank
@@ -110,5 +111,5 @@ if __name__=="__main__":
     for n in (64,128):
         for r in range(30,34):
             for p in "GC":
-                if not Path("grid/data/"+label(p,n,r,"Smooth")+".json").exists():
+                if os.environ.get("HEG_REPLAY")=="1" or not Path("grid/data/"+label(p,n,r,"Smooth")+".json").exists():
                     run(p,n,r)

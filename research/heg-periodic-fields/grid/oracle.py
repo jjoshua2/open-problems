@@ -477,6 +477,17 @@ def check(state, tw, case, native):
     )
 
 
+def fixtures(tw):
+    rows=json.loads(Path("grid/data/fixtures.json").read_text())
+    assert len(rows)==8
+    for d in rows:
+        if d["t"]==tw:
+            x=np.asarray(d["x"],np.float64)
+            y=None if d["row"] is None else np.asarray(d["row"],np.float64)
+            assert x.shape==(128,2) and hashlib.sha256(x.tobytes()).hexdigest()==d["sha256"]
+            yield d["case"],d["key"],d["index"],x,y
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--banks", type=Path)
@@ -507,7 +518,7 @@ def main():
             from gas import Gas
             names = [name] if args.check64 else ["cap128", "last128"]
             native = {k: Gas(n, tw, "gasP", k, RS) for k in names}
-        source = samples64(state, tw, banks, args.check64[tw]) if args.check64 else samples(state, tw, banks)
+        source = samples64(state, tw, banks, args.check64[tw]) if args.check64 else (fixtures(tw) if args.banks is None else samples(state, tw, banks))
         for case in source:
             record = check(state, tw, case, native)
             cases.append(record)

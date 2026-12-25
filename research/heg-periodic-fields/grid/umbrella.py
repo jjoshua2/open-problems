@@ -1,6 +1,8 @@
 """Sample |psi|^2 + |grad psi|^2 / c and recover the original raw kinetic identity."""
 import sys,time,resource
+import os
 from pathlib import Path
+import json
 
 import numpy as np
 from gas import Gas
@@ -110,7 +112,7 @@ def analyze(s,X,c):
 def run(n,r,t,rep=0,count=3456,fit=None):
     key=label("G",n,r,"D") if fit is None else fit
     name="umbrella"+key+"t1"+str(t)+"s"+str(rep)
-    if Path("grid/data/"+name+".json").exists():
+    if os.environ.get("HEG_REPLAY")!="1" and Path("grid/data/"+name+".json").exists():
         saved=json.loads(Path("grid/data/"+name+".json").read_text())
         assert saved["motion"]["minFrequency"]>.3 and saved["count"]==count
         return

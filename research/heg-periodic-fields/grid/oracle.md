@@ -1,8 +1,10 @@
 # Independent local-energy audits of capped polarized fluids
 
-This is a pointwise test of the frozen polarized 128-electron state at $r_s=30$ and final twists 10 and 11. It checks the signed determinant, log magnitude, all 256 score components, exact coordinate trace, kinetic energy and neutral-cell potential. The source of parameters is [cap128](../day/data/cap128.json). The [initial 128 run](data/oracle.json) passed all eight points. Its maximum absolute score error was $1.37\times10^{-12}$ or less and the largest local energy difference was below $7\times10^{-9}$ µHa/e. This run preceded addition of the 64 mode. It cannot establish sampling equilibrium, phase identity or a variational energy difference.
+This is a pointwise test of the frozen polarized 128-electron state at $r_s=30$ and final twists 10 and 11. It checks the signed determinant, log magnitude, all 256 score components, exact coordinate trace, kinetic energy and neutral-cell potential. The source of parameters is [cap128](../day/data/cap128.json). The [initial 128 run](data/oracle.json) passed all eight points. Its maximum absolute score error was $1.37\times10^{-12}$ or less and the largest local energy difference was below $7\times10^{-9}$ µHa/e. The 128 test also passed after addition of the 64 mode. It cannot establish sampling equilibrium, phase identity or a variational energy difference.
 
 ## Replay
+
+Run `bash grid/replay.sh build` followed by `bash grid/replay.sh checkfixtures` for the portable 128 audit. It uses eight [exact inputs](data/fixtures.json), including the two synthetic transitions. [fixtures.py](fixtures.py) extracts them from the larger Q-06 banks and verifies their float64 hashes against the saved audit. Explicit `--banks` still regenerates the selection from scratch.
 
 Run in `research/heg-periodic-fields/` with NumPy, SciPy and CPU PyTorch. The native comparison also needs `work/p128.so` and `work/day/{density,gas128,gascap128}.so` from the matching checkout. With those libraries built and the earlier Q-06 banks available locally, run
 

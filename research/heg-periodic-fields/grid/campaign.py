@@ -1,6 +1,7 @@
 """Sequential CPU campaign with exact seeds and resumable, guarded outputs."""
 from pathlib import Path
 import argparse
+import os
 import time
 from types import SimpleNamespace
 import gas, sample2
@@ -62,7 +63,7 @@ def run(n,rs,phase,stage):
     model,_,_,_,_,stride,rate,ridge = SCHEDULE[stage]
     if stride:
         tag = label(phase,n,rs,chr(ord(model)+1))
-        if not exists(tag):
+        if not exists(tag) or os.environ.get('HEG_REFIT')=='1':
             train(tag,keys,stride=stride,rate=rate,ridge=ridge)
         assert data(tag)["train"]==keys
     else:

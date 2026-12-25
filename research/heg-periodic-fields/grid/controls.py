@@ -1,4 +1,5 @@
 """Check divergence formulas and freeze control coefficients on the N=64 pilots."""
+import os
 from pathlib import Path
 import numpy as np
 import time,sys
@@ -59,7 +60,7 @@ def evaluate(stage):
     for n in (64,128):
         for r in range(30,34):
             name=f"cv{n}r{r}{stage}"
-            if Path("grid/data/"+name+".json").exists():
+            if os.environ.get("HEG_REPLAY")!="1" and Path("grid/data/"+name+".json").exists():
                 continue
             arms=[stein.score(k,params[p]) for k,p in zip(jobs(n,r,stage),"GGCC")]
             c=contrast(*arms)

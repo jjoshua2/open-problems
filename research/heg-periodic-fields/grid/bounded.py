@@ -1,5 +1,6 @@
 """Bounded translation weights. Paired comparison on exactly the same pinned draws."""
 import resource, sys, time
+import os
 from pathlib import Path
 from itertools import product
 import numpy as np
@@ -103,7 +104,7 @@ def compare(old,new):
 
 def remeasure(key):
     name="shift"+key
-    if Path("grid/data/"+name+".json").exists():
+    if os.environ.get("HEG_REPLAY")!="1" and Path("grid/data/"+name+".json").exists():
         return
     tic=time.monotonic()
     d=data(key)

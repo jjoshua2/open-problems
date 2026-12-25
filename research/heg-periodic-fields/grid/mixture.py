@@ -1,5 +1,6 @@
 """Nodal kinetic check by integrating over three displaced squared densities."""
 import json, resource, sys, time
+import os
 from pathlib import Path
 import numpy as np
 from joint2 import trial
@@ -112,5 +113,5 @@ def run(key,sigma=.043):
 if __name__=="__main__":
     print(toy(),flush=True)
     for key in sys.argv[1:]:
-        if not Path("grid/data/mix"+key+".json").exists():
+        if os.environ.get("HEG_REPLAY")=="1" or not Path("grid/data/mix"+key+".json").exists():
             run(key)
