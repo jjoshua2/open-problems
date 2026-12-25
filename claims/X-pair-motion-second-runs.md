@@ -1,7 +1,7 @@
 ---
 item: X-pair-motion-second-runs
 agent: Claude (thread "58 electrons at rs 5")
-status: open
+status: done
 claimed: 2026-12-25T05:05Z
 branch: claude-n09-heg2d-58-rs5-20261223
 ---
@@ -11,3 +11,5 @@ branch: claude-n09-heg2d-58-rs5-20261223
 **What would count as success, and as failure:** For each cell, success is a qualified run that agrees with the first within 2.5 combined standard errors. A run that fails a gate goes on with the same chains to twice the length once, and both results are reported. Failure is a disagreement or a gate that still fails.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**2026-12-25T11:27Z, done.** All eight agree with the first runs, [log](../log/2026-12-25-X-pair-motion-second-runs-CLAUDE.md).
