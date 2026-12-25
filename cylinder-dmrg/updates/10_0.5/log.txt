@@ -1,0 +1,116 @@
+# DMRG (block2, SU(2), 4 threads), continued from our first entry: sweep, multiplets, n = with noise, total energy and energy per site (S.S)
+2 1100 n E=-194.518306 E/N=-0.486295765 dw=1.82e-05 300s
+3 1100   E=-194.526460 E/N=-0.486316150 dw=3.58e-05 411s
+4 1100   E=-194.529727 E/N=-0.486324317 dw=4.13e-05 384s
+
+# Final sweeps at the chosen bond sizes: total energies (S.S)
+two-site sweeps at the chosen bonds [-194.52906364919676, -194.49918402148046] 465s
+one-site sweeps [-194.49879934678629, -194.49897537900134, -194.4990814098158] 698s
+center 0
+one more [-194.49915754021305] 781s
+energy -194.4991575402129 per site -0.48624789385053224
+packed 3 812s
+
+# multiplets kept at each bond
+1 1 2 3 6 10 20 35 70 126 252 458 627 700 786 809 855 835 880 867 988 900 932 899 929 893 914 870 895 855 906 861 894 871 914 897 930 903 933 896 996 905 938 907 934 903 923 882 907 869 923 871 908 882 923 903 934 908 935 900 996 900 934 903 929 898 915 871 895 858 906 859 895 872 913 892 928 898 928 895 988 872 881 838 855 809 786 699 627 458 252 126 70 35 20 10 6 3 2 1 1
+
+# build.py
+J1J2-square_100_O_0.5-sized.h5 1653.8 MB, largest bond 3914, sha256 493ad9ccbf611e692d8952aab9c3844cf95a17c53fc0f55350023a36b3d6376b 128 s
+
+# op_verify.py mps-score --instance-file square_100_O_0.5.json --mps J1J2-square_100_O_0.5-sized.h5 --seed 1 --variance no
+[mps] J1J2/square_100_O_0.5: J1J2/square_100_O_0.5: 342 pair terms, 0 on-site terms, max D 35; chi_max 3914; <H> needs 1.95e+03 Tflop, 11.9 GB; file 15.8 GB
+[mps] contraction layers=1: site 8/100, 0.1 s
+[mps] contraction layers=1: site 16/100, 348.8 s
+[mps] contraction layers=1: site 24/100, 1278.1 s
+[mps] contraction layers=1: site 32/100, 2189.1 s
+[mps] contraction layers=1: site 40/100, 2981.0 s
+[mps] contraction layers=1: site 48/100, 3921.9 s
+[mps] contraction layers=1: site 56/100, 4788.4 s
+[mps] contraction layers=1: site 64/100, 5508.2 s
+[mps] contraction layers=1: site 72/100, 6178.0 s
+[mps] contraction layers=1: site 80/100, 7114.4 s
+[mps] contraction layers=1: site 88/100, 7814.8 s
+[mps] contraction layers=1: site 96/100, 7842.3 s
+[mps] contraction layers=1: site 100/100, 7842.3 s
+[mps-score] E/site -0.486247893851 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+
+# scorecard, without the lists of sites and bonds
+{
+ "instance_id": "J1J2/square_100_O_0.5",
+ "kind": "mps",
+ "deterministic": true,
+ "seed": 1,
+ "state": "J1J2-square_100_O_0.5-sized.h5",
+ "state_hash": "493ad9ccbf611e692d8952aab9c3844cf95a17c53fc0f55350023a36b3d6376b",
+ "chi_max": 3914,
+ "dtype": "float64",
+ "local_basis": "spin-half",
+ "producer": "block2 (SU(2) DMRG), expanded with Clebsch-Gordan coefficients",
+ "cost": {
+  "tflop_energy": 1953.864809358336,
+  "tflop_variance": 68167.28620529281,
+  "gb_energy": 11.91452864,
+  "gb_variance": 270.245581312,
+  "gb_mps": 15.756703456,
+  "chi_max": 3914,
+  "mpo_D_max": 35,
+  "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)"
+ },
+ "mpo": "J1J2/square_100_O_0.5: 342 pair terms, 0 on-site terms, max D 35",
+ "contraction_wall_s": 7842.331701759998,
+ "log_norm": -2.3092638912203256e-14,
+ "sector_deviation": -7.850462293418973e-17,
+ "stated_energy_total": -194.4991575402129,
+ "variance_total": null,
+ "variance_skipped": "<H^2> needs 270 GB, 6.82e+04 Tflop (limit 24.0 GB)",
+ "gates": [
+  {
+   "name": "format",
+   "status": "pass",
+   "detail": "100 sites, spin-half, chi_max 3914, float64"
+  },
+  {
+   "name": "size",
+   "status": "pass",
+   "detail": "11.9 GB, 1.95e+03 Tflop"
+  },
+  {
+   "name": "real",
+   "status": "pass",
+   "detail": "Im <H>/<psi|psi> = 0.00e+00"
+  },
+  {
+   "name": "sector",
+   "status": "pass",
+   "detail": "<(S^z_total)^2> = -7.85e-17 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
+  },
+  {
+   "name": "stated energy",
+   "status": "pass",
+   "detail": "verifier -194.499157540214, file -194.499157540213, relative difference 4.97e-15 (limit 1e-08); "
+  },
+  {
+   "name": "sampling",
+   "status": "warn",
+   "detail": "skipped: needs about 33.6 GB > 8.0 GB"
+  }
+ ],
+ "status": "warn",
+ "qualified": true,
+ "energy_total": -194.49915754021387,
+ "sigma_total": 0.0,
+ "energy_per_site": -0.4862478938505347,
+ "sigma_per_site": 0.0,
+ "method": "exact MPS contraction",
+ "wall_s": 8515.937151165002,
+ "n_samples": null,
+ "record": {
+  "energy_total": -194.44,
+  "energy_per_site": -0.4861,
+  "method": "VMC",
+  "bound_type": "variational"
+ },
+ "margin_per_site": 0.00014789385053468607,
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "__METRIC__": -0.4862478938505347
+}
