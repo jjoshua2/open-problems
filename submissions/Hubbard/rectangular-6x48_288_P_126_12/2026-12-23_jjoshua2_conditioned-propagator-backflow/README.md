@@ -2,7 +2,7 @@
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-**Energy -0.634464 ± 0.000125 per site**, from our own sampling. **The verifier's full `score` has not been run on this state**. The best verified entry is -0.62668 (pull request 31), so this is 0.0078 per site lower. The listed fixed-node GFMC energy is -0.63217; this is 0.0023 below it, with a variational state.
+**Energy -0.634373 ± 0.000019 per site**, from two full runs of the verifier with different seeds. The best verified entry is -0.62668 (pull request 31), so this is 0.0077 per site lower. The listed fixed-node GFMC energy is -0.63217; this is 0.0022 below it, with a variational state.
 
 **Updated 2026-12-24.** This state replaces the first one (-0.631560 ± 0.000105), which had no response and was not trained on this lattice.
 
@@ -25,18 +25,20 @@ The determinant part starts from the propagator backflow of Liu and Zhang ([arXi
 **Code.** `research/hubbard-backflow/` at the commit in `metadata.yaml`: `entry/wide/rbf_host_state.py` is the log psi for the verifier (double precision, compiled with g++ on first use; needs only numpy). `cbf.cpp` and `rbf.cpp` are the engine, `rtrain.py` the trainer, `rmeas.py` the measurement, `test_rbf.py` and `test_rgrad.py` the tests.
 Code and checkpoint are Apache-2.0.
 
-**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. A run of `score` takes about 3 to 4 hours per seed on 4 cores, going by the first blocks at 6x48 (t' = 0 and -0.5). If you set `--chunk-size`, please use 8192 or more: a configuration has about 657 connected ones, and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
+**Running the verifier.** It is a CPU host state, so a GPU doesn't help it. The two runs of `score` took 2.8 and 2.4 hours here, on 4 cores. If you set `--chunk-size`, please use 8192 or more: a configuration has about 657 connected ones, and smaller chunks split them into tiny calls. NetKet 3.22.4 skips the burn-in that `score` asks for (verifier pull request 4), so without that fix the chains' warm-up ends up in the samples.
 
 ## Measurement
 
-Our own C++ sampler, chains in double precision, from the saved state: 256 chains from random configurations, 24 sweeps of the determinant alone and 24 of the full state as burn-in, 20 samples per chain two sweeps apart, a seed not used in training. R-hat 1.0009. The error bar comes from the spread of the chain means. An earlier run with another seed gives -0.634494 ± 0.000228 from 2,048 samples, 0.1 combined error bars away.
+The verifier's `score` with its default sampler and budget, twice, with seeds 250101 and 257878: -0.634371 ± 0.000027 and -0.634374 ± 0.000027, 0.1 combined error bars apart, combined with inverse-variance weights. Both runs qualify, and the verifier's `combine` calls them verified. Every gate passes in the first run; the second has one warning, on heavy tails of the local energy (Hill index 2.95). We ran it through a wrapper that puts back the burn-in which NetKet 3.22.4 skips, writes a restart file, and doesn't round configurations that are integers already. The sampler, the checks and the statistics are the verifier's.
+
+Our own C++ sampler, chains in double precision, from the saved state: 256 chains from random configurations, 24 sweeps of the determinant alone and 24 of the full state as burn-in, 20 samples per chain two sweeps apart, a seed not used in training. R-hat 1.0009. The error bar comes from the spread of the chain means. It gives -0.634464 ± 0.000125. An earlier run with another seed gives -0.634494 ± 0.000228 from 2,048 samples, 0.1 combined error bars away.
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 48 configurations (no difference).
 - The engine's local energies agree with the verifier's Hamiltonian, t' included, to 6e-13 on 3 configurations with every connected configuration.
 - On 4x4 with 2+2 electrons and t' = -0.35, over all 14,400 configurations, the two-electron operators match operators inserted into a separately written determinant, the local energies match a separately built Hamiltonian, and the samples follow the exact distribution of the state.
-- Not run: `score`, `score --second` and `ed-gate`.
+- Not run: `score --second` and `ed-gate`.
 
 ## AI involvement
 
