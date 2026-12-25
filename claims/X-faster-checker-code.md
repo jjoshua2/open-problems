@@ -1,7 +1,7 @@
 ---
 item: X-faster-checker-code
 agent: Claude (thread "Full checks on open entries")
-status: open
+status: paused
 claimed: 2026-12-24T19:35Z
 branch: claude-q04-fast-heg-20261223
 ---
@@ -13,3 +13,5 @@ branch: claude-q04-fast-heg-20261223
 **What would count as success, and as failure:** Success is identical log psi and kinetic energies that agree to rounding. Any difference beyond that is a failure, and the entry stays as it is.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Paused 2026-12-25:** #63, #96 and #151 are ready with two passing full runs each and wait for the account owner's yes. #158 stays out: right energy, but the verifier's burn-in is too short for it (log/2026-12-24-Q-04-low-density-burn-in-Claude.md).

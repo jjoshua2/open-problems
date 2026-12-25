@@ -1,0 +1,215 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_50",
+ "state": "code/223/ck.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.20455136132529936,
+ "sigma_total": 1.1660264689796065e-05,
+ "energy_per_site": -0.014610811523235668,
+ "sigma_per_site": 8.328760492711476e-07,
+ "variance_total": 4.196777583420546e-06,
+ "v_score": null,
+ "einf": null,
+ "dof": 14,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0125"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 35037, tail 46889, IAT 1.87"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.07"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.31, halves z -1.32, MSER cut 2.9% (z -1.02)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.95 (sqrt-n 4.30, 0.1% 3.95)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.001885397948079,
+  "e_rhat_bulk": 1.001885397948079,
+  "e_rhat_folded": 1.0005548135724964,
+  "logabs_rhat": 1.0124590504840183,
+  "logabs_rhat_bulk": 1.0124590504840183,
+  "logabs_rhat_folded": 1.0038844311158628,
+  "ess_bulk": 35037.043831880794,
+  "ess_tail": 46889.36182928787,
+  "ess_raw": 35130.47162819096,
+  "iat": 1.8655029939139696,
+  "tau_netket": 0.4327514969569848,
+  "sigma": 1.1660264689796065e-05,
+  "sigma_iat": 1.0929894919252119e-05,
+  "sigma_blocking": 1.1660264689796065e-05,
+  "sigma_chain_means": 1.1371905313588416e-05,
+  "sigma_ratio_max_min": 1.0668231283045055,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.314464522990255,
+  "halves_z": -1.3227204480925017,
+  "mser_cut_fraction": 0.029411764705882353,
+  "mser_cut_steps": 15,
+  "mser_cut_z": -1.0216466138455107,
+  "alpha": 3.953171761292763,
+  "alpha_sqrt_n": 4.2972688356208195,
+  "alpha_0p1pct": 3.953171761292763,
+  "trim_1e-4_shift_iid_sigma": 0.07214158492909502,
+  "acceptance_mean": 0.99993896484375,
+  "acceptance_chain_min": 0.998046875,
+  "acceptance_last_over_first": 0.9999389611182323,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.17878238965827
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 9595.71861402101,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 284794855,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -0.20476834,
+  "sigma_total": 8.4e-07,
+  "energy_per_site": -0.01462631,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "margin_per_site": -1.5498476764331088e-05,
+ "z_vs_record": -18.560284522542016,
+ "beats_qmbl_bar": false,
+ "beats_project_bar": false,
+ "qmbl_record": {
+  "energy_per_site": -0.014628650000000002,
+  "bound_type": "projected",
+  "method": "FN-DMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.01323,
+   "bound_type": "extrapolated",
+   "method": "DCD"
+  },
+  {
+   "energy_per_site": -0.012624919917214285,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  },
+  {
+   "energy_per_site": -0.01261,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "5a26cda47ffb448e",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 1.3877787807814457e-17,
+   "pass": true,
+   "detail": "xi -0.0146059335200759 (kappa 0.0205913) vs hf.mjs formula -0.0146059335200759"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 2.558099504654243e-07,
+   "pass": true,
+   "mean_gap": 1.5210788531505592e-09,
+   "mean_limit": 2.1660264689796063e-06,
+   "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.56e-07); mean 0.02116573 vs 0.02116573, gap 1.52e-09 (limit 2.17e-06: 0.1 of the error bar 1.17e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.08621800877754217,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.02005760 vs mean 1/2 |grad log psi|^2 0.02006806 (difference -1.05e-05 +- 1.21e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.0950129691877919e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.883951408728276,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 80.6 bohr, times 80.6 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 4.2178309548424,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.22 (electron 6 to 5 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 0.0,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 2.1316282072803006e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.7763568394002505e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 3.451476003859718,
+ "local_energy": "verifier Ewald (kappa 0.0205913) + kinetic by revrev (reverse-over-reverse Hessian trace)",
+ "variant": "first",
+ "moves": "all",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.014610811523235668,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_spec": "jax:code/223/qmbl-heg3d-beyond-modes/state.py:build",
+ "state_framework": "jax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+  "variables_from": "the parameter file, read by the scorer"
+ }
+}
