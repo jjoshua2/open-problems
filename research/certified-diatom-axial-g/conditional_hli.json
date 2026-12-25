@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Molecule/HLi-R3.015_q0_s0_augccpcvqz",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "7078183147263a28add032981ce6fe24cf5aeca1",
+    "basis": "aug-cc-pCVQZ",
+    "basis_bse_commit": "4adaf1372c7101620ca1a9f3130be9ae97fb8f30",
+    "N": 4,
+    "spins": [
+      2,
+      2
+    ],
+    "old_total_lower_exact": "-781499121219/50000000000",
+    "lower_total": "-9673907/1000000",
+    "lower_per_electron": "-9673907/4000000",
+    "base_total": "-9675829/1000000",
+    "proof_key": "MOLECULE-AXIAL-MULTISMEAR-G-VARIANCE",
+    "status": "conditional only: valid standard H aug-cc-pVQZ basis fallback, but exact historical custom PySCF basis input has not been confirmed; do not register as official finite basis result",
+    "signs": [
+      1,
+      1,
+      -2
+    ],
+    "basis_convention": "Li aug-cc-pCVQZ, H aug-cc-pVQZ standard convention documented; source paper names aug-cc-pCVQZ only"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Molecule/H2O-ge8915f_q0_s0_6311g",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "0c2806b7fed8abdf2bc1035bcc2701825f246def",
+    "basis": "6-311G",
+    "basis_source_sha": "76c5f21af27e24563504543d7abb3357de7c233c",
+    "N": 10,
+    "spins": [5,5],
+    "n_orbitals": 19,
+    "old_total_lower_exact": "-15974641/200000",
+    "lower_total": "-7984789/100000",
+    "lower_per_electron": "-7984789/1000000",
+    "proof_key": "MOLECULE-PG-MULTIVARIANCE",
+    "status": "ready, finite basis only; four exact normalized Coulomb-metric subfactors and rational Pauli excitation-gap allocations"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Molecule/CO-R2.173_q0_s0_augccpcv5z",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "1c3ad01d9db649aa69fdee8158e64d215d5260d0",
+    "basis": "aug-cc-pCV5Z",
+    "basis_bse_commit": "4adaf1372c7101620ca1a9f3130be9ae97fb8f30",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "old_total_lower_exact": "-954810387006024631799052835612250157108486639239/3512922199548342295326622216641344000000000000",
+    "lower_total": "-25532751/200000",
+    "lower_per_electron": "-25532751/2800000",
+    "base_total": "-25532751/200000",
+    "proof_key": "MOLECULE-AXIAL-MULTISMEAR-G",
+    "status": "ready, finite named Gaussian basis only; two directed analytic integral builds and exact integer spectral replay"
+  },
+  {
+    "id": "Molecule/CO-R2.173_q0_s0_augccpcvqz",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "ae2a6b835e361718d7f2dba003b784dfc9fcd6c1",
+    "basis": "aug-cc-pCVQZ",
+    "basis_bse_commit": "4adaf1372c7101620ca1a9f3130be9ae97fb8f30",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "old_total_lower_exact": "-954810387006024631799052835612250157108486639239/3512922199548342295326622216641344000000000000",
+    "lower_total": "-25532059/200000",
+    "lower_per_electron": "-3647437/400000",
+    "base_total": "-127661247/1000000",
+    "proof_key": "MOLECULE-AXIAL-MULTISMEAR-G-VARIANCE",
+    "status": "ready, finite named Gaussian basis only; two directed analytic integral builds, exact integer base spectral replay and independently enclosed retained density fluctuation",
+    "signs": [
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "Molecule/Li2-R5.051_q0_s0_augccpcvqz",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "767aad689be4b9aaca579e5b545bbe21d2d0339d",
+    "basis": "aug-cc-pCVQZ",
+    "basis_bse_commit": "4adaf1372c7101620ca1a9f3130be9ae97fb8f30",
+    "N": 6,
+    "spins": [
+      3,
+      3
+    ],
+    "old_total_lower_exact": "-878056601179755371115853/30181406983000000000000",
+    "lower_total": "-8895947/500000",
+    "lower_per_electron": "-8895947/3000000",
+    "base_total": "-8895947/500000",
+    "proof_key": "MOLECULE-AXIAL-MULTISMEAR-G",
+    "status": "ready, finite named Gaussian basis only; two directed analytic integral builds and exact integer spectral replay"
+  },
+  {
+    "id": "Molecule/N2-R2.068_q0_s0_augccpcv5z",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "22ca1b9c2dbae5f34df29f986f84d4d1ada47e65",
+    "basis": "aug-cc-pCV5Z",
+    "basis_bse_commit": "4adaf1372c7101620ca1a9f3130be9ae97fb8f30",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "old_total_lower_exact": "-9429926052080386145875937107150916319783209/34194444410628526333801363872000000000000",
+    "lower_total": "-123291201/1000000",
+    "lower_per_electron": "-123291201/14000000",
+    "base_total": "-123291201/1000000",
+    "proof_key": "MOLECULE-AXIAL-MULTISMEAR-G",
+    "status": "ready, finite named Gaussian basis only; two directed analytic integral builds and exact integer spectral replay"
+  },
+  {
+    "id": "Molecule/N2-R2.068_q0_s0_augccpcvqz",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_sha": "2231b1c6fc87984243d31c9cdfba00f436fb291b",
+    "basis": "aug-cc-pCVQZ",
+    "basis_bse_commit": "4adaf1372c7101620ca1a9f3130be9ae97fb8f30",
+    "N": 14,
+    "spins": [
+      7,
+      7
+    ],
+    "old_total_lower_exact": "-9429926052080386145875937107150916319783209/34194444410628526333801363872000000000000",
+    "lower_total": "-123286423/1000000",
+    "lower_per_electron": "-123286423/14000000",
+    "base_total": "-123287623/1000000",
+    "proof_key": "MOLECULE-AXIAL-MULTISMEAR-G-VARIANCE",
+    "status": "ready, finite named Gaussian basis only; two directed analytic integral builds, exact integer base spectral replay and independently enclosed retained density fluctuation",
+    "signs": [
+      1,
+      -1,
+      0
+    ]
+  }
+]
